@@ -135,7 +135,7 @@ def render(D):
 
     nfirst = len([x for x in els if x.get('region', 'Smyrna') == 'Smyrna']); nmore = len(els) - nfirst
     sub = (f'The executable granular case. {NUM.get(nfirst, nfirst)} seed elements from the four verses of the letter to Smyrna'
-           + (f', and {NUM.get(nmore, nmore).lower() if isinstance(NUM.get(nmore, nmore), str) else nmore} from {len(D["seed"].get("regions", [])) - 1} further places in Revelation' if nmore else '')
+           + (f', and {NUM.get(nmore, nmore).lower() if isinstance(NUM.get(nmore, nmore), str) else nmore} from {str(NUM.get(len(D["seed"].get("regions", [])) - 1, len(D["seed"].get("regions", [])) - 1)).lower()} further places in Revelation' if nmore else '')
            + f'. {NUM.get(len(rules), len(rules))} rules. Apply M, and the structural skeleton of the Epistle of James emerges — verse-matched, anchored, residue included.')
     return '\n'.join(out), sub
 
