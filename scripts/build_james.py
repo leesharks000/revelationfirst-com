@@ -42,16 +42,27 @@ def render(D):
           f'{e(st["note"])} <a href="{e(st["frozen_v1_0"])}">Frozen v1.0</a> · working since {e(st["working_since"])}.'
           '<ul>' + ''.join(f'<li>{e(c)}</li>' for c in st['changes_since_v1_0']) + '</ul></div>')
 
+    regions = D['seed'].get('regions') or [{'name': 'Smyrna', 'ref': D['seed']['ref']}]
+    def seedblock(xs, label):
+        w(f'<div class="stage"><div class="lbl">{label}</div>')
+        w('<div class="seedtext">' + ' … '.join(
+            f'<span class="se" title="{e(x["gloss"])}">{e(x["quote"])}<span class="sid">{e(x["id"])}</span></span>' for x in xs) + '</div>')
+        w('<div class="elemgrid">' + ''.join(
+            f'<div class="elem"><span class="id">{e(x["id"])} · {e(x["name"])}</span> <span class="dim">({e(x["ref"])})</span><br>'
+            f'<span class="gk">{e(x["greek"])}</span><br>{e(x["gloss"])}</div>' for x in xs) + '</div>')
+    first = [x for x in els if x.get('region', 'Smyrna') == regions[0]['name']]
     w('<h2>The seed — Revelation 2:8–11</h2>')
-    w(f'<div class="stage"><div class="lbl">INPUT · {len(els)} TYPED ELEMENTS · FOUR VERSES</div>')
-    w('<div class="seedtext">' + ' … '.join(
-        f'<span class="se" title="{e(x["gloss"])}">{e(x["quote"])}<span class="sid">{e(x["id"])}</span></span>' for x in els) + '</div>')
-    w('<div class="elemgrid">' + ''.join(
-        f'<div class="elem"><span class="id">{e(x["id"])} · {e(x["name"])}</span> <span class="dim">({e(x["ref"])})</span><br>'
-        f'<span class="gk">{e(x["greek"])}</span><br>{e(x["gloss"])}</div>' for x in els) + '</div>')
+    seedblock(first, f'INPUT · {len(first)} TYPED ELEMENTS · FOUR VERSES')
     if D['seed'].get('note'):
         w(f'<div class="note-s">{e(D["seed"]["note"])}</div>')
     w('</div>')
+    more = regions[1:]
+    if more:
+        w('<h2>Further seeds — the rest of Revelation</h2>')
+        for g in more:
+            xs = [x for x in els if x.get('region') == g['name']]
+            seedblock(xs, f'{e(g["name"]).upper()} · {len(xs)} ELEMENT{"S" if len(xs) != 1 else ""} · {e(g["ref"])}')
+            w('</div>')
 
     w('<h2>The rules</h2>')
     w(f'<div class="stage"><div class="lbl">TRANSFORM M · {len(rules)} OPERATIONS · {len(fams)} FAMILIES</div>')
@@ -109,7 +120,7 @@ def render(D):
             f'<tr><td class="a">{e(key)}</td><td>{e(val)}</td></tr>' for key, val in ms.items() if key != 'note') + '</table></div>')
 
     w('<h2>The residue — falsification surface</h2>')
-    w('<div class="falsif"><div class="lbl">NOT DERIVED FROM THIS SEED · DISPLAYED PER WORKSTREAM 4</div>' + ''.join(
+    w('<div class="falsif"><div class="lbl">NOT DERIVED FROM THESE SEEDS · DISPLAYED PER WORKSTREAM 4</div>' + ''.join(
         f'<div class="res"><span class="ref">Jas {e(r["ref"].replace("Jas ", ""))}</span><span>{e(r["topic"])} — {e(r["note"])}</span>'
         f'<span class="cls">{e(r["class"].upper())}</span></div>' for r in D['residue']['items']) +
       '<div class="txt">Pericopes underivable through any plausible rule weigh against the case. A demonstrated reverse dependency of either unique anchor — James prior, Revelation citing — breaks it.</div></div>')
@@ -122,8 +133,10 @@ def render(D):
         f'<td>{e(r["epistle"])}</td><td>{e(r["heteronym"])}</td><td class="g">{e(r["grade"])}</td><td class="ev">{e(r["evidence"])}</td></tr>' for r in D['slate']['rows']) +
       '</table></div>')
 
-    sub = (f'The executable granular case. {NUM.get(len(els), len(els))} seed elements from four verses. '
-           f'{NUM.get(len(rules), len(rules))} rules, {NUM.get(nexp, nexp).lower()} of them one operation. Apply M, and the structural skeleton of the Epistle of James emerges — verse-matched, anchored, residue included.')
+    nfirst = len([x for x in els if x.get('region', 'Smyrna') == 'Smyrna']); nmore = len(els) - nfirst
+    sub = (f'The executable granular case. {NUM.get(nfirst, nfirst)} seed elements from the four verses of the letter to Smyrna'
+           + (f', and {NUM.get(nmore, nmore).lower() if isinstance(NUM.get(nmore, nmore), str) else nmore} from {len(D["seed"].get("regions", [])) - 1} further places in Revelation' if nmore else '')
+           + f'. {NUM.get(len(rules), len(rules))} rules. Apply M, and the structural skeleton of the Epistle of James emerges — verse-matched, anchored, residue included.')
     return '\n'.join(out), sub
 
 
