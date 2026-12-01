@@ -510,6 +510,19 @@ The author pasted two reviews of the standalone and wrote: "lets address, close 
 
 **At deposit.** The other blockers of T9 (items 3, 7, 12, 17, 18) are outstanding, and the standalone says so at 9.3 and 10. The author's word to deposit is given with them outstanding, as #1819 was deposited with its owed list.
 
+## T11. The Synoptics before Thomas: an inference not yet justified (2026-12-01, 13:04)
+
+The author, 13:04: "why does be passersby assume thomas borrowing from the synoptics rather than the reverse? esp when it seems clear john is responding to thomas. thomas would make sense as a first stop along the way from transforming revelation. im not saying we need to make the argument that thomas preceded the synoptics; but i think the synoptics preceding Thomas is an inference that hasnt been sufficiently justified".
+
+Checked against #1821 v1.0. The order is assumed at three places: 0.5 (the table), 5.4 (the first move, "frames stripped") and 8.5. Nothing in the counts supports it:
+- the order count is symmetric;
+- frames stripped and frames added are one observation;
+- the composite rule of T3.7 presupposed that the Synoptic member originated with the Synoptic writer.
+
+The John rows had already been unassigned (T8). The same correction was not carried to the Synoptic rows, and that is the slip.
+
+Drafted as v1.1 (`THOMAS-STANDALONE-v1.1-draft.md`, not reissued): the three places are rewritten, with a new 2.9 that sets out the four reasons and the one observation leaning the other way (32, 76, 19: Thomas keeps Revelation's member where Matthew lacks it). A sealed order test is added to 9.3. The paper does not argue Thomas first.
+
 ## T9. Owed, in order
 
 Items marked **[blocker]** must be done before deposit (review B, 8). The rest are the research record.
@@ -537,3 +550,4 @@ Items marked **[blocker]** must be done before deposit (review B, 8). The rest a
 21. Compositional coverage beside unit coverage (T7.7a).
 22. The residue (70, 74, 97, 102) against the operators elsewhere in Thomas (T7.7b).
 23. The Philonic hermeneutic (T8 C): whether Philo's operations, not only his configurations, account for Thomas's transformations of the Revelation and Synoptic rows.
+24. The order of Thomas and the Synoptics (T11): a sealed test over every saying in Revelation, Thomas and a Synoptic Gospel, the composite rule applied only where a member's origin is shown independently.
