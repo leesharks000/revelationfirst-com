@@ -1,0 +1,45 @@
+{
+ "design_sha256": "854a265753fbf5749eca9f6957291bddff287e74d691731b5abefbb7882d4eb5",
+ "rows": [
+  {
+   "row": "J9",
+   "thomas_lines": [
+    112,
+    113,
+    114,
+    115,
+    116,
+    117
+   ],
+   "john_missing_keys": [],
+   "holds": true
+  },
+  {
+   "row": "J10",
+   "thomas_lines": [
+    359,
+    360,
+    361,
+    362,
+    363,
+    364
+   ],
+   "john_missing_keys": [],
+   "holds": true
+  },
+  {
+   "row": "J18",
+   "thomas_lines": [
+    191,
+    192,
+    193,
+    194,
+    195,
+    196
+   ],
+   "john_missing_keys": [],
+   "holds": true
+  }
+ ],
+ "held": 3
+}

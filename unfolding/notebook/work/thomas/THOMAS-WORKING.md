@@ -490,11 +490,31 @@ The review's connection is recorded as its own: the Irenaeus note, the Dead Sea 
 - **The residue:** 70 as the composer's own operation, taken (T7.7b).
 - The review says it read the file through to the end and ran no scripts. It asks nothing that could not be checked here.
 
+## T10. The reviews of 12:07, the reseal, and the deposit (2026-12-01)
+
+The author pasted two reviews of the standalone and wrote: "lets address, close any remaining gaps, spxi treat, and deposit..this one will also need to go to revfirst, and maybe an unfolding there". Claim by claim:
+
+**Review D (difference as evidence of reception).**
+- The principle is taken into the standalone at 2.3: the systematic absence of a source's defining characteristic may be the product of its reception, and a work's apparent distance from another may measure what it has done to it.
+- The review's table of operations is rebuilt on this file's checked rows (18, 37, 51, 111, 108, 81). Its first row, "the kingdom is coming / spread upon the earth", is not a checked row: Thomas 113 has no 2BK pair, and Revelation 12:10 has the kingdom as already come.
+- The figure as interpreter (Philo's exegete becomes Thomas's speaker) is taken into 4.5.
+- The full title is taken: *Be Passersby: Revelation in Philo's Room — The Gospel of Thomas from Extant Sources*.
+- Its two tightenings are taken. A counterpart is not a derivation (5.7, 9.1). A reconstructed document is distinguished from oral transmission (2.1).
+
+**Review E (eleven fixes).** Checked against the draft.
+- Taken: 1 (table legend; the scrolls out of nine, since four of the thirteen have no Hebrew key, checked in `DESIGN-JEWISH.sealed.md`), 2 (density), 3 (the criterion of choice), 4 (the twelve single-key units named), 5 (position and book as the ordinary source-critical move), 6 (the one test that lifts section 7), 7 and 8 (conditionals), 11 (0.3 trimmed).
+- 9 misread the draft. The "Counted here" column has no entry "D"; that column is in #1812's table, not this paper's. A key was added anyway.
+- 10 is partly right. The no-dates rule is stated once, in 2.2, with a pointer at 0.4. The sentences at 3.1 (the proposed 66, unused) and at 6.5 (neither camp's date weighed) say different things and stay.
+
+**The reseal.** J9, J10 and J18 resealed in the seated spellings (ⲡⲛⲁ; ⲟⲩⲟⲉⲓ; σαμαρειτ), `DESIGN-JRESEAL.sealed.md`, sha256 854a265753fbf5749eca9f6957291bddff287e74d691731b5abefbb7882d4eb5, `jreseal.py`, `jreseal.json`. **All three hold.** That is 19 of 19 with the resealed rows; the figure of record stays the sealed 16. Item 1 of T9 is closed.
+
+**At deposit.** The other blockers of T9 (items 3, 7, 12, 17, 18) are outstanding, and the standalone says so at 9.3 and 10. The author's word to deposit is given with them outstanding, as #1819 was deposited with its owed list.
+
 ## T9. Owed, in order
 
 Items marked **[blocker]** must be done before deposit (review B, 8). The rest are the research record.
 
-1. **[blocker]** Reseal J9, J10 and J18 with the seated spellings and rerun them. Report them as resealed rows, not as the sealed ones.
+1. **[done, T10]** Reseal J9, J10 and J18 with the seated spellings and rerun them. Report them as resealed rows, not as the sealed ones.
 2. Done in T2 for John's speeches. Still owed: a non-pairing control book, named at the same rate, and blind reversal typing of the baseline and the controls.
 3. **[blocker]** A second reader's sealed Thomas lists, for both Revelation and John. This is the forking-paths problem of 4.22.1.
 4. John 20 read through with Revelation 5 (the weeping, none found worthy, "do not weep", the one standing; runs.json "the seer's part given to Mary and to Thomas"). Mary's half of the scene against Thomas 114 and 21.
