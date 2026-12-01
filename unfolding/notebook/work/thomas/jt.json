@@ -1,0 +1,405 @@
+{
+ "design_sha256": "30681721fb675d988405dcfdfb4d8d0aec9fcd9b6638d09bf9f7ed912617de8a",
+ "rows": [
+  {
+   "row": "J1",
+   "type": "R",
+   "thomas_lines": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "greek": null,
+   "thomas_holds": true,
+   "john_missing_keys": [],
+   "john_refs_missing": [],
+   "holds": true
+  },
+  {
+   "row": "J2",
+   "type": "K",
+   "thomas_lines": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "greek": null,
+   "thomas_holds": true,
+   "john_missing_keys": [],
+   "john_refs_missing": [],
+   "holds": true
+  },
+  {
+   "row": "J3",
+   "type": "R",
+   "thomas_lines": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "greek": null,
+   "thomas_holds": true,
+   "john_missing_keys": [],
+   "john_refs_missing": [],
+   "holds": true
+  },
+  {
+   "row": "J4",
+   "type": "R",
+   "thomas_lines": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "greek": true,
+   "thomas_holds": true,
+   "john_missing_keys": [],
+   "john_refs_missing": [],
+   "holds": true
+  },
+  {
+   "row": "J5",
+   "type": "R",
+   "thomas_lines": [
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+   ],
+   "greek": null,
+   "thomas_holds": true,
+   "john_missing_keys": [],
+   "john_refs_missing": [],
+   "holds": true
+  },
+  {
+   "row": "J6",
+   "type": "R",
+   "thomas_lines": [
+    63,
+    64,
+    65,
+    66,
+    67,
+    68
+   ],
+   "greek": null,
+   "thomas_holds": true,
+   "john_missing_keys": [],
+   "john_refs_missing": [],
+   "holds": true
+  },
+  {
+   "row": "J7",
+   "type": "R",
+   "thomas_lines": [
+    5,
+    93,
+    94,
+    95,
+    96,
+    97
+   ],
+   "greek": null,
+   "thomas_holds": true,
+   "john_missing_keys": [],
+   "john_refs_missing": [],
+   "holds": true
+  },
+  {
+   "row": "J8",
+   "type": "K",
+   "thomas_lines": [],
+   "greek": true,
+   "thomas_holds": true,
+   "john_missing_keys": [],
+   "john_refs_missing": [],
+   "holds": true
+  },
+  {
+   "row": "J9",
+   "type": "R",
+   "thomas_lines": [],
+   "greek": null,
+   "thomas_holds": false,
+   "john_missing_keys": [],
+   "john_refs_missing": [],
+   "holds": false
+  },
+  {
+   "row": "J10",
+   "type": "R",
+   "thomas_lines": [],
+   "greek": null,
+   "thomas_holds": false,
+   "john_missing_keys": [],
+   "john_refs_missing": [],
+   "holds": false
+  },
+  {
+   "row": "J11",
+   "type": "K",
+   "thomas_lines": [
+    280,
+    281,
+    282,
+    283,
+    284
+   ],
+   "greek": null,
+   "thomas_holds": true,
+   "john_missing_keys": [],
+   "john_refs_missing": [],
+   "holds": true
+  },
+  {
+   "row": "J12",
+   "type": "K",
+   "thomas_lines": [
+    277,
+    278,
+    279,
+    280,
+    281,
+    282
+   ],
+   "greek": null,
+   "thomas_holds": true,
+   "john_missing_keys": [],
+   "john_refs_missing": [],
+   "holds": true
+  },
+  {
+   "row": "J13",
+   "type": "K",
+   "thomas_lines": [
+    45,
+    46,
+    47,
+    48,
+    49,
+    50
+   ],
+   "greek": null,
+   "thomas_holds": true,
+   "john_missing_keys": [],
+   "john_refs_missing": [],
+   "holds": true
+  },
+  {
+   "row": "J14",
+   "type": "K",
+   "thomas_lines": [
+    309,
+    310,
+    311,
+    312,
+    313,
+    314
+   ],
+   "greek": null,
+   "thomas_holds": true,
+   "john_missing_keys": [],
+   "john_refs_missing": [],
+   "holds": true
+  },
+  {
+   "row": "J15",
+   "type": "K",
+   "thomas_lines": [
+    36,
+    37,
+    38,
+    39,
+    40,
+    41
+   ],
+   "greek": null,
+   "thomas_holds": true,
+   "john_missing_keys": [],
+   "john_refs_missing": [],
+   "holds": true
+  },
+  {
+   "row": "J16",
+   "type": "R",
+   "thomas_lines": [
+    173,
+    174,
+    175,
+    176,
+    177,
+    178
+   ],
+   "greek": null,
+   "thomas_holds": true,
+   "john_missing_keys": [],
+   "john_refs_missing": [],
+   "holds": true
+  },
+  {
+   "row": "J17",
+   "type": "R",
+   "thomas_lines": [
+    168,
+    169,
+    170,
+    171,
+    172,
+    173
+   ],
+   "greek": null,
+   "thomas_holds": true,
+   "john_missing_keys": [],
+   "john_refs_missing": [],
+   "holds": true
+  },
+  {
+   "row": "J18",
+   "type": "R",
+   "thomas_lines": [
+    191,
+    192,
+    193,
+    194,
+    195,
+    196
+   ],
+   "greek": null,
+   "thomas_holds": true,
+   "john_missing_keys": [
+    "σαμαριτ"
+   ],
+   "john_refs_missing": [],
+   "holds": false
+  },
+  {
+   "row": "J19",
+   "type": "R",
+   "thomas_lines": [
+    262,
+    263,
+    264,
+    265,
+    266,
+    267
+   ],
+   "greek": null,
+   "thomas_holds": true,
+   "john_missing_keys": [],
+   "john_refs_missing": [],
+   "holds": true
+  }
+ ],
+ "controls": [
+  {
+   "speech": "C1 Nicodemus 3:4 ~ Th 4",
+   "thomas_lines": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "john_missing_keys": [],
+   "pairs": true
+  },
+  {
+   "speech": "C2 Nicodemus 3:9 ~ none",
+   "pairs": false,
+   "note": "no counterpart named"
+  },
+  {
+   "speech": "C3 Samaritan 4:11 ~ Th 74",
+   "thomas_lines": [
+    274,
+    275,
+    276,
+    277,
+    278,
+    279
+   ],
+   "john_missing_keys": [],
+   "pairs": true
+  },
+  {
+   "speech": "C4 Martha 11:24 ~ Th 51",
+   "thomas_lines": [
+    169,
+    170,
+    171,
+    172,
+    173,
+    174
+   ],
+   "john_missing_keys": [],
+   "pairs": true
+  },
+  {
+   "speech": "C5 Philip 14:8 ~ Th 15",
+   "thomas_lines": [
+    57,
+    58,
+    59,
+    60,
+    61,
+    62
+   ],
+   "john_missing_keys": [],
+   "pairs": true
+  },
+  {
+   "speech": "C6 Peter 13:8 ~ none",
+   "pairs": false,
+   "note": "no counterpart named"
+  },
+  {
+   "speech": "C7 Peter 13:37 ~ none",
+   "pairs": false,
+   "note": "no counterpart named"
+  }
+ ],
+ "D3": {
+  "john_20_19_29_has": {
+   "εστη εισ το μεσον": true,
+   "ο κυριοσ μου και ο θεοσ μου": true,
+   "μη γινου απιστοσ αλλα πιστοσ": true
+  },
+  "rev_has": {
+   "5:6 εν μεσω ... εστηκ": true,
+   "4:11 ο κυριοσ και ο θεοσ ημων": true,
+   "2:10 γινου πιστοσ": true
+  },
+  "rev_lacks": {
+   "διδυμ": true,
+   "χειρ with πλευρ": true,
+   "μη ιδοντεσ": true
+  }
+ },
+ "summary": {
+  "D1_rows_holding": 16,
+  "D1_sealed": ">=14 of 19",
+  "D1": true,
+  "D3": true,
+  "D4_thomas_speeches": {
+   "11:16 (J3)": true,
+   "14:5 (J7)": true,
+   "20:25/28 (J5 or J6)": true
+  },
+  "D4_controls_pairing": 4,
+  "D4_sealed": "<=2 of 7",
+  "D4_control": false
+ }
+}
