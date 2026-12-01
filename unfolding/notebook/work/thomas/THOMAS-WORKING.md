@@ -273,7 +273,65 @@ T5.9. Two things this opens, neither tested:
 
 T5.10. What this is and is not. One reader's keys on seats that differ in kind (verse, section, OCR line). Two keys were defective (B3 and A6) and are reported as they fell. The A-close calls are calls. The Hebrew keys are loose (`מת` and `ישבת` are short). 1 Enoch and the Hermetica are missing. Philo is the largest Greek corpus here after the Septuagint, which is why B-iv is also given per word.
 
-## T6. Owed, in order
+## T6. The received account, and where this cuts (2026-12-01, 11:10)
+
+T6.1. The author, 11:10: "lets dig into current Thomas scholarship, see where this is most explosive"; 11:14: "lets build it". This section is the received account for the standalone, read from open sources. Paywalled works are declared, not pursued (T6.9).
+
+T6.2. The received account, in full, first.
+- **Dependence.** The live question is Thomas against the Synoptics. Gathercole (*The Composition of the Gospel of Thomas*, CUP 2012; commentary, Brill 2014) and Goodacre (*Thomas and the Gospels*, Eerdmans 2012) argue familiarity, each by finding Synoptic redaction in Thomas. Patterson, Kloppenborg and Denzey Lewis replied in JSNT 36.3 (2014), and Goodacre and Gathercole rejoined there. Revelation is not a term in the exchange.
+- **Date.** About 120 CE is the usual figure (Ehrman's blog gives it as the common one; DeConick puts the final form at about 120 too, with a kernel of 30–50).
+- **Revelation.** The default is that it had no effect. Asked whether gnostic thought reacted against Revelation's Divine Warrior, Ehrman answers that nothing indicates Revelation had an effect "one way or the other", since it was not popular in the first two centuries.
+- **John against Thomas.** Riley (*Resurrection Reconsidered*), DeConick (*Voices of the Mystics*) and Pagels (*Beyond Belief*) see John writing against a Thomas position, on different topics (resurrection; vision mysticism and soteriology; Genesis exegesis). Skinner (*John and Thomas: Gospels in Conflict?*, 2009) answers that John's Thomas is ordinary characterization, with no polemic. DeConick's reply: three readings that differ on the topic do not make the polemic speculative.
+- **The interior.** Miroshnikov, *The Gospel of Thomas and Plato* (Brill 2018, open access), reads the world as corpse (56, 80), μοναχός and "standing" against the Middle Platonists, Philo among them. That is the room of T5.8, already in the field.
+- **Origin.** It is still open. Baker (*Religions* 16, 2025) argues for Mesopotamia and Edessa from the twin motif. Poirier (NTS 2024, open access, an SNTS main paper ahead of a new edition) reviews Edessa, Antioch, Jerusalem and Alexandria.
+- **Papyri.** P.Oxy. 5575 (vol. 87, 2023): a second-century collection mixing Matthew and Luke with sayings otherwise known only from Thomas. One editor (Fish) tentatively raised the possibility that it was material Thomas used.
+
+T6.3. **First cut: the kernel is a hypothetical apocalypse where an extant one exists.** DeConick's rolling corpus has an apocalyptic Kernel (30–50) and accretions that interiorize it "in the face of its failure". That is T3.3's operator list in her terms: MODE (the end moved to now) and INWARD (what is above moved within). Her model gets the apocalyptic layer by reconstruction. T3.5 and T5.5 find the corrected expectation in an extant book, at the scope T5 allows: at 37 (the appearing with garments and shame) and at 51 (the rest of the dead with the new world). There the combination is Revelation's alone across the seated Jewish books. The single members are common stock (T5.4); the combinations are not. This is the Q paper's argument at Thomas: a hypothetical layer credited with what an extant text can be checked for. Owed: DeConick's kernel list (*Recovering the Original Gospel of Thomas*, 2005, pp. 97–98) set against the T3 rows, to see how many kernel sayings are Revelation rows.
+
+T6.4. **Second cut: John answers Thomas in Revelation's words.** The Riley–DeConick–Pagels against Skinner dispute runs between two books. T1.7 puts a third into it. The lexical members of 20:19–29 that are not Thomas's are Revelation's: the one standing in the midst (5:6), "my Lord and my God" (4:11), "become faithful" (2:10). If that holds, two received positions fall at once. Skinner's no-polemic reading falls, because the scene is a composite answer to Thomas. Ehrman's no-effect default falls, because Revelation supplies the answer. The field's own reading of the scene helps here: Glenn Most (*Doubting Thomas*, Harvard 2005) argues that John takes pains to show Thomas did not touch. The hand is offered and not used, against Thomas 17's "what no hand has touched" (T1.6, INVERT). In what could be reached, nobody puts Revelation into the John–Thomas question.
+
+T6.5. **Third cut: Thomas 37 reverses a beatitude of Revelation.** Rev 16:15: I come as a thief; blessed is the one who watches and keeps his garments, lest he walk naked and his shame be seen. Thomas 37: when will you appear, when shall we see you? When you undress and are not ashamed (P.Oxy. 655: ὅταν ἐκδύσησθε καὶ μὴ αἰσχυνθῆτε). The received reading is J. Z. Smith, "The Garments of Shame" (HR 5, 1966). There the undressing, the shamelessness, the treading and the children are all paralleled in baptismal discourse, with Genesis 2:25 behind them. That accounts for the act and not for the question. The appearing is Revelation's (T5.4 A1), and 1QS 7:12–14 has the same act turned (T5.7). Textual caution: Riley (HTR 88, 1995) reads the end as "you will come to", not "you will see". The appearing stays in the disciples' question either way.
+
+T6.6. **Fourth cut: the bind lands on both camps.**
+- The early camp (Patterson, DeConick) needs Thomas in the first century. Then Sardis and Laodicea (T3.5 b) make Revelation the earliest text that argues with a Thomasine position: the church that says it lives and is rich.
+- The late camp (Gathercole, Goodacre, about 120) gets a Thomas that corrects Revelation's expectations (five rows), against the no-effect default.
+- Neither model has a place for it, because the debate was framed without Revelation.
+- Under the standing rule (27 Nov, 14:07) neither camp's date weighs anything here. The bind is stated in their terms because it is their bind.
+
+T6.7. **Less explosive than it looked.**
+- 52: the twenty-four as the books is received (Grant and Freedman, after Gärtner), and agrees with T5 (4 Ezra 14:45).
+- 18: Simon Joseph (2021) reads the beginning and end as an Urzeit / Endzeit correlation common in apocalyptic Judaism, which agrees with T5's call for Wisdom 7.
+- The composites at 3, 21 and 76 are weaker again. P.Oxy. 5575 shows mixed Synoptic and Thomas collections on papyrus, on top of T5.5's losses.
+- T5.8, the Philonic room, confirms Miroshnikov rather than overturning him. What is new is the pairing: Revelation's expectation is what is moved, and Philo's room is where it is moved to.
+
+T6.8. Order for the standalone, from this: the John scene first (T1, T6.4), then 37 (T6.5), then the kernel (T6.3), then the bind (T6.6), with the Philonic room as the received ground it all stands on.
+
+T6.9. Declared, not pursued (paywalled):
+- Gathercole's commentary (Brill 2014) and *Composition* (CUP 2012);
+- Goodacre, *Thomas and the Gospels*;
+- Skinner 2009;
+- Most 2005;
+- DeConick's monographs;
+- the JSNT 2014 exchange.
+
+Not read though open: Miroshnikov 2018 (OAPEN). The fetch needed an approval that went unanswered, so only its contents page was seen. Before the standalone says that nobody connects Thomas with Revelation at 37 and 51, the commentaries' parallels for those sayings have to be checked. What stands now is "in what could be reached".
+
+T6.10. Sources reached:
+- Ehrman, "The Most Famous Non-Canonical Gospel: The Gospel of Thomas", ehrmanblog.org (the exchange on Revelation; the date)
+- DeConick, "The Original Gospel of Thomas", VC 56 (2002) 167–199 (core.ac.uk); aprildeconick.com (the interiorization of the apocalypse; the reply to Skinner)
+- Rosson, "The Rolling Gospel of Thomas" (2006), review of DeConick 2005
+- Skinner 2009, catalogue records (WorldCat; Loyola)
+- Kloppenborg review of Goodacre, TJT 30.1; SJT review of Gathercole and Goodacre; JSNT 36.3 contents (Cambridge Core citation list)
+- Miroshnikov 2018, contents (helda.helsinki.fi; OAPEN)
+- Baker, *Religions* 16.2 (2025) 151 (mdpi.com)
+- Poirier, NTS 2024 (Cambridge Core, open access)
+- Riley, HTR 88 (1995) 179–81, abstract; Smith 1966 as cited on earlychristianwritings.com and intertextual.bible
+- Most 2005, contents (JSTOR)
+- Joseph 2021, BL record
+- P.Oxy. 5575: textandcanon.org (Holmes); The Daily Beast; Religion News Service
+- earlychristianwritings.com, saying 52 (Grant and Freedman on Gärtner)
+
+## T7. Owed, in order
 
 1. Reseal J9, J10 and J18 with the seated spellings and rerun them. Report them as resealed rows, not as the sealed ones.
 2. Done in T2 for John's speeches. Still owed: a non-pairing control book, named at the same rate, and blind reversal typing of the baseline and the controls.
@@ -290,3 +348,5 @@ T5.10. What this is and is not. One reader's keys on seats that differ in kind (
 13. Thomas 13 as a Revelation–Philo composite (T5.9), with a sealed key; then the composite rule run over every T3 row with Philo as the second source.
 14. 1QS 7:12–14 against Thomas 37 as an INVERT, typed by the second reader of item 12.
 15. The Philonic map: the 114 sayings typed for Philo's configurations, to see whether the room of T5.8 is the whole of Thomas outside its Revelation and Synoptic rows.
+16. DeConick's kernel sayings set against the T3 rows (T6.3).
+17. The commentaries' parallels for 37 and 51 checked before the standalone claims the Revelation link is unnoticed (T6.9).
