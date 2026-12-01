@@ -1,0 +1,247 @@
+{
+ "design_sha256": "6d318ea4a205dda52b201273e5d202508c16e3e0f70d47734e4ec671da8d882c",
+ "R1_corrected": {
+  "note": "παράδεισος recounted with the seated spelling ⲡⲁⲣⲁⲇⲓⲥⲟⲥ",
+  "rev_higher": 9,
+  "of": 14,
+  "held": false
+ },
+ "R1": {
+  "rows": [
+   {
+    "lemma": "παραδεισ",
+    "rows": "19",
+    "rev": 1,
+    "rev_per_1000": 0.1,
+    "thomas": 0,
+    "thomas_per_1000": 0.0
+   },
+   {
+    "lemma": "πηγ",
+    "rows": "13",
+    "rev": 5,
+    "rev_per_1000": 0.51,
+    "thomas": 1,
+    "thomas_per_1000": 0.15
+   },
+   {
+    "lemma": "αρχη",
+    "rows": "18",
+    "rev": 3,
+    "rev_per_1000": 0.31,
+    "thomas": 3,
+    "thomas_per_1000": 0.44
+   },
+   {
+    "lemma": "αναπαυσ|αναπαησ|αναπαυ",
+    "rows": "2, 51",
+    "rev": 4,
+    "rev_per_1000": 0.41,
+    "thomas": 3,
+    "thomas_per_1000": 0.44
+   },
+   {
+    "lemma": "πτωμ",
+    "rows": "56/80",
+    "rev": 3,
+    "rev_per_1000": 0.31,
+    "thomas": 4,
+    "thomas_per_1000": 0.59
+   },
+   {
+    "lemma": "μυστηρ",
+    "rows": "62",
+    "rev": 4,
+    "rev_per_1000": 0.41,
+    "thomas": 2,
+    "thomas_per_1000": 0.3
+   },
+   {
+    "lemma": "εικον|ικων",
+    "rows": "83/84",
+    "rev": 9,
+    "rev_per_1000": 0.92,
+    "thomas": 6,
+    "thomas_per_1000": 0.89
+   },
+   {
+    "lemma": "μαργαρ",
+    "rows": "76, 93",
+    "rev": 5,
+    "rev_per_1000": 0.51,
+    "thomas": 3,
+    "thomas_per_1000": 0.44
+   },
+   {
+    "lemma": "πολεμ",
+    "rows": "16",
+    "rev": 14,
+    "rev_per_1000": 1.42,
+    "thomas": 1,
+    "thomas_per_1000": 0.15
+   },
+   {
+    "lemma": "προφητ",
+    "rows": "52, 88",
+    "rev": 18,
+    "rev_per_1000": 1.83,
+    "thomas": 3,
+    "thomas_per_1000": 0.44
+   },
+   {
+    "lemma": "αγγελ",
+    "rows": "88",
+    "rev": 67,
+    "rev_per_1000": 6.81,
+    "thomas": 3,
+    "thomas_per_1000": 0.44
+   },
+   {
+    "lemma": "νυμφ",
+    "rows": "75, 104",
+    "rev": 5,
+    "rev_per_1000": 0.51,
+    "thomas": 2,
+    "thomas_per_1000": 0.3
+   },
+   {
+    "lemma": "πολι[σνν]|πολεω",
+    "rows": "32",
+    "rev": 25,
+    "rev_per_1000": 2.54,
+    "thomas": 1,
+    "thomas_per_1000": 0.15
+   },
+   {
+    "lemma": "καρπ",
+    "rows": "21",
+    "rev": 2,
+    "rev_per_1000": 0.2,
+    "thomas": 8,
+    "thomas_per_1000": 1.18
+   }
+  ],
+  "rev_higher": 10,
+  "of": 14,
+  "sealed": ">= 2/3",
+  "held": true,
+  "rev_words": 9832,
+  "thomas_units": 6776
+ },
+ "R2": {
+  "a": {
+   "3": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "18": [
+    64,
+    65,
+    66,
+    67
+   ],
+   "37": [
+    127,
+    128,
+    129,
+    130
+   ],
+   "51": [
+    169,
+    170,
+    171,
+    172
+   ],
+   "52": [
+    175,
+    176,
+    177,
+    178
+   ]
+  },
+  "a_holding": 5,
+  "b": {
+   "3:1 ~ Th 11": {
+    "thomas_lines": [
+     32,
+     33,
+     34,
+     35
+    ],
+    "rev_missing": []
+   },
+   "3:17 ~ Th 81": {
+    "thomas_lines": [
+     286,
+     287,
+     288,
+     289
+    ],
+    "rev_missing": []
+   }
+  },
+  "b_pairing": 2,
+  "sealed": "a >= 4 of 5; b <= 2; a > b",
+  "held": true
+ },
+ "R3": {
+  "n": 34,
+  "rho": 0.313,
+  "sealed": "|rho| < 0.3",
+  "held": false
+ },
+ "R4": {
+  "rows": {
+   "16": {
+    "thomas_has_X_and_Y": true,
+    "X_in_rev": true,
+    "X_not_in_syn": true,
+    "Y_in_syn": true,
+    "Y_nowhere_in_rev": false,
+    "X_checkable_as_word": true,
+    "composite": false
+   },
+   "3": {
+    "thomas_has_X_and_Y": true,
+    "X_in_rev": true,
+    "X_not_in_syn": true,
+    "Y_in_syn": true,
+    "Y_nowhere_in_rev": true,
+    "X_checkable_as_word": true,
+    "composite": true
+   },
+   "21": {
+    "thomas_has_X_and_Y": true,
+    "X_in_rev": true,
+    "X_not_in_syn": true,
+    "Y_in_syn": true,
+    "Y_nowhere_in_rev": true,
+    "X_checkable_as_word": true,
+    "composite": true
+   },
+   "32": {
+    "thomas_has_X_and_Y": true,
+    "X_in_rev": true,
+    "X_not_in_syn": true,
+    "Y_in_syn": true,
+    "Y_nowhere_in_rev": false,
+    "X_checkable_as_word": true,
+    "composite": false
+   },
+   "76": {
+    "thomas_has_X_and_Y": true,
+    "X_in_rev": true,
+    "X_not_in_syn": true,
+    "Y_in_syn": true,
+    "Y_nowhere_in_rev": true,
+    "X_checkable_as_word": false,
+    "composite": true
+   }
+  },
+  "composites": 3,
+  "sealed": ">= 4 of 5",
+  "held": false
+ }
+}

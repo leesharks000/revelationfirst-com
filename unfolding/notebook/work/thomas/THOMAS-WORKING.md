@@ -92,12 +92,87 @@ What the failure leaves. Skinner's observation is that Thomas misunderstands lik
 
 T1.9. What this is and is not. These are nineteen pairs and seven controls, named from memory, by one reader, checked for their words. The R and K calls are the reader's. The direction comes from one rule, conflation, applied to one scene (T1.7), and from the shape of the reversals, which by itself does not decide which text turned which (T1.6). Turned terms can be read either way. What decides the order in T1.7 is that John's scene needs two books.
 
-## T2. Owed, in order
+## T2. The random speech baseline (2026-12-01, 10:40)
+
+T2.1. The author: "lets run the random speech baseline". Thirty verses of John containing a verb of saying were drawn with a fixed seed (20261201) from the 400 such verses left after the eleven already tested (`baseline-draw.json`). The speaker of each was read, and a Thomas counterpart named from memory, or none. All of it was sealed before any Thomas line was looked at (`DESIGN-BASELINE.sealed.md`, sha256 55bf91b6b79281981ee56e5b6124bde751a3cc1610f816a6f5145ac96299515b). It was then checked by the rule of T1.4 (`baseline.py`, `baseline.json`). One key, for 16:19, used saying 38's seated spelling, which had been seen at J11. That is disclosed in the seal.
+
+T2.2. Result. Eleven of the thirty verses were given a counterpart; nineteen were "none". **Ten of thirty pair (33%)**, against a sealed 8 or fewer: B1 failed. Among speeches by characters other than Jesus or the narrator, **5 of 14 pair (36%)**, against a sealed 3 or fewer: B2 failed. The seal's text says "of 15"; its table gives 14. Each hit was looked at in the seat and is the saying named: 46, John the Baptist (3:26); 13, the spring (4:10); 6, fasting and alms (6:28); 99, the brothers and the mother (7:3); 2, marvelling (7:21); 50, whence you came (8:14); 105, the son of a harlot (8:41); 22, a hand for a hand, a foot for a foot (13:9); 61, the things of my father (16:15); 38, you will seek me (16:19). 92 against 16:4 did not hold.
+
+T2.3. What it does to T1.8.
+
+| set | pair | rate |
+|---|---|---|
+| John's Thomas speeches | 3 of 3 | 100% |
+| the other uncomprehending characters (controls) | 4 of 7 | 57% |
+| random speeches, other speakers | 5 of 14 | 36% |
+| random speeches, all | 10 of 30 | 33% |
+
+One reader naming from memory finds a Thomas counterpart whose words hold for about a third of John's speeches. That is the base rate. The controls do not stand clear of it: 4 of 7 against 5 of 14, one-sided Fisher p = 0.32. The Thomas speeches stand at the edge of it: 3 of 3 against 5 of 14, p = 0.08; against all thirty, p = 0.05. With three speeches nothing is decided by the rate. So the rate does not carry the Thomas scenes. What carries them is what T1 found beside the rate: every Thomas-scene pair is a reversal of a named Thomas saying (T1.6), and the scene at 20:19–29 is a composite that needs both books (T1.7). The baseline pairs were not typed for reversal. That typing has to be done blind, by a second reader, on both sets.
+
+T2.4. The base rate is a finding of its own. A third of John's speeches stand at a Thomas saying, as one reader names them. That says how much the two books share, and it is a ceiling on any argument from pairing alone.
+
+## T3. Thomas against Revelation: a taxonomy, and what in Revelation can tell direction (2026-12-01, 10:40)
+
+T3.1. The author, 10:40: "lets run more on revelation, distiguish a transform taxonomy in terms of thomas, see if theres anything that can tell direction from rev". 10:43: "thomas puts them in a bind either way. either they have to admit that a majority of nt texts and others seem to be drawing on rev, or they have to admit rev is drawing on a gnostic gospel. either way."
+
+T3.2. Design sealed before any check (`DESIGN-REVDIR.sealed.md`, sha256 6d318ea4a205dda52b201273e5d202508c16e3e0f70d47734e4ec671da8d882c); script `revdir.py`, output `revdir.json`. Disclosed in the seal: three Coptic strings used as keys had been seen while checking the John run.
+
+T3.3. The taxonomy, over the 34 rows of §2BK that held. These are the reader's calls, sealed.
+
+| operator | what it does | rows | n |
+|---|---|---|---|
+| KEEP | the terms and the claim carried | 2, 4, the ear, 10, 13, 16, 21 (sickle), 32, 62, 64, 88, 93, 104 | 13 |
+| DENARRATE | a member of a vision scene made a saying or parable | Prol., 19, 23, 28, 52, 56/80, 60, 61, 75, 98 | 10 |
+| INVERT | the terms kept, the claim turned | 3, 37, 76, 83/84, 108, 114 | 6 |
+| MODE | the end moved to now | 11, 18, 51, 111 | 4 |
+| INWARD | what is above moved within | 77 | 1 |
+
+Twenty-one of the 34 change something. The changes take a fixed direction from vision to saying: the scene becomes an utterance (DENARRATE), the future becomes the present (MODE), the claim is negated (INVERT), the heaven moves within (INWARD). No row adds a scene, a time to come, or a place above to what Revelation has. Stated as the calls stand, not tested: each call could be read the other way, as Revelation dramatizing a saying.
+
+T3.4. R1, vocabulary. Fourteen lemmas are Greek loans in Thomas shared with the Revelation verses of their rows, each counted per 1,000 words (Revelation 9,832 words; Thomas 6,776 seated units). As run, 10 of 14 are denser in Revelation and the sealed two thirds held. **But the count for παράδεισος was wrong.** The script transliterated ει; the seat spells ⲡⲁⲣⲁⲇⲓⲥⲟⲥ, once. Corrected, Thomas is the denser for it (0.15 against 0.10), and the count is **9 of 14, below the sealed two thirds: failed.** Denser in Revelation: πηγή, μυστήριον, εἰκών (barely), μαργαρίτης, πόλεμος, προφήτης, ἄγγελος, νυμφίος, πόλις. Denser in Thomas: παράδεισος, ἀρχή, ἀνάπαυσις, πτῶμα, καρπός. The second list is Thomas's own vocabulary: the beginning, the rest, the corpse, the fruit. It is the furniture Thomas turned into its own terms, which is the INVERT and MODE rows again. R1 was the weakest test and tells little either way.
+
+T3.5. R2, who corrects whom. This held.
+
+- (a) In five rows, Thomas sets out a Revelation-shaped expectation as someone's question or claim and corrects it. All five hold on the seat:
+  - 3: "if those who lead you say to you: see, the kingdom is in the sky";
+  - 18: "tell us how our end will be"; answered, stand in the beginning;
+  - 37: "when will you appear to us"; answered, undress without shame;
+  - 51: "when will the rest of the dead come, and when the new world"; answered, what you look for has come;
+  - 52: "twenty-four prophets spoke in Israel"; answered, you have left the living one and spoken of the dead.
+- (b) Revelation's quoted positions number eight in the letters and Babylon. Two pair with a Thomas saying on words, as named before the check:
+  - 3:1, Sardis: "you have a name that you live, and you are dead", against Thomas 11, "the dead are not alive, and the living will not die";
+  - 3:17, Laodicea: "you say: I am rich, I have grown rich, I need nothing", against Thomas 81, "whoever has become rich, let them reign". The answer comes at 3:21: the throne is given to the one who conquers.
+- So it runs five to two. Thomas answers Revelation's expectation as a question put to it five times. Revelation rebukes a position shaped like a Thomas saying twice, both in the letters. That is the author's bind, in the text. The five are the horn on which Thomas draws on Revelation. The two are the horn on which Revelation answers a Thomasine position: a church that says it lives and is rich and needs nothing, told it is dead and poor. The two would make the letters to Sardis and Laodicea the earliest witness to the Thomas position, and Revelation the earliest text to argue with it.
+
+T3.6. R3, order. Spearman's rho, Thomas saying number against Revelation verse order, over the 34 rows: **0.313**. The seal was |rho| < 0.3, so this **failed**, narrowly; t ≈ 1.86 on 32 degrees of freedom, p ≈ 0.07. Thomas runs weakly in Revelation's order. Its early sayings go to Revelation's early chapters more often than chance would have them do. That is not enough to say it was excerpted in sequence, and it is too much to ignore. A test sealed before running would see whether it holds inside the letters and the close.
+
+T3.7. R4, the composite, the rule that decided John 20, applied to the Synoptic-shared rows. A saying is a composite when it holds a member that is in Revelation and not in the Synoptic parallel, and a member that is in the parallel and in Revelation nowhere. **3 of 5 hold, against a sealed 4: failed.**
+
+- Saying 3. Revelation's poverty (3:17) and Luke's "the kingdom is within you" (17:21; ἐντός is nowhere in Revelation). Composite.
+- Saying 21. Revelation's sickle "in his hand" (14:14) and Mark's "at once" (4:29; εὐθύς is nowhere in Revelation). Composite.
+- Saying 76. Revelation's cargo and Matthew's one pearl found. Composite, but the cargo is a relation and not a word (γόμος, φορτίον), so this one is weaker than the other two.
+- Saying 32 fails. Matthew's "cannot be hidden" has a counterpart in Revelation after all: the kings hide (6:15–16).
+- Saying 16 fails on my key. "House" as οἰκ- matched οἰκουμένη (3:10; 12:9; 16:14). Revelation has no οἶκος, but that is post hoc and is not counted.
+
+By the rule, then, three sayings of Thomas are later than both Revelation and a Synoptic Gospel (Luke at 3, Mark at 21, Matthew at 76). The rule puts John after Thomas at 20:19–29 (T1.7). The chain the rule allows, where it applies: Revelation, then a Synoptic Gospel, then Thomas at these sayings, then John at the Thomas scene. On the received dating, Thomas taking from the Synoptics is the dependence view of the long dispute. Here it comes with Revelation beside it, and with Revelation before both.
+
+T3.8. What can tell direction from Revelation, as it stands now:
+- **The composite rule** decides where a member cannot be had from one source. It gives Revelation → Thomas at 3, 21 and 76 (with a Synoptic), and Revelation and Thomas → John at 20:19–29. It is the one test that gives an order.
+- **Who corrects whom** gives five to two. It does not give an order by itself: a correction presupposes what it corrects, but the presupposed position need not be written in the other book. It does give the shape of the bind, and it locates the reverse horn exactly: Sardis and Laodicea.
+- **The operators** run one way, vision to saying. That is a description of the calls, not a test.
+- **Vocabulary and order** tell little: R1 failed and R3 is weak.
+
+T3.9. What this is and is not. One reader's calls and lists, checked for their words; the cautions of 4.22.1 stand. The composite rule is the strongest instrument here. It needs members checked as words on every side, with absences checked against the whole of Revelation, as 32 showed. And it needs more rows than five.
+
+## T4. Owed, in order
 
 1. Reseal J9, J10 and J18 with the seated spellings and rerun them. Report them as resealed rows, not as the sealed ones.
-2. The baseline for T1.8: random John speeches, and a non-pairing control book, named at the same rate.
+2. Done in T2 for John's speeches. Still owed: a non-pairing control book, named at the same rate, and blind reversal typing of the baseline and the controls.
 3. A second reader's sealed Thomas lists, for both Revelation and John. This is the forking-paths problem of 4.22.1.
 4. John 20 read through with Revelation 5 (the weeping, none found worthy, "do not weep", the one standing; runs.json "the seer's part given to Mary and to Thomas"). Mary's half of the scene against Thomas 114 and 21.
 5. The generating law for Thomas over all seven letters, starting with Laodicea.
 6. Matthew 13 with Thomas as a layer.
 7. A full map of the 114 sayings by the seated Coptic, read in order, each with Revelation, John and the Synoptics or none. That map is the body of the standalone.
+8. The composite rule over every Synoptic-shared saying of Thomas, with members sealed as words and absences checked against all of Revelation (T3.7, T3.9). Saying 16 resealed with οἶκος.
+9. Sardis and Laodicea as the reverse horn (T3.5 b): Thomas 11 and 81 read against Revelation 3:1–6 and 3:14–22 in full, with the letters' own anchors (the local references) set against what the sayings lack.
+10. R3 resealed inside regions: the letters, the throne, the close.
