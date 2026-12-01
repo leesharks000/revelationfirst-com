@@ -90,6 +90,12 @@ What the failure leaves. Skinner's observation is that Thomas misunderstands lik
 
 T1.9. What this is and is not. These are nineteen pairs and seven controls, named from memory, by one reader, checked for their words. The R and K calls are the reader's. The direction comes from one rule, conflation, applied to one scene (T1.7), and from the shape of the reversals, which by itself does not decide which text turned which (T1.6). Turned terms can be read either way. What decides the order in T1.7 is that John's scene needs two books.
 
+T1.10. The state of T1 after T2 and T4, stated plainly (the reviews of 11:29). On the pairing rate, the Thomas scenes are not distinguishable from any other speech in John (T2: 3 of 3 against a base of about a third, p 0.05 to 0.08). They are distinguished by two things:
+- the reversals (T1.6), which are this reader's calls and need the blind second reader before they carry anything;
+- the composite (T1.7), whose lexical members are checked words (Revelation's three and the name Didymus), but which T4 showed does not decide the order alone.
+
+Until the second reader has typed the reversals, the John–Thomas argument is on hold. The compositional account (T7) does not depend on it.
+
 ## T2. The random speech baseline (2026-12-01, 10:40)
 
 T2.1. The author: "lets run the random speech baseline". Thirty verses of John containing a verb of saying were drawn with a fixed seed (20261201) from the 400 such verses left after the eleven already tested (`baseline-draw.json`). The speaker of each was read, and a Thomas counterpart named from memory, or none. All of it was sealed before any Thomas line was looked at (`DESIGN-BASELINE.sealed.md`, sha256 55bf91b6b79281981ee56e5b6124bde751a3cc1610f816a6f5145ac96299515b). It was then checked by the rule of T1.4 (`baseline.py`, `baseline.json`). One key, for 16:19, used saying 38's seated spelling, which had been seen at J11. That is disclosed in the seal.
@@ -163,8 +169,15 @@ On 32, the review of 10:54 is right that a shared root is not a shared member: R
 
 By the rule, then, three sayings of Thomas are later than both Revelation and a Synoptic Gospel (Luke at 3, Mark at 21, Matthew at 76). The rule puts John after Thomas at 20:19–29 (T1.7). The chain the rule allows, where it applies: Revelation, then a Synoptic Gospel, then Thomas at these sayings, then John at the Thomas scene. On the received dating, Thomas taking from the Synoptics is the dependence view of the long dispute. Here it comes with Revelation beside it, and with Revelation before both.
 
+After T5 (the reviews of 11:29): **the composite rule no longer gives an order at 3, 21 or 76.**
+- At 21, the Revelation member "in his hand" stands in the Genesis Apocryphon (1Q20 15:10).
+- At 76, the cargo's word is not Revelation's.
+- At 3, the poverty was never distinctive.
+
+Each of the three Revelation members has a home outside Revelation, so none of them now needs Revelation. The rule gave an order at three sayings, and T5 broke it at all three. What remains for direction at these sayings is the configurational argument (T3.5) and the operators (T3.3).
+
 T3.8. What can tell direction from Revelation, as it stands now:
-- **The composite rule** decides where a member cannot be had from one source. It gives Revelation → Thomas at 3, 21 and 76 (with a Synoptic), and Revelation and Thomas → John at 20:19–29. It is the one test that gives an order.
+- **The composite rule** decides where a member cannot be had from one source. As run here, it gave Revelation → Thomas at 3, 21 and 76 (with a Synoptic), and Revelation and Thomas → John at 20:19–29. After T5 it gives no order at 3, 21 or 76 (see above), and after T4 the John scene's order rests on the lexical and transformational members together. It remains the one instrument that can give an order, and at present it gives none by itself.
 - **Who corrects whom** gives five to two. It does not give an order by itself: a correction presupposes what it corrects, but the presupposed position need not be written in the other book. It does give the shape of the bind, and it locates the reverse horn exactly: Sardis and Laodicea.
 - **The operators** run one way, vision to saying. That is a description of the calls, not a test.
 - **Vocabulary and order** tell little: R1 failed and R3 is weak.
@@ -209,7 +222,7 @@ T5.4. Part A, the way out of the bind. **Both predictions held.** All six config
 | A3 (52) twenty-four | The number is everywhere (24,000 dead, Num 25:9; the twenty-four priestly courses, AJ 7.365; fingers; years). As a body of prophetic speech, only 4 Ezra 14:45: the twenty-four books to be laid open (in the versions; the Latin number is unstable in Violet's apparatus) | **4 Ezra.** Thomas's twenty-four prophets "spoke in Israel"; 4 Ezra's twenty-four are the books. Revelation's twenty-four are elders who fall and sing. The courses (1 Chr 24, AJ 7.365) are the elders' own usual source. |
 | A4 (51) rest of the dead | Sir 38:23 ἐν ἀναπαύσει νεκροῦ, the very phrase; Wis 4:7; Job 3:23 LXX (death is rest for a man); Josephus BJ 7.349 (Eleazar: souls freed of the body have rest), 4.385, 5.454, 5.515 | **Split.** The phrase is Sirach's: Thomas's ⲧⲁⲛⲁⲡⲁⲩⲥⲓⲥ ⲛⲛⲉⲧⲙⲟⲟⲩⲧ is ἡ ἀνάπαυσις τῶν νεκρῶν. The pairing with the new world, the other half of the question, is Revelation's alone here (14:13 with 21:1, 5). |
 | A5 (21) sickle in hand | **1Q20 (Genesis Apocryphon) 15:10, "a sickle in his hand"** (מגלא בידה), a figure from the south in Noah's dream; Jer 27:16 LXX, holding a sickle in the time of harvest; 1 Kgdms 13:20, Deut 16:9 (bare sickles) | **Revelation still**, by members: 14:14–16 has the hand, the sickle, the reaping and the ripeness. But the member T3.7 needed from Revelation, "in his hand", is not Revelation's alone. |
-| A6 (76) cargo | **Key defect:** `\bγομο` caught Gomorrah. Read by hand: φορτίον with trade or ships stands in Philo (Sacr 32, Fug 82, Spec 1.186, Legat 146, 251), Josephus (AJ 2.32, BJ 1.172) and Acts (21:3, 27:10). Revelation has γόμος, not φορτίον, and Thomas's loan is φορτίον (ⲫⲟⲣⲧⲓⲟⲛ). | **Not Revelation**, on the word. The relation (the merchant's goods given up for the one pearl) remains Matthew's and Thomas's. |
+| A6 (76) cargo | **Key defect:** `\bγομο` caught Gomorrah. Read by hand: φορτίον with trade or ships stands in Philo (Sacr 32, Fug 82, Spec 1.186, Legat 146, 251), Josephus (AJ 2.32, BJ 1.172) and Acts (21:3, 27:10). Revelation has γόμος, not φορτίον, and Thomas's loan is φορτίον (ⲫⲟⲣⲧⲓⲟⲛ). | **Not Revelation**, on the word. On the word, 76 is not a composite. Thomas's word is Philo's, Josephus's and Acts's. One relation is left on Revelation's side and is not counted: Rev 18:11–12 is the only place where merchants, cargo and pearls stand together, which Matthew's merchant and pearl lack. |
 
 T5.5. What A does to the bind. Proposition 3 of T3.5 holds only at New Testament scope. In the Jewish books every one of its four members has a home. Row by row, Revelation remains the nearer locus at 37 (the appearing with the shame) and at 51 for the new world. It is not the nearer locus at 18 (Wisdom), 52 (4 Ezra) or 76 (the word). The composites lose members:
 - at 21, "in his hand" is the Genesis Apocryphon's as much as Revelation's;
@@ -254,7 +267,7 @@ T5.7. The B hits read:
   - B6: γνῶθι σαυτόν (Fug 46, Somn 1.57, Legat 69).
   - B10: the body a corpse carried by the soul (LA 1.108, 3.69–72; Gig 15).
   - B12: the mysteries not to be spoken to the uninitiated (Cher 48, Sacr 60).
-- **B3 fell to a key defect.** The key required οὔτε and missed Philo's elided οὔτ'. Read by hand, after the run and not counted: Opif 134, the man after the image, "neither male nor female" (οὔτ' ἄρρεν οὔτε θῆλυ); Somn 2.184; and Gal 3:28 (οὐκ ἔνι ἄρσεν καὶ θῆλυ). Counted, Philo would carry 12.
+- **B3 fell to a key defect.** The key required οὔτε and missed Philo's elided οὔτ'. Read by hand, after the run and not counted: Opif 134, the man after the image, "neither male nor female" (οὔτ' ἄρρεν οὔτε θῆλυ); Somn 2.184; and Gal 3:28 (οὐκ ἔνι ἄρσεν καὶ θῆλυ). Counted, Philo would carry 12. The correction does not change the finding; it strengthens it. B-i held at 11 and holds at 12.
 - **B9's Philo count is inflated** by arithmetic (μονάς); the Sibyllines' 12 are numerals. The real solitary is Philo's μόνωσις and the θεραπευταί (Vit Cont).
 - **The Scrolls' six:**
   - B5 is 1QS 7:12–14 again: nakedness exposed and punished, which Thomas 37 turns into the condition of seeing. This is the same Community Rule the Last Supper transforms (#1819), and a candidate INVERT, not counted as one.
@@ -298,13 +311,20 @@ T6.6. **Fourth cut: the bind lands on both camps.**
 - Neither model has a place for it, because the debate was framed without Revelation.
 - Under the standing rule (27 Nov, 14:07) neither camp's date weighs anything here. The bind is stated in their terms because it is their bind.
 
-T6.7. **Less explosive than it looked.**
+T6.7. **What survives the received literature.** These are calibrations, not losses.
 - 52: the twenty-four as the books is received (Grant and Freedman, after Gärtner), and agrees with T5 (4 Ezra 14:45).
 - 18: Simon Joseph (2021) reads the beginning and end as an Urzeit / Endzeit correlation common in apocalyptic Judaism, which agrees with T5's call for Wisdom 7.
 - The composites at 3, 21 and 76 are weaker again. P.Oxy. 5575 shows mixed Synoptic and Thomas collections on papyrus, on top of T5.5's losses.
 - T5.8, the Philonic room, confirms Miroshnikov rather than overturning him. What is new is the pairing: Revelation's expectation is what is moved, and Philo's room is where it is moved to.
 
-T6.8. Order for the standalone, from this: the John scene first (T1, T6.4), then 37 (T6.5), then the kernel (T6.3), then the bind (T6.6), with the Philonic room as the received ground it all stands on.
+T6.8. Order for the standalone, revised at the reviews of 11:29 (the earlier order put the John scene first):
+1. Philo's room (T5 B), the finding the field lacks as a pairing.
+2. The compositional account (T7), led by the rich who reign (1 Cor 4:8, Rev 3:17–21, Thomas 81 and 110).
+3. The bind (T3, with T5 A's weakening).
+4. John against Thomas (T1, T2), as the case that does not yet stand and that the account does not require.
+5. The reception (T6).
+
+On this order the strongest finding leads, and the John scene stands where its state puts it (T1.10). The first paragraph places the Thomas file beside the Irenaeus note (#1820) and the Dead Sea Scrolls note (#1819), as the same method at three stages: count what the extant texts can do, leave the residue open, and posit no hypothesis to fill it.
 
 T6.9. Declared, not pursued (paywalled):
 - Gathercole's commentary (Brill 2014) and *Composition* (CUP 2012);
@@ -340,7 +360,7 @@ T7.2. The received accounts first (T6.2). All three need something that no one h
 - **The independence school:** a sayings tradition apart from the Synoptics.
 - **The dependence school (Goodacre, Gathercole):** the Synoptics, a remainder left to tradition, and an order explained by catchwords.
 
-T7.3. The account built here admits only extant texts. For each unit (the prologue and 114 sayings) it names the extant places that supply it, checks that the words stand there, and leaves what nothing supplies as residue. The residue is held open as unexplained, since a fusion composition can innovate (27 Nov, 16:41).
+T7.3. The account built here admits only extant texts. For each unit (the prologue and 114 sayings) it names the extant places that stand at it, checks that the words stand there, and leaves what nothing supplies as residue. The residue is held open as unexplained, since a fusion composition can innovate (27 Nov, 16:41).
 - The design and the whole ledger (170 rows, beside the 34 Revelation rows of 2BK) were sealed before any check: `DESIGN-COMPOSITION.sealed.md`, sha256 55f89a120f39c05d6a67a61f4f3a9a07fa6e5f427fed5fe8dcebdd55b4528a8e. The script `composition.py` reads the ledger out of the sealed file; output `composition.json`.
 - The 34 Revelation rows of 2BK enter as checked on 27 Nov.
 - Declared: the check is on the source side only. The Thomas side is the saying as numbered in the editions, because the seat is not numbered by saying (its 101 label-runs merge several sayings). The ledger is the standard parallels as the reader knows them, plus T5, and several of its rows were seen in T5's run.
@@ -375,7 +395,18 @@ Counted by hand, 46 and 48 leave the residue. **The residue proper is four sayin
 - 97: the woman whose jar of meal leaked on the road.
 - 102: the dog in the manger, which is Aesop's and not seated here.
 
-T7.6. The account, as the sources give it. Thomas is a sayings book assembled from extant texts, by six moves:
+T7.6. The account, as the sources give it.
+
+**The lead locus: the rich who reign.** Three texts stand at one position. 1 Cor 4:8: "already you have become rich; without us you have begun to reign" (ἤδη ἐπλουτήσατε, χωρὶς ἡμῶν ἐβασιλεύσατε). Rev 3:17–21: Laodicea says "I am rich" and is told it is poor, and the throne is given to the one who conquers. Thomas 81: "whoever has become rich, let them reign; whoever has power, let them renounce it". Thomas 110: "whoever has found the world and become rich, let them renounce the world". The position is achieved wealth as the ground of sovereignty.
+- Paul **ironizes** it: the claim that the condition is already met.
+- Revelation **reassigns** it: the throne goes to the one who conquers, not to the one who is rich.
+- Thomas **affirms and then relinquishes** it: sovereignty is to be renounced.
+
+The directional question the reviews of 11:29 propose is local motivation, not who is conventionally alive first: which formulation needs the fewest imported premises, and which carries terms most naturally explained by the others (owed, T9).
+
+**The account in six moves.** A note on the word "supplies" below (the reviews of 11:29): the map is not directional. Each holding row is an extant counterpart, a candidate supplier, and the counts are mapped candidates, not demonstrated dependencies or amounts of borrowed text. That matters most for John. T1 argues Thomas before John at the Thomas scenes, so John's 19 rows are not taken as John supplying Thomas. Each is one of four relations: Thomas → John, John → Thomas, a common extant antecedent, or unresolved. They are unassigned, and the 19 rows are now a directionality test of their own: does one operation explain them all, or do clusters need different directions (owed, T9)? The same holds for the letters, the Synoptics and Revelation, where the bind of T3 is the direction argument and this map is not.
+
+Thomas is a sayings book whose units all but four have extant counterparts, by six moves:
 
 1. **The Synoptic sayings, with their frames stripped and their order dropped** (77 units). No Synoptic order survives: rho 0.05 with Matthew, 0.13 with Luke, 0.05 with Mark. This is the received finding put to a count, and it rules out a running excerpt of any Synoptic Gospel.
 2. **Revelation's furniture, moved to now and inward** (40 units, 16 of them non-Synoptic). It is the only source whose order Thomas weakly keeps (rho 0.31, T3.6, on a different sample of rows: owed, a single run over both). Twenty-four units join a Synoptic saying with a Revelation member. That is the composite of T3.7, which T5.5 weakened at the member level.
@@ -407,6 +438,14 @@ T7.7. What the account does.
 - Against the independence school, the non-Synoptic half of Thomas is not without sources: 32 of 38 units are supplied, by Revelation (16), Philo (11), John (10), the Septuagint (10) and the letters (8).
 - Against the catchword account of order, the sources give one ordered relation, weak, and it is with Revelation. The catchwords are not tested here: owed.
 
+T7.7a. How thin (the reviews of 11:29).
+- Of the 109 units with a holding row, **12 hold on a single key only**: 15, 30, 49, 54, 57, 59, 68, 82, 92, 103, 105, 110. Several of those keys are phrases of two or more words (γεννητοῖς γυναικῶν, δύο ἢ τρεῖς, μακάριοι οἱ πτωχοί).
+- **97 hold on two or more keys**, or on a 2BK row.
+- **Unit coverage is not compositional coverage.** A holding row does not account for a whole saying. The next version reports both: units with a counterpart, and how much of each saying's configuration, its argument and its transformation, the counterparts account for. Only the second makes the comparison with the rolling corpus meaningful.
+- **The pattern is not the rule.** Twenty-four units join a Synoptic saying with a Revelation member (T7.4). That is the pattern. The composite rule (T3.7) is stricter: a member in Revelation that no one else has. T5 qualified three cases at the member level (their members have homes elsewhere). That does not refute the pattern; what stands against it at those three is the homes.
+
+T7.7b. The residue (the reviews of 11:29). The four unsourced sayings may not be gaps. Thomas 70, "if you bring forth what is in you, what you have will save you", reads as the compositional purpose of the whole book in one sentence. The least sourceable sayings may be the most direct expressions of the composer's own operation. Residue is not evidence of a missing source by default. Test (owed): the residue's vocabulary and purpose set against the operators found elsewhere in Thomas.
+
 T7.8. What it is and is not.
 - It is a total source map, not a total derivation (the distinction of 27 Nov, 15:48). It names suppliers and checks their words. It does not code the operators beyond T3's 34 rows, and it does not weigh any row's direction.
 - One reader made the ledger from the parallels he knows, and many rows are the commentaries' own.
@@ -419,24 +458,62 @@ T7.8. What it is and is not.
   - a single order test across Revelation and the Synoptics;
   - the catchwords.
 
-## T8. Owed, in order
+## T8. The reviews of 11:29, checked
 
-1. Reseal J9, J10 and J18 with the seated spellings and rerun them. Report them as resealed rows, not as the sealed ones.
+The author pasted three reviews of this file without comment. Claim by claim:
+
+**Review A (a summary with three priorities).**
+- Its figures match the file: 16 of 19, 14 at the intended saying; the counts; 34 rows and the operators; 11 of 13 and 37.2 per 100,000; 109 and 111 of 115.
+- One overstatement: "eliminating the need" for DeConick's kernel. The file's claim is that the account does not need it (T7.7). That is the claim kept.
+- Its three priorities are taken into the owed list: the J reseal, Thomas 13, and DeConick with the commentaries.
+
+**Review B (eight fixes).**
+1. T1's state: correct, and written as T1.10. The lexical members of 20:19–29 are checked words, not calls. That is the one point added to the review's sentence.
+2. T3.7's failure stated as failure: correct, and written there and in T3.8. The review says T5 broke the rule "at two of the three". Checked: it broke at all three, since at 3 the poverty has homes everywhere, so the rule's member no longer needs Revelation.
+3. The key defects' effect: correct. B3 is written at T5.7. A6 is written at T5.4, with one relation left on Revelation's side, not counted: merchants, cargo and pearls stand together only at Rev 18:11–12.
+4. The thin rows: counted, 12 single-key and 97 with two or more (T7.7a).
+5. The rule against the pattern: correct (T7.7a).
+6. T6.7's heading: taken.
+7. The standalone's order: taken (T6.8), Philo's room first and the John scene fourth.
+8. Blockers against record: taken (T9, marked). Checked: the six named are the ones without which a claim of the standalone stands on one reader's calls or an unkeyed side.
+
+The review's connection is recorded as its own: the Irenaeus note, the Dead Sea Scrolls note and this file are one method at three stages. It also names the strongest sentence, T7.7's 111 of 115 without a hypothetical layer.
+
+**Review C (the Philonic hermeneutic).** Its figures match `jewish.json` and `composition.json` (11, 10, 9, 8, 6 of 9, 4, 2, 1 of 13; 94.8%; 84.2%).
+- **Recorded as its hypothesis:** Thomas applies a Philonic hermeneutic to materials that include Revelation and the Synoptic sayings. So there are two source functions, the supplier of the material and the supplier of the operation performed on it. This is the step past T5.8. T5.8 placed Revelation's members in Philo's room. The review proposes that the room is also the means of the moving.
+- **Thomas 13 and 28 tested together.** The opposition of good and bad drunkenness is the operator to test, not the spring alone. Revelation's drunkenness is all Babylon's (17:2, 6; 18:3): checked, and it agrees with T5.9. Taken into the owed list.
+- **The rich who reign:** the review's table is taken into T7.6 as the lead locus. Its directional instrument (fewest imported premises, local motivation) is taken into the owed list.
+- **Unit and compositional coverage:** taken (T7.7a).
+- **John's 19 rows:** correct. Calling them supplies imported an order that T1 disputes, so they are now unassigned among four relations, and the rows are themselves a directionality test (T7.6).
+- **DeConick:** the review's comparison is recorded. The rolling corpus has a kernel, accretions, interiorization after failure, and development across stages. The extant-source account has Revelation, compositional transformation, Philonic reinterpretation of the visionary, and a single literary undertaking. Its proposed test, which Revelation configurations remain in the sayings DeConick assigns to accretions, is taken.
+- **The architecture, recorded as the review's and marked hypothesized:** Philo and the Jewish books; then Revelation, the visionary realization; then Matthew, which narrativizes; Thomas, which interiorizes; and John, which embodies and reverses. The arrows are not dates. This agrees with the architecture of the review of 10:54 (T4).
+- **The residue:** 70 as the composer's own operation, taken (T7.7b).
+- The review says it read the file through to the end and ran no scripts. It asks nothing that could not be checked here.
+
+## T9. Owed, in order
+
+Items marked **[blocker]** must be done before deposit (review B, 8). The rest are the research record.
+
+1. **[blocker]** Reseal J9, J10 and J18 with the seated spellings and rerun them. Report them as resealed rows, not as the sealed ones.
 2. Done in T2 for John's speeches. Still owed: a non-pairing control book, named at the same rate, and blind reversal typing of the baseline and the controls.
-3. A second reader's sealed Thomas lists, for both Revelation and John. This is the forking-paths problem of 4.22.1.
+3. **[blocker]** A second reader's sealed Thomas lists, for both Revelation and John. This is the forking-paths problem of 4.22.1.
 4. John 20 read through with Revelation 5 (the weeping, none found worthy, "do not weep", the one standing; runs.json "the seer's part given to Mary and to Thomas"). Mary's half of the scene against Thomas 114 and 21.
 5. The generating law for Thomas over all seven letters, starting with Laodicea.
 6. Matthew 13 with Thomas as a layer.
-7. A full map of the 114 sayings by the seated Coptic, read in order, each with Revelation, John and the Synoptics or none. That map is the body of the standalone.
+7. **[blocker]** A full map of the 114 sayings by the seated Coptic, read in order, each with Revelation, John and the Synoptics or none. That map is the body of the standalone.
 8. The composite rule over every Synoptic-shared saying of Thomas, with members sealed as words and absences checked against all of Revelation (T3.7, T3.9). Saying 16 resealed with οἶκος.
 9. Sardis and Laodicea as the reverse horn (T3.5 b). The whole letter to Laodicea against Thomas 3, 37, 81 and 108 as one distributed configuration, and Sardis against 11, with the letters' own anchors (the local references) set against what the sayings lack. The alternative to test beside it: Revelation answering a position Thomas later attests, without the book.
 10. R3 resealed inside regions: the letters, the throne, the close.
 11. Proposition 3 (T3.5) widened past the New Testament: done in T5 (A). Still owed: 1 Enoch (Greek fragments, if seated) and the Hermetica (a readable seat).
-12. A second reader, blind, to type KEEP and INVERT over the baseline, the controls and the Thomas scenes, and to name the purpose unprompted.
-13. Thomas 13 as a Revelation–Philo composite (T5.9), with a sealed key; then the composite rule run over every T3 row with Philo as the second source.
+12. **[blocker]** A second reader, blind, to type KEEP and INVERT over the baseline, the controls and the Thomas scenes, and to name the purpose unprompted.
+13. Thomas 13 and 28 together as a Revelation–Philo composite (T5.9, T8 C): the good and the bad drunkenness as one operator, with a sealed key; then the composite rule run over every T3 row with Philo as the second source.
 14. 1QS 7:12–14 against Thomas 37 as an INVERT, typed by the second reader of item 12.
 15. The Philonic map: the 114 sayings typed for Philo's configurations, to see whether the room of T5.8 is the whole of Thomas outside its Revelation and Synoptic rows.
-16. DeConick's kernel sayings set against the T3 rows (T6.3).
-17. The commentaries' parallels for 37 and 51 checked before the standalone claims the Revelation link is unnoticed (T6.9).
-18. The composition (T7): operators over all 204 rows (170 and the 34 of 2BK) on the one scheme; a blind second reader; the seat segmented by saying and the Thomas side keyed; one order test across Revelation and the Synoptics; the catchword account tested against the source order.
-19. 1 Cor 4:8 with Rev 3:17, 21 and Thomas 81 and 110 as one configuration: the rich who reign, mocked, rebuked and claimed.
+16. DeConick's kernel sayings set against the T3 rows (T6.3), and which Revelation configurations remain in the sayings she assigns to accretions (T8 C).
+17. **[blocker]** The commentaries' parallels for 37 and 51 checked before the standalone claims the Revelation link is unnoticed (T6.9).
+18. **[blocker]** The composition (T7): operators over all 204 rows (170 and the 34 of 2BK) on the one scheme; a blind second reader; the seat segmented by saying and the Thomas side keyed; one order test across Revelation and the Synoptics; the catchword account tested against the source order.
+19. 1 Cor 4:8 with Rev 3:17, 21 and Thomas 81 and 110 as one configuration (T7.6). Direction by local motivation: which formulation needs the fewest imported premises.
+20. John's 19 rows in T7 as a directionality test: one operation or several clusters (T7.6).
+21. Compositional coverage beside unit coverage (T7.7a).
+22. The residue (70, 74, 97, 102) against the operators elsewhere in Thomas (T7.7b).
+23. The Philonic hermeneutic (T8 C): whether Philo's operations, not only his configurations, account for Thomas's transformations of the Revelation and Synoptic rows.
