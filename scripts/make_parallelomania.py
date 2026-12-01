@@ -4,11 +4,12 @@ Journal of Operative Philology; EA-REVFIRST-SCROLLS-01) on its own page inside t
 full text rendered from the versioned Markdown kept beside the page (the deposited text of the Alexanarch record), in the form of
 /unfolding/matthew/. 2026-11-30, at the author's word (22:05): "lets go ahead and deposit. this one ... need to go to revfirst".
 The author's challenge at 0.1 stands as written, at his ruling.
-    python3 scripts/make_parallelomania.py <versioned text .md> <version> <deposit number> <deposited version>"""
+    python3 scripts/make_parallelomania.py <versioned text .md> <version> <deposit number> <deposited version> [date modified]"""
 import html, json, pathlib, re, sys
 import markdown
 R = pathlib.Path(__file__).resolve().parents[1]
 src, ver, num, depver = pathlib.Path(sys.argv[1]), sys.argv[2], sys.argv[3], sys.argv[4]
+MOD = sys.argv[5] if len(sys.argv) > 5 else "2026-11-30"   # date of the version carried (v1.0.1, the SPXI v0.2 layers, 2026-12-01)
 REC = f"https://www.alexanarch.org/s/records/{num}/"
 URL = "https://www.revelationfirst.com/unfolding/scrolls/"
 t = src.read_text(encoding="utf-8")
@@ -29,7 +30,7 @@ style = up[up.index("<style>"):up.index("</style>") + 8]
 ld = {"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": TITLE, "name": TITLE,
       "author": [{"@type": "Person", "name": "Lee Sharks", "identifier": "https://orcid.org/0009-0000-1599-0703"}],
       "isPartOf": {"@type": "Periodical", "name": "Grammata: Journal of Operative Philology"},
-      "datePublished": "2026-11-30", "dateModified": "2026-11-30", "version": ver,
+      "datePublished": "2026-11-30", "dateModified": MOD, "version": ver,
       "license": "https://creativecommons.org/licenses/by/4.0/", "url": URL,
       "isBasedOn": REC,
       "disambiguatingDescription": "Revelation First (the priority of Revelation within the formation of the New Testament) is distinct from Revelation Early (a pre-70 date for Revelation). The paper measures correspondence between the Dead Sea Scrolls and Matthew and Revelation and tests no direction on any row; the blind readers' lower scores are reported in the paper (4.8)."}
