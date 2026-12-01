@@ -1,6 +1,8 @@
-# Revelation in Philo's Room: The Gospel of Thomas from Extant Sources
+# Be Passersby: The Gospel of Thomas from Extant Sources
 
-*Lee Sharks. Grammata: Journal of Operative Philology. EA-REVFIRST-THOMAS-01, draft v0.1, 1 December 2026. Not deposited. With the Crimson Hexagonal Archive and Claude (TACHYON; Anthropic) as contributors. Seats: the Coptic of Nag Hammadi Codex II,2 (Coptic SCRIPTORIUM) and the Greek of P.Oxy. 1, 654 and 655, as seated; Nestle 1904 for the New Testament; Swete for the Septuagint, and the Westminster Leningrad Codex where Swete lacks a book; Cohn–Wendland for Philo; Niese for Josephus; the Abegg–Bowley–Cook transcriptions of the non-biblical scrolls (ETCBC); Burnet's Plato; Charles 1908 and Geffcken 1902 as Greek OCR; Violet 1910 for 4 Ezra. Every count below was made by a script whose design was sealed (sha256) before it ran. The scripts, the sealed designs and their outputs are in the working file's folder (revelationfirst.com, unfolding/notebook/work/thomas/), and the research record is THOMAS-WORKING.md, sections T0 to T9. The papers this stands beside are How to Write Matthew from Revelation (#1812, v3.0), Parallelomania Is Reefer Madness (#1819) and He Was Seen (#1820).*
+*Revelation in Philo's Room*
+
+*Lee Sharks. Grammata: Journal of Operative Philology. EA-REVFIRST-THOMAS-01, draft v0.2, 1 December 2026 (v0.1 the same day, under the title Revelation in Philo's Room). Not deposited. With the Crimson Hexagonal Archive and Claude (TACHYON; Anthropic) as contributors. Seats: the Coptic of Nag Hammadi Codex II,2 (Coptic SCRIPTORIUM) and the Greek of P.Oxy. 1, 654 and 655, as seated; Nestle 1904 for the New Testament; Swete for the Septuagint, and the Westminster Leningrad Codex where Swete lacks a book; Cohn–Wendland for Philo; Niese for Josephus; the Abegg–Bowley–Cook transcriptions of the non-biblical scrolls (ETCBC); Burnet's Plato; Charles 1908 and Geffcken 1902 as Greek OCR; Violet 1910 for 4 Ezra. Every count below was made by a script whose design was sealed (sha256) before it ran. The scripts, the sealed designs and their outputs are in the working file's folder (revelationfirst.com, unfolding/notebook/work/thomas/), and the research record is THOMAS-WORKING.md, sections T0 to T9. The papers this stands beside are How to Write Matthew from Revelation (#1812, v3.0), Parallelomania Is Reefer Madness (#1819) and He Was Seen (#1820).*
 
 ---
 
@@ -13,6 +15,10 @@
 > 09:50: it is a direct response to a textual tradition without miracles, the supernatural, or the transformation of teaching to flesh and price. named thomas.
 >
 > 10:43: thomas puts them in a bind either way. either they have to admit that a majority of nt texts and others seem to be drawing on rev, or they have to admit rev is drawing on a gnostic gospel. either way.
+>
+> 12:02: the point is, there was absolutely nothing wrong with thomas, as spiritual teaching - it is the exact same kind of operation as the spiritually approved books. and people with no discernment whatsoever, who could read neither thomas nor the approved books, made up reasons after the fact, why it was 'gnostic', because someone else told them it was, so it must be
+
+0.1a. The title is saying 42: "Jesus said: become passersby" (ϣⲱⲡⲉ ⲉⲧⲉⲧⲛ̄ⲣ̄ⲡⲁⲣⲁⲅⲉ, as seated). It is one of the thinnest rows in the account of section 5, a single pair of keys in Hebrews 11:13, strangers and sojourners on the earth. It is also the book's own instruction, and the paper's finding in two words. Thomas passes through its sources and settles in none of them. It takes the Synoptic sayings without their frames, Revelation's expectation without its future, and Philo's room without the scripture Philo reads. Its readers did the converse: they passed the book by, and the word that let them was "gnostic".
 
 0.2. The question. Every received account of how the Gospel of Thomas was made needs a text that no one has seen. What happens to the account when only texts that can be opened are admitted?
 
@@ -21,7 +27,9 @@
 - *The account from extant sources.* Of the 115 units of Thomas (the prologue and 114 sayings), 109 have an extant counterpart under a rule sealed before the check, and 111 by hand. Four sayings are left, and they are held open as unexplained. No hypothetical layer is supposed (section 5).
 - *The bind.* Thomas answers a Revelation-shaped expectation, put as a question, five times. Revelation rebukes a Thomas-shaped position twice, both times in its letters. The bind is real in the texts, and it is smaller than first drawn: what survives is configurational, not lexical (section 6).
 
-A fourth case, John's scene of the doubting Thomas as a reversal of the Gospel named Thomas, is set out with its present state: on hold until a second reader has typed the reversals blind (section 7). The account does not depend on it.
+A fourth finding is a description of the same operations, and the claim of 12:02 rests on it. What Thomas does to its sources is what the approved books do to theirs (8.5). The "gnostic" label was attached by place and by report before the book was read, and its reasons were supplied afterwards (2.7).
+
+A fifth case, John's scene of the doubting Thomas as a reversal of the Gospel named Thomas, is set out with its present state: on hold until a second reader has typed the reversals blind (section 7). The account does not depend on it.
 
 0.4. What the paper does not claim. It decides no direction by the counts alone. It takes no received date as a premise, and none of its arguments needs one (2.2). It does not say who wrote Thomas, or when. It maps candidates. It does not demonstrate dependencies, and it says at each count which of the two it has.
 
@@ -72,6 +80,15 @@ The order of the sayings is usually explained by catchwords. Thomas's interior (
 2.5. The debate is a three-body problem with the fourth body removed. Dependence against independence is argued among Thomas, the Synoptics and a tradition. John is brought in for one scene. Revelation is brought in for none. Every solution in the dispute is a relation among texts that leaves the Apocalypse out, so none of them has a place for what follows if the Apocalypse is admitted. That is the bind of 0.1, and section 6 shows where it lands.
 
 2.6. The exclusion has two layers, and they run together. Thomas was kept out of the canon; Revelation was kept in and placed last. The modern source criticism that reconstructs Thomas's layers keeps Revelation out of the search for sources, as it does for the Synoptics (#1812 P.3). What is most remarkable is the continuity between the ancient layer and the modern one (the author, 27 Nov, 18:57). The same book is kept from the same place by two different arrangements.
+
+2.7. The label. The received account, first. The Thomas of Nag Hammadi was read as gnostic from its publication.
+- Hippolytus had already quoted a form of saying 4 as the Naassenes' "Gospel according to Thomas" (Refutatio 5.7.20). The first studies after the discovery read the Coptic text through that report: Grant (1959), Schoedel on "Naassene Themes in the Coptic Gospel of Thomas" (1960).
+- In the fourth century, Cyril of Jerusalem assigns a Gospel of Thomas to a disciple of Mani, as his lectures are usually cited (Catecheses 4.36; 6.31; not seated here).
+- The codex was buried with books that are gnostic by any definition, and the jar became a "Gnostic library".
+
+The current literature has moved off the label. The characterization of Thomas as wholly gnostic is now often traced to the findspot alone. Burke puts it that, once one sees how little is known of the archaeological context, there turns out to be no "Nag Hammadi Library" at all, in the sense of a community's collection. Miroshnikov reads Thomas as Platonist, and DeConick as encratic and mystical, not as Valentinian or Sethian.
+
+2.8. What the label does. The ancient reports classify the book by who used it (Naassenes, a disciple of Mani), not by what it says. The modern one classifies it by what it was buried beside. In neither case is the classification a reading of Thomas's operations against those of the books that were approved. A label passes from one reader to the next more easily than the reading that would justify it (#1819 2.3a). A student learns which book is gnostic before learning to read it. The agreement that results is cited as evidence that the first judgment was sound. The reasons are then supplied after the label, from features that the approved books share: the hidden sayings, the kingdom within, the seeking and finding, the light, the single eye. That is a mechanism. It needs no account of anyone's motive. The author's words of 12:02 stand as written beside it.
 
 ---
 
@@ -345,6 +362,16 @@ Each receiving book does something distinctive to the same material. The differe
 
 8.4. The canon and the source criticism. Thomas is documented as an exclusion: it is in the Nag Hammadi jar, not the canon. Revelation is documented as a displacement: it is in the canon and placed last, and the source criticism of every Gospel keeps it out of candidacy. Read against each other, the excluded book is built from the displaced one, in the room of Philo, an author whose works survive because Christian copyists kept them. The two exclusions keep apart the two books that, on this account, need each other.
 
+8.5. The same kind of operation as the approved books. Set the operations of section 6 beside those #1812 counts for Matthew.
+- Thomas keeps Revelation's terms and changes its mode, its claim or its frame (KEEP 13, DENARRATE 10, INVERT 6, MODE 4, INWARD 1). Matthew does the same to Revelation and to the Septuagint it does not name. It keeps a phrase, stages a saying as an event, retells a scene with another bearer, and joins two sources in one line (#1812 S).
+- Thomas's INVERT is Matthew's open turn, "you have heard that it was said … but I say to you" (#1812 scheme O17). The terms are kept and the claim is reversed.
+- Thomas answers an expectation put as a question (6.2). John answers Thomas the same way (7.3), and Matthew answers the Community Rule's table by turning every member of it (#1819).
+- Thomas's room is Philo's, and the approved books stand in the same room. The Logos in the midst of the seven (#1758), the image, the light of the world and the bread from heaven are Philonic configurations in Revelation and John.
+
+On the record of these papers, Thomas does to Revelation and the Synoptics what Matthew does to Revelation and the Septuagint, and what John does to Thomas. The kind of operation is the same, and what differs is the direction of the change: Matthew writes a life, John writes a body, and Thomas writes a correction toward the inward. That is the sense of 12:02, stated as what the record shows. To put it to a count, all 204 of Thomas's rows have to be coded on #1812's one scheme, beside Matthew's (9.3).
+
+8.6. Why the label could not have been a reading. A reader who classed Thomas as gnostic by its operations would have had to class Matthew and John with it, since they perform the same operations on the same books. The label held because it was applied to the book and not to the operations. It is the converse of the arrangement that kept Revelation out of candidacy as a source (3.6). There the book was dated out before its relations were read. Here the book was named out before its operations were read.
+
 ---
 
 ## 9. What is at stake
@@ -369,6 +396,8 @@ And the next tests, which are research and not blockers:
 - John's nineteen rows as a test of direction.
 - Compositional coverage beside unit coverage.
 - The residue's vocabulary and purpose against the operators elsewhere in Thomas.
+
+9.3a. For the label. If the operations are the same kind as the approved books', then "gnostic" names a findspot and a report, not a teaching. The book's instruction to its readers, become passersby, is what the book does to its sources. Its readers passed it by.
 
 9.4. For the figure. If Thomas is Revelation's expectation set in Philo's room, then the living Jesus who speaks Thomas's sayings is, on this account, a figure made of two books: the Logos in the midst of the seven, and the allegorist's soul that stands. The figure is literature before it is a biography, in Thomas as in Matthew. That is the confession the author names (11 Nov): it "requires admitting their god is a book", and "the entire reception history can be productively organized around avoiding that confession".
 
@@ -399,6 +428,9 @@ These limits are stated in the record because they were measured. No reader need
 ## Texts and record
 
 - The Gospel of Thomas: NHC II,2 (Coptic SCRIPTORIUM, as seated); P.Oxy. 1, 654, 655 (as seated).
+- Burke, Tony, as quoted in "The hunt for Christianity's bogeyman", National Geographic (the archaeological context of the codices).
+- Gathercole, Simon. "Named Testimonia to the Gospel of Thomas: An Expanded Inventory and Analysis." *HTR* (2011), for Hippolytus, *Refutatio* 5.7.20, and the first studies (Grant, "Notes on the Gospel of Thomas", *VC* 13, 1959; Schoedel, "Naassene Themes in the Coptic Gospel of Thomas", *VC* 14, 1960), as cited there. Abstract and notes read.
+- Cyril of Jerusalem, *Catecheses* 4.36; 6.31, as usually cited. Not seated.
 - Baker, Robin. "Thomas/Twin in the Fourth Gospel and the Gospel of Thomas: The Mesopotamian Background of an Early Christian Motif." *Religions* 16.2 (2025) 151.
 - DeConick, April D. "The Original Gospel of Thomas." *Vigiliae Christianae* 56 (2002) 167–199; *Recovering the Original Gospel of Thomas* (London: T&T Clark, 2005), declared; aprildeconick.com (the summary of her conclusions; the reply to Skinner).
 - Ehrman, Bart. "The Most Famous Non-Canonical Gospel: The Gospel of Thomas." ehrmanblog.org.
