@@ -54,7 +54,7 @@ T1.5. Result.
 | J18 | 60: a Samaritan carrying a lamb to eat it | 1:29, 36 the lamb of God; 4:9 the Samaritan | R | **no** (Nestle spells Σαμαρεῖτις; my key was σαμαριτ) |
 | J19 | 71: I will destroy this house and no one can build it | 2:19–21 destroy this temple, in three days I will raise it; his body | R | yes |
 
-D1 (sealed: 14 or more) held. The count is 16 of 19 by the rule, or 15 at the intended saying. Every row that failed, failed on my keys and not on the relation, so the three would need resealing to count.
+D1 (sealed: 14 or more) held. The count is 16 of 19 by the rule, or 14 at the intended saying: J11 and J14 both hit sayings other than the one named. This was corrected at the review of 10:54 (T4); the earlier figure of 15 had counted J14's hit at 91. Every row that failed, failed on my keys and not on the relation, so the three would need resealing to count.
 
 T1.6. Where the reversals stand. The calls were mine and were made before the check (D2). Every pair that falls in a Thomas scene of John was called R: J1, J3, J4, J5, J6 and J7, all holding. So was every pair that falls on flesh, sign and price: J9, J10, J17, J18 and J19, of which three hold. Among the other eight, only J16 was called R. The pattern in John's Thomas scenes:
 
@@ -68,15 +68,13 @@ T1.6. Where the reversals stand. The calls were mine and were made before the ch
 
 In each the terms are kept and the claim is turned. That is the frame of 4.17.5 with the predicate negated.
 
-T1.7. The composite at John 20:19–29 (D3, sealed). It held.
+T1.7. The composite at John 20:19–29 (D3, sealed). It held as sealed. Corrected at the review of 10:54 (T4): its members are of two kinds, and only one kind is a lexical composite.
 
-- John 20:19–29 has three members of Revelation:
-  - the one standing in the midst (20:19, 26 ~ Rev 5:6);
-  - "my Lord and my God" (20:28 ~ 4:11, "our Lord and God");
-  - "be not faithless but faithful" (20:27 ~ 2:10, γίνου πιστός: the only two places).
-- It has three members of Thomas that Revelation has nowhere: Didymus, the hand together with the side, and the blessing of those who have not seen.
+- **Revelation's members** (lexical, three): the one standing in the midst (20:19, 26 ~ Rev 5:6); "my Lord and my God" (20:28 ~ 4:11, "our Lord and God"); "be not faithless but faithful" (20:27 ~ 2:10, γίνου πιστός; the only two places).
+- **Thomas's members, lexical** (one): the name Didymus, which Revelation has nowhere. "The hand" is not a Thomas member that Revelation lacks: χείρ is in Revelation often. The sealed check paired it with πλευρά, and the side is John's own: Thomas has no side.
+- **Thomas's members, transformational** (two): what no hand has touched (17) turned into the hand put into the side; knowing what is before the face (5) turned into the blessing of those who have not seen. These are not in Thomas as words. They are John's results, and the operator that connects them to Thomas (INVERT) is part of the evidence for them, not a given.
 
-So the scene was put together from both books. Thomas needs Revelation at its own counterpart (28: ἔστην ἐν μέσῳ). John needs Revelation and Thomas. On the conflation rule, the composite is the later, so the order the scene asks for is Revelation, then Thomas, then John. The rule decides direction only where the members cannot be had from one source. Here they cannot: Revelation has no Didymus and no hand in the side, and Thomas has no "be faithful", no Lord-and-God, and no blood.
+So the lexical composite rests on Revelation's three and Thomas's one, and the one is a name, which tradition could carry without the book. The transformational composite is stronger in kind and weaker in proof: it needs the operator shown, and §T1.6's reversals are the showing. Taken together, the scene needs Revelation by its words and Thomas by its words at one point and by its claims at two. That is enough to say John answers both. It is not enough to make the conflation rule decide the order alone. Thomas needs Revelation at its own counterpart (28: ἔστην ἐν μέσῳ). The order Revelation, Thomas, John is what the lexical and transformational evidence together point to; the name alone would not.
 
 T1.8. Specificity, against Skinner (D4, sealed). This prediction failed.
 
@@ -142,6 +140,13 @@ T3.5. R2, who corrects whom. This held.
 - (b) Revelation's quoted positions number eight in the letters and Babylon. Two pair with a Thomas saying on words, as named before the check:
   - 3:1, Sardis: "you have a name that you live, and you are dead", against Thomas 11, "the dead are not alive, and the living will not die";
   - 3:17, Laodicea: "you say: I am rich, I have grown rich, I need nothing", against Thomas 81, "whoever has become rich, let them reign". The answer comes at 3:21: the throne is given to the one who conquers.
+- The review of 10:54 asked for a third proposition, the one with directional force: that Thomas's corrections keep members of Revelation's configuration that distinguish it from other expressions of the same expectation. This was checked across the New Testament (Nestle 1904), not sealed in advance:
+  - 37: garments and shame together stand only at Rev 3:18 and 16:15. The second of these is the coming as a thief, so it is also the appearing.
+  - 18: ἀρχὴ καὶ τέλος stands only at Rev 21:6 and 22:13.
+  - 52: twenty-four stands only in Revelation (4:4, 4:10, 5:8, 11:16, 19:4).
+  - 51: the rest (ἀναπα-) with the dead stands only at Rev 14:13.
+  - 3 does not hold. Kingdom with sea is Matt 13:47, the net, and not Revelation.
+  - So four of the five corrections keep a configuration that, within the New Testament, only Revelation has. The scope is the New Testament: the Septuagint and the other Jewish books are not yet checked (garments and shame, for one, are in Isaiah 47:3 and Nahum 3:5).
 - So it runs five to two. Thomas answers Revelation's expectation as a question put to it five times. Revelation rebukes a position shaped like a Thomas saying twice, both in the letters. That is the author's bind, in the text. The five are the horn on which Thomas draws on Revelation. The two are the horn on which Revelation answers a Thomasine position: a church that says it lives and is rich and needs nothing, told it is dead and poor. The two would make the letters to Sardis and Laodicea the earliest witness to the Thomas position, and Revelation the earliest text to argue with it.
 
 T3.6. R3, order. Spearman's rho, Thomas saying number against Revelation verse order, over the 34 rows: **0.313**. The seal was |rho| < 0.3, so this **failed**, narrowly; t ≈ 1.86 on 32 degrees of freedom, p ≈ 0.07. Thomas runs weakly in Revelation's order. Its early sayings go to Revelation's early chapters more often than chance would have them do. That is not enough to say it was excerpted in sequence, and it is too much to ignore. A test sealed before running would see whether it holds inside the letters and the close.
@@ -154,6 +159,8 @@ T3.7. R4, the composite, the rule that decided John 20, applied to the Synoptic-
 - Saying 32 fails. Matthew's "cannot be hidden" has a counterpart in Revelation after all: the kings hide (6:15–16).
 - Saying 16 fails on my key. "House" as οἰκ- matched οἰκουμένη (3:10; 12:9; 16:14). Revelation has no οἶκος, but that is post hoc and is not counted.
 
+On 32, the review of 10:54 is right that a shared root is not a shared member: Revelation's kings hide themselves (6:15–16), and Matthew's city cannot be hidden. The relational member, the impossibility of concealing a city, is in Revelation nowhere. That is post hoc and not counted, as with 16.
+
 By the rule, then, three sayings of Thomas are later than both Revelation and a Synoptic Gospel (Luke at 3, Mark at 21, Matthew at 76). The rule puts John after Thomas at 20:19–29 (T1.7). The chain the rule allows, where it applies: Revelation, then a Synoptic Gospel, then Thomas at these sayings, then John at the Thomas scene. On the received dating, Thomas taking from the Synoptics is the dependence view of the long dispute. Here it comes with Revelation beside it, and with Revelation before both.
 
 T3.8. What can tell direction from Revelation, as it stands now:
@@ -164,7 +171,23 @@ T3.8. What can tell direction from Revelation, as it stands now:
 
 T3.9. What this is and is not. One reader's calls and lists, checked for their words; the cautions of 4.22.1 stand. The composite rule is the strongest instrument here. It needs members checked as words on every side, with absences checked against the whole of Revelation, as 32 showed. And it needs more rows than five.
 
-## T4. Owed, in order
+## T4. The review of 10:54, checked
+
+The author pasted a review of this file. Claim by claim:
+
+- **J11 and J14 both hit unintended sayings, so 14 at the intended saying, not 15.** Checked: saying 43 spells ⲛⲧⲁⲕ ⲛⲓⲙ, so J14's only hit is 91. Correct; written into T1.5.
+- **The composite at 20:19–29 mixes a lexical member with transformational ones; Thomas has no wounded side.** Checked. Thomas has no side, and Revelation has χείρ in many verses. So the only lexical Thomas member Revelation lacks is Didymus. Correct; T1.7 rewritten.
+- **Saying 32: the active hiding of persons is not the concealment of a city.** Correct as a reading. It is post hoc and not counted; written into T3.7.
+- **The correction instrument needs a third proposition: kept members that distinguish Revelation's configuration.** Run across the New Testament: 4 of 5 hold. Written into T3.5.
+- **The reverse horn: the unit is the whole Laodicean letter against Thomas's distributed configuration (3, 37, 108, and now 81). The alternative is that Revelation answers a position later attested in Thomas without knowing the finished book.** Both taken into the owed list. A position and the book in which it survives are distinct chronological questions.
+- **Distinguish KEEP from INVERT among the baseline speeches, with a second reader typing blind and naming the purpose unprompted, as in the Community Rule run.** Owed; it cannot be done by this reader, who knows the hypothesis.
+- **The review's own proposals, recorded as its own:**
+  - the architecture of three operations: Matthew narrativizes, Thomas denarrates and internalizes, John embodies and reverses. Marked there as proposed, not an established sequence;
+  - the purpose of Thomas's transforms: the conversion of eschatological expectation into present interpretive availability;
+  - the strongest hypothesis: John makes the person named Thomas give up the epistemology of the book named Thomas, as #1819 makes Peter the Community Rule embodied. It is a textual authority made into a character, which is the author's 09:49–09:50 claim given a mechanism.
+- The review says it read the whole file and did not rerun the scripts. It asks nothing that was not checkable here.
+
+## T5. Owed, in order
 
 1. Reseal J9, J10 and J18 with the seated spellings and rerun them. Report them as resealed rows, not as the sealed ones.
 2. Done in T2 for John's speeches. Still owed: a non-pairing control book, named at the same rate, and blind reversal typing of the baseline and the controls.
@@ -174,5 +197,7 @@ T3.9. What this is and is not. One reader's calls and lists, checked for their w
 6. Matthew 13 with Thomas as a layer.
 7. A full map of the 114 sayings by the seated Coptic, read in order, each with Revelation, John and the Synoptics or none. That map is the body of the standalone.
 8. The composite rule over every Synoptic-shared saying of Thomas, with members sealed as words and absences checked against all of Revelation (T3.7, T3.9). Saying 16 resealed with οἶκος.
-9. Sardis and Laodicea as the reverse horn (T3.5 b): Thomas 11 and 81 read against Revelation 3:1–6 and 3:14–22 in full, with the letters' own anchors (the local references) set against what the sayings lack.
+9. Sardis and Laodicea as the reverse horn (T3.5 b). The whole letter to Laodicea against Thomas 3, 37, 81 and 108 as one distributed configuration, and Sardis against 11, with the letters' own anchors (the local references) set against what the sayings lack. The alternative to test beside it: Revelation answering a position Thomas later attests, without the book.
+11. Proposition 3 (T3.5) widened past the New Testament: the Septuagint, Philo, Josephus and the Pseudepigrapha as seated.
+12. A second reader, blind, to type KEEP and INVERT over the baseline, the controls and the Thomas scenes, and to name the purpose unprompted.
 10. R3 resealed inside regions: the letters, the throne, the close.
