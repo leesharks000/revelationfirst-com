@@ -331,7 +331,95 @@ T6.10. Sources reached:
 - P.Oxy. 5575: textandcanon.org (Holmes); The Daily Beast; Religion News Service
 - earlychristianwritings.com, saying 52 (Grant and Freedman on Gärtner)
 
-## T7. Owed, in order
+## T7. An account of Thomas from extant sources (2026-12-01, 11:16)
+
+T7.1. The author, 11:16: "lets build the alternate compositional account of thomas, from the sources".
+
+T7.2. The received accounts first (T6.2). All three need something that no one has seen.
+- **DeConick's rolling corpus:** an apocalyptic Kernel (30–50) and accretions that interiorize it.
+- **The independence school:** a sayings tradition apart from the Synoptics.
+- **The dependence school (Goodacre, Gathercole):** the Synoptics, a remainder left to tradition, and an order explained by catchwords.
+
+T7.3. The account built here admits only extant texts. For each unit (the prologue and 114 sayings) it names the extant places that supply it, checks that the words stand there, and leaves what nothing supplies as residue. The residue is held open as unexplained, since a fusion composition can innovate (27 Nov, 16:41).
+- The design and the whole ledger (170 rows, beside the 34 Revelation rows of 2BK) were sealed before any check: `DESIGN-COMPOSITION.sealed.md`, sha256 55f89a120f39c05d6a67a61f4f3a9a07fa6e5f427fed5fe8dcebdd55b4528a8e. The script `composition.py` reads the ledger out of the sealed file; output `composition.json`.
+- The 34 Revelation rows of 2BK enter as checked on 27 Nov.
+- Declared: the check is on the source side only. The Thomas side is the saying as numbered in the editions, because the seat is not numbered by saying (its 101 label-runs merge several sayings). The ledger is the standard parallels as the reader knows them, plus T5, and several of its rows were seen in T5's run.
+
+T7.4. Result. **All six predictions held.**
+
+| | sealed | result |
+|---|---|---|
+| C1 units with a holding row | ≥ 100 of 115 | **109** |
+| C2 residue | ≤ 15 | **6**: 46, 48, 70, 74, 97, 102 |
+| C3 units with a Synoptic row | ≥ 55 | **77** |
+| C4 non-Synoptic units supplied by another extant source | ≥ 80% | **32 of 38** (84%) |
+| C5 order: rho with Thomas's order | < 0.3 | Matthew **0.053** (38 units), Luke **0.128** (26), Mark **0.048** (23) |
+| C6 units supplied by Philo alone | ≤ 5 | **3**: 49, 87, 112 |
+
+Units by source class (a unit counts once per class): Synoptics 77, Revelation 40, the Septuagint and Hebrew Bible 20, John 19, Philo 16, the letters 13, the Scrolls 2, Plato 1. Synoptics only: 38. Synoptics and Revelation together: 24.
+
+T7.5. The nine rows that failed, read at the seat after the run (post hoc, not counted):
+- Six are key or numbering defects, and the words stand:
+  - 17, Isa 64:3 (Swete numbers it 64:4);
+  - 37, Gen 2:25 (Swete's 3:1);
+  - 46, Matt 11:11 (Nestle spells Ἰωάνου);
+  - 48 and 106, Matt 17:20 (μετάβα, not μετάβηθι);
+  - 111, Isa 34:4 (ἑλιγήσεται);
+  - 53, Jer 4:4 (σκληροκαρδίαν).
+- 23, Deut 32:30: Swete's text has the one who chases a thousand without the two who rout ten thousand. The Hebrew has both (אחד אלף ושנים יניסו רבבה).
+- 95, Exod 22:25: no τόκον, which is my memory's error.
+
+Counted by hand, 46 and 48 leave the residue. **The residue proper is four sayings: 70, 74, 97, 102.**
+- 70: bring forth what is in you.
+- 74: many around the drinking trough, none in the well.
+- 97: the woman whose jar of meal leaked on the road.
+- 102: the dog in the manger, which is Aesop's and not seated here.
+
+T7.6. The account, as the sources give it. Thomas is a sayings book assembled from extant texts, by six moves:
+
+1. **The Synoptic sayings, with their frames stripped and their order dropped** (77 units). No Synoptic order survives: rho 0.05 with Matthew, 0.13 with Luke, 0.05 with Mark. This is the received finding put to a count, and it rules out a running excerpt of any Synoptic Gospel.
+2. **Revelation's furniture, moved to now and inward** (40 units, 16 of them non-Synoptic). It is the only source whose order Thomas weakly keeps (rho 0.31, T3.6, on a different sample of rows: owed, a single run over both). Twenty-four units join a Synoptic saying with a Revelation member. That is the composite of T3.7, which T5.5 weakened at the member level.
+3. **John and the letters at the points where Thomas speaks of itself** (John 19 units, the letters 13):
+   - the living one and the twin (0; John 20:24);
+   - "you will seek me and not find" (38, 59);
+   - the flesh and the spirit (28, 29);
+   - the scriptures that testify (52; John 5:39–40);
+   - circumcision of the heart (53; Rom 2:29);
+   - what eye has not seen (17; 1 Cor 2:9);
+   - the two made one (22, 106; Eph 2:14–15);
+   - and **1 Cor 4:8 at 81 and 110**: "already you are rich, already you reign". Paul mocks the Corinthian position, Revelation rebukes it at Laodicea (3:17, 21), and Thomas 81 states it as its own ("whoever has become rich, let them reign") and then renounces it ("whoever has power, let them renounce it"). The reverse horn of T3.5 b has a third witness, and it is Paul.
+4. **The Septuagint and the wisdom books** (20 units):
+   - Deut 30:12–13 under 3 (not in heaven, not beyond the sea);
+   - Sir 51:26–27 under 90 (the yoke and the rest);
+   - Sir 24:21 under 108, where Wisdom's "those who drink me will thirst again" is turned twice: in Thomas the drinker becomes as the speaker, in John 4:14 the drinker never thirsts;
+   - Isa 34:4 under 111, Revelation's own source for the rolled heaven;
+   - Wis 7 under 18 and 77;
+   - Gen 1–3 under 19, 37, 83–85;
+   - Lev 23:32 under 27;
+   - Bar 3:38 and Job 1:21 under 28;
+   - Eccl 10:9 under 77, the one who splits wood.
+5. **Philo's room** (16 units; T5.8): the image and the light, the naked soul, the body a corpse, the solitary, the knowing of oneself, the sober drunkenness, the mysteries for the initiated, circumcision allegorized, the moulded man and the man after the image. Philo alone supplies only three (49, 87, 112), the solitary and the body-and-soul sayings. Everywhere else Philo stands beside another source, which is the shape the Matthew work ruled for him (27 Nov): Philo through a place another text holds.
+6. **Plato once**: the lion and the human inside (7; Republic 588d–589b).
+
+T7.7. What the account does.
+- It supplies 111 of 115 units from extant texts, counting by hand, or 109 by the sealed rule, without a hypothetical layer.
+- Against DeConick, the apocalyptic material she assigns to a lost Kernel has an extant counterpart, Revelation, and the interiorizing operators of her accretions are what T3 found Thomas doing to Revelation's members.
+- Against the independence school, the non-Synoptic half of Thomas is not without sources: 32 of 38 units are supplied, by Revelation (16), Philo (11), John (10), the Septuagint (10) and the letters (8).
+- Against the catchword account of order, the sources give one ordered relation, weak, and it is with Revelation. The catchwords are not tested here: owed.
+
+T7.8. What it is and is not.
+- It is a total source map, not a total derivation (the distinction of 27 Nov, 15:48). It names suppliers and checks their words. It does not code the operators beyond T3's 34 rows, and it does not weigh any row's direction.
+- One reader made the ledger from the parallels he knows, and many rows are the commentaries' own.
+- Several rows are thin (single keys such as 24's ὁδόν and 82's οὐ μακράν), and they hold by being loose.
+- A unit counts once per source, and so does a rich row. 28 has five sources, and 42 has one key pair in Hebrews.
+- Owed:
+  - the operators over all 204 rows (170 and the 34 of 2BK) on the one scheme (`sources/SCHEME.md`);
+  - a blind second reader;
+  - the Thomas side keyed once the seat is segmented by saying;
+  - a single order test across Revelation and the Synoptics;
+  - the catchwords.
+
+## T8. Owed, in order
 
 1. Reseal J9, J10 and J18 with the seated spellings and rerun them. Report them as resealed rows, not as the sealed ones.
 2. Done in T2 for John's speeches. Still owed: a non-pairing control book, named at the same rate, and blind reversal typing of the baseline and the controls.
@@ -350,3 +438,5 @@ T6.10. Sources reached:
 15. The Philonic map: the 114 sayings typed for Philo's configurations, to see whether the room of T5.8 is the whole of Thomas outside its Revelation and Synoptic rows.
 16. DeConick's kernel sayings set against the T3 rows (T6.3).
 17. The commentaries' parallels for 37 and 51 checked before the standalone claims the Revelation link is unnoticed (T6.9).
+18. The composition (T7): operators over all 204 rows (170 and the 34 of 2BK) on the one scheme; a blind second reader; the seat segmented by saying and the Thomas side keyed; one order test across Revelation and the Synoptics; the catchword account tested against the source order.
+19. 1 Cor 4:8 with Rev 3:17, 21 and Thomas 81 and 110 as one configuration: the rich who reign, mocked, rebuked and claimed.

@@ -1,0 +1,3136 @@
+{
+ "design_sha256": "55f89a120f39c05d6a67a61f4f3a9a07fa6e5f427fed5fe8dcebdd55b4528a8e",
+ "rows": [
+  {
+   "unit": "0",
+   "gist": "the living Jesus; Didymus Judas Thomas wrote",
+   "class": "J",
+   "refs": [
+    "John 20:24"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "1",
+   "gist": "will not taste death",
+   "class": "J",
+   "refs": [
+    "John 8:52"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "1",
+   "gist": "will not taste death",
+   "class": "S",
+   "refs": [
+    "Mark 9:1"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "2",
+   "gist": "seek until finding; reign",
+   "class": "S",
+   "refs": [
+    "Matt 7:7",
+    "Luke 11:9"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "2",
+   "gist": "seeking wisdom leads to a kingdom",
+   "class": "L",
+   "refs": [
+    "Σοφία_Σαλομῶντος 6:17",
+    "Σοφία_Σαλομῶντος 6:20"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "3",
+   "gist": "not in the sky, not in the sea; within you",
+   "class": "S",
+   "refs": [
+    "Luke 17:21"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "3",
+   "gist": "not in heaven, not beyond the sea",
+   "class": "L",
+   "refs": [
+    "Δευτερονόμιον 30:12",
+    "Δευτερονόμιον 30:13"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "3",
+   "gist": "who will go up to heaven",
+   "class": "E",
+   "refs": [
+    "Rom 10:6",
+    "Rom 10:7"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "3",
+   "gist": "know yourselves",
+   "class": "P",
+   "refs": [
+    "De_fuga_et_inventione 46"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "4",
+   "gist": "the first last",
+   "class": "S",
+   "refs": [
+    "Mark 10:31",
+    "Matt 19:30"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "4",
+   "gist": "revealed to infants",
+   "class": "S",
+   "refs": [
+    "Matt 11:25"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "5",
+   "gist": "nothing hidden will not be revealed",
+   "class": "S",
+   "refs": [
+    "Mark 4:22",
+    "Luke 8:17"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "6",
+   "gist": "alms, prayer, fasting",
+   "class": "S",
+   "refs": [
+    "Matt 6:2",
+    "Matt 6:5",
+    "Matt 6:16"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "6",
+   "gist": "what you hate, do to no one",
+   "class": "L",
+   "refs": [
+    "Τωβίτ 4:15"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "7",
+   "gist": "the lion and the human within",
+   "class": "K",
+   "refs": [
+    "Πολιτεία 588d",
+    "Πολιτεία 588e",
+    "Πολιτεία 589b"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "8",
+   "gist": "the net and the fish",
+   "class": "S",
+   "refs": [
+    "Matt 13:47",
+    "Matt 13:48"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "9",
+   "gist": "the sower",
+   "class": "S",
+   "refs": [
+    "Mark 4:3",
+    "Mark 4:4",
+    "Mark 4:8"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "10",
+   "gist": "fire cast on the world",
+   "class": "S",
+   "refs": [
+    "Luke 12:49"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "11",
+   "gist": "heaven will pass away",
+   "class": "S",
+   "refs": [
+    "Mark 13:31"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "12",
+   "gist": "who is the greatest",
+   "class": "S",
+   "refs": [
+    "Mark 9:34"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "12",
+   "gist": "James, a pillar",
+   "class": "E",
+   "refs": [
+    "Gal 2:9"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "13",
+   "gist": "who do you say I am",
+   "class": "S",
+   "refs": [
+    "Mark 8:27",
+    "Mark 8:29"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "13",
+   "gist": "sober drunkenness, divine wine",
+   "class": "P",
+   "refs": [
+    "De_opificio_mundi 71"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "14",
+   "gist": "eat what is set before you",
+   "class": "S",
+   "refs": [
+    "Luke 10:8"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "14",
+   "gist": "what goes into the mouth",
+   "class": "S",
+   "refs": [
+    "Matt 15:11"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "15",
+   "gist": "born of women",
+   "class": "S",
+   "refs": [
+    "Matt 11:11"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "16",
+   "gist": "not peace but division; five in a house",
+   "class": "S",
+   "refs": [
+    "Luke 12:51",
+    "Luke 12:52"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "16",
+   "gist": "father against son",
+   "class": "L",
+   "refs": [
+    "Μιχαίας 7:6"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "17",
+   "gist": "what eye has not seen nor ear heard",
+   "class": "E",
+   "refs": [
+    "1Cor 2:9"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "17",
+   "gist": "eye has not seen",
+   "class": "L",
+   "refs": [
+    "Ἠσαΐας 64:3"
+   ],
+   "refs_missing": [],
+   "keys_missing": [
+    "οφθαλμοι",
+    "ηκουσαμεν"
+   ],
+   "held": false
+  },
+  {
+   "unit": "17",
+   "gist": "what our hands have touched",
+   "class": "J",
+   "refs": [
+    "1John 1:1"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "18",
+   "gist": "the beginning, the end, knowing",
+   "class": "L",
+   "refs": [
+    "Σοφία_Σαλομῶντος 7:17",
+    "Σοφία_Σαλομῶντος 7:18"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "19",
+   "gist": "the tree of life in the garden",
+   "class": "L",
+   "refs": [
+    "Γένεσις 2:9"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "20",
+   "gist": "the mustard seed",
+   "class": "S",
+   "refs": [
+    "Mark 4:31",
+    "Mark 4:32"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "21",
+   "gist": "the thief",
+   "class": "S",
+   "refs": [
+    "Matt 24:43"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "21",
+   "gist": "at once the sickle",
+   "class": "S",
+   "refs": [
+    "Mark 4:29"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "21",
+   "gist": "a sickle in his hand",
+   "class": "D",
+   "refs": [
+    "1Q20 15:10"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "22",
+   "gist": "receiving the kingdom as a child",
+   "class": "S",
+   "refs": [
+    "Mark 10:15"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "22",
+   "gist": "not male and female",
+   "class": "E",
+   "refs": [
+    "Gal 3:28"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "22",
+   "gist": "making the two one",
+   "class": "E",
+   "refs": [
+    "Eph 2:14",
+    "Eph 2:15"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "22",
+   "gist": "neither male nor female, after the image",
+   "class": "P",
+   "refs": [
+    "De_opificio_mundi 134"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "23",
+   "gist": "one shall chase a thousand, two ten thousand",
+   "class": "L",
+   "refs": [
+    "Δευτερονόμιον 32:30"
+   ],
+   "refs_missing": [],
+   "keys_missing": [
+    "μυριαδασ"
+   ],
+   "held": false
+  },
+  {
+   "unit": "23",
+   "gist": "many called, few chosen",
+   "class": "S",
+   "refs": [
+    "Matt 22:14"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "24",
+   "gist": "the lamp of the body; if the light in you is dark",
+   "class": "S",
+   "refs": [
+    "Matt 6:22",
+    "Matt 6:23"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "24",
+   "gist": "show us the way",
+   "class": "J",
+   "refs": [
+    "John 14:5"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "24",
+   "gist": "the sons of light",
+   "class": "D",
+   "refs": [
+    "1QS 3:13"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "25",
+   "gist": "love your neighbour as yourself",
+   "class": "L",
+   "refs": [
+    "Λευϊτικόν 19:18"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "25",
+   "gist": "the apple of the eye",
+   "class": "L",
+   "refs": [
+    "Δευτερονόμιον 32:10"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "26",
+   "gist": "the speck and the beam",
+   "class": "S",
+   "refs": [
+    "Matt 7:3"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "27",
+   "gist": "you shall sabbatize your sabbaths",
+   "class": "L",
+   "refs": [
+    "Λευϊτικόν 23:32"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "28",
+   "gist": "wisdom appeared on earth",
+   "class": "L",
+   "refs": [
+    "Βαρούχ 3:38"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "28",
+   "gist": "naked I came, naked I go",
+   "class": "L",
+   "refs": [
+    "Ἰώβ 1:21"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "28",
+   "gist": "manifested in flesh",
+   "class": "E",
+   "refs": [
+    "1Tim 3:16"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "28",
+   "gist": "the word became flesh",
+   "class": "J",
+   "refs": [
+    "John 1:14"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "28",
+   "gist": "sober and drunk",
+   "class": "P",
+   "refs": [
+    "Legum_allegoriarum_libri_i_iii 82"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "29",
+   "gist": "flesh from flesh, spirit from spirit",
+   "class": "J",
+   "refs": [
+    "John 3:6"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "30",
+   "gist": "where two or three are gathered",
+   "class": "S",
+   "refs": [
+    "Matt 18:20"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "31",
+   "gist": "no prophet in his homeland; physician",
+   "class": "S",
+   "refs": [
+    "Luke 4:23",
+    "Luke 4:24"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "32",
+   "gist": "a city on a mountain",
+   "class": "S",
+   "refs": [
+    "Matt 5:14"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "33",
+   "gist": "preach from the housetops; the lamp",
+   "class": "S",
+   "refs": [
+    "Matt 10:27",
+    "Matt 5:15"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "34",
+   "gist": "the blind leading the blind",
+   "class": "S",
+   "refs": [
+    "Matt 15:14"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "35",
+   "gist": "binding the strong man",
+   "class": "S",
+   "refs": [
+    "Mark 3:27"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "36",
+   "gist": "do not be anxious what you will wear",
+   "class": "S",
+   "refs": [
+    "Matt 6:25"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "37",
+   "gist": "naked and not ashamed",
+   "class": "L",
+   "refs": [
+    "Γένεσις 2:25"
+   ],
+   "refs_missing": [
+    "Γένεσις 2:25"
+   ],
+   "keys_missing": [
+    "γυμνοι",
+    "ησχυνοντο"
+   ],
+   "held": false
+  },
+  {
+   "unit": "37",
+   "gist": "the naked soul",
+   "class": "P",
+   "refs": [
+    "Legum_allegoriarum_libri_i_iii 61"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "38",
+   "gist": "desired to hear",
+   "class": "S",
+   "refs": [
+    "Matt 13:17"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "38",
+   "gist": "you will seek me and not find",
+   "class": "J",
+   "refs": [
+    "John 7:34"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "38",
+   "gist": "they will seek me and not find",
+   "class": "L",
+   "refs": [
+    "Παροιμίαι 1:28"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "39",
+   "gist": "took the key of knowledge",
+   "class": "S",
+   "refs": [
+    "Luke 11:52"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "39",
+   "gist": "wise as serpents",
+   "class": "S",
+   "refs": [
+    "Matt 10:16"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "40",
+   "gist": "every plant not planted will be uprooted",
+   "class": "S",
+   "refs": [
+    "Matt 15:13"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "40",
+   "gist": "the vine",
+   "class": "J",
+   "refs": [
+    "John 15:1",
+    "John 15:6"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "41",
+   "gist": "to whoever has, it will be given",
+   "class": "S",
+   "refs": [
+    "Mark 4:25"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "42",
+   "gist": "strangers and sojourners",
+   "class": "E",
+   "refs": [
+    "Heb 11:13"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "43",
+   "gist": "who are you",
+   "class": "J",
+   "refs": [
+    "John 8:25"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "43",
+   "gist": "the tree known by its fruit",
+   "class": "S",
+   "refs": [
+    "Matt 12:33"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "44",
+   "gist": "blasphemy against the spirit",
+   "class": "S",
+   "refs": [
+    "Mark 3:28",
+    "Mark 3:29"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "45",
+   "gist": "grapes from thorns; good treasure",
+   "class": "S",
+   "refs": [
+    "Luke 6:44",
+    "Luke 6:45"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "46",
+   "gist": "none greater than John",
+   "class": "S",
+   "refs": [
+    "Matt 11:11"
+   ],
+   "refs_missing": [],
+   "keys_missing": [
+    "ιωαννου"
+   ],
+   "held": false
+  },
+  {
+   "unit": "47",
+   "gist": "two masters; new wine, old skins",
+   "class": "S",
+   "refs": [
+    "Matt 6:24",
+    "Mark 2:22"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "47",
+   "gist": "the old is good",
+   "class": "S",
+   "refs": [
+    "Luke 5:39"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "48",
+   "gist": "say to the mountain, move",
+   "class": "S",
+   "refs": [
+    "Matt 18:19",
+    "Matt 17:20"
+   ],
+   "refs_missing": [],
+   "keys_missing": [
+    "μεταβηθι"
+   ],
+   "held": false
+  },
+  {
+   "unit": "49",
+   "gist": "the solitary (μοναχοί)",
+   "class": "P",
+   "refs": [
+    "De_vita_contemplativa 25"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "50",
+   "gist": "whence I came",
+   "class": "J",
+   "refs": [
+    "John 8:14"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "50",
+   "gist": "the image and the light",
+   "class": "P",
+   "refs": [
+    "De_opificio_mundi 31"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "51",
+   "gist": "the hour is coming and now is",
+   "class": "J",
+   "refs": [
+    "John 5:25"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "51",
+   "gist": "the kingdom does not come with observation",
+   "class": "S",
+   "refs": [
+    "Luke 17:20"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "51",
+   "gist": "in the rest of the dead",
+   "class": "L",
+   "refs": [
+    "Ἐκκλησιαστικός 38:23"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "52",
+   "gist": "the scriptures testify of me; you will not come to me",
+   "class": "J",
+   "refs": [
+    "John 5:39",
+    "John 5:40"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "52",
+   "gist": "all the prophets, concerning himself",
+   "class": "S",
+   "refs": [
+    "Luke 24:27"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "53",
+   "gist": "circumcision of the heart, in the spirit",
+   "class": "E",
+   "refs": [
+    "Rom 2:28",
+    "Rom 2:29"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "53",
+   "gist": "circumcise your hearts",
+   "class": "L",
+   "refs": [
+    "Ἱερεμίας 4:4"
+   ],
+   "refs_missing": [],
+   "keys_missing": [
+    "καρδιασ"
+   ],
+   "held": false
+  },
+  {
+   "unit": "53",
+   "gist": "circumcision allegorized",
+   "class": "P",
+   "refs": [
+    "De_specialibus_legibus_lib_i_iv_ 8"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "54",
+   "gist": "blessed the poor",
+   "class": "S",
+   "refs": [
+    "Luke 6:20"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "55",
+   "gist": "hate father and mother; the cross",
+   "class": "S",
+   "refs": [
+    "Luke 14:26",
+    "Luke 14:27"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "56",
+   "gist": "the body a corpse",
+   "class": "P",
+   "refs": [
+    "De_gigantibus 15"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "57",
+   "gist": "the weeds",
+   "class": "S",
+   "refs": [
+    "Matt 13:25",
+    "Matt 13:30"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "58",
+   "gist": "blessed who endures; finds life",
+   "class": "E",
+   "refs": [
+    "Jas 1:12"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "58",
+   "gist": "blessed the persecuted",
+   "class": "S",
+   "refs": [
+    "Matt 5:10"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "59",
+   "gist": "you will seek me and not find; where I go",
+   "class": "J",
+   "refs": [
+    "John 13:33"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "60",
+   "gist": "the lamb of God",
+   "class": "J",
+   "refs": [
+    "John 1:29"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "61",
+   "gist": "two on one bed; one taken",
+   "class": "S",
+   "refs": [
+    "Luke 17:34"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "61",
+   "gist": "all things given me by my Father",
+   "class": "S",
+   "refs": [
+    "Matt 11:27"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "62",
+   "gist": "the mystery given to you",
+   "class": "S",
+   "refs": [
+    "Mark 4:11"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "62",
+   "gist": "left hand, right hand",
+   "class": "S",
+   "refs": [
+    "Matt 6:3"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "62",
+   "gist": "mysteries for the initiated",
+   "class": "P",
+   "refs": [
+    "De_Cherubim 48"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "63",
+   "gist": "the rich fool and his barns",
+   "class": "S",
+   "refs": [
+    "Luke 12:16",
+    "Luke 12:18",
+    "Luke 12:20"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "64",
+   "gist": "the great supper; excuses",
+   "class": "S",
+   "refs": [
+    "Luke 14:16",
+    "Luke 14:18"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "65",
+   "gist": "the tenants",
+   "class": "S",
+   "refs": [
+    "Mark 12:1",
+    "Mark 12:7"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "65",
+   "gist": "the vineyard of the beloved",
+   "class": "L",
+   "refs": [
+    "Ἠσαΐας 5:1"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "66",
+   "gist": "the rejected stone",
+   "class": "S",
+   "refs": [
+    "Mark 12:10"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "66",
+   "gist": "the rejected stone",
+   "class": "L",
+   "refs": [
+    "Ψαλμοί 117:22"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "67",
+   "gist": "gain the world, lose oneself",
+   "class": "S",
+   "refs": [
+    "Luke 9:25"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "67",
+   "gist": "know yourself",
+   "class": "P",
+   "refs": [
+    "De_somniis_lib_i_ii_ 57"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "68",
+   "gist": "blessed when they persecute you",
+   "class": "S",
+   "refs": [
+    "Matt 5:11"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "69",
+   "gist": "blessed the hungry, they will be filled",
+   "class": "S",
+   "refs": [
+    "Luke 6:21"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "71",
+   "gist": "destroy this temple",
+   "class": "J",
+   "refs": [
+    "John 2:19"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "71",
+   "gist": "I will destroy this temple",
+   "class": "S",
+   "refs": [
+    "Mark 14:58"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "72",
+   "gist": "who made me a divider",
+   "class": "S",
+   "refs": [
+    "Luke 12:13",
+    "Luke 12:14"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "73",
+   "gist": "the harvest great, the labourers few",
+   "class": "S",
+   "refs": [
+    "Matt 9:37",
+    "Matt 9:38"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "75",
+   "gist": "the bridegroom and the door",
+   "class": "S",
+   "refs": [
+    "Matt 25:10"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "76",
+   "gist": "the merchant and the pearl",
+   "class": "S",
+   "refs": [
+    "Matt 13:45",
+    "Matt 13:46"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "76",
+   "gist": "where moth does not consume",
+   "class": "S",
+   "refs": [
+    "Matt 6:20"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "77",
+   "gist": "I am the light of the world",
+   "class": "J",
+   "refs": [
+    "John 8:12"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "77",
+   "gist": "wisdom pervades all things",
+   "class": "L",
+   "refs": [
+    "Σοφία_Σαλομῶντος 7:24",
+    "Σοφία_Σαλομῶντος 7:26"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "77",
+   "gist": "the one who splits wood",
+   "class": "L",
+   "refs": [
+    "Eccl 10:9"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "78",
+   "gist": "why did you go out to the desert; a reed; soft clothes",
+   "class": "S",
+   "refs": [
+    "Matt 11:7",
+    "Matt 11:8"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "79",
+   "gist": "blessed the womb; blessed who hear",
+   "class": "S",
+   "refs": [
+    "Luke 11:27",
+    "Luke 11:28"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "79",
+   "gist": "blessed the barren",
+   "class": "S",
+   "refs": [
+    "Luke 23:29"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "80",
+   "gist": "the body a corpse",
+   "class": "P",
+   "refs": [
+    "Legum_allegoriarum_libri_i_iii 108"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "81",
+   "gist": "already rich, already reigning",
+   "class": "E",
+   "refs": [
+    "1Cor 4:8"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "82",
+   "gist": "not far from the kingdom",
+   "class": "S",
+   "refs": [
+    "Mark 12:34"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "83",
+   "gist": "the image of God",
+   "class": "L",
+   "refs": [
+    "Γένεσις 1:27"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "83",
+   "gist": "the image and the light",
+   "class": "P",
+   "refs": [
+    "De_opificio_mundi 31"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "84",
+   "gist": "after our image and likeness",
+   "class": "L",
+   "refs": [
+    "Γένεσις 1:26"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "85",
+   "gist": "Adam from the earth, the breath of life",
+   "class": "L",
+   "refs": [
+    "Γένεσις 2:7"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "85",
+   "gist": "the moulded man and the man after the image",
+   "class": "P",
+   "refs": [
+    "De_opificio_mundi 134"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "85",
+   "gist": "the first Adam",
+   "class": "E",
+   "refs": [
+    "1Cor 15:45"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "86",
+   "gist": "foxes have holes",
+   "class": "S",
+   "refs": [
+    "Matt 8:20"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "87",
+   "gist": "the body a corpse",
+   "class": "P",
+   "refs": [
+    "Legum_allegoriarum_libri_i_iii 69"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "89",
+   "gist": "washing the outside of the cup",
+   "class": "S",
+   "refs": [
+    "Luke 11:39",
+    "Luke 11:40"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "90",
+   "gist": "my yoke easy; rest",
+   "class": "S",
+   "refs": [
+    "Matt 11:29",
+    "Matt 11:30"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "90",
+   "gist": "put your neck under the yoke; I found rest",
+   "class": "L",
+   "refs": [
+    "Ἐκκλησιαστικός 51:26",
+    "Ἐκκλησιαστικός 51:27"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "91",
+   "gist": "the face of the sky",
+   "class": "S",
+   "refs": [
+    "Luke 12:56"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "92",
+   "gist": "seek and you will find",
+   "class": "S",
+   "refs": [
+    "Matt 7:7"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "92",
+   "gist": "what I did not tell you before",
+   "class": "J",
+   "refs": [
+    "John 16:4",
+    "John 16:5"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "93",
+   "gist": "do not give what is holy to dogs",
+   "class": "S",
+   "refs": [
+    "Matt 7:6"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "94",
+   "gist": "knock and it will be opened",
+   "class": "S",
+   "refs": [
+    "Matt 7:8"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "95",
+   "gist": "lend, expecting nothing",
+   "class": "S",
+   "refs": [
+    "Luke 6:34",
+    "Luke 6:35"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "95",
+   "gist": "no interest",
+   "class": "L",
+   "refs": [
+    "Ἔξοδος 22:24"
+   ],
+   "refs_missing": [],
+   "keys_missing": [
+    "τοκον"
+   ],
+   "held": false
+  },
+  {
+   "unit": "96",
+   "gist": "the leaven a woman hid",
+   "class": "S",
+   "refs": [
+    "Matt 13:33"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "99",
+   "gist": "your brothers and mother outside",
+   "class": "S",
+   "refs": [
+    "Mark 3:31",
+    "Mark 3:32",
+    "Mark 3:35"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "100",
+   "gist": "Caesar's coin",
+   "class": "S",
+   "refs": [
+    "Mark 12:16",
+    "Mark 12:17"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "101",
+   "gist": "hate father and mother",
+   "class": "S",
+   "refs": [
+    "Luke 14:26"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "103",
+   "gist": "where the thief comes",
+   "class": "S",
+   "refs": [
+    "Matt 24:43"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "104",
+   "gist": "the bridegroom taken; then they will fast",
+   "class": "S",
+   "refs": [
+    "Mark 2:19",
+    "Mark 2:20"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "105",
+   "gist": "we were not born of fornication",
+   "class": "J",
+   "refs": [
+    "John 8:41"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "106",
+   "gist": "the two one; the sons of man",
+   "class": "E",
+   "refs": [
+    "Eph 2:15"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "106",
+   "gist": "move, mountain",
+   "class": "S",
+   "refs": [
+    "Matt 17:20"
+   ],
+   "refs_missing": [],
+   "keys_missing": [
+    "μεταβηθι"
+   ],
+   "held": false
+  },
+  {
+   "unit": "107",
+   "gist": "the shepherd and the hundred sheep",
+   "class": "S",
+   "refs": [
+    "Matt 18:12",
+    "Matt 18:13"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "107",
+   "gist": "I will seek the lost",
+   "class": "L",
+   "refs": [
+    "Ἰεζεκιήλ 34:16"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "108",
+   "gist": "whoever drinks of the water I give",
+   "class": "J",
+   "refs": [
+    "John 4:14"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "108",
+   "gist": "those who drink me will thirst again",
+   "class": "L",
+   "refs": [
+    "Ἐκκλησιαστικός 24:21"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "109",
+   "gist": "treasure hidden in a field",
+   "class": "S",
+   "refs": [
+    "Matt 13:44"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "110",
+   "gist": "sell what you have",
+   "class": "S",
+   "refs": [
+    "Mark 10:21"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "110",
+   "gist": "already rich",
+   "class": "E",
+   "refs": [
+    "1Cor 4:8"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "111",
+   "gist": "the heaven rolled up like a scroll",
+   "class": "L",
+   "refs": [
+    "Ἠσαΐας 34:4"
+   ],
+   "refs_missing": [],
+   "keys_missing": [
+    "ειλιγησεται"
+   ],
+   "held": false
+  },
+  {
+   "unit": "111",
+   "gist": "of whom the world was not worthy",
+   "class": "E",
+   "refs": [
+    "Heb 11:38"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "112",
+   "gist": "flesh and soul",
+   "class": "P",
+   "refs": [
+    "Legum_allegoriarum_libri_i_iii 108"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "113",
+   "gist": "the kingdom does not come with observation; here, there",
+   "class": "S",
+   "refs": [
+    "Luke 17:20",
+    "Luke 17:21"
+   ],
+   "refs_missing": [],
+   "keys_missing": [],
+   "held": true
+  },
+  {
+   "unit": "0",
+   "gist": "2BK row",
+   "class": "R",
+   "refs": [],
+   "held": true,
+   "from": "bm.py, 27 Nov"
+  },
+  {
+   "unit": "2",
+   "gist": "2BK row",
+   "class": "R",
+   "refs": [],
+   "held": true,
+   "from": "bm.py, 27 Nov"
+  },
+  {
+   "unit": "3",
+   "gist": "2BK row",
+   "class": "R",
+   "refs": [],
+   "held": true,
+   "from": "bm.py, 27 Nov"
+  },
+  {
+   "unit": "4",
+   "gist": "2BK row",
+   "class": "R",
+   "refs": [],
+   "held": true,
+   "from": "bm.py, 27 Nov"
+  },
+  {
+   "unit": "8",
+   "gist": "2BK row",
+   "class": "R",
+   "refs": [],
+   "held": true,
+   "from": "bm.py, 27 Nov"
+  },
+  {
+   "unit": "21",
+   "gist": "2BK row",
+   "class": "R",
+   "refs": [],
+   "held": true,
+   "from": "bm.py, 27 Nov"
+  },
+  {
+   "unit": "24",
+   "gist": "2BK row",
+   "class": "R",
+   "refs": [],
+   "held": true,
+   "from": "bm.py, 27 Nov"
+  },
+  {
+   "unit": "63",
+   "gist": "2BK row",
+   "class": "R",
+   "refs": [],
+   "held": true,
+   "from": "bm.py, 27 Nov"
+  },
+  {
+   "unit": "65",
+   "gist": "2BK row",
+   "class": "R",
+   "refs": [],
+   "held": true,
+   "from": "bm.py, 27 Nov"
+  },
+  {
+   "unit": "96",
+   "gist": "2BK row",
+   "class": "R",
+   "refs": [],
+   "held": true,
+   "from": "bm.py, 27 Nov"
+  },
+  {
+   "unit": "10",
+   "gist": "2BK row",
+   "class": "R",
+   "refs": [],
+   "held": true,
+   "from": "bm.py, 27 Nov"
+  },
+  {
+   "unit": "11",
+   "gist": "2BK row",
+   "class": "R",
+   "refs": [],
+   "held": true,
+   "from": "bm.py, 27 Nov"
+  },
+  {
+   "unit": "13",
+   "gist": "2BK row",
+   "class": "R",
+   "refs": [],
+   "held": true,
+   "from": "bm.py, 27 Nov"
+  },
+  {
+   "unit": "16",
+   "gist": "2BK row",
+   "class": "R",
+   "refs": [],
+   "held": true,
+   "from": "bm.py, 27 Nov"
+  },
+  {
+   "unit": "18",
+   "gist": "2BK row",
+   "class": "R",
+   "refs": [],
+   "held": true,
+   "from": "bm.py, 27 Nov"
+  },
+  {
+   "unit": "19",
+   "gist": "2BK row",
+   "class": "R",
+   "refs": [],
+   "held": true,
+   "from": "bm.py, 27 Nov"
+  },
+  {
+   "unit": "23",
+   "gist": "2BK row",
+   "class": "R",
+   "refs": [],
+   "held": true,
+   "from": "bm.py, 27 Nov"
+  },
+  {
+   "unit": "28",
+   "gist": "2BK row",
+   "class": "R",
+   "refs": [],
+   "held": true,
+   "from": "bm.py, 27 Nov"
+  },
+  {
+   "unit": "32",
+   "gist": "2BK row",
+   "class": "R",
+   "refs": [],
+   "held": true,
+   "from": "bm.py, 27 Nov"
+  },
+  {
+   "unit": "37",
+   "gist": "2BK row",
+   "class": "R",
+   "refs": [],
+   "held": true,
+   "from": "bm.py, 27 Nov"
+  },
+  {
+   "unit": "51",
+   "gist": "2BK row",
+   "class": "R",
+   "refs": [],
+   "held": true,
+   "from": "bm.py, 27 Nov"
+  },
+  {
+   "unit": "52",
+   "gist": "2BK row",
+   "class": "R",
+   "refs": [],
+   "held": true,
+   "from": "bm.py, 27 Nov"
+  },
+  {
+   "unit": "56",
+   "gist": "2BK row",
+   "class": "R",
+   "refs": [],
+   "held": true,
+   "from": "bm.py, 27 Nov"
+  },
+  {
+   "unit": "80",
+   "gist": "2BK row",
+   "class": "R",
+   "refs": [],
+   "held": true,
+   "from": "bm.py, 27 Nov"
+  },
+  {
+   "unit": "60",
+   "gist": "2BK row",
+   "class": "R",
+   "refs": [],
+   "held": true,
+   "from": "bm.py, 27 Nov"
+  },
+  {
+   "unit": "61",
+   "gist": "2BK row",
+   "class": "R",
+   "refs": [],
+   "held": true,
+   "from": "bm.py, 27 Nov"
+  },
+  {
+   "unit": "62",
+   "gist": "2BK row",
+   "class": "R",
+   "refs": [],
+   "held": true,
+   "from": "bm.py, 27 Nov"
+  },
+  {
+   "unit": "64",
+   "gist": "2BK row",
+   "class": "R",
+   "refs": [],
+   "held": true,
+   "from": "bm.py, 27 Nov"
+  },
+  {
+   "unit": "75",
+   "gist": "2BK row",
+   "class": "R",
+   "refs": [],
+   "held": true,
+   "from": "bm.py, 27 Nov"
+  },
+  {
+   "unit": "76",
+   "gist": "2BK row",
+   "class": "R",
+   "refs": [],
+   "held": true,
+   "from": "bm.py, 27 Nov"
+  },
+  {
+   "unit": "77",
+   "gist": "2BK row",
+   "class": "R",
+   "refs": [],
+   "held": true,
+   "from": "bm.py, 27 Nov"
+  },
+  {
+   "unit": "83",
+   "gist": "2BK row",
+   "class": "R",
+   "refs": [],
+   "held": true,
+   "from": "bm.py, 27 Nov"
+  },
+  {
+   "unit": "84",
+   "gist": "2BK row",
+   "class": "R",
+   "refs": [],
+   "held": true,
+   "from": "bm.py, 27 Nov"
+  },
+  {
+   "unit": "88",
+   "gist": "2BK row",
+   "class": "R",
+   "refs": [],
+   "held": true,
+   "from": "bm.py, 27 Nov"
+  },
+  {
+   "unit": "93",
+   "gist": "2BK row",
+   "class": "R",
+   "refs": [],
+   "held": true,
+   "from": "bm.py, 27 Nov"
+  },
+  {
+   "unit": "98",
+   "gist": "2BK row",
+   "class": "R",
+   "refs": [],
+   "held": true,
+   "from": "bm.py, 27 Nov"
+  },
+  {
+   "unit": "104",
+   "gist": "2BK row",
+   "class": "R",
+   "refs": [],
+   "held": true,
+   "from": "bm.py, 27 Nov"
+  },
+  {
+   "unit": "108",
+   "gist": "2BK row",
+   "class": "R",
+   "refs": [],
+   "held": true,
+   "from": "bm.py, 27 Nov"
+  },
+  {
+   "unit": "111",
+   "gist": "2BK row",
+   "class": "R",
+   "refs": [],
+   "held": true,
+   "from": "bm.py, 27 Nov"
+  },
+  {
+   "unit": "114",
+   "gist": "2BK row",
+   "class": "R",
+   "refs": [],
+   "held": true,
+   "from": "bm.py, 27 Nov"
+  }
+ ],
+ "by_unit": {
+  "0": {
+   "J": [
+    "the living Jesus; Didymus Judas Thomas wrote"
+   ],
+   "R": [
+    "2BK row"
+   ]
+  },
+  "1": {
+   "J": [
+    "will not taste death"
+   ],
+   "S": [
+    "will not taste death"
+   ]
+  },
+  "2": {
+   "S": [
+    "seek until finding; reign"
+   ],
+   "L": [
+    "seeking wisdom leads to a kingdom"
+   ],
+   "R": [
+    "2BK row"
+   ]
+  },
+  "3": {
+   "S": [
+    "not in the sky, not in the sea; within you"
+   ],
+   "L": [
+    "not in heaven, not beyond the sea"
+   ],
+   "E": [
+    "who will go up to heaven"
+   ],
+   "P": [
+    "know yourselves"
+   ],
+   "R": [
+    "2BK row"
+   ]
+  },
+  "4": {
+   "S": [
+    "the first last",
+    "revealed to infants"
+   ],
+   "R": [
+    "2BK row"
+   ]
+  },
+  "5": {
+   "S": [
+    "nothing hidden will not be revealed"
+   ]
+  },
+  "6": {
+   "S": [
+    "alms, prayer, fasting"
+   ],
+   "L": [
+    "what you hate, do to no one"
+   ]
+  },
+  "7": {
+   "K": [
+    "the lion and the human within"
+   ]
+  },
+  "8": {
+   "S": [
+    "the net and the fish"
+   ],
+   "R": [
+    "2BK row"
+   ]
+  },
+  "9": {
+   "S": [
+    "the sower"
+   ]
+  },
+  "10": {
+   "S": [
+    "fire cast on the world"
+   ],
+   "R": [
+    "2BK row"
+   ]
+  },
+  "11": {
+   "S": [
+    "heaven will pass away"
+   ],
+   "R": [
+    "2BK row"
+   ]
+  },
+  "12": {
+   "S": [
+    "who is the greatest"
+   ],
+   "E": [
+    "James, a pillar"
+   ]
+  },
+  "13": {
+   "S": [
+    "who do you say I am"
+   ],
+   "P": [
+    "sober drunkenness, divine wine"
+   ],
+   "R": [
+    "2BK row"
+   ]
+  },
+  "14": {
+   "S": [
+    "eat what is set before you",
+    "what goes into the mouth"
+   ]
+  },
+  "15": {
+   "S": [
+    "born of women"
+   ]
+  },
+  "16": {
+   "S": [
+    "not peace but division; five in a house"
+   ],
+   "L": [
+    "father against son"
+   ],
+   "R": [
+    "2BK row"
+   ]
+  },
+  "17": {
+   "E": [
+    "what eye has not seen nor ear heard"
+   ],
+   "J": [
+    "what our hands have touched"
+   ]
+  },
+  "18": {
+   "L": [
+    "the beginning, the end, knowing"
+   ],
+   "R": [
+    "2BK row"
+   ]
+  },
+  "19": {
+   "L": [
+    "the tree of life in the garden"
+   ],
+   "R": [
+    "2BK row"
+   ]
+  },
+  "20": {
+   "S": [
+    "the mustard seed"
+   ]
+  },
+  "21": {
+   "S": [
+    "the thief",
+    "at once the sickle"
+   ],
+   "D": [
+    "a sickle in his hand"
+   ],
+   "R": [
+    "2BK row"
+   ]
+  },
+  "22": {
+   "S": [
+    "receiving the kingdom as a child"
+   ],
+   "E": [
+    "not male and female",
+    "making the two one"
+   ],
+   "P": [
+    "neither male nor female, after the image"
+   ]
+  },
+  "23": {
+   "S": [
+    "many called, few chosen"
+   ],
+   "R": [
+    "2BK row"
+   ]
+  },
+  "24": {
+   "S": [
+    "the lamp of the body; if the light in you is dark"
+   ],
+   "J": [
+    "show us the way"
+   ],
+   "D": [
+    "the sons of light"
+   ],
+   "R": [
+    "2BK row"
+   ]
+  },
+  "25": {
+   "L": [
+    "love your neighbour as yourself",
+    "the apple of the eye"
+   ]
+  },
+  "26": {
+   "S": [
+    "the speck and the beam"
+   ]
+  },
+  "27": {
+   "L": [
+    "you shall sabbatize your sabbaths"
+   ]
+  },
+  "28": {
+   "L": [
+    "wisdom appeared on earth",
+    "naked I came, naked I go"
+   ],
+   "E": [
+    "manifested in flesh"
+   ],
+   "J": [
+    "the word became flesh"
+   ],
+   "P": [
+    "sober and drunk"
+   ],
+   "R": [
+    "2BK row"
+   ]
+  },
+  "29": {
+   "J": [
+    "flesh from flesh, spirit from spirit"
+   ]
+  },
+  "30": {
+   "S": [
+    "where two or three are gathered"
+   ]
+  },
+  "31": {
+   "S": [
+    "no prophet in his homeland; physician"
+   ]
+  },
+  "32": {
+   "S": [
+    "a city on a mountain"
+   ],
+   "R": [
+    "2BK row"
+   ]
+  },
+  "33": {
+   "S": [
+    "preach from the housetops; the lamp"
+   ]
+  },
+  "34": {
+   "S": [
+    "the blind leading the blind"
+   ]
+  },
+  "35": {
+   "S": [
+    "binding the strong man"
+   ]
+  },
+  "36": {
+   "S": [
+    "do not be anxious what you will wear"
+   ]
+  },
+  "37": {
+   "P": [
+    "the naked soul"
+   ],
+   "R": [
+    "2BK row"
+   ]
+  },
+  "38": {
+   "S": [
+    "desired to hear"
+   ],
+   "J": [
+    "you will seek me and not find"
+   ],
+   "L": [
+    "they will seek me and not find"
+   ]
+  },
+  "39": {
+   "S": [
+    "took the key of knowledge",
+    "wise as serpents"
+   ]
+  },
+  "40": {
+   "S": [
+    "every plant not planted will be uprooted"
+   ],
+   "J": [
+    "the vine"
+   ]
+  },
+  "41": {
+   "S": [
+    "to whoever has, it will be given"
+   ]
+  },
+  "42": {
+   "E": [
+    "strangers and sojourners"
+   ]
+  },
+  "43": {
+   "J": [
+    "who are you"
+   ],
+   "S": [
+    "the tree known by its fruit"
+   ]
+  },
+  "44": {
+   "S": [
+    "blasphemy against the spirit"
+   ]
+  },
+  "45": {
+   "S": [
+    "grapes from thorns; good treasure"
+   ]
+  },
+  "46": {},
+  "47": {
+   "S": [
+    "two masters; new wine, old skins",
+    "the old is good"
+   ]
+  },
+  "48": {},
+  "49": {
+   "P": [
+    "the solitary (μοναχοί)"
+   ]
+  },
+  "50": {
+   "J": [
+    "whence I came"
+   ],
+   "P": [
+    "the image and the light"
+   ]
+  },
+  "51": {
+   "J": [
+    "the hour is coming and now is"
+   ],
+   "S": [
+    "the kingdom does not come with observation"
+   ],
+   "L": [
+    "in the rest of the dead"
+   ],
+   "R": [
+    "2BK row"
+   ]
+  },
+  "52": {
+   "J": [
+    "the scriptures testify of me; you will not come to me"
+   ],
+   "S": [
+    "all the prophets, concerning himself"
+   ],
+   "R": [
+    "2BK row"
+   ]
+  },
+  "53": {
+   "E": [
+    "circumcision of the heart, in the spirit"
+   ],
+   "P": [
+    "circumcision allegorized"
+   ]
+  },
+  "54": {
+   "S": [
+    "blessed the poor"
+   ]
+  },
+  "55": {
+   "S": [
+    "hate father and mother; the cross"
+   ]
+  },
+  "56": {
+   "P": [
+    "the body a corpse"
+   ],
+   "R": [
+    "2BK row"
+   ]
+  },
+  "57": {
+   "S": [
+    "the weeds"
+   ]
+  },
+  "58": {
+   "E": [
+    "blessed who endures; finds life"
+   ],
+   "S": [
+    "blessed the persecuted"
+   ]
+  },
+  "59": {
+   "J": [
+    "you will seek me and not find; where I go"
+   ]
+  },
+  "60": {
+   "J": [
+    "the lamb of God"
+   ],
+   "R": [
+    "2BK row"
+   ]
+  },
+  "61": {
+   "S": [
+    "two on one bed; one taken",
+    "all things given me by my Father"
+   ],
+   "R": [
+    "2BK row"
+   ]
+  },
+  "62": {
+   "S": [
+    "the mystery given to you",
+    "left hand, right hand"
+   ],
+   "P": [
+    "mysteries for the initiated"
+   ],
+   "R": [
+    "2BK row"
+   ]
+  },
+  "63": {
+   "S": [
+    "the rich fool and his barns"
+   ],
+   "R": [
+    "2BK row"
+   ]
+  },
+  "64": {
+   "S": [
+    "the great supper; excuses"
+   ],
+   "R": [
+    "2BK row"
+   ]
+  },
+  "65": {
+   "S": [
+    "the tenants"
+   ],
+   "L": [
+    "the vineyard of the beloved"
+   ],
+   "R": [
+    "2BK row"
+   ]
+  },
+  "66": {
+   "S": [
+    "the rejected stone"
+   ],
+   "L": [
+    "the rejected stone"
+   ]
+  },
+  "67": {
+   "S": [
+    "gain the world, lose oneself"
+   ],
+   "P": [
+    "know yourself"
+   ]
+  },
+  "68": {
+   "S": [
+    "blessed when they persecute you"
+   ]
+  },
+  "69": {
+   "S": [
+    "blessed the hungry, they will be filled"
+   ]
+  },
+  "70": {},
+  "71": {
+   "J": [
+    "destroy this temple"
+   ],
+   "S": [
+    "I will destroy this temple"
+   ]
+  },
+  "72": {
+   "S": [
+    "who made me a divider"
+   ]
+  },
+  "73": {
+   "S": [
+    "the harvest great, the labourers few"
+   ]
+  },
+  "74": {},
+  "75": {
+   "S": [
+    "the bridegroom and the door"
+   ],
+   "R": [
+    "2BK row"
+   ]
+  },
+  "76": {
+   "S": [
+    "the merchant and the pearl",
+    "where moth does not consume"
+   ],
+   "R": [
+    "2BK row"
+   ]
+  },
+  "77": {
+   "J": [
+    "I am the light of the world"
+   ],
+   "L": [
+    "wisdom pervades all things",
+    "the one who splits wood"
+   ],
+   "R": [
+    "2BK row"
+   ]
+  },
+  "78": {
+   "S": [
+    "why did you go out to the desert; a reed; soft clothes"
+   ]
+  },
+  "79": {
+   "S": [
+    "blessed the womb; blessed who hear",
+    "blessed the barren"
+   ]
+  },
+  "80": {
+   "P": [
+    "the body a corpse"
+   ],
+   "R": [
+    "2BK row"
+   ]
+  },
+  "81": {
+   "E": [
+    "already rich, already reigning"
+   ]
+  },
+  "82": {
+   "S": [
+    "not far from the kingdom"
+   ]
+  },
+  "83": {
+   "L": [
+    "the image of God"
+   ],
+   "P": [
+    "the image and the light"
+   ],
+   "R": [
+    "2BK row"
+   ]
+  },
+  "84": {
+   "L": [
+    "after our image and likeness"
+   ],
+   "R": [
+    "2BK row"
+   ]
+  },
+  "85": {
+   "L": [
+    "Adam from the earth, the breath of life"
+   ],
+   "P": [
+    "the moulded man and the man after the image"
+   ],
+   "E": [
+    "the first Adam"
+   ]
+  },
+  "86": {
+   "S": [
+    "foxes have holes"
+   ]
+  },
+  "87": {
+   "P": [
+    "the body a corpse"
+   ]
+  },
+  "88": {
+   "R": [
+    "2BK row"
+   ]
+  },
+  "89": {
+   "S": [
+    "washing the outside of the cup"
+   ]
+  },
+  "90": {
+   "S": [
+    "my yoke easy; rest"
+   ],
+   "L": [
+    "put your neck under the yoke; I found rest"
+   ]
+  },
+  "91": {
+   "S": [
+    "the face of the sky"
+   ]
+  },
+  "92": {
+   "S": [
+    "seek and you will find"
+   ],
+   "J": [
+    "what I did not tell you before"
+   ]
+  },
+  "93": {
+   "S": [
+    "do not give what is holy to dogs"
+   ],
+   "R": [
+    "2BK row"
+   ]
+  },
+  "94": {
+   "S": [
+    "knock and it will be opened"
+   ]
+  },
+  "95": {
+   "S": [
+    "lend, expecting nothing"
+   ]
+  },
+  "96": {
+   "S": [
+    "the leaven a woman hid"
+   ],
+   "R": [
+    "2BK row"
+   ]
+  },
+  "97": {},
+  "98": {
+   "R": [
+    "2BK row"
+   ]
+  },
+  "99": {
+   "S": [
+    "your brothers and mother outside"
+   ]
+  },
+  "100": {
+   "S": [
+    "Caesar's coin"
+   ]
+  },
+  "101": {
+   "S": [
+    "hate father and mother"
+   ]
+  },
+  "102": {},
+  "103": {
+   "S": [
+    "where the thief comes"
+   ]
+  },
+  "104": {
+   "S": [
+    "the bridegroom taken; then they will fast"
+   ],
+   "R": [
+    "2BK row"
+   ]
+  },
+  "105": {
+   "J": [
+    "we were not born of fornication"
+   ]
+  },
+  "106": {
+   "E": [
+    "the two one; the sons of man"
+   ]
+  },
+  "107": {
+   "S": [
+    "the shepherd and the hundred sheep"
+   ],
+   "L": [
+    "I will seek the lost"
+   ]
+  },
+  "108": {
+   "J": [
+    "whoever drinks of the water I give"
+   ],
+   "L": [
+    "those who drink me will thirst again"
+   ],
+   "R": [
+    "2BK row"
+   ]
+  },
+  "109": {
+   "S": [
+    "treasure hidden in a field"
+   ]
+  },
+  "110": {
+   "S": [
+    "sell what you have"
+   ],
+   "E": [
+    "already rich"
+   ]
+  },
+  "111": {
+   "E": [
+    "of whom the world was not worthy"
+   ],
+   "R": [
+    "2BK row"
+   ]
+  },
+  "112": {
+   "P": [
+    "flesh and soul"
+   ]
+  },
+  "113": {
+   "S": [
+    "the kingdom does not come with observation; here, there"
+   ]
+  },
+  "114": {
+   "R": [
+    "2BK row"
+   ]
+  }
+ },
+ "class_units": {
+  "S": 77,
+  "J": 19,
+  "E": 13,
+  "R": 40,
+  "L": 20,
+  "P": 16,
+  "K": 1,
+  "D": 2
+ },
+ "C1": {
+  "sealed": ">= 100 of 115",
+  "n": 109,
+  "held": true
+ },
+ "C2": {
+  "sealed": "residue <= 15",
+  "residue": [
+   "46",
+   "48",
+   "70",
+   "74",
+   "97",
+   "102"
+  ],
+  "held": true
+ },
+ "C3": {
+  "sealed": ">= 55 with S",
+  "n": 77,
+  "held": true
+ },
+ "C4": {
+  "sealed": ">= 80% of non-S covered",
+  "n": 32,
+  "of": 38,
+  "held": true
+ },
+ "C5": {
+  "sealed": "rho < 0.3 for Matthew and Luke",
+  "order": {
+   "Matt": {
+    "n": 38,
+    "rho": 0.053
+   },
+   "Luke": {
+    "n": 26,
+    "rho": 0.128
+   },
+   "Mark": {
+    "n": 23,
+    "rho": 0.048
+   }
+  },
+  "held": true
+ },
+ "C6": {
+  "sealed": "P only <= 5",
+  "p_only": [
+   "49",
+   "87",
+   "112"
+  ],
+  "held": true
+ }
+}
