@@ -1,0 +1,1860 @@
+{
+ "design_sha256": "bdff01babf085a25934c29624c6380f1538d3ac16f49da3bbd26ca1b225ba7b3",
+ "words": {
+  "LXX": 984596,
+  "Philo": 755145,
+  "Josephus": 469631,
+  "T12P (OCR)": 187864,
+  "Sibyllines (OCR)": 130247,
+  "Scrolls": 262692,
+  "NT without Rev": 127957,
+  "Revelation": 9832
+ },
+ "A": {
+  "rows": {
+   "A1 (37) garment with shame": {
+    "LXX": {
+     "n": 9,
+     "per_100k": 0.91,
+     "first": [
+      "Ἔξοδος 22:26",
+      "Λευϊτικόν 18:11",
+      "Ἐκκλησιαστικός 29:21",
+      "Ἐκκλησιαστικός 42:13",
+      "Ὡσηέ 2:9",
+      "Ἠσαΐας 50:9",
+      "Ἰεζεκιήλ 16:7",
+      "Ἰεζεκιήλ 16:18",
+      "Ἰεζεκιήλ 16:38"
+     ]
+    },
+    "Philo": {
+     "n": 7,
+     "per_100k": 0.93,
+     "first": [
+      "De_somniis_lib_i_ii_ 92",
+      "De_somniis_lib_i_ii_ 100",
+      "De_somniis_lib_i_ii_ 109",
+      "De_somniis_lib_i_ii_ 112",
+      "De_Josepho 52",
+      "De_virtutibus 195",
+      "De_virtutibus 199"
+     ]
+    },
+    "Josephus": {
+     "n": 2,
+     "per_100k": 0.43,
+     "first": [
+      "AJ 4.269",
+      "AJ 19.30"
+     ]
+    },
+    "T12P (OCR)": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "Sibyllines (OCR)": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "Scrolls": {
+     "n": 8,
+     "per_100k": 3.05,
+     "first": [
+      "1QS 7:13",
+      "4Q259 1:12",
+      "4Q261 f5a_c:8",
+      "4Q266 f10ii:11",
+      "4Q270 f7i:3",
+      "4Q524 f1:2",
+      "11Q19 45:8",
+      "11Q20 1:22"
+     ]
+    },
+    "NT without Rev": {
+     "n": 1,
+     "per_100k": 0.78,
+     "first": [
+      "Rom 10:12"
+     ]
+    },
+    "Revelation": {
+     "n": 2,
+     "per_100k": 20.34,
+     "first": [
+      "Rev 3:18",
+      "Rev 16:15"
+     ]
+    }
+   },
+   "A2 (18) beginning and end": {
+    "LXX": {
+     "n": 2,
+     "per_100k": 0.2,
+     "first": [
+      "Σοφία_Σαλομῶντος 7:18",
+      "Ἠσαΐας 19:15"
+     ]
+    },
+    "Philo": {
+     "n": 8,
+     "per_100k": 1.06,
+     "first": [
+      "De_opificio_mundi 82",
+      "Quod_deterius_potiori_insidiari_soleat 88",
+      "De_plantatione 93",
+      "De_migratione_Abrahami 56",
+      "De_vita_Mosis_lib_i_ii_ 181",
+      "De_specialibus_legibus_lib_i_iv_ 38",
+      "De_specialibus_legibus_lib_i_iv_ 157",
+      "De_specialibus_legibus_lib_i_iv_ 29"
+     ]
+    },
+    "Josephus": {
+     "n": 1,
+     "per_100k": 0.21,
+     "first": [
+      "AJ 8.280"
+     ]
+    },
+    "T12P (OCR)": {
+     "n": 2,
+     "per_100k": 1.06,
+     "first": [
+      "T12P l.20088",
+      "T12P l.21619"
+     ]
+    },
+    "Sibyllines (OCR)": {
+     "n": 1,
+     "per_100k": 0.77,
+     "first": [
+      "Sib l.12276"
+     ]
+    },
+    "Scrolls": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "NT without Rev": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "Revelation": {
+     "n": 2,
+     "per_100k": 20.34,
+     "first": [
+      "Rev 21:6",
+      "Rev 22:13"
+     ]
+    }
+   },
+   "A3 (52) twenty-four": {
+    "LXX": {
+     "n": 10,
+     "per_100k": 1.02,
+     "first": [
+      "Ἀριθμοί 7:88",
+      "Ἀριθμοί 25:9",
+      "Βασιλειῶν_Βʹ 21:20",
+      "Βασιλειῶν_Γʹ 15:33",
+      "Παραλειπομένων_Αʹ 20:6",
+      "Παραλειπομένων_Αʹ 23:4",
+      "Παραλειπομένων_Αʹ 27:1",
+      "Παραλειπομένων_Αʹ 27:4",
+      "Ἔσδρας_Βʹ 17:23",
+      "Μακκαβαίων_Βʹ 10:35"
+     ]
+    },
+    "Philo": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "Josephus": {
+     "n": 6,
+     "per_100k": 1.28,
+     "first": [
+      "AJ 3.255",
+      "AJ 7.365",
+      "AJ 10.47",
+      "AJ 20.245",
+      "CA 1.78",
+      "CA 1.89"
+     ]
+    },
+    "T12P (OCR)": {
+     "n": 1,
+     "per_100k": 0.53,
+     "first": [
+      "T12P l.16184"
+     ]
+    },
+    "Sibyllines (OCR)": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "Scrolls": {
+     "n": 4,
+     "per_100k": 1.52,
+     "first": [
+      "4Q321 3:2",
+      "4Q321a 3:5",
+      "4Q321a 5:13",
+      "4Q503 f33ii+35_36:22"
+     ]
+    },
+    "NT without Rev": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "Revelation": {
+     "n": 5,
+     "per_100k": 50.85,
+     "first": [
+      "Rev 4:4",
+      "Rev 4:10",
+      "Rev 5:8",
+      "Rev 11:16",
+      "Rev 19:4"
+     ]
+    }
+   },
+   "A4 (51) rest with the dead": {
+    "LXX": {
+     "n": 13,
+     "per_100k": 1.32,
+     "first": [
+      "Ἔξοδος 31:15",
+      "Ἔξοδος 35:2",
+      "Ῥούθ 1:9",
+      "Ψαλμοί 114:7",
+      "Ἰώβ 2:9d",
+      "Ἰώβ 3:23",
+      "Ἰώβ 4:4",
+      "Σοφία_Σαλομῶντος 4:7",
+      "Ἐκκλησιαστικός 11:19",
+      "Ἐκκλησιαστικός 22:13",
+      "Ἐκκλησιαστικός 38:23",
+      "Ἐκκλησιαστικός 40:5"
+     ]
+    },
+    "Philo": {
+     "n": 8,
+     "per_100k": 1.06,
+     "first": [
+      "Quod_deus_sit_immutabilis 17",
+      "De_fuga_et_inventione 173",
+      "De_somniis_lib_i_ii_ 128",
+      "De_Josepho 179",
+      "De_decalogo 99",
+      "De_specialibus_legibus_lib_i_iv_ 96",
+      "De_specialibus_legibus_lib_i_iv_ 207",
+      "De_praemiis_et_poenis_et_De_exsecratio 157"
+     ]
+    },
+    "Josephus": {
+     "n": 7,
+     "per_100k": 1.49,
+     "first": [
+      "AJ 3.281",
+      "AJ 7.132",
+      "BJ 1.105",
+      "BJ 4.385",
+      "BJ 5.454",
+      "BJ 5.515",
+      "BJ 7.349"
+     ]
+    },
+    "T12P (OCR)": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "Sibyllines (OCR)": {
+     "n": 2,
+     "per_100k": 1.54,
+     "first": [
+      "Sib l.5283",
+      "Sib l.12216"
+     ]
+    },
+    "Scrolls": {
+     "n": 6,
+     "per_100k": 2.28,
+     "first": [
+      "1QpHab 11:6",
+      "1QM 2:9",
+      "1QM 19:9",
+      "1QHa 16:31",
+      "1QHa 17:5",
+      "4Q418 f188:3"
+     ]
+    },
+    "NT without Rev": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "Revelation": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    }
+   },
+   "A5 (21) sickle in hand": {
+    "LXX": {
+     "n": 3,
+     "per_100k": 0.3,
+     "first": [
+      "Δευτερονόμιον 16:9",
+      "Βασιλειῶν_Αʹ 13:20",
+      "Ἱερεμίας 27:16"
+     ]
+    },
+    "Philo": {
+     "n": 1,
+     "per_100k": 0.13,
+     "first": [
+      "De_vita_Mosis_lib_i_ii_ 168"
+     ]
+    },
+    "Josephus": {
+     "n": 1,
+     "per_100k": 0.21,
+     "first": [
+      "BJ 3.95"
+     ]
+    },
+    "T12P (OCR)": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "Sibyllines (OCR)": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "Scrolls": {
+     "n": 4,
+     "per_100k": 1.52,
+     "first": [
+      "1Q20 15:10",
+      "4Q534 f7:4",
+      "4Q536 f2ii:12",
+      "4Q541 f24ii:3"
+     ]
+    },
+    "NT without Rev": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "Revelation": {
+     "n": 1,
+     "per_100k": 10.17,
+     "first": [
+      "Rev 14:14"
+     ]
+    }
+   },
+   "A6 (76) cargo": {
+    "LXX": {
+     "n": 42,
+     "per_100k": 4.27,
+     "first": [
+      "Γένεσις 10:19",
+      "Γένεσις 13:10",
+      "Γένεσις 14:2",
+      "Γένεσις 14:5",
+      "Γένεσις 14:8",
+      "Γένεσις 14:10",
+      "Γένεσις 18:16",
+      "Γένεσις 18:20",
+      "Γένεσις 18:23",
+      "Γένεσις 19:24",
+      "Γένεσις 19:28",
+      "Ἔξοδος 16:16"
+     ]
+    },
+    "Philo": {
+     "n": 23,
+     "per_100k": 3.05,
+     "first": [
+      "De_sacrificiis_Abelis_et_Caini 32",
+      "Quod_deus_sit_immutabilis 98",
+      "De_ebrietate 190",
+      "De_ebrietate 222",
+      "De_congressu_eruditionis_gratia 100",
+      "De_congressu_eruditionis_gratia 102",
+      "De_fuga_et_inventione 82",
+      "De_mutatione_nominum 168",
+      "De_mutatione_nominum 171",
+      "De_somniis_lib_i_ii_ 85",
+      "De_somniis_lib_i_ii_ 191",
+      "De_Josepho 205"
+     ]
+    },
+    "Josephus": {
+     "n": 16,
+     "per_100k": 3.41,
+     "first": [
+      "AJ 2.32",
+      "AJ 2.110",
+      "AJ 2.124",
+      "AJ 2.126",
+      "AJ 2.134",
+      "AJ 6.321",
+      "AJ 7.205",
+      "AJ 11.128",
+      "AJ 14.377",
+      "AJ 16.1",
+      "AJ 19.318",
+      "BJ 1.172"
+     ]
+    },
+    "T12P (OCR)": {
+     "n": 5,
+     "per_100k": 2.66,
+     "first": [
+      "T12P l.7024",
+      "T12P l.7031",
+      "T12P l.13007",
+      "T12P l.21231",
+      "T12P l.22878"
+     ]
+    },
+    "Sibyllines (OCR)": {
+     "n": 3,
+     "per_100k": 2.3,
+     "first": [
+      "Sib l.2229",
+      "Sib l.10280",
+      "Sib l.11996"
+     ]
+    },
+    "Scrolls": null,
+    "NT without Rev": {
+     "n": 11,
+     "per_100k": 8.6,
+     "first": [
+      "2Pet 2:6",
+      "Acts 21:3",
+      "Acts 27:10",
+      "Gal 6:5",
+      "Jude 1:7",
+      "Luke 11:46",
+      "Matt 10:15",
+      "Matt 11:28",
+      "Matt 11:30",
+      "Matt 23:4",
+      "Rom 9:29"
+     ]
+    },
+    "Revelation": {
+     "n": 1,
+     "per_100k": 10.17,
+     "first": [
+      "Rev 18:11"
+     ]
+    }
+   }
+  },
+  "close": {
+   "A1 (37) garment with shame": {
+    "LXX": [
+     [
+      3,
+      "Ἠσαΐας 50:9"
+     ],
+     [
+      1,
+      "Λευϊτικόν 18:11"
+     ],
+     [
+      1,
+      "Ἐκκλησιαστικός 42:13"
+     ]
+    ],
+    "Philo": [
+     [
+      3,
+      "De_somniis_lib_i_ii_ 109"
+     ],
+     [
+      3,
+      "De_Josepho 52"
+     ],
+     [
+      3,
+      "De_virtutibus 199"
+     ]
+    ],
+    "Josephus": [
+     [
+      1,
+      "AJ 19.30"
+     ],
+     [
+      0,
+      "AJ 4.269"
+     ]
+    ],
+    "NT without Rev": [
+     [
+      0,
+      "Rom 10:12"
+     ]
+    ],
+    "Revelation": [
+     [
+      3,
+      "Rev 3:18"
+     ],
+     [
+      3,
+      "Rev 16:15"
+     ]
+    ]
+   },
+   "A2 (18) beginning and end": {
+    "LXX": [
+     [
+      2,
+      "Σοφία_Σαλομῶντος 7:18"
+     ],
+     [
+      2,
+      "Ἠσαΐας 19:15"
+     ]
+    ],
+    "Philo": [
+     [
+      3,
+      "Quod_deterius_potiori_insidiari_soleat 88"
+     ],
+     [
+      2,
+      "De_opificio_mundi 82"
+     ],
+     [
+      2,
+      "De_plantatione 93"
+     ]
+    ],
+    "Josephus": [
+     [
+      3,
+      "AJ 8.280"
+     ]
+    ],
+    "T12P (OCR)": [
+     [
+      2,
+      "T12P l.20088"
+     ],
+     [
+      2,
+      "T12P l.21619"
+     ]
+    ],
+    "Sibyllines (OCR)": [
+     [
+      2,
+      "Sib l.12276"
+     ]
+    ],
+    "Revelation": [
+     [
+      2,
+      "Rev 21:6"
+     ],
+     [
+      2,
+      "Rev 22:13"
+     ]
+    ]
+   },
+   "A3 (52) twenty-four": {
+    "LXX": [
+     [
+      2,
+      "Ἀριθμοί 25:9"
+     ],
+     [
+      1,
+      "Ἀριθμοί 7:88"
+     ],
+     [
+      1,
+      "Βασιλειῶν_Βʹ 21:20"
+     ]
+    ],
+    "Josephus": [
+     [
+      1,
+      "AJ 20.245"
+     ],
+     [
+      1,
+      "CA 1.78"
+     ],
+     [
+      0,
+      "AJ 3.255"
+     ]
+    ],
+    "T12P (OCR)": [
+     [
+      0,
+      "T12P l.16184"
+     ]
+    ],
+    "Revelation": [
+     [
+      1,
+      "Rev 4:10"
+     ],
+     [
+      1,
+      "Rev 5:8"
+     ],
+     [
+      1,
+      "Rev 19:4"
+     ]
+    ]
+   },
+   "A4 (51) rest with the dead": {
+    "LXX": [
+     [
+      1,
+      "Ἔξοδος 31:15"
+     ],
+     [
+      1,
+      "Ῥούθ 1:9"
+     ],
+     [
+      1,
+      "Ἰώβ 2:9d"
+     ]
+    ],
+    "Philo": [
+     [
+      2,
+      "De_somniis_lib_i_ii_ 128"
+     ],
+     [
+      1,
+      "Quod_deus_sit_immutabilis 17"
+     ],
+     [
+      1,
+      "De_fuga_et_inventione 173"
+     ]
+    ],
+    "Josephus": [
+     [
+      2,
+      "AJ 7.132"
+     ],
+     [
+      2,
+      "BJ 5.515"
+     ],
+     [
+      1,
+      "AJ 3.281"
+     ]
+    ],
+    "Sibyllines (OCR)": [
+     [
+      1,
+      "Sib l.12216"
+     ],
+     [
+      0,
+      "Sib l.5283"
+     ]
+    ]
+   },
+   "A5 (21) sickle in hand": {
+    "LXX": [
+     [
+      2,
+      "Βασιλειῶν_Αʹ 13:20"
+     ],
+     [
+      2,
+      "Ἱερεμίας 27:16"
+     ],
+     [
+      0,
+      "Δευτερονόμιον 16:9"
+     ]
+    ],
+    "Philo": [
+     [
+      1,
+      "De_vita_Mosis_lib_i_ii_ 168"
+     ]
+    ],
+    "Josephus": [
+     [
+      0,
+      "BJ 3.95"
+     ]
+    ],
+    "Revelation": [
+     [
+      2,
+      "Rev 14:14"
+     ]
+    ]
+   },
+   "A6 (76) cargo": {
+    "LXX": [
+     [
+      2,
+      "Γένεσις 14:5"
+     ],
+     [
+      2,
+      "Γένεσις 18:23"
+     ],
+     [
+      2,
+      "Ἔξοδος 16:20"
+     ]
+    ],
+    "Philo": [
+     [
+      2,
+      "De_sacrificiis_Abelis_et_Caini 32"
+     ],
+     [
+      2,
+      "De_ebrietate 222"
+     ],
+     [
+      2,
+      "De_mutatione_nominum 168"
+     ]
+    ],
+    "Josephus": [
+     [
+      1,
+      "AJ 2.32"
+     ],
+     [
+      1,
+      "AJ 2.134"
+     ],
+     [
+      1,
+      "AJ 6.321"
+     ]
+    ],
+    "T12P (OCR)": [
+     [
+      2,
+      "T12P l.21231"
+     ],
+     [
+      1,
+      "T12P l.7031"
+     ],
+     [
+      0,
+      "T12P l.7024"
+     ]
+    ],
+    "Sibyllines (OCR)": [
+     [
+      1,
+      "Sib l.11996"
+     ],
+     [
+      0,
+      "Sib l.2229"
+     ],
+     [
+      0,
+      "Sib l.10280"
+     ]
+    ],
+    "NT without Rev": [
+     [
+      1,
+      "2Pet 2:6"
+     ],
+     [
+      1,
+      "Gal 6:5"
+     ],
+     [
+      1,
+      "Matt 10:15"
+     ]
+    ],
+    "Revelation": [
+     [
+      2,
+      "Rev 18:11"
+     ]
+    ]
+   }
+  },
+  "attested_outside_NT": [
+   "A1 (37) garment with shame",
+   "A2 (18) beginning and end",
+   "A3 (52) twenty-four",
+   "A4 (51) rest with the dead",
+   "A5 (21) sickle in hand",
+   "A6 (76) cargo"
+  ],
+  "philo": [
+   "A1 (37) garment with shame",
+   "A2 (18) beginning and end",
+   "A4 (51) rest with the dead",
+   "A5 (21) sickle in hand",
+   "A6 (76) cargo"
+  ],
+  "pred_A": {
+   "sealed": ">= 4 of 6 outside the NT",
+   "n": 6,
+   "held": true
+  },
+  "pred_A2": {
+   "sealed": "Philo >= 3 of 6",
+   "n": 5,
+   "held": true
+  }
+ },
+ "B": {
+  "rows": {
+   "B1 the standing one": {
+    "LXX": {
+     "n": 2,
+     "per_100k": 0.2,
+     "first": [
+      "Ἱερεμίας 52:16",
+      "Δανιήλ_(Theodotionis_versio) 10:16"
+     ]
+    },
+    "Philo": {
+     "n": 8,
+     "per_100k": 1.06,
+     "first": [
+      "Legum_allegoriarum_libri_i_iii 32",
+      "De_Posteritate_Caini 23",
+      "De_Posteritate_Caini 27",
+      "De_confusione_linguarum 30",
+      "De_mutatione_nominum 54",
+      "De_mutatione_nominum 87",
+      "De_mutatione_nominum 91",
+      "De_somniis_lib_i_ii_ 232"
+     ]
+    },
+    "Josephus": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "T12P (OCR)": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "Sibyllines (OCR)": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "Scrolls": null,
+    "NT without Rev": {
+     "n": 2,
+     "per_100k": 1.56,
+     "first": [
+      "Acts 22:25",
+      "John 12:29"
+     ]
+    },
+    "Revelation": {
+     "n": 1,
+     "per_100k": 10.17,
+     "first": [
+      "Rev 10:8"
+     ]
+    }
+   },
+   "B2 drunk, sober / not thirsty": {
+    "LXX": {
+     "n": 4,
+     "per_100k": 0.41,
+     "first": [
+      "Βασιλειῶν_Βʹ 18:2",
+      "Ἰουδίθ 7:13",
+      "Ἰουδίθ 8:30",
+      "Ἱερεμίας 38:25"
+     ]
+    },
+    "Philo": {
+     "n": 48,
+     "per_100k": 6.36,
+     "first": [
+      "De_opificio_mundi 71",
+      "Legum_allegoriarum_libri_i_iii 84",
+      "Legum_allegoriarum_libri_i_iii 29",
+      "Legum_allegoriarum_libri_i_iii 61",
+      "Legum_allegoriarum_libri_i_iii 82",
+      "Legum_allegoriarum_libri_i_iii 210",
+      "De_sacrificiis_Abelis_et_Caini 99",
+      "De_Posteritate_Caini 113",
+      "De_Posteritate_Caini 175",
+      "De_plantatione 101",
+      "De_plantatione 165",
+      "De_plantatione 170"
+     ]
+    },
+    "Josephus": {
+     "n": 2,
+     "per_100k": 0.43,
+     "first": [
+      "BJ 4.646",
+      "CA 1.164"
+     ]
+    },
+    "T12P (OCR)": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "Sibyllines (OCR)": {
+     "n": 1,
+     "per_100k": 0.77,
+     "first": [
+      "Sib l.12329"
+     ]
+    },
+    "Scrolls": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "NT without Rev": {
+     "n": 2,
+     "per_100k": 1.56,
+     "first": [
+      "1Cor 4:11",
+      "1Thess 5:7"
+     ]
+    },
+    "Revelation": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    }
+   },
+   "B3 neither male nor female": {
+    "LXX": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "Philo": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "Josephus": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "T12P (OCR)": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "Sibyllines (OCR)": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "Scrolls": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "NT without Rev": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "Revelation": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    }
+   },
+   "B4 image with light": {
+    "LXX": {
+     "n": 3,
+     "per_100k": 0.3,
+     "first": [
+      "Σοφία_Σαλομῶντος 7:26",
+      "Σοφία_Σαλομῶντος 18:21",
+      "Ἠσαΐας 40:19"
+     ]
+    },
+    "Philo": {
+     "n": 22,
+     "per_100k": 2.91,
+     "first": [
+      "De_opificio_mundi 31",
+      "De_opificio_mundi 70",
+      "Legum_allegoriarum_libri_i_iii 45",
+      "Legum_allegoriarum_libri_i_iii 180",
+      "Quod_deus_sit_immutabilis 4",
+      "De_confusione_linguarum 62",
+      "De_migratione_Abrahami 40",
+      "Quis_rerum_divinarum_heres_sit 164",
+      "De_fuga_et_inventione 12",
+      "De_mutatione_nominum 93",
+      "De_somniis_lib_i_ii_ 74",
+      "De_somniis_lib_i_ii_ 84"
+     ]
+    },
+    "Josephus": {
+     "n": 3,
+     "per_100k": 0.64,
+     "first": [
+      "AJ 15.26",
+      "BJ 7.314",
+      "CA 2.191"
+     ]
+    },
+    "T12P (OCR)": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "Sibyllines (OCR)": {
+     "n": 1,
+     "per_100k": 0.77,
+     "first": [
+      "Sib l.12279"
+     ]
+    },
+    "Scrolls": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "NT without Rev": {
+     "n": 1,
+     "per_100k": 0.78,
+     "first": [
+      "2Cor 4:4"
+     ]
+    },
+    "Revelation": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    }
+   },
+   "B5 naked, garment put off": {
+    "LXX": {
+     "n": 13,
+     "per_100k": 1.32,
+     "first": [
+      "Γένεσις 9:22",
+      "Βασιλειῶν_Αʹ 19:24",
+      "Τωβίτ 1:17",
+      "Τωβίτ 4:16",
+      "Ἰώβ 1:21",
+      "Ἰώβ 24:7",
+      "Ὡσηέ 2:3",
+      "Ἠσαΐας 32:11",
+      "Ἰεζεκιήλ 5:12",
+      "Ἰεζεκιήλ 16:7",
+      "Ἰεζεκιήλ 16:22",
+      "Ἰεζεκιήλ 16:39"
+     ]
+    },
+    "Philo": {
+     "n": 14,
+     "per_100k": 1.85,
+     "first": [
+      "Legum_allegoriarum_libri_i_iii 54",
+      "Legum_allegoriarum_libri_i_iii 56",
+      "De_sacrificiis_Abelis_et_Caini 84",
+      "Quod_deterius_potiori_insidiari_soleat 41",
+      "De_agricultura 160",
+      "De_ebrietate 6",
+      "De_ebrietate 22",
+      "De_migratione_Abrahami 192",
+      "De_somniis_lib_i_ii_ 43",
+      "De_somniis_lib_i_ii_ 98",
+      "De_vita_Mosis_lib_i_ii_ 145",
+      "De_specialibus_legibus_lib_i_iv_ 83"
+     ]
+    },
+    "Josephus": {
+     "n": 2,
+     "per_100k": 0.43,
+     "first": [
+      "AJ 7.315",
+      "AJ 12.241"
+     ]
+    },
+    "T12P (OCR)": {
+     "n": 3,
+     "per_100k": 1.6,
+     "first": [
+      "T12P l.11407",
+      "T12P l.15613",
+      "T12P l.15635"
+     ]
+    },
+    "Sibyllines (OCR)": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "Scrolls": {
+     "n": 7,
+     "per_100k": 2.66,
+     "first": [
+      "1QS 7:12",
+      "1QS 7:14",
+      "4Q259 1:12",
+      "4Q261 f5a_c:9",
+      "4Q266 f10ii:11",
+      "4Q270 f7i:2",
+      "11Q19 45:7"
+     ]
+    },
+    "NT without Rev": {
+     "n": 1,
+     "per_100k": 0.78,
+     "first": [
+      "2Cor 5:3"
+     ]
+    },
+    "Revelation": {
+     "n": 2,
+     "per_100k": 20.34,
+     "first": [
+      "Rev 3:17",
+      "Rev 16:15"
+     ]
+    }
+   },
+   "B6 know yourself": {
+    "LXX": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "Philo": {
+     "n": 3,
+     "per_100k": 0.4,
+     "first": [
+      "De_fuga_et_inventione 46",
+      "De_somniis_lib_i_ii_ 57",
+      "Legatio_Ad_Gaium 69"
+     ]
+    },
+    "Josephus": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "T12P (OCR)": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "Sibyllines (OCR)": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "Scrolls": null,
+    "NT without Rev": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "Revelation": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    }
+   },
+   "B7 rest with sabbath": {
+    "LXX": {
+     "n": 14,
+     "per_100k": 1.42,
+     "first": [
+      "Ἔξοδος 16:23",
+      "Ἔξοδος 23:12",
+      "Ἔξοδος 23:18",
+      "Ἔξοδος 31:15",
+      "Ἔξοδος 35:2",
+      "Ἔξοδος 35:21",
+      "Λευϊτικόν 16:31",
+      "Λευϊτικόν 17:3",
+      "Λευϊτικόν 23:3",
+      "Λευϊτικόν 23:24",
+      "Λευϊτικόν 23:39",
+      "Λευϊτικόν 25:2"
+     ]
+    },
+    "Philo": {
+     "n": 17,
+     "per_100k": 2.25,
+     "first": [
+      "De_Cherubim 87",
+      "De_Cherubim 90",
+      "Quod_deus_sit_immutabilis 12",
+      "Quod_deus_sit_immutabilis 17",
+      "De_fuga_et_inventione 173",
+      "De_Abrahamo 27",
+      "De_decalogo 99",
+      "De_specialibus_legibus_lib_i_iv_ 39",
+      "De_specialibus_legibus_lib_i_iv_ 64",
+      "De_specialibus_legibus_lib_i_iv_ 66",
+      "De_specialibus_legibus_lib_i_iv_ 69",
+      "De_specialibus_legibus_lib_i_iv_ 96"
+     ]
+    },
+    "Josephus": {
+     "n": 6,
+     "per_100k": 1.28,
+     "first": [
+      "AJ 1.33",
+      "AJ 3.91",
+      "AJ 3.281",
+      "AJ 8.58",
+      "CA 2.27",
+      "CA 2.174"
+     ]
+    },
+    "T12P (OCR)": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "Sibyllines (OCR)": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "Scrolls": {
+     "n": 3,
+     "per_100k": 1.14,
+     "first": [
+      "1QpHab 11:8",
+      "1QM 2:9",
+      "4Q476 f1:5"
+     ]
+    },
+    "NT without Rev": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "Revelation": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    }
+   },
+   "B8 sabbatize the sabbath": {
+    "LXX": {
+     "n": 5,
+     "per_100k": 0.51,
+     "first": [
+      "Ἔξοδος 16:30",
+      "Λευϊτικόν 26:35",
+      "Παραλειπομένων_Βʹ 36:21",
+      "Παραλειπομένων_Βʹ 36:23",
+      "Μακκαβαίων_Βʹ 6:6"
+     ]
+    },
+    "Philo": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "Josephus": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "T12P (OCR)": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "Sibyllines (OCR)": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "Scrolls": {
+     "n": 9,
+     "per_100k": 3.43,
+     "first": [
+      "4Q163 f4_7i:16",
+      "4Q216 5:2",
+      "4Q216 7:9",
+      "4Q364 f22:3",
+      "4Q365 f23:5",
+      "4Q427 f6:2",
+      "4Q491 f11i:13",
+      "4Q545 f5:2",
+      "11Q19 56:12"
+     ]
+    },
+    "NT without Rev": {
+     "n": 1,
+     "per_100k": 0.78,
+     "first": [
+      "Heb 4:9"
+     ]
+    },
+    "Revelation": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    }
+   },
+   "B9 the solitary, the one": {
+    "LXX": {
+     "n": 1,
+     "per_100k": 0.1,
+     "first": [
+      "Ἔσδρας_Βʹ 23:31"
+     ]
+    },
+    "Philo": {
+     "n": 63,
+     "per_100k": 8.34,
+     "first": [
+      "De_opificio_mundi 13",
+      "De_opificio_mundi 15",
+      "De_opificio_mundi 35",
+      "De_opificio_mundi 47",
+      "De_opificio_mundi 91",
+      "De_opificio_mundi 98",
+      "De_opificio_mundi 101",
+      "De_opificio_mundi 105",
+      "De_opificio_mundi 151",
+      "De_opificio_mundi 171",
+      "Legum_allegoriarum_libri_i_iii 15",
+      "Legum_allegoriarum_libri_i_iii 3"
+     ]
+    },
+    "Josephus": {
+     "n": 1,
+     "per_100k": 0.21,
+     "first": [
+      "AJ 2.45"
+     ]
+    },
+    "T12P (OCR)": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "Sibyllines (OCR)": {
+     "n": 12,
+     "per_100k": 9.21,
+     "first": [
+      "Sib l.4102",
+      "Sib l.4125",
+      "Sib l.4151",
+      "Sib l.12892",
+      "Sib l.12947",
+      "Sib l.12972",
+      "Sib l.13974",
+      "Sib l.13989",
+      "Sib l.14692",
+      "Sib l.14813",
+      "Sib l.14888",
+      "Sib l.15176"
+     ]
+    },
+    "Scrolls": {
+     "n": 11,
+     "per_100k": 4.19,
+     "first": [
+      "CD 20:1",
+      "CD 20:14",
+      "CD 20:32",
+      "4Q179 f2:9",
+      "4Q200 f1ii:2",
+      "4Q225 f2i:11",
+      "4Q252 3:9",
+      "4Q416 f2ii:13",
+      "4Q417 f2i:6",
+      "4Q418 f8:14",
+      "4Q509 f7:4"
+     ]
+    },
+    "NT without Rev": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "Revelation": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    }
+   },
+   "B10 body or world a corpse": {
+    "LXX": {
+     "n": 5,
+     "per_100k": 0.51,
+     "first": [
+      "Βασιλειῶν_Δʹ 19:35",
+      "Ψαλμοί 142:12",
+      "Ἐκκλησιαστικός 38:16",
+      "Ἠσαΐας 37:36",
+      "Σοφία_Σαλομῶντος 10:1"
+     ]
+    },
+    "Philo": {
+     "n": 31,
+     "per_100k": 4.11,
+     "first": [
+      "Legum_allegoriarum_libri_i_iii 108",
+      "Legum_allegoriarum_libri_i_iii 69",
+      "Legum_allegoriarum_libri_i_iii 72",
+      "De_sacrificiis_Abelis_et_Caini 39",
+      "De_gigantibus 15",
+      "De_confusione_linguarum 55",
+      "De_migratione_Abrahami 21",
+      "Quis_rerum_divinarum_heres_sit 309",
+      "De_fuga_et_inventione 55",
+      "De_fuga_et_inventione 59",
+      "De_fuga_et_inventione 199",
+      "De_mutatione_nominum 173"
+     ]
+    },
+    "Josephus": {
+     "n": 20,
+     "per_100k": 4.26,
+     "first": [
+      "AJ 6.306",
+      "AJ 6.374",
+      "AJ 8.31",
+      "AJ 9.183",
+      "AJ 13.403",
+      "AJ 19.237",
+      "BJ 1.325",
+      "BJ 1.671",
+      "BJ 2.465",
+      "BJ 2.588",
+      "BJ 3.378",
+      "BJ 3.530"
+     ]
+    },
+    "T12P (OCR)": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "Sibyllines (OCR)": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "Scrolls": null,
+    "NT without Rev": {
+     "n": 10,
+     "per_100k": 7.82,
+     "first": [
+      "1Cor 15:35",
+      "2Cor 4:10",
+      "Col 1:18",
+      "Jas 2:26",
+      "Rom 4:19",
+      "Rom 7:4",
+      "Rom 8:10",
+      "2Cor 5:19",
+      "Eph 2:2",
+      "Rom 11:12"
+     ]
+    },
+    "Revelation": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    }
+   },
+   "B11 light within": {
+    "LXX": {
+     "n": 24,
+     "per_100k": 2.44,
+     "first": [
+      "Γένεσις 1:5",
+      "Ἔσδρας_Βʹ 17:63",
+      "Ἔσδρας_Βʹ 19:12",
+      "Ἐσθήρ 8:16",
+      "Τωβίτ 14:10",
+      "Ψαλμοί 33:6",
+      "Ψαλμοί 43:4",
+      "Ὠδαί 13:79",
+      "Ἰώβ 18:18",
+      "Σοφία_Σαλομῶντος 19:4",
+      "Ἐκκλησιαστικός 19:26",
+      "Ἐκκλησιαστικός 50:6"
+     ]
+    },
+    "Philo": {
+     "n": 40,
+     "per_100k": 5.3,
+     "first": [
+      "De_opificio_mundi 53",
+      "Legum_allegoriarum_libri_i_iii 171",
+      "De_Cherubim 48",
+      "De_Posteritate_Caini 5",
+      "Quod_deus_sit_immutabilis 135",
+      "De_plantatione 24",
+      "De_ebrietate 168",
+      "De_ebrietate 190",
+      "Quis_rerum_divinarum_heres_sit 224",
+      "De_congressu_eruditionis_gratia 90",
+      "De_congressu_eruditionis_gratia 127",
+      "De_somniis_lib_i_ii_ 94"
+     ]
+    },
+    "Josephus": {
+     "n": 9,
+     "per_100k": 1.92,
+     "first": [
+      "AJ 8.327",
+      "AJ 10.15",
+      "AJ 10.203",
+      "AJ 10.237",
+      "AJ 17.91",
+      "AJ 18.181",
+      "AJ 20.56",
+      "BJ 7.404",
+      "CA 1.145"
+     ]
+    },
+    "T12P (OCR)": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "Sibyllines (OCR)": {
+     "n": 7,
+     "per_100k": 5.37,
+     "first": [
+      "Sib l.1912",
+      "Sib l.3107",
+      "Sib l.4163",
+      "Sib l.4900",
+      "Sib l.4938",
+      "Sib l.10288",
+      "Sib l.15357"
+     ]
+    },
+    "Scrolls": {
+     "n": 12,
+     "per_100k": 4.57,
+     "first": [
+      "1QS 1:9",
+      "1QS 2:16",
+      "1QS 3:13",
+      "1QS 3:24",
+      "1QM 1:1",
+      "1QM 1:3",
+      "1QM 1:9",
+      "1QM 1:11",
+      "1QM 1:13",
+      "1QM 13:16",
+      "4Q177 f12_13i:7",
+      "4Q511 f10:4"
+     ]
+    },
+    "NT without Rev": {
+     "n": 4,
+     "per_100k": 3.13,
+     "first": [
+      "2Tim 3:5",
+      "Acts 9:3",
+      "Luke 22:56",
+      "Mark 14:54"
+     ]
+    },
+    "Revelation": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    }
+   },
+   "B12 mysteries to the worthy": {
+    "LXX": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "Philo": {
+     "n": 6,
+     "per_100k": 0.79,
+     "first": [
+      "De_Cherubim 48",
+      "De_sacrificiis_Abelis_et_Caini 33",
+      "De_sacrificiis_Abelis_et_Caini 60",
+      "De_sacrificiis_Abelis_et_Caini 62",
+      "De_specialibus_legibus_lib_i_iv_ 319",
+      "De_specialibus_legibus_lib_i_iv_ 40"
+     ]
+    },
+    "Josephus": {
+     "n": 3,
+     "per_100k": 0.64,
+     "first": [
+      "AJ 19.30",
+      "BJ 2.133",
+      "CA 2.266"
+     ]
+    },
+    "T12P (OCR)": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "Sibyllines (OCR)": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "Scrolls": {
+     "n": 1,
+     "per_100k": 0.38,
+     "first": [
+      "1QHa 9:15"
+     ]
+    },
+    "NT without Rev": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "Revelation": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    }
+   },
+   "B13 inside as outside": {
+    "LXX": {
+     "n": 16,
+     "per_100k": 1.63,
+     "first": [
+      "Γένεσις 6:14",
+      "Ἔξοδος 25:11",
+      "Ἔξοδος 38:2",
+      "The_Old_Testament_in_Greek 10:37",
+      "The_Old_Testament_in_Greek 10:40",
+      "The_Old_Testament_in_Greek 11:7",
+      "Βασιλειῶν_Γʹ 3:8",
+      "Βασιλειῶν_Γʹ 6:28",
+      "Βασιλειῶν_Γʹ 8:8",
+      "Ἰεζεκιήλ 40:19",
+      "Ἰεζεκιήλ 40:48",
+      "Ἰεζεκιήλ 41:17"
+     ]
+    },
+    "Philo": {
+     "n": 29,
+     "per_100k": 3.84,
+     "first": [
+      "De_opificio_mundi 119",
+      "Legum_allegoriarum_libri_i_iii 60",
+      "Legum_allegoriarum_libri_i_iii 40",
+      "De_Posteritate_Caini 3",
+      "De_Posteritate_Caini 7",
+      "De_plantatione 30",
+      "De_ebrietate 86",
+      "Quis_rerum_divinarum_heres_sit 82",
+      "De_congressu_eruditionis_gratia 136",
+      "De_mutatione_nominum 43",
+      "De_somniis_lib_i_ii_ 184",
+      "De_somniis_lib_i_ii_ 267"
+     ]
+    },
+    "Josephus": {
+     "n": 4,
+     "per_100k": 0.85,
+     "first": [
+      "AJ 3.135",
+      "AJ 10.224",
+      "BJ 3.79",
+      "CA 1.139"
+     ]
+    },
+    "T12P (OCR)": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "Sibyllines (OCR)": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    },
+    "Scrolls": null,
+    "NT without Rev": {
+     "n": 1,
+     "per_100k": 0.78,
+     "first": [
+      "Matt 23:26"
+     ]
+    },
+    "Revelation": {
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
+    }
+   }
+  },
+  "carried": {
+   "LXX": 10,
+   "Philo": 11,
+   "Josephus": 9,
+   "T12P (OCR)": 1,
+   "Sibyllines (OCR)": 4,
+   "Scrolls": 6,
+   "NT without Rev": 8,
+   "Revelation": 2
+  },
+  "carried_rows": {
+   "LXX": [
+    "B1 the standing one",
+    "B2 drunk, sober / not thirsty",
+    "B4 image with light",
+    "B5 naked, garment put off",
+    "B7 rest with sabbath",
+    "B8 sabbatize the sabbath",
+    "B9 the solitary, the one",
+    "B10 body or world a corpse",
+    "B11 light within",
+    "B13 inside as outside"
+   ],
+   "Philo": [
+    "B1 the standing one",
+    "B2 drunk, sober / not thirsty",
+    "B4 image with light",
+    "B5 naked, garment put off",
+    "B6 know yourself",
+    "B7 rest with sabbath",
+    "B9 the solitary, the one",
+    "B10 body or world a corpse",
+    "B11 light within",
+    "B12 mysteries to the worthy",
+    "B13 inside as outside"
+   ],
+   "Josephus": [
+    "B2 drunk, sober / not thirsty",
+    "B4 image with light",
+    "B5 naked, garment put off",
+    "B7 rest with sabbath",
+    "B9 the solitary, the one",
+    "B10 body or world a corpse",
+    "B11 light within",
+    "B12 mysteries to the worthy",
+    "B13 inside as outside"
+   ],
+   "T12P (OCR)": [
+    "B5 naked, garment put off"
+   ],
+   "Sibyllines (OCR)": [
+    "B2 drunk, sober / not thirsty",
+    "B4 image with light",
+    "B9 the solitary, the one",
+    "B11 light within"
+   ],
+   "Scrolls": [
+    "B5 naked, garment put off",
+    "B7 rest with sabbath",
+    "B8 sabbatize the sabbath",
+    "B9 the solitary, the one",
+    "B11 light within",
+    "B12 mysteries to the worthy"
+   ],
+   "NT without Rev": [
+    "B1 the standing one",
+    "B2 drunk, sober / not thirsty",
+    "B4 image with light",
+    "B5 naked, garment put off",
+    "B8 sabbatize the sabbath",
+    "B10 body or world a corpse",
+    "B11 light within",
+    "B13 inside as outside"
+   ],
+   "Revelation": [
+    "B1 the standing one",
+    "B5 naked, garment put off"
+   ]
+  },
+  "B-i": {
+   "sealed": "Philo >= 8 of 13",
+   "n": 11,
+   "held": true
+  },
+  "B-ii": {
+   "sealed": "Revelation <= 3 of 13",
+   "n": 2,
+   "held": true
+  },
+  "B-iii": {
+   "sealed": "Scrolls <= 4 of 9",
+   "n": 6,
+   "held": false
+  },
+  "B-iv": {
+   "sealed": "Philo carries more of the 13 than any other corpus, and more per 100k words than LXX and Josephus",
+   "loci_total": {
+    "LXX": 87,
+    "Philo": 281,
+    "Josephus": 50,
+    "T12P (OCR)": 3,
+    "Sibyllines (OCR)": 21,
+    "Scrolls": 43,
+    "NT without Rev": 22,
+    "Revelation": 3
+   },
+   "loci_per_100k": {
+    "LXX": 8.8,
+    "Philo": 37.2,
+    "Josephus": 10.6,
+    "T12P (OCR)": 1.6,
+    "Sibyllines (OCR)": 16.1,
+    "Scrolls": 16.4,
+    "NT without Rev": 17.2,
+    "Revelation": 30.5
+   },
+   "held": true
+  }
+ }
+}

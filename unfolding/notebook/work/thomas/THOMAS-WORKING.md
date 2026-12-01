@@ -146,7 +146,7 @@ T3.5. R2, who corrects whom. This held.
   - 52: twenty-four stands only in Revelation (4:4, 4:10, 5:8, 11:16, 19:4).
   - 51: the rest (ἀναπα-) with the dead stands only at Rev 14:13.
   - 3 does not hold. Kingdom with sea is Matt 13:47, the net, and not Revelation.
-  - So four of the five corrections keep a configuration that, within the New Testament, only Revelation has. The scope is the New Testament: the Septuagint and the other Jewish books are not yet checked (garments and shame, for one, are in Isaiah 47:3 and Nahum 3:5).
+  - So four of the five corrections keep a configuration that, within the New Testament, only Revelation has. That holds only inside the New Testament. Across the seated Jewish books (T5) every one of the four stands outside it; Revelation remains the nearer locus at 37 and 51, and not at 18 and 52.
 - So it runs five to two. Thomas answers Revelation's expectation as a question put to it five times. Revelation rebukes a position shaped like a Thomas saying twice, both in the letters. That is the author's bind, in the text. The five are the horn on which Thomas draws on Revelation. The two are the horn on which Revelation answers a Thomasine position: a church that says it lives and is rich and needs nothing, told it is dead and poor. The two would make the letters to Sardis and Laodicea the earliest witness to the Thomas position, and Revelation the earliest text to argue with it.
 
 T3.6. R3, order. Spearman's rho, Thomas saying number against Revelation verse order, over the 34 rows: **0.313**. The seal was |rho| < 0.3, so this **failed**, narrowly; t ≈ 1.86 on 32 degrees of freedom, p ≈ 0.07. Thomas runs weakly in Revelation's order. Its early sayings go to Revelation's early chapters more often than chance would have them do. That is not enough to say it was excerpted in sequence, and it is too much to ignore. A test sealed before running would see whether it holds inside the letters and the close.
@@ -187,7 +187,93 @@ The author pasted a review of this file. Claim by claim:
   - the strongest hypothesis: John makes the person named Thomas give up the epistemology of the book named Thomas, as #1819 makes Peter the Community Rule embodied. It is a textual authority made into a character, which is the author's 09:49–09:50 claim given a mechanism.
 - The review says it read the whole file and did not rerun the scripts. It asks nothing that was not checkable here.
 
-## T5. Owed, in order
+## T5. Thomas against Philo, the Scrolls, the Septuagint and the rest (2026-12-01, 10:59)
+
+T5.1. The author, 10:59: "and we need to check thomas against philo, dss, and so on".
+
+T5.2. The received account first. Readers of Thomas have long set its standing one, its single ones and its male-and-female beside Philo and the Judaism of Alexandria, and its light beside the Qumran sons of light. On that account Thomas is a sayings collection with a Jewish-Hellenistic interior, and Revelation does not come into it. The run asks two things of that account. (A) Can Thomas have the members of T3.5 and T3.7 from these books without Revelation? (B) Where does Thomas's own furniture, the part Revelation lacks, stand?
+
+T5.3. Design sealed before any run (`DESIGN-JEWISH.sealed.md`, sha256 bdff01babf085a25934c29624c6380f1538d3ac16f49da3bbd26ca1b225ba7b3); script `jewish.py`, output `jewish.json`. Seats as on disk:
+- the Septuagint (Swete), Philo (31 works), Josephus (AJ, BJ, CA, Vita), the non-biblical Scrolls (Hebrew and Aramaic, line-tagged);
+- Charles's Testaments and Geffcken's Sibyllines, both as Greek OCR;
+- 4 Ezra (Violet), read by hand for one row.
+- Declared not keyable: 1 Enoch (Ge'ez), the Hermetica (unreadable Greek OCR). Josephus is read as a source, not a control (14:16, 27 Nov).
+- Disclosed in the seal: three outside loci were in the reader's memory before the run (AJ 8.280, Sirach 38:23, 4 Ezra 14:45), and the last was seen in the seat while checking its format.
+
+T5.4. Part A, the way out of the bind. **Both predictions held.** All six configurations stand outside the New Testament (sealed: 4 or more), and Philo carries five (sealed: 3 or more). Read hit by hit:
+
+| row | outside, read | nearer to Thomas (a call) |
+|---|---|---|
+| A1 (37) garment with shame | Hos 2:9 (the garments taken so as not to cover shame); Sir 29:21; Exod 22:26–27, "the garment of his shame", which Philo makes the λόγος covering the shames of life (Somn 1.92–109); 1QS 7:12–14, walking naked or the hand out from under the garment so that the nakedness is seen, punished | **Revelation.** 3:18 and 16:15 carry seeing, nakedness and shame together with the appearing, as 37 asks "when will you appear". No outside locus has the appearing. 1QS 7 is the same act turned: there exposure is punished, in Thomas undressing without shame is the condition of seeing. |
+| A2 (18) beginning and end | Wis 7:18 (the beginning, end and middle of times, given as knowledge); Philo, Plant 93 (God the beginning and end of all), Opif 82, Migr 56, Spec 1.29, 1.157; Josephus AJ 8.280 (God the beginning and end of all) | **Wisdom 7.** Thomas 18 is not a divine self-name. It is knowing the end by standing in the beginning, and Wisdom 7:17–18 is knowledge of beginning and end given to the one who seeks it. Revelation's 21:6 and 22:13 are God speaking. |
+| A3 (52) twenty-four | The number is everywhere (24,000 dead, Num 25:9; the twenty-four priestly courses, AJ 7.365; fingers; years). As a body of prophetic speech, only 4 Ezra 14:45: the twenty-four books to be laid open (in the versions; the Latin number is unstable in Violet's apparatus) | **4 Ezra.** Thomas's twenty-four prophets "spoke in Israel"; 4 Ezra's twenty-four are the books. Revelation's twenty-four are elders who fall and sing. The courses (1 Chr 24, AJ 7.365) are the elders' own usual source. |
+| A4 (51) rest of the dead | Sir 38:23 ἐν ἀναπαύσει νεκροῦ, the very phrase; Wis 4:7; Job 3:23 LXX (death is rest for a man); Josephus BJ 7.349 (Eleazar: souls freed of the body have rest), 4.385, 5.454, 5.515 | **Split.** The phrase is Sirach's: Thomas's ⲧⲁⲛⲁⲡⲁⲩⲥⲓⲥ ⲛⲛⲉⲧⲙⲟⲟⲩⲧ is ἡ ἀνάπαυσις τῶν νεκρῶν. The pairing with the new world, the other half of the question, is Revelation's alone here (14:13 with 21:1, 5). |
+| A5 (21) sickle in hand | **1Q20 (Genesis Apocryphon) 15:10, "a sickle in his hand"** (מגלא בידה), a figure from the south in Noah's dream; Jer 27:16 LXX, holding a sickle in the time of harvest; 1 Kgdms 13:20, Deut 16:9 (bare sickles) | **Revelation still**, by members: 14:14–16 has the hand, the sickle, the reaping and the ripeness. But the member T3.7 needed from Revelation, "in his hand", is not Revelation's alone. |
+| A6 (76) cargo | **Key defect:** `\bγομο` caught Gomorrah. Read by hand: φορτίον with trade or ships stands in Philo (Sacr 32, Fug 82, Spec 1.186, Legat 146, 251), Josephus (AJ 2.32, BJ 1.172) and Acts (21:3, 27:10). Revelation has γόμος, not φορτίον, and Thomas's loan is φορτίον (ⲫⲟⲣⲧⲓⲟⲛ). | **Not Revelation**, on the word. The relation (the merchant's goods given up for the one pearl) remains Matthew's and Thomas's. |
+
+T5.5. What A does to the bind. Proposition 3 of T3.5 holds only at New Testament scope. In the Jewish books every one of its four members has a home. Row by row, Revelation remains the nearer locus at 37 (the appearing with the shame) and at 51 for the new world. It is not the nearer locus at 18 (Wisdom), 52 (4 Ezra) or 76 (the word). The composites lose members:
+- at 21, "in his hand" is the Genesis Apocryphon's as much as Revelation's;
+- at 76, the cargo's word is not Revelation's;
+- at 3, the poverty was never distinctive.
+
+So the composite rule's chain at 3, 21 and 76 (T3.7) no longer needs Revelation at those sayings. A shared Jewish stock would do. What survives in the bind is configurational, not lexical:
+- the correction of an expectation that is Revelation's in its combination (37, 51);
+- five to two in who corrects whom (T3.5);
+- the operators running from vision to saying (T3.3).
+
+The author's horn on which "rev is drawing on a gnostic gospel" is not touched by A: it rests on Sardis and Laodicea (T3.5 b). Nor is the reverse question decided: Revelation may take its members from the same books. That is the Philo-to-Revelation programme of 27 Nov, and A is consistent with it: on that reading Wisdom, Sirach, Philo and 4 Ezra are layers that both Revelation and Thomas draw on, and the question becomes which of the two keeps a layer and which recombines it.
+
+T5.6. Part B, Thomas's own furniture. Loci per corpus:
+
+| | LXX | Philo | Jos. | T12P | Sib. | Scrolls | NT−Rev | Rev |
+|---|---|---|---|---|---|---|---|---|
+| B1 the standing one | 2 | 8 | 0 | 0 | 0 | – | 2 | 1 |
+| B2 drunk / sober / not thirsty | 4 | 48 | 2 | 0 | 1 | 0 | 2 | 0 |
+| B3 neither male nor female | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| B4 image with light | 3 | 22 | 3 | 0 | 1 | 0 | 1 | 0 |
+| B5 naked, garment put off | 13 | 14 | 2 | 3 | 0 | 7 | 1 | 2 |
+| B6 know yourself | 0 | 3 | 0 | 0 | 0 | – | 0 | 0 |
+| B7 rest with sabbath | 14 | 17 | 6 | 0 | 0 | 3 | 0 | 0 |
+| B8 sabbatize the sabbath | 5 | 0 | 0 | 0 | 0 | 9 | 1 | 0 |
+| B9 the solitary, the one | 1 | 63 | 1 | 0 | 12 | 11 | 0 | 0 |
+| B10 body or world a corpse | 5 | 31 | 20 | 0 | 0 | – | 10 | 0 |
+| B11 light within | 24 | 40 | 9 | 0 | 7 | 12 | 4 | 0 |
+| B12 mysteries to the worthy | 0 | 6 | 3 | 0 | 0 | 1 | 0 | 0 |
+| B13 inside as outside | 16 | 29 | 4 | 0 | 0 | – | 1 | 0 |
+| **configurations carried** | 10 | **11** | 9 | 1 | 4 | 6 of 9 | 8 | 2 |
+
+- B-i, Philo at least 8 of 13: **held** (11).
+- B-ii, Revelation at most 3: **held** (2: B1, B5).
+- B-iii, the Scrolls at most 4 of 9: **failed** (6).
+- B-iv, Philo more than any other corpus, and denser than the Septuagint and Josephus: **held**, narrowly on the first (11 against the Septuagint's 10), clearly on the second (37.2 loci per 100,000 words against 8.8 and 10.6).
+
+T5.7. The B hits read:
+- **Philo's are the thing itself, not near misses.**
+  - B1: ὁ ἑστώς is God, and the sage stands beside the standing God. Abraham "was standing before the Lord" (Post 23–27, Conf 30, Mut 54, 87). Thomas's "they will stand as single ones" (16), "stand at the beginning" (18) and "they will stand as a single one" (23) are this (the seat: ⲥⲉ ⲛⲁ ⲱϩⲉ ⲉⲣⲁⲧ ⲟⲩ ⲉ ⲩ ⲟ ⲙ̄ ⲙⲟⲛⲁ ⲭⲟⲥ; ⲉ ⲩ ⲟ ⲟⲩⲁ ⲟⲩⲱⲧ).
+  - B2: the sober drunkenness, μέθη νηφάλιος (Opif 71, LA 1.84, 3.82). Thomas has both of Philo's drunkennesses: the bad one of 28 ("I found them all drunk") and the good one of 13 ("you have become drunk from the bubbling spring that I measured out").
+  - B6: γνῶθι σαυτόν (Fug 46, Somn 1.57, Legat 69).
+  - B10: the body a corpse carried by the soul (LA 1.108, 3.69–72; Gig 15).
+  - B12: the mysteries not to be spoken to the uninitiated (Cher 48, Sacr 60).
+- **B3 fell to a key defect.** The key required οὔτε and missed Philo's elided οὔτ'. Read by hand, after the run and not counted: Opif 134, the man after the image, "neither male nor female" (οὔτ' ἄρρεν οὔτε θῆλυ); Somn 2.184; and Gal 3:28 (οὐκ ἔνι ἄρσεν καὶ θῆλυ). Counted, Philo would carry 12.
+- **B9's Philo count is inflated** by arithmetic (μονάς); the Sibyllines' 12 are numerals. The real solitary is Philo's μόνωσις and the θεραπευταί (Vit Cont).
+- **The Scrolls' six:**
+  - B5 is 1QS 7:12–14 again: nakedness exposed and punished, which Thomas 37 turns into the condition of seeing. This is the same Community Rule the Last Supper transforms (#1819), and a candidate INVERT, not counted as one.
+  - B7: 4Q476, the rest of the sabbath.
+  - B11: the sons of light (1QS 1:9, 3:13, 3:24). That is a light given to a lot, not a light within, so it is a near miss for 24.
+  - B8: mostly the bare verb (a loose key), with Jubilees at 4Q216 7:9, "to keep sabbath with him in heaven and on earth".
+  - B9: CD 20, "the teacher of the yaḥid".
+  - B12: one weak hit.
+- **The Septuagint's ten** carry apparatus noise in several rows (Isa 50:9, Lev 18:11). Its real weight is in B7 and B8 (Lev 23:32, Exod 16:30, the land's sabbaths at 2 Chr 36:21) and in B13.
+
+T5.8. What B gives. Thomas's own furniture is Philo's. Of the thirteen configurations chosen as what Revelation lacks, Philo has eleven (twelve by hand), in the same senses, and in Philo's own work they are allegorical readings of the Septuagint. Read with T3, a single picture fits the counts, stated as a picture and not tested: **the members Thomas shares with Revelation are turned from vision into saying, and the room they are turned into is Philo's.** The standing, the single one, the image in light, the rest, the naked soul, the body a corpse, the knowing of oneself: these are where Thomas puts Revelation's expectation when it corrects it. That is the author's 09:50 claim about Thomas given a location: "a textual tradition without miracles, the supernatural, or the transformation of teaching to flesh and price". Philo is such a tradition, in extant text.
+
+T5.9. Two things this opens, neither tested:
+- **Thomas 13 as a composite of Revelation and Philo.** The spring that is measured out is Revelation's (the spring of the water of life, 21:6; the water of life at 22:1, 17). The good drunkenness from it is Philo's (LA 3.82, θεία μέθη). Revelation has drunkenness only as Babylon's (17:2, 6). If that holds, it is the composite rule with Philo as the second source, not a Synoptic Gospel. The spring-with-drunkenness key tried after the run was unusable (μεθ catches μεθ' for μετά), so this needs its own sealed key.
+- **The triangle with John.** John 20 makes the person named Thomas give up seeing-and-touching (T1.7, T4). In Philo, seeing is the highest sense and the sage stands. If Thomas is Revelation set in Philo's room, John's scene answers both rooms at once.
+
+T5.10. What this is and is not. One reader's keys on seats that differ in kind (verse, section, OCR line). Two keys were defective (B3 and A6) and are reported as they fell. The A-close calls are calls. The Hebrew keys are loose (`מת` and `ישבת` are short). 1 Enoch and the Hermetica are missing. Philo is the largest Greek corpus here after the Septuagint, which is why B-iv is also given per word.
+
+## T6. Owed, in order
 
 1. Reseal J9, J10 and J18 with the seated spellings and rerun them. Report them as resealed rows, not as the sealed ones.
 2. Done in T2 for John's speeches. Still owed: a non-pairing control book, named at the same rate, and blind reversal typing of the baseline and the controls.
@@ -198,6 +284,9 @@ The author pasted a review of this file. Claim by claim:
 7. A full map of the 114 sayings by the seated Coptic, read in order, each with Revelation, John and the Synoptics or none. That map is the body of the standalone.
 8. The composite rule over every Synoptic-shared saying of Thomas, with members sealed as words and absences checked against all of Revelation (T3.7, T3.9). Saying 16 resealed with οἶκος.
 9. Sardis and Laodicea as the reverse horn (T3.5 b). The whole letter to Laodicea against Thomas 3, 37, 81 and 108 as one distributed configuration, and Sardis against 11, with the letters' own anchors (the local references) set against what the sayings lack. The alternative to test beside it: Revelation answering a position Thomas later attests, without the book.
-11. Proposition 3 (T3.5) widened past the New Testament: the Septuagint, Philo, Josephus and the Pseudepigrapha as seated.
-12. A second reader, blind, to type KEEP and INVERT over the baseline, the controls and the Thomas scenes, and to name the purpose unprompted.
 10. R3 resealed inside regions: the letters, the throne, the close.
+11. Proposition 3 (T3.5) widened past the New Testament: done in T5 (A). Still owed: 1 Enoch (Greek fragments, if seated) and the Hermetica (a readable seat).
+12. A second reader, blind, to type KEEP and INVERT over the baseline, the controls and the Thomas scenes, and to name the purpose unprompted.
+13. Thomas 13 as a Revelation–Philo composite (T5.9), with a sealed key; then the composite rule run over every T3 row with Philo as the second source.
+14. 1QS 7:12–14 against Thomas 37 as an INVERT, typed by the second reader of item 12.
+15. The Philonic map: the 114 sayings typed for Philo's configurations, to see whether the room of T5.8 is the whole of Thomas outside its Revelation and Synoptic rows.
