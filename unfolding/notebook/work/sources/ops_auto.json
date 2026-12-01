@@ -1,0 +1,5062 @@
+{
+"REV001": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": true,
+"O10": true,
+"O11": false,
+"words": [
+240,
+32
+],
+"O7": false,
+"O8": true,
+"O13": true,
+"O14": false
+},
+"REV002": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+15,
+26
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV003": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+34,
+30
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV004": {
+"O5": true,
+"O6": true,
+"O1": false,
+"O9": true,
+"O10": false,
+"O11": false,
+"words": [
+57,
+59
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV005": {
+"O5": true,
+"O6": true,
+"O1": false,
+"O9": true,
+"O10": false,
+"O11": false,
+"words": [
+38,
+24
+],
+"O7": false,
+"O8": true,
+"O13": true,
+"O14": false
+},
+"REV006": {
+"O5": false,
+"O6": true,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+28,
+24
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV007": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+15,
+11
+],
+"O7": false,
+"O8": true,
+"O13": false,
+"O14": false
+},
+"REV008": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+42,
+34
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV009": {
+"O5": true,
+"O6": true,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+29,
+24
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV010": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+37,
+122
+],
+"O7": true,
+"O8": false,
+"O13": true,
+"O14": false
+},
+"REV011": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": true,
+"O10": false,
+"O11": false,
+"words": [
+24,
+54
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV012": {
+"O5": false,
+"O6": true,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+20,
+19
+],
+"O7": false,
+"O8": false,
+"O13": true,
+"O14": false
+},
+"REV013": {
+"O5": false,
+"O6": true,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+9,
+19
+],
+"O7": true,
+"O8": false,
+"O13": true,
+"O14": false
+},
+"REV014": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+21,
+26
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV015": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+15,
+27
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV016": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+55,
+24
+],
+"O7": false,
+"O8": true,
+"O13": true,
+"O14": false
+},
+"REV017": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+29,
+34
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": true
+},
+"REV018": {
+"O5": false,
+"O6": true,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+14,
+32
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV019": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+27,
+23
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV020": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+20,
+33
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV021": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+25,
+16
+],
+"O7": false,
+"O8": true,
+"O13": false,
+"O14": false
+},
+"REV022": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+44,
+63
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV023": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": true,
+"O10": false,
+"O11": true,
+"words": [
+108,
+58
+],
+"O7": false,
+"O8": true,
+"O13": true,
+"O14": false
+},
+"REV024": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+115,
+83
+],
+"O7": false,
+"O8": true,
+"O13": true,
+"O14": false
+},
+"REV025": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+24,
+26
+],
+"O7": false,
+"O8": false,
+"O13": true,
+"O14": false
+},
+"REV026": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": true,
+"O10": true,
+"O11": false,
+"words": [
+28,
+18
+],
+"O7": false,
+"O8": true,
+"O13": true,
+"O14": false
+},
+"REV027": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+10,
+16
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV028": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+32,
+46
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV029": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+20,
+60
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV030": {
+"O5": true,
+"O6": true,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+23,
+32
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV031": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": true,
+"O10": false,
+"O11": true,
+"words": [
+29,
+27
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV032": {
+"O5": false,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+4,
+27
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV033": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+39,
+39
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV034": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+22,
+34
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV035": {
+"O5": true,
+"O6": true,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+78,
+23
+],
+"O7": false,
+"O8": true,
+"O13": true,
+"O14": true
+},
+"REV036": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+20,
+26
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV037": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+30,
+68
+],
+"O7": true,
+"O8": false,
+"O13": true,
+"O14": false
+},
+"REV038": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+20,
+28
+],
+"O7": true,
+"O8": false,
+"O13": true,
+"O14": false
+},
+"REV039": {
+"O5": false,
+"O6": true,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+21,
+25
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV040": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+17,
+22
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV041": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+19,
+20
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV042": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+148,
+260
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV043": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+16,
+58
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV044": {
+"O5": true,
+"O6": true,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+12,
+28
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV045": {
+"O5": false,
+"O6": true,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+13,
+25
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV046": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+20,
+33
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV047": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": true,
+"O10": false,
+"O11": true,
+"words": [
+27,
+22
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV048": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+16,
+42
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV049": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+21,
+90
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV050": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+23,
+33
+],
+"O7": true,
+"O8": false,
+"O13": true,
+"O14": false
+},
+"REV051": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": true,
+"O10": false,
+"O11": false,
+"words": [
+15,
+27
+],
+"O7": true,
+"O8": false,
+"O13": true,
+"O14": false
+},
+"REV052": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+31,
+13
+],
+"O7": false,
+"O8": true,
+"O13": true,
+"O14": false
+},
+"REV053": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+23,
+76
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV054": {
+"O5": true,
+"O6": true,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+16,
+32
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": true
+},
+"REV055": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+31,
+28
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV056": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+28,
+26
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV057": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+93,
+57
+],
+"O7": false,
+"O8": true,
+"O13": true,
+"O14": false
+},
+"REV058": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": true,
+"O10": true,
+"O11": false,
+"words": [
+158,
+56
+],
+"O7": false,
+"O8": true,
+"O13": false,
+"O14": false
+},
+"REV059": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+92,
+26
+],
+"O7": false,
+"O8": true,
+"O13": false,
+"O14": false
+},
+"REV060": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+17,
+85
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV061": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+10,
+13
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV062": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+8,
+27
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV063": {
+"O5": true,
+"O6": true,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+94,
+59
+],
+"O7": false,
+"O8": true,
+"O13": false,
+"O14": false
+},
+"REV064": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+19,
+36
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV065": {
+"O5": true,
+"O6": true,
+"O1": false,
+"O9": true,
+"O10": false,
+"O11": false,
+"words": [
+22,
+32
+],
+"O7": true,
+"O8": false,
+"O13": true,
+"O14": false
+},
+"REV066": {
+"O5": true,
+"O6": true,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+21,
+32
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV067": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+20,
+37
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV068": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+20,
+48
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV069": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": true,
+"O10": false,
+"O11": false,
+"words": [
+63,
+38
+],
+"O7": false,
+"O8": true,
+"O13": false,
+"O14": false
+},
+"REV070": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+27,
+46
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV071": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+20,
+26
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV072": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+32,
+68
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV073": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+24,
+49
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV074": {
+"O5": false,
+"O6": true,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+16,
+23
+],
+"O7": true,
+"O8": false,
+"O13": true,
+"O14": true
+},
+"REV075": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+23,
+39
+],
+"O7": true,
+"O8": false,
+"O13": true,
+"O14": false
+},
+"REV076": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+79,
+164
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV077": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+91,
+32
+],
+"O7": false,
+"O8": true,
+"O13": true,
+"O14": false
+},
+"REV078": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": true,
+"O10": false,
+"O11": false,
+"words": [
+24,
+44
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV079": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+21,
+28
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV080": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+18,
+96
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV081": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+7,
+43
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV082": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+28,
+28
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV083": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+21,
+59
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV084": {
+"O5": false,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+22,
+62
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV085": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": true,
+"O10": false,
+"O11": false,
+"words": [
+66,
+85
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV086": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+28,
+56
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV087": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": true,
+"O10": false,
+"O11": false,
+"words": [
+32,
+55
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV088": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+17,
+60
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV089": {
+"O5": false,
+"O6": true,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+30,
+24
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV090": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+73,
+145
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV091": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+70,
+32
+],
+"O7": false,
+"O8": true,
+"O13": false,
+"O14": false
+},
+"REV092": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": true,
+"O10": false,
+"O11": false,
+"words": [
+37,
+45
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV093": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+23,
+48
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV094": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+35,
+28
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV095": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+47,
+74
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV096": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+95,
+76
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV097": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+34,
+22
+],
+"O7": false,
+"O8": true,
+"O13": false,
+"O14": false
+},
+"REV098": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+23,
+19
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV099": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+19,
+39
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV100": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+19,
+32
+],
+"O7": true,
+"O8": false,
+"O13": true,
+"O14": false
+},
+"REV101": {
+"O5": false,
+"O6": false,
+"O1": true,
+"O9": true,
+"O10": false,
+"O11": false,
+"words": [
+69,
+62
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV102": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+11,
+44
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV103": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+24,
+51
+],
+"O7": true,
+"O8": false,
+"O13": true,
+"O14": false
+},
+"REV104": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+41,
+74
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV105": {
+"O5": false,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+45,
+73
+],
+"O7": true,
+"O8": false,
+"O13": true,
+"O14": false
+},
+"REV106": {
+"O5": false,
+"O6": false,
+"O1": true,
+"O9": true,
+"O10": false,
+"O11": true,
+"words": [
+21,
+68
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV107": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+20,
+37
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV108": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+20,
+60
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV109": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+50,
+85
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV110": {
+"O5": false,
+"O6": true,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+44,
+32
+],
+"O7": false,
+"O8": true,
+"O13": false,
+"O14": false
+},
+"REV111": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+11,
+42
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV112": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+120,
+86
+],
+"O7": false,
+"O8": true,
+"O13": true,
+"O14": false
+},
+"REV113": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": true,
+"O10": false,
+"O11": false,
+"words": [
+67,
+52
+],
+"O7": false,
+"O8": true,
+"O13": false,
+"O14": false
+},
+"REV114": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+26,
+26
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV115": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+12,
+50
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV116": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+31,
+51
+],
+"O7": true,
+"O8": false,
+"O13": true,
+"O14": false
+},
+"REV117": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+30,
+107
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV118": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+25,
+36
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV119": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+17,
+28
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV120": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+26,
+50
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV121": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+9,
+49
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV122": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+27,
+81
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV123": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+23,
+64
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": true
+},
+"REV124": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+50,
+39
+],
+"O7": false,
+"O8": true,
+"O13": false,
+"O14": false
+},
+"REV125": {
+"O5": false,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+29,
+61
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV126": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": true,
+"O10": false,
+"O11": true,
+"words": [
+136,
+100
+],
+"O7": false,
+"O8": true,
+"O13": true,
+"O14": false
+},
+"REV127": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+17,
+29
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV128": {
+"O5": false,
+"O6": true,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+16,
+59
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV129": {
+"O5": true,
+"O6": true,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+16,
+28
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV130": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+20,
+54
+],
+"O7": true,
+"O8": false,
+"O13": true,
+"O14": false
+},
+"REV131": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+48,
+90
+],
+"O7": true,
+"O8": false,
+"O13": true,
+"O14": false
+},
+"REV132": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": true,
+"O10": false,
+"O11": false,
+"words": [
+64,
+55
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV133": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+22,
+102
+],
+"O7": true,
+"O8": false,
+"O13": true,
+"O14": false
+},
+"REV134": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+25,
+34
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV135": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+25,
+52
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": true
+},
+"REV136": {
+"O5": false,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+4,
+129
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV137": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+32,
+28
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV138": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+34,
+33
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV139": {
+"O5": true,
+"O6": true,
+"O1": false,
+"O9": true,
+"O10": false,
+"O11": true,
+"words": [
+27,
+19
+],
+"O7": false,
+"O8": true,
+"O13": false,
+"O14": false
+},
+"REV140": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+41,
+88
+],
+"O7": true,
+"O8": false,
+"O13": true,
+"O14": false
+},
+"REV141": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+36,
+25
+],
+"O7": false,
+"O8": true,
+"O13": false,
+"O14": false
+},
+"REV142": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+21,
+33
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV143": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+15,
+24
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV144": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+23,
+26
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV145": {
+"O5": false,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+34,
+45
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV146": {
+"O5": false,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+18,
+27
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV147": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+29,
+28
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV148": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+200,
+77
+],
+"O7": false,
+"O8": true,
+"O13": true,
+"O14": false
+},
+"REV149": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+27,
+27
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"REV150": {
+"O5": false,
+"O6": true,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+27,
+32
+],
+"O7": false,
+"O8": false,
+"O13": true,
+"O14": false
+},
+"REV151": {
+"O5": false,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+30,
+20
+],
+"O7": false,
+"O8": true,
+"O13": false,
+"O14": false
+},
+"REV152": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": true,
+"O10": true,
+"O11": true,
+"words": [
+134,
+191
+],
+"O7": true,
+"O8": false,
+"O13": true,
+"O14": false
+},
+"REV153": {
+"O5": false,
+"O6": false,
+"O1": true,
+"O9": true,
+"O10": false,
+"O11": true,
+"words": [
+105,
+84
+],
+"O7": false,
+"O8": false,
+"O13": true,
+"O14": false
+},
+"REV154": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": true,
+"O10": true,
+"O11": false,
+"words": [
+240,
+32
+],
+"O7": false,
+"O8": true,
+"O13": true,
+"O14": false
+},
+"REV155": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+223,
+204
+],
+"O7": false,
+"O8": false,
+"O13": true,
+"O14": false
+},
+"REV156": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": true,
+"O10": false,
+"O11": false,
+"words": [
+204,
+69
+],
+"O7": false,
+"O8": true,
+"O13": true,
+"O14": false
+},
+"REV157": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": true,
+"O10": true,
+"O11": false,
+"words": [
+330,
+109
+],
+"O7": false,
+"O8": true,
+"O13": true,
+"O14": true
+},
+"REV158": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+9,
+86
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LET001": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+12,
+24
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LET004": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": true,
+"O10": false,
+"O11": false,
+"words": [
+47,
+51
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LET005": {
+"O5": false,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+23,
+26
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LET006": {
+"O5": false,
+"O6": true,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+15,
+71
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LET007": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": true,
+"O10": false,
+"O11": false,
+"words": [
+82,
+32
+],
+"O7": false,
+"O8": true,
+"O13": false,
+"O14": false
+},
+"LET008": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": true,
+"O10": false,
+"O11": false,
+"words": [
+85,
+77
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LET009": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+12,
+52
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LET010": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+37,
+36
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LET011": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": true,
+"O10": false,
+"O11": false,
+"words": [
+43,
+19
+],
+"O7": false,
+"O8": true,
+"O13": false,
+"O14": false
+},
+"LET012": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+18,
+58
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LET013": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+74,
+42
+],
+"O7": false,
+"O8": true,
+"O13": false,
+"O14": false
+},
+"LET014": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+60,
+15
+],
+"O7": false,
+"O8": true,
+"O13": false,
+"O14": false
+},
+"LET016": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": true,
+"O10": false,
+"O11": false,
+"words": [
+18,
+28
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LET017": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+20,
+44
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LET018": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+23,
+20
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LET019": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+69,
+135
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LET020": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": true,
+"O10": false,
+"O11": false,
+"words": [
+75,
+56
+],
+"O7": false,
+"O8": true,
+"O13": true,
+"O14": false
+},
+"LET021": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+15,
+10
+],
+"O7": false,
+"O8": true,
+"O13": false,
+"O14": false
+},
+"LET022": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+78,
+70
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LET023": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+25,
+34
+],
+"O7": true,
+"O8": false,
+"O13": true,
+"O14": false
+},
+"LET024": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": true,
+"O11": false,
+"words": [
+60,
+13
+],
+"O7": false,
+"O8": true,
+"O13": false,
+"O14": false
+},
+"LET025": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+25,
+7
+],
+"O7": false,
+"O8": true,
+"O13": false,
+"O14": false
+},
+"LET026": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+65,
+28
+],
+"O7": false,
+"O8": true,
+"O13": false,
+"O14": false
+},
+"LET027": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+44,
+34
+],
+"O7": false,
+"O8": true,
+"O13": false,
+"O14": false
+},
+"LET028": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": true,
+"O10": false,
+"O11": false,
+"words": [
+49,
+36
+],
+"O7": false,
+"O8": true,
+"O13": false,
+"O14": false
+},
+"LET029": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": true,
+"O10": true,
+"O11": true,
+"words": [
+131,
+69
+],
+"O7": false,
+"O8": true,
+"O13": false,
+"O14": false
+},
+"LET030": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": true,
+"O10": true,
+"O11": false,
+"words": [
+86,
+70
+],
+"O7": false,
+"O8": false,
+"O13": true,
+"O14": false
+},
+"LET031": {
+"O5": true,
+"O6": true,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+83,
+71
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LET032": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+29,
+53
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LET033": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+47,
+56
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LET034": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+10,
+19
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LET035": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+131,
+42
+],
+"O7": false,
+"O8": true,
+"O13": true,
+"O14": false
+},
+"LET036": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+18,
+21
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LET037": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+18,
+50
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LET038": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+59,
+47
+],
+"O7": false,
+"O8": true,
+"O13": false,
+"O14": false
+},
+"LET039": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+50,
+73
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LET040": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+61,
+54
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LET041": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+170,
+22
+],
+"O7": false,
+"O8": true,
+"O13": false,
+"O14": false
+},
+"LET042": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+49,
+68
+],
+"O7": true,
+"O8": false,
+"O13": true,
+"O14": false
+},
+"LET043": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": true,
+"O10": false,
+"O11": false,
+"words": [
+153,
+66
+],
+"O7": false,
+"O8": true,
+"O13": false,
+"O14": false
+},
+"LET044": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": true,
+"O10": false,
+"O11": true,
+"words": [
+21,
+55
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LET045": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+28,
+9
+],
+"O7": false,
+"O8": true,
+"O13": false,
+"O14": false
+},
+"LET046": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+17,
+61
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LET047": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+20,
+34
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LET048": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+105,
+24
+],
+"O7": false,
+"O8": true,
+"O13": false,
+"O14": false
+},
+"LET049": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+8,
+40
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": true
+},
+"LET050": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+25,
+32
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": true
+},
+"LET051": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": true,
+"O10": true,
+"O11": true,
+"words": [
+83,
+89
+],
+"O7": false,
+"O8": false,
+"O13": true,
+"O14": true
+},
+"LET052": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": true,
+"O10": false,
+"O11": false,
+"words": [
+144,
+66
+],
+"O7": false,
+"O8": true,
+"O13": true,
+"O14": false
+},
+"JOS001": {
+"O5": true,
+"O6": null,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+37,
+132
+]
+},
+"JOS002": {
+"O5": false,
+"O6": null,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+25,
+140
+]
+},
+"JOS003": {
+"O5": false,
+"O6": null,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+11,
+118
+]
+},
+"JOS005": {
+"O5": true,
+"O6": null,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+29,
+137
+]
+},
+"JOS007": {
+"O5": false,
+"O6": null,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+34,
+104
+]
+},
+"JOS008": {
+"O5": true,
+"O6": null,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+116,
+92
+]
+},
+"JOS009": {
+"O5": false,
+"O6": null,
+"O1": false,
+"O9": true,
+"O10": false,
+"O11": false,
+"words": [
+71,
+94
+]
+},
+"JOS010": {
+"O5": false,
+"O6": null,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+8,
+103
+]
+},
+"JOS011": {
+"O5": false,
+"O6": null,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+18,
+81
+]
+},
+"JOS013": {
+"O5": false,
+"O6": null,
+"O1": false,
+"O9": true,
+"O10": false,
+"O11": false,
+"words": [
+30,
+162
+]
+},
+"JOS014": {
+"O5": true,
+"O6": null,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+18,
+104
+]
+},
+"JOS015": {
+"O5": false,
+"O6": null,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+20,
+126
+]
+},
+"JOS016": {
+"O5": true,
+"O6": null,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+31,
+112
+]
+},
+"JOS017": {
+"O5": true,
+"O6": null,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+18,
+162
+]
+},
+"JOS018": {
+"O5": true,
+"O6": null,
+"O1": false,
+"O9": true,
+"O10": false,
+"O11": false,
+"words": [
+24,
+123
+]
+},
+"JOS019": {
+"O5": true,
+"O6": null,
+"O1": false,
+"O9": true,
+"O10": false,
+"O11": false,
+"words": [
+184,
+110
+]
+},
+"JOS020": {
+"O5": true,
+"O6": null,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+119,
+114
+]
+},
+"JOS021": {
+"O5": true,
+"O6": null,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+38,
+71
+]
+},
+"JOS022": {
+"O5": true,
+"O6": null,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+20,
+134
+]
+},
+"JOS023": {
+"O5": true,
+"O6": null,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+31,
+59
+]
+},
+"JOS024": {
+"O5": true,
+"O6": null,
+"O1": true,
+"O9": true,
+"O10": false,
+"O11": true,
+"words": [
+498,
+179
+]
+},
+"JOS025": {
+"O5": true,
+"O6": null,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+74,
+123
+]
+},
+"JOS026": {
+"O5": true,
+"O6": null,
+"O1": false,
+"O9": true,
+"O10": false,
+"O11": false,
+"words": [
+29,
+89
+]
+},
+"JOS027": {
+"O5": true,
+"O6": null,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+76,
+127
+]
+},
+"JOS028": {
+"O5": false,
+"O6": null,
+"O1": true,
+"O9": true,
+"O10": false,
+"O11": false,
+"words": [
+25,
+102
+]
+},
+"JOS029": {
+"O5": true,
+"O6": null,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+45,
+147
+]
+},
+"JOS031": {
+"O5": false,
+"O6": null,
+"O1": false,
+"O9": true,
+"O10": false,
+"O11": true,
+"words": [
+20,
+137
+]
+},
+"JOS032": {
+"O5": true,
+"O6": null,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+30,
+116
+]
+},
+"JOS033": {
+"O5": true,
+"O6": null,
+"O1": false,
+"O9": true,
+"O10": false,
+"O11": false,
+"words": [
+21,
+87
+]
+},
+"JOS034": {
+"O5": true,
+"O6": null,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+9,
+169
+]
+},
+"JOS035": {
+"O5": true,
+"O6": null,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+153,
+139
+]
+},
+"JOS037": {
+"O5": false,
+"O6": null,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+16,
+148
+]
+},
+"DSS006": {
+"O5": true,
+"O6": false
+},
+"DSS007": {
+"O5": true,
+"O6": false
+},
+"DSS008": {
+"O5": true,
+"O6": false
+},
+"DSS009": {
+"O5": true,
+"O6": false
+},
+"DSS011": {
+"O5": true,
+"O6": false
+},
+"DSS012": {
+"O5": true,
+"O6": false
+},
+"DSS014": {
+"O5": true,
+"O6": false
+},
+"DSS016": {
+"O5": true,
+"O6": false
+},
+"DSS018": {
+"O5": false,
+"O6": false
+},
+"DSS020": {
+"O5": true,
+"O6": false
+},
+"DSS021": {
+"O5": true,
+"O6": false
+},
+"DSS022": {
+"O5": true,
+"O6": false
+},
+"DSS023": {
+"O5": true,
+"O6": false
+},
+"DSS024": {
+"O5": false,
+"O6": false
+},
+"DSS025": {
+"O5": true,
+"O6": false
+},
+"DSS026": {
+"O5": true,
+"O6": false
+},
+"DSS027": {
+"O5": true,
+"O6": false
+},
+"DSS030": {
+"O5": true,
+"O6": false
+},
+"DSS031": {
+"O5": true,
+"O6": false
+},
+"DSS032": {
+"O5": false,
+"O6": false
+},
+"DSS033": {
+"O5": true,
+"O6": false
+},
+"DSS034": {
+"O5": true,
+"O6": false
+},
+"DSS035": {
+"O5": false,
+"O6": false
+},
+"DSS036": {
+"O5": true,
+"O6": true
+},
+"DSS037": {
+"O5": true,
+"O6": false
+},
+"DSS038": {
+"O5": false,
+"O6": false
+},
+"DSS039": {
+"O5": false,
+"O6": false
+},
+"DSS040": {
+"O5": false,
+"O6": false
+},
+"DSS042": {
+"O5": true,
+"O6": false
+},
+"DSS043": {
+"O5": false,
+"O6": false
+},
+"DSS044": {
+"O5": true,
+"O6": false
+},
+"DSS045": {
+"O5": false,
+"O6": false
+},
+"DSS047": {
+"O5": true,
+"O6": false
+},
+"DSS048": {
+"O5": false,
+"O6": false
+},
+"DSS049": {
+"O5": false,
+"O6": true
+},
+"DSS050": {
+"O5": true,
+"O6": false
+},
+"DSS051": {
+"O5": true,
+"O6": false
+},
+"DSS052": {
+"O5": true,
+"O6": false
+},
+"DSS053": {
+"O5": false,
+"O6": false
+},
+"DSS054": {
+"O5": false,
+"O6": false
+},
+"DSS055": {
+"O5": false,
+"O6": false
+},
+"DSS056": {
+"O5": false,
+"O6": false
+},
+"DSS057": {
+"O5": true,
+"O6": false
+},
+"DSS058": {
+"O5": true,
+"O6": false
+},
+"DSS059": {
+"O5": true,
+"O6": false
+},
+"DSS060": {
+"O5": false,
+"O6": false
+},
+"DSS061": {
+"O5": true,
+"O6": false
+},
+"DSS062": {
+"O5": false,
+"O6": false
+},
+"DSS063": {
+"O5": true,
+"O6": false
+},
+"DSS064": {
+"O5": false,
+"O6": false
+},
+"DSS065": {
+"O5": false,
+"O6": false
+},
+"DSS068": {
+"O5": true,
+"O6": false
+},
+"LXN001": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": true,
+"O10": false,
+"O11": false,
+"words": [
+22,
+23
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": true
+},
+"LXN002": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+24,
+175
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": true
+},
+"LXN004": {
+"O5": false,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+20,
+24
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": true
+},
+"LXN005": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+24,
+16
+],
+"O7": false,
+"O8": true,
+"O13": true,
+"O14": false
+},
+"LXN006": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+20,
+40
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LXN007": {
+"O5": false,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+33,
+14
+],
+"O7": false,
+"O8": true,
+"O13": false,
+"O14": false
+},
+"LXN008": {
+"O5": false,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+12,
+12
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LXN009": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+18,
+17
+],
+"O7": false,
+"O8": false,
+"O13": true,
+"O14": false
+},
+"LXN010": {
+"O5": false,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+33,
+23
+],
+"O7": false,
+"O8": true,
+"O13": true,
+"O14": true
+},
+"LXN013": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+11,
+208
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LXN014": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+15,
+22
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LXN015": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+10,
+12
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LXN016": {
+"O5": true,
+"O6": true,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+12,
+24
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LXN018": {
+"O5": false,
+"O6": true,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+17,
+10
+],
+"O7": false,
+"O8": true,
+"O13": false,
+"O14": false
+},
+"LXN019": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+21,
+35
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LXN020": {
+"O5": false,
+"O6": true,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+15,
+10
+],
+"O7": false,
+"O8": true,
+"O13": false,
+"O14": false
+},
+"LXN021": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+60,
+328
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LXN022": {
+"O5": false,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+56,
+21
+],
+"O7": false,
+"O8": true,
+"O13": true,
+"O14": false
+},
+"LXN023": {
+"O5": false,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+18,
+10
+],
+"O7": false,
+"O8": true,
+"O13": false,
+"O14": false
+},
+"LXN024": {
+"O5": false,
+"O6": true,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+18,
+27
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LXN025": {
+"O5": false,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+23,
+36
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LXN026": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+16,
+16
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LXN027": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": true,
+"O10": true,
+"O11": true,
+"words": [
+23,
+25
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LXN028": {
+"O5": true,
+"O6": true,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+29,
+27
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LXN029": {
+"O5": false,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+20,
+25
+],
+"O7": false,
+"O8": false,
+"O13": true,
+"O14": false
+},
+"LXN030": {
+"O5": false,
+"O6": true,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+25,
+11
+],
+"O7": false,
+"O8": true,
+"O13": true,
+"O14": false
+},
+"LXN031": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+16,
+40
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LXN032": {
+"O5": false,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+23,
+16
+],
+"O7": false,
+"O8": true,
+"O13": false,
+"O14": false
+},
+"LXN033": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+29,
+10
+],
+"O7": false,
+"O8": true,
+"O13": false,
+"O14": false
+},
+"LXN034": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+23,
+201
+],
+"O7": true,
+"O8": false,
+"O13": true,
+"O14": false
+},
+"LXN035": {
+"O5": false,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+20,
+29
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": true
+},
+"LXN036": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+26,
+23
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LXN037": {
+"O5": true,
+"O6": true,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+9,
+24
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LXN038": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+19,
+20
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LXN039": {
+"O5": false,
+"O6": true,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+18,
+11
+],
+"O7": false,
+"O8": true,
+"O13": false,
+"O14": false
+},
+"LXN040": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+25,
+29
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LXN041": {
+"O5": false,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": true,
+"O11": false,
+"words": [
+35,
+35
+],
+"O7": false,
+"O8": false,
+"O13": true,
+"O14": false
+},
+"LXT003": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+115,
+30
+],
+"O7": false,
+"O8": true,
+"O13": true,
+"O14": false
+},
+"LXT005": {
+"O5": false,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+22,
+19
+],
+"O7": false,
+"O8": false,
+"O13": true,
+"O14": false
+},
+"LXT006": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+27,
+105
+],
+"O7": true,
+"O8": false,
+"O13": true,
+"O14": false
+},
+"LXT007": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+17,
+328
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LXT008": {
+"O5": false,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": true,
+"O11": true,
+"words": [
+9,
+32
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LXT010": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+10,
+22
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LXT011": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+35,
+24
+],
+"O7": false,
+"O8": true,
+"O13": false,
+"O14": false
+},
+"LXT013": {
+"O5": false,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+33,
+22
+],
+"O7": false,
+"O8": true,
+"O13": false,
+"O14": false
+},
+"LXT014": {
+"O5": false,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+15,
+16
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LXT015": {
+"O5": false,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+23,
+13
+],
+"O7": false,
+"O8": true,
+"O13": true,
+"O14": false
+},
+"LXT016": {
+"O5": false,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+17,
+26
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LXT017": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+27,
+23
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LXT021": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+29,
+41
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LXT022": {
+"O5": false,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+17,
+23
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LXT023": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": true,
+"O10": false,
+"O11": false,
+"words": [
+81,
+26
+],
+"O7": false,
+"O8": true,
+"O13": false,
+"O14": false
+},
+"LXT024": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+25,
+14
+],
+"O7": false,
+"O8": true,
+"O13": false,
+"O14": false
+},
+"LXT027": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": true,
+"O10": true,
+"O11": true,
+"words": [
+21,
+33
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LXT028": {
+"O5": false,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": true,
+"O11": false,
+"words": [
+13,
+10
+],
+"O7": false,
+"O8": true,
+"O13": false,
+"O14": false
+},
+"LXT029": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+27,
+30
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LXT031": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+32,
+30
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LXT032": {
+"O5": true,
+"O6": true,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+36,
+26
+],
+"O7": false,
+"O8": true,
+"O13": false,
+"O14": false
+},
+"LXT033": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+23,
+267
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LXT034": {
+"O5": false,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": true,
+"O11": false,
+"words": [
+15,
+22
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LXT035": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+15,
+26
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LXT036": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+16,
+26
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LXT037": {
+"O5": true,
+"O6": true,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+28,
+26
+],
+"O7": false,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LXT039": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+9,
+12
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"LXT041": {
+"O5": false,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+15,
+10
+],
+"O7": false,
+"O8": true,
+"O13": false,
+"O14": false
+},
+"LXT043": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+17,
+34
+],
+"O7": true,
+"O8": false,
+"O13": false,
+"O14": false
+},
+"PHI001": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+20,
+267
+]
+},
+"PHI002": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+35,
+326
+]
+},
+"PHI003": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+21,
+60
+]
+},
+"PHI004": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+45,
+78
+]
+},
+"PHI005": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+19,
+34
+]
+},
+"PHI007": {
+"O5": true,
+"O6": false,
+"O1": true,
+"O9": false,
+"O10": false,
+"O11": false,
+"words": [
+18,
+212
+]
+},
+"PHI008": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": true,
+"O10": false,
+"O11": true,
+"words": [
+67,
+363
+]
+},
+"PHI009": {
+"O5": true,
+"O6": false
+},
+"PHI010": {
+"O5": true,
+"O6": false,
+"O1": false,
+"O9": false,
+"O10": false,
+"O11": true,
+"words": [
+8,
+228
+]
+}
+}

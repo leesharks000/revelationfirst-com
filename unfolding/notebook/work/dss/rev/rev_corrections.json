@@ -1,0 +1,15 @@
+{
+ "note": "Recorded after the sealed run (rev_check.json), not counted as sealed. Each was tested by script and read in the seat.",
+ "corrections": [
+  {"rev": "21:3", "scroll": "11Q19", "kind": "the seat's elision", "was": "μετ αυτων", "now": "μετ.{0,2}αυτων (Nestle writes μετ’ αὐτῶν)", "holds": true, "at": "11Q19 XXIX 7-8: ושכנתי את׳מה לעולם ועד"},
+  {"rev": "21:16", "scroll": "4Q554", "kind": "Aramaic spelling", "was": "ארכ, פותי", "now": "אורכ|ארכ, פותי|פתי", "holds": true, "at": "4Q554 f1ii 8-11"},
+  {"rev": "11:3-6", "scroll": "4Q175", "kind": "the seat's spelling", "was": "נביא", "now": "נבי (4Q175 1:5 writes נבי אקים)", "holds": true, "at": "4Q175 1:5"},
+  {"rev": "21:23; 22:5", "scroll": "4Q405", "kind": "Greek pattern", "was": "φωτιζ|φωσ", "now": "φωτ (εφωτισεν, φωτοσ, φωτισει)", "holds": true, "at": "4Q405 f6 3-6"}
+ ],
+ "read_down": [
+  {"rev": "22:1-2; 2:7", "scroll": "1QHa", "the rule's first window": "X 26-29 (fire consuming trees; many waters): wrong place", "named place": "XVI 5-11: עצי חיים במעין רז … ויפתח למים חיים; holds on reading at the place named"},
+  {"rev": "21:27", "scroll": "11Q19", "the rule's first window": "XVI 2-5 (restored; a priest's purity)", "extant letters": "XLV 7-10, the place named; XLV 11-14: לוא יבוא אל כול עיר המקדש … ולוא יטמאו את העיר אשר אני שוכן בתוכ׳ה"},
+  {"rev": "4:6-9; 5:11", "scroll": "4Q405", "the rule's window": "crosses fragments 20i and 20ii-22", "on reading": "20ii-22 2-3 alone: מושב ככסא מלכות׳ו … מרכבות כבוד׳ו … כרובי קודש"}
+ ],
+ "after_corrections": "26 of 26 sealed rows"
+}

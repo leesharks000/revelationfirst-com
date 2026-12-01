@@ -1,0 +1,4436 @@
+[
+{
+"id": "REV001",
+"source": "Revelation",
+"matt": "20:1-16",
+"src_ref": "Rev 22:12-13",
+"src_text": "the speaker comes with his wage, to give to each as his work is; he is first and last",
+"matt_text": "a householder pays the last as the first, beginning from the last",
+"move": "STAGE the collision; ENACT the title",
+"lemmas": [
+"μισθός",
+"ἀποδίδωμι",
+"πρῶτος",
+"ἔσχατος"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV002",
+"source": "Revelation",
+"matt": "20:2",
+"src_ref": "Rev 6:6",
+"src_text": "a measure of wheat for a denarius",
+"matt_text": "a denarius for the day",
+"move": "KEEP the price; the bearer exchanged (rider, householder)",
+"lemmas": [
+"δηνάριον"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV003",
+"source": "Revelation",
+"matt": "11:29-30",
+"src_ref": "Rev 6:5",
+"src_text": "the rider holds a balance",
+"matt_text": "take my yoke; my yoke is kind",
+"move": "the bearer exchanged (rider, teacher); the sign turned (dearth, rest)",
+"lemmas": [
+"ζυγός"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV004",
+"source": "Revelation",
+"matt": "19:21-23",
+"src_ref": "Rev 3:17-18",
+"src_text": "to the rich one who is poor: buy from me, to be rich",
+"matt_text": "to the rich one: sell, give to the poor, have treasure",
+"move": "OPPOSE the act (buy, sell)",
+"lemmas": [
+"πλούσιος"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV005",
+"source": "Revelation",
+"matt": "19:28",
+"src_ref": "Rev 3:21",
+"src_text": "I will give the conqueror to sit with me on my throne",
+"matt_text": "you who followed shall sit on twelve thrones",
+"move": "KEEP; the promise said to followers",
+"lemmas": [
+"καθίζω",
+"θρόνος"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV006",
+"source": "Revelation",
+"matt": "20:23",
+"src_ref": "Rev 3:21",
+"src_text": "I will give to sit",
+"matt_text": "to sit is not mine to give",
+"move": "TURN the sign",
+"lemmas": [
+"καθίζω",
+"δίδωμι"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV007",
+"source": "Revelation",
+"matt": "26:48",
+"src_ref": "Rev 3:19",
+"src_text": "as many as I love I reprove and chasten",
+"matt_text": "whomever I kiss, he it is: seize him",
+"move": "MOVE the line to the adversary's mouth; its object the teacher",
+"lemmas": [
+"φιλέω"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV008",
+"source": "Revelation",
+"matt": "27:6-8",
+"src_ref": "Rev 5:9",
+"src_text": "the Lamb bought for God by his blood",
+"matt_text": "the chief priests bought a field with the price of blood",
+"move": "EXCHANGE the buyer across the sides",
+"lemmas": [
+"ἀγοράζω",
+"αἷμα"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV009",
+"source": "Revelation",
+"matt": "21:12",
+"src_ref": "Rev 13:17",
+"src_text": "none may buy or sell but who has the mark",
+"matt_text": "he cast out all who sold and bought in the temple",
+"move": "OPPOSE (the market closed to all but its own; the market cast out)",
+"lemmas": [
+"ἀγοράζω",
+"πωλέω"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV010",
+"source": "Revelation",
+"matt": "22:19-21",
+"src_ref": "Rev 13:14-17",
+"src_text": "the image all must bow to, and the mark for buying",
+"matt_text": "whose image is this, on the coin",
+"move": "KEEP the image and the coin; the claim divided (Caesar's, God's)",
+"lemmas": [
+"εἰκών"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV011",
+"source": "Revelation",
+"matt": "13:45-46",
+"src_ref": "Rev 18:11-12",
+"src_text": "the merchants weep: no one buys their pearls",
+"matt_text": "a merchant sells all and buys one pearl",
+"move": "TURN the sign",
+"lemmas": [
+"ἔμπορος",
+"μαργαρίτης"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV012",
+"source": "Revelation",
+"matt": "26:50",
+"src_ref": "Rev 20:2",
+"src_text": "the angel seized the dragon",
+"matt_text": "they laid hands on Jesus and seized him",
+"move": "EXCHANGE the patient (adversary, teacher)",
+"lemmas": [
+"κρατέω"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV013",
+"source": "Revelation",
+"matt": "27:2",
+"src_ref": "Rev 20:2",
+"src_text": "and bound him",
+"matt_text": "having bound him they led him away",
+"move": "EXCHANGE the patient",
+"lemmas": [
+"δέω"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV014",
+"source": "Revelation",
+"matt": "26:52",
+"src_ref": "Rev 13:10",
+"src_text": "who kills by the sword must by the sword be killed",
+"matt_text": "all who take the sword shall perish by the sword",
+"move": "KEEP, as the teacher's saying",
+"lemmas": [
+"μάχαιρα"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV015",
+"source": "Revelation",
+"matt": "10:34",
+"src_ref": "Rev 6:4",
+"src_text": "it was given him to take peace from the earth; a great sword was given",
+"matt_text": "I came not to cast peace on the earth but a sword",
+"move": "the bearer exchanged (rider, teacher, in the first person)",
+"lemmas": [
+"εἰρήνη",
+"μάχαιρα"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV016",
+"source": "Revelation",
+"matt": "16:18-19",
+"src_ref": "Rev 1:18",
+"src_text": "I have the keys of death and of Hades",
+"matt_text": "the gates of Hades; I will give you the keys; bind and loose",
+"move": "EXCHANGE the holder (speaker, follower)",
+"lemmas": [
+"ᾅδης",
+"κλείς"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV017",
+"source": "Revelation",
+"matt": "4:9-10",
+"src_ref": "Rev 3:9",
+"src_text": "those of Satan's synagogue made to bow before the faithful",
+"matt_text": "Satan asks to be bowed to; begone, Satan",
+"move": "EXCHANGE (who bows to whom)",
+"lemmas": [
+"προσκυνέω",
+"Σατανᾶς"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV018",
+"source": "Revelation",
+"matt": "4:1",
+"src_ref": "Rev 2:10",
+"src_text": "the devil will throw some of you into prison to be tried",
+"matt_text": "led up to be tried by the devil",
+"move": "EXCHANGE the patient (faithful, teacher)",
+"lemmas": [
+"διάβολος",
+"πειράζω"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV019",
+"source": "Revelation",
+"matt": "27:29",
+"src_ref": "Rev 6:2",
+"src_text": "a crown was given him, and he went out conquering",
+"matt_text": "they plaited a crown of thorns and set it on his head",
+"move": "TURN the sign; the patient the teacher",
+"lemmas": [
+"στέφανος"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV020",
+"source": "Revelation",
+"matt": "13:39",
+"src_ref": "Rev 14:15",
+"src_text": "an angel cries: reap, the harvest of the earth is ripe",
+"matt_text": "the harvest is the end of the age; the reapers are angels",
+"move": "KEEP, as a likeness explained",
+"lemmas": [
+"θερισμός",
+"ἄγγελος"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV021",
+"source": "Revelation",
+"matt": "16:27",
+"src_ref": "Rev 22:12",
+"src_text": "to give to each as his work is",
+"matt_text": "he will give to each according to his doing",
+"move": "KEEP, as the teacher's saying of the Son of Man",
+"lemmas": [
+"ἀποδίδωμι",
+"ἕκαστος"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV022",
+"source": "Revelation",
+"matt": "25:31-32",
+"src_ref": "Rev 20:11-12",
+"src_text": "a great white throne; the dead judged by their works",
+"matt_text": "he will sit on the throne of his glory; the nations gathered and parted",
+"move": "KEEP; told as a scene of sheep and goats",
+"lemmas": [
+"θρόνος"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV023",
+"source": "Revelation",
+"matt": "17:2-7",
+"src_ref": "Rev 1:16-17",
+"src_text": "his face as the sun; I fell as dead; he laid his hand on me: fear not",
+"matt_text": "his face shone as the sun; they fell; he touched them: fear not",
+"move": "the seer's part given to three followers",
+"lemmas": [
+"ἥλιος",
+"πίπτω",
+"φοβέω"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV024",
+"source": "Revelation",
+"matt": "2:13-16",
+"src_ref": "Rev 12:4-6",
+"src_text": "the dragon stands to devour the child when she bears; she fled to the wilderness",
+"matt_text": "Herod seeks the child to destroy it; flee to Egypt",
+"move": "KEEP; the adversary named in the land",
+"lemmas": [
+"φεύγω"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV025",
+"source": "Revelation",
+"matt": "2:6",
+"src_ref": "Rev 12:5",
+"src_text": "a son who is to shepherd all the nations",
+"matt_text": "a ruler who shall shepherd my people",
+"move": "KEEP, as scripture cited",
+"lemmas": [
+"ποιμαίνω"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV026",
+"source": "Revelation",
+"matt": "10:2",
+"src_ref": "Rev 21:14",
+"src_text": "twelve foundations, on them the twelve names of the twelve apostles",
+"matt_text": "the names of the twelve apostles are these",
+"move": "ENACT (the names on the stones told as a list)",
+"lemmas": [
+"δώδεκα",
+"ἀπόστολος",
+"ὄνομα"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV027",
+"source": "Revelation",
+"matt": "5:6",
+"src_ref": "Rev 7:16",
+"src_text": "they shall hunger no more nor thirst",
+"matt_text": "blessed those who hunger and thirst",
+"move": "KEEP, as a beatitude",
+"lemmas": [
+"πεινάω",
+"διψάω"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV028",
+"source": "Revelation",
+"matt": "24:29",
+"src_ref": "Rev 6:12-13",
+"src_text": "the sun black, the moon as blood, the stars fell",
+"matt_text": "the sun darkened, the moon not giving light, the stars shall fall",
+"move": "KEEP, as prophecy",
+"lemmas": [
+"ἥλιος",
+"σελήνη",
+"ἀστήρ",
+"πίπτω"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV029",
+"source": "Revelation",
+"matt": "25:10",
+"src_ref": "Rev 19:7-9",
+"src_text": "the wedding of the Lamb is come; blessed those called",
+"matt_text": "those ready went in with him to the wedding, and the door was shut",
+"move": "KEEP; with the door of 3:20",
+"lemmas": [
+"γάμος"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV030",
+"source": "Revelation",
+"matt": "25:41",
+"src_ref": "Rev 12:9",
+"src_text": "the devil was thrown down, and his angels with him",
+"matt_text": "the fire prepared for the devil and his angels",
+"move": "KEEP",
+"lemmas": [
+"διάβολος",
+"ἄγγελος"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV031",
+"source": "Revelation",
+"matt": "18:6",
+"src_ref": "Rev 18:21",
+"src_text": "a stone like a great millstone thrown into the sea: so Babylon",
+"matt_text": "a millstone hung on him and he sunk in the sea",
+"move": "EXCHANGE the patient (Babylon, the one who makes a little one stumble)",
+"lemmas": [
+"θάλασσα"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV032",
+"source": "Revelation",
+"matt": "13:9",
+"src_ref": "Rev 2:7",
+"src_text": "who has an ear, let him hear",
+"matt_text": "who has ears, let him hear",
+"move": "KEEP, the letters' formula",
+"lemmas": [
+"οὖς",
+"ἀκούω"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV033",
+"source": "Revelation",
+"matt": "13:41-42",
+"src_ref": "Rev 20:14-15",
+"src_text": "death and Hades, and whoever is not found written, thrown into the lake of fire",
+"matt_text": "the angels gather the lawless and throw them into the furnace of fire",
+"move": "EXCHANGE the patient (the adversary and the unwritten; those within the kingdom who do lawlessness)",
+"lemmas": [
+"βάλλω",
+"πῦρ"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV034",
+"source": "Revelation",
+"matt": "3:10",
+"src_ref": "Rev 8:7",
+"src_text": "fire thrown to the earth, and a third of the trees burnt",
+"matt_text": "every tree not bearing good fruit is cut down and thrown into the fire",
+"move": "the direction of the throwing turned (fire onto trees; the tree into fire)",
+"lemmas": [
+"βάλλω",
+"πῦρ",
+"δένδρον"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV035",
+"source": "Revelation",
+"matt": "2:13-15",
+"src_ref": "Rev 11:8",
+"src_text": "the great city, called spiritually Sodom and Egypt, where their Lord was crucified",
+"matt_text": "flee into Egypt; out of Egypt I called my son",
+"move": "P2: the wilderness of the flight named by the source's own name for the land",
+"lemmas": [
+"Αἴγυπτος"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV036",
+"source": "Revelation",
+"matt": "2:2",
+"src_ref": "Rev 12:1",
+"src_text": "a great sign seen in heaven at the birth: the sun, the moon, a crown of twelve stars",
+"matt_text": "we saw his star at its rising",
+"move": "HAPPEN: the sign in heaven at the birth is a star seen",
+"lemmas": [
+"ἀστήρ"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV037",
+"source": "Revelation",
+"matt": "2:11",
+"src_ref": "Rev 18:12-13",
+"src_text": "the merchants' cargo that no one buys any more: gold … frankincense",
+"matt_text": "they offered him gifts: gold and frankincense and myrrh",
+"move": "OPPOSE: Babylon's cargo is given to the child",
+"lemmas": [
+"λίβανος",
+"χρυσός"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV038",
+"source": "Revelation",
+"matt": "2:1",
+"src_ref": "Rev 16:12",
+"src_text": "the way made ready for the kings from the rising of the sun",
+"matt_text": "magi from the rising came to Jerusalem, to the king",
+"move": "EXCHANGE the end of the coming (to the war; to the child)",
+"lemmas": [
+"ἀνατολή",
+"βασιλεύς"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV039",
+"source": "Revelation",
+"matt": "4:8",
+"src_ref": "Rev 21:10",
+"src_text": "an angel carried me to a great high mountain and showed me the holy city",
+"matt_text": "the devil takes him to a very high mountain and shows him all the kingdoms of the world",
+"move": "EXCHANGE the one who shows (angel, devil) and the thing shown (the holy city, the kingdoms)",
+"lemmas": [
+"ὄρος",
+"ὑψηλός",
+"δεικνύω"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV040",
+"source": "Revelation",
+"matt": "4:5",
+"src_ref": "Rev 21:2",
+"src_text": "the holy city",
+"matt_text": "the devil takes him into the holy city",
+"move": "KEEP the name",
+"lemmas": [
+"ἅγιος",
+"πόλις"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV041",
+"source": "Revelation",
+"matt": "5:12",
+"src_ref": "Rev 19:7",
+"src_text": "let us rejoice and exult, for the wedding of the Lamb has come",
+"matt_text": "rejoice and exult, for your wage is great in heaven",
+"move": "KEEP, as the teacher's command",
+"lemmas": [
+"χαίρω",
+"ἀγαλλιάω"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV042",
+"source": "Revelation",
+"matt": "7:6-13",
+"src_ref": "Rev 21:10; 21:21-27; 22:11-15",
+"src_text": "gates each of one pearl; the holy city; those who may enter by the gates; outside, the dogs",
+"matt_text": "do not give the holy to the dogs, nor your pearls to swine; enter by the narrow gate",
+"move": "KEEP the members; the city's order said as commands",
+"lemmas": [
+"κύων",
+"μαργαρίτης",
+"εἰσέρχομαι",
+"ἅγιος"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV043",
+"source": "Revelation",
+"matt": "5:34",
+"src_ref": "Rev 10:5-6",
+"src_text": "the angel lifted his hand to heaven and swore by the one who made heaven",
+"matt_text": "do not swear at all: not by heaven",
+"move": "OPPOSE: the angel's oath forbidden",
+"lemmas": [
+"ὀμνύω",
+"οὐρανός"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV044",
+"source": "Revelation",
+"matt": "6:13",
+"src_ref": "Rev 3:10",
+"src_text": "I will keep you from the hour of trial",
+"matt_text": "bring us not into trial, but deliver us",
+"move": "EXCHANGE the speaker: the promise becomes the petition",
+"lemmas": [
+"πειρασμός"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV045",
+"source": "Revelation",
+"matt": "5:14",
+"src_ref": "Rev 21:10",
+"src_text": "the city shown on the mountain; the nations walk by its light",
+"matt_text": "you are the light of the world; a city set on a mountain cannot be hidden",
+"move": "EXCHANGE the bearer (the city, the followers)",
+"lemmas": [
+"πόλις",
+"ὄρος"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV046",
+"source": "Revelation",
+"matt": "5:15",
+"src_ref": "Rev 1:20",
+"src_text": "the seven lampstands are the seven assemblies",
+"matt_text": "a lamp is set on the lampstand and shines for all in the house",
+"move": "LIKEN",
+"lemmas": [
+"λυχνία"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV047",
+"source": "Revelation",
+"matt": "5:18",
+"src_ref": "Rev 21:1",
+"src_text": "the first heaven and the first earth went away",
+"matt_text": "until heaven and earth pass away",
+"move": "FORETELL",
+"lemmas": [
+"οὐρανός",
+"γῆ"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV048",
+"source": "Revelation",
+"matt": "7:15",
+"src_ref": "Rev 13:11; 16:13",
+"src_text": "a beast with two horns like a lamb, speaking as a dragon: the false prophet",
+"matt_text": "false prophets in sheep's clothing, within ravening wolves",
+"move": "LIKEN; KEEP, as a warning",
+"lemmas": [
+"ψευδοπροφήτης"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV049",
+"source": "Revelation",
+"matt": "23:3",
+"src_ref": "Rev 2:2; 2:9; 3:9",
+"src_text": "those who say they are apostles, who say they are Jews, and are not",
+"matt_text": "they say and do not",
+"move": "the speaker's exposure of false claimants said of the scribes and Pharisees",
+"lemmas": [
+"λέγω"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV050",
+"source": "Revelation",
+"matt": "23:27",
+"src_ref": "Rev 3:1",
+"src_text": "you have a name that you live, and you are dead",
+"matt_text": "like whitewashed tombs, fair outside, within full of the bones of the dead",
+"move": "LIKEN: the letter's reproof said of the adversaries",
+"lemmas": [
+"νεκρός"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV051",
+"source": "Revelation",
+"matt": "23:26",
+"src_ref": "Rev 3:17",
+"src_text": "you do not know that you are wretched … and blind",
+"matt_text": "blind Pharisee",
+"move": "the reproof of an assembly said of the adversaries",
+"lemmas": [
+"τυφλός"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV052",
+"source": "Revelation",
+"matt": "23:35",
+"src_ref": "Rev 16:6",
+"src_text": "they poured out the blood of saints and prophets",
+"matt_text": "all the righteous blood poured out on the earth",
+"move": "KEEP the charge; P2: the city named from the land",
+"lemmas": [
+"αἷμα",
+"ἐκχέω"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV053",
+"source": "Revelation",
+"matt": "12:25",
+"src_ref": "Rev 17:16-18",
+"src_text": "the horns and the beast hate the harlot and make her desolate; the kingdom; the great city",
+"matt_text": "every kingdom divided against itself is made desolate, and every city",
+"move": "KEEP, as the teacher's saying of the adversary's kingdom",
+"lemmas": [
+"ἐρημόω",
+"βασιλεία",
+"πόλις"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV054",
+"source": "Revelation",
+"matt": "12:26",
+"src_ref": "Rev 12:9",
+"src_text": "Satan was thrown down",
+"matt_text": "if Satan throws out Satan",
+"move": "KEEP",
+"lemmas": [
+"Σατανᾶς"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV055",
+"source": "Revelation",
+"matt": "23:37",
+"src_ref": "Rev 2:23",
+"src_text": "I will kill her children with death",
+"matt_text": "Jerusalem, who kills the prophets; how often I wished to gather your children",
+"move": "EXCHANGE the killer (the speaker; the city)",
+"lemmas": [
+"τέκνον",
+"ἀποκτείνω"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV056",
+"source": "Revelation",
+"matt": "8:32",
+"src_ref": "Rev 8:11",
+"src_text": "many people died of the waters",
+"matt_text": "the herd died in the waters",
+"move": "EXCHANGE the patient (people; the demons' herd)",
+"lemmas": [
+"ἀποθνήσκω",
+"ὕδωρ"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV057",
+"source": "Revelation",
+"matt": "14:25-30",
+"src_ref": "Rev 15:2; 10:5",
+"src_text": "the conquerors stand on the sea of glass; the angel stands on the sea",
+"matt_text": "he came walking on the sea; Peter walked on the waters: Lord, save me",
+"move": "HAPPEN; the conquerors' standing given to a follower",
+"lemmas": [
+"θάλασσα"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV058",
+"source": "Revelation",
+"matt": "14:13-21",
+"src_ref": "Rev 12:6; 12:14",
+"src_text": "the woman has a place in the wilderness, to be nourished there",
+"matt_text": "a desert place; give them to eat; all ate and were filled",
+"move": "HAPPEN",
+"lemmas": [
+"ἔρημος",
+"τόπος"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV059",
+"source": "Revelation",
+"matt": "9:3-8",
+"src_ref": "Rev 16:9",
+"src_text": "they blasphemed the name and did not repent to give him glory",
+"matt_text": "'this one blasphemes'; the crowds glorified God, who gave such authority",
+"move": "OPPOSE the response",
+"lemmas": [
+"βλασφημέω",
+"δίδωμι"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV060",
+"source": "Revelation",
+"matt": "28:18",
+"src_ref": "Rev 6:8; 13:5; 13:7",
+"src_text": "authority was given to him: to the rider over a fourth of the earth; to the beast over every tribe",
+"matt_text": "all authority was given to me in heaven and on earth",
+"move": "the passive charge said by the teacher in the first person",
+"lemmas": [
+"δίδωμι",
+"ἐξουσία"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV061",
+"source": "Revelation",
+"matt": "5:8",
+"src_ref": "Rev 22:4",
+"src_text": "they shall see his face",
+"matt_text": "the pure in heart shall see God",
+"move": "KEEP, as a beatitude: what the city's people do is promised",
+"lemmas": [
+"ὁράω"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV062",
+"source": "Revelation",
+"matt": "5:5",
+"src_ref": "Rev 21:4",
+"src_text": "mourning shall be no more; every tear wiped away",
+"matt_text": "those who mourn shall be comforted",
+"move": "KEEP, as a beatitude",
+"lemmas": [],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV063",
+"source": "Revelation",
+"matt": "6:19-23",
+"src_ref": "Rev 3:17-18",
+"src_text": "you say, I am rich; you are poor and blind; buy from me, to be rich, and salve for your eyes, to see",
+"matt_text": "store treasure in heaven; the lamp of the body is the eye, sound or bad",
+"move": "KEEP the join of wealth and sight, as two sayings set together",
+"lemmas": [
+"ὀφθαλμός"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV064",
+"source": "Revelation",
+"matt": "1:21",
+"src_ref": "Rev 19:12-13",
+"src_text": "a name written that no one knows but himself; his name is called the Logos of God",
+"matt_text": "you shall call his name Jesus, for he shall save",
+"move": "P3: the name the source withholds or writes is given with its gloss",
+"lemmas": [
+"ὄνομα",
+"καλέω"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV065",
+"source": "Revelation",
+"matt": "1:23",
+"src_ref": "Rev 21:3",
+"src_text": "God himself shall be with them",
+"matt_text": "they shall call his name Emmanuel: with us, God",
+"move": "KEEP, as a name interpreted",
+"lemmas": [
+"θεός",
+"μετά"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV066",
+"source": "Revelation",
+"matt": "28:20",
+"src_ref": "Rev 21:3",
+"src_text": "God himself shall be with them",
+"matt_text": "I am with you all the days",
+"move": "KEEP, in the first person",
+"lemmas": [
+"μετά",
+"εἰμί"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV067",
+"source": "Revelation",
+"matt": "4:4",
+"src_ref": "Rev 2:17",
+"src_text": "to the conqueror I will give of the hidden manna",
+"matt_text": "not by bread alone, but by every word that goes out through the mouth of God",
+"move": "P3: the manna told by the verse Philo reads it with, at the trial",
+"lemmas": [],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV068",
+"source": "Revelation",
+"matt": "10:35",
+"src_ref": "Rev 1:16; 2:12",
+"src_text": "the sharp two-edged sword from the mouth",
+"matt_text": "I came to divide in two a person against his father",
+"move": "P3: the sword told by what Philo's cutter does",
+"lemmas": [],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV069",
+"source": "Revelation",
+"matt": "18:15-17",
+"src_ref": "Rev 2:1; 3:19",
+"src_text": "the speaker reproves each assembly by letter and calls it to turn",
+"matt_text": "reprove the brother alone, then with witnesses, then tell the assembly",
+"move": "STAGE: the letter's address, diagnosis and threat become steps of correction",
+"lemmas": [
+"ἐκκλησία",
+"ἐλέγχω"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV070",
+"source": "Revelation",
+"matt": "18:10",
+"src_ref": "Rev 1:20; 22:4",
+"src_text": "the assemblies have their angels; the servants shall see the face",
+"matt_text": "their angels always see the face of the Father",
+"move": "JOIN",
+"lemmas": [
+"ἄγγελος",
+"πρόσωπον"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV071",
+"source": "Revelation",
+"matt": "18:7",
+"src_ref": "Rev 2:14",
+"src_text": "Balaam taught to set a stumbling block before the sons of Israel",
+"matt_text": "woe to the one through whom the stumbling block comes",
+"move": "KEEP, joined to the millstone of 18:21",
+"lemmas": [
+"σκάνδαλον"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV072",
+"source": "Revelation",
+"matt": "16:19",
+"src_ref": "Rev 20:1-3",
+"src_text": "an angel with the key binds the dragon, who must be loosed",
+"matt_text": "the keys of the kingdom; what is bound and loosed",
+"move": "M6: the angel's office over the adversary given to a follower",
+"lemmas": [
+"κλείς",
+"δέω",
+"λύω"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV073",
+"source": "Revelation",
+"matt": "18:18",
+"src_ref": "Rev 20:2-3",
+"src_text": "bound a thousand years, then loosed",
+"matt_text": "whatever you bind and loose on earth",
+"move": "M6",
+"lemmas": [
+"δέω",
+"λύω"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV074",
+"source": "Revelation",
+"matt": "10:15",
+"src_ref": "Rev 11:8",
+"src_text": "the city where the two witnesses lie is called Sodom",
+"matt_text": "the city that refuses the envoys fares worse than Sodom",
+"move": "F4 FORETELL",
+"lemmas": [
+"Σόδομα",
+"πόλις"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV075",
+"source": "Revelation",
+"matt": "3:7",
+"src_ref": "Rev 6:16-17",
+"src_text": "hide us from the wrath; the day of wrath has come",
+"matt_text": "who warned you to flee from the wrath to come",
+"move": "F4 FORETELL in the Baptist's mouth",
+"lemmas": [
+"ὀργή"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV076",
+"source": "Revelation",
+"matt": "3:10-12",
+"src_ref": "Rev 14:14-19",
+"src_text": "one like a son of man, a sickle in his hand; the harvest reaped, the vintage thrown down; an angel over the fire",
+"matt_text": "the coming one, the fork in his hand; wheat gathered, chaff burned; the tree thrown into fire",
+"move": "F4 FORETELL",
+"lemmas": [
+"χείρ",
+"πῦρ",
+"βάλλω"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV077",
+"source": "Revelation",
+"matt": "12:15-21",
+"src_ref": "Rev 22:2",
+"src_text": "the leaves of the tree for the healing of the nations",
+"matt_text": "he healed them all; in his name the nations shall hope",
+"move": "F5 HAPPEN, the collective promise made single healings",
+"lemmas": [
+"ἔθνος"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV078",
+"source": "Revelation",
+"matt": "19:17",
+"src_ref": "Rev 12:17; 14:12",
+"src_text": "those who keep the commandments of God",
+"matt_text": "if you would enter life, keep the commandments",
+"move": "KEEP",
+"lemmas": [
+"τηρέω",
+"ἐντολή"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV079",
+"source": "Revelation",
+"matt": "28:20",
+"src_ref": "Rev 12:17",
+"src_text": "those who keep the commandments and hold the testimony",
+"matt_text": "teaching them to keep all that I commanded",
+"move": "M1 KEEP at the commission",
+"lemmas": [
+"τηρέω"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV080",
+"source": "Revelation",
+"matt": "24:24",
+"src_ref": "Rev 13:13-14; 19:20",
+"src_text": "the false prophet does great signs and leads astray",
+"matt_text": "false prophets shall give great signs so as to lead astray",
+"move": "F4 FORETELL",
+"lemmas": [
+"πλανάω",
+"σημεῖον",
+"μέγας",
+"ψευδοπροφήτης"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV081",
+"source": "Revelation",
+"matt": "24:11",
+"src_ref": "Rev 19:20",
+"src_text": "the false prophet who led astray",
+"matt_text": "many false prophets shall lead many astray",
+"move": "F4 FORETELL",
+"lemmas": [
+"πλανάω",
+"ψευδοπροφήτης"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV082",
+"source": "Revelation",
+"matt": "26:64",
+"src_ref": "Rev 14:14",
+"src_text": "on the cloud one seated like a son of man",
+"matt_text": "the son of man seated, and coming on the clouds",
+"move": "M1 KEEP, said at the trial",
+"lemmas": [
+"κάθημαι",
+"νεφέλη",
+"ἄνθρωπος"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV083",
+"source": "Revelation",
+"matt": "24:14",
+"src_ref": "Rev 14:6-7",
+"src_text": "an eternal gospel to every nation; the hour has come",
+"matt_text": "this gospel preached to all the nations; then the end shall come",
+"move": "F4 FORETELL",
+"lemmas": [
+"εὐαγγέλιον",
+"πᾶς",
+"ἔθνος"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV084",
+"source": "Revelation",
+"matt": "25:34",
+"src_ref": "Rev 13:8; 21:2; 21:7",
+"src_text": "from the foundation of the world; the city prepared; the one who conquers shall inherit",
+"matt_text": "inherit the kingdom prepared for you from the foundation of the world",
+"move": "C: one saying from three places",
+"lemmas": [
+"κληρονομέω",
+"ἑτοιμάζω",
+"καταβολή",
+"κόσμος"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV085",
+"source": "Revelation",
+"matt": "18:26-29",
+"src_ref": "Rev 19:10; 22:8-9",
+"src_text": "the seer falls to worship the angel, who says: I am your fellow servant",
+"matt_text": "a servant falls and worships; a fellow servant falls before a fellow servant",
+"move": "F3 LIKEN: the scene of the refused worship made a parable",
+"lemmas": [
+"πίπτω",
+"προσκυνέω",
+"σύνδουλος"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV086",
+"source": "Revelation",
+"matt": "24:48-49",
+"src_ref": "Rev 6:10-11",
+"src_text": "how long, master; a little time yet, until their fellow servants are killed",
+"matt_text": "my master delays; he begins to beat his fellow servants",
+"move": "M2 EXCHANGE: the wait of the slain told from the side of the one who strikes",
+"lemmas": [
+"σύνδουλος"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV087",
+"source": "Revelation",
+"matt": "16:21",
+"src_ref": "Rev 1:1; 11:5",
+"src_text": "to show his servants what must happen; whoever harms the witnesses must be killed",
+"matt_text": "he began to show his disciples that he must be killed",
+"move": "M2 EXCHANGE with KEEP of the book's first sentence",
+"lemmas": [
+"δεικνύω",
+"δεῖ",
+"ἀποκτείνω"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV088",
+"source": "Revelation",
+"matt": "8:29",
+"src_ref": "Rev 12:12; 20:10",
+"src_text": "the devil knows he has a short time; he shall be tormented",
+"matt_text": "have you come here before the time to torment us",
+"move": "M1 KEEP in the adversary's mouth",
+"lemmas": [
+"βασανίζω",
+"καιρός"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV089",
+"source": "Revelation",
+"matt": "13:44",
+"src_ref": "Rev 13:17",
+"src_text": "no one may buy or sell without the mark",
+"matt_text": "he sells all he has and buys the field",
+"move": "M5 OPPOSE, keeping the terms",
+"lemmas": [
+"πωλέω",
+"ἀγοράζω"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV090",
+"source": "Revelation",
+"matt": "25:9-13",
+"src_ref": "Rev 3:3; 3:7-8; 3:18; 3:20",
+"src_text": "you shall not know the hour; he opens and none shuts; a door opened; buy from me; I stand at the door",
+"matt_text": "go and buy; the door was shut; lord, open to us; watch, for you know not the hour",
+"move": "C: one parable from three letters; F3 LIKEN",
+"lemmas": [
+"θύρα",
+"κλείω",
+"ἀνοίγω",
+"ἀγοράζω",
+"γρηγορεύω",
+"ὥρα"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV091",
+"source": "Revelation",
+"matt": "20:22; 26:39; 26:42",
+"src_ref": "Rev 14:10",
+"src_text": "he shall drink the wine of wrath in the cup of anger",
+"matt_text": "can you drink the cup; let this cup pass",
+"move": "M2 EXCHANGE: the adversary's cup drunk by the teacher",
+"lemmas": [
+"ποτήριον"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV092",
+"source": "Revelation",
+"matt": "26:40-41",
+"src_ref": "Rev 3:2-3",
+"src_text": "be watchful; if you do not watch you shall not know the hour",
+"matt_text": "could you not watch one hour; watch and pray",
+"move": "F2 ENACT: the warning to Sardis happens to the followers",
+"lemmas": [
+"γρηγορεύω",
+"ὥρα"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV093",
+"source": "Revelation",
+"matt": "24:31",
+"src_ref": "Rev 7:1; 8:2",
+"src_text": "four angels hold the four winds; seven angels are given trumpets",
+"matt_text": "he sends his angels with a great trumpet, from the four winds",
+"move": "F4 FORETELL",
+"lemmas": [
+"ἄγγελος",
+"τέσσαρες",
+"ἄνεμος",
+"σάλπιγξ"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV094",
+"source": "Revelation",
+"matt": "13:49-50",
+"src_ref": "Rev 9:2",
+"src_text": "smoke as of a great furnace",
+"matt_text": "the angels throw them into the furnace of fire",
+"move": "F3 LIKEN",
+"lemmas": [
+"κάμινος"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV095",
+"source": "Revelation",
+"matt": "23:20-22",
+"src_ref": "Rev 4:2; 4:9; 10:6",
+"src_text": "a throne and one seated on it; the angel swears by the one who lives",
+"matt_text": "who swears by heaven swears by the throne of God and by the one seated on it",
+"move": "M7: said against the adversaries; KEEP of the title",
+"lemmas": [
+"θρόνος",
+"κάθημαι",
+"ὀμνύω"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV096",
+"source": "Revelation",
+"matt": "7:24-27",
+"src_ref": "Rev 7:1; 12:15-16",
+"src_text": "that no wind blow; the serpent pours a river after the woman and it fails",
+"matt_text": "the rivers came, the winds blew, and the house on the rock did not fall",
+"move": "F3 LIKEN",
+"lemmas": [
+"ἄνεμος",
+"πνέω",
+"ποταμός"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV097",
+"source": "Revelation",
+"matt": "21:21",
+"src_ref": "Rev 8:8",
+"src_text": "as it were a great mountain thrown into the sea",
+"matt_text": "say to this mountain, be taken up and thrown into the sea",
+"move": "F3 LIKEN turned to a promise",
+"lemmas": [
+"ὄρος",
+"βάλλω",
+"θάλασσα"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV098",
+"source": "Revelation",
+"matt": "24:32",
+"src_ref": "Rev 6:13",
+"src_text": "the stars fall as a fig tree casts its figs",
+"matt_text": "from the fig tree learn the parable",
+"move": "F3 LIKEN: the simile inside the vision made a parable, three verses after the stars fall",
+"lemmas": [
+"συκῆ"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV099",
+"source": "Revelation",
+"matt": "26:65",
+"src_ref": "Rev 13:5-6",
+"src_text": "the beast opens its mouth in blasphemies, to blaspheme the name",
+"matt_text": "he has blasphemed; you have heard the blasphemy",
+"move": "M2 EXCHANGE: the adversary's charge laid on the teacher",
+"lemmas": [
+"βλασφημέω",
+"βλασφημία"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV100",
+"source": "Revelation",
+"matt": "14:3",
+"src_ref": "Rev 20:2; 20:7",
+"src_text": "he seized the dragon and bound him; loosed from his prison",
+"matt_text": "Herod seized John and bound him and put him in prison",
+"move": "M2 EXCHANGE: the dragon's custody falls on the Baptist",
+"lemmas": [
+"κρατέω",
+"δέω",
+"φυλακή"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV101",
+"source": "Revelation",
+"matt": "8:19-22",
+"src_ref": "Rev 14:4; 14:13",
+"src_text": "they follow the Lamb wherever he goes; blessed the dead, their works follow them",
+"matt_text": "I will follow you wherever you go; follow me, and leave the dead",
+"move": "F2 ENACT",
+"lemmas": [
+"ἀκολουθέω",
+"ὅπου",
+"νεκρός"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV102",
+"source": "Revelation",
+"matt": "13:6",
+"src_ref": "Rev 16:8-9",
+"src_text": "the sun was given to scorch them with fire",
+"matt_text": "when the sun rose it was scorched",
+"move": "F3 LIKEN: a plague as a member of a parable",
+"lemmas": [
+"καυματίζω",
+"ἥλιος"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV103",
+"source": "Revelation",
+"matt": "3:3",
+"src_ref": "Rev 12:6; 16:12",
+"src_text": "a place prepared in the wilderness; the way prepared for the kings",
+"matt_text": "a voice in the wilderness: prepare the way",
+"move": "P2: cited as written (Isaiah 40:3)",
+"lemmas": [
+"ἑτοιμάζω",
+"ἔρημος",
+"ὁδός"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV104",
+"source": "Revelation",
+"matt": "3:16-17",
+"src_ref": "Rev 4:1-2; 11:12",
+"src_text": "a door opened in heaven, a voice: come up; in the Spirit",
+"matt_text": "he came up, the heavens were opened, the Spirit, a voice from the heavens",
+"move": "F5 HAPPEN",
+"lemmas": [
+"ἀναβαίνω",
+"ἀνοίγω",
+"οὐρανός",
+"φωνή"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV105",
+"source": "Revelation",
+"matt": "15:30-31",
+"src_ref": "Rev 13:3; 17:8",
+"src_text": "the wound was healed and the whole earth marvelled; they marvel, seeing the beast",
+"matt_text": "he healed them, so that the crowd marvelled, seeing",
+"move": "M3 turned: the adversary's wonder done by the teacher",
+"lemmas": [
+"θεραπεύω",
+"θαυμάζω",
+"βλέπω"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV106",
+"source": "Revelation",
+"matt": "10:1",
+"src_ref": "Rev 13:2; 13:12",
+"src_text": "the dragon gave the beast authority; the second exercises it for the one who was healed",
+"matt_text": "he gave them authority over unclean spirits, and to heal",
+"move": "M3 turned: the adversary's delegation done by the teacher",
+"lemmas": [
+"δίδωμι",
+"ἐξουσία",
+"θεραπεύω"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV107",
+"source": "Revelation",
+"matt": "10:16",
+"src_ref": "Rev 5:6",
+"src_text": "a Lamb in the midst; the spirits sent into all the earth",
+"matt_text": "I send you as sheep in the midst of wolves",
+"move": "M6",
+"lemmas": [
+"μέσος",
+"ἀποστέλλω"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV108",
+"source": "Revelation",
+"matt": "28:19",
+"src_ref": "Rev 14:1; 14:6",
+"src_text": "his name and his Father's name on their foreheads; a gospel to every nation",
+"matt_text": "all the nations, baptizing them into the name of the Father",
+"move": "F2 ENACT",
+"lemmas": [
+"ὄνομα",
+"πατήρ",
+"ἔθνος",
+"πᾶς"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV109",
+"source": "Revelation",
+"matt": "15:11; 15:17-18",
+"src_ref": "Rev 10:9-10; 16:13",
+"src_text": "sweet in the mouth, bitter in the belly; out of the mouth of the dragon, three unclean spirits",
+"matt_text": "into the mouth and on to the belly; what comes out of the mouth makes a person unclean",
+"move": "the vision's image made a rule of conduct, as the city was (V.5); M7 against the adversaries",
+"lemmas": [
+"στόμα",
+"κοιλία"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV110",
+"source": "Revelation",
+"matt": "5:25-26",
+"src_ref": "Rev 2:10",
+"src_text": "the devil is about to throw some of you into prison, ten days",
+"matt_text": "your adversary hands you to the judge, and you are thrown into prison until the last coin",
+"move": "the vision's threat made a rule of conduct",
+"lemmas": [
+"βάλλω",
+"φυλακή"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV111",
+"source": "Revelation",
+"matt": "24:12",
+"src_ref": "Rev 2:4; 3:15-16",
+"src_text": "you have left your first love; you are neither cold nor hot",
+"matt_text": "the love of many shall grow cold",
+"move": "F4 FORETELL; C: one saying from two letters",
+"lemmas": [
+"ἀγάπη"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV112",
+"source": "Revelation",
+"matt": "14:3-11",
+"src_ref": "Rev 2:20-23",
+"src_text": "the woman Jezebel, who calls herself a prophetess; I will kill her children",
+"matt_text": "Herod's brother's woman; her daughter; the prophet killed",
+"move": "M3: the killing the speaker threatens is done by the adversary, on the prophet",
+"lemmas": [
+"γυνή",
+"ἀποκτείνω"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV113",
+"source": "Revelation",
+"matt": "13:28-30",
+"src_ref": "Rev 7:3; 9:4",
+"src_text": "do not harm the earth until we have sealed the servants",
+"matt_text": "do not gather the weeds lest you uproot the wheat; let both grow until the harvest",
+"move": "F3 LIKEN: the stay of destruction made a parable",
+"lemmas": [
+"δοῦλος"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV114",
+"source": "Revelation",
+"matt": "5:13",
+"src_ref": "Rev 11:2",
+"src_text": "the outer court thrown outside; the holy city they shall trample",
+"matt_text": "salt that has lost its taste is thrown outside and trampled",
+"move": "F3 LIKEN, beside the city on the hill of 5:14",
+"lemmas": [],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV115",
+"source": "Revelation",
+"matt": "10:8",
+"src_ref": "Rev 21:6; 22:17",
+"src_text": "I will give freely; let the one who wishes take freely",
+"matt_text": "freely you received, freely give",
+"move": "M6: the speaker's gift made the followers' rule",
+"lemmas": [
+"δωρεάν",
+"δίδωμι",
+"λαμβάνω"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV116",
+"source": "Revelation",
+"matt": "23:35",
+"src_ref": "Rev 6:9-10",
+"src_text": "the slain under the altar: how long until you avenge our blood",
+"matt_text": "all the righteous blood, to the one murdered between the temple and the altar",
+"move": "M7; F4 FORETELL",
+"lemmas": [
+"αἷμα",
+"θυσιαστήριον"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV117",
+"source": "Revelation",
+"matt": "25:35-36",
+"src_ref": "Rev 7:16; 3:17-18; 2:10",
+"src_text": "they shall hunger and thirst no more; you are naked, clothe yourself; the devil will throw some of you into prison",
+"matt_text": "I hungered, I thirsted, naked and you clothed me, in prison",
+"move": "M6: the conditions of the assemblies and the faithful are the teacher's own",
+"lemmas": [
+"πεινάω",
+"διψάω",
+"γυμνός",
+"περιβάλλω",
+"φυλακή"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV118",
+"source": "Revelation",
+"matt": "26:31",
+"src_ref": "Rev 19:15",
+"src_text": "that he may strike the nations, and he shall shepherd them",
+"matt_text": "I will strike the shepherd",
+"move": "M2 EXCHANGE: the one who strikes and shepherds is the shepherd struck; cited as written (Zechariah 13:7)",
+"lemmas": [
+"πατάσσω"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV119",
+"source": "Revelation",
+"matt": "27:27",
+"src_ref": "Rev 19:19",
+"src_text": "the beast and the kings and their armies gathered to make war on the rider",
+"matt_text": "the governor's soldiers gathered the whole cohort against him",
+"move": "M2 EXCHANGE",
+"lemmas": [
+"συνάγω"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV120",
+"source": "Revelation",
+"matt": "9:37-38",
+"src_ref": "Rev 14:15-16",
+"src_text": "send your sickle and reap, for the harvest is ripe",
+"matt_text": "ask the lord of the harvest to send out workers into his harvest",
+"move": "M6: the instrument made persons; a petition kept as a petition",
+"lemmas": [
+"θερισμός"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV121",
+"source": "Revelation",
+"matt": "21:39",
+"src_ref": "Rev 14:19-20",
+"src_text": "the vine of the earth gathered; the press trodden outside the city, and blood came out",
+"matt_text": "they threw him out of the vineyard and killed him",
+"move": "M2 EXCHANGE: the vintage of wrath falls on the son",
+"lemmas": [],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV122",
+"source": "Revelation",
+"matt": "21:35-36",
+"src_ref": "Rev 6:9-11",
+"src_text": "the slain, and their fellow servants who are to be killed as they were",
+"matt_text": "they took his servants and killed them; again he sent others",
+"move": "F3 LIKEN",
+"lemmas": [
+"ἀποκτείνω"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV123",
+"source": "Revelation",
+"matt": "16:23",
+"src_ref": "Rev 2:13-14",
+"src_text": "where Satan dwells; those who hold the teaching of Balaam, a stumbling block",
+"matt_text": "get behind me, Satan; you are a stumbling block to me",
+"move": "M7 turned on a follower: for one verse the follower stands in the adversary's position",
+"lemmas": [
+"Σατανᾶς",
+"σκάνδαλον"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV124",
+"source": "Revelation",
+"matt": "10:11-13",
+"src_ref": "Rev 3:4; 5:2",
+"src_text": "they are worthy; who is worthy to open the book",
+"matt_text": "search out who in it is worthy; if the house is worthy",
+"move": "M6: the question of worth asked by the envoys",
+"lemmas": [
+"ἄξιος"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV125",
+"source": "Revelation",
+"matt": "21:23",
+"src_ref": "Rev 13:2; 13:4",
+"src_text": "the dragon gave it authority; who is like the beast",
+"matt_text": "by what authority; who gave you this authority",
+"move": "M2 EXCHANGE: the question that fits the beast is put to the teacher",
+"lemmas": [
+"τίς",
+"ἐξουσία",
+"δίδωμι"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV126",
+"source": "Revelation",
+"matt": "26:35; 26:69-75",
+"src_ref": "Rev 2:10; 2:13; 3:8",
+"src_text": "be faithful to death; you did not deny my faith; you did not deny my name",
+"matt_text": "though I must die with you I will not deny you; and he denied",
+"move": "F2 ENACT as failure: what the letters praise is staged and not done",
+"lemmas": [
+"ἀρνέομαι"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV127",
+"source": "Revelation",
+"matt": "26:56",
+"src_ref": "Rev 14:4",
+"src_text": "they follow the Lamb wherever he goes",
+"matt_text": "all the disciples left him and fled",
+"move": "F2 ENACT as failure",
+"lemmas": [],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV128",
+"source": "Revelation",
+"matt": "11:5",
+"src_ref": "Rev 3:17-18",
+"src_text": "you are poor and blind; salve, that you may see",
+"matt_text": "the blind see; the poor have good news",
+"move": "F5 HAPPEN: the assembly's figure of speech made persons",
+"lemmas": [
+"τυφλός",
+"πτωχός"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV129",
+"source": "Revelation",
+"matt": "26:41",
+"src_ref": "Rev 3:10",
+"src_text": "I will keep you from the hour of trial",
+"matt_text": "watch and pray, that you enter not into trial",
+"move": "F2 ENACT as failure: the keeping promised to Philadelphia is prayed for and not had",
+"lemmas": [
+"πειρασμός"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV130",
+"source": "Revelation",
+"matt": "26:75",
+"src_ref": "Rev 2:5; 3:3",
+"src_text": "remember from where you have fallen, and repent; remember how you received",
+"matt_text": "Peter remembered the word, and went out and wept bitterly",
+"move": "F2 ENACT: the remedy the letters give after a fall",
+"lemmas": [],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV131",
+"source": "Revelation",
+"matt": "17:25-26",
+"src_ref": "Rev 6:15; 19:18-19",
+"src_text": "the kings of the earth, and every slave and free",
+"matt_text": "from whom do the kings of the earth take toll; then the sons are free",
+"move": "M5 OPPOSE, keeping the terms: the roll of the judged made a question about tribute",
+"lemmas": [
+"βασιλεύς",
+"γῆ",
+"ἐλεύθερος"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV132",
+"source": "Revelation",
+"matt": "20:25-28",
+"src_ref": "Rev 1:5-6",
+"src_text": "the ruler of the kings of the earth, who loosed us by his blood and made us a kingdom",
+"matt_text": "the rulers of the nations lord it; not so among you; to give his life a ransom for many",
+"move": "M3 the title made a rule of conduct, and the loosing made its noun: λύω to λύτρον (root reformed); kings of the earth to rulers of the nations (another thing in the same slot)",
+"lemmas": [
+"ἄρχων"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV133",
+"source": "Revelation",
+"matt": "26:58",
+"src_ref": "Rev 14:4; 18:10; 18:15; 18:17",
+"src_text": "these follow the lamb wherever he goes; they stand far off and watch her end",
+"matt_text": "Peter followed from afar and sat to see the end",
+"move": "F2 ENACT as failure (the following, from 14:4, the fifth review's source) with M2 EXCHANGE of the bearer (the watching from afar, from 18): the follower takes the stance of those who watch the city fall",
+"lemmas": [
+"μακρόθεν",
+"ἀκολουθέω"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV134",
+"source": "Revelation",
+"matt": "2:9",
+"src_ref": "Rev 12:4",
+"src_text": "the stars dragged down; the dragon stood before the woman to devour the child when born",
+"matt_text": "the star went before and stood over where the child was",
+"move": "M2 EXCHANGE of the bearer, M5 the sign turned: what stands over the child is the star, and it guides",
+"lemmas": [
+"ἀστήρ"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV135",
+"source": "Revelation",
+"matt": "11:2-3",
+"src_ref": "Rev 1:4; 1:8",
+"src_text": "John to the seven assemblies: from the one who is and was and is coming",
+"matt_text": "John sent and said: are you the one who is coming",
+"move": "M5 the title made a question: the name the greeting gives is asked of him, by John",
+"lemmas": [
+"ἔρχομαι",
+"Ἰωάννης"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV136",
+"source": "Revelation",
+"matt": "11:15",
+"src_ref": "Rev 2:7; 2:11; 2:17; 2:29; 3:6; 3:13; 3:22; 13:9",
+"src_text": "who has an ear, let him hear",
+"matt_text": "who has ears, let him hear",
+"move": "M1 KEEP: the refrain of the letters",
+"lemmas": [
+"ἔχω",
+"οὖς",
+"ἀκούω"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV137",
+"source": "Revelation",
+"matt": "11:27",
+"src_ref": "Rev 1:1",
+"src_text": "the revelation of Jesus Christ, which God gave him, to show his servants",
+"matt_text": "all was handed to me by my Father; to whom the Son wills to reveal",
+"move": "M3 the title of the book made a saying in his mouth: ἀποκάλυψις to ἀποκαλύψαι (root reformed, noun to verb); gave to handed over",
+"lemmas": [],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV138",
+"source": "Revelation",
+"matt": "11:28-29",
+"src_ref": "Rev 14:13",
+"src_text": "they shall rest from their toils",
+"matt_text": "come to me, all who toil, and I will give you rest",
+"move": "M4 the promise to the dead made an invitation to the living",
+"lemmas": [
+"ἀναπαύω"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV139",
+"source": "Revelation",
+"matt": "12:29",
+"src_ref": "Rev 20:2",
+"src_text": "he seized the dragon, who is the devil and Satan, and bound him",
+"matt_text": "unless he first bind the strong one",
+"move": "M2 the bound one renamed; the binding made a condition",
+"lemmas": [
+"δέω"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV140",
+"source": "Revelation",
+"matt": "11:20-21",
+"src_ref": "Rev 2:5; 2:21-22; 3:3",
+"src_text": "to the assembly in each city: I know your works; repent, or I come",
+"matt_text": "he reproached the cities where his powers were done, because they did not repent",
+"move": "M1 the form of a letter kept: a city named, what was done in it, the charge that it did not repent; three towns of Galilee",
+"lemmas": [
+"μετανοέω"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV141",
+"source": "Revelation",
+"matt": "24:30",
+"src_ref": "Rev 1:7",
+"src_text": "The mourning tribes",
+"matt_text": "",
+"move": "PARTITION, REORDER",
+"lemmas": [
+"μετὰ τῶν νεφελῶν",
+"ὄψεται",
+"ἐξεκέντησαν",
+"κόψονται",
+"πᾶσαι αἱ φυλαὶ τῆς γῆς"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV142",
+"source": "Revelation",
+"matt": "10:32",
+"src_ref": "Rev 3:5",
+"src_text": "The confession, Matthew's half",
+"matt_text": "",
+"move": "PARTITION",
+"lemmas": [
+"ὁμολογήσω",
+"τοῦ Πατρός μου",
+"τῶν ἀγγέλων"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV143",
+"source": "Revelation",
+"matt": "22:3",
+"src_ref": "Rev 19:9",
+"src_text": "The wedding",
+"matt_text": "",
+"move": "PARTITION, REORDER",
+"lemmas": [
+"τὸ δεῖπνον",
+"τοῦ γάμου",
+"κεκλημένοι"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV144",
+"source": "Revelation",
+"matt": "24:43",
+"src_ref": "Rev 3:3",
+"src_text": "The thief, Matthew's half",
+"matt_text": "",
+"move": "SUBSTITUTE, REORDER",
+"lemmas": [
+"γρηγορήσῃς",
+"ὡς κλέπτης",
+"ποίαν ὥραν",
+"ποίᾳ φυλακῇ"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV145",
+"source": "Revelation",
+"matt": "28:2-3",
+"src_ref": "Rev 16:18; 1:14",
+"src_text": "The tomb",
+"matt_text": "",
+"move": "PARTITION, EVENT, TRANSFER-ATTRIBUTE",
+"lemmas": [
+"σεισμός",
+"ἐγένετο",
+"μέγας",
+"αἱ τρίχες",
+"λευκὸν ὡς χιών",
+"τὸ ἔνδυμα"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV146",
+"source": "Revelation",
+"matt": "8:24",
+"src_ref": "Rev 6:12",
+"src_text": "The storm",
+"matt_text": "",
+"move": "EVENT",
+"lemmas": [
+"σεισμός",
+"μέγας",
+"ἐγένετο"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV147",
+"source": "Revelation",
+"matt": "28:4-5",
+"src_ref": "Rev 1:17",
+"src_text": "As dead; fear not",
+"matt_text": "",
+"move": "PARTITION, EVENT",
+"lemmas": [
+"ἔπεσα",
+"ὡς νεκρός",
+"Μὴ φοβοῦ"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV148",
+"source": "Revelation",
+"matt": "22:3-14",
+"src_ref": "Rev 19:9; 19:21; 17:14",
+"src_text": "The wedding parable, gathered",
+"matt_text": "",
+"move": "PARTITION, REORDER",
+"lemmas": [
+"τὸ δεῖπνον",
+"τοῦ γάμου",
+"κεκλημένοι",
+"οἱ λοιποί",
+"ἀπεκτάνθησαν",
+"κλητοί"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV149",
+"source": "Revelation",
+"matt": "21:33",
+"src_ref": "Rev 14:19",
+"src_text": "The winepress",
+"matt_text": "",
+"move": "EVENT",
+"lemmas": [
+"τὴν ἄμπελον",
+"τὴν ληνόν"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV150",
+"source": "Revelation",
+"matt": "17:12",
+"src_ref": "Rev 2:10",
+"src_text": "About to suffer",
+"matt_text": "",
+"move": "PARTITION, TRANSFER-ATTRIBUTE",
+"lemmas": [
+"μέλλεις",
+"πάσχειν",
+"μέλλει"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV151",
+"source": "Revelation",
+"matt": "26:18",
+"src_ref": "Rev 1:3",
+"src_text": "The time is near",
+"matt_text": "",
+"move": "PARTITION, EVENT",
+"lemmas": [
+"ὁ καιρός",
+"ἐγγύς"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV152",
+"source": "Revelation",
+"matt": "27:50-55; 27:63; 28:2",
+"src_ref": "Rev 11:2; 11:8-13",
+"src_text": "The witnesses' death and rising, Matthew's part",
+"matt_text": "",
+"move": "PARTITION",
+"lemmas": [
+"τῆς πόλεως … ὅπου … ἐσταυρώθη",
+"τὴν πόλιν τὴν ἁγίαν",
+"μνῆμα",
+"ἡμέρας τρεῖς",
+"τοὺς θεωροῦντας",
+"φόβος μέγας"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV153",
+"source": "Revelation",
+"matt": "27:63-66; 28:2; 28:9",
+"src_ref": "Rev 20:1-3; 20:5",
+"src_text": "The seal on the deceiver",
+"matt_text": "",
+"move": "PARTITION",
+"lemmas": [
+"ἄγγελον καταβαίνοντα ἐκ τοῦ οὐρανοῦ",
+"τὴν κλεῖν τῆς ἀβύσσου",
+"ἅλυσιν μεγάλην",
+"ἐκράτησεν",
+"ἔδησεν",
+"χίλια ἔτη"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV154",
+"source": "Revelation",
+"matt": "20:1-16",
+"src_ref": "Rev 22:12-13",
+"src_text": "The wage paid; the first and the last",
+"matt_text": "",
+"move": "PARTITION, EXPAND, STAGE",
+"lemmas": [
+"ἔρχομαι ταχύ",
+"ὁ μισθός μου",
+"ἀποδοῦναι",
+"ἑκάστῳ",
+"τὸ ἔργον",
+"τὸ Ἄλφα καὶ τὸ Ὦ"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV155",
+"source": "Revelation",
+"matt": "22:1-14",
+"src_ref": "Rev 17:14; 18:8; 19:7-9; 19:14; 19:21; 20:2-3",
+"src_text": "The wedding, as a stretch followed",
+"matt_text": "",
+"move": "PARTITION, EXPAND, STAGE",
+"lemmas": [
+"κλητοί / κεκλημένοι",
+"ἐκλεκτοί",
+"κατακαυθήσεται",
+"ὁ γάμος",
+"τοῦ Ἀρνίου",
+"περιβάληται βύσσινον"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV156",
+"source": "Revelation",
+"matt": "23:25-35",
+"src_ref": "Rev 17:4; 17:6; 18:24",
+"src_text": "Babylon's cup and the blood on the earth: the woes",
+"matt_text": "",
+"move": "PARTITION, TRANSFER-ATTRIBUTE, EXPAND",
+"lemmas": [
+"ἡ γυνή",
+"πορφυροῦν",
+"κόκκινον",
+"χρυσίῳ",
+"ποτήριον",
+"γέμον"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV157",
+"source": "Revelation",
+"matt": "19:27-30; 20:1-16",
+"src_ref": "Rev 21:5; 21:7; 21:12; 21:14; 22:12-13",
+"src_text": "All things new, the twelve tribes, the inheriting, the wage, first and last",
+"matt_text": "",
+"move": "PARTITION, EXPAND",
+"lemmas": [
+"ἐπὶ τῷ θρόνῳ",
+"καινὰ ποιῶ πάντα",
+"γράψον",
+"ὁ νικῶν",
+"κληρονομήσει",
+"τεῖχος"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "REV158",
+"source": "Revelation",
+"matt": "24:28",
+"src_ref": "Rev 11:8; 12:14; 19:17",
+"src_text": "Where the corpse is, there the eagles will be gathered",
+"matt_text": "",
+"move": "PARTITION, REORDER",
+"lemmas": [
+"τὸ πτῶμα",
+"τῆς πόλεως",
+"Σόδομα",
+"ὅπου",
+"ἐσταυρώθη",
+"τῇ γυναικί"
+],
+"record": "map/rev-matthew-ledger.json"
+},
+{
+"id": "LET001",
+"source": "letters",
+"matt": "5:3",
+"src_ref": "JAS 2:5",
+"src_text": "the poor and the kingdom",
+"matt_text": null,
+"three_way": false,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET002",
+"source": "letters",
+"matt": "5:7",
+"src_ref": "JAS 2:13",
+"src_text": "mercy to the merciful",
+"matt_text": null,
+"three_way": false,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET003",
+"source": "letters",
+"matt": "5:9",
+"src_ref": "JAS 3:18",
+"src_text": "peacemakers",
+"matt_text": null,
+"three_way": false,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET004",
+"source": "letters",
+"matt": "5:10-12",
+"src_ref": "1PE 3:14; 1PE 4:13-14",
+"src_text": "blessed when reviled; rejoice",
+"matt_text": null,
+"three_way": false,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET005",
+"source": "letters",
+"matt": "5:16",
+"src_ref": "1PE 2:12",
+"src_text": "good works seen, God glorified",
+"matt_text": null,
+"three_way": false,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET006",
+"source": "letters",
+"matt": "5:17",
+"src_ref": "RO 13:8-10; GA 5:14",
+"src_text": "the law fulfilled",
+"matt_text": null,
+"three_way": false,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET007",
+"source": "letters",
+"matt": "5:33-37",
+"src_ref": "JAS 5:12",
+"src_text": "the oath",
+"matt_text": null,
+"three_way": false,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET008",
+"source": "letters",
+"matt": "5:39-44",
+"src_ref": "RO 12:14; RO 12:17-21",
+"src_text": "bless those who persecute; evil for evil",
+"matt_text": null,
+"three_way": false,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET009",
+"source": "letters",
+"matt": "6:13",
+"src_ref": "2TI 4:18; 2TH 3:2-3",
+"src_text": "deliver from the evil one",
+"matt_text": null,
+"three_way": false,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET010",
+"source": "letters",
+"matt": "6:19-20",
+"src_ref": "JAS 5:2-3",
+"src_text": "moth, rust, treasure",
+"matt_text": null,
+"three_way": false,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET011",
+"source": "letters",
+"matt": "6:31-33",
+"src_ref": "RO 14:17",
+"src_text": "eating and drinking; kingdom and righteousness",
+"matt_text": null,
+"three_way": false,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET012",
+"source": "letters",
+"matt": "7:1-2",
+"src_ref": "RO 2:1-3",
+"src_text": "judging and being judged",
+"matt_text": null,
+"three_way": false,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET013",
+"source": "letters",
+"matt": "7:7-11",
+"src_ref": "JAS 1:5; JAS 1:17",
+"src_text": "ask and it will be given",
+"matt_text": null,
+"three_way": false,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET014",
+"source": "letters",
+"matt": "7:16-20",
+"src_ref": "JAS 3:12",
+"src_text": "figs and vines",
+"matt_text": null,
+"three_way": false,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET015",
+"source": "letters",
+"matt": "7:21-27",
+"src_ref": "JAS 1:22-25; RO 2:13",
+"src_text": "hearers and doers",
+"matt_text": null,
+"three_way": false,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET016",
+"source": "letters",
+"matt": "10:10",
+"src_ref": "1TI 5:18; 1CO 9:14",
+"src_text": "the worker is worthy",
+"matt_text": null,
+"three_way": false,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET017",
+"source": "letters",
+"matt": "10:16",
+"src_ref": "PHP 2:15; RO 16:19",
+"src_text": "innocent in the midst",
+"matt_text": null,
+"three_way": false,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET018",
+"source": "letters",
+"matt": "10:22; 24:13",
+"src_ref": "JAS 5:11",
+"src_text": "endure to the end",
+"matt_text": null,
+"three_way": false,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET019",
+"source": "letters",
+"matt": "11:25-27",
+"src_ref": "1CO 1:19-21; 1CO 2:7-10",
+"src_text": "hidden from the wise, revealed",
+"matt_text": null,
+"three_way": true,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET020",
+"source": "letters",
+"matt": "13:33; 16:6; 16:11-12",
+"src_ref": "GA 5:9; 1CO 5:6-8",
+"src_text": "leaven and the whole lump",
+"matt_text": null,
+"three_way": false,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET021",
+"source": "letters",
+"matt": "15:14",
+"src_ref": "RO 2:19",
+"src_text": "guide of the blind",
+"matt_text": null,
+"three_way": false,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET022",
+"source": "letters",
+"matt": "15:11; 15:17-20",
+"src_ref": "RO 14:14; RO 14:20; 1CO 6:13",
+"src_text": "what goes into the belly does not defile",
+"matt_text": null,
+"three_way": false,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET023",
+"source": "letters",
+"matt": "16:17",
+"src_ref": "GA 1:15-16",
+"src_text": "not flesh and blood",
+"matt_text": null,
+"three_way": false,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET024",
+"source": "letters",
+"matt": "16:21; 17:23; 20:19",
+"src_ref": "1CO 15:4",
+"src_text": "raised on the third day",
+"matt_text": null,
+"three_way": false,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET025",
+"source": "letters",
+"matt": "16:27",
+"src_ref": "RO 2:6",
+"src_text": "to each according to works",
+"matt_text": null,
+"three_way": true,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET026",
+"source": "letters",
+"matt": "17:20; 21:21",
+"src_ref": "1CO 13:2",
+"src_text": "faith to move mountains",
+"matt_text": null,
+"three_way": false,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET027",
+"source": "letters",
+"matt": "21:21-22",
+"src_ref": "JAS 1:5-6",
+"src_text": "ask in faith, not doubting; the sea",
+"matt_text": null,
+"three_way": false,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET028",
+"source": "letters",
+"matt": "18:6-7",
+"src_ref": "RO 14:13; 1CO 8:13",
+"src_text": "the stumbling-block for a brother",
+"matt_text": null,
+"three_way": false,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET029",
+"source": "letters",
+"matt": "18:15-20",
+"src_ref": "2CO 13:1; 1CO 5:3-5",
+"src_text": "two or three witnesses; gathered in the name",
+"matt_text": null,
+"three_way": true,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET030",
+"source": "letters",
+"matt": "19:5-9",
+"src_ref": "1CO 6:16; 1CO 7:10-11; EPH 5:31",
+"src_text": "one flesh; not to separate",
+"matt_text": null,
+"three_way": true,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET031",
+"source": "letters",
+"matt": "19:18-19; 22:37-40",
+"src_ref": "RO 13:8-10; GA 5:14",
+"src_text": "the commandments; love the neighbour",
+"matt_text": null,
+"three_way": true,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET032",
+"source": "letters",
+"matt": "21:42",
+"src_ref": "1PE 2:6-8",
+"src_text": "the stone rejected",
+"matt_text": null,
+"three_way": true,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET033",
+"source": "letters",
+"matt": "22:44; 26:64",
+"src_ref": "HEB 1:13; 1CO 15:25; RO 8:34",
+"src_text": "at the right hand; enemies under the feet",
+"matt_text": null,
+"three_way": true,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET034",
+"source": "letters",
+"matt": "23:12",
+"src_ref": "JAS 4:10; 1PE 5:6",
+"src_text": "humbled and exalted",
+"matt_text": null,
+"three_way": false,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET035",
+"source": "letters",
+"matt": "23:31-37",
+"src_ref": "1TH 2:15-16",
+"src_text": "killing the prophets; filling the measure",
+"matt_text": null,
+"three_way": false,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET036",
+"source": "letters",
+"matt": "24:8; 24:19",
+"src_ref": "1TH 5:3",
+"src_text": "birth pangs; the one with child",
+"matt_text": null,
+"three_way": false,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET037",
+"source": "letters",
+"matt": "24:24",
+"src_ref": "2TH 2:9-11",
+"src_text": "signs and wonders to deceive",
+"matt_text": null,
+"three_way": false,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET038",
+"source": "letters",
+"matt": "24:30-31",
+"src_ref": "1TH 4:16-17",
+"src_text": "trumpet, clouds, gathering",
+"matt_text": null,
+"three_way": false,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET039",
+"source": "letters",
+"matt": "24:42-44",
+"src_ref": "1TH 5:2-6",
+"src_text": "the thief",
+"matt_text": null,
+"three_way": false,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET040",
+"source": "letters",
+"matt": "25:24-26",
+"src_ref": "2CO 9:6; GA 6:7-8",
+"src_text": "sowing and reaping",
+"matt_text": null,
+"three_way": false,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET041",
+"source": "letters",
+"matt": "25:35-44",
+"src_ref": "RO 12:20",
+"src_text": "hungry, feed; thirsty, give drink",
+"matt_text": null,
+"three_way": true,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET042",
+"source": "letters",
+"matt": "26:26-28",
+"src_ref": "1CO 11:23-25",
+"src_text": "the supper",
+"matt_text": null,
+"three_way": false,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET043",
+"source": "letters",
+"matt": "26:38-45",
+"src_ref": "1TH 5:6-10",
+"src_text": "watch and sleep",
+"matt_text": null,
+"three_way": false,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET044",
+"source": "letters",
+"matt": "27:51",
+"src_ref": "HEB 10:19-20; HEB 6:19; HEB 9:3",
+"src_text": "the veil",
+"matt_text": null,
+"three_way": false,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET045",
+"source": "letters",
+"matt": "27:52-53",
+"src_ref": "1CO 15:20",
+"src_text": "those who have fallen asleep raised",
+"matt_text": null,
+"three_way": false,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET046",
+"source": "letters",
+"matt": "28:18",
+"src_ref": "COL 1:16; COL 1:20",
+"src_text": "authority in heaven and on earth",
+"matt_text": null,
+"three_way": false,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET047",
+"source": "letters",
+"matt": "28:19",
+"src_ref": "1CO 1:13-15",
+"src_text": "baptized into the name",
+"matt_text": null,
+"three_way": false,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET048",
+"source": "letters",
+"matt": "13:39-40; 13:49; 24:3; 28:20",
+"src_ref": "HEB 9:26",
+"src_text": "the consummation of the age",
+"matt_text": null,
+"three_way": false,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET049",
+"source": "letters",
+"matt": "1:1",
+"src_ref": "RO 1:3; GA 3:16",
+"src_text": "son of David, son of Abraham",
+"matt_text": null,
+"three_way": false,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET050",
+"source": "letters",
+"matt": "3:9",
+"src_ref": "RO 9:7-8",
+"src_text": "children of Abraham",
+"matt_text": null,
+"three_way": false,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET051",
+"source": "letters",
+"matt": "10:2-6",
+"src_ref": "1CO 15:5-7; GA 2:7-9",
+"src_text": "the twelve, Cephas first; to the circumcision",
+"matt_text": null,
+"three_way": false,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "LET052",
+"source": "letters",
+"matt": "17:1-8",
+"src_ref": "2PE 1:16-18",
+"src_text": "the mountain and the voice",
+"matt_text": null,
+"three_way": false,
+"record": "notebook/scripts/bh.py"
+},
+{
+"id": "JOS001",
+"source": "Josephus",
+"matt": "2:16",
+"src_ref": "AJ",
+"src_text": "Herod kills children",
+"kind": "N",
+"record": "notebook/scripts/bj.py"
+},
+{
+"id": "JOS002",
+"source": "Josephus",
+"matt": "2:22",
+"src_ref": "AJ",
+"src_text": "Archelaus reigns in Judaea",
+"kind": "N",
+"record": "notebook/scripts/bj.py"
+},
+{
+"id": "JOS003",
+"source": "Josephus",
+"matt": "14:1",
+"src_ref": "AJ",
+"src_text": "Herod the tetrarch",
+"kind": "N",
+"record": "notebook/scripts/bj.py"
+},
+{
+"id": "JOS004",
+"source": "Josephus",
+"matt": "3:1-6; 14:2",
+"src_ref": "AJ",
+"src_text": "John the baptizer",
+"kind": "N",
+"record": "notebook/scripts/bj.py"
+},
+{
+"id": "JOS005",
+"source": "Josephus",
+"matt": "14:3-4",
+"src_ref": "AJ",
+"src_text": "Herodias, the brother's wife",
+"kind": "N",
+"record": "notebook/scripts/bj.py"
+},
+{
+"id": "JOS006",
+"source": "Josephus",
+"matt": "27:2; 27:11-14",
+"src_ref": "AJ",
+"src_text": "Pilate the governor",
+"kind": "N",
+"record": "notebook/scripts/bj.py"
+},
+{
+"id": "JOS007",
+"source": "Josephus",
+"matt": "26:3; 26:57",
+"src_ref": "AJ",
+"src_text": "Caiaphas the high priest",
+"kind": "N",
+"record": "notebook/scripts/bj.py"
+},
+{
+"id": "JOS008",
+"source": "Josephus",
+"matt": "3:7; 16:1; 16:6; 16:11-12; 22:23; 22:34",
+"src_ref": "BJ",
+"src_text": "Pharisees and Sadducees",
+"kind": "N",
+"record": "notebook/scripts/bj.py"
+},
+{
+"id": "JOS009",
+"source": "Josephus",
+"matt": "4:13; 8:5; 11:23; 17:24",
+"src_ref": "BJ",
+"src_text": "Capernaum",
+"kind": "N",
+"record": "notebook/scripts/bj.py"
+},
+{
+"id": "JOS010",
+"source": "Josephus",
+"matt": "14:34",
+"src_ref": "BJ",
+"src_text": "Gennesar",
+"kind": "N",
+"record": "notebook/scripts/bj.py"
+},
+{
+"id": "JOS011",
+"source": "Josephus",
+"matt": "4:25",
+"src_ref": "BJ",
+"src_text": "Decapolis",
+"kind": "N",
+"record": "notebook/scripts/bj.py"
+},
+{
+"id": "JOS012",
+"source": "Josephus",
+"matt": "16:13",
+"src_ref": "BJ",
+"src_text": "Caesarea of Philip",
+"kind": "N",
+"record": "notebook/scripts/bj.py"
+},
+{
+"id": "JOS013",
+"source": "Josephus",
+"matt": "8:28",
+"src_ref": "BJ",
+"src_text": "Gadara",
+"kind": "N",
+"record": "notebook/scripts/bj.py"
+},
+{
+"id": "JOS014",
+"source": "Josephus",
+"matt": "27:6",
+"src_ref": "BJ",
+"src_text": "the sacred treasure, korban",
+"kind": "W",
+"record": "notebook/scripts/bj.py"
+},
+{
+"id": "JOS015",
+"source": "Josephus",
+"matt": "17:24",
+"src_ref": "AJ",
+"src_text": "the didrachm",
+"kind": "W",
+"record": "notebook/scripts/bj.py"
+},
+{
+"id": "JOS016",
+"source": "Josephus",
+"matt": "5:33-34",
+"src_ref": "BJ",
+"src_text": "swearing and false swearing (Essenes)",
+"kind": "W",
+"record": "notebook/scripts/bj.py"
+},
+{
+"id": "JOS017",
+"source": "Josephus",
+"matt": "22:7",
+"src_ref": "BJ",
+"src_text": "the city burned",
+"kind": "W",
+"record": "notebook/scripts/bj.py"
+},
+{
+"id": "JOS018",
+"source": "Josephus",
+"matt": "5:41; 27:32",
+"src_ref": "AJ",
+"src_text": "pressed into service",
+"kind": "W",
+"record": "notebook/scripts/bj.py"
+},
+{
+"id": "JOS019",
+"source": "Josephus",
+"matt": "20:1-12",
+"src_ref": "AJ",
+"src_text": "one hour and the full wage (temple workmen)",
+"kind": "W",
+"record": "notebook/scripts/bj.py"
+},
+{
+"id": "JOS020",
+"source": "Josephus",
+"matt": "24:27-31",
+"src_ref": "BJ",
+"src_text": "east, west, the four winds (Jesus son of Ananias)",
+"kind": "W",
+"record": "notebook/scripts/bj.py"
+},
+{
+"id": "JOS021",
+"source": "Josephus",
+"matt": "24:24-26",
+"src_ref": "BJ",
+"src_text": "false prophet, wilderness, signs",
+"kind": "W",
+"record": "notebook/scripts/bj.py"
+},
+{
+"id": "JOS022",
+"source": "Josephus",
+"matt": "24:15",
+"src_ref": "AJ",
+"src_text": "Daniel and the desolation",
+"kind": "W",
+"record": "notebook/scripts/bj.py"
+},
+{
+"id": "JOS023",
+"source": "Josephus",
+"matt": "23:35",
+"src_ref": "BJ",
+"src_text": "Zechariah son of Bar-",
+"kind": "W",
+"record": "notebook/scripts/bj.py"
+},
+{
+"id": "JOS024",
+"source": "Josephus",
+"matt": "12:22-45",
+"src_ref": "AJ",
+"src_text": "demons and Solomon",
+"kind": "W",
+"record": "notebook/scripts/bj.py"
+},
+{
+"id": "JOS025",
+"source": "Josephus",
+"matt": "3:1-4",
+"src_ref": "Vita",
+"src_text": "wilderness, food, clothing (Bannus)",
+"kind": "W",
+"record": "notebook/scripts/bj.py"
+},
+{
+"id": "JOS026",
+"source": "Josephus",
+"matt": "10:9-10",
+"src_ref": "BJ",
+"src_text": "sandals and garments on the road (Essenes)",
+"kind": "W",
+"record": "notebook/scripts/bj.py"
+},
+{
+"id": "JOS027",
+"source": "Josephus",
+"matt": "9:9-11; 10:3",
+"src_ref": "BJ",
+"src_text": "the tax collector",
+"kind": "W",
+"record": "notebook/scripts/bj.py"
+},
+{
+"id": "JOS028",
+"source": "Josephus",
+"matt": "27:38; 27:44",
+"src_ref": "BJ",
+"src_text": "robbers crucified",
+"kind": "W",
+"record": "notebook/scripts/bj.py"
+},
+{
+"id": "JOS029",
+"source": "Josephus",
+"matt": "21:12-13",
+"src_ref": "BJ",
+"src_text": "robbers and the temple",
+"kind": "W",
+"record": "notebook/scripts/bj.py"
+},
+{
+"id": "JOS030",
+"source": "Josephus",
+"matt": "27:11-14",
+"src_ref": "BJ",
+"src_text": "a Jesus who answers the governor nothing",
+"kind": "W",
+"record": "notebook/scripts/bj.py"
+},
+{
+"id": "JOS031",
+"source": "Josephus",
+"matt": "27:15-16",
+"src_ref": "AJ",
+"src_text": "prisoners released",
+"kind": "W",
+"record": "notebook/scripts/bj.py"
+},
+{
+"id": "JOS032",
+"source": "Josephus",
+"matt": "1:15-16",
+"src_ref": "Vita",
+"src_text": "Matth- and Joseph at the foot of a genealogy",
+"kind": "W",
+"record": "notebook/scripts/bj.py"
+},
+{
+"id": "JOS033",
+"source": "Josephus",
+"matt": "27:51",
+"src_ref": "BJ",
+"src_text": "the veil",
+"kind": "W",
+"record": "notebook/scripts/bj.py"
+},
+{
+"id": "JOS034",
+"source": "Josephus",
+"matt": "24:28",
+"src_ref": "BJ",
+"src_text": "eagles",
+"kind": "W",
+"record": "notebook/scripts/bj.py"
+},
+{
+"id": "JOS035",
+"source": "Josephus",
+"matt": "1:20; 2:12-13; 2:19; 2:22; 27:19",
+"src_ref": "AJ",
+"src_text": "in a dream",
+"kind": "W",
+"record": "notebook/scripts/bj.py"
+},
+{
+"id": "JOS036",
+"source": "Josephus",
+"matt": "2:2; 2:9-10",
+"src_ref": "BJ",
+"src_text": "a star standing over",
+"kind": "W",
+"record": "notebook/scripts/bj.py"
+},
+{
+"id": "JOS037",
+"source": "Josephus",
+"matt": "24:7",
+"src_ref": "BJ",
+"src_text": "famine and earthquake",
+"kind": "W",
+"record": "notebook/scripts/bj.py"
+},
+{
+"id": "JOS038",
+"source": "Josephus",
+"matt": "27:57-60",
+"src_ref": "Vita",
+"src_text": "a Joseph asks the ruler for the crucified",
+"kind": "R",
+"record": "notebook/scripts/bj.py"
+},
+{
+"id": "DSS001",
+"source": "scrolls",
+"matt": "26:26-29",
+"src_ref": "1QSa 2:17-21",
+"src_text": "bread and new wine, the first blessing by the one who presides, the messiah at the table, the end of days",
+"kind": "EX",
+"record": "dss/rows_sealed.py"
+},
+{
+"id": "DSS002",
+"source": "scrolls",
+"matt": "26:26-29",
+"src_ref": "1QS 6:4-6",
+"src_text": "the table, bread and new wine, the priest's hand first to bless",
+"kind": "EX",
+"record": "dss/rows_sealed.py"
+},
+{
+"id": "DSS003",
+"source": "scrolls",
+"matt": "23:6",
+"src_ref": "1QS 6:8-9",
+"src_text": "the seats in order of rank: the first seats",
+"kind": "EX",
+"record": "dss/rows_sealed.py"
+},
+{
+"id": "DSS004",
+"source": "scrolls",
+"matt": "20:21-23",
+"src_ref": "1QSa 2:11-17",
+"src_text": "who sits where beside the messiah, each by his honour",
+"kind": "EX",
+"record": "dss/rows_sealed.py"
+},
+{
+"id": "DSS005",
+"source": "scrolls",
+"matt": "26:23",
+"src_ref": "1QSa 2:18-21",
+"src_text": "whose hand goes out to the bread, and in what order",
+"kind": "EX",
+"record": "dss/rows_sealed.py"
+},
+{
+"id": "DSS006",
+"source": "scrolls",
+"matt": "26:28; 20:28",
+"src_ref": "1QS 6:1-9",
+"src_text": "the many: the name of the assembly at the table; the blood for many",
+"kind": "E",
+"record": "dss/rows_sealed.py"
+},
+{
+"id": "DSS007",
+"source": "scrolls",
+"matt": "26:28-29",
+"src_ref": "CD 6:19 (and 8:21)",
+"src_text": "the new covenant",
+"kind": "E",
+"record": "dss/rows_sealed.py"
+},
+{
+"id": "DSS008",
+"source": "scrolls",
+"matt": "26:31",
+"src_ref": "CD 19:7-9",
+"src_text": "strike the shepherd and the sheep scatter (Zechariah 13:7), quoted at the end of the supper",
+"kind": "S",
+"record": "dss/rows_sealed.py"
+},
+{
+"id": "DSS009",
+"source": "scrolls",
+"matt": "18:15-17",
+"src_ref": "1QS 5:24-6:1",
+"src_text": "reproof alone, then before witnesses, then before the assembly",
+"kind": "E",
+"record": "dss/rows_sealed.py"
+},
+{
+"id": "DSS010",
+"source": "scrolls",
+"matt": "18:15-16",
+"src_ref": "CD 9:2-8",
+"src_text": "reproof of the brother before witnesses",
+"kind": "R",
+"record": "dss/rows_sealed.py"
+},
+{
+"id": "DSS011",
+"source": "scrolls",
+"matt": "18:12-13; 18:18",
+"src_ref": "CD 13:7-10",
+"src_text": "the overseer as shepherd of his flock, who loosens all the bonds that bind them",
+"kind": "E",
+"record": "dss/rows_sealed.py"
+},
+{
+"id": "DSS012",
+"source": "scrolls",
+"matt": "19:28",
+"src_ref": "1QS 8:1",
+"src_text": "twelve men in the council, for judgment",
+"kind": "R",
+"record": "dss/rows_sealed.py"
+},
+{
+"id": "DSS013",
+"source": "scrolls",
+"matt": "19:28",
+"src_ref": "11Q19 57:11-14",
+"src_text": "twelve princes with the king, to judge",
+"kind": "E",
+"record": "dss/rows_sealed.py"
+},
+{
+"id": "DSS014",
+"source": "scrolls",
+"matt": "5:43-44",
+"src_ref": "1QS 1:9-10",
+"src_text": "love the sons of light, hate the sons of darkness",
+"kind": "E",
+"record": "dss/rows_sealed.py"
+},
+{
+"id": "DSS015",
+"source": "scrolls",
+"matt": "22:39",
+"src_ref": "CD 6:20-21",
+"src_text": "love each his brother as himself (Leviticus 19:18)",
+"kind": "S",
+"record": "dss/rows_sealed.py"
+},
+{
+"id": "DSS016",
+"source": "scrolls",
+"matt": "19:4-8",
+"src_ref": "CD 4:20-5:2",
+"src_text": "male and female he created them, against a second wife (Genesis 1:27)",
+"kind": "S",
+"record": "dss/rows_sealed.py"
+},
+{
+"id": "DSS017",
+"source": "scrolls",
+"matt": "12:11",
+"src_ref": "CD 11:13-14",
+"src_text": "the beast fallen into a pit on the sabbath: lift it out, or do not",
+"kind": "E",
+"record": "dss/rows_sealed.py"
+},
+{
+"id": "DSS018",
+"source": "scrolls",
+"matt": "12:5",
+"src_ref": "CD 11:17-18",
+"src_text": "what may be offered in the temple on the sabbath",
+"kind": "R",
+"record": "dss/rows_sealed.py"
+},
+{
+"id": "DSS019",
+"source": "scrolls",
+"matt": "11:5",
+"src_ref": "4Q521 f2ii+4:8-12",
+"src_text": "the blind see, the dead are raised, the poor have good news",
+"kind": "E",
+"record": "dss/rows_sealed.py"
+},
+{
+"id": "DSS020",
+"source": "scrolls",
+"matt": "5:3",
+"src_ref": "1QM 14:7",
+"src_text": "the poor in spirit",
+"kind": "E",
+"record": "dss/rows_sealed.py"
+},
+{
+"id": "DSS021",
+"source": "scrolls",
+"matt": "5:5",
+"src_ref": "4Q171 on Psalm 37:11",
+"src_text": "the meek shall inherit the land, read of the congregation of the poor",
+"kind": "S",
+"record": "dss/rows_sealed.py"
+},
+{
+"id": "DSS022",
+"source": "scrolls",
+"matt": "5:3-11",
+"src_ref": "4Q525 f2ii+3:1-6",
+"src_text": "a series of blessings, the pure heart",
+"kind": "R",
+"record": "dss/rows_sealed.py"
+},
+{
+"id": "DSS023",
+"source": "scrolls",
+"matt": "5:38-44",
+"src_ref": "1QS 10:17-18",
+"src_text": "I will not repay a man evil; I will pursue him with good",
+"kind": "E",
+"record": "dss/rows_sealed.py"
+},
+{
+"id": "DSS024",
+"source": "scrolls",
+"matt": "5:22",
+"src_ref": "1QS 5:25-26",
+"src_text": "anger against the brother, under penalty",
+"kind": "R",
+"record": "dss/rows_sealed.py"
+},
+{
+"id": "DSS025",
+"source": "scrolls",
+"matt": "5:33-37",
+"src_ref": "CD 15:1-5",
+"src_text": "against swearing by the name",
+"kind": "R",
+"record": "dss/rows_sealed.py"
+},
+{
+"id": "DSS026",
+"source": "scrolls",
+"matt": "3:3",
+"src_ref": "1QS 8:13-14",
+"src_text": "in the wilderness prepare the way (Isaiah 40:3), said of the community's going out",
+"kind": "S",
+"record": "dss/rows_sealed.py"
+},
+{
+"id": "DSS027",
+"source": "scrolls",
+"matt": "3:11",
+"src_ref": "1QS 4:20-21",
+"src_text": "cleansed by a holy spirit, sprinkled as with water",
+"kind": "R",
+"record": "dss/rows_sealed.py"
+},
+{
+"id": "DSS028",
+"source": "scrolls",
+"matt": "16:18",
+"src_ref": "1QHa 14:26-30",
+"src_text": "a building founded on rock, and the gates of death",
+"kind": "E",
+"record": "dss/rows_sealed.py"
+},
+{
+"id": "DSS029",
+"source": "scrolls",
+"matt": "16:19; 18:18",
+"src_ref": "CD 13:9-10",
+"src_text": "the overseer loosens the bonds that bind",
+"kind": "E",
+"record": "dss/rows_sealed.py"
+},
+{
+"id": "DSS030",
+"source": "scrolls",
+"matt": "24:15",
+"src_ref": "4Q174 f1-2i+21:3",
+"src_text": "Daniel named the prophet",
+"kind": "E",
+"record": "dss/rows_sealed.py"
+},
+{
+"id": "DSS031",
+"source": "scrolls",
+"matt": "2:2",
+"src_ref": "CD 7:18-21",
+"src_text": "the star (Numbers 24:17) read of a person who comes",
+"kind": "S",
+"record": "dss/rows_sealed.py"
+},
+{
+"id": "DSS032",
+"source": "scrolls",
+"matt": "2:23",
+"src_ref": "1QHa 14:18",
+"src_text": "the shoot",
+"kind": "E",
+"record": "dss/rows_sealed.py"
+},
+{
+"id": "DSS033",
+"source": "scrolls",
+"matt": "1:16-18",
+"src_ref": "1QSa 2:11-12",
+"src_text": "when God begets the messiah: the same column as the meal",
+"kind": "E",
+"record": "dss/rows_sealed.py"
+},
+{
+"id": "DSS034",
+"source": "scrolls",
+"matt": "3:17",
+"src_ref": "4Q174 f1-2i+21:10-11",
+"src_text": "he shall be my son: the branch of David (2 Samuel 7:14)",
+"kind": "S",
+"record": "dss/rows_sealed.py"
+},
+{
+"id": "DSS035",
+"source": "scrolls",
+"matt": "13:11",
+"src_ref": "1QS 3:23",
+"src_text": "the mysteries",
+"kind": "R",
+"record": "dss/rows_sealed.py"
+},
+{
+"id": "DSS036",
+"source": "scrolls",
+"matt": "10:35-37",
+"src_ref": "4Q175 14-17",
+"src_text": "who said of his father and his mother, I have not seen them (Deuteronomy 33:9)",
+"kind": "S",
+"record": "dss/rows_sealed.py"
+},
+{
+"id": "DSS037",
+"source": "scrolls",
+"matt": "21:42",
+"src_ref": "1QS 8:7",
+"src_text": "the precious corner (Isaiah 28:16; Matthew has Psalm 118)",
+"kind": "S",
+"record": "dss/rows_sealed.py"
+},
+{
+"id": "DSS038",
+"source": "scrolls",
+"matt": "27:3-5",
+"src_ref": "11Q19 64:6-9",
+"src_text": "the one who gives his people over to a foreign nation is hanged on the tree",
+"kind": "E",
+"record": "dss/rows_sealed.py"
+},
+{
+"id": "DSS039",
+"source": "scrolls",
+"matt": "26:60",
+"src_ref": "11Q19 64:8",
+"src_text": "two witnesses and three, in the same law (Deuteronomy 17:6)",
+"kind": "S",
+"record": "dss/rows_sealed.py"
+},
+{
+"id": "DSS040",
+"source": "scrolls",
+"matt": "27:57-58",
+"src_ref": "11Q19 64:11",
+"src_text": "not left on the tree overnight; buried that day (Deuteronomy 21:23)",
+"kind": "S",
+"record": "dss/rows_sealed.py"
+},
+{
+"id": "DSS041",
+"source": "scrolls",
+"matt": "26:74",
+"src_ref": "11Q19 64:9-10",
+"src_text": "the one who flees and curses his people (counted apart: a reading, not a prediction)",
+"kind": "R",
+"record": "dss/rows_sealed.py"
+},
+{
+"id": "DSS042",
+"source": "scrolls",
+"matt": "24:24",
+"src_ref": "4Q339 1-9",
+"src_text": "the false prophets, listed",
+"kind": "R",
+"record": "dss/rows_sealed.py"
+},
+{
+"id": "DSS043",
+"source": "scrolls",
+"matt": "5:28-29",
+"src_ref": "1QS 1:6",
+"src_text": "lustful eyes: the eye and adultery",
+"kind": "E",
+"record": "dss/rows2_sealed.py"
+},
+{
+"id": "DSS044",
+"source": "scrolls",
+"matt": "5:32; 19:9",
+"src_ref": "CD 4:17-21",
+"src_text": "fornication, the first net of Belial: two wives",
+"kind": "E",
+"record": "dss/rows2_sealed.py"
+},
+{
+"id": "DSS045",
+"source": "scrolls",
+"matt": "5:48",
+"src_ref": "1QS 1:8",
+"src_text": "to walk before him perfect (Deuteronomy 18:13)",
+"kind": "S",
+"record": "dss/rows2_sealed.py"
+},
+{
+"id": "DSS046",
+"source": "scrolls",
+"matt": "11:10-14; 17:10-12",
+"src_ref": "4Q558 f51ii:4",
+"src_text": "I will send you Elijah (Malachi 3:23), in Aramaic",
+"kind": "S",
+"record": "dss/rows2_sealed.py"
+},
+{
+"id": "DSS047",
+"source": "scrolls",
+"matt": "11:25",
+"src_ref": "1QpHab 12:4",
+"src_text": "the simple of Judah",
+"kind": "R",
+"record": "dss/rows2_sealed.py"
+},
+{
+"id": "DSS048",
+"source": "scrolls",
+"matt": "12:1-2",
+"src_ref": "CD 10:22-23",
+"src_text": "what may be eaten on the sabbath, and what lies in the field",
+"kind": "E",
+"record": "dss/rows2_sealed.py"
+},
+{
+"id": "DSS049",
+"source": "scrolls",
+"matt": "12:46-50",
+"src_ref": "4Q175 14-17",
+"src_text": "who said of father and mother, I have not seen them, and did not know his brothers (Deuteronomy 33:9)",
+"kind": "S",
+"record": "dss/rows2_sealed.py"
+},
+{
+"id": "DSS050",
+"source": "scrolls",
+"matt": "16:27",
+"src_ref": "1QS 10:18",
+"src_text": "God repays each man his deed",
+"kind": "E",
+"record": "dss/rows2_sealed.py"
+},
+{
+"id": "DSS051",
+"source": "scrolls",
+"matt": "18:23-35",
+"src_ref": "11Q13 2:2-6",
+"src_text": "the release of debts and the proclamation of liberty",
+"kind": "E",
+"record": "dss/rows2_sealed.py"
+},
+{
+"id": "DSS052",
+"source": "scrolls",
+"matt": "19:21-22",
+"src_ref": "1QS 6:19-22",
+"src_text": "property given over to the overseer and joined to the Many",
+"kind": "R",
+"record": "dss/rows2_sealed.py"
+},
+{
+"id": "DSS053",
+"source": "scrolls",
+"matt": "22:30",
+"src_ref": "1QSa 2:8-9",
+"src_text": "the holy angels in the congregation",
+"kind": "R",
+"record": "dss/rows2_sealed.py"
+},
+{
+"id": "DSS054",
+"source": "scrolls",
+"matt": "22:42",
+"src_ref": "4Q174 f1-2i+21:11",
+"src_text": "the son of David, the branch",
+"kind": "S",
+"record": "dss/rows2_sealed.py"
+},
+{
+"id": "DSS055",
+"source": "scrolls",
+"matt": "23:8-10",
+"src_ref": "CD 1:11",
+"src_text": "one teacher: the teacher of righteousness",
+"kind": "E",
+"record": "dss/rows2_sealed.py"
+},
+{
+"id": "DSS056",
+"source": "scrolls",
+"matt": "23:13-15",
+"src_ref": "4Q169 f3-4i:2-7",
+"src_text": "the seekers of smooth things, read as the Pharisees",
+"kind": "E",
+"record": "dss/rows2_sealed.py"
+},
+{
+"id": "DSS057",
+"source": "scrolls",
+"matt": "27:22-23; 27:35",
+"src_ref": "4Q169 f3-4i:7-8",
+"src_text": "who hangs men alive",
+"kind": "E",
+"record": "dss/rows2_sealed.py"
+},
+{
+"id": "DSS058",
+"source": "scrolls",
+"matt": "3:7; 23:33",
+"src_ref": "1QHa 11:12-18",
+"src_text": "pregnant with the viper: the offspring of vipers",
+"kind": "E",
+"record": "dss/rows2_sealed.py"
+},
+{
+"id": "DSS059",
+"source": "scrolls",
+"matt": "24:8",
+"src_ref": "1QHa 11:7-12",
+"src_text": "the birth pangs",
+"kind": "E",
+"record": "dss/rows2_sealed.py"
+},
+{
+"id": "DSS060",
+"source": "scrolls",
+"matt": "24:21",
+"src_ref": "1QM 1:11-12",
+"src_text": "a time of distress such as has not been (Daniel 12:1)",
+"kind": "S",
+"record": "dss/rows2_sealed.py"
+},
+{
+"id": "DSS061",
+"source": "scrolls",
+"matt": "24:31",
+"src_ref": "1QM 3:1-4",
+"src_text": "the trumpets of assembly",
+"kind": "R",
+"record": "dss/rows2_sealed.py"
+},
+{
+"id": "DSS062",
+"source": "scrolls",
+"matt": "24:36",
+"src_ref": "1QpHab 7:1-2",
+"src_text": "the end of the age not made known",
+"kind": "E",
+"record": "dss/rows2_sealed.py"
+},
+{
+"id": "DSS063",
+"source": "scrolls",
+"matt": "26:41",
+"src_ref": "1QS 11:9",
+"src_text": "the flesh of injustice",
+"kind": "R",
+"record": "dss/rows2_sealed.py"
+},
+{
+"id": "DSS064",
+"source": "scrolls",
+"matt": "26:53",
+"src_ref": "1QM 12:1-8",
+"src_text": "the host of holy ones in the ranks",
+"kind": "R",
+"record": "dss/rows2_sealed.py"
+},
+{
+"id": "DSS065",
+"source": "scrolls",
+"matt": "27:24",
+"src_ref": "11Q19 63:5-7",
+"src_text": "the elders wash their hands: our hands have not shed this blood (Deuteronomy 21:6-7)",
+"kind": "S",
+"record": "dss/rows2_sealed.py"
+},
+{
+"id": "DSS066",
+"source": "scrolls",
+"matt": "27:52-53",
+"src_ref": "4Q385 f2:5-8",
+"src_text": "the bones rise and stand: a great host",
+"kind": "E",
+"record": "dss/rows2_sealed.py"
+},
+{
+"id": "DSS067",
+"source": "scrolls",
+"matt": "14:24-32",
+"src_ref": "1QHa 14:25-26",
+"src_text": "a sailor in a ship among the raging seas",
+"kind": "R",
+"record": "dss/rows2_sealed.py"
+},
+{
+"id": "DSS068",
+"source": "scrolls",
+"matt": "9:10-11",
+"src_ref": "4Q514 f1i:10",
+"src_text": "let no one eat or drink with one not purified; he eats with sinners",
+"kind": "OPP",
+"record": "dss/rows2_sealed.py"
+},
+{
+"id": "LXN001",
+"source": "Septuagint, named",
+"matt": "1:23",
+"src_ref": "Isa 7:14",
+"record": "scripture/x1.py EXPL"
+},
+{
+"id": "LXN002",
+"source": "Septuagint, named",
+"matt": "2:6",
+"src_ref": "Mic 5:2",
+"record": "scripture/x1.py EXPL"
+},
+{
+"id": "LXN003",
+"source": "Septuagint, named",
+"matt": "2:15",
+"src_ref": "Hos 11:1",
+"record": "scripture/x1.py EXPL"
+},
+{
+"id": "LXN004",
+"source": "Septuagint, named",
+"matt": "2:18",
+"src_ref": "Jer 38:15",
+"record": "scripture/x1.py EXPL"
+},
+{
+"id": "LXN005",
+"source": "Septuagint, named",
+"matt": "3:3",
+"src_ref": "Isa 40:3",
+"record": "scripture/x1.py EXPL"
+},
+{
+"id": "LXN006",
+"source": "Septuagint, named",
+"matt": "4:4",
+"src_ref": "Deut 8:3",
+"record": "scripture/x1.py EXPL"
+},
+{
+"id": "LXN007",
+"source": "Septuagint, named",
+"matt": "4:6",
+"src_ref": "Ps 90:11",
+"record": "scripture/x1.py EXPL"
+},
+{
+"id": "LXN008",
+"source": "Septuagint, named",
+"matt": "4:7",
+"src_ref": "Deut 6:16",
+"record": "scripture/x1.py EXPL"
+},
+{
+"id": "LXN009",
+"source": "Septuagint, named",
+"matt": "4:10",
+"src_ref": "Deut 6:13",
+"record": "scripture/x1.py EXPL"
+},
+{
+"id": "LXN010",
+"source": "Septuagint, named",
+"matt": "4:15-16",
+"src_ref": "Isa 9:1",
+"record": "scripture/x1.py EXPL"
+},
+{
+"id": "LXN011",
+"source": "Septuagint, named",
+"matt": "5:21",
+"src_ref": "Exod 20:15",
+"record": "scripture/x1.py EXPL"
+},
+{
+"id": "LXN012",
+"source": "Septuagint, named",
+"matt": "5:27",
+"src_ref": "Exod 20:13",
+"record": "scripture/x1.py EXPL"
+},
+{
+"id": "LXN013",
+"source": "Septuagint, named",
+"matt": "5:31",
+"src_ref": "Deut 24:1",
+"record": "scripture/x1.py EXPL"
+},
+{
+"id": "LXN014",
+"source": "Septuagint, named",
+"matt": "5:33",
+"src_ref": "Lev 19:12",
+"record": "scripture/x1.py EXPL"
+},
+{
+"id": "LXN015",
+"source": "Septuagint, named",
+"matt": "5:38",
+"src_ref": "Exod 21:24",
+"record": "scripture/x1.py EXPL"
+},
+{
+"id": "LXN016",
+"source": "Septuagint, named",
+"matt": "5:43",
+"src_ref": "Lev 19:18",
+"record": "scripture/x1.py EXPL"
+},
+{
+"id": "LXN017",
+"source": "Septuagint, named",
+"matt": "8:17",
+"src_ref": "Isa 53:4",
+"record": "scripture/x1.py EXPL"
+},
+{
+"id": "LXN018",
+"source": "Septuagint, named",
+"matt": "9:13",
+"src_ref": "Hos 6:6",
+"record": "scripture/x1.py EXPL"
+},
+{
+"id": "LXN019",
+"source": "Septuagint, named",
+"matt": "11:10",
+"src_ref": "Mal 3:1",
+"record": "scripture/x1.py EXPL"
+},
+{
+"id": "LXN020",
+"source": "Septuagint, named",
+"matt": "12:7",
+"src_ref": "Hos 6:6",
+"record": "scripture/x1.py EXPL"
+},
+{
+"id": "LXN021",
+"source": "Septuagint, named",
+"matt": "12:18-21",
+"src_ref": "Isa 42:1",
+"record": "scripture/x1.py EXPL"
+},
+{
+"id": "LXN022",
+"source": "Septuagint, named",
+"matt": "13:14-15",
+"src_ref": "Isa 6:9",
+"record": "scripture/x1.py EXPL"
+},
+{
+"id": "LXN023",
+"source": "Septuagint, named",
+"matt": "13:35",
+"src_ref": "Ps 77:2",
+"record": "scripture/x1.py EXPL"
+},
+{
+"id": "LXN024",
+"source": "Septuagint, named",
+"matt": "15:4",
+"src_ref": "Exod 20:12",
+"record": "scripture/x1.py EXPL"
+},
+{
+"id": "LXN025",
+"source": "Septuagint, named",
+"matt": "15:8-9",
+"src_ref": "Isa 29:13",
+"record": "scripture/x1.py EXPL"
+},
+{
+"id": "LXN026",
+"source": "Septuagint, named",
+"matt": "19:4",
+"src_ref": "Gen 1:27",
+"record": "scripture/x1.py EXPL"
+},
+{
+"id": "LXN027",
+"source": "Septuagint, named",
+"matt": "19:5",
+"src_ref": "Gen 2:24",
+"record": "scripture/x1.py EXPL"
+},
+{
+"id": "LXN028",
+"source": "Septuagint, named",
+"matt": "19:18-19",
+"src_ref": "Exod 20:12",
+"record": "scripture/x1.py EXPL"
+},
+{
+"id": "LXN029",
+"source": "Septuagint, named",
+"matt": "21:5",
+"src_ref": "Zech 9:9",
+"record": "scripture/x1.py EXPL"
+},
+{
+"id": "LXN030",
+"source": "Septuagint, named",
+"matt": "21:9",
+"src_ref": "Ps 117:26",
+"record": "scripture/x1.py EXPL"
+},
+{
+"id": "LXN031",
+"source": "Septuagint, named",
+"matt": "21:13",
+"src_ref": "Isa 56:7",
+"record": "scripture/x1.py EXPL"
+},
+{
+"id": "LXN032",
+"source": "Septuagint, named",
+"matt": "21:16",
+"src_ref": "Ps 8:3",
+"record": "scripture/x1.py EXPL"
+},
+{
+"id": "LXN033",
+"source": "Septuagint, named",
+"matt": "21:42",
+"src_ref": "Ps 117:22",
+"record": "scripture/x1.py EXPL"
+},
+{
+"id": "LXN034",
+"source": "Septuagint, named",
+"matt": "22:24",
+"src_ref": "Deut 25:5",
+"record": "scripture/x1.py EXPL"
+},
+{
+"id": "LXN035",
+"source": "Septuagint, named",
+"matt": "22:32",
+"src_ref": "Exod 3:6",
+"record": "scripture/x1.py EXPL"
+},
+{
+"id": "LXN036",
+"source": "Septuagint, named",
+"matt": "22:37",
+"src_ref": "Deut 6:5",
+"record": "scripture/x1.py EXPL"
+},
+{
+"id": "LXN037",
+"source": "Septuagint, named",
+"matt": "22:39",
+"src_ref": "Lev 19:18",
+"record": "scripture/x1.py EXPL"
+},
+{
+"id": "LXN038",
+"source": "Septuagint, named",
+"matt": "22:44",
+"src_ref": "Ps 109:1",
+"record": "scripture/x1.py EXPL"
+},
+{
+"id": "LXN039",
+"source": "Septuagint, named",
+"matt": "23:39",
+"src_ref": "Ps 117:26",
+"record": "scripture/x1.py EXPL"
+},
+{
+"id": "LXN040",
+"source": "Septuagint, named",
+"matt": "26:31",
+"src_ref": "Zech 13:7",
+"record": "scripture/x1.py EXPL"
+},
+{
+"id": "LXN041",
+"source": "Septuagint, named",
+"matt": "27:9-10",
+"src_ref": "Zech 11:13",
+"record": "scripture/x1.py EXPL"
+},
+{
+"id": "LXN042",
+"source": "Septuagint, named",
+"matt": "27:46",
+"src_ref": "Ps 21:2",
+"record": "scripture/x1.py EXPL"
+},
+{
+"id": "LXT001",
+"source": "Septuagint, tacit",
+"matt": "2:2",
+"src_ref": "Num 24:17",
+"cls": "E",
+"record": "scripture/x1.py TAC"
+},
+{
+"id": "LXT002",
+"source": "Septuagint, tacit",
+"matt": "2:11",
+"src_ref": "Isa 60:6",
+"cls": "E",
+"record": "scripture/x1.py TAC"
+},
+{
+"id": "LXT003",
+"source": "Septuagint, tacit",
+"matt": "2:13-16",
+"src_ref": "Exod 2:15",
+"cls": "X",
+"record": "scripture/x1.py TAC"
+},
+{
+"id": "LXT004",
+"source": "Septuagint, tacit",
+"matt": "2:16",
+"src_ref": "Exod 1:22",
+"cls": "X",
+"record": "scripture/x1.py TAC"
+},
+{
+"id": "LXT005",
+"source": "Septuagint, tacit",
+"matt": "2:20",
+"src_ref": "Exod 4:19",
+"cls": "X",
+"record": "scripture/x1.py TAC"
+},
+{
+"id": "LXT006",
+"source": "Septuagint, tacit",
+"matt": "3:4",
+"src_ref": "4Kgdms 1:8",
+"cls": "X",
+"record": "scripture/x1.py TAC"
+},
+{
+"id": "LXT007",
+"source": "Septuagint, tacit",
+"matt": "3:17",
+"src_ref": "Isa 42:1",
+"cls": "K",
+"record": "scripture/x1.py TAC"
+},
+{
+"id": "LXT008",
+"source": "Septuagint, tacit",
+"matt": "4:2",
+"src_ref": "Exod 34:28",
+"cls": "X",
+"record": "scripture/x1.py TAC"
+},
+{
+"id": "LXT009",
+"source": "Septuagint, tacit",
+"matt": "5:5",
+"src_ref": "Ps 36:11",
+"cls": "K",
+"record": "scripture/x1.py TAC"
+},
+{
+"id": "LXT010",
+"source": "Septuagint, tacit",
+"matt": "5:8",
+"src_ref": "Ps 23:4",
+"cls": "K",
+"record": "scripture/x1.py TAC"
+},
+{
+"id": "LXT011",
+"source": "Septuagint, tacit",
+"matt": "5:34-35",
+"src_ref": "Isa 66:1",
+"cls": "K",
+"record": "scripture/x1.py TAC"
+},
+{
+"id": "LXT012",
+"source": "Septuagint, tacit",
+"matt": "5:48",
+"src_ref": "Deut 18:13",
+"cls": "K",
+"record": "scripture/x1.py TAC"
+},
+{
+"id": "LXT013",
+"source": "Septuagint, tacit",
+"matt": "6:6",
+"src_ref": "Isa 26:20",
+"cls": "K",
+"record": "scripture/x1.py TAC"
+},
+{
+"id": "LXT014",
+"source": "Septuagint, tacit",
+"matt": "7:23",
+"src_ref": "Ps 6:9",
+"cls": "K",
+"record": "scripture/x1.py TAC"
+},
+{
+"id": "LXT015",
+"source": "Septuagint, tacit",
+"matt": "8:11",
+"src_ref": "Ps 106:3",
+"cls": "K",
+"record": "scripture/x1.py TAC"
+},
+{
+"id": "LXT016",
+"source": "Septuagint, tacit",
+"matt": "9:36",
+"src_ref": "Num 27:17",
+"cls": "E",
+"record": "scripture/x1.py TAC"
+},
+{
+"id": "LXT017",
+"source": "Septuagint, tacit",
+"matt": "10:35-36",
+"src_ref": "Mic 7:6",
+"cls": "K",
+"record": "scripture/x1.py TAC"
+},
+{
+"id": "LXT018",
+"source": "Septuagint, tacit",
+"matt": "11:5",
+"src_ref": "Isa 35:5",
+"cls": "E",
+"record": "scripture/x1.py TAC"
+},
+{
+"id": "LXT019",
+"source": "Septuagint, tacit",
+"matt": "11:23",
+"src_ref": "Isa 14:13",
+"cls": "X",
+"record": "scripture/x1.py TAC"
+},
+{
+"id": "LXT020",
+"source": "Septuagint, tacit",
+"matt": "11:28-29",
+"src_ref": "Sir 51:27",
+"cls": "K",
+"record": "scripture/x1.py TAC"
+},
+{
+"id": "LXT021",
+"source": "Septuagint, tacit",
+"matt": "13:32",
+"src_ref": "Dan 4:12",
+"cls": "K",
+"record": "scripture/x1.py TAC"
+},
+{
+"id": "LXT022",
+"source": "Septuagint, tacit",
+"matt": "13:43",
+"src_ref": "Dan 12:3",
+"cls": "K",
+"record": "scripture/x1.py TAC"
+},
+{
+"id": "LXT023",
+"source": "Septuagint, tacit",
+"matt": "14:16-20",
+"src_ref": "4Kgdms 4:43",
+"cls": "X",
+"record": "scripture/x1.py TAC"
+},
+{
+"id": "LXT024",
+"source": "Septuagint, tacit",
+"matt": "16:27",
+"src_ref": "Ps 61:13",
+"cls": "K",
+"record": "scripture/x1.py TAC"
+},
+{
+"id": "LXT025",
+"source": "Septuagint, tacit",
+"matt": "17:2",
+"src_ref": "Exod 34:29",
+"cls": "X",
+"record": "scripture/x1.py TAC"
+},
+{
+"id": "LXT026",
+"source": "Septuagint, tacit",
+"matt": "17:5",
+"src_ref": "Deut 18:15",
+"cls": "E",
+"record": "scripture/x1.py TAC"
+},
+{
+"id": "LXT027",
+"source": "Septuagint, tacit",
+"matt": "18:16",
+"src_ref": "Deut 19:15",
+"cls": "K",
+"record": "scripture/x1.py TAC"
+},
+{
+"id": "LXT028",
+"source": "Septuagint, tacit",
+"matt": "18:22",
+"src_ref": "Gen 4:24",
+"cls": "O",
+"record": "scripture/x1.py TAC"
+},
+{
+"id": "LXT029",
+"source": "Septuagint, tacit",
+"matt": "21:33",
+"src_ref": "Isa 5:2",
+"cls": "K",
+"record": "scripture/x1.py TAC"
+},
+{
+"id": "LXT030",
+"source": "Septuagint, tacit",
+"matt": "23:38",
+"src_ref": "Jer 22:5",
+"cls": "K",
+"record": "scripture/x1.py TAC"
+},
+{
+"id": "LXT031",
+"source": "Septuagint, tacit",
+"matt": "24:29",
+"src_ref": "Isa 13:10",
+"cls": "K",
+"record": "scripture/x1.py TAC"
+},
+{
+"id": "LXT032",
+"source": "Septuagint, tacit",
+"matt": "24:30",
+"src_ref": "Dan 7:13",
+"cls": "K",
+"record": "scripture/x1.py TAC"
+},
+{
+"id": "LXT033",
+"source": "Septuagint, tacit",
+"matt": "24:31",
+"src_ref": "Isa 27:13",
+"cls": "K",
+"record": "scripture/x1.py TAC"
+},
+{
+"id": "LXT034",
+"source": "Septuagint, tacit",
+"matt": "26:15",
+"src_ref": "Zech 11:12",
+"cls": "E",
+"record": "scripture/x1.py TAC"
+},
+{
+"id": "LXT035",
+"source": "Septuagint, tacit",
+"matt": "26:28",
+"src_ref": "Exod 24:8",
+"cls": "K",
+"record": "scripture/x1.py TAC"
+},
+{
+"id": "LXT036",
+"source": "Septuagint, tacit",
+"matt": "26:38",
+"src_ref": "Ps 41:6",
+"cls": "K",
+"record": "scripture/x1.py TAC"
+},
+{
+"id": "LXT037",
+"source": "Septuagint, tacit",
+"matt": "26:64",
+"src_ref": "Dan 7:13",
+"cls": "K",
+"record": "scripture/x1.py TAC"
+},
+{
+"id": "LXT038",
+"source": "Septuagint, tacit",
+"matt": "27:34",
+"src_ref": "Ps 68:22",
+"cls": "E",
+"record": "scripture/x1.py TAC"
+},
+{
+"id": "LXT039",
+"source": "Septuagint, tacit",
+"matt": "27:35",
+"src_ref": "Ps 21:19",
+"cls": "E",
+"record": "scripture/x1.py TAC"
+},
+{
+"id": "LXT040",
+"source": "Septuagint, tacit",
+"matt": "27:39",
+"src_ref": "Ps 21:8",
+"cls": "E",
+"record": "scripture/x1.py TAC"
+},
+{
+"id": "LXT041",
+"source": "Septuagint, tacit",
+"matt": "27:43",
+"src_ref": "Ps 21:9",
+"cls": "E",
+"record": "scripture/x1.py TAC"
+},
+{
+"id": "LXT042",
+"source": "Septuagint, tacit",
+"matt": "27:48",
+"src_ref": "Ps 68:22",
+"cls": "E",
+"record": "scripture/x1.py TAC"
+},
+{
+"id": "LXT043",
+"source": "Septuagint, tacit",
+"matt": "28:18",
+"src_ref": "Dan 7:14",
+"cls": "K",
+"record": "scripture/x1.py TAC"
+},
+{
+"id": "PHI001",
+"source": "Philo, with Revelation",
+"matt": "4:4",
+"src_ref": "Leg. 3.174-176 with Rev 2:17",
+"src_text": "the manna by Deut 8:3: every word from the mouth of God",
+"standing": "held",
+"record": "The Unfolding Map 2AW.3, 2AU.3"
+},
+{
+"id": "PHI002",
+"source": "Philo, with Revelation",
+"matt": "10:34-35",
+"src_ref": "Her. 130, 140, 225 with Rev 1:16; 2:12",
+"src_text": "the Logos the cutter; the sword; to divide in two",
+"standing": "held",
+"record": "The Unfolding Map 2AW.3, 2AU.3"
+},
+{
+"id": "PHI003",
+"source": "Philo, with Revelation",
+"matt": "17:2",
+"src_ref": "Fug. 110 with Rev 1:13, 16",
+"src_text": "the head shone round with light; the garments",
+"standing": "held",
+"record": "The Unfolding Map 2AW.3, 2AU.3"
+},
+{
+"id": "PHI004",
+"source": "Philo, with Revelation",
+"matt": "2:2; 2:9",
+"src_ref": "Conf. 62-63 with Rev 22:16; 16:12",
+"src_text": "a man whose name is Rising (anatole)",
+"standing": "held, modest",
+"record": "The Unfolding Map 2AW.3, 2AU.3"
+},
+{
+"id": "PHI005",
+"source": "Philo, with Revelation",
+"matt": "1:21",
+"src_ref": "Mut. 121 with Rev 2:17; 19:12-13",
+"src_text": "Jesus, salvation of the Lord",
+"standing": "held",
+"record": "The Unfolding Map 2AW.3, 2AU.3"
+},
+{
+"id": "PHI006",
+"source": "Philo, with Revelation",
+"matt": "1:23; 28:20",
+"src_ref": "Mut. 265 with Rev 21:3",
+"src_text": "the Lord in us (Num 14:9)",
+"standing": "weak",
+"record": "The Unfolding Map 2AW.3, 2AU.3"
+},
+{
+"id": "PHI007",
+"source": "Philo, with Revelation",
+"matt": "5:8-9",
+"src_ref": "Conf. 145-146 with Rev 3:14; 21:7",
+"src_text": "called sons of God; the one who sees, Israel",
+"standing": "held",
+"record": "The Unfolding Map 2AW.3, 2AU.3"
+},
+{
+"id": "PHI008",
+"source": "Philo, with Revelation",
+"matt": "5:34-37",
+"src_ref": "Spec. 2.2, 2.5; Decal. 84 with Rev 10:6",
+"src_text": "let the word be an oath; not by heaven, earth",
+"standing": "found",
+"record": "The Unfolding Map 2AW.3, 2AU.3"
+},
+{
+"id": "PHI009",
+"source": "Philo, with Revelation",
+"matt": "5:8",
+"src_ref": "Philo passim with Rev 22:4",
+"src_text": "the one who sees God",
+"standing": "read",
+"record": "The Unfolding Map 2AW.3, 2AU.3"
+},
+{
+"id": "PHI010",
+"source": "Philo, with Revelation",
+"matt": "5:9",
+"src_ref": "Spec. 2.192",
+"src_text": "the peacemaker God",
+"standing": "read",
+"record": "The Unfolding Map 2AW.3, 2AU.3"
+}
+]

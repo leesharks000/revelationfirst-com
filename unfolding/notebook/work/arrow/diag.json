@@ -1,0 +1,30 @@
+{
+ "LXX→Matt explicit": {
+  "rows": 42,
+  "mean_shared_stems": 3.64,
+  "pos_changed": "0 of 147",
+  "verb_tense_or_mood_changed": "3 of 50",
+  "NAT_true_mean": 0.374
+ },
+ "LXX→Matt tacit": {
+  "rows": 43,
+  "mean_shared_stems": 1.93,
+  "pos_changed": "0 of 79",
+  "verb_tense_or_mood_changed": "0 of 18",
+  "NAT_true_mean": 0.247
+ },
+ "LXX→Rev": {
+  "rows": 88,
+  "mean_shared_stems": 1.61,
+  "pos_changed": "2 of 124",
+  "verb_tense_or_mood_changed": "0 of 18",
+  "NAT_true_mean": 0.044
+ },
+ "Rev→Matt": {
+  "rows": 158,
+  "mean_shared_stems": 1.78,
+  "pos_changed": "10 of 282",
+  "verb_tense_or_mood_changed": "28 of 73",
+  "NAT_true_mean": -0.046
+ }
+}

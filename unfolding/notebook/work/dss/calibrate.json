@@ -1,0 +1,50 @@
+{
+ "win4_cap0.015_greekidfFalse": {
+  "median_rank_odd": 169,
+  "median_rank_even": 109,
+  "top100_even": 10,
+  "n_even": 21
+ },
+ "win4_cap0.015_greekidfTrue": {
+  "median_rank_odd": 133,
+  "median_rank_even": 109,
+  "top100_even": 10,
+  "n_even": 21
+ },
+ "win4_cap0.05_greekidfFalse": {
+  "median_rank_odd": 438,
+  "median_rank_even": 394,
+  "top100_even": 7,
+  "n_even": 21
+ },
+ "win4_cap0.05_greekidfTrue": {
+  "median_rank_odd": 438,
+  "median_rank_even": 315,
+  "top100_even": 6,
+  "n_even": 21
+ },
+ "win6_cap0.015_greekidfFalse": {
+  "median_rank_odd": 134,
+  "median_rank_even": 100,
+  "top100_even": 11,
+  "n_even": 21
+ },
+ "win6_cap0.015_greekidfTrue": {
+  "median_rank_odd": 134,
+  "median_rank_even": 100,
+  "top100_even": 11,
+  "n_even": 21
+ },
+ "win6_cap0.05_greekidfFalse": {
+  "median_rank_odd": 622,
+  "median_rank_even": 628,
+  "top100_even": 2,
+  "n_even": 21
+ },
+ "win6_cap0.05_greekidfTrue": {
+  "median_rank_odd": 528,
+  "median_rank_even": 553,
+  "top100_even": 3,
+  "n_even": 21
+ }
+}

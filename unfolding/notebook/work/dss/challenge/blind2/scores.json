@@ -1,0 +1,912 @@
+{
+ "features": [
+  {
+   "id": "M1",
+   "member": "The meal is fixed to an appointed sacred festival date (the Passover / first day of unleavened bread) and is the festival meal itself"
+  },
+  {
+   "id": "M2",
+   "member": "The meal is held at evening / when evening has come"
+  },
+  {
+   "id": "M3",
+   "member": "Subordinates prepare the meal at the leader's direction (asking where, being sent, doing as instructed)"
+  },
+  {
+   "id": "M4",
+   "member": "A presiding head (teacher/master) reclines at table with a closed, numbered inner company (the twelve)"
+  },
+  {
+   "id": "M5",
+   "member": "A table-companion who shares the dish is announced as the one who will betray/hand over the head; woe pronounced on him"
+  },
+  {
+   "id": "M6",
+   "member": "The presiding head takes bread, blesses it, breaks it and gives it to the company with a command to take and eat"
+  },
+  {
+   "id": "M7",
+   "member": "A cup is taken with thanksgiving and given, with the command/permission that all drink from it"
+  },
+  {
+   "id": "M8",
+   "member": "The food and drink are declared to be the presider's own body and blood"
+  },
+  {
+   "id": "M9",
+   "member": "Blood of a covenant, poured out for many, for the forgiveness/expiation of sins"
+  },
+  {
+   "id": "M10",
+   "member": "Eschatological expectation: the head abstains from wine until he drinks it new with them in the kingdom of the Father (a future shared meal/drinking)"
+  },
+  {
+   "id": "M11",
+   "member": "The head's imminent death/handing-over is appointed: 'my time is near', 'as it is written of him'"
+  },
+  {
+   "id": "M12",
+   "member": "The meal closes with a hymn sung in common, then the company goes out"
+  }
+ ],
+ "candidates": {
+  "C01": {
+   "score": 3,
+   "members": {
+    "M1": {
+     "present": 1,
+     "words": "τῇ τεσσαρεσκαιδεκάτης τοῦ μηνὸς; πάσχα ἐστὶν Κυρίῳ; ἑορτὴν κυρίῳ",
+     "note": "the instituted Passover meal itself"
+    },
+    "M2": {
+     "present": 1,
+     "words": "πρὸς ἑσπέραν; τῇ νυκτὶ ταύτῃ",
+     "note": "slaughter at evening, eaten that night"
+    },
+    "M3": {
+     "present": 1,
+     "words": "λαβέτωσαν ἕκαστος πρόβατον ... σφάξουσιν",
+     "note": "relational: the paschal meal prepared by the congregation on the Lord's command through Moses/Aaron"
+    },
+    "M4": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M5": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M6": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M7": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M8": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M9": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M10": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M11": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M12": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    }
+   },
+   "absent_notes": "M4 no presider (households counted κατὰ ἀριθμὸν ψυχῶν, but no head); M6 ἄζυμα eaten, no blessing/breaking; M9 blood is a protective σημεῖον, no covenant or forgiveness; M10 haste/staff is departure, not kingdom"
+  },
+  "C02": {
+   "score": 4,
+   "members": {
+    "M1": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M2": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M3": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M4": {
+     "present": 1,
+     "words": "ובכול מקום אשר יהיה שם עשרה אנשים ... אל ימש מאתם איש כוהן ... ישבו לפניו (1QS 6:3-4); ישבו לפניו ... לפי כבודו (1QSa 2:13-17)",
+     "note": "relational (seated by rank, not reclining); EXTANT in 1QS 6:3-4; 1QSa seating partly restored"
+    },
+    "M5": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M6": {
+     "present": 1,
+     "words": "הכוהן ישלח ידו לרשונה להברך בראשית הלחם (1QS 6:4-6)",
+     "note": "relational: priest blesses first-portion of bread first; no breaking/command; EXTANT in 1QS; 1QSa 2:19 [הוא מ]ברך partly restored"
+    },
+    "M7": {
+     "present": 1,
+     "words": "התירוש לשתות ... להברך בראשית ... התירוש (1QS 6:4-6)",
+     "note": "relational: priest blesses first of new wine, which the company drinks; EXTANT in 1QS"
+    },
+    "M8": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M9": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M10": {
+     "present": 1,
+     "words": "באחרית הימים (1QSa 1:1); המשיח (2:12); משיח ישראל ידיו בלחם (2:20)",
+     "note": "relational: meal of the end of days with the Messiah present; no abstention; EXTANT (באחרית הימים, משיח ישראל extant)"
+    },
+    "M11": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M12": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    }
+   },
+   "absent_notes": "M1 מועד ([קריאי] restored) is an appointed assembly, not a festival date; M3 table arranged (יערוכו השולחן) but no subordinates acting on a leader's direction; M9 covenant + לכפ[ר] (restored tail) without blood; M12 communal blessing (ויחד יברכו; [ואחר יבר]כו partly restored) is not a closing hymn with going out"
+  },
+  "C03": {
+   "score": 5,
+   "members": {
+    "M1": {
+     "present": 1,
+     "words": "δι’ ἑπτὰ ἑβδομάδων ... προέορτος μεγίστης ἑορτῆς (65)",
+     "note": "relational: festival-calendar meal (eve of the Fiftieth), not Passover; recalls the Red Sea (85-87)"
+    },
+    "M2": {
+     "present": 1,
+     "words": "Μετὰ δὲ τὸ δεῖπνον τὴν ἱερὰν ἄγουσι παννυχίδα ... ἄχρι πρωΐας (83, 89)",
+     "note": "relational: evening/night meal implied by the all-night vigil that follows"
+    },
+    "M3": {
+     "present": 1,
+     "words": "ὑποσημαίνοντός τινος τῶν ἐφημερευτῶν; οἱ νέοι ... τὴν τράπεζαν εἰσκομίζουσιν; φθάνοντες ... τὰς ἐπικελεύσεις (66, 71, 81)",
+     "note": "relational with a turn: the young serve the table, anticipating commands rather than awaiting them"
+    },
+    "M4": {
+     "present": 1,
+     "words": "ὁ πρόεδρος αὐτῶν; κατακλίνονται ταῖς εἰσκρίσεσιν; ἐν τῷ συστήματι (67, 72, 75)",
+     "note": "relational: presider and ranked reclining members; company closed but not numbered"
+    },
+    "M5": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M6": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M7": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M8": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M9": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M10": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M11": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M12": {
+     "present": 1,
+     "words": "ὕμνον ᾄδει ... ἐξηχοῦσι πάντες τε καὶ πᾶσαι; εἶτα ᾄδουσι ... ὕμνους; ἀναχωροῦσι (80, 84, 89)",
+     "note": "hymns sung in common, then each departs"
+    }
+   },
+   "absent_notes": "M6 bread (ἄρτος ἐζυμωμένος) on the table, but no presider's blessing/breaking/giving; M7 no wine (οἶνος ... οὐκ εἰσκομίζεται), water only; M10 wine-abstention and 'sober drunkenness' present but no future/eschatological meal"
+  },
+  "C04": {
+   "score": 10,
+   "members": {
+    "M1": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M2": {
+     "present": 1,
+     "words": "ὀψίας γενομένης",
+     "note": ""
+    },
+    "M3": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M4": {
+     "present": 1,
+     "words": "ἔρχεται μετὰ τῶν δώδεκα; ἀνακειμένων",
+     "note": ""
+    },
+    "M5": {
+     "present": 1,
+     "words": "εἷς ἐξ ὑμῶν παραδώσει με, ὁ ἐσθίων μετ’ ἐμοῦ; ὁ ἐμβαπτόμενος μετ’ ἐμοῦ εἰς τὸ τρύβλιον; οὐαὶ",
+     "note": ""
+    },
+    "M6": {
+     "present": 1,
+     "words": "λαβὼν ἄρτον εὐλογήσας ἔκλασεν καὶ ἔδωκεν ... Λάβετε",
+     "note": "no 'eat' in the command"
+    },
+    "M7": {
+     "present": 1,
+     "words": "λαβὼν ποτήριον εὐχαριστήσας ... ἔπιον ἐξ αὐτοῦ πάντες",
+     "note": "all drink is narrated, not commanded"
+    },
+    "M8": {
+     "present": 1,
+     "words": "τοῦτό ἐστιν τὸ σῶμά μου; τὸ αἷμά μου",
+     "note": ""
+    },
+    "M9": {
+     "present": 1,
+     "words": "τὸ αἷμά μου τῆς διαθήκης τὸ ἐκχυννόμενον ὑπὲρ πολλῶν",
+     "note": "lacks 'for forgiveness of sins'"
+    },
+    "M10": {
+     "present": 1,
+     "words": "οὐ μὴ πίω ... ἕως ... ὅταν αὐτὸ πίνω καινὸν ἐν τῇ βασιλείᾳ τοῦ Θεοῦ",
+     "note": "'with you' absent"
+    },
+    "M11": {
+     "present": 1,
+     "words": "ὑπάγει καθὼς γέγραπται περὶ αὐτοῦ",
+     "note": ""
+    },
+    "M12": {
+     "present": 1,
+     "words": "ὑμνήσαντες ἐξῆλθον",
+     "note": ""
+    }
+   },
+   "absent_notes": "M1, M3: festival date and preparation lie outside 14:17-26 (14:12-16 not in candidate)"
+  },
+  "C05": {
+   "score": 2,
+   "members": {
+    "M1": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M2": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M3": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M4": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M5": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M6": {
+     "present": 1,
+     "words": "Μελχισεδὲκ ... ἐξήνεγκεν ἄρτους ... ἦν δὲ ἱερεὺς ... ηὐλόγησεν (Gen 14:18-19)",
+     "note": "relational with a turn: priest brings out bread and blesses, but the blessing falls on Abram, no breaking"
+    },
+    "M7": {
+     "present": 1,
+     "words": "καὶ οἶνον ... εὐλογητὸς ὁ θεὸς (Gen 14:18, 20)",
+     "note": "relational: wine brought out with a blessing of God; no cup, no drinking narrated"
+    },
+    "M8": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M9": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M10": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M11": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M12": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    }
+   },
+   "absent_notes": "M4 host-priest and Abram, no table company; M5 παρέδωκεν τοὺς ἐχθρούς is handing over enemies, not a companion; M9 Ps 109:4 ὤμοσεν is an oath, not blood covenant; M10 Ps 109:1 ἕως ἂν is enthronement expectation, not tied to the meal"
+  },
+  "C06": {
+   "score": 4,
+   "members": {
+    "M1": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M2": {
+     "present": 1,
+     "words": "ἐπʼ ἔργα μέχρι δείλης ... δειπνοῦσι δʼ ὁμοίως ὑποστρέψαντες (2.131-132)",
+     "note": "relational: second (evening) dinner after work till late afternoon"
+    },
+    "M3": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M4": {
+     "present": 1,
+     "words": "ὁ ἱερεὺς; ἔνθα μηδενὶ τῶν ἑτεροδόξων ἐπιτέτραπται; δέκα ... συγκαθεζομένων (2.129, 131, 146)",
+     "note": "relational: priest over a closed company, the ten seated together (seated, not reclining)"
+    },
+    "M5": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M6": {
+     "present": 1,
+     "words": "ὁ σιτοποιὸς ... παρατίθησι τοὺς ἄρτους; προκατεύχεται δʼ ὁ ἱερεὺς τῆς τροφῆς (2.130-131)",
+     "note": "relational: priest prays before the food; baker, not priest, sets out the loaves; no breaking"
+    },
+    "M7": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M8": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M9": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M10": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M11": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M12": {
+     "present": 1,
+     "words": "ἀρχόμενοί τε καὶ παυόμενοι γεραίρουσι θεὸν ... ἔπειθʼ ... ἐπʼ ἔργα ... τρέπονται (2.131)",
+     "note": "relational: common praise at the close, then they go out to work"
+    }
+   },
+   "absent_notes": "M3 baker/cook serve but no direction by a head; M7 drink only measured (ποτὸν), no cup or blessing; M9 the oaths before the common food (2.139) are not blood covenant/expiation; ἀθέμιτον tasting before the prayer is a prohibition with no counterpart member"
+  },
+  "C07": {
+   "score": 1,
+   "members": {
+    "M1": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M2": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M3": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M4": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M5": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M6": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M7": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M8": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M9": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M10": {
+     "present": 1,
+     "words": "δειπνήσω μετ’ αὐτοῦ καὶ αὐτὸς μετ’ ἐμοῦ; καθίσαι μετ’ ἐμοῦ ἐν τῷ θρόνῳ μου ... μετὰ τοῦ Πατρός μου",
+     "note": "relational: promised shared meal and seat with the Father's throne"
+    },
+    "M11": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M12": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    }
+   },
+   "absent_notes": "δειπνήσω gives no time of day; no presider with company, no elements, no betrayer, no death (ἐνίκησα)"
+  },
+  "C08": {
+   "score": 0,
+   "members": {
+    "M1": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M2": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M3": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M4": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M5": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M6": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M7": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M8": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M9": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M10": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M11": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M12": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    }
+   },
+   "absent_notes": "Sacrificial eating and drinking ἐναντίον Κυρίου at Solomon's enthronement: date is 'the morrow of the first day' (not festival), assembly not a closed company, common blessing precedes rather than closes, sacrifices for all Israel without covenant or forgiveness, enthronement present not expected"
+  },
+  "C09": {
+   "score": 9,
+   "members": {
+    "M1": {
+     "present": 1,
+     "words": "τοῦτο τὸ πάσχα φαγεῖν",
+     "note": ""
+    },
+    "M2": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M3": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M4": {
+     "present": 1,
+     "words": "ἀνέπεσεν, καὶ οἱ ἀπόστολοι σὺν αὐτῷ",
+     "note": "relational: company not numbered in the passage"
+    },
+    "M5": {
+     "present": 1,
+     "words": "ἡ χεὶρ τοῦ παραδιδόντος με μετ’ ἐμοῦ ἐπὶ τῆς τραπέζης; οὐαὶ",
+     "note": ""
+    },
+    "M6": {
+     "present": 1,
+     "words": "λαβὼν ἄρτον εὐχαριστήσας ἔκλασεν καὶ ἔδωκεν",
+     "note": "no command 'eat'; τοῦτο ποιεῖτε instead"
+    },
+    "M7": {
+     "present": 1,
+     "words": "δεξάμενος ποτήριον εὐχαριστήσας ... Λάβετε τοῦτο καὶ διαμερίσατε εἰς ἑαυτούς",
+     "note": "relational: divide among yourselves"
+    },
+    "M8": {
+     "present": 1,
+     "words": "τοῦτό ἐστιν τὸ σῶμά μου; ἐν τῷ αἵματί μου",
+     "note": ""
+    },
+    "M9": {
+     "present": 1,
+     "words": "ἡ καινὴ διαθήκη ἐν τῷ αἵματί μου, τὸ ὑπὲρ ὑμῶν ἐκχυννόμενον",
+     "note": "relational: for you, not for many; no forgiveness"
+    },
+    "M10": {
+     "present": 1,
+     "words": "οὐ μὴ πίω ... ἕως οὗ ἡ βασιλεία τοῦ Θεοῦ ἔλθῃ; ἔσθητε καὶ πίνητε ἐπὶ τῆς τραπέζης μου ἐν τῇ βασιλείᾳ μου",
+     "note": ""
+    },
+    "M11": {
+     "present": 1,
+     "words": "πρὸ τοῦ με παθεῖν; κατὰ τὸ ὡρισμένον πορεύεται",
+     "note": "relational: 'determined' for 'as written'"
+    },
+    "M12": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    }
+   },
+   "absent_notes": "M2 ἡ ὥρα is not evening; M3 preparation (22:7-13) and M12 hymn/going out lie outside 22:14-30"
+  },
+  "C10": {
+   "score": 3,
+   "members": {
+    "M1": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M2": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M3": {
+     "present": 1,
+     "words": "ἐξαπέστειλεν τοὺς νεανίσκους ... καὶ ἔθυσαν θυσίαν σωτηρίου",
+     "note": "relational: young men sent by Moses prepare the sacrifice"
+    },
+    "M4": {
+     "present": 1,
+     "words": "Μωυσῆς καὶ Ἀαρὼν καὶ Ναδὰβ καὶ Ἀβιοὺδ καὶ ἑβδομήκοντα ... τῶν ἐπιλέκτων ... ἔφαγον καὶ ἔπιον",
+     "note": "relational: leader with a numbered, chosen company eating and drinking; not reclining"
+    },
+    "M5": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M6": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M7": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M8": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M9": {
+     "present": 1,
+     "words": "Ἴδου τὸ αἷμα τῆς διαθήκης ... κατεσκέδασεν τοῦ λαοῦ",
+     "note": "relational: covenant blood applied to the people; no forgiveness"
+    },
+    "M10": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M11": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M12": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    }
+   },
+   "absent_notes": "M2 τὸ πρωί (morning); M7 κρατῆρες hold blood, not drunk; M8 blood is not the leader's; M10 eating in God's presence is present, not expected; οὐ διεφώνησεν οὐδὲ εἷς (none lost) is no betrayer"
+  },
+  "C11": {
+   "score": 3,
+   "members": {
+    "M1": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M2": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M3": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M4": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M5": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M6": {
+     "present": 1,
+     "words": "manducare panem benedictum vite; benedic ... et manducet panem vite tue (lines 4413-4433)",
+     "note": "relational: blessed bread of life; Joseph's blessing prays that she eat; no breaking/giving"
+    },
+    "M7": {
+     "present": 1,
+     "words": "bibere calicem benedictum incorruptionis; bibat calicem benedictionis tue",
+     "note": "relational: cup of blessing; not handed round"
+    },
+    "M8": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M9": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M10": {
+     "present": 1,
+     "words": "intret in requiem quam preparasti electis tuis, et vivat in vita tua per eterna secula",
+     "note": "relational with a turn: eating/drinking leads to eschatological rest; not a future meal"
+    },
+    "M11": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M12": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    }
+   },
+   "absent_notes": "M4 connumera eam populo tuo quem preelegisti is a numbered elect, but no table presider; M5 the prohibition is on kissing the alien woman, not a betrayer; M8 bread of (God's) life, not the presider's body"
+  },
+  "C12": {
+   "score": 1,
+   "members": {
+    "M1": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M2": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M3": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M4": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M5": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M6": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M7": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M8": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M9": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M10": {
+     "present": 1,
+     "words": "Μακάριοι οἱ εἰς τὸ δεῖπνον τοῦ γάμου τοῦ Ἀρνίου κεκλημένοι",
+     "note": "future marriage supper of the Lamb"
+    },
+    "M11": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M12": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    }
+   },
+   "absent_notes": "ἡτοίμασεν ἑαυτήν is the bride preparing herself, not subordinates preparing the meal; the praise (χαίρωμεν ... δώσομεν τὴν δόξαν) opens rather than closes; no presider at table, elements or death"
+  },
+  "C13": {
+   "score": 8,
+   "members": {
+    "M1": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M2": {
+     "present": 1,
+     "words": "ἐν τῇ νυκτὶ ᾗ παρεδίδετο",
+     "note": "relational: night"
+    },
+    "M3": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M4": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "M5": {
+     "present": 1,
+     "words": "ᾗ παρεδίδετο; ὃς ἂν ἐσθίῃ ... ἀναξίως, ἔνοχος ἔσται τοῦ σώματος καὶ τοῦ αἵματος; κρίμα ἑαυτῷ ἐσθίει",
+     "note": "relational with a turn: handing-over named; guilt for the head's body/blood and judgment fall on any unworthy table-participant rather than one announced betrayer"
+    },
+    "M6": {
+     "present": 1,
+     "words": "ἔλαβεν ἄρτον καὶ εὐχαριστήσας ἔκλασεν ... τοῦτο ποιεῖτε",
+     "note": "giving not stated"
+    },
+    "M7": {
+     "present": 1,
+     "words": "ὡσαύτως καὶ τὸ ποτήριον ... ὁσάκις ἐὰν πίνητε",
+     "note": "relational: thanksgiving by ὡσαύτως; drinking by all as repeated practice"
+    },
+    "M8": {
+     "present": 1,
+     "words": "Τοῦτό μού ἐστιν τὸ σῶμα; ἐν τῷ ἐμῷ αἵματι",
+     "note": ""
+    },
+    "M9": {
+     "present": 1,
+     "words": "ἡ καινὴ διαθήκη ἐστὶν ἐν τῷ ἐμῷ αἵματι",
+     "note": "relational: covenant in blood; no 'poured for many', no forgiveness"
+    },
+    "M10": {
+     "present": 1,
+     "words": "τὸν θάνατον τοῦ Κυρίου καταγγέλλετε, ἄχρι οὗ ἔλθῃ",
+     "note": "relational: expectation of his coming, no abstention or future drinking"
+    },
+    "M11": {
+     "present": 1,
+     "words": "ἐν τῇ νυκτὶ ᾗ παρεδίδετο; τὸν θάνατον τοῦ Κυρίου",
+     "note": "relational: imminent handing-over and death; no 'as written'"
+    },
+    "M12": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    }
+   },
+   "absent_notes": "M1 κυριακὸν δεῖπνον, repeated (ὁσάκις), not festival-fixed; M3 ἀλλήλους ἐκδέχεσθε / διατάξομαι is waiting and future ordering, not preparation; M4 no presider with company at table; M12 none"
+  }
+ }
+}

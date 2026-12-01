@@ -1,0 +1,172 @@
+{
+ "rows": {
+  "lxx_to_matthew": 85,
+  "lxx_to_revelation": 88,
+  "revelation_matthew": 158
+ },
+ "septuagint_pos_coverage": 0.729,
+ "lxx_to_matthew": {
+  "EXP": {
+   "pair_specific": 0.0005,
+   "ci95": [
+    -0.1145,
+    0.1203
+   ],
+   "rows": 85,
+   "true_mean": 0.0249
+  },
+  "NAMES": {
+   "pair_specific": 0.0157,
+   "ci95": [
+    -0.7664,
+    0.858
+   ],
+   "rows": 85,
+   "true_mean": -4.1616
+  },
+  "NAT": {
+   "pair_specific": -0.5816,
+   "ci95": [
+    -0.9872,
+    -0.187
+   ],
+   "rows": 78,
+   "true_mean": 0.3105
+  },
+  "NV": {
+   "pair_specific": 0.0143,
+   "ci95": [
+    -0.0181,
+    0.0491
+   ],
+   "rows": 77,
+   "true_mean": 0.0
+  },
+  "PAST": {
+   "pair_specific": -0.0714,
+   "ci95": [
+    -0.2353,
+    0.0
+   ],
+   "rows": 44,
+   "true_mean": 0.0
+  }
+ },
+ "lxx_to_revelation": {
+  "EXP": {
+   "pair_specific": 0.0089,
+   "ci95": [
+    -0.0563,
+    0.0689
+   ],
+   "rows": 88,
+   "true_mean": 0.0966
+  },
+  "NAMES": {
+   "pair_specific": 0.1202,
+   "ci95": [
+    -0.4608,
+    0.7446
+   ],
+   "rows": 88,
+   "true_mean": -4.6118
+  },
+  "NAT": {
+   "pair_specific": 0.0359,
+   "ci95": [
+    -0.2968,
+    0.3356
+   ],
+   "rows": 80,
+   "true_mean": 0.0438
+  },
+  "NV": {
+   "pair_specific": 0.018,
+   "ci95": [
+    0.0,
+    0.0518
+   ],
+   "rows": 77,
+   "true_mean": 0.013
+  },
+  "PAST": {
+   "pair_specific": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "rows": 18,
+   "true_mean": 0.0
+  }
+ },
+ "revelation_to_matthew": {
+  "EXP": {
+   "pair_specific": 0.0038,
+   "ci95": [
+    -0.1094,
+    0.1214
+   ],
+   "rows": 158,
+   "true_mean": -0.3317
+  },
+  "NAMES": {
+   "pair_specific": -0.1356,
+   "ci95": [
+    -0.7804,
+    0.5541
+   ],
+   "rows": 158,
+   "true_mean": 1.1325
+  },
+  "NAT": {
+   "pair_specific": -0.0216,
+   "ci95": [
+    -0.1966,
+    0.151
+   ],
+   "rows": 135,
+   "true_mean": -0.0463
+  },
+  "NV": {
+   "pair_specific": 0.0046,
+   "ci95": [
+    -0.0233,
+    0.032
+   ],
+   "rows": 135,
+   "true_mean": -0.0069
+  },
+  "PAST": {
+   "pair_specific": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "rows": 55,
+   "true_mean": 0.0
+  }
+ },
+ "criterion": {
+  "EXP": {
+   "passes": false,
+   "calibrated_sign": null
+  },
+  "NAMES": {
+   "passes": false,
+   "calibrated_sign": null
+  },
+  "NAT": {
+   "passes": false,
+   "calibrated_sign": null
+  },
+  "NV": {
+   "passes": false,
+   "calibrated_sign": null
+  },
+  "PAST": {
+   "passes": false,
+   "calibrated_sign": null
+  }
+ },
+ "reading_on_revelation_matthew": {}
+}

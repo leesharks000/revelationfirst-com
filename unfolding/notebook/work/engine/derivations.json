@@ -1,0 +1,6262 @@
+{
+ "frozen": {
+  "date": "2026-11-26",
+  "sha256_of_derivations": "e1801fc2d873d06053c02e82520b85a056e6b7d22eeb4580b91ca916bae71e31",
+  "rule": "operators and members declared before the run (#1494's rule); a derivation changed after a run is a new derivation"
+ },
+ "derivations": [
+  {
+   "id": "rev1.7→matt24.30",
+   "family": "Gospels: partition",
+   "title": "The mourning tribes",
+   "seed": "gnt:Rev 1:7",
+   "members": [
+    {
+     "id": "clouds",
+     "gloss": "with the clouds",
+     "greek": "μετὰ τῶν νεφελῶν",
+     "rx": "νεφελ",
+     "in_seed": true
+    },
+    {
+     "id": "see",
+     "gloss": "will see",
+     "greek": "ὄψεται",
+     "rx": "\\bοψ(ε|ο)",
+     "in_seed": true
+    },
+    {
+     "id": "pierced",
+     "gloss": "they pierced",
+     "greek": "ἐξεκέντησαν",
+     "rx": "εξεκεντ",
+     "in_seed": true
+    },
+    {
+     "id": "mourn",
+     "gloss": "will mourn",
+     "greek": "κόψονται",
+     "rx": "κοψ",
+     "in_seed": true
+    },
+    {
+     "id": "tribes",
+     "gloss": "all the tribes of the earth",
+     "greek": "πᾶσαι αἱ φυλαὶ τῆς γῆς",
+     "rx": "φυλαι τησ γησ",
+     "in_seed": true
+    }
+   ],
+   "target": "gnt:Matt 24:30",
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "clouds",
+      "see",
+      "mourn",
+      "tribes"
+     ]
+    },
+    {
+     "op": "REORDER",
+     "order": [
+      "mourn",
+      "tribes",
+      "see",
+      "clouds"
+     ]
+    }
+   ],
+   "controls": [
+    {
+     "loc": "gnt:Mark 13:26",
+     "label": "Mark's parallel"
+    },
+    {
+     "loc": "lxx:Ζαχαριας 12:10",
+     "label": "Septuagint, Zech 12:10"
+    },
+    {
+     "loc": "lxx:Δανιηλ_(Theodotionis_versio) 7:13",
+     "label": "Septuagint, Dan 7:13 (Theodotion)"
+    }
+   ],
+   "records": [
+    1746,
+    1747
+   ]
+  },
+  {
+   "id": "rev1.7→john19.37",
+   "family": "Gospels: partition",
+   "title": "They pierced",
+   "seed": "gnt:Rev 1:7",
+   "members": [
+    {
+     "id": "clouds",
+     "gloss": "with the clouds",
+     "greek": "μετὰ τῶν νεφελῶν",
+     "rx": "νεφελ",
+     "in_seed": true
+    },
+    {
+     "id": "see",
+     "gloss": "will see",
+     "greek": "ὄψεται",
+     "rx": "\\bοψ(ε|ο)",
+     "in_seed": true
+    },
+    {
+     "id": "pierced",
+     "gloss": "they pierced",
+     "greek": "ἐξεκέντησαν",
+     "rx": "εξεκεντ",
+     "in_seed": true
+    },
+    {
+     "id": "mourn",
+     "gloss": "will mourn",
+     "greek": "κόψονται",
+     "rx": "κοψ",
+     "in_seed": true
+    },
+    {
+     "id": "tribes",
+     "gloss": "all the tribes of the earth",
+     "greek": "πᾶσαι αἱ φυλαὶ τῆς γῆς",
+     "rx": "φυλαι τησ γησ",
+     "in_seed": true
+    }
+   ],
+   "target": "gnt:John 19:37",
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "see",
+      "pierced"
+     ]
+    },
+    {
+     "op": "CITE-AS-SCRIPTURE",
+     "marker": "γραφη|γεγραπται"
+    }
+   ],
+   "controls": [
+    {
+     "loc": "lxx:Ζαχαριας 12:10",
+     "label": "Septuagint, Zech 12:10"
+    },
+    {
+     "loc": "gnt:Matt 24:30",
+     "label": "Matthew's half"
+    }
+   ]
+  },
+  {
+   "id": "rev3.5→matt10.32",
+   "family": "Gospels: partition",
+   "title": "The confession, Matthew's half",
+   "seed": "gnt:Rev 3:5",
+   "members": [
+    {
+     "id": "confess",
+     "gloss": "I will confess",
+     "greek": "ὁμολογήσω",
+     "rx": "ομολογησ",
+     "in_seed": true
+    },
+    {
+     "id": "father",
+     "gloss": "before my Father",
+     "greek": "τοῦ Πατρός μου",
+     "rx": "πατροσ μου",
+     "in_seed": true
+    },
+    {
+     "id": "angels",
+     "gloss": "before the angels",
+     "greek": "τῶν ἀγγέλων",
+     "rx": "αγγελων",
+     "in_seed": true
+    }
+   ],
+   "target": "gnt:Matt 10:32",
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "confess",
+      "father"
+     ]
+    }
+   ],
+   "controls": [
+    {
+     "loc": "gnt:Luke 12:8",
+     "label": "Luke's half"
+    }
+   ],
+   "records": [
+    1747
+   ]
+  },
+  {
+   "id": "rev3.5→luke12.8",
+   "family": "Gospels: partition",
+   "title": "The confession, Luke's half",
+   "seed": "gnt:Rev 3:5",
+   "members": [
+    {
+     "id": "confess",
+     "gloss": "I will confess",
+     "greek": "ὁμολογήσω",
+     "rx": "ομολογησ",
+     "in_seed": true
+    },
+    {
+     "id": "father",
+     "gloss": "before my Father",
+     "greek": "τοῦ Πατρός μου",
+     "rx": "πατροσ μου",
+     "in_seed": true
+    },
+    {
+     "id": "angels",
+     "gloss": "before the angels",
+     "greek": "τῶν ἀγγέλων",
+     "rx": "αγγελων",
+     "in_seed": true
+    }
+   ],
+   "target": "gnt:Luke 12:8",
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "confess",
+      "angels"
+     ]
+    }
+   ],
+   "controls": [
+    {
+     "loc": "gnt:Matt 10:32",
+     "label": "Matthew's half"
+    }
+   ],
+   "records": [
+    1747
+   ]
+  },
+  {
+   "id": "rev19.9→matt22.3",
+   "family": "Gospels: partition",
+   "title": "The wedding",
+   "seed": "gnt:Rev 19:9",
+   "members": [
+    {
+     "id": "supper",
+     "gloss": "the supper",
+     "greek": "τὸ δεῖπνον",
+     "rx": "δειπν",
+     "in_seed": true
+    },
+    {
+     "id": "wedding",
+     "gloss": "of the wedding",
+     "greek": "τοῦ γάμου",
+     "rx": "γαμ",
+     "in_seed": true
+    },
+    {
+     "id": "called",
+     "gloss": "those called",
+     "greek": "κεκλημένοι",
+     "rx": "κεκλημεν",
+     "in_seed": true
+    }
+   ],
+   "target": "gnt:Matt 22:3",
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "wedding",
+      "called"
+     ]
+    },
+    {
+     "op": "REORDER",
+     "order": [
+      "called",
+      "wedding"
+     ]
+    }
+   ],
+   "controls": [
+    {
+     "loc": "gnt:Luke 14:17",
+     "label": "Luke's half"
+    }
+   ]
+  },
+  {
+   "id": "rev19.9→luke14.17",
+   "family": "Gospels: partition",
+   "title": "The supper",
+   "seed": "gnt:Rev 19:9",
+   "members": [
+    {
+     "id": "supper",
+     "gloss": "the supper",
+     "greek": "τὸ δεῖπνον",
+     "rx": "δειπν",
+     "in_seed": true
+    },
+    {
+     "id": "wedding",
+     "gloss": "of the wedding",
+     "greek": "τοῦ γάμου",
+     "rx": "γαμ",
+     "in_seed": true
+    },
+    {
+     "id": "called",
+     "gloss": "those called",
+     "greek": "κεκλημένοι",
+     "rx": "κεκλημεν",
+     "in_seed": true
+    }
+   ],
+   "target": "gnt:Luke 14:17",
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "supper",
+      "called"
+     ]
+    }
+   ],
+   "controls": [
+    {
+     "loc": "gnt:Matt 22:3",
+     "label": "Matthew's half"
+    }
+   ]
+  },
+  {
+   "id": "rev5.2→mark1.7",
+   "family": "Gospels: partition",
+   "title": "Who is worthy to loose: the stronger one",
+   "seed": "gnt:Rev 5:2",
+   "members": [
+    {
+     "id": "strong",
+     "gloss": "strong",
+     "greek": "ἰσχυρόν",
+     "rx": "ισχυρ",
+     "in_seed": true
+    },
+    {
+     "id": "proclaim",
+     "gloss": "proclaiming",
+     "greek": "κηρύσσοντα",
+     "rx": "κηρυσσ",
+     "in_seed": true
+    },
+    {
+     "id": "worthy",
+     "gloss": "worthy",
+     "greek": "ἄξιος",
+     "rx": "αξιοσ",
+     "in_seed": true
+    },
+    {
+     "id": "loose",
+     "gloss": "to loose",
+     "greek": "λῦσαι",
+     "rx": "\\bλυσ(αι|ω)",
+     "in_seed": true
+    },
+    {
+     "id": "seals",
+     "gloss": "its seals",
+     "greek": "τὰς σφραγῖδας",
+     "rx": "σφραγιδ",
+     "in_seed": true
+    },
+    {
+     "id": "fit",
+     "gloss": "fit",
+     "greek": "ἱκανός",
+     "rx": "ικανοσ",
+     "in_seed": false
+    },
+    {
+     "id": "strap",
+     "gloss": "the strap of his sandal",
+     "greek": "τὸν ἱμάντα",
+     "rx": "ιμαντα",
+     "in_seed": false
+    }
+   ],
+   "target": "gnt:Mark 1:7",
+   "steps": [
+    {
+     "op": "SUBSTITUTE",
+     "old": "worthy",
+     "new": "fit"
+    },
+    {
+     "op": "SUBSTITUTE-OBJECT",
+     "old": "seals",
+     "new": "strap"
+    },
+    {
+     "op": "REORDER",
+     "order": [
+      "proclaim",
+      "strong",
+      "fit",
+      "loose",
+      "strap"
+     ]
+    }
+   ],
+   "controls": [
+    {
+     "loc": "gnt:John 1:27",
+     "label": "John's half"
+    },
+    {
+     "loc": "gnt:Matt 3:11",
+     "label": "Matthew's parallel"
+    }
+   ],
+   "records": [
+    639
+   ]
+  },
+  {
+   "id": "rev5.2→john1.27",
+   "family": "Gospels: partition",
+   "title": "Who is worthy to loose: worthy",
+   "seed": "gnt:Rev 5:2",
+   "members": [
+    {
+     "id": "strong",
+     "gloss": "strong",
+     "greek": "ἰσχυρόν",
+     "rx": "ισχυρ",
+     "in_seed": true
+    },
+    {
+     "id": "proclaim",
+     "gloss": "proclaiming",
+     "greek": "κηρύσσοντα",
+     "rx": "κηρυσσ",
+     "in_seed": true
+    },
+    {
+     "id": "worthy",
+     "gloss": "worthy",
+     "greek": "ἄξιος",
+     "rx": "αξιοσ",
+     "in_seed": true
+    },
+    {
+     "id": "loose",
+     "gloss": "to loose",
+     "greek": "λῦσαι",
+     "rx": "\\bλυσ(αι|ω)",
+     "in_seed": true
+    },
+    {
+     "id": "seals",
+     "gloss": "its seals",
+     "greek": "τὰς σφραγῖδας",
+     "rx": "σφραγιδ",
+     "in_seed": true
+    },
+    {
+     "id": "fit",
+     "gloss": "fit",
+     "greek": "ἱκανός",
+     "rx": "ικανοσ",
+     "in_seed": false
+    },
+    {
+     "id": "strap",
+     "gloss": "the strap of his sandal",
+     "greek": "τὸν ἱμάντα",
+     "rx": "ιμαντα",
+     "in_seed": false
+    }
+   ],
+   "target": "gnt:John 1:27",
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "worthy",
+      "loose",
+      "seals"
+     ]
+    },
+    {
+     "op": "SUBSTITUTE-OBJECT",
+     "old": "seals",
+     "new": "strap"
+    }
+   ],
+   "controls": [
+    {
+     "loc": "gnt:Mark 1:7",
+     "label": "Mark's half"
+    }
+   ]
+  },
+  {
+   "id": "rev3.3→matt24.43",
+   "family": "Gospels: partition",
+   "title": "The thief, Matthew's half",
+   "seed": "gnt:Rev 3:3",
+   "members": [
+    {
+     "id": "watch",
+     "gloss": "watch",
+     "greek": "γρηγορήσῃς",
+     "rx": "γρηγορ",
+     "in_seed": true
+    },
+    {
+     "id": "thief",
+     "gloss": "as a thief",
+     "greek": "ὡς κλέπτης",
+     "rx": "κλεπτ",
+     "in_seed": true
+    },
+    {
+     "id": "hour",
+     "gloss": "what hour",
+     "greek": "ποίαν ὥραν",
+     "rx": "ποια\\w? ωρα",
+     "in_seed": true
+    },
+    {
+     "id": "nightwatch",
+     "gloss": "in what watch of the night",
+     "greek": "ποίᾳ φυλακῇ",
+     "rx": "ποια φυλακη",
+     "in_seed": false
+    }
+   ],
+   "target": "gnt:Matt 24:43",
+   "steps": [
+    {
+     "op": "SUBSTITUTE",
+     "old": "hour",
+     "new": "nightwatch"
+    },
+    {
+     "op": "REORDER",
+     "order": [
+      "nightwatch",
+      "thief",
+      "watch"
+     ]
+    }
+   ],
+   "controls": [
+    {
+     "loc": "gnt:Luke 12:39",
+     "label": "Luke's half"
+    }
+   ],
+   "records": [
+    1747
+   ]
+  },
+  {
+   "id": "rev3.3→luke12.39",
+   "family": "Gospels: partition",
+   "title": "The thief, Luke's half",
+   "seed": "gnt:Rev 3:3",
+   "members": [
+    {
+     "id": "watch",
+     "gloss": "watch",
+     "greek": "γρηγορήσῃς",
+     "rx": "γρηγορ",
+     "in_seed": true
+    },
+    {
+     "id": "thief",
+     "gloss": "as a thief",
+     "greek": "ὡς κλέπτης",
+     "rx": "κλεπτ",
+     "in_seed": true
+    },
+    {
+     "id": "hour",
+     "gloss": "what hour",
+     "greek": "ποίαν ὥραν",
+     "rx": "ποια\\w? ωρα",
+     "in_seed": true
+    },
+    {
+     "id": "nightwatch",
+     "gloss": "in what watch of the night",
+     "greek": "ποίᾳ φυλακῇ",
+     "rx": "ποια φυλακη",
+     "in_seed": false
+    }
+   ],
+   "target": "gnt:Luke 12:39",
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "thief",
+      "hour"
+     ]
+    },
+    {
+     "op": "REORDER",
+     "order": [
+      "hour",
+      "thief"
+     ]
+    }
+   ],
+   "controls": [
+    {
+     "loc": "gnt:Matt 24:43",
+     "label": "Matthew's half"
+    }
+   ],
+   "records": [
+    1747
+   ]
+  },
+  {
+   "id": "rev16.18+1.14→matt28.2-3",
+   "family": "Gospels: Matthew against Mark",
+   "title": "The tomb",
+   "seed": "gnt:Rev 16:18 + Rev 1:14",
+   "members": [
+    {
+     "id": "quake",
+     "gloss": "an earthquake",
+     "greek": "σεισμός",
+     "rx": "σεισμοσ",
+     "in_seed": true
+    },
+    {
+     "id": "happened",
+     "gloss": "there was",
+     "greek": "ἐγένετο",
+     "rx": "εγενετο",
+     "in_seed": true
+    },
+    {
+     "id": "great",
+     "gloss": "great",
+     "greek": "μέγας",
+     "rx": "μεγασ",
+     "in_seed": true
+    },
+    {
+     "id": "hair",
+     "gloss": "his hair",
+     "greek": "αἱ τρίχες",
+     "rx": "τριχεσ",
+     "in_seed": true
+    },
+    {
+     "id": "snow",
+     "gloss": "white as snow",
+     "greek": "λευκὸν ὡς χιών",
+     "rx": "λευκον ωσ χιων",
+     "in_seed": true
+    },
+    {
+     "id": "clothing",
+     "gloss": "his clothing",
+     "greek": "τὸ ἔνδυμα",
+     "rx": "ενδυμα",
+     "in_seed": false
+    }
+   ],
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "quake",
+      "happened",
+      "great",
+      "hair",
+      "snow"
+     ]
+    },
+    {
+     "op": "EVENT"
+    },
+    {
+     "op": "TRANSFER-ATTRIBUTE",
+     "old": "hair",
+     "new": "clothing"
+    }
+   ],
+   "target": "gnt:Matt 28:2-3",
+   "controls": [
+    {
+     "loc": "gnt:Mark 16:4-5",
+     "label": "Mark's tomb"
+    },
+    {
+     "loc": "gnt:Luke 24:2-4",
+     "label": "Luke's tomb"
+    },
+    {
+     "loc": "lxx:Δανιηλ_(Theodotionis_versio) 7:9",
+     "label": "Septuagint, Dan 7:9"
+    }
+   ],
+   "note": "The seed is two verses from two places of the Apocalypse; Matthew has them in two consecutive verses. Rev 16:18 has other words between the three kept here."
+  },
+  {
+   "id": "rev6.12→matt8.24",
+   "family": "Gospels: Matthew against Mark",
+   "title": "The storm",
+   "seed": "gnt:Rev 6:12",
+   "members": [
+    {
+     "id": "quake",
+     "gloss": "an earthquake",
+     "greek": "σεισμός",
+     "rx": "σεισμοσ",
+     "in_seed": true
+    },
+    {
+     "id": "great",
+     "gloss": "great",
+     "greek": "μέγας",
+     "rx": "μεγασ",
+     "in_seed": true
+    },
+    {
+     "id": "happened",
+     "gloss": "there was",
+     "greek": "ἐγένετο",
+     "rx": "εγενετο",
+     "in_seed": true
+    }
+   ],
+   "steps": [
+    {
+     "op": "EVENT"
+    }
+   ],
+   "target": "gnt:Matt 8:24",
+   "controls": [
+    {
+     "loc": "gnt:Mark 4:37",
+     "label": "Mark's storm"
+    },
+    {
+     "loc": "gnt:Luke 8:23",
+     "label": "Luke's storm"
+    }
+   ]
+  },
+  {
+   "id": "rev13.13-14→john2.11",
+   "family": "John: the signs reversed",
+   "title": "Who does the signs",
+   "seed": "gnt:Rev 13:13-14",
+   "members": [
+    {
+     "id": "does",
+     "gloss": "does",
+     "greek": "ποιεῖ",
+     "rx": "\\bποιει\\b|εποιησεν",
+     "in_seed": true
+    },
+    {
+     "id": "signs",
+     "gloss": "signs",
+     "greek": "σημεῖα",
+     "rx": "σημει",
+     "in_seed": true
+    },
+    {
+     "id": "beast",
+     "gloss": "before the beast",
+     "greek": "τοῦ θηρίου",
+     "rx": "θηρι",
+     "in_seed": true
+    },
+    {
+     "id": "jesus",
+     "gloss": "Jesus",
+     "greek": "ὁ Ἰησοῦς",
+     "rx": "ιησουσ",
+     "in_seed": false
+    }
+   ],
+   "steps": [
+    {
+     "op": "REVERSE-DOER",
+     "old": "beast",
+     "new": "jesus"
+    }
+   ],
+   "target": "gnt:John 2:11",
+   "controls": [
+    {
+     "loc": "gnt:Mark 13:22",
+     "label": "Mark: false prophets will give signs"
+    }
+   ],
+   "note": "In Revelation every sign that is done is the adversary's (13:13, 13:14, 16:14, 19:20); the seven plagues are a sign seen (15:1)."
+  },
+  {
+   "id": "rev18.23→john3.29",
+   "family": "John: the signs reversed",
+   "title": "The bridegroom's voice",
+   "seed": "gnt:Rev 18:23",
+   "members": [
+    {
+     "id": "voice",
+     "gloss": "the voice",
+     "greek": "φωνή",
+     "rx": "φων",
+     "in_seed": true
+    },
+    {
+     "id": "groom",
+     "gloss": "of the bridegroom",
+     "greek": "νυμφίου",
+     "rx": "νυμφιου",
+     "in_seed": true
+    },
+    {
+     "id": "heard",
+     "gloss": "heard",
+     "greek": "ἀκουσθῇ",
+     "rx": "ακου",
+     "in_seed": true
+    }
+   ],
+   "steps": [
+    {
+     "op": "UNDO",
+     "negation": "ου μη ακουσθη"
+    },
+    {
+     "op": "REORDER",
+     "order": [
+      "heard",
+      "voice",
+      "groom"
+     ]
+    }
+   ],
+   "target": "gnt:John 3:29",
+   "controls": [
+    {
+     "loc": "lxx:Ιερεμιας 25:10",
+     "label": "Septuagint, Jer 25:10"
+    },
+    {
+     "loc": "gnt:Matt 9:15",
+     "label": "Matthew: the bridegroom taken away"
+    }
+   ]
+  },
+  {
+   "id": "rev18.23→john5.35",
+   "family": "John: the signs reversed",
+   "title": "The lamp",
+   "seed": "gnt:Rev 18:23",
+   "members": [
+    {
+     "id": "light",
+     "gloss": "light",
+     "greek": "φῶς",
+     "rx": "\\bφω(σ|τι)\\b",
+     "in_seed": true
+    },
+    {
+     "id": "lamp",
+     "gloss": "of a lamp",
+     "greek": "λύχνου",
+     "rx": "λυχν",
+     "in_seed": true
+    },
+    {
+     "id": "shine",
+     "gloss": "shine",
+     "greek": "φάνῃ",
+     "rx": "\\bφα(νη|ινων|ινει)",
+     "in_seed": true
+    }
+   ],
+   "steps": [
+    {
+     "op": "UNDO",
+     "negation": "ου μη φανη"
+    },
+    {
+     "op": "REORDER",
+     "order": [
+      "lamp",
+      "shine",
+      "light"
+     ]
+    }
+   ],
+   "target": "gnt:John 5:35",
+   "controls": [
+    {
+     "loc": "lxx:Ιερεμιας 25:10",
+     "label": "Septuagint, Jer 25:10"
+    },
+    {
+     "loc": "gnt:Matt 5:15",
+     "label": "Matthew: the lamp on the stand"
+    }
+   ]
+  },
+  {
+   "id": "rev18.21→john11.41",
+   "family": "John: the signs reversed",
+   "title": "The stone",
+   "seed": "gnt:Rev 18:21",
+   "members": [
+    {
+     "id": "took",
+     "gloss": "took up",
+     "greek": "ἦρεν",
+     "rx": "\\bηρ(ε|α)ν\\b",
+     "in_seed": true
+    },
+    {
+     "id": "stone",
+     "gloss": "a stone",
+     "greek": "λίθον",
+     "rx": "λιθον",
+     "in_seed": true
+    }
+   ],
+   "steps": [
+    {
+     "op": "UNDO",
+     "negation": "ου μη ευρεθη ετι"
+    }
+   ],
+   "target": "gnt:John 11:41",
+   "controls": [
+    {
+     "loc": "gnt:Mark 16:4",
+     "label": "Mark: the stone rolled back"
+    },
+    {
+     "loc": "lxx:Ιερεμιας 28:63",
+     "label": "Septuagint, Jer 28:63 (51:63)"
+    }
+   ]
+  },
+  {
+   "id": "rev19.18→john6.53",
+   "family": "John: the signs reversed",
+   "title": "Eat the flesh",
+   "seed": "gnt:Rev 19:18",
+   "members": [
+    {
+     "id": "eat",
+     "gloss": "that you may eat",
+     "greek": "φάγητε",
+     "rx": "φαγητε",
+     "in_seed": true
+    },
+    {
+     "id": "flesh",
+     "gloss": "the flesh",
+     "greek": "σάρκας",
+     "rx": "σαρκα",
+     "in_seed": true
+    },
+    {
+     "id": "kings",
+     "gloss": "of kings",
+     "greek": "βασιλέων",
+     "rx": "βασιλεων",
+     "in_seed": true
+    },
+    {
+     "id": "sonofman",
+     "gloss": "of the Son of Man",
+     "greek": "τοῦ Υἱοῦ τοῦ ἀνθρώπου",
+     "rx": "υιου του ανθρωπου",
+     "in_seed": false
+    }
+   ],
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "eat",
+      "flesh",
+      "kings"
+     ]
+    },
+    {
+     "op": "SUBSTITUTE-OBJECT",
+     "old": "kings",
+     "new": "sonofman"
+    }
+   ],
+   "target": "gnt:John 6:53",
+   "controls": [
+    {
+     "loc": "lxx:Ιεζεκιηλ 39:18",
+     "label": "Septuagint, Ezek 39:18"
+    },
+    {
+     "loc": "gnt:Mark 14:22",
+     "label": "Mark: take, this is my body"
+    }
+   ]
+  },
+  {
+   "id": "rev16.4→john2.9",
+   "family": "John: the signs reversed",
+   "title": "Water become",
+   "seed": "gnt:Rev 16:4",
+   "members": [
+    {
+     "id": "water",
+     "gloss": "the waters",
+     "greek": "τῶν ὑδάτων",
+     "rx": "υδ(ατ|ωρ)",
+     "in_seed": true
+    },
+    {
+     "id": "became",
+     "gloss": "became",
+     "greek": "ἐγένετο",
+     "rx": "εγενετο|γεγενημεν",
+     "in_seed": true
+    },
+    {
+     "id": "blood",
+     "gloss": "blood",
+     "greek": "αἷμα",
+     "rx": "\\bαιμα",
+     "in_seed": true
+    },
+    {
+     "id": "wine",
+     "gloss": "wine",
+     "greek": "οἶνον",
+     "rx": "οινον",
+     "in_seed": false
+    }
+   ],
+   "steps": [
+    {
+     "op": "SUBSTITUTE-OBJECT",
+     "old": "blood",
+     "new": "wine"
+    },
+    {
+     "op": "REORDER",
+     "order": [
+      "water",
+      "wine",
+      "became"
+     ]
+    }
+   ],
+   "target": "gnt:John 2:9",
+   "controls": [
+    {
+     "loc": "lxx:Εξοδος 7:20",
+     "label": "Septuagint, Exod 7:20"
+    }
+   ]
+  },
+  {
+   "id": "philo.her219→rev1.12-13",
+   "family": "Philo → Revelation",
+   "title": "The lampstand and the one in the midst",
+   "seed": "philo:Quis_rerum_divinarum_heres_sit 219",
+   "members": [
+    {
+     "id": "middle",
+     "gloss": "the middle",
+     "greek": "ὑπὸ μέσου",
+     "rx": "\\bμεσ(ου|ω)\\b",
+     "in_seed": true
+    },
+    {
+     "id": "seventh",
+     "gloss": "the seventh",
+     "greek": "τοῦ ἑβδόμου",
+     "rx": "εβδομ",
+     "in_seed": true
+    },
+    {
+     "id": "logos",
+     "gloss": "the Logos",
+     "greek": "λόγου",
+     "rx": "\\bλογου",
+     "in_seed": true
+    },
+    {
+     "id": "lampstand",
+     "gloss": "the lampstand",
+     "greek": "ἡ λυχνία",
+     "rx": "\\bλυχνια\\b",
+     "in_seed": true
+    },
+    {
+     "id": "seven",
+     "gloss": "seven",
+     "greek": "ἑπτά",
+     "rx": "\\bεπτα\\b",
+     "in_seed": false
+    },
+    {
+     "id": "lampstands",
+     "gloss": "lampstands",
+     "greek": "λυχνίας, λυχνιῶν",
+     "rx": "λυχνι(ασ|ων)\\b",
+     "in_seed": false
+    },
+    {
+     "id": "sonofman",
+     "gloss": "one like a son of man",
+     "greek": "ὅμοιον υἱὸν ἀνθρώπου",
+     "rx": "υιον ανθρωπου",
+     "in_seed": false
+    }
+   ],
+   "steps": [
+    {
+     "op": "SUBSTITUTE",
+     "old": "seventh",
+     "new": "seven"
+    },
+    {
+     "op": "STATION",
+     "old": "lampstand",
+     "new": "lampstands"
+    },
+    {
+     "op": "SUBSTITUTE",
+     "old": "logos",
+     "new": "sonofman"
+    },
+    {
+     "op": "REORDER",
+     "order": [
+      "seven",
+      "lampstands",
+      "middle",
+      "sonofman"
+     ]
+    }
+   ],
+   "target": "gnt:Rev 1:12-13",
+   "controls": [
+    {
+     "loc": "lxx:Ζαχαριας 4:2",
+     "label": "Septuagint, Zech 4:2"
+    },
+    {
+     "loc": "gnt:Heb 9:2",
+     "label": "Hebrews 9:2"
+    }
+   ],
+   "records": [
+    1758
+   ],
+   "note": "#1758 §9, §11.1b; 17.1(i), (k). The Septuagint's lampstand and Hebrews' are one; the seven lampstands are the Apocalypse's."
+  },
+  {
+   "id": "philo.deus75→rev2.17",
+   "family": "Philo → Revelation",
+   "title": "The vote",
+   "seed": "philo:Quod_deus_sit_immutabilis 75",
+   "members": [
+    {
+     "id": "condemning",
+     "gloss": "condemning",
+     "greek": "καταδικάζουσαν",
+     "rx": "καταδικαζ",
+     "in_seed": true
+    },
+    {
+     "id": "vote",
+     "gloss": "vote",
+     "greek": "ψῆφον",
+     "rx": "ψηφον",
+     "in_seed": true
+    },
+    {
+     "id": "bring",
+     "gloss": "will bring",
+     "greek": "οἴσει",
+     "rx": "\\bοισει\\b|ηνεγκ",
+     "in_seed": true
+    },
+    {
+     "id": "white",
+     "gloss": "white",
+     "greek": "λευκήν",
+     "rx": "λευκην",
+     "in_seed": false
+    },
+    {
+     "id": "give",
+     "gloss": "I will give",
+     "greek": "δώσω",
+     "rx": "δωσω",
+     "in_seed": false
+    }
+   ],
+   "steps": [
+    {
+     "op": "SUBSTITUTE",
+     "old": "condemning",
+     "new": "white"
+    },
+    {
+     "op": "SUBSTITUTE",
+     "old": "bring",
+     "new": "give"
+    },
+    {
+     "op": "REORDER",
+     "order": [
+      "give",
+      "vote",
+      "white"
+     ]
+    }
+   ],
+   "target": "gnt:Rev 2:17",
+   "controls": [
+    {
+     "loc": "gnt:Acts 26:10",
+     "label": "Acts 26:10, the other ψῆφος of the New Testament"
+    }
+   ],
+   "records": [
+    1758
+   ],
+   "note": "#1758 §7b.1, 7b.9; 17.1(q)."
+  },
+  {
+   "id": "philo.deus75→acts26.10",
+   "family": "Philo → Revelation → downstream: which form",
+   "title": "The vote in Acts: Philo's form or Revelation's",
+   "seed": "philo:Quod_deus_sit_immutabilis 75",
+   "members": [
+    {
+     "id": "vote",
+     "gloss": "vote",
+     "greek": "ψῆφον",
+     "rx": "ψηφον",
+     "in_seed": true
+    },
+    {
+     "id": "bring",
+     "gloss": "bring (φέρω)",
+     "greek": "οἴσει",
+     "rx": "\\bοισει\\b|ηνεγκ",
+     "in_seed": true
+    }
+   ],
+   "steps": [
+    {
+     "op": "REORDER",
+     "order": [
+      "bring",
+      "vote"
+     ]
+    }
+   ],
+   "target": "gnt:Acts 26:10",
+   "controls": [
+    {
+     "loc": "gnt:Rev 2:17",
+     "label": "Revelation's form (a white vote, given)"
+    }
+   ],
+   "note": "The test of 5.2: Acts has the vote in Philo's form, brought against, a vote of condemnation. It does not have Revelation's white vote. At this locus the arrow does not run through Revelation."
+  },
+  {
+   "id": "philo.leg3.174-175→rev2.17",
+   "family": "Philo → Revelation",
+   "title": "The manna",
+   "seed": "philo:Legum_allegoriarum_libri_i_iii 174-175",
+   "members": [
+    {
+     "id": "manna",
+     "gloss": "the manna",
+     "greek": "τὸ μάννα",
+     "rx": "μαννα",
+     "in_seed": true
+    },
+    {
+     "id": "unknown",
+     "gloss": "did not know",
+     "greek": "οὐκ ᾔδεισαν",
+     "rx": "ουκ ηδεισαν",
+     "in_seed": true
+    },
+    {
+     "id": "fathers",
+     "gloss": "the fathers",
+     "greek": "οἱ πατέρες",
+     "rx": "πατερεσ",
+     "in_seed": true
+    },
+    {
+     "id": "hidden",
+     "gloss": "hidden",
+     "greek": "κεκρυμμένου",
+     "rx": "κεκρυμμεν",
+     "in_seed": false
+    }
+   ],
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "manna",
+      "unknown"
+     ]
+    },
+    {
+     "op": "HIDE",
+     "old": "unknown",
+     "new": "hidden"
+    }
+   ],
+   "target": "gnt:Rev 2:17",
+   "controls": [
+    {
+     "loc": "lxx:Δευτερονομιον 8:3",
+     "label": "Septuagint, Deut 8:3"
+    },
+    {
+     "loc": "gnt:John 6:31",
+     "label": "John 6:31"
+    }
+   ],
+   "records": [
+    1758
+   ],
+   "note": "#1758 §7b.5."
+  },
+  {
+   "id": "rev2.17→heb9.4",
+   "family": "Philo → Revelation → downstream: which form",
+   "title": "The manna in the ark (corrected: no derived state)",
+   "seed": "gnt:Rev 2:17",
+   "members": [
+    {
+     "id": "manna",
+     "gloss": "the manna",
+     "greek": "τοῦ μάννα",
+     "rx": "μαννα",
+     "in_seed": true
+    },
+    {
+     "id": "hidden",
+     "gloss": "hidden",
+     "greek": "κεκρυμμένου",
+     "rx": "κεκρυμμεν",
+     "in_seed": true
+    }
+   ],
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "manna"
+     ]
+    }
+   ],
+   "target": "gnt:Heb 9:4",
+   "controls": [
+    {
+     "loc": "gnt:John 6:49",
+     "label": "John 6:49"
+    },
+    {
+     "loc": "lxx:Εξοδος 16:33",
+     "label": "Septuagint, Exod 16:33"
+    }
+   ],
+   "note": "Corrected at v0.8. v0.3 read Hebrews' περικεκαλυμμένην as the manna 'covered', a state derived from Revelation's 'hidden'. In the seat the participle is the ark's: 'the ark of the covenant covered on every side with gold', and the manna is in a golden jar, as at Exod 16:33. Hebrews has the manna and not Revelation's hiddenness; the Septuagint supplies it. A control fits."
+  },
+  {
+   "id": "philo.mos2.114→rev19.12",
+   "family": "Philo → Revelation",
+   "title": "The name on the head",
+   "seed": "philo:De_vita_Mosis_lib_i_ii_ 114#2",
+   "members": [
+    {
+     "id": "crown",
+     "gloss": "like a crown",
+     "greek": "ὡσανεὶ στέφανος",
+     "rx": "στεφανοσ",
+     "in_seed": true
+    },
+    {
+     "id": "name",
+     "gloss": "of a name",
+     "greek": "ὀνόματος",
+     "rx": "ονομα",
+     "in_seed": true
+    },
+    {
+     "id": "engraved",
+     "gloss": "engravings",
+     "greek": "γλυφάς",
+     "rx": "γλυφασ",
+     "in_seed": true
+    },
+    {
+     "id": "noother",
+     "gloss": "no other at all",
+     "greek": "ἄλλῳ δ’ οὐδενί",
+     "rx": "ουδενι",
+     "in_seed": true
+    },
+    {
+     "id": "diadems",
+     "gloss": "diadems",
+     "greek": "διαδήματα",
+     "rx": "διαδηματα",
+     "in_seed": false
+    },
+    {
+     "id": "written",
+     "gloss": "written",
+     "greek": "γεγραμμένον",
+     "rx": "γεγραμμεν",
+     "in_seed": false
+    },
+    {
+     "id": "noone",
+     "gloss": "no one knows but himself",
+     "greek": "οὐδεὶς οἶδεν",
+     "rx": "ουδεισ οιδεν",
+     "in_seed": false
+    }
+   ],
+   "steps": [
+    {
+     "op": "SUBSTITUTE",
+     "old": "crown",
+     "new": "diadems"
+    },
+    {
+     "op": "SUBSTITUTE",
+     "old": "engraved",
+     "new": "written"
+    },
+    {
+     "op": "SUBSTITUTE",
+     "old": "noother",
+     "new": "noone"
+    },
+    {
+     "op": "REORDER",
+     "order": [
+      "diadems",
+      "name",
+      "written",
+      "noone"
+     ]
+    }
+   ],
+   "target": "gnt:Rev 19:12",
+   "controls": [
+    {
+     "loc": "gnt:Rev 2:17",
+     "label": "Rev 2:17, the new name"
+    },
+    {
+     "loc": "lxx:Εξοδος 28:32",
+     "label": "Septuagint, Exod 28:32 (36)"
+    }
+   ],
+   "records": [
+    1758
+   ],
+   "note": "#1758 §7b.3. Philo: 'four engravings of a name'. Rev 19:11–16 gives the rider four names."
+  },
+  {
+   "id": "rev1.17→matt28.4-5",
+   "family": "Matthew",
+   "title": "As dead; fear not",
+   "seed": "gnt:Rev 1:17",
+   "members": [
+    {
+     "id": "fell",
+     "gloss": "I fell at his feet",
+     "greek": "ἔπεσα",
+     "rx": "επεσα",
+     "in_seed": true
+    },
+    {
+     "id": "asdead",
+     "gloss": "as dead",
+     "greek": "ὡς νεκρός",
+     "rx": "ωσ νεκρο",
+     "in_seed": true
+    },
+    {
+     "id": "fearnot",
+     "gloss": "fear not",
+     "greek": "Μὴ φοβοῦ",
+     "rx": "μη φοβ",
+     "in_seed": true
+    }
+   ],
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "asdead",
+      "fearnot"
+     ]
+    },
+    {
+     "op": "EVENT"
+    }
+   ],
+   "target": "gnt:Matt 28:4-5",
+   "controls": [
+    {
+     "loc": "gnt:Mark 16:5-6",
+     "label": "Mark's tomb"
+    },
+    {
+     "loc": "gnt:Luke 24:4-5",
+     "label": "Luke's tomb"
+    }
+   ],
+   "note": "With the earthquake and 'white as snow' (above), Matt 28:2–5 holds Rev 1:14, 1:17 and 16:18."
+  },
+  {
+   "id": "rev19.9+19.21+17.14→matt22.3-14",
+   "family": "Matthew",
+   "title": "The wedding parable, gathered",
+   "seed": "gnt:Rev 19:9 + Rev 19:21 + Rev 17:14",
+   "members": [
+    {
+     "id": "supper",
+     "gloss": "the supper",
+     "greek": "τὸ δεῖπνον",
+     "rx": "δειπν",
+     "in_seed": true
+    },
+    {
+     "id": "wedding",
+     "gloss": "of the wedding",
+     "greek": "τοῦ γάμου",
+     "rx": "γαμ",
+     "in_seed": true
+    },
+    {
+     "id": "called",
+     "gloss": "those called",
+     "greek": "κεκλημένοι",
+     "rx": "κεκλημεν",
+     "in_seed": true
+    },
+    {
+     "id": "rest",
+     "gloss": "the rest",
+     "greek": "οἱ λοιποί",
+     "rx": "\\bλοιποι",
+     "in_seed": true
+    },
+    {
+     "id": "killed",
+     "gloss": "were killed",
+     "greek": "ἀπεκτάνθησαν",
+     "rx": "απεκτ(ανθησαν|ειναν)",
+     "in_seed": true
+    },
+    {
+     "id": "kletoi",
+     "gloss": "called",
+     "greek": "κλητοί",
+     "rx": "\\bκλητοι",
+     "in_seed": true
+    },
+    {
+     "id": "chosen",
+     "gloss": "chosen",
+     "greek": "ἐκλεκτοί",
+     "rx": "εκλεκτοι",
+     "in_seed": true
+    }
+   ],
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "wedding",
+      "called",
+      "rest",
+      "killed",
+      "kletoi",
+      "chosen"
+     ]
+    },
+    {
+     "op": "REORDER",
+     "order": [
+      "called",
+      "wedding",
+      "rest",
+      "killed",
+      "kletoi",
+      "chosen"
+     ]
+    }
+   ],
+   "target": "gnt:Matt 22:3-14",
+   "controls": [
+    {
+     "loc": "gnt:Luke 14:16-24",
+     "label": "Luke's supper"
+    }
+   ],
+   "note": "Matthew's parable has what Luke's lacks: the wedding, the rest who kill and are destroyed by the king's armies (στρατεύματα: in the Gospels only here and Luke 23:11; Rev 19:14, 19), the garment, 'many called, few chosen'."
+  },
+  {
+   "id": "rev14.19→matt21.33",
+   "family": "Matthew",
+   "title": "The winepress",
+   "seed": "gnt:Rev 14:19",
+   "members": [
+    {
+     "id": "vine",
+     "gloss": "the vine",
+     "greek": "τὴν ἄμπελον",
+     "rx": "αμπελ",
+     "in_seed": true
+    },
+    {
+     "id": "press",
+     "gloss": "the winepress",
+     "greek": "τὴν ληνόν",
+     "rx": "\\bληνο",
+     "in_seed": true
+    }
+   ],
+   "steps": [
+    {
+     "op": "EVENT"
+    }
+   ],
+   "target": "gnt:Matt 21:33",
+   "controls": [
+    {
+     "loc": "gnt:Mark 12:1",
+     "label": "Mark: ὑπολήνιον"
+    },
+    {
+     "loc": "lxx:Ησαιας 5:2",
+     "label": "Septuagint, Isa 5:2: προλήνιον"
+    }
+   ]
+  },
+  {
+   "id": "rev2.10→matt17.12",
+   "family": "Matthew",
+   "title": "About to suffer",
+   "seed": "gnt:Rev 2:10",
+   "members": [
+    {
+     "id": "you",
+     "gloss": "you are about",
+     "greek": "μέλλεις",
+     "rx": "μελλεισ",
+     "in_seed": true
+    },
+    {
+     "id": "suffer",
+     "gloss": "to suffer",
+     "greek": "πάσχειν",
+     "rx": "πασχειν",
+     "in_seed": true
+    },
+    {
+     "id": "he",
+     "gloss": "is about",
+     "greek": "μέλλει",
+     "rx": "μελλει\\b",
+     "in_seed": false
+    }
+   ],
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "you",
+      "suffer"
+     ]
+    },
+    {
+     "op": "TRANSFER-ATTRIBUTE",
+     "old": "you",
+     "new": "he"
+    }
+   ],
+   "target": "gnt:Matt 17:12",
+   "controls": [
+    {
+     "loc": "gnt:Mark 9:12",
+     "label": "Mark's parallel"
+    }
+   ]
+  },
+  {
+   "id": "rev1.3→matt26.18",
+   "family": "Matthew",
+   "title": "The time is near",
+   "seed": "gnt:Rev 1:3",
+   "members": [
+    {
+     "id": "time",
+     "gloss": "the time",
+     "greek": "ὁ καιρός",
+     "rx": "καιροσ",
+     "in_seed": true
+    },
+    {
+     "id": "near",
+     "gloss": "near",
+     "greek": "ἐγγύς",
+     "rx": "εγγυσ",
+     "in_seed": true
+    }
+   ],
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "time",
+      "near"
+     ]
+    },
+    {
+     "op": "EVENT"
+    }
+   ],
+   "target": "gnt:Matt 26:18",
+   "controls": [
+    {
+     "loc": "gnt:Mark 14:14",
+     "label": "Mark's parallel"
+    },
+    {
+     "loc": "gnt:Luke 21:8",
+     "label": "Luke: ὁ καιρὸς ἤγγικεν"
+    }
+   ]
+  },
+  {
+   "id": "rev7.9→mark16.5",
+   "family": "Mark",
+   "title": "The white robe",
+   "seed": "gnt:Rev 7:9",
+   "members": [
+    {
+     "id": "clothed",
+     "gloss": "clothed in",
+     "greek": "περιβεβλημένους",
+     "rx": "περιβεβλημεν",
+     "in_seed": true
+    },
+    {
+     "id": "robe",
+     "gloss": "robes",
+     "greek": "στολάς",
+     "rx": "στολ",
+     "in_seed": true
+    },
+    {
+     "id": "white",
+     "gloss": "white",
+     "greek": "λευκάς",
+     "rx": "λευκ",
+     "in_seed": true
+    }
+   ],
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "clothed",
+      "robe",
+      "white"
+     ]
+    },
+    {
+     "op": "EVENT"
+    }
+   ],
+   "target": "gnt:Mark 16:5",
+   "controls": [
+    {
+     "loc": "gnt:Matt 28:3",
+     "label": "Matthew's tomb"
+    },
+    {
+     "loc": "gnt:Luke 24:4",
+     "label": "Luke's tomb"
+    },
+    {
+     "loc": "gnt:John 20:12",
+     "label": "John's tomb"
+    }
+   ],
+   "note": "Four tombs, four whites, each with its own place in the Apocalypse: Mark's στολὴν λευκήν (7:9), Matthew's λευκὸν ὡς χιών (1:14), John's ἐν λευκοῖς (3:4), Luke's ἀστραπτούσῃ."
+  },
+  {
+   "id": "rev6.15+19.17→mark6.21",
+   "family": "Mark",
+   "title": "Herod's supper",
+   "seed": "gnt:Rev 6:15 + Rev 19:17",
+   "members": [
+    {
+     "id": "magnates",
+     "gloss": "the great ones",
+     "greek": "οἱ μεγιστᾶνες",
+     "rx": "μεγιστα",
+     "in_seed": true
+    },
+    {
+     "id": "chiliarchs",
+     "gloss": "the commanders of thousands",
+     "greek": "οἱ χιλίαρχοι",
+     "rx": "χιλιαρχ",
+     "in_seed": true
+    },
+    {
+     "id": "supper",
+     "gloss": "the supper",
+     "greek": "τὸ δεῖπνον",
+     "rx": "δειπνον",
+     "in_seed": true
+    },
+    {
+     "id": "god",
+     "gloss": "of God",
+     "greek": "τοῦ Θεοῦ",
+     "rx": "του θεου",
+     "in_seed": true
+    },
+    {
+     "id": "herod",
+     "gloss": "Herod",
+     "greek": "Ἡρῴδης",
+     "rx": "ηρωδησ",
+     "in_seed": false
+    }
+   ],
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "magnates",
+      "chiliarchs",
+      "supper",
+      "god"
+     ]
+    },
+    {
+     "op": "REVERSE-DOER",
+     "old": "god",
+     "new": "herod"
+    },
+    {
+     "op": "REORDER",
+     "order": [
+      "herod",
+      "supper",
+      "magnates",
+      "chiliarchs"
+     ]
+    }
+   ],
+   "target": "gnt:Mark 6:21",
+   "controls": [
+    {
+     "loc": "gnt:Matt 14:6",
+     "label": "Matthew's parallel"
+    },
+    {
+     "loc": "gnt:Luke 14:16",
+     "label": "Luke's great supper"
+    }
+   ],
+   "note": "μεγιστᾶνες: Mark 6:21, Rev 6:15 and 18:23, and nowhere else in the New Testament. The supper where the Baptist's head is served has the guests of the supper of God."
+  },
+  {
+   "id": "rev9.3-4→luke10.19",
+   "family": "Luke",
+   "title": "Authority, scorpions, harm",
+   "seed": "gnt:Rev 9:3-4",
+   "members": [
+    {
+     "id": "given",
+     "gloss": "was given to them",
+     "greek": "ἐδόθη αὐταῖς",
+     "rx": "εδοθη αυτ",
+     "in_seed": true
+    },
+    {
+     "id": "authority",
+     "gloss": "authority",
+     "greek": "ἐξουσία",
+     "rx": "εξουσια",
+     "in_seed": true
+    },
+    {
+     "id": "scorpions",
+     "gloss": "scorpions",
+     "greek": "οἱ σκορπίοι",
+     "rx": "σκορπι",
+     "in_seed": true
+    },
+    {
+     "id": "hurt",
+     "gloss": "hurt",
+     "greek": "ἀδικήσουσιν",
+     "rx": "αδικησ",
+     "in_seed": true
+    },
+    {
+     "id": "givenyou",
+     "gloss": "I have given you",
+     "greek": "δέδωκα ὑμῖν",
+     "rx": "δεδωκα υμιν",
+     "in_seed": false
+    }
+   ],
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "given",
+      "authority",
+      "scorpions",
+      "hurt"
+     ]
+    },
+    {
+     "op": "REVERSE-DOER",
+     "old": "given",
+     "new": "givenyou"
+    },
+    {
+     "op": "NEGATE",
+     "negation": "ου μη αδικησ"
+    }
+   ],
+   "target": "gnt:Luke 10:19",
+   "controls": [
+    {
+     "loc": "gnt:Mark 16:18",
+     "label": "Mark 16:18"
+    },
+    {
+     "loc": "lxx:Ψαλμοι 90:13",
+     "label": "Septuagint, Ps 90:13"
+    }
+   ],
+   "note": "With Luke 10:18 (Satan fallen from heaven; Rev 12:9, 9:1) and 10:20 (names written in heaven; Rev 13:8, 21:27)."
+  },
+  {
+   "id": "rev5.4→luke4.17",
+   "family": "Luke",
+   "title": "The book opened",
+   "seed": "gnt:Rev 5:4",
+   "members": [
+    {
+     "id": "found",
+     "gloss": "was found",
+     "greek": "εὑρέθη",
+     "rx": "ευρ(εθη|εν)\\b",
+     "in_seed": true
+    },
+    {
+     "id": "open",
+     "gloss": "to open",
+     "greek": "ἀνοῖξαι",
+     "rx": "ανοιξ",
+     "in_seed": true
+    },
+    {
+     "id": "book",
+     "gloss": "the book",
+     "greek": "τὸ βιβλίον",
+     "rx": "βιβλιον",
+     "in_seed": true
+    }
+   ],
+   "steps": [
+    {
+     "op": "UNDO",
+     "negation": "ουδεισ"
+    },
+    {
+     "op": "REORDER",
+     "order": [
+      "open",
+      "book",
+      "found"
+     ]
+    }
+   ],
+   "target": "gnt:Luke 4:17",
+   "controls": [
+    {
+     "loc": "gnt:Mark 6:2",
+     "label": "Mark's Nazareth"
+    },
+    {
+     "loc": "gnt:Matt 13:54",
+     "label": "Matthew's Nazareth"
+    }
+   ]
+  },
+  {
+   "id": "rev19.8+19.14→luke23.11",
+   "family": "Luke",
+   "title": "Herod's armies, the bright clothing",
+   "seed": "gnt:Rev 19:8 + Rev 19:14",
+   "members": [
+    {
+     "id": "clothed",
+     "gloss": "to be clothed",
+     "greek": "περιβάληται",
+     "rx": "περιβαλ",
+     "in_seed": true
+    },
+    {
+     "id": "bright",
+     "gloss": "bright",
+     "greek": "λαμπρόν",
+     "rx": "λαμπρ",
+     "in_seed": true
+    },
+    {
+     "id": "armies",
+     "gloss": "the armies",
+     "greek": "τὰ στρατεύματα",
+     "rx": "στρατευμα",
+     "in_seed": true
+    },
+    {
+     "id": "heaven",
+     "gloss": "in heaven",
+     "greek": "ἐν τῷ οὐρανῷ",
+     "rx": "ουρανω",
+     "in_seed": true
+    },
+    {
+     "id": "herod",
+     "gloss": "Herod",
+     "greek": "ὁ Ἡρῴδης",
+     "rx": "ηρωδησ",
+     "in_seed": false
+    }
+   ],
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "clothed",
+      "bright",
+      "armies",
+      "heaven"
+     ]
+    },
+    {
+     "op": "REVERSE-DOER",
+     "old": "heaven",
+     "new": "herod"
+    },
+    {
+     "op": "REORDER",
+     "order": [
+      "herod",
+      "armies",
+      "clothed",
+      "bright"
+     ]
+    }
+   ],
+   "target": "gnt:Luke 23:11",
+   "controls": [
+    {
+     "loc": "gnt:Mark 15:17",
+     "label": "Mark: the purple"
+    },
+    {
+     "loc": "gnt:Matt 27:28",
+     "label": "Matthew: the scarlet"
+    }
+   ]
+  },
+  {
+   "id": "rev16.16→luke23.33",
+   "family": "Luke",
+   "title": "The place called",
+   "seed": "gnt:Rev 16:16",
+   "members": [
+    {
+     "id": "place",
+     "gloss": "the place",
+     "greek": "τὸν τόπον",
+     "rx": "τοπον",
+     "in_seed": true
+    },
+    {
+     "id": "called",
+     "gloss": "called",
+     "greek": "τὸν καλούμενον",
+     "rx": "καλουμενον",
+     "in_seed": true
+    },
+    {
+     "id": "hebrew",
+     "gloss": "in Hebrew",
+     "greek": "Ἑβραϊστί",
+     "rx": "εβραιστι",
+     "in_seed": true
+    },
+    {
+     "id": "said",
+     "gloss": "said",
+     "greek": "λεγόμενον",
+     "rx": "λεγομενον|λεγεται",
+     "in_seed": false
+    }
+   ],
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "place",
+      "called"
+     ]
+    }
+   ],
+   "target": "gnt:Luke 23:33",
+   "controls": [
+    {
+     "loc": "gnt:John 19:17",
+     "label": "John's half"
+    },
+    {
+     "loc": "gnt:Mark 15:22",
+     "label": "Mark's parallel"
+    },
+    {
+     "loc": "gnt:Matt 27:33",
+     "label": "Matthew's parallel"
+    }
+   ]
+  },
+  {
+   "id": "rev16.16→john19.17",
+   "family": "John",
+   "title": "The place, in Hebrew",
+   "seed": "gnt:Rev 16:16",
+   "members": [
+    {
+     "id": "place",
+     "gloss": "the place",
+     "greek": "τὸν τόπον",
+     "rx": "τοπον",
+     "in_seed": true
+    },
+    {
+     "id": "called",
+     "gloss": "called",
+     "greek": "τὸν καλούμενον",
+     "rx": "καλουμενον",
+     "in_seed": true
+    },
+    {
+     "id": "hebrew",
+     "gloss": "in Hebrew",
+     "greek": "Ἑβραϊστί",
+     "rx": "εβραιστι",
+     "in_seed": true
+    },
+    {
+     "id": "said",
+     "gloss": "said",
+     "greek": "λεγόμενον",
+     "rx": "λεγομενον|λεγεται",
+     "in_seed": false
+    }
+   ],
+   "steps": [
+    {
+     "op": "SUBSTITUTE",
+     "old": "called",
+     "new": "said"
+    },
+    {
+     "op": "REORDER",
+     "order": [
+      "said",
+      "place",
+      "hebrew"
+     ]
+    }
+   ],
+   "target": "gnt:John 19:17",
+   "controls": [
+    {
+     "loc": "gnt:Luke 23:33",
+     "label": "Luke's half"
+    },
+    {
+     "loc": "gnt:Mark 15:22",
+     "label": "Mark's parallel"
+    }
+   ],
+   "note": "Ἑβραϊστί: five times in John, twice in Revelation (9:11; 16:16), nowhere else in the New Testament."
+  },
+  {
+   "id": "rev11.8→john19.20",
+   "family": "John",
+   "title": "The city where he was crucified",
+   "seed": "gnt:Rev 11:8",
+   "members": [
+    {
+     "id": "city",
+     "gloss": "of the city",
+     "greek": "τῆς πόλεως",
+     "rx": "πολεωσ",
+     "in_seed": true
+    },
+    {
+     "id": "where",
+     "gloss": "where",
+     "greek": "ὅπου",
+     "rx": "οπου",
+     "in_seed": true
+    },
+    {
+     "id": "lord",
+     "gloss": "their Lord",
+     "greek": "ὁ Κύριος αὐτῶν",
+     "rx": "κυριοσ αυτων",
+     "in_seed": true
+    },
+    {
+     "id": "crucified",
+     "gloss": "was crucified",
+     "greek": "ἐσταυρώθη",
+     "rx": "εσταυρωθη",
+     "in_seed": true
+    },
+    {
+     "id": "jesus",
+     "gloss": "Jesus",
+     "greek": "ὁ Ἰησοῦς",
+     "rx": "ιησουσ",
+     "in_seed": false
+    }
+   ],
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "city",
+      "where",
+      "lord",
+      "crucified"
+     ]
+    },
+    {
+     "op": "SUBSTITUTE",
+     "old": "lord",
+     "new": "jesus"
+    },
+    {
+     "op": "REORDER",
+     "order": [
+      "city",
+      "where",
+      "crucified",
+      "jesus"
+     ]
+    }
+   ],
+   "target": "gnt:John 19:20",
+   "controls": [
+    {
+     "loc": "gnt:Luke 23:33",
+     "label": "Luke"
+    },
+    {
+     "loc": "gnt:Heb 13:12",
+     "label": "Hebrews 13:12"
+    }
+   ]
+  },
+  {
+   "id": "rev2.10→john20.27",
+   "family": "John",
+   "title": "Be faithful",
+   "seed": "gnt:Rev 2:10",
+   "members": [
+    {
+     "id": "be",
+     "gloss": "be",
+     "greek": "γίνου",
+     "rx": "γινου",
+     "in_seed": true
+    },
+    {
+     "id": "faithful",
+     "gloss": "faithful",
+     "greek": "πιστός",
+     "rx": "\\bπιστοσ",
+     "in_seed": true
+    },
+    {
+     "id": "unfaithful",
+     "gloss": "not unfaithful",
+     "greek": "μὴ … ἄπιστος",
+     "rx": "απιστοσ",
+     "in_seed": false
+    }
+   ],
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "be",
+      "faithful"
+     ]
+    },
+    {
+     "op": "ADD",
+     "new": "unfaithful",
+     "at": 1
+    }
+   ],
+   "target": "gnt:John 20:27",
+   "controls": [
+    {
+     "loc": "gnt:Luke 16:10",
+     "label": "Luke 16:10"
+    },
+    {
+     "loc": "gnt:Matt 25:21",
+     "label": "Matthew 25:21"
+    }
+   ]
+  },
+  {
+   "id": "rev3.10→john17.15",
+   "family": "John",
+   "title": "Keep them out of",
+   "seed": "gnt:Rev 3:10",
+   "members": [
+    {
+     "id": "kept",
+     "gloss": "you kept",
+     "greek": "ἐτήρησας",
+     "rx": "ετηρησασ",
+     "in_seed": true
+    },
+    {
+     "id": "keep",
+     "gloss": "I will keep",
+     "greek": "τηρήσω",
+     "rx": "\\bτηρησ(ω|ησ)\\b",
+     "in_seed": true
+    },
+    {
+     "id": "outof",
+     "gloss": "out of",
+     "greek": "ἐκ",
+     "rx": "\\bεκ τ",
+     "in_seed": true
+    },
+    {
+     "id": "hour",
+     "gloss": "the hour of trial",
+     "greek": "τῆς ὥρας τοῦ πειρασμοῦ",
+     "rx": "ωρασ του πειρασμου",
+     "in_seed": true
+    },
+    {
+     "id": "evil",
+     "gloss": "the evil one",
+     "greek": "τοῦ πονηροῦ",
+     "rx": "του πονηρου",
+     "in_seed": false
+    }
+   ],
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "keep",
+      "outof",
+      "hour"
+     ]
+    },
+    {
+     "op": "SUBSTITUTE-OBJECT",
+     "old": "hour",
+     "new": "evil"
+    }
+   ],
+   "target": "gnt:John 17:15",
+   "controls": [
+    {
+     "loc": "gnt:Matt 6:13",
+     "label": "Matthew 6:13"
+    },
+    {
+     "loc": "gnt:John 17:6",
+     "label": "John 17:6, the other half: they have kept your word"
+    }
+   ]
+  },
+  {
+   "id": "rev9.11→john19.20",
+   "family": "John",
+   "title": "In Hebrew, and in Greek",
+   "seed": "gnt:Rev 9:11",
+   "members": [
+    {
+     "id": "name",
+     "gloss": "his name",
+     "greek": "ὄνομα αὐτῷ",
+     "rx": "ονομα",
+     "in_seed": true
+    },
+    {
+     "id": "hebrew",
+     "gloss": "in Hebrew",
+     "greek": "Ἑβραϊστί",
+     "rx": "εβραιστι",
+     "in_seed": true
+    },
+    {
+     "id": "greek",
+     "gloss": "in Greek",
+     "greek": "ἐν τῇ Ἑλληνικῇ",
+     "rx": "ελληνι",
+     "in_seed": true
+    },
+    {
+     "id": "written",
+     "gloss": "written",
+     "greek": "γεγραμμένον",
+     "rx": "γεγραμμενον",
+     "in_seed": false
+    },
+    {
+     "id": "roman",
+     "gloss": "in Latin",
+     "greek": "Ῥωμαϊστί",
+     "rx": "ρωμαιστι",
+     "in_seed": false
+    }
+   ],
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "name",
+      "hebrew",
+      "greek"
+     ]
+    },
+    {
+     "op": "SUBSTITUTE",
+     "old": "name",
+     "new": "written"
+    },
+    {
+     "op": "ADD",
+     "new": "roman",
+     "at": 2
+    }
+   ],
+   "target": "gnt:John 19:20",
+   "controls": [
+    {
+     "loc": "gnt:Luke 23:38",
+     "label": "Luke's title"
+    },
+    {
+     "loc": "gnt:Acts 21:40",
+     "label": "Acts 21:40"
+    }
+   ]
+  },
+  {
+   "id": "rev21.1→2pet3.13",
+   "family": "Letters the received chronology dates after Revelation",
+   "title": "New heavens and a new earth, as promised",
+   "seed": "gnt:Rev 21:1",
+   "members": [
+    {
+     "id": "saw",
+     "gloss": "I saw",
+     "greek": "εἶδον",
+     "rx": "\\bειδον",
+     "in_seed": true
+    },
+    {
+     "id": "heaven",
+     "gloss": "a new heaven",
+     "greek": "οὐρανὸν καινόν",
+     "rx": "ουραν",
+     "in_seed": true
+    },
+    {
+     "id": "earth",
+     "gloss": "and a new earth",
+     "greek": "γῆν καινήν",
+     "rx": "γην καινην",
+     "in_seed": true
+    }
+   ],
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "heaven",
+      "earth"
+     ]
+    },
+    {
+     "op": "CITE-AS-PROMISE",
+     "marker": "επαγγελμα"
+    }
+   ],
+   "target": "gnt:2Pet 3:13",
+   "controls": [
+    {
+     "loc": "lxx:Ησαιας 65:17",
+     "label": "Septuagint, Isa 65:17"
+    },
+    {
+     "loc": "lxx:Ησαιας 66:22",
+     "label": "Septuagint, Isa 66:22"
+    }
+   ],
+   "records": [
+    1418
+   ]
+  },
+  {
+   "id": "rev3.3→2pet3.10",
+   "family": "Letters the received chronology dates after Revelation",
+   "title": "Will come as a thief",
+   "seed": "gnt:Rev 3:3",
+   "members": [
+    {
+     "id": "watch",
+     "gloss": "watch",
+     "greek": "γρηγορήσῃς",
+     "rx": "γρηγορ",
+     "in_seed": true
+    },
+    {
+     "id": "come",
+     "gloss": "I will come",
+     "greek": "ἥξω",
+     "rx": "\\bηξ(ω|ει)\\b",
+     "in_seed": true
+    },
+    {
+     "id": "thief",
+     "gloss": "as a thief",
+     "greek": "ὡς κλέπτης",
+     "rx": "ωσ κλεπτησ",
+     "in_seed": true
+    },
+    {
+     "id": "hour",
+     "gloss": "what hour",
+     "greek": "ποίαν ὥραν",
+     "rx": "ποια\\w? ωρα",
+     "in_seed": true
+    }
+   ],
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "come",
+      "thief"
+     ]
+    }
+   ],
+   "target": "gnt:2Pet 3:10",
+   "controls": [
+    {
+     "loc": "gnt:1Thess 5:2",
+     "label": "1 Thessalonians 5:2 (ἔρχεται)"
+    },
+    {
+     "loc": "gnt:Matt 24:43",
+     "label": "Matthew's half"
+    }
+   ]
+  },
+  {
+   "id": "rev5.13→1tim6.16",
+   "family": "Letters the received chronology dates after Revelation",
+   "title": "Honour and might",
+   "seed": "gnt:Rev 5:13",
+   "members": [
+    {
+     "id": "blessing",
+     "gloss": "blessing",
+     "greek": "ἡ εὐλογία",
+     "rx": "ευλογια",
+     "in_seed": true
+    },
+    {
+     "id": "honour",
+     "gloss": "honour",
+     "greek": "ἡ τιμή",
+     "rx": "\\bτιμη\\b",
+     "in_seed": true
+    },
+    {
+     "id": "glory",
+     "gloss": "glory",
+     "greek": "ἡ δόξα",
+     "rx": "\\bδοξα\\b",
+     "in_seed": true
+    },
+    {
+     "id": "might",
+     "gloss": "might",
+     "greek": "τὸ κράτος",
+     "rx": "κρατοσ",
+     "in_seed": true
+    },
+    {
+     "id": "ages",
+     "gloss": "to the ages",
+     "greek": "εἰς τοὺς αἰῶνας",
+     "rx": "αιων",
+     "in_seed": true
+    }
+   ],
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "honour",
+      "might",
+      "ages"
+     ]
+    }
+   ],
+   "target": "gnt:1Tim 6:16",
+   "controls": [
+    {
+     "loc": "gnt:Rom 16:27",
+     "label": "Romans 16:27"
+    },
+    {
+     "loc": "gnt:Gal 1:5",
+     "label": "Galatians 1:5"
+    }
+   ]
+  },
+  {
+   "id": "rev1.6→jude25",
+   "family": "Letters the received chronology dates after Revelation",
+   "title": "Glory and might, to the ages, amen",
+   "seed": "gnt:Rev 1:6",
+   "members": [
+    {
+     "id": "glory",
+     "gloss": "glory",
+     "greek": "ἡ δόξα",
+     "rx": "\\bδοξα\\b",
+     "in_seed": true
+    },
+    {
+     "id": "might",
+     "gloss": "might",
+     "greek": "τὸ κράτος",
+     "rx": "κρατοσ",
+     "in_seed": true
+    },
+    {
+     "id": "ages",
+     "gloss": "to the ages",
+     "greek": "εἰς τοὺς αἰῶνας",
+     "rx": "αιωνασ",
+     "in_seed": true
+    },
+    {
+     "id": "amen",
+     "gloss": "amen",
+     "greek": "ἀμήν",
+     "rx": "αμην",
+     "in_seed": true
+    },
+    {
+     "id": "majesty",
+     "gloss": "majesty",
+     "greek": "μεγαλωσύνη",
+     "rx": "μεγαλωσυνη",
+     "in_seed": false
+    }
+   ],
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "glory",
+      "might",
+      "ages",
+      "amen"
+     ]
+    },
+    {
+     "op": "ADD",
+     "new": "majesty",
+     "at": 1
+    }
+   ],
+   "target": "gnt:Jude 1:25",
+   "controls": [
+    {
+     "loc": "gnt:Rom 11:36",
+     "label": "Romans 11:36"
+    },
+    {
+     "loc": "gnt:Phil 4:20",
+     "label": "Philippians 4:20"
+    }
+   ]
+  },
+  {
+   "id": "rev12.7→jude9",
+   "family": "Letters the received chronology dates after Revelation",
+   "title": "Michael and the adversary",
+   "seed": "gnt:Rev 12:7",
+   "members": [
+    {
+     "id": "war",
+     "gloss": "war",
+     "greek": "πόλεμος",
+     "rx": "πολεμ",
+     "in_seed": true
+    },
+    {
+     "id": "michael",
+     "gloss": "Michael",
+     "greek": "ὁ Μιχαήλ",
+     "rx": "μιχαηλ",
+     "in_seed": true
+    },
+    {
+     "id": "dragon",
+     "gloss": "the dragon",
+     "greek": "τοῦ δράκοντος",
+     "rx": "δρακ",
+     "in_seed": true
+    },
+    {
+     "id": "devil",
+     "gloss": "the devil",
+     "greek": "τῷ διαβόλῳ",
+     "rx": "διαβολ",
+     "in_seed": false
+    },
+    {
+     "id": "dispute",
+     "gloss": "disputing",
+     "greek": "διακρινόμενος",
+     "rx": "διακρινομεν",
+     "in_seed": false
+    }
+   ],
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "war",
+      "michael",
+      "dragon"
+     ]
+    },
+    {
+     "op": "SUBSTITUTE",
+     "old": "dragon",
+     "new": "devil"
+    },
+    {
+     "op": "SUBSTITUTE",
+     "old": "war",
+     "new": "dispute"
+    },
+    {
+     "op": "REORDER",
+     "order": [
+      "michael",
+      "devil",
+      "dispute"
+     ]
+    }
+   ],
+   "target": "gnt:Jude 1:9",
+   "controls": [
+    {
+     "loc": "lxx:Ζαχαριας 3:2",
+     "label": "Septuagint, Zech 3:2"
+    }
+   ],
+   "note": "Rev 12:9 names the dragon: 'who is called the devil'. Michael is named in the New Testament here and at Rev 12:7 only."
+  },
+  {
+   "id": "rev2.10→2tim4.8",
+   "family": "Letters the received chronology dates after Revelation",
+   "title": "The crown, given",
+   "seed": "gnt:Rev 2:10",
+   "members": [
+    {
+     "id": "give",
+     "gloss": "I will give",
+     "greek": "δώσω",
+     "rx": "δωσ",
+     "in_seed": true
+    },
+    {
+     "id": "crown",
+     "gloss": "the crown",
+     "greek": "τὸν στέφανον",
+     "rx": "στεφαν",
+     "in_seed": true
+    },
+    {
+     "id": "life",
+     "gloss": "of life",
+     "greek": "τῆς ζωῆς",
+     "rx": "τησ ζωησ",
+     "in_seed": true
+    },
+    {
+     "id": "right",
+     "gloss": "of righteousness",
+     "greek": "τῆς δικαιοσύνης",
+     "rx": "τησ δικαιοσυνησ",
+     "in_seed": false
+    }
+   ],
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "give",
+      "crown",
+      "life"
+     ]
+    },
+    {
+     "op": "SUBSTITUTE-OBJECT",
+     "old": "life",
+     "new": "right"
+    },
+    {
+     "op": "REORDER",
+     "order": [
+      "right",
+      "crown",
+      "give"
+     ]
+    }
+   ],
+   "target": "gnt:2Tim 4:8",
+   "controls": [
+    {
+     "loc": "gnt:Jas 1:12",
+     "label": "James 1:12 (the crown of life, kept)"
+    },
+    {
+     "loc": "gnt:1Cor 9:25",
+     "label": "1 Corinthians 9:25"
+    }
+   ],
+   "records": [
+    1414
+   ]
+  },
+  {
+   "id": "rev19.16→1tim6.15",
+   "family": "Letters the received chronology dates after Revelation",
+   "title": "King of kings and Lord of lords",
+   "seed": "gnt:Rev 19:16",
+   "members": [
+    {
+     "id": "king",
+     "gloss": "King of kings",
+     "greek": "ΒΑΣΙΛΕΥΣ ΒΑΣΙΛΕΩΝ",
+     "rx": "βασιλευσ (των )?βασιλε",
+     "in_seed": true
+    },
+    {
+     "id": "lord",
+     "gloss": "Lord of lords",
+     "greek": "ΚΥΡΙΟΣ ΚΥΡΙΩΝ",
+     "rx": "κυριοσ (των )?κυρι",
+     "in_seed": true
+    }
+   ],
+   "steps": [
+    {
+     "op": "EVENT"
+    }
+   ],
+   "target": "gnt:1Tim 6:15",
+   "controls": [
+    {
+     "loc": "lxx:Δευτερονομιον 10:17",
+     "label": "Septuagint, Deut 10:17"
+    }
+   ]
+  },
+  {
+   "id": "rev2.10→jas1.12",
+   "family": "The letters: the run case",
+   "title": "The crown of life, promised",
+   "seed": "gnt:Rev 2:10",
+   "members": [
+    {
+     "id": "give",
+     "gloss": "I will give",
+     "greek": "δώσω",
+     "rx": "\\bδωσω\\b",
+     "in_seed": true
+    },
+    {
+     "id": "crown",
+     "gloss": "the crown of life",
+     "greek": "τὸν στέφανον τῆς ζωῆς",
+     "rx": "στεφανον τησ ζωησ",
+     "in_seed": true
+    },
+    {
+     "id": "receive",
+     "gloss": "will receive",
+     "greek": "λήμψεται",
+     "rx": "λημψεται",
+     "in_seed": false
+    }
+   ],
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "give",
+      "crown"
+     ]
+    },
+    {
+     "op": "SUBSTITUTE",
+     "old": "give",
+     "new": "receive"
+    },
+    {
+     "op": "CITE-AS-PROMISE",
+     "marker": "επηγγειλατο"
+    }
+   ],
+   "target": "gnt:Jas 1:12",
+   "controls": [
+    {
+     "loc": "gnt:2Tim 4:8",
+     "label": "2 Timothy 4:8"
+    },
+    {
+     "loc": "gnt:1Pet 5:4",
+     "label": "1 Peter 5:4"
+    }
+   ],
+   "records": [
+    1415,
+    1735
+   ],
+   "note": "The case run to completion in #1415 and #1735 §VII, entered here in the engine's operators: the giver's 'I will give' becomes the receiver's 'will receive … which he promised'."
+  },
+  {
+   "id": "rev11→matt.cross-tomb",
+   "family": "Revelation 11: the two witnesses, divided",
+   "title": "The witnesses' death and rising, Matthew's part",
+   "seed": "gnt:Rev 11:2 + Rev 11:8-13",
+   "members": [
+    {
+     "id": "city",
+     "gloss": "the great city … where their Lord was crucified",
+     "greek": "τῆς πόλεως … ὅπου … ἐσταυρώθη",
+     "rx": "πολεωσ.{0,90}οπου.{0,40}εσταυρωθη|πολεωσ οπου εσταυρωθη",
+     "in_seed": true
+    },
+    {
+     "id": "holy",
+     "gloss": "the holy city",
+     "greek": "τὴν πόλιν τὴν ἁγίαν",
+     "rx": "πολιν την αγιαν|αγιαν πολιν",
+     "in_seed": true
+    },
+    {
+     "id": "tomb",
+     "gloss": "a tomb (μνῆμα)",
+     "greek": "μνῆμα",
+     "rx": "\\bμνημα(τι)?\\b",
+     "in_seed": true
+    },
+    {
+     "id": "three",
+     "gloss": "three days",
+     "greek": "ἡμέρας τρεῖς",
+     "rx": "ημερασ τρεισ|τρεισ ημερασ|τρισιν ημεραισ",
+     "in_seed": true
+    },
+    {
+     "id": "watch",
+     "gloss": "those who watch",
+     "greek": "τοὺς θεωροῦντας",
+     "rx": "θεωρ",
+     "in_seed": true
+    },
+    {
+     "id": "fear",
+     "gloss": "great fear",
+     "greek": "φόβος μέγας",
+     "rx": "φοβοσ μεγασ|εφοβηθησαν σφοδρα",
+     "in_seed": true
+    },
+    {
+     "id": "voice",
+     "gloss": "a great voice",
+     "greek": "φωνῆς μεγάλης",
+     "rx": "φων\\w+ μεγαλ",
+     "in_seed": true
+    },
+    {
+     "id": "quake",
+     "gloss": "a great earthquake",
+     "greek": "σεισμὸς μέγας",
+     "rx": "σεισμοσ (εγενετο )?μεγασ",
+     "in_seed": true
+    },
+    {
+     "id": "afraid",
+     "gloss": "afraid (ἔμφοβοι)",
+     "greek": "ἔμφοβοι",
+     "rx": "εμφοβ",
+     "in_seed": true
+    },
+    {
+     "id": "glory",
+     "gloss": "gave glory to God",
+     "greek": "ἔδωκαν δόξαν τῷ Θεῷ",
+     "rx": "εδωκαν δοξαν τω θεω|εδοξαζεν τον θεον",
+     "in_seed": true
+    }
+   ],
+   "unordered": true,
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "holy",
+      "three",
+      "watch",
+      "fear",
+      "voice",
+      "quake"
+     ]
+    }
+   ],
+   "target": "gnt:Matt 27:50-55 + Matt 27:63 + Matt 28:2",
+   "controls": [
+    {
+     "loc": "gnt:Mark 15:29-47",
+     "label": "Mark's cross and tomb"
+    },
+    {
+     "loc": "gnt:Luke 23:35-53 + Luke 24:5",
+     "label": "Luke's cross and tomb"
+    },
+    {
+     "loc": "gnt:John 19:20 + John 20:6",
+     "label": "John's cross and tomb"
+    }
+   ],
+   "note": "Each Gospel's part is what it keeps of Rev 11:2–13 in its cross and tomb; the test is whether another Gospel's telling keeps the same part and lacks the same rest. Bounds chosen by reading (2H.2)."
+  },
+  {
+   "id": "rev11→mark.cross-tomb",
+   "family": "Revelation 11: the two witnesses, divided",
+   "title": "The witnesses' death and rising, Mark's part",
+   "seed": "gnt:Rev 11:2 + Rev 11:8-13",
+   "members": [
+    {
+     "id": "city",
+     "gloss": "the great city … where their Lord was crucified",
+     "greek": "τῆς πόλεως … ὅπου … ἐσταυρώθη",
+     "rx": "πολεωσ.{0,90}οπου.{0,40}εσταυρωθη|πολεωσ οπου εσταυρωθη",
+     "in_seed": true
+    },
+    {
+     "id": "holy",
+     "gloss": "the holy city",
+     "greek": "τὴν πόλιν τὴν ἁγίαν",
+     "rx": "πολιν την αγιαν|αγιαν πολιν",
+     "in_seed": true
+    },
+    {
+     "id": "tomb",
+     "gloss": "a tomb (μνῆμα)",
+     "greek": "μνῆμα",
+     "rx": "\\bμνημα(τι)?\\b",
+     "in_seed": true
+    },
+    {
+     "id": "three",
+     "gloss": "three days",
+     "greek": "ἡμέρας τρεῖς",
+     "rx": "ημερασ τρεισ|τρεισ ημερασ|τρισιν ημεραισ",
+     "in_seed": true
+    },
+    {
+     "id": "watch",
+     "gloss": "those who watch",
+     "greek": "τοὺς θεωροῦντας",
+     "rx": "θεωρ",
+     "in_seed": true
+    },
+    {
+     "id": "fear",
+     "gloss": "great fear",
+     "greek": "φόβος μέγας",
+     "rx": "φοβοσ μεγασ|εφοβηθησαν σφοδρα",
+     "in_seed": true
+    },
+    {
+     "id": "voice",
+     "gloss": "a great voice",
+     "greek": "φωνῆς μεγάλης",
+     "rx": "φων\\w+ μεγαλ",
+     "in_seed": true
+    },
+    {
+     "id": "quake",
+     "gloss": "a great earthquake",
+     "greek": "σεισμὸς μέγας",
+     "rx": "σεισμοσ (εγενετο )?μεγασ",
+     "in_seed": true
+    },
+    {
+     "id": "afraid",
+     "gloss": "afraid (ἔμφοβοι)",
+     "greek": "ἔμφοβοι",
+     "rx": "εμφοβ",
+     "in_seed": true
+    },
+    {
+     "id": "glory",
+     "gloss": "gave glory to God",
+     "greek": "ἔδωκαν δόξαν τῷ Θεῷ",
+     "rx": "εδωκαν δοξαν τω θεω|εδοξαζεν τον θεον",
+     "in_seed": true
+    }
+   ],
+   "unordered": true,
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "tomb",
+      "three",
+      "watch",
+      "voice"
+     ]
+    }
+   ],
+   "target": "gnt:Mark 15:29-47",
+   "controls": [
+    {
+     "loc": "gnt:Matt 27:50-55 + Matt 27:63 + Matt 28:2",
+     "label": "Matt's cross and tomb"
+    },
+    {
+     "loc": "gnt:Luke 23:35-53 + Luke 24:5",
+     "label": "Luke's cross and tomb"
+    },
+    {
+     "loc": "gnt:John 19:20 + John 20:6",
+     "label": "John's cross and tomb"
+    }
+   ],
+   "note": "Each Gospel's part is what it keeps of Rev 11:2–13 in its cross and tomb; the test is whether another Gospel's telling keeps the same part and lacks the same rest. Bounds chosen by reading (2H.2)."
+  },
+  {
+   "id": "rev11→luke.cross-tomb",
+   "family": "Revelation 11: the two witnesses, divided",
+   "title": "The witnesses' death and rising, Luke's part",
+   "seed": "gnt:Rev 11:2 + Rev 11:8-13",
+   "members": [
+    {
+     "id": "city",
+     "gloss": "the great city … where their Lord was crucified",
+     "greek": "τῆς πόλεως … ὅπου … ἐσταυρώθη",
+     "rx": "πολεωσ.{0,90}οπου.{0,40}εσταυρωθη|πολεωσ οπου εσταυρωθη",
+     "in_seed": true
+    },
+    {
+     "id": "holy",
+     "gloss": "the holy city",
+     "greek": "τὴν πόλιν τὴν ἁγίαν",
+     "rx": "πολιν την αγιαν|αγιαν πολιν",
+     "in_seed": true
+    },
+    {
+     "id": "tomb",
+     "gloss": "a tomb (μνῆμα)",
+     "greek": "μνῆμα",
+     "rx": "\\bμνημα(τι)?\\b",
+     "in_seed": true
+    },
+    {
+     "id": "three",
+     "gloss": "three days",
+     "greek": "ἡμέρας τρεῖς",
+     "rx": "ημερασ τρεισ|τρεισ ημερασ|τρισιν ημεραισ",
+     "in_seed": true
+    },
+    {
+     "id": "watch",
+     "gloss": "those who watch",
+     "greek": "τοὺς θεωροῦντας",
+     "rx": "θεωρ",
+     "in_seed": true
+    },
+    {
+     "id": "fear",
+     "gloss": "great fear",
+     "greek": "φόβος μέγας",
+     "rx": "φοβοσ μεγασ|εφοβηθησαν σφοδρα",
+     "in_seed": true
+    },
+    {
+     "id": "voice",
+     "gloss": "a great voice",
+     "greek": "φωνῆς μεγάλης",
+     "rx": "φων\\w+ μεγαλ",
+     "in_seed": true
+    },
+    {
+     "id": "quake",
+     "gloss": "a great earthquake",
+     "greek": "σεισμὸς μέγας",
+     "rx": "σεισμοσ (εγενετο )?μεγασ",
+     "in_seed": true
+    },
+    {
+     "id": "afraid",
+     "gloss": "afraid (ἔμφοβοι)",
+     "greek": "ἔμφοβοι",
+     "rx": "εμφοβ",
+     "in_seed": true
+    },
+    {
+     "id": "glory",
+     "gloss": "gave glory to God",
+     "greek": "ἔδωκαν δόξαν τῷ Θεῷ",
+     "rx": "εδωκαν δοξαν τω θεω|εδοξαζεν τον θεον",
+     "in_seed": true
+    }
+   ],
+   "unordered": true,
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "tomb",
+      "watch",
+      "voice",
+      "afraid",
+      "glory"
+     ]
+    }
+   ],
+   "target": "gnt:Luke 23:35-53 + Luke 24:5",
+   "controls": [
+    {
+     "loc": "gnt:Matt 27:50-55 + Matt 27:63 + Matt 28:2",
+     "label": "Matt's cross and tomb"
+    },
+    {
+     "loc": "gnt:Mark 15:29-47",
+     "label": "Mark's cross and tomb"
+    },
+    {
+     "loc": "gnt:John 19:20 + John 20:6",
+     "label": "John's cross and tomb"
+    }
+   ],
+   "note": "Each Gospel's part is what it keeps of Rev 11:2–13 in its cross and tomb; the test is whether another Gospel's telling keeps the same part and lacks the same rest. Bounds chosen by reading (2H.2)."
+  },
+  {
+   "id": "rev11→john.cross-tomb",
+   "family": "Revelation 11: the two witnesses, divided",
+   "title": "The witnesses' death and rising, John's part",
+   "seed": "gnt:Rev 11:2 + Rev 11:8-13",
+   "members": [
+    {
+     "id": "city",
+     "gloss": "the great city … where their Lord was crucified",
+     "greek": "τῆς πόλεως … ὅπου … ἐσταυρώθη",
+     "rx": "πολεωσ.{0,90}οπου.{0,40}εσταυρωθη|πολεωσ οπου εσταυρωθη",
+     "in_seed": true
+    },
+    {
+     "id": "holy",
+     "gloss": "the holy city",
+     "greek": "τὴν πόλιν τὴν ἁγίαν",
+     "rx": "πολιν την αγιαν|αγιαν πολιν",
+     "in_seed": true
+    },
+    {
+     "id": "tomb",
+     "gloss": "a tomb (μνῆμα)",
+     "greek": "μνῆμα",
+     "rx": "\\bμνημα(τι)?\\b",
+     "in_seed": true
+    },
+    {
+     "id": "three",
+     "gloss": "three days",
+     "greek": "ἡμέρας τρεῖς",
+     "rx": "ημερασ τρεισ|τρεισ ημερασ|τρισιν ημεραισ",
+     "in_seed": true
+    },
+    {
+     "id": "watch",
+     "gloss": "those who watch",
+     "greek": "τοὺς θεωροῦντας",
+     "rx": "θεωρ",
+     "in_seed": true
+    },
+    {
+     "id": "fear",
+     "gloss": "great fear",
+     "greek": "φόβος μέγας",
+     "rx": "φοβοσ μεγασ|εφοβηθησαν σφοδρα",
+     "in_seed": true
+    },
+    {
+     "id": "voice",
+     "gloss": "a great voice",
+     "greek": "φωνῆς μεγάλης",
+     "rx": "φων\\w+ μεγαλ",
+     "in_seed": true
+    },
+    {
+     "id": "quake",
+     "gloss": "a great earthquake",
+     "greek": "σεισμὸς μέγας",
+     "rx": "σεισμοσ (εγενετο )?μεγασ",
+     "in_seed": true
+    },
+    {
+     "id": "afraid",
+     "gloss": "afraid (ἔμφοβοι)",
+     "greek": "ἔμφοβοι",
+     "rx": "εμφοβ",
+     "in_seed": true
+    },
+    {
+     "id": "glory",
+     "gloss": "gave glory to God",
+     "greek": "ἔδωκαν δόξαν τῷ Θεῷ",
+     "rx": "εδωκαν δοξαν τω θεω|εδοξαζεν τον θεον",
+     "in_seed": true
+    }
+   ],
+   "unordered": true,
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "city",
+      "watch"
+     ]
+    }
+   ],
+   "target": "gnt:John 19:20 + John 20:6",
+   "controls": [
+    {
+     "loc": "gnt:Matt 27:50-55 + Matt 27:63 + Matt 28:2",
+     "label": "Matt's cross and tomb"
+    },
+    {
+     "loc": "gnt:Mark 15:29-47",
+     "label": "Mark's cross and tomb"
+    },
+    {
+     "loc": "gnt:Luke 23:35-53 + Luke 24:5",
+     "label": "Luke's cross and tomb"
+    }
+   ],
+   "note": "Each Gospel's part is what it keeps of Rev 11:2–13 in its cross and tomb; the test is whether another Gospel's telling keeps the same part and lacks the same rest. Bounds chosen by reading (2H.2)."
+  },
+  {
+   "id": "rev20.1-5→matt27.63-28.9",
+   "family": "Matthew",
+   "title": "The seal on the deceiver",
+   "seed": "gnt:Rev 20:1-3 + Rev 20:5",
+   "members": [
+    {
+     "id": "angel",
+     "gloss": "an angel coming down from heaven",
+     "greek": "ἄγγελον καταβαίνοντα ἐκ τοῦ οὐρανοῦ",
+     "rx": "αγγελ\\w+ (\\w+ ){0,2}καταβ\\w+ (εκ του|εξ) ουρανου",
+     "in_seed": true
+    },
+    {
+     "id": "key",
+     "gloss": "the key of the abyss",
+     "greek": "τὴν κλεῖν τῆς ἀβύσσου",
+     "rx": "κλειν τησ αβυσσου",
+     "in_seed": true
+    },
+    {
+     "id": "chain",
+     "gloss": "a great chain",
+     "greek": "ἅλυσιν μεγάλην",
+     "rx": "αλυσιν",
+     "in_seed": true
+    },
+    {
+     "id": "seized",
+     "gloss": "he seized",
+     "greek": "ἐκράτησεν",
+     "rx": "εκρατησ",
+     "in_seed": true
+    },
+    {
+     "id": "bound",
+     "gloss": "bound him",
+     "greek": "ἔδησεν",
+     "rx": "εδησεν",
+     "in_seed": true
+    },
+    {
+     "id": "thousand",
+     "gloss": "a thousand years",
+     "greek": "χίλια ἔτη",
+     "rx": "χιλια ετη",
+     "in_seed": true
+    },
+    {
+     "id": "sealed",
+     "gloss": "sealed",
+     "greek": "ἐσφράγισεν",
+     "rx": "σφραγισ",
+     "in_seed": true
+    },
+    {
+     "id": "upon",
+     "gloss": "over him",
+     "greek": "ἐπάνω αὐτοῦ",
+     "rx": "επανω αυτου",
+     "in_seed": true
+    },
+    {
+     "id": "deceive",
+     "gloss": "that he deceive no more",
+     "greek": "ἵνα μὴ πλανήσῃ ἔτι",
+     "rx": "\\bπλαν",
+     "in_seed": true
+    },
+    {
+     "id": "dead",
+     "gloss": "the dead",
+     "greek": "τῶν νεκρῶν",
+     "rx": "νεκρ",
+     "in_seed": true
+    },
+    {
+     "id": "first",
+     "gloss": "the first",
+     "greek": "ἡ πρώτη",
+     "rx": "πρωτ",
+     "in_seed": true
+    }
+   ],
+   "unordered": true,
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "angel",
+      "seized",
+      "sealed",
+      "upon",
+      "deceive",
+      "dead",
+      "first"
+     ]
+    }
+   ],
+   "target": "gnt:Matt 27:63-66 + Matt 28:2 + Matt 28:9",
+   "controls": [
+    {
+     "loc": "lxx:Δανιηλ_(Theodotionis_versio) 6:17",
+     "label": "Septuagint, Dan 6:17 (Theodotion): the stone and the king's seal"
+    },
+    {
+     "loc": "lxx:Δανιηλ_(translatio_Graeca) 6:17",
+     "label": "Septuagint, Dan 6:17 (Old Greek)"
+    },
+    {
+     "loc": "gnt:Mark 15:46-47 + Mark 16:1-8",
+     "label": "Mark's tomb"
+    },
+    {
+     "loc": "gnt:Luke 23:53-56 + Luke 24:1-9",
+     "label": "Luke's tomb"
+    },
+    {
+     "loc": "gnt:John 20:1-17",
+     "label": "John's tomb"
+    }
+   ],
+   "note": "Matthew's guard and seal, which no other Gospel has. The engine states the wording kept. Who seals and who is sealed are changed, and the seal is undone: those are differences of relation and are computed in relations/guard.py, not here."
+  },
+  {
+   "id": "rev20.2-3→luke13.16",
+   "family": "Luke",
+   "title": "Bound by Satan, to be loosed",
+   "seed": "gnt:Rev 20:2-3",
+   "members": [
+    {
+     "id": "dragon",
+     "gloss": "the dragon",
+     "greek": "τὸν δράκοντα",
+     "rx": "δρακοντα",
+     "in_seed": true
+    },
+    {
+     "id": "satan",
+     "gloss": "Satan",
+     "greek": "ὁ Σατανᾶς",
+     "rx": "σαταν",
+     "in_seed": true
+    },
+    {
+     "id": "bound",
+     "gloss": "bound",
+     "greek": "ἔδησεν",
+     "rx": "εδησεν",
+     "in_seed": true
+    },
+    {
+     "id": "thousand",
+     "gloss": "a thousand",
+     "greek": "χίλια",
+     "rx": "χιλια",
+     "in_seed": true
+    },
+    {
+     "id": "years",
+     "gloss": "years",
+     "greek": "ἔτη",
+     "rx": "\\bετη\\b",
+     "in_seed": true
+    },
+    {
+     "id": "abyss",
+     "gloss": "the abyss",
+     "greek": "τὴν ἄβυσσον",
+     "rx": "αβυσσ",
+     "in_seed": true
+    },
+    {
+     "id": "sealed",
+     "gloss": "sealed",
+     "greek": "ἐσφράγισεν",
+     "rx": "εσφραγ",
+     "in_seed": true
+    },
+    {
+     "id": "deceive",
+     "gloss": "deceive",
+     "greek": "πλανήσῃ",
+     "rx": "\\bπλαν",
+     "in_seed": true
+    },
+    {
+     "id": "loosed",
+     "gloss": "must be loosed",
+     "greek": "δεῖ λυθῆναι",
+     "rx": "δει λυθηναι",
+     "in_seed": true
+    }
+   ],
+   "target": "gnt:Luke 13:16",
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "satan",
+      "bound",
+      "years",
+      "loosed"
+     ]
+    },
+    {
+     "op": "REORDER",
+     "order": [
+      "bound",
+      "satan",
+      "years",
+      "loosed"
+     ]
+    }
+   ],
+   "controls": [
+    {
+     "loc": "gnt:Mark 3:27",
+     "label": "Mark: binding the strong man"
+    },
+    {
+     "loc": "gnt:Matt 12:29",
+     "label": "Matthew: binding the strong man"
+    },
+    {
+     "loc": "gnt:Luke 11:21-22",
+     "label": "Luke: the strong man"
+    },
+    {
+     "loc": "lxx:Τωβιτ 8:3",
+     "label": "Septuagint, Tobit 8:3: the angel bound the demon"
+    },
+    {
+     "loc": "gnt:Luke 8:29-31",
+     "label": "Luke: the Gerasene"
+    }
+   ],
+   "note": "In Revelation Satan is bound for years and must be loosed. In Luke Satan has bound her for years and she must be loosed. The wording is kept; who binds and who is bound are exchanged (relations/pairs_rel.py)."
+  },
+  {
+   "id": "rev20.1-3→luke8.29-31",
+   "family": "Luke",
+   "title": "The chain and the abyss",
+   "seed": "gnt:Rev 20:1-3",
+   "members": [
+    {
+     "id": "chain",
+     "gloss": "a chain",
+     "greek": "ἅλυσιν",
+     "rx": "αλυσ",
+     "in_seed": true
+    },
+    {
+     "id": "seized",
+     "gloss": "seized",
+     "greek": "ἐκράτησεν",
+     "rx": "εκρατησ",
+     "in_seed": true
+    },
+    {
+     "id": "bound",
+     "gloss": "bound",
+     "greek": "ἔδησεν",
+     "rx": "\\bεδησεν|δησαι|δεδεσθαι|εδεσμευ",
+     "in_seed": true
+    },
+    {
+     "id": "thousand",
+     "gloss": "a thousand years",
+     "greek": "χίλια ἔτη",
+     "rx": "χιλια ετη",
+     "in_seed": true
+    },
+    {
+     "id": "abyss",
+     "gloss": "the abyss",
+     "greek": "τὴν ἄβυσσον",
+     "rx": "αβυσσ",
+     "in_seed": true
+    },
+    {
+     "id": "sealed",
+     "gloss": "sealed",
+     "greek": "ἐσφράγισεν",
+     "rx": "εσφραγ",
+     "in_seed": true
+    }
+   ],
+   "unordered": true,
+   "target": "gnt:Luke 8:29-31",
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "chain",
+      "bound",
+      "abyss"
+     ]
+    }
+   ],
+   "controls": [
+    {
+     "loc": "gnt:Mark 5:3-13",
+     "label": "Mark's Gerasene"
+    },
+    {
+     "loc": "gnt:Matt 8:28-32",
+     "label": "Matthew's Gadarenes"
+    },
+    {
+     "loc": "gnt:Rom 10:7",
+     "label": "Romans 10:7, the abyss"
+    }
+   ],
+   "note": "Mark has the chains and the binding and sends the demons 'out of the country'. Luke has them beg not to be sent 'into the abyss'."
+  },
+  {
+   "id": "rev17.12→luke19.12-17",
+   "family": "Luke",
+   "title": "A kingdom received, authority over ten",
+   "seed": "gnt:Rev 17:12",
+   "members": [
+    {
+     "id": "horns",
+     "gloss": "the ten horns",
+     "greek": "τὰ δέκα κέρατα",
+     "rx": "κερατα",
+     "in_seed": true
+    },
+    {
+     "id": "ten",
+     "gloss": "ten",
+     "greek": "δέκα",
+     "rx": "δεκα",
+     "in_seed": true
+    },
+    {
+     "id": "kingdom",
+     "gloss": "received a kingdom",
+     "greek": "βασιλείαν … ἔλαβον",
+     "rx": "βασιλειαν( \\w+)? ελαβον|λαβ\\w+ (εαυτω |την )?βασιλειαν",
+     "in_seed": true
+    },
+    {
+     "id": "authority",
+     "gloss": "authority",
+     "greek": "ἐξουσίαν",
+     "rx": "εξουσιαν",
+     "in_seed": true
+    },
+    {
+     "id": "hour",
+     "gloss": "one hour",
+     "greek": "μίαν ὥραν",
+     "rx": "μιαν ωραν",
+     "in_seed": true
+    },
+    {
+     "id": "beast",
+     "gloss": "with the beast",
+     "greek": "μετὰ τοῦ θηρίου",
+     "rx": "θηριου",
+     "in_seed": true
+    }
+   ],
+   "unordered": true,
+   "target": "gnt:Luke 19:12-17",
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "ten",
+      "kingdom",
+      "authority"
+     ]
+    }
+   ],
+   "controls": [
+    {
+     "loc": "gnt:Matt 25:14-30",
+     "label": "Matthew's talents"
+    },
+    {
+     "loc": "lxx:Δανιηλ_(Theodotionis_versio) 7:24",
+     "label": "Septuagint, Dan 7:24: ten horns, ten kings"
+    },
+    {
+     "loc": "gnt:Mark 13:34",
+     "label": "Mark: authority given to the slaves"
+    }
+   ]
+  },
+  {
+   "id": "rev14.14→mark14.62",
+   "family": "Mark",
+   "title": "The son of man seated, and the cloud",
+   "seed": "gnt:Rev 14:14",
+   "members": [
+    {
+     "id": "cloud",
+     "gloss": "a cloud",
+     "greek": "νεφέλην",
+     "rx": "νεφελ",
+     "in_seed": true
+    },
+    {
+     "id": "white",
+     "gloss": "white",
+     "greek": "λευκή",
+     "rx": "λευκ",
+     "in_seed": true
+    },
+    {
+     "id": "seated",
+     "gloss": "one seated",
+     "greek": "καθήμενον",
+     "rx": "καθημεν",
+     "in_seed": true
+    },
+    {
+     "id": "son",
+     "gloss": "a son of man",
+     "greek": "υἱὸν ἀνθρώπου",
+     "rx": "υιον (του )?ανθρωπου",
+     "in_seed": true
+    },
+    {
+     "id": "crown",
+     "gloss": "a golden crown",
+     "greek": "στέφανον χρυσοῦν",
+     "rx": "στεφανον",
+     "in_seed": true
+    },
+    {
+     "id": "sickle",
+     "gloss": "a sharp sickle",
+     "greek": "δρέπανον ὀξύ",
+     "rx": "δρεπανον",
+     "in_seed": true
+    }
+   ],
+   "target": "gnt:Mark 14:62",
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "cloud",
+      "seated",
+      "son"
+     ]
+    },
+    {
+     "op": "REORDER",
+     "order": [
+      "son",
+      "seated",
+      "cloud"
+     ]
+    }
+   ],
+   "controls": [
+    {
+     "loc": "gnt:Luke 22:69",
+     "label": "Luke's parallel"
+    },
+    {
+     "loc": "gnt:Mark 13:26",
+     "label": "Mark 13:26"
+    },
+    {
+     "loc": "lxx:Δανιηλ_(Theodotionis_versio) 7:13",
+     "label": "Septuagint, Dan 7:13 (Theodotion)"
+    },
+    {
+     "loc": "lxx:Ψαλμοι 109:1",
+     "label": "Septuagint, Ps 109:1"
+    }
+   ],
+   "note": "Matt 26:64 is Mark's verse again and fits as Mark's does; it is not set as a control."
+  },
+  {
+   "id": "rev13.10+13.17→luke22.36-38",
+   "family": "Luke",
+   "title": "Buy, sell, the one who has, the sword, here",
+   "seed": "gnt:Rev 13:10 + Rev 13:17",
+   "members": [
+    {
+     "id": "captivity",
+     "gloss": "into captivity",
+     "greek": "εἰς αἰχμαλωσίαν",
+     "rx": "αιχμαλωσ",
+     "in_seed": true
+    },
+    {
+     "id": "sword",
+     "gloss": "the sword",
+     "greek": "μαχαίρῃ",
+     "rx": "μαχαιρ",
+     "in_seed": true
+    },
+    {
+     "id": "killed",
+     "gloss": "must be killed",
+     "greek": "ἀποκτανθῆναι",
+     "rx": "αποκτανθηναι",
+     "in_seed": true
+    },
+    {
+     "id": "here",
+     "gloss": "here",
+     "greek": "ὧδε",
+     "rx": "\\bωδε\\b",
+     "in_seed": true
+    },
+    {
+     "id": "endurance",
+     "gloss": "the endurance",
+     "greek": "ἡ ὑπομονή",
+     "rx": "υπομονη",
+     "in_seed": true
+    },
+    {
+     "id": "buy",
+     "gloss": "to buy",
+     "greek": "ἀγοράσαι",
+     "rx": "αγορασ",
+     "in_seed": true
+    },
+    {
+     "id": "sell",
+     "gloss": "to sell",
+     "greek": "πωλῆσαι",
+     "rx": "πωλησ",
+     "in_seed": true
+    },
+    {
+     "id": "having",
+     "gloss": "the one having",
+     "greek": "ὁ ἔχων",
+     "rx": "ο (μη )?εχων",
+     "in_seed": true
+    },
+    {
+     "id": "mark",
+     "gloss": "the mark",
+     "greek": "τὸ χάραγμα",
+     "rx": "χαραγμα",
+     "in_seed": true
+    }
+   ],
+   "unordered": true,
+   "target": "gnt:Luke 22:36-38",
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "sword",
+      "here",
+      "buy",
+      "sell",
+      "having"
+     ]
+    }
+   ],
+   "controls": [
+    {
+     "loc": "gnt:Matt 26:51-52",
+     "label": "Matthew: the sword at the arrest"
+    },
+    {
+     "loc": "gnt:Mark 14:47-48",
+     "label": "Mark: the sword at the arrest"
+    },
+    {
+     "loc": "gnt:Luke 22:49-51",
+     "label": "Luke: the sword at the arrest"
+    },
+    {
+     "loc": "gnt:John 18:10-11",
+     "label": "John: the sword at the arrest"
+    }
+   ]
+  },
+  {
+   "id": "rev21.6+14.7→john4.6-24",
+   "family": "Expansions",
+   "title": "The water given to the thirsty; the hour of worship",
+   "seed": "gnt:Rev 21:6 + Rev 14:7",
+   "members": [
+    {
+     "id": "alpha",
+     "gloss": "the Alpha and the Omega",
+     "greek": "τὸ Ἄλφα καὶ τὸ Ὦ",
+     "rx": "αλφα",
+     "in_seed": true
+    },
+    {
+     "id": "thirst",
+     "gloss": "to the thirsty",
+     "greek": "τῷ διψῶντι",
+     "rx": "διψ",
+     "in_seed": true
+    },
+    {
+     "id": "give",
+     "gloss": "I will give",
+     "greek": "δώσω",
+     "rx": "\\bδωσω\\b",
+     "in_seed": true
+    },
+    {
+     "id": "spring",
+     "gloss": "the spring",
+     "greek": "τῆς πηγῆς",
+     "rx": "πηγ",
+     "in_seed": true
+    },
+    {
+     "id": "water",
+     "gloss": "of the water",
+     "greek": "τοῦ ὕδατος",
+     "rx": "υδατ|υδωρ",
+     "in_seed": true
+    },
+    {
+     "id": "life",
+     "gloss": "of life",
+     "greek": "τῆς ζωῆς",
+     "rx": "\\bζω(η|ησ|ην)\\b",
+     "in_seed": true
+    },
+    {
+     "id": "gift",
+     "gloss": "as a gift",
+     "greek": "δωρεάν",
+     "rx": "δωρεα",
+     "in_seed": true
+    },
+    {
+     "id": "fear",
+     "gloss": "fear God",
+     "greek": "φοβήθητε",
+     "rx": "φοβηθητε",
+     "in_seed": true
+    },
+    {
+     "id": "judgment",
+     "gloss": "of his judgment",
+     "greek": "τῆς κρίσεως",
+     "rx": "κρισεωσ",
+     "in_seed": true
+    },
+    {
+     "id": "hour",
+     "gloss": "the hour",
+     "greek": "ἡ ὥρα",
+     "rx": "\\bωρα\\b",
+     "in_seed": true
+    },
+    {
+     "id": "worship",
+     "gloss": "worship",
+     "greek": "προσκυνήσατε",
+     "rx": "προσκυν",
+     "in_seed": true
+    },
+    {
+     "id": "sea",
+     "gloss": "and sea",
+     "greek": "θάλασσαν",
+     "rx": "θαλασσ",
+     "in_seed": true
+    },
+    {
+     "id": "woman",
+     "gloss": "a woman",
+     "greek": "γυνή",
+     "rx": "\\bγυν",
+     "in_seed": false
+    }
+   ],
+   "unordered": true,
+   "target": "gnt:John 4:6-24",
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "thirst",
+      "give",
+      "spring",
+      "water",
+      "life",
+      "gift",
+      "hour",
+      "worship"
+     ]
+    },
+    {
+     "op": "EXPAND",
+     "repeat": {
+      "water": 5,
+      "worship": 5,
+      "give": 2,
+      "thirst": 2,
+      "spring": 2,
+      "hour": 2
+     }
+    },
+    {
+     "op": "STAGE",
+     "new": "woman"
+    }
+   ],
+   "controls": [
+    {
+     "loc": "gnt:John 7:37-39",
+     "label": "John 7: if anyone thirst"
+    },
+    {
+     "loc": "gnt:John 6:30-40",
+     "label": "John 6: never hunger, never thirst"
+    },
+    {
+     "loc": "lxx:Γενεσις 24:11-20",
+     "label": "Septuagint, Gen 24: the woman at the well"
+    },
+    {
+     "loc": "lxx:Ησαιας 55:1",
+     "label": "Septuagint, Isa 55:1: you who thirst, come to the water"
+    },
+    {
+     "loc": "lxx:Ιερεμιας 2:13",
+     "label": "Septuagint, Jer 2:13: the spring of the water of life"
+    }
+   ],
+   "note": "Two verses of Revelation eight chapters apart, joined at the phrase they share, springs of waters. Found blind by expand.py; the named stretch is the best of some 3,700 for Rev 21:6. First entered with the target from 4:7 and failed one repetition (the spring said once): the well is called πηγή twice at 4:6, where the scene is set. This is the derivation with the scene from its first verse."
+  },
+  {
+   "id": "rev22.12-13→matt20.1-16",
+   "family": "Expansions",
+   "title": "The wage paid; the first and the last",
+   "seed": "gnt:Rev 22:12-13",
+   "members": [
+    {
+     "id": "quickly",
+     "gloss": "I come quickly",
+     "greek": "ἔρχομαι ταχύ",
+     "rx": "ταχυ",
+     "in_seed": true
+    },
+    {
+     "id": "wage",
+     "gloss": "my wage",
+     "greek": "ὁ μισθός μου",
+     "rx": "μισθ",
+     "in_seed": true
+    },
+    {
+     "id": "pay",
+     "gloss": "to pay",
+     "greek": "ἀποδοῦναι",
+     "rx": "αποδ(ουναι|οσ|ωσ)",
+     "in_seed": true
+    },
+    {
+     "id": "each",
+     "gloss": "to each",
+     "greek": "ἑκάστῳ",
+     "rx": "εκαστ",
+     "in_seed": true
+    },
+    {
+     "id": "work",
+     "gloss": "his work",
+     "greek": "τὸ ἔργον",
+     "rx": "\\bεργ(ον|ατ)",
+     "in_seed": true
+    },
+    {
+     "id": "alpha",
+     "gloss": "the Alpha and the Omega",
+     "greek": "τὸ Ἄλφα καὶ τὸ Ὦ",
+     "rx": "αλφα",
+     "in_seed": true
+    },
+    {
+     "id": "first",
+     "gloss": "the first",
+     "greek": "ὁ πρῶτος",
+     "rx": "πρωτ",
+     "in_seed": true
+    },
+    {
+     "id": "last",
+     "gloss": "the last",
+     "greek": "ὁ ἔσχατος",
+     "rx": "εσχατ",
+     "in_seed": true
+    },
+    {
+     "id": "beginning",
+     "gloss": "the beginning",
+     "greek": "ἡ ἀρχή",
+     "rx": "\\bαρ(χη|ξαμεν)",
+     "in_seed": true
+    },
+    {
+     "id": "end",
+     "gloss": "the end",
+     "greek": "τὸ τέλος",
+     "rx": "τελοσ",
+     "in_seed": true
+    },
+    {
+     "id": "householder",
+     "gloss": "a householder",
+     "greek": "οἰκοδεσπότης",
+     "rx": "οικοδεσποτ",
+     "in_seed": false
+    }
+   ],
+   "unordered": true,
+   "target": "gnt:Matt 20:1-16",
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "wage",
+      "pay",
+      "work",
+      "first",
+      "last",
+      "beginning"
+     ]
+    },
+    {
+     "op": "EXPAND",
+     "repeat": {
+      "last": 3,
+      "first": 3,
+      "work": 2,
+      "wage": 2
+     }
+    },
+    {
+     "op": "STAGE",
+     "new": "householder"
+    }
+   ],
+   "controls": [
+    {
+     "loc": "lxx:Δευτερονομιον 24:14-15",
+     "label": "Septuagint, Deut 24:14–15: pay the hired worker his wage the same day"
+    },
+    {
+     "loc": "gnt:Matt 19:27-30",
+     "label": "Matt 19:27–30: the first last"
+    },
+    {
+     "loc": "gnt:Mark 10:28-31",
+     "label": "Mark 10:28–31"
+    },
+    {
+     "loc": "gnt:Matt 21:28-41",
+     "label": "Matt 21: the two sons and the vineyard"
+    },
+    {
+     "loc": "gnt:Luke 13:22-30",
+     "label": "Luke 13:30"
+    }
+   ],
+   "note": "Matthew's alone. A name of the one who pays, the first and the last, becomes the order of the paying and the moral. First run failed on a mistyped pattern for ἀρξάμενος (2U.1)."
+  },
+  {
+   "id": "rev17.14-20.3→matt22.1-14",
+   "family": "Expansions",
+   "title": "The wedding, as a stretch followed",
+   "seed": "gnt:Rev 17:14 + Rev 18:8 + Rev 19:7-9 + Rev 19:14 + Rev 19:21 + Rev 20:2-3",
+   "members": [
+    {
+     "id": "called",
+     "gloss": "called",
+     "greek": "κλητοί / κεκλημένοι",
+     "rx": "κεκλημεν|κλητο",
+     "in_seed": true
+    },
+    {
+     "id": "chosen",
+     "gloss": "chosen",
+     "greek": "ἐκλεκτοί",
+     "rx": "εκλεκτ",
+     "in_seed": true
+    },
+    {
+     "id": "burned",
+     "gloss": "burned with fire",
+     "greek": "κατακαυθήσεται",
+     "rx": "κατακαυθησεται|ενεπρησεν",
+     "in_seed": true
+    },
+    {
+     "id": "wedding",
+     "gloss": "the wedding",
+     "greek": "ὁ γάμος",
+     "rx": "γαμ",
+     "in_seed": true
+    },
+    {
+     "id": "lamb",
+     "gloss": "of the Lamb",
+     "greek": "τοῦ Ἀρνίου",
+     "rx": "αρνι",
+     "in_seed": true
+    },
+    {
+     "id": "garment",
+     "gloss": "given to be clothed",
+     "greek": "περιβάληται βύσσινον",
+     "rx": "περιβαληται βυσσινον|ενδυμα",
+     "in_seed": true
+    },
+    {
+     "id": "supper",
+     "gloss": "the supper",
+     "greek": "τὸ δεῖπνον",
+     "rx": "δειπν",
+     "in_seed": true
+    },
+    {
+     "id": "armies",
+     "gloss": "the armies",
+     "greek": "τὰ στρατεύματα",
+     "rx": "στρατευμα",
+     "in_seed": true
+    },
+    {
+     "id": "rest",
+     "gloss": "the rest",
+     "greek": "οἱ λοιποί",
+     "rx": "λοιπο",
+     "in_seed": true
+    },
+    {
+     "id": "killed",
+     "gloss": "killed",
+     "greek": "ἀπεκτάνθησαν",
+     "rx": "απεκτ",
+     "in_seed": true
+    },
+    {
+     "id": "bound",
+     "gloss": "bound",
+     "greek": "ἔδησεν",
+     "rx": "\\bεδησεν|δησαντεσ",
+     "in_seed": true
+    },
+    {
+     "id": "thousand",
+     "gloss": "a thousand years",
+     "greek": "χίλια ἔτη",
+     "rx": "χιλια",
+     "in_seed": true
+    },
+    {
+     "id": "cast",
+     "gloss": "cast him into",
+     "greek": "ἔβαλεν αὐτὸν εἰς",
+     "rx": "βαλ\\w+ αυτον εισ",
+     "in_seed": true
+    },
+    {
+     "id": "sealed",
+     "gloss": "sealed",
+     "greek": "ἐσφράγισεν",
+     "rx": "σφραγισ",
+     "in_seed": true
+    },
+    {
+     "id": "king",
+     "gloss": "a king",
+     "greek": "βασιλεύς",
+     "rx": "βασιλευσ\\b",
+     "in_seed": false
+    }
+   ],
+   "unordered": true,
+   "target": "gnt:Matt 22:1-14",
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "called",
+      "chosen",
+      "burned",
+      "wedding",
+      "garment",
+      "armies",
+      "rest",
+      "killed",
+      "bound",
+      "cast"
+     ]
+    },
+    {
+     "op": "EXPAND",
+     "repeat": {
+      "wedding": 5,
+      "called": 3
+     }
+    },
+    {
+     "op": "STAGE",
+     "new": "king"
+    }
+   ],
+   "controls": [
+    {
+     "loc": "gnt:Luke 14:16-24",
+     "label": "Luke's form of the parable"
+    },
+    {
+     "loc": "gnt:Matt 25:1-13",
+     "label": "Matt 25: the virgins and the wedding"
+    },
+    {
+     "loc": "lxx:Παροιμιαι 9:1-6",
+     "label": "Septuagint, Prov 9:1–6: Wisdom's feast"
+    },
+    {
+     "loc": "gnt:Matt 21:33-46",
+     "label": "Matt 21: the tenants"
+    }
+   ],
+   "note": "2S.4. The seed is six places in four consecutive chapters; the burning is by sense (two verbs). Luke's form has the supper and the called and nothing else of this."
+  },
+  {
+   "id": "rev9.1-4→luke10.17-20",
+   "family": "Conjunctions",
+   "title": "The fall from heaven; authority, scorpions, not to hurt; the marked",
+   "seed": "gnt:Rev 9:1 + Rev 9:3-4",
+   "members": [
+    {
+     "id": "star",
+     "gloss": "a star",
+     "greek": "ἀστέρα",
+     "rx": "αστερα",
+     "in_seed": true
+    },
+    {
+     "id": "fallen",
+     "gloss": "fallen from heaven",
+     "greek": "ἐκ τοῦ οὐρανοῦ πεπτωκότα",
+     "rx": "εκ του ουρανου πε(πτωκοτα|σοντα)",
+     "in_seed": true
+    },
+    {
+     "id": "given",
+     "gloss": "was given / I have given",
+     "greek": "ἐδόθη",
+     "rx": "εδοθη|δεδωκα",
+     "in_seed": true
+    },
+    {
+     "id": "key",
+     "gloss": "the key",
+     "greek": "ἡ κλείς",
+     "rx": "κλεισ",
+     "in_seed": true
+    },
+    {
+     "id": "locusts",
+     "gloss": "locusts",
+     "greek": "ἀκρίδες",
+     "rx": "ακριδ",
+     "in_seed": true
+    },
+    {
+     "id": "authority",
+     "gloss": "authority",
+     "greek": "ἐξουσία",
+     "rx": "εξουσια",
+     "in_seed": true
+    },
+    {
+     "id": "scorpion",
+     "gloss": "scorpions",
+     "greek": "οἱ σκορπίοι",
+     "rx": "σκορπιο[ιυ]|σκορπιων",
+     "in_seed": true
+    },
+    {
+     "id": "nothurt",
+     "gloss": "not to hurt",
+     "greek": "ἵνα μὴ ἀδικήσουσιν",
+     "rx": "μη αδικησ",
+     "in_seed": true
+    },
+    {
+     "id": "seal",
+     "gloss": "the seal of God",
+     "greek": "τὴν σφραγῖδα τοῦ θεοῦ",
+     "rx": "σφραγιδα",
+     "in_seed": true
+    },
+    {
+     "id": "satan",
+     "gloss": "the Satan",
+     "greek": "τὸν Σατανᾶν",
+     "rx": "σαταν",
+     "in_seed": false
+    },
+    {
+     "id": "written",
+     "gloss": "names written in the heavens",
+     "greek": "ἐνγέγραπται",
+     "rx": "ενγεγραπται",
+     "in_seed": false
+    }
+   ],
+   "target": "gnt:Luke 10:17-20",
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "star",
+      "fallen",
+      "given",
+      "authority",
+      "scorpion",
+      "nothurt",
+      "seal"
+     ]
+    },
+    {
+     "op": "SUBSTITUTE",
+     "old": "star",
+     "new": "satan"
+    },
+    {
+     "op": "SUBSTITUTE",
+     "old": "seal",
+     "new": "written"
+    }
+   ],
+   "controls": [
+    {
+     "loc": "lxx:Δευτερονομιον 8:15",
+     "label": "Septuagint, Deut 8:15: the biting serpent and the scorpion"
+    },
+    {
+     "loc": "lxx:Ψαλμοι 90:13",
+     "label": "Septuagint, Ps 90:13: you will tread on asp and basilisk"
+    },
+    {
+     "loc": "lxx:Ησαιας 14:12-15",
+     "label": "Septuagint, Isa 14:12–15: fallen from heaven"
+    },
+    {
+     "loc": "gnt:Mark 16:17-18",
+     "label": "Mark 16:17–18: serpents, and it will not harm them"
+    },
+    {
+     "loc": "gnt:Luke 11:11-13",
+     "label": "Luke 11: a serpent, a scorpion, given"
+    },
+    {
+     "loc": "gnt:Acts 28:3-6",
+     "label": "Acts 28: the viper"
+    },
+    {
+     "loc": "gnt:John 12:31-32",
+     "label": "John 12:31: the ruler of this world cast out"
+    }
+   ],
+   "note": "Found blind by conj.py, first of 1,245 passages. Emitted in the seed's order. The side is exchanged and no operator states it: in the seed the authority is given to the scorpions; in Luke over them."
+  },
+  {
+   "id": "rev2.9-3.21→luke22.28-32",
+   "family": "Conjunctions",
+   "title": "The saying at the supper, from five of the seven letters",
+   "seed": "gnt:Rev 2:9-10 + Rev 2:28 + Rev 3:2 + Rev 3:10 + Rev 3:20-21",
+   "members": [
+    {
+     "id": "satan",
+     "gloss": "of the Satan",
+     "greek": "τοῦ Σατανᾶ",
+     "rx": "σαταν",
+     "in_seed": true
+    },
+    {
+     "id": "tempt",
+     "gloss": "that you be tempted / the temptation",
+     "greek": "ἵνα πειρασθῆτε",
+     "rx": "πειρασ",
+     "in_seed": true
+    },
+    {
+     "id": "faithful",
+     "gloss": "faithful / faith",
+     "greek": "πιστός",
+     "rx": "πιστ",
+     "in_seed": true
+    },
+    {
+     "id": "crown",
+     "gloss": "the crown",
+     "greek": "τὸν στέφανον",
+     "rx": "στεφαν",
+     "in_seed": true
+    },
+    {
+     "id": "kago",
+     "gloss": "I also",
+     "greek": "κἀγώ",
+     "rx": "\\bκαγω\\b",
+     "in_seed": true
+    },
+    {
+     "id": "father",
+     "gloss": "my Father",
+     "greek": "τοῦ πατρός μου",
+     "rx": "πατ(ηρ|ροσ) μου",
+     "in_seed": true
+    },
+    {
+     "id": "star",
+     "gloss": "the morning star",
+     "greek": "τὸν ἀστέρα",
+     "rx": "αστερα",
+     "in_seed": true
+    },
+    {
+     "id": "watch",
+     "gloss": "be watching",
+     "greek": "γρηγορῶν",
+     "rx": "γρηγορ",
+     "in_seed": true
+    },
+    {
+     "id": "strengthen",
+     "gloss": "strengthen",
+     "greek": "στήρισον",
+     "rx": "στηρισον",
+     "in_seed": true
+    },
+    {
+     "id": "hour",
+     "gloss": "the hour",
+     "greek": "τῆς ὥρας",
+     "rx": "\\bωρασ\\b",
+     "in_seed": true
+    },
+    {
+     "id": "door",
+     "gloss": "the door",
+     "greek": "τὴν θύραν",
+     "rx": "θυρα",
+     "in_seed": true
+    },
+    {
+     "id": "sup",
+     "gloss": "I will sup with him",
+     "greek": "δειπνήσω μετ' αὐτοῦ",
+     "rx": "δειπνησω|εσθητε",
+     "in_seed": true
+    },
+    {
+     "id": "sit",
+     "gloss": "to sit",
+     "greek": "καθίσαι",
+     "rx": "καθισαι|καθησεσθε",
+     "in_seed": true
+    },
+    {
+     "id": "throne",
+     "gloss": "the throne",
+     "greek": "τῷ θρόνῳ",
+     "rx": "θρον",
+     "in_seed": true
+    }
+   ],
+   "unordered": true,
+   "target": "gnt:Luke 22:28-32",
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "satan",
+      "tempt",
+      "faithful",
+      "kago",
+      "father",
+      "strengthen",
+      "sup",
+      "sit",
+      "throne"
+     ]
+    }
+   ],
+   "controls": [
+    {
+     "loc": "gnt:Matt 19:27-30",
+     "label": "Matthew's form of the saying"
+    },
+    {
+     "loc": "gnt:Mark 10:35-45",
+     "label": "Mark 10: to sit at my right"
+    },
+    {
+     "loc": "gnt:Luke 12:35-40",
+     "label": "Luke 12: he will make them recline"
+    },
+    {
+     "loc": "gnt:Matt 26:26-35",
+     "label": "Matthew's supper"
+    },
+    {
+     "loc": "lxx:Ψαλμοι 121:1-5",
+     "label": "Septuagint, Ps 121: thrones for judgment"
+    },
+    {
+     "loc": "lxx:Ιωβ 1:6-12",
+     "label": "Septuagint, Job 1: the adversary asks"
+    },
+    {
+     "loc": "gnt:John 15:9-15",
+     "label": "John 15: as the Father, I also"
+    }
+   ],
+   "note": "Found blind by conj.py. A JOIN: seven places in two chapters, one saying. The supping is by sense (two verbs)."
+  },
+  {
+   "id": "rev17.4-6+18.24→matt23.25-35",
+   "family": "Conjunctions",
+   "title": "Babylon's cup and the blood on the earth: the woes",
+   "seed": "gnt:Rev 17:4 + Rev 17:6 + Rev 18:24",
+   "members": [
+    {
+     "id": "woman",
+     "gloss": "the woman",
+     "greek": "ἡ γυνή",
+     "rx": "\\bγυν",
+     "in_seed": true
+    },
+    {
+     "id": "purple",
+     "gloss": "purple",
+     "greek": "πορφυροῦν",
+     "rx": "πορφυρ",
+     "in_seed": true
+    },
+    {
+     "id": "scarlet",
+     "gloss": "scarlet",
+     "greek": "κόκκινον",
+     "rx": "κοκκιν",
+     "in_seed": true
+    },
+    {
+     "id": "gold",
+     "gloss": "gold",
+     "greek": "χρυσίῳ",
+     "rx": "χρυσ",
+     "in_seed": true
+    },
+    {
+     "id": "cup",
+     "gloss": "a cup",
+     "greek": "ποτήριον",
+     "rx": "ποτηρι",
+     "in_seed": true
+    },
+    {
+     "id": "full",
+     "gloss": "full",
+     "greek": "γέμον",
+     "rx": "\\bγεμ",
+     "in_seed": true
+    },
+    {
+     "id": "abominations",
+     "gloss": "of abominations",
+     "greek": "βδελυγμάτων",
+     "rx": "βδελυγ",
+     "in_seed": true
+    },
+    {
+     "id": "unclean",
+     "gloss": "the unclean things",
+     "greek": "τὰ ἀκάθαρτα",
+     "rx": "ακαθαρ",
+     "in_seed": true
+    },
+    {
+     "id": "drunk",
+     "gloss": "drunk",
+     "greek": "μεθύουσαν",
+     "rx": "μεθυ",
+     "in_seed": true
+    },
+    {
+     "id": "blood",
+     "gloss": "blood",
+     "greek": "αἷμα",
+     "rx": "αιμα",
+     "in_seed": true
+    },
+    {
+     "id": "saints",
+     "gloss": "of saints",
+     "greek": "ἁγίων",
+     "rx": "αγιων",
+     "in_seed": true
+    },
+    {
+     "id": "prophets",
+     "gloss": "of prophets",
+     "greek": "προφητῶν",
+     "rx": "προφητ",
+     "in_seed": true
+    },
+    {
+     "id": "earth",
+     "gloss": "on the earth",
+     "greek": "ἐπὶ τῆς γῆς",
+     "rx": "επι τησ γησ",
+     "in_seed": true
+    },
+    {
+     "id": "righteous",
+     "gloss": "righteous",
+     "greek": "δίκαιον",
+     "rx": "δικαιο",
+     "in_seed": false
+    }
+   ],
+   "unordered": true,
+   "target": "gnt:Matt 23:25-35",
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "cup",
+      "full",
+      "unclean",
+      "blood",
+      "saints",
+      "prophets",
+      "earth"
+     ]
+    },
+    {
+     "op": "TRANSFER-ATTRIBUTE",
+     "old": "saints",
+     "new": "righteous"
+    },
+    {
+     "op": "EXPAND",
+     "repeat": {
+      "blood": 3,
+      "full": 2,
+      "cup": 2
+     }
+    }
+   ],
+   "controls": [
+    {
+     "loc": "gnt:Luke 11:39-51",
+     "label": "Luke's form of the woes"
+    },
+    {
+     "loc": "lxx:Ιερεμιας 28:7",
+     "label": "Septuagint, Jer 28:7: Babylon a golden cup"
+    },
+    {
+     "loc": "lxx:Θρηνοι 4:13-14",
+     "label": "Septuagint, Lam 4:13: righteous blood shed in her midst"
+    },
+    {
+     "loc": "lxx:Ιεζεκιηλ 24:6-9",
+     "label": "Septuagint, Ezek 24: the city of bloods"
+    },
+    {
+     "loc": "lxx:Γενεσις 4:10-11",
+     "label": "Septuagint, Gen 4: Abel's blood from the earth"
+    },
+    {
+     "loc": "gnt:Mark 7:1-8",
+     "label": "Mark 7: the washing of cups"
+    }
+   ],
+   "note": "Found blind by conj.py. The woman's marks laid on the scribes and Pharisees. Luke's form is the same tradition and is set as a control to see what it lacks."
+  },
+  {
+   "id": "rev4.1-5.6→john20.11-30",
+   "family": "Conjunctions",
+   "title": "The weeping, the one standing in the midst, Lord and God",
+   "seed": "gnt:Rev 4:1-2 + Rev 4:4 + Rev 4:11 + Rev 5:4-6",
+   "members": [
+    {
+     "id": "door",
+     "gloss": "a door",
+     "greek": "θύρα",
+     "rx": "θυρ(α|ων)",
+     "in_seed": true
+    },
+    {
+     "id": "throne",
+     "gloss": "a throne",
+     "greek": "θρόνος",
+     "rx": "θρον",
+     "in_seed": true
+    },
+    {
+     "id": "lay",
+     "gloss": "was set, lay",
+     "greek": "ἔκειτο",
+     "rx": "εκειτο",
+     "in_seed": true
+    },
+    {
+     "id": "sitting",
+     "gloss": "sitting",
+     "greek": "καθημένους",
+     "rx": "καθημεν|καθεζομεν",
+     "in_seed": true
+    },
+    {
+     "id": "elders",
+     "gloss": "elders",
+     "greek": "πρεσβυτέρους",
+     "rx": "πρεσβυτερ",
+     "in_seed": true
+    },
+    {
+     "id": "white",
+     "gloss": "in white",
+     "greek": "ἐν ἱματίοις λευκοῖς",
+     "rx": "λευκοισ",
+     "in_seed": true
+    },
+    {
+     "id": "crowns",
+     "gloss": "crowns",
+     "greek": "στεφάνους",
+     "rx": "στεφαν",
+     "in_seed": true
+    },
+    {
+     "id": "lordgod",
+     "gloss": "Lord and God",
+     "greek": "ὁ κύριος καὶ ὁ θεὸς ἡμῶν",
+     "rx": "ο κυριοσ (μου )?και ο θεοσ (μου|ημων)",
+     "in_seed": true
+    },
+    {
+     "id": "wept",
+     "gloss": "I wept",
+     "greek": "ἔκλαιον",
+     "rx": "εκλαιον|εκλαιεν",
+     "in_seed": true
+    },
+    {
+     "id": "book",
+     "gloss": "the book",
+     "greek": "τὸ βιβλίον",
+     "rx": "βιβλι",
+     "in_seed": true
+    },
+    {
+     "id": "notweep",
+     "gloss": "do not weep",
+     "greek": "μὴ κλαῖε",
+     "rx": "μη κλαιε",
+     "in_seed": true
+    },
+    {
+     "id": "lion",
+     "gloss": "the lion",
+     "greek": "ὁ λέων",
+     "rx": "\\bλεων\\b",
+     "in_seed": true
+    },
+    {
+     "id": "midst",
+     "gloss": "in the midst",
+     "greek": "ἐν μέσῳ",
+     "rx": "εν μεσω|εισ το μεσον",
+     "in_seed": true
+    },
+    {
+     "id": "lamb",
+     "gloss": "a lamb",
+     "greek": "ἀρνίον",
+     "rx": "αρνιον",
+     "in_seed": true
+    },
+    {
+     "id": "standing",
+     "gloss": "standing",
+     "greek": "ἑστηκός",
+     "rx": "εστηκοσ|εστωτα|\\bεστη\\b",
+     "in_seed": true
+    },
+    {
+     "id": "slain",
+     "gloss": "as slain",
+     "greek": "ὡς ἐσφαγμένον",
+     "rx": "εσφαγμενον",
+     "in_seed": true
+    },
+    {
+     "id": "whyweep",
+     "gloss": "why do you weep",
+     "greek": "τί κλαίεις",
+     "rx": "τι κλαιεισ",
+     "in_seed": false
+    },
+    {
+     "id": "side",
+     "gloss": "the side",
+     "greek": "τὴν πλευράν",
+     "rx": "πλευρα",
+     "in_seed": false
+    }
+   ],
+   "unordered": true,
+   "target": "gnt:John 20:11-30",
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "door",
+      "lay",
+      "sitting",
+      "white",
+      "lordgod",
+      "wept",
+      "book",
+      "notweep",
+      "midst",
+      "standing",
+      "slain"
+     ]
+    },
+    {
+     "op": "SUBSTITUTE",
+     "old": "notweep",
+     "new": "whyweep"
+    },
+    {
+     "op": "TRANSFER-ATTRIBUTE",
+     "old": "slain",
+     "new": "side"
+    }
+   ],
+   "controls": [
+    {
+     "loc": "gnt:Luke 24:36-43",
+     "label": "Luke 24: he stood in the midst"
+    },
+    {
+     "loc": "gnt:Luke 24:1-12",
+     "label": "Luke's tomb"
+    },
+    {
+     "loc": "gnt:Mark 16:1-8",
+     "label": "Mark's tomb"
+    },
+    {
+     "loc": "gnt:Matt 28:1-10",
+     "label": "Matthew's tomb"
+    },
+    {
+     "loc": "gnt:Luke 7:11-17",
+     "label": "Luke 7: do not weep"
+    },
+    {
+     "loc": "gnt:John 11:28-44",
+     "label": "John 11: the weeping at Lazarus's tomb"
+    },
+    {
+     "loc": "lxx:Ψαλμοι 34:22-24",
+     "label": "Septuagint, Ps 34:23: my God and my Lord"
+    }
+   ],
+   "note": "Found by rank (2Y.3) and read at 2Y.4 a. The seer's part given to Mary and to Thomas."
+  },
+  {
+   "id": "rev3.8+3.15-20→john18.15-27",
+   "family": "Conjunctions",
+   "title": "At the door, in the cold: the denial",
+   "seed": "gnt:Rev 3:8 + Rev 3:15-16 + Rev 3:20",
+   "members": [
+    {
+     "id": "door",
+     "gloss": "a door",
+     "greek": "θύραν",
+     "rx": "θυρ",
+     "in_seed": true
+    },
+    {
+     "id": "keptword",
+     "gloss": "you kept my word",
+     "greek": "ἐτήρησάς μου τὸν λόγον",
+     "rx": "ετηρησασ μου τον λογον",
+     "in_seed": true
+    },
+    {
+     "id": "deny",
+     "gloss": "deny",
+     "greek": "ἠρνήσω",
+     "rx": "ηρνησ",
+     "in_seed": true
+    },
+    {
+     "id": "name",
+     "gloss": "my name",
+     "greek": "τὸ ὄνομά μου",
+     "rx": "ονομα μου",
+     "in_seed": true
+    },
+    {
+     "id": "cold",
+     "gloss": "cold",
+     "greek": "ψυχρός",
+     "rx": "ψυχ(ρ|οσ)",
+     "in_seed": true
+    },
+    {
+     "id": "hot",
+     "gloss": "hot",
+     "greek": "ζεστός",
+     "rx": "ζεστ",
+     "in_seed": true
+    },
+    {
+     "id": "lukewarm",
+     "gloss": "lukewarm",
+     "greek": "χλιαρός",
+     "rx": "χλιαρ",
+     "in_seed": true
+    },
+    {
+     "id": "stand",
+     "gloss": "I stand",
+     "greek": "ἕστηκα",
+     "rx": "ε?ι?στηκ|εστωσ",
+     "in_seed": true
+    },
+    {
+     "id": "knock",
+     "gloss": "I knock",
+     "greek": "κρούω",
+     "rx": "κρου",
+     "in_seed": true
+    },
+    {
+     "id": "sup",
+     "gloss": "I will sup",
+     "greek": "δειπνήσω",
+     "rx": "δειπν",
+     "in_seed": true
+    },
+    {
+     "id": "warm",
+     "gloss": "warming himself",
+     "greek": "θερμαινόμενος",
+     "rx": "θερμαιν",
+     "in_seed": false
+    }
+   ],
+   "unordered": true,
+   "target": "gnt:John 18:15-27",
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "door",
+      "deny",
+      "cold",
+      "hot",
+      "stand"
+     ]
+    },
+    {
+     "op": "SUBSTITUTE",
+     "old": "hot",
+     "new": "warm"
+    },
+    {
+     "op": "UNDO",
+     "negation": "ουκ ηρνησ"
+    },
+    {
+     "op": "EXPAND",
+     "repeat": {
+      "door": 2,
+      "stand": 3,
+      "deny": 2
+     }
+    }
+   ],
+   "controls": [
+    {
+     "loc": "gnt:Mark 14:53-72",
+     "label": "Mark's denial"
+    },
+    {
+     "loc": "gnt:Matt 26:57-75",
+     "label": "Matthew's denial"
+    },
+    {
+     "loc": "gnt:Luke 22:54-62",
+     "label": "Luke's denial"
+    },
+    {
+     "loc": "gnt:Acts 12:12-16",
+     "label": "Acts 12: Peter stood before the gate, knocking"
+    },
+    {
+     "loc": "gnt:Luke 13:24-28",
+     "label": "Luke 13: to stand outside and knock"
+    },
+    {
+     "loc": "lxx:Ασμα 5:2-6",
+     "label": "Septuagint, Song 5:2: he knocks at the door"
+    }
+   ],
+   "note": "2X.3. The seed's 'did not deny' is undone: in John the one at the door denies. The warmth is another root than the seed's (SUBSTITUTE)."
+  },
+  {
+   "id": "rev2.10-11→john16.33",
+   "family": "Conjunctions",
+   "title": "You will have tribulation; the overcoming",
+   "seed": "gnt:Rev 2:10-11",
+   "members": [
+    {
+     "id": "fearnot",
+     "gloss": "do not fear",
+     "greek": "μὴ φοβοῦ",
+     "rx": "μη φοβου",
+     "in_seed": true
+    },
+    {
+     "id": "devil",
+     "gloss": "the devil",
+     "greek": "ὁ διάβολος",
+     "rx": "διαβολ",
+     "in_seed": true
+    },
+    {
+     "id": "prison",
+     "gloss": "into prison",
+     "greek": "εἰς φυλακήν",
+     "rx": "φυλακ",
+     "in_seed": true
+    },
+    {
+     "id": "tempted",
+     "gloss": "be tempted",
+     "greek": "πειρασθῆτε",
+     "rx": "πειρασ",
+     "in_seed": true
+    },
+    {
+     "id": "havetrib",
+     "gloss": "you will have tribulation",
+     "greek": "ἕξετε θλῖψιν",
+     "rx": "εξετε θλιψιν|θλιψιν εχετε",
+     "in_seed": true
+    },
+    {
+     "id": "faithful",
+     "gloss": "faithful",
+     "greek": "πιστός",
+     "rx": "πιστ",
+     "in_seed": true
+    },
+    {
+     "id": "crown",
+     "gloss": "the crown",
+     "greek": "τὸν στέφανον",
+     "rx": "στεφαν",
+     "in_seed": true
+    },
+    {
+     "id": "overcome",
+     "gloss": "the overcomer",
+     "greek": "ὁ νικῶν",
+     "rx": "νικων|νενικηκα",
+     "in_seed": true
+    },
+    {
+     "id": "death",
+     "gloss": "death",
+     "greek": "θανάτου",
+     "rx": "θανατ",
+     "in_seed": true
+    },
+    {
+     "id": "courage",
+     "gloss": "take courage",
+     "greek": "θαρσεῖτε",
+     "rx": "θαρσ",
+     "in_seed": false
+    }
+   ],
+   "target": "gnt:John 16:33",
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "fearnot",
+      "havetrib",
+      "overcome"
+     ]
+    },
+    {
+     "op": "SUBSTITUTE",
+     "old": "fearnot",
+     "new": "courage"
+    },
+    {
+     "op": "REORDER",
+     "order": [
+      "havetrib",
+      "courage",
+      "overcome"
+     ]
+    }
+   ],
+   "controls": [
+    {
+     "loc": "gnt:Rom 8:35-37",
+     "label": "Rom 8: tribulation; more than conquerors"
+    },
+    {
+     "loc": "gnt:1John 5:4-5",
+     "label": "1 John 5: the victory that overcomes the world"
+    },
+    {
+     "loc": "gnt:Acts 14:22",
+     "label": "Acts 14:22: through many tribulations"
+    },
+    {
+     "loc": "gnt:1Thess 3:3-4",
+     "label": "1 Thess 3: we are to suffer tribulation"
+    },
+    {
+     "loc": "gnt:John 15:18-20",
+     "label": "John 15: they will persecute you"
+    }
+   ],
+   "note": "2X.3; 2Y.1: having tribulation stands at these two places only, and overcoming is the shared dialect, so the pairing is what is declared."
+  },
+  {
+   "id": "rev21.5-22.13→matt19.27-20.16",
+   "family": "Conjunctions",
+   "title": "All things new, the twelve tribes, the inheriting, the wage, first and last",
+   "seed": "gnt:Rev 21:5 + Rev 21:7 + Rev 21:12 + Rev 21:14 + Rev 22:12-13",
+   "members": [
+    {
+     "id": "throne",
+     "gloss": "on the throne",
+     "greek": "ἐπὶ τῷ θρόνῳ",
+     "rx": "θρον",
+     "in_seed": true
+    },
+    {
+     "id": "new",
+     "gloss": "I make all things new",
+     "greek": "καινὰ ποιῶ πάντα",
+     "rx": "καινα ποιω|παλινγενεσια",
+     "in_seed": true
+    },
+    {
+     "id": "write",
+     "gloss": "write",
+     "greek": "γράψον",
+     "rx": "γραψον",
+     "in_seed": true
+    },
+    {
+     "id": "overcomer",
+     "gloss": "the overcomer",
+     "greek": "ὁ νικῶν",
+     "rx": "νικων",
+     "in_seed": true
+    },
+    {
+     "id": "inherit",
+     "gloss": "will inherit",
+     "greek": "κληρονομήσει",
+     "rx": "κληρονομησει",
+     "in_seed": true
+    },
+    {
+     "id": "wall",
+     "gloss": "a wall",
+     "greek": "τεῖχος",
+     "rx": "τειχ",
+     "in_seed": true
+    },
+    {
+     "id": "gates",
+     "gloss": "gates",
+     "greek": "πυλῶνας",
+     "rx": "πυλων",
+     "in_seed": true
+    },
+    {
+     "id": "twelve",
+     "gloss": "twelve",
+     "greek": "δώδεκα",
+     "rx": "δωδεκα",
+     "in_seed": true
+    },
+    {
+     "id": "tribes",
+     "gloss": "tribes",
+     "greek": "φυλῶν",
+     "rx": "φυλ(ων|ασ)",
+     "in_seed": true
+    },
+    {
+     "id": "israel",
+     "gloss": "of Israel",
+     "greek": "Ἰσραήλ",
+     "rx": "ισραηλ",
+     "in_seed": true
+    },
+    {
+     "id": "apostles",
+     "gloss": "apostles",
+     "greek": "ἀποστόλων",
+     "rx": "αποστολ",
+     "in_seed": true
+    },
+    {
+     "id": "quickly",
+     "gloss": "quickly",
+     "greek": "ταχύ",
+     "rx": "ταχυ",
+     "in_seed": true
+    },
+    {
+     "id": "wage",
+     "gloss": "my wage",
+     "greek": "ὁ μισθός μου",
+     "rx": "μισθ",
+     "in_seed": true
+    },
+    {
+     "id": "pay",
+     "gloss": "to pay",
+     "greek": "ἀποδοῦναι",
+     "rx": "αποδ(ουναι|οσ)",
+     "in_seed": true
+    },
+    {
+     "id": "alpha",
+     "gloss": "the Alpha",
+     "greek": "τὸ Ἄλφα",
+     "rx": "αλφα",
+     "in_seed": true
+    },
+    {
+     "id": "first",
+     "gloss": "the first",
+     "greek": "ὁ πρῶτος",
+     "rx": "πρωτ",
+     "in_seed": true
+    },
+    {
+     "id": "last",
+     "gloss": "the last",
+     "greek": "ὁ ἔσχατος",
+     "rx": "εσχατ",
+     "in_seed": true
+    }
+   ],
+   "unordered": true,
+   "target": "gnt:Matt 19:27-30 + Matt 20:1-16",
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "throne",
+      "new",
+      "inherit",
+      "twelve",
+      "tribes",
+      "israel",
+      "wage",
+      "pay",
+      "first",
+      "last"
+     ]
+    },
+    {
+     "op": "EXPAND",
+     "repeat": {
+      "first": 3,
+      "last": 3,
+      "twelve": 2
+     }
+    }
+   ],
+   "controls": [
+    {
+     "loc": "gnt:Mark 10:28-31",
+     "label": "Mark's form of Peter's question"
+    },
+    {
+     "loc": "gnt:Luke 18:28-30",
+     "label": "Luke's form"
+    },
+    {
+     "loc": "gnt:Luke 22:28-30",
+     "label": "Luke 22: the thrones"
+    },
+    {
+     "loc": "gnt:Matt 25:31-34",
+     "label": "Matt 25: the throne of glory; inherit"
+    },
+    {
+     "loc": "gnt:Jas 1:1-12",
+     "label": "James 1: the twelve tribes"
+    }
+   ],
+   "note": "2Y.4 c. Declared unordered: the file said 'in Revelation's order' and the members do not keep it strictly (the inheriting and the tribes are exchanged, and the first-and-last comes before the wage)."
+  },
+  {
+   "id": "rev11.8+12.14+19.17→matt24.28",
+   "family": "Conjunctions",
+   "title": "Where the corpse is, there the eagles will be gathered",
+   "seed": "gnt:Rev 11:8 + Rev 12:14 + Rev 19:17",
+   "members": [
+    {
+     "id": "corpse",
+     "gloss": "the corpse",
+     "greek": "τὸ πτῶμα",
+     "rx": "\\bπτωμα",
+     "in_seed": true
+    },
+    {
+     "id": "city",
+     "gloss": "of the city",
+     "greek": "τῆς πόλεως",
+     "rx": "πολεωσ",
+     "in_seed": true
+    },
+    {
+     "id": "sodom",
+     "gloss": "Sodom",
+     "greek": "Σόδομα",
+     "rx": "σοδομ",
+     "in_seed": true
+    },
+    {
+     "id": "where",
+     "gloss": "where",
+     "greek": "ὅπου",
+     "rx": "\\bοπου\\b",
+     "in_seed": true
+    },
+    {
+     "id": "crucified",
+     "gloss": "was crucified",
+     "greek": "ἐσταυρώθη",
+     "rx": "εσταυρ",
+     "in_seed": true
+    },
+    {
+     "id": "woman",
+     "gloss": "to the woman",
+     "greek": "τῇ γυναικί",
+     "rx": "γυναικ",
+     "in_seed": true
+    },
+    {
+     "id": "wings",
+     "gloss": "wings",
+     "greek": "πτέρυγες",
+     "rx": "πτερυγ",
+     "in_seed": true
+    },
+    {
+     "id": "eagle",
+     "gloss": "of the eagle",
+     "greek": "τοῦ ἀετοῦ",
+     "rx": "\\bαετο",
+     "in_seed": true
+    },
+    {
+     "id": "wilderness",
+     "gloss": "the wilderness",
+     "greek": "τὴν ἔρημον",
+     "rx": "ερημ",
+     "in_seed": true
+    },
+    {
+     "id": "there",
+     "gloss": "there",
+     "greek": "ἐκεῖ",
+     "rx": "\\bεκει\\b",
+     "in_seed": true
+    },
+    {
+     "id": "birds",
+     "gloss": "the birds",
+     "greek": "τοῖς ὀρνέοις",
+     "rx": "ορνε",
+     "in_seed": true
+    },
+    {
+     "id": "gathered",
+     "gloss": "be gathered",
+     "greek": "συνάχθητε",
+     "rx": "συναχθη",
+     "in_seed": true
+    },
+    {
+     "id": "supper",
+     "gloss": "the supper",
+     "greek": "τὸ δεῖπνον",
+     "rx": "δειπν",
+     "in_seed": true
+    }
+   ],
+   "target": "gnt:Matt 24:28",
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "corpse",
+      "where",
+      "eagle",
+      "there",
+      "gathered"
+     ]
+    },
+    {
+     "op": "REORDER",
+     "order": [
+      "where",
+      "corpse",
+      "there",
+      "gathered",
+      "eagle"
+     ]
+    }
+   ],
+   "controls": [
+    {
+     "loc": "gnt:Luke 17:37",
+     "label": "Luke's form: the body"
+    },
+    {
+     "loc": "lxx:Ιωβ 39:27-30",
+     "label": "Septuagint, Job 39: the eagle, and where the slain are"
+    },
+    {
+     "loc": "lxx:Ιεζεκιηλ 39:17-20",
+     "label": "Septuagint, Ezek 39: the birds gathered to the sacrifice"
+    },
+    {
+     "loc": "gnt:Matt 24:29-31",
+     "label": "Matt 24:29–31"
+    }
+   ],
+   "note": "2AA.3 a. One saying; three places of Revelation. Found by excl2.py at two of the three."
+  },
+  {
+   "id": "rev16.15+21.8→luke12.37-46",
+   "family": "Conjunctions",
+   "title": "Blessed the watching; the thief; a portion with the unfaithful",
+   "seed": "gnt:Rev 16:15 + Rev 21:8",
+   "members": [
+    {
+     "id": "come",
+     "gloss": "I come",
+     "greek": "ἔρχομαι",
+     "rx": "ερχ(ομαι|εται)",
+     "in_seed": true
+    },
+    {
+     "id": "thief",
+     "gloss": "as a thief",
+     "greek": "ὡς κλέπτης",
+     "rx": "κλεπτ",
+     "in_seed": true
+    },
+    {
+     "id": "blessed",
+     "gloss": "blessed",
+     "greek": "μακάριος",
+     "rx": "μακαρι",
+     "in_seed": true
+    },
+    {
+     "id": "watch",
+     "gloss": "who watches",
+     "greek": "ὁ γρηγορῶν",
+     "rx": "γρηγορ",
+     "in_seed": true
+    },
+    {
+     "id": "garments",
+     "gloss": "his garments",
+     "greek": "τὰ ἱμάτια",
+     "rx": "ιματι",
+     "in_seed": true
+    },
+    {
+     "id": "naked",
+     "gloss": "naked",
+     "greek": "γυμνός",
+     "rx": "γυμν",
+     "in_seed": true
+    },
+    {
+     "id": "cowardly",
+     "gloss": "the cowardly",
+     "greek": "τοῖς δειλοῖς",
+     "rx": "δειλ",
+     "in_seed": true
+    },
+    {
+     "id": "unfaithful",
+     "gloss": "the unfaithful",
+     "greek": "ἀπίστοις",
+     "rx": "απιστ",
+     "in_seed": true
+    },
+    {
+     "id": "murderers",
+     "gloss": "murderers",
+     "greek": "φονεῦσιν",
+     "rx": "φονευ",
+     "in_seed": true
+    },
+    {
+     "id": "portion",
+     "gloss": "their portion",
+     "greek": "τὸ μέρος αὐτῶν",
+     "rx": "\\bμεροσ",
+     "in_seed": true
+    },
+    {
+     "id": "lake",
+     "gloss": "the lake",
+     "greek": "τῇ λίμνῃ",
+     "rx": "λιμν",
+     "in_seed": true
+    }
+   ],
+   "unordered": true,
+   "target": "gnt:Luke 12:37-46",
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "come",
+      "thief",
+      "blessed",
+      "watch",
+      "unfaithful",
+      "portion"
+     ]
+    },
+    {
+     "op": "EXPAND",
+     "repeat": {
+      "blessed": 3
+     }
+    }
+   ],
+   "controls": [
+    {
+     "loc": "gnt:Matt 24:42-51",
+     "label": "Matthew's form of the same"
+    },
+    {
+     "loc": "gnt:1Thess 5:2-6",
+     "label": "1 Thess 5: as a thief; let us watch"
+    },
+    {
+     "loc": "gnt:Mark 13:33-37",
+     "label": "Mark 13: watch"
+    },
+    {
+     "loc": "gnt:2Pet 3:10",
+     "label": "2 Pet 3:10: as a thief"
+    }
+   ],
+   "note": "2AA.3 b. Matthew's form is set as a control to see what it lacks: by the reading, one word."
+  },
+  {
+   "id": "rev20.1-3+20.7→mark6.17",
+   "family": "Conjunctions",
+   "title": "Seized, bound, in prison: the Baptist",
+   "seed": "gnt:Rev 20:1-3 + Rev 20:7",
+   "members": [
+    {
+     "id": "angel",
+     "gloss": "an angel",
+     "greek": "ἄγγελον",
+     "rx": "αγγελον",
+     "in_seed": true
+    },
+    {
+     "id": "key",
+     "gloss": "the key",
+     "greek": "τὴν κλεῖν",
+     "rx": "κλει",
+     "in_seed": true
+    },
+    {
+     "id": "chain",
+     "gloss": "a chain",
+     "greek": "ἅλυσιν",
+     "rx": "\\bαλυσ",
+     "in_seed": true
+    },
+    {
+     "id": "seized",
+     "gloss": "he seized",
+     "greek": "ἐκράτησεν",
+     "rx": "κρατησ",
+     "in_seed": true
+    },
+    {
+     "id": "dragon",
+     "gloss": "the dragon",
+     "greek": "τὸν δράκοντα",
+     "rx": "δρακοντ",
+     "in_seed": true
+    },
+    {
+     "id": "satan",
+     "gloss": "the Satan",
+     "greek": "ὁ Σατανᾶς",
+     "rx": "σαταν",
+     "in_seed": true
+    },
+    {
+     "id": "bound",
+     "gloss": "and bound him",
+     "greek": "καὶ ἔδησεν αὐτόν",
+     "rx": "εδησεν αυτον",
+     "in_seed": true
+    },
+    {
+     "id": "thousand",
+     "gloss": "a thousand years",
+     "greek": "χίλια ἔτη",
+     "rx": "χιλια",
+     "in_seed": true
+    },
+    {
+     "id": "abyss",
+     "gloss": "the abyss",
+     "greek": "τὴν ἄβυσσον",
+     "rx": "αβυσσ",
+     "in_seed": true
+    },
+    {
+     "id": "sealed",
+     "gloss": "sealed",
+     "greek": "ἐσφράγισεν",
+     "rx": "εσφραγισ",
+     "in_seed": true
+    },
+    {
+     "id": "prison",
+     "gloss": "his prison",
+     "greek": "τῆς φυλακῆς",
+     "rx": "φυλακ",
+     "in_seed": true
+    }
+   ],
+   "target": "gnt:Mark 6:17",
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "seized",
+      "bound",
+      "prison"
+     ]
+    }
+   ],
+   "controls": [
+    {
+     "loc": "gnt:Luke 3:19-20",
+     "label": "Luke's form: shut up in prison"
+    },
+    {
+     "loc": "gnt:Acts 12:3-6",
+     "label": "Acts 12: Peter taken, in prison, bound"
+    },
+    {
+     "loc": "gnt:Acts 21:33",
+     "label": "Acts 21:33: laid hold, to be bound"
+    },
+    {
+     "loc": "gnt:John 18:12",
+     "label": "John 18:12: they took Jesus and bound him"
+    },
+    {
+     "loc": "gnt:Matt 27:1-2",
+     "label": "Matt 27:2: having bound him"
+    }
+   ],
+   "note": "2AA.3 d. Matt 14:3 is the same sentence and should pass in the search; it is a second target and not a control."
+  },
+  {
+   "id": "rev18.7-16→luke16.19-25",
+   "family": "Conjunctions",
+   "title": "Purple and fine linen; torment seen from afar",
+   "seed": "gnt:Rev 18:7 + Rev 18:10 + Rev 18:12 + Rev 18:16",
+   "members": [
+    {
+     "id": "luxury",
+     "gloss": "lived in luxury",
+     "greek": "ἐστρηνίασεν",
+     "rx": "εστρηνι",
+     "in_seed": true
+    },
+    {
+     "id": "torment",
+     "gloss": "torment",
+     "greek": "βασανισμόν",
+     "rx": "βασαν",
+     "in_seed": true
+    },
+    {
+     "id": "mourning",
+     "gloss": "mourning",
+     "greek": "πένθος",
+     "rx": "πενθ",
+     "in_seed": true
+    },
+    {
+     "id": "queen",
+     "gloss": "a queen",
+     "greek": "βασίλισσα",
+     "rx": "βασιλισσ",
+     "in_seed": true
+    },
+    {
+     "id": "afar",
+     "gloss": "from afar",
+     "greek": "ἀπὸ μακρόθεν",
+     "rx": "απο μακροθεν",
+     "in_seed": true
+    },
+    {
+     "id": "woe",
+     "gloss": "woe",
+     "greek": "οὐαί",
+     "rx": "\\bουαι\\b",
+     "in_seed": true
+    },
+    {
+     "id": "gold",
+     "gloss": "gold",
+     "greek": "χρυσοῦ",
+     "rx": "χρυσ",
+     "in_seed": true
+    },
+    {
+     "id": "linen",
+     "gloss": "fine linen",
+     "greek": "βυσσίνου",
+     "rx": "βυσσ",
+     "in_seed": true
+    },
+    {
+     "id": "purple",
+     "gloss": "purple",
+     "greek": "πορφύρας",
+     "rx": "πορφυρ",
+     "in_seed": true
+    },
+    {
+     "id": "clothed",
+     "gloss": "clothed",
+     "greek": "περιβεβλημένη",
+     "rx": "περιβεβλημεν",
+     "in_seed": true
+    },
+    {
+     "id": "wore",
+     "gloss": "used to wear",
+     "greek": "ἐνεδιδύσκετο",
+     "rx": "ενεδιδυσκ",
+     "in_seed": false
+    }
+   ],
+   "unordered": true,
+   "target": "gnt:Luke 16:19-25",
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "torment",
+      "afar",
+      "linen",
+      "purple",
+      "clothed"
+     ]
+    },
+    {
+     "op": "SUBSTITUTE",
+     "old": "clothed",
+     "new": "wore"
+    }
+   ],
+   "controls": [
+    {
+     "loc": "lxx:Εσθηρ 8:15",
+     "label": "Septuagint, Esth 8:15: Mordecai in fine linen and purple"
+    },
+    {
+     "loc": "gnt:Mark 15:16-20",
+     "label": "Mark 15: the purple"
+    },
+    {
+     "loc": "gnt:Luke 23:48-49",
+     "label": "Luke 23:49: stood afar"
+    },
+    {
+     "loc": "gnt:Jas 5:1-5",
+     "label": "James 5: the rich in luxury"
+    }
+   ],
+   "note": "2Z.3. The one who looks is exchanged and no operator states it."
+  },
+  {
+   "id": "rev3.17-18→john9.1-41",
+   "family": "Conjunctions",
+   "title": "You say, and are blind; the eyes anointed to see",
+   "seed": "gnt:Rev 3:17-18",
+   "members": [
+    {
+     "id": "yousay",
+     "gloss": "you say that",
+     "greek": "λέγεις ὅτι",
+     "rx": "λεγε(ισ|τε) οτι",
+     "in_seed": true
+    },
+    {
+     "id": "rich",
+     "gloss": "rich",
+     "greek": "πλούσιος",
+     "rx": "πλουσι|πεπλουτ",
+     "in_seed": true
+    },
+    {
+     "id": "need",
+     "gloss": "need",
+     "greek": "χρείαν",
+     "rx": "χρεια",
+     "in_seed": true
+    },
+    {
+     "id": "notknow",
+     "gloss": "you do not know",
+     "greek": "οὐκ οἶδας",
+     "rx": "ουκ οιδα",
+     "in_seed": true
+    },
+    {
+     "id": "poor",
+     "gloss": "poor",
+     "greek": "πτωχός",
+     "rx": "πτωχ",
+     "in_seed": true
+    },
+    {
+     "id": "blind",
+     "gloss": "blind",
+     "greek": "τυφλός",
+     "rx": "τυφλ",
+     "in_seed": true
+    },
+    {
+     "id": "naked",
+     "gloss": "naked",
+     "greek": "γυμνός",
+     "rx": "γυμν",
+     "in_seed": true
+    },
+    {
+     "id": "buy",
+     "gloss": "to buy",
+     "greek": "ἀγοράσαι",
+     "rx": "αγορασ",
+     "in_seed": true
+    },
+    {
+     "id": "gold",
+     "gloss": "gold",
+     "greek": "χρυσίον",
+     "rx": "χρυσ",
+     "in_seed": true
+    },
+    {
+     "id": "white",
+     "gloss": "white",
+     "greek": "λευκά",
+     "rx": "λευκ",
+     "in_seed": true
+    },
+    {
+     "id": "salve",
+     "gloss": "eye-salve",
+     "greek": "κολλούριον",
+     "rx": "κολλουρι",
+     "in_seed": true
+    },
+    {
+     "id": "anoint",
+     "gloss": "to anoint",
+     "greek": "ἐγχρῖσαι",
+     "rx": "(εγ|επε)χρισ",
+     "in_seed": true
+    },
+    {
+     "id": "eyes",
+     "gloss": "your eyes",
+     "greek": "τοὺς ὀφθαλμούς",
+     "rx": "οφθαλμ",
+     "in_seed": true
+    },
+    {
+     "id": "see",
+     "gloss": "that you may see",
+     "greek": "ἵνα βλέπῃς",
+     "rx": "βλεπ",
+     "in_seed": true
+    },
+    {
+     "id": "clay",
+     "gloss": "clay",
+     "greek": "πηλόν",
+     "rx": "πηλο",
+     "in_seed": false
+    }
+   ],
+   "unordered": true,
+   "target": "gnt:John 9:1-41",
+   "steps": [
+    {
+     "op": "PARTITION",
+     "keep": [
+      "yousay",
+      "notknow",
+      "blind",
+      "salve",
+      "anoint",
+      "eyes",
+      "see"
+     ]
+    },
+    {
+     "op": "SUBSTITUTE",
+     "old": "salve",
+     "new": "clay"
+    },
+    {
+     "op": "EXPAND",
+     "repeat": {
+      "blind": 5,
+      "eyes": 5,
+      "see": 3,
+      "notknow": 3
+     }
+    }
+   ],
+   "controls": [
+    {
+     "loc": "lxx:Τωβιτ 11:7-13",
+     "label": "Septuagint, Tob 11: the gall rubbed on the eyes"
+    },
+    {
+     "loc": "gnt:Mark 8:22-26",
+     "label": "Mark 8: the blind one at Bethsaida"
+    },
+    {
+     "loc": "gnt:Mark 10:46-52",
+     "label": "Mark 10: Bartimaeus"
+    },
+    {
+     "loc": "gnt:Matt 23:16-26",
+     "label": "Matt 23: blind guides"
+    },
+    {
+     "loc": "gnt:John 5:1-15",
+     "label": "John 5: the pool"
+    },
+    {
+     "loc": "lxx:Ησαιας 42:16-20",
+     "label": "Septuagint, Isa 42: the blind"
+    }
+   ],
+   "note": "2Z.3. The sixth letter and the sixth sign."
+  }
+ ]
+}

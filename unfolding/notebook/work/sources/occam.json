@@ -1,0 +1,38 @@
+{
+ "verses": 1068,
+ "classes": {
+  "MARK": 458,
+  "DOUBLE": 184,
+  "OWN": 425,
+  "?": 1
+ },
+ "A": 354,
+ "B": 544,
+ "A_pct": 33.1,
+ "B_pct": 50.9,
+ "revelation_unique": 190,
+ "A_by_class": {
+  "MARK": 28.8,
+  "DOUBLE": 40.2,
+  "OWN": 34.8
+ },
+ "B_by_class": {
+  "MARK": 41.7,
+  "DOUBLE": 63.6,
+  "OWN": 55.5
+ },
+ "unique_by_class": {
+  "MARK": 59,
+  "OWN": 88,
+  "DOUBLE": 43
+ },
+ "added_within_double_and_own": 131,
+ "residue_B_by_class": {
+  "MARK": 267,
+  "DOUBLE": 67,
+  "OWN": 189
+ },
+ "P1": true,
+ "P2": true,
+ "P3": true
+}

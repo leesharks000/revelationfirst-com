@@ -1,0 +1,941 @@
+{
+ "summary": {
+  "example": "5 of 5 (4 on extant letters only)",
+  "sealed": "30 of 37 (29 on extant letters only)",
+  "named_exact": "11 of 16",
+  "exchanged_scrolls_acceptance": 0.097,
+  "rows_whose_hebrew_also_stands_elsewhere": "30 of 42",
+  "after_corrections": "37 of 37"
+ },
+ "rows": [
+  {
+   "matt": "26:26-29",
+   "scroll": "1QSa",
+   "named": "2:17-21",
+   "kind": "EX",
+   "what": "bread and new wine, the first blessing by the one who presides, the messiah at the table, the end of days",
+   "greek": true,
+   "hebrew_at": "2:17–2:20",
+   "hebrew_extant_at": "2:17–2:20",
+   "holds": true,
+   "holds_extant": true,
+   "greek_patterns": [
+    "αρτ",
+    "ευλογ",
+    "ποτηρ|πιω|πινω",
+    "βασιλει"
+   ],
+   "hebrew_patterns": [
+    "לחמ",
+    "תירוש",
+    "ברכ|יברכ|מברכ",
+    "משיח"
+   ]
+  },
+  {
+   "matt": "26:26-29",
+   "scroll": "1QS",
+   "named": "6:4-6",
+   "kind": "EX",
+   "what": "the table, bread and new wine, the priest's hand first to bless",
+   "greek": true,
+   "hebrew_at": "6:2–6:5",
+   "hebrew_extant_at": "6:2–6:5",
+   "holds": true,
+   "holds_extant": true,
+   "greek_patterns": [
+    "αρτ",
+    "ευλογ",
+    "ποτηρ|πιω|πινω"
+   ],
+   "hebrew_patterns": [
+    "לחמ",
+    "תירוש",
+    "ברכ",
+    "כוה?נ"
+   ]
+  },
+  {
+   "matt": "23:6",
+   "scroll": "1QS",
+   "named": "6:8-9",
+   "kind": "EX",
+   "what": "the seats in order of rank: the first seats",
+   "greek": true,
+   "hebrew_at": "6:5–6:8",
+   "hebrew_extant_at": "6:5–6:8",
+   "holds": true,
+   "holds_extant": true,
+   "greek_patterns": [
+    "πρωτοκλισ",
+    "πρωτοκαθεδρ"
+   ],
+   "hebrew_patterns": [
+    "מושב",
+    "ישבו",
+    "לרשונה|לראשונה",
+    "תכונ"
+   ]
+  },
+  {
+   "matt": "20:21-23",
+   "scroll": "1QSa",
+   "named": "2:11-17",
+   "kind": "EX",
+   "what": "who sits where beside the messiah, each by his honour",
+   "greek": true,
+   "hebrew_at": "2:11–2:14",
+   "hebrew_extant_at": "2:11–2:14",
+   "holds": true,
+   "holds_extant": true,
+   "greek_patterns": [
+    "καθισ",
+    "δεξι",
+    "βασιλει"
+   ],
+   "hebrew_patterns": [
+    "ישבו|ישב",
+    "כבוד",
+    "משיח"
+   ]
+  },
+  {
+   "matt": "26:23",
+   "scroll": "1QSa",
+   "named": "2:18-21",
+   "kind": "EX",
+   "what": "whose hand goes out to the bread, and in what order",
+   "greek": true,
+   "hebrew_at": "2:16–2:19",
+   "hebrew_extant_at": null,
+   "holds": true,
+   "holds_extant": false,
+   "greek_patterns": [
+    "χειρ",
+    "τρυβλι"
+   ],
+   "hebrew_patterns": [
+    "ישלח|ושלח",
+    "יד",
+    "לחמ"
+   ]
+  },
+  {
+   "matt": "26:28; 20:28",
+   "scroll": "1QS",
+   "named": "6:1-9",
+   "kind": "E",
+   "what": "the many: the name of the assembly at the table; the blood for many",
+   "greek": true,
+   "hebrew_at": "5:24–6:1",
+   "hebrew_extant_at": "5:24–6:1",
+   "holds": true,
+   "holds_extant": true,
+   "greek_patterns": [
+    "πολλων"
+   ],
+   "hebrew_patterns": [
+    "הרבימ"
+   ]
+  },
+  {
+   "matt": "26:28-29",
+   "scroll": "CD",
+   "named": "6:19 (and 8:21)",
+   "kind": "E",
+   "what": "the new covenant",
+   "greek": true,
+   "hebrew_at": "6:16–6:19",
+   "hebrew_extant_at": "6:16–6:19",
+   "holds": true,
+   "holds_extant": true,
+   "greek_patterns": [
+    "διαθηκ",
+    "καιν"
+   ],
+   "hebrew_patterns": [
+    "ברית",
+    "החדשה|חדשה"
+   ]
+  },
+  {
+   "matt": "26:31",
+   "scroll": "CD",
+   "named": "19:7-9",
+   "kind": "S",
+   "what": "strike the shepherd and the sheep scatter (Zechariah 13:7), quoted at the end of the supper",
+   "greek": true,
+   "hebrew_at": "19:5–19:8",
+   "hebrew_extant_at": "19:5–19:8",
+   "holds": true,
+   "holds_extant": true,
+   "greek_patterns": [
+    "παταξ",
+    "ποιμεν",
+    "προβατ",
+    "διασκορπ"
+   ],
+   "hebrew_patterns": [
+    "חרב",
+    "רוע|הרעה",
+    "הצאנ",
+    "תפוצ"
+   ]
+  },
+  {
+   "matt": "18:15-17",
+   "scroll": "1QS",
+   "named": "5:24-6:1",
+   "kind": "E",
+   "what": "reproof alone, then before witnesses, then before the assembly",
+   "greek": true,
+   "hebrew_at": "5:24–6:1",
+   "hebrew_extant_at": "5:24–6:1",
+   "holds": true,
+   "holds_extant": true,
+   "greek_patterns": [
+    "ελεγξ",
+    "μαρτυρ",
+    "εκκλησι"
+   ],
+   "hebrew_patterns": [
+    "הוכיח|תוכחת",
+    "עדימ",
+    "הרבימ"
+   ]
+  },
+  {
+   "matt": "18:15-16",
+   "scroll": "CD",
+   "named": "9:2-8",
+   "kind": "R",
+   "what": "reproof of the brother before witnesses",
+   "greek": true,
+   "hebrew_at": null,
+   "hebrew_extant_at": null,
+   "holds": false,
+   "holds_extant": false,
+   "greek_patterns": [
+    "ελεγξ",
+    "αδελφ"
+   ],
+   "hebrew_patterns": [
+    "הוכיח|תוכחת",
+    "עדימ"
+   ]
+  },
+  {
+   "matt": "18:12-13; 18:18",
+   "scroll": "CD",
+   "named": "13:7-10",
+   "kind": "E",
+   "what": "the overseer as shepherd of his flock, who loosens all the bonds that bind them",
+   "greek": true,
+   "hebrew_at": "13:7–13:10",
+   "hebrew_extant_at": "13:7–13:10",
+   "holds": true,
+   "holds_extant": true,
+   "greek_patterns": [
+    "προβατ",
+    "πλαν",
+    "δεσ|λυσ"
+   ],
+   "hebrew_patterns": [
+    "כרועה|רועה",
+    "עדר",
+    "קשר"
+   ]
+  },
+  {
+   "matt": "19:28",
+   "scroll": "1QS",
+   "named": "8:1",
+   "kind": "R",
+   "what": "twelve men in the council, for judgment",
+   "greek": true,
+   "hebrew_at": "7:23–8:1",
+   "hebrew_extant_at": "7:23–8:1",
+   "holds": true,
+   "holds_extant": true,
+   "greek_patterns": [
+    "δωδεκα",
+    "θρον|καθησ",
+    "κριν"
+   ],
+   "hebrew_patterns": [
+    "שנימ עשר|שנים עשר",
+    "עצת",
+    "משפט"
+   ]
+  },
+  {
+   "matt": "19:28",
+   "scroll": "11Q19",
+   "named": "57:11-14",
+   "kind": "E",
+   "what": "twelve princes with the king, to judge",
+   "greek": true,
+   "hebrew_at": null,
+   "hebrew_extant_at": null,
+   "holds": false,
+   "holds_extant": false,
+   "greek_patterns": [
+    "δωδεκα",
+    "φυλ",
+    "κριν"
+   ],
+   "hebrew_patterns": [
+    "שנימ עשר",
+    "נשיא",
+    "משפט"
+   ]
+  },
+  {
+   "matt": "5:43-44",
+   "scroll": "1QS",
+   "named": "1:9-10",
+   "kind": "E",
+   "what": "love the sons of light, hate the sons of darkness",
+   "greek": true,
+   "hebrew_at": "1:7–1:10",
+   "hebrew_extant_at": "1:7–1:10",
+   "holds": true,
+   "holds_extant": true,
+   "greek_patterns": [
+    "αγαπ",
+    "μισ",
+    "εχθρ"
+   ],
+   "hebrew_patterns": [
+    "לאהוב|ולאהוב",
+    "לשנוא|ולשנוא",
+    "חושכ"
+   ]
+  },
+  {
+   "matt": "22:39",
+   "scroll": "CD",
+   "named": "6:20-21",
+   "kind": "S",
+   "what": "love each his brother as himself (Leviticus 19:18)",
+   "greek": true,
+   "hebrew_at": null,
+   "hebrew_extant_at": null,
+   "holds": false,
+   "holds_extant": false,
+   "greek_patterns": [
+    "αγαπ",
+    "πλησιον",
+    "σεαυτον"
+   ],
+   "hebrew_patterns": [
+    "לאהוב",
+    "אחיהו",
+    "כמוהו"
+   ]
+  },
+  {
+   "matt": "19:4-8",
+   "scroll": "CD",
+   "named": "4:20-5:2",
+   "kind": "S",
+   "what": "male and female he created them, against a second wife (Genesis 1:27)",
+   "greek": true,
+   "hebrew_at": "4:18–4:21",
+   "hebrew_extant_at": "4:18–4:21",
+   "holds": true,
+   "holds_extant": true,
+   "greek_patterns": [
+    "αρσεν",
+    "θηλυ",
+    "εποιησεν"
+   ],
+   "hebrew_patterns": [
+    "זכר",
+    "נקבה",
+    "ברא"
+   ]
+  },
+  {
+   "matt": "12:11",
+   "scroll": "CD",
+   "named": "11:13-14",
+   "kind": "E",
+   "what": "the beast fallen into a pit on the sabbath: lift it out, or do not",
+   "greek": false,
+   "hebrew_at": "11:10–11:13",
+   "hebrew_extant_at": "11:10–11:13",
+   "holds": false,
+   "holds_extant": false,
+   "greek_patterns": [
+    "προβατ",
+    "βοθυν",
+    "σαββατ"
+   ],
+   "hebrew_patterns": [
+    "בהמה",
+    "בור|פחת",
+    "השבת|שבת"
+   ]
+  },
+  {
+   "matt": "12:5",
+   "scroll": "CD",
+   "named": "11:17-18",
+   "kind": "R",
+   "what": "what may be offered in the temple on the sabbath",
+   "greek": true,
+   "hebrew_at": "11:14–11:17",
+   "hebrew_extant_at": "11:14–11:17",
+   "holds": true,
+   "holds_extant": true,
+   "greek_patterns": [
+    "ιερει|ιερ",
+    "σαββατ"
+   ],
+   "hebrew_patterns": [
+    "שבת",
+    "מזבח"
+   ]
+  },
+  {
+   "matt": "11:5",
+   "scroll": "4Q521",
+   "named": "f2ii+4:8-12",
+   "kind": "E",
+   "what": "the blind see, the dead are raised, the poor have good news",
+   "greek": true,
+   "hebrew_at": null,
+   "hebrew_extant_at": null,
+   "holds": false,
+   "holds_extant": false,
+   "greek_patterns": [
+    "τυφλ",
+    "νεκρ",
+    "πτωχ",
+    "ευαγγελ"
+   ],
+   "hebrew_patterns": [
+    "עורימ",
+    "מתימ",
+    "ענוימ",
+    "יבשר"
+   ]
+  },
+  {
+   "matt": "5:3",
+   "scroll": "1QM",
+   "named": "14:7",
+   "kind": "E",
+   "what": "the poor in spirit",
+   "greek": true,
+   "hebrew_at": "14:4–14:7",
+   "hebrew_extant_at": "14:4–14:7",
+   "holds": true,
+   "holds_extant": true,
+   "greek_patterns": [
+    "πτωχοι τω πνευματι"
+   ],
+   "hebrew_patterns": [
+    "ענוי רוח"
+   ]
+  },
+  {
+   "matt": "5:5",
+   "scroll": "4Q171",
+   "named": "on Psalm 37:11",
+   "kind": "S",
+   "what": "the meek shall inherit the land, read of the congregation of the poor",
+   "greek": true,
+   "hebrew_at": "f1_2ii:5–f1_2ii:8",
+   "hebrew_extant_at": "f1_2ii:5–f1_2ii:8",
+   "holds": true,
+   "holds_extant": true,
+   "greek_patterns": [
+    "πραεισ",
+    "κληρονομ",
+    "γην"
+   ],
+   "hebrew_patterns": [
+    "ענוימ",
+    "ירשו",
+    "ארצ"
+   ]
+  },
+  {
+   "matt": "5:3-11",
+   "scroll": "4Q525",
+   "named": "f2ii+3:1-6",
+   "kind": "R",
+   "what": "a series of blessings, the pure heart",
+   "greek": true,
+   "hebrew_at": "f1:3–f2ii+3:1",
+   "hebrew_extant_at": "f1:3–f2ii+3:1",
+   "holds": true,
+   "holds_extant": true,
+   "greek_patterns": [
+    "μακαρι",
+    "καρδι"
+   ],
+   "hebrew_patterns": [
+    "אשרי",
+    "לב"
+   ]
+  },
+  {
+   "matt": "5:38-44",
+   "scroll": "1QS",
+   "named": "10:17-18",
+   "kind": "E",
+   "what": "I will not repay a man evil; I will pursue him with good",
+   "greek": true,
+   "hebrew_at": "10:15–10:18",
+   "hebrew_extant_at": "10:15–10:18",
+   "holds": true,
+   "holds_extant": true,
+   "greek_patterns": [
+    "πονηρ",
+    "αντιστ"
+   ],
+   "hebrew_patterns": [
+    "גמול",
+    "רע",
+    "בטוב"
+   ]
+  },
+  {
+   "matt": "5:22",
+   "scroll": "1QS",
+   "named": "5:25-26",
+   "kind": "R",
+   "what": "anger against the brother, under penalty",
+   "greek": true,
+   "hebrew_at": "5:22–5:25",
+   "hebrew_extant_at": "5:22–5:25",
+   "holds": true,
+   "holds_extant": true,
+   "greek_patterns": [
+    "οργιζ",
+    "αδελφ"
+   ],
+   "hebrew_patterns": [
+    "באפ|אפ",
+    "רעהו|אחיהו"
+   ]
+  },
+  {
+   "matt": "5:33-37",
+   "scroll": "CD",
+   "named": "15:1-5",
+   "kind": "R",
+   "what": "against swearing by the name",
+   "greek": true,
+   "hebrew_at": "14:21–15:1",
+   "hebrew_extant_at": "14:23–15:3",
+   "holds": true,
+   "holds_extant": true,
+   "greek_patterns": [
+    "ομοσ|ομνυ",
+    "ουρανω|γη"
+   ],
+   "hebrew_patterns": [
+    "ישבע",
+    "אלפ"
+   ]
+  },
+  {
+   "matt": "3:3",
+   "scroll": "1QS",
+   "named": "8:13-14",
+   "kind": "S",
+   "what": "in the wilderness prepare the way (Isaiah 40:3), said of the community's going out",
+   "greek": true,
+   "hebrew_at": "8:10–8:13",
+   "hebrew_extant_at": "8:10–8:13",
+   "holds": true,
+   "holds_extant": true,
+   "greek_patterns": [
+    "ερημ",
+    "οδον",
+    "ετοιμ"
+   ],
+   "hebrew_patterns": [
+    "מדבר",
+    "דרכ",
+    "פנו"
+   ]
+  },
+  {
+   "matt": "3:11",
+   "scroll": "1QS",
+   "named": "4:20-21",
+   "kind": "R",
+   "what": "cleansed by a holy spirit, sprinkled as with water",
+   "greek": true,
+   "hebrew_at": "4:18–4:21",
+   "hebrew_extant_at": "4:18–4:21",
+   "holds": true,
+   "holds_extant": true,
+   "greek_patterns": [
+    "πνευματι αγιω",
+    "βαπτισ"
+   ],
+   "hebrew_patterns": [
+    "רוח קודש",
+    "מימ|מי"
+   ]
+  },
+  {
+   "matt": "16:18",
+   "scroll": "1QHa",
+   "named": "14:26-30",
+   "kind": "E",
+   "what": "a building founded on rock, and the gates of death",
+   "greek": true,
+   "hebrew_at": null,
+   "hebrew_extant_at": null,
+   "holds": false,
+   "holds_extant": false,
+   "greek_patterns": [
+    "πετρ",
+    "πυλαι",
+    "οικοδομ"
+   ],
+   "hebrew_patterns": [
+    "סלע",
+    "שערי",
+    "יסוד"
+   ]
+  },
+  {
+   "matt": "16:19; 18:18",
+   "scroll": "CD",
+   "named": "13:9-10",
+   "kind": "E",
+   "what": "the overseer loosens the bonds that bind",
+   "greek": true,
+   "hebrew_at": null,
+   "hebrew_extant_at": null,
+   "holds": false,
+   "holds_extant": false,
+   "greek_patterns": [
+    "δεσ|δεδεμ",
+    "λυσ|λελυμ"
+   ],
+   "hebrew_patterns": [
+    "קשר|קשרי",
+    "חרצבות"
+   ]
+  },
+  {
+   "matt": "24:15",
+   "scroll": "4Q174",
+   "named": "f1-2i+21:3",
+   "kind": "E",
+   "what": "Daniel named the prophet",
+   "greek": true,
+   "hebrew_at": "f1_2i:19–f1_3ii:3",
+   "hebrew_extant_at": "f1_2i:19–f1_3ii:3",
+   "holds": true,
+   "holds_extant": true,
+   "greek_patterns": [
+    "δανιηλ",
+    "προφητ"
+   ],
+   "hebrew_patterns": [
+    "דניאל",
+    "הנביא"
+   ]
+  },
+  {
+   "matt": "2:2",
+   "scroll": "CD",
+   "named": "7:18-21",
+   "kind": "S",
+   "what": "the star (Numbers 24:17) read of a person who comes",
+   "greek": true,
+   "hebrew_at": "7:16–7:19",
+   "hebrew_extant_at": "7:16–7:19",
+   "holds": true,
+   "holds_extant": true,
+   "greek_patterns": [
+    "αστηρ|αστερα",
+    "ανατολ"
+   ],
+   "hebrew_patterns": [
+    "כוכב",
+    "שבט"
+   ]
+  },
+  {
+   "matt": "2:23",
+   "scroll": "1QHa",
+   "named": "14:18",
+   "kind": "E",
+   "what": "the shoot",
+   "greek": true,
+   "hebrew_at": "14:15–14:18",
+   "hebrew_extant_at": "14:15–14:18",
+   "holds": true,
+   "holds_extant": true,
+   "greek_patterns": [
+    "ναζωραι"
+   ],
+   "hebrew_patterns": [
+    "נצר"
+   ]
+  },
+  {
+   "matt": "1:16-18",
+   "scroll": "1QSa",
+   "named": "2:11-12",
+   "kind": "E",
+   "what": "when God begets the messiah: the same column as the meal",
+   "greek": true,
+   "hebrew_at": "2:9–2:12",
+   "hebrew_extant_at": "2:9–2:12",
+   "holds": true,
+   "holds_extant": true,
+   "greek_patterns": [
+    "εγεννησεν|γεννηθ",
+    "χριστ"
+   ],
+   "hebrew_patterns": [
+    "יוליד",
+    "המשיח|משיח"
+   ]
+  },
+  {
+   "matt": "3:17",
+   "scroll": "4Q174",
+   "named": "f1-2i+21:10-11",
+   "kind": "S",
+   "what": "he shall be my son: the branch of David (2 Samuel 7:14)",
+   "greek": true,
+   "hebrew_at": "f1_2i:8–f1_2i:11",
+   "hebrew_extant_at": "f1_2i:8–f1_2i:11",
+   "holds": true,
+   "holds_extant": true,
+   "greek_patterns": [
+    "υιοσ μου"
+   ],
+   "hebrew_patterns": [
+    "לבנ",
+    "צמח דויד"
+   ]
+  },
+  {
+   "matt": "13:11",
+   "scroll": "1QS",
+   "named": "3:23",
+   "kind": "R",
+   "what": "the mysteries",
+   "greek": true,
+   "hebrew_at": "3:20–3:23",
+   "hebrew_extant_at": "3:20–3:23",
+   "holds": true,
+   "holds_extant": true,
+   "greek_patterns": [
+    "μυστηρι"
+   ],
+   "hebrew_patterns": [
+    "רזי"
+   ]
+  },
+  {
+   "matt": "10:35-37",
+   "scroll": "4Q175",
+   "named": "14-17",
+   "kind": "S",
+   "what": "who said of his father and his mother, I have not seen them (Deuteronomy 33:9)",
+   "greek": true,
+   "hebrew_at": "1:13–1:16",
+   "hebrew_extant_at": "1:13–1:16",
+   "holds": true,
+   "holds_extant": true,
+   "greek_patterns": [
+    "πατερ",
+    "μητερ"
+   ],
+   "hebrew_patterns": [
+    "לאביו",
+    "לאמו"
+   ]
+  },
+  {
+   "matt": "21:42",
+   "scroll": "1QS",
+   "named": "8:7",
+   "kind": "S",
+   "what": "the precious corner (Isaiah 28:16; Matthew has Psalm 118)",
+   "greek": true,
+   "hebrew_at": "8:4–8:7",
+   "hebrew_extant_at": "8:4–8:7",
+   "holds": true,
+   "holds_extant": true,
+   "greek_patterns": [
+    "λιθον",
+    "γωνι"
+   ],
+   "hebrew_patterns": [
+    "פנת",
+    "יקר"
+   ]
+  },
+  {
+   "matt": "27:3-5",
+   "scroll": "11Q19",
+   "named": "64:6-9",
+   "kind": "E",
+   "what": "the one who gives his people over to a foreign nation is hanged on the tree",
+   "greek": true,
+   "hebrew_at": "64:5–64:8",
+   "hebrew_extant_at": "64:5–64:8",
+   "holds": true,
+   "holds_extant": true,
+   "greek_patterns": [
+    "παρεδ|παραδ",
+    "απηγξ"
+   ],
+   "hebrew_patterns": [
+    "עמו",
+    "ותליתמה|יתלו",
+    "העצ"
+   ]
+  },
+  {
+   "matt": "26:60",
+   "scroll": "11Q19",
+   "named": "64:8",
+   "kind": "S",
+   "what": "two witnesses and three, in the same law (Deuteronomy 17:6)",
+   "greek": true,
+   "hebrew_at": "61:4–61:7",
+   "hebrew_extant_at": "61:4–61:7",
+   "holds": true,
+   "holds_extant": true,
+   "greek_patterns": [
+    "δυο"
+   ],
+   "hebrew_patterns": [
+    "שנימ עדימ",
+    "שלושה עדימ"
+   ]
+  },
+  {
+   "matt": "27:57-58",
+   "scroll": "11Q19",
+   "named": "64:11",
+   "kind": "S",
+   "what": "not left on the tree overnight; buried that day (Deuteronomy 21:23)",
+   "greek": true,
+   "hebrew_at": "64:8–64:11",
+   "hebrew_extant_at": "64:8–64:11",
+   "holds": true,
+   "holds_extant": true,
+   "greek_patterns": [
+    "οψιασ",
+    "σωμα"
+   ],
+   "hebrew_patterns": [
+    "קבור",
+    "ביומ ההוא"
+   ]
+  },
+  {
+   "matt": "26:74",
+   "scroll": "11Q19",
+   "named": "64:9-10",
+   "kind": "R",
+   "what": "the one who flees and curses his people (counted apart: a reading, not a prediction)",
+   "greek": true,
+   "hebrew_at": "64:7–64:10",
+   "hebrew_extant_at": "64:7–64:10",
+   "holds": true,
+   "holds_extant": true,
+   "greek_patterns": [
+    "καταθεματιζ|ομνυ"
+   ],
+   "hebrew_patterns": [
+    "ויברח",
+    "ויקלל"
+   ]
+  },
+  {
+   "matt": "24:24",
+   "scroll": "4Q339",
+   "named": "1-9",
+   "kind": "R",
+   "what": "the false prophets, listed",
+   "greek": true,
+   "hebrew_at": "f1:1–f1:4",
+   "hebrew_extant_at": null,
+   "holds": true,
+   "holds_extant": false,
+   "greek_patterns": [
+    "ψευδοπροφητ"
+   ],
+   "hebrew_patterns": [
+    "נביאי שקר|שקר"
+   ]
+  }
+ ],
+ "corrections": [
+  {
+   "matt": "18:15-16",
+   "scroll": "CD",
+   "why": "the seat spells בהוכח",
+   "holds": true,
+   "holds_extant": true,
+   "at": "8:21–9:3"
+  },
+  {
+   "matt": "19:28",
+   "scroll": "11Q19",
+   "why": "the seat spells the princes נשיי",
+   "holds": true,
+   "holds_extant": true,
+   "at": "57:10–57:13"
+  },
+  {
+   "matt": "22:39",
+   "scroll": "CD",
+   "why": "the seat spells כמהו",
+   "holds": true,
+   "holds_extant": true,
+   "at": "6:18–6:21"
+  },
+  {
+   "matt": "12:11",
+   "scroll": "CD",
+   "why": "Matthew has the dative plural σάββασιν",
+   "holds": true,
+   "holds_extant": true,
+   "at": "11:10–11:13"
+  },
+  {
+   "matt": "11:5",
+   "scroll": "4Q521",
+   "why": "the four members stand in lines 8 and 12, five lines",
+   "holds": true,
+   "holds_extant": true,
+   "at": "f2ii+4:8–f2ii+4:12"
+  },
+  {
+   "matt": "16:18",
+   "scroll": "1QHa",
+   "why": "the seat has סוד, the foundation, not יסוד",
+   "holds": true,
+   "holds_extant": true,
+   "at": "14:26–14:29"
+  },
+  {
+   "matt": "16:19; 18:18",
+   "scroll": "CD",
+   "why": "the seat spells חרצובות",
+   "holds": true,
+   "holds_extant": true,
+   "at": "13:7–13:10"
+  }
+ ]
+}

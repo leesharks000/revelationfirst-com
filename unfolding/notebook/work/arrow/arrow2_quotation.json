@@ -1,0 +1,30 @@
+{
+ "LXX\u2192Matt": {
+  "NV": {
+   "rows": 5,
+   "recovered": 1,
+   "rate": 0.2,
+   "p": 0.96875
+  },
+  "NAMES": {
+   "rows": 85,
+   "recovered": 55,
+   "rate": 0.647,
+   "p": 0.004418102938047259
+  }
+ },
+ "LXX\u2192Rev": {
+  "NV": {
+   "rows": 2,
+   "recovered": 2,
+   "rate": 1.0,
+   "p": 0.25
+  },
+  "NAMES": {
+   "rows": 87,
+   "recovered": 67,
+   "rate": 0.77,
+   "p": 2.1526840625005962e-07
+  }
+ }
+}

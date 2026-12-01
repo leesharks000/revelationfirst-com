@@ -1,0 +1,923 @@
+{
+ "features": [
+  {
+   "id": "W1",
+   "member": "A presiding figure takes bread, blesses or gives thanks over it, breaks it and gives it out; the gathered company eats (and, at the last meal, a cup is taken with thanksgiving and given to all to drink)",
+   "matthew": "14:19; 15:36; 26:26-27"
+  },
+  {
+   "id": "W2",
+   "member": "The food/cup of the meal is identified with the presider's own body and blood: covenant blood poured out for many, for remission of sins - the meal as covenant/sacrificial act",
+   "matthew": "26:26-28; cf. 20:28"
+  },
+  {
+   "id": "W3",
+   "member": "The meal points forward to an eschatological banquet: eating/drinking anew in the coming kingdom, reclining with the patriarchs, a royal wedding feast, the bridegroom's feast",
+   "matthew": "26:29; 8:11; 22:1-10; 25:10; 9:15"
+  },
+  {
+   "id": "W4",
+   "member": "Admission to the table is reversed or contested: the expected/invited guests (sons of the kingdom) are excluded or refuse, outsiders (from east and west, from the roads, bad and good, Gentile 'dogs' under the table) are brought in; one unfit guest is cast out",
+   "matthew": "8:11-12; 22:3-14; 15:26-27; 21:31; 25:10-12"
+  },
+  {
+   "id": "W5",
+   "member": "Table fellowship with the impure/marginal (tax collectors and sinners) is criticised by purity-keepers and defended by the presider",
+   "matthew": "9:10-13; 11:19"
+  },
+  {
+   "id": "W6",
+   "member": "Purity and permission rules about food are stated and contested or overruled: handwashing before bread, what enters the mouth, Sabbath eating, holy bread lawful only to priests, cleansing the cup",
+   "matthew": "15:1-20; 12:1-8; 23:25-26"
+  },
+  {
+   "id": "W7",
+   "member": "Rank and order of seats/places: the first couch at dinners and chief seats are coveted and condemned; requests for places at right and left are refused; the greatest must become servant; first/last reversed",
+   "matthew": "23:6-12; 20:20-28; 18:1-4; 19:30; 20:16"
+  },
+  {
+   "id": "W8",
+   "member": "Enthronement: the Son of Man sits on a throne of glory / at the right hand (Ps 110 'sit at my right'), and his followers will sit on twelve thrones judging the tribes",
+   "matthew": "19:28; 25:31; 22:44; 26:64; 20:21-23"
+  },
+  {
+   "id": "W9",
+   "member": "Serving food as the measure: the servant (diakonos) role, the faithful slave who gives food in season vs the one who eats and drinks with drunkards, feeding the hungry least = feeding the king; women/angels serve",
+   "matthew": "20:26-28; 23:11; 24:45-49; 25:35-45; 8:15; 27:55; 4:11"
+  },
+  {
+   "id": "W10",
+   "member": "The table company is the Twelve; a betrayer is among those dipping in the same dish; disciples act as intermediaries distributing to the crowd",
+   "matthew": "26:20-25; 14:19; 15:36"
+  },
+  {
+   "id": "W11",
+   "member": "Feast calendar: the meal is prepared as Passover on the first day of unleavened bread, at evening, closed with hymn-singing",
+   "matthew": "26:2, 26:17-20, 26:30"
+  },
+  {
+   "id": "W12",
+   "member": "Fasting/abstaining versus feasting and the cup of suffering: no fasting while the bridegroom is present; John neither eating nor drinking vs the Son of Man eating and drinking; vow not to drink the vine's fruit until the kingdom; 'can you drink my cup'",
+   "matthew": "9:14-15; 11:18-19; 26:29; 20:22-23; 26:39,42"
+  }
+ ],
+ "candidates": {
+  "C01": {
+   "score": 5,
+   "members": {
+    "W1": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W2": {
+     "present": 1,
+     "words": "σφάξουσιν αὐτὸ ... λήμψονται ἀπὸ τοῦ αἵματος ... ὄψομαι τὸ αἷμα (12:6-7,13)",
+     "note": "relational: sacrificial meal whose blood protects; animal victim, not presider's body; not covenant"
+    },
+    "W3": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W4": {
+     "present": 1,
+     "words": "ἕκαστος πρόβατον κατ’ οἴκους πατριῶν ... συλλήμψεται ... τὸν γείτονα (12:3-4)",
+     "note": "relational: admission by household/neighbour, not contested"
+    },
+    "W5": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W6": {
+     "present": 1,
+     "words": "οὐκ ἔδεσθε ... ὠμὸν οὐδὲ ἡψημένον ... ἄζυμα ἐπὶ πικρίδων (12:8-10)",
+     "note": "relational: food rules stated and kept, not overruled"
+    },
+    "W7": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W8": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W9": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W10": {
+     "present": 1,
+     "words": "κατὰ ἀριθμὸν ψυχῶν ... συναριθμήσεται (12:4)",
+     "note": "relational: company fixed by count; no Twelve, no betrayer"
+    },
+    "W11": {
+     "present": 1,
+     "words": "πάσχα ἐστὶν Κυρίῳ ... τῇ τεσσαρεσκαιδεκάτῃ ... πρὸς ἑσπέραν ... ἑορτάσετε (12:6,11,14)",
+     "note": "Passover at evening, feast as memorial"
+    },
+    "W12": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    }
+   }
+  },
+  "C02": {
+   "score": 5,
+   "members": {
+    "W1": {
+     "present": 1,
+     "words": "הכוהן ישלח ידו לרשונה להברך בראשית הלחם והתירוש (1QS 6:4-6); [הוא מ]ברך את רשית הלחם (1QSa 2:19)",
+     "note": "1QS extant; 1QSa partly restored. Presider is the priest, not the messiah"
+    },
+    "W2": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W3": {
+     "present": 1,
+     "words": "באחרית הימים (1QSa 1:1); משיח ישראל ידיו בלחם (1QSa 2:20)",
+     "note": "extant letters for both phrases; future messianic meal"
+    },
+    "W4": {
+     "present": 1,
+     "words": "אנשי השם [קריאי] מועד לעצת היחד (1QSa 2:11,13)",
+     "note": "relational: company of the summoned/renowned; 'called' (קריאי) is restored; kept, not reversed"
+    },
+    "W5": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W6": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W7": {
+     "present": 1,
+     "words": "איש כתכונו ישבו (1QS 6:4); הכוהנים ישבו לרשונה והזקנים בשנית (6:8); איש לפי כבודו (1QSa 2:14,16,21)",
+     "note": "extant; rank kept and enforced, including priest before messiah (2:19-20)"
+    },
+    "W8": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W9": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W10": {
+     "present": 1,
+     "words": "עשרה אנשים ... אל ימש מאתם איש כוהן (1QS 6:3-4); עד עשרה אנש[ים] (1QSa 2:22)",
+     "note": "relational: quorum of ten with a priest; 1QS extant; no betrayer"
+    },
+    "W11": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W12": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    }
+   }
+  },
+  "C03": {
+   "score": 6,
+   "members": {
+    "W1": {
+     "present": 1,
+     "words": "προσεύχονται τῷ θεῷ θυμήρη γενέσθαι ... τὴν εὐωχίαν (66)",
+     "note": "relational: collective prayer over the feast; the president (πρόεδρος) expounds scripture, does not bless or break bread"
+    },
+    "W2": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W3": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W4": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W5": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W6": {
+     "present": 1,
+     "words": "ἄζυμοι μὲν οἱ ἄρτοι ... τῇ κρατίστῃ τῶν ἱερέων ἀπονεμηθῆναι ... ἀπέχεσθαι δὲ τῶν αὐτῶν (81-82); τράπεζα καθαρὰ τῶν ἐναίμων (73)",
+     "note": "relational: holy unleavened bread reserved to priests, rule kept (others abstain) - Matthew 12:4 overrides the same rule"
+    },
+    "W7": {
+     "present": 1,
+     "words": "οἱ πρεσβύτεροι κατακλίνονται ταῖς εἰσκρίσεσιν ἀκολουθοῦντες (67); χωρὶς ... ἐπὶ δεξιά ... ἐπ’ εὐώνυμα (69); ἐν αἷς ἐδήλωσα τάξεσι (75)",
+     "note": "relational: ranked reclining by seniority in philosophy, men right, women left"
+    },
+    "W8": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W9": {
+     "present": 1,
+     "words": "διακονοῦνται δὲ οὐχ ὑπ’ ἀνδραπόδων ... ἐλεύθεροι δὲ ὑπηρετοῦσι (70-72); τοὺς διακόνους (75)",
+     "note": "service by free young men as sons; service honoured"
+    },
+    "W10": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W11": {
+     "present": 1,
+     "words": "δι’ ἑπτὰ ἑβδομάδων ... προέορτος μεγίστης ἑορτῆς ... πεντηκοντάς (65); μίμημα ... κατὰ τὴν ἐρυθρὰν θάλασσαν (85-87); παννυχίδα (83)",
+     "note": "relational: Pentecost eve, not Passover; the Exodus sea-crossing hymned at night"
+    },
+    "W12": {
+     "present": 1,
+     "words": "οἶνος ... οὐκ εἰσκομίζεται, ἀλλὰ ... ὕδωρ (73); νηφάλια (74); μεθυσθέντες ... τὴν καλὴν ταύτην μέθην (89)",
+     "note": "relational: abstention from wine, 'sober drunkenness'; feasting vs abstaining set against Greek symposia (40-63)"
+    }
+   }
+  },
+  "C04": {
+   "score": 6,
+   "members": {
+    "W1": {
+     "present": 1,
+     "words": "λαβὼν ἄρτον εὐλογήσας ἔκλασεν καὶ ἔδωκεν ... λαβὼν ποτήριον εὐχαριστήσας ἔδωκεν ... ἔπιον ἐξ αὐτοῦ πάντες (14:22-23)",
+     "note": "near-identical"
+    },
+    "W2": {
+     "present": 1,
+     "words": "τοῦτό ἐστιν τὸ σῶμά μου ... τὸ αἷμά μου τῆς διαθήκης τὸ ἐκχυννόμενον ὑπὲρ πολλῶν (14:22,24)",
+     "note": "lacks 'for remission of sins'"
+    },
+    "W3": {
+     "present": 1,
+     "words": "ὅταν αὐτὸ πίνω καινὸν ἐν τῇ βασιλείᾳ τοῦ Θεοῦ (14:25)",
+     "note": ""
+    },
+    "W4": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W5": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W6": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W7": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W8": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W9": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W10": {
+     "present": 1,
+     "words": "μετὰ τῶν δώδεκα ... εἷς τῶν δώδεκα, ὁ ἐμβαπτόμενος μετ’ ἐμοῦ εἰς τὸ τρύβλιον (14:17,20)",
+     "note": ""
+    },
+    "W11": {
+     "present": 1,
+     "words": "ὀψίας γενομένης ... ὑμνήσαντες ἐξῆλθον (14:17,26)",
+     "note": "relational within the range: evening and hymn; Passover named only outside 14:17-26"
+    },
+    "W12": {
+     "present": 1,
+     "words": "οὐκέτι οὐ μὴ πίω ἐκ τοῦ γενήματος τῆς ἀμπέλου (14:25)",
+     "note": ""
+    }
+   }
+  },
+  "C05": {
+   "score": 2,
+   "members": {
+    "W1": {
+     "present": 1,
+     "words": "Μελχισεδὲκ ... ἐξήνεγκεν ἄρτους καὶ οἶνον ... ἱερεύς ... ηὐλόγησεν (Gen 14:18-19)",
+     "note": "relational: priest-king brings out bread and wine and blesses Abram/God, not the food; no breaking"
+    },
+    "W2": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W3": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W4": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W5": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W6": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W7": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W8": {
+     "present": 1,
+     "words": "Κάθου ἐκ δεξιῶν μου (Ps 109:1); ἱερεὺς ... κατὰ τὴν τάξιν Μελχισέδεκ (109:4)",
+     "note": "Ps 109:1 is the verse Matthew quotes at 22:44"
+    },
+    "W9": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W10": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W11": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W12": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    }
+   }
+  },
+  "C06": {
+   "score": 6,
+   "members": {
+    "W1": {
+     "present": 1,
+     "words": "προκατεύχεται δ’ ὁ ἱερεὺς τῆς τροφῆς ... ἐπεύχεται πάλιν (2.131)",
+     "note": "relational: priest prays before and after; baker sets the bread; no breaking/giving by presider"
+    },
+    "W2": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W3": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W4": {
+     "present": 1,
+     "words": "μηδενὶ τῶν ἑτεροδόξων ἐπιτέτραπται παρελθεῖν (2.129); συγκαθεζομένων τῶν ξένων (2.132); πρὶν ... τῆς κοινῆς ἅψασθαι τροφῆς ὅρκους (2.139)",
+     "note": "relational: admission controlled by doctrine and oath; outsiders barred (guest-members admitted)"
+    },
+    "W5": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W6": {
+     "present": 1,
+     "words": "ἀπολούονται τὸ σῶμα ψυχροῖς ὕδασιν ... μετὰ ταύτην τὴν ἁγνείαν ... καθαροί (2.129)",
+     "note": "purity washing before the meal, kept"
+    },
+    "W7": {
+     "present": 1,
+     "words": "καθισάντων μεθ’ ἡσυχίας ... ἐν τάξει (2.130,132); τοῖς πρεσβυτέροις ὑπακούουσιν (2.146)",
+     "note": "relational: order and deference to elders kept"
+    },
+    "W8": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W9": {
+     "present": 1,
+     "words": "ὁ σιτοποιὸς ... παρατίθησι τοὺς ἄρτους, ὁ δὲ μάγειρος ... παρατίθησιν (2.130)",
+     "note": "relational: functionaries serve; service not made the measure of greatness"
+    },
+    "W10": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W11": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W12": {
+     "present": 1,
+     "words": "ἡ διηνεκὴς νῆψις ... μετρεῖσθαι ... τροφὴν καὶ ποτὸν μέχρι κόρου (2.133)",
+     "note": "relational: sobriety and measure"
+    }
+   }
+  },
+  "C07": {
+   "score": 3,
+   "members": {
+    "W1": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W2": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W3": {
+     "present": 1,
+     "words": "εἰσελεύσομαι πρὸς αὐτὸν καὶ δειπνήσω μετ’ αὐτοῦ (3:20)",
+     "note": "relational: the coming one dines with the hearer; not a patriarchal/royal banquet"
+    },
+    "W4": {
+     "present": 1,
+     "words": "ἐάν τις ... ἀνοίξῃ τὴν θύραν (3:20)",
+     "note": "relational, turned: the door is opened by the hearer to the knocking guest; in Matthew 25:10-12 the bridegroom shuts the door on those knocking"
+    },
+    "W5": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W6": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W7": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W8": {
+     "present": 1,
+     "words": "δώσω αὐτῷ καθίσαι μετ’ ἐμοῦ ἐν τῷ θρόνῳ μου ... ἐκάθισα μετὰ τοῦ Πατρός μου (3:21)",
+     "note": ""
+    },
+    "W9": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W10": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W11": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W12": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    }
+   }
+  },
+  "C08": {
+   "score": 2,
+   "members": {
+    "W1": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W2": {
+     "present": 1,
+     "words": "ἔθυσεν ... θυσίας ... καὶ ἔφαγον καὶ ἔπιον ἐναντίον Κυρίου (29:21-22)",
+     "note": "relational: sacrificial feast; no body/blood identification, no covenant"
+    },
+    "W3": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W4": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W5": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W6": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W7": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W8": {
+     "present": 1,
+     "words": "ἐκάθισεν Σαλωμὼν ἐπὶ θρόνου Δαυεὶδ (29:23)",
+     "note": "enthronement of David's son"
+    },
+    "W9": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W10": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W11": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W12": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    }
+   }
+  },
+  "C09": {
+   "score": 9,
+   "members": {
+    "W1": {
+     "present": 1,
+     "words": "λαβὼν ἄρτον εὐχαριστήσας ἔκλασεν καὶ ἔδωκεν ... δεξάμενος ποτήριον εὐχαριστήσας ... διαμερίσατε (22:17,19)",
+     "note": "two cups; 'took cup' order differs"
+    },
+    "W2": {
+     "present": 1,
+     "words": "τὸ σῶμά μου τὸ ὑπὲρ ὑμῶν διδόμενον ... ἡ καινὴ διαθήκη ἐν τῷ αἵματί μου (22:19-20)",
+     "note": "'for you'; 'new covenant'; no remission of sins"
+    },
+    "W3": {
+     "present": 1,
+     "words": "ἕως ὅτου πληρωθῇ ἐν τῇ βασιλείᾳ ... ἵνα ἔσθητε καὶ πίνητε ἐπὶ τῆς τραπέζης μου ἐν τῇ βασιλείᾳ μου (22:16,30)",
+     "note": ""
+    },
+    "W4": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W5": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W6": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W7": {
+     "present": 1,
+     "words": "τίς αὐτῶν δοκεῖ εἶναι μείζων ... ὁ μείζων ... ὡς ὁ νεώτερος ... τίς γὰρ μείζων, ὁ ἀνακείμενος ἢ ὁ διακονῶν (22:24-27)",
+     "note": "at the table itself; Matthew carries it at 20:25-28"
+    },
+    "W8": {
+     "present": 1,
+     "words": "καθήσεσθε ἐπὶ θρόνων τὰς δώδεκα φυλὰς κρίνοντες (22:30)",
+     "note": "Matthew carries it at 19:28"
+    },
+    "W9": {
+     "present": 1,
+     "words": "ἐγὼ δὲ ἐν μέσῳ ὑμῶν εἰμι ὡς ὁ διακονῶν (22:27)",
+     "note": ""
+    },
+    "W10": {
+     "present": 1,
+     "words": "οἱ ἀπόστολοι σὺν αὐτῷ ... ἡ χεὶρ τοῦ παραδιδόντος με μετ’ ἐμοῦ ἐπὶ τῆς τραπέζης (22:14,21)",
+     "note": "'apostles', hand on the table rather than dipping in the dish"
+    },
+    "W11": {
+     "present": 1,
+     "words": "τοῦτο τὸ πάσχα φαγεῖν (22:15)",
+     "note": ""
+    },
+    "W12": {
+     "present": 1,
+     "words": "οὐκέτι οὐ μὴ φάγω ... οὐ μὴ πίω ... ἀπὸ τοῦ γενήματος τῆς ἀμπέλου (22:16,18)",
+     "note": "vow extended to eating"
+    }
+   }
+  },
+  "C10": {
+   "score": 4,
+   "members": {
+    "W1": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W2": {
+     "present": 1,
+     "words": "Ἰδοὺ τὸ αἷμα τῆς διαθήκης (24:8); ἔθυσαν θυσίαν σωτηρίου (24:5)",
+     "note": "phrase shared; blood is animal blood sprinkled on the people, not drunk"
+    },
+    "W3": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W4": {
+     "present": 1,
+     "words": "ἐγγιεῖ Μωσῆς μόνος ... αὐτοὶ δὲ οὐκ ἐγγιοῦσιν· ὁ δὲ λαὸς οὐ συναναβήσεται (24:2); τῶν ἐπιλέκτων (24:11)",
+     "note": "relational: graded access, elect admitted, people kept below"
+    },
+    "W5": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W6": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W7": {
+     "present": 1,
+     "words": "προσκυνήσουσιν μακρόθεν ... Μωσῆς μόνος (24:1-2)",
+     "note": "relational: stations by rank of nearness"
+    },
+    "W8": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W9": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W10": {
+     "present": 1,
+     "words": "δώδεκα λίθους εἰς τὰς δώδεκα φυλάς (24:4); ἑβδομήκοντα (24:1,9)",
+     "note": "relational: numbered company; twelve as stones/tribes; no betrayer"
+    },
+    "W11": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W12": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    }
+   }
+  },
+  "C11": {
+   "score": 4,
+   "members": {
+    "W1": {
+     "present": 1,
+     "words": "manducare panem benedictum vite, et bibere calicem benedictum incorruptionis (lines ~4413-4414)",
+     "note": "relational: blessed bread and cup, no presider act; Latin OCR"
+    },
+    "W2": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W3": {
+     "present": 1,
+     "words": "manducet panem vite tue ... intret in requiem quam preparasti electis tuis, et vivat ... per eterna secula (~4433-4437)",
+     "note": "relational: bread of life tied to eternal rest prepared for the elect (cf. Matt 25:34 ἡτοιμασμένην)"
+    },
+    "W4": {
+     "present": 1,
+     "words": "non decet ... osculari mulierem alienigenam ... connumera eam populo tuo (~4412-4435)",
+     "note": "outsider first refused, then prayed into the people"
+    },
+    "W5": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W6": {
+     "present": 1,
+     "words": "manducat a mensa eorum panes anchonis, et bibit de spondis eorum calicem anedras (~4415-4416)",
+     "note": "food separation from the idol-table stated and kept"
+    },
+    "W7": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W8": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W9": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W10": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W11": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W12": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    }
+   }
+  },
+  "C12": {
+   "score": 2,
+   "members": {
+    "W1": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W2": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W3": {
+     "present": 1,
+     "words": "ὁ γάμος τοῦ Ἀρνίου ... τὸ δεῖπνον τοῦ γάμου τοῦ Ἀρνίου (19:7,9)",
+     "note": ""
+    },
+    "W4": {
+     "present": 1,
+     "words": "Μακάριοι οἱ ... κεκλημένοι; ἐδόθη αὐτῇ ἵνα περιβάληται βύσσινον ... τὰ δικαιώματα τῶν ἁγίων (19:8-9)",
+     "note": "relational: the invited and the wedding garment (cf. Matt 22:11-12); no reversal of guests"
+    },
+    "W5": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W6": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W7": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W8": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W9": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W10": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W11": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W12": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    }
+   }
+  },
+  "C13": {
+   "score": 6,
+   "members": {
+    "W1": {
+     "present": 1,
+     "words": "ἔλαβεν ἄρτον καὶ εὐχαριστήσας ἔκλασεν ... ὡσαύτως καὶ τὸ ποτήριον (11:23-25)",
+     "note": "no 'gave' of bread stated"
+    },
+    "W2": {
+     "present": 1,
+     "words": "τοῦτό μού ἐστιν τὸ σῶμα τὸ ὑπὲρ ὑμῶν ... ἡ καινὴ διαθήκη ... ἐν τῷ ἐμῷ αἵματι (11:24-25)",
+     "note": "no 'poured for many', no remission"
+    },
+    "W3": {
+     "present": 1,
+     "words": "τὸν θάνατον τοῦ Κυρίου καταγγέλλετε, ἄχρι οὗ ἔλθῃ (11:26)",
+     "note": "relational: forward to the coming, no banquet"
+    },
+    "W4": {
+     "present": 1,
+     "words": "ὃς ἂν ἐσθίῃ ... ἀναξίως ... δοκιμαζέτω δὲ ἄνθρωπος ἑαυτόν (11:27-28); καταισχύνετε τοὺς μὴ ἔχοντας (11:22)",
+     "note": "relational: worthiness test for eating; shaming of have-nots rebuked"
+    },
+    "W5": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W6": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W7": {
+     "present": 1,
+     "words": "ἕκαστος γὰρ τὸ ἴδιον δεῖπνον προλαμβάνει ... ἀλλήλους ἐκδέχεσθε (11:21,33)",
+     "note": "relational: precedence at table rebuked"
+    },
+    "W8": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W9": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W10": {
+     "present": 1,
+     "words": "ἐν τῇ νυκτὶ ᾗ παρεδίδετο (11:23)",
+     "note": "relational: betrayal night only; no Twelve, no dish"
+    },
+    "W11": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    },
+    "W12": {
+     "present": 0,
+     "words": "",
+     "note": ""
+    }
+   }
+  }
+ },
+ "turns": {
+  "C01": "TURNED. The Passover setting is kept (W11), but the blood of the slaughtered animal and its protective sign go to the presider's own blood 'for remission of sins', and the household-by-count company becomes the Twelve. The turns all point one way: the victim and the blood move onto the presider's person.",
+  "C02": "TURNED, consistently. The priest blesses bread and wine first and the Messiah of Israel reaches for the bread second, with everyone seated by rank (איש לפי כבודו). In Matthew the Messiah blesses and breaks himself, no priest is present, chief seats are condemned and the greatest serves (23:6-11), and the called are sinners and people from the roads, not 'men of renown'. Every turn removes priestly and graded precedence. The blessing, the rank order and the ten-man quorum rest on extant letters in 1QS 6:3-8; משיח ישראל is extant at 1QSa 2:20; 'called' (קריאי), 'sit' at 2:14, and part of מברך at 2:19 are restored.",
+  "C03": "Mostly TURNED, one member KEPT. Holy bread reserved to priests (82) is overridden in Matthew (12:4); abstention from wine and 'sober drunkenness' is set against the Son of Man 'eating and drinking' (11:19) and the cup; ranked reclining is dissolved (23:6-12). Service by free people as honour (70-72) is kept and sharpened (the greatest is servant). The turns that are present point one way, away from ascetic, priestly and ranked order.",
+  "C04": "KEPT. The wording is nearly identical. Matthew adds 'eat', 'all of you', 'for remission of sins' and 'my Father's kingdom' and names Judas. Nothing is set against Mark.",
+  "C06": "TURNED, consistently. Washing before the meal is overruled for hands (15:20); keeping the heterodox out is answered by eating with tax collectors and sinners (9:10-13); order and deference to elders become renunciation of rank; constant sobriety and measure become 'glutton and wine-drinker' (11:19). Every shared member is reversed in the same direction, against separation, purity and rank.",
+  "C07": "Mixed, and the turns scatter. The throne shared with the Father is roughly kept (19:28, 25:31), though 20:23 says the seats are 'not mine to give'. Dining with the coming one is kept as future drinking (26:29). The door is turned: in Revelation the hearer opens it to the knocking Lord, while in Matthew the bridegroom shuts it on those who knock (25:10-12).",
+  "C09": "KEPT in content and MOVED in place. Luke has the dispute over greatness, the servant at table and the twelve thrones inside the supper; Matthew places them at 20:20-28 and 19:28 and keeps the supper bare. The cup sequence and 'for you' and 'new covenant' differ. Nothing is set against Luke.",
+  "C10": "TURNED, consistently. 'The blood of the covenant' is kept verbatim but moves from animal blood sprinkled on the people to the presider's blood, drunk by 'all'. Graded access (Moses alone near, elders far off, the people below) becomes the whole company drinking. Eating and drinking before God becomes drinking anew in the Father's kingdom. Every turn points toward participation through the presider's person.",
+  "C11": "Partly KEPT, partly TURNED, in two directions. Bread of life and the blessed cup, and admitting the outsider, run with Matthew's admission of outsiders (8:11, 15:27). The separation rule (no contact with the idol-table eater until she is converted) is set against by Matthew's eating with sinners. The Latin OCR makes the wording loose.",
+  "C13": "Mostly KEPT. The bread and cup words and the rebuke of table precedence run with Matthew. One member is TURNED: Paul's worthiness test (examine yourselves, eating unworthily) stands against Matthew's hall filled with 'bad and good' (22:10), although Matthew keeps a garment test (22:11-13). The 'remembrance' command is not carried. The turns are few and do not form a single direction."
+ }
+}

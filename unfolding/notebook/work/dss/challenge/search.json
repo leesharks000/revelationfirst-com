@@ -1,0 +1,491 @@
+{
+ "windows_gated": 201,
+ "top": [
+  {
+   "book": "tlg028-De_vita_contemplativa",
+   "from": "De_vita_contemplativa 83",
+   "to": "De_vita_contemplativa 87",
+   "score": 6,
+   "features": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F6",
+    "F7"
+   ]
+  },
+  {
+   "book": "tlg015-Quis_rerum_divinarum_heres_sit",
+   "from": "Quis_rerum_divinarum_heres_sit 171",
+   "to": "Quis_rerum_divinarum_heres_sit 175",
+   "score": 5,
+   "features": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F8"
+   ]
+  },
+  {
+   "book": "tlg015-Quis_rerum_divinarum_heres_sit",
+   "from": "Quis_rerum_divinarum_heres_sit 172",
+   "to": "Quis_rerum_divinarum_heres_sit 176",
+   "score": 5,
+   "features": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F8"
+   ]
+  },
+  {
+   "book": "tlg018-De_mutatione_nominum",
+   "from": "De_mutatione_nominum 200",
+   "to": "De_mutatione_nominum 204",
+   "score": 5,
+   "features": [
+    "F1",
+    "F3",
+    "F4",
+    "F6",
+    "F7"
+   ]
+  },
+  {
+   "book": "tlg026-De_praemiis_et_poenis_et_De_exsecratio",
+   "from": "De_praemiis_et_poenis_et_De_exsecratio 53",
+   "to": "De_praemiis_et_poenis_et_De_exsecratio 57",
+   "score": 5,
+   "features": [
+    "F1",
+    "F3",
+    "F4",
+    "F6",
+    "F8"
+   ]
+  },
+  {
+   "book": "tlg001-Γένεσις",
+   "from": "Γένεσις 14:15",
+   "to": "Γένεσις 14:19",
+   "score": 4,
+   "features": [
+    "F1",
+    "F2",
+    "F3",
+    "F4"
+   ]
+  },
+  {
+   "book": "tlg018-Ἔσδρας_Βʹ",
+   "from": "Ἔσδρας_Βʹ 23:1",
+   "to": "Ἔσδρας_Βʹ 23:5",
+   "score": 4,
+   "features": [
+    "F1",
+    "F3",
+    "F4",
+    "F8"
+   ]
+  },
+  {
+   "book": "tlg045-Ἀγγαῖος",
+   "from": "Ἀγγαῖος 2:15",
+   "to": "Ἀγγαῖος 2:19",
+   "score": 4,
+   "features": [
+    "F1",
+    "F3",
+    "F4",
+    "F6"
+   ]
+  },
+  {
+   "book": "tlg010-De_plantatione",
+   "from": "De_plantatione 172",
+   "to": "De_plantatione 176",
+   "score": 4,
+   "features": [
+    "F3",
+    "F4",
+    "F6",
+    "F7"
+   ]
+  },
+  {
+   "book": "tlg010-De_plantatione",
+   "from": "De_plantatione 173",
+   "to": "De_plantatione 177",
+   "score": 4,
+   "features": [
+    "F3",
+    "F4",
+    "F6",
+    "F7"
+   ]
+  },
+  {
+   "book": "tlg011-De_ebrietate",
+   "from": "De_ebrietate 94",
+   "to": "De_ebrietate 98",
+   "score": 4,
+   "features": [
+    "F2",
+    "F3",
+    "F4",
+    "F7"
+   ]
+  },
+  {
+   "book": "tlg011-De_ebrietate",
+   "from": "De_ebrietate 95",
+   "to": "De_ebrietate 99",
+   "score": 4,
+   "features": [
+    "F2",
+    "F3",
+    "F4",
+    "F7"
+   ]
+  },
+  {
+   "book": "tlg011-De_ebrietate",
+   "from": "De_ebrietate 102",
+   "to": "De_ebrietate 106",
+   "score": 4,
+   "features": [
+    "F2",
+    "F3",
+    "F4",
+    "F6"
+   ]
+  },
+  {
+   "book": "tlg011-De_ebrietate",
+   "from": "De_ebrietate 103",
+   "to": "De_ebrietate 107",
+   "score": 4,
+   "features": [
+    "F2",
+    "F3",
+    "F4",
+    "F6"
+   ]
+  },
+  {
+   "book": "tlg011-De_ebrietate",
+   "from": "De_ebrietate 104",
+   "to": "De_ebrietate 108",
+   "score": 4,
+   "features": [
+    "F2",
+    "F3",
+    "F4",
+    "F6"
+   ]
+  },
+  {
+   "book": "tlg015-Quis_rerum_divinarum_heres_sit",
+   "from": "Quis_rerum_divinarum_heres_sit 170",
+   "to": "Quis_rerum_divinarum_heres_sit 174",
+   "score": 4,
+   "features": [
+    "F2",
+    "F3",
+    "F4",
+    "F8"
+   ]
+  },
+  {
+   "book": "tlg015-Quis_rerum_divinarum_heres_sit",
+   "from": "Quis_rerum_divinarum_heres_sit 188",
+   "to": "Quis_rerum_divinarum_heres_sit 192",
+   "score": 4,
+   "features": [
+    "F1",
+    "F2",
+    "F3",
+    "F4"
+   ]
+  },
+  {
+   "book": "tlg015-Quis_rerum_divinarum_heres_sit",
+   "from": "Quis_rerum_divinarum_heres_sit 189",
+   "to": "Quis_rerum_divinarum_heres_sit 193",
+   "score": 4,
+   "features": [
+    "F1",
+    "F2",
+    "F3",
+    "F4"
+   ]
+  },
+  {
+   "book": "tlg015-Quis_rerum_divinarum_heres_sit",
+   "from": "Quis_rerum_divinarum_heres_sit 190",
+   "to": "Quis_rerum_divinarum_heres_sit 194",
+   "score": 4,
+   "features": [
+    "F1",
+    "F2",
+    "F3",
+    "F4"
+   ]
+  },
+  {
+   "book": "tlg015-Quis_rerum_divinarum_heres_sit",
+   "from": "Quis_rerum_divinarum_heres_sit 191",
+   "to": "Quis_rerum_divinarum_heres_sit 195",
+   "score": 4,
+   "features": [
+    "F1",
+    "F2",
+    "F3",
+    "F4"
+   ]
+  },
+  {
+   "book": "tlg018-De_mutatione_nominum",
+   "from": "De_mutatione_nominum 199",
+   "to": "De_mutatione_nominum 203",
+   "score": 4,
+   "features": [
+    "F3",
+    "F4",
+    "F6",
+    "F7"
+   ]
+  },
+  {
+   "book": "tlg019-De_somniis_lib_i_ii_",
+   "from": "De_somniis_lib_i_ii_ 172",
+   "to": "De_somniis_lib_i_ii_ 176",
+   "score": 4,
+   "features": [
+    "F2",
+    "F3",
+    "F4",
+    "F7"
+   ]
+  },
+  {
+   "book": "tlg024-De_specialibus_legibus_lib_i_iv_",
+   "from": "De_specialibus_legibus_lib_i_iv_ 65",
+   "to": "De_specialibus_legibus_lib_i_iv_ 69",
+   "score": 4,
+   "features": [
+    "F2",
+    "F3",
+    "F4",
+    "F6"
+   ]
+  },
+  {
+   "book": "tlg024-De_specialibus_legibus_lib_i_iv_",
+   "from": "De_specialibus_legibus_lib_i_iv_ 66",
+   "to": "De_specialibus_legibus_lib_i_iv_ 70",
+   "score": 4,
+   "features": [
+    "F2",
+    "F3",
+    "F4",
+    "F6"
+   ]
+  },
+  {
+   "book": "tlg024-De_specialibus_legibus_lib_i_iv_",
+   "from": "De_specialibus_legibus_lib_i_iv_ 67",
+   "to": "De_specialibus_legibus_lib_i_iv_ 71",
+   "score": 4,
+   "features": [
+    "F2",
+    "F3",
+    "F4",
+    "F6"
+   ]
+  },
+  {
+   "book": "tlg024-De_specialibus_legibus_lib_i_iv_",
+   "from": "De_specialibus_legibus_lib_i_iv_ 168",
+   "to": "De_specialibus_legibus_lib_i_iv_ 172",
+   "score": 4,
+   "features": [
+    "F1",
+    "F2",
+    "F3",
+    "F4"
+   ]
+  },
+  {
+   "book": "tlg024-De_specialibus_legibus_lib_i_iv_",
+   "from": "De_specialibus_legibus_lib_i_iv_ 191",
+   "to": "De_specialibus_legibus_lib_i_iv_ 195",
+   "score": 4,
+   "features": [
+    "F2",
+    "F3",
+    "F4",
+    "F6"
+   ]
+  },
+  {
+   "book": "tlg024-De_specialibus_legibus_lib_i_iv_",
+   "from": "De_specialibus_legibus_lib_i_iv_ 192",
+   "to": "De_specialibus_legibus_lib_i_iv_ 196",
+   "score": 4,
+   "features": [
+    "F2",
+    "F3",
+    "F4",
+    "F6"
+   ]
+  },
+  {
+   "book": "tlg024-De_specialibus_legibus_lib_i_iv_",
+   "from": "De_specialibus_legibus_lib_i_iv_ 277",
+   "to": "De_specialibus_legibus_lib_i_iv_ 281",
+   "score": 4,
+   "features": [
+    "F1",
+    "F3",
+    "F4",
+    "F8"
+   ]
+  },
+  {
+   "book": "tlg024-De_specialibus_legibus_lib_i_iv_",
+   "from": "De_specialibus_legibus_lib_i_iv_ 144",
+   "to": "De_specialibus_legibus_lib_i_iv_ 148",
+   "score": 4,
+   "features": [
+    "F2",
+    "F3",
+    "F4",
+    "F7"
+   ]
+  },
+  {
+   "book": "tlg024-De_specialibus_legibus_lib_i_iv_",
+   "from": "De_specialibus_legibus_lib_i_iv_ 145",
+   "to": "De_specialibus_legibus_lib_i_iv_ 149",
+   "score": 4,
+   "features": [
+    "F2",
+    "F3",
+    "F4",
+    "F7"
+   ]
+  },
+  {
+   "book": "tlg024-De_specialibus_legibus_lib_i_iv_",
+   "from": "De_specialibus_legibus_lib_i_iv_ 146",
+   "to": "De_specialibus_legibus_lib_i_iv_ 150",
+   "score": 4,
+   "features": [
+    "F2",
+    "F3",
+    "F4",
+    "F7"
+   ]
+  },
+  {
+   "book": "tlg024-De_specialibus_legibus_lib_i_iv_",
+   "from": "De_specialibus_legibus_lib_i_iv_ 173",
+   "to": "De_specialibus_legibus_lib_i_iv_ 177",
+   "score": 4,
+   "features": [
+    "F1",
+    "F2",
+    "F3",
+    "F4"
+   ]
+  },
+  {
+   "book": "tlg024-De_specialibus_legibus_lib_i_iv_",
+   "from": "De_specialibus_legibus_lib_i_iv_ 185",
+   "to": "De_specialibus_legibus_lib_i_iv_ 189",
+   "score": 4,
+   "features": [
+    "F2",
+    "F3",
+    "F4",
+    "F8"
+   ]
+  },
+  {
+   "book": "tlg024-De_specialibus_legibus_lib_i_iv_",
+   "from": "De_specialibus_legibus_lib_i_iv_ 186",
+   "to": "De_specialibus_legibus_lib_i_iv_ 190",
+   "score": 4,
+   "features": [
+    "F2",
+    "F3",
+    "F4",
+    "F8"
+   ]
+  },
+  {
+   "book": "tlg024-De_specialibus_legibus_lib_i_iv_",
+   "from": "De_specialibus_legibus_lib_i_iv_ 37",
+   "to": "De_specialibus_legibus_lib_i_iv_ 41",
+   "score": 4,
+   "features": [
+    "F1",
+    "F3",
+    "F4",
+    "F7"
+   ]
+  },
+  {
+   "book": "tlg024-De_specialibus_legibus_lib_i_iv_",
+   "from": "De_specialibus_legibus_lib_i_iv_ 38",
+   "to": "De_specialibus_legibus_lib_i_iv_ 42",
+   "score": 4,
+   "features": [
+    "F1",
+    "F3",
+    "F4",
+    "F7"
+   ]
+  },
+  {
+   "book": "tlg024-De_specialibus_legibus_lib_i_iv_",
+   "from": "De_specialibus_legibus_lib_i_iv_ 39",
+   "to": "De_specialibus_legibus_lib_i_iv_ 43",
+   "score": 4,
+   "features": [
+    "F1",
+    "F3",
+    "F4",
+    "F7"
+   ]
+  },
+  {
+   "book": "tlg025-De_virtutibus",
+   "from": "De_virtutibus 161",
+   "to": "De_virtutibus 165",
+   "score": 4,
+   "features": [
+    "F2",
+    "F3",
+    "F4",
+    "F6"
+   ]
+  },
+  {
+   "book": "tlg026-De_praemiis_et_poenis_et_De_exsecratio",
+   "from": "De_praemiis_et_poenis_et_De_exsecratio 52",
+   "to": "De_praemiis_et_poenis_et_De_exsecratio 56",
+   "score": 4,
+   "features": [
+    "F3",
+    "F4",
+    "F6",
+    "F8"
+   ]
+  }
+ ]
+}

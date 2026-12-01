@@ -1,0 +1,453 @@
+{
+ "rows": [
+  {
+   "rev": "21:12-13",
+   "scroll": "11Q19",
+   "named": "39:11-13",
+   "kind": "EX",
+   "what": "twelve gates named for the tribes, three to a side",
+   "greek": true,
+   "hebrew_at": "39:9–39:12",
+   "line_index": 554,
+   "hebrew_extant_at": "39:10–39:13",
+   "holds": true,
+   "holds_extant": true
+  },
+  {
+   "rev": "21:14; 21:19-20",
+   "scroll": "4Q164",
+   "named": "f1:1-8",
+   "kind": "EX",
+   "what": "foundations of sapphire; twelve, read of the community's heads",
+   "greek": true,
+   "hebrew_at": "f1:1–f1:4",
+   "line_index": 0,
+   "hebrew_extant_at": "f1:1–f1:4",
+   "holds": true,
+   "holds_extant": true
+  },
+  {
+   "rev": "21:15-17",
+   "scroll": "5Q15",
+   "named": "f1i",
+   "kind": "E",
+   "what": "the city measured with a reed",
+   "greek": true,
+   "hebrew_at": "f1i:1–f1i:4",
+   "line_index": 0,
+   "hebrew_extant_at": "f1i:14–f1i:17",
+   "holds": true,
+   "holds_extant": true
+  },
+  {
+   "rev": "21:16",
+   "scroll": "4Q554",
+   "named": "",
+   "kind": "C",
+   "what": "the city's length and breadth",
+   "greek": true,
+   "hebrew_at": null,
+   "line_index": null,
+   "hebrew_extant_at": null,
+   "holds": false,
+   "holds_extant": false
+  },
+  {
+   "rev": "21:19-21",
+   "scroll": "5Q15",
+   "named": "",
+   "kind": "C",
+   "what": "streets and stones of the city",
+   "greek": true,
+   "hebrew_at": "f1i:3–f1i:6",
+   "line_index": 2,
+   "hebrew_extant_at": "f1i:3–f1i:6",
+   "holds": true,
+   "holds_extant": true
+  },
+  {
+   "rev": "4:6-9; 5:11",
+   "scroll": "4Q405",
+   "named": "f20ii-22",
+   "kind": "E",
+   "what": "the throne-chariot and the living creatures",
+   "greek": true,
+   "hebrew_at": "f20i:4–f20ii_22:3",
+   "line_index": 130,
+   "hebrew_extant_at": "f20i:4–f20ii_22:3",
+   "holds": true,
+   "holds_extant": true
+  },
+  {
+   "rev": "4:8",
+   "scroll": "4Q403",
+   "named": "",
+   "kind": "R",
+   "what": "the holy of the heavenly liturgy",
+   "greek": true,
+   "hebrew_at": "f1i:4–f1i:7",
+   "line_index": 4,
+   "hebrew_extant_at": "f1i:21–f1i:24",
+   "holds": true,
+   "holds_extant": true
+  },
+  {
+   "rev": "8:2; 8:6",
+   "scroll": "1QM",
+   "named": "VII-IX",
+   "kind": "E",
+   "what": "seven with trumpets",
+   "greek": true,
+   "hebrew_at": "7:11–7:14",
+   "line_index": 126,
+   "hebrew_extant_at": "7:11–7:14",
+   "holds": true,
+   "holds_extant": true
+  },
+  {
+   "rev": "12:7",
+   "scroll": "1QM",
+   "named": "XVII 6-7",
+   "kind": "E",
+   "what": "Michael in the war",
+   "greek": true,
+   "hebrew_at": "9:12–9:15",
+   "line_index": 167,
+   "hebrew_extant_at": "9:13–9:16",
+   "holds": true,
+   "holds_extant": true
+  },
+  {
+   "rev": "20:8",
+   "scroll": "1QM",
+   "named": "XI 16",
+   "kind": "E",
+   "what": "Gog, gathered to war",
+   "greek": true,
+   "hebrew_at": "11:13–11:16",
+   "line_index": 208,
+   "hebrew_extant_at": "11:13–11:16",
+   "holds": true,
+   "holds_extant": true
+  },
+  {
+   "rev": "19:14; 19:19",
+   "scroll": "1QM",
+   "named": "XII",
+   "kind": "C",
+   "what": "the armies of heaven in the war",
+   "greek": true,
+   "hebrew_at": "12:2–12:5",
+   "line_index": 217,
+   "hebrew_extant_at": "12:2–12:5",
+   "holds": true,
+   "holds_extant": true
+  },
+  {
+   "rev": "7:4-8",
+   "scroll": "1QM",
+   "named": "II",
+   "kind": "C",
+   "what": "the tribes of Israel counted",
+   "greek": true,
+   "hebrew_at": "2:7–2:10",
+   "line_index": 26,
+   "hebrew_extant_at": "2:7–2:10",
+   "holds": true,
+   "holds_extant": true
+  },
+  {
+   "rev": "12:2; 12:5",
+   "scroll": "1QHa",
+   "named": "XI 7-12",
+   "kind": "E",
+   "what": "the birth pangs and the male child",
+   "greek": true,
+   "hebrew_at": "11:7–11:10",
+   "line_index": 265,
+   "hebrew_extant_at": "11:7–11:10",
+   "holds": true,
+   "holds_extant": true
+  },
+  {
+   "rev": "9:11",
+   "scroll": "1QHa",
+   "named": "XI 16-19",
+   "kind": "E",
+   "what": "Abaddon and the deep",
+   "greek": true,
+   "hebrew_at": "11:14–11:17",
+   "line_index": 272,
+   "hebrew_extant_at": "11:17–11:20",
+   "holds": true,
+   "holds_extant": true
+  },
+  {
+   "rev": "2:9; 3:9",
+   "scroll": "1QHa",
+   "named": "X",
+   "kind": "E",
+   "what": "the assembly of Satan, the congregation of Belial",
+   "greek": true,
+   "hebrew_at": "10:21–10:24",
+   "line_index": 239,
+   "hebrew_extant_at": "10:21–10:24",
+   "holds": true,
+   "holds_extant": true
+  },
+  {
+   "rev": "20:4",
+   "scroll": "1QpHab",
+   "named": "V 4",
+   "kind": "E",
+   "what": "judgment given to the chosen",
+   "greek": true,
+   "hebrew_at": "5:1–5:4",
+   "line_index": 68,
+   "hebrew_extant_at": "5:1–5:4",
+   "holds": true,
+   "holds_extant": true
+  },
+  {
+   "rev": "21:3",
+   "scroll": "11Q19",
+   "named": "XXIX 7-8",
+   "kind": "C",
+   "what": "God dwells with them for ever",
+   "greek": false,
+   "hebrew_at": "29:4–29:7",
+   "line_index": 414,
+   "hebrew_extant_at": "29:4–29:7",
+   "holds": false,
+   "holds_extant": false
+  },
+  {
+   "rev": "21:5; 21:22",
+   "scroll": "11Q19",
+   "named": "XXIX 9-10",
+   "kind": "C",
+   "what": "the temple God creates; all things new",
+   "greek": true,
+   "hebrew_at": "29:6–29:9",
+   "line_index": 416,
+   "hebrew_extant_at": "29:6–29:9",
+   "holds": true,
+   "holds_extant": true
+  },
+  {
+   "rev": "21:27",
+   "scroll": "11Q19",
+   "named": "XLV-XLVII",
+   "kind": "C",
+   "what": "nothing unclean enters the city",
+   "greek": true,
+   "hebrew_at": "16:2–16:5",
+   "line_index": 209,
+   "hebrew_extant_at": "45:7–45:10",
+   "holds": true,
+   "holds_extant": true
+  },
+  {
+   "rev": "22:1-2; 2:7",
+   "scroll": "1QHa",
+   "named": "XVI",
+   "kind": "C",
+   "what": "the water of life and the trees",
+   "greek": true,
+   "hebrew_at": "10:26–10:29",
+   "line_index": 244,
+   "hebrew_extant_at": "10:26–10:29",
+   "holds": true,
+   "holds_extant": true
+  },
+  {
+   "rev": "3:20-21",
+   "scroll": "1QSa",
+   "named": "II 11-21",
+   "kind": "C",
+   "what": "dining, the throne: the messiah's table",
+   "greek": true,
+   "hebrew_at": "2:17–2:20",
+   "line_index": 45,
+   "hebrew_extant_at": "2:17–2:20",
+   "holds": true,
+   "holds_extant": true
+  },
+  {
+   "rev": "11:3-6",
+   "scroll": "4Q175",
+   "named": "",
+   "kind": "R",
+   "what": "the prophet like Moses; the two witnesses",
+   "greek": true,
+   "hebrew_at": null,
+   "line_index": null,
+   "hebrew_extant_at": null,
+   "holds": false,
+   "holds_extant": false
+  },
+  {
+   "rev": "2:27-28",
+   "scroll": "CD",
+   "named": "VII 18-20",
+   "kind": "E",
+   "what": "the rod and the star (Numbers 24:17)",
+   "greek": true,
+   "hebrew_at": "7:16–7:19",
+   "line_index": 141,
+   "hebrew_extant_at": "7:16–7:19",
+   "holds": true,
+   "holds_extant": true
+  },
+  {
+   "rev": "16:14-16",
+   "scroll": "1QM",
+   "named": "I",
+   "kind": "C",
+   "what": "the war of the great day",
+   "greek": true,
+   "hebrew_at": "1:7–1:10",
+   "line_index": 6,
+   "hebrew_extant_at": "1:7–1:10",
+   "holds": true,
+   "holds_extant": true
+  },
+  {
+   "rev": "1:13",
+   "scroll": "1QM",
+   "named": "VII 9-10",
+   "kind": "C",
+   "what": "the long robe and the girdle of the priest",
+   "greek": true,
+   "hebrew_at": "7:6–7:10",
+   "line_index": 122,
+   "hebrew_extant_at": "7:6–7:10",
+   "holds": true,
+   "holds_extant": true
+  },
+  {
+   "rev": "21:23; 22:5",
+   "scroll": "4Q405",
+   "named": "",
+   "kind": "R",
+   "what": "light and glory in the place of God",
+   "greek": false,
+   "hebrew_at": "f6:3–f6:6",
+   "line_index": 39,
+   "hebrew_extant_at": "f6:3–f6:6",
+   "holds": false,
+   "holds_extant": false
+  },
+  {
+   "rev": "19:7-9",
+   "scroll": "1QSa",
+   "named": "II",
+   "kind": "C",
+   "what": "the supper at the end",
+   "greek": true,
+   "hebrew_at": "2:17–2:20",
+   "line_index": 45,
+   "hebrew_extant_at": "2:17–2:20",
+   "holds": true,
+   "holds_extant": true
+  },
+  {
+   "rev": "14:1-4",
+   "scroll": "1QM",
+   "named": "VII 3-5",
+   "kind": "C",
+   "what": "the undefiled who follow, in the war camp",
+   "greek": true,
+   "hebrew_at": "6:20–7:3",
+   "line_index": 116,
+   "hebrew_extant_at": "6:20–7:3",
+   "holds": true,
+   "holds_extant": true
+  }
+ ],
+ "summary": {
+  "sealed_held": "22 of 26 (22 on extant letters)",
+  "examples_held": "2 of 2",
+  "exact_held": "10 of 10",
+  "exchanged_acceptance": 0.141
+ },
+ "zones": {
+  "revelation_held": {
+   "CITY": 16,
+   "OTHER": 5,
+   "RULE": 3
+  },
+  "matthew_held": {
+   "RULE": 38,
+   "OTHER": 21,
+   "CITY": 4
+  }
+ },
+ "scrolls_both": [
+  "11Q19",
+  "1QHa",
+  "1QM",
+  "1QSa",
+  "1QpHab",
+  "CD"
+ ],
+ "matthew_rows_at_a_revelation_place": {
+  "n": 8,
+  "of": 63,
+  "rows": [
+   [
+    "2:2",
+    "CD",
+    "7:16–7:19",
+    "2:27-28"
+   ],
+   [
+    "1:16-18",
+    "1QSa",
+    "2:9–2:12",
+    "3:20-21"
+   ],
+   [
+    "22:30",
+    "1QSa",
+    "2:6–2:9",
+    "3:20-21"
+   ],
+   [
+    "3:7; 23:33",
+    "1QHa",
+    "11:10–11:13",
+    "12:2; 12:5"
+   ],
+   [
+    "24:8",
+    "1QHa",
+    "11:7–11:10",
+    "12:2; 12:5"
+   ],
+   [
+    "24:21",
+    "1QM",
+    "1:9–1:12",
+    "7:4-8"
+   ],
+   [
+    "24:31",
+    "1QM",
+    "2:18–3:1",
+    "7:4-8"
+   ],
+   [
+    "26:53",
+    "1QM",
+    "7:3–7:6",
+    "8:2; 8:6"
+   ]
+  ]
+ },
+ "P1": true,
+ "P2": true,
+ "P3": false,
+ "P4": true,
+ "P5": true
+}

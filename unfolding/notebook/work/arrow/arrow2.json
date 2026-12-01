@@ -1,0 +1,150 @@
+{
+ "rows": {
+  "K→C": 713,
+  "K→J": 529,
+  "Rev↔Matt": 158
+ },
+ "calibration": {
+  "EXP": {
+   "frozen_sign": 1,
+   "K→C": {
+    "rows": 713,
+    "recovered": 368,
+    "rate": 0.516,
+    "p": 0.20500519247714913
+   },
+   "K→J": {
+    "rows": 529,
+    "recovered": 267,
+    "rate": 0.505,
+    "p": 0.4309773699203173
+   },
+   "passes": false
+  },
+  "NAMES": {
+   "frozen_sign": -1,
+   "K→C": {
+    "rows": 713,
+    "recovered": 424,
+    "rate": 0.595,
+    "p": 2.41799495960315e-07
+   },
+   "K→J": {
+    "rows": 529,
+    "recovered": 295,
+    "rate": 0.558,
+    "p": 0.004512681323459188
+   },
+   "passes": false
+  },
+  "NAT": {
+   "frozen_sign": -1,
+   "K→C": {
+    "rows": 700,
+    "recovered": 431,
+    "rate": 0.616,
+    "p": 4.924402725678496e-10
+   },
+   "K→J": {
+    "rows": 528,
+    "recovered": 268,
+    "rate": 0.508,
+    "p": 0.3803384003605797
+   },
+   "passes": false
+  },
+  "NV": {
+   "frozen_sign": -1,
+   "K→C": {
+    "rows": 155,
+    "recovered": 121,
+    "rate": 0.781,
+    "p": 6.051071432161789e-13
+   },
+   "K→J": {
+    "rows": 186,
+    "recovered": 139,
+    "rate": 0.747,
+    "p": 4.7001811337523e-12
+   },
+   "passes": true
+  },
+  "PAST": {
+   "frozen_sign": -1,
+   "K→C": {
+    "rows": 1,
+    "recovered": 1,
+    "rate": 1.0,
+    "p": 0.5
+   },
+   "K→J": {
+    "rows": 1,
+    "recovered": 1,
+    "rate": 1.0,
+    "p": 0.5
+   },
+   "passes": false
+  },
+  "RES": {
+   "frozen_sign": -1,
+   "K→C": {
+    "rows": 705,
+    "recovered": 360,
+    "rate": 0.511,
+    "p": 0.2990185440061712
+   },
+   "K→J": {
+    "rows": 528,
+    "recovered": 254,
+    "rate": 0.481,
+    "p": 0.8196109814692678
+   },
+   "passes": false
+  }
+ },
+ "reading_rev_matt": {
+  "EXP": {
+   "rows": 158,
+   "recovered": 61,
+   "rate": 0.386,
+   "p": 0.998440188355009,
+   "verdict": "not read: feature failed calibration"
+  },
+  "NAMES": {
+   "rows": 158,
+   "recovered": 109,
+   "rate": 0.69,
+   "p": 1.0237371615322597e-06,
+   "verdict": "not read: feature failed calibration"
+  },
+  "NAT": {
+   "rows": 130,
+   "recovered": 74,
+   "rate": 0.569,
+   "p": 0.06782778257600067,
+   "verdict": "not read: feature failed calibration"
+  },
+  "NV": {
+   "rows": 26,
+   "recovered": 12,
+   "rate": 0.462,
+   "p": 0.7214014530181885,
+   "p_reverse": 0.42250949144363403,
+   "verdict": "abstains"
+  },
+  "PAST": {
+   "rows": 0,
+   "recovered": 0,
+   "rate": null,
+   "p": null,
+   "verdict": "not read: feature failed calibration"
+  },
+  "RES": {
+   "rows": 130,
+   "recovered": 60,
+   "rate": 0.462,
+   "p": 0.832656120631536,
+   "verdict": "not read: feature failed calibration"
+  }
+ }
+}

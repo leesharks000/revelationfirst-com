@@ -1,0 +1,1324 @@
+{
+ "tariff": {
+  "operator_bits": 3.81,
+  "supplied_member_bits": 12.73,
+  "stem_vocabulary": 6816,
+  "verses": {
+   "Rev": 405,
+   "LXX": 28933,
+   "Philo sections": 6428
+  }
+ },
+ "rows": [
+  {
+   "id": "rev1.7→matt24.30",
+   "family": "Gospels: partition",
+   "seed": "gnt:Rev 1:7",
+   "forward": 25.9,
+   "reverse": 35.0,
+   "supplied_forward": 0,
+   "supplied_reverse": 1,
+   "lxx_to_target": 39.8,
+   "lxx_best_for_target": "Ἠσαΐας 19:1",
+   "lxx_members_of_emission": "3 of 4",
+   "lxx_to_seed": 58.6,
+   "lxx_best_for_seed": "Ἠσαΐας 19:1",
+   "lxx_members_of_seed": "3 of 5",
+   "emitted": [
+    "clouds",
+    "see",
+    "mourn",
+    "tribes"
+   ],
+   "seed_members": [
+    "clouds",
+    "see",
+    "pierced",
+    "mourn",
+    "tribes"
+   ]
+  },
+  {
+   "id": "rev1.7→john19.37",
+   "family": "Gospels: partition",
+   "seed": "gnt:Rev 1:7",
+   "forward": 21.3,
+   "reverse": 55.6,
+   "supplied_forward": 0,
+   "supplied_reverse": 3,
+   "lxx_to_target": 36.2,
+   "lxx_best_for_target": "Γένεσις 9:16",
+   "lxx_members_of_emission": "1 of 2",
+   "lxx_to_seed": 58.6,
+   "lxx_best_for_seed": "Ἠσαΐας 19:1",
+   "lxx_members_of_seed": "3 of 5",
+   "emitted": [
+    "see",
+    "pierced"
+   ],
+   "seed_members": [
+    "clouds",
+    "see",
+    "pierced",
+    "mourn",
+    "tribes"
+   ]
+  },
+  {
+   "id": "rev3.5→matt10.32",
+   "family": "Gospels: partition",
+   "seed": "gnt:Rev 3:5",
+   "forward": 15.5,
+   "reverse": 26.6,
+   "supplied_forward": 0,
+   "supplied_reverse": 1,
+   "lxx_to_target": 36.2,
+   "lxx_best_for_target": "Γένεσις 19:37",
+   "lxx_members_of_emission": "1 of 2",
+   "lxx_to_seed": 37.8,
+   "lxx_best_for_seed": "Ψαλμοί 137:1",
+   "lxx_members_of_seed": "2 of 3",
+   "emitted": [
+    "confess",
+    "father"
+   ],
+   "seed_members": [
+    "confess",
+    "father",
+    "angels"
+   ]
+  },
+  {
+   "id": "rev3.5→luke12.8",
+   "family": "Gospels: partition",
+   "seed": "gnt:Rev 3:5",
+   "forward": 15.5,
+   "reverse": 26.7,
+   "supplied_forward": 0,
+   "supplied_reverse": 1,
+   "lxx_to_target": 19.6,
+   "lxx_best_for_target": "Ψαλμοί 137:1",
+   "lxx_members_of_emission": "2 of 2",
+   "lxx_to_seed": 37.8,
+   "lxx_best_for_seed": "Ψαλμοί 137:1",
+   "lxx_members_of_seed": "2 of 3",
+   "emitted": [
+    "confess",
+    "angels"
+   ],
+   "seed_members": [
+    "confess",
+    "father",
+    "angels"
+   ]
+  },
+  {
+   "id": "rev19.9→matt22.3",
+   "family": "Gospels: partition",
+   "seed": "gnt:Rev 19:9",
+   "forward": 20.3,
+   "reverse": 31.4,
+   "supplied_forward": 0,
+   "supplied_reverse": 1,
+   "lxx_to_target": 36.2,
+   "lxx_best_for_target": "Γένεσις 10:3",
+   "lxx_members_of_emission": "1 of 2",
+   "lxx_to_seed": 54.3,
+   "lxx_best_for_seed": "Γένεσις 10:3",
+   "lxx_members_of_seed": "1 of 3",
+   "emitted": [
+    "wedding",
+    "called"
+   ],
+   "seed_members": [
+    "supper",
+    "wedding",
+    "called"
+   ]
+  },
+  {
+   "id": "rev19.9→luke14.17",
+   "family": "Gospels: partition",
+   "seed": "gnt:Rev 19:9",
+   "forward": 15.5,
+   "reverse": 26.7,
+   "supplied_forward": 0,
+   "supplied_reverse": 1,
+   "lxx_to_target": 36.2,
+   "lxx_best_for_target": "Γένεσις 43:32",
+   "lxx_members_of_emission": "1 of 2",
+   "lxx_to_seed": 54.3,
+   "lxx_best_for_seed": "Γένεσις 10:3",
+   "lxx_members_of_seed": "1 of 3",
+   "emitted": [
+    "supper",
+    "called"
+   ],
+   "seed_members": [
+    "supper",
+    "wedding",
+    "called"
+   ]
+  },
+  {
+   "id": "rev5.2→mark1.7",
+   "family": "Gospels: partition",
+   "seed": "gnt:Rev 5:2",
+   "forward": 57.1,
+   "reverse": 57.8,
+   "supplied_forward": 2,
+   "supplied_reverse": 2,
+   "lxx_to_target": 75.2,
+   "lxx_best_for_target": "Ἰωήλ 2:11",
+   "lxx_members_of_emission": "2 of 5",
+   "lxx_to_seed": 91.7,
+   "lxx_best_for_seed": "Γένεσις 14:5",
+   "lxx_members_of_seed": "1 of 5",
+   "emitted": [
+    "strong",
+    "proclaim",
+    "fit",
+    "loose",
+    "strap"
+   ],
+   "seed_members": [
+    "strong",
+    "proclaim",
+    "worthy",
+    "loose",
+    "seals"
+   ]
+  },
+  {
+   "id": "rev5.2→john1.27",
+   "family": "Gospels: partition",
+   "seed": "gnt:Rev 5:2",
+   "forward": 35.6,
+   "reverse": 57.2,
+   "supplied_forward": 1,
+   "supplied_reverse": 3,
+   "lxx_to_target": 54.3,
+   "lxx_best_for_target": "Ἔξοδος 3:5",
+   "lxx_members_of_emission": "1 of 3",
+   "lxx_to_seed": 91.7,
+   "lxx_best_for_seed": "Γένεσις 14:5",
+   "lxx_members_of_seed": "1 of 5",
+   "emitted": [
+    "worthy",
+    "loose",
+    "strap"
+   ],
+   "seed_members": [
+    "strong",
+    "proclaim",
+    "worthy",
+    "loose",
+    "seals"
+   ]
+  },
+  {
+   "id": "rev3.3→matt24.43",
+   "family": "Gospels: partition",
+   "seed": "gnt:Rev 3:3",
+   "forward": 33.2,
+   "reverse": 34.6,
+   "supplied_forward": 1,
+   "supplied_reverse": 1,
+   "lxx_to_target": 54.3,
+   "lxx_best_for_target": "Ἔξοδος 22:2",
+   "lxx_members_of_emission": "1 of 3",
+   "lxx_to_seed": 54.3,
+   "lxx_best_for_seed": "Ἔξοδος 22:2",
+   "lxx_members_of_seed": "1 of 3",
+   "emitted": [
+    "watch",
+    "thief",
+    "nightwatch"
+   ],
+   "seed_members": [
+    "watch",
+    "thief",
+    "hour"
+   ]
+  },
+  {
+   "id": "rev3.3→luke12.39",
+   "family": "Gospels: partition",
+   "seed": "gnt:Rev 3:3",
+   "forward": 20.3,
+   "reverse": 31.5,
+   "supplied_forward": 0,
+   "supplied_reverse": 1,
+   "lxx_to_target": 36.2,
+   "lxx_best_for_target": "Ἔξοδος 22:2",
+   "lxx_members_of_emission": "1 of 2",
+   "lxx_to_seed": 54.3,
+   "lxx_best_for_seed": "Ἔξοδος 22:2",
+   "lxx_members_of_seed": "1 of 3",
+   "emitted": [
+    "thief",
+    "hour"
+   ],
+   "seed_members": [
+    "watch",
+    "thief",
+    "hour"
+   ]
+  },
+  {
+   "id": "rev16.18+1.14→matt28.2-3",
+   "family": "Gospels: Matthew against Mark",
+   "seed": "gnt:Rev 16:18 + Rev 1:14",
+   "forward": 48.8,
+   "reverse": 36.5,
+   "supplied_forward": 1,
+   "supplied_reverse": 1,
+   "lxx_to_target": 75.2,
+   "lxx_best_for_target": "Γένεσις 26:28",
+   "lxx_members_of_emission": "2 of 5",
+   "lxx_to_seed": 75.2,
+   "lxx_best_for_seed": "Γένεσις 26:28",
+   "lxx_members_of_seed": "2 of 5",
+   "emitted": [
+    "quake",
+    "happened",
+    "great",
+    "clothing",
+    "snow"
+   ],
+   "seed_members": [
+    "quake",
+    "happened",
+    "great",
+    "hair",
+    "snow"
+   ]
+  },
+  {
+   "id": "rev6.12→matt8.24",
+   "family": "Gospels: Matthew against Mark",
+   "seed": "gnt:Rev 6:12",
+   "forward": 12.5,
+   "reverse": 13.9,
+   "supplied_forward": 0,
+   "supplied_reverse": 0,
+   "lxx_to_target": 37.8,
+   "lxx_best_for_target": "Γένεσις 26:28",
+   "lxx_members_of_emission": "2 of 3",
+   "lxx_to_seed": 37.8,
+   "lxx_best_for_seed": "Γένεσις 26:28",
+   "lxx_members_of_seed": "2 of 3",
+   "emitted": [
+    "quake",
+    "great",
+    "happened"
+   ],
+   "seed_members": [
+    "quake",
+    "great",
+    "happened"
+   ]
+  },
+  {
+   "id": "rev13.13-14→john2.11",
+   "family": "John: the signs reversed",
+   "seed": "gnt:Rev 13:13-14",
+   "forward": 26.8,
+   "reverse": 27.9,
+   "supplied_forward": 1,
+   "supplied_reverse": 1,
+   "lxx_to_target": 37.8,
+   "lxx_best_for_target": "Γένεσις 1:14",
+   "lxx_members_of_emission": "2 of 3",
+   "lxx_to_seed": 37.8,
+   "lxx_best_for_seed": "Γένεσις 1:14",
+   "lxx_members_of_seed": "2 of 3",
+   "emitted": [
+    "does",
+    "signs",
+    "jesus"
+   ],
+   "seed_members": [
+    "does",
+    "signs",
+    "beast"
+   ]
+  },
+  {
+   "id": "rev18.23→john3.29",
+   "family": "John: the signs reversed",
+   "seed": "gnt:Rev 18:23",
+   "forward": 18.9,
+   "reverse": 20.0,
+   "supplied_forward": 0,
+   "supplied_reverse": 0,
+   "lxx_to_target": 37.8,
+   "lxx_best_for_target": "Γένεσις 4:23",
+   "lxx_members_of_emission": "2 of 3",
+   "lxx_to_seed": 37.8,
+   "lxx_best_for_seed": "Γένεσις 4:23",
+   "lxx_members_of_seed": "2 of 3",
+   "emitted": [
+    "voice",
+    "groom",
+    "heard"
+   ],
+   "seed_members": [
+    "voice",
+    "groom",
+    "heard"
+   ]
+  },
+  {
+   "id": "rev18.23→john5.35",
+   "family": "John: the signs reversed",
+   "seed": "gnt:Rev 18:23",
+   "forward": 18.9,
+   "reverse": 20.0,
+   "supplied_forward": 0,
+   "supplied_reverse": 0,
+   "lxx_to_target": 37.8,
+   "lxx_best_for_target": "Ἔξοδος 27:20",
+   "lxx_members_of_emission": "2 of 3",
+   "lxx_to_seed": 37.8,
+   "lxx_best_for_seed": "Ἔξοδος 27:20",
+   "lxx_members_of_seed": "2 of 3",
+   "emitted": [
+    "light",
+    "lamp",
+    "shine"
+   ],
+   "seed_members": [
+    "light",
+    "lamp",
+    "shine"
+   ]
+  },
+  {
+   "id": "rev18.21→john11.41",
+   "family": "John: the signs reversed",
+   "seed": "gnt:Rev 18:21",
+   "forward": 12.5,
+   "reverse": 13.6,
+   "supplied_forward": 0,
+   "supplied_reverse": 0,
+   "lxx_to_target": 19.6,
+   "lxx_best_for_target": "The_Old_Testament_in_Greek 4:5",
+   "lxx_members_of_emission": "2 of 2",
+   "lxx_to_seed": 19.6,
+   "lxx_best_for_seed": "The_Old_Testament_in_Greek 4:5",
+   "lxx_members_of_seed": "2 of 2",
+   "emitted": [
+    "took",
+    "stone"
+   ],
+   "seed_members": [
+    "took",
+    "stone"
+   ]
+  },
+  {
+   "id": "rev19.18→john6.53",
+   "family": "John: the signs reversed",
+   "seed": "gnt:Rev 19:18",
+   "forward": 33.6,
+   "reverse": 31.7,
+   "supplied_forward": 1,
+   "supplied_reverse": 1,
+   "lxx_to_target": 54.3,
+   "lxx_best_for_target": "Γένεσις 2:21",
+   "lxx_members_of_emission": "1 of 3",
+   "lxx_to_seed": 54.3,
+   "lxx_best_for_seed": "Γένεσις 2:21",
+   "lxx_members_of_seed": "1 of 3",
+   "emitted": [
+    "eat",
+    "flesh",
+    "sonofman"
+   ],
+   "seed_members": [
+    "eat",
+    "flesh",
+    "kings"
+   ]
+  },
+  {
+   "id": "rev16.4→john2.9",
+   "family": "John: the signs reversed",
+   "seed": "gnt:Rev 16:4",
+   "forward": 33.2,
+   "reverse": 34.3,
+   "supplied_forward": 1,
+   "supplied_reverse": 1,
+   "lxx_to_target": 37.8,
+   "lxx_best_for_target": "Γένεσις 1:6",
+   "lxx_members_of_emission": "2 of 3",
+   "lxx_to_seed": 21.2,
+   "lxx_best_for_seed": "Ἔξοδος 7:19",
+   "lxx_members_of_seed": "3 of 3",
+   "emitted": [
+    "water",
+    "became",
+    "wine"
+   ],
+   "seed_members": [
+    "water",
+    "became",
+    "blood"
+   ]
+  },
+  {
+   "id": "philo.her219→rev1.12-13",
+   "family": "Philo → Revelation",
+   "seed": "philo:Quis_rerum_divinarum_heres_sit 219",
+   "forward": 76.7,
+   "reverse": 72.7,
+   "supplied_forward": 3,
+   "supplied_reverse": 3,
+   "lxx_to_target": 56.3,
+   "lxx_best_for_target": "Γένεσις 37:14",
+   "lxx_members_of_emission": "2 of 4",
+   "lxx_to_seed": 56.3,
+   "lxx_best_for_seed": "Ἔξοδος 24:12",
+   "lxx_members_of_seed": "2 of 4",
+   "emitted": [
+    "middle",
+    "seven",
+    "sonofman",
+    "lampstands"
+   ],
+   "seed_members": [
+    "middle",
+    "seventh",
+    "logos",
+    "lampstand"
+   ]
+  },
+  {
+   "id": "philo.deus75→rev2.17",
+   "family": "Philo → Revelation",
+   "seed": "philo:Quod_deus_sit_immutabilis 75",
+   "forward": 55.3,
+   "reverse": 51.3,
+   "supplied_forward": 2,
+   "supplied_reverse": 2,
+   "lxx_to_target": 54.3,
+   "lxx_best_for_target": "Γένεσις 12:7",
+   "lxx_members_of_emission": "1 of 3",
+   "lxx_to_seed": 54.3,
+   "lxx_best_for_seed": "Γένεσις 1:12",
+   "lxx_members_of_seed": "1 of 3",
+   "emitted": [
+    "white",
+    "vote",
+    "give"
+   ],
+   "seed_members": [
+    "condemning",
+    "vote",
+    "bring"
+   ]
+  },
+  {
+   "id": "philo.deus75→acts26.10",
+   "family": "Philo → Revelation → downstream: which form",
+   "seed": "philo:Quod_deus_sit_immutabilis 75",
+   "forward": 17.5,
+   "reverse": 14.8,
+   "supplied_forward": 0,
+   "supplied_reverse": 0,
+   "lxx_to_target": 36.2,
+   "lxx_best_for_target": "Γένεσις 1:12",
+   "lxx_members_of_emission": "1 of 2",
+   "lxx_to_seed": 36.2,
+   "lxx_best_for_seed": "Γένεσις 1:12",
+   "lxx_members_of_seed": "1 of 2",
+   "emitted": [
+    "vote",
+    "bring"
+   ],
+   "seed_members": [
+    "vote",
+    "bring"
+   ]
+  },
+  {
+   "id": "philo.leg3.174-175→rev2.17",
+   "family": "Philo → Revelation",
+   "seed": "philo:Legum_allegoriarum_libri_i_iii 174-175",
+   "forward": 37.0,
+   "reverse": 42.7,
+   "supplied_forward": 1,
+   "supplied_reverse": 2,
+   "lxx_to_target": 36.2,
+   "lxx_best_for_target": "Γένεσις 36:23",
+   "lxx_members_of_emission": "1 of 2",
+   "lxx_to_seed": 21.2,
+   "lxx_best_for_seed": "Δευτερονόμιον 8:16",
+   "lxx_members_of_seed": "3 of 3",
+   "emitted": [
+    "manna",
+    "hidden"
+   ],
+   "seed_members": [
+    "manna",
+    "unknown",
+    "fathers"
+   ]
+  },
+  {
+   "id": "rev2.17→heb9.4",
+   "family": "Philo → Revelation → downstream: which form",
+   "seed": "gnt:Rev 2:17",
+   "forward": 14.5,
+   "reverse": 24.8,
+   "supplied_forward": 0,
+   "supplied_reverse": 1,
+   "lxx_to_target": 18.6,
+   "lxx_best_for_target": "Γένεσις 36:23",
+   "lxx_members_of_emission": "1 of 1",
+   "lxx_to_seed": 36.2,
+   "lxx_best_for_seed": "Γένεσις 36:23",
+   "lxx_members_of_seed": "1 of 2",
+   "emitted": [
+    "manna"
+   ],
+   "seed_members": [
+    "manna",
+    "hidden"
+   ]
+  },
+  {
+   "id": "philo.mos2.114→rev19.12",
+   "family": "Philo → Revelation",
+   "seed": "philo:De_vita_Mosis_lib_i_ii_ 114#2",
+   "forward": 76.7,
+   "reverse": 72.7,
+   "supplied_forward": 3,
+   "supplied_reverse": 3,
+   "lxx_to_target": 56.3,
+   "lxx_best_for_target": "Ἔξοδος 36:28",
+   "lxx_members_of_emission": "2 of 4",
+   "lxx_to_seed": 72.8,
+   "lxx_best_for_seed": "Γένεσις 2:11",
+   "lxx_members_of_seed": "1 of 4",
+   "emitted": [
+    "diadems",
+    "name",
+    "written",
+    "noone"
+   ],
+   "seed_members": [
+    "crown",
+    "name",
+    "engraved",
+    "noother"
+   ]
+  },
+  {
+   "id": "rev1.17→matt28.4-5",
+   "family": "Matthew",
+   "seed": "gnt:Rev 1:17",
+   "forward": 19.3,
+   "reverse": 30.4,
+   "supplied_forward": 0,
+   "supplied_reverse": 1,
+   "lxx_to_target": 36.2,
+   "lxx_best_for_target": "Γένεσις 15:1",
+   "lxx_members_of_emission": "1 of 2",
+   "lxx_to_seed": 54.3,
+   "lxx_best_for_seed": "Γένεσις 14:10",
+   "lxx_members_of_seed": "1 of 3",
+   "emitted": [
+    "asdead",
+    "fearnot"
+   ],
+   "seed_members": [
+    "fell",
+    "asdead",
+    "fearnot"
+   ]
+  },
+  {
+   "id": "rev19.9+19.21+17.14→matt22.3-14",
+   "family": "Matthew",
+   "seed": "gnt:Rev 19:9 + Rev 19:21 + Rev 17:14",
+   "forward": 50.1,
+   "reverse": 39.9,
+   "supplied_forward": 0,
+   "supplied_reverse": 1,
+   "lxx_to_target": 94.3,
+   "lxx_best_for_target": "Ἱερεμίας 31:23",
+   "lxx_members_of_emission": "2 of 6",
+   "lxx_to_seed": 113.6,
+   "lxx_best_for_seed": "Ἱερεμίας 31:23",
+   "lxx_members_of_seed": "2 of 7",
+   "emitted": [
+    "wedding",
+    "called",
+    "rest",
+    "killed",
+    "kletoi",
+    "chosen"
+   ],
+   "seed_members": [
+    "supper",
+    "wedding",
+    "called",
+    "rest",
+    "killed",
+    "kletoi",
+    "chosen"
+   ]
+  },
+  {
+   "id": "rev14.19→matt21.33",
+   "family": "Matthew",
+   "seed": "gnt:Rev 14:19",
+   "forward": 12.5,
+   "reverse": 13.9,
+   "supplied_forward": 0,
+   "supplied_reverse": 0,
+   "lxx_to_target": 36.2,
+   "lxx_best_for_target": "Γένεσις 9:20",
+   "lxx_members_of_emission": "1 of 2",
+   "lxx_to_seed": 36.2,
+   "lxx_best_for_seed": "Γένεσις 9:20",
+   "lxx_members_of_seed": "1 of 2",
+   "emitted": [
+    "vine",
+    "press"
+   ],
+   "seed_members": [
+    "vine",
+    "press"
+   ]
+  },
+  {
+   "id": "rev2.10→matt17.12",
+   "family": "Matthew",
+   "seed": "gnt:Rev 2:10",
+   "forward": 32.0,
+   "reverse": 31.4,
+   "supplied_forward": 1,
+   "supplied_reverse": 1,
+   "lxx_to_target": 36.2,
+   "lxx_best_for_target": "Γένεσις 43:25",
+   "lxx_members_of_emission": "1 of 2",
+   "lxx_to_seed": 36.2,
+   "lxx_best_for_seed": "Ἔξοδος 4:12",
+   "lxx_members_of_seed": "1 of 2",
+   "emitted": [
+    "he",
+    "suffer"
+   ],
+   "seed_members": [
+    "you",
+    "suffer"
+   ]
+  },
+  {
+   "id": "rev1.3→matt26.18",
+   "family": "Matthew",
+   "seed": "gnt:Rev 1:3",
+   "forward": 18.3,
+   "reverse": 17.7,
+   "supplied_forward": 0,
+   "supplied_reverse": 0,
+   "lxx_to_target": 36.2,
+   "lxx_best_for_target": "Γένεσις 6:13",
+   "lxx_members_of_emission": "1 of 2",
+   "lxx_to_seed": 36.2,
+   "lxx_best_for_seed": "Γένεσις 6:13",
+   "lxx_members_of_seed": "1 of 2",
+   "emitted": [
+    "time",
+    "near"
+   ],
+   "seed_members": [
+    "time",
+    "near"
+   ]
+  },
+  {
+   "id": "rev7.9→mark16.5",
+   "family": "Mark",
+   "seed": "gnt:Rev 7:9",
+   "forward": 19.3,
+   "reverse": 17.0,
+   "supplied_forward": 0,
+   "supplied_reverse": 0,
+   "lxx_to_target": 37.8,
+   "lxx_best_for_target": "Μακκαβαίων_Βʹ 14:1",
+   "lxx_members_of_emission": "2 of 3",
+   "lxx_to_seed": 37.8,
+   "lxx_best_for_seed": "Μακκαβαίων_Βʹ 14:1",
+   "lxx_members_of_seed": "2 of 3",
+   "emitted": [
+    "clothed",
+    "robe",
+    "white"
+   ],
+   "seed_members": [
+    "clothed",
+    "robe",
+    "white"
+   ]
+  },
+  {
+   "id": "rev6.15+19.17→mark6.21",
+   "family": "Mark",
+   "seed": "gnt:Rev 6:15 + Rev 19:17",
+   "forward": 52.1,
+   "reverse": 40.1,
+   "supplied_forward": 1,
+   "supplied_reverse": 1,
+   "lxx_to_target": 56.3,
+   "lxx_best_for_target": "Δανιήλ_(Theodotionis_versio) 5:1",
+   "lxx_members_of_emission": "2 of 4",
+   "lxx_to_seed": 56.3,
+   "lxx_best_for_seed": "Δανιήλ_(translatio_Graeca) 5:23",
+   "lxx_members_of_seed": "2 of 4",
+   "emitted": [
+    "magnates",
+    "chiliarchs",
+    "supper",
+    "herod"
+   ],
+   "seed_members": [
+    "magnates",
+    "chiliarchs",
+    "supper",
+    "god"
+   ]
+  },
+  {
+   "id": "rev9.3-4→luke10.19",
+   "family": "Luke",
+   "seed": "gnt:Rev 9:3-4",
+   "forward": 38.8,
+   "reverse": 36.3,
+   "supplied_forward": 1,
+   "supplied_reverse": 1,
+   "lxx_to_target": 56.3,
+   "lxx_best_for_target": "Ἱερεμίας 28:30",
+   "lxx_members_of_emission": "2 of 4",
+   "lxx_to_seed": 56.3,
+   "lxx_best_for_seed": "Ἱερεμίας 28:30",
+   "lxx_members_of_seed": "2 of 4",
+   "emitted": [
+    "givenyou",
+    "authority",
+    "scorpions",
+    "hurt"
+   ],
+   "seed_members": [
+    "given",
+    "authority",
+    "scorpions",
+    "hurt"
+   ]
+  },
+  {
+   "id": "rev5.4→luke4.17",
+   "family": "Luke",
+   "seed": "gnt:Rev 5:4",
+   "forward": 18.9,
+   "reverse": 20.4,
+   "supplied_forward": 0,
+   "supplied_reverse": 0,
+   "lxx_to_target": 37.8,
+   "lxx_best_for_target": "Δευτερονόμιον 24:1",
+   "lxx_members_of_emission": "2 of 3",
+   "lxx_to_seed": 37.8,
+   "lxx_best_for_seed": "Δευτερονόμιον 24:1",
+   "lxx_members_of_seed": "2 of 3",
+   "emitted": [
+    "found",
+    "open",
+    "book"
+   ],
+   "seed_members": [
+    "found",
+    "open",
+    "book"
+   ]
+  },
+  {
+   "id": "rev19.8+19.14→luke23.11",
+   "family": "Luke",
+   "seed": "gnt:Rev 19:8 + Rev 19:14",
+   "forward": 52.1,
+   "reverse": 40.9,
+   "supplied_forward": 1,
+   "supplied_reverse": 1,
+   "lxx_to_target": 72.8,
+   "lxx_best_for_target": "Γένεσις 28:20",
+   "lxx_members_of_emission": "1 of 4",
+   "lxx_to_seed": 72.8,
+   "lxx_best_for_seed": "Γένεσις 28:20",
+   "lxx_members_of_seed": "1 of 4",
+   "emitted": [
+    "clothed",
+    "bright",
+    "armies",
+    "herod"
+   ],
+   "seed_members": [
+    "clothed",
+    "bright",
+    "armies",
+    "heaven"
+   ]
+  },
+  {
+   "id": "rev16.16→luke23.33",
+   "family": "Luke",
+   "seed": "gnt:Rev 16:16",
+   "forward": 15.5,
+   "reverse": 26.7,
+   "supplied_forward": 0,
+   "supplied_reverse": 1,
+   "lxx_to_target": 36.2,
+   "lxx_best_for_target": "Γένεσις 13:4",
+   "lxx_members_of_emission": "1 of 2",
+   "lxx_to_seed": 54.3,
+   "lxx_best_for_seed": "Γένεσις 13:4",
+   "lxx_members_of_seed": "1 of 3",
+   "emitted": [
+    "place",
+    "called"
+   ],
+   "seed_members": [
+    "place",
+    "called",
+    "hebrew"
+   ]
+  },
+  {
+   "id": "rev16.16→john19.17",
+   "family": "John",
+   "seed": "gnt:Rev 16:16",
+   "forward": 33.2,
+   "reverse": 34.3,
+   "supplied_forward": 1,
+   "supplied_reverse": 1,
+   "lxx_to_target": 37.8,
+   "lxx_best_for_target": "Μακκαβαίων_Βʹ 12:21",
+   "lxx_members_of_emission": "2 of 3",
+   "lxx_to_seed": 54.3,
+   "lxx_best_for_seed": "Γένεσις 13:4",
+   "lxx_members_of_seed": "1 of 3",
+   "emitted": [
+    "place",
+    "said",
+    "hebrew"
+   ],
+   "seed_members": [
+    "place",
+    "called",
+    "hebrew"
+   ]
+  },
+  {
+   "id": "rev11.8→john19.20",
+   "family": "John",
+   "seed": "gnt:Rev 11:8",
+   "forward": 43.4,
+   "reverse": 40.5,
+   "supplied_forward": 1,
+   "supplied_reverse": 1,
+   "lxx_to_target": 56.3,
+   "lxx_best_for_target": "Ἔξοδος 18:8",
+   "lxx_members_of_emission": "2 of 4",
+   "lxx_to_seed": 56.3,
+   "lxx_best_for_seed": "Δευτερονόμιον 21:19",
+   "lxx_members_of_seed": "2 of 4",
+   "emitted": [
+    "city",
+    "where",
+    "jesus",
+    "crucified"
+   ],
+   "seed_members": [
+    "city",
+    "where",
+    "lord",
+    "crucified"
+   ]
+  },
+  {
+   "id": "rev2.10→john20.27",
+   "family": "John",
+   "seed": "gnt:Rev 2:10",
+   "forward": 31.0,
+   "reverse": 20.4,
+   "supplied_forward": 1,
+   "supplied_reverse": 0,
+   "lxx_to_target": 54.3,
+   "lxx_best_for_target": "Γένεσις 17:1",
+   "lxx_members_of_emission": "1 of 3",
+   "lxx_to_seed": 36.2,
+   "lxx_best_for_seed": "Γένεσις 17:1",
+   "lxx_members_of_seed": "1 of 2",
+   "emitted": [
+    "be",
+    "faithful",
+    "unfaithful"
+   ],
+   "seed_members": [
+    "be",
+    "faithful"
+   ]
+  },
+  {
+   "id": "rev3.10→john17.15",
+   "family": "John",
+   "seed": "gnt:Rev 3:10",
+   "forward": 34.6,
+   "reverse": 44.4,
+   "supplied_forward": 1,
+   "supplied_reverse": 2,
+   "lxx_to_target": 54.3,
+   "lxx_best_for_target": "Γένεσις 2:6",
+   "lxx_members_of_emission": "1 of 3",
+   "lxx_to_seed": 72.8,
+   "lxx_best_for_seed": "Γένεσις 2:6",
+   "lxx_members_of_seed": "1 of 4",
+   "emitted": [
+    "keep",
+    "outof",
+    "evil"
+   ],
+   "seed_members": [
+    "kept",
+    "keep",
+    "outof",
+    "hour"
+   ]
+  },
+  {
+   "id": "rev9.11→john19.20",
+   "family": "John",
+   "seed": "gnt:Rev 9:11",
+   "forward": 50.1,
+   "reverse": 39.5,
+   "supplied_forward": 2,
+   "supplied_reverse": 1,
+   "lxx_to_target": 56.3,
+   "lxx_best_for_target": "Μακκαβαίων_Βʹ 11:24",
+   "lxx_members_of_emission": "2 of 4",
+   "lxx_to_seed": 54.3,
+   "lxx_best_for_seed": "Γένεσις 2:11",
+   "lxx_members_of_seed": "1 of 3",
+   "emitted": [
+    "written",
+    "hebrew",
+    "greek",
+    "roman"
+   ],
+   "seed_members": [
+    "name",
+    "hebrew",
+    "greek"
+   ]
+  },
+  {
+   "id": "rev21.1→2pet3.13",
+   "family": "Letters the received chronology dates after Revelation",
+   "seed": "gnt:Rev 21:1",
+   "forward": 19.3,
+   "reverse": 26.3,
+   "supplied_forward": 0,
+   "supplied_reverse": 1,
+   "lxx_to_target": 36.2,
+   "lxx_best_for_target": "Γένεσις 1:1",
+   "lxx_members_of_emission": "1 of 2",
+   "lxx_to_seed": 37.8,
+   "lxx_best_for_seed": "Ἔξοδος 24:10",
+   "lxx_members_of_seed": "2 of 3",
+   "emitted": [
+    "heaven",
+    "earth"
+   ],
+   "seed_members": [
+    "saw",
+    "heaven",
+    "earth"
+   ]
+  },
+  {
+   "id": "rev3.3→2pet3.10",
+   "family": "Letters the received chronology dates after Revelation",
+   "seed": "gnt:Rev 3:3",
+   "forward": 16.5,
+   "reverse": 35.2,
+   "supplied_forward": 0,
+   "supplied_reverse": 2,
+   "lxx_to_target": 36.2,
+   "lxx_best_for_target": "Γένεσις 18:10",
+   "lxx_members_of_emission": "1 of 2",
+   "lxx_to_seed": 72.8,
+   "lxx_best_for_seed": "Γένεσις 18:10",
+   "lxx_members_of_seed": "1 of 4",
+   "emitted": [
+    "come",
+    "thief"
+   ],
+   "seed_members": [
+    "watch",
+    "come",
+    "thief",
+    "hour"
+   ]
+  },
+  {
+   "id": "rev5.13→1tim6.16",
+   "family": "Letters the received chronology dates after Revelation",
+   "seed": "gnt:Rev 5:13",
+   "forward": 17.5,
+   "reverse": 36.1,
+   "supplied_forward": 0,
+   "supplied_reverse": 2,
+   "lxx_to_target": 37.8,
+   "lxx_best_for_target": "Ἐσθήρ 9:12",
+   "lxx_members_of_emission": "2 of 3",
+   "lxx_to_seed": 58.6,
+   "lxx_best_for_seed": "Ἠσαΐας 35:10",
+   "lxx_members_of_seed": "3 of 5",
+   "emitted": [
+    "honour",
+    "might",
+    "ages"
+   ],
+   "seed_members": [
+    "blessing",
+    "honour",
+    "glory",
+    "might",
+    "ages"
+   ]
+  },
+  {
+   "id": "rev1.6→jude25",
+   "family": "Letters the received chronology dates after Revelation",
+   "seed": "gnt:Rev 1:6",
+   "forward": 33.0,
+   "reverse": 17.3,
+   "supplied_forward": 1,
+   "supplied_reverse": 0,
+   "lxx_to_target": 58.6,
+   "lxx_best_for_target": "Μακκαβαίων_Δ΄ 18:24",
+   "lxx_members_of_emission": "3 of 5",
+   "lxx_to_seed": 39.8,
+   "lxx_best_for_seed": "Μακκαβαίων_Δ΄ 18:24",
+   "lxx_members_of_seed": "3 of 4",
+   "emitted": [
+    "glory",
+    "might",
+    "ages",
+    "amen",
+    "majesty"
+   ],
+   "seed_members": [
+    "glory",
+    "might",
+    "ages",
+    "amen"
+   ]
+  },
+  {
+   "id": "rev12.7→jude9",
+   "family": "Letters the received chronology dates after Revelation",
+   "seed": "gnt:Rev 12:7",
+   "forward": 58.1,
+   "reverse": 51.1,
+   "supplied_forward": 2,
+   "supplied_reverse": 2,
+   "lxx_to_target": 54.3,
+   "lxx_best_for_target": "Ἀριθμοί 13:18",
+   "lxx_members_of_emission": "1 of 3",
+   "lxx_to_seed": 37.8,
+   "lxx_best_for_seed": "Βασιλειῶν_Βʹ 17:8",
+   "lxx_members_of_seed": "2 of 3",
+   "emitted": [
+    "dispute",
+    "michael",
+    "devil"
+   ],
+   "seed_members": [
+    "war",
+    "michael",
+    "dragon"
+   ]
+  },
+  {
+   "id": "rev2.10→2tim4.8",
+   "family": "Letters the received chronology dates after Revelation",
+   "seed": "gnt:Rev 2:10",
+   "forward": 40.0,
+   "reverse": 34.7,
+   "supplied_forward": 1,
+   "supplied_reverse": 1,
+   "lxx_to_target": 37.8,
+   "lxx_best_for_target": "Ἰουδίθ 16:7",
+   "lxx_members_of_emission": "2 of 3",
+   "lxx_to_seed": 37.8,
+   "lxx_best_for_seed": "Ἰουδίθ 16:7",
+   "lxx_members_of_seed": "2 of 3",
+   "emitted": [
+    "give",
+    "crown",
+    "right"
+   ],
+   "seed_members": [
+    "give",
+    "crown",
+    "life"
+   ]
+  },
+  {
+   "id": "rev19.16→1tim6.15",
+   "family": "Letters the received chronology dates after Revelation",
+   "seed": "gnt:Rev 19:16",
+   "forward": 12.5,
+   "reverse": 10.6,
+   "supplied_forward": 0,
+   "supplied_reverse": 0,
+   "lxx_to_target": 19.6,
+   "lxx_best_for_target": "Δανιήλ_(translatio_Graeca) 4:34",
+   "lxx_members_of_emission": "2 of 2",
+   "lxx_to_seed": 19.6,
+   "lxx_best_for_seed": "Δανιήλ_(translatio_Graeca) 4:34",
+   "lxx_members_of_seed": "2 of 2",
+   "emitted": [
+    "king",
+    "lord"
+   ],
+   "seed_members": [
+    "king",
+    "lord"
+   ]
+  },
+  {
+   "id": "rev2.10→jas1.12",
+   "family": "The letters: the run case",
+   "seed": "gnt:Rev 2:10",
+   "forward": 35.8,
+   "reverse": 31.9,
+   "supplied_forward": 1,
+   "supplied_reverse": 1,
+   "lxx_to_target": 36.2,
+   "lxx_best_for_target": "Γένεσις 27:46",
+   "lxx_members_of_emission": "1 of 2",
+   "lxx_to_seed": 36.2,
+   "lxx_best_for_seed": "Γένεσις 12:7",
+   "lxx_members_of_seed": "1 of 2",
+   "emitted": [
+    "receive",
+    "crown"
+   ],
+   "seed_members": [
+    "give",
+    "crown"
+   ]
+  }
+ ],
+ "joint": [
+  {
+   "seed": "gnt:Rev 1:7",
+   "targets": [
+    "gnt:Matt 24:30",
+    "gnt:John 19:37"
+   ],
+   "forward_joint": 38.5,
+   "merge_into_seed": 30.6,
+   "seed_members_in_neither_target": [],
+   "septuagint_to_each_target": 76.0
+  },
+  {
+   "seed": "gnt:Rev 3:5",
+   "targets": [
+    "gnt:Matt 10:32",
+    "gnt:Luke 12:8"
+   ],
+   "forward_joint": 22.3,
+   "merge_into_seed": 26.6,
+   "seed_members_in_neither_target": [],
+   "septuagint_to_each_target": 55.8
+  },
+  {
+   "seed": "gnt:Rev 19:9",
+   "targets": [
+    "gnt:Matt 22:3",
+    "gnt:Luke 14:17"
+   ],
+   "forward_joint": 27.1,
+   "merge_into_seed": 26.6,
+   "seed_members_in_neither_target": [],
+   "septuagint_to_each_target": 72.4
+  },
+  {
+   "seed": "gnt:Rev 5:2",
+   "targets": [
+    "gnt:Mark 1:7",
+    "gnt:John 1:27"
+   ],
+   "forward_joint": 84.0,
+   "merge_into_seed": 46.4,
+   "seed_members_in_neither_target": [
+    "seals"
+   ],
+   "septuagint_to_each_target": 129.5
+  },
+  {
+   "seed": "gnt:Rev 3:3",
+   "targets": [
+    "gnt:Matt 24:43",
+    "gnt:Luke 12:39",
+    "gnt:2Pet 3:10"
+   ],
+   "forward_joint": 52.7,
+   "merge_into_seed": 32.5,
+   "seed_members_in_neither_target": [],
+   "septuagint_to_each_target": 126.7
+  },
+  {
+   "seed": "gnt:Rev 18:23",
+   "targets": [
+    "gnt:John 3:29",
+    "gnt:John 5:35"
+   ],
+   "forward_joint": 29.1,
+   "merge_into_seed": 26.0,
+   "seed_members_in_neither_target": [],
+   "septuagint_to_each_target": 75.6
+  },
+  {
+   "seed": "gnt:Rev 2:10",
+   "targets": [
+    "gnt:Matt 17:12",
+    "gnt:John 20:27",
+    "gnt:2Tim 4:8",
+    "gnt:Jas 1:12"
+   ],
+   "forward_joint": 112.8,
+   "merge_into_seed": 54.3,
+   "seed_members_in_neither_target": [
+    "you"
+   ],
+   "septuagint_to_each_target": 164.5
+  },
+  {
+   "seed": "gnt:Rev 16:16",
+   "targets": [
+    "gnt:Luke 23:33",
+    "gnt:John 19:17"
+   ],
+   "forward_joint": 40.0,
+   "merge_into_seed": 26.3,
+   "seed_members_in_neither_target": [],
+   "septuagint_to_each_target": 74.0
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "rows": {
+  "P→R": 116,
+  "Revelation verses": 405,
+  "1 Maccabees rows (control)": 274,
+  "1 Maccabees verses": 921
+ },
+ "rows_per_verse": {
+  "Revelation": 0.286,
+  "1 Maccabees": 0.298
+ },
+ "by_prophet": {
+  "Jer": 31,
+  "Isa": 27,
+  "Dan": 23,
+  "Ezek": 20,
+  "Zech": 8,
+  "Mal": 2,
+  "Zeph": 1,
+  "Amos": 1,
+  "Hos": 1,
+  "Hag": 1,
+  "Mic": 1
+ },
+ "direction_with_frozen_signs": {
+  "EXP": {
+   "rows": 116,
+   "recovered": 66,
+   "rate": 0.569,
+   "p": 0.08171158623877436
+  },
+  "NAMES": {
+   "rows": 108,
+   "recovered": 95,
+   "rate": 0.88,
+   "p": 7.324570024636517e-17
+  },
+  "NAT": {
+   "rows": 104,
+   "recovered": 70,
+   "rate": 0.673,
+   "p": 0.00026714209499008074
+  },
+  "NV": {
+   "rows": 14,
+   "recovered": 8,
+   "rate": 0.571,
+   "p": 0.395263671875
+  },
+  "PAST": {
+   "rows": 0,
+   "recovered": 0,
+   "rate": null,
+   "p": null
+  },
+  "RES": {
+   "rows": 104,
+   "recovered": 58,
+   "rate": 0.558,
+   "p": 0.14034516451708962
+  }
+ },
+ "order": {
+  "Isa→Rev": {
+   "rows": 27,
+   "rho": -0.275,
+   "p": 0.9195
+  },
+  "Jer→Rev": {
+   "rows": 31,
+   "rho": -0.324,
+   "p": 0.968
+  },
+  "Ezek→Rev": {
+   "rows": 20,
+   "rho": 0.534,
+   "p": 0.0075
+  },
+  "Dan→Rev": {
+   "rows": 23,
+   "rho": 0.09,
+   "p": 0.3283
+  },
+  "Zech→Rev": {
+   "rows": 8,
+   "rho": 0.238,
+   "p": 0.2919
+  },
+  "Kgdms→Chron": {
+   "rows": 715,
+   "rho": 0.568,
+   "p": 0.0005
+  },
+  "Kgdms→AJ": {
+   "rows": 529,
+   "rho": 0.478,
+   "p": 0.0005
+  },
+  "Rev→Matt (ledger)": {
+   "rows": 158,
+   "rho": -0.061,
+   "p": 0.7741
+  }
+ }
+}
