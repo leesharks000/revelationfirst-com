@@ -1128,6 +1128,652 @@
   "note": "FRAME"
  },
  {
+  "locus": "Gal 1:6",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "ἐν τάχει (1:1, 22:6); ἔρχομαι ταχύ (2:16, 3:11, 22:7, 12, 20)",
+  "what": "the quickness of the coming becomes the quickness of the leaving",
+  "ops": [
+   "INVERT"
+  ],
+  "note": "morphology (ταχεω / ταχει, ταχυ)"
+ },
+ {
+  "locus": "Gal 1:8",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "14:6, \"another angel flying in mid-heaven, having an eternal gospel to preach (εὐαγγελίσαι) to every nation\"",
+  "what": "Revelation's one angel who preaches a gospel from heaven; Galatians binds any angel from heaven to the gospel received",
+  "ops": [
+   "TRANSFER",
+   "POSITION"
+  ],
+  "note": "common words in a rare configuration (ἄγγελος, οὐρανός; εὐαγγελ- is one marked family, below the bar)"
+ },
+ {
+  "locus": "Gal 3:8",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "10:7, \"the mystery of God is finished, as he preached the gospel (εὐηγγέλισεν) to his servants the prophets\"",
+  "what": "the gospel announced beforehand to the prophets becomes the gospel announced beforehand to Abraham",
+  "ops": [
+   "TURN"
+  ],
+  "note": "the preverb, and the configuration"
+ },
+ {
+  "locus": "Gal 1:10",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "1:1, \"to show his servants (δούλοις)… to his servant (δούλῳ) John\"",
+  "what": "the sender takes the seer's title",
+  "ops": [
+   "POSITION"
+  ],
+  "note": "common word"
+ },
+ {
+  "locus": "Gal 1:14",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "3:19, ζήλευε οὖν καὶ μετανόησον (Laodicea)",
+  "what": "the commanded zeal said three ways: the persecutor's, the rivals', and the good",
+  "ops": [
+   "SPLIT"
+  ],
+  "note": "morphology (ζηλωτ / ζηλευ)"
+ },
+ {
+  "locus": "Gal 4:17",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "3:19, ζήλευε οὖν καὶ μετανόησον (Laodicea)",
+  "what": "the commanded zeal said three ways: the persecutor's, the rivals', and the good",
+  "ops": [
+   "SPLIT"
+  ],
+  "note": "morphology (ζηλωτ / ζηλευ)"
+ },
+ {
+  "locus": "Gal 4:18",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "3:19, ζήλευε οὖν καὶ μετανόησον (Laodicea)",
+  "what": "the commanded zeal said three ways: the persecutor's, the rivals', and the good",
+  "ops": [
+   "SPLIT"
+  ],
+  "note": "morphology (ζηλωτ / ζηλευ)"
+ },
+ {
+  "locus": "Gal 1:17",
+  "kind": "reading (P16) candidate",
+  "source": "Revelation",
+  "place": "12:6, 12:14: the woman flees into the wilderness (ἔρημον), 1,260 days, \"a time and times and half a time\"; Gal 4:25 sets Sinai in Arabia",
+  "what": "the wilderness sojourn and its term. *Candidate*: three years against three and a half",
+  "ops": [
+   "POSITION"
+  ],
+  "note": "number, and the figure"
+ },
+ {
+  "locus": "Gal 1:18",
+  "kind": "reading (P16) candidate",
+  "source": "Revelation",
+  "place": "12:6, 12:14: the woman flees into the wilderness (ἔρημον), 1,260 days, \"a time and times and half a time\"; Gal 4:25 sets Sinai in Arabia",
+  "what": "the wilderness sojourn and its term. *Candidate*: three years against three and a half",
+  "ops": [
+   "POSITION"
+  ],
+  "note": "number, and the figure"
+ },
+ {
+  "locus": "Gal 2:1",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "4:1, Ἀνάβα ὧδε; 11:12, Ἀνάβατε ὧδε… καὶ ἀνέβησαν; 21:2, 10, the city",
+  "what": "the seer's ascent by revelation becomes the sender's journey up to the earthly Jerusalem",
+  "ops": [
+   "TURN"
+  ],
+  "note": "common verb, and the configuration"
+ },
+ {
+  "locus": "Gal 2:2",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "4:1, Ἀνάβα ὧδε; 11:12, Ἀνάβατε ὧδε… καὶ ἀνέβησαν; 21:2, 10, the city",
+  "what": "the seer's ascent by revelation becomes the sender's journey up to the earthly Jerusalem",
+  "ops": [
+   "TURN"
+  ],
+  "note": "common verb, and the configuration"
+ },
+ {
+  "locus": "Gal 2:7",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "7:4–9, the sealed of the tribes of Israel (144,000), then \"a great multitude from every nation\"",
+  "what": "Revelation's two companies, Israel's tribes and the nations, become two apostolates",
+  "ops": [
+   "DIVIDE"
+  ],
+  "note": "no word shared (Revelation has no περιτομή)"
+ },
+ {
+  "locus": "Gal 2:8",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "7:4–9, the sealed of the tribes of Israel (144,000), then \"a great multitude from every nation\"",
+  "what": "Revelation's two companies, Israel's tribes and the nations, become two apostolates",
+  "ops": [
+   "DIVIDE"
+  ],
+  "note": "no word shared (Revelation has no περιτομή)"
+ },
+ {
+  "locus": "Gal 2:9",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "7:4–9, the sealed of the tribes of Israel (144,000), then \"a great multitude from every nation\"",
+  "what": "Revelation's two companies, Israel's tribes and the nations, become two apostolates",
+  "ops": [
+   "DIVIDE"
+  ],
+  "note": "no word shared (Revelation has no περιτομή)"
+ },
+ {
+  "locus": "Gal 2:19",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "11:8–11, the witnesses lie dead in the city \"where also their Lord was crucified\"; after three and a half days \"the breath of life from God entered into them (εἰσῆλθεν ἐν αὐτοῖς)\"",
+  "what": "the witnesses' death at the place of the crucifixion, and life entering into them, said as the sender's own death with Christ and Christ's life in him",
+  "ops": [
+   "INTERIORIZE"
+  ],
+  "note": "different words (συσταυρόω / σταυρόω is the one join, below the bar)"
+ },
+ {
+  "locus": "Gal 2:20",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "11:8–11, the witnesses lie dead in the city \"where also their Lord was crucified\"; after three and a half days \"the breath of life from God entered into them (εἰσῆλθεν ἐν αὐτοῖς)\"",
+  "what": "the witnesses' death at the place of the crucifixion, and life entering into them, said as the sender's own death with Christ and Christ's life in him",
+  "ops": [
+   "INTERIORIZE"
+  ],
+  "note": "different words (συσταυρόω / σταυρόω is the one join, below the bar)"
+ },
+ {
+  "locus": "Gal 3:1",
+  "kind": "reading (P16) candidate",
+  "source": "Revelation",
+  "place": "18:23, \"by your sorcery (φαρμακείᾳ) all the nations were deceived\"; 9:21, 21:8, 22:15",
+  "what": "the deceiving sorcery of Babylon, said of the churches' rivals. *Candidate*",
+  "ops": [
+   "TRANSFER"
+  ],
+  "note": "no word shared"
+ },
+ {
+  "locus": "Gal 3:10",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "22:18–19, \"the plagues written in this book (τὰς γεγραμμένας ἐν τῷ βιβλίῳ τούτῳ)\"",
+  "what": "Galatians departs from the Septuagint of Deut 27:26 (\"in all the words of this law\") towards \"written in the book\", which is the formula of Deut 28:58 and 29:20, 27 and of Rev 22:18–19. The Septuagint field of the curses written in the book is shared; Revelation takes it for its book, and Galatians for the book of the law. Deut 29:20 also has \"the Lord will blot out his name\", the figure of Rev 3:5",
+  "ops": [
+   "FUSE",
+   "WORDS"
+  ],
+  "note": "FUSE inside one field (P13.4); the instrument found Deut 27:26 and could not see the change"
+ },
+ {
+  "locus": "Gal 3:13",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "5:9, \"you were slain and purchased (ἠγόρασας) for God by your blood from every tribe\"; 14:3–4, \"those purchased (ἠγορασμένοι) from the earth… from among men\"",
+  "what": "the purchase by the Lamb's blood becomes redemption from the curse of the law",
+  "ops": [
+   "TURN"
+  ],
+  "note": "the preverb, and the bar"
+ },
+ {
+  "locus": "Gal 4:5",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "5:9, \"you were slain and purchased (ἠγόρασας) for God by your blood from every tribe\"; 14:3–4, \"those purchased (ἠγορασμένοι) from the earth… from among men\"",
+  "what": "the purchase by the Lamb's blood becomes redemption from the curse of the law",
+  "ops": [
+   "TURN"
+  ],
+  "note": "the preverb, and the bar"
+ },
+ {
+  "locus": "Gal 3:19",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "20:3, \"he shut (ἔκλεισεν) and sealed over him… until (ἄχρι) the thousand years are finished\"; 1:19, ἃ μέλλει",
+  "what": "Satan shut in the abyss until a term becomes everyone shut under sin until the faith is revealed. With μέλλω + ἀποκαλύπτω (J4, P13)",
+  "ops": [
+   "INVERT"
+  ],
+  "note": "the preverb (συγκλείω / κλείω); configuration"
+ },
+ {
+  "locus": "Gal 3:22",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "20:3, \"he shut (ἔκλεισεν) and sealed over him… until (ἄχρι) the thousand years are finished\"; 1:19, ἃ μέλλει",
+  "what": "Satan shut in the abyss until a term becomes everyone shut under sin until the faith is revealed. With μέλλω + ἀποκαλύπτω (J4, P13)",
+  "ops": [
+   "INVERT"
+  ],
+  "note": "the preverb (συγκλείω / κλείω); configuration"
+ },
+ {
+  "locus": "Gal 3:23",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "20:3, \"he shut (ἔκλεισεν) and sealed over him… until (ἄχρι) the thousand years are finished\"; 1:19, ἃ μέλλει",
+  "what": "Satan shut in the abyss until a term becomes everyone shut under sin until the faith is revealed. With μέλλω + ἀποκαλύπτω (J4, P13)",
+  "ops": [
+   "INVERT"
+  ],
+  "note": "the preverb (συγκλείω / κλείω); configuration"
+ },
+ {
+  "locus": "Gal 3:24",
+  "kind": "reading (P16) candidate",
+  "source": "Revelation",
+  "place": "3:19, \"those I love I reprove and discipline (παιδεύω)\" (Laodicea)",
+  "what": "Laodicea's discipline becomes the law's guardianship, which ends with faith. *Candidate*",
+  "ops": [
+   "INVERT"
+  ],
+  "note": "morphology"
+ },
+ {
+  "locus": "Gal 3:25",
+  "kind": "reading (P16) candidate",
+  "source": "Revelation",
+  "place": "3:19, \"those I love I reprove and discipline (παιδεύω)\" (Laodicea)",
+  "what": "Laodicea's discipline becomes the law's guardianship, which ends with faith. *Candidate*",
+  "ops": [
+   "INVERT"
+  ],
+  "note": "morphology"
+ },
+ {
+  "locus": "Gal 3:27",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "3:4–5, 3:18, 7:9, 7:14: white robes, washed in the blood of the Lamb; 1:13, 19:14, ἐνδεδυμένον",
+  "what": "being clothed in white, washed in the Lamb's blood, becomes putting on Christ",
+  "ops": [
+   "INTERIORIZE"
+  ],
+  "note": "common verb"
+ },
+ {
+  "locus": "Gal 4:4",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "6:11, \"rest a little time (χρόνον) yet, until… be fulfilled (πληρωθῶσιν)\"; 10:6, \"there shall be time (χρόνος) no longer\"; with 12:5 the son born",
+  "what": "the time to be filled, and the time that ends, as the moment of the son's birth",
+  "ops": [
+   "TURN"
+  ],
+  "note": "common words in a rare configuration"
+ },
+ {
+  "locus": "Gal 4:15",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "1:3, Μακάριος ὁ ἀναγινώσκων καὶ οἱ ἀκούοντες, the first of Revelation's seven blessings; 3:17–18, \"you are blind… eye-salve to anoint your eyes\" (Laodicea)",
+  "what": "the blessing of the one who reads and hears, lost; the eye-salve that gives sight becomes the eyes given away",
+  "ops": [
+   "INVERT"
+  ],
+  "note": "morphology (μακαρισμός); configuration"
+ },
+ {
+  "locus": "Gal 4:16",
+  "kind": "reading (P16) candidate",
+  "source": "Revelation",
+  "place": "3:14, ὁ μάρτυς ὁ πιστὸς καὶ ἀληθινός (Laodicea); 11:5, 11:12, the witnesses' enemies (ἐχθροί)",
+  "what": "the true witness and the witnesses' enemies; the sender as the witness treated as an enemy. *Candidate*",
+  "ops": [
+   "POSITION"
+  ],
+  "note": "common words"
+ },
+ {
+  "locus": "Gal 4:29",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "12:9, 12:13, the dragon cast down (ἐβλήθη), then persecuting (ἐδίωξεν) the woman",
+  "what": "in both, the one cast out is the one who persecutes. Galatians gives the dragon's place to the son of the slave woman, from Gen 21:9–10. On the received account the persecution is the haggadic reading of Ishmael's \"playing\" (from memory)",
+  "ops": [
+   "ALLEGORIZE",
+   "POSITION"
+  ],
+  "note": "different verbs (ἐκβάλλω / βάλλω, a preverb, and the configuration)"
+ },
+ {
+  "locus": "Gal 4:30",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "12:9, 12:13, the dragon cast down (ἐβλήθη), then persecuting (ἐδίωξεν) the woman",
+  "what": "in both, the one cast out is the one who persecutes. Galatians gives the dragon's place to the son of the slave woman, from Gen 21:9–10. On the received account the persecution is the haggadic reading of Ishmael's \"playing\" (from memory)",
+  "ops": [
+   "ALLEGORIZE",
+   "POSITION"
+  ],
+  "note": "different verbs (ἐκβάλλω / βάλλω, a preverb, and the configuration)"
+ },
+ {
+  "locus": "Gal 5:3",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "22:18, \"I testify (Μαρτυρῶ ἐγὼ) to everyone (παντὶ) who hears… if anyone adds, God will add to him the plagues\"",
+  "what": "the same speech act: testifying, to everyone, a condition, and what is added in return. Adding to the book brings the plagues; adding circumcision brings the whole law",
+  "ops": [
+   "TRANSFER"
+  ],
+  "note": "morphology (μαρτύρομαι / μαρτυρῶ), and a speech act"
+ },
+ {
+  "locus": "Gal 5:2",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "1:9, Ἐγὼ Ἰωάνης; 22:8, Κἀγὼ Ἰωάνης; 22:16, Ἐγὼ Ἰησοῦς",
+  "what": "the self-naming of the sender in the first person, as the seer and the Lord name themselves",
+  "ops": [
+   "SPEAKER"
+  ],
+  "note": "common words"
+ },
+ {
+  "locus": "Gal 5:4",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "2:5, μνημόνευε οὖν πόθεν πέπτωκες (Ephesus)",
+  "what": "the fall of Ephesus",
+  "ops": [
+   "SPEAKER"
+  ],
+  "note": "morphology"
+ },
+ {
+  "locus": "Gal 5:10",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "2:2–3, οὐ δύνῃ βαστάσαι κακούς… ἐβάστασας (Ephesus); 17:7, the beast that carries (βαστάζοντος) the woman",
+  "what": "Ephesus's bearing distributed through the letter: the troubler bears the judgement, each bears the others' burdens and his own, the sender bears the marks. P11.2 has 6:2 and 6:5",
+  "ops": [
+   "SPLIT"
+  ],
+  "note": "the instrument weighs βαστάζω low"
+ },
+ {
+  "locus": "Gal 6:2",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "2:2–3, οὐ δύνῃ βαστάσαι κακούς… ἐβάστασας (Ephesus); 17:7, the beast that carries (βαστάζοντος) the woman",
+  "what": "Ephesus's bearing distributed through the letter: the troubler bears the judgement, each bears the others' burdens and his own, the sender bears the marks. P11.2 has 6:2 and 6:5",
+  "ops": [
+   "SPLIT"
+  ],
+  "note": "the instrument weighs βαστάζω low"
+ },
+ {
+  "locus": "Gal 6:5",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "2:2–3, οὐ δύνῃ βαστάσαι κακούς… ἐβάστασας (Ephesus); 17:7, the beast that carries (βαστάζοντος) the woman",
+  "what": "Ephesus's bearing distributed through the letter: the troubler bears the judgement, each bears the others' burdens and his own, the sender bears the marks. P11.2 has 6:2 and 6:5",
+  "ops": [
+   "SPLIT"
+  ],
+  "note": "the instrument weighs βαστάζω low"
+ },
+ {
+  "locus": "Gal 6:17",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "2:2–3, οὐ δύνῃ βαστάσαι κακούς… ἐβάστασας (Ephesus); 17:7, the beast that carries (βαστάζοντος) the woman",
+  "what": "Ephesus's bearing distributed through the letter: the troubler bears the judgement, each bears the others' burdens and his own, the sender bears the marks. P11.2 has 6:2 and 6:5",
+  "ops": [
+   "SPLIT"
+  ],
+  "note": "the instrument weighs βαστάζω low"
+ },
+ {
+  "locus": "Gal 5:15",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "11:5, fire from the witnesses' mouths devours (κατεσθίει) their enemies; 12:4, the dragon waits to devour the child; 20:9, fire devours (κατέφαγεν) the armies",
+  "what": "the devouring of the witnesses' fire, the dragon and the last battle, said of a church devouring itself",
+  "ops": [
+   "INTERIORIZE"
+  ],
+  "note": "κατεσθίω deprefixed is ἐσθίω, too common to weigh"
+ },
+ {
+  "locus": "Gal 5:16",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "1:10, 4:2, 17:3, 21:10, ἐγενόμην ἐν Πνεύματι: the seer's state in the vision",
+  "what": "the visionary's being in the Spirit becomes the community's walking by the Spirit",
+  "ops": [
+   "INTERIORIZE"
+  ],
+  "note": "common word, different construction"
+ },
+ {
+  "locus": "Gal 5:18",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "1:10, 4:2, 17:3, 21:10, ἐγενόμην ἐν Πνεύματι: the seer's state in the vision",
+  "what": "the visionary's being in the Spirit becomes the community's walking by the Spirit",
+  "ops": [
+   "INTERIORIZE"
+  ],
+  "note": "common word, different construction"
+ },
+ {
+  "locus": "Gal 5:25",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "1:10, 4:2, 17:3, 21:10, ἐγενόμην ἐν Πνεύματι: the seer's state in the vision",
+  "what": "the visionary's being in the Spirit becomes the community's walking by the Spirit",
+  "ops": [
+   "INTERIORIZE"
+  ],
+  "note": "common word, different construction"
+ },
+ {
+  "locus": "Gal 3:3",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "1:10, 4:2, 17:3, 21:10, ἐγενόμην ἐν Πνεύματι: the seer's state in the vision",
+  "what": "the visionary's being in the Spirit becomes the community's walking by the Spirit",
+  "ops": [
+   "INTERIORIZE"
+  ],
+  "note": "common word, different construction"
+ },
+ {
+  "locus": "Gal 6:3",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "3:17, \"you say, I am rich… and you do not know that you are wretched\" (Laodicea); 3:1, \"you have a name that you live, and you are dead\" (Sardis)",
+  "what": "the unpraised churches' self-estimate against their state, said as a rule for each",
+  "ops": [
+   "TRANSFER"
+  ],
+  "note": "no word shared"
+ },
+ {
+  "locus": "Gal 6:4",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "2:23, \"I will give to each (ἑκάστῳ) according to your works\"; 22:12, \"to each according to his work\"",
+  "what": "the recompense of each one's work by the one who searches becomes each one's testing of his own work (with J2, P13)",
+  "ops": [
+   "TURN"
+  ],
+  "note": "common words"
+ },
+ {
+  "locus": "Gal 6:7",
+  "kind": "reading (P16) candidate",
+  "source": "Revelation",
+  "place": "12:9, 13:14, 18:23, 20:3, 8, 10: the dragon and the beast who deceive (πλανᾶν)",
+  "what": "the warning against being deceived. *Candidate*",
+  "ops": [
+   "(none named)"
+  ],
+  "note": "common word"
+ },
+ {
+  "locus": "Gal 6:10",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "12:12, \"the devil has come down… knowing that he has little time (ὀλίγον καιρὸν ἔχει)\"; 1:3 and 22:10, ὁ καιρὸς ἐγγύς",
+  "what": "the devil's short time becomes the church's time to do good",
+  "ops": [
+   "INVERT"
+  ],
+  "note": "common words in a rare configuration"
+ },
+ {
+  "locus": "Gal 6:16",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "11:1, \"a reed (κάλαμος) like a rod… measure (μέτρησον) the temple of God and the altar and those who worship in it\"; 21:15–17, the measuring of the city; 7:4, the sealed of Israel",
+  "what": "the measuring rod that marks who is within becomes the rule (κανών, a measure) by which the Israel of God is known",
+  "ops": [
+   "TURN"
+  ],
+  "note": "no word shared"
+ },
+ {
+  "locus": "Gal 6:17",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "14:9–11, whoever takes the beast's mark \"has no rest (ἀνάπαυσιν) day or night\"; 14:13, \"blessed are the dead who die in the Lord from now on (ἀπάρτι)… that they may rest from their labours (κόπων)\"",
+  "what": "Rev 14:9–13 in order: the mark of the beast and no rest; then \"from now on\", rest from labours. Galatians: \"from now on\", no labours, because the marks borne are Jesus's",
+  "ops": [
+   "INVERT",
+   "POSITION"
+  ],
+  "note": "sequence; morphology (στίγμα / χάραγμα, different words; κόπος shared, low weight)"
+ },
+ {
+  "locus": "Gal 3:19",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "15:3–6, the song of Moses and of the Lamb; the tent of the testimony; the seven angels",
+  "what": "the law through angels, Moses unnamed (P16.2)",
+  "ops": [
+   "DIVIDE",
+   "INVERT"
+  ],
+  "note": ""
+ },
+ {
+  "locus": "Gal 6:12",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "7:3–4, 9:4, 14:1 the seal; 13:16–17, 14:9–11 the beast's mark",
+  "what": "circumcision and the marks (P16.2)",
+  "ops": [
+   "INVERT"
+  ],
+  "note": ""
+ },
+ {
+  "locus": "Gal 6:13",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "7:3–4, 9:4, 14:1 the seal; 13:16–17, 14:9–11 the beast's mark",
+  "what": "circumcision and the marks (P16.2)",
+  "ops": [
+   "INVERT"
+  ],
+  "note": ""
+ },
+ {
+  "locus": "Gal 6:14",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "7:3–4, 9:4, 14:1 the seal; 13:16–17, 14:9–11 the beast's mark",
+  "what": "circumcision and the marks (P16.2)",
+  "ops": [
+   "INVERT"
+  ],
+  "note": ""
+ },
+ {
+  "locus": "Gal 6:15",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "7:3–4, 9:4, 14:1 the seal; 13:16–17, 14:9–11 the beast's mark",
+  "what": "circumcision and the marks (P16.2)",
+  "ops": [
+   "INVERT"
+  ],
+  "note": ""
+ },
+ {
+  "locus": "Gal 1:1",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "2:8, 1:18: the speaker who was dead and lives",
+  "what": "the speaker's title (P16.3)",
+  "ops": [
+   "SCHEMA"
+  ],
+  "note": ""
+ },
+ {
+  "locus": "Gal 1:6",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "2:4–5 (Ephesus); Sardis and Laodicea without praise",
+  "what": "rebuke without praise (P16.3)",
+  "ops": [
+   "SCHEMA"
+  ],
+  "note": ""
+ },
+ {
+  "locus": "Gal 3:2",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "the refrain of the seven letters: let him hear what the Spirit says",
+  "what": "the Spirit received by hearing (P16.3)",
+  "ops": [
+   "SCHEMA",
+   "TURN"
+  ],
+  "note": ""
+ },
+ {
+  "locus": "Gal 3:5",
+  "kind": "reading (P16)",
+  "source": "Revelation",
+  "place": "the refrain of the seven letters: let him hear what the Spirit says",
+  "what": "the Spirit received by hearing (P16.3)",
+  "ops": [
+   "SCHEMA",
+   "TURN"
+  ],
+  "note": ""
+ },
+ {
   "locus": "Gal 5:20",
   "kind": "joint transform (P13)",
   "source": "Revelation + catholic letter",

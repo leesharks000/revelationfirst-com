@@ -28,6 +28,28 @@ for loc, what, rev, op, lxx in P11:
     for v in verses(loc):
         rel.append({"locus": v, "kind": "reading (P11.2)", "source": "Revelation", "place": rev, "what": what, "ops": ops or ["(none named)"], "note": op})
         if lxx: rel.append({"locus": v, "kind": "reading (P11.2)", "source": "Septuagint", "place": lxx, "what": what, "ops": ["WORDS"], "note": ""})
+# P16: the reading pass across Revelation (relations the instrument cannot see)
+OPS16 = OPS + ["INTERIORIZE", "SCHEMA"]
+sec16 = PW.split("P16.4. **The places, in Galatians' order.**")[1].split("P16.5.")[0]
+for line in sec16.splitlines():
+    if not re.match(r"\| \d+ \|", line): continue
+    c = [x.strip() for x in line.strip().strip("|").split("|")]
+    n, gal, rev, what, why, op = c[:6]
+    refs16 = []
+    for m in re.finditer(r"(\d+):(\d+)(?:[–-](\d+))?", gal):
+        for v in range(int(m.group(2)), int(m.group(3) or m.group(2)) + 1): refs16.append(f"Gal {m.group(1)}:{v}")
+    ops = [o for o in OPS16 if re.search(rf"\b{o}\b", op)] or ["(none named)"]
+    cand = "Candidate" in what
+    for v in dict.fromkeys(refs16):
+        rel.append({"locus": v, "kind": "reading (P16)" + (" candidate" if cand else ""), "source": "Revelation", "place": rev, "what": what, "ops": ops, "note": why})
+for vs, rev, what, ops in [(["Gal 3:19"], "15:3–6, the song of Moses and of the Lamb; the tent of the testimony; the seven angels", "the law through angels, Moses unnamed (P16.2)", ["DIVIDE", "INVERT"]),
+                           (["Gal 6:12", "Gal 6:13", "Gal 6:14", "Gal 6:15"], "7:3–4, 9:4, 14:1 the seal; 13:16–17, 14:9–11 the beast's mark", "circumcision and the marks (P16.2)", ["INVERT"]),
+                           (["Gal 1:1"], "2:8, 1:18: the speaker who was dead and lives", "the speaker's title (P16.3)", ["SCHEMA"]),
+                           (["Gal 1:6"], "2:4–5 (Ephesus); Sardis and Laodicea without praise", "rebuke without praise (P16.3)", ["SCHEMA"]),
+                           (["Gal 3:2", "Gal 3:5"], "the refrain of the seven letters: let him hear what the Spirit says", "the Spirit received by hearing (P16.3)", ["SCHEMA", "TURN"])]:
+    for v in vs:
+        rel.append({"locus": v, "kind": "reading (P16)", "source": "Revelation", "place": rev, "what": what, "ops": ops, "note": ""})
+OPS = OPS16
 JOINT = [("Gal 5:20", "J5 zeal into a vice", "Rev 3:19", "Jas 3:14–16", "none (ἐριθεία absent)")]
 for v, j, r, k, l in JOINT:
     rel.append({"locus": v, "kind": "joint transform (P13)", "source": "Revelation + catholic letter", "place": f"{r}; {k}", "what": j, "ops": ["JOINT"], "note": f"Septuagint: {l}"})
@@ -41,12 +63,14 @@ byv = collections.defaultdict(list)
 for r in rel: byv[r["locus"]].append(r)
 SRC = ["Revelation", "Septuagint", "catholic letters", "Philo", "Josephus", "Scrolls"]
 L = ["# The map of operations across loci and relations — Galatians first", "",
-     "v0.1, 2 December 2026, 01:24. Companion to PAUL-WORKING.md (P15). Built by `ops_map.py` from the readings of PAUL-WORKING.md (P9, P11.2, P13) and the source survey `galsrc2.json` (DESIGN-GALSRC2, variant V3). Data: `ops_map.json`, one entry per relation, each marked by kind: **R** a reading in the seat (P11.2), **S** a survey candidate (the instrument reached it over the Epictetus control; not yet read, not coded), **J** a sealed joint transform (P13). Not deposited.", "",
+     "v0.2, 2 December 2026, 01:36 (v0.1 at 01:24). Adds the relations of the reading pass across Revelation (P16), marked R (P16); candidates marked as such. Companion to PAUL-WORKING.md (P15). Built by `ops_map.py` from the readings of PAUL-WORKING.md (P9, P11.2, P13, P16) and the source survey `galsrc2.json` (DESIGN-GALSRC2, variant V3). Data: `ops_map.json`, one entry per relation, each marked by kind: **R** a reading in the seat (P11.2), **S** a survey candidate (the instrument reached it over the Epictetus control; not yet read, not coded), **J** a sealed joint transform (P13). Not deposited.", "",
      "The author, 01:24: \"we need a map of operations performed across loci and relations\".", "",
      "## 1. The operations, across the letters", "",
      "Each operation of P9 with every place where it has been read, in any letter, and the Revelation place it works on.", "",
      "| Operation | What it does | Places |", "|---|---|---|"]
 for r in P9: L.append(f"| {r[0]} | {r[1]} | {r[2]} |")
+L.append("| INTERIORIZE (P16) | an event of the vision said as the inner life of the sender or the church | Gal 2:19–20 (Rev 11:8–11); 3:27 (7:14); 5:15 (11:5, 12:4, 20:9); 5:16–25 (1:10) |")
+L.append("| SCHEMA (P16) | the letter takes the form of one of Revelation's letters | Galatians: title, no praise, rebuke, threat, hearing, promise (Sardis, Laodicea, Ephesus) |")
 L += ["", "Galatians loci by operation (from P11.2):", "", "| Operation | Galatians loci | Revelation places |", "|---|---|---|"]
 byop = collections.defaultdict(lambda: (set(), set()))
 for r in rel:

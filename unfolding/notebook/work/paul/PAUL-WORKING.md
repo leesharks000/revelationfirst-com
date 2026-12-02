@@ -1,6 +1,6 @@
 # Erasing the Reader: How to Write Paul from Revelation — working file
 
-v0.12, 2 December 2026 (v0.1 at 22:48: the letter form, P2–P4; v0.2 at 23:07, "both a the feed and steps mapping the skeleton of paul": the spine by vocabulary, P5; v0.3 at 23:16, Thessalonians against Revelation whole, P6; v0.4 at 23:25, Galatians 1:1–12, P7; v0.5 at 23:29, "lets run it": Galatians against Revelation whole, P8, and the operations so far, P9; v0.6 at 23:37, the citation reviewed and the catholic letters as intermediaries, P10; v0.7 at 23:45, Galatians whole, P11; v0.8 at 00:28, "lets fix those instrument defects and run triangles": the instrument repaired and the triangles, P12; v0.9 at 00:55, "lets seal the transforms and proceed": the joint transforms sealed, P13; v0.10 at 01:06, "i kinda want to elevate it to the title and frame of how to write Paul": the title, and the frame, PF; v0.11 at 01:16, "a provisional outline of all the pauline letters, with the joins & seams & tests": the outline, its sealed arcs and seams, P14 and OUTLINE-PAUL.md; v0.12 at 01:24, "we need to check other sources first… and we need a map of operations performed across loci and relations": every extant source against Galatians, and the map, P15 and OPS-MAP.md). A working file on revelationfirst.com, beside The Unfolding Map. Nothing here is deposited. Every Greek locus below is read from the seated texts (Nestle 1904, Swete, Philo, Josephus, as seated in the archive's originals library); items from memory are marked as such.
+v0.13, 2 December 2026 (v0.1 at 22:48: the letter form, P2–P4; v0.2 at 23:07, "both a the feed and steps mapping the skeleton of paul": the spine by vocabulary, P5; v0.3 at 23:16, Thessalonians against Revelation whole, P6; v0.4 at 23:25, Galatians 1:1–12, P7; v0.5 at 23:29, "lets run it": Galatians against Revelation whole, P8, and the operations so far, P9; v0.6 at 23:37, the citation reviewed and the catholic letters as intermediaries, P10; v0.7 at 23:45, Galatians whole, P11; v0.8 at 00:28, "lets fix those instrument defects and run triangles": the instrument repaired and the triangles, P12; v0.9 at 00:55, "lets seal the transforms and proceed": the joint transforms sealed, P13; v0.10 at 01:06, "i kinda want to elevate it to the title and frame of how to write Paul": the title, and the frame, PF; v0.11 at 01:16, "a provisional outline of all the pauline letters, with the joins & seams & tests": the outline, its sealed arcs and seams, P14 and OUTLINE-PAUL.md; v0.12 at 01:24, "we need to check other sources first… and we need a map of operations performed across loci and relations": every extant source against Galatians, and the map, P15 and OPS-MAP.md; v0.13 at 01:36, "a reading pass of galatians across revelation, looking for relations and transform that escape the instrument": P16). A working file on revelationfirst.com, beside The Unfolding Map. Nothing here is deposited. Every Greek locus below is read from the seated texts (Nestle 1904, Swete, Philo, Josephus, as seated in the archive's originals library); items from memory are marked as such.
 
 ## PF. The frame: erasing the reader
 
@@ -948,3 +948,125 @@ P15.7. Owed:
 - the operations map extended to Thessalonians (P6) and to the letters as each is opened;
 - the Philo and Swete seats' apparatus defects repaired;
 - the Testaments and Sibyllines OCR cleaned before they are counted.
+
+## P16. Galatians across Revelation: what the instrument cannot see
+
+P16.0. The author, 01:36: "and we need a reading pass of galatians across revelation, looking for relations and transform that escape the instrument for lexical borrowing".
+- **What was read.** All 149 verses of Galatians, read in order in the seat (Nestle 1904), against Revelation whole. The aim was the relations the five-letter families of P15 cannot register.
+- **How each entry was checked.** Every Revelation and Septuagint locus below was read in the seat. Places marked *candidate* are thin: one feature, or a common shape. The rest stand on two or more features held together.
+- **Nothing here is sealed.** This is the reading that the sealed counts and the generation will be built from (P14.5).
+
+P16.1. **Six ways a relation escapes the instrument.**
+1. **Morphology.** The same root, in a form whose first five letters differ:
+   - ταχέως / ἐν τάχει, ταχύ;
+   - ἐξεπέσατε / πέπτωκες;
+   - παιδαγωγός / παιδεύω;
+   - ζηλωτής / ζήλευε.
+2. **Common words in a rare configuration.** Each word is too common to weigh, and the arrangement is rare: καιρὸν ἔχει (Rev 12:12) and ὡς καιρὸν ἔχωμεν (Gal 6:10).
+3. **No word shared.** The figure or office is the same and the words differ: κάλαμος with μέτρησον and κανών.
+4. **Sequence and schema.** A run of Revelation, three or four places in order, becomes a run of the letter.
+5. **Absence.** What one book lacks, and the other supplies at the place.
+6. **Position.** Who speaks, to whom, from where.
+
+P16.2. **The absences, first, because they frame the rest.**
+- **Revelation has no law vocabulary at all.** νόμος and περιτομή stand nowhere in Revelation, and neither does ἀκροβυστία. Galatians' argument is the law and circumcision, so the letter's main matter is the one field Revelation leaves empty.
+- **Revelation names Moses once,** at 15:3: "the song of Moses the servant of God and the song of the Lamb", sung by the victors over the beast, by the sea of glass mixed with fire.
+- **Galatians never names Moses.** The law is "ordained through angels by the hand of a mediator (μεσίτου)" (3:19), and the mediator is not named.
+- **Revelation goes on, two verses later** (15:5–6): "the temple of the tent of the testimony (τῆς σκηνῆς τοῦ μαρτυρίου) was opened in heaven, and the seven angels came out of the temple". This is the tabernacle of the law, and angels come out of it.
+- **The relation.**
+  - In Revelation, Moses and the Lamb are sung as one song, and angels issue from the law's tent.
+  - Galatians divides the two songs: law against promise, works of law against hearing of faith.
+  - It keeps the angels (3:19) and drops the name.
+  - The law it argues about is supplied from the Septuagint (WORDS) at the one place Revelation opens the law's tent.
+
+  Operations: DIVIDE, INVERT. The instrument cannot see this: the shared word is ἄγγελος, too common to weigh, and the rest is absence.
+- **Circumcision has no place in Revelation; marking does.**
+  - Those who belong are sealed on the forehead (7:3–4; 9:4; 14:1).
+  - Those who worship the beast take its mark on the forehead or the hand (13:16–17; 14:9–11).
+  - Galatians sets circumcision, a mark in the flesh to be boasted of (6:12–13), against the marks of Jesus in the body (6:17).
+
+  Revelation's two marks, the seal and the beast's mark, become circumcision and Jesus's marks. P11.2 has 6:17 alone; the whole of 6:12–17 is the field.
+
+P16.3. **The letter in the form of one of the seven letters** (schema; a new operation, SCHEMA). Each of Revelation's letters runs in this order:
+1. "Τάδε λέγει", with a title of the speaker taken from ch. 1;
+2. "I know your works";
+3. praise;
+4. "but I have against you";
+5. "remember… and repent";
+6. a threat;
+7. "the one who has an ear, let him hear what the Spirit says";
+8. a promise to the one who conquers.
+
+Galatians, in order:
+- **1:1, the speaker's title.** "through Jesus Christ and God the Father who raised him from the dead (ἐκ νεκρῶν)". Smyrna's speaker (2:8) is ὃς ἐγένετο νεκρὸς καὶ ἔζησεν, after 1:18, ἐγενόμην νεκρὸς καὶ ἰδοὺ ζῶν.
+- **No praise.** On the received account Galatians is the one letter of Paul's nine without a thanksgiving, and the absence is put down to Paul's anger (from memory). Of Revelation's seven, two letters have no praise of the church: Sardis (3:1–6, praise only for "a few names", 3:4) and Laodicea (3:14–22, none). Galatians has the form of the unpraised letters.
+- **1:6, the rebuke.** Θαυμάζω ὅτι οὕτως ταχέως μετατίθεσθε ἀπὸ τοῦ καλέσαντος ὑμᾶς: the church leaving its caller. Ephesus (2:4–5): "you have left your first love… remember from where you have fallen (πέπτωκες), and repent". Galatians 5:4: τῆς χάριτος ἐξεπέσατε, "you have fallen from grace". The falling of Ephesus is said twice, at the opening rebuke and at 5:4. The instrument misses it: ἐκπίπτω against πίπτω is morphology.
+- **1:8–9, the threat.** The curse (TRANSFER, P11.2).
+- **3:2, 3:5, the hearing.** "Did you receive the Spirit by works of law or by the hearing (ἀκοῆς) of faith?" Revelation's refrain, in every one of the seven letters, is "the one who has an ear, let him hear what the Spirit says to the churches". The hearing through which the Spirit speaks becomes the hearing through which the Spirit is received. The words differ (ἀκοή against ἀκουσάτω, οὖς), and the instrument does not join them.
+- **6:16, the promise.** "As many as walk by this rule (κανόνι), peace on them and mercy, and on the Israel of God." In the place of the promise to the conqueror stands a promise to those who keep a measure (P16.4, item 13).
+- **6:17, the close.** "From now on let no one give me labours", with the marks (P16.4, item 14).
+
+The order holds: title, no praise, rebuke, threat, the hearing, the promise, the close. On the received account Galatians is an apologetic letter in Hellenistic form (from memory, H. D. Betz's commentary). That account is to be set out in full before this is used.
+
+P16.4. **The places, in Galatians' order.** Each has Revelation's place, what escapes the instrument and why, and the operation.
+
+| | Galatians | Revelation | The relation | Why the instrument misses it | Operation |
+|---|---|---|---|---|---|
+| 1 | 1:6 οὕτως ταχέως μετατίθεσθε | ἐν τάχει (1:1, 22:6); ἔρχομαι ταχύ (2:16, 3:11, 22:7, 12, 20) | the quickness of the coming becomes the quickness of the leaving | morphology (ταχεω / ταχει, ταχυ) | INVERT |
+| 2 | 1:8 "even if we or an angel from heaven preach (εὐαγγελίσηται) a gospel other than…" | 14:6, "another angel flying in mid-heaven, having an eternal gospel to preach (εὐαγγελίσαι) to every nation" | Revelation's one angel who preaches a gospel from heaven; Galatians binds any angel from heaven to the gospel received | common words in a rare configuration (ἄγγελος, οὐρανός; εὐαγγελ- is one marked family, below the bar) | POSITION, TRANSFER |
+| 3 | 3:8 the scripture "preached the gospel beforehand (προευηγγελίσατο) to Abraham" | 10:7, "the mystery of God is finished, as he preached the gospel (εὐηγγέλισεν) to his servants the prophets" | the gospel announced beforehand to the prophets becomes the gospel announced beforehand to Abraham | the preverb, and the configuration | TURN |
+| 4 | 1:10 Χριστοῦ δοῦλος | 1:1, "to show his servants (δούλοις)… to his servant (δούλῳ) John" | the sender takes the seer's title | common word | POSITION |
+| 5 | 1:14 ζηλωτής of the traditions; 4:17–18 "they are zealous for you… it is good to be zealous" | 3:19, ζήλευε οὖν καὶ μετανόησον (Laodicea) | the commanded zeal said three ways: the persecutor's, the rivals', and the good | morphology (ζηλωτ / ζηλευ) | SPLIT (with J5, P13) |
+| 6 | 1:17–18 into Arabia, then "after three years" up to Jerusalem | 12:6, 12:14: the woman flees into the wilderness (ἔρημον), 1,260 days, "a time and times and half a time"; Gal 4:25 sets Sinai in Arabia | the wilderness sojourn and its term. *Candidate*: three years against three and a half | number, and the figure | POSITION (with 1:17 in P11.2) |
+| 7 | 2:1–2 "I went up (ἀνέβην)… I went up by revelation (κατὰ ἀποκάλυψιν)" to Jerusalem | 4:1, Ἀνάβα ὧδε; 11:12, Ἀνάβατε ὧδε… καὶ ἀνέβησαν; 21:2, 10, the city | the seer's ascent by revelation becomes the sender's journey up to the earthly Jerusalem | common verb, and the configuration | TURN |
+| 8 | 2:7–9 "the gospel of the uncircumcision as Peter that of the circumcision… we to the nations, they to the circumcision" | 7:4–9, the sealed of the tribes of Israel (144,000), then "a great multitude from every nation" | Revelation's two companies, Israel's tribes and the nations, become two apostolates | no word shared (Revelation has no περιτομή) | DIVIDE |
+| 9 | 2:19–20 "through the law I died… I have been crucified with Christ (συνεσταύρωμαι); I no longer live, but Christ lives in me (ζῇ ἐν ἐμοί)" | 11:8–11, the witnesses lie dead in the city "where also their Lord was crucified"; after three and a half days "the breath of life from God entered into them (εἰσῆλθεν ἐν αὐτοῖς)" | the witnesses' death at the place of the crucifixion, and life entering into them, said as the sender's own death with Christ and Christ's life in him | different words (συσταυρόω / σταυρόω is the one join, below the bar) | INTERIORIZE (new) |
+| 10 | 3:1 "O foolish Galatians, who bewitched (ἐβάσκανεν) you?" | 18:23, "by your sorcery (φαρμακείᾳ) all the nations were deceived"; 9:21, 21:8, 22:15 | the deceiving sorcery of Babylon, said of the churches' rivals. *Candidate* | no word shared | TRANSFER |
+| 11 | 3:10 "cursed is everyone who does not abide by all the things written in the book of the law (τοῖς γεγραμμένοις ἐν τῷ βιβλίῳ τοῦ νόμου)" | 22:18–19, "the plagues written in this book (τὰς γεγραμμένας ἐν τῷ βιβλίῳ τούτῳ)" | Galatians departs from the Septuagint of Deut 27:26 ("in all the words of this law") towards "written in the book", which is the formula of Deut 28:58 and 29:20, 27 and of Rev 22:18–19. The Septuagint field of the curses written in the book is shared; Revelation takes it for its book, and Galatians for the book of the law. Deut 29:20 also has "the Lord will blot out his name", the figure of Rev 3:5 | FUSE inside one field (P13.4); the instrument found Deut 27:26 and could not see the change | FUSE, WORDS |
+| 12 | 3:13, 4:5 "Christ redeemed (ἐξηγόρασεν) us"; "to redeem (ἐξαγοράσῃ) those under law" | 5:9, "you were slain and purchased (ἠγόρασας) for God by your blood from every tribe"; 14:3–4, "those purchased (ἠγορασμένοι) from the earth… from among men" | the purchase by the Lamb's blood becomes redemption from the curse of the law | the preverb, and the bar | TURN |
+| 13 | 3:19 "until (ἄχρις) the seed should come"; 3:22–23 "the scripture shut up (συνέκλεισεν) all under sin… we were kept under guard, shut up, for the faith about to be revealed (μέλλουσαν… ἀποκαλυφθῆναι)" | 20:3, "he shut (ἔκλεισεν) and sealed over him… until (ἄχρι) the thousand years are finished"; 1:19, ἃ μέλλει | Satan shut in the abyss until a term becomes everyone shut under sin until the faith is revealed. With μέλλω + ἀποκαλύπτω (J4, P13) | the preverb (συγκλείω / κλείω); configuration | INVERT |
+| 14 | 3:24–25 the law our παιδαγωγός | 3:19, "those I love I reprove and discipline (παιδεύω)" (Laodicea) | Laodicea's discipline becomes the law's guardianship, which ends with faith. *Candidate* | morphology | INVERT |
+| 15 | 3:27 "you have put on (ἐνεδύσασθε) Christ" | 3:4–5, 3:18, 7:9, 7:14: white robes, washed in the blood of the Lamb; 1:13, 19:14, ἐνδεδυμένον | being clothed in white, washed in the Lamb's blood, becomes putting on Christ | common verb | INTERIORIZE |
+| 16 | 4:4 "when the fullness of the time (τὸ πλήρωμα τοῦ χρόνου) came, God sent his Son, born of a woman" | 6:11, "rest a little time (χρόνον) yet, until… be fulfilled (πληρωθῶσιν)"; 10:6, "there shall be time (χρόνος) no longer"; with 12:5 the son born | the time to be filled, and the time that ends, as the moment of the son's birth | common words in a rare configuration | TURN (with 4:4 in P11.2) |
+| 17 | 4:15 "Where then is your blessedness (μακαρισμός)? … you would have dug out your eyes (ὀφθαλμούς) and given them to me" | 1:3, Μακάριος ὁ ἀναγινώσκων καὶ οἱ ἀκούοντες, the first of Revelation's seven blessings; 3:17–18, "you are blind… eye-salve to anoint your eyes" (Laodicea) | the blessing of the one who reads and hears, lost; the eye-salve that gives sight becomes the eyes given away | morphology (μακαρισμός); configuration | INVERT |
+| 18 | 4:16 "have I become your enemy (ἐχθρός) by telling you the truth (ἀληθεύων)?" | 3:14, ὁ μάρτυς ὁ πιστὸς καὶ ἀληθινός (Laodicea); 11:5, 11:12, the witnesses' enemies (ἐχθροί) | the true witness and the witnesses' enemies; the sender as the witness treated as an enemy. *Candidate* | common words | POSITION |
+| 19 | 4:29–30 "as then the one born according to the flesh persecuted (ἐδίωκεν) the one according to the Spirit, so now… Cast out (ἔκβαλε) the slave woman and her son" | 12:9, 12:13, the dragon cast down (ἐβλήθη), then persecuting (ἐδίωξεν) the woman | in both, the one cast out is the one who persecutes. Galatians gives the dragon's place to the son of the slave woman, from Gen 21:9–10. On the received account the persecution is the haggadic reading of Ishmael's "playing" (from memory) | different verbs (ἐκβάλλω / βάλλω, a preverb, and the configuration) | POSITION, ALLEGORIZE |
+| 20 | 5:3 "I testify (μαρτύρομαι) again to every man (παντὶ ἀνθρώπῳ) who receives circumcision, that he is a debtor to do the whole law" | 22:18, "I testify (Μαρτυρῶ ἐγὼ) to everyone (παντὶ) who hears… if anyone adds, God will add to him the plagues" | the same speech act: testifying, to everyone, a condition, and what is added in return. Adding to the book brings the plagues; adding circumcision brings the whole law | morphology (μαρτύρομαι / μαρτυρῶ), and a speech act | TRANSFER |
+| 21 | 5:2 Ἴδε ἐγὼ Παῦλος λέγω ὑμῖν | 1:9, Ἐγὼ Ἰωάνης; 22:8, Κἀγὼ Ἰωάνης; 22:16, Ἐγὼ Ἰησοῦς | the self-naming of the sender in the first person, as the seer and the Lord name themselves | common words | SPEAKER |
+| 22 | 5:4 τῆς χάριτος ἐξεπέσατε | 2:5, μνημόνευε οὖν πόθεν πέπτωκες (Ephesus) | the fall of Ephesus | morphology | SPEAKER (P16.3) |
+| 23 | 5:10, 6:2, 6:5, 6:17 βαστάζω, four times | 2:2–3, οὐ δύνῃ βαστάσαι κακούς… ἐβάστασας (Ephesus); 17:7, the beast that carries (βαστάζοντος) the woman | Ephesus's bearing distributed through the letter: the troubler bears the judgement, each bears the others' burdens and his own, the sender bears the marks. P11.2 has 6:2 and 6:5 | the instrument weighs βαστάζω low | SPLIT |
+| 24 | 5:15 "if you bite and devour (κατεσθίετε) one another, take heed that you are not consumed (ἀναλωθῆτε) by one another" | 11:5, fire from the witnesses' mouths devours (κατεσθίει) their enemies; 12:4, the dragon waits to devour the child; 20:9, fire devours (κατέφαγεν) the armies | the devouring of the witnesses' fire, the dragon and the last battle, said of a church devouring itself | κατεσθίω deprefixed is ἐσθίω, too common to weigh | INTERIORIZE |
+| 25 | 5:16, 5:18, 5:25, 3:3 walking by the Spirit; "having begun in the Spirit (ἐναρξάμενοι Πνεύματι)" | 1:10, 4:2, 17:3, 21:10, ἐγενόμην ἐν Πνεύματι: the seer's state in the vision | the visionary's being in the Spirit becomes the community's walking by the Spirit | common word, different construction | INTERIORIZE |
+| 26 | 6:3 "if anyone thinks he is something, being nothing, he deceives himself" | 3:17, "you say, I am rich… and you do not know that you are wretched" (Laodicea); 3:1, "you have a name that you live, and you are dead" (Sardis) | the unpraised churches' self-estimate against their state, said as a rule for each | no word shared | TRANSFER |
+| 27 | 6:4 "let each (ἕκαστος) test his own work (ἔργον)" | 2:23, "I will give to each (ἑκάστῳ) according to your works"; 22:12, "to each according to his work" | the recompense of each one's work by the one who searches becomes each one's testing of his own work (with J2, P13) | common words | TURN |
+| 28 | 6:7 μὴ πλανᾶσθε | 12:9, 13:14, 18:23, 20:3, 8, 10: the dragon and the beast who deceive (πλανᾶν) | the warning against being deceived. *Candidate* | common word | |
+| 29 | 6:10 "so then, while we have time (ὡς καιρὸν ἔχωμεν), let us do good" | 12:12, "the devil has come down… knowing that he has little time (ὀλίγον καιρὸν ἔχει)"; 1:3 and 22:10, ὁ καιρὸς ἐγγύς | the devil's short time becomes the church's time to do good | common words in a rare configuration | INVERT |
+| 30 | 6:16 "as many as walk by this rule (κανόνι), peace on them and mercy, and on the Israel of God" | 11:1, "a reed (κάλαμος) like a rod… measure (μέτρησον) the temple of God and the altar and those who worship in it"; 21:15–17, the measuring of the city; 7:4, the sealed of Israel | the measuring rod that marks who is within becomes the rule (κανών, a measure) by which the Israel of God is known | no word shared | TURN |
+| 31 | 6:17 "From now on (τοῦ λοιποῦ) let no one give me labours (κόπους), for I bear the marks (στίγματα) of Jesus in my body" | 14:9–11, whoever takes the beast's mark "has no rest (ἀνάπαυσιν) day or night"; 14:13, "blessed are the dead who die in the Lord from now on (ἀπάρτι)… that they may rest from their labours (κόπων)" | Rev 14:9–13 in order: the mark of the beast and no rest; then "from now on", rest from labours. Galatians: "from now on", no labours, because the marks borne are Jesus's | sequence; morphology (στίγμα / χάραγμα, different words; κόπος shared, low weight) | INVERT, POSITION |
+
+P16.5. **What the pass adds.**
+- **Reach.** Of the 59 verses with neither a reading nor a survey candidate (P15.5), this pass gives a relation to 2:2, 2:7, 2:8, 3:3, 3:23, 3:24, 3:25, 4:16, 4:17, 4:18, 5:2, 5:3, 5:4, 5:10, 5:16, 5:18, 5:25, 6:3, 6:4, 6:10, 6:12, 6:13 and 6:16. Some of these (4:16, 3:24, 3:25) stand on candidates only.
+- **A shape across the letter.** The places cluster at the unpraised letters and at Ephesus:
+  - Laodicea: items 5, 14, 17, 18, 26;
+  - Sardis: item 26;
+  - Ephesus: items 22 and 23, and the opening rebuke.
+
+  With the form of P16.3, Galatians stands at the place of the letters with no praise. Read, not counted. It is to be sealed against the other letters of the nine (P16.7).
+- **Two new operations:**
+  - **INTERIORIZE.** An event of the vision is said as the inner life of the sender or the church: the witnesses' death and the breath entering them (2:19–20); the white robes (3:27); the devouring (5:15); being in the Spirit (5:16–25).
+  - **SCHEMA.** The letter takes the form of one of Revelation's letters (P16.3).
+- **The law, read from Revelation.** Revelation has no law vocabulary. It opens the law's tent once (15:5) and names Moses once (15:3), joined to the Lamb. Galatians argues the law throughout and never names Moses. It supplies the law in the Septuagint's words, at the field Revelation leaves empty.
+
+P16.6. **The map, rebuilt.** These relations are entered in OPS-MAP.md (v0.2) as R (P16), with the candidates marked, and the map's counts are rebuilt by `ops_map.py`.
+- 105 verses of 149 now have a reading;
+- 11 have only a survey candidate;
+- 33 have neither: 1:2, 1:7, 1:19–24, 2:3, 2:5, 2:11, 2:13, 2:18, 2:21, 3:4, 3:20, 4:2, 4:3, 4:8, 4:11–13, 4:20, 5:1, 5:5, 5:7–9, 5:17, 5:24, 5:26, 6:1, 6:6.
+
+Most of the 33 are narrative of the sender's journeys (1:19–24, 2:11–13), connective argument, or exhortation without a figure. Some places weighed in the pass and set aside are 1:20, the oath over what is written (with Rev 22:6, 21:5), 2:5, "not for an hour" (with 17:12), and 1:23–24, the hearing that makes others glorify God (with 11:13). They are to be read again in the generation.
+
+P16.7. Owed:
+- SCHEMA sealed as a prediction: for each letter of the nine, whether its opening has a thanksgiving, and whether the letters without praise in Revelation (Sardis, Laodicea) are the hooks of the Pauline letters that open without thanksgiving;
+- the received account of Galatians' form set out in full (Betz; the absence of the thanksgiving) before P16.3 is used;
+- INTERIORIZE looked for in Romans (6:3–11, 7, 8) and Philippians (3:10);
+- the law-as-absence read in Romans, where νόμος is densest;
+- the candidates (items 6, 10, 14, 18, 28) read again, or dropped.
