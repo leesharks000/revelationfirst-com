@@ -1,6 +1,6 @@
 # How to Write Paul from Revelation — working file
 
-v0.5, 1 December 2026 (v0.1 at 22:48: the letter form, P2–P4; v0.2 at 23:07, "both a the feed and steps mapping the skeleton of paul": the spine by vocabulary, P5; v0.3 at 23:16, Thessalonians against Revelation whole, P6; v0.4 at 23:25, Galatians 1:1–12, P7; v0.5 at 23:29, "lets run it": Galatians against Revelation whole, P8, and the operations so far, P9). A working file on revelationfirst.com, beside The Unfolding Map. Nothing here is deposited. Every Greek locus below is read from the seated texts (Nestle 1904, Swete, Philo, Josephus, as seated in the archive's originals library); items from memory are marked as such.
+v0.6, 1 December 2026 (v0.1 at 22:48: the letter form, P2–P4; v0.2 at 23:07, "both a the feed and steps mapping the skeleton of paul": the spine by vocabulary, P5; v0.3 at 23:16, Thessalonians against Revelation whole, P6; v0.4 at 23:25, Galatians 1:1–12, P7; v0.5 at 23:29, "lets run it": Galatians against Revelation whole, P8, and the operations so far, P9; v0.6 at 23:37, the citation reviewed and the catholic letters as intermediaries, P10). A working file on revelationfirst.com, beside The Unfolding Map. Nothing here is deposited. Every Greek locus below is read from the seated texts (Nestle 1904, Swete, Philo, Josephus, as seated in the archive's originals library); items from memory are marked as such.
 
 ## P0. The question
 
@@ -393,3 +393,85 @@ Two things stand out.
 Owed:
 - Romans and Corinthians opened against Revelation whole the same way.
 - Then the operations above sealed as rules, and tested on the letters not yet read: Philippians, Colossians, Ephesians.
+
+## P10. The citation, reviewed; and the catholic letters as intermediaries
+
+P10.1. **A reading of P7 by ChatGPT, pasted by the author at 23:37, checked before use.**
+- **Its grammatical claim.** "The nominative becomes genitive under διά. Nothing else changes." Checked in the seat: Rev 1:1 Ἀποκάλυψις Ἰησοῦ Χριστοῦ; Gal 1:12 δι' ἀποκαλύψεως Ἰησοῦ Χριστοῦ. The three words are the same, in the same order, with the case the preposition requires. **Holds.**
+- **Its sequence.** Grace and peace, Jesus Christ, the deed concerning sins, God and Father, glory to the ages, amen. This holds for Rev 1:4–6 in that order. In Gal 1:3–5, "God our Father" also stands in the greeting itself (1:3) before the deed, and "God and Father" comes again after it (1:4). **Holds**, with that one doubling.
+- **Its point that Galatians "cites its proposed source after performing it".** The prescript run comes at 1:3–5, the citation at 1:12. **Taken in**, as the shape of P7.4.
+- **Its formulation.** "The question of what the phrase means has displaced the question of what it names." The subjective-or-objective debate over the genitive can go on indefinitely without asking whether the phrase is a title. **Taken in** for the paper's statement of the received reading.
+- **Its test.** "The strongest test of the citation is whether Galatians demonstrably does what the cited book provides the means to do." **Adopted as the test of the paper.** P8 is the first pass of that test.
+- **What it gets wrong.** It hedges where the author has ruled: Paul "may be identifying the provenance". The author: "thats a citation… not even a subtle one" (P7.1). In this file it stands as a citation. The reading of the phrase as a vision is the received reading, set out first at P7.3.
+
+P10.2. **The triangulation.** The author, 23:37: "on this citation reading, and given what we found in peter, were going to have to triangulate the epistles of peter, james, and john - which we know work more linguistically directly with rev - as intermediary transforms. worth a try."
+- **Design.** `DESIGN-TRI.sealed.md`, sha256 7265a8ae…, sealed before any count. Script `tri.py`, output `tri.json`.
+- **The anchors.** The twenty Revelation–Paul places of P2–P8.
+- **Shared families.** For each anchor, S is the set of marked lemma families (in 120 or fewer verses of the New Testament) that Paul shares with Revelation.
+- **The best window.** The best three-verse window in James, 1–2 Peter, 1–3 John or Jude is the one holding most of S.
+- **The classes.** *Through*: the window holds all of S, so a path Revelation → catholic letter → Paul is not ruled out by vocabulary. *Past*: Paul has some of Revelation's matter that the window lacks. *None*: S is empty and the anchor is configurational.
+
+P10.3. As they fell.
+
+| | Sealed | Result |
+|---|---|---|
+| Q1 | at least five of twenty anchors *through* | **held**: five (greeting, searcher, recompense, time to repent, tree) |
+| Q2 | at least half of the countable anchors *past* | **held**: twelve of seventeen |
+| Q3 | which catholic letter is best for each | described below; the tally is not usable as it stands (P10.5) |
+
+Three anchors are *none*: the deed for sins, the doxology, and the curse on altering. They are configurations of common words and this instrument cannot see them.
+
+P10.4. **What the count says.** In twelve of the seventeen anchors it can see, Paul has Revelation's matter that no window of the catholic letters carries:
+- watch and the rest (Sardis);
+- trumpet and cloud (4:1, 11:12);
+- the woman in labour (12:2);
+- the pillar (3:12);
+- sorcery and idolatry in the excluded (21:8);
+- persecution, the wilderness, bearing and labour (Rev 12 in Gal 4);
+- teaching with the stumbling block (2:14);
+- tribulation with poverty (2:9);
+- fornication with deceiving (2:20);
+- firstborn (1:5);
+- labour with endurance (2:2);
+- signs (13:13).
+
+For most of what Paul shares with Revelation, the letters of James, Peter, John and Jude are not between them. The five *through* anchors stand on one family each (εἰρήνη, ἐραυνάω, ἕκαστος, μετανοέω, ξύλον). That is too thin to show a path by itself, so each was read in the seat.
+
+P10.5. **The five, read; and two defects of the instrument.**
+- **Defect: the window tally.** Where no window holds any of S, the tie rule picks the shortest window, which is 1 John 5:21 every time. 1 John's count of five best windows is that default. The tally of Q3 is not a result.
+- **Defect: the family rule.** It splits μακροθυμέω (family μακρ-) from μακροθυμία (family μακροθυμ-), so the instrument missed the one family that decides A8. It is read at the seat below.
+
+The five:
+- **A1, the greeting.** The window is 3 John 15 (εἰρήνη alone), a false hit. The real comparison is the Petrine greeting, χάρις ὑμῖν καὶ εἰρήνη πληθυνθείη (1 Pet 1:2; 2 Pet 1:2). Peter adds the optative and has no ἀπό. Paul has Revelation's ἀπό and no optative (Gal 1:3, "ἀπὸ Θεοῦ Πατρὸς"; Rev 1:4, "ἀπὸ ὁ ὤν"). At the greeting Paul is nearer Revelation than Peter is.
+- **A3, the doxology** (*none*, read). Peter keeps Revelation's κράτος (1 Pet 4:11, word for word Rev 1:6's ἡ δόξα καὶ τὸ κράτος εἰς τοὺς αἰῶνας τῶν αἰώνων· ἀμήν; 1 Pet 5:11). Paul drops it and takes 4 Macc 18:24 (P2.4).
+- **So Peter and Paul take Revelation's opening differently, side by side.** Peter keeps the doxology and changes the greeting. Paul keeps the greeting and changes the doxology. Neither stands between Revelation and the other.
+- **A6, the searcher.** The window is 1 Pet 1:10–11, where the prophets "searched" (ἐξηραύνησαν) concerning salvation. The verb is the same and the relation is not: no hearts and no God searching. A false hit. Paul's searcher of hearts is Revelation's, direct (P2.7).
+- **A7, the recompense.** The window is James 1:14 (ἕκαστος alone), a false hit. The real one is 1 Pet 1:17, "the Father who judges impartially according to each one's work" (κατὰ τὸ ἑκάστου ἔργον). Rev 2:23, 1 Pet 1:17 and Rom 2:6 all have each according to work. Peter has it in the singular, as judging. Paul has it in the Septuagint's words (Ps 61:13), as recompense. Again side by side.
+- **A8, time to repent: a real intermediary shape.**
+  - Rev 2:21: "I gave her time (χρόνον) to repent (μετανοήσῃ)".
+  - 2 Pet 3:9: "the Lord is not slow… but is patient (μακροθυμεῖ) toward you, not wishing any to perish, but all to come to repentance (μετάνοιαν)".
+  - Rom 2:4: "the riches of his kindness and forbearance and patience (μακροθυμίας)… leads you to repentance (μετάνοιαν)".
+  - Paul and 2 Peter share patience leading to repentance. Revelation has time given for repentance.
+  - Here Paul goes with Peter, against Revelation's word: Revelation's "time" becomes "patience" in both. 2 Peter is where the Unfolding Map 4.7.3 found Rev 2:21's other landing. The triangle is closed at this place.
+- **A14, the tree: a real intermediary shape.**
+  - Rev 22:2–3: the tree (ξύλον) of life, its leaves for the healing (θεραπείαν) of the nations, no more curse.
+  - 1 Pet 2:24: "he himself bore our sins in his body on the tree (ξύλον)… by whose wound you were healed (ἰάθητε)". The healing is in the words of Isa 53:5.
+  - Gal 3:13: "Christ… becoming a curse for us… cursed is everyone who hangs on a tree". The curse is in the words of Deut 21:23.
+  - Each letter turns Revelation's tree of healing into the tree of the cross. Peter keeps the healing, in Isaiah's words. Paul keeps the curse Revelation ends, in Deuteronomy's words.
+  - All three have the tree. Peter and Revelation have healing. Paul and Revelation have curse and nations. Peter and Paul have the tree as the place where something is borne for us.
+  - Peter is not between Revelation and Paul here. The three are a triangle in which each pair shares something the third lacks.
+
+P10.6. **What the triangulation shows.**
+- **Most of the time: direct.** On twelve of seventeen countable anchors Paul has Revelation's matter that the catholic letters do not carry. The letters of Peter, James and John are not the channel by which Revelation reaches Paul.
+- **Where Peter and Paul meet over Revelation: side by side.** At the greeting, the doxology and the recompense, the two take the same verse of Revelation and change it in different ways. This is the shape the Unfolding Map 4.7.6.7 found for James and Paul: generations side by side from Revelation, not in series.
+- **Two places where Paul and Peter agree against Revelation's word:**
+  - patience for time (A8);
+  - the tree as the place where sins are borne (A14).
+
+  These are the places to look for a joint transform, the shape #1812 found for Philo with Revelation into Matthew. There a second source enters only at a place Revelation holds and changes how it is said. Here the second source would be Peter.
+- **The author's premise holds in the counts.** The catholic letters "work more linguistically directly with rev": Peter keeps κράτος and the doxology word for word, and the census of record (4.2) has the exact four-word sequence in Revelation and 1 Peter only. Paul works more by configuration, and takes the words from the Septuagint where he leaves Revelation's. The two kinds of letter are two operations on one source.
+
+P10.7. Owed:
+- the A8 and A14 triangles sealed as joint transforms, with the other places where Peter and Paul agree against Revelation searched for first;
+- the same triangulation with James for Romans (Rom 2:13 hearers and doers, Rom 5:3–5 the chain of trial, against Jas 1:2–4, 1:22 and Smyrna);
+- the instrument's family rule fixed for verb and noun of one root (μακροθυμέω/μακροθυμία), and the window tie rule fixed, before any of it is sealed again.

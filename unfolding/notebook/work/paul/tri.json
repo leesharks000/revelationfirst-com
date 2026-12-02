@@ -1,0 +1,339 @@
+{
+ "seal": "7265a8aeb8b00ed31af472352f75365f38ff2590ab519e6a4edc2b71297744db",
+ "anchors": {
+  "A1 greeting": {
+   "class": "through",
+   "S": [
+    "ειρην"
+   ],
+   "best_window": [
+    "3JO 1:15"
+   ],
+   "in_window": [
+    "ειρην"
+   ],
+   "rev_only_past_window": [],
+   "window_adds_to_paul": []
+  },
+  "A2 deed for sins": {
+   "class": "none",
+   "S": []
+  },
+  "A3 doxology": {
+   "class": "none",
+   "S": []
+  },
+  "A4 firstborn of the dead": {
+   "class": "past",
+   "S": [
+    "πρωτ"
+   ],
+   "best_window": [
+    "1JO 5:21"
+   ],
+   "in_window": [],
+   "rev_only_past_window": [
+    "πρωτ"
+   ],
+   "window_adds_to_paul": []
+  },
+  "A5 the works": {
+   "class": "past",
+   "S": [
+    "κοπ",
+    "υπομον"
+   ],
+   "best_window": [
+    "2PE 1:5",
+    "2PE 1:6",
+    "2PE 1:7"
+   ],
+   "in_window": [
+    "υπομον"
+   ],
+   "rev_only_past_window": [
+    "κοπ"
+   ],
+   "window_adds_to_paul": []
+  },
+  "A6 the searcher": {
+   "class": "through",
+   "S": [
+    "εραυν"
+   ],
+   "best_window": [
+    "1PE 1:9",
+    "1PE 1:10",
+    "1PE 1:11"
+   ],
+   "in_window": [
+    "εραυν"
+   ],
+   "rev_only_past_window": [],
+   "window_adds_to_paul": []
+  },
+  "A7 the recompense": {
+   "class": "through",
+   "S": [
+    "εκασ"
+   ],
+   "best_window": [
+    "JAS 1:14",
+    "JAS 1:15",
+    "JAS 1:16"
+   ],
+   "in_window": [
+    "εκασ"
+   ],
+   "rev_only_past_window": [],
+   "window_adds_to_paul": []
+  },
+  "A8 time to repent": {
+   "class": "through",
+   "S": [
+    "μετανο"
+   ],
+   "best_window": [
+    "2PE 3:8",
+    "2PE 3:9",
+    "2PE 3:10"
+   ],
+   "in_window": [
+    "μετανο"
+   ],
+   "rev_only_past_window": [],
+   "window_adds_to_paul": []
+  },
+  "A9 thief and watch": {
+   "class": "past",
+   "S": [
+    "γρηγορ",
+    "κλεπ",
+    "λοιπ"
+   ],
+   "best_window": [
+    "1PE 4:14",
+    "1PE 4:15",
+    "1PE 4:16"
+   ],
+   "in_window": [
+    "κλεπ"
+   ],
+   "rev_only_past_window": [
+    "γρηγορ",
+    "λοιπ"
+   ],
+   "window_adds_to_paul": []
+  },
+  "A10 trumpet, cloud, caught up": {
+   "class": "past",
+   "S": [
+    "αρπ",
+    "νεφελ",
+    "σαλπ"
+   ],
+   "best_window": [
+    "JUDE 1:22",
+    "JUDE 1:23",
+    "JUDE 1:24"
+   ],
+   "in_window": [
+    "αρπ"
+   ],
+   "rev_only_past_window": [
+    "νεφελ",
+    "σαλπ"
+   ],
+   "window_adds_to_paul": []
+  },
+  "A11 woman in labour": {
+   "class": "past",
+   "S": [
+    "γασ",
+    "ωδιν"
+   ],
+   "best_window": [
+    "1JO 5:21"
+   ],
+   "in_window": [],
+   "rev_only_past_window": [
+    "γασ",
+    "ωδιν"
+   ],
+   "window_adds_to_paul": []
+  },
+  "A12 perdition, signs of the lie": {
+   "class": "past",
+   "S": [
+    "απωλ",
+    "σημει"
+   ],
+   "best_window": [
+    "2PE 3:5",
+    "2PE 3:6",
+    "2PE 3:7"
+   ],
+   "in_window": [
+    "απωλ"
+   ],
+   "rev_only_past_window": [
+    "σημει"
+   ],
+   "window_adds_to_paul": []
+  },
+  "A13 pillar": {
+   "class": "past",
+   "S": [
+    "στυλ"
+   ],
+   "best_window": [
+    "1JO 5:21"
+   ],
+   "in_window": [],
+   "rev_only_past_window": [
+    "στυλ"
+   ],
+   "window_adds_to_paul": []
+  },
+  "A14 tree, curse, nations": {
+   "class": "through",
+   "S": [
+    "ξυλ"
+   ],
+   "best_window": [
+    "1PE 2:22",
+    "1PE 2:23",
+    "1PE 2:24"
+   ],
+   "in_window": [
+    "ξυλ"
+   ],
+   "rev_only_past_window": [],
+   "window_adds_to_paul": []
+  },
+  "A15 excluded, inheritance": {
+   "class": "past",
+   "S": [
+    "λατρ",
+    "πορν",
+    "φαρμακ"
+   ],
+   "best_window": [
+    "JAS 2:24",
+    "JAS 2:25",
+    "JAS 2:26"
+   ],
+   "in_window": [
+    "πορν"
+   ],
+   "rev_only_past_window": [
+    "λατρ",
+    "φαρμακ"
+   ],
+   "window_adds_to_paul": []
+  },
+  "A16 labour, birth, persecution": {
+   "class": "past",
+   "S": [
+    "αρτι",
+    "διωκ",
+    "ερη",
+    "ευφρ",
+    "τεκν",
+    "τικτ",
+    "ωδιν"
+   ],
+   "best_window": [
+    "1JO 5:21"
+   ],
+   "in_window": [
+    "τεκν"
+   ],
+   "rev_only_past_window": [
+    "αρτι",
+    "διωκ",
+    "ερη",
+    "ευφρ",
+    "τικτ",
+    "ωδιν"
+   ],
+   "window_adds_to_paul": []
+  },
+  "A17 teaching, stumbling block": {
+   "class": "past",
+   "S": [
+    "διδαχ",
+    "σκανδαλ"
+   ],
+   "best_window": [
+    "1JO 2:9",
+    "1JO 2:10",
+    "1JO 2:11"
+   ],
+   "in_window": [
+    "σκανδαλ"
+   ],
+   "rev_only_past_window": [
+    "διδαχ"
+   ],
+   "window_adds_to_paul": []
+  },
+  "A18 tribulation, poverty": {
+   "class": "past",
+   "S": [
+    "θλιψ",
+    "πλου",
+    "πτωχ"
+   ],
+   "best_window": [
+    "JAS 2:6",
+    "JAS 2:7",
+    "JAS 2:8"
+   ],
+   "in_window": [
+    "πλου",
+    "πτωχ"
+   ],
+   "rev_only_past_window": [
+    "θλιψ"
+   ],
+   "window_adds_to_paul": []
+  },
+  "A19 deceiving, fornication": {
+   "class": "past",
+   "S": [
+    "πλαν",
+    "πορν"
+   ],
+   "best_window": [
+    "JAS 5:20"
+   ],
+   "in_window": [
+    "πλαν"
+   ],
+   "rev_only_past_window": [
+    "πορν"
+   ],
+   "window_adds_to_paul": []
+  },
+  "A20 the curse on altering": {
+   "class": "none",
+   "S": []
+  }
+ },
+ "Q1": true,
+ "Q2": true,
+ "classes": {
+  "through": 5,
+  "none": 3,
+  "past": 12
+ },
+ "best_book": {
+  "3JO": 1,
+  "1JO": 5,
+  "2PE": 3,
+  "1PE": 3,
+  "JAS": 4,
+  "JUDE": 1
+ }
+}
