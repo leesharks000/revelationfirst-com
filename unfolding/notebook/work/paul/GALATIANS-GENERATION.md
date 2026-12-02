@@ -1,6 +1,6 @@
 # Erasing the Reader: How to Write Paul from Revelation — the generation of Galatians
 
-v0.2, 2 December 2026, 07:01 (v0.1 at 06:50). Pass 1: Galatians 1–2 (45 verses); pass 2: Galatians 3–4 (60 verses), forecast sealed in DESIGN-GEN2.sealed.md (sha256 5a0f0ee4…). Companion to PAUL-WORKING.md (P17). The forecast is sealed in DESIGN-GEN1.sealed.md (sha256 b5b12f8a…), before the pass. Not deposited.
+v0.3, 2 December 2026, 08:10 (v0.1 at 06:50; v0.2 at 07:01). Pass 3: Galatians 5–6 (44 verses), forecast sealed in DESIGN-GEN3.sealed.md (sha256 b1fbc63f…). The generation is now whole. Pass 1: Galatians 1–2 (45 verses); pass 2: Galatians 3–4 (60 verses), forecast sealed in DESIGN-GEN2.sealed.md (sha256 5a0f0ee4…). Companion to PAUL-WORKING.md (P17). The forecast is sealed in DESIGN-GEN1.sealed.md (sha256 b5b12f8a…), before the pass. Not deposited.
 
 ## How to read an entry
 
@@ -600,3 +600,255 @@ Counted from the entries above by their standing lines:
 | F5 | at least 42 of 60 sourced | **held** (45) |
 
 The forecast is the reader's, of the reader's own pass (DESIGN-GEN2). Its standing is lower than a count by an instrument.
+
+## 5:1–6:18 — the exhortatio and the conclusio (pass 3)
+
+**5:1** Τῇ ἐλευθερίᾳ ἡμᾶς Χριστὸς ἠλευθέρωσεν· στήκετε οὖν καὶ μὴ πάλιν ζυγῷ δουλείας ἐνέχεσθε.
+- Received: The exhortatio opens (Betz).
+- Source: R 6:5, ὁ καθήμενος ἐπ' αὐτὸν ἔχων ζυγὸν ἐν τῇ χειρὶ αὐτοῦ: ζυγός's one place in Revelation, the third rider's balance. Here ζυγὸς δουλείας, the yoke of slavery: the same word, its sense turned. R 2:24, οὐ βάλλω ἐφ' ὑμᾶς ἄλλο βάρος, no other burden laid.
+- Operation: INVERT.
+- Standing: candidate.
+
+**5:2** Ἴδε ἐγὼ Παῦλος λέγω ὑμῖν ὅτι ἐὰν περιτέμνησθε Χριστὸς ὑμᾶς οὐδὲν ὠφελήσει.
+- Source: R 1:9, 22:8, Ἐγὼ Ἰωάνης; 22:16, Ἐγὼ Ἰησοῦς: the self-naming in the first person (P16.4, item 21).
+- Operation: SPEAKER.
+- Standing: sourced.
+
+**5:3** μαρτύρομαι δὲ πάλιν παντὶ ἀνθρώπῳ περιτεμνομένῳ ὅτι ὀφειλέτης ἐστὶν ὅλον τὸν νόμον ποιῆσαι.
+- Source: R 22:18, Μαρτυρῶ ἐγὼ παντὶ τῷ ἀκούοντι… ἐάν τις ἐπιθῇ ἐπ' αὐτά, ἐπιθήσει ὁ Θεὸς ἐπ' αὐτὸν τὰς πληγάς: testifying to everyone, on a condition, with what is added in return (P16.4, item 20).
+- Operation: TRANSFER.
+- Standing: sourced.
+
+**5:4** κατηργήθητε ἀπὸ Χριστοῦ οἵτινες ἐν νόμῳ δικαιοῦσθε, τῆς χάριτος ἐξεπέσατε.
+- Source: R 2:5, μνημόνευε οὖν πόθεν πέπτωκες (Ephesus): τῆς χάριτος ἐξεπέσατε (P16.4, item 22).
+- Operation: SCHEMA, SPEAKER.
+- Standing: sourced.
+
+**5:5** ἡμεῖς γὰρ Πνεύματι ἐκ πίστεως ἐλπίδα δικαιοσύνης ἀπεκδεχόμεθα.
+- Source: R 22:17, 22:20, Ἔρχου… Ἀμήν, ἔρχου: the waiting of the end. R 6:10–11, the waiting under the altar. Here ἐλπίδα δικαιοσύνης ἀπεκδεχόμεθα.
+- Operation: TURN.
+- Standing: candidate.
+
+**5:6** ἐν γὰρ Χριστῷ Ἰησοῦ οὔτε περιτομή τι ἰσχύει οὔτε ἀκροβυστία, ἀλλὰ πίστις δι’ ἀγάπης ἐνεργουμένη.
+- Source: R 2:19, οἶδά σου τὰ ἔργα καὶ τὴν ἀγάπην καὶ τὴν πίστιν (Thyatira): works, love and faith in one line, become πίστις δι' ἀγάπης ἐνεργουμένη (the instrument reached it, P15.3).
+- Operation: TURN.
+- Standing: sourced.
+
+**5:7** Ἐτρέχετε καλῶς· τίς ὑμᾶς ἐνέκοψεν ἀληθείᾳ μὴ πείθεσθαι;
+- Source: R 2:4–5, τὴν ἀγάπην σου τὴν πρώτην ἀφῆκες (Ephesus): the good beginning, left. Here "you were running well; who hindered you?".
+- Operation: SCHEMA.
+- Standing: candidate.
+
+**5:8** ἡ πεισμονὴ οὐκ ἐκ τοῦ καλοῦντος ὑμᾶς.
+- Source: R 2:20, διδάσκει καὶ πλανᾷ τοὺς ἐμοὺς δούλους: the persuasion that is not from the caller (1:6).
+- Operation: TRANSFER.
+- Standing: candidate.
+
+**5:9** μικρὰ ζύμη ὅλον τὸ φύραμα ζυμοῖ.
+- Source: None in Revelation. The proverb of the leaven stands also at 1 Cor 5:6.
+- Standing: residue.
+
+**5:10** ἐγὼ πέποιθα εἰς ὑμᾶς ἐν Κυρίῳ ὅτι οὐδὲν ἄλλο φρονήσετε· ὁ δὲ ταράσσων ὑμᾶς βαστάσει τὸ κρίμα, ὅστις ἐὰν ᾖ.
+- Source: R 2:22–23, Jezebel and her children judged; 17:1, τὸ κρίμα τῆς πόρνης: the troubler shall bear the judgement (βαστάσει τὸ κρίμα). R 2:2–3, βαστάζω (Ephesus; P16.4, item 23).
+- Operation: TRANSFER, SPLIT.
+- Standing: sourced.
+
+**5:11** Ἐγὼ δέ, ἀδελφοί, εἰ περιτομὴν ἔτι κηρύσσω, τί ἔτι διώκομαι; ἄρα κατήργηται τὸ σκάνδαλον τοῦ σταυροῦ.
+- Source: R 2:14, βαλεῖν σκάνδαλον ἐνώπιον τῶν υἱῶν Ἰσραήλ (Pergamum): σκάνδαλον's one place in Revelation, become τὸ σκάνδαλον τοῦ σταυροῦ (P11.2). R 12:13, διώκω: "why am I still persecuted?".
+- Operation: INVERT, POSITION.
+- Standing: sourced.
+
+**5:12** Ὄφελον καὶ ἀποκόψονται οἱ ἀναστατοῦντες ὑμᾶς.
+- Source: R 3:15, ὄφελον ψυχρὸς ἦς ἢ ζεστός (Laodicea): ὄφελον, the wish, become "I would that they would even cut themselves off" (P11.2).
+- Operation: TRANSFER.
+- Standing: sourced.
+
+**5:13** Ὑμεῖς γὰρ ἐπ’ ἐλευθερίᾳ ἐκλήθητε, ἀδελφοί· μόνον μὴ τὴν ἐλευθερίαν εἰς ἀφορμὴν τῇ σαρκί, ἀλλὰ διὰ τῆς ἀγάπης δουλεύετε ἀλλήλοις.
+- Source: R 2:14, 2:20, the teaching that turns freedom to fornication and the idols' table; 22:3, οἱ δοῦλοι αὐτοῦ λατρεύσουσιν αὐτῷ: serve one another through love.
+- Operation: TURN.
+- Standing: candidate.
+
+**5:14** ὁ γὰρ πᾶς νόμος ἐν ἑνὶ λόγῳ πεπλήρωται, ἐν τῷ Ἀγαπήσεις τὸν πλησίον σου ὡς σεαυτόν.
+- Source: LXX Lev 19:18, ἀγαπήσεις τὸν πλησίον σου ὡς σεαυτόν (cited; found by the instrument at its verse, P15.2). R 2:4, the first love; 2:19, love among the works. Revelation has no law, so "the whole law fulfilled in one word" is the Septuagint's law at the place of Revelation's love.
+- Operation: WORDS.
+- Standing: sourced.
+
+**5:15** εἰ δὲ ἀλλήλους δάκνετε καὶ κατεσθίετε, βλέπετε μὴ ὑπ’ ἀλλήλων ἀναλωθῆτε.
+- Source: R 11:5, fire out of the witnesses' mouth devours (κατεσθίει) their enemies; 12:4, the dragon waits to devour; 20:9, fire devours (κατέφαγεν) the armies: the devouring said of a church devouring itself (P16.4, item 24).
+- Operation: INTERIORIZE.
+- Standing: sourced.
+
+**5:16** Λέγω δέ, Πνεύματι περιπατεῖτε καὶ ἐπιθυμίαν σαρκὸς οὐ μὴ τελέσητε.
+- Source: R 1:10, 4:2, ἐγενόμην ἐν Πνεύματι: the seer's state, become the walking (P16.4, item 25).
+- Operation: INTERIORIZE.
+- Standing: sourced.
+
+**5:17** ἡ γὰρ σὰρξ ἐπιθυμεῖ κατὰ τοῦ Πνεύματος, τὸ δὲ Πνεῦμα κατὰ τῆς σαρκός, ταῦτα γὰρ ἀλλήλοις ἀντίκειται, ἵνα μὴ ἃ ἐὰν θέλητε ταῦτα ποιῆτε.
+- Source: R 1:10, as 5:16: the Spirit against the flesh, the vision's state against the body.
+- Operation: INTERIORIZE.
+- Standing: candidate.
+
+**5:18** εἰ δὲ Πνεύματι ἄγεσθε, οὐκ ἐστὲ ὑπὸ νόμον.
+- Source: **New:** R 17:3, ἀπήνεγκέν με εἰς ἔρημον ἐν Πνεύματι, and 21:10, ἀπήνεγκέν με ἐν Πνεύματι: the seer carried, led by the Spirit. Here Πνεύματι ἄγεσθε. Revelation has no law: "you are not under law".
+- Operation: INTERIORIZE.
+- Standing: sourced.
+
+**5:19** φανερὰ δέ ἐστιν τὰ ἔργα τῆς σαρκός, ἅτινά ἐστιν πορνεία, ἀκαθαρσία, ἀσέλγεια,
+- Source: R 21:8, 22:15, 9:21: Revelation's lists, with fornication (πορνεία), sorcery (φαρμακεία), idolatry and murder. R 21:7–8: the inheritance to the conqueror, then the list of those whose part is the lake. Galatians runs the list, then "they shall not inherit" (5:21) (EXCLUDE, P11.2). Josephus BJ 4.562: uncleanness, licentiousness and fornication of the Zealots in Jerusalem (P15.4). Philo Praem. 159: the children of a soul thick with passions are vices (P15.4), at a place Revelation holds.
+- Operation: EXCLUDE, WORDS.
+- Standing: sourced.
+
+**5:20** εἰδωλολατρεία, φαρμακεία, ἔχθραι, ἔρις, ζῆλος, θυμοί, ἐριθεῖαι, διχοστασίαι, αἱρέσεις,
+- Source: R 9:21, φαρμακεία; 21:8, φαρμάκοις; 22:15, φάρμακοι; 21:8, εἰδωλολάτραις: φαρμακεία and εἰδωλολατρία head Revelation's lists, and stand together here. Scrolls 4Q504: enmity, jealousy, wrath, through the bridge (P15.4). R 3:19, ζήλευε; ζῆλος with ἐριθεία, against Laodicea (J5, P13).
+- Operation: EXCLUDE, SPLIT.
+- Standing: sourced.
+
+**5:21** φθόνοι, μέθαι, κῶμοι, καὶ τὰ ὅμοια τούτοις, ἃ προλέγω ὑμῖν καθὼς προεῖπον ὅτι οἱ τὰ τοιαῦτα πράσσοντες βασιλείαν Θεοῦ οὐ κληρονομήσουσιν.
+- Source: R 21:7–8: ὁ νικῶν κληρονομήσει… τοῖς δὲ… τὸ μέρος αὐτῶν ἐν τῇ λίμνῃ: inherit, and the list excluded, in that order. Here the list, then οὐ κληρονομήσουσιν. R 22:15, ἔξω (EXCLUDE, P11.2).
+- Operation: EXCLUDE.
+- Standing: sourced.
+
+**5:22** ὁ δὲ καρπὸς τοῦ Πνεύματός ἐστιν ἀγάπη, χαρά, εἰρήνη, μακροθυμία, χρηστότης, ἀγαθωσύνη, πίστις,
+- Source: **New:** R 22:2, ξύλον ζωῆς ποιοῦν καρποὺς δώδεκα, κατὰ μῆνα ἕκαστον ἀποδιδοῦν τὸν καρπὸν αὐτοῦ: the tree of life bearing its fruit. Here ὁ δὲ καρπὸς τοῦ Πνεύματος, the fruit in the singular, named nine ways. LXX Exod 34:6, μακρόθυμος καὶ πολυέλεος καὶ ἀληθινός: the credo's patience (P13.2, J1). Scrolls 1QHa 8, the credo's vocabulary through the bridge (P15.4). Philo Praem. 160, the virtues the barren soul bears (P15.4).
+- Operation: INTERIORIZE, WORDS.
+- Standing: sourced.
+
+**5:23** πραΰτης, ἐγκράτεια· κατὰ τῶν τοιούτων οὐκ ἔστιν νόμος.
+- Source: As 5:22. Revelation has no law: κατὰ τῶν τοιούτων οὐκ ἔστιν νόμος. K 2 Pet 1:6, ἐγκράτεια in a list of virtues, the word's one place in the catholic letters beside Gal 5:23.
+- Operation: INTERIORIZE.
+- Standing: sourced.
+
+**5:24** οἱ δὲ τοῦ Χριστοῦ Ἰησοῦ τὴν σάρκα ἐσταύρωσαν σὺν τοῖς παθήμασιν καὶ ταῖς ἐπιθυμίαις.
+- Source: R 11:8, ὅπου καὶ ὁ Κύριος αὐτῶν ἐσταυρώθη: the crucifixion at the city, said as "those of Christ have crucified the flesh with its passions" (with 2:19–20, 6:14). The word is παθήματα, J4's word, here the passions (P13).
+- Operation: INTERIORIZE.
+- Standing: sourced.
+
+**5:25** Εἰ ζῶμεν Πνεύματι, Πνεύματι καὶ στοιχῶμεν.
+- Source: R 11:11, πνεῦμα ζωῆς ἐκ τοῦ Θεοῦ εἰσῆλθεν ἐν αὐτοῖς: living by the Spirit (P16.4, item 25).
+- Operation: INTERIORIZE.
+- Standing: sourced.
+
+**5:26** μὴ γινώμεθα κενόδοξοι, ἀλλήλους προκαλούμενοι, ἀλλήλοις φθονοῦντες.
+- Source: None in Revelation: conceit, provoking and envying one another.
+- Standing: residue.
+
+**6:1** Ἀδελφοί, ἐὰν καὶ προλημφθῇ ἄνθρωπος ἔν τινι παραπτώματι, ὑμεῖς οἱ πνευματικοὶ καταρτίζετε τὸν τοιοῦτον ἐν πνεύματι πραΰτητος, σκοπῶν σεαυτόν, μὴ καὶ σὺ πειρασθῇς.
+- Source: R 2:10, ἵνα πειρασθῆτε (Smyrna); 3:10, τῆς ὥρας τοῦ πειρασμοῦ: "watching yourself, lest you also be tempted (πειρασθῇς)" (J2, P13). R 3:2, στήρισον τὰ λοιπά (Sardis): restore (καταρτίζετε).
+- Operation: TURN.
+- Standing: candidate.
+
+**6:2** Ἀλλήλων τὰ βάρη βαστάζετε, καὶ οὕτως ἀναπληρώσετε τὸν νόμον τοῦ Χριστοῦ.
+- Source: R 2:24, οὐ βάλλω ἐφ' ὑμᾶς ἄλλο βάρος (Thyatira); 2:2–3, βαστάσαι… ἐβάστασας (Ephesus). Here ἀλλήλων τὰ βάρη βαστάζετε: Revelation's burden and its bearing in one line (P11.2).
+- Operation: TRANSFER, SPLIT.
+- Standing: sourced.
+
+**6:3** εἰ γὰρ δοκεῖ τις εἶναί τι μηδὲν ὤν, φρεναπατᾷ ἑαυτόν.
+- Source: R 3:17, λέγεις ὅτι Πλούσιός εἰμι… καὶ οὐκ οἶδας ὅτι σὺ εἶ ὁ ταλαίπωρος (Laodicea); 3:1, ὄνομα ἔχεις ὅτι ζῇς, καὶ νεκρὸς εἶ (Sardis): the self-estimate against the state (P16.4, item 26).
+- Operation: TRANSFER.
+- Standing: sourced.
+
+**6:4** τὸ δὲ ἔργον ἑαυτοῦ δοκιμαζέτω ἕκαστος, καὶ τότε εἰς ἑαυτὸν μόνον τὸ καύχημα ἕξει καὶ οὐκ εἰς τὸν ἕτερον·
+- Source: R 2:23, δώσω ὑμῖν ἑκάστῳ κατὰ τὰ ἔργα ὑμῶν; 22:12: the recompense of each one's work, become each one's testing of his own work (δοκιμαζέτω; J2, P13; P16.4, item 27).
+- Operation: TURN.
+- Standing: sourced.
+
+**6:5** ἕκαστος γὰρ τὸ ἴδιον φορτίον βαστάσει.
+- Source: R 2:24 and 22:12: no other burden, and to each his own work. ἕκαστος γὰρ τὸ ἴδιον φορτίον βαστάσει (P11.2).
+- Operation: TRANSFER.
+- Standing: sourced.
+
+**6:6** Κοινωνείτω δὲ ὁ κατηχούμενος τὸν λόγον τῷ κατηχοῦντι ἐν πᾶσιν ἀγαθοῖς.
+- Source: None in Revelation: sharing all good things with the one who teaches.
+- Standing: residue.
+
+**6:7** Μὴ πλανᾶσθε, Θεὸς οὐ μυκτηρίζεται. ὃ γὰρ ἐὰν σπείρῃ ἄνθρωπος, τοῦτο καὶ θερίσει·
+- Source: R 14:14–19, the harvest: θέρισον, ὅτι ἦλθεν ἡ ὥρα θερίσαι (P11.2). **New, the Septuagint field.** Revelation's harvest is LXX Joel 3:13 (Swete), ἐξαποστείλατε δρέπανα, ὅτι παρέστηκεν τρυγητός… πλήρης ἡ ληνός: the sickle, the vintage and the winepress (Rev 14:15–20). Galatians' is LXX Prov 22:8, ὁ σπείρων φαῦλα θερίσει κακά, and Job 4:8, οἱ σπείροντες… θεριοῦσιν: what one sows one reaps. The Septuagint's harvest figures, the end-time harvest to Revelation and the sowing proverb to Galatians. R 12:9, ὁ πλανῶν: μὴ πλανᾶσθε.
+- Operation: TURN, WORDS.
+- Standing: sourced.
+
+**6:8** ὅτι ὁ σπείρων εἰς τὴν σάρκα ἑαυτοῦ ἐκ τῆς σαρκὸς θερίσει φθοράν, ὁ δὲ σπείρων εἰς τὸ Πνεῦμα ἐκ τοῦ Πνεύματος θερίσει ζωὴν αἰώνιον.
+- Source: **New:** LXX Hos 8:7, ἀνεμόφθορα ἔσπειραν (they sowed what the wind corrupts), and Hos 10:12, σπείρατε ἑαυτοῖς εἰς δικαιοσύνην, τρυγήσατε εἰς καρπὸν ζωῆς: corruption sown, and life reaped. Galatians has both halves: φθοράν against ζωὴν αἰώνιον. R 19:2, the harlot ἥτις ἔφθειρεν τὴν γῆν, and 11:18, διαφθεῖραι τοὺς διαφθείροντας τὴν γῆν: corruption in Revelation is Babylon's. R 14:15–19, the harvest. Scrolls 1Q14, sowing and reaping through the bridge (P15.4).
+- Operation: TURN, WORDS.
+- Standing: sourced.
+
+**6:9** τὸ δὲ καλὸν ποιοῦντες μὴ ἐνκακῶμεν· καιρῷ γὰρ ἰδίῳ θερίσομεν μὴ ἐκλυόμενοι.
+- Source: **New:** R 2:3, καὶ ὑπομονὴν ἔχεις, καὶ ἐβάστασας διὰ τὸ ὄνομά μου, καὶ οὐ κεκοπίακες (Ephesus): "you have not grown weary". Here μὴ ἐγκακῶμεν… μὴ ἐκλυόμενοι. R 14:15, ἦλθεν ἡ ὥρα θερίσαι: the reaping in its own season (καιρῷ ἰδίῳ).
+- Operation: TURN.
+- Standing: sourced.
+
+**6:10** Ἄρα οὖν ὡς καιρὸν ἔχωμεν, ἐργαζώμεθα τὸ ἀγαθὸν πρὸς πάντας, μάλιστα δὲ πρὸς τοὺς οἰκείους τῆς πίστεως.
+- Source: R 12:12, εἰδὼς ὅτι ὀλίγον καιρὸν ἔχει: the devil's short time, become ὡς καιρὸν ἔχωμεν (P16.4, item 29).
+- Operation: INVERT.
+- Standing: sourced.
+
+**6:11** Ἴδετε πηλίκοις ὑμῖν γράμμασιν ἔγραψα τῇ ἐμῇ χειρί.
+- Received: The autograph postscript (Betz: the conclusio, 6:11–18).
+- Source: R 1:11, Ὃ βλέπεις γράψον εἰς βιβλίον καὶ πέμψον ταῖς ἑπτὰ ἐκκλησίαις: the writing sent to the churches. Here "see with what large letters I have written to you with my own hand" (P11.2). R 22:16, Ἐγὼ Ἰησοῦς.
+- Operation: SPEAKER.
+- Standing: sourced.
+
+**6:12** Ὅσοι θέλουσιν εὐπροσωπῆσαι ἐν σαρκί, οὗτοι ἀναγκάζουσιν ὑμᾶς περιτέμνεσθαι, μόνον ἵνα τῷ σταυρῷ τοῦ Χριστοῦ μὴ διώκωνται.
+- Source: R 7:3–4, 14:1, the seal on the forehead; 13:16–17, 14:9–11, the mark of the beast: Revelation's two marks, become circumcision, "a good showing in the flesh" (P16.2).
+- Operation: INVERT.
+- Standing: sourced.
+
+**6:13** οὐδὲ γὰρ οἱ περιτεμνόμενοι αὐτοὶ νόμον φυλάσσουσιν, ἀλλὰ θέλουσιν ὑμᾶς περιτέμνεσθαι ἵνα ἐν τῇ ὑμετέρᾳ σαρκὶ καυχήσωνται.
+- Source: As 6:12: "that they may boast in your flesh" (P16.2).
+- Operation: INVERT.
+- Standing: sourced.
+
+**6:14** ἐμοὶ δὲ μὴ γένοιτο καυχᾶσθαι εἰ μὴ ἐν τῷ σταυρῷ τοῦ Κυρίου ἡμῶν Ἰησοῦ Χριστοῦ, δι’ οὗ ἐμοὶ κόσμος ἐσταύρωται κἀγὼ κόσμῳ.
+- Source: R 11:8, the city where the Lord was crucified: "the world has been crucified to me, and I to the world" (P11.2; INTERIORIZE, with 2:19–20, 5:24).
+- Operation: INTERIORIZE.
+- Standing: sourced.
+
+**6:15** οὔτε γὰρ περιτομή τί ἐστιν οὔτε ἀκροβυστία, ἀλλὰ καινὴ κτίσις.
+- Source: R 21:5, Ἰδοὺ καινὰ ποιῶ πάντα; 3:14, ἡ ἀρχὴ τῆς κτίσεως: καινὴ κτίσις (P11.2).
+- Operation: TURN.
+- Standing: sourced.
+
+**6:16** καὶ ὅσοι τῷ κανόνι τούτῳ στοιχήσουσιν, εἰρήνη ἐπ’ αὐτοὺς καὶ ἔλεος, καὶ ἐπὶ τὸν Ἰσραὴλ τοῦ Θεοῦ.
+- Source: R 11:1, κάλαμος ὅμοιος ῥάβδῳ… μέτρησον… τοὺς προσκυνοῦντας: the measuring of those within, become the rule (κανών) (P16.4, item 30). R 7:4, the sealed of Israel. **New:** LXX Ps 124:5 and 127:6, εἰρήνη ἐπὶ τὸν Ἰσραήλ: the blessing that closes two Songs of Ascents (ᾨδαὶ τῶν ἀναβαθμῶν), here εἰρήνη ἐπ' αὐτοὺς καὶ ἔλεος, καὶ ἐπὶ τὸν Ἰσραὴλ τοῦ Θεοῦ.
+- Operation: TURN, WORDS.
+- Standing: sourced.
+
+**6:17** Τοῦ λοιποῦ κόπους μοι μηδεὶς παρεχέτω· ἐγὼ γὰρ τὰ στίγματα τοῦ Ἰησοῦ ἐν τῷ σώματί μου βαστάζω.
+- Source: R 14:9–11, the beast's mark and no rest; 14:13, ἀπάρτι… ἀναπαήσονται ἐκ τῶν κόπων αὐτῶν: "from now on let no one give me labours, for I bear the marks (στίγματα) of Jesus in my body" (P16.4, item 31).
+- Operation: INVERT, POSITION.
+- Standing: sourced.
+
+**6:18** Ἡ χάρις τοῦ Κυρίου ἡμῶν Ἰησοῦ Χριστοῦ μετὰ τοῦ πνεύματος ὑμῶν, ἀδελφοί· ἀμήν.
+- Source: R 22:21, Ἡ χάρις τοῦ Κυρίου Ἰησοῦ μετὰ πάντων: the book's last line, become the letter's (the instrument reached it, P15.3). Ἀμήν in both.
+- Operation: FRAME.
+- Standing: sourced.
+
+## Pass 3, as it fell (DESIGN-GEN3)
+
+Counted from the entries above by their standing lines:
+- **sourced 34, candidate 7, residue 3**;
+- candidates: 5:1, 5:5, 5:7, 5:8, 5:13, 5:17, 6:1;
+- residue: 5:9, 5:26, 6:6.
+
+| | Forecast | Result |
+|---|---|---|
+| F1 | at most 6 residue of 44 | **held** (3) |
+| F2 | Revelation named at at least 36 | **held** (41; not at 5:9, 5:26, 6:6) |
+| F3 | Septuagint named at at least 6, and at least one field shared | **failed** (5: 5:14, 5:22, 6:7, 6:8, 6:16). The field shared: the Septuagint's harvest, Joel 3:13 to Revelation (14:15–20), the sowing proverb (Prov 22:8, Job 4:8, Hos 8:7, 10:12) to Galatians (6:7–8) |
+| F4 | Philo, Josephus and the scrolls at no more than 5 | **held** (4: 5:19, 5:20, 5:22, 6:8) |
+| F5 | at least 30 of 44 sourced | **held** (34) |
+
+The forecast is the reader's, of the reader's own pass (DESIGN-GEN3). Its standing is lower than a count by an instrument.
+
+## The generation whole
+
+| Pass | Verses | Sourced | Candidate | Residue | Revelation named | Septuagint named |
+|---|---|---|---|---|---|---|
+| 1 (Gal 1–2) | 45 | 30 | 11 | 4 | 41 | 8 |
+| 2 (Gal 3–4) | 60 | 45 | 13 | 2 | 57 | 15 |
+| 3 (Gal 5–6) | 44 | 34 | 7 | 3 | 41 | 5 |
+| **Galatians** | **149** | **109** | **31** | **9** | **139** | **28** |
+
+The residue of the whole letter:
+- 1:19 (James), 1:21 (Syria and Cilicia), 1:22 (the churches of Judaea), 2:18 (rebuilding what was destroyed);
+- 4:13 (the weakness of the first preaching), 4:20 (the wish to be present);
+- 5:9, 5:26, 6:6.

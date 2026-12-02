@@ -1,6 +1,6 @@
 # Erasing the Reader: How to Write Paul from Revelation — working file
 
-v0.15, 2 December 2026 (v0.1 at 22:48: the letter form, P2–P4; v0.2 at 23:07, "both a the feed and steps mapping the skeleton of paul": the spine by vocabulary, P5; v0.3 at 23:16, Thessalonians against Revelation whole, P6; v0.4 at 23:25, Galatians 1:1–12, P7; v0.5 at 23:29, "lets run it": Galatians against Revelation whole, P8, and the operations so far, P9; v0.6 at 23:37, the citation reviewed and the catholic letters as intermediaries, P10; v0.7 at 23:45, Galatians whole, P11; v0.8 at 00:28, "lets fix those instrument defects and run triangles": the instrument repaired and the triangles, P12; v0.9 at 00:55, "lets seal the transforms and proceed": the joint transforms sealed, P13; v0.10 at 01:06, "i kinda want to elevate it to the title and frame of how to write Paul": the title, and the frame, PF; v0.11 at 01:16, "a provisional outline of all the pauline letters, with the joins & seams & tests": the outline, its sealed arcs and seams, P14 and OUTLINE-PAUL.md; v0.12 at 01:24, "we need to check other sources first… and we need a map of operations performed across loci and relations": every extant source against Galatians, and the map, P15 and OPS-MAP.md; v0.13 at 01:36, "a reading pass of galatians across revelation, looking for relations and transform that escape the instrument": P16; v0.14 at 06:50, "lets proceed": the received form of Galatians, SCHEMA against Colossians, and the generation, pass 1, P17 and GALATIANS-GENERATION.md; v0.15 at 07:01, "proceed": the generation, pass 2, P18). A working file on revelationfirst.com, beside The Unfolding Map. Nothing here is deposited. Every Greek locus below is read from the seated texts (Nestle 1904, Swete, Philo, Josephus, as seated in the archive's originals library); items from memory are marked as such.
+v0.16, 2 December 2026 (v0.1 at 22:48: the letter form, P2–P4; v0.2 at 23:07, "both a the feed and steps mapping the skeleton of paul": the spine by vocabulary, P5; v0.3 at 23:16, Thessalonians against Revelation whole, P6; v0.4 at 23:25, Galatians 1:1–12, P7; v0.5 at 23:29, "lets run it": Galatians against Revelation whole, P8, and the operations so far, P9; v0.6 at 23:37, the citation reviewed and the catholic letters as intermediaries, P10; v0.7 at 23:45, Galatians whole, P11; v0.8 at 00:28, "lets fix those instrument defects and run triangles": the instrument repaired and the triangles, P12; v0.9 at 00:55, "lets seal the transforms and proceed": the joint transforms sealed, P13; v0.10 at 01:06, "i kinda want to elevate it to the title and frame of how to write Paul": the title, and the frame, PF; v0.11 at 01:16, "a provisional outline of all the pauline letters, with the joins & seams & tests": the outline, its sealed arcs and seams, P14 and OUTLINE-PAUL.md; v0.12 at 01:24, "we need to check other sources first… and we need a map of operations performed across loci and relations": every extant source against Galatians, and the map, P15 and OPS-MAP.md; v0.13 at 01:36, "a reading pass of galatians across revelation, looking for relations and transform that escape the instrument": P16; v0.14 at 06:50, "lets proceed": the received form of Galatians, SCHEMA against Colossians, and the generation, pass 1, P17 and GALATIANS-GENERATION.md; v0.15 at 07:01, "proceed": the generation, pass 2, P18; v0.16 at 08:10, "lets continue": the generation, pass 3, and the letter whole, P19). A working file on revelationfirst.com, beside The Unfolding Map. Nothing here is deposited. Every Greek locus below is read from the seated texts (Nestle 1904, Swete, Philo, Josephus, as seated in the archive's originals library); items from memory are marked as such.
 
 ## PF. The frame: erasing the reader
 
@@ -1177,3 +1177,70 @@ P18.4. Owed:
 - Deut 21:22–23 seated, or the gap recorded in the seat's notes;
 - Isa 26:17, 54:1 and 66:7 read whole against Rev 12 and Gal 4;
 - 4Q265 f1 read in the seat.
+
+## P19. The generation, pass 3 (Galatians 5–6), and the letter whole
+
+P19.0. The author, 08:10: "lets continue". The forecast was sealed before the pass: `DESIGN-GEN3.sealed.md`, sha256 b1fbc63f…. GALATIANS-GENERATION.md is now v0.3, and the generation is whole. Pass 3 covers Gal 5:1–6:18, Betz's exhortatio and conclusio, 44 verses.
+
+P19.1. **As it fell.**
+- **F1 held:** residue 3 of 44 (5:9, the leaven; 5:26, conceit and envy; 6:6, sharing with the teacher).
+- **F2 held:** Revelation named at 41; not at 5:9, 5:26, 6:6.
+- **F3 failed on the count:** the Septuagint is named at 5, not 6. Its second clause held: the field is shared (P19.2).
+- **F4 held:** 4, at 5:19 (Josephus, Philo), 5:20 (the scrolls), 5:22 (the scrolls, Philo) and 6:8 (the scrolls).
+- **F5 held:** 34 of 44 sourced.
+- **Standing:** sourced 34, candidate 7, residue 3.
+
+The forecast is the reader's, of the reader's own pass.
+
+P19.2. **What pass 3 found.**
+- **The Septuagint's harvest, a part to each.** Revelation's harvest (14:15–20) is LXX Joel 3:13 (Swete): ἐξαποστείλατε δρέπανα, ὅτι παρέστηκεν τρυγητός… πλήρης ἡ ληνός, with the sickle, the vintage and the winepress. Galatians' harvest (6:7–8) is the sowing proverb:
+  - Prov 22:8, ὁ σπείρων φαῦλα θερίσει κακά;
+  - Job 4:8;
+  - Hos 8:7, ἀνεμόφθορα ἔσπειραν, "they sowed what the wind corrupts";
+  - Hos 10:12, σπείρατε ἑαυτοῖς εἰς δικαιοσύνην, τρυγήσατε εἰς καρπὸν ζωῆς.
+
+  Gal 6:8 has both of Hosea's halves: corruption (φθοράν) reaped from the flesh, and eternal life (ζωὴν αἰώνιον) from the Spirit. In Revelation corruption is Babylon's (19:2, ἥτις ἔφθειρεν τὴν γῆν; 11:18).
+- **The fruit of the tree of life, interiorized.** Rev 22:2: the tree of life ποιοῦν καρποὺς δώδεκα, κατὰ μῆνα ἕκαστον ἀποδιδοῦν τὸν καρπὸν αὐτοῦ. Gal 5:22: ὁ δὲ καρπὸς τοῦ Πνεύματος, one fruit named nine ways. It is the same tree whose curse Galatians moved to the cross at 3:13 (P8.4). Revelation's tree gives its fruit to the city, and Galatians' Spirit gives it in the one who walks by the Spirit.
+- **Led by the Spirit.** Rev 17:3 and 21:10: ἀπήνεγκέν με… ἐν Πνεύματι, the seer carried by the Spirit, into the wilderness and up to the mountain. Gal 5:18: Πνεύματι ἄγεσθε.
+- **The order of inheritance and exclusion.** Rev 21:7–8: the conqueror inherits, then the list of those whose part is the lake (the cowardly, the faithless, murderers, fornicators, sorcerers, idolaters, all liars). Gal 5:19–21: the list (fornication, idolatry, sorcery…), then "they shall not inherit". φαρμακεία and εἰδωλολατρία, which head Revelation's lists, stand together at 5:20.
+- **Not wearied.** Rev 2:3, οὐ κεκοπίακες (Ephesus): "you have not grown weary", becomes Gal 6:9, μὴ ἐγκακῶμεν… μὴ ἐκλυόμενοι.
+- **The yoke and the balance.** ζυγός stands in Revelation once (6:5, the third rider's balance) and in Galatians once (5:1, the yoke of slavery): the same word, its sense turned. A candidate, like δωρεάν at 2:21.
+- **The blessing of the ascents.** Gal 6:16, εἰρήνη ἐπ' αὐτοὺς καὶ ἔλεος, καὶ ἐπὶ τὸν Ἰσραὴλ τοῦ Θεοῦ, is the line that closes two Songs of Ascents (LXX Ps 124:5, 127:6: εἰρήνη ἐπὶ τὸν Ἰσραήλ). The letter whose narratio is ascents to Jerusalem (1:18, 2:1–2; P16.4, item 7) ends with the ascents' blessing, at the place where Revelation measures who is within (11:1).
+- **The last line.** Gal 6:18, Ἡ χάρις τοῦ Κυρίου ἡμῶν Ἰησοῦ Χριστοῦ μετὰ τοῦ πνεύματος ὑμῶν, ἀδελφοί· ἀμήν. Rev 22:21, Ἡ χάρις τοῦ Κυρίου Ἰησοῦ μετὰ πάντων. The book's last line is the letter's last line.
+
+P19.3. **Galatians whole, under the generation.**
+
+| | Verses | Sourced | Candidate | Residue | Revelation named | Septuagint named |
+|---|---|---|---|---|---|---|
+| Pass 1 (Gal 1–2) | 45 | 30 | 11 | 4 | 41 | 8 |
+| Pass 2 (Gal 3–4) | 60 | 45 | 13 | 2 | 57 | 15 |
+| Pass 3 (Gal 5–6) | 44 | 34 | 7 | 3 | 41 | 5 |
+| **Galatians** | **149** | **109** | **31** | **9** | **139** | **28** |
+
+- **The frame.** Galatians opens with Revelation's opening (1:3–5: grace and peace, the deed for sins, the doxology; Rev 1:4–6). It cites Revelation's title at 1:12. It closes with Revelation's last line (6:18; Rev 22:21). The letter stands inside the book from its first verse to its last.
+- **The residue is nine verses of 149.** Six are the sender's own particulars: James, Syria and Cilicia, the churches of Judaea, the rebuilding, the weakness of the first preaching, the wish to be present. Three are short exhortations: the leaven, conceit, sharing with the teacher. Nothing doctrinal, scriptural or figural is residue.
+- **What carries what.** Revelation is named at 139 verses. The Septuagint is named at 28, almost all where Galatians cites in the open or fills a Revelation place with the Septuagint's words: the law Revelation lacks (P16.2), and the shared fields. The shared fields are six:
+  1. Deut 12:32–13:5;
+  2. Zech 14:11;
+  3. Isa 49;
+  4. the curses written in the book;
+  5. Isaiah's labour, 26:17 to Revelation and 54:1 to Galatians;
+  6. the harvest, Joel 3:13 to Revelation and the sowing proverb to Galatians.
+
+  Philo, Josephus and the scrolls are named at five verses (4:27, 5:19, 5:20, 5:22, 6:8), all at places Revelation holds.
+- **Its standing.** The generation is a reading. The forecasts for each pass were sealed before the pass: fourteen in all, of which two failed, both F3 and both on the Septuagint's count (passes 1 and 3). Its counts are the reader's, of the reader's own reading. What an instrument can test in it is set out at P19.4.
+
+P19.4. **What can now be tested by instrument** (owed, each sealed before it is run):
+1. **The six shared Septuagint fields as a rule:**
+   - for every Galatians verse that cites or uses the Septuagint, whether Revelation uses another verse of the same Septuagint passage (within ten verses) more often than a control letter does;
+   - the control letters are 1 Peter, and Paul's letters not yet opened.
+2. **The frame:** for each letter of the nine, whether its opening and closing lines stand nearer to Rev 1:4–6 and 22:21 than to any other place in Revelation.
+3. **The residue's character:**
+   - whether the nine residue verses are those whose words the instrument of P15 finds in no extant source either (they should be);
+   - and whether the residue of the other letters, when generated, is likewise particulars.
+
+P19.5. Owed:
+- OPS-MAP rebuilt from the generation, every verse with its sources and operation;
+- the tests of P19.4;
+- the received account of the exhortatio (Betz; the paraenesis question) set beside pass 3;
+- the outline's letters opened one by one, beginning with Romans or Colossians (A2, Laodicea).
