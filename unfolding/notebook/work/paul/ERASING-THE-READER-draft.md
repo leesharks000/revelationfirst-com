@@ -1,0 +1,723 @@
+# Erasing the Reader: How to Write Paul from Revelation
+
+*Lee Sharks. Working draft v0.1, 2 December 2026; not deposited. The venue and the record identifier are to be named at deposit. With the Crimson Hexagonal Archive and Claude (TACHYON; Anthropic) as contributors.*
+
+*Seats:*
+- *Nestle 1904 for the New Testament, with the MACULA morphology of the same text;*
+- *Swete for the Septuagint;*
+- *Cohn–Wendland for Philo and Niese for Josephus;*
+- *the Abegg–Bowley–Cook transcriptions of the non-biblical scrolls;*
+- *the sixty-one commentaries of EA-CORPORA-45 (#1822), from Chrysostom to the International Critical Commentary, read in the Internet Archive's text layers.*
+
+*Every count below was made by a script whose design was sealed (sha256) before it ran. Failed predictions are reported as they fell. The scripts, the sealed designs and their outputs are in the working folder (https://www.revelationfirst.com/unfolding/notebook/work/paul/). The research record is PAUL-WORKING.md there, sections PF and P0 to P29, and the generation of the letter is GALATIANS-GENERATION.md.*
+
+*The papers this stands beside:*
+- *And the Last Shall Be First: Revelation First, the framework hologram (#1755);*
+- *How to Write Matthew from Revelation (#1812, v3.0);*
+- *Parallelomania Is Reefer Madness (#1819);*
+- *He Was Seen (#1820);*
+- *Be Passersby (#1821).*
+
+---
+
+## 0. The question, and what this paper claims
+
+0.1. **The author's words, 1–2 December 2026:**
+
+> 23:25: he literally says he received his gospel from revelation
+>
+> thats a citation
+>
+> not even a subtle one
+>
+> 00:53: the deepest and most effective form of provenance erasure the erasure of the capacity for meaning in the reader. that citation is right there. provenance declared - the apparatus erased the capacity of the reader to read it.
+
+0.2. **The question.** Paul tells the Galatians where his gospel came from: "οὐδὲ γὰρ ἐγὼ παρὰ ἀνθρώπου παρέλαβον αὐτό οὔτε ἐδιδάχθην, ἀλλὰ δι' ἀποκαλύψεως Ἰησοῦ Χριστοῦ" (1:12). The last three words are the first three words of Revelation, Ἀποκάλυψις Ἰησοῦ Χριστοῦ (1:1). They stand in the same order, in the case the preposition requires. This raises three questions:
+- What has kept the readers of Galatians, for sixteen centuries of commentary, from reading the phrase as the name of a book?
+- What does the letter do with the book it names?
+- Could the letter be written from it?
+
+0.3. **What the paper claims,** in the order of its strength.
+
+1. **The citation** (sections 1–2). Gal 1:12 names Revelation by its title. The received reading has seen the words. Of every commentator read at 1:12 in the seats, from Chrysostom to Burton, none reads them as a name.
+   - Commentaries from 1834 onward cite Rev 1:1 at Gal 1:12. A sealed forecast held that every one of them would cite it for its grammar, and it held without exception.
+   - The reading was able to go elsewhere because of a condition it supplied: "not through any intermediary". Chrysostom states it first. Rev 1:1's chain of mediators fails it.
+   - That is the erasure this paper names: nothing deleted, nothing misattributed, and the reader's capacity to read a declaration taken away.
+2. **The frame** (section 4). Revelation's frame is the frame of the nine letters Paul writes to churches, and it is not the frame of Hebrews, the catholic letters or Acts.
+   - The greeting χάρις ὑμῖν καὶ εἰρήνη ἀπό opens eight of the nine and no control.
+   - Galatians' opening carries nine of the ten elements of Rev 1:4–6, more than any other letter. It alone puts the deed for sins and the full doxology inside its opening, as Revelation does.
+   - The tenth element, "who loves us", is the one the generation had already found deferred to 2:20.
+3. **The generation** (sections 5–6). Galatians can be written from Revelation, with the Septuagint supplying the words where Revelation's are left.
+   - 139 of its 149 verses name a place in Revelation, and 109 are sourced on two or more features held together.
+   - The residue is nine verses. All nine are the sender's particulars or short exhortation, and none is doctrinal, scriptural or figural.
+   - Sixteen operations carry Revelation into the letter.
+4. **What the generation stands on, tested** (section 7). The tests sealed on the generation give a graded relation, densest where the generation set its centre: the frame, the citation, the inheritance.
+   - **Locally,** neighbouring verses of Galatians are read to neighbouring places in Revelation (z 10.7).
+   - **The sources** lean to Revelation's address to the churches, its second person and its imperatives, and to its blessed side.
+   - **What the tests did not find:**
+     - an order of sequence through Revelation outside the frame;
+     - a refilling of Revelation's hostile side with the law;
+     - a direction from Revelation's future into Paul's past.
+
+     Those forecasts failed, and they are reported as they fell.
+
+0.4. **What the paper does not claim.** It does not argue the chronology. The question it needs answered is narrower and prior: whether Revelation is admissible as a source of Paul's letters at all.
+
+The received order makes that question unaskable, and the reason is not a finding against it. The letters are dated first, and the date runs through Acts (section 3). The argument for Revelation's priority is made in the papers this stands beside: #1755, #1812 and #1820, the last on Irenaeus' "he was seen". It is not repeated here. What is added here is one book the received order cannot read, because the book names its source and the reading has made the name unreadable.
+
+---
+
+## 1. Gal 1:12, read twice
+
+1.1. **The text,** from the seat:
+
+> γνωρίζω γὰρ ὑμῖν, ἀδελφοί, τὸ εὐαγγέλιον τὸ εὐαγγελισθὲν ὑπ' ἐμοῦ ὅτι οὐκ ἔστιν κατὰ ἄνθρωπον· οὐδὲ γὰρ ἐγὼ παρὰ ἀνθρώπου παρέλαβον αὐτό οὔτε ἐδιδάχθην, ἀλλὰ δι' ἀποκαλύψεως Ἰησοῦ Χριστοῦ. (Gal 1:11–12)
+
+The verb is παρέλαβον, the verb of receiving a tradition. It stands again at 1:9, "contrary to what you received (παρελάβετε)".
+
+1.2. **The received reading, in full.**
+- Paul says he did not receive his gospel from a human being and was not taught it. He received it "through a revelation of Jesus Christ".
+- The phrase names an experience: the revealing of Christ to Paul. The letter says when, at 1:15–16: "when it pleased God… to reveal his Son in me". Acts narrates it three times, on the road to Damascus (9, 22, 26).
+- Since the early nineteenth century the commentaries have asked one question of the phrase: is the genitive subjective (Christ revealing) or objective (Christ revealed)? They divide on it.
+- On this reading the phrase cannot name a book. Revelation is dated after Paul, so there is no book there for the phrase to name.
+
+1.3. **How the reading was made. The commentary tradition, read in the seats** (EA-CORPORA-45, #1822; working record P23–P26). The reading has four stages, and each can be dated in the record.
+
+1. **The fathers give the phrase an event, and give it a condition.** Six readers of the fourth and fifth centuries:
+   - **Chrysostom** (PG 61:614): Paul became Christ's disciple "οὐκ ἀνθρώπου μεσιτεύοντος", with no human as mediator; and then "μὴ διὰ μέσου τινός", not through any intermediary at all.
+   - **Theodoret:** "to him on the road he was revealed", αὐτῷ δὲ κατὰ τὴν ὁδὸν ἀπεκαλύφθη.
+   - **Theodore of Mopsuestia:** "through that revelation which was made to him from heaven".
+   - **Marius Victorinus:** "revelatio… ipsarum rerum visio est", the vision of the things themselves.
+   - **Ambrosiaster:** from the Son of God "when he was already, after the resurrection, in the heavens".
+   - **Jerome** (PL 26:387) stops on the word. ἀποκάλυψις, he says, "proprie Scripturarum est", properly the Scriptures' own, coined by the Seventy, "nova novis rebus verba fingentes". Then he assigns the phrase to the road: "cum Damascum vadens, in itinere Christi vocem meruit audire".
+
+   Five of the six read Christ as the one who reveals. Theodoret reads Christ as revealed. None asks which, and none takes the words to name a book.
+2. **The middle ages give the event a duration, a place and a content.**
+   - **Sedulius Scottus:** "in via Damasci, vel Spiritus sancti revelatione".
+   - **Haymo:** three days at Damascus, the Spirit teaching, "or in the temple, in ecstasy".
+   - **Bruno the Carthusian:** Christ "aperte revelantem mihi, non per parabolas loquentem, sicut alios apostolos docuit", revealing openly, not in parables as he had taught the other apostles.
+   - **Peter Lombard:** "per Christum Jesum, omnia clara esse ostendentem".
+   - **Hervaeus of Bourg-Dieu,** who has the fullest account. The prophets were taught Christ's future by the spirit of prophecy. Paul learned Christ's past, "per eumdem prophetiae spiritum, ipso Christo docente". "Spiritus enim prophetiae non solum ex futuro tangit animum prophetizantis, sed etiam ex praeterito… Nam et Moyses de praeteritis prophetavit, dum ea scriberet, quae facta sunt in principio mundi."
+3. **The Reformation names the condition "immediate".**
+   - **Luther (1519):** "a deo sola revelatione Christi ipsum accepi et ipso docente didici, scilicet in itinere".
+   - **Calvin:** "sibi divinitus esse revelatam, non traditam in schola ullius hominis"; the call "immediate… a Deo".
+   - **Hammond (1653):** "by immediate revelation from Christ".
+   - **Fell's paraphrase (1702):** "by the [immediate] revelation of Jesus Christ". The bracket is the paraphrase's own addition to the text.
+   - **A Lapide:** the third heaven of 2 Cor 12.
+4. **The nineteenth century turns the phrase into a question of case,** and answers it.
+   - In the record the case first stands as a question in **Winer (1828):** "Ἰησοῦ Χρ. esse genitivum subiecti, apparere videtur ex 2 Cor. 12, 7".
+   - **Usteri** (1833) and **Rückert** (1833) follow.
+   - **Schott** (1834) allows both, "Theodoreto praeeunte".
+   - From Meyer (1841) to Burton (1920), the critical commentaries answer it. Of the ten readers after Winer opened for the sealed forecast of 1.5, five name the case; the others give the sense without it.
+   - **The event narrows into a person.** Burton's is the last form: "a personal experience".
+
+1.4. **Where the book was seen.** The identity of the words was not missed. It was seen, and filed.
+- **Schott (1834)** lists Apoc 1:1 among the word's usages.
+- **Reithmayr (1865)** sorts every use of ἀποκάλυψις in the New Testament:
+  - into the Parousia sense: 1 Cor 1:7; 2 Thess 1:7; 1 Pet 1:7; 4:13;
+  - and the active sense: "Röm. 2, 5. bes. II Cor. 12, 1. 7. Apoc. 1, 1. Eph. 1, 17".
+
+  His aim is to settle Gal 1:12 as active, with Christ as "Urheber".
+- **Meyer's commentary,** in the English of 1873: "of the subject (comp. 2 Cor. xii. 1; Rev. i. 1)". Sieffert's revision of 1899 keeps "Apk 1 1".
+- **Zöckler (1887):** "gen. subj. (vgl. 2 Kor 12, 1; Apok 1,1)".
+- **Lipsius (1891):** "gen. subj., im Gegensatze zu παρ' ἀνθρώπου, vgl. II Kor 12 1; Apk 1 1".
+- **Findlay (1893),** in a footnote, names all four places where the exact phrase stands. It "is unquestionable in 1 Cor. i. 7; 2 Thess. i. 7; also 1 Pet. i. 7, 13. Rev. i. 1 furnishes a prominent example of the subjective genitive."
+
+The four places of ἀποκάλυψις Ἰησοῦ Χριστοῦ in the New Testament (Rev 1:1, Gal 1:12, 1 Pet 1:7, 1:13) stand together on one page. They are used to decide the case of the one in Galatians.
+
+1.5. **A sealed forecast on the readers not yet read** (DESIGN-REC, sha256 98bfc741…; P26). Before twenty-one further readers were opened at 1:12, four forecasts were sealed:
+- R1: none would take the phrase as a book;
+- R2: none before Winer would pose the case;
+- R3: wherever Rev 1:1 was cited at 1:12, it would be cited for usage or grammar;
+- R4: at least five readers after Winer would name the case.
+
+Seventeen were located; four could not be read in the seat. All four forecasts held, R4 exactly at its bar of five. No reader in the tradition, as far as it has been read, reads the three words as a name. Every reader who sets Rev 1:1 beside them does so to fix the case.
+
+1.6. **The citation.** Rev 1:1 begins:
+
+> Ἀποκάλυψις Ἰησοῦ Χριστοῦ, ἣν ἔδωκεν αὐτῷ ὁ Θεός, δεῖξαι τοῖς δούλοις αὐτοῦ ἃ δεῖ γενέσθαι ἐν τάχει, καὶ ἐσήμανεν ἀποστείλας διὰ τοῦ ἀγγέλου αὐτοῦ τῷ δούλῳ αὐτοῦ Ἰωάνῃ.
+
+Gal 1:12 has δι' ἀποκαλύψεως Ἰησοῦ Χριστοῦ. The nominative of a title becomes the genitive under διά. Nothing else changes. Paul names the source of his gospel by the title of a book bound in the same volume as his letter. He says he received it, with the verb of receiving a tradition, and that he was not taught it by a human being.
+
+Rev 1:1 is a chain of transmission with no human in it before the one who writes it down: God gave it to Jesus Christ, who signified it by his angel to his servant. "Not from a human" is true of that chain word for word.
+
+The letter performs the book before it names it. Galatians 1:3–5 runs Revelation's prescript (section 4.2). Galatians 1:8–9 runs its close, the curse on whoever alters what the angel brought to the churches (Rev 22:16–19; section 5.3). Only at 1:12 does it give the title.
+
+---
+
+## 2. The erasure, named
+
+2.1. **What was erased is the reader.** Nothing has been taken from the inscription:
+- the name was not removed from the letter;
+- the source was not reassigned;
+- the source is declared in the text, by the writer, in the source's own title.
+
+What has gone is the reader who can read the declaration as a declaration. The author calls it "the deepest and most effective form of provenance erasure". It needs no deletion and no misattribution. It survives every check that compares the text with itself, because the text is intact.
+
+2.2. **The apparatus does it in three steps.** Each can be dated in section 1.
+1. **It gives the phrase an event.** The fathers place the revelation on the road, in heaven, in a vision (1.3.1). From then on the phrase is read for what it means. What it names is not asked.
+2. **It gives the event a condition the cited book fails.** Chrysostom's "μὴ διὰ μέσου τινός" turns the letter's "not from a human" (παρὰ ἀνθρώπου) into "not through any intermediary". The Reformation's "immediate" carries it, and so do Schott's "proxime (immediate)" and Zahn's "unmittelbar". It runs from the fourth century to the twentieth.
+
+   Rev 1:1 has no human mediator, so it meets the letter's condition. It has mediators: Christ, the angel, the servant. So it fails the reading's condition. The reading keeps the letter's words and changes the condition they state, and the changed condition is the one the citation could not meet.
+3. **It gives the place a question that can be argued without end.** From 1828 the phrase is a question of case. The case is decided by setting the phrase beside its other uses, and Rev 1:1 is the first of them. The identity of the words is seen, cited and spent on the genitive (1.4). The commentaries that see most clearly that the words are the same use that seeing to decide something else.
+
+A date completes the three steps. Revelation is dated late, so the plain reading is inadmissible before it is made (section 3).
+
+2.3. **The erasure at the level of the page.** Jerome's comment on 1:12 is about the word: Scripture's own, coined, meaning unveiling. At the foot of that column the apparatus of Vallarsi's edition, which Migne reprints (PL 26:387), refers the reader to the editor's notes on John in *De viris illustribus*. It names the book: "Joanne tradit Hieronymus eum in Pathmos insulam relegatum scripsisse Apocalypsin." So:
+- the book Ἀποκάλυψις stands in the apparatus at Gal 1:12, as a note on a word;
+- the commentary above it gives the phrase to the Damascus road;
+- word and book are held a column apart.
+
+This needs no emendation and no suppression. By function, it is the erasure at its smallest instance: one reader, one page, one phrase.
+
+2.4. **What the paper gives back.** Two capacities, at two grains.
+- **Reading the citation** needs no derivation. Rev 1:1 and Gal 1:12 side by side are enough, and that is why they are the paper's first page.
+- **Reading what the citation does in the letter** needs the derivation: what Galatians makes of the book it names, verse by verse, and how a letter of Paul is written from it.
+
+The rest of the paper gives the second. It does not ask the reader to accept a genealogy. It hands over the means of reading one.
+
+---
+
+## 3. The received account of the letters, and what it assumes
+
+3.1. **The received account, in full and in its own terms.**
+- **The letters come first.** Paul's letters are the earliest Christian writings. 1 Thessalonians is the first of them, written about 50. The date runs through a chain:
+  - the Delphi inscription dates the proconsul Gallio;
+  - Acts 18:12 sets Paul before Gallio at Corinth;
+  - an itinerary built from Acts ties 1 Thessalonians to Paul's stay at Corinth.
+
+  The stone dates Gallio. Only Acts puts Paul near him.
+- **The form is Hellenistic.** The letter of Paul is the Hellenistic private letter adapted: prescript, thanksgiving, body, paraenesis, closing.
+  - "Grace and peace" is Paul's own formula, a Christian turn on the Greek χαίρειν joined to the Jewish greeting of peace.
+  - The closing grace is likewise his.
+  - Galatians in particular is an apologetic letter on the model of the judicial speech, in H. D. Betz's divisions (praescript 1:1–5, exordium 1:6–11, narratio 1:12–2:14, propositio 2:15–21, probatio 3:1–4:31, exhortatio 5:1–6:10, conclusio 6:11–18). That account has been close to axiomatic since 1979. Its critics say the scheme it names stands in no rhetorical handbook.
+- **Revelation borrows the frame.** Revelation is late. Where it opens with "grace to you and peace" (1:4) and closes with "the grace of the Lord Jesus be with all" (22:21), it has taken a letter's frame from Paul's practice, or from an early Christian custom descended from him.
+
+3.2. **On that account the question of this paper cannot arise.** Nobody asks how a letter of Paul could be written from Revelation. The letters are dated first, and the frame is assigned to Paul by that date. The account has to assume two things:
+- that the Pauline letter form, whose opening and closing formulae have no extant ancestor (section 4.1), was invented without one;
+- that the one extant book outside Paul's corpus which opens and closes in that form copied it.
+
+The direction is set by the date, and the date is set by Acts.
+
+3.3. **The oldest list says the opposite, and its editor corrects it.** The Muratorian list, as Tregelles edits it (Oxford, 1867; seated):
+
+> Cum ipse beatus Apostolus Paulus sequens prodecessoris sui Johannis ordinem nonnisi nominatim semptaem ecclesiis scribat ordine tali…
+>
+> …et Johannis enim in apocalebsy licet septem eccleseis scribat tamen omnibus dicit.
+
+The blessed apostle Paul himself, following the order of his predecessor John, writes by name to only seven churches. And John too, in the Apocalypse, though he writes to seven churches, speaks to all. The list's seven are Corinthians, Ephesians, Philippians, Colossians, Galatians, Thessalonians and Romans: nine letters, since two churches have two. These are "the nine" below.
+
+Tregelles' note on the line reads:
+
+> It cannot be that the author thought that St. John saw and wrote the Apocalypse before St. Paul had written his Epistles: the explanation seems to be that John, who wrote to seven Churches (with whom in that respect Paul was compared), had been previously spoken of by the writer as the author of the Gospel and his first Epistle.
+
+So the list says Paul followed John's order, and its editor says it cannot have meant that. This is the operation of 2.3 again, in another apparatus. A text that states the order is read so that it does not, by a note whose ground is the order it would contradict.
+
+3.4. **The standard this paper keeps.** What has to be shown here is the admissibility of Revelation as a source of the letters: that the letters can be read, and written, from it.
+- The received account is held to the same standard. Where it explains a result better, that is said (section 9).
+- No received date is a premise, and none is used to weigh a direction.
+- The case for Revelation's priority is made in #1755, #1812 and #1820, and is not repeated.
+
+---
+
+## 4. The frame
+
+4.1. **The formulae that make a letter of Paul a letter of Paul have no extant ancestor outside the New Testament** (DESIGN-FORM; P2).
+- The greeting χάρις ὑμῖν καὶ εἰρήνη stands in no locus of the Septuagint, Philo, Josephus, the Testaments of the Twelve Patriarchs or the Sibylline Oracles.
+- The closing "ἡ χάρις (τοῦ Κυρίου Ἰησοῦ) μετά/μεθ'" stands in none of them either.
+
+Within the canon the two frame one book besides the letters, and it is Revelation:
+
+> Ἰωάνης ταῖς ἑπτὰ ἐκκλησίαις ταῖς ἐν τῇ Ἀσίᾳ· χάρις ὑμῖν καὶ εἰρήνη ἀπὸ ὁ ὢν καὶ ὁ ἦν καὶ ὁ ἐρχόμενος… (1:4)
+>
+> Ἡ χάρις τοῦ Κυρίου Ἰησοῦ μετὰ πάντων. (22:21)
+
+On the received order, Revelation copied a form whose own origin is unexplained. With Revelation first, the frame of every letter of Paul is the frame of the book that commissions the writing of letters to churches.
+
+4.2. **The prescript run.** Rev 1:4–6 and Gal 1:3–5 are the only openings in the New Testament with all three of these:
+- the greeting;
+- the deed for our sins;
+- the doxology to the ages of the ages, with amen.
+
+| Rev 1:4–6 | Gal 1:3–5 |
+|---|---|
+| χάρις ὑμῖν καὶ εἰρήνη ἀπὸ ὁ ὢν… καὶ ἀπὸ Ἰησοῦ Χριστοῦ | χάρις ὑμῖν καὶ εἰρήνη ἀπὸ Θεοῦ Πατρὸς ἡμῶν καὶ Κυρίου Ἰησοῦ Χριστοῦ |
+| τῷ ἀγαπῶντι ἡμᾶς καὶ λύσαντι ἡμᾶς ἐκ τῶν ἁμαρτιῶν ἡμῶν ἐν τῷ αἵματι αὐτοῦ | τοῦ δόντος ἑαυτὸν ὑπὲρ τῶν ἁμαρτιῶν ἡμῶν, ὅπως ἐξέληται ἡμᾶς ἐκ τοῦ αἰῶνος… |
+| …τῷ Θεῷ καὶ Πατρὶ αὐτοῦ | …κατὰ τὸ θέλημα τοῦ Θεοῦ καὶ Πατρὸς ἡμῶν |
+| αὐτῷ ἡ δόξα καὶ τὸ κράτος εἰς τοὺς αἰῶνας τῶν αἰώνων· ἀμήν | ᾧ ἡ δόξα εἰς τοὺς αἰῶνας τῶν αἰώνων· ἀμήν |
+
+- **The order is the same:** greeting; the deed for our sins, with ἡμᾶς and ἐκ; God and Father; glory to the ages; amen.
+- **The deed differs.** Revelation's is a loosing by blood. Galatians' is a giving of self, with a rescue "out of the present evil age".
+- **The doxology is the Septuagint's.** Galatians' doxology is word for word 4 Macc 18:24, ᾧ ἡ δόξα εἰς τοὺς αἰῶνας τῶν αἰώνων· ἀμήν. Revelation's has αὐτῷ, and adds τὸ κράτος. At the first place counted, the run is Revelation's, one member is taken in the Septuagint's words, and the member Revelation added is dropped.
+- **One member is deferred.** Revelation's "τῷ ἀγαπῶντι ἡμᾶς", the one who loves us, is not in Galatians' opening. It stands at 2:20, at the close of the propositio, "τοῦ ἀγαπήσαντός με καὶ παραδόντος ἑαυτὸν ὑπὲρ ἐμοῦ": the love and the self-giving joined again, in the first person.
+
+4.3. **The frame test across the nine** (DESIGN-FRAME, sha256 cd585ac2…; P28). Fourteen elements were taken from Revelation's frame, ten from Rev 1:4–6 and four from 22:21. Each was looked for in each book's first seven verses and last eight. The controls were Hebrews, the seven catholic letters and Acts. All five forecasts held:
+- **The greeting run** χάρις ὑμῖν καὶ εἰρήνη ἀπό opens eight of the nine and no control. The ninth is 1 Thess 1:1, which ends at εἰρήνη.
+- **The grace benediction** ἡ χάρις… μετά closes all nine. Among the controls it closes only Hebrews.
+- **The scores.** The lowest score of the nine is 7, for Philippians and Colossians. The highest control's is 5, for 2 Peter.
+- **Galatians scores highest:** 9 of 10 opening elements, against the next letter's 6. The one it lacks is ἀγαπ-, deferred to 2:20 (4.2).
+- **The full doxology** stands in the opening of Galatians and of no other book tested.
+
+Two cautions were sealed with the test. What was recalled of these frames before sealing is written into the design. And shared formulae cannot by themselves show direction: the received account, Revelation taking Paul's form, predicts the same table. What the test adds is where the likeness lies:
+- it is Pauline, and not early Christian in general;
+- it is greatest in the letter that names Revelation at 1:12.
+
+4.4. **The wording of the formulae, read across the New Testament.**
+- **The close.** "τοῦ Κυρίου Ἰησοῦ", without ἡμῶν and without Χριστοῦ, closes one other letter, 1 Cor 16:23. The bare "μετὰ πάντων" closes no other book; elsewhere it carries ὑμῶν, or a qualifier, as at Eph 6:24. Galatians' grace is the only grace benediction in the New Testament that ends in ἀμήν (6:18).
+- **The doxology.** Here the wording cuts the other way. Revelation's "ἡ δόξα καὶ τὸ κράτος" stands elsewhere only at 1 Pet 4:11, and "αὐτῷ τὸ κράτος" at 1 Pet 5:11. Galatians' "ᾧ ἡ δόξα…" is the form of Rom 16:27, 2 Tim 4:18, Heb 13:21 and 4 Macc 18:24. At the doxology Revelation's frame is 1 Peter's in wording and Galatians' in position.
+- **Peter and Paul take Revelation's opening differently, side by side** (P10.5). Peter keeps the doxology and changes the greeting: χάρις ὑμῖν καὶ εἰρήνη πληθυνθείη, with no ἀπό. Paul keeps the greeting and changes the doxology. Neither stands between Revelation and the other.
+
+---
+
+## 5. The generation of Galatians
+
+5.1. **The procedure** is that of How to Write Matthew from Revelation (#1812):
+- take Revelation whole as an extant source;
+- state the operations by which its material becomes the receiving text;
+- read every relation in the seat;
+- seal every count before it is run;
+- admit the other extant sources in turn: the Septuagint, Philo, Josephus, the Scrolls, the catholic letters;
+- ask how much of the receiving text the extant corpus reaches with no hypothetical document supposed.
+
+5.2. **Every extant source was checked first** (DESIGN-GALSRC, DESIGN-GALSRC2; P15). The instrument is #1812's: five-letter families weighted by rarity, against Epictetus as the outside control. A verse is reached by a source when its best score there exceeds the control's 95th percentile against that same source.
+
+| Source | Verses of Galatians reached (of 149) | By it alone |
+|---|---|---|
+| Revelation | 22 | 11 |
+| the catholic letters | 25 | 16 |
+| the Septuagint | 8 (a floor: against 29,277 verses the bar is high) | 3 |
+| the Scrolls | 8 | 2 |
+| Josephus | 5 | 4 |
+| Philo | 1 | 0 |
+
+- **The reach in words.** By words alone, all the sources together reach a third of the letter (50 of 149).
+- **Revelation alone** reaches 1:12, the citation, found by the instrument without being told it was there. It also reaches 1:1, 3:18, 3:21, 3:26, 4:1, 4:7, 4:23, 4:24, 5:6 and 6:18.
+- **Philo, Josephus and the Scrolls** reach the letter at places Revelation already holds. Philo, for instance, reaches it at 4:27, where Praem. 158–160 reads Isaiah's barren one as a soul whose children are vices or virtues.
+- **The rest is configuration.** A letter that cannot be assigned by its words has to be read, verse by verse.
+
+5.3. **The generation** (GALATIANS-GENERATION.md; three passes, each with its forecast sealed before the pass: DESIGN-GEN1, GEN2, GEN3).
+- **Each verse** gets its received reading where one bears on the source question. It then gets its source places, read in the seat, and the operation that carries each.
+- **Its standing is one of three:**
+  - *sourced*: at least one place, related on two or more features held together;
+  - *candidate*: one feature;
+  - *residue*: no place.
+- **The divisions** are Betz's, so that the received form and the generation can be read side by side.
+
+| Division (Betz) | Verses | Sourced | Candidate | Residue |
+|---|---|---|---|---|
+| praescript 1:1–5 | 5 | 5 | 0 | 0 |
+| exordium 1:6–11 | 6 | 5 | 1 | 0 |
+| narratio 1:12–2:14 | 27 | 16 | 8 | 3 |
+| propositio 2:15–21 | 7 | 4 | 2 | 1 |
+| probatio 3:1–4:31 | 60 | 45 | 13 | 2 |
+| exhortatio 5:1–6:10 | 36 | 26 | 7 | 3 |
+| conclusio 6:11–18 | 8 | 8 | 0 | 0 |
+| **Galatians** | **149** | **109** | **31** | **9** |
+
+- **What is named.** Revelation is named at 139 verses and the Septuagint at 28.
+- **The residue is nine verses.** Six are the sender's particulars: James (1:19); Syria and Cilicia (1:21); the churches of Judaea (1:22); the rebuilding (2:18); the weakness of the first preaching (4:13); the wish to be present (4:20). Three are short exhortations: the leaven (5:9), conceit (5:26), sharing with the teacher (6:6). Nothing doctrinal, scriptural or figural is residue.
+- **The reach runs across the divisions:** the narratio, the probatio and the exhortatio are sourced at like rates. The relation to Revelation is the letter's whole manner of making, and not one section's.
+- **The forecasts.** Of the fourteen sealed for the passes, two failed, both on the Septuagint's count.
+
+5.4. **The letter, in its order.** What follows is the generation in brief. Each place is read in the seat, and the entries give the Greek.
+
+**The praescript and exordium (1:1–11).**
+- **1:1.** "Not from men nor through a man, but through Jesus Christ and God the Father, who raised him from the dead (ἐκ νεκρῶν)". The chain of Rev 1:1, with no human link before the seer. The speaker's title is Smyrna's: "ὃς ἐγένετο νεκρὸς καὶ ἔζησεν" (2:8, after 1:18).
+- **1:3–5.** The prescript run (4.2).
+- **1:6.** "I marvel that you are so quickly (οὕτως ταχέως) turning away from the one who called you." This stands where Revelation's letters say "but I have against you". It is Ephesus's charge, "you have left your first love; remember from where you have fallen" (2:4–5). Galatians says the falling again at 5:4, τῆς χάριτος ἐξεπέσατε. The quickness of the coming in Revelation (ἐν τάχει, 1:1; ἔρχομαι ταχύ, 22:7) becomes the quickness of the leaving.
+- **1:8–9.** "Even if we or an angel from heaven (ἄγγελος ἐξ οὐρανοῦ) should preach to you a gospel contrary to the one we preached, let him be accursed." Then the curse is said twice. Two places of Revelation stand under it:
+  - Revelation's one angel who preaches a gospel from heaven, "having an eternal gospel to preach (εὐαγγελίσαι) to every nation" (14:6);
+  - its close, "if anyone adds to them, God will add to him the plagues written in this book; if anyone takes away…" (22:18–19), also said twice.
+
+  The sanction on altering the book becomes the sanction on altering the gospel. The Septuagint field of the same act is Deut 12:32–13:5: add nothing, take nothing away, and do not heed the prophet whose sign comes true. The prophet of Deut 13 is raised to an angel. Revelation has the angel and the curse on a text. Deuteronomy has the prophet and the adding. Galatians has all of it.
+- **1:12.** The citation.
+
+**The narratio (1:12–2:14): Revelation's figures as the sender's life.** Galatians 1–2 is the one long stretch of narrative about Paul in his letters. It is built from Revelation's figures:
+- **1:13.** "I persecuted (ἐδίωκον) the church of God beyond measure." διώκω stands once in Revelation, when the dragon "persecuted (ἐδίωξεν) the woman who bore the male" (12:13), and then makes war on "the rest of her seed" (12:17). The sender stands in the dragon's place before the turn. At 1:23 the place is reversed: "the one who once persecuted us now preaches".
+- **1:15–16.** "The one who set me apart from my mother's belly (ἐκ κοιλίας)… to reveal his Son in me, that I might preach him among the nations." Two places of Revelation stand under it:
+  - The seer takes the little book and eats it; it is bitter "in the belly (κοιλία)". He is told, "you must prophesy again about many peoples and nations" (10:9–11).
+  - The woman in labour bears the son (12:2–5).
+
+  The words of the call are the Septuagint's: Isa 49:1, ἐκ κοιλίας μητρός μου ἐκάλεσε τὸ ὄνομά μου; 49:6, εἰς φῶς ἐθνῶν; Jer 1:5. And ἀποκάλυψις is now ἐν ἐμοί.
+- **1:17.** "I went away into Arabia, and returned again to Damascus." The woman flees into the wilderness after the son is caught up (12:6, 12:14). Gal 4:25 makes Arabia Sinai's place, and Ἀραβία stands in the New Testament at Gal 1:17 and 4:25 only.
+- **2:1–2.** "I went up (ἀνέβην)… I went up by revelation (κατὰ ἀποκάλυψιν)." The seer's ascent at the voice "Ἀνάβα ὧδε" (4:1; 11:12) becomes the sender's journey up to Jerusalem.
+- **2:7–9.** "The gospel of the uncircumcision as Peter that of the circumcision… James and Cephas and John, who were reputed to be pillars (στῦλοι)."
+  - Revelation's two companies, the sealed of the tribes of Israel and the great multitude from every nation (7:4–9), become two apostolates.
+  - The pillars are Philadelphia's promise: "the one who conquers, I will make him a pillar (στῦλον) in the temple of my God… and I will write on him… the name of the city of my God, the new Jerusalem" (3:12). στῦλος stands in the New Testament at Rev 3:12, 10:1, Gal 2:9 and 1 Tim 3:15.
+  - The three Paul calls pillars are the three named epistolary positions beside his own: James, Peter, John. Inside one church letter of Paul, the other letter-writers are named by the promise of one of Revelation's letters.
+
+**The propositio (2:15–21).**
+- **2:19–20.** "Through the law I died to the law… I have been crucified with Christ (συνεσταύρωμαι); I no longer live, but Christ lives in me (ζῇ δὲ ἐν ἐμοὶ Χριστός)." Revelation's witnesses lie dead in the great city "where also their Lord was crucified (ἐσταυρώθη)". After three days and a half "the breath of life from God entered into them (εἰσῆλθεν ἐν αὐτοῖς)" (11:8–11). Their death at the place of the crucifixion, and life entering in, are said as the sender's own.
+- **The verse closes with Rev 1:5's deferred member:** "the Son of God, who loved me (τοῦ ἀγαπήσαντός με) and gave himself for me".
+
+**The probatio (3:1–4:31).**
+- **3:1.** "Who bewitched you, before whose eyes Jesus Christ was publicly portrayed crucified?" The city of 11:8 again, and Babylon's sorcery by which "all the nations were deceived" (18:23).
+- **3:2–5.** "Did you receive the Spirit by works of law or by the hearing (ἀκοῆς) of faith?" Revelation's refrain stands in every one of its seven letters: "the one who has an ear, let him hear what the Spirit says to the churches". The hearing through which the Spirit speaks becomes the hearing through which the Spirit is received.
+- **3:8.** "The scripture… preached the gospel beforehand (προευηγγελίσατο) to Abraham." The mystery of God is finished "as he preached the gospel (εὐηγγέλισεν) to his servants the prophets" (10:7).
+- **3:10–14. The tree and the curse.**
+  - Galatians: "Christ redeemed us from the curse (κατάρας) of the law… for it is written, Cursed is everyone who hangs on a tree (ξύλου), so that the blessing of Abraham might come to the nations (εἰς τὰ ἔθνη)."
+  - Revelation's last chapter: the tree (ξύλον) of life, its leaves "for the healing of the nations (τῶν ἐθνῶν)", "and there shall be no more curse (κατάθεμα)" (22:2–3).
+  - Tree, curse and nations stand together at those two places. Revelation's tree is where the curse ends. Paul's is the gallows of Deut 21:23, where the curse is borne so that the blessing reaches the nations.
+  - Galatians' Deut 27:26 at 3:10 departs from the Septuagint's "all the words of this law" toward "all the things written in the book (τοῖς γεγραμμένοις ἐν τῷ βιβλίῳ)". That is the formula of Deut 28:58 and 29:20, 27, and of Rev 22:18–19: "the plagues written in this book".
+- **3:13; 4:5.** "Christ redeemed (ἐξηγόρασεν) us"; "to redeem those under law". The Lamb "purchased (ἠγόρασας) for God by your blood from every tribe" (5:9); "those purchased from the earth" (14:3–4).
+- **3:19. The law and its mediator.** "Ordained through angels by the hand of a mediator (μεσίτου)", "until (ἄχρις) the seed should come."
+  - Revelation has no word of law: νόμος, περιτομή and ἀκροβυστία stand nowhere in it. It names Moses once, "the song of Moses the servant of God and the song of the Lamb" (15:3). Two verses later "the temple of the tent of the testimony was opened in heaven, and the seven angels came out of the temple" (15:5–6).
+  - Galatians never names Moses. It keeps the angels and leaves the mediator unnamed. It divides the one song into two: law against promise.
+  - The law it argues about is the one field Revelation leaves empty, and it supplies the law from the Septuagint.
+- **3:22–23.** "The scripture shut up (συνέκλεισεν) all under sin… we were kept under guard, shut up, for the faith about to be revealed (μέλλουσαν… ἀποκαλυφθῆναι)." Satan "shut (ἔκλεισεν) and sealed over him… until (ἄχρι) the thousand years are finished" (20:3), with ἃ μέλλει γενέσθαι (1:19).
+- **3:27.** "You have put on (ἐνεδύσασθε) Christ": the white robes washed in the blood of the Lamb (7:9, 7:14; 3:4–5, 3:18).
+- **3:28.** "Neither slave nor free, neither male (ἄρσεν) nor female": the merism of Rev 6:15, 13:16 and 19:18, small and great, free and slave. ἄρσεν is Revelation's word for the woman's son (12:5, 12:13).
+- **4:4.** "When the fullness of the time (τὸ πλήρωμα τοῦ χρόνου) came, God sent his Son, born of a woman." The son born of the woman in labour (12:1–5), with the time to be filled (6:11) and the time that ends (10:6).
+- **4:14.** "You received me as an angel of God, as Christ Jesus." John falls at the angel's feet and is told, "See you do not; I am your fellow servant" (22:8–9). The honour the angel refuses, the Galatians gave.
+- **4:19–31. The woman, the son, the persecution, the city.**
+  - Galatians: "My children, with whom I am again in labour (ὠδίνω)" (4:19). Then two women and two sons; the free woman is "the Jerusalem above… our mother" (4:26).
+  - Isa 54:1, cited: "rejoice, barren one… you who are not in labour (ὠδίνουσα), for many are the children of the desolate (τῆς ἐρήμου)."
+  - "As then the one born according to the flesh persecuted (ἐδίωκεν) the one born according to the Spirit, so also now" (4:29). "Cast out the slave woman and her son, for the son of the slave woman shall not inherit (κληρονομήσει)" (4:30; Gen 21:10).
+  - Revelation 12 and 21 have the woman in heaven in labour (ὠδίνουσα), her son, her flight into the wilderness (εἰς τὴν ἔρημον), the dragon cast out who persecutes (ἐδίωξεν) her, the new Jerusalem from heaven, and "the one who conquers will inherit (κληρονομήσει) these things, and I will be his God and he will be my son" (21:7).
+  - ὠδίνω stands in the New Testament at Gal 4:19, 4:27 and Rev 12:2 only. διώκω and κληρονομέω each stand once in Revelation, at these places.
+  - Galatians says it all as an allegory of Genesis, "ἅτινά ἐστιν ἀλληγορούμενα" (4:24), the word's one place in the New Testament. The words are Genesis's and Isaiah's, cited as written. The figures, and their order (labour, birth, wilderness, persecution, the city from above, inheritance), are Revelation's.
+
+**The exhortatio (5:1–6:10).**
+- **5:2–3.** "Ἴδε ἐγὼ Παῦλος λέγω ὑμῖν… I testify (μαρτύρομαι) again to every man who receives circumcision, that he is a debtor to do the whole law." Two places of Revelation stand under it:
+  - the self-naming of the seer and the Lord: Ἐγὼ Ἰωάνης, 1:9, 22:8; Ἐγὼ Ἰησοῦς, 22:16;
+  - the testimony of the close: "Μαρτυρῶ ἐγὼ to everyone (παντὶ) who hears… if anyone adds, God will add to him the plagues" (22:18).
+
+  Adding to the book brings the plagues. Adding circumcision brings the whole law.
+- **5:15.** "If you bite and devour (κατεσθίετε) one another." The devouring fire of the witnesses (11:5), the dragon waiting to devour the child (12:4), and the fire that devours the last armies (20:9), all said of a church devouring itself.
+- **5:16–25.** Walking by the Spirit. The seer's ἐγενόμην ἐν Πνεύματι (1:10, 4:2, 17:3, 21:10) becomes the community's way of life.
+- **5:19–23. The excluded, and the fruit.**
+  - "Fornication… idolatry, sorcery (φαρμακεία)… those who do such things will not inherit the kingdom of God."
+  - Revelation's list of those outside the city is "fornicators and sorcerers (φαρμάκοις) and idolaters" (21:8), one verse after "the one who conquers will inherit". At the gate (22:15): "outside are… the sorcerers and the fornicators… and the idolaters". φαρμακεία and its cognates stand at Gal 5:20 and in Revelation four times, and nowhere else in the New Testament.
+  - Then "the fruit (καρπός) of the Spirit". καρπός stands in Revelation only at 22:2, the tree "yielding twelve fruits (καρποὺς δώδεκα)… its fruit each month". Revelation has the tree and then the excluded (22:14–15). Galatians has the excluded and then the fruit. The twelve fruits of the tree become the nine of the Spirit.
+- **6:3.** "If anyone thinks he is something, being nothing, he deceives himself." Laodicea's "you say, I am rich… and do not know that you are wretched" (3:17), and Sardis's "you have a name that you live, and you are dead" (3:1).
+- **6:7–9.** "Whatever one sows, that will one also reap", and "in due season we shall reap". Revelation's harvest is "Θέρισον, for the hour to reap has come" (14:14–19), in the words of Joel 3:13 (the sickle, the winepress). Galatians' harvest is in the words of the Septuagint's sowing proverb (Prov 22:8; Job 4:8; Hos 8:7, 10:12).
+- **6:10.** "While we have time (ὡς καιρὸν ἔχωμεν), let us do good." The devil came down "knowing that he has little time (ὀλίγον καιρὸν ἔχει)" (12:12). The devil's short time becomes the church's time to do good.
+
+**The conclusio (6:11–18).**
+- **6:12–13.** Circumcision, "a good showing in the flesh". Revelation has no circumcision. It has two marks on the forehead: the seal of those who belong (7:3–4, 14:1) and the mark of the beast (13:16–17, 14:9–11).
+- **6:15.** "Neither circumcision nor uncircumcision, but a new creation." "Behold, I make all things new" (21:5).
+- **6:16.** "As many as walk by this rule (κανόνι), peace on them and mercy, and on the Israel of God." The reed "like a rod" with which the seer measures the temple and those who worship in it (11:1), and the city (21:15–17). The measure that marks who is within becomes the rule by which the Israel of God is known.
+- **6:17.** "From now on (τοῦ λοιποῦ) let no one give me labours (κόπους), for I bear (βαστάζω) the marks (στίγματα) of Jesus in my body." This follows Rev 14:9–13 in order:
+  - whoever takes the beast's mark "has no rest day or night";
+  - then "blessed are the dead who die in the Lord from now on (ἀπάρτι)… that they may rest from their labours (κόπων)".
+
+  Galatians has the mark, the labours and "from now on" in one sentence. The beast's mark on the forehead becomes the marks of Jesus in the sender's body. Labour with bearing is Ephesus's (2:2–3).
+- **6:18.** "Ἡ χάρις τοῦ Κυρίου ἡμῶν Ἰησοῦ Χριστοῦ μετὰ τοῦ πνεύματος ὑμῶν, ἀδελφοί· ἀμήν." The last line of the letter is the last line of the book (22:21), with ἀμήν.
+
+5.5. **The form: SCHEMA against Betz.** Each of Revelation's seven letters runs in one order:
+1. the speaker's title, taken from chapter 1;
+2. "I know your works";
+3. praise;
+4. "but I have against you";
+5. "remember… and repent";
+6. a threat;
+7. the hearing formula;
+8. a promise to the one who conquers.
+
+Galatians, in order, has:
+- the speaker's title (1:1);
+- no praise;
+- the rebuke (1:6);
+- the threat (1:8–9);
+- the hearing (3:2–5);
+- the promise to those who walk by the rule (6:16);
+- the sender's close (6:17).
+
+**The missing thanksgiving.** On the received account Galatians is the one letter of Paul's nine without a thanksgiving, and the absence is read as the measure of Paul's anger. Of Revelation's seven, two letters have no praise of the church: Sardis (only "a few names", 3:4) and Laodicea (none). Galatians has the form of the unpraised letters. The places of 5.4 gather at Laodicea and at Ephesus's rebuke.
+
+**The two schemas compared.** Betz's schema is posited for the letter from handbooks that, by its critics' account, do not contain it. SCHEMA is a form extant in the book the letter cites at 1:12. The received form is held as axiomatic without meeting the bar it would set for this one.
+
+---
+
+## 6. How the letter makes itself: the operations, and the Septuagint's place
+
+6.1. **The operations.** Sixteen, each named by what it does. The generation assigns them verse by verse, and the counts are its own.
+
+| Operation | What it does | In Galatians, for example | Verses |
+|---|---|---|---|
+| CITE | names Revelation as the received source | 1:12 | 2 |
+| FRAME | Revelation's opening and close become the letter's | 1:3, 6:18 | 3 |
+| RUN | Revelation's prescript taken in its order | 1:3–5 | 3 |
+| SCHEMA | the letter takes the form of one of Revelation's letters | the whole (5.5) | 9 |
+| SPEAKER | what the risen one says to a church, the sender says | 1:6, 5:2, 5:4 | 6 |
+| POSITION | the sender, or the church, stands in a place of the vision | 1:13, 1:17, 2:9, 4:14 | 16 |
+| TURN | the direction of a movement reversed | 2:1–2, 4:4, 6:7 | 34 |
+| INVERT | the terms kept, the value reversed | 3:13, 6:10, 6:17 | 33 |
+| TRANSFER | a sanction or a figure moved to a new object | 1:8–9, 3:1 | 17 |
+| SPLIT | one place of Revelation taken in two or more | 2:20, 5:10–6:17 (βαστάζω) | 11 |
+| FUSE | two places of Revelation made one | 3:10 | 1 |
+| DIVIDE | one figure of Revelation divided between two | 2:7–9, 3:19 | 6 |
+| ALLEGORIZE | a vision said as an allegory of scripture | 4:21–31 | 10 |
+| INTERIORIZE | an event of the vision said as the inner life of the sender or church | 1:16, 2:19–20, 3:27, 5:16–25 | 16 |
+| EXCLUDE | outside the city becomes not inheriting the kingdom | 5:19–21 | 3 |
+| WORDS | where the letter leaves Revelation's words, it takes the Septuagint's, often "as it is written" | 1:5, 3:10, 3:13, 4:27, 6:7 | 27 |
+
+6.2. **The Septuagint's place.** Galatians cites the Septuagint at least ten times: Gen 15:6, 12:3, 22:18, 21:10; Deut 27:26, 21:23; Hab 2:4; Lev 18:5, 19:18; Isa 54:1. Each citation stands at a place where the configuration is Revelation's. Revelation is named once, and it is not cited. It is received (1:12). The Septuagint is cited, and it is never named as the source of the gospel.
+
+These are two kinds of authority:
+- Revelation is the source of the gospel, received;
+- scripture is the warrant of the argument, cited.
+
+6.3. **The field rule.** Where Revelation takes one figure of a Septuagint passage, Galatians takes another figure of the same passage (P13.4; P20.3). Six fields are shared:
+- **Isaiah's labour.** Revelation has the woman crying out in labour, Isa 26:17 (ὠδίνουσα… ἐκέκραξεν; Rev 12:2). Galatians has the one who did not labour, Isa 54:1 (4:27). The instrument sees both reaches (DESIGN-ANC, C2).
+- **The promise to Abraham.** Revelation has "all the tribes of the earth", to mourn, Gen 12:3 (Rev 1:7). Galatians has "all the nations", to be blessed, Gen 18:18 (3:8). Revelation never names Abraham. The instrument found this field without being told (N5).
+- **Deut 12:32–13:5,** the adding and the prophet (1:8–9).
+- **Zech 14:11,** the curse that "shall be no more": Revelation's κατάθεμα (22:3), Galatians' ἀνάθεμα.
+- **Isa 49,** the servant called from the belly to the nations (1:15–16, 1:24, 2:2, 4:11).
+- **The harvest.** Joel's sickle to Revelation, the sowing proverb to Galatians (6:7–9).
+
+Two of the six read as mediated: Galatians keeps a feature that is Revelation's own and not the field's. This is a reading, made before the test was sealed; the instrument could not confirm it (7.3). These are the curse on the altered gospel and the woman, the two configurations the generation found densest. Four fit either account. None reads as common ancestry against mediation.
+
+6.4. **Matthew compared, and Thessalonians.**
+- **Against #1812.** Matthew's operations were narrative: stage, expand, biographize. The letter's are of address and argument: speaker, cite, transfer, allegorize, exclude. One operation is shared. Matthew turns the vision into the life of Jesus. Galatians 1–2 turns it into the life of the one who received the book.
+- **The letters divide Revelation by arc.** 1–2 Thessalonians take the letters of Ephesus, Sardis and Philadelphia, the passages of going up and coming down, the rider and the beast (P6). Galatians takes the commission (10), the woman (12), the city of the crucifixion (11:8), the harvest (14), and the new city with its tree, its heirs and those outside (21–22).
+
+---
+
+## 7. What the generation stands on, tested
+
+The generation is a reading, and its counts are the reader's, of the reader's own reading. What an instrument can test in it was tested, with the design sealed before each run. Each forecast is reported as it fell.
+
+7.1. **The catholic letters: between Revelation and Paul, or beside them?** (DESIGN-TRI, TRI2, JOINT; P10–P13)
+- **On twelve of seventeen countable anchors,** Paul has Revelation's matter that no window of James, 1–2 Peter, 1–3 John or Jude carries. Examples:
+  - the woman in labour;
+  - the pillar;
+  - sorcery among the excluded;
+  - watch-and-the-rest (Sardis);
+  - teaching with the stumbling block (Pergamum).
+
+  The catholic letters are not the channel by which Revelation reaches Paul.
+- **Where Peter and Paul meet over a verse of Revelation,** they change it in different ways, side by side: the greeting, the doxology, the recompense (4.4).
+- **Where they agree against Revelation's word,** the Septuagint stands at the place, and both words are its words. Revelation's "time to repent" (2:21) becomes "patience leading to repentance" in Rom 2:4 and 2 Pet 3:9. That pairing is the credo's (Joel 2:13; Jonah 4:2), with the one who repents moved from God to the hearer. Revelation's testing (πειράζω) and refining (πυρόω) become the testing (δοκιμάζω) of Peter, James and Paul. All three verbs stand in one verse at Ps 25:2.
+- **One forecast failed.** The agreements were forecast to gather at Revelation's seven letters, and they do not (DESIGN-JOINT, B1–B2).
+
+7.2. **The grading, by instrument** (DESIGN-ANC, part B; P21). Two of five forecasts held.
+- **Held: the reader's standing is graded, not arbitrary.** The instrument's reach falls in the order the reader set: sourced 20 of 109 (18%), candidate 2 of 31 (6%), residue 0 of 9. Among the sourced verses it reaches, it agrees with a place the reader named in 11 of 20.
+- **Failed: the lexical and the discriminating.**
+  - Lexical retention stands at 13 of 109 sourced verses; the forecast was 40%.
+  - Discrimination (Revelation outscoring every other corpus against its own bar) stands at 8 of 109; the forecast was 50%.
+  - Of the three loci forecast as discriminating (1:12, 1:8–9, 6:17), only 1:12 was found.
+- **What the eight discriminating verses are:**
+  - the citation (1:12);
+  - the oath (1:20);
+  - the false brothers who spy (2:4);
+  - the poor (2:10);
+  - the inheritance and the son who is heir (3:18, 4:7; Rev 21:7);
+  - faith working through love (5:6; Rev 2:19);
+  - the last line (6:18).
+
+  That is the frame, the citation and the inheritance: the three things the generation set at the centre, found by an instrument that did not know it.
+- **Where the instrument is blind.** At 6:17 the five-letter key separates κόπους from κόπων, and στίγματα is not χάραγμα. At 3:13 κατάρα and κατάθεμα key apart.
+
+7.3. **The ancestral-field test** (DESIGN-ANC, part A; P21). Three of four forecasts failed.
+- **What the test asked.** Does Galatians keep, at a shared Septuagint field, a feature that is Revelation's own and not the field's?
+- **Why it failed.** Its decisive step never fired. It was taken at the field's own verse, and the kept features stand in the run around it: the son at 4:4, the persecution at 4:29, the mother at 4:26, around the citation at 4:27. It fails by not seeing.
+- **What it did see** is the field rule (6.3), at Isaiah's labour and, new, at the promise to Abraham.
+
+7.4. **Order and relation at the grain of the word** (DESIGN-SEQ; P22). Four of five forecasts failed. The question, the author's, was "if revelation supplies an organization sequence and relationality of verses not supplied by the septuagint".
+- **The instrument places.** Each verse of Galatians was placed at its best-scoring verse in each source.
+- **The result.** By that measure, Revelation does not hold Galatians' neighbouring verses together more than a stretch of the Septuagint of Revelation's size does. Its O/E is 1.28, at the median of 72 such stretches. Revelation places only 63 of the 149 verses at all.
+- **The one forecast that held,** that Revelation supplies joins across the letter the Septuagint does not, is weakened by a hub at Rev 1:1–6.
+
+The answer the instrument gave was: not at this grain.
+
+7.5. **Order on the generation's own places** (DESIGN-ORD, sha256 f64be491…; P27). One of six forecasts held, and it is the strongest result in the record.
+- **Held: local clustering.** Verses of Galatians one to three apart are read to places of Revelation within three verses of each other 2.4 times as often as the same places reassigned (z 10.7).
+- **Failed: an order of sequence.** Across the letter the places do not walk forward through Revelation (Kendall's tau 0.078, p 0.08). Inside the frame there is no correlation at all (tau −0.002). Neighbouring pairs do not run forward either (0.455 against a null of 0.499).
+- **Failed: the controls.** They did not separate the reader from the text. The same reader's Septuagint places also cluster (on three pairs). The instrument's places show as much global order as the reader's, from the frame again.
+- **What the places show instead are bands.** Each part of the letter draws on its own band of Revelation:
+  - Gal 1 on Rev 1, 10 and 12;
+  - Gal 2 on the letters (2–3) and the sealed (7);
+  - Gal 3 on the tree and the curse (22);
+  - Gal 4 on the woman (12), with 49 of its 92 places;
+  - Gal 5 on the letters and the city (21–22);
+  - Gal 6 on the harvest and the mark (14).
+
+  The bands are out of Revelation's order: Gal 3 takes Rev 22 before Gal 4 takes Rev 12.
+
+**The claim the order test supports:** Revelation supplies the configurations, and Galatians orders them. Galatians does not follow Revelation's sequence, except in the frame.
+
+7.6. **Do the reorderings run in a direction?** (DESIGN-DIR, sha256 daa46acb…; P29). The question is the author's: "is there a unifying purpose for the reorderings? do the reorderings run in a direction?" Two forecasts of seven held, and the result that answers the question was not forecast.
+- **Failed: from Revelation's future into Galatians' past.** MACULA's morphology was set against each pair.
+  - The narratio, Paul's past, does not draw on Revelation's future more than chance.
+  - The more past-tense a verse of Galatians, the less future its places, slightly (rho −0.10).
+  - Future indicatives in the places are at chance.
+
+  Hervaeus' "ex praeterito" is not visible in the verb forms at this grain.
+- **Found, without forecast: the places lean to Revelation's address.** The places the generation reads Galatians from are significantly more second-person, first-person and imperative than Revelation at large (second person 0.207 against 0.160, p 0.001; imperative 0.134 against 0.107, p 0.01), and less third-person. They gather in the seven letters: 21% of the places, against 13% of Revelation's verses. Galatians is sourced from the voice that speaks to churches ("I know your works", "remember", "repent", "hold fast") more than from the narrated visions.
+- **Held: the blessed side carries over.** Verses read to the Lamb, the sealed, the city and the tree carry Galatians' Spirit, faith, promise, inheritance, grace and fruit terms at 56%, against 33% elsewhere (p 0.01).
+- **Failed: the hostile side refilled with the law.** Verses read to Revelation's hostile places (the dragon, the beast and its mark, Babylon, Balaam, Jezebel, the lake) carry the law, circumcision and the flesh at 42%, against 40% elsewhere.
+
+  The refillings read in 5.4 stand at their places: the beast's mark as circumcision, the great city as the present Jerusalem, Babylon's sorcery as the bewitching. They are not a pattern across the letter.
+
+7.7. **What the tests give, together.**
+1. **The frame is real, Pauline, and greatest in Galatians.** It is the only place where the generation's order is an order of sequence.
+2. **The relation is graded and specific.** The instrument confirms it where the generation set its centre: the frame, the citation, the inheritance. It is blind at the configurations, which are most of the letter.
+3. **The body of the letter is a set of Revelation's configurations in Galatians' own order.** They are drawn from Revelation's address to the churches and from its blessed side, and given the Septuagint's words.
+4. **Direction is not shown by any of the tests.** The received account and the thesis predict the same frame table. What the received account explains less easily is Galatians: the one letter whose opening adds Revelation's deed and doxology to the standard form, and which names Revelation's title at 1:12. What the thesis explains less easily is the doxology's wording (4.4).
+
+---
+
+## 8. The return to the reader
+
+8.1. **At 1:12.** A reader who has the two capacities of 2.4 reads the verse in this order:
+1. **The declaration.** The gospel was not received from a human or taught. It was received through Ἀποκάλυψις Ἰησοῦ Χριστοῦ.
+2. **The title.** Those words are a book's title, and the book's first verse is a chain in which no human stands before the one who writes.
+3. **The performance.** The letter has already run the book's opening (1:3–5) and its close (1:8–9), and it goes on to run the commission (1:15–16), the woman (1:13, 1:17, 4), the witnesses (2:19–20), the tree (3:13), the city (4:26) and the harvest (6:7–9).
+4. **The question of case.** It is now a question about a title in the genitive. The subjective reading, Christ revealing, is the book's own: "which God gave him to show to his servants".
+
+The reading of sixteen centuries is not refuted by this. It is shown to have been made under a condition, "not through any intermediary", that the letter does not state and the book does not meet.
+
+8.2. **Hervaeus, again.** The twelfth-century reading came closest. Paul knew Christ's past by the spirit that taught the prophets Christ's future. That spirit touches the prophet's mind "etiam ex praeterito", as Moses wrote what no human saw. On the reading of this paper, Hervaeus describes the operation and gives it the wrong instrument:
+- what taught Paul Christ's past was a book of prophecy;
+- the letter names that book;
+- the letter writes the sender's past (1:13–2:14) out of the book's figures.
+
+The tests of 7.6 did not find this in the verb forms. The reader can find it in Galatians 1–2: the dragon's persecution, the call from the belly, the flight into the wilderness, the ascent by revelation, the pillars, and, at the close of the propositio, the witnesses' death and the life that entered in.
+
+Jowett (1859) refuses it in so many words: "There is no reason to think that historical facts were supernaturally imparted to him." Hervaeus' sentence is the received reading's own statement of what this paper claims, and Jowett's is its own refusal of it.
+
+8.3. **At 6:17–18.** The letter ends where the book ends.
+- **The mark.** The beast's mark on the forehead, and the ceasing of labours "from now on" (Rev 14:9–13), become the marks of Jesus in the sender's body and "from now on let no one give me labours".
+- **The grace.** The book's last line becomes the letter's, with ἀμήν.
+
+The sender who received the gospel through Ἀποκάλυψις Ἰησοῦ Χριστοῦ seals the letter with the book's last line. The sender's body bears the inverse of the mark the book's last vision forbids.
+
+8.4. **At the four places.** The exact phrase stands in the New Testament four times: Rev 1:1, Gal 1:12, 1 Pet 1:7, 1:13. Findlay set them on one page in 1893, and sorted them by case: 1 Peter's two objective, Revelation's subjective.
+- **Read as citations,** 1 Peter's two are the revealing of the book's subject at the end, "at the revelation of Jesus Christ". They stand in a letter that keeps Revelation's doxology word for word (4.4).
+- **Galatians' is the source of a gospel received.**
+
+Two letters name the book. One names it as the end they wait for, and the other as the source of what it preaches. The commentary saw all four, and decided a case.
+
+---
+
+## 9. What is at stake
+
+9.1. **The direction of the arrow.** The date of the letters runs through Acts, and the form of the letters is assigned to Paul by that date. If Revelation is admissible as a source of the letters, then:
+- the frame of every letter Paul wrote to a church has an extant ancestor;
+- the letter that names its source names a book we have;
+- the oldest list of the letters, which says Paul followed John's order, can be read as saying it.
+
+Each argument for a demonstrable transform is an argument for direction, with the arrow from Revelation out.
+
+9.2. **The form of Galatians.** Betz's apologetic letter is a form posited from handbooks that do not contain it. SCHEMA is a form extant in the book the letter cites. The thanksgiving Galatians lacks is the praise two of Revelation's letters lack.
+
+9.3. **What reading is.** The erasure this paper names leaves every text intact. It can be found only by reading: by setting the cited title beside the citing letter and asking what the one does with the other. An apparatus can carry the book in its notes, at the very place, and give the phrase to a road. What restores the reader is the reading performed. Assent to a thesis does not.
+
+---
+
+## 10. What the record concedes, measured
+
+10.1. **Forecasts that failed,** across the sealed designs of the record:
+- the spine of one letter of Revelation to one church of Paul (S1–S3; P5);
+- Revelation first by rare hooks against Thessalonians (T1; P6);
+- the gathering of Peter–Paul agreements at the seven letters (DESIGN-JOINT, B1–B2);
+- lexical retention and discrimination across the sourced verses (B3–B5; 7.2);
+- the ancestral-field test as sealed (A2–A4; 7.3);
+- order and relation at the grain of the word (S1–S4; 7.4);
+- order of sequence on the generation's places (O1, O2, O4–O6; 7.5);
+- the direction from future to past, and the refilling of the hostile side (D2–D4, H1, H3; 7.6).
+
+10.2. **Where the received account explains better.**
+- **The doxology's wording** is the Pauline and Septuagint form, and Revelation's κράτος is 1 Peter's (4.4).
+- **The pull toward Revelation's address and its seven letters** is what a reader looking for a letter's sources would find first, as well as what a letter written from Revelation would draw on (7.6). The tests do not separate the two.
+
+10.3. **What is owed.**
+- An instrument of configuration. The five-letter and root families see the frame, the citation and the inheritance, and almost nothing of the configurations that are most of the letter. Whether the bands of 7.5 are Revelation's or the reader's needs it.
+- The grade "motivated", read verse by verse.
+- The German editions of Meyer between 1841 and the 1870s, to date the entry of Rev 1:1 into the note.
+- The commentators before Winer named by Rückert and Zöckler: Koppe, Morus, Flatt, Matthies.
+- **Seat repairs:**
+  - Estius' middle volume, which holds Galatians;
+  - readable text layers for Beza (1588) and Bengel (1860);
+  - Greek OCR for Cramer VI, Lightfoot, Eadie and Burton.
+- The generation of the other eight letters. The outline (OUTLINE-PAUL.md) sets their arcs and seams. Thessalonians is read (P6).
+
+10.4. **The standing of the generation.** It is a reading by one reader, sealed pass by pass. Its counts are the reader's. Where the instrument can see, it confirms the reading's grading and its centre. Where the instrument cannot see, the reading stands as a reading, with every place in the seat for anyone to check.
+
+---
+
+## Texts and record
+
+**Seats** (Crimson Hexagonal Archive originals library):
+- Nestle 1904, *Η Καινη Διαθηκη*, and the MACULA Greek linguistic dataset of the same text;
+- Swete, *The Old Testament in Greek*;
+- Cohn and Wendland, *Philonis Alexandrini opera*;
+- Niese, *Flavii Iosephi opera*;
+- Abegg, Bowley and Cook, the non-biblical scrolls (ETCBC);
+- Tregelles, *Canon Muratorianus* (Oxford, 1867);
+- EA-CORPORA-45 (#1822, AXN:0DC3.DATASET.📎🌳🗂️🎵🌹💡), sixty-one seats.
+
+**Commentaries quoted** (Internet Archive text layers, as seated in #1822 unless marked):
+- Chrysostom, *In epistulam ad Galatas* (PG 61);
+- Theodoret, *Interpretatio* (PG 82);
+- Theodore of Mopsuestia, ed. Swete (1880);
+- Marius Victorinus (PL 8);
+- Ambrosiaster (PL 17);
+- Jerome, *Commentarii in epistulam ad Galatas* (PL 26), with Vallarsi's apparatus;
+- Sedulius Scottus (PL 103);
+- Haymo (PL 117);
+- Lanfranc (PL 150);
+- Bruno the Carthusian (PL 153);
+- Hervaeus of Bourg-Dieu (PL 181);
+- Peter Lombard, *Collectanea* (PL 192);
+- Luther, WA 2 and 40;
+- Calvin, ed. Tholuck (1831–1834);
+- Cornelius a Lapide (1866);
+- Hammond, *Paraphrase and Annotations* (Oxford, 1845; read, not seated);
+- Fell, *A Paraphrase and Annotations upon all St. Paul's Epistles* (3rd ed., 1702; read, not seated);
+- Winer, *Pauli ad Galatas epistola* (1828);
+- Usteri (1833);
+- Rückert (1833);
+- Schott (1834);
+- Meyer (1841; the English of 1873 read, not seated);
+- Windischmann (1843);
+- Jowett (1859);
+- Reithmayr (1865);
+- Ellicott (1867);
+- Eadie (1869);
+- Zöckler (1887);
+- Lightfoot (1890 ed.);
+- Lipsius (1891);
+- Findlay (1893);
+- Sieffert (1899);
+- Zahn (1907);
+- Köhler (1910);
+- Burton, ICC (1920).
+
+**Received form:**
+- H. D. Betz, "The Literary Composition and Function of Paul's Letter to the Galatians", *New Testament Studies* 21 (1974/75) 353–379;
+- H. D. Betz, *Galatians* (Hermeneia; Philadelphia, 1979).
+
+**Sealed designs** (working folder; sha256, first eight characters):
+
+| Design | sha256 |
+|---|---|
+| DESIGN-FORM | a1407a54 |
+| DESIGN-SPINE | 5e9571c1 |
+| DESIGN-THESS | d26fa16c |
+| DESIGN-TRI | 7265a8ae |
+| DESIGN-TRI2 | ddcb5897 |
+| DESIGN-JOINT | 5e2d117c |
+| DESIGN-OUTLINE | d59cb882 |
+| DESIGN-GALSRC | 82afbf82 |
+| DESIGN-GALSRC2 | 84a9fd08 |
+| DESIGN-GEN1 | b5b12f8a |
+| DESIGN-GEN2 | 5a0f0ee4 |
+| DESIGN-GEN3 | b1fbc63f |
+| DESIGN-ANC | e718a273 |
+| DESIGN-SEQ | bdf5c641 |
+| DESIGN-REC | 98bfc741 |
+| DESIGN-ORD | f64be491 |
+| DESIGN-FRAME | cd585ac2 |
+| DESIGN-DIR | daa46acb |
+
+**Deposits cited:**
+- #1755, And the Last Shall Be First: Revelation First — The Framework Hologram (AXN:0C5F.MPAI.🔅🪸🪐🤲🪄💙);
+- #1812, How to Write Matthew from Revelation (AXN:0D8B.GENERATIVE.📐♍🌑💜⚫♎);
+- #1819, Parallelomania Is Reefer Madness (AXN:0DAE.PHILOLOGICAL.🔛🙏🍀⛳🕊️♾️);
+- #1820, He Was Seen (AXN:0DB8.PHILOLOGICAL.🕚🌾🜁🔧☽🃏);
+- #1821, Be Passersby (AXN:0DBC.PHILOLOGICAL.♋♎🔮🕖💫🔻);
+- #1822, EA-CORPORA-45 (AXN:0DC3.DATASET.📎🌳🗂️🎵🌹💡).
+
+**Research record:** PAUL-WORKING.md v0.26, GALATIANS-GENERATION.md v0.3, OPS-MAP.md, OUTLINE-PAUL.md, in the working folder.
