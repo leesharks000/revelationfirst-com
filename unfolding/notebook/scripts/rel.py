@@ -63,3 +63,74 @@ if __name__=='__main__':
         print(probe,sorted(l for l in LEM if probe in FAM[l])[:22])
     for l in ['ειρηνοποιοσ','ανελεοσ','ελεημων','ελεοσ','ελεεω','ακροατησ','ακουω','ποιητησ','ποιεω','αδικια','απιστια','ελευθεροσ','ψευδοπροφητησ','επιορκεω','ομνυω']:
         print(' ',l,ST.get(l),sorted(FAM.get(l,[])),'neg' if NEG.get(l) else '',sorted(LN.get(l,[]))[:4])
+
+# ROOT (added 2026-12-02, PAUL-WORKING P12): one id per root, for verb and noun of one root.
+# Defect it repairs: the single-id choice taken from FAM (shortest shared family) could split a verb from its noun
+# when only one of them was also matched to a shorter family (μακροθυμέω → μακρ-, μακροθυμία → μακροθυμ-),
+# and stem alternations split others (θλίβω/θλῖψις, ὑπομένω/ὑπομονή, κατάρα/ἐπικατάρατος).
+# Rule: lemmas are joined (a) when they share a stem, (b) when their stems agree after one trailing vowel is dropped,
+# a final labial or velar is taken with its -σ- form (β π φ ~ ψ; γ κ χ ~ ξ), and the last ο is read as ε, provided they share
+# a Louw–Nida subdomain, or a domain where the key is five letters or more or the stems differ by a stop and its -σ- form; a final stop is joined only to its own -σ- form (β π φ to ψ, γ κ χ to ξ), never to another stop, and not together with the ε/ο reading; (b) only for keys of four letters or more, the ε/ο reading for five or more; (b) is also tried with the first prefix of PRE that the stem begins with removed (one prefix only, so ἀνα- is never read as ἀν-). Within a joined group the id is the shortest family
+# held by every member and by more than one lemma; else the group's shortest stem. FAM itself is unchanged.
+def _rkey(s):
+    s=s[:-1] if s and s[-1] in 'αεηιουω' else s
+    for a,b in (('ψ','Π'),('πτ','Π'),('β','Π'),('π','Π'),('φ','Π'),('ξ','Κ'),('σσ','Κ'),('γ','Κ'),('κ','Κ'),('χ','Κ')):
+        if s.endswith(a): s=s[:-len(a)]+b; break
+    i=s.rfind('ο')
+    if len(s)>=5 and i>=len(s)-3 and i>0: s=s[:i]+'ε'+s[i+1:]
+    return s
+def _nab(s):
+    s=s[:-1] if s and s[-1] in 'αεηιουω' else s
+    for a,b in (('ψ','Π'),('πτ','Π'),('β','Π'),('π','Π'),('φ','Π'),('ξ','Κ'),('σσ','Κ'),('γ','Κ'),('κ','Κ'),('χ','Κ')):
+        if s.endswith(a): return s[:-len(a)]+b
+    return s
+def _fin(s):
+    s=s[:-1] if s and s[-1] in 'αεηιουω' else s
+    for a in ('πτ','σσ','ψ','β','π','φ','ξ','γ','κ','χ'):
+        if s.endswith(a): return a
+    return ''
+def _alt_ok(x,y):
+    a,b=_fin(x),_fin(y)
+    if a==b: return True
+    LAB,VEL={'β','π','φ','πτ'},{'γ','κ','χ','σσ'}
+    return ('ψ' in (a,b) and ({a,b}-{'ψ'})<=LAB) or ('ξ' in (a,b) and ({a,b}-{'ξ'})<=VEL)
+_par={l:l for l in LEM}
+def _f(x):
+    while _par[x]!=x: _par[x]=_par[_par[x]]; x=_par[x]
+    return x
+def _u(a,b): _par[_f(a)]=_f(b)
+for s,ls in byst.items():
+    ls=sorted(ls)
+    for x in ls[1:]: _u(ls[0],x)
+_byk=collections.defaultdict(list)
+for l in LEM:
+    if len(_rkey(ST[l]))>=4: _byk[_rkey(ST[l])].append(l)
+def _sd(a,b,ka=None,kb=None):
+    ka=ka or ST[a]; kb=kb or ST[b]
+    if not _alt_ok(ka,kb): return False
+    if _rkey(ka)==_rkey(kb) and _nab(ka)!=_nab(kb) and _fin(ka)!=_fin(kb): return False   # ε/ο and a changed stop together: no
+    return bool(sub(a)&sub(b)) or bool(dom3(a)&dom3(b) and (len(_rkey(ka))>=5 or _fin(ka)!=_fin(kb)))
+for k,ls in _byk.items():
+    for i,a in enumerate(ls):
+        for b in ls[i+1:]:
+            if _sd(a,b): _u(a,b)
+for l in LEM:
+    s=ST[l]
+    for p in PRE:
+        if s.startswith(p):
+            r=s[len(p):]
+            if len(r)>=4:
+                for b in _byk.get(_rkey(r),[]):
+                    if b!=l and _sd(b,l,ST[b],r) and not ST[b].startswith(p): _u(l,b)
+            break
+_grp=collections.defaultdict(set)
+for l in LEM: _grp[_f(l)].add(l)
+_keyl=collections.defaultdict(set)
+for l in LEM:
+    for f in FAM[l]: _keyl[f].add(l)
+ROOT={}
+for g in _grp.values():
+    inter=set.intersection(*[set(FAM[x]) for x in g])
+    c=[f for f in inter if len(_keyl[f])>1 and len(f)>=3]
+    rid=min(c,key=lambda f:(len(f),f)) if c else min((ST[x] for x in g),key=lambda s:(len(s),s))
+    for x in g: ROOT[x]=rid

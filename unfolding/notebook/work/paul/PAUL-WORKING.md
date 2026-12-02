@@ -1,6 +1,6 @@
 # How to Write Paul from Revelation — working file
 
-v0.7, 1 December 2026 (v0.1 at 22:48: the letter form, P2–P4; v0.2 at 23:07, "both a the feed and steps mapping the skeleton of paul": the spine by vocabulary, P5; v0.3 at 23:16, Thessalonians against Revelation whole, P6; v0.4 at 23:25, Galatians 1:1–12, P7; v0.5 at 23:29, "lets run it": Galatians against Revelation whole, P8, and the operations so far, P9; v0.6 at 23:37, the citation reviewed and the catholic letters as intermediaries, P10; v0.7 at 23:45, Galatians whole, P11). A working file on revelationfirst.com, beside The Unfolding Map. Nothing here is deposited. Every Greek locus below is read from the seated texts (Nestle 1904, Swete, Philo, Josephus, as seated in the archive's originals library); items from memory are marked as such.
+v0.8, 2 December 2026 (v0.1 at 22:48: the letter form, P2–P4; v0.2 at 23:07, "both a the feed and steps mapping the skeleton of paul": the spine by vocabulary, P5; v0.3 at 23:16, Thessalonians against Revelation whole, P6; v0.4 at 23:25, Galatians 1:1–12, P7; v0.5 at 23:29, "lets run it": Galatians against Revelation whole, P8, and the operations so far, P9; v0.6 at 23:37, the citation reviewed and the catholic letters as intermediaries, P10; v0.7 at 23:45, Galatians whole, P11; v0.8 at 00:28, "lets fix those instrument defects and run triangles": the instrument repaired and the triangles, P12). A working file on revelationfirst.com, beside The Unfolding Map. Nothing here is deposited. Every Greek locus below is read from the seated texts (Nestle 1904, Swete, Philo, Josephus, as seated in the archive's originals library); items from memory are marked as such.
 
 ## P0. The question
 
@@ -576,3 +576,113 @@ P11.5. Owed:
 - the rows of P11.2 entered as a ledger with each row checked in the seat for rarity and Septuagint presence;
 - the arc division between Galatians and Thessalonians sealed as a prediction for Romans and Corinthians: which arcs each will take, written before they are opened;
 - the biographizing operation (P11.4, point 2) set beside #1812's handling of Matthew, as the one operation the letters and the Gospels share.
+
+## P12. The instrument repaired; the triangles
+
+P12.0. The author, 2 December 00:28: "lets fix those instrument defects and run triangles". Design `DESIGN-TRI2.sealed.md`, sha256 ddcb5897…, sealed before any count. Script `tri2.py`, output `tri2.json`. The repair is `ROOT` in `scripts/rel.py`. FAM is unchanged, so every earlier script reads as before.
+
+P12.1. **The two repairs.**
+- **The family rule.** Each lemma used to take one id, the shortest family it shared with another lemma, and that split verb from noun wherever only one of them also matched a shorter family (μακροθυμέω → μακρ-, μακροθυμία → μακροθυμ-). Stem alternations split others: θλίβω/θλῖψις, ὑπομένω/ὑπομονή, κατάρα/ἐπικατάρατος. ROOT joins:
+  - lemmas that share a stem;
+  - lemmas whose stems agree after one trailing vowel is dropped, with a final stop taken with its own -σ- form (β π φ with ψ; γ κ χ with ξ, never stop with stop) or the last ο read as ε (never both at once), given a shared Louw–Nida subdomain or domain, under the guards written in rel.py;
+  - the same with the first prefix the stem begins with removed, one prefix only, so ἀνα- is never read as ἀν- (ἀναλογία is not ἄλογος) and κατα- never as κατ- (καταλαλέω is not ἄλαλος).
+
+  160 of 5,249 lemmas change id. The guards were set by reading the full list of joins before any count, and four bad joins were removed that way: τρέπω with τρέφω, καρπός with κάρφος, παραδέχομαι with παράδοξος, προπετής with πρόφασις.
+- **The window rule.** Only full three-verse windows count. Where no window holds any of S, the anchor has no best window, and its book is not tallied.
+- **Residue, found in the run and older than the repair** (FAM and the stemmer, not ROOT):
+  - some adverbs read as content (ὅτι, ποτέ, ἤδη, μηδέ, καλῶς);
+  - πρόσκομμα joined to κομίζω;
+  - Πάτμος joined to πατέω;
+  - προφήτης and πρόφασις on one stem;
+  - Πέργαμος with Πέργη.
+
+  These are reported, not fixed. Where one of them carries a result below, it is said.
+
+P12.2. **The twenty anchors again** (R, described; Q1 and Q2 stand as they fell at P10.3).
+- **Classes.** Unchanged: five through, twelve past, three none.
+- **Windows now on target.** Two windows that the old rule put off target now land on the place P10.5 read in the seat:
+  - A8 time to repent, at 2 Pet 3:8–10 (holding 3:9);
+  - A7 the recompense, at 1 Pet 1:15–17 (holding 1:17).
+
+  A14 the tree is at 1 Pet 2:22–24 (holding 2:24). A1 the greeting is still a false hit (1 Pet 3:11, εἰρήνη alone).
+- **The tally of Q3**, now a result: 1 Peter 5, 2 Peter 3, 1 John 3, James 2, Jude 1. Four anchors have no window: firstborn, the woman in labour, the pillar, and the deed for sins. Peter is the catholic letter nearest Paul's places in Revelation.
+
+P12.3. **As they fell.**
+
+| | Sealed | Result |
+|---|---|---|
+| T1 | Rom 2:4 with 2 Peter at 3:9: pivot μετανο-, turn μακροθυμ- | **held**: window 2 Pet 3:8–10; pivot μετανο-, turn μακροθυμ-; Revelation's place 2:4–6 (μετανόησον, 2:5) |
+| T2 | Gal 3:13 with 1 Pet 2:24: no triangle | **held**: none. The tree triangle is configurational |
+| T3 | Rom 5:4 with James at 1:3: pivot ὑπομεν-, turn δοκιμ- | **held**: window Jas 1:2–4; pivot ὑπομεν-, turn δοκιμ-; Revelation's place 2:2–4 (Ephesus) |
+| T4 | Rom 2:13 with Jas 1:22: no triangle | **held**: none (ἀκούω unmarked; no pivot) |
+| T5 | described | 361 triangles; below |
+
+T5:
+- **By catholic letter:** 1 Peter 128, James 101, 2 Peter 53, Jude 32, 1 John 24, 3 John 16, 2 John 7.
+- **By letter of Paul:** Romans 105, 1 Corinthians 90, 2 Corinthians 48, Ephesians 31, Galatians 21, 1 Thessalonians 19, Philippians 18, Colossians 16, 2 Thessalonians 13.
+- **The commonest turns:** ἀγαθ- 31, ἴδιος 21, σκότος 15, μέλος 15, σῴζω 14, ἐλπ- 12, παρακαλ- 10, πειθ- 10, παρουσία 8, δοκιμ- 7, παθήματα 6.
+- **The score distribution:** most triangles score 9–11, which is one rare pivot and one rare turn. The thirty highest were read in the seat; what follows is from that reading.
+
+P12.4. **The received account first.** On the received account the agreements of Peter, James and Paul are common early Christian tradition (from memory, not checked in this file):
+- a shared collection of scripture proofs, the "stone" texts above all (Rom 9:33 with 1 Pet 2:6–8 is the standard case);
+- a shared catechesis of trial, endurance and testing (Rom 5:3–5, Jas 1:2–4, 1 Pet 1:6–7);
+- a shared paraenesis: bless those who revile, vice lists.
+
+On that account none of the three letters takes these places from another. A source behind them all is posited, and it is not extant. What the triangles add is that in each case Revelation holds the place.
+
+P12.5. **The triangles read.** In each case Revelation has the place, and Paul and a catholic letter agree on a word Revelation does not use.
+1. **Time to repent becomes patience** (T1, the A8 triangle). Rev 2:21, ἔδωκα αὐτῇ χρόνον ἵνα μετανοήσῃ. 2 Pet 3:9, μακροθυμεῖ εἰς ὑμᾶς… εἰς μετάνοιαν. Rom 2:4, τῆς μακροθυμίας… εἰς μετάνοιάν σε ἄγει. The instrument now sees what P10.5 found by reading.
+2. **Trial becomes testing.** δοκιμ- is the turn in seven triangles. The family is absent from Revelation, which tests with πειράζω (2:2, 2:10, 3:10).
+   - Rev 2:2, Ephesus: τὴν ὑπομονήν σου… ἐπείρασας τοὺς λέγοντας ἑαυτοὺς ἀποστόλους. Rev 2:10, Smyrna: ἵνα πειρασθῆτε, καὶ ἕξετε θλῖψιν.
+   - Jas 1:2–3: πειρασμοῖς… τὸ δοκίμιον ὑμῶν τῆς πίστεως κατεργάζεται ὑπομονήν. 1 Pet 1:6–7: πειρασμοῖς… τὸ δοκίμιον ὑμῶν τῆς πίστεως. James and Peter share four words.
+   - Rom 5:3–4: ἡ θλῖψις ὑπομονὴν κατεργάζεται, ἡ δὲ ὑπομονὴ δοκιμήν. Paul has Revelation's θλῖψις (Smyrna) where James and Peter have πειρασμός, and James's κατεργάζεται ὑπομονήν, and the testing (δοκιμή) that James and Peter both have.
+   - 2 Cor 13:5: ἑαυτοὺς πειράζετε… ἑαυτοὺς δοκιμάζετε. Testing the self-styled apostles (Rev 2:2) becomes testing yourselves, in a letter that names ψευδαπόστολοι (2 Cor 11:13). Read, not counted.
+3. **Refining by fire becomes testing by fire, at the revelation.** Rev 3:18, Laodicea: χρυσίον πεπυρωμένον ἐκ πυρός. 1 Pet 1:7: χρυσίου… διὰ πυρὸς δὲ δοκιμαζομένου… ἐν ἀποκαλύψει Ἰησοῦ Χριστοῦ. 1 Cor 3:12–13: χρυσίον… ἐν πυρὶ ἀποκαλύπτεται… τὸ πῦρ αὐτὸ δοκιμάσει.
+   - All three have gold and fire.
+   - Revelation refines; Peter and Paul test.
+   - Peter and Paul both put the testing at a revealing. Peter's phrase is the title of Revelation word for word (ἀποκάλυψις Ἰησοῦ Χριστοῦ, with ἐν; P6.6 listed it).
+
+   The same shape as A8: one word of Revelation's letter (to Thyatira there, Laodicea here) changed the same way in both.
+4. **About to suffer becomes the sufferings and the glory about to be revealed.** Rev 2:10: ἃ μέλλεις πάσχειν. Rom 8:18: τὰ παθήματα… πρὸς τὴν μέλλουσαν δόξαν ἀποκαλυφθῆναι. 1 Pet 5:1: τῶν τοῦ Χριστοῦ παθημάτων, ὁ καὶ τῆς μελλούσης ἀποκαλύπτεσθαι δόξης. 1 Pet 4:13: κοινωνεῖτε τοῖς τοῦ Χριστοῦ παθήμασιν… ἐν τῇ ἀποκαλύψει τῆς δόξης αὐτοῦ.
+   - Romans and 1 Peter 5:1 have the same configuration: παθήματα, then μέλλω, δόξα and ἀποκαλύπτω.
+   - Revelation has μέλλω with πάσχω (Smyrna), and ἀποκάλυψις as its title.
+   - The noun παθήματα, absent from Revelation, is the turn in six triangles (2 Cor 1:6–7, Phil 3:10, Col 1:24, Rom 8:18, and Gal 5:24, where it means the passions: a hit by the word, not the sense).
+5. **Sodom becomes Sodom and Gomorrah.** Rev 11:8: the great city, ἥτις καλεῖται πνευματικῶς Σόδομα καὶ Αἴγυπτος, ὅπου καὶ ὁ Κύριος αὐτῶν ἐσταυρώθη. Rom 9:29 (Isa 1:9): ὡς Σόδομα… καὶ ὡς Γόμορρα. Jude 7: Σόδομα καὶ Γόμορρα. 2 Pet 2:6: πόλεις Σοδόμων καὶ Γομόρρας.
+   - Revelation pairs Sodom with Egypt.
+   - Paul, Jude and 2 Peter pair it with Gomorrah, the Septuagint's pair.
+   - Rev 11:8 is the crucified city of P11 (arc 11:8, at Gal 3:1 and 4:25).
+6. **Zion and the stumbling block fused, through Isaiah.** Rom 9:33: Ἰδοὺ τίθημι ἐν Σιὼν λίθον προσκόμματος καὶ πέτραν σκανδάλου, καὶ ὁ πιστεύων ἐπ’ αὐτῷ οὐ καταισχυνθήσεται. 1 Pet 2:6–8: Ἰδοὺ τίθημι ἐν Σιὼν λίθον… οὐ μὴ καταισχυνθῇ… λίθος προσκόμματος καὶ πέτρα σκανδάλου.
+   - Both fuse Isa 28:16 with 8:14 and keep "shall not be put to shame".
+   - Revelation holds Zion (14:1, the Lamb on Mount Zion) and the σκάνδαλον (2:14, Balaam, the A17 anchor) in separate places.
+   - Paul and Peter join them under one "it is written". This is FUSE (P9) done the same way by two letters, with the Septuagint as warrant.
+   - The highest score of the run (29.1). The instrument found Revelation's place only at λίθος (4:3), because the three pivots stand in three places of Revelation. Read in the seat.
+7. **Zeal becomes a vice.** Rev 3:19, Laodicea: ζήλευε οὖν καὶ μετανόησον. Jas 3:14–16: ζῆλον πικρὸν… ἐριθείαν… ὅπου γὰρ ζῆλος καὶ ἐριθεία, ἐκεῖ ἀκαταστασία. 2 Cor 12:20: ἔρις, ζῆλος, θυμοί, ἐριθεῖαι… ἀκαταστασίαι. Gal 5:20: ζῆλος, θυμοί, ἐριθεῖαι.
+   - The command to the church becomes a vice list.
+   - Paul and James agree on ἐριθεία and ἀκαταστασία, which are absent from Revelation.
+8. **Reviled, we bless.** 1 Cor 4:12: λοιδορούμενοι εὐλογοῦμεν. 1 Pet 3:9: μὴ ἀποδιδόντες… λοιδορίαν ἀντὶ λοιδορίας, τοὐναντίον δὲ εὐλογοῦντες.
+   - In Revelation, blessing is what is given to God and the Lamb (5:12–13, 7:12).
+   - Paul and Peter turn it to blessing the one who reviles.
+   - This triangle is weaker: its Revelation place is the doxology, and the pivot is common to praise.
+9. **The coming and the fallen asleep.** 1 Thess 4:15: εἰς τὴν παρουσίαν τοῦ Κυρίου οὐ μὴ φθάσωμεν τοὺς κοιμηθέντας. 2 Pet 3:4: ποῦ ἐστιν ἡ ἐπαγγελία τῆς παρουσίας αὐτοῦ; ἀφ’ ἧς γὰρ οἱ πατέρες ἐκοιμήθησαν.
+   - παρουσία and κοιμάομαι are both absent from Revelation, which says ἔρχομαι (22:20) and "the dead who die in the Lord" (14:13).
+   - The instrument's pivot here is ὅτι, which is residue, so this is a hit by a defect. The pair of turns is real.
+   - It belongs to the owed 1 Thess 4:13–17 configuration test (P6), with 2 Peter now beside it.
+
+P12.6. **What the triangles show.**
+- **The joint transform has a shape now, and it recurs.** At a place in one of Revelation's seven letters, a word is changed, and Paul and a catholic letter change it the same way:
+  - time into patience (Thyatira);
+  - trial into testing (Ephesus, Smyrna);
+  - refining into testing (Laodicea);
+  - about to suffer into sufferings and glory about to be revealed (Smyrna);
+  - zeal into a vice (Laodicea).
+
+  All five stand in the seven letters, the spine (P0.3).
+- **The Septuagint enters at the same places** (Sodom and Gomorrah; the stone; P11.4 point 4). Where Paul and Peter leave Revelation's word together, they often take the Septuagint's together.
+- **On the received account, the common source behind Paul, James and Peter is posited and not extant. Revelation is extant, and holds each place.** What the triangles do not settle is order among the three: whether Peter and James stand between Revelation and Paul here, or the three are generations side by side (P10.6). Nothing in this design bears on direction.
+- **The P10.6 finding stands.** On most of Paul's places in Revelation no catholic letter is between. Where Peter or James is beside Paul, it is at the seven letters, and in the testing, suffering and repentance that the seven letters ask of the churches.
+
+P12.7. Owed:
+- the joint transforms of P12.5 (1–4 and 7) sealed as a set: the word Revelation uses, the word the two letters share, and the Septuagint's presence at each, with a blind check of the five against random places of the seven letters;
+- the residue of P12.1 repaired (adverbs out of the content class; πρόσκομμα; Πάτμος; the προφ- stem) before the next run on this instrument;
+- the 1 Thess 4:13–17 configuration test, now with 2 Pet 3:4 in it;
+- the A14 triangle (configurational) set with the other "for us" places, by reading.
