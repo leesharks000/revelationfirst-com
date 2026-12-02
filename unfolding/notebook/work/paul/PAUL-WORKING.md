@@ -1,6 +1,6 @@
 # Erasing the Reader: How to Write Paul from Revelation — working file
 
-v0.25, 2 December 2026 (v0.1 at 22:48: the letter form, P2–P4; v0.2 at 23:07, "both a the feed and steps mapping the skeleton of paul": the spine by vocabulary, P5; v0.3 at 23:16, Thessalonians against Revelation whole, P6; v0.4 at 23:25, Galatians 1:1–12, P7; v0.5 at 23:29, "lets run it": Galatians against Revelation whole, P8, and the operations so far, P9; v0.6 at 23:37, the citation reviewed and the catholic letters as intermediaries, P10; v0.7 at 23:45, Galatians whole, P11; v0.8 at 00:28, "lets fix those instrument defects and run triangles": the instrument repaired and the triangles, P12; v0.9 at 00:55, "lets seal the transforms and proceed": the joint transforms sealed, P13; v0.10 at 01:06, "i kinda want to elevate it to the title and frame of how to write Paul": the title, and the frame, PF; v0.11 at 01:16, "a provisional outline of all the pauline letters, with the joins & seams & tests": the outline, its sealed arcs and seams, P14 and OUTLINE-PAUL.md; v0.12 at 01:24, "we need to check other sources first… and we need a map of operations performed across loci and relations": every extant source against Galatians, and the map, P15 and OPS-MAP.md; v0.13 at 01:36, "a reading pass of galatians across revelation, looking for relations and transform that escape the instrument": P16; v0.14 at 06:50, "lets proceed": the received form of Galatians, SCHEMA against Colossians, and the generation, pass 1, P17 and GALATIANS-GENERATION.md; v0.15 at 07:01, "proceed": the generation, pass 2, P18; v0.16 at 08:10, "lets continue": the generation, pass 3, and the letter whole, P19; v0.17 at 09:13, two reviews of the generation checked and taken in, P20; v0.18 at 09:22, "lets run those tests": the ancestral-field test and the grading, by instrument, P21; v0.19 at 09:34, "if revelation supplies an organization sequence and relationality of verses not supplied by the septuagint", with the reruns, P22; v0.20 at 10:12, "lets begin": the epistolary reception corpus, first draw, and the received reading of 1:12 read from it, P23; v0.21 at 10:36, "this should be a solid sweep": the corpus at sixty-one seats, and 1:12 read from the Byzantines to the ICC, P24; v0.22 at 11:21, "proceed with erasing the reader": 1:12 read in the medieval and later seats, and Findlay's four places, P25; v0.23 at 11:27, "in this order, lets proceed": the sealed forecast for the readers not yet read at 1:12, and the readers, P26; v0.24 at 11:46, "lets proceed": the order test on the generation's own places, P27; v0.25 at 11:55, "lets run test 3": the frame test across the nine letters, P28). A working file on revelationfirst.com, beside The Unfolding Map. Nothing here is deposited. Every Greek locus below is read from the seated texts (Nestle 1904, Swete, Philo, Josephus, as seated in the archive's originals library); items from memory are marked as such.
+v0.26, 2 December 2026 (v0.1 at 22:48: the letter form, P2–P4; v0.2 at 23:07, "both a the feed and steps mapping the skeleton of paul": the spine by vocabulary, P5; v0.3 at 23:16, Thessalonians against Revelation whole, P6; v0.4 at 23:25, Galatians 1:1–12, P7; v0.5 at 23:29, "lets run it": Galatians against Revelation whole, P8, and the operations so far, P9; v0.6 at 23:37, the citation reviewed and the catholic letters as intermediaries, P10; v0.7 at 23:45, Galatians whole, P11; v0.8 at 00:28, "lets fix those instrument defects and run triangles": the instrument repaired and the triangles, P12; v0.9 at 00:55, "lets seal the transforms and proceed": the joint transforms sealed, P13; v0.10 at 01:06, "i kinda want to elevate it to the title and frame of how to write Paul": the title, and the frame, PF; v0.11 at 01:16, "a provisional outline of all the pauline letters, with the joins & seams & tests": the outline, its sealed arcs and seams, P14 and OUTLINE-PAUL.md; v0.12 at 01:24, "we need to check other sources first… and we need a map of operations performed across loci and relations": every extant source against Galatians, and the map, P15 and OPS-MAP.md; v0.13 at 01:36, "a reading pass of galatians across revelation, looking for relations and transform that escape the instrument": P16; v0.14 at 06:50, "lets proceed": the received form of Galatians, SCHEMA against Colossians, and the generation, pass 1, P17 and GALATIANS-GENERATION.md; v0.15 at 07:01, "proceed": the generation, pass 2, P18; v0.16 at 08:10, "lets continue": the generation, pass 3, and the letter whole, P19; v0.17 at 09:13, two reviews of the generation checked and taken in, P20; v0.18 at 09:22, "lets run those tests": the ancestral-field test and the grading, by instrument, P21; v0.19 at 09:34, "if revelation supplies an organization sequence and relationality of verses not supplied by the septuagint", with the reruns, P22; v0.20 at 10:12, "lets begin": the epistolary reception corpus, first draw, and the received reading of 1:12 read from it, P23; v0.21 at 10:36, "this should be a solid sweep": the corpus at sixty-one seats, and 1:12 read from the Byzantines to the ICC, P24; v0.22 at 11:21, "proceed with erasing the reader": 1:12 read in the medieval and later seats, and Findlay's four places, P25; v0.23 at 11:27, "in this order, lets proceed": the sealed forecast for the readers not yet read at 1:12, and the readers, P26; v0.24 at 11:46, "lets proceed": the order test on the generation's own places, P27; v0.25 at 11:55, "lets run test 3": the frame test across the nine letters, P28; v0.26 at 12:12, "lets run it": whether the reorderings run in a direction, P29). A working file on revelationfirst.com, beside The Unfolding Map. Nothing here is deposited. Every Greek locus below is read from the seated texts (Nestle 1904, Swete, Philo, Josephus, as seated in the archive's originals library); items from memory are marked as such.
 
 ## PF. The frame: erasing the reader
 
@@ -1997,3 +1997,67 @@ P28.4. **What the three tests give the paper.**
    
    Both are stated here as they fell.
 4. **Test 1 (P26) and test 3 meet at one point.** The commentaries that cite Rev 1:1 at Gal 1:12 cite it for grammar. This test finds the same Revelation opening, 1:4–6, standing in Galatians' first five verses, element for element. The likeness was noticed in the case and not in the frame.
+
+## P29. Do the reorderings run in a direction?
+
+P29.0. **The question and the design.**
+- **The author, 12:02:** "is there a unifying purpose for the reorderings? do the reorderings run in a direction?"
+- **12:12:** "lets run it".
+
+The answer proposed at 12:02 rested on the operation tally by chapter, which had already been seen. Read along the letter, the operations run outside to inside: POSITION in Gal 1; INVERT in Gal 2–3; ALLEGORIZE in Gal 4; INTERIORIZE in Gal 5; the body in Gal 6. That answer proposed two things:
+- **a direction:** Revelation's future, public and third-person things become Galatians' past, inner and first-person things;
+- **a function:** Galatians keeps Revelation's opposition and refills its hostile side with the law and its marks.
+
+The tally is not retested. DESIGN-DIR.sealed.md was sealed before any run, sha256 daa46acb9761ac72b238ebf85c361840a97611bc61c89855f0979046ee7524e8. Script dir.py; output dir.json. The pairs are P27's audited places at the 139 verses.
+
+**D, direction,** by MACULA's morphology, over finite verbs. Each test compares the generation's Revelation places with random places of the same sizes (10,000 draws).
+
+**H, the sides.**
+- Revelation's hostile places, and its Lamb, sealed and city places, were listed in the seal before any look.
+- Galatians' law terms (L) and Spirit terms (S) were matched in the verse.
+- The null permutes whole Revelation sides among the verses.
+
+P29.1. **As it fell: two of seven held.**
+
+| | Measure | Observed | Null | p | Forecast |
+|---|---|---|---|---|---|
+| D1 | future or imperative share of the places | 0.253 | 0.217 | 0.014 | held |
+| D2 | the same, narratio only (24 verses) | 0.235 | 0.216 | 0.31 | failed |
+| D3 | rho, Galatians past share against place future share (126 verses) | −0.100 | — | 0.87 | failed |
+| D4 | third-person share of the places | 0.602 | 0.678 | 0.9996 | failed, the other way |
+| H1 | law terms at hostile places, minus elsewhere | 25/59 against 32/80: +0.024 | — | 0.46 | failed |
+| H2 | Spirit terms at Lamb/sealed/city places, minus elsewhere | 24/43 against 32/96: +0.225 | — | 0.0096 | held |
+| H3 | Spirit-only verses at hostile places, minus elsewhere | 13/59 against 16/80: +0.020 | — | 0.47 | failed (not ≤ 0) |
+
+P29.2. **Reported without forecast:** what D1 and D4 are made of, measured the same way.
+
+| Share of the places' finite verbs | Observed | Null | p |
+|---|---|---|---|
+| second person | 0.207 | 0.160 | 0.0013 |
+| first person | 0.191 | 0.161 | 0.013 |
+| imperative | 0.134 | 0.107 | 0.0096 |
+| future indicative | 0.119 | 0.110 | 0.23 |
+
+The places in the seven letters (Rev 2–3) number 83 of 389 (21%). Those chapters hold 51 of Revelation's 405 verses (13%).
+
+P29.3. **What fell.**
+1. **The direction is not from Revelation's future to Galatians' past.**
+   - D1's surplus is imperatives. Future indicatives are at chance.
+   - The narratio, Paul's past, does not draw on Revelation's future more than chance (D2).
+   - Across the letter, the more past-tense a Galatians verse, the *less* future its places, if anything (D3, rho −0.10).
+   
+   Hervaeus' "ex praeterito" is not visible in the morphology at this grain.
+2. **The direction measured is toward address.** The places the generation reads Galatians from are significantly more second-person, first-person and imperative than Revelation at large, and less third-person. They gather in the seven letters. Galatians is sourced from Revelation's spoken layer, the speaker who says "I know your works" and "remember", "repent", "hold fast", more than from its narrated visions.
+
+   This is the mechanism by which a letter could be written from Revelation. It is also what a reader looking for a letter's sources would find first. The test does not separate those two.
+3. **One side of the opposition carries over; the other does not, at the verse.**
+   - Verses read to the Lamb, the sealed, the city and the tree carry Galatians' Spirit, faith, promise, inheritance, grace and fruit terms at 56%, against 33% elsewhere (H2).
+   - Verses read to Revelation's hostile places carry the law, circumcision and flesh at 42%, against 40% elsewhere (H1).
+   
+   The refilling proposed at 12:02 (beast's mark to circumcision, great city to present Jerusalem, Babylon's sorcery to bewitching) stands at the places the generation reads it. It is not a pattern across the letter. The law terms are spread evenly over Revelation's places, hostile or not. The proposal was drawn from striking cases, and the count does not carry it.
+4. **What this leaves as the unifying function, stated at the strength the tests give it.**
+   - Galatians draws on Revelation where Revelation addresses churches.
+   - It carries Revelation's blessed side into its own Spirit-language.
+   - It frames the whole in Revelation's opening and close (P28), in an order of its own (P27).
+   
+   The outside-to-inside sequence of operations is still an observation on a seen tally, untested. It would need a measure no one has yet computed: for example, the grammatical person of the Galatians verse by position in the letter, against the person of its places.
