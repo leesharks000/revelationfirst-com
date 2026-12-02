@@ -1,6 +1,6 @@
 # Erasing the Reader: How to Write Paul from Revelation — working file
 
-v0.16, 2 December 2026 (v0.1 at 22:48: the letter form, P2–P4; v0.2 at 23:07, "both a the feed and steps mapping the skeleton of paul": the spine by vocabulary, P5; v0.3 at 23:16, Thessalonians against Revelation whole, P6; v0.4 at 23:25, Galatians 1:1–12, P7; v0.5 at 23:29, "lets run it": Galatians against Revelation whole, P8, and the operations so far, P9; v0.6 at 23:37, the citation reviewed and the catholic letters as intermediaries, P10; v0.7 at 23:45, Galatians whole, P11; v0.8 at 00:28, "lets fix those instrument defects and run triangles": the instrument repaired and the triangles, P12; v0.9 at 00:55, "lets seal the transforms and proceed": the joint transforms sealed, P13; v0.10 at 01:06, "i kinda want to elevate it to the title and frame of how to write Paul": the title, and the frame, PF; v0.11 at 01:16, "a provisional outline of all the pauline letters, with the joins & seams & tests": the outline, its sealed arcs and seams, P14 and OUTLINE-PAUL.md; v0.12 at 01:24, "we need to check other sources first… and we need a map of operations performed across loci and relations": every extant source against Galatians, and the map, P15 and OPS-MAP.md; v0.13 at 01:36, "a reading pass of galatians across revelation, looking for relations and transform that escape the instrument": P16; v0.14 at 06:50, "lets proceed": the received form of Galatians, SCHEMA against Colossians, and the generation, pass 1, P17 and GALATIANS-GENERATION.md; v0.15 at 07:01, "proceed": the generation, pass 2, P18; v0.16 at 08:10, "lets continue": the generation, pass 3, and the letter whole, P19). A working file on revelationfirst.com, beside The Unfolding Map. Nothing here is deposited. Every Greek locus below is read from the seated texts (Nestle 1904, Swete, Philo, Josephus, as seated in the archive's originals library); items from memory are marked as such.
+v0.17, 2 December 2026 (v0.1 at 22:48: the letter form, P2–P4; v0.2 at 23:07, "both a the feed and steps mapping the skeleton of paul": the spine by vocabulary, P5; v0.3 at 23:16, Thessalonians against Revelation whole, P6; v0.4 at 23:25, Galatians 1:1–12, P7; v0.5 at 23:29, "lets run it": Galatians against Revelation whole, P8, and the operations so far, P9; v0.6 at 23:37, the citation reviewed and the catholic letters as intermediaries, P10; v0.7 at 23:45, Galatians whole, P11; v0.8 at 00:28, "lets fix those instrument defects and run triangles": the instrument repaired and the triangles, P12; v0.9 at 00:55, "lets seal the transforms and proceed": the joint transforms sealed, P13; v0.10 at 01:06, "i kinda want to elevate it to the title and frame of how to write Paul": the title, and the frame, PF; v0.11 at 01:16, "a provisional outline of all the pauline letters, with the joins & seams & tests": the outline, its sealed arcs and seams, P14 and OUTLINE-PAUL.md; v0.12 at 01:24, "we need to check other sources first… and we need a map of operations performed across loci and relations": every extant source against Galatians, and the map, P15 and OPS-MAP.md; v0.13 at 01:36, "a reading pass of galatians across revelation, looking for relations and transform that escape the instrument": P16; v0.14 at 06:50, "lets proceed": the received form of Galatians, SCHEMA against Colossians, and the generation, pass 1, P17 and GALATIANS-GENERATION.md; v0.15 at 07:01, "proceed": the generation, pass 2, P18; v0.16 at 08:10, "lets continue": the generation, pass 3, and the letter whole, P19; v0.17 at 09:13, two reviews of the generation checked and taken in, P20). A working file on revelationfirst.com, beside The Unfolding Map. Nothing here is deposited. Every Greek locus below is read from the seated texts (Nestle 1904, Swete, Philo, Josephus, as seated in the archive's originals library); items from memory are marked as such.
 
 ## PF. The frame: erasing the reader
 
@@ -21,12 +21,18 @@ PF.4. **What was erased.** Nothing was removed from the inscription. The name wa
 
 Inscription and attribution stand intact, and both are lost, because the capacity to read them has been taken. The author calls it "the deepest and most effective form of provenance erasure". It needs no deletion and no misattribution, and it survives every check that compares the text with itself.
 
+The same operation at the scale of the institution is the foreclosure of compositional provenance in the Vox address (*The Provenance of the Word*, §12, working draft): the Books made to appear never to have done what they visibly do, so that they can be handed over whole. PF.4 is that foreclosure at its smallest instance, in one reader and one phrase. The frame is the method at its smallest scale, not an ornament on it (P20.2, from the second review).
+
 PF.5. **Why this is the frame of the paper.** "How to Write Paul from Revelation" is the reverse of the erasure. It gives back the capacity by performing it:
 - read Gal 1:12 against Rev 1:1;
 - then read what the letter does with the book it names: the operations of P9 and the Septuagint field rule of P13.4;
 - then write the letter from the source.
 
-A reader who can perform the derivation can read the citation. The paper does not ask the reader to accept a genealogy. It hands over the means of reading one.
+Two capacities, which this paragraph at v0.10 ran together (P20.2, from the second review):
+- **Reading the citation** needs no derivation. Rev 1:1 and Gal 1:12 side by side are enough (PF.3). It stands without the rest of the paper, and that is why it is the paper's first page.
+- **Reading what the citation does in the letter** is what the derivation gives: the prescript run at 1:3–5, the double curse at 1:8–9 from Rev 22:18–19 and the adjacent Deuteronomy (P17.3), the allegory at 4:19–31.
+
+The first restores the reader's capacity to see a declaration. The second restores the capacity to read the letter as made from what it declares. The paper does not ask the reader to accept a genealogy. It hands over the means of reading one, at both grains.
 
 PF.6. **The frame at every scale.** The same erasure stands wherever the title stands. Read in the seat:
 - **The three words exactly** (ἀποκάλυψις Ἰησοῦ Χριστοῦ):
@@ -42,14 +48,14 @@ PF.6. **The frame at every scale.** The same erasure stands wherever the title s
 
 The received reading assigns each to an event, Paul's vision or the end of days, and none to the book. Each of these places is owed a reading under the frame (PF.8).
 
-PF.7. **The paper's order** (proposed, to be settled when the paper is drafted from this file):
-1. Gal 1:12, read twice: the received reading in full, then the citation (PF.2–4).
+PF.7. **The paper's order** (proposed at v0.10; at v0.17 the generation is its centre, as the first review proposed, P20.1; to be settled when the paper is drafted from this file):
+1. Gal 1:12, read twice: the received reading in full, then the citation (PF.2–4). The first capacity (PF.5).
 2. The erasure named, and the capacity it took.
-3. The procedure (P0.2): Revelation whole as an extant source.
-4. Galatians whole against Revelation (P7, P8, P11): the letter does what its cited source makes possible, the test ChatGPT's review proposed and P10.1 adopted.
-5. Thessalonians (P6).
-6. The operations (P9), and the triangles with the catholic letters and the Septuagint (P10, P12, P13), with every failed prediction as it fell.
-7. The return to the reader: what a reader who can perform the derivation can now read.
+3. The procedure (P0.2): Revelation whole as an extant source, and every other extant source admitted in turn (P15).
+4. **The generation of Galatians, whole** (GALATIANS-GENERATION.md; P17–P19): the letter rebuilt from the declared source and its Septuagint fields, verse by verse, with the residue counted. The second capacity (PF.5).
+5. What the generation stands on: the operations (P9, P16), the shared Septuagint fields and the ancestral-field test (P13, P20.3), the triangles with the catholic letters (P10, P12), Thessalonians (P6), and every failed prediction as it fell.
+6. The grades of the sourced verses (P20.4): where the lexical, the configurational, the operative, the motivated and the discriminating converge.
+7. The return to the reader: what a reader who can perform the derivation can now read at 1:12, and at 6:17 and 6:18, where the letter closes in the source.
 
 PF.8. Owed under the frame:
 - the places of PF.6 read in the seat as citations, each with its received reading first, beginning with the four of the exact phrase;
@@ -201,6 +207,13 @@ The Swete seat carries its apparatus inside some verse lines (Ps 108:16 and Prov
 P4.5. **The outer seven after the inner.** Peter, James, John, Jude, Hebrews and the letters to persons, against the same frame. The greeting is already in 1–2 Peter and the closing grace in Hebrews and the letters to persons; the κράτος doxology goes to Peter, Jude and 1 Timothy and not to the nine (4.6).
 
 ## P5. The spine by vocabulary: each church of Paul against each letter of Revelation
+
+P5.0. **The finding first, the failure as its boundary** (added at v0.17, from the second review; P20.2). Revelation's seven letters are distributed across Paul's churches, not one letter to one church (P5.5):
+- Thessalonians takes Ephesus and Sardis;
+- Corinthians takes Thyatira and Smyrna (and Philadelphia's new);
+- Romans takes Thyatira and Pergamum.
+
+That is the shape the Unfolding Map 4.7.6.7 found for James and the shape P12's triangles are built on. The sealed one-to-one reading (P5.2) failed at the grain of the letters' rare vocabulary, and stands as it fell. It bounds the finding: the distribution is read from ten strict hooks, not sealed.
 
 P5.1. Design: `DESIGN-SPINE.sealed.md`, sha256 5e9571c1…, sealed before any count; script `spine.py`, output `spine.json`. The question was the inner column of the Unfolding Map 4.7.2:
 - Ephesus→Ephesians
@@ -886,14 +899,14 @@ P15.2. **The calibration, sealed before it was run.** Design `DESIGN-GALSRC2.sea
   - 3:12 gave Hab 2:4: ζήσεται, the verb of Lev 18:5 and of the verse cited one line before.
   - 3:13 gave Joshua (the seat's tlg006, labelled "The_Old_Testament_in_Greek") 9:7 (9:2e), where Joshua reads the blessings and curses (κατάρας) of the law.
 
-  Each miss lands on a place where the cited matter stands in other words. The instrument sees the field, if not the verse.
+  Each miss lands on a place where the cited matter stands in other words. The instrument sees the field, if not the verse. H1 stands as failed. What the misses show is the unit-size problem: the instrument's grain is the field, not the verse (the second review, P20.2).
 
 P15.3. **The reach of every source** (V3, against the Epictetus control).
 
 | Source | Units | Verses reached (of 149) | Reached by it alone |
 |---|---|---|---|
 | Revelation | 405 verses | 22 | 11 |
-| Septuagint | 29,277 verses | 8 | 3 |
+| Septuagint | 29,277 verses | 8 (a floor: against 29,277 verses the control's bar is high, and six of the nine citations are found at their verse without all clearing it) | 3 |
 | catholic letters | 432 verses | 25 | 16 |
 | Philo | 7,901 sections | 1 | 0 |
 | Josephus | 12,423 sections | 5 | 4 |
@@ -1244,3 +1257,88 @@ P19.5. Owed:
 - the tests of P19.4;
 - the received account of the exhortatio (Betz; the paraenesis question) set beside pass 3;
 - the outline's letters opened one by one, beginning with Romans or Colossians (A2, Laodicea).
+
+## P20. Two reviews of the generation, checked and taken in
+
+P20.0. The author, 09:13, sent two reviews with the attachment: the first as the attachment (a review of the generation whole), the second in the message (a review of the file whole). Each claim was checked against the file and the seat before anything was changed (the author's rule of 7 September), and each is taken in on its own terms.
+
+P20.1. **The first review, checked.**
+
+| Claim | Check | Taken in |
+|---|---|---|
+| 109 of 149 sourced (73.2%), 139 with Revelation named (93.3%); passes at 66.7%, 75.0%, 77.3% | 30/45, 45/60, 34/44, 109/149 and 139/149: right | as stated (P19.3) |
+| 12 of 14 sealed forecasts held, both failures the Septuagint's count | right (P19.3, corrected at v0.16) | as stated |
+| The reach is across narrative, argument and exhortation alike, not one apocalyptic section | right: the three passes are Betz's narratio, probatio and exhortatio, at 67%, 75% and 77% | P20.5 |
+| At 1:8–9 Galatians reaches into the Septuagint material adjacent to what Revelation drew on | right (P17.3, Deut 12:32–13:5) | P20.3 |
+| Its table sets Rev 14:6 under Deut 13:1–5 | **not as stated.** Revelation does not take Deut 13:1–5; 14:6, the angel with an eternal gospel, is Revelation's own figure. That correction is what makes 1:8 the clearest case of the review's own test (P20.3) | corrected here |
+| The ancestral-field test: common ancestry (Paul and Revelation each from Deuteronomy) and mediated ancestry (Paul receiving Revelation's transformation and reopening the field) predict differently. Mediated ancestry predicts that Paul keeps a feature distinctive to Revelation's transformation *and* activates adjacent material Revelation left alone | sound; it is testable, and it separates two accounts that P13.4's field rule alone does not | P20.3 |
+| Galatians performs, in its making, the inheritance it argues about | a reading, consistent with the generation (the letter inherits the Books by operating on them: P13.4, P16.2, P17.3) | P20.5 |
+| The gap between lexical reach (22) and reading (139; 109 sourced) is not to be put down wholly to instrumental blindness; some configurations may be too weak | right, and the file had not said it. The candidates (31) were already separated; the sourced verses were not graded | P20.4 |
+| Grade the sourced verses on five cumulative dimensions: lexical, configurational, operative, motivated, discriminating | adopted | P20.4 |
+| 6:17 is one sentence of Galatians against one run of Revelation (14:9–13) | right (P16.4, item 31) | P20.4 |
+| The generation should be the centre of the paper | adopted | PF.7 |
+| The review did not rerun the scripts, verify the 149 assignments, or collate against critical editions | its own statement, recorded | — |
+
+P20.2. **The second review, checked.**
+
+| Claim | Check | Taken in |
+|---|---|---|
+| PF.5 runs two capacities together: reading the citation, and reading what the citation does in the letter | right. PF.5 said a reader who can perform the derivation can read the citation; the citation stands without the derivation (PF.3) | PF.5 rewritten in place |
+| P5 leads with a failure where it holds a finding: the seven letters are distributed across Paul's churches (Thessalonians on Ephesus and Sardis; Corinthians on Thyatira and Smyrna; Romans on Thyatira and Pergamum) | right. The finding stood at P5.5, after the failures, and the review's distribution is P5.5's, item for item | P5.0 added; P5.2 stands as it fell |
+| P15.2's calibration misses are the instrument's grain, not its failure | half right. H1 was sealed and failed, and stands as failed. That the three misses land on the field is the unit-size problem, which the review names | P15.2, a sentence added |
+| The Septuagint reach of 8 is a floor, and should be said where the number stands | right: P15.3 said so in a note and not in the table | P15.3 table cell |
+| PF.4 and the Vox address §12 are one operation at two scales | right. Vox §12 is the foreclosure of compositional provenance, the Books made to appear never to have done it; PF.4 is the reader's capacity to read a phrase as a citation | PF.4, a paragraph added |
+
+P20.3. **The ancestral-field test, calibrated on the six fields already read** (read, not sealed; the six were read before the test was named, so they calibrate it and cannot test it). For each shared field, two questions:
+- (a) Does Galatians keep a feature distinctive to Revelation's transformation, one that is not in the Septuagint field?
+- (b) Does it activate field material Revelation left alone?
+
+Mediated ancestry predicts yes to both. Common ancestry predicts (b) at most.
+
+| Field | (a) a feature of Revelation's own, kept | (b) material Revelation left alone, activated | Reading |
+|---|---|---|---|
+| Deut 12:32–13:5 (Gal 1:8–9) | **yes**: the angel from heaven with a gospel (Rev 14:6), and the curse on altering a received text (22:18–19), neither in Deut 13 | **yes**: the prophet or dreamer whose sign is not to be heeded (13:1–5) | mediated |
+| Isaiah's labour, 26:17 and 54:1 (Gal 4:4–6, 4:19, 4:21–31) | **yes**: the son born of the woman (Rev 12:5; Gal 4:4); the persecution of her line (12:13, 12:17; Gal 4:29); the woman in heaven as mother (12:1, 21:2; Gal 4:26). None of them is in Isa 26 or 54. The crying out (κράζω) is Isaiah's own (26:17, ἐκέκραξεν), so it does not count | **yes**: Isa 54:1, the one who did not labour | mediated |
+| Zech 14:11 (Gal 1:8–9) | no: Galatians has the Septuagint's word (ἀνάθεμα), not Revelation's (κατάθεμα) | the curse pronounced, which Zechariah negates | either |
+| Isa 49 (Gal 1:15–16, 1:24, 2:2, 4:11) | no feature of Revelation 7:16–17's use is kept | yes: 49:1–6 | either |
+| The curses written in the book (Gal 3:10) | not distinctive: "written in the book" is Deuteronomy's own (28:58, 29:20, 27) as well as Revelation's | yes: "the book of the law" | either |
+| The harvest (Gal 6:7–9) | not distinctive: the time of reaping is already in Joel 3:13 | yes: the sowing proverb (Prov 22:8, Job 4:8, Hos 8:7, 10:12) | either |
+
+Two of six read as mediated, and four fit either account. None reads as common ancestry against mediation, because (b) holds in all six. That is the calibration: the test separates the accounts only where Revelation's transformation has features of its own. The two where it does are the curse on the altered gospel and the woman, the two configurations the generation found densest.
+
+The test to seal (owed): fields not yet read, in Galatians' remaining Septuagint uses and in Romans. Before reading, for each field, state the Revelation-distinctive features that mediation would require. Then count.
+
+P20.4. **The sourced verses, graded.** The five dimensions are cumulative and sit beside sourced, candidate and residue, not in place of them:
+- **lexical:** distinctive wording or morphology retained;
+- **configurational:** several related features retained together;
+- **operative:** a named transformation explains the differences;
+- **motivated:** the transformation advances what the receiving letter is doing;
+- **discriminating:** no competing extant source explains the configuration and the operation as economically.
+
+The loci the first review named are graded first. This is a reading, owed a sealed grading of all 109.
+
+| Locus | Lexical | Configurational | Operative | Motivated | Discriminating |
+|---|---|---|---|---|---|
+| 1:12 (the citation) | **yes**: the three words of Rev 1:1 in order | yes: "not from a human" (1:1, 1:11), the chain of Rev 1:1 | CITE | yes: the letter's case is the source of the gospel | **yes**: the exact phrase stands at Rev 1:1, Gal 1:12, 1 Pet 1:7 and 1:13, and only Revelation has it as a title; the received reading supplies an event in place of a text (PF.2) |
+| 1:8–9 (the curse) | yes: εὐαγγελίζω with ἄγγελος and οὐρανός (Rev 14:6); ἀνάθεμα (Zech 14:11) | yes: the angel, the gospel, the curse on alteration, the condition (εἴ τις, Rev 22:18) | TRANSFER, POSITION, the prophet raised to an angel | yes: the gospel fixed against alteration | **yes, in part**: Deut 12:32–13:5 explains the prophet and the adding, not the angel with a gospel; Revelation explains the angel and the curse on a text, not the prophet. Together they are more economical than either (P20.3) |
+| 3:13 (the tree and the curse) | yes: ξύλον, κατάρα / ἐπικατάρατος (Deut 21:23); Rev 22:2–3, ξύλον, κατάθεμα | yes: the tree, the curse, the nations (3:14; 22:2) | INVERT | yes: the curse borne so the blessing reaches the nations | **in part**: Deut 21:23 explains the tree and the curse, not the nations; 1 Pet 2:24 competes for the tree borne (P10.5) |
+| 4:21–31 (the woman, the inheritance) | yes: ὠδίνω (Isa 54:1; Rev 12:2), κληρονομέω (Gen 21:10; Rev 21:7), διώκω (Rev 12:13) | yes: two women, the son, the persecutor, the casting out, the Jerusalem above | ALLEGORIZE, with Revelation's one marker of figural reading (11:8, πνευματικῶς) | yes: the inheritance argued | **in part**: Genesis and Isaiah explain Hagar, Sarah and the barren one. Revelation adds the persecutor cast out and the heavenly city as mother. Philo (Praem. 158–160) competes for the barren mother's two progenies |
+| 6:17 (the marks, the labours) | weak: κόπος shared; στίγμα is not χάραγμα; τοῦ λοιποῦ is not ἀπάρτι | **yes**: the mark, the labours, "from now on", the rest, in one run of Revelation (14:9–13) and one sentence of Galatians | INVERT, POSITION | yes: the sender's body seals the letter | **yes**: no extant source joins the marks to the ceasing of labours "from now on" (the received readings, the slave's brand or a devotee's marks, explain the marks and not the labours; from memory) |
+| 6:18 (the last line) | yes: Ἡ χάρις τοῦ Κυρίου… μετὰ (Rev 22:21) | yes: last line to last line, with the frame (1:3–5) | FRAME | yes | in part: the grace-benediction is Paul's habit in every letter; its standing here is the frame (P19.3) |
+
+The convergence the first review asked for is found at 1:12, 1:8–9 and 6:17. 3:13 and 4:21–31 are discriminating only in part, each against a named competing source.
+
+P20.5. **Two readings from the first review, taken in.**
+- **The reach crosses the parts of the letter.** Narratio (passes 1 and 2's start), probatio and exhortatio are sourced at like rates (P19.3). The relation to Revelation is the letter's whole manner of making, not one apocalyptic section's.
+- **The letter does what it argues.** Galatians argues who inherits: the seed, the son and not the slave, the promise and not the law. Its making inherits the Books by operating on them:
+  - it receives Revelation;
+  - it reopens the Septuagint fields Revelation drew from (P20.3);
+  - it redistributes their figures among the barren mother, the Spirit and the apostle (P18.2);
+  - it hands them to new recipients.
+
+  The distinction between inheritance and the law's administration has a compositional realization: the letter inherits by making, not by keeping the statutes. With PF.5's second capacity, this is the bridge to the Vox address, at §§3 and 16.
+
+P20.6. Owed:
+- the ancestral-field test sealed on fields not yet read (P20.3);
+- the five-dimension grading sealed over all 109 sourced verses (P20.4);
+- the received readings of 6:17's στίγματα set out in full from the commentaries before P20.4's "discriminating" is used.
