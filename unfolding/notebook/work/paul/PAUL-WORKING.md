@@ -1,6 +1,6 @@
 # How to Write Paul from Revelation — working file
 
-v0.2, 1 December 2026 (v0.1 at 22:48: the letter form, P2–P4; v0.2 at 23:07, "both a the feed and steps mapping the skeleton of paul": the spine by vocabulary, P5). A working file on revelationfirst.com, beside The Unfolding Map. Nothing here is deposited. Every Greek locus below is read from the seated texts (Nestle 1904, Swete, Philo, Josephus, as seated in the archive's originals library); items from memory are marked as such.
+v0.3, 1 December 2026 (v0.1 at 22:48: the letter form, P2–P4; v0.2 at 23:07, "both a the feed and steps mapping the skeleton of paul": the spine by vocabulary, P5; v0.3 at 23:16, Thessalonians against Revelation whole, P6). A working file on revelationfirst.com, beside The Unfolding Map. Nothing here is deposited. Every Greek locus below is read from the seated texts (Nestle 1904, Swete, Philo, Josephus, as seated in the archive's originals library); items from memory are marked as such.
 
 ## P0. The question
 
@@ -200,3 +200,92 @@ P5.6. What "skeleton" needs next. Shared rare words are the wrong grain for a sk
 8. the promise to the one who conquers.
 
 The next sealed test sets those slots against the parts of each of the nine, in the order they stand, with a control that a Hellenistic letter's order alone would satisfy. Then it asks where the order of Revelation's slots is kept and where it is turned. P2 already found two of the turns: praise to thanksgiving, and rebuke dropped from the thanksgiving.
+
+## P6. Thessalonians against Revelation whole
+
+P6.1. The author, 23:16: "we should take thessalonians and open up revelation whole against it. we dont know if or how its using the material yet. if we can figure it out for one, that will help us figure out the rest." Design: `DESIGN-THESS.sealed.md`, sha256 d26fa16c…. Script `thess.py`, output `thess.json`. Reading support, not sealed: `thess_read.py`, output `thess_read.json`. This section is mainly a reading. One count was sealed to give it a base rate.
+
+P6.2. The count, as it fell. Strict hooks with 1–2 Thessalonians, each book against its expectation, over every book outside the thirteen letters under Paul's name:
+
+| Book | Hooks | Ratio |
+|---|---|---|
+| 2 Peter | 2 | 4.64 |
+| 1 Peter | 2 | 1.94 |
+| Revelation | 6 | 1.92 |
+| Acts | 5 | 1.22 |
+| James | 1 | 0.99 |
+| Hebrews | 1 | 0.78 |
+| Mark | 6 | 0.44 |
+| Matthew | 6 | 0.34 |
+| Luke | 2 | 0.15 |
+| John, the letters of John, Jude | 0 | 0 |
+
+- T1 (Revelation first) **failed**: third, behind the two letters of Peter on two hooks each.
+- T2 (Revelation above 1.0) **held**: 1.92, with the most hooks of any book in the table.
+
+At this grain Revelation stands near Thessalonians at about twice what its size and rarity predict. The three Synoptics stand at a third to a half.
+
+P6.3. The reading, passage by passage, read in the seat. The instrument found the anchors. The configurations around them were read by hand and counted by lemma (`thess_read.json`).
+
+**1 Thess 1:3 and 3:5, the works (Ephesus).** P2.6 and P5.4. The thanksgiving fuses Ephesus's list with Thyatira's. At 3:5 Ephesus's testing comes back, now as the tempter testing, with the labour "in vain".
+
+**1 Thess 4:9, φιλαδελφία, and the open door.**
+- The paragraph opens "Περὶ δὲ τῆς φιλαδελφίας οὐ χρείαν ἔχετε γράφειν ὑμῖν", "concerning brotherly love you have no need that I write to you".
+- Philadelphia is the one church of Revelation's seven with nothing written against it (3:8: "I know your works… you kept my word").
+- Its letter is followed at once by "a door opened in heaven, and the first voice I heard, as of a trumpet… saying, Come up here" (4:1). The open door of 3:8 becomes the door in heaven of 4:1.
+- In 1 Thessalonians the φιλαδελφία paragraph (4:9–12) is followed at once by the descent with voice and trumpet from heaven and the catching up (4:13–17).
+- The run Rev 3:7–4:1 and the run 1 Thess 4:9–17 stand in the same order: Philadelphia, then voice, trumpet, heaven and ascent.
+- Trumpet, voice and heaven in one verse: Rev 4:1 and 1 Thess 4:16, and nowhere else in the New Testament (`thess_read.json`).
+
+**1 Thess 4:13–17, the dead, the rest and the catching up.** Five members, each in Revelation:
+- "the rest who have no hope" (4:13): οἱ λοιποί, Revelation's "the rest of the dead" (20:5);
+- "the voice… the trumpet… from heaven" (4:16): Rev 4:1, as above;
+- "the dead… will rise first" (4:16): ἀναστήσονται πρῶτον, Revelation's "the first resurrection" (ἡ ἀνάστασις ἡ πρώτη, 20:5);
+- "we… will be caught up" (4:17): ἁρπαγησόμεθα. In Revelation ἁρπάζω stands once, the child "caught up to God and to his throne" (12:5);
+- "in clouds… into the air" (4:17): the witnesses "went up into heaven in the cloud" at the voice "Come up here" (11:12), and the seventh bowl is poured "into the air" (ἐπὶ τὸν ἀέρα), with a great voice from the throne (16:17).
+
+What is turned: in Revelation the faithful go up at a voice; in 1 Thessalonians the Lord comes down and they go up to meet him (ἀπάντησις) halfway, in the air. Caught up to God in the New Testament: Rev 12:5, 2 Cor 12:2 and 12:4 (to the third heaven, to paradise), and 1 Thess 4:17. Clouds with air: 1 Thess 4:17 only.
+
+The received reading takes these from Jewish apocalyptic in general: Daniel 7 for the clouds, Zechariah 9 for the trumpet, the resurrection of Daniel 12 (from memory). Each member is there. The five together, with the open door before them, are in Revelation.
+
+**1 Thess 5:2–7, the thief, the woman in labour, the watch, the drunk.**
+- "The day of the Lord as a thief in the night" (5:2) and "let us not sleep as the rest, but watch" (5:6) come from Sardis: "if you do not watch, I will come as a thief" (3:3), with "be watchful and strengthen the rest" (3:2). The pair watch-and-the-rest is a strict hook (P5.4).
+- The thief and the watch stand again at Rev 16:15, "Behold, I come as a thief; blessed is the one who watches". That verse sits one verse before the bowl poured into the air (16:17), which 4:17 took.
+- "Sudden destruction comes on them as the labour pain on the woman with child" (5:3): ἡ ὠδὶν τῇ ἐν γαστρὶ ἐχούσῃ. The woman "with child… in labour" is Rev 12:2 (ἐν γαστρὶ ἔχουσα… ὠδίνουσα). The pair stands at Rev 12:2 and 1 Thess 5:3 only. The Septuagint's labouring woman (Isa 26:17) has the labour without the phrase ἐν γαστρὶ ἔχουσα, and the Swete seat has no verse with both.
+- "Those who get drunk are drunk at night" (5:7): μεθύω, which in Revelation is the harlot's drinkers and the harlot drunk with blood (17:2, 17:6).
+
+So Rev 12:5 (caught up) and 12:2 (labour) both stand in 4:17–5:3, in the reverse of their order in Revelation.
+
+**1 Thess 5:8, the armour.** "Putting on the breastplate of faith and love, and as a helmet the hope of salvation." This is Isa 59:17 (θώρακα… περικεφαλαίαν σωτηρίου), the Septuagint's words. In Revelation θώραξ is the locusts' and the horsemen's (9:9, 9:17), out of the pit whose smoke darkens "the sun and the air" (9:2). Here Paul is in the Septuagint's words, where the counts of P2 found him whenever he leaves Revelation's.
+
+**2 Thess 1:4–8, the revelation of the Lord Jesus.**
+- Tribulation, endurance and kingdom stand in one verse only at Rev 1:9: "your brother and partner in the tribulation and kingdom and endurance". 2 Thess 1:4–5 has the three in two verses: endurance and faith in all your tribulations, "that you may be counted worthy of the kingdom".
+- Then "ἐν τῇ ἀποκαλύψει τοῦ Κυρίου Ἰησοῦ ἀπ' οὐρανοῦ μετ' ἀγγέλων δυνάμεως αὐτοῦ ἐν πυρὶ φλογός, διδόντος ἐκδίκησιν" (1:7–8). Revelation is "Ἀποκάλυψις Ἰησοῦ Χριστοῦ" (1:1). The rider comes out of opened heaven with eyes "as a flame of fire" and the armies of heaven following (19:11–14), and judges.
+- The flame of fire stands at Rev 1:14, 2:18 and 19:12 and at 2 Thess 1:8; also at Acts 7:30 (the bush) and Heb 1:7 (Ps 103:4), so it is three-way.
+- 2 Thess 1 opens with Revelation's opening (1:1, 1:9) and its rider (19).
+
+**2 Thess 2:3–11, the lawless one.**
+- "The son of perdition" (2:3): ἀπώλεια is the beast's end at Rev 17:8 and 17:11, "and goes into perdition".
+- He sits in the temple of God showing himself as God (2:4): the beast worshipped (Rev 13).
+- His coming is "by the working of Satan with all power and signs and wonders of the lie" (2:9). Satan with the lie is the Philadelphia letter's "synagogue of Satan, who say they are Jews and are not, but lie" (3:9), a strict hook. Signs that deceive are the second beast's (13:13–14) and the false prophet's (19:20). Signs with deceiving stand in the New Testament at Rev 13:14, 19:20 and Matt 24:24.
+- "God sends them a working of error, that they should believe the lie" (2:11): Revelation's "God gave into their hearts to do his mind… and to give their kingdom to the beast" (17:17).
+- "The Lord Jesus will slay him with the breath of his mouth" (2:8) is Revelation's rider, who slays "with the sword that went out of his mouth" (19:15, 19:21), given in the Septuagint's words. Isa 11:4 has "ἐν πνεύματι διὰ χειλέων ἀνελεῖ ἀσεβῆ" (the verb ἀνελεῖ and the breath), and Ps 32:6 has "τῷ πνεύματι τοῦ στόματος αὐτοῦ" word for word.
+
+P6.4. What the reading finds, stated as a reading, not as a result.
+
+1. **The two letters divide Revelation.**
+   - 1 Thessalonians takes the letters of Ephesus, Sardis and Philadelphia. It takes the passages of going up and coming down: the open door and trumpet (4:1), the witnesses' cloud (11:12), the child caught up (12:5), the bowl into the air (16:17), the first resurrection and the rest (20:5). It also takes the woman in labour (12:2) and the harlot's drunkenness (17).
+   - 2 Thessalonians takes Revelation's opening (1:1, 1:9), the rider (19) and the beast cycle (13, 17, 19), with Philadelphia's Satan and lie.
+   - One church gets two letters, and Revelation is split between them by kind: the church's letter and the catching up in the first, the vision of judgement and the beast in the second.
+2. **The letter as a reading of the church's letter forward.** In the first letter, the church's letter of Revelation is not the source of one place. The letters of Ephesus, Sardis and Philadelphia supply the opening (works), the hinge (φιλαδελφία, then the door in heaven), and the exhortation (thief, watch, the rest). Between them stands the material of Revelation 4–20 that the church's letter points to. What Revelation's letters promise or threaten is "the coming": "I will come as a thief", "I will keep you from the hour", "come up here". 1 Thessalonians writes that coming out of the visions Revelation gives it.
+3. **The turn.** What is said to the church in Revelation is said by the sender in the letter, and the coming is narrated as a sequence for a congregation that is grieving. "So comfort one another with these words" (4:18) is the use. Revelation's "the one who has an ear, let him hear" becomes "encourage one another".
+4. **Where it leaves Revelation's words, the Septuagint's.** The armour of 5:8 is Isa 59:17. The breath of 2 Thess 2:8 is Isa 11:4 with Ps 32:6. This is the pattern found at Gal 1:5 (4 Macc 18:24) and Rom 2:6 (Ps 61:13): Paul is in Revelation's matter, and in the Septuagint's words where he leaves Revelation's.
+5. **Order.** Within 1 Thess 4:9–5:3 the members run Rev 3:7 → 4:1 → 11:12 → 12:5 → 16:17 → 20:5, which is forward through the book. Then the letter goes back to 3:2–3, 16:15 and 12:2. One forward run through the visions, then a return to pick up the exhortation. Matthew's map (the Unfolding Map 2BD) found no whole-book order. This is one run, read and not tested.
+
+P6.5. Owed, to turn the reading into counts:
+- seal the configuration of 4:13–17 (five members, each with its Revelation locus) and test it against the Septuagint, Philo and Josephus as a whole configuration, the way #1819 tested the supper against the scrolls;
+- seal the order run of P6.4(5) with a shuffle control;
+- a blind reader given Revelation whole and the procedure of P3 with P6.4(1)–(4), asked to write the coming-passage of a letter to a grieving church, scored against 1 Thess 4:13–5:11 from a key sealed apart (the labourers' role in #1812);
+- then the same opening of Revelation whole against Romans, Corinthians and Galatians, using what Thessalonians taught: the church's letter as hinge, the visions as body, the Septuagint as the words where Revelation's are left.
+
+P6.6. A note found on the way. Gal 1:12: Paul received his gospel from no human being, "ἀλλὰ δι' ἀποκαλύψεως Ἰησοῦ Χριστοῦ", "through a revelation of Jesus Christ". That phrase is the first words of Revelation (Ἀποκάλυψις Ἰησοῦ Χριστοῦ, 1:1). The received reading takes it as Paul's vision of Christ, and argues whether the genitive is subjective or objective. Read with Revelation first, Paul names the source of his gospel by the title of the book. The phrase ἀποκάλυψις with Ἰησοῦς stands at Rev 1:1, Gal 1:12, 1 Cor 1:7, 2 Thess 1:7, Rom 16:25, Eph 1:17, and 1 Pet 1:7 and 1:13. Recorded for the Galatians opening.
