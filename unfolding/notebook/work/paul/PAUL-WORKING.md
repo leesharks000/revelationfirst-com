@@ -1,6 +1,6 @@
 # How to Write Paul from Revelation — working file
 
-v0.1, 1 December 2026. A working file on revelationfirst.com, beside The Unfolding Map. Nothing here is deposited. Every Greek locus below is read from the seated texts (Nestle 1904, Swete, Philo, Josephus, as seated in the archive's originals library); items from memory are marked as such.
+v0.2, 1 December 2026 (v0.1 at 22:48: the letter form, P2–P4; v0.2 at 23:07, "both a the feed and steps mapping the skeleton of paul": the spine by vocabulary, P5). A working file on revelationfirst.com, beside The Unfolding Map. Nothing here is deposited. Every Greek locus below is read from the seated texts (Nestle 1904, Swete, Philo, Josephus, as seated in the archive's originals library); items from memory are marked as such.
 
 ## P0. The question
 
@@ -145,3 +145,58 @@ P4.4. **The same sources, in the same order.**
 The Swete seat carries its apparatus inside some verse lines (Ps 108:16 and Prov 21:4 matched only there). Counts over the Septuagint need the apparatus stripped first. That is owed before the next Septuagint count.
 
 P4.5. **The outer seven after the inner.** Peter, James, John, Jude, Hebrews and the letters to persons, against the same frame. The greeting is already in 1–2 Peter and the closing grace in Hebrews and the letters to persons; the κράτος doxology goes to Peter, Jude and 1 Timothy and not to the nine (4.6).
+
+## P5. The spine by vocabulary: each church of Paul against each letter of Revelation
+
+P5.1. Design: `DESIGN-SPINE.sealed.md`, sha256 5e9571c1…, sealed before any count; script `spine.py`, output `spine.json`. The question was the inner column of the Unfolding Map 4.7.2:
+- Ephesus→Ephesians
+- Smyrna→Philippians
+- Pergamum→Corinthians
+- Thyatira→Romans
+- Sardis→Thessalonians
+- Philadelphia→Galatians
+- Laodicea→Colossians
+
+Is each church of Paul built on one letter of Revelation, and is it that one? Instrument A is the strict hook of 4.7.6.3: a pair of rare families in one verse of each text, the pair in eight or fewer verses in all. Instrument B is a single family in eight or fewer verses, standing in both. Both are taken over each letter's own verses only, and the ratio is to expectation from row and column totals.
+
+P5.2. As they fell.
+
+| | Sealed | Result |
+|---|---|---|
+| S1 | under A, the 4.7.2 church first or second for at least three of the seven letters | **failed**: one (Sardis→Thessalonians, first) |
+| S2 | under A, the 4.7.2 assignment in the top 10 per cent of all 5,040 one-to-one assignments | **failed**: 43 per cent of assignments score above it |
+| S3 | under A, at least four of the best assignment's pairs are 4.7.2's | **failed**: three (Smyrna→Philippians, Sardis→Thessalonians, Laodicea→Colossians) |
+| S4 | under B, the 4.7.2 assignment in the top 10 per cent | **held**: 2.9 per cent above it. Under B the 4.7.2 church is first or second for five letters (Ephesus, Smyrna, Thyatira, Philadelphia, Laodicea); Pergamum is seventh and Sardis fifth |
+
+P5.3. What the counts stand on, and why they are thin.
+- **How many.** Instrument A finds ten hooks in the whole table and B finds sixteen. A letter of Revelation is four to twelve verses, and that is too little text for a test of one letter against one church. The Unfolding Map said this of Smyrna and James (4.7.6.4).
+- **What B leans on.** Two of B's hooks are city names taken as words: Philadelphia as φιλαδελφία, Laodicea as the name in Col 4:16. Its one-to-one standing leans on them and on ἐραυνάω, Thyatira's verb, which P2.7 found in Romans.
+- **The result.** The sealed reading is not found at the grain of the letters' own rare vocabulary. One instrument fails it, and the other, built on too few items, puts it high.
+
+P5.4. What the ten strict hooks are, read in the seat. They are worth more than the table.
+
+- **Ephesus → Thessalonians, twice.** Rev 2:2 is labour with endurance, 1 Thess 1:3 (P2.6). Rev 2:2 also has labour with testing, and so does 1 Thess 3:5: "lest the tempter had tempted you and our labour be in vain". Ephesus → Galatians, once: bearing with labour, Gal 6:17 (κόπους … βαστάζω).
+- **Sardis → Thessalonians.** "Be watchful, and strengthen the rest" (Rev 3:2): γρηγορέω with λοιπός. "So then let us not sleep as the rest, but watch" (1 Thess 5:6).
+- **Smyrna → Corinthians.** Tribulation and poverty (Rev 2:9; 2 Cor 8:2, of Macedonia; the Unfolding Map 4.7.6.6).
+- **Pergamum → Romans.** Rev 2:14: "the teaching of Balaam, who taught Balak to cast a stumbling block (σκάνδαλον) before the sons of Israel". Rom 16:17: "watch those who make divisions and stumbling blocks (σκάνδαλα) contrary to the teaching (διδαχήν) you learned". Teaching with stumbling block stands in one verse at those two places only, and at Romans' close.
+- **Thyatira → Corinthians, twice.** Rev 2:20 has deceiving with fornication, and so does 1 Cor 6:9 ("do not be deceived: neither fornicators…"). Rev 2:21 has repenting with fornication, and so does 2 Cor 12:21; Rev 9:21 has the pair as well.
+- **Philadelphia → Corinthians.** Outside with new (Rev 3:12; 2 Cor 4:16). Philadelphia → Thessalonians: Satan with the lie (Rev 3:9; 2 Thess 2:9; also Acts 5:3).
+
+P5.5. What the hooks fit, read and not sealed: Revelation's seven letters are spread across Paul's churches; one letter does not go to one church.
+- Thessalonians takes the opening of Ephesus (the works, the labour, the testing) and the watch of Sardis.
+- Corinthians takes Thyatira's fornication and deceiving, Smyrna's tribulation in poverty, and Philadelphia's new.
+- Romans takes Thyatira's searcher and recompense (P2.7) and Pergamum's teaching and stumbling block.
+
+This is the shape 4.7.6.7 found for James: generations side by side, not a slot-for-slot copy. It fits the step P3.1 stated, which draws the body "from the letter of the church and the rest of Revelation". It does not fit a reading in which each church letter is one letter of Revelation expanded.
+
+P5.6. What "skeleton" needs next. Shared rare words are the wrong grain for a skeleton. A skeleton is the order of the parts. Each of Revelation's letters runs in the same order:
+1. command to write;
+2. title of the speaker (from chapter 1);
+3. "I know your works";
+4. "but I have against you";
+5. remember and repent;
+6. the coming;
+7. the hearing formula;
+8. the promise to the one who conquers.
+
+The next sealed test sets those slots against the parts of each of the nine, in the order they stand, with a control that a Hellenistic letter's order alone would satisfy. Then it asks where the order of Revelation's slots is kept and where it is turned. P2 already found two of the turns: praise to thanksgiving, and rebuke dropped from the thanksgiving.

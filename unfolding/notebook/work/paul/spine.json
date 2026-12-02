@@ -1,0 +1,474 @@
+{
+ "A": {
+  "counts": {
+   "Ephesus|Corinthians": 0,
+   "Ephesus|Ephesians": 0,
+   "Ephesus|Philippians": 0,
+   "Ephesus|Colossians": 0,
+   "Ephesus|Galatians": 1,
+   "Ephesus|Thessalonians": 2,
+   "Ephesus|Romans": 0,
+   "Smyrna|Corinthians": 1,
+   "Smyrna|Ephesians": 0,
+   "Smyrna|Philippians": 0,
+   "Smyrna|Colossians": 0,
+   "Smyrna|Galatians": 0,
+   "Smyrna|Thessalonians": 0,
+   "Smyrna|Romans": 0,
+   "Pergamum|Corinthians": 0,
+   "Pergamum|Ephesians": 0,
+   "Pergamum|Philippians": 0,
+   "Pergamum|Colossians": 0,
+   "Pergamum|Galatians": 0,
+   "Pergamum|Thessalonians": 0,
+   "Pergamum|Romans": 1,
+   "Thyatira|Corinthians": 2,
+   "Thyatira|Ephesians": 0,
+   "Thyatira|Philippians": 0,
+   "Thyatira|Colossians": 0,
+   "Thyatira|Galatians": 0,
+   "Thyatira|Thessalonians": 0,
+   "Thyatira|Romans": 0,
+   "Sardis|Corinthians": 0,
+   "Sardis|Ephesians": 0,
+   "Sardis|Philippians": 0,
+   "Sardis|Colossians": 0,
+   "Sardis|Galatians": 0,
+   "Sardis|Thessalonians": 1,
+   "Sardis|Romans": 0,
+   "Philadelphia|Corinthians": 1,
+   "Philadelphia|Ephesians": 0,
+   "Philadelphia|Philippians": 0,
+   "Philadelphia|Colossians": 0,
+   "Philadelphia|Galatians": 0,
+   "Philadelphia|Thessalonians": 1,
+   "Philadelphia|Romans": 0,
+   "Laodicea|Corinthians": 0,
+   "Laodicea|Ephesians": 0,
+   "Laodicea|Philippians": 0,
+   "Laodicea|Colossians": 0,
+   "Laodicea|Galatians": 0,
+   "Laodicea|Thessalonians": 0,
+   "Laodicea|Romans": 0
+  },
+  "ratio": {
+   "Ephesus|Corinthians": 0.35,
+   "Ephesus|Ephesians": 0.76,
+   "Ephesus|Philippians": 0.76,
+   "Ephesus|Colossians": 0.76,
+   "Ephesus|Galatians": 1.77,
+   "Ephesus|Thessalonians": 1.77,
+   "Ephesus|Romans": 0.59,
+   "Smyrna|Corinthians": 1.53,
+   "Smyrna|Ephesians": 1.1,
+   "Smyrna|Philippians": 1.1,
+   "Smyrna|Colossians": 1.1,
+   "Smyrna|Galatians": 0.85,
+   "Smyrna|Thessalonians": 0.51,
+   "Smyrna|Romans": 0.85,
+   "Pergamum|Corinthians": 0.51,
+   "Pergamum|Ephesians": 1.1,
+   "Pergamum|Philippians": 1.1,
+   "Pergamum|Colossians": 1.1,
+   "Pergamum|Galatians": 0.85,
+   "Pergamum|Thessalonians": 0.51,
+   "Pergamum|Romans": 2.56,
+   "Thyatira|Corinthians": 2.09,
+   "Thyatira|Ephesians": 0.9,
+   "Thyatira|Philippians": 0.9,
+   "Thyatira|Colossians": 0.9,
+   "Thyatira|Galatians": 0.7,
+   "Thyatira|Thessalonians": 0.42,
+   "Thyatira|Romans": 0.7,
+   "Sardis|Corinthians": 0.51,
+   "Sardis|Ephesians": 1.1,
+   "Sardis|Philippians": 1.1,
+   "Sardis|Colossians": 1.1,
+   "Sardis|Galatians": 0.85,
+   "Sardis|Thessalonians": 1.53,
+   "Sardis|Romans": 0.85,
+   "Philadelphia|Corinthians": 1.25,
+   "Philadelphia|Ephesians": 0.9,
+   "Philadelphia|Philippians": 0.9,
+   "Philadelphia|Colossians": 0.9,
+   "Philadelphia|Galatians": 0.7,
+   "Philadelphia|Thessalonians": 1.25,
+   "Philadelphia|Romans": 0.7,
+   "Laodicea|Corinthians": 0.66,
+   "Laodicea|Ephesians": 1.41,
+   "Laodicea|Philippians": 1.41,
+   "Laodicea|Colossians": 1.41,
+   "Laodicea|Galatians": 1.1,
+   "Laodicea|Thessalonians": 0.66,
+   "Laodicea|Romans": 1.1
+  },
+  "rank_of_read_church": {
+   "Ephesus": 3,
+   "Smyrna": 3,
+   "Pergamum": 6,
+   "Thyatira": 6,
+   "Sardis": 1,
+   "Philadelphia": 6,
+   "Laodicea": 3
+  },
+  "read_assignment_share_above": 0.4345,
+  "best_assignment": {
+   "Ephesus": "Galatians",
+   "Smyrna": "Philippians",
+   "Pergamum": "Romans",
+   "Thyatira": "Corinthians",
+   "Sardis": "Thessalonians",
+   "Philadelphia": "Ephesians",
+   "Laodicea": "Colossians"
+  },
+  "best_matches_read": 3,
+  "nearest_letter_by_church": {
+   "Corinthians": "Thyatira",
+   "Ephesians": "Laodicea",
+   "Philippians": "Laodicea",
+   "Colossians": "Laodicea",
+   "Galatians": "Ephesus",
+   "Thessalonians": "Ephesus",
+   "Romans": "Pergamum"
+  },
+  "hooks": {
+   "Ephesus|Galatians": [
+    [
+     [
+      "βαστ",
+      "κοπ"
+     ],
+     [
+      "GA 6:17",
+      "RE 2:2"
+     ]
+    ]
+   ],
+   "Ephesus|Thessalonians": [
+    [
+     [
+      "κοπ",
+      "υπομον"
+     ],
+     [
+      "1TH 1:3",
+      "RE 2:2"
+     ]
+    ],
+    [
+     [
+      "κοπ",
+      "πειρ"
+     ],
+     [
+      "1TH 3:5",
+      "RE 2:2"
+     ]
+    ]
+   ],
+   "Smyrna|Corinthians": [
+    [
+     [
+      "θλιψ",
+      "πτωχ"
+     ],
+     [
+      "2CO 8:2",
+      "RE 2:9"
+     ]
+    ]
+   ],
+   "Pergamum|Romans": [
+    [
+     [
+      "διδαχ",
+      "σκανδαλ"
+     ],
+     [
+      "RE 2:14",
+      "RO 16:17"
+     ]
+    ]
+   ],
+   "Thyatira|Corinthians": [
+    [
+     [
+      "πλαν",
+      "πορν"
+     ],
+     [
+      "1CO 6:9",
+      "RE 2:20"
+     ]
+    ],
+    [
+     [
+      "μετανο",
+      "πορν"
+     ],
+     [
+      "2CO 12:21",
+      "RE 2:21",
+      "RE 9:21"
+     ]
+    ]
+   ],
+   "Sardis|Thessalonians": [
+    [
+     [
+      "γρηγορ",
+      "λοιπ"
+     ],
+     [
+      "1TH 5:6",
+      "RE 3:2"
+     ]
+    ]
+   ],
+   "Philadelphia|Corinthians": [
+    [
+     [
+      "εξω",
+      "καιν"
+     ],
+     [
+      "2CO 4:16",
+      "RE 3:12"
+     ]
+    ]
+   ],
+   "Philadelphia|Thessalonians": [
+    [
+     [
+      "σατανασ",
+      "ψευδ"
+     ],
+     [
+      "2TH 2:9",
+      "AC 5:3",
+      "RE 3:9"
+     ]
+    ]
+   ]
+  }
+ },
+ "B": {
+  "counts": {
+   "Ephesus|Corinthians": 1,
+   "Ephesus|Ephesians": 0,
+   "Ephesus|Philippians": 0,
+   "Ephesus|Colossians": 0,
+   "Ephesus|Galatians": 0,
+   "Ephesus|Thessalonians": 0,
+   "Ephesus|Romans": 0,
+   "Smyrna|Corinthians": 0,
+   "Smyrna|Ephesians": 0,
+   "Smyrna|Philippians": 0,
+   "Smyrna|Colossians": 0,
+   "Smyrna|Galatians": 0,
+   "Smyrna|Thessalonians": 0,
+   "Smyrna|Romans": 0,
+   "Pergamum|Corinthians": 0,
+   "Pergamum|Ephesians": 0,
+   "Pergamum|Philippians": 0,
+   "Pergamum|Colossians": 0,
+   "Pergamum|Galatians": 0,
+   "Pergamum|Thessalonians": 0,
+   "Pergamum|Romans": 1,
+   "Thyatira|Corinthians": 1,
+   "Thyatira|Ephesians": 0,
+   "Thyatira|Philippians": 0,
+   "Thyatira|Colossians": 0,
+   "Thyatira|Galatians": 0,
+   "Thyatira|Thessalonians": 1,
+   "Thyatira|Romans": 2,
+   "Sardis|Corinthians": 0,
+   "Sardis|Ephesians": 0,
+   "Sardis|Philippians": 0,
+   "Sardis|Colossians": 0,
+   "Sardis|Galatians": 0,
+   "Sardis|Thessalonians": 0,
+   "Sardis|Romans": 0,
+   "Philadelphia|Corinthians": 0,
+   "Philadelphia|Ephesians": 0,
+   "Philadelphia|Philippians": 0,
+   "Philadelphia|Colossians": 0,
+   "Philadelphia|Galatians": 1,
+   "Philadelphia|Thessalonians": 1,
+   "Philadelphia|Romans": 1,
+   "Laodicea|Corinthians": 2,
+   "Laodicea|Ephesians": 0,
+   "Laodicea|Philippians": 0,
+   "Laodicea|Colossians": 1,
+   "Laodicea|Galatians": 1,
+   "Laodicea|Thessalonians": 0,
+   "Laodicea|Romans": 1
+  },
+  "ratio": {
+   "Ephesus|Corinthians": 1.71,
+   "Ephesus|Ephesians": 1.22,
+   "Ephesus|Philippians": 1.22,
+   "Ephesus|Colossians": 0.95,
+   "Ephesus|Galatians": 0.78,
+   "Ephesus|Thessalonians": 0.78,
+   "Ephesus|Romans": 0.5,
+   "Smyrna|Corinthians": 0.73,
+   "Smyrna|Ephesians": 1.57,
+   "Smyrna|Philippians": 1.57,
+   "Smyrna|Colossians": 1.22,
+   "Smyrna|Galatians": 1.0,
+   "Smyrna|Thessalonians": 1.0,
+   "Smyrna|Romans": 0.65,
+   "Pergamum|Corinthians": 0.57,
+   "Pergamum|Ephesians": 1.22,
+   "Pergamum|Philippians": 1.22,
+   "Pergamum|Colossians": 0.95,
+   "Pergamum|Galatians": 0.78,
+   "Pergamum|Thessalonians": 0.78,
+   "Pergamum|Romans": 1.51,
+   "Thyatira|Corinthians": 1.03,
+   "Thyatira|Ephesians": 0.73,
+   "Thyatira|Philippians": 0.73,
+   "Thyatira|Colossians": 0.57,
+   "Thyatira|Galatians": 0.47,
+   "Thyatira|Thessalonians": 1.4,
+   "Thyatira|Romans": 1.51,
+   "Sardis|Corinthians": 0.73,
+   "Sardis|Ephesians": 1.57,
+   "Sardis|Philippians": 1.57,
+   "Sardis|Colossians": 1.22,
+   "Sardis|Galatians": 1.0,
+   "Sardis|Thessalonians": 1.0,
+   "Sardis|Romans": 0.65,
+   "Philadelphia|Corinthians": 0.39,
+   "Philadelphia|Ephesians": 0.85,
+   "Philadelphia|Philippians": 0.85,
+   "Philadelphia|Colossians": 0.66,
+   "Philadelphia|Galatians": 1.62,
+   "Philadelphia|Thessalonians": 1.62,
+   "Philadelphia|Romans": 1.05,
+   "Laodicea|Corinthians": 1.51,
+   "Laodicea|Ephesians": 0.65,
+   "Laodicea|Philippians": 0.65,
+   "Laodicea|Colossians": 1.51,
+   "Laodicea|Galatians": 1.24,
+   "Laodicea|Thessalonians": 0.41,
+   "Laodicea|Romans": 0.8
+  },
+  "rank_of_read_church": {
+   "Ephesus": 2,
+   "Smyrna": 2,
+   "Pergamum": 7,
+   "Thyatira": 1,
+   "Sardis": 5,
+   "Philadelphia": 1,
+   "Laodicea": 2
+  },
+  "read_assignment_share_above": 0.0294,
+  "best_assignment": {
+   "Ephesus": "Corinthians",
+   "Smyrna": "Philippians",
+   "Pergamum": "Romans",
+   "Thyatira": "Thessalonians",
+   "Sardis": "Ephesians",
+   "Philadelphia": "Galatians",
+   "Laodicea": "Colossians"
+  },
+  "best_matches_read": 3,
+  "nearest_letter_by_church": {
+   "Corinthians": "Ephesus",
+   "Ephesians": "Smyrna",
+   "Philippians": "Smyrna",
+   "Colossians": "Laodicea",
+   "Galatians": "Philadelphia",
+   "Thessalonians": "Philadelphia",
+   "Romans": "Pergamum"
+  },
+  "hooks": {
+   "Ephesus|Corinthians": [
+    [
+     "παραδεισ",
+     null
+    ]
+   ],
+   "Pergamum|Romans": [
+    [
+     "οξυσ",
+     null
+    ]
+   ],
+   "Thyatira|Corinthians": [
+    [
+     "εραυν",
+     null
+    ]
+   ],
+   "Thyatira|Thessalonians": [
+    [
+     "φλοξ",
+     null
+    ]
+   ],
+   "Thyatira|Romans": [
+    [
+     "εραυν",
+     null
+    ],
+    [
+     "συντριβ",
+     null
+    ]
+   ],
+   "Philadelphia|Galatians": [
+    [
+     "στυλ",
+     null
+    ]
+   ],
+   "Philadelphia|Thessalonians": [
+    [
+     "φιλαδελφ",
+     null
+    ]
+   ],
+   "Philadelphia|Romans": [
+    [
+     "φιλαδελφ",
+     null
+    ]
+   ],
+   "Laodicea|Corinthians": [
+    [
+     "ελεε",
+     null
+    ],
+    [
+     "οφελ",
+     null
+    ]
+   ],
+   "Laodicea|Colossians": [
+    [
+     "λαοδικ",
+     null
+    ]
+   ],
+   "Laodicea|Galatians": [
+    [
+     "οφελ",
+     null
+    ]
+   ],
+   "Laodicea|Romans": [
+    [
+     "ταλαιπωρ",
+     null
+    ]
+   ]
+  }
+ },
+ "S1": false,
+ "S2": false,
+ "S3": false,
+ "S4": true
+}
