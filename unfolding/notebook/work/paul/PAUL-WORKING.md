@@ -1,15 +1,15 @@
 # Erasing the Reader: How to Write Paul from Revelation — working file
 
-v0.19, 2 December 2026 (v0.1 at 22:48: the letter form, P2–P4; v0.2 at 23:07, "both a the feed and steps mapping the skeleton of paul": the spine by vocabulary, P5; v0.3 at 23:16, Thessalonians against Revelation whole, P6; v0.4 at 23:25, Galatians 1:1–12, P7; v0.5 at 23:29, "lets run it": Galatians against Revelation whole, P8, and the operations so far, P9; v0.6 at 23:37, the citation reviewed and the catholic letters as intermediaries, P10; v0.7 at 23:45, Galatians whole, P11; v0.8 at 00:28, "lets fix those instrument defects and run triangles": the instrument repaired and the triangles, P12; v0.9 at 00:55, "lets seal the transforms and proceed": the joint transforms sealed, P13; v0.10 at 01:06, "i kinda want to elevate it to the title and frame of how to write Paul": the title, and the frame, PF; v0.11 at 01:16, "a provisional outline of all the pauline letters, with the joins & seams & tests": the outline, its sealed arcs and seams, P14 and OUTLINE-PAUL.md; v0.12 at 01:24, "we need to check other sources first… and we need a map of operations performed across loci and relations": every extant source against Galatians, and the map, P15 and OPS-MAP.md; v0.13 at 01:36, "a reading pass of galatians across revelation, looking for relations and transform that escape the instrument": P16; v0.14 at 06:50, "lets proceed": the received form of Galatians, SCHEMA against Colossians, and the generation, pass 1, P17 and GALATIANS-GENERATION.md; v0.15 at 07:01, "proceed": the generation, pass 2, P18; v0.16 at 08:10, "lets continue": the generation, pass 3, and the letter whole, P19; v0.17 at 09:13, two reviews of the generation checked and taken in, P20; v0.18 at 09:22, "lets run those tests": the ancestral-field test and the grading, by instrument, P21; v0.19 at 09:34, "if revelation supplies an organization sequence and relationality of verses not supplied by the septuagint", with the reruns, P22). A working file on revelationfirst.com, beside The Unfolding Map. Nothing here is deposited. Every Greek locus below is read from the seated texts (Nestle 1904, Swete, Philo, Josephus, as seated in the archive's originals library); items from memory are marked as such.
+v0.20, 2 December 2026 (v0.1 at 22:48: the letter form, P2–P4; v0.2 at 23:07, "both a the feed and steps mapping the skeleton of paul": the spine by vocabulary, P5; v0.3 at 23:16, Thessalonians against Revelation whole, P6; v0.4 at 23:25, Galatians 1:1–12, P7; v0.5 at 23:29, "lets run it": Galatians against Revelation whole, P8, and the operations so far, P9; v0.6 at 23:37, the citation reviewed and the catholic letters as intermediaries, P10; v0.7 at 23:45, Galatians whole, P11; v0.8 at 00:28, "lets fix those instrument defects and run triangles": the instrument repaired and the triangles, P12; v0.9 at 00:55, "lets seal the transforms and proceed": the joint transforms sealed, P13; v0.10 at 01:06, "i kinda want to elevate it to the title and frame of how to write Paul": the title, and the frame, PF; v0.11 at 01:16, "a provisional outline of all the pauline letters, with the joins & seams & tests": the outline, its sealed arcs and seams, P14 and OUTLINE-PAUL.md; v0.12 at 01:24, "we need to check other sources first… and we need a map of operations performed across loci and relations": every extant source against Galatians, and the map, P15 and OPS-MAP.md; v0.13 at 01:36, "a reading pass of galatians across revelation, looking for relations and transform that escape the instrument": P16; v0.14 at 06:50, "lets proceed": the received form of Galatians, SCHEMA against Colossians, and the generation, pass 1, P17 and GALATIANS-GENERATION.md; v0.15 at 07:01, "proceed": the generation, pass 2, P18; v0.16 at 08:10, "lets continue": the generation, pass 3, and the letter whole, P19; v0.17 at 09:13, two reviews of the generation checked and taken in, P20; v0.18 at 09:22, "lets run those tests": the ancestral-field test and the grading, by instrument, P21; v0.19 at 09:34, "if revelation supplies an organization sequence and relationality of verses not supplied by the septuagint", with the reruns, P22; v0.20 at 10:12, "lets begin": the epistolary reception corpus, first draw, and the received reading of 1:12 read from it, P23). A working file on revelationfirst.com, beside The Unfolding Map. Nothing here is deposited. Every Greek locus below is read from the seated texts (Nestle 1904, Swete, Philo, Josephus, as seated in the archive's originals library); items from memory are marked as such.
 
 ## PF. The frame: erasing the reader
 
 PF.1. The author, 2 December, 00:53: "the deepest and most effective form of provenance erasure the erasure of the capacity for meaning in the reader. that citation is right there. provenance declared - the apparatus erased the capacity of the reader to read it." At 00:55 he gave the title, "Erasing the Reader". At 01:06: "i kinda want to elevate it to the title and frame of how to write Paul."
 
-PF.2. **The received reading of Gal 1:12, in full** (from memory; to be checked against the commentaries before it is used anywhere).
+PF.2. **The received reading of Gal 1:12, in full** (from memory; to be checked against the commentaries before it is used anywhere; checked at its origin in six readers at P23).
 - Paul says he did not receive his gospel from a human being and was not taught it, "ἀλλὰ δι' ἀποκαλύψεως Ἰησοῦ Χριστοῦ".
 - The phrase names an experience: the revealing of Christ to Paul. Gal 1:15–16 says when it happened ("when it pleased God… to reveal his Son in me"), and Acts 9, 22 and 26 narrate it on the road to Damascus.
-- The question the reading puts to the phrase is the genitive: subjective (Christ revealing) or objective (Christ revealed). The commentaries divide on it, and it has been argued for as long as the letter has been commented on.
+- The question the reading puts to the phrase is the genitive: subjective (Christ revealing) or objective (Christ revealed). The modern commentaries divide on it. *Corrected at v0.20 (P23.2):* it has not been argued for as long as the letter has been commented on. The six readers of the fourth and fifth centuries read, all of them, Christ as the one revealing, and none asks the question. Where it first arises is owed (P23.5).
 - On this reading the phrase cannot name a book. Revelation is dated after Paul, so there is no book there for the phrase to name.
 
 PF.3. **What the phrase is.** Rev 1:1 opens Ἀποκάλυψις Ἰησοῦ Χριστοῦ. Gal 1:12 has δι' ἀποκαλύψεως Ἰησοῦ Χριστοῦ: the same three words, in the same order, in the case the preposition requires (P7, P10.1). Paul names the source of his gospel by the title of a book bound in the same volume as his letter. The letter has already run Revelation's opening at 1:3–5 before it names it at 1:12 (P7.4). It is a citation, and not even a subtle one (the author, 1 December, 23:25).
@@ -1490,3 +1490,62 @@ P22.6. **The operation, preserved.** The author at 09:46: "the recovery must car
 - rel.py read MACULA from a temporary folder (/tmp) instead of the seated copy in the Alexanarch corpora, though the bytes are the same (MANIFEST c7cf33b8…).
 
 The scripts now find the corpora by the tree's own paths.py, as the Matthew working tree does (RUN.md 1.2). After the repair anc.py was rerun, and anc.json reproduces byte for byte. seq.py was run before the repair. This folder is not yet in RUN.md's run order: owed.
+
+## P23. The received reading of 1:12, read from the commentaries
+
+P23.0. The author, 10:09: "i think we probably need to gather and seat an epistolary reception & commentary ea-corpora". At 10:12: "lets begin". The first draw is assembled as EA-CORPORA-45, six seats, not seated and not deposited (alexanarch, rebuild/corpora/ea-corpora-45/). The texts are the Internet Archive's text layers. Quotations below are from those layers, with the OCR's errors silently normalized only where the word is certain. The line is the seat's text line. The translations are this file's.
+
+P23.1. **Six readers at 1:12, in their own words.**
+
+1. **Chrysostom**, *In Gal.* (PG 61:614; 45/01, line 86372):
+   - "Ὅρα πῶς ἄνω καὶ κάτω τοῦτο διισχυρίζεται, ὅτι τοῦ Χριστοῦ γέγονε μαθητής, οὐκ ἀνθρώπου μεσιτεύοντος, ἀλλ' αὐτοῦ δι' ἑαυτοῦ καταξιώσαντος ἀποκαλύψαι τὴν γνῶσιν αὐτῷ πᾶσαν." See how he insists on this above and below: that he became Christ's disciple not with a human as mediator, but Christ himself, through himself, deigning to reveal to him the whole knowledge.
+   - The proof is the conversion: "εἰ μὴ Θεὸς ἦν ὁ ἐκκαλύπτων, οὕτως ἀθρόαν ἔσχον μεταβολήν;" Had it not been God revealing, would I have had so sudden a change?
+   - The cause: "θείας τυχὼν ὄψεως καὶ διδασκαλίας", having met with a divine sight and teaching.
+   - The point: "μὴ διὰ μέσου τινός", not through any intermediary.
+2. **Theodoret**, *Interpretatio* (PG 82; 45/02, line 35276): "Ἄγαν σοφῶς τὸ δι' ἀποκαλύψεως τέθεικεν. Ἀναληφθεὶς γὰρ ἦν ὁ Δεσπότης Χριστός, καὶ οὐκέτι ὁμοίως ἅπασιν ἑωρᾶτο· αὐτῷ δὲ κατὰ τὴν ὁδὸν ἀπεκαλύφθη." Very wisely he set "through revelation": for the Master Christ had been taken up, and was no longer seen by all alike; but to him he was revealed on the road.
+3. **Theodore of Mopsuestia** (Swete I; 45/06, line 7313): "a Christo didicit solo illa… per illam reuelationem quae de caelo facta est ad eum; quando se ei manifestans…" He learned these things from Christ alone, through that revelation which was made to him from heaven, when he showed himself to him.
+4. **Marius Victorinus** (PL 8; 45/04, line 97273): "Plus autem fidei habet quod revelatum dixit, quam si doceatur. Etenim homines docent… revelatio autem, ipsarum rerum visio est." That he said "revealed" carries more faith than if he were taught: humans teach, and assert by reasons; revelation is the vision of the things themselves.
+5. **Ambrosiaster** (PL 17; 45/05, line 19974): "a Dei Filio dicit se didicisse per revelationem, cum iam post resurrectionem esset in coelis." He says he learned from the Son of God by revelation, when he was already, after the resurrection, in the heavens.
+6. **Jerome**, *In Gal.* I (PL 26:386–388; 45/03, lines 25725–25852):
+   - The phrase is a proof against Ebion and Photinus. If Paul's gospel is not from a human, "non est utique homo Jesus Christus, qui Paulo Evangelium revelavit. Quod si non est homo, consequenter Deus est." Jesus Christ, who revealed the gospel to Paul, is surely not a human; so he is God.
+   - On the word itself (line 25806): "Verbum quoque ipsum ἀποκαλύψεως, id est, revelationis, proprie Scripturarum est, et a nullo sapientum saeculi apud Graecos usurpatum." The word itself, ἀποκάλυψις, is properly the Scriptures' own, and used by none of the world's wise among the Greeks. The Seventy coined it, "nova novis rebus verba fingentes", new words for new things. It sounds "when something covered and veiled is shown, the covering taken off". Jerome gives Moses' veil and the curtain before the ark.
+   - Then the event (line 25852): "Porro, revelationem illam significat, cum Damascum vadens, in itinere Christi vocem meruit audire." He signifies that revelation, when, going to Damascus, he was found worthy on the road to hear Christ's voice.
+
+P23.2. **What the six share.**
+- **The phrase names an event,** given at the place Acts gives it: the road (Theodoret, Jerome), heaven (Theodore, Ambrosiaster), the sight (Chrysostom, Victorinus).
+- **Christ is the revealer.** None asks which genitive the phrase is. Every reader reads Ἰησοῦ Χριστοῦ as the one who reveals. The question of the genitive (P23.5) is not in the received reading of the fourth and fifth centuries.
+- **The reading's operative word is "without a medium."** Chrysostom's "οὐκ ἀνθρώπου μεσιτεύοντος… μὴ διὰ μέσου τινός" turns the letter's "not from a human" (παρὰ ἀνθρώπου) into "not through any intermediary".
+
+  Revelation's first verse, the verse whose first three words Galatians cites, is a chain of mediators: God gives to Jesus Christ, who shows by his angel to his servant John. There is no human in the chain before the one who writes. "Not from a human" is true of Rev 1:1 word for word. "Not through any intermediary" excludes it.
+
+  The received reading keeps the letter's words and changes the condition they state. It is the condition under which the citation could be recognized.
+- **No reader takes the three words as naming a book.**
+
+P23.3. **The book at the place, in the apparatus.**
+- Jerome's comment on 1:12 is about the word. He holds it to be Scripture's own, and coined. He reads its sense as unveiling, and then assigns the phrase to the road.
+- At that note the editor's apparatus (Vallarsi's, as Migne reprints it; PL 26, the foot of col. 387; 45/03, lines 25823 and 25882) refers the reader to his own notes on *De viris illustribus* 9, on John, and names the book:
+  > Joanne tradit Hieronymus eum in Pathmos insulam relegatum scripsisse Apocalypsin… Scilicet, eam Joannis revelationem, sive scriptionem ita laudati Patres de nomine Apocalypsin appellarunt.
+
+  Of John, Jerome records that, banished to the island of Patmos, he wrote the Apocalypse… That is, the Fathers named John's revelation, or writing, "Apocalypse" by this name.
+- **What happens at this locus, by function:**
+  - the book Ἀποκάλυψις Ἰησοῦ Χριστοῦ stands in the apparatus at Gal 1:12, as a note on a word;
+  - the commentary above it reads the phrase as the Damascus road;
+  - word and book are held a column apart, and the phrase is given to the event.
+
+  This is PF.4's foreclosure at the level of the page, in the edition through which Jerome has been read since Vallarsi's (Verona, 1734–1742), as Migne reprints it. It needs no emendation, no suppression and no intention. The editor saw that the word was the book's name, and the reading of the phrase went elsewhere.
+
+P23.4. **Two more readers, read with this draw.**
+- **Cyril of Alexandria** (a fragment headed for him, at 1 Cor 15:3 in Cramer's catena, vol. V; Archive, catengrcorumpat01cramgoog, not yet seated) quotes 1:12 and draws the consequence: "εἴπερ οὖν ἐστι θεοδίδακτος ὁ παραδιδούς…" If, then, the one handing down is God-taught… The phrase becomes a title of the apostle: θεοδίδακτος.
+- **Erasmus**, *Annotationes* 1535, on Gal 1:12 (34/09, line 53426):
+  - he glosses "didici" as "non doctus sum, sed afflatus", not taught but inspired;
+  - he reports Jerome's note on the word: "Hieronymus negat usquam apud ethnicos scriptores inveniri", and the coinage by the Seventy.
+
+  The word's provenance is carried from Jerome to Erasmus; the phrase's is not.
+
+P23.5. **What the draw shows and what it leaves.**
+- PF.2's received reading, written from memory, is confirmed in its form (event, vision, the road) at its origin. It is sharpened at one point, Chrysostom's "without a medium". That point is the condition the citation needed.
+- Not yet read:
+  - **where the genitive question first appears.** Erasmus does not raise it. The reformation and nineteenth-century commentaries are owed: Luther 1535, Calvin, Bengel, Ellicott, Lightfoot, Burton (ICC 1921), Meyer, Zahn, Lietzmann. They are the next draw.
+  - **Cramer vol. VI**, the Galatians catena. Its Greek is not in any Archive text layer and is owed by OCR from the page images.
+  - **Augustine, Pelagius, Oecumenius and Theophylact**, not found on the Archive under the identifiers tried.
+- The paper's claim (PF.4, the apparatus erasing the reader's capacity) now has its first instance in the record: P23.3. It is to be stated as it stands there, by function.
