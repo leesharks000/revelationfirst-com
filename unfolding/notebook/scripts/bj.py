@@ -1,5 +1,5 @@
 import re,glob,json,collections,unicodedata as U
-C='/home/claude/repos/alexanarch/data/corpora/'
+import sys as _s,pathlib as _p; _s.path.insert(0,str(_p.Path(__file__).resolve().parents[1]/'work')); import paths; C=paths.CORPORA+'/'
 def norm(t):
     t=U.normalize('NFD',t); return ''.join(c for c in t if not U.combining(c)).lower().replace('ς','σ')
 def load(f):

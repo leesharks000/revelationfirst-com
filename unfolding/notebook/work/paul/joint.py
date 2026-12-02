@@ -6,10 +6,12 @@ SEAL = hashlib.sha256((H / "DESIGN-JOINT.sealed.md").read_bytes()).hexdigest()
 assert SEAL.startswith("5e2d117c7b5e4356"), SEAL
 sys.path.insert(0, str(H.parents[1] / "scripts"))
 from rel import *
+sys.path.insert(0, str(H.parent)); import paths   # the corpora, by work/paths.py (RUN.md 1.2)
+
 def ng(s):
     s = unicodedata.normalize("NFD", s); s = "".join(c for c in s if not unicodedata.combining(c)).lower(); return s.replace("ς", "σ")
 LXX = {}
-for p in glob.glob("/home/claude/repos/alexanarch/data/corpora/lxx-swete/text/*.txt"):
+for p in glob.glob(paths.CORPORA + "/lxx-swete/text/*.txt"):
     for line in open(p, encoding="utf-8"):
         if "\t" in line:
             r, t = line.rstrip("\n").split("\t", 1); LXX[r] = ng(t.split("  ")[0])

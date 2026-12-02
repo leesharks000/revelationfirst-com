@@ -4,7 +4,8 @@ import sys, json, glob, pathlib
 H = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(H.parents[1] / "scripts"))
 from rel import V
-C = pathlib.Path("/home/claude/repos/alexanarch/data/corpora")
+sys.path.insert(0, str(H.parent)); import paths   # the corpora, by work/paths.py (RUN.md 1.2)
+C = pathlib.Path(paths.CORPORA)
 NT = {}
 for p in glob.glob(str(C / "gnt-nestle1904/text/*.txt")):
     for line in open(p, encoding="utf-8"):

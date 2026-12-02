@@ -4,7 +4,8 @@ import sys, re, json, glob, pathlib, unicodedata
 H = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(H.parents[1] / "scripts"))
 from rel import V
-C = pathlib.Path("/home/claude/repos/alexanarch/data/corpora")
+sys.path.insert(0, str(H.parent)); import paths   # the corpora, by work/paths.py (RUN.md 1.2)
+C = pathlib.Path(paths.CORPORA)
 def ng(s):
     s = unicodedata.normalize("NFD", s); s = "".join(c for c in s if not unicodedata.combining(c)).lower(); return s.replace("ς", "σ")
 NT = {}; LXX = {}

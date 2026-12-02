@@ -1,5 +1,5 @@
 import re,glob,unicodedata as U
-C='/home/claude/repos/alexanarch/data/corpora/'
+import sys as _s,pathlib as _p; _s.path.insert(0,str(_p.Path(__file__).resolve().parents[1]/'work')); import paths; C=paths.CORPORA+'/'
 G2C=dict(zip('αβγδεζηθικλμνξοπρστυφχψω','ⲁⲃⲅⲇⲉⲍⲏⲑⲓⲕⲗⲙⲛⲝⲟⲡⲣⲥⲧⲩⲫⲭⲯⲱ'))
 def cn(s):
     s=U.normalize('NFD',s); return ''.join(c for c in s if not U.combining(c) and c not in '⳿·[]()<>{}.,:;')

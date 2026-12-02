@@ -7,8 +7,9 @@ assert SEAL.startswith("e718a273bb9f0a9b"), SEAL
 H = pathlib.Path(__file__).resolve().parent
 SEAL = hashlib.sha256((H / "DESIGN-GALSRC2.sealed.md").read_bytes()).hexdigest()
 assert SEAL.startswith("84a9fd08843d5fbd"), SEAL
-C = "/home/claude/repos/alexanarch/data/corpora/"
-UM = pathlib.Path("/home/claude/repos/alexanarch/rebuild/unfolding-map")
+sys.path.insert(0, str(H.parent)); import paths   # the corpora, by work/paths.py (RUN.md 1.2)
+C = paths.CORPORA + "/"
+UM = paths.UM
 sys.path.insert(0, str(UM / "dss")); from bridge import gnorm, gfeats, hcons, GSTOP
 PRE = ["συν", "συμ", "συγ", "συλ", "απο", "αφ", "επι", "εφ", "κατα", "καθ", "κατ", "ανα", "δια", "εκ", "εξ", "εισ", "εν", "εμ", "περι",
        "προσ", "προ", "υπο", "υφ", "υπερ", "παρα", "παρ", "μετα", "μεθ", "μετ", "αντι", "ανθ"]

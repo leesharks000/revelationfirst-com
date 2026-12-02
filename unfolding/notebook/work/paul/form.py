@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """The letter form against Revelation's frame and letters (DESIGN-FORM.sealed.md, sha256 a1407a54…). Output: form.json."""
-import re, json, hashlib, pathlib, unicodedata, glob, csv, collections
+import sys, re, json, hashlib, pathlib, unicodedata, glob, csv, collections
 H = pathlib.Path(__file__).resolve().parent
 assert hashlib.sha256((H / "DESIGN-FORM.sealed.md").read_bytes()).hexdigest().startswith("a1407a5447cf6370")
-C = pathlib.Path("/home/claude/repos/alexanarch/data/corpora")
+sys.path.insert(0, str(H.parent)); import paths   # the corpora, by work/paths.py (RUN.md 1.2)
+C = pathlib.Path(paths.CORPORA)
 def ng(s):
     s = unicodedata.normalize("NFD", s); s = "".join(c for c in s if not unicodedata.combining(c)).lower()
     return s.replace("ς", "σ").replace("ϑ", "θ").replace("ʼ", "'").replace("’", "'")
@@ -55,7 +56,7 @@ T4 = r"πρωτοτοκοσ (εκ )?των νεκρων"
 n = ntfind(T4); o = outside(T4)
 R["F4"] = {"nt": n, "outside": o, "P4a": n == {"Rev": ["Rev 1:5"], "Col": ["Col 1:18"]}, "P4b": not (o["LXX"] or o["Philo"] or o["Josephus"])}
 # F5 lemmas (MACULA)
-TSV = "/tmp/fetch/macula/macula-greek/Nestle1904/tsv/macula-greek-Nestle1904.tsv"
+import os; TSV = os.environ.get("MACULA_TSV") or os.path.join(paths.CORPORA, "macula-greek-nestle1904", "original", "macula-greek-Nestle1904.tsv")  # the seated copy (MANIFEST c7cf33b8…)
 SIX = {"εργον", "κοποσ", "υπομονη", "αγαπη", "πιστισ", "διακονια"}
 V = collections.defaultdict(set)
 for r in csv.DictReader(open(TSV, encoding="utf-8"), delimiter="\t"):

@@ -1,7 +1,8 @@
 # Relation lemmas: three levels above the lemma. KIN (one derivational family), FIELD (one Louw-Nida subdomain), OPP (opposed families).
 # Data: MACULA Greek, Nestle 1904 (Clear-Bible/macula-greek, CC BY 4.0, (c) Biblica): lemma, class, Louw-Nida codes per word.
 import csv,re,collections,unicodedata as U,itertools
-TSV='/tmp/fetch/macula/macula-greek/Nestle1904/tsv/macula-greek-Nestle1904.tsv'
+import os,sys,pathlib; sys.path.insert(0,str(pathlib.Path(__file__).resolve().parents[1]/'work')); import paths   # the corpora, by work/paths.py
+TSV = os.environ.get("MACULA_TSV") or os.path.join(paths.CORPORA, "macula-greek-nestle1904", "original", "macula-greek-Nestle1904.tsv")  # the seated copy (MANIFEST c7cf33b8…)
 def norm(t):
     t=U.normalize('NFD',t); return ''.join(c for c in t if not U.combining(c)).lower().replace('ς','σ')
 BK={'MAT':'MT','MRK':'MR','LUK':'LU','JHN':'JOH','ACT':'AC','ROM':'RO','1CO':'1CO','2CO':'2CO','GAL':'GA','EPH':'EPH','PHP':'PHP','COL':'COL','1TH':'1TH','2TH':'2TH','1TI':'1TI','2TI':'2TI','TIT':'TIT','PHM':'PHM','HEB':'HEB','JAS':'JAS','1PE':'1PE','2PE':'2PE','1JN':'1JO','2JN':'2JO','3JN':'3JO','JUD':'JUDE','REV':'RE'}

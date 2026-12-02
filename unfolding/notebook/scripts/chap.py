@@ -1,7 +1,7 @@
 # checker for chapter batches: New Testament (lemma and family), Septuagint (stems), Josephus (named words)
 import re,json,glob,collections,unicodedata as U
 from rel import *
-C='/home/claude/repos/alexanarch/data/corpora/'
+import sys as _s,pathlib as _p; _s.path.insert(0,str(_p.Path(__file__).resolve().parents[1]/'work')); import paths; C=paths.CORPORA+'/'
 def gn(t):
     t=U.normalize('NFD',t); return ''.join(c for c in t if not U.combining(c)).lower().replace('ς','σ')
 def load(f): return [(l.split('\t',1)[0],gn(l.rstrip('\n').split('\t',1)[1])) for l in open(f,encoding='utf-8') if '\t' in l]
