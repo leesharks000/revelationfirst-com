@@ -1,6 +1,6 @@
 # How to Write Paul from Revelation — working file
 
-v0.6, 1 December 2026 (v0.1 at 22:48: the letter form, P2–P4; v0.2 at 23:07, "both a the feed and steps mapping the skeleton of paul": the spine by vocabulary, P5; v0.3 at 23:16, Thessalonians against Revelation whole, P6; v0.4 at 23:25, Galatians 1:1–12, P7; v0.5 at 23:29, "lets run it": Galatians against Revelation whole, P8, and the operations so far, P9; v0.6 at 23:37, the citation reviewed and the catholic letters as intermediaries, P10). A working file on revelationfirst.com, beside The Unfolding Map. Nothing here is deposited. Every Greek locus below is read from the seated texts (Nestle 1904, Swete, Philo, Josephus, as seated in the archive's originals library); items from memory are marked as such.
+v0.7, 1 December 2026 (v0.1 at 22:48: the letter form, P2–P4; v0.2 at 23:07, "both a the feed and steps mapping the skeleton of paul": the spine by vocabulary, P5; v0.3 at 23:16, Thessalonians against Revelation whole, P6; v0.4 at 23:25, Galatians 1:1–12, P7; v0.5 at 23:29, "lets run it": Galatians against Revelation whole, P8, and the operations so far, P9; v0.6 at 23:37, the citation reviewed and the catholic letters as intermediaries, P10; v0.7 at 23:45, Galatians whole, P11). A working file on revelationfirst.com, beside The Unfolding Map. Nothing here is deposited. Every Greek locus below is read from the seated texts (Nestle 1904, Swete, Philo, Josephus, as seated in the archive's originals library); items from memory are marked as such.
 
 ## P0. The question
 
@@ -475,3 +475,104 @@ P10.7. Owed:
 - the A8 and A14 triangles sealed as joint transforms, with the other places where Peter and Paul agree against Revelation searched for first;
 - the same triangulation with James for Romans (Rom 2:13 hearers and doers, Rom 5:3–5 the chain of trial, against Jas 1:2–4, 1:22 and Smyrna);
 - the instrument's family rule fixed for verb and noun of one root (μακροθυμέω/μακροθυμία), and the window tie rule fixed, before any of it is sealed again.
+
+## P11. Galatians whole: how it treats Revelation as a source
+
+P11.1. The author, 23:45: "lets proceed... so how is the rest of galatians working with rev? id like to understand how it treats it as a whole source." The letter was read through in order against Revelation whole. Verse texts and lemma distributions are in `gal_whole.py`, output `gal_whole.json`. Nothing here is sealed; it is the reading that later counts will be built from.
+
+P11.2. **The letter in order.** Each place gives the Revelation matter, the operation (P9), and the Septuagint where the letter takes its words from it.
+
+| Galatians | What stands there | Revelation | Operation | Septuagint words |
+|---|---|---|---|---|
+| 1:1 | apostle "not from men nor through a man" | 1:1, the chain God → Jesus Christ → angel → servant | SPEAKER | |
+| 1:3–5 | greeting, the deed for sins, God and Father, doxology | 1:4–6 | FRAME, RUN | 4 Macc 18:24 |
+| 1:6 | "I marvel that you are so quickly turning" | the rebuke slot (Ephesus 2:4–5) | SPEAKER | |
+| 1:8–9 | an angel from heaven; a curse, twice, on whoever alters the gospel | 22:16–19 | TRANSFER | |
+| 1:11–12 | the gospel received "δι' ἀποκαλύψεως Ἰησοῦ Χριστοῦ" | 1:1, the title | CITE | |
+| 1:13 | "I persecuted (ἐδίωκον) the church" | 12:13, the dragon persecuted the woman: διώκω's one place in Revelation | POSITION (the sender in the dragon's place) | |
+| 1:15–16 | set apart "from my mother's belly (κοιλίας)", the Son revealed in me, "that I might preach him among the nations (ἔθνεσιν)" | 10:9–11: the seer takes the book from the angel and eats it; it is bitter in his belly (κοιλία); "you must prophesy again over many peoples and nations (ἔθνεσιν)". With 12:2–5, the woman's womb and the son | TURN (the seer's commission said as the sender's own) | |
+| 1:17 | "I went away into Arabia" | 12:6: after the son is caught up, the woman flees into the wilderness. Gal 4:25 makes Arabia the place of Sinai and Hagar. Ἀραβία stands at Gal 1:17 and 4:25 only | POSITION | |
+| 2:4 | "false brothers (ψευδαδέλφους) brought in to spy" | 2:2, those who call themselves apostles and are not, found false (ψευδεῖς) | SPEAKER | |
+| 2:6 | "those of repute added (προσανέθεντο) nothing to me" | 2:24, "I lay on you no other burden" (Thyatira); the same shape as Acts 15:28's "no greater burden". With "God shows no partiality" (1 Pet 1:17, the A7 triangle of P10) | TRANSFER | |
+| 2:9 | James, Cephas, John, "pillars" | 3:12, Philadelphia's pillar | POSITION | |
+| 2:10 | "remember the poor" | 2:9 and 3:17 (Smyrna's poverty, Laodicea's "you are poor") | | |
+| 2:12 | Cephas "ate with" the nations and then withdrew | 2:14, 2:20, eating at idols' tables (Pergamum, Thyatira) | INVERT (Revelation forbids a table; Galatians rebukes leaving one) | |
+| 2:15, 6:16 | "we, Jews by nature"; "the Israel of God" | 3:9, those who say they are Jews and are not (Philadelphia) | | |
+| 2:20 | "the Son of God who loved me and gave himself for me" | 1:5, "to him who loves us and loosed us from our sins" | SPLIT. Rev 1:5 is used twice: "gave himself for our sins" at 1:4 drops "loves us", and 2:20 takes it back. ἀγαπάω with the giving of self: Gal 2:20, Eph 5:2, 5:25 | |
+| 3:1 | Jesus Christ "publicly portrayed (προεγράφη) as crucified" before their eyes | 11:8, "where also their Lord was crucified (ἐσταυρώθη)": σταυρόω's one place in Revelation | | |
+| 3:6–14 | Abraham, faith, the blessing of the nations; the curse of the law; the tree | 22:2–3, the tree, the nations, no more curse (P8.4) | INVERT, WORDS | Gen 15:6, 12:3, Deut 27:26, Hab 2:4, Lev 18:5, Deut 21:23 |
+| 3:15 | a ratified covenant: "no one annuls it or adds to it (ἐπιδιατάσσεται)" | 22:18–19, nothing added, nothing taken away; with 11:19, the ark of the covenant, διαθήκη's one place in Revelation | TRANSFER (the rule on the book said of the covenant) | |
+| 3:16, 3:19, 3:29 | "to your seed, who is Christ"; "if you are Christ's, you are Abraham's seed, heirs" | 12:17, "the rest of her seed (σπέρματος)": σπέρμα's one place in Revelation. The woman's son (12:5) and the rest of her seed (12:17) are the one and the many | SPLIT (Revelation's seed into the one and those in him) | Gen 22:18 |
+| 3:19 | the law "ordained through angels by the hand of a mediator" | 1:1, the book signified through his angel | INVERT (the law through angels, against the gospel through ἀποκάλυψις, 1:12) | |
+| 3:28 | neither Jew nor Greek, slave nor free, male (ἄρσεν) nor female | 13:16 (small and great, rich and poor, free and slave); 12:5, 12:13, the male child | INVERT | |
+| 4:4–6 | "God sent forth his Son, born of a woman (γενόμενον ἐκ γυναικός)… the Spirit of his Son crying (κρᾶζον) Abba Father" | 12:1–5: the woman crying out (κράζει) in labour bears the son | TURN | |
+| 4:9–10 | enslaved again to the weak and poor elements; "you observe days and months and seasons and years" | 9:15, the angels loosed for "the hour and day and month and year" (a strict hook, `open_GA.json`); 9:20, those who did not turn from worshipping demons and idols | | |
+| 4:14 | "you received me as an angel of God (ὡς ἄγγελον Θεοῦ), as Christ Jesus" | 1:1, 22:16, the angel sent to testify to the churches; 22:8–9, John falls before the angel, who says "I am a fellow servant" | POSITION (the sender as Revelation's angel) | |
+| 4:19, 4:21–31 | in labour; two women, two sons; Jerusalem above; the wilderness; persecution; the son who will not inherit; "these things are allegorized" | 12:1–17 with 21:2, 21:7 (P8.5); and 11:8, the great city "spiritually (πνευματικῶς) called Sodom and Egypt", Jerusalem named by scripture's figures of bondage. Galatians names the present Jerusalem by Hagar and Sinai | ALLEGORIZE | Isa 54:1, Gen 21:10 |
+| 5:11 | "the stumbling block (σκάνδαλον) of the cross" | 2:14, Balaam's stumbling block | INVERT (the stumbling block that leads astray becomes the one the cross gives) | |
+| 5:12 | "Would that (ὄφελον) they would castrate themselves" | 3:15, "would that (ὄφελον) you were cold or hot" (Laodicea). ὄφελον stands four times in the New Testament: Rev 3:15, 1 Cor 4:8 (with Laodicea's "already rich, already reigning"), 2 Cor 11:1, Gal 5:12 | SPEAKER | |
+| 5:14 | the law fulfilled in one word, love your neighbour | | | Lev 19:18 |
+| 5:19–23 | the works of the flesh, those who "will not inherit"; then "the fruit (καρπός) of the Spirit" | 22:14–15: the right to the tree of life, then those outside (sorcerers, fornicators, idolaters); 22:2, the tree "yielding its fruit (καρπόν)". καρπός's one place in Revelation is 22:2. Revelation has the tree, then the excluded; Galatians has the excluded, then the fruit | EXCLUDE, INVERT (order reversed; the twelve fruits of the tree become the nine fruits of the Spirit) | |
+| 6:2, 6:5 | "bear (βαστάζετε) one another's burdens (βάρη)"; "each will bear his own load" | 2:2–3 (bear, labour; Ephesus); 2:24 (no other burden, βάρος; Thyatira). βάρος stands at Rev 2:24, Acts 15:28, Gal 6:2 and three other places | SPEAKER | |
+| 6:7–9 | "whatever one sows, that he will also reap (θερίσει)… in due season (καιρῷ ἰδίῳ) we shall reap" | 14:14–16: the one on the cloud, "send your sickle and reap (θέρισον), for the hour to reap has come"; "and the earth was reaped". θερίζω's one place in Revelation | TURN (the judgement's harvest of the earth becomes each one's harvest of what was sown) | |
+| 6:11 | "see with what large letters I have written (ἔγραψα) to you with my own hand" | the command to write (γράψον), 1:11, 1:19, and to each angel of the seven | SPEAKER (the commission carried out) | |
+| 6:14 | "the cross… through which the world (κόσμος) has been crucified to me" | 11:8, the great city where the Lord was crucified | | |
+| 6:15 | "a new creation" | 21:5, "I make all things new" | | |
+| 6:17 | "the marks (στίγματα) of Jesus in my body" | 13:16, the beast's mark; 14:1, the Lamb's name on the forehead | INVERT | |
+| 6:18 | the grace | 22:21 | FRAME | |
+
+P11.3. **How much of the letter the reading reaches.** About 68 of Galatians' 149 verses stand in a row above. This is the reading's reach, not a ledger: rows have not been sealed one by one, and some are single words. The parts not reached:
+- the narrative of the Jerusalem visit and Antioch, read only at its pillars, false brothers, burden and table;
+- the argument of 3:2–9 and 3:20–26, read only through its Septuagint citations;
+- most of 5:1–10 and 6:3–6.
+
+P11.4. **How Galatians treats Revelation as a whole source.** Five things, read.
+
+1. **It takes Revelation by arcs, not by verses.** Six arcs carry the letter:
+   - the frame and title (1:1–6, 22:16–21);
+   - the seer's commission (10:9–11);
+   - the woman, her son and her seed (12);
+   - the city where the Lord was crucified (11:8);
+   - the harvest (14:14–16);
+   - the new city with its tree, its heirs and those outside (21–22).
+
+   Of the seven letters it takes Philadelphia's promise, and single members of Ephesus, Thyatira, Pergamum and Laodicea. The thrones, seals, trumpets and bowls (4–9, 15–16), the beast (13), Babylon (17–18) and the rider (19–20) are almost absent. Only two single members are taken from them: the hour, day, month and year of 9:15, and the merism of 13:16. Those chapters are where 1–2 Thessalonians draws (P6). **The letters divide Revelation among themselves by arc.** Thessalonians takes the coming and the beast. Galatians takes the commission, the woman and the city.
+
+2. **It moves Revelation's story into the sender's life.** Galatians 1–2 is the only long stretch of narrative about Paul in his letters, and it is built from Revelation's figures:
+   - the persecutor in the dragon's verb (1:13);
+   - the call from the mother's belly, with the Son revealed for the nations, as the seer eats the book in his belly and is sent to the nations (1:15–16; Rev 10:9–11);
+   - the going into Arabia, the wilderness (1:17; Rev 12:6);
+   - the pillars (2:9);
+   - the burden laid on no one (2:6; Rev 2:24);
+   - the sender received "as an angel of God" (4:14);
+   - the sender in labour (4:19);
+   - the sender bearing marks (6:17).
+
+   This is what #1812 found Matthew doing with the vision: turning it into a life. Matthew makes the life of Jesus. Galatians makes the life of the one who received the book. The seer of Revelation and the apostle of Galatians stand in one position: received through ἀποκάλυψις Ἰησοῦ Χριστοῦ, sent to the nations, carrying writing to churches.
+
+3. **It turns the vision into genealogy and inheritance.** The question of Galatians is who are the sons, the seed, the heirs. Its answer is built from Revelation 12 and 21:
+   - the woman and the son (4:4);
+   - the son and the rest of the seed (3:16, 3:29; Rev 12:17);
+   - the free woman as the city from above (4:26);
+   - the son who inherits and the one who does not (4:30; Rev 21:7);
+   - those who do not inherit (5:21; Rev 21:8).
+
+   Abraham is the name under which this is said. The figures are Revelation's.
+
+4. **The Septuagint gives it its words and its "it is written".** Galatians cites the Septuagint at least ten times: Gen 15:6, 12:3, 22:18, 21:10; Deut 27:26, 21:23; Hab 2:4; Lev 18:5, 19:18; Isa 54:1. Each citation stands at a place where the configuration is Revelation's (P8.4, P8.5, P9 WORDS). Revelation is named once and not cited; it is received (1:12). The Septuagint is cited and not named as the source of the gospel. These are two kinds of authority. Revelation is the source of the gospel, received. Scripture is the warrant of the argument, cited.
+
+5. **Order.** The arcs run roughly forward through Revelation:
+   - 1 at the opening;
+   - 10 at 1:15–16;
+   - 12 at 1:17, again at 3:16–29, and at 4:4–31;
+   - 11:8 at 3:1 and 4:25;
+   - 21–22 at 5:19–23 and 6:15;
+   - 14 at 6:7–9;
+   - 22:21 at the close.
+
+   Revelation 12 is spread through the middle of the letter, as Revelation's own centre (the Unfolding Map 2L; the woman and the dragon at the book's middle). The harvest (14) comes after the city (21–22), the one place where the order is reversed. Read, not counted.
+
+P11.5. Owed:
+- the rows of P11.2 entered as a ledger with each row checked in the seat for rarity and Septuagint presence;
+- the arc division between Galatians and Thessalonians sealed as a prediction for Romans and Corinthians: which arcs each will take, written before they are opened;
+- the biographizing operation (P11.4, point 2) set beside #1812's handling of Matthew, as the one operation the letters and the Gospels share.
