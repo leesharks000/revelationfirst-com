@@ -1,6 +1,6 @@
 # Erasing the Reader: How to Write Paul from Revelation — working file
 
-v0.14, 2 December 2026 (v0.1 at 22:48: the letter form, P2–P4; v0.2 at 23:07, "both a the feed and steps mapping the skeleton of paul": the spine by vocabulary, P5; v0.3 at 23:16, Thessalonians against Revelation whole, P6; v0.4 at 23:25, Galatians 1:1–12, P7; v0.5 at 23:29, "lets run it": Galatians against Revelation whole, P8, and the operations so far, P9; v0.6 at 23:37, the citation reviewed and the catholic letters as intermediaries, P10; v0.7 at 23:45, Galatians whole, P11; v0.8 at 00:28, "lets fix those instrument defects and run triangles": the instrument repaired and the triangles, P12; v0.9 at 00:55, "lets seal the transforms and proceed": the joint transforms sealed, P13; v0.10 at 01:06, "i kinda want to elevate it to the title and frame of how to write Paul": the title, and the frame, PF; v0.11 at 01:16, "a provisional outline of all the pauline letters, with the joins & seams & tests": the outline, its sealed arcs and seams, P14 and OUTLINE-PAUL.md; v0.12 at 01:24, "we need to check other sources first… and we need a map of operations performed across loci and relations": every extant source against Galatians, and the map, P15 and OPS-MAP.md; v0.13 at 01:36, "a reading pass of galatians across revelation, looking for relations and transform that escape the instrument": P16; v0.14 at 06:50, "lets proceed": the received form of Galatians, SCHEMA against Colossians, and the generation, pass 1, P17 and GALATIANS-GENERATION.md). A working file on revelationfirst.com, beside The Unfolding Map. Nothing here is deposited. Every Greek locus below is read from the seated texts (Nestle 1904, Swete, Philo, Josephus, as seated in the archive's originals library); items from memory are marked as such.
+v0.15, 2 December 2026 (v0.1 at 22:48: the letter form, P2–P4; v0.2 at 23:07, "both a the feed and steps mapping the skeleton of paul": the spine by vocabulary, P5; v0.3 at 23:16, Thessalonians against Revelation whole, P6; v0.4 at 23:25, Galatians 1:1–12, P7; v0.5 at 23:29, "lets run it": Galatians against Revelation whole, P8, and the operations so far, P9; v0.6 at 23:37, the citation reviewed and the catholic letters as intermediaries, P10; v0.7 at 23:45, Galatians whole, P11; v0.8 at 00:28, "lets fix those instrument defects and run triangles": the instrument repaired and the triangles, P12; v0.9 at 00:55, "lets seal the transforms and proceed": the joint transforms sealed, P13; v0.10 at 01:06, "i kinda want to elevate it to the title and frame of how to write Paul": the title, and the frame, PF; v0.11 at 01:16, "a provisional outline of all the pauline letters, with the joins & seams & tests": the outline, its sealed arcs and seams, P14 and OUTLINE-PAUL.md; v0.12 at 01:24, "we need to check other sources first… and we need a map of operations performed across loci and relations": every extant source against Galatians, and the map, P15 and OPS-MAP.md; v0.13 at 01:36, "a reading pass of galatians across revelation, looking for relations and transform that escape the instrument": P16; v0.14 at 06:50, "lets proceed": the received form of Galatians, SCHEMA against Colossians, and the generation, pass 1, P17 and GALATIANS-GENERATION.md; v0.15 at 07:01, "proceed": the generation, pass 2, P18). A working file on revelationfirst.com, beside The Unfolding Map. Nothing here is deposited. Every Greek locus below is read from the seated texts (Nestle 1904, Swete, Philo, Josephus, as seated in the archive's originals library); items from memory are marked as such.
 
 ## PF. The frame: erasing the reader
 
@@ -1134,3 +1134,46 @@ P17.5. Owed:
 - **The Septuagint fields of P17.3** set into OPS-MAP as relations of their own kind: a field shared, the part taken by each.
 - **Deut 12:32–13:5** read whole, with Deut 4:2, against Rev 22:18–19 and Gal 1:8–9, closing the owed curse configuration (P11).
 - **Isa 49** read whole against Revelation (7:16–17; 12; the servant's call), and against Galatians' later use, 4:11.
+
+## P18. The generation, pass 2 (Galatians 3–4)
+
+P18.0. The author, 07:01: "proceed". The forecast was sealed before the pass: `DESIGN-GEN2.sealed.md`, sha256 5a0f0ee4…. The definitions are pass 1's. GALATIANS-GENERATION.md is now v0.2. It covers Gal 3:1–4:31, the probatio in Betz's division, 60 verses.
+
+P18.1. **As it fell.**
+- **F1 held:** residue 2 of 60 (4:13, the weakness in which the gospel was first preached; 4:20, the wish to be present).
+- **F2 held:** Revelation named at 57; not at 3:20, 4:13, 4:20.
+- **F3 held:** Septuagint named at 15, with two shared fields (P18.2).
+- **F4 held:** 1, at 4:27 (Philo and 4Q265).
+- **F5 held:** 45 of 60 sourced.
+- **Standing:** sourced 45, candidate 13, residue 2.
+
+The forecast is the reader's, of the reader's own pass.
+
+P18.2. **What pass 2 found.**
+- **Isaiah's labour, a part to each.** Rev 12:2, κράζει ὠδίνουσα καὶ βασανιζομένη τεκεῖν, is LXX Isa 26:17: ὡς ἡ ὠδίνουσα ἐγγίζει τεκεῖν, ἐπὶ τῇ ὠδῖνι αὐτῆς ἐκέκραξεν. Revelation takes the woman crying out in labour. Galatians cites the woman who did not labour (Isa 54:1, ἡ οὐκ ὠδίνουσα, at 4:27). It gives the crying out to the Spirit in the heart (4:6, κρᾶζον) and the labour to the sender (4:19, ὠδίνω). One Septuagint field: Revelation keeps its figure whole, and Galatians divides it among the barren mother, the Spirit and the apostle.
+- **The curses written in the book** (3:10; P16.4, item 11) are the second shared field.
+- **One line of Revelation said as two Septuagint verses.** Rev 22:11: ὁ δίκαιος δικαιοσύνην ποιησάτω ἔτι, the righteous one *doing* righteousness. Galatians divides the righteous one from the doing: Hab 2:4, the righteous by faith shall live (3:11), against Lev 18:5, the one who does them shall live (3:12). This is DIVIDE, worked through two citations.
+- **Hab 2:4 already enacted.** The verse cited at 3:11 opens, in the Septuagint, ἐὰν ὑποστείληται, "if he shrinks back". That is the verb of Cephas's withdrawal at 2:12, ὑπέστελλεν. The narratio has enacted the first clause of the verse the probatio cites.
+- **The allegory's marker.** Rev 11:8: ἥτις καλεῖται πνευματικῶς Σόδομα καὶ Αἴγυπτος. It is Revelation's one marker that a place is to be read figurally, at the city where the Lord was crucified. Gal 4:24: ἅτινά ἐστιν ἀλληγορούμενα. It is the same act, named at the same place in the figure (the earthly city, 4:25).
+- **The door no one shuts.** Rev 3:7–8 (Philadelphia): ὁ ἀνοίγων καὶ οὐδεὶς κλείσει… θύραν ἠνεῳγμένην, ἣν οὐδεὶς δύναται κλεῖσαι. Gal 4:17: "they want to shut you out (ἐκκλεῖσαι)". It is joined with Laodicea's zeal in the same verse.
+- **Two seat findings:**
+  - **Deut 21:22–23 is missing from the Swete seat.** 21:21 runs to 22:1, which is why P15's calibration could not find the citation at Gal 3:13.
+  - **Swete's Exod 12:40 reads 435 years** (τετρακόσια τριάκοντα πέντε) against Galatians' 430 (3:17). Isa 54:1 reads ὠίνουσα (OCR).
+
+P18.3. **The probatio, under the generation.** On the received account the probatio is the argument from scripture: Abraham, the curse, the covenant, the guardian, the allegory (Betz). Under the generation, the scriptures cited stand at Revelation's places:
+- Abraham and the nations at the tree (22:2–3);
+- the curse at the book's closing curse (22:18–19);
+- the covenant at the prohibition on adding (22:18);
+- the seed at the woman's son and the rest of her seed (12:5, 12:17);
+- the law's angels at the tent of the testimony (15:3–6);
+- the guardian at Laodicea's discipline (3:19);
+- the heir at the conqueror's promise (21:7);
+- the allegory at the woman and the city (12; 21:2) and at the one place Revelation reads a city figurally (11:8).
+
+Where the probatio cites, it fills Revelation's places with the Septuagint's words.
+
+P18.4. Owed:
+- pass 3 (Gal 5–6), with its forecast sealed before the pass;
+- Deut 21:22–23 seated, or the gap recorded in the seat's notes;
+- Isa 26:17, 54:1 and 66:7 read whole against Rev 12 and Gal 4;
+- 4Q265 f1 read in the seat.

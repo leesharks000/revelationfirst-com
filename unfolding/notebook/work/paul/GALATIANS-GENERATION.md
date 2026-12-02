@@ -1,6 +1,6 @@
 # Erasing the Reader: How to Write Paul from Revelation — the generation of Galatians
 
-v0.1, 2 December 2026, 06:50. Pass 1: Galatians 1–2 (45 verses). Companion to PAUL-WORKING.md (P17). The forecast is sealed in DESIGN-GEN1.sealed.md (sha256 b5b12f8a…), before the pass. Not deposited.
+v0.2, 2 December 2026, 07:01 (v0.1 at 06:50). Pass 1: Galatians 1–2 (45 verses); pass 2: Galatians 3–4 (60 verses), forecast sealed in DESIGN-GEN2.sealed.md (sha256 5a0f0ee4…). Companion to PAUL-WORKING.md (P17). The forecast is sealed in DESIGN-GEN1.sealed.md (sha256 b5b12f8a…), before the pass. Not deposited.
 
 ## How to read an entry
 
@@ -279,3 +279,324 @@ Counted from the entries above by their standing lines:
 | F4 | Philo, Josephus and the scrolls named at no more than 3 | **held** (none named; the instrument's hits at 1:16, 1:18, 2:4 and 2:17 rest on common words, and were set aside when read) |
 
 The forecast is the reader's, of the reader's own pass (DESIGN-GEN1). Its standing is lower than a count by an instrument.
+
+## 3:1–4:31 — the probatio (pass 2)
+
+**3:1** Ὦ ἀνόητοι Γαλάται, τίς ὑμᾶς ἐβάσκανεν, οἷς κατ’ ὀφθαλμοὺς Ἰησοῦς Χριστὸς προεγράφη ἐσταυρωμένος;
+- Received: The probatio opens with an appeal to the Galatians' own experience (Betz).
+- Source: R 11:8, the great city "where also their Lord was crucified (ἐσταυρώθη)" (P11.2). R 5:6, Ἀρνίον ἑστηκὸς ὡς ἐσφαγμένον: the slain one seen. Galatians has κατ' ὀφθαλμοὺς… προεγράφη ἐσταυρωμένος, the crucified one set before the eyes. R 18:23, ἐν τῇ φαρμακείᾳ σου ἐπλανήθησαν πάντα τὰ ἔθνη: the deceiving sorcery against "who bewitched (ἐβάσκανεν) you?" (P16.4, item 10).
+- Operation: TRANSFER, TURN.
+- Standing: sourced.
+
+**3:2** τοῦτο μόνον θέλω μαθεῖν ἀφ’ ὑμῶν, ἐξ ἔργων νόμου τὸ Πνεῦμα ἐλάβετε ἢ ἐξ ἀκοῆς πίστεως;
+- Source: R the refrain of the seven letters, ὁ ἔχων οὖς ἀκουσάτω τί τὸ Πνεῦμα λέγει ταῖς ἐκκλησίαις: the Spirit heard becomes the Spirit received by hearing (ἐξ ἀκοῆς πίστεως) (P16.3). Revelation has no law, so "works of law" is Galatians' own term (P16.2).
+- Operation: SCHEMA, TURN.
+- Standing: sourced.
+
+**3:3** οὕτως ἀνόητοί ἐστε; ἐναρξάμενοι Πνεύματι νῦν σαρκὶ ἐπιτελεῖσθε;
+- Source: R 1:10, 4:2, 17:3, 21:10, ἐγενόμην ἐν Πνεύματι: the seer's state, said of a church that began in the Spirit (P16.4, item 25).
+- Operation: INTERIORIZE.
+- Standing: sourced.
+
+**3:4** τοσαῦτα ἐπάθετε εἰκῇ; εἴ γε καὶ εἰκῇ.
+- Source: **New.** R 2:10, μηδὲν φοβοῦ ἃ μέλλεις πάσχειν (Smyrna). πάσχω stands in Revelation only here: "so many things you suffered (ἐπάθετε)" against "what you are about to suffer". The J4 field (P13): Revelation's future suffering said as past.
+- Operation: TURN.
+- Standing: candidate.
+
+**3:5** ὁ οὖν ἐπιχορηγῶν ὑμῖν τὸ Πνεῦμα καὶ ἐνεργῶν δυνάμεις ἐν ὑμῖν, ἐξ ἔργων νόμου ἢ ἐξ ἀκοῆς πίστεως;
+- Source: R as 3:2 (the hearing). R 13:13–14, the signs the beast is given to work; 11:6, the witnesses' power: the δυνάμεις worked among them.
+- Operation: SCHEMA, TURN.
+- Standing: sourced.
+
+**3:6** καθὼς Ἀβραὰμ ἐπίστευσεν τῷ Θεῷ, καὶ ἐλογίσθη αὐτῷ εἰς δικαιοσύνην.
+- Source: LXX Gen 15:6, ἐπίστευσεν Ἀβραὰμ τῷ θεῷ, καὶ ἐλογίσθη αὐτῷ εἰς δικαιοσύνην (cited). R the run 3:6–14 to the tree, 22:2–3 (P11.2). Revelation never names Abraham: the patriarch is the Septuagint's, supplied at the place.
+- Operation: WORDS.
+- Standing: sourced.
+
+**3:7** Γινώσκετε ἄρα ὅτι οἱ ἐκ πίστεως, οὗτοι υἱοί εἰσιν Ἀβραάμ.
+- Source: R 3:9 and 2:9, those who say they are Jews: descent claimed, against "those of faith, these are sons of Abraham". R 21:7, ἔσται μοι υἱός.
+- Operation: INVERT.
+- Standing: candidate.
+
+**3:8** προϊδοῦσα δὲ ἡ γραφὴ ὅτι ἐκ πίστεως δικαιοῖ τὰ ἔθνη ὁ Θεὸς, προευηγγελίσατο τῷ Ἀβραὰμ ὅτι Ἐνευλογηθήσονται ἐν σοὶ πάντα τὰ ἔθνη.
+- Source: LXX Gen 12:3 with 18:18 (πάντα τὰ ἔθνη; P15.2). R 10:7, ὡς εὐηγγέλισεν τοὺς ἑαυτοῦ δούλους τοὺς προφήτας: the gospel announced beforehand, now to Abraham (προευηγγελίσατο; P16.4, item 3). R 22:2, the nations (P11.2).
+- Operation: TURN, WORDS.
+- Standing: sourced.
+
+**3:9** ὥστε οἱ ἐκ πίστεως εὐλογοῦνται σὺν τῷ πιστῷ Ἀβραάμ.
+- Source: LXX Gen 12:3 (the blessing). R 22:2–3 (P11.2).
+- Operation: WORDS.
+- Standing: sourced.
+
+**3:10** Ὅσοι γὰρ ἐξ ἔργων νόμου εἰσὶν, ὑπὸ κατάραν εἰσίν, γέγραπται γὰρ ὅτι Ἐπικατάρατος πᾶς ὃς οὐκ ἐμμένει πᾶσιν τοῖς γεγραμμένοις ἐν τῷ βιβλίῳ τοῦ νόμου τοῦ ποιῆσαι αὐτά.
+- Source: LXX Deut 27:26 (cited), departing towards "the things written in the book" of Deut 28:58 and 29:20, 27. R 22:18–19, τὰς πληγὰς τὰς γεγραμμένας ἐν τῷ βιβλίῳ τούτῳ: one Septuagint field of the curses written in the book, Revelation taking it for its book, Galatians for the book of the law (P16.4, item 11). R 22:3, no more curse (P11.2).
+- Operation: FUSE, WORDS, INVERT.
+- Standing: sourced.
+
+**3:11** ὅτι δὲ ἐν νόμῳ οὐδεὶς δικαιοῦται παρὰ τῷ Θεῷ δῆλον, ὅτι Ὁ δίκαιος ἐκ πίστεως ζήσεται·
+- Received: Hab 2:4 cited as proof; the μου of the Septuagint dropped (the received account notes the variation).
+- Source: LXX Hab 2:4, ὁ δὲ δίκαιος ἐκ πίστεώς μου ζήσεται (μου dropped). **New:** R 22:11, ὁ δίκαιος δικαιοσύνην ποιησάτω ἔτι: in Revelation the righteous one *does* righteousness. Galatians divides that line in two, the righteous one who lives by faith (Hab 2:4, here) and the one who does them and lives (Lev 18:5, at 3:12). **New:** the first clause of Hab 2:4 is ἐὰν ὑποστείληται, "if he shrinks back", the verb of Cephas's withdrawal at 2:12 (ὑπέστελλεν). The verse cited at 3:11 has already been enacted in the narratio.
+- Operation: DIVIDE, WORDS.
+- Standing: sourced.
+
+**3:12** ὁ δὲ νόμος οὐκ ἔστιν ἐκ πίστεως, ἀλλ’ Ὁ ποιήσας αὐτὰ ζήσεται ἐν αὐτοῖς.
+- Source: LXX Lev 18:5, ὃ ποιήσας ἄνθρωπος ζήσεται ἐν αὐτοῖς (cited). R 22:11, as 3:11 (the doing). R 22:14, the right to the tree of life (ἐπὶ τὸ ξύλον τῆς ζωῆς): life at the tree, in the next run (3:13).
+- Operation: DIVIDE, WORDS.
+- Standing: sourced.
+
+**3:13** Χριστὸς ἡμᾶς ἐξηγόρασεν ἐκ τῆς κατάρας τοῦ νόμου γενόμενος ὑπὲρ ἡμῶν κατάρα, ὅτι γέγραπται Ἐπικατάρατος πᾶς ὁ κρεμάμενος ἐπὶ ξύλου,
+- Source: LXX Deut 21:23 (cited, ἐπικατάρατος πᾶς ὁ κρεμάμενος ἐπὶ ξύλου). **Seat defect:** Deut 21:22–23 is missing from the Swete seat (21:21 runs to 22:1). That is why P15's calibration could not find it. R 22:2–3, the tree of life where there is no more curse becomes the tree where the curse is borne (INVERT, P8.4). R 5:9, ἠγόρασας τῷ Θεῷ ἐν τῷ αἵματί σου: the purchase, as ἐξηγόρασεν (P16.4, item 12). K 1 Pet 2:24 (the A14 triangle, P10).
+- Operation: INVERT, TURN, WORDS.
+- Standing: sourced.
+
+**3:14** ἵνα εἰς τὰ ἔθνη ἡ εὐλογία τοῦ Ἀβραὰμ γένηται ἐν Ἰησοῦ Χριστῷ, ἵνα τὴν ἐπαγγελίαν τοῦ Πνεύματος λάβωμεν διὰ τῆς πίστεως.
+- Source: R 22:2, the leaves for the healing of the nations (τῶν ἐθνῶν): the blessing of Abraham to the nations. R 22:17, τὸ Πνεῦμα… λαβέτω: the Spirit's invitation, here the promise of the Spirit received.
+- Operation: INVERT, TURN.
+- Standing: sourced.
+
+**3:15** Ἀδελφοί, κατὰ ἄνθρωπον λέγω. ὅμως ἀνθρώπου κεκυρωμένην διαθήκην οὐδεὶς ἀθετεῖ ἢ ἐπιδιατάσσεται.
+- Source: R 22:18, ἐάν τις ἐπιθῇ ἐπ' αὐτά: no one annuls or adds (ἐπιδιατάσσεται) to a ratified covenant. The prohibition on the book becomes a rule of covenants (TRANSFER, P11.2). LXX Deut 12:32, οὐ προσθήσεις ἐπ' αὐτό (P17.3).
+- Operation: TRANSFER.
+- Standing: sourced.
+
+**3:16** τῷ δὲ Ἀβραὰμ ἐρρέθησαν αἱ ἐπαγγελίαι καὶ τῷ σπέρματι αὐτοῦ. οὐ λέγει Καὶ τοῖς σπέρμασιν, ὡς ἐπὶ πολλῶν, ἀλλ’ ὡς ἐφ’ ἑνός Καὶ τῷ σπέρματί σου, ὅς ἐστιν Χριστός.
+- Received: The rabbinic-style argument from a collective singular (from memory).
+- Source: LXX Gen 13:15, 17:8, 22:18, καὶ τῷ σπέρματί σου. R 12:5 and 12:17: the woman's son, one, caught up, and "the rest of her seed (τοῦ σπέρματος αὐτῆς)", many. Galatians' argument from the singular takes the son as the one seed (here) and the rest as the many who are Abraham's seed (3:29) (SPLIT, P11.2).
+- Operation: SPLIT, WORDS.
+- Standing: sourced.
+
+**3:17** τοῦτο δὲ λέγω· διαθήκην προκεκυρωμένην ὑπὸ τοῦ Θεοῦ ὁ μετὰ τετρακόσια καὶ τριάκοντα ἔτη γεγονὼς νόμος οὐκ ἀκυροῖ, εἰς τὸ καταργῆσαι τὴν ἐπαγγελίαν.
+- Source: LXX Exod 12:40, the sojourn in Egypt and Canaan. Swete's seat reads 435 years (ἔτη τετρακόσια τριάκοντα πέντε), Galatians 430. R 11:8, Egypt (Αἴγυπτος); 15:3, Moses: the law after the sojourn.
+- Operation: WORDS.
+- Standing: candidate.
+
+**3:18** εἰ γὰρ ἐκ νόμου ἡ κληρονομία, οὐκέτι ἐξ ἐπαγγελίας· τῷ δὲ Ἀβραὰμ δι’ ἐπαγγελίας κεχάρισται ὁ Θεός.
+- Source: R 21:7, ὁ νικῶν κληρονομήσει ταῦτα: inheritance by promise, the promise to the conqueror (the instrument reached it, P15.3).
+- Operation: TURN, SCHEMA.
+- Standing: sourced.
+
+**3:19** Τί οὖν ὁ νόμος; τῶν παραβάσεων χάριν προσετέθη, ἄχρις ἂν ἔλθῃ τὸ σπέρμα ᾧ ἐπήγγελται, διαταγεὶς δι’ ἀγγέλων ἐν χειρὶ μεσίτου.
+- Source: R 15:3–6: the song of Moses with the song of the Lamb, then the tent of the testimony opened and the seven angels coming out of it. The law through angels, by a mediator unnamed (P16.2). R 1:1, the chain through an angel (INVERT, P11.2). R 20:3, ἄχρι: until the seed should come (P16.4, item 13).
+- Operation: DIVIDE, INVERT.
+- Standing: sourced.
+
+**3:20** ὁ δὲ μεσίτης ἑνὸς οὐκ ἔστιν, ὁ δὲ Θεὸς εἷς ἐστιν.
+- Source: LXX Deut 6:4, Κύριος εἷς ἐστιν: God is one. Revelation has no such line.
+- Operation: WORDS.
+- Standing: candidate.
+
+**3:21** ὁ οὖν νόμος κατὰ τῶν ἐπαγγελιῶν τοῦ Θεοῦ; μὴ γένοιτο. εἰ γὰρ ἐδόθη νόμος ὁ δυνάμενος ζωοποιῆσαι, ὄντως ἐκ νόμου ἂν ἦν ἡ δικαιοσύνη·
+- Source: R 11:11, πνεῦμα ζωῆς ἐκ τοῦ Θεοῦ: what makes alive. A law that could make alive (ζωοποιῆσαι).
+- Operation: INVERT.
+- Standing: candidate.
+
+**3:22** ἀλλὰ συνέκλεισεν ἡ γραφὴ τὰ πάντα ὑπὸ ἁμαρτίαν ἵνα ἡ ἐπαγγελία ἐκ πίστεως Ἰησοῦ Χριστοῦ δοθῇ τοῖς πιστεύουσιν.
+- Source: R 20:3, ἔκλεισεν καὶ ἐσφράγισεν… ἄχρι: shut in until a term. Scripture shut up (συνέκλεισεν) all under sin (P16.4, item 13).
+- Operation: INVERT.
+- Standing: sourced.
+
+**3:23** Πρὸ τοῦ δὲ ἐλθεῖν τὴν πίστιν ὑπὸ νόμον ἐφρουρούμεθα συνκλειόμενοι εἰς τὴν μέλλουσαν πίστιν ἀποκαλυφθῆναι.
+- Source: R 20:3, as 3:22. R 1:19, ἃ μέλλει γίνεσθαι, and the title: the faith "about to be revealed (μέλλουσαν… ἀποκαλυφθῆναι)", μέλλω with ἀποκαλύπτω (J4, P13).
+- Operation: INVERT, TURN.
+- Standing: sourced.
+
+**3:24** ὥστε ὁ νόμος παιδαγωγὸς ἡμῶν γέγονεν εἰς Χριστόν, ἵνα ἐκ πίστεως δικαιωθῶμεν·
+- Source: R 3:19, ἐλέγχω καὶ παιδεύω (Laodicea): the discipline, become the law as παιδαγωγός (P16.4, item 14).
+- Operation: INVERT.
+- Standing: candidate.
+
+**3:25** ἐλθούσης δὲ τῆς πίστεως οὐκέτι ὑπὸ παιδαγωγόν ἐσμεν.
+- Source: As 3:24.
+- Operation: INVERT.
+- Standing: candidate.
+
+**3:26** Πάντες γὰρ υἱοὶ Θεοῦ ἐστε διὰ τῆς πίστεως ἐν Χριστῷ Ἰησοῦ·
+- Source: R 21:7, ἔσομαι αὐτῷ Θεὸς καὶ αὐτὸς ἔσται μοι υἱός: the promise of sonship to the conqueror, said as present to all through faith.
+- Operation: TURN.
+- Standing: sourced.
+
+**3:27** ὅσοι γὰρ εἰς Χριστὸν ἐβαπτίσθητε, Χριστὸν ἐνεδύσασθε.
+- Source: R 7:9, 7:14, στολὰς λευκάς… ἔπλυναν τὰς στολὰς αὐτῶν… ἐν τῷ αἵματι τοῦ Ἀρνίου; 3:4–5, 3:18; 1:13 and 19:14, ἐνδεδυμένον: clothed in white, become clothed in Christ (P16.4, item 15).
+- Operation: INTERIORIZE.
+- Standing: sourced.
+
+**3:28** οὐκ ἔνι Ἰουδαῖος οὐδὲ Ἕλλην, οὐκ ἔνι δοῦλος οὐδὲ ἐλεύθερος, οὐκ ἔνι ἄρσεν καὶ θῆλυ· πάντες γὰρ ὑμεῖς εἷς ἐστε ἐν Χριστῷ Ἰησοῦ.
+- Source: R 13:16, 19:18, 6:15, the lists "small and great, rich and poor, free and slave": in Revelation the marked and the slain, in Galatians one in Christ (INVERT, P11.2). R 7:9, every nation: neither Jew nor Greek.
+- Operation: INVERT.
+- Standing: sourced.
+
+**3:29** εἰ δὲ ὑμεῖς Χριστοῦ, ἄρα τοῦ Ἀβραὰμ σπέρμα ἐστέ, κατ’ ἐπαγγελίαν κληρονόμοι.
+- Source: R 12:17, the rest of her seed (SPLIT, P11.2). R 21:7, the heir.
+- Operation: SPLIT.
+- Standing: sourced.
+
+**4:1** Λέγω δέ, ἐφ’ ὅσον χρόνον ὁ κληρονόμος νήπιός ἐστιν, οὐδὲν διαφέρει δούλου κύριος πάντων ὤν,
+- Source: R 21:7, the heir; 22:3, οἱ δοῦλοι αὐτοῦ: the heir no different from a slave.
+- Operation: TURN.
+- Standing: candidate.
+
+**4:2** ἀλλὰ ὑπὸ ἐπιτρόπους ἐστὶν καὶ οἰκονόμους ἄχρι τῆς προθεσμίας τοῦ πατρός.
+- Source: R 6:11, ἀναπαύσωνται ἔτι χρόνον μικρόν, ἕως πληρωθῶσιν: kept until a term set. R 1:3, ὁ καιρὸς ἐγγύς. Here ἄχρι τῆς προθεσμίας τοῦ πατρός.
+- Operation: TURN.
+- Standing: candidate.
+
+**4:3** οὕτως καὶ ἡμεῖς, ὅτε ἦμεν νήπιοι, ὑπὸ τὰ στοιχεῖα τοῦ κόσμου ἤμεθα δεδουλωμένοι·
+- Source: R 8:12, sun, moon and stars struck; 12:1, the woman with the sun, moon and stars. Here τὰ στοιχεῖα τοῦ κόσμου, the elements read on the received account as the astral powers (from memory).
+- Operation: TURN.
+- Standing: candidate.
+
+**4:4** ὅτε δὲ ἦλθεν τὸ πλήρωμα τοῦ χρόνου, ἐξαπέστειλεν ὁ Θεὸς τὸν Υἱὸν αὐτοῦ, γενόμενον ἐκ γυναικός, γενόμενον ὑπὸ νόμον,
+- Source: R 12:1–5, the woman in labour bears the son (TURN, P11.2). R 6:11, χρόνον… ἕως πληρωθῶσιν, and 10:6, χρόνος οὐκέτι ἔσται: the fullness of the time (P16.4, item 16).
+- Operation: TURN.
+- Standing: sourced.
+
+**4:5** ἵνα τοὺς ὑπὸ νόμον ἐξαγοράσῃ, ἵνα τὴν υἱοθεσίαν ἀπολάβωμεν.
+- Source: R 5:9, 14:3–4, purchase (ἠγόρασας; ἠγορασμένοι), become redemption (ἐξαγοράσῃ) from under the law (P16.4, item 12). R 21:7, the son: adoption (υἱοθεσία).
+- Operation: TURN.
+- Standing: sourced.
+
+**4:6** Ὅτι δέ ἐστε υἱοί, ἐξαπέστειλεν ὁ Θεὸς τὸ Πνεῦμα τοῦ Υἱοῦ αὐτοῦ εἰς τὰς καρδίας ἡμῶν, κρᾶζον Ἀββᾶ ὁ Πατήρ.
+- Source: R 12:2, κράζει ὠδίνουσα: the woman cries out in labour; here the Spirit of the Son cries out (κρᾶζον) in the heart (TURN, P11.2).
+- Operation: TURN, INTERIORIZE.
+- Standing: sourced.
+
+**4:7** ὥστε οὐκέτι εἶ δοῦλος ἀλλὰ υἱός· εἰ δὲ υἱός, καὶ κληρονόμος διὰ Θεοῦ.
+- Source: R 21:7, κληρονομήσει… ἔσται μοι υἱός: son and heir together, word for word in the pairing (the instrument reached it, P15.3).
+- Operation: TURN.
+- Standing: sourced.
+
+**4:8** Ἀλλὰ τότε μὲν οὐκ εἰδότες Θεὸν ἐδουλεύσατε τοῖς φύσει μὴ οὖσιν θεοῖς·
+- Source: R 9:20, προσκυνήσουσιν τὰ δαιμόνια καὶ τὰ εἴδωλα…: the worship of what are not gods (P11.2).
+- Operation: TRANSFER.
+- Standing: sourced.
+
+**4:9** νῦν δὲ γνόντες Θεόν, μᾶλλον δὲ γνωσθέντες ὑπὸ Θεοῦ, πῶς ἐπιστρέφετε πάλιν ἐπὶ τὰ ἀσθενῆ καὶ πτωχὰ στοιχεῖα, οἷς πάλιν ἄνωθεν δουλεῦσαι θέλετε;
+- Source: R 2:5, πόθεν πέπτωκες… (Ephesus): the turning back. R 3:17, πτωχός (Laodicea): the "beggarly (πτωχά)" elements.
+- Operation: TRANSFER.
+- Standing: sourced.
+
+**4:10** ἡμέρας παρατηρεῖσθε καὶ μῆνας καὶ καιροὺς καὶ ἐνιαυτούς.
+- Source: R 9:15, εἰς τὴν ὥραν καὶ ἡμέραν καὶ μῆνα καὶ ἐνιαυτόν: Revelation's reckoning of hour, day, month and year, here observed (P11.2).
+- Operation: INVERT.
+- Standing: sourced.
+
+**4:11** φοβοῦμαι ὑμᾶς μή πως εἰκῇ κεκοπίακα εἰς ὑμᾶς.
+- Source: LXX Isa 49:4, Κενῶς ἐκοπίασα: the servant's labour in vain (P17.3), as at 2:2. R 2:2, τὸν κόπον σου (Ephesus); 14:13, the rest from labours.
+- Operation: WORDS.
+- Standing: sourced.
+
+**4:12** Γίνεσθε ὡς ἐγώ, ὅτι κἀγὼ ὡς ὑμεῖς, ἀδελφοί, δέομαι ὑμῶν. οὐδέν με ἠδικήσατε·
+- Source: R 11:5, εἴ τις αὐτοὺς θέλει ἀδικῆσαι: the witnesses, whom none may harm; "you did me no wrong (οὐδέν με ἠδικήσατε)". R 22:11, ὁ ἀδικῶν ἀδικησάτω ἔτι.
+- Operation: POSITION.
+- Standing: candidate.
+
+**4:13** οἴδατε δὲ ὅτι δι’ ἀσθένειαν τῆς σαρκὸς εὐηγγελισάμην ὑμῖν τὸ πρότερον,
+- Source: None in Revelation: the weakness of the flesh in which the gospel was first preached.
+- Standing: residue.
+
+**4:14** καὶ τὸν πειρασμὸν ὑμῶν ἐν τῇ σαρκί μου οὐκ ἐξουθενήσατε οὐδὲ ἐξεπτύσατε, ἀλλὰ ὡς ἄγγελον Θεοῦ ἐδέξασθέ με, ὡς Χριστὸν Ἰησοῦν.
+- Source: R 1:1, 1:20, 22:8–9: John falls at the feet of the angel to worship and is told "See you do not; I am your fellow servant". The Galatians received the sender "as an angel of God, as Christ Jesus": the honour the angel refuses, accepted (POSITION, P11.2). R 1:9, the seer's tribulation; the trial in the flesh (πειρασμόν; J2, P13).
+- Operation: POSITION, INVERT.
+- Standing: sourced.
+
+**4:15** ποῦ οὖν ὁ μακαρισμὸς ὑμῶν; μαρτυρῶ γὰρ ὑμῖν ὅτι εἰ δυνατὸν τοὺς ὀφθαλμοὺς ὑμῶν ἐξορύξαντες ἐδώκατέ μοι.
+- Source: R 1:3, Μακάριος ὁ ἀναγινώσκων: the first of Revelation's seven blessings; "where then is your blessedness (μακαρισμός)?". R 3:18, κολλούριον ἐγχρῖσαι τοὺς ὀφθαλμούς σου: the eye-salve to see, become eyes dug out and given (P16.4, item 17).
+- Operation: INVERT.
+- Standing: sourced.
+
+**4:16** ὥστε ἐχθρὸς ὑμῶν γέγονα ἀληθεύων ὑμῖν;
+- Source: R 3:14, ὁ μάρτυς ὁ πιστὸς καὶ ἀληθινός (Laodicea); 11:5, 11:12, the witnesses' enemies (P16.4, item 18).
+- Operation: POSITION.
+- Standing: candidate.
+
+**4:17** ζηλοῦσιν ὑμᾶς οὐ καλῶς, ἀλλὰ ἐκκλεῖσαι ὑμᾶς θέλουσιν, ἵνα αὐτοὺς ζηλοῦτε.
+- Source: R 3:19, ζήλευε (Laodicea): the rivals' zeal. **New:** R 3:7–8, ὁ ἀνοίγων καὶ οὐδεὶς κλείσει… θύραν ἠνεῳγμένην, ἣν οὐδεὶς δύναται κλεῖσαι (Philadelphia): the door no one can shut, against "they want to shut you out (ἐκκλεῖσαι)". R 22:15, ἔξω.
+- Operation: INVERT, SPLIT.
+- Standing: sourced.
+
+**4:18** καλὸν δὲ ζηλοῦσθαι ἐν καλῷ πάντοτε, καὶ μὴ μόνον ἐν τῷ παρεῖναί με πρὸς ὑμᾶς,
+- Source: R 3:19 (the good zeal).
+- Operation: SPLIT.
+- Standing: candidate.
+
+**4:19** τέκνα μου, οὓς πάλιν ὠδίνω μέχρις οὗ μορφωθῇ Χριστὸς ἐν ὑμῖν·
+- Source: R 12:2, ὠδίνουσα: the woman in labour; the sender in labour "until Christ be formed in you" (P11.2).
+- Operation: POSITION, INTERIORIZE.
+- Standing: sourced.
+
+**4:20** ἤθελον δὲ παρεῖναι πρὸς ὑμᾶς ἄρτι καὶ ἀλλάξαι τὴν φωνήν μου, ὅτι ἀποροῦμαι ἐν ὑμῖν.
+- Source: None: the wish to be present and change the voice.
+- Standing: residue.
+
+**4:21** Λέγετέ μοι, οἱ ὑπὸ νόμον θέλοντες εἶναι, τὸν νόμον οὐκ ἀκούετε;
+- Source: R the refrain, ἀκουσάτω: "do you not hear the law?", the hearing turned to the law (P16.3). R 12; 21:2 (the allegory that follows, ALLEGORIZE, P11.2).
+- Operation: ALLEGORIZE, TURN.
+- Standing: sourced.
+
+**4:22** γέγραπται γὰρ ὅτι Ἀβραὰμ δύο υἱοὺς ἔσχεν, ἕνα ἐκ τῆς παιδίσκης καὶ ἕνα ἐκ τῆς ἐλευθέρας.
+- Source: LXX Gen 16; 21 (Abraham's two sons). R 12:1–17 with 21:2: the woman and the city, read as two women (ALLEGORIZE, P11.2).
+- Operation: ALLEGORIZE, WORDS.
+- Standing: sourced.
+
+**4:23** ἀλλ’ ὁ μὲν ἐκ τῆς παιδίσκης κατὰ σάρκα γεγέννηται, ὁ δὲ ἐκ τῆς ἐλευθέρας διὰ τῆς ἐπαγγελίας.
+- Source: As 4:22. R 12:5, the son born, against the one born κατὰ σάρκα.
+- Operation: ALLEGORIZE.
+- Standing: sourced.
+
+**4:24** ἅτινά ἐστιν ἀλληγορούμενα· αὗται γάρ εἰσιν δύο διαθῆκαι, μία μὲν ἀπὸ ὄρους Σινᾶ, εἰς δουλείαν γεννῶσα, ἥτις ἐστὶν Ἄγαρ,
+- Source: **New:** R 11:8, ἥτις καλεῖται πνευματικῶς Σόδομα καὶ Αἴγυπτος: Revelation's one marker that a place is to be read figurally (πνευματικῶς), at the city where the Lord was crucified. Galatians' ἅτινά ἐστιν ἀλληγορούμενα is the same act, named. R 12, 21:2 (two women, two covenants).
+- Operation: ALLEGORIZE.
+- Standing: sourced.
+
+**4:25** τὸ δὲ Ἄγαρ Σινᾶ ὄρος ἐστὶν ἐν τῇ Ἀραβίᾳ· συνστοιχεῖ δὲ τῇ νῦν Ἱερουσαλήμ, δουλεύει γὰρ μετὰ τῶν τέκνων αὐτῆς.
+- Source: R 11:8: the earthly city named figurally (Sodom and Egypt), here Hagar, Sinai, Arabia, "the present Jerusalem", in slavery. R 12:6, the wilderness (Arabia, 1:17).
+- Operation: ALLEGORIZE.
+- Standing: sourced.
+
+**4:26** ἡ δὲ ἄνω Ἱερουσαλὴμ ἐλευθέρα ἐστίν, ἥτις ἐστὶν μήτηρ ἡμῶν·
+- Source: R 21:2, 21:10, τὴν πόλιν τὴν ἁγίαν Ἰερουσαλὴμ καινὴν καταβαίνουσαν ἐκ τοῦ οὐρανοῦ: the Jerusalem above. R 12:1, the woman in heaven: "our mother".
+- Operation: ALLEGORIZE.
+- Standing: sourced.
+
+**4:27** γέγραπται γάρ Εὐφράνθητι, στεῖρα ἡ οὐ τίκτουσα, ῥῆξον καὶ βόησον, ἡ οὐκ ὠδίνουσα· ὅτι πολλὰ τὰ τέκνα τῆς ἐρήμου μᾶλλον ἢ τῆς ἐχούσης τὸν ἄνδρα.
+- Source: LXX Isa 54:1, ἡ οὐκ ὠδίνουσα (cited; the seat's OCR reads ὠίνουσα). R 12:2, κράζει ὠδίνουσα καὶ βασανιζομένη τεκεῖν, which is LXX Isa 26:17, ὡς ἡ ὠδίνουσα ἐγγίζει τεκεῖν, ἐπὶ τῇ ὠδῖνι αὐτῆς ἐκέκραξεν. Revelation takes Isaiah's woman crying out in labour (26:17); Galatians takes Isaiah's woman who did not labour (54:1). One Septuagint field, a part to each (P13.4's rule; P15.4). Philo Praem. 158–160, the desolate mother of vices or virtues, at a place Revelation holds (P15.4). Scrolls 4Q265 f1, the same field through the bridge (P15.4; to be read in the seat).
+- Operation: ALLEGORIZE, INVERT, WORDS.
+- Standing: sourced.
+
+**4:28** ὑμεῖς δέ, ἀδελφοί, κατὰ Ἰσαὰκ ἐπαγγελίας τέκνα ἐστέ.
+- Source: R 12:17, the rest of her seed: children of promise.
+- Operation: ALLEGORIZE, SPLIT.
+- Standing: sourced.
+
+**4:29** ἀλλ’ ὥσπερ τότε ὁ κατὰ σάρκα γεννηθεὶς ἐδίωκεν τὸν κατὰ Πνεῦμα, οὕτως καὶ νῦν.
+- Received: The haggadic reading of Ishmael's "playing" in Gen 21:9 as persecution (from memory).
+- Source: R 12:13, ἐδίωξεν τὴν γυναῖκα: the persecutor (P16.4, item 19).
+- Operation: POSITION, ALLEGORIZE.
+- Standing: sourced.
+
+**4:30** ἀλλὰ τί λέγει ἡ γραφή; Ἔκβαλε τὴν παιδίσκην καὶ τὸν υἱὸν αὐτῆς· οὐ γὰρ μὴ κληρονομήσει ὁ υἱὸς τῆς παιδίσκης μετὰ τοῦ υἱοῦ τῆς ἐλευθέρας.
+- Source: LXX Gen 21:10, Ἔκβαλε τὴν παιδίσκην… οὐ γὰρ μὴ κληρονομήσει (cited). R 12:9, ἐβλήθη: the persecutor is cast out. R 21:7, ὁ νικῶν κληρονομήσει: who inherits, who does not (P16.4, item 19).
+- Operation: POSITION, WORDS.
+- Standing: sourced.
+
+**4:31** διό, ἀδελφοί, οὐκ ἐσμὲν παιδίσκης τέκνα ἀλλὰ τῆς ἐλευθέρας.
+- Source: R 21:2 and 12:1–17: children of the free woman (ALLEGORIZE, P11.2).
+- Operation: ALLEGORIZE.
+- Standing: sourced.
+
+## Pass 2, as it fell (DESIGN-GEN2)
+
+Counted from the entries above by their standing lines:
+- **sourced 45, candidate 13, residue 2**;
+- candidates: 3:4, 3:7, 3:17, 3:20, 3:21, 3:24, 3:25, 4:1, 4:2, 4:3, 4:12, 4:16, 4:18;
+- residue: 4:13, 4:20.
+
+| | Forecast | Result |
+|---|---|---|
+| F1 | at most 8 residue of 60 | **held** (2) |
+| F2 | Revelation named at at least 45 | **held** (57; not at 3:20, 4:13, 4:20) |
+| F3 | Septuagint named at at least 15, and at least two fields shared | **held** (15: 3:6, 3:8, 3:9, 3:10, 3:11, 3:12, 3:13, 3:15, 3:16, 3:17, 3:20, 4:11, 4:22, 4:27, 4:30). Fields shared, Revelation taking one part and Galatians another: (1) the curses written in the book, Deut 27:26 with 28:58 and 29:20, 27 (Rev 22:18–19; Gal 3:10); (2) Isaiah's labour, Isa 26:17 (Rev 12:2, κράζει ὠδίνουσα… τεκεῖν) and Isa 54:1 (Gal 4:27, ἡ οὐκ ὠδίνουσα). Also a division of another kind: Rev 22:11's one line (the righteous one doing righteousness) said as two Septuagint verses, Hab 2:4 and Lev 18:5 (Gal 3:11–12) |
+| F4 | Philo, Josephus and the scrolls at no more than 3 | **held** (1: 4:27; Philo and 4Q265, both at 4:27) |
+| F5 | at least 42 of 60 sourced | **held** (45) |
+
+The forecast is the reader's, of the reader's own pass (DESIGN-GEN2). Its standing is lower than a count by an instrument.
