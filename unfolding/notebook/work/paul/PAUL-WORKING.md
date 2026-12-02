@@ -1,6 +1,6 @@
 # Erasing the Reader: How to Write Paul from Revelation — working file
 
-v0.10, 2 December 2026 (v0.1 at 22:48: the letter form, P2–P4; v0.2 at 23:07, "both a the feed and steps mapping the skeleton of paul": the spine by vocabulary, P5; v0.3 at 23:16, Thessalonians against Revelation whole, P6; v0.4 at 23:25, Galatians 1:1–12, P7; v0.5 at 23:29, "lets run it": Galatians against Revelation whole, P8, and the operations so far, P9; v0.6 at 23:37, the citation reviewed and the catholic letters as intermediaries, P10; v0.7 at 23:45, Galatians whole, P11; v0.8 at 00:28, "lets fix those instrument defects and run triangles": the instrument repaired and the triangles, P12; v0.9 at 00:55, "lets seal the transforms and proceed": the joint transforms sealed, P13; v0.10 at 01:06, "i kinda want to elevate it to the title and frame of how to write Paul": the title, and the frame, PF). A working file on revelationfirst.com, beside The Unfolding Map. Nothing here is deposited. Every Greek locus below is read from the seated texts (Nestle 1904, Swete, Philo, Josephus, as seated in the archive's originals library); items from memory are marked as such.
+v0.11, 2 December 2026 (v0.1 at 22:48: the letter form, P2–P4; v0.2 at 23:07, "both a the feed and steps mapping the skeleton of paul": the spine by vocabulary, P5; v0.3 at 23:16, Thessalonians against Revelation whole, P6; v0.4 at 23:25, Galatians 1:1–12, P7; v0.5 at 23:29, "lets run it": Galatians against Revelation whole, P8, and the operations so far, P9; v0.6 at 23:37, the citation reviewed and the catholic letters as intermediaries, P10; v0.7 at 23:45, Galatians whole, P11; v0.8 at 00:28, "lets fix those instrument defects and run triangles": the instrument repaired and the triangles, P12; v0.9 at 00:55, "lets seal the transforms and proceed": the joint transforms sealed, P13; v0.10 at 01:06, "i kinda want to elevate it to the title and frame of how to write Paul": the title, and the frame, PF; v0.11 at 01:16, "a provisional outline of all the pauline letters, with the joins & seams & tests": the outline, its sealed arcs and seams, P14 and OUTLINE-PAUL.md). A working file on revelationfirst.com, beside The Unfolding Map. Nothing here is deposited. Every Greek locus below is read from the seated texts (Nestle 1904, Swete, Philo, Josephus, as seated in the archive's originals library); items from memory are marked as such.
 
 ## PF. The frame: erasing the reader
 
@@ -806,3 +806,56 @@ P13.5. Owed:
 - the field rule of P13.4 sealed as a prediction over all 361 triangles: for each turn, whether it and Revelation's word at the place stand together in one Septuagint verse;
 - Rev 16–18 read against 1 Peter (πύρωσις; the blocks highest in B);
 - the Swete seat's apparatus defect repaired, so that the Septuagint text is cut from its notes by the seat and not by a double space.
+
+## P14. The letters outlined: arcs and seams
+
+P14.0. The author, 01:16: "im thinking, a provisional outline of all the pauline letters, with the joins & seams & tests & as with and against the epistles, and one exquisitely detailed full generation of galatians... what do you think?"
+- **The answer given.** The outline is to test before it reads: each letter's arcs are predicted and sealed before the letter is opened. The seams of the received partition theories are the strongest test available, because they were found by others, by their own means, without Revelation in view. The generation of Galatians is to give every one of its 149 verses a source assignment, with the residue counted.
+- **The outline** is OUTLINE-PAUL.md (v0.1), in the Muratorian order, with the letters to persons apart. Design `DESIGN-OUTLINE.sealed.md`, sha256 d59cb882…, sealed before any count. Script `outline.py`, output `outline.json`.
+
+P14.1. **As they fell.**
+- A2 held, narrowly: of Revelation's seven letters, Colossians stands nearest Laodicea (0.0411; Thyatira 0.0408).
+- A1, A3, A4, A5 and A6 failed. Their predicted chapters ranked:
+  - 13 at tenth (A1);
+  - 21 at second (A3);
+  - 20 and 21 at nineteenth and eleventh (A4);
+  - 12 at second (A5);
+  - 22 at fourth (A6).
+- S1 failed. The arc changes at 92.3% of the seams and at 92.8% of control positions.
+- S2 held. The median profile distance at the seams is 0.323, at control positions 0.275. Four of the thirteen seams stand above the 75th percentile of the control: 2 Cor 10:1 (88th), Phil 3:2 (88th), 1 Cor 14:36 (84th), 2 Cor 6:14 (79th).
+- S3 failed. 2 Cor 6:14–7:1 gave Revelation 22.
+- The table is at the end of OUTLINE-PAUL.md.
+
+P14.2. **Read in the seat at the places the outline names** (OUTLINE-PAUL.md gives the Greek):
+- **Παντοκράτωρ** stands at 2 Cor 6:18 and nine times in Revelation, and nowhere else in the New Testament. 2 Cor 6:18 lies inside the received interpolation 6:14–7:1. That passage also has the dwelling formula (6:16; Rev 21:3) and the call to come out (6:17, Isa 52:11; Rev 18:4, Jer 51:45). The piece the received theory cuts out of 2 Corinthians as foreign holds the one word that is otherwise Revelation's alone.
+- **βίβλος with ζωή** stands only at Phil 4:3 and in Revelation (3:5, 20:15).
+- **The foundations.** Eph 2:20 and Rev 21:14 share θεμέλιος with the apostles (A3's prediction is right in its words and wrong in its count; P14.3).
+- **Laodicea.** Colossians names Laodicea four times and asks for "the letter from Laodicea" (4:16). Col 1:15–18 has πρωτότοκος… ἀρχή against Rev 3:14, ἡ ἀρχὴ τῆς κτίσεως, and Rev 1:5. Col 3:1 has the seated Christ against Rev 3:21.
+- **Ascent and unspoken words.** At 2 Cor 12:2–4 the man was caught up (ἁρπαγέντα; Rev 12:5) and heard words that it is not lawful to speak. At Rev 10:4 the seer is told to seal up what the thunders spoke and not write it.
+
+P14.3. **What the failures say about the instrument.** The measure of DESIGN-OUTLINE compares a run of verses with a whole chapter of Revelation by Jaccard similarity over marked roots. It is the wrong grain:
+- **It penalizes long chapters.** Jaccard divides by the union, so a long chapter is penalized for vocabulary it has and the run lacks. Revelation 21 holds all three of Eph 2:20's words and still loses to Revelation 18. It holds seven of 2 Cor 6:14–7:1's roots against Revelation 22's six and still loses.
+- **It cannot hold an arc.** Over eight verses the best chapter changes almost everywhere (92.8%), so S1 could not discriminate, and failed.
+- **It sees the profile, not the place.** S2, which compares whole profiles and not their maxima, held.
+
+The arcs the reading finds (P11) are places: a few verses of Revelation and a few of the letter, joined by a configuration. The next instrument counts by places of Revelation (verse windows, as at P12), weights each shared root by its rarity, and is sealed before it is run. A1–A6 stand as failed under this design. They are not re-scored.
+
+P14.4. **What the outline already shows.**
+- **One Revelation letter per Pauline letter.** Colossians takes Laodicea. Romans has Thyatira (P10, P12, P13). 2 Corinthians has Smyrna (8:2). The question of the nested sevens, a church position within Paul for each of Revelation's letters (the Unfolding Map 4.7), now has a second hook after Smyrna. This is read, and A2 is narrow.
+- **The field rule at Paul's places.** 1 Cor 15:54 and Rev 21:4 are two halves of Isa 25:8. 2 Cor 6:16–18 and Rev 21:3 and 18:4 are one Septuagint field of dwelling and coming out. This is where P13.4's rule is to be sealed next (P13.5).
+- **The seams carry Revelation's words.** At least one received seam, 2 Cor 6:14–7:1, holds a word that is otherwise Revelation's alone. Read, not counted.
+
+P14.5. **Galatians: the full generation (owed, next).** GALATIANS-GENERATION.md, in three passes (1–2, 3–4, 5–6). Each verse gets:
+- its Greek from the seat;
+- the received reading where one bears;
+- the source: Revelation, the Septuagint, a catholic letter, or residue;
+- the operation (P9);
+- the test that would check it.
+
+Before the first pass, the reach is to be sealed as a prediction: the share of the 149 verses that receive a source.
+
+P14.6. Owed:
+- the place-grain instrument of P14.3, sealed, and A1–A6 and the seams re-asked under it as new predictions;
+- Isa 25:8 and the dwelling field read in the Swete seat;
+- Colossians verse by verse against Laodicea;
+- "the letter from Laodicea" (Col 4:16) read under the frame.
