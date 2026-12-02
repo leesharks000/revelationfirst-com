@@ -1,6 +1,6 @@
 # Erasing the Reader: How to Write Paul from Revelation — working file
 
-v0.13, 2 December 2026 (v0.1 at 22:48: the letter form, P2–P4; v0.2 at 23:07, "both a the feed and steps mapping the skeleton of paul": the spine by vocabulary, P5; v0.3 at 23:16, Thessalonians against Revelation whole, P6; v0.4 at 23:25, Galatians 1:1–12, P7; v0.5 at 23:29, "lets run it": Galatians against Revelation whole, P8, and the operations so far, P9; v0.6 at 23:37, the citation reviewed and the catholic letters as intermediaries, P10; v0.7 at 23:45, Galatians whole, P11; v0.8 at 00:28, "lets fix those instrument defects and run triangles": the instrument repaired and the triangles, P12; v0.9 at 00:55, "lets seal the transforms and proceed": the joint transforms sealed, P13; v0.10 at 01:06, "i kinda want to elevate it to the title and frame of how to write Paul": the title, and the frame, PF; v0.11 at 01:16, "a provisional outline of all the pauline letters, with the joins & seams & tests": the outline, its sealed arcs and seams, P14 and OUTLINE-PAUL.md; v0.12 at 01:24, "we need to check other sources first… and we need a map of operations performed across loci and relations": every extant source against Galatians, and the map, P15 and OPS-MAP.md; v0.13 at 01:36, "a reading pass of galatians across revelation, looking for relations and transform that escape the instrument": P16). A working file on revelationfirst.com, beside The Unfolding Map. Nothing here is deposited. Every Greek locus below is read from the seated texts (Nestle 1904, Swete, Philo, Josephus, as seated in the archive's originals library); items from memory are marked as such.
+v0.14, 2 December 2026 (v0.1 at 22:48: the letter form, P2–P4; v0.2 at 23:07, "both a the feed and steps mapping the skeleton of paul": the spine by vocabulary, P5; v0.3 at 23:16, Thessalonians against Revelation whole, P6; v0.4 at 23:25, Galatians 1:1–12, P7; v0.5 at 23:29, "lets run it": Galatians against Revelation whole, P8, and the operations so far, P9; v0.6 at 23:37, the citation reviewed and the catholic letters as intermediaries, P10; v0.7 at 23:45, Galatians whole, P11; v0.8 at 00:28, "lets fix those instrument defects and run triangles": the instrument repaired and the triangles, P12; v0.9 at 00:55, "lets seal the transforms and proceed": the joint transforms sealed, P13; v0.10 at 01:06, "i kinda want to elevate it to the title and frame of how to write Paul": the title, and the frame, PF; v0.11 at 01:16, "a provisional outline of all the pauline letters, with the joins & seams & tests": the outline, its sealed arcs and seams, P14 and OUTLINE-PAUL.md; v0.12 at 01:24, "we need to check other sources first… and we need a map of operations performed across loci and relations": every extant source against Galatians, and the map, P15 and OPS-MAP.md; v0.13 at 01:36, "a reading pass of galatians across revelation, looking for relations and transform that escape the instrument": P16; v0.14 at 06:50, "lets proceed": the received form of Galatians, SCHEMA against Colossians, and the generation, pass 1, P17 and GALATIANS-GENERATION.md). A working file on revelationfirst.com, beside The Unfolding Map. Nothing here is deposited. Every Greek locus below is read from the seated texts (Nestle 1904, Swete, Philo, Josephus, as seated in the archive's originals library); items from memory are marked as such.
 
 ## PF. The frame: erasing the reader
 
@@ -1070,3 +1070,67 @@ P16.7. Owed:
 - INTERIORIZE looked for in Romans (6:3–11, 7, 8) and Philippians (3:10);
 - the law-as-absence read in Romans, where νόμος is densest;
 - the candidates (items 6, 10, 14, 18, 28) read again, or dropped.
+
+## P17. The received form; SCHEMA reconsidered; the generation, pass 1
+
+P17.0. The author, 06:50: "lets proceed". The order was the one owed at P16.7:
+1. the received account of Galatians' form;
+2. SCHEMA tested against what is already known before it is sealed;
+3. the generation, pass 1 (Gal 1–2), with its reach forecast sealed first.
+
+P17.1. **The received form, in full.** H. D. Betz, "The Literary Composition and Function of Paul's Letter to the Galatians", NTS 21 (1974/75) 353–79, and the Hermeneia commentary (1979), read Galatians as an apologetic letter built on the judicial speech. Betz says the addressees are the jury, Paul is the defendant, and his opponents are the accusers. The divisions, as his readers report them, are:
+- praescript, 1:1–5;
+- exordium, 1:6–11;
+- narratio, 1:12–2:14;
+- propositio, 2:15–21;
+- probatio, 3:1–4:31;
+- exhortatio, 5:1–6:10;
+- conclusio, 6:11–18.
+
+Since the commentary it has been nearly axiomatic that the study of Galatians' argument begins from classical rhetoric (the Cambridge monograph *Rhetoric and Galatians*, ch. 4, on that consensus). The consensus is contested on its own ground:
+- one reading takes the letter as a deliberative, not a judicial, speech (NTS 35, 1989);
+- critics note that the scheme Betz names appears in no rhetorical handbook (a German study reports this objection);
+- the overview of 1995–2005 counts the analyses still multiplying (Tolmie).
+
+On the absence of the thanksgiving the received account is plain: Galatians is unique among Paul's letters in not beginning with one (Yale Divinity introduction), and the absence is read as the measure of the crisis.
+
+Seen beside SCHEMA (P16.3), Betz's schema is a form *posited* for the letter from handbooks that, by its critics' account, do not contain it. SCHEMA is a form *extant* in the book the letter cites at 1:12. P16.3 names this as the incumbent's bar (the author's rule of 18 September): the received form is held as axiomatic without meeting the bar it would set for SCHEMA.
+
+P17.2. **SCHEMA against what is already known.** Before sealing a test of the rule as P16.7 framed it ("the letters without praise in Revelation are the hooks of the Pauline letters that open without thanksgiving"), it is set against what has already been counted:
+- **Colossians is a counter-case.** Its nearest of Revelation's seven letters is Laodicea (A2, held), and Laodicea has no praise. Yet Colossians opens with a thanksgiving (Col 1:3, Εὐχαριστοῦμεν τῷ Θεῷ).
+- So the rule fails at the first case already known, and it is not sealed: a test whose failure is known in advance is not a test.
+- **What remains of SCHEMA is a reading of Galatians alone.** The letter has the order of one of Revelation's letters (title, no praise, rebuke, threat, the hearing, the promise, the close), with the features of the unpraised letters and of Ephesus.
+- Whether other letters of the nine take the form of particular letters of Revelation is open. It is to be asked of each letter whole (praise, rebuke, the promise), not through a single hook.
+
+P17.3. **The generation, pass 1.** GALATIANS-GENERATION.md (v0.1) covers Gal 1:1–2:21, 45 verses, under Betz's divisions so the received form and the generation can be read side by side. Each entry gives the Greek, the received reading where it bears, the sources, the operation and the standing. The forecast was sealed before the pass: `DESIGN-GEN1.sealed.md`, sha256 b5b12f8a…. As it fell:
+- **F1 held:** residue 4 of 45 (1:19, 1:21, 1:22, 2:18).
+- **F2 held:** Revelation named at 41.
+- **F3 failed on the count:** the Septuagint is named at 8, not 10. Its second clause held: three Septuagint fields are shared with Revelation's places.
+- **F4 held:** Philo, Josephus and the scrolls are named nowhere. Their instrument hits rest on common words, and were read and set aside.
+- **Standing:** sourced 30, candidate 11, residue 4.
+
+The three Septuagint fields found in the pass, each by P13.4's rule (Revelation takes one part of a Septuagint field, Galatians another):
+1. **Deuteronomy 12:32–13:5 (Gal 1:8–9).** In Swete's numbering 12:32 is the command "you shall not add to it nor take away from it", and 13:1–5 follows at once: the prophet or dreamer who gives a sign is not to be heard, and dies, "for he spoke to lead you astray (πλανῆσαι)". Revelation takes the first half (22:18–19, with Deut 4:2). Galatians takes the second, raising the prophet to "an angel from heaven", with ἀνάθεμα. This is the curse configuration owed since P11 (Deut 4:2, 13:1). The two are adjacent verses of one Septuagint passage.
+2. **Zechariah 14:11 (Gal 1:8–9).** καὶ ἀνάθεμα οὐκ ἔσται ἔτι. Rev 22:3 takes it for the city: πᾶν κατάθεμα οὐκ ἔσται ἔτι. Galatians takes the word and pronounces it.
+3. **Isaiah 49 (Gal 1:15–16, 1:24, 2:2, with 4:11).** In Galatians:
+   - 49:1, called from the mother's womb (ἐκ κοιλίας μητρός μου), at 1:15;
+   - 49:6, a light of the nations, at 1:16;
+   - 49:3, "in you I will be glorified (ἐν σοὶ ἐνδοξασθήσομαι)", at 1:24, ἐδόξαζον ἐν ἐμοὶ τὸν Θεόν;
+   - 49:4, "I laboured in vain (Κενῶς ἐκοπίασα)", at 2:2, εἰς κενὸν τρέχω, and at 4:11, εἰκῇ κεκοπίακα.
+
+   Revelation takes 49:10 at 7:16–17: no hunger, no thirst, no heat, and springs of water. The servant chapter runs under the whole narratio of the sender's call, at the places where the sender stands in the servant's position. Revelation took its end, the multitude fed and watered.
+
+P17.4. **What pass 1 shows.**
+- **Revelation has a place at every verse of the praescript, the exordium and the propositio.** The residue is four verses of the narratio: the sender's itinerary (Syria and Cilicia, the churches of Judaea), James the Lord's brother, and the rebuilding of 2:18.
+- **The narratio's travel runs as a figure.** In the received form the narratio is a statement of facts. Under the generation it is the sender's life told through Revelation's figures and the Septuagint's servant: the persecutor in the dragon's place (1:13), the call from the womb (1:15), the wilderness (1:17), the ascent by revelation (2:2), the two companies (2:7–9). Only where it names places and persons does it fall to residue.
+- **The new sources the pass found** were the Septuagint fields of P17.3. With them come:
+  - 1:20, the oath (Rev 3:9's ψεύδονται at the Jewish claim, 21:5's certified writing);
+  - 2:10, remember (Rev 2:5, 3:3);
+  - 2:16, works of law against Revelation's judgement by works (20:12–13);
+  - 2:21, δωρεάν (Rev 21:6, 22:17).
+
+P17.5. Owed:
+- **Pass 2 (Gal 3–4) and pass 3 (Gal 5–6)**, each with its forecast sealed before the pass.
+- **The Septuagint fields of P17.3** set into OPS-MAP as relations of their own kind: a field shared, the part taken by each.
+- **Deut 12:32–13:5** read whole, with Deut 4:2, against Rev 22:18–19 and Gal 1:8–9, closing the owed curse configuration (P11).
+- **Isa 49** read whole against Revelation (7:16–17; 12; the servant's call), and against Galatians' later use, 4:11.
