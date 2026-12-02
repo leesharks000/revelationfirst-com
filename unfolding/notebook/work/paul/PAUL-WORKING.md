@@ -1,6 +1,6 @@
 # Erasing the Reader: How to Write Paul from Revelation — working file
 
-v0.23, 2 December 2026 (v0.1 at 22:48: the letter form, P2–P4; v0.2 at 23:07, "both a the feed and steps mapping the skeleton of paul": the spine by vocabulary, P5; v0.3 at 23:16, Thessalonians against Revelation whole, P6; v0.4 at 23:25, Galatians 1:1–12, P7; v0.5 at 23:29, "lets run it": Galatians against Revelation whole, P8, and the operations so far, P9; v0.6 at 23:37, the citation reviewed and the catholic letters as intermediaries, P10; v0.7 at 23:45, Galatians whole, P11; v0.8 at 00:28, "lets fix those instrument defects and run triangles": the instrument repaired and the triangles, P12; v0.9 at 00:55, "lets seal the transforms and proceed": the joint transforms sealed, P13; v0.10 at 01:06, "i kinda want to elevate it to the title and frame of how to write Paul": the title, and the frame, PF; v0.11 at 01:16, "a provisional outline of all the pauline letters, with the joins & seams & tests": the outline, its sealed arcs and seams, P14 and OUTLINE-PAUL.md; v0.12 at 01:24, "we need to check other sources first… and we need a map of operations performed across loci and relations": every extant source against Galatians, and the map, P15 and OPS-MAP.md; v0.13 at 01:36, "a reading pass of galatians across revelation, looking for relations and transform that escape the instrument": P16; v0.14 at 06:50, "lets proceed": the received form of Galatians, SCHEMA against Colossians, and the generation, pass 1, P17 and GALATIANS-GENERATION.md; v0.15 at 07:01, "proceed": the generation, pass 2, P18; v0.16 at 08:10, "lets continue": the generation, pass 3, and the letter whole, P19; v0.17 at 09:13, two reviews of the generation checked and taken in, P20; v0.18 at 09:22, "lets run those tests": the ancestral-field test and the grading, by instrument, P21; v0.19 at 09:34, "if revelation supplies an organization sequence and relationality of verses not supplied by the septuagint", with the reruns, P22; v0.20 at 10:12, "lets begin": the epistolary reception corpus, first draw, and the received reading of 1:12 read from it, P23; v0.21 at 10:36, "this should be a solid sweep": the corpus at sixty-one seats, and 1:12 read from the Byzantines to the ICC, P24; v0.22 at 11:21, "proceed with erasing the reader": 1:12 read in the medieval and later seats, and Findlay's four places, P25; v0.23 at 11:27, "in this order, lets proceed": the sealed forecast for the readers not yet read at 1:12, and the readers, P26). A working file on revelationfirst.com, beside The Unfolding Map. Nothing here is deposited. Every Greek locus below is read from the seated texts (Nestle 1904, Swete, Philo, Josephus, as seated in the archive's originals library); items from memory are marked as such.
+v0.24, 2 December 2026 (v0.1 at 22:48: the letter form, P2–P4; v0.2 at 23:07, "both a the feed and steps mapping the skeleton of paul": the spine by vocabulary, P5; v0.3 at 23:16, Thessalonians against Revelation whole, P6; v0.4 at 23:25, Galatians 1:1–12, P7; v0.5 at 23:29, "lets run it": Galatians against Revelation whole, P8, and the operations so far, P9; v0.6 at 23:37, the citation reviewed and the catholic letters as intermediaries, P10; v0.7 at 23:45, Galatians whole, P11; v0.8 at 00:28, "lets fix those instrument defects and run triangles": the instrument repaired and the triangles, P12; v0.9 at 00:55, "lets seal the transforms and proceed": the joint transforms sealed, P13; v0.10 at 01:06, "i kinda want to elevate it to the title and frame of how to write Paul": the title, and the frame, PF; v0.11 at 01:16, "a provisional outline of all the pauline letters, with the joins & seams & tests": the outline, its sealed arcs and seams, P14 and OUTLINE-PAUL.md; v0.12 at 01:24, "we need to check other sources first… and we need a map of operations performed across loci and relations": every extant source against Galatians, and the map, P15 and OPS-MAP.md; v0.13 at 01:36, "a reading pass of galatians across revelation, looking for relations and transform that escape the instrument": P16; v0.14 at 06:50, "lets proceed": the received form of Galatians, SCHEMA against Colossians, and the generation, pass 1, P17 and GALATIANS-GENERATION.md; v0.15 at 07:01, "proceed": the generation, pass 2, P18; v0.16 at 08:10, "lets continue": the generation, pass 3, and the letter whole, P19; v0.17 at 09:13, two reviews of the generation checked and taken in, P20; v0.18 at 09:22, "lets run those tests": the ancestral-field test and the grading, by instrument, P21; v0.19 at 09:34, "if revelation supplies an organization sequence and relationality of verses not supplied by the septuagint", with the reruns, P22; v0.20 at 10:12, "lets begin": the epistolary reception corpus, first draw, and the received reading of 1:12 read from it, P23; v0.21 at 10:36, "this should be a solid sweep": the corpus at sixty-one seats, and 1:12 read from the Byzantines to the ICC, P24; v0.22 at 11:21, "proceed with erasing the reader": 1:12 read in the medieval and later seats, and Findlay's four places, P25; v0.23 at 11:27, "in this order, lets proceed": the sealed forecast for the readers not yet read at 1:12, and the readers, P26; v0.24 at 11:46, "lets proceed": the order test on the generation's own places, P27). A working file on revelationfirst.com, beside The Unfolding Map. Nothing here is deposited. Every Greek locus below is read from the seated texts (Nestle 1904, Swete, Philo, Josephus, as seated in the archive's originals library); items from memory are marked as such.
 
 ## PF. The frame: erasing the reader
 
@@ -1834,3 +1834,89 @@ P26.6. **What P26 adds.**
    - Beza 1588 and Bengel 1860, which need another text layer (another Archive copy, or OCR of the scan);
    - Rückert's reference, to be read from the scan;
    - the critic Lipsius names as wanting to strike the words.
+
+## P27. The order test on the generation's own places
+
+P27.0. **The author, 11:46:** "lets proceed". This is test 2 of three.
+
+**The design.** DESIGN-ORD.sealed.md was sealed before any extraction or run, sha256 f64be491c878e51ade77e6dea36942cad1f0b5fb7be448110c09ee4f11433893. Script ord.py; output ord.json. It is the test owed at P22.3: whether the reading's order is in Revelation, or is the reader's.
+
+**What it can show.** The design says what a permutation null can and cannot show. A held forecast puts the order in the reading. Two controls bear on whose order it is:
+- the same reader's Septuagint places;
+- the machine's Revelation places (P22), which no reader chose.
+
+P27.1. **The extraction and its audit.** The sealed rule takes a chapter:verse reference as a Revelation place when it is preceded, in an R segment, by "R ", ", ", "; ", " and ", " or " or "(". The audit was run before any statistic. It must reproduce the generation's own counts, 139 verses with Revelation named and 28 with the Septuagint named, and it does after these resolutions, each made by reading the entry:
+
+- **Two coding defects, not rule changes.**
+  - A Source that runs over sub-bullets (1:8, 1:15 and others) is read whole.
+  - "Rev" is read as an R tag, as at 1:8's "Rev 22:3" inside a Septuagint paragraph.
+- **Eight references taken by the rule that are Galatians.**
+  - 3:12 "(3:13)";
+  - 3:16 "(3:29)";
+  - 4:25 "(Arabia, 1:17)";
+  - 5:8 "(1:6)";
+  - 5:19 "(5:21)";
+  - 5:24 "(with 2:19–20, 6:14)";
+  - 6:14 "(…, 5:24)";
+  - 1:17 "4:25", which Revelation's verse list rejects (Rev 4 has 11 verses).
+  
+  The rule's "(" and ", " take cross-references to the letter. The rule should have been written against them, and the audit caught it.
+- **Six entries that name Revelation in a form the rule does not read.**
+  - 2:3, "R by absence… the seal on the forehead (7:3–4, 14:1)": 7:3–4 and 14:1.
+  - 3:6, "R the run 3:6–14 to the tree, 22:2–3": 22:2–3.
+  - 3:2, "R the refrain of the seven letters": the seven places of the refrain, 2:7, 11, 17, 29; 3:6, 13, 22.
+  - 3:25, 5:23, 6:13, "As 3:24" and the like: the named verse's places.
+- **The Septuagint.**
+  - Deut 4:2 is named twice at 1:8 and is counted once.
+  - 4:22 names chapters only, "Gen 16; 21", taken as 16:1 and 21:1.
+  - Deut 21:22–23 is missing from the Swete seat (P19), and is placed at 21:21, where the gap is.
+- **Not read: bare verse numbers after a place.** 1:6's "22:7, 12, 20" gives 22:7 only.
+- **Not a defect: 3:20** names the Septuagint only ("Revelation has no such line"). That is why the count is 139 and not 140.
+
+P27.2. **As it fell: one of six held.**
+
+| | n | tau (global) | p | tau (interior) | p | local pairs | O | E | O/E | z | order (null) |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| reader, Revelation | 139 | 0.078 | 0.082 | −0.002 | 0.51 | 384 | 109 | 44.89 | 2.43 | 10.7 | 0.455 (0.499), 143 pairs |
+| reader, Septuagint | 28 | −0.109 | 0.80 | — | — | 26 | 3 | 0.90 | 3.35 | 2.19 | 1.0 (0.50), 1 pair |
+| machine, Revelation | 63 | 0.137 | 0.055 | 0.094 | 0.16 | 74 | 8 | 4.53 | 1.76 | 1.78 | 0.444 (0.499), 9 pairs |
+
+- **O1 failed.** The reader's places have no global order at p < 0.01: tau is 0.078, p 0.082.
+- **O2 failed.** Inside the frame, they have none at all: tau is −0.002, p 0.51. What global order there is lies wholly in the frame, Rev 1 at the opening and Rev 22 at the close, which is test 3.
+- **O3 held, strongly.** Verses one to three apart in the letter are read to places within three verses of each other 2.4 times as often as the same places reassigned (z 10.7).
+- **O4 failed.** Among those near pairs, the later Galatians verse has the later Revelation place 46% of the time, against 50% by chance. That is the direction P22 found at the machine's places (0.30), much weaker here.
+- **O5 failed, as stated, and the failure is thin.** The Septuagint's O/E (3.35) exceeds Revelation's (2.43). It rests on three near pairs out of 26:
+  - Isa 49 at 1:15–16;
+  - Gen 12:3 at 3:8–9;
+  - Isa 49:4 at 2:2 against Isa 49:3 at 1:24.
+  
+  It is testable by the design's threshold of five local pairs. It shows only that the same reader also keeps a source place across neighbouring verses.
+- **O6 failed.** The machine's places have more global order than the reader's (tau 0.137 against 0.078), and their p, 0.055, is at the bar, not above it by any margin.
+
+P27.3. **What the test shows.**
+1. **The generation's order is local, not sequential.** The reading holds a Revelation place across runs of Galatians verses: z 10.7, the strongest result any test in this file has given. Across the letter, it does not walk Revelation from front to back. Inside the frame there is no correlation at all between the letter's order and Revelation's.
+2. **The runs fall on bands of Revelation, and the bands are out of Revelation's order.** This is reported without forecast; ord.json, places.
+
+   | Galatians | Revelation places named, most frequent chapters |
+   |---|---|
+   | 1 | Rev 1 (13), Rev 12 (11), Rev 22 (9) |
+   | 2 | Rev 7 (14), Rev 2 (12), Rev 3 (7) |
+   | 3 | Rev 22 (16), Rev 3 (9) |
+   | 4 | Rev 12 (49), Rev 21 (9) |
+   | 5 | Rev 2 (15), Rev 22 (11) |
+   | 6 | Rev 14 (25), Rev 2 (7) |
+
+   The runs of three or more:
+   - 1:1–5 and 1:10–12 on Rev 1;
+   - 2:10–13 on the letters, Rev 2–3;
+   - 3:8–10 and 3:13–15 on Rev 22, the tree and the curse;
+   - 5:18–21 on Rev 21–22, the vice list and the lake;
+   - 6:7–9 on Rev 14, the harvest.
+
+   Gal 3 takes Rev 22 before Gal 4 takes Rev 12. The letter's sections are each drawn from a configuration of Revelation, and the sections are set in an order that is not Revelation's. The claim the paper can make is that Revelation supplies the configurations (the woman, the tree, the harvest, the letters, the frame), and that Galatians orders them. It cannot make the claim that Galatians follows Revelation's sequence.
+3. **The controls do not separate the reader from the text.**
+   - The same reader keeps Septuagint places across neighbours too (three pairs).
+   - The machine, which no reader steered, shows as much global order as the reader, or more. That is the frame again, since the machine's interior tau (0.094) is not significant either.
+   
+   The local clustering is what any reading by runs produces. What the test does not produce is evidence that the clustering is a reader's artefact: the bands are specific (Gal 4 on Rev 12 is 49 of the chapter's 92 places), and they are the ones P16 and P19 read by configuration. Whether the bands are Revelation's or the reader's is a question this instrument cannot answer. An instrument of configuration, owed since P22.3, could.
+4. **For the paper.** The frame carries the global order. That makes test 3, the frame test across the nine letters, the place where the sequence claim is tested or falls. The interior, after this test, is a set of Revelation's configurations set in Galatians' own order. That is the claim about the body of the letter the paper can rest on.
