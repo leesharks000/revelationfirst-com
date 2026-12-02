@@ -1,6 +1,6 @@
 # How to Write Paul from Revelation — working file
 
-v0.8, 2 December 2026 (v0.1 at 22:48: the letter form, P2–P4; v0.2 at 23:07, "both a the feed and steps mapping the skeleton of paul": the spine by vocabulary, P5; v0.3 at 23:16, Thessalonians against Revelation whole, P6; v0.4 at 23:25, Galatians 1:1–12, P7; v0.5 at 23:29, "lets run it": Galatians against Revelation whole, P8, and the operations so far, P9; v0.6 at 23:37, the citation reviewed and the catholic letters as intermediaries, P10; v0.7 at 23:45, Galatians whole, P11; v0.8 at 00:28, "lets fix those instrument defects and run triangles": the instrument repaired and the triangles, P12). A working file on revelationfirst.com, beside The Unfolding Map. Nothing here is deposited. Every Greek locus below is read from the seated texts (Nestle 1904, Swete, Philo, Josephus, as seated in the archive's originals library); items from memory are marked as such.
+v0.9, 2 December 2026 (v0.1 at 22:48: the letter form, P2–P4; v0.2 at 23:07, "both a the feed and steps mapping the skeleton of paul": the spine by vocabulary, P5; v0.3 at 23:16, Thessalonians against Revelation whole, P6; v0.4 at 23:25, Galatians 1:1–12, P7; v0.5 at 23:29, "lets run it": Galatians against Revelation whole, P8, and the operations so far, P9; v0.6 at 23:37, the citation reviewed and the catholic letters as intermediaries, P10; v0.7 at 23:45, Galatians whole, P11; v0.8 at 00:28, "lets fix those instrument defects and run triangles": the instrument repaired and the triangles, P12; v0.9 at 00:55, "lets seal the transforms and proceed": the joint transforms sealed, P13). A working file on revelationfirst.com, beside The Unfolding Map. Nothing here is deposited. Every Greek locus below is read from the seated texts (Nestle 1904, Swete, Philo, Josephus, as seated in the archive's originals library); items from memory are marked as such.
 
 ## P0. The question
 
@@ -680,9 +680,75 @@ P12.6. **What the triangles show.**
 - **The Septuagint enters at the same places** (Sodom and Gomorrah; the stone; P11.4 point 4). Where Paul and Peter leave Revelation's word together, they often take the Septuagint's together.
 - **On the received account, the common source behind Paul, James and Peter is posited and not extant. Revelation is extant, and holds each place.** What the triangles do not settle is order among the three: whether Peter and James stand between Revelation and Paul here, or the three are generations side by side (P10.6). Nothing in this design bears on direction.
 - **The P10.6 finding stands.** On most of Paul's places in Revelation no catholic letter is between. Where Peter or James is beside Paul, it is at the seven letters, and in the testing, suffering and repentance that the seven letters ask of the churches.
+  - *Corrected at P13.3:* the second sentence was drawn from reading the thirty highest triangles and was not counted. Counted blind (B1, B2), joints do not gather at the seven letters beyond Paul's own sharing there. The five joint transforms stand as readings at the seven letters; the gathering does not.
 
 P12.7. Owed:
 - the joint transforms of P12.5 (1–4 and 7) sealed as a set: the word Revelation uses, the word the two letters share, and the Septuagint's presence at each, with a blind check of the five against random places of the seven letters;
 - the residue of P12.1 repaired (adverbs out of the content class; πρόσκομμα; Πάτμος; the προφ- stem) before the next run on this instrument;
 - the 1 Thess 4:13–17 configuration test, now with 2 Pet 3:4 in it;
 - the A14 triangle (configurational) set with the other "for us" places, by reading.
+
+## P13. The joint transforms, sealed as a set
+
+P13.0. The author, 00:55: "lets seal the transforms and proceed". Design `DESIGN-JOINT.sealed.md`, sha256 5e2d117c…, sealed before any count. Script `joint.py`, output `joint.json`. The set is the five of P12.5, fixed in the design with each one's Revelation word, Paul's and the catholic letter's:
+- J1, time into patience (Thyatira);
+- J2, trial into testing (Ephesus, Smyrna);
+- J3, refining into testing (Laodicea);
+- J4, about to suffer into the sufferings and the glory about to be revealed (Smyrna);
+- J5, zeal into a vice (Laodicea).
+
+Two questions: does the shared word come with the Septuagint's warrant (L), and does the agreement gather at the seven letters (B)?
+
+P13.1. As they fell.
+
+| | Sealed | Result |
+|---|---|---|
+| L1 | δοκιμ- with πῦρ in at least two Septuagint verses; Zech 13:9 holds πυρόω and δοκιμάζω with gold | **held**: seven verses, among them Zech 13:9, Prov 27:21, Ps 25:2, Ps 65:10 and Sir 2:5. Zech 13:9: πυρώσω αὐτοὺς ὡς πυροῦται τὸ ἀργύριον, καὶ δοκιμῶ αὐτοὺς ὡς δοκιμάζεται τὸ χρυσίον |
+| L2 | μακροθυμ- in at least five verses; never with μετανο- in one verse | **failed**: 34 verses; with μετανο- in three, Joel 2:13, Jonah 4:2 and Odes 8:7: μακρόθυμος καὶ πολυέλεος καὶ μετανοῶν ἐπὶ ταῖς κακίαις |
+| L3 | πάθημα absent | **held**: absent |
+| L4 | ἐριθεία absent | **held**: absent (ἔριθος, the weaver, at Isa 38:12) |
+| L5 | ὑπομον- with δοκιμ- in one verse nowhere | **failed**: 4 Macc 17:12, ἀρετὴ δι᾽ ὑπομονῆς δοκιμάζουσα (the seat is damaged at this verse: θλοθέτει, δοκιμάζουσ·) |
+| B1 | joints at the seven letters exceed 95% of equal blocks of Rev 4–22 | **failed**: 158 joints, above 90.8% of 284 blocks. The highest blocks are in Rev 16–18 (171 at 16:14–19:1) |
+| B2 | the same, as a share of Paul's verses sharing with the stretch | **failed**: 0.179, above 46.8% of blocks; the median block is 0.182 |
+| B3 | by church (described) | Thyatira 63, Ephesus 50, Sardis 39, Laodicea 32, Philadelphia 26, Smyrna 24, Pergamum 13. As a share of Paul's sharing, Ephesus is highest (0.188), Pergamum lowest (0.061) |
+
+The Septuagint verses were read in the seat. The seat's apparatus defect (Swete's notes in the line, not always after a double space) put false hits into the list for ἐριθ- (Job 40:21, Isa 63:11). Those are not in L4's count, which is of ἐριθει-.
+
+P13.2. **What the Septuagint shows** (L).
+- **J2 and J3 are one field, and the Septuagint holds all its verbs together.** Ps 25:2: δοκίμασόν με, Κύριε, καὶ πείρασόν με, πύρωσον τοὺς νεφρούς μου. Testing, trying and refining stand in one verse. The rest of the field:
+  - Ps 65:10 has testing and refining (ἐδοκίμασας… ἐπύρωσας ὡς πυροῦται τὸ ἀργύριον);
+  - Zech 13:9 has both, with the metals divided: silver refined, gold tested;
+  - Sir 2:5 has gold tested in fire (ἐν πυρὶ δοκιμάζεται χρυσός);
+  - Prov 27:21 has δοκίμιον with πύρωσις, gold and silver.
+
+  So in the Septuagint the words are not alternatives. The division is the letters' own:
+  - Revelation takes πειράζω and πυρόω: it tests the churches with πειράζω (2:2, 2:10, 3:10) and refines gold (3:18), against Zechariah's division of the metals.
+  - Peter and Paul take δοκιμάζω: they test gold, with Zechariah's division and Sirach's words.
+  - James and Peter take Proverbs' noun, δοκίμιον, the only places it stands in the New Testament (Jas 1:3, 1 Pet 1:7).
+- **Peter keeps Revelation's other word too, from Babylon.** πύρωσις stands in the New Testament only at Rev 18:9 and 18:18, the smoke of Babylon's burning, and at 1 Pet 4:12, τῇ ἐν ὑμῖν πυρώσει πρὸς πειρασμὸν, the church's fiery trial. Peter has Revelation's πύρωσις and πειρασμός and the Septuagint's δοκίμιον. Read, not counted. The blind check's highest blocks fall in Rev 16–18 (P13.3).
+- **J1's pairing is the Septuagint's, with the one who repents moved.** L2 failed. Joel 2:13, Jonah 4:2 and the Prayer of Manasseh (Odes 8:7) pair μακρόθυμος with μετανοῶν, in the expanded credo of Exod 34:6. There God is patient and God relents (μετανοῶν ἐπὶ ταῖς κακίαις). In Rom 2:4 and 2 Pet 3:9, God is patient and the patience leads people to repentance. Revelation gives time for repentance (2:21). Peter and Paul have the credo's words with the repentance moved from God to the hearer.
+- **J2's chain has a precedent in 4 Maccabees.** L5 failed. 4 Macc 17:12: virtue was the judge then, testing through endurance (δι᾽ ὑπομονῆς δοκιμάζουσα). This is the book from which Gal 1:5 takes its doxology (4 Macc 18:24, P2.4), in the next chapter. Paul's chain, endurance and then testing (Rom 5:4), has the order of 4 Macc 17:12.
+- **J4 and J5 have no Septuagint warrant for the shared word.** πάθημα and ἐριθεία are absent. Their shared words are Paul's and the catholic letters' own.
+
+P13.3. **What the blind check shows** (B).
+- **It does not hold.** Joints (Paul and a catholic letter sharing one of Revelation's marked roots, and another root absent from Revelation) are no denser at the seven letters than across the rest of the book, once Paul's own sharing with each stretch is allowed for (B2 at the median). In raw count the seven letters are high (above 91% of blocks), but not above 95%.
+- **The highest stretch is Rev 16–18.** That is the bowls and Babylon, the place of πύρωσις.
+- **P12.6 corrected in place.** "All five stand in the seven letters" was a fact of which triangles were read, not of where the triangles fall. The five stand as readings. The claim that the agreement gathers at the seven letters is withdrawn.
+- **The received account.** B was set to test where the agreement gathers, and it found no gathering at the seven letters. The paraenetic-register explanation (P12.4) is not tested here, so this result neither helps nor hurts it.
+
+P13.4. **The set, as it stands.**
+
+| | Revelation | Paul and the catholic letter | The Septuagint |
+|---|---|---|---|
+| J1 | time to repent (2:21) | patience leading to repentance | the credo's patience with repentance, God's (Joel 2:13, Jonah 4:2) |
+| J2 | πειράζω, θλῖψις, ὑπομονή | δοκιμ- (James, Peter: δοκίμιον) | all three verbs in Ps 25:2; endurance and testing in 4 Macc 17:12; δοκίμιον in Prov 27:21 |
+| J3 | gold refined by fire (3:18) | gold tested by fire, at the revealing | silver refined, gold tested (Zech 13:9); gold tested in fire (Sir 2:5) |
+| J4 | about to suffer (2:10); Ἀποκάλυψις (1:1) | the sufferings and the glory about to be revealed | no πάθημα |
+| J5 | zeal commanded (3:19) | zeal with ἐριθεία, a vice | no ἐριθεία |
+
+The operation, stated from the set: where Revelation takes one word of a Septuagint field, Paul and the catholic letter take another word of the same field (J1–J3). Where there is no Septuagint field, they share a word of their own (J4, J5). In J1–J3, the Septuagint stands at the place, and the Revelation word and the shared word are both its words.
+
+P13.5. Owed:
+- the field rule of P13.4 sealed as a prediction over all 361 triangles: for each turn, whether it and Revelation's word at the place stand together in one Septuagint verse;
+- Rev 16–18 read against 1 Peter (πύρωσις; the blocks highest in B);
+- the Swete seat's apparatus defect repaired, so that the Septuagint text is cut from its notes by the seat and not by a double space.
