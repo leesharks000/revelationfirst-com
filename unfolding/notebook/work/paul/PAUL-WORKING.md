@@ -1,6 +1,6 @@
 # Erasing the Reader: How to Write Paul from Revelation — working file
 
-v0.22, 2 December 2026 (v0.1 at 22:48: the letter form, P2–P4; v0.2 at 23:07, "both a the feed and steps mapping the skeleton of paul": the spine by vocabulary, P5; v0.3 at 23:16, Thessalonians against Revelation whole, P6; v0.4 at 23:25, Galatians 1:1–12, P7; v0.5 at 23:29, "lets run it": Galatians against Revelation whole, P8, and the operations so far, P9; v0.6 at 23:37, the citation reviewed and the catholic letters as intermediaries, P10; v0.7 at 23:45, Galatians whole, P11; v0.8 at 00:28, "lets fix those instrument defects and run triangles": the instrument repaired and the triangles, P12; v0.9 at 00:55, "lets seal the transforms and proceed": the joint transforms sealed, P13; v0.10 at 01:06, "i kinda want to elevate it to the title and frame of how to write Paul": the title, and the frame, PF; v0.11 at 01:16, "a provisional outline of all the pauline letters, with the joins & seams & tests": the outline, its sealed arcs and seams, P14 and OUTLINE-PAUL.md; v0.12 at 01:24, "we need to check other sources first… and we need a map of operations performed across loci and relations": every extant source against Galatians, and the map, P15 and OPS-MAP.md; v0.13 at 01:36, "a reading pass of galatians across revelation, looking for relations and transform that escape the instrument": P16; v0.14 at 06:50, "lets proceed": the received form of Galatians, SCHEMA against Colossians, and the generation, pass 1, P17 and GALATIANS-GENERATION.md; v0.15 at 07:01, "proceed": the generation, pass 2, P18; v0.16 at 08:10, "lets continue": the generation, pass 3, and the letter whole, P19; v0.17 at 09:13, two reviews of the generation checked and taken in, P20; v0.18 at 09:22, "lets run those tests": the ancestral-field test and the grading, by instrument, P21; v0.19 at 09:34, "if revelation supplies an organization sequence and relationality of verses not supplied by the septuagint", with the reruns, P22; v0.20 at 10:12, "lets begin": the epistolary reception corpus, first draw, and the received reading of 1:12 read from it, P23; v0.21 at 10:36, "this should be a solid sweep": the corpus at sixty-one seats, and 1:12 read from the Byzantines to the ICC, P24; v0.22 at 11:21, "proceed with erasing the reader": 1:12 read in the medieval and later seats, and Findlay's four places, P25). A working file on revelationfirst.com, beside The Unfolding Map. Nothing here is deposited. Every Greek locus below is read from the seated texts (Nestle 1904, Swete, Philo, Josephus, as seated in the archive's originals library); items from memory are marked as such.
+v0.23, 2 December 2026 (v0.1 at 22:48: the letter form, P2–P4; v0.2 at 23:07, "both a the feed and steps mapping the skeleton of paul": the spine by vocabulary, P5; v0.3 at 23:16, Thessalonians against Revelation whole, P6; v0.4 at 23:25, Galatians 1:1–12, P7; v0.5 at 23:29, "lets run it": Galatians against Revelation whole, P8, and the operations so far, P9; v0.6 at 23:37, the citation reviewed and the catholic letters as intermediaries, P10; v0.7 at 23:45, Galatians whole, P11; v0.8 at 00:28, "lets fix those instrument defects and run triangles": the instrument repaired and the triangles, P12; v0.9 at 00:55, "lets seal the transforms and proceed": the joint transforms sealed, P13; v0.10 at 01:06, "i kinda want to elevate it to the title and frame of how to write Paul": the title, and the frame, PF; v0.11 at 01:16, "a provisional outline of all the pauline letters, with the joins & seams & tests": the outline, its sealed arcs and seams, P14 and OUTLINE-PAUL.md; v0.12 at 01:24, "we need to check other sources first… and we need a map of operations performed across loci and relations": every extant source against Galatians, and the map, P15 and OPS-MAP.md; v0.13 at 01:36, "a reading pass of galatians across revelation, looking for relations and transform that escape the instrument": P16; v0.14 at 06:50, "lets proceed": the received form of Galatians, SCHEMA against Colossians, and the generation, pass 1, P17 and GALATIANS-GENERATION.md; v0.15 at 07:01, "proceed": the generation, pass 2, P18; v0.16 at 08:10, "lets continue": the generation, pass 3, and the letter whole, P19; v0.17 at 09:13, two reviews of the generation checked and taken in, P20; v0.18 at 09:22, "lets run those tests": the ancestral-field test and the grading, by instrument, P21; v0.19 at 09:34, "if revelation supplies an organization sequence and relationality of verses not supplied by the septuagint", with the reruns, P22; v0.20 at 10:12, "lets begin": the epistolary reception corpus, first draw, and the received reading of 1:12 read from it, P23; v0.21 at 10:36, "this should be a solid sweep": the corpus at sixty-one seats, and 1:12 read from the Byzantines to the ICC, P24; v0.22 at 11:21, "proceed with erasing the reader": 1:12 read in the medieval and later seats, and Findlay's four places, P25; v0.23 at 11:27, "in this order, lets proceed": the sealed forecast for the readers not yet read at 1:12, and the readers, P26). A working file on revelationfirst.com, beside The Unfolding Map. Nothing here is deposited. Every Greek locus below is read from the seated texts (Nestle 1904, Swete, Philo, Josephus, as seated in the archive's originals library); items from memory are marked as such.
 
 ## PF. The frame: erasing the reader
 
@@ -1708,3 +1708,129 @@ P25.5. **What P25 adds to P24.6.**
 2. **"Immediate" in English before the grammar.** Hammond's "immediate revelation from Christ" (1653) is the condition of P24.6 item 3, in English. Ellicott cites Hammond and Fell for the sense, and Winer for the grammar.
 3. **The event acquires a duration and a place in the middle ages.** For Haymo it is three days at Damascus, or the temple. It is not narrowed to a moment until the modern "personal experience" (Burton, P24.5).
 4. **Not yet read at 1:12:** Lombard, the Glossa, Bruno, Sedulius, Lanfranc, Hervaeus, Estius, a Lapide's comment, Beza, Calvin, Bengel, Rückert, Windischmann, Reithmayr, Lipsius, Zöckler, Lightfoot, Jowett's comment, Perowne, Ramsay, Köhler. Hammond and Fell are to be seated, Hammond from the Oxford edition of 1845 (four volumes in the Archive). None of these is expected to move the claim of P25.5.1. Each could.
+
+## P26. The readers not yet read at 1:12: a sealed forecast, and the reading
+
+P26.0. **The author, 11:27:** "in this order, lets proceed". This is test 1 of three:
+1. this forecast;
+2. the order test on the generation's own Revelation places;
+3. the frame test across the nine letters.
+
+**The design.** DESIGN-REC.sealed.md was sealed before any reading, sha256 98bfc741177a03c14192fe07219d1c4c1836c68be2b1bde2b2c7d2a0a8a38fa6. It lists twenty-one readers in EA-CORPORA-45 (#1822) and gives the procedure: locate the comment on 1:12 from its lemma to 1:13, and record verbatim what is said on δι' ἀποκαλύψεως Ἰησοῦ Χριστοῦ. Each reader is marked on three things:
+- **book:** does the reader take the phrase to name a book?
+- **case:** does the reader name the case, or set the alternatives?
+- **Rev 1:1:** is it cited, and in what function?
+
+**The forecasts.**
+- **R1.** No reader takes the words as a book.
+- **R2.** No reader before Winer poses the case.
+- **R3.** Rev 1:1, wherever it is cited at 1:12, is cited for usage or grammar.
+- **R4.** At least five readers after Winer name the case.
+
+**Fell** (1702) was seen while the list was made. He is excluded and reported at P26.4. Line numbers are seat text lines. Quotations are the OCR's, normalized only where the word is certain.
+
+P26.1. **Not located: four of the twenty-one, all before Winer.** The design excludes them from the counts.
+- **The Glossa ordinaria** (PL 114; 45/15, lines 47361–47396). The marginal gloss Migne prints runs from 1:10 (line 47361) to 1:14 (line 47389). There is no gloss at 1:11–12. The interlinear gloss is not in PL 114.
+- **Beza 1588** (45/25). The Archive's text layer reads the whole volume, Latin included, as Greek: line 150000 is "Τιαχυς Ἐϊάδὶ ποπιοπ᾿ ἢΐς…". No Latin word can be found in it. The seat holds the scan by reference, so the comment is there, but the layer cannot be read.
+- **Bengel**, *Gnomon* 1860 (45/29). The same failure. Line 25999, at John 5:34, reads "παρὰ ἀνθρώπου, αὖ λοπιῖη!θ…".
+- **Estius** (45/26). The seat carries two of the three volumes of the 1858 edition: Romans–1 Corinthians (guilielmiestiii00estigoog) and Hebrews with the catholic letters (guilielmiestiii01estigoog). The middle volume, which holds Galatians, is not seated. The seat's title says "all the Pauline", so the seat's own description overstates what it holds.
+
+These are defects of the seats, recorded here. Two text layers are unreadable, and one volume is missing.
+
+P26.2. **The seven located before Winer.**
+- **Sedulius Scottus** (PL 103; 45/13, line 17856): "Neque aliquis me docuit ut intelligerem parabolas, et obscura evangelii. Sed per revelationem Jesu Christi. In via Damasci, vel Spiritus sancti revelatione." No one taught me to understand the parables and the dark things of the gospel. But by the revelation of Jesus Christ: on the road to Damascus, or by the Holy Spirit's revelation.
+- **Lanfranc** (PL 150; 45/17, lines 18823–18827): "Neque enim ego. Quasi diceret: Homo me non docuit"; and at 1:13, "Exponit qualiter Evangelium acceperit per revelationem Jesu Christi." He sets out how he received the gospel by the revelation of Jesus Christ: the verses that follow are the account.
+- **Bruno the Carthusian** (PL 153; 45/18, lines 21163–21167): "sed per revelationem Jesu Christi, id est per Jesum Christum aperte revelantem mihi, non per parabolas loquentem, sicut alios apostolos docuit, dum in carne esset adhuc mortalis". That is, by Jesus Christ revealing openly to me, not speaking in parables, as he taught the other apostles while he was still mortal in the flesh.
+- **Hervaeus of Bourg-Dieu** (PL 181; 45/19, lines 97536–97548): "Non ab homine didici, sed per revelationem Jesu Christi. Ipse me docuit, ipsemet injunxit mihi. Hic ostendit quia sicut antiqui prophetae de futura Christi incarnatione, passione ac resurrectione et ascensione per spiritum prophetiae sunt docti, sic ipse haec omnia de Christo jam praeterita, per eumdem prophetiae spiritum, ipso Christo docente, cognovit. Spiritus enim prophetiae non solum ex futuro tangit animum prophetizantis, sed etiam ex praeterito… Nam et Moyses de praeteritis prophetavit, dum ea scriberet, quae facta sunt in principio mundi, priusquam homo creatus esset."
+  - He himself taught me and charged me. The ancient prophets were taught by the spirit of prophecy about Christ's future incarnation, passion, resurrection and ascension. In the same way, Paul came to know all these things about Christ, now past, by the same spirit of prophecy, with Christ himself teaching.
+  - For the spirit of prophecy touches the prophet's mind not only from the future but from the past. Moses too prophesied past things when he wrote what was done in the beginning of the world, before any human was made.
+- **Peter Lombard** (PL 192; 45/20, lines 6842–6847; the page's columns are out of order in the OCR): "Neque didici ab homine docente me: sed per revelationem Christi Jesu, id est per Christum Jesum, omnia clara esse ostendentem." That is, by Christ Jesus showing all things to be clear.
+- **Calvin** (Tholuck's edition; 45/23, bub_gb_eDY7AAAAcAAJ, lines 37326–37354):
+  - "sibi divinitus esse revelatam, non traditam in schola ullius hominis";
+  - against Ananias, "Nihil… obstat, quominus et per se illum oraculis Deus docuerit";
+  - "et immediate fuisse a Deo vocatum".
+- **Cornelius a Lapide** (1866; 45/28, commentariainscr18lapi, lines 83990–83993): "Tunc scilicet cum ab eo raptus fui in tertium coelum; ut dixi II Corinth. xii, 4." Then, that is, when I was caught up by him into the third heaven.
+  - Zöckler (1887; 45/43, line 5062) names a Lapide with Thomas Aquinas, Koppe, Flatt and Schott for the reference to 2 Cor 12. That independently confirms this reading of the OCR.
+
+P26.3. **The ten located after Winer.**
+- **Rückert** (1833; 45/31, lines 1994–2024):
+  - "Wir fragen zuerst, was P. meine?" The reader asks first which revelation is meant. He sorts the readings: 2 Cor 12:1ff. (the names are cut in the OCR), no particular revelation (Koppe, Flatt), the conversion (most). He takes the conversion.
+  - "Eine zweite Frage ist, wie der Genitiv Χριστοῦ zu fassen sey? Er wird hier wie [2 Kor.] XII, 1 allgemein subjektiv gefaßt, von Offenbarungen, die Christus selbst ihm zukommen lassen." The objective use (1 Cor 1:7, 2 Thess 1:7) is set against it, and 1:16 is weighed.
+  - He gives H. E. G. Paulus's objective paraphrase, "durch Enthüllung Jesu des Gottgesalbten".
+  - The parallel's reference reads "21ll; Xn, 1" in the OCR. I read it as 2 Kor. XII, 1. That reading is not certain, and the scan should settle it.
+- **Windischmann** (1843; 45/35, lines 1384–1392): "daß er die Lehre unmittelbar von Christo empfangen habe… ist es zu eng, bei δι' ἀποκ. Ἰ. Χρ. bloß an die Erscheinung bei Damaskus zu denken, vielmehr werden wir eine fortgesetzte übernatürliche Unterweisung durch verschiedene ἀποκαλύψεις… anzunehmen haben." The case is not named.
+- **Reithmayr** (1865; 45/37, lines 3902–3934):
+  - "Dieß vom Urheber" (this, of the author).
+  - "Wo dieses Wort im N. T. nicht zur Bezeichnung der Parusie Christi gebraucht wird, wie I Cor. 1, 7. II Thess. 1, 7. I Petr. 1, 7; 4, 13 [OCR "1, 75 4, 18"], steht es fast immer im activen Sinne, Röm. 2, 5. bes. II Cor. 12, 1. 7. Apoc. 1, 1. Eph. 1, 17." Where the word does not name the Parousia, it stands almost always in the active sense.
+  - Chrysostom's "αὐτοῦ… ἀποκαλύψαντος" closes the comment.
+- **Zöckler** (1887; 45/43, lines 5054–5063): "ἀποκαλ. Ἰ. Χρ., gen. subj. (vgl. 2 Kor 12, 1; Apok 1,1): durch eine von J. Christo erhaltene Offbg. oder Enthüllung. Gemeint ist der bei seiner Bekehrung zu Damask. ihm zu teil gewordene göttl. Aufschluß". The later revelations of 2 Cor 12 are "hier nicht zu denken".
+- **Lipsius** (1891; 45/44, lines 1433–1444): "sondern dadurch, dass Jesus Christus sich mir offenbarte (Ἰησοῦ Χριστοῦ gen. subj., im Gegensatze zu παρ' ἀνθρώπου, vgl. II Kor 12 1; Apk 1 1, wogegen 16 nicht entscheiden kann…)". The form was "die Erscheinung des Auferstandenen (auf dem Wege nach Damaskus".
+  - The same parenthesis records that a critic, "Cr…", "will die Worte streichen", wants to strike the words. The siglum is cut in the OCR.
+- **Lightfoot** (1890 ed.; 45/39, saintpaulsepistl00lighuoft, lines 7823–7833): "ἐδιδάχθην is added to explain and enforce παρὰ ἀνθρώπου παρέλαβον, and thus to bring out the contrast with δι' ἀποκαλύψεως: 'I received it not by instruction from man but by revelation from Christ.'" The case is not named.
+- **Jowett** (1859; 45/41, lines 19990–20139, the excursus at 1:12):
+  - The word's New Testament use "might be explained in the language of the Book of Revelation as a 'being in the spirit at the day of the Lord'". That is Rev 1:10, cited for the kind of experience. Rev 1:1 is not cited, and the case is not named.
+  - At 1:16 (lines 20229–20232): "There is no reason to think that historical facts were supernaturally imparted to him".
+- **Perowne** (1890; 45/46, lines 1490–1497): "'Jesus Christ' may be either the subject or the object, the Revealer or the Revealed; but probably the latter is primarily intended, see v. 16." He prefers the objective.
+- **Ramsay** (1900; 45/48, lines 10697–10743). Section XII, "The Gospel which ye received", reads 1:6–12 as one paragraph: "the original message which he brought to the Galatians came direct from God to him". There is nothing on the phrase. The case is not named.
+- **Köhler** (1910; 45/52, lines 960–963): "fagt von sich aus, was auch von den Zwölfen gilt, er habe das Evangelium durch die Offenbarung Christi empfangen". 1:13–16 tell how. The case is not named.
+
+P26.4. **Fell, excluded and reported.** *A Paraphrase and Annotations upon all St. Paul's Epistles*, third edition, 1702 (Internet Archive bim_eighteenth-century_a-paraphrase-and-annotat_1702, staged, not seated), at 1:12: "but by the [immediate] revelation of Jesus Chr[ist]". The bracket is the paraphrase's addition. Fell's "immediate" stands beside Hammond's (P25.3), as Ellicott's "(Fell. Hamm.)" implies.
+
+P26.5. **The forecasts, as they fell.** Seventeen of the twenty-one were located: seven before Winer and ten after.
+
+| | Reader | Book | Case | Rev 1:1 |
+|---|---|---|---|---|
+| before Winer | Sedulius | no | no | no |
+| | Lanfranc | no | no | no |
+| | Bruno | no | no | no |
+| | Hervaeus | no | no | no |
+| | Lombard | no | no | no |
+| | Calvin | no | no | no |
+| | a Lapide | no | no | no |
+| after Winer | Rückert | no | **yes**, both cases, 1:16 weighed | no (OCR "21ll; Xn, 1", read as 2 Cor 12:1) |
+| | Windischmann | no | no | no |
+| | Reithmayr | no | **yes**: "Urheber", "activen Sinne" against the Parousia sense | **usage** |
+| | Zöckler | no | **yes**, gen. subj. | **usage**, for the case |
+| | Lipsius | no | **yes**, gen. subj. | **usage**, for the case |
+| | Lightfoot | no | no | no |
+| | Jowett | no | no | no; Rev 1:10 cited for the experience |
+| | Perowne | no | **yes**, both cases, objective preferred | no |
+| | Ramsay | no | no | no |
+| | Köhler | no | no | no |
+
+- **R1 held.** No reader of the seventeen takes the phrase as a book. The one reader who names the Book of Revelation at 1:12, Jowett, names it for the language of an experience.
+- **R2 held.** None of the seven before Winer poses the case. Each gives the sense: Christ teaching, revealing, showing; or the event (Damascus, the third heaven, the Spirit).
+- **R3 held.** Rev 1:1 is cited at 1:12 by three readers, Reithmayr, Zöckler and Lipsius. All three cite it for usage, beside 2 Cor 12:1, to fix the case. If Rückert's reference is Rev 1:1 and not 2 Cor 12:1, it is the same use: "wie… gefaßt".
+- **R4 held, at the bar.** Five of the ten after Winer name the case: Rückert, Reithmayr, Zöckler, Lipsius, Perowne. Reithmayr counts by the design's own term ("author and object"). He names Christ "Urheber" and the active sense against the Parousia sense, without the words subjective or objective. Without him the count is four, and R4 would have failed. That dependency is reported here, not resolved.
+
+P26.6. **What P26 adds.**
+1. **Three citers of Rev 1:1 are added to P25.5.1's three.** The list of commentators who cite Rev 1:1 at Gal 1:12 is now:
+   - Schott, 1834, among the usages;
+   - Reithmayr, 1865, usage;
+   - Meyer in the English of 1873, and Sieffert, 1899;
+   - Zöckler, 1887;
+   - Lipsius, 1891;
+   - Findlay, 1893.
+   
+   Each cites it for the case, none as the thing cited. Reithmayr's list is the fullest of any: he sorts the word's uses into the Parousia sense (1 Cor 1:7, 2 Thess 1:7, 1 Pet 1:7, 4:13) and the active sense (Rom 2:5, 2 Cor 12:1, 7, Apoc 1:1, Eph 1:17). Two of the other three places of the exact phrase, Rev 1:1 and 1 Pet 1:7, stand on his page with Gal 1:12, on opposite sides of his division. 1 Pet 1:13 does not; his second Petrine place is 4:13. He sees the phrase across the books, and spends that seeing on the case, as Findlay does, with Findlay's division.
+2. **Before Winer, the reading is an event, and the readers disagree on which event:**
+   - Damascus, or the Spirit (Sedulius);
+   - the Spirit's three days at Damascus, or the temple (Haymo, P25);
+   - the third heaven (a Lapide, and Thomas by Zöckler's report);
+   - no particular one (Koppe, Flatt, by Rückert's report);
+   - an open, unparabled speech in which Christ teaches Paul as he did not teach the Twelve (Bruno).
+   
+   After Winer, the event is narrowed to Damascus (Zöckler, Lipsius), or widened to continuing instruction (Windischmann). The grammar arrives with the case, and the question of which event stays open beside it.
+3. **Hervaeus reads 1:12 as prophecy of the past.** The spirit of prophecy that taught the prophets Christ's future taught Paul Christ's past, "ipso Christo docente". The spirit touches the mind "etiam ex praeterito", and Moses is the precedent: he prophesied the beginning, which no human saw. This is a twelfth-century account of the operation the paper describes:
+   - a received history of Christ;
+   - known by revelation, not by tradition;
+   - in the prophetic register.
+   
+   Jowett (1859) denies it in so many words: "no reason to think that historical facts were supernaturally imparted to him". Hervaeus' sentence is the received reading's own statement of what the paper claims, and Jowett's is its own refusal of it. Both are read from the seats.
+4. **The parables.** Sedulius and Bruno, independently, read 1:12 against the parables: no one taught Paul to understand them (Sedulius); Christ revealed to Paul "aperte… non per parabolas", as he had not to the Twelve (Bruno). In this reading the revelation is to Paul what the parables were not to the Twelve.
+5. **"Immediate" now has Fell beside Hammond, and Calvin's "immediate" at the call.** The word is already in Latin in Calvin, the call "immediate… a Deo". Windischmann's "unmittelbar" follows.
+6. **Owed from this round:**
+   - the middle volume of Estius, to be seated;
+   - Beza 1588 and Bengel 1860, which need another text layer (another Archive copy, or OCR of the scan);
+   - Rückert's reference, to be read from the scan;
+   - the critic Lipsius names as wanting to strike the words.
