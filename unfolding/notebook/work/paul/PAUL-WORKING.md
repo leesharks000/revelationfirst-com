@@ -1,6 +1,6 @@
 # How to Write Paul from Revelation — working file
 
-v0.3, 1 December 2026 (v0.1 at 22:48: the letter form, P2–P4; v0.2 at 23:07, "both a the feed and steps mapping the skeleton of paul": the spine by vocabulary, P5; v0.3 at 23:16, Thessalonians against Revelation whole, P6). A working file on revelationfirst.com, beside The Unfolding Map. Nothing here is deposited. Every Greek locus below is read from the seated texts (Nestle 1904, Swete, Philo, Josephus, as seated in the archive's originals library); items from memory are marked as such.
+v0.4, 1 December 2026 (v0.1 at 22:48: the letter form, P2–P4; v0.2 at 23:07, "both a the feed and steps mapping the skeleton of paul": the spine by vocabulary, P5; v0.3 at 23:16, Thessalonians against Revelation whole, P6; v0.4 at 23:25, Galatians 1:1–12, P7). A working file on revelationfirst.com, beside The Unfolding Map. Nothing here is deposited. Every Greek locus below is read from the seated texts (Nestle 1904, Swete, Philo, Josephus, as seated in the archive's originals library); items from memory are marked as such.
 
 ## P0. The question
 
@@ -289,3 +289,24 @@ P6.5. Owed, to turn the reading into counts:
 - then the same opening of Revelation whole against Romans, Corinthians and Galatians, using what Thessalonians taught: the church's letter as hinge, the visions as body, the Septuagint as the words where Revelation's are left.
 
 P6.6. A note found on the way. Gal 1:12: Paul received his gospel from no human being, "ἀλλὰ δι' ἀποκαλύψεως Ἰησοῦ Χριστοῦ", "through a revelation of Jesus Christ". That phrase is the first words of Revelation (Ἀποκάλυψις Ἰησοῦ Χριστοῦ, 1:1). The received reading takes it as Paul's vision of Christ, and argues whether the genitive is subjective or objective. Read with Revelation first, Paul names the source of his gospel by the title of the book. The phrase ἀποκάλυψις with Ἰησοῦς stands at Rev 1:1, Gal 1:12, 1 Cor 1:7, 2 Thess 1:7, Rom 16:25, Eph 1:17, and 1 Pet 1:7 and 1:13. Recorded for the Galatians opening.
+
+## P7. Galatians 1:1–12: the source named
+
+P7.1. The author, 23:25, on P6.6: "he literally says he received his gospel from revelation."; "thats a citation"; "not even a subtle one". Recorded as he says it: Gal 1:12 is a citation of the book by its title, the source of the gospel Paul preaches named as received.
+
+P7.2. The text, from the seat. Gal 1:11–12: "γνωρίζω γὰρ ὑμῖν, ἀδελφοί, τὸ εὐαγγέλιον τὸ εὐαγγελισθὲν ὑπ' ἐμοῦ ὅτι οὐκ ἔστιν κατὰ ἄνθρωπον· οὐδὲ γὰρ ἐγὼ παρὰ ἀνθρώπου παρέλαβον αὐτό οὔτε ἐδιδάχθην, ἀλλὰ δι' ἀποκαλύψεως Ἰησοῦ Χριστοῦ." Paul received the gospel he preaches, and was not taught it, through Ἀποκάλυψις Ἰησοῦ Χριστοῦ. Those three words are the first words of Revelation (1:1). The verb is παρέλαβον, the verb of receiving a tradition; it stands again at 1:9, "contrary to what you received" (παρελάβετε).
+
+P7.3. The received reading. Since the letters are dated first, the phrase cannot name a book. It is read as Paul's experience of the risen Christ, joined to 1:15–16 ("to reveal his Son in me") and to Acts 9. The argument is over the genitive: a revelation given by Jesus Christ (subjective) or a revelation whose content is Jesus Christ (objective). The words are the same as the book's title. That they are the same is not counted, because the order of the books rules it out in advance.
+
+P7.4. What the opening of Galatians does with Revelation, in the order the letter runs. Each item is read in the seat.
+
+- **1:1.** "Paul an apostle, not from men nor through a man, but through Jesus Christ and God the Father." Revelation's opening is a chain of transmission with no human link before the seer: God gave it to Jesus Christ, who signified it by his angel to his servant John (1:1).
+- **1:3–5.** The prescript run of Rev 1:4–6: greeting, the deed for our sins, God and Father, the doxology (P2.4).
+- **1:6–9.** "Even if we or an angel from heaven (ἄγγελος ἐξ οὐρανοῦ) should preach to you a gospel contrary to the one we preached, let him be accursed." Then again: "if anyone preaches to you contrary to what you received, let him be accursed." This is Revelation's close. "I Jesus sent my angel to testify these things to you for the churches" (22:16). "If anyone adds to them, God will add to him the plagues written in this book; if anyone takes away… God will take away his part" (22:18–19). The close of Revelation curses whoever alters the message the angel brought to the churches. The opening of Galatians curses whoever, angel included, preaches contrary to the message received. Both put the curse twice.
+- **1:11–12.** The gospel was received through Ἀποκάλυψις Ἰησοῦ Χριστοῦ, Revelation's first words.
+
+So in its first twelve verses Galatians runs Rev 1:1, 1:4–6, 22:16–19, and then 1:1 again. It sets Revelation's opening and close around the curse, and then names its source by the book's title. P2.4 found the prescript run in Galatians and nowhere else in the New Testament. The letter that keeps Revelation's prescript most closely is the letter that names Revelation as the source of its gospel.
+
+P7.5. Gal 2:2: "I went up according to revelation (κατὰ ἀποκάλυψιν), and laid before them the gospel that I preach among the nations." Recorded, not read further here.
+
+P7.6. Owed: seal the curse configuration (an angel from heaven, the message to the churches, a curse on whoever alters it, put twice). Test it against the Septuagint (Deut 4:2 and 13:1, from memory, forbid adding or taking away), Philo and Josephus, and the rest of the New Testament. Then open Galatians against Revelation whole, as P6 did for Thessalonians.
