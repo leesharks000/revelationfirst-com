@@ -1,6 +1,6 @@
 # Erasing the Reader: How to Write Paul from Revelation — working file
 
-v0.11, 2 December 2026 (v0.1 at 22:48: the letter form, P2–P4; v0.2 at 23:07, "both a the feed and steps mapping the skeleton of paul": the spine by vocabulary, P5; v0.3 at 23:16, Thessalonians against Revelation whole, P6; v0.4 at 23:25, Galatians 1:1–12, P7; v0.5 at 23:29, "lets run it": Galatians against Revelation whole, P8, and the operations so far, P9; v0.6 at 23:37, the citation reviewed and the catholic letters as intermediaries, P10; v0.7 at 23:45, Galatians whole, P11; v0.8 at 00:28, "lets fix those instrument defects and run triangles": the instrument repaired and the triangles, P12; v0.9 at 00:55, "lets seal the transforms and proceed": the joint transforms sealed, P13; v0.10 at 01:06, "i kinda want to elevate it to the title and frame of how to write Paul": the title, and the frame, PF; v0.11 at 01:16, "a provisional outline of all the pauline letters, with the joins & seams & tests": the outline, its sealed arcs and seams, P14 and OUTLINE-PAUL.md). A working file on revelationfirst.com, beside The Unfolding Map. Nothing here is deposited. Every Greek locus below is read from the seated texts (Nestle 1904, Swete, Philo, Josephus, as seated in the archive's originals library); items from memory are marked as such.
+v0.12, 2 December 2026 (v0.1 at 22:48: the letter form, P2–P4; v0.2 at 23:07, "both a the feed and steps mapping the skeleton of paul": the spine by vocabulary, P5; v0.3 at 23:16, Thessalonians against Revelation whole, P6; v0.4 at 23:25, Galatians 1:1–12, P7; v0.5 at 23:29, "lets run it": Galatians against Revelation whole, P8, and the operations so far, P9; v0.6 at 23:37, the citation reviewed and the catholic letters as intermediaries, P10; v0.7 at 23:45, Galatians whole, P11; v0.8 at 00:28, "lets fix those instrument defects and run triangles": the instrument repaired and the triangles, P12; v0.9 at 00:55, "lets seal the transforms and proceed": the joint transforms sealed, P13; v0.10 at 01:06, "i kinda want to elevate it to the title and frame of how to write Paul": the title, and the frame, PF; v0.11 at 01:16, "a provisional outline of all the pauline letters, with the joins & seams & tests": the outline, its sealed arcs and seams, P14 and OUTLINE-PAUL.md; v0.12 at 01:24, "we need to check other sources first… and we need a map of operations performed across loci and relations": every extant source against Galatians, and the map, P15 and OPS-MAP.md). A working file on revelationfirst.com, beside The Unfolding Map. Nothing here is deposited. Every Greek locus below is read from the seated texts (Nestle 1904, Swete, Philo, Josephus, as seated in the archive's originals library); items from memory are marked as such.
 
 ## PF. The frame: erasing the reader
 
@@ -845,7 +845,7 @@ P14.4. **What the outline already shows.**
 - **The field rule at Paul's places.** 1 Cor 15:54 and Rev 21:4 are two halves of Isa 25:8. 2 Cor 6:16–18 and Rev 21:3 and 18:4 are one Septuagint field of dwelling and coming out. This is where P13.4's rule is to be sealed next (P13.5).
 - **The seams carry Revelation's words.** At least one received seam, 2 Cor 6:14–7:1, holds a word that is otherwise Revelation's alone. Read, not counted.
 
-P14.5. **Galatians: the full generation (owed, next).** GALATIANS-GENERATION.md, in three passes (1–2, 3–4, 5–6). Each verse gets:
+P14.5. **Galatians: the full generation (owed; P15 comes first).** GALATIANS-GENERATION.md, in three passes (1–2, 3–4, 5–6). Each verse gets:
 - its Greek from the seat;
 - the received reading where one bears;
 - the source: Revelation, the Septuagint, a catholic letter, or residue;
@@ -859,3 +859,92 @@ P14.6. Owed:
 - Isa 25:8 and the dwelling field read in the Swete seat;
 - Colossians verse by verse against Laodicea;
 - "the letter from Laodicea" (Col 4:16) read under the frame.
+
+## P15. Every extant source against Galatians; the map of operations
+
+P15.0. The author, 01:24: "no no no - we need to check other sources first. unless rev covers the whole letter? still we need to check. and we need a map of operations performed across loci and relations". 01:25: "or maybe thats what you already meant".
+- **It was not what P14.5 meant.** P14.5 named three sources for the generation: Revelation, the Septuagint and the catholic letters. #1812's procedure (P0.2) admits every extant source in turn before anything is generated: the Septuagint, Philo, Josephus, the Scrolls. That step had been dropped, and it is done here first.
+- **Revelation does not cover the whole letter.** The reading of P11.2 reaches about 60 verses of 149.
+
+P15.1. **The first run, as it fell.** Design `DESIGN-GALSRC.sealed.md`, sha256 82afbf82…. Script `galsrc.py`, output `galsrc.json`. The instrument is #1812's: five-letter families, rarity weights, and Epictetus as the outside control. A verse is reached by a source when its best score there exceeds the 95th percentile of the control's best scores against that same source.
+- **G1 (calibration) failed.** The best Septuagint place lay at the cited verse at only 2 of Galatians' 9 named citations.
+- Then G2 failed (Revelation reached 21, not 30), G3 failed (Septuagint 10, Revelation 21), G4 failed (all sources together 34.9%), and G5 held (11 verses reached by Revelation alone).
+- **What G1's failure means.** An instrument that cannot see the citations a letter makes in the open cannot be read for what else it reaches. The cause is the unit: three-verse windows on both sides, with scores summed, favour long source windows full of common words.
+
+P15.2. **The calibration, sealed before it was run.** Design `DESIGN-GALSRC2.sealed.md`, sha256 84a9fd08…. Script `galsrc2.py`, output `galsrc2.json`. Four variants and the rule for choosing among them were fixed before calibration. The calibration read only the nine citing verses.
+
+| Variant | Citations found (of 9) |
+|---|---|
+| V1, windows (the first run) | 2 |
+| V2, verse against unit, summed | 5 |
+| V3, verse against unit, normalized by the unit's size, at least two families | **6, selected** |
+| V4, as V3, at least three families | 6 (reaches the Septuagint more often; the tie goes to V3) |
+
+- **H1 failed.** Seven were needed.
+- **The three misses**, read:
+  - 3:8 gave Gen 18:18, where the blessing of all the nations is said again; Gal 3:8 has πάντα τὰ ἔθνη, which is Gen 18:18's wording, not 12:3's (from memory that the commentaries say so).
+  - 3:12 gave Hab 2:4: ζήσεται, the verb of Lev 18:5 and of the verse cited one line before.
+  - 3:13 gave Joshua (the seat's tlg006, labelled "The_Old_Testament_in_Greek") 9:7 (9:2e), where Joshua reads the blessings and curses (κατάρας) of the law.
+
+  Each miss lands on a place where the cited matter stands in other words. The instrument sees the field, if not the verse.
+
+P15.3. **The reach of every source** (V3, against the Epictetus control).
+
+| Source | Units | Verses reached (of 149) | Reached by it alone |
+|---|---|---|---|
+| Revelation | 405 verses | 22 | 11 |
+| Septuagint | 29,277 verses | 8 | 3 |
+| catholic letters | 432 verses | 25 | 16 |
+| Philo | 7,901 sections | 1 | 0 |
+| Josephus | 12,423 sections | 5 | 4 |
+| Scrolls (through the bridge) | 32,927 windows | 8 | 2 |
+| Testaments (OCR, apart) | | 6 | |
+| Sibyllines (OCR, apart) | | 2 | |
+
+- H2 failed (22), H3 failed (Septuagint 8 against Revelation 22), H4 failed (all sources together 33.6%), H5 held (11 by Revelation alone).
+- H6: of the 60 verses with a P11.2 row, the instrument's Revelation reach takes 11. It reaches 11 more outside the reading (1:10, 3:18, 3:21, 3:26, 4:1, 4:7, 4:23, 4:24, 4:27, 4:30, 5:6). 31 of the reading's verses are reached by no source on this instrument.
+- **The Septuagint's low reach is the bar, not its absence.** Against 29,277 verses the control's 95th percentile is high, and the instrument has found six of the citations at their verse without all of them clearing it. On this instrument a reach is a lower bound.
+- **Revelation alone** reaches 1:1 (Rev 1:5), 1:12 (Rev 1:1, the citation, found by the instrument without being told), 3:18, 3:21, 3:26, 4:1, 4:7, 4:23, 4:24, 5:6 and 6:18 (Rev 22:21).
+
+P15.4. **What the other sources do, read in the seat.**
+- **Philo reaches one verse, 4:27, and it is a place Revelation holds.** At Praem. 158–160 the desolate (ἔρημος) land is a mother. The children of a soul thick with passions are pleasures, desires, folly, licentiousness and injustice (159). Barren of these, she receives the divine seed and bears wisdom, courage, temperance, justice and the other virtues (160). That is Isaiah's barren one read as a soul whose offspring are vices or virtues.
+  - Galatians has Isa 54:1 at 4:27 and, a chapter later, the works of the flesh against the fruit of the Spirit (5:19–23).
+  - Revelation's place is 12:2, the woman in labour (ὠδίνουσα). Isa 54:1 is the one who did not labour (ἡ οὐκ ὠδίνουσα). The field rule of P13.4 holds again: Revelation takes one figure of a Septuagint field, and Galatians takes the other, by citation.
+  - This is exactly the place the ruling of 27 November admits Philo through: a place Revelation holds. Recorded, not counted.
+  - The Philo seat has Cohn–Wendland's apparatus inside the line at §161, which is where the instrument's hit landed. The text read is §§158–160.
+- **The scrolls reach eight verses.**
+  - 4:27 → 4Q265 f1, the same field: barren, desolate, rejoice, labour pains through the bridge. From memory, 4Q265 opens with Isa 54:1–2; to be read in the seat.
+  - 5:22 → 1QHa 8:32–35, with love and patience bridged to ארך, חנון and רחום, the credo's vocabulary (Exod 34:6). That is the same field that J1 found the Septuagint pairing in (P13.2).
+  - 5:20 → 4Q504, enmity, jealousy, wrath.
+  - 6:8 → 1Q14, sowing and reaping.
+- **Josephus reaches five, four alone.**
+  - The vice list of 5:19 meets BJ 4.562: uncleanness, licentiousness and fornication (ἀκαθαρσία, ἀσέλγεια, πορνεία), of the Zealots in Jerusalem.
+  - The other four rest on common words: years, days, men, such things.
+- **The catholic letters reach the most (25, 16 alone).** On the received account (P12.4) that is the shared register of letters. P12–P13 read where it is more (the joint transforms).
+- **The Testaments (OCR)** reach six verses, among them sowing and reaping at 6:8. Read after the OCR is cleaned.
+
+P15.5. **The map of operations** is OPS-MAP.md (v0.1), built by `ops_map.py`, with its data in `ops_map.json`: one entry per relation, 179 relations, each marked by kind. R is a reading in the seat (P11.2), S a survey candidate, J a sealed joint transform. It has three views:
+1. **The operations across the letters.** Each operation of P9 with every place read in any letter, then the Galatians loci by operation, with Revelation's places.
+2. **Galatians, verse by verse, against every source.** A cell holds R, S or both, and the operation where one is read.
+3. **Revelation's places, and what Galatians does with each.**
+
+The counts:
+- 72 verses have a reading;
+- 18 more have only a survey candidate;
+- 59 have neither, and are the residue the generation has to read.
+
+The P11.2 rows given over a range (3:6–14, 4:21–31, 5:19–23) are entered for every verse of the range, which inflates the reading's count where one configuration covers many verses. The map says so.
+
+P15.6. **What this means for the generation.**
+- **Lexically, no extant source covers Galatians.** All of them together reach a third of the letter on this instrument (50 of 149).
+- **Revelation and the catholic letters carry most of what words can see.** Philo and Josephus carry almost nothing, and the Scrolls little, but at fields already found.
+- **The rest is configuration.** P11 reaches it by reading, and the instrument cannot.
+
+The generation therefore cannot be a lexical assignment. It must read each verse of the residue in the seat against Revelation's places and the Septuagint fields, with the survey's candidates as leads. The other sources have now been checked and are carried into it where they stand (4:27, 5:19–22, 6:8).
+
+P15.7. Owed:
+- the 59 verses of residue read in the seat before the generation is written;
+- 4Q265 f1 and Philo Praem. 158–160 read whole against Gal 4:27 and 5:19–23 (the barren mother and her two progenies);
+- the operations map extended to Thessalonians (P6) and to the letters as each is opened;
+- the Philo and Swete seats' apparatus defects repaired;
+- the Testaments and Sibyllines OCR cleaned before they are counted.

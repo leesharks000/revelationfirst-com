@@ -1,0 +1,10612 @@
+{
+ "seal": "84a9fd08843d5fbdaad04730f60fe2ea8728bea95f97f41f6b79e54a1d3379e2",
+ "calibration": {
+  "variants": {
+   "V1": {
+    "found": 2,
+    "detail": {
+     "3:6": [
+      "Βασιλειῶν_Γʹ 10:8",
+      false
+     ],
+     "3:8": [
+      "Βασιλειῶν_Γʹ 10:8",
+      false
+     ],
+     "3:10": [
+      "Ἔσδρας_Βʹ 18:13",
+      false
+     ],
+     "3:11": [
+      "Δευτερονόμιον 27:25",
+      false
+     ],
+     "3:12": [
+      "The_Old_Testament_in_Greek 9:6",
+      false
+     ],
+     "3:13": [
+      "Ἠσαΐας 65:23",
+      false
+     ],
+     "4:27": [
+      "Ἠσαΐας 53:12",
+      false
+     ],
+     "4:30": [
+      "Γένεσις 21:9",
+      true
+     ],
+     "5:14": [
+      "Λευϊτικόν 19:19",
+      true
+     ]
+    },
+    "lxx_reach": 10
+   },
+   "V2": {
+    "found": 5,
+    "detail": {
+     "3:6": [
+      "Γένεσις 15:6",
+      true
+     ],
+     "3:8": [
+      "Γένεσις 18:18",
+      false
+     ],
+     "3:10": [
+      "Δευτερονόμιον 27:26",
+      true
+     ],
+     "3:11": [
+      "Ἀμβακούμ 2:4",
+      true
+     ],
+     "3:12": [
+      "Ἰεζεκιήλ 18:25",
+      false
+     ],
+     "3:13": [
+      "Ἱερεμίας 17:13",
+      false
+     ],
+     "4:27": [
+      "Ἠσαΐας 54:1",
+      true
+     ],
+     "4:30": [
+      "Γένεσις 21:10",
+      true
+     ],
+     "5:14": [
+      "Ἱερεμίας 6:26",
+      false
+     ]
+    },
+    "lxx_reach": 7
+   },
+   "V3": {
+    "found": 6,
+    "detail": {
+     "3:6": [
+      "Γένεσις 15:6",
+      true
+     ],
+     "3:8": [
+      "Γένεσις 18:18",
+      false
+     ],
+     "3:10": [
+      "Δευτερονόμιον 27:26",
+      true
+     ],
+     "3:11": [
+      "Ἀμβακούμ 2:4",
+      true
+     ],
+     "3:12": [
+      "Ἀμβακούμ 2:4",
+      false
+     ],
+     "3:13": [
+      "The_Old_Testament_in_Greek 9:7",
+      false
+     ],
+     "4:27": [
+      "Ἠσαΐας 54:1",
+      true
+     ],
+     "4:30": [
+      "Γένεσις 21:10",
+      true
+     ],
+     "5:14": [
+      "Λευϊτικόν 19:18",
+      true
+     ]
+    },
+    "lxx_reach": 8
+   },
+   "V4": {
+    "found": 6,
+    "detail": {
+     "3:6": [
+      "Γένεσις 15:6",
+      true
+     ],
+     "3:8": [
+      "Γένεσις 18:18",
+      false
+     ],
+     "3:10": [
+      "Δευτερονόμιον 27:26",
+      true
+     ],
+     "3:11": [
+      "Ἀμβακούμ 2:4",
+      true
+     ],
+     "3:12": [
+      "Ἰεζεκιήλ 18:25",
+      false
+     ],
+     "3:13": [
+      "The_Old_Testament_in_Greek 9:7",
+      false
+     ],
+     "4:27": [
+      "Ἠσαΐας 54:1",
+      true
+     ],
+     "4:30": [
+      "Γένεσις 21:10",
+      true
+     ],
+     "5:14": [
+      "Λευϊτικόν 19:18",
+      true
+     ]
+    },
+    "lxx_reach": 16
+   }
+  },
+  "selected": "V3"
+ },
+ "sources": {
+  "Revelation": {
+   "units": 405,
+   "control_T95": 5.97,
+   "reached": 22
+  },
+  "Septuagint": {
+   "units": 29277,
+   "control_T95": 11.58,
+   "reached": 8
+  },
+  "catholic letters": {
+   "units": 432,
+   "control_T95": 7.14,
+   "reached": 25
+  },
+  "Philo": {
+   "units": 7901,
+   "control_T95": 7.57,
+   "reached": 1
+  },
+  "Josephus": {
+   "units": 12423,
+   "control_T95": 8.58,
+   "reached": 5
+  },
+  "Testaments (OCR)": {
+   "units": 4147,
+   "control_T95": 9.57,
+   "reached": 6
+  },
+  "Sibyllines (OCR)": {
+   "units": 2870,
+   "control_T95": 8.11,
+   "reached": 2
+  },
+  "Scrolls": {
+   "windows": 32927,
+   "control_T95": 39.92,
+   "reached": 8
+  }
+ },
+ "verses": {
+  "Gal 1:1": {
+   "Revelation": {
+    "score": 6.12,
+    "place": "Rev 1:5",
+    "shared": [
+     "ιησου",
+     "νεκρω",
+     "χριστ"
+    ],
+    "reached": true
+   },
+   "Septuagint": {
+    "score": 6.14,
+    "place": "Ἐκκλησιαστικός 2:18",
+    "shared": [
+     "θεου",
+     "ρωπων"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 7.01,
+    "place": "2Pet 1:1",
+    "shared": [
+     "θεου",
+     "ιησου",
+     "στολο",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 3.83,
+    "place": "De_somniis_lib_i_ii_ 188",
+    "shared": [
+     "θεου",
+     "ρωπου",
+     "ρωπων"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 5.42,
+    "place": "AJ 18.63",
+    "shared": [
+     "ιησου",
+     "ρωπων",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 8.41,
+    "place": "w5260",
+    "shared": [
+     "εγειρ",
+     "ρωπου",
+     "ρωπων"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 7.12,
+    "place": "w3860",
+    "shared": [
+     "θεου",
+     "ιησου",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 1:2": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 7.84,
+    "place": "Ἆσμα 1:13",
+    "shared": [
+     "αδελφ",
+     "εμοι"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 4.27,
+    "place": "2Pet 1:10",
+    "shared": [
+     "αδελφ",
+     "κλησι"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 3.59,
+    "place": "In_Flaccum 184",
+    "shared": [
+     "κλησι",
+     "συν"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 5.8,
+    "place": "BJ 1.672",
+    "shared": [
+     "γαλατ",
+     "παντε"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 6.67,
+    "place": "w21900",
+    "shared": [
+     "αδελφ",
+     "παντε"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 5.41,
+    "place": "w5700",
+    "shared": [
+     "εμοι",
+     "συν"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 1:3": {
+   "Revelation": {
+    "score": 10.89,
+    "place": "Rev 22:21",
+    "shared": [
+     "ιησου",
+     "κυριο",
+     "χαρισ"
+    ],
+    "reached": true
+   },
+   "Septuagint": {
+    "score": 6.48,
+    "place": "Ἐκκλησιαστικός 37:21",
+    "shared": [
+     "κυριο",
+     "χαρισ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 11.82,
+    "place": "2John 1:3",
+    "shared": [
+     "ειρην",
+     "θεου",
+     "ιησου",
+     "πατρο",
+     "χαρισ",
+     "χριστ"
+    ],
+    "reached": true
+   },
+   "Philo": {
+    "score": 4.45,
+    "place": "De_congressu_eruditionis_gratia 177",
+    "shared": [
+     "ειρην",
+     "θεου",
+     "κυριο",
+     "πατρο"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 4.79,
+    "place": "BJ 6.344",
+    "shared": [
+     "ειρην",
+     "πατρο"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 6.46,
+    "place": "w64200",
+    "shared": [
+     "θεου",
+     "ιησου",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 7.18,
+    "place": "w28060",
+    "shared": [
+     "ιησου",
+     "κυριο",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 1:4": {
+   "Revelation": {
+    "score": 3.61,
+    "place": "Rev 15:2",
+    "shared": [
+     "εστωτ",
+     "θεου"
+    ],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 8.8,
+    "place": "Γένεσις 13:13",
+    "shared": [
+     "αμαρτ",
+     "θεου",
+     "πονηρ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 6.31,
+    "place": "Jas 2:4",
+    "shared": [
+     "εαυτο",
+     "πονηρ"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 4.47,
+    "place": "De_vita_Mosis_lib_i_ii_ 190",
+    "shared": [
+     "δοντο",
+     "θεου"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 6.03,
+    "place": "AJ 10.37",
+    "shared": [
+     "αμαρτ",
+     "εαυτο",
+     "θεου",
+     "πατρο",
+     "πονηρ"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 7.28,
+    "place": "w12180",
+    "shared": [
+     "αιωνο",
+     "αμαρτ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 6.32,
+    "place": "w26540",
+    "shared": [
+     "δοντο",
+     "εαυτο"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 1:5": {
+   "Revelation": {
+    "score": 12.07,
+    "place": "Rev 1:6",
+    "shared": [
+     "αιωνα",
+     "αιωνω",
+     "αμην",
+     "δοξα",
+     "τουσ"
+    ],
+    "reached": true
+   },
+   "Septuagint": {
+    "score": 11.67,
+    "place": "Μακκαβαίων_Δ΄ 18:24",
+    "shared": [
+     "αιωνα",
+     "αιωνω",
+     "αμην",
+     "δοξα",
+     "τουσ"
+    ],
+    "reached": true
+   },
+   "catholic letters": {
+    "score": 15.55,
+    "place": "1Pet 5:11",
+    "shared": [
+     "αιωνα",
+     "αιωνω",
+     "αμην",
+     "τουσ"
+    ],
+    "reached": true
+   },
+   "Philo": {
+    "score": 3.19,
+    "place": "De_plantatione 50",
+    "shared": [
+     "αιωνα",
+     "αιωνω"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 3.4,
+    "place": "AJ 8.317",
+    "shared": [
+     "δοξα",
+     "τουσ"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 10.68,
+    "place": "w39300",
+    "shared": [
+     "αιωνα",
+     "αμην",
+     "δοξα"
+    ],
+    "reached": true
+   },
+   "Sibyllines (OCR)": {
+    "score": 5.66,
+    "place": "w37900",
+    "shared": [
+     "αιωνω",
+     "τουσ"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 1:6": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 10.23,
+    "place": "Ἐσθήρ 4:14b",
+    "shared": [
+     "θαυμα",
+     "χαριτ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 6.47,
+    "place": "1Pet 5:10",
+    "shared": [
+     "καλεσ",
+     "χαριτ",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 4.01,
+    "place": "De_sacrificiis_Abelis_et_Caini 1",
+    "shared": [
+     "ετερο",
+     "τιθεσ"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 5.46,
+    "place": "BJ 6.31",
+    "shared": [
+     "ετερο",
+     "ταχεω"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 1:7": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 8.29,
+    "place": "Ἐκκλησιαστικός 23:5",
+    "shared": [
+     "θελον",
+     "στρεψ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 3.52,
+    "place": "Jude 1:4",
+    "shared": [
+     "τινεσ",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 3.61,
+    "place": "De_somniis_lib_i_ii_ 145",
+    "shared": [
+     "αλλο",
+     "τινεσ"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 4.16,
+    "place": "AJ 20.113",
+    "shared": [
+     "αλλο",
+     "τινεσ"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 1:8": {
+   "Revelation": {
+    "score": 4.47,
+    "place": "Rev 10:7",
+    "shared": [
+     "αγγελ",
+     "ευηγγ"
+    ],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 6.74,
+    "place": "Ψαλμοί 8:6",
+    "shared": [
+     "αγγελ",
+     "παρ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 6.44,
+    "place": "1Pet 1:12",
+    "shared": [
+     "αγγελ",
+     "ευαγγ",
+     "ουραν"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 3.78,
+    "place": "Legatio_Ad_Gaium 231",
+    "shared": [
+     "ευαγγ",
+     "παρ"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 5.12,
+    "place": "AJ 15.209",
+    "shared": [
+     "ευηγγ",
+     "παρ"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 5.16,
+    "place": "w67560",
+    "shared": [
+     "αγγελ",
+     "ουραν"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 4.74,
+    "place": "w8560",
+    "shared": [
+     "ευαγγ",
+     "ουραν"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 1:9": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 8.16,
+    "place": "Βασιλειῶν_Δʹ 6:7",
+    "shared": [
+     "ειρηκ",
+     "ελαβε"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 3.99,
+    "place": "Legatio_Ad_Gaium 340",
+    "shared": [
+     "λεγω",
+     "παλιν"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 4.91,
+    "place": "AJ 18.64",
+    "shared": [
+     "ειρηκ",
+     "παλιν",
+     "παρ"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 8.52,
+    "place": "w54620",
+    "shared": [
+     "παλιν",
+     "παρ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 5.68,
+    "place": "w48440",
+    "shared": [
+     "παλιν",
+     "παρ"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 1:10": {
+   "Revelation": {
+    "score": 7.42,
+    "place": "Rev 16:21",
+    "shared": [
+     "θεον",
+     "ρωποι",
+     "ρωπου"
+    ],
+    "reached": true
+   },
+   "Septuagint": {
+    "score": 9.35,
+    "place": "Γένεσις 17:18",
+    "shared": [
+     "ζητω",
+     "θεον"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 5.65,
+    "place": "2Pet 1:21",
+    "shared": [
+     "ρωποι",
+     "ρωπου"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 4.32,
+    "place": "De_somniis_lib_i_ii_ 238",
+    "shared": [
+     "ετι",
+     "θεον",
+     "ρωποι"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 8.73,
+    "place": "AJ 17.180",
+    "shared": [
+     "αρτι",
+     "ηρεσκ",
+     "ρωπου"
+    ],
+    "reached": true
+   },
+   "Testaments (OCR)": {
+    "score": 7.47,
+    "place": "w2040",
+    "shared": [
+     "θεον",
+     "ρωποι",
+     "ρωπου"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 5.84,
+    "place": "w37400",
+    "shared": [
+     "αρτι",
+     "ετι"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 1:11": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 7.53,
+    "place": "Γένεσις 43:13",
+    "shared": [
+     "αδελφ",
+     "ρωπον"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 4.13,
+    "place": "De_Josepho 245",
+    "shared": [
+     "εμου",
+     "ευαγγ"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 4.12,
+    "place": "AJ 19.217",
+    "shared": [
+     "γνωρι",
+     "ρωπον"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 5.54,
+    "place": "w4500",
+    "shared": [
+     "αδελφ",
+     "εμου"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 1:12": {
+   "Revelation": {
+    "score": 6.26,
+    "place": "Rev 1:1",
+    "shared": [
+     "ιησου",
+     "καλυψ",
+     "χριστ"
+    ],
+    "reached": true
+   },
+   "Septuagint": {
+    "score": 7.34,
+    "place": "Ἀριθμοί 4:13",
+    "shared": [
+     "αυτο",
+     "καλυψ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 5.55,
+    "place": "1Pet 1:7",
+    "shared": [
+     "ιησου",
+     "καλυψ",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 4.08,
+    "place": "Quod_deus_sit_immutabilis 48",
+    "shared": [
+     "ελαβο",
+     "ουτε",
+     "ρωπου"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 5.0,
+    "place": "BJ 3.467",
+    "shared": [
+     "ιησου",
+     "ουτε"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 5.72,
+    "place": "w26000",
+    "shared": [
+     "αυτο",
+     "ελαβο"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 5.43,
+    "place": "w5060",
+    "shared": [
+     "εδιδα",
+     "ρωπου"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 1:13": {
+   "Revelation": {
+    "score": 3.46,
+    "place": "Rev 21:23",
+    "shared": [
+     "αυτην",
+     "θεου"
+    ],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 7.43,
+    "place": "Ἐκκλησιαστικός 16:30",
+    "shared": [
+     "αυτην",
+     "στροφ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 5.53,
+    "place": "1Pet 2:10",
+    "shared": [
+     "θεου",
+     "ποτε"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 4.25,
+    "place": "De_Abrahamo 143",
+    "shared": [
+     "εμην",
+     "καθ"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 6.14,
+    "place": "BJ 4.405",
+    "shared": [
+     "επορθ",
+     "καθ"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 8.17,
+    "place": "w59860",
+    "shared": [
+     "αυτην",
+     "ηκουσ",
+     "στροφ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 4.25,
+    "place": "w38440",
+    "shared": [
+     "θεου",
+     "ποτε"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 1:14": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 7.56,
+    "place": "Παραλειπομένων_Αʹ 4:27",
+    "shared": [
+     "ιουδα",
+     "πατρι",
+     "πολλο"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 5.87,
+    "place": "Jude 1:1",
+    "shared": [
+     "ιουδα",
+     "πατρι"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 5.3,
+    "place": "De_Abrahamo 200",
+    "shared": [
+     "δοσεω",
+     "πολλο"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 8.14,
+    "place": "AJ 20.75",
+    "shared": [
+     "γενει",
+     "ζηλωτ",
+     "ιουδα",
+     "πατρι"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 4.58,
+    "place": "w43840",
+    "shared": [
+     "ιουδα",
+     "πατρι"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 4.76,
+    "place": "w25480",
+    "shared": [
+     "ιουδα",
+     "πολλο"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 32.81,
+    "place": "1QM 3:10–14",
+    "shared": [
+     "γενει→ולדו",
+     "ηλικι→אספ",
+     "ιουδα→ירושלמ"
+    ],
+    "reached": false
+   }
+  },
+  "Gal 1:15": {
+   "Revelation": {
+    "score": 5.26,
+    "place": "Rev 10:10",
+    "shared": [
+     "κοιλι",
+     "οτε"
+    ],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 11.6,
+    "place": "Ἰώβ 38:8",
+    "shared": [
+     "κοιλι",
+     "μητρο",
+     "οτε"
+    ],
+    "reached": true
+   },
+   "catholic letters": {
+    "score": 5.1,
+    "place": "1Pet 5:10",
+    "shared": [
+     "καλεσ",
+     "χαριτ"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 5.12,
+    "place": "De_specialibus_legibus_lib_i_iv_ 244",
+    "shared": [
+     "ευδοκ",
+     "ορισα"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 6.31,
+    "place": "BJ 4.346",
+    "shared": [
+     "καλεσ",
+     "μητρο"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 7.87,
+    "place": "w55300",
+    "shared": [
+     "ευδοκ",
+     "οτε"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 5.17,
+    "place": "w23480",
+    "shared": [
+     "ευδοκ",
+     "οτε"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 31.63,
+    "place": "1QS 10:19–22",
+    "shared": [
+     "ευδοκ→רצה",
+     "μητρο→רחמ",
+     "χαριτ→מצא"
+    ],
+    "reached": false
+   }
+  },
+  "Gal 1:16": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 8.68,
+    "place": "Ἰώβ 16:19",
+    "shared": [
+     "αιματ",
+     "καλυψ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 5.34,
+    "place": "De_praemiis_et_poenis_et_De_exsecratio 144",
+    "shared": [
+     "αιματ",
+     "ανεθε"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 5.92,
+    "place": "BJ 6.208",
+    "shared": [
+     "καλυψ",
+     "υιον"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 6.0,
+    "place": "w64200",
+    "shared": [
+     "εθνεσ",
+     "υιον"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 5.29,
+    "place": "w41760",
+    "shared": [
+     "αιματ",
+     "εμοι"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 40.46,
+    "place": "11Q19 53:4–7",
+    "shared": [
+     "αιματ→דמ",
+     "αιματ→שפכ",
+     "ευθεω→ישר",
+     "καλυψ→כסה"
+    ],
+    "reached": true
+   }
+  },
+  "Gal 1:17": {
+   "Revelation": {
+    "score": 4.18,
+    "place": "Rev 10:8",
+    "shared": [
+     "εμου",
+     "παλιν"
+    ],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 8.98,
+    "place": "The_Old_Testament_in_Greek 6:14",
+    "shared": [
+     "απηλθ",
+     "παλιν"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 3.54,
+    "place": "Jude 1:25",
+    "shared": [
+     "προ",
+     "τουσ"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 3.9,
+    "place": "Quis_rerum_divinarum_heres_sit 2",
+    "shared": [
+     "δαμασ",
+     "παλιν"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 8.06,
+    "place": "AJ 13.389",
+    "shared": [
+     "αραβι",
+     "δαμασ",
+     "υπεστ"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 7.5,
+    "place": "w61220",
+    "shared": [
+     "προ",
+     "υπεστ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 5.49,
+    "place": "w7360",
+    "shared": [
+     "παλιν",
+     "προ"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 1:18": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 10.19,
+    "place": "Κριταί_(Cod._Alexandrinus) 9:22",
+    "shared": [
+     "ετη",
+     "τρια"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 6.84,
+    "place": "2Pet 3:8",
+    "shared": [
+     "ετη",
+     "ημερα"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 4.73,
+    "place": "De_plantatione 116",
+    "shared": [
+     "ετη",
+     "τρια"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 8.64,
+    "place": "BJ 4.491",
+    "shared": [
+     "ετη",
+     "ημερα",
+     "ιεροσ",
+     "τρια"
+    ],
+    "reached": true
+   },
+   "Testaments (OCR)": {
+    "score": 8.09,
+    "place": "w24420",
+    "shared": [
+     "ετη",
+     "τρια"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 6.95,
+    "place": "w6980",
+    "shared": [
+     "επειτ",
+     "επεμε"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 32.54,
+    "place": "1QM 7:1–4",
+    "shared": [
+     "ετη→ארבעימ",
+     "ιεροσ→ירושלמ",
+     "τρια→שלשימ"
+    ],
+    "reached": false
+   }
+  },
+  "Gal 1:19": {
+   "Revelation": {
+    "score": 4.93,
+    "place": "Rev 21:22",
+    "shared": [
+     "ειδον",
+     "κυριο"
+    ],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 7.44,
+    "place": "Δανιήλ_(translatio_Graeca) 12:5",
+    "shared": [
+     "ειδον",
+     "ετερο"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 5.74,
+    "place": "Jude 1:17",
+    "shared": [
+     "κυριο",
+     "στολω"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 3.98,
+    "place": "Legum_allegoriarum_libri_i_iii 51",
+    "shared": [
+     "αδελφ",
+     "ετερο",
+     "κυριο"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 4.44,
+    "place": "AJ 2.114",
+    "shared": [
+     "αδελφ",
+     "ιακωβ"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 5.62,
+    "place": "w70520",
+    "shared": [
+     "ειδον",
+     "ιακωβ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 26.94,
+    "place": "4Q364 f4b+ei:1–4",
+    "shared": [
+     "αδελφ→אחו",
+     "ιακωβ→יעקב",
+     "κυριο→שפח"
+    ],
+    "reached": false
+   }
+  },
+  "Gal 1:20": {
+   "Revelation": {
+    "score": 4.44,
+    "place": "Rev 3:9",
+    "shared": [
+     "ψευδο",
+     "ωπιον"
+    ],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 5.78,
+    "place": "Παραλειπομένων_Βʹ 14:2",
+    "shared": [
+     "θεου",
+     "ωπιον"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 4.51,
+    "place": "1John 4:1",
+    "shared": [
+     "θεου",
+     "ψευδο"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 3.43,
+    "place": "De_specialibus_legibus_lib_i_iv_ 254",
+    "shared": [
+     "θεου",
+     "ψευδο"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 3.53,
+    "place": "AJ 8.406",
+    "shared": [
+     "θεου",
+     "ψευδο"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 5.91,
+    "place": "w14520",
+    "shared": [
+     "θεου",
+     "ωπιον"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 1:21": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 9.48,
+    "place": "Μακκαβαίων_Δ΄ 4:2",
+    "shared": [
+     "κιλικ",
+     "συρια"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 3.95,
+    "place": "De_praemiis_et_poenis_et_De_exsecratio 43",
+    "shared": [
+     "ηλθον",
+     "κλιμα"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 5.25,
+    "place": "AJ 14.324",
+    "shared": [
+     "κιλικ",
+     "συρια"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 1:22": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 8.28,
+    "place": "Παροιμίαι 8:30",
+    "shared": [
+     "ημην",
+     "σωπω"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 4.34,
+    "place": "Jude 1:1",
+    "shared": [
+     "ιουδα",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 3.82,
+    "place": "Legatio_Ad_Gaium 182",
+    "shared": [
+     "ημην",
+     "ιουδα"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 3.58,
+    "place": "AJ 13.216",
+    "shared": [
+     "ιουδα",
+     "κλησι"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 5.5,
+    "place": "w20300",
+    "shared": [
+     "ημην",
+     "ιουδα"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 28.31,
+    "place": "4Q169 f3_4iii:2–5",
+    "shared": [
+     "αγνοο→אשמ",
+     "ιουδα→יהוד",
+     "κλησι→קהל"
+    ],
+    "reached": false
+   }
+  },
+  "Gal 1:23": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 6.0,
+    "place": "Μακκαβαίων_Αʹ 10:27",
+    "shared": [
+     "νυν",
+     "πιστι"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 6.76,
+    "place": "1Pet 2:10",
+    "shared": [
+     "νυν",
+     "ποτε"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 4.42,
+    "place": "Quis_rerum_divinarum_heres_sit 94",
+    "shared": [
+     "μονον",
+     "πιστι"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 4.98,
+    "place": "AJ 6.7",
+    "shared": [
+     "ακουο",
+     "ποτε"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 6.59,
+    "place": "w68960",
+    "shared": [
+     "ευαγγ",
+     "πιστι"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 5.18,
+    "place": "w41780",
+    "shared": [
+     "νυν",
+     "ποτε"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 1:24": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 7.52,
+    "place": "Ἠσαΐας 43:23",
+    "shared": [
+     "εδοξα",
+     "εμοι"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 2.88,
+    "place": "De_plantatione 90",
+    "shared": [
+     "εμοι",
+     "θεον"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 4.21,
+    "place": "AJ 6.183",
+    "shared": [
+     "εμοι",
+     "θεον"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 7.15,
+    "place": "w52280",
+    "shared": [
+     "εδοξα",
+     "θεον"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 2:1": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 7.08,
+    "place": "Ἠσαΐας 6:13",
+    "shared": [
+     "δεκατ",
+     "παλιν"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 3.94,
+    "place": "De_specialibus_legibus_lib_i_iv_ 157",
+    "shared": [
+     "δεκατ",
+     "παλιν"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 7.05,
+    "place": "BJ 4.87",
+    "shared": [
+     "δεκατ",
+     "τιτον"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 8.54,
+    "place": "w15940",
+    "shared": [
+     "δεκατ",
+     "ετων"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 5.66,
+    "place": "w9040",
+    "shared": [
+     "δεκατ",
+     "ιεροσ"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 2:2": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 8.01,
+    "place": "Μακκαβαίων_Γʹ 5:6",
+    "shared": [
+     "δοκου",
+     "εθνεσ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 5.19,
+    "place": "Legatio_Ad_Gaium 367",
+    "shared": [
+     "ανεθε",
+     "δοκου"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 6.3,
+    "place": "BJ 4.159",
+    "shared": [
+     "δοκου",
+     "ιδιαν",
+     "κατ"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 6.49,
+    "place": "w57240",
+    "shared": [
+     "ιδιαν",
+     "κατ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 6.73,
+    "place": "w25780",
+    "shared": [
+     "καλυψ",
+     "πωσ"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 2:3": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 6.74,
+    "place": "Ψαλμοί 33:4",
+    "shared": [
+     "εμοι",
+     "συν"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 3.88,
+    "place": "De_congressu_eruditionis_gratia 6",
+    "shared": [
+     "εμοι",
+     "ηναγκ"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 5.54,
+    "place": "BJ 3.324",
+    "shared": [
+     "συν",
+     "τιτοσ"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 6.23,
+    "place": "w60740",
+    "shared": [
+     "εμοι",
+     "συν"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 5.41,
+    "place": "w5700",
+    "shared": [
+     "εμοι",
+     "συν"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 2:4": {
+   "Revelation": {
+    "score": 6.18,
+    "place": "Rev 19:18",
+    "shared": [
+     "δουλω",
+     "ελευθ"
+    ],
+    "reached": true
+   },
+   "Septuagint": {
+    "score": 6.79,
+    "place": "Ψαλμοί 118:17",
+    "shared": [
+     "δουλω",
+     "τουσ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 6.17,
+    "place": "1John 2:1",
+    "shared": [
+     "εχομε",
+     "ιησου",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 5.24,
+    "place": "De_virtutibus 121",
+    "shared": [
+     "δουλω",
+     "ελευθ"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 5.55,
+    "place": "AJ 19.57",
+    "shared": [
+     "δουλω",
+     "ελευθ",
+     "τουσ"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 7.66,
+    "place": "w32440",
+    "shared": [
+     "δουλω",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 7.73,
+    "place": "w41860",
+    "shared": [
+     "δουλω",
+     "οιτιν",
+     "τουσ"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 49.61,
+    "place": "4Q223_224 f2v:1–4",
+    "shared": [
+     "εισακ→קול",
+     "εχομε→אצל",
+     "σκοπη→אחז",
+     "ψευδα→כזב"
+    ],
+    "reached": true
+   }
+  },
+  "Gal 2:5": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 5.52,
+    "place": "Ὠδαί 9:27",
+    "shared": [
+     "αληθε",
+     "οισ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 4.98,
+    "place": "1Pet 1:12",
+    "shared": [
+     "ευαγγ",
+     "οισ"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 3.03,
+    "place": "De_sacrificiis_Abelis_et_Caini 40",
+    "shared": [
+     "μεινη",
+     "οισ"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 4.44,
+    "place": "AJ 19.128",
+    "shared": [
+     "αληθε",
+     "οισ"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 2:6": {
+   "Revelation": {
+    "score": 4.73,
+    "place": "Rev 4:7",
+    "shared": [
+     "ρωπου",
+     "ωπον"
+    ],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 8.39,
+    "place": "Ψαλμοί 27:1",
+    "shared": [
+     "εμοι",
+     "θεοσ",
+     "ποτε"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 7.01,
+    "place": "2John 1:10",
+    "shared": [
+     "λαμβα",
+     "φερει"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 5.19,
+    "place": "Legatio_Ad_Gaium 367",
+    "shared": [
+     "ανεθε",
+     "δοκου"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 6.55,
+    "place": "AJ 15.382",
+    "shared": [
+     "εμοι",
+     "λαμβα",
+     "φερει"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 6.66,
+    "place": "w27860",
+    "shared": [
+     "εμοι",
+     "ωπον"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 5.4,
+    "place": "w41400",
+    "shared": [
+     "εμοι",
+     "ουδεν"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 2:7": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 7.27,
+    "place": "Ἔξοδος 4:25",
+    "shared": [
+     "ακροβ",
+     "τομησ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 3.78,
+    "place": "Legatio_Ad_Gaium 237",
+    "shared": [
+     "ιδοντ",
+     "πετρο"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 5.23,
+    "place": "BJ 4.618",
+    "shared": [
+     "ευαγγ",
+     "πεπισ"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 2:8": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 3.18,
+    "place": "Γένεσις 26:11",
+    "shared": [
+     "εθνη",
+     "εμοι"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 4.23,
+    "place": "Legatio_Ad_Gaium 207",
+    "shared": [
+     "πετρω",
+     "στολη"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 5.58,
+    "place": "AJ 18.307",
+    "shared": [
+     "πετρω",
+     "στολη"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 2:9": {
+   "Revelation": {
+    "score": 5.24,
+    "place": "Rev 1:9",
+    "shared": [
+     "ιωανη",
+     "κοινω"
+    ],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 7.07,
+    "place": "Παραλειπομένων_Βʹ 20:11",
+    "shared": [
+     "αυτοι",
+     "εδωκα"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 5.46,
+    "place": "De_Abrahamo 248",
+    "shared": [
+     "αυτοι",
+     "κοινω",
+     "χαριν"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 5.71,
+    "place": "BJ 7.312",
+    "shared": [
+     "δοκου",
+     "τομην"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 6.66,
+    "place": "w6780",
+    "shared": [
+     "δεξια",
+     "ιακωβ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 2:10": {
+   "Revelation": {
+    "score": 5.24,
+    "place": "Rev 2:5",
+    "shared": [
+     "μνημο",
+     "ποιησ"
+    ],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 6.6,
+    "place": "Ἀριθμοί 5:26",
+    "shared": [
+     "αυτο",
+     "μνημο"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 4.55,
+    "place": "De_specialibus_legibus_lib_i_iv_ 32",
+    "shared": [
+     "αυτο",
+     "μονον",
+     "ποιησ"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 4.64,
+    "place": "AJ 15.231",
+    "shared": [
+     "εσπου",
+     "ποιησ"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 7.2,
+    "place": "w54660",
+    "shared": [
+     "αυτο",
+     "ποιησ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 2:11": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 8.71,
+    "place": "Μακκαβαίων_Αʹ 7:30",
+    "shared": [
+     "εγνωσ",
+     "ηλθεν",
+     "ωπον"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 3.87,
+    "place": "De_Posteritate_Caini 77",
+    "shared": [
+     "ηλθεν",
+     "οτε"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 6.26,
+    "place": "AJ 19.356",
+    "shared": [
+     "εγνωσ",
+     "οτε"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 8.66,
+    "place": "w55320",
+    "shared": [
+     "εγνωσ",
+     "οτε"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 2:12": {
+   "Revelation": {
+    "score": 6.13,
+    "place": "Rev 1:17",
+    "shared": [
+     "οτε",
+     "τουσ",
+     "φοβου"
+    ],
+    "reached": true
+   },
+   "Septuagint": {
+    "score": 11.86,
+    "place": "Παροιμίαι 8:27",
+    "shared": [
+     "εαυτο",
+     "οτε",
+     "ωριζε"
+    ],
+    "reached": true
+   },
+   "catholic letters": {
+    "score": 5.52,
+    "place": "1Pet 4:8",
+    "shared": [
+     "εαυτο",
+     "προ"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 6.12,
+    "place": "De_Josepho 221",
+    "shared": [
+     "προ",
+     "ωριζε"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 5.5,
+    "place": "AJ 8.25",
+    "shared": [
+     "προ",
+     "τουσ",
+     "υπεστ"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 8.6,
+    "place": "w14440",
+    "shared": [
+     "εθνων",
+     "ελθει",
+     "προ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 5.15,
+    "place": "w49140",
+    "shared": [
+     "οτε",
+     "τινασ"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 2:13": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 8.38,
+    "place": "Μακκαβαίων_Αʹ 9:18",
+    "shared": [
+     "ιουδα",
+     "λοιπο"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 3.45,
+    "place": "Legatio_Ad_Gaium 333",
+    "shared": [
+     "ιουδα",
+     "κρισε"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 6.73,
+    "place": "BJ 5.321",
+    "shared": [
+     "λοιπο",
+     "υπεκρ"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 6.3,
+    "place": "w21380",
+    "shared": [
+     "ιουδα",
+     "λοιπο"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 2:14": {
+   "Revelation": {
+    "score": 4.95,
+    "place": "Rev 22:8",
+    "shared": [
+     "οτε",
+     "προσθ"
+    ],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 9.14,
+    "place": "Ἀγγαῖος 2:3",
+    "shared": [
+     "προσθ",
+     "πωσ",
+     "υπαρχ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 7.51,
+    "place": "1John 3:19",
+    "shared": [
+     "αληθε",
+     "προσθ"
+    ],
+    "reached": true
+   },
+   "Philo": {
+    "score": 6.11,
+    "place": "In_Flaccum 164",
+    "shared": [
+     "αληθε",
+     "ειδον",
+     "υπαρχ"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 6.39,
+    "place": "Vita 141",
+    "shared": [
+     "αληθε",
+     "ειπον",
+     "παντω"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 7.24,
+    "place": "w38860",
+    "shared": [
+     "αληθε",
+     "εθνη"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 7.04,
+    "place": "w39980",
+    "shared": [
+     "αλλ",
+     "ειπον",
+     "οτε"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 36.06,
+    "place": "1Q14 f8_10:4–7",
+    "shared": [
+     "αληθε→כזב",
+     "ιουδα→יהוד",
+     "ιουδα→ירושלמ",
+     "προσθ→יספ"
+    ],
+    "reached": false
+   }
+  },
+  "Gal 2:15": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 6.0,
+    "place": "Μακκαβαίων_Αʹ 2:48",
+    "shared": [
+     "αμαρτ",
+     "εθνων"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 3.58,
+    "place": "Legatio_Ad_Gaium 159",
+    "shared": [
+     "ιουδα",
+     "φυσει"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 4.54,
+    "place": "BJ 3.161",
+    "shared": [
+     "ιουδα",
+     "φυσει"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 4.9,
+    "place": "w69080",
+    "shared": [
+     "εθνων",
+     "ιουδα"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 2:16": {
+   "Revelation": {
+    "score": 4.43,
+    "place": "Rev 1:2",
+    "shared": [
+     "ιησου",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 9.8,
+    "place": "Ψαλμοί 64:3",
+    "shared": [
+     "πασα",
+     "σαρξ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 12.48,
+    "place": "Jas 2:24",
+    "shared": [
+     "δικαι",
+     "εργων",
+     "πιστε",
+     "ρωποσ"
+    ],
+    "reached": true
+   },
+   "Philo": {
+    "score": 6.73,
+    "place": "Quod_deus_sit_immutabilis 140",
+    "shared": [
+     "δικαι",
+     "πασα",
+     "σαρξ"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 6.1,
+    "place": "CA 2.163",
+    "shared": [
+     "δικαι",
+     "νομου",
+     "πιστε"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 8.39,
+    "place": "w66800",
+    "shared": [
+     "ειδοτ",
+     "ιησου",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 6.88,
+    "place": "w28060",
+    "shared": [
+     "δικαι",
+     "ιησου",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 23.85,
+    "place": "4Q375 f1i:6–9",
+    "shared": [
+     "δικαι→צדיק",
+     "πιστε→אמנ",
+     "χριστ→שיח"
+    ],
+    "reached": false
+   }
+  },
+  "Gal 2:17": {
+   "Revelation": {
+    "score": 4.25,
+    "place": "Rev 1:5",
+    "shared": [
+     "αμαρτ",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 8.81,
+    "place": "Ἰώβ 31:8",
+    "shared": [
+     "αρα",
+     "γενοι"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 7.34,
+    "place": "1Pet 2:22",
+    "shared": [
+     "αμαρτ",
+     "ευρεθ"
+    ],
+    "reached": true
+   },
+   "Philo": {
+    "score": 3.62,
+    "place": "De_somniis_lib_i_ii_ 7",
+    "shared": [
+     "αρα",
+     "δικαι"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 5.63,
+    "place": "AJ 4.49",
+    "shared": [
+     "γενοι",
+     "ευρεθ"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 9.97,
+    "place": "w28780",
+    "shared": [
+     "αμαρτ",
+     "δικαι",
+     "ευρεθ"
+    ],
+    "reached": true
+   },
+   "Sibyllines (OCR)": {
+    "score": 5.76,
+    "place": "w4880",
+    "shared": [
+     "αρα",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 40.06,
+    "place": "4Q521 f2ii+4:2–5",
+    "shared": [
+     "δικαι→צדיק",
+     "ευρεθ→מצא",
+     "ζητου→בקש",
+     "ζητου→סוג"
+    ],
+    "reached": true
+   }
+  },
+  "Gal 2:18": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 4.38,
+    "place": "Τωβίτ 13:10",
+    "shared": [
+     "οικοδ",
+     "παλιν"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 5.58,
+    "place": "Legatio_Ad_Gaium 323",
+    "shared": [
+     "αυτον",
+     "ελυσα"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 5.62,
+    "place": "AJ 17.300",
+    "shared": [
+     "αυτον",
+     "ισταν"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 2:19": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 8.06,
+    "place": "Παραλειπομένων_Βʹ 15:3",
+    "shared": [
+     "θεω",
+     "νομω"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 6.54,
+    "place": "1Pet 3:18",
+    "shared": [
+     "απεθα",
+     "θεω",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 4.01,
+    "place": "De_opificio_mundi 3",
+    "shared": [
+     "νομου",
+     "νομω"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 4.67,
+    "place": "AJ 11.124",
+    "shared": [
+     "θεω",
+     "νομω"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 8.11,
+    "place": "w68620",
+    "shared": [
+     "εσταυ",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 6.18,
+    "place": "w16640",
+    "shared": [
+     "νομου",
+     "νομω"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 2:20": {
+   "Revelation": {
+    "score": 4.02,
+    "place": "Rev 1:2",
+    "shared": [
+     "θεου",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 7.18,
+    "place": "Γένεσις 22:12",
+    "shared": [
+     "αγαπη",
+     "νυν",
+     "υιου"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 7.48,
+    "place": "2John 1:3",
+    "shared": [
+     "αγαπη",
+     "θεου",
+     "υιου",
+     "χριστ"
+    ],
+    "reached": true
+   },
+   "Philo": {
+    "score": 4.74,
+    "place": "Legum_allegoriarum_libri_i_iii 181",
+    "shared": [
+     "εαυτο",
+     "εμοι",
+     "εμου",
+     "θεου"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 5.91,
+    "place": "AJ 6.228",
+    "shared": [
+     "εμοι",
+     "εμου",
+     "πιστε"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 9.95,
+    "place": "w76120",
+    "shared": [
+     "εμοι",
+     "νυν",
+     "ουκετ"
+    ],
+    "reached": true
+   },
+   "Sibyllines (OCR)": {
+    "score": 6.32,
+    "place": "w26540",
+    "shared": [
+     "δοντο",
+     "εαυτο"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 25.27,
+    "place": "CD 2:11–14",
+    "shared": [
+     "αγαπη→שנא",
+     "νυν→עתה",
+     "χριστ→שיח"
+    ],
+    "reached": false
+   }
+  },
+  "Gal 2:21": {
+   "Revelation": {
+    "score": 4.02,
+    "place": "Rev 1:2",
+    "shared": [
+     "θεου",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 8.24,
+    "place": "Ἐκκλησιαστικός 20:23",
+    "shared": [
+     "δωρεα",
+     "χαριν"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 6.3,
+    "place": "1Pet 3:18",
+    "shared": [
+     "απεθα",
+     "δικαι",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 5.09,
+    "place": "De_Josepho 231",
+    "shared": [
+     "δωρεα",
+     "χαριν"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 5.67,
+    "place": "Vita 425",
+    "shared": [
+     "απεθα",
+     "δωρεα",
+     "θεου"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 5.61,
+    "place": "w71540",
+    "shared": [
+     "θεου",
+     "χαριν"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 5.76,
+    "place": "w4880",
+    "shared": [
+     "αρα",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 29.75,
+    "place": "4Q439 f1i+2:5–8",
+    "shared": [
+     "αθετω→בגד",
+     "δικαι→צדיק",
+     "χαριν→מצא"
+    ],
+    "reached": false
+   }
+  },
+  "Gal 3:1": {
+   "Revelation": {
+    "score": 4.43,
+    "place": "Rev 1:2",
+    "shared": [
+     "ιησου",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 7.71,
+    "place": "Ἱερεμίας 39:13",
+    "shared": [
+     "κατ",
+     "οφθαλ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 6.52,
+    "place": "1Pet 1:1",
+    "shared": [
+     "γαλατ",
+     "ιησου",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 4.68,
+    "place": "De_fuga_et_inventione 123",
+    "shared": [
+     "ανοητ",
+     "οφθαλ"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 6.03,
+    "place": "BJ 1.672",
+    "shared": [
+     "γαλατ",
+     "οισ"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 8.11,
+    "place": "w68620",
+    "shared": [
+     "εσταυ",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 4.59,
+    "place": "w3860",
+    "shared": [
+     "ιησου",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 3:2": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 6.76,
+    "place": "Δανιήλ_(translatio_Graeca) 2:3",
+    "shared": [
+     "θελω",
+     "πνευμ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 9.91,
+    "place": "Jas 2:24",
+    "shared": [
+     "εργων",
+     "μονον",
+     "πιστε"
+    ],
+    "reached": true
+   },
+   "Philo": {
+    "score": 4.28,
+    "place": "De_decalogo 59",
+    "shared": [
+     "μαθει",
+     "μονον",
+     "πιστε"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 6.01,
+    "place": "AJ 20.44",
+    "shared": [
+     "ελαβε",
+     "μονον",
+     "νομου"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 6.05,
+    "place": "w66000",
+    "shared": [
+     "εργων",
+     "πνευμ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 5.26,
+    "place": "w21920",
+    "shared": [
+     "μονον",
+     "πνευμ"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 3:3": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 6.58,
+    "place": "Ἰεζεκιήλ 36:26",
+    "shared": [
+     "πνευμ",
+     "σαρκι"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 5.1,
+    "place": "1Pet 4:6",
+    "shared": [
+     "πνευμ",
+     "σαρκι"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 5.39,
+    "place": "In_Flaccum 15",
+    "shared": [
+     "αρξαμ",
+     "νυν",
+     "τελει"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 3.82,
+    "place": "AJ 13.390",
+    "shared": [
+     "αρξαμ",
+     "νυν"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 5.18,
+    "place": "w35880",
+    "shared": [
+     "νυν",
+     "τελει"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 3:4": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 3:5": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 5.41,
+    "place": "Μακκαβαίων_Βʹ 4:14",
+    "shared": [
+     "νομου",
+     "χορηγ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 6.36,
+    "place": "2Pet 1:5",
+    "shared": [
+     "πιστε",
+     "χορηγ"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 4.63,
+    "place": "De_vita_Mosis_lib_i_ii_ 13",
+    "shared": [
+     "δυναμ",
+     "νομου",
+     "χορηγ"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 4.66,
+    "place": "AJ 4.210",
+    "shared": [
+     "ακοησ",
+     "δυναμ"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 6.05,
+    "place": "w66000",
+    "shared": [
+     "εργων",
+     "πνευμ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 3:6": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 17.74,
+    "place": "Γένεσις 15:6",
+    "shared": [
+     "δικαι",
+     "ελογι",
+     "θεω",
+     "στευσ"
+    ],
+    "reached": true
+   },
+   "catholic letters": {
+    "score": 14.31,
+    "place": "Jas 2:23",
+    "shared": [
+     "αβραα",
+     "δικαι",
+     "ελογι",
+     "θεω",
+     "στευσ"
+    ],
+    "reached": true
+   },
+   "Philo": {
+    "score": 6.52,
+    "place": "De_mutatione_nominum 177",
+    "shared": [
+     "αβραα",
+     "δικαι",
+     "ελογι",
+     "θεω",
+     "στευσ"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 4.09,
+    "place": "AJ 16.42",
+    "shared": [
+     "δικαι",
+     "καθωσ"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 4.75,
+    "place": "w19640",
+    "shared": [
+     "αβραα",
+     "δικαι"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 3:7": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 9.21,
+    "place": "Παραλειπομένων_Αʹ 1:28",
+    "shared": [
+     "αβραα",
+     "υιοι"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 6.16,
+    "place": "Jas 1:3",
+    "shared": [
+     "γινωσ",
+     "πιστε"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 3.58,
+    "place": "De_specialibus_legibus_lib_i_iv_ 154",
+    "shared": [
+     "ουτοι",
+     "υιοι"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 5.26,
+    "place": "BJ 3.345",
+    "shared": [
+     "ουτοι",
+     "πιστε"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 5.79,
+    "place": "w75420",
+    "shared": [
+     "αβραα",
+     "πιστε"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 6.73,
+    "place": "w4880",
+    "shared": [
+     "αρα",
+     "γινωσ"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 3:8": {
+   "Revelation": {
+    "score": 6.4,
+    "place": "Rev 15:4",
+    "shared": [
+     "δικαι",
+     "εθνη",
+     "παντα"
+    ],
+    "reached": true
+   },
+   "Septuagint": {
+    "score": 11.27,
+    "place": "Γένεσις 18:18",
+    "shared": [
+     "αβραα",
+     "εθνη",
+     "ευλογ",
+     "παντα"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 7.86,
+    "place": "Jas 2:23",
+    "shared": [
+     "αβραα",
+     "γραφη",
+     "δικαι"
+    ],
+    "reached": true
+   },
+   "Philo": {
+    "score": 5.03,
+    "place": "De_vita_Mosis_lib_i_ii_ 19",
+    "shared": [
+     "θεοσ",
+     "ιδουσ",
+     "παντα"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 6.08,
+    "place": "BJ 4.362",
+    "shared": [
+     "δικαι",
+     "θεοσ",
+     "παντα"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 9.18,
+    "place": "w31960",
+    "shared": [
+     "δικαι",
+     "ευλογ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 4.85,
+    "place": "w23540",
+    "shared": [
+     "ιδουσ",
+     "παντα"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 34.24,
+    "place": "4Q286 f7ii:6–9",
+    "shared": [
+     "αβραα→שרה",
+     "δικαι→ועב",
+     "δικαι→עול",
+     "πιστε→אמנ"
+    ],
+    "reached": false
+   }
+  },
+  "Gal 3:9": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 7.89,
+    "place": "Μακκαβαίων_Βʹ 1:2",
+    "shared": [
+     "αβραα",
+     "πιστω"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 7.28,
+    "place": "1Pet 4:19",
+    "shared": [
+     "πιστω",
+     "ωστε"
+    ],
+    "reached": true
+   },
+   "Philo": {
+    "score": 3.76,
+    "place": "Legum_allegoriarum_libri_i_iii 217",
+    "shared": [
+     "αβραα",
+     "ευλογ",
+     "συν"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 4.55,
+    "place": "Vita 46",
+    "shared": [
+     "πιστε",
+     "συν",
+     "ωστε"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 7.82,
+    "place": "w52460",
+    "shared": [
+     "πιστε",
+     "πιστω"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 4.23,
+    "place": "w7200",
+    "shared": [
+     "πιστε",
+     "συν"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 3:10": {
+   "Revelation": {
+    "score": 5.27,
+    "place": "Rev 13:15",
+    "shared": [
+     "οσοι",
+     "ποιησ"
+    ],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 17.76,
+    "place": "Δευτερονόμιον 27:26",
+    "shared": [
+     "καταρ",
+     "μενει",
+     "νομου",
+     "πασ",
+     "πασιν",
+     "ποιησ"
+    ],
+    "reached": true
+   },
+   "catholic letters": {
+    "score": 5.75,
+    "place": "1John 3:9",
+    "shared": [
+     "μενει",
+     "πασ"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 6.82,
+    "place": "De_somniis_lib_i_ii_ 175",
+    "shared": [
+     "βιβλι",
+     "γεγρα",
+     "νομου"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 6.01,
+    "place": "CA 2.296",
+    "shared": [
+     "βιβλι",
+     "γεγρα"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 7.86,
+    "place": "w47380",
+    "shared": [
+     "βιβλι",
+     "οσοι"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 5.97,
+    "place": "w11980",
+    "shared": [
+     "εργων",
+     "οσοι"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 3:11": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 11.72,
+    "place": "Ἀμβακούμ 2:4",
+    "shared": [
+     "δικαι",
+     "ζησετ",
+     "πιστε"
+    ],
+    "reached": true
+   },
+   "catholic letters": {
+    "score": 4.23,
+    "place": "Jas 2:23",
+    "shared": [
+     "δικαι",
+     "θεω"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 4.29,
+    "place": "De_Josepho 264",
+    "shared": [
+     "ζησετ",
+     "ουδει"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 7.25,
+    "place": "CA 2.268",
+    "shared": [
+     "δηλον",
+     "νομω"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 7.05,
+    "place": "w13820",
+    "shared": [
+     "ουδει",
+     "πιστε"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 4.12,
+    "place": "w7200",
+    "shared": [
+     "δικαι",
+     "πιστε"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 28.74,
+    "place": "1QpHab 7:14–17",
+    "shared": [
+     "δικαι→צדיק",
+     "ζησετ→חיה",
+     "πιστε→אמונ"
+    ],
+    "reached": false
+   }
+  },
+  "Gal 3:12": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 8.81,
+    "place": "Ἀμβακούμ 2:4",
+    "shared": [
+     "ζησετ",
+     "πιστε"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 4.56,
+    "place": "De_congressu_eruditionis_gratia 86",
+    "shared": [
+     "ζησετ",
+     "ποιησ"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 3.79,
+    "place": "AJ 13.378",
+    "shared": [
+     "αλλ",
+     "πιστε",
+     "ποιησ"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 5.68,
+    "place": "w51360",
+    "shared": [
+     "αλλ",
+     "ποιησ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 5.07,
+    "place": "w39980",
+    "shared": [
+     "αλλ",
+     "νομοσ"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 3:13": {
+   "Revelation": {
+    "score": 5.27,
+    "place": "Rev 22:19",
+    "shared": [
+     "γεγρα",
+     "ξυλου"
+    ],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 9.97,
+    "place": "The_Old_Testament_in_Greek 9:7",
+    "shared": [
+     "αρασ",
+     "γεγρα",
+     "νομου"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 4.3,
+    "place": "2John 1:9",
+    "shared": [
+     "πασ",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 5.45,
+    "place": "De_sobrietate 51",
+    "shared": [
+     "αρασ",
+     "καταρ"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 7.02,
+    "place": "AJ 5.70",
+    "shared": [
+     "αρασ",
+     "γεγρα"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 6.99,
+    "place": "w64860",
+    "shared": [
+     "αρασ",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 5.28,
+    "place": "w3480",
+    "shared": [
+     "γενομ",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 37.77,
+    "place": "4Q524 f14:1–4",
+    "shared": [
+     "αρασ→קלל",
+     "καταρ→קלל",
+     "κρεμα→תלה",
+     "ξυλου→עצ"
+    ],
+    "reached": false
+   }
+  },
+  "Gal 3:14": {
+   "Revelation": {
+    "score": 4.43,
+    "place": "Rev 1:2",
+    "shared": [
+     "ιησου",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 9.29,
+    "place": "Γένεσις 18:18",
+    "shared": [
+     "αβραα",
+     "εθνη",
+     "ευλογ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 5.32,
+    "place": "1Pet 1:3",
+    "shared": [
+     "ευλογ",
+     "ιησου",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 4.34,
+    "place": "Legum_allegoriarum_libri_i_iii 37",
+    "shared": [
+     "λαβωμ",
+     "πνευμ"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 4.73,
+    "place": "AJ 5.88",
+    "shared": [
+     "εθνη",
+     "ιησου"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 5.94,
+    "place": "w68600",
+    "shared": [
+     "ευλογ",
+     "πιστε"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 5.35,
+    "place": "w11640",
+    "shared": [
+     "αβραα",
+     "ιησου"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 3:15": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 7.53,
+    "place": "Γένεσις 43:13",
+    "shared": [
+     "αδελφ",
+     "ρωπον"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 4.82,
+    "place": "1John 5:16",
+    "shared": [
+     "αδελφ",
+     "λεγω"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 4.36,
+    "place": "De_mutatione_nominum 52",
+    "shared": [
+     "θηκην",
+     "ρωπου"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 7.68,
+    "place": "AJ 17.34",
+    "shared": [
+     "αδελφ",
+     "ομωσ",
+     "ρωπον",
+     "ρωπου"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 6.41,
+    "place": "w65800",
+    "shared": [
+     "λεγω",
+     "ομωσ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 4.84,
+    "place": "w15060",
+    "shared": [
+     "αδελφ",
+     "ρωπου"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 3:16": {
+   "Revelation": {
+    "score": 3.55,
+    "place": "Rev 10:9",
+    "shared": [
+     "αλλ",
+     "λεγει"
+    ],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 8.97,
+    "place": "Γένεσις 17:5",
+    "shared": [
+     "αβραα",
+     "αλλ",
+     "πολλω"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 3.58,
+    "place": "1John 5:6",
+    "shared": [
+     "αλλ",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 4.51,
+    "place": "Quis_rerum_divinarum_heres_sit 267",
+    "shared": [
+     "ερρεθ",
+     "σπερμ"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 4.97,
+    "place": "AJ 12.198",
+    "shared": [
+     "επαγγ",
+     "πολλω"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 8.38,
+    "place": "w62300",
+    "shared": [
+     "πολλω",
+     "σπερμ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 4.81,
+    "place": "w28060",
+    "shared": [
+     "λεγει",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 27.17,
+    "place": "4Q225 f2i:4–7",
+    "shared": [
+     "αβραα→אברהמ",
+     "λεγει→אדני",
+     "σπερμ→זרע"
+    ],
+    "reached": false
+   }
+  },
+  "Gal 3:17": {
+   "Revelation": {
+    "score": 3.21,
+    "place": "Rev 20:6",
+    "shared": [
+     "ετη",
+     "θεου"
+    ],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 10.15,
+    "place": "Ἔξοδος 12:40",
+    "shared": [
+     "ετη",
+     "τετρα",
+     "τριακ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 4.24,
+    "place": "Jas 3:9",
+    "shared": [
+     "γεγον",
+     "θεου"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 7.46,
+    "place": "De_Josepho 121",
+    "shared": [
+     "γεγον",
+     "ετη",
+     "τριακ"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 9.51,
+    "place": "BJ 7.436",
+    "shared": [
+     "γεγον",
+     "ετη",
+     "τριακ"
+    ],
+    "reached": true
+   },
+   "Testaments (OCR)": {
+    "score": 8.23,
+    "place": "w20020",
+    "shared": [
+     "ετη",
+     "τριακ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 6.24,
+    "place": "w4060",
+    "shared": [
+     "γεγον",
+     "θεου"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 37.32,
+    "place": "4Q364 f26bii+e:1–4",
+    "shared": [
+     "ετη→ארבעימ",
+     "θηκην→ארונ",
+     "ργησα→ירד"
+    ],
+    "reached": false
+   }
+  },
+  "Gal 3:18": {
+   "Revelation": {
+    "score": 7.75,
+    "place": "Rev 21:7",
+    "shared": [
+     "θεοσ",
+     "κληρο"
+    ],
+    "reached": true
+   },
+   "Septuagint": {
+    "score": 7.87,
+    "place": "Γένεσις 28:4",
+    "shared": [
+     "αβραα",
+     "θεοσ",
+     "κληρο"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 4.29,
+    "place": "Jas 2:5",
+    "shared": [
+     "θεοσ",
+     "κληρο"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 5.0,
+    "place": "De_Cherubim 45",
+    "shared": [
+     "αβραα",
+     "θεοσ",
+     "ουκετ"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 4.97,
+    "place": "AJ 3.213",
+    "shared": [
+     "κεχαρ",
+     "νομου"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 6.15,
+    "place": "w74100",
+    "shared": [
+     "επαγγ",
+     "θεοσ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 3:19": {
+   "Revelation": {
+    "score": 3.81,
+    "place": "Rev 10:8",
+    "shared": [
+     "αγγελ",
+     "χειρι"
+    ],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 11.23,
+    "place": "Λευϊτικόν 15:32",
+    "shared": [
+     "ελθη",
+     "νομοσ",
+     "σπερμ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 4.51,
+    "place": "De_specialibus_legibus_lib_i_iv_ 73",
+    "shared": [
+     "νομοσ",
+     "χαριν"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 6.04,
+    "place": "AJ 3.145",
+    "shared": [
+     "βασεω",
+     "ετεθη"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 8.64,
+    "place": "w41280",
+    "shared": [
+     "αχρισ",
+     "ελθη"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 3:20": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 4.51,
+    "place": "Βασιλειῶν_Γʹ 19:2",
+    "shared": [
+     "ενοσ",
+     "θεοσ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 4.1,
+    "place": "De_somniis_lib_i_ii_ 142",
+    "shared": [
+     "θεοσ",
+     "μεσιτ"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 7.35,
+    "place": "w64760",
+    "shared": [
+     "θεοσ",
+     "μεσιτ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 3:21": {
+   "Revelation": {
+    "score": 6.06,
+    "place": "Rev 19:8",
+    "shared": [
+     "δικαι",
+     "εδοθη"
+    ],
+    "reached": true
+   },
+   "Septuagint": {
+    "score": 9.18,
+    "place": "Ἀριθμοί 15:16",
+    "shared": [
+     "δικαι",
+     "νομοσ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 5.33,
+    "place": "1Pet 3:18",
+    "shared": [
+     "δικαι",
+     "ζωοπο"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 5.76,
+    "place": "De_specialibus_legibus_lib_i_iv_ 205",
+    "shared": [
+     "δικαι",
+     "δυναμ",
+     "νομοσ",
+     "οντωσ"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 5.6,
+    "place": "CA 2.163",
+    "shared": [
+     "δικαι",
+     "θεου",
+     "νομου"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 7.22,
+    "place": "w16940",
+    "shared": [
+     "εδοθη",
+     "νομου"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 4.94,
+    "place": "w20580",
+    "shared": [
+     "δικαι",
+     "νομου"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 3:22": {
+   "Revelation": {
+    "score": 5.83,
+    "place": "Rev 1:5",
+    "shared": [
+     "αμαρτ",
+     "ιησου",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 7.06,
+    "place": "Δανιήλ_(translatio_Graeca) 2:16",
+    "shared": [
+     "δοθη",
+     "παντα"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 5.13,
+    "place": "2Pet 3:4",
+    "shared": [
+     "επαγγ",
+     "παντα"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 3.51,
+    "place": "De_ebrietate 11",
+    "shared": [
+     "αμαρτ",
+     "γραφη"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 5.66,
+    "place": "AJ 17.291",
+    "shared": [
+     "εκλει",
+     "παντα"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 5.04,
+    "place": "w69060",
+    "shared": [
+     "ιησου",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 4.74,
+    "place": "w1440",
+    "shared": [
+     "πιστε",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 26.99,
+    "place": "4Q375 f1i:6–9",
+    "shared": [
+     "εκλει→בחר",
+     "πιστε→אמנ",
+     "χριστ→שיח"
+    ],
+    "reached": false
+   }
+  },
+  "Gal 3:23": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 7.35,
+    "place": "Μακκαβαίων_Αʹ 2:22",
+    "shared": [
+     "ελθει",
+     "νομον"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 4.33,
+    "place": "In_Flaccum 150",
+    "shared": [
+     "νομον",
+     "πιστι"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 4.25,
+    "place": "BJ 3.261",
+    "shared": [
+     "μελλο",
+     "προ"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 5.91,
+    "place": "w63380",
+    "shared": [
+     "ελθει",
+     "προ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 3:24": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 9.18,
+    "place": "Ἀριθμοί 15:16",
+    "shared": [
+     "δικαι",
+     "νομοσ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 4.04,
+    "place": "1John 2:18",
+    "shared": [
+     "γεγον",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 4.64,
+    "place": "De_plantatione 132",
+    "shared": [
+     "γεγον",
+     "νομοσ",
+     "ωστε"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 5.11,
+    "place": "AJ 10.155",
+    "shared": [
+     "γεγον",
+     "δικαι",
+     "παιδα"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 4.83,
+    "place": "w66360",
+    "shared": [
+     "χριστ",
+     "ωστε"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 6.78,
+    "place": "w17360",
+    "shared": [
+     "γεγον",
+     "δικαι"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 28.13,
+    "place": "4Q408 f3+3a:4–7",
+    "shared": [
+     "δικαι→צדיק",
+     "παιδα→נער",
+     "πιστε→אמנ"
+    ],
+    "reached": false
+   }
+  },
+  "Gal 3:25": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 5.04,
+    "place": "Βασιλειῶν_Γʹ 12:24k",
+    "shared": [
+     "ελθου",
+     "παιδα"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 3.08,
+    "place": "De_Abrahamo 273",
+    "shared": [
+     "ουκετ",
+     "πιστε"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 4.82,
+    "place": "BJ 3.535",
+    "shared": [
+     "ελθου",
+     "πιστε"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 8.86,
+    "place": "w63680",
+    "shared": [
+     "εσμεν",
+     "παιδα"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 3:26": {
+   "Revelation": {
+    "score": 6.04,
+    "place": "Rev 1:2",
+    "shared": [
+     "θεου",
+     "ιησου",
+     "χριστ"
+    ],
+    "reached": true
+   },
+   "Septuagint": {
+    "score": 8.31,
+    "place": "Ψαλμοὶ_Σαλομῶντος 17:30",
+    "shared": [
+     "θεου",
+     "παντε",
+     "υιοι"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 4.32,
+    "place": "De_confusione_linguarum 147",
+    "shared": [
+     "θεου",
+     "παντε",
+     "υιοι"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 3.8,
+    "place": "AJ 1.76",
+    "shared": [
+     "θεου",
+     "παντε"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 6.46,
+    "place": "w64200",
+    "shared": [
+     "θεου",
+     "ιησου",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 7.12,
+    "place": "w3860",
+    "shared": [
+     "θεου",
+     "ιησου",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 3:27": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 3:28": {
+   "Revelation": {
+    "score": 5.2,
+    "place": "Rev 1:1",
+    "shared": [
+     "δουλο",
+     "ιησου",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 10.2,
+    "place": "Γένεσις 7:2",
+    "shared": [
+     "αρσεν",
+     "θηλυ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 8.37,
+    "place": "Jude 1:1",
+    "shared": [
+     "δουλο",
+     "ιησου",
+     "ιουδα",
+     "χριστ"
+    ],
+    "reached": true
+   },
+   "Philo": {
+    "score": 5.84,
+    "place": "Quod_omnis_probus_liber_sit 52",
+    "shared": [
+     "δουλο",
+     "ελευθ",
+     "παντε"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 6.81,
+    "place": "AJ 18.63",
+    "shared": [
+     "ελλην",
+     "ιησου",
+     "ιουδα",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 7.08,
+    "place": "w53940",
+    "shared": [
+     "δουλο",
+     "ελευθ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 5.41,
+    "place": "w12620",
+    "shared": [
+     "δουλο",
+     "παντε"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 31.25,
+    "place": "4Q381 f33ab+35:8–11",
+    "shared": [
+     "αρσεν→זכר",
+     "αρσεν→מעל",
+     "θηλυ→זכר",
+     "ιουδα→יהוד"
+    ],
+    "reached": false
+   }
+  },
+  "Gal 3:29": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 9.05,
+    "place": "Γένεσις 28:4",
+    "shared": [
+     "αβραα",
+     "κληρο",
+     "σπερμ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 6.23,
+    "place": "Quis_rerum_divinarum_heres_sit 313",
+    "shared": [
+     "αβραα",
+     "κληρο",
+     "σπερμ"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 4.3,
+    "place": "AJ 6.62",
+    "shared": [
+     "κατ",
+     "κληρο"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 7.64,
+    "place": "w69520",
+    "shared": [
+     "αβραα",
+     "σπερμ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 5.76,
+    "place": "w4880",
+    "shared": [
+     "αρα",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 29.38,
+    "place": "4Q225 f2i:4–7",
+    "shared": [
+     "αβραα→אברהמ",
+     "κληρο→ירש",
+     "σπερμ→זרע"
+    ],
+    "reached": false
+   }
+  },
+  "Gal 4:1": {
+   "Revelation": {
+    "score": 7.44,
+    "place": "Rev 22:21",
+    "shared": [
+     "κυριο",
+     "παντω"
+    ],
+    "reached": true
+   },
+   "Septuagint": {
+    "score": 8.04,
+    "place": "Μακκαβαίων_Αʹ 11:36",
+    "shared": [
+     "ουδεν",
+     "χρονο"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 4.39,
+    "place": "Jas 1:1",
+    "shared": [
+     "δουλο",
+     "κυριο"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 4.87,
+    "place": "Legatio_Ad_Gaium 286",
+    "shared": [
+     "κυριο",
+     "λεγω",
+     "ουδεν"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 5.73,
+    "place": "AJ 1.131",
+    "shared": [
+     "ουδεν",
+     "παντω",
+     "χρονο"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 10.17,
+    "place": "w48860",
+    "shared": [
+     "δουλο",
+     "κυριο",
+     "παντω"
+    ],
+    "reached": true
+   },
+   "Sibyllines (OCR)": {
+    "score": 7.27,
+    "place": "w37140",
+    "shared": [
+     "δουλο",
+     "κυριο",
+     "χρονο"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 30.6,
+    "place": "4Q365 f33a_b:1–4",
+    "shared": [
+     "κληρο→ירש",
+     "λεγω→משה",
+     "φερει→כנעני"
+    ],
+    "reached": false
+   }
+  },
+  "Gal 4:2": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 6.98,
+    "place": "Γένεσις 28:21",
+    "shared": [
+     "οικον",
+     "πατρο"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 3.91,
+    "place": "Quis_rerum_divinarum_heres_sit 222",
+    "shared": [
+     "αχρι",
+     "τροπο"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 6.14,
+    "place": "AJ 15.108",
+    "shared": [
+     "θεσμι",
+     "τροπο"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 6.19,
+    "place": "w4360",
+    "shared": [
+     "αχρι",
+     "πατρο"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 4:3": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 8.36,
+    "place": "Σοφία_Σαλομῶντος 7:17",
+    "shared": [
+     "κοσμο",
+     "στοιχ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 4.08,
+    "place": "Quis_rerum_divinarum_heres_sit 140",
+    "shared": [
+     "κοσμο",
+     "στοιχ"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 3.1,
+    "place": "AJ 1.21",
+    "shared": [
+     "κοσμο",
+     "οτε"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 6.73,
+    "place": "w9480",
+    "shared": [
+     "ημεν",
+     "οτε"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 7.03,
+    "place": "w820",
+    "shared": [
+     "ημεν",
+     "οτε"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 4:4": {
+   "Revelation": {
+    "score": 5.14,
+    "place": "Rev 6:11",
+    "shared": [
+     "πληρω",
+     "χρονο"
+    ],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 9.22,
+    "place": "Ἱερεμίας 21:1",
+    "shared": [
+     "απεστ",
+     "γενομ",
+     "οτε",
+     "υιον"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 8.04,
+    "place": "1John 4:9",
+    "shared": [
+     "απεστ",
+     "θεοσ",
+     "υιον"
+    ],
+    "reached": true
+   },
+   "Philo": {
+    "score": 5.16,
+    "place": "De_migratione_Abrahami 141",
+    "shared": [
+     "γυναι",
+     "οτε",
+     "υιον"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 5.9,
+    "place": "AJ 12.324",
+    "shared": [
+     "γενομ",
+     "νομον",
+     "χρονο"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 6.17,
+    "place": "w71340",
+    "shared": [
+     "γενομ",
+     "υιον"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 6.1,
+    "place": "w16580",
+    "shared": [
+     "νομον",
+     "υιον"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 27.26,
+    "place": "4Q367 f1a_b:5–8",
+    "shared": [
+     "γυναι→בת",
+     "πληρω→מלא",
+     "υιον→ילד"
+    ],
+    "reached": false
+   }
+  },
+  "Gal 4:5": {
+   "Revelation": {
+    "score": 3.38,
+    "place": "Rev 3:18",
+    "shared": [
+     "αγορα",
+     "τουσ"
+    ],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 6.12,
+    "place": "Μακκαβαίων_Δ΄ 18:10",
+    "shared": [
+     "νομον",
+     "τουσ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 3.11,
+    "place": "De_gigantibus 21",
+    "shared": [
+     "νομον",
+     "τουσ"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 3.59,
+    "place": "AJ 3.263",
+    "shared": [
+     "νομον",
+     "τουσ"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 5.71,
+    "place": "w54760",
+    "shared": [
+     "αγορα",
+     "τουσ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 4.84,
+    "place": "w40060",
+    "shared": [
+     "νομον",
+     "τουσ"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 4:6": {
+   "Revelation": {
+    "score": 5.57,
+    "place": "Rev 17:17",
+    "shared": [
+     "θεοσ",
+     "καρδι",
+     "τασ"
+    ],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 7.64,
+    "place": "Παραλειπομένων_Αʹ 4:21",
+    "shared": [
+     "πατηρ",
+     "υιοι",
+     "υιου"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 6.89,
+    "place": "1John 4:14",
+    "shared": [
+     "απεστ",
+     "πατηρ"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 3.7,
+    "place": "Legum_allegoriarum_libri_i_iii 96",
+    "shared": [
+     "απεστ",
+     "θεοσ",
+     "τασ"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 4.88,
+    "place": "BJ 3.375",
+    "shared": [
+     "θεοσ",
+     "πατηρ",
+     "τασ"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 7.99,
+    "place": "w2020",
+    "shared": [
+     "θεοσ",
+     "πνευμ",
+     "υιου"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 8.15,
+    "place": "w39120",
+    "shared": [
+     "καρδι",
+     "πνευμ",
+     "τασ"
+    ],
+    "reached": true
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 4:7": {
+   "Revelation": {
+    "score": 9.06,
+    "place": "Rev 21:7",
+    "shared": [
+     "κληρο",
+     "υιοσ"
+    ],
+    "reached": true
+   },
+   "Septuagint": {
+    "score": 6.95,
+    "place": "Ἀριθμοί 32:19",
+    "shared": [
+     "κληρο",
+     "ουκετ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 5.14,
+    "place": "1John 5:5",
+    "shared": [
+     "θεου",
+     "υιοσ"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 4.47,
+    "place": "Quis_rerum_divinarum_heres_sit 42",
+    "shared": [
+     "δουλο",
+     "κληρο",
+     "ουκετ",
+     "υιοσ",
+     "ωστε"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 5.07,
+    "place": "BJ 1.40",
+    "shared": [
+     "κληρο",
+     "υιοσ"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 5.24,
+    "place": "w68520",
+    "shared": [
+     "θεου",
+     "υιοσ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 5.43,
+    "place": "w38560",
+    "shared": [
+     "θεου",
+     "υιοσ"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 4:8": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 11.33,
+    "place": "Κριταί_(Cod._Alexandrinus) 10:13",
+    "shared": [
+     "εδουλ",
+     "θεοισ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 4.97,
+    "place": "1Pet 4:6",
+    "shared": [
+     "θεον",
+     "μεν"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 5.61,
+    "place": "De_migratione_Abrahami 132",
+    "shared": [
+     "θεον",
+     "ουσιν",
+     "φυσει"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 5.94,
+    "place": "BJ 7.294",
+    "shared": [
+     "μεν",
+     "φυσει"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 7.18,
+    "place": "w58420",
+    "shared": [
+     "ειδοτ",
+     "θεον"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 4:9": {
+   "Revelation": {
+    "score": 3.44,
+    "place": "Rev 7:2",
+    "shared": [
+     "θεου",
+     "οισ"
+    ],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 9.06,
+    "place": "Παροιμίαι 10:9",
+    "shared": [
+     "γνωσθ",
+     "στρεφ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 4.85,
+    "place": "2Pet 3:12",
+    "shared": [
+     "θεου",
+     "στοιχ"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 6.66,
+    "place": "Legum_allegoriarum_libri_i_iii 48",
+    "shared": [
+     "ασθεν",
+     "θεον",
+     "παλιν",
+     "στρεφ"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 7.19,
+    "place": "AJ 15.141",
+    "shared": [
+     "ασθεν",
+     "μαλλο",
+     "πωσ"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 8.76,
+    "place": "w42340",
+    "shared": [
+     "γνοντ",
+     "πωσ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 5.81,
+    "place": "w25780",
+    "shared": [
+     "νυν",
+     "πωσ"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 30.11,
+    "place": "4Q504 f1_2Rvi:3–6",
+    "shared": [
+     "ανωθε→מעל",
+     "δουλε→אדני",
+     "νυν→עתה"
+    ],
+    "reached": false
+   }
+  },
+  "Gal 4:10": {
+   "Revelation": {
+    "score": 5.55,
+    "place": "Rev 9:15",
+    "shared": [
+     "ημερα",
+     "ιαυτο"
+    ],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 10.8,
+    "place": "Ἔξοδος 23:14",
+    "shared": [
+     "ιαυτο",
+     "καιρο"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 7.23,
+    "place": "Jas 5:17",
+    "shared": [
+     "ιαυτο",
+     "μηνασ"
+    ],
+    "reached": true
+   },
+   "Philo": {
+    "score": 3.89,
+    "place": "De_specialibus_legibus_lib_i_iv_ 211",
+    "shared": [
+     "ημερα",
+     "ιαυτο"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 6.62,
+    "place": "AJ 18.224",
+    "shared": [
+     "ημερα",
+     "ιαυτο",
+     "μηνασ"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 8.86,
+    "place": "w3240",
+    "shared": [
+     "ιαυτο",
+     "μηνασ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 4:11": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 5.99,
+    "place": "Βασιλειῶν_Αʹ 23:3",
+    "shared": [
+     "πωσ",
+     "φοβου"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 2.99,
+    "place": "De_praemiis_et_poenis_et_De_exsecratio 71",
+    "shared": [
+     "πωσ",
+     "φοβου"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 3.64,
+    "place": "AJ 11.216",
+    "shared": [
+     "εικη",
+     "πωσ"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 4:12": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 8.13,
+    "place": "Βασιλειῶν_Αʹ 12:4",
+    "shared": [
+     "ηδικη",
+     "ουδεν"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 5.96,
+    "place": "Jas 3:10",
+    "shared": [
+     "αδελφ",
+     "γινεσ"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 4.11,
+    "place": "Legatio_Ad_Gaium 286",
+    "shared": [
+     "καγω",
+     "ουδεν"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 4.85,
+    "place": "Vita 386",
+    "shared": [
+     "ηδικη",
+     "καγω"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 5.66,
+    "place": "w25920",
+    "shared": [
+     "καγω",
+     "ουδεν"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 4:13": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 3.38,
+    "place": "Legum_allegoriarum_libri_i_iii 40",
+    "shared": [
+     "σαρκο",
+     "τερον"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 4.34,
+    "place": "BJ 6.32",
+    "shared": [
+     "ασθεν",
+     "τερον"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 4:14": {
+   "Revelation": {
+    "score": 6.04,
+    "place": "Rev 1:2",
+    "shared": [
+     "θεου",
+     "ιησου",
+     "χριστ"
+    ],
+    "reached": true
+   },
+   "Septuagint": {
+    "score": 7.17,
+    "place": "Ψαλμοὶ_Σαλομῶντος 2:5",
+    "shared": [
+     "θεου",
+     "ουθεν"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 7.75,
+    "place": "1John 4:2",
+    "shared": [
+     "θεου",
+     "ιησου",
+     "σαρκι",
+     "χριστ"
+    ],
+    "reached": true
+   },
+   "Philo": {
+    "score": 3.4,
+    "place": "De_somniis_lib_i_ii_ 196",
+    "shared": [
+     "αγγελ",
+     "θεου"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 4.32,
+    "place": "BJ 7.63",
+    "shared": [
+     "αγγελ",
+     "εδεξα"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 7.11,
+    "place": "w48300",
+    "shared": [
+     "ουθεν",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 7.12,
+    "place": "w38560",
+    "shared": [
+     "θεου",
+     "ιησου",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 4:15": {
+   "Revelation": {
+    "score": 4.76,
+    "place": "Rev 22:7",
+    "shared": [
+     "μακαρ",
+     "τουσ"
+    ],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 8.13,
+    "place": "Ἠσαΐας 55:4",
+    "shared": [
+     "εδωκα",
+     "μαρτυ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 7.75,
+    "place": "1John 2:11",
+    "shared": [
+     "οφθαλ",
+     "που",
+     "τουσ"
+    ],
+    "reached": true
+   },
+   "Philo": {
+    "score": 4.47,
+    "place": "De_somniis_lib_i_ii_ 231",
+    "shared": [
+     "δυνατ",
+     "μαρτυ"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 5.12,
+    "place": "BJ 7.424",
+    "shared": [
+     "δυνατ",
+     "που"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 6.56,
+    "place": "w76240",
+    "shared": [
+     "εδωκα",
+     "τουσ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 4.38,
+    "place": "w55760",
+    "shared": [
+     "δυνατ",
+     "τουσ"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 4:16": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 8.65,
+    "place": "Ψαλμοί 53:7",
+    "shared": [
+     "αληθε",
+     "εχθρο"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 4.51,
+    "place": "Legum_allegoriarum_libri_i_iii 7",
+    "shared": [
+     "αληθε",
+     "ωστε"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 4.4,
+    "place": "AJ 19.128",
+    "shared": [
+     "αληθε",
+     "γεγον"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 4:17": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 4:18": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 7.18,
+    "place": "Γένεσις 2:18",
+    "shared": [
+     "καλον",
+     "μονον"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 4.41,
+    "place": "De_specialibus_legibus_lib_i_iv_ 48",
+    "shared": [
+     "καλον",
+     "καλω",
+     "μονον"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 4.98,
+    "place": "BJ 1.333",
+    "shared": [
+     "ειναι",
+     "μονον"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 7.14,
+    "place": "w48060",
+    "shared": [
+     "καλον",
+     "καλω"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 30.71,
+    "place": "1QS 4:14–17",
+    "shared": [
+     "ζηλου→קנא",
+     "μονον→בד",
+     "παντο→צבא"
+    ],
+    "reached": false
+   }
+  },
+  "Gal 4:19": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 5.76,
+    "place": "Δευτερονόμιον 30:3",
+    "shared": [
+     "ουσ",
+     "παλιν"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 3.49,
+    "place": "2Pet 2:20",
+    "shared": [
+     "παλιν",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 4.46,
+    "place": "De_vita_Mosis_lib_i_ii_ 28",
+    "shared": [
+     "μεχρι",
+     "ουσ"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 5.26,
+    "place": "BJ 4.611",
+    "shared": [
+     "μεχρι",
+     "ουσ"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 5.72,
+    "place": "w42340",
+    "shared": [
+     "τεκνα",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 5.44,
+    "place": "w26480",
+    "shared": [
+     "μορφω",
+     "παλιν"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 4:20": {
+   "Revelation": {
+    "score": 4.66,
+    "place": "Rev 12:10",
+    "shared": [
+     "αρτι",
+     "φωνην"
+    ],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 3.49,
+    "place": "Μακκαβαίων_Αʹ 1:59",
+    "shared": [
+     "αλλαξ",
+     "ειναι"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 3.33,
+    "place": "De_Cherubim 35",
+    "shared": [
+     "ειναι",
+     "φωνην"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 29.89,
+    "place": "1QM 12:13–16",
+    "shared": [
+     "ειναι→חנה",
+     "ηθελο→חפצ",
+     "φωνην→קול"
+    ],
+    "reached": false
+   }
+  },
+  "Gal 4:21": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 7.26,
+    "place": "Ἠσαΐας 30:9",
+    "shared": [
+     "ακουε",
+     "νομον"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 3.93,
+    "place": "De_somniis_lib_i_ii_ 263",
+    "shared": [
+     "ακουε",
+     "λεγετ"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 7.59,
+    "place": "w70280",
+    "shared": [
+     "ακουε",
+     "νομον"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 4:22": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 9.86,
+    "place": "Ψαλμοὶ_Σαλομῶντος 18:4",
+    "shared": [
+     "αβραα",
+     "παιδι",
+     "υιουσ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 4.75,
+    "place": "De_congressu_eruditionis_gratia 1",
+    "shared": [
+     "αβραα",
+     "παιδι"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 4.85,
+    "place": "AJ 12.433",
+    "shared": [
+     "ελευθ",
+     "εσχεν"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 7.64,
+    "place": "w28280",
+    "shared": [
+     "ελευθ",
+     "υιουσ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 5.68,
+    "place": "w40080",
+    "shared": [
+     "δυο",
+     "ενα"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 29.86,
+    "place": "4Q223_224 f2iii:11–14",
+    "shared": [
+     "αβραα→אברהמ",
+     "ενα→שעיר",
+     "παιδι→ילד"
+    ],
+    "reached": false
+   }
+  },
+  "Gal 4:23": {
+   "Revelation": {
+    "score": 6.03,
+    "place": "Rev 19:18",
+    "shared": [
+     "ελευθ",
+     "σαρκα"
+    ],
+    "reached": true
+   },
+   "Septuagint": {
+    "score": 7.09,
+    "place": "Ἱερεμίας 41:9",
+    "shared": [
+     "ελευθ",
+     "παιδι"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 6.81,
+    "place": "2Pet 2:19",
+    "shared": [
+     "ελευθ",
+     "επαγγ"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 5.99,
+    "place": "De_somniis_lib_i_ii_ 167",
+    "shared": [
+     "επαγγ",
+     "μεν",
+     "παιδι"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 7.1,
+    "place": "AJ 2.230",
+    "shared": [
+     "γεγεν",
+     "επαγγ",
+     "μεν",
+     "παιδι"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 6.32,
+    "place": "w28160",
+    "shared": [
+     "ελευθ",
+     "σαρκα"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 3.71,
+    "place": "w23280",
+    "shared": [
+     "αλλ",
+     "μεν"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 4:24": {
+   "Revelation": {
+    "score": 7.35,
+    "place": "Rev 9:12",
+    "shared": [
+     "δυο",
+     "μια"
+    ],
+    "reached": true
+   },
+   "Septuagint": {
+    "score": 9.42,
+    "place": "Ἐσθήρ 4:3b",
+    "shared": [
+     "μεν",
+     "μια"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 5.97,
+    "place": "De_somniis_lib_i_ii_ 237",
+    "shared": [
+     "αυται",
+     "δυο",
+     "μεν",
+     "μια"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 5.35,
+    "place": "AJ 3.292",
+    "shared": [
+     "δυο",
+     "μεν",
+     "μια"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 6.75,
+    "place": "w27380",
+    "shared": [
+     "δουλε",
+     "δυο"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 4.3,
+    "place": "w24900",
+    "shared": [
+     "δουλε",
+     "μεν"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 37.61,
+    "place": "4Q216 1:12–15",
+    "shared": [
+     "θηκαι→כרת",
+     "ορουσ→הר",
+     "σινα→סיני"
+    ],
+    "reached": false
+   }
+  },
+  "Gal 4:25": {
+   "Revelation": {
+    "score": 5.66,
+    "place": "Rev 21:10",
+    "shared": [
+     "ιερου",
+     "οροσ"
+    ],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 8.3,
+    "place": "Μακκαβαίων_Αʹ 16:20",
+    "shared": [
+     "ιερου",
+     "οροσ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 4.71,
+    "place": "De_fuga_et_inventione 2",
+    "shared": [
+     "αγαρ",
+     "νυν"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 5.45,
+    "place": "AJ 2.284",
+    "shared": [
+     "δουλε",
+     "νυν",
+     "οροσ"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 29.73,
+    "place": "4Q163 f4_7ii:1–4",
+    "shared": [
+     "δουλε→אדני",
+     "ιερου→ירושלמ",
+     "οροσ→הר"
+    ],
+    "reached": false
+   }
+  },
+  "Gal 4:26": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 7.84,
+    "place": "Ἠσαΐας 66:13",
+    "shared": [
+     "ιερου",
+     "μητηρ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 5.83,
+    "place": "De_vita_Mosis_lib_i_ii_ 71",
+    "shared": [
+     "ανω",
+     "ιερου"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 5.04,
+    "place": "BJ 2.422",
+    "shared": [
+     "ανω",
+     "ιερου"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 4:27": {
+   "Revelation": {
+    "score": 8.89,
+    "place": "Rev 12:2",
+    "shared": [
+     "εχουσ",
+     "ωδινο"
+    ],
+    "reached": true
+   },
+   "Septuagint": {
+    "score": 35.71,
+    "place": "Ἠσαΐας 54:1",
+    "shared": [
+     "ανδρα",
+     "βοησο",
+     "ερημο",
+     "ευφρα",
+     "εχουσ",
+     "μαλλο",
+     "πολλα",
+     "ρηξον",
+     "στειρ",
+     "τεκνα",
+     "τικτο"
+    ],
+    "reached": true
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 9.63,
+    "place": "De_praemiis_et_poenis_et_De_exsecratio 161",
+    "shared": [
+     "ανδρα",
+     "ερημο",
+     "ευφρα",
+     "εχουσ",
+     "μαλλο",
+     "πολλα",
+     "στειρ",
+     "τεκνα"
+    ],
+    "reached": true
+   },
+   "Josephus": {
+    "score": 6.32,
+    "place": "BJ 4.535",
+    "shared": [
+     "ερημο",
+     "μαλλο"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 7.0,
+    "place": "w54040",
+    "shared": [
+     "ανδρα",
+     "τεκνα"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 5.13,
+    "place": "w14880",
+    "shared": [
+     "ανδρα",
+     "τεκνα"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 49.62,
+    "place": "4Q265 f1:2–5",
+    "shared": [
+     "ερημο→שממ",
+     "ευφρα→רננ",
+     "στειρ→עקר",
+     "ωδινο→חיל"
+    ],
+    "reached": true
+   }
+  },
+  "Gal 4:28": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 5.42,
+    "place": "Γένεσις 27:30",
+    "shared": [
+     "αδελφ",
+     "ισαακ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 7.14,
+    "place": "2John 1:13",
+    "shared": [
+     "αδελφ",
+     "τεκνα"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 3.53,
+    "place": "De_vita_contemplativa 18",
+    "shared": [
+     "αδελφ",
+     "τεκνα"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 4.08,
+    "place": "AJ 5.258",
+    "shared": [
+     "αδελφ",
+     "επαγγ"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 5.72,
+    "place": "w15920",
+    "shared": [
+     "αδελφ",
+     "τεκνα"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 5.79,
+    "place": "w10100",
+    "shared": [
+     "αδελφ",
+     "τεκνα"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 4:29": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 7.56,
+    "place": "Ἰώβ 33:25",
+    "shared": [
+     "σαρκα",
+     "ωσπερ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 6.17,
+    "place": "Jas 2:26",
+    "shared": [
+     "πνευμ",
+     "ωσπερ"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 4.6,
+    "place": "De_gigantibus 19",
+    "shared": [
+     "πνευμ",
+     "σαρκα"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 5.02,
+    "place": "BJ 4.158",
+    "shared": [
+     "αλλ",
+     "ωσπερ"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 5.69,
+    "place": "w40240",
+    "shared": [
+     "πνευμ",
+     "ωσπερ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 5.8,
+    "place": "w33360",
+    "shared": [
+     "γεννη",
+     "πνευμ"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 4:30": {
+   "Revelation": {
+    "score": 9.06,
+    "place": "Rev 21:7",
+    "shared": [
+     "κληρο",
+     "υιοσ"
+    ],
+    "reached": true
+   },
+   "Septuagint": {
+    "score": 18.39,
+    "place": "Γένεσις 21:10",
+    "shared": [
+     "βαλε",
+     "κληρο",
+     "παιδι",
+     "υιον",
+     "υιοσ",
+     "υιου"
+    ],
+    "reached": true
+   },
+   "catholic letters": {
+    "score": 6.28,
+    "place": "Jas 4:5",
+    "shared": [
+     "γραφη",
+     "λεγει"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 5.43,
+    "place": "De_mutatione_nominum 227",
+    "shared": [
+     "λεγει",
+     "υιον",
+     "υιοσ"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 5.33,
+    "place": "AJ 7.278",
+    "shared": [
+     "κληρο",
+     "παιδι",
+     "υιοσ"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 6.48,
+    "place": "w53940",
+    "shared": [
+     "ελευθ",
+     "λεγει"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 31.98,
+    "place": "4Q365 f1:1–2",
+    "shared": [
+     "βαλε→גרש",
+     "κληρο→ירש",
+     "παιδι→ילד",
+     "υιον→ילד"
+    ],
+    "reached": false
+   }
+  },
+  "Gal 4:31": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 7.32,
+    "place": "Γένεσις 42:13",
+    "shared": [
+     "αδελφ",
+     "εσμεν"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 7.14,
+    "place": "2John 1:13",
+    "shared": [
+     "αδελφ",
+     "τεκνα"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 5.05,
+    "place": "De_somniis_lib_i_ii_ 100",
+    "shared": [
+     "διο",
+     "ελευθ",
+     "εσμεν"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 6.04,
+    "place": "AJ 1.290",
+    "shared": [
+     "αδελφ",
+     "εσμεν"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 7.55,
+    "place": "w21880",
+    "shared": [
+     "αδελφ",
+     "εσμεν"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 5.79,
+    "place": "w10100",
+    "shared": [
+     "αδελφ",
+     "τεκνα"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 5:1": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 8.04,
+    "place": "Δευτερονόμιον 15:12",
+    "shared": [
+     "δουλε",
+     "ελευθ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 3.49,
+    "place": "2Pet 2:20",
+    "shared": [
+     "παλιν",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 4.7,
+    "place": "Quod_deus_sit_immutabilis 114",
+    "shared": [
+     "δουλε",
+     "ελευθ"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 6.66,
+    "place": "AJ 13.213",
+    "shared": [
+     "δουλε",
+     "ελευθ",
+     "ηλευθ"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 8.0,
+    "place": "w48780",
+    "shared": [
+     "δουλε",
+     "ηλευθ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 31.71,
+    "place": "4Q437 f2i:13–16",
+    "shared": [
+     "δουλε→אדני",
+     "ζυγω→שקל",
+     "χριστ→שיח"
+    ],
+    "reached": false
+   }
+  },
+  "Gal 5:2": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 8.96,
+    "place": "Ψαλμοί 88:39",
+    "shared": [
+     "ουδεν",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 3.54,
+    "place": "De_agricultura 142",
+    "shared": [
+     "ουδεν",
+     "τεμνη"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 3.26,
+    "place": "AJ 5.239",
+    "shared": [
+     "λεγω",
+     "ουδεν"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 5.92,
+    "place": "w48300",
+    "shared": [
+     "ουδεν",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 28.4,
+    "place": "4Q266 f3ii:6–9",
+    "shared": [
+     "λεγω→משה",
+     "τεμνη→זכר",
+     "χριστ→שיח"
+    ],
+    "reached": false
+   }
+  },
+  "Gal 5:3": {
+   "Revelation": {
+    "score": 4.8,
+    "place": "Rev 22:18",
+    "shared": [
+     "μαρτυ",
+     "παντι"
+    ],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 8.39,
+    "place": "Ἔξοδος 28:27",
+    "shared": [
+     "ολον",
+     "ποιησ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 6.64,
+    "place": "Jas 2:10",
+    "shared": [
+     "νομον",
+     "ολον"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 5.23,
+    "place": "De_somniis_lib_i_ii_ 231",
+    "shared": [
+     "μαρτυ",
+     "ρωπω"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 4.89,
+    "place": "BJ 2.393",
+    "shared": [
+     "νομον",
+     "ποιησ"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 7.17,
+    "place": "w14240",
+    "shared": [
+     "παντι",
+     "ρωπω"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 7.48,
+    "place": "w12060",
+    "shared": [
+     "παντι",
+     "ρωπω"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 5:4": {
+   "Revelation": {
+    "score": 3.22,
+    "place": "Rev 20:4",
+    "shared": [
+     "οιτιν",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 7.58,
+    "place": "Ἰώβ 17:8",
+    "shared": [
+     "δικαι",
+     "νομω"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 4.29,
+    "place": "2Pet 3:18",
+    "shared": [
+     "χαριτ",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 3.54,
+    "place": "De_vita_Mosis_lib_i_ii_ 154",
+    "shared": [
+     "δικαι",
+     "νομω"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 4.55,
+    "place": "BJ 5.126",
+    "shared": [
+     "δικαι",
+     "νομω"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 5.72,
+    "place": "w2100",
+    "shared": [
+     "οιτιν",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 4.57,
+    "place": "w28060",
+    "shared": [
+     "δικαι",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 42.89,
+    "place": "4Q169 f3_4ii:5–8",
+    "shared": [
+     "δικαι→שקר",
+     "επεσα→זנה",
+     "επεσα→נפל",
+     "χαριτ→חנ"
+    ],
+    "reached": true
+   }
+  },
+  "Gal 5:5": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 6.54,
+    "place": "Ἀμβακούμ 2:4",
+    "shared": [
+     "δικαι",
+     "πιστε"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 4.05,
+    "place": "Quis_rerum_divinarum_heres_sit 94",
+    "shared": [
+     "δικαι",
+     "πιστε"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 3.75,
+    "place": "CA 2.163",
+    "shared": [
+     "δικαι",
+     "πιστε"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 5.06,
+    "place": "w69680",
+    "shared": [
+     "πιστε",
+     "πνευμ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 4.12,
+    "place": "w7200",
+    "shared": [
+     "δικαι",
+     "πιστε"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 28.66,
+    "place": "4Q393 f1ii_2:5–8",
+    "shared": [
+     "δικαι→פשע",
+     "ελπιδ→בטח",
+     "πιστε→אמונ"
+    ],
+    "reached": false
+   }
+  },
+  "Gal 5:6": {
+   "Revelation": {
+    "score": 6.06,
+    "place": "Rev 2:19",
+    "shared": [
+     "αγαπη",
+     "πιστι"
+    ],
+    "reached": true
+   },
+   "Septuagint": {
+    "score": 8.4,
+    "place": "Ἐκκλησιαστικός 25:12",
+    "shared": [
+     "αγαπη",
+     "πιστι"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 7.0,
+    "place": "Jas 5:16",
+    "shared": [
+     "εργου",
+     "ισχυε"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 4.03,
+    "place": "De_virtutibus 69",
+    "shared": [
+     "ιησου",
+     "ισχυε"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 5.0,
+    "place": "BJ 3.467",
+    "shared": [
+     "ιησου",
+     "ουτε"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 5.62,
+    "place": "w5700",
+    "shared": [
+     "ουτε",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 5.1,
+    "place": "w9720",
+    "shared": [
+     "αγαπη",
+     "πιστι"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 30.3,
+    "place": "4Q504 f1_2Rii:8–11",
+    "shared": [
+     "αγαπη→אהב",
+     "ισχυε→כח",
+     "τομη→זכר"
+    ],
+    "reached": false
+   }
+  },
+  "Gal 5:7": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 3.99,
+    "place": "De_specialibus_legibus_lib_i_iv_ 236",
+    "shared": [
+     "αληθε",
+     "πειθε"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 5.89,
+    "place": "AJ 15.306",
+    "shared": [
+     "εκοψε",
+     "καλωσ"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 5:8": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 5:9": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 5:10": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 8.2,
+    "place": "Μακκαβαίων_Δ΄ 1:19",
+    "shared": [
+     "κυριω",
+     "φρονη"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 5.21,
+    "place": "Legum_allegoriarum_libri_i_iii 7",
+    "shared": [
+     "αλλο",
+     "ουδεν"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 5.38,
+    "place": "AJ 1.37",
+    "shared": [
+     "αλλο",
+     "φρονη"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 9.29,
+    "place": "w14780",
+    "shared": [
+     "βαστα",
+     "κυριω"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 5:11": {
+   "Revelation": {
+    "score": 3.87,
+    "place": "Rev 6:11",
+    "shared": [
+     "αδελφ",
+     "ετι"
+    ],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 7.06,
+    "place": "Ψαλμοί 49:20",
+    "shared": [
+     "αδελφ",
+     "σκανδ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 7.27,
+    "place": "1John 2:10",
+    "shared": [
+     "αδελφ",
+     "σκανδ"
+    ],
+    "reached": true
+   },
+   "Philo": {
+    "score": 3.6,
+    "place": "De_somniis_lib_i_ii_ 7",
+    "shared": [
+     "αδελφ",
+     "αρα"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 3.76,
+    "place": "AJ 11.266",
+    "shared": [
+     "ετι",
+     "σταυρ"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 5.89,
+    "place": "w6720",
+    "shared": [
+     "αδελφ",
+     "αρα"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 6.23,
+    "place": "w4880",
+    "shared": [
+     "αδελφ",
+     "αρα"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 5:12": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 5:13": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 10.36,
+    "place": "Δευτερονόμιον 15:12",
+    "shared": [
+     "αδελφ",
+     "δουλε",
+     "ελευθ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 5.63,
+    "place": "1John 4:11",
+    "shared": [
+     "αγαπη",
+     "αλληλ"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 6.12,
+    "place": "De_specialibus_legibus_lib_i_iv_ 79",
+    "shared": [
+     "αδελφ",
+     "δουλε",
+     "ελευθ"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 7.48,
+    "place": "BJ 7.334",
+    "shared": [
+     "αλληλ",
+     "δουλε",
+     "ελευθ"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 9.61,
+    "place": "w55300",
+    "shared": [
+     "αγαπη",
+     "αδελφ",
+     "αλληλ"
+    ],
+    "reached": true
+   },
+   "Sibyllines (OCR)": {
+    "score": 5.72,
+    "place": "w44640",
+    "shared": [
+     "μονον",
+     "ορμην"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 28.28,
+    "place": "1QHa 26:9–12",
+    "shared": [
+     "αγαπη→ידיד",
+     "αλληλ→הלל",
+     "μονον→בד"
+    ],
+    "reached": false
+   }
+  },
+  "Gal 5:14": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 10.07,
+    "place": "Λευϊτικόν 19:18",
+    "shared": [
+     "αγαπη",
+     "πλησι",
+     "σεαυτ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 9.06,
+    "place": "Jas 2:8",
+    "shared": [
+     "αγαπη",
+     "πλησι",
+     "σεαυτ"
+    ],
+    "reached": true
+   },
+   "Philo": {
+    "score": 4.17,
+    "place": "Quis_rerum_divinarum_heres_sit 188",
+    "shared": [
+     "λογω",
+     "πεπλη"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 5.66,
+    "place": "BJ 6.369",
+    "shared": [
+     "πασ",
+     "πεπλη"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 8.33,
+    "place": "w3560",
+    "shared": [
+     "πασ",
+     "πεπλη"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 8.97,
+    "place": "w40120",
+    "shared": [
+     "νομοσ",
+     "πασ"
+    ],
+    "reached": true
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 5:15": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 5.64,
+    "place": "Ἰώβ 1:4",
+    "shared": [
+     "αλληλ",
+     "εσθιε"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 2.81,
+    "place": "De_congressu_eruditionis_gratia 81",
+    "shared": [
+     "αλληλ",
+     "βλεπε"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 3.2,
+    "place": "AJ 16.134",
+    "shared": [
+     "αλληλ",
+     "βλεπε"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 5:16": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 6.47,
+    "place": "Ἀριθμοί 27:16",
+    "shared": [
+     "πνευμ",
+     "σαρκο"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 7.24,
+    "place": "Jas 1:15",
+    "shared": [
+     "θυμια",
+     "τελεσ"
+    ],
+    "reached": true
+   },
+   "Philo": {
+    "score": 3.83,
+    "place": "Quis_rerum_divinarum_heres_sit 57",
+    "shared": [
+     "πνευμ",
+     "σαρκο"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 3.53,
+    "place": "AJ 7.130",
+    "shared": [
+     "θυμια",
+     "πατει"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 8.8,
+    "place": "w50040",
+    "shared": [
+     "θυμια",
+     "τελεσ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 5:17": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 8.82,
+    "place": "Ψαλμοί 77:39",
+    "shared": [
+     "πνευμ",
+     "σαρξ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 5.96,
+    "place": "Jas 4:11",
+    "shared": [
+     "αλληλ",
+     "ποιητ"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 4.97,
+    "place": "Legum_allegoriarum_libri_i_iii 250",
+    "shared": [
+     "θυμει",
+     "ποιητ"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 4.49,
+    "place": "AJ 4.198",
+    "shared": [
+     "αλληλ",
+     "κειτα"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 5.67,
+    "place": "w31420",
+    "shared": [
+     "θυμει",
+     "πνευμ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 30.55,
+    "place": "11Q17 6:5–8",
+    "shared": [
+     "αλληλ→הלל",
+     "κειτα→תחת",
+     "σαρκο→לבנ"
+    ],
+    "reached": false
+   }
+  },
+  "Gal 5:18": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 5.91,
+    "place": "Σοφονίας 3:4",
+    "shared": [
+     "νομον",
+     "πνευμ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 2.27,
+    "place": "De_specialibus_legibus_lib_i_iv_ 223",
+    "shared": [
+     "αγεσθ",
+     "νομον"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 4.94,
+    "place": "w74340",
+    "shared": [
+     "νομον",
+     "πνευμ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 4.52,
+    "place": "w35420",
+    "shared": [
+     "νομον",
+     "πνευμ"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 5:19": {
+   "Revelation": {
+    "score": 4.72,
+    "place": "Rev 17:4",
+    "shared": [
+     "ακαθα",
+     "πορνε"
+    ],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 8.04,
+    "place": "Ἐκκλησιαστικός 39:19",
+    "shared": [
+     "εργα",
+     "σαρκο"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 5.98,
+    "place": "2Pet 2:18",
+    "shared": [
+     "ασελγ",
+     "σαρκο"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 3.54,
+    "place": "De_ebrietate 99",
+    "shared": [
+     "ακαθα",
+     "εργα"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 10.11,
+    "place": "BJ 4.562",
+    "shared": [
+     "ακαθα",
+     "ασελγ",
+     "πορνε"
+    ],
+    "reached": true
+   },
+   "Testaments (OCR)": {
+    "score": 6.48,
+    "place": "w62280",
+    "shared": [
+     "ακαθα",
+     "πορνε"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 5:20": {
+   "Revelation": {
+    "score": 6.89,
+    "place": "Rev 22:15",
+    "shared": [
+     "ειδωλ",
+     "φαρμα"
+    ],
+    "reached": true
+   },
+   "Septuagint": {
+    "score": 7.8,
+    "place": "Ἐκκλησιαστικός 40:5",
+    "shared": [
+     "ερισ",
+     "ζηλοσ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 8.88,
+    "place": "Jas 3:16",
+    "shared": [
+     "εριθε",
+     "ζηλοσ"
+    ],
+    "reached": true
+   },
+   "Philo": {
+    "score": 2.69,
+    "place": "De_plantatione 147",
+    "shared": [
+     "αιρεσ",
+     "φαρμα"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 4.71,
+    "place": "AJ 16.210",
+    "shared": [
+     "αιρεσ",
+     "φαρμα"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 49.65,
+    "place": "4Q504 f1_2Rv:2–5",
+    "shared": [
+     "εχθρα→איב",
+     "ζηλοσ→קנא",
+     "θυμοι→חמה",
+     "θυμοι→חרונ"
+    ],
+    "reached": true
+   }
+  },
+  "Gal 5:21": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 8.2,
+    "place": "Μακκαβαίων_Αʹ 13:35",
+    "shared": [
+     "βασιλ",
+     "τοιαυ",
+     "τουτο"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 4.63,
+    "place": "Jas 2:5",
+    "shared": [
+     "βασιλ",
+     "κληρο"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 4.87,
+    "place": "De_ebrietate 175",
+    "shared": [
+     "ομοια",
+     "τουτο"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 9.27,
+    "place": "AJ 5.175",
+    "shared": [
+     "ομοια",
+     "τοιαυ",
+     "τουτο"
+    ],
+    "reached": true
+   },
+   "Testaments (OCR)": {
+    "score": 7.83,
+    "place": "w50000",
+    "shared": [
+     "ειπον",
+     "λεγω"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 4.86,
+    "place": "w48500",
+    "shared": [
+     "βασιλ",
+     "ειπον"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 28.87,
+    "place": "11Q19 61:0–3",
+    "shared": [
+     "κληρο→ירש",
+     "λεγω→משה",
+     "ομοια→כמו"
+    ],
+    "reached": false
+   }
+  },
+  "Gal 5:22": {
+   "Revelation": {
+    "score": 6.06,
+    "place": "Rev 2:19",
+    "shared": [
+     "αγαπη",
+     "πιστι"
+    ],
+    "reached": true
+   },
+   "Septuagint": {
+    "score": 11.09,
+    "place": "Ψαλμοί 84:13",
+    "shared": [
+     "καρπο",
+     "χρηστ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 8.03,
+    "place": "Jas 3:18",
+    "shared": [
+     "ειρην",
+     "καρπο"
+    ],
+    "reached": true
+   },
+   "Philo": {
+    "score": 5.17,
+    "place": "De_congressu_eruditionis_gratia 32",
+    "shared": [
+     "αγαθω",
+     "ειρην",
+     "καρπο"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 6.46,
+    "place": "AJ 2.66",
+    "shared": [
+     "αγαθω",
+     "καρπο",
+     "πιστι"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 7.47,
+    "place": "w45380",
+    "shared": [
+     "αγαπη",
+     "ειρην"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 6.35,
+    "place": "w9200",
+    "shared": [
+     "ειρην",
+     "καρπο"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 55.37,
+    "place": "1QHa 8:32–35",
+    "shared": [
+     "αγαπη→אהב",
+     "μακρο→ארכ",
+     "μακρο→חנונ",
+     "μακρο→רחומ",
+     "πιστι→אמונ"
+    ],
+    "reached": true
+   }
+  },
+  "Gal 5:23": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 4.26,
+    "place": "De_ebrietate 142",
+    "shared": [
+     "νομοσ",
+     "τοιου"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 4.94,
+    "place": "AJ 16.246",
+    "shared": [
+     "εγκρα",
+     "τοιου"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 5:24": {
+   "Revelation": {
+    "score": 4.43,
+    "place": "Rev 1:2",
+    "shared": [
+     "ιησου",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 6.69,
+    "place": "Ἐσθήρ 8:18a",
+    "shared": [
+     "εσταυ",
+     "συν"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 5.26,
+    "place": "1Pet 4:13",
+    "shared": [
+     "παθημ",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 3.04,
+    "place": "Quod_deterius_potiori_insidiari_soleat 113",
+    "shared": [
+     "θυμια",
+     "συν"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 3.91,
+    "place": "AJ 11.75",
+    "shared": [
+     "θυμια",
+     "ιησου"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 8.11,
+    "place": "w68620",
+    "shared": [
+     "εσταυ",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 4.7,
+    "place": "w28040",
+    "shared": [
+     "συν",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 5:25": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 6.8,
+    "place": "Μακκαβαίων_Βʹ 7:22",
+    "shared": [
+     "πνευμ",
+     "στοιχ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 3.49,
+    "place": "De_aeternitate_mundi 111",
+    "shared": [
+     "πνευμ",
+     "στοιχ"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 5:26": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 2.97,
+    "place": "De_virtutibus 116",
+    "shared": [
+     "αλληλ",
+     "φθονο"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 4.4,
+    "place": "BJ 6.417",
+    "shared": [
+     "αλληλ",
+     "καλου"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 6.23,
+    "place": "w880",
+    "shared": [
+     "αλληλ",
+     "φθονο"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 6:1": {
+   "Revelation": {
+    "score": 5.12,
+    "place": "Rev 11:8",
+    "shared": [
+     "πνευμ",
+     "πτωμα"
+    ],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 10.4,
+    "place": "Ἐκκλησιαστικός 18:23",
+    "shared": [
+     "πειρα",
+     "ρωποσ",
+     "σεαυτ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 5.2,
+    "place": "Jas 1:2",
+    "shared": [
+     "αδελφ",
+     "πειρα"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 5.39,
+    "place": "De_Josepho 232",
+    "shared": [
+     "αδελφ",
+     "πειρα",
+     "τινι"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 7.64,
+    "place": "AJ 3.267",
+    "shared": [
+     "πτωμα",
+     "τινι",
+     "τοιου"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 8.9,
+    "place": "w52700",
+    "shared": [
+     "πειρα",
+     "τοιου"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 6:2": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 8.31,
+    "place": "Ψαλμοί 104:45",
+    "shared": [
+     "αλληλ",
+     "νομον"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 5.55,
+    "place": "Jas 4:11",
+    "shared": [
+     "αλληλ",
+     "νομον"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 2.71,
+    "place": "De_vita_contemplativa 79",
+    "shared": [
+     "αλληλ",
+     "νομον",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 4.74,
+    "place": "AJ 19.226",
+    "shared": [
+     "αλληλ",
+     "βαστα"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 5.39,
+    "place": "w48880",
+    "shared": [
+     "νομον",
+     "πληρω"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 6:3": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 4.84,
+    "place": "Μακκαβαίων_Δ΄ 4:24",
+    "shared": [
+     "εαυτο",
+     "μηδεν"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 6.31,
+    "place": "Jas 1:26",
+    "shared": [
+     "δοκει",
+     "εαυτο"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 3.89,
+    "place": "Quis_rerum_divinarum_heres_sit 18",
+    "shared": [
+     "δοκει",
+     "μηδεν"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 4.24,
+    "place": "AJ 13.71",
+    "shared": [
+     "δοκει",
+     "μηδεν"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 6:4": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 6.98,
+    "place": "Δευτερονόμιον 28:30",
+    "shared": [
+     "εξει",
+     "ετερο"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 6.02,
+    "place": "Jas 1:22",
+    "shared": [
+     "εαυτο",
+     "μονον"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 5.3,
+    "place": "De_vita_Mosis_lib_i_ii_ 28",
+    "shared": [
+     "δοκιμ",
+     "εργον"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 4.61,
+    "place": "AJ 11.268",
+    "shared": [
+     "εαυτο",
+     "ετερο",
+     "μονον"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 6.65,
+    "place": "w54960",
+    "shared": [
+     "ετερο",
+     "μονον"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 6.35,
+    "place": "w51800",
+    "shared": [
+     "εξει",
+     "ετερο"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 6:5": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 7.06,
+    "place": "Μακκαβαίων_Γʹ 5:21",
+    "shared": [
+     "αστοσ",
+     "ιδιον"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 3.33,
+    "place": "Quod_deterius_potiori_insidiari_soleat 9",
+    "shared": [
+     "βαστα",
+     "ιδιον"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 5.66,
+    "place": "BJ 2.275",
+    "shared": [
+     "αστοσ",
+     "ιδιον"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 7.22,
+    "place": "w13260",
+    "shared": [
+     "αστοσ",
+     "βαστα"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 6:6": {
+   "Revelation": {
+    "score": 5.0,
+    "place": "Rev 1:9",
+    "shared": [
+     "κοινω",
+     "λογον"
+    ],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 8.9,
+    "place": "Ἰώβ 30:4",
+    "shared": [
+     "αγαθο",
+     "ηχουν"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 3.59,
+    "place": "Quis_rerum_divinarum_heres_sit 85",
+    "shared": [
+     "λογον",
+     "πασιν"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 4.19,
+    "place": "AJ 17.60",
+    "shared": [
+     "λογον",
+     "πασιν"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 5.83,
+    "place": "w47680",
+    "shared": [
+     "αγαθο",
+     "πασιν"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 6:7": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 10.62,
+    "place": "Ἔσδρας_Βʹ 14:4",
+    "shared": [
+     "θεοσ",
+     "μυκτη"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 4.17,
+    "place": "De_mutatione_nominum 256",
+    "shared": [
+     "θεοσ",
+     "μυκτη",
+     "ρωποσ"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 5.13,
+    "place": "AJ 14.448",
+    "shared": [
+     "θερισ",
+     "σπειρ"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 9.1,
+    "place": "w70300",
+    "shared": [
+     "θερισ",
+     "σπειρ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 7.8,
+    "place": "w41720",
+    "shared": [
+     "ρωποσ",
+     "σπειρ"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 6:8": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 9.93,
+    "place": "Ἐκκλησιαστικός 7:3",
+    "shared": [
+     "θερισ",
+     "σπειρ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 8.51,
+    "place": "1John 2:25",
+    "shared": [
+     "αιωνι",
+     "ζωην"
+    ],
+    "reached": true
+   },
+   "Philo": {
+    "score": 4.6,
+    "place": "De_gigantibus 19",
+    "shared": [
+     "πνευμ",
+     "σαρκα"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 5.87,
+    "place": "BJ 2.559",
+    "shared": [
+     "εαυτο",
+     "φθορα"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 11.09,
+    "place": "w16200",
+    "shared": [
+     "αιωνι",
+     "θερισ",
+     "σπειρ"
+    ],
+    "reached": true
+   },
+   "Sibyllines (OCR)": {
+    "score": 7.75,
+    "place": "w41660",
+    "shared": [
+     "αιωνι",
+     "ζωην",
+     "σπειρ"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 41.35,
+    "place": "1Q14 f17_19:2–5",
+    "shared": [
+     "αιωνι→דור",
+     "αιωνι→חקה",
+     "θερισ→קצר",
+     "σπειρ→זרע",
+     "σπειρ→קצר"
+    ],
+    "reached": true
+   }
+  },
+  "Gal 6:9": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 9.4,
+    "place": "Ἰώβ 13:9",
+    "shared": [
+     "καλον",
+     "ποιου"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 8.7,
+    "place": "Jas 4:17",
+    "shared": [
+     "καλον",
+     "ποιου"
+    ],
+    "reached": true
+   },
+   "Philo": {
+    "score": 4.64,
+    "place": "De_Abrahamo 117",
+    "shared": [
+     "καιρω",
+     "ποιου"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 7.7,
+    "place": "w460",
+    "shared": [
+     "καλον",
+     "ποιου"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 6:10": {
+   "Revelation": {
+    "score": 4.85,
+    "place": "Rev 22:10",
+    "shared": [
+     "καιρο",
+     "τουσ"
+    ],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 7.91,
+    "place": "Ἀγγαῖος 1:4",
+    "shared": [
+     "καιρο",
+     "οικει"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 7.33,
+    "place": "Jas 1:3",
+    "shared": [
+     "εργαζ",
+     "πιστε"
+    ],
+    "reached": true
+   },
+   "Philo": {
+    "score": 4.72,
+    "place": "De_specialibus_legibus_lib_i_iv_ 58",
+    "shared": [
+     "αγαθο",
+     "οικει",
+     "τουσ"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 6.58,
+    "place": "Vita 94",
+    "shared": [
+     "καιρο",
+     "οικει",
+     "παντα",
+     "τουσ"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 8.81,
+    "place": "w31240",
+    "shared": [
+     "καιρο",
+     "παντα",
+     "τουσ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 5.19,
+    "place": "w18520",
+    "shared": [
+     "αρα",
+     "καιρο"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 26.58,
+    "place": "4Q223_224 f2iv:2–5",
+    "shared": [
+     "αγαθο→רעה",
+     "καιρο→עת",
+     "πιστε→אמנ"
+    ],
+    "reached": false
+   }
+  },
+  "Gal 6:11": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 8.67,
+    "place": "Ἰεζεκιήλ 37:20",
+    "shared": [
+     "εγραψ",
+     "χειρι"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 5.21,
+    "place": "De_specialibus_legibus_lib_i_iv_ 162",
+    "shared": [
+     "γραμμ",
+     "εγραψ"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 5.42,
+    "place": "AJ 12.48",
+    "shared": [
+     "γραμμ",
+     "εμη"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 6:12": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 7.51,
+    "place": "Ἔσδρας_Αʹ 4:6",
+    "shared": [
+     "γκαζο",
+     "οσοι"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 4.83,
+    "place": "1Pet 2:5",
+    "shared": [
+     "ευπρο",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 5.59,
+    "place": "Quod_deus_sit_immutabilis 102",
+    "shared": [
+     "γκαζο",
+     "μονον",
+     "οσοι"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 7.69,
+    "place": "Vita 113",
+    "shared": [
+     "γκαζο",
+     "θελου",
+     "τεμνε"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 5.87,
+    "place": "w33700",
+    "shared": [
+     "σταυρ",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 6:13": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 7.91,
+    "place": "Παροιμίαι 29:18",
+    "shared": [
+     "νομον",
+     "φυλασ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 3.94,
+    "place": "De_sacrificiis_Abelis_et_Caini 131",
+    "shared": [
+     "αυτοι",
+     "νομον",
+     "τεμνε"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 5.88,
+    "place": "AJ 7.295",
+    "shared": [
+     "αυτοι",
+     "θελου"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 6:14": {
+   "Revelation": {
+    "score": 5.95,
+    "place": "Rev 22:21",
+    "shared": [
+     "ιησου",
+     "κυριο"
+    ],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 8.88,
+    "place": "Ψαλμοί 117:7",
+    "shared": [
+     "εμοι",
+     "καγω",
+     "κυριο"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 7.3,
+    "place": "1John 2:15",
+    "shared": [
+     "κοσμο",
+     "κοσμω"
+    ],
+    "reached": true
+   },
+   "Philo": {
+    "score": 4.39,
+    "place": "De_specialibus_legibus_lib_i_iv_ 229",
+    "shared": [
+     "γενοι",
+     "σταυρ"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 5.82,
+    "place": "Vita 110",
+    "shared": [
+     "εμοι",
+     "ιησου",
+     "καγω"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 9.49,
+    "place": "w68380",
+    "shared": [
+     "εσταυ",
+     "κυριο",
+     "σταυρ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 7.91,
+    "place": "w38560",
+    "shared": [
+     "ιησου",
+     "σταυρ",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 6:15": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 3.19,
+    "place": "Legum_allegoriarum_libri_i_iii 238",
+    "shared": [
+     "ακροβ",
+     "ουτε"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 6:16": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 7.96,
+    "place": "Ψαλμοί 84:11",
+    "shared": [
+     "ειρην",
+     "ελεοσ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 9.28,
+    "place": "Jude 1:2",
+    "shared": [
+     "ειρην",
+     "ελεοσ"
+    ],
+    "reached": true
+   },
+   "Philo": {
+    "score": 3.44,
+    "place": "De_somniis_lib_i_ii_ 254",
+    "shared": [
+     "ειρην",
+     "θεου"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 4.62,
+    "place": "AJ 8.286",
+    "shared": [
+     "ειρην",
+     "ισραη"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 7.92,
+    "place": "w47380",
+    "shared": [
+     "ελεοσ",
+     "οσοι"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 6:17": {
+   "Revelation": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Septuagint": {
+    "score": 4.96,
+    "place": "Παραλειπομένων_Βʹ 20:34",
+    "shared": [
+     "ιησου",
+     "λοιπο"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Philo": {
+    "score": 3.5,
+    "place": "De_specialibus_legibus_lib_i_iv_ 102",
+    "shared": [
+     "εχετω",
+     "μηδει",
+     "σωματ"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 5.42,
+    "place": "BJ 1.558",
+    "shared": [
+     "εχετω",
+     "μηδει"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 6.35,
+    "place": "w73620",
+    "shared": [
+     "λοιπο",
+     "σωματ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  },
+  "Gal 6:18": {
+   "Revelation": {
+    "score": 10.89,
+    "place": "Rev 22:21",
+    "shared": [
+     "ιησου",
+     "κυριο",
+     "χαρισ"
+    ],
+    "reached": true
+   },
+   "Septuagint": {
+    "score": 6.58,
+    "place": "Ψαλμοὶ_Σαλομῶντος 18:8",
+    "shared": [
+     "κυριο",
+     "πνευμ",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "catholic letters": {
+    "score": 7.06,
+    "place": "2Pet 1:2",
+    "shared": [
+     "ιησου",
+     "κυριο",
+     "χαρισ"
+    ],
+    "reached": false
+   },
+   "Philo": {
+    "score": 3.9,
+    "place": "De_mutatione_nominum 121",
+    "shared": [
+     "ιησου",
+     "κυριο"
+    ],
+    "reached": false
+   },
+   "Josephus": {
+    "score": 4.21,
+    "place": "AJ 20.200",
+    "shared": [
+     "αδελφ",
+     "ιησου",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Testaments (OCR)": {
+    "score": 5.84,
+    "place": "w18720",
+    "shared": [
+     "χαρισ",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Sibyllines (OCR)": {
+    "score": 7.18,
+    "place": "w28060",
+    "shared": [
+     "ιησου",
+     "κυριο",
+     "χριστ"
+    ],
+    "reached": false
+   },
+   "Scrolls": {
+    "score": 0.0,
+    "place": null,
+    "shared": [],
+    "reached": false
+   }
+  }
+ },
+ "H": {
+  "H1": false,
+  "H1_n": 6,
+  "H2": false,
+  "H3": false,
+  "H4": false,
+  "H4_share": 0.336,
+  "H5": true,
+  "reach": {
+   "Revelation": 22,
+   "Septuagint": 8,
+   "catholic letters": 25,
+   "Philo": 1,
+   "Josephus": 5,
+   "Testaments (OCR)": 6,
+   "Sibyllines (OCR)": 2,
+   "Scrolls": 8
+  },
+  "union": 50,
+  "rev_only": [
+   "Gal 1:1",
+   "Gal 1:12",
+   "Gal 3:18",
+   "Gal 3:21",
+   "Gal 3:26",
+   "Gal 4:1",
+   "Gal 4:7",
+   "Gal 4:23",
+   "Gal 4:24",
+   "Gal 5:6",
+   "Gal 6:18"
+  ],
+  "philo_alone": 1,
+  "philo_with_rev": 1,
+  "unique": {
+   "Revelation": [
+    "Gal 1:1",
+    "Gal 1:12",
+    "Gal 3:18",
+    "Gal 3:21",
+    "Gal 3:26",
+    "Gal 4:1",
+    "Gal 4:7",
+    "Gal 4:23",
+    "Gal 4:24",
+    "Gal 5:6",
+    "Gal 6:18"
+   ],
+   "Septuagint": [
+    "Gal 1:15",
+    "Gal 3:10",
+    "Gal 3:11"
+   ],
+   "catholic letters": [
+    "Gal 2:14",
+    "Gal 2:16",
+    "Gal 2:20",
+    "Gal 3:2",
+    "Gal 3:9",
+    "Gal 3:28",
+    "Gal 4:4",
+    "Gal 4:10",
+    "Gal 4:15",
+    "Gal 5:11",
+    "Gal 5:14",
+    "Gal 5:16",
+    "Gal 6:9",
+    "Gal 6:10",
+    "Gal 6:14",
+    "Gal 6:16"
+   ],
+   "Philo": [],
+   "Josephus": [
+    "Gal 1:18",
+    "Gal 3:17",
+    "Gal 5:19",
+    "Gal 5:21"
+   ],
+   "Scrolls": [
+    "Gal 1:16",
+    "Gal 5:4"
+   ]
+  },
+  "residue": [
+   "Gal 1:2",
+   "Gal 1:4",
+   "Gal 1:6",
+   "Gal 1:7",
+   "Gal 1:8",
+   "Gal 1:9",
+   "Gal 1:11",
+   "Gal 1:13",
+   "Gal 1:14",
+   "Gal 1:17",
+   "Gal 1:19",
+   "Gal 1:20",
+   "Gal 1:21",
+   "Gal 1:22",
+   "Gal 1:23",
+   "Gal 1:24",
+   "Gal 2:1",
+   "Gal 2:2",
+   "Gal 2:3",
+   "Gal 2:5",
+   "Gal 2:6",
+   "Gal 2:7",
+   "Gal 2:8",
+   "Gal 2:9",
+   "Gal 2:10",
+   "Gal 2:11",
+   "Gal 2:13",
+   "Gal 2:15",
+   "Gal 2:18",
+   "Gal 2:19",
+   "Gal 2:21",
+   "Gal 3:1",
+   "Gal 3:3",
+   "Gal 3:4",
+   "Gal 3:5",
+   "Gal 3:7",
+   "Gal 3:12",
+   "Gal 3:13",
+   "Gal 3:14",
+   "Gal 3:15",
+   "Gal 3:16",
+   "Gal 3:19",
+   "Gal 3:20",
+   "Gal 3:22",
+   "Gal 3:23",
+   "Gal 3:24",
+   "Gal 3:25",
+   "Gal 3:27",
+   "Gal 3:29",
+   "Gal 4:2",
+   "Gal 4:3",
+   "Gal 4:5",
+   "Gal 4:6",
+   "Gal 4:8",
+   "Gal 4:9",
+   "Gal 4:11",
+   "Gal 4:12",
+   "Gal 4:13",
+   "Gal 4:16",
+   "Gal 4:17",
+   "Gal 4:18",
+   "Gal 4:19",
+   "Gal 4:20",
+   "Gal 4:21",
+   "Gal 4:22",
+   "Gal 4:25",
+   "Gal 4:26",
+   "Gal 4:28",
+   "Gal 4:29",
+   "Gal 4:31",
+   "Gal 5:1",
+   "Gal 5:2",
+   "Gal 5:3",
+   "Gal 5:5",
+   "Gal 5:7",
+   "Gal 5:8",
+   "Gal 5:9",
+   "Gal 5:10",
+   "Gal 5:12",
+   "Gal 5:13",
+   "Gal 5:15",
+   "Gal 5:17",
+   "Gal 5:18",
+   "Gal 5:23",
+   "Gal 5:24",
+   "Gal 5:25",
+   "Gal 5:26",
+   "Gal 6:1",
+   "Gal 6:2",
+   "Gal 6:3",
+   "Gal 6:4",
+   "Gal 6:5",
+   "Gal 6:6",
+   "Gal 6:7",
+   "Gal 6:11",
+   "Gal 6:12",
+   "Gal 6:13",
+   "Gal 6:15",
+   "Gal 6:17"
+  ],
+  "H6_p11_rows": 60,
+  "H6_rev_reach_in_p11": 11,
+  "H6_rev_reach_outside_p11": [
+   "Gal 1:10",
+   "Gal 3:18",
+   "Gal 3:21",
+   "Gal 3:26",
+   "Gal 4:1",
+   "Gal 4:7",
+   "Gal 4:23",
+   "Gal 4:24",
+   "Gal 4:27",
+   "Gal 4:30",
+   "Gal 5:6"
+  ],
+  "H6_p11_not_reached_by_any": 31
+ }
+}
