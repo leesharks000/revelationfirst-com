@@ -1,6 +1,6 @@
 # Erasing the Reader: How to Write Paul from Revelation — working file
 
-v0.18, 2 December 2026 (v0.1 at 22:48: the letter form, P2–P4; v0.2 at 23:07, "both a the feed and steps mapping the skeleton of paul": the spine by vocabulary, P5; v0.3 at 23:16, Thessalonians against Revelation whole, P6; v0.4 at 23:25, Galatians 1:1–12, P7; v0.5 at 23:29, "lets run it": Galatians against Revelation whole, P8, and the operations so far, P9; v0.6 at 23:37, the citation reviewed and the catholic letters as intermediaries, P10; v0.7 at 23:45, Galatians whole, P11; v0.8 at 00:28, "lets fix those instrument defects and run triangles": the instrument repaired and the triangles, P12; v0.9 at 00:55, "lets seal the transforms and proceed": the joint transforms sealed, P13; v0.10 at 01:06, "i kinda want to elevate it to the title and frame of how to write Paul": the title, and the frame, PF; v0.11 at 01:16, "a provisional outline of all the pauline letters, with the joins & seams & tests": the outline, its sealed arcs and seams, P14 and OUTLINE-PAUL.md; v0.12 at 01:24, "we need to check other sources first… and we need a map of operations performed across loci and relations": every extant source against Galatians, and the map, P15 and OPS-MAP.md; v0.13 at 01:36, "a reading pass of galatians across revelation, looking for relations and transform that escape the instrument": P16; v0.14 at 06:50, "lets proceed": the received form of Galatians, SCHEMA against Colossians, and the generation, pass 1, P17 and GALATIANS-GENERATION.md; v0.15 at 07:01, "proceed": the generation, pass 2, P18; v0.16 at 08:10, "lets continue": the generation, pass 3, and the letter whole, P19; v0.17 at 09:13, two reviews of the generation checked and taken in, P20; v0.18 at 09:22, "lets run those tests": the ancestral-field test and the grading, by instrument, P21). A working file on revelationfirst.com, beside The Unfolding Map. Nothing here is deposited. Every Greek locus below is read from the seated texts (Nestle 1904, Swete, Philo, Josephus, as seated in the archive's originals library); items from memory are marked as such.
+v0.19, 2 December 2026 (v0.1 at 22:48: the letter form, P2–P4; v0.2 at 23:07, "both a the feed and steps mapping the skeleton of paul": the spine by vocabulary, P5; v0.3 at 23:16, Thessalonians against Revelation whole, P6; v0.4 at 23:25, Galatians 1:1–12, P7; v0.5 at 23:29, "lets run it": Galatians against Revelation whole, P8, and the operations so far, P9; v0.6 at 23:37, the citation reviewed and the catholic letters as intermediaries, P10; v0.7 at 23:45, Galatians whole, P11; v0.8 at 00:28, "lets fix those instrument defects and run triangles": the instrument repaired and the triangles, P12; v0.9 at 00:55, "lets seal the transforms and proceed": the joint transforms sealed, P13; v0.10 at 01:06, "i kinda want to elevate it to the title and frame of how to write Paul": the title, and the frame, PF; v0.11 at 01:16, "a provisional outline of all the pauline letters, with the joins & seams & tests": the outline, its sealed arcs and seams, P14 and OUTLINE-PAUL.md; v0.12 at 01:24, "we need to check other sources first… and we need a map of operations performed across loci and relations": every extant source against Galatians, and the map, P15 and OPS-MAP.md; v0.13 at 01:36, "a reading pass of galatians across revelation, looking for relations and transform that escape the instrument": P16; v0.14 at 06:50, "lets proceed": the received form of Galatians, SCHEMA against Colossians, and the generation, pass 1, P17 and GALATIANS-GENERATION.md; v0.15 at 07:01, "proceed": the generation, pass 2, P18; v0.16 at 08:10, "lets continue": the generation, pass 3, and the letter whole, P19; v0.17 at 09:13, two reviews of the generation checked and taken in, P20; v0.18 at 09:22, "lets run those tests": the ancestral-field test and the grading, by instrument, P21; v0.19 at 09:34, "if revelation supplies an organization sequence and relationality of verses not supplied by the septuagint", with the reruns, P22). A working file on revelationfirst.com, beside The Unfolding Map. Nothing here is deposited. Every Greek locus below is read from the seated texts (Nestle 1904, Swete, Philo, Josephus, as seated in the archive's originals library); items from memory are marked as such.
 
 ## PF. The frame: erasing the reader
 
@@ -1428,3 +1428,65 @@ P21.4. **What the two tests leave.**
   2. A again, with (a) over the Galatians run (the pericope as Betz divides it) and the Revelation run, on ROOT;
   3. the Septuagint floor: a field bar taken from the Epictetus control against the field alone, not against all 29,277 verses;
   4. motivated, read verse by verse.
+
+## P22. Order and relation: does Revelation supply them where the Septuagint does not? With the reruns
+
+P22.0. The author, 09:34: "lets run those... also, what we need to know is if revelation supplies an organization sequence and relationality of verses not supplied by the septuagint". The design was sealed before the run, DESIGN-SEQ.sealed.md (sha256 bdf5c641…). Script seq.py; output seq.json. Part S is the question. B′ and A′ are the reruns owed at P21.4.
+
+P22.1. **S, the instrument.** Each of Galatians' 149 verses is given a place in each source: its best unit on V3, with no bar. The same five-letter families are used for every source, so Revelation and the Septuagint are measured alike. The statistics:
+- **S-local:** pairs of Galatians verses two to ten apart whose places lie within three units, against 2,000 reassignments of the same places;
+- **S-order:** among local pairs, the share in which the later verse has the later place;
+- **S-join:** pairs anywhere in the letter whose places lie within three units.
+
+The controls are blocks of the size of Revelation (405 units):
+- 72 of the Septuagint, in seat order;
+- 19 of Philo;
+- 30 of Josephus;
+- 9 of Epictetus.
+
+P22.2. **S, as it fell: four of five forecasts failed.**
+
+| Source | Placed | O | E | O/E | z | Order (null) |
+|---|---|---|---|---|---|---|
+| Revelation | 63 | 18 | 14.07 | 1.28 | 1.21 | 0.30 (0.50) |
+| Septuagint whole | 138 | 2 | 1.14 | 1.76 | 0.88 | — |
+| best Septuagint block (from Gen 41:29) | 58 | 12 | 3.76 | 3.19 | 4.63 | |
+| best Philo block (from Sacr. 40) | 114 | 35 | 17.28 | 2.03 | 4.61 | |
+| best Josephus block (from BJ 6.51) | 54 | 7 | 2.75 | 2.55 | 2.72 | |
+| best Epictetus block | 48 | 9 | 3.52 | 2.56 | 3.19 | |
+| Hebrews | 77 | 15 | 13.32 | 1.13 | 0.50 | 0.36 |
+| 1 Peter | 52 | 21 | 12.45 | 1.69 | 2.71 | 0.44 |
+| Matthew | 91 | 9 | 6.71 | 1.34 | 0.95 | 0.33 |
+
+- **S1 failed.** Thirty of the 72 Septuagint blocks exceed Revelation's O/E. Revelation stands at the median of the Septuagint's stretches, not above them.
+- **S2 failed.** The best block of each of Philo, Josephus and Epictetus exceeds it.
+- **S3 failed** (z 1.21).
+- **S4 failed, the other way.** Where a local pair's places are near, the later Galatians verse has the earlier Revelation place in 70% of cases. Hebrews (0.36) and Matthew (0.33) show the same, so it is not Revelation's property. It is a property of how Galatians' runs fall on NT texts at this grain. It is not explained here.
+- **S5 held,** and is weaker than it looks.
+  - Revelation supplies 117 joins across the letter, none of them a join in the Septuagint whole.
+  - The Septuagint supplies nine, each within one citation or formula: Hab 2:4 at 3:11, 3:12 and 5:5; Gen 18:18 at 3:8 and 3:14; Gen 28:4 at 3:18 and 3:29. None of those is a Revelation join.
+  - Two things weaken it. First, size: placed in 29,277 verses, two Galatians verses rarely fall within three verses of each other. Second, the 117 gather on a hub. Rev 1:2 is the end of 91 of them, and Rev 1:1–6 of 72: short verses of Christ-language, where normalization by √|unit families| favours any verse naming Ἰησοῦς Χριστός and θεός. Outside the opening the joins fall at the close (22:18–21, 15) and the little scroll (10:6–11, 10), with 17 elsewhere and 3 mixed. These are the places the generation reads as frame and call (P19.3; 1:15–16 at Rev 10:9–11). The instrument cannot say whether the hub is the frame or the vocabulary.
+
+P22.3. **The answer the instrument gives to the author's question is: not at this grain.**
+- By word overlap at the verse, Revelation does not supply Galatians' local order or relation more than a stretch of the Septuagint of its size does.
+- Revelation places only 63 of the 149 verses at all.
+- Where the generation finds Revelation's order (the frame at the ends, the call at the scroll, the curse on alteration at the close, the woman in the middle of the letter), it finds it by configuration, not by the best-scoring verse.
+- The question is the right one. It needs an instrument whose unit is the run and the configuration, not the verse and the word. And it needs a test of order on the generation's own places (the 139 named), against reassignment and against the Septuagint places the generation names. That is owed, sealed. It is the test of whether the reading's order is in Revelation, or is the reader's.
+
+P22.4. **B′, the grading on ROOT: all four forecasts failed.**
+- The bar was taken from the NT outside Revelation and Galatians, 4.13. Against it, reach is 5 of 109 sourced, 0 candidate, 0 residue. Agreement is 2 of 5. Lexical is 4 of 109, fewer than the five-letter families gave (13, P21.3). ROOT's families are larger, so more of them pass the 2% ceiling.
+- At 6:17 the families shared with Rev 14:9–13 are κοπ alone.
+- ROOT does not rescue the grading. The bar from the NT background is very high under the paper's own thesis, since the background may itself stand downstream of Revelation.
+
+P22.5. **A′, the field bar and the runs: over-corrected, uninformative.**
+- With the bar taken against the field alone, every intermediary shares every field.
+- (a)′, over seven Galatians verses and twenty-one units of the intermediary, fires everywhere: two shared families, one absent from the field, are found almost anywhere at that scale.
+- (b) never fires for Revelation, because its places now cover each field.
+- Every field reads "mediated, not reopened" for Revelation and Philo. Hebrews has two fields mediated, 1 Peter three.
+- A1′, A3′ and A4′ failed; A2′ held trivially (15 of 15). The redesign was wrong in both directions. The bar is owed from a control field, a passage of the Septuagint Galatians does not use, with (a) at run scale calibrated on the same.
+
+P22.6. **The operation, preserved.** The author at 09:46: "the recovery must carry the means of its own recovery". These instruments could not be run outside this session:
+- every script in this folder named this machine's paths;
+- rel.py read MACULA from a temporary folder (/tmp) instead of the seated copy in the Alexanarch corpora, though the bytes are the same (MANIFEST c7cf33b8…).
+
+The scripts now find the corpora by the tree's own paths.py, as the Matthew working tree does (RUN.md 1.2). After the repair anc.py was rerun, and anc.json reproduces byte for byte. seq.py was run before the repair. This folder is not yet in RUN.md's run order: owed.
