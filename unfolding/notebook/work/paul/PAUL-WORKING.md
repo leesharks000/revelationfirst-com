@@ -1,6 +1,6 @@
 # How to Write Paul from Revelation — working file
 
-v0.4, 1 December 2026 (v0.1 at 22:48: the letter form, P2–P4; v0.2 at 23:07, "both a the feed and steps mapping the skeleton of paul": the spine by vocabulary, P5; v0.3 at 23:16, Thessalonians against Revelation whole, P6; v0.4 at 23:25, Galatians 1:1–12, P7). A working file on revelationfirst.com, beside The Unfolding Map. Nothing here is deposited. Every Greek locus below is read from the seated texts (Nestle 1904, Swete, Philo, Josephus, as seated in the archive's originals library); items from memory are marked as such.
+v0.5, 1 December 2026 (v0.1 at 22:48: the letter form, P2–P4; v0.2 at 23:07, "both a the feed and steps mapping the skeleton of paul": the spine by vocabulary, P5; v0.3 at 23:16, Thessalonians against Revelation whole, P6; v0.4 at 23:25, Galatians 1:1–12, P7; v0.5 at 23:29, "lets run it": Galatians against Revelation whole, P8, and the operations so far, P9). A working file on revelationfirst.com, beside The Unfolding Map. Nothing here is deposited. Every Greek locus below is read from the seated texts (Nestle 1904, Swete, Philo, Josephus, as seated in the archive's originals library); items from memory are marked as such.
 
 ## P0. The question
 
@@ -310,3 +310,86 @@ So in its first twelve verses Galatians runs Rev 1:1, 1:4–6, 22:16–19, and t
 P7.5. Gal 2:2: "I went up according to revelation (κατὰ ἀποκάλυψιν), and laid before them the gospel that I preach among the nations." Recorded, not read further here.
 
 P7.6. Owed: seal the curse configuration (an angel from heaven, the message to the churches, a curse on whoever alters it, put twice). Test it against the Septuagint (Deut 4:2 and 13:1, from memory, forbid adding or taking away), Philo and Josephus, and the rest of the New Testament. Then open Galatians against Revelation whole, as P6 did for Thessalonians.
+
+## P8. Galatians against Revelation whole
+
+P8.1. The author, 23:29: "alright - lets run it. id like to have a better sense of how the letters are transforming rev before making too many predictions... but we have in fact found the organizing example for the paper." Recorded: **Gal 1:12 is the organizing example of the paper.** No count was sealed in this section, at the author's word. Galatians was opened against Revelation whole by `open_letter.py GA` (descriptive, output `open_GA.json`) and read in the seat with `gal_read.py` (output `gal_read.json`). Base rate, as in P6.2 and not sealed: Revelation stands at 1.30 for Galatians on four strict hooks. Acts stands at 2.48 on ten, and the Synoptics at 0.29–0.38. Galatians shares little rare vocabulary with Revelation. What it shares is configuration, and the rest of this section is read.
+
+P8.2. **The opening (1:1–12).** P7: Rev 1:1, then 1:4–6, then 22:16–19, then the title, with the rebuke slot between them. "I marvel that you are so quickly turning away from the one who called you… to a different gospel" (1:6) stands where Revelation's letters say "but I have against you" (Ephesus: "that you left your first love; remember from where you have fallen", 2:4–5). θαυμάζω with ταχέως stands in Gal 1:6 only.
+
+P8.3. **The pillars (2:9).** "James and Cephas and John, who were reputed to be pillars (στῦλοι)". Philadelphia's promise: "the one who conquers, I will make him a pillar (στῦλον) in the temple of my God… and I will write on him… the name of the city of my God, the new Jerusalem, which comes down out of heaven" (3:12). στῦλος stands in the New Testament at Rev 3:12, 10:1, Gal 2:9 and 1 Tim 3:15.
+- The three Paul calls pillars are three of the named epistolary positions of the Unfolding Map 4.3: James, Peter, John. The part names the whole. Inside one church letter of Paul, the other positions are named by the promise of Revelation's letter to Philadelphia. That is the author's fractal (4.7) stated in the text.
+- 4.7.2 set Philadelphia → Galatians. P5 could not see it in vocabulary. It shows here, and twice more below.
+
+P8.4. **The tree and the curse (3:10–14).**
+- "Christ redeemed us from the curse (κατάρας) of the law, becoming a curse for us, for it is written, Cursed is everyone who hangs on a tree (ξύλου), so that the blessing of Abraham might come to the nations (εἰς τὰ ἔθνη)" (3:13–14).
+- Revelation's last chapter: the tree (ξύλον) of life, whose leaves are "for the healing of the nations (τῶν ἐθνῶν)", "and there shall be no more curse (κατάθεμα)" (22:2–3).
+- Tree, curse and nations stand together at those two places. Tree with curse in one verse is Gal 3:13 only.
+- **The turn.** Revelation's tree is the tree of life, and the curse is ended there. Paul's tree is the gallows of Deut 21:23, and the curse is borne on it so that the blessing reaches the nations.
+- **Words and order.** Where the words are not Revelation's they are the Septuagint's, cited as written: Deut 21:23 at 3:13, and Deut 27:26 at 3:10 ("cursed is everyone who does not abide in all the things written in the book (βιβλίῳ) of the law"). The curse on whoever does not keep what is written in the book is the form of Rev 22:18–19 ("the plagues written in this book"). Galatians has it twice from Revelation (1:8–9) and once from Deuteronomy (3:10).
+
+P8.5. **The woman, the son, the persecution, the city (4:19–31).**
+- 4:19: "my children, with whom I am again in labour (ὠδίνω)". ὠδίνω stands in the New Testament at Gal 4:19, Gal 4:27 and Rev 12:2 only.
+- 4:22–27: two women and two sons. The free woman is "the Jerusalem above (ἡ ἄνω Ἱερουσαλήμ)… our mother" (4:26). Then Isa 54:1, cited ("it is written"): "rejoice, barren one who does not bear (τίκτουσα)… you who are not in labour (ὠδίνουσα), for many are the children of the desolate (τῆς ἐρήμου)."
+- 4:29: "as then the one born according to the flesh persecuted (ἐδίωκεν) the one born according to the Spirit, so also now".
+- 4:30: "cast out the slave woman and her son, for the son of the slave woman shall not inherit (κληρονομήσει)" (Gen 21:10, cited).
+- **Revelation 12 and 21.**
+  - A woman in heaven, in labour (ὠδίνουσα), crying out, gives birth (τεκεῖν) to a son, a male, who is caught up to God (12:1–5).
+  - She flees into the wilderness (εἰς τὴν ἔρημον, 12:6, 12:14).
+  - The dragon "persecuted (ἐδίωξεν) the woman who bore the male" (12:13). It is the one place διώκω stands in Revelation.
+  - Then the new Jerusalem coming down from heaven, "prepared as a bride" (21:2), and "the one who conquers will inherit (κληρονομήσει) these things, and I will be his God and he will be my son" (21:7). It is the one place κληρονομέω stands in Revelation.
+- Bearing with labour stands at Rev 12:2 and Gal 4:27 only. Wilderness with bearing stands at Gal 4:27, from Isa 54:1.
+- **What Galatians does with it.** It takes Revelation 12's woman in labour, her son, the wilderness and the persecution, and Revelation 21's Jerusalem from above and the son who inherits. It says them as an allegory of Genesis: "these things are allegorized (ἀλληγορούμενα)" (4:24, the word's one place in the New Testament). The words are Genesis's and Isaiah's, cited as written. The figures, and the order of labour, birth, wilderness, persecution, the city from above and inheritance, are Revelation 12 and 21.
+- The received reading takes 4:21–31 as Paul's own allegory of Genesis 16–21, with Isa 54:1 as a known proof text for the restored Jerusalem. Nobody reads it against Revelation 12, because the order of the books puts Revelation after.
+
+P8.6. **The list of those excluded (5:19–21).**
+- "Fornication… idolatry, sorcery (φαρμακεία)… those who do such things will not inherit the kingdom of God."
+- Revelation's list of those outside the city: "the cowardly and unbelieving and abominable and murderers and fornicators and sorcerers (φαρμάκοις) and idolaters and all liars, their part is in the lake" (21:8), one verse after "the one who conquers will inherit" (21:7). The same list is at the city gate: "outside are the dogs and the sorcerers and the fornicators and the murderers and the idolaters" (22:15).
+- φαρμακεία/φάρμακος stands at Gal 5:20 and in Revelation four times (9:21, 18:23, 21:8, 22:15), and nowhere else in the New Testament.
+- Idolater with fornicator in one verse: Rev 21:8, 22:15, 1 Cor 5:10, 5:11, 6:9 and Eph 5:5.
+- Each of Paul's three "will not inherit the kingdom" lists (1 Cor 6:9–10, Gal 5:21, Eph 5:5) opens with the fornicator or the idolater, as Revelation's does.
+- **The turn.** Outside the city becomes not inheriting the kingdom. The one who conquers inherits (21:7); the one who does these things does not.
+
+P8.7. **The marks (6:17), the new creation (6:15), the Israel of God (6:16).**
+- "I bear (βαστάζω) the marks (στίγματα) of Jesus in my body; let no one cause me labours (κόπους)" (6:17). Labour with bearing is Ephesus (2:2–3: "your labour… you cannot bear evil… you have borne for my name's sake"), a strict hook (P5.4).
+- στίγμα is in the New Testament here only. Revelation has the mark (χάραγμα) of the beast on hand and forehead, given to "the free and the slaves" (13:16), and the name of the Lamb and his Father on the foreheads of the 144,000 (14:1). Paul bears Jesus's marks in his body, where Revelation's earth bears the beast's.
+- Slave with free, as one of the pairs that name everyone: Rev 6:15, 13:16, 19:18. In Paul it is the same merism, said of those in Christ: "there is neither slave nor free… neither male (ἄρσεν) nor female" (3:28). ἄρσεν is Revelation's word for the woman's son (12:5, 12:13).
+- "Neither circumcision nor uncircumcision, but a new creation (καινὴ κτίσις)" (6:15): "Behold, I make all things new" (21:5).
+- "And upon the Israel of God" (6:16). The quarrel of the letter is over who is a Jew and who a sinner of the nations (2:15: "we, Jews by nature"). That is Philadelphia's "the synagogue of Satan, who say they are Jews and are not" (3:9). Saying-themselves-Jews-and-are-not stands at Rev 2:9 and 3:9.
+
+P8.8. **What the reading of Galatians shows.**
+- **Philadelphia is its letter**, as 4.7.2 set it: the pillars (2:9), the Jerusalem from above (4:26 with 3:12, 21:2) and who is a Jew (3:9 with 2:15, 6:16). P5 could not see it in rare vocabulary. Read whole, Galatians is built on three things:
+  - the promise to Philadelphia (pillar, city, name);
+  - Revelation's opening and close (1:1–12);
+  - the last chapters, where Philadelphia's promise is fulfilled. These are the city (21:2), the inheritance (21:7), the list of the excluded (21:8, 22:15), the tree and the curse (22:2–3) and the new things (21:5).
+- **With Revelation 12** (4:19–31). Philadelphia's letter points forward to the city. Galatians takes the city with the woman who precedes it.
+- **Thessalonians compared.** Thessalonians took the letters of Ephesus, Sardis and Philadelphia and the passages of going up and coming down. Galatians takes Philadelphia's promise and the chapters that fulfil it.
+
+## P9. How the letters transform Revelation: the operations seen so far
+
+Collected from P2, P6, P7 and P8 at the author's word ("a better sense of how the letters are transforming rev"). Each operation is named by what it does, with its places. They are read, not counted, and none is sealed.
+
+| Operation | What it does | Places |
+|---|---|---|
+| CITE | names Revelation as the received source of the gospel | Gal 1:12 (Rev 1:1) |
+| FRAME | Revelation's opening and closing formulae become the letter's | the nine (Rev 1:4, 22:21) |
+| RUN | Revelation's prescript in its order | Gal 1:3–5 (Rev 1:4–6) |
+| SPEAKER | what the risen one says to the church, the sender says; "I know" becomes "we remember", "we give thanks" | 1 Thess 1:3 (Rev 2:2, 2:19); Gal 1:6 (Rev 2:4) |
+| FUSE | the lists of two letters made one | 1 Thess 1:3 (Ephesus with Thyatira) |
+| SPLIT | one verse of Revelation in two places | Rom 8:27 and 2:6 (Rev 2:23) |
+| TURN | the direction of a movement reversed | 1 Thess 4:16–17 (ascent becomes descent and meeting) |
+| INVERT | the terms kept, the value reversed | Gal 3:13–14 (the tree of life where the curse ends becomes the tree where the curse is borne); Gal 6:17 (the beast's mark becomes Jesus's marks) |
+| TRANSFER | a sanction on the book becomes a sanction on the gospel | Gal 1:8–9 (Rev 22:18–19) |
+| ALLEGORIZE | a vision said as an allegory of scripture | Gal 4:21–31 (Rev 12, 21 said as Genesis 16–21) |
+| EXCLUDE | outside the city becomes not inheriting the kingdom | Gal 5:19–21, 1 Cor 6:9–10, Eph 5:5 (Rev 21:7–8, 22:15) |
+| POSITION | a promise of a letter names the other epistolary positions | Gal 2:9 (Philadelphia's pillar for James, Cephas, John) |
+| DIVIDE | two letters to one church take different kinds of Revelation's matter | 1 and 2 Thessalonians |
+| WORDS | where the letter leaves Revelation's words, the Septuagint's, often cited "as it is written" | Gal 1:5, 3:10, 3:13, 4:27, 4:30; Rom 2:6; 1 Thess 5:8; 2 Thess 2:8 |
+
+Two things stand out.
+- **A pattern.** In every letter read so far, Revelation gives the configuration and the order, and the Septuagint gives the words where Revelation's are left. Galatians makes the second explicit: it cites the Septuagint by "it is written" over figures that are Revelation's (4:22–31). The one time it names Revelation, it does not cite it by "it is written"; it says it received it.
+- **A difference from #1812.** Matthew's operations (#1812) were narrative: stage, expand, biographize. The letters' operations are about address and argument: speaker, cite, transfer, allegorize, exclude. Matthew tells the vision as a life. The letters tell it to a church as what the church has received and must keep.
+
+Owed:
+- Romans and Corinthians opened against Revelation whole the same way.
+- Then the operations above sealed as rules, and tested on the letters not yet read: Philippians, Colossians, Ephesians.
