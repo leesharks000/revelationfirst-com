@@ -1,6 +1,6 @@
 # Running the working files of The Unfolding Map
 
-This folder is the working tree behind The Unfolding Map, *How to Write Matthew from Revelation* (Alexanarch #1812) and *Parallelomania Is Reefer Madness* (#1819). Each count in those papers was made by a script here, run against the corpora seated in the Alexanarch repository. The tree is kept in the repository at `rebuild/unfolding-map/` and published at revelationfirst.com/unfolding/notebook/work/.
+This folder is the working tree behind The Unfolding Map, *How to Write Matthew from Revelation* (Alexanarch #1812), *Parallelomania Is Reefer Madness* (#1819), *Be Passersby* (#1821) and *Erasing the Reader* (#1823). Each count in those papers was made by a script here, run against the corpora seated in the Alexanarch repository. The tree is kept in the repository at `rebuild/unfolding-map/` and published at revelationfirst.com/unfolding/notebook/work/. The folders `thomas/` and `paul/` are kept on revelationfirst.com only.
 
 ## 1. Setup
 
@@ -24,7 +24,26 @@ This folder is the working tree behind The Unfolding Map, *How to Write Matthew 
 
 2.6. **Episodes.** `cd episodes && python3 dump.py "Matt 26:20-29" "Rev 19:6-9"` prints the seated Greek of named spans (Matthew, Revelation or a book of the Septuagint) for reading whole. `EPISODES.md` is the reading.
 
-2.7. **Older folders.** Every other folder here belongs to earlier versions of the notebook and runs the same way. `layer/bg.py` reads `philo/matt-philo-pairs.json`, which `philo/philo.py` writes.
+2.7. **Erasing the Reader (#1823).** `cd paul`. Every script that runs a sealed design checks its `DESIGN-*.sealed.md` first. Each writes the JSON of its own name. The account is `PAUL-WORKING.md` (PF, P0–P30); the generation of the letter is `GALATIANS-GENERATION.md`. In the order of the record:
+
+- the spine and Thessalonians (P5–P6): `spine.py`, `thess.py`, `thess_read.py`;
+- one letter against Revelation whole (descriptive, not sealed): `open_letter.py GA` writes `open_GA.json`;
+- Galatians whole (P8, P11): `gal_whole.py`, `gal_read.py`;
+- the catholic letters as intermediaries (P12–P13): `tri.py`, `tri2.py`, `joint.py`;
+- the outline of the nine letters (P14): `outline.py`;
+- every extant source against Galatians, and the map of operations (P15): `galsrc.py`, then `galsrc2.py`, then `ops_map.py`, which reads `galsrc2.json`. Both `galsrc` scripts take the scrolls' measure from `dss/thorough.py`, so the scrolls' word table (2.1) must be built first;
+- the received form (P17): `form.py`, then `form_seat.py`;
+- the ancestral field and the grading (P21): `anc.py`;
+- order and relation at the grain of the word (P22): `seq.py`, which runs `anc.py` up to its section A and reads `anc.json`;
+- the order test on the generation's own places (P27): `ord.py`, the same way; it writes the audited places that the next test and the executable page read;
+- the frame across the nine letters (P28): `frame.py`;
+- direction (P29): `dir.py`, which reads `ord.json`.
+
+2.8. **Be Passersby (#1821).** `cd thomas`. `jt.py` first: John against Thomas, the reversal test. `baseline.py` and `jreseal.py` run `jt.py` up to its output and reuse its seats. Then, in any order: `revdir.py` (Thomas against Revelation), `jewish.py` (against Philo, the Scrolls, the Septuagint and the rest), `composition.py` (the account of Thomas from extant sources). The account is `THOMAS-WORKING.md`.
+
+2.9. **The executable Galatians generation.** From the root of the revelationfirst.com repository, `python3 scripts/build_galatians_data.py` writes `unfolding/galatians/generation.json`. It reads `paul/GALATIANS-GENERATION.md`, `paul/ord.json` and the paper, and asserts the counts against their own tables. Then `python3 scripts/build_galatians.py` renders the page.
+
+2.10. **Older folders.** Every other folder here belongs to earlier versions of the notebook and runs the same way. `layer/bg.py` reads `philo/matt-philo-pairs.json`, which `philo/philo.py` writes.
 
 ## 3. What a rerun reproduces
 
@@ -32,4 +51,6 @@ This folder is the working tree behind The Unfolding Map, *How to Write Matthew 
 
 3.2. Most scripts give the same output under any hash seed. Four do not: `arrow/arrow2.py`, `arrow/arrow3.py`, `layer/bg.py` and `layer/bh.py`. They iterate over Python sets, and where rows tie, the order of the set decides which row is taken. In `layer/` only the order of a printed list changes. In `arrow/` the counts move by a few rows. Under eight seeds, `arrow2.py` gave 713 to 717 rows of Kingdoms into Chronicles. The verb-to-noun measure, reported in #1812 XIV.7a as 78 and 75 per cent, came out at 69.5 to 77.1 per cent and 70.7 to 74.5 per cent, and it passed on both retellings under every seed. On the ledger it was defined on 26 of 158 rows and abstained under every seed. Under two seeds, `arrow3.py` gave rank correlations of 0.60 and 0.45 for the two retellings, reported as 0.57 and 0.48, and −0.06 for Matthew against Revelation under both. The figures in the papers are those of one run without a fixed seed. For a repeatable run, set the seed: `PYTHONHASHSEED=0 python3 arrow2.py`.
 
-3.3. Every sealed file carries its hash. A script that runs a sealed design checks the hash first and stops if the file has changed.
+3.3. Checked on 2 December 2026, under `PYTHONHASHSEED=0`: every script in `paul/` and `thomas/` was rerun except `paul/seq.py`, whose two thousand reassignments over seventy-two blocks had not finished when this was written. Every output was the same as the one kept, byte for byte, with one exception. `paul/galsrc2.py` takes the scrolls' measure from `dss/thorough.py`, and its control threshold for the scrolls (`control_T95`) is 39.92 or 40.01 according to the seed. Seeds 1 and 2 give 40.01, seed 3 gives 39.92, and the kept file has 39.92. No count of places reached changes.
+
+3.4. Every sealed file carries its hash. A script that runs a sealed design checks the hash first and stops if the file has changed.

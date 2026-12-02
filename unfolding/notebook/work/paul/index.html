@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="canonical" href="https://www.revelationfirst.com/unfolding/notebook/work/paul/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The working folder of Erasing the Reader: How to Write Paul from Revelation | Revelation First</title>
+<meta name="description" content="The working file, sealed designs, scripts and outputs behind Erasing the Reader: How to Write Paul from Revelation (Alexanarch #1823), runnable beside a clone of the Alexanarch repository.">
+<link rel="stylesheet" href="/assets/msp-tokens.css">
+<link rel="stylesheet" href="/assets/type.css">
+<style>
+:root{--paper:#faf9f5;--panel:#f6f6f2;--ink:#26271f;--rule:#d9d9d0;--gold:#7a5a1e;--deep:#3c2f14;--halt:#a41623;--ok:#1c6e4a;--contested:#8a6a13}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);line-height:1.62;font-size:16.5px}
+.wrap{max-width:920px;margin:0 auto;padding:18px 18px 60px}
+.nav{font-family:var(--msp-mono);font-size:11.5px;display:flex;gap:14px;flex-wrap:wrap;padding:6px 0 14px;border-bottom:1px solid var(--rule)}
+.nav a{color:var(--gold);text-decoration:none}.nav a:hover{text-decoration:underline}
+h1{font-size:1.85em;line-height:1.18;margin:26px 0 4px;font-weight:600}
+.sub{color:#5c5e53;font-size:1.02em;margin-bottom:6px}
+h2{font-size:1.14em;margin:38px 0 8px;letter-spacing:.02em}
+.canary{font-style:italic;color:var(--gold);margin:10px 0 0;font-size:.98em}
+.plate{border:1px solid var(--rule);background:var(--panel);border-radius:6px;padding:16px 18px 14px;margin:22px 0}
+.idstrip{font-family:var(--msp-mono);font-size:11px;color:#5c5e53;display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:6px}
+.status{padding:2px 9px;border-radius:10px;border:1.4px solid;font-weight:600;letter-spacing:.04em}
+.st-att{color:var(--ok);border-color:var(--ok)}
+.st-test{color:var(--gold);border-color:var(--gold)}
+.st-cont{color:var(--halt);border-color:var(--halt)}
+.arrowline{font-family:var(--msp-mono);font-size:12.5px;color:var(--deep);margin:2px 0 10px}
+.grk{font-size:1.02em;line-height:1.7}
+table.stations{width:100%;border-collapse:collapse;margin:10px 0 6px;font-size:.93em}
+table.stations th{font-family:var(--msp-mono);font-size:10.5px;text-align:left;color:#5c5e53;border-bottom:1px solid var(--rule);padding:4px 8px;letter-spacing:.05em}
+table.stations td{border-bottom:1px solid var(--rule);padding:6px 8px;vertical-align:top}
+.op{font-family:var(--msp-mono);font-size:10.5px;color:var(--gold);white-space:nowrap}
+.ref{font-family:var(--msp-mono);font-size:10.5px;color:#5c5e53}
+.note{color:#5c5e53;font-size:.94em;margin:8px 0 0}
+.axn-chip{font-family:var(--msp-mono);font-size:10.5px;color:var(--gold);text-decoration:none;border:1px solid var(--rule);border-radius:10px;padding:2px 8px;background:#fff}
+.axn-chip:hover{border-color:var(--gold)}
+.falsif{border-left:3px solid var(--halt);padding:8px 12px;background:#fff;font-size:.94em;margin:12px 0}
+.negline{color:var(--halt);font-family:var(--msp-mono);font-size:11px}
+.seatline{font-family:var(--msp-mono);font-size:10.5px;color:#5c5e53;margin-top:8px}
+.togglebar{display:flex;gap:0;margin:12px 0;font-family:var(--msp-mono);font-size:11.5px}
+.togglebar button{border:1.4px solid var(--gold);background:#fff;color:var(--gold);padding:6px 16px;cursor:pointer}
+.togglebar button.on{background:var(--gold);color:#fff}
+.togglebar button:first-child{border-radius:10px 0 0 10px}
+.togglebar button:last-child{border-radius:0 10px 10px 0}
+.verse{padding:6px 8px;border-bottom:1px solid var(--rule)}
+.verse .vref{font-family:var(--msp-mono);font-size:10.5px;color:#5c5e53;margin-right:8px}
+.chips span{display:inline-block;font-family:var(--msp-mono);font-size:9.5px;border:1px solid var(--gold);color:var(--gold);border-radius:9px;padding:1px 7px;margin:2px 3px 0 0}
+.chips span.fail{border-color:var(--halt);color:var(--halt)}
+.chips span.dbl{background:var(--gold);color:#fff}
+.score{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.score .sc{font-family:var(--msp-mono);font-size:10.5px;border:1.4px solid var(--ok);color:var(--ok);border-radius:10px;padding:3px 9px}
+.score .sc.fail{border-color:var(--halt);color:var(--halt)}
+.score .sc.dbl{background:var(--gold);border-color:var(--gold);color:#fff}
+.mspcolophon{margin-top:44px;border-top:1px solid var(--rule);padding-top:12px;font-family:var(--msp-mono);font-size:10.5px;color:#5c5e53}
+
+.r-rung{font-family:var(--msp-mono);font-size:11px;letter-spacing:.22em;color:var(--accent);margin:0 0 4px}
+.l-lede{color:var(--dim);max-width:62ch;line-height:1.65;margin:0 0 18px}
+.l-nav{font-family:var(--msp-mono);font-size:11.5px;letter-spacing:.06em;margin:0 0 26px;
+ padding:8px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border);color:var(--msp-dim)}
+.l-nav a{color:var(--accent);text-decoration:none}
+.l-nav a:hover{text-decoration:underline}
+.r-b{color:var(--dim);line-height:1.7;margin:0 0 1em;max-width:64ch}
+.r-b b{color:var(--fg)}
+.r-d{font-family:var(--msp-mono);font-size:11.5px;line-height:1.75;color:var(--msp-dim);
+ border-left:2px solid var(--msp-halt);padding-left:12px;margin:1.4em 0 0;max-width:62ch}
+.r-d b{color:var(--msp-halt)}
+blockquote.grk{margin:1.2em 0;padding:12px 16px;background:var(--panel);border-left:2px solid var(--border);max-width:64ch}
+blockquote.grk .g{display:block;font-size:1.02rem;line-height:1.75;color:var(--fg);margin-bottom:.5em}
+blockquote.grk .t{display:block;color:var(--dim);line-height:1.6;font-style:italic;margin-bottom:.4em}
+blockquote.grk .c{display:block;font-family:var(--msp-mono);font-size:10.5px;letter-spacing:.1em;color:var(--msp-dim)}
+ul.notclaim{list-style:square;padding-left:18px;margin:0 0 1.2em;max-width:64ch}
+ul.notclaim li{color:var(--dim);line-height:1.68;margin-bottom:.6em}
+ul.notclaim b{color:var(--fg)}
+</style>
+<style>.art p,.art li{max-width:80ch} .fl{columns:3 14em;font-family:var(--msp-mono);font-size:12px;list-style:none;padding:0} .fl li{margin:2px 0}</style>
+</head>
+<body>
+<div class="wrap">
+<div class="nav"><a href="/">Revelation First</a><a href="/unfolding/">The Algorithmic Kernel</a><a href="/unfolding/paul/">Erasing the Reader: How to Write Paul from Revelation</a><a href="/unfolding/notebook/work/">all the working files</a><a href="https://www.alexanarch.org/s/records/1823/">#1823 · the deposit</a></div>
+<h1>The working folder of Erasing the Reader: How to Write Paul from Revelation</h1>
+<div class="art">
+<p>The research record is <a href="/unfolding/notebook/work/paul/PAUL-WORKING.md">PAUL-WORKING.md</a>. Every count in the paper was made by a script here, each sealed design checked by its hash before the run. The order to run them, and what a rerun reproduces: <a href="/unfolding/notebook/work/#paul">RUN.md, on the page of all the working files</a>. The paper: <a href="/unfolding/paul/">Erasing the Reader: How to Write Paul from Revelation</a>; the deposit: <a href="https://www.alexanarch.org/s/records/1823/">Alexanarch #1823</a>.</p>
+<h4 id="paul"><a href="/unfolding/notebook/work/paul/">paul/</a></h4><ul class="fl"><li><a href="/unfolding/notebook/work/paul/DESIGN-ANC.sealed.md">DESIGN-ANC.sealed.md</a></li><li><a href="/unfolding/notebook/work/paul/DESIGN-DIR.sealed.md">DESIGN-DIR.sealed.md</a></li><li><a href="/unfolding/notebook/work/paul/DESIGN-FORM.sealed.md">DESIGN-FORM.sealed.md</a></li><li><a href="/unfolding/notebook/work/paul/DESIGN-FRAME.sealed.md">DESIGN-FRAME.sealed.md</a></li><li><a href="/unfolding/notebook/work/paul/DESIGN-GALSRC.sealed.md">DESIGN-GALSRC.sealed.md</a></li><li><a href="/unfolding/notebook/work/paul/DESIGN-GALSRC2.sealed.md">DESIGN-GALSRC2.sealed.md</a></li><li><a href="/unfolding/notebook/work/paul/DESIGN-GEN1.sealed.md">DESIGN-GEN1.sealed.md</a></li><li><a href="/unfolding/notebook/work/paul/DESIGN-GEN2.sealed.md">DESIGN-GEN2.sealed.md</a></li><li><a href="/unfolding/notebook/work/paul/DESIGN-GEN3.sealed.md">DESIGN-GEN3.sealed.md</a></li><li><a href="/unfolding/notebook/work/paul/DESIGN-JOINT.sealed.md">DESIGN-JOINT.sealed.md</a></li><li><a href="/unfolding/notebook/work/paul/DESIGN-ORD.sealed.md">DESIGN-ORD.sealed.md</a></li><li><a href="/unfolding/notebook/work/paul/DESIGN-OUTLINE.sealed.md">DESIGN-OUTLINE.sealed.md</a></li><li><a href="/unfolding/notebook/work/paul/DESIGN-REC.sealed.md">DESIGN-REC.sealed.md</a></li><li><a href="/unfolding/notebook/work/paul/DESIGN-SEQ.sealed.md">DESIGN-SEQ.sealed.md</a></li><li><a href="/unfolding/notebook/work/paul/DESIGN-SPINE.sealed.md">DESIGN-SPINE.sealed.md</a></li><li><a href="/unfolding/notebook/work/paul/DESIGN-THESS.sealed.md">DESIGN-THESS.sealed.md</a></li><li><a href="/unfolding/notebook/work/paul/DESIGN-TRI.sealed.md">DESIGN-TRI.sealed.md</a></li><li><a href="/unfolding/notebook/work/paul/DESIGN-TRI2.sealed.md">DESIGN-TRI2.sealed.md</a></li><li><a href="/unfolding/notebook/work/paul/ERASING-THE-READER-v1.0.md">ERASING-THE-READER-v1.0.md</a></li><li><a href="/unfolding/notebook/work/paul/GALATIANS-GENERATION.md">GALATIANS-GENERATION.md</a></li><li><a href="/unfolding/notebook/work/paul/OPS-MAP.md">OPS-MAP.md</a></li><li><a href="/unfolding/notebook/work/paul/OUTLINE-PAUL.md">OUTLINE-PAUL.md</a></li><li><a href="/unfolding/notebook/work/paul/PAUL-WORKING.md">PAUL-WORKING.md</a></li><li><a href="/unfolding/notebook/work/paul/anc.json">anc.json</a></li><li><a href="/unfolding/notebook/work/paul/anc.py">anc.py</a></li><li><a href="/unfolding/notebook/work/paul/anc_run1.json">anc_run1.json</a></li><li><a href="/unfolding/notebook/work/paul/dir.json">dir.json</a></li><li><a href="/unfolding/notebook/work/paul/dir.py">dir.py</a></li><li><a href="/unfolding/notebook/work/paul/form.json">form.json</a></li><li><a href="/unfolding/notebook/work/paul/form.py">form.py</a></li><li><a href="/unfolding/notebook/work/paul/form_seat.json">form_seat.json</a></li><li><a href="/unfolding/notebook/work/paul/form_seat.py">form_seat.py</a></li><li><a href="/unfolding/notebook/work/paul/frame.json">frame.json</a></li><li><a href="/unfolding/notebook/work/paul/frame.py">frame.py</a></li><li><a href="/unfolding/notebook/work/paul/gal_read.json">gal_read.json</a></li><li><a href="/unfolding/notebook/work/paul/gal_read.py">gal_read.py</a></li><li><a href="/unfolding/notebook/work/paul/gal_whole.json">gal_whole.json</a></li><li><a href="/unfolding/notebook/work/paul/gal_whole.py">gal_whole.py</a></li><li><a href="/unfolding/notebook/work/paul/galsrc.json">galsrc.json</a></li><li><a href="/unfolding/notebook/work/paul/galsrc.py">galsrc.py</a></li><li><a href="/unfolding/notebook/work/paul/galsrc2.json">galsrc2.json</a></li><li><a href="/unfolding/notebook/work/paul/galsrc2.py">galsrc2.py</a></li><li><a href="/unfolding/notebook/work/paul/joint.json">joint.json</a></li><li><a href="/unfolding/notebook/work/paul/joint.py">joint.py</a></li><li><a href="/unfolding/notebook/work/paul/open_GA.json">open_GA.json</a></li><li><a href="/unfolding/notebook/work/paul/open_letter.py">open_letter.py</a></li><li><a href="/unfolding/notebook/work/paul/ops_map.json">ops_map.json</a></li><li><a href="/unfolding/notebook/work/paul/ops_map.py">ops_map.py</a></li><li><a href="/unfolding/notebook/work/paul/ord.json">ord.json</a></li><li><a href="/unfolding/notebook/work/paul/ord.py">ord.py</a></li><li><a href="/unfolding/notebook/work/paul/outline.json">outline.json</a></li><li><a href="/unfolding/notebook/work/paul/outline.py">outline.py</a></li><li><a href="/unfolding/notebook/work/paul/seq.json">seq.json</a></li><li><a href="/unfolding/notebook/work/paul/seq.py">seq.py</a></li><li><a href="/unfolding/notebook/work/paul/spine.json">spine.json</a></li><li><a href="/unfolding/notebook/work/paul/spine.py">spine.py</a></li><li><a href="/unfolding/notebook/work/paul/thess.json">thess.json</a></li><li><a href="/unfolding/notebook/work/paul/thess.py">thess.py</a></li><li><a href="/unfolding/notebook/work/paul/thess_read.json">thess_read.json</a></li><li><a href="/unfolding/notebook/work/paul/thess_read.py">thess_read.py</a></li><li><a href="/unfolding/notebook/work/paul/tri.json">tri.json</a></li><li><a href="/unfolding/notebook/work/paul/tri.py">tri.py</a></li><li><a href="/unfolding/notebook/work/paul/tri2.json">tri2.json</a></li><li><a href="/unfolding/notebook/work/paul/tri2.py">tri2.py</a></li></ul>
+</div>
+</div>
+</body>
+</html>
