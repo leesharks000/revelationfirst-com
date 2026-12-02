@@ -1,6 +1,6 @@
 # Erasing the Reader: How to Write Paul from Revelation — working file
 
-v0.24, 2 December 2026 (v0.1 at 22:48: the letter form, P2–P4; v0.2 at 23:07, "both a the feed and steps mapping the skeleton of paul": the spine by vocabulary, P5; v0.3 at 23:16, Thessalonians against Revelation whole, P6; v0.4 at 23:25, Galatians 1:1–12, P7; v0.5 at 23:29, "lets run it": Galatians against Revelation whole, P8, and the operations so far, P9; v0.6 at 23:37, the citation reviewed and the catholic letters as intermediaries, P10; v0.7 at 23:45, Galatians whole, P11; v0.8 at 00:28, "lets fix those instrument defects and run triangles": the instrument repaired and the triangles, P12; v0.9 at 00:55, "lets seal the transforms and proceed": the joint transforms sealed, P13; v0.10 at 01:06, "i kinda want to elevate it to the title and frame of how to write Paul": the title, and the frame, PF; v0.11 at 01:16, "a provisional outline of all the pauline letters, with the joins & seams & tests": the outline, its sealed arcs and seams, P14 and OUTLINE-PAUL.md; v0.12 at 01:24, "we need to check other sources first… and we need a map of operations performed across loci and relations": every extant source against Galatians, and the map, P15 and OPS-MAP.md; v0.13 at 01:36, "a reading pass of galatians across revelation, looking for relations and transform that escape the instrument": P16; v0.14 at 06:50, "lets proceed": the received form of Galatians, SCHEMA against Colossians, and the generation, pass 1, P17 and GALATIANS-GENERATION.md; v0.15 at 07:01, "proceed": the generation, pass 2, P18; v0.16 at 08:10, "lets continue": the generation, pass 3, and the letter whole, P19; v0.17 at 09:13, two reviews of the generation checked and taken in, P20; v0.18 at 09:22, "lets run those tests": the ancestral-field test and the grading, by instrument, P21; v0.19 at 09:34, "if revelation supplies an organization sequence and relationality of verses not supplied by the septuagint", with the reruns, P22; v0.20 at 10:12, "lets begin": the epistolary reception corpus, first draw, and the received reading of 1:12 read from it, P23; v0.21 at 10:36, "this should be a solid sweep": the corpus at sixty-one seats, and 1:12 read from the Byzantines to the ICC, P24; v0.22 at 11:21, "proceed with erasing the reader": 1:12 read in the medieval and later seats, and Findlay's four places, P25; v0.23 at 11:27, "in this order, lets proceed": the sealed forecast for the readers not yet read at 1:12, and the readers, P26; v0.24 at 11:46, "lets proceed": the order test on the generation's own places, P27). A working file on revelationfirst.com, beside The Unfolding Map. Nothing here is deposited. Every Greek locus below is read from the seated texts (Nestle 1904, Swete, Philo, Josephus, as seated in the archive's originals library); items from memory are marked as such.
+v0.25, 2 December 2026 (v0.1 at 22:48: the letter form, P2–P4; v0.2 at 23:07, "both a the feed and steps mapping the skeleton of paul": the spine by vocabulary, P5; v0.3 at 23:16, Thessalonians against Revelation whole, P6; v0.4 at 23:25, Galatians 1:1–12, P7; v0.5 at 23:29, "lets run it": Galatians against Revelation whole, P8, and the operations so far, P9; v0.6 at 23:37, the citation reviewed and the catholic letters as intermediaries, P10; v0.7 at 23:45, Galatians whole, P11; v0.8 at 00:28, "lets fix those instrument defects and run triangles": the instrument repaired and the triangles, P12; v0.9 at 00:55, "lets seal the transforms and proceed": the joint transforms sealed, P13; v0.10 at 01:06, "i kinda want to elevate it to the title and frame of how to write Paul": the title, and the frame, PF; v0.11 at 01:16, "a provisional outline of all the pauline letters, with the joins & seams & tests": the outline, its sealed arcs and seams, P14 and OUTLINE-PAUL.md; v0.12 at 01:24, "we need to check other sources first… and we need a map of operations performed across loci and relations": every extant source against Galatians, and the map, P15 and OPS-MAP.md; v0.13 at 01:36, "a reading pass of galatians across revelation, looking for relations and transform that escape the instrument": P16; v0.14 at 06:50, "lets proceed": the received form of Galatians, SCHEMA against Colossians, and the generation, pass 1, P17 and GALATIANS-GENERATION.md; v0.15 at 07:01, "proceed": the generation, pass 2, P18; v0.16 at 08:10, "lets continue": the generation, pass 3, and the letter whole, P19; v0.17 at 09:13, two reviews of the generation checked and taken in, P20; v0.18 at 09:22, "lets run those tests": the ancestral-field test and the grading, by instrument, P21; v0.19 at 09:34, "if revelation supplies an organization sequence and relationality of verses not supplied by the septuagint", with the reruns, P22; v0.20 at 10:12, "lets begin": the epistolary reception corpus, first draw, and the received reading of 1:12 read from it, P23; v0.21 at 10:36, "this should be a solid sweep": the corpus at sixty-one seats, and 1:12 read from the Byzantines to the ICC, P24; v0.22 at 11:21, "proceed with erasing the reader": 1:12 read in the medieval and later seats, and Findlay's four places, P25; v0.23 at 11:27, "in this order, lets proceed": the sealed forecast for the readers not yet read at 1:12, and the readers, P26; v0.24 at 11:46, "lets proceed": the order test on the generation's own places, P27; v0.25 at 11:55, "lets run test 3": the frame test across the nine letters, P28). A working file on revelationfirst.com, beside The Unfolding Map. Nothing here is deposited. Every Greek locus below is read from the seated texts (Nestle 1904, Swete, Philo, Josephus, as seated in the archive's originals library); items from memory are marked as such.
 
 ## PF. The frame: erasing the reader
 
@@ -1920,3 +1920,80 @@ P27.3. **What the test shows.**
    
    The local clustering is what any reading by runs produces. What the test does not produce is evidence that the clustering is a reader's artefact: the bands are specific (Gal 4 on Rev 12 is 49 of the chapter's 92 places), and they are the ones P16 and P19 read by configuration. Whether the bands are Revelation's or the reader's is a question this instrument cannot answer. An instrument of configuration, owed since P22.3, could.
 4. **For the paper.** The frame carries the global order. That makes test 3, the frame test across the nine letters, the place where the sequence claim is tested or falls. The interior, after this test, is a set of Revelation's configurations set in Galatians' own order. That is the claim about the body of the letter the paper can rest on.
+
+## P28. The frame test across the nine letters
+
+P28.0. **The author, 11:55:** "lets run test 3". This is test 3 of three.
+
+**The design.** DESIGN-FRAME.sealed.md was sealed before the run, sha256 cd585ac275b616148eebef4df6fc3b86ee048b356e6c211eaec86486d2abda98. Script frame.py; output frame.json. P27 found that the generation's global order lies wholly in the frame. This test asks whether Revelation's frame, Rev 1:4–6 and 22:21, is the frame of Paul's letters to churches in particular, and which of the nine stands nearest it.
+
+**The method.** Fourteen elements are taken from Revelation's frame: ten from the opening and four from the close. Each is looked for in each book's first seven verses and last eight. The controls are Hebrews, the seven catholic letters and Acts.
+
+**What the design said before the run.**
+- It wrote down what was recalled of these frames before sealing. 1 Thess 1:1 lacks ἀπό; Romans ends in a doxology; Eph 6:24 and Col 4:18 have the short grace; 1–2 Peter have πληθυνθείη; Hebrews ends "ἡ χάρις μετὰ πάντων ὑμῶν". T1 and T2 rest partly on that recall.
+- T4 and T5 rest on what the generation already read at Gal 1:3–5 (P7, P17).
+- The new information is in the controls and in the margins between the scores.
+- Direction is outside the test. The received account, Revelation taking Paul's letter form, explains every result below as well as the thesis does.
+
+P28.1. **As it fell: all five held.**
+
+| Book | Opening (of 10) | Frame (of 14) | Elements present |
+|---|---|---|---|
+| Rom | 5 | 8 | O1 O2 O3 O5 O7 · C1 C2 C3 |
+| 1 Cor | 5 | 9 | O1 O2 O3 O4 O5 · C1 C2 C3 C4 |
+| 2 Cor | 5 | 9 | O1 O2 O3 O4 O5 · C1 C2 C3 C4 |
+| **Gal** | **9** | **12** | O1 O2 O3 O4 O5 O6 O8 O9 O10 · C1 C2 C3 |
+| Eph | 5 | 9 | O1 O2 O3 O5 O7 · C1 C2 C3 C4 |
+| Phil | 4 | 7 | O1 O2 O3 O5 · C1 C2 C3 |
+| Col | 5 | 7 | O1 O2 O3 O5 O7 · C1 C3 |
+| 1 Thess | 5 | 8 | O1 O2 O4 O5 O7 · C1 C2 C3 |
+| 2 Thess | 6 | 10 | O1 O2 O3 O4 O5 O7 · C1 C2 C3 C4 |
+| Heb | 1 | 4 | O6 · C1 C3 C4 |
+| Jas | 1 | 1 | O5 |
+| 1 Pet | 4 | 4 | O1 O2 O5 O8 |
+| 2 Pet | 4 | 5 | O1 O2 O5 O7 · C4 |
+| 1 John | 2 | 2 | O5 O6 |
+| 2 John | 4 | 4 | O1 O2 O5 O7 |
+| 3 John | 2 | 3 | O4 O7 · C4 |
+| Jude | 3 | 4 | O2 O5 O7 · C2 |
+| Acts | 0 | 2 | · C2 C3 |
+| *1 Tim* | 3 | 6 | *unforecast* |
+| *2 Tim* | 3 | 5 | |
+| *Titus* | 3 | 6 | |
+| *Phlm* | 6 | 9 | |
+| *Rev (check)* | 10 | 14 | all |
+
+The elements:
+- **Opening:** O1 χάρις; O2 εἰρήνη; O3 the run χάρις ὑμῖν καὶ εἰρήνη ἀπό; O4 ἐκκλησι-; O5 Ἰησοῦ Χριστοῦ; O6 ἁμαρτι-; O7 ἀγαπ-; O8 δόξα; O9 αἰῶνας τῶν αἰώνων; O10 ἀμήν.
+- **Closing:** C1 ἡ χάρις; C2 κυρίου… Ἰησοῦ; C3 μετά/μεθ'; C4 πάντων.
+
+- **T1 held.** The exact run χάρις ὑμῖν καὶ εἰρήνη ἀπό opens eight of the nine and no control. The ninth is 1 Thess 1:1, which ends "χάρις ὑμῖν καὶ εἰρήνη." in Nestle 1904, as recalled before sealing.
+- **T2 held.** ἡ χάρις with μετά/μεθ' closes all nine. Among the controls it closes only Hebrews (13:25).
+- **T3 held.** The lowest of the nine scores 7 (Phil, Col). The highest control scores 5 (2 Pet).
+- **T4 held.** Galatians' opening has 9 of the 10. The next highest of the nine is 2 Thess with 6.
+- **T5 held.** The full doxology, αἰῶνας τῶν αἰώνων with ἀμήν, stands in the opening of Galatians and of no other book tested.
+
+P28.2. **The one element Galatians' opening lacks is the one the generation placed later.** It is O7, ἀγαπ-: Rev 1:5's τῷ ἀγαπῶντι ἡμᾶς. At 1:4 the generation reads Rev 1:5's deed for sins "with 'loves us' held back until 2:20", where it stands: τοῦ ἀγαπήσαντός με καὶ παραδόντος ἑαυτὸν ὑπὲρ ἐμοῦ. The test did not look for this. Its window shows that Galatians' opening has every element of Rev 1:4–6 except the one the reading had already found carried forward.
+
+P28.3. **Outside the windows: the wording of the formulas, read in the seat across the whole New Testament.** Reported without forecast.
+- **The close.** Rev 22:21 reads "Ἡ χάρις τοῦ Κυρίου Ἰησοῦ μετὰ πάντων."
+  - "τοῦ Κυρίου Ἰησοῦ", without ἡμῶν and without Χριστοῦ, closes one other letter, 1 Cor 16:23: "ἡ χάρις τοῦ Κυρίου Ἰησοῦ μεθ' ὑμῶν".
+  - "μετὰ πάντων" closes four others, each with ὑμῶν or a qualifier: 2 Cor 13:13, 2 Thess 3:18, Titus 3:15 and Heb 13:25 have μετὰ πάντων ὑμῶν, and Eph 6:24 has μετὰ πάντων τῶν ἀγαπώντων.
+  - The bare "μετὰ πάντων" is Revelation's alone. Galatians' close is the fullest Pauline form, "Ἡ χάρις τοῦ Κυρίου ἡμῶν Ἰησοῦ Χριστοῦ μετὰ τοῦ πνεύματος ὑμῶν, ἀδελφοί· ἀμήν" (6:18). It is the only grace benediction in the New Testament to end in ἀμήν. Romans ends in ἀμήν too, but on the doxology, 16:27.
+- **The doxology.** Rev 1:6 reads "αὐτῷ ἡ δόξα καὶ τὸ κράτος εἰς τοὺς αἰῶνας τῶν αἰώνων· ἀμήν". The pair δόξα καὶ κράτος stands elsewhere only at 1 Pet 4:11, "ᾧ ἐστιν ἡ δόξα καὶ τὸ κράτος εἰς τοὺς αἰῶνας τῶν αἰώνων· ἀμήν", and αὐτῷ τὸ κράτος at 1 Pet 5:11. Galatians' form, "ᾧ ἡ δόξα εἰς τοὺς αἰῶνας τῶν αἰώνων· ἀμήν" (1:5), is word for word:
+  - Rom 16:27, the close of Romans;
+  - 2 Tim 4:18 (with a comma);
+  - Heb 13:21;
+  - 4 Macc 18:24 (P17).
+  
+  Phil 4:20 has it with "τῷ δὲ Θεῷ καὶ Πατρὶ ἡμῶν" in place of ᾧ. At the doxology, then, Revelation's frame is 1 Peter's in wording and Galatians' in position. Galatians alone puts the doxology in the opening, after the deed for sins, as Rev 1:5–6 does. Its words are those Romans, Hebrews and 2 Timothy use at the close.
+
+P28.4. **What the three tests give the paper.**
+1. **Revelation's frame is the Pauline frame.** It is the frame of the nine letters to churches, and of Philemon (9, unforecast). It is not the frame of the catholic letters, Hebrews or Acts. Paul's frame is a fixed form, present in every one of the nine. The received account calls it Paul's own.
+2. **Galatians stands nearest it, and stands apart.** Galatians alone has the deed for sins and the full doxology in its opening, both in Rev 1:5–6's order. P27's global order is this frame. So the frame is where the generation's sequence is real, and it is Galatians' opening, not the Pauline form in general, that matches Revelation's sequence element for element.
+3. **The direction is untouched by all three tests.** The received account (Revelation in the Pauline form) and the thesis (Paul's form from Revelation) predict the same table.
+   - What the received account explains less easily is Galatians: the one letter whose opening adds Revelation's deed and doxology to the standard form.
+   - What the thesis explains less easily is the doxology's wording: Galatians' is the Pauline and Septuagint form, and Revelation's κράτος is 1 Peter's.
+   
+   Both are stated here as they fell.
+4. **Test 1 (P26) and test 3 meet at one point.** The commentaries that cite Rev 1:1 at Gal 1:12 cite it for grammar. This test finds the same Revelation opening, 1:4–6, standing in Galatians' first five verses, element for element. The likeness was noticed in the case and not in the frame.

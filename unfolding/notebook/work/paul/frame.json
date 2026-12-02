@@ -1,0 +1,656 @@
+{
+ "seal": "cd585ac275b616148eebef4df6fc3b86ee048b356e6c211eaec86486d2abda98",
+ "books": {
+  "Rom": {
+   "open_refs": [
+    "Rom 1:1",
+    "Rom 1:7"
+   ],
+   "close_refs": [
+    "Rom 16:19",
+    "Rom 16:27"
+   ],
+   "elements": {
+    "O1": true,
+    "O2": true,
+    "O3": true,
+    "O4": false,
+    "O5": true,
+    "O6": false,
+    "O7": true,
+    "O8": false,
+    "O9": false,
+    "O10": false,
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": false
+   },
+   "open_score": 5,
+   "frame_score": 8
+  },
+  "1Cor": {
+   "open_refs": [
+    "1Cor 1:1",
+    "1Cor 1:7"
+   ],
+   "close_refs": [
+    "1Cor 16:17",
+    "1Cor 16:24"
+   ],
+   "elements": {
+    "O1": true,
+    "O2": true,
+    "O3": true,
+    "O4": true,
+    "O5": true,
+    "O6": false,
+    "O7": false,
+    "O8": false,
+    "O9": false,
+    "O10": false,
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true
+   },
+   "open_score": 5,
+   "frame_score": 9
+  },
+  "2Cor": {
+   "open_refs": [
+    "2Cor 1:1",
+    "2Cor 1:7"
+   ],
+   "close_refs": [
+    "2Cor 13:6",
+    "2Cor 13:13"
+   ],
+   "elements": {
+    "O1": true,
+    "O2": true,
+    "O3": true,
+    "O4": true,
+    "O5": true,
+    "O6": false,
+    "O7": false,
+    "O8": false,
+    "O9": false,
+    "O10": false,
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true
+   },
+   "open_score": 5,
+   "frame_score": 9
+  },
+  "Gal": {
+   "open_refs": [
+    "Gal 1:1",
+    "Gal 1:7"
+   ],
+   "close_refs": [
+    "Gal 6:11",
+    "Gal 6:18"
+   ],
+   "elements": {
+    "O1": true,
+    "O2": true,
+    "O3": true,
+    "O4": true,
+    "O5": true,
+    "O6": true,
+    "O7": false,
+    "O8": true,
+    "O9": true,
+    "O10": true,
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": false
+   },
+   "open_score": 9,
+   "frame_score": 12
+  },
+  "Eph": {
+   "open_refs": [
+    "Eph 1:1",
+    "Eph 1:7"
+   ],
+   "close_refs": [
+    "Eph 6:17",
+    "Eph 6:24"
+   ],
+   "elements": {
+    "O1": true,
+    "O2": true,
+    "O3": true,
+    "O4": false,
+    "O5": true,
+    "O6": false,
+    "O7": true,
+    "O8": false,
+    "O9": false,
+    "O10": false,
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true
+   },
+   "open_score": 5,
+   "frame_score": 9
+  },
+  "Phil": {
+   "open_refs": [
+    "Phil 1:1",
+    "Phil 1:7"
+   ],
+   "close_refs": [
+    "Phil 4:16",
+    "Phil 4:23"
+   ],
+   "elements": {
+    "O1": true,
+    "O2": true,
+    "O3": true,
+    "O4": false,
+    "O5": true,
+    "O6": false,
+    "O7": false,
+    "O8": false,
+    "O9": false,
+    "O10": false,
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": false
+   },
+   "open_score": 4,
+   "frame_score": 7
+  },
+  "Col": {
+   "open_refs": [
+    "Col 1:1",
+    "Col 1:7"
+   ],
+   "close_refs": [
+    "Col 4:11",
+    "Col 4:18"
+   ],
+   "elements": {
+    "O1": true,
+    "O2": true,
+    "O3": true,
+    "O4": false,
+    "O5": true,
+    "O6": false,
+    "O7": true,
+    "O8": false,
+    "O9": false,
+    "O10": false,
+    "C1": true,
+    "C2": false,
+    "C3": true,
+    "C4": false
+   },
+   "open_score": 5,
+   "frame_score": 7
+  },
+  "1Thess": {
+   "open_refs": [
+    "1Thess 1:1",
+    "1Thess 1:7"
+   ],
+   "close_refs": [
+    "1Thess 5:21",
+    "1Thess 5:28"
+   ],
+   "elements": {
+    "O1": true,
+    "O2": true,
+    "O3": false,
+    "O4": true,
+    "O5": true,
+    "O6": false,
+    "O7": true,
+    "O8": false,
+    "O9": false,
+    "O10": false,
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": false
+   },
+   "open_score": 5,
+   "frame_score": 8
+  },
+  "2Thess": {
+   "open_refs": [
+    "2Thess 1:1",
+    "2Thess 1:7"
+   ],
+   "close_refs": [
+    "2Thess 3:11",
+    "2Thess 3:18"
+   ],
+   "elements": {
+    "O1": true,
+    "O2": true,
+    "O3": true,
+    "O4": true,
+    "O5": true,
+    "O6": false,
+    "O7": true,
+    "O8": false,
+    "O9": false,
+    "O10": false,
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true
+   },
+   "open_score": 6,
+   "frame_score": 10
+  },
+  "Heb": {
+   "open_refs": [
+    "Heb 1:1",
+    "Heb 1:7"
+   ],
+   "close_refs": [
+    "Heb 13:18",
+    "Heb 13:25"
+   ],
+   "elements": {
+    "O1": false,
+    "O2": false,
+    "O3": false,
+    "O4": false,
+    "O5": false,
+    "O6": true,
+    "O7": false,
+    "O8": false,
+    "O9": false,
+    "O10": false,
+    "C1": true,
+    "C2": false,
+    "C3": true,
+    "C4": true
+   },
+   "open_score": 1,
+   "frame_score": 4
+  },
+  "Jas": {
+   "open_refs": [
+    "Jas 1:1",
+    "Jas 1:7"
+   ],
+   "close_refs": [
+    "Jas 5:13",
+    "Jas 5:20"
+   ],
+   "elements": {
+    "O1": false,
+    "O2": false,
+    "O3": false,
+    "O4": false,
+    "O5": true,
+    "O6": false,
+    "O7": false,
+    "O8": false,
+    "O9": false,
+    "O10": false,
+    "C1": false,
+    "C2": false,
+    "C3": false,
+    "C4": false
+   },
+   "open_score": 1,
+   "frame_score": 1
+  },
+  "1Pet": {
+   "open_refs": [
+    "1Pet 1:1",
+    "1Pet 1:7"
+   ],
+   "close_refs": [
+    "1Pet 5:7",
+    "1Pet 5:14"
+   ],
+   "elements": {
+    "O1": true,
+    "O2": true,
+    "O3": false,
+    "O4": false,
+    "O5": true,
+    "O6": false,
+    "O7": false,
+    "O8": true,
+    "O9": false,
+    "O10": false,
+    "C1": false,
+    "C2": false,
+    "C3": false,
+    "C4": false
+   },
+   "open_score": 4,
+   "frame_score": 4
+  },
+  "2Pet": {
+   "open_refs": [
+    "2Pet 1:1",
+    "2Pet 1:7"
+   ],
+   "close_refs": [
+    "2Pet 3:11",
+    "2Pet 3:18"
+   ],
+   "elements": {
+    "O1": true,
+    "O2": true,
+    "O3": false,
+    "O4": false,
+    "O5": true,
+    "O6": false,
+    "O7": true,
+    "O8": false,
+    "O9": false,
+    "O10": false,
+    "C1": false,
+    "C2": false,
+    "C3": false,
+    "C4": true
+   },
+   "open_score": 4,
+   "frame_score": 5
+  },
+  "1John": {
+   "open_refs": [
+    "1John 1:1",
+    "1John 1:7"
+   ],
+   "close_refs": [
+    "1John 5:14",
+    "1John 5:21"
+   ],
+   "elements": {
+    "O1": false,
+    "O2": false,
+    "O3": false,
+    "O4": false,
+    "O5": true,
+    "O6": true,
+    "O7": false,
+    "O8": false,
+    "O9": false,
+    "O10": false,
+    "C1": false,
+    "C2": false,
+    "C3": false,
+    "C4": false
+   },
+   "open_score": 2,
+   "frame_score": 2
+  },
+  "2John": {
+   "open_refs": [
+    "2John 1:1",
+    "2John 1:7"
+   ],
+   "close_refs": [
+    "2John 1:6",
+    "2John 1:13"
+   ],
+   "elements": {
+    "O1": true,
+    "O2": true,
+    "O3": false,
+    "O4": false,
+    "O5": true,
+    "O6": false,
+    "O7": true,
+    "O8": false,
+    "O9": false,
+    "O10": false,
+    "C1": false,
+    "C2": false,
+    "C3": false,
+    "C4": false
+   },
+   "open_score": 4,
+   "frame_score": 4
+  },
+  "3John": {
+   "open_refs": [
+    "3John 1:1",
+    "3John 1:7"
+   ],
+   "close_refs": [
+    "3John 1:8",
+    "3John 1:15"
+   ],
+   "elements": {
+    "O1": false,
+    "O2": false,
+    "O3": false,
+    "O4": true,
+    "O5": false,
+    "O6": false,
+    "O7": true,
+    "O8": false,
+    "O9": false,
+    "O10": false,
+    "C1": false,
+    "C2": false,
+    "C3": false,
+    "C4": true
+   },
+   "open_score": 2,
+   "frame_score": 3
+  },
+  "Jude": {
+   "open_refs": [
+    "Jude 1:1",
+    "Jude 1:7"
+   ],
+   "close_refs": [
+    "Jude 1:18",
+    "Jude 1:25"
+   ],
+   "elements": {
+    "O1": false,
+    "O2": true,
+    "O3": false,
+    "O4": false,
+    "O5": true,
+    "O6": false,
+    "O7": true,
+    "O8": false,
+    "O9": false,
+    "O10": false,
+    "C1": false,
+    "C2": true,
+    "C3": false,
+    "C4": false
+   },
+   "open_score": 3,
+   "frame_score": 4
+  },
+  "Acts": {
+   "open_refs": [
+    "Acts 1:1",
+    "Acts 1:7"
+   ],
+   "close_refs": [
+    "Acts 28:23",
+    "Acts 28:31"
+   ],
+   "elements": {
+    "O1": false,
+    "O2": false,
+    "O3": false,
+    "O4": false,
+    "O5": false,
+    "O6": false,
+    "O7": false,
+    "O8": false,
+    "O9": false,
+    "O10": false,
+    "C1": false,
+    "C2": true,
+    "C3": true,
+    "C4": false
+   },
+   "open_score": 0,
+   "frame_score": 2
+  },
+  "1Tim": {
+   "open_refs": [
+    "1Tim 1:1",
+    "1Tim 1:7"
+   ],
+   "close_refs": [
+    "1Tim 6:14",
+    "1Tim 6:21"
+   ],
+   "elements": {
+    "O1": true,
+    "O2": true,
+    "O3": false,
+    "O4": false,
+    "O5": false,
+    "O6": false,
+    "O7": true,
+    "O8": false,
+    "O9": false,
+    "O10": false,
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": false
+   },
+   "open_score": 3,
+   "frame_score": 6
+  },
+  "2Tim": {
+   "open_refs": [
+    "2Tim 1:1",
+    "2Tim 1:7"
+   ],
+   "close_refs": [
+    "2Tim 4:15",
+    "2Tim 4:22"
+   ],
+   "elements": {
+    "O1": true,
+    "O2": true,
+    "O3": false,
+    "O4": false,
+    "O5": false,
+    "O6": false,
+    "O7": true,
+    "O8": false,
+    "O9": false,
+    "O10": false,
+    "C1": true,
+    "C2": false,
+    "C3": true,
+    "C4": false
+   },
+   "open_score": 3,
+   "frame_score": 5
+  },
+  "Titus": {
+   "open_refs": [
+    "Titus 1:1",
+    "Titus 1:7"
+   ],
+   "close_refs": [
+    "Titus 3:8",
+    "Titus 3:15"
+   ],
+   "elements": {
+    "O1": true,
+    "O2": true,
+    "O3": false,
+    "O4": false,
+    "O5": true,
+    "O6": false,
+    "O7": false,
+    "O8": false,
+    "O9": false,
+    "O10": false,
+    "C1": true,
+    "C2": false,
+    "C3": true,
+    "C4": true
+   },
+   "open_score": 3,
+   "frame_score": 6
+  },
+  "Phlm": {
+   "open_refs": [
+    "Phlm 1:1",
+    "Phlm 1:7"
+   ],
+   "close_refs": [
+    "Phlm 1:18",
+    "Phlm 1:25"
+   ],
+   "elements": {
+    "O1": true,
+    "O2": true,
+    "O3": true,
+    "O4": true,
+    "O5": true,
+    "O6": false,
+    "O7": true,
+    "O8": false,
+    "O9": false,
+    "O10": false,
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": false
+   },
+   "open_score": 6,
+   "frame_score": 9
+  },
+  "Rev": {
+   "open_refs": [
+    "Rev 1:1",
+    "Rev 1:7"
+   ],
+   "close_refs": [
+    "Rev 22:14",
+    "Rev 22:21"
+   ],
+   "elements": {
+    "O1": true,
+    "O2": true,
+    "O3": true,
+    "O4": true,
+    "O5": true,
+    "O6": true,
+    "O7": true,
+    "O8": true,
+    "O9": true,
+    "O10": true,
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true
+   },
+   "open_score": 10,
+   "frame_score": 14
+  }
+ },
+ "forecasts": {
+  "T1": true,
+  "T2": true,
+  "T3": true,
+  "T4": true,
+  "T5": true
+ }
+}
