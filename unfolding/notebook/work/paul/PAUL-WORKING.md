@@ -1,6 +1,6 @@
 # Erasing the Reader: How to Write Paul from Revelation — working file
 
-v0.20, 2 December 2026 (v0.1 at 22:48: the letter form, P2–P4; v0.2 at 23:07, "both a the feed and steps mapping the skeleton of paul": the spine by vocabulary, P5; v0.3 at 23:16, Thessalonians against Revelation whole, P6; v0.4 at 23:25, Galatians 1:1–12, P7; v0.5 at 23:29, "lets run it": Galatians against Revelation whole, P8, and the operations so far, P9; v0.6 at 23:37, the citation reviewed and the catholic letters as intermediaries, P10; v0.7 at 23:45, Galatians whole, P11; v0.8 at 00:28, "lets fix those instrument defects and run triangles": the instrument repaired and the triangles, P12; v0.9 at 00:55, "lets seal the transforms and proceed": the joint transforms sealed, P13; v0.10 at 01:06, "i kinda want to elevate it to the title and frame of how to write Paul": the title, and the frame, PF; v0.11 at 01:16, "a provisional outline of all the pauline letters, with the joins & seams & tests": the outline, its sealed arcs and seams, P14 and OUTLINE-PAUL.md; v0.12 at 01:24, "we need to check other sources first… and we need a map of operations performed across loci and relations": every extant source against Galatians, and the map, P15 and OPS-MAP.md; v0.13 at 01:36, "a reading pass of galatians across revelation, looking for relations and transform that escape the instrument": P16; v0.14 at 06:50, "lets proceed": the received form of Galatians, SCHEMA against Colossians, and the generation, pass 1, P17 and GALATIANS-GENERATION.md; v0.15 at 07:01, "proceed": the generation, pass 2, P18; v0.16 at 08:10, "lets continue": the generation, pass 3, and the letter whole, P19; v0.17 at 09:13, two reviews of the generation checked and taken in, P20; v0.18 at 09:22, "lets run those tests": the ancestral-field test and the grading, by instrument, P21; v0.19 at 09:34, "if revelation supplies an organization sequence and relationality of verses not supplied by the septuagint", with the reruns, P22; v0.20 at 10:12, "lets begin": the epistolary reception corpus, first draw, and the received reading of 1:12 read from it, P23). A working file on revelationfirst.com, beside The Unfolding Map. Nothing here is deposited. Every Greek locus below is read from the seated texts (Nestle 1904, Swete, Philo, Josephus, as seated in the archive's originals library); items from memory are marked as such.
+v0.21, 2 December 2026 (v0.1 at 22:48: the letter form, P2–P4; v0.2 at 23:07, "both a the feed and steps mapping the skeleton of paul": the spine by vocabulary, P5; v0.3 at 23:16, Thessalonians against Revelation whole, P6; v0.4 at 23:25, Galatians 1:1–12, P7; v0.5 at 23:29, "lets run it": Galatians against Revelation whole, P8, and the operations so far, P9; v0.6 at 23:37, the citation reviewed and the catholic letters as intermediaries, P10; v0.7 at 23:45, Galatians whole, P11; v0.8 at 00:28, "lets fix those instrument defects and run triangles": the instrument repaired and the triangles, P12; v0.9 at 00:55, "lets seal the transforms and proceed": the joint transforms sealed, P13; v0.10 at 01:06, "i kinda want to elevate it to the title and frame of how to write Paul": the title, and the frame, PF; v0.11 at 01:16, "a provisional outline of all the pauline letters, with the joins & seams & tests": the outline, its sealed arcs and seams, P14 and OUTLINE-PAUL.md; v0.12 at 01:24, "we need to check other sources first… and we need a map of operations performed across loci and relations": every extant source against Galatians, and the map, P15 and OPS-MAP.md; v0.13 at 01:36, "a reading pass of galatians across revelation, looking for relations and transform that escape the instrument": P16; v0.14 at 06:50, "lets proceed": the received form of Galatians, SCHEMA against Colossians, and the generation, pass 1, P17 and GALATIANS-GENERATION.md; v0.15 at 07:01, "proceed": the generation, pass 2, P18; v0.16 at 08:10, "lets continue": the generation, pass 3, and the letter whole, P19; v0.17 at 09:13, two reviews of the generation checked and taken in, P20; v0.18 at 09:22, "lets run those tests": the ancestral-field test and the grading, by instrument, P21; v0.19 at 09:34, "if revelation supplies an organization sequence and relationality of verses not supplied by the septuagint", with the reruns, P22; v0.20 at 10:12, "lets begin": the epistolary reception corpus, first draw, and the received reading of 1:12 read from it, P23; v0.21 at 10:36, "this should be a solid sweep": the corpus at sixty-one seats, and 1:12 read from the Byzantines to the ICC, P24). A working file on revelationfirst.com, beside The Unfolding Map. Nothing here is deposited. Every Greek locus below is read from the seated texts (Nestle 1904, Swete, Philo, Josephus, as seated in the archive's originals library); items from memory are marked as such.
 
 ## PF. The frame: erasing the reader
 
@@ -9,7 +9,7 @@ PF.1. The author, 2 December, 00:53: "the deepest and most effective form of pro
 PF.2. **The received reading of Gal 1:12, in full** (from memory; to be checked against the commentaries before it is used anywhere; checked at its origin in six readers at P23).
 - Paul says he did not receive his gospel from a human being and was not taught it, "ἀλλὰ δι' ἀποκαλύψεως Ἰησοῦ Χριστοῦ".
 - The phrase names an experience: the revealing of Christ to Paul. Gal 1:15–16 says when it happened ("when it pleased God… to reveal his Son in me"), and Acts 9, 22 and 26 narrate it on the road to Damascus.
-- The question the reading puts to the phrase is the genitive: subjective (Christ revealing) or objective (Christ revealed). The modern commentaries divide on it. *Corrected at v0.20 (P23.2):* it has not been argued for as long as the letter has been commented on. The six readers of the fourth and fifth centuries read, all of them, Christ as the one revealing, and none asks the question. Where it first arises is owed (P23.5).
+- The question the reading puts to the phrase is the genitive: subjective (Christ revealing) or objective (Christ revealed). The modern commentaries divide on it. *Corrected at v0.20 (P23.2):* it has not been argued for as long as the letter has been commented on. None of the six readers of the fourth and fifth centuries asks the question. Five read Christ as the one revealing; Theodoret reads Christ as revealed (*corrected again at v0.21, P24.2*). The question first stands as a question, in the commentaries drawn so far, in Winer, 1828 (P24.5).
 - On this reading the phrase cannot name a book. Revelation is dated after Paul, so there is no book there for the phrase to name.
 
 PF.3. **What the phrase is.** Rev 1:1 opens Ἀποκάλυψις Ἰησοῦ Χριστοῦ. Gal 1:12 has δι' ἀποκαλύψεως Ἰησοῦ Χριστοῦ: the same three words, in the same order, in the case the preposition requires (P7, P10.1). Paul names the source of his gospel by the title of a book bound in the same volume as his letter. The letter has already run Revelation's opening at 1:3–5 before it names it at 1:12 (P7.4). It is a citation, and not even a subtle one (the author, 1 December, 23:25).
@@ -1513,7 +1513,7 @@ P23.1. **Six readers at 1:12, in their own words.**
 
 P23.2. **What the six share.**
 - **The phrase names an event,** given at the place Acts gives it: the road (Theodoret, Jerome), heaven (Theodore, Ambrosiaster), the sight (Chrysostom, Victorinus).
-- **Christ is the revealer.** None asks which genitive the phrase is. Every reader reads Ἰησοῦ Χριστοῦ as the one who reveals. The question of the genitive (P23.5) is not in the received reading of the fourth and fifth centuries.
+- **Christ is the revealer, for five of the six.** None asks which genitive the phrase is. The question of the genitive (P23.5) is not in the received reading of the fourth and fifth centuries. *Corrected at v0.21 (P24.2):* this line said every reader reads Ἰησοῦ Χριστοῦ as the one who reveals. Theodoret does not: "αὐτῷ δὲ κατὰ τὴν ὁδὸν ἀπεκαλύφθη", to him on the road he (Christ) was revealed. Schott (1834) and Meyer (1841) name Theodoret as the precedent for the objective genitive.
 - **The reading's operative word is "without a medium."** Chrysostom's "οὐκ ἀνθρώπου μεσιτεύοντος… μὴ διὰ μέσου τινός" turns the letter's "not from a human" (παρὰ ἀνθρώπου) into "not through any intermediary".
 
   Revelation's first verse, the verse whose first three words Galatians cites, is a chain of mediators: God gives to Jesus Christ, who shows by his angel to his servant John. There is no human in the chain before the one who writes. "Not from a human" is true of Rev 1:1 word for word. "Not through any intermediary" excludes it.
@@ -1549,3 +1549,130 @@ P23.5. **What the draw shows and what it leaves.**
   - **Cramer vol. VI**, the Galatians catena. Its Greek is not in any Archive text layer and is owed by OCR from the page images.
   - **Augustine, Pelagius, Oecumenius and Theophylact**, not found on the Archive under the identifiers tried.
 - The paper's claim (PF.4, the apparatus erasing the reader's capacity) now has its first instance in the record: P23.3. It is to be stated as it stands there, by function.
+
+## P24. The sweep: sixty-one seats, and 1:12 from the Byzantines to the ICC
+
+P24.0. The author, 10:36: "lets look for more commentaries, and on the other epistles as well - this should be a solid sweep, and contemporary and 19th cent material too where available". EA-CORPORA-45 now stands at sixty-one seats, 111 volumes. They are assembled from the Internet Archive's text layers, not seated and not deposited (alexanarch, rebuild/corpora/ea-corpora-45/: the builder, the seat table seats45.tsv, and the Archive's catalogue record of every volume, ia-metadata.json).
+
+P24.1. **What the corpus holds.** Each period covers the Pauline and catholic letters where its commentators did.
+- **Greek fathers and Byzantines:**
+  - Chrysostom, PG 60–63;
+  - Theodoret, PG 82;
+  - the commentaries under Oecumenius' name, PG 118–119;
+  - Theophylact, PG 124;
+  - Cramer's catenae, IV–VIII. Vol. VI has no Greek in its text layer.
+- **Latin fathers:**
+  - Victorinus, PL 8;
+  - Ambrosiaster, PL 17;
+  - Jerome, PL 26;
+  - Pelagius, PL 30, printed under Jerome's name;
+  - Augustine, PL 35;
+  - Theodore of Mopsuestia in Latin (Swete).
+- **Latin middle ages:**
+  - Bede on the catholic letters, PL 93;
+  - Sedulius Scottus, PL 103;
+  - Hrabanus, PL 111–112;
+  - the Glossa ordinaria, PL 114;
+  - Haymo, PL 117;
+  - Lanfranc, PL 150;
+  - Bruno the Carthusian, PL 153;
+  - Hervaeus, PL 181;
+  - Lombard, PL 191–192.
+- **Reformation and after:**
+  - Luther on Galatians, 1519 and 1535 (WA 2, 40.1–2), and the 1843 Latin;
+  - Calvin's commentaries (Tholuck's edition, and CO 55);
+  - Beza's New Testament of 1588;
+  - Estius;
+  - Grotius;
+  - a Lapide;
+  - Bengel's *Gnomon*.
+- **Nineteenth century, German:**
+  - Winer 1828;
+  - Rückert 1833;
+  - Usteri 1833;
+  - Schott 1834;
+  - Meyer 1841;
+  - Windischmann 1843;
+  - Bisping 1863;
+  - Reithmayr 1865;
+  - Tholuck on Romans 1856;
+  - Huther on Peter and Jude 1859;
+  - Zöckler 1887;
+  - B. Weiss on John's letters 1888;
+  - Lipsius 1891;
+  - Sieffert 1899.
+- **Nineteenth century, English and French:**
+  - Ellicott;
+  - Lightfoot;
+  - Eadie;
+  - Jowett;
+  - Alford;
+  - Westcott on Hebrews and John's letters;
+  - Mayor on James and on Jude–2 Peter;
+  - Hort on 1 Peter and James;
+  - Godet on Romans;
+  - Perowne;
+  - Findlay.
+- **To 1930:**
+  - Ramsay;
+  - Beet;
+  - Zahn on Galatians and Romans;
+  - Bacon;
+  - Köhler;
+  - Burton (ICC);
+  - the ICC on the other letters: Sanday–Headlam, Robertson–Plummer, Plummer, Vincent, Frame, Lock, Ropes, Bigg, Brooke, Moffatt.
+
+**Not seated:**
+- **Translations,** where the original is the seat or is owed: Meyer in English (1873), Olshausen, Delitzsch and Lünemann in English, Luther and Calvin in English.
+- **Contemporary commentary** (after 1930) is in copyright and behind paywalls: declared, not pursued. The one open item the search found is a Greek reader on Galatians under CC BY-NC-SA, which is not a commentary.
+- **Some text layers drop the Greek:** Lightfoot, Eadie, Burton and Cramer VI. Their Greek is owed by OCR from the page images.
+
+P24.2. **Correction to P23, found by this draw.** Schott (1834, 45/33) and Meyer (1841, 45/34) name Theodoret as the precedent for the objective genitive. Read again, Theodoret says "αὐτῷ δὲ κατὰ τὴν ὁδὸν ἀπεκαλύφθη", to him on the road he was revealed: Christ revealed, not Christ revealing. P23.2's "every reader reads Ἰησοῦ Χριστοῦ as the one who reveals" was wrong, and is corrected in place. Five of six read Christ revealing; none asks.
+
+P24.3. **The Byzantines and the Latin fathers not read at P23.**
+- **Oecumenius** (PG 118; 45/09): "Κατὰ Θεὸν γάρ ἐστι, τουτέστι, κατὰ Θεοῦ ἀποκάλυψιν." It is according to God, that is, according to God's revelation.
+- **Theophylact** (PG 124; 45/10): "Αὐτὸς ἐκεῖνος ἀπεκάλυψέ μοι τὸ Εὐαγγέλιον, ὁ καὶ τοὺς περὶ Πέτρον μαθητεύσας." He himself revealed the gospel to me, the one who also taught Peter's company. And, on 1:13: "Πόθεν δῆλον ὅτι δι' ἀποκαλύψεως θείας παρέλαβον τὸ Εὐαγγέλιον; Ἐκ τῆς προτέρας… ἀναστροφῆς." How is it plain that I received the gospel through divine revelation? From his former conduct. That is Chrysostom's proof, kept.
+- **Augustine**, *Expositio* (PL 35; 45/07): "Evangelium quod secundum hominem est, mendacium est". The gospel that is according to a human is a lie.
+- **Pelagius** (PL 30; 45/08): "Neque a me confinxi, neque ab alio homine accepi". I neither made it up myself nor received it from another human.
+
+All four read an event or a source in God. None names a book.
+
+P24.4. **The Reformation: "immediate".**
+- **Luther, 1535** (WA 40.1; 45/21), at Gal 2:7–8, reading back to 1:12: "Quia, ut neque ab homine accepi aut didici Evangelium, ita neque ab homine accepi mandatum praedicandi illud, Sed utrunque… accepi a Deo, idque immediate". As I neither received nor learned the gospel from a human, so I did not receive the command to preach it from a human, but both… I received from God, and that immediately. The variant of the later printings (CDE) reads "immediate a Christo".
+- **Grotius** (45/27) names the excluded humans: "Non ex Hillelis traditione hoc ad me venit… Non hoc me Gamaliel docuit." It did not come to me from Hillel's tradition… Gamaliel did not teach me this.
+- Chrysostom's "μὴ διὰ μέσου τινός" (P23.2) has become a doctrine of immediate calling. Grotius gives the excluded medium a school and a teacher's name.
+
+P24.5. **The genitive becomes a question, and Revelation enters as its grammar.**
+- **Winer, 1828** (45/30): "singulari modo a Christo ipso institutus sum… nam Ἰησοῦ Χρ. esse genitivum subiecti, apparere videtur ex 2 Cor. 12, 7." I was instructed in a singular manner by Christ himself… for that Ἰησοῦ Χρ. is a genitive of the subject appears from 2 Cor 12:7. In this draw, the first place where the case is a question.
+- **Usteri, 1833** (45/32): "ἀποκάλυψις ist hier nicht im passiven Sinn, sondern im activen… Ἰησοῦ Χρ. ist Genitivus subjectivus." Here not in the passive sense but the active… a subjective genitive.
+- **Schott, 1834** (45/33): both are allowed, "genitivum… subiecti s. auctoris… atque genit. obiecti, Theodoreto praeeunte", subject or author, and object, with Theodoret leading.
+  - In his survey of the word, Revelation's title is one usage among others: God revealing through Christ, "Matth. 11, 25. coll. v. 27. Apocal. 1, 1".
+  - The preposition is glossed by the schools' term: παρά with the genitive "ubi quid proxime (immediate) ab altero originem habere dicatur", where something is said to originate nearest (immediately) from another.
+- **Meyer, 1841** (45/34), the first edition: "nicht Genit. objecti (Theodoret., Matthies, Schott), sondern subjecti (vgl. 2. Kor. 12, 1.): dadurch, dass Jesus Christus mir Enthüllung gab." Not objective but subjective (cf. 2 Cor 12:1): by Jesus Christ's giving me unveiling.
+- **Meyer, in the English of 1873** (read in the Archive, criticalexeget09meye, not seated): "not of the object (Theodoret, Matthies, Schott), but of the subject (comp. 2 Cor. xii. 1; Rev. i. 1)".
+- **Sieffert, 1899**, Meyer's commentary as Sieffert revised it (45/45): "nicht… als gen. obj. zu erklären (Theodoret, Matthies, Schott, Crem.…), sondern als gen. subjecti (vgl. II Kor 12 1. Apk 1 1)".
+- **Eadie, 1869** (45/40): "the genitive being that of author… But one may say, that a revelation from Jesus Christ is also a revelation of Jesus Christ, Himself being theme as well as source".
+- **Zahn, 1907** (45/50): "eine Selbstoffenbarung Christi… unmittelbarer Offenbarung Christi", a self-revelation of Christ… immediate revelation.
+- **Burton, 1920** (ICC, 45/53): "neither of an epiphany of Jesus as a world event… but of a personal experience".
+
+P24.6. **What the sweep shows, by function.**
+1. **The question of the genitive is modern, so far as read.** Every reader of 1:12 read so far before Winer takes the sense without posing the case. Bengel, Estius, Beza, Calvin and a Lapide are seated and not yet read at 1:12, and could move this. From 1828 the case is the question, and the commentaries answer it.
+2. **Revelation's first verse enters the note at 1:12, as a parallel for the case.**
+   - Meyer's first edition (1841) cites 2 Cor 12:1 alone.
+   - The edition translated in 1873 adds "Rev. i. 1".
+   - The commentary that carries Meyer's name to 1899 keeps "Apk 1, 1".
+   - Between 1841 and the 1870s the line of commentary that set the standard saw that the three words of Gal 1:12 are the first three words of Revelation, and filed the fact under grammar: Rev 1:1 is cited as evidence for whose revealing the genitive names.
+   - This is P23.3's operation at a second place and a second scale. Jerome's editor held the book's name under the word. The nineteenth century holds the book's first verse under the case. In both the book stands at the locus as evidence about the phrase's form, and the phrase's reference goes to an event.
+3. **The condition stays.** Chrysostom's "without a medium", Luther's "immediate", Schott's "proxime (immediate)" and Zahn's "unmittelbar" run from the fourth century to the twentieth. They are the reading's condition, and the one Rev 1:1's chain of mediators fails.
+4. **The event narrows into a person.** Burton's "personal experience" is the last form in the corpus. What the fathers placed on the road and in heaven is placed in the apostle.
+
+P24.7. **Owed.**
+- **1:12 read in the seats not yet read there:**
+  - Bengel, Estius, a Lapide's comment (only his lemma is read), Beza, Calvin;
+  - Rückert, Windischmann, Bisping, Reithmayr, Lipsius, Zöckler;
+  - Ellicott, Lightfoot, Jowett, Alford, Perowne, Findlay, Ramsay, Beet, Bacon, Köhler;
+  - the Latin middle ages.
+- **The edition of Meyer in which Rev 1:1 entered the note.** The German editions between 1841 and the 1870s are owed from the Archive.
+- **Before Winer:** Koppe, Morus, Flatt and Matthies, for where the case first became the question.
+- **The Greek dropped from the English text layers, and Cramer VI,** by OCR from the page images.
+- **The other letters,** read as the notebook opens them: the corpus now holds their commentaries.
