@@ -1,6 +1,60 @@
-# How to Write Paul from Revelation — working file
+# Erasing the Reader: How to Write Paul from Revelation — working file
 
-v0.9, 2 December 2026 (v0.1 at 22:48: the letter form, P2–P4; v0.2 at 23:07, "both a the feed and steps mapping the skeleton of paul": the spine by vocabulary, P5; v0.3 at 23:16, Thessalonians against Revelation whole, P6; v0.4 at 23:25, Galatians 1:1–12, P7; v0.5 at 23:29, "lets run it": Galatians against Revelation whole, P8, and the operations so far, P9; v0.6 at 23:37, the citation reviewed and the catholic letters as intermediaries, P10; v0.7 at 23:45, Galatians whole, P11; v0.8 at 00:28, "lets fix those instrument defects and run triangles": the instrument repaired and the triangles, P12; v0.9 at 00:55, "lets seal the transforms and proceed": the joint transforms sealed, P13). A working file on revelationfirst.com, beside The Unfolding Map. Nothing here is deposited. Every Greek locus below is read from the seated texts (Nestle 1904, Swete, Philo, Josephus, as seated in the archive's originals library); items from memory are marked as such.
+v0.10, 2 December 2026 (v0.1 at 22:48: the letter form, P2–P4; v0.2 at 23:07, "both a the feed and steps mapping the skeleton of paul": the spine by vocabulary, P5; v0.3 at 23:16, Thessalonians against Revelation whole, P6; v0.4 at 23:25, Galatians 1:1–12, P7; v0.5 at 23:29, "lets run it": Galatians against Revelation whole, P8, and the operations so far, P9; v0.6 at 23:37, the citation reviewed and the catholic letters as intermediaries, P10; v0.7 at 23:45, Galatians whole, P11; v0.8 at 00:28, "lets fix those instrument defects and run triangles": the instrument repaired and the triangles, P12; v0.9 at 00:55, "lets seal the transforms and proceed": the joint transforms sealed, P13; v0.10 at 01:06, "i kinda want to elevate it to the title and frame of how to write Paul": the title, and the frame, PF). A working file on revelationfirst.com, beside The Unfolding Map. Nothing here is deposited. Every Greek locus below is read from the seated texts (Nestle 1904, Swete, Philo, Josephus, as seated in the archive's originals library); items from memory are marked as such.
+
+## PF. The frame: erasing the reader
+
+PF.1. The author, 2 December, 00:53: "the deepest and most effective form of provenance erasure the erasure of the capacity for meaning in the reader. that citation is right there. provenance declared - the apparatus erased the capacity of the reader to read it." At 00:55 he gave the title, "Erasing the Reader". At 01:06: "i kinda want to elevate it to the title and frame of how to write Paul."
+
+PF.2. **The received reading of Gal 1:12, in full** (from memory; to be checked against the commentaries before it is used anywhere).
+- Paul says he did not receive his gospel from a human being and was not taught it, "ἀλλὰ δι' ἀποκαλύψεως Ἰησοῦ Χριστοῦ".
+- The phrase names an experience: the revealing of Christ to Paul. Gal 1:15–16 says when it happened ("when it pleased God… to reveal his Son in me"), and Acts 9, 22 and 26 narrate it on the road to Damascus.
+- The question the reading puts to the phrase is the genitive: subjective (Christ revealing) or objective (Christ revealed). The commentaries divide on it, and it has been argued for as long as the letter has been commented on.
+- On this reading the phrase cannot name a book. Revelation is dated after Paul, so there is no book there for the phrase to name.
+
+PF.3. **What the phrase is.** Rev 1:1 opens Ἀποκάλυψις Ἰησοῦ Χριστοῦ. Gal 1:12 has δι' ἀποκαλύψεως Ἰησοῦ Χριστοῦ: the same three words, in the same order, in the case the preposition requires (P7, P10.1). Paul names the source of his gospel by the title of a book bound in the same volume as his letter. The letter has already run Revelation's opening at 1:3–5 before it names it at 1:12 (P7.4). It is a citation, and not even a subtle one (the author, 1 December, 23:25).
+
+PF.4. **What was erased.** Nothing was removed from the inscription. The name was not taken off the letter. The source is declared in the text, by the author, in the source's own title. What is gone is the reader who can read the declaration as a declaration. The apparatus of the received reading does this in three steps:
+- it moves the phrase from naming to meaning (P10.1: "the question of what the phrase means has displaced the question of what it names");
+- it supplies a question that can be argued indefinitely at the very place where reading would have to begin (the genitive);
+- it sets a date that makes the plain reading inadmissible before it is made.
+
+Inscription and attribution stand intact, and both are lost, because the capacity to read them has been taken. The author calls it "the deepest and most effective form of provenance erasure". It needs no deletion and no misattribution, and it survives every check that compares the text with itself.
+
+PF.5. **Why this is the frame of the paper.** "How to Write Paul from Revelation" is the reverse of the erasure. It gives back the capacity by performing it:
+- read Gal 1:12 against Rev 1:1;
+- then read what the letter does with the book it names: the operations of P9 and the Septuagint field rule of P13.4;
+- then write the letter from the source.
+
+A reader who can perform the derivation can read the citation. The paper does not ask the reader to accept a genealogy. It hands over the means of reading one.
+
+PF.6. **The frame at every scale.** The same erasure stands wherever the title stands. Read in the seat:
+- **The three words exactly** (ἀποκάλυψις Ἰησοῦ Χριστοῦ):
+  - Rev 1:1, the title;
+  - Gal 1:12, δι' ἀποκαλύψεως Ἰησοῦ Χριστοῦ;
+  - 1 Pet 1:7 and 1:13, ἐν ἀποκαλύψει Ἰησοῦ Χριστοῦ (P12.5, item 3).
+- **With τοῦ Κυρίου between:**
+  - 1 Cor 1:7, ἀπεκδεχομένους τὴν ἀποκάλυψιν τοῦ Κυρίου ἡμῶν Ἰησοῦ Χριστοῦ;
+  - 2 Thess 1:7, ἐν τῇ ἀποκαλύψει τοῦ Κυρίου Ἰησοῦ ἀπ' οὐρανοῦ.
+- **In the same verse, not in the phrase:**
+  - Rom 16:25, κατὰ ἀποκάλυψιν μυστηρίου, after τὸ κήρυγμα Ἰησοῦ Χριστοῦ;
+  - Eph 1:17, πνεῦμα σοφίας καὶ ἀποκαλύψεως.
+
+The received reading assigns each to an event, Paul's vision or the end of days, and none to the book. Each of these places is owed a reading under the frame (PF.8).
+
+PF.7. **The paper's order** (proposed, to be settled when the paper is drafted from this file):
+1. Gal 1:12, read twice: the received reading in full, then the citation (PF.2–4).
+2. The erasure named, and the capacity it took.
+3. The procedure (P0.2): Revelation whole as an extant source.
+4. Galatians whole against Revelation (P7, P8, P11): the letter does what its cited source makes possible, the test ChatGPT's review proposed and P10.1 adopted.
+5. Thessalonians (P6).
+6. The operations (P9), and the triangles with the catholic letters and the Septuagint (P10, P12, P13), with every failed prediction as it fell.
+7. The return to the reader: what a reader who can perform the derivation can now read.
+
+PF.8. Owed under the frame:
+- the places of PF.6 read in the seat as citations, each with its received reading first, beginning with the four of the exact phrase;
+- the received reading of Gal 1:12 checked against the commentaries, with its history of the genitive question;
+- the Vox address (*The Provenance of the Word*, working draft, not deposited; §3 inscription, attribution, operation) cited where the frame takes its three objects, once the address is deposited.
 
 ## P0. The question
 
