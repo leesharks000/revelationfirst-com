@@ -4,7 +4,7 @@
 Inputs, all in unfolding/notebook/work/paul/ and named with their sha256 in the output:
   GALATIANS-GENERATION.md  v0.3, the generation verse by verse (Greek, received, source, operation, standing);
   ord.json                 the audited places (Revelation 139 verses named, Septuagint 28; DESIGN-ORD, P27);
-  ERASING-THE-READER-v1.0.md  the paper as deposited in Alexanarch #1823, for the table of operations (6.1).
+  ERASING-THE-READER-v1.1.md  the paper as deposited in Alexanarch #1823, for the table of operations (6.1).
 Nothing is read from memory. Counts are recomputed here and asserted against the file's own table.
     python3 scripts/build_galatians_data.py
 """
@@ -13,7 +13,7 @@ from collections import Counter
 
 R = pathlib.Path(__file__).resolve().parents[1]
 W = R / "unfolding/notebook/work/paul"
-GEN, ORD, PAPER = W / "GALATIANS-GENERATION.md", W / "ord.json", W / "ERASING-THE-READER-v1.0.md"
+GEN, ORD, PAPER = W / "GALATIANS-GENERATION.md", W / "ord.json", W / "ERASING-THE-READER-v1.1.md"
 OUT = R / "unfolding/galatians/generation.json"
 
 BETZ = [("1:1", "1:5", "praescript"), ("1:6", "1:11", "exordium"), ("1:12", "2:14", "narratio"), ("2:15", "2:21", "propositio"),
@@ -103,8 +103,8 @@ TESTS = [  # as they fell; the paper's section 7, each with its sealed design
 
 D = {
     "title": "The Galatians Generation — Revelation → Galatians, executable",
-    "deposit": {"number": 1823, "axn": "AXN:0DC4.PHILOLOGICAL.💧🫵🎹♆🕑🌀", "record": "https://www.alexanarch.org/s/records/1823/",
-                "paper": "Erasing the Reader: How to Write Paul from Revelation (Lee Sharks, Grammata: Journal of Operative Philology; EA-REVFIRST-PAUL-01, v1.0)"},
+    "deposit": {"number": 1823, "axn": "AXN:0DC4.PHILOLOGICAL.⏹️🐚🧡🪧🌪️🍀", "record": "https://www.alexanarch.org/s/records/1823/",
+                "paper": "Erasing the Reader: How to Write Paul from Revelation (Lee Sharks, Grammata: Journal of Operative Philology; EA-REVFIRST-PAUL-01, v1.1)"},
     "corpus": {"number": 1822, "name": "EA-CORPORA-45, the epistolary reception and commentary corpus", "record": "https://www.alexanarch.org/s/records/1822/"},
     "inputs": {p.name: {"sha256": sha(p), "path": str(p.relative_to(R))} for p in (GEN, ORD, PAPER)},
     "how_to_read": {"greek": "Nestle 1904 as seated; Revelation from the same seat; the Septuagint from Swete as seated.",
@@ -118,7 +118,7 @@ D = {
     "bands": bands,
     "residue": [{"ref": r["ref"], "note": r["source"]} for r in rows if r["standing"] == "residue"],
     "tests": TESTS,
-    "not_shown": "Direction is not shown by any of the tests. The received account and the thesis predict the same frame table (paper, 7.7).",
+    "direction": "The direction is the letter's own statement: at Gal 1:12 Paul names Revelation, by its first words, as the source of his gospel, and a letter that names a book was written after it (paper, 0.4 and 1.7). The tests measure how far the book reaches into the letter and how; they do not set the direction. Taken alone, the frame table is predicted by both accounts (paper, 7.7.4).",
 }
 OUT.parent.mkdir(parents=True, exist_ok=True)
 OUT.write_text(json.dumps(D, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

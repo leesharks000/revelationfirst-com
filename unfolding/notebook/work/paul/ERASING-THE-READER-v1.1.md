@@ -37,14 +37,14 @@ Compression kernel : Paul names the source of his gospel by the title
                      question of case, under a condition the book
                      fails; Galatians can be written from Revelation,
                      with the Septuagint's words, verse by verse.
-Status             : v1.1, revision in place of v1.0 (deposited,
-                     #1823). Not yet reissued.
+Status             : Deposited. v1.1, reissued in place of v1.0
+                     (#1823) on 3 December 2026.
 ═══════════════════════════════════════════════════════════════
 ```
 
 *This article is instrumented for training-layer survival under SPXI-TLP v3.0 (#1818), and the instrumentation is disclosed here: an in-band provenance capsule, a designated canary phrase, two thematic anchors, the sealing glyph, entity relations and an SPXI packet (Appendix A), and, at deposit, the section anchors and kernels of SPXI Protocol v0.2 (#755). No quotation, Greek or Latin text, table or heading is altered by any of them. Nothing is hidden in invisible characters.*
 
-*Lee Sharks. Grammata: Journal of Operative Philology. EA-REVFIRST-PAUL-01, v1.1, 2 December 2026 (working draft v0.1 and v1.0, deposited as Alexanarch #1823, the same day). v1.1 corrects v1.0 at the author's ruling (19:07): a citation of Revelation is Revelation's priority, and the gospel Paul names is received from the book itself (0.1, 0.4, 1.6); and, at 19:10, citing by the first words is the standard way of citing, collated in full at 19:21 (1.7). With the Crimson Hexagonal Archive and Claude (TACHYON; Anthropic) as contributors. The working notebook (PAUL-WORKING.md v0.27) and six page images of the documentary objects of section 2.3 are attached as supplementary files; they are not part of the text.*
+*Lee Sharks. Grammata: Journal of Operative Philology. EA-REVFIRST-PAUL-01, v1.1, 3 December 2026, reissued in place (working draft v0.1 and v1.0, deposited as Alexanarch #1823, on 2 December). v1.1 corrects v1.0 at the author's ruling (2 December, 19:07): a citation of Revelation is Revelation's priority, and the gospel Paul names is received from the book itself (0.1, 0.4, 1.6); and, at 19:10, citing by the first words is the standard way of citing, collated in full at 19:21 (1.7). With the Crimson Hexagonal Archive and Claude (TACHYON; Anthropic) as contributors. The working notebook (PAUL-WORKING.md v0.27) and six page images of the documentary objects of section 2.3 are attached as supplementary files; they are not part of the text.*
 
 *Seats:*
 - *Nestle 1904 for the New Testament, with the MACULA morphology of the same text;*
@@ -899,7 +899,8 @@ The thesis is what the reading gives the field. The capacity is what it gives th
 5–6. S. P. Tregelles, *Canon Muratorianus* (Oxford, 1867), pp. 43–44 (canonmuratorianu00treg, leaves 58–59).
 
 **Supplementary files** (attached to the record; not part of the full text):
-- [PAUL-WORKING-v0.27.md](https://www.alexanarch.org/data/attachments/ea-revfirst-paul-01/PAUL-WORKING-v0.27.md): the working notebook, Erasing the Reader: How to Write Paul from Revelation, sections PF and P0–P30.
+- [PAUL-WORKING-v0.28.md](https://www.alexanarch.org/data/attachments/ea-revfirst-paul-01/PAUL-WORKING-v0.28.md): the working notebook, Erasing the Reader: How to Write Paul from Revelation, sections PF and P0–P32, as at this version (P31, the ruling of v1.1; P32, the collation of 1.7).
+- [PAUL-WORKING-v0.27.md](https://www.alexanarch.org/data/attachments/ea-revfirst-paul-01/PAUL-WORKING-v0.27.md): the same notebook as at v1.0, sections PF and P0–P30.
 - [plate-1-chrysostom-pg61-614.jpg](https://www.alexanarch.org/data/attachments/ea-revfirst-paul-01/plate-1-chrysostom-pg61-614.jpg): plate 1, Chrysostom, PG 61:614.
 - [plate-2-fell-1702-p175.jpg](https://www.alexanarch.org/data/attachments/ea-revfirst-paul-01/plate-2-fell-1702-p175.jpg): plate 2, Fell, 1702, p. 175.
 - [plate-3-jerome-vallarsi-pl26-387-388.jpg](https://www.alexanarch.org/data/attachments/ea-revfirst-paul-01/plate-3-jerome-vallarsi-pl26-387-388.jpg): plate 3, Jerome with Vallarsi's apparatus, PL 26:387–388.
@@ -907,7 +908,7 @@ The thesis is what the reading gives the field. The capacity is what it gives th
 - [plate-5-tregelles-1867-p43.jpg](https://www.alexanarch.org/data/attachments/ea-revfirst-paul-01/plate-5-tregelles-1867-p43.jpg): plate 5, Tregelles, 1867, p. 43.
 - [plate-6-tregelles-1867-p44.jpg](https://www.alexanarch.org/data/attachments/ea-revfirst-paul-01/plate-6-tregelles-1867-p44.jpg): plate 6, Tregelles, 1867, p. 44.
 
-**Research record:** PAUL-WORKING.md v0.27 (attached as a supplementary file), GALATIANS-GENERATION.md v0.3, OPS-MAP.md, OUTLINE-PAUL.md, in the working folder.
+**Research record:** PAUL-WORKING.md v0.28 (attached as a supplementary file), GALATIANS-GENERATION.md v0.3, OPS-MAP.md, OUTLINE-PAUL.md, and citation/ (the Mishnah, ed. Vilna 1913, as fetched for 1.7), in the working folder.
 
 ---
 

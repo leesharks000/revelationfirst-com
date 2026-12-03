@@ -97,11 +97,11 @@ w('<p class="kn">The generation is a reading, and its counts are the reader\'s. 
 w('<div class="stage"><table class="anchors">' + "".join(
     f'<tr><td class="a">{e(t["id"])}<br><span class="dim">paper §{e(t["section"])}{" · held " + e(t["held"]) if t["held"] else ""}</span></td>'
     f'<td><b>{e(t["question"])}</b><br>{e(t["fell"])}</td></tr>' for t in D["tests"]) + '</table>'
-  f'<div class="txt" style="margin-top:10px"><b>Not shown.</b> {e(D["not_shown"])}</div></div>')
+  f'<div class="txt" style="margin-top:10px"><b>The direction.</b> {e(D["direction"])}</div></div>')
 
 BODY = "\n".join(out)
 DESC = ("Galatians generated from Revelation whole, verse by verse: 149 verses, 109 sourced, 31 candidate, 9 residue; sixteen operations; "
-        "the bands of Revelation each part of the letter draws on; and the sealed tests as they fell. From Erasing the Reader (Alexanarch #1823).")
+        "the bands of Revelation each part of the letter draws on; and the sealed tests as they fell. From Erasing the Reader (Alexanarch #1823, v1.1).")
 LD = {"@context": "https://schema.org", "@type": "LearningResource", "name": D["title"], "url": URL,
       "author": {"@type": "Person", "name": "Lee Sharks", "identifier": "https://orcid.org/0009-0000-1599-0703"},
       "license": "https://creativecommons.org/licenses/by/4.0/", "learningResourceType": "executable derivation",

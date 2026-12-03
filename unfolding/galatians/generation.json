@@ -2,9 +2,9 @@
  "title": "The Galatians Generation — Revelation → Galatians, executable",
  "deposit": {
   "number": 1823,
-  "axn": "AXN:0DC4.PHILOLOGICAL.💧🫵🎹♆🕑🌀",
+  "axn": "AXN:0DC4.PHILOLOGICAL.⏹️🐚🧡🪧🌪️🍀",
   "record": "https://www.alexanarch.org/s/records/1823/",
-  "paper": "Erasing the Reader: How to Write Paul from Revelation (Lee Sharks, Grammata: Journal of Operative Philology; EA-REVFIRST-PAUL-01, v1.0)"
+  "paper": "Erasing the Reader: How to Write Paul from Revelation (Lee Sharks, Grammata: Journal of Operative Philology; EA-REVFIRST-PAUL-01, v1.1)"
  },
  "corpus": {
   "number": 1822,
@@ -20,9 +20,9 @@
    "sha256": "68ca720156a424ec47ee6b7ac4e4cf1df6b331797661f56665ce8b35ecc3a225",
    "path": "unfolding/notebook/work/paul/ord.json"
   },
-  "ERASING-THE-READER-v1.0.md": {
-   "sha256": "789ef4c7ff7ebe3493f7db133a348d1b98db3ffd013195198864836a2804ee36",
-   "path": "unfolding/notebook/work/paul/ERASING-THE-READER-v1.0.md"
+  "ERASING-THE-READER-v1.1.md": {
+   "sha256": "14c3e5411de593b62ba04be10d43d2b52ab526bab65f09952b05724a1bfafb13",
+   "path": "unfolding/notebook/work/paul/ERASING-THE-READER-v1.1.md"
   }
  },
  "how_to_read": {
@@ -3306,5 +3306,5 @@
    "held": "2/7"
   }
  ],
- "not_shown": "Direction is not shown by any of the tests. The received account and the thesis predict the same frame table (paper, 7.7)."
+ "direction": "The direction is the letter's own statement: at Gal 1:12 Paul names Revelation, by its first words, as the source of his gospel, and a letter that names a book was written after it (paper, 0.4 and 1.7). The tests measure how far the book reaches into the letter and how; they do not set the direction. Taken alone, the frame table is predicted by both accounts (paper, 7.7.4)."
 }
