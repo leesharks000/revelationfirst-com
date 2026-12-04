@@ -1,0 +1,2 @@
+# Reading surface v1 · 2026-12-04
+Base: f5e4cafeeceaed20116aba1cb2326239403168c0. This is a presentation revision, not a revision of research objects. Existing HTML is retained by insertion-only edits; original colophons describe earlier renders whose exact bytes remain at the pinned base. Run node scripts/apply_reading_surface.cjs after existing HTML generators. The library and atlas are static snapshots; refresh when their sources change. No data, source Markdown, identifiers or frozen material are replaced. Browser testing is required before publishing.
