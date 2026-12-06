@@ -11,6 +11,7 @@ Inputs are read, never written. One node per text (a book, a treatise, a work, a
   CFG  CFG-02 configuration grain, 114 seated texts, every pair, observed and expected under its null
   PHR  PHR-02 phrase grain, every pair, observed and expected
   REL  REL-02 frame grain (NT books), observed and expected
+  RELr REL-02 corrected after the run (post hoc, unsealed): proper names carry no rarity, one formula counts once; distinct relations
   TS3  MAP-TS-03, the scrolls against every Greek text (seal 7b120048), every pair with obs > 0: obs, exp (contingency), z (Pearson
        residual); tested = 1 where obs >= 5 and z >= 3 (a threshold set after the result, stated as such in MAP-TS-RESULTS.md section 4)
   THO3 THO-03, the Greek Thomas against every text, frame removed (seal 09680064), run D: obs, exp, excess, ratio; tested = 1 where
@@ -169,6 +170,13 @@ def main():
         x, y = p['pair'].split('-', 1); a, b = NT[x], NT[y]; seen |= {a, b}
         for f in ('obs', 'exp', 'KEEP', 'KEEP_exp', 'EXCHANGE', 'EXCHANGE_exp', 'TURN', 'TURN_exp', 'INVERT', 'INVERT_exp'): put(a, b, 'REL', f, p[f])
     SEEN['REL'] = seen
+    # RELr: REL-02 corrected after the run (rel02_robust.py, post hoc, not sealed, same null and seed): proper names carry no rarity,
+    # one formula counts once. REL-02-RESULTS 4.2 reports that Revelation's rate does not survive these; RELr is the layer to read.
+    for p in json.load(open(CF / 'rel02-robust.json', encoding='utf-8'))['pairs']:
+        x, y = p['pair'].split('-', 1); a, b = NT[x], NT[y]
+        o = sum(p[t] for t in ('KEEP', 'EXCHANGE', 'TURN', 'INVERT')); e = round(sum(p[t + '_exp'] for t in ('KEEP', 'EXCHANGE', 'TURN', 'INVERT')), 2)
+        put(a, b, 'RELr', 'obs', o); put(a, b, 'RELr', 'exp', e)
+        for t in ('KEEP', 'EXCHANGE', 'TURN', 'INVERT'): put(a, b, 'RELr', t, p[t]); put(a, b, 'RELr', t + '_exp', p[t + '_exp'])
     # TS3 and THO3: the two calibrated instruments for the scrolls and Thomas (6 December)
     seen = set()
     for p in json.load(open(CF / 'mapts03.json', encoding='utf-8'))['S']['pairs']:
@@ -200,7 +208,7 @@ def main():
         for (a, b), L in sorted(cells.items()):
             f.write(json.dumps(dict(a=a, b=b, layers={k: dict(v) for k, v in L.items()}), ensure_ascii=False) + '\n')
     cov = dict(nodes=len(nodes), by_corpus=collections.Counter(corpus(n) for n in nodes), cells=len(cells),
-               cells_by_layer={k: sum(1 for L in cells.values() if k in L) for k in ('R1', 'RCV', 'OURS', 'CFG', 'PHR', 'REL', 'TS3', 'THO3')},
+               cells_by_layer={k: sum(1 for L in cells.values() if k in L) for k in ('R1', 'RCV', 'OURS', 'CFG', 'PHR', 'REL', 'RELr', 'TS3', 'THO3')},
                tested_by_layer={k: sum(1 for L in cells.values() if L.get(k, {}).get('tested')) for k in ('TS3', 'THO3')},
                not_in_any_symmetric_instrument=[n for n in nodes if not seen_by(n)], unplaced=dict(unplaced.most_common()))
     json.dump(cov, open(OUT / 'coverage.json', 'w'), ensure_ascii=False, indent=1, default=dict)

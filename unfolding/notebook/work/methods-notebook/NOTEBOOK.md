@@ -370,3 +370,24 @@ The bearing of the methods results on it: production and custody are separable c
 
   The census the draft had said was owed exists for the founding statements in #1829.
 - **10:29**, the John line opened: `john/JOHN-WORKING.md` v0.1.
+- 2026-12-06 ~16:40 UTC. **10:35–10:47.** The author: "theyve never once been asked to demonstrate that their methods prove what they prove on known controls." Read as far as public:
+  - Sanders 1969 (scope from a review; the book is paywalled);
+  - Downing 1980 (abstract);
+  - Derrenbacker 2001 (the thesis);
+  - Barker 2016 (abstract).
+
+  Written into *The Unwarranted Arrow* §1.4. The one known-direction test of the criteria (Sanders) found them running both ways, and they stayed in use. LABOR's strand from the neighbouring disciplines was checked and written as §1.5, "The method other disciplines left behind":
+  - Most on Quellenforschung;
+  - Peters with Baron, Marincola, Pitcher and Muntz;
+  - stemmatology's artificial benchmarks;
+  - phylogenetic rooting;
+  - McIver and Carroll with Goodacre.
+
+  LABOR's v0.4 tightenings were taken: §1.3 and §1.4 agree; §6.2 separates joint identifiability from independence; an unwanted result is necessary, not sufficient.
+- **10:43, John relations.** The author: "finish out john relations - including the epistles... prior to versioning the kernel".
+  - **The whole map gains layer RELr** (REL-02 corrected: names carry no rarity, one formula counts once). John is still Revelation's largest frame partner (197 against 112.3).
+  -  v0.2:
+    - the frames read (who hears the voice, who does the signs, the doors of John 20 against the opened door);
+    - the epistles against John, Revelation, the Synoptics, Acts, Thomas and the scrolls;
+    - LABOR's John 20 complex as a three-text test;
+    - the marked corrections sealed (DESIGN-CORRECTIONS, sha256 a213780b).

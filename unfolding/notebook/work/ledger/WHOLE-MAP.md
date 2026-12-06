@@ -1,4 +1,6 @@
-# The whole map: working file v0.3
+# The whole map: working file v0.3.1
+
+**v0.3.1 (6 December, about 16:20 UTC).** REL-02's corrected counts (`rel02-robust.json`, post hoc, unsealed, same null and seed) enter as layer **RELr** beside REL. REL-02-RESULTS §4.2 had already said the raw rate does not survive these corrections; the map now carries the layer that does.
 
 Opened 5 December 2026, about 23:15. A working file beside the Relations Ledger. It is not a deposit.
 
@@ -47,7 +49,7 @@ The Septuagint, Philo and Josephus are read symmetrically by CFG and PHR, and th
 
 3.2 **Revelation's partners differ by grain.**
 - **Configuration and phrase grains:** its partners are Septuagint and Josephus, as CFG-02 and PHR-02 reported. PHR: Daniel 20, Joshua 16, Numbers 16, Ezekiel 14; CFG: *Antiquities* 7.8, Exodus 5.
-- **Frame grain:** within the NT its largest partner by excess is **John**, ahead of Matthew. John–Revelation stands at 514 observed against 173 expected (3.0×), mostly EXCHANGE (491 against 165) and TURN (16 against 6.9). Matthew–Revelation stands at 276 against 122, Acts–Revelation at 205 against 70.
+- **Frame grain:** within the NT its largest partner by excess is **John**, ahead of Matthew. John–Revelation stands at 514 observed against 173 expected (3.0×), mostly EXCHANGE (491 against 165) and TURN (16 against 6.9). Matthew–Revelation stands at 276 against 122, Acts–Revelation at 205 against 70. **Corrected (layer RELr, v0.3.1, 6 December):** with proper names barred from carrying rarity and each formula counted once (REL-02-RESULTS §4.2), John is still Revelation's largest frame partner by excess: 197 distinct relations against 112.3 (1.75×), ahead of Acts (134 against 58.8) and 1 Corinthians (63 against 30.2). The raw 514 included the name ιωανν matching the seer's John against John the Baptist; read RELr.
 - **Galatians–Revelation, the programme's largest pair (296 rows), is invisible at every symmetric grain:** REL 2 against 3.2, nothing in PHR, nothing in CFG. Its relation lives where REV-01 and REL-02 put it: in single words in changed senses, carried collectively (REV-01 §3.5) or by reproduction (REL-02 §5.4), not in shared phrases, frames or configurations.
 
 3.3 **Size-adjusted, the small letters lead every frame-grain table**: 2 Thessalonians 11× with Revelation, Titus 10× with John, 1 Thessalonians 7.6× with Matthew. A dozen relations against one or two expected. These are ratios on small numbers, and none is a finding until tested against a null of its own size.

@@ -68,6 +68,21 @@ Not a deposit. v0.1 (`chatgpt-originals/UNWARRANTED-ARROW-v0.1/`), v0.2 and v0.3
 
 ### 0.2 LABOR's v0.3, checked
 
+**10:47, the method other disciplines left behind.** LABOR's search for the neighbouring disciplines was checked where public and written into §1.5:
+- Most on Quellenforschung (read);
+- Peters, with the classicists on Diodorus (read);
+- stemmatology's artificial benchmarks (Roos and Heikkilä 2009, confirmed);
+- phylogenetic rooting (standard);
+- McIver and Carroll, with Goodacre's flaw (abstracts read).
+
+Items not read are marked as LABOR's report.
+
+**A third pass, 10:43.** LABOR's review of v0.4, checked:
+- **Taken:** §1.3 and §1.4 now agree on what was surveyed; §6.2 separates joint identifiability from statistical independence; §2.3.4 and §10 now say that returning an unwanted result is necessary, not sufficient.
+- **LABOR's own check:** it confirms the count of seventeen against `score.json`.
+
+The known-case studies (Sanders, Downing, Derrenbacker, Barker) were read as far as they are publicly obtainable and are written into §1.4.
+
 **A second pass, 6 December 10:30.** The author pasted LABOR's v0.3 again. Its items not taken in the first pass were checked against the files and are now in:
 - **The Revelation entry in THO-03 rests partly on NT-derived roots** (§9.6). With them removed (run N), Revelation stands at 15 against 12.1, just under the entry rule. Checked: `THO-01-RESULTS.md` l. 82.
 - **GTH-02's precision is .390, and of its sealed checks B2 fails** (the NT backoff places a Coptic Jonah on Luke). Checked: `GTH-RESULTS.md` ll. 28, 33.
@@ -165,7 +180,7 @@ These are not objections to particular applications. They concern the logical st
 - A likelihood that brevity indicates priority requires the rate at which later writers shorten.
 - A likelihood that the middle term of an order is the source requires the rate at which compilers produce middle terms.
 
-**Where are the independently established distributions of actual literary behaviour that would support those likelihood assignments?** None was cited when the arguments were made (§1.4), and none has been supplied since. Where this programme tried to supply one, on pairs of known direction, the sign of the statistic was inconsistent (§9.2).
+**Where are the independently established distributions of actual literary behaviour that would support those likelihood assignments?** None was cited when the arguments were made (§1.4). The studies that later took known cases (§1.4) tested whether a hypothesis was compatible with attested practice, not whether a criterion could tell which text came first, and the one that tested the criteria themselves on later tradition found them running both ways. Where this programme tried to supply a distribution, on pairs of known direction, the sign of the statistic was inconsistent (§9.2).
 
 **The programme's own experiments make the question concrete.** We produced an instrument that appeared directionally successful, exhibited statistically meaningful asymmetry, and survived an initial correction for confounding. We then demonstrated, with sealed controls, that it does not reliably measure direction at all (§15). Had the work stopped two experiments earlier, it would have had a persuasive directional argument. That is the condition of every directional argument in the field that has not been run against controls of known direction. The founding statements were not (§1.4).
 
@@ -184,7 +199,19 @@ Its conclusion: "The field received from them a result more determinate than the
 
 **The atom of evidence.** *Dead Letters* (#1783) finds the same structure in classical philology at the scale of the word. If only atoms may count as evidence, nothing may count as evidence about the whole; and the whole is still judged, because a verdict is a judgment of the whole. What decides it is not evidence. The author: "taste. the philological atomization ultimately authorized taste." The lexical instruments of §9 are the computational form of the same atom. They count what survives in the word, and the relations that make the whole are invisible to them.
 
-**Frequency.** A constructed counterexample shows that an inference is not valid in the class it ranges over. It does not show how often the colliding histories occurred in ancient production. That is an empirical question. It is the question the received methods needed answered before they could claim even a likelihood (§1.3), and it was not answered. The paper does not claim that no validation exists anywhere in the literature. It claims that the founding statements, read in their own text, supplied none. The burden of producing one lies with the method that claims to discriminate, not with its critic.
+**Frequency.** A constructed counterexample shows that an inference is not valid in the class it ranges over. It does not show how often the colliding histories occurred in ancient production. That is an empirical question. It is the question the received methods needed answered before they could claim even a likelihood (§1.3), and it was not answered. The paper does not claim that no validation exists anywhere in the literature. It claims that the founding statements, read in their own text, supplied none, and that the studies taking known cases since then did not supply one either.
+
+**The studies that took known cases.** Read so far:
+- **Sanders, *The Tendencies of the Synoptic Tradition* (1969).** It traced the tradition after the Synoptic Gospels, where the direction is known (the later manuscripts, the Fathers, the apocryphal gospels), to test whether length, detail and Semitism move one way. Its reported conclusion is that they do not: each moves in both directions. The book is not publicly obtainable here. Its scope is confirmed from a contemporary review (Wansbrough, *New Blackfriars*, 1969), which also notes that Sanders left out the Johannine writings. Its conclusion is reported from its reception and is to be read in the book before it is quoted.
+
+  This is the one study found here that ran the criteria on known direction. The criteria failed, and they stayed in use.
+- **Downing, "Redaction Criticism: Josephus' *Antiquities* and the Synoptic Gospels" (JSNT 8 and 9, 1980).** It used Josephus as a first-century redactor whose sources are known, as a comparison for the Synoptics "where the direction (and therefore the kind) of change is still in dispute" (from its published abstract; the articles are behind a paywall and not read). It is a known case used to describe practice, not a test of a directional criterion.
+- **Derrenbacker, *Ancient Compositional Practices and the Synoptic Problem* (thesis 2001; BETL 186, 2005; thesis read in the public copy).** It catalogues the practices of ancient writers whose sources are known and asks which Synoptic hypothesis is most consistent with them. It concludes that the Two-Document hypothesis "has the fewest problems". Its introduction calls the hypotheses heuristic devices and criticizes arguments from plausibility. The visible text tests no criterion for which of two texts is earlier. What it measures is compatibility with attested practice, which every hypothesis meets to a degree.
+- **Barker, "Ancient Compositional Practices and the Gospels: A Reassessment" (JBL 135, 2016; abstract read; the repository PDF did not load).** It answers that catalogue with counterexamples on both sides of the Gospels (the Greek Minor Prophets scroll from Naḥal Ḥever, before them; Tatian's Diatessaron, after them). Using several sources at once and reordering them were established practices. Every solution needs them, so their rarity "does not privilege the Two-Source hypothesis over its rivals".
+
+**What the known-case studies show, together.** Where a directional criterion was run on known direction (Sanders), it failed. Where known cases were used to catalogue practice (Downing, Derrenbacker), they measured compatibility, which discriminates nothing when every hypothesis is compatible (Barker). The received order did not move after any of them. That is the hysteresis *Depart from Me* names (#1829 §5). It is harder to answer than an absence: the controls were run, they did not support the criteria, and the criteria stayed.
+
+The burden of producing a validation lies with the method that claims to discriminate, not with its critic.
 
 **Track records.** A method's record of agreeing with the received order is not independent evidence that it determines order, if the received order was the criterion of its success. The archive's own earlier line fell into exactly this:
 - "No measure built in this investigation was scored on known-status pairs before being applied" (#1572).
@@ -192,7 +219,44 @@ Its conclusion: "The field received from them a result more determinate than the
 
 The principle applies to the programme of this paper first.
 
-### 1.5 The programme this paper came from
+### 1.5 The method other disciplines left behind
+
+The paper does not demand an unprecedented standard. Neighbouring disciplines have stated it, and some have run it, for generations. Found by LABOR (6 December, 10:47) and checked here where the text is public.
+
+**Classical philology on its own *Quellenforschung*.** Glenn W. Most, "Quellenforschung", in *The Making of the Humanities* III (2014, open access), 207–218. Read. Most judges the nineteenth-century reconstructions of lost sources neither clearly true nor clearly false, and "all too often just arbitrary" (215). They cannot be tested, because the sources are lost. He gives the method's survival to inertia, corporate solidarity and methodological naïveté (215). Its assumptions about how ancient compilers worked delayed research into how they actually worked (215). And he says philologists, himself included, still build on its results, on "a swamp" rather than "solid rock" (215–216). A distinguished philologist says of his own discipline what §1.3 says of source criticism: a model of production became the condition of investigating production, and its results outlived their warrant.
+
+**Classical historians on the one-source-at-a-time premise.** John J. Peters, "The Synoptic Problem Stalemate, Luke–Acts, and Ancient Historiography", *JGRChJ* 22 (2026) 78–123 (open access; read to p. ~100). Peters argues that Synoptic source theories rest on assumptions leading classicists now reject, and that New Testament scholarship has not engaged their critiques. He draws on:
+- **Baron:** the one-source premise, the scissors-and-paste Diodorus, the circularity of the reasoning, and the "divining" of unnamed fragments (93–98).
+- **Marincola:** reconstruction from fragments is "haphazard at best" (95, 101).
+- **Pitcher:** lost sources cannot be reliably excavated from later texts (97–99).
+- **Muntz:** the assumptions of Quellenforschung applied to Diodorus are "at best simplistic" (100–101).
+
+The structure is the one §7.1 calls selection. Assume a writer used one source at a time; assign passages to lost sources on that assumption; read the assignments as evidence for the writer's practice. The conclusion has become the instrument. (LABOR also reports a 1937 *Classical Quarterly* article on the sources of Diodorus XVI, and Sacks 1990 on Diodorus. They are not read here.)
+
+**Stemmatology tests its methods on recorded genealogies.** Computational stemmatology builds artificial traditions: volunteers copy a text by hand through generations, the true genealogy is recorded, and reconstruction methods are scored against it. Examples:
+- *Parzival* (Spencer et al. 2004);
+- *Notre Besoin* (Baret et al. 2004);
+- *Heinrichi* (Roos and Heikkilä, "Evaluating Methods for Computer-Assisted Stemmatology Using Artificial Benchmark Data Sets", *LLC* 24 (2009) 417–433, with an open challenge and evaluation script).
+
+LABOR reports antecedents in Kantorowicz's experimental textual criticism (1921), documented in the *Handbook of Stemmatology* (2020); not read here. Copying is not creative transformation. That makes the absence of any such benchmark for transformation more pressing, not less. The Antioch trial (§12) is one, built from a known transformation instead of a known copy.
+
+**Phylogenetics distinguishes the tree from its root.** Under a time-reversible model of change, the likelihood of a tree does not depend on where its root is placed. Recovering the unrooted topology does not give the direction. Rooting needs an outgroup, a non-reversible model or a molecular clock, and the performance of each is itself tested by simulation. §4's binary result is a case of this standard result. What would be unacceptable in phylogenetics is to recover the topology, assign the root, and report the root as a finding of the reconstruction. That is what §1.4 finds in the founding statements.
+
+**Experiments inside biblical studies.** McIver and Carroll, "Experiments to Develop Criteria for Determining the Existence of Written Sources" (*JBL* 121 (2002) 667–687), ran copying and memory experiments with students and proposed sixteen words in exact sequence as a mark of copying. Goodacre ("A Flaw in McIver and Carroll's Experiments", *JBL* 133 (2014) 793–800) showed the criterion was carried from English to Greek without adjustment: in English the Synoptic agreements run substantially longer. The experiments concern copying against memory, not direction. They are the right kind of work, and the field's one controlled attempt at a criterion was carried across languages without calibration.
+
+**Shakespeare source study.** LABOR reports that it has moved from unidirectional borrowing to circulation and exchange (Newcomb 2018; Maguire and Smith 2015). Not read here.
+
+| Discipline | What it has done | What New Testament source criticism has not |
+|---|---|---|
+| Classical philology | judged its own lost-source reconstructions arbitrary and untestable (Most) | applied the same judgment to Q and the redactional hypotheses |
+| Classical historiography | rejected one-source-at-a-time and circular source division (Baron, Marincola, Pitcher, Muntz) | engaged the critique (Peters) |
+| Stemmatology | scored methods on recorded artificial genealogies | built a known-history benchmark for any directional criterion |
+| Phylogenetics | separated the topology from the root, and tested rooting methods | separated relation from direction |
+| Biblical studies | one controlled experiment (copying against memory), shown flawed in its transfer | a controlled experiment on direction |
+
+The question the paper puts is therefore not unprecedented. It asks why New Testament source criticism has not been held to standards that neighbouring disciplines have stated and, in some cases, run for generations.
+
+### 1.6 The programme this paper came from
 
 The obligation applies equally to the alternative proposed in the research programme from which this paper emerged. Revelation First began as a historical and literary hypothesis. The methods developed to examine it must be capable of finding against it. The absence of a warrant for Markan priority, Pauline priority or Gospel priority would not establish Revelation's priority. It would remove a constraint the proposed reconstruction had been required to satisfy without that constraint having earned its standing.
 
@@ -232,7 +296,7 @@ A restriction of C is admissible when all four hold:
 1. **It is established independently of the relation being oriented.**
 2. **It recovers known histories, blind, at the scale it claims to work at.** These are histories documented independently of the restriction, including pairs that run the direction it does not expect (DIRECTION-METHODS, DIR-3 and DIR-9).
 3. **It does not find for both orientations.**
-4. **It has been shown able to return a result against its user's hypothesis.** This condition comes from the aconite case of the Aristotle–Theophrastus line: "A protocol that only confirmed would not be a protocol; this one produced a result its author did not want, which is the only evidence that it is doing work" (#1815).
+4. **It has been shown able to return a result against its user's hypothesis.** This condition comes from the aconite case of the Aristotle–Theophrastus line: "A protocol that only confirmed would not be a protocol; this one produced a result its author did not want, which is the only evidence that it is doing work" (#1815). The capacity to return an unwanted result is necessary, not sufficient. It shows that an instrument is not a mirror of its user. It does not show what the instrument measures. That is the work of conditions 1–3.
 
 A verse-level observation, a book-level style profile and a corpus-wide distribution are not the same kind of evidence. A method designed to recover direction across a literary system must be calibrated on systems, not only pairs.
 
@@ -366,6 +430,12 @@ The field's defence of a received order is usually not that one argument determi
 
 1. **In the unrestricted class, a conjunction of observations each consistent with several histories is consistent with all of them jointly,** unless some history is excluded by the conjunction that no single observation excluded. Convergence adds identifying power only through such joint exclusions. They must be shown, not presumed.
 2. **The arguments are not independent.** Several of them read the same act of composition from different sides; §7.2 shows how one act yields many traces. Counting them as independent multiplies one observation.
+
+   Dependent observations can still add information, if their dependence is modelled: the model states what the second observation adds given the first. Two different things must be kept apart:
+   - **joint identifiability:** whether the conjunction, under the admissible histories, excludes any history that no single observation excludes;
+   - **statistical independence:** whether the observations are counted as separate draws.
+
+   The field's convergence fails the first and assumes the second.
 3. **Each argument carries the orientation in its description** (§1). If each was described from the received position, their agreement is the agreement of one orientation with itself.
 4. **In a restricted class, convergence can be evidence**, if the restrictions are independently warranted under §2.3 and the arguments are shown independent given the history. That is the standard. It is the same criterion applied to the conjunction.
 5. **Survival is not warrant.** That an order has not been displaced is not evidence for it. A conclusion does not acquire evidentiary warrant through the failure of an alternative to displace it. A field's consensus counts the arguments that converge on it, but not the alternatives that were never tested against the same standard. The holding power of a received order is a property of its custody (#1829 §5, hysteresis), not of its evidence.
@@ -632,7 +702,7 @@ The author's rulings in the New Testament line state the same thing as a require
 
 ## 10. An instrument must be able to find against its maker
 
-The programme's own failed tests make the principle concrete. **An instrument is calibrated when it can fail on the material it was built to detect, and when it has returned a result its maker did not want.** The table records the archive's instruments that were tested against their makers' hypotheses.
+The programme's own failed tests make the principle concrete. **An instrument is calibrated when it has been shown to recover known relations at a stated rate, and to fail where they are absent.** Having returned a result its maker did not want is necessary for a meaningful test, not evidence of calibration (§2.3). The table records the archive's instruments that were tested against their makers' hypotheses.
 
 | Instrument | Hypothesis it tested | Result |
 |---|---|---|
@@ -1032,6 +1102,8 @@ This draft precedes the independent calibration programme it describes.
 - the completion-of-abandoned-execution search with its denominator and a blind judge;
 - beyond the founding statements read in #1829, a census of any later validation of the directional criteria on cases of known direction. None is cited in the founding statements or in the open record read for #1829. If any exists, the paper must read it and say what it established;
 - full bibliographic collation.
+
+**The known-case studies of §1.4 to read in full where obtainable:** Barker 2016 (the repository PDF did not load at this reading); Derrenbacker's chapters 3–6 (the public thesis, past the introduction and conclusion). Sanders 1969 and Downing 1980 are behind paywalls and are declared, not pursued.
 
 **What #1813 v2.0 is to this paper:** a dated snapshot of the working hub, not proof of its interpretations. Its integrity tests check the archive and the kernel, not the correctness of any reading.
 
