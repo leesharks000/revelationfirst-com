@@ -1,0 +1,8201 @@
+{
+  "seed": 20261205,
+  "reps": 200,
+  "features_per_replicate": 300,
+  "models": [
+    "fork",
+    "compiler_independent",
+    "compiler_shared",
+    "common_milieu"
+  ],
+  "parameters": {
+    "p": [
+      0.25,
+      0.65,
+      0.9
+    ],
+    "leaf_given_U0": 0.1,
+    "leaf_given_U1": 0.7,
+    "compiler_OR_flip": 0.1,
+    "milieu_hub_flip": 0.15
+  },
+  "limits": [
+    {
+      "n": 3,
+      "p": 0.25,
+      "max_reverse_difference": 2.7755575615628914e-17
+    },
+    {
+      "n": 3,
+      "p": 0.65,
+      "max_reverse_difference": 1.3877787807814457e-17
+    },
+    {
+      "n": 3,
+      "p": 0.9,
+      "max_reverse_difference": 2.7755575615628914e-17
+    },
+    {
+      "n": 5,
+      "p": 0.25,
+      "max_reverse_difference": 8.326672684688674e-17
+    },
+    {
+      "n": 5,
+      "p": 0.65,
+      "max_reverse_difference": 1.3877787807814457e-17
+    },
+    {
+      "n": 5,
+      "p": 0.9,
+      "max_reverse_difference": 2.949029909160572e-17
+    },
+    {
+      "n": 10,
+      "p": 0.25,
+      "max_reverse_difference": 4.4435348412960596e-18
+    },
+    {
+      "n": 10,
+      "p": 0.65,
+      "max_reverse_difference": 2.7755575615628914e-17
+    },
+    {
+      "n": 10,
+      "p": 0.9,
+      "max_reverse_difference": 1.612239203081385e-17
+    },
+    {
+      "n": 20,
+      "p": 0.25,
+      "max_reverse_difference": 2.7755575615628914e-17
+    },
+    {
+      "n": 20,
+      "p": 0.65,
+      "max_reverse_difference": 1.0113584842305745e-17
+    },
+    {
+      "n": 20,
+      "p": 0.9,
+      "max_reverse_difference": 2.0451690179287828e-17
+    },
+    {
+      "n": 50,
+      "p": 0.25,
+      "max_reverse_difference": 1.213262396015506e-18
+    },
+    {
+      "n": 50,
+      "p": 0.65,
+      "max_reverse_difference": 8.110355298293732e-19
+    },
+    {
+      "n": 50,
+      "p": 0.9,
+      "max_reverse_difference": 5.729811958109563e-19
+    }
+  ],
+  "rows": [
+    {
+      "n": 3,
+      "p": 0.25,
+      "selection": "all",
+      "truth": "fork",
+      "retention": 1,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 0.7240353326672992,
+      "kl_to_shared_compiler": 0.5092799991515994,
+      "kl_to_common_milieu": 0.1307941951831129
+    },
+    {
+      "n": 3,
+      "p": 0.25,
+      "selection": "all",
+      "truth": "compiler_independent",
+      "retention": 1,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 0.9470119299759863,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.18184900306470753,
+      "kl_to_common_milieu": 0.7007596301549387
+    },
+    {
+      "n": 3,
+      "p": 0.25,
+      "selection": "all",
+      "truth": "compiler_shared",
+      "retention": 1,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 0.4941810581879351,
+      "kl_to_independent_compiler": 0.21475533351569978,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.2967367541398402
+    },
+    {
+      "n": 3,
+      "p": 0.25,
+      "selection": "all",
+      "truth": "common_milieu",
+      "retention": 1.0000000000000002,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 0.27016052988964123,
+      "kl_to_independent_compiler": 0.5968363034410306,
+      "kl_to_shared_compiler": 0.3820809699253307,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 3,
+      "p": 0.25,
+      "selection": "variable",
+      "truth": "fork",
+      "retention": 0.36750000000000005,
+      "naive_correct": 20,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        20,
+        0,
+        0,
+        180
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 1.3010717033553716,
+      "kl_to_shared_compiler": 1.3597728823657425,
+      "kl_to_common_milieu": 0.28536208999695933
+    },
+    {
+      "n": 3,
+      "p": 0.25,
+      "selection": "variable",
+      "truth": "compiler_independent",
+      "retention": 0.60625,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 1.229885295891919,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.08673522001756277,
+      "kl_to_common_milieu": 1.001237015221686
+    },
+    {
+      "n": 3,
+      "p": 0.25,
+      "selection": "variable",
+      "truth": "compiler_shared",
+      "retention": 0.424,
+      "naive_correct": 0,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 1.142591594532688,
+      "kl_to_independent_compiler": 0.10876542376432446,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.6903042157124504
+    },
+    {
+      "n": 3,
+      "p": 0.25,
+      "selection": "variable",
+      "truth": "common_milieu",
+      "retention": 0.46125000000000005,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 0.5282472371414908,
+      "kl_to_independent_compiler": 1.014653278800622,
+      "kl_to_shared_compiler": 0.8195333515720585,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 3,
+      "p": 0.25,
+      "selection": "shared",
+      "truth": "fork",
+      "retention": 0.26425,
+      "naive_correct": 0,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 1.2832371034056347,
+      "kl_to_shared_compiler": 0.3458390313390608,
+      "kl_to_common_milieu": 0.10019060924556043
+    },
+    {
+      "n": 3,
+      "p": 0.25,
+      "selection": "shared",
+      "truth": "compiler_independent",
+      "retention": 0.5359375,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 1.0776115472148358,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.23902719497784486,
+      "kl_to_common_milieu": 0.8386857595134511
+    },
+    {
+      "n": 3,
+      "p": 0.25,
+      "selection": "shared",
+      "truth": "compiler_shared",
+      "retention": 0.4235499999999999,
+      "naive_correct": 141,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        59,
+        141,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 0.4093653017340251,
+      "kl_to_independent_compiler": 0.38219421117378183,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.25202655815074027
+    },
+    {
+      "n": 3,
+      "p": 0.25,
+      "selection": "shared",
+      "truth": "common_milieu",
+      "retention": 0.28450000000000003,
+      "naive_correct": 0,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 0.1771819120655454,
+      "kl_to_independent_compiler": 1.0977668711750947,
+      "kl_to_shared_compiler": 0.26544010854872613,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 3,
+      "p": 0.25,
+      "selection": "hub",
+      "truth": "fork",
+      "retention": 0.25,
+      "naive_correct": 0,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 1.337177121585186,
+      "kl_to_shared_compiler": 0.39430223141833143,
+      "kl_to_common_milieu": 0.3441080967317064
+    },
+    {
+      "n": 3,
+      "p": 0.25,
+      "selection": "hub",
+      "truth": "compiler_independent",
+      "retention": 0.5625,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 1.0372859081974262,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.22699134409984634,
+      "kl_to_common_milieu": 0.8391338112307571
+    },
+    {
+      "n": 3,
+      "p": 0.25,
+      "selection": "hub",
+      "truth": "compiler_shared",
+      "retention": 0.45719999999999994,
+      "naive_correct": 154,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        46,
+        154,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 0.45772450492493,
+      "kl_to_independent_compiler": 0.342345833126397,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.24373470351159524
+    },
+    {
+      "n": 3,
+      "p": 0.25,
+      "selection": "hub",
+      "truth": "common_milieu",
+      "retention": 0.32500000000000007,
+      "naive_correct": 0,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 0.6192166133610303,
+      "kl_to_independent_compiler": 0.9774874434761912,
+      "kl_to_shared_compiler": 0.23265495202035422,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 3,
+      "p": 0.25,
+      "selection": "unusual",
+      "truth": "fork",
+      "retention": 0.0675,
+      "naive_correct": 0,
+      "adjusted_correct": 145,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        145,
+        0,
+        0,
+        55
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 0.5976427713124839,
+      "kl_to_shared_compiler": 0.4024068994042569,
+      "kl_to_common_milieu": 0.0036716014904638744
+    },
+    {
+      "n": 3,
+      "p": 0.25,
+      "selection": "unusual",
+      "truth": "compiler_independent",
+      "retention": 0.39375,
+      "naive_correct": 200,
+      "adjusted_correct": 163,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        163,
+        37,
+        0
+      ],
+      "kl_to_fork": 0.33594521433465757,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.008401068759327494,
+      "kl_to_common_milieu": 0.39839195574975406
+    },
+    {
+      "n": 3,
+      "p": 0.25,
+      "selection": "unusual",
+      "truth": "compiler_shared",
+      "retention": 0.2196,
+      "naive_correct": 0,
+      "adjusted_correct": 176,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        24,
+        176,
+        0
+      ],
+      "kl_to_fork": 0.26205230392341783,
+      "kl_to_independent_compiler": 0.009869414397597642,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.3192256887435927
+    },
+    {
+      "n": 3,
+      "p": 0.25,
+      "selection": "unusual",
+      "truth": "common_milieu",
+      "retention": 0.10125000000000003,
+      "naive_correct": 0,
+      "adjusted_correct": 151,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        49,
+        0,
+        0,
+        151
+      ],
+      "kl_to_fork": 0.0037414792207511177,
+      "kl_to_independent_compiler": 0.7191340865608022,
+      "kl_to_shared_compiler": 0.4982142761900008,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 3,
+      "p": 0.65,
+      "selection": "all",
+      "truth": "fork",
+      "retention": 1,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 0.36240630672150853,
+      "kl_to_shared_compiler": 0.14730039960011163,
+      "kl_to_common_milieu": 0.11946121832631838
+    },
+    {
+      "n": 3,
+      "p": 0.65,
+      "selection": "all",
+      "truth": "compiler_independent",
+      "retention": 0.9999999999999998,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 0.4170111789617066,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.20367707637912855,
+      "kl_to_common_milieu": 0.37422143820070264
+    },
+    {
+      "n": 3,
+      "p": 0.65,
+      "selection": "all",
+      "truth": "compiler_shared",
+      "retention": 1,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 0.19944380033606748,
+      "kl_to_independent_compiler": 0.21510590712139685,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.10798953236343696
+    },
+    {
+      "n": 3,
+      "p": 0.65,
+      "selection": "all",
+      "truth": "common_milieu",
+      "retention": 0.9999999999999999,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 0.284653151755301,
+      "kl_to_independent_compiler": 0.35929146651293514,
+      "kl_to_shared_compiler": 0.14418555939153826,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 3,
+      "p": 0.65,
+      "selection": "variable",
+      "truth": "fork",
+      "retention": 0.5219,
+      "naive_correct": 0,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 0.2697373441391263,
+      "kl_to_shared_compiler": 0.27594766928212366,
+      "kl_to_common_milieu": 0.20200304811964326
+    },
+    {
+      "n": 3,
+      "p": 0.65,
+      "selection": "variable",
+      "truth": "compiler_independent",
+      "retention": 0.7747299999999999,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 0.28401369338174975,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.06461833550948744,
+      "kl_to_common_milieu": 0.34255665389306905
+    },
+    {
+      "n": 3,
+      "p": 0.65,
+      "selection": "variable",
+      "truth": "compiler_shared",
+      "retention": 0.5536000000000001,
+      "naive_correct": 0,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 0.3543974679308054,
+      "kl_to_independent_compiler": 0.07686891137042605,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.1872109779537716
+    },
+    {
+      "n": 3,
+      "p": 0.65,
+      "selection": "variable",
+      "truth": "common_milieu",
+      "retention": 0.59093,
+      "naive_correct": 114,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        86,
+        0,
+        114
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 0.4582038725322052,
+      "kl_to_independent_compiler": 0.402815617814895,
+      "kl_to_shared_compiler": 0.23671975273023294,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 3,
+      "p": 0.65,
+      "selection": "shared",
+      "truth": "fork",
+      "retention": 0.64225,
+      "naive_correct": 2,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        2,
+        82,
+        116,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 0.33363440713854,
+      "kl_to_shared_compiler": 0.0928960159472184,
+      "kl_to_common_milieu": 0.14302160594372926
+    },
+    {
+      "n": 3,
+      "p": 0.65,
+      "selection": "shared",
+      "truth": "compiler_independent",
+      "retention": 0.8291142999999999,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 0.351949339906008,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.14059986045974054,
+      "kl_to_common_milieu": 0.28617972231770056
+    },
+    {
+      "n": 3,
+      "p": 0.65,
+      "selection": "shared",
+      "truth": "compiler_shared",
+      "retention": 0.7065100000000001,
+      "naive_correct": 4,
+      "adjusted_correct": 199,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        196,
+        4,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        199,
+        1
+      ],
+      "kl_to_fork": 0.19944899439667435,
+      "kl_to_independent_compiler": 0.1598919815940801,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.046292752480147095
+    },
+    {
+      "n": 3,
+      "p": 0.65,
+      "selection": "shared",
+      "truth": "common_milieu",
+      "retention": 0.6365799999999998,
+      "naive_correct": 0,
+      "adjusted_correct": 197,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        61,
+        139,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        3,
+        197
+      ],
+      "kl_to_fork": 0.3878688558049822,
+      "kl_to_independent_compiler": 0.2976025178297683,
+      "kl_to_shared_compiler": 0.048946985290580225,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 3,
+      "p": 0.65,
+      "selection": "hub",
+      "truth": "fork",
+      "retention": 0.65,
+      "naive_correct": 5,
+      "adjusted_correct": 192,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        5,
+        31,
+        164,
+        0
+      ],
+      "adjusted_confusion": [
+        192,
+        0,
+        7,
+        1
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 0.29620486233222443,
+      "kl_to_shared_compiler": 0.034862806936224316,
+      "kl_to_common_milieu": 0.0461813904199383
+    },
+    {
+      "n": 3,
+      "p": 0.65,
+      "selection": "hub",
+      "truth": "compiler_independent",
+      "retention": 0.7938791999999999,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 0.2913424252273189,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.150394890213703,
+      "kl_to_common_milieu": 0.3160361719376973
+    },
+    {
+      "n": 3,
+      "p": 0.65,
+      "selection": "hub",
+      "truth": "compiler_shared",
+      "retention": 0.6818400000000001,
+      "naive_correct": 28,
+      "adjusted_correct": 190,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        172,
+        28,
+        0
+      ],
+      "adjusted_confusion": [
+        6,
+        0,
+        190,
+        4
+      ],
+      "kl_to_fork": 0.037751114971992114,
+      "kl_to_independent_compiler": 0.17076355880982114,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.04633263622033898
+    },
+    {
+      "n": 3,
+      "p": 0.65,
+      "selection": "hub",
+      "truth": "common_milieu",
+      "retention": 0.6049999999999999,
+      "naive_correct": 0,
+      "adjusted_correct": 199,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        8,
+        192,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        1,
+        199
+      ],
+      "kl_to_fork": 0.06601685972296782,
+      "kl_to_independent_compiler": 0.3553744287732797,
+      "kl_to_shared_compiler": 0.05107780018291676,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 3,
+      "p": 0.65,
+      "selection": "unusual",
+      "truth": "fork",
+      "retention": 0.13230000000000003,
+      "naive_correct": 0,
+      "adjusted_correct": 158,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        158,
+        42,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 0.005647766667382214,
+      "kl_to_shared_compiler": 0.030694040769251404,
+      "kl_to_common_milieu": 0.23596970881174742
+    },
+    {
+      "n": 3,
+      "p": 0.65,
+      "selection": "unusual",
+      "truth": "compiler_independent",
+      "retention": 0.38084759999999995,
+      "naive_correct": 200,
+      "adjusted_correct": 129,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        46,
+        129,
+        25,
+        0
+      ],
+      "kl_to_fork": 0.006185509619733062,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.010832547868568791,
+      "kl_to_common_milieu": 0.17955661016863617
+    },
+    {
+      "n": 3,
+      "p": 0.65,
+      "selection": "unusual",
+      "truth": "compiler_shared",
+      "retention": 0.21672000000000002,
+      "naive_correct": 0,
+      "adjusted_correct": 164,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        1,
+        35,
+        164,
+        0
+      ],
+      "kl_to_fork": 0.037159523805424644,
+      "kl_to_independent_compiler": 0.011981095556581264,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.11005715917154238
+    },
+    {
+      "n": 3,
+      "p": 0.65,
+      "selection": "unusual",
+      "truth": "common_milieu",
+      "retention": 0.16820999999999997,
+      "naive_correct": 0,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 0.34414813466033223,
+      "kl_to_independent_compiler": 0.24013380321737726,
+      "kl_to_shared_compiler": 0.13345772056105132,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 3,
+      "p": 0.9,
+      "selection": "all",
+      "truth": "fork",
+      "retention": 1,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 0.15380710669672576,
+      "kl_to_shared_compiler": 0.10576097397838605,
+      "kl_to_common_milieu": 0.1647978507748959
+    },
+    {
+      "n": 3,
+      "p": 0.9,
+      "selection": "all",
+      "truth": "compiler_independent",
+      "retention": 1,
+      "naive_correct": 196,
+      "adjusted_correct": 196,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        196,
+        4,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        196,
+        4,
+        0
+      ],
+      "kl_to_fork": 0.34453155237641986,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.04215929663477066,
+      "kl_to_common_milieu": 0.08649879892579629
+    },
+    {
+      "n": 3,
+      "p": 0.9,
+      "selection": "all",
+      "truth": "compiler_shared",
+      "retention": 1,
+      "naive_correct": 195,
+      "adjusted_correct": 195,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        3,
+        195,
+        2
+      ],
+      "adjusted_confusion": [
+        0,
+        3,
+        195,
+        2
+      ],
+      "kl_to_fork": 0.3284894093855996,
+      "kl_to_independent_compiler": 0.048046132718339817,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.04964869333972139
+    },
+    {
+      "n": 3,
+      "p": 0.9,
+      "selection": "all",
+      "truth": "common_milieu",
+      "retention": 1.0000000000000002,
+      "naive_correct": 199,
+      "adjusted_correct": 199,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        1,
+        0,
+        199
+      ],
+      "adjusted_confusion": [
+        0,
+        1,
+        0,
+        199
+      ],
+      "kl_to_fork": 0.5654026225797996,
+      "kl_to_independent_compiler": 0.11055717510189647,
+      "kl_to_shared_compiler": 0.06251104238355668,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 3,
+      "p": 0.9,
+      "selection": "variable",
+      "truth": "fork",
+      "retention": 0.6184000000000001,
+      "naive_correct": 29,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        29,
+        171,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 0.18490549725485558,
+      "kl_to_shared_compiler": 0.1636931550313578,
+      "kl_to_common_milieu": 0.2514479305713506
+    },
+    {
+      "n": 3,
+      "p": 0.9,
+      "selection": "variable",
+      "truth": "compiler_independent",
+      "retention": 0.72208,
+      "naive_correct": 200,
+      "adjusted_correct": 169,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        169,
+        31,
+        0
+      ],
+      "kl_to_fork": 0.42652438078915944,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.01086359845907,
+      "kl_to_common_milieu": 0.10363526639147945
+    },
+    {
+      "n": 3,
+      "p": 0.9,
+      "selection": "variable",
+      "truth": "compiler_shared",
+      "retention": 0.6346,
+      "naive_correct": 0,
+      "adjusted_correct": 171,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        29,
+        171,
+        0
+      ],
+      "kl_to_fork": 0.5104299485139195,
+      "kl_to_independent_compiler": 0.012560675077196323,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.06731137558434169
+    },
+    {
+      "n": 3,
+      "p": 0.9,
+      "selection": "variable",
+      "truth": "common_milieu",
+      "retention": 0.6719800000000001,
+      "naive_correct": 173,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        27,
+        0,
+        173
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 0.827888225183862,
+      "kl_to_independent_compiler": 0.14547181997858838,
+      "kl_to_shared_compiler": 0.08332928778147525,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 3,
+      "p": 0.9,
+      "selection": "shared",
+      "truth": "fork",
+      "retention": 0.8785000000000001,
+      "naive_correct": 196,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        196,
+        4,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 0.12392670205835951,
+      "kl_to_shared_compiler": 0.10470421346603077,
+      "kl_to_common_milieu": 0.17469018232058114
+    },
+    {
+      "n": 3,
+      "p": 0.9,
+      "selection": "shared",
+      "truth": "compiler_independent",
+      "retention": 0.9284608000000001,
+      "naive_correct": 200,
+      "adjusted_correct": 176,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        176,
+        20,
+        4
+      ],
+      "kl_to_fork": 0.3383197112711317,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.017233779651453562,
+      "kl_to_common_milieu": 0.043879915358018606
+    },
+    {
+      "n": 3,
+      "p": 0.9,
+      "selection": "shared",
+      "truth": "compiler_shared",
+      "retention": 0.8833599999999999,
+      "naive_correct": 0,
+      "adjusted_correct": 168,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        16,
+        168,
+        16
+      ],
+      "kl_to_fork": 0.35948619614106075,
+      "kl_to_independent_compiler": 0.01755256888653392,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.016947183731724498
+    },
+    {
+      "n": 3,
+      "p": 0.9,
+      "selection": "shared",
+      "truth": "common_milieu",
+      "retention": 0.8566300000000002,
+      "naive_correct": 0,
+      "adjusted_correct": 184,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        16,
+        184
+      ],
+      "kl_to_fork": 0.6441762194763003,
+      "kl_to_independent_compiler": 0.046095107178094286,
+      "kl_to_shared_compiler": 0.019123495602798544,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 3,
+      "p": 0.9,
+      "selection": "hub",
+      "truth": "fork",
+      "retention": 0.8999999999999999,
+      "naive_correct": 200,
+      "adjusted_correct": 114,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        114,
+        0,
+        23,
+        63
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 0.05924382621953657,
+      "kl_to_shared_compiler": 0.012342000905779141,
+      "kl_to_common_milieu": 0.0038835919869403095
+    },
+    {
+      "n": 3,
+      "p": 0.9,
+      "selection": "hub",
+      "truth": "compiler_independent",
+      "retention": 0.8626752000000001,
+      "naive_correct": 58,
+      "adjusted_correct": 186,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        142,
+        58,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        186,
+        14,
+        0
+      ],
+      "kl_to_fork": 0.04722705444343589,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.02053990633658151,
+      "kl_to_common_milieu": 0.061780248221256495
+    },
+    {
+      "n": 3,
+      "p": 0.9,
+      "selection": "hub",
+      "truth": "compiler_shared",
+      "retention": 0.82224,
+      "naive_correct": 0,
+      "adjusted_correct": 158,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        23,
+        17,
+        158,
+        2
+      ],
+      "kl_to_fork": 0.009960207477518326,
+      "kl_to_independent_compiler": 0.021707266084095816,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.02230027845270925
+    },
+    {
+      "n": 3,
+      "p": 0.9,
+      "selection": "hub",
+      "truth": "common_milieu",
+      "retention": 0.78,
+      "naive_correct": 0,
+      "adjusted_correct": 158,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        37,
+        0,
+        5,
+        158
+      ],
+      "kl_to_fork": 0.004414574014273875,
+      "kl_to_independent_compiler": 0.09287216927247849,
+      "kl_to_shared_compiler": 0.03243145310530398,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 3,
+      "p": 0.9,
+      "selection": "unusual",
+      "truth": "fork",
+      "retention": 0.17280000000000004,
+      "naive_correct": 0,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 0.18050792029280543,
+      "kl_to_shared_compiler": 0.21394698981137428,
+      "kl_to_common_milieu": 0.40655922053416504
+    },
+    {
+      "n": 3,
+      "p": 0.9,
+      "selection": "unusual",
+      "truth": "compiler_independent",
+      "retention": 0.26818559999999997,
+      "naive_correct": 200,
+      "adjusted_correct": 133,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        133,
+        67,
+        0
+      ],
+      "kl_to_fork": 0.3626456777114432,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.0021627695929830187,
+      "kl_to_common_milieu": 0.06502216429063543
+    },
+    {
+      "n": 3,
+      "p": 0.9,
+      "selection": "unusual",
+      "truth": "compiler_shared",
+      "retention": 0.21492000000000003,
+      "naive_correct": 0,
+      "adjusted_correct": 123,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        73,
+        123,
+        4
+      ],
+      "kl_to_fork": 0.4411951150774257,
+      "kl_to_independent_compiler": 0.002231812237806243,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.04462803558400667
+    },
+    {
+      "n": 3,
+      "p": 0.9,
+      "selection": "unusual",
+      "truth": "common_milieu",
+      "retention": 0.21006000000000008,
+      "naive_correct": 0,
+      "adjusted_correct": 195,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        5,
+        195
+      ],
+      "kl_to_fork": 0.907832027233088,
+      "kl_to_independent_compiler": 0.07451739694951559,
+      "kl_to_shared_compiler": 0.04957773478029193,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 5,
+      "p": 0.25,
+      "selection": "all",
+      "truth": "fork",
+      "retention": 0.9999999999999999,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 1.512281211227268,
+      "kl_to_shared_compiler": 0.9556548487852512,
+      "kl_to_common_milieu": 0.17406006276537897
+    },
+    {
+      "n": 5,
+      "p": 0.25,
+      "selection": "all",
+      "truth": "compiler_independent",
+      "retention": 1,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 2.4241420572124843,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.42221716907679924,
+      "kl_to_common_milieu": 1.3660803478333794
+    },
+    {
+      "n": 5,
+      "p": 0.25,
+      "selection": "all",
+      "truth": "compiler_shared",
+      "retention": 0.9999999999999999,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 1.412261792097083,
+      "kl_to_independent_compiler": 0.556626362442017,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.5512770676061295
+    },
+    {
+      "n": 5,
+      "p": 0.25,
+      "selection": "all",
+      "truth": "common_milieu",
+      "retention": 0.9999999999999999,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 0.5492723124728787,
+      "kl_to_independent_compiler": 1.201731525900409,
+      "kl_to_shared_compiler": 0.6451051634583923,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 5,
+      "p": 0.25,
+      "selection": "variable",
+      "truth": "fork",
+      "retention": 0.5151149999999999,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 2.184960087986131,
+      "kl_to_shared_compiler": 1.8422333262355781,
+      "kl_to_common_milieu": 0.3078253135352969
+    },
+    {
+      "n": 5,
+      "p": 0.25,
+      "selection": "variable",
+      "truth": "compiler_independent",
+      "retention": 0.785546875,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 2.769423426298694,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.30838587391831696,
+      "kl_to_common_milieu": 1.5489203564107095
+    },
+    {
+      "n": 5,
+      "p": 0.25,
+      "selection": "variable",
+      "truth": "compiler_shared",
+      "retention": 0.5630499999999999,
+      "naive_correct": 100,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        100,
+        100,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 2.496408119568867,
+      "kl_to_independent_compiler": 0.4649668942570862,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.9758812422756413
+    },
+    {
+      "n": 5,
+      "p": 0.25,
+      "selection": "variable",
+      "truth": "common_milieu",
+      "retention": 0.5877554999999999,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 0.9084281852246746,
+      "kl_to_independent_compiler": 1.614269559459971,
+      "kl_to_shared_compiler": 1.094514978495376,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 5,
+      "p": 0.25,
+      "selection": "shared",
+      "truth": "fork",
+      "retention": 0.31048749999999997,
+      "naive_correct": 194,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        194,
+        0,
+        0,
+        6
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 2.5103335284862105,
+      "kl_to_shared_compiler": 1.0508857479498719,
+      "kl_to_common_milieu": 0.21755517014303827
+    },
+    {
+      "n": 5,
+      "p": 0.25,
+      "selection": "shared",
+      "truth": "compiler_independent",
+      "retention": 0.72314453125,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 2.4139245085895578,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.39968767470016786,
+      "kl_to_common_milieu": 1.2494499608115806
+    },
+    {
+      "n": 5,
+      "p": 0.25,
+      "selection": "shared",
+      "truth": "compiler_shared",
+      "retention": 0.5312125,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 1.6361212781903012,
+      "kl_to_independent_compiler": 0.7704009978613289,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.5525652922582953
+    },
+    {
+      "n": 5,
+      "p": 0.25,
+      "selection": "shared",
+      "truth": "common_milieu",
+      "retention": 0.3463299999999999,
+      "naive_correct": 85,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        115,
+        85
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 0.5093982005517044,
+      "kl_to_independent_compiler": 1.890807843636723,
+      "kl_to_shared_compiler": 0.6029823365363353,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 5,
+      "p": 0.25,
+      "selection": "hub",
+      "truth": "fork",
+      "retention": 0.24999999999999994,
+      "naive_correct": 0,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 2.8820161532701016,
+      "kl_to_shared_compiler": 0.8932948827002213,
+      "kl_to_common_milieu": 0.46025130374901824
+    },
+    {
+      "n": 5,
+      "p": 0.25,
+      "selection": "hub",
+      "truth": "compiler_independent",
+      "retention": 0.7101562499999999,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 2.398208353971309,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.394947807263986,
+      "kl_to_common_milieu": 1.230964368685098
+    },
+    {
+      "n": 5,
+      "p": 0.25,
+      "selection": "hub",
+      "truth": "compiler_shared",
+      "retention": 0.5452199999999999,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 1.6140443142873435,
+      "kl_to_independent_compiler": 0.7131133533353651,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.416005596887961
+    },
+    {
+      "n": 5,
+      "p": 0.25,
+      "selection": "hub",
+      "truth": "common_milieu",
+      "retention": 0.32499999999999996,
+      "naive_correct": 0,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 1.2525451374527183,
+      "kl_to_independent_compiler": 1.8644986742450578,
+      "kl_to_shared_compiler": 0.360760592269943,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 5,
+      "p": 0.25,
+      "selection": "unusual",
+      "truth": "fork",
+      "retention": 0.1009125,
+      "naive_correct": 0,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 1.8479593973812576,
+      "kl_to_shared_compiler": 2.32189676532592,
+      "kl_to_common_milieu": 0.2798402478003851
+    },
+    {
+      "n": 5,
+      "p": 0.25,
+      "selection": "unusual",
+      "truth": "compiler_independent",
+      "retention": 0.62841796875,
+      "naive_correct": 200,
+      "adjusted_correct": 199,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        199,
+        1,
+        0
+      ],
+      "kl_to_fork": 1.5987496206876566,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.07555317600549169,
+      "kl_to_common_milieu": 0.6059542492672302
+    },
+    {
+      "n": 5,
+      "p": 0.25,
+      "selection": "unusual",
+      "truth": "compiler_shared",
+      "retention": 0.3238875,
+      "naive_correct": 0,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 2.0853254703426187,
+      "kl_to_independent_compiler": 0.07131582921023505,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.7362769327117858
+    },
+    {
+      "n": 5,
+      "p": 0.25,
+      "selection": "unusual",
+      "truth": "common_milieu",
+      "retention": 0.14742000000000002,
+      "naive_correct": 0,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 0.37843559229158524,
+      "kl_to_independent_compiler": 0.977913027778904,
+      "kl_to_shared_compiler": 1.1628696780455772,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 5,
+      "p": 0.65,
+      "selection": "all",
+      "truth": "fork",
+      "retention": 1,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 0.9909020276616181,
+      "kl_to_shared_compiler": 0.4106963883076025,
+      "kl_to_common_milieu": 0.16624170651985026
+    },
+    {
+      "n": 5,
+      "p": 0.65,
+      "selection": "all",
+      "truth": "compiler_independent",
+      "retention": 1,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 1.0227572213981169,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.4711134101604985,
+      "kl_to_common_milieu": 0.7692945435406671
+    },
+    {
+      "n": 5,
+      "p": 0.65,
+      "selection": "all",
+      "truth": "compiler_shared",
+      "retention": 1,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 0.6255612886768751,
+      "kl_to_independent_compiler": 0.5802056393540155,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.21910207236598894
+    },
+    {
+      "n": 5,
+      "p": 0.65,
+      "selection": "all",
+      "truth": "common_milieu",
+      "retention": 1,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 0.5923141658236393,
+      "kl_to_independent_compiler": 0.8537484547320969,
+      "kl_to_shared_compiler": 0.2735428153780815,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 5,
+      "p": 0.65,
+      "selection": "variable",
+      "truth": "fork",
+      "retention": 0.6840830000000001,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 0.7503454012337644,
+      "kl_to_shared_compiler": 0.5957473288051124,
+      "kl_to_common_milieu": 0.231484070565943
+    },
+    {
+      "n": 5,
+      "p": 0.65,
+      "selection": "variable",
+      "truth": "compiler_independent",
+      "retention": 0.943524955,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 0.766757071337443,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.23561669769142443,
+      "kl_to_common_milieu": 0.5803134930185567
+    },
+    {
+      "n": 5,
+      "p": 0.65,
+      "selection": "variable",
+      "truth": "compiler_shared",
+      "retention": 0.71425,
+      "naive_correct": 0,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 0.8714950618937404,
+      "kl_to_independent_compiler": 0.26475411749544836,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.3052925497703037
+    },
+    {
+      "n": 5,
+      "p": 0.65,
+      "selection": "variable",
+      "truth": "common_milieu",
+      "retention": 0.7312331,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 0.7995706061877706,
+      "kl_to_independent_compiler": 0.6960407887739193,
+      "kl_to_shared_compiler": 0.37267066896837897,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 5,
+      "p": 0.65,
+      "selection": "shared",
+      "truth": "fork",
+      "retention": 0.6769315,
+      "naive_correct": 180,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        180,
+        4,
+        16,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 0.6452317409196746,
+      "kl_to_shared_compiler": 0.24685322462503628,
+      "kl_to_common_milieu": 0.18231035761919231
+    },
+    {
+      "n": 5,
+      "p": 0.65,
+      "selection": "shared",
+      "truth": "compiler_independent",
+      "retention": 0.94892273245,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 0.7246871884698379,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.29953854558077775,
+      "kl_to_common_milieu": 0.49290883927392465
+    },
+    {
+      "n": 5,
+      "p": 0.65,
+      "selection": "shared",
+      "truth": "compiler_shared",
+      "retention": 0.7784245000000001,
+      "naive_correct": 171,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        29,
+        171,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 0.5896765176202314,
+      "kl_to_independent_compiler": 0.34263343191065704,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.1552346385267724
+    },
+    {
+      "n": 5,
+      "p": 0.65,
+      "selection": "shared",
+      "truth": "common_milieu",
+      "retention": 0.69139,
+      "naive_correct": 29,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        10,
+        161,
+        29
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 0.7097844550233181,
+      "kl_to_independent_compiler": 0.5268649269526334,
+      "kl_to_shared_compiler": 0.13742743195333543,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 5,
+      "p": 0.65,
+      "selection": "hub",
+      "truth": "fork",
+      "retention": 0.65,
+      "naive_correct": 134,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        134,
+        0,
+        66,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 0.6154683310227991,
+      "kl_to_shared_compiler": 0.17963806413851285,
+      "kl_to_common_milieu": 0.07855628899449066
+    },
+    {
+      "n": 5,
+      "p": 0.65,
+      "selection": "hub",
+      "truth": "compiler_independent",
+      "retention": 0.87239797992,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 0.6245820829130644,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.3176893193223238,
+      "kl_to_common_milieu": 0.5290615332232016
+    },
+    {
+      "n": 5,
+      "p": 0.65,
+      "selection": "hub",
+      "truth": "compiler_shared",
+      "retention": 0.7333992,
+      "naive_correct": 193,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        7,
+        193,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 0.30713233296080955,
+      "kl_to_independent_compiler": 0.37323712469391884,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.12175264989198403
+    },
+    {
+      "n": 5,
+      "p": 0.65,
+      "selection": "hub",
+      "truth": "common_milieu",
+      "retention": 0.605,
+      "naive_correct": 0,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 0.18304229132623662,
+      "kl_to_independent_compiler": 0.6270206600108919,
+      "kl_to_shared_compiler": 0.09331524201611019,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 5,
+      "p": 0.65,
+      "selection": "unusual",
+      "truth": "fork",
+      "retention": 0.13277250000000007,
+      "naive_correct": 0,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 0.22947006711201917,
+      "kl_to_shared_compiler": 0.5726085541559008,
+      "kl_to_common_milieu": 0.24272049154339093
+    },
+    {
+      "n": 5,
+      "p": 0.65,
+      "selection": "unusual",
+      "truth": "compiler_independent",
+      "retention": 0.49826823795000014,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 0.2257502310770001,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.11348057875550663,
+      "kl_to_common_milieu": 0.23792856739679863
+    },
+    {
+      "n": 5,
+      "p": 0.65,
+      "selection": "unusual",
+      "truth": "compiler_shared",
+      "retention": 0.25177950000000004,
+      "naive_correct": 0,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 0.6295596026763044,
+      "kl_to_independent_compiler": 0.11662917373362741,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.4058079856813305
+    },
+    {
+      "n": 5,
+      "p": 0.65,
+      "selection": "unusual",
+      "truth": "common_milieu",
+      "retention": 0.17690400000000006,
+      "naive_correct": 0,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 0.40392121327205965,
+      "kl_to_independent_compiler": 0.3025110886134387,
+      "kl_to_shared_compiler": 0.438849724027085,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 5,
+      "p": 0.9,
+      "selection": "all",
+      "truth": "fork",
+      "retention": 1,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 0.3328608275126911,
+      "kl_to_shared_compiler": 0.16861247011326097,
+      "kl_to_common_milieu": 0.19314620595370258
+    },
+    {
+      "n": 5,
+      "p": 0.9,
+      "selection": "all",
+      "truth": "compiler_independent",
+      "retention": 1,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 0.6498158120402799,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.10071755058099134,
+      "kl_to_common_milieu": 0.15589139990343354
+    },
+    {
+      "n": 5,
+      "p": 0.9,
+      "selection": "all",
+      "truth": "compiler_shared",
+      "retention": 1,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 0.6041287257390056,
+      "kl_to_independent_compiler": 0.16424835739943003,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.05699487672040316
+    },
+    {
+      "n": 5,
+      "p": 0.9,
+      "selection": "all",
+      "truth": "common_milieu",
+      "retention": 1,
+      "naive_correct": 198,
+      "adjusted_correct": 198,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        2,
+        198
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        2,
+        198
+      ],
+      "kl_to_fork": 0.9429072914142616,
+      "kl_to_independent_compiler": 0.2383925003971266,
+      "kl_to_shared_compiler": 0.07414414299769655,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 5,
+      "p": 0.9,
+      "selection": "variable",
+      "truth": "fork",
+      "retention": 0.7896880000000002,
+      "naive_correct": 178,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        178,
+        22,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 0.22579103206711715,
+      "kl_to_shared_compiler": 0.21137205063627063,
+      "kl_to_common_milieu": 0.23878042706820507
+    },
+    {
+      "n": 5,
+      "p": 0.9,
+      "selection": "variable",
+      "truth": "compiler_independent",
+      "retention": 0.89792128,
+      "naive_correct": 200,
+      "adjusted_correct": 198,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        198,
+        2,
+        0
+      ],
+      "kl_to_fork": 0.6287986300141819,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.03472685248255866,
+      "kl_to_common_milieu": 0.10806088550932487
+    },
+    {
+      "n": 5,
+      "p": 0.9,
+      "selection": "variable",
+      "truth": "compiler_shared",
+      "retention": 0.8087500000000001,
+      "naive_correct": 0,
+      "adjusted_correct": 195,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        4,
+        195,
+        1
+      ],
+      "kl_to_fork": 0.7449477406258089,
+      "kl_to_independent_compiler": 0.043140816578156854,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.06956050632368777
+    },
+    {
+      "n": 5,
+      "p": 0.9,
+      "selection": "variable",
+      "truth": "common_milieu",
+      "retention": 0.8209066,
+      "naive_correct": 151,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        49,
+        0,
+        151
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 1.1432552286333173,
+      "kl_to_independent_compiler": 0.15741703607906754,
+      "kl_to_shared_compiler": 0.0894376748213968,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 5,
+      "p": 0.9,
+      "selection": "shared",
+      "truth": "fork",
+      "retention": 0.905959,
+      "naive_correct": 189,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        189,
+        11,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 0.17015417219235252,
+      "kl_to_shared_compiler": 0.13530871530649796,
+      "kl_to_common_milieu": 0.20402989634646934
+    },
+    {
+      "n": 5,
+      "p": 0.9,
+      "selection": "shared",
+      "truth": "compiler_independent",
+      "retention": 0.9885786112,
+      "naive_correct": 200,
+      "adjusted_correct": 194,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        194,
+        5,
+        1
+      ],
+      "kl_to_fork": 0.5656711958277368,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.03936793618074063,
+      "kl_to_common_milieu": 0.0676781064663401
+    },
+    {
+      "n": 5,
+      "p": 0.9,
+      "selection": "shared",
+      "truth": "compiler_shared",
+      "retention": 0.932932,
+      "naive_correct": 3,
+      "adjusted_correct": 193,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        197,
+        3,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        5,
+        193,
+        2
+      ],
+      "kl_to_fork": 0.6169402129744206,
+      "kl_to_independent_compiler": 0.03966005998707277,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.03366148221318129
+    },
+    {
+      "n": 5,
+      "p": 0.9,
+      "selection": "shared",
+      "truth": "common_milieu",
+      "retention": 0.9070525,
+      "naive_correct": 4,
+      "adjusted_correct": 193,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        196,
+        0,
+        4
+      ],
+      "adjusted_confusion": [
+        0,
+        1,
+        6,
+        193
+      ],
+      "kl_to_fork": 1.0249460833818196,
+      "kl_to_independent_compiler": 0.06941928662165675,
+      "kl_to_shared_compiler": 0.034373074171484094,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 5,
+      "p": 0.9,
+      "selection": "hub",
+      "truth": "fork",
+      "retention": 0.9,
+      "naive_correct": 200,
+      "adjusted_correct": 184,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        184,
+        0,
+        4,
+        12
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 0.057866799177454714,
+      "kl_to_shared_compiler": 0.020753436886011112,
+      "kl_to_common_milieu": 0.011216491418196254
+    },
+    {
+      "n": 5,
+      "p": 0.9,
+      "selection": "hub",
+      "truth": "compiler_independent",
+      "retention": 0.89516270592,
+      "naive_correct": 191,
+      "adjusted_correct": 195,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        9,
+        191,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        3,
+        195,
+        2,
+        0
+      ],
+      "kl_to_fork": 0.05860609911980684,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.046339711685326496,
+      "kl_to_common_milieu": 0.0657285512936179
+    },
+    {
+      "n": 5,
+      "p": 0.9,
+      "selection": "hub",
+      "truth": "compiler_shared",
+      "retention": 0.8510112,
+      "naive_correct": 0,
+      "adjusted_correct": 172,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        183,
+        17,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        11,
+        2,
+        172,
+        15
+      ],
+      "kl_to_fork": 0.026849492892995572,
+      "kl_to_independent_compiler": 0.05439640729248257,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.016180539541402934
+    },
+    {
+      "n": 5,
+      "p": 0.9,
+      "selection": "hub",
+      "truth": "common_milieu",
+      "retention": 0.78,
+      "naive_correct": 0,
+      "adjusted_correct": 162,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        28,
+        0,
+        10,
+        162
+      ],
+      "kl_to_fork": 0.019041766781271455,
+      "kl_to_independent_compiler": 0.09012306265126249,
+      "kl_to_shared_compiler": 0.014527621832803643,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 5,
+      "p": 0.9,
+      "selection": "unusual",
+      "truth": "fork",
+      "retention": 0.15268500000000007,
+      "naive_correct": 0,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 0.17778662504289383,
+      "kl_to_shared_compiler": 0.24987898852843488,
+      "kl_to_common_milieu": 0.4034795545637688
+    },
+    {
+      "n": 5,
+      "p": 0.9,
+      "selection": "unusual",
+      "truth": "compiler_independent",
+      "retention": 0.27344977919999996,
+      "naive_correct": 200,
+      "adjusted_correct": 182,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        182,
+        17,
+        1
+      ],
+      "kl_to_fork": 0.4231021454259202,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.02813238173638559,
+      "kl_to_common_milieu": 0.07584015273359271
+    },
+    {
+      "n": 5,
+      "p": 0.9,
+      "selection": "unusual",
+      "truth": "compiler_shared",
+      "retention": 0.20671200000000006,
+      "naive_correct": 0,
+      "adjusted_correct": 189,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        11,
+        189,
+        0
+      ],
+      "kl_to_fork": 0.5272676520640102,
+      "kl_to_independent_compiler": 0.03018593618412642,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.1129161170222659
+    },
+    {
+      "n": 5,
+      "p": 0.9,
+      "selection": "unusual",
+      "truth": "common_milieu",
+      "retention": 0.19533150000000005,
+      "naive_correct": 0,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 0.9884373334634865,
+      "kl_to_independent_compiler": 0.08529380672262418,
+      "kl_to_shared_compiler": 0.1137035117630807,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 10,
+      "p": 0.25,
+      "selection": "all",
+      "truth": "fork",
+      "retention": 1,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 3.281297065632504,
+      "kl_to_shared_compiler": 1.657997115704004,
+      "kl_to_common_milieu": 0.21860673913667136
+    },
+    {
+      "n": 10,
+      "p": 0.25,
+      "selection": "all",
+      "truth": "compiler_independent",
+      "retention": 1,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 6.3010763349765035,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 1.1102826508802264,
+      "kl_to_common_milieu": 2.567050815003954
+    },
+    {
+      "n": 10,
+      "p": 0.25,
+      "selection": "all",
+      "truth": "compiler_shared",
+      "retention": 1,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 5.062359149439338,
+      "kl_to_independent_compiler": 1.623299949928499,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.9744061868734523
+    },
+    {
+      "n": 10,
+      "p": 0.25,
+      "selection": "all",
+      "truth": "common_milieu",
+      "retention": 1,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 1.3858860386275855,
+      "kl_to_independent_compiler": 2.711684662349188,
+      "kl_to_shared_compiler": 1.0883847124206887,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 10,
+      "p": 0.25,
+      "selection": "variable",
+      "truth": "fork",
+      "retention": 0.7314292887000001,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 3.8903539033875316,
+      "kl_to_shared_compiler": 2.263002034538998,
+      "kl_to_common_milieu": 0.2901333666156259
+    },
+    {
+      "n": 10,
+      "p": 0.25,
+      "selection": "variable",
+      "truth": "compiler_independent",
+      "retention": 0.9493169784545898,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 6.387710353667509,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.9636927256362169,
+      "kl_to_common_milieu": 2.5191605589196566
+    },
+    {
+      "n": 10,
+      "p": 0.25,
+      "selection": "variable",
+      "truth": "compiler_shared",
+      "retention": 0.7582850311599999,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 6.672492612306809,
+      "kl_to_independent_compiler": 1.6695636472439532,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 1.284052220709379
+    },
+    {
+      "n": 10,
+      "p": 0.25,
+      "selection": "variable",
+      "truth": "common_milieu",
+      "retention": 0.7717146739500002,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 1.7878618558699864,
+      "kl_to_independent_compiler": 3.098984007280171,
+      "kl_to_shared_compiler": 1.409414251453335,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 10,
+      "p": 0.25,
+      "selection": "shared",
+      "truth": "fork",
+      "retention": 0.44792432695000006,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 4.425764013029111,
+      "kl_to_shared_compiler": 2.1214241447492563,
+      "kl_to_common_milieu": 0.3330784661480614
+    },
+    {
+      "n": 10,
+      "p": 0.25,
+      "selection": "shared",
+      "truth": "compiler_independent",
+      "retention": 0.9249153137207031,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 5.90402659871803,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.9654298070638893,
+      "kl_to_common_milieu": 2.0727018282852505
+    },
+    {
+      "n": 10,
+      "p": 0.25,
+      "selection": "shared",
+      "truth": "compiler_shared",
+      "retention": 0.7094297124999999,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 6.138681340130186,
+      "kl_to_independent_compiler": 1.828399625688077,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.9647184683761316
+    },
+    {
+      "n": 10,
+      "p": 0.25,
+      "selection": "shared",
+      "truth": "common_milieu",
+      "retention": 0.49150396517500006,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 1.7365383469654838,
+      "kl_to_independent_compiler": 3.37290729465167,
+      "kl_to_shared_compiler": 1.1830495715957026,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 10,
+      "p": 0.25,
+      "selection": "hub",
+      "truth": "fork",
+      "retention": 0.24999999999999997,
+      "naive_correct": 191,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        191,
+        0,
+        9,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 6.358135901750897,
+      "kl_to_shared_compiler": 1.5236586778905763,
+      "kl_to_common_milieu": 0.5741959092641336
+    },
+    {
+      "n": 10,
+      "p": 0.25,
+      "selection": "hub",
+      "truth": "compiler_independent",
+      "retention": 0.8549491882324219,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 5.884272527292947,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.977934325594587,
+      "kl_to_common_milieu": 1.8930999116853104
+    },
+    {
+      "n": 10,
+      "p": 0.25,
+      "selection": "hub",
+      "truth": "compiler_shared",
+      "retention": 0.6907917549599999,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 5.781033253717721,
+      "kl_to_independent_compiler": 1.751594416527103,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.5365674895219044
+    },
+    {
+      "n": 10,
+      "p": 0.25,
+      "selection": "hub",
+      "truth": "common_milieu",
+      "retention": 0.325,
+      "naive_correct": 0,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 3.0849300479457433,
+      "kl_to_independent_compiler": 3.9949977300316455,
+      "kl_to_shared_compiler": 0.5006387174834208,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 10,
+      "p": 0.25,
+      "selection": "unusual",
+      "truth": "fork",
+      "retention": 0.23548456890000005,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 3.1649340190313806,
+      "kl_to_shared_compiler": 3.7289690474155677,
+      "kl_to_common_milieu": 0.45086271336303435
+    },
+    {
+      "n": 10,
+      "p": 0.25,
+      "selection": "unusual",
+      "truth": "compiler_independent",
+      "retention": 0.9068098068237305,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 5.187266897053512,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.566332725210358,
+      "kl_to_common_milieu": 1.4257159488598234
+    },
+    {
+      "n": 10,
+      "p": 0.25,
+      "selection": "unusual",
+      "truth": "compiler_shared",
+      "retention": 0.501899976,
+      "naive_correct": 0,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 8.134696870821827,
+      "kl_to_independent_compiler": 0.5328016568579459,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 1.2906766468443918
+    },
+    {
+      "n": 10,
+      "p": 0.25,
+      "selection": "unusual",
+      "truth": "common_milieu",
+      "retention": 0.2865532423500001,
+      "naive_correct": 153,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        47,
+        0,
+        153
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 1.8515105492723853,
+      "kl_to_independent_compiler": 1.7592568020846384,
+      "kl_to_shared_compiler": 1.9322475980491367,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 10,
+      "p": 0.65,
+      "selection": "all",
+      "truth": "fork",
+      "retention": 1,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 2.567810373641161,
+      "kl_to_shared_compiler": 0.8249969294251717,
+      "kl_to_common_milieu": 0.21632689294769425
+    },
+    {
+      "n": 10,
+      "p": 0.65,
+      "selection": "all",
+      "truth": "compiler_independent",
+      "retention": 1,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 2.177649256400678,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 1.2378994943871924,
+      "kl_to_common_milieu": 1.5300076247191503
+    },
+    {
+      "n": 10,
+      "p": 0.65,
+      "selection": "all",
+      "truth": "compiler_shared",
+      "retention": 1,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 2.4744540074019605,
+      "kl_to_independent_compiler": 1.7428134442159886,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.4501697974570798
+    },
+    {
+      "n": 10,
+      "p": 0.65,
+      "selection": "all",
+      "truth": "common_milieu",
+      "retention": 1,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 1.5183376260964723,
+      "kl_to_independent_compiler": 2.2507301809224773,
+      "kl_to_shared_compiler": 0.5079167367064892,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 10,
+      "p": 0.65,
+      "selection": "variable",
+      "truth": "fork",
+      "retention": 0.8596016547800003,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 2.1331059586734007,
+      "kl_to_shared_compiler": 0.9582905537143591,
+      "kl_to_common_milieu": 0.24828374007850884
+    },
+    {
+      "n": 10,
+      "p": 0.65,
+      "selection": "variable",
+      "truth": "compiler_independent",
+      "retention": 0.998210487788873,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 1.9765740344152984,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 1.0582345206792316,
+      "kl_to_common_milieu": 1.362269280906353
+    },
+    {
+      "n": 10,
+      "p": 0.65,
+      "selection": "variable",
+      "truth": "compiler_shared",
+      "retention": 0.8736380349039999,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 2.830968523400673,
+      "kl_to_independent_compiler": 1.2618205030350833,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.5149007278220011
+    },
+    {
+      "n": 10,
+      "p": 0.65,
+      "selection": "variable",
+      "truth": "common_milieu",
+      "retention": 0.88066083083,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 1.7209423926961482,
+      "kl_to_independent_compiler": 1.8806852190739214,
+      "kl_to_shared_compiler": 0.5763730986860043,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 10,
+      "p": 0.65,
+      "selection": "shared",
+      "truth": "fork",
+      "retention": 0.74236153663,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 1.5039675555924017,
+      "kl_to_shared_compiler": 0.6993565653264332,
+      "kl_to_common_milieu": 0.24909877840314135
+    },
+    {
+      "n": 10,
+      "p": 0.65,
+      "selection": "shared",
+      "truth": "compiler_independent",
+      "retention": 0.9976658348269096,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 1.770952853006616,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 1.0459827550163585,
+      "kl_to_common_milieu": 1.1617041104099408
+    },
+    {
+      "n": 10,
+      "p": 0.65,
+      "selection": "shared",
+      "truth": "compiler_shared",
+      "retention": 0.8643900348999999,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 2.550271292349035,
+      "kl_to_independent_compiler": 1.2239950002438562,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.38643633628411567
+    },
+    {
+      "n": 10,
+      "p": 0.65,
+      "selection": "shared",
+      "truth": "common_milieu",
+      "retention": 0.762687678655,
+      "naive_correct": 199,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        1,
+        199
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 1.7257554329257023,
+      "kl_to_independent_compiler": 1.260987861335902,
+      "kl_to_shared_compiler": 0.3772054248652175,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 10,
+      "p": 0.65,
+      "selection": "hub",
+      "truth": "fork",
+      "retention": 0.6500000000000001,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 1.3038992857567704,
+      "kl_to_shared_compiler": 0.41670821761758514,
+      "kl_to_common_milieu": 0.11642553944121661
+    },
+    {
+      "n": 10,
+      "p": 0.65,
+      "selection": "hub",
+      "truth": "compiler_independent",
+      "retention": 0.8990476606093792,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 1.3772819968575367,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 1.0821510807107728,
+      "kl_to_common_milieu": 1.131254928194384
+    },
+    {
+      "n": 10,
+      "p": 0.65,
+      "selection": "hub",
+      "truth": "compiler_shared",
+      "retention": 0.802366966224,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 1.8790978485011507,
+      "kl_to_independent_compiler": 1.3062161386291273,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.28016852019884025
+    },
+    {
+      "n": 10,
+      "p": 0.65,
+      "selection": "hub",
+      "truth": "common_milieu",
+      "retention": 0.605,
+      "naive_correct": 0,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 0.5973143415554487,
+      "kl_to_independent_compiler": 1.3306226508712986,
+      "kl_to_shared_compiler": 0.190599079350737,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 10,
+      "p": 0.65,
+      "selection": "unusual",
+      "truth": "fork",
+      "retention": 0.1900327602600001,
+      "naive_correct": 175,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        175,
+        25,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 2.009264135510827,
+      "kl_to_shared_compiler": 2.2074350565842504,
+      "kl_to_common_milieu": 0.41421753075299106
+    },
+    {
+      "n": 10,
+      "p": 0.65,
+      "selection": "unusual",
+      "truth": "compiler_independent",
+      "retention": 0.6647272765001088,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 1.3464894293481635,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.9615444473742981,
+      "kl_to_common_milieu": 0.8807296587440194
+    },
+    {
+      "n": 10,
+      "p": 0.65,
+      "selection": "unusual",
+      "truth": "compiler_shared",
+      "retention": 0.3250257192000001,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 4.7122947334391165,
+      "kl_to_independent_compiler": 1.628830751843432,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.95790480630999
+    },
+    {
+      "n": 10,
+      "p": 0.65,
+      "selection": "unusual",
+      "truth": "common_milieu",
+      "retention": 0.22986346131000007,
+      "naive_correct": 53,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        147,
+        0,
+        53
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 1.4189783760019394,
+      "kl_to_independent_compiler": 1.4396284651690499,
+      "kl_to_shared_compiler": 1.1595951101443305,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 10,
+      "p": 0.9,
+      "selection": "all",
+      "truth": "fork",
+      "retention": 1,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 0.9157066016968448,
+      "kl_to_shared_compiler": 0.32772539219702185,
+      "kl_to_common_milieu": 0.22324054169440952
+    },
+    {
+      "n": 10,
+      "p": 0.9,
+      "selection": "all",
+      "truth": "compiler_independent",
+      "retention": 1,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 1.3452623304735742,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.22179464675502364,
+      "kl_to_common_milieu": 0.2583137350422813
+    },
+    {
+      "n": 10,
+      "p": 0.9,
+      "selection": "all",
+      "truth": "compiler_shared",
+      "retention": 1,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 1.5798694622955325,
+      "kl_to_independent_compiler": 0.5879812094998228,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.13336403191012788
+    },
+    {
+      "n": 10,
+      "p": 0.9,
+      "selection": "all",
+      "truth": "common_milieu",
+      "retention": 1,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 1.9745134988344257,
+      "kl_to_independent_compiler": 0.7404733794701797,
+      "kl_to_shared_compiler": 0.15249216997035694,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 10,
+      "p": 0.9,
+      "selection": "variable",
+      "truth": "fork",
+      "retention": 0.93970938358,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 0.6412180327797242,
+      "kl_to_shared_compiler": 0.34822697415751047,
+      "kl_to_common_milieu": 0.23633845636872522
+    },
+    {
+      "n": 10,
+      "p": 0.9,
+      "selection": "variable",
+      "truth": "compiler_independent",
+      "retention": 0.9895908010325777,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 1.298685341500338,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.1710206768837972,
+      "kl_to_common_milieu": 0.2116538433805737
+    },
+    {
+      "n": 10,
+      "p": 0.9,
+      "selection": "variable",
+      "truth": "compiler_shared",
+      "retention": 0.945733662244,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 1.6700179758068607,
+      "kl_to_independent_compiler": 0.33104889603308485,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.14087612491326154
+    },
+    {
+      "n": 10,
+      "p": 0.9,
+      "selection": "variable",
+      "truth": "common_milieu",
+      "retention": 0.94875217888,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 2.08001589866871,
+      "kl_to_independent_compiler": 0.5105529690973684,
+      "kl_to_shared_compiler": 0.16059178020663076,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 10,
+      "p": 0.9,
+      "selection": "shared",
+      "truth": "fork",
+      "retention": 0.9263847926800001,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 0.3348396231738784,
+      "kl_to_shared_compiler": 0.2626618361155629,
+      "kl_to_common_milieu": 0.2314356099881394
+    },
+    {
+      "n": 10,
+      "p": 0.9,
+      "selection": "shared",
+      "truth": "compiler_independent",
+      "retention": 0.9998984400433315,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 1.2361609563438374,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.16567821102631572,
+      "kl_to_common_milieu": 0.1581085362666777
+    },
+    {
+      "n": 10,
+      "p": 0.9,
+      "selection": "shared",
+      "truth": "compiler_shared",
+      "retention": 0.9612402363999999,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 1.5747072835962648,
+      "kl_to_independent_compiler": 0.28563378238837633,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.10634504798195854
+    },
+    {
+      "n": 10,
+      "p": 0.9,
+      "selection": "shared",
+      "truth": "common_milieu",
+      "retention": 0.9321774995799998,
+      "naive_correct": 181,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        6,
+        13,
+        181
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 2.0690515474810605,
+      "kl_to_independent_compiler": 0.20697765040122448,
+      "kl_to_shared_compiler": 0.09821911196722266,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 10,
+      "p": 0.9,
+      "selection": "hub",
+      "truth": "fork",
+      "retention": 0.9,
+      "naive_correct": 200,
+      "adjusted_correct": 196,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        196,
+        0,
+        0,
+        4
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 0.11584973202695421,
+      "kl_to_shared_compiler": 0.0906278066010752,
+      "kl_to_common_milieu": 0.022574582107546648
+    },
+    {
+      "n": 10,
+      "p": 0.9,
+      "selection": "hub",
+      "truth": "compiler_independent",
+      "retention": 0.8999707507324795,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 0.11946495918161269,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.17674142376161822,
+      "kl_to_common_milieu": 0.1290801040598526
+    },
+    {
+      "n": 10,
+      "p": 0.9,
+      "selection": "hub",
+      "truth": "compiler_shared",
+      "retention": 0.872101473264,
+      "naive_correct": 200,
+      "adjusted_correct": 196,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        196,
+        4
+      ],
+      "kl_to_fork": 0.3621116755169559,
+      "kl_to_independent_compiler": 0.3355494752770583,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.07394132709262247
+    },
+    {
+      "n": 10,
+      "p": 0.9,
+      "selection": "hub",
+      "truth": "common_milieu",
+      "retention": 0.78,
+      "naive_correct": 0,
+      "adjusted_correct": 199,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        105,
+        0,
+        95,
+        0
+      ],
+      "adjusted_confusion": [
+        1,
+        0,
+        0,
+        199
+      ],
+      "kl_to_fork": 0.0959751986907257,
+      "kl_to_independent_compiler": 0.18781264706333756,
+      "kl_to_shared_compiler": 0.04564045452984863,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 10,
+      "p": 0.9,
+      "selection": "unusual",
+      "truth": "fork",
+      "retention": 0.16162537986000008,
+      "naive_correct": 70,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        70,
+        130,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 0.8205499197838987,
+      "kl_to_shared_compiler": 0.8892492304220108,
+      "kl_to_common_milieu": 0.4322811550231648
+    },
+    {
+      "n": 10,
+      "p": 0.9,
+      "selection": "unusual",
+      "truth": "compiler_independent",
+      "retention": 0.2949786656342802,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 1.1720639901001253,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.35510891315382875,
+      "kl_to_common_milieu": 0.2510257491374922
+    },
+    {
+      "n": 10,
+      "p": 0.9,
+      "selection": "unusual",
+      "truth": "compiler_shared",
+      "retention": 0.2144793087000001,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 2.3237610580519386,
+      "kl_to_independent_compiler": 0.9847263408872273,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.4282989020373354
+    },
+    {
+      "n": 10,
+      "p": 0.9,
+      "selection": "unusual",
+      "truth": "common_milieu",
+      "retention": 0.19443234816000005,
+      "naive_correct": 55,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        145,
+        0,
+        55
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 1.8569035915853778,
+      "kl_to_independent_compiler": 0.5488315197445921,
+      "kl_to_shared_compiler": 0.41203616992179015,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 20,
+      "p": 0.25,
+      "selection": "all",
+      "truth": "fork",
+      "retention": 1,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 6.213301151551491,
+      "kl_to_shared_compiler": 2.2374613520000315,
+      "kl_to_common_milieu": 0.23331332429445148
+    },
+    {
+      "n": 20,
+      "p": 0.25,
+      "selection": "all",
+      "truth": "compiler_independent",
+      "retention": 1,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 12.716088120060059,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 2.577500662044976,
+      "kl_to_common_milieu": 4.31200912383364
+    },
+    {
+      "n": 20,
+      "p": 0.25,
+      "selection": "all",
+      "truth": "compiler_shared",
+      "retention": 1.0000000000000002,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 14.34841902810056,
+      "kl_to_independent_compiler": 3.975839799551456,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 1.3333739380262433
+    },
+    {
+      "n": 20,
+      "p": 0.25,
+      "selection": "all",
+      "truth": "common_milieu",
+      "retention": 1,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 3.2062309093387427,
+      "kl_to_independent_compiler": 5.45448901762445,
+      "kl_to_shared_compiler": 1.4786492180729935,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 20,
+      "p": 0.25,
+      "selection": "variable",
+      "truth": "fork",
+      "retention": 0.9086180283913291,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 6.46467314279529,
+      "kl_to_shared_compiler": 2.461638132982604,
+      "kl_to_common_milieu": 0.2547992511444836
+    },
+    {
+      "n": 20,
+      "p": 0.25,
+      "selection": "variable",
+      "truth": "compiler_independent",
+      "retention": 0.9971459092541409,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 12.63265875876373,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 2.479054020921127,
+      "kl_to_common_milieu": 4.225455783019203
+    },
+    {
+      "n": 20,
+      "p": 0.25,
+      "selection": "variable",
+      "truth": "compiler_shared",
+      "retention": 0.917756225544351,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 15.633422286629472,
+      "kl_to_independent_compiler": 4.013113766723929,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 1.4526378169754055
+    },
+    {
+      "n": 20,
+      "p": 0.25,
+      "selection": "variable",
+      "truth": "common_milieu",
+      "retention": 0.9223253241313222,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 3.474391269579665,
+      "kl_to_independent_compiler": 5.621033524977951,
+      "kl_to_shared_compiler": 1.6029552733734407,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 20,
+      "p": 0.25,
+      "selection": "shared",
+      "truth": "fork",
+      "retention": 0.7061897513974076,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 6.758523175938493,
+      "kl_to_shared_compiler": 2.52697116357087,
+      "kl_to_common_milieu": 0.2936280735217448
+    },
+    {
+      "n": 20,
+      "p": 0.25,
+      "selection": "shared",
+      "truth": "compiler_independent",
+      "retention": 0.9947146467684433,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 12.30975014642793,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 2.45075239309128,
+      "kl_to_common_milieu": 3.9303782023419376
+    },
+    {
+      "n": 20,
+      "p": 0.25,
+      "selection": "shared",
+      "truth": "compiler_shared",
+      "retention": 0.8885547332425822,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 15.598959939705598,
+      "kl_to_independent_compiler": 4.065711320559191,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 1.2987930125952256
+    },
+    {
+      "n": 20,
+      "p": 0.25,
+      "selection": "shared",
+      "truth": "common_milieu",
+      "retention": 0.7365839149840308,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 3.8043186979370183,
+      "kl_to_independent_compiler": 5.75214272241997,
+      "kl_to_shared_compiler": 1.5539334897886383,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 20,
+      "p": 0.25,
+      "selection": "hub",
+      "truth": "fork",
+      "retention": 0.25,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 12.860334520377174,
+      "kl_to_shared_compiler": 1.8715956800000326,
+      "kl_to_common_milieu": 0.6102440701252098
+    },
+    {
+      "n": 20,
+      "p": 0.25,
+      "selection": "hub",
+      "truth": "compiler_independent",
+      "retention": 0.8974630304488529,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 12.365060192150379,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 2.4806136311239944,
+      "kl_to_common_milieu": 3.3846060540893124
+    },
+    {
+      "n": 20,
+      "p": 0.25,
+      "selection": "hub",
+      "truth": "compiler_shared",
+      "retention": 0.827054007238685,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 15.149864447019377,
+      "kl_to_independent_compiler": 4.016993634029423,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.5202368673682397
+    },
+    {
+      "n": 20,
+      "p": 0.25,
+      "selection": "hub",
+      "truth": "common_milieu",
+      "retention": 0.32499999999999973,
+      "naive_correct": 0,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 7.004832916528947,
+      "kl_to_independent_compiler": 8.337250833428783,
+      "kl_to_shared_compiler": 0.5308326415296365,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 20,
+      "p": 0.25,
+      "selection": "unusual",
+      "truth": "fork",
+      "retention": 0.4681801821183585,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 4.60700530153593,
+      "kl_to_shared_compiler": 3.712663438305626,
+      "kl_to_common_milieu": 0.3298272516767363
+    },
+    {
+      "n": 20,
+      "p": 0.25,
+      "selection": "unusual",
+      "truth": "compiler_independent",
+      "retention": 0.9910731801128349,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 11.780261953713286,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 2.031693265583118,
+      "kl_to_common_milieu": 3.4077370729103427
+    },
+    {
+      "n": 20,
+      "p": 0.25,
+      "selection": "unusual",
+      "truth": "compiler_shared",
+      "retention": 0.6521789638719431,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 20.36069420088496,
+      "kl_to_independent_compiler": 1.7302355939965284,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 1.7506315150111347
+    },
+    {
+      "n": 20,
+      "p": 0.25,
+      "selection": "unusual",
+      "truth": "common_milieu",
+      "retention": 0.5010256312079047,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 3.8533922764248403,
+      "kl_to_independent_compiler": 3.3465863679916152,
+      "kl_to_shared_compiler": 2.2615409135488123,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 20,
+      "p": 0.65,
+      "selection": "all",
+      "truth": "fork",
+      "retention": 1,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 5.447000671636011,
+      "kl_to_shared_compiler": 1.1231461751097438,
+      "kl_to_common_milieu": 0.233134784159173
+    },
+    {
+      "n": 20,
+      "p": 0.65,
+      "selection": "all",
+      "truth": "compiler_independent",
+      "retention": 1.0000000000000002,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 4.141949730240389,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 2.8286946618798217,
+      "kl_to_common_milieu": 3.018951122762416
+    },
+    {
+      "n": 20,
+      "p": 0.65,
+      "selection": "all",
+      "truth": "compiler_shared",
+      "retention": 0.9999999999999998,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 7.417152208541834,
+      "kl_to_independent_compiler": 4.323854496526268,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.6297566871478456
+    },
+    {
+      "n": 20,
+      "p": 0.65,
+      "selection": "all",
+      "truth": "common_milieu",
+      "retention": 1,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 3.54059971218889,
+      "kl_to_independent_compiler": 5.022670323075027,
+      "kl_to_shared_compiler": 0.6988158265487588,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 20,
+      "p": 0.65,
+      "selection": "variable",
+      "truth": "fork",
+      "retention": 0.9569295211623663,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 5.082193079297694,
+      "kl_to_shared_compiler": 1.1733352550459895,
+      "kl_to_common_milieu": 0.2427823164090532
+    },
+    {
+      "n": 20,
+      "p": 0.65,
+      "selection": "variable",
+      "truth": "compiler_independent",
+      "retention": 0.9999981515886012,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 4.07846942303664,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 2.771690508626257,
+      "kl_to_common_milieu": 2.965175721799794
+    },
+    {
+      "n": 20,
+      "p": 0.65,
+      "selection": "variable",
+      "truth": "compiler_shared",
+      "retention": 0.9612365690257316,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 7.7159118675946985,
+      "kl_to_independent_compiler": 3.957964420735166,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.6550557837771185
+    },
+    {
+      "n": 20,
+      "p": 0.65,
+      "selection": "variable",
+      "truth": "common_milieu",
+      "retention": 0.9633900929846118,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 3.674349011135346,
+      "kl_to_independent_compiler": 4.707629778579221,
+      "kl_to_shared_compiler": 0.7252767156948923,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 20,
+      "p": 0.65,
+      "selection": "shared",
+      "truth": "fork",
+      "retention": 0.8628885506335272,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 4.1313403070623,
+      "kl_to_shared_compiler": 1.0657838935805368,
+      "kl_to_common_milieu": 0.2564452328971806
+    },
+    {
+      "n": 20,
+      "p": 0.65,
+      "selection": "shared",
+      "truth": "compiler_independent",
+      "retention": 0.9999958598162707,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 3.9292774434271385,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 2.751712559954653,
+      "kl_to_common_milieu": 2.829799083632343
+    },
+    {
+      "n": 20,
+      "p": 0.65,
+      "selection": "shared",
+      "truth": "compiler_shared",
+      "retention": 0.9479922087411596,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 7.6042729689867405,
+      "kl_to_independent_compiler": 3.853154415097115,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.5822176486014035
+    },
+    {
+      "n": 20,
+      "p": 0.65,
+      "selection": "shared",
+      "truth": "common_milieu",
+      "retention": 0.8770724935104451,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 3.840202132620183,
+      "kl_to_independent_compiler": 3.832581354049859,
+      "kl_to_shared_compiler": 0.6251444675071239,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 20,
+      "p": 0.65,
+      "selection": "hub",
+      "truth": "fork",
+      "retention": 0.6499999999999999,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 2.61081412425269,
+      "kl_to_shared_compiler": 0.5631045131530582,
+      "kl_to_common_milieu": 0.12985832874490852
+    },
+    {
+      "n": 20,
+      "p": 0.65,
+      "selection": "hub",
+      "truth": "compiler_independent",
+      "retention": 0.8999988663121065,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 2.7656228348988647,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 2.7730917253490355,
+      "kl_to_common_milieu": 2.571644704272707
+    },
+    {
+      "n": 20,
+      "p": 0.65,
+      "selection": "hub",
+      "truth": "compiler_shared",
+      "retention": 0.865958536696509,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 6.221653748475883,
+      "kl_to_independent_compiler": 3.964746508789607,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.35991362686346456
+    },
+    {
+      "n": 20,
+      "p": 0.65,
+      "selection": "hub",
+      "truth": "common_milieu",
+      "retention": 0.6050000000000001,
+      "naive_correct": 0,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 1.5648900102102643,
+      "kl_to_independent_compiler": 2.876142030238388,
+      "kl_to_shared_compiler": 0.2503075956960342,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 20,
+      "p": 0.65,
+      "selection": "unusual",
+      "truth": "fork",
+      "retention": 0.24406376354668763,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 9.07631577897603,
+      "kl_to_shared_compiler": 3.352977209421108,
+      "kl_to_common_milieu": 0.34568640232631664
+    },
+    {
+      "n": 20,
+      "p": 0.65,
+      "selection": "unusual",
+      "truth": "compiler_independent",
+      "retention": 0.6382681010052763,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 4.1737276033785875,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 3.2632361203808657,
+      "kl_to_common_milieu": 3.2045999836055463
+    },
+    {
+      "n": 20,
+      "p": 0.65,
+      "selection": "unusual",
+      "truth": "compiler_shared",
+      "retention": 0.3334162384406788,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 16.727898255694086,
+      "kl_to_independent_compiler": 7.419175866053987,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 1.604329943028419
+    },
+    {
+      "n": 20,
+      "p": 0.65,
+      "selection": "unusual",
+      "truth": "common_milieu",
+      "retention": 0.2646212049019535,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 3.3581285866755803,
+      "kl_to_independent_compiler": 7.943755872271924,
+      "kl_to_shared_compiler": 2.006402575456915,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 20,
+      "p": 0.9,
+      "selection": "all",
+      "truth": "fork",
+      "retention": 0.9999999999999999,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 2.013897524180455,
+      "kl_to_shared_compiler": 0.42826875573222584,
+      "kl_to_common_milieu": 0.23362271984820582
+    },
+    {
+      "n": 20,
+      "p": 0.9,
+      "selection": "all",
+      "truth": "compiler_independent",
+      "retention": 1,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 2.691266374312997,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.38180520421871683,
+      "kl_to_common_milieu": 0.40116258395498877
+    },
+    {
+      "n": 20,
+      "p": 0.9,
+      "selection": "all",
+      "truth": "compiler_shared",
+      "retention": 1,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 3.9994151811298297,
+      "kl_to_independent_compiler": 1.585628768448229,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.19065956723184535
+    },
+    {
+      "n": 20,
+      "p": 0.9,
+      "selection": "all",
+      "truth": "common_milieu",
+      "retention": 1,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 4.137875140815928,
+      "kl_to_independent_compiler": 1.7975339266381747,
+      "kl_to_shared_compiler": 0.2119051581899447,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 20,
+      "p": 0.9,
+      "selection": "variable",
+      "truth": "fork",
+      "retention": 0.9871242041442646,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 1.7702268197706799,
+      "kl_to_shared_compiler": 0.43375288274860124,
+      "kl_to_common_milieu": 0.23643169405011785
+    },
+    {
+      "n": 20,
+      "p": 0.9,
+      "selection": "variable",
+      "truth": "compiler_independent",
+      "retention": 0.9998803682773049,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 2.6733738921911847,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.3654988059269476,
+      "kl_to_common_milieu": 0.3857880111433064
+    },
+    {
+      "n": 20,
+      "p": 0.9,
+      "selection": "variable",
+      "truth": "compiler_shared",
+      "retention": 0.9884117837015952,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 4.046206142168686,
+      "kl_to_independent_compiler": 1.363365371518604,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.19286745769417268
+    },
+    {
+      "n": 20,
+      "p": 0.9,
+      "selection": "variable",
+      "truth": "common_milieu",
+      "retention": 0.9890555735179176,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 4.183437451065056,
+      "kl_to_independent_compiler": 1.5910079471928504,
+      "kl_to_shared_compiler": 0.21422311360051657,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 20,
+      "p": 0.9,
+      "selection": "shared",
+      "truth": "fork",
+      "retention": 0.9608253001561021,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 1.2282952928860247,
+      "kl_to_shared_compiler": 0.3864544283914258,
+      "kl_to_common_milieu": 0.2396605508671304
+    },
+    {
+      "n": 20,
+      "p": 0.9,
+      "selection": "shared",
+      "truth": "compiler_independent",
+      "retention": 0.9999999939103635,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 2.6336125791078513,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.36020692926881,
+      "kl_to_common_milieu": 0.34958095835466346
+    },
+    {
+      "n": 20,
+      "p": 0.9,
+      "selection": "shared",
+      "truth": "compiler_shared",
+      "retention": 0.9851406309277712,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 4.003374777543185,
+      "kl_to_independent_compiler": 1.2934340637105288,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.1718252448805786
+    },
+    {
+      "n": 20,
+      "p": 0.9,
+      "selection": "shared",
+      "truth": "common_milieu",
+      "retention": 0.9648778550894537,
+      "naive_correct": 199,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        1,
+        199
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 4.241767300623314,
+      "kl_to_independent_compiler": 1.0945837340650721,
+      "kl_to_shared_compiler": 0.17589673728261787,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 20,
+      "p": 0.9,
+      "selection": "hub",
+      "truth": "fork",
+      "retention": 0.9,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 0.23175580062305348,
+      "kl_to_shared_compiler": 0.13512795166330901,
+      "kl_to_common_milieu": 0.027558816953357223
+    },
+    {
+      "n": 20,
+      "p": 0.9,
+      "selection": "hub",
+      "truth": "compiler_independent",
+      "retention": 0.8999999989306005,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 0.23902510038431543,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.36612944114425333,
+      "kl_to_common_milieu": 0.26309511881018993
+    },
+    {
+      "n": 20,
+      "p": 0.9,
+      "selection": "hub",
+      "truth": "compiler_shared",
+      "retention": 0.8902738676076497,
+      "naive_correct": 200,
+      "adjusted_correct": 199,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        199,
+        1
+      ],
+      "kl_to_fork": 1.5459161569651039,
+      "kl_to_independent_compiler": 1.3660809803177665,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.11207356915727748
+    },
+    {
+      "n": 20,
+      "p": 0.9,
+      "selection": "hub",
+      "truth": "common_milieu",
+      "retention": 0.78,
+      "naive_correct": 0,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        18,
+        0,
+        182,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 0.30453165155876605,
+      "kl_to_independent_compiler": 0.45316398686494874,
+      "kl_to_shared_compiler": 0.06717523204283803,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 20,
+      "p": 0.9,
+      "selection": "unusual",
+      "truth": "fork",
+      "retention": 0.10399100193939335,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 8.74982551220045,
+      "kl_to_shared_compiler": 2.352897451841494,
+      "kl_to_common_milieu": 0.3947913472587242
+    },
+    {
+      "n": 20,
+      "p": 0.9,
+      "selection": "unusual",
+      "truth": "compiler_independent",
+      "retention": 0.15498550729814542,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 3.1723449171789655,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 1.442691141728019,
+      "kl_to_common_milieu": 1.2337120411190716
+    },
+    {
+      "n": 20,
+      "p": 0.9,
+      "selection": "unusual",
+      "truth": "compiler_shared",
+      "retention": 0.13418953504613867,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 11.320526477278575,
+      "kl_to_independent_compiler": 8.419973272851404,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 1.156152028995596
+    },
+    {
+      "n": 20,
+      "p": 0.9,
+      "selection": "unusual",
+      "truth": "common_milieu",
+      "retention": 0.11686843846073385,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 3.3152535311318396,
+      "kl_to_independent_compiler": 7.613832365265148,
+      "kl_to_shared_compiler": 1.3188201821792795,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 50,
+      "p": 0.25,
+      "selection": "all",
+      "truth": "fork",
+      "retention": 1.0000000000000002,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 13.666351132381452,
+      "kl_to_shared_compiler": 2.517192689649237,
+      "kl_to_common_milieu": 0.23446470632303573
+    },
+    {
+      "n": 50,
+      "p": 0.25,
+      "selection": "all",
+      "truth": "compiler_independent",
+      "retention": 0.9999999999999999,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 29.942524027831926,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 6.879043487291879,
+      "kl_to_common_milieu": 8.812919627239221
+    },
+    {
+      "n": 50,
+      "p": 0.25,
+      "selection": "all",
+      "truth": "compiler_shared",
+      "retention": 0.9999999999999999,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 40.84176175509969,
+      "kl_to_independent_compiler": 11.14915844273223,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 1.509480930057159
+    },
+    {
+      "n": 50,
+      "p": 0.25,
+      "selection": "all",
+      "truth": "common_milieu",
+      "retention": 1.0000000000000002,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 8.746880279116041,
+      "kl_to_independent_compiler": 12.82244324724517,
+      "kl_to_shared_compiler": 1.6732848045129571,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 50,
+      "p": 0.25,
+      "selection": "variable",
+      "truth": "fork",
+      "retention": 0.9961346640983475,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 13.674955036093223,
+      "kl_to_shared_compiler": 2.5269301222858185,
+      "kl_to_common_milieu": 0.23530418085820176
+    },
+    {
+      "n": 50,
+      "p": 0.25,
+      "selection": "variable",
+      "truth": "compiler_independent",
+      "retention": 0.9999994903105093,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 29.936959287472725,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 6.874026619616106,
+      "kl_to_common_milieu": 8.808183474491605
+    },
+    {
+      "n": 50,
+      "p": 0.25,
+      "selection": "variable",
+      "truth": "compiler_shared",
+      "retention": 0.9965211976885125,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 40.984309094752916,
+      "kl_to_independent_compiler": 11.148643103821778,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 1.5147423476966058
+    },
+    {
+      "n": 50,
+      "p": 0.25,
+      "selection": "variable",
+      "truth": "common_milieu",
+      "retention": 0.9967144644835955,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 8.775646603099583,
+      "kl_to_independent_compiler": 12.827744636580515,
+      "kl_to_shared_compiler": 1.6787926175557275,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 50,
+      "p": 0.25,
+      "selection": "shared",
+      "truth": "fork",
+      "retention": 0.9746606052306762,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 13.688674542404465,
+      "kl_to_shared_compiler": 2.5371698316644418,
+      "kl_to_common_milieu": 0.2392247250791654
+    },
+    {
+      "n": 50,
+      "p": 0.25,
+      "selection": "shared",
+      "truth": "compiler_independent",
+      "retention": 0.9999984898089161,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 29.905559826192473,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 6.870373062757568,
+      "kl_to_common_milieu": 8.780687630746318
+    },
+    {
+      "n": 50,
+      "p": 0.25,
+      "selection": "shared",
+      "truth": "compiler_shared",
+      "retention": 0.9939872622581265,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 41.03805741208285,
+      "kl_to_independent_compiler": 11.151678033274615,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 1.5016535613748712
+    },
+    {
+      "n": 50,
+      "p": 0.25,
+      "selection": "shared",
+      "truth": "common_milieu",
+      "retention": 0.9778817147352514,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 8.898822133936442,
+      "kl_to_independent_compiler": 12.828533818342358,
+      "kl_to_shared_compiler": 1.6769997447477416,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 50,
+      "p": 0.25,
+      "selection": "hub",
+      "truth": "fork",
+      "retention": 0.24999999999999978,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 32.161016801399434,
+      "kl_to_shared_compiler": 1.9950316682820368,
+      "kl_to_common_milieu": 0.6129756141485161
+    },
+    {
+      "n": 50,
+      "p": 0.25,
+      "selection": "hub",
+      "truth": "compiler_independent",
+      "retention": 0.8999995469426748,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 31.004451080244753,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 6.874088668977038,
+      "kl_to_common_milieu": 7.893661744418617
+    },
+    {
+      "n": 50,
+      "p": 0.25,
+      "selection": "hub",
+      "truth": "compiler_shared",
+      "retention": 0.8969077348756078,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 42.030766336220914,
+      "kl_to_independent_compiler": 11.148649834351405,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.4912938874260624
+    },
+    {
+      "n": 50,
+      "p": 0.25,
+      "selection": "hub",
+      "truth": "common_milieu",
+      "retention": 0.3249999999999995,
+      "naive_correct": 0,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 18.899370873365157,
+      "kl_to_independent_compiler": 21.912741704471518,
+      "kl_to_shared_compiler": 0.5214621086927508,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 50,
+      "p": 0.25,
+      "selection": "unusual",
+      "truth": "fork",
+      "retention": 0.7252529921929143,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 8.36102670389574,
+      "kl_to_shared_compiler": 3.3574349829228716,
+      "kl_to_common_milieu": 0.24109715199404724
+    },
+    {
+      "n": 50,
+      "p": 0.25,
+      "selection": "unusual",
+      "truth": "compiler_independent",
+      "retention": 0.9999631763791804,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 29.480432797770607,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 6.454236224750528,
+      "kl_to_common_milieu": 8.356719018516358
+    },
+    {
+      "n": 50,
+      "p": 0.25,
+      "selection": "unusual",
+      "truth": "compiler_shared",
+      "retention": 0.7446602147631686,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 52.4931935068267,
+      "kl_to_independent_compiler": 5.174230297597963,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 1.9991017261171458
+    },
+    {
+      "n": 50,
+      "p": 0.25,
+      "selection": "unusual",
+      "truth": "common_milieu",
+      "retention": 0.728594950011782,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 8.408347560394533,
+      "kl_to_independent_compiler": 7.277374885082944,
+      "kl_to_shared_compiler": 2.244669647593477,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 50,
+      "p": 0.65,
+      "selection": "all",
+      "truth": "fork",
+      "retention": 0.9999999999999999,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 13.457885785096412,
+      "kl_to_shared_compiler": 1.2557572944070128,
+      "kl_to_common_milieu": 0.23446461718723172
+    },
+    {
+      "n": 50,
+      "p": 0.65,
+      "selection": "all",
+      "truth": "compiler_independent",
+      "retention": 1,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 9.992259742894209,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 7.347924926061952,
+      "kl_to_common_milieu": 7.413029927770817
+    },
+    {
+      "n": 50,
+      "p": 0.65,
+      "selection": "all",
+      "truth": "compiler_shared",
+      "retention": 1.0000000000000002,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 22.081317439731702,
+      "kl_to_independent_compiler": 12.202128490689391,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.7128078801961462
+    },
+    {
+      "n": 50,
+      "p": 0.65,
+      "selection": "all",
+      "truth": "common_milieu",
+      "retention": 1,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 9.69998387579505,
+      "kl_to_independent_compiler": 12.992408608494692,
+      "kl_to_shared_compiler": 0.7902801178052808,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 50,
+      "p": 0.65,
+      "selection": "variable",
+      "truth": "fork",
+      "retention": 0.9981961669874152,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 13.413233525836638,
+      "kl_to_shared_compiler": 1.2580125653880354,
+      "kl_to_common_milieu": 0.23485562559803178
+    },
+    {
+      "n": 50,
+      "p": 0.65,
+      "selection": "variable",
+      "truth": "compiler_independent",
+      "retention": 0.9999999999999976,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 9.989655011995774,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 7.3455808799786855,
+      "kl_to_common_milieu": 7.410816206433305
+    },
+    {
+      "n": 50,
+      "p": 0.65,
+      "selection": "variable",
+      "truth": "compiler_shared",
+      "retention": 0.9983765502886738,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 22.11721012589762,
+      "kl_to_independent_compiler": 12.160154126828553,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.7139632035527712
+    },
+    {
+      "n": 50,
+      "p": 0.65,
+      "selection": "variable",
+      "truth": "common_milieu",
+      "retention": 0.9984667419393027,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 9.714848331004745,
+      "kl_to_independent_compiler": 12.954110028653462,
+      "kl_to_shared_compiler": 0.791489987055429,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 50,
+      "p": 0.65,
+      "selection": "shared",
+      "truth": "fork",
+      "retention": 0.9881749491076489,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 13.161525504374536,
+      "kl_to_shared_compiler": 1.2499265485509363,
+      "kl_to_common_milieu": 0.23665752993225037
+    },
+    {
+      "n": 50,
+      "p": 0.65,
+      "selection": "shared",
+      "truth": "compiler_independent",
+      "retention": 0.9999999999999861,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 9.975098130977477,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 7.343871114116775,
+      "kl_to_common_milieu": 7.398061236215201
+    },
+    {
+      "n": 50,
+      "p": 0.65,
+      "selection": "shared",
+      "truth": "compiler_shared",
+      "retention": 0.9971940557204592,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 22.120356021381774,
+      "kl_to_independent_compiler": 12.132619575888361,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.7069730158920391
+    },
+    {
+      "n": 50,
+      "p": 0.65,
+      "selection": "shared",
+      "truth": "common_milieu",
+      "retention": 0.9896781335431171,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 9.780664760695132,
+      "kl_to_independent_compiler": 12.731547106656171,
+      "kl_to_shared_compiler": 0.7828316309846396,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 50,
+      "p": 0.65,
+      "selection": "hub",
+      "truth": "fork",
+      "retention": 0.6499999999999996,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 6.527039853596879,
+      "kl_to_shared_compiler": 0.6191720344815753,
+      "kl_to_common_milieu": 0.13096013687169827
+    },
+    {
+      "n": 50,
+      "p": 0.65,
+      "selection": "hub",
+      "truth": "compiler_independent",
+      "retention": 0.8999999999999981,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 6.914093297926774,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 7.345609857066013,
+      "kl_to_common_milieu": 6.922747895870893
+    },
+    {
+      "n": 50,
+      "p": 0.65,
+      "selection": "hub",
+      "truth": "compiler_shared",
+      "retention": 0.8985569429419504,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 19.023762730732564,
+      "kl_to_independent_compiler": 12.160673304072096,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.38441316033692974
+    },
+    {
+      "n": 50,
+      "p": 0.65,
+      "selection": "hub",
+      "truth": "common_milieu",
+      "retention": 0.6049999999999998,
+      "naive_correct": 0,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 4.545527921235165,
+      "kl_to_independent_compiler": 7.741473103786953,
+      "kl_to_shared_compiler": 0.27247080353855746,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 50,
+      "p": 0.65,
+      "selection": "unusual",
+      "truth": "fork",
+      "retention": 0.33971515520948403,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 27.48247838826407,
+      "kl_to_shared_compiler": 3.346220449857718,
+      "kl_to_common_milieu": 0.24216086180548427
+    },
+    {
+      "n": 50,
+      "p": 0.65,
+      "selection": "unusual",
+      "truth": "compiler_independent",
+      "retention": 0.6218064400030876,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 11.426376826791412,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 9.17189207696216,
+      "kl_to_common_milieu": 9.226142494568107
+    },
+    {
+      "n": 50,
+      "p": 0.65,
+      "selection": "unusual",
+      "truth": "compiler_shared",
+      "retention": 0.3489437322337238,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 50.076243299560794,
+      "kl_to_independent_compiler": 24.455988686444954,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 1.9910091381044244
+    },
+    {
+      "n": 50,
+      "p": 0.65,
+      "selection": "unusual",
+      "truth": "common_milieu",
+      "retention": 0.3415325452621372,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 8.03025613753095,
+      "kl_to_independent_compiler": 26.4018760968796,
+      "kl_to_shared_compiler": 2.234821692985147,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 50,
+      "p": 0.9,
+      "selection": "all",
+      "truth": "fork",
+      "retention": 1,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 5.129457321358893,
+      "kl_to_shared_compiler": 0.4673608640712016,
+      "kl_to_common_milieu": 0.2344648412053588
+    },
+    {
+      "n": 50,
+      "p": 0.9,
+      "selection": "all",
+      "truth": "compiler_independent",
+      "retention": 1.0000000000000002,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 6.728166012055618,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.7495062066691768,
+      "kl_to_common_milieu": 0.7652479016227351
+    },
+    {
+      "n": 50,
+      "p": 0.9,
+      "selection": "all",
+      "truth": "compiler_shared",
+      "retention": 0.9999999999999997,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 11.358895274050825,
+      "kl_to_independent_compiler": 4.66209645728769,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.21488750853128188
+    },
+    {
+      "n": 50,
+      "p": 0.9,
+      "selection": "all",
+      "truth": "common_milieu",
+      "retention": 0.9999999999999999,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 10.685052428094338,
+      "kl_to_independent_compiler": 4.900498850285377,
+      "kl_to_shared_compiler": 0.23840239299769003,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 50,
+      "p": 0.9,
+      "selection": "variable",
+      "truth": "fork",
+      "retention": 0.9994846062930828,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 5.100398400884996,
+      "kl_to_shared_compiler": 0.46759787331214625,
+      "kl_to_common_milieu": 0.23457642758220032
+    },
+    {
+      "n": 50,
+      "p": 0.9,
+      "selection": "variable",
+      "truth": "compiler_independent",
+      "retention": 0.9999999998166669,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 6.727422267115735,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.7488368526239857,
+      "kl_to_common_milieu": 0.764615742136184
+    },
+    {
+      "n": 50,
+      "p": 0.9,
+      "selection": "variable",
+      "truth": "compiler_shared",
+      "retention": 0.9995361456637741,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 11.364162739997779,
+      "kl_to_independent_compiler": 4.635798446676094,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.21498615768018048
+    },
+    {
+      "n": 50,
+      "p": 0.9,
+      "selection": "variable",
+      "truth": "common_milieu",
+      "retention": 0.9995619153491202,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 10.689726611168426,
+      "kl_to_independent_compiler": 4.87580311616308,
+      "kl_to_shared_compiler": 0.23850582586930513,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 50,
+      "p": 0.9,
+      "selection": "shared",
+      "truth": "fork",
+      "retention": 0.996621414030757,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 4.940790388503286,
+      "kl_to_shared_compiler": 0.46304846655666565,
+      "kl_to_common_milieu": 0.23508641688497664
+    },
+    {
+      "n": 50,
+      "p": 0.9,
+      "selection": "shared",
+      "truth": "compiler_independent",
+      "retention": 1.0000000000000002,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 6.723283490170302,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.7483491365402479,
+      "kl_to_common_milieu": 0.7609869568152027
+    },
+    {
+      "n": 50,
+      "p": 0.9,
+      "selection": "shared",
+      "truth": "compiler_shared",
+      "retention": 0.9991983016344165,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 11.361553295323741,
+      "kl_to_independent_compiler": 4.617773749512184,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.21283265320633454
+    },
+    {
+      "n": 50,
+      "p": 0.9,
+      "selection": "shared",
+      "truth": "common_milieu",
+      "retention": 0.9970508952980334,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 10.71102418923959,
+      "kl_to_independent_compiler": 4.735796854923245,
+      "kl_to_shared_compiler": 0.2346660292710181,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 50,
+      "p": 0.9,
+      "selection": "hub",
+      "truth": "fork",
+      "retention": 0.9,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 0.5793895055669167,
+      "kl_to_shared_compiler": 0.15134143911300083,
+      "kl_to_common_milieu": 0.028014134646112757
+    },
+    {
+      "n": 50,
+      "p": 0.9,
+      "selection": "hub",
+      "truth": "compiler_independent",
+      "retention": 0.9000000000000001,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 0.5975627627693618,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 0.7488451373745262,
+      "kl_to_common_milieu": 0.6255488850058047
+    },
+    {
+      "n": 50,
+      "p": 0.9,
+      "selection": "hub",
+      "truth": "compiler_shared",
+      "retention": 0.8995876979834142,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 5.227750561150625,
+      "kl_to_independent_compiler": 4.63612326780408,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 0.12570809206334932
+    },
+    {
+      "n": 50,
+      "p": 0.9,
+      "selection": "hub",
+      "truth": "common_milieu",
+      "retention": 0.7799999999999999,
+      "naive_correct": 0,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        2,
+        0,
+        198,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 0.9645651858524172,
+      "kl_to_independent_compiler": 1.317931891371617,
+      "kl_to_shared_compiler": 0.07551662104684993,
+      "kl_to_common_milieu": 0
+    },
+    {
+      "n": 50,
+      "p": 0.9,
+      "selection": "unusual",
+      "truth": "fork",
+      "retention": 0.0987540070948399,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        200,
+        0,
+        0,
+        0
+      ],
+      "kl_to_fork": 0,
+      "kl_to_independent_compiler": 42.82850439181671,
+      "kl_to_shared_compiler": 3.294749599885183,
+      "kl_to_common_milieu": 0.24703608874012328
+    },
+    {
+      "n": 50,
+      "p": 0.9,
+      "selection": "unusual",
+      "truth": "compiler_independent",
+      "retention": 0.03197670925224459,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        200,
+        0,
+        0
+      ],
+      "kl_to_fork": 10.443006553781922,
+      "kl_to_independent_compiler": 0,
+      "kl_to_shared_compiler": 5.461964455166456,
+      "kl_to_common_milieu": 5.402833350603965
+    },
+    {
+      "n": 50,
+      "p": 0.9,
+      "selection": "unusual",
+      "truth": "compiler_shared",
+      "retention": 0.10162093065282056,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        200,
+        0
+      ],
+      "kl_to_fork": 47.244425413620114,
+      "kl_to_independent_compiler": 39.8529067807073,
+      "kl_to_shared_compiler": 0,
+      "kl_to_common_milieu": 1.9539466205175906
+    },
+    {
+      "n": 50,
+      "p": 0.9,
+      "selection": "unusual",
+      "truth": "common_milieu",
+      "retention": 0.09961854229360918,
+      "naive_correct": 200,
+      "adjusted_correct": 200,
+      "naive_abstain": 0,
+      "adjusted_abstain": 0,
+      "naive_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "adjusted_confusion": [
+        0,
+        0,
+        0,
+        200
+      ],
+      "kl_to_fork": 7.7148886510155625,
+      "kl_to_independent_compiler": 41.60582978259792,
+      "kl_to_shared_compiler": 2.189805057409404,
+      "kl_to_common_milieu": 0
+    }
+  ]
+}
