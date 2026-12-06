@@ -1,0 +1,13 @@
+query_id	first_candidate_or_ABSTAIN	second_candidate_or_dash	third_candidate_or_dash	confidence_0_to_100	brief_structural_reason
+Q001	C026	C002	C005	80	Beast made of still people, seven windows, a form at each window, one person held in its hands; C026 is a clinic window with a form, C002 a county window with questions on a screen, C005 a clerk at a window.
+Q002	C007	C003	C013	70	The keeper of the numbers is answered by the keeper of the list in C007 ("Who says he is anything?"); C003 gives the rule that a taken-out number is not given again; C013 is the great list where every thing is numbered.
+Q003	C003	C013	C007	85	Book in which every known thing has a number, and taken-out numbers are not re-given; C003 performs the same operation, C013 supplies the list of numbered things, C007 the keeper.
+Q004	C010	C014	-	20	A speaker who is taken down yet remains; C010 has a line that continues after its author is gone. Weak match.
+Q005	C005	C033	C029	80	A window where work is counted, a blank entered for work not paid, and a hand that shakes; C005 enters a zero in the space with an unsteady hand, C033 and C029 repeat the paid-or-not question at a window.
+Q006	C022	C020	C023	85	"It was bought for you" written inside covers and left in public places for whoever picks the book up; C022 performs that same leaving, C020 a found book claimed by its finder, C023 someone turning over what was left.
+Q007	C010	C027	C023	70	A pillar that lifts one leaf each morning, never shorter, doubted as a trick and watched without ending; C010 a line set to go out each morning, C027 doubt that it is a stunt, C023 the pile of sheets.
+Q008	C014	C037	-	25	A silence that issues a command to go on ("Proceed"); C014 "Do not stop at that page" and C037 "Go back tomorrow" are commands to continue after a pause.
+Q009	C034	C004	-	55	A voice that says "Write"; C034 is a man who writes lying down and sends his pages out, C004 a spoken "I will".
+Q010	C003	C013	-	85	A hand bearing a number taken out of the book, unwashed; C003 has a taken-out number copied onto the back of a hand and not washed. C013 supplies the book's numbering.
+Q011	C019	C031	C018	70	A speaker taken down and told to build elsewhere, with what was swept out "put somewhere"; C019 tells him to start a site of his own, C031 answers "It is put somewhere", C018 is a rule against outside links.
+Q012	C012	C019	C021	65	The seventh reads everything and is warned about a rule of what may be let stand; C012 is the board where poems are mended under "Be constructive", C019 the moderator's exile, C021 a poem's line being removed.

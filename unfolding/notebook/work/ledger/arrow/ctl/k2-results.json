@@ -1,0 +1,150 @@
+{
+ "M1-L": {
+  "readers": [
+   "M1-L-haiku-1",
+   "M1-L-haiku-2",
+   "M1-L-opus-1",
+   "M1-L-opus-2",
+   "M1-L-sonnet-1",
+   "M1-L-sonnet-2"
+  ],
+  "rows": [
+   37,
+   37,
+   37,
+   37,
+   37,
+   37
+  ],
+  "k1": {
+   "raw": 0.755,
+   "null": 0.1485,
+   "adj": 0.7122
+  },
+  "k3": {
+   "raw": 0.3766,
+   "null": 0.1042,
+   "adj": 0.304
+  }
+ },
+ "M1-V": {
+  "readers": [
+   "M1-V-haiku-1",
+   "M1-V-haiku-2",
+   "M1-V-opus-1",
+   "M1-V-opus-2",
+   "M1-V-sonnet-1",
+   "M1-V-sonnet-2"
+  ],
+  "rows": [
+   12,
+   12,
+   12,
+   12,
+   12,
+   12
+  ],
+  "k1": {
+   "raw": 0.5611,
+   "null": 0.0616,
+   "adj": 0.5323
+  },
+  "k3": {
+   "raw": 0.6056,
+   "null": 0.1163,
+   "adj": 0.5537
+  }
+ },
+ "M2-L": {
+  "readers": [
+   "M2-L-haiku-1",
+   "M2-L-haiku-2",
+   "M2-L-opus-1",
+   "M2-L-opus-2",
+   "M2-L-sonnet-1",
+   "M2-L-sonnet-2"
+  ],
+  "rows": [
+   32,
+   32,
+   32,
+   32,
+   32,
+   32
+  ],
+  "k1": {
+   "raw": 0.7896,
+   "null": 0.1183,
+   "adj": 0.7614
+  },
+  "k3": {
+   "raw": 0.4,
+   "null": 0.0951,
+   "adj": 0.337
+  }
+ },
+ "M2-V": {
+  "readers": [
+   "M2-V-haiku-1",
+   "M2-V-haiku-2",
+   "M2-V-opus-1",
+   "M2-V-opus-2",
+   "M2-V-sonnet-1",
+   "M2-V-sonnet-2"
+  ],
+  "rows": [
+   12,
+   12,
+   12,
+   12,
+   12,
+   12
+  ],
+  "k1": {
+   "raw": 0.7833,
+   "null": 0.089,
+   "adj": 0.7622
+  },
+  "k3": {
+   "raw": 0.5833,
+   "null": 0.1089,
+   "adj": 0.5324
+  }
+ },
+ "k1_derivative_advantage": {
+  "D": -0.0904,
+  "ci90": [
+   -0.2193,
+   0.041
+  ]
+ },
+ "k1_genre_term": {
+  "G": 0.0896,
+  "ci90": [
+   -0.0393,
+   0.2162
+  ]
+ },
+ "k1_per_pair": {
+  "M1 (vision derivative): V-L": -0.1799,
+  "M2 (life derivative): L-V": -0.0008
+ },
+ "k3_derivative_advantage": {
+  "D": 0.0271,
+  "ci90": [
+   -0.0441,
+   0.0986
+  ]
+ },
+ "k3_genre_term": {
+  "G": -0.2225,
+  "ci90": [
+   -0.2941,
+   -0.1493
+  ]
+ },
+ "k3_per_pair": {
+  "M1 (vision derivative): V-L": 0.2496,
+  "M2 (life derivative): L-V": -0.1955
+ }
+}

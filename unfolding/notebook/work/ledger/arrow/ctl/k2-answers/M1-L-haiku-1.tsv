@@ -1,0 +1,40 @@
+query_id	first_candidate_or_ABSTAIN	second_candidate_or_dash	third_candidate_or_dash	confidence_0_to_100	brief_structural_reason
+Q001	C010	C011	-	80	Watchers call the rising act a trick or stunt, and the body-vigil frame matches the standing pillar where a man had lain.
+Q002	C006	C007	-	90	Inscribed phrase "Bought for you" matches the "It was bought for you" line; the left-behind object is handed on to strangers.
+Q003	C004	C002	-	40	Dying speech by the one who is taken down and remains; the address to the reader resembles the spoken charge.
+Q004	C006	C009	-	35	A question about what to do with what was left matches the one who opens what was left for no one; weak.
+Q005	C010	C011	-	50	Morning pile of pages and a hand on the top sheet mirrors the top leaf lifting from the pillar each morning.
+Q006	C005	C012	-	90	Clerk-and-claimant exchange over work and a blank in the space for hours matches the window where work is counted and the nothing written in the space.
+Q007	C005	C001	-	70	Office letter demanding repayment, and a voice on hold asking about hiring, matches the window where work is counted and the sent-for-collection claim.
+Q008	C010	C005	-	60	Death in the front room in the morning matches the pillar standing where a man had lain, with each morning recurring.
+Q009	C012	C011	-	35	A desk-clerk confrontation over whether the thing is yours matches the first window that took down what was said.
+Q010	C012	C008	-	75	Moderator's order to go and build elsewhere matches the first window telling him to build elsewhere while keeping the road.
+Q011	C010	C011	-	45	Deleted line and every poem gone, reappearing and vanishing each morning, matches the pillar's lifting leaf and the unclosed empty places.
+Q012	C010	C007	-	40	A woman reading the top sheet from the pile behind the television matches the pillar of leaves and the hand that did not wash.
+Q013	C001	C002	-	45	Labour-as-making with a name taped on that is not his matches the beast of standing people with names written on it and a name to be added.
+Q014	C006	C007	-	30	Reclaimed book in the laundromat with a claim of ownership matches the picked-up left-behind object and the hand bearing a number.
+Q015	C005	C012	-	95	County office where work is counted, at a window, matches the window where work is counted.
+Q016	C005	C012	-	70	Work-search yes/no exchange at a counting window matches the window where work is counted and the sum of what was done.
+Q017	C005	C001	-	75	Question "Were you paid?" answered "No" matches the window line that what was done had not been bought.
+Q018	C006	C002	-	40	"Given them to no one" and "see who has them" matches the one who picks up what was left for no one; the road of the lonely is a weaker echo.
+Q019	C012	C001	-	45	Plant paper sent to the desk and the claim that the floor's output is theirs matches the first window taking down what was said.
+Q020	C005	C012	-	65	Terse "Then you did not work" at the counting window matches the window where work is counted and the unpaid nothing.
+Q021	C008	C005	-	30	A counter asking who made a thing from nothing, and refusing the unmarked, matches the keeper who asks who says he is anything; weak.
+Q022	C001	C008	-	75	A clinic form that must be a system-accepted date, with a window asking the form's question, matches the beast's windows where each sits with a form.
+Q023	C006	C007	-	55	"Is this what you left?" echoes what was left for no one and the one who picks it up.
+Q024	C012	C008	-	35	A posted rule ordering constructive speech matches the first window's order of building elsewhere; weak.
+Q025	C006	C007	-	40	Books sold in bags and "for my friends" matches the left-behind bags bought for you and the hand that kept a number.
+Q026	C005	C012	-	60	"Did you work this week?" "Every day." is a counting-window exchange matching the hand that wrote the nothing.
+Q027	C012	C010	-	40	Death, unpaid rent and a sale of the thing matches the first window that took down the speaker and then the one who said it.
+Q028	C010	C012	-	90	A line appearing each morning at its hour, set to go out one a day, matches the top leaf lifting each morning and the pillar not shortening.
+Q029	C012	C009	-	50	"Tell them where it is" matches what is put somewhere and will be shown where.
+Q030	C011	C008	-	85	Entry in the great list of every known thing given a number, with a blank left as "Leave it," matches the book of numbers and the unclosed empty places.
+Q031	C010	C001	-	35	Lying on a couch watching the window while pages build behind the television matches the pillar lying where a man had lain; weak.
+Q032	C007	C011	-	95	A number taken out of the list is not given again, and a hand bearing the copied number unwashed, matches the hand with the number and the book where numbers were taken out.
+Q033	C012	C008	-	60	A banned address with no return under another name matches the first window ordering him to build elsewhere.
+Q034	C012	C011	-	95	"It is not gone. It is put somewhere." matches "What you swept out is put somewhere."
+Q035	C008	C011	-	95	Keeper of the list asking who says he is anything, and refusing to hear those not in the book, matches the keeper of the numbers.
+Q036	C005	C012	-	60	A bare claim of work at the counting window matches the window where work is counted.
+Q037	C012	C008	-	25	A moderator's rule on outside links matches the first window's ordering of where one may build; weak.
+
+Recognition note: I do not recognize either text as a specific known work. Text 2 reads in the register of the seven-address prophetic letters in Revelation 2-3 (letters to a series of addressees, a beast, a book of numbers, a voice saying "write"), but I am matching by the structure given here, not by any identified source. Text 1 reads as a modern narrative about a writer and an unpaid archive, and I did not identify it. The mappings above are structural judgments; the weakest rows (Q003, Q004, Q009, Q021, Q024, Q031, Q037) are low confidence.

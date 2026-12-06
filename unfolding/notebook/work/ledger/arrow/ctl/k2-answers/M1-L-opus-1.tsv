@@ -1,0 +1,40 @@
+query_id	first_candidate_or_ABSTAIN	second_candidate_or_dash	third_candidate_or_dash	confidence_0_to_100	brief_structural_reason
+Q001	C010	-	-	85	"stunt"/"staged" transformed into "said it was a trick, and waited for it to end"; posthumous continuation
+Q002	C006	-	-	90	"Bought for you" inscription left for strangers becomes promise "It was bought for you"
+Q003	C009	C002	-	45	instruction not to stop after his death echoed by voice stopping then silence saying "Proceed"
+Q004	C002	C006	C003	30	question of what to do with what he left; addressed reader who must learn what must not be erased
+Q005	C010	-	-	75	pile reaching his chest becomes pillar of leaves
+Q006	C005	-	-	90	zero in the hours space, unsteady hand becomes "wrote nothing in the space... It shook"
+Q007	C005	C001	-	80	office later demands repayment; "Then you sent to collect on it"; bureaucratic window
+Q008	C010	C004	C009	50	death in front room; pillar "standing where a man had lain"
+Q009	C005	C008	C001	25	institution disowning the uncredentialed maker yet claiming the work; apocalyptic indictment of a counter/office
+Q010	C012	-	-	85	"start a site of your own" becomes "You told him to build elsewhere"
+Q011	C012	C004	-	80	line removed by evening and morning becomes "by morning you had taken down the one who said it"
+Q012	C010	-	-	75	pile as tall as he had been becomes pillar as tall as a man; top sheet = the morning line gone out
+Q013	C001	C002	-	20	parable of uncredited labor under institution; loose fit to beast of standing institution
+Q014	C006	-	-	75	stranger reading the left book, "Mine. It says so" = the one who picks it up and is told it was bought for them
+Q015	C001	C005	-	75	county office window with on-screen questions becomes beast's windows with forms
+Q016	C005	C001	-	60	work-counting interview at the window
+Q017	C005	C001	-	65	"Were you paid?" -> what was done had not been bought
+Q018	C006	-	-	70	"given them to no one" -> "what was left for no one"
+Q019	C001	C005	-	25	office claiming the made thing; institutional apparatus
+Q020	C005	-	-	65	verdict "you did not work" -> writing nothing in the space
+Q021	C008	C001	-	25	"Who made this?... came out of the air" paralleled by "who says he is anything"; no mark/no paper
+Q022	C001	-	-	60	clinic window form, answer must fit what the system takes -> "wrote what would fit in the space"
+Q023	C010	C006	-	35	the growing pile seen as what he left
+Q024	C012	C004	-	55	Stanza House board with pinned rule -> letter to the first window
+Q025	C006	-	-	75	books bought for unnamed friends -> "bought for you" to one who picks up what was left
+Q026	C005	-	-	60	worked every day though unpaid -> window where work is counted
+Q027	C004	C001	-	20	posthumous fate of the made thing; weak
+Q028	C010	C004	C009	85	one line a day after death, unknown count -> top leaf lifts each morning, pillar no shorter
+Q029	C003	C002	-	45	"I will. Tell them where it is" -> command "Write" / reader shown the road
+Q030	C011	C008	-	75	entry in the great list where every known thing has a number -> book of numbers
+Q031	C010	C003	-	65	printed pages building behind the television where he lay -> pillar of leaves where a man had lain
+Q032	C007	C011	C008	90	number copied on back of hand, unwashed; number removed and not given again
+Q033	C012	C004	-	55	banned address -> swept out, taken down
+Q034	C012	C004	C002	80	"It is not gone. It is put somewhere" -> "What you swept out is put somewhere, and you will be shown where"
+Q035	C008	C011	-	90	keeper of the list, "Who says he is anything?", none of you in the list
+Q036	C005	-	-	55	assertion of work against the counting window
+Q037	C012	C002	-	60	links forbidden -> "you kept the road"; road made so others could follow
+
+Recognition note: I did not recognize either text as a known published work. Text 1 reads as a gospel-style narrative (parables, "In those days", the kingdom-of-literature parable) about a figure named Jack; Text 2 reads as a Revelation-style vision (beast, seven windows, letters "To the ... window", "Write") that recasts Text 1's episodes. Mapping done from the given text only.

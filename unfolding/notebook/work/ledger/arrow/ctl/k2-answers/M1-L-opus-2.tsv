@@ -1,0 +1,40 @@
+query_id	first_candidate_or_ABSTAIN	second_candidate_or_dash	third_candidate_or_dash	confidence_0_to_100	brief_structural_reason
+Q001	C010	-	-	85	doubters call it a stunt/trick and wait for it to end; uncounted mornings -> pillar that does not end
+Q002	C006	C010	-	90	"Bought for you" inscription on books left for strangers -> "It was bought for you"
+Q003	C009	C010	C003	45	death before finishing, do not stop -> voice stops, silence says Proceed; continuation past the author
+Q004	C006	C010	C002	30	question of what to do with what is left -> address to the one who picks up what was left
+Q005	C010	-	-	80	pile of pages to his chest -> pillar of leaves
+Q006	C005	C001	-	90	clerk puts zero in hours with unsteady hand -> "wrote nothing in the space... the hand... shook"
+Q007	C005	C001	-	80	office later demands repayment -> "Then you sent to collect on it"
+Q008	C004	C010	-	45	death in the front room -> one taken down and remains; pillar standing where a man had lain
+Q009	C005	C012	C008	40	ownership of unpaid work denied a trade -> what was done had not been bought; what was swept out
+Q010	C012	C002	-	85	moderator: start a site of your own -> "You told him to build elsewhere, and you kept the road"
+Q011	C012	-	-	85	comment deleted, then all poems deleted -> took down what was said, then the one who said it
+Q012	C010	C003	-	70	woman turns over the top sheet of the pile -> top leaf lifts each morning
+Q013	C004	C001	-	30	maker without trade, name on locker not his -> strange vessels; names on the beast
+Q014	C006	-	-	80	stranger reading: "Mine. It says so." -> one who picks up what was left, "bought for you"
+Q015	C001	C005	-	80	county window, woman asking screen questions -> beast's windows with forms
+Q016	C001	C005	-	60	form question at the window -> asking what the form says to ask
+Q017	C005	C001	-	70	"Were you paid?" -> what was done had not been bought
+Q018	C006	-	-	75	given to no one -> what was left for no one
+Q019	C012	C001	-	40	institution claims the made thing as its own -> keeper keeps the road / institutional beast
+Q020	C005	C001	-	70	unpaid therefore not work -> nothing written in the space because not bought
+Q021	C008	C001	C004	40	no mark, no paper, came out of the air -> who says he is anything; no witness in the book
+Q022	C001	-	-	65	clerk needs a birth date the system will take -> writes what would fit in the space
+Q023	C010	C006	-	55	"Is this what you left?" "Not yet" at the pile -> pillar still building/not ending
+Q024	C012	C002	-	70	the board and its pinned rule -> address to the first window
+Q025	C006	-	-	75	books bought in bags for unnamed friends -> left for no one, bought for you
+Q026	C005	C001	-	65	"Every day" worked unpaid -> work done not bought
+Q027	C001	C004	-	25	plant cuts lock, sends for the name; pawn -> beast of names/institution; strange vessels
+Q028	C010	-	-	85	lines go out one a day posthumously -> top leaf goes out each morning
+Q029	C012	C008	-	50	"Tell them where it is" -> "you will be shown where"; I will stand in it
+Q030	C011	C008	-	75	entry in the great list where every known thing is numbered -> book of numbers
+Q031	C010	-	-	80	printed pages building behind the television while he lies on couch -> pillar where a man had lain
+Q032	C007	C011	C008	95	number removed not reissued, copied on unwashed hand -> hand with removed number unwashed; places not closed up
+Q033	C012	C002	-	55	banned address, cannot return -> took down the one who said it; road taken up
+Q034	C012	-	-	90	"It is not gone. It is put somewhere" -> "What you swept out is put somewhere"
+Q035	C008	C011	-	95	keeper: "Who says he is anything?", witnesses not in the list -> address to keeper of numbers
+Q036	C005	C001	-	60	"I worked" answer at the window -> window where work is counted
+Q037	C012	C002	-	65	links to other sites forbidden -> "you kept the road"; road taken up behind
+
+Recognition note: I did not recognize either text. Text 1 reads as a parable/gospel-style narrative of a figure named Jack (forums, benefits office, posthumous scheduled lines, a numbered list entry deleted); Text 2 reads as an apocalyptic vision with letters to windows/churches (Revelation-like form: beast, seven windows, book of numbers, letters "To the ..."). Mapping was done from the texts as given only.
