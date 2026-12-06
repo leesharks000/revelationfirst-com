@@ -1,8 +1,8 @@
 {
-  "version": "0.1.0",
+  "version": "0.2.0",
   "schema": "RF-RELATIONS-STATIC/1",
   "title": "The New Testament and Its Extended Literature — Total Relations Inventory",
-  "status": "initial static backend; no claim of exhaustive inventory or settled historical orientation",
+  "status": "static backend with materialized passage-address index; incomplete census; no settled historical orientation",
   "sourceCommit": "4f57b9b2f53619563759235db009862ed271a8b9",
   "repository": "leesharks000/revelationfirst-com",
   "corpusCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
@@ -20,7 +20,9 @@
     "ubsManifest": "/relations/external/ubs/manifest.json",
     "ubsGroups": "/relations/external/ubs/groups.jsonl",
     "ubsIndex": "/relations/external/ubs/book-index.json",
-    "queryModule": "/relations/api/v1/query.mjs"
+    "queryModule": "/relations/api/v1/query.mjs",
+    "passageIndex": "/relations/api/v1/passage-index.json",
+    "passageIndexBuilder": "/relations/api/v1/build-passage-index.mjs"
   },
   "sources": [
     {
@@ -213,7 +215,9 @@
     "originalWholeMapNodes": 432,
     "provisionalLabels": 779,
     "mappedLabels": 484,
-    "unmappedLabels": 295
+    "unmappedLabels": 295,
+    "passageIndexSourceRecords": 8275,
+    "passageIndexWorks": 139
   },
   "semantics": {
     "missing": "Unseen, unindexed, not tested and zero are distinct. No edge is not a negative verdict.",
