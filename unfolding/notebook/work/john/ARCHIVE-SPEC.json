@@ -1,0 +1,31 @@
+{
+ "id": "The Johannine Aperture working files",
+ "for": "The Johannine Aperture: How to Write the Gospel of John from Revelation (EA-REVFIRST-JOHN-01)",
+ "ruling": "the author, 6 December 2026, 14:41: \"big pass. then lets spxi treat and deposit\"; working files archived beside the record as for #1832 and EA-ARROW-01",
+ "groups": [
+  {
+   "name": "the John working tree",
+   "what": "the working file, the drafts, the construction ledger, the seals, the blind packets and keys, the readers' answers and scores, the instruments",
+   "attach": [
+    "unfolding/notebook/work/john/**"
+   ],
+   "exclude": [
+    "unfolding/notebook/work/john/**/__pycache__/**"
+   ]
+  }
+ ],
+ "reference": [
+  {
+   "name": "held with the relations hologram (#1832)",
+   "what": "the frame layer",
+   "paths": [
+    "unfolding/notebook/work/ledger/configs/rel02-named.json",
+    "unfolding/notebook/work/ledger/configs/rel02_named.py"
+   ]
+  }
+ ],
+ "never": [
+  "**/gth-lex.json",
+  "**/__pycache__/**"
+ ]
+}
