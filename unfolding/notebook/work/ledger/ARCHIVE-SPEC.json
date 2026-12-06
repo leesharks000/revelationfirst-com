@@ -3,20 +3,84 @@
  "for": "#1813, the relations hologram (EA-HK-REVFIRST-02)",
  "ruling": "the author, 6 December 2026, 10:22: \"associated working files. so working files related to the relations kernel there, working files related to the methods paper there\"",
  "groups": [
-  {"name": "the ledger", "what": "the Relations Ledger, the whole map, the received maps, every sealed relations instrument with its seal, script and results",
-   "attach": ["unfolding/notebook/RELATIONS-LEDGER.md", "unfolding/notebook/work/ledger/**"],
-   "exclude": ["unfolding/notebook/work/ledger/arrow/**", "unfolding/notebook/work/ledger/methods/**", "unfolding/notebook/work/ledger/DIRECTION-METHODS.md", "unfolding/notebook/work/ledger/ARCHIVE-SPEC.json"]},
-  {"name": "R1 inputs", "what": "the programme's rows that build_relations.py reads from the other notebooks",
-   "attach": ["unfolding/notebook/work/sources/rows.inventory.json", "unfolding/notebook/work/map/rev-matthew-ledger.json", "unfolding/notebook/work/dss/check.json", "unfolding/notebook/work/dss/check2.json", "unfolding/notebook/work/dss/rev/rev_check.json", "unfolding/notebook/work/thomas/composition.json", "unfolding/notebook/work/paul/ord.json", "unfolding/notebook/work/paul/anc.json", "unfolding/notebook/work/paul/ops_map.json", "unfolding/notebook/scripts/bm.py"]},
-  {"name": "R2 sources", "what": "the notebooks R2's statements quote, each with its line",
-   "attach": ["unfolding/notebook/UNFOLDING-MAP-current.md", "unfolding/notebook/work/paul/PAUL-WORKING.md", "unfolding/notebook/work/paul/OPS-MAP.md", "unfolding/notebook/work/paul/OUTLINE-PAUL.md"]},
-  {"name": "instrument inputs", "what": "the scroll words and the Greek-Hebrew bridge read by MAP-TS-01 to -03, with the scripts that made them; the scroll payload is the ETCBC Text-Fabric edition of the Abegg-Bowley-Cook transcriptions, CC BY-NC (seat EA-CORPORA-02/01)",
-   "attach": ["unfolding/notebook/work/dss/dss_words.pkl", "unfolding/notebook/work/dss/bridge.json", "unfolding/notebook/work/dss/tfload.py", "unfolding/notebook/work/dss/bridge.py"]}
+  {
+   "name": "the ledger",
+   "what": "the Relations Ledger, the whole map, the received maps, every sealed relations instrument with its seal, script and results",
+   "attach": [
+    "unfolding/notebook/RELATIONS-LEDGER.md",
+    "unfolding/notebook/work/ledger/**"
+   ],
+   "exclude": [
+    "unfolding/notebook/work/ledger/arrow/**",
+    "unfolding/notebook/work/ledger/methods/**",
+    "unfolding/notebook/work/ledger/DIRECTION-METHODS.md",
+    "unfolding/notebook/work/ledger/ARCHIVE-SPEC.json"
+   ]
+  },
+  {
+   "name": "R1 inputs",
+   "what": "the programme's rows that build_relations.py reads from the other notebooks",
+   "attach": [
+    "unfolding/notebook/work/sources/rows.inventory.json",
+    "unfolding/notebook/work/map/rev-matthew-ledger.json",
+    "unfolding/notebook/work/dss/check.json",
+    "unfolding/notebook/work/dss/check2.json",
+    "unfolding/notebook/work/dss/rev/rev_check.json",
+    "unfolding/notebook/work/thomas/composition.json",
+    "unfolding/notebook/work/paul/ord.json",
+    "unfolding/notebook/work/paul/anc.json",
+    "unfolding/notebook/work/paul/ops_map.json",
+    "unfolding/notebook/scripts/bm.py"
+   ]
+  },
+  {
+   "name": "R2 sources",
+   "what": "the notebooks R2's statements quote, each with its line",
+   "attach": [
+    "unfolding/notebook/UNFOLDING-MAP-current.md",
+    "unfolding/notebook/work/paul/PAUL-WORKING.md",
+    "unfolding/notebook/work/paul/OPS-MAP.md",
+    "unfolding/notebook/work/paul/OUTLINE-PAUL.md"
+   ]
+  },
+  {
+   "name": "instrument inputs",
+   "what": "the Greek-Hebrew bridge read by MAP-TS-01 to -03, and the scripts that make the bridge and the scroll words",
+   "attach": [
+    "unfolding/notebook/work/dss/bridge.json",
+    "unfolding/notebook/work/dss/tfload.py",
+    "unfolding/notebook/work/dss/bridge.py"
+   ]
+  }
  ],
  "reference": [
-  {"name": "held with the methods paper", "what": "the recognition arrow and its controls, the methods sweep of the Plato-Aristotle and Aristotle-Theophrastus lines, and DIRECTION-METHODS: working files of The Unwarranted Arrow, archived with it; listed here by hash and pinned link",
-   "paths": ["unfolding/notebook/work/ledger/arrow/**", "unfolding/notebook/work/ledger/methods/**", "unfolding/notebook/work/ledger/DIRECTION-METHODS.md"]}
+  {
+   "name": "held with the methods paper",
+   "what": "the recognition arrow and its controls, the methods sweep of the Plato-Aristotle and Aristotle-Theophrastus lines, and DIRECTION-METHODS: working files of The Unwarranted Arrow, archived with it; listed here by hash and pinned link",
+   "paths": [
+    "unfolding/notebook/work/ledger/arrow/**",
+    "unfolding/notebook/work/ledger/methods/**",
+    "unfolding/notebook/work/ledger/DIRECTION-METHODS.md"
+   ]
+  }
  ],
- "never": ["**/gth-lex.json", "**/__pycache__/**"],
- "seats": "texts the instruments read from alexanarch seats (gnt-nestle1904, lxx-swete, philo, hebrew-wlc, macula-greek-nestle1904) are records in their own right and are not copied"
+ "never": [
+  "**/gth-lex.json",
+  "**/__pycache__/**"
+ ],
+ "seats": "texts the instruments read from alexanarch seats (gnt-nestle1904, lxx-swete, philo, hebrew-wlc, macula-greek-nestle1904) are records in their own right and are not copied",
+ "regenerated": [
+  {
+   "path": "unfolding/notebook/work/dss/dss_words.pkl",
+   "by": "unfolding/notebook/work/dss/tfload.py",
+   "from": "the ETCBC Text-Fabric edition of the Abegg-Bowley-Cook transcriptions, CC BY-NC (alexanarch seat EA-CORPORA-02/01)",
+   "why": "derived from the seat's payload; kept out of the tree by .gitignore"
+  },
+  {
+   "path": "unfolding/notebook/work/ledger/configs/gth-lex.json",
+   "by": "unfolding/notebook/work/ledger/configs/gth_lex.py",
+   "from": "the Sahidic OT (Coptic SCRIPTORIUM) and the Sahidica NT (J. Warren Wells, academic use only)",
+   "why": "academic-use-only source; never in the public tree"
+  }
+ ]
 }

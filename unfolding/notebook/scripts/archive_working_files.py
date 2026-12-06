@@ -66,7 +66,7 @@ def build(repo, commit, spec_path, out, name, date, url):
                attached=dict(files=len(att), bytes=sum(r['bytes'] for r in att)), referenced=dict(files=len(ref)),
                groups=[dict(name=g['name'], what=g['what'], files=sum(1 for r in att if r['group'] == g['name'])) for g in spec['groups']]
                       + [dict(name=g['name'], what=g['what'], files=sum(1 for r in ref if r['group'] == g['name']), attached=False) for g in spec.get('reference', [])],
-               never=spec.get('never', []), seats=spec.get('seats'), spec_missing=missing,
+               never=spec.get('never', []), regenerated=spec.get('regenerated', []), seats=spec.get('seats'), spec_missing=missing,
                live_note='live links follow revelationfirst.com as it grows; the sha256 and the pinned link fix the copy this manifest names',
                rows=rows)
     mj = out / f'MANIFEST-{date}.json'; mj.write_text(json.dumps(man, ensure_ascii=False, indent=1).replace('"for_"', '"for"'), encoding='utf-8')
@@ -76,6 +76,7 @@ def build(repo, commit, spec_path, out, name, date, url):
           f'**Referenced, not attached:** {len(ref):,} files held with another work, listed by hash and pinned link.', '',
           'Each path links to its live copy on revelationfirst.com, which follows the site as the work goes on; the SHA-256 and the pinned link fix the copy named here.', '']
     if spec.get('seats'): md += [f'Seats: {spec["seats"]}.', '']
+    for g in spec.get('regenerated', []): md += [f'Not in the tree, regenerated: `{g["path"]}`, by `{g["by"]}` from {g["from"]} ({g["why"]}).', '']
     if missing: md += ['**Named in the spec and not in the tree:** ' + ', '.join(f'`{m}`' for m in missing), '']
     for g in man['groups']:
         rs = [r for r in rows if r['group'] == g['name']]
