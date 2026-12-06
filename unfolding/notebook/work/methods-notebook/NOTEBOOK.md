@@ -386,7 +386,7 @@ The bearing of the methods results on it: production and custody are separable c
   LABOR's v0.4 tightenings were taken: §1.3 and §1.4 agree; §6.2 separates joint identifiability from independence; an unwanted result is necessary, not sufficient.
 - **10:43, John relations.** The author: "finish out john relations - including the epistles... prior to versioning the kernel".
   - **The whole map gains layer RELr** (REL-02 corrected: names carry no rarity, one formula counts once). John is still Revelation's largest frame partner (197 against 112.3).
-  -  v0.2:
+  - `john/JOHN-WORKING.md` v0.2:
     - the frames read (who hears the voice, who does the signs, the doors of John 20 against the opened door);
     - the epistles against John, Revelation, the Synoptics, Acts, Thomas and the scrolls;
     - LABOR's John 20 complex as a three-text test;
