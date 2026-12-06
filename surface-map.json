@@ -3,7 +3,7 @@
   "repository": "https://github.com/leesharks000/revelationfirst-com",
   "remotes": [
     "https://github.com/leesharks000/revelationfirst-com",
-    "MIRROR: to be added \u2014 multi-remote requirement per EA-SURFACE-BINDING; no single host may be the operative stratum's only home"
+    "MIRROR: to be added — multi-remote requirement per EA-SURFACE-BINDING; no single host may be the operative stratum's only home"
   ],
   "version": "1.0.0",
   "pinned_commit": "2e65c0648ac3ead64fced5c963569aa221a9dc4a",
@@ -23,6 +23,16 @@
       "frozen_data": "https://github.com/leesharks000/revelationfirst-com/blob/2e65c0648ac3ead64fced5c963569aa221a9dc4a/unfolding/james/derivation.json",
       "verification": "unfolding/james/verification.json",
       "deposit": "https://www.alexanarch.org/s/records/1415/"
+    },
+    {
+      "public_url": "https://www.revelationfirst.com/relations/explorer/",
+      "source": "relations/explorer/index.html",
+      "data": "relations/api/v1/catalog.json",
+      "frozen_data": "https://github.com/leesharks000/revelationfirst-com/blob/0aa806e97345db680aa3513fc29f21f24a33c2f0/relations/api/v1/catalog.json",
+      "verification": "relations/inventory/verify.mjs",
+      "deposit": "https://www.alexanarch.org/s/records/1832/",
+      "deposit_binding": "author supplied; independent deposit retrieval pending",
+      "standing": "first tranche; graph and range locator coverage incomplete"
     }
   ]
 }

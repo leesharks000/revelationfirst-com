@@ -102,3 +102,11 @@ The resources around the thesis (New Testament scholarship, papyrology and textu
 ## Additional reading surfaces
 - /library/ — index of the existing works and apparatus.
 - /relations/ — existing gospel relations dataset; derived and hand-assigned labels kept separate; reversed display is not a directional verdict.
+
+
+## Open Relations Graph — static public backend
+
+- /relations/explorer/ — corpus/work and verse-range navigation; evidence-layer filtering, frozen source records, preliminary NT text comparison.
+- /relations/api/v1/catalog.json — machine entry point (static JSON, no client execution required). Follow works, areas, aliases, source URLs, original inventory and external datasets. Distinguish work-pair aggregates, granular observations and attributed claims; no historical orientation is inferred.
+- /relations/corpora/seats.json — edition-pinned executable corpus registry, licenses and gaps. /relations/corpora/search.py — local searchable index and comparison tool.
+- /relations/external/ubs/manifest.json — UBS Parallel Passage Database (© 2023 United Bible Societies, CC BY-SA 4.0), with original and JSONL groups. Edition masks not interchangeable.
