@@ -1,0 +1,192 @@
+{
+  "data_audit": {
+    "population": 713,
+    "sample_n": 12,
+    "sha_matched": 12,
+    "language_counts": {
+      "syc": 3,
+      "ell": 4,
+      "heb": 3,
+      "pal": 1,
+      "lat": 1
+    },
+    "explicit_Q_prefix_addresses": 7,
+    "structured_link_relation_ptr_tags": 0,
+    "chronology_challenge_ids": [
+      1100,
+      1320
+    ]
+  },
+  "order_test": {
+    "n": 16,
+    "forward": {
+      "concordant": 120,
+      "discordant": 0,
+      "ties": 0,
+      "tau_a": 1.0
+    },
+    "reverse": {
+      "concordant": 120,
+      "discordant": 0,
+      "ties": 0,
+      "tau_a": 1.0
+    }
+  },
+  "fine_order_test": {
+    "n": 17,
+    "forward": {
+      "concordant": 135,
+      "discordant": 1,
+      "ties": 0,
+      "tau_a": 0.9852941176470589
+    },
+    "reverse": {
+      "concordant": 135,
+      "discordant": 1,
+      "ties": 0,
+      "tau_a": 0.9852941176470589
+    },
+    "added_anchor": {
+      "genesis": "37:28",
+      "quran": "12:19-20",
+      "feature": "Removal from pit and sale"
+    }
+  },
+  "simulation": [
+    {
+      "n": 100,
+      "model": "fork",
+      "mean_bits": 0.16905544722921717,
+      "median_bits": 0.16735063466587158,
+      "positive_fraction": 0.996,
+      "negative_fraction": 0.004,
+      "max_abs_hub_only": 0.0
+    },
+    {
+      "n": 100,
+      "model": "collider",
+      "mean_bits": -0.12569098352850236,
+      "median_bits": -0.1195816615394611,
+      "positive_fraction": 0.004,
+      "negative_fraction": 0.996,
+      "max_abs_hub_only": 0.0
+    },
+    {
+      "n": 100,
+      "model": "collider_shared_milieu",
+      "mean_bits": 0.1717908071836365,
+      "median_bits": 0.17341181379207188,
+      "positive_fraction": 0.976,
+      "negative_fraction": 0.024,
+      "max_abs_hub_only": 0.0
+    },
+    {
+      "n": 100,
+      "model": "common_milieu",
+      "mean_bits": 0.09930658832435738,
+      "median_bits": 0.09558396762637347,
+      "positive_fraction": 0.996,
+      "negative_fraction": 0.004,
+      "max_abs_hub_only": 0.0
+    },
+    {
+      "n": 100,
+      "model": "independent",
+      "mean_bits": -0.008304233853550464,
+      "median_bits": -0.0035873929767924083,
+      "positive_fraction": 0.068,
+      "negative_fraction": 0.932,
+      "max_abs_hub_only": 0.0
+    },
+    {
+      "n": 500,
+      "model": "fork",
+      "mean_bits": 0.17872793664164288,
+      "median_bits": 0.17677020592039988,
+      "positive_fraction": 1.0,
+      "negative_fraction": 0.0,
+      "max_abs_hub_only": 0.0
+    },
+    {
+      "n": 500,
+      "model": "collider",
+      "mean_bits": -0.11991351290061233,
+      "median_bits": -0.1198703345035051,
+      "positive_fraction": 0.0,
+      "negative_fraction": 1.0,
+      "max_abs_hub_only": 0.0
+    },
+    {
+      "n": 500,
+      "model": "collider_shared_milieu",
+      "mean_bits": 0.18242798994037196,
+      "median_bits": 0.18247027731951587,
+      "positive_fraction": 1.0,
+      "negative_fraction": 0.0,
+      "max_abs_hub_only": 0.0
+    },
+    {
+      "n": 500,
+      "model": "common_milieu",
+      "mean_bits": 0.10766543604629879,
+      "median_bits": 0.10672134390582735,
+      "positive_fraction": 1.0,
+      "negative_fraction": 0.0,
+      "max_abs_hub_only": 0.0
+    },
+    {
+      "n": 500,
+      "model": "independent",
+      "mean_bits": -0.0016655556030971928,
+      "median_bits": -0.0007468488953541693,
+      "positive_fraction": 0.04,
+      "negative_fraction": 0.96,
+      "max_abs_hub_only": 0.0
+    },
+    {
+      "n": 2000,
+      "model": "fork",
+      "mean_bits": 0.18013568708191385,
+      "median_bits": 0.179931431545522,
+      "positive_fraction": 1.0,
+      "negative_fraction": 0.0,
+      "max_abs_hub_only": 0.0
+    },
+    {
+      "n": 2000,
+      "model": "collider",
+      "mean_bits": -0.11945918245759657,
+      "median_bits": -0.1194341731638136,
+      "positive_fraction": 0.0,
+      "negative_fraction": 1.0,
+      "max_abs_hub_only": 0.0
+    },
+    {
+      "n": 2000,
+      "model": "collider_shared_milieu",
+      "mean_bits": 0.18194578514015813,
+      "median_bits": 0.18189372722808345,
+      "positive_fraction": 1.0,
+      "negative_fraction": 0.0,
+      "max_abs_hub_only": 0.0
+    },
+    {
+      "n": 2000,
+      "model": "common_milieu",
+      "mean_bits": 0.10798757897544642,
+      "median_bits": 0.1074128082690182,
+      "positive_fraction": 1.0,
+      "negative_fraction": 0.0,
+      "max_abs_hub_only": 0.0
+    },
+    {
+      "n": 2000,
+      "model": "independent",
+      "mean_bits": -0.00040846900724285785,
+      "median_bits": -0.00016482200973120511,
+      "positive_fraction": 0.056,
+      "negative_fraction": 0.944,
+      "max_abs_hub_only": 0.0
+    }
+  ]
+}

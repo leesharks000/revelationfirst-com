@@ -1,0 +1,51 @@
+{
+  "ydk_vs_dk": {
+    "early": [
+      20,
+      115
+    ],
+    "late": [
+      7,
+      102
+    ],
+    "early_rate": 0.14814814814814814,
+    "late_rate": 0.06422018348623854,
+    "odds_ratio_early_vs_late": 2.5341614906832297,
+    "monotone_nonincreasing": false
+  },
+  "initial_aleph_vs_no_aleph_other": {
+    "early": [
+      14,
+      7
+    ],
+    "late": [
+      5,
+      26
+    ],
+    "early_rate": 0.6666666666666666,
+    "late_rate": 0.16129032258064516,
+    "odds_ratio_early_vs_late": 10.4,
+    "monotone_nonincreasing": false
+  },
+  "positional_marginal_collision": {
+    "reach_probabilities": [
+      "1",
+      "3/4",
+      "1/2",
+      "1/4"
+    ],
+    "constant_edit_probability_if_reached": "1/4",
+    "marginal_edit_probability": [
+      "1/4",
+      "3/16",
+      "1/8",
+      "1/16"
+    ],
+    "complete_pass_declining_edit_probabilities": [
+      "1/4",
+      "3/16",
+      "1/8",
+      "1/16"
+    ]
+  }
+}

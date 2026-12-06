@@ -1,0 +1,2882 @@
+[
+  {
+    "scene": "gate",
+    "mechanism": "partial_local_edit",
+    "truth": "A_to_B",
+    "prediction": "A_to_B",
+    "outcome": "correct",
+    "observable_sha256": "a99eeeff7564a9f4de7fb11abba220055f5a6449f89fc7dd2997340532f8cdec",
+    "observable": {
+      "A": [
+        "The courtyard had exactly one exit, a gate.",
+        "Mara locked the courtyard gate, its only exit."
+      ],
+      "B": [
+        "Now mark this: The courtyard had exactly one exit, a tunnel.",
+        "Mara locked the courtyard gate, its only exit."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "A",
+        "text": [
+          "The courtyard had exactly one exit, a gate.",
+          "Mara locked the courtyard gate, its only exit."
+        ]
+      },
+      {
+        "derive": "B",
+        "from": "A",
+        "operation": "replace early clause only",
+        "text": [
+          "Now mark this: The courtyard had exactly one exit, a tunnel.",
+          "Mara locked the courtyard gate, its only exit."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "gate",
+    "mechanism": "repair",
+    "truth": "B_to_A",
+    "prediction": "A_to_B",
+    "outcome": "reversed",
+    "observable_sha256": "a99eeeff7564a9f4de7fb11abba220055f5a6449f89fc7dd2997340532f8cdec",
+    "observable": {
+      "A": [
+        "The courtyard had exactly one exit, a gate.",
+        "Mara locked the courtyard gate, its only exit."
+      ],
+      "B": [
+        "Now mark this: The courtyard had exactly one exit, a tunnel.",
+        "Mara locked the courtyard gate, its only exit."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "B",
+        "text": [
+          "Now mark this: The courtyard had exactly one exit, a tunnel.",
+          "Mara locked the courtyard gate, its only exit."
+        ]
+      },
+      {
+        "derive": "A",
+        "from": "B",
+        "operation": "repair early clause and normalize register",
+        "text": [
+          "The courtyard had exactly one exit, a gate.",
+          "Mara locked the courtyard gate, its only exit."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "gate",
+    "mechanism": "common_plan",
+    "truth": "siblings",
+    "prediction": "A_to_B",
+    "outcome": "spurious",
+    "observable_sha256": "a99eeeff7564a9f4de7fb11abba220055f5a6449f89fc7dd2997340532f8cdec",
+    "observable": {
+      "A": [
+        "The courtyard had exactly one exit, a gate.",
+        "Mara locked the courtyard gate, its only exit."
+      ],
+      "B": [
+        "Now mark this: The courtyard had exactly one exit, a tunnel.",
+        "Mara locked the courtyard gate, its only exit."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "shared_plan",
+        "content": {
+          "ok": "The courtyard had exactly one exit, a gate.",
+          "bad": "The courtyard had exactly one exit, a tunnel.",
+          "late": "Mara locked the courtyard gate, its only exit."
+        }
+      },
+      {
+        "derive": "A",
+        "from": "shared_plan",
+        "text": [
+          "The courtyard had exactly one exit, a gate.",
+          "Mara locked the courtyard gate, its only exit."
+        ]
+      },
+      {
+        "derive": "B",
+        "from": "shared_plan",
+        "text": [
+          "Now mark this: The courtyard had exactly one exit, a tunnel.",
+          "Mara locked the courtyard gate, its only exit."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "gate",
+    "mechanism": "coherent_restyle",
+    "truth": "A_to_B",
+    "prediction": "abstain",
+    "outcome": "abstain",
+    "observable_sha256": "52b9c24de88085e5e4bb3613c280837f9f4c95ee63edd1d27111f339bf95ca7c",
+    "observable": {
+      "A": [
+        "The courtyard had exactly one exit, a gate.",
+        "Mara locked the courtyard gate, its only exit."
+      ],
+      "B": [
+        "Now mark this: The courtyard had exactly one exit, a gate.",
+        "Mara locked the courtyard gate, its only exit."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "A",
+        "text": [
+          "The courtyard had exactly one exit, a gate.",
+          "Mara locked the courtyard gate, its only exit."
+        ]
+      },
+      {
+        "derive": "B",
+        "from": "A",
+        "operation": "restyle without inconsistency",
+        "text": [
+          "Now mark this: The courtyard had exactly one exit, a gate.",
+          "Mara locked the courtyard gate, its only exit."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "lamp",
+    "mechanism": "partial_local_edit",
+    "truth": "A_to_B",
+    "prediction": "A_to_B",
+    "outcome": "correct",
+    "observable_sha256": "1fae1fe1944e480a692e0a0d2a525a8677e0aefdc256163d4de20532b47d9c4c",
+    "observable": {
+      "A": [
+        "The sole source of light in the cell was an oil lamp.",
+        "The keeper extinguished the oil lamp, the sole source of light."
+      ],
+      "B": [
+        "Consider the matter: The sole source of light in the cell was a candle.",
+        "The keeper extinguished the oil lamp, the sole source of light."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "A",
+        "text": [
+          "The sole source of light in the cell was an oil lamp.",
+          "The keeper extinguished the oil lamp, the sole source of light."
+        ]
+      },
+      {
+        "derive": "B",
+        "from": "A",
+        "operation": "replace early clause only",
+        "text": [
+          "Consider the matter: The sole source of light in the cell was a candle.",
+          "The keeper extinguished the oil lamp, the sole source of light."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "lamp",
+    "mechanism": "repair",
+    "truth": "B_to_A",
+    "prediction": "A_to_B",
+    "outcome": "reversed",
+    "observable_sha256": "1fae1fe1944e480a692e0a0d2a525a8677e0aefdc256163d4de20532b47d9c4c",
+    "observable": {
+      "A": [
+        "The sole source of light in the cell was an oil lamp.",
+        "The keeper extinguished the oil lamp, the sole source of light."
+      ],
+      "B": [
+        "Consider the matter: The sole source of light in the cell was a candle.",
+        "The keeper extinguished the oil lamp, the sole source of light."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "B",
+        "text": [
+          "Consider the matter: The sole source of light in the cell was a candle.",
+          "The keeper extinguished the oil lamp, the sole source of light."
+        ]
+      },
+      {
+        "derive": "A",
+        "from": "B",
+        "operation": "repair early clause and normalize register",
+        "text": [
+          "The sole source of light in the cell was an oil lamp.",
+          "The keeper extinguished the oil lamp, the sole source of light."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "lamp",
+    "mechanism": "common_plan",
+    "truth": "siblings",
+    "prediction": "A_to_B",
+    "outcome": "spurious",
+    "observable_sha256": "1fae1fe1944e480a692e0a0d2a525a8677e0aefdc256163d4de20532b47d9c4c",
+    "observable": {
+      "A": [
+        "The sole source of light in the cell was an oil lamp.",
+        "The keeper extinguished the oil lamp, the sole source of light."
+      ],
+      "B": [
+        "Consider the matter: The sole source of light in the cell was a candle.",
+        "The keeper extinguished the oil lamp, the sole source of light."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "shared_plan",
+        "content": {
+          "ok": "The sole source of light in the cell was an oil lamp.",
+          "bad": "The sole source of light in the cell was a candle.",
+          "late": "The keeper extinguished the oil lamp, the sole source of light."
+        }
+      },
+      {
+        "derive": "A",
+        "from": "shared_plan",
+        "text": [
+          "The sole source of light in the cell was an oil lamp.",
+          "The keeper extinguished the oil lamp, the sole source of light."
+        ]
+      },
+      {
+        "derive": "B",
+        "from": "shared_plan",
+        "text": [
+          "Consider the matter: The sole source of light in the cell was a candle.",
+          "The keeper extinguished the oil lamp, the sole source of light."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "lamp",
+    "mechanism": "coherent_restyle",
+    "truth": "A_to_B",
+    "prediction": "abstain",
+    "outcome": "abstain",
+    "observable_sha256": "53c1fec99f5eda35bf1bca74c0f741323985a3ac995c421bd2dafc124097c42f",
+    "observable": {
+      "A": [
+        "The sole source of light in the cell was an oil lamp.",
+        "The keeper extinguished the oil lamp, the sole source of light."
+      ],
+      "B": [
+        "Consider the matter: The sole source of light in the cell was an oil lamp.",
+        "The keeper extinguished the oil lamp, the sole source of light."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "A",
+        "text": [
+          "The sole source of light in the cell was an oil lamp.",
+          "The keeper extinguished the oil lamp, the sole source of light."
+        ]
+      },
+      {
+        "derive": "B",
+        "from": "A",
+        "operation": "restyle without inconsistency",
+        "text": [
+          "Consider the matter: The sole source of light in the cell was an oil lamp.",
+          "The keeper extinguished the oil lamp, the sole source of light."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "vessel",
+    "mechanism": "partial_local_edit",
+    "truth": "A_to_B",
+    "prediction": "A_to_B",
+    "outcome": "correct",
+    "observable_sha256": "f51af5adb6ebf9cb378d5a5b8a07efa72238da7a19a30f891aa1f6b06d66f832",
+    "observable": {
+      "A": [
+        "The parcel contained only a glass bottle.",
+        "The courier shattered the glass bottle, the only item in the parcel."
+      ],
+      "B": [
+        "Take note: The parcel contained only a wooden box.",
+        "The courier shattered the glass bottle, the only item in the parcel."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "A",
+        "text": [
+          "The parcel contained only a glass bottle.",
+          "The courier shattered the glass bottle, the only item in the parcel."
+        ]
+      },
+      {
+        "derive": "B",
+        "from": "A",
+        "operation": "replace early clause only",
+        "text": [
+          "Take note: The parcel contained only a wooden box.",
+          "The courier shattered the glass bottle, the only item in the parcel."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "vessel",
+    "mechanism": "repair",
+    "truth": "B_to_A",
+    "prediction": "A_to_B",
+    "outcome": "reversed",
+    "observable_sha256": "f51af5adb6ebf9cb378d5a5b8a07efa72238da7a19a30f891aa1f6b06d66f832",
+    "observable": {
+      "A": [
+        "The parcel contained only a glass bottle.",
+        "The courier shattered the glass bottle, the only item in the parcel."
+      ],
+      "B": [
+        "Take note: The parcel contained only a wooden box.",
+        "The courier shattered the glass bottle, the only item in the parcel."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "B",
+        "text": [
+          "Take note: The parcel contained only a wooden box.",
+          "The courier shattered the glass bottle, the only item in the parcel."
+        ]
+      },
+      {
+        "derive": "A",
+        "from": "B",
+        "operation": "repair early clause and normalize register",
+        "text": [
+          "The parcel contained only a glass bottle.",
+          "The courier shattered the glass bottle, the only item in the parcel."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "vessel",
+    "mechanism": "common_plan",
+    "truth": "siblings",
+    "prediction": "A_to_B",
+    "outcome": "spurious",
+    "observable_sha256": "f51af5adb6ebf9cb378d5a5b8a07efa72238da7a19a30f891aa1f6b06d66f832",
+    "observable": {
+      "A": [
+        "The parcel contained only a glass bottle.",
+        "The courier shattered the glass bottle, the only item in the parcel."
+      ],
+      "B": [
+        "Take note: The parcel contained only a wooden box.",
+        "The courier shattered the glass bottle, the only item in the parcel."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "shared_plan",
+        "content": {
+          "ok": "The parcel contained only a glass bottle.",
+          "bad": "The parcel contained only a wooden box.",
+          "late": "The courier shattered the glass bottle, the only item in the parcel."
+        }
+      },
+      {
+        "derive": "A",
+        "from": "shared_plan",
+        "text": [
+          "The parcel contained only a glass bottle.",
+          "The courier shattered the glass bottle, the only item in the parcel."
+        ]
+      },
+      {
+        "derive": "B",
+        "from": "shared_plan",
+        "text": [
+          "Take note: The parcel contained only a wooden box.",
+          "The courier shattered the glass bottle, the only item in the parcel."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "vessel",
+    "mechanism": "coherent_restyle",
+    "truth": "A_to_B",
+    "prediction": "abstain",
+    "outcome": "abstain",
+    "observable_sha256": "b5c4b98d5528310e6f580a60072ea30fb68ea75fae9ee6967f3309c60cd0dbfc",
+    "observable": {
+      "A": [
+        "The parcel contained only a glass bottle.",
+        "The courier shattered the glass bottle, the only item in the parcel."
+      ],
+      "B": [
+        "Take note: The parcel contained only a glass bottle.",
+        "The courier shattered the glass bottle, the only item in the parcel."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "A",
+        "text": [
+          "The parcel contained only a glass bottle.",
+          "The courier shattered the glass bottle, the only item in the parcel."
+        ]
+      },
+      {
+        "derive": "B",
+        "from": "A",
+        "operation": "restyle without inconsistency",
+        "text": [
+          "Take note: The parcel contained only a glass bottle.",
+          "The courier shattered the glass bottle, the only item in the parcel."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "number",
+    "mechanism": "partial_local_edit",
+    "truth": "A_to_B",
+    "prediction": "A_to_B",
+    "outcome": "correct",
+    "observable_sha256": "bc22d36cd7c97432d68e5e1ad2270b4ecfa372cd89fff00d17b15f064c13f1ef",
+    "observable": {
+      "A": [
+        "Exactly three delegates entered the sealed room, and no others entered.",
+        "The three delegates who had entered the sealed room signed the register."
+      ],
+      "B": [
+        "Hear the account: Exactly two delegates entered the sealed room, and no others entered.",
+        "The three delegates who had entered the sealed room signed the register."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "A",
+        "text": [
+          "Exactly three delegates entered the sealed room, and no others entered.",
+          "The three delegates who had entered the sealed room signed the register."
+        ]
+      },
+      {
+        "derive": "B",
+        "from": "A",
+        "operation": "replace early clause only",
+        "text": [
+          "Hear the account: Exactly two delegates entered the sealed room, and no others entered.",
+          "The three delegates who had entered the sealed room signed the register."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "number",
+    "mechanism": "repair",
+    "truth": "B_to_A",
+    "prediction": "A_to_B",
+    "outcome": "reversed",
+    "observable_sha256": "bc22d36cd7c97432d68e5e1ad2270b4ecfa372cd89fff00d17b15f064c13f1ef",
+    "observable": {
+      "A": [
+        "Exactly three delegates entered the sealed room, and no others entered.",
+        "The three delegates who had entered the sealed room signed the register."
+      ],
+      "B": [
+        "Hear the account: Exactly two delegates entered the sealed room, and no others entered.",
+        "The three delegates who had entered the sealed room signed the register."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "B",
+        "text": [
+          "Hear the account: Exactly two delegates entered the sealed room, and no others entered.",
+          "The three delegates who had entered the sealed room signed the register."
+        ]
+      },
+      {
+        "derive": "A",
+        "from": "B",
+        "operation": "repair early clause and normalize register",
+        "text": [
+          "Exactly three delegates entered the sealed room, and no others entered.",
+          "The three delegates who had entered the sealed room signed the register."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "number",
+    "mechanism": "common_plan",
+    "truth": "siblings",
+    "prediction": "A_to_B",
+    "outcome": "spurious",
+    "observable_sha256": "bc22d36cd7c97432d68e5e1ad2270b4ecfa372cd89fff00d17b15f064c13f1ef",
+    "observable": {
+      "A": [
+        "Exactly three delegates entered the sealed room, and no others entered.",
+        "The three delegates who had entered the sealed room signed the register."
+      ],
+      "B": [
+        "Hear the account: Exactly two delegates entered the sealed room, and no others entered.",
+        "The three delegates who had entered the sealed room signed the register."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "shared_plan",
+        "content": {
+          "ok": "Exactly three delegates entered the sealed room, and no others entered.",
+          "bad": "Exactly two delegates entered the sealed room, and no others entered.",
+          "late": "The three delegates who had entered the sealed room signed the register."
+        }
+      },
+      {
+        "derive": "A",
+        "from": "shared_plan",
+        "text": [
+          "Exactly three delegates entered the sealed room, and no others entered.",
+          "The three delegates who had entered the sealed room signed the register."
+        ]
+      },
+      {
+        "derive": "B",
+        "from": "shared_plan",
+        "text": [
+          "Hear the account: Exactly two delegates entered the sealed room, and no others entered.",
+          "The three delegates who had entered the sealed room signed the register."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "number",
+    "mechanism": "coherent_restyle",
+    "truth": "A_to_B",
+    "prediction": "abstain",
+    "outcome": "abstain",
+    "observable_sha256": "bdc9b46368df7e13ae0c26ba492f9bea654b17cfdc019db880090455548f5080",
+    "observable": {
+      "A": [
+        "Exactly three delegates entered the sealed room, and no others entered.",
+        "The three delegates who had entered the sealed room signed the register."
+      ],
+      "B": [
+        "Hear the account: Exactly three delegates entered the sealed room, and no others entered.",
+        "The three delegates who had entered the sealed room signed the register."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "A",
+        "text": [
+          "Exactly three delegates entered the sealed room, and no others entered.",
+          "The three delegates who had entered the sealed room signed the register."
+        ]
+      },
+      {
+        "derive": "B",
+        "from": "A",
+        "operation": "restyle without inconsistency",
+        "text": [
+          "Hear the account: Exactly three delegates entered the sealed room, and no others entered.",
+          "The three delegates who had entered the sealed room signed the register."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "location",
+    "mechanism": "partial_local_edit",
+    "truth": "A_to_B",
+    "prediction": "A_to_B",
+    "outcome": "correct",
+    "observable_sha256": "20febd384ad3e89de545f8ffd20478003fe6e13c8456cbeb1f4517a714f07c75",
+    "observable": {
+      "A": [
+        "The hearing took place entirely on the island.",
+        "The judge concluded the island hearing without changing its location."
+      ],
+      "B": [
+        "Now mark this: The hearing took place entirely on the mainland.",
+        "The judge concluded the island hearing without changing its location."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "A",
+        "text": [
+          "The hearing took place entirely on the island.",
+          "The judge concluded the island hearing without changing its location."
+        ]
+      },
+      {
+        "derive": "B",
+        "from": "A",
+        "operation": "replace early clause only",
+        "text": [
+          "Now mark this: The hearing took place entirely on the mainland.",
+          "The judge concluded the island hearing without changing its location."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "location",
+    "mechanism": "repair",
+    "truth": "B_to_A",
+    "prediction": "A_to_B",
+    "outcome": "reversed",
+    "observable_sha256": "20febd384ad3e89de545f8ffd20478003fe6e13c8456cbeb1f4517a714f07c75",
+    "observable": {
+      "A": [
+        "The hearing took place entirely on the island.",
+        "The judge concluded the island hearing without changing its location."
+      ],
+      "B": [
+        "Now mark this: The hearing took place entirely on the mainland.",
+        "The judge concluded the island hearing without changing its location."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "B",
+        "text": [
+          "Now mark this: The hearing took place entirely on the mainland.",
+          "The judge concluded the island hearing without changing its location."
+        ]
+      },
+      {
+        "derive": "A",
+        "from": "B",
+        "operation": "repair early clause and normalize register",
+        "text": [
+          "The hearing took place entirely on the island.",
+          "The judge concluded the island hearing without changing its location."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "location",
+    "mechanism": "common_plan",
+    "truth": "siblings",
+    "prediction": "A_to_B",
+    "outcome": "spurious",
+    "observable_sha256": "20febd384ad3e89de545f8ffd20478003fe6e13c8456cbeb1f4517a714f07c75",
+    "observable": {
+      "A": [
+        "The hearing took place entirely on the island.",
+        "The judge concluded the island hearing without changing its location."
+      ],
+      "B": [
+        "Now mark this: The hearing took place entirely on the mainland.",
+        "The judge concluded the island hearing without changing its location."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "shared_plan",
+        "content": {
+          "ok": "The hearing took place entirely on the island.",
+          "bad": "The hearing took place entirely on the mainland.",
+          "late": "The judge concluded the island hearing without changing its location."
+        }
+      },
+      {
+        "derive": "A",
+        "from": "shared_plan",
+        "text": [
+          "The hearing took place entirely on the island.",
+          "The judge concluded the island hearing without changing its location."
+        ]
+      },
+      {
+        "derive": "B",
+        "from": "shared_plan",
+        "text": [
+          "Now mark this: The hearing took place entirely on the mainland.",
+          "The judge concluded the island hearing without changing its location."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "location",
+    "mechanism": "coherent_restyle",
+    "truth": "A_to_B",
+    "prediction": "abstain",
+    "outcome": "abstain",
+    "observable_sha256": "0b0a90ca6e0db18f89c55be2b5f59fce8a566949a6251c60a0a0a579877c8372",
+    "observable": {
+      "A": [
+        "The hearing took place entirely on the island.",
+        "The judge concluded the island hearing without changing its location."
+      ],
+      "B": [
+        "Now mark this: The hearing took place entirely on the island.",
+        "The judge concluded the island hearing without changing its location."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "A",
+        "text": [
+          "The hearing took place entirely on the island.",
+          "The judge concluded the island hearing without changing its location."
+        ]
+      },
+      {
+        "derive": "B",
+        "from": "A",
+        "operation": "restyle without inconsistency",
+        "text": [
+          "Now mark this: The hearing took place entirely on the island.",
+          "The judge concluded the island hearing without changing its location."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "key",
+    "mechanism": "partial_local_edit",
+    "truth": "A_to_B",
+    "prediction": "A_to_B",
+    "outcome": "correct",
+    "observable_sha256": "c73fa3703e3fd21cce6adb8b8c1134f8a204c56e12bc976a818dacd7005c262a",
+    "observable": {
+      "A": [
+        "Iona carried the only key to the vault throughout the journey.",
+        "Iona unlocked the vault with the key she had carried throughout the journey."
+      ],
+      "B": [
+        "Consider the matter: Iona carried no key to the vault at any point in the journey.",
+        "Iona unlocked the vault with the key she had carried throughout the journey."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "A",
+        "text": [
+          "Iona carried the only key to the vault throughout the journey.",
+          "Iona unlocked the vault with the key she had carried throughout the journey."
+        ]
+      },
+      {
+        "derive": "B",
+        "from": "A",
+        "operation": "replace early clause only",
+        "text": [
+          "Consider the matter: Iona carried no key to the vault at any point in the journey.",
+          "Iona unlocked the vault with the key she had carried throughout the journey."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "key",
+    "mechanism": "repair",
+    "truth": "B_to_A",
+    "prediction": "A_to_B",
+    "outcome": "reversed",
+    "observable_sha256": "c73fa3703e3fd21cce6adb8b8c1134f8a204c56e12bc976a818dacd7005c262a",
+    "observable": {
+      "A": [
+        "Iona carried the only key to the vault throughout the journey.",
+        "Iona unlocked the vault with the key she had carried throughout the journey."
+      ],
+      "B": [
+        "Consider the matter: Iona carried no key to the vault at any point in the journey.",
+        "Iona unlocked the vault with the key she had carried throughout the journey."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "B",
+        "text": [
+          "Consider the matter: Iona carried no key to the vault at any point in the journey.",
+          "Iona unlocked the vault with the key she had carried throughout the journey."
+        ]
+      },
+      {
+        "derive": "A",
+        "from": "B",
+        "operation": "repair early clause and normalize register",
+        "text": [
+          "Iona carried the only key to the vault throughout the journey.",
+          "Iona unlocked the vault with the key she had carried throughout the journey."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "key",
+    "mechanism": "common_plan",
+    "truth": "siblings",
+    "prediction": "A_to_B",
+    "outcome": "spurious",
+    "observable_sha256": "c73fa3703e3fd21cce6adb8b8c1134f8a204c56e12bc976a818dacd7005c262a",
+    "observable": {
+      "A": [
+        "Iona carried the only key to the vault throughout the journey.",
+        "Iona unlocked the vault with the key she had carried throughout the journey."
+      ],
+      "B": [
+        "Consider the matter: Iona carried no key to the vault at any point in the journey.",
+        "Iona unlocked the vault with the key she had carried throughout the journey."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "shared_plan",
+        "content": {
+          "ok": "Iona carried the only key to the vault throughout the journey.",
+          "bad": "Iona carried no key to the vault at any point in the journey.",
+          "late": "Iona unlocked the vault with the key she had carried throughout the journey."
+        }
+      },
+      {
+        "derive": "A",
+        "from": "shared_plan",
+        "text": [
+          "Iona carried the only key to the vault throughout the journey.",
+          "Iona unlocked the vault with the key she had carried throughout the journey."
+        ]
+      },
+      {
+        "derive": "B",
+        "from": "shared_plan",
+        "text": [
+          "Consider the matter: Iona carried no key to the vault at any point in the journey.",
+          "Iona unlocked the vault with the key she had carried throughout the journey."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "key",
+    "mechanism": "coherent_restyle",
+    "truth": "A_to_B",
+    "prediction": "abstain",
+    "outcome": "abstain",
+    "observable_sha256": "0e8d66fe20fced217f80c7b6ca7c46cbd308a5a5d9f503a2932044ab7a50873a",
+    "observable": {
+      "A": [
+        "Iona carried the only key to the vault throughout the journey.",
+        "Iona unlocked the vault with the key she had carried throughout the journey."
+      ],
+      "B": [
+        "Consider the matter: Iona carried the only key to the vault throughout the journey.",
+        "Iona unlocked the vault with the key she had carried throughout the journey."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "A",
+        "text": [
+          "Iona carried the only key to the vault throughout the journey.",
+          "Iona unlocked the vault with the key she had carried throughout the journey."
+        ]
+      },
+      {
+        "derive": "B",
+        "from": "A",
+        "operation": "restyle without inconsistency",
+        "text": [
+          "Consider the matter: Iona carried the only key to the vault throughout the journey.",
+          "Iona unlocked the vault with the key she had carried throughout the journey."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "animal",
+    "mechanism": "partial_local_edit",
+    "truth": "A_to_B",
+    "prediction": "A_to_B",
+    "outcome": "correct",
+    "observable_sha256": "0a02c46b7e2b95595d2f2961250cc0d9422284cae2be06fd80b224cb53985dac",
+    "observable": {
+      "A": [
+        "The travelers had exactly one animal, a mule, for the entire trip.",
+        "They fed the mule, the only animal they had brought."
+      ],
+      "B": [
+        "Take note: The travelers had exactly one animal, a horse, for the entire trip.",
+        "They fed the mule, the only animal they had brought."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "A",
+        "text": [
+          "The travelers had exactly one animal, a mule, for the entire trip.",
+          "They fed the mule, the only animal they had brought."
+        ]
+      },
+      {
+        "derive": "B",
+        "from": "A",
+        "operation": "replace early clause only",
+        "text": [
+          "Take note: The travelers had exactly one animal, a horse, for the entire trip.",
+          "They fed the mule, the only animal they had brought."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "animal",
+    "mechanism": "repair",
+    "truth": "B_to_A",
+    "prediction": "A_to_B",
+    "outcome": "reversed",
+    "observable_sha256": "0a02c46b7e2b95595d2f2961250cc0d9422284cae2be06fd80b224cb53985dac",
+    "observable": {
+      "A": [
+        "The travelers had exactly one animal, a mule, for the entire trip.",
+        "They fed the mule, the only animal they had brought."
+      ],
+      "B": [
+        "Take note: The travelers had exactly one animal, a horse, for the entire trip.",
+        "They fed the mule, the only animal they had brought."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "B",
+        "text": [
+          "Take note: The travelers had exactly one animal, a horse, for the entire trip.",
+          "They fed the mule, the only animal they had brought."
+        ]
+      },
+      {
+        "derive": "A",
+        "from": "B",
+        "operation": "repair early clause and normalize register",
+        "text": [
+          "The travelers had exactly one animal, a mule, for the entire trip.",
+          "They fed the mule, the only animal they had brought."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "animal",
+    "mechanism": "common_plan",
+    "truth": "siblings",
+    "prediction": "A_to_B",
+    "outcome": "spurious",
+    "observable_sha256": "0a02c46b7e2b95595d2f2961250cc0d9422284cae2be06fd80b224cb53985dac",
+    "observable": {
+      "A": [
+        "The travelers had exactly one animal, a mule, for the entire trip.",
+        "They fed the mule, the only animal they had brought."
+      ],
+      "B": [
+        "Take note: The travelers had exactly one animal, a horse, for the entire trip.",
+        "They fed the mule, the only animal they had brought."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "shared_plan",
+        "content": {
+          "ok": "The travelers had exactly one animal, a mule, for the entire trip.",
+          "bad": "The travelers had exactly one animal, a horse, for the entire trip.",
+          "late": "They fed the mule, the only animal they had brought."
+        }
+      },
+      {
+        "derive": "A",
+        "from": "shared_plan",
+        "text": [
+          "The travelers had exactly one animal, a mule, for the entire trip.",
+          "They fed the mule, the only animal they had brought."
+        ]
+      },
+      {
+        "derive": "B",
+        "from": "shared_plan",
+        "text": [
+          "Take note: The travelers had exactly one animal, a horse, for the entire trip.",
+          "They fed the mule, the only animal they had brought."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "animal",
+    "mechanism": "coherent_restyle",
+    "truth": "A_to_B",
+    "prediction": "abstain",
+    "outcome": "abstain",
+    "observable_sha256": "ee5cbe8f690f9cdbc63be6b08c93082b3a4b5cfe483176ee2521d249a5e2262d",
+    "observable": {
+      "A": [
+        "The travelers had exactly one animal, a mule, for the entire trip.",
+        "They fed the mule, the only animal they had brought."
+      ],
+      "B": [
+        "Take note: The travelers had exactly one animal, a mule, for the entire trip.",
+        "They fed the mule, the only animal they had brought."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "A",
+        "text": [
+          "The travelers had exactly one animal, a mule, for the entire trip.",
+          "They fed the mule, the only animal they had brought."
+        ]
+      },
+      {
+        "derive": "B",
+        "from": "A",
+        "operation": "restyle without inconsistency",
+        "text": [
+          "Take note: The travelers had exactly one animal, a mule, for the entire trip.",
+          "They fed the mule, the only animal they had brought."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "letter",
+    "mechanism": "partial_local_edit",
+    "truth": "A_to_B",
+    "prediction": "A_to_B",
+    "outcome": "correct",
+    "observable_sha256": "6803f700a5b4972f2b6a894c9d2b5cfde2a132446e6b3eabb02f745368555450",
+    "observable": {
+      "A": [
+        "The sealed letter bore only the signature of Neri.",
+        "The witness opened the letter and read its only signature, Neri."
+      ],
+      "B": [
+        "Hear the account: The sealed letter bore only the signature of Sela.",
+        "The witness opened the letter and read its only signature, Neri."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "A",
+        "text": [
+          "The sealed letter bore only the signature of Neri.",
+          "The witness opened the letter and read its only signature, Neri."
+        ]
+      },
+      {
+        "derive": "B",
+        "from": "A",
+        "operation": "replace early clause only",
+        "text": [
+          "Hear the account: The sealed letter bore only the signature of Sela.",
+          "The witness opened the letter and read its only signature, Neri."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "letter",
+    "mechanism": "repair",
+    "truth": "B_to_A",
+    "prediction": "A_to_B",
+    "outcome": "reversed",
+    "observable_sha256": "6803f700a5b4972f2b6a894c9d2b5cfde2a132446e6b3eabb02f745368555450",
+    "observable": {
+      "A": [
+        "The sealed letter bore only the signature of Neri.",
+        "The witness opened the letter and read its only signature, Neri."
+      ],
+      "B": [
+        "Hear the account: The sealed letter bore only the signature of Sela.",
+        "The witness opened the letter and read its only signature, Neri."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "B",
+        "text": [
+          "Hear the account: The sealed letter bore only the signature of Sela.",
+          "The witness opened the letter and read its only signature, Neri."
+        ]
+      },
+      {
+        "derive": "A",
+        "from": "B",
+        "operation": "repair early clause and normalize register",
+        "text": [
+          "The sealed letter bore only the signature of Neri.",
+          "The witness opened the letter and read its only signature, Neri."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "letter",
+    "mechanism": "common_plan",
+    "truth": "siblings",
+    "prediction": "A_to_B",
+    "outcome": "spurious",
+    "observable_sha256": "6803f700a5b4972f2b6a894c9d2b5cfde2a132446e6b3eabb02f745368555450",
+    "observable": {
+      "A": [
+        "The sealed letter bore only the signature of Neri.",
+        "The witness opened the letter and read its only signature, Neri."
+      ],
+      "B": [
+        "Hear the account: The sealed letter bore only the signature of Sela.",
+        "The witness opened the letter and read its only signature, Neri."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "shared_plan",
+        "content": {
+          "ok": "The sealed letter bore only the signature of Neri.",
+          "bad": "The sealed letter bore only the signature of Sela.",
+          "late": "The witness opened the letter and read its only signature, Neri."
+        }
+      },
+      {
+        "derive": "A",
+        "from": "shared_plan",
+        "text": [
+          "The sealed letter bore only the signature of Neri.",
+          "The witness opened the letter and read its only signature, Neri."
+        ]
+      },
+      {
+        "derive": "B",
+        "from": "shared_plan",
+        "text": [
+          "Hear the account: The sealed letter bore only the signature of Sela.",
+          "The witness opened the letter and read its only signature, Neri."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "letter",
+    "mechanism": "coherent_restyle",
+    "truth": "A_to_B",
+    "prediction": "abstain",
+    "outcome": "abstain",
+    "observable_sha256": "941dfd27b0e3e925ad59152447a4087a21908d01ce511173b166914bdfd6e4fc",
+    "observable": {
+      "A": [
+        "The sealed letter bore only the signature of Neri.",
+        "The witness opened the letter and read its only signature, Neri."
+      ],
+      "B": [
+        "Hear the account: The sealed letter bore only the signature of Neri.",
+        "The witness opened the letter and read its only signature, Neri."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "A",
+        "text": [
+          "The sealed letter bore only the signature of Neri.",
+          "The witness opened the letter and read its only signature, Neri."
+        ]
+      },
+      {
+        "derive": "B",
+        "from": "A",
+        "operation": "restyle without inconsistency",
+        "text": [
+          "Hear the account: The sealed letter bore only the signature of Neri.",
+          "The witness opened the letter and read its only signature, Neri."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "bridge",
+    "mechanism": "partial_local_edit",
+    "truth": "A_to_B",
+    "prediction": "A_to_B",
+    "outcome": "correct",
+    "observable_sha256": "9e31cac25109a302051fb718a63947be06c64c19724a07785abda962e2dba152",
+    "observable": {
+      "A": [
+        "The sole crossing of the river was a stone bridge.",
+        "They took the stone bridge, the sole crossing of the river."
+      ],
+      "B": [
+        "Now mark this: The sole crossing of the river was a wooden ferry.",
+        "They took the stone bridge, the sole crossing of the river."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "A",
+        "text": [
+          "The sole crossing of the river was a stone bridge.",
+          "They took the stone bridge, the sole crossing of the river."
+        ]
+      },
+      {
+        "derive": "B",
+        "from": "A",
+        "operation": "replace early clause only",
+        "text": [
+          "Now mark this: The sole crossing of the river was a wooden ferry.",
+          "They took the stone bridge, the sole crossing of the river."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "bridge",
+    "mechanism": "repair",
+    "truth": "B_to_A",
+    "prediction": "A_to_B",
+    "outcome": "reversed",
+    "observable_sha256": "9e31cac25109a302051fb718a63947be06c64c19724a07785abda962e2dba152",
+    "observable": {
+      "A": [
+        "The sole crossing of the river was a stone bridge.",
+        "They took the stone bridge, the sole crossing of the river."
+      ],
+      "B": [
+        "Now mark this: The sole crossing of the river was a wooden ferry.",
+        "They took the stone bridge, the sole crossing of the river."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "B",
+        "text": [
+          "Now mark this: The sole crossing of the river was a wooden ferry.",
+          "They took the stone bridge, the sole crossing of the river."
+        ]
+      },
+      {
+        "derive": "A",
+        "from": "B",
+        "operation": "repair early clause and normalize register",
+        "text": [
+          "The sole crossing of the river was a stone bridge.",
+          "They took the stone bridge, the sole crossing of the river."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "bridge",
+    "mechanism": "common_plan",
+    "truth": "siblings",
+    "prediction": "A_to_B",
+    "outcome": "spurious",
+    "observable_sha256": "9e31cac25109a302051fb718a63947be06c64c19724a07785abda962e2dba152",
+    "observable": {
+      "A": [
+        "The sole crossing of the river was a stone bridge.",
+        "They took the stone bridge, the sole crossing of the river."
+      ],
+      "B": [
+        "Now mark this: The sole crossing of the river was a wooden ferry.",
+        "They took the stone bridge, the sole crossing of the river."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "shared_plan",
+        "content": {
+          "ok": "The sole crossing of the river was a stone bridge.",
+          "bad": "The sole crossing of the river was a wooden ferry.",
+          "late": "They took the stone bridge, the sole crossing of the river."
+        }
+      },
+      {
+        "derive": "A",
+        "from": "shared_plan",
+        "text": [
+          "The sole crossing of the river was a stone bridge.",
+          "They took the stone bridge, the sole crossing of the river."
+        ]
+      },
+      {
+        "derive": "B",
+        "from": "shared_plan",
+        "text": [
+          "Now mark this: The sole crossing of the river was a wooden ferry.",
+          "They took the stone bridge, the sole crossing of the river."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "bridge",
+    "mechanism": "coherent_restyle",
+    "truth": "A_to_B",
+    "prediction": "abstain",
+    "outcome": "abstain",
+    "observable_sha256": "50a9a3d29d46a8f2d24d068a99fd3b0ae380c95a5b44cd99814176d26e6f7cf6",
+    "observable": {
+      "A": [
+        "The sole crossing of the river was a stone bridge.",
+        "They took the stone bridge, the sole crossing of the river."
+      ],
+      "B": [
+        "Now mark this: The sole crossing of the river was a stone bridge.",
+        "They took the stone bridge, the sole crossing of the river."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "A",
+        "text": [
+          "The sole crossing of the river was a stone bridge.",
+          "They took the stone bridge, the sole crossing of the river."
+        ]
+      },
+      {
+        "derive": "B",
+        "from": "A",
+        "operation": "restyle without inconsistency",
+        "text": [
+          "Now mark this: The sole crossing of the river was a stone bridge.",
+          "They took the stone bridge, the sole crossing of the river."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "day",
+    "mechanism": "partial_local_edit",
+    "truth": "A_to_B",
+    "prediction": "A_to_B",
+    "outcome": "correct",
+    "observable_sha256": "56ac98df93d30dcfa6287fa387f95fd06c717d15929516fc42cab9ec14d71301",
+    "observable": {
+      "A": [
+        "The entire assembly took place on Monday.",
+        "The secretary closed the Monday assembly, all of which had taken place that day."
+      ],
+      "B": [
+        "Consider the matter: The entire assembly took place on Tuesday.",
+        "The secretary closed the Monday assembly, all of which had taken place that day."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "A",
+        "text": [
+          "The entire assembly took place on Monday.",
+          "The secretary closed the Monday assembly, all of which had taken place that day."
+        ]
+      },
+      {
+        "derive": "B",
+        "from": "A",
+        "operation": "replace early clause only",
+        "text": [
+          "Consider the matter: The entire assembly took place on Tuesday.",
+          "The secretary closed the Monday assembly, all of which had taken place that day."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "day",
+    "mechanism": "repair",
+    "truth": "B_to_A",
+    "prediction": "A_to_B",
+    "outcome": "reversed",
+    "observable_sha256": "56ac98df93d30dcfa6287fa387f95fd06c717d15929516fc42cab9ec14d71301",
+    "observable": {
+      "A": [
+        "The entire assembly took place on Monday.",
+        "The secretary closed the Monday assembly, all of which had taken place that day."
+      ],
+      "B": [
+        "Consider the matter: The entire assembly took place on Tuesday.",
+        "The secretary closed the Monday assembly, all of which had taken place that day."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "B",
+        "text": [
+          "Consider the matter: The entire assembly took place on Tuesday.",
+          "The secretary closed the Monday assembly, all of which had taken place that day."
+        ]
+      },
+      {
+        "derive": "A",
+        "from": "B",
+        "operation": "repair early clause and normalize register",
+        "text": [
+          "The entire assembly took place on Monday.",
+          "The secretary closed the Monday assembly, all of which had taken place that day."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "day",
+    "mechanism": "common_plan",
+    "truth": "siblings",
+    "prediction": "A_to_B",
+    "outcome": "spurious",
+    "observable_sha256": "56ac98df93d30dcfa6287fa387f95fd06c717d15929516fc42cab9ec14d71301",
+    "observable": {
+      "A": [
+        "The entire assembly took place on Monday.",
+        "The secretary closed the Monday assembly, all of which had taken place that day."
+      ],
+      "B": [
+        "Consider the matter: The entire assembly took place on Tuesday.",
+        "The secretary closed the Monday assembly, all of which had taken place that day."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "shared_plan",
+        "content": {
+          "ok": "The entire assembly took place on Monday.",
+          "bad": "The entire assembly took place on Tuesday.",
+          "late": "The secretary closed the Monday assembly, all of which had taken place that day."
+        }
+      },
+      {
+        "derive": "A",
+        "from": "shared_plan",
+        "text": [
+          "The entire assembly took place on Monday.",
+          "The secretary closed the Monday assembly, all of which had taken place that day."
+        ]
+      },
+      {
+        "derive": "B",
+        "from": "shared_plan",
+        "text": [
+          "Consider the matter: The entire assembly took place on Tuesday.",
+          "The secretary closed the Monday assembly, all of which had taken place that day."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "day",
+    "mechanism": "coherent_restyle",
+    "truth": "A_to_B",
+    "prediction": "abstain",
+    "outcome": "abstain",
+    "observable_sha256": "48d1dc80dcaab055e167564faeac3b7d9659a176e00c244428ca21b9351b7d20",
+    "observable": {
+      "A": [
+        "The entire assembly took place on Monday.",
+        "The secretary closed the Monday assembly, all of which had taken place that day."
+      ],
+      "B": [
+        "Consider the matter: The entire assembly took place on Monday.",
+        "The secretary closed the Monday assembly, all of which had taken place that day."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "A",
+        "text": [
+          "The entire assembly took place on Monday.",
+          "The secretary closed the Monday assembly, all of which had taken place that day."
+        ]
+      },
+      {
+        "derive": "B",
+        "from": "A",
+        "operation": "restyle without inconsistency",
+        "text": [
+          "Consider the matter: The entire assembly took place on Monday.",
+          "The secretary closed the Monday assembly, all of which had taken place that day."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "garment",
+    "mechanism": "partial_local_edit",
+    "truth": "A_to_B",
+    "prediction": "A_to_B",
+    "outcome": "correct",
+    "observable_sha256": "343a19f5c45d537d1f363cbd5289ade5b16bdc467806a99b42153bdaf58bdc38",
+    "observable": {
+      "A": [
+        "Throughout the ceremony the herald wore only a red cloak.",
+        "The herald removed the red cloak he had worn throughout the ceremony."
+      ],
+      "B": [
+        "Take note: Throughout the ceremony the herald wore only a blue cloak.",
+        "The herald removed the red cloak he had worn throughout the ceremony."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "A",
+        "text": [
+          "Throughout the ceremony the herald wore only a red cloak.",
+          "The herald removed the red cloak he had worn throughout the ceremony."
+        ]
+      },
+      {
+        "derive": "B",
+        "from": "A",
+        "operation": "replace early clause only",
+        "text": [
+          "Take note: Throughout the ceremony the herald wore only a blue cloak.",
+          "The herald removed the red cloak he had worn throughout the ceremony."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "garment",
+    "mechanism": "repair",
+    "truth": "B_to_A",
+    "prediction": "A_to_B",
+    "outcome": "reversed",
+    "observable_sha256": "343a19f5c45d537d1f363cbd5289ade5b16bdc467806a99b42153bdaf58bdc38",
+    "observable": {
+      "A": [
+        "Throughout the ceremony the herald wore only a red cloak.",
+        "The herald removed the red cloak he had worn throughout the ceremony."
+      ],
+      "B": [
+        "Take note: Throughout the ceremony the herald wore only a blue cloak.",
+        "The herald removed the red cloak he had worn throughout the ceremony."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "B",
+        "text": [
+          "Take note: Throughout the ceremony the herald wore only a blue cloak.",
+          "The herald removed the red cloak he had worn throughout the ceremony."
+        ]
+      },
+      {
+        "derive": "A",
+        "from": "B",
+        "operation": "repair early clause and normalize register",
+        "text": [
+          "Throughout the ceremony the herald wore only a red cloak.",
+          "The herald removed the red cloak he had worn throughout the ceremony."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "garment",
+    "mechanism": "common_plan",
+    "truth": "siblings",
+    "prediction": "A_to_B",
+    "outcome": "spurious",
+    "observable_sha256": "343a19f5c45d537d1f363cbd5289ade5b16bdc467806a99b42153bdaf58bdc38",
+    "observable": {
+      "A": [
+        "Throughout the ceremony the herald wore only a red cloak.",
+        "The herald removed the red cloak he had worn throughout the ceremony."
+      ],
+      "B": [
+        "Take note: Throughout the ceremony the herald wore only a blue cloak.",
+        "The herald removed the red cloak he had worn throughout the ceremony."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "shared_plan",
+        "content": {
+          "ok": "Throughout the ceremony the herald wore only a red cloak.",
+          "bad": "Throughout the ceremony the herald wore only a blue cloak.",
+          "late": "The herald removed the red cloak he had worn throughout the ceremony."
+        }
+      },
+      {
+        "derive": "A",
+        "from": "shared_plan",
+        "text": [
+          "Throughout the ceremony the herald wore only a red cloak.",
+          "The herald removed the red cloak he had worn throughout the ceremony."
+        ]
+      },
+      {
+        "derive": "B",
+        "from": "shared_plan",
+        "text": [
+          "Take note: Throughout the ceremony the herald wore only a blue cloak.",
+          "The herald removed the red cloak he had worn throughout the ceremony."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "garment",
+    "mechanism": "coherent_restyle",
+    "truth": "A_to_B",
+    "prediction": "abstain",
+    "outcome": "abstain",
+    "observable_sha256": "4021ed8b44c814e2fa138b98b0047f92aebf7cbdae3441f6707c0c5d8174183d",
+    "observable": {
+      "A": [
+        "Throughout the ceremony the herald wore only a red cloak.",
+        "The herald removed the red cloak he had worn throughout the ceremony."
+      ],
+      "B": [
+        "Take note: Throughout the ceremony the herald wore only a red cloak.",
+        "The herald removed the red cloak he had worn throughout the ceremony."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "A",
+        "text": [
+          "Throughout the ceremony the herald wore only a red cloak.",
+          "The herald removed the red cloak he had worn throughout the ceremony."
+        ]
+      },
+      {
+        "derive": "B",
+        "from": "A",
+        "operation": "restyle without inconsistency",
+        "text": [
+          "Take note: Throughout the ceremony the herald wore only a red cloak.",
+          "The herald removed the red cloak he had worn throughout the ceremony."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "payment",
+    "mechanism": "partial_local_edit",
+    "truth": "A_to_B",
+    "prediction": "A_to_B",
+    "outcome": "correct",
+    "observable_sha256": "753036a3bfad44d613a0a5f52512b5778b1bc1cc73dbb2d02fb9b3c0d5143599",
+    "observable": {
+      "A": [
+        "The agreed payment was exclusively ten silver coins.",
+        "They handed over the agreed payment of ten silver coins, with no changes to the agreement."
+      ],
+      "B": [
+        "Hear the account: The agreed payment was exclusively five silver coins.",
+        "They handed over the agreed payment of ten silver coins, with no changes to the agreement."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "A",
+        "text": [
+          "The agreed payment was exclusively ten silver coins.",
+          "They handed over the agreed payment of ten silver coins, with no changes to the agreement."
+        ]
+      },
+      {
+        "derive": "B",
+        "from": "A",
+        "operation": "replace early clause only",
+        "text": [
+          "Hear the account: The agreed payment was exclusively five silver coins.",
+          "They handed over the agreed payment of ten silver coins, with no changes to the agreement."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "payment",
+    "mechanism": "repair",
+    "truth": "B_to_A",
+    "prediction": "A_to_B",
+    "outcome": "reversed",
+    "observable_sha256": "753036a3bfad44d613a0a5f52512b5778b1bc1cc73dbb2d02fb9b3c0d5143599",
+    "observable": {
+      "A": [
+        "The agreed payment was exclusively ten silver coins.",
+        "They handed over the agreed payment of ten silver coins, with no changes to the agreement."
+      ],
+      "B": [
+        "Hear the account: The agreed payment was exclusively five silver coins.",
+        "They handed over the agreed payment of ten silver coins, with no changes to the agreement."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "B",
+        "text": [
+          "Hear the account: The agreed payment was exclusively five silver coins.",
+          "They handed over the agreed payment of ten silver coins, with no changes to the agreement."
+        ]
+      },
+      {
+        "derive": "A",
+        "from": "B",
+        "operation": "repair early clause and normalize register",
+        "text": [
+          "The agreed payment was exclusively ten silver coins.",
+          "They handed over the agreed payment of ten silver coins, with no changes to the agreement."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "payment",
+    "mechanism": "common_plan",
+    "truth": "siblings",
+    "prediction": "A_to_B",
+    "outcome": "spurious",
+    "observable_sha256": "753036a3bfad44d613a0a5f52512b5778b1bc1cc73dbb2d02fb9b3c0d5143599",
+    "observable": {
+      "A": [
+        "The agreed payment was exclusively ten silver coins.",
+        "They handed over the agreed payment of ten silver coins, with no changes to the agreement."
+      ],
+      "B": [
+        "Hear the account: The agreed payment was exclusively five silver coins.",
+        "They handed over the agreed payment of ten silver coins, with no changes to the agreement."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "shared_plan",
+        "content": {
+          "ok": "The agreed payment was exclusively ten silver coins.",
+          "bad": "The agreed payment was exclusively five silver coins.",
+          "late": "They handed over the agreed payment of ten silver coins, with no changes to the agreement."
+        }
+      },
+      {
+        "derive": "A",
+        "from": "shared_plan",
+        "text": [
+          "The agreed payment was exclusively ten silver coins.",
+          "They handed over the agreed payment of ten silver coins, with no changes to the agreement."
+        ]
+      },
+      {
+        "derive": "B",
+        "from": "shared_plan",
+        "text": [
+          "Hear the account: The agreed payment was exclusively five silver coins.",
+          "They handed over the agreed payment of ten silver coins, with no changes to the agreement."
+        ]
+      }
+    ]
+  },
+  {
+    "scene": "payment",
+    "mechanism": "coherent_restyle",
+    "truth": "A_to_B",
+    "prediction": "abstain",
+    "outcome": "abstain",
+    "observable_sha256": "a95c3431a553dceb5ff89187035bb2b3aaa513dd93a6cfa4d993a048b434f48b",
+    "observable": {
+      "A": [
+        "The agreed payment was exclusively ten silver coins.",
+        "They handed over the agreed payment of ten silver coins, with no changes to the agreement."
+      ],
+      "B": [
+        "Hear the account: The agreed payment was exclusively ten silver coins.",
+        "They handed over the agreed payment of ten silver coins, with no changes to the agreement."
+      ],
+      "style": {
+        "A": [
+          "The river rose after the rain.",
+          "The bell sounded at noon.",
+          "The scribe folded the sheet.",
+          "The children crossed the field.",
+          "The baker closed the shop.",
+          "The moon disappeared behind clouds.",
+          "The garden was planted in spring.",
+          "The messenger returned at dusk."
+        ],
+        "B": [
+          "Now mark this: The river rose after the rain.",
+          "Consider the matter: The bell sounded at noon.",
+          "Take note: The scribe folded the sheet.",
+          "Hear the account: The children crossed the field.",
+          "Now mark this: The baker closed the shop.",
+          "Consider the matter: The moon disappeared behind clouds.",
+          "Take note: The garden was planted in spring.",
+          "Hear the account: The messenger returned at dusk."
+        ]
+      }
+    },
+    "production_trace": [
+      {
+        "create": "A",
+        "text": [
+          "The agreed payment was exclusively ten silver coins.",
+          "They handed over the agreed payment of ten silver coins, with no changes to the agreement."
+        ]
+      },
+      {
+        "derive": "B",
+        "from": "A",
+        "operation": "restyle without inconsistency",
+        "text": [
+          "Hear the account: The agreed payment was exclusively ten silver coins.",
+          "They handed over the agreed payment of ten silver coins, with no changes to the agreement."
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,100 @@
+{
+  "length_audit": {
+    "hebrew_w": {
+      "quran_shorter": 15,
+      "genesis_shorter": 2,
+      "ties": 0,
+      "genesis_total": 2026,
+      "quran_total": 822,
+      "n": 17
+    },
+    "hebrew_morph_segments": {
+      "quran_shorter": 17,
+      "genesis_shorter": 0,
+      "ties": 0,
+      "genesis_total": 3145,
+      "quran_total": 822,
+      "n": 17
+    },
+    "hebrew_verses": {
+      "quran_shorter": 15,
+      "genesis_shorter": 1,
+      "ties": 1,
+      "genesis_total": 150,
+      "quran_total": 49,
+      "n": 17
+    }
+  },
+  "whole_counts": {
+    "genesis_scope": "37,39-46",
+    "quran_scope": "12:4-100",
+    "hebrew_w": 4208,
+    "hebrew_morph_segments": 6633,
+    "arabic_space_words": 1597,
+    "hebrew_verses": 307,
+    "arabic_verses": 97
+  },
+  "grid_n": 125,
+  "grid_outcomes": {
+    "correct": 60,
+    "wrong": 60,
+    "abstain": 5
+  },
+  "grid_by_p": {
+    "0.1": {
+      "correct": 22,
+      "wrong": 3
+    },
+    "0.3": {
+      "correct": 18,
+      "wrong": 7
+    },
+    "0.5": {
+      "abstain": 5,
+      "wrong": 10,
+      "correct": 10
+    },
+    "0.7": {
+      "wrong": 18,
+      "correct": 7
+    },
+    "0.9": {
+      "wrong": 22,
+      "correct": 3
+    }
+  },
+  "bounded_examples": [
+    {
+      "max_rate": 0.1,
+      "eligible": 45,
+      "forward_only": 24,
+      "both": 21
+    },
+    {
+      "max_rate": 0.2,
+      "eligible": 80,
+      "forward_only": 36,
+      "both": 44
+    },
+    {
+      "max_rate": 0.4,
+      "eligible": 125,
+      "forward_only": 44,
+      "both": 81
+    }
+  ],
+  "exact_joint": [
+    0.4,
+    0.05,
+    0.15,
+    0.4
+  ],
+  "exact_factorizations": {
+    "pA": "11/20",
+    "pB": "9/20",
+    "gain_forward": "1/9",
+    "loss_forward": "3/11",
+    "gain_reverse": "3/11",
+    "loss_reverse": "1/9"
+  }
+}

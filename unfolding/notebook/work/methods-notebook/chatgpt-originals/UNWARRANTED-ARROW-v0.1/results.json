@@ -1,0 +1,26 @@
+{
+  "scenes": 12,
+  "histories": 48,
+  "observable_collision_groups": 12,
+  "outcomes": {
+    "correct": 12,
+    "reversed": 12,
+    "spurious": 12,
+    "abstain": 12
+  },
+  "by_mechanism": {
+    "coherent_restyle": {
+      "abstain": 12
+    },
+    "common_plan": {
+      "spurious": 12
+    },
+    "partial_local_edit": {
+      "correct": 12
+    },
+    "repair": {
+      "reversed": 12
+    }
+  },
+  "standing": "constructed witnesses, not empirical rates; same texts and style profiles under opposite known edit orders and sibling construction"
+}
