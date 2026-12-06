@@ -1,0 +1,15 @@
+== D {'top100_share': 0.714, 'hits': 55, 'of': 77, 'null_share': 0.0443, 'p_a': 0.0, 'median_rank': 7.0, 'null_median': 3398.0, 'p_b': 0.0, 'holds': True}
+   NT [('Matthew', 89, 74.05, 14.95), ('Luke', 81, 70.76, 10.24), ('John', 95, 87.79, 7.21), ('Mark', 60, 53.11, 6.89), ('Acts', 22, 18.17, 3.83), ('1 John', 11, 9.1, 1.9), ('1 Thessalonians', 8, 6.63, 1.37), ('2 Timothy', 2, 1.01, 0.99)]
+   LXX [('LXX 2 Esdras', 34, 27.33, 6.67), ('LXX Ezekiel', 20, 15.84, 4.16), ('LXX Baruch', 10, 8.46, 1.54), ('LXX Lamentations', 3, 1.51, 1.49), ('LXX Joshua', 31, 29.8, 1.2), ('LXX Song of Songs', 2, 1.15, 0.85), ('LXX Ruth', 2, 1.21, 0.79), ('LXX Joel', 1, 0.45, 0.55)]
+   Philo [('Philo Quis rerum divinarum heres sit', 1, 0.04, 0.96), ('Philo De aeternitate mundi', 0, 0.01, -0.01), ('Philo De opificio mundi', 0, 0.01, -0.01), ('Philo De vita contemplativa', 0, 0.01, -0.01), ('Philo De decalogo', 0, 0.01, -0.01), ('Philo De Cherubim', 0, 0.01, -0.01), ('Philo De specialibus legibus', 0, 0.01, -0.01), ('Philo De migratione Abrahami', 0, 0.01, -0.01)]
+   Josephus [('Josephus War', 1, 0.73, 0.27), ('Josephus Life', 0, 0.06, -0.06), ('Josephus Against Apion', 0, 0.13, -0.13), ('Josephus Antiquities', 0, 1.0, -1.0)]
+== N {'top100_share': 0.701, 'hits': 54, 'of': 77, 'null_share': 0.0411, 'p_a': 0.0, 'median_rank': 7.0, 'null_median': 3338.0, 'p_b': 0.0, 'holds': True}
+   NT [('Matthew', 88, 72.97, 15.03), ('Luke', 81, 70.36, 10.64), ('John', 96, 87.98, 8.02), ('Mark', 60, 53.21, 6.79), ('Acts', 22, 17.94, 4.06), ('1 John', 12, 9.19, 2.81), ('Romans', 15, 13.14, 1.86), ('1 Thessalonians', 8, 6.94, 1.06)]
+   LXX [('LXX 2 Esdras', 36, 28.05, 7.95), ('LXX Joshua', 33, 30.14, 2.86), ('LXX Ezekiel', 18, 15.91, 2.09), ('LXX Baruch', 9, 7.3, 1.7), ('LXX Lamentations', 3, 1.72, 1.28), ('LXX Song of Songs', 2, 1.13, 0.87), ('LXX Ruth', 2, 1.22, 0.78), ('LXX Joel', 1, 0.35, 0.65)]
+   Philo [('Philo Quis rerum divinarum heres sit', 1, 0.01, 0.99), ('Philo De Abrahamo', 0, 0.01, -0.01), ('Philo De opificio mundi', 0, 0.01, -0.01), ('Philo De ebrietate', 0, 0.01, -0.01), ('Philo De agricultura', 0, 0.01, -0.01), ('Philo De virtutibus', 0, 0.01, -0.01), ('Philo De praemiis et poenis', 0, 0.01, -0.01), ('Philo De vita Mosis', 0, 0.01, -0.01)]
+   Josephus [('Josephus War', 1, 0.78, 0.22), ('Josephus Life', 0, 0.04, -0.04), ('Josephus Against Apion', 0, 0.15, -0.15), ('Josephus Antiquities', 0, 0.91, -0.91)]
+written tho02.json
+
+real	0m59.723s
+user	0m59.482s
+sys	0m0.124s
