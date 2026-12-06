@@ -1,0 +1,1400 @@
+{
+ "Galatians | Revelation": {
+  "n": 296,
+  "tested": 1,
+  "generated": 139,
+  "read": 156,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl",
+   "paul/ops_map.json",
+   "paul/ord.json"
+  ]
+ },
+ "Matthew | Revelation": {
+  "n": 183,
+  "tested": 106,
+  "generated": 0,
+  "read": 64,
+  "failed": 13,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl",
+   "sources/rows.inventory.json"
+  ]
+ },
+ "Matthew | Septuagint": {
+  "n": 85,
+  "tested": 0,
+  "generated": 0,
+  "read": 85,
+  "failed": 0,
+  "records": [
+   "sources/rows.inventory.json"
+  ]
+ },
+ "Galatians | Septuagint": {
+  "n": 75,
+  "tested": 0,
+  "generated": 39,
+  "read": 36,
+  "failed": 0,
+  "records": [
+   "paul/ops_map.json",
+   "paul/ord.json"
+  ]
+ },
+ "Matthew | Scrolls": {
+  "n": 68,
+  "tested": 58,
+  "generated": 0,
+  "read": 0,
+  "failed": 10,
+  "records": [
+   "sources/rows.inventory.json"
+  ]
+ },
+ "Matthew | Thomas": {
+  "n": 43,
+  "tested": 40,
+  "generated": 0,
+  "read": 0,
+  "failed": 3,
+  "records": [
+   "thomas/composition.json"
+  ]
+ },
+ "Revelation | Thomas": {
+  "n": 40,
+  "tested": 40,
+  "generated": 0,
+  "read": 0,
+  "failed": 0,
+  "records": [
+   "thomas/composition.json"
+  ]
+ },
+ "Josephus | Matthew": {
+  "n": 38,
+  "tested": 38,
+  "generated": 0,
+  "read": 0,
+  "failed": 0,
+  "records": [
+   "sources/rows.inventory.json"
+  ]
+ },
+ "John | Thomas": {
+  "n": 37,
+  "tested": 37,
+  "generated": 0,
+  "read": 0,
+  "failed": 0,
+  "records": [
+   "thomas/composition.json",
+   "thomas/jt.json"
+  ]
+ },
+ "Mark | Matthew": {
+  "n": 36,
+  "tested": 24,
+  "generated": 0,
+  "read": 7,
+  "failed": 5,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl",
+   "sources/rows.inventory.json",
+   "thomas/composition.json"
+  ]
+ },
+ "Mark | Revelation": {
+  "n": 36,
+  "tested": 22,
+  "generated": 0,
+  "read": 9,
+  "failed": 5,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl",
+   "sources/rows.inventory.json"
+  ]
+ },
+ "Luke | Revelation": {
+  "n": 33,
+  "tested": 22,
+  "generated": 0,
+  "read": 7,
+  "failed": 4,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl",
+   "sources/rows.inventory.json"
+  ]
+ },
+ "Luke | Matthew": {
+  "n": 32,
+  "tested": 23,
+  "generated": 0,
+  "read": 5,
+  "failed": 4,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl",
+   "sources/rows.inventory.json",
+   "thomas/composition.json"
+  ]
+ },
+ "Septuagint | Thomas": {
+  "n": 29,
+  "tested": 23,
+  "generated": 0,
+  "read": 0,
+  "failed": 6,
+  "records": [
+   "thomas/composition.json"
+  ]
+ },
+ "Revelation | Scrolls": {
+  "n": 28,
+  "tested": 24,
+  "generated": 0,
+  "read": 0,
+  "failed": 4,
+  "records": [
+   "dss/rev/rev_check.json"
+  ]
+ },
+ "Luke | Thomas": {
+  "n": 27,
+  "tested": 27,
+  "generated": 0,
+  "read": 0,
+  "failed": 0,
+  "records": [
+   "thomas/composition.json"
+  ]
+ },
+ "Catholic letters | Galatians": {
+  "n": 26,
+  "tested": 0,
+  "generated": 0,
+  "read": 26,
+  "failed": 0,
+  "records": [
+   "paul/ops_map.json"
+  ]
+ },
+ "Mark | Thomas": {
+  "n": 23,
+  "tested": 23,
+  "generated": 0,
+  "read": 0,
+  "failed": 0,
+  "records": [
+   "thomas/composition.json"
+  ]
+ },
+ "Matthew | Philo": {
+  "n": 22,
+  "tested": 17,
+  "generated": 0,
+  "read": 4,
+  "failed": 1,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl",
+   "sources/rows.inventory.json"
+  ]
+ },
+ "Philo | Thomas": {
+  "n": 16,
+  "tested": 16,
+  "generated": 0,
+  "read": 0,
+  "failed": 0,
+  "records": [
+   "thomas/composition.json"
+  ]
+ },
+ "Matthew | Romans": {
+  "n": 12,
+  "tested": 12,
+  "generated": 0,
+  "read": 0,
+  "failed": 0,
+  "records": [
+   "sources/rows.inventory.json"
+  ]
+ },
+ "James | Matthew": {
+  "n": 11,
+  "tested": 11,
+  "generated": 0,
+  "read": 0,
+  "failed": 0,
+  "records": [
+   "sources/rows.inventory.json"
+  ]
+ },
+ "John | Revelation": {
+  "n": 10,
+  "tested": 5,
+  "generated": 0,
+  "read": 3,
+  "failed": 2,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl",
+   "sources/rows.inventory.json"
+  ]
+ },
+ "Philo | Revelation": {
+  "n": 10,
+  "tested": 6,
+  "generated": 0,
+  "read": 4,
+  "failed": 0,
+  "records": [
+   "sources/rows.inventory.json"
+  ]
+ },
+ "Luke | Mark": {
+  "n": 9,
+  "tested": 5,
+  "generated": 0,
+  "read": 1,
+  "failed": 3,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl",
+   "sources/rows.inventory.json",
+   "thomas/composition.json"
+  ]
+ },
+ "John | Matthew": {
+  "n": 8,
+  "tested": 5,
+  "generated": 0,
+  "read": 1,
+  "failed": 2,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl",
+   "sources/rows.inventory.json"
+  ]
+ },
+ "1 Corinthians | Matthew": {
+  "n": 8,
+  "tested": 8,
+  "generated": 0,
+  "read": 0,
+  "failed": 0,
+  "records": [
+   "sources/rows.inventory.json"
+  ]
+ },
+ "Galatians | Scrolls": {
+  "n": 8,
+  "tested": 0,
+  "generated": 0,
+  "read": 8,
+  "failed": 0,
+  "records": [
+   "paul/ops_map.json"
+  ]
+ },
+ "Galatians | Testaments (OCR)": {
+  "n": 6,
+  "tested": 0,
+  "generated": 0,
+  "read": 6,
+  "failed": 0,
+  "records": [
+   "paul/ops_map.json"
+  ]
+ },
+ "John | Luke": {
+  "n": 5,
+  "tested": 2,
+  "generated": 0,
+  "read": 1,
+  "failed": 2,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl",
+   "sources/rows.inventory.json"
+  ]
+ },
+ "1 Thessalonians | Matthew": {
+  "n": 5,
+  "tested": 5,
+  "generated": 0,
+  "read": 0,
+  "failed": 0,
+  "records": [
+   "sources/rows.inventory.json"
+  ]
+ },
+ "Galatians | Josephus": {
+  "n": 5,
+  "tested": 0,
+  "generated": 0,
+  "read": 5,
+  "failed": 0,
+  "records": [
+   "paul/ops_map.json"
+  ]
+ },
+ "1 Thessalonians | Revelation": {
+  "n": 5,
+  "tested": 1,
+  "generated": 0,
+  "read": 4,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "Hebrews | Revelation": {
+  "n": 5,
+  "tested": 2,
+  "generated": 0,
+  "read": 3,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "John | Mark": {
+  "n": 4,
+  "tested": 1,
+  "generated": 0,
+  "read": 1,
+  "failed": 2,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl",
+   "sources/rows.inventory.json"
+  ]
+ },
+ "1 Corinthians | Thomas": {
+  "n": 4,
+  "tested": 4,
+  "generated": 0,
+  "read": 0,
+  "failed": 0,
+  "records": [
+   "thomas/composition.json"
+  ]
+ },
+ "1 Corinthians | Revelation": {
+  "n": 4,
+  "tested": 2,
+  "generated": 0,
+  "read": 2,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "1 Peter | Matthew": {
+  "n": 3,
+  "tested": 3,
+  "generated": 0,
+  "read": 0,
+  "failed": 0,
+  "records": [
+   "sources/rows.inventory.json"
+  ]
+ },
+ "Hebrews | Matthew": {
+  "n": 3,
+  "tested": 3,
+  "generated": 0,
+  "read": 0,
+  "failed": 0,
+  "records": [
+   "sources/rows.inventory.json"
+  ]
+ },
+ "Colossians | Revelation": {
+  "n": 3,
+  "tested": 1,
+  "generated": 0,
+  "read": 2,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "Galatians | Matthew": {
+  "n": 2,
+  "tested": 2,
+  "generated": 0,
+  "read": 0,
+  "failed": 0,
+  "records": [
+   "sources/rows.inventory.json"
+  ]
+ },
+ "2 Corinthians | Matthew": {
+  "n": 2,
+  "tested": 2,
+  "generated": 0,
+  "read": 0,
+  "failed": 0,
+  "records": [
+   "sources/rows.inventory.json"
+  ]
+ },
+ "Romans | Thomas": {
+  "n": 2,
+  "tested": 2,
+  "generated": 0,
+  "read": 0,
+  "failed": 0,
+  "records": [
+   "thomas/composition.json"
+  ]
+ },
+ "Galatians | Thomas": {
+  "n": 2,
+  "tested": 2,
+  "generated": 0,
+  "read": 0,
+  "failed": 0,
+  "records": [
+   "thomas/composition.json"
+  ]
+ },
+ "Scrolls | Thomas": {
+  "n": 2,
+  "tested": 2,
+  "generated": 0,
+  "read": 0,
+  "failed": 0,
+  "records": [
+   "thomas/composition.json"
+  ]
+ },
+ "Ephesians | Thomas": {
+  "n": 2,
+  "tested": 2,
+  "generated": 0,
+  "read": 0,
+  "failed": 0,
+  "records": [
+   "thomas/composition.json"
+  ]
+ },
+ "Hebrews | Thomas": {
+  "n": 2,
+  "tested": 2,
+  "generated": 0,
+  "read": 0,
+  "failed": 0,
+  "records": [
+   "thomas/composition.json"
+  ]
+ },
+ "Galatians | Sibyllines (OCR)": {
+  "n": 2,
+  "tested": 0,
+  "generated": 0,
+  "read": 2,
+  "failed": 0,
+  "records": [
+   "paul/ops_map.json"
+  ]
+ },
+ "1 John | Revelation": {
+  "n": 2,
+  "tested": 1,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "Philippians | Revelation": {
+  "n": 2,
+  "tested": 0,
+  "generated": 0,
+  "read": 2,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "1 Thessalonians | Hebrews": {
+  "n": 2,
+  "tested": 0,
+  "generated": 0,
+  "read": 2,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "1 Thessalonians | Galatians": {
+  "n": 2,
+  "tested": 0,
+  "generated": 0,
+  "read": 2,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "1 Corinthians | 2 Corinthians": {
+  "n": 2,
+  "tested": 1,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "1 Corinthians | Colossians": {
+  "n": 2,
+  "tested": 1,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "1 Corinthians | Ephesians": {
+  "n": 2,
+  "tested": 1,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "2 Corinthians | Colossians": {
+  "n": 2,
+  "tested": 1,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "2 Corinthians | Ephesians": {
+  "n": 2,
+  "tested": 1,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "2 Corinthians | Revelation": {
+  "n": 2,
+  "tested": 1,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "Colossians | Ephesians": {
+  "n": 2,
+  "tested": 1,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "Ephesians | Revelation": {
+  "n": 2,
+  "tested": 1,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "1 Corinthians | Hebrews": {
+  "n": 2,
+  "tested": 1,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "1 Peter | Revelation": {
+  "n": 2,
+  "tested": 2,
+  "generated": 0,
+  "read": 0,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "Galatians | Hebrews": {
+  "n": 2,
+  "tested": 1,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "2 Thessalonians | Revelation": {
+  "n": 2,
+  "tested": 1,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "2 Thessalonians | Romans": {
+  "n": 2,
+  "tested": 1,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "Revelation | Romans": {
+  "n": 2,
+  "tested": 1,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "Acts | Revelation": {
+  "n": 2,
+  "tested": 0,
+  "generated": 0,
+  "read": 2,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "2 Timothy | Matthew": {
+  "n": 1,
+  "tested": 1,
+  "generated": 0,
+  "read": 0,
+  "failed": 0,
+  "records": [
+   "sources/rows.inventory.json"
+  ]
+ },
+ "1 Timothy | Matthew": {
+  "n": 1,
+  "tested": 1,
+  "generated": 0,
+  "read": 0,
+  "failed": 0,
+  "records": [
+   "sources/rows.inventory.json"
+  ]
+ },
+ "Matthew | Philippians": {
+  "n": 1,
+  "tested": 1,
+  "generated": 0,
+  "read": 0,
+  "failed": 0,
+  "records": [
+   "sources/rows.inventory.json"
+  ]
+ },
+ "2 Thessalonians | Matthew": {
+  "n": 1,
+  "tested": 1,
+  "generated": 0,
+  "read": 0,
+  "failed": 0,
+  "records": [
+   "sources/rows.inventory.json"
+  ]
+ },
+ "Colossians | Matthew": {
+  "n": 1,
+  "tested": 1,
+  "generated": 0,
+  "read": 0,
+  "failed": 0,
+  "records": [
+   "sources/rows.inventory.json"
+  ]
+ },
+ "2 Peter | Matthew": {
+  "n": 1,
+  "tested": 1,
+  "generated": 0,
+  "read": 0,
+  "failed": 0,
+  "records": [
+   "sources/rows.inventory.json"
+  ]
+ },
+ "Plato | Thomas": {
+  "n": 1,
+  "tested": 1,
+  "generated": 0,
+  "read": 0,
+  "failed": 0,
+  "records": [
+   "thomas/composition.json"
+  ]
+ },
+ "1 John | Thomas": {
+  "n": 1,
+  "tested": 1,
+  "generated": 0,
+  "read": 0,
+  "failed": 0,
+  "records": [
+   "thomas/composition.json"
+  ]
+ },
+ "1 Timothy | Thomas": {
+  "n": 1,
+  "tested": 1,
+  "generated": 0,
+  "read": 0,
+  "failed": 0,
+  "records": [
+   "thomas/composition.json"
+  ]
+ },
+ "James | Thomas": {
+  "n": 1,
+  "tested": 1,
+  "generated": 0,
+  "read": 0,
+  "failed": 0,
+  "records": [
+   "thomas/composition.json"
+  ]
+ },
+ "Catholic letters | Revelation": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "paul/ops_map.json"
+  ]
+ },
+ "Galatians | Philo": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "paul/ops_map.json"
+  ]
+ },
+ "James | Revelation": {
+  "n": 1,
+  "tested": 1,
+  "generated": 0,
+  "read": 0,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "1 Thessalonians | 2 Timothy": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "2 Timothy | Galatians": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "2 Timothy | Revelation": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "1 Corinthians | 1 Peter": {
+  "n": 1,
+  "tested": 1,
+  "generated": 0,
+  "read": 0,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "1 Peter | Hebrews": {
+  "n": 1,
+  "tested": 1,
+  "generated": 0,
+  "read": 0,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "2 Peter | Galatians": {
+  "n": 1,
+  "tested": 1,
+  "generated": 0,
+  "read": 0,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "2 Peter | Hebrews": {
+  "n": 1,
+  "tested": 1,
+  "generated": 0,
+  "read": 0,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "2 Peter | Revelation": {
+  "n": 1,
+  "tested": 1,
+  "generated": 0,
+  "read": 0,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "1 John | 1 Peter": {
+  "n": 1,
+  "tested": 1,
+  "generated": 0,
+  "read": 0,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "1 John | 2 Thessalonians": {
+  "n": 1,
+  "tested": 1,
+  "generated": 0,
+  "read": 0,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "1 John | Romans": {
+  "n": 1,
+  "tested": 1,
+  "generated": 0,
+  "read": 0,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "1 Peter | 2 Thessalonians": {
+  "n": 1,
+  "tested": 1,
+  "generated": 0,
+  "read": 0,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "1 Peter | Romans": {
+  "n": 1,
+  "tested": 1,
+  "generated": 0,
+  "read": 0,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "1 Corinthians | 1 Thessalonians": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "1 Corinthians | 2 Thessalonians": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "1 Corinthians | Galatians": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "1 Corinthians | Jude": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "1 Corinthians | Philippians": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "1 Corinthians | Romans": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "1 Thessalonians | 2 Corinthians": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "1 Thessalonians | 2 Thessalonians": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "1 Thessalonians | Colossians": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "1 Thessalonians | Ephesians": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "1 Thessalonians | Jude": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "1 Thessalonians | Philippians": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "1 Thessalonians | Romans": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "2 Corinthians | 2 Thessalonians": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "2 Corinthians | Galatians": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "2 Corinthians | Hebrews": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "2 Corinthians | Jude": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "2 Corinthians | Philippians": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "2 Corinthians | Romans": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "2 Thessalonians | Colossians": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "2 Thessalonians | Ephesians": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "2 Thessalonians | Galatians": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "2 Thessalonians | Hebrews": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "2 Thessalonians | Jude": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "2 Thessalonians | Philippians": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "Colossians | Galatians": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "Colossians | Hebrews": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "Colossians | Jude": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "Colossians | Philippians": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "Colossians | Romans": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "Ephesians | Galatians": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "Ephesians | Hebrews": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "Ephesians | Jude": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "Ephesians | Philippians": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "Ephesians | Romans": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "Galatians | Jude": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "Galatians | Philippians": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "Galatians | Romans": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "Hebrews | Jude": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "Hebrews | Philippians": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "Hebrews | Romans": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "Jude | Philippians": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "Jude | Revelation": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "Jude | Romans": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ },
+ "Philippians | Romans": {
+  "n": 1,
+  "tested": 0,
+  "generated": 0,
+  "read": 1,
+  "failed": 0,
+  "records": [
+   "alexanarch:files/EA-HK-REVFIRST-02/kernel/03-relations.jsonl"
+  ]
+ }
+}

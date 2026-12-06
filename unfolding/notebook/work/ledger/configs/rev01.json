@@ -1,0 +1,277 @@
+{
+ "n_targets": [
+  [
+   [
+    "GRr",
+    "test"
+   ],
+   84
+  ],
+  [
+   [
+    "GRg",
+    "tune"
+   ],
+   76
+  ],
+  [
+   [
+    "GRr",
+    "tune"
+   ],
+   66
+  ],
+  [
+   [
+    "GRg",
+    "test"
+   ],
+   63
+  ],
+  [
+   [
+    "MR",
+    "test"
+   ],
+   58
+  ],
+  [
+   [
+    "MR",
+    "tune"
+   ],
+   47
+  ]
+ ],
+ "selected": {
+  "w": 1,
+  "D": 200,
+  "opp": false,
+  "k": 1,
+  "T": 22,
+  "tune_recall": 0.056910569105691054,
+  "tune_null_recall": 0.0,
+  "fdr": 0.06162534435261708,
+  "links_obs": 7260,
+  "links_null": 447.4
+ },
+ "held_out": {
+  "MR|tune": {
+   "n": 47,
+   "recall": 0.0851063829787234,
+   "null_recall": 0.0
+  },
+  "MR|test": {
+   "n": 58,
+   "recall": 0.05172413793103448,
+   "null_recall": 0.0034482758620689655
+  },
+  "GRg|tune": {
+   "n": 76,
+   "recall": 0.039473684210526314,
+   "null_recall": 0.0
+  },
+  "GRg|test": {
+   "n": 63,
+   "recall": 0.031746031746031744,
+   "null_recall": 0.0
+  },
+  "GRr|tune": {
+   "n": 66,
+   "recall": 0.07575757575757576,
+   "null_recall": 0.0
+  },
+  "GRr|test": {
+   "n": 84,
+   "recall": 0.03571428571428571,
+   "null_recall": 0.0
+  }
+ },
+ "opp_on_off": {
+  "on": false,
+  "recall_sel": 0.06666666666666667,
+  "recall_alt": 0.09523809523809523
+ },
+ "frontier": [
+  {
+   "recall": 0.056910569105691054,
+   "T": 22,
+   "setting": [
+    1,
+    200,
+    false,
+    1
+   ],
+   "fdr": 0.062,
+   "null_recall": 0.0
+  },
+  {
+   "recall": 0.056910569105691054,
+   "T": 22,
+   "setting": [
+    1,
+    200,
+    false,
+    2
+   ],
+   "fdr": 0.062,
+   "null_recall": 0.0
+  },
+  {
+   "recall": 0.056910569105691054,
+   "T": 21,
+   "setting": [
+    1,
+    200,
+    false,
+    1
+   ],
+   "fdr": 0.09,
+   "null_recall": 0.002
+  },
+  {
+   "recall": 0.056910569105691054,
+   "T": 21,
+   "setting": [
+    1,
+    200,
+    false,
+    2
+   ],
+   "fdr": 0.09,
+   "null_recall": 0.002
+  },
+  {
+   "recall": 0.04878048780487805,
+   "T": 20,
+   "setting": [
+    1,
+    120,
+    false,
+    1
+   ],
+   "fdr": 0.068,
+   "null_recall": 0.002
+  },
+  {
+   "recall": 0.04878048780487805,
+   "T": 20,
+   "setting": [
+    1,
+    120,
+    false,
+    2
+   ],
+   "fdr": 0.068,
+   "null_recall": 0.002
+  },
+  {
+   "recall": 0.04065040650406504,
+   "T": 22,
+   "setting": [
+    1,
+    60,
+    false,
+    1
+   ],
+   "fdr": 0.008,
+   "null_recall": 0.0
+  },
+  {
+   "recall": 0.04065040650406504,
+   "T": 22,
+   "setting": [
+    1,
+    60,
+    false,
+    2
+   ],
+   "fdr": 0.008,
+   "null_recall": 0.0
+  },
+  {
+   "recall": 0.04065040650406504,
+   "T": 22,
+   "setting": [
+    1,
+    120,
+    false,
+    1
+   ],
+   "fdr": 0.023,
+   "null_recall": 0.0
+  },
+  {
+   "recall": 0.04065040650406504,
+   "T": 22,
+   "setting": [
+    1,
+    120,
+    false,
+    2
+   ],
+   "fdr": 0.023,
+   "null_recall": 0.0
+  },
+  {
+   "recall": 0.04065040650406504,
+   "T": 21,
+   "setting": [
+    1,
+    60,
+    false,
+    1
+   ],
+   "fdr": 0.013,
+   "null_recall": 0.002
+  },
+  {
+   "recall": 0.04065040650406504,
+   "T": 21,
+   "setting": [
+    1,
+    60,
+    false,
+    2
+   ],
+   "fdr": 0.013,
+   "null_recall": 0.002
+  },
+  {
+   "recall": 0.04065040650406504,
+   "T": 21,
+   "setting": [
+    1,
+    120,
+    false,
+    1
+   ],
+   "fdr": 0.041,
+   "null_recall": 0.002
+  },
+  {
+   "recall": 0.04065040650406504,
+   "T": 21,
+   "setting": [
+    1,
+    120,
+    false,
+    2
+   ],
+   "fdr": 0.041,
+   "null_recall": 0.002
+  },
+  {
+   "recall": 0.04065040650406504,
+   "T": 20,
+   "setting": [
+    1,
+    60,
+    false,
+    1
+   ],
+   "fdr": 0.02,
+   "null_recall": 0.002
+  }
+ ]
+}

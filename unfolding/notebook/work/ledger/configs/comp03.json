@@ -1,0 +1,2682 @@
+{
+ "decisive: received + ours (probable, certain)": {
+  "main": {
+   "A": "NT:RE",
+   "B": "NT:GA",
+   "fields": 25,
+   "obs": 5,
+   "obs1": 10,
+   "mean": 7.33,
+   "z": -1.07,
+   "p_low": 0.2052,
+   "rows": [
+    {
+     "field": "Βασιλειῶν_Γʹ 19",
+     "A": [
+      18
+     ],
+     "B": [
+      8,
+      15
+     ],
+     "both": 0,
+     "salA": 1,
+     "salB": 2,
+     "size": 21,
+     "from_RE": {
+      "18": [
+       "ours (REV06-11, probable)"
+      ]
+     },
+     "from_GA": {
+      "8": [
+       "ours (GAL, probable)"
+      ],
+      "15": [
+       "ours (GAL, probable)"
+      ]
+     }
+    },
+    {
+     "field": "Γένεσις 1",
+     "A": [
+      21
+     ],
+     "B": [
+      14,
+      27
+     ],
+     "both": 0,
+     "salA": 2,
+     "salB": 1,
+     "size": 31,
+     "from_RE": {
+      "21": [
+       "Charles 1920"
+      ]
+     },
+     "from_GA": {
+      "14": [
+       "ours (GAL, probable)"
+      ],
+      "27": [
+       "ours (GAL, certain)"
+      ]
+     }
+    },
+    {
+     "field": "Γένεσις 12",
+     "A": [
+      3
+     ],
+     "B": [
+      3,
+      7
+     ],
+     "both": 1,
+     "salA": 1,
+     "salB": 1,
+     "size": 20,
+     "from_RE": {
+      "3": [
+       "ours (REV01-05, probable)"
+      ]
+     },
+     "from_GA": {
+      "3": [
+       "Burton/Lightfoot",
+       "Swete 1900",
+       "WH"
+      ],
+      "7": [
+       "WH"
+      ]
+     }
+    },
+    {
+     "field": "Γένεσις 15",
+     "A": [
+      5,
+      18
+     ],
+     "B": [
+      4,
+      6
+     ],
+     "both": 0,
+     "salA": 15,
+     "salB": 1,
+     "size": 18,
+     "from_RE": {
+      "5": [
+       "ours (REV06-11, probable)"
+      ],
+      "18": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH"
+      ]
+     },
+     "from_GA": {
+      "4": [
+       "ours (GAL, probable)"
+      ],
+      "6": [
+       "Burton/Lightfoot",
+       "Swete 1900",
+       "WH"
+      ]
+     }
+    },
+    {
+     "field": "Δευτερονόμιον 6",
+     "A": [
+      8
+     ],
+     "B": [
+      4
+     ],
+     "both": 0,
+     "salA": 1,
+     "salB": 1,
+     "size": 25,
+     "from_RE": {
+      "8": [
+       "ours (REV12-17, probable)"
+      ]
+     },
+     "from_GA": {
+      "4": [
+       "ours (GAL, certain)"
+      ]
+     }
+    },
+    {
+     "field": "Δευτερονόμιον 10",
+     "A": [
+      17
+     ],
+     "B": [
+      16,
+      17
+     ],
+     "both": 1,
+     "salA": 1,
+     "salB": 1,
+     "size": 22,
+     "from_RE": {
+      "17": [
+       "Swete 1906",
+       "WH"
+      ]
+     },
+     "from_GA": {
+      "16": [
+       "ours (GAL, probable)"
+      ],
+      "17": [
+       "ours (GAL, probable)"
+      ]
+     }
+    },
+    {
+     "field": "Δευτερονόμιον 13",
+     "A": [
+      1
+     ],
+     "B": [
+      1,
+      15
+     ],
+     "both": 1,
+     "salA": 1,
+     "salB": 1.5,
+     "size": 18,
+     "from_RE": {
+      "1": [
+       "ours (REV12-17, probable)"
+      ]
+     },
+     "from_GA": {
+      "1": [
+       "ours (GAL, probable)"
+      ],
+      "15": [
+       "ours (GAL, probable)"
+      ]
+     }
+    },
+    {
+     "field": "Δευτερονόμιον 28",
+     "A": [
+      35,
+      61
+     ],
+     "B": [
+      58
+     ],
+     "both": 0,
+     "salA": 2,
+     "salB": 1,
+     "size": 68,
+     "from_RE": {
+      "35": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH"
+      ],
+      "61": [
+       "ours (REV18-22, probable)"
+      ]
+     },
+     "from_GA": {
+      "58": [
+       "ours (GAL, probable)"
+      ]
+     }
+    },
+    {
+     "field": "Δευτερονόμιον 29",
+     "A": [
+      20
+     ],
+     "B": [
+      20
+     ],
+     "both": 1,
+     "salA": 1,
+     "salB": 1,
+     "size": 29,
+     "from_RE": {
+      "20": [
+       "Swete 1906",
+       "WH"
+      ]
+     },
+     "from_GA": {
+      "20": [
+       "ours (GAL, certain)"
+      ]
+     }
+    },
+    {
+     "field": "Λευϊτικόν 26",
+     "A": [
+      12,
+      21,
+      26
+     ],
+     "B": [
+      13,
+      46
+     ],
+     "both": 0,
+     "salA": 1,
+     "salB": 1,
+     "size": 46,
+     "from_RE": {
+      "12": [
+       "Charles 1920",
+       "ours (REV01-05, probable)"
+      ],
+      "21": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH"
+      ],
+      "26": [
+       "ours (REV06-11, probable)"
+      ]
+     },
+     "from_GA": {
+      "13": [
+       "ours (GAL, probable)"
+      ],
+      "46": [
+       "ours (GAL, probable)"
+      ]
+     }
+    },
+    {
+     "field": "Μακκαβαίων_Βʹ 2",
+     "A": [
+      8
+     ],
+     "B": [
+      21
+     ],
+     "both": 0,
+     "salA": 1,
+     "salB": 2,
+     "size": 32,
+     "from_RE": {
+      "8": [
+       "ours (REV06-11, probable)"
+      ]
+     },
+     "from_GA": {
+      "21": [
+       "ours (GAL, probable)"
+      ]
+     }
+    },
+    {
+     "field": "Ψαλμοί 86",
+     "A": [
+      1,
+      2
+     ],
+     "B": [
+      5
+     ],
+     "both": 0,
+     "salA": 1,
+     "salB": 1,
+     "size": 7,
+     "from_RE": {
+      "1": [
+       "Swete 1906"
+      ],
+      "2": [
+       "Charles 1920",
+       "WH"
+      ]
+     },
+     "from_GA": {
+      "5": [
+       "ours (GAL, probable)"
+      ]
+     }
+    },
+    {
+     "field": "Ἔξοδος 12",
+     "A": [
+      6
+     ],
+     "B": [
+      40
+     ],
+     "both": 0,
+     "salA": 1,
+     "salB": 1,
+     "size": 51,
+     "from_RE": {
+      "6": [
+       "Swete 1906"
+      ]
+     },
+     "from_GA": {
+      "40": [
+       "Burton/Lightfoot"
+      ]
+     }
+    },
+    {
+     "field": "Ἔσδρας_Βʹ 19",
+     "A": [
+      6
+     ],
+     "B": [
+      29
+     ],
+     "both": 0,
+     "salA": 1,
+     "salB": 2,
+     "size": 38,
+     "from_RE": {
+      "6": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH"
+      ]
+     },
+     "from_GA": {
+      "29": [
+       "ours (GAL, probable)"
+      ]
+     }
+    },
+    {
+     "field": "Ἠσαΐας 44",
+     "A": [
+      6,
+      23,
+      27
+     ],
+     "B": [
+      3
+     ],
+     "both": 0,
+     "salA": 1,
+     "salB": 1,
+     "size": 28,
+     "from_RE": {
+      "6": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH"
+      ],
+      "23": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH",
+       "ours (REV18-22, possible)"
+      ],
+      "27": [
+       "Swete 1906",
+       "WH"
+      ]
+     },
+     "from_GA": {
+      "3": [
+       "ours (GAL, probable)"
+      ]
+     }
+    },
+    {
+     "field": "Ἠσαΐας 49",
+     "A": [
+      2,
+      10,
+      12,
+      23,
+      26
+     ],
+     "B": [
+      1,
+      3,
+      4,
+      6
+     ],
+     "both": 0,
+     "salA": 2.2,
+     "salB": 1,
+     "size": 25,
+     "from_RE": {
+      "2": [
+       "Charles 1920",
+       "Swete 1906",
+       "ours (REV18-22, probable)"
+      ],
+      "10": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH"
+      ],
+      "12": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH"
+      ],
+      "23": [
+       "Swete 1906",
+       "WH"
+      ],
+      "26": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH",
+       "ours (REV12-17, probable)"
+      ]
+     },
+     "from_GA": {
+      "1": [
+       "WH"
+      ],
+      "3": [
+       "ours (GAL, probable)"
+      ],
+      "4": [
+       "ours (GAL, possible)",
+       "ours (GAL, probable)"
+      ],
+      "6": [
+       "ours (GAL, probable)"
+      ]
+     }
+    },
+    {
+     "field": "Ἠσαΐας 53",
+     "A": [
+      7,
+      9
+     ],
+     "B": [
+      1
+     ],
+     "both": 0,
+     "salA": 1,
+     "salB": 1,
+     "size": 12,
+     "from_RE": {
+      "7": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH"
+      ],
+      "9": [
+       "Swete 1906",
+       "WH"
+      ]
+     },
+     "from_GA": {
+      "1": [
+       "ours (GAL, probable)"
+      ]
+     }
+    },
+    {
+     "field": "Ἠσαΐας 54",
+     "A": [
+      11,
+      12
+     ],
+     "B": [
+      1
+     ],
+     "both": 0,
+     "salA": 2.5,
+     "salB": 1,
+     "size": 17,
+     "from_RE": {
+      "11": [
+       "Charles 1920",
+       "Swete 1906"
+      ],
+      "12": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH",
+       "ours (REV18-22, probable)"
+      ]
+     },
+     "from_GA": {
+      "1": [
+       "Burton/Lightfoot",
+       "Swete 1900",
+       "WH",
+       "ours (GAL, probable)"
+      ]
+     }
+    },
+    {
+     "field": "Ἠσαΐας 65",
+     "A": [
+      15,
+      16,
+      17,
+      19
+     ],
+     "B": [
+      17
+     ],
+     "both": 1,
+     "salA": 4.75,
+     "salB": 1,
+     "size": 23,
+     "from_RE": {
+      "15": [
+       "Swete 1906",
+       "WH"
+      ],
+      "16": [
+       "ours (REV01-05, probable)"
+      ],
+      "17": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH"
+      ],
+      "19": [
+       "WH"
+      ]
+     },
+     "from_GA": {
+      "17": [
+       "ours (GAL, probable)"
+      ]
+     }
+    },
+    {
+     "field": "Ἠσαΐας 66",
+     "A": [
+      6,
+      7,
+      22,
+      23
+     ],
+     "B": [
+      8
+     ],
+     "both": 0,
+     "salA": 4.25,
+     "salB": 1,
+     "size": 24,
+     "from_RE": {
+      "6": [
+       "WH"
+      ],
+      "7": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH"
+      ],
+      "22": [
+       "Swete 1906",
+       "WH"
+      ],
+      "23": [
+       "WH",
+       "ours (REV12-17, possible)"
+      ]
+     },
+     "from_GA": {
+      "8": [
+       "ours (GAL, probable)"
+      ]
+     }
+    },
+    {
+     "field": "Ἱερεμίας 1",
+     "A": [
+      10
+     ],
+     "B": [
+      5
+     ],
+     "both": 0,
+     "salA": 13,
+     "salB": 1,
+     "size": 19,
+     "from_RE": {
+      "10": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH"
+      ]
+     },
+     "from_GA": {
+      "5": [
+       "ours (GAL, probable)"
+      ]
+     }
+    },
+    {
+     "field": "Ἱερεμίας 2",
+     "A": [
+      2,
+      13
+     ],
+     "B": [
+      11
+     ],
+     "both": 0,
+     "salA": 4,
+     "salB": 1,
+     "size": 34,
+     "from_RE": {
+      "2": [
+       "ours (REV01-05, probable)"
+      ],
+      "13": [
+       "Swete 1906",
+       "WH",
+       "ours (REV18-22, certain)"
+      ]
+     },
+     "from_GA": {
+      "11": [
+       "ours (GAL, probable)"
+      ]
+     }
+    },
+    {
+     "field": "Ἱερεμίας 5",
+     "A": [
+      14
+     ],
+     "B": [
+      7
+     ],
+     "both": 0,
+     "salA": 1,
+     "salB": 1,
+     "size": 31,
+     "from_RE": {
+      "14": [
+       "Charles 1920",
+       "WH"
+      ]
+     },
+     "from_GA": {
+      "7": [
+       "ours (GAL, probable)"
+      ]
+     }
+    },
+    {
+     "field": "Ἱερεμίας 9",
+     "A": [
+      11
+     ],
+     "B": [
+      24,
+      25,
+      26
+     ],
+     "both": 0,
+     "salA": 1,
+     "salB": 3.33,
+     "size": 26,
+     "from_RE": {
+      "11": [
+       "Swete 1906",
+       "WH"
+      ]
+     },
+     "from_GA": {
+      "24": [
+       "ours (GAL, probable)"
+      ],
+      "25": [
+       "ours (GAL, probable)"
+      ],
+      "26": [
+       "ours (GAL, probable)"
+      ]
+     }
+    },
+    {
+     "field": "Ὡσηέ 10",
+     "A": [
+      8
+     ],
+     "B": [
+      12
+     ],
+     "both": 0,
+     "salA": 1,
+     "salB": 1,
+     "size": 15,
+     "from_RE": {
+      "8": [
+       "Charles 1920",
+       "WH"
+      ]
+     },
+     "from_GA": {
+      "12": [
+       "ours (GAL, probable)"
+      ]
+     }
+    }
+   ]
+  },
+  "others": {
+   "fields": 19,
+   "obs": 11,
+   "mean": 10.83,
+   "z": 0.07,
+   "p_low": 0.6189
+  },
+  "C1": {
+   "p_low": 0.2052,
+   "z": -1.07,
+   "holds": false
+  },
+  "C2": {
+   "re_ga_z": -1.07,
+   "re_others_z": 0.07,
+   "holds": "True"
+  },
+  "C3": {
+   "re_more_salient": 9,
+   "ga_more_salient": 5,
+   "sign_p": 0.21197509765625,
+   "holds": true
+  }
+ },
+ "received + ours (all confidences)": {
+  "main": {
+   "A": "NT:RE",
+   "B": "NT:GA",
+   "fields": 43,
+   "obs": 9,
+   "obs1": 21,
+   "mean": 12.88,
+   "z": -1.37,
+   "p_low": 0.1128,
+   "rows": [
+    {
+     "field": "Βασιλειῶν_Βʹ 7",
+     "A": [
+      14
+     ],
+     "B": [
+      12
+     ],
+     "both": 0,
+     "salA": 1,
+     "salB": 1,
+     "size": 29,
+     "from_RE": {
+      "14": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH"
+      ]
+     },
+     "from_GA": {
+      "12": [
+       "ours (GAL, possible)"
+      ]
+     }
+    },
+    {
+     "field": "Βασιλειῶν_Γʹ 19",
+     "A": [
+      18
+     ],
+     "B": [
+      8,
+      10,
+      15
+     ],
+     "both": 0,
+     "salA": 1,
+     "salB": 1.67,
+     "size": 21,
+     "from_RE": {
+      "18": [
+       "ours (REV06-11, probable)"
+      ]
+     },
+     "from_GA": {
+      "8": [
+       "ours (GAL, probable)"
+      ],
+      "10": [
+       "ours (GAL, possible)"
+      ],
+      "15": [
+       "ours (GAL, probable)"
+      ]
+     }
+    },
+    {
+     "field": "Γένεσις 1",
+     "A": [
+      21
+     ],
+     "B": [
+      14,
+      27
+     ],
+     "both": 0,
+     "salA": 2,
+     "salB": 1,
+     "size": 31,
+     "from_RE": {
+      "21": [
+       "Charles 1920"
+      ]
+     },
+     "from_GA": {
+      "14": [
+       "ours (GAL, probable)"
+      ],
+      "27": [
+       "ours (GAL, certain)"
+      ]
+     }
+    },
+    {
+     "field": "Γένεσις 3",
+     "A": [
+      1,
+      13,
+      15,
+      16,
+      22
+     ],
+     "B": [
+      15
+     ],
+     "both": 1,
+     "salA": 1.2,
+     "salB": 1,
+     "size": 24,
+     "from_RE": {
+      "1": [
+       "WH"
+      ],
+      "13": [
+       "Charles 1920",
+       "Swete 1906"
+      ],
+      "15": [
+       "ours (REV12-17, certain)"
+      ],
+      "16": [
+       "ours (REV12-17, probable)"
+      ],
+      "22": [
+       "Swete 1906",
+       "WH"
+      ]
+     },
+     "from_GA": {
+      "15": [
+       "ours (GAL, possible)"
+      ]
+     }
+    },
+    {
+     "field": "Γένεσις 6",
+     "A": [
+      13
+     ],
+     "B": [
+      3
+     ],
+     "both": 0,
+     "salA": 3,
+     "salB": 1,
+     "size": 22,
+     "from_RE": {
+      "13": [
+       "ours (REV06-11, possible)"
+      ]
+     },
+     "from_GA": {
+      "3": [
+       "ours (GAL, possible)"
+      ]
+     }
+    },
+    {
+     "field": "Γένεσις 12",
+     "A": [
+      3
+     ],
+     "B": [
+      3,
+      7
+     ],
+     "both": 1,
+     "salA": 1,
+     "salB": 1,
+     "size": 20,
+     "from_RE": {
+      "3": [
+       "ours (REV01-05, probable)"
+      ]
+     },
+     "from_GA": {
+      "3": [
+       "Burton/Lightfoot",
+       "Swete 1900",
+       "WH"
+      ],
+      "7": [
+       "WH"
+      ]
+     }
+    },
+    {
+     "field": "Γένεσις 13",
+     "A": [
+      16
+     ],
+     "B": [
+      15
+     ],
+     "both": 0,
+     "salA": 1,
+     "salB": 1,
+     "size": 18,
+     "from_RE": {
+      "16": [
+       "ours (REV06-11, possible)"
+      ]
+     },
+     "from_GA": {
+      "15": [
+       "Burton/Lightfoot",
+       "WH"
+      ]
+     }
+    },
+    {
+     "field": "Γένεσις 15",
+     "A": [
+      5,
+      18
+     ],
+     "B": [
+      4,
+      6,
+      7
+     ],
+     "both": 0,
+     "salA": 15,
+     "salB": 1,
+     "size": 18,
+     "from_RE": {
+      "5": [
+       "ours (REV06-11, probable)"
+      ],
+      "18": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH"
+      ]
+     },
+     "from_GA": {
+      "4": [
+       "ours (GAL, probable)"
+      ],
+      "6": [
+       "Burton/Lightfoot",
+       "Swete 1900",
+       "WH"
+      ],
+      "7": [
+       "ours (GAL, possible)"
+      ]
+     }
+    },
+    {
+     "field": "Δανιήλ 1",
+     "A": [
+      12
+     ],
+     "B": [
+      8
+     ],
+     "both": 0,
+     "salA": 1,
+     "salB": 1,
+     "size": 21,
+     "from_RE": {
+      "12": [
+       "Swete 1906",
+       "WH"
+      ]
+     },
+     "from_GA": {
+      "8": [
+       "ours (GAL, possible)"
+      ]
+     }
+    },
+    {
+     "field": "Δευτερονόμιον 6",
+     "A": [
+      8
+     ],
+     "B": [
+      4
+     ],
+     "both": 0,
+     "salA": 1,
+     "salB": 1,
+     "size": 25,
+     "from_RE": {
+      "8": [
+       "ours (REV12-17, probable)"
+      ]
+     },
+     "from_GA": {
+      "4": [
+       "ours (GAL, certain)"
+      ]
+     }
+    },
+    {
+     "field": "Δευτερονόμιον 10",
+     "A": [
+      17
+     ],
+     "B": [
+      16,
+      17
+     ],
+     "both": 1,
+     "salA": 1,
+     "salB": 1,
+     "size": 22,
+     "from_RE": {
+      "17": [
+       "Swete 1906",
+       "WH"
+      ]
+     },
+     "from_GA": {
+      "16": [
+       "ours (GAL, probable)"
+      ],
+      "17": [
+       "ours (GAL, probable)"
+      ]
+     }
+    },
+    {
+     "field": "Δευτερονόμιον 13",
+     "A": [
+      1
+     ],
+     "B": [
+      1,
+      15
+     ],
+     "both": 1,
+     "salA": 1,
+     "salB": 1.5,
+     "size": 18,
+     "from_RE": {
+      "1": [
+       "ours (REV12-17, probable)"
+      ]
+     },
+     "from_GA": {
+      "1": [
+       "ours (GAL, probable)"
+      ],
+      "15": [
+       "ours (GAL, probable)"
+      ]
+     }
+    },
+    {
+     "field": "Δευτερονόμιον 23",
+     "A": [
+      18
+     ],
+     "B": [
+      1
+     ],
+     "both": 0,
+     "salA": 1,
+     "salB": 4,
+     "size": 23,
+     "from_RE": {
+      "18": [
+       "ours (REV18-22, possible)"
+      ]
+     },
+     "from_GA": {
+      "1": [
+       "ours (GAL, probable)"
+      ]
+     }
+    },
+    {
+     "field": "Δευτερονόμιον 28",
+     "A": [
+      35,
+      61
+     ],
+     "B": [
+      54,
+      58
+     ],
+     "both": 0,
+     "salA": 2,
+     "salB": 1.5,
+     "size": 68,
+     "from_RE": {
+      "35": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH"
+      ],
+      "61": [
+       "ours (REV18-22, probable)"
+      ]
+     },
+     "from_GA": {
+      "54": [
+       "ours (GAL, possible)"
+      ],
+      "58": [
+       "ours (GAL, probable)"
+      ]
+     }
+    },
+    {
+     "field": "Δευτερονόμιον 29",
+     "A": [
+      20
+     ],
+     "B": [
+      20
+     ],
+     "both": 1,
+     "salA": 1,
+     "salB": 1,
+     "size": 29,
+     "from_RE": {
+      "20": [
+       "Swete 1906",
+       "WH"
+      ]
+     },
+     "from_GA": {
+      "20": [
+       "ours (GAL, certain)"
+      ]
+     }
+    },
+    {
+     "field": "Λευϊτικόν 26",
+     "A": [
+      12,
+      21,
+      26
+     ],
+     "B": [
+      13,
+      46
+     ],
+     "both": 0,
+     "salA": 1,
+     "salB": 1,
+     "size": 46,
+     "from_RE": {
+      "12": [
+       "Charles 1920",
+       "ours (REV01-05, probable)"
+      ],
+      "21": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH"
+      ],
+      "26": [
+       "ours (REV06-11, probable)"
+      ]
+     },
+     "from_GA": {
+      "13": [
+       "ours (GAL, probable)"
+      ],
+      "46": [
+       "ours (GAL, probable)"
+      ]
+     }
+    },
+    {
+     "field": "Μακκαβαίων_Βʹ 2",
+     "A": [
+      8
+     ],
+     "B": [
+      21
+     ],
+     "both": 0,
+     "salA": 1,
+     "salB": 2,
+     "size": 32,
+     "from_RE": {
+      "8": [
+       "ours (REV06-11, probable)"
+      ]
+     },
+     "from_GA": {
+      "21": [
+       "ours (GAL, probable)"
+      ]
+     }
+    },
+    {
+     "field": "Ψαλμοί 9",
+     "A": [
+      37
+     ],
+     "B": [
+      18
+     ],
+     "both": 0,
+     "salA": 1,
+     "salB": 1,
+     "size": 39,
+     "from_RE": {
+      "37": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH"
+      ]
+     },
+     "from_GA": {
+      "18": [
+       "ours (GAL, possible)"
+      ]
+     }
+    },
+    {
+     "field": "Ψαλμοί 21",
+     "A": [
+      24,
+      28,
+      29
+     ],
+     "B": [
+      11
+     ],
+     "both": 0,
+     "salA": 1.67,
+     "salB": 25,
+     "size": 32,
+     "from_RE": {
+      "24": [
+       "WH"
+      ],
+      "28": [
+       "ours (REV12-17, probable)"
+      ],
+      "29": [
+       "WH"
+      ]
+     },
+     "from_GA": {
+      "11": [
+       "ours (GAL, possible)"
+      ]
+     }
+    },
+    {
+     "field": "Ψαλμοί 77",
+     "A": [
+      24,
+      44,
+      68
+     ],
+     "B": [
+      62
+     ],
+     "both": 0,
+     "salA": 1,
+     "salB": 1,
+     "size": 72,
+     "from_RE": {
+      "24": [
+       "Swete 1906",
+       "WH"
+      ],
+      "44": [
+       "Swete 1906",
+       "WH"
+      ],
+      "68": [
+       "Charles 1920",
+       "WH"
+      ]
+     },
+     "from_GA": {
+      "62": [
+       "ours (GAL, possible)"
+      ]
+     }
+    },
+    {
+     "field": "Ψαλμοί 86",
+     "A": [
+      1,
+      2
+     ],
+     "B": [
+      5
+     ],
+     "both": 0,
+     "salA": 1,
+     "salB": 1,
+     "size": 7,
+     "from_RE": {
+      "1": [
+       "Swete 1906"
+      ],
+      "2": [
+       "Charles 1920",
+       "WH"
+      ]
+     },
+     "from_GA": {
+      "5": [
+       "ours (GAL, probable)"
+      ]
+     }
+    },
+    {
+     "field": "Ψαλμοί 105",
+     "A": [
+      48
+     ],
+     "B": [
+      31
+     ],
+     "both": 0,
+     "salA": 1,
+     "salB": 1,
+     "size": 48,
+     "from_RE": {
+      "48": [
+       "Charles 1920"
+      ]
+     },
+     "from_GA": {
+      "31": [
+       "ours (GAL, possible)"
+      ]
+     }
+    },
+    {
+     "field": "Ἀμβακούμ 2",
+     "A": [
+      3
+     ],
+     "B": [
+      4
+     ],
+     "both": 0,
+     "salA": 1,
+     "salB": 1,
+     "size": 20,
+     "from_RE": {
+      "3": [
+       "ours (REV18-22, possible)"
+      ]
+     },
+     "from_GA": {
+      "4": [
+       "Burton/Lightfoot",
+       "Swete 1900",
+       "WH"
+      ]
+     }
+    },
+    {
+     "field": "Ἀμώς 3",
+     "A": [
+      7,
+      8
+     ],
+     "B": [
+      2
+     ],
+     "both": 0,
+     "salA": 1,
+     "salB": 1,
+     "size": 15,
+     "from_RE": {
+      "7": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH",
+       "ours (REV01-05, probable)"
+      ],
+      "8": [
+       "ours (REV06-11, probable)"
+      ]
+     },
+     "from_GA": {
+      "2": [
+       "ours (GAL, possible)"
+      ]
+     }
+    },
+    {
+     "field": "Ἔξοδος 12",
+     "A": [
+      6
+     ],
+     "B": [
+      34,
+      40
+     ],
+     "both": 0,
+     "salA": 1,
+     "salB": 1,
+     "size": 51,
+     "from_RE": {
+      "6": [
+       "Swete 1906"
+      ]
+     },
+     "from_GA": {
+      "34": [
+       "ours (GAL, possible)"
+      ],
+      "40": [
+       "Burton/Lightfoot"
+      ]
+     }
+    },
+    {
+     "field": "Ἔσδρας_Βʹ 19",
+     "A": [
+      6
+     ],
+     "B": [
+      29
+     ],
+     "both": 0,
+     "salA": 1,
+     "salB": 2,
+     "size": 38,
+     "from_RE": {
+      "6": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH"
+      ]
+     },
+     "from_GA": {
+      "29": [
+       "ours (GAL, probable)"
+      ]
+     }
+    },
+    {
+     "field": "Ἠσαΐας 43",
+     "A": [
+      4,
+      18
+     ],
+     "B": [
+      18
+     ],
+     "both": 1,
+     "salA": 1,
+     "salB": 1,
+     "size": 27,
+     "from_RE": {
+      "4": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH"
+      ],
+      "18": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH"
+      ]
+     },
+     "from_GA": {
+      "18": [
+       "ours (GAL, possible)"
+      ]
+     }
+    },
+    {
+     "field": "Ἠσαΐας 44",
+     "A": [
+      6,
+      23,
+      27
+     ],
+     "B": [
+      3,
+      5
+     ],
+     "both": 0,
+     "salA": 1,
+     "salB": 1,
+     "size": 28,
+     "from_RE": {
+      "6": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH"
+      ],
+      "23": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH",
+       "ours (REV18-22, possible)"
+      ],
+      "27": [
+       "Swete 1906",
+       "WH"
+      ]
+     },
+     "from_GA": {
+      "3": [
+       "ours (GAL, probable)"
+      ],
+      "5": [
+       "ours (GAL, possible)"
+      ]
+     }
+    },
+    {
+     "field": "Ἠσαΐας 49",
+     "A": [
+      2,
+      10,
+      12,
+      23,
+      26
+     ],
+     "B": [
+      1,
+      3,
+      4,
+      6
+     ],
+     "both": 0,
+     "salA": 2.2,
+     "salB": 1,
+     "size": 25,
+     "from_RE": {
+      "2": [
+       "Charles 1920",
+       "Swete 1906",
+       "ours (REV18-22, probable)"
+      ],
+      "10": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH"
+      ],
+      "12": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH"
+      ],
+      "23": [
+       "Swete 1906",
+       "WH"
+      ],
+      "26": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH",
+       "ours (REV12-17, probable)"
+      ]
+     },
+     "from_GA": {
+      "1": [
+       "WH"
+      ],
+      "3": [
+       "ours (GAL, probable)"
+      ],
+      "4": [
+       "ours (GAL, possible)",
+       "ours (GAL, probable)"
+      ],
+      "6": [
+       "ours (GAL, probable)"
+      ]
+     }
+    },
+    {
+     "field": "Ἠσαΐας 53",
+     "A": [
+      7,
+      9
+     ],
+     "B": [
+      1,
+      4,
+      6,
+      12
+     ],
+     "both": 0,
+     "salA": 1,
+     "salB": 1,
+     "size": 12,
+     "from_RE": {
+      "7": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH"
+      ],
+      "9": [
+       "Swete 1906",
+       "WH"
+      ]
+     },
+     "from_GA": {
+      "1": [
+       "ours (GAL, probable)"
+      ],
+      "4": [
+       "ours (GAL, possible)"
+      ],
+      "6": [
+       "ours (GAL, possible)"
+      ],
+      "12": [
+       "ours (GAL, possible)"
+      ]
+     }
+    },
+    {
+     "field": "Ἠσαΐας 54",
+     "A": [
+      11,
+      12
+     ],
+     "B": [
+      1,
+      10
+     ],
+     "both": 0,
+     "salA": 2.5,
+     "salB": 6,
+     "size": 17,
+     "from_RE": {
+      "11": [
+       "Charles 1920",
+       "Swete 1906"
+      ],
+      "12": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH",
+       "ours (REV18-22, probable)"
+      ]
+     },
+     "from_GA": {
+      "1": [
+       "Burton/Lightfoot",
+       "Swete 1900",
+       "WH",
+       "ours (GAL, probable)"
+      ],
+      "10": [
+       "ours (GAL, possible)"
+      ]
+     }
+    },
+    {
+     "field": "Ἠσαΐας 61",
+     "A": [
+      6,
+      10
+     ],
+     "B": [
+      10
+     ],
+     "both": 1,
+     "salA": 2,
+     "salB": 3,
+     "size": 11,
+     "from_RE": {
+      "6": [
+       "Swete 1906",
+       "WH",
+       "ours (REV01-05, probable)"
+      ],
+      "10": [
+       "Swete 1906",
+       "WH",
+       "ours (REV18-22, probable)"
+      ]
+     },
+     "from_GA": {
+      "10": [
+       "ours (GAL, possible)"
+      ]
+     }
+    },
+    {
+     "field": "Ἠσαΐας 65",
+     "A": [
+      15,
+      16,
+      17,
+      19
+     ],
+     "B": [
+      17,
+      23
+     ],
+     "both": 1,
+     "salA": 4.75,
+     "salB": 1,
+     "size": 23,
+     "from_RE": {
+      "15": [
+       "Swete 1906",
+       "WH"
+      ],
+      "16": [
+       "ours (REV01-05, probable)"
+      ],
+      "17": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH"
+      ],
+      "19": [
+       "WH"
+      ]
+     },
+     "from_GA": {
+      "17": [
+       "ours (GAL, probable)"
+      ],
+      "23": [
+       "ours (GAL, possible)"
+      ]
+     }
+    },
+    {
+     "field": "Ἠσαΐας 66",
+     "A": [
+      6,
+      7,
+      22,
+      23
+     ],
+     "B": [
+      8
+     ],
+     "both": 0,
+     "salA": 4.25,
+     "salB": 1,
+     "size": 24,
+     "from_RE": {
+      "6": [
+       "WH"
+      ],
+      "7": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH"
+      ],
+      "22": [
+       "Swete 1906",
+       "WH"
+      ],
+      "23": [
+       "WH",
+       "ours (REV12-17, possible)"
+      ]
+     },
+     "from_GA": {
+      "8": [
+       "ours (GAL, probable)"
+      ]
+     }
+    },
+    {
+     "field": "Ἰωήλ 2",
+     "A": [
+      4,
+      5,
+      10,
+      11,
+      30,
+      31,
+      32
+     ],
+     "B": [
+      29
+     ],
+     "both": 0,
+     "salA": 1.43,
+     "salB": 1,
+     "size": 32,
+     "from_RE": {
+      "4": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH"
+      ],
+      "5": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH"
+      ],
+      "10": [
+       "Charles 1920",
+       "WH"
+      ],
+      "11": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH",
+       "ours (REV12-17, possible)"
+      ],
+      "30": [
+       "Swete 1906",
+       "WH"
+      ],
+      "31": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH"
+      ],
+      "32": [
+       "ours (REV12-17, probable)"
+      ]
+     },
+     "from_GA": {
+      "29": [
+       "ours (GAL, possible)"
+      ]
+     }
+    },
+    {
+     "field": "Ἱερεμίας 1",
+     "A": [
+      10
+     ],
+     "B": [
+      5
+     ],
+     "both": 0,
+     "salA": 13,
+     "salB": 1,
+     "size": 19,
+     "from_RE": {
+      "10": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH"
+      ]
+     },
+     "from_GA": {
+      "5": [
+       "ours (GAL, probable)"
+      ]
+     }
+    },
+    {
+     "field": "Ἱερεμίας 2",
+     "A": [
+      2,
+      3,
+      13
+     ],
+     "B": [
+      11
+     ],
+     "both": 0,
+     "salA": 3,
+     "salB": 1,
+     "size": 34,
+     "from_RE": {
+      "2": [
+       "ours (REV01-05, probable)"
+      ],
+      "3": [
+       "ours (REV12-17, possible)"
+      ],
+      "13": [
+       "Swete 1906",
+       "WH",
+       "ours (REV18-22, certain)"
+      ]
+     },
+     "from_GA": {
+      "11": [
+       "ours (GAL, probable)"
+      ]
+     }
+    },
+    {
+     "field": "Ἱερεμίας 5",
+     "A": [
+      14
+     ],
+     "B": [
+      7
+     ],
+     "both": 0,
+     "salA": 1,
+     "salB": 1,
+     "size": 31,
+     "from_RE": {
+      "14": [
+       "Charles 1920",
+       "WH"
+      ]
+     },
+     "from_GA": {
+      "7": [
+       "ours (GAL, probable)"
+      ]
+     }
+    },
+    {
+     "field": "Ἱερεμίας 9",
+     "A": [
+      11,
+      15
+     ],
+     "B": [
+      24,
+      25,
+      26
+     ],
+     "both": 0,
+     "salA": 1,
+     "salB": 3.33,
+     "size": 26,
+     "from_RE": {
+      "11": [
+       "Swete 1906",
+       "WH"
+      ],
+      "15": [
+       "ours (REV06-11, possible)"
+      ]
+     },
+     "from_GA": {
+      "24": [
+       "ours (GAL, probable)"
+      ],
+      "25": [
+       "ours (GAL, probable)"
+      ],
+      "26": [
+       "ours (GAL, probable)"
+      ]
+     }
+    },
+    {
+     "field": "Ἱερεμίας 10",
+     "A": [
+      7,
+      10,
+      25
+     ],
+     "B": [
+      25
+     ],
+     "both": 1,
+     "salA": 0.33,
+     "salB": 1,
+     "size": 21,
+     "from_RE": {
+      "7": [
+       "WH"
+      ],
+      "10": [
+       "WH"
+      ],
+      "25": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH"
+      ]
+     },
+     "from_GA": {
+      "25": [
+       "ours (GAL, possible)"
+      ]
+     }
+    },
+    {
+     "field": "Ἱερεμίας 38",
+     "A": [
+      16,
+      33
+     ],
+     "B": [
+      31
+     ],
+     "both": 0,
+     "salA": 1,
+     "salB": 1,
+     "size": 40,
+     "from_RE": {
+      "16": [
+       "WH"
+      ],
+      "33": [
+       "ours (REV18-22, possible)"
+      ]
+     },
+     "from_GA": {
+      "31": [
+       "ours (GAL, possible)"
+      ]
+     }
+    },
+    {
+     "field": "Ὡσηέ 8",
+     "A": [
+      1
+     ],
+     "B": [
+      7
+     ],
+     "both": 0,
+     "salA": 1,
+     "salB": 1,
+     "size": 14,
+     "from_RE": {
+      "1": [
+       "ours (REV06-11, possible)"
+      ]
+     },
+     "from_GA": {
+      "7": [
+       "ours (GAL, probable)"
+      ]
+     }
+    },
+    {
+     "field": "Ὡσηέ 10",
+     "A": [
+      8
+     ],
+     "B": [
+      12
+     ],
+     "both": 0,
+     "salA": 1,
+     "salB": 1,
+     "size": 15,
+     "from_RE": {
+      "8": [
+       "Charles 1920",
+       "WH"
+      ]
+     },
+     "from_GA": {
+      "12": [
+       "ours (GAL, probable)"
+      ]
+     }
+    }
+   ]
+  },
+  "others": {
+   "fields": 32,
+   "obs": 20,
+   "mean": 16.7,
+   "z": 1.1,
+   "p_low": 0.8946
+  },
+  "C1": {
+   "p_low": 0.1128,
+   "z": -1.37,
+   "holds": false
+  },
+  "C2": {
+   "re_ga_z": -1.37,
+   "re_others_z": 1.1,
+   "holds": "True"
+  },
+  "C3": {
+   "re_more_salient": 11,
+   "ga_more_salient": 10,
+   "sign_p": 0.5,
+   "holds": true
+  }
+ },
+ "ours alone (probable, certain)": {
+  "main": {
+   "A": "NT:RE",
+   "B": "NT:GA",
+   "fields": 11,
+   "obs": 1,
+   "obs1": 5,
+   "mean": 2.22,
+   "z": -0.94,
+   "p_low": 0.3065,
+   "rows": [
+    {
+     "field": "Βασιλειῶν_Γʹ 19",
+     "A": [
+      18
+     ],
+     "B": [
+      8,
+      15
+     ],
+     "both": 0,
+     "salA": 1,
+     "salB": 2,
+     "size": 21,
+     "from_RE": {
+      "18": [
+       "ours (REV06-11, probable)"
+      ]
+     },
+     "from_GA": {
+      "8": [
+       "ours (GAL, probable)"
+      ],
+      "15": [
+       "ours (GAL, probable)"
+      ]
+     }
+    },
+    {
+     "field": "Γένεσις 15",
+     "A": [
+      5
+     ],
+     "B": [
+      4
+     ],
+     "both": 0,
+     "salA": 2,
+     "salB": 1,
+     "size": 18,
+     "from_RE": {
+      "5": [
+       "ours (REV06-11, probable)"
+      ]
+     },
+     "from_GA": {
+      "4": [
+       "ours (GAL, probable)"
+      ]
+     }
+    },
+    {
+     "field": "Δευτερονόμιον 6",
+     "A": [
+      8
+     ],
+     "B": [
+      4
+     ],
+     "both": 0,
+     "salA": 1,
+     "salB": 1,
+     "size": 25,
+     "from_RE": {
+      "8": [
+       "ours (REV12-17, probable)"
+      ]
+     },
+     "from_GA": {
+      "4": [
+       "ours (GAL, certain)"
+      ]
+     }
+    },
+    {
+     "field": "Δευτερονόμιον 13",
+     "A": [
+      1
+     ],
+     "B": [
+      1,
+      15
+     ],
+     "both": 1,
+     "salA": 1,
+     "salB": 1.5,
+     "size": 18,
+     "from_RE": {
+      "1": [
+       "ours (REV12-17, probable)"
+      ]
+     },
+     "from_GA": {
+      "1": [
+       "ours (GAL, probable)"
+      ],
+      "15": [
+       "ours (GAL, probable)"
+      ]
+     }
+    },
+    {
+     "field": "Δευτερονόμιον 28",
+     "A": [
+      61
+     ],
+     "B": [
+      58
+     ],
+     "both": 0,
+     "salA": 1,
+     "salB": 1,
+     "size": 68,
+     "from_RE": {
+      "61": [
+       "ours (REV18-22, probable)"
+      ]
+     },
+     "from_GA": {
+      "58": [
+       "ours (GAL, probable)"
+      ]
+     }
+    },
+    {
+     "field": "Λευϊτικόν 26",
+     "A": [
+      12,
+      26
+     ],
+     "B": [
+      13,
+      46
+     ],
+     "both": 0,
+     "salA": 1,
+     "salB": 1,
+     "size": 46,
+     "from_RE": {
+      "12": [
+       "Charles 1920",
+       "ours (REV01-05, probable)"
+      ],
+      "26": [
+       "ours (REV06-11, probable)"
+      ]
+     },
+     "from_GA": {
+      "13": [
+       "ours (GAL, probable)"
+      ],
+      "46": [
+       "ours (GAL, probable)"
+      ]
+     }
+    },
+    {
+     "field": "Μακκαβαίων_Βʹ 2",
+     "A": [
+      8
+     ],
+     "B": [
+      21
+     ],
+     "both": 0,
+     "salA": 1,
+     "salB": 2,
+     "size": 32,
+     "from_RE": {
+      "8": [
+       "ours (REV06-11, probable)"
+      ]
+     },
+     "from_GA": {
+      "21": [
+       "ours (GAL, probable)"
+      ]
+     }
+    },
+    {
+     "field": "Ἠσαΐας 49",
+     "A": [
+      2,
+      26
+     ],
+     "B": [
+      3,
+      4,
+      6
+     ],
+     "both": 0,
+     "salA": 4,
+     "salB": 1,
+     "size": 25,
+     "from_RE": {
+      "2": [
+       "Charles 1920",
+       "Swete 1906",
+       "ours (REV18-22, probable)"
+      ],
+      "26": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH",
+       "ours (REV12-17, probable)"
+      ]
+     },
+     "from_GA": {
+      "3": [
+       "ours (GAL, probable)"
+      ],
+      "4": [
+       "ours (GAL, possible)",
+       "ours (GAL, probable)"
+      ],
+      "6": [
+       "ours (GAL, probable)"
+      ]
+     }
+    },
+    {
+     "field": "Ἠσαΐας 54",
+     "A": [
+      12
+     ],
+     "B": [
+      1
+     ],
+     "both": 0,
+     "salA": 1,
+     "salB": 1,
+     "size": 17,
+     "from_RE": {
+      "12": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH",
+       "ours (REV18-22, probable)"
+      ]
+     },
+     "from_GA": {
+      "1": [
+       "Burton/Lightfoot",
+       "Swete 1900",
+       "WH",
+       "ours (GAL, probable)"
+      ]
+     }
+    },
+    {
+     "field": "Ἠσαΐας 65",
+     "A": [
+      16
+     ],
+     "B": [
+      17
+     ],
+     "both": 0,
+     "salA": 1,
+     "salB": 1,
+     "size": 23,
+     "from_RE": {
+      "16": [
+       "ours (REV01-05, probable)"
+      ]
+     },
+     "from_GA": {
+      "17": [
+       "ours (GAL, probable)"
+      ]
+     }
+    },
+    {
+     "field": "Ἱερεμίας 2",
+     "A": [
+      2,
+      13
+     ],
+     "B": [
+      11
+     ],
+     "both": 0,
+     "salA": 4,
+     "salB": 1,
+     "size": 34,
+     "from_RE": {
+      "2": [
+       "ours (REV01-05, probable)"
+      ],
+      "13": [
+       "Swete 1906",
+       "WH",
+       "ours (REV18-22, certain)"
+      ]
+     },
+     "from_GA": {
+      "11": [
+       "ours (GAL, probable)"
+      ]
+     }
+    }
+   ]
+  },
+  "others": {
+   "fields": 8,
+   "obs": 5,
+   "mean": 3.15,
+   "z": 1.4,
+   "p_low": 0.9609
+  },
+  "C1": {
+   "p_low": 0.3065,
+   "z": -0.94,
+   "holds": false
+  },
+  "C2": {
+   "re_ga_z": -0.94,
+   "re_others_z": 1.4,
+   "holds": "True"
+  },
+  "C3": {
+   "re_more_salient": 3,
+   "ga_more_salient": 3,
+   "sign_p": 0.65625,
+   "holds": false
+  }
+ },
+ "received alone": {
+  "main": {
+   "A": "NT:RE",
+   "B": "NT:GA",
+   "fields": 4,
+   "obs": 0,
+   "obs1": 1,
+   "mean": 1.0,
+   "z": -1.24,
+   "p_low": 0.2871,
+   "rows": [
+    {
+     "field": "Γένεσις 15",
+     "A": [
+      18
+     ],
+     "B": [
+      6
+     ],
+     "both": 0,
+     "salA": 28,
+     "salB": 1,
+     "size": 18,
+     "from_RE": {
+      "18": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH"
+      ]
+     },
+     "from_GA": {
+      "6": [
+       "Burton/Lightfoot",
+       "Swete 1900",
+       "WH"
+      ]
+     }
+    },
+    {
+     "field": "Ἔξοδος 12",
+     "A": [
+      6
+     ],
+     "B": [
+      40
+     ],
+     "both": 0,
+     "salA": 1,
+     "salB": 1,
+     "size": 51,
+     "from_RE": {
+      "6": [
+       "Swete 1906"
+      ]
+     },
+     "from_GA": {
+      "40": [
+       "Burton/Lightfoot"
+      ]
+     }
+    },
+    {
+     "field": "Ἠσαΐας 49",
+     "A": [
+      2,
+      10,
+      12,
+      23,
+      26
+     ],
+     "B": [
+      1
+     ],
+     "both": 0,
+     "salA": 2.2,
+     "salB": 1,
+     "size": 25,
+     "from_RE": {
+      "2": [
+       "Charles 1920",
+       "Swete 1906",
+       "ours (REV18-22, probable)"
+      ],
+      "10": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH"
+      ],
+      "12": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH"
+      ],
+      "23": [
+       "Swete 1906",
+       "WH"
+      ],
+      "26": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH",
+       "ours (REV12-17, probable)"
+      ]
+     },
+     "from_GA": {
+      "1": [
+       "WH"
+      ]
+     }
+    },
+    {
+     "field": "Ἠσαΐας 54",
+     "A": [
+      11,
+      12
+     ],
+     "B": [
+      1
+     ],
+     "both": 0,
+     "salA": 2.5,
+     "salB": 1,
+     "size": 17,
+     "from_RE": {
+      "11": [
+       "Charles 1920",
+       "Swete 1906"
+      ],
+      "12": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH",
+       "ours (REV18-22, probable)"
+      ]
+     },
+     "from_GA": {
+      "1": [
+       "Burton/Lightfoot",
+       "Swete 1900",
+       "WH",
+       "ours (GAL, probable)"
+      ]
+     }
+    }
+   ]
+  },
+  "others": {
+   "fields": 4,
+   "obs": 1,
+   "mean": 3.52,
+   "z": -2.08,
+   "p_low": 0.0403
+  },
+  "C1": {
+   "p_low": 0.2871,
+   "z": -1.24,
+   "holds": false
+  },
+  "C2": {
+   "re_ga_z": -1.24,
+   "re_others_z": -2.08,
+   "holds": "False"
+  },
+  "C3": {
+   "re_more_salient": 3,
+   "ga_more_salient": 0,
+   "sign_p": 0.125,
+   "holds": true
+  }
+ }
+}

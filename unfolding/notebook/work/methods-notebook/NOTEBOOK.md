@@ -1,0 +1,233 @@
+# Methods notebook: the direction of literary production
+
+Working notebook, opened 5 December 2026, 21:14. Not a deposit. It holds material for the methods paper until it is time to write it. Nothing here is drafted for publication; everything is kept as received or as run, with where it came from.
+
+The author, 21:14 (spelling corrected, wording unchanged): "here's the in process with chatgpt - let's stash all this in a working notebook, we're going to need that methods paper, but lots of threads running at once. need to preserve material until it's time to write"
+
+Working title, as LABOR proposed it (07, §X of 03): *The Unwarranted Arrow: Identifiability, Literary Transformation, and the Foundations of New Testament Source Criticism*.
+
+## 1. What is held here
+
+### 1.1 Received from LABOR (ChatGPT), 5 December 2026: `received/labor-2026-12-05/`
+
+Copied byte for byte from the author's uploads; renamed only to put them in order. Hashes in `SHA256SUMS` there.
+
+| # | File | What it is | sha256 (first 16) |
+|---|---|---|---|
+| 01 | EXT-QUR-01-v0.1-thread.md | The thread text of EXT-QUR-01 v0.1: the Qur'an as known downstream hub; Corpus Coranicum seated by tree hash; RUN-00 (12-record systematic sample), RUN-01 (Joseph order, Kendall τ), RUN-02 (fork/collider co-information stress test), RUN-03 (Deut 5:27 / Q 2:93; Ps 37:29 / Q 21:105); hub-only selection result; QD1–QD6 | 588bd46e1280a40f |
+| 02 | EXT-QUR-01-PROTOCOL-v0.1.md | The protocol: object, custody, ground-truth classes G-A to G-E, the proposed full experiment (QD1–QD6), runs 00–03 in record form | c812b75e3f75e527 |
+| 03 | EXT-QUR-01-v0.2-thread.md | Thread text of v0.2: RUN-04 (shorter-text heuristic, Joseph, original languages), RUN-05 (gain/loss nonidentifiability), RUN-06 (bounded rates), RUN-07 (covenant formula concordance); the audit table of NT directional criteria | 7f7b5f098922fd6e |
+| 04 | EXT-QUR-01-REPORT-v0.2.md | The v0.2 report in record form, with sources by Git blob | c69f81934bf04813 |
+| 05 | run02.py | v0.2 runner (standard library; exact fractions). Needs `joseph_lengths.csv`, which was not among the uploads | a8691fceabcb43e3 |
+| 06 | innovation-grid.csv | The 125-setting gain/loss grid run02.py writes | 12e5941d08a490bb |
+| 07 | UNWARRANTED-ARROW-thread.md | Thread text of the methods paper's first round: Goodacre 1998 read; Koller 2024, Cook 2006; RUN-F01 (the regularizer's counterexample, 48 histories), RUN-F02 (the Kaufman effect recomputed), the F1–F8 experimental design | 0dff50128b8a65d1 |
+| 08 | THE-UNWARRANTED-ARROW-v0.1.md | The methods paper, working v0.1, as LABOR drafted it | 6a0b18ed18a41eb4 |
+| 13 | 13-op-inherit01-thread.txt | LABOR, 23:05: OP-INHERIT-01 v0.1: structured operations recovered (2,160/2,160 held out); direction admissible both ways once two operations are allowed; necessary configuration against necessary document; RUN-OP02, distinctive innovations against independent invention (M^-m); the Frankenstein branching witness (Thomas copy), 233 collation units; STATE-01 proposed; files at `chatgpt-originals/OP-INHERIT-01-v0.1/` (commit e30e514) | 0ca6d84659616a16 |
+| 12 | genre01-thread.txt (as uploaded: 12-genre01-thread.txt) | LABOR, 22:38: the reverse compiler as a weighted sum under conditional independence; GENRE-01 v0.1 run (360 training, 5,760 held-out traditions); the compact reverse compiler classified as source; mixed production forced into pure models; the move from features to operations on features; files at `chatgpt-originals/GENRE-01-v0.1/` (commit b5a8b25) | 22612a481d8c30b4 |
+| 11 | MULTI-SELECT-01-FAT-EMP-01-thread.md | LABOR, 22:19: the exact multi-work nonidentifiability; MULTI-01/SELECT-01 first run (60,000 datasets); FAT-EMP-01 first control (Frankenstein FR-001); files at `chatgpt-originals/MULTI-SELECT-01-v0.1/` (commit e2452dc) | see SHA256SUMS |
+| 10 | eleven-proposed-experiments-thread.md | LABOR, 21:49: eleven proposed experiments, none run (MULTI-01, ROOT-01, SELECT-01, FAT-EMP-01, FAT-READ-01, STYLE-01, OP-INHERIT-01, PARTITION-01, RESIDUE-01, CANON-01, QUR-OUT-01), with a priority order | see SHA256SUMS |
+| 09 | handoff-recovered-apparatus-thread.md | LABOR's handoff, 21:34: the missing inputs transcribed (joseph.csv, joseph_lengths.csv, FORMULA.csv, sample.csv); the scripts (run.py, fetch_audit.py, verify_primary_counts.py, run_fatigue.py, cook_counts.py) in transcription; the full co-information table (15 cells); the fatigue results.json; cook-counts.csv; both original manifests (SHA256SUMS-v0.2; Unwarranted Arrow v0.1); LABOR's proposals for the paper (Parts IV–V) | 7ec63d4747ad7acb |
+
+**The files themselves are to come to the revelationfirst repo** (the author, 21:34: "chatgpt will be stashing the files on revfirst"). When they land, each is checked against the two original manifests transcribed in 09 (SHA256SUMS-v0.2; the Unwarranted Arrow v0.1 manifest); cases.json (103,007 bytes, sha256 c256bb41…) is regenerated from run_fatigue.py and checked; the fatigue CSVs are regenerated, not taken from transcription (CRLF line endings, LABOR's note). The scripts as transcribed in 09 are not usable: run.py, fetch_audit.py, verify_primary_counts.py and run_fatigue.py have lost their line breaks and three are cut off mid-file (run.py ends at `elif model=='collider_shared_milieu':`, verify_primary_counts.py inside its final loop, run_fatigue.py after its first function). Nothing is run from the transcription.
+
+Before 09 (kept for the record), not received: the v0.1 and v0.2 packets (run.py, sample.csv, fetch_audit.py, results JSON, FORMULA.csv, joseph_lengths.csv, verify_primary_counts.py, SHA256SUMS-v0.2), and the fatigue packet (run_fatigue.py, cases.json, results.csv, cook_counts.py). Ask for them when the paper is written; until then the numbers below rest on LABOR's report except where checked.
+
+### 1.1a The originals, on main: `chatgpt-originals/`
+
+LABOR committed all 24 original files to the revelationfirst repo, main, commit 84b1e39c2f313a1d43af9e34de17a34c8dde2562 ("Preserve original direction-methods research packets and checksum manifests"): `chatgpt-originals/EXT-QUR-01-v0.2/` (15 files) and `chatgpt-originals/UNWARRANTED-ARROW-v0.1/` (9). **Verified here, 5 December, about 21:55:**
+- **Manifests:** every entry of the three original manifests passes (SHA256SUMS-v0.2, 14; EXT SHA256SUMS, 6; Unwarranted Arrow SHA256SUMS, 8). The five files also received as uploads (02, 04, 05, 06, 08) are byte-identical to the committed originals.
+- **Reruns** from a scratch copy: run.py, run02.py, run_fatigue.py and cook_counts.py regenerate all eight of their outputs byte for byte (results.json, results-v0.2.json, innovation-grid.csv; cases.json at 103,007 bytes, results.json, results.csv, cook-counts.csv, cook-results.json).
+- **Primary texts.** The online check LABOR left owed is done. The GitHub API refused the script's request (403), so the two texts were taken by their raw paths. Their Git blob hashes match the pinned blobs exactly: WLC Genesis 09ac9cab…, Tanzil simple-clean 0af4d1da…. The seated `hebrew-wlc` Gen.xml is the same blob. verify_primary_counts.py, run with only its two fetches replaced by these hash-checked files, passes every assertion:
+  - all 17 window counts;
+  - the whole windows, 4,208 / 6,633 / 1,597 / 307;
+  - both formula concordances.
+- **Still owed:** fetch_audit.py (the Corpus Coranicum sample against its pinned tree) needs the GitHub API, which refused here.
+
+### 1.2 Ours, elsewhere in the notebook (pointers, not copies)
+
+- `../ledger/DIRECTION-METHODS.md` (v0.4): the programme's methods file. Grains by mode; collider test and its Markov-equivalence limit (§3.2); reviews R5–R7; the author's 18:34 ruling and the complementarity, remainder and specificity tests (§10.4).
+- `../ledger/configs/`: the sealed instruments and their results. PHR-01/02, REV-01, REL-02, SIG-02, PREF-01 (exploratory), COMP-01 (fell at attachment), COMP-02 (complementarity on received fields).
+- `../ledger/map/MAP-LXX-NT.md` (v0.7): the Septuagint map of the NT in seven layers, our reading of Galatians and Revelation among them (§8).
+
+## 2. What has been checked here, and what has not
+
+Evaluate before touching: a result enters the paper only after it is checked.
+
+| Claim | Status |
+|---|---|
+| The reverse factorization (00=.40, 01=.05, 10=.15, 11=.40): A→B p=.55, gain 1/9, loss 3/11; B→A p=.45, gain 3/11, loss 1/9; both reproduce the table exactly | **checked here** by exact rational arithmetic, 5 Dec |
+| The 125-setting grid: 60 correct, 60 wrong, 5 abstain; at p=.9, 22 of 25 wrong | **checked here** by recount of 06 |
+| Hub-only selection makes D = I(A;B) − I(A;B\|R) zero | holds by definition (R constant ⇒ I(A;B\|R) = I(A;B)); no run needed |
+| Kendall τ is symmetric under swapping the two orders | holds by definition |
+| RUN-02 co-information results (fork / collider / correlated collider / common milieu at n=100, 500, 2000) | **rerun here** from the committed run.py: results.json identical |
+| Joseph size counts (15/17; 2,026 vs 822; 4,208 vs 1,597) | **checked here against the primary texts** (blob-verified WLC and Tanzil; verify_primary_counts.py passes) |
+| Bounded-rate results (45/24/21; 80/36/44; 125/44/81) | checkable from 05 once joseph_lengths.csv is present (the grid part does not need it) |
+| Covenant formula concordance (سمعنا وعصينا: 2:93, 4:46; سمعنا وأطعنا: 2:285, 4:46, 5:7, 24:51) | **checked here** on the blob-verified Tanzil text (exact strings) |
+| RUN-F01: 12 configurations × 4 histories, identical digests in each collision group | **rerun here**: cases.json and results regenerate byte for byte |
+| RUN-F02: Cook 2006 counts (20:61, 0:54, 0:15, 6:47, 1:40; 9:5, 5:2, 1:6, 3:10, 1:10), odds ratios 2.534 and 10.4 | arithmetic **rerun here** (cook_counts.py identical); the counts against Cook's pages 126, 128 not checked |
+| Goodacre 1998, Koller 2024, Hägerland 2019, Stackert 2023 as characterized | not checked; LABOR's own note marks Stackert's chapter as not read in full |
+
+## 3. The threads, as they stand (5 December)
+
+3.1 **The negative results (critical outcome).** Order preservation is symmetric. Shortness is not priority: the known-later Joseph is shorter at 15 of 17 anchors. Fork/collider co-information fails under a shared tradition, and more data deepens the error. Selection through the hub erases the signal. Derived-feature accumulation is nonidentifiable under unrestricted gain and loss, and at high source density it reverses. Fatigue's signature collides exactly with regularization and with sibling production. A positional decline does not fix its mechanism. LABOR's own caution, kept: these objects are not of one type (exact impossibility, counterexample, stress test) and are not to be pooled.
+
+3.2 **The positive leads (constructive outcome).**
+- Independently justified bounds on gain and loss restore partial identifiability.
+- An internally marked transform: Q 4:46 holds both formulas and marks one a distortion.
+- Nested innovation against an outgroup (QD2).
+- Operator invariance, source coordinates, joint necessity (QD3, QD4, QD6).
+
+3.3 **What our own side already holds that bears on these.**
+- The ledger is hub-conditioned. Our relations were found from Revelation outward, which is RUN-02's selection result in practice (EXT §V). The Septuagint map is the beginning of a feature universe not selected through Revelation. It is built from five received indexes and our reading of both texts, and it records each book's places, not only Revelation's.
+- The p=.9 reversal (RUN-05) is the arithmetic of the author's working model: a dense source realized selectively by its products reads, to an accumulation heuristic, as a culmination.
+- The author's 18:34 ruling (partition implies order) is a constraint of the kind RUN-06 says restores identifiability. It restricts which histories are admissible; it is not a frequency. COMP-01 and COMP-02 were the first attempts to test it. COMP-02 found the partition in every shared field (image against proposition) but had three fields. Our reading (map §8) raises the shared fields to 45; COMP-03 is owed.
+- Charles 1920 marks the places where the Greek versions and the Hebrew part, row by row (map §5). Those are the loci where a version-specific innovation can be inherited: QD2 material for Revelation, already transcribed.
+- Swete 1900 marks formal citation against allusion for every WH row (map §7). That separates the G-B class (named citation) from G-C (motif) on the NT side.
+
+3.4 **Calibration controls named so far.**
+- The Qur'an as known downstream hub, with Corpus Coranicum fixed by tree d2fba508….
+- John–Nonnus.
+- Holinshed–Shakespeare.
+- The Ovidian mixed hub.
+- Physically documented revisions.
+- Wisdom 11–19, 4 Maccabees, Josephus' *Antiquities*, Philo, Revelation from Ezekiel and Daniel, and Psalms 77/104/105 (this side's calibration ladder, DIRECTION-METHODS).
+
+3.5 **Open, and whose.**
+- EXT-QUR-01 QD2 run, the fatigue reference population (F1–F8), and the Corpus Coranicum full ingest: LABOR.
+- COMP-03: run 21:16 (below). Clause-grain complementarity, sealed before its clauses are matched: here, if the author wants it.
+- The figure-reader, which finds Revelation's figures carried in common words, calibrated on known transforms: here, still unbuilt.
+
+## 3a. LABOR's proposals for the paper (09, Parts IV–V), held as proposals
+
+- **A qualification to keep (LABOR's own):** the hub-selection result annihilates the specified co-information statistic when the hub is constant. It does not show that every directional instrument fails on a hub-conditioned ledger. The ledger can still hold individually discriminating philological evidence.
+- **Four standings for every method:** identified; statistically discriminating; underdetermined; systematically misleading (the last: more certain of a wrong direction as evidence grows, as in the dense-source reversal).
+- **FAT-EMP-01:** fatigue calibrated on documented adaptations (Holinshed–Shakespeare, Chaucer–Boccaccio, the Jefferson Bible, adapted drama) and on revision records (Whitman's manuscripts, Frankenstein's drafts, Darwin's editions). Same-language first. A registry of documented repairs of an earlier occurrence, which leave the reverse fatigue signature.
+- **The multi-work model:** one source distributing subsets of its configurations into many works, against a compiler gathering from related antecedents. Vary source density, number of receivers, gain, loss, overlap and shared ancestry. Ask whether direction becomes identifiable as works are added, and when it cannot.
+- **Freeze a protocol before the map is examined:** ancestral retention, derived-state inheritance, further transformation, ancestral reactivation, joint constraints, predictive economy.
+  - Our standing on that, in fact: the map's Galatians and Revelation rows have already been examined (COMP-02, COMP-03). A held-out validation set has to come from what has not been read: our own reading of Romans, Hebrews, James, Matthew and the rest, not yet done.
+  - LABOR has not seen the 18:34 ruling; it is in this notebook verbatim (§3.3 and SEAL-COMP-03 §1).
+- **The paper's architecture:**
+  - I relation is not direction;
+  - II inventory of received methods;
+  - III identifiability;
+  - IV exact nonidentifiability;
+  - V empirical calibration;
+  - VI fatigue;
+  - VII distributional and whole-tradition direction;
+  - VIII the Septuagint–NT feature universe;
+  - IX comparative reconstruction;
+  - X standing of received chronologies;
+  - appendices.
+
+  The principle LABOR states: "The failure of the received instruments does not establish Revelation First. It does, however, prevent the orientations assigned by those instruments from entering the investigation as established historical constraints without further warrant."
+
+## 3d. MULTI-01 / SELECT-01 v0.1 and FAT-EMP-01 (11; `chatgpt-originals/MULTI-SELECT-01-v0.1/`, commit e2452dc): checked here
+
+**Integrity and re-execution, done here at about 22:25.**
+- The Git blob identities of all five files match GIT-BLOBS.
+- run-multi.cjs (read first: it is pure computation, with no network or file access) was rerun under Node 22. Every count in results.json reproduces exactly. 366 of 4,500 numeric fields differ in the last binary digit (largest difference 7.1×10⁻¹⁵), which is floating-point drift between platforms in log/pow.
+- Recomputed from the file: selection accuracies naive/adjusted, all 99.9/99.9, variable 84.7/99.4, shared 81.5/99.2, hub 63.0/97.5, unusual 64.2/95.9; the exact reverse history's largest difference 8.3×10⁻¹⁷; the three single settings (2/200 → 200/200; 5/200 → 192/200; 0/200 → 200/200).
+- Divergence from source to shared-ancestry compiler at 65% density, bits per feature: complete population 0.147, 0.411, 0.825, 1.123, 1.256 at 3, 5, 10, 20, 50 works; hub-conditioned 0.035, 0.180, 0.417, 0.563, 0.619. The thread's chart rounds the first pair to 0.1 and 0.
+
+**What the run establishes, and its standing.**
+- **The multi-work nonidentifiability is exact**, and LABOR's derivation is correct: any common-source model factors as P(x)·P(r|x), an unrestricted compiler. More works cannot alone make direction identifiable.
+- **The gain at scale holds only against the restricted compilers**, the noisy-OR compilers coded in the script. The classifier chooses among four specified models with known parameters (an oracle, as LABOR says). The reverse history that is exactly equivalent is not among the four. Its 99% "correct" figures are discrimination among those four, not against every compiler. The literary question that remains is which restriction real compilers obey.
+- **Selection correction:** under a known selection rule, conditioning the likelihood on it recovers most of the lost discrimination, even on hub-conditioned data. This qualifies the earlier co-information result: what dies under hub selection is that statistic, not all information. For the ledger, the condition is a formally stated selection rule; the received indexes are scholarly selections whose rules are not mechanical.
+- **FAT-EMP-01, FR-001:** the 1831 Frankenstein makes Elizabeth an adopted foundling and keeps "cousin" with a stated redefinition. LABOR's reading is that this is a negative control for detection, not a counterexample to fatigue: an inherited term survives a change of referent because the new work changes its function. Not checked here against the 1818 and 1831 texts.
+
+**Where it meets this side.**
+- COMP-05's convergence on shared episodes (E2) is a fact about how the NT's features are distributed across works. It is MULTI-01's kind of evidence, not its pairwise kind.
+- LABOR's genre-conditioned dispersal ("the other books … may preserve systematically different subsets because of what their respective literary forms are designed to accomplish") is what COMP-06 tests on one pair: image to the vision, proposition to the letter.
+
+## 3e. GENRE-01 v0.1 (12; `chatgpt-originals/GENRE-01-v0.1/`, commit b5a8b25): checked here
+
+**Integrity and re-execution, about 22:45.**
+- The Git blob identities of all four files match GIT-BLOBS (run-genre.cjs c92f204e, results.json 92dd48f0, results.csv a653d589, REPORT.md 2ad0d1e1).
+- run-genre.cjs (read first: pure computation, prints to stdout, no network or file access) was rerun under Node 22.23.5 in under 2 seconds. All 72 result cells reproduce with identical counts. 97 numeric values in `fits` and `reverseChecks` drift by at most 3.6×10⁻¹⁵: floating-point drift, as with run-multi.cjs.
+- Recomputed from the file, every figure the thread gives holds:
+  - fitted families, correct / abstain / wrong: matched-complete 929/27/4 (96.8%), matched-hub 900/53/7 (93.8%), changed-complete 774/109/77 (80.6%), changed-hub 632/144/184 (65.8%);
+  - the true fork classed as source 239/240, the reverse compiler 240/240 (matched, complete);
+  - at 24 works the reverse compiler is classed as source 80, 79, 79, 80 of 80;
+  - mixed production forced into a pure model 682 of 960 (71.0%), 278 abstentions; 79 of 80 as milieu at 6 works, changed conditions, complete data;
+  - largest forward–reverse difference 6.94×10⁻¹⁸.
+- One figure the thread does not give: over all population sizes, the reverse compiler is classed as source 171/240 (changed, complete) and 157/240 (changed, hub). At 6 and 12 works under changed conditions, misfit sometimes breaks the equivalence. The thread's sentence is about 24 works, and it is accurate there.
+
+**The derivation.** Correct. With genres conditionally independent given the source state, the posterior log-odds of R are the prior log-odds plus, per genre, k_g·log(q_g1/q_g0) + (n_g − k_g)·log((1−q_g1)/(1−q_g0)). Collecting the k_g terms gives w_g as stated; the prior and the n_g terms go into b. The reverse compiler in the script is built from the fork's fitted parameters, so it reproduces the fork's joint distribution of (genre, counts, hub feature) by construction. Its indistinguishability is a theorem, the multi-work rewrite of §3d in genre-conditioned form, and the run is its numerical check.
+
+**Where it meets this side.**
+- **COMP-06.** COMP-06 found a genre-conditioned lean: image to the vision, proposition and address to the letter. GENRE-01 shows that such a lean, even a clean partition, has an economical reverse compiler that produces it exactly. So C1's failure lost no direction warrant: C1 holding would not have given one either. What COMP-06 adds is a relation of a specified shape, and the specificity (C2), which is also a relation.
+- **COMMON-01** (sealed after this was read): a hub result says which texts' episodes are the common ones. It cannot say whether Revelation selected them or gathered them. The seal says so.
+- **Comparative against absolute adequacy** (the mixed case): the series' failures are kept as failures, and a winning model is not taken as adequate. The DIRECTION-METHODS gates already require this, and the run gives it a number.
+- **Operations on features** (third order) is what the Relations Ledger calls layer T, the transforms, which is not yet one scheme (Ledger §5 item 2). OP-INHERIT-01 needs that scheme first. The ledger's operator columns (Thomas's five, Galatians' sixteen, T_Μ, the letter rules) are the material for it.
+
+## 3f. OP-INHERIT-01 v0.1 (13; `chatgpt-originals/OP-INHERIT-01-v0.1/`, commit e30e514): checked here
+
+**Integrity and re-execution, 6 December, about 00:40.**
+- All seven files match GIT-BLOBS. The commit adds files only: no earlier packet is touched.
+- run-operators.cjs (read first: pure computation, no network or file access) reruns under Node 22 **byte-identical** to results.json.
+- fetch-collation.py needs the GitHub API, which refuses here. The seven pinned blobs (spine_C01–C07 of FrankensteinVariorum/fv-data) were taken instead by a partial git clone and `git cat-file`. The script, with only its fetch replaced, passes: all 233 normalized rows and every count verify against the pinned blobs.
+- C06_app8, read in the blob: the Thomas copy and 1831 add "a"; 1818, 1823 and the manuscript have nothing.
+
+**The argument.** Correct as stated. The sibling history B = (g∘f)(S) reproduces the sequential history's outputs exactly, for any operators, whether or not they commute. Noncommutativity can fix the order of operations. It cannot fix which physical intermediate was consulted.
+
+**Where it meets this side.**
+- **The ledger's layer T** (operators) is the material for real operator coding. LABOR's toy grammar recovers perfectly because its library holds the generating rules, and the ledger's operators have never been computed into one scheme (Ledger §5).
+- **RUN-OP02 (M^-m)** is the formal form of what the programme has argued case by case: ἐξεκέντησαν at Rev 1:7 and John 19:37, not in the Septuagint; Gal 1:12 with Rev 1:1, three words with διά's case. A distinctive shared innovation counts against independent invention and is silent between transmission and shared practice. That is LABOR's "genetic unity", and it is closer to the author's ruling of 14:50 ("relations ... order to emerge as necessity") than any direction claim.
+- **STATE-01 (the necessary inscription)** asks what only a written state can carry: translation artifacts, inherited ambiguity, position, wordplay. Those are the programme's strongest rows. ζυγός, a balance in Revelation and a yoke in Matthew, is one word read in two senses, and only an inscribed word can be read two ways.
+
+## 3c. LABOR's eleven proposed experiments (10), held as proposals
+
+LABOR's priority order: MULTI-01, FAT-EMP-01, SELECT-01, FAT-READ-01, ROOT-01, QUR-OUT-01, OP-INHERIT-01, RESIDUE-01, STYLE-01, PARTITION-01, CANON-01.
+
+- **MULTI-01:** does direction emerge as works are added (3 to 50 works, under dispersal, compilation, common tradition and mixed histories)? It first establishes the limit: an unrestricted compiler refactors any common-source model exactly, so the number of works alone cannot identify direction. The experiment's object is which independently warranted restrictions make the population discriminating.
+- **ROOT-01:** let every work compete for the root, on the model of nonreversible phylogenetics. Candidate nonreversible operations: loss of context, fusion, redistribution, preserved antecedent errors, translation-dependent wordplay, explicit correction. The output is a root-support distribution, and networks with several roots are allowed.
+- **SELECT-01:** ascertainment bias (Lewis 2001). The same tradition is analysed under five selection rules (complete, variable, shared, hub-conditioned, scholarly selection), with and without conditional correction.
+- **FAT-EMP-01:** a registry of documented repairs, starting with the Frankenstein Variorum. It also seats Hägerland 2019.
+- **FAT-READ-01:** three reader groups (passages alone, parallels unlabelled, parallels labelled source and recipient). It asks whether the inconsistency is seen only once the hypothesis is supplied.
+- **STYLE-01:** does the inferred direction change when "characteristic diction" is defined differently (independent material, unique material, assigned material, whole work less the test)? LABOR ties this to the heteronymy programme.
+- **OP-INHERIT-01:** inheritance of the operation, not the material. A fixed operator grammar is derived from examined loci and tested for prediction on unexamined ones, against grammars from other works and common exegesis.
+- **PARTITION-01:** complementary preservation conditioned on genre. Can each receiving work's share of a configuration be predicted from its genre before it is seen? LABOR relates this to the 18:34 ruling but will not treat them as the same until it has read the ruling.
+- **RESIDUE-01:** a registry of unusual details in the receiving works, frozen before any source is proposed, then scored for which candidate explains them. Calibrated on known-downstream texts.
+- **CANON-01:** canonical inclusion as outcome, not input. The bridge to *The New Testament Is Not a Christian Book*.
+- **QUR-OUT-01:** the Qur'an as both product and source (with al-Ṭabarī downstream). The instrument must recover both arrows of one hub.
+
+Where these meet work already done here:
+- PARTITION-01 and the COMP series. COMP-02 to COMP-05 score partition without genre; PARTITION-01 would add the genre prediction.
+- OP-INHERIT-01 and the readers' "kind" field (verbal, figure, sequence, name). The map holds the loci, but no operator grammar has been fixed.
+- SELECT-01 and the ledger's construction. The map's five received indexes are each a "scholarly selection" in LABOR's table, which makes them SELECT-01 data.
+
+## 3b. The culminating work, reserved
+
+The author, 21:43: "and somewhere at the end of all this it's going to need one like, 'The New Testament Is Not a Christian Book'".
+
+LABOR's response, held as a proposal:
+- **Subtitle:** *The Production, Fragmentation, and Appropriation of a Jewish Intellectual Tradition*.
+- **The claim:** "Christianity's subsequent custody of these texts has been mistaken for an account of the conditions of their production"; "The history of the ownership of a book is not the history of its writing".
+- **The sequence:** *How to Write Matthew from Revelation* (productive capacity) → *The Unwarranted Arrow* (standing of directional inference) → *The Fragmented Tradition* (continuity across disciplinary boundaries) → *Depart from Me* (institutional maintenance of interpretive authority) → *The New Testament Is Not a Christian Book* (the identity of the object).
+- **LABOR's caution:** distinguish Jewish intellectual production as a historical category from Judaism as later consolidated by its own custody, "We should not replace one retrospective partition with another."
+
+Reserved until the accumulated work can carry it.
+
+The bearing of the methods results on it: production and custody are separable claims only if direction can be recovered independently of the custodians' arrows. That is the work of *The Unwarranted Arrow* (critical) and of COMP and its successors (constructive).
+
+## 4. Log
+
+- 2026-12-05 21:14. Notebook opened; LABOR's eight files received and hashed; two of LABOR's results checked by exact arithmetic (§2).
+- 2026-12-05 21:16–. COMP-03 sealed (sha256 3a09a761…) and run (`../ledger/configs/COMP-03-RESULTS.md`). Decisive attachment, received + ours (probable, certain): 25 shared fields; 5 shared verses against 7.33 expected, z −1.07, p 0.21 (C1 fails). Revelation vs the other NT books in the same fields: z +0.07 (C2 holds: Revelation avoids Galatians' verses more than other books'). C3 9 of 14, p 0.21. Read after the run, not counted: three of the five shared verses part within the verse (Gen 12:3, Deut 10:17, Deut 13:1). This bears on 3.3: the partition sits below the verse, at the grain the sealed unit cannot see.
+- 2026-12-05 21:34. LABOR's handoff received as 09 and hashed. Joseph window sums rechecked from its transcription (they hold). The transcribed scripts are not usable (line breaks lost, three cut off). The files are to land on revfirst; on arrival, check them against the manifests in 09 and regenerate cases.json and the fatigue CSVs.
+- 2026-12-05 21:36–. COMP-04, clause grain, sealed (c6b64b93…) and run (`../ledger/configs/COMP-04-RESULTS.md`). A filter bug was found and fixed to the seal before the results were taken. Decisive: 3 shared clauses against 5.34, z −1.15, p 0.19 (C1 fails); Revelation vs OTHERS in the same fields z +1.53 (C2 holds). The seal's guard (removing the five inspected verses) was ill-designed: it removes the observed overlaps by construction. Recorded as such, not as evidence. Across COMP-02/03/04 the overlap deficit sits near one z at every grain, and the specificity holds and strengthens.
+- The author, 21:36: a third grain, episodes. "if galatians is citing verses of a chapter, and revelation citing others, not overmapping, that also seems to me a relevant split". COMP-05: field = Masoretic paragraph (WLC petuhot/setumot, seated), to be sealed before any mapping. For the paper: a grain hierarchy (clause < verse < episode < chapter < book) on which partition is scored, each with an independent segmentation.
+- 2026-12-05 21:43–21:55. LABOR's 24 originals on main (84b1e39) verified: manifests, byte-identical reruns, and the primary-text counts against blob-verified WLC and Tanzil (§1.1a). LABOR accepts the held-out correction: Galatians and Revelation have entered instrument development; the unread books furnish the next validation population. Title reserved (§3b).
+- 2026-12-05 21:49. LABOR's eleven proposed experiments received as 10 and stashed (§3c). COMP-05 (episodes) begun.
+- 2026-12-05 21:49–. COMP-05, episodes, sealed (8be4a43d…) and run (`../ledger/configs/COMP-05-RESULTS.md`). Field = Masoretic paragraph (WLC petuhot/setumot, 23 books plus Psalms). E1, within a shared episode: 5 shared verses against 5.59, z −0.34 (C1 fails). E2, episodes within a shared book: 15 against 10.48, z +1.77, convergence rather than parting (C1 fails). The NT as a whole converges on Revelation's episodes (OTHERS +2.62). C2 holds within episodes on every attachment. The chapter-grain deficit of COMP-03 mostly dissolves at episode grain: it was partly the episode structure. For the paper, the grain hierarchy shows which result survives which segmentation. The partition, if it is there, is in what each text makes of a shared episode, not in which verses it counts.
+- 2026-12-05 22:17. COMP-06, what each text makes of a shared episode, sealed (2710d7b3…). All 600 verses of the 27 shared Masoretic episodes are coded IMAGE / PROPOSITION / EVENT / ADDRESS by two coders, blind to references, to the NT and to which verses are taken. The test asks whether Revelation takes the image and Galatians the proposition within the same episodes, beyond a within-episode permutation (C1), more than Revelation against the other books (C2), and beyond each code's base rate (C3). Coding running.
+- The author, 22:17, a test to run: "worth checking at some point if the common episodes are predicted by revelation at higher rates than other sources, if revelation plays a role in selecting what counts as a common episode". Recorded as **COMMON-01**.
+  - Design to seal before running: on WH alone (the one index built the same way for every book), for each NT book X, does X entering a Masoretic episode predict how many other books enter it, above what X's size predicts? Revelation's standing is ranked among all books. Matched by number of episodes entered, against size-matched random sets of episodes.
+  - What it would show: whether Revelation's footprint marks out the NT's common Septuagint, more than any other book's does.
+  - What it would not show: the direction of that selection. A common later selector could produce the same footprint, so this is a SELECT-01 question as well as a direction question.
+- 2026-12-05 22:19–22:25. LABOR's MULTI-01/SELECT-01 v0.1 and FAT-EMP-01 start received as 11. Commit e2452dc verified by blob identity; simulation rerun, and every count reproduces (§3d). The standing is recorded: the oracle classifier and the restricted compilers bound what the 99% figures mean.
+- 2026-12-05 ~22:40. COMP-06 scored (`../ledger/configs/COMP-06-RESULTS.md`). Coders agree κ 0.776. Revelation leans to IMAGE and Galatians to PROPOSITION in shared episodes. S 0.084 (p 0.086) on coder A and 0.192 (p 0.014) on coder B: C1 fails under the two-coder rule. C2 holds on both. C3 holds: Revelation's IMAGE share is 3–4× base (significant on both coders), Galatians' PROPOSITION share about 1.5× base. It is a lean, not a partition: Revelation's taken verses are mostly propositions too. Across COMP-02 to COMP-06, the specificity is the one stable result.
+- 2026-12-05 ~22:45. LABOR's GENRE-01 thread received (12) and stashed. Originals at b5a8b25 verified (blobs; rerun counts identical; floats drift ≤ 3.6e-15). Every reported figure recomputed and holds; one added (the reverse compiler across all sizes under shift: 171/240, 157/240). Derivation checked. §3e. Bearing: COMP-06's lean was never a direction warrant; COMMON-01 will be read as relation only.
+- 2026-12-05 ~23:00. COMMON-01 sealed (6818d09d) and run on WH (`../ledger/configs/COMMON-01-RESULTS.md`). P1 holds (Revelation z 5.6) but every NT book holds it: one common stock. P2 fails, Revelation 11th of 15. Revelation's singular feature is breadth: it enters 154 episodes, twice any other book, so its episodes are on average less common. Post-seal: on coverage of the commons Revelation is third, behind Matthew and Luke (0.31–0.56); with the Synoptics as one taker it is 8th of 13. 105 of its 320 WH verses fall outside the episode grain (Daniel 38, Jeremiah 26, Exodus 18). As sealed, relation only: selecting and gathering the commons give the same counts.
+- 2026-12-06 ~00:30. MAP-TS-01 and MAP-TS-02 (Thomas and the scrolls against every Greek text; `../ledger/configs/MAP-TS-RESULTS.md`): neither calibrates. Kept as failed instruments with diagnoses. For the paper: a null that keeps a text's vocabulary removes the signal that places it (scrolls). A loanword reading cannot meet a text's own Greek witnesses, because the translation replaced the words (Thomas).
+- 2026-12-06 ~00:40. LABOR's OP-INHERIT-01 received (13) and stashed. Originals at e30e514 verified (blobs; byte-identical rerun; the collation check passed through a partial clone in place of the API). §3f.

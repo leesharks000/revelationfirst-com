@@ -1,0 +1,168 @@
+frames 24371
+observed matches 40978
+null 0
+null 1
+null 2
+null 3
+null 4
+null 5
+null 6
+null 7
+null 8
+null 9
+{"KEEP": {"obs": 10459, "exp": 307.2}, "EXCHANGE": {"obs": 27619, "exp": 19139.8}, "TURN": {"obs": 540, "exp": 435.0}, "INVERT": {"obs": 2360, "exp": 169.9}}
+{
+"MR|tune": {
+"n": 47,
+"recall": 0.021,
+"null": 0.013,
+"by_type": {
+"KEEP": 0.0,
+"EXCHANGE": 0.021,
+"TURN": 0.0,
+"INVERT": 0.0
+},
+"null_by_type": {
+"KEEP": 0.0,
+"EXCHANGE": 0.013,
+"TURN": 0.0,
+"INVERT": 0.0
+}
+},
+"MR|test": {
+"n": 58,
+"recall": 0.052,
+"null": 0.029,
+"by_type": {
+"KEEP": 0.0,
+"EXCHANGE": 0.034,
+"TURN": 0.017,
+"INVERT": 0.0
+},
+"null_by_type": {
+"KEEP": 0.0,
+"EXCHANGE": 0.026,
+"TURN": 0.003,
+"INVERT": 0.0
+}
+},
+"MR|all": {
+"n": 105,
+"recall": 0.038,
+"null": 0.022,
+"by_type": {
+"KEEP": 0.0,
+"EXCHANGE": 0.029,
+"TURN": 0.01,
+"INVERT": 0.0
+},
+"null_by_type": {
+"KEEP": 0.0,
+"EXCHANGE": 0.02,
+"TURN": 0.002,
+"INVERT": 0.0
+}
+},
+"GRg|tune": {
+"n": 76,
+"recall": 0.0,
+"null": 0.011,
+"by_type": {
+"KEEP": 0.0,
+"EXCHANGE": 0.0,
+"TURN": 0.0,
+"INVERT": 0.0
+},
+"null_by_type": {
+"KEEP": 0.0,
+"EXCHANGE": 0.011,
+"TURN": 0.0,
+"INVERT": 0.0
+}
+},
+"GRg|test": {
+"n": 63,
+"recall": 0.016,
+"null": 0.005,
+"by_type": {
+"KEEP": 0.0,
+"EXCHANGE": 0.016,
+"TURN": 0.0,
+"INVERT": 0.0
+},
+"null_by_type": {
+"KEEP": 0.0,
+"EXCHANGE": 0.005,
+"TURN": 0.0,
+"INVERT": 0.0
+}
+},
+"GRg|all": {
+"n": 139,
+"recall": 0.007,
+"null": 0.008,
+"by_type": {
+"KEEP": 0.0,
+"EXCHANGE": 0.007,
+"TURN": 0.0,
+"INVERT": 0.0
+},
+"null_by_type": {
+"KEEP": 0.0,
+"EXCHANGE": 0.008,
+"TURN": 0.0,
+"INVERT": 0.0
+}
+},
+"GRr|tune": {
+"n": 66,
+"recall": 0.0,
+"null": 0.005,
+"by_type": {
+"KEEP": 0.0,
+"EXCHANGE": 0.0,
+"TURN": 0.0,
+"INVERT": 0.0
+},
+"null_by_type": {
+"KEEP": 0.0,
+"EXCHANGE": 0.005,
+"TURN": 0.0,
+"INVERT": 0.0
+}
+},
+"GRr|test": {
+"n": 84,
+"recall": 0.012,
+"null": 0.006,
+"by_type": {
+"KEEP": 0.0,
+"EXCHANGE": 0.012,
+"TURN": 0.0,
+"INVERT": 0.0
+},
+"null_by_type": {
+"KEEP": 0.0,
+"EXCHANGE": 0.006,
+"TURN": 0.0,
+"INVERT": 0.0
+}
+},
+"GRr|all": {
+"n": 150,
+"recall": 0.007,
+"null": 0.005,
+"by_type": {
+"KEEP": 0.0,
+"EXCHANGE": 0.007,
+"TURN": 0.0,
+"INVERT": 0.0
+},
+"null_by_type": {
+"KEEP": 0.0,
+"EXCHANGE": 0.005,
+"TURN": 0.0,
+"INVERT": 0.0
+}
+}
+}

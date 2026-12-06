@@ -1,0 +1,42 @@
+# Opposition table for REV-01 and after. Source: cfg.py's table (rel.py OPPS + privative rule, lifted to MACULA ROOT), 75 pairs.
+# Kept: contraries whose roots share no stem, and privatives (α-/ἀν- + the same root). Dropped: compounds with a preposition or
+# ψευδο- against their base, and pairs made by the lemmatizer (listed at the end). A reader may edit this file and rerun.
+# a	b	kind
+αγαπ	μισ	contrary
+αμαρτ	δικαι	contrary
+αμαρταν	δικαι	contrary
+ανοιγ	κλει	contrary
+αρν	ομολογ	contrary
+γελ	κλαι	contrary
+γρηγορ	καθευδ	contrary
+γυμν	ενδυ	contrary
+διστ	πιστ	contrary
+δουλ	ελευθερ	contrary
+ειρην	μαχαιρ	contrary
+ειρην	πολε	contrary
+ευλογ	καταρ	contrary
+θεραπ	πληγ	contrary
+ιασ	πληγ	contrary
+κρυπτ	φανερ	contrary
+λυπ	χαρ	contrary
+μωρ	σοφ	contrary
+ολιγ	πολ	contrary
+πειν	χορτ	contrary
+πλατ	στεν	contrary
+πλου	πτωχ	contrary
+πλουσι	πτωχ	contrary
+σκορπ	συναγ	contrary
+σκοτ	φωτ	contrary
+αγνωσ	γνωσ	privative
+αδιαλειπ	διαλειπ	privative
+αδυνα	δυνα	privative
+ακαιρ	καιρ	privative
+αλαλ	λαλ	privative
+αλογ	λογ	privative
+αναξι	αξιωσ	privative
+απισ	πιστ	privative
+ασθεν	σθεν	privative
+αφθαρ	φθαρ	privative
+# dropped: αναιρ/εξαιρ αναιρ/καθαιρ αναιρ/χαιρ αναψυξ/ψυχ ανιστη/εφιστη ανιστη/ιστη αιρ/αναιρ αντιλεγ/λογ διαλεγ/λογ εκλεγ/λογ κατακρι/κριν κοπτ/προσκοπ
+# dropped: αγγελλ/καταγγελλ αλαλ/εκλαλ αμαρτ/αμαρτη μαρτυρ/ψευδ εισερχ/ερχ χειροποιη/ποι καλυπτ/κρυπτ
+# dropped (lemmatizer): απισ/κριν απισ/ολιγ διστ/ολιγ κριν/ολιγ κριν/πιστ ελε/καρδ ελε/σκληρ μαχαιρ/ποι ποι/πολε πολ/ψυχ πισ/πολ πλατ/χωρ αρχ/πειθ αγωγ/ελευθερ

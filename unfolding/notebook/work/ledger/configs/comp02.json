@@ -1,0 +1,2378 @@
+{
+ "WH": {
+  "main": {
+   "A": "NT:RE",
+   "B": "NT:GA",
+   "fields": 3,
+   "obs": 0,
+   "obs1": 0,
+   "mean": 0.77,
+   "z": -1.06,
+   "p_low": 0.3939,
+   "rows": [
+    {
+     "field": "Γένεσις 15",
+     "A": [
+      18
+     ],
+     "B": [
+      6
+     ],
+     "both": 0,
+     "salA": 28,
+     "salB": 1,
+     "size": 18,
+     "from_RE": {
+      "18": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH"
+      ]
+     },
+     "from_GA": {
+      "6": [
+       "Burton/Lightfoot",
+       "Swete 1900",
+       "WH"
+      ]
+     }
+    },
+    {
+     "field": "Ἠσαΐας 49",
+     "A": [
+      10,
+      12,
+      23,
+      26
+     ],
+     "B": [
+      1
+     ],
+     "both": 0,
+     "salA": 2.5,
+     "salB": 1,
+     "size": 25,
+     "from_RE": {
+      "10": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH"
+      ],
+      "12": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH"
+      ],
+      "23": [
+       "Swete 1906",
+       "WH"
+      ],
+      "26": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH"
+      ]
+     },
+     "from_GA": {
+      "1": [
+       "WH"
+      ]
+     }
+    },
+    {
+     "field": "Ἠσαΐας 54",
+     "A": [
+      12
+     ],
+     "B": [
+      1
+     ],
+     "both": 0,
+     "salA": 1,
+     "salB": 1,
+     "size": 17,
+     "from_RE": {
+      "12": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH"
+      ]
+     },
+     "from_GA": {
+      "1": [
+       "Burton/Lightfoot",
+       "Swete 1900",
+       "WH"
+      ]
+     }
+    }
+   ]
+  },
+  "pairs": [
+   {
+    "A": "NT:MT",
+    "B": "NT:MR",
+    "fields": 48,
+    "obs": 50,
+    "mean": 8.68,
+    "z": 16.39,
+    "p_low": 1.0
+   },
+   {
+    "A": "NT:MT",
+    "B": "NT:LU",
+    "fields": 45,
+    "obs": 40,
+    "mean": 7.98,
+    "z": 13.64,
+    "p_low": 1.0
+   },
+   {
+    "A": "NT:MT",
+    "B": "NT:JOH",
+    "fields": 14,
+    "obs": 5,
+    "mean": 1.89,
+    "z": 2.64,
+    "p_low": 0.998
+   },
+   {
+    "A": "NT:MT",
+    "B": "NT:AC",
+    "fields": 17,
+    "obs": 6,
+    "mean": 2.92,
+    "z": 2.22,
+    "p_low": 0.991
+   },
+   {
+    "A": "NT:MT",
+    "B": "NT:RO",
+    "fields": 17,
+    "obs": 4,
+    "mean": 3.01,
+    "z": 0.65,
+    "p_low": 0.8375
+   },
+   {
+    "A": "NT:MT",
+    "B": "NT:1CO",
+    "fields": 12,
+    "obs": 4,
+    "mean": 1.74,
+    "z": 1.89,
+    "p_low": 0.979
+   },
+   {
+    "A": "NT:MT",
+    "B": "NT:2CO",
+    "fields": 3,
+    "obs": 1,
+    "mean": 0.44,
+    "z": 0.91,
+    "p_low": 0.9425
+   },
+   {
+    "A": "NT:MT",
+    "B": "NT:EPH",
+    "fields": 9,
+    "obs": 4,
+    "mean": 1.29,
+    "z": 2.69,
+    "p_low": 0.9975
+   },
+   {
+    "A": "NT:MT",
+    "B": "NT:COL",
+    "fields": 3,
+    "obs": 3,
+    "mean": 0.38,
+    "z": 4.63,
+    "p_low": 1.0
+   },
+   {
+    "A": "NT:MT",
+    "B": "NT:2TI",
+    "fields": 4,
+    "obs": 2,
+    "mean": 0.78,
+    "z": 1.7,
+    "p_low": 0.99
+   },
+   {
+    "A": "NT:MT",
+    "B": "NT:HEB",
+    "fields": 14,
+    "obs": 5,
+    "mean": 2.53,
+    "z": 1.75,
+    "p_low": 0.979
+   },
+   {
+    "A": "NT:MT",
+    "B": "NT:JAS",
+    "fields": 11,
+    "obs": 3,
+    "mean": 1.88,
+    "z": 0.98,
+    "p_low": 0.9175
+   },
+   {
+    "A": "NT:MT",
+    "B": "NT:1PE",
+    "fields": 7,
+    "obs": 2,
+    "mean": 0.97,
+    "z": 1.23,
+    "p_low": 0.958
+   },
+   {
+    "A": "NT:MT",
+    "B": "NT:JUDE",
+    "fields": 3,
+    "obs": 2,
+    "mean": 0.59,
+    "z": 2.25,
+    "p_low": 0.997
+   },
+   {
+    "A": "NT:MT",
+    "B": "NT:RE",
+    "fields": 33,
+    "obs": 8,
+    "mean": 8.8,
+    "z": -0.34,
+    "p_low": 0.4535
+   },
+   {
+    "A": "NT:MR",
+    "B": "NT:LU",
+    "fields": 31,
+    "obs": 28,
+    "mean": 5.48,
+    "z": 11.33,
+    "p_low": 1.0
+   },
+   {
+    "A": "NT:MR",
+    "B": "NT:JOH",
+    "fields": 10,
+    "obs": 5,
+    "mean": 1.55,
+    "z": 3.21,
+    "p_low": 0.9985
+   },
+   {
+    "A": "NT:MR",
+    "B": "NT:AC",
+    "fields": 10,
+    "obs": 3,
+    "mean": 1.6,
+    "z": 1.53,
+    "p_low": 0.97
+   },
+   {
+    "A": "NT:MR",
+    "B": "NT:RO",
+    "fields": 11,
+    "obs": 2,
+    "mean": 1.59,
+    "z": 0.38,
+    "p_low": 0.8105
+   },
+   {
+    "A": "NT:MR",
+    "B": "NT:1CO",
+    "fields": 9,
+    "obs": 4,
+    "mean": 1.25,
+    "z": 2.65,
+    "p_low": 0.9955
+   },
+   {
+    "A": "NT:MR",
+    "B": "NT:EPH",
+    "fields": 6,
+    "obs": 4,
+    "mean": 0.59,
+    "z": 4.69,
+    "p_low": 1.0
+   },
+   {
+    "A": "NT:MR",
+    "B": "NT:COL",
+    "fields": 3,
+    "obs": 3,
+    "mean": 0.37,
+    "z": 4.52,
+    "p_low": 1.0
+   },
+   {
+    "A": "NT:MR",
+    "B": "NT:HEB",
+    "fields": 10,
+    "obs": 3,
+    "mean": 1.54,
+    "z": 1.36,
+    "p_low": 0.9545
+   },
+   {
+    "A": "NT:MR",
+    "B": "NT:JAS",
+    "fields": 10,
+    "obs": 2,
+    "mean": 1.12,
+    "z": 0.91,
+    "p_low": 0.9125
+   },
+   {
+    "A": "NT:MR",
+    "B": "NT:1PE",
+    "fields": 5,
+    "obs": 2,
+    "mean": 0.42,
+    "z": 2.59,
+    "p_low": 0.9955
+   },
+   {
+    "A": "NT:MR",
+    "B": "NT:RE",
+    "fields": 22,
+    "obs": 6,
+    "mean": 5.6,
+    "z": 0.21,
+    "p_low": 0.6925
+   },
+   {
+    "A": "NT:LU",
+    "B": "NT:JOH",
+    "fields": 13,
+    "obs": 3,
+    "mean": 1.86,
+    "z": 0.91,
+    "p_low": 0.8975
+   },
+   {
+    "A": "NT:LU",
+    "B": "NT:AC",
+    "fields": 20,
+    "obs": 6,
+    "mean": 3.27,
+    "z": 1.89,
+    "p_low": 0.9775
+   },
+   {
+    "A": "NT:LU",
+    "B": "NT:RO",
+    "fields": 15,
+    "obs": 4,
+    "mean": 2.28,
+    "z": 1.29,
+    "p_low": 0.939
+   },
+   {
+    "A": "NT:LU",
+    "B": "NT:1CO",
+    "fields": 9,
+    "obs": 3,
+    "mean": 1.31,
+    "z": 1.6,
+    "p_low": 0.968
+   },
+   {
+    "A": "NT:LU",
+    "B": "NT:2CO",
+    "fields": 5,
+    "obs": 0,
+    "mean": 0.61,
+    "z": -0.84,
+    "p_low": 0.519
+   },
+   {
+    "A": "NT:LU",
+    "B": "NT:GA",
+    "fields": 4,
+    "obs": 2,
+    "mean": 0.33,
+    "z": 3.04,
+    "p_low": 0.9975
+   },
+   {
+    "A": "NT:LU",
+    "B": "NT:EPH",
+    "fields": 7,
+    "obs": 2,
+    "mean": 0.68,
+    "z": 1.71,
+    "p_low": 0.9745
+   },
+   {
+    "A": "NT:LU",
+    "B": "NT:2TH",
+    "fields": 3,
+    "obs": 0,
+    "mean": 0.28,
+    "z": -0.56,
+    "p_low": 0.742
+   },
+   {
+    "A": "NT:LU",
+    "B": "NT:HEB",
+    "fields": 12,
+    "obs": 5,
+    "mean": 1.75,
+    "z": 2.72,
+    "p_low": 0.998
+   },
+   {
+    "A": "NT:LU",
+    "B": "NT:JAS",
+    "fields": 10,
+    "obs": 2,
+    "mean": 1.35,
+    "z": 0.62,
+    "p_low": 0.8665
+   },
+   {
+    "A": "NT:LU",
+    "B": "NT:1PE",
+    "fields": 9,
+    "obs": 3,
+    "mean": 1.24,
+    "z": 1.76,
+    "p_low": 0.978
+   },
+   {
+    "A": "NT:LU",
+    "B": "NT:RE",
+    "fields": 34,
+    "obs": 12,
+    "mean": 7.91,
+    "z": 1.73,
+    "p_low": 0.9705
+   },
+   {
+    "A": "NT:JOH",
+    "B": "NT:AC",
+    "fields": 7,
+    "obs": 0,
+    "mean": 0.58,
+    "z": -0.8,
+    "p_low": 0.5445
+   },
+   {
+    "A": "NT:JOH",
+    "B": "NT:RO",
+    "fields": 6,
+    "obs": 2,
+    "mean": 0.92,
+    "z": 1.25,
+    "p_low": 0.9535
+   },
+   {
+    "A": "NT:JOH",
+    "B": "NT:1CO",
+    "fields": 3,
+    "obs": 0,
+    "mean": 0.28,
+    "z": -0.57,
+    "p_low": 0.7375
+   },
+   {
+    "A": "NT:JOH",
+    "B": "NT:2CO",
+    "fields": 3,
+    "obs": 0,
+    "mean": 0.13,
+    "z": -0.37,
+    "p_low": 0.8725
+   },
+   {
+    "A": "NT:JOH",
+    "B": "NT:HEB",
+    "fields": 9,
+    "obs": 1,
+    "mean": 0.86,
+    "z": 0.16,
+    "p_low": 0.787
+   },
+   {
+    "A": "NT:JOH",
+    "B": "NT:1PE",
+    "fields": 5,
+    "obs": 0,
+    "mean": 0.7,
+    "z": -0.98,
+    "p_low": 0.4405
+   },
+   {
+    "A": "NT:JOH",
+    "B": "NT:RE",
+    "fields": 12,
+    "obs": 3,
+    "mean": 2.48,
+    "z": 0.38,
+    "p_low": 0.779
+   },
+   {
+    "A": "NT:AC",
+    "B": "NT:RO",
+    "fields": 15,
+    "obs": 3,
+    "mean": 2.93,
+    "z": 0.05,
+    "p_low": 0.6685
+   },
+   {
+    "A": "NT:AC",
+    "B": "NT:1CO",
+    "fields": 6,
+    "obs": 1,
+    "mean": 0.84,
+    "z": 0.19,
+    "p_low": 0.809
+   },
+   {
+    "A": "NT:AC",
+    "B": "NT:2CO",
+    "fields": 6,
+    "obs": 0,
+    "mean": 0.92,
+    "z": -1.06,
+    "p_low": 0.363
+   },
+   {
+    "A": "NT:AC",
+    "B": "NT:GA",
+    "fields": 7,
+    "obs": 1,
+    "mean": 1.14,
+    "z": -0.15,
+    "p_low": 0.686
+   },
+   {
+    "A": "NT:AC",
+    "B": "NT:EPH",
+    "fields": 5,
+    "obs": 3,
+    "mean": 0.71,
+    "z": 2.98,
+    "p_low": 0.9995
+   },
+   {
+    "A": "NT:AC",
+    "B": "NT:PHP",
+    "fields": 4,
+    "obs": 0,
+    "mean": 0.38,
+    "z": -0.67,
+    "p_low": 0.6615
+   },
+   {
+    "A": "NT:AC",
+    "B": "NT:2TH",
+    "fields": 4,
+    "obs": 0,
+    "mean": 0.45,
+    "z": -0.73,
+    "p_low": 0.6145
+   },
+   {
+    "A": "NT:AC",
+    "B": "NT:HEB",
+    "fields": 18,
+    "obs": 7,
+    "mean": 3.42,
+    "z": 2.3,
+    "p_low": 0.9905
+   },
+   {
+    "A": "NT:AC",
+    "B": "NT:JAS",
+    "fields": 5,
+    "obs": 0,
+    "mean": 0.75,
+    "z": -0.97,
+    "p_low": 0.4325
+   },
+   {
+    "A": "NT:AC",
+    "B": "NT:1PE",
+    "fields": 6,
+    "obs": 2,
+    "mean": 1.0,
+    "z": 1.2,
+    "p_low": 0.957
+   },
+   {
+    "A": "NT:AC",
+    "B": "NT:RE",
+    "fields": 36,
+    "obs": 7,
+    "mean": 8.25,
+    "z": -0.53,
+    "p_low": 0.397
+   },
+   {
+    "A": "NT:RO",
+    "B": "NT:1CO",
+    "fields": 8,
+    "obs": 3,
+    "mean": 1.6,
+    "z": 1.27,
+    "p_low": 0.9495
+   },
+   {
+    "A": "NT:RO",
+    "B": "NT:2CO",
+    "fields": 5,
+    "obs": 2,
+    "mean": 1.09,
+    "z": 1.0,
+    "p_low": 0.9285
+   },
+   {
+    "A": "NT:RO",
+    "B": "NT:GA",
+    "fields": 10,
+    "obs": 5,
+    "mean": 1.47,
+    "z": 3.31,
+    "p_low": 0.9995
+   },
+   {
+    "A": "NT:RO",
+    "B": "NT:EPH",
+    "fields": 11,
+    "obs": 3,
+    "mean": 1.81,
+    "z": 1.03,
+    "p_low": 0.925
+   },
+   {
+    "A": "NT:RO",
+    "B": "NT:PHP",
+    "fields": 5,
+    "obs": 1,
+    "mean": 0.76,
+    "z": 0.3,
+    "p_low": 0.8345
+   },
+   {
+    "A": "NT:RO",
+    "B": "NT:COL",
+    "fields": 3,
+    "obs": 1,
+    "mean": 0.69,
+    "z": 0.44,
+    "p_low": 0.869
+   },
+   {
+    "A": "NT:RO",
+    "B": "NT:1TH",
+    "fields": 3,
+    "obs": 0,
+    "mean": 0.72,
+    "z": -1.01,
+    "p_low": 0.422
+   },
+   {
+    "A": "NT:RO",
+    "B": "NT:2TI",
+    "fields": 3,
+    "obs": 2,
+    "mean": 0.29,
+    "z": 3.27,
+    "p_low": 0.999
+   },
+   {
+    "A": "NT:RO",
+    "B": "NT:HEB",
+    "fields": 13,
+    "obs": 5,
+    "mean": 2.4,
+    "z": 1.9,
+    "p_low": 0.982
+   },
+   {
+    "A": "NT:RO",
+    "B": "NT:JAS",
+    "fields": 8,
+    "obs": 2,
+    "mean": 1.08,
+    "z": 1.02,
+    "p_low": 0.93
+   },
+   {
+    "A": "NT:RO",
+    "B": "NT:1PE",
+    "fields": 14,
+    "obs": 4,
+    "mean": 2.71,
+    "z": 0.93,
+    "p_low": 0.9
+   },
+   {
+    "A": "NT:RO",
+    "B": "NT:RE",
+    "fields": 27,
+    "obs": 3,
+    "mean": 6.57,
+    "z": -1.63,
+    "p_low": 0.0785
+   },
+   {
+    "A": "NT:1CO",
+    "B": "NT:EPH",
+    "fields": 6,
+    "obs": 3,
+    "mean": 0.65,
+    "z": 3.17,
+    "p_low": 0.9995
+   },
+   {
+    "A": "NT:1CO",
+    "B": "NT:COL",
+    "fields": 3,
+    "obs": 1,
+    "mean": 0.44,
+    "z": 0.94,
+    "p_low": 0.946
+   },
+   {
+    "A": "NT:1CO",
+    "B": "NT:HEB",
+    "fields": 10,
+    "obs": 3,
+    "mean": 1.58,
+    "z": 1.3,
+    "p_low": 0.956
+   },
+   {
+    "A": "NT:1CO",
+    "B": "NT:1PE",
+    "fields": 3,
+    "obs": 1,
+    "mean": 0.28,
+    "z": 1.37,
+    "p_low": 0.9695
+   },
+   {
+    "A": "NT:1CO",
+    "B": "NT:RE",
+    "fields": 11,
+    "obs": 4,
+    "mean": 2.01,
+    "z": 1.57,
+    "p_low": 0.969
+   },
+   {
+    "A": "NT:2CO",
+    "B": "NT:EPH",
+    "fields": 4,
+    "obs": 0,
+    "mean": 0.48,
+    "z": -0.74,
+    "p_low": 0.6
+   },
+   {
+    "A": "NT:2CO",
+    "B": "NT:HEB",
+    "fields": 7,
+    "obs": 0,
+    "mean": 0.72,
+    "z": -0.93,
+    "p_low": 0.451
+   },
+   {
+    "A": "NT:2CO",
+    "B": "NT:1PE",
+    "fields": 5,
+    "obs": 0,
+    "mean": 0.76,
+    "z": -0.95,
+    "p_low": 0.4355
+   },
+   {
+    "A": "NT:2CO",
+    "B": "NT:RE",
+    "fields": 14,
+    "obs": 3,
+    "mean": 2.25,
+    "z": 0.56,
+    "p_low": 0.8295
+   },
+   {
+    "A": "NT:GA",
+    "B": "NT:HEB",
+    "fields": 4,
+    "obs": 0,
+    "mean": 0.66,
+    "z": -0.9,
+    "p_low": 0.482
+   },
+   {
+    "A": "NT:GA",
+    "B": "NT:JAS",
+    "fields": 3,
+    "obs": 2,
+    "mean": 0.37,
+    "z": 2.97,
+    "p_low": 1.0
+   },
+   {
+    "A": "NT:GA",
+    "B": "NT:RE",
+    "fields": 3,
+    "obs": 0,
+    "mean": 0.78,
+    "z": -1.07,
+    "p_low": 0.3855
+   },
+   {
+    "A": "NT:EPH",
+    "B": "NT:2TH",
+    "fields": 3,
+    "obs": 1,
+    "mean": 0.64,
+    "z": 0.56,
+    "p_low": 0.912
+   },
+   {
+    "A": "NT:EPH",
+    "B": "NT:HEB",
+    "fields": 7,
+    "obs": 4,
+    "mean": 0.85,
+    "z": 3.76,
+    "p_low": 0.9995
+   },
+   {
+    "A": "NT:EPH",
+    "B": "NT:JAS",
+    "fields": 4,
+    "obs": 0,
+    "mean": 0.21,
+    "z": -0.49,
+    "p_low": 0.798
+   },
+   {
+    "A": "NT:EPH",
+    "B": "NT:1PE",
+    "fields": 6,
+    "obs": 2,
+    "mean": 1.09,
+    "z": 1.05,
+    "p_low": 0.94
+   },
+   {
+    "A": "NT:EPH",
+    "B": "NT:RE",
+    "fields": 8,
+    "obs": 1,
+    "mean": 1.93,
+    "z": -0.85,
+    "p_low": 0.3665
+   },
+   {
+    "A": "NT:PHP",
+    "B": "NT:HEB",
+    "fields": 3,
+    "obs": 0,
+    "mean": 0.32,
+    "z": -0.6,
+    "p_low": 0.712
+   },
+   {
+    "A": "NT:PHP",
+    "B": "NT:RE",
+    "fields": 5,
+    "obs": 1,
+    "mean": 1.15,
+    "z": -0.17,
+    "p_low": 0.674
+   },
+   {
+    "A": "NT:COL",
+    "B": "NT:HEB",
+    "fields": 3,
+    "obs": 1,
+    "mean": 0.48,
+    "z": 0.87,
+    "p_low": 0.953
+   },
+   {
+    "A": "NT:1TH",
+    "B": "NT:RE",
+    "fields": 5,
+    "obs": 1,
+    "mean": 1.0,
+    "z": -0.0,
+    "p_low": 0.7355
+   },
+   {
+    "A": "NT:2TH",
+    "B": "NT:RE",
+    "fields": 8,
+    "obs": 3,
+    "mean": 2.37,
+    "z": 0.5,
+    "p_low": 0.811
+   },
+   {
+    "A": "NT:HEB",
+    "B": "NT:JAS",
+    "fields": 5,
+    "obs": 1,
+    "mean": 0.55,
+    "z": 0.68,
+    "p_low": 0.9135
+   },
+   {
+    "A": "NT:HEB",
+    "B": "NT:1PE",
+    "fields": 9,
+    "obs": 3,
+    "mean": 1.55,
+    "z": 1.39,
+    "p_low": 0.9595
+   },
+   {
+    "A": "NT:HEB",
+    "B": "NT:RE",
+    "fields": 25,
+    "obs": 3,
+    "mean": 4.92,
+    "z": -1.0,
+    "p_low": 0.24
+   },
+   {
+    "A": "NT:JAS",
+    "B": "NT:1PE",
+    "fields": 5,
+    "obs": 2,
+    "mean": 0.52,
+    "z": 2.17,
+    "p_low": 0.994
+   },
+   {
+    "A": "NT:JAS",
+    "B": "NT:RE",
+    "fields": 11,
+    "obs": 0,
+    "mean": 2.25,
+    "z": -1.78,
+    "p_low": 0.0675
+   },
+   {
+    "A": "NT:1PE",
+    "B": "NT:RE",
+    "fields": 11,
+    "obs": 3,
+    "mean": 3.1,
+    "z": -0.07,
+    "p_low": 0.6285
+   },
+   {
+    "A": "NT:2PE",
+    "B": "NT:RE",
+    "fields": 4,
+    "obs": 3,
+    "mean": 1.17,
+    "z": 2.05,
+    "p_low": 0.9945
+   },
+   {
+    "A": "NT:JUDE",
+    "B": "NT:RE",
+    "fields": 4,
+    "obs": 1,
+    "mean": 0.77,
+    "z": 0.29,
+    "p_low": 0.8345
+   }
+  ],
+  "C1": {
+   "p_low": 0.3939,
+   "z": -1.06,
+   "holds": false
+  },
+  "C2": {
+   "re_ga_z": -1.06,
+   "re_others_median_z": -0.0,
+   "n": 17,
+   "holds": "True"
+  },
+  "C3": {
+   "re_more_salient": 2,
+   "ga_more_salient": 0
+  },
+  "re_by_book": [
+   [
+    -1.78,
+    "NT:JAS",
+    11,
+    0.15
+   ],
+   [
+    -1.63,
+    "NT:RO",
+    27,
+    0.57
+   ],
+   [
+    -1.07,
+    "NT:GA",
+    3,
+    0.5
+   ],
+   [
+    -1.0,
+    "NT:HEB",
+    25,
+    0.31
+   ],
+   [
+    -0.85,
+    "NT:EPH",
+    8,
+    0.19
+   ],
+   [
+    -0.53,
+    "NT:AC",
+    36,
+    0.25
+   ],
+   [
+    -0.34,
+    "NT:MT",
+    33,
+    0.39
+   ],
+   [
+    -0.17,
+    "NT:PHP",
+    5,
+    0.0
+   ],
+   [
+    -0.07,
+    "NT:1PE",
+    11,
+    0.12
+   ],
+   [
+    -0.0,
+    "NT:1TH",
+    5,
+    0.0
+   ],
+   [
+    0.21,
+    "NT:MR",
+    22,
+    0.33
+   ],
+   [
+    0.29,
+    "NT:JUDE",
+    4,
+    0.17
+   ],
+   [
+    0.38,
+    "NT:JOH",
+    12,
+    0.58
+   ],
+   [
+    0.5,
+    "NT:2TH",
+    8,
+    0.0
+   ],
+   [
+    0.56,
+    "NT:2CO",
+    14,
+    0.25
+   ],
+   [
+    1.57,
+    "NT:1CO",
+    11,
+    0.45
+   ],
+   [
+    1.73,
+    "NT:LU",
+    34,
+    0.18
+   ],
+   [
+    2.05,
+    "NT:2PE",
+    4,
+    0.17
+   ]
+  ],
+  "ga_by_book": [
+   [
+    -1.07,
+    "NT:RE",
+    3
+   ],
+   [
+    -0.9,
+    "NT:HEB",
+    4
+   ],
+   [
+    -0.15,
+    "NT:AC",
+    7
+   ],
+   [
+    2.97,
+    "NT:JAS",
+    3
+   ],
+   [
+    3.04,
+    "NT:LU",
+    4
+   ],
+   [
+    3.31,
+    "NT:RO",
+    10
+   ]
+  ],
+  "median_z_all": 0.96
+ },
+ "union": {
+  "main": {
+   "A": "NT:RE",
+   "B": "NT:GA",
+   "fields": 4,
+   "obs": 0,
+   "obs1": 1,
+   "mean": 1.0,
+   "z": -1.25,
+   "p_low": 0.2823,
+   "rows": [
+    {
+     "field": "Γένεσις 15",
+     "A": [
+      18
+     ],
+     "B": [
+      6
+     ],
+     "both": 0,
+     "salA": 28,
+     "salB": 1,
+     "size": 18,
+     "from_RE": {
+      "18": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH"
+      ]
+     },
+     "from_GA": {
+      "6": [
+       "Burton/Lightfoot",
+       "Swete 1900",
+       "WH"
+      ]
+     }
+    },
+    {
+     "field": "Ἔξοδος 12",
+     "A": [
+      6
+     ],
+     "B": [
+      40
+     ],
+     "both": 0,
+     "salA": 1,
+     "salB": 1,
+     "size": 51,
+     "from_RE": {
+      "6": [
+       "Swete 1906"
+      ]
+     },
+     "from_GA": {
+      "40": [
+       "Burton/Lightfoot"
+      ]
+     }
+    },
+    {
+     "field": "Ἠσαΐας 49",
+     "A": [
+      2,
+      10,
+      12,
+      23,
+      26
+     ],
+     "B": [
+      1
+     ],
+     "both": 0,
+     "salA": 2.2,
+     "salB": 1,
+     "size": 25,
+     "from_RE": {
+      "2": [
+       "Charles 1920",
+       "Swete 1906"
+      ],
+      "10": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH"
+      ],
+      "12": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH"
+      ],
+      "23": [
+       "Swete 1906",
+       "WH"
+      ],
+      "26": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH"
+      ]
+     },
+     "from_GA": {
+      "1": [
+       "WH"
+      ]
+     }
+    },
+    {
+     "field": "Ἠσαΐας 54",
+     "A": [
+      11,
+      12
+     ],
+     "B": [
+      1
+     ],
+     "both": 0,
+     "salA": 2.5,
+     "salB": 1,
+     "size": 17,
+     "from_RE": {
+      "11": [
+       "Charles 1920",
+       "Swete 1906"
+      ],
+      "12": [
+       "Charles 1920",
+       "Swete 1906",
+       "WH"
+      ]
+     },
+     "from_GA": {
+      "1": [
+       "Burton/Lightfoot",
+       "Swete 1900",
+       "WH"
+      ]
+     }
+    }
+   ]
+  },
+  "pairs": [
+   {
+    "A": "NT:MT",
+    "B": "NT:MR",
+    "fields": 48,
+    "obs": 53,
+    "mean": 9.2,
+    "z": 17.39,
+    "p_low": 1.0
+   },
+   {
+    "A": "NT:MT",
+    "B": "NT:LU",
+    "fields": 45,
+    "obs": 42,
+    "mean": 8.46,
+    "z": 13.46,
+    "p_low": 1.0
+   },
+   {
+    "A": "NT:MT",
+    "B": "NT:JOH",
+    "fields": 14,
+    "obs": 6,
+    "mean": 2.01,
+    "z": 3.18,
+    "p_low": 0.999
+   },
+   {
+    "A": "NT:MT",
+    "B": "NT:AC",
+    "fields": 17,
+    "obs": 7,
+    "mean": 3.29,
+    "z": 2.63,
+    "p_low": 0.9955
+   },
+   {
+    "A": "NT:MT",
+    "B": "NT:RO",
+    "fields": 17,
+    "obs": 5,
+    "mean": 3.28,
+    "z": 1.11,
+    "p_low": 0.921
+   },
+   {
+    "A": "NT:MT",
+    "B": "NT:1CO",
+    "fields": 12,
+    "obs": 4,
+    "mean": 1.76,
+    "z": 1.85,
+    "p_low": 0.982
+   },
+   {
+    "A": "NT:MT",
+    "B": "NT:2CO",
+    "fields": 3,
+    "obs": 1,
+    "mean": 0.4,
+    "z": 1.04,
+    "p_low": 0.9565
+   },
+   {
+    "A": "NT:MT",
+    "B": "NT:EPH",
+    "fields": 9,
+    "obs": 4,
+    "mean": 1.29,
+    "z": 2.65,
+    "p_low": 0.9975
+   },
+   {
+    "A": "NT:MT",
+    "B": "NT:COL",
+    "fields": 3,
+    "obs": 3,
+    "mean": 0.37,
+    "z": 4.71,
+    "p_low": 1.0
+   },
+   {
+    "A": "NT:MT",
+    "B": "NT:2TI",
+    "fields": 4,
+    "obs": 2,
+    "mean": 0.78,
+    "z": 1.69,
+    "p_low": 0.9855
+   },
+   {
+    "A": "NT:MT",
+    "B": "NT:HEB",
+    "fields": 14,
+    "obs": 5,
+    "mean": 2.76,
+    "z": 1.62,
+    "p_low": 0.9705
+   },
+   {
+    "A": "NT:MT",
+    "B": "NT:JAS",
+    "fields": 11,
+    "obs": 3,
+    "mean": 1.97,
+    "z": 0.85,
+    "p_low": 0.894
+   },
+   {
+    "A": "NT:MT",
+    "B": "NT:1PE",
+    "fields": 7,
+    "obs": 2,
+    "mean": 0.93,
+    "z": 1.28,
+    "p_low": 0.956
+   },
+   {
+    "A": "NT:MT",
+    "B": "NT:JUDE",
+    "fields": 3,
+    "obs": 2,
+    "mean": 0.58,
+    "z": 2.23,
+    "p_low": 0.996
+   },
+   {
+    "A": "NT:MT",
+    "B": "NT:RE",
+    "fields": 41,
+    "obs": 12,
+    "mean": 11.9,
+    "z": 0.04,
+    "p_low": 0.5935
+   },
+   {
+    "A": "NT:MR",
+    "B": "NT:LU",
+    "fields": 31,
+    "obs": 28,
+    "mean": 5.52,
+    "z": 11.29,
+    "p_low": 1.0
+   },
+   {
+    "A": "NT:MR",
+    "B": "NT:JOH",
+    "fields": 10,
+    "obs": 5,
+    "mean": 1.57,
+    "z": 3.18,
+    "p_low": 0.999
+   },
+   {
+    "A": "NT:MR",
+    "B": "NT:AC",
+    "fields": 10,
+    "obs": 4,
+    "mean": 1.78,
+    "z": 2.32,
+    "p_low": 0.993
+   },
+   {
+    "A": "NT:MR",
+    "B": "NT:RO",
+    "fields": 11,
+    "obs": 2,
+    "mean": 1.77,
+    "z": 0.21,
+    "p_low": 0.7475
+   },
+   {
+    "A": "NT:MR",
+    "B": "NT:1CO",
+    "fields": 9,
+    "obs": 4,
+    "mean": 1.29,
+    "z": 2.63,
+    "p_low": 0.9955
+   },
+   {
+    "A": "NT:MR",
+    "B": "NT:EPH",
+    "fields": 6,
+    "obs": 4,
+    "mean": 0.62,
+    "z": 4.55,
+    "p_low": 0.9995
+   },
+   {
+    "A": "NT:MR",
+    "B": "NT:COL",
+    "fields": 3,
+    "obs": 3,
+    "mean": 0.38,
+    "z": 4.58,
+    "p_low": 1.0
+   },
+   {
+    "A": "NT:MR",
+    "B": "NT:HEB",
+    "fields": 10,
+    "obs": 3,
+    "mean": 1.53,
+    "z": 1.36,
+    "p_low": 0.9575
+   },
+   {
+    "A": "NT:MR",
+    "B": "NT:JAS",
+    "fields": 10,
+    "obs": 2,
+    "mean": 1.15,
+    "z": 0.88,
+    "p_low": 0.908
+   },
+   {
+    "A": "NT:MR",
+    "B": "NT:1PE",
+    "fields": 5,
+    "obs": 2,
+    "mean": 0.42,
+    "z": 2.53,
+    "p_low": 0.9965
+   },
+   {
+    "A": "NT:MR",
+    "B": "NT:RE",
+    "fields": 24,
+    "obs": 6,
+    "mean": 6.7,
+    "z": -0.34,
+    "p_low": 0.482
+   },
+   {
+    "A": "NT:LU",
+    "B": "NT:JOH",
+    "fields": 13,
+    "obs": 3,
+    "mean": 1.89,
+    "z": 0.92,
+    "p_low": 0.9005
+   },
+   {
+    "A": "NT:LU",
+    "B": "NT:AC",
+    "fields": 21,
+    "obs": 7,
+    "mean": 3.69,
+    "z": 2.12,
+    "p_low": 0.989
+   },
+   {
+    "A": "NT:LU",
+    "B": "NT:RO",
+    "fields": 15,
+    "obs": 4,
+    "mean": 2.35,
+    "z": 1.19,
+    "p_low": 0.931
+   },
+   {
+    "A": "NT:LU",
+    "B": "NT:1CO",
+    "fields": 9,
+    "obs": 3,
+    "mean": 1.39,
+    "z": 1.52,
+    "p_low": 0.9665
+   },
+   {
+    "A": "NT:LU",
+    "B": "NT:2CO",
+    "fields": 5,
+    "obs": 0,
+    "mean": 0.65,
+    "z": -0.86,
+    "p_low": 0.4995
+   },
+   {
+    "A": "NT:LU",
+    "B": "NT:GA",
+    "fields": 4,
+    "obs": 2,
+    "mean": 0.35,
+    "z": 2.97,
+    "p_low": 0.9975
+   },
+   {
+    "A": "NT:LU",
+    "B": "NT:EPH",
+    "fields": 7,
+    "obs": 2,
+    "mean": 0.77,
+    "z": 1.52,
+    "p_low": 0.9675
+   },
+   {
+    "A": "NT:LU",
+    "B": "NT:2TH",
+    "fields": 3,
+    "obs": 0,
+    "mean": 0.28,
+    "z": -0.56,
+    "p_low": 0.746
+   },
+   {
+    "A": "NT:LU",
+    "B": "NT:HEB",
+    "fields": 12,
+    "obs": 5,
+    "mean": 1.73,
+    "z": 2.78,
+    "p_low": 0.9965
+   },
+   {
+    "A": "NT:LU",
+    "B": "NT:JAS",
+    "fields": 10,
+    "obs": 2,
+    "mean": 1.41,
+    "z": 0.55,
+    "p_low": 0.8505
+   },
+   {
+    "A": "NT:LU",
+    "B": "NT:1PE",
+    "fields": 9,
+    "obs": 3,
+    "mean": 1.28,
+    "z": 1.74,
+    "p_low": 0.975
+   },
+   {
+    "A": "NT:LU",
+    "B": "NT:RE",
+    "fields": 39,
+    "obs": 13,
+    "mean": 9.84,
+    "z": 1.24,
+    "p_low": 0.9165
+   },
+   {
+    "A": "NT:JOH",
+    "B": "NT:AC",
+    "fields": 7,
+    "obs": 1,
+    "mean": 0.77,
+    "z": 0.29,
+    "p_low": 0.8245
+   },
+   {
+    "A": "NT:JOH",
+    "B": "NT:RO",
+    "fields": 6,
+    "obs": 2,
+    "mean": 0.92,
+    "z": 1.26,
+    "p_low": 0.956
+   },
+   {
+    "A": "NT:JOH",
+    "B": "NT:1CO",
+    "fields": 3,
+    "obs": 0,
+    "mean": 0.29,
+    "z": -0.58,
+    "p_low": 0.733
+   },
+   {
+    "A": "NT:JOH",
+    "B": "NT:2CO",
+    "fields": 3,
+    "obs": 0,
+    "mean": 0.14,
+    "z": -0.38,
+    "p_low": 0.8645
+   },
+   {
+    "A": "NT:JOH",
+    "B": "NT:HEB",
+    "fields": 9,
+    "obs": 1,
+    "mean": 0.85,
+    "z": 0.18,
+    "p_low": 0.7955
+   },
+   {
+    "A": "NT:JOH",
+    "B": "NT:1PE",
+    "fields": 5,
+    "obs": 0,
+    "mean": 0.68,
+    "z": -0.96,
+    "p_low": 0.4505
+   },
+   {
+    "A": "NT:JOH",
+    "B": "NT:RE",
+    "fields": 15,
+    "obs": 3,
+    "mean": 2.92,
+    "z": 0.06,
+    "p_low": 0.681
+   },
+   {
+    "A": "NT:AC",
+    "B": "NT:RO",
+    "fields": 16,
+    "obs": 4,
+    "mean": 3.33,
+    "z": 0.44,
+    "p_low": 0.783
+   },
+   {
+    "A": "NT:AC",
+    "B": "NT:1CO",
+    "fields": 6,
+    "obs": 1,
+    "mean": 0.89,
+    "z": 0.13,
+    "p_low": 0.775
+   },
+   {
+    "A": "NT:AC",
+    "B": "NT:2CO",
+    "fields": 6,
+    "obs": 0,
+    "mean": 0.88,
+    "z": -1.05,
+    "p_low": 0.375
+   },
+   {
+    "A": "NT:AC",
+    "B": "NT:GA",
+    "fields": 7,
+    "obs": 3,
+    "mean": 1.51,
+    "z": 1.42,
+    "p_low": 0.9655
+   },
+   {
+    "A": "NT:AC",
+    "B": "NT:EPH",
+    "fields": 5,
+    "obs": 3,
+    "mean": 0.75,
+    "z": 2.87,
+    "p_low": 0.998
+   },
+   {
+    "A": "NT:AC",
+    "B": "NT:PHP",
+    "fields": 4,
+    "obs": 0,
+    "mean": 0.4,
+    "z": -0.66,
+    "p_low": 0.66
+   },
+   {
+    "A": "NT:AC",
+    "B": "NT:2TH",
+    "fields": 4,
+    "obs": 0,
+    "mean": 0.45,
+    "z": -0.72,
+    "p_low": 0.616
+   },
+   {
+    "A": "NT:AC",
+    "B": "NT:HEB",
+    "fields": 18,
+    "obs": 7,
+    "mean": 3.6,
+    "z": 2.11,
+    "p_low": 0.9885
+   },
+   {
+    "A": "NT:AC",
+    "B": "NT:JAS",
+    "fields": 5,
+    "obs": 0,
+    "mean": 0.83,
+    "z": -1.03,
+    "p_low": 0.394
+   },
+   {
+    "A": "NT:AC",
+    "B": "NT:1PE",
+    "fields": 6,
+    "obs": 2,
+    "mean": 1.0,
+    "z": 1.17,
+    "p_low": 0.949
+   },
+   {
+    "A": "NT:AC",
+    "B": "NT:RE",
+    "fields": 39,
+    "obs": 8,
+    "mean": 10.63,
+    "z": -1.01,
+    "p_low": 0.199
+   },
+   {
+    "A": "NT:RO",
+    "B": "NT:1CO",
+    "fields": 9,
+    "obs": 3,
+    "mean": 1.81,
+    "z": 1.02,
+    "p_low": 0.9215
+   },
+   {
+    "A": "NT:RO",
+    "B": "NT:2CO",
+    "fields": 5,
+    "obs": 2,
+    "mean": 1.1,
+    "z": 0.98,
+    "p_low": 0.9305
+   },
+   {
+    "A": "NT:RO",
+    "B": "NT:GA",
+    "fields": 10,
+    "obs": 5,
+    "mean": 1.62,
+    "z": 3.1,
+    "p_low": 0.999
+   },
+   {
+    "A": "NT:RO",
+    "B": "NT:EPH",
+    "fields": 11,
+    "obs": 3,
+    "mean": 1.84,
+    "z": 0.99,
+    "p_low": 0.91
+   },
+   {
+    "A": "NT:RO",
+    "B": "NT:PHP",
+    "fields": 5,
+    "obs": 1,
+    "mean": 0.84,
+    "z": 0.19,
+    "p_low": 0.797
+   },
+   {
+    "A": "NT:RO",
+    "B": "NT:COL",
+    "fields": 3,
+    "obs": 1,
+    "mean": 0.65,
+    "z": 0.49,
+    "p_low": 0.8795
+   },
+   {
+    "A": "NT:RO",
+    "B": "NT:1TH",
+    "fields": 3,
+    "obs": 0,
+    "mean": 0.72,
+    "z": -0.99,
+    "p_low": 0.4295
+   },
+   {
+    "A": "NT:RO",
+    "B": "NT:2TI",
+    "fields": 3,
+    "obs": 2,
+    "mean": 0.28,
+    "z": 3.44,
+    "p_low": 0.9995
+   },
+   {
+    "A": "NT:RO",
+    "B": "NT:HEB",
+    "fields": 13,
+    "obs": 6,
+    "mean": 2.58,
+    "z": 2.53,
+    "p_low": 0.995
+   },
+   {
+    "A": "NT:RO",
+    "B": "NT:JAS",
+    "fields": 8,
+    "obs": 2,
+    "mean": 1.13,
+    "z": 0.89,
+    "p_low": 0.9105
+   },
+   {
+    "A": "NT:RO",
+    "B": "NT:1PE",
+    "fields": 14,
+    "obs": 4,
+    "mean": 2.72,
+    "z": 0.92,
+    "p_low": 0.8945
+   },
+   {
+    "A": "NT:RO",
+    "B": "NT:RE",
+    "fields": 34,
+    "obs": 4,
+    "mean": 8.71,
+    "z": -1.93,
+    "p_low": 0.041
+   },
+   {
+    "A": "NT:1CO",
+    "B": "NT:EPH",
+    "fields": 6,
+    "obs": 3,
+    "mean": 0.69,
+    "z": 2.96,
+    "p_low": 0.998
+   },
+   {
+    "A": "NT:1CO",
+    "B": "NT:PHP",
+    "fields": 3,
+    "obs": 0,
+    "mean": 0.4,
+    "z": -0.69,
+    "p_low": 0.6475
+   },
+   {
+    "A": "NT:1CO",
+    "B": "NT:COL",
+    "fields": 3,
+    "obs": 1,
+    "mean": 0.43,
+    "z": 0.94,
+    "p_low": 0.946
+   },
+   {
+    "A": "NT:1CO",
+    "B": "NT:HEB",
+    "fields": 10,
+    "obs": 3,
+    "mean": 1.65,
+    "z": 1.19,
+    "p_low": 0.941
+   },
+   {
+    "A": "NT:1CO",
+    "B": "NT:1PE",
+    "fields": 3,
+    "obs": 1,
+    "mean": 0.27,
+    "z": 1.5,
+    "p_low": 0.981
+   },
+   {
+    "A": "NT:1CO",
+    "B": "NT:RE",
+    "fields": 13,
+    "obs": 5,
+    "mean": 2.54,
+    "z": 1.75,
+    "p_low": 0.9765
+   },
+   {
+    "A": "NT:2CO",
+    "B": "NT:EPH",
+    "fields": 4,
+    "obs": 0,
+    "mean": 0.49,
+    "z": -0.75,
+    "p_low": 0.593
+   },
+   {
+    "A": "NT:2CO",
+    "B": "NT:HEB",
+    "fields": 7,
+    "obs": 0,
+    "mean": 0.71,
+    "z": -0.92,
+    "p_low": 0.464
+   },
+   {
+    "A": "NT:2CO",
+    "B": "NT:1PE",
+    "fields": 5,
+    "obs": 0,
+    "mean": 0.8,
+    "z": -1.0,
+    "p_low": 0.41
+   },
+   {
+    "A": "NT:2CO",
+    "B": "NT:RE",
+    "fields": 15,
+    "obs": 5,
+    "mean": 2.62,
+    "z": 1.71,
+    "p_low": 0.976
+   },
+   {
+    "A": "NT:GA",
+    "B": "NT:HEB",
+    "fields": 5,
+    "obs": 1,
+    "mean": 0.89,
+    "z": 0.13,
+    "p_low": 0.7885
+   },
+   {
+    "A": "NT:GA",
+    "B": "NT:JAS",
+    "fields": 3,
+    "obs": 2,
+    "mean": 0.34,
+    "z": 3.07,
+    "p_low": 0.9985
+   },
+   {
+    "A": "NT:GA",
+    "B": "NT:RE",
+    "fields": 4,
+    "obs": 0,
+    "mean": 1.05,
+    "z": -1.26,
+    "p_low": 0.2705
+   },
+   {
+    "A": "NT:EPH",
+    "B": "NT:2TH",
+    "fields": 3,
+    "obs": 1,
+    "mean": 0.69,
+    "z": 0.49,
+    "p_low": 0.907
+   },
+   {
+    "A": "NT:EPH",
+    "B": "NT:HEB",
+    "fields": 7,
+    "obs": 4,
+    "mean": 0.92,
+    "z": 3.56,
+    "p_low": 0.9995
+   },
+   {
+    "A": "NT:EPH",
+    "B": "NT:JAS",
+    "fields": 4,
+    "obs": 0,
+    "mean": 0.21,
+    "z": -0.49,
+    "p_low": 0.7975
+   },
+   {
+    "A": "NT:EPH",
+    "B": "NT:1PE",
+    "fields": 6,
+    "obs": 2,
+    "mean": 1.08,
+    "z": 1.06,
+    "p_low": 0.933
+   },
+   {
+    "A": "NT:EPH",
+    "B": "NT:RE",
+    "fields": 8,
+    "obs": 3,
+    "mean": 2.39,
+    "z": 0.52,
+    "p_low": 0.8335
+   },
+   {
+    "A": "NT:PHP",
+    "B": "NT:HEB",
+    "fields": 3,
+    "obs": 0,
+    "mean": 0.32,
+    "z": -0.63,
+    "p_low": 0.7005
+   },
+   {
+    "A": "NT:PHP",
+    "B": "NT:RE",
+    "fields": 5,
+    "obs": 1,
+    "mean": 1.28,
+    "z": -0.31,
+    "p_low": 0.619
+   },
+   {
+    "A": "NT:COL",
+    "B": "NT:HEB",
+    "fields": 3,
+    "obs": 1,
+    "mean": 0.46,
+    "z": 0.87,
+    "p_low": 0.9405
+   },
+   {
+    "A": "NT:COL",
+    "B": "NT:RE",
+    "fields": 3,
+    "obs": 0,
+    "mean": 0.38,
+    "z": -0.66,
+    "p_low": 0.6645
+   },
+   {
+    "A": "NT:1TH",
+    "B": "NT:RE",
+    "fields": 6,
+    "obs": 2,
+    "mean": 1.33,
+    "z": 0.7,
+    "p_low": 0.884
+   },
+   {
+    "A": "NT:2TH",
+    "B": "NT:RE",
+    "fields": 8,
+    "obs": 3,
+    "mean": 2.72,
+    "z": 0.22,
+    "p_low": 0.7455
+   },
+   {
+    "A": "NT:2TI",
+    "B": "NT:RE",
+    "fields": 4,
+    "obs": 2,
+    "mean": 0.62,
+    "z": 1.98,
+    "p_low": 0.9935
+   },
+   {
+    "A": "NT:HEB",
+    "B": "NT:JAS",
+    "fields": 5,
+    "obs": 1,
+    "mean": 0.54,
+    "z": 0.69,
+    "p_low": 0.917
+   },
+   {
+    "A": "NT:HEB",
+    "B": "NT:1PE",
+    "fields": 9,
+    "obs": 3,
+    "mean": 1.51,
+    "z": 1.41,
+    "p_low": 0.964
+   },
+   {
+    "A": "NT:HEB",
+    "B": "NT:RE",
+    "fields": 31,
+    "obs": 4,
+    "mean": 6.85,
+    "z": -1.25,
+    "p_low": 0.15
+   },
+   {
+    "A": "NT:JAS",
+    "B": "NT:1PE",
+    "fields": 5,
+    "obs": 2,
+    "mean": 0.5,
+    "z": 2.23,
+    "p_low": 0.992
+   },
+   {
+    "A": "NT:JAS",
+    "B": "NT:RE",
+    "fields": 12,
+    "obs": 1,
+    "mean": 2.68,
+    "z": -1.22,
+    "p_low": 0.198
+   },
+   {
+    "A": "NT:1PE",
+    "B": "NT:RE",
+    "fields": 13,
+    "obs": 3,
+    "mean": 3.59,
+    "z": -0.42,
+    "p_low": 0.4755
+   },
+   {
+    "A": "NT:2PE",
+    "B": "NT:RE",
+    "fields": 4,
+    "obs": 3,
+    "mean": 1.19,
+    "z": 2.03,
+    "p_low": 0.994
+   },
+   {
+    "A": "NT:JUDE",
+    "B": "NT:RE",
+    "fields": 4,
+    "obs": 1,
+    "mean": 0.93,
+    "z": 0.08,
+    "p_low": 0.7795
+   }
+  ],
+  "C1": {
+   "p_low": 0.2823,
+   "z": -1.25,
+   "holds": false
+  },
+  "C2": {
+   "re_ga_z": -1.25,
+   "re_others_median_z": 0.06,
+   "n": 19,
+   "holds": "True"
+  },
+  "C3": {
+   "re_more_salient": 3,
+   "ga_more_salient": 0
+  },
+  "re_by_book": [
+   [
+    -1.93,
+    "NT:RO",
+    34,
+    0.57
+   ],
+   [
+    -1.26,
+    "NT:GA",
+    4,
+    0.5
+   ],
+   [
+    -1.25,
+    "NT:HEB",
+    31,
+    0.31
+   ],
+   [
+    -1.22,
+    "NT:JAS",
+    12,
+    0.15
+   ],
+   [
+    -1.01,
+    "NT:AC",
+    39,
+    0.25
+   ],
+   [
+    -0.66,
+    "NT:COL",
+    3,
+    0.0
+   ],
+   [
+    -0.42,
+    "NT:1PE",
+    13,
+    0.12
+   ],
+   [
+    -0.34,
+    "NT:MR",
+    24,
+    0.33
+   ],
+   [
+    -0.31,
+    "NT:PHP",
+    5,
+    0.0
+   ],
+   [
+    0.04,
+    "NT:MT",
+    41,
+    0.39
+   ],
+   [
+    0.06,
+    "NT:JOH",
+    15,
+    0.58
+   ],
+   [
+    0.08,
+    "NT:JUDE",
+    4,
+    0.17
+   ],
+   [
+    0.22,
+    "NT:2TH",
+    8,
+    0.0
+   ],
+   [
+    0.52,
+    "NT:EPH",
+    8,
+    0.19
+   ],
+   [
+    0.7,
+    "NT:1TH",
+    6,
+    0.0
+   ],
+   [
+    1.24,
+    "NT:LU",
+    39,
+    0.18
+   ],
+   [
+    1.71,
+    "NT:2CO",
+    15,
+    0.25
+   ],
+   [
+    1.75,
+    "NT:1CO",
+    13,
+    0.45
+   ],
+   [
+    1.98,
+    "NT:2TI",
+    4,
+    0.2
+   ],
+   [
+    2.03,
+    "NT:2PE",
+    4,
+    0.17
+   ]
+  ],
+  "ga_by_book": [
+   [
+    -1.26,
+    "NT:RE",
+    4
+   ],
+   [
+    0.13,
+    "NT:HEB",
+    5
+   ],
+   [
+    1.42,
+    "NT:AC",
+    7
+   ],
+   [
+    2.97,
+    "NT:LU",
+    4
+   ],
+   [
+    3.07,
+    "NT:JAS",
+    3
+   ],
+   [
+    3.1,
+    "NT:RO",
+    10
+   ]
+  ],
+  "median_z_all": 0.99
+ }
+}

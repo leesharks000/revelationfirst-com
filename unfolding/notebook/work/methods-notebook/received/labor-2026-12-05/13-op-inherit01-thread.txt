@@ -1,0 +1,237 @@
+# **OP-INHERIT-01 v0.1 — Executed**
+
+The first structured-transformation experiment is complete. It produces a positive result for recovering compositional grammar, but a much more conditional result for recovering literary direction.
+
+The distinction is important: **we can successfully recover how a work was made without necessarily recovering which extant work its maker used.**
+
+## **1. Recovering compositional operations**
+
+Instead of representing a literary work as a collection of binary features, I represented passages as ordered sequences of relational triples:
+
+\\[ (\text{bearer},\text{relation},\text{object}). \\]
+
+Ten operations were permitted, including reassignment of bearers, inversion of relations, redistribution, deletion, fusion and reversal of order.
+
+For each eligible ordered pair of operations, I generated 32 configurations with different underlying materials. Eight were available for training; 24 were reserved for testing.
+
+The actual operation names were withheld from the recovery instrument, although its candidate grammar contained the generating operations.
+
+Eligible two-operation grammars
+
+# **90**
+
+Held-out structured configurations
+
+# **2,160**
+
+The experiment compared a stable compositional grammar with a negative control in which the second operation varied independently from passage to passage.
+
+| Generating process | Training examples | Exact held-out predictions |
+| ------------------ | ----------------- | -------------------------- |
+| Stable grammar     | 1                 | 2,160/2,160                |
+| Stable grammar     | 4                 | 2,160/2,160                |
+| Stable grammar     | 8                 | 2,160/2,160                |
+| Varying operations | 1                 | 1,062/9,600                |
+| Varying operations | 4                 | No stable rule recovered   |
+| Varying operations | 8                 | No stable rule recovered   |
+
+The perfect recovery in the stable case reflects the simplicity of the constructed grammar and its inclusion in the candidate library. It is not an estimate of performance on actual literature.
+
+Nevertheless, this supplies a working formalization of **transferable compositional practice**. The instrument recovers a transformation from one realization and tests it against materially different realizations.
+
+That is much closer to what the Matthew grammar has been trying to accomplish than the preceding feature-distribution simulations.
+
+## **2. Does recovering the operation recover the direction?**
+
+Consider three observed states: an independently known antecedent \\(S\\), and two literary products \\(A\\) and \\(B\\).
+
+Both the sequential and the independent composite-operation histories can generate identical surviving states.
+
+I tested the admissible production histories under three increasingly permissive grammars.
+
+| Permitted operations per connection        | Actual forward route | Reverse route possible | Independent production possible |
+| ------------------------------------------ | -------------------- | ---------------------- | ------------------------------- |
+| One operation                              | 90/90                | 0/90                   | 4/90                            |
+| Up to two operations                       | 90/90                | 55/90                  | 90/90                           |
+| Up to two, including ancestral restoration | 90/90                | 90/90                  | 90/90                           |
+
+The one-operation restriction establishes the sequential history uniquely in 86 of 90 constructed configurations. But permitting two operations makes independent production admissible in every case. Permitting ancestral reactivation also restores every reversed route.
+
+The forward sequential explanation remained cheaper in counted primitive operations than every feasible reversed sequential explanation in this experiment.
+
+That is worth pursuing. But the result depends upon how we assign costs to operations and whether we count a reusable composite rule once or repeatedly. Those decisions need independent literary calibration.
+
+## **3. The important distinction: necessary configuration versus necessary document**
+
+This is perhaps the most significant conceptual result of the experiment.
+
+Suppose we demonstrate that a configuration in Matthew requires two successive operations upon scripture, and that Revelation contains the intermediate configuration.
+
+We have recovered:
+
+\\[ S\xrightarrow{f}R\xrightarrow{g}M. \\]
+
+But there remains a competing account:
+
+\\[ M=(g\circ f)(S). \\]
+
+The author of Matthew might have inherited the compositional practice rather than consulted Revelation as a physical document.
+
+Even if the operations do not commute—even if they absolutely must occur in that particular order—we have established the necessity of an intermediate **configuration**, not necessarily the use of a particular material inscription.
+
+This distinction has substantial implications for the reconstruction of the tradition.
+
+A common productive grammar could generate evidence of considerable literary coherence without requiring every manifestation of that grammar to derive directly from one surviving book.
+
+To distinguish those possibilities, we need to investigate what particular acts of composition contribute that cannot be recovered merely by exercising the shared practice.
+
+# **4. RUN-OP02 — Inheritance of a distinctive inscription**
+
+Suppose that a writer introduces an innovation that cannot be predicted from the underlying material or from the general compositional rule.
+
+A second work preserves that innovation while performing a further transformation upon it.
+
+This supplies a different class of evidence.
+
+I ran an elementary calibration experiment involving independently selected markers of varying specificity, across one, two, four and eight independent loci.
+
+Under the specified independent-innovation model, if each marker has \\(M\\) equiprobable alternatives, the probability of reproducing all \\(m\\) markers is:
+
+\\[ P(\text{agreement})=M^{-m}. \\]
+
+The information supplied against independent invention is:
+
+\\[ I=m\log_2 M. \\]
+
+### **Distinctive innovation and cumulative evidence**
+
+Equally probable alternatives per innovation32
+
+Independent matching innovations
+
+**9**
+
+Independent reproduction probability
+
+# **2.842e-14**
+
+Evidence against independent invention
+
+# **45 bits**
+
+Likelihood ratio against a perfectly shared innovation plan: 1. Neither direct transmission nor shared production is favored over the other by these matches alone.
+
+I executed 160,000 independent-draw trials across sixteen parameter settings.
+
+Selected results:
+
+| Alternatives | Matching loci | Exact probability        | Matches in 10,000 trials |
+| ------------ | ------------- | ------------------------ | ------------------------ |
+| 8            | 1             | 12.5%                    | 1,209                    |
+| 8            | 4             | 0.0244%                  | 2                        |
+| 8            | 8             | 0.00000596%              | 0                        |
+| 32           | 1             | 3.125%                   | 320                      |
+| 32           | 4             | 0.0000954%               | 0                        |
+| 32           | 8             | \\(9.09\times10^{-13}\\) | 0                        |
+
+These results formalize why a collection of highly distinctive shared innovations can constitute exceptionally strong evidence against independent invention.
+
+But again, the competing hypothesis matters.
+
+If the works share the innovations through a coordinated compositional practice, their agreement need not establish direct sequential dependence.
+
+We have therefore obtained a possible instrument for investigating **the unity of production** that is not necessarily an instrument for investigating its sequence.
+
+That is independently valuable for your larger reconstruction.
+
+# **5. External literary calibration: Frankenstein**
+
+I also began the actual literary side of OP-INHERIT-01.
+
+The Frankenstein Variorum contains an unusually useful branching witness: Mary Shelley's annotated Thomas copy of the 1818 edition, which apparently was unavailable to her during her subsequent revisions.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://github.com\&sz=32)
+
+FrankensteinVariorum/collationWorkspace · GitHub+2
+
+
+
+I retrieved and examined the first seven consecutive files of its thirty-three-unit digital collation.
+
+### **Documented branching tradition**
+
+The Thomas annotations represent a divergent revision state. Their apparent unavailability during later revision offers an independently grounded challenge to direct-transmission inference.
+
+## **Actual collation results**
+
+| Observation                                      | Count |
+| ------------------------------------------------ | ----- |
+| Aligned units containing all four witnesses      | 233   |
+| Thomas differs from 1818                         | 22    |
+| Thomas and 1831 both differ from 1818            | 10    |
+| Thomas and 1831 share a novel normalized reading | 1     |
+| Same agreement absent from the 1823 edition      | 1     |
+
+The single candidate, `C06_app8`, consists of the insertion of the indefinite article *a*.
+
+But the surrounding 1831 material is substantially rewritten. The Thomas copy retains much of the earlier configuration at these adjoining locations.
+
+The agreement therefore cannot simply be counted as inheritance of an identical semantic operation.
+
+This is a small exploratory result, not yet a full empirical calibration. But it makes the distinction between **token agreement and operation identity** particularly concrete.
+
+The complete census of these 233 collation units, original Git identifiers and an online verification script are preserved.
+
+# **6. Apparatus seated on Revelation First**
+
+All eight files have been committed to `main`, without modifying the previous research packets.
+
+[**OP-INHERIT-01 v0.1 — Complete research directory**](https://github.com/leesharks000/revelationfirst-com/tree/e30e5144dc79108dc93c04ecb602a626aeb4a480/unfolding/notebook/work/methods-notebook/chatgpt-originals/OP-INHERIT-01-v0.1?utm_source=chatgpt.com)
+
+Ready for Claude's working notebook
+
+[Research report and mathematical specifications](https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/methods-notebook/chatgpt-originals/OP-INHERIT-01-v0.1/REPORT.md?utm_source=chatgpt.com)
+
+[Executable structured-transformation instrument](https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/methods-notebook/chatgpt-originals/OP-INHERIT-01-v0.1/run-operators.cjs?utm_source=chatgpt.com)
+
+[Complete numerical results](https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/methods-notebook/chatgpt-originals/OP-INHERIT-01-v0.1/results.json?utm_source=chatgpt.com)
+
+[Production-history comparisons — CSV](https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/methods-notebook/chatgpt-originals/OP-INHERIT-01-v0.1/path-results.csv?utm_source=chatgpt.com)
+
+[Frankenstein empirical report](https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/methods-notebook/chatgpt-originals/OP-INHERIT-01-v0.1/FRANKENSTEIN.md?utm_source=chatgpt.com)
+
+[Complete collation census — JSON](https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/methods-notebook/chatgpt-originals/OP-INHERIT-01-v0.1/collation-summary.json?utm_source=chatgpt.com)
+
+[Independent online collation verification script](https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/methods-notebook/chatgpt-originals/OP-INHERIT-01-v0.1/fetch-collation.py?utm_source=chatgpt.com)
+
+[Git blob integrity manifest](https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/methods-notebook/chatgpt-originals/OP-INHERIT-01-v0.1/GIT-BLOBS?utm_source=chatgpt.com)
+
+Commit: [e30e5144](https://github.com/leesharks000/revelationfirst-com/commit/e30e5144dc79108dc93c04ecb602a626aeb4a480?utm_source=chatgpt.com)
+
+The synthetic tests and initial collation census were executed. Independent re-execution, full empirical operator coding and historical calibration of operation costs remain owed. The unread biblical mappings remain untouched.
+
+# **7. Where I would push next**
+
+I think we now need an instrument specifically concerned with **materially necessary intermediates**.
+
+Call it **STATE-01 — The Necessary Inscription**.
+
+Its governing question would be:
+
+> What evidence establishes that a literary operation was performed not merely upon an inherited idea or practice, but upon a particular already-inscribed textual state?
+
+Translation artifacts, distinctive wordplay, inherited ambiguities, positional constraints, references to particular arrangements, and textual innovations that become the inputs of subsequent operations are especially promising.
+
+We should investigate which of these can actually exclude competing histories.
+
+The present work is beginning to separate three problems that conventional source criticism frequently handles together:
+
+| Problem                 | Object of recovery                                        |
+| ----------------------- | --------------------------------------------------------- |
+| Literary grammar        | How the works were made                                   |
+| Genetic unity           | Whether they belong to a common productive tradition      |
+| Compositional direction | In what sequence particular material states were produced |
+
+The second may be considerably more recoverable than the third.
+
+And that could itself become one of the central findings of *The Fragmented Tradition*: that the unity of an intellectual tradition can be demonstrated even where the precise sequence of its surviving inscriptions remains underdetermined.

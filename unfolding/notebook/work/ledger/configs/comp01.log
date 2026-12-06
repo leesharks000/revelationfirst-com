@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/claude/repos/revelationfirst-com/unfolding/notebook/work/ledger/configs/comp01.py", line 78, in <module>
+    print('RE-GA', {k: main[k] for k in ('fields', 'obs', 'obs1', 'mean', 'z', 'p_low')}, flush=True)
+                       ~~~~^^^
+TypeError: 'NoneType' object is not subscriptable

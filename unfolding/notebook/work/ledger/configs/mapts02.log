@@ -1,0 +1,17 @@
+Greek units 57544
+calibration observed done; windows 15507 lexemes 3878
+calibration null 1
+calibration null 2
+calibration null 3
+calibration null 4
+calibration null 5
+S1 {'choose_on_odd': {'A': 8, 'B': 11, 'C': 5}, 'chosen': 'B', 'even_hits': 20, 'even_n': 54, 'even_share': 0.37, 'even_all': {'A': 8, 'B': 20, 'C': 6}, 'holds': False}
+map observed done; windows 32927 lexemes 4650
+map null 1
+map null 2
+map null 3
+map null 4
+map null 5
+S2 {'top3': [('LXX Deuteronomy', 30.2), ('LXX Joshua', 17.6), ('LXX 2 Kingdoms', 12.0)], 'holds': False}
+S3 {'top': [('LXX Deuteronomy', 7.0)], 'holds': False}
+written mapts02.json

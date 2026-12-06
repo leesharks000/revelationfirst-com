@@ -1,0 +1,260 @@
+# Charles, A Critical and Exegetical Commentary on the Revelation of St. John (ICC; Edinburgh, 1920), vol. I, Introduction ch. VII
+# "Books of the O.T., of the Pseudepigrapha and of the N.T. used by our author", §§3–6, pp. lxviii–lxxxi.
+# Read from the page images of the Internet Archive scan criticalexegetic661char (PDF pp. 72–85), seated at alexanarch
+# data/corpora/revelation-criticism-1886-1920 (charles-1920-i; the seat's text layer interleaves the two columns and was not used).
+# Read by TACHYON (Claude Opus 5.5), 2026-12-05. Only the references are transcribed; Charles's Greek and Hebrew stay on the page.
+# Charles's sections are the layer's distinctive field, a judgement on which text the seer worked from:
+#   §3  based directly on the Hebrew (or the Aramaic of Daniel)
+#   §4  based on the Hebrew, but influenced (certainly or possibly) by ο' (the LXX)
+#   §5  based on the Hebrew, but influenced by a later form of ο', such as is preserved in Theodotion θ'
+#   §6  phrases and clauses in our author which are echoes of O.T. passages
+# Charles's view of the whole (§2): "John translated directly from the O.T. text. He did not quote from any Greek Version, though he
+# was often influenced in his renderings by the LXX and another later Greek Version".
+# Format: <§> | REV <ch:v as printed, Charles's superscripts written ch:v> (<parallels he gives>) | <OT loci> | <page> [# note]
+#   "cf " marks a locus Charles introduces with Cf.; [ο'] [θ'] [Heb] mark the version he sets out where it bears on the row.
+
+§3 | REV 1:7b | Zech 12:10; Zech 12:12 [ο' θ'] | lxviii   # n. 2: Matt 24:30 combines Zech 12:10 and Dan 7:13 as Rev 1:7 does; "our author was acquainted with Matt 24:30, or ... our author and Matt 24:30 drew here upon an independent source", a collection of O.T. passages relating to the Messiah
+§3 | REV 1:10 | Ezek 3:12 | lxviii
+§3 | REV 1:13a (14:14) | Dan 7:13 [ο' θ'] | lxviii
+§3 | REV 1:13b | Dan 10:5; Ezek 10:2 | lxviii   # Ezek 10:2 "renders the same words"
+§3 | REV 1:13c (cf 15:6) | Dan 10:5 | lxviii
+§3 | REV 1:14a | Dan 7:9 [θ' ο'] | lxviii   # n. 3: "here alone approximates to ο' against θ' in Dan"
+§3 | REV 1:14b (19:12) | Dan 10:6 [ο' θ'] | lxviii
+§3 | REV 1:15a | Dan 10:6 | lxviii   # "ο' θ' quite different"
+§3 | REV 1:15 (19:6) | Ezek 43:2 [ο'] | lxix   # "our text is a literal rendering of the Hebrew"; Dan 10:6 "is not followed by our author"
+§3 | REV 1:16a (cf 2:12, 16; 19:15) | Is 49:2 | lxix
+§3 | REV 1:17 | Dan 10:9, 10, 12 [Heb] | lxix   # "Greek Versions very different from our text"
+§3 | REV 1:18 | Dan 4:31 [θ']; Dan 12:7; 1 Enoch 5:1 | lxix
+§3 | REV 2:14 | Num 25:1, 2 | lxix
+§3 | REV 2:23 | Jer 17:10 | lxix
+§3 | REV 3:9a | Is 60:14 [ο' θ']; cf Is 45:14 | lxix
+§3 | REV 3:17 | Hos 12:9 | lxix
+§3 | REV 3:19 | Prov 3:11, 12 [ℵA] | lxix   # n. 3: "3:19 might be classed under § 4"
+§3 | REV 3:20 | Cant 5:2 | lxix
+§3 | REV 4:1 (7:9) | Dan 7:6 [θ' ο'] | lxix
+§3 | REV 4:5 | Ex 19:16; cf Jub 2:2 | lxx
+§3 | REV 4:6 | Ezek 1:5; Ezek 1:18 | lxx
+§3 | REV 4:7 | Ezek 1:10 | lxx
+§3 | REV 4:8a | Is 6:2 | lxx
+§3 | REV 4:8c | Is 6:3 | lxx
+§3 | REV 5:1 | Ezek 2:9, 10; Is 29:11; Dan 8:26 | lxx
+§3 | REV 5:6a (5:12; 13:8) | Is 53:7 | lxx
+§3 | REV 5:6b | Zech 4:10 | lxx
+§3 | REV 5:11 | Dan 7:10 [ο' θ'] | lxx
+§3 | REV 6:2-8 | Zech 1:8; Zech 6:1-8 | lxx   # "Our author has not used the Greek Versions but the Hebrew freely for his own purposes"
+# Charles also enters, with no Old Testament locus: 3:10 (a Hebrew phrase, rare in the LXX; vol. i. 289 sq., 336); 2:18 (see 1:14);
+# 5:9 ("From an older Aramaic text of Daniel than that preserved in the Canon", vol. i. 147 sq.). Not rows of the map.
+§3 | REV 6:13 | Is 34:4 [ο' σ'] | lxx   # "Our text is independent of the ο' here"
+§3 | REV 6:15 | Is 2:10, 19 | lxx
+§3 | REV 6:16 | Hos 10:8; Is 2:10 | lxx   # "Contrast Luke 23:30 which is drawn from ο'"
+§3 | REV 6:17 | Joel 2:11; Joel 2:31; Nah 1:6 | lxx
+§3 | REV 7:1 (20:8) | Ezek 7:2 | lxx
+§3 | REV 7:3 (9:4; 14:1; 22:4) | Ezek 9:4 | lxxi
+§3 | REV 7:10 | Ps 3:9 | lxxi
+§3 | REV 7:16-17 | Is 49:10 | lxxi
+§3 | REV 7:17 (21:4) | Is 25:8 | lxxi
+§3 | REV 8:3 | Amos 9:1 | lxxi
+§3 | REV 8:4 | Ezek 8:11 | lxxi
+§3 | REV 8:7 | Ex 9:24 [bracketed by Charles] | lxxi   # the whole entry is in square brackets, as is 8:2 ("A common Hebrew expression", no locus)
+§3 | REV 9:6 | Job 3:21 | lxxi
+§3 | REV 9:7 | Joel 2:4, 5 | lxxi
+§3 | REV 9:8 | Joel 1:6 | lxxi
+§3 | REV 9:9 | Joel 2:4-5 | lxxi
+§3 | REV 9:20 | Ps 113:13-15 (115:5-7) | lxxi   # "(or under § 4)"
+§3 | REV 10:1a | Dan 10:6 [θ' ο'] | lxxi
+§3 | REV 10:1b | Ezek 2:9 | lxxi   # printed under 10:1 (ἐν τῇ χειρὶ αὐτοῦ βιβλαρίδιον, Rev 10:2)
+§3 | REV 10:2 | Hos 11:10 | lxxi   # printed "10²" for ὥσπερ λέων μυκᾶται, Rev 10:3
+§3 | REV 9:20 | Dan 5:23 [θ'] | lxxi   # from n. 1: "But Dan 5:23 was doubtless in the mind of our author"
+§3 | REV 10:5-6 | Dan 12:7 [θ' ο'] | lxxi
+§3 | REV 10:6b | Ex 20:11 [ο']; Neh 9:6 | lxxi   # n. 3: κτίζειν renders עשה, "but none of the O.T. versions do so"; hence 14:7 (ποιεῖν) is given under §4
+§3 | REV 10:7 | Amos 3:7 [θ'] | lxxi
+§3 | REV 10:9 | Ezek 3:1, 3 | lxxi
+§3 | REV 11:2 | Dan 7:25; Dan 12:7 | lxxii
+§3 | REV 11:4 | Zech 4:2; Zech 4:3; Zech 4:14 | lxxii
+§3 | REV 11:5 | 2 Sam 22:9; cf Jer 5:14 | lxxii
+§3 | REV 11:7a (13:1; 17:8) | Dan 7:3 [θ'] | lxxii
+§3 | REV 11:7b (13:7) | Dan 7:21 [θ' ο'] | lxxii
+§3 | REV 11:15 | Ps 2:2; Ps 9:37 (10:16) | lxxii
+§3 | REV 12:3 | Dan 7:7 [θ'] | lxxii
+§3 | REV 12:4 | Dan 8:10 [θ' ο'] | lxxii
+§3 | REV 12:5 | Is 66:7 | lxxii
+§3 | REV 12:8 | Dan 2:35 [θ'] | lxxii   # "This clause is missing in ο'"
+§3 | REV 12:9 | Gen 3:13 | lxxii
+§3 | REV 13:2 | Dan 7:6; Dan 7:5; Dan 7:4 [θ' ο'] | lxxii
+§3 | REV 13:7 | Dan 7:21 [θ'] | lxxii   # "Here our text agrees closely with θ'"
+§3 | REV 13:8a (17:8) | Dan 12:1 [θ']; Ps 68 (69):29 | lxxii
+§3 | REV 13:8b | Is 53:7 | lxxii
+§3 | REV 13:10 | Jer 15:2; cf Jer 50 (43):11 | lxxii   # "Our author combines the first two clauses in the Hebrew"
+§3 | REV 14:5 | Zeph 3:13 | lxxii   # "a compression of the last four words of the Hebrew"
+§3 | REV 14:8a | Is 21:9 [ο' B; θ'] | lxxii
+§3 | REV 14:10 | Is 51:17; Ps 74 (75):9 | lxxiii
+§3 | REV 14:15 | Joel 3 (4):13 [bracketed by Charles] | lxxiii
+§3 | REV 14:18 | Joel 3 (4):13 | lxxiii
+§3 | REV 14:20 (19:15) | Is 63:3 [ο' σ']; Lam 1:15 [ο'] | lxxiii
+§3 | REV 15:3a | Ps 110 (111):2; Ps 138 (139):14 | lxxiii
+§3 | REV 15:3b (cf 16:7; 19:2) | Ps 144 (145):17; Ps 118 (119):151 | lxxiii
+§3 | REV 15:6a | Dan 10:5 [θ'] | lxxiii   # λίθον = שש, "which should here have been rendered βύσσινον"
+# Pointers with no locus of their own on pp. lxxii–lxxiii: 14:2 (see 1:15), 14:8b (see 18:3), 14:14 (see 1:7 in §5), 15:6b (see 1:13).
+§3 | REV 15:8 | Is 6:4; Ex 40:29 (35) | lxxiii
+§3 | REV 16:2 | Ex 9:10; Deut 28:35 | lxxiii
+§3 | REV 14:10 | cf Jer 32:1 (25:15) | lxxiii   # from n. 3, where Jer 32:1 (25:15) has τ. οἴνου τ. ἀκράτου; also Pss. Sol 8:15
+§3 | REV 16:3 | Gen 1:21 | lxxiv
+§3 | REV 16:4 | Ex 7:20 | lxxiv
+§3 | REV 16:7 | Ps 18 (19):10 | lxxiv   # the superscript is blurred on this page (10 or 20 at 450 dpi); Charles's own entry at 19:2, to which 16:7 points, prints Ps 18 (19)¹⁰ clearly
+§3 | REV 16:18 | Dan 12:1 [θ'; AK] | lxxiv
+§3 | REV 16:19 | Jer 32:1 (25:15) | lxxiv
+§3 | REV 16:21 | Ex 9:24 | lxxiv
+§3 | REV 17:1 | Jer 28 (51):13 [Q] | lxxiv
+§3 | REV 17:2a | Is 23:17 | lxxiv
+§3 | REV 17:2b | Jer 28 (51):7 | lxxiv
+§3 | REV 17:4 | Jer 28 (51):7 | lxxiv
+§3 | REV 17:16 | Ezek 23:29 | lxxiv
+§3 | REV 18:1 | Ezek 43:2 | lxxiv
+# Pointers on p. lxxiv: 17:3 (see 21:10), 17:8 (see 13:8, twice), 18:2 (see 14:8).
+§3 | REV 18:2b | Is 13:21; cf Bar 4:35 | lxxiv   # "Possibly a combination of ... or based on 1 Bar 4:35"
+§3 | REV 18:3a | Jer 28 (51):7; Jer 32:1 (25:15) | lxxiv   # "This is without doubt the original reading"
+§3 | REV 18:4 | Jer 51:45 [Heb; > ο'] | lxxiv
+§3 | REV 18:5 | Jer 28 (51):9 | lxxiv
+§3 | REV 18:6a | Ps 136 (137):8 | lxxiv
+§3 | REV 18:7 | Is 47:7-8 | lxxiv
+§3 | REV 18:13 | Ezek 27:13 | lxxv
+§3 | REV 18:18 | Ezek 27:32 [θ'] | lxxv
+§3 | REV 18:19a | Ezek 27:30 | lxxv
+§3 | REV 18:19b | Ezek 27:30 | lxxv
+§3 | REV 18:22a | Ezek 26:13 | lxxv
+§3 | REV 18:22b-23 | Jer 25:10 | lxxv   # Charles brackets 18:22b and 18:23a–d together; "φωνὴ μύλου in Apoc. is right"
+§3 | REV 18:23e | Is 23:8 [bracketed by Charles] | lxxv
+§3 | REV 19:2 | Ps 18 (19):10; Ps 118 (119):75, 137 | lxxv
+§3 | REV 19:4 | Ps 105 (106):48 | lxxv
+§3 | REV 19:6a | Dan 10:6 [θ'] | lxxv
+§3 | REV 19:6-7 | Ps 96 (97):1 | lxxv
+§3 | REV 19:11a | Ezek 1:1 | lxxv
+§3 | REV 19:11b | Is 11:4 | lxxv   # "ο' presupposes a different text"
+# Pointers on pp. lxxiv–lxxv: 18:2a (see 14:8), 18:6b (see 14:10), 18:9 (see 17:2, 18:3), 19:12 (see 1:14).
+§3 | REV 19:15b | Is 11:4 | lxxv
+§3 | REV 19:15c (cf 2:27; 12:5) | Ps 2:9 | lxxv   # "This line will be treated under § 4"; n. 2: Is 11:4 and Ps 2:9 "have already been combined in Pss. Sol 17:26-27, 39"
+§3 | REV 19:15d (see 14:20) | Is 63:3; cf Lam 1:15 | lxxv   # "For diction, cf. Lam 1:15"
+§3 | REV 19:17-18 | Ezek 39:4 | lxxv
+§3 | REV 19:21 | Ezek 39:4; Ezek 39:20 | lxxv
+§3 | REV 20:4 | Dan 7:9 [θ']; Dan 7:26; Dan 7:22 [ο'] | lxxv
+§3 | REV 20:11 | Dan 7:9 [θ' ο'] | lxxvi
+§3 | REV 20:12a | Dan 7:10 [θ' ο'] | lxxvi
+§3 | REV 20:12b | Ps 68 (69):29 | lxxvi
+§3 | REV 21:3 | Ezek 37:27; Lev 26:11, 12 | lxxvi
+§3 | REV 21:4-5 | Is 43:18-19 | lxxvi
+§3 | REV 21:6 (22:17) | Is 55:1 | lxxvi
+§3 | REV 21:7 | 2 Sam 7:14 | lxxvi
+§3 | REV 21:10 (cf 17:3) | Ezek 40:1-2 | lxxvi
+§3 | REV 21:12-13 | Ezek 48:31; Ezek 48:32-34 | lxxvi
+§3 | REV 21:18 | Is 54:12 | lxxvi
+§3 | REV 21:19 | Is 54:11 | lxxvi
+# Pointers on pp. lxxv–lxxvi: 19:15a (cf 1:16; n. 1 cites Heb 4:12, a New Testament text), 21:4a (see 7:17).
+§3 | REV 21:23 (22:5) | Is 60:19 | lxxvi
+§3 | REV 21:24 | Is 60:3; Is 60:11 | lxxvi   # n. 1: "our author anticipated our modern scholars" on the corrupt נהגים
+§3 | REV 21:25 | Is 60:11 | lxxvi
+§3 | REV 21:26 | Is 60:5 | lxxvi   # n. 2: "Here the LXX is quite corrupt. 21:26 is nearer the Mass."
+§3 | REV 21:27a | Is 52:1 | lxxvi
+§3 | REV 21:27b (see 13:8; 17:8) | Dan 12:1 [θ' ο'] | lxxvi
+§3 | REV 22:1-2 | Ezek 47:1; Zech 14:8 | lxxvii   # "The idea is to be found in its developed form in 1 and 2 Enoch"
+§3 | REV 22:2 | Ezek 47:12 [ο'] | lxxvii   # "Here the LXX has missed the sense and misrendered several times where our author has rightly reproduced it ... None of the Greek renderings is so close to the Mass. as our author"
+§3 | REV 22:3a | Zech 14:11 | lxxvii
+§3 | REV 22:4 | Ps 16 (17):15; cf Ps 83 (84):7 | lxxvii   # "But ο' has ὀφθήσομαι τ. προσώπῳ σου"; Ps 83 (84):7 is a contrast of Mass. and ο'
+§3 | REV 22:5b | Ps 117 (118):27 | lxxvii   # "an abbreviated form of the Aaronic blessing"
+§3 | REV 22:12a | Is 40:10; Is 62:11 | lxxvii
+§3 | REV 22:12b | Prov 24:12; cf Ps 61 (62):12 | lxxvii
+# Pointer on p. lxxvii: 22:5a (see 21:23).
+§3 | REV 22:17 (see 21:6) | Is 55:1 | lxxvii
+§3 | REV 22:18b-19 | Deut 4:2 [bracketed by Charles] | lxxvii   # n. 2 (on 22:12ab): Clem. Rom. 1 Cor 34:3 "is a mosaic of the ο' of these three passages, but not so our author"
+§4 | REV 1:4 | Ex 3:14 | lxxviii
+§4 | REV 1:5a | Ps 88 (89):38 | lxxviii
+§4 | REV 1:5b | Ps 88 (89):28 | lxxviii
+§4 | REV 2:23a | Ezek 33:27 | lxxviii
+§4 | REV 2:26b-27 | Ps 2:8-9; cf Pss Sol 17:26 | lxxviii
+§4 | REV 3:5 | Ex 32:32-33; Ps 68 (69):29 | lxxviii
+§4 | REV 3:9c | Is 43:4 | lxxviii
+§4 | REV 4:2 (7:10; 19:4) | Is 6:1; 1 Kings 22:19 | lxxviii
+§4 | REV 5:8 | Ps 140:2 [bracketed by Charles] | lxxviii
+§4 | REV 5:9 (14:3) | Ps 143 (144):9; Is 42:10 | lxxviii
+§4 | REV 6:8 | Ezek 14:21 [bracketed by Charles] | lxxviii
+§4 | REV 6:10 (cf 19:2) | 2 Kings 9:7 | lxxviii
+§4 | REV 6:14 | Is 34:4 | lxxviii   # n. 1: here and in 20:15 "our author appears to use βίβλος owing to ο' in the first passage and θ' in his second"
+§4 | REV 7:14 (cf 22:14) | Gen 49:11 | lxxviii
+§4 | REV 9:2a | Ex 19:18 | lxxviii
+§4 | REV 9:2b | Joel 2:10 | lxxviii
+§4 | REV 11:6 | 1 Sam 4:8 | lxxviii
+§4 | REV 11:11 | Ezek 37:10 | lxxviii   # n. 2: "Chapter 11 is a source, and the use of ἔστησαν in it may be due to ο'"
+§4 | REV 11:17d-18a | Ps 98 (99):1 | lxxviii
+§4 | REV 11:18d-g | Amos 3:7; Ps 113:21 (115:13) | lxxix
+§4 | REV 12:1-2 | Is 7:14 [ℵA B]; Is 26:17 | lxxix
+§4 | REV 12:12 | Is 49:13; cf Is 44:23 | lxxix
+§4 | REV 14:7 | Ex 20:11; 2 Esdr 19:6 | lxxix   # printed "Neh 19⁶" (the Greek 2 Esdr numbering); "Contrast 10:6 under § 3"; "On this phrase see Acts 4:24, 14:15"
+§4 | REV 14:11 | Is 34:10 | lxxix
+§4 | REV 15:3 | Ex 14:31; Ex 15:1 | lxxix
+§4 | REV 15:4a | Ps 85 (86):9 | lxxix
+§4 | REV 15:4b | Ps 85 (86):9 | lxxix
+§4 | REV 16:5 | Ps 144 (145):17 | lxxix
+§4 | REV 16:6 | Is 49:26 | lxxix
+§4 | REV 17:16 | Is 49:26 | lxxix
+# Pointers in §4 on p. lxxix: 12:5b (see 2:27), 15:6 (see 1:13 under §3).
+§4 | REV 19:5 | Ps 134 (135):1, 20 | lxxix   # n. 2: "Our author rightly follows the Hebrew here ... against ο'"; see on 11:18
+§4 | REV 19:15 (see 2:27) | Is 11:4 | lxxix
+§4 | REV 20:9a | Hab 1:6 [A] | lxxix
+§4 | REV 20:9b | 2 Kings 1:10 [ο'] | lxxix   # "ο' exactly as in our text"; "(This could be registered under § 3, since the Hebrew could hardly be rendered differently.)"
+§4 | REV 21:1 | Is 65:17 | lxxix
+§4 | REV 21:2 (21:10) | Is 52:1; cf Dan 9:24 [θ'] | lxxix
+§4 | REV 22:12 | Is 40:10 | lxxix   # printed "21¹²"; the words (ἰδοὺ ἔρχομαι ταχύ, καὶ ὁ μισθός μου μετ' ἐμοῦ) are Rev 22:12; "Already registered under § 3 above"
+# n. 1 on p. lxxix (to 12:1-2): "Possibly this passage should have been given under § 3." Pointers: 19:2 (see 6:10), 19:3 (see 14:11).
+§5 | REV 1:1 | Dan 2:28, 29, 46 [θ'] | lxxx   # printed "2^{28. 29. 46}" (checked at 450 dpi)
+§5 | REV 1:6 (5:10; 20:6) | Ex 19:6 [θ'] | lxxx   # θ' βασιλεία ἱερεῖς; "the Mass. has ממלכת כ'', and also ο' βασίλειον ἱεράτευμα"
+§5 | REV 1:7a | Dan 7:13 [θ' ο'] | lxxx
+§5 | REV 1:17b (2:8; 22:13) | Is 48:12 [θ' ο']; cf Is 44:6 | lxxx
+§5 | REV 1:19 | Dan 2:29 [θ'] | lxxx   # "> ο'"
+§5 | REV 3:7 | Is 22:22 [θ' ο'] | lxxx
+§5 | REV 3:9 | Is 60:14 [θ'] | lxxx   # "ο' om. last eight words"; "See on 15:4 under § 4"
+§5 | REV 9:20 | Dan 5:23 [θ'; > ο']; cf Ps 113 (114):12-15 | lxxx   # printed "9³⁰" for 9:20; the Psalm bracket "(114)" as printed (his §3 entry gives 113:13-15 (115:5-7)); n. 2: "This combination of demons and idols is first found in 1 En 99:7"
+§5 | REV 10:6 | Dan 12:7 [θ'] | lxxx
+# n. 1 on p. lxxx (to 1:7a): "Our author knows only עם, as does θ', whereas ο' presupposes על ... Thus עם is presupposed by μετά in Rev 1:7, Mk 14:62 ... by ἐν in Mk 13:26 ..., Lk 21:27: whereas Matt 24:30, 26:64 ἐρχόμενον ἐπὶ τ. νεφ. presuppose ο' and על."
+# n. 3 (to 1:1): "there is no other passage in our author based on Daniel that agrees with ο' against θ', and many that agree with θ' against ο'".
+§5 | REV 12:14 | Dan 12:7 [θ' ο'; AQΓ]; cf Dan 7:25 | lxxxi
+§5 | REV 13:5 | Dan 7:8 [θ' ο'] | lxxxi
+§5 | REV 13:7 | Dan 7:21 [θ' ο'] | lxxxi
+§5 | REV 13:15 | Dan 3:6 [θ' ο'] | lxxxi
+§5 | REV 14:8 | Dan 4:27 [θ' ο'] | lxxxi
+§5 | REV 15:3-4 | Jer 10:7 [θ'; > ο'] | lxxxi
+§5 | REV 20:11 (cf 12:8) | Dan 2:35 [θ' ο'] | lxxxi
+§5 | REV 20:15 | Dan 12:1 [θ' ο'; AQ] | lxxxi
+§5 | REV 22:10 | Dan 12:4 [θ' ο']; Dan 12:9 [θ' ο'] | lxxxi
+# Pointer in §5: 4:1 (see 1:19).
+§6 | REV 2:20 | 1 Kings 20 (21):25 | lxxxi
+§6 | REV 5:5a | Gen 49:9 | lxxxi
+§6 | REV 5:5b (cf 22:16) | Is 11:1 | lxxxi
+§6 | REV 9:3 | Ex 10:12 | lxxxi
+§6 | REV 9:14 | Gen 15:18 | lxxxi
+§6 | REV 9:21a | Ex 20:13 | lxxxi   # "(Mass., but different order in ο')"
+§6 | REV 9:21b | 2 Kings 9:22 | lxxxi
+§6 | REV 10:11 | Jer 1:10 | lxxxi
+§6 | REV 11:1 | Ezek 40:3; Ezek 41:13 | lxxxi
+§6 | REV 11:2 | Zech 12:3; Dan 9:24 [θ'] | lxxxi
+§6 | REV 11:8 | Is 1:10 | lxxxi   # "Israel addressed as 'Sodom'"
+§6 | REV 11:10 | Esth 9:19 | lxxxi
+§6 | REV 11:12 | 2 Kings 2:11 | lxxxi
+§6 | REV 11:13a (cf 14:7) | Josh 7:19; Jer 13:16 | lxxxi   # "etc."
+§6 | REV 11:13b (cf 16:11) | Dan 2:18, 19, 37 [θ']; Dan 2:44 [θ' ο'] | lxxxi
+§6 | REV 11:15 | Ps 9:37 (10:16) | lxxxi
+§6 | REV 14:7 | Eccles 12:13 | lxxxii
+§6 | REV 14:10 | Gen 19:24 | lxxxii
+§6 | REV 15:1 | Lev 26:21 | lxxxii
+§6 | REV 16:1 | Jer 10:25 | lxxxii
+§6 | REV 16:10 | Ex 10:21 | lxxxii
+§6 | REV 16:12 | Ex 14:21 | lxxxii
+§6 | REV 18:9 | 2 Sam 1:12 | lxxxii
+§6 | REV 18:14 | Deut 12:15, 20, 21; Ps 20 (21):3 | lxxxii   # "etc."
+§6 | REV 18:21 | Jer 28 (51):63 f. | lxxxii   # "Suggested by"
+§6 | REV 20:9 | Ps 77 (78):68; Ps 86 (87):2 | lxxxii
+§6 | REV 21:4 | Is 35:10 | lxxxii
+§6 | REV 21:10 | Is 58:8 | lxxxii
+§6 | REV 21:16 | Ezek 48:16 | lxxxii   # "where the measures of the city show that it was τετράγωνος"
+# Entered in §6 with no locus: 11:11 (φόβος ... ἐπέπεσεν ἐπί, "Frequent in the O.T."). n. 1 on p. lxxxi (to 20:15 in §5): "θ' explains our author's use of βίβλος here instead of his own word βιβλίον".
+# §7 (the Jewish Pseudepigrapha: T. Levi, 1 Enoch, Assumption of Moses, ...) begins on p. lxxxii and §8 (earlier books of the N.T.) follows; neither is a layer of
+# the Septuagint map. They are left for the relations ledger, where Charles's §8 bears on direction: he holds that "our author appears to have used Matthew, Luke,
+# 1 Thessalonians, 1 and 2 Corinthians, Colossians, Ephesians and possibly Galatians, 1 Peter and James".

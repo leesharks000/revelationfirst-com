@@ -1,0 +1,248 @@
+{
+ "coders": [
+  "A",
+  "B"
+ ],
+ "agreement": {
+  "n": 600,
+  "raw": 0.843,
+  "kappa": 0.776,
+  "A": {
+   "IMAGE": 26,
+   "EVENT": 248,
+   "PROPOSITION": 194,
+   "ADDRESS": 132
+  },
+  "B": {
+   "IMAGE": 54,
+   "EVENT": 194,
+   "PROPOSITION": 201,
+   "ADDRESS": 151
+  }
+ },
+ "decisive: received + ours (probable, certain)": {
+  "A": {
+   "main": {
+    "episodes": 15,
+    "n_A": 26,
+    "n_B": 22,
+    "S": 0.084,
+    "p": 0.086,
+    "A_codes": {
+     "PROPOSITION": 16,
+     "EVENT": 5,
+     "IMAGE": 4,
+     "ADDRESS": 1
+    },
+    "B_codes": {
+     "EVENT": 3,
+     "PROPOSITION": 12,
+     "ADDRESS": 7
+    }
+   },
+   "others": {
+    "episodes": 13,
+    "n_A": 22,
+    "n_B": 34,
+    "S": -0.072,
+    "p": 0.8341,
+    "A_codes": {
+     "PROPOSITION": 13,
+     "EVENT": 5,
+     "IMAGE": 3,
+     "ADDRESS": 1
+    },
+    "B_codes": {
+     "EVENT": 10,
+     "PROPOSITION": 15,
+     "ADDRESS": 7,
+     "IMAGE": 2
+    }
+   },
+   "C1": false,
+   "C2": true,
+   "C3": {
+    "RE_image": "4/26",
+    "base_image": 0.043,
+    "p_RE_image": 0.0246,
+    "GA_prop": "12/22",
+    "base_prop": 0.323,
+    "p_GA_prop": 0.0258
+   },
+   "base": {
+    "IMAGE": 26,
+    "EVENT": 248,
+    "PROPOSITION": 194,
+    "ADDRESS": 132
+   }
+  },
+  "B": {
+   "main": {
+    "episodes": 15,
+    "n_A": 26,
+    "n_B": 22,
+    "S": 0.192,
+    "p": 0.0141,
+    "A_codes": {
+     "PROPOSITION": 15,
+     "ADDRESS": 1,
+     "EVENT": 3,
+     "IMAGE": 7
+    },
+    "B_codes": {
+     "EVENT": 3,
+     "PROPOSITION": 11,
+     "ADDRESS": 8
+    }
+   },
+   "others": {
+    "episodes": 13,
+    "n_A": 22,
+    "n_B": 34,
+    "S": 0.08,
+    "p": 0.2093,
+    "A_codes": {
+     "PROPOSITION": 12,
+     "ADDRESS": 1,
+     "EVENT": 3,
+     "IMAGE": 6
+    },
+    "B_codes": {
+     "ADDRESS": 11,
+     "PROPOSITION": 14,
+     "EVENT": 7,
+     "IMAGE": 2
+    }
+   },
+   "C1": true,
+   "C2": true,
+   "C3": {
+    "RE_image": "7/26",
+    "base_image": 0.09,
+    "p_RE_image": 0.0068,
+    "GA_prop": "11/22",
+    "base_prop": 0.335,
+    "p_GA_prop": 0.0813
+   },
+   "base": {
+    "IMAGE": 54,
+    "EVENT": 194,
+    "PROPOSITION": 201,
+    "ADDRESS": 151
+   }
+  }
+ },
+ "received + ours (all confidences)": {
+  "A": {
+   "main": {
+    "episodes": 27,
+    "n_A": 48,
+    "n_B": 40,
+    "S": 0.108,
+    "p": 0.2021,
+    "A_codes": {
+     "PROPOSITION": 26,
+     "EVENT": 10,
+     "IMAGE": 6,
+     "ADDRESS": 6
+    },
+    "B_codes": {
+     "PROPOSITION": 21,
+     "EVENT": 7,
+     "ADDRESS": 12
+    }
+   },
+   "others": {
+    "episodes": 21,
+    "n_A": 38,
+    "n_B": 60,
+    "S": -0.068,
+    "p": 0.8834,
+    "A_codes": {
+     "PROPOSITION": 19,
+     "EVENT": 10,
+     "IMAGE": 5,
+     "ADDRESS": 4
+    },
+    "B_codes": {
+     "ADDRESS": 19,
+     "PROPOSITION": 21,
+     "EVENT": 17,
+     "IMAGE": 3
+    }
+   },
+   "C1": false,
+   "C2": true,
+   "C3": {
+    "RE_image": "6/48",
+    "base_image": 0.043,
+    "p_RE_image": 0.0171,
+    "GA_prop": "21/40",
+    "base_prop": 0.323,
+    "p_GA_prop": 0.0065
+   },
+   "base": {
+    "IMAGE": 26,
+    "EVENT": 248,
+    "PROPOSITION": 194,
+    "ADDRESS": 132
+   }
+  },
+  "B": {
+   "main": {
+    "episodes": 27,
+    "n_A": 48,
+    "n_B": 40,
+    "S": 0.188,
+    "p": 0.0358,
+    "A_codes": {
+     "PROPOSITION": 25,
+     "ADDRESS": 6,
+     "EVENT": 7,
+     "IMAGE": 10
+    },
+    "B_codes": {
+     "PROPOSITION": 22,
+     "EVENT": 4,
+     "ADDRESS": 12,
+     "IMAGE": 2
+    }
+   },
+   "others": {
+    "episodes": 21,
+    "n_A": 38,
+    "n_B": 60,
+    "S": -0.046,
+    "p": 0.6411,
+    "A_codes": {
+     "PROPOSITION": 18,
+     "ADDRESS": 5,
+     "EVENT": 7,
+     "IMAGE": 8
+    },
+    "B_codes": {
+     "ADDRESS": 21,
+     "PROPOSITION": 19,
+     "EVENT": 14,
+     "IMAGE": 6
+    }
+   },
+   "C1": true,
+   "C2": true,
+   "C3": {
+    "RE_image": "10/48",
+    "base_image": 0.09,
+    "p_RE_image": 0.0094,
+    "GA_prop": "22/40",
+    "base_prop": 0.335,
+    "p_GA_prop": 0.0042
+   },
+   "base": {
+    "IMAGE": 54,
+    "EVENT": 194,
+    "PROPOSITION": 201,
+    "ADDRESS": 151
+   }
+  }
+ }
+}
