@@ -1,0 +1,424 @@
+# The Johannine Aperture: How to Write the Gospel of John from Revelation
+
+Draft v0.3, 6 December 2026 (v0.1 and v0.2 kept beside). v0.3: the lens flicker entered as the directional argument it is, at the author's correction of 14:19 (V.2).
+
+Draft v0.2: v0.2: the field brought in and the position taken, at the author's word of 13:43: "i agree that john after the synoptics is the more supported reading, and the paper should take that position. we also need a field orienting and citational pass. not just decoration - we write with the citations, being the field into conversation and embed the challenge". Not a deposit. Byline to be set by the author. Working file: `JOHN-WORKING.md` (v0.9). Model: *How to Write Matthew from Revelation* (#1812, EA-REVFIRST-MATTHEW-01). Seats: Nestle 1904 (`gnt-nestle1904`); Swete's Septuagint (repaired, alexanarch c5bee907); Philo (repaired, c5c5748cbb); the scrolls (ETCBC); Thomas (NHC II,2, Coptic SCRIPTORIUM).
+
+**What this paper does.** It sets out a procedure that writes the Gospel of John from Revelation, with Thomas open as the position John answers and the Septuagint, Philo and the scrolls open as layers at Revelation's places. It goes through John in nine units, chapters 1 to 21, and marks every member by what generating it needs. What it shows is possibility: how John could be written so. It takes a position on order: John was written after the Synoptics (0.4; V). The direction is argued only from evidence that is directional.
+
+**What it finds, in brief.**
+- Seventy-eight rows reach 257 of John's 879 verses (29.2%): the derivation, the figure of record. With the 167 verses the frame instrument reaches (RELn, John–Revelation), the map stands at 378 (43.0%). The two are kept apart (VI.1).
+- Of the seventy-eight rows: 53 generable from Revelation with the layers and Thomas; 5 with a Synoptic analogue the generation does not need; 17 Synoptic-assisted; 3 Synoptic-required. The three are the healing word of 5:8 (verbatim with Mark 2:9, 11), the nard and the three hundred denarii of 12:3–5 (νάρδου πιστικῆς, only there and Mark 14:3), and the arrest and denials of 18:10–27.
+- What Revelation generates is John's architecture: the Logos of the beginning, the signs, the first-person discourses, the door, the shepherd, the vine, the supper and the washing, the Paraclete, the completion said from the cross, the two endings. What it does not generate is the narrative particular: places, the travel between feasts, the named minor actors, the Passion's furniture. Those are where John shares rare strings with the Synoptics (301 of 879 verses carry such a string; 34 carry one shared only with Revelation).
+- The directional evidence leans one way: the formulations John marks as already said are held by the Synoptics (and Thomas), not by Revelation, and two readers agree (V.2). The finding that Revelation holds John's replacements did not replicate. **The paper's position: John was written after the Synoptics, with Revelation as the source of its architecture** (V.4).
+- In the field (0): the paper joins the recent turn to John's use of Mark (North 2020; Becker, Bond and Williams 2021), and challenges the independence case (Gardner-Smith 1938; Dodd 1963; Anderson 2006) at its premise, by deriving the non-Synoptic material's architecture from Revelation; it reads the Gospel's and the Apocalypse's eschatologies as one realized from the other, not as opposites (Schüssler Fiorenza 1977).
+
+## 0. The field, and where this enters it
+
+0.1. **Three conversations that do not meet.** The Gospel of John is argued over in three places, and each holds one of the books this paper puts together while setting the others aside.
+
+- **John and the Synoptics.** For most of the twentieth century the governing view was independence. Gardner-Smith (1938) argued that John did not use the Synoptics, and Dodd (1963) built on it the case for an independent tradition behind John with its own claim on history. Borgen's study of John 6 (1965) read the bread discourse as a homily on scripture in the manner of Philo and the midrashim, and that reading has been taken to show a self-standing Johannine tradition. D. Moody Smith's survey (1980) recorded that the consensus had never included every significant voice (Barrett among the dissenters), and the Leuven school under Neirynck (1977) kept the case for dependence open. The turn is recent. North (2020) argues that John wrote with knowledge of the Synoptic texts at certain points; *John's Transformation of Mark* (Becker, Bond and Williams, eds., 2021) gathers scholars who all hold that John knew and used Mark, which its publisher calls a significant break with the prevailing view. Anderson (2006) holds a middle place: John and Mark as two independent tellings in contact, which he calls bi-optic.
+- **John and Revelation.** Here the question has been authorship, school and eschatology. It begins with Dionysius of Alexandria (Eusebius, *HE* 7.25), who held Revelation to be the work of a holy and inspired man named John but not of the evangelist, by its character, its style and its Greek. Modern discussion asks whether the two belong to one school (Schüssler Fiorenza 1977; Frey 1993), and has often set them against each other as eschatologies: Schüssler Fiorenza called them opposite eschatological options. A minority puts Revelation first. Johannes Weiss (1904) had Revelation early and the Gospel late, the Gospel's present-tense outlook overcoming the Apocalypse's. Smalley dates Revelation to the end of the 60s and the Gospel to about 80, within one community.
+- **John and Thomas.** Riley (1995), DeConick (2001) and Pagels (2003) read the Gospel as engaged in controversy with Thomasine Christians, each finding a different subject of dispute (resurrection, soteriology, the reading of Genesis). Skinner (2009) and Dunderberg (2006) have argued that the evidence does not establish a Thomas community as John's target. Goodacre (2012) argues that Thomas itself knows the Synoptics.
+
+0.2. **What each leaves out.** The Synoptic debate sets Revelation aside, so John's non-Synoptic material has two possible origins in it: independent tradition, or the evangelist's own composition. Barrett's remark (1974), as Smith quotes it, puts the alternatives exactly: John's non-Synoptic material came either from non-synoptic tradition or out of the evangelist's own head. The Revelation debate sets the narrative aside: it compares two theologies and two eschatologies, and asks whether one author or school could hold both. The Thomas debate sets both aside and asks about communities.
+
+0.3. **The challenge this paper embeds.** It names a third origin for John's non-Synoptic material: a text, Revelation, worked by operations that can be stated and checked. That changes what each conversation can conclude.
+- **Against the independence argument.** The case for an independent Johannine tradition rests largely on the mass of non-Synoptic material. If that material is generable from Revelation (IV; 53 of 78 rows), its existence no longer requires an independent tradition. The architecture is Revelation's; the narrative is the Synoptics'.
+- **With the dependence turn, and beyond it.** North, Goodacre and the *Transformation* volume show John using Mark. They leave John's own material to the evangelist's reworking of Mark and scripture. This paper takes their position on order and supplies the other source with a grammar: "transformation" given operators, rows and a count.
+- **Against the "opposite eschatologies".** Read as operations, John's eschatology is Revelation's realized (REALIZE), not its opposite: the resurrections of Rev 20 said as the hour that comes and now is (John 5:25–29).
+- **On the name.** The distinction of the two Johns begins with Dionysius as an argument in a controversy over a millenarian reading of Revelation (Nepos), and it is drawn from style. Our frame instrument took the same distinction as a cleaning rule and then had to undo it (J2.0; REL-02-RESULTS §4.3). The paper does not decide who wrote either book; it reads the name as a relation both books hold.
+
+0.4. **The position.** John was written after the Synoptics, or at least after Mark and a Synoptic narrative it knew in written form, and its architecture was generated from Revelation, with Thomas's positions answered. Part V gives the evidence. Throughout, "John" means the Gospel.
+
+## I. The Aperture
+
+I.1. **The governing operation.** Revelation is a vision given to a named witness: "the revelation of Jesus Christ... which he signified (ἐσήμανεν) by his angel to his servant John, who bore witness (ἐμαρτύρησεν) to the word of God" (Rev 1:1–2). John's Gospel opens that vision onto a life. The Logos that in Revelation is the rider's name (19:13) is in John the beginning (1:1); the tent that in Revelation will be pitched (σκηνώσει, 21:3) in John has been (ἐσκήνωσεν, 1:14; σκηνόω in the NT only there and in Revelation); and the witness named John, who in Revelation writes what he sees, in John is sent to bear witness before the light comes (1:6–8). Call this the aperture: the vision given a witness who stands at its opening, and a past in which what it shows has already happened. It is the operation #1812 calls P1 (give the speaker a past), with this difference: Matthew gives the speaker a past; John gives the vision one. What John's narrator says, he says as one who saw (1:14, 19:35, 21:24).
+
+I.2. **The lens flicker (#1217).** The frame is the author's. The same name stands at the opening of both texts, and the eye cannot hold both readings of it at once: the seer of the vision, and the man sent before the light (J0.1). The received account resolves the flicker by distinguishing two Johns, and the distinction has a beginning. Dionysius of Alexandria, answering Nepos's millenarian reading of Revelation, accepts the book as the work of a holy and inspired man called John, and denies that he is the evangelist (Eusebius, *HE* 7.25.7). His evidence is that the seer names himself at once (he quotes Rev 1:1–2) while the evangelist never does (7.25.9), that many bore the name (7.25.14), and that the Apocalypse's Greek has barbarisms and solecisms the Gospel lacks (7.25.25–26). In the same passage he passes from the evangelist's anonymity to the blessing of "Simon Bar-Jona" for a revelation not of flesh and blood (7.25.10, Matt 16:17): the name of the father of the Simon whom John 1:42 and 21:15–17 call "son of John" (J0.1, the Ἰωνᾶ variant). The distinction functioned in a controversy, and it rests on style. The procedure keeps the flicker open, and reads what the camera does. **The flicker is a directional argument, not only a name.** The Gospel narrates how the revelation "of Jesus Christ" (Rev 1:1) comes to speak through John. Jesus enters the narrative through John (1:15, 27, 30); stands unknown in their midst (μέσος ὑμῶν στήκει ὃν ὑμεῖς οὐκ οἴδατε, 1:26), as the name is the one no one knows (ὃ οὐδεὶς οἶδεν, Rev 19:12; 2:17); increases as John decreases (3:30); and takes the speech: John "did no sign" (10:41), and the Word speaks. The secret name forms in John and comes to speak through him, and it is no longer John that speaks. Revelation gives that relation without accounting for it: the revelation is Jesus Christ's, given to John, and at the close "I Jesus" speaks (22:16). The seat carries the hinge. In Revelation the voice is behind the seer (ἤκουσα ὀπίσω μου φωνήν, 1:10), the seer turns to see it (ἐπέστρεψα βλέπειν τὴν φωνήν, 1:12), and it says "I am the first" (1:17). In John the one who comes behind John (ὁ ὀπίσω μου ἐρχόμενος) "was first" (πρῶτός μου ἦν, 1:15, 30; πρῶτός μου in the NT only there; Mark 1:7 // has the one behind, not the first); the one who turns is Jesus (στραφείς, 1:38); and the seer who heard a voice is a voice (Ἐγὼ φωνή, 1:23). The name is a relation in both texts: a named character who bears witness, is sent, and is commanded (J2.0). Who he is, the procedure does not need to decide.
+
+I.3. **The homology of the opening and the close.** John 1 and 21 hold the same configuration (J0.1, from LABOR): the identity question (Σὺ τίς εἶ; 1:19, 21:12; as a question of identity in the NT only there and 8:25), two of his disciples (ἐκ τῶν μαθητῶν αὐτοῦ δύο, 1:35 and 21:2 only), the following, the remaining (μένω), Simon son of John named and then commissioned, the Lamb and the lambs, the witness. Two sealed tests asked whether John's first and last chapters stand apart from all other chapter pairs. APERTURE-01 (frame relations) put 1–21 at 98th of 210. APERTURE-02 (rare strings exclusive to two chapters, sealed with Revelation as calibration) put Revelation's 1–22 at 12th of 231 (95th percentile) and John's 1–21 at 73rd of 210 (66th). The instrument sees a frame when a book has one in strings; John's homology is not in strings. It stands as a reading, with its two exclusive phrases checked.
+
+I.4. **The two endings.** John ends twice, and each ending closes a transmission.
+- **20:30–31 closes the transmission of the Logos.** "Many other signs Jesus did... which are not written in this book (ἐν τῷ βιβλίῳ τούτῳ); but these are written that you may believe." The dative "this book" stands in the NT only here and in Revelation's close (22:7–10, 18–19), where nothing may be added to the words of this book or taken from them. John keeps "this book" and turns Revelation's curse into a principle of selection: the book is closed because it is enough, not because it is sealed.
+- **21:24–25 closes the transmission of the author-function.** "This is the disciple who bears witness about these things and who wrote these things, and we know that his witness is true." Revelation's seer attests himself: "I John am the one who heard and saw" (22:8). John's last verses take that self-attestation and give it to others to make: "we know". The witness of the aperture (1:7) becomes, at the close, a witness attested. Between the two endings stand the breakfast summons that inverts the supper of flesh (21:12; Rev 19:17), Peter given the Lamb's shepherding (21:15–17; Rev 7:17), and the saying "until I come" set right (21:22–23). Chapter 21 is the handing on. The received account reads it as an appendix added by a later hand (Bultmann; Brown), and the "we know" either as an eyewitness's attestation by those who knew him (Bauckham 2006) or as one link in a chain of writings under an assumed identity (Méndez 2020). The procedure reads it as an operation: the seer's self-attestation given to others to make. That places chapter 21 inside the construction, not after it, and it is nearer Méndez's model than Bauckham's, since an author-function made by the texts is what the operation produces; whether a person stood behind it, the procedure does not decide.
+
+## II. The Generative Literature
+
+II.1. **Revelation, whole.** The unit is the relation, with the bearer it has at that place (#1812 XIII.1).
+
+II.2. **Thomas, open as the position answered.** The reading of John's Thomas scenes as polemic is Riley's (1995), DeConick's (2001) and Pagels's (2003); Skinner (2009) and Dunderberg (2006) doubt that a Thomas community is John's target. The test here does not need a community. Where John stages Thomas (11:16, 14:5, 20:24–29, 21:2), it answers Thomas's sayings: the hidden against the openly spoken (prologue; 18:20), the untouched against the hand in the side (17; 20:27), the mouth that cannot say against "my Lord and my God" (13; 20:28), seeing against believing unseen (5, 91; 20:29). T1, sealed and read blind by a second reader, releases: the readers agree on 17 of 19 pairs, and the reversal rate among them is 0.74 against 0.40 among paired baseline speeches (VI.3).
+
+II.3. **The layers, open at Revelation's places** (#1812 P3).
+- **The Septuagint.** Isaiah 6 behind Revelation 4 and John 12:41; Ezekiel 34 and 37 behind the shepherd and the breath; Zechariah 12:10 and 14:8 behind the pierced and the living water; Exodus 12 and 16 behind the Lamb and the manna; the Song's garden behind John 19–20 (J2.3).
+- **Philo.** Revelation and John divide Philo's Logos between them: Revelation takes the cutting Logos with the sword (*Cher.* 26–30); John takes the Logos of the beginning, firstborn and named (*Conf.* 146), the shepherd (*Agr.* 51), the manna (*Leg.* 3.169–176), and the paraclete Son of the high priest (*Mos.* 2.134) (J2.4). Philo is admitted only through a place Revelation holds. The field's Philo is Dodd's (1953) and Borgen's (1965): for Borgen John 6 is a homily on "bread from heaven" built as Philo builds his on the manna, and that reading has been the strongest argument for a self-standing Johannine tradition of scriptural exposition. The procedure keeps Borgen's reading and adds the configuration the homily expounds: Rev 2:17's hidden manna, 7:16's no hunger, 6:6's barley and 19:17–18's flesh (IV.3).
+- **The scrolls.** Revelation enacts the dualism (paired figures, war); John and 1 John state it (light and darkness, truth and error, the sons of light: 1QS III–IV) (J2.5). The comparison of John with the Rule's two spirits is as old as the scrolls' publication (Brown 1955; the essays in Charlesworth 1972), and Frey (2004) has since asked how much of it survives scrutiny. Here it enters as a genre rule: the dualism Revelation enacts in figures, John states in terms.
+
+II.4. **The Synoptics: a source of the narrative.** The procedure does not generate from them; it marks where John needs them (III.3). The position the paper takes (0.4; V) is that John had them, Mark at least, as North (2020) and the contributors to *John's Transformation of Mark* (2021) argue. What the construction adds to that position is the other source: John's own material, which the dependence case leaves to the evangelist's reworking, has a source text and a grammar.
+
+## III. The Grammar of Transformation
+
+III.1. **Parameters.**
+- **Q1 APERTURE.** Give the vision a witness at its opening and a past in which it has happened (I.1).
+- **Q2 EMBODY.** Give the vision's figures bodies in a told life in a named land: Galilee, Samaria, Jerusalem at its feasts.
+- **Q3 LAYERS.** At each place of Revelation, what it was made from stands open, and a member Revelation compressed may be restored.
+- **Q4 THOMAS.** Thomas's sayings stand open as positions to answer.
+
+III.2. **Operators.** Each names what happens to a relation of Revelation's, with the bearer it has there. The field's word for John's handling of Mark is transformation, *relecture* (Zumstein) or rewriting (Williams, on Jewish analogues), and North (2020) infers how John would use the Synoptics from how he demonstrably reuses his own material and scripture. The operators are the same inference made explicit: each is a kind of reuse, named, and checked against a row.
+
+| Operator | What it does | Example |
+|---|---|---|
+| KEEP | the relation crosses with its bearer | ἐγώ εἰμι (Rev 1:8, 17; John 8:58) |
+| EXCHANGE | the bearer or the patient moves: the Lord's act to John, the Lamb's to Peter, the gift of the conqueror to the betrayer | the Lamb shepherds (Rev 7:17); Peter shepherds the lambs (21:15–17) |
+| INVERT | the act turns to its opposite: cast down to lifted up, plague to sign, the supper of flesh to breakfast | the serpent cast down (Rev 12:9); lifted up (3:14) |
+| TURN | the act stays, its direction changes: the door opened to the doors shut through which he comes; the voice sealed to the voice heard and mistaken | Rev 3:20; John 20:19, 26 |
+| REALIZE | what Revelation says will be is said to be now: "the hour comes and now is" | the dead hear (Rev 20; John 5:25) |
+| EMBODY | a figure of the vision becomes a body, a place or a thing in the life | the temple that is the Lamb (Rev 21:22); the temple of his body (2:21) |
+| SIGN | a plague becomes a sign done by Jesus | water to blood (Rev 16:3–4); water to wine (2:9) |
+| GLOSS | the narrator gives the reading of what was said | "this he said about the Spirit" (7:39) |
+| HAPPEN | what Revelation foresees is staged | the pierced seen (Rev 1:7; John 19:37) |
+| LIKEN | a scene of the vision becomes a likeness in a discourse | the woman in labour (Rev 12:2; John 16:21) |
+| REVERSE | a Thomas saying answered by its reversal | Thomas 13; John 20:28 |
+
+**Composed operators.** John's characteristic moves are compositions. INVERT∘SIGN turns the first plague into the first sign (2:9). EMBODY∘GLOSS makes the temple a body and then says so (2:21). EMBODY∘REALIZE makes the hidden manna the bread that is the speaker now (6:31–35). APERTURE∘EMBODY makes the rider's name the beginning and gives it flesh (1:1, 14). EMBODY∘REVERSE makes the Lamb standing as slain the risen one who offers the hand what Thomas said no hand had touched (20:27). The commonest single operator in the rows is EXCHANGE; the commonest composition is EMBODY with another.
+
+III.3. **The generation ledger: four classes.**
+- **Generable.** The member is produced from Revelation, with the layers and Thomas, by an operator of III.2. No Synoptic formulation is closer to John's at that place, or one is and the generation does not pass through it.
+- **Synoptic analogue.** A Synoptic parallel exists, but John's member is produced from Revelation or a layer without it, and the parallel shares nothing with John that the source lacks.
+- **Synoptic-assisted.** John's member is produced from Revelation by an operator, but it carries a member (an act, a word, a number) that a Synoptic has and Revelation, Thomas and the layers do not. The generation reaches the relation; the Synoptic supplies a particular.
+- **Synoptic-required.** All three hold: (a) John's member shares with a Synoptic a string or particular that is verbatim or rests on a rare word (in the NT, five occurrences or fewer outside the two books); (b) neither Revelation, Thomas nor any layer has it at a place the procedure opens; (c) no operator of III.2 produces it from any member those sources hold. A member is not Synoptic-required because the Synoptics also narrate it.
+
+The definition is strict on purpose: "required" is the class that bears on order, and an analogue does not.
+
+## IV. How to Write John
+
+Each unit gives the source configuration, the rows, and the residue: what of the unit the derivation did not reach. Row columns: Revelation | John | Thomas, layer, Synoptic | Move | Class | Standing. "Read" means checked in the seats this round; "exclusive" means the string stands in the NT only in John and Revelation; "inst" means the frame instrument also has the relation (RELn).
+
+### IV.1. John 1. The aperture.
+
+**Source configuration.** Rev 1:1–2 (the revelation sent, the witness named John); 19:11–13 (heaven opened, the rider called the Logos of God); 21:3, 23 (the tent with them; the city lit by God's glory); 5:6 (the Lamb); 2:17 (the new name); 3:14 (the faithful witness, the beginning of creation).
+
+**Instructions.** Begin before the vision: the Logos named in 19:13 stands at the beginning, with God (APERTURE). Let the tent of 21:3 be pitched already, and the light of 21:23 come into the world (REALIZE). Give the faithful witness's title to the man sent, named John, and let him point at the Lamb (EXCHANGE, KEEP). Promise the disciples the sight of heaven opened that the seer had (FORETELL). Give the new name at the first meeting.
+
+
+| # | Revelation | John | Thomas, layer, Synoptic | Move | Class | Standing |
+|---|---|---|---|---|---|---|
+| 1 | 19:13: κέκληται τὸ ὄνομα αὐτοῦ ὁ Λόγος τοῦ Θεοῦ | 1:1, 1:14: Ἐν ἀρχῇ ἦν ὁ Λόγος… ὁ Λόγος σὰρξ ἐγένετο | Philo, Conf. 146 (the Logos firstborn, ἀρχή); Gen 1:1 | APERTURE∘EMBODY: the rider's name becomes the beginning, and is given flesh | Generable | read |
+| 2 | 21:3: σκηνώσει μετ’ αὐτῶν | 1:14: ἐσκήνωσεν ἐν ἡμῖν | Exod 25:8; Sir 24:8 | REALIZE: the future tent is pitched in the past tense; ἐσκήνωσεν in the NT only here (σκηνόω otherwise Rev 7:15, 12:12, 13:6, 21:3) | Generable | read |
+| 3 | 1:1–2: ἀποστείλας… ἐμαρτύρησεν τὸν λόγον τοῦ Θεοῦ | 1:6–8: ἀπεσταλμένος… Ἰωάνης· οὗτος ἦλθεν εἰς μαρτυρίαν | the name (J2.0) | KEEP: a man named John, sent, who bears witness to the Logos | Generable | read |
+| 4 | 3:14; 1:5: ὁ μάρτυς ὁ πιστός… ἡ ἀρχὴ τῆς κτίσεως | 1:15, 1:30, 1:34: κἀγὼ ἑώρακα καὶ μεμαρτύρηκα | — | EXCHANGE: the title of the faithful witness passes from the Lord to John, who testifies to him | Generable | read |
+| 5 | 5:6; 5:12: Ἀρνίον ἑστηκὸς ὡς ἐσφαγμένον | 1:29, 1:36: Ἴδε ὁ Ἀμνὸς τοῦ Θεοῦ | Isa 53:7 (ἀμνός); Exod 12 | KEEP, with the layer's word: Isaiah's ἀμνός for Revelation's ἀρνίον | Generable | read |
+| 6 | 21:23: ἡ γὰρ δόξα τοῦ Θεοῦ ἐφώτισεν αὐτήν | 1:4–9: τὸ φῶς τὸ ἀληθινὸν ὃ φωτίζει πάντα ἄνθρωπον | Gen 1:3; 1QS III | REALIZE: the city's light is the light coming into the world | Generable | read |
+| 7 | 2:17; 3:12: ὄνομα καινὸν γεγραμμένον | 1:42: σὺ κληθήσῃ Κηφᾶς | — | REALIZE: the new name promised to the one who conquers is given at the first meeting | Generable | read |
+| 8 | 19:11; 4:1: εἶδον τὸν οὐρανὸν ἠνεῳγμένον | 1:51: ὄψεσθε τὸν οὐρανὸν ἀνεῳγότα | Gen 28:12 (the angels ascending and descending) | FORETELL∘EXCHANGE: the seer's sight of heaven opened is promised to the disciples | Generable | read |
+| 9 | — | 1:19–28: the Baptist's denials; φωνὴ βοῶντος | Isa 40:3; Synoptic analogue at Mark 1:2–8 // | the cast, with the Baptist's office; Isaiah is the layer | Synoptic analogue | read |
+
+**Residue.** The calling of Philip and Nathanael (1:43–50) reaches the derivation only through 1:51; the Baptist's denials are an analogue with Isaiah as layer. Reach: the derivation 25 of 51 verses; with the instrument, 27.
+
+### IV.2. John 2–4. The wedding, the temple, the serpent, the spring.
+
+**Source configuration.** Rev 19:7–9 (the Lamb's wedding and supper); 16:3–4 (water to blood); 18:11–13, 23 (Babylon's merchants and cargo; the bridegroom's voice silenced); 11:1–2 and 21:22 (the temple measured; no temple, the Lamb its temple); 12:9 (the serpent cast down); 21:6, 22:17, 7:16 (the spring of the water of life, freely; no more thirst); 14:15 (the harvest ripe).
+
+**Instructions.** Make the Lamb's wedding a village wedding and the first plague its first sign (EMBODY, INVERT∘SIGN). Find Babylon's cargo in the temple and have Jesus do the casting out the seer was told to do (EXCHANGE). Make the temple that is the Lamb the temple of his body, and gloss it (EMBODY∘GLOSS). Let the bridegroom's silenced voice be heard with joy (INVERT). Lift up the serpent that was cast down (INVERT). Put the spring at a well in Samaria and make the gift asked for (EMBODY, REALIZE). Take the worshippers out of the measured temple (INVERT).
+
+
+| # | Revelation | John | Thomas, layer, Synoptic | Move | Class | Standing |
+|---|---|---|---|---|---|---|
+| 10 | 19:7, 19:9: ἦλθεν ὁ γάμος τοῦ Ἀρνίου… τὸ δεῖπνον τοῦ γάμου | 2:1–11: Γάμος ἐγένετο ἐν Κανὰ | — | EMBODY: the Lamb's wedding becomes a wedding in a village | Generable | read |
+| 11 | 16:3–4: ἐγένετο αἷμα | 2:9: τὸ ὕδωρ οἶνον γεγενημένον | Exod 7:20 (the first plague) | INVERT∘SIGN: the first plague turned into the first sign; the sign of the adversary given to Jesus | Generable | read |
+| 12 | 18:11–13: οἱ ἔμποροι τῆς γῆς… κτήνη καὶ πρόβατα | 2:14–16: τοὺς πωλοῦντας βόας καὶ πρόβατα… οἶκον ἐμπορίου | Zech 14:21 (Χαναναῖος, the trader, no more in the house) | EXCHANGE: Babylon's cargo and merchants found in the temple; the noun ἐμπόριον in the NT only here (ἐμπορία at Matt 22:5) | Synoptic-assisted | read; the act is Synoptic (Mark 11:15 //, τραπέζας) |
+| 13 | 11:1–2: μέτρησον τὸν ναὸν… ἔκβαλε ἔξωθεν | 2:15: πάντας ἐξέβαλεν ἐκ τοῦ ἱεροῦ | — | EXCHANGE: the seer told to cast out; Jesus casts out | Synoptic-assisted | read |
+| 14 | 21:22: ναὸν οὐκ εἶδον ἐν αὐτῇ, ὁ γὰρ Κύριος… ναὸς αὐτῆς ἐστιν, καὶ τὸ Ἀρνίον | 2:19–21: ἔλεγεν περὶ τοῦ ναοῦ τοῦ σώματος αὐτοῦ | Mark 14:58 (false witness); Thomas 71 | EMBODY∘GLOSS: the temple that is the Lamb becomes the temple that is his body; the narrator glosses | Synoptic-assisted | read; ἐν τρισὶν ἡμέραις is Synoptic-shared |
+| 15 | 18:23: φωνὴ νυμφίου καὶ νύμφης οὐ μὴ ἀκουσθῇ | 3:29: χαρᾷ χαίρει διὰ τὴν φωνὴν τοῦ νυμφίου | Jer 7:34 | INVERT: the bridegroom's voice silenced in Babylon is heard with joy | Generable | read |
+| 16 | 12:9: ἐβλήθη ὁ δράκων… ὁ ὄφις ὁ ἀρχαῖος | 3:14: καθὼς Μωϋσῆς ὕψωσεν τὸν ὄφιν | Num 21:9 | INVERT: the serpent cast down becomes the serpent lifted up, a figure of the Son | Generable | read |
+| 17 | 21:6; 22:17: δωρεάν… τῆς πηγῆς τοῦ ὕδατος τῆς ζωῆς | 4:10, 4:14: τὴν δωρεὰν τοῦ Θεοῦ… πηγὴ ὕδατος ἁλλομένου εἰς ζωὴν αἰώνιον | Jer 2:13; Thomas 13 (the bubbling spring) | EMBODY: the spring at the end is a well in Samaria and a gift asked for | Generable | read |
+| 18 | 7:16: οὐδὲ διψήσουσιν ἔτι | 4:13–14: οὐ μὴ διψήσει εἰς τὸν αἰῶνα | Isa 49:10 | REALIZE | Generable | read |
+| 19 | 11:1: τοὺς προσκυνοῦντας ἐν αὐτῷ | 4:20–24: τοὺς προσκυνοῦντας ἐν πνεύματι καὶ ἀληθείᾳ | — | INVERT: the worshippers measured in a temple become worshippers in no place; the string in the NT only at these two | Generable | read (string exclusive to John and Revelation) |
+| 20 | 14:15: ἐξηράνθη ὁ θερισμὸς τῆς γῆς | 4:35–38: λευκαί εἰσιν πρὸς θερισμόν | Thomas 73; Matt 9:37–38 | REALIZE: the harvest of the end is ripe now | Synoptic analogue | read |
+
+**Residue.** Nicodemus (3:1–13) and the Baptist's last witness (3:22–36) are barely reached: 3 is the least-reached chapter of the unit (2 of 36 by the derivation). The royal official's son (4:46–54) is not reached. Reach: the derivation 31 of 115 verses; with the instrument, 49.
+
+### IV.3. John 5–6. The dead who hear, the bread.
+
+**Source configuration.** Rev 20:5–6, 12–13 (the two resurrections; judgment by works); 6:5–6 (barley at a denarius in the famine); 7:16 and 2:17 (no hunger; the hidden manna); 19:17–18 (eat the flesh of kings).
+
+**Instructions.** Make the resurrections of Rev 20 the hour that comes and now is (REALIZE). Distribute the book's witness to itself among John, the works, the Father and the scriptures (EXCHANGE). Turn the famine price of barley into barley loaves given without price (INVERT; κριθ- in the NT only Rev 6:6 and John 6:9, 13). Make the hidden manna the bread that is the speaker (EMBODY∘REALIZE), and the birds' supper of flesh the eating of his flesh that gives life (INVERT).
+
+
+| # | Revelation | John | Thomas, layer, Synoptic | Move | Class | Standing |
+|---|---|---|---|---|---|---|
+| 21 | 20:5, 20:12–13: ἔδωκεν… τοὺς νεκρούς… ἐκρίθησαν ἕκαστος κατὰ τὰ ἔργα αὐτῶν | 5:25, 5:28–29: ἔρχεται ὥρα καὶ νῦν ἐστιν ὅτε οἱ νεκροὶ ἀκούσουσιν… εἰς ἀνάστασιν ζωῆς… κρίσεως | Dan 12:2 | REALIZE: the two resurrections of Rev 20 as the hour that now is | Generable | read |
+| 22 | 1:5; 22:18: ὁ μάρτυς… μαρτυρῶ ἐγώ | 5:31–39: ἄλλος ἐστὶν ὁ μαρτυρῶν… αἱ γραφαί… μαρτυροῦσαι | — | EXCHANGE: the book's self-witness distributed among John, the works, the Father and the scriptures | Generable | read |
+| 23 | — | 5:1–9: Ἔγειρε ἆρον τὸν κράβαττόν σου καὶ περιπάτει | Mark 2:9, 11 (κράβαττος only Mark, John, Acts) | the healing word, verbatim with Mark | Synoptic-required | read |
+| 24 | 6:6: Χοῖνιξ σίτου δηναρίου, καὶ τρεῖς χοίνικες κριθῶν δηναρίου | 6:7–13: Διακοσίων δηναρίων ἄρτοι… πέντε ἄρτους κριθίνους | 2 Kgs 4:42–44 (barley loaves, the hundred fed); Mark 6:37 (two hundred denarii) | INVERT: the famine price of barley becomes barley bread given without price; κριθ- in the NT only here and Rev 6:6 | Synoptic-assisted | read; the two hundred denarii and the five loaves are Synoptic |
+| 25 | 7:16; 2:17: οὐ πεινάσουσιν ἔτι… τοῦ μάννα τοῦ κεκρυμμένου | 6:31–35, 6:49–51: ὁ ἐρχόμενος πρὸς ἐμὲ οὐ μὴ πεινάσῃ… οἱ πατέρες ὑμῶν ἔφαγον τὸ μάννα | Exod 16; Ps 77:24; Philo Leg. 3.169–176 (the manna the Logos) | EMBODY∘REALIZE: the hidden manna is the bread from heaven, which is the speaker | Generable | read |
+| 26 | 19:17–18: ἵνα φάγητε σάρκας | 6:51–56: ἐὰν μὴ φάγητε τὴν σάρκα τοῦ Υἱοῦ τοῦ ἀνθρώπου | — | INVERT: the birds' supper of the flesh of kings becomes the eating of the Son's flesh that gives life | Generable | read (Unfolding Map §2A) |
+| 27 | — | 6:16–21: Ἐγώ εἰμι, μὴ φοβεῖσθε | Mark 6:50 //; Rev 1:17 (μὴ φοβοῦ· ἐγώ εἰμι) | the sea-walking, with Revelation's formula at its centre | Synoptic-assisted | read |
+| 28 | 2:9–10; 3:11: — | 6:66–71: μὴ καὶ ὑμεῖς θέλετε ὑπάγειν;… εἷς διάβολός ἐστιν | Mark 8:29 // (Peter's confession) | KEEP: the assemblies' falling away and holding fast, staged | Synoptic analogue | read |
+
+**Residue.** The healing at the pool carries Mark's healing word verbatim (5:8): Synoptic-required. The feeding's numbers (two hundred denarii, five loaves, two fish, twelve baskets) and the sea-walking are Synoptic-assisted. Reach: the derivation 53 of 118 verses; with the instrument, 70.
+
+### IV.4. John 7–10. Booths, light, the I am, the blind, the door and the shepherd.
+
+**Source configuration.** Rev 7:9–17 (the multitude with palms, the tent spread over them, the Lamb shepherding them to springs of living water); 22:1 (the river of the water of life); 21:23–24, 22:5 (the light); 1:8, 17 (ἐγώ εἰμι); 2:9, 3:9, 12:9, 22:15 (the synagogue of Satan, the devil, the liar); 3:7–8, 17–18, 20 (the key and the open door; the blind given eye-salve; the voice at the door); 12:5 (the shepherd's rod).
+
+**Instructions.** Set the living water at the feast of booths, and gloss it as the Spirit (EMBODY∘GLOSS). Let the city's lamp say "I am the light of the world" (REALIZE). Say the vision's ἐγώ εἰμι on earth (KEEP). Say the reproof of those who say they are Jews and are not to the adversaries in the land (EXCHANGE; #1812 M7). Put the Laodicean eye-salve on a blind man's eyes (EMBODY). Make the open door the speaker, and the Lamb who shepherds the shepherd who lays down his life (EMBODY, EXCHANGE).
+
+
+| # | Revelation | John | Thomas, layer, Synoptic | Move | Class | Standing |
+|---|---|---|---|---|---|---|
+| 29 | 7:15–17; 22:1: ἐπὶ ζωῆς πηγὰς ὑδάτων… ποταμὸν ὕδατος ζωῆς | 7:37–39: ποταμοὶ ἐκ τῆς κοιλίας αὐτοῦ ῥεύσουσιν ὕδατος ζῶντος… περὶ τοῦ Πνεύματος | Zech 14:8, 16 (living water at Tabernacles); Ezek 47 | EMBODY∘GLOSS at the feast of booths (σκηνοπηγία; Rev 7:15 σκηνώσει) | Generable | read |
+| 30 | 21:23–24; 22:5: ὁ λύχνος αὐτῆς τὸ Ἀρνίον | 8:12: Ἐγώ εἰμι τὸ φῶς τοῦ κόσμου | 1QS III (the sons of light) | REALIZE: the city's lamp speaks in the first person | Generable | read |
+| 31 | 1:8, 1:17–18: Ἐγώ εἰμι τὸ Ἄλφα καὶ τὸ Ὦ… ὁ πρῶτος καὶ ὁ ἔσχατος | 8:24, 8:28, 8:58: πρὶν Ἀβραὰμ γενέσθαι ἐγὼ εἰμί | Isa 43:10 (ἐγώ εἰμι) | KEEP: the first-person self-predication of the vision, said on earth | Generable | read |
+| 32 | 2:9; 3:9; 12:9; 22:15: συναγωγὴ τοῦ Σατανᾶ… ὁ καλούμενος Διάβολος… πᾶς φιλῶν καὶ ποιῶν ψεῦδος | 8:44: ὑμεῖς ἐκ τοῦ πατρὸς τοῦ διαβόλου ἐστέ… ψεύστης ἐστὶν | — | EXCHANGE: the reproof of those who say they are Jews and are not, said to the adversaries in the land | Generable | read |
+| 33 | 3:17–18: τυφλός… κολλούριον ἐγχρῖσαι τοὺς ὀφθαλμούς σου ἵνα βλέπῃς | 9:6–7, 9:11, 9:39–41: ἐπέχρισεν… βλέπω… οἱ βλέποντες τυφλοὶ γένωνται | Mark 8:23 (spittle); Isa 6:10 | EMBODY: the eye-salve offered to Laodicea is clay on a blind man's eyes; the reproof follows | Synoptic-assisted | read |
+| 34 | 3:7–8, 3:20: ἀνοίγων καὶ οὐδεὶς κλείσει… θύραν ἠνεῳγμένην… ἕστηκα ἐπὶ τὴν θύραν | 10:1–9: Ἐγώ εἰμι ἡ θύρα | — | EMBODY: the opened door becomes the speaker; the instrument's door relations (J2.1a) | Generable | inst + read |
+| 35 | 3:20: ἐάν τις ἀκούσῃ τῆς φωνῆς μου | 10:3, 10:16, 10:27: τῆς φωνῆς μου ἀκούουσιν | — | KEEP; the string in the NT only at these places | Generable | read (exclusive) |
+| 36 | 7:17; 12:5: τὸ Ἀρνίον… ποιμανεῖ αὐτούς… ποιμαίνειν πάντα τὰ ἔθνη | 10:11–16: Ἐγώ εἰμι ὁ ποιμὴν ὁ καλός… μία ποίμνη, εἷς ποιμήν | Ezek 34:23, 37:24; Philo Agr. 51 (the Logos the shepherd) | EXCHANGE: the Lamb who shepherds becomes the shepherd who lays down his life for the sheep | Generable | read |
+| 37 | — | 10:22: τὰ ἐνκαίνια | 1 Macc 4:59 | the feast; a layer | Generable | read |
+
+**Residue.** Chapters 7 and 8 are the least reached in the Gospel (3 of 53 and 5 of 59): the disputes at the feast, who he is and where he is from. Their relations are with the Synoptics only as travel and crowd formulae; the residue here is John's own disputation. Reach: the derivation 31 of 195 verses; with the instrument, 65.
+
+### IV.5. John 11–12. Lazarus, the anointing, the palms, the voice.
+
+**Source configuration.** Rev 11:11–12 (the two witnesses, the breath of life, the great voice, "come up here"); 1:16 (the face as the sun); 7:9 (palms); 3:10 (kept from the hour); 10:3–4 (the thunders and the voice from heaven); 12:9–10 (the accuser cast out); 4:8 (the throne of Isaiah 6).
+
+**Instructions.** Make the two witnesses raised one man called out by a great voice (EMBODY), his face bound where the vision's shone (INVERT; ἡ ὄψις αὐτοῦ in the NT only Rev 1:16 and John 11:44). Give the crowd the multitude's palms (KEEP; φοῖνιξ the tree only Rev 7:9 and John 12:13). Have the promise to be kept from the hour asked and refused (INVERT; ἐκ τῆς ὥρας only Rev 3:10 and John 12:27). Let the voice the seer sealed be heard and taken for thunder (TURN). Cast out the ruler now (REALIZE). Say that Isaiah saw his glory (GLOSS).
+
+
+| # | Revelation | John | Thomas, layer, Synoptic | Move | Class | Standing |
+|---|---|---|---|---|---|---|
+| 38 | 11:11–12: πνεῦμα ζωῆς… εἰσῆλθεν ἐν αὐτοῖς, καὶ ἔστησαν… φωνῆς μεγάλης | 11:43–44: φωνῇ μεγάλῃ ἐκραύγασεν Λάζαρε, δεῦρο ἔξω | Ezek 37:12–14 | EMBODY: the two witnesses raised by a great voice become one man called out by a great voice | Generable | read |
+| 39 | 1:16: ἡ ὄψις αὐτοῦ ὡς ὁ ἥλιος | 11:44: ἡ ὄψις αὐτοῦ σουδαρίῳ περιεδέδετο | — | INVERT: the face shining as the sun becomes the face bound with a cloth; the string in the NT only at these two | Generable | read (exclusive) |
+| 40 | 18:13: μύρον | 12:3, 12:5: μύρου νάρδου πιστικῆς πολυτίμου… τριακοσίων δηναρίων | Mark 14:3, 5 (νάρδου πιστικῆς only these two; the three hundred denarii) | the anointing at Bethany | Synoptic-required | read |
+| 41 | 7:9: φοίνικες ἐν ταῖς χερσὶν αὐτῶν | 12:12–13: ἔλαβον τὰ βαΐα τῶν φοινίκων | Ps 117:25–26 (ὡσαννά; Mark 11:9 //) | KEEP: the crowd with palms before the throne and the Lamb meets the king; φοῖνιξ in the NT only here and Rev 7:9 | Synoptic-assisted | read |
+| 42 | 3:10: τηρήσω ἐκ τῆς ὥρας | 12:27: Πάτερ, σῶσόν με ἐκ τῆς ὥρας ταύτης; | Mark 14:35 (the hour pass) | INVERT: the promise to be kept from the hour is asked and refused; the string in the NT only at these two | Synoptic-assisted | read (exclusive) |
+| 43 | 10:3–4: ἐλάλησαν αἱ ἑπτὰ βρονταί… ἤκουσα φωνὴν ἐκ τοῦ οὐρανοῦ | 12:28–29: ἦλθεν οὖν φωνὴ ἐκ τοῦ οὐρανοῦ… βροντὴν γεγονέναι | — | TURN: the voice the seer heard and was told to seal is heard by a crowd, which takes it for thunder | Generable | read |
+| 44 | 12:9–10: ἐβλήθη… ὁ κατήγωρ | 12:31: ὁ ἄρχων τοῦ κόσμου τούτου ἐκβληθήσεται ἔξω | — | REALIZE: the casting out is now | Generable | read |
+| 45 | 4:8: Ἅγιος ἅγιος ἅγιος | 12:38–41: ταῦτα εἶπεν Ἠσαΐας ὅτι εἶδεν τὴν δόξαν αὐτοῦ | Isa 6:1–10 | GLOSS: the throne vision of Isaiah, which Revelation 4 keeps, said to be a sight of Jesus's glory | Generable | read |
+
+**Residue.** Lazarus is reached at the call and the coming out only (2 of 57 verses in 11 by the derivation). The anointing carries the nard (νάρδου πιστικῆς, only John 12:3 and Mark 14:3) and the three hundred denarii (12:5; Mark 14:5): Synoptic-required. These are among the details the dependence case has long cited (Barrett; Neirynck; North 2020). Reach: the derivation 14 of 107 verses; with the instrument, 26.
+
+### IV.6. John 13–17. The supper, the washing, the Paraclete, the vine, the prayer.
+
+**Source configuration.** Rev 3:20 and 19:9 (the supper behind the door; the wedding supper); 1:13 (girded); 7:14, 22:14 (robes washed); 2:17, 2:28 ("and I will give him"); 22:7–20 ("I come"); 21:2, 16 (the city); the refrain of the seven letters ("what the Spirit says to the assemblies"); 14:18–19 (the vine of the earth); 12:2, 5 (the woman in labour); 3:10, 3:21 (kept; seated with me).
+
+**Instructions.** Hold the supper promised behind the door (EMBODY). Gird the figure of glory as a slave (INVERT) and let the master wash the disciples (EXCHANGE). Give the conqueror's gift to the betrayer (EXCHANGE; καὶ δώσω αὐτῷ only Rev 2:17, 2:28 and John 13:26). Make the coming a return to them, and the city the Father's house (REALIZE, EMBODY). Make the Spirit that speaks to the assemblies the Paraclete who will speak and tell what is to come (EXCHANGE). Set the true vine against the vine of the earth (INVERT). Liken the disciples' grief to the woman in labour (LIKEN). Turn the speaker's promises into his prayer (KEEP).
+
+
+| # | Revelation | John | Thomas, layer, Synoptic | Move | Class | Standing |
+|---|---|---|---|---|---|---|
+| 46 | 3:20; 19:9: δειπνήσω μετ’ αὐτοῦ | 13:2–4: δείπνου γινομένου | Mark 14:17 // | EMBODY: the supper promised behind the door is held | Synoptic analogue | read |
+| 47 | 1:13: περιεζωσμένον… ζώνην χρυσᾶν | 13:4–5: λαβὼν λέντιον διέζωσεν ἑαυτόν | Luke 12:37 (he will gird himself and serve) | INVERT: the girding of the figure in glory becomes the girding of a slave | Synoptic-assisted | read |
+| 48 | 7:14; 22:14: ἔπλυναν τὰς στολὰς αὐτῶν | 13:8–10: ὁ λελουμένος οὐκ ἔχει χρείαν… νίψασθαι | — | EXCHANGE: the washing done by the faithful in the Lamb's blood is done by the master to the disciples | Generable | read |
+| 49 | 2:17, 2:28: δώσω αὐτῷ τοῦ μάννα… καὶ δώσω αὐτῷ τὸν ἀστέρα | 13:26–27: βάψω τὸ ψωμίον καὶ δώσω αὐτῷ… εἰσῆλθεν εἰς ἐκεῖνον ὁ Σατανᾶς | Mark 14:20 (dipping in the dish) | EXCHANGE: the gift to the one who conquers is given to the betrayer; καὶ δώσω αὐτῷ in the NT only here and Rev 2:17, 2:28 | Synoptic-assisted | read |
+| 50 | 22:7, 22:12, 22:20: ἔρχομαι ταχύ | 14:2–3, 14:18, 14:28: πάλιν ἔρχομαι καὶ παραλήμψομαι ὑμᾶς | Thomas 38, 59 | REALIZE: the coming is a return to them | Generable | read |
+| 51 | 21:2, 21:16: ἡ πόλις… τετράγωνος | 14:2: ἐν τῇ οἰκίᾳ τοῦ Πατρός μου μοναὶ πολλαί | — | EMBODY: the city of the end becomes the Father's house with rooms | Generable | read |
+| 52 | 2:7 (and all seven): Ὁ ἔχων οὖς ἀκουσάτω τί τὸ Πνεῦμα λέγει | 14:26; 16:13: τὸ Πνεῦμα τῆς ἀληθείας… ὅσα ἀκούσει λαλήσει, καὶ τὰ ἐρχόμενα ἀναγγελεῖ | Rev 1:1, 1:19 (ἃ δεῖ γενέσθαι) | EXCHANGE: the Spirit that speaks to the assemblies in the book becomes the Paraclete promised; Philo Mos. 2.134 (the paraclete Son) | Generable | read |
+| 53 | 14:18–19: τὴν ἄμπελον τῆς γῆς… ἔβαλεν εἰς τὴν ληνόν | 15:1–6: Ἐγώ εἰμι ἡ ἄμπελος ἡ ἀληθινή… εἰς τὸ πῦρ βάλλουσιν | Ezek 15:4–6; Ps 79 | INVERT: the vine of the earth cast into the winepress against the true vine whose fruitless branches are cast into fire | Generable | read |
+| 54 | 12:2, 12:5: ὠδίνουσα καὶ βασανιζομένη τεκεῖν | 16:20–22: ἡ γυνὴ ὅταν τίκτῃ λύπην ἔχει… ὅτι ἦλθεν ἡ ὥρα αὐτῆς | Isa 26:17, 66:7 | LIKEN: the woman in labour of Rev 12 becomes a likeness of the disciples' grief; ὅτι ἦλθεν ἡ (Rev 6:17; 14:7, 15) | Generable | read |
+| 55 | 3:10: τηρήσω ἐκ τῆς ὥρας τοῦ πειρασμοῦ | 17:11–15: ἵνα τηρήσῃς αὐτοὺς ἐκ τοῦ πονηροῦ | — | KEEP, the speaker's promise turned into his prayer | Generable | read |
+| 56 | 3:21: ἐκάθισα μετὰ τοῦ Πατρός μου ἐν τῷ θρόνῳ | 17:5, 17:24: δόξασόν με… παρὰ σεαυτῷ… ἵνα… ὦσιν μετ’ ἐμοῦ | — | KEEP: the conqueror seated with the speaker as he with the Father, as a prayer | Generable | read |
+
+**Residue.** The discourses are reached at their figures, not their argument: 31 of 155 verses by the derivation. Love, the commandment, the world's hatred and the unity of the prayer are residue. Reach: the derivation 31 of 155 verses; with the instrument, 61.
+
+### IV.7. John 18–19. The trial and the cross.
+
+**Source configuration.** Rev 1:5, 3:14 (the faithful witness); 19:11–16 (the rider: diadems, a robe dipped in blood, a name written, King of kings); 1:7 (the pierced seen); 5:6, 9 (the Lamb slain); 10:7, 16:17, 21:6 (it is finished; it is done).
+
+**Instructions.** Make the faithful witness the reason he was born (KEEP). Give the rider's written title to the adversary to write over him (EXCHANGE), and his diadems and bloodied robe as thorns and purple in mockery (INVERT). Stage the piercing and the seeing (HAPPEN; ἐξεκέντησαν with Rev 1:7, against Swete's Zechariah). Let the slain Lamb die at the hour of the Passover lambs (HAPPEN). Say the completion of the sevens from the cross (KEEP).
+
+
+| # | Revelation | John | Thomas, layer, Synoptic | Move | Class | Standing |
+|---|---|---|---|---|---|---|
+| 57 | 1:5; 3:14: ὁ μάρτυς ὁ πιστός | 18:37: ἵνα μαρτυρήσω τῇ ἀληθείᾳ | 1 Tim 6:13 | KEEP: the faithful witness as the reason for birth | Generable | read |
+| 58 | 19:16; 17:14: Βασιλεὺς βασιλέων | 18:33–39; 19:19: ὁ βασιλεὺς τῶν Ἰουδαίων | Mark 15:2 // | EXCHANGE: the name written on the rider's thigh becomes a title written by the adversary over the cross | Synoptic-assisted | read |
+| 59 | 19:12–13: ἐπὶ τὴν κεφαλὴν αὐτοῦ διαδήματα πολλά… περιβεβλημένος ἱμάτιον βεβαμμένον αἵματι | 19:2–5: πλέξαντες στέφανον ἐξ ἀκανθῶν… ἱμάτιον πορφυροῦν | Mark 15:17 // | INVERT: diadems and a robe dipped in blood become thorns and a purple robe in mockery | Synoptic-assisted | read |
+| 60 | 1:7: ὄψεται αὐτὸν… οἵτινες αὐτὸν ἐξεκέντησαν | 19:34–37: Ὄψονται εἰς ὃν ἐξεκέντησαν | Zech 12:10 (not Swete's Greek; J2.3) | HAPPEN: the seeing of the pierced is staged at the cross, and the piercing done | Generable | read |
+| 61 | 5:6, 5:9: ἐσφαγμένον | 19:14, 19:36: ὀστοῦν οὐ συντριβήσεται… ἦν παρασκευὴ τοῦ πάσχα | Exod 12:46; Ps 33:21 | HAPPEN: the slain Lamb dies at the hour of the Passover lambs | Generable | read |
+| 62 | 10:7; 16:17; 21:6: ἐτελέσθη τὸ μυστήριον… Γέγονεν… Γέγοναν | 19:28–30: Τετέλεσται | — | KEEP: the completion said at the end of the sevens is said from the cross | Generable | read |
+| 63 | — | 18:10–27: Malchus's ear (ὠτάριον); the courtyard; Peter warming himself (θερμαινόμενος), the trial set between his denials; the cock | Mark 14:47–72 // (θερμαίνω of Peter only Mark 14:54, 67 and John 18:18, 25, framing the trial in both) | the arrest and denials, with Mark's intercalation | Synoptic-required | read |
+| 64 | — | 19:23–24: διεμερίσαντο τὰ ἱμάτιά μου | Ps 21:19; Mark 15:24 // | the garments divided; a layer, cited as scripture | Synoptic analogue | read |
+
+**Residue.** The arrest and the denials: Synoptic-required. John, like Mark, sets the trial between Peter's denials and marks both seams with Peter warming himself (θερμαινόμενος, in the NT only Mark 14:54, 67 and John 18:18, 25): a compositional device shared, not only a story. The trial's furniture (the praetorium, Pilate's questions, Barabbas) shares its strings with the Synoptics; the titles are generated, the scenes are Synoptic-assisted. Reach: the derivation 40 of 82 verses; with the instrument, 46.
+
+### IV.8. John 20. The doors, the breath, the keys, Thomas, the first ending.
+
+**Source configuration.** Rev 3:8, 3:20, 4:1 (the door opened, knocked at); 1:13, 17–18 (in the midst; fear not; the keys); 11:11 (the breath of life entering); 3:4–5 (in white); 5:6 (standing as slain); 4:11 ("our Lord and God"); 22:7–10, 18–19 (this book). Thomas: prologue, 5, 13, 17, 91.
+
+**Instructions.** Shut the doors and have him stand in the midst (TURN; the instrument's door relations). Make "fear not" peace to the afraid (EXCHANGE). Breathe the breath of life into the disciples (EMBODY). Hand over the keys as remitting and holding (EXCHANGE). Make the Lamb standing as slain the risen one showing hands and side, and offer the hand what Thomas said no hand had touched (EMBODY∘REVERSE). Put the throne room's worship in Thomas's mouth, in the singular (REVERSE). Close the book of the signs with Revelation's "this book", its curse turned to selection (I.4).
+
+
+| # | Revelation | John | Thomas, layer, Synoptic | Move | Class | Standing |
+|---|---|---|---|---|---|---|
+| 65 | 3:8, 3:20; 4:1: θύραν ἠνεῳγμένην… ἕστηκα ἐπὶ τὴν θύραν | 20:19, 20:26: τῶν θυρῶν κεκλεισμένων… ἦλθεν ὁ Ἰησοῦς καὶ ἔστη εἰς τὸ μέσον | — | TURN: the door that is opened and knocked at; the doors shut, and he stands in the midst (J2.1a; Rev 1:13 ἐν μέσῳ) | Generable | inst + read |
+| 66 | 1:17: Μὴ φοβοῦ | 20:19, 20:21, 20:26: Εἰρήνη ὑμῖν… διὰ τὸν φόβον | — | EXCHANGE: the vision's ‘fear not’ becomes peace to those afraid; διὰ τὸν φόβον (Rev 18:10, 15) | Generable | read |
+| 67 | 11:11: πνεῦμα ζωῆς ἐκ τοῦ Θεοῦ εἰσῆλθεν ἐν αὐτοῖς | 20:22: ἐνεφύσησεν καὶ λέγει αὐτοῖς Λάβετε Πνεῦμα Ἅγιον | Gen 2:7 (ἐνεφύσησεν εἰς τὸ πρόσωπον); Ezek 37:9 | EMBODY: the breath of life that enters the witnesses is breathed by Jesus into the disciples | Generable | read |
+| 68 | 1:18; 3:7: ἔχω τὰς κλεῖς τοῦ θανάτου… ὁ ἔχων τὴν κλεῖν Δαυείδ | 20:23: ἄν τινων ἀφῆτε… ἄν τινων κρατῆτε κεκράτηνται | Matt 16:19, 18:18 (bind and loose) | EXCHANGE: the speaker's keys handed to the disciples as remitting and holding | Synoptic-assisted | read |
+| 69 | 3:4–5: περιπατήσουσιν μετ’ ἐμοῦ ἐν λευκοῖς | 20:12: δύο ἀγγέλους ἐν λευκοῖς | Mark 16:5 (a young man in white) | KEEP | Synoptic-assisted | read |
+| 70 | 5:6: Ἀρνίον ἑστηκὸς ὡς ἐσφαγμένον | 20:20, 20:25–27: ἔδειξεν τὰς χεῖρας καὶ τὴν πλευράν… βάλε τὴν χεῖρά σου | Thomas 17 (what no hand has touched); Luke 24:39–40 | EMBODY∘REVERSE: the Lamb standing as slain is the risen one showing the wounds; Thomas's untouched is offered to the hand | Synoptic-assisted | read; T1 released |
+| 71 | 1:17; 4:11: ὁ πρῶτος καὶ ὁ ἔσχατος… Ἄξιος εἶ, ὁ Κύριος καὶ ὁ Θεὸς ἡμῶν | 20:28: Ὁ Κύριός μου καὶ ὁ Θεός μου | Thomas 13 (my mouth cannot say whom you are like) | REVERSE: the mouth that cannot say says the worship of the throne room in the singular | Generable | read; T1 released |
+| 72 | 1:3; 22:7–10, 22:18–19: τοὺς λόγους τῆς προφητείας τοῦ βιβλίου τούτου | 20:30–31: ἃ οὐκ ἔστιν γεγραμμένα ἐν τῷ βιβλίῳ τούτῳ· ταῦτα δὲ γέγραπται ἵνα πιστεύητε | Thomas prologue | the first ending: KEEP ‘this book’ (with a dative, in the NT only here and in Revelation's close), TURN the curse on adding and taking away into a selection | Generable | read (exclusive) |
+
+**Residue.** Mary at the tomb (20:1–18) is reached at the angels in white only. The J4.1 complex is read in VI.4. Reach: the derivation 12 of 31 verses; with the instrument, 13.
+
+### IV.9. John 21. The handing on, the second ending.
+
+**Source configuration.** Rev 19:17 ("Come, gather to the great supper"); 7:17 and 5:6 (the Lamb who shepherds); 1:1 (signified); 2:25 (hold fast until I come); 1:2, 1:19, 22:8 (the witness, "write", "I John who heard and saw").
+
+**Instructions.** Turn the summons to the supper of flesh into the summons to breakfast (INVERT; Δεῦτε at Rev 19:17 and John 21:12). Give Peter the Lamb's shepherding, and let the lambs be his (EXCHANGE; ἀρνίον outside Revelation only at John 21:15). Signify a death with Revelation's first verb (KEEP). Set the saying about remaining until he comes right (the marked correction, J3). Give the seer's self-attestation to the community to make (I.4).
+
+
+| # | Revelation | John | Thomas, layer, Synoptic | Move | Class | Standing |
+|---|---|---|---|---|---|---|
+| 73 | 19:17: Δεῦτε συνάχθητε εἰς τὸ δεῖπνον τὸ μέγα | 21:12: Δεῦτε ἀριστήσατε | — | INVERT: the angel's summons to the great supper of flesh becomes the summons to breakfast | Generable | read |
+| 74 | — | 21:1–11: the catch of fish, 153 | Luke 5:1–11 | the catch | Synoptic-assisted | read |
+| 75 | 7:17; 5:6: τὸ Ἀρνίον… ποιμανεῖ αὐτούς | 21:15–17: Βόσκε τὰ ἀρνία μου… Ποίμαινε τὰ προβάτιά μου | — | EXCHANGE: the Lamb who shepherds becomes Peter shepherding the lambs; ἀρνίον outside Revelation in the NT only here | Generable | read |
+| 76 | 1:1: ἐσήμανεν | 21:19: σημαίνων ποίῳ θανάτῳ | — | KEEP: the verb of Revelation's first verse, used of signifying a death (also 12:33, 18:32) | Generable | read |
+| 77 | 2:25: κρατήσατε ἄχρι οὗ ἂν ἥξω | 21:22–23: ἐὰν αὐτὸν θέλω μένειν ἕως ἔρχομαι | Mark 9:1 // (the object, J3) | the marked correction; the replacement read by one reader, not by the second | Synoptic-assisted | read; second reader did not find it |
+| 78 | 1:2, 1:19; 22:8: ὃς ἐμαρτύρησεν… Γράψον… Κἀγὼ Ἰωάνης ὁ ἀκούων καὶ βλέπων | 21:24–25: Οὗτός ἐστιν ὁ μαθητὴς ὁ μαρτυρῶν… καὶ ὁ γράψας ταῦτα, καὶ οἴδαμεν ὅτι ἀληθὴς αὐτοῦ ἡ μαρτυρία | — | the second ending: the seer's self-attestation becomes a witnessed attestation of the author-function, ‘we know’ | Generable | read |
+
+**Residue.** The catch of 153 is Synoptic-assisted (Luke 5:1–11). Reach: the derivation 20 of 25 verses; with the instrument, 21.
+
+## V. The Competing Histories
+
+V.1. **The histories.** Four, as sealed for J4.1 (`DESIGN-J41-AND-TYPING.sealed.md` §B), stated here for the Gospel whole.
+- **H1. Revelation, Thomas, John, the Synoptics.** John written from Revelation, answering Thomas, before the Synoptics (the author's working order of 5 December).
+- **H2. John after the Synoptics.** John generated from Revelation as its architecture, with the Synoptics (Mark at least, in written form) as its narrative source, which it knows and at places corrects. **The position this paper takes.**
+- **H3. John before Revelation.** Revelation takes up John's forms: the Logos, the Lamb, the water of life, the shepherd. This is the order most of the field assumes when it dates the Apocalypse to Domitian and places it at the edge of a Johannine school (Frey 1993); Weiss (1904) and Smalley (Revelation c. 70, the Gospel c. 80) reverse it.
+- **H4. A common pool.** John and Revelation draw independently on shared scripture, Philo and a community's idiom, and neither generates the other. Schüssler Fiorenza's seer, a prophet who knew Johannine traditions without belonging to the school (1977), is a form of this history.
+
+V.2. **The evidence, sorted by whether it has a direction.** A finding is directional only if it says which text presupposes the other. A shared reading, a high count or a typed reversal says the texts are related; it does not say which way.
+
+**Directional.**
+
+| Finding | Readers or test | Bears toward |
+|---|---|---|
+| The formulations John marks as already said (21:23; 20:29; 18:20) are held by the Synoptics, or by Thomas with the Synoptics; none by Revelation | J3: two readers agree on this. Reader 1 names Mark 9:1, Luke 24:39–41, Thomas prol. and Mark 4:11; reader 2 finds no strict holder for 21:23 and 20:29 and the Synoptics as nearest, and Thomas with the Synoptics for 18:20 | H2: John corrects formulations of a Synoptic shape. Against H1 at these loci. A correction presupposes what it corrects |
+| The temple saying stands as false witness in Mark 14:58, glossed in John 2:21 | J3 C5, both readers | John and Mark both correct it; direction between them open. Bears against John as the only corrector |
+| The replacements John puts in place of the corrected formulations are Revelation's (Rev 2:25 at 21:22; Rev 21:22 at 2:21; Rev 22:17 at 7:39) | Reader 1 only. Reader 2 finds Revelation only partially (C4 Rev 10:4; C5 Rev 21:22) and the Synoptics for three replacements (Matt 28:19; Luke 24:6–8; Mark 14:49) | **Not replicated.** Recorded as a reading, not a result |
+| The three Synoptic-required members (5:8; 12:3–5; 18:10–27) | this ledger, by the definition of III.3 | H2, or a Synoptic-shaped source in any history. Against H1 unless the Synoptics took these from John |
+
+| The lens flicker (#1217; I.2): the Gospel narrates how the revelation of Jesus Christ comes to speak through John, the relation Revelation gives without accounting for it; the seat's hinge is the voice behind the seer that is first (Rev 1:10–17; John 1:15, 30) | a reading of the seat; the author's argument since June (#1216, #1217, #832), entered here at 14:19 | **Revelation before John.** An account of how a relation came to be presupposes the relation; the reverse history must have Revelation state as given, unexplained, what the Gospel had explained. The marked corrections rest on the same restriction |
+
+**Symmetric: related, no direction.**
+- Corrected frames: Revelation is John's largest partner by excess after 1 John (RELn 203 against 121.0).
+- Q21: against Revelation, John moves the bearer to Jesus or his hearers (7 of 20) where against the Synoptics it keeps the bearer (13 of 20). H-Q21 holds at its sealed line (difference 0.25). John transforms relative to Revelation and copies relative to the Synoptics; that is a fact about the kind of relation, read either way.
+- T1 releases: John's Thomas scenes are typed REVERSE at 0.74 against a 0.40 baseline, by two readers agreeing on 17 of 19. A reversal reverses either way.
+- ἐξεκέντησαν shared by John 19:37 and Rev 1:7 against Swete's Zechariah; κόψονται shared by Rev 1:7 and Matt 24:30. The field explains the shared reading by a revised Greek of Zechariah of the kaige or Theodotionic type, and by a Christian testimonium (Barn. 7:9; Justin, *1 Apol.* 52.12, *Dial.* 14.8) (Brown, AB 29A, 938; Bynum 2012). Either explanation leaves it symmetric.
+- The lexical grains (PHR, CFG) put the Synoptics nearest; 301 of John's verses carry a rare string shared only with the Synoptics, 34 one shared only with Revelation.
+- Rev 7:17 holds in one verse what John distributes over three chapters. Compression and distribution read either way.
+- The name as such: one seat in both texts (J2.0). (The narrative of the supplanting is not symmetric; it is above.)
+- Philo's Logos divided between the two books (J2.4); the two dualisms, enacted and stated (J2.5).
+- APERTURE-01 and -02: the instrument does not see John's frame. That bears on the instrument, not on order.
+
+V.3. **What the construction itself adds.** The procedure generates John's architecture from Revelation: of the 78 rows, 53 are generable, and the generable rows cover every unit and both endings. It does not generate John's narrative particulars, and where those are reached at all they are Synoptic-assisted or required. Under H1 that division needs the Synoptics to have taken the particulars from John and left the architecture; under H2 it is what the history says; under H3 Revelation must have taken the architecture and left the particulars; under H4 the architecture is common stock, which does not explain the bearer-moves of Q21 or the exclusive strings (ἡ ὄψις αὐτοῦ; ἐκ τῆς ὥρας; καὶ δώσω αὐτῷ; τοὺς προσκυνοῦντας ἐν; τῆς φωνῆς μου; ἐν τῷ βιβλίῳ τούτῳ), each of which a reading places as an operation on Revelation's member.
+
+V.4. **Weighing, and the position.** The paper holds H2: **John was written after the Synoptics.** Lee Sharks, 13:43: "i agree that john after the synoptics is the more supported reading, and the paper should take that position."
+- **H1 (John first among the Gospels) is not supported.** The author held it as the working order of 5 December and released it at 13:22 ("i am not committted to john as first"). No directional finding favours it, and the J3 objects and the three required members tell against it at their loci. It is not excluded: a history in which the Synoptics took the particulars from John and John's corrections answer a pre-Synoptic oral form would realize the same evidence, and nothing here rules that out.
+- **H2 fits best, and is taken.** It explains the architecture (from Revelation), the particulars (from the Synoptics), the corrections (of Synoptic formulations), and the four required members, three of which are the details the dependence case has long cited: the nard, the three hundred denarii, and Mark's intercalation of Peter's denials around the trial, marked in both by θερμαινόμενος.
+- **What the position takes from the field, and what it challenges.** It takes the dependence turn's order (North; Goodacre; *John's Transformation of Mark*). It challenges the independence case at its premise: Dodd's independent tradition and Anderson's bi-optic John were inferred from the mass of material John does not share with the Synoptics, and the construction derives that material's architecture from Revelation (0.3).
+- **H3** is the reverse reading the programme holds against itself, and the flicker argues against it. The Gospel's opening narrates how the speech of Revelation came to pass through John: the one behind who is first, unknown and then speaking, the witness decreasing. An explanation of a relation presupposes the relation; for H3, Revelation would state as an unexplained given what the Gospel had explained. That is the directional argument between these two books. It stands as a reading of the seat, as the J3 objects do; it has not been put to a sealed test, and one is owed (V.5).
+- **H4** fails to explain the exclusive strings and the bearer-moves as well as H2 does; it is not refuted.
+
+V.5. **What would decide more.** For the flicker: a sealed list of the Gospel's accounts of relations Revelation gives unexplained (the speaker behind the witness; the unknown name; the voice taken for thunder, 12:29; the Spirit that speaks to the assemblies made the Paraclete who will speak), each read for whether the Gospel's narrative presupposes Revelation's configuration or the reverse, by a reader not told the hypothesis. A sealed test of the replacement column with a third reader; the directional test the methods paper names (a correction whose object is worded as in one extant text beyond what a staged position needs, *The Unwarranted Arrow* §16.3); the ledger extended over the 622 verses not yet derived, with each Synoptic-shared string classed under III.3.
+
+## VI. Results and Residue
+
+VI.1. **The map and the derivation, kept apart** (#1812 M.1).
+
+| | Verses of 879 | Share | What it is |
+|---|---|---|---|
+| The derivation: 78 rows with moves | 257 | 29.2% | **the figure of record** |
+| The frame instrument, John–Revelation (RELn-type rule) | 167 | 19.0% | map |
+| The two together | 378 | 43.0% | map |
+
+By class, the derivation reaches: Generable 143 verses; Synoptic analogue 25; Synoptic-assisted 63; Synoptic-required 29 (a verse can be reached by rows of more than one class). By chapter, the derivation reaches most of 21 (20 of 25), 2 (17 of 25), 18 (25 of 40) and 1 (25 of 51), and least of 11 (2 of 57), 3 (2 of 36), 7 (3 of 53) and 8 (5 of 59).
+
+VI.2. **The generation ledger.**
+
+| Class | Rows | Where |
+|---|---|---|
+| Generable | 53 | every unit; both endings |
+| Synoptic analogue | 5 | 1:19–28; 4:35–38; 6:66–71; 13:2–4; 19:23–24 |
+| Synoptic-assisted | 17 | the temple (2:14–21); the feeding and the sea (6); the blind man's clay (9); the palms and the hour (12); the girding and the morsel (13); the title and the mockery (18–19); the keys, the white, the wounds (20); the catch and "until I come" (21) |
+| Synoptic-required | 3 | 5:8; 12:3–5; 18:10–27 |
+
+VI.3. **The tests run this round.**
+- **Q21** (second reader, blind). Class (a) 7 of 20 against Revelation, 2 of 20 against the Synoptics. H-Q21 holds at its line (0.25).
+- **T1** (second reader, blind). Agreement 17 of 19 with the first reader; REVERSE 0.74 against 0.40. Released. Caution: four seat lines in the packet were misprinted; the reader typed from the named logion.
+- **J3** (second reader, blind). H1 and H2 of the J3 design fail for this reader as for the first. The objects agree (Synoptics; Thomas with the Synoptics). The replacement column does not replicate.
+- **APERTURE-02** (sealed). Calibrates on Revelation (12th of 231); John's 1–21 at 73rd of 210. The hypothesis for John fails.
+- **J4.1** (first reader, sealed rule). Undecided; see VI.4.
+
+The readers are fresh instances of the same model family as the first reader; that is disclosed with each result.
+
+VI.4. **The John 20 complex (J4.1).** By the sealed rule, each member to one of four histories (John corrects Thomas with Revelation's apparatus; Thomas internalizes John; both draw on Revelation; John stages a position):
+- sayings written → signs written (20:30–31), and not tasting death → life in his name: history 1 (two members held together, with Revelation's "this book");
+- Thomas 17's untouched → "put your hand" (20:27): history 1;
+- Thomas 13 → "my Lord and my God" (20:28): history 2, since Thomas's is the fuller form of the inability and John's the fuller form of the confession, and the rule gives a tie to the reverse;
+- the wounds against the Lamb standing as slain, and the doors: history 3;
+- interpretation → believing (20:31): history 4, a single generic match.
+
+Three members to history 1, one to 2, two to 3, one to 4. **Undecided under the sealed rule** (no history takes a majority); history 1 is the plurality. One reader, who holds the hypothesis.
+
+VI.5. **Residue.** Left unexplained, with no source supposed (#1812 XIV):
+- John's disputation: chapters 7–8 and the argument of 5:30–47, reached at their figures only.
+- Nicodemus (3:1–13) and the Samaritan woman's dialogue beyond the gift and the spring.
+- Lazarus's narrative (11:1–42): the sisters, the delay, the weeping.
+- The love commandment and the world's hatred (13:34–35; 15:12–25).
+- The narrative particulars that are Synoptic-shared: places, feasts as dates, travel, named minor actors.
+- Of the 622 verses not derived, 301 carry a Synoptic-shared rare string (many travel and crowd formulae, which are analogues by definition); they are unclassed until read.
+
+VI.6. **What failed.**
+- APERTURE-01 and APERTURE-02 for John.
+- The replacement column of J3 under a second reader.
+- H1 and H2 of the J3 design, for both readers.
+- J4.1 is undecided.
+
+## Attachments
+
+- `JOHN-WORKING.md` v0.9: the working file (J0–J5).
+- `readers/READERS-RESULTS.md`: the three second readings scored.
+- `readers/Q21-READER-2-ANSWERS.md`, `T1-READER-2-ANSWERS.md`, `J3-READER-2-ANSWERS.md`: the readers' answers.
+- `SEAL-BLIND-READERS.md` (sha256 d662438a…); `SEAL-APERTURE-02.md` (e1b12929…); `DESIGN-J41-AND-TYPING.sealed.md` (9c7aa3b6…); `DESIGN-CORRECTIONS.sealed.md` (a213780b…).
+- `construction/rows.py`, `construction/gen.py`, `construction/reach.json`: the rows as data and the reach computation; `construction/synshared.py` and `synshared.json`: the Synoptic- and Revelation-only strings.
+- `../ledger/configs/rel02-named.json`: the frame layer; `/tmp`-derived `johnre.json` copied as `construction/johnre.json`.
+
+## Works cited
+
+Ancient texts are read in the archive's seats (Nestle 1904; Swete; Cohn–Wendland's Philo; the ETCBC scrolls; NHC II,2) unless noted. Eusebius, *Historia ecclesiastica* 7.25, read in the Greek and the NPNF translation at the Bibliothek der Kirchenväter (bkv.unifr.ch). Modern works marked † are cited by their published thesis, contents and reviews, not read in full here: they are paywalled, and paywalled work is declared, not pursued. Méndez (2020) is open access and was consulted.
+
+- Anderson, Paul N. *The Fourth Gospel and the Quest for Jesus.* London: T&T Clark, 2006. †
+- Bauckham, Richard. *Jesus and the Eyewitnesses.* Grand Rapids: Eerdmans, 2006. †
+- Barrett, C. K. "John and the Synoptic Gospels." *ExpTim* 85 (1974); quoted from Smith 1980. †
+- Becker, Eve-Marie, Helen K. Bond and Catrin H. Williams, eds. *John's Transformation of Mark.* London: T&T Clark, 2021 (with Attridge, Zumstein, Keith, Williams, Goodacre, Becker, Bond). †
+- Borgen, Peder. *Bread from Heaven: An Exegetical Study of the Concept of Manna in the Gospel of John and the Writings of Philo.* NovTSup 10. Leiden: Brill, 1965. †
+- Brown, Raymond E. "The Qumran Scrolls and the Johannine Gospel and Epistles." *CBQ* 17 (1955). †
+- Brown, Raymond E. *The Gospel according to John (XIII–XXI).* AB 29A. Garden City: Doubleday, 1970. †
+- Bultmann, Rudolf. *Das Evangelium des Johannes.* KEK. Göttingen: Vandenhoeck & Ruprecht, 1941. †
+- Bynum, Wm. Randolph. *The Fourth Gospel and the Scriptures: Illuminating the Form and Meaning of Scriptural Citation in John 19:37.* NovTSup. Leiden: Brill, 2012. †
+- Charlesworth, James H., ed. *John and Qumran.* London: Chapman, 1972. †
+- DeConick, April D. *Voices of the Mystics: Early Christian Discourse in the Gospels of John and Thomas and Other Ancient Christian Literature.* London: T&T Clark, 2001. †
+- Dodd, C. H. *The Interpretation of the Fourth Gospel.* Cambridge: CUP, 1953. †
+- Dodd, C. H. *Historical Tradition in the Fourth Gospel.* Cambridge: CUP, 1963. †
+- Dunderberg, Ismo. *The Beloved Disciple in Conflict? Revisiting the Gospels of John and Thomas.* Oxford: OUP, 2006. †
+- Frey, Jörg. "Erwägungen zum Verhältnis der Johannesapokalypse zu den übrigen Schriften im Corpus Johanneum." In Martin Hengel, *Die johanneische Frage*, WUNT 67, 326–429. Tübingen: Mohr Siebeck, 1993. †
+- Frey, Jörg. "Licht aus den Höhlen? Der 'johanneische Dualismus' und die Texte von Qumran." In *Kontexte des Johannesevangeliums*, ed. J. Frey and U. Schnelle, WUNT 175. Tübingen: Mohr Siebeck, 2004. †
+- Gardner-Smith, P. *Saint John and the Synoptic Gospels.* Cambridge: CUP, 1938. †
+- Goodacre, Mark. *Thomas and the Gospels.* Grand Rapids: Eerdmans, 2012. †
+- Goodacre, Mark. "Parallel Traditions or Parallel Gospels? John's Gospel as a Re-imagining of Mark." In *John's Transformation of Mark*, 77–90. †
+- Köstenberger, Andreas J. "Theological Affinities between the Fourth Gospel and the Book of Revelation." *Perichoresis* 22.2 (2024): 46–67 (for Weiss and the eschatology debate). †
+- Martyn, J. Louis. *History and Theology in the Fourth Gospel.* New York: Harper & Row, 1968; 2nd ed. 1979. †
+- Méndez, Hugo. "Did the Johannine Community Exist?" *JSNT* 42.3 (2020): 350–374. Open access.
+- Neirynck, Frans. "John and the Synoptics." In *L'Évangile de Jean*, ed. M. de Jonge, BETL 44, 73–106. Leuven, 1977. †
+- North, Wendy E. S. *What John Knew and What John Wrote: A Study in John and the Synoptics.* Lanham: Lexington/Fortress Academic, 2020. †
+- Pagels, Elaine. *Beyond Belief: The Secret Gospel of Thomas.* New York: Random House, 2003. †
+- Riley, Gregory J. *Resurrection Reconsidered: Thomas and John in Controversy.* Minneapolis: Fortress, 1995. †
+- Schüssler Fiorenza, Elisabeth. "The Quest for the Johannine School: The Apocalypse and the Fourth Gospel." *NTS* 23 (1977): 402–427; repr. in *The Book of Revelation: Justice and Judgment* (Philadelphia: Fortress, 1985). †
+- Skinner, Christopher W. *John and Thomas: Gospels in Conflict?* Eugene: Pickwick, 2009. †
+- Smalley, Stephen S. *Thunder and Love: John's Revelation and John's Community.* Milton Keynes: Nelson Word, 1994; and *The Revelation to John* (London: SPCK, 2005). †
+- Smith, D. Moody. "John and the Synoptics: Some Dimensions of the Problem." *NTS* 26 (1980): 425–444. †
+- Weiss, Johannes. *Die Offenbarung des Johannes.* FRLANT 3. Göttingen: Vandenhoeck & Ruprecht, 1904. †
+
+In the archive: #1812 (How to Write Matthew from Revelation); #1813 (the relations hologram); #1217 (the lens flicker); #1823 (Galatians); #1830 (What If the Synoptic Problem Is Completely Made Up?); *The Unwarranted Arrow* (Talos Morrow, v1.0 candidate).
