@@ -70,9 +70,11 @@ Working file, not a deposit. Opened 6 December 2026; v0.2 and v0.3 the same day.
 
 **Symmetric: a relation without a direction.** Corrected frames (Revelation John's largest partner by excess after 1 John); Q21 (holds at its line: John moves the bearer against Revelation and keeps it against the Synoptics); T1 (released: John's Thomas scenes are reversals); ἐξεκέντησαν shared against Swete; the lexical grains (the Synoptics nearest; 301 John verses carry a rare string shared only with them, 34 only with Revelation); Rev 7:17's compression; the name; Philo divided; the two dualisms; APERTURE-01 and -02 (the instrument does not see John's frame).
 
+**The position, 13:43.** Lee Sharks: "i agree that john after the synoptics is the more supported reading, and the paper should take that position." The paper (v0.2) takes it: John after the Synoptics, Mark at least in written form, with Revelation as the source of its architecture. The field is brought in at the same time (the paper's §0 and works cited).
+
 **The four histories, weighed (the paper, V).**
 - John first among the Gospels (Revelation, Thomas, John, the Synoptics): **not supported**; not excluded.
-- John from Revelation as architecture, with a Synoptic-shaped narrative tradition it knows and corrects: **fits best at present.**
+- John after the Synoptics, from Revelation as architecture, with the Synoptics as narrative source it knows and corrects: **taken (13:43).**
 - John before Revelation: no finding here is directional between John and Revelation alone. Their order rests on the programme's prior and on the transformations reading as operations on Revelation's members.
 - A common pool: explains the exclusive strings and the bearer-moves less well; not refuted.
 

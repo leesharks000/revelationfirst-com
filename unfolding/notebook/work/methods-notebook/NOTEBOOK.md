@@ -455,3 +455,10 @@ The bearing of the methods results on it: production and custody are separable c
 - **Tests.** Q21 holds at its line (0.35 against 0.10). T1 releases (17 of 19; REVERSE 0.74 against 0.40). J3's second reader agrees on the objects (Synoptics; Thomas with the Synoptics) and does not replicate the replacement column. APERTURE-02 calibrates on Revelation (12/231) and fails for John (73/210). J4.1 undecided (plurality history 1). `john/readers/READERS-RESULTS.md`.
 - **Construction.** `john/THE-JOHANNINE-APERTURE-v0.1-draft.md`: parts I–VI on #1812's model; 78 rows (53 generable, 5 analogue, 17 assisted, 3 required); derivation 256 of 879 verses (29.1%), map 377 (42.9%). Data in `john/construction/`.
 - **Direction.** J0.2 sorted: only directional findings bear on order. John first not supported; John from Revelation's architecture with a Synoptic-shaped narrative tradition fits best at present; John–Revelation order not decided by any finding here.
+
+## 6 December, 13:43: John after the Synoptics; the field
+
+- Lee Sharks, 13:43: "i agree that john after the synoptics is the more supported reading, and the paper should take that position. we also need a field orienting and citational pass. not just decoration - we write with the citations, being the field into conversation and embed the challenge".
+- `john/THE-JOHANNINE-APERTURE-v0.2-draft.md` (v0.1 kept): §0 sets the three conversations (John and the Synoptics; John and Revelation; John and Thomas) and the challenge; the field written into I–V; works cited, paywalled works marked as cited by their published thesis. Position taken: John after the Synoptics.
+- The required members gain the three hundred denarii (12:5; Mark 14:5) and the intercalation of Peter's denials marked by θερμαινόμενος (Mark 14:54, 67; John 18:18, 25). Derivation 257 of 879 (29.2%); map 378 (43.0%).
+- Dionysius (Eusebius, HE 7.25) checked in the Greek: 7.25.7, 9, 10, 14, 25–26.
