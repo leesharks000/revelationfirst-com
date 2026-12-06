@@ -1,0 +1,4640 @@
+{
+  "sources_sha": "7e8adb27262cf8c95358efb48d4c9475d552ca72",
+  "matthew_sha": "4745674bd63bf0bbec37b8b08f2c8f32b73266b4",
+  "sources": [
+    {
+      "id": "S1",
+      "ref": "1QS VI 4–6",
+      "mode": "rule",
+      "events": [
+        [
+          "a",
+          "sit",
+          "assembly",
+          "meal"
+        ],
+        [
+          "b",
+          "access",
+          "priest",
+          "bread"
+        ],
+        [
+          "c",
+          "bless",
+          "priest",
+          "bread"
+        ],
+        [
+          "d",
+          "bless",
+          "priest",
+          "wine"
+        ]
+      ],
+      "order": [],
+      "note": "hand first to bless bread and new wine; no separate order imposed on reach vs bless"
+    },
+    {
+      "id": "S2",
+      "ref": "1QSa II 11–22",
+      "mode": "rule",
+      "events": [
+        [
+          "a",
+          "sit",
+          "priest",
+          "meal"
+        ],
+        [
+          "b",
+          "sit",
+          "messiah",
+          "meal"
+        ],
+        [
+          "c",
+          "sit",
+          "assembly",
+          "meal"
+        ],
+        [
+          "d",
+          "bless",
+          "priest",
+          "bread"
+        ],
+        [
+          "e",
+          "bless",
+          "priest",
+          "wine"
+        ],
+        [
+          "f",
+          "access",
+          "priest",
+          "bread"
+        ],
+        [
+          "g",
+          "access",
+          "messiah",
+          "bread"
+        ]
+      ],
+      "order": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "b",
+          "c"
+        ],
+        [
+          "f",
+          "g"
+        ],
+        [
+          "d",
+          "g"
+        ]
+      ],
+      "note": "priest before messiah; ranked seating; restored portions, including hand"
+    },
+    {
+      "id": "S3",
+      "ref": "11Q19 XXI 4–10",
+      "mode": "rule",
+      "events": [
+        [
+          "a",
+          "drink",
+          "priests",
+          "wine"
+        ],
+        [
+          "b",
+          "drink",
+          "levites",
+          "wine"
+        ],
+        [
+          "c",
+          "drink",
+          "heads",
+          "wine"
+        ],
+        [
+          "d",
+          "drink",
+          "people",
+          "wine"
+        ],
+        [
+          "e",
+          "abstain",
+          "people",
+          "vine"
+        ]
+      ],
+      "order": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "b",
+          "c"
+        ],
+        [
+          "c",
+          "d"
+        ],
+        [
+          "e",
+          "d"
+        ]
+      ],
+      "note": "some restoration; rank and abstention"
+    },
+    {
+      "id": "S4",
+      "ref": "1QS V 24–VI 1",
+      "mode": "rule",
+      "events": [
+        [
+          "a",
+          "reprove",
+          "member",
+          "offender"
+        ],
+        [
+          "b",
+          "witness",
+          "witnesses",
+          "offender"
+        ],
+        [
+          "c",
+          "report",
+          "member",
+          "assembly"
+        ]
+      ],
+      "order": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "b",
+          "c"
+        ]
+      ],
+      "note": "coded from working paper's row; full scroll passage not independently reopened"
+    },
+    {
+      "id": "S5",
+      "ref": "CD XI 13–14",
+      "mode": "rule",
+      "events": [
+        [
+          "a",
+          "fall",
+          "animal",
+          "pit"
+        ],
+        [
+          "b",
+          "!rescue",
+          "person",
+          "animal"
+        ]
+      ],
+      "order": [
+        [
+          "a",
+          "b"
+        ]
+      ],
+      "note": "Sabbath prohibition"
+    },
+    {
+      "id": "S6",
+      "ref": "1QS I 9–10",
+      "mode": "rule",
+      "events": [
+        [
+          "a",
+          "love",
+          "member",
+          "in_group"
+        ],
+        [
+          "b",
+          "hate",
+          "member",
+          "out_group"
+        ]
+      ],
+      "order": [],
+      "note": "love sons of light, hate sons of darkness"
+    },
+    {
+      "id": "S7",
+      "ref": "1QS VI 8–9",
+      "mode": "rule",
+      "events": [
+        [
+          "a",
+          "sit",
+          "priests",
+          "assembly"
+        ],
+        [
+          "b",
+          "sit",
+          "elders",
+          "assembly"
+        ],
+        [
+          "c",
+          "sit",
+          "people",
+          "assembly"
+        ]
+      ],
+      "order": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "b",
+          "c"
+        ]
+      ],
+      "note": "ranked seating"
+    }
+  ],
+  "targets": [
+    {
+      "id": "T1",
+      "ref": "Mt 26:20–29",
+      "mode": "narrative+promise",
+      "events": [
+        [
+          "a",
+          "sit",
+          "jesus",
+          "meal"
+        ],
+        [
+          "b",
+          "sit",
+          "disciples",
+          "meal"
+        ],
+        [
+          "c",
+          "access",
+          "jesus",
+          "bread"
+        ],
+        [
+          "d",
+          "bless",
+          "jesus",
+          "bread"
+        ],
+        [
+          "e",
+          "break",
+          "jesus",
+          "bread"
+        ],
+        [
+          "f",
+          "give",
+          "jesus",
+          "bread"
+        ],
+        [
+          "g",
+          "thank",
+          "jesus",
+          "wine"
+        ],
+        [
+          "h",
+          "give",
+          "jesus",
+          "wine"
+        ],
+        [
+          "i",
+          "abstain",
+          "jesus",
+          "vine"
+        ],
+        [
+          "j",
+          "drink",
+          "jesus",
+          "wine"
+        ],
+        [
+          "k",
+          "drink",
+          "disciples",
+          "wine"
+        ]
+      ],
+      "order": [
+        [
+          "c",
+          "d"
+        ],
+        [
+          "d",
+          "e"
+        ],
+        [
+          "e",
+          "f"
+        ],
+        [
+          "g",
+          "h"
+        ],
+        [
+          "i",
+          "j"
+        ]
+      ],
+      "note": "Jesus and disciples recline together; no explicit rank; cup thanksgiving not same act as blessing; future communal drinking"
+    },
+    {
+      "id": "T2",
+      "ref": "Mt 14:19",
+      "mode": "narrative",
+      "events": [
+        [
+          "a",
+          "sit",
+          "crowd",
+          "meal"
+        ],
+        [
+          "b",
+          "access",
+          "jesus",
+          "bread"
+        ],
+        [
+          "c",
+          "bless",
+          "jesus",
+          "bread"
+        ],
+        [
+          "d",
+          "break",
+          "jesus",
+          "bread"
+        ],
+        [
+          "e",
+          "give",
+          "jesus",
+          "bread"
+        ],
+        [
+          "f",
+          "give",
+          "disciples",
+          "bread"
+        ]
+      ],
+      "order": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "b",
+          "c"
+        ],
+        [
+          "c",
+          "d"
+        ],
+        [
+          "d",
+          "e"
+        ],
+        [
+          "e",
+          "f"
+        ]
+      ],
+      "note": "feeding five thousand"
+    },
+    {
+      "id": "T3",
+      "ref": "Mt 15:36",
+      "mode": "narrative",
+      "events": [
+        [
+          "a",
+          "access",
+          "jesus",
+          "bread"
+        ],
+        [
+          "b",
+          "thank",
+          "jesus",
+          "bread"
+        ],
+        [
+          "c",
+          "break",
+          "jesus",
+          "bread"
+        ],
+        [
+          "d",
+          "give",
+          "jesus",
+          "bread"
+        ],
+        [
+          "e",
+          "give",
+          "disciples",
+          "bread"
+        ]
+      ],
+      "order": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "b",
+          "c"
+        ],
+        [
+          "c",
+          "d"
+        ],
+        [
+          "d",
+          "e"
+        ]
+      ],
+      "note": "feeding four thousand"
+    },
+    {
+      "id": "T4",
+      "ref": "Mt 18:15–17",
+      "mode": "rule",
+      "events": [
+        [
+          "a",
+          "reprove",
+          "member",
+          "offender"
+        ],
+        [
+          "b",
+          "witness",
+          "witnesses",
+          "offender"
+        ],
+        [
+          "c",
+          "report",
+          "member",
+          "assembly"
+        ]
+      ],
+      "order": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          "b",
+          "c"
+        ]
+      ],
+      "note": "conditional escalation"
+    },
+    {
+      "id": "T5",
+      "ref": "Mt 12:11",
+      "mode": "hypothetical",
+      "events": [
+        [
+          "a",
+          "fall",
+          "animal",
+          "pit"
+        ],
+        [
+          "b",
+          "rescue",
+          "person",
+          "animal"
+        ]
+      ],
+      "order": [
+        [
+          "a",
+          "b"
+        ]
+      ],
+      "note": "rhetorical question on Sabbath"
+    },
+    {
+      "id": "T6",
+      "ref": "Mt 5:43–44",
+      "mode": "rule",
+      "events": [
+        [
+          "a",
+          "love",
+          "member",
+          "in_group"
+        ],
+        [
+          "b",
+          "hate",
+          "member",
+          "out_group"
+        ],
+        [
+          "c",
+          "love",
+          "member",
+          "out_group"
+        ]
+      ],
+      "order": [],
+      "note": "a,b reported rule; c Jesus's replacement; not co-endorsed"
+    },
+    {
+      "id": "T7",
+      "ref": "Mt 23:6",
+      "mode": "rebuke",
+      "events": [
+        [
+          "a",
+          "prefer",
+          "scribes",
+          "first_seats"
+        ],
+        [
+          "b",
+          "sit",
+          "scribes",
+          "meal"
+        ],
+        [
+          "c",
+          "sit",
+          "scribes",
+          "assembly"
+        ]
+      ],
+      "order": [],
+      "note": "seating preference criticized; sitting inferred"
+    },
+    {
+      "id": "T8",
+      "ref": "Mt 20:21–26",
+      "mode": "request+refusal",
+      "events": [
+        [
+          "a",
+          "request",
+          "mother",
+          "rank"
+        ],
+        [
+          "b",
+          "sit",
+          "sons",
+          "kingdom"
+        ],
+        [
+          "c",
+          "!grant",
+          "jesus",
+          "rank"
+        ],
+        [
+          "d",
+          "serve",
+          "great",
+          "community"
+        ]
+      ],
+      "order": [],
+      "note": "sitting requested, not enacted"
+    },
+    {
+      "id": "T9",
+      "ref": "Mt 19:28",
+      "mode": "promise",
+      "events": [
+        [
+          "a",
+          "sit",
+          "son_of_man",
+          "throne"
+        ],
+        [
+          "b",
+          "sit",
+          "followers",
+          "thrones"
+        ],
+        [
+          "c",
+          "judge",
+          "followers",
+          "tribes"
+        ]
+      ],
+      "order": [],
+      "note": "when Son of Man sits, followers sit; no before relation asserted"
+    }
+  ],
+  "modes": {
+    "bag": [
+      {
+        "source": "S1",
+        "ranked": [
+          {
+            "target": "T2",
+            "score": 0.6123724356957946,
+            "align": [
+              {
+                "source": [
+                  "a",
+                  "sit",
+                  "assembly",
+                  "meal"
+                ],
+                "target": [
+                  "a",
+                  "sit",
+                  "crowd",
+                  "meal"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "b",
+                  "access",
+                  "priest",
+                  "bread"
+                ],
+                "target": [
+                  "b",
+                  "access",
+                  "jesus",
+                  "bread"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "c",
+                  "bless",
+                  "priest",
+                  "bread"
+                ],
+                "target": [
+                  "c",
+                  "bless",
+                  "jesus",
+                  "bread"
+                ],
+                "flip": false
+              }
+            ],
+            "actors": {
+              "assembly": "crowd",
+              "priest": "jesus"
+            },
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T1",
+            "score": 0.5728715546977509,
+            "align": [
+              {
+                "source": [
+                  "a",
+                  "sit",
+                  "assembly",
+                  "meal"
+                ],
+                "target": [
+                  "a",
+                  "sit",
+                  "jesus",
+                  "meal"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "b",
+                  "access",
+                  "priest",
+                  "bread"
+                ],
+                "target": [
+                  "c",
+                  "access",
+                  "jesus",
+                  "bread"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "c",
+                  "bless",
+                  "priest",
+                  "bread"
+                ],
+                "target": [
+                  "d",
+                  "bless",
+                  "jesus",
+                  "bread"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "d",
+                  "bless",
+                  "priest",
+                  "wine"
+                ],
+                "target": [
+                  "g",
+                  "thank",
+                  "jesus",
+                  "wine"
+                ],
+                "flip": false
+              }
+            ],
+            "actors": {
+              "assembly": "jesus",
+              "priest": "jesus"
+            },
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T3",
+            "score": 0.40249223594996214,
+            "align": [
+              {
+                "source": [
+                  "b",
+                  "access",
+                  "priest",
+                  "bread"
+                ],
+                "target": [
+                  "a",
+                  "access",
+                  "jesus",
+                  "bread"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "c",
+                  "bless",
+                  "priest",
+                  "bread"
+                ],
+                "target": [
+                  "b",
+                  "thank",
+                  "jesus",
+                  "bread"
+                ],
+                "flip": false
+              }
+            ],
+            "actors": {
+              "priest": "jesus"
+            },
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T7",
+            "score": 0.2886751345948129,
+            "align": [
+              {
+                "source": [
+                  "a",
+                  "sit",
+                  "assembly",
+                  "meal"
+                ],
+                "target": [
+                  "b",
+                  "sit",
+                  "scribes",
+                  "meal"
+                ],
+                "flip": false
+              }
+            ],
+            "actors": {
+              "assembly": "scribes"
+            },
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T4",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": false
+          },
+          {
+            "target": "T5",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T6",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": false
+          },
+          {
+            "target": "T8",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T9",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          }
+        ]
+      },
+      {
+        "source": "S2",
+        "ranked": [
+          {
+            "target": "T1",
+            "score": 0.547010767006262,
+            "align": [
+              {
+                "source": [
+                  "b",
+                  "sit",
+                  "messiah",
+                  "meal"
+                ],
+                "target": [
+                  "a",
+                  "sit",
+                  "jesus",
+                  "meal"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "c",
+                  "sit",
+                  "assembly",
+                  "meal"
+                ],
+                "target": [
+                  "b",
+                  "sit",
+                  "disciples",
+                  "meal"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "d",
+                  "bless",
+                  "priest",
+                  "bread"
+                ],
+                "target": [
+                  "d",
+                  "bless",
+                  "jesus",
+                  "bread"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "e",
+                  "bless",
+                  "priest",
+                  "wine"
+                ],
+                "target": [
+                  "g",
+                  "thank",
+                  "jesus",
+                  "wine"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "g",
+                  "access",
+                  "messiah",
+                  "bread"
+                ],
+                "target": [
+                  "c",
+                  "access",
+                  "jesus",
+                  "bread"
+                ],
+                "flip": false
+              }
+            ],
+            "actors": {
+              "messiah": "jesus",
+              "assembly": "disciples",
+              "priest": "jesus"
+            },
+            "orders": {
+              "keep": 0,
+              "reverse": 1,
+              "missing": 1
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T2",
+            "score": 0.4629100498862757,
+            "align": [
+              {
+                "source": [
+                  "c",
+                  "sit",
+                  "assembly",
+                  "meal"
+                ],
+                "target": [
+                  "a",
+                  "sit",
+                  "crowd",
+                  "meal"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "d",
+                  "bless",
+                  "priest",
+                  "bread"
+                ],
+                "target": [
+                  "c",
+                  "bless",
+                  "jesus",
+                  "bread"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "g",
+                  "access",
+                  "messiah",
+                  "bread"
+                ],
+                "target": [
+                  "b",
+                  "access",
+                  "jesus",
+                  "bread"
+                ],
+                "flip": false
+              }
+            ],
+            "actors": {
+              "assembly": "crowd",
+              "priest": "jesus",
+              "messiah": "jesus"
+            },
+            "orders": {
+              "keep": 0,
+              "reverse": 1,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T3",
+            "score": 0.304255531702266,
+            "align": [
+              {
+                "source": [
+                  "d",
+                  "bless",
+                  "priest",
+                  "bread"
+                ],
+                "target": [
+                  "b",
+                  "thank",
+                  "jesus",
+                  "bread"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "g",
+                  "access",
+                  "messiah",
+                  "bread"
+                ],
+                "target": [
+                  "a",
+                  "access",
+                  "jesus",
+                  "bread"
+                ],
+                "flip": false
+              }
+            ],
+            "actors": {
+              "priest": "jesus",
+              "messiah": "jesus"
+            },
+            "orders": {
+              "keep": 0,
+              "reverse": 1,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T7",
+            "score": 0.2182178902359924,
+            "align": [
+              {
+                "source": [
+                  "c",
+                  "sit",
+                  "assembly",
+                  "meal"
+                ],
+                "target": [
+                  "b",
+                  "sit",
+                  "scribes",
+                  "meal"
+                ],
+                "flip": false
+              }
+            ],
+            "actors": {
+              "assembly": "scribes"
+            },
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T4",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": false
+          },
+          {
+            "target": "T5",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T6",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": false
+          },
+          {
+            "target": "T8",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T9",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          }
+        ]
+      },
+      {
+        "source": "S3",
+        "ranked": [
+          {
+            "target": "T1",
+            "score": 0.40451991747794525,
+            "align": [
+              {
+                "source": [
+                  "c",
+                  "drink",
+                  "heads",
+                  "wine"
+                ],
+                "target": [
+                  "j",
+                  "drink",
+                  "jesus",
+                  "wine"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "d",
+                  "drink",
+                  "people",
+                  "wine"
+                ],
+                "target": [
+                  "k",
+                  "drink",
+                  "disciples",
+                  "wine"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "e",
+                  "abstain",
+                  "people",
+                  "vine"
+                ],
+                "target": [
+                  "i",
+                  "abstain",
+                  "jesus",
+                  "vine"
+                ],
+                "flip": false
+              }
+            ],
+            "actors": {
+              "heads": "jesus",
+              "people": "jesus"
+            },
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 2
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T2",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T3",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T4",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": false
+          },
+          {
+            "target": "T5",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T6",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": false
+          },
+          {
+            "target": "T7",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T8",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T9",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          }
+        ]
+      },
+      {
+        "source": "S4",
+        "ranked": [
+          {
+            "target": "T4",
+            "score": 1,
+            "align": [
+              {
+                "source": [
+                  "a",
+                  "reprove",
+                  "member",
+                  "offender"
+                ],
+                "target": [
+                  "a",
+                  "reprove",
+                  "member",
+                  "offender"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "b",
+                  "witness",
+                  "witnesses",
+                  "offender"
+                ],
+                "target": [
+                  "b",
+                  "witness",
+                  "witnesses",
+                  "offender"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "c",
+                  "report",
+                  "member",
+                  "assembly"
+                ],
+                "target": [
+                  "c",
+                  "report",
+                  "member",
+                  "assembly"
+                ],
+                "flip": false
+              }
+            ],
+            "actors": {
+              "member": "member",
+              "witnesses": "witnesses"
+            },
+            "orders": {
+              "keep": 2,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": false
+          },
+          {
+            "target": "T1",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T2",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T3",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T5",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T6",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": false
+          },
+          {
+            "target": "T7",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T8",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T9",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          }
+        ]
+      },
+      {
+        "source": "S5",
+        "ranked": [
+          {
+            "target": "T5",
+            "score": 0.9,
+            "align": [
+              {
+                "source": [
+                  "a",
+                  "fall",
+                  "animal",
+                  "pit"
+                ],
+                "target": [
+                  "a",
+                  "fall",
+                  "animal",
+                  "pit"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "b",
+                  "!rescue",
+                  "person",
+                  "animal"
+                ],
+                "target": [
+                  "b",
+                  "rescue",
+                  "person",
+                  "animal"
+                ],
+                "flip": true
+              }
+            ],
+            "actors": {
+              "animal": "animal",
+              "person": "person"
+            },
+            "orders": {
+              "keep": 1,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T1",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T2",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T3",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T4",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": false
+          },
+          {
+            "target": "T6",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": false
+          },
+          {
+            "target": "T7",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T8",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T9",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          }
+        ]
+      },
+      {
+        "source": "S6",
+        "ranked": [
+          {
+            "target": "T6",
+            "score": 0.8164965809277261,
+            "align": [
+              {
+                "source": [
+                  "a",
+                  "love",
+                  "member",
+                  "in_group"
+                ],
+                "target": [
+                  "a",
+                  "love",
+                  "member",
+                  "in_group"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "b",
+                  "hate",
+                  "member",
+                  "out_group"
+                ],
+                "target": [
+                  "b",
+                  "hate",
+                  "member",
+                  "out_group"
+                ],
+                "flip": false
+              }
+            ],
+            "actors": {
+              "member": "member"
+            },
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": false
+          },
+          {
+            "target": "T1",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T2",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T3",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T4",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": false
+          },
+          {
+            "target": "T5",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T7",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T8",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T9",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          }
+        ]
+      },
+      {
+        "source": "S7",
+        "ranked": [
+          {
+            "target": "T7",
+            "score": 0.3333333333333333,
+            "align": [
+              {
+                "source": [
+                  "c",
+                  "sit",
+                  "people",
+                  "assembly"
+                ],
+                "target": [
+                  "c",
+                  "sit",
+                  "scribes",
+                  "assembly"
+                ],
+                "flip": false
+              }
+            ],
+            "actors": {
+              "people": "scribes"
+            },
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T1",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T2",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T3",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T4",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": false
+          },
+          {
+            "target": "T5",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T6",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": false
+          },
+          {
+            "target": "T8",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T9",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          }
+        ]
+      }
+    ],
+    "injective": [
+      {
+        "source": "S1",
+        "ranked": [
+          {
+            "target": "T1",
+            "score": 0.5171145012542264,
+            "align": [
+              {
+                "source": [
+                  "a",
+                  "sit",
+                  "assembly",
+                  "meal"
+                ],
+                "target": [
+                  "b",
+                  "sit",
+                  "disciples",
+                  "meal"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "b",
+                  "access",
+                  "priest",
+                  "bread"
+                ],
+                "target": [
+                  "c",
+                  "access",
+                  "jesus",
+                  "bread"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "c",
+                  "bless",
+                  "priest",
+                  "bread"
+                ],
+                "target": [
+                  "d",
+                  "bless",
+                  "jesus",
+                  "bread"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "d",
+                  "bless",
+                  "priest",
+                  "wine"
+                ],
+                "target": [
+                  "g",
+                  "thank",
+                  "jesus",
+                  "wine"
+                ],
+                "flip": false
+              }
+            ],
+            "actors": {
+              "assembly": "disciples",
+              "priest": "jesus"
+            },
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T2",
+            "score": 0.5144957554275265,
+            "align": [
+              {
+                "source": [
+                  "a",
+                  "sit",
+                  "assembly",
+                  "meal"
+                ],
+                "target": [
+                  "a",
+                  "sit",
+                  "crowd",
+                  "meal"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "b",
+                  "access",
+                  "priest",
+                  "bread"
+                ],
+                "target": [
+                  "b",
+                  "access",
+                  "jesus",
+                  "bread"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "c",
+                  "bless",
+                  "priest",
+                  "bread"
+                ],
+                "target": [
+                  "c",
+                  "bless",
+                  "jesus",
+                  "bread"
+                ],
+                "flip": false
+              }
+            ],
+            "actors": {
+              "assembly": "crowd",
+              "priest": "jesus"
+            },
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T3",
+            "score": 0.3401680257083045,
+            "align": [
+              {
+                "source": [
+                  "b",
+                  "access",
+                  "priest",
+                  "bread"
+                ],
+                "target": [
+                  "a",
+                  "access",
+                  "jesus",
+                  "bread"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "c",
+                  "bless",
+                  "priest",
+                  "bread"
+                ],
+                "target": [
+                  "b",
+                  "thank",
+                  "jesus",
+                  "bread"
+                ],
+                "flip": false
+              }
+            ],
+            "actors": {
+              "priest": "jesus"
+            },
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T7",
+            "score": 0.2886751345948129,
+            "align": [
+              {
+                "source": [
+                  "a",
+                  "sit",
+                  "assembly",
+                  "meal"
+                ],
+                "target": [
+                  "b",
+                  "sit",
+                  "scribes",
+                  "meal"
+                ],
+                "flip": false
+              }
+            ],
+            "actors": {
+              "assembly": "scribes"
+            },
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T4",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": false
+          },
+          {
+            "target": "T5",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T6",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": false
+          },
+          {
+            "target": "T8",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T9",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          }
+        ]
+      },
+      {
+        "source": "S2",
+        "ranked": [
+          {
+            "target": "T1",
+            "score": 0.4354648431614539,
+            "align": [
+              {
+                "source": [
+                  "a",
+                  "sit",
+                  "priest",
+                  "meal"
+                ],
+                "target": [
+                  "a",
+                  "sit",
+                  "jesus",
+                  "meal"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "c",
+                  "sit",
+                  "assembly",
+                  "meal"
+                ],
+                "target": [
+                  "b",
+                  "sit",
+                  "disciples",
+                  "meal"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "d",
+                  "bless",
+                  "priest",
+                  "bread"
+                ],
+                "target": [
+                  "d",
+                  "bless",
+                  "jesus",
+                  "bread"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "e",
+                  "bless",
+                  "priest",
+                  "wine"
+                ],
+                "target": [
+                  "g",
+                  "thank",
+                  "jesus",
+                  "wine"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "f",
+                  "access",
+                  "priest",
+                  "bread"
+                ],
+                "target": [
+                  "c",
+                  "access",
+                  "jesus",
+                  "bread"
+                ],
+                "flip": false
+              }
+            ],
+            "actors": {
+              "priest": "jesus",
+              "assembly": "disciples"
+            },
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T2",
+            "score": 0.3429971702850177,
+            "align": [
+              {
+                "source": [
+                  "c",
+                  "sit",
+                  "assembly",
+                  "meal"
+                ],
+                "target": [
+                  "a",
+                  "sit",
+                  "crowd",
+                  "meal"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "d",
+                  "bless",
+                  "priest",
+                  "bread"
+                ],
+                "target": [
+                  "c",
+                  "bless",
+                  "jesus",
+                  "bread"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "f",
+                  "access",
+                  "priest",
+                  "bread"
+                ],
+                "target": [
+                  "b",
+                  "access",
+                  "jesus",
+                  "bread"
+                ],
+                "flip": false
+              }
+            ],
+            "actors": {
+              "assembly": "crowd",
+              "priest": "jesus"
+            },
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T3",
+            "score": 0.22677868380553634,
+            "align": [
+              {
+                "source": [
+                  "d",
+                  "bless",
+                  "priest",
+                  "bread"
+                ],
+                "target": [
+                  "b",
+                  "thank",
+                  "jesus",
+                  "bread"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "f",
+                  "access",
+                  "priest",
+                  "bread"
+                ],
+                "target": [
+                  "a",
+                  "access",
+                  "jesus",
+                  "bread"
+                ],
+                "flip": false
+              }
+            ],
+            "actors": {
+              "priest": "jesus"
+            },
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T7",
+            "score": 0.19245008972987526,
+            "align": [
+              {
+                "source": [
+                  "c",
+                  "sit",
+                  "assembly",
+                  "meal"
+                ],
+                "target": [
+                  "b",
+                  "sit",
+                  "scribes",
+                  "meal"
+                ],
+                "flip": false
+              }
+            ],
+            "actors": {
+              "assembly": "scribes"
+            },
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T4",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": false
+          },
+          {
+            "target": "T5",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T6",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": false
+          },
+          {
+            "target": "T8",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T9",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          }
+        ]
+      },
+      {
+        "source": "S3",
+        "ranked": [
+          {
+            "target": "T1",
+            "score": 0.3600411499115478,
+            "align": [
+              {
+                "source": [
+                  "b",
+                  "drink",
+                  "levites",
+                  "wine"
+                ],
+                "target": [
+                  "k",
+                  "drink",
+                  "disciples",
+                  "wine"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "d",
+                  "drink",
+                  "people",
+                  "wine"
+                ],
+                "target": [
+                  "j",
+                  "drink",
+                  "jesus",
+                  "wine"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "e",
+                  "abstain",
+                  "people",
+                  "vine"
+                ],
+                "target": [
+                  "i",
+                  "abstain",
+                  "jesus",
+                  "vine"
+                ],
+                "flip": false
+              }
+            ],
+            "actors": {
+              "levites": "disciples",
+              "people": "jesus"
+            },
+            "orders": {
+              "keep": 1,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T2",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T3",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T4",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": false
+          },
+          {
+            "target": "T5",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T6",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": false
+          },
+          {
+            "target": "T7",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T8",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T9",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          }
+        ]
+      },
+      {
+        "source": "S4",
+        "ranked": [
+          {
+            "target": "T4",
+            "score": 1,
+            "align": [
+              {
+                "source": [
+                  "a",
+                  "reprove",
+                  "member",
+                  "offender"
+                ],
+                "target": [
+                  "a",
+                  "reprove",
+                  "member",
+                  "offender"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "b",
+                  "witness",
+                  "witnesses",
+                  "offender"
+                ],
+                "target": [
+                  "b",
+                  "witness",
+                  "witnesses",
+                  "offender"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "c",
+                  "report",
+                  "member",
+                  "assembly"
+                ],
+                "target": [
+                  "c",
+                  "report",
+                  "member",
+                  "assembly"
+                ],
+                "flip": false
+              }
+            ],
+            "actors": {
+              "member": "member",
+              "witnesses": "witnesses"
+            },
+            "orders": {
+              "keep": 2,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": false
+          },
+          {
+            "target": "T1",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T2",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T3",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T5",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T6",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": false
+          },
+          {
+            "target": "T7",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T8",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T9",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          }
+        ]
+      },
+      {
+        "source": "S5",
+        "ranked": [
+          {
+            "target": "T5",
+            "score": 0.9199999999999999,
+            "align": [
+              {
+                "source": [
+                  "a",
+                  "fall",
+                  "animal",
+                  "pit"
+                ],
+                "target": [
+                  "a",
+                  "fall",
+                  "animal",
+                  "pit"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "b",
+                  "!rescue",
+                  "person",
+                  "animal"
+                ],
+                "target": [
+                  "b",
+                  "rescue",
+                  "person",
+                  "animal"
+                ],
+                "flip": true
+              }
+            ],
+            "actors": {
+              "animal": "animal",
+              "person": "person"
+            },
+            "orders": {
+              "keep": 1,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T1",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T2",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T3",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T4",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": false
+          },
+          {
+            "target": "T6",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": false
+          },
+          {
+            "target": "T7",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T8",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T9",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          }
+        ]
+      },
+      {
+        "source": "S6",
+        "ranked": [
+          {
+            "target": "T6",
+            "score": 0.8164965809277261,
+            "align": [
+              {
+                "source": [
+                  "a",
+                  "love",
+                  "member",
+                  "in_group"
+                ],
+                "target": [
+                  "a",
+                  "love",
+                  "member",
+                  "in_group"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "b",
+                  "hate",
+                  "member",
+                  "out_group"
+                ],
+                "target": [
+                  "b",
+                  "hate",
+                  "member",
+                  "out_group"
+                ],
+                "flip": false
+              }
+            ],
+            "actors": {
+              "member": "member"
+            },
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": false
+          },
+          {
+            "target": "T1",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T2",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T3",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T4",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": false
+          },
+          {
+            "target": "T5",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T7",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T8",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T9",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          }
+        ]
+      },
+      {
+        "source": "S7",
+        "ranked": [
+          {
+            "target": "T7",
+            "score": 0.2886751345948129,
+            "align": [
+              {
+                "source": [
+                  "c",
+                  "sit",
+                  "people",
+                  "assembly"
+                ],
+                "target": [
+                  "c",
+                  "sit",
+                  "scribes",
+                  "assembly"
+                ],
+                "flip": false
+              }
+            ],
+            "actors": {
+              "people": "scribes"
+            },
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T1",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T2",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T3",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T4",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": false
+          },
+          {
+            "target": "T5",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T6",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": false
+          },
+          {
+            "target": "T8",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T9",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          }
+        ]
+      }
+    ],
+    "fusion": [
+      {
+        "source": "S1",
+        "ranked": [
+          {
+            "target": "T1",
+            "score": 0.5171145012542264,
+            "align": [
+              {
+                "source": [
+                  "a",
+                  "sit",
+                  "assembly",
+                  "meal"
+                ],
+                "target": [
+                  "a",
+                  "sit",
+                  "jesus",
+                  "meal"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "b",
+                  "access",
+                  "priest",
+                  "bread"
+                ],
+                "target": [
+                  "c",
+                  "access",
+                  "jesus",
+                  "bread"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "c",
+                  "bless",
+                  "priest",
+                  "bread"
+                ],
+                "target": [
+                  "d",
+                  "bless",
+                  "jesus",
+                  "bread"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "d",
+                  "bless",
+                  "priest",
+                  "wine"
+                ],
+                "target": [
+                  "g",
+                  "thank",
+                  "jesus",
+                  "wine"
+                ],
+                "flip": false
+              }
+            ],
+            "actors": {
+              "assembly": "jesus",
+              "priest": "jesus"
+            },
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T2",
+            "score": 0.5144957554275265,
+            "align": [
+              {
+                "source": [
+                  "a",
+                  "sit",
+                  "assembly",
+                  "meal"
+                ],
+                "target": [
+                  "a",
+                  "sit",
+                  "crowd",
+                  "meal"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "b",
+                  "access",
+                  "priest",
+                  "bread"
+                ],
+                "target": [
+                  "b",
+                  "access",
+                  "jesus",
+                  "bread"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "c",
+                  "bless",
+                  "priest",
+                  "bread"
+                ],
+                "target": [
+                  "c",
+                  "bless",
+                  "jesus",
+                  "bread"
+                ],
+                "flip": false
+              }
+            ],
+            "actors": {
+              "assembly": "crowd",
+              "priest": "jesus"
+            },
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T3",
+            "score": 0.3401680257083045,
+            "align": [
+              {
+                "source": [
+                  "b",
+                  "access",
+                  "priest",
+                  "bread"
+                ],
+                "target": [
+                  "a",
+                  "access",
+                  "jesus",
+                  "bread"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "c",
+                  "bless",
+                  "priest",
+                  "bread"
+                ],
+                "target": [
+                  "b",
+                  "thank",
+                  "jesus",
+                  "bread"
+                ],
+                "flip": false
+              }
+            ],
+            "actors": {
+              "priest": "jesus"
+            },
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T7",
+            "score": 0.2886751345948129,
+            "align": [
+              {
+                "source": [
+                  "a",
+                  "sit",
+                  "assembly",
+                  "meal"
+                ],
+                "target": [
+                  "b",
+                  "sit",
+                  "scribes",
+                  "meal"
+                ],
+                "flip": false
+              }
+            ],
+            "actors": {
+              "assembly": "scribes"
+            },
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T4",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": false
+          },
+          {
+            "target": "T5",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T6",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": false
+          },
+          {
+            "target": "T8",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T9",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          }
+        ]
+      },
+      {
+        "source": "S2",
+        "ranked": [
+          {
+            "target": "T1",
+            "score": 0.4354648431614539,
+            "align": [
+              {
+                "source": [
+                  "a",
+                  "sit",
+                  "priest",
+                  "meal"
+                ],
+                "target": [
+                  "a",
+                  "sit",
+                  "jesus",
+                  "meal"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "c",
+                  "sit",
+                  "assembly",
+                  "meal"
+                ],
+                "target": [
+                  "b",
+                  "sit",
+                  "disciples",
+                  "meal"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "d",
+                  "bless",
+                  "priest",
+                  "bread"
+                ],
+                "target": [
+                  "d",
+                  "bless",
+                  "jesus",
+                  "bread"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "e",
+                  "bless",
+                  "priest",
+                  "wine"
+                ],
+                "target": [
+                  "g",
+                  "thank",
+                  "jesus",
+                  "wine"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "f",
+                  "access",
+                  "priest",
+                  "bread"
+                ],
+                "target": [
+                  "c",
+                  "access",
+                  "jesus",
+                  "bread"
+                ],
+                "flip": false
+              }
+            ],
+            "actors": {
+              "priest": "jesus",
+              "assembly": "disciples"
+            },
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T2",
+            "score": 0.3429971702850177,
+            "align": [
+              {
+                "source": [
+                  "c",
+                  "sit",
+                  "assembly",
+                  "meal"
+                ],
+                "target": [
+                  "a",
+                  "sit",
+                  "crowd",
+                  "meal"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "d",
+                  "bless",
+                  "priest",
+                  "bread"
+                ],
+                "target": [
+                  "c",
+                  "bless",
+                  "jesus",
+                  "bread"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "f",
+                  "access",
+                  "priest",
+                  "bread"
+                ],
+                "target": [
+                  "b",
+                  "access",
+                  "jesus",
+                  "bread"
+                ],
+                "flip": false
+              }
+            ],
+            "actors": {
+              "assembly": "crowd",
+              "priest": "jesus"
+            },
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T3",
+            "score": 0.22677868380553634,
+            "align": [
+              {
+                "source": [
+                  "d",
+                  "bless",
+                  "priest",
+                  "bread"
+                ],
+                "target": [
+                  "b",
+                  "thank",
+                  "jesus",
+                  "bread"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "f",
+                  "access",
+                  "priest",
+                  "bread"
+                ],
+                "target": [
+                  "a",
+                  "access",
+                  "jesus",
+                  "bread"
+                ],
+                "flip": false
+              }
+            ],
+            "actors": {
+              "priest": "jesus"
+            },
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T7",
+            "score": 0.19245008972987526,
+            "align": [
+              {
+                "source": [
+                  "c",
+                  "sit",
+                  "assembly",
+                  "meal"
+                ],
+                "target": [
+                  "b",
+                  "sit",
+                  "scribes",
+                  "meal"
+                ],
+                "flip": false
+              }
+            ],
+            "actors": {
+              "assembly": "scribes"
+            },
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T4",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": false
+          },
+          {
+            "target": "T5",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T6",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": false
+          },
+          {
+            "target": "T8",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T9",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          }
+        ]
+      },
+      {
+        "source": "S3",
+        "ranked": [
+          {
+            "target": "T1",
+            "score": 0.3600411499115478,
+            "align": [
+              {
+                "source": [
+                  "b",
+                  "drink",
+                  "levites",
+                  "wine"
+                ],
+                "target": [
+                  "k",
+                  "drink",
+                  "disciples",
+                  "wine"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "d",
+                  "drink",
+                  "people",
+                  "wine"
+                ],
+                "target": [
+                  "j",
+                  "drink",
+                  "jesus",
+                  "wine"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "e",
+                  "abstain",
+                  "people",
+                  "vine"
+                ],
+                "target": [
+                  "i",
+                  "abstain",
+                  "jesus",
+                  "vine"
+                ],
+                "flip": false
+              }
+            ],
+            "actors": {
+              "levites": "disciples",
+              "people": "jesus"
+            },
+            "orders": {
+              "keep": 1,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T2",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T3",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T4",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": false
+          },
+          {
+            "target": "T5",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T6",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": false
+          },
+          {
+            "target": "T7",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T8",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T9",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          }
+        ]
+      },
+      {
+        "source": "S4",
+        "ranked": [
+          {
+            "target": "T4",
+            "score": 1,
+            "align": [
+              {
+                "source": [
+                  "a",
+                  "reprove",
+                  "member",
+                  "offender"
+                ],
+                "target": [
+                  "a",
+                  "reprove",
+                  "member",
+                  "offender"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "b",
+                  "witness",
+                  "witnesses",
+                  "offender"
+                ],
+                "target": [
+                  "b",
+                  "witness",
+                  "witnesses",
+                  "offender"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "c",
+                  "report",
+                  "member",
+                  "assembly"
+                ],
+                "target": [
+                  "c",
+                  "report",
+                  "member",
+                  "assembly"
+                ],
+                "flip": false
+              }
+            ],
+            "actors": {
+              "member": "member",
+              "witnesses": "witnesses"
+            },
+            "orders": {
+              "keep": 2,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": false
+          },
+          {
+            "target": "T1",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T2",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T3",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T5",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T6",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": false
+          },
+          {
+            "target": "T7",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T8",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T9",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          }
+        ]
+      },
+      {
+        "source": "S5",
+        "ranked": [
+          {
+            "target": "T5",
+            "score": 0.9199999999999999,
+            "align": [
+              {
+                "source": [
+                  "a",
+                  "fall",
+                  "animal",
+                  "pit"
+                ],
+                "target": [
+                  "a",
+                  "fall",
+                  "animal",
+                  "pit"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "b",
+                  "!rescue",
+                  "person",
+                  "animal"
+                ],
+                "target": [
+                  "b",
+                  "rescue",
+                  "person",
+                  "animal"
+                ],
+                "flip": true
+              }
+            ],
+            "actors": {
+              "animal": "animal",
+              "person": "person"
+            },
+            "orders": {
+              "keep": 1,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T1",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T2",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T3",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T4",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": false
+          },
+          {
+            "target": "T6",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": false
+          },
+          {
+            "target": "T7",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T8",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T9",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          }
+        ]
+      },
+      {
+        "source": "S6",
+        "ranked": [
+          {
+            "target": "T6",
+            "score": 0.8164965809277261,
+            "align": [
+              {
+                "source": [
+                  "a",
+                  "love",
+                  "member",
+                  "in_group"
+                ],
+                "target": [
+                  "a",
+                  "love",
+                  "member",
+                  "in_group"
+                ],
+                "flip": false
+              },
+              {
+                "source": [
+                  "b",
+                  "hate",
+                  "member",
+                  "out_group"
+                ],
+                "target": [
+                  "b",
+                  "hate",
+                  "member",
+                  "out_group"
+                ],
+                "flip": false
+              }
+            ],
+            "actors": {
+              "member": "member"
+            },
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": false
+          },
+          {
+            "target": "T1",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T2",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T3",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T4",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": false
+          },
+          {
+            "target": "T5",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T7",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T8",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T9",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          }
+        ]
+      },
+      {
+        "source": "S7",
+        "ranked": [
+          {
+            "target": "T7",
+            "score": 0.2886751345948129,
+            "align": [
+              {
+                "source": [
+                  "c",
+                  "sit",
+                  "people",
+                  "assembly"
+                ],
+                "target": [
+                  "c",
+                  "sit",
+                  "scribes",
+                  "assembly"
+                ],
+                "flip": false
+              }
+            ],
+            "actors": {
+              "people": "scribes"
+            },
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T1",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T2",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T3",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T4",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": false
+          },
+          {
+            "target": "T5",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T6",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": false
+          },
+          {
+            "target": "T8",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          },
+          {
+            "target": "T9",
+            "score": 0,
+            "align": [],
+            "actors": {},
+            "orders": {
+              "keep": 0,
+              "reverse": 0,
+              "missing": 0
+            },
+            "modeChange": true
+          }
+        ]
+      }
+    ]
+  }
+}
