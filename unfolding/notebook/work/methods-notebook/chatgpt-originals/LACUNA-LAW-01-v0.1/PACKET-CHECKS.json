@@ -1,0 +1,28 @@
+{
+  "lacunaPackets": 30,
+  "lawPackets": 8,
+  "lacunaTargets": {
+    "TA": 114,
+    "AT": 114
+  },
+  "law": {
+    "TA": {
+      "testSizes": [
+        94,
+        94
+      ],
+      "distinctHeld": 114,
+      "trainingIntersection": 0
+    },
+    "AT": {
+      "testSizes": [
+        94,
+        94
+      ],
+      "distinctHeld": 114,
+      "trainingIntersection": 0
+    }
+  },
+  "wrongKeysAllDeranged": true,
+  "noHeldContext": true
+}
