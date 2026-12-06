@@ -1,0 +1,21 @@
+Greek units 57544
+non-biblical observed done; windows 32927 lexemes 4650
+P1 {'hits': 8, 'n': 10, 'holds': True, 'B_hits': 8, 'C_hits': 7, 'raw_top_hits': 6}
+   4Q169 LXX Nahum LXX Nahum 41.91 LXX Ezekiel
+   4Q171 LXX Psalms LXX Psalms 15.76 LXX Psalms
+   4Q161 LXX Isaiah LXX Isaiah 25.5 LXX Isaiah
+   4Q162 LXX Isaiah LXX Isaiah 8.95 LXX Isaiah
+   4Q163 LXX Isaiah LXX Isaiah 19.7 LXX Isaiah
+   4Q165 LXX Isaiah LXX Ruth 21.58 LXX Isaiah
+   4Q166 LXX Hosea LXX Hosea 13.26 LXX 2 Paralipomena
+   4Q167 LXX Hosea LXX Hosea 20.03 LXX Hosea
+   1Q14 LXX Micah LXX Micah 27.46 LXX 2 Paralipomena
+   1Q16 LXX Psalms LXX Jeremiah 6.47 LXX Jeremiah
+   1QpHab LXX Habakkuk LXX Habakkuk 60.12 LXX Habakkuk
+biblical observed done; windows 15507 lexemes 3878
+P2 88 / 108
+written mapts03.json
+
+real	0m6.105s
+user	0m5.688s
+sys	0m0.274s

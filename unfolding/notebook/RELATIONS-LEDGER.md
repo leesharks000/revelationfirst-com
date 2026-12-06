@@ -1,8 +1,10 @@
-# The Relations Ledger: working file v0.3
+# The Relations Ledger: working file v0.4
 
 Opened 5 December 2026 from the relations hologram (#1813 v1.1). This is a working file. It is not a deposit and is not to be deposited without the author's word.
 
 The author's words are quoted with spelling corrected at the author's request (18:36); the wording is unchanged.
+
+**v0.4 (6 December, about 04:40).** Layer W is at WHOLE-MAP v0.3: Thomas and the scrolls enter through the two instruments that calibrate (MAP-TS-03 as TS3, THO-03 as THO3), and the map grows from 145 texts to 439. Layer D now holds its first instrument, the recognition arrow, as **a marked instrument, not calibrated**: it fails its controls (RA-CTL-01). §1 and §5 are rewritten accordingly. The ledger is the working hub of #1813 v2.0, which is drafted from it. The author, 03:51: "it is more of a total nt + extended lit relations, and it needs to include all its files as attachments, that will be our working hub".
 
 **v0.3 (23:15)** adds layer W, the whole map (`work/ledger/WHOLE-MAP.md`): every pair of 145 texts with every layer that relates them, the received maps and the three symmetric instruments folded in beside R1. §5 is rewritten accordingly. The author, 22:38: "weve gotten sidetracked here - we were attempting to establish relations across the whole, so that dependencies could be examined from the total relation map".
 
@@ -35,9 +37,10 @@ v0.1 (14:40) drew directed edges with "settled" and "leans" verdicts. **v0.2 (15
 | **R1**, relations from rows | one object per sealed, counted, generated or read row in the programme's structured files; texts, loci, members, operation, standing, record; **no direction field** | `work/ledger/relations.jsonl` (1,135 relations; sha256 d6baafe5e165…), built by `build_relations.py` |
 | **R2**, relations from the notebooks' prose | every relation, count, order test and failure the notebooks state, each with its line and a verbatim quote | `work/ledger/relations-prose.jsonl` (1,362 statements) |
 | **T**, transforms | the operators each programme states (T_Μ, the letter rules, Thomas's five, Galatians' sixteen, John's signs) | carried in R1's `operation` and R2's `operation`; not yet one scheme |
-| **D**, warrants | **none yet calibrated.** Candidates, tests and the calibration design are in DIRECTION-METHODS.md | — |
+| **D**, warrants | **none yet calibrated.** Candidates, tests and the calibration design are in DIRECTION-METHODS.md. The first instrument run is the recognition arrow (readers given one side reconstruct the other; agreement compared across arms). On pairs of known direction (RA-CAL-01) the Feist genre term dominates; on the Galatians–Revelation mapping (RA-GR-01/02) agreement and recovery differ by arm; on controls and randoms (RA-CTL-01) Josephus off the ceiling goes the wrong way, the Feist reciprocal pair shows the queried side dominating, and a random map reproduces the agreement gap. The Galatians–Revelation recovery gap (+0.18 at hit@1) is unexplained; the candidate is the side from which an interpretive mapping was read. Held as a marked instrument for testing on a further range of texts (the author, 6 December). | `work/ledger/arrow/` |
 | **H**, histories | not yet run | — |
-| **W**, the whole map | every pair of 145 texts; per cell, R1 rows, received Septuagint–NT maps (WH, Swete 1900, Swete 1906, Charles, Burton/Lightfoot), our reading, and the CFG-02, PHR-02 and REL-02 instruments with their expectations; unseen cells marked unseen | `work/ledger/whole/` (3,625 cells), built by `build_whole.py`; read in `WHOLE-MAP.md` |
+| **W**, the whole map | every pair of 439 texts; per cell, R1 rows, received Septuagint–NT maps (WH, Swete 1900, Swete 1906, Charles, Burton/Lightfoot), our reading, and the CFG-02, PHR-02, REL-02, MAP-TS-03 and THO-03 instruments with their expectations; unseen cells marked unseen | `work/ledger/whole/` (11,485 cells), built by `build_whole.py`; read in `WHOLE-MAP.md` (v0.3) |
+| **K**, known-provenance controls | the Gospel of Antioch against Thomas (114 × 114, LABOR's RECOGNITION-ARROW-02 run with twelve blind readers), and the Feist pair; artifacts whose provenance is known, used to calibrate instruments | `work/ledger/arrow/antioch/`, `work/feist/` |
 
 R1 and R2 are never added together. R2 restates many R1 rows, and it also carries what rows cannot: aggregates, order tests, failures and withdrawals.
 
@@ -127,6 +130,8 @@ From the readers' summaries, which are kept beside the file as `UA-`, `UB-`, `UC
 - **#1823's 139 against 140.** `paul/ord.json` reproduces 139 verses with a Revelation place named. The 140 at #1823 0.4 is the outlier.
 
 ## 5. Next
+
+**At v0.4,** the order is WHOLE-MAP v0.3 §4: CFG-02 and PHR-02 rerun on the repaired Septuagint seat; a null of each cell's own size; the Testaments and Sibyllines; the strongest TS3 and THO3 pairs read as places. Beside it, the arrow tested on a further range of texts of known direction, and NOVEL-LOGIA's off-number convergences (Antioch 97 ← Thomas 57/96; 57 ← 109; 76 ← 97) read as places. What follows is as written at v0.3; items 1 and 2 are done.
 
 The order is now WHOLE-MAP §4. Item 1 of v0.2 (a symmetric search) is three-quarters done: CFG-02, PHR-02 and REL-02 read the NT, the Septuagint, Philo and Josephus every pair against every pair. What remains is the gap: Thomas and the scrolls.
 1. The scrolls into CFG and PHR through dss/bridge.py, calibrated on the biblical scrolls first (WHOLE-MAP §4.1).

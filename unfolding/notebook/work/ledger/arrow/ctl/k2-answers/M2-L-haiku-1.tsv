@@ -1,0 +1,33 @@
+query_id	first_candidate_or_ABSTAIN	second_candidate_or_dash	third_candidate_or_dash	confidence_0_to_100	brief_structural_reason
+Q001	C003	C007	-	55	"First place" answers the "To the first window" address; the numbered-station sequence of windows echoes C007's seven windows.
+Q002	C004	C007	-	40	Hold music and a line of silence mirror C004's waiting silence; the form with one button left echoes C007's forms at windows.
+Q003	C010	-	-	80	"Opens it" in the second-person ending of C010 (the one who opens what was left for no one) is the same act of opening, with the same recipient.
+Q004	C009	C008	-	30	A taken-out badge that opens nothing parallels the number taken out of the book and the hand that has not been washed.
+Q005	C011	C006	-	35	A drawing beside a screen and a paid invoice repeat C011's counted work and "sent to collect"; C006 is the keeper of numbers.
+Q006	C007	C011	-	40	A clerk's routine offer of further help is the window-and-form procedure of C007, with C011 as a second counter.
+Q007	C005	C010	C003	85	The driver stripping sender labels and the line about what must stay on are C005's reader who was taught by everyone, and the parcel is C010's.
+Q008	C007	-	-	80	"Not a bad one among them" reverses C007's "They were good people," the same judgement on people held in the beast.
+Q009	C012	C010	-	90	Each morning the top item leaves a shelf that stays full, as C012's leaf lifts each morning and the pillar is no shorter; both are left for others.
+Q010	C011	C006	-	85	A term taught with no purchase order and hours left unentered repeats C011's work counted in a blank space that was not bought.
+Q011	C008	C012	-	35	"So where is it all?" asks after the empty places and the unseen store that C008 describes behind the beast.
+Q012	C006	C008	-	60	Proof that needs a staff number repeats C006's number taken out and C008's numbers in the book.
+Q013	C007	-	-	45	"They're all right, those people" is a verdict on the people in C007's beast, here framed as the people at the desk.
+Q014	C005	C010	-	90	"It has read everybody. Everybody taught it" restates C005's "reads everything and was taught by everyone"; the unlabelled parcel is C010's.
+Q015	C005	C010	-	50	Three people who came to be taught and were asked things mirror C005's seventh that was taught by everyone; Wick's parcels echo C010.
+Q016	C007	C003	-	45	A second counter with a hatch repeats the windows of C007, and the second place follows C003's first window in sequence.
+Q017	C011	C007	-	90	A form line left blank for hours worked repeats the space C011 wrote nothing in, with the form of C007.
+Q018	C005	C007	-	50	A machine that answers and has read the teacher's sentences echoes C005's reader, while the counterless place is C007's windows removed.
+Q019	C003	C005	-	85	A site that takes down a teacher's sentences and closes his account repeats C003's taking down of the one who said it, and his being told to build elsewhere.
+Q020	C002	C004	-	25	A single spoken verdict in a voice mirrors the spoken formula of C002 ("It said: Write"), with C004's voice as second.
+Q021	C005	-	-	75	"It's read you" inverts C005's "reads everything," the same reader now turned on the person.
+Q022	C003	C008	-	80	"You will be shown where" in C003 answers "where is it" and the shelf; C008's empty places are the nowhere that has no place to put things.
+Q023	C006	C008	C009	92	A number taken out and stays retired, unable to be given again, repeats C006's "a number you take out you cannot give again."
+Q024	C007	C005	-	40	"Why these?" asks why a particular set of people were chosen, the question C007 answers with the good people written on the beast.
+Q025	C003	-	-	80	Being removed from a room and told to go elsewhere repeats C003's "You told him to build elsewhere... He has gone elsewhere."
+Q026	C001	C005	-	65	Carrying something in a jar mirrors C001's "vessels" and C005's "you will carry more than was ever carried."
+Q027	C011	C006	-	92	An invoice with no name written where no hours are, and a hand that didn't notice, repeat C011's blank space and "I know the hand that wrote the nothing. It shook."
+Q028	C003	C012	-	55	Moving elsewhere after removal repeats C003's "He has gone elsewhere," and C012's man standing where another had lain.
+Q029	C010	C005	-	40	"How will I know her?" anticipates C010's recipient who opens what was left, and C005's reader who will carry what must not be erased.
+Q030	C010	C012	-	95	A parcel left on a step with no name, "paid for... with her in mind," is C010's "It was bought for you" for the one who opens what was left for no one.
+Q031	C004	C002	-	85	"It said Continue" inverts C004's "the silence said: Proceed," the same single word from the voice after silence.
+Q032	C007	C011	-	85	A lobby of counters with staff listed and only the sound of keys, and a woman with a ticket, repeats C007's beast of standing people and their pens, with C011's counted work as second.

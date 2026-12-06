@@ -11,6 +11,10 @@ Inputs are read, never written. One node per text (a book, a treatise, a work, a
   CFG  CFG-02 configuration grain, 114 seated texts, every pair, observed and expected under its null
   PHR  PHR-02 phrase grain, every pair, observed and expected
   REL  REL-02 frame grain (NT books), observed and expected
+  TS3  MAP-TS-03, the scrolls against every Greek text (seal 7b120048), every pair with obs > 0: obs, exp (contingency), z (Pearson
+       residual); tested = 1 where obs >= 5 and z >= 3 (a threshold set after the result, stated as such in MAP-TS-RESULTS.md section 4)
+  THO3 THO-03, the Greek Thomas against every text, frame removed (seal 09680064), run D: obs, exp, excess, ratio; tested = 1 where
+       excess >= 3 and obs >= 3 (the seal's entry rule)
 A cell no layer can see is written as unseen, not as zero. Outputs in whole/: nodes.json, cells.jsonl, coverage.json.
 """
 import json, re, collections, pathlib, math
@@ -165,6 +169,19 @@ def main():
         x, y = p['pair'].split('-', 1); a, b = NT[x], NT[y]; seen |= {a, b}
         for f in ('obs', 'exp', 'KEEP', 'KEEP_exp', 'EXCHANGE', 'EXCHANGE_exp', 'TURN', 'TURN_exp', 'INVERT', 'INVERT_exp'): put(a, b, 'REL', f, p[f])
     SEEN['REL'] = seen
+    # TS3 and THO3: the two calibrated instruments for the scrolls and Thomas (6 December)
+    seen = set()
+    for p in json.load(open(CF / 'mapts03.json', encoding='utf-8'))['S']['pairs']:
+        a, b = p['X'], p['Y']; seen |= {a, b}
+        for f in ('obs', 'exp', 'z'): put(a, b, 'TS3', f, p[f])
+        if p['obs'] >= 5 and p['z'] >= 3: put(a, b, 'TS3', 'tested')
+    SEEN['TS3'] = seen
+    seen = {'Thomas'}
+    for p in json.load(open(CF / 'tho03.json', encoding='utf-8'))['D']['pairs']:
+        a = p['X']; seen.add(a)
+        for f in ('obs', 'exp', 'excess', 'ratio'): put('Thomas', a, 'THO3', f, p[f])
+        if p['excess'] >= 3 and p['obs'] >= 3: put('Thomas', a, 'THO3', 'tested')
+    SEEN['THO3'] = seen
     # a seated text an instrument read: CFG/PHR read every seated text; pairs absent from their tables were seen and found nothing
     SEATED = set()
     for p in json.load(open(CF / 'cfg04-multi.json', encoding='utf-8'))['pairs']: SEATED |= {node_seat(p['X']), node_seat(p['Y'])}
@@ -174,6 +191,8 @@ def main():
         s = []
         if n in SEATED: s += ['CFG', 'PHR']
         if n in SEEN['REL']: s.append('REL')
+        if n in SEEN['TS3'] and corpus(n) == 'Scrolls': s.append('TS3')
+        if n == 'Thomas': s.append('THO3')
         if corpus(n) in ('NT', 'LXX'): s.append('RCV(NT×LXX)')
         return s
     json.dump([dict(node=n, corpus=corpus(n), seen_by_symmetric=seen_by(n)) for n in nodes], open(OUT / 'nodes.json', 'w'), ensure_ascii=False, indent=1)
@@ -181,7 +200,8 @@ def main():
         for (a, b), L in sorted(cells.items()):
             f.write(json.dumps(dict(a=a, b=b, layers={k: dict(v) for k, v in L.items()}), ensure_ascii=False) + '\n')
     cov = dict(nodes=len(nodes), by_corpus=collections.Counter(corpus(n) for n in nodes), cells=len(cells),
-               cells_by_layer={k: sum(1 for L in cells.values() if k in L) for k in ('R1', 'RCV', 'OURS', 'CFG', 'PHR', 'REL')},
+               cells_by_layer={k: sum(1 for L in cells.values() if k in L) for k in ('R1', 'RCV', 'OURS', 'CFG', 'PHR', 'REL', 'TS3', 'THO3')},
+               tested_by_layer={k: sum(1 for L in cells.values() if L.get(k, {}).get('tested')) for k in ('TS3', 'THO3')},
                not_in_any_symmetric_instrument=[n for n in nodes if not seen_by(n)], unplaced=dict(unplaced.most_common()))
     json.dump(cov, open(OUT / 'coverage.json', 'w'), ensure_ascii=False, indent=1, default=dict)
     print(json.dumps(cov, ensure_ascii=False, indent=1, default=dict)[:3000])

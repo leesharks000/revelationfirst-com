@@ -1,10 +1,10 @@
-# MAP-TS-01 and MAP-TS-02: Thomas and the scrolls against every text — results
+# MAP-TS-01, -02, -03: Thomas and the scrolls against every text — results
 
 Seals: SEAL-MAP-TS-01.md (9f1b8ce9…), SEAL-MAP-TS-02.md (ee9b0593…), each sealed before its run. Instruments: mapts01.py, mapts02.py. Outputs: mapts01-T.json, mapts01-S.json, mapts01-S1diag.json (diagnosis, after the result), mapts02.json; logs mapts01-S.log, mapts02.log. Not committed.
 
 After MAP-TS-01 ran, mapts01.py was edited once, to add an optional diagnostic dump (environment variable DIAG). The sealed computation is unchanged. Hash now: efe543c1…
 
-**Standing in one line: neither instrument calibrates. Thomas and the scrolls are still not in the whole map as tested relations.** What each failure shows, and the route each points to, are below.
+**Standing in one line (6 December, after MAP-TS-03 and THO-02): both now calibrate.** The scrolls enter through MAP-TS-03 (§4). Thomas enters through THO-02 (THO-01-RESULTS.md §4). The failures of MAP-TS-01/02 below are kept as the record of how each route was found.
 
 ## 1. Thomas (MAP-TS-01, part T)
 
@@ -65,3 +65,59 @@ The Sabbath Songs beside Revelation match the received comparison, the heavenly 
    - **A sharper bridge.** Take each Greek stem's first lexeme only, or weight lexemes by the bridge's Dice score. Sealed before it is looked at.
 2. **Thomas, by bridge.** Seat a Sahidic NT (Coptic SCRIPTORIUM, CC-BY) and learn a Coptic–Greek bridge. That would be a new seating in the originals library, which is the author's to rule. Until then Thomas is mapped only by the programme's own rows.
 3. **The papyri at phrase grain**, through PHR-02's instrument, sealed with the papyri's own sayings against the Coptic as calibration once the bridge exists.
+
+## 4. MAP-TS-03: calibrates
+
+Seal: SEAL-MAP-TS-03.md (7b120048…), sealed before the run. Instrument: mapts03.py (MAP-TS-02 with three changes); output mapts03.json; log mapts03.log. Runtime 6 s. The Septuagint is the repaired seat.
+
+The three changes, together:
+1. **Bridge:** each Greek feature reaches only its top Hebrew lexeme, at Dice ≥ 0.20.
+2. **Expectation:** the contingency expectation on raw counts, scored by Pearson residual.
+3. **Calibration:** on targets never examined, the ten continuous pesharim.
+
+| test | result |
+|---|---|
+| **P1, pesharim to their own book (primary, A)** | **8 of 10, sealed threshold 7: holds.** Chance about 2% each. |
+| P1 on B / C / raw counts | 8 / 7 / 6 |
+| 1QpHab → Habakkuk (seen, not counted) | first, z 60.1 |
+| P2, biblical scrolls to their own book (seen, reported) | **88 of 108**, against 11 (MAP-TS-01) and 20 of 54 (MAP-TS-02) |
+
+**The pesharim:**
+- **Placed:** 4Q169 → Nahum (z 41.9), 4Q171 → Psalms, 4Q161, 4Q162 and 4Q163 → Isaiah, 4Q166 and 4Q167 → Hosea, 1Q14 → Micah.
+- **Missed:** 4Q165 (Ruth first, Isaiah second) and 1Q16 (Jeremiah first).
+
+**What made the difference.** The redeal null of MAP-TS-01/02 subtracted the very vocabulary that places a scroll. The contingency expectation compares each pair with both texts' general rates instead. With one lexeme per Greek feature, the bridge stops spraying links.
+
+**Sanity on the unexamined, from the map** (obs ≥ 5):
+- 11Q19, the Temple Scroll → Numbers, Leviticus, Ezekiel, Deuteronomy;
+- 4Q174, the Florilegium → 3 and 2 Kingdoms (the Nathan oracle);
+- 1QM, the War Scroll → Josephus's War, Antiquities, 1 Maccabees, Judith;
+- 4Q225, Pseudo-Jubilees → Romans (z 32.8), Galatians (z 23.9), Genesis. 4Q225 retells Gen 15:6, Abraham believed and it was reckoned;
+- the Songs of the Sabbath Sacrifice: 11Q17 → Ezekiel, then Revelation (z 15.5); 4Q405 → Ezekiel, then Revelation (z 9.5).
+
+**P3, the map.**
+- 7,806 pairs with obs > 0; 2,155 at z > 3.
+- The seal fixed the statistic but not an entry threshold. Pearson residuals are unstable where E is tiny: Galatians–4Q521 has 5 observed against an expected 0.012.
+- So the reading list taken is obs ≥ 5 and z ≥ 3: 1,329 pairs, 80 of them with an NT book. This threshold was set after the result and is stated as such.
+- The pairs go to the whole map as tested relations, with obs, exp and z carried in every cell, so a later stricter rule can re-cut them.
+
+**NT partners at obs ≥ 5, by z:**
+
+| NT book | scroll partners |
+|---|---|
+| Revelation | 11Q17 (15.5), 4Q365 (10.4), 4Q405 (9.5), 4Q432 (7.4), 4Q525 (6.9) |
+| Matthew | 4Q389 (13.2), 4Q388a (9.5), 4Q379 (6.4), 4Q223–224 (6.2) |
+| Luke | 4Q389, 4Q388a, 4Q204 Enoch (8.4), 4Q379, 4Q176 |
+| John | 11Q14 (14.8), 4Q285 (10.6), 4Q223–224, 4Q252 |
+| Acts | 4Q223–224 (10.4), 4Q389, 4Q522 |
+| Romans | 4Q225 (32.8), 4Q166 (14.1), 1QS (10.1), 4Q223–224 |
+| Galatians | 4Q521 (46.2), 4Q225 (23.9) |
+| Hebrews | 4Q512, 4Q225, 4Q223–224, 4Q258 |
+| James | 4Q393 (14.0), 4Q504 (10.2), 1QHa |
+| 1 Corinthians | 4Q408 (20.0), 1QM, 1QS |
+| Ephesians | 4Q220, 4Q219, 11Q20, CD, 11Q19 |
+| 2 Peter | 1QS (5.5) |
+
+## 5. Next
+- **Integration.** Put MAP-TS-03's pairs and THO-02's rows into `whole/` (build_whole stage 1) as tested layers, carrying obs, exp, z/excess and the seal.
+- **Read the strongest NT–scroll pairs as places,** using the verse–line links behind them: 4Q225 with Romans 4 and Galatians 3; 4Q521 with Galatians; 11Q17 and 4Q405 with Revelation; 11Q14 and 4Q285 with John.

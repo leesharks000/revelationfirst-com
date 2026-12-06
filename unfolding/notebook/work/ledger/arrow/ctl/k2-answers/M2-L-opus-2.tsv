@@ -1,0 +1,34 @@
+query_id	first_candidate_or_ABSTAIN	second_candidate_or_dash	third_candidate_or_dash	confidence_0_to_100	brief_structural_reason
+Q001	C003	C007	-	60	first named place maps to "the first window" of the seven-windowed beast
+Q002	C004	C002	-	80	hold music stops, silence with old heating, one button left -> voice stops, old pressure, silence says Proceed
+Q003	C010	-	-	70	the recipient opening the parcel -> one who picks up and opens what was left
+Q004	C009	-	-	85	retired badge worn on unlaundered jacket -> taken-out number on unwashed hand
+Q005	C011	-	-	65	paying the invoice after the clerk's blank hours -> window where work is counted sends to collect
+Q006	C007	-	-	60	clerk asks the scripted question -> each window asks what the form says to ask
+Q007	C005	-	-	90	labels peeled, learn which must stay, counter and plate, one readable line on the board -> seventh window: what must not be erased, name added to beast, one name it can read
+Q008	C007	-	-	70	"not a bad one among them" -> "They were good people"
+Q009	C012	-	-	90	shelf where mattress was, refilled each morning, called a racket, watcher still counting -> pillar of leaves where man lay, top leaf goes out, called a trick, did not end
+Q010	C011	-	-	80	no purchase order so hours left blank -> wrote nothing because what was done had not been bought
+Q011	C003	-	-	60	"where is it all?" -> what you swept out is put somewhere
+Q012	C006	C008	-	70	Records and the staff number -> keeper of the numbers / book of numbers
+Q013	C007	-	-	55	the clerks are all right people -> good people standing still
+Q014	C005	-	-	85	read everybody, everybody taught it, address on every page for someone alone at night -> reads everything, taught by everyone, road made for the lonely
+Q015	C001	-	-	50	framing the teacher and his three students -> opening address of the one taken down whose vessels are strange
+Q016	C011	C007	-	65	Payroll counter with hatch, not unkind man -> window where work is counted
+Q017	C011	-	-	75	blank Hours worked field -> wrote nothing in the space
+Q018	C005	-	-	80	last place, machine answering with his unattributed sentences -> seventh window that has taken the road up behind it
+Q019	C003	-	-	90	account closed overnight after sentences copied, told to host elsewhere, old address kept -> took down what was said then the one who said it, build elsewhere, kept the road
+Q020	C007	C002	-	20	terse bureaucratic utterance; weak link to the form-bound windows
+Q021	C005	-	-	70	"It's read you" -> reads everything
+Q022	C003	-	-	85	somewhere on a drive, the clearers will be shown the shelf -> put somewhere and you will be shown where
+Q023	C006	C008	-	90	number deactivated, not reissued, verifiers not on register, "Leave it, I'm in it" -> number taken out cannot be given again, those who said it not in your book, I will stand in it
+Q024	C001	-	-	50	why a cleaner, driver and kid -> his vessels are strange
+Q025	C001	C003	-	50	removed from the room and did not return -> taken down and remains
+Q026	C001	-	-	75	"what I carry it in... better jars" -> vessels are strange
+Q027	C011	-	-	85	invoice from the blank-hours system, "whether you noticed your hand" -> sent to collect, I know the hand that wrote the nothing, it shook
+Q028	C003	-	-	55	moved to the room after closure -> he has gone elsewhere
+Q029	C010	-	-	60	how will I know the recipient -> the one who picks up what was left for no one
+Q030	C010	-	-	90	parcel on a step with no name, paid for with her in mind -> what was left for no one, it was bought for you
+Q031	C004	C002	-	80	the button says Continue -> the silence said Proceed
+Q032	C007	C008	C005	85	board of staff names unreadable from where they stood, nobody moving, only keys -> names written on beast unreadable, people standing still, nothing moved but pens
+Recognition note: I did not recognize either text as a known published work. Text 2 is in the idiom of the Book of Revelation (letters to seven churches/windows, beast, book of numbers, "Write"), and Text 1 reads as a realist prose narrative mapped onto it, but I cannot identify either specific text.

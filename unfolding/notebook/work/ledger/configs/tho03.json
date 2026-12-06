@@ -1,0 +1,7127 @@
+{
+ "seal": "09680064cb6b6f720d7d24789738c7e8160bcd9fb9cb86210fbaf33d087eae5d",
+ "D": {
+  "R1": {
+   "top100_share": 0.753,
+   "hits": 58,
+   "of": 77,
+   "null_share": 0.0401,
+   "p_a": 0.0,
+   "median_rank": 7.0,
+   "null_median": 3905.5,
+   "p_b": 0.0,
+   "holds": true
+  },
+  "ranks": {
+   "1": 191,
+   "2": 206,
+   "3": 427,
+   "4": 2,
+   "5": 73,
+   "6": 26,
+   "8": 30,
+   "9": 3,
+   "10": 8,
+   "11": 6767,
+   "12": 9051,
+   "13": 2078,
+   "14": 1,
+   "15": 109,
+   "16": 455,
+   "20": 7,
+   "21": 455,
+   "22": 930,
+   "23": 15,
+   "24": 41,
+   "26": 3,
+   "30": 36,
+   "31": 1,
+   "32": 1,
+   "33": 1,
+   "34": 3,
+   "35": 7,
+   "36": 2,
+   "38": 1033,
+   "39": 1,
+   "40": 17,
+   "41": 2,
+   "43": 50,
+   "44": 3,
+   "45": 1,
+   "47": 2,
+   "51": 2035,
+   "52": 1452,
+   "54": 2,
+   "55": 2,
+   "57": 1,
+   "58": 19,
+   "61": 374,
+   "62": 1,
+   "63": 3,
+   "64": 17,
+   "65": 1,
+   "66": 3,
+   "67": 2632,
+   "68": 1,
+   "69": 6,
+   "71": 473,
+   "72": 1788,
+   "73": 1,
+   "75": 2,
+   "76": 1,
+   "78": 2,
+   "79": 10,
+   "82": 98,
+   "86": 1,
+   "89": 153,
+   "90": 1,
+   "91": 1,
+   "92": 49,
+   "93": 1,
+   "94": 1,
+   "95": 3,
+   "96": 12,
+   "99": 16,
+   "100": 86,
+   "101": 3,
+   "103": 72,
+   "104": 4,
+   "107": 2,
+   "109": 1,
+   "110": 2479,
+   "113": 22
+  },
+  "pairs": [
+   {
+    "X": "John",
+    "corpus": "NT",
+    "obs": 77,
+    "exp": 63.88,
+    "excess": 13.12,
+    "ratio": 1.21
+   },
+   {
+    "X": "Luke",
+    "corpus": "NT",
+    "obs": 74,
+    "exp": 62.79,
+    "excess": 11.21,
+    "ratio": 1.18
+   },
+   {
+    "X": "Matthew",
+    "corpus": "NT",
+    "obs": 72,
+    "exp": 62.77,
+    "excess": 9.23,
+    "ratio": 1.15
+   },
+   {
+    "X": "Mark",
+    "corpus": "NT",
+    "obs": 50,
+    "exp": 41.98,
+    "excess": 8.02,
+    "ratio": 1.19
+   },
+   {
+    "X": "Revelation",
+    "corpus": "NT",
+    "obs": 16,
+    "exp": 12.06,
+    "excess": 3.94,
+    "ratio": 1.33
+   },
+   {
+    "X": "LXX Ezekiel",
+    "corpus": "LXX",
+    "obs": 26,
+    "exp": 22.61,
+    "excess": 3.39,
+    "ratio": 1.15
+   },
+   {
+    "X": "1 John",
+    "corpus": "NT",
+    "obs": 15,
+    "exp": 11.79,
+    "excess": 3.21,
+    "ratio": 1.27
+   },
+   {
+    "X": "LXX Daniel",
+    "corpus": "LXX",
+    "obs": 15,
+    "exp": 12.19,
+    "excess": 2.81,
+    "ratio": 1.23
+   },
+   {
+    "X": "Romans",
+    "corpus": "NT",
+    "obs": 19,
+    "exp": 16.26,
+    "excess": 2.74,
+    "ratio": 1.17
+   },
+   {
+    "X": "LXX Lamentations",
+    "corpus": "LXX",
+    "obs": 5,
+    "exp": 2.46,
+    "excess": 2.54,
+    "ratio": 2.03
+   },
+   {
+    "X": "LXX 2 Maccabees",
+    "corpus": "LXX",
+    "obs": 4,
+    "exp": 1.48,
+    "excess": 2.52,
+    "ratio": 2.69
+   },
+   {
+    "X": "Acts",
+    "corpus": "NT",
+    "obs": 20,
+    "exp": 17.56,
+    "excess": 2.44,
+    "ratio": 1.14
+   },
+   {
+    "X": "LXX Zechariah",
+    "corpus": "LXX",
+    "obs": 8,
+    "exp": 5.94,
+    "excess": 2.06,
+    "ratio": 1.35
+   },
+   {
+    "X": "LXX Joel",
+    "corpus": "LXX",
+    "obs": 2,
+    "exp": 0.68,
+    "excess": 1.32,
+    "ratio": 2.96
+   },
+   {
+    "X": "2 Timothy",
+    "corpus": "NT",
+    "obs": 2,
+    "exp": 0.99,
+    "excess": 1.01,
+    "ratio": 2.02
+   },
+   {
+    "X": "Philo Quis rerum divinarum heres sit",
+    "corpus": "Philo",
+    "obs": 1,
+    "exp": 0.01,
+    "excess": 0.98,
+    "ratio": 66.67
+   },
+   {
+    "X": "LXX Song of Songs",
+    "corpus": "LXX",
+    "obs": 3,
+    "exp": 2.03,
+    "excess": 0.97,
+    "ratio": 1.47
+   },
+   {
+    "X": "Philo De somniis",
+    "corpus": "Philo",
+    "obs": 1,
+    "exp": 0.12,
+    "excess": 0.88,
+    "ratio": 8.33
+   },
+   {
+    "X": "Josephus War",
+    "corpus": "Josephus",
+    "obs": 2,
+    "exp": 1.31,
+    "excess": 0.69,
+    "ratio": 1.52
+   },
+   {
+    "X": "LXX Obadiah",
+    "corpus": "LXX",
+    "obs": 1,
+    "exp": 0.34,
+    "excess": 0.66,
+    "ratio": 2.94
+   },
+   {
+    "X": "LXX Judith",
+    "corpus": "LXX",
+    "obs": 3,
+    "exp": 2.5,
+    "excess": 0.5,
+    "ratio": 1.2
+   },
+   {
+    "X": "LXX Amos",
+    "corpus": "LXX",
+    "obs": 3,
+    "exp": 2.53,
+    "excess": 0.47,
+    "ratio": 1.18
+   },
+   {
+    "X": "LXX Deuteronomy",
+    "corpus": "LXX",
+    "obs": 25,
+    "exp": 24.56,
+    "excess": 0.44,
+    "ratio": 1.02
+   },
+   {
+    "X": "LXX Wisdom",
+    "corpus": "LXX",
+    "obs": 4,
+    "exp": 3.61,
+    "excess": 0.39,
+    "ratio": 1.11
+   },
+   {
+    "X": "2 Thessalonians",
+    "corpus": "NT",
+    "obs": 1,
+    "exp": 0.75,
+    "excess": 0.25,
+    "ratio": 1.33
+   },
+   {
+    "X": "LXX Baruch",
+    "corpus": "LXX",
+    "obs": 12,
+    "exp": 11.76,
+    "excess": 0.24,
+    "ratio": 1.02
+   },
+   {
+    "X": "LXX Haggai",
+    "corpus": "LXX",
+    "obs": 2,
+    "exp": 1.82,
+    "excess": 0.18,
+    "ratio": 1.1
+   },
+   {
+    "X": "LXX Proverbs",
+    "corpus": "LXX",
+    "obs": 19,
+    "exp": 18.83,
+    "excess": 0.17,
+    "ratio": 1.01
+   },
+   {
+    "X": "LXX Micah",
+    "corpus": "LXX",
+    "obs": 3,
+    "exp": 2.89,
+    "excess": 0.11,
+    "ratio": 1.04
+   },
+   {
+    "X": "LXX Habakkuk",
+    "corpus": "LXX",
+    "obs": 1,
+    "exp": 0.9,
+    "excess": 0.1,
+    "ratio": 1.11
+   },
+   {
+    "X": "LXX Ruth",
+    "corpus": "LXX",
+    "obs": 2,
+    "exp": 1.98,
+    "excess": 0.02,
+    "ratio": 1.01
+   },
+   {
+    "X": "Philo De virtutibus",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo Quod deterius potiori insidiari soleat",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo In Flaccum",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De migratione Abrahami",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De vita contemplativa",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De Josepho",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo Quod omnis probus liber sit",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De Cherubim",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De sobrietate",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo Quod deus sit immutabilis",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De Abrahamo",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De congressu eruditionis gratia",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De gigantibus",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De fuga et inventione",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo Legatio ad Gaium",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De decalogo",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De vita Mosis",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.03,
+    "excess": -0.03,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De mutatione nominum",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.04,
+    "excess": -0.04,
+    "ratio": 0.0
+   },
+   {
+    "X": "Titus",
+    "corpus": "NT",
+    "obs": 0,
+    "exp": 0.05,
+    "excess": -0.05,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De ebrietate",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.05,
+    "excess": -0.05,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De agricultura",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.06,
+    "excess": -0.06,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De specialibus legibus",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.06,
+    "excess": -0.06,
+    "ratio": 0.0
+   },
+   {
+    "X": "Josephus Life",
+    "corpus": "Josephus",
+    "obs": 0,
+    "exp": 0.07,
+    "excess": -0.07,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De plantatione",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.09,
+    "excess": -0.09,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De confusione linguarum",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.1,
+    "excess": -0.1,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De posteritate Caini",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.1,
+    "excess": -0.1,
+    "ratio": 0.0
+   },
+   {
+    "X": "LXX 4 Maccabees",
+    "corpus": "LXX",
+    "obs": 2,
+    "exp": 2.13,
+    "excess": -0.13,
+    "ratio": 0.94
+   },
+   {
+    "X": "Philemon",
+    "corpus": "NT",
+    "obs": 0,
+    "exp": 0.13,
+    "excess": -0.13,
+    "ratio": 0.0
+   },
+   {
+    "X": "Jude",
+    "corpus": "NT",
+    "obs": 0,
+    "exp": 0.17,
+    "excess": -0.17,
+    "ratio": 0.0
+   },
+   {
+    "X": "LXX Malachi",
+    "corpus": "LXX",
+    "obs": 0,
+    "exp": 0.2,
+    "excess": -0.2,
+    "ratio": 0.0
+   },
+   {
+    "X": "LXX Nahum",
+    "corpus": "LXX",
+    "obs": 0,
+    "exp": 0.27,
+    "excess": -0.27,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo Legum allegoriarum",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.28,
+    "excess": -0.28,
+    "ratio": 0.0
+   },
+   {
+    "X": "Josephus Against Apion",
+    "corpus": "Josephus",
+    "obs": 0,
+    "exp": 0.29,
+    "excess": -0.29,
+    "ratio": 0.0
+   },
+   {
+    "X": "1 Peter",
+    "corpus": "NT",
+    "obs": 4,
+    "exp": 4.31,
+    "excess": -0.31,
+    "ratio": 0.93
+   },
+   {
+    "X": "3 John",
+    "corpus": "NT",
+    "obs": 0,
+    "exp": 0.31,
+    "excess": -0.31,
+    "ratio": 0.0
+   },
+   {
+    "X": "LXX Judges",
+    "corpus": "LXX",
+    "obs": 6,
+    "exp": 6.49,
+    "excess": -0.49,
+    "ratio": 0.92
+   },
+   {
+    "X": "LXX Zephaniah",
+    "corpus": "LXX",
+    "obs": 0,
+    "exp": 0.51,
+    "excess": -0.51,
+    "ratio": 0.0
+   },
+   {
+    "X": "LXX 3 Maccabees",
+    "corpus": "LXX",
+    "obs": 0,
+    "exp": 0.51,
+    "excess": -0.51,
+    "ratio": 0.0
+   },
+   {
+    "X": "James",
+    "corpus": "NT",
+    "obs": 3,
+    "exp": 3.51,
+    "excess": -0.51,
+    "ratio": 0.85
+   },
+   {
+    "X": "2 John",
+    "corpus": "NT",
+    "obs": 0,
+    "exp": 0.55,
+    "excess": -0.55,
+    "ratio": 0.0
+   },
+   {
+    "X": "LXX Jonah",
+    "corpus": "LXX",
+    "obs": 0,
+    "exp": 0.6,
+    "excess": -0.6,
+    "ratio": 0.0
+   },
+   {
+    "X": "LXX Epistle of Jeremiah",
+    "corpus": "LXX",
+    "obs": 2,
+    "exp": 2.71,
+    "excess": -0.71,
+    "ratio": 0.74
+   },
+   {
+    "X": "2 Peter",
+    "corpus": "NT",
+    "obs": 0,
+    "exp": 0.73,
+    "excess": -0.73,
+    "ratio": 0.0
+   },
+   {
+    "X": "Colossians",
+    "corpus": "NT",
+    "obs": 4,
+    "exp": 4.75,
+    "excess": -0.75,
+    "ratio": 0.84
+   },
+   {
+    "X": "Josephus Antiquities",
+    "corpus": "Josephus",
+    "obs": 1,
+    "exp": 1.76,
+    "excess": -0.76,
+    "ratio": 0.57
+   },
+   {
+    "X": "1 Timothy",
+    "corpus": "NT",
+    "obs": 2,
+    "exp": 2.8,
+    "excess": -0.8,
+    "ratio": 0.71
+   },
+   {
+    "X": "LXX Hosea",
+    "corpus": "LXX",
+    "obs": 1,
+    "exp": 2.32,
+    "excess": -1.32,
+    "ratio": 0.43
+   },
+   {
+    "X": "LXX 1 Esdras",
+    "corpus": "LXX",
+    "obs": 6,
+    "exp": 7.36,
+    "excess": -1.36,
+    "ratio": 0.81
+   },
+   {
+    "X": "2 Corinthians",
+    "corpus": "NT",
+    "obs": 8,
+    "exp": 9.43,
+    "excess": -1.43,
+    "ratio": 0.85
+   },
+   {
+    "X": "1 Thessalonians",
+    "corpus": "NT",
+    "obs": 3,
+    "exp": 4.46,
+    "excess": -1.46,
+    "ratio": 0.67
+   },
+   {
+    "X": "LXX Joshua",
+    "corpus": "LXX",
+    "obs": 8,
+    "exp": 9.47,
+    "excess": -1.47,
+    "ratio": 0.84
+   },
+   {
+    "X": "Hebrews",
+    "corpus": "NT",
+    "obs": 4,
+    "exp": 5.49,
+    "excess": -1.49,
+    "ratio": 0.73
+   },
+   {
+    "X": "LXX Odes",
+    "corpus": "LXX",
+    "obs": 2,
+    "exp": 3.59,
+    "excess": -1.59,
+    "ratio": 0.56
+   },
+   {
+    "X": "LXX Esther",
+    "corpus": "LXX",
+    "obs": 4,
+    "exp": 5.62,
+    "excess": -1.62,
+    "ratio": 0.71
+   },
+   {
+    "X": "Philippians",
+    "corpus": "NT",
+    "obs": 1,
+    "exp": 2.62,
+    "excess": -1.62,
+    "ratio": 0.38
+   },
+   {
+    "X": "Ephesians",
+    "corpus": "NT",
+    "obs": 5,
+    "exp": 6.71,
+    "excess": -1.71,
+    "ratio": 0.75
+   },
+   {
+    "X": "LXX Job",
+    "corpus": "LXX",
+    "obs": 36,
+    "exp": 38.24,
+    "excess": -2.24,
+    "ratio": 0.94
+   },
+   {
+    "X": "LXX Psalms of Solomon",
+    "corpus": "LXX",
+    "obs": 7,
+    "exp": 9.28,
+    "excess": -2.28,
+    "ratio": 0.75
+   },
+   {
+    "X": "LXX Numbers",
+    "corpus": "LXX",
+    "obs": 12,
+    "exp": 14.28,
+    "excess": -2.28,
+    "ratio": 0.84
+   },
+   {
+    "X": "LXX Psalms",
+    "corpus": "LXX",
+    "obs": 50,
+    "exp": 52.71,
+    "excess": -2.71,
+    "ratio": 0.95
+   },
+   {
+    "X": "LXX 4 Kingdoms",
+    "corpus": "LXX",
+    "obs": 8,
+    "exp": 10.78,
+    "excess": -2.78,
+    "ratio": 0.74
+   },
+   {
+    "X": "LXX 1 Kingdoms",
+    "corpus": "LXX",
+    "obs": 9,
+    "exp": 11.81,
+    "excess": -2.81,
+    "ratio": 0.76
+   },
+   {
+    "X": "LXX Jeremiah",
+    "corpus": "LXX",
+    "obs": 31,
+    "exp": 33.85,
+    "excess": -2.85,
+    "ratio": 0.92
+   },
+   {
+    "X": "LXX Genesis",
+    "corpus": "LXX",
+    "obs": 30,
+    "exp": 32.97,
+    "excess": -2.97,
+    "ratio": 0.91
+   },
+   {
+    "X": "LXX 1 Paralipomena",
+    "corpus": "LXX",
+    "obs": 5,
+    "exp": 8.1,
+    "excess": -3.1,
+    "ratio": 0.62
+   },
+   {
+    "X": "LXX 1 Maccabees",
+    "corpus": "LXX",
+    "obs": 9,
+    "exp": 12.95,
+    "excess": -3.95,
+    "ratio": 0.69
+   },
+   {
+    "X": "LXX 2 Kingdoms",
+    "corpus": "LXX",
+    "obs": 4,
+    "exp": 7.99,
+    "excess": -3.99,
+    "ratio": 0.5
+   },
+   {
+    "X": "LXX 3 Kingdoms",
+    "corpus": "LXX",
+    "obs": 10,
+    "exp": 14.07,
+    "excess": -4.07,
+    "ratio": 0.71
+   },
+   {
+    "X": "LXX Leviticus",
+    "corpus": "LXX",
+    "obs": 13,
+    "exp": 17.28,
+    "excess": -4.28,
+    "ratio": 0.75
+   },
+   {
+    "X": "LXX Sirach",
+    "corpus": "LXX",
+    "obs": 31,
+    "exp": 35.64,
+    "excess": -4.64,
+    "ratio": 0.87
+   },
+   {
+    "X": "LXX 2 Paralipomena",
+    "corpus": "LXX",
+    "obs": 5,
+    "exp": 10.24,
+    "excess": -5.24,
+    "ratio": 0.49
+   },
+   {
+    "X": "Galatians",
+    "corpus": "NT",
+    "obs": 0,
+    "exp": 5.26,
+    "excess": -5.26,
+    "ratio": 0.0
+   },
+   {
+    "X": "LXX 2 Esdras",
+    "corpus": "LXX",
+    "obs": 5,
+    "exp": 10.92,
+    "excess": -5.92,
+    "ratio": 0.46
+   },
+   {
+    "X": "LXX Isaiah",
+    "corpus": "LXX",
+    "obs": 16,
+    "exp": 22.38,
+    "excess": -6.38,
+    "ratio": 0.72
+   },
+   {
+    "X": "LXX Exodus",
+    "corpus": "LXX",
+    "obs": 10,
+    "exp": 16.86,
+    "excess": -6.86,
+    "ratio": 0.59
+   },
+   {
+    "X": "1 Corinthians",
+    "corpus": "NT",
+    "obs": 11,
+    "exp": 18.03,
+    "excess": -7.03,
+    "ratio": 0.61
+   },
+   {
+    "X": "LXX Tobit",
+    "corpus": "LXX",
+    "obs": 3,
+    "exp": 10.97,
+    "excess": -7.97,
+    "ratio": 0.27
+   }
+  ],
+  "best5": {
+   "0": [
+    [
+     "LXX 3 Kingdoms",
+     "2:14"
+    ],
+    [
+     "LXX Jeremiah",
+     "23:24"
+    ],
+    [
+     "LXX Jeremiah",
+     "25:13"
+    ],
+    [
+     "LXX 1 Kingdoms",
+     "3:17"
+    ],
+    [
+     "Romans",
+     "4:23"
+    ]
+   ],
+   "1": [
+    [
+     "Mark",
+     "1:37"
+    ],
+    [
+     "John",
+     "7:36"
+    ],
+    [
+     "Revelation",
+     "9:6"
+    ],
+    [
+     "LXX Jeremiah",
+     "36:13"
+    ],
+    [
+     "LXX Proverbs",
+     "8:17"
+    ]
+   ],
+   "2": [
+    [
+     "LXX Psalms",
+     "36:36"
+    ],
+    [
+     "LXX Baruch",
+     "3:15"
+    ],
+    [
+     "Matthew",
+     "12:43"
+    ],
+    [
+     "Revelation",
+     "12:8"
+    ],
+    [
+     "Mark",
+     "16:6"
+    ]
+   ],
+   "3": [
+    [
+     "LXX Psalms",
+     "108:22"
+    ],
+    [
+     "LXX Psalms",
+     "8:9"
+    ],
+    [
+     "John",
+     "14:20"
+    ],
+    [
+     "LXX Genesis",
+     "1:28"
+    ],
+    [
+     "Romans",
+     "9:26"
+    ]
+   ],
+   "4": [
+    [
+     "Luke",
+     "17:30"
+    ],
+    [
+     "Mark",
+     "10:31"
+    ],
+    [
+     "Matthew",
+     "19:30"
+    ],
+    [
+     "1 John",
+     "2:18"
+    ],
+    [
+     "Luke",
+     "13:30"
+    ]
+   ],
+   "5": [
+    [
+     "1 John",
+     "3:5"
+    ],
+    [
+     "LXX Sirach",
+     "6:12"
+    ],
+    [
+     "Luke",
+     "12:2"
+    ],
+    [
+     "LXX Jeremiah",
+     "13:26"
+    ],
+    [
+     "Luke",
+     "18:34"
+    ]
+   ],
+   "6": [
+    [
+     "Luke",
+     "12:2"
+    ],
+    [
+     "1 John",
+     "2:19"
+    ],
+    [
+     "LXX Daniel",
+     "9:3"
+    ],
+    [
+     "Matthew",
+     "10:26"
+    ],
+    [
+     "John",
+     "7:4"
+    ]
+   ],
+   "7": [
+    [
+     "LXX Psalms",
+     "127:2"
+    ],
+    [
+     "LXX Psalms",
+     "83:13"
+    ],
+    [
+     "LXX Sirach",
+     "11:2"
+    ],
+    [
+     "LXX Ezekiel",
+     "19:6"
+    ],
+    [
+     "John",
+     "13:17"
+    ]
+   ],
+   "8": [
+    [
+     "LXX 1 Paralipomena",
+     "17:20"
+    ],
+    [
+     "John",
+     "21:6"
+    ],
+    [
+     "LXX Ezekiel",
+     "47:10"
+    ],
+    [
+     "LXX Baruch",
+     "3:30"
+    ],
+    [
+     "LXX 1 Paralipomena",
+     "8:3"
+    ]
+   ],
+   "9": [
+    [
+     "Luke",
+     "8:5"
+    ],
+    [
+     "Mark",
+     "4:26"
+    ],
+    [
+     "Mark",
+     "4:7"
+    ],
+    [
+     "Matthew",
+     "13:4"
+    ],
+    [
+     "LXX Leviticus",
+     "19:25"
+    ]
+   ],
+   "10": [
+    [
+     "John",
+     "3:24"
+    ],
+    [
+     "Luke",
+     "23:19"
+    ],
+    [
+     "LXX Leviticus",
+     "22:31"
+    ],
+    [
+     "LXX Deuteronomy",
+     "23:9"
+    ],
+    [
+     "Matthew",
+     "18:30"
+    ]
+   ],
+   "11": [
+    [
+     "Romans",
+     "14:8"
+    ],
+    [
+     "John",
+     "1:4"
+    ],
+    [
+     "Romans",
+     "14:7"
+    ],
+    [
+     "LXX Numbers",
+     "19:11"
+    ],
+    [
+     "LXX Job",
+     "14:14"
+    ]
+   ],
+   "12": [
+    [
+     "LXX Ruth",
+     "1:7"
+    ],
+    [
+     "LXX Micah",
+     "1:3"
+    ],
+    [
+     "LXX Job",
+     "18:21"
+    ],
+    [
+     "LXX Deuteronomy",
+     "4:14"
+    ],
+    [
+     "LXX Ezekiel",
+     "18:5"
+    ]
+   ],
+   "13": [
+    [
+     "Romans",
+     "4:22"
+    ],
+    [
+     "John",
+     "8:59"
+    ],
+    [
+     "LXX Daniel",
+     "5:3"
+    ],
+    [
+     "Matthew",
+     "18:23"
+    ],
+    [
+     "LXX Zechariah",
+     "5:10"
+    ]
+   ],
+   "14": [
+    [
+     "Matthew",
+     "15:11"
+    ],
+    [
+     "Matthew",
+     "12:31"
+    ],
+    [
+     "Mark",
+     "5:8"
+    ],
+    [
+     "James",
+     "5:15"
+    ],
+    [
+     "Luke",
+     "7:48"
+    ]
+   ],
+   "15": [
+    [
+     "John",
+     "4:20"
+    ],
+    [
+     "Luke",
+     "4:7"
+    ],
+    [
+     "LXX Jeremiah",
+     "7:12"
+    ],
+    [
+     "LXX Jeremiah",
+     "16:2"
+    ],
+    [
+     "LXX Ezekiel",
+     "18:14"
+    ]
+   ],
+   "16": [
+    [
+     "Luke",
+     "18:8"
+    ],
+    [
+     "LXX Isaiah",
+     "27:5"
+    ],
+    [
+     "Revelation",
+     "2:16"
+    ],
+    [
+     "Matthew",
+     "10:34"
+    ],
+    [
+     "LXX Psalms of Solomon",
+     "8:20"
+    ]
+   ],
+   "17": [
+    [
+     "LXX Baruch",
+     "2:31"
+    ],
+    [
+     "LXX Deuteronomy",
+     "29:4"
+    ],
+    [
+     "1 Corinthians",
+     "2:9"
+    ],
+    [
+     "LXX Isaiah",
+     "32:3"
+    ],
+    [
+     "Luke",
+     "9:44"
+    ]
+   ],
+   "18": [
+    [
+     "John",
+     "13:17"
+    ],
+    [
+     "LXX Psalms",
+     "36:36"
+    ],
+    [
+     "John",
+     "7:34"
+    ],
+    [
+     "LXX Job",
+     "28:23"
+    ],
+    [
+     "LXX Job",
+     "23:8"
+    ]
+   ],
+   "19": [
+    [
+     "John",
+     "13:17"
+    ],
+    [
+     "LXX Jeremiah",
+     "49:16"
+    ],
+    [
+     "Revelation",
+     "22:14"
+    ],
+    [
+     "Luke",
+     "11:28"
+    ],
+    [
+     "LXX Numbers",
+     "35:23"
+    ]
+   ],
+   "20": [
+    [
+     "Mark",
+     "4:26"
+    ],
+    [
+     "Luke",
+     "13:19"
+    ],
+    [
+     "LXX Sirach",
+     "27:9"
+    ],
+    [
+     "Matthew",
+     "13:31"
+    ],
+    [
+     "Luke",
+     "7:31"
+    ]
+   ],
+   "21": [
+    [
+     "John",
+     "10:8"
+    ],
+    [
+     "LXX Ezekiel",
+     "12:2"
+    ],
+    [
+     "LXX Baruch",
+     "2:31"
+    ],
+    [
+     "LXX 3 Kingdoms",
+     "21:28"
+    ],
+    [
+     "LXX Daniel",
+     "5:23"
+    ]
+   ],
+   "22": [
+    [
+     "LXX Baruch",
+     "3:15"
+    ],
+    [
+     "LXX Exodus",
+     "21:24"
+    ],
+    [
+     "LXX 1 Kingdoms",
+     "1:18"
+    ],
+    [
+     "LXX 3 Kingdoms",
+     "3:16"
+    ],
+    [
+     "LXX Genesis",
+     "34:22"
+    ]
+   ],
+   "23": [
+    [
+     "LXX Numbers",
+     "31:34"
+    ],
+    [
+     "LXX Numbers",
+     "10:36"
+    ],
+    [
+     "Luke",
+     "23:35"
+    ],
+    [
+     "Colossians",
+     "1:17"
+    ],
+    [
+     "Mark",
+     "6:15"
+    ]
+   ],
+   "24": [
+    [
+     "LXX Genesis",
+     "1:5"
+    ],
+    [
+     "John",
+     "1:9"
+    ],
+    [
+     "John",
+     "9:5"
+    ],
+    [
+     "LXX Job",
+     "38:19"
+    ],
+    [
+     "Luke",
+     "11:35"
+    ]
+   ],
+   "25": [
+    [
+     "Matthew",
+     "10:39"
+    ],
+    [
+     "LXX Judges",
+     "6:17"
+    ],
+    [
+     "James",
+     "5:19"
+    ],
+    [
+     "LXX Psalms",
+     "25:3"
+    ],
+    [
+     "LXX Joshua",
+     "2:14"
+    ]
+   ],
+   "26": [
+    [
+     "Matthew",
+     "7:5"
+    ],
+    [
+     "Luke",
+     "6:42"
+    ],
+    [
+     "Matthew",
+     "7:4"
+    ],
+    [
+     "Luke",
+     "6:41"
+    ],
+    [
+     "Matthew",
+     "7:3"
+    ]
+   ],
+   "27": [
+    [
+     "LXX Leviticus",
+     "26:35"
+    ],
+    [
+     "John",
+     "6:46"
+    ],
+    [
+     "Mark",
+     "2:24"
+    ],
+    [
+     "John",
+     "16:3"
+    ],
+    [
+     "John",
+     "17:16"
+    ]
+   ],
+   "28": [
+    [
+     "John",
+     "7:4"
+    ],
+    [
+     "LXX Psalms",
+     "36:36"
+    ],
+    [
+     "LXX Jeremiah",
+     "36:13"
+    ],
+    [
+     "John",
+     "7:34"
+    ],
+    [
+     "LXX 1 Kingdoms",
+     "13:14"
+    ]
+   ],
+   "29": [
+    [
+     "Romans",
+     "8:9"
+    ],
+    [
+     "John",
+     "3:6"
+    ],
+    [
+     "Romans",
+     "8:5"
+    ],
+    [
+     "1 Corinthians",
+     "9:11"
+    ],
+    [
+     "LXX Psalms",
+     "77:39"
+    ]
+   ],
+   "30": [
+    [
+     "Romans",
+     "9:26"
+    ],
+    [
+     "LXX Deuteronomy",
+     "28:36"
+    ],
+    [
+     "LXX Deuteronomy",
+     "4:28"
+    ],
+    [
+     "LXX 2 Esdras",
+     "6:4"
+    ],
+    [
+     "LXX 1 Kingdoms",
+     "6:14"
+    ]
+   ],
+   "31": [
+    [
+     "Luke",
+     "4:24"
+    ],
+    [
+     "Luke",
+     "4:23"
+    ],
+    [
+     "John",
+     "13:17"
+    ],
+    [
+     "LXX Sirach",
+     "38:15"
+    ],
+    [
+     "1 Timothy",
+     "2:3"
+    ]
+   ],
+   "32": [
+    [
+     "Matthew",
+     "5:14"
+    ],
+    [
+     "LXX Sirach",
+     "31:17"
+    ],
+    [
+     "LXX Job",
+     "17:4"
+    ],
+    [
+     "LXX Daniel",
+     "1:37"
+    ],
+    [
+     "LXX Psalms of Solomon",
+     "1:5"
+    ]
+   ],
+   "33": [
+    [
+     "Matthew",
+     "10:27"
+    ],
+    [
+     "Luke",
+     "12:3"
+    ],
+    [
+     "LXX Exodus",
+     "35:16"
+    ],
+    [
+     "LXX Job",
+     "29:3"
+    ],
+    [
+     "LXX Lamentations",
+     "3:56"
+    ]
+   ],
+   "34": [
+    [
+     "LXX Sirach",
+     "12:16"
+    ],
+    [
+     "LXX Jeremiah",
+     "36:13"
+    ],
+    [
+     "Matthew",
+     "15:14"
+    ],
+    [
+     "LXX Ezekiel",
+     "32:29"
+    ],
+    [
+     "LXX Job",
+     "12:3"
+    ]
+   ],
+   "35": [
+    [
+     "John",
+     "21:18"
+    ],
+    [
+     "Acts",
+     "8:17"
+    ],
+    [
+     "Luke",
+     "11:23"
+    ],
+    [
+     "Matthew",
+     "12:30"
+    ],
+    [
+     "LXX 2 Esdras",
+     "16:11"
+    ]
+   ],
+   "36": [
+    [
+     "Luke",
+     "12:23"
+    ],
+    [
+     "Matthew",
+     "6:25"
+    ],
+    [
+     "Mark",
+     "5:43"
+    ],
+    [
+     "LXX Genesis",
+     "1:23"
+    ],
+    [
+     "LXX Genesis",
+     "1:13"
+    ]
+   ],
+   "37": [
+    [
+     "2 Corinthians",
+     "5:3"
+    ],
+    [
+     "LXX Psalms",
+     "113:22"
+    ],
+    [
+     "LXX Genesis",
+     "44:34"
+    ],
+    [
+     "Hebrews",
+     "2:13"
+    ],
+    [
+     "LXX Micah",
+     "1:3"
+    ]
+   ],
+   "38": [
+    [
+     "John",
+     "7:36"
+    ],
+    [
+     "John",
+     "7:34"
+    ],
+    [
+     "Matthew",
+     "19:22"
+    ],
+    [
+     "LXX Song of Songs",
+     "5:6"
+    ],
+    [
+     "LXX Proverbs",
+     "1:28"
+    ]
+   ],
+   "39": [
+    [
+     "Matthew",
+     "10:16"
+    ],
+    [
+     "Luke",
+     "11:52"
+    ],
+    [
+     "Matthew",
+     "23:13"
+    ],
+    [
+     "LXX Psalms of Solomon",
+     "9:5"
+    ],
+    [
+     "Matthew",
+     "12:38"
+    ]
+   ],
+   "40": [
+    [
+     "LXX Sirach",
+     "31:17"
+    ],
+    [
+     "LXX Jeremiah",
+     "38:5"
+    ],
+    [
+     "LXX Psalms",
+     "106:37"
+    ],
+    [
+     "LXX Ezekiel",
+     "17:7"
+    ],
+    [
+     "LXX Job",
+     "31:12"
+    ]
+   ],
+   "41": [
+    [
+     "Matthew",
+     "25:28"
+    ],
+    [
+     "Mark",
+     "4:25"
+    ],
+    [
+     "LXX Psalms",
+     "105:26"
+    ],
+    [
+     "Hebrews",
+     "2:13"
+    ],
+    [
+     "LXX Numbers",
+     "6:26"
+    ]
+   ],
+   "42": [
+    [
+     "Matthew",
+     "16:15"
+    ],
+    [
+     "Mark",
+     "9:40"
+    ],
+    [
+     "LXX Job",
+     "12:3"
+    ],
+    [
+     "Colossians",
+     "1:17"
+    ],
+    [
+     "LXX Song of Songs",
+     "1:1"
+    ]
+   ],
+   "43": [
+    [
+     "Matthew",
+     "7:20"
+    ],
+    [
+     "LXX Ezekiel",
+     "15:3"
+    ],
+    [
+     "1 John",
+     "3:19"
+    ],
+    [
+     "1 John",
+     "4:6"
+    ],
+    [
+     "John",
+     "8:32"
+    ]
+   ],
+   "44": [
+    [
+     "Luke",
+     "12:10"
+    ],
+    [
+     "Matthew",
+     "12:31"
+    ],
+    [
+     "Mark",
+     "3:28"
+    ],
+    [
+     "Matthew",
+     "12:32"
+    ],
+    [
+     "John",
+     "10:36"
+    ]
+   ],
+   "45": [
+    [
+     "Luke",
+     "6:45"
+    ],
+    [
+     "Matthew",
+     "7:16"
+    ],
+    [
+     "Matthew",
+     "12:35"
+    ],
+    [
+     "Luke",
+     "6:44"
+    ],
+    [
+     "LXX Haggai",
+     "2:19"
+    ]
+   ],
+   "46": [
+    [
+     "Matthew",
+     "11:11"
+    ],
+    [
+     "Luke",
+     "7:28"
+    ],
+    [
+     "Acts",
+     "19:3"
+    ],
+    [
+     "Luke",
+     "20:4"
+    ],
+    [
+     "Mark",
+     "11:30"
+    ]
+   ],
+   "47": [
+    [
+     "Matthew",
+     "9:17"
+    ],
+    [
+     "Mark",
+     "2:22"
+    ],
+    [
+     "Luke",
+     "5:36"
+    ],
+    [
+     "Luke",
+     "5:37"
+    ],
+    [
+     "Hebrews",
+     "1:11"
+    ]
+   ],
+   "48": [
+    [
+     "LXX Exodus",
+     "26:25"
+    ],
+    [
+     "John",
+     "10:30"
+    ],
+    [
+     "LXX 3 Kingdoms",
+     "6:24"
+    ],
+    [
+     "Ephesians",
+     "2:18"
+    ],
+    [
+     "LXX Exodus",
+     "26:21"
+    ]
+   ],
+   "49": [
+    [
+     "LXX Sirach",
+     "34:8"
+    ],
+    [
+     "LXX Job",
+     "12:3"
+    ],
+    [
+     "Matthew",
+     "5:8"
+    ],
+    [
+     "Matthew",
+     "6:21"
+    ],
+    [
+     "Luke",
+     "12:34"
+    ]
+   ],
+   "50": [
+    [
+     "Romans",
+     "9:26"
+    ],
+    [
+     "Ephesians",
+     "5:13"
+    ],
+    [
+     "John",
+     "3:21"
+    ],
+    [
+     "LXX Jeremiah",
+     "22:11"
+    ],
+    [
+     "1 John",
+     "2:19"
+    ]
+   ],
+   "51": [
+    [
+     "John",
+     "17:16"
+    ],
+    [
+     "Matthew",
+     "24:42"
+    ],
+    [
+     "Acts",
+     "12:9"
+    ],
+    [
+     "John",
+     "11:9"
+    ],
+    [
+     "Mark",
+     "13:33"
+    ]
+   ],
+   "52": [
+    [
+     "Romans",
+     "14:8"
+    ],
+    [
+     "Romans",
+     "14:7"
+    ],
+    [
+     "LXX Jeremiah",
+     "49:16"
+    ],
+    [
+     "LXX Ezekiel",
+     "6:2"
+    ],
+    [
+     "LXX Genesis",
+     "20:7"
+    ]
+   ],
+   "53": [
+    [
+     "LXX Genesis",
+     "20:12"
+    ],
+    [
+     "Matthew",
+     "10:20"
+    ],
+    [
+     "John",
+     "3:6"
+    ],
+    [
+     "Philo Quis rerum divinarum heres sit",
+     "62"
+    ],
+    [
+     "John",
+     "7:22"
+    ]
+   ],
+   "54": [
+    [
+     "Matthew",
+     "5:3"
+    ],
+    [
+     "Luke",
+     "6:20"
+    ],
+    [
+     "LXX Psalms",
+     "83:13"
+    ],
+    [
+     "LXX Psalms",
+     "40:2"
+    ],
+    [
+     "LXX Isaiah",
+     "25:3"
+    ]
+   ],
+   "55": [
+    [
+     "Matthew",
+     "12:50"
+    ],
+    [
+     "Luke",
+     "14:26"
+    ],
+    [
+     "Mark",
+     "3:35"
+    ],
+    [
+     "Matthew",
+     "10:38"
+    ],
+    [
+     "Matthew",
+     "10:37"
+    ]
+   ],
+   "56": [
+    [
+     "LXX Sirach",
+     "1:22"
+    ],
+    [
+     "1 Corinthians",
+     "6:2"
+    ],
+    [
+     "1 Corinthians",
+     "2:12"
+    ],
+    [
+     "1 John",
+     "5:19"
+    ],
+    [
+     "Luke",
+     "12:30"
+    ]
+   ],
+   "57": [
+    [
+     "Matthew",
+     "13:25"
+    ],
+    [
+     "Matthew",
+     "13:30"
+    ],
+    [
+     "John",
+     "16:28"
+    ],
+    [
+     "Matthew",
+     "6:14"
+    ],
+    [
+     "1 John",
+     "2:19"
+    ]
+   ],
+   "58": [
+    [
+     "LXX Proverbs",
+     "3:13"
+    ],
+    [
+     "LXX Psalms",
+     "127:2"
+    ],
+    [
+     "LXX Psalms",
+     "83:13"
+    ],
+    [
+     "Matthew",
+     "24:46"
+    ],
+    [
+     "Luke",
+     "12:43"
+    ]
+   ],
+   "59": [
+    [
+     "Philippians",
+     "4:13"
+    ],
+    [
+     "Romans",
+     "14:7"
+    ],
+    [
+     "Romans",
+     "14:8"
+    ],
+    [
+     "LXX Judges",
+     "6:12"
+    ],
+    [
+     "LXX 1 Paralipomena",
+     "16:11"
+    ]
+   ],
+   "60": [
+    [
+     "LXX Deuteronomy",
+     "32:39"
+    ],
+    [
+     "LXX Isaiah",
+     "17:1"
+    ],
+    [
+     "LXX Psalms",
+     "36:36"
+    ],
+    [
+     "LXX 1 Kingdoms",
+     "10:14"
+    ],
+    [
+     "LXX Odes",
+     "2:39"
+    ]
+   ],
+   "61": [
+    [
+     "LXX Job",
+     "38:19"
+    ],
+    [
+     "Luke",
+     "11:35"
+    ],
+    [
+     "Romans",
+     "14:8"
+    ],
+    [
+     "LXX Amos",
+     "5:18"
+    ],
+    [
+     "John",
+     "6:58"
+    ]
+   ],
+   "62": [
+    [
+     "Matthew",
+     "6:3"
+    ],
+    [
+     "LXX Job",
+     "23:9"
+    ],
+    [
+     "LXX Genesis",
+     "24:49"
+    ],
+    [
+     "LXX 2 Paralipomena",
+     "4:7"
+    ],
+    [
+     "Mark",
+     "10:37"
+    ]
+   ],
+   "63": [
+    [
+     "Luke",
+     "12:34"
+    ],
+    [
+     "Matthew",
+     "6:21"
+    ],
+    [
+     "Luke",
+     "12:21"
+    ],
+    [
+     "LXX Psalms",
+     "93:9"
+    ],
+    [
+     "Romans",
+     "14:7"
+    ]
+   ],
+   "64": [
+    [
+     "Luke",
+     "9:52"
+    ],
+    [
+     "Mark",
+     "8:26"
+    ],
+    [
+     "John",
+     "14:3"
+    ],
+    [
+     "LXX Isaiah",
+     "19:23"
+    ],
+    [
+     "John",
+     "14:2"
+    ]
+   ],
+   "65": [
+    [
+     "Mark",
+     "12:2"
+    ],
+    [
+     "Luke",
+     "20:10"
+    ],
+    [
+     "Matthew",
+     "21:34"
+    ],
+    [
+     "LXX Psalms",
+     "84:13"
+    ],
+    [
+     "Mark",
+     "12:9"
+    ]
+   ],
+   "66": [
+    [
+     "LXX Psalms",
+     "117:22"
+    ],
+    [
+     "Luke",
+     "20:17"
+    ],
+    [
+     "Mark",
+     "12:10"
+    ],
+    [
+     "1 Peter",
+     "2:7"
+    ],
+    [
+     "LXX Sirach",
+     "6:21"
+    ]
+   ],
+   "67": [
+    [
+     "LXX Job",
+     "28:23"
+    ],
+    [
+     "LXX Job",
+     "18:21"
+    ],
+    [
+     "LXX Genesis",
+     "28:16"
+    ],
+    [
+     "Philo De somniis",
+     "178"
+    ],
+    [
+     "LXX Proverbs",
+     "3:27"
+    ]
+   ],
+   "68": [
+    [
+     "Matthew",
+     "5:10"
+    ],
+    [
+     "Matthew",
+     "5:11"
+    ],
+    [
+     "Matthew",
+     "24:46"
+    ],
+    [
+     "Luke",
+     "12:43"
+    ],
+    [
+     "LXX Baruch",
+     "3:15"
+    ]
+   ],
+   "69": [
+    [
+     "John",
+     "13:17"
+    ],
+    [
+     "Acts",
+     "7:39"
+    ],
+    [
+     "Matthew",
+     "5:10"
+    ],
+    [
+     "Matthew",
+     "5:6"
+    ],
+    [
+     "Matthew",
+     "5:8"
+    ]
+   ],
+   "70": [
+    [
+     "LXX Jeremiah",
+     "16:2"
+    ],
+    [
+     "LXX Ezekiel",
+     "21:30"
+    ],
+    [
+     "LXX Genesis",
+     "20:11"
+    ],
+    [
+     "John",
+     "11:53"
+    ],
+    [
+     "LXX 4 Maccabees",
+     "13:14"
+    ]
+   ],
+   "71": [
+    [
+     "LXX Psalms",
+     "27:5"
+    ],
+    [
+     "Acts",
+     "7:47"
+    ],
+    [
+     "LXX 3 Kingdoms",
+     "6:14"
+    ],
+    [
+     "LXX 3 Kingdoms",
+     "6:8"
+    ],
+    [
+     "LXX 2 Paralipomena",
+     "2:5"
+    ]
+   ],
+   "72": [
+    [
+     "LXX Ezekiel",
+     "18:5"
+    ],
+    [
+     "Matthew",
+     "12:50"
+    ],
+    [
+     "LXX Jeremiah",
+     "16:20"
+    ],
+    [
+     "LXX Numbers",
+     "27:10"
+    ],
+    [
+     "LXX Deuteronomy",
+     "6:10"
+    ]
+   ],
+   "73": [
+    [
+     "Matthew",
+     "9:38"
+    ],
+    [
+     "Luke",
+     "10:2"
+    ],
+    [
+     "LXX Amos",
+     "7:5"
+    ],
+    [
+     "LXX Psalms",
+     "29:9"
+    ],
+    [
+     "LXX Psalms",
+     "104:12"
+    ]
+   ],
+   "74": [
+    [
+     "1 Corinthians",
+     "11:30"
+    ],
+    [
+     "LXX Sirach",
+     "38:9"
+    ],
+    [
+     "LXX Joshua",
+     "21:42"
+    ],
+    [
+     "LXX 2 Paralipomena",
+     "17:9"
+    ],
+    [
+     "Matthew",
+     "14:14"
+    ]
+   ],
+   "75": [
+    [
+     "LXX 4 Kingdoms",
+     "4:15"
+    ],
+    [
+     "Matthew",
+     "25:10"
+    ],
+    [
+     "LXX Ruth",
+     "1:7"
+    ],
+    [
+     "LXX Psalms",
+     "131:7"
+    ],
+    [
+     "Luke",
+     "13:24"
+    ]
+   ],
+   "76": [
+    [
+     "Matthew",
+     "13:45"
+    ],
+    [
+     "LXX Baruch",
+     "3:15"
+    ],
+    [
+     "LXX 3 Kingdoms",
+     "13:8"
+    ],
+    [
+     "LXX Psalms",
+     "36:36"
+    ],
+    [
+     "Matthew",
+     "26:21"
+    ]
+   ],
+   "77": [
+    [
+     "LXX 1 Kingdoms",
+     "6:14"
+    ],
+    [
+     "LXX Job",
+     "12:3"
+    ],
+    [
+     "LXX Genesis",
+     "18:30"
+    ],
+    [
+     "LXX Genesis",
+     "18:31"
+    ],
+    [
+     "Luke",
+     "12:34"
+    ]
+   ],
+   "78": [
+    [
+     "Luke",
+     "7:24"
+    ],
+    [
+     "Matthew",
+     "11:7"
+    ],
+    [
+     "John",
+     "7:34"
+    ],
+    [
+     "LXX Psalms",
+     "82:14"
+    ],
+    [
+     "Luke",
+     "21:26"
+    ]
+   ],
+   "79": [
+    [
+     "LXX Genesis",
+     "20:12"
+    ],
+    [
+     "LXX Sirach",
+     "22:26"
+    ],
+    [
+     "LXX Judith",
+     "11:21"
+    ],
+    [
+     "John",
+     "7:40"
+    ],
+    [
+     "LXX Genesis",
+     "31:5"
+    ]
+   ],
+   "80": [
+    [
+     "2 Corinthians",
+     "12:3"
+    ],
+    [
+     "1 Corinthians",
+     "6:2"
+    ],
+    [
+     "Luke",
+     "24:3"
+    ],
+    [
+     "1 Corinthians",
+     "2:12"
+    ],
+    [
+     "1 John",
+     "5:19"
+    ]
+   ],
+   "81": [
+    [
+     "LXX Wisdom",
+     "10:11"
+    ],
+    [
+     "2 Timothy",
+     "2:13"
+    ],
+    [
+     "2 Timothy",
+     "3:5"
+    ],
+    [
+     "LXX Job",
+     "15:29"
+    ],
+    [
+     "Matthew",
+     "26:70"
+    ]
+   ],
+   "82": [
+    [
+     "LXX Deuteronomy",
+     "30:11"
+    ],
+    [
+     "LXX Psalms",
+     "43:5"
+    ],
+    [
+     "LXX 4 Kingdoms",
+     "16:16"
+    ],
+    [
+     "LXX Deuteronomy",
+     "5:16"
+    ],
+    [
+     "LXX Baruch",
+     "4:35"
+    ]
+   ],
+   "83": [
+    [
+     "Ephesians",
+     "5:13"
+    ],
+    [
+     "Luke",
+     "17:30"
+    ],
+    [
+     "John",
+     "1:4"
+    ],
+    [
+     "Matthew",
+     "5:14"
+    ],
+    [
+     "Luke",
+     "2:32"
+    ]
+   ],
+   "84": [
+    [
+     "1 John",
+     "3:5"
+    ],
+    [
+     "LXX 1 Kingdoms",
+     "31:6"
+    ],
+    [
+     "LXX Deuteronomy",
+     "12:13"
+    ],
+    [
+     "LXX Judges",
+     "9:55"
+    ],
+    [
+     "LXX 1 Paralipomena",
+     "10:5"
+    ]
+   ],
+   "85": [
+    [
+     "Revelation",
+     "5:12"
+    ],
+    [
+     "LXX Job",
+     "9:29"
+    ],
+    [
+     "Matthew",
+     "10:38"
+    ],
+    [
+     "Acts",
+     "25:11"
+    ],
+    [
+     "LXX Psalms",
+     "48:18"
+    ]
+   ],
+   "86": [
+    [
+     "Matthew",
+     "8:20"
+    ],
+    [
+     "Luke",
+     "9:58"
+    ],
+    [
+     "LXX Daniel",
+     "2:38"
+    ],
+    [
+     "LXX Proverbs",
+     "4:15"
+    ],
+    [
+     "LXX Psalms",
+     "22:2"
+    ]
+   ],
+   "87": [
+    [
+     "Romans",
+     "7:24"
+    ],
+    [
+     "LXX Psalms",
+     "16:9"
+    ],
+    [
+     "Josephus War",
+     "5.525"
+    ],
+    [
+     "Romans",
+     "3:16"
+    ],
+    [
+     "LXX Judith",
+     "8:24"
+    ]
+   ],
+   "88": [
+    [
+     "Acts",
+     "11:27"
+    ],
+    [
+     "LXX Job",
+     "1:6"
+    ],
+    [
+     "LXX Job",
+     "2:1"
+    ],
+    [
+     "1 Thessalonians",
+     "4:2"
+    ],
+    [
+     "LXX Ezekiel",
+     "30:2"
+    ]
+   ],
+   "89": [
+    [
+     "Matthew",
+     "23:26"
+    ],
+    [
+     "LXX Psalms",
+     "115:4"
+    ],
+    [
+     "LXX Joshua",
+     "6:14"
+    ],
+    [
+     "LXX Ezekiel",
+     "23:31"
+    ],
+    [
+     "LXX Psalms",
+     "44:12"
+    ]
+   ],
+   "90": [
+    [
+     "Matthew",
+     "11:29"
+    ],
+    [
+     "Matthew",
+     "11:30"
+    ],
+    [
+     "LXX Daniel",
+     "5:27"
+    ],
+    [
+     "Luke",
+     "19:32"
+    ],
+    [
+     "Matthew",
+     "5:5"
+    ]
+   ],
+   "91": [
+    [
+     "Luke",
+     "12:56"
+    ],
+    [
+     "LXX Job",
+     "22:8"
+    ],
+    [
+     "LXX Sirach",
+     "20:6"
+    ],
+    [
+     "Acts",
+     "17:26"
+    ],
+    [
+     "2 Corinthians",
+     "12:3"
+    ]
+   ],
+   "92": [
+    [
+     "John",
+     "7:34"
+    ],
+    [
+     "Mark",
+     "1:37"
+    ],
+    [
+     "LXX 1 Esdras",
+     "8:42"
+    ],
+    [
+     "John",
+     "7:36"
+    ],
+    [
+     "LXX Psalms",
+     "36:36"
+    ]
+   ],
+   "93": [
+    [
+     "Matthew",
+     "7:6"
+    ],
+    [
+     "Matthew",
+     "8:31"
+    ],
+    [
+     "LXX Psalms of Solomon",
+     "5:5"
+    ],
+    [
+     "Luke",
+     "13:8"
+    ],
+    [
+     "Luke",
+     "14:35"
+    ]
+   ],
+   "94": [
+    [
+     "Matthew",
+     "7:7"
+    ],
+    [
+     "Matthew",
+     "7:8"
+    ],
+    [
+     "Luke",
+     "11:10"
+    ],
+    [
+     "Luke",
+     "11:9"
+    ],
+    [
+     "Mark",
+     "1:37"
+    ]
+   ],
+   "95": [
+    [
+     "LXX Psalms",
+     "36:21"
+    ],
+    [
+     "Matthew",
+     "5:42"
+    ],
+    [
+     "Luke",
+     "6:34"
+    ],
+    [
+     "LXX Deuteronomy",
+     "15:6"
+    ],
+    [
+     "Mark",
+     "15:23"
+    ]
+   ],
+   "96": [
+    [
+     "LXX Lamentations",
+     "3:56"
+    ],
+    [
+     "LXX Deuteronomy",
+     "5:17"
+    ],
+    [
+     "Matthew",
+     "11:15"
+    ],
+    [
+     "Mark",
+     "4:23"
+    ],
+    [
+     "Revelation",
+     "13:9"
+    ]
+   ],
+   "97": [
+    [
+     "Mark",
+     "13:15"
+    ],
+    [
+     "LXX Tobit",
+     "5:9"
+    ],
+    [
+     "LXX 1 Kingdoms",
+     "1:18"
+    ],
+    [
+     "LXX 2 Paralipomena",
+     "21:6"
+    ],
+    [
+     "Luke",
+     "5:24"
+    ]
+   ],
+   "98": [
+    [
+     "LXX Joshua",
+     "12:24"
+    ],
+    [
+     "Matthew",
+     "18:23"
+    ],
+    [
+     "LXX Genesis",
+     "39:8"
+    ],
+    [
+     "LXX Esther",
+     "6:7"
+    ],
+    [
+     "LXX Jeremiah",
+     "45:16"
+    ]
+   ],
+   "99": [
+    [
+     "Luke",
+     "8:20"
+    ],
+    [
+     "Matthew",
+     "12:47"
+    ],
+    [
+     "Matthew",
+     "12:46"
+    ],
+    [
+     "Matthew",
+     "12:50"
+    ],
+    [
+     "LXX Joshua",
+     "6:23"
+    ]
+   ],
+   "100": [
+    [
+     "LXX Leviticus",
+     "13:54"
+    ],
+    [
+     "LXX Leviticus",
+     "20:26"
+    ],
+    [
+     "LXX Exodus",
+     "20:23"
+    ],
+    [
+     "LXX Joshua",
+     "21:14"
+    ],
+    [
+     "LXX Psalms",
+     "50:4"
+    ]
+   ],
+   "101": [
+    [
+     "2 Corinthians",
+     "13:8"
+    ],
+    [
+     "LXX Genesis",
+     "20:12"
+    ],
+    [
+     "Luke",
+     "14:26"
+    ],
+    [
+     "LXX Genesis",
+     "27:14"
+    ],
+    [
+     "John",
+     "15:23"
+    ]
+   ],
+   "102": [
+    [
+     "John",
+     "4:33"
+    ],
+    [
+     "LXX Proverbs",
+     "7:22"
+    ],
+    [
+     "Luke",
+     "13:15"
+    ],
+    [
+     "LXX 3 Kingdoms",
+     "16:4"
+    ],
+    [
+     "LXX Deuteronomy",
+     "12:6"
+    ]
+   ],
+   "103": [
+    [
+     "Luke",
+     "12:35"
+    ],
+    [
+     "LXX Job",
+     "38:3"
+    ],
+    [
+     "LXX Job",
+     "40:2"
+    ],
+    [
+     "John",
+     "13:17"
+    ],
+    [
+     "LXX Daniel",
+     "10:5"
+    ]
+   ],
+   "104": [
+    [
+     "Luke",
+     "5:34"
+    ],
+    [
+     "Matthew",
+     "9:15"
+    ],
+    [
+     "Luke",
+     "5:35"
+    ],
+    [
+     "Mark",
+     "2:19"
+    ],
+    [
+     "Mark",
+     "2:20"
+    ]
+   ],
+   "105": [
+    [
+     "LXX Sirach",
+     "41:17"
+    ],
+    [
+     "John",
+     "6:42"
+    ],
+    [
+     "LXX Psalms of Solomon",
+     "8:10"
+    ],
+    [
+     "Matthew",
+     "10:37"
+    ],
+    [
+     "LXX Proverbs",
+     "4:3"
+    ]
+   ],
+   "106": [
+    [
+     "LXX Ezekiel",
+     "18:5"
+    ],
+    [
+     "LXX Jeremiah",
+     "16:20"
+    ],
+    [
+     "John",
+     "5:27"
+    ],
+    [
+     "LXX Sirach",
+     "18:17"
+    ],
+    [
+     "LXX Ezekiel",
+     "36:1"
+    ]
+   ],
+   "107": [
+    [
+     "1 Thessalonians",
+     "2:6"
+    ],
+    [
+     "Matthew",
+     "18:12"
+    ],
+    [
+     "LXX 2 Kingdoms",
+     "23:30a"
+    ],
+    [
+     "Mark",
+     "1:37"
+    ],
+    [
+     "LXX Ezekiel",
+     "34:9"
+    ]
+   ],
+   "108": [
+    [
+     "LXX 2 Maccabees",
+     "12:41"
+    ],
+    [
+     "Revelation",
+     "14:5"
+    ],
+    [
+     "LXX Job",
+     "20:12"
+    ],
+    [
+     "Colossians",
+     "1:26"
+    ],
+    [
+     "LXX Proverbs",
+     "26:15"
+    ]
+   ],
+   "109": [
+    [
+     "Matthew",
+     "13:44"
+    ],
+    [
+     "Matthew",
+     "18:23"
+    ],
+    [
+     "Matthew",
+     "22:2"
+    ],
+    [
+     "Matthew",
+     "5:42"
+    ],
+    [
+     "LXX Micah",
+     "3:12"
+    ]
+   ],
+   "110": [
+    [
+     "LXX Wisdom",
+     "10:11"
+    ],
+    [
+     "LXX Ezekiel",
+     "27:33"
+    ],
+    [
+     "LXX Job",
+     "15:29"
+    ],
+    [
+     "John",
+     "17:16"
+    ],
+    [
+     "Matthew",
+     "26:70"
+    ]
+   ],
+   "111": [
+    [
+     "LXX Exodus",
+     "33:20"
+    ],
+    [
+     "Romans",
+     "14:8"
+    ],
+    [
+     "John",
+     "17:16"
+    ],
+    [
+     "LXX Jeremiah",
+     "35:16"
+    ],
+    [
+     "Romans",
+     "14:7"
+    ]
+   ],
+   "112": [
+    [
+     "LXX Baruch",
+     "3:11"
+    ],
+    [
+     "LXX Leviticus",
+     "18:6"
+    ],
+    [
+     "LXX Job",
+     "14:22"
+    ],
+    [
+     "LXX Leviticus",
+     "17:11"
+    ],
+    [
+     "LXX Genesis",
+     "40:19"
+    ]
+   ],
+   "113": [
+    [
+     "LXX Genesis",
+     "42:12"
+    ],
+    [
+     "LXX Jeremiah",
+     "4:23"
+    ],
+    [
+     "Luke",
+     "7:25"
+    ],
+    [
+     "LXX 2 Maccabees",
+     "7:28"
+    ],
+    [
+     "LXX Psalms",
+     "44:12"
+    ]
+   ],
+   "114": [
+    [
+     "1 Corinthians",
+     "16:4"
+    ],
+    [
+     "LXX Job",
+     "12:10"
+    ],
+    [
+     "LXX Numbers",
+     "5:30"
+    ],
+    [
+     "Mark",
+     "5:8"
+    ],
+    [
+     "LXX 2 Esdras",
+     "16:11"
+    ]
+   ],
+   "subtitle": [
+    [
+     "Acts",
+     "14:7"
+    ],
+    [
+     "1 Corinthians",
+     "9:23"
+    ],
+    [
+     "2 Thessalonians",
+     "2:14"
+    ],
+    [
+     "2 Corinthians",
+     "11:7"
+    ],
+    [
+     "Acts",
+     "13:32"
+    ]
+   ]
+  },
+  "tested": [
+   {
+    "X": "John",
+    "corpus": "NT",
+    "obs": 77,
+    "exp": 63.88,
+    "excess": 13.12,
+    "ratio": 1.21
+   },
+   {
+    "X": "Luke",
+    "corpus": "NT",
+    "obs": 74,
+    "exp": 62.79,
+    "excess": 11.21,
+    "ratio": 1.18
+   },
+   {
+    "X": "Matthew",
+    "corpus": "NT",
+    "obs": 72,
+    "exp": 62.77,
+    "excess": 9.23,
+    "ratio": 1.15
+   },
+   {
+    "X": "Mark",
+    "corpus": "NT",
+    "obs": 50,
+    "exp": 41.98,
+    "excess": 8.02,
+    "ratio": 1.19
+   },
+   {
+    "X": "Revelation",
+    "corpus": "NT",
+    "obs": 16,
+    "exp": 12.06,
+    "excess": 3.94,
+    "ratio": 1.33
+   },
+   {
+    "X": "LXX Ezekiel",
+    "corpus": "LXX",
+    "obs": 26,
+    "exp": 22.61,
+    "excess": 3.39,
+    "ratio": 1.15
+   },
+   {
+    "X": "1 John",
+    "corpus": "NT",
+    "obs": 15,
+    "exp": 11.79,
+    "excess": 3.21,
+    "ratio": 1.27
+   }
+  ]
+ },
+ "N": {
+  "R1": {
+   "top100_share": 0.753,
+   "hits": 58,
+   "of": 77,
+   "null_share": 0.0436,
+   "p_a": 0.0,
+   "median_rank": 8.0,
+   "null_median": 3846.0,
+   "p_b": 0.0,
+   "holds": true
+  },
+  "ranks": {
+   "1": 191,
+   "2": 177,
+   "3": 399,
+   "4": 2,
+   "5": 73,
+   "6": 26,
+   "8": 25,
+   "9": 5,
+   "10": 8,
+   "11": 6055,
+   "12": 9051,
+   "13": 1939,
+   "14": 1,
+   "15": 78,
+   "16": 455,
+   "20": 119,
+   "21": 424,
+   "22": 930,
+   "23": 15,
+   "24": 41,
+   "26": 3,
+   "30": 36,
+   "31": 1,
+   "32": 1,
+   "33": 1,
+   "34": 3,
+   "35": 7,
+   "36": 2,
+   "38": 1033,
+   "39": 1,
+   "40": 17,
+   "41": 2,
+   "43": 50,
+   "44": 3,
+   "45": 1,
+   "47": 2,
+   "51": 2035,
+   "52": 1452,
+   "54": 2,
+   "55": 2,
+   "57": 1,
+   "58": 19,
+   "61": 340,
+   "62": 1,
+   "63": 3,
+   "64": 17,
+   "65": 1,
+   "66": 3,
+   "67": 2632,
+   "68": 1,
+   "69": 6,
+   "71": 473,
+   "72": 1788,
+   "73": 1,
+   "75": 2,
+   "76": 1,
+   "78": 2,
+   "79": 10,
+   "82": 98,
+   "86": 1,
+   "89": 153,
+   "90": 1,
+   "91": 1,
+   "92": 49,
+   "93": 1,
+   "94": 1,
+   "95": 3,
+   "96": 12,
+   "99": 16,
+   "100": 86,
+   "101": 3,
+   "103": 72,
+   "104": 4,
+   "107": 2,
+   "109": 1,
+   "110": 2479,
+   "113": 22
+  },
+  "pairs": [
+   {
+    "X": "Luke",
+    "corpus": "NT",
+    "obs": 75,
+    "exp": 62.92,
+    "excess": 12.08,
+    "ratio": 1.19
+   },
+   {
+    "X": "John",
+    "corpus": "NT",
+    "obs": 76,
+    "exp": 64.3,
+    "excess": 11.7,
+    "ratio": 1.18
+   },
+   {
+    "X": "Matthew",
+    "corpus": "NT",
+    "obs": 73,
+    "exp": 62.26,
+    "excess": 10.74,
+    "ratio": 1.17
+   },
+   {
+    "X": "Mark",
+    "corpus": "NT",
+    "obs": 50,
+    "exp": 41.33,
+    "excess": 8.67,
+    "ratio": 1.21
+   },
+   {
+    "X": "1 John",
+    "corpus": "NT",
+    "obs": 15,
+    "exp": 11.96,
+    "excess": 3.04,
+    "ratio": 1.25
+   },
+   {
+    "X": "Revelation",
+    "corpus": "NT",
+    "obs": 15,
+    "exp": 12.11,
+    "excess": 2.89,
+    "ratio": 1.24
+   },
+   {
+    "X": "LXX Lamentations",
+    "corpus": "LXX",
+    "obs": 5,
+    "exp": 2.41,
+    "excess": 2.59,
+    "ratio": 2.07
+   },
+   {
+    "X": "Acts",
+    "corpus": "NT",
+    "obs": 20,
+    "exp": 17.58,
+    "excess": 2.42,
+    "ratio": 1.14
+   },
+   {
+    "X": "LXX 2 Maccabees",
+    "corpus": "LXX",
+    "obs": 4,
+    "exp": 1.74,
+    "excess": 2.26,
+    "ratio": 2.3
+   },
+   {
+    "X": "LXX Daniel",
+    "corpus": "LXX",
+    "obs": 15,
+    "exp": 12.86,
+    "excess": 2.14,
+    "ratio": 1.17
+   },
+   {
+    "X": "LXX Zechariah",
+    "corpus": "LXX",
+    "obs": 8,
+    "exp": 6.18,
+    "excess": 1.82,
+    "ratio": 1.29
+   },
+   {
+    "X": "LXX Ezekiel",
+    "corpus": "LXX",
+    "obs": 24,
+    "exp": 22.41,
+    "excess": 1.59,
+    "ratio": 1.07
+   },
+   {
+    "X": "Romans",
+    "corpus": "NT",
+    "obs": 18,
+    "exp": 16.68,
+    "excess": 1.32,
+    "ratio": 1.08
+   },
+   {
+    "X": "LXX Joel",
+    "corpus": "LXX",
+    "obs": 2,
+    "exp": 0.72,
+    "excess": 1.28,
+    "ratio": 2.78
+   },
+   {
+    "X": "2 Timothy",
+    "corpus": "NT",
+    "obs": 2,
+    "exp": 0.92,
+    "excess": 1.08,
+    "ratio": 2.17
+   },
+   {
+    "X": "LXX Habakkuk",
+    "corpus": "LXX",
+    "obs": 2,
+    "exp": 0.93,
+    "excess": 1.07,
+    "ratio": 2.15
+   },
+   {
+    "X": "Philo Quis rerum divinarum heres sit",
+    "corpus": "Philo",
+    "obs": 1,
+    "exp": 0.03,
+    "excess": 0.97,
+    "ratio": 40.0
+   },
+   {
+    "X": "Philo De somniis",
+    "corpus": "Philo",
+    "obs": 1,
+    "exp": 0.12,
+    "excess": 0.88,
+    "ratio": 8.33
+   },
+   {
+    "X": "LXX Song of Songs",
+    "corpus": "LXX",
+    "obs": 3,
+    "exp": 2.22,
+    "excess": 0.78,
+    "ratio": 1.35
+   },
+   {
+    "X": "LXX Obadiah",
+    "corpus": "LXX",
+    "obs": 1,
+    "exp": 0.26,
+    "excess": 0.74,
+    "ratio": 3.85
+   },
+   {
+    "X": "Josephus War",
+    "corpus": "Josephus",
+    "obs": 2,
+    "exp": 1.39,
+    "excess": 0.61,
+    "ratio": 1.43
+   },
+   {
+    "X": "LXX Judith",
+    "corpus": "LXX",
+    "obs": 3,
+    "exp": 2.52,
+    "excess": 0.48,
+    "ratio": 1.19
+   },
+   {
+    "X": "LXX Haggai",
+    "corpus": "LXX",
+    "obs": 2,
+    "exp": 1.58,
+    "excess": 0.42,
+    "ratio": 1.26
+   },
+   {
+    "X": "LXX Ruth",
+    "corpus": "LXX",
+    "obs": 2,
+    "exp": 1.58,
+    "excess": 0.42,
+    "ratio": 1.27
+   },
+   {
+    "X": "LXX Amos",
+    "corpus": "LXX",
+    "obs": 3,
+    "exp": 2.59,
+    "excess": 0.41,
+    "ratio": 1.16
+   },
+   {
+    "X": "LXX Baruch",
+    "corpus": "LXX",
+    "obs": 11,
+    "exp": 10.66,
+    "excess": 0.34,
+    "ratio": 1.03
+   },
+   {
+    "X": "LXX Proverbs",
+    "corpus": "LXX",
+    "obs": 19,
+    "exp": 18.82,
+    "excess": 0.18,
+    "ratio": 1.01
+   },
+   {
+    "X": "2 Thessalonians",
+    "corpus": "NT",
+    "obs": 1,
+    "exp": 0.91,
+    "excess": 0.09,
+    "ratio": 1.1
+   },
+   {
+    "X": "Philo De virtutibus",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De praemiis et poenis",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De migratione Abrahami",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De Josepho",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De vita contemplativa",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo Quod omnis probus liber sit",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De Cherubim",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De sobrietate",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De Abrahamo",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De opificio mundi",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De decalogo",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.02,
+    "excess": -0.02,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo Quod deterius potiori insidiari soleat",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.03,
+    "excess": -0.03,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo Quod deus sit immutabilis",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.03,
+    "excess": -0.03,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De congressu eruditionis gratia",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.03,
+    "excess": -0.03,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo Legatio ad Gaium",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.03,
+    "excess": -0.03,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De vita Mosis",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.03,
+    "excess": -0.03,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De mutatione nominum",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.04,
+    "excess": -0.04,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De confusione linguarum",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.05,
+    "excess": -0.05,
+    "ratio": 0.0
+   },
+   {
+    "X": "Titus",
+    "corpus": "NT",
+    "obs": 0,
+    "exp": 0.05,
+    "excess": -0.05,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De fuga et inventione",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.05,
+    "excess": -0.05,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De plantatione",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.06,
+    "excess": -0.06,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De ebrietate",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.06,
+    "excess": -0.06,
+    "ratio": 0.0
+   },
+   {
+    "X": "Josephus Life",
+    "corpus": "Josephus",
+    "obs": 0,
+    "exp": 0.09,
+    "excess": -0.09,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De agricultura",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.09,
+    "excess": -0.09,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De specialibus legibus",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.1,
+    "excess": -0.1,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De posteritate Caini",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.1,
+    "excess": -0.1,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philemon",
+    "corpus": "NT",
+    "obs": 0,
+    "exp": 0.1,
+    "excess": -0.1,
+    "ratio": 0.0
+   },
+   {
+    "X": "LXX Wisdom",
+    "corpus": "LXX",
+    "obs": 4,
+    "exp": 4.17,
+    "excess": -0.17,
+    "ratio": 0.96
+   },
+   {
+    "X": "Jude",
+    "corpus": "NT",
+    "obs": 0,
+    "exp": 0.21,
+    "excess": -0.21,
+    "ratio": 0.0
+   },
+   {
+    "X": "LXX Deuteronomy",
+    "corpus": "LXX",
+    "obs": 24,
+    "exp": 24.22,
+    "excess": -0.22,
+    "ratio": 0.99
+   },
+   {
+    "X": "LXX Nahum",
+    "corpus": "LXX",
+    "obs": 0,
+    "exp": 0.25,
+    "excess": -0.25,
+    "ratio": 0.0
+   },
+   {
+    "X": "LXX Malachi",
+    "corpus": "LXX",
+    "obs": 0,
+    "exp": 0.26,
+    "excess": -0.26,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo Legum allegoriarum",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.28,
+    "excess": -0.28,
+    "ratio": 0.0
+   },
+   {
+    "X": "Josephus Against Apion",
+    "corpus": "Josephus",
+    "obs": 0,
+    "exp": 0.28,
+    "excess": -0.28,
+    "ratio": 0.0
+   },
+   {
+    "X": "LXX 4 Maccabees",
+    "corpus": "LXX",
+    "obs": 2,
+    "exp": 2.29,
+    "excess": -0.29,
+    "ratio": 0.87
+   },
+   {
+    "X": "1 Peter",
+    "corpus": "NT",
+    "obs": 4,
+    "exp": 4.33,
+    "excess": -0.33,
+    "ratio": 0.92
+   },
+   {
+    "X": "3 John",
+    "corpus": "NT",
+    "obs": 0,
+    "exp": 0.35,
+    "excess": -0.35,
+    "ratio": 0.0
+   },
+   {
+    "X": "James",
+    "corpus": "NT",
+    "obs": 3,
+    "exp": 3.42,
+    "excess": -0.42,
+    "ratio": 0.88
+   },
+   {
+    "X": "LXX 3 Maccabees",
+    "corpus": "LXX",
+    "obs": 0,
+    "exp": 0.43,
+    "excess": -0.43,
+    "ratio": 0.0
+   },
+   {
+    "X": "LXX Judges",
+    "corpus": "LXX",
+    "obs": 6,
+    "exp": 6.48,
+    "excess": -0.48,
+    "ratio": 0.93
+   },
+   {
+    "X": "LXX Jonah",
+    "corpus": "LXX",
+    "obs": 0,
+    "exp": 0.49,
+    "excess": -0.49,
+    "ratio": 0.0
+   },
+   {
+    "X": "LXX Epistle of Jeremiah",
+    "corpus": "LXX",
+    "obs": 2,
+    "exp": 2.51,
+    "excess": -0.51,
+    "ratio": 0.8
+   },
+   {
+    "X": "2 John",
+    "corpus": "NT",
+    "obs": 0,
+    "exp": 0.54,
+    "excess": -0.54,
+    "ratio": 0.0
+   },
+   {
+    "X": "LXX 1 Esdras",
+    "corpus": "LXX",
+    "obs": 7,
+    "exp": 7.55,
+    "excess": -0.55,
+    "ratio": 0.93
+   },
+   {
+    "X": "LXX Micah",
+    "corpus": "LXX",
+    "obs": 2,
+    "exp": 2.55,
+    "excess": -0.55,
+    "ratio": 0.78
+   },
+   {
+    "X": "LXX Zephaniah",
+    "corpus": "LXX",
+    "obs": 0,
+    "exp": 0.6,
+    "excess": -0.6,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philippians",
+    "corpus": "NT",
+    "obs": 2,
+    "exp": 2.64,
+    "excess": -0.64,
+    "ratio": 0.76
+   },
+   {
+    "X": "Josephus Antiquities",
+    "corpus": "Josephus",
+    "obs": 1,
+    "exp": 1.68,
+    "excess": -0.68,
+    "ratio": 0.6
+   },
+   {
+    "X": "2 Peter",
+    "corpus": "NT",
+    "obs": 0,
+    "exp": 0.76,
+    "excess": -0.76,
+    "ratio": 0.0
+   },
+   {
+    "X": "2 Corinthians",
+    "corpus": "NT",
+    "obs": 9,
+    "exp": 9.84,
+    "excess": -0.84,
+    "ratio": 0.91
+   },
+   {
+    "X": "LXX Hosea",
+    "corpus": "LXX",
+    "obs": 1,
+    "exp": 1.85,
+    "excess": -0.85,
+    "ratio": 0.54
+   },
+   {
+    "X": "1 Timothy",
+    "corpus": "NT",
+    "obs": 2,
+    "exp": 2.88,
+    "excess": -0.88,
+    "ratio": 0.69
+   },
+   {
+    "X": "Colossians",
+    "corpus": "NT",
+    "obs": 4,
+    "exp": 4.95,
+    "excess": -0.95,
+    "ratio": 0.81
+   },
+   {
+    "X": "LXX Odes",
+    "corpus": "LXX",
+    "obs": 2,
+    "exp": 3.36,
+    "excess": -1.36,
+    "ratio": 0.59
+   },
+   {
+    "X": "Ephesians",
+    "corpus": "NT",
+    "obs": 5,
+    "exp": 6.41,
+    "excess": -1.41,
+    "ratio": 0.78
+   },
+   {
+    "X": "LXX Psalms of Solomon",
+    "corpus": "LXX",
+    "obs": 8,
+    "exp": 9.45,
+    "excess": -1.45,
+    "ratio": 0.85
+   },
+   {
+    "X": "1 Thessalonians",
+    "corpus": "NT",
+    "obs": 3,
+    "exp": 4.59,
+    "excess": -1.59,
+    "ratio": 0.65
+   },
+   {
+    "X": "LXX Esther",
+    "corpus": "LXX",
+    "obs": 4,
+    "exp": 5.69,
+    "excess": -1.69,
+    "ratio": 0.7
+   },
+   {
+    "X": "LXX Job",
+    "corpus": "LXX",
+    "obs": 35,
+    "exp": 36.88,
+    "excess": -1.88,
+    "ratio": 0.95
+   },
+   {
+    "X": "LXX Joshua",
+    "corpus": "LXX",
+    "obs": 8,
+    "exp": 9.91,
+    "excess": -1.91,
+    "ratio": 0.81
+   },
+   {
+    "X": "LXX Numbers",
+    "corpus": "LXX",
+    "obs": 13,
+    "exp": 15.02,
+    "excess": -2.02,
+    "ratio": 0.87
+   },
+   {
+    "X": "LXX 4 Kingdoms",
+    "corpus": "LXX",
+    "obs": 9,
+    "exp": 11.21,
+    "excess": -2.21,
+    "ratio": 0.8
+   },
+   {
+    "X": "LXX Psalms",
+    "corpus": "LXX",
+    "obs": 50,
+    "exp": 52.75,
+    "excess": -2.75,
+    "ratio": 0.95
+   },
+   {
+    "X": "LXX 1 Paralipomena",
+    "corpus": "LXX",
+    "obs": 5,
+    "exp": 7.78,
+    "excess": -2.78,
+    "ratio": 0.64
+   },
+   {
+    "X": "LXX Genesis",
+    "corpus": "LXX",
+    "obs": 30,
+    "exp": 32.78,
+    "excess": -2.78,
+    "ratio": 0.92
+   },
+   {
+    "X": "Hebrews",
+    "corpus": "NT",
+    "obs": 3,
+    "exp": 5.83,
+    "excess": -2.83,
+    "ratio": 0.51
+   },
+   {
+    "X": "LXX 1 Kingdoms",
+    "corpus": "LXX",
+    "obs": 9,
+    "exp": 11.94,
+    "excess": -2.94,
+    "ratio": 0.75
+   },
+   {
+    "X": "LXX Sirach",
+    "corpus": "LXX",
+    "obs": 32,
+    "exp": 35.59,
+    "excess": -3.59,
+    "ratio": 0.9
+   },
+   {
+    "X": "LXX Leviticus",
+    "corpus": "LXX",
+    "obs": 14,
+    "exp": 17.77,
+    "excess": -3.77,
+    "ratio": 0.79
+   },
+   {
+    "X": "LXX 2 Kingdoms",
+    "corpus": "LXX",
+    "obs": 4,
+    "exp": 7.82,
+    "excess": -3.82,
+    "ratio": 0.51
+   },
+   {
+    "X": "LXX 3 Kingdoms",
+    "corpus": "LXX",
+    "obs": 10,
+    "exp": 14.27,
+    "excess": -4.27,
+    "ratio": 0.7
+   },
+   {
+    "X": "LXX 1 Maccabees",
+    "corpus": "LXX",
+    "obs": 9,
+    "exp": 13.27,
+    "excess": -4.27,
+    "ratio": 0.68
+   },
+   {
+    "X": "LXX 2 Paralipomena",
+    "corpus": "LXX",
+    "obs": 6,
+    "exp": 10.68,
+    "excess": -4.68,
+    "ratio": 0.56
+   },
+   {
+    "X": "Galatians",
+    "corpus": "NT",
+    "obs": 0,
+    "exp": 4.92,
+    "excess": -4.92,
+    "ratio": 0.0
+   },
+   {
+    "X": "LXX Jeremiah",
+    "corpus": "LXX",
+    "obs": 29,
+    "exp": 34.19,
+    "excess": -5.19,
+    "ratio": 0.85
+   },
+   {
+    "X": "LXX Isaiah",
+    "corpus": "LXX",
+    "obs": 17,
+    "exp": 22.74,
+    "excess": -5.74,
+    "ratio": 0.75
+   },
+   {
+    "X": "LXX 2 Esdras",
+    "corpus": "LXX",
+    "obs": 5,
+    "exp": 10.94,
+    "excess": -5.94,
+    "ratio": 0.46
+   },
+   {
+    "X": "LXX Exodus",
+    "corpus": "LXX",
+    "obs": 10,
+    "exp": 16.73,
+    "excess": -6.73,
+    "ratio": 0.6
+   },
+   {
+    "X": "LXX Tobit",
+    "corpus": "LXX",
+    "obs": 4,
+    "exp": 11.04,
+    "excess": -7.04,
+    "ratio": 0.36
+   },
+   {
+    "X": "1 Corinthians",
+    "corpus": "NT",
+    "obs": 11,
+    "exp": 18.2,
+    "excess": -7.2,
+    "ratio": 0.6
+   }
+  ],
+  "best5": {
+   "0": [
+    [
+     "LXX 3 Kingdoms",
+     "2:14"
+    ],
+    [
+     "LXX Jeremiah",
+     "23:24"
+    ],
+    [
+     "LXX Jeremiah",
+     "25:13"
+    ],
+    [
+     "LXX 1 Kingdoms",
+     "3:17"
+    ],
+    [
+     "Romans",
+     "4:23"
+    ]
+   ],
+   "1": [
+    [
+     "Mark",
+     "1:37"
+    ],
+    [
+     "John",
+     "7:36"
+    ],
+    [
+     "Revelation",
+     "9:6"
+    ],
+    [
+     "LXX Jeremiah",
+     "36:13"
+    ],
+    [
+     "LXX Proverbs",
+     "8:17"
+    ]
+   ],
+   "2": [
+    [
+     "LXX Job",
+     "35:11"
+    ],
+    [
+     "Mark",
+     "1:37"
+    ],
+    [
+     "John",
+     "12:32"
+    ],
+    [
+     "John",
+     "7:34"
+    ],
+    [
+     "LXX Deuteronomy",
+     "28:26"
+    ]
+   ],
+   "3": [
+    [
+     "LXX Psalms",
+     "108:22"
+    ],
+    [
+     "LXX Psalms",
+     "8:9"
+    ],
+    [
+     "John",
+     "14:20"
+    ],
+    [
+     "LXX Genesis",
+     "1:28"
+    ],
+    [
+     "LXX Habakkuk",
+     "1:14"
+    ]
+   ],
+   "4": [
+    [
+     "Luke",
+     "17:30"
+    ],
+    [
+     "Mark",
+     "10:31"
+    ],
+    [
+     "Matthew",
+     "19:30"
+    ],
+    [
+     "1 John",
+     "2:18"
+    ],
+    [
+     "Luke",
+     "13:30"
+    ]
+   ],
+   "5": [
+    [
+     "1 John",
+     "3:5"
+    ],
+    [
+     "LXX Sirach",
+     "6:12"
+    ],
+    [
+     "Luke",
+     "12:2"
+    ],
+    [
+     "LXX Jeremiah",
+     "13:26"
+    ],
+    [
+     "Luke",
+     "18:34"
+    ]
+   ],
+   "6": [
+    [
+     "Luke",
+     "12:2"
+    ],
+    [
+     "1 John",
+     "2:19"
+    ],
+    [
+     "LXX Daniel",
+     "9:3"
+    ],
+    [
+     "Matthew",
+     "10:26"
+    ],
+    [
+     "John",
+     "7:4"
+    ]
+   ],
+   "7": [
+    [
+     "LXX Psalms",
+     "127:2"
+    ],
+    [
+     "LXX Psalms",
+     "83:13"
+    ],
+    [
+     "LXX Sirach",
+     "11:2"
+    ],
+    [
+     "LXX Ezekiel",
+     "19:6"
+    ],
+    [
+     "John",
+     "13:17"
+    ]
+   ],
+   "8": [
+    [
+     "LXX 1 Paralipomena",
+     "17:20"
+    ],
+    [
+     "John",
+     "21:6"
+    ],
+    [
+     "LXX Baruch",
+     "3:30"
+    ],
+    [
+     "LXX Isaiah",
+     "40:18"
+    ],
+    [
+     "LXX Isaiah",
+     "32:3"
+    ]
+   ],
+   "9": [
+    [
+     "Luke",
+     "8:5"
+    ],
+    [
+     "Mark",
+     "4:26"
+    ],
+    [
+     "Matthew",
+     "13:4"
+    ],
+    [
+     "LXX Leviticus",
+     "19:25"
+    ],
+    [
+     "Mark",
+     "4:4"
+    ]
+   ],
+   "10": [
+    [
+     "John",
+     "3:24"
+    ],
+    [
+     "Luke",
+     "23:19"
+    ],
+    [
+     "LXX Leviticus",
+     "22:31"
+    ],
+    [
+     "LXX Deuteronomy",
+     "23:9"
+    ],
+    [
+     "Matthew",
+     "18:30"
+    ]
+   ],
+   "11": [
+    [
+     "Romans",
+     "14:8"
+    ],
+    [
+     "John",
+     "1:4"
+    ],
+    [
+     "Romans",
+     "14:7"
+    ],
+    [
+     "LXX Numbers",
+     "19:11"
+    ],
+    [
+     "LXX Job",
+     "14:14"
+    ]
+   ],
+   "12": [
+    [
+     "LXX Ruth",
+     "1:7"
+    ],
+    [
+     "LXX Micah",
+     "1:3"
+    ],
+    [
+     "LXX Job",
+     "18:21"
+    ],
+    [
+     "LXX Deuteronomy",
+     "4:14"
+    ],
+    [
+     "LXX Ezekiel",
+     "18:5"
+    ]
+   ],
+   "13": [
+    [
+     "Romans",
+     "4:22"
+    ],
+    [
+     "John",
+     "8:59"
+    ],
+    [
+     "LXX Daniel",
+     "5:3"
+    ],
+    [
+     "Matthew",
+     "18:23"
+    ],
+    [
+     "LXX Zechariah",
+     "5:10"
+    ]
+   ],
+   "14": [
+    [
+     "Matthew",
+     "15:11"
+    ],
+    [
+     "Matthew",
+     "12:31"
+    ],
+    [
+     "Mark",
+     "5:8"
+    ],
+    [
+     "James",
+     "5:15"
+    ],
+    [
+     "Luke",
+     "7:48"
+    ]
+   ],
+   "15": [
+    [
+     "Luke",
+     "4:7"
+    ],
+    [
+     "LXX Ezekiel",
+     "18:14"
+    ],
+    [
+     "LXX Genesis",
+     "31:5"
+    ],
+    [
+     "LXX 3 Kingdoms",
+     "1:23"
+    ],
+    [
+     "LXX 2 Kingdoms",
+     "14:4"
+    ]
+   ],
+   "16": [
+    [
+     "Luke",
+     "18:8"
+    ],
+    [
+     "LXX Isaiah",
+     "27:5"
+    ],
+    [
+     "Revelation",
+     "2:16"
+    ],
+    [
+     "Matthew",
+     "10:34"
+    ],
+    [
+     "LXX Psalms of Solomon",
+     "8:20"
+    ]
+   ],
+   "17": [
+    [
+     "LXX Baruch",
+     "2:31"
+    ],
+    [
+     "LXX Deuteronomy",
+     "29:4"
+    ],
+    [
+     "1 Corinthians",
+     "2:9"
+    ],
+    [
+     "LXX Isaiah",
+     "32:3"
+    ],
+    [
+     "Luke",
+     "9:44"
+    ]
+   ],
+   "18": [
+    [
+     "John",
+     "13:17"
+    ],
+    [
+     "LXX Psalms",
+     "36:36"
+    ],
+    [
+     "John",
+     "7:34"
+    ],
+    [
+     "LXX Job",
+     "28:23"
+    ],
+    [
+     "LXX Job",
+     "23:8"
+    ]
+   ],
+   "19": [
+    [
+     "John",
+     "13:17"
+    ],
+    [
+     "LXX Jeremiah",
+     "49:16"
+    ],
+    [
+     "Revelation",
+     "22:14"
+    ],
+    [
+     "Luke",
+     "11:28"
+    ],
+    [
+     "LXX Numbers",
+     "35:23"
+    ]
+   ],
+   "20": [
+    [
+     "Mark",
+     "4:26"
+    ],
+    [
+     "LXX Sirach",
+     "27:9"
+    ],
+    [
+     "Luke",
+     "7:31"
+    ],
+    [
+     "Luke",
+     "13:18"
+    ],
+    [
+     "LXX Genesis",
+     "8:8"
+    ]
+   ],
+   "21": [
+    [
+     "John",
+     "10:8"
+    ],
+    [
+     "LXX Ezekiel",
+     "12:2"
+    ],
+    [
+     "LXX Baruch",
+     "2:31"
+    ],
+    [
+     "LXX 3 Kingdoms",
+     "21:28"
+    ],
+    [
+     "LXX Daniel",
+     "5:23"
+    ]
+   ],
+   "22": [
+    [
+     "LXX Baruch",
+     "3:15"
+    ],
+    [
+     "LXX Exodus",
+     "21:24"
+    ],
+    [
+     "LXX 1 Kingdoms",
+     "1:18"
+    ],
+    [
+     "LXX 3 Kingdoms",
+     "3:16"
+    ],
+    [
+     "LXX Genesis",
+     "34:22"
+    ]
+   ],
+   "23": [
+    [
+     "LXX Numbers",
+     "31:34"
+    ],
+    [
+     "LXX Numbers",
+     "10:36"
+    ],
+    [
+     "Luke",
+     "23:35"
+    ],
+    [
+     "Colossians",
+     "1:17"
+    ],
+    [
+     "Mark",
+     "6:15"
+    ]
+   ],
+   "24": [
+    [
+     "LXX Genesis",
+     "1:5"
+    ],
+    [
+     "John",
+     "1:9"
+    ],
+    [
+     "John",
+     "9:5"
+    ],
+    [
+     "LXX Job",
+     "38:19"
+    ],
+    [
+     "Luke",
+     "11:35"
+    ]
+   ],
+   "25": [
+    [
+     "Matthew",
+     "10:39"
+    ],
+    [
+     "LXX Judges",
+     "6:17"
+    ],
+    [
+     "James",
+     "5:19"
+    ],
+    [
+     "LXX Psalms",
+     "25:3"
+    ],
+    [
+     "LXX Joshua",
+     "2:14"
+    ]
+   ],
+   "26": [
+    [
+     "Matthew",
+     "7:5"
+    ],
+    [
+     "Luke",
+     "6:42"
+    ],
+    [
+     "Matthew",
+     "7:4"
+    ],
+    [
+     "Luke",
+     "6:41"
+    ],
+    [
+     "Matthew",
+     "7:3"
+    ]
+   ],
+   "27": [
+    [
+     "LXX Leviticus",
+     "26:35"
+    ],
+    [
+     "John",
+     "6:46"
+    ],
+    [
+     "Mark",
+     "2:24"
+    ],
+    [
+     "John",
+     "16:3"
+    ],
+    [
+     "John",
+     "17:16"
+    ]
+   ],
+   "28": [
+    [
+     "John",
+     "7:4"
+    ],
+    [
+     "LXX Jeremiah",
+     "36:13"
+    ],
+    [
+     "John",
+     "7:34"
+    ],
+    [
+     "LXX 1 Kingdoms",
+     "13:14"
+    ],
+    [
+     "Mark",
+     "1:37"
+    ]
+   ],
+   "29": [
+    [
+     "Romans",
+     "8:9"
+    ],
+    [
+     "John",
+     "3:6"
+    ],
+    [
+     "Romans",
+     "8:5"
+    ],
+    [
+     "1 Corinthians",
+     "9:11"
+    ],
+    [
+     "LXX Psalms",
+     "77:39"
+    ]
+   ],
+   "30": [
+    [
+     "Romans",
+     "9:26"
+    ],
+    [
+     "LXX Deuteronomy",
+     "28:36"
+    ],
+    [
+     "LXX Deuteronomy",
+     "4:28"
+    ],
+    [
+     "LXX 2 Esdras",
+     "6:4"
+    ],
+    [
+     "LXX 1 Kingdoms",
+     "6:14"
+    ]
+   ],
+   "31": [
+    [
+     "Luke",
+     "4:24"
+    ],
+    [
+     "Luke",
+     "4:23"
+    ],
+    [
+     "John",
+     "13:17"
+    ],
+    [
+     "LXX Sirach",
+     "38:15"
+    ],
+    [
+     "1 Timothy",
+     "2:3"
+    ]
+   ],
+   "32": [
+    [
+     "Matthew",
+     "5:14"
+    ],
+    [
+     "LXX Sirach",
+     "31:17"
+    ],
+    [
+     "LXX Job",
+     "17:4"
+    ],
+    [
+     "LXX Daniel",
+     "1:37"
+    ],
+    [
+     "LXX Psalms of Solomon",
+     "1:5"
+    ]
+   ],
+   "33": [
+    [
+     "Matthew",
+     "10:27"
+    ],
+    [
+     "Luke",
+     "12:3"
+    ],
+    [
+     "LXX Exodus",
+     "35:16"
+    ],
+    [
+     "LXX Job",
+     "29:3"
+    ],
+    [
+     "LXX Lamentations",
+     "3:56"
+    ]
+   ],
+   "34": [
+    [
+     "LXX Sirach",
+     "12:16"
+    ],
+    [
+     "LXX Jeremiah",
+     "36:13"
+    ],
+    [
+     "Matthew",
+     "15:14"
+    ],
+    [
+     "LXX Ezekiel",
+     "32:29"
+    ],
+    [
+     "LXX Job",
+     "12:3"
+    ]
+   ],
+   "35": [
+    [
+     "John",
+     "21:18"
+    ],
+    [
+     "Acts",
+     "8:17"
+    ],
+    [
+     "Luke",
+     "11:23"
+    ],
+    [
+     "Matthew",
+     "12:30"
+    ],
+    [
+     "LXX 2 Esdras",
+     "16:11"
+    ]
+   ],
+   "36": [
+    [
+     "Luke",
+     "12:23"
+    ],
+    [
+     "Matthew",
+     "6:25"
+    ],
+    [
+     "Mark",
+     "5:43"
+    ],
+    [
+     "LXX Genesis",
+     "1:23"
+    ],
+    [
+     "LXX Genesis",
+     "1:13"
+    ]
+   ],
+   "37": [
+    [
+     "2 Corinthians",
+     "5:3"
+    ],
+    [
+     "LXX Psalms",
+     "113:22"
+    ],
+    [
+     "LXX Genesis",
+     "44:34"
+    ],
+    [
+     "Hebrews",
+     "2:13"
+    ],
+    [
+     "Luke",
+     "4:11"
+    ]
+   ],
+   "38": [
+    [
+     "John",
+     "7:36"
+    ],
+    [
+     "John",
+     "7:34"
+    ],
+    [
+     "Matthew",
+     "19:22"
+    ],
+    [
+     "LXX Song of Songs",
+     "5:6"
+    ],
+    [
+     "LXX Proverbs",
+     "1:28"
+    ]
+   ],
+   "39": [
+    [
+     "Matthew",
+     "10:16"
+    ],
+    [
+     "Luke",
+     "11:52"
+    ],
+    [
+     "Matthew",
+     "23:13"
+    ],
+    [
+     "LXX Psalms of Solomon",
+     "9:5"
+    ],
+    [
+     "Matthew",
+     "12:38"
+    ]
+   ],
+   "40": [
+    [
+     "LXX Sirach",
+     "31:17"
+    ],
+    [
+     "LXX Jeremiah",
+     "38:5"
+    ],
+    [
+     "LXX Psalms",
+     "106:37"
+    ],
+    [
+     "LXX Ezekiel",
+     "17:7"
+    ],
+    [
+     "LXX Job",
+     "31:12"
+    ]
+   ],
+   "41": [
+    [
+     "Matthew",
+     "25:28"
+    ],
+    [
+     "Mark",
+     "4:25"
+    ],
+    [
+     "LXX Psalms",
+     "105:26"
+    ],
+    [
+     "Hebrews",
+     "2:13"
+    ],
+    [
+     "LXX Numbers",
+     "6:26"
+    ]
+   ],
+   "42": [
+    [
+     "Matthew",
+     "16:15"
+    ],
+    [
+     "Mark",
+     "9:40"
+    ],
+    [
+     "LXX Job",
+     "12:3"
+    ],
+    [
+     "Colossians",
+     "1:17"
+    ],
+    [
+     "LXX Song of Songs",
+     "1:1"
+    ]
+   ],
+   "43": [
+    [
+     "Matthew",
+     "7:20"
+    ],
+    [
+     "LXX Ezekiel",
+     "15:3"
+    ],
+    [
+     "1 John",
+     "3:19"
+    ],
+    [
+     "1 John",
+     "4:6"
+    ],
+    [
+     "John",
+     "8:32"
+    ]
+   ],
+   "44": [
+    [
+     "Luke",
+     "12:10"
+    ],
+    [
+     "Matthew",
+     "12:31"
+    ],
+    [
+     "Mark",
+     "3:28"
+    ],
+    [
+     "Matthew",
+     "12:32"
+    ],
+    [
+     "John",
+     "10:36"
+    ]
+   ],
+   "45": [
+    [
+     "Luke",
+     "6:45"
+    ],
+    [
+     "Matthew",
+     "7:16"
+    ],
+    [
+     "Matthew",
+     "12:35"
+    ],
+    [
+     "Luke",
+     "6:44"
+    ],
+    [
+     "LXX Haggai",
+     "2:19"
+    ]
+   ],
+   "46": [
+    [
+     "Matthew",
+     "11:11"
+    ],
+    [
+     "Luke",
+     "7:28"
+    ],
+    [
+     "LXX 1 Maccabees",
+     "11:26"
+    ],
+    [
+     "1 John",
+     "2:29"
+    ],
+    [
+     "John",
+     "16:18"
+    ]
+   ],
+   "47": [
+    [
+     "Matthew",
+     "9:17"
+    ],
+    [
+     "Mark",
+     "2:22"
+    ],
+    [
+     "Luke",
+     "5:38"
+    ],
+    [
+     "Luke",
+     "5:37"
+    ],
+    [
+     "LXX Joshua",
+     "9:19"
+    ]
+   ],
+   "48": [
+    [
+     "LXX Exodus",
+     "26:25"
+    ],
+    [
+     "John",
+     "10:30"
+    ],
+    [
+     "LXX 3 Kingdoms",
+     "6:24"
+    ],
+    [
+     "Ephesians",
+     "2:18"
+    ],
+    [
+     "LXX Exodus",
+     "26:21"
+    ]
+   ],
+   "49": [
+    [
+     "LXX Sirach",
+     "34:8"
+    ],
+    [
+     "LXX Job",
+     "12:3"
+    ],
+    [
+     "Matthew",
+     "5:8"
+    ],
+    [
+     "Matthew",
+     "6:21"
+    ],
+    [
+     "Luke",
+     "12:34"
+    ]
+   ],
+   "50": [
+    [
+     "Romans",
+     "9:26"
+    ],
+    [
+     "Ephesians",
+     "5:13"
+    ],
+    [
+     "John",
+     "3:21"
+    ],
+    [
+     "LXX Jeremiah",
+     "22:11"
+    ],
+    [
+     "1 John",
+     "2:19"
+    ]
+   ],
+   "51": [
+    [
+     "John",
+     "17:16"
+    ],
+    [
+     "Matthew",
+     "24:42"
+    ],
+    [
+     "Acts",
+     "12:9"
+    ],
+    [
+     "John",
+     "11:9"
+    ],
+    [
+     "Mark",
+     "13:33"
+    ]
+   ],
+   "52": [
+    [
+     "Romans",
+     "14:8"
+    ],
+    [
+     "Romans",
+     "14:7"
+    ],
+    [
+     "LXX Jeremiah",
+     "49:16"
+    ],
+    [
+     "LXX Ezekiel",
+     "6:2"
+    ],
+    [
+     "LXX Genesis",
+     "20:7"
+    ]
+   ],
+   "53": [
+    [
+     "LXX Genesis",
+     "20:12"
+    ],
+    [
+     "Matthew",
+     "10:20"
+    ],
+    [
+     "John",
+     "3:6"
+    ],
+    [
+     "Philo Quis rerum divinarum heres sit",
+     "62"
+    ],
+    [
+     "John",
+     "7:22"
+    ]
+   ],
+   "54": [
+    [
+     "Matthew",
+     "5:3"
+    ],
+    [
+     "Luke",
+     "6:20"
+    ],
+    [
+     "LXX Psalms",
+     "83:13"
+    ],
+    [
+     "LXX Psalms",
+     "40:2"
+    ],
+    [
+     "LXX Isaiah",
+     "25:3"
+    ]
+   ],
+   "55": [
+    [
+     "Matthew",
+     "12:50"
+    ],
+    [
+     "Luke",
+     "14:26"
+    ],
+    [
+     "Mark",
+     "3:35"
+    ],
+    [
+     "Matthew",
+     "10:38"
+    ],
+    [
+     "Matthew",
+     "10:37"
+    ]
+   ],
+   "56": [
+    [
+     "LXX Sirach",
+     "1:22"
+    ],
+    [
+     "1 Corinthians",
+     "6:2"
+    ],
+    [
+     "1 Corinthians",
+     "2:12"
+    ],
+    [
+     "1 John",
+     "5:19"
+    ],
+    [
+     "Luke",
+     "12:30"
+    ]
+   ],
+   "57": [
+    [
+     "Matthew",
+     "13:25"
+    ],
+    [
+     "Matthew",
+     "13:30"
+    ],
+    [
+     "John",
+     "16:28"
+    ],
+    [
+     "Matthew",
+     "6:14"
+    ],
+    [
+     "1 John",
+     "2:19"
+    ]
+   ],
+   "58": [
+    [
+     "LXX Proverbs",
+     "3:13"
+    ],
+    [
+     "LXX Psalms",
+     "127:2"
+    ],
+    [
+     "LXX Psalms",
+     "83:13"
+    ],
+    [
+     "Matthew",
+     "24:46"
+    ],
+    [
+     "Luke",
+     "12:43"
+    ]
+   ],
+   "59": [
+    [
+     "Philippians",
+     "4:13"
+    ],
+    [
+     "Romans",
+     "14:7"
+    ],
+    [
+     "Romans",
+     "14:8"
+    ],
+    [
+     "LXX Judges",
+     "6:12"
+    ],
+    [
+     "LXX 1 Paralipomena",
+     "16:11"
+    ]
+   ],
+   "60": [
+    [
+     "LXX Deuteronomy",
+     "32:39"
+    ],
+    [
+     "LXX Isaiah",
+     "17:1"
+    ],
+    [
+     "LXX Psalms",
+     "36:36"
+    ],
+    [
+     "LXX 1 Kingdoms",
+     "10:14"
+    ],
+    [
+     "LXX Odes",
+     "2:39"
+    ]
+   ],
+   "61": [
+    [
+     "Luke",
+     "11:35"
+    ],
+    [
+     "Romans",
+     "14:8"
+    ],
+    [
+     "LXX Amos",
+     "5:18"
+    ],
+    [
+     "John",
+     "6:58"
+    ],
+    [
+     "John",
+     "1:4"
+    ]
+   ],
+   "62": [
+    [
+     "Matthew",
+     "6:3"
+    ],
+    [
+     "LXX Job",
+     "23:9"
+    ],
+    [
+     "LXX Genesis",
+     "24:49"
+    ],
+    [
+     "LXX 2 Paralipomena",
+     "4:7"
+    ],
+    [
+     "Mark",
+     "10:37"
+    ]
+   ],
+   "63": [
+    [
+     "Luke",
+     "12:34"
+    ],
+    [
+     "Matthew",
+     "6:21"
+    ],
+    [
+     "Luke",
+     "12:21"
+    ],
+    [
+     "LXX Psalms",
+     "93:9"
+    ],
+    [
+     "Romans",
+     "14:7"
+    ]
+   ],
+   "64": [
+    [
+     "Luke",
+     "9:52"
+    ],
+    [
+     "Mark",
+     "8:26"
+    ],
+    [
+     "John",
+     "14:3"
+    ],
+    [
+     "LXX Isaiah",
+     "19:23"
+    ],
+    [
+     "John",
+     "14:2"
+    ]
+   ],
+   "65": [
+    [
+     "Mark",
+     "12:2"
+    ],
+    [
+     "Luke",
+     "20:10"
+    ],
+    [
+     "Matthew",
+     "21:34"
+    ],
+    [
+     "LXX Psalms",
+     "84:13"
+    ],
+    [
+     "Mark",
+     "12:9"
+    ]
+   ],
+   "66": [
+    [
+     "LXX Psalms",
+     "117:22"
+    ],
+    [
+     "Luke",
+     "20:17"
+    ],
+    [
+     "Mark",
+     "12:10"
+    ],
+    [
+     "1 Peter",
+     "2:7"
+    ],
+    [
+     "LXX Sirach",
+     "6:21"
+    ]
+   ],
+   "67": [
+    [
+     "LXX Job",
+     "28:23"
+    ],
+    [
+     "LXX Job",
+     "18:21"
+    ],
+    [
+     "LXX Genesis",
+     "28:16"
+    ],
+    [
+     "Philo De somniis",
+     "178"
+    ],
+    [
+     "LXX Proverbs",
+     "3:27"
+    ]
+   ],
+   "68": [
+    [
+     "Matthew",
+     "5:10"
+    ],
+    [
+     "Matthew",
+     "5:11"
+    ],
+    [
+     "Matthew",
+     "24:46"
+    ],
+    [
+     "Luke",
+     "12:43"
+    ],
+    [
+     "LXX Baruch",
+     "3:15"
+    ]
+   ],
+   "69": [
+    [
+     "John",
+     "13:17"
+    ],
+    [
+     "Acts",
+     "7:39"
+    ],
+    [
+     "Matthew",
+     "5:10"
+    ],
+    [
+     "Matthew",
+     "5:6"
+    ],
+    [
+     "Matthew",
+     "5:8"
+    ]
+   ],
+   "70": [
+    [
+     "John",
+     "11:53"
+    ],
+    [
+     "LXX 4 Maccabees",
+     "13:14"
+    ],
+    [
+     "LXX Psalms",
+     "114:4"
+    ],
+    [
+     "LXX Psalms",
+     "33:20"
+    ],
+    [
+     "LXX Wisdom",
+     "17:8"
+    ]
+   ],
+   "71": [
+    [
+     "LXX Psalms",
+     "27:5"
+    ],
+    [
+     "Acts",
+     "7:47"
+    ],
+    [
+     "LXX 3 Kingdoms",
+     "6:14"
+    ],
+    [
+     "LXX 3 Kingdoms",
+     "6:8"
+    ],
+    [
+     "LXX 2 Paralipomena",
+     "2:5"
+    ]
+   ],
+   "72": [
+    [
+     "LXX Ezekiel",
+     "18:5"
+    ],
+    [
+     "Matthew",
+     "12:50"
+    ],
+    [
+     "LXX Jeremiah",
+     "16:20"
+    ],
+    [
+     "LXX Numbers",
+     "27:10"
+    ],
+    [
+     "LXX Deuteronomy",
+     "6:10"
+    ]
+   ],
+   "73": [
+    [
+     "Matthew",
+     "9:38"
+    ],
+    [
+     "Luke",
+     "10:2"
+    ],
+    [
+     "LXX Amos",
+     "7:5"
+    ],
+    [
+     "LXX Psalms",
+     "29:9"
+    ],
+    [
+     "LXX Psalms",
+     "104:12"
+    ]
+   ],
+   "74": [
+    [
+     "1 Corinthians",
+     "11:30"
+    ],
+    [
+     "LXX Sirach",
+     "38:9"
+    ],
+    [
+     "LXX Joshua",
+     "21:42"
+    ],
+    [
+     "LXX 2 Paralipomena",
+     "17:9"
+    ],
+    [
+     "Matthew",
+     "14:14"
+    ]
+   ],
+   "75": [
+    [
+     "LXX 4 Kingdoms",
+     "4:15"
+    ],
+    [
+     "Matthew",
+     "25:10"
+    ],
+    [
+     "LXX Ruth",
+     "1:7"
+    ],
+    [
+     "LXX Psalms",
+     "131:7"
+    ],
+    [
+     "Luke",
+     "13:24"
+    ]
+   ],
+   "76": [
+    [
+     "Matthew",
+     "13:45"
+    ],
+    [
+     "LXX Baruch",
+     "3:15"
+    ],
+    [
+     "LXX 3 Kingdoms",
+     "13:8"
+    ],
+    [
+     "LXX Psalms",
+     "36:36"
+    ],
+    [
+     "Matthew",
+     "26:21"
+    ]
+   ],
+   "77": [
+    [
+     "LXX 1 Kingdoms",
+     "6:14"
+    ],
+    [
+     "LXX Job",
+     "12:3"
+    ],
+    [
+     "LXX Genesis",
+     "18:30"
+    ],
+    [
+     "LXX Genesis",
+     "18:31"
+    ],
+    [
+     "Luke",
+     "12:34"
+    ]
+   ],
+   "78": [
+    [
+     "Luke",
+     "7:24"
+    ],
+    [
+     "Matthew",
+     "11:7"
+    ],
+    [
+     "John",
+     "7:34"
+    ],
+    [
+     "LXX Psalms",
+     "82:14"
+    ],
+    [
+     "Luke",
+     "21:26"
+    ]
+   ],
+   "79": [
+    [
+     "LXX Genesis",
+     "20:12"
+    ],
+    [
+     "LXX Sirach",
+     "22:26"
+    ],
+    [
+     "LXX Judith",
+     "11:21"
+    ],
+    [
+     "John",
+     "7:40"
+    ],
+    [
+     "LXX Genesis",
+     "31:5"
+    ]
+   ],
+   "80": [
+    [
+     "2 Corinthians",
+     "12:3"
+    ],
+    [
+     "1 Corinthians",
+     "6:2"
+    ],
+    [
+     "Luke",
+     "24:3"
+    ],
+    [
+     "1 Corinthians",
+     "2:12"
+    ],
+    [
+     "1 John",
+     "5:19"
+    ]
+   ],
+   "81": [
+    [
+     "LXX Wisdom",
+     "10:11"
+    ],
+    [
+     "2 Timothy",
+     "2:13"
+    ],
+    [
+     "2 Timothy",
+     "3:5"
+    ],
+    [
+     "LXX Job",
+     "15:29"
+    ],
+    [
+     "Matthew",
+     "26:70"
+    ]
+   ],
+   "82": [
+    [
+     "LXX Deuteronomy",
+     "30:11"
+    ],
+    [
+     "LXX Psalms",
+     "43:5"
+    ],
+    [
+     "LXX 4 Kingdoms",
+     "16:16"
+    ],
+    [
+     "LXX Deuteronomy",
+     "5:16"
+    ],
+    [
+     "LXX Baruch",
+     "4:35"
+    ]
+   ],
+   "83": [
+    [
+     "Ephesians",
+     "5:13"
+    ],
+    [
+     "Luke",
+     "17:30"
+    ],
+    [
+     "John",
+     "1:4"
+    ],
+    [
+     "Matthew",
+     "5:14"
+    ],
+    [
+     "Luke",
+     "2:32"
+    ]
+   ],
+   "84": [
+    [
+     "1 John",
+     "3:5"
+    ],
+    [
+     "LXX 1 Kingdoms",
+     "31:6"
+    ],
+    [
+     "LXX 1 Paralipomena",
+     "10:5"
+    ],
+    [
+     "LXX 1 Kingdoms",
+     "31:5"
+    ],
+    [
+     "John",
+     "8:56"
+    ]
+   ],
+   "85": [
+    [
+     "Revelation",
+     "5:12"
+    ],
+    [
+     "LXX Job",
+     "9:29"
+    ],
+    [
+     "Matthew",
+     "10:38"
+    ],
+    [
+     "Acts",
+     "25:11"
+    ],
+    [
+     "LXX Psalms",
+     "48:18"
+    ]
+   ],
+   "86": [
+    [
+     "Matthew",
+     "8:20"
+    ],
+    [
+     "Luke",
+     "9:58"
+    ],
+    [
+     "LXX Daniel",
+     "2:38"
+    ],
+    [
+     "LXX Proverbs",
+     "4:15"
+    ],
+    [
+     "LXX Psalms",
+     "22:2"
+    ]
+   ],
+   "87": [
+    [
+     "Romans",
+     "7:24"
+    ],
+    [
+     "LXX Psalms",
+     "16:9"
+    ],
+    [
+     "Josephus War",
+     "5.525"
+    ],
+    [
+     "Romans",
+     "3:16"
+    ],
+    [
+     "LXX Judith",
+     "8:24"
+    ]
+   ],
+   "88": [
+    [
+     "Acts",
+     "11:27"
+    ],
+    [
+     "LXX Job",
+     "1:6"
+    ],
+    [
+     "LXX Job",
+     "2:1"
+    ],
+    [
+     "1 Thessalonians",
+     "4:2"
+    ],
+    [
+     "LXX Ezekiel",
+     "30:2"
+    ]
+   ],
+   "89": [
+    [
+     "Matthew",
+     "23:26"
+    ],
+    [
+     "LXX Psalms",
+     "115:4"
+    ],
+    [
+     "LXX Joshua",
+     "6:14"
+    ],
+    [
+     "LXX Ezekiel",
+     "23:31"
+    ],
+    [
+     "LXX Psalms",
+     "44:12"
+    ]
+   ],
+   "90": [
+    [
+     "Matthew",
+     "11:29"
+    ],
+    [
+     "Matthew",
+     "11:30"
+    ],
+    [
+     "LXX Daniel",
+     "5:27"
+    ],
+    [
+     "Luke",
+     "19:32"
+    ],
+    [
+     "Matthew",
+     "5:5"
+    ]
+   ],
+   "91": [
+    [
+     "Luke",
+     "12:56"
+    ],
+    [
+     "LXX Job",
+     "22:8"
+    ],
+    [
+     "LXX Sirach",
+     "20:6"
+    ],
+    [
+     "Acts",
+     "17:26"
+    ],
+    [
+     "2 Corinthians",
+     "12:3"
+    ]
+   ],
+   "92": [
+    [
+     "John",
+     "7:34"
+    ],
+    [
+     "Mark",
+     "1:37"
+    ],
+    [
+     "LXX 1 Esdras",
+     "8:42"
+    ],
+    [
+     "John",
+     "7:36"
+    ],
+    [
+     "LXX Psalms",
+     "36:36"
+    ]
+   ],
+   "93": [
+    [
+     "Matthew",
+     "7:6"
+    ],
+    [
+     "LXX Psalms of Solomon",
+     "5:5"
+    ],
+    [
+     "Luke",
+     "13:8"
+    ],
+    [
+     "Luke",
+     "14:35"
+    ],
+    [
+     "Acts",
+     "13:35"
+    ]
+   ],
+   "94": [
+    [
+     "Matthew",
+     "7:7"
+    ],
+    [
+     "Matthew",
+     "7:8"
+    ],
+    [
+     "Luke",
+     "11:10"
+    ],
+    [
+     "Luke",
+     "11:9"
+    ],
+    [
+     "Mark",
+     "1:37"
+    ]
+   ],
+   "95": [
+    [
+     "LXX Psalms",
+     "36:21"
+    ],
+    [
+     "Matthew",
+     "5:42"
+    ],
+    [
+     "Luke",
+     "6:34"
+    ],
+    [
+     "LXX Deuteronomy",
+     "15:6"
+    ],
+    [
+     "Mark",
+     "15:23"
+    ]
+   ],
+   "96": [
+    [
+     "LXX Lamentations",
+     "3:56"
+    ],
+    [
+     "LXX Deuteronomy",
+     "5:17"
+    ],
+    [
+     "Matthew",
+     "11:15"
+    ],
+    [
+     "Mark",
+     "4:23"
+    ],
+    [
+     "Revelation",
+     "13:9"
+    ]
+   ],
+   "97": [
+    [
+     "Mark",
+     "13:15"
+    ],
+    [
+     "LXX Tobit",
+     "5:9"
+    ],
+    [
+     "LXX 1 Kingdoms",
+     "1:18"
+    ],
+    [
+     "LXX 2 Paralipomena",
+     "21:6"
+    ],
+    [
+     "Luke",
+     "5:24"
+    ]
+   ],
+   "98": [
+    [
+     "LXX Joshua",
+     "12:24"
+    ],
+    [
+     "Matthew",
+     "18:23"
+    ],
+    [
+     "LXX Genesis",
+     "39:8"
+    ],
+    [
+     "LXX Esther",
+     "6:7"
+    ],
+    [
+     "LXX Jeremiah",
+     "45:16"
+    ]
+   ],
+   "99": [
+    [
+     "Luke",
+     "8:20"
+    ],
+    [
+     "Matthew",
+     "12:47"
+    ],
+    [
+     "Matthew",
+     "12:46"
+    ],
+    [
+     "Matthew",
+     "12:50"
+    ],
+    [
+     "LXX Joshua",
+     "6:23"
+    ]
+   ],
+   "100": [
+    [
+     "LXX Leviticus",
+     "13:54"
+    ],
+    [
+     "LXX Leviticus",
+     "20:26"
+    ],
+    [
+     "LXX Exodus",
+     "20:23"
+    ],
+    [
+     "LXX Joshua",
+     "21:14"
+    ],
+    [
+     "LXX Psalms",
+     "50:4"
+    ]
+   ],
+   "101": [
+    [
+     "2 Corinthians",
+     "13:8"
+    ],
+    [
+     "LXX Genesis",
+     "20:12"
+    ],
+    [
+     "Luke",
+     "14:26"
+    ],
+    [
+     "LXX Genesis",
+     "27:14"
+    ],
+    [
+     "John",
+     "15:23"
+    ]
+   ],
+   "102": [
+    [
+     "John",
+     "4:33"
+    ],
+    [
+     "LXX Proverbs",
+     "7:22"
+    ],
+    [
+     "Luke",
+     "13:15"
+    ],
+    [
+     "LXX 3 Kingdoms",
+     "16:4"
+    ],
+    [
+     "LXX Deuteronomy",
+     "12:6"
+    ]
+   ],
+   "103": [
+    [
+     "Luke",
+     "12:35"
+    ],
+    [
+     "LXX Job",
+     "38:3"
+    ],
+    [
+     "LXX Job",
+     "40:2"
+    ],
+    [
+     "John",
+     "13:17"
+    ],
+    [
+     "LXX Daniel",
+     "10:5"
+    ]
+   ],
+   "104": [
+    [
+     "Luke",
+     "5:34"
+    ],
+    [
+     "Matthew",
+     "9:15"
+    ],
+    [
+     "Luke",
+     "5:35"
+    ],
+    [
+     "Mark",
+     "2:19"
+    ],
+    [
+     "Mark",
+     "2:20"
+    ]
+   ],
+   "105": [
+    [
+     "LXX Sirach",
+     "41:17"
+    ],
+    [
+     "John",
+     "6:42"
+    ],
+    [
+     "LXX Psalms of Solomon",
+     "8:10"
+    ],
+    [
+     "Matthew",
+     "10:37"
+    ],
+    [
+     "LXX Proverbs",
+     "4:3"
+    ]
+   ],
+   "106": [
+    [
+     "LXX Ezekiel",
+     "18:5"
+    ],
+    [
+     "LXX Jeremiah",
+     "16:20"
+    ],
+    [
+     "John",
+     "5:27"
+    ],
+    [
+     "LXX Sirach",
+     "18:17"
+    ],
+    [
+     "LXX Ezekiel",
+     "36:1"
+    ]
+   ],
+   "107": [
+    [
+     "1 Thessalonians",
+     "2:6"
+    ],
+    [
+     "Matthew",
+     "18:12"
+    ],
+    [
+     "LXX 2 Kingdoms",
+     "23:30a"
+    ],
+    [
+     "Mark",
+     "1:37"
+    ],
+    [
+     "LXX Ezekiel",
+     "34:9"
+    ]
+   ],
+   "108": [
+    [
+     "LXX 2 Maccabees",
+     "12:41"
+    ],
+    [
+     "Revelation",
+     "14:5"
+    ],
+    [
+     "LXX Job",
+     "20:12"
+    ],
+    [
+     "Colossians",
+     "1:26"
+    ],
+    [
+     "LXX Proverbs",
+     "26:15"
+    ]
+   ],
+   "109": [
+    [
+     "Matthew",
+     "13:44"
+    ],
+    [
+     "Matthew",
+     "18:23"
+    ],
+    [
+     "Matthew",
+     "22:2"
+    ],
+    [
+     "Matthew",
+     "5:42"
+    ],
+    [
+     "LXX Micah",
+     "3:12"
+    ]
+   ],
+   "110": [
+    [
+     "LXX Wisdom",
+     "10:11"
+    ],
+    [
+     "LXX Ezekiel",
+     "27:33"
+    ],
+    [
+     "LXX Job",
+     "15:29"
+    ],
+    [
+     "John",
+     "17:16"
+    ],
+    [
+     "Matthew",
+     "26:70"
+    ]
+   ],
+   "111": [
+    [
+     "LXX Exodus",
+     "33:20"
+    ],
+    [
+     "Romans",
+     "14:8"
+    ],
+    [
+     "John",
+     "17:16"
+    ],
+    [
+     "LXX Jeremiah",
+     "35:16"
+    ],
+    [
+     "Romans",
+     "14:7"
+    ]
+   ],
+   "112": [
+    [
+     "LXX Baruch",
+     "3:11"
+    ],
+    [
+     "LXX Leviticus",
+     "18:6"
+    ],
+    [
+     "LXX Job",
+     "14:22"
+    ],
+    [
+     "LXX Leviticus",
+     "17:11"
+    ],
+    [
+     "LXX Genesis",
+     "40:19"
+    ]
+   ],
+   "113": [
+    [
+     "LXX Genesis",
+     "42:12"
+    ],
+    [
+     "LXX Jeremiah",
+     "4:23"
+    ],
+    [
+     "Luke",
+     "7:25"
+    ],
+    [
+     "LXX 2 Maccabees",
+     "7:28"
+    ],
+    [
+     "LXX Psalms",
+     "44:12"
+    ]
+   ],
+   "114": [
+    [
+     "1 Corinthians",
+     "16:4"
+    ],
+    [
+     "LXX Job",
+     "12:10"
+    ],
+    [
+     "LXX Numbers",
+     "5:30"
+    ],
+    [
+     "Mark",
+     "5:8"
+    ],
+    [
+     "LXX 2 Esdras",
+     "16:11"
+    ]
+   ],
+   "subtitle": [
+    [
+     "Acts",
+     "14:7"
+    ],
+    [
+     "1 Corinthians",
+     "9:23"
+    ],
+    [
+     "2 Thessalonians",
+     "2:14"
+    ],
+    [
+     "2 Corinthians",
+     "11:7"
+    ],
+    [
+     "Acts",
+     "13:32"
+    ]
+   ]
+  },
+  "tested": [
+   {
+    "X": "Luke",
+    "corpus": "NT",
+    "obs": 75,
+    "exp": 62.92,
+    "excess": 12.08,
+    "ratio": 1.19
+   },
+   {
+    "X": "John",
+    "corpus": "NT",
+    "obs": 76,
+    "exp": 64.3,
+    "excess": 11.7,
+    "ratio": 1.18
+   },
+   {
+    "X": "Matthew",
+    "corpus": "NT",
+    "obs": 73,
+    "exp": 62.26,
+    "excess": 10.74,
+    "ratio": 1.17
+   },
+   {
+    "X": "Mark",
+    "corpus": "NT",
+    "obs": 50,
+    "exp": 41.33,
+    "excess": 8.67,
+    "ratio": 1.21
+   },
+   {
+    "X": "1 John",
+    "corpus": "NT",
+    "obs": 15,
+    "exp": 11.96,
+    "excess": 3.04,
+    "ratio": 1.25
+   }
+  ]
+ }
+}
