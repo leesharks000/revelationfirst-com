@@ -1,8 +1,12 @@
 # The Johannine Aperture: How to Write the Gospel of John from Revelation
 
-Working file v0.7 (formerly *How to Write John from Revelation and Thomas*). Title the author's, 11:36. The subtitle names Revelation as the generative source. Thomas stays in the file as the position John answers (J4), and the generation (J5.8) uses both.
+Working file v0.8 (formerly *How to Write John from Revelation and Thomas*). Title the author's, 11:36. The subtitle names Revelation as the generative source. Thomas stays in the file as the position John answers (J4), and the generation (J5.8) uses both.
 
 Working file, not a deposit. Opened 6 December 2026; v0.2 and v0.3 the same day.
+
+**v0.8 changes.** Lee Sharks, 13:13: "lets include those as competing evidence. im not irrevocably married to john as first..this is an investigation, not sacred writ... as long as it shows how it could be written from revelation and thomas".
+- The order of John among the Gospels is held open. The evidence is set out for and against it in one place (J0.2).
+- The file's aim is restated as a demonstration of possibility: how John could be written from Revelation and Thomas. The generation (J5.8) marks every member that needs a Synoptic source, and that count is what bears on the order.
 
 **v0.7 changes.** The owed items addressed (Lee Sharks, 13:03: "and address the owed on john").
 - J3 is run by the first reader. The sealed lines fail both ways, and the result is new: the objects John corrects are held by the Synoptics and Thomas, and the formulations John puts in their place are held by Revelation (C1, C5).
@@ -42,6 +46,25 @@ Working file, not a deposit. Opened 6 December 2026; v0.2 and v0.3 the same day.
 - **5 December, 14:50**, for the ledger: "we presume no direction but revelation first - and even that is up for grabs under enough pressure - and we begin merely by mapping relations."
 
 **How this file holds the hypothesis.** It is a hypothesis with three moves: Thomas transforms Revelation; John corrects Thomas; the Synoptics synthesize. Each move names an operation, and an operation is a relation the instruments and readers can look for. The order is what the moves would explain. It is not assumed in any count below. *The Unwarranted Arrow* (v0.4, §16.3) gives the reason John is a good place to try: "a text that identifies an earlier formulation and marks a correction supplies more than an unmarked distribution of differences." John marks corrections in its own text (J3).
+
+## J0.2 The question held open, and the evidence on both sides
+
+**What the file sets out to show.** How the Gospel of John could be written from Revelation and Thomas: a procedure, as for Matthew (#1812) and Galatians (#1823), that generates John's configurations from those two sources with the Septuagint, Philo and the scrolls as layers. That is a demonstration of possibility. It does not need John to be the first Gospel. Where a member of John needs a Synoptic formulation, the procedure says so (J5.8), and those members are the evidence on order.
+
+**John first among the Gospels is a hypothesis under test**, as Lee Sharks put it at 13:13: "an investigation, not sacred writ". The evidence so far:
+
+| Bears toward John written from Revelation and Thomas before the Synoptics | Bears toward John after the Synoptics, or with them as a source | Bears on neither |
+|---|---|---|
+| Corrected frames: Revelation is John's largest partner by excess after 1 John (RELn 203 against 121.0; 1 John 128 against 41.5); the Synoptics stand below their expectation with John once a formula counts once (J2.1) | J3: the external objects John corrects are held by the Synoptics. 21:23 against Mark 9:1 //; 20:29 against Luke 24:39–41; 18:20 against Mark 4:11, 34 (and Thomas prol., 62). A correction presupposes the formulation it corrects | Philo: each book takes its own configuration of the Logos, and neither takes the other's (J2.4) |
+| J3: where John replaces a corrected formulation, the replacement is Revelation's. "Until I come" (21:22) against Rev 2:25; the temple that is a body (2:21) against Rev 21:22; the living water that is the Spirit (7:39) against Rev 22:17 | C5: the temple saying stands as false witness in Mark 14:58, so Mark also corrects it. John and Mark share a correction, not only its object | The scrolls: the two dualisms, enacted and stated (J2.5); a genre-transform rule, not an order |
+| The frame instrument finds Revelation's act given to Jesus or his hearers (the signs, the voice) and the doors turned (J2.1a) | The lexical grains (PHR, CFG) make the Synoptics John's closest partners: Matthew 73, Mark 61, Luke 38 phrases (J2.6). The received account reads that as dependence; it is symmetric | APERTURE-01 fails at the frame grain (J0.1); that bears on the instrument's reach, not on order |
+| John 19:37 and Rev 1:7 share ἐξεκέντησαν against the Septuagint (J2.3). Matthew 24:30 has only the Septuagint's κόψονται | THO-03 on the repaired seats: Luke (77 against 62.5) stands ahead of John (77 against 64.5) as Thomas's partner (J2.7) | Rev 7:17 holds in one verse what John spreads over three chapters. Compression and distribution read either way |
+| The name: John and Revelation's John share one seat (J2.0) | | |
+
+**What would decide more.**
+- The second reader on J3. The replacement column sealed and tested on John's other marked corrections and glosses.
+- The count in J5.8 of John's members that cannot be generated without a Synoptic formulation.
+- T1 and Q21 read blind (`SEAL-BLIND-READERS.md`).
 
 ## J0.1 The frame: the lens flicker (#1217)
 
@@ -594,3 +617,6 @@ The decisive loci are those where John represents the formulation it opposes as 
 6. **Done (J2.5).** Revelation's side (1QM, the Sabbath Songs) stands in the sealed scrolls rows (`dss/rev/`, 22 of 26). John and the scrolls, read relationally: 1QS III–IV (two spirits, sons of light) against John 3:19–21, 8:12, 12:35–36 and 1 John; the TS3 partners above read as places.
 7. **Done on the census (J2.3).** The garden (Song 3) and the opened graves are not reached at this rule. John and the Septuagint beyond the quotations: Song of Songs (CFG 3); Ezekiel 34 and 37 against John 10 and 11; Exodus 16 against John 6; Zechariah 12:10 and 14:8 against John 19:37 and 7:38.
 8. **The Johannine Aperture: How to Write the Gospel of John from Revelation:** a generation procedure as for Matthew (#1812) and Galatians (#1823), with Revelation whole and Thomas as the two sources, and the Septuagint, Philo and the scrolls as layers. Built only after 1–7, so the generation has the full source map.
+   - Its aim is possibility: how John could be written from Revelation and Thomas.
+   - Every member is marked by what it needs: Revelation; Thomas; a layer; or a Synoptic formulation (as the objects of J3 do).
+   - The count of Synoptic-needing members, and where they fall, is the evidence on order that the generation produces (J0.2).
