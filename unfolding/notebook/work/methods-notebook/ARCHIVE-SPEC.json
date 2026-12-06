@@ -1,0 +1,20 @@
+{
+ "id": "The Unwarranted Arrow working files",
+ "for": "The Unwarranted Arrow (methods paper; not deposited)",
+ "ruling": "the author, 6 December 2026, 10:22: \"associated working files. so working files related to the relations kernel there, working files related to the methods paper there\"",
+ "groups": [
+  {"name": "the methods notebook", "what": "the drafts, LABOR's experiments and protocols as received, the log",
+   "attach": ["unfolding/notebook/work/methods-notebook/**"], "exclude": ["unfolding/notebook/work/methods-notebook/ARCHIVE-SPEC.json"]},
+  {"name": "direction", "what": "the recognition arrow, its calibration, controls and the Antioch run; DIRECTION-METHODS",
+   "attach": ["unfolding/notebook/work/ledger/arrow/**", "unfolding/notebook/work/ledger/DIRECTION-METHODS.md"]},
+  {"name": "the methods sweep", "what": "403 instruments, results and limits from the Plato-Aristotle and Aristotle-Theophrastus records, quotes checked",
+   "attach": ["unfolding/notebook/work/ledger/methods/**"]}
+ ],
+ "reference": [
+  {"name": "held with the relations hologram (#1813)", "what": "the sealed relations instruments and the whole map the paper's Part II reports",
+   "paths": ["unfolding/notebook/work/ledger/configs/*-RESULTS.md", "unfolding/notebook/work/ledger/frames/FRAME-RESULTS.md", "unfolding/notebook/work/ledger/WHOLE-MAP.md", "unfolding/notebook/UNFOLDING-MAP-current.md"]},
+  {"name": "held with Secret Works II (#1817)", "what": "the Feist controls",
+   "paths": ["unfolding/notebook/work/feist/BLIND-RESULTS*.md", "unfolding/notebook/work/feist/WRITERS-RESULTS.md"]}
+ ],
+ "never": ["**/gth-lex.json", "**/__pycache__/**"]
+}
