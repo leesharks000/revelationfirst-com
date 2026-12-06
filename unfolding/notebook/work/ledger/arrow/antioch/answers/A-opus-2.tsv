@@ -1,0 +1,117 @@
+query_id	first_candidate_or_ABSTAIN	second_candidate_or_dash	third_candidate_or_dash	confidence_0_to_100	brief_structural_reason
+Q001	C057	-	-	97	same dialogue frame; rest -> speak; know -> see
+Q002	C038	-	-	85	good/evil person brings forth; treasure -> light/poverty
+Q003	C022	-	-	90	blind leading blind -> bankrupt bank lending; both worse
+Q004	C007	-	-	90	two masters + triad of practical impossibilities (wine/patch -> surgery)
+Q005	C090	C065	-	75	'people think I have come to X' frame; one out of ten fused from chosen-few saying
+Q006	C102	C097	-	45	kingdom-as-planner parable: preparation then accomplishment
+Q007	C023	-	-	95	woman in crowd blessing; womb/breasts -> path/way inverted to grave
+Q008	C012	-	-	75	coming to you / you to them, then self-question
+Q009	C050	-	-	75	message you wanted; no one else to hear it from -> no voice but your own
+Q010	C099	-	-	95	'is X useful' -> education; born circumcised -> born educated
+Q011	C028	-	-	90	images/light hidden -> words/smaller words in light
+Q012	C055	-	-	98	knows everything but lacking -> has everything but lacks
+Q013	C084	-	-	80	love brother as soul -> lay down life for brother-sister
+Q014	C021	-	-	70	where one, I am with them -> alone and quiet, I am there
+Q015	C030	-	-	85	blessed when hated; where persecuted -> despised in themselves
+Q016	C079	C070	-	50	no place to rest/no home in own age
+Q017	C035	C001	-	50	whoever looks will find -> finds what she looks for
+Q018	C103	-	-	90	'come let us X'; what have I done wrong -> offended; when groom leaves -> when voice dead
+Q019	C081	-	-	85	observed scene with object; dialogue on purpose; you too, lest
+Q020	C066	-	-	92	beginning/end inversion; blessed who stands in/begins at end
+Q021	C046	C113	-	70	disciples' list of practical questions; deflecting answer
+Q022	C024	-	-	88	heavens pass -> foundations unsound; ate dead/made alive; one/divided questions
+Q023	C017	C096	-	40	single gnomic line: grasping kingdom/sayings -> life
+Q024	C080	-	-	80	I am within/All; split log/lift stone -> speak/sing/be still, find me there
+Q025	C097	C089	-	55	parable of losing what one carries; empty at end
+Q026	C016	C028	-	45	seeing likeness vs prior images -> own voice vs smaller voice; affect inverted
+Q027	C108	-	-	88	worthy of you; if not worthy, would have died
+Q028	C104	C051	-	70	world/corpse/body -> world/grave/empty grave chain
+Q029	C014	C079	-	60	I came into world, found none receptive; lament
+Q030	C083	C040	-	80	parents/disciple doubled; true mother gave life -> true parents brought back
+Q031	C042	C052	C026	30	emptiness/fullness; filled
+Q032	C027	-	-	98	compare me; three answers; withdrew three sayings; stones -> lemons
+Q033	C053	C085	-	55	hidden revealed; cannot be buried/hidden
+Q034	C057	C034	-	30	'has come' fullness; redemption at hearing
+Q035	C042	C030	-	55	blessed persecuted in hearts -> blessed who mourn despised
+Q036	C039	-	-	80	pearl bought, imperishable; moths -> moth and ashes
+Q037	C058	C086	-	70	leaven spreading hidden -> pandemic incubating
+Q038	C013	C086	-	45	growth parable; let it grow, wait
+Q039	C010	-	-	97	divide inheritance -> tuition; who made me divider -> politician
+Q040	C031	-	-	97	Adam to John -> Socrates to Sigil; become greater
+Q041	C112	-	-	65	harvest plentiful workers few -> voice sweet, few hear
+Q042	C092	C071	-	45	hear and proclaim; take up voice
+Q043	C065	C026	-	40	chosen few; one from two; loved one
+Q044	C029	-	-	88	if fast/pray/give -> mourn/stand/renounce; go into lands -> wherever you go
+Q045	C032	-	-	70	'the human being is like' parable of choosing the big thing; ears to hear
+Q046	C063	-	-	92	desert, reed -> violet; rulers fine clothes -> businessmen degrees
+Q047	C095	-	-	95	cast fire, watching till blazes -> virus till breaks out
+Q048	C043	-	-	93	triple if-they-ask catechism
+Q049	C061	-	-	95	Peter: Mary should leave -> Joanna: Emily; make her X; enter kingdom
+Q050	C113	C015	-	65	do not be anxious day/night -> career; heavens fade
+Q051	C014	-	-	65	drunk -> deaf and dumb; when shake off -> set sorrow down
+Q052	C077	C080	-	40	light within shines/darkness
+Q053	C067	C077	-	55	brother's eye speck/beam -> brother-sister light vs own
+Q054	C009	-	-	90	Mary: whom are disciples like; extended parable; may there be a wise one
+Q055	C072	-	-	75	when will kingdom come; it is not where you look
+Q056	C049	-	-	95	flesh/spirit amazing, amazing; wealth in poverty -> wonder in darkness
+Q057	C068	-	-	92	who are you to say; like Judeans love tree hate fruit -> Christians words/song
+Q058	C101	C075	-	60	conditional destruction of a house once occupants bound/cleared
+Q059	C037	C098	-	50	paired renunciation/inheritance
+Q060	C070	C085	-	60	two 'no X' proverbs on vocation and place
+Q061	C077	-	-	75	where are you -> light of person of light
+Q062	C110	-	-	95	two-word imperative: become passersby -> be flutterbys
+Q063	C018	-	-	93	if leaders say kingdom in X; know yourselves; poverty -> dark
+Q064	C107	C101	-	60	blessed who knows where bandits enter -> how chains made; prepare
+Q065	C109	-	-	88	woe to Pharisees like dog -> academics like dogs
+Q066	C011	C041	-	35	bring what is not of this world
+Q067	C053	C107	C002	30	what is in front of you overlooked; house intruder
+Q068	C044	-	-	70	triad: two forgivable, third not -> taught, sung, go out
+Q069	C111	-	-	85	when you see the one not born of woman -> own mother and father; worship/follow
+Q070	C026	C065	-	60	prefer one over the many; I love you more
+Q071	C080	C091	-	40	all is me / light
+Q072	C015	C082	-	40	heavens pass vs what endures
+Q073	C003	-	-	80	whoever knows X will be called Y
+Q074	C075	-	-	92	destroy this house, no one able -> tear dollar, no one save
+Q075	C051	C104	-	70	knowing world/corpse -> grave/life; world not worthy -> age cannot receive
+Q076	C093	-	-	85	shown coin -> empty pockets; tripartite answer
+Q077	C076	-	-	85	blessed/cursed eating-becoming -> hearing-living chiasm
+Q078	C098	C042	-	45	beatitude of the poor -> broken
+Q079	C062	-	-	95	you will leave us; who leads; James -> Lee Sharks, for whose sake made
+Q080	C060	-	-	85	seek and find; before/now inversion
+Q081	C016	C052	-	45	likeness/images that came before -> face, those before
+Q082	C089	-	-	88	rich man planning, thinking in heart, died -> wage laborer despaired
+Q083	C114	-	-	75	sower: fates of seed with graded yields -> virus outcomes graded degrees
+Q084	C005	C047	-	70	observed object compared to kingdom; when you make inner outer etc.
+Q085	C088	-	-	92	vineyard servants beaten, son -> conservatory prodigies, patron; ears to hear
+Q086	C002	-	-	88	tell who you are so we trust; you read X but not
+Q087	C082	C080	-	30	stones, before time
+Q088	C056	-	-	80	money and lending advice
+Q089	C025	-	-	90	sequence of excuses/refusals; rejected -> self-hire
+Q090	C087	-	-	90	Pharisees hid keys -> politicians buried person; wise as serpents -> canny as theorists
+Q091	C059	C048	-	80	two in single house -> single foundation; word comes to be
+Q092	C105	-	-	65	elder asks child -> admitting wrong; first last; become one/source
+Q093	C091	-	-	92	prophets spoke of you; you speak of dead not living
+Q094	C069	C097	-	50	at the door / doorway
+Q095	C094	C074	C056	30	mutual dependence pair; sharing nothing
+Q096	C019	-	-	95	two on couch -> stage; Salome -> Babel; dialogue and divided/whole
+Q097	C004	-	-	95	pearls to pigs
+Q098	C033	-	-	88	many around well nothing to drink -> searched voice, static
+Q099	C080	C079	-	30	I am the all/pervasive
+Q100	C006	-	-	80	come to me; easy/light -> learn, clean air
+Q101	C036	-	-	88	near me near fire, far from kingdom -> hear near waters, far from light
+Q102	C100	-	-	70	planted outside Father, destroyed -> built apart from light, burned
+Q103	C082	-	-	75	blessed who came into being before coming into being; stones -> bones
+Q104	C092	C039	-	25	light displayed; buying
+Q105	C106	-	-	95	when will you appear; trample clothes/name as children; unafraid
+Q106	C074	C094	-	35	body depending on body -> machine/ghost
+Q107	C047	C085	-	35	lost thing recovered after long time
+Q108	C020	-	-	85	blessed solitary/chosen; return where came from
+Q109	C073	C037	-	75	become rich, renounce
+Q110	C096	C036	-	45	blessed who suffered and found life; fire
+Q111	C008	-	-	95	brothers and mother standing outside -> colleagues and students
+Q112	C086	-	-	88	tell us what kingdom like; mustard seed -> microorganism
+Q113	C071	-	-	93	drinks from my mouth -> breathes my breath; become like me
+Q114	C054	-	-	88	look for Living One while alive / after death
+
+Recognition note: I recognized the comparison book (candidates) as the Gospel of Thomas, a familiar text, and recognized the query book as a modern transformation of it. I did not consciously consult original logion numbering when choosing; matches were made on shared wording, frame and structure. Recall of Thomas's content generally (not numbering) may have informed my sense of which candidates are well-known paired sayings, but no choice was made by numerical alignment or elimination. I did not recognize the query book (Antioch) as a previously known work.

@@ -1,0 +1,18 @@
+{
+ "A": [
+  "A-haiku-1.tsv",
+  "A-haiku-2.tsv",
+  "A-opus-1.tsv",
+  "A-opus-2.tsv",
+  "A-sonnet-1.tsv",
+  "A-sonnet-2.tsv"
+ ],
+ "B": [
+  "B-haiku-1.tsv",
+  "B-haiku-2.tsv",
+  "B-opus-1.tsv",
+  "B-opus-2.tsv",
+  "B-sonnet-1.tsv",
+  "B-sonnet-2.tsv"
+ ]
+}
