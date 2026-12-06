@@ -76,8 +76,22 @@
       "id": "M1",
       "mode": "scrambled",
       "arrow": "life->vision",
-      "correct": "X-first",
+      "correct": "Y-first",
       "order": [
+        [
+          3,
+          7,
+          1,
+          5,
+          4,
+          9,
+          0,
+          8,
+          2,
+          6,
+          10,
+          11
+        ],
         [
           3,
           7,
@@ -116,48 +130,20 @@
           10,
           13,
           34
-        ],
-        [
-          3,
-          7,
-          1,
-          5,
-          4,
-          9,
-          0,
-          8,
-          2,
-          6,
-          10,
-          11
         ]
       ],
       "blocks": [
-        37,
-        12
+        12,
+        37
       ],
-      "commit": "4dd039fed2c444599977a55fad43dfeac8068af0"
+      "commit": "5b1aad23c301fde889fe2e1a3870597baccb0e13"
     },
     {
       "id": "M2",
       "mode": "ordered",
       "arrow": "vision->life",
-      "correct": "X-first",
+      "correct": "Y-first",
       "order": [
-        [
-          0,
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7,
-          8,
-          9,
-          10,
-          11
-        ],
         [
           0,
           1,
@@ -191,13 +177,27 @@
           29,
           30,
           31
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
         ]
       ],
       "blocks": [
-        12,
-        32
+        32,
+        12
       ],
-      "commit": "27ea5977107112879278158a5157d929439d17b1"
+      "commit": "9ebb97d96d6d5d78e20cc88afed89aadfc71114a"
     },
     {
       "id": "M2",
