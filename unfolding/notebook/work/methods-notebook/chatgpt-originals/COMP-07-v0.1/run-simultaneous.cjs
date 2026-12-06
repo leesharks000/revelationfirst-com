@@ -1,0 +1,10 @@
+// Simultaneous allocation; node run-simultaneous.cjs results.json
+function run(data){
+ const roles=["IMAGE","PROPOSITION","ADDRESS"];
+ function score(x,b,s){const k=x.v.filter(v=>v.a).length,l=x.v.filter(v=>v.b).length;let d=Array.from({length:k+1},()=>Array(l+1).fill(0));d[0][0]=1;let obs=0;
+ for(let v of x.v){let a=b[0]*v.sal,bb=b[4]*v.sal;for(let j=0;j<3;j++){if(v.role===roles[j]){a+=b[j+1];bb+=b[j+5]}}obs+=(v.a?a:0)+(v.b?bb:0)+(v.a&&v.b?b[8]:0);let u=Math.exp(a),w=Math.exp(bb),t=u*w*Math.exp(b[8]);for(let i=k;i>=0;i--)for(let j=l;j>=0;j--)d[i][j]+=(i?u*d[i-1][j]:0)+(j?w*d[i][j-1]:0)+(i&&j?t*d[i-1][j-1]:0)}
+ return obs-Math.log(d[k][l])}
+ function fit(rows,free){let b=Array(9).fill(0);let obj=z=>rows.reduce((a,x)=>a+score(x,z),0)-.5*z.reduce((a,x)=>a+x*x,0),best=obj(b);for(let step of [1,.5,.25,.125,.0625])for(let it=0;it<12;it++){let change=false;for(let j=0;j<9;j++){let top=best,cand=b;for(let dir of [-1,1]){let z=b.slice();z[j]=Math.max(-4,Math.min(j===8&&!free?0:4,z[j]+step*dir));let q=obj(z);if(q>top+1e-10){top=q;cand=z}}if(cand!==b){b=cand;best=top;change=true}}if(!change)break}return {b,objective:best}}
+ return data.results.map(x=>{let books=[...new Set(x.rows.map(r=>r.book))];let base=x.modelResults.find(m=>m.name==="combined");let equality=Math.max(...base.folds.map(f=>Math.abs(x.rows.filter(r=>r.book===f.book).reduce((z,r)=>z+score(r,f.coeff),0)-f.logScore)));if(equality>1e-8)throw Error("DP mismatch");return {label:x.label,coder:x.coder,independenceDPcheck:equality,independent:base.logScore,models:[false,true].map(free=>{let folds=books.map(book=>{let tr=x.rows.filter(r=>r.book!==book),te=x.rows.filter(r=>r.book===book),f=fit(tr,free);return {book,coeff:f.b,logScore:te.reduce((z,r)=>z+score(r,f.b),0)}});return {name:free?"simultaneous_free":"simultaneous_avoidance",logScore:folds.reduce((z,r)=>z+r.logScore,0),folds,full:fit(x.rows,free)}})}})
+}
+console.log(JSON.stringify(run(JSON.parse(require('fs').readFileSync(process.argv[2]||'results.json','utf8'))),null,2));
