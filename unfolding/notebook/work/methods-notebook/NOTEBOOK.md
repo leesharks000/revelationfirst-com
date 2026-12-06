@@ -353,7 +353,7 @@ The bearing of the methods results on it: production and custody are separable c
   - The methods paper's spec attaches 397.
 - **10:29–10:30.** Two items pasted and checked:
   - **A review of the #1813 v2.0 draft.** Taken:
-    - the count reconciliation (210 relations; 243 by book, since 33 relations reach more than one book; Matthew's 185 against the ledger's 158), with new test H11;
+    - the count reconciliation (210 relations; 243 by book, since 13 relations reach more than one book; Matthew's 185 against the ledger's 158), with new test H11;
     - "unseen" defined;
     - the seat defect marked in the layer table;
     - selection and the general limit of the symmetric grains;
