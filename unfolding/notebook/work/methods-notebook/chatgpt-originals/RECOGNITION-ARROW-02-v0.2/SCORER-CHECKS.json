@@ -1,0 +1,21 @@
+{
+  "warning": "Synthetic fixtures only; NOT reader data.",
+  "checks": {
+    "perfect": {
+      "top1": {
+        "A": 1,
+        "B": 1,
+        "delta": 0,
+        "adjustedA": 1,
+        "adjustedB": 1
+      },
+      "top3Hit": 1
+    },
+    "constantChoice": {
+      "hit": 0.008771929824561403,
+      "adjusted": null,
+      "raw": 1
+    },
+    "incompleteRejected": true
+  }
+}
