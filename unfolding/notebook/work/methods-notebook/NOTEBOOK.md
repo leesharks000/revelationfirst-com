@@ -462,3 +462,9 @@ The bearing of the methods results on it: production and custody are separable c
 - `john/THE-JOHANNINE-APERTURE-v0.2-draft.md` (v0.1 kept): §0 sets the three conversations (John and the Synoptics; John and Revelation; John and Thomas) and the challenge; the field written into I–V; works cited, paywalled works marked as cited by their published thesis. Position taken: John after the Synoptics.
 - The required members gain the three hundred denarii (12:5; Mark 14:5) and the intercalation of Peter's denials marked by θερμαινόμενος (Mark 14:54, 67; John 18:18, 25). Derivation 257 of 879 (29.2%); map 378 (43.0%).
 - Dionysius (Eusebius, HE 7.25) checked in the Greek: 7.25.7, 9, 10, 14, 25–26.
+
+## 6 December, 14:12: the conditions closed; deposit prepared
+
+- Lee Sharks, 14:12: "lets go ahead and close any remaining gaps, spxi treat - including tl survival treat - the methods paper and deposit".
+- `THE-UNWARRANTED-ARROW-v1.0.md` (the candidate kept as `-v1.0-draft.md`): the six conditions of "Before deposit" met and recorded; references collated from public records (Barker's pages not in the records consulted, said so); the numbers of §9.9 checked in their results files; the Antioch census made from #71 as seated (113 rows; 65/29/7/7/5); the Thomas packet fixed by hash; #1813 v2.0 → #1832.
+- `ARCHIVE-SPEC.json`: "not deposited" and "#1813" updated. The archive is built from this commit into alexanarch `files/EA-ARROW-01/`.
