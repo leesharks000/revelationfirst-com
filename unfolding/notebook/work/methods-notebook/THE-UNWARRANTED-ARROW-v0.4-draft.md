@@ -31,6 +31,19 @@ Not a deposit. v0.1 (`chatgpt-originals/UNWARRANTED-ARROW-v0.1/`), v0.2 and v0.3
    - The recognition arrow has been run on known controls and randoms (RA-CTL-01). It fails them. v0.2's sentence that "a preliminary recognition asymmetry survives in several documented cases" is withdrawn (§15).
 5. **A review (DeepSeek, pasted 04:06) checked point by point.** What was taken and what was not is in §0.1.
 
+### 0.0 The author's ruling of 10:33, and the companion audits
+
+**The ruling.** The author, 6 December, 10:33: "the methods paper should be strongly linked to depart from me and dead letters -- their methods do not in any way prove what they say they prove. And that needs to be stated more forcefully in the paper. There is a difference between a method that has limited discriminatory power and a method that has never established its entitlement to discriminate in the first place."
+
+**What changes.**
+- A new §1.3, "Never entitled", carries the author's statement of the foundational problem.
+- The old §1.3 on frequency and track records becomes §1.4 and is rewritten: the census it said was owed exists for New Testament criticism in *Depart from Me* (#1829).
+- §6 gains the burden: a conclusion does not acquire warrant through the failure of an alternative to displace it.
+- The paper is now set with its two companion audits:
+  - *Depart from Me: New Testament Criticism and the Account It Cannot Leave* (#1829), which reads the founding statements of Markan priority in their own text and counts how the field's sentences carry direction;
+  - *Dead Letters: The University of Chicago's Classical Philology Journal, the Atom of Evidence, and Who Decides What Sappho Is* (#1783), which shows how a discipline that admits only atoms as evidence still judges the whole, by taste.
+- §0.1's refusal of the review's phrase "the critical half is established" is revised below.
+
 ### 0.1 The review, checked
 
 **Taken:**
@@ -46,12 +59,12 @@ Not a deposit. v0.1 (`chatgpt-originals/UNWARRANTED-ARROW-v0.1/`), v0.2 and v0.3
 - a checklist for what would make a recognition result a warrant (§15.4);
 - §17's tradition claim marked as a hypothesis, with a stated test;
 - a template of a working paper in the positive programme (§16.4);
-- the logical-versus-prevalence stance stated once, early (§1.3).
+- the logical-versus-prevalence stance stated once, early (§1.4).
 
 **Not taken, with reasons:**
 - **"The hub count is weak evidence against the source hypothesis."** The factorization in §5 shows that the source model and its exact compiler give the same distribution. The likelihood ratio between them is one. The count is evidence neither for nor against, in the unrestricted class. Saying "against" would commit the error the paper is about.
 - **"Models are better at surface recognition than humans, so human failure would be higher."** This is asserted, not argued. Model readers carry training exposure to Thomas, which inflates recognition. They may also read differently from a slow human reader. The direction of the proxy error is unknown. §12.3 states both directions and calls for human readers.
-- **"The critical half is established."** The counterexamples are exact; that part stands. Whether the field's working methods are captured by the formal targets is a reading of the literature, and the literature census is owed (§1.3). The draft says "exact against the stated formal claim" and no more.
+- **"The critical half is established."** Revised at 10:33. The counterexamples are exact against the formal claims. That the field's founding arguments are those claims, in their own text, is shown in *Depart from Me* §2 for the founding statements of Markan priority (§1.4 below). The draft no longer says only "exact against the stated formal claim". It says what the record shows: the methods were never shown to discriminate the histories they were used to decide.
 
 ### 0.2 LABOR's v0.3, checked
 
@@ -79,7 +92,7 @@ LABOR's figure of sixteen misses within three choices is still corrected to seve
 
 ## Abstract
 
-The central operation of literary source criticism is not the discovery of relations between texts but the assignment of a history to them. We distinguish four objects: relation, transformation, direction and historical realization. We state a criterion for when an observation identifies a direction: equal observations under the admissible histories must imply equal direction. We then apply it.
+The central operation of literary source criticism is not the discovery of relations between texts but the assignment of a history to them. Source criticism has repeatedly converted properties of literary objects into propositions about the history of their production without establishing the inferential bridge between them. A method with limited discriminatory power is different from a method that has never established its entitlement to discriminate at all. The received directional methods are of the second kind. We distinguish four objects: relation, transformation, direction and historical realization. We state a criterion for when an observation identifies a direction: equal observations under the admissible histories must imply equal direction. We then apply it.
 
 **Part I** gives exact counterexamples, under that criterion, to several classes of directional argument:
 - editorial fatigue in its strong form, with the motive argument that accompanies it;
@@ -102,7 +115,7 @@ Known transformations show why:
 
 A transformation keeps the relation and replaces the material; a lexical test sees the material.
 
-We set out what a relational and transform test must satisfy: calibration on known transforms at the scale of the claim, a frozen grammar tested on held-out relations against matched wrong keys, and demonstrated capacity to find against its maker. We report what has partly met it. A recognition arrow, proposed as one such test, fails its controls and is held as a marked instrument. Its critical conclusions do not depend on the correctness of Revelation First.
+We set out what a relational and transform test must satisfy: calibration on known transforms at the scale of the claim, a frozen grammar tested on held-out relations against matched wrong keys, and demonstrated capacity to find against its maker. We report what has partly met it. A recognition arrow, proposed as one such test, fails its controls and is held as a marked instrument. A conclusion does not acquire evidentiary warrant through the failure of an alternative to displace it. The inherited chronology cannot serve as the null against which every alternative must prove itself when the operations that established it are themselves under examination. The paper is a companion to two audits of the disciplines that hold these methods: *Depart from Me* (#1829) on New Testament criticism and *Dead Letters* (#1783) on classical philology. Its critical conclusions do not depend on the correctness of Revelation First.
 
 # Part I. What the received instruments do not identify
 
@@ -133,9 +146,45 @@ Part I is a set of demonstrations. Part II is a programme. The first can stand w
 
 The burden is not on an alternative historical hypothesis to demonstrate its own entire sequence before it may ask whether the accepted sequence was inferred by a method capable of determining it.
 
-### 1.3 The stance toward frequency, and toward track records
+### 1.3 Never entitled
 
-**Frequency.** A constructed counterexample shows that an inference is not valid in the class it ranges over. It does not show how often the colliding histories occurred in ancient production. That is an empirical question, and the paper asks for it rather than answering it. No comprehensive census of the field's validation literature has been made here. The claim is limited accordingly: these instruments, as formally stated, do not identify direction; whether the field's practice adds independently warranted restrictions is to be read case by case.
+There is a difference between a method that has limited discriminatory power and a method that has never established its entitlement to discriminate in the first place.
+
+The problem is foundational. Source criticism has repeatedly converted properties of literary objects into propositions about the history of their production without establishing the inferential bridge between them:
+- **Order preservation** establishes a relation between orders, not priority.
+- **Editorial fatigue** identifies a configuration equally compatible with subsequent regularization.
+- **Stylistic markedness** establishes difference of register, not the number of makers or their sequence.
+- **Brevity and expansion** establish differences in extent, not which operation produced them.
+- **Shared innovations** can establish genetic affinity without identifying its route or direction.
+- **Redactional characteristics** risk being constituted through the very distribution of material they are subsequently invoked to explain.
+
+These are not objections to particular applications. They concern the logical structure of the inference. §§3–5 give each its exact counterexample, and Part II gives the same result, measured, for the stylometric and lexical instruments that were supposed to supply what the arguments lacked.
+
+**The retreat to probability is not an escape.** The distinction between logical and statistical warrant cannot provide an easy one. If the defence is that these indicators establish probability rather than necessity, then the relevant probabilities require justification. One cannot simply relocate an unsupported inference from the category of proof to the category of likelihood and regard it as repaired.
+- A likelihood that fatigue indicates priority requires the rate at which the fatigue configuration arises under adaptation, and the rate at which it arises under repair and under independent realization.
+- A likelihood that brevity indicates priority requires the rate at which later writers shorten.
+- A likelihood that the middle term of an order is the source requires the rate at which compilers produce middle terms.
+
+**Where are the independently established distributions of actual literary behaviour that would support those likelihood assignments?** None was cited when the arguments were made (§1.4), and none has been supplied since. Where this programme tried to supply one, on pairs of known direction, the sign of the statistic was inconsistent (§9.2).
+
+**The programme's own experiments make the question concrete.** We produced an instrument that appeared directionally successful, exhibited statistically meaningful asymmetry, and survived an initial correction for confounding. We then demonstrated, with sealed controls, that it does not reliably measure direction at all (§15). Had the work stopped two experiments earlier, it would have had a persuasive directional argument. That is the condition of every directional argument in the field that has not been run against controls of known direction. The founding statements were not (§1.4).
+
+**The historical conclusions reached by the received methods might nevertheless be correct.** But their correctness would have to be established through evidence that actually discriminates the competing histories. A conclusion does not acquire evidentiary warrant through the failure of an alternative to displace it. **The inherited chronology cannot serve as the null against which every alternative must prove itself, when the operations that established that chronology are themselves under examination.** The field cannot legitimately demand from a revision of its historical account a standard of proof that its existing historical account has never met.
+
+### 1.4 The record: what the founding arguments claimed, and what the field received
+
+**The founding arguments, in their own text.** *Depart from Me* (#1829 §2) reads the six founding statements of Markan priority, from Lachmann 1835 to Streeter 1924. In each it records where a direction was argued by a bridge, and where it was converted from a relation or carried in the description.
+- Lachmann argued a prior order held by tradition, not the priority of canonical Mark.
+- Holtzmann's base document was not canonical Mark.
+- In Streeter, the five reasons establish that Mark is the middle term of the three. Direction is supplied by a bridge ("only explicable" on Markan priority) or carried in the description ("toned down", "primitive").
+
+Its conclusion: "The field received from them a result more determinate than the argument that came with it" (§2.11). "A mark cannot establish its own orientation. … The field's competence in finding marks is not in question. Its right to assign their ends without argument is" (§2.12).
+
+**The field's sentences, counted.** Once the direction was assigned, the vocabulary carried it. At JSNT, 18 of 28 abstracts that treat Mark as a source carry the direction by the verb alone. At NTS, 48 of the 49 statements in the open articles that Matthew or Luke derives from Mark are carried by the verb (#1829 §2.13, §3.5). "What would have had to be argued is installed in the grammar of the sentence that would argue it. The grammar produces a literature, and the literature is then counted as support for the proposition that organized it" (§2.13). That is §7.1's selection problem as a fact of the discipline's prose.
+
+**The atom of evidence.** *Dead Letters* (#1783) finds the same structure in classical philology at the scale of the word. If only atoms may count as evidence, nothing may count as evidence about the whole; and the whole is still judged, because a verdict is a judgment of the whole. What decides it is not evidence. The author: "taste. the philological atomization ultimately authorized taste." The lexical instruments of §9 are the computational form of the same atom. They count what survives in the word, and the relations that make the whole are invisible to them.
+
+**Frequency.** A constructed counterexample shows that an inference is not valid in the class it ranges over. It does not show how often the colliding histories occurred in ancient production. That is an empirical question. It is the question the received methods needed answered before they could claim even a likelihood (§1.3), and it was not answered. The paper does not claim that no validation exists anywhere in the literature. It claims that the founding statements, read in their own text, supplied none. The burden of producing one lies with the method that claims to discriminate, not with its critic.
 
 **Track records.** A method's record of agreeing with the received order is not independent evidence that it determines order, if the received order was the criterion of its success. The archive's own earlier line fell into exactly this:
 - "No measure built in this investigation was scored on known-status pairs before being applied" (#1572).
@@ -143,7 +192,7 @@ The burden is not on an alternative historical hypothesis to demonstrate its own
 
 The principle applies to the programme of this paper first.
 
-### 1.4 The programme this paper came from
+### 1.5 The programme this paper came from
 
 The obligation applies equally to the alternative proposed in the research programme from which this paper emerged. Revelation First began as a historical and literary hypothesis. The methods developed to examine it must be capable of finding against it. The absence of a warrant for Markan priority, Pauline priority or Gospel priority would not establish Revelation's priority. It would remove a constraint the proposed reconstruction had been required to satisfy without that constraint having earned its standing.
 
@@ -319,6 +368,7 @@ The field's defence of a received order is usually not that one argument determi
 2. **The arguments are not independent.** Several of them read the same act of composition from different sides; §7.2 shows how one act yields many traces. Counting them as independent multiplies one observation.
 3. **Each argument carries the orientation in its description** (§1). If each was described from the received position, their agreement is the agreement of one orientation with itself.
 4. **In a restricted class, convergence can be evidence**, if the restrictions are independently warranted under §2.3 and the arguments are shown independent given the history. That is the standard. It is the same criterion applied to the conjunction.
+5. **Survival is not warrant.** That an order has not been displaced is not evidence for it. A conclusion does not acquire evidentiary warrant through the failure of an alternative to displace it. A field's consensus counts the arguments that converge on it, but not the alternatives that were never tested against the same standard. The holding power of a received order is a property of its custody (#1829 §5, hysteresis), not of its evidence.
 
 The archive's own programme is held to this. The Revelation–Galatians complementarity results, the shared-phrase rate and the order tests do not converge into a direction merely by being many (§10).
 
@@ -931,6 +981,11 @@ No result here establishes a new chronology of the New Testament. That is not a 
 - Stackert, Jeffrey. 2023. "Scribal Fatigue in Ancient Revisionary Composition." In Eshel and Langlois, eds., *The Scribe in the Biblical World*, 343–370. Opening inspected; full chapter owed.
 - Koller, Aaron J. 2024. "The Scribal Turn in Biblical and Ancient Near Eastern Studies." *Hebrew Studies* 65: 151–162. Review discussion read.
 
+**Companion audits.**
+- #1829, *Depart from Me: New Testament Criticism and the Account It Cannot Leave* (EA-TSE-DEPART-01): the founding statements of Markan priority read in their own text; the direction carried by the verb.
+- #1783, *Dead Letters: The University of Chicago's Classical Philology Journal, the Atom of Evidence, and Who Decides What Sappho Is* (EA-MMRS-DL-01): the atom of evidence, and the whole judged by taste.
+- The earlier stations: #1770 (*Who Speaks for the Classics*) and #1773 (*This Is Not Philosophy*).
+
 **Archive records.**
 - #1569, #1570, #1571, #1572, #1583, #1586, #1593: the Plato–Aristotle authorship line, its register, protocol and pre-registrations.
 - #1596, #1597, #1602, #1815: the Aristotle–Theophrastus line.
@@ -975,7 +1030,7 @@ This draft precedes the independent calibration programme it describes.
 - the returns of the independent LACUNA and LAW packets;
 - vocabulary retention (T8) and rare-term uptake run in both directions with size control and reversed pairs as negatives;
 - the completion-of-abandoned-execution search with its denominator and a blind judge;
-- a census of the field's validation literature, to say case by case whether its practice adds warranted restrictions;
+- beyond the founding statements read in #1829, a census of any later validation of the directional criteria on cases of known direction. None is cited in the founding statements or in the open record read for #1829. If any exists, the paper must read it and say what it established;
 - full bibliographic collation.
 
 **What #1813 v2.0 is to this paper:** a dated snapshot of the working hub, not proof of its interpretations. Its integrity tests check the archive and the kernel, not the correctness of any reading.

@@ -362,3 +362,11 @@ The bearing of the methods results on it: production and custody are separable c
 
     Not taken: changing the date field. The archive keeps the first issue for records reissued in place.
   - **LABOR's v0.3 again.** Its remaining items were folded into v0.4 in place. One correction to our own record: the Revelation entry in THO-03 rests partly on NT-derived roots (run N: 15 against 12.1, under the entry rule). It is corrected in WHOLE-MAP §3.4, in #1813, and in the paper.
+- 2026-12-06 ~15:50 UTC. **The author, 10:33:** "the methods paper should be strongly linked to depart from me and dead letters -- their methods do not in any way prove what they say they prove. And that needs to be stated more forcefully in the paper. There is a difference between a method that has limited discriminatory power and a method that has never established its entitlement to discriminate in the first place." Written into *The Unwarranted Arrow* v0.4 in place:
+  - a new §1.3, "Never entitled", carrying the author's statement;
+  - §1.4, the founding statements as read in *Depart from Me* (#1829 §2) and the atom of evidence of *Dead Letters* (#1783);
+  - §6.5, survival is not warrant;
+  - the abstract and §0.1 revised.
+
+  The census the draft had said was owed exists for the founding statements in #1829.
+- **10:29**, the John line opened: `john/JOHN-WORKING.md` v0.1.
