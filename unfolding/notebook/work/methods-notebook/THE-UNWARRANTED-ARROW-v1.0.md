@@ -6,7 +6,7 @@
 
 Version 1.0 · 6 December 2026 · Crimson Hexagonal Archive · EA-ARROW-01.
 
-The programme, its rulings and §1.3's statement are Lee Sharks's; quoted rulings are dated to the hour. Research and drafting collaboration: LABOR (ChatGPT), whose v0.1 to v0.3 this paper develops; TACHYON (Claude), whose experimental and verification record it draws on; PRAXIS, whose review of the John working file is drawn on in §16.3. A review of v0.5 (pasted 13:19) shaped this version (Appendix C.0). The development history of v0.1 to v0.5 is Appendix C. The working drafts stay intact beside this file. Numbers stand as of revelationfirst-com after the Swete and Philo seat repairs and the reruns (Appendix B).
+The programme, its rulings and §1.3's statement are Lee Sharks's; quoted rulings are dated to the hour. Research and drafting collaboration: LABOR (ChatGPT), whose v0.1 to v0.3 this paper develops; TACHYON (Claude), whose experimental and verification record it draws on; PRAXIS, whose review of the John working file is drawn on in §16.3. Numbers stand as of revelationfirst-com after the Swete and Philo seat repairs and the reruns (Appendix B).
 
 ## Abstract
 
@@ -1345,3 +1345,7 @@ Not required for this paper. Each is open research the record points to:
 - CFG-02 and PHR-02 under new seals on the repaired seats;
 - the questions of Revelation First, which this paper neither establishes nor needs;
 - the known-case studies not publicly obtainable here (Sanders 1969; Downing 1980), declared and not pursued; and Derrenbacker's chapters 3–6 and Barker 2016 in full.
+
+## Versions
+
+v1.0, 6 December 2026, deposited. The drafts v0.1–v0.5 and the v1.0 candidate (5–6 December 2026) are kept in revelationfirst-com (`unfolding/notebook/work/methods-notebook/`); a review of v0.5 (pasted 13:19) shaped v1.0. The history is Appendix C.

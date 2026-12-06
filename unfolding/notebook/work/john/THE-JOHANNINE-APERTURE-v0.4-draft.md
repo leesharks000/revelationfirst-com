@@ -1,8 +1,6 @@
 # The Johannine Aperture: How to Write the Gospel of John from Revelation
 
-Draft v0.4, 6 December 2026 (v0.1–v0.3 kept beside). v0.4: the flicker shown (I.2a), at the author's word of 14:23: "it requires a good, grounded close reading: *show* the reader the flicker"; it is also the paper's single worked transform (14:24). v0.3: the lens flicker entered as the directional argument it is, at the author's correction of 14:19 (V.2).
-
-Draft v0.2: v0.2: the field brought in and the position taken, at the author's word of 13:43: "i agree that john after the synoptics is the more supported reading, and the paper should take that position. we also need a field orienting and citational pass. not just decoration - we write with the citations, being the field into conversation and embed the challenge". Not a deposit. Byline to be set by the author. Working file: `JOHN-WORKING.md` (v0.9). Model: *How to Write Matthew from Revelation* (#1812, EA-REVFIRST-MATTHEW-01). Seats: Nestle 1904 (`gnt-nestle1904`); Swete's Septuagint (repaired, alexanarch c5bee907); Philo (repaired, c5c5748cbb); the scrolls (ETCBC); Thomas (NHC II,2, Coptic SCRIPTORIUM).
+Draft v0.4, 6 December 2026. Not a deposit. Byline to be set by the author. Working file: `JOHN-WORKING.md` (v0.9). Model: *How to Write Matthew from Revelation* (#1812, EA-REVFIRST-MATTHEW-01). Seats: Nestle 1904 (`gnt-nestle1904`); Swete's Septuagint (repaired, alexanarch c5bee907); Philo (repaired, c5c5748cbb); the scrolls (ETCBC); Thomas (NHC II,2, Coptic SCRIPTORIUM).
 
 **What this paper does.** It sets out a procedure that writes the Gospel of John from Revelation, with Thomas open as the position John answers and the Septuagint, Philo and the scrolls open as layers at Revelation's places. It goes through John in nine units, chapters 1 to 21, and marks every member by what generating it needs. What it shows is possibility: how John could be written so. It takes a position on order: John was written after the Synoptics (0.4; V). The direction is argued only from evidence that is directional.
 
@@ -463,3 +461,11 @@ Ancient texts are read in the archive's seats (Nestle 1904; Swete; Cohn–Wendla
 - Weiss, Johannes. *Die Offenbarung des Johannes.* FRLANT 3. Göttingen: Vandenhoeck & Ruprecht, 1904. †
 
 In the archive: #1812 (How to Write Matthew from Revelation); #1813 (the relations hologram); #1217 (the lens flicker); #1823 (Galatians); #1830 (What If the Synoptic Problem Is Completely Made Up?); *The Unwarranted Arrow* (Talos Morrow, v1.0 candidate).
+
+## Versions
+
+Each earlier draft is kept beside this file.
+- **v0.4,** 6 December 2026: the flicker shown (I.2a), at the author's word of 14:23: "it requires a good, grounded close reading: *show* the reader the flicker"; it is also the paper's single worked transform (14:24).
+- **v0.3:** the lens flicker entered as the directional argument it is, at the author's correction of 14:19 (V.2).
+- **v0.2:** the field brought in and the position taken, at the author's word of 13:43: "i agree that john after the synoptics is the more supported reading, and the paper should take that position. we also need a field orienting and citational pass. not just decoration - we write with the citations, being the field into conversation and embed the challenge".
+- **v0.1:** the construction drafted on #1812's model, parts I–VI, at the author's word of 13:22.

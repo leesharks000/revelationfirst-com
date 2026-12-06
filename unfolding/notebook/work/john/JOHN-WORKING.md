@@ -4,45 +4,6 @@ Working file v0.9 (formerly *How to Write John from Revelation and Thomas*). Tit
 
 Working file, not a deposit. Opened 6 December 2026; v0.2 and v0.3 the same day.
 
-**v0.9 changes.** Lee Sharks, 13:22, with a review of v0.8: "i agree with the evidentiary shift - i am not committted to john as first, and the paper should reflect that and weigh options. the remaining tests. and most of all: the construction from rev. refer to how to write matthew."
-- The construction is drafted on #1812's model: *The Johannine Aperture* v0.1, parts I–VI.
-- J0.2 is sorted by direction; symmetric findings no longer stand in directional columns. Four histories weighed; John first not supported.
-- The remaining tests run: Q21 holds at its line; T1 released; J3's second reader agrees on the objects and does not replicate the replacements; APERTURE-02 fails for John; J4.1 undecided.
-- Editorial repairs from the review: J2.1's CFG/PHR line (PHR has 4 phrases with Revelation); J2.2's Thomas figures on the repaired seats; the paragraphs after the epistles table on the RELn table; the duplicated quotations line removed.
-
-**v0.8 changes.** Lee Sharks, 13:13: "lets include those as competing evidence. im not irrevocably married to john as first..this is an investigation, not sacred writ... as long as it shows how it could be written from revelation and thomas".
-- The order of John among the Gospels is held open. The evidence is set out for and against it in one place (J0.2).
-- The file's aim is restated as a demonstration of possibility: how John could be written from Revelation and Thomas. The generation (J5.8) marks every member that needs a Synoptic source, and that count is what bears on the order.
-
-**v0.7 changes.** The owed items addressed (Lee Sharks, 13:03: "and address the owed on john").
-- J3 is run by the first reader. The sealed lines fail both ways, and the result is new: the objects John corrects are held by the Synoptics and Thomas, and the formulations John puts in their place are held by Revelation (C1, C5).
-- APERTURE-01 was sealed and run. It fails: John 1 and 21 rank 98th of 210 chapter pairs at the frame measure.
-- J2.3 is read on new configurations, and J2.4 completed for the high priest, the shepherd and the vine.
-- J2.8 is John's full relation map by layer.
-- The two second readings are prepared as blind packets, with their keys hashed and their rules sealed (`SEAL-BLIND-READERS.md`).
-
-**v0.6 changes.** PRAXIS's review of v0.5 and LABOR's reading of the aperture, both checked against the seats before entry.
-- From LABOR: J0.1 has the opening and close of the Gospel as homologous scenes, verified in Nestle 1904. Two of them are distinctive in the NT: the wording ἐκ τῶν μαθητῶν αὐτοῦ δύο stands only at 1:35 and 21:2, and Σὺ τίς εἶ; as a question of identity only at 1:19, 8:25 and 21:12. The aperture's functions are handed on.
-- From LABOR: the genre-transform rule for the two dualisms goes to J2.5, and the epistles' placement question to J2.7. APERTURE-01 is designed in J5.
-- From PRAXIS: a glossary of the frame layers (J2.1); the J2.6 scale labelled; the "largest partner" claim made from Revelation's side. The operation types of J2.1a are now known to be the instrument's: the doors are six TURN matches in `rel02-matches.jsonl`.
-- From PRAXIS: the corrections are typed by object and J4.1 is given a fourth history, both sealed (`DESIGN-J41-AND-TYPING.sealed.md`, sha256 9c7aa3b6…). J4 has a dashboard, and T1 has its release condition.
-- From PRAXIS: hedges on the census claims; the standing of the aperture; the paraclete restated; the reading of the name checked (Ἰωάνου and the Ἰωνᾶ variant). The epistles table is rebuilt on RELn and the repaired-seat runs.
-
-**v0.5 changes.**
-- Retitled.
-- The narrative frame is the lens flicker of #1217 (J0.1).
-- J2.5 corrected: Revelation's dualism is built of paired figures and of war, and its scroll relations are already sealed. The term census measures one form of the scrolls' dualism, not dualism. The author, 11:36: "did you just claim that a book structured around cosmic dualism to its molecules... doesnt have dss dualism?"
-
-**v0.4 changes.** Philo and the scrolls are read by configuration (J2.4, J2.5; JOHN-REL-01). Revelation holds Philo's sword-Logos (*De Cherubim*), John holds the Logos of the beginning and the name (*Conf.* 146); the Treatise's terms (two spirits, light and darkness) stand in John and 1 John; 1 John is closest to both sources.
-
-**v0.3 changes.** The name is read as a relation (J2.0). The author, 11:00: "the strongest relation: that both texts transmit under one name, which is a named character in both and undertakes parallel actions and roles... has been ruled out because of an imposed distinction between the revelator and the baptist that cuts against the texts themselves." And 11:01: "we still dont have to include the bare name... as long as were not thereby excluding structured relations between the name." J2.1's sentence calling the name match an inflation is withdrawn.
-
-**v0.2 changes.**
-- The frame relations are read with the corrected counts, and the doors of John 20 are found among them (J2.1).
-- The epistles are mapped against John, Revelation, the Synoptics, Acts, Thomas and the scrolls (J2.7). The author, 10:43: "the theory is bifurcating and i still dont know where or how to place them, so having relations would be useful".
-- LABOR's reading of John 20:24–31 is taken in as a test (J4.1).
-- The marked corrections are sealed (J3). This file gathers what the programme holds on John across every corpus, and opens the work the author set at 10:29. Seats as in the ledger: Nestle 1904 (`gnt-nestle1904`), Swete's Septuagint (repaired, alexanarch c5bee907), Philo (31 treatises), Josephus, the scrolls (ETCBC, CC BY-NC), Thomas (NHC II,2, Coptic SCRIPTORIUM) with its Greek by rule (GTH-02).
-
 ## J0. The author's hypothesis and rulings
 
 - **10:29:** "we should probably follow up on john... how to write john from revelation and thomas, tho well need to track down the full range of relations - dss, philo, etc. as of this moment, john seems most likely to me to have been the first gospel. thomas transforms revelation in one way, john corrects it, the synoptics synthesize. its a full-on dialectic"
@@ -661,3 +622,44 @@ History 1 takes three members, 2 one, 3 two, 4 one. **Undecided under the sealed
    - Its aim is possibility: how John could be written from Revelation and Thomas.
    - Every member is marked by what it needs: Revelation; Thomas; a layer; or a Synoptic formulation (as the objects of J3 do).
    - The count of Synoptic-needing members, and where they fall, is the evidence on order that the generation produces (J0.2).
+
+## Versions
+
+**v0.9 changes.** Lee Sharks, 13:22, with a review of v0.8: "i agree with the evidentiary shift - i am not committted to john as first, and the paper should reflect that and weigh options. the remaining tests. and most of all: the construction from rev. refer to how to write matthew."
+- The construction is drafted on #1812's model: *The Johannine Aperture* v0.1, parts I–VI.
+- J0.2 is sorted by direction; symmetric findings no longer stand in directional columns. Four histories weighed; John first not supported.
+- The remaining tests run: Q21 holds at its line; T1 released; J3's second reader agrees on the objects and does not replicate the replacements; APERTURE-02 fails for John; J4.1 undecided.
+- Editorial repairs from the review: J2.1's CFG/PHR line (PHR has 4 phrases with Revelation); J2.2's Thomas figures on the repaired seats; the paragraphs after the epistles table on the RELn table; the duplicated quotations line removed.
+
+**v0.8 changes.** Lee Sharks, 13:13: "lets include those as competing evidence. im not irrevocably married to john as first..this is an investigation, not sacred writ... as long as it shows how it could be written from revelation and thomas".
+- The order of John among the Gospels is held open. The evidence is set out for and against it in one place (J0.2).
+- The file's aim is restated as a demonstration of possibility: how John could be written from Revelation and Thomas. The generation (J5.8) marks every member that needs a Synoptic source, and that count is what bears on the order.
+
+**v0.7 changes.** The owed items addressed (Lee Sharks, 13:03: "and address the owed on john").
+- J3 is run by the first reader. The sealed lines fail both ways, and the result is new: the objects John corrects are held by the Synoptics and Thomas, and the formulations John puts in their place are held by Revelation (C1, C5).
+- APERTURE-01 was sealed and run. It fails: John 1 and 21 rank 98th of 210 chapter pairs at the frame measure.
+- J2.3 is read on new configurations, and J2.4 completed for the high priest, the shepherd and the vine.
+- J2.8 is John's full relation map by layer.
+- The two second readings are prepared as blind packets, with their keys hashed and their rules sealed (`SEAL-BLIND-READERS.md`).
+
+**v0.6 changes.** PRAXIS's review of v0.5 and LABOR's reading of the aperture, both checked against the seats before entry.
+- From LABOR: J0.1 has the opening and close of the Gospel as homologous scenes, verified in Nestle 1904. Two of them are distinctive in the NT: the wording ἐκ τῶν μαθητῶν αὐτοῦ δύο stands only at 1:35 and 21:2, and Σὺ τίς εἶ; as a question of identity only at 1:19, 8:25 and 21:12. The aperture's functions are handed on.
+- From LABOR: the genre-transform rule for the two dualisms goes to J2.5, and the epistles' placement question to J2.7. APERTURE-01 is designed in J5.
+- From PRAXIS: a glossary of the frame layers (J2.1); the J2.6 scale labelled; the "largest partner" claim made from Revelation's side. The operation types of J2.1a are now known to be the instrument's: the doors are six TURN matches in `rel02-matches.jsonl`.
+- From PRAXIS: the corrections are typed by object and J4.1 is given a fourth history, both sealed (`DESIGN-J41-AND-TYPING.sealed.md`, sha256 9c7aa3b6…). J4 has a dashboard, and T1 has its release condition.
+- From PRAXIS: hedges on the census claims; the standing of the aperture; the paraclete restated; the reading of the name checked (Ἰωάνου and the Ἰωνᾶ variant). The epistles table is rebuilt on RELn and the repaired-seat runs.
+
+**v0.5 changes.**
+- Retitled.
+- The narrative frame is the lens flicker of #1217 (J0.1).
+- J2.5 corrected: Revelation's dualism is built of paired figures and of war, and its scroll relations are already sealed. The term census measures one form of the scrolls' dualism, not dualism. The author, 11:36: "did you just claim that a book structured around cosmic dualism to its molecules... doesnt have dss dualism?"
+
+**v0.4 changes.** Philo and the scrolls are read by configuration (J2.4, J2.5; JOHN-REL-01). Revelation holds Philo's sword-Logos (*De Cherubim*), John holds the Logos of the beginning and the name (*Conf.* 146); the Treatise's terms (two spirits, light and darkness) stand in John and 1 John; 1 John is closest to both sources.
+
+**v0.3 changes.** The name is read as a relation (J2.0). The author, 11:00: "the strongest relation: that both texts transmit under one name, which is a named character in both and undertakes parallel actions and roles... has been ruled out because of an imposed distinction between the revelator and the baptist that cuts against the texts themselves." And 11:01: "we still dont have to include the bare name... as long as were not thereby excluding structured relations between the name." J2.1's sentence calling the name match an inflation is withdrawn.
+
+**v0.2 changes.**
+- The frame relations are read with the corrected counts, and the doors of John 20 are found among them (J2.1).
+- The epistles are mapped against John, Revelation, the Synoptics, Acts, Thomas and the scrolls (J2.7). The author, 10:43: "the theory is bifurcating and i still dont know where or how to place them, so having relations would be useful".
+- LABOR's reading of John 20:24–31 is taken in as a test (J4.1).
+- The marked corrections are sealed (J3). This file gathers what the programme holds on John across every corpus, and opens the work the author set at 10:29. Seats as in the ledger: Nestle 1904 (`gnt-nestle1904`), Swete's Septuagint (repaired, alexanarch c5bee907), Philo (31 treatises), Josephus, the scrolls (ETCBC, CC BY-NC), Thomas (NHC II,2, Coptic SCRIPTORIUM) with its Greek by rule (GTH-02).
