@@ -1,0 +1,12 @@
+{"reader":"P2-G1-opus","items":[
+{"qid":"q01","choices":[5,4],"operation":"paraphrase/retelling with expansion","constraints":"Samaria famine; ass's head price; dove's dung measure at five silver; siege by Syrian king (Ader) in [4]","confidence":0.9},
+{"qid":"q02","choices":[2],"operation":"abridged paraphrase/retelling","constraints":"Zedekiah makes iron horns; God signifies he will subdue all Syria","confidence":0.9},
+{"qid":"q03","choices":[12],"operation":"paraphrase with explanatory expansion","constraints":"Tamar rends sleeved virgin's tunic, ashes on head, goes crying out; gloss on how virgins dressed","confidence":0.9},
+{"qid":"q04","choices":[12,11],"operation":"paraphrase/retelling","constraints":"Nabal hard and evil in practices, cynic (kunikos); good wife, beautiful; [11] supplies setting","confidence":0.9},
+{"qid":"q05","choices":[11,10],"operation":"paraphrase with expansion","constraints":"breastplate 5000 shekels, bronze helmet/greaves, spear on shoulders, spearhead 600 shekels, armour-bearer(s)","confidence":0.9},
+{"qid":"q06","choices":[5,6,7],"operation":"paraphrase/abridgement","constraints":"two bronze pillars, 18 cubits high, four-finger thickness, cast capitals 5 cubits, lily work, network covering","confidence":0.85},
+{"qid":"q07","choices":[4,3,2],"operation":"paraphrase/retelling with expansion","constraints":"man of God from Judah/Jerusalem at Bethel altar as Jeroboam sacrifices; addresses altar; Josiah of David's house will sacrifice priests and burn bones on it","confidence":0.9},
+{"qid":"q08","choices":[11,12],"operation":"abridged paraphrase","constraints":"chief priest Seraiah, second priest Zephaniah, three keepers, eunuch over soldiers, king's men, scribe, sixty men taken","confidence":0.9},
+{"qid":"q09","choices":[12,11],"operation":"paraphrase/abridgement","constraints":"ark set in tent David pitched; whole and peace offerings; distribution to men and women of loaf, cake, pan cake; people sent home, David to his house","confidence":0.9},
+{"qid":"q10","choices":[7,8],"operation":"paraphrase/retelling","constraints":"Necho removes Jehoahaz at Hamath, tribute 100 talents silver and gold, Eliakim made king renamed Jehoiakim, Jehoahaz taken to Egypt and dies there","confidence":0.9}
+]}
