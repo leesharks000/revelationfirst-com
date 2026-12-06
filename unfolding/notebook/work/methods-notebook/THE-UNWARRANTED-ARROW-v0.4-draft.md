@@ -77,6 +77,8 @@ Not a deposit. v0.1 (`chatgpt-originals/UNWARRANTED-ARROW-v0.1/`), v0.2 and v0.3
 
 Items not read are marked as LABOR's report.
 
+**A pass on the name, 11:00–11:01.** The author ruled that RELr's name rule applied the two-Johns distinction as a cleaning rule, and that structured relations through the name must not be excluded, though the bare name need not count. The case is now in §9.5 as an instance of the error the paper studies, with the repaired layer RELn.
+
 **A third pass, 10:43.** LABOR's review of v0.4, checked:
 - **Taken:** §1.3 and §1.4 now agree on what was surveyed; §6.2 separates joint identifiability from statistical independence; §2.3.4 and §10 now say that returning an unwanted result is necessary, not sufficient.
 - **LABOR's own check:** it confirms the count of seventeen against `score.json`.
@@ -640,6 +642,12 @@ To map relations without the programme's bias, three instruments read every text
 - **Relation extractors from surface Greek (FRAME-01, -02, -03)** failed acceptance on held-out books under three seals, the third a tagger trained on MACULA. The measured ceiling shows why: MACULA's frames are deep semantic roles that no surface extractor of plain Greek reaches.
 
 **Galatians–Revelation, the programme's largest pair (296 rows), is invisible at every symmetric grain:** REL 2 against 3.2 expected, nothing in PHR, nothing in CFG. Its relation lives in single words in changed senses, carried collectively. The symmetric grains see the relations that keep words, phrases and frames: quotation, close parallel, shared register. They do not see the relations the ledger reads.
+
+**Our own correction committed the error this paper studies.** REL-02's raw John–Revelation rate was 514 frames against 173 expected. 190 of those carry the name Ἰωάνης. A post hoc correction (RELr) barred proper names from carrying the rarity condition, on the ground that "John saw…" matched across two books' different Johns. That ground is the received determination that the seer and the Baptist are two persons. Neither text says so. Both give the name the same seat: sent from God, bearing witness, seeing and hearing, questioned, the lamp (John 1:6–7, 1:19–34, 5:35; Rev 1:1–2, 7:13–14, 10:11, 21:23, 22:8). The correction applied the conclusion under test as a cleaning rule and reported the remainder as the robust figure. The same rule also barred thirty rare common roots that collide with a name, ἀρνίον and νύμφη among them. Both defects were found only because the author read the dropped matches and objected.
+
+The repaired layer (RELn) lets a name carry a relation in a role, once per name, slot and act, and refuses only the bare name. It gives John–Revelation three name role-acts against 6.7 expected. That does not count against the relation. A within-book shuffle keeps each book's names, so it conditions on the name being present in both books and cannot test that relation at all. It tests only whether the roles line up beyond the name's frequency. A null that holds the relation fixed is silent on it. Two lessons for §11:
+- a cleaning step is a hypothesis and has to be stated and tested as one;
+- before a null is used, state what it holds constant.
 
 ### 9.6 The bridges: Thomas and the scrolls
 

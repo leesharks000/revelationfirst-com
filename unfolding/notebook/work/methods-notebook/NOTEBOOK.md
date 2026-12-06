@@ -391,3 +391,12 @@ The bearing of the methods results on it: production and custody are separable c
     - the epistles against John, Revelation, the Synoptics, Acts, Thomas and the scrolls;
     - LABOR's John 20 complex as a three-text test;
     - the marked corrections sealed (DESIGN-CORRECTIONS, sha256 a213780b).
+
+- 6 December, the name (the author's rulings at 11:00 and 11:01):
+  - REL-02-RESULTS §4.3: the name correction (RELr) applied the two-Johns distinction as a cleaning rule. 190 of the raw 514 John–Revelation matches carry Ἰωάνης.
+  - §4.4 and layer RELn (`ledger/configs/rel02_named.py`, `rel02-named.json`; post hoc, unsealed, same null and seed): a name may carry a relation in an agent or patient slot of a predicate frame, once per name, slot and act; the bare name (copula) does not count.
+    - RELr's name list had also barred 30 rare common roots that collide with a name (ἀρνίον, νύμφη, στέφανος, καινός among them). RELn treats a root as a name only where name uses outnumber common uses.
+    - John–Revelation 203 against 121.0 (1.68×), still Revelation's largest NT frame partner by excess. Name role-acts 3 against 6.7: the within-book null keeps each book's names, so it cannot test that the two books carry one name.
+  - Whole map v0.3.2: RELn replaces RELr as the corrected frame layer; RELr kept as the record of the cleaning rule.
+  - `john/JOHN-WORKING.md` v0.3: J2.0 The name (the seat table; ἀρνία at 21:15 to Simon son of John; the seer's "I" resolved to John in the frames; the Synoptic Baptist's locusts and honey against Rev 9:3, 9:7 and 10:9–10, nowhere else in the NT). J2.1's "inflated" sentence withdrawn.
+  - Methods v0.4 §9.5: the case, with two rules for §11: a cleaning step is a hypothesis; state what a null holds constant.

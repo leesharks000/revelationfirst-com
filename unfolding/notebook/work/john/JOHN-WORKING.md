@@ -1,6 +1,8 @@
-# How to Write John from Revelation and Thomas: working file v0.2
+# How to Write John from Revelation and Thomas: working file v0.3
 
-Working file, not a deposit. Opened 6 December 2026; v0.2 the same day (about 16:30 UTC).
+Working file, not a deposit. Opened 6 December 2026; v0.2 and v0.3 the same day.
+
+**v0.3 changes.** The name is read as a relation (J2.0). The author, 11:00: "the strongest relation: that both texts transmit under one name, which is a named character in both and undertakes parallel actions and roles... has been ruled out because of an imposed distinction between the revelator and the baptist that cuts against the texts themselves." And 11:01: "we still dont have to include the bare name... as long as were not thereby excluding structured relations between the name." J2.1's sentence calling the name match an inflation is withdrawn.
 
 **v0.2 changes.**
 - The frame relations are read with the corrected counts, and the doors of John 20 are found among them (J2.1).
@@ -33,13 +35,41 @@ Its signs are taken from a lost Signs Source (Bultmann, Fortna), and its discour
 
 ## J2. What the programme already holds on John
 
+## J2.0 The name
+
+**The received reading, in full.** Three Johns: the Baptist, the son of Zebedee, and the seer of Patmos, with the Elder of 2–3 John sometimes a fourth. Ἰωάνης was among the commonest Jewish names of the period. The Fourth Gospel never names the son of Zebedee and calls the Baptist only "John". Revelation's John names himself (1:1, 1:4, 1:9, 22:8) and claims no apostleship. On this reading, the books share a common name and nothing more; a frame match between "John" in one and "John" in the other is a coincidence of naming. RELr encoded this reading as a rule.
+
+**What the texts do.** Neither book says its John is not the other's. Both give the name a seat, and the seat is the same:
+
+| Act | John | Revelation |
+|---|---|---|
+| sent | ἀπεσταλμένος παρὰ θεοῦ, ὄνομα αὐτῷ Ἰωάνης (1:6) | ἀποστείλας διὰ τοῦ ἀγγέλου αὐτοῦ τῷ δούλῳ αὐτοῦ Ἰωάνῃ (1:1) |
+| bears witness | ἦλθεν εἰς μαρτυρίαν (1:7; 1:15, 1:32, 1:34) | ὃς ἐμαρτύρησεν (1:2) |
+| sees and says so | κἀγὼ ἑώρακα καὶ μεμαρτύρηκα (1:34) | κἀγὼ Ἰωάνης ὁ ἀκούων καὶ βλέπων (22:8) |
+| sees the descending from heaven | τεθέαμαι τὸ πνεῦμα καταβαῖνον (1:32–33) | εἶδον ἄλλον ἄγγελον… καταβαίνοντα (10:1; 18:1, 20:1, 21:2) |
+| is questioned | "Who are you?… What do you say about yourself?" (1:19–22, 1:25) | "Who are these?" (7:13–14); "You must prophesy again" (10:11) |
+| the voice heard | ὁ φίλος… ἀκούων… διὰ τὴν φωνὴν τοῦ νυμφίου (3:29) | φωνὴ νυμφίου καὶ νύμφης οὐ μὴ ἀκουσθῇ (18:23); ὁ ἀκούων εἰπάτω Ἔρχου (22:17) |
+| the lamp | ἐκεῖνος ἦν ὁ λύχνος (5:35) | ὁ λύχνος αὐτῆς τὸ ἀρνίον (21:23); φῶς λύχνου οὐ μὴ φάνῃ (18:23) |
+| signs | Ἰωάνης μὲν σημεῖον ἐποίησεν οὐδέν (10:41) | the signs done are the adversary's (13:13–14, 16:14, 19:20) |
+| the Lamb | Ἴδε ὁ ἀμνὸς τοῦ θεοῦ (1:29, 1:36) | τὸ ἀρνίον, 29 times |
+
+Two further ties:
+- ἀρνίον stands in John once, at 21:15, Βόσκε τὰ ἀρνία μου, spoken to Σίμων Ἰωάνου, Simon son of John. RELr's name list had barred ἀρνι as well, because the root collides with a name once (REL-02-RESULTS §4.4).
+- The frame data resolve Revelation's first-person verbs to Ἰωάνης: 57 of its ορα frames have John as agent. The data already identify the seer's "I" with the name.
+
+**What the frames hold** (RELn, REL-02-RESULTS §4.4). With the name allowed to carry a relation in a role, and counted once per role-act, John–Revelation share three: John says (1:22, 10:41 against 10:9); John sees (1:33 against 38 visions); John is spoken to (by the priests and Levites, the ones sent, the disciples, the one who sent him: 1:22, 1:25, 1:33, 3:26; against the elder, the angel, the voice, the one seated: 5:5, 7:13–14, 10:11, 17:7, 17:15, 19:9, 21:6, 22:6, 22:9). That is under the within-book expectation (3 against 6.7). The null keeps each book's names, so it cannot test the relation stated above, only whether the roles line up beyond the name's frequency. The seat table is the test of the relation; the frames do not reach it.
+
+**The Synoptics hold the name too, and differently.** Matthew–Revelation shares five name role-acts against 3.9 expected: John hears (Mt 11:2 against 1:10, 4:1, 5:11…), John sees (3:7), John says, John is spoken to (3:15). The Synoptic Baptist eats ἀκρίδας καὶ μέλι ἄγριον (Mt 3:4; Mk 1:6). In the NT ἀκρίς stands only there and at Rev 9:3, 9:7 (the locusts of the fifth trumpet); μέλι only there and at Rev 10:9–10, where John eats the little scroll, γλυκὺ ὡς μέλι. The frame layer has John eats in both (Mk 1:6 against Rev 10:9–10). Luke and Matthew add the negative: John came μήτε ἐσθίων μήτε πίνων (Mt 11:18; Lk 7:33, "eating no bread"). The innocent reading first: locusts are clean food (Lev 11:22) and wild honey the desert's; the sweet scroll is Ezekiel's (3:1–3); Revelation's locusts are Joel's and Exodus's. Every source is real. What none explains is that the two foods of one John are the two eaten or plague objects of the other, and nowhere else in the NT. The Fourth Gospel carries neither.
+
+**For the dialectic** (J0). The Fourth Gospel holds the seat: sent, witness, seeing, questioned, the voice, the lamp, no signs. The Synoptics hold the body: what John ate, where he was, his prison. Owed: the role-act read for Thomas (John at logion 46) and the epistles (1 John 1:1–3, "what we have seen and heard"; the Elder of 2–3 John); the seat table read blind by a second reader.
+
 ### J2.1 John and Revelation
 
 - **The plagues and the signs** (Unfolding Map §2A).
   - Revelation's σημεῖα that are done are all the adversary's (13:13, 13:14, 16:14, 19:20). John's are Jesus's.
   - The reversals with words: 18:23 and 3:29 (the bridegroom's voice); 18:23 and 5:35 (the lamp); 18:21 and 11:41 (the stone taken up); 19:18 and 6:53 (eat the flesh); 9:6 and 7:34 (seek and not find); 16:3–4 and 2:9 (water to blood, water to wine); 16:17 and 11:43–44 and 19:30 (the great voice; Γέγονεν, Τετέλεσται).
 - **R1:** 5 tested, 3 read, 2 failed (the planned and failed rows of #1813 §5.7).
-- **REL (frame grain):** raw, 514 frames against 172.7 expected. **Corrected (RELr: proper names carry no rarity, one formula counts once): 197 distinct relations against 112.3, 1.75×.** That is still Revelation's largest NT partner by excess, ahead of Acts (134 against 58.8) and 1 Corinthians (63 against 30.2). The raw figure was inflated by the name ιωανν, the seer's John matching John the Baptist. From John's side the frame partners by ratio are:
+- **REL (frame grain):** raw, 514 frames against 172.7 expected. **Corrected (RELr: proper names carry no rarity, one formula counts once): 197 distinct relations against 112.3, 1.75×.** That is still Revelation's largest NT partner by excess, ahead of Acts (134 against 58.8) and 1 Corinthians (63 against 30.2). Of the raw 514, 190 carry the name Ἰωάνης. RELr barred names from carrying rarity, which applies the received distinction between the seer and the Baptist as a cleaning rule (REL-02-RESULTS §4.3; J2.0). **RELn** puts the name back in its roles: 203 against 121.0, 1.68×, still Revelation's largest NT partner by excess (§4.4). From John's side the frame partners by ratio are:
 
   | Partner | Ratio |
   |---|---|
