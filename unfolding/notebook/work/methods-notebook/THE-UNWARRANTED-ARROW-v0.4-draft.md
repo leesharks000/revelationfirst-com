@@ -915,7 +915,12 @@ No result here establishes a new chronology of the New Testament. That is not a 
 
 **The Gospel of Antioch text** is the author-supplied file of 23 April 2026, with the critical edition's Appendix A; a census of the edition's labels is owed. The experimental Thomas text is the Mattison English version as transcribed into ADMIN-CORPUS.json, not character-collated. No original-language conclusion follows from the English experiment.
 
-**The research record.** Paths are relative to `unfolding/notebook/work/` in leesharks000/revelationfirst-com, and archived whole with #1813 v2.0.
+**The research record.** Paths are relative to `unfolding/notebook/work/` in leesharks000/revelationfirst-com. The paper's own working files are named by `methods-notebook/ARCHIVE-SPEC.json`:
+- the methods notebook;
+- the direction experiments (`ledger/arrow/`, `ledger/DIRECTION-METHODS.md`);
+- the methods sweep (`ledger/methods/`).
+
+At deposit, they are archived with the paper, with a manifest by SHA-256 (the author, 6 December, 10:22: "working files related to the methods paper there"). The relations instruments and the whole map are the working files of #1813 and are referenced by hash. The Feist controls are referenced likewise, as the working files of #1817.
 
 | Sections | Record |
 |---|---|
