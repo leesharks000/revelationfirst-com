@@ -13,8 +13,7 @@
    "exclude": [
     "unfolding/notebook/work/ledger/arrow/**",
     "unfolding/notebook/work/ledger/methods/**",
-    "unfolding/notebook/work/ledger/DIRECTION-METHODS.md",
-    "unfolding/notebook/work/ledger/ARCHIVE-SPEC.json"
+    "unfolding/notebook/work/ledger/DIRECTION-METHODS.md"
    ]
   },
   {
@@ -60,7 +59,9 @@
    "paths": [
     "unfolding/notebook/work/ledger/arrow/**",
     "unfolding/notebook/work/ledger/methods/**",
-    "unfolding/notebook/work/ledger/DIRECTION-METHODS.md"
+    "unfolding/notebook/work/ledger/DIRECTION-METHODS.md",
+    "unfolding/notebook/work/methods-notebook/chatgpt-originals/RECOGNITION-ARROW-02-v0.2/**",
+    "unfolding/notebook/work/methods-notebook/chatgpt-originals/NOVEL-LOGIA-01-v0.1/**"
    ]
   }
  ],
