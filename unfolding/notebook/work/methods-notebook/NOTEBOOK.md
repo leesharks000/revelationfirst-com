@@ -437,3 +437,14 @@ The bearing of the methods results on it: production and custody are separable c
     - JOHN-REL-01's L configurations (shepherd, pierced, living water, manna, garden, vine, graves): John 19:37 and Rev 1:7 share ἐξεκέντησαν against Swete's κατωρχήσαντο; Rev 7:17 holds the Lamb shepherding to springs of the water of life; the true vine against the vine of the earth.
     - J2.8 John's relation map by layer.
     - Blind packets for Q21 and T1 sealed (`SEAL-BLIND-READERS.md`, d662438a…), with the keys hashed; awaiting readers.
+
+- 6 December, 13:19: a review of v0.5 (deposit-readiness). Checked and taken, except obtaining Sanders, which is paywalled and declared, not pursued. `THE-UNWARRANTED-ARROW-v1.0-draft.md`, a deposit candidate under Talos Morrow, not deposited:
+  - Parts I–III, a conclusion, and Appendices A–E (register, seats, provenance, replication, continuing programme);
+  - §6.4 dependence modelled, not assumed independent;
+  - §9.1 protocols stated;
+  - §9.7 the interpretive mapping set apart;
+  - §9.9 the reruns classed;
+  - §12.3 addresses, not a general bound;
+  - §1.4 Sanders conditional;
+  - references entered, with † for collation;
+  - `INSTRUMENT-REGISTER.json` (52 entries, evidence classes).

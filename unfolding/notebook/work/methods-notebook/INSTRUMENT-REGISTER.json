@@ -1,0 +1,526 @@
+{
+ "title": "The Unwarranted Arrow: instrument and findings register",
+ "as_of": "revelationfirst-com 1a91da4 and later, 6 December 2026",
+ "classes": [
+  "recomputed",
+  "verified against its sealed results file",
+  "transcribed from earlier records",
+  "awaiting reconciliation",
+  "exploratory reading",
+  "unexecuted protocol"
+ ],
+ "instruments": [
+  {
+   "id": "COMP-01",
+   "object": "relation",
+   "standing": "did-not-reach",
+   "note": "complementarity of Revelation and Galatians on Septuagint fields: did not reach its test; the rare-word fields could not see Galatians' Septuagint, which is carried in words common across the corpus (a diagnosis of the instrument)",
+   "evidence_class": "verified against its sealed results file",
+   "seal": "unfolding/notebook/work/ledger/configs/SEAL-COMP-01.md",
+   "seal_sha256": "7b0e4dbc9a55c5b0b8eebeee07383b4a90e0741189e120a6148e3a5b4af74dd7",
+   "results": "unfolding/notebook/work/ledger/configs/COMP-01-RESULTS.md",
+   "source": "#1813 v2.0 kernel 13-instruments.yaml"
+  },
+  {
+   "id": "COMP-02",
+   "object": "relation",
+   "standing": "result",
+   "note": "received fields: C1 (dependence, overlap below the null) fails, for power; C2 (specificity) holds",
+   "evidence_class": "recomputed (rerun on the repaired seats, 6 December)",
+   "seal": "unfolding/notebook/work/ledger/configs/SEAL-COMP-02.md",
+   "seal_sha256": "2a3faafdb990fca737500dc5fe0607afe07f28f4c75638828651a8b4771cf9bc",
+   "results": "unfolding/notebook/work/ledger/configs/COMP-02-RESULTS.md",
+   "source": "#1813 v2.0 kernel 13-instruments.yaml"
+  },
+  {
+   "id": "COMP-03",
+   "object": "relation",
+   "standing": "result",
+   "note": "the full map: C1 fails; C2 holds",
+   "evidence_class": "recomputed (rerun on the repaired seats, 6 December)",
+   "seal": "unfolding/notebook/work/ledger/configs/SEAL-COMP-03.md",
+   "seal_sha256": "3a09a761957d322c16918f4f3089f4b39f45c4de6989defc5d01bf748d5e0516",
+   "results": "unfolding/notebook/work/ledger/configs/COMP-03-RESULTS.md",
+   "source": "#1813 v2.0 kernel 13-instruments.yaml"
+  },
+  {
+   "id": "COMP-04",
+   "object": "relation",
+   "standing": "result",
+   "note": "clause grain: C1 fails; C2 holds",
+   "evidence_class": "recomputed (rerun on the repaired seats, 6 December)",
+   "seal": "unfolding/notebook/work/ledger/configs/SEAL-COMP-04.md",
+   "seal_sha256": "c6b64b93506556ac02b48b10e5d8aac65f8b2f3a59b12774ba76e25c0b2189fc",
+   "results": "unfolding/notebook/work/ledger/configs/COMP-04-RESULTS.md",
+   "source": "#1813 v2.0 kernel 13-instruments.yaml"
+  },
+  {
+   "id": "COMP-05",
+   "object": "relation",
+   "standing": "result",
+   "note": "the episode (Masoretic paragraph): C1 fails at E1 and E2; C2 holds",
+   "evidence_class": "recomputed (rerun on the repaired seats, 6 December)",
+   "seal": "unfolding/notebook/work/ledger/configs/SEAL-COMP-05.md",
+   "seal_sha256": "8be4a43d783e8566b3f7bf077161d5dd2426cd975c5ed1bb5e4ff305973e853c",
+   "results": "unfolding/notebook/work/ledger/configs/COMP-05-RESULTS.md",
+   "source": "#1813 v2.0 kernel 13-instruments.yaml"
+  },
+  {
+   "id": "COMP-06",
+   "object": "relation",
+   "standing": "result",
+   "note": "role, two blind coders: C1 fails (holds on one coder only); C2 holds on both; C3 narrowed after COMP-AUDIT-01",
+   "evidence_class": "recomputed (rerun on the repaired seats, 6 December)",
+   "seal": "unfolding/notebook/work/ledger/configs/SEAL-COMP-06.md",
+   "seal_sha256": "2710d7b3b15887a281821a0f9f40d7a4649a35f7d289d6f584413b5834327131",
+   "results": "unfolding/notebook/work/ledger/configs/COMP-06-RESULTS.md",
+   "source": "#1813 v2.0 kernel 13-instruments.yaml"
+  },
+  {
+   "id": "COMMON-01",
+   "object": "relation",
+   "standing": "result",
+   "note": "Revelation's episodes are entered by others beyond chance (P1 holds) but every book's are (P2 fails): one common stock; Revelation singular by breadth",
+   "evidence_class": "recomputed (rerun on the repaired seats, 6 December)",
+   "seal": "unfolding/notebook/work/ledger/configs/SEAL-COMMON-01.md",
+   "seal_sha256": "6818d09d9b35a5f5b2017bf7fbdf4c2febf07c5a8d32cba6e3ca8c378db55ece",
+   "results": "unfolding/notebook/work/ledger/configs/COMMON-01-RESULTS.md",
+   "source": "#1813 v2.0 kernel 13-instruments.yaml"
+  },
+  {
+   "id": "CFG-01",
+   "object": "relation",
+   "standing": "failed",
+   "note": "configuration finder, NT internal: the OPP class failed (P3); superseded by CFG-02",
+   "evidence_class": "verified against its sealed results file",
+   "seal": "unfolding/notebook/work/ledger/configs/SEAL-CFG-01.md",
+   "seal_sha256": "0c36816f34c7b477ec0b608084e5cc66992b794173b883d618b5dae282ef1fc6",
+   "results": "unfolding/notebook/work/ledger/configs/CFG-01-RESULTS.md",
+   "source": "#1813 v2.0 kernel 13-instruments.yaml"
+  },
+  {
+   "id": "CFG-02",
+   "object": "relation",
+   "standing": "layer",
+   "note": "configuration grain across corpora, every pair of the seated texts: layer CFG of the whole map; rerun on the repaired Swete and Philo seats",
+   "evidence_class": "recomputed (rerun on the repaired seats, 6 December)",
+   "seal": "unfolding/notebook/work/ledger/configs/SEAL-CFG-02.md",
+   "seal_sha256": "5248b16113f9876e3adae23ff546670549081703435b88073ddf25e57d78823b",
+   "results": "unfolding/notebook/work/ledger/configs/CFG-02-RESULTS.md",
+   "source": "#1813 v2.0 kernel 13-instruments.yaml"
+  },
+  {
+   "id": "PHR-01",
+   "object": "relation",
+   "standing": "failed",
+   "note": "phrase grain: formula citations 6 of 12; OPP contaminated; repaired as PHR-02",
+   "evidence_class": "verified against its sealed results file",
+   "seal": "unfolding/notebook/work/ledger/configs/SEAL-PHR-01.md",
+   "seal_sha256": "70a62b8a9e8a1d982b5d75f28698888fd93cfff57c4707a4d29484b715ef217d",
+   "results": "unfolding/notebook/work/ledger/configs/PHR-01-RESULTS.md",
+   "source": "#1813 v2.0 kernel 13-instruments.yaml"
+  },
+  {
+   "id": "PHR-02",
+   "object": "relation",
+   "standing": "layer",
+   "note": "phrase grain, repaired, calibrated across modes of use: sees quotation; layer PHR; rerun on the repaired Swete and Philo seats",
+   "evidence_class": "recomputed (rerun on the repaired seats, 6 December)",
+   "seal": "unfolding/notebook/work/ledger/configs/SEAL-PHR-02.md",
+   "seal_sha256": "7dd2db98e99677d84c48909970d870a830b37e8a426fddb4e8fb6951de168a3e",
+   "results": "unfolding/notebook/work/ledger/configs/PHR-02-RESULTS.md",
+   "source": "#1813 v2.0 kernel 13-instruments.yaml"
+  },
+  {
+   "id": "REL-02",
+   "object": "relation",
+   "standing": "layer",
+   "note": "frame grain (KEEP, EXCHANGE, TURN, INVERT), NT books: layer REL; held-out recall of the Revelation relations failed (L3, L4). Post hoc layers: RELr (names barred; applies the two-Johns distinction as a cleaning rule, §4.3) and RELn (the name in its roles, the corrected layer, §4.4)",
+   "evidence_class": "verified against its sealed results file",
+   "seal": "unfolding/notebook/work/ledger/configs/SEAL-REL-02.md",
+   "seal_sha256": "350c03b0988e7b406e62abdec8074a08ddc03a4f4d394376c7e8a62cc016bf62",
+   "results": "unfolding/notebook/work/ledger/configs/REL-02-RESULTS.md",
+   "source": "#1813 v2.0 kernel 13-instruments.yaml"
+  },
+  {
+   "id": "REV-01",
+   "object": "relation",
+   "standing": "failed",
+   "note": "an instrument calibrated to recover the Revelation relations: V1-V3 failed; the relation lives in single words in changed senses",
+   "evidence_class": "verified against its sealed results file",
+   "seal": "unfolding/notebook/work/ledger/configs/SEAL-REV-01.md",
+   "seal_sha256": "7dbb83962dfa4c03dad19bba1ce25a5501e61fcf8221792471c8095c4fbdb1f9",
+   "results": "unfolding/notebook/work/ledger/configs/REV-01-RESULTS.md",
+   "source": "#1813 v2.0 kernel 13-instruments.yaml"
+  },
+  {
+   "id": "ANCHOR-01",
+   "object": "direction",
+   "standing": "result",
+   "note": "verbatim anchors at the self-referential joints: rare single words avoid them",
+   "evidence_class": "verified against its sealed results file",
+   "seal": "unfolding/notebook/work/ledger/configs/SEAL-ANCHOR-01.md",
+   "seal_sha256": "ce2968ab3c4ae6234bdb5aff0d635795c0e96898d3bce1d2127cc48a78cb61b9",
+   "results": "unfolding/notebook/work/ledger/configs/ANCHOR-RESULTS.md",
+   "source": "#1813 v2.0 kernel 13-instruments.yaml"
+  },
+  {
+   "id": "ANCHOR-02",
+   "object": "direction",
+   "standing": "result",
+   "note": "anchors as sequences: rare ordered pairs lean toward the joints, short of significance",
+   "evidence_class": "verified against its sealed results file",
+   "seal": "unfolding/notebook/work/ledger/configs/SEAL-ANCHOR-02.md",
+   "seal_sha256": "72297ea3e20226cb811cfea1217fd74d1b91729190261809fa62cc61864d8d75",
+   "results": "unfolding/notebook/work/ledger/configs/ANCHOR-RESULTS.md",
+   "source": "#1813 v2.0 kernel 13-instruments.yaml"
+  },
+  {
+   "id": "GTH-01",
+   "object": "seat",
+   "standing": "failed",
+   "note": "a Greek Thomas by rule: leave-one-saying-out recall 0.298, threshold 0.30",
+   "evidence_class": "verified against its sealed results file",
+   "seal": "unfolding/notebook/work/ledger/configs/SEAL-GTH-01.md",
+   "seal_sha256": "ac7f8ae30495757951b187a4d6f64e431529617eac96b2d07ee880f85a752911",
+   "results": "unfolding/notebook/work/ledger/configs/GTH-RESULTS.md",
+   "source": "#1813 v2.0 kernel 13-instruments.yaml"
+  },
+  {
+   "id": "GTH-02",
+   "object": "seat",
+   "standing": "calibrated",
+   "note": "Thomas's own Greek-Coptic correspondences learned: recall 0.421; the text read by THO-01 to THO-03",
+   "evidence_class": "verified against its sealed results file",
+   "seal": "unfolding/notebook/work/ledger/configs/SEAL-GTH-02.md",
+   "seal_sha256": "0e94abf3c32a61ed0ee72598b116fe919cad8243f33be31f414b38310b5db315",
+   "results": "unfolding/notebook/work/ledger/configs/GTH-RESULTS.md",
+   "source": "#1813 v2.0 kernel 13-instruments.yaml"
+  },
+  {
+   "id": "MAP-TS-01",
+   "object": "relation (scrolls)",
+   "standing": "failed",
+   "note": "Thomas and the scrolls against every text: neither calibrates",
+   "evidence_class": "verified against its sealed results file",
+   "seal": "unfolding/notebook/work/ledger/configs/SEAL-MAP-TS-01.md",
+   "seal_sha256": "9f1b8ce9312f4a44f1d285a5b1802bb66b625af72177371e5ea849997c8c1a44",
+   "results": "unfolding/notebook/work/ledger/configs/MAP-TS-RESULTS.md",
+   "source": "#1813 v2.0 kernel 13-instruments.yaml"
+  },
+  {
+   "id": "MAP-TS-02",
+   "object": "relation (scrolls)",
+   "standing": "failed",
+   "note": "the scrolls, statistic chosen out of sample: does not calibrate; the redeal null removed the signal",
+   "evidence_class": "verified against its sealed results file",
+   "seal": "unfolding/notebook/work/ledger/configs/SEAL-MAP-TS-02.md",
+   "seal_sha256": "ee9b05934c4e3ac0518a6c975d4065dff21ae9e16c56bab76956c9e6062fdd86",
+   "results": "unfolding/notebook/work/ledger/configs/MAP-TS-RESULTS.md",
+   "source": "#1813 v2.0 kernel 13-instruments.yaml"
+  },
+  {
+   "id": "MAP-TS-03",
+   "object": "relation (scrolls)",
+   "standing": "calibrated",
+   "note": "the scrolls against every Greek text: 8 of 10 pesharim on their own books (sealed threshold 7); 88 of 108 biblical scrolls; layer TS3",
+   "evidence_class": "recomputed (rerun on the repaired seats, 6 December)",
+   "seal": "unfolding/notebook/work/ledger/configs/SEAL-MAP-TS-03.md",
+   "seal_sha256": "7b1200489fdc6f792c0167da701a911fc87cd1ffcbbd37151b4f9f0f7891a7fc",
+   "results": "unfolding/notebook/work/ledger/configs/MAP-TS-RESULTS.md",
+   "source": "#1813 v2.0 kernel 13-instruments.yaml"
+  },
+  {
+   "id": "THO-01",
+   "object": "relation (Thomas)",
+   "standing": "failed",
+   "note": "the Greek Thomas against every text: precise and nearly blind, 4 of 116 sayings link",
+   "evidence_class": "verified against its sealed results file",
+   "seal": "unfolding/notebook/work/ledger/configs/SEAL-THO-01.md",
+   "seal_sha256": "89d82e458f6a3faab5a43a886740ad0d1d4457464cf92a3c8280970421ed1275",
+   "results": "unfolding/notebook/work/ledger/configs/THO-01-RESULTS.md",
+   "source": "#1813 v2.0 kernel 13-instruments.yaml"
+  },
+  {
+   "id": "THO-02",
+   "object": "relation (Thomas)",
+   "standing": "calibrated",
+   "note": "by weight and rank: 55 of 77 named loci in the top 100; the text map carried by the speech frame",
+   "evidence_class": "verified against its sealed results file",
+   "seal": "unfolding/notebook/work/ledger/configs/SEAL-THO-02.md",
+   "seal_sha256": "17c3440189a8030a556c1b8ffcf25bd69d1c891034403aee07d4f887de9d1619",
+   "results": "unfolding/notebook/work/ledger/configs/THO-01-RESULTS.md",
+   "source": "#1813 v2.0 kernel 13-instruments.yaml"
+  },
+  {
+   "id": "THO-03",
+   "object": "relation (Thomas)",
+   "standing": "calibrated",
+   "note": "speech frame removed: 58 of 77 named loci in the top 100 (null 4.4% on the repaired Philo seat; 4.0% before), median rank 7; layer THO3; Revelation stands at the entry line: 15 against 12.2 with every root (under the rule), 15 against 11.9 without the NT-derived roots (over it); the first run, before the Philo repair, had them the other way round",
+   "evidence_class": "recomputed (rerun on the repaired seats, 6 December)",
+   "seal": "unfolding/notebook/work/ledger/configs/SEAL-THO-03.md",
+   "seal_sha256": "09680064cb6b6f720d7d24789738c7e8160bcd9fb9cb86210fbaf33d087eae5d",
+   "results": "unfolding/notebook/work/ledger/configs/THO-01-RESULTS.md",
+   "source": "#1813 v2.0 kernel 13-instruments.yaml"
+  },
+  {
+   "id": "FRAME-01",
+   "object": "relation",
+   "standing": "failed",
+   "note": "a relation extractor by surface rules: failed acceptance on held-out NT books",
+   "evidence_class": "verified against its sealed results file",
+   "seal": "unfolding/notebook/work/ledger/frames/SEAL-FRAME-01.md",
+   "seal_sha256": "c7dd6a7b3f062b73afb83b70a5ea676761a0e31af245c4305a9316974771ada1",
+   "results": "unfolding/notebook/work/ledger/frames/FRAME-RESULTS.md",
+   "source": "#1813 v2.0 kernel 13-instruments.yaml"
+  },
+  {
+   "id": "FRAME-02",
+   "object": "relation",
+   "standing": "failed",
+   "note": "repaired after diagnosis: failed",
+   "evidence_class": "verified against its sealed results file",
+   "seal": "unfolding/notebook/work/ledger/frames/SEAL-FRAME-02.md",
+   "seal_sha256": "c70c90a302e2715f0ca9cb1bc8735962a3ff70ed76815bc7115609d5cd83d682",
+   "results": "unfolding/notebook/work/ledger/frames/FRAME-RESULTS.md",
+   "source": "#1813 v2.0 kernel 13-instruments.yaml"
+  },
+  {
+   "id": "FRAME-03",
+   "object": "relation",
+   "standing": "failed",
+   "note": "a learned tagger on MACULA: failed; MACULA's frames are deep roles no surface extractor reaches",
+   "evidence_class": "verified against its sealed results file",
+   "seal": "unfolding/notebook/work/ledger/frames/SEAL-FRAME-03.md",
+   "seal_sha256": "93004e4f5d2524441d03916cbd3d12c9974cd9a020a0b53f08cce5c5502941c5",
+   "results": "unfolding/notebook/work/ledger/frames/FRAME-RESULTS.md",
+   "source": "#1813 v2.0 kernel 13-instruments.yaml"
+  },
+  {
+   "id": "RA-CAL-01",
+   "object": "direction",
+   "standing": "marked",
+   "note": "the recognition arrow on pairs of known direction (Paralipomena and Josephus from Kingdoms; Daniel OG/Theodotion control): agreement +0.10 at saturation",
+   "evidence_class": "verified against its sealed results file",
+   "seal": "unfolding/notebook/work/ledger/arrow/SEAL-RA-CAL-01.md",
+   "seal_sha256": "408a971ffb1ce3aeff4ef7f38e264a570575a0af807de3a17d54c7696be02461",
+   "results": "unfolding/notebook/work/ledger/arrow/RA-CAL-01-RESULTS.md",
+   "source": "#1813 v2.0 kernel 13-instruments.yaml"
+  },
+  {
+   "id": "RA-GR-01",
+   "object": "direction",
+   "standing": "marked",
+   "note": "the arrow on the whole Galatians-Revelation mapping (389 edges): decoy confound found",
+   "evidence_class": "verified against its sealed results file",
+   "seal": "unfolding/notebook/work/ledger/arrow/SEAL-RA-GR-01.md",
+   "seal_sha256": "8072dc54dce6ec6433659b3e6eae4c7d71d1b21b68cea501daad2803b2ea5ec1",
+   "results": "unfolding/notebook/work/ledger/arrow/RA-GR-RESULTS.md",
+   "source": "#1813 v2.0 kernel 13-instruments.yaml"
+  },
+  {
+   "id": "RA-GR-02",
+   "object": "direction",
+   "standing": "marked",
+   "note": "arm A rerun with matched decoys: agreement +0.054; recovery at hit@1 +0.18, unexplained",
+   "evidence_class": "verified against its sealed results file",
+   "seal": "unfolding/notebook/work/ledger/arrow/SEAL-RA-GR-02.md",
+   "seal_sha256": "f0c1ada08d795a5b6c074310836b2a3d73161b22008b975ce34bdf2734b0c9a1",
+   "results": "unfolding/notebook/work/ledger/arrow/RA-GR-RESULTS.md",
+   "source": "#1813 v2.0 kernel 13-instruments.yaml"
+  },
+  {
+   "id": "RA-CTL-01",
+   "object": "direction",
+   "standing": "marked",
+   "note": "controls and randoms: Feist reciprocal pair, query side dominates; Josephus off the ceiling goes the wrong way; a random map reproduces the agreement gap. The arrow is not calibrated",
+   "evidence_class": "verified against its sealed results file",
+   "seal": "unfolding/notebook/work/ledger/arrow/ctl/SEAL-RA-CTL-01.md",
+   "seal_sha256": "e648f71d54e7d29a4d2f51971efe3749afa85bfc5f78eb741291b8fd751bc28d",
+   "results": "unfolding/notebook/work/ledger/arrow/ctl/RA-CTL-01-RESULTS.md",
+   "source": "#1813 v2.0 kernel 13-instruments.yaml"
+  },
+  {
+   "id": "RECOGNITION-ARROW-02",
+   "object": "relation",
+   "standing": "marked",
+   "note": "LABOR's protocol (commit 789edb07), run here with twelve blind readers: Antioch from Thomas, 114 x 114; recovery about two-thirds both ways; +0.03 in the known direction within the top 3",
+   "evidence_class": "verified against its sealed results file",
+   "seal": null,
+   "seal_sha256": null,
+   "results": "unfolding/notebook/work/ledger/arrow/antioch/RA02-ANTIOCH-RESULTS.md",
+   "source": "#1813 v2.0 kernel 13-instruments.yaml"
+  },
+  {
+   "id": "NOVEL-LOGIA-01",
+   "object": "relation",
+   "standing": "result",
+   "note": "LABOR's request answered from the blind run: 10, 4 and 15 recovered (false negatives in the apparatus); off-number convergences Antioch 97 from Thomas 57/96, 57 from 109, 76 from 97",
+   "evidence_class": "verified against its sealed results file",
+   "seal": null,
+   "seal_sha256": null,
+   "results": "unfolding/notebook/work/ledger/arrow/antioch/NOVEL-LOGIA-READERS.md",
+   "source": "#1813 v2.0 kernel 13-instruments.yaml"
+  },
+  {
+   "id": "RUN-F01",
+   "object": "direction",
+   "standing": "exact counterexample",
+   "note": "constructed; fatigue signature collides under three production histories",
+   "evidence_class": "recomputed from code (chatgpt-originals/UNWARRANTED-ARROW-v0.1/)",
+   "source": "The Unwarranted Arrow, §§3, 7, 9, 11, 12, 15, 16.3"
+  },
+  {
+   "id": "operation_axis v0.5 (#1593)",
+   "object": "maker count",
+   "standing": "separation without maker count",
+   "note": "one hand (Chatterton as Rowley) separates from itself at 0.864, near three tragedians at 0.872",
+   "evidence_class": "transcribed from earlier records (ledger/methods/, quotes checked by script)",
+   "source": "The Unwarranted Arrow, §§3, 7, 9, 11, 12, 15, 16.3"
+  },
+  {
+   "id": "F1–F9 battery, G-measures",
+   "object": "direction",
+   "standing": "no discriminatory power after size control",
+   "note": "reads period, dialect, genre, subject, size",
+   "evidence_class": "transcribed from earlier records",
+   "source": "The Unwarranted Arrow, §§3, 7, 9, 11, 12, 15, 16.3"
+  },
+  {
+   "id": "G4 forward-minus-reverse",
+   "object": "direction",
+   "standing": "inconsistent sign",
+   "note": "+5.7, +1.5, −5.0 on three documented master→pupil pairs",
+   "evidence_class": "transcribed from earlier records",
+   "source": "The Unwarranted Arrow, §§3, 7, 9, 11, 12, 15, 16.3"
+  },
+  {
+   "id": "COV/REV coverage geometry",
+   "object": "direction",
+   "standing": "collapsed under size matching",
+   "note": "Albert→Aquinas to 0.0",
+   "evidence_class": "transcribed from earlier records",
+   "source": "The Unwarranted Arrow, §§3, 7, 9, 11, 12, 15, 16.3"
+  },
+  {
+   "id": "particle transitions",
+   "object": "maker count",
+   "standing": "reads register as hand",
+   "note": "Revelation's nearest neighbour Mark, inside the same-author band",
+   "evidence_class": "transcribed from earlier records",
+   "source": "The Unwarranted Arrow, §§3, 7, 9, 11, 12, 15, 16.3"
+  },
+  {
+   "id": "DTW monotone alignment",
+   "object": "order",
+   "standing": "no order-preserving operator; null biased upward",
+   "note": "symmetric, blind to reordering",
+   "evidence_class": "transcribed from earlier records",
+   "source": "The Unwarranted Arrow, §§3, 7, 9, 11, 12, 15, 16.3"
+  },
+  {
+   "id": "operational distance at the seam (#1815)",
+   "object": "relation",
+   "standing": "null (z = +0.07)",
+   "note": "the seam is sentence-level",
+   "evidence_class": "transcribed from earlier records",
+   "source": "The Unwarranted Arrow, §§3, 7, 9, 11, 12, 15, 16.3"
+  },
+  {
+   "id": "directed rare-term uptake",
+   "object": "continuation",
+   "standing": "validated for continuation, not priority",
+   "note": "AUC 0.937 Greek, 0.971 Pessoa; edition confound 22 of 26",
+   "evidence_class": "transcribed from earlier records",
+   "source": "The Unwarranted Arrow, §§3, 7, 9, 11, 12, 15, 16.3"
+  },
+  {
+   "id": "SELECT-01",
+   "object": "selection",
+   "standing": "oracle benchmark under known selection",
+   "note": "naive 63.0%, conditioned 97.5%",
+   "evidence_class": "recomputed from code (chatgpt-originals)",
+   "source": "The Unwarranted Arrow, §§3, 7, 9, 11, 12, 15, 16.3"
+  },
+  {
+   "id": "COMPOSITION-GRAPH-01",
+   "object": "relation",
+   "standing": "consistency of a representation; one informed reader",
+   "note": "29 or 30 unique first matches of 36",
+   "evidence_class": "transcribed from earlier records",
+   "source": "The Unwarranted Arrow, §§3, 7, 9, 11, 12, 15, 16.3"
+  },
+  {
+   "id": "REL-RECOVER-01",
+   "object": "relation",
+   "standing": "development supervision, not discovery",
+   "note": "44 of 184 lemma-free pairs in top twenty",
+   "evidence_class": "transcribed from earlier records",
+   "source": "The Unwarranted Arrow, §§3, 7, 9, 11, 12, 15, 16.3"
+  },
+  {
+   "id": "RA-CAL-01",
+   "object": "direction",
+   "standing": "development; saturated",
+   "note": "subsets counted as perfect overlap; anchors to ceiling",
+   "evidence_class": "verified against its sealed results file",
+   "source": "The Unwarranted Arrow, §§3, 7, 9, 11, 12, 15, 16.3"
+  },
+  {
+   "id": "RA-GR-01 / RA-GR-02",
+   "object": "direction",
+   "standing": "confounded / rerun with matched decoys",
+   "note": "recovery Δ +0.18 under test",
+   "evidence_class": "verified against its sealed results file",
+   "source": "The Unwarranted Arrow, §§3, 7, 9, 11, 12, 15, 16.3"
+  },
+  {
+   "id": "RA-CTL-01",
+   "object": "direction",
+   "standing": "failed calibration",
+   "note": "K1 Δ −0.048; R1 reproduces the gap at random",
+   "evidence_class": "verified against its sealed results file",
+   "source": "The Unwarranted Arrow, §§3, 7, 9, 11, 12, 15, 16.3"
+  },
+  {
+   "id": "RA02 Antioch (twelve readers)",
+   "object": "relation (addresses)",
+   "standing": "measured recognition of design addresses",
+   "note": "18 of 114 missed as first choice, 17 within three",
+   "evidence_class": "verified against its results file",
+   "source": "The Unwarranted Arrow, §§3, 7, 9, 11, 12, 15, 16.3"
+  },
+  {
+   "id": "JOHN-REL-01",
+   "object": "relation (configuration)",
+   "standing": "post hoc, unsealed census",
+   "note": "Philo's Logos divided between Revelation and John; reads terms, not figures",
+   "evidence_class": "recomputed from code on the repaired seats",
+   "source": "The Unwarranted Arrow, §§3, 7, 9, 11, 12, 15, 16.3"
+  },
+  {
+   "id": "APERTURE-01",
+   "object": "architecture",
+   "standing": "failed representation",
+   "note": "John 1–21 ranks 98th of 210 at the frame grain",
+   "evidence_class": "recomputed from code (sealed 87ff0f82…)",
+   "source": "The Unwarranted Arrow, §§3, 7, 9, 11, 12, 15, 16.3"
+  },
+  {
+   "id": "DESIGN-CORRECTIONS (John J3)",
+   "object": "marked correction",
+   "standing": "run by one reader; both sealed lines fail",
+   "note": "objects with the Synoptics and Thomas; replacements with Revelation (unsealed)",
+   "evidence_class": "exploratory reading under a seal; second reader owed",
+   "source": "The Unwarranted Arrow, §§3, 7, 9, 11, 12, 15, 16.3"
+  },
+  {
+   "id": "Q21 and T1 blind packets",
+   "object": "relation",
+   "standing": "unexecuted protocols, sealed",
+   "note": "keys hashed in SEAL-BLIND-READERS.md",
+   "evidence_class": "unexecuted protocol",
+   "source": "The Unwarranted Arrow, §§3, 7, 9, 11, 12, 15, 16.3"
+  }
+ ]
+}
