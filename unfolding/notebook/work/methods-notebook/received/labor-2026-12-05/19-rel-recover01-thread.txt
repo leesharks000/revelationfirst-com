@@ -1,0 +1,278 @@
+Yes. That is the better research direction.
+
+We have been treating the failure of the instruments to recover the Galatians–Revelation relations as a problem for the relations. We should also treat it as **a problem in the specification of the instruments**.
+
+The manual pairings constitute a development corpus. We can investigate what they contain, develop instruments capable of recognizing those properties, and then freeze the instruments and test them on material that did not enter their construction.
+
+That is ordinary instrument development. Circularity would arise if we used recovery of the development corpus as independent confirmation of the historical hypothesis. There is no need to do that.
+
+I've begun running the computation in precisely this direction.
+
+# **REL-RECOVER-01 — Reverse engineering the manual relations**
+
+## **1. The development corpus**
+
+I retrieved the actual [Galatians generation ledger](https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/paul/GALATIANS-GENERATION.md?utm_source=chatgpt.com), its [audited address map](https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/paul/ord.json?utm_source=chatgpt.com), the operations registry and the previous failed instruments.
+
+The expanded address map gives us a somewhat different unit from the 296 relations in the whole ledger:
+
+Galatians verses
+
+# **149**
+
+Revelation verses
+
+# **405**
+
+Mapped Galatians verses
+
+# **139**
+
+Individual mapped verse pairs
+
+# **389**
+
+Development targets classified by direct Greek content-lemma overlap
+
+## **205**
+
+Share a content lemma
+
+## **184**
+
+Share no exact content lemma
+
+That last observation matters enormously.
+
+**Nearly half of the mapped verse pairs contain no identical Greek noun, verb, adjective or adverb lemma.**
+
+These are not simply weak lexical correspondences waiting for a more sensitive threshold. A substantial part of the object is structurally unavailable to an exact lexical instrument.
+
+This does not validate all 184 pairings. It tells us what kind of object the manual reader is proposing, and what an instrument would need to become capable of seeing.
+
+## **2. First experiment — learned lexical transformations**
+
+I trained a simple word-substitution instrument on five chapters of Galatians and tested its retrieval of the sixth, rotating through all six chapters.
+
+I also tested whether neighboring lexical correspondences could recover the location of a relation whose immediate words had changed.
+
+| Instrument                    | Mapped verses with a correct address in top 20 | Individual addresses recovered |
+| ----------------------------- | ---------------------------------------------- | ------------------------------ |
+| Exact lemma baseline          | 80/139                                         | 129/389                        |
+| Neighborhood support          | 85/139                                         | 136/389                        |
+| Learned lexical substitutions | 74/139                                         | 101/389                        |
+| Substitutions + neighborhood  | 79/139                                         | 106/389                        |
+
+Learning individual word substitutions actually makes overall retrieval worse under these settings.
+
+This suggests that the transformation may not principally consist in substituting one word for another. The relationship may operate on an object larger than the word, while preserving something other than its constituent vocabulary.
+
+## **3. Second experiment — semantic field recognition**
+
+I went back through the manual relations and constructed a preliminary dictionary of 29 semantic domains.
+
+These include authorization, transmission, covenant, curse and blessing, descent, birth, marking, freedom and bondage, vertical movement, exile, temporality, embodiment, clothing, redemption, agriculture, burden, measurement and correction.
+
+The dictionary does not contain verse addresses.
+
+The instrument reads Greek lemmas, assigns semantic domains, and computes correspondences between every Galatians verse and every Revelation verse.
+
+It separately measures immediate semantic correspondence and the correspondence of larger fields constituted by neighboring verses.
+
+**All 60,345 possible verse pairs were scored.**
+
+### **Results**
+
+### **Recovery of the 184 mapped pairs without exact content-lemma overlap**
+
+Correct addresses among the first 20 of 405 ranked candidates
+
+Exact lexical matching
+
+0
+
+Semantic domains
+
+42
+
+Contextual domain pairs
+
+29
+
+Domains + contextual fields
+
+44
+
+Lexical + semantic fields
+
+43
+
+Domain + field instrument
+
+# **23.9%**
+
+Of the lexically invisible mapped addresses recovered within the first 20 candidates.
+
+The result survives correction of two Greek prefix-matching defects discovered during the run.
+
+There is now a measurable difference between what the lexical instrument can see and what this preliminary semantic instrument can see.
+
+That is an instrument-development result, not an independent historical finding. The domains were constructed from the development corpus, and source-address recurrence is a significant competing predictor.
+
+Nevertheless, we have begun to recover the object.
+
+## **4. What the instrument actually recovered**
+
+These are existing manual pairings recovered by the semantic-field detector despite having no identical content lemma.
+
+| Galatians | Revelation | Rank among 405 candidates | Shared semantic structure         |
+| --------- | ---------- | ------------------------- | --------------------------------- |
+| 1:14      | 3:19       | 1                         | Zeal and correction               |
+| 1:15      | 12:2       | 1                         | Birth                             |
+| 2:4       | 6:15       | 2                         | Freedom and bondage               |
+| 1:8       | 22:18      | 3                         | Authorized transmission and curse |
+| 1:15      | 12:4       | 3                         | Birth and descent                 |
+| 1:9       | 22:18      | 4                         | Transmission and curse            |
+| 2:10      | 2:9        | 4                         | Poverty                           |
+| 2:11      | 2:4        | 5                         | Wider contextual field            |
+| 1:15      | 12:5       | 6                         | Birth, descent and authority      |
+| 2:9       | 7:8        | 9                         | Marking and collective identity   |
+
+The curse configuration is particularly interesting because the previous instruments struggled to recover it.
+
+The new instrument sees Galatians 1:8 and Revelation 22:18 as members of the same configuration of authorized transmission, threatened alteration and sanction. It can do so without requiring identical content lemmas.
+
+But we can go considerably further.
+
+## **5. What the manual pairings actually describe**
+
+Reading the operations registry, I think there are at least six distinct objects that the earlier instruments were collapsing into one.
+
+**Position substitution**
+
+A different person occupies an existing relational position. The manual reading of Galatians 1:13 places the apostolic speaker in the persecutor's position in Revelation 12:13.
+
+**Distribution**
+
+One source configuration is distributed across several target passages. The manual registry describes Revelation's bearing and burden configuration as dispersed through Galatians 5–6.
+
+**Fusion**
+
+Several separately realized configurations become one. A one-to-one alignment instrument will systematically underrepresent this operation.
+
+**Interiorization**
+
+An external or visionary event becomes a state of a person or community. The manual pairing of Revelation 11:8–11 with Galatians 2:20 exemplifies this proposed operation.
+
+**Inversion**
+
+The constituent distinction survives, but its valuation, order, or polarity changes. The free/slave distinction in Revelation 13:16 and Galatians 3:28 is a development example.
+
+**Schema preservation**
+
+Different contents occupy the same sequence of functional positions: address, authorization, rebuke, warning, promise, sanction.
+
+These should not all be detected with the same instrument.
+
+A distribution detector, for example, should actively search for cases in which one-to-one correspondence fails but the complete configuration is recovered across a set of passages.
+
+## **6. The next instrument: ordered relational graphs**
+
+This is where I think your proposal becomes especially productive.
+
+Take the alleged relation between Revelation 12:9–13 and Galatians 4:29–30.
+
+The manually identified configuration is not simply persecution. It is the relationship between **the persecutor and the one cast out**.
+
+Revelation 12
+
+Dragon
+
+Persecutes
+
+Woman
+
+Dragon is cast out of heaven.
+
+Galatians 4
+
+Child of flesh
+
+Persecutes
+
+Child of spirit
+
+Slave woman and her son are to be cast out.
+
+Preserved binding: the persecuting party is also the excluded party.
+
+The actors change. The setting changes. The textual function changes. Even the order of events changes.
+
+But a particular relationship among the actors and events survives.
+
+The earlier frame instrument could not adequately see that because it primarily matched individual agent–verb–patient structures. Here the invariant resides **between frames**.
+
+We need an instrument that can detect:
+
+- Preservation of participant identity across multiple events.
+- Reassignment of participants to different ontological categories.
+- Inversion or redistribution of temporal order.
+- Preservation of relations under changes of genre.
+- Preservation of functional constraints after lexical replacement.
+
+The output would not merely be a similarity score. It would be an explicit description of the transformation connecting two configurations.
+
+## **7. Discovery beyond the manual ledger**
+
+The preliminary domain instrument has already generated previously unmapped candidates. These are not yet adjudicated readings.
+
+| Galatians | Revelation | Reason for candidate                  |
+| --------- | ---------- | ------------------------------------- |
+| 4:8       | 6:15       | Authorization, bondage and status     |
+| 2:17      | 16:5       | Authority, righteousness and judgment |
+| 6:16      | 2:4        | Community, identity and love          |
+| 5:25      | 16:3       | Life and embodiment                   |
+
+Some will likely prove unproductive. Others may reveal systematic transformations the manual readings have not yet described.
+
+This gives us a real experimental cycle.
+
+1. Read the existing manual pairings.
+2. Identify their preserved relational properties.
+3. Construct executable transformation detectors.
+4. Measure recovery of the development corpus.
+5. Discover additional relations and adjudicate them independently.
+6. Freeze the instruments and apply them to previously unused textual families.
+7. Investigate whether the recovered transformations impose directional constraints.
+
+In particular, validation should eventually withhold entire motif complexes, not merely individual verses or chapters. The same transformation may recur throughout Galatians, meaning that chapter-level withholding is insufficient for a fully independent test.
+
+## **8. Apparatus preserved**
+
+I've committed the semantic detector, its complete retrieval results, and the methodological report directly to Revelation First.
+
+[**REL-RECOVER-01 v0.2**](https://github.com/leesharks000/revelationfirst-com/tree/main/unfolding/notebook/work/methods-notebook/chatgpt-originals/REL-RECOVER-01-v0.2?utm_source=chatgpt.com)
+
+[Research report](https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/methods-notebook/chatgpt-originals/REL-RECOVER-01-v0.2/REPORT.md?utm_source=chatgpt.com)
+
+[Executable detector](https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/methods-notebook/chatgpt-originals/REL-RECOVER-01-v0.2/domain-field.cjs?utm_source=chatgpt.com)
+
+[Complete results and candidate relations](https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/methods-notebook/chatgpt-originals/REL-RECOVER-01-v0.2/domain-field-results.json?utm_source=chatgpt.com)
+
+Latest report commit: cdca671
+
+The original v0.1 remains preserved. The first two exploratory lexical runs are summarized in the report, although their complete runners were not separately seated. The semantic detector is executable and its results include the input Git identities. Its dictionary still requires a comprehensive linguistic audit.
+
+## **9. The larger significance**
+
+Your methodological correction is important because it reverses the relation between reading and computation.
+
+Instead of asking whether the object described by a reader conforms to the ontology of an existing instrument, we ask **what ontology an instrument would require in order to perceive the object described by the reading.**
+
+We then test that ontology elsewhere.
+
+The manual pairings are not simply a collection of proposed textual relationships. They are also a body of observations about the operations of literary production. We can mine them for the invariants of those operations.
+
+And once those invariants become computationally legible, we can begin to search for relations that neither the manual reader nor the existing instruments have previously discovered.
+
+That is where I would concentrate the investigation now: not yet on the arrow, but on developing the means of detecting the thing whose arrow we want to determine.

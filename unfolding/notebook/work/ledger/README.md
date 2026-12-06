@@ -28,6 +28,13 @@ Each has a seal (`SEAL-*.md`, hashed), a script, and a results file (`*-RESULTS.
 - **The Swete seat defect and a cleaned working copy** (`frames/clean_lxx.py`, `frames/lxx-clean.json`). In 2,293 verses Swete's apparatus is spliced into the text (41% of characters); a further 545 verses are flagged.
 - **FRAME-01/02** (`frames/FRAME-RESULTS.md`): a relation extractor (who does what to whom) by surface rules failed acceptance on held-out NT books under two seals. A tagger trained on MACULA is next. The author, 00:08: "our instruments are still checking words rather than transforms and relations."
 
+## Added 6 December, about 06:45 UTC
+
+- **FRAME-03, a learned tagger,** also failed. The measured ceiling shows why: MACULA's frames are deep semantic roles that no surface extractor of plain Greek reaches (`frames/FRAME-RESULTS.md` §2a). The Septuagint's relations will need MACULA Hebrew.
+- **The Swete seat is repaired in alexanarch** (landed, commit c5bee907): the text re-derived from the TEI with every note excluded; AXN 0612.ORIGINAL re-derived to 🏺🔴🏴🌹💎🕒. The working copy `frames/lxx-clean.json` is superseded by the seat.
+- **ANCHOR-01/02** (`configs/ANCHOR-RESULTS.md`): do the verbatim anchors between Galatians and Revelation stand at their self-referential joints? Rare single words avoid them. Rare ordered pairs lean toward them (1.57× and 2.53×), short of significance. The motivating anchor, διʼ ἀποκαλύψεως Ἰησοῦ Χριστοῦ, is a placed sequence of common words.
+- **The author's hypothesis of 00:46:** a world of readers orders of magnitude more skilled in recognizing transformation, in which transmission depended on that capacity. **The proposed directional test, 00:57:** within an established relation, give independent readers the key; Galatians + key → Revelation should converge more than Revelation + key → Galatians.
+
 ## The received Septuagint–NT map (`map/`)
 
 `MAP-LXX-NT.md` (v0.7). The layers are WH 1881, Swete 1906, Charles 1920, Burton 1920 and Lightfoot 1890, Swete 1900, and our own reading of Galatians and Revelation (`map/reading/`, 484 rows, every quotation checked verbatim against the seat). Transcriptions, build scripts and the page images they were read from are kept beside it.

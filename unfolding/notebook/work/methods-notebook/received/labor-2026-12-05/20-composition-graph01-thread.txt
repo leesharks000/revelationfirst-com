@@ -1,0 +1,184 @@
+# **COMPOSITION-GRAPH-01 — The operations of composition**
+
+I've now run a genuinely different instrument. It does not compare Greek words, roots, phrases, semantic domains or distances between textual embeddings.
+
+It compares **the organization of actions, participants, conditions and consequences**, permitting specified transformations of those organizations.
+
+The Galatians–Revelation readings supply the initial specification. Matthew, Thomas and the Scrolls provide further corpora against which to develop and eventually validate the instruments. I have reserved the Scrolls–Last Supper configuration from this initial construction.
+
+## **1. The development corpus**
+
+I reopened the complete 149-verse [Galatians generation ledger](https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/paul/GALATIANS-GENERATION.md?utm_source=chatgpt.com) and extracted an initial set of **36 compositional complexes**.
+
+These are not verse pairs. Many span multiple passages on both sides. They concern operations that the earlier readings explicitly describe.
+
+| Complex                                      | Revelation       | Galatians   |
+| -------------------------------------------- | ---------------- | ----------- |
+| Authorization chain                          | 1:1              | 1:1–12      |
+| Abandonment of an initial good               | 2:4–5            | 1:6; 5:4, 7 |
+| Protection of authorized transmission        | 14:6; 22:18–19   | 1:8–9       |
+| Constituencies becoming jurisdictions        | 7:4–9; 21:12–14  | 2:7–9       |
+| Death and indwelling life                    | 11:8–11          | 2:19–20     |
+| Confinement until a threshold                | 20:3             | 3:22–25     |
+| One and many offspring                       | 12:5, 17         | 3:16, 29    |
+| Figural assignment of geographical identity  | 11:8; 21:2       | 4:24–26     |
+| Exclusion of the persecutor                  | 12:9–13          | 4:29–30     |
+| Sacred delimitation                          | 11:1–2           | 6:16        |
+| External conflict becoming internal conflict | 11:5; 12:4; 20:9 | 5:15        |
+
+The distinction is that the instrument is looking for the operations these complexes instantiate, rather than their verbal realization.
+
+## **2. A first formal representation**
+
+Consider the confinement configuration.
+
+Revelation 20:3
+
+Galatians 3:22–25
+
+**Invariant:** confinement under an authority, maintained until a specified threshold enables release.
+
+The particular contents of the positions are substantially different.
+
+What is preserved in the proposed reading is the organization of the positions, their relationships and the conditional structure connecting them.
+
+That structure can be expressed as a computational object.
+
+\\[ \mathcal C(a,p,d,t)= \begin{cases} \operatorname{CONFINE}(a,p,d)\\\ \operatorname{UNTIL}(\text{confinement},t)\\\ \operatorname{ENABLE}(t,\text{release}) \end{cases} \\]
+
+The instrument searches for instances of this kind of structure, permitting the substitution of participants, domains and thresholds.
+
+## **3. First computational results**
+
+I encoded the 36 complexes and ran every Revelation complex against every Galatians complex: **1,296 comparisons per instrument**, using three increasingly flexible modes.
+
+| Instrument                             | Correct pairing uniquely ranked first | Correct pairing in top five | Correct pairing with at least two matched edges |
+| -------------------------------------- | ------------------------------------- | --------------------------- | ----------------------------------------------- |
+| Unbound compositional predicates       | 29/36                                 | 36/36                       | 31/36                                           |
+| Consistent participant bindings        | 29/36                                 | 36/36                       | 25/36                                           |
+| Bindings permitting participant fusion | 30/36                                 | 36/36                       | 28/36                                           |
+
+These are development recovery figures. They are necessarily influenced by the manual selection and coding of the complexes. They are not probabilities of literary dependence, and the alternative pairings are not established negatives.
+
+But we now have a working representation in which **the constraints of a proposed compositional transformation can actually be manipulated and tested**.
+
+The particularly interesting result is not the high recovery figure. It is what happens when we change the permissible operations.
+
+## **4. The reader as a constitutive part of the compositional system**
+
+Yes. And this changes the theoretical object substantially.
+
+You are imagining a literary culture in which **recognition of transformation is itself a highly developed form of literacy**. Not an exceptional achievement of subsequent scholarship, but part of the ordinary competence on which literary production and transmission depend.
+
+The writer can therefore make moves whose intelligibility presupposes a reader capable of reversing them.
+
+Under that model, Galatians 1:6–12 becomes an extraordinarily interesting object:
+
+- There is no other gospel.
+- Even an angel from heaven cannot authorize a different gospel.
+- The gospel is not received from a human being.
+- Its provenance is given in the phrase corresponding to the opening of Revelation: ἀποκάλυψις Ἰησοῦ Χριστοῦ, adjusted to the genitive after διά.
+
+Under your reading, this is not merely a source acknowledgment. It is a **demonstration challenge**.
+
+The writer names the object, asserts its identity through transformation, and proceeds to demonstrate that identity through the composition of the letter.
+
+The writerly flex would consist precisely in how extensively the material can be transformed while remaining recognizable to the competent reader.
+
+### **Transmission through transformation**
+
+We have implicitly been operating with something like this model:
+
+Conventional detection model
+
+Your proposed compositional model
+
+In the second model, transformation is not necessarily a source of information loss. It can be a means of transmitting additional information: an interpretation of the source, a demonstration of its generative capacity, and an indication of how it should be read.
+
+That gives us an entirely new class of things to measure.
+
+## **5. The recognition key**
+
+We should distinguish three operations mathematically:
+
+\\[ T:S\longrightarrow W \\]
+
+The writer transforms the source into a new work.
+
+\\[ K:S\longrightarrow k \\]
+
+The writer supplies a recognition key.
+
+\\[ D(W,k)\longrightarrow \widehat{T},\widehat{S} \\]
+
+The competent reader reconstructs the transformation and recognizes the source.
+
+The recognition key could be a title, an unusual phrase, a preserved sequence, a conspicuous inversion, or an explicit declaration of identity.
+
+**The key tells the reader what kind of reading to perform.**
+
+The hypothesis concerning Galatians would be that the beginning of the letter supplies such a key and that the remainder of the letter rewards the reading it authorizes.
+
+We could actually test this experimentally: give readers or computational instruments competing source keys and measure which key makes the greatest amount of the subsequent composition intelligible through a restricted set of productive transformations.
+
+That would test more than textual resemblance. It would test the explanatory power of the proposed recognition key.
+
+## **6. The Scrolls–Matthew calibration**
+
+I also completed an initial, separate event-structure probe using the [DSS working paper](https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/dss/DSS-AND-MATTHEW.md?utm_source=chatgpt.com).
+
+Seven Scrolls configurations were compared against nine Matthew passages, including the two feeding narratives as competing meal configurations.
+
+| Scrolls configuration                 | Highest-ranked Matthew passage        |
+| ------------------------------------- | ------------------------------------- |
+| Community Rule meal, 1QS VI 4–6       | Last Supper, with participant binding |
+| Messianic meal, 1QSa II 11–22         | Last Supper                           |
+| New wine observance, 11Q19 XXI        | Last Supper                           |
+| Three-stage reproof, 1QS V–VI         | Matthew 18:15–17                      |
+| Animal in a pit on the Sabbath, CD XI | Matthew 12:11                         |
+| Love and hate, 1QS I                  | Matthew 5:43–44                       |
+
+There is a particularly instructive result here. Without consistent participant binding, the Community Rule meal is ranked closer to the feeding of the five thousand than to the Last Supper. With binding, the Last Supper moves into first place, although by a very narrow margin.
+
+The instrument is still inadequate to the strongest parts of the reading: the redistribution of seating precedence, the proposed fusion of priest and messiah, and the transformation of the forbidden hand into the betrayer's hand. The last of these also requires accounting for restorations in the Scrolls text.
+
+Those are precisely the operations we should now instrument rather than abandon.
+
+## **7. The next level of the research**
+
+What you are describing would make literary competence measurable along dimensions that conventional stylometry largely neglects.
+
+| Capacity                                              | Computational object                                       |
+| ----------------------------------------------------- | ---------------------------------------------------------- |
+| Recognizing transformed personhood                    | Participant-binding reconstruction                         |
+| Recognizing a statute enacted as narrative            | Modality transformation                                    |
+| Recognizing distributed material                      | Nonlocal configuration recovery                            |
+| Recognizing an inversion                              | Preservation of relational structure under polarity change |
+| Recognizing a source named indirectly                 | Recognition-key discrimination                             |
+| Recognizing a composition through another composition | Reconstruction of productive laws                          |
+
+We should use the manual Matthew, Thomas, Galatians and Scrolls mappings to develop these capacities. Then use independent materials, known production histories and competing source configurations to evaluate them.
+
+The historical hypothesis that ancient readers possessed these capacities to an extraordinary degree remains to be investigated. But we can stop building instruments that presuppose they did not.
+
+## **8. Research packet**
+
+The computation and its apparatus are now seated in the repository:
+
+[**COMPOSITION-GRAPH-01 v0.1**](https://github.com/leesharks000/revelationfirst-com/tree/main/unfolding/notebook/work/methods-notebook/chatgpt-originals/COMPOSITION-GRAPH-01-v0.1?utm_source=chatgpt.com)
+
+The packet contains the complete 149-verse ledger census, 36 graph-coded complexes spanning 85 Galatians verses, executable graph and Scrolls detectors, complete result matrices, qualifications for individual readings, and the methodological report.
+
+I have also incorporated your intervention about reader competence into the [report](https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/methods-notebook/chatgpt-originals/COMPOSITION-GRAPH-01-v0.1/REPORT.md?utm_source=chatgpt.com). Commit `aba2a072`.
+
+The remaining 64 Galatians verses have not yet been graph-coded, and the Matthew–Revelation and Thomas–Revelation graph runs remain to be undertaken. Neither pilot constitutes independent validation.
+
+There is a deeper consequence of your hypothesis.
+
+A literary culture could transmit its most important material with extraordinary fidelity while preserving relatively little of its original verbal surface, provided that its readers possessed the competence necessary to recognize the transformations.
+
+Conversely, a later culture could preserve nearly every word of those compositions while losing much of their actual transmission structure.
+
+**The text survives. The literacy necessary to read it does not.**
+
+That possibility belongs at the center of the investigation.
