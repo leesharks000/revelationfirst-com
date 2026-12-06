@@ -14,3 +14,34 @@ return {results,unresolved,errors,range,work:w.label}}
 // UBS groups are preserved n-ary. Their references are not automatically aligned to other seats.
 export async function getUbs(ctx,workId,range=null){const w=ctx.works.find(x=>x.id===workId);if(!w)throw Error('unknown work');const codes=new Set(w.ubsCodes);if(!codes.size)return {results:[],unresolved:[]};const wanted=range?parseRange(range):null;if(range&&!wanted)throw Error('invalid range');const r=await fetch(ctx.catalog.endpoints.ubsGroups);if(!r.ok)throw Error(r.status);const a=(await r.text()).trim().split('\n').map(JSON.parse),results=[],unresolved=[];for(const g of a){const pp=g.participants.filter(p=>codes.has(p.reference.split(' ')[0]));if(!pp.length)continue;if(!wanted){results.push(g);continue}const spans=pp.map(p=>locusRanges(p.reference.slice(p.reference.indexOf(' ')+1)));if(spans.some(x=>x?.some(z=>overlap(z,wanted))))results.push(g);else if(spans.some(x=>!x))unresolved.push(g)}return {results,unresolved}}
 export async function neighborhood(ctx,workId,layers=[]){const w=ctx.works.find(x=>x.id===workId);if(!w||!w.sourceLabel)return [];const s=ctx.catalog.sources.find(x=>x.id==='whole');return (await load(s)).map(x=>x.record).filter(r=>r.a===w.sourceLabel||r.b===w.sourceLabel).map(r=>({neighbor:r.a===w.sourceLabel?r.b:r.a,layers:Object.fromEntries(Object.entries(r.layers).filter(([k])=>!layers.length||layers.includes(k)))})).filter(r=>Object.keys(r.layers).length)}
+
+let indexPromise;
+export async function openPassageIndex(ctx){
+ if(!indexPromise)indexPromise=fetchJson(ctx.catalog.endpoints.passageIndex).catch(e=>{indexPromise=null;throw e});
+ return indexPromise;
+}
+export function indexRange(workId,range){
+ if(!range)return null;
+ if(workId==='work:Thomas'){const m=range.trim().match(/^(?:log(?:ion|ia)?\.?\s*)?(\d+)(?:\s*[-–—]\s*(\d+))?$/i);if(!m||+m[1]>+(m[2]??m[1])||+(m[2]??m[1])>114)throw Error('Thomas: enter a logion number or range (0–114).');return {scheme:'logion',range:[+m[1],+(m[2]??m[1])]} }
+ const p=parseRange(range);if(!p)throw Error('Enter a chapter:verse or range, such as 1:1–14.');return {scheme:'chapter-verse',range:p.map(a=>a[0]*100000+a[1])}
+}
+export function selectIndex(index,workId,{range=null,sources=null,ubs=true}={}){
+ const wanted=indexRange(workId,range),w=index.works[workId]??{addressed:[],unresolved:[]};
+ const allowed=id=>{const r=index.records[id];return r&&(r[0]==='ubs'?ubs:(!sources||sources.includes(r[0])))};
+ const ids=new Set(w.addressed.filter(([id,scheme,spans])=>allowed(id)&&(!wanted||(scheme===wanted.scheme&&spans.some(([a,b])=>a<=wanted.range[1]&&wanted.range[0]<=b)))).map(x=>x[0]));
+ const unresolved=new Set(w.unresolved.filter(allowed));if(!wanted){for(const id of unresolved)ids.add(id);}
+ for(const id of ids)unresolved.delete(id);
+ const counts=new Map();for(const id of ids){const r=index.records[id];for(const other of new Set(r[2].map(p=>p[0]).filter(x=>x&&x!==workId))){let n=counts.get(other);if(!n){n={workId:other,layers:{},count:0};counts.set(other,n)}const label=r[0];n.layers[label]=(n.layers[label]||0)+1;n.count++}}
+ return {ids:[...ids],unresolved:[...unresolved],neighbors:[...counts.values()].sort((a,b)=>b.count-a.count||a.workId.localeCompare(b.workId))};
+}
+export async function indexedSelection(ctx,workId,options={}){
+ const i=await openPassageIndex(ctx),sel=selectIndex(i,workId,options),wanted=new Set([...sel.ids,...sel.unresolved]),data=new Map(),errors=[];
+ const sourceIds=[...new Set([...wanted].map(id=>i.records[id][0]))];
+ await Promise.all(sourceIds.map(async id=>{try{
+ if(id==='ubs'){const r=await fetch(ctx.catalog.endpoints.ubsGroups);if(!r.ok)throw Error(r.status);for(const g of (await r.text()).trim().split('\n').map(JSON.parse)){if(wanted.has(g.id))data.set(g.id,g)}return}
+ const s=ctx.catalog.sources.find(x=>x.id===id);if(!s)throw Error('Unknown source '+id);
+ for(const row of await load(s)){const k=s.id+':'+row.key;if(!wanted.has(k))continue;const p=project(s,row);p.provenance={source:s.id,blob:s.blob,sourceCommit:ctx.catalog.sourceCommit,sourceUrl:s.url,pointer:row.pointer};data.set(k,p)}
+ }catch(e){errors.push({source:id,error:String(e)})}}));
+ function get(id){const r=i.records[id],p=data.get(id);const participants=r[2].map(([workId,locus,scheme,ranges,rawLabel])=>({workId,locus,scheme,ranges,rawLabel}));const s=i.sourceFiles[r[0]];return {...(p||{id,kind:s.kind,standing:'Original record retrieval failed; source pointer retained.'}),indexedParticipants:participants,provenance:p?.provenance??{source:r[0],blob:s.blob,pointer:r[1],sourceUrl:r[0]==='ubs'?ctx.catalog.endpoints.ubsGroups:ctx.catalog.sources.find(x=>x.id===r[0])?.url}}}
+ return {results:sel.ids.map(get),unresolved:sel.unresolved.map(get),neighbors:sel.neighbors.map(n=>({...n,neighbor:ctx.works.find(w=>w.id===n.workId)?.label||n.workId})),errors};
+}
