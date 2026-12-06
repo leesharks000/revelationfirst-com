@@ -1,0 +1,252 @@
+Claude's files are available. I found the full research directory, including the sealed protocols, actual implementations, numerical results, the two independent verse codings, and the 18:34 ruling.
+
+The repository has advanced considerably beyond what we last discussed. Claude has completed COMP-02 through COMP-06, including the progression from chapters to clauses to Masoretic episodes to the functional classification of the material each work takes.
+
+I have now independently executed three further tests on those saved data.
+
+# **I. The convergence of the two research programmes**
+
+The results Claude has obtained are particularly relevant to our work on genre-conditioned dispersal and operation inheritance.
+
+| Instrument                     | Revelation–Galatians | Revelation–other NT books |
+| ------------------------------ | -------------------- | ------------------------- |
+| Verse overlap within chapters  | z −1.07              | +0.07                     |
+| Clause overlap within chapters | z −1.15              | +1.53                     |
+| Verse overlap within episodes  | z −0.34              | +0.71                     |
+| Episode overlap within books   | z +1.77              | +2.62                     |
+
+The most persistent observation is the **relative distinctiveness of the Revelation–Galatians relationship**. They overlap less than Revelation and the aggregated other books under each of these comparisons.
+
+The absolute overlap deficit does not clear the sealed statistical threshold. Claude has preserved that distinction.
+
+Sources: [COMP-03](https://github.com/leesharks000/revelationfirst-com/blob/36fd2e274cb449dc3ade8bc81e18cd9c1e2d66eb/unfolding/notebook/work/ledger/configs/COMP-03-RESULTS.md?utm_source=chatgpt.com), [COMP-04](https://github.com/leesharks000/revelationfirst-com/blob/36fd2e274cb449dc3ade8bc81e18cd9c1e2d66eb/unfolding/notebook/work/ledger/configs/COMP-04-RESULTS.md?utm_source=chatgpt.com), [COMP-05](https://github.com/leesharks000/revelationfirst-com/blob/36fd2e274cb449dc3ade8bc81e18cd9c1e2d66eb/unfolding/notebook/work/ledger/configs/COMP-05-RESULTS.md?utm_source=chatgpt.com).
+
+But COMP-06 is where the two programmes begin to meet directly.
+
+Claude classified the antecedent Septuagint material according to its predominant function: IMAGE, PROPOSITION, EVENT or ADDRESS. Two coders classified 600 verses without being given their references or the New Testament relationships under investigation.
+
+Their agreement was 84.3%, with Cohen's κ of 0.776.
+
+This provides an actual literary feature population on which to begin testing our earlier mathematical arguments, rather than constructing another entirely synthetic tradition.
+
+# **II. COMP-AUDIT-01 — Exact independent reproduction**
+
+I retrieved the saved episode attachments, verse key and both original coding sheets, and implemented the COMP-06 permutation test independently.
+
+Instead of drawing 10,000 random permutations, I calculated the complete conditional probability distribution by combinatorial convolution.
+
+The observed statistic reproduces exactly; the probability estimates agree closely with Claude's simulated estimates.
+
+| Population      | Coder | Role contrast | Claude's p | Exact p |
+| --------------- | ----- | ------------- | ---------- | ------- |
+| Decisive        | A     | 0.0839        | 0.0860     | 0.08611 |
+| Decisive        | B     | 0.1923        | 0.0141     | 0.01358 |
+| All confidences | A     | 0.1083        | 0.2021     | 0.20352 |
+| All confidences | B     | 0.1875        | 0.0358     | 0.03703 |
+
+**Independent reproduction successful.**
+
+The positive role contrast survives on both codings. The requirement that both coders independently clear the 0.05 threshold still fails.
+
+This is a reproduction of the role statistic from saved attachments, not a full end-to-end rerun of Claude's Greek and Hebrew corpus extraction.
+
+# **III. BLOCK-01 — How dependent is the result on particular episodes?**
+
+I then removed each episode in turn, recalculated the statistic, and repeated the exact probability calculation.
+
+This tests whether the observed role contrast is distributed throughout the material or depends disproportionately upon particular passages.
+
+### **Decisive attachment: leave-one-episode-out sensitivity**
+
+Lines show the range across all fifteen episode omissions. Dots show the full-population result.
+
+| Coder | Probability range | Omissions yielding p ≤ 0.05 |
+| ----- | ----------------- | --------------------------- |
+| A     | 0.035–0.190       | 1/15                        |
+| B     | 0.0037–0.0432     | 15/15                       |
+
+Coder B's result survives the removal of every individual episode. That is a meaningful robustness finding.
+
+I then removed entire Septuagint books.
+
+The role contrast remained positive on both codings under every book omission in the decisive population. Removing Isaiah, however, causes even coder B's result to fall outside the significance threshold.
+
+So the contrast is not an artifact of one episode. Its statistical strength remains sensitive to the larger literary groupings.
+
+This is an influence analysis rather than a complete correction for dependence between episodes, but it is a useful beginning toward the empirical BLOCK-01 instrument.
+
+# **IV. GENRE-NULL-01 — A stronger competing explanation**
+
+This is the most important new test.
+
+The original complementarity test asks whether the two books select different verses more frequently than expected under a salience-weighted random selection of verses.
+
+But now we have functional codes for those verses.
+
+We can ask a more discriminating question:
+
+**After allowing Revelation and Galatians their observed functional preferences, do they still avoid taking the same verses?**
+
+For each shared episode, I fixed the number of images, propositions, events and addresses taken by each text. I then calculated the exact expected overlap when each independently selects verses within those categories.
+
+The result is rather interesting.
+
+Expected shared verses
+
+Observed shared verses
+
+0246Salience-weightedUniform episodeRole-conditioned ARole-conditioned B
+
+The observed overlap remains five verses throughout. What changes is the expected overlap under the competing models.
+
+| Selection model                     | Expected overlap | Observed |
+| ----------------------------------- | ---------------- | -------- |
+| Claude's salience-weighted null     | 5.59             | 5        |
+| Uniform selection within episodes   | 3.34             | 5        |
+| Role-conditioned selection, coder A | 2.73             | 5        |
+| Role-conditioned selection, coder B | 2.76             | 5        |
+
+Under the two role-conditioned models, the observed overlap is greater than expected rather than smaller, although the excess does not reach the 0.05 threshold either.
+
+This establishes something important about the instrument: **even the sign of the overlap deviation depends upon the model of literary selection.**
+
+It does not establish that the uniform role-conditioned models are historically preferable to Claude's salience-weighted model. We need a model incorporating both salience and functional preference, estimated independently.
+
+But it demonstrates that a genre-conditioned explanation is a substantive competitor to a partition explanation.
+
+# **V. ROLE-01 — What happens when the functional baseline is local?**
+
+I also recalculated COMP-06's functional enrichment test.
+
+Claude's original test compares the verses taken by Revelation and Galatians against the functional composition of all 600 coded verses.
+
+The alternative test preserves the number of verses taken from each episode and uses that episode's functional composition as its baseline.
+
+For example, a work entering a heavily propositional episode should already be expected to select more propositions.
+
+## **Decisive attachment**
+
+| Predicted preference   | Coder | Observed | Local expectation | Exact p |
+| ---------------------- | ----- | -------- | ----------------- | ------- |
+| Revelation: IMAGE      | A     | 4        | 2.01              | 0.107   |
+| Revelation: IMAGE      | B     | 7        | 3.14              | 0.012   |
+| Galatians: PROPOSITION | A     | 12       | 9.04              | 0.054   |
+| Galatians: PROPOSITION | B     | 11       | 8.44              | 0.087   |
+
+## **All-confidence attachment**
+
+| Predicted preference   | Coder | Observed | Local expectation | Exact p |
+| ---------------------- | ----- | -------- | ----------------- | ------- |
+| Revelation: IMAGE      | A     | 6        | 3.61              | 0.122   |
+| Revelation: IMAGE      | B     | 10       | 6.37              | 0.069   |
+| Galatians: PROPOSITION | A     | 21       | 15.87             | 0.022   |
+| Galatians: PROPOSITION | B     | 22       | 15.73             | 0.006   |
+
+Every observed preference remains in the predicted direction.
+
+On the wider population, Galatians' propositional preference survives the local conditioning on both coders. Revelation's image preference is less robust.
+
+I also tested Galatians' apparent preference for ADDRESS. That largely disappears when the functional composition of the particular episodes is accounted for.
+
+These are exploratory sensitivity tests on examined material, not new prospective validations.
+
+# **VI. Your 18:34 ruling**
+
+I have now read the actual ruling in the notebook:
+
+> If Galatians and Revelation each drew on the Septuagint independently, each taking a part the other left, that shows definite direction ... one part of the field must be colonized to cleanly separate the other taking the other part.
+
+There are two distinguishable claims here.
+
+The first concerns whether sufficiently systematic complementarity establishes coordination rather than independent selection. That is testable against independently estimated preferences.
+
+The second concerns whether that coordination establishes temporal sequence.
+
+Consider a field of \\(N\\) available elements. A takes \\(a\\) elements; B takes \\(b\\) from the remainder.
+
+The probability of a particular disjoint allocation under uniform sequential selection is:
+
+\\[ P(A,B)= \frac{1}{\binom Na\binom{N-a}{b}}. \\]
+
+Reverse the sequence:
+
+\\[ P(B,A)= \frac{1}{\binom Nb\binom{N-b}{a}}. \\]
+
+These are exactly equal.
+
+So even a perfectly coordinated partition does not automatically distinguish which work colonized the field first.
+
+**What could distinguish the directions is an asymmetry in the character of the occupied field and its remainder.**
+
+That is why Claude's salience test is important. If the first composition characteristically takes the generatively central material, leaving a recognizable secondary field for subsequent realization, the two allocations need not remain equivalent under an independently supported selection model.
+
+I would pursue that rather than abandon the partition argument.
+
+But I would move beyond counting occupied verses toward identifying how the first operation alters the **available meaning** of the remaining material.
+
+That would connect COMP directly with OP-INHERIT and STATE-01.
+
+# **VII. Two other important developments in Claude's work**
+
+I also reviewed the newer COMMON-01 and MAP-TS results.
+
+**COMMON-01:** Revelation enters 154 Septuagint episodes, more than twice any other individual New Testament work in the received-map analysis. It does not, however, rank first in the concentration of common episodes.
+
+Its distinctive property in this experiment is breadth.
+
+That is useful because it gives the mathematical programme an empirical feature to explain, rather than treating Revelation's density as a premise.
+
+[Read COMMON-01 results](https://github.com/leesharks000/revelationfirst-com/blob/36fd2e274cb449dc3ade8bc81e18cd9c1e2d66eb/unfolding/notebook/work/ledger/configs/COMMON-01-RESULTS.md?utm_source=chatgpt.com)
+
+**MAP-TS:** Neither the Thomas loanword instrument nor the scrolls instrument passed its calibration. The Thomas instrument failed to recognize the relationship between the surviving Greek and Coptic witnesses. The scrolls instrument correctly placed only 20 of 54 held-out biblical scrolls under its selected statistic, against a sealed requirement of 70%.
+
+These failures are being retained rather than silently repaired into positive results.
+
+[Read MAP-TS results](https://github.com/leesharks000/revelationfirst-com/blob/36fd2e274cb449dc3ade8bc81e18cd9c1e2d66eb/unfolding/notebook/work/ledger/configs/MAP-TS-RESULTS.md?utm_source=chatgpt.com)
+
+I particularly agree with the diagnosis that a null preserving a text's own vocabulary can remove precisely the information needed to place that text within its literary tradition.
+
+That belongs in the methods paper.
+
+# **VIII. New apparatus committed**
+
+[**COMP-AUDIT-01 v0.1**](https://github.com/leesharks000/revelationfirst-com/tree/0a2fa5d46260be3de737060916ded44508d32d9c/unfolding/notebook/work/methods-notebook/chatgpt-originals/COMP-AUDIT-01-v0.1?utm_source=chatgpt.com)
+
+Six files · four executed empirical audits
+
+[Full research report](https://github.com/leesharks000/revelationfirst-com/blob/0a2fa5d46260be3de737060916ded44508d32d9c/unfolding/notebook/work/methods-notebook/chatgpt-originals/COMP-AUDIT-01-v0.1/REPORT.md?utm_source=chatgpt.com)
+
+[Exact permutation and overlap instrument](https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/methods-notebook/chatgpt-originals/COMP-AUDIT-01-v0.1/run-comp-audit.cjs?utm_source=chatgpt.com)
+
+[Full results, including every episode and omission](https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/methods-notebook/chatgpt-originals/COMP-AUDIT-01-v0.1/results.json?utm_source=chatgpt.com)
+
+[Episode-conditioned enrichment instrument](https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/methods-notebook/chatgpt-originals/COMP-AUDIT-01-v0.1/run-enrichment.cjs?utm_source=chatgpt.com)
+
+[Enrichment results](https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/methods-notebook/chatgpt-originals/COMP-AUDIT-01-v0.1/enrichment.json?utm_source=chatgpt.com)
+
+[Integrity manifest](https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/methods-notebook/chatgpt-originals/COMP-AUDIT-01-v0.1/GIT-BLOBS?utm_source=chatgpt.com)
+
+Commit: [0a2fa5d4](https://github.com/leesharks000/revelationfirst-com/commit/0a2fa5d46260be3de737060916ded44508d32d9c?utm_source=chatgpt.com)
+
+The original notebook and Claude's sealed instruments are unchanged. I independently reproduced the COMP-06 main statistic from its saved inputs, but not the entire corpus extraction or the OTHERS comparison. Independent Node re-execution of the new scripts remains owed.
+
+# **IX. What I would run next**
+
+Now that I can inspect Claude's working apparatus, I would prioritize the following:
+
+| Instrument           | Purpose                                                                                               |
+| -------------------- | ----------------------------------------------------------------------------------------------------- |
+| **COMP-07**          | Combine salience and functional preference into an independently fitted selection model.              |
+| **PAIR-01**          | Replace the pooled OTHERS comparator with matched individual books.                                   |
+| **PARTITION-DIR-01** | Compare sequential colonization, simultaneous allocation and independent genre-conditioned selection. |
+| **OP-SEM-01**        | Code what each NT work does to antecedent material, not simply what kind of material it selects.      |
+| **EDITION-01**       | Calibrate textual-state identification on documented historical editions.                             |
+| **MIX-01**           | Recover multiple compositional mechanisms without imposing one genealogy upon an entire work.         |
+
+The pairwise comparator is particularly urgent. Claude's consistently positive specificity result deserves a proper statistical test of its own, rather than a comparison of z-scores obtained from a single book against a union of many books.
+
+But I think OP-SEM-01 may ultimately be the most productive.
+
+COMP-06 tells us what kind of verse each book takes. It does not yet tell us what the book *does* to that verse.
+
+The difference between those two questions may be where much of the directionally useful evidence resides.

@@ -1,0 +1,581 @@
+{
+ "alignment": [
+  {
+   "papyrus": "POxy654",
+   "saying": "7",
+   "lines": "41–43",
+   "roots": 12,
+   "preserved": 1
+  },
+  {
+   "papyrus": "POxy654",
+   "saying": "6",
+   "lines": "31–40",
+   "roots": 33,
+   "preserved": 6
+  },
+  {
+   "papyrus": "POxy654",
+   "saying": "5",
+   "lines": "30–30",
+   "roots": 2,
+   "preserved": 0
+  },
+  {
+   "papyrus": "POxy654",
+   "saying": "4",
+   "lines": "23–29",
+   "roots": 20,
+   "preserved": 9
+  },
+  {
+   "papyrus": "POxy654",
+   "saying": "3",
+   "lines": "14–22",
+   "roots": 27,
+   "preserved": 9
+  },
+  {
+   "papyrus": "POxy654",
+   "saying": "2",
+   "lines": "7–13",
+   "roots": 20,
+   "preserved": 8
+  },
+  {
+   "papyrus": "POxy654",
+   "saying": "1",
+   "lines": "5–6",
+   "roots": 7,
+   "preserved": 2
+  },
+  {
+   "papyrus": "POxy654",
+   "saying": "0",
+   "lines": "1–4",
+   "roots": 13,
+   "preserved": 5
+  },
+  {
+   "papyrus": "POxy1",
+   "saying": "33",
+   "lines": "46–48",
+   "roots": 4,
+   "preserved": 3
+  },
+  {
+   "papyrus": "POxy1",
+   "saying": "32",
+   "lines": "40–45",
+   "roots": 13,
+   "preserved": 10
+  },
+  {
+   "papyrus": "POxy1",
+   "saying": "31",
+   "lines": "35–39",
+   "roots": 8,
+   "preserved": 8
+  },
+  {
+   "papyrus": "POxy1",
+   "saying": "30",
+   "lines": "28–34",
+   "roots": 16,
+   "preserved": 13
+  },
+  {
+   "papyrus": "POxy1",
+   "saying": "29",
+   "lines": "25–27",
+   "roots": 5,
+   "preserved": 2
+  },
+  {
+   "papyrus": "POxy1",
+   "saying": "28",
+   "lines": "13–24",
+   "roots": 19,
+   "preserved": 19
+  },
+  {
+   "papyrus": "POxy1",
+   "saying": "27",
+   "lines": "7–12",
+   "roots": 12,
+   "preserved": 11
+  },
+  {
+   "papyrus": "POxy1",
+   "saying": "26",
+   "lines": "1–6",
+   "roots": 10,
+   "preserved": 10
+  },
+  {
+   "papyrus": "POxy655",
+   "saying": "39",
+   "lines": "36–48",
+   "roots": 19,
+   "preserved": 1
+  },
+  {
+   "papyrus": "POxy655",
+   "saying": "38",
+   "lines": "27–35",
+   "roots": 13,
+   "preserved": 0
+  },
+  {
+   "papyrus": "POxy655",
+   "saying": "37",
+   "lines": "12–26",
+   "roots": 18,
+   "preserved": 13
+  },
+  {
+   "papyrus": "POxy655",
+   "saying": "36",
+   "lines": "4–11",
+   "roots": 11,
+   "preserved": 0
+  },
+  {
+   "papyrus": "POxy655",
+   "saying": "24",
+   "lines": "1–3",
+   "roots": 6,
+   "preserved": 1
+  }
+ ],
+ "LOO": {
+  "precision": 0.368,
+  "recall": 0.298,
+  "recall_preserved": 0.358,
+  "counts": {
+   "pred": 204,
+   "true": 252,
+   "hit": 75,
+   "true_pres": 123,
+   "hit_pres": 44
+  },
+  "by_tier": {
+   "T2": {
+    "pred": 90,
+    "hit": 36,
+    "precision": 0.4
+   },
+   "T3": {
+    "pred": 18,
+    "hit": 9,
+    "precision": 0.5
+   },
+   "T4-OT": {
+    "pred": 87,
+    "hit": 27,
+    "precision": 0.31
+   },
+   "T4-NT": {
+    "pred": 9,
+    "hit": 3,
+    "precision": 0.333
+   }
+  },
+  "sayings": [
+   {
+    "papyrus": "POxy654",
+    "saying": "7",
+    "pred": 6,
+    "true": 5,
+    "hit": 4,
+    "hits": [
+     "ειμι",
+     "εσθι",
+     "λεων",
+     "μακαρ"
+    ]
+   },
+   {
+    "papyrus": "POxy654",
+    "saying": "6",
+    "pred": 13,
+    "true": 28,
+    "hit": 5,
+    "hits": [
+     "βρω",
+     "ειμι",
+     "ευχ",
+     "λεγ",
+     "μαθ"
+    ]
+   },
+   {
+    "papyrus": "POxy654",
+    "saying": "5",
+    "pred": 7,
+    "true": 2,
+    "hit": 1,
+    "hits": [
+     "ειμι"
+    ]
+   },
+   {
+    "papyrus": "POxy654",
+    "saying": "4",
+    "pred": 12,
+    "true": 18,
+    "hit": 4,
+    "hits": [
+     "εσχα",
+     "λεγ",
+     "πρω",
+     "τοπ"
+    ]
+   },
+   {
+    "papyrus": "POxy654",
+    "saying": "3",
+    "pred": 16,
+    "true": 22,
+    "hit": 8,
+    "hits": [
+     "~προφθα",
+     "βασιλ",
+     "γινωσκ",
+     "ειμι",
+     "θαλασσ",
+     "ιχθ",
+     "λεγ",
+     "πτωχ"
+    ]
+   },
+   {
+    "papyrus": "POxy654",
+    "saying": "2",
+    "pred": 7,
+    "true": 15,
+    "hit": 2,
+    "hits": [
+     "ευρισκ",
+     "λεγ"
+    ]
+   },
+   {
+    "papyrus": "POxy654",
+    "saying": "1",
+    "pred": 4,
+    "true": 6,
+    "hit": 2,
+    "hits": [
+     "γευ",
+     "λεγ"
+    ]
+   },
+   {
+    "papyrus": "POxy654",
+    "saying": "0",
+    "pred": 7,
+    "true": 12,
+    "hit": 3,
+    "hits": [
+     "γραφ",
+     "θωμασ",
+     "λεγ"
+    ]
+   },
+   {
+    "papyrus": "POxy1",
+    "saying": "33",
+    "pred": 12,
+    "true": 4,
+    "hit": 1,
+    "hits": [
+     "λεγ"
+    ]
+   },
+   {
+    "papyrus": "POxy1",
+    "saying": "32",
+    "pred": 10,
+    "true": 13,
+    "hit": 6,
+    "hits": [
+     "δυναμ",
+     "κρυπτ",
+     "λεγ",
+     "οροσ",
+     "πολ",
+     "στηρ"
+    ]
+   },
+   {
+    "papyrus": "POxy1",
+    "saying": "31",
+    "pred": 5,
+    "true": 8,
+    "hit": 2,
+    "hits": [
+     "ειμι",
+     "προφ"
+    ]
+   },
+   {
+    "papyrus": "POxy1",
+    "saying": "30",
+    "pred": 14,
+    "true": 13,
+    "hit": 5,
+    "hits": [
+     "ειμι",
+     "λεγ",
+     "λιθ",
+     "ξυλ",
+     "τρε"
+    ]
+   },
+   {
+    "papyrus": "POxy1",
+    "saying": "29",
+    "pred": 12,
+    "true": 5,
+    "hit": 2,
+    "hits": [
+     "λεγ",
+     "πτωχ"
+    ]
+   },
+   {
+    "papyrus": "POxy1",
+    "saying": "28",
+    "pred": 19,
+    "true": 18,
+    "hit": 7,
+    "hits": [
+     "διψ",
+     "ειμι",
+     "ευρισκ",
+     "κοσ",
+     "μεσ",
+     "τυφλ",
+     "ψυχ"
+    ]
+   },
+   {
+    "papyrus": "POxy1",
+    "saying": "27",
+    "pred": 6,
+    "true": 12,
+    "hit": 5,
+    "hits": [
+     "βασιλ",
+     "θεοσ",
+     "κοσ",
+     "λεγ",
+     "σαββατ"
+    ]
+   },
+   {
+    "papyrus": "POxy1",
+    "saying": "26",
+    "pred": 8,
+    "true": 10,
+    "hit": 4,
+    "hits": [
+     "αδελφ",
+     "βαλλ",
+     "λεγ",
+     "οφθαλ"
+    ]
+   },
+   {
+    "papyrus": "POxy655",
+    "saying": "39",
+    "pred": 10,
+    "true": 17,
+    "hit": 8,
+    "hits": [
+     "ακεραι",
+     "γνω",
+     "γραμ",
+     "κρυπτ",
+     "λαμβαν",
+     "λεγ",
+     "οφισ",
+     "φρον"
+    ]
+   },
+   {
+    "papyrus": "POxy655",
+    "saying": "38",
+    "pred": 5,
+    "true": 12,
+    "hit": 1,
+    "hits": [
+     "λεγ"
+    ]
+   },
+   {
+    "papyrus": "POxy655",
+    "saying": "37",
+    "pred": 15,
+    "true": 15,
+    "hit": 3,
+    "hits": [
+     "~αισχυν",
+     "λεγ",
+     "μαθ"
+    ]
+   },
+   {
+    "papyrus": "POxy655",
+    "saying": "36",
+    "pred": 4,
+    "true": 11,
+    "hit": 1,
+    "hits": [
+     "πρωι"
+    ]
+   },
+   {
+    "papyrus": "POxy655",
+    "saying": "24",
+    "pred": 12,
+    "true": 6,
+    "hit": 1,
+    "hits": [
+     "λεγ"
+    ]
+   }
+  ]
+ },
+ "G1": false,
+ "loan_fidelity": {
+  "content": {
+   "loans": 32,
+   "found": 16,
+   "share": 0.5
+  },
+  "all": {
+   "loans": 32,
+   "found": 16,
+   "share": 0.5
+  }
+ },
+ "G2": false,
+ "controls": {
+  "LXX Jonah": {
+   "OT lexicon": {
+    "verses": 48,
+    "top": [
+     [
+      "LXX Jonah",
+      8
+     ],
+     [
+      "LXX Leviticus",
+      5
+     ],
+     [
+      "LXX 1 Maccabees",
+      4
+     ],
+     [
+      "LXX Esther",
+      3
+     ],
+     [
+      "LXX Judith",
+      3
+     ]
+    ],
+    "holds": true
+   },
+   "NT lexicon": {
+    "verses": 48,
+    "top": [
+     [
+      "Luke",
+      5
+     ],
+     [
+      "LXX Jonah",
+      3
+     ],
+     [
+      "Matthew",
+      3
+     ],
+     [
+      "LXX Esther",
+      3
+     ],
+     [
+      "LXX Isaiah",
+      2
+     ]
+    ],
+    "holds": false
+   }
+  },
+  "LXX Ruth": {
+   "OT lexicon": {
+    "verses": 85,
+    "top": [
+     [
+      "LXX Ruth",
+      7
+     ],
+     [
+      "LXX Genesis",
+      4
+     ],
+     [
+      "LXX Numbers",
+      4
+     ],
+     [
+      "LXX Judges",
+      2
+     ],
+     [
+      "LXX Psalms",
+      2
+     ]
+    ],
+    "holds": true
+   },
+   "NT lexicon": {
+    "verses": 85,
+    "top": [
+     [
+      "LXX Ruth",
+      3
+     ],
+     [
+      "Matthew",
+      2
+     ],
+     [
+      "Mark",
+      1
+     ],
+     [
+      "Luke",
+      1
+     ]
+    ],
+    "holds": true
+   }
+  }
+ },
+ "B1": true,
+ "B2": false,
+ "coverage": {
+  "T2": 1223,
+  "T3": 136,
+  "T4-OT": 563,
+  "T4-NT": 42,
+  "unresolved": 167
+ },
+ "T2_pairs": 117
+}

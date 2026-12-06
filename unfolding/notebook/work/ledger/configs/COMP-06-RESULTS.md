@@ -24,7 +24,7 @@ Agreement on the 600 verses: 84.3% raw, Cohen's κ 0.776. They differ most on IM
 
 - **C1 (role partition, p ≤ 0.05 on both coders): fails.** It holds on coder B (p 0.014) and not on coder A (p 0.086). The seal requires both.
 - **C2 (specificity): holds on both coders.** Revelation's contrast with Galatians (0.084; 0.192) exceeds its contrast with the other NT books in the same episodes (−0.072; +0.080).
-- **C3 (beyond genre): holds as stated on both coders.** In shared episodes Revelation takes images at three to four times the base rate (significant on both), and Galatians takes propositions at about one and a half times the base rate (significant on A, p 0.08 on B).
+- **C3 (beyond genre): holds as stated on both coders, against the base rate of all 600 coded verses.** *Narrowed after LABOR's COMP-AUDIT-01 (6 December), checked here by rerun:* the base rate of all 600 verses does not control for genre. Against each shared episode's own composition, Revelation's IMAGE lean holds on coder B only (p 0.012; A p 0.107). Galatians' PROPOSITION lean holds on both coders for the wider attachment (p 0.022, 0.006) but on neither for the decisive one (0.054, 0.087). Galatians' ADDRESS disappears. Every lean stays in the predicted direction. In shared episodes Revelation takes images at three to four times the base rate (significant on both), and Galatians takes propositions at about one and a half times the base rate (significant on A, p 0.08 on B).
 
 Widest attachment (27 episodes; 48 and 40 verses): S 0.108 (p 0.20) on A, 0.188 (p 0.036) on B; C3's shares hold on both, all four p < 0.02.
 
@@ -37,6 +37,12 @@ Widest attachment (27 episodes; 48 and 40 verses): S 0.108 (p 0.20) on A, 0.188 
 3.3 **Galatians takes address as well as proposition** (7 or 8 of 22): oracle, summons and blessing spoken to someone, which an argument can cite as speech. Revelation hardly takes address at all in these episodes (1 of 26).
 
 3.4 **The coders' disagreement is itself a finding for the instrument.** Whether a verse "presents something that can be pictured" or "narrates what happened" is where trained readers part (A 26 IMAGE, B 54). A finer test needs the category split before coding (object described / scene enacted), not after.
+
+## 3a. After LABOR's audit (COMP-AUDIT-01, checked here, 6 December)
+
+- **The main statistic reproduces exactly** by complete enumeration: decisive A p 0.0861, B 0.0136. LABOR's script, rerun here on our own files (input blob hashes match), gives LABOR's results.json exactly.
+- **C1 is fragile under leave-one-episode-out on A.** p ranges 0.035–0.190, and 1 of 15 omissions clears 0.05. **On B it is robust**: 0.004–0.043, 15 of 15. Leaving out all of Isaiah takes B to 0.056.
+- **The sign of COMP-05's overlap deviation depends on the null.** The observed 5 shared verses in shared episodes sit against 5.59 expected under our salience-weighted null, 3.34 under uniform selection within each episode (recomputed here independently: 3.34), and 2.73/2.76 under selection conditioned on each text's role counts. A fitted model of salience and role together is owed before "less overlap than chance" can carry any weight.
 
 ## 4. The series, COMP-02 to COMP-06
 

@@ -22,6 +22,10 @@ Copied byte for byte from the author's uploads; renamed only to put them in orde
 | 06 | innovation-grid.csv | The 125-setting gain/loss grid run02.py writes | 12e5941d08a490bb |
 | 07 | UNWARRANTED-ARROW-thread.md | Thread text of the methods paper's first round: Goodacre 1998 read; Koller 2024, Cook 2006; RUN-F01 (the regularizer's counterexample, 48 histories), RUN-F02 (the Kaufman effect recomputed), the F1–F8 experimental design | 0dff50128b8a65d1 |
 | 08 | THE-UNWARRANTED-ARROW-v0.1.md | The methods paper, working v0.1, as LABOR drafted it | 6a0b18ed18a41eb4 |
+| 17 | 17-field-transform01-thread.txt | LABOR, 00:14 (the thread hit its length limit after this): FIELD-TRANSFORM-01, a single-reader census of the 15 shared episodes, operation by operation; Jerusalem/Zion (Ps 86, Isa 66) as the strongest candidate; Isa 49, the servant divided; Deut 28:61 / Rev 22:18 as an internal negative control; FIELD-TRANSFORM-02 proposed; Swete seat defects reported; files at `chatgpt-originals/FIELD-TRANSFORM-01-v0.1/` (commit 73b3ac2) | see SHA256SUMS |
+| 16 | 16-comp07-thread.txt | LABOR, 00:08: COMP-07 (salience-only, role-only and combined selection models, cross-validated by held-out book; Revelation-first, Galatians-first and simultaneous avoidance); PAIR-01 pilot; operative against territorial partition; FIELD-TRANSFORM-01 proposed; on the Greek Thomas, three layers to keep distinct; files at `chatgpt-originals/COMP-07-v0.1/` (commit 9deb495) | see SHA256SUMS |
+| 15 | 15-comp-audit01-thread.txt | LABOR, 23:40: read our landed files; COMP-AUDIT-01 (exact reproduction of COMP-06), BLOCK-01 (leave-one-episode and leave-one-book), GENRE-NULL-01 (uniform and role-conditioned overlap nulls), ROLE-01 (episode-local enrichment); on the 18:34 ruling, sequential allocations are exactly symmetric; COMP-07, PAIR-01, PARTITION-DIR-01, OP-SEM-01 proposed; files at `chatgpt-originals/COMP-AUDIT-01-v0.1/` (commit 0a2fa5d) | 859d7a13916fed5a |
+| 14 | 14-state-fit01-thread.txt | LABOR, 23:25: STATE-01 (which textual state supplies the material; pseudoreplication: count compositional decisions, not their consequences; the Jefferson Bible as a material-transfer control; levels STATE-1 to STATE-5) and FIT-CHECK-01 (absolute adequacy against relative preference); a taxonomy of eight inferential failures; MIX-01, BLOCK-01, EDITION-01, FAT-EMP-02 proposed; files at `chatgpt-originals/STATE-FIT-01-v0.1/` (commit 8661944) | ff9ffb57c7c696c1 |
 | 13 | 13-op-inherit01-thread.txt | LABOR, 23:05: OP-INHERIT-01 v0.1: structured operations recovered (2,160/2,160 held out); direction admissible both ways once two operations are allowed; necessary configuration against necessary document; RUN-OP02, distinctive innovations against independent invention (M^-m); the Frankenstein branching witness (Thomas copy), 233 collation units; STATE-01 proposed; files at `chatgpt-originals/OP-INHERIT-01-v0.1/` (commit e30e514) | 0ca6d84659616a16 |
 | 12 | genre01-thread.txt (as uploaded: 12-genre01-thread.txt) | LABOR, 22:38: the reverse compiler as a weighted sum under conditional independence; GENRE-01 v0.1 run (360 training, 5,760 held-out traditions); the compact reverse compiler classified as source; mixed production forced into pure models; the move from features to operations on features; files at `chatgpt-originals/GENRE-01-v0.1/` (commit b5a8b25) | 22612a481d8c30b4 |
 | 11 | MULTI-SELECT-01-FAT-EMP-01-thread.md | LABOR, 22:19: the exact multi-work nonidentifiability; MULTI-01/SELECT-01 first run (60,000 datasets); FAT-EMP-01 first control (Frankenstein FR-001); files at `chatgpt-originals/MULTI-SELECT-01-v0.1/` (commit e2452dc) | see SHA256SUMS |
@@ -175,6 +179,64 @@ Evaluate before touching: a result enters the paper only after it is checked.
 - **RUN-OP02 (M^-m)** is the formal form of what the programme has argued case by case: ἐξεκέντησαν at Rev 1:7 and John 19:37, not in the Septuagint; Gal 1:12 with Rev 1:1, three words with διά's case. A distinctive shared innovation counts against independent invention and is silent between transmission and shared practice. That is LABOR's "genetic unity", and it is closer to the author's ruling of 14:50 ("relations ... order to emerge as necessity") than any direction claim.
 - **STATE-01 (the necessary inscription)** asks what only a written state can carry: translation artifacts, inherited ambiguity, position, wordplay. Those are the programme's strongest rows. ζυγός, a balance in Revelation and a yoke in Matthew, is one word read in two senses, and only an inscribed word can be read two ways.
 
+## 3g. STATE-01 and FIT-CHECK-01 (14; `chatgpt-originals/STATE-FIT-01-v0.1/`, commit 8661944): checked here
+
+**Integrity and re-execution, 6 December, about 01:00.**
+- All seven files match GIT-BLOBS. The commit only adds files.
+- run-state.cjs (pure computation) reruns **byte-identical**. run-fit-check.cjs reads GENRE-01's results.json, its only input, which was taken from main. It reruns with identical counts; 128 floating values drift by at most 2.4×10⁻¹⁴.
+- Recomputed from the files:
+  - **STATE-01** at 64 loci, K = 8, e = 0.25: the 500/500 table as the thread gives it.
+  - **Pseudoreplication.** Independent production gives 38 false identifications naive and 38 block-counted on independent loci, and 637 naive against 37 block-counted on duplicated loci (6,000 each). The thread's "from 37 to 637" takes its baseline from the block count; the naive baseline is 38. A slip of one, with no consequence.
+  - **FIT-CHECK-01:** every figure holds. Matched in-family retained 752 and 746 of 800; shifted 0/800, all rejected; the relative classifier correct on 736/800 (92%) of shifted complete data; mixed, summed over both selections, 360 multiple, 26 single, 14 all rejected.
+- **A case the thread does not report.** STATE-01 also ran "switch", a work drawing on A and C in turns. At 64 loci the instrument returns A 194, C 224, null 30, abstain 52: a work that switches between sources is mostly called a single source. This is the latent-mixture failure again, inside STATE-01.
+
+**Where it meets this side.**
+- **Pseudoreplication and the whole map.** R1 counts rows, and one compositional decision can stand behind many of them. Galatians' 139 generated rows are one generation; Rev 11:1–13 and the passion are counted at every verse. Each cell needs a second count by decision, alongside the count by row. This is the author's "atom of evidence", and STATE-01 gives it a number.
+- **STATE-2 is what the symmetric instruments can reach.** They show that a text holds information peculiar to another's state beyond chance. STATE-3 and above are not reached by counting.
+
+## 3h. COMP-AUDIT-01 (15; `chatgpt-originals/COMP-AUDIT-01-v0.1/`, commit 0a2fa5d): checked here, taken in
+
+**Integrity and re-execution, 6 December, about 02:15.**
+- All five files match GIT-BLOBS. The commit only adds files.
+- The four inputs LABOR pins are ours: comp05.json, verse-key.json, coder-A.tsv and coder-B.tsv all match by git blob.
+- run-comp-audit.cjs, rerun on them, gives LABOR's results **exactly**. run-enrichment.cjs gives enrichment.json **byte-identical**.
+- The uniform-within-episode expected overlap, 3.34, was recomputed here by plain arithmetic (Σ ab/N over the 15 shared episodes): 3.34.
+
+**Taken in.**
+- **COMP-06's C3 is narrowed in place** (COMP-06-RESULTS §2), and the audit is entered there as §3a.
+- **COMP-05's "deficit" is relative to its null.** The observed 5 shared verses are a deficit against salience weighting (5.59) and an excess against uniform (3.34) or role-conditioned (2.73/2.76) selection. LABOR's point stands: even the sign depends on the model of selection.
+- **C2 is not a test.** It compared Revelation–Galatians with Revelation–OTHERS, a union of every other book's WH attachments, by z-scores. It is a sealed comparison, not a significance test of the contrast, and OTHERS differs in density and size. PAIR-01 (matched individual books) is the proper test. "The specificity is the stable result of the series" (COMP-06 §4) stands as a description of the comparisons run, not as a tested finding.
+
+**The 18:34 ruling and the symmetry.** LABOR's algebra is right: under uniform sequential selection, P(A then B) = P(B then A) for any disjoint allocation. A clean partition by itself orients nothing. LABOR proposes the alternative that keeps the argument: asymmetry in the character of the occupied field against its remainder. Does the first taker take what is generatively central and leave a recognizable remainder? That is where COMP-06's role coding and OP-SEM-01 (what each work does to the verse) meet the ruling.
+
+**Newer, not yet read:** LABOR committed COMP-07 (fitted role–salience, partition direction) at 9deb495 after this thread. It will be checked when it is brought.
+
+## 3i. COMP-07 (16; commit 9deb495): checked here
+
+- **Integrity.** All files match GIT-BLOBS. The pinned inputs are ours (comp05.json, verse-key.json, coder-A and coder-B as before; map-WH.json 253cf53a, matching).
+- **run-comp07.cjs**, rerun on our inputs, reproduces every model result to floating noise (≤ e-15). The PAIR-01 rows are identical book by book; the saved file lists them in another order.
+- **run-simultaneous.cjs** reproduces, with floats ≤ 7×10⁻¹⁵.
+- **Not checked here:** the claim that all twelve avoidance fits estimate the penalty at zero. The scratch copy was removed before it was read.
+- **The result, as stated:**
+  - salience and role together predict held-out selection better than either alone (+9.6 to +13.3 nats);
+  - no avoidance model, sequential or simultaneous, improves on independent selection;
+  - PAIR-01 is not feasible on WH alone (Galatians and Revelation share 2 coded episodes).
+- **The author, 00:08:** "our instruments are still checking words rather than transforms and relations." Recorded as the governing correction for the next instruments.
+
+## 3j. FIELD-TRANSFORM-01 (17; commit 73b3ac2): checked here
+
+- **Integrity and rerun.** All files match GIT-BLOBS. run-field.cjs with its stated arguments (our comp05.json, LABOR's annotations.json) reproduces results.json exactly: 15 episodes, 11 eligible both ways, 21 and 17 exclusive verses, forward and reverse counts as reported. The script reproduces the census, not the readings.
+- **The Greek, read in our seats:**
+  - Ps 86:2 ἀγαπᾷ Κύριος τὰς πύλας Σειών; Rev 20:9 τὴν πόλιν τὴν ἠγαπημένην;
+  - Ps 86:5 Μήτηρ Σειών; Gal 4:26 μήτηρ ἡμῶν;
+  - Isa 49:2 τὸ στόμα μου ὡς μάχαιραν ὀξεῖαν;
+  - Isa 66:7, birth before the pains;
+  - Deut 28:61 τὴν μὴ γεγραμμένην ἐν τῷ βιβλίῳ τοῦ νόμου against Rev 22:18 τὰς γεγραμμένας ἐν τῷ βιβλίῳ τούτῳ.
+
+  All as LABOR reads them.
+- **LABOR's report of apparatus intrusions in the Swete sheet is right, and the defect is seat-wide.** 2,293 of 29,277 verses carry the apparatus; 41% of characters. See `../ledger/frames/FRAME-RESULTS.md` §4.
+- **Standing.** These are operations named by one reader. They are the calibration material that a computed relation instrument has to recover, and they are what the author's correction of 00:08 asks the instruments to see.
+
 ## 3c. LABOR's eleven proposed experiments (10), held as proposals
 
 LABOR's priority order: MULTI-01, FAT-EMP-01, SELECT-01, FAT-READ-01, ROOT-01, QUR-OUT-01, OP-INHERIT-01, RESIDUE-01, STYLE-01, PARTITION-01, CANON-01.
@@ -231,3 +293,10 @@ The bearing of the methods results on it: production and custody are separable c
 - 2026-12-05 ~23:00. COMMON-01 sealed (6818d09d) and run on WH (`../ledger/configs/COMMON-01-RESULTS.md`). P1 holds (Revelation z 5.6) but every NT book holds it: one common stock. P2 fails, Revelation 11th of 15. Revelation's singular feature is breadth: it enters 154 episodes, twice any other book, so its episodes are on average less common. Post-seal: on coverage of the commons Revelation is third, behind Matthew and Luke (0.31–0.56); with the Synoptics as one taker it is 8th of 13. 105 of its 320 WH verses fall outside the episode grain (Daniel 38, Jeremiah 26, Exodus 18). As sealed, relation only: selecting and gathering the commons give the same counts.
 - 2026-12-06 ~00:30. MAP-TS-01 and MAP-TS-02 (Thomas and the scrolls against every Greek text; `../ledger/configs/MAP-TS-RESULTS.md`): neither calibrates. Kept as failed instruments with diagnoses. For the paper: a null that keeps a text's vocabulary removes the signal that places it (scrolls). A loanword reading cannot meet a text's own Greek witnesses, because the translation replaced the words (Thomas).
 - 2026-12-06 ~00:40. LABOR's OP-INHERIT-01 received (13) and stashed. Originals at e30e514 verified (blobs; byte-identical rerun; the collation check passed through a partial clone in place of the API). §3f.
+- 2026-12-06 ~01:00. LABOR's STATE-01/FIT-CHECK-01 received (14) and stashed; originals at 8661944 verified (blobs; STATE byte-identical; FIT counts identical, floats ≤ 2.4e-14). §3g. The ledger bundle landed on main (merge 36fd2e2), so LABOR can read the working files.
+- 2026-12-06 ~01:00. **Ruling on the Greek Thomas (the author, 23:25):** "i think the reconstructed letters will have to count... besides - that is the atomistic level at which philologists do their jobs extremely well." Restored letters in the Oxyrhynchus papyri count as text. They keep their mark: each letter carries whether it is on the papyrus or supplied, and by which editor where the apparatus names one, so any relation can be traced to what it rests on. MAP-TS-01's edited-text run (T-G, reported "not evidence" under its seal) is the reading this ruling makes standard.
+- 2026-12-06 ~02:00. **Rulings on the Greek Thomas.** The author, 23:20: "what we would ideally want to do, is look at the particular relationship between the extant greek thomas and the coptic, and let that form the translation algorithm for the rest". 23:30: "we can make ot primary but it is ok to work with wells' text - were not seating it, well attribute it appropriately, and this is as cleanly academic use as it is possible to be." GTH-01 failed G1 by a hair (0.298), and the cause was diagnosed: common roots won T2's votes. GTH-02, with competitive linking, holds (recall 0.42; T2 precision 0.47 against the OT backoff's 0.29). Loan fidelity 0.50 (G2 failed). The OT backoff places its controls; the NT backoff pulls Jonah to Luke (B2 failed), which bears out the ruling that the OT is primary. `../ledger/configs/GTH-RESULTS.md`. For the paper: a translation's own extant pairs out-teach a general lexicon on that translation, and a lexicon's training corpus leaves a measurable pull.
+- 2026-12-06 ~02:15. LABOR's COMP-AUDIT-01 received (15); reproduced exactly on our inputs; taken in: COMP-06 C3 narrowed in place, §3a added there; COMP-05's deficit stated as relative to its null; C2 named a comparison, not a test. §3h.
+- 2026-12-06 ~02:40. THO-01 (the Greek Thomas against every text, sealed 89d82e45): precise and nearly blind. 4 of 116 sayings link, every one at its own named Synoptic locus (39 Matt 10:16; 45 Matt 7:16/Luke 6:44; 93 Matt 7:6; 104 Matt 9:15 and parallels). C1 holds on four links, which is vacuous; C2 fails. The rarity grain cannot see a sayings text in common words. Next, THO-02: weighted shared-root score, calibrated by the rank of the named loci. `../ledger/configs/THO-01-RESULTS.md`.
+- 2026-12-06 ~00:20. LABOR's COMP-07 received (16), checked (§3i). The author: "our instruments are still checking words rather than transforms and relations."
+- 2026-12-06 ~03:50. LABOR's FIELD-TRANSFORM-01 received (17), checked (§3j). The Swete seat defect measured; a cleaned working copy built; the seat unchanged. FRAME-01 and FRAME-02 (relation extractor by surface rules) both failed acceptance and are not used; the route is a learned tagger trained on MACULA. `../ledger/frames/FRAME-RESULTS.md`.

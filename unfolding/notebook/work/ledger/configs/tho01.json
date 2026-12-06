@@ -1,0 +1,816 @@
+{
+ "D": {
+  "units": 116,
+  "rare_tokens": 278,
+  "linked_sayings": 4,
+  "C1": {
+   "obs": 0.052,
+   "hits": 4,
+   "of": 77,
+   "null": 0.0,
+   "p": 0.0,
+   "holds": true
+  },
+  "C2": {
+   "S": "4/77",
+   "other": "0/39",
+   "p": 0.189,
+   "holds": false
+  },
+  "pairs": [
+   {
+    "X": "Matthew",
+    "corpus": "NT",
+    "obs": 4,
+    "exp": 0.01,
+    "excess": 4.0,
+    "x_units": 4
+   },
+   {
+    "X": "Luke",
+    "corpus": "NT",
+    "obs": 2,
+    "exp": 0.01,
+    "excess": 2.0,
+    "x_units": 2
+   },
+   {
+    "X": "Mark",
+    "corpus": "NT",
+    "obs": 1,
+    "exp": 0,
+    "excess": 1,
+    "x_units": 1
+   },
+   {
+    "X": "Philo Quod omnis probus liber sit",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "x_units": 0
+   },
+   {
+    "X": "Philo De congressu eruditionis gratia",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "x_units": 0
+   },
+   {
+    "X": "Acts",
+    "corpus": "NT",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "x_units": 0
+   },
+   {
+    "X": "LXX Haggai",
+    "corpus": "LXX",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "x_units": 0
+   },
+   {
+    "X": "LXX Daniel",
+    "corpus": "LXX",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "x_units": 0
+   },
+   {
+    "X": "Philo De agricultura",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "x_units": 0
+   },
+   {
+    "X": "LXX Numbers",
+    "corpus": "LXX",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "x_units": 0
+   },
+   {
+    "X": "LXX Leviticus",
+    "corpus": "LXX",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "x_units": 0
+   },
+   {
+    "X": "LXX Job",
+    "corpus": "LXX",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "x_units": 0
+   },
+   {
+    "X": "Philo De decalogo",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "x_units": 0
+   },
+   {
+    "X": "LXX Obadiah",
+    "corpus": "LXX",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "x_units": 0
+   },
+   {
+    "X": "Philo Legum allegoriarum",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "x_units": 0
+   },
+   {
+    "X": "Philo De opificio mundi",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "x_units": 0
+   },
+   {
+    "X": "Philo De sacrificiis Abelis et Caini",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "x_units": 0
+   },
+   {
+    "X": "Philo De vita contemplativa",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "x_units": 0
+   },
+   {
+    "X": "Philo De mutatione nominum",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "x_units": 0
+   },
+   {
+    "X": "LXX Psalms",
+    "corpus": "LXX",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "x_units": 0
+   },
+   {
+    "X": "Revelation",
+    "corpus": "NT",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "x_units": 0
+   },
+   {
+    "X": "Philo De vita Mosis",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "x_units": 0
+   },
+   {
+    "X": "Philo De Abrahamo",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "x_units": 0
+   },
+   {
+    "X": "Philo Legatio ad Gaium",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "x_units": 0
+   },
+   {
+    "X": "LXX 3 Kingdoms",
+    "corpus": "LXX",
+    "obs": 0,
+    "exp": 0.02,
+    "excess": -0.02,
+    "x_units": 0
+   },
+   {
+    "X": "LXX Jeremiah",
+    "corpus": "LXX",
+    "obs": 0,
+    "exp": 0.02,
+    "excess": -0.02,
+    "x_units": 0
+   },
+   {
+    "X": "LXX Judges",
+    "corpus": "LXX",
+    "obs": 0,
+    "exp": 0.02,
+    "excess": -0.02,
+    "x_units": 0
+   },
+   {
+    "X": "Josephus Antiquities",
+    "corpus": "Josephus",
+    "obs": 0,
+    "exp": 0.03,
+    "excess": -0.03,
+    "x_units": 0
+   },
+   {
+    "X": "Philo De virtutibus",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.04,
+    "excess": -0.04,
+    "x_units": 0
+   },
+   {
+    "X": "Philo De specialibus legibus",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.04,
+    "excess": -0.04,
+    "x_units": 0
+   },
+   {
+    "X": "LXX Ezekiel",
+    "corpus": "LXX",
+    "obs": 0,
+    "exp": 0.05,
+    "excess": -0.05,
+    "x_units": 0
+   },
+   {
+    "X": "LXX Isaiah",
+    "corpus": "LXX",
+    "obs": 0,
+    "exp": 0.07,
+    "excess": -0.07,
+    "x_units": 0
+   }
+  ],
+  "best_links": {
+   "0": [],
+   "1": [],
+   "2": [],
+   "3": [],
+   "4": [],
+   "5": [],
+   "6": [],
+   "7": [],
+   "8": [],
+   "9": [],
+   "10": [],
+   "11": [],
+   "12": [],
+   "13": [],
+   "14": [],
+   "15": [],
+   "16": [],
+   "17": [],
+   "18": [],
+   "19": [],
+   "20": [],
+   "21": [],
+   "22": [],
+   "23": [],
+   "24": [],
+   "25": [],
+   "26": [],
+   "27": [],
+   "28": [],
+   "29": [],
+   "30": [],
+   "31": [],
+   "32": [],
+   "33": [],
+   "34": [],
+   "35": [],
+   "36": [],
+   "37": [],
+   "38": [],
+   "39": [
+    [
+     "Matthew",
+     "10:16",
+     3
+    ]
+   ],
+   "40": [],
+   "41": [],
+   "42": [],
+   "43": [],
+   "44": [],
+   "45": [
+    [
+     "Matthew",
+     "7:16",
+     3
+    ],
+    [
+     "Luke",
+     "6:44",
+     3
+    ]
+   ],
+   "46": [],
+   "47": [],
+   "48": [],
+   "49": [],
+   "50": [],
+   "51": [],
+   "52": [],
+   "53": [],
+   "54": [],
+   "55": [],
+   "56": [],
+   "57": [],
+   "58": [],
+   "59": [],
+   "60": [],
+   "61": [],
+   "62": [],
+   "63": [],
+   "64": [],
+   "65": [],
+   "66": [],
+   "67": [],
+   "68": [],
+   "69": [],
+   "70": [],
+   "71": [],
+   "72": [],
+   "73": [],
+   "74": [],
+   "75": [],
+   "76": [],
+   "77": [],
+   "78": [],
+   "79": [],
+   "80": [],
+   "81": [],
+   "82": [],
+   "83": [],
+   "84": [],
+   "85": [],
+   "86": [],
+   "87": [],
+   "88": [],
+   "89": [],
+   "90": [],
+   "91": [],
+   "92": [],
+   "93": [
+    [
+     "Matthew",
+     "7:6",
+     3
+    ]
+   ],
+   "94": [],
+   "95": [],
+   "96": [],
+   "97": [],
+   "98": [],
+   "99": [],
+   "100": [],
+   "101": [],
+   "102": [],
+   "103": [],
+   "104": [
+    [
+     "Matthew",
+     "9:15",
+     3
+    ],
+    [
+     "Mark",
+     "2:19",
+     3
+    ],
+    [
+     "Luke",
+     "5:34",
+     3
+    ]
+   ],
+   "105": [],
+   "106": [],
+   "107": [],
+   "108": [],
+   "109": [],
+   "110": [],
+   "111": [],
+   "112": [],
+   "113": [],
+   "114": [],
+   "subtitle": []
+  }
+ },
+ "N": {
+  "units": 116,
+  "rare_tokens": 267,
+  "linked_sayings": 3,
+  "C1": {
+   "obs": 0.039,
+   "hits": 3,
+   "of": 77,
+   "null": 0.0,
+   "p": 0.0,
+   "holds": true
+  },
+  "C2": {
+   "S": "3/77",
+   "other": "0/39",
+   "p": 0.2886,
+   "holds": false
+  },
+  "pairs": [
+   {
+    "X": "Matthew",
+    "corpus": "NT",
+    "obs": 3,
+    "exp": 0.03,
+    "excess": 2.98,
+    "x_units": 3
+   },
+   {
+    "X": "Luke",
+    "corpus": "NT",
+    "obs": 2,
+    "exp": 0.03,
+    "excess": 1.98,
+    "x_units": 2
+   },
+   {
+    "X": "Mark",
+    "corpus": "NT",
+    "obs": 1,
+    "exp": 0.01,
+    "excess": 0.99,
+    "x_units": 1
+   },
+   {
+    "X": "Philo Quod omnis probus liber sit",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "x_units": 0
+   },
+   {
+    "X": "LXX Sirach",
+    "corpus": "LXX",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "x_units": 0
+   },
+   {
+    "X": "Philo De sacrificiis Abelis et Caini",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "x_units": 0
+   },
+   {
+    "X": "Josephus Antiquities",
+    "corpus": "Josephus",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "x_units": 0
+   },
+   {
+    "X": "Philo De congressu eruditionis gratia",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "x_units": 0
+   },
+   {
+    "X": "Philo De virtutibus",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "x_units": 0
+   },
+   {
+    "X": "Philo Quis rerum divinarum heres sit",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "x_units": 0
+   },
+   {
+    "X": "Philo De mutatione nominum",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "x_units": 0
+   },
+   {
+    "X": "LXX Genesis",
+    "corpus": "LXX",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "x_units": 0
+   },
+   {
+    "X": "Revelation",
+    "corpus": "NT",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "x_units": 0
+   },
+   {
+    "X": "LXX Judges",
+    "corpus": "LXX",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "x_units": 0
+   },
+   {
+    "X": "LXX Leviticus",
+    "corpus": "LXX",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "x_units": 0
+   },
+   {
+    "X": "Philo De vita Mosis",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "x_units": 0
+   },
+   {
+    "X": "Philo De somniis",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "x_units": 0
+   },
+   {
+    "X": "Philo Legum allegoriarum",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "x_units": 0
+   },
+   {
+    "X": "LXX Jeremiah",
+    "corpus": "LXX",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "x_units": 0
+   },
+   {
+    "X": "Philo Legatio ad Gaium",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "x_units": 0
+   },
+   {
+    "X": "LXX 4 Kingdoms",
+    "corpus": "LXX",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "x_units": 0
+   },
+   {
+    "X": "Philo De vita contemplativa",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.02,
+    "excess": -0.02,
+    "x_units": 0
+   },
+   {
+    "X": "LXX 3 Kingdoms",
+    "corpus": "LXX",
+    "obs": 0,
+    "exp": 0.03,
+    "excess": -0.03,
+    "x_units": 0
+   },
+   {
+    "X": "Philo De specialibus legibus",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.03,
+    "excess": -0.03,
+    "x_units": 0
+   },
+   {
+    "X": "LXX Ezekiel",
+    "corpus": "LXX",
+    "obs": 0,
+    "exp": 0.04,
+    "excess": -0.04,
+    "x_units": 0
+   },
+   {
+    "X": "LXX Isaiah",
+    "corpus": "LXX",
+    "obs": 0,
+    "exp": 0.09,
+    "excess": -0.09,
+    "x_units": 0
+   }
+  ],
+  "best_links": {
+   "0": [],
+   "1": [],
+   "2": [],
+   "3": [],
+   "4": [],
+   "5": [],
+   "6": [],
+   "7": [],
+   "8": [],
+   "9": [],
+   "10": [],
+   "11": [],
+   "12": [],
+   "13": [],
+   "14": [],
+   "15": [],
+   "16": [],
+   "17": [],
+   "18": [],
+   "19": [],
+   "20": [],
+   "21": [],
+   "22": [],
+   "23": [],
+   "24": [],
+   "25": [],
+   "26": [],
+   "27": [],
+   "28": [],
+   "29": [],
+   "30": [],
+   "31": [],
+   "32": [],
+   "33": [],
+   "34": [],
+   "35": [],
+   "36": [],
+   "37": [],
+   "38": [],
+   "39": [
+    [
+     "Matthew",
+     "10:16",
+     3
+    ]
+   ],
+   "40": [],
+   "41": [],
+   "42": [],
+   "43": [],
+   "44": [],
+   "45": [
+    [
+     "Matthew",
+     "7:16",
+     3
+    ],
+    [
+     "Luke",
+     "6:44",
+     3
+    ]
+   ],
+   "46": [],
+   "47": [],
+   "48": [],
+   "49": [],
+   "50": [],
+   "51": [],
+   "52": [],
+   "53": [],
+   "54": [],
+   "55": [],
+   "56": [],
+   "57": [],
+   "58": [],
+   "59": [],
+   "60": [],
+   "61": [],
+   "62": [],
+   "63": [],
+   "64": [],
+   "65": [],
+   "66": [],
+   "67": [],
+   "68": [],
+   "69": [],
+   "70": [],
+   "71": [],
+   "72": [],
+   "73": [],
+   "74": [],
+   "75": [],
+   "76": [],
+   "77": [],
+   "78": [],
+   "79": [],
+   "80": [],
+   "81": [],
+   "82": [],
+   "83": [],
+   "84": [],
+   "85": [],
+   "86": [],
+   "87": [],
+   "88": [],
+   "89": [],
+   "90": [],
+   "91": [],
+   "92": [],
+   "93": [],
+   "94": [],
+   "95": [],
+   "96": [],
+   "97": [],
+   "98": [],
+   "99": [],
+   "100": [],
+   "101": [],
+   "102": [],
+   "103": [],
+   "104": [
+    [
+     "Matthew",
+     "9:15",
+     3
+    ],
+    [
+     "Mark",
+     "2:19",
+     3
+    ],
+    [
+     "Luke",
+     "5:34",
+     3
+    ]
+   ],
+   "105": [],
+   "106": [],
+   "107": [],
+   "108": [],
+   "109": [],
+   "110": [],
+   "111": [],
+   "112": [],
+   "113": [],
+   "114": [],
+   "subtitle": []
+  }
+ }
+}

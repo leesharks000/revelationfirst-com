@@ -1,0 +1,250 @@
+# **STATE-01 — The Necessary Inscription**
+
+The first run is complete: 84,000 synthetic textual-state comparisons.
+
+The question is narrower than whether two texts share distinctive material. It is whether a later literary operation preserves information peculiar to one textual state, rather than merely information available in the ancestral tradition.
+
+## **1. Can we identify which textual state supplies the material?**
+
+I constructed three competing states, \\(S\\), \\(A\\) and \\(C\\), each containing distinct local readings. A fourth work, \\(B\\), transforms those readings, preserving only some of their information.
+
+The instrument receives the surviving states but not their production histories. It must distinguish:
+
+- Direct use of A or C.
+- Reactivation of the ancestor S.
+- Independent composition.
+- A shared compositional plan.
+- Reversed production, with B made first.
+- Switching between textual states.
+
+The transformations are deliberately lossy. B does not simply reproduce the readings; it maps them into a smaller set of possible semantic outputs.
+
+At 64 independent loci, with eight possible output states and a 25% probability of random replacement, the results are striking.
+
+| Actual production                      | Instrument's finding | Cases   |
+| -------------------------------------- | -------------------- | ------- |
+| Direct use of A                        | A                    | 500/500 |
+| Direct use of C                        | C                    | 500/500 |
+| Reactivation of S                      | S                    | 500/500 |
+| Independent production                 | No supported state   | 500/500 |
+| Shared plan producing A and B          | A                    | 500/500 |
+| B made first; A generated subsequently | A                    | 500/500 |
+
+The instrument recovers **the state carrying the relevant information** extraordinarily well under these constructed conditions.
+
+But it cannot distinguish the direction of its transmission from shared production or an observationally equivalent reverse process.
+
+That is a useful separation. State identification is a genuine achievement, even when orientation remains unresolved.
+
+## **2. The danger of counting one act of composition several times**
+
+This is particularly relevant to the relations mapping.
+
+Suppose one unusual compositional decision produces four separate observable correspondences. If we count those four correspondences as independent innovations, we inflate the evidence.
+
+I explicitly tested this by generating groups of four observations carrying exactly the same underlying information.
+
+### **False identification of a textual source under independent production**
+
+6,000 simulations per sampling arrangement; pooled across the tested alphabet sizes, noise rates and passage counts.
+
+**Independent loci**
+
+Naive count
+
+0.63%
+
+Block count
+
+0.63%
+
+**Repeated observations, four per underlying decision**
+
+Naive count
+
+10.62%
+
+Block count
+
+0.62%
+
+In the duplicated-information condition, naive counting increased false source identification from 37 to 637 cases.
+
+Counting the independently generated decisions instead of their manifestations largely removes that inflation.
+
+This gives us a concrete design requirement for the eventual statistical analysis:
+
+**The atom of evidence is not necessarily the verse, the phrase, or even the relation. It may be the act of composition that produces several relations.**
+
+We should preserve both the full relational inventory and a separate grouping of potentially dependent observations. The latter will allow us to investigate how much evidence survives when we count compositional decisions rather than their numerous textual consequences.
+
+## **3. A positive control for material dependence**
+
+The Jefferson Bible provides an unusually strong external control for STATE-01.
+
+Jefferson's production process is independently documented, and the resulting object physically incorporates fragments of its sources. Two of the source volumes survive.
+
+The Smithsonian's conservation documentation identifies the editions used:
+
+| Language        | Source edition                                       |
+| --------------- | ---------------------------------------------------- |
+| Greek and Latin | Wingrave's 1794 edition of Leusden's Greek Testament |
+| English         | Jacob Johnson's 1804 King James New Testament        |
+| French          | Ostervald's 1802 New Testament                       |
+
+[image](https://www.google.com/s2/favicons?domain=https://www.smithsonianmag.com\&sz=32)
+
+Smithsonian Books Smithsonian Magazine+2
+
+Here, the dependency is not established merely through agreement between textual contents. It is established through material transfer.
+
+That suggests a hierarchy of evidential claims:
+
+| Level   | What has been established                                                                         |
+| ------- | ------------------------------------------------------------------------------------------------- |
+| STATE-1 | A work is compatible with another work's readings.                                                |
+| STATE-2 | A work contains otherwise unpredictable information characteristic of a particular textual state. |
+| STATE-3 | Its production required access to that information.                                               |
+| STATE-4 | Its production required access to a particular material inscription.                              |
+| STATE-5 | Independent evidence establishes the sequence of material operations.                             |
+
+The higher levels are not automatic consequences of accumulating observations at the lower levels.
+
+The Jefferson Bible gives us an independently documented example at the highest level. I have verified the relevant museum documentation, although a systematic forensic comparison of the surviving source volumes and the resulting object remains to be undertaken.
+
+# **FIT-CHECK-01 — Can an instrument recognize that none of its explanations works?**
+
+This is the second completed experiment, addressing the failure of the earlier GENRE-01 classifier to recognize mixed production.
+
+Instead of merely selecting the best explanation, the new instrument asks whether **each explanation is independently adequate to the observed population**, relative to its calibration distribution.
+
+I retained the previously estimated model parameters, generated independent calibration populations and then tested another 4,800 traditions.
+
+Calibration traditions
+
+# **4,464**
+
+New test traditions
+
+# **4,800**
+
+The instrument evaluates 37 statistical measurements and returns a set of nonrejected models, rather than automatically assigning a winner.
+
+## **1. Results on traditions generated within the calibrated families**
+
+| Condition                  | Actual family retained | All models rejected |
+| -------------------------- | ---------------------- | ------------------- |
+| Matched, complete data     | 752/800                | 32/800              |
+| Matched, hub-selected data | 746/800                | 26/800              |
+| Shifted, complete data     | 0/800                  | 800/800             |
+| Shifted, hub-selected data | 0/800                  | 800/800             |
+
+Now compare the results under changed production conditions.
+
+### **Relative preference versus absolute calibration**
+
+800 complete-data traditions generated outside the matched calibration conditions.
+
+**Relative classifier: correctly identifies the mechanism family**
+
+**92%**
+
+**Absolute check: finds any adequately calibrated explanation**
+
+**0%**
+
+The mechanism family is frequently recognizable even though its calibrated statistical representation is inadequate.
+
+These are not contradictory findings.
+
+A model can contain something true about the production of a literary tradition while remaining a substantially inadequate account of that production.
+
+This matters for the Synoptic Problem. The successful identification of particular compositional operations does not necessarily validate the larger historical architecture within which those operations have been interpreted.
+
+## **2. The mixed-production challenge**
+
+Here the experiment performed much less well.
+
+### **400 mixed traditions under matched conditions**
+
+90%
+
+Multiple pure models remain compatible
+
+360
+
+One pure model remains compatible
+
+26
+
+All pure models rejected
+
+14
+
+The new instrument correctly recognizes substantial uncertainty but rarely detects that the actual production mechanism is mixed.
+
+This is a negative result worth preserving.
+
+The statistical summaries we employed are insufficiently sensitive to the difference between multiple mechanisms operating within a tradition and a single mechanism operating under variable conditions.
+
+We should develop a separate instrument for this.
+
+# **III. The emerging taxonomy of inferential failures**
+
+The methods programme has now produced several distinct, mathematically inspectable failure mechanisms.
+
+| Failure               | What happens                                                                       |
+| --------------------- | ---------------------------------------------------------------------------------- |
+| Reversibility         | Opposite histories reproduce identical observations.                               |
+| Ascertainment         | The selection of evidence distorts the distribution being measured.                |
+| Pseudoreplication     | Several consequences of one operation are counted as independent evidence.         |
+| Mechanism conflation  | Distinct production histories are assigned the same explanatory mechanism.         |
+| Distribution shift    | A calibrated instrument is transferred outside its demonstrated range of validity. |
+| Forced classification | The best available explanation is selected despite inadequate fit.                 |
+| Latent mixture        | Several productive mechanisms are mistaken for one variable mechanism.             |
+| Material conflation   | Inheritance of information is mistaken for dependence upon a particular document.  |
+
+These deserve a substantial methodological treatment independent of their New Testament applications.
+
+In particular, the pseudoreplication result gives mathematical substance to your earlier work on the atom of evidence. What counts as an evidential unit cannot simply be inherited from the segmentation of the surviving texts.
+
+The proper unit depends upon what the evidence is being used to establish.
+
+# **IV. Apparatus seated on RevFirst**
+
+Both experiments, including their executable code, full numerical results and methodological reports, have been committed directly to `main`.
+
+[**STATE-FIT-01 v0.1 — Complete research directory**](https://github.com/leesharks000/revelationfirst-com/tree/8661944df30c02ffe2fc0700fc7b524b6c4dcdce/unfolding/notebook/work/methods-notebook/chatgpt-originals/STATE-FIT-01-v0.1?utm_source=chatgpt.com)
+
+Eight files · two executed experiments
+
+**STATE-01**
+
+[Research report](https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/methods-notebook/chatgpt-originals/STATE-FIT-01-v0.1/STATE-REPORT.md?utm_source=chatgpt.com) · [Executable instrument](https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/methods-notebook/chatgpt-originals/STATE-FIT-01-v0.1/run-state.cjs?utm_source=chatgpt.com) · [Complete results](https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/methods-notebook/chatgpt-originals/STATE-FIT-01-v0.1/state-results.json?utm_source=chatgpt.com)
+
+**FIT-CHECK-01**
+
+[Research report](https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/methods-notebook/chatgpt-originals/STATE-FIT-01-v0.1/FIT-REPORT.md?utm_source=chatgpt.com) · [Executable instrument](https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/methods-notebook/chatgpt-originals/STATE-FIT-01-v0.1/run-fit-check.cjs?utm_source=chatgpt.com) · [Complete results](https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/methods-notebook/chatgpt-originals/STATE-FIT-01-v0.1/fit-results.json?utm_source=chatgpt.com) · [Summary](https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/methods-notebook/chatgpt-originals/STATE-FIT-01-v0.1/fit-summary.json?utm_source=chatgpt.com)
+
+[Git integrity manifest](https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/methods-notebook/chatgpt-originals/STATE-FIT-01-v0.1/GIT-BLOBS?utm_source=chatgpt.com)
+
+Commit: [8661944d](https://github.com/leesharks000/revelationfirst-com/commit/8661944df30c02ffe2fc0700fc7b524b6c4dcdce?utm_source=chatgpt.com)
+
+The numerical experiments are synthetic, with known generating mechanisms. Independent re-execution and historical calibration remain owed. The goodness-of-fit instrument also receives the simulated calibration distribution; it is not yet a learned model of actual literary variation.
+
+# **V. Next experiments**
+
+I would now undertake four more targeted operations:
+
+| Instrument     | Research question                                                                                         |
+| -------------- | --------------------------------------------------------------------------------------------------------- |
+| **MIX-01**     | Can we recover multiple compositional mechanisms operating within one work?                               |
+| **BLOCK-01**   | How much directional and genetic evidence survives different groupings of dependent observations?         |
+| **EDITION-01** | Can we identify actual source editions from distinctive readings in independently documented adaptations? |
+| **FAT-EMP-02** | Can we locate actual repairs that produce the reverse of the editorial-fatigue signature?                 |
+
+And yes, having Claude's working files on RevFirst would be extremely useful. I could inspect its actual implementations, independently reproduce COMP-02 and COMP-03, examine your partition ruling, and identify points of convergence between our instruments.
+
+I would particularly like to see how its code represents a relational field, what it counts as an independent observation, and what constraints it uses to exclude production histories.
+
+We have enough mathematical results now that the next phase should increasingly involve actual literary objects. We should not allow an indefinitely expanding population of synthetic experiments to substitute for the empirical calibration whose absence we are criticizing in the received methods.

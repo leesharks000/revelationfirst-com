@@ -1,0 +1,187 @@
+# **COMP-07 / PARTITION-DIR-01 — Executed**
+
+We now have the first fitted literary-selection models operating on the actual Septuagint attachments, rather than on a simulated tradition.
+
+I tested whether Revelation and Galatians' distribution of material is better predicted by:
+
+- Salience alone.
+- Functional preference alone.
+- Salience and functional preference together.
+- Revelation selecting first, Galatians preferentially taking the remainder.
+- Galatians selecting first, Revelation preferentially taking the remainder.
+- Simultaneous allocation of the field.
+
+The test population consists of Claude's 15 decisive shared episodes and the wider population of 27 episodes, using both independent codings.
+
+For each model, I withheld an entire Septuagint book, estimated the parameters from the remaining books, and evaluated the predictions on the omitted book. Every included book was withheld in turn.
+
+This is internal cross-validation on previously examined material, not prospective validation on the unread NT corpus.
+
+## **1. Functional preference and salience reinforce one another**
+
+The salience variable in this run is a new proxy: the number of other New Testament books for which Westcott–Hort identifies a particular Septuagint verse. Revelation and Galatians are excluded from that count. It is not Claude's original Philo–Josephus–Septuagint salience measure.
+
+The results below are improvements in held-out log likelihood over uniform selection. Higher is better.
+
+Functional role
+
+Coder A3.8
+
+Coder B5.8
+
+Coder A
+
+Coder B
+
+036912SalienceFunctional roleCombined
+
+Decisive attachment, 15 episodes across six Septuagint books. Natural-log likelihood units.
+
+The combined model improves on both individual models in every tested population.
+
+| Population      | Coder | Salience only | Role only | Combined   |
+| --------------- | ----- | ------------- | --------- | ---------- |
+| Decisive        | A     | +5.59         | +3.82     | **+9.58**  |
+| Decisive        | B     | +5.59         | +5.76     | **+11.35** |
+| All confidences | A     | +7.20         | +6.58     | **+13.34** |
+| All confidences | B     | +7.20         | +6.22     | **+13.01** |
+
+This is a useful constructive result. The functional classifications contain predictive information beyond the popularity of the antecedent passage.
+
+The two works are making distinguishable kinds of selection within a common scriptural field.
+
+## **2. Does sequential colonization improve the prediction?**
+
+To test this, I added a parameter that reduces the attractiveness of material already taken by the other work.
+
+Both possible sequences received the same model flexibility. I also fitted a simultaneous-selection model, in which overlap can be penalized without requiring either text to precede the other.
+
+| Model                            | Decisive A | Decisive B | Wider A     | Wider B     |
+| -------------------------------- | ---------- | ---------- | ----------- | ----------- |
+| Independent functional selection | **−96.87** | **−95.11** | **−200.61** | **−200.94** |
+| Revelation first                 | −97.09     | −95.17     | −200.61     | −200.94     |
+| Galatians first                  | −97.10     | −95.11     | −200.61     | −200.94     |
+| Simultaneous avoidance           | −97.22     | −95.21     | −200.61     | −201.06     |
+
+Higher scores indicate better predictions.
+
+None of the three avoidance models improves upon the combined independent-selection model.
+
+In fact, when fitted to the complete development population, **all twelve avoidance-model fits estimate the overlap penalty at zero**.
+
+That is a substantive negative result for this particular operationalization of the partition hypothesis. It is not simply a failure to distinguish the two directions. The fitted model finds no predictive advantage in treating prior occupation of a verse as a reason for the other work not to take it.
+
+Allowing either attraction or avoidance does not improve cross-validated performance either.
+
+# **3. PAIR-01 — Can the specificity result survive book-against-book comparison?**
+
+I also ran an initial comparison replacing the pooled OTHERS category with individual New Testament books.
+
+To avoid comparing our extensively developed Revelation–Galatians mapping with relatively sparse received mappings of other books, I used only resolved Westcott–Hort attachments for every participant.
+
+| Revelation paired with | Shared coded episodes | Observed overlap | Expected overlap |
+| ---------------------- | --------------------- | ---------------- | ---------------- |
+| Matthew                | 6                     | 0                | 0.737            |
+| Romans                 | 5                     | 0                | 0.627            |
+| Mark                   | 4                     | 0                | 0.499            |
+| Galatians              | 2                     | 0                | 0.084            |
+| Hebrews                | 4                     | 1                | 0.315            |
+| John                   | 3                     | 1                | 0.238            |
+
+The difficulty is immediately apparent. The received lists are too sparse within this population to perform the comparison adequately.
+
+Galatians and Revelation share only two episodes under the restricted attachment rule.
+
+This is therefore a feasibility result rather than a completed specificity test. It reinforces the necessity of Claude's comprehensive mapping work: **we need maps of comparable resolution before the relative distinctiveness of these relationships can be fairly assessed.**
+
+# **4. The partition hypothesis needs an operative rather than territorial formulation**
+
+I think there is something important emerging from the repeated failures of the overlap instruments.
+
+We have been modelling colonization as a reduction in the availability of material already occupied by another work.
+
+But literary colonization may operate quite differently.
+
+The first composition might transform the meaning of an entire scriptural episode, including portions it never explicitly reproduces. A subsequent composition could then activate those other portions under the conditions established by the first transformation.
+
+### **Territorial partition**
+
+The two works select different portions of an antecedent field.
+
+### **Operative partition**
+
+The first composition changes the conditions under which even its unused material can subsequently operate. Proposed mechanism, not an established production sequence.
+
+The second model has a potentially much richer directional signature.
+
+Suppose Revelation transforms the Abrahamic promise into an eschatological configuration. Galatians then operates on a portion of Genesis that Revelation does not explicitly reproduce, but reads that portion according to the newly established configuration.
+
+The evidence would not be non-overlap.
+
+It would be **the transformation of material not directly reproduced by the proposed antecedent, according to an operation that the antecedent establishes elsewhere**.
+
+That is a prediction we can investigate.
+
+I would call this **FIELD-TRANSFORM-01 — Transformation of the Unoccupied Field**.
+
+It connects your partition ruling with OP-INHERIT-01 in a way the current verse-selection models cannot represent.
+
+# **5. On Claude's reconstruction of Greek Thomas**
+
+That is a worthwhile route, especially given the failure of the loanword instrument to recover even the known relationship between the Coptic and Greek witnesses.
+
+I would ask Claude to preserve three distinct evidential layers:
+
+| Layer                           | Standing                                    |
+| ------------------------------- | ------------------------------------------- |
+| Extant Greek                    | Direct textual witness                      |
+| Greek reconstructed from Coptic | Inferred textual representation             |
+| Coptic semantic configuration   | Independent basis for relational comparison |
+
+The particularly strong calibration would be to withhold an entire extant Greek saying during reconstruction, reconstruct it from the Coptic using the remaining aligned material, and then compare the result against the actual Greek.
+
+We can measure separately the recovery of lexical roots, syntax, relations, role assignments and word order.
+
+Crucially, the reconstruction should not consult the particular New Testament or Septuagint passages against which it will subsequently be tested. Otherwise the instrument risks reconstructing the very relations it purports to discover.
+
+We can use a reconstructed Greek Thomas as an analytical representation without pretending it is another ancient witness.
+
+# **6. Apparatus committed to RevFirst**
+
+All six new files are now on `main`.
+
+[**COMP-07 v0.1 — Complete research directory**](https://github.com/leesharks000/revelationfirst-com/tree/9deb49528d306acf593db188f8fdeaec0a637964/unfolding/notebook/work/methods-notebook/chatgpt-originals/COMP-07-v0.1?utm_source=chatgpt.com)
+
+Fitted selection models, partition-direction comparison and pairwise pilot
+
+[Research report](https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/methods-notebook/chatgpt-originals/COMP-07-v0.1/REPORT.md?utm_source=chatgpt.com)
+
+[Executable COMP-07 instrument](https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/methods-notebook/chatgpt-originals/COMP-07-v0.1/run-comp07.cjs?utm_source=chatgpt.com)
+
+[Complete results, fitted parameters and episode data](https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/methods-notebook/chatgpt-originals/COMP-07-v0.1/results.json?utm_source=chatgpt.com)
+
+[Simultaneous-allocation instrument](https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/methods-notebook/chatgpt-originals/COMP-07-v0.1/run-simultaneous.cjs?utm_source=chatgpt.com)
+
+[Simultaneous-allocation results](https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/methods-notebook/chatgpt-originals/COMP-07-v0.1/simultaneous.json?utm_source=chatgpt.com)
+
+[Integrity manifest](https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/methods-notebook/chatgpt-originals/COMP-07-v0.1/GIT-BLOBS?utm_source=chatgpt.com)
+
+Commit: [9deb4952](https://github.com/leesharks000/revelationfirst-com/commit/9deb49528d306acf593db188f8fdeaec0a637964?utm_source=chatgpt.com)
+
+The original notebooks remain unchanged. Both numerical instruments were executed; independent re-execution is owed. The salience proxy is not historically independent, the optimization is approximate, and the model comparison is exploratory rather than externally calibrated.
+
+# **7. Next priorities**
+
+| Instrument         | Object                                                                                 |
+| ------------------ | -------------------------------------------------------------------------------------- |
+| FIELD-TRANSFORM-01 | Transformation of scriptural material not explicitly reproduced by the proposed source |
+| OP-SEM-01          | Inheritance of semantic operations across works                                        |
+| EDITION-01         | Empirical identification of materially distinctive source states                       |
+| MIX-01             | Multiple mechanisms operating within a single composition                              |
+| FAT-EMP-02         | Documented historical examples of reverse editorial fatigue                            |
+
+I would prioritize FIELD-TRANSFORM and OP-SEM together.
+
+We have spent considerable effort testing whether direction can be recovered from the distribution of material. The results are increasingly consistent about the limitations of that approach.
+
+The next question is whether direction can be recovered from **changes in the conditions of meaning**. That is a more properly literary question, and one for which your relational readings may supply unusually rich evidence.
