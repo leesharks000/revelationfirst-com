@@ -50,7 +50,7 @@ function build(manifest,aliases,works,sources,ubs,ubsBlob){
 }
 const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
 const m=read('relations/inventory/manifest.json'),a=read('relations/api/v1/aliases.json'),w=read('relations/api/v1/works.json');
-const blob=b=>createHash('sha1').update('blob '+b.length+'\\0'.replace('\\0','\0')).update(b).digest('hex');
+const blob=b=>createHash('sha1').update('blob '+b.length+String.fromCharCode(0)).update(b).digest('hex');
 const sources=m.sources.filter(s=>s.id!=='whole').map(s=>{const b=execFileSync('git',['show',m.sourceCommit+':'+s.path],{maxBuffer:64*1024*1024});if(blob(b)!==s.blob)throw Error('blob mismatch '+s.id);return [s,b.toString('utf8')]});
 const u=fs.readFileSync('relations/external/ubs/groups.jsonl');const result=build(m,a,w,sources,u.toString('utf8'),blob(u));
 const output='relations/api/v1/passage-index.json';fs.writeFileSync(output,JSON.stringify(result)+'\n');console.log(Object.keys(result.records).length+' source records; '+Object.keys(result.works).length+' indexed works');
