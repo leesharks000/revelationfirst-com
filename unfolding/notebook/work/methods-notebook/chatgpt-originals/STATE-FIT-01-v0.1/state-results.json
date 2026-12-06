@@ -1,0 +1,3549 @@
+{
+  "seed": 20261207,
+  "M": 32,
+  "reps": 500,
+  "thresholds": {
+    "bf_vs_null": 20,
+    "bf_vs_runner": 3,
+    "null_if_best_bf_below": 3
+  },
+  "truths": [
+    "A_direct",
+    "C_direct",
+    "S_reactivation",
+    "independent",
+    "shared_plan",
+    "reverse_A",
+    "switch"
+  ],
+  "rows": [
+    {
+      "K": 2,
+      "e": 0.05,
+      "m": 4,
+      "block": 1,
+      "truth": "A_direct",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 52,
+        "abstain": 448
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 52,
+        "abstain": 448
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.05,
+      "m": 4,
+      "block": 1,
+      "truth": "C_direct",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 49,
+        "abstain": 451
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 49,
+        "abstain": 451
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.05,
+      "m": 4,
+      "block": 1,
+      "truth": "S_reactivation",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 45,
+        "abstain": 455
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 45,
+        "abstain": 455
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.05,
+      "m": 4,
+      "block": 1,
+      "truth": "independent",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 427,
+        "abstain": 73
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 427,
+        "abstain": 73
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.05,
+      "m": 4,
+      "block": 1,
+      "truth": "shared_plan",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 41,
+        "abstain": 459
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 41,
+        "abstain": 459
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.05,
+      "m": 4,
+      "block": 1,
+      "truth": "reverse_A",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 46,
+        "abstain": 454
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 46,
+        "abstain": 454
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.05,
+      "m": 4,
+      "block": 1,
+      "truth": "switch",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 226,
+        "abstain": 274
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 226,
+        "abstain": 274
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.05,
+      "m": 4,
+      "block": 4,
+      "truth": "A_direct",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 2,
+        "abstain": 498
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 500,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.05,
+      "m": 4,
+      "block": 4,
+      "truth": "C_direct",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 3,
+        "abstain": 497
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 500,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.05,
+      "m": 4,
+      "block": 4,
+      "truth": "S_reactivation",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 1,
+        "abstain": 499
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 500,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.05,
+      "m": 4,
+      "block": 4,
+      "truth": "independent",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 60,
+        "abstain": 440
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 500,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.05,
+      "m": 4,
+      "block": 4,
+      "truth": "shared_plan",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 3,
+        "abstain": 497
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 500,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.05,
+      "m": 4,
+      "block": 4,
+      "truth": "reverse_A",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 1,
+        "abstain": 499
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 500,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.05,
+      "m": 4,
+      "block": 4,
+      "truth": "switch",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 0,
+        "abstain": 500
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 500,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.05,
+      "m": 16,
+      "block": 1,
+      "truth": "A_direct",
+      "raw": {
+        "A": 498,
+        "C": 0,
+        "S": 0,
+        "null": 2,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 498,
+        "C": 0,
+        "S": 0,
+        "null": 2,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.05,
+      "m": 16,
+      "block": 1,
+      "truth": "C_direct",
+      "raw": {
+        "A": 0,
+        "C": 498,
+        "S": 0,
+        "null": 2,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 0,
+        "C": 498,
+        "S": 0,
+        "null": 2,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.05,
+      "m": 16,
+      "block": 1,
+      "truth": "S_reactivation",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 495,
+        "null": 5,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 495,
+        "null": 5,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.05,
+      "m": 16,
+      "block": 1,
+      "truth": "independent",
+      "raw": {
+        "A": 0,
+        "C": 3,
+        "S": 0,
+        "null": 497,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 0,
+        "C": 3,
+        "S": 0,
+        "null": 497,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.05,
+      "m": 16,
+      "block": 1,
+      "truth": "shared_plan",
+      "raw": {
+        "A": 495,
+        "C": 0,
+        "S": 0,
+        "null": 5,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 495,
+        "C": 0,
+        "S": 0,
+        "null": 5,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.05,
+      "m": 16,
+      "block": 1,
+      "truth": "reverse_A",
+      "raw": {
+        "A": 499,
+        "C": 0,
+        "S": 0,
+        "null": 1,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 499,
+        "C": 0,
+        "S": 0,
+        "null": 1,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.05,
+      "m": 16,
+      "block": 1,
+      "truth": "switch",
+      "raw": {
+        "A": 89,
+        "C": 82,
+        "S": 0,
+        "null": 323,
+        "abstain": 6
+      },
+      "corrected": {
+        "A": 89,
+        "C": 82,
+        "S": 0,
+        "null": 323,
+        "abstain": 6
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.05,
+      "m": 16,
+      "block": 4,
+      "truth": "A_direct",
+      "raw": {
+        "A": 401,
+        "C": 2,
+        "S": 4,
+        "null": 42,
+        "abstain": 51
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 42,
+        "abstain": 458
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.05,
+      "m": 16,
+      "block": 4,
+      "truth": "C_direct",
+      "raw": {
+        "A": 1,
+        "C": 387,
+        "S": 3,
+        "null": 47,
+        "abstain": 62
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 47,
+        "abstain": 453
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.05,
+      "m": 16,
+      "block": 4,
+      "truth": "S_reactivation",
+      "raw": {
+        "A": 2,
+        "C": 3,
+        "S": 393,
+        "null": 38,
+        "abstain": 64
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 38,
+        "abstain": 462
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.05,
+      "m": 16,
+      "block": 4,
+      "truth": "independent",
+      "raw": {
+        "A": 26,
+        "C": 27,
+        "S": 35,
+        "null": 408,
+        "abstain": 4
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 408,
+        "abstain": 92
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.05,
+      "m": 16,
+      "block": 4,
+      "truth": "shared_plan",
+      "raw": {
+        "A": 385,
+        "C": 1,
+        "S": 5,
+        "null": 59,
+        "abstain": 50
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 59,
+        "abstain": 441
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.05,
+      "m": 16,
+      "block": 4,
+      "truth": "reverse_A",
+      "raw": {
+        "A": 410,
+        "C": 2,
+        "S": 1,
+        "null": 36,
+        "abstain": 51
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 36,
+        "abstain": 464
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.05,
+      "m": 16,
+      "block": 4,
+      "truth": "switch",
+      "raw": {
+        "A": 124,
+        "C": 111,
+        "S": 12,
+        "null": 208,
+        "abstain": 45
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 208,
+        "abstain": 292
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.05,
+      "m": 64,
+      "block": 1,
+      "truth": "A_direct",
+      "raw": {
+        "A": 500,
+        "C": 0,
+        "S": 0,
+        "null": 0,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 500,
+        "C": 0,
+        "S": 0,
+        "null": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.05,
+      "m": 64,
+      "block": 1,
+      "truth": "C_direct",
+      "raw": {
+        "A": 0,
+        "C": 500,
+        "S": 0,
+        "null": 0,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 0,
+        "C": 500,
+        "S": 0,
+        "null": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.05,
+      "m": 64,
+      "block": 1,
+      "truth": "S_reactivation",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 500,
+        "null": 0,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 500,
+        "null": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.05,
+      "m": 64,
+      "block": 1,
+      "truth": "independent",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 500,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 500,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.05,
+      "m": 64,
+      "block": 1,
+      "truth": "shared_plan",
+      "raw": {
+        "A": 500,
+        "C": 0,
+        "S": 0,
+        "null": 0,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 500,
+        "C": 0,
+        "S": 0,
+        "null": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.05,
+      "m": 64,
+      "block": 1,
+      "truth": "reverse_A",
+      "raw": {
+        "A": 500,
+        "C": 0,
+        "S": 0,
+        "null": 0,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 500,
+        "C": 0,
+        "S": 0,
+        "null": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.05,
+      "m": 64,
+      "block": 1,
+      "truth": "switch",
+      "raw": {
+        "A": 17,
+        "C": 14,
+        "S": 0,
+        "null": 436,
+        "abstain": 33
+      },
+      "corrected": {
+        "A": 17,
+        "C": 14,
+        "S": 0,
+        "null": 436,
+        "abstain": 33
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.05,
+      "m": 64,
+      "block": 4,
+      "truth": "A_direct",
+      "raw": {
+        "A": 497,
+        "C": 0,
+        "S": 0,
+        "null": 3,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 497,
+        "C": 0,
+        "S": 0,
+        "null": 3,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.05,
+      "m": 64,
+      "block": 4,
+      "truth": "C_direct",
+      "raw": {
+        "A": 0,
+        "C": 499,
+        "S": 0,
+        "null": 1,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 0,
+        "C": 499,
+        "S": 0,
+        "null": 1,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.05,
+      "m": 64,
+      "block": 4,
+      "truth": "S_reactivation",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 498,
+        "null": 2,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 498,
+        "null": 2,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.05,
+      "m": 64,
+      "block": 4,
+      "truth": "independent",
+      "raw": {
+        "A": 1,
+        "C": 0,
+        "S": 0,
+        "null": 499,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 1,
+        "C": 0,
+        "S": 0,
+        "null": 499,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.05,
+      "m": 64,
+      "block": 4,
+      "truth": "shared_plan",
+      "raw": {
+        "A": 498,
+        "C": 0,
+        "S": 0,
+        "null": 2,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 498,
+        "C": 0,
+        "S": 0,
+        "null": 2,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.05,
+      "m": 64,
+      "block": 4,
+      "truth": "reverse_A",
+      "raw": {
+        "A": 495,
+        "C": 0,
+        "S": 0,
+        "null": 4,
+        "abstain": 1
+      },
+      "corrected": {
+        "A": 495,
+        "C": 0,
+        "S": 0,
+        "null": 4,
+        "abstain": 1
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.05,
+      "m": 64,
+      "block": 4,
+      "truth": "switch",
+      "raw": {
+        "A": 68,
+        "C": 80,
+        "S": 3,
+        "null": 343,
+        "abstain": 6
+      },
+      "corrected": {
+        "A": 68,
+        "C": 80,
+        "S": 3,
+        "null": 343,
+        "abstain": 6
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.25,
+      "m": 4,
+      "block": 1,
+      "truth": "A_direct",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 151,
+        "abstain": 349
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 151,
+        "abstain": 349
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.25,
+      "m": 4,
+      "block": 1,
+      "truth": "C_direct",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 176,
+        "abstain": 324
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 176,
+        "abstain": 324
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.25,
+      "m": 4,
+      "block": 1,
+      "truth": "S_reactivation",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 199,
+        "abstain": 301
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 199,
+        "abstain": 301
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.25,
+      "m": 4,
+      "block": 1,
+      "truth": "independent",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 410,
+        "abstain": 90
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 410,
+        "abstain": 90
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.25,
+      "m": 4,
+      "block": 1,
+      "truth": "shared_plan",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 200,
+        "abstain": 300
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 200,
+        "abstain": 300
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.25,
+      "m": 4,
+      "block": 1,
+      "truth": "reverse_A",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 165,
+        "abstain": 335
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 165,
+        "abstain": 335
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.25,
+      "m": 4,
+      "block": 1,
+      "truth": "switch",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 300,
+        "abstain": 200
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 300,
+        "abstain": 200
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.25,
+      "m": 4,
+      "block": 4,
+      "truth": "A_direct",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 14,
+        "abstain": 486
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 500,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.25,
+      "m": 4,
+      "block": 4,
+      "truth": "C_direct",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 15,
+        "abstain": 485
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 500,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.25,
+      "m": 4,
+      "block": 4,
+      "truth": "S_reactivation",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 18,
+        "abstain": 482
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 500,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.25,
+      "m": 4,
+      "block": 4,
+      "truth": "independent",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 72,
+        "abstain": 428
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 500,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.25,
+      "m": 4,
+      "block": 4,
+      "truth": "shared_plan",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 20,
+        "abstain": 480
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 500,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.25,
+      "m": 4,
+      "block": 4,
+      "truth": "reverse_A",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 22,
+        "abstain": 478
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 500,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.25,
+      "m": 4,
+      "block": 4,
+      "truth": "switch",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 26,
+        "abstain": 474
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 500,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.25,
+      "m": 16,
+      "block": 1,
+      "truth": "A_direct",
+      "raw": {
+        "A": 444,
+        "C": 0,
+        "S": 0,
+        "null": 10,
+        "abstain": 46
+      },
+      "corrected": {
+        "A": 444,
+        "C": 0,
+        "S": 0,
+        "null": 10,
+        "abstain": 46
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.25,
+      "m": 16,
+      "block": 1,
+      "truth": "C_direct",
+      "raw": {
+        "A": 0,
+        "C": 439,
+        "S": 0,
+        "null": 14,
+        "abstain": 47
+      },
+      "corrected": {
+        "A": 0,
+        "C": 439,
+        "S": 0,
+        "null": 14,
+        "abstain": 47
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.25,
+      "m": 16,
+      "block": 1,
+      "truth": "S_reactivation",
+      "raw": {
+        "A": 1,
+        "C": 0,
+        "S": 421,
+        "null": 20,
+        "abstain": 58
+      },
+      "corrected": {
+        "A": 1,
+        "C": 0,
+        "S": 421,
+        "null": 20,
+        "abstain": 58
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.25,
+      "m": 16,
+      "block": 1,
+      "truth": "independent",
+      "raw": {
+        "A": 4,
+        "C": 7,
+        "S": 6,
+        "null": 449,
+        "abstain": 34
+      },
+      "corrected": {
+        "A": 4,
+        "C": 7,
+        "S": 6,
+        "null": 449,
+        "abstain": 34
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.25,
+      "m": 16,
+      "block": 1,
+      "truth": "shared_plan",
+      "raw": {
+        "A": 427,
+        "C": 1,
+        "S": 0,
+        "null": 24,
+        "abstain": 48
+      },
+      "corrected": {
+        "A": 427,
+        "C": 1,
+        "S": 0,
+        "null": 24,
+        "abstain": 48
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.25,
+      "m": 16,
+      "block": 1,
+      "truth": "reverse_A",
+      "raw": {
+        "A": 431,
+        "C": 0,
+        "S": 0,
+        "null": 16,
+        "abstain": 53
+      },
+      "corrected": {
+        "A": 431,
+        "C": 0,
+        "S": 0,
+        "null": 16,
+        "abstain": 53
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.25,
+      "m": 16,
+      "block": 1,
+      "truth": "switch",
+      "raw": {
+        "A": 86,
+        "C": 97,
+        "S": 4,
+        "null": 178,
+        "abstain": 135
+      },
+      "corrected": {
+        "A": 86,
+        "C": 97,
+        "S": 4,
+        "null": 178,
+        "abstain": 135
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.25,
+      "m": 16,
+      "block": 4,
+      "truth": "A_direct",
+      "raw": {
+        "A": 253,
+        "C": 10,
+        "S": 16,
+        "null": 16,
+        "abstain": 205
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 181,
+        "abstain": 319
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.25,
+      "m": 16,
+      "block": 4,
+      "truth": "C_direct",
+      "raw": {
+        "A": 16,
+        "C": 254,
+        "S": 10,
+        "null": 22,
+        "abstain": 198
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 181,
+        "abstain": 319
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.25,
+      "m": 16,
+      "block": 4,
+      "truth": "S_reactivation",
+      "raw": {
+        "A": 10,
+        "C": 11,
+        "S": 247,
+        "null": 23,
+        "abstain": 209
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 189,
+        "abstain": 311
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.25,
+      "m": 16,
+      "block": 4,
+      "truth": "independent",
+      "raw": {
+        "A": 38,
+        "C": 34,
+        "S": 21,
+        "null": 152,
+        "abstain": 255
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 401,
+        "abstain": 99
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.25,
+      "m": 16,
+      "block": 4,
+      "truth": "shared_plan",
+      "raw": {
+        "A": 255,
+        "C": 13,
+        "S": 15,
+        "null": 17,
+        "abstain": 200
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 183,
+        "abstain": 317
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.25,
+      "m": 16,
+      "block": 4,
+      "truth": "reverse_A",
+      "raw": {
+        "A": 256,
+        "C": 10,
+        "S": 15,
+        "null": 16,
+        "abstain": 203
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 176,
+        "abstain": 324
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.25,
+      "m": 16,
+      "block": 4,
+      "truth": "switch",
+      "raw": {
+        "A": 80,
+        "C": 98,
+        "S": 15,
+        "null": 35,
+        "abstain": 272
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 272,
+        "abstain": 228
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.25,
+      "m": 64,
+      "block": 1,
+      "truth": "A_direct",
+      "raw": {
+        "A": 500,
+        "C": 0,
+        "S": 0,
+        "null": 0,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 500,
+        "C": 0,
+        "S": 0,
+        "null": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.25,
+      "m": 64,
+      "block": 1,
+      "truth": "C_direct",
+      "raw": {
+        "A": 0,
+        "C": 500,
+        "S": 0,
+        "null": 0,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 0,
+        "C": 500,
+        "S": 0,
+        "null": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.25,
+      "m": 64,
+      "block": 1,
+      "truth": "S_reactivation",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 500,
+        "null": 0,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 500,
+        "null": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.25,
+      "m": 64,
+      "block": 1,
+      "truth": "independent",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 500,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 500,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.25,
+      "m": 64,
+      "block": 1,
+      "truth": "shared_plan",
+      "raw": {
+        "A": 498,
+        "C": 0,
+        "S": 0,
+        "null": 1,
+        "abstain": 1
+      },
+      "corrected": {
+        "A": 498,
+        "C": 0,
+        "S": 0,
+        "null": 1,
+        "abstain": 1
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.25,
+      "m": 64,
+      "block": 1,
+      "truth": "reverse_A",
+      "raw": {
+        "A": 499,
+        "C": 0,
+        "S": 0,
+        "null": 1,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 499,
+        "C": 0,
+        "S": 0,
+        "null": 1,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.25,
+      "m": 64,
+      "block": 1,
+      "truth": "switch",
+      "raw": {
+        "A": 89,
+        "C": 62,
+        "S": 0,
+        "null": 285,
+        "abstain": 64
+      },
+      "corrected": {
+        "A": 89,
+        "C": 62,
+        "S": 0,
+        "null": 285,
+        "abstain": 64
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.25,
+      "m": 64,
+      "block": 4,
+      "truth": "A_direct",
+      "raw": {
+        "A": 470,
+        "C": 1,
+        "S": 1,
+        "null": 23,
+        "abstain": 5
+      },
+      "corrected": {
+        "A": 424,
+        "C": 1,
+        "S": 1,
+        "null": 23,
+        "abstain": 51
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.25,
+      "m": 64,
+      "block": 4,
+      "truth": "C_direct",
+      "raw": {
+        "A": 0,
+        "C": 478,
+        "S": 1,
+        "null": 19,
+        "abstain": 2
+      },
+      "corrected": {
+        "A": 0,
+        "C": 432,
+        "S": 1,
+        "null": 19,
+        "abstain": 48
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.25,
+      "m": 64,
+      "block": 4,
+      "truth": "S_reactivation",
+      "raw": {
+        "A": 3,
+        "C": 0,
+        "S": 472,
+        "null": 21,
+        "abstain": 4
+      },
+      "corrected": {
+        "A": 1,
+        "C": 0,
+        "S": 430,
+        "null": 21,
+        "abstain": 48
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.25,
+      "m": 64,
+      "block": 4,
+      "truth": "independent",
+      "raw": {
+        "A": 17,
+        "C": 20,
+        "S": 13,
+        "null": 448,
+        "abstain": 2
+      },
+      "corrected": {
+        "A": 4,
+        "C": 4,
+        "S": 3,
+        "null": 448,
+        "abstain": 41
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.25,
+      "m": 64,
+      "block": 4,
+      "truth": "shared_plan",
+      "raw": {
+        "A": 471,
+        "C": 1,
+        "S": 1,
+        "null": 22,
+        "abstain": 5
+      },
+      "corrected": {
+        "A": 429,
+        "C": 1,
+        "S": 0,
+        "null": 22,
+        "abstain": 48
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.25,
+      "m": 64,
+      "block": 4,
+      "truth": "reverse_A",
+      "raw": {
+        "A": 479,
+        "C": 0,
+        "S": 3,
+        "null": 15,
+        "abstain": 3
+      },
+      "corrected": {
+        "A": 437,
+        "C": 0,
+        "S": 3,
+        "null": 15,
+        "abstain": 45
+      }
+    },
+    {
+      "K": 2,
+      "e": 0.25,
+      "m": 64,
+      "block": 4,
+      "truth": "switch",
+      "raw": {
+        "A": 149,
+        "C": 151,
+        "S": 9,
+        "null": 157,
+        "abstain": 34
+      },
+      "corrected": {
+        "A": 91,
+        "C": 102,
+        "S": 4,
+        "null": 157,
+        "abstain": 146
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.05,
+      "m": 4,
+      "block": 1,
+      "truth": "A_direct",
+      "raw": {
+        "A": 492,
+        "C": 0,
+        "S": 1,
+        "null": 4,
+        "abstain": 3
+      },
+      "corrected": {
+        "A": 492,
+        "C": 0,
+        "S": 1,
+        "null": 4,
+        "abstain": 3
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.05,
+      "m": 4,
+      "block": 1,
+      "truth": "C_direct",
+      "raw": {
+        "A": 0,
+        "C": 496,
+        "S": 0,
+        "null": 4,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 0,
+        "C": 496,
+        "S": 0,
+        "null": 4,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.05,
+      "m": 4,
+      "block": 1,
+      "truth": "S_reactivation",
+      "raw": {
+        "A": 1,
+        "C": 0,
+        "S": 492,
+        "null": 6,
+        "abstain": 1
+      },
+      "corrected": {
+        "A": 1,
+        "C": 0,
+        "S": 492,
+        "null": 6,
+        "abstain": 1
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.05,
+      "m": 4,
+      "block": 1,
+      "truth": "independent",
+      "raw": {
+        "A": 3,
+        "C": 4,
+        "S": 4,
+        "null": 489,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 3,
+        "C": 4,
+        "S": 4,
+        "null": 489,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.05,
+      "m": 4,
+      "block": 1,
+      "truth": "shared_plan",
+      "raw": {
+        "A": 493,
+        "C": 0,
+        "S": 0,
+        "null": 5,
+        "abstain": 2
+      },
+      "corrected": {
+        "A": 493,
+        "C": 0,
+        "S": 0,
+        "null": 5,
+        "abstain": 2
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.05,
+      "m": 4,
+      "block": 1,
+      "truth": "reverse_A",
+      "raw": {
+        "A": 496,
+        "C": 0,
+        "S": 0,
+        "null": 2,
+        "abstain": 2
+      },
+      "corrected": {
+        "A": 496,
+        "C": 0,
+        "S": 0,
+        "null": 2,
+        "abstain": 2
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.05,
+      "m": 4,
+      "block": 1,
+      "truth": "switch",
+      "raw": {
+        "A": 163,
+        "C": 179,
+        "S": 0,
+        "null": 141,
+        "abstain": 17
+      },
+      "corrected": {
+        "A": 163,
+        "C": 179,
+        "S": 0,
+        "null": 141,
+        "abstain": 17
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.05,
+      "m": 4,
+      "block": 4,
+      "truth": "A_direct",
+      "raw": {
+        "A": 353,
+        "C": 3,
+        "S": 4,
+        "null": 20,
+        "abstain": 120
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 20,
+        "abstain": 480
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.05,
+      "m": 4,
+      "block": 4,
+      "truth": "C_direct",
+      "raw": {
+        "A": 0,
+        "C": 349,
+        "S": 0,
+        "null": 27,
+        "abstain": 124
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 27,
+        "abstain": 473
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.05,
+      "m": 4,
+      "block": 4,
+      "truth": "S_reactivation",
+      "raw": {
+        "A": 2,
+        "C": 1,
+        "S": 353,
+        "null": 17,
+        "abstain": 127
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 17,
+        "abstain": 483
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.05,
+      "m": 4,
+      "block": 4,
+      "truth": "independent",
+      "raw": {
+        "A": 39,
+        "C": 36,
+        "S": 55,
+        "null": 353,
+        "abstain": 17
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 353,
+        "abstain": 147
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.05,
+      "m": 4,
+      "block": 4,
+      "truth": "shared_plan",
+      "raw": {
+        "A": 386,
+        "C": 0,
+        "S": 1,
+        "null": 12,
+        "abstain": 101
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 12,
+        "abstain": 488
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.05,
+      "m": 4,
+      "block": 4,
+      "truth": "reverse_A",
+      "raw": {
+        "A": 367,
+        "C": 2,
+        "S": 2,
+        "null": 15,
+        "abstain": 114
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 15,
+        "abstain": 485
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.05,
+      "m": 4,
+      "block": 4,
+      "truth": "switch",
+      "raw": {
+        "A": 176,
+        "C": 200,
+        "S": 3,
+        "null": 16,
+        "abstain": 105
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 16,
+        "abstain": 484
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.05,
+      "m": 16,
+      "block": 1,
+      "truth": "A_direct",
+      "raw": {
+        "A": 500,
+        "C": 0,
+        "S": 0,
+        "null": 0,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 500,
+        "C": 0,
+        "S": 0,
+        "null": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.05,
+      "m": 16,
+      "block": 1,
+      "truth": "C_direct",
+      "raw": {
+        "A": 0,
+        "C": 500,
+        "S": 0,
+        "null": 0,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 0,
+        "C": 500,
+        "S": 0,
+        "null": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.05,
+      "m": 16,
+      "block": 1,
+      "truth": "S_reactivation",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 500,
+        "null": 0,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 500,
+        "null": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.05,
+      "m": 16,
+      "block": 1,
+      "truth": "independent",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 500,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 500,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.05,
+      "m": 16,
+      "block": 1,
+      "truth": "shared_plan",
+      "raw": {
+        "A": 500,
+        "C": 0,
+        "S": 0,
+        "null": 0,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 500,
+        "C": 0,
+        "S": 0,
+        "null": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.05,
+      "m": 16,
+      "block": 1,
+      "truth": "reverse_A",
+      "raw": {
+        "A": 500,
+        "C": 0,
+        "S": 0,
+        "null": 0,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 500,
+        "C": 0,
+        "S": 0,
+        "null": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.05,
+      "m": 16,
+      "block": 1,
+      "truth": "switch",
+      "raw": {
+        "A": 79,
+        "C": 89,
+        "S": 0,
+        "null": 181,
+        "abstain": 151
+      },
+      "corrected": {
+        "A": 79,
+        "C": 89,
+        "S": 0,
+        "null": 181,
+        "abstain": 151
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.05,
+      "m": 16,
+      "block": 4,
+      "truth": "A_direct",
+      "raw": {
+        "A": 490,
+        "C": 0,
+        "S": 0,
+        "null": 9,
+        "abstain": 1
+      },
+      "corrected": {
+        "A": 490,
+        "C": 0,
+        "S": 0,
+        "null": 9,
+        "abstain": 1
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.05,
+      "m": 16,
+      "block": 4,
+      "truth": "C_direct",
+      "raw": {
+        "A": 0,
+        "C": 495,
+        "S": 0,
+        "null": 5,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 0,
+        "C": 495,
+        "S": 0,
+        "null": 5,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.05,
+      "m": 16,
+      "block": 4,
+      "truth": "S_reactivation",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 492,
+        "null": 8,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 492,
+        "null": 8,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.05,
+      "m": 16,
+      "block": 4,
+      "truth": "independent",
+      "raw": {
+        "A": 5,
+        "C": 2,
+        "S": 6,
+        "null": 487,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 5,
+        "C": 2,
+        "S": 6,
+        "null": 487,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.05,
+      "m": 16,
+      "block": 4,
+      "truth": "shared_plan",
+      "raw": {
+        "A": 493,
+        "C": 0,
+        "S": 0,
+        "null": 6,
+        "abstain": 1
+      },
+      "corrected": {
+        "A": 493,
+        "C": 0,
+        "S": 0,
+        "null": 6,
+        "abstain": 1
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.05,
+      "m": 16,
+      "block": 4,
+      "truth": "reverse_A",
+      "raw": {
+        "A": 490,
+        "C": 1,
+        "S": 0,
+        "null": 8,
+        "abstain": 1
+      },
+      "corrected": {
+        "A": 490,
+        "C": 1,
+        "S": 0,
+        "null": 8,
+        "abstain": 1
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.05,
+      "m": 16,
+      "block": 4,
+      "truth": "switch",
+      "raw": {
+        "A": 161,
+        "C": 171,
+        "S": 1,
+        "null": 153,
+        "abstain": 14
+      },
+      "corrected": {
+        "A": 161,
+        "C": 171,
+        "S": 1,
+        "null": 153,
+        "abstain": 14
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.05,
+      "m": 64,
+      "block": 1,
+      "truth": "A_direct",
+      "raw": {
+        "A": 500,
+        "C": 0,
+        "S": 0,
+        "null": 0,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 500,
+        "C": 0,
+        "S": 0,
+        "null": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.05,
+      "m": 64,
+      "block": 1,
+      "truth": "C_direct",
+      "raw": {
+        "A": 0,
+        "C": 500,
+        "S": 0,
+        "null": 0,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 0,
+        "C": 500,
+        "S": 0,
+        "null": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.05,
+      "m": 64,
+      "block": 1,
+      "truth": "S_reactivation",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 500,
+        "null": 0,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 500,
+        "null": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.05,
+      "m": 64,
+      "block": 1,
+      "truth": "independent",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 500,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 500,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.05,
+      "m": 64,
+      "block": 1,
+      "truth": "shared_plan",
+      "raw": {
+        "A": 500,
+        "C": 0,
+        "S": 0,
+        "null": 0,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 500,
+        "C": 0,
+        "S": 0,
+        "null": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.05,
+      "m": 64,
+      "block": 1,
+      "truth": "reverse_A",
+      "raw": {
+        "A": 500,
+        "C": 0,
+        "S": 0,
+        "null": 0,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 500,
+        "C": 0,
+        "S": 0,
+        "null": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.05,
+      "m": 64,
+      "block": 1,
+      "truth": "switch",
+      "raw": {
+        "A": 80,
+        "C": 80,
+        "S": 0,
+        "null": 340,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 80,
+        "C": 80,
+        "S": 0,
+        "null": 340,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.05,
+      "m": 64,
+      "block": 4,
+      "truth": "A_direct",
+      "raw": {
+        "A": 500,
+        "C": 0,
+        "S": 0,
+        "null": 0,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 500,
+        "C": 0,
+        "S": 0,
+        "null": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.05,
+      "m": 64,
+      "block": 4,
+      "truth": "C_direct",
+      "raw": {
+        "A": 0,
+        "C": 500,
+        "S": 0,
+        "null": 0,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 0,
+        "C": 500,
+        "S": 0,
+        "null": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.05,
+      "m": 64,
+      "block": 4,
+      "truth": "S_reactivation",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 500,
+        "null": 0,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 500,
+        "null": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.05,
+      "m": 64,
+      "block": 4,
+      "truth": "independent",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 500,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 500,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.05,
+      "m": 64,
+      "block": 4,
+      "truth": "shared_plan",
+      "raw": {
+        "A": 500,
+        "C": 0,
+        "S": 0,
+        "null": 0,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 500,
+        "C": 0,
+        "S": 0,
+        "null": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.05,
+      "m": 64,
+      "block": 4,
+      "truth": "reverse_A",
+      "raw": {
+        "A": 500,
+        "C": 0,
+        "S": 0,
+        "null": 0,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 500,
+        "C": 0,
+        "S": 0,
+        "null": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.05,
+      "m": 64,
+      "block": 4,
+      "truth": "switch",
+      "raw": {
+        "A": 168,
+        "C": 143,
+        "S": 0,
+        "null": 182,
+        "abstain": 7
+      },
+      "corrected": {
+        "A": 92,
+        "C": 78,
+        "S": 0,
+        "null": 182,
+        "abstain": 148
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.25,
+      "m": 4,
+      "block": 1,
+      "truth": "A_direct",
+      "raw": {
+        "A": 375,
+        "C": 0,
+        "S": 1,
+        "null": 123,
+        "abstain": 1
+      },
+      "corrected": {
+        "A": 375,
+        "C": 0,
+        "S": 1,
+        "null": 123,
+        "abstain": 1
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.25,
+      "m": 4,
+      "block": 1,
+      "truth": "C_direct",
+      "raw": {
+        "A": 2,
+        "C": 390,
+        "S": 1,
+        "null": 106,
+        "abstain": 1
+      },
+      "corrected": {
+        "A": 2,
+        "C": 390,
+        "S": 1,
+        "null": 106,
+        "abstain": 1
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.25,
+      "m": 4,
+      "block": 1,
+      "truth": "S_reactivation",
+      "raw": {
+        "A": 3,
+        "C": 1,
+        "S": 410,
+        "null": 85,
+        "abstain": 1
+      },
+      "corrected": {
+        "A": 3,
+        "C": 1,
+        "S": 410,
+        "null": 85,
+        "abstain": 1
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.25,
+      "m": 4,
+      "block": 1,
+      "truth": "independent",
+      "raw": {
+        "A": 5,
+        "C": 2,
+        "S": 0,
+        "null": 493,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 5,
+        "C": 2,
+        "S": 0,
+        "null": 493,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.25,
+      "m": 4,
+      "block": 1,
+      "truth": "shared_plan",
+      "raw": {
+        "A": 383,
+        "C": 0,
+        "S": 2,
+        "null": 110,
+        "abstain": 5
+      },
+      "corrected": {
+        "A": 383,
+        "C": 0,
+        "S": 2,
+        "null": 110,
+        "abstain": 5
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.25,
+      "m": 4,
+      "block": 1,
+      "truth": "reverse_A",
+      "raw": {
+        "A": 399,
+        "C": 2,
+        "S": 2,
+        "null": 93,
+        "abstain": 4
+      },
+      "corrected": {
+        "A": 399,
+        "C": 2,
+        "S": 2,
+        "null": 93,
+        "abstain": 4
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.25,
+      "m": 4,
+      "block": 1,
+      "truth": "switch",
+      "raw": {
+        "A": 107,
+        "C": 118,
+        "S": 1,
+        "null": 258,
+        "abstain": 16
+      },
+      "corrected": {
+        "A": 107,
+        "C": 118,
+        "S": 1,
+        "null": 258,
+        "abstain": 16
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.25,
+      "m": 4,
+      "block": 4,
+      "truth": "A_direct",
+      "raw": {
+        "A": 300,
+        "C": 14,
+        "S": 15,
+        "null": 87,
+        "abstain": 84
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 87,
+        "abstain": 413
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.25,
+      "m": 4,
+      "block": 4,
+      "truth": "C_direct",
+      "raw": {
+        "A": 17,
+        "C": 304,
+        "S": 13,
+        "null": 74,
+        "abstain": 92
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 74,
+        "abstain": 426
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.25,
+      "m": 4,
+      "block": 4,
+      "truth": "S_reactivation",
+      "raw": {
+        "A": 10,
+        "C": 10,
+        "S": 287,
+        "null": 98,
+        "abstain": 95
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 98,
+        "abstain": 402
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.25,
+      "m": 4,
+      "block": 4,
+      "truth": "independent",
+      "raw": {
+        "A": 44,
+        "C": 55,
+        "S": 59,
+        "null": 323,
+        "abstain": 19
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 323,
+        "abstain": 177
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.25,
+      "m": 4,
+      "block": 4,
+      "truth": "shared_plan",
+      "raw": {
+        "A": 300,
+        "C": 10,
+        "S": 18,
+        "null": 84,
+        "abstain": 88
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 84,
+        "abstain": 416
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.25,
+      "m": 4,
+      "block": 4,
+      "truth": "reverse_A",
+      "raw": {
+        "A": 296,
+        "C": 15,
+        "S": 12,
+        "null": 78,
+        "abstain": 99
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 78,
+        "abstain": 422
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.25,
+      "m": 4,
+      "block": 4,
+      "truth": "switch",
+      "raw": {
+        "A": 164,
+        "C": 145,
+        "S": 16,
+        "null": 93,
+        "abstain": 82
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 93,
+        "abstain": 407
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.25,
+      "m": 16,
+      "block": 1,
+      "truth": "A_direct",
+      "raw": {
+        "A": 499,
+        "C": 0,
+        "S": 0,
+        "null": 1,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 499,
+        "C": 0,
+        "S": 0,
+        "null": 1,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.25,
+      "m": 16,
+      "block": 1,
+      "truth": "C_direct",
+      "raw": {
+        "A": 0,
+        "C": 499,
+        "S": 0,
+        "null": 1,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 0,
+        "C": 499,
+        "S": 0,
+        "null": 1,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.25,
+      "m": 16,
+      "block": 1,
+      "truth": "S_reactivation",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 499,
+        "null": 1,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 499,
+        "null": 1,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.25,
+      "m": 16,
+      "block": 1,
+      "truth": "independent",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 500,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 500,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.25,
+      "m": 16,
+      "block": 1,
+      "truth": "shared_plan",
+      "raw": {
+        "A": 499,
+        "C": 0,
+        "S": 0,
+        "null": 1,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 499,
+        "C": 0,
+        "S": 0,
+        "null": 1,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.25,
+      "m": 16,
+      "block": 1,
+      "truth": "reverse_A",
+      "raw": {
+        "A": 498,
+        "C": 0,
+        "S": 0,
+        "null": 2,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 498,
+        "C": 0,
+        "S": 0,
+        "null": 2,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.25,
+      "m": 16,
+      "block": 1,
+      "truth": "switch",
+      "raw": {
+        "A": 169,
+        "C": 191,
+        "S": 0,
+        "null": 112,
+        "abstain": 28
+      },
+      "corrected": {
+        "A": 169,
+        "C": 191,
+        "S": 0,
+        "null": 112,
+        "abstain": 28
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.25,
+      "m": 16,
+      "block": 4,
+      "truth": "A_direct",
+      "raw": {
+        "A": 464,
+        "C": 1,
+        "S": 2,
+        "null": 18,
+        "abstain": 15
+      },
+      "corrected": {
+        "A": 380,
+        "C": 1,
+        "S": 1,
+        "null": 113,
+        "abstain": 5
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.25,
+      "m": 16,
+      "block": 4,
+      "truth": "C_direct",
+      "raw": {
+        "A": 2,
+        "C": 468,
+        "S": 3,
+        "null": 13,
+        "abstain": 14
+      },
+      "corrected": {
+        "A": 1,
+        "C": 386,
+        "S": 1,
+        "null": 110,
+        "abstain": 2
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.25,
+      "m": 16,
+      "block": 4,
+      "truth": "S_reactivation",
+      "raw": {
+        "A": 4,
+        "C": 0,
+        "S": 476,
+        "null": 14,
+        "abstain": 6
+      },
+      "corrected": {
+        "A": 1,
+        "C": 0,
+        "S": 408,
+        "null": 88,
+        "abstain": 3
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.25,
+      "m": 16,
+      "block": 4,
+      "truth": "independent",
+      "raw": {
+        "A": 29,
+        "C": 31,
+        "S": 43,
+        "null": 388,
+        "abstain": 9
+      },
+      "corrected": {
+        "A": 3,
+        "C": 5,
+        "S": 3,
+        "null": 489,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.25,
+      "m": 16,
+      "block": 4,
+      "truth": "shared_plan",
+      "raw": {
+        "A": 466,
+        "C": 4,
+        "S": 4,
+        "null": 14,
+        "abstain": 12
+      },
+      "corrected": {
+        "A": 383,
+        "C": 1,
+        "S": 2,
+        "null": 112,
+        "abstain": 2
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.25,
+      "m": 16,
+      "block": 4,
+      "truth": "reverse_A",
+      "raw": {
+        "A": 462,
+        "C": 2,
+        "S": 5,
+        "null": 16,
+        "abstain": 15
+      },
+      "corrected": {
+        "A": 381,
+        "C": 2,
+        "S": 3,
+        "null": 109,
+        "abstain": 5
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.25,
+      "m": 16,
+      "block": 4,
+      "truth": "switch",
+      "raw": {
+        "A": 188,
+        "C": 172,
+        "S": 11,
+        "null": 42,
+        "abstain": 87
+      },
+      "corrected": {
+        "A": 114,
+        "C": 105,
+        "S": 5,
+        "null": 269,
+        "abstain": 7
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.25,
+      "m": 64,
+      "block": 1,
+      "truth": "A_direct",
+      "raw": {
+        "A": 500,
+        "C": 0,
+        "S": 0,
+        "null": 0,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 500,
+        "C": 0,
+        "S": 0,
+        "null": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.25,
+      "m": 64,
+      "block": 1,
+      "truth": "C_direct",
+      "raw": {
+        "A": 0,
+        "C": 500,
+        "S": 0,
+        "null": 0,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 0,
+        "C": 500,
+        "S": 0,
+        "null": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.25,
+      "m": 64,
+      "block": 1,
+      "truth": "S_reactivation",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 500,
+        "null": 0,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 500,
+        "null": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.25,
+      "m": 64,
+      "block": 1,
+      "truth": "independent",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 500,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 0,
+        "null": 500,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.25,
+      "m": 64,
+      "block": 1,
+      "truth": "shared_plan",
+      "raw": {
+        "A": 500,
+        "C": 0,
+        "S": 0,
+        "null": 0,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 500,
+        "C": 0,
+        "S": 0,
+        "null": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.25,
+      "m": 64,
+      "block": 1,
+      "truth": "reverse_A",
+      "raw": {
+        "A": 500,
+        "C": 0,
+        "S": 0,
+        "null": 0,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 500,
+        "C": 0,
+        "S": 0,
+        "null": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.25,
+      "m": 64,
+      "block": 1,
+      "truth": "switch",
+      "raw": {
+        "A": 194,
+        "C": 224,
+        "S": 0,
+        "null": 30,
+        "abstain": 52
+      },
+      "corrected": {
+        "A": 194,
+        "C": 224,
+        "S": 0,
+        "null": 30,
+        "abstain": 52
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.25,
+      "m": 64,
+      "block": 4,
+      "truth": "A_direct",
+      "raw": {
+        "A": 499,
+        "C": 0,
+        "S": 0,
+        "null": 0,
+        "abstain": 1
+      },
+      "corrected": {
+        "A": 499,
+        "C": 0,
+        "S": 0,
+        "null": 1,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.25,
+      "m": 64,
+      "block": 4,
+      "truth": "C_direct",
+      "raw": {
+        "A": 0,
+        "C": 497,
+        "S": 0,
+        "null": 0,
+        "abstain": 3
+      },
+      "corrected": {
+        "A": 0,
+        "C": 497,
+        "S": 0,
+        "null": 3,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.25,
+      "m": 64,
+      "block": 4,
+      "truth": "S_reactivation",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 500,
+        "null": 0,
+        "abstain": 0
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 500,
+        "null": 0,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.25,
+      "m": 64,
+      "block": 4,
+      "truth": "independent",
+      "raw": {
+        "A": 0,
+        "C": 0,
+        "S": 1,
+        "null": 495,
+        "abstain": 4
+      },
+      "corrected": {
+        "A": 0,
+        "C": 0,
+        "S": 1,
+        "null": 499,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.25,
+      "m": 64,
+      "block": 4,
+      "truth": "shared_plan",
+      "raw": {
+        "A": 499,
+        "C": 0,
+        "S": 0,
+        "null": 0,
+        "abstain": 1
+      },
+      "corrected": {
+        "A": 499,
+        "C": 0,
+        "S": 0,
+        "null": 1,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.25,
+      "m": 64,
+      "block": 4,
+      "truth": "reverse_A",
+      "raw": {
+        "A": 499,
+        "C": 0,
+        "S": 0,
+        "null": 0,
+        "abstain": 1
+      },
+      "corrected": {
+        "A": 499,
+        "C": 0,
+        "S": 0,
+        "null": 1,
+        "abstain": 0
+      }
+    },
+    {
+      "K": 8,
+      "e": 0.25,
+      "m": 64,
+      "block": 4,
+      "truth": "switch",
+      "raw": {
+        "A": 198,
+        "C": 172,
+        "S": 0,
+        "null": 33,
+        "abstain": 97
+      },
+      "corrected": {
+        "A": 198,
+        "C": 172,
+        "S": 0,
+        "null": 108,
+        "abstain": 22
+      }
+    }
+  ]
+}
