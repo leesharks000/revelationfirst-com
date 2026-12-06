@@ -1,0 +1,1619 @@
+{
+  "warning": "ADMIN ONLY: do not give to readers. Number-matched targets are design correspondences, not a declaration that every relation is semantically unique. Alternative valid relations should be adjudicated separately.",
+  "sourceBlob": "6be2ec76bd269ed30f75c869e531020883127d78",
+  "seed": 20261206,
+  "A": [
+    {
+      "query": "Q001",
+      "expected": "C057",
+      "logion": 51
+    },
+    {
+      "query": "Q002",
+      "expected": "C038",
+      "logion": 45
+    },
+    {
+      "query": "Q003",
+      "expected": "C022",
+      "logion": 34
+    },
+    {
+      "query": "Q004",
+      "expected": "C007",
+      "logion": 47
+    },
+    {
+      "query": "Q005",
+      "expected": "C090",
+      "logion": 16
+    },
+    {
+      "query": "Q006",
+      "expected": "C102",
+      "logion": 98
+    },
+    {
+      "query": "Q007",
+      "expected": "C023",
+      "logion": 79
+    },
+    {
+      "query": "Q008",
+      "expected": "C012",
+      "logion": 88
+    },
+    {
+      "query": "Q009",
+      "expected": "C050",
+      "logion": 38
+    },
+    {
+      "query": "Q010",
+      "expected": "C099",
+      "logion": 53
+    },
+    {
+      "query": "Q011",
+      "expected": "C028",
+      "logion": 83
+    },
+    {
+      "query": "Q012",
+      "expected": "C055",
+      "logion": 67
+    },
+    {
+      "query": "Q013",
+      "expected": "C084",
+      "logion": 25
+    },
+    {
+      "query": "Q014",
+      "expected": "C021",
+      "logion": 30
+    },
+    {
+      "query": "Q015",
+      "expected": "C030",
+      "logion": 68
+    },
+    {
+      "query": "Q016",
+      "expected": "C085",
+      "logion": 32
+    },
+    {
+      "query": "Q017",
+      "expected": "C035",
+      "logion": 94
+    },
+    {
+      "query": "Q018",
+      "expected": "C103",
+      "logion": 104
+    },
+    {
+      "query": "Q019",
+      "expected": "C081",
+      "logion": 60
+    },
+    {
+      "query": "Q020",
+      "expected": "C066",
+      "logion": 18
+    },
+    {
+      "query": "Q021",
+      "expected": "C046",
+      "logion": 6
+    },
+    {
+      "query": "Q022",
+      "expected": "C024",
+      "logion": 11
+    },
+    {
+      "query": "Q023",
+      "expected": "C034",
+      "logion": 2
+    },
+    {
+      "query": "Q024",
+      "expected": "C080",
+      "logion": 77
+    },
+    {
+      "query": "Q025",
+      "expected": "C039",
+      "logion": 76
+    },
+    {
+      "query": "Q026",
+      "expected": "C016",
+      "logion": 84
+    },
+    {
+      "query": "Q027",
+      "expected": "C108",
+      "logion": 85
+    },
+    {
+      "query": "Q028",
+      "expected": "C051",
+      "logion": 56
+    },
+    {
+      "query": "Q029",
+      "expected": "C014",
+      "logion": 28
+    },
+    {
+      "query": "Q030",
+      "expected": "C083",
+      "logion": 101
+    },
+    {
+      "query": "Q031",
+      "expected": "C040",
+      "logion": 55
+    },
+    {
+      "query": "Q032",
+      "expected": "C027",
+      "logion": 13
+    },
+    {
+      "query": "Q033",
+      "expected": "C053",
+      "logion": 5
+    },
+    {
+      "query": "Q034",
+      "expected": "C017",
+      "logion": 1
+    },
+    {
+      "query": "Q035",
+      "expected": "C042",
+      "logion": 69
+    },
+    {
+      "query": "Q036",
+      "expected": "C001",
+      "logion": 41
+    },
+    {
+      "query": "Q037",
+      "expected": "C097",
+      "logion": 97
+    },
+    {
+      "query": "Q038",
+      "expected": "C058",
+      "logion": 96
+    },
+    {
+      "query": "Q039",
+      "expected": "C010",
+      "logion": 72
+    },
+    {
+      "query": "Q040",
+      "expected": "C031",
+      "logion": 46
+    },
+    {
+      "query": "Q041",
+      "expected": "C112",
+      "logion": 73
+    },
+    {
+      "query": "Q042",
+      "expected": "C079",
+      "logion": 86
+    },
+    {
+      "query": "Q043",
+      "expected": "C065",
+      "logion": 23
+    },
+    {
+      "query": "Q044",
+      "expected": "C029",
+      "logion": 14
+    },
+    {
+      "query": "Q045",
+      "expected": "C032",
+      "logion": 8
+    },
+    {
+      "query": "Q046",
+      "expected": "C063",
+      "logion": 78
+    },
+    {
+      "query": "Q047",
+      "expected": "C095",
+      "logion": 10
+    },
+    {
+      "query": "Q048",
+      "expected": "C043",
+      "logion": 50
+    },
+    {
+      "query": "Q049",
+      "expected": "C061",
+      "logion": 114
+    },
+    {
+      "query": "Q050",
+      "expected": "C113",
+      "logion": 36
+    },
+    {
+      "query": "Q051",
+      "expected": "C047",
+      "logion": 109
+    },
+    {
+      "query": "Q052",
+      "expected": "C094",
+      "logion": 112
+    },
+    {
+      "query": "Q053",
+      "expected": "C067",
+      "logion": 26
+    },
+    {
+      "query": "Q054",
+      "expected": "C009",
+      "logion": 21
+    },
+    {
+      "query": "Q055",
+      "expected": "C072",
+      "logion": 113
+    },
+    {
+      "query": "Q056",
+      "expected": "C049",
+      "logion": 29
+    },
+    {
+      "query": "Q057",
+      "expected": "C068",
+      "logion": 43
+    },
+    {
+      "query": "Q058",
+      "expected": "C101",
+      "logion": 35
+    },
+    {
+      "query": "Q059",
+      "expected": "C037",
+      "logion": 81
+    },
+    {
+      "query": "Q060",
+      "expected": "C070",
+      "logion": 31
+    },
+    {
+      "query": "Q061",
+      "expected": "C077",
+      "logion": 24
+    },
+    {
+      "query": "Q062",
+      "expected": "C110",
+      "logion": 42
+    },
+    {
+      "query": "Q063",
+      "expected": "C018",
+      "logion": 3
+    },
+    {
+      "query": "Q064",
+      "expected": "C107",
+      "logion": 103
+    },
+    {
+      "query": "Q065",
+      "expected": "C109",
+      "logion": 102
+    },
+    {
+      "query": "Q066",
+      "expected": "C011",
+      "logion": 17
+    },
+    {
+      "query": "Q067",
+      "expected": "C069",
+      "logion": 75
+    },
+    {
+      "query": "Q068",
+      "expected": "C044",
+      "logion": 44
+    },
+    {
+      "query": "Q069",
+      "expected": "C111",
+      "logion": 15
+    },
+    {
+      "query": "Q070",
+      "expected": "C026",
+      "logion": 107
+    },
+    {
+      "query": "Q071",
+      "expected": "C015",
+      "logion": 111
+    },
+    {
+      "query": "Q072",
+      "expected": "C092",
+      "logion": 33
+    },
+    {
+      "query": "Q073",
+      "expected": "C003",
+      "logion": 105
+    },
+    {
+      "query": "Q074",
+      "expected": "C075",
+      "logion": 71
+    },
+    {
+      "query": "Q075",
+      "expected": "C104",
+      "logion": 80
+    },
+    {
+      "query": "Q076",
+      "expected": "C093",
+      "logion": 100
+    },
+    {
+      "query": "Q077",
+      "expected": "C076",
+      "logion": 7
+    },
+    {
+      "query": "Q078",
+      "expected": "C098",
+      "logion": 54
+    },
+    {
+      "query": "Q079",
+      "expected": "C062",
+      "logion": 12
+    },
+    {
+      "query": "Q080",
+      "expected": "C060",
+      "logion": 92
+    },
+    {
+      "query": "Q081",
+      "expected": "C045",
+      "logion": 89
+    },
+    {
+      "query": "Q082",
+      "expected": "C089",
+      "logion": 63
+    },
+    {
+      "query": "Q083",
+      "expected": "C114",
+      "logion": 9
+    },
+    {
+      "query": "Q084",
+      "expected": "C005",
+      "logion": 22
+    },
+    {
+      "query": "Q085",
+      "expected": "C088",
+      "logion": 65
+    },
+    {
+      "query": "Q086",
+      "expected": "C002",
+      "logion": 91
+    },
+    {
+      "query": "Q087",
+      "expected": "C052",
+      "logion": 70
+    },
+    {
+      "query": "Q088",
+      "expected": "C056",
+      "logion": 95
+    },
+    {
+      "query": "Q089",
+      "expected": "C025",
+      "logion": 64
+    },
+    {
+      "query": "Q090",
+      "expected": "C087",
+      "logion": 39
+    },
+    {
+      "query": "Q091",
+      "expected": "C059",
+      "logion": 48
+    },
+    {
+      "query": "Q092",
+      "expected": "C105",
+      "logion": 4
+    },
+    {
+      "query": "Q093",
+      "expected": "C091",
+      "logion": 52
+    },
+    {
+      "query": "Q094",
+      "expected": "C078",
+      "logion": 27
+    },
+    {
+      "query": "Q095",
+      "expected": "C064",
+      "logion": 62
+    },
+    {
+      "query": "Q096",
+      "expected": "C019",
+      "logion": 61
+    },
+    {
+      "query": "Q097",
+      "expected": "C004",
+      "logion": 93
+    },
+    {
+      "query": "Q098",
+      "expected": "C033",
+      "logion": 74
+    },
+    {
+      "query": "Q099",
+      "expected": "C074",
+      "logion": 87
+    },
+    {
+      "query": "Q100",
+      "expected": "C006",
+      "logion": 90
+    },
+    {
+      "query": "Q101",
+      "expected": "C036",
+      "logion": 82
+    },
+    {
+      "query": "Q102",
+      "expected": "C100",
+      "logion": 40
+    },
+    {
+      "query": "Q103",
+      "expected": "C082",
+      "logion": 19
+    },
+    {
+      "query": "Q104",
+      "expected": "C048",
+      "logion": 106
+    },
+    {
+      "query": "Q105",
+      "expected": "C106",
+      "logion": 37
+    },
+    {
+      "query": "Q106",
+      "expected": "C041",
+      "logion": 66
+    },
+    {
+      "query": "Q107",
+      "expected": "C013",
+      "logion": 57
+    },
+    {
+      "query": "Q108",
+      "expected": "C020",
+      "logion": 49
+    },
+    {
+      "query": "Q109",
+      "expected": "C073",
+      "logion": 110
+    },
+    {
+      "query": "Q110",
+      "expected": "C096",
+      "logion": 58
+    },
+    {
+      "query": "Q111",
+      "expected": "C008",
+      "logion": 99
+    },
+    {
+      "query": "Q112",
+      "expected": "C086",
+      "logion": 20
+    },
+    {
+      "query": "Q113",
+      "expected": "C071",
+      "logion": 108
+    },
+    {
+      "query": "Q114",
+      "expected": "C054",
+      "logion": 59
+    }
+  ],
+  "B": [
+    {
+      "query": "Q001",
+      "expected": "C064",
+      "logion": 38
+    },
+    {
+      "query": "Q002",
+      "expected": "C112",
+      "logion": 30
+    },
+    {
+      "query": "Q003",
+      "expected": "C071",
+      "logion": 1
+    },
+    {
+      "query": "Q004",
+      "expected": "C067",
+      "logion": 80
+    },
+    {
+      "query": "Q005",
+      "expected": "C111",
+      "logion": 24
+    },
+    {
+      "query": "Q006",
+      "expected": "C100",
+      "logion": 88
+    },
+    {
+      "query": "Q007",
+      "expected": "C024",
+      "logion": 14
+    },
+    {
+      "query": "Q008",
+      "expected": "C055",
+      "logion": 69
+    },
+    {
+      "query": "Q009",
+      "expected": "C003",
+      "logion": 13
+    },
+    {
+      "query": "Q010",
+      "expected": "C011",
+      "logion": 61
+    },
+    {
+      "query": "Q011",
+      "expected": "C025",
+      "logion": 47
+    },
+    {
+      "query": "Q012",
+      "expected": "C090",
+      "logion": 16
+    },
+    {
+      "query": "Q013",
+      "expected": "C006",
+      "logion": 36
+    },
+    {
+      "query": "Q014",
+      "expected": "C066",
+      "logion": 79
+    },
+    {
+      "query": "Q015",
+      "expected": "C045",
+      "logion": 104
+    },
+    {
+      "query": "Q016",
+      "expected": "C031",
+      "logion": 32
+    },
+    {
+      "query": "Q017",
+      "expected": "C036",
+      "logion": 81
+    },
+    {
+      "query": "Q018",
+      "expected": "C070",
+      "logion": 73
+    },
+    {
+      "query": "Q019",
+      "expected": "C061",
+      "logion": 15
+    },
+    {
+      "query": "Q020",
+      "expected": "C088",
+      "logion": 5
+    },
+    {
+      "query": "Q021",
+      "expected": "C035",
+      "logion": 75
+    },
+    {
+      "query": "Q022",
+      "expected": "C044",
+      "logion": 10
+    },
+    {
+      "query": "Q023",
+      "expected": "C077",
+      "logion": 99
+    },
+    {
+      "query": "Q024",
+      "expected": "C092",
+      "logion": 106
+    },
+    {
+      "query": "Q025",
+      "expected": "C087",
+      "logion": 102
+    },
+    {
+      "query": "Q026",
+      "expected": "C097",
+      "logion": 52
+    },
+    {
+      "query": "Q027",
+      "expected": "C057",
+      "logion": 78
+    },
+    {
+      "query": "Q028",
+      "expected": "C109",
+      "logion": 50
+    },
+    {
+      "query": "Q029",
+      "expected": "C086",
+      "logion": 90
+    },
+    {
+      "query": "Q030",
+      "expected": "C021",
+      "logion": 8
+    },
+    {
+      "query": "Q031",
+      "expected": "C053",
+      "logion": 113
+    },
+    {
+      "query": "Q032",
+      "expected": "C007",
+      "logion": 12
+    },
+    {
+      "query": "Q033",
+      "expected": "C015",
+      "logion": 72
+    },
+    {
+      "query": "Q034",
+      "expected": "C114",
+      "logion": 76
+    },
+    {
+      "query": "Q035",
+      "expected": "C058",
+      "logion": 4
+    },
+    {
+      "query": "Q036",
+      "expected": "C004",
+      "logion": 91
+    },
+    {
+      "query": "Q037",
+      "expected": "C030",
+      "logion": 66
+    },
+    {
+      "query": "Q038",
+      "expected": "C072",
+      "logion": 6
+    },
+    {
+      "query": "Q039",
+      "expected": "C093",
+      "logion": 59
+    },
+    {
+      "query": "Q040",
+      "expected": "C107",
+      "logion": 77
+    },
+    {
+      "query": "Q041",
+      "expected": "C082",
+      "logion": 39
+    },
+    {
+      "query": "Q042",
+      "expected": "C029",
+      "logion": 82
+    },
+    {
+      "query": "Q043",
+      "expected": "C102",
+      "logion": 43
+    },
+    {
+      "query": "Q044",
+      "expected": "C022",
+      "logion": 22
+    },
+    {
+      "query": "Q045",
+      "expected": "C060",
+      "logion": 107
+    },
+    {
+      "query": "Q046",
+      "expected": "C038",
+      "logion": 19
+    },
+    {
+      "query": "Q047",
+      "expected": "C104",
+      "logion": 27
+    },
+    {
+      "query": "Q048",
+      "expected": "C005",
+      "logion": 54
+    },
+    {
+      "query": "Q049",
+      "expected": "C110",
+      "logion": 65
+    },
+    {
+      "query": "Q050",
+      "expected": "C023",
+      "logion": 33
+    },
+    {
+      "query": "Q051",
+      "expected": "C073",
+      "logion": 23
+    },
+    {
+      "query": "Q052",
+      "expected": "C101",
+      "logion": 34
+    },
+    {
+      "query": "Q053",
+      "expected": "C037",
+      "logion": 109
+    },
+    {
+      "query": "Q054",
+      "expected": "C091",
+      "logion": 45
+    },
+    {
+      "query": "Q055",
+      "expected": "C033",
+      "logion": 68
+    },
+    {
+      "query": "Q056",
+      "expected": "C048",
+      "logion": 110
+    },
+    {
+      "query": "Q057",
+      "expected": "C084",
+      "logion": 49
+    },
+    {
+      "query": "Q058",
+      "expected": "C050",
+      "logion": 2
+    },
+    {
+      "query": "Q059",
+      "expected": "C054",
+      "logion": 74
+    },
+    {
+      "query": "Q060",
+      "expected": "C028",
+      "logion": 112
+    },
+    {
+      "query": "Q061",
+      "expected": "C051",
+      "logion": 35
+    },
+    {
+      "query": "Q062",
+      "expected": "C096",
+      "logion": 20
+    },
+    {
+      "query": "Q063",
+      "expected": "C063",
+      "logion": 89
+    },
+    {
+      "query": "Q064",
+      "expected": "C076",
+      "logion": 85
+    },
+    {
+      "query": "Q065",
+      "expected": "C020",
+      "logion": 114
+    },
+    {
+      "query": "Q066",
+      "expected": "C062",
+      "logion": 56
+    },
+    {
+      "query": "Q067",
+      "expected": "C098",
+      "logion": 67
+    },
+    {
+      "query": "Q068",
+      "expected": "C039",
+      "logion": 96
+    },
+    {
+      "query": "Q069",
+      "expected": "C052",
+      "logion": 62
+    },
+    {
+      "query": "Q070",
+      "expected": "C032",
+      "logion": 46
+    },
+    {
+      "query": "Q071",
+      "expected": "C043",
+      "logion": 100
+    },
+    {
+      "query": "Q072",
+      "expected": "C105",
+      "logion": 7
+    },
+    {
+      "query": "Q073",
+      "expected": "C014",
+      "logion": 60
+    },
+    {
+      "query": "Q074",
+      "expected": "C059",
+      "logion": 86
+    },
+    {
+      "query": "Q075",
+      "expected": "C099",
+      "logion": 95
+    },
+    {
+      "query": "Q076",
+      "expected": "C010",
+      "logion": 42
+    },
+    {
+      "query": "Q077",
+      "expected": "C074",
+      "logion": 84
+    },
+    {
+      "query": "Q078",
+      "expected": "C068",
+      "logion": 25
+    },
+    {
+      "query": "Q079",
+      "expected": "C012",
+      "logion": 26
+    },
+    {
+      "query": "Q080",
+      "expected": "C081",
+      "logion": 98
+    },
+    {
+      "query": "Q081",
+      "expected": "C018",
+      "logion": 101
+    },
+    {
+      "query": "Q082",
+      "expected": "C094",
+      "logion": 111
+    },
+    {
+      "query": "Q083",
+      "expected": "C009",
+      "logion": 63
+    },
+    {
+      "query": "Q084",
+      "expected": "C017",
+      "logion": 83
+    },
+    {
+      "query": "Q085",
+      "expected": "C065",
+      "logion": 51
+    },
+    {
+      "query": "Q086",
+      "expected": "C103",
+      "logion": 94
+    },
+    {
+      "query": "Q087",
+      "expected": "C080",
+      "logion": 108
+    },
+    {
+      "query": "Q088",
+      "expected": "C069",
+      "logion": 21
+    },
+    {
+      "query": "Q089",
+      "expected": "C008",
+      "logion": 48
+    },
+    {
+      "query": "Q090",
+      "expected": "C001",
+      "logion": 103
+    },
+    {
+      "query": "Q091",
+      "expected": "C083",
+      "logion": 57
+    },
+    {
+      "query": "Q092",
+      "expected": "C026",
+      "logion": 70
+    },
+    {
+      "query": "Q093",
+      "expected": "C034",
+      "logion": 58
+    },
+    {
+      "query": "Q094",
+      "expected": "C089",
+      "logion": 31
+    },
+    {
+      "query": "Q095",
+      "expected": "C013",
+      "logion": 11
+    },
+    {
+      "query": "Q096",
+      "expected": "C079",
+      "logion": 93
+    },
+    {
+      "query": "Q097",
+      "expected": "C040",
+      "logion": 97
+    },
+    {
+      "query": "Q098",
+      "expected": "C113",
+      "logion": 53
+    },
+    {
+      "query": "Q099",
+      "expected": "C075",
+      "logion": 105
+    },
+    {
+      "query": "Q100",
+      "expected": "C041",
+      "logion": 41
+    },
+    {
+      "query": "Q101",
+      "expected": "C042",
+      "logion": 40
+    },
+    {
+      "query": "Q102",
+      "expected": "C056",
+      "logion": 29
+    },
+    {
+      "query": "Q103",
+      "expected": "C016",
+      "logion": 18
+    },
+    {
+      "query": "Q104",
+      "expected": "C085",
+      "logion": 64
+    },
+    {
+      "query": "Q105",
+      "expected": "C095",
+      "logion": 17
+    },
+    {
+      "query": "Q106",
+      "expected": "C047",
+      "logion": 44
+    },
+    {
+      "query": "Q107",
+      "expected": "C046",
+      "logion": 55
+    },
+    {
+      "query": "Q108",
+      "expected": "C049",
+      "logion": 71
+    },
+    {
+      "query": "Q109",
+      "expected": "C106",
+      "logion": 28
+    },
+    {
+      "query": "Q110",
+      "expected": "C002",
+      "logion": 92
+    },
+    {
+      "query": "Q111",
+      "expected": "C027",
+      "logion": 87
+    },
+    {
+      "query": "Q112",
+      "expected": "C019",
+      "logion": 37
+    },
+    {
+      "query": "Q113",
+      "expected": "C108",
+      "logion": 3
+    },
+    {
+      "query": "Q114",
+      "expected": "C078",
+      "logion": 9
+    }
+  ],
+  "orders": {
+    "A": {
+      "q": [
+        51,
+        45,
+        34,
+        47,
+        16,
+        98,
+        79,
+        88,
+        38,
+        53,
+        83,
+        67,
+        25,
+        30,
+        68,
+        32,
+        94,
+        104,
+        60,
+        18,
+        6,
+        11,
+        2,
+        77,
+        76,
+        84,
+        85,
+        56,
+        28,
+        101,
+        55,
+        13,
+        5,
+        1,
+        69,
+        41,
+        97,
+        96,
+        72,
+        46,
+        73,
+        86,
+        23,
+        14,
+        8,
+        78,
+        10,
+        50,
+        114,
+        36,
+        109,
+        112,
+        26,
+        21,
+        113,
+        29,
+        43,
+        35,
+        81,
+        31,
+        24,
+        42,
+        3,
+        103,
+        102,
+        17,
+        75,
+        44,
+        15,
+        107,
+        111,
+        33,
+        105,
+        71,
+        80,
+        100,
+        7,
+        54,
+        12,
+        92,
+        89,
+        63,
+        9,
+        22,
+        65,
+        91,
+        70,
+        95,
+        64,
+        39,
+        48,
+        4,
+        52,
+        27,
+        62,
+        61,
+        93,
+        74,
+        87,
+        90,
+        82,
+        40,
+        19,
+        106,
+        37,
+        66,
+        57,
+        49,
+        110,
+        58,
+        99,
+        20,
+        108,
+        59
+      ],
+      "c": [
+        41,
+        91,
+        105,
+        93,
+        22,
+        90,
+        47,
+        99,
+        21,
+        72,
+        17,
+        88,
+        57,
+        28,
+        111,
+        84,
+        1,
+        3,
+        61,
+        49,
+        30,
+        34,
+        79,
+        11,
+        64,
+        107,
+        13,
+        83,
+        14,
+        68,
+        46,
+        8,
+        74,
+        2,
+        94,
+        82,
+        81,
+        45,
+        76,
+        55,
+        66,
+        69,
+        50,
+        44,
+        89,
+        6,
+        109,
+        106,
+        29,
+        38,
+        56,
+        70,
+        5,
+        59,
+        67,
+        95,
+        51,
+        96,
+        48,
+        92,
+        114,
+        12,
+        78,
+        62,
+        23,
+        18,
+        26,
+        43,
+        75,
+        31,
+        108,
+        113,
+        110,
+        87,
+        71,
+        7,
+        24,
+        27,
+        86,
+        77,
+        60,
+        19,
+        101,
+        25,
+        32,
+        20,
+        39,
+        65,
+        63,
+        16,
+        52,
+        33,
+        100,
+        112,
+        10,
+        58,
+        97,
+        54,
+        53,
+        40,
+        35,
+        98,
+        104,
+        80,
+        4,
+        37,
+        103,
+        85,
+        102,
+        42,
+        15,
+        73,
+        36,
+        9
+      ]
+    },
+    "B": {
+      "q": [
+        38,
+        30,
+        1,
+        80,
+        24,
+        88,
+        14,
+        69,
+        13,
+        61,
+        47,
+        16,
+        36,
+        79,
+        104,
+        32,
+        81,
+        73,
+        15,
+        5,
+        75,
+        10,
+        99,
+        106,
+        102,
+        52,
+        78,
+        50,
+        90,
+        8,
+        113,
+        12,
+        72,
+        76,
+        4,
+        91,
+        66,
+        6,
+        59,
+        77,
+        39,
+        82,
+        43,
+        22,
+        107,
+        19,
+        27,
+        54,
+        65,
+        33,
+        23,
+        34,
+        109,
+        45,
+        68,
+        110,
+        49,
+        2,
+        74,
+        112,
+        35,
+        20,
+        89,
+        85,
+        114,
+        56,
+        67,
+        96,
+        62,
+        46,
+        100,
+        7,
+        60,
+        86,
+        95,
+        42,
+        84,
+        25,
+        26,
+        98,
+        101,
+        111,
+        63,
+        83,
+        51,
+        94,
+        108,
+        21,
+        48,
+        103,
+        57,
+        70,
+        58,
+        31,
+        11,
+        93,
+        97,
+        53,
+        105,
+        41,
+        40,
+        29,
+        18,
+        64,
+        17,
+        44,
+        55,
+        71,
+        28,
+        92,
+        87,
+        37,
+        3,
+        9
+      ],
+      "c": [
+        103,
+        92,
+        13,
+        91,
+        54,
+        36,
+        12,
+        48,
+        63,
+        42,
+        61,
+        26,
+        11,
+        60,
+        72,
+        18,
+        83,
+        101,
+        37,
+        114,
+        8,
+        22,
+        33,
+        14,
+        47,
+        70,
+        87,
+        112,
+        82,
+        66,
+        32,
+        46,
+        68,
+        58,
+        75,
+        81,
+        109,
+        19,
+        96,
+        97,
+        41,
+        40,
+        100,
+        10,
+        104,
+        55,
+        44,
+        110,
+        71,
+        2,
+        35,
+        62,
+        113,
+        74,
+        69,
+        29,
+        78,
+        4,
+        86,
+        107,
+        15,
+        56,
+        89,
+        38,
+        51,
+        79,
+        80,
+        25,
+        21,
+        73,
+        1,
+        6,
+        23,
+        84,
+        105,
+        85,
+        99,
+        9,
+        93,
+        108,
+        98,
+        39,
+        57,
+        49,
+        64,
+        90,
+        102,
+        5,
+        31,
+        16,
+        45,
+        106,
+        59,
+        111,
+        17,
+        20,
+        52,
+        67,
+        95,
+        88,
+        34,
+        43,
+        94,
+        27,
+        7,
+        28,
+        77,
+        3,
+        50,
+        65,
+        24,
+        30,
+        53,
+        76
+      ]
+    }
+  }
+}
