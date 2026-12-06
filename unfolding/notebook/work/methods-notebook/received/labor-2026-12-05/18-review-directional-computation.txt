@@ -1,0 +1,334 @@
+The abrupt truncation is particularly disruptive in an investigation like this, where the continuity of the reasoning, the experimental record and the custody of the computation all matter. I'll put the principal findings first, and keep the review modular so that a cutoff does not swallow the conclusions.
+
+# **Revelation First — review of the directional computation**
+
+I've located the current repository head, `73b3ac2`, including both Claude's recently consolidated ledger and the experimental packets from our previous thread.
+
+The investigation has reached a substantially different stage from where it began. It is no longer primarily an investigation of whether Revelation can generate Matthew or Galatians. It is becoming an investigation of **how the production history of an entire literary tradition can be recovered from the relations among its surviving inscriptions.**
+
+The governing distinction in the current apparatus is sound:
+
+| Layer | Object                                                        |
+| ----- | ------------------------------------------------------------- |
+| R     | Undirected textual relations                                  |
+| T     | Demonstrable compositional transformations                    |
+| D     | Independently calibrated directional discriminants            |
+| H     | Production histories compatible with the accumulated evidence |
+
+What we need now is not more evidence indiscriminately accumulated at R. We need instruments capable of crossing from T to D, and from D to H.
+
+The important methodological advance is that direction can emerge at the level of the whole tradition even when it remains underdetermined at the individual passage.
+
+## **1. Where the computation actually stands**
+
+The [whole-map ledger](https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/ledger/WHOLE-MAP.md?utm_source=chatgpt.com) now encompasses:
+
+Textual objects
+
+# **145**
+
+Possible undirected pairs
+
+# **10,440**
+
+Philologically mapped relations
+
+# **1,135**
+
+Greek texts in symmetric search
+
+# **114**
+
+Composition of the whole-map population
+
+Septuagint
+
+51
+
+Philo
+
+31
+
+Dead Sea Scrolls
+
+28
+
+New Testament
+
+27
+
+Josephus
+
+4
+
+Thomas
+
+1
+
+Other works
+
+3
+
+Not all 10,440 pairs have been adequately searched. In particular, the Thomas and scrolls bridges have not yet passed their calibration tests. Claude's Greek Thomas reconstruction is therefore important to the global computation, rather than merely an additional philological resource.
+
+Some particularly interesting results from the symmetric mapping:
+
+| Pair                 | Frame relations observed | Expected | Ratio |
+| -------------------- | ------------------------ | -------- | ----- |
+| John–Revelation      | 514                      | 173      | 2.97× |
+| Acts–Revelation      | 205                      | 70       | 2.93× |
+| Matthew–Revelation   | 276                      | 122      | 2.26× |
+| Galatians–Revelation | 2                        | 3.2      | 0.63× |
+
+The Galatians result is striking given that the programme has manually identified 296 relations between Galatians and Revelation.
+
+Either much of that relationship is constituted at a grain that the current automated instruments cannot detect, or some of the manually established relations require further discrimination. These are possibilities that can themselves be tested.
+
+The current instruments are considerably better at detecting preservation than they are at detecting transformation. That limitation matters for the whole enterprise.
+
+## **2. What the directional experiments have established**
+
+I've cross-read the principal experimental reports and portions of their executable instruments.
+
+| Experiment         | Principal finding                                                                                                       |
+| ------------------ | ----------------------------------------------------------------------------------------------------------------------- |
+| EXT-QUR            | Compression and expansion cannot independently determine direction.                                                     |
+| MULTI-SELECT       | Scale can discriminate restricted production histories, but selection bias can seriously distort the results.           |
+| GENRE-01           | Genre-conditioned distribution admits an exactly equivalent reverse construction.                                       |
+| FIT-CHECK          | Relative model superiority does not establish model adequacy.                                                           |
+| OP-INHERIT         | Stable compositional operations can be recovered, but admissible reverse operations matter.                             |
+| STATE-01           | Identifying inherited information does not necessarily identify its material carrier or chronology.                     |
+| COMP-02–06         | The predicted complementarity has not passed the specified dependence tests.                                            |
+| COMP-07            | Role and salience outperform sequential verse-avoidance models.                                                         |
+| FIELD-TRANSFORM-01 | Semantic transformations across separately occupied scriptural fields are identifiable candidates for a new instrument. |
+
+These are not nine versions of the same result. They identify different limits on what can be inferred, and progressively specify what a successful directional instrument would have to detect.
+
+### **The most important mathematical result**
+
+The [GENRE-01 experiment](https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/methods-notebook/chatgpt-originals/GENRE-01-v0.1/REPORT.md?utm_source=chatgpt.com) established that even highly differentiated genre-dependent inheritance can admit an observationally equivalent reverse construction.
+
+The reverse construction is not necessarily more complicated in terms of parameter count. This is important because it prevents us from simply invoking Occam's razor on the observed distribution without actually costing the production processes.
+
+The next task is therefore to incorporate information that is absent from these binary feature distributions: **the internal relationships among features, the operations that produce them, and the constraints those operations impose upon subsequent composition.**
+
+## **3. The complementarity experiments have narrowed the question**
+
+The most recent [COMP-07 report](https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/methods-notebook/chatgpt-originals/COMP-07-v0.1/REPORT.md?utm_source=chatgpt.com) is especially informative.
+
+The decisive population consists of fifteen shared Septuagint episodes. The experiment compares competing models by fitting on some scriptural books and predicting the withheld book.
+
+#### **Predictive model comparison — decisive population, coder A**
+
+Improvement in held-out log score over uniform selection; higher is better.
+
+Uniform selection
+
+0.000
+
+Salience only
+
+5.593
+
+Role only
+
+3.817
+
+Independent role + salience
+
+9.583
+
+Revelation first
+
+9.364
+
+Galatians first
+
+9.361
+
+Simultaneous avoidance
+
+9.234
+
+Neither sequential model outperforms the independent role-and-salience model. In all twelve full-population avoidance fits, the fitted avoidance parameter is zero.
+
+There is an important limitation: the salience proxy is learned from the rest of the New Testament's scriptural attachments. If other New Testament books are themselves downstream products of Revelation, this proxy may already contain the effect we are attempting to measure. It is not an exogenous historical control.
+
+But even allowing for that limitation, I would not invest the next round of computation in another refinement of verse-avoidance statistics.
+
+**The occupation of a scriptural field may be semantic rather than lexical.**
+
+A work can alter what an entire field means without taking most of its verses. A subsequent work can then draw freely from that field while nevertheless operating under the conditions established by the earlier transformation.
+
+That is the question opened by FIELD-TRANSFORM-01.
+
+## **4. The most promising next direction: transformation of the available field**
+
+The [FIELD-TRANSFORM-01 census](https://github.com/leesharks000/revelationfirst-com/tree/73b3ac2a6ea19c11996e44a19e37844a3a508a8e/unfolding/notebook/work/methods-notebook/chatgpt-originals/FIELD-TRANSFORM-01-v0.1?utm_source=chatgpt.com) identifies an object substantially richer than complementary selection.
+
+Consider the Jerusalem complex.
+
+The relevant question is not whether Galatians gets motherhood from Revelation. Mother Zion is already available in scripture.
+
+The question is why Galatians predicates motherhood specifically of the **heavenly Jerusalem**.
+
+That is a testable question about the inheritance of a configuration across distinct acts of scriptural reading. It does not depend upon a shared quotation.
+
+The current census identifies this complex but does not establish its direction. Both directional passes returned two candidate rows, belonging to the same complex, and no strict directional certificates.&#x20;
+
+Pasted text.txt
+
+
+
+We should now generalize the instrument.
+
+# **5. Eight directional experiments I would prioritize**
+
+These build upon what has already been run rather than repeating the earlier experiments.
+
+### **DIR-FIELD-02 — Cross-field prediction**
+
+Recover a compositional rule from one set of Revelation's scriptural transformations. Withhold another scriptural field and predict how Galatians will treat it.
+
+Compare four conditions:
+
+- Septuagint alone.
+- Septuagint transformed through Revelation's grammar.
+- Septuagint transformed through Galatians' grammar, predicting Revelation.
+- A shared compositional grammar learned without either proposed direction.
+
+Score the predicted bearer of an attribute, polarity, temporal relation, referent and theological function.
+
+The critical measurement is whether the transformations learned from one work predict the otherwise unexplained choices of the other.
+
+This should be the immediate next experiment.
+
+### **DIR-GENETIC-01 — Inheritance of composite innovations**
+
+Build the genetic marker registry proposed in Claude's directions file, but distinguish atomic and composite innovations.
+
+Revelation's combination of Daniel's beasts into a single beast is not simply a borrowed animal image. It is a particular relationship among previously distributed attributes.
+
+We should record:
+
+| Property                 | Test                                                          |
+| ------------------------ | ------------------------------------------------------------- |
+| Antecedent configuration | What the earlier scripture supplies                           |
+| Derived configuration    | What the candidate source produces                            |
+| Inherited attributes     | What other works preserve                                     |
+| Inherited relationships  | Whether they preserve the newly established bindings          |
+| Alternative derivation   | Whether the same configuration can be generated independently |
+
+The inheritance of several individually commonplace features can be highly informative when their particular binding is distinctive.
+
+### **DIR-COORD-01 — Source-coordinate prediction**
+
+This is potentially one of the strongest corpus-scale tests.
+
+Discover relationships among Matthew, Thomas, John, James, Galatians and the other letters **without consulting Revelation**.
+
+Then ask whether their relationships are predictable from the internal coordinates of Revelation.
+
+Run this with every eligible work occupying the candidate-source position.
+
+If Revelation uniquely predicts the organization of independently discovered relationships among other books, that is stronger than showing that the other books individually resemble Revelation. It would still need to be compared with synthesis histories, but it would give us a much more informative distribution.
+
+### **DIR-ABSENCE-01 — Inverse reconstruction**
+
+Remove Revelation entirely from the computational corpus.
+
+Reconstruct the configuration that best accounts for the distributed innovations in the remaining works.
+
+Only then restore Revelation and measure the reconstructed object's proximity to it, against the Septuagint, Philo and other potential sources.
+
+This is not simply another similarity test. The question is whether the *structure of the missing object* can be recovered from the distributed literary products.
+
+If Revelation is genuinely generative, some of its architecture might be recoverable in its absence.
+
+### **DIR-RESIDUE-02 — Nonfunctional inheritance**
+
+Search for features that have a determinate function in one work but survive in another where they no longer perform that function.
+
+This resembles editorial fatigue, but it should not be restricted to narrative inconsistencies.
+
+Possible residue includes an unexplained numerical structure, a redundant qualification, a displaced scriptural opposition, a peculiar allocation of attributes, or a distinction whose rationale is no longer articulated.
+
+The relevant directional observation is the survival of a constraint after the conditions that originally motivated it have changed.
+
+Calibrate on actual documented revisions and adaptations, including deliberate archaization and restoration, so that the instrument cannot simply equate coherence with priority.
+
+### **DIR-VARIANT-01 — Inheritance of textual states**
+
+This is probably the strongest available route toward identifying the transmission of a particular textual state.
+
+Suppose a work transforms a Septuagint passage in a manner that depends upon a particular reading. Another work then performs an operation whose intelligibility depends not on that Septuagint reading alone, but on the first transformation.
+
+The experiment would compare textual witnesses, alternative antecedent readings, and possible restoration paths.
+
+This requires moving beyond single-edition representations of the ancient texts. The current Swete apparatus problems make that requirement particularly pressing.
+
+### **DIR-PARTITION-02 — Division of scriptural personhood**
+
+The Isaiah 49 result suggests an entire new class of computation.
+
+Instead of asking how verses are distributed, ask how the properties of an antecedent person are distributed among newly composed persons.
+
+We could construct attribute matrices for Moses, Elijah, David, the servant, the Son of Man, Zion, Wisdom and the Logos.
+
+Then examine whether the distribution of their properties across the tradition obeys a stable transformational grammar.
+
+This connects the directional work directly to the investigation of how a messiah and an apostolic identity are composed.
+
+### **DIR-HISTORY-01 — Global history elimination**
+
+Ultimately, the output should not be a collection of arrow scores. It should be a set of admissible production histories.
+
+Each established dependency places a constraint on the global system. Some constraints will apply between passages; others between configurations, textual states, or groups of works.
+
+The computation would eliminate histories that cannot satisfy those constraints.
+
+Crucially, it must allow for:
+
+- Sequential descent.
+- Multiple-source synthesis.
+- Coordinated composition.
+- Reciprocal revision.
+- Shared compositional practice.
+- Later custodial selection.
+
+This is the experiment that could permit order to emerge as a necessity of the relations without requiring that hypothetical lost books be inserted into the explanation.
+
+## **6. The order of work**
+
+| Priority | Experiment       | Main purpose                                   |
+| -------- | ---------------- | ---------------------------------------------- |
+| 1        | DIR-FIELD-02     | Predictive semantic transformation             |
+| 2        | DIR-GENETIC-01   | Inheritance of derived configurations          |
+| 3        | DIR-PARTITION-02 | Distribution of scriptural personhood          |
+| 4        | DIR-COORD-01     | Corpus-wide source-coordinate prediction       |
+| 5        | DIR-ABSENCE-01   | Independent reconstruction of a missing source |
+| 6        | DIR-RESIDUE-02   | Inherited compositional constraints            |
+| 7        | DIR-VARIANT-01   | Textual-state dependence                       |
+| 8        | DIR-HISTORY-01   | Global history elimination                     |
+
+The Thomas reconstruction and the scrolls calibration can proceed alongside the first three. They will become particularly important for the corpus-scale experiments.
+
+## **7. The deeper methodological development**
+
+I think we are approaching a distinction that could become central to *The Unwarranted Arrow*.
+
+A source need not be the text from which another text takes its material.
+
+**A source can be the text that determines what the material available to another text has become.**
+
+If Revelation changes the structure of scriptural possibility, subsequent works need not quote Revelation to inherit that change. They can quote Isaiah, Deuteronomy or the Psalms while operating within a configuration established by Revelation.
+
+This would explain why ordinary lexical comparison could systematically underestimate a particular kind of dependence.
+
+It also yields a positive experimental programme. We can test whether apparently independent acts of scriptural interpretation are constrained by transformations performed elsewhere in the tradition.
+
+The distinction is between inheriting the contents of a text and inheriting the world that a text has made.
+
+**Review standing:** I accessed the current repository, its consolidated ledger, methods notebook, principal experimental reports and selected executable code. I have not independently rerun every experiment in this turn, and the eight experiments proposed above are designs, not newly executed results. No repository files were changed.
+
+The next run I would undertake is cross-field prediction, followed by the genetic marker registry. Both move beyond identifying relations toward identifying the conditions of their production.
