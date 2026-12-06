@@ -53,3 +53,44 @@ Seal: SEAL-THO-02.md (17c34401…), sealed before the run. Instrument: tho02.py;
 - Revelation is at the null (9 against 8.7).
 
 **Next (THO-03, to be sealed):** take the frame out of the score. Either remove the speech-frame roots (λέγω, Ἰησοῦς, μαθητής, εἶπον) by a rule fixed in advance, or score only Thomas's content after its frame, as the papyri delimit it. Then rerun the text-level map.
+
+## 5. THO-03: the speech frame taken out
+
+Seal: SEAL-THO-03.md (09680064…), sealed before the run. The author, 02:58: "yup. tho 03". Instrument: tho03.py (THO-02 with one change); output tho03.json; log tho03.log.
+
+**The change.** A frame set, fixed from the roots the Greek Thomas carries, is removed from every saying: Jesus, say, disciple, Didymos Judas Thomas, Simon Peter, Mary, James, Matthew. Content names stay (John the Baptist, Adam, Israel).
+
+| | THO-02 (D) | **THO-03 (D)** | THO-03 (N) |
+|---|---|---|---|
+| named Synoptic locus in the top 100 | 55 of 77 | **58 of 77 (75%)**, null 4.0% | 58 of 77 |
+| median rank of the named locus | 7 (null 3,398) | **7** (null 3,906) | 8 |
+| R1 | holds | **holds** | holds |
+| sayings whose top unit is a gospel verse carrying "say" with "Jesus" or "disciples" (a check by root, reported) | 15 of 116 | **3 of 116** | |
+
+**The text-level map, tested rows (excess ≥ 3, obs ≥ 3), run D:**
+
+| text | obs | exp | excess | ratio |
+|---|---|---|---|---|
+| John | 77 | 63.9 | 13.1 | 1.21 |
+| Luke | 74 | 62.8 | 11.2 | 1.18 |
+| Matthew | 72 | 62.8 | 9.2 | 1.15 |
+| Mark | 50 | 42.0 | 8.0 | 1.19 |
+| **Revelation** | **16** | **12.1** | **3.9** | **1.33** |
+| LXX Ezekiel | 26 | 22.6 | 3.4 | 1.15 |
+| 1 John | 15 | 11.8 | 3.2 | 1.27 |
+
+In run N (no NT backoff), Revelation stands at 15 against 12.1: excess 2.9, just under the entry rule. That relation partly rests on T4-NT words.
+
+**What changed.**
+- With the frame gone, Revelation enters the Thomas row for the first time; it stood at the null in THO-02. Its ratio is the highest of the tested rows, though small. John moves to the top of the gospels. 2 Esdras drops out: its THO-02 excess was frame.
+- The best-unit lists now carry content:
+  - saying 17 → 1 Cor 2:9 (what eye has not seen), the received parallel;
+  - 5 → Luke 12:2 (nothing hidden);
+  - 1 → Rev 9:6 (they will seek death and not find it, beside "will not taste death");
+  - 19 → Rev 22:14 (the right to the tree of life, beside the five trees in paradise);
+  - 16 → Rev 2:16 (the sword);
+  - 85 → Rev 5:12 (worthy);
+  - 2 → Rev 12:8; 96 → Rev 13:9 (who has an ear); 108 → Rev 14:5.
+- These seven Revelation units in sayings' top fives are places to read, not tested pairs.
+
+**Standing.** THO-03 is the Thomas layer for the whole map: calibrated by rank, frame-free. Its tested rows enter with obs, exp and excess.
