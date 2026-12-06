@@ -348,3 +348,17 @@ The bearing of the methods results on it: production and custody are separable c
   - **Part II is new.** It holds the cumulative record across the Plato–Aristotle, Aristotle–Theophrastus and New Testament lines (§9). A lexical instrument sees what a transformation keeps: maker count is not determined by style (Chatterton as Rowley 0.864, three tragedians 0.872), and direction-like lexical statistics are inconsistent on known pairs. §11 states what a relational and transform test must satisfy, with a table of what has partly worked.
   - **The review was checked.** Taken: the criterion as organizer, convergence (§6), track records, restriction admissibility. Not taken: "hub count is evidence against the source" (the likelihood ratio is one), and an unargued direction of model-reader proxy error.
   - **LABOR's concurrent v0.3 (0807912) was folded in and checked.** One correction: within three choices 17 Antioch logia are missed by every reader, the exception being 89 only; logion 111 has no hit in either arm (`score.json`).
+- 2026-12-06 ~15:40 UTC. **The author, 10:22:** "associated working files. so working files related to the relations kernel there, working files related to the methods paper there." Each work now has its own `ARCHIVE-SPEC.json`, and `scripts/archive_working_files.py` builds an archive and manifest from a spec at a commit.
+  - #1813 attaches 266 files and references the methods paper's 231 by hash.
+  - The methods paper's spec attaches 397.
+- **10:29–10:30.** Two items pasted and checked:
+  - **A review of the #1813 v2.0 draft.** Taken:
+    - the count reconciliation (210 relations; 243 by book, since 33 relations reach more than one book; Matthew's 185 against the ledger's 158), with new test H11;
+    - "unseen" defined;
+    - the seat defect marked in the layer table;
+    - selection and the general limit of the symmetric grains;
+    - the John frame lead (Q21);
+    - what a citation denotes.
+
+    Not taken: changing the date field. The archive keeps the first issue for records reissued in place.
+  - **LABOR's v0.3 again.** Its remaining items were folded into v0.4 in place. One correction to our own record: the Revelation entry in THO-03 rests partly on NT-derived roots (run N: 15 against 12.1, under the entry rule). It is corrected in WHOLE-MAP §3.4, in #1813, and in the paper.

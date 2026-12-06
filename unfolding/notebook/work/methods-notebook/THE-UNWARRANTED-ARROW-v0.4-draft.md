@@ -55,6 +55,16 @@ Not a deposit. v0.1 (`chatgpt-originals/UNWARRANTED-ARROW-v0.1/`), v0.2 and v0.3
 
 ### 0.2 LABOR's v0.3, checked
 
+**A second pass, 6 December 10:30.** The author pasted LABOR's v0.3 again. Its items not taken in the first pass were checked against the files and are now in:
+- **The Revelation entry in THO-03 rests partly on NT-derived roots** (§9.6). With them removed (run N), Revelation stands at 15 against 12.1, just under the entry rule. Checked: `THO-01-RESULTS.md` l. 82.
+- **GTH-02's precision is .390, and of its sealed checks B2 fails** (the NT backoff places a Coptic Jonah on Luke). Checked: `GTH-RESULTS.md` ll. 28, 33.
+- **The K2 cells and the scope of the query-type term** (§15.2): it includes genre, granularity and the distribution of blocks, not genre alone.
+- **R1's reading as one viable non-directional explanation**, not a measure of how much of the real effect is book identity (§15.3).
+- **The address and the reading** (§13): record alternative source spans beside the key; failure at the address is not failure of reading.
+- **What #1813's tests check** (work owed): the archive and the kernel, not the correctness of readings.
+
+LABOR's figure of sixteen misses within three choices is still corrected to seventeen (below).
+
 **Taken, checked against the files:**
 - **The controls' intervals** (§15.2), from `ctl/RA-CTL-01-RESULTS.md`:
   - K1 agreement is .948 against .996, difference −.048 (90% interval −.096 to −.008);
@@ -522,9 +532,13 @@ Two corpora had to be brought into Greek before any instrument could read them.
   - Frame-driven top hits fell from 15 to 3 of 116.
   - The named loci held at 58 of 77, median rank 7, against a null of 4.0% and median rank 3,906.
   - Revelation entered the Thomas row for the first time (16 against 12.1 expected, ratio 1.33, the highest). With the frame in, it had stood at the null.
+  - **That entry rests partly on NT-derived roots.** With the 2% of words filled from the Sahidic NT removed (run N), Revelation stands at 15 against 12.1, just under the entry rule. The NT backoff is the lexicon's known lean: through it a Coptic Jonah lands on Luke (GTH-02 check B2, failed).
+  - The input is a Greek-root sequence derived by rule in Coptic order, not an extant Greek Thomas. GTH-02's held-out recall is .421, its precision .390.
 - **The scrolls** were read through a Greek–Hebrew bridge.
   - MAP-TS-01 and -02 failed. Their redeal null kept each scroll's vocabulary and so subtracted the very words that place a scroll on its book: 11 biblical scrolls placed, then 20 of 54.
   - MAP-TS-03 compared each pair with both texts' general rates (a contingency expectation) and limited each Greek feature to its top Hebrew lexeme. It placed 8 of 10 pesharim on their own books (sealed threshold 7) and 88 of 108 biblical scrolls.
+
+Calibration of book retrieval does not make each entered pair a validated transformation, or a separately significant result. The pairs are places to read.
 
 The lesson of the bridges is the lesson of the section in small. A lexical score reads whatever vocabulary dominates the text, and in a sayings gospel that is the frame of saying. What the null holds fixed decides what the instrument can see: hold a text's vocabulary fixed and you subtract its relations.
 
@@ -714,7 +728,14 @@ The black box gives the sequence a material means. That local function is inspec
 - **Thomas 96 → Antioch 97:** 5 of 6 Thomas-query readers place the leaven with the pandemic, "hidden small agent spreading through the whole mass".
 - **Thomas 97 → Antioch 76:** 4 of 6 place the emptying jar with a loss discovered only at the end.
 
-The design key numbers one saying to one. The readers find the operations distributed differently across the receiving work: the operation of 57 in 97, the operation of 96 in 97, the operation of 109 in 57. These off-number convergences are places to read. They are also a different literary object from the same-number key: the distribution of operations across a work made through another.
+Two readers querying Antioch 9 also choose Thomas 10, following the viral agent that binds Antioch 9 and 10. The design key numbers one saying to one. The readers find the operations distributed differently across the receiving work: the operation of 57 in 97, the operation of 96 in 97, the operation of 109 in 57. These off-number convergences are places to read. They are also a different literary object from the same-number key: the distribution of operations across a work made through another.
+
+These are convergences of readers, not production traces. They may record any of three things:
+- distributed inheritance;
+- the receiving work's internal binding of separate fields;
+- systematic reader error.
+
+The maker's record and further reading must decide. The numbered key stays as it is, with the proposed alternative source spans recorded beside it. What the result already shows is that the choice of an address as the gold unit can hide the object of recognition. **The trial may score a successful literary reading as a failed address recovery. Failure at the address is not failure of reading.**
 
 **Thomas 66 and Antioch 66.** The rejected stone becomes the cornerstone. Antioch 66 declares "This is the machine. I am a ghost." The rejected student and the conservatory that rejects its own founder, in the preceding logia, make exclusion and constitutive authority pertinent. The declaration alone does not assert either. A direct local derivation is unresolved. A reading is not made rigorous by making every instance confirm it.
 
@@ -784,13 +805,17 @@ The argument predicts an asymmetry of localization or convergence within establi
 | Daniel OG / Theodotion (comparator) | — | +0.007 | — |
 | Antioch ← Thomas, 114 × 114 | yes | +0.03 (k = 3) | +0.03 |
 | Josephus ← Kingdoms, whole protocol (RA-CTL-01 K1): middling alignments, aligned-only decoys | yes | **−0.048** (−0.096 to −0.008) | 0.000 |
-| Feist reciprocal pair (K2): one vision, derivative in one pair and source in the other | yes, both ways | direction term +0.027 (−0.044 to 0.099); query-type term −0.223 (−0.294 to −0.149) | not measured |
+| Feist reciprocal pair (K2): one vision, derivative in one pair and source in the other; k = 3 adjusted agreement, life-query against vision-query, .304 and .554 in M1, .337 and .532 in M2 | yes, both ways | direction term +0.027 (−0.044 to 0.099); query-type term −0.223 (−0.294 to −0.149); at k = 1 the direction term is −0.090 (−0.219 to 0.041) | not measured |
 | Galatians–Revelation, degree-preserving random map (R1): 7,780 double swaps, no original edge kept | no relation | +0.046 (−0.050 to 0.142) | chance (first choice .072 and .078) |
 | Galatians–Revelation, matched decoys (RA-GR-02) | under test | +0.05 | **+0.18** |
 
-Two notes on the RA-CAL-01 and RA-GR rows:
+RA-CTL-01 was sealed and built before its 48 fresh readers ran: 12 for K1, 24 for K2, 12 for R1. A query-count correction to K1 was recorded in an addendum before any reader ran.
+
+Notes on the rows:
 - **RA-CAL-01's agreement statistic counted subsets as perfect overlap, and selected lexical anchors brought the task to ceiling.** These are development results.
 - **RA-GR-01 was confounded.** 93% of one arm's decoys were mapped verses, against 42% in the other. RA-GR-02 was sealed after the confound was found and reran that arm with matched decoys.
+- **K2's query-type term** includes genre, granularity and the uneven distribution of blocks. It is not to be read as genre alone. The vision-query advantage persists when the direction of production reverses.
+- **R1** shows that a random assignment reproduces the sign and size of the agreement gap. That gives a viable non-directional explanation of the gap. It does not measure how much of the real map's effect is due to the identity of the books.
 
 ### 15.3 Standing
 
@@ -818,7 +843,7 @@ The arrow is held as a marked instrument, as the author put it on 6 December, 02
 1. A consistent sign on known pairs off the ceiling, of several kinds and both orientations.
 2. Absence of the effect on random and degree-preserving maps.
 3. A reciprocal design in which genre and the queried side are crossed with direction, and direction survives.
-4. An alignment established independently of the author's reading: for Galatians–Revelation, a mapping drawn blind from the Revelation side and run both ways.
+4. An alignment established independently of the author's reading: for Galatians–Revelation, a mapping drawn blind from the Revelation side and run both ways. Outside the dispute, a known-provenance pair mapped independently from both sides tests the same mechanism.
 5. Readers from more than one model family, and human readers.
 6. Replication on a different author pair, with genre-matched controls.
 
@@ -952,6 +977,8 @@ This draft precedes the independent calibration programme it describes.
 - the completion-of-abandoned-execution search with its denominator and a blind judge;
 - a census of the field's validation literature, to say case by case whether its practice adds warranted restrictions;
 - full bibliographic collation.
+
+**What #1813 v2.0 is to this paper:** a dated snapshot of the working hub, not proof of its interpretations. Its integrity tests check the archive and the kernel, not the correctness of any reading.
 
 **Verification so far:**
 - Figures from the Plato–Aristotle and Aristotle–Theophrastus lines are as the four readers extracted them, each quote checked by script against its record. They were not recomputed for this draft.
