@@ -1,0 +1,186 @@
+{
+ "seal": "87ff0f82acb6d30fb8176da458b80a566f6043f4b00a6bbf26fe8fb24e95c161",
+ "H": {
+  "rank_z": 98,
+  "holds": false
+ },
+ "pair_1_21": {
+  "pair": "1-21",
+  "obs": 8,
+  "exp": 8.5,
+  "z": -0.16,
+  "ratio": 0.94,
+  "types": {
+   "KEEP": 2,
+   "EXCHANGE": 5,
+   "INVERT": 1
+  },
+  "rank_z": 98
+ },
+ "rank_ratio": 83,
+ "exchange_share_1_21": 0.625,
+ "exchange_share_median": 0.8,
+ "top10": [
+  {
+   "pair": "5-10",
+   "obs": 36,
+   "exp": 17.2,
+   "z": 4.41,
+   "ratio": 2.09,
+   "types": {
+    "EXCHANGE": 30,
+    "KEEP": 4,
+    "INVERT": 2
+   },
+   "rank_z": 1
+  },
+  {
+   "pair": "12-15",
+   "obs": 19,
+   "exp": 7.0,
+   "z": 4.24,
+   "ratio": 2.71,
+   "types": {
+    "EXCHANGE": 16,
+    "KEEP": 3
+   },
+   "rank_z": 2
+  },
+  {
+   "pair": "8-12",
+   "obs": 41,
+   "exp": 23.2,
+   "z": 3.62,
+   "ratio": 1.77,
+   "types": {
+    "EXCHANGE": 39,
+    "KEEP": 2
+   },
+   "rank_z": 3
+  },
+  {
+   "pair": "12-14",
+   "obs": 21,
+   "exp": 9.5,
+   "z": 3.55,
+   "ratio": 2.21,
+   "types": {
+    "EXCHANGE": 19,
+    "KEEP": 2
+   },
+   "rank_z": 4
+  },
+  {
+   "pair": "8-15",
+   "obs": 27,
+   "exp": 14.4,
+   "z": 3.21,
+   "ratio": 1.88,
+   "types": {
+    "EXCHANGE": 25,
+    "KEEP": 1,
+    "TURN": 1
+   },
+   "rank_z": 5
+  },
+  {
+   "pair": "14-15",
+   "obs": 37,
+   "exp": 22.7,
+   "z": 2.94,
+   "ratio": 1.63,
+   "types": {
+    "KEEP": 7,
+    "EXCHANGE": 24,
+    "INVERT": 2,
+    "TURN": 4
+   },
+   "rank_z": 6
+  },
+  {
+   "pair": "1-12",
+   "obs": 12,
+   "exp": 4.9,
+   "z": 2.92,
+   "ratio": 2.45,
+   "types": {
+    "EXCHANGE": 10,
+    "TURN": 1,
+    "INVERT": 1
+   },
+   "rank_z": 7
+  },
+  {
+   "pair": "15-19",
+   "obs": 10,
+   "exp": 3.8,
+   "z": 2.83,
+   "ratio": 2.63,
+   "types": {
+    "EXCHANGE": 7,
+    "KEEP": 2,
+    "TURN": 1
+   },
+   "rank_z": 8
+  },
+  {
+   "pair": "5-12",
+   "obs": 17,
+   "exp": 8.5,
+   "z": 2.76,
+   "ratio": 2.0,
+   "types": {
+    "EXCHANGE": 16,
+    "KEEP": 1
+   },
+   "rank_z": 9
+  },
+  {
+   "pair": "10-14",
+   "obs": 19,
+   "exp": 9.9,
+   "z": 2.76,
+   "ratio": 1.92,
+   "types": {
+    "EXCHANGE": 13,
+    "INVERT": 3,
+    "KEEP": 3
+   },
+   "rank_z": 10
+  }
+ ],
+ "relations_1_21": [
+  {
+   "rel": "KEEP ιησο φανερ ιησο",
+   "loci": "1:31 / 21:1"
+  },
+  {
+   "rel": "EXCHANGE μαθ ακολουθ ιησο πετρ",
+   "loci": "1:37 / 21:19"
+  },
+  {
+   "rel": "KEEP ιησο λεγ μαθ",
+   "loci": "1:38 / 21:5"
+  },
+  {
+   "rel": "INVERT μαθ λεγ ιησο",
+   "loci": "1:38 / 21:5"
+  },
+  {
+   "rel": "EXCHANGE μαθ λεγ ιησο πετρ",
+   "loci": "1:38 / 21:7"
+  },
+  {
+   "rel": "EXCHANGE δυο ακολουθ ιησο πετρ",
+   "loci": "1:40 / 21:19"
+  },
+  {
+   "rel": "EXCHANGE ιησο θελ ερχ μεν",
+   "loci": "1:43 / 21:22"
+  },
+  {
+   "rel": "EXCHANGE φιλιππ ακολουθ ιησο πετρ",
+   "loci": "1:43 / 21:19"
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
-"rule": "JOHN-REL-01 (post hoc, unsealed; 6 December 2026). John against Philo and the scrolls, read by configuration, not by word.\nA configuration is a set of slots that must all stand in one window: NT verse with its neighbours; a Philo section;\na Septuagint verse with its neighbours (NT and LXX: 2 either side, 5 verses); a non-biblical scroll line with its neighbours (3 lines, same scroll). Every unit of every\ncorpus is read on the same rule. Expected = windows x product of slot rates (independence); obs/exp reported with loci.\nGreek slots are regexes on accent-stripped forms; Hebrew slots are ETCBC lexemes (glex, points stripped); the P configurations are Greek only (דבר and כהן are not λόγος and ἀρχιερεύς).\nSeat caution: the Philo text files interleave the critical apparatus with the sections; apparatus Greek can enter a window.",
+"rule": "JOHN-REL-01 (post hoc, unsealed; 6 December 2026; the L configurations added the same day for JOHN-WORKING J5.5 and J5.7). John against Philo and the scrolls, read by configuration, not by word.\nA configuration is a set of slots that must all stand in one window: NT verse with its neighbours; a Philo section;\na Septuagint verse with its neighbours (NT and LXX: 2 either side, 5 verses); a non-biblical scroll line with its neighbours (3 lines, same scroll). Every unit of every\ncorpus is read on the same rule. Expected = windows x product of slot rates (independence); obs/exp reported with loci.\nGreek slots are regexes on accent-stripped forms; Hebrew slots are ETCBC lexemes (glex, points stripped); the P configurations are Greek only (דבר and כהן are not λόγος and ἀρχιερεύς).\nSeat caution: the Philo text files interleave the critical apparatus with the sections; apparatus Greek can enter a window.",
 "windows": {
 "NT": 7943,
 "PHILO": 7901,
@@ -794,16 +794,16 @@
 "what": "the Logos as shepherd (John 10)",
 "corpora": {
 "NT": {
-"obs": 2,
-"exp": 2.61
+"obs": 3,
+"exp": 3.29
 },
 "LXX": {
-"obs": 8,
-"exp": 5.85
+"obs": 10,
+"exp": 6.83
 },
 "PHILO": {
 "obs": 7,
-"exp": 5.44
+"exp": 5.66
 }
 },
 "units": {
@@ -829,6 +829,13 @@
 "9"
 ]
 },
+"LXX:Ζαχαρίας": {
+"n": 2,
+"loci": [
+"11:11",
+"12:1"
+]
+},
 "LXX:Ἰεζεκιήλ": {
 "n": 2,
 "loci": [
@@ -846,6 +853,12 @@
 "n": 1,
 "loci": [
 "13:22"
+]
+},
+"NT:Rev": {
+"n": 1,
+"loci": [
+"19:13"
 ]
 },
 "PHILO:De_agricultura": {
@@ -866,6 +879,12 @@
 "44"
 ]
 },
+"LXX:Παραλειπομένων_Αʹ": {
+"n": 1,
+"loci": [
+"11:3"
+]
+},
 "LXX:Παραλειπομένων_Βʹ": {
 "n": 1,
 "loci": [
@@ -876,12 +895,6 @@
 "n": 1,
 "loci": [
 "18:15"
-]
-},
-"LXX:Ζαχαρίας": {
-"n": 1,
-"loci": [
-"12:1"
 ]
 }
 }
@@ -1978,6 +1991,919 @@
 "n": 1,
 "loci": [
 "50:11"
+]
+}
+}
+},
+"L1": {
+"slots": [
+"SHEPH",
+"SHEEP",
+"VOICE"
+],
+"what": "the shepherd, the sheep, the voice (John 10:3-4, 16, 27)",
+"corpora": {
+"NT": {
+"obs": 3,
+"exp": 0.02
+},
+"LXX": {
+"obs": 10,
+"exp": 0.23
+},
+"PHILO": {
+"obs": 1,
+"exp": 0.01
+}
+},
+"units": {
+"LXX:Ἱερεμίας": {
+"n": 7,
+"loci": [
+"10:21",
+"27:44",
+"29:20",
+"32:20",
+"32:21",
+"32:22",
+"40:12"
+]
+},
+"NT:John": {
+"n": 3,
+"loci": [
+"10:2",
+"10:14",
+"10:16"
+]
+},
+"LXX:Ζαχαρίας": {
+"n": 3,
+"loci": [
+"11:2",
+"11:4",
+"11:5"
+]
+},
+"PHILO:De_mutatione_nominum": {
+"n": 1,
+"loci": [
+"110"
+]
+}
+}
+},
+"L1b": {
+"slots": [
+"SHEPH",
+"SHEEP",
+"ONE"
+],
+"what": "one shepherd, one flock (John 10:16; Ezek 34:23, 37:24)",
+"corpora": {
+"NT": {
+"obs": 10,
+"exp": 0.36
+},
+"LXX": {
+"obs": 53,
+"exp": 2.74
+},
+"PHILO": {
+"obs": 6,
+"exp": 0.17
+}
+},
+"units": {
+"LXX:Ἱερεμίας": {
+"n": 11,
+"loci": [
+"10:21",
+"23:1",
+"23:2",
+"23:4",
+"27:6",
+"27:44",
+"29:20",
+"32:20",
+"32:21",
+"32:22",
+"40:12"
+]
+},
+"LXX:Γένεσις": {
+"n": 9,
+"loci": [
+"13:7",
+"30:31",
+"30:36",
+"37:2",
+"37:13",
+"38:12",
+"43:32",
+"46:32",
+"46:34"
+]
+},
+"LXX:Ζαχαρίας": {
+"n": 8,
+"loci": [
+"11:2",
+"11:4",
+"11:5",
+"11:7",
+"11:9",
+"11:15",
+"11:16",
+"11:18"
+]
+},
+"LXX:Ἰεζεκιήλ": {
+"n": 7,
+"loci": [
+"34:2",
+"34:7",
+"34:8",
+"34:9",
+"34:10",
+"34:12",
+"34:23"
+]
+},
+"LXX:Ψαλμοί": {
+"n": 5,
+"loci": [
+"48:15",
+"77:71",
+"77:72",
+"79:2",
+"151:1"
+]
+},
+"NT:John": {
+"n": 3,
+"loci": [
+"10:2",
+"10:14",
+"10:16"
+]
+},
+"NT:Matt": {
+"n": 3,
+"loci": [
+"9:36",
+"25:32",
+"26:31"
+]
+},
+"LXX:Ἔξοδος": {
+"n": 3,
+"loci": [
+"2:16",
+"2:17",
+"3:1"
+]
+},
+"NT:Mark": {
+"n": 2,
+"loci": [
+"6:34",
+"14:27"
+]
+},
+"PHILO:De_sacrificiis_Abelis_et_Caini": {
+"n": 2,
+"loci": [
+"48",
+"50"
+]
+},
+"LXX:Βασιλειῶν_Αʹ": {
+"n": 2,
+"loci": [
+"17:34",
+"25:16"
+]
+},
+"LXX:Ἰουδίθ": {
+"n": 2,
+"loci": [
+"8:26",
+"11:19"
+]
+},
+"LXX:Ἠσαΐας": {
+"n": 2,
+"loci": [
+"61:5",
+"63:11"
+]
+},
+"NT:1Pet": {
+"n": 1,
+"loci": [
+"2:25"
+]
+},
+"NT:Heb": {
+"n": 1,
+"loci": [
+"13:20"
+]
+},
+"PHILO:Quod_deterius_potiori_insidiari_soleat": {
+"n": 1,
+"loci": [
+"5"
+]
+},
+"PHILO:Quod_deus_sit_immutabilis": {
+"n": 1,
+"loci": [
+"119"
+]
+},
+"PHILO:De_agricultura": {
+"n": 1,
+"loci": [
+"44"
+]
+},
+"PHILO:De_mutatione_nominum": {
+"n": 1,
+"loci": [
+"110"
+]
+},
+"LXX:Ἀριθμοί": {
+"n": 1,
+"loci": [
+"27:17"
+]
+},
+"LXX:Βασιλειῶν_Βʹ": {
+"n": 1,
+"loci": [
+"7:7"
+]
+},
+"LXX:Παραλειπομένων_Βʹ": {
+"n": 1,
+"loci": [
+"18:16"
+]
+},
+"LXX:Μιχαίας": {
+"n": 1,
+"loci": [
+"5:6"
+]
+}
+}
+},
+"L2": {
+"slots": [
+"SHEPH",
+"WATER",
+"LIFE"
+],
+"what": "the shepherd leads to the water of life (Rev 7:17; Ps 22 LXX)",
+"corpora": {
+"NT": {
+"obs": 1,
+"exp": 0.06
+},
+"LXX": {
+"obs": 0,
+"exp": 0.26
+},
+"PHILO": {
+"obs": 0,
+"exp": 0.02
+}
+},
+"units": {
+"NT:Rev": {
+"n": 1,
+"loci": [
+"7:17"
+]
+}
+}
+},
+"L3": {
+"slots": [
+"OPEN",
+"GRAVE"
+],
+"what": "the graves opened (Ezek 37:12-13; John 5:28, 11:38-44)",
+"corpora": {
+"NT": {
+"obs": 1,
+"exp": 0.53
+},
+"LXX": {
+"obs": 1,
+"exp": 0.38
+},
+"PHILO": {
+"obs": 0,
+"exp": 0.03
+}
+},
+"units": {
+"NT:Matt": {
+"n": 1,
+"loci": [
+"27:52"
+]
+},
+"LXX:Ἰεζεκιήλ": {
+"n": 1,
+"loci": [
+"37:12"
+]
+}
+}
+},
+"L4": {
+"slots": [
+"PIERCE",
+"SEE"
+],
+"what": "they will see whom they pierced (John 19:37; Rev 1:7; Zech 12:10)",
+"corpora": {
+"NT": {
+"obs": 2,
+"exp": 0.74
+},
+"LXX": {
+"obs": 3,
+"exp": 1.59
+},
+"PHILO": {
+"obs": 3,
+"exp": 0.64
+}
+},
+"units": {
+"NT:John": {
+"n": 1,
+"loci": [
+"19:37"
+]
+},
+"NT:Rev": {
+"n": 1,
+"loci": [
+"1:7"
+]
+},
+"PHILO:Legum_allegoriarum_libri_i_iii": {
+"n": 1,
+"loci": [
+"242"
+]
+},
+"PHILO:De_Cherubim": {
+"n": 1,
+"loci": [
+"32"
+]
+},
+"PHILO:De_Posteritate_Caini": {
+"n": 1,
+"loci": [
+"183"
+]
+},
+"LXX:Ἀριθμοί": {
+"n": 1,
+"loci": [
+"22:29"
+]
+},
+"LXX:Κριταί_(Cod._Alexandrinus)": {
+"n": 1,
+"loci": [
+"9:54"
+]
+},
+"LXX:Παραλειπομένων_Αʹ": {
+"n": 1,
+"loci": [
+"10:4"
+]
+}
+}
+},
+"L5": {
+"slots": [
+"RIVER",
+"WATER",
+"LIVE"
+],
+"what": "rivers of living water (John 7:38; Zech 14:8; Rev 22:1)",
+"corpora": {
+"NT": {
+"obs": 1,
+"exp": 0.02
+},
+"LXX": {
+"obs": 2,
+"exp": 0.28
+},
+"PHILO": {
+"obs": 0,
+"exp": 0.04
+}
+},
+"units": {
+"LXX:Δανιήλ_(translatio_Graeca)": {
+"n": 2,
+"loci": [
+"12:5",
+"12:7"
+]
+},
+"NT:John": {
+"n": 1,
+"loci": [
+"7:38"
+]
+}
+}
+},
+"L5b": {
+"slots": [
+"RIVER",
+"WATER",
+"LIFE"
+],
+"what": "the river of the water of life (Rev 22:1)",
+"corpora": {
+"NT": {
+"obs": 3,
+"exp": 0.03
+},
+"LXX": {
+"obs": 3,
+"exp": 0.54
+},
+"PHILO": {
+"obs": 0,
+"exp": 0.05
+}
+},
+"units": {
+"NT:Rev": {
+"n": 3,
+"loci": [
+"16:4",
+"22:1",
+"22:2"
+]
+},
+"LXX:Παροιμίαι": {
+"n": 1,
+"loci": [
+"18:4"
+]
+},
+"LXX:Ἐκκλησιαστικός": {
+"n": 1,
+"loci": [
+"40:16"
+]
+},
+"LXX:Ἰεζεκιήλ": {
+"n": 1,
+"loci": [
+"31:15"
+]
+}
+}
+},
+"L6": {
+"slots": [
+"MANNA",
+"BREAD"
+],
+"what": "manna and bread (John 6:31, 49, 58; Exod 16)",
+"corpora": {
+"NT": {
+"obs": 3,
+"exp": 0.16
+},
+"LXX": {
+"obs": 5,
+"exp": 0.57
+},
+"PHILO": {
+"obs": 2,
+"exp": 0.07
+}
+},
+"units": {
+"LXX:Ἔξοδος": {
+"n": 3,
+"loci": [
+"16:31",
+"16:32",
+"16:33"
+]
+},
+"NT:John": {
+"n": 2,
+"loci": [
+"6:31",
+"6:49"
+]
+},
+"NT:Heb": {
+"n": 1,
+"loci": [
+"9:4"
+]
+},
+"PHILO:Legum_allegoriarum_libri_i_iii": {
+"n": 1,
+"loci": [
+"174"
+]
+},
+"PHILO:De_congressu_eruditionis_gratia": {
+"n": 1,
+"loci": [
+"170"
+]
+},
+"LXX:Δευτερονόμιον": {
+"n": 1,
+"loci": [
+"8:3"
+]
+},
+"LXX:Ψαλμοί": {
+"n": 1,
+"loci": [
+"77:24"
+]
+}
+}
+},
+"L6b": {
+"slots": [
+"MANNA",
+"HIDDEN"
+],
+"what": "the hidden manna (Rev 2:17)",
+"corpora": {
+"NT": {
+"obs": 1,
+"exp": 0.05
+},
+"LXX": {
+"obs": 0,
+"exp": 0.13
+},
+"PHILO": {
+"obs": 0,
+"exp": 0.04
+}
+},
+"units": {
+"NT:Rev": {
+"n": 1,
+"loci": [
+"2:17"
+]
+}
+}
+},
+"L7": {
+"slots": [
+"SEEK",
+"LOVE",
+"HOLD"
+],
+"what": "seeking the beloved and holding (Song 3:1-4; John 20:15-17)",
+"corpora": {
+"NT": {
+"obs": 0,
+"exp": 0.84
+},
+"LXX": {
+"obs": 3,
+"exp": 0.99
+},
+"PHILO": {
+"obs": 0,
+"exp": 0.15
+}
+},
+"units": {
+"LXX:Παροιμίαι": {
+"n": 1,
+"loci": [
+"8:17"
+]
+},
+"LXX:Ἆσμα": {
+"n": 1,
+"loci": [
+"3:2"
+]
+},
+"LXX:Ἐκκλησιαστικός": {
+"n": 1,
+"loci": [
+"4:11"
+]
+}
+}
+},
+"L8": {
+"slots": [
+"VINE",
+"FLAME"
+],
+"what": "the vine and the fire (John 15:6; Ezek 15:4-6; Rev 14:18)",
+"corpora": {
+"NT": {
+"obs": 4,
+"exp": 0.74
+},
+"LXX": {
+"obs": 14,
+"exp": 8.31
+},
+"PHILO": {
+"obs": 2,
+"exp": 1.48
+}
+},
+"units": {
+"LXX:Ψαλμοί": {
+"n": 3,
+"loci": [
+"77:47",
+"79:15",
+"104:33"
+]
+},
+"LXX:Ἰεζεκιήλ": {
+"n": 3,
+"loci": [
+"15:2",
+"15:6",
+"19:10"
+]
+},
+"NT:John": {
+"n": 2,
+"loci": [
+"15:4",
+"15:5"
+]
+},
+"NT:Rev": {
+"n": 2,
+"loci": [
+"14:18",
+"14:19"
+]
+},
+"LXX:Κριταί_(Cod._Alexandrinus)": {
+"n": 2,
+"loci": [
+"9:13",
+"15:5"
+]
+},
+"PHILO:De_ebrietate": {
+"n": 1,
+"loci": [
+"223"
+]
+},
+"PHILO:De_fuga_et_inventione": {
+"n": 1,
+"loci": [
+"176"
+]
+},
+"LXX:Ἔξοδος": {
+"n": 1,
+"loci": [
+"22:5"
+]
+},
+"LXX:Ἀμώς": {
+"n": 1,
+"loci": [
+"4:9"
+]
+},
+"LXX:Μιχαίας": {
+"n": 1,
+"loci": [
+"1:6"
+]
+},
+"LXX:Ἠσαΐας": {
+"n": 1,
+"loci": [
+"5:1"
+]
+},
+"LXX:Ἱερεμίας": {
+"n": 1,
+"loci": [
+"52:16"
+]
+},
+"LXX:Θρῆνοι": {
+"n": 1,
+"loci": [
+"2:6"
+]
+}
+}
+},
+"L8b": {
+"slots": [
+"VINE",
+"BRANCH"
+],
+"what": "the vine and its branches or clusters (John 15:2-6; Rev 14:18)",
+"corpora": {
+"NT": {
+"obs": 5,
+"exp": 0.03
+},
+"LXX": {
+"obs": 11,
+"exp": 0.42
+},
+"PHILO": {
+"obs": 10,
+"exp": 0.11
+}
+},
+"units": {
+"PHILO:De_somniis_lib_i_ii_": {
+"n": 4,
+"loci": [
+"159",
+"171",
+"191",
+"199"
+]
+},
+"LXX:Ἰεζεκιήλ": {
+"n": 4,
+"loci": [
+"17:6",
+"17:7",
+"17:8",
+"19:10"
+]
+},
+"NT:John": {
+"n": 3,
+"loci": [
+"15:1",
+"15:4",
+"15:5"
+]
+},
+"NT:Rev": {
+"n": 2,
+"loci": [
+"14:18",
+"14:19"
+]
+},
+"LXX:Γένεσις": {
+"n": 2,
+"loci": [
+"40:9",
+"40:10"
+]
+},
+"PHILO:Quod_deterius_potiori_insidiari_soleat": {
+"n": 1,
+"loci": [
+"106"
+]
+},
+"PHILO:De_ebrietate": {
+"n": 1,
+"loci": [
+"222"
+]
+},
+"PHILO:De_mutatione_nominum": {
+"n": 1,
+"loci": [
+"162"
+]
+},
+"PHILO:De_Josepho": {
+"n": 1,
+"loci": [
+"91"
+]
+},
+"PHILO:De_vita_Mosis_lib_i_ii_": {
+"n": 1,
+"loci": [
+"231"
+]
+},
+"PHILO:De_virtutibus": {
+"n": 1,
+"loci": [
+"28"
+]
+},
+"LXX:Δευτερονόμιον": {
+"n": 1,
+"loci": [
+"32:32"
+]
+},
+"LXX:Ὠδαί": {
+"n": 1,
+"loci": [
+"2:32"
+]
+},
+"LXX:Ἆσμα": {
+"n": 1,
+"loci": [
+"7:8"
+]
+},
+"LXX:Ἰωήλ": {
+"n": 1,
+"loci": [
+"1:7"
+]
+},
+"LXX:Ἱερεμίας": {
+"n": 1,
+"loci": [
+"31:32"
+]
+}
+}
+},
+"L8c": {
+"slots": [
+"VINE",
+"PRESS"
+],
+"what": "the vine and the winepress (Rev 14:19; Isa 63:2-3)",
+"corpora": {
+"NT": {
+"obs": 3,
+"exp": 0.04
+},
+"LXX": {
+"obs": 2,
+"exp": 0.35
+},
+"PHILO": {
+"obs": 0,
+"exp": 0.01
+}
+},
+"units": {
+"NT:Rev": {
+"n": 2,
+"loci": [
+"14:18",
+"14:19"
+]
+},
+"NT:Matt": {
+"n": 1,
+"loci": [
+"21:33"
+]
+},
+"LXX:Ἰωήλ": {
+"n": 1,
+"loci": [
+"2:22"
+]
+},
+"LXX:Ἱερεμίας": {
+"n": 1,
+"loci": [
+"31:32"
 ]
 }
 }

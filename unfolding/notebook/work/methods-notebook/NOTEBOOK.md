@@ -428,3 +428,12 @@ The bearing of the methods results on it: production and custody are separable c
   - Sealed: `john/DESIGN-J41-AND-TYPING.sealed.md`, sha256 9c7aa3b6a055e9a25415a988755f82dcf3306c7e094d94f2ee26aada0253a3cf. It types the corrections by object (only the external class is scored) and gives the John 20 complex four histories (PRAXIS's rhetorical staging added) with a decision rule.
   - The epistles table (J2.7) is rebuilt on RELn and the repaired-seat THO-03 and MAP-TS-03.
   - APERTURE-01 is designed (J5.0), not sealed.
+
+- 6 December, the methods paper v0.5 under Talos Morrow (Lee Sharks, 13:02), and John's owed items (13:03).
+  - `THE-UNWARRANTED-ARROW-v0.5-draft.md` (v0.4 kept). §0 v0.5; §9.5 the next grain's limit; §9.6 THO-03's rerun; §9.9 the seats (new); §11.1 items 7–8 (audited seats; the form of relation an instrument can see); §11.2 the configuration census and APERTURE-01; §16.3 marked correction worked on John, with J3's first-reader result. Rulings quoted by name.
+  - John v0.7:
+    - J3 run by the first reader: H1 and H2 both fail. The external objects lie with the Synoptics and Thomas; Revelation holds John's replacements (C1 Rev 2:25; C5 Rev 21:22, 22:17). The replacement column is unsealed.
+    - APERTURE-01 sealed (87ff0f82…) and run: fails, 1–21 ranks 98th of 210 at the frame grain.
+    - JOHN-REL-01's L configurations (shepherd, pierced, living water, manna, garden, vine, graves): John 19:37 and Rev 1:7 share ἐξεκέντησαν against Swete's κατωρχήσαντο; Rev 7:17 holds the Lamb shepherding to springs of the water of life; the true vine against the vine of the earth.
+    - J2.8 John's relation map by layer.
+    - Blind packets for Q21 and T1 sealed (`SEAL-BLIND-READERS.md`, d662438a…), with the keys hashed; awaiting readers.

@@ -1,8 +1,15 @@
 # The Johannine Aperture: How to Write the Gospel of John from Revelation
 
-Working file v0.6 (formerly *How to Write John from Revelation and Thomas*). Title the author's, 11:36. The subtitle names Revelation as the generative source. Thomas stays in the file as the position John answers (J4), and the generation (J5.8) uses both.
+Working file v0.7 (formerly *How to Write John from Revelation and Thomas*). Title the author's, 11:36. The subtitle names Revelation as the generative source. Thomas stays in the file as the position John answers (J4), and the generation (J5.8) uses both.
 
 Working file, not a deposit. Opened 6 December 2026; v0.2 and v0.3 the same day.
+
+**v0.7 changes.** The owed items addressed (Lee Sharks, 13:03: "and address the owed on john").
+- J3 is run by the first reader. The sealed lines fail both ways, and the result is new: the objects John corrects are held by the Synoptics and Thomas, and the formulations John puts in their place are held by Revelation (C1, C5).
+- APERTURE-01 was sealed and run. It fails: John 1 and 21 rank 98th of 210 chapter pairs at the frame measure.
+- J2.3 is read on new configurations, and J2.4 completed for the high priest, the shepherd and the vine.
+- J2.8 is John's full relation map by layer.
+- The two second readings are prepared as blind packets, with their keys hashed and their rules sealed (`SEAL-BLIND-READERS.md`).
 
 **v0.6 changes.** PRAXIS's review of v0.5 and LABOR's reading of the aperture, both checked against the seats before entry.
 - From LABOR: J0.1 has the opening and close of the Gospel as homologous scenes, verified in Nestle 1904. Two of them are distinctive in the NT: the wording ἐκ τῶν μαθητῶν αὐτοῦ δύο stands only at 1:35 and 21:2, and Σὺ τίς εἶ; as a question of identity only at 1:19, 8:25 and 21:12. The aperture's functions are handed on.
@@ -87,7 +94,12 @@ The identity question asked of John at the opening is the question no one needs 
 
 The Gospel opens the aperture and ends by distributing its functions. LABOR's caution is kept: this is a compositional relation, and it does not require that Peter's father be the Baptist.
 
-**Standing.** The aperture is a reading. It rests on the seat table (J2.0), the #1217 frame and the homologies above, all checked in the seat. The instruments have not confirmed it: the name's role-acts with Revelation stand at 3 against 6.7, which the within-book null cannot judge (J2.0). APERTURE-01 (J5) is the test of the Gospel's own architecture.
+**Standing.** The aperture is a reading. It rests on the seat table (J2.0), the #1217 frame and the homologies above, all checked in the seat. The instruments have not confirmed it: the name's role-acts with Revelation stand at 3 against 6.7, which the within-book null cannot judge (J2.0). APERTURE-01, the test of the Gospel's own architecture, was sealed and run (`SEAL-APERTURE-01.md`, sha256 87ff0f82…; `aperture01.py`).
+- **It fails.** At REL-02's frame grain, with names allowed in their roles, John 1 against John 21 holds 8 distinct relations against 8.5 expected (z −0.16). That ranks 98th of 210 chapter pairs; by ratio it is 83rd.
+- The pairs that stand highest are 5–10, 12–15, 8–12, 12–14 and 8–15: the discourses of judgment and the shepherd, and the farewell.
+- 1–12 stands 7th (12 against 4.9): the opening against the close of the public ministry.
+
+The homologies of J0.1 are rare phrases and named figures (Σὺ τίς εἶ;, ἐκ τῶν μαθητῶν αὐτοῦ δύο, Ἀκολούθει μοι, Σίμων Ἰωάνου). The frame grain does not see them: the act-and-role measure is blind where the words are exact. The aperture stands as a reading of the seat, which the frame instrument does not reach.
 
 ## J1. The received account, in full
 
@@ -219,10 +231,29 @@ Two further ties:
 
 ### J2.3 John and the Septuagint
 
-*A placeholder: the relations are owed at J5.7.*
+*Read on JOHN-REL-01's added configurations (L1–L8, 6 December), the same window rule across the NT, Swete and Philo.*
+
+- **The shepherd.** "The shepherd, the sheep, the voice" stands in the NT only in John 10 (10:2, 14, 16). In the Septuagint it stands in Jeremiah (10:21; 23 with the shepherds who scatter) and Zechariah 11 (the shepherd of the flock doomed to slaughter): 3 and 10 against 0.02 and 0.2. "One shepherd" stands at Ezek 34:23 and 37:24 and John 10:16.
+- **Revelation 7:17 holds in one verse what John distributes across three chapters.** The Lamb shepherds them (ποιμανεῖ) and leads them to springs of the water of life. Revelation alone in the NT has the shepherd with the water of life (L2: 1 against 0.06). The received source is Isa 49:10, whose hunger, thirst and sun Rev 7:16 quotes; in Isaiah the one who leads is God. John has:
+  - the Lamb (1:29, 36);
+  - the shepherd (10);
+  - the spring of water welling to life (4:14).
+- **The pierced.** "They will see whom they pierced" stands in the NT at John 19:37 and Rev 1:7, with ἐξεκέντησαν in both. Swete's Zech 12:10 reads ἐπιβλέψονται πρός με ἀνθʼ ὧν κατωρχήσαντο, "because they danced in mockery", with no piercing. John and Revelation share a reading against the Septuagint; the received account gives it to a revised Greek or the Hebrew (ἐκκεντέω is Theodotion's). Rev 1:7 also keeps the Septuagint's κόψονται, which John does not, and which Matt 24:30 has.
+- **Living water.** "Rivers of living water" (ποταμοί… ὕδατος ζῶντος) stands in the NT only at John 7:38. "The river of the water of life" stands only in Revelation (22:1; with 22:17). Zech 14:8 has ὕδωρ ζῶν without a river.
+- **The manna.**
+  - The manna as bread stands in Exodus 16:31–33, Deut 8:3, Ps 77:24, John 6:31, 49 and Heb 9:4.
+  - The hidden manna stands only at Rev 2:17, with a new name written.
+  - Philo makes the manna the Logos (J2.4).
+- **The garden.** The CFG cell with the Song of Songs is read: John 19:39–41 (myrrh and aloes, a garden, the burial) against Song 4:14–16 (myrrh, aloes, a garden). The seeking in the garden at John 20:15–17 against Song 3:1–4 is not reached at this rule. The Song seeks and holds (ἐκράτησα αὐτὸν καὶ οὐκ ἀφήσω); John is told not to hold (μή μου ἅπτου). Read here, that is a TURN.
+- **The vine.**
+  - The vine and the fire stand at Ezek 15:4–6 (the vine's wood given to the fire) and 19:10–14, Ps 79:15, John 15:4–6 and Rev 14:18–19.
+  - John: "I am the true vine" (15:1). The branch that does not remain is cast out and dries, and they gather them and cast them into the fire (εἰς τὸ πῦρ βάλλουσιν, 15:6).
+  - Revelation: the angel with authority over fire calls the harvest. "The vine of the earth" is gathered and cast (ἔβαλεν) into the winepress of the wrath of God (14:18–19).
+  - The true vine against the vine of the earth, with the same gathering and casting: read here as an EXCHANGE, not yet a sealed relation.
+- **The opened graves.** Ezek 37:12 (ἀνοίγω τὰ μνήματα) meets only Matt 27:52 at this rule. John 5:28 and 11:38–44 have the tomb and the voice, not the opening.
+- **Received quotations** (Westcott–Hort and Swete 1900): Psalms (13 and 6), Isaiah (5 and 4), Exodus, Zechariah, Ezekiel, Numbers, Genesis, Micah.
 
 - **Received quotations** (Westcott–Hort and Swete 1900): Psalms (13 and 6), Isaiah (5 and 4), Exodus, Zechariah, Ezekiel, Numbers, Genesis, Micah.
-- **CFG:** Song of Songs, 3 configurations against an expectation near zero. Unread.
 
 ### J2.4 John and Philo
 
@@ -269,6 +300,11 @@ Every unit of every corpus is read on the same rule: the NT, Swete, Philo's 31 t
 5. **The spring of the water of life.** In the NT the configuration is John 4:14 and Rev 7:17, 21:6: 4 against 0.03. Philo has it once, *Fug.* 197–198 (God the πηγὴ ζωῆς, Jer 2:13). Philo's own figure, the Logos as spring, stands 32 times; neither book takes it. **This is a John–Revelation relation that Philo does not mediate.**
 
 **On the counts.** The general Logos configurations (with God and the beginning, with the world, with light, with life) sit near their expectation in Philo, because λόγος and θεός are everywhere there. The relation lies in the particular configurations: the sword (Revelation alone, *De Cherubim* alone); the tree of life; the names of *Conf.* 146; the paraclete of *Mos.* 2.134.
+
+**Owed items, read (JOHN-REL-01, repaired seat).**
+- **The high priest.** The Logos as high priest (Philo, *Fug.* 108–118, *Migr.* 102; on the census 9 against 7.0) is Hebrews' configuration in the NT, not John's. In John the high priest is Caiaphas, who prophesies one death for the nation (11:49–52).
+- **The shepherd through *Agr.* 51.** Philo has God the shepherd and king setting the Logos, the firstborn son, over the flock. In John the Logos (1:1–14), the only-begotten (1:14, 18) and the shepherd (10) stand in different chapters. The census window finds them together only in Philo. John's are the same members held apart.
+- **The vine.** Philo's vine is the soul's or Israel's, in the dreams of the cupbearer (*Somn.* 2.159–199; L8b: 10 against 0.11). Neither John nor Revelation takes Philo's vine. Their vines answer Ezekiel's and each other's (J2.3).
 
 ### J2.5 John and the scrolls
 
@@ -351,8 +387,8 @@ The configurations do not by themselves give direction. A shared milieu read ind
 ### J2.6 John and the other Gospels
 
 - **REL, raw frame matches (verse pairs):** Matthew 5,515 against 2,895; Mark 3,756 against 2,366; Luke 3,085 against 1,819. Corrected, the Synoptics stand *below* their expectation once a formula counts once (J2.1: Matthew 987 against 1,747).
-- **PHR:** Luke 32 against 0.2.
-- **CFG:** Mark 6, Luke 4, Matthew 3.
+- **PHR** (rerun on the repaired seats): Matthew 73 against 0.17, Mark 61, Luke 38.
+- **CFG** (rerun): Mark 6, Luke 4, Matthew 4.
 
 These are the close-parallel relations the symmetric grains are built to see.
 
@@ -405,6 +441,27 @@ The author, 10:43: "the theory is bifurcating and i still dont know where or how
 
 If the dialectic has the epistles at one step, these relations say they are not one body at this grain. LABOR's reading, from J2.4 and J2.5: 1 John holds two antecedent configurations in less transformed form (the paired spirits of 1QS; the Son as advocate of *Mos.* 2.134). The epistles' relations may then mark different compositional functions within one project, rather than one chronological stage called *the epistles*. If the theory is bifurcating, the relations bifurcate too, and these are the lines along which they split. No direction is in any of these cells.
 
+## J2.8 John's full relation map, by layer (J5.1)
+
+From the whole map at v0.3.3 (repaired seats). The 95 cells that hold John; for each layer, the partners by excess (observed/expected) or by count.
+
+- **R1** (5 partners): Luke 1; Mark 1; Matthew 1; Revelation 1; Thomas 1
+- **RCV** (8 partners): LXX Exodus 1; LXX Ezekiel 1; LXX Genesis 1; LXX Isaiah 1; LXX Micah 1; LXX Numbers 1; LXX Psalms 1; LXX Zechariah 1
+- **CFG** (excess): Mark 6/0.0; Luke 4/0.0; Matthew 4/0.0
+- **PHR** (excess): Matthew 73/0.17; Mark 61/0.17; Luke 38/0.0; Acts 14/0.33; 1 John 9/0.0; LXX Isaiah 5/0.33; 1 Corinthians 4/0.0; Revelation 4/0.0
+- **REL** (excess): Matthew 5515/2895.1; Mark 3756/2366.4; Luke 3085/1818.6; Revelation 514/172.7; Acts 669/490.8; 1 John 221/45.0; 1 Corinthians 154/61.0; Romans 118/49.1
+- **RELn** (excess): 1 John 128/41.5; Revelation 203/121.0; 1 Corinthians 97/56.6; Romans 70/44.2; 1 Timothy 33/15.7; Galatians 30/14.1; Ephesians 26/10.7; 2 Corinthians 28/17.6
+- **TS3** (excess): Scroll 4Q223_224 19/4.923; Scroll 11Q14 7/0.24; Scroll 4Q285 6/0.309; Scroll 4Q252 7/1.345; Scroll 4Q321 7/2.21; Scroll CD 7/2.364; Scroll 4Q270 6/1.816; Scroll 4Q163 5/0.896
+- **THO3** (excess): Thomas 77/64.52
+
+Read by place:
+- the **Synoptics** are John's partners at every lexical grain and in raw REL, and fall below expectation once a formula counts once (J2.1);
+- **1 John** and **Revelation** lead the corrected frames;
+- the **Septuagint** enters through the received quotations and the configurations of J2.3;
+- the **scrolls** through TS3 (11Q14 and 4Q285, the War Rule's blessing; 4Q223–224; 4Q252; CD);
+- **Thomas** through THO3 (77 against 64.5, tested);
+- **Philo** in no symmetric layer at all: only by configuration (J2.4).
+
 ## J3. John's marked corrections
 
 The strongest kind of evidence named in *The Unwarranted Arrow* §16.3 is a text that identifies an earlier formulation and marks a correction of it. John has several. Each is a place where the text itself says that something said or done is not as said:
@@ -428,6 +485,34 @@ Only the external class is scored against the hypothesis. An internal correction
 
 **Sealed (v0.2):** `DESIGN-CORRECTIONS.sealed.md`, sha256 a213780b729373411bdf82995430e58b2f0be107b1024cf9e4282ef7869a9cd1. The list, each object as worded, the candidate holders named before the check, and what counts as a holder are fixed by hash before any reading.
 
+**Result, first reader (6 December, 13:03 round).** The rule of DESIGN-CORRECTIONS §3: a candidate holds the object if it states the same proposition, the same subject and predicate, or the same act and agent. Read in the seats:
+
+| Item | Class | Holds the object | Does not hold (reason) | Holds John's replacement |
+|---|---|---|---|---|
+| C1 21:22–23 | external | Mark 9:1 // (some standing here will not taste death until they see the kingdom): disciples, not dying before the coming | Thomas prol./1, 18, 19 (whoever finds… will not taste death: the predicate, a generic subject); Revelation (no such saying) | **Rev 2:25** κρατήσατε ἄχρι οὗ ἂν ἥξω; 3:11; 22:20: John's ἕως ἔρχομαι |
+| C2 4:1–2 | internal | John 3:22, 3:26 (Jesus baptizing) | Synoptic "he will baptize with the Spirit" (another act) | — |
+| C3 20:29 | external | Luke 24:39–41 (see my hands; handle me and see; they still disbelieved) | Thomas 5 (knowing what is before you, not believing); 91 (that we may believe: a request, not a ground); Rev 1:7 (seeing, not believing) | — |
+| C4 20:30–31; 21:25 | internal | none (Luke 1:1–4: many accounts, not all deeds) | Thomas prol. (a written collection, not of all deeds) | — |
+| C5 2:21–22; 7:39; 12:16 | internal | Mark 14:58 // (destroy this temple… build another), as false witness; Thomas 71 (destroy this house; none can build it) | — | **Rev 21:22** (no temple: the Lord God and the Lamb are its temple); **Rev 22:17** (the Spirit… take the water of life), as at 7:39 (the rivers of living water: the Spirit) |
+| C6 18:20 | external | Thomas prol. (the hidden sayings), 62 (my mysteries to the worthy); Mark 4:11, 4:34 (privately to his own disciples) | Rev 10:4 (sealed thunders: another agent) | — |
+
+**The sealed lines.**
+- **H1 fails.** No object is held by Thomas or Revelation and not by the Synoptics.
+- **H2 fails.** Two objects are held by the Synoptics alone (C1, C3), under its three.
+- On the typed rule (`DESIGN-J41-AND-TYPING.sealed.md` §A), the three external objects stand:
+  - C1 with the Synoptics;
+  - C3 with the Synoptics;
+  - C6 with Thomas and the Synoptics.
+
+**What the reading found that the lines did not ask.**
+- **Revelation holds none of the formulations John corrects.** In two items it holds what John puts in their place:
+  - C1: "remain until I come" against Rev 2:25 ("hold fast until I come");
+  - C5: the temple that is a body against Rev 21:22, where the temple is the Lord and the Lamb; the living water that is the Spirit against Rev 22:17, where the Spirit and the water of life are said together.
+- **On the hypothesis's own terms the shape is: John corrects Synoptic and Thomas formulations with Revelation's.** That is the dialectic's move with the Synoptics in Thomas's place, which J4's order did not predict. On the reverse reading, Revelation took up John's corrected forms.
+- The count decides neither. It decides what John's corrections point at, and they point at the Synoptics and Thomas.
+
+**Standing.** One reader, who holds the hypothesis and named the candidates from memory (DESIGN-CORRECTIONS §5). The second reader owed by §5 is given §1 and §3 and the seats, not §2 or §4. The "replacement" column was not in the sealed design. It is a finding to be sealed and tested, not a result.
+
 ## J4. What each move of the dialectic predicts
 
 | Move | Operation it names | What it predicts in the relations | Where to look |
@@ -441,7 +526,7 @@ Only the external class is scored against the hypothesis. An internal correction
 | Move | Operation | Support now | Standing |
 |---|---|---|---|
 | Thomas transforms Revelation | internalization, vision removed | #1821 D1 leans; 34 of 36 sealed pairs | leans |
-| John corrects Thomas | reversal and marked correction | T1 on hold; J3 sealed and typed, not run; J4.1 sealed, not run; the doors found by the instrument (J2.1a) | **the weak joint** |
+| John corrects Thomas | reversal and marked correction | T1 on hold, its blind packet sealed (`SEAL-BLIND-READERS.md`); J3 run by one reader: the objects lie with the Synoptics and Thomas, the replacements with Revelation; J4.1 sealed, not run; the doors found by the instrument (J2.1a) | **the weak joint**, and J3 moves it: John corrects the Synoptics as much as Thomas |
 | The Synoptics synthesize | keeping both | the 32, 76 and 19 rows (Thomas keeps Revelation's member where Matthew lacks it) | stated, not tested as a synthesis |
 
 **T1's release condition.** T1 waits on a second reader. That reader types the nineteen Thomas–John pairs and the thirty baseline speeches blind, on the same operation types, with the agreement threshold and the separation margin sealed before reading.
@@ -492,20 +577,20 @@ The decisive loci are those where John represents the formulation it opposes as 
 
 ## J5. Owed, in order
 
-0. **APERTURE-01** (LABOR's design; to be sealed before it runs). It tests the architecture of the Gospel itself, independent of Revelation's priority.
+0. **APERTURE-01: run; fails** (J0.1). The frame grain does not reach the homologies. A test at the grain of named figures and phrases, chapter against chapter, is owed. LABOR's design, as first set: It tests the architecture of the Gospel itself, independent of Revelation's priority.
    - **Freeze first:** the configurations of J0.1's table (the identity question; the two disciples; hearing and following; μένω; the follow-me imperative; Simon son of John named and commissioned; the Lamb and the lambs; the witness).
    - **Read:** compare John 1 and 21 against every other pair of chapters in the Gospel, by relations among participants (role transfers, repeated questions, reversed operations, completed commissions), not by shared vocabulary.
    - **It holds if:** the 1–21 pair stands highest, or within a sealed top rank, against the null of all chapter pairs.
 
-1. **The full relation map of John** at every grain, from the whole map, read by place, not by count: Revelation, Thomas, the Septuagint, the scrolls, Philo, Josephus, the epistles.
-2. **Q21, second read:** the first read is done (J2.1a). What remains is the blind coding of the 197 corrected relations by operation, with a random set of John's frames against the Synoptics as control.
-3. **The marked corrections** (J3), sealed: each correction, its object as worded, candidate holders named before the check.
-4. **The T1 blocker:** a second reader's blind typing of the nineteen Thomas–John pairs and the thirty baseline speeches.
-5. **John and Philo,** read relationally (first read done, J2.4; owed: the high priest, Ezekiel 34 through *Agr.* 51, the vine):
+1. **Done (J2.8).** The full relation map of John at every grain, from the whole map, read by place, not by count: Revelation, Thomas, the Septuagint, the scrolls, Philo, Josephus, the epistles.
+2. **Packet ready, sealed (`Q21-BLIND-PACKET.md`; `SEAL-BLIND-READERS.md`, sha256 d662438a…); awaiting a reader.** Q21, second read: the first read is done (J2.1a). What remains is the blind coding of the 197 corrected relations by operation, with a random set of John's frames against the Synoptics as control.
+3. **Run by the first reader (J3); a second reader owed.** The marked corrections (J3), sealed: each correction, its object as worded, candidate holders named before the check.
+4. **Packet ready, sealed (`T1-BLIND-PACKET.md`; release rule in `SEAL-BLIND-READERS.md`); awaiting a reader.** The T1 blocker: a second reader's blind typing of the nineteen Thomas–John pairs and the thirty baseline speeches.
+5. **Done (J2.4), on the census.** John and Philo, read relationally:
    - the prologue against *De opificio*, *De confusione* 146 and *Quis heres*;
    - the Logos as image, firstborn, high priest, shepherd and bread;
    - the manna (John 6 against *Legum allegoriae* III and *De mutatione*);
    - the vine, the light, the water.
-6. **John and the scrolls,** read relationally (first read done, J2.5; owed: 1QM and the Sabbath Songs against Revelation): 1QS III–IV (two spirits, sons of light) against John 3:19–21, 8:12, 12:35–36 and 1 John; the TS3 partners above read as places.
-7. **John and the Septuagint** beyond the quotations: Song of Songs (CFG 3); Ezekiel 34 and 37 against John 10 and 11; Exodus 16 against John 6; Zechariah 12:10 and 14:8 against John 19:37 and 7:38.
+6. **Done (J2.5).** Revelation's side (1QM, the Sabbath Songs) stands in the sealed scrolls rows (`dss/rev/`, 22 of 26). John and the scrolls, read relationally: 1QS III–IV (two spirits, sons of light) against John 3:19–21, 8:12, 12:35–36 and 1 John; the TS3 partners above read as places.
+7. **Done on the census (J2.3).** The garden (Song 3) and the opened graves are not reached at this rule. John and the Septuagint beyond the quotations: Song of Songs (CFG 3); Ezekiel 34 and 37 against John 10 and 11; Exodus 16 against John 6; Zechariah 12:10 and 14:8 against John 19:37 and 7:38.
 8. **The Johannine Aperture: How to Write the Gospel of John from Revelation:** a generation procedure as for Matthew (#1812) and Galatians (#1823), with Revelation whole and Thomas as the two sources, and the Septuagint, Philo and the scrolls as layers. Built only after 1–7, so the generation has the full source map.

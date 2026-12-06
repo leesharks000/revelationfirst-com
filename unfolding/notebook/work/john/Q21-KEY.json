@@ -1,0 +1,322 @@
+[
+ {
+  "item": 1,
+  "group": "SYN",
+  "other": "MT",
+  "john": "19:11",
+  "other_ref": "9:8",
+  "type": "EXCHANGE"
+ },
+ {
+  "item": 2,
+  "group": "SYN",
+  "other": "MR",
+  "john": "11:17",
+  "other_ref": "14:37",
+  "type": "EXCHANGE"
+ },
+ {
+  "item": 3,
+  "group": "RE",
+  "other": "RE",
+  "john": "12:43",
+  "other_ref": "20:9",
+  "type": "EXCHANGE"
+ },
+ {
+  "item": 4,
+  "group": "RE",
+  "other": "RE",
+  "john": "2:25",
+  "other_ref": "21:23",
+  "type": "EXCHANGE"
+ },
+ {
+  "item": 5,
+  "group": "SYN",
+  "other": "MR",
+  "john": "21:19",
+  "other_ref": "5:24",
+  "type": "EXCHANGE"
+ },
+ {
+  "item": 6,
+  "group": "SYN",
+  "other": "LU",
+  "john": "6:26",
+  "other_ref": "8:50",
+  "type": "EXCHANGE"
+ },
+ {
+  "item": 7,
+  "group": "RE",
+  "other": "RE",
+  "john": "5:27",
+  "other_ref": "2:26",
+  "type": "EXCHANGE"
+ },
+ {
+  "item": 8,
+  "group": "RE",
+  "other": "RE",
+  "john": "14:2",
+  "other_ref": "12:6",
+  "type": "EXCHANGE"
+ },
+ {
+  "item": 9,
+  "group": "RE",
+  "other": "RE",
+  "john": "13:29",
+  "other_ref": "22:5",
+  "type": "EXCHANGE"
+ },
+ {
+  "item": 10,
+  "group": "SYN",
+  "other": "MT",
+  "john": "6:40",
+  "other_ref": "19:16",
+  "type": "EXCHANGE"
+ },
+ {
+  "item": 11,
+  "group": "RE",
+  "other": "RE",
+  "john": "1:12",
+  "other_ref": "13:4",
+  "type": "EXCHANGE"
+ },
+ {
+  "item": 12,
+  "group": "SYN",
+  "other": "MT",
+  "john": "15:5",
+  "other_ref": "5:36",
+  "type": "KEEP"
+ },
+ {
+  "item": 13,
+  "group": "RE",
+  "other": "RE",
+  "john": "3:11",
+  "other_ref": "22:18",
+  "type": "EXCHANGE"
+ },
+ {
+  "item": 14,
+  "group": "RE",
+  "other": "RE",
+  "john": "8:55",
+  "other_ref": "3:8",
+  "type": "EXCHANGE"
+ },
+ {
+  "item": 15,
+  "group": "SYN",
+  "other": "LU",
+  "john": "20:5",
+  "other_ref": "6:41",
+  "type": "EXCHANGE"
+ },
+ {
+  "item": 16,
+  "group": "SYN",
+  "other": "MR",
+  "john": "5:9",
+  "other_ref": "2:9",
+  "type": "EXCHANGE"
+ },
+ {
+  "item": 17,
+  "group": "RE",
+  "other": "RE",
+  "john": "2:18",
+  "other_ref": "1:1",
+  "type": "EXCHANGE"
+ },
+ {
+  "item": 18,
+  "group": "SYN",
+  "other": "LU",
+  "john": "13:8",
+  "other_ref": "11:36",
+  "type": "EXCHANGE"
+ },
+ {
+  "item": 19,
+  "group": "RE",
+  "other": "RE",
+  "john": "9:16",
+  "other_ref": "13:13",
+  "type": "EXCHANGE"
+ },
+ {
+  "item": 20,
+  "group": "SYN",
+  "other": "MR",
+  "john": "8:26",
+  "other_ref": "12:1",
+  "type": "EXCHANGE"
+ },
+ {
+  "item": 21,
+  "group": "SYN",
+  "other": "MR",
+  "john": "14:16",
+  "other_ref": "5:9",
+  "type": "EXCHANGE"
+ },
+ {
+  "item": 22,
+  "group": "RE",
+  "other": "RE",
+  "john": "18:31",
+  "other_ref": "3:9",
+  "type": "EXCHANGE"
+ },
+ {
+  "item": 23,
+  "group": "RE",
+  "other": "RE",
+  "john": "3:5",
+  "other_ref": "15:8",
+  "type": "EXCHANGE"
+ },
+ {
+  "item": 24,
+  "group": "SYN",
+  "other": "LU",
+  "john": "2:25",
+  "other_ref": "8:46",
+  "type": "EXCHANGE"
+ },
+ {
+  "item": 25,
+  "group": "SYN",
+  "other": "LU",
+  "john": "19:23",
+  "other_ref": "3:14",
+  "type": "EXCHANGE"
+ },
+ {
+  "item": 26,
+  "group": "SYN",
+  "other": "MT",
+  "john": "1:39",
+  "other_ref": "24:15",
+  "type": "EXCHANGE"
+ },
+ {
+  "item": 27,
+  "group": "SYN",
+  "other": "MT",
+  "john": "15:14",
+  "other_ref": "21:21",
+  "type": "EXCHANGE"
+ },
+ {
+  "item": 28,
+  "group": "RE",
+  "other": "RE",
+  "john": "11:41",
+  "other_ref": "18:21",
+  "type": "EXCHANGE"
+ },
+ {
+  "item": 29,
+  "group": "SYN",
+  "other": "LU",
+  "john": "14:7",
+  "other_ref": "9:49",
+  "type": "EXCHANGE"
+ },
+ {
+  "item": 30,
+  "group": "RE",
+  "other": "RE",
+  "john": "10:29",
+  "other_ref": "7:9",
+  "type": "EXCHANGE"
+ },
+ {
+  "item": 31,
+  "group": "RE",
+  "other": "RE",
+  "john": "9:4",
+  "other_ref": "7:9",
+  "type": "EXCHANGE"
+ },
+ {
+  "item": 32,
+  "group": "RE",
+  "other": "RE",
+  "john": "17:22",
+  "other_ref": "4:9",
+  "type": "EXCHANGE"
+ },
+ {
+  "item": 33,
+  "group": "RE",
+  "other": "RE",
+  "john": "4:24",
+  "other_ref": "7:11",
+  "type": "EXCHANGE"
+ },
+ {
+  "item": 34,
+  "group": "SYN",
+  "other": "MT",
+  "john": "18:11",
+  "other_ref": "10:34",
+  "type": "TURN"
+ },
+ {
+  "item": 35,
+  "group": "RE",
+  "other": "RE",
+  "john": "14:15",
+  "other_ref": "12:17",
+  "type": "EXCHANGE"
+ },
+ {
+  "item": 36,
+  "group": "SYN",
+  "other": "MT",
+  "john": "15:13",
+  "other_ref": "6:27",
+  "type": "EXCHANGE"
+ },
+ {
+  "item": 37,
+  "group": "SYN",
+  "other": "MT",
+  "john": "18:34",
+  "other_ref": "20:7",
+  "type": "EXCHANGE"
+ },
+ {
+  "item": 38,
+  "group": "SYN",
+  "other": "MT",
+  "john": "15:5",
+  "other_ref": "5:47",
+  "type": "EXCHANGE"
+ },
+ {
+  "item": 39,
+  "group": "RE",
+  "other": "RE",
+  "john": "1:33",
+  "other_ref": "6:9",
+  "type": "EXCHANGE"
+ },
+ {
+  "item": 40,
+  "group": "RE",
+  "other": "RE",
+  "john": "1:33",
+  "other_ref": "1:20",
+  "type": "EXCHANGE"
+ }
+]

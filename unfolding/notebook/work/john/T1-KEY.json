@@ -1,0 +1,535 @@
+[
+ {
+  "item": 1,
+  "origin": "design",
+  "row": "J8",
+  "first_reader": "K",
+  "thomas_lines": [],
+  "john": [
+   "20:19",
+   "1:14"
+  ],
+  "logion": "28"
+ },
+ {
+  "item": 2,
+  "origin": "baseline",
+  "row": "B 8:41",
+  "first_reader": null,
+  "thomas_lines": [
+   343,
+   344,
+   345,
+   346,
+   347,
+   348,
+   349,
+   350
+  ],
+  "john": [
+   "8:41"
+  ],
+  "logion": 105
+ },
+ {
+  "item": 3,
+  "origin": "baseline",
+  "row": "B 4:10",
+  "first_reader": null,
+  "thomas_lines": [
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52
+  ],
+  "john": [
+   "4:10"
+  ],
+  "logion": 13
+ },
+ {
+  "item": 4,
+  "origin": "baseline",
+  "row": "B 6:28",
+  "first_reader": null,
+  "thomas_lines": [
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18
+  ],
+  "john": [
+   "6:28"
+  ],
+  "logion": 6
+ },
+ {
+  "item": 5,
+  "origin": "design",
+  "row": "J17",
+  "first_reader": "R",
+  "thomas_lines": [
+   168,
+   169,
+   170,
+   171,
+   172,
+   173
+  ],
+  "john": [
+   "20:30",
+   "20:31"
+  ],
+  "logion": "50"
+ },
+ {
+  "item": 6,
+  "origin": "baseline",
+  "row": "B 8:14",
+  "first_reader": null,
+  "thomas_lines": [
+   165,
+   166,
+   167,
+   168,
+   169,
+   170,
+   171,
+   172
+  ],
+  "john": [
+   "8:14"
+  ],
+  "logion": 50
+ },
+ {
+  "item": 7,
+  "origin": "design",
+  "row": "J10",
+  "first_reader": "R",
+  "thomas_lines": [],
+  "john": [
+   "6:53",
+   "6:54",
+   "6:55",
+   "6:56"
+  ],
+  "logion": "112"
+ },
+ {
+  "item": 8,
+  "origin": "design",
+  "row": "J18",
+  "first_reader": "R",
+  "thomas_lines": [
+   191,
+   192,
+   193,
+   194,
+   195,
+   196
+  ],
+  "john": [
+   "1:29",
+   "4:9"
+  ],
+  "logion": "60"
+ },
+ {
+  "item": 9,
+  "origin": "design",
+  "row": "J14",
+  "first_reader": "K",
+  "thomas_lines": [
+   309,
+   310,
+   311,
+   312,
+   313,
+   314
+  ],
+  "john": [
+   "8:25"
+  ],
+  "logion": "43"
+ },
+ {
+  "item": 10,
+  "origin": "design",
+  "row": "J13",
+  "first_reader": "K",
+  "thomas_lines": [
+   45,
+   46,
+   47,
+   48,
+   49,
+   50
+  ],
+  "john": [
+   "4:14",
+   "7:37"
+  ],
+  "logion": "13, 108"
+ },
+ {
+  "item": 11,
+  "origin": "design",
+  "row": "J3",
+  "first_reader": "R",
+  "thomas_lines": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "john": [
+   "11:16"
+  ],
+  "logion": "Prol./1"
+ },
+ {
+  "item": 12,
+  "origin": "baseline",
+  "row": "B 7:21",
+  "first_reader": null,
+  "thomas_lines": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   112
+  ],
+  "john": [
+   "7:21"
+  ],
+  "logion": 2
+ },
+ {
+  "item": 13,
+  "origin": "design",
+  "row": "J12",
+  "first_reader": "K",
+  "thomas_lines": [
+   277,
+   278,
+   279,
+   280,
+   281,
+   282
+  ],
+  "john": [
+   "8:12"
+  ],
+  "logion": "77"
+ },
+ {
+  "item": 14,
+  "origin": "baseline",
+  "row": "B 7:3",
+  "first_reader": null,
+  "thomas_lines": [
+   330,
+   331,
+   332,
+   333,
+   334,
+   335,
+   336,
+   337
+  ],
+  "john": [
+   "7:3"
+  ],
+  "logion": 99
+ },
+ {
+  "item": 15,
+  "origin": "design",
+  "row": "J6",
+  "first_reader": "R",
+  "thomas_lines": [
+   63,
+   64,
+   65,
+   66,
+   67,
+   68
+  ],
+  "john": [
+   "20:25"
+  ],
+  "logion": "17"
+ },
+ {
+  "item": 16,
+  "origin": "baseline",
+  "row": "B 3:26",
+  "first_reader": null,
+  "thomas_lines": [
+   154,
+   155,
+   156,
+   157,
+   158,
+   159,
+   160,
+   161
+  ],
+  "john": [
+   "3:26"
+  ],
+  "logion": 46
+ },
+ {
+  "item": 17,
+  "origin": "design",
+  "row": "J15",
+  "first_reader": "K",
+  "thomas_lines": [
+   36,
+   37,
+   38,
+   39,
+   40,
+   41
+  ],
+  "john": [
+   "14:19"
+  ],
+  "logion": "59"
+ },
+ {
+  "item": 18,
+  "origin": "design",
+  "row": "J11",
+  "first_reader": "K",
+  "thomas_lines": [
+   280,
+   281,
+   282,
+   283,
+   284
+  ],
+  "john": [
+   "7:34",
+   "13:33"
+  ],
+  "logion": "38"
+ },
+ {
+  "item": 19,
+  "origin": "design",
+  "row": "J16",
+  "first_reader": "R",
+  "thomas_lines": [
+   173,
+   174,
+   175,
+   176,
+   177,
+   178
+  ],
+  "john": [
+   "8:52",
+   "8:53"
+  ],
+  "logion": "52"
+ },
+ {
+  "item": 20,
+  "origin": "design",
+  "row": "J4",
+  "first_reader": "R",
+  "thomas_lines": [
+   9,
+   10,
+   11,
+   12,
+   13,
+   14
+  ],
+  "john": [
+   "20:29"
+  ],
+  "logion": "5"
+ },
+ {
+  "item": 21,
+  "origin": "design",
+  "row": "J7",
+  "first_reader": "R",
+  "thomas_lines": [
+   5,
+   93,
+   94,
+   95,
+   96,
+   97
+  ],
+  "john": [
+   "14:2",
+   "14:3",
+   "14:4",
+   "14:5"
+  ],
+  "logion": "24"
+ },
+ {
+  "item": 22,
+  "origin": "design",
+  "row": "J9",
+  "first_reader": "R",
+  "thomas_lines": [],
+  "john": [
+   "1:14"
+  ],
+  "logion": "29"
+ },
+ {
+  "item": 23,
+  "origin": "design",
+  "row": "J2",
+  "first_reader": "K",
+  "thomas_lines": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "john": [
+   "8:51",
+   "8:52"
+  ],
+  "logion": "Prol./1"
+ },
+ {
+  "item": 24,
+  "origin": "baseline",
+  "row": "B 16:15",
+  "first_reader": null,
+  "thomas_lines": [
+   201,
+   202,
+   203,
+   204,
+   205,
+   206,
+   207,
+   208
+  ],
+  "john": [
+   "16:15"
+  ],
+  "logion": 61
+ },
+ {
+  "item": 25,
+  "origin": "design",
+  "row": "J19",
+  "first_reader": "R",
+  "thomas_lines": [
+   262,
+   263,
+   264,
+   265,
+   266,
+   267
+  ],
+  "john": [
+   "2:19",
+   "2:20",
+   "2:21"
+  ],
+  "logion": "71"
+ },
+ {
+  "item": 26,
+  "origin": "design",
+  "row": "J5",
+  "first_reader": "R",
+  "thomas_lines": [
+   44,
+   45,
+   46,
+   47,
+   48,
+   49
+  ],
+  "john": [
+   "20:28"
+  ],
+  "logion": "13"
+ },
+ {
+  "item": 27,
+  "origin": "baseline",
+  "row": "B 16:19",
+  "first_reader": null,
+  "thomas_lines": [
+   132,
+   133,
+   134,
+   135,
+   136,
+   137,
+   138,
+   139
+  ],
+  "john": [
+   "16:19"
+  ],
+  "logion": 38
+ },
+ {
+  "item": 28,
+  "origin": "baseline",
+  "row": "B 13:9",
+  "first_reader": null,
+  "thomas_lines": [
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97
+  ],
+  "john": [
+   "13:9"
+  ],
+  "logion": 22
+ },
+ {
+  "item": 29,
+  "origin": "design",
+  "row": "J1",
+  "first_reader": "R",
+  "thomas_lines": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "john": [
+   "18:20",
+   "20:24"
+  ],
+  "logion": "Prol."
+ }
+]

@@ -1,4 +1,4 @@
-"""JOHN-REL-01 (post hoc, unsealed; 6 December 2026). John against Philo and the scrolls, read by configuration, not by word.
+"""JOHN-REL-01 (post hoc, unsealed; 6 December 2026; the L configurations added the same day for JOHN-WORKING J5.5 and J5.7). John against Philo and the scrolls, read by configuration, not by word.
 A configuration is a set of slots that must all stand in one window: NT verse with its neighbours; a Philo section;
 a Septuagint verse with its neighbours (NT and LXX: 2 either side, 5 verses); a non-biblical scroll line with its neighbours (3 lines, same scroll). Every unit of every
 corpus is read on the same rule. Expected = windows x product of slot rates (independence); obs/exp reported with loci.
@@ -10,12 +10,15 @@ st = lambda s: ''.join(c for c in unicodedata.normalize('NFD', s) if not unicode
 G = {  # Greek slots
  'LOGOS': r'λογ(οσ|ου|ω|ον)', 'THEOS': r'θε(οσ|ου|ω|ον)', 'ARCHE': r'αρχ(η|ησ|ην)', 'LIGHT': r'φω(σ|τοσ|τι|τα|των)|φωτιζ\w*',
  'LIFE': r'ζω(η|ησ|ην)', 'DARK': r'σκοτ(ια|ιασ|οσ|ουσ|ει|ια)', 'KOSMOS': r'κοσμ(οσ|ου|ω|ον)', 'FIRST': r'πρωτογον\w*|μονογεν\w*',
- 'HIGHPR': r'αρχιερε\w*', 'SHEPH': r'ποιμ(ην|ενοσ|ενα|ενι|ενεσ|ενων)|ποιμαιν\w*', 'MANNA': r'μαννα|μαν', 'BREAD': r'αρτ(οσ|ου|ω|ον|οι|ουσ|ων)',
+ 'HIGHPR': r'αρχιερε\w*', 'SHEPH': r'ποιμ(ην|ενοσ|ενα|ενι|ενεσ|ενων)|ποιμαιν\w*|ποιμαν\w*|εποιμ\w*', 'MANNA': r'μαννα|μαν', 'BREAD': r'αρτ(οσ|ου|ω|ον|οι|ουσ|ων)',
  'HEAVEN': r'ουραν\w*', 'SPRING': r'πηγ\w*', 'WATER': r'υδ(ωρ|ατοσ|ατι|ατα|ασι|ατων)', 'PARAKL': r'παρακλητ\w*', 'SWORD': r'ρομφαι\w*',
  'FLAME': r'φλογ\w*|φλοξ|πυρ|πυροσ|πυρι|πυρινη\w*', 'TENT': r'σκην\w*|εσκηνωσ\w*', 'GLORY': r'δοξ(α|ησ|αν|η)', 'NAME': r'ονομ(α|ατοσ|ατι)',
  'TRUTH': r'αληθει(α|ασ|αν)', 'SPIRIT': r'πνευμ(α|ατοσ|ατι|ατα|ατων)', 'ERROR': r'πλαν(η|ησ|ην)|πλανω\w*|πλανα\w*|πλανη\w*',
  'WALK': r'περιπατ\w*', 'DO': r'ποι(ει|ω|ων|ουν|ησ|ουσ|ειν|ηθ|ουμ)\w*|εποι\w*|πεποι\w*', 'LIE': r'ψευδ\w*|ψευσ\w*', 'SONS': r'υι(οι|ουσ|ων|οισ)',
- 'VINE': r'αμπελ\w*', 'MOUTH': r'στοματ\w*|στομα', 'TREE': r'ξυλ(ον|ου|ω)', 'PARAD': r'παραδεισ\w*', 'SUN': r'ηλι(οσ|ου|ω|ον)'}
+ 'VINE': r'αμπελ\w*', 'MOUTH': r'στοματ\w*|στομα', 'TREE': r'ξυλ(ον|ου|ω)', 'PARAD': r'παραδεισ\w*', 'SUN': r'ηλι(οσ|ου|ω|ον)',
+ 'SHEEP': r'προβατ\w*', 'VOICE': r'φων(η|ησ|ην)', 'ONE': r'εισ|ενα|ενοσ|μια|εν', 'OPEN': r'ανοιγ\w*|ηνοιξ\w*|ανεωξ\w*|ηνεωχ\w*|ανεωχ\w*', 'GRAVE': r'μνημ(α|ατα|ατων|ασι|ει\w*)|ταφ(οσ|ου|ουσ|οι|ων)',
+ 'PIERCE': r'εκκεντ\w*|εξεκεντ\w*', 'SEE': r'οψ(ονται|εται|εσθε)|ορα\w*|ιδ\w*|ειδ\w*|επιβλεψ\w*|βλεψ\w*', 'RIVER': r'ποταμ\w*', 'LIVE': r'ζων|ζωντ\w*|ζωσ(α|ησ|αν)',
+ 'SEEK': r'ζητ\w*|εζητ\w*', 'LOVE': r'αγαπ\w*|ηγαπ\w*|φιλ(ω|ει|εισ)', 'HOLD': r'κρατ\w*|εκρατ\w*|απτ\w*|αψ\w*|ηψ\w*', 'BRANCH': r'κλημα\w*|βοτρυ\w*', 'PRESS': r'ληνο\w*|ληνω|ληνον', 'HIDDEN': r'κεκρυμμ\w*|κρυπτ\w*'}
 GR = {k: re.compile('^(' + v + ')$') for k, v in G.items() if v}
 H = {'SPIRIT': {'רוח'}, 'TRUTH': {'אמת'}, 'LIGHT': {'אור'}, 'DARK': {'חשך'}, 'SONS': {'בן'}, 'WALK': {'הלך'}, 'DO': {'עשה'},
      'ERROR': {'עול', 'עולה', 'תעה'}, 'LIE': {'שקר'}, 'SPRING': {'מקור'}, 'WATER': {'מים'}, 'BREAD': {'לחם'}, 'SWORD': {'חרב'}, 'FLAME': {'אש', 'להב', 'להבה'},
@@ -38,6 +41,20 @@ CONF = [  # (id, slots, what it is)
  ('P14', ('SWORD', 'MOUTH'), 'the ῥομφαία from the mouth (Rev 1:16, 2:16, 19:15, 19:21)'),
  ('P15', ('TREE', 'LIFE', 'PARAD'), 'the tree of life in paradise (Gen 2-3; Rev 2:7)'),
  ('P16', ('SWORD', 'FLAME', 'SUN'), 'the flaming ῥομφαία and the sun (Rev 1:14-16; Philo Cher 26)'),
+
+ ('L1', ('SHEPH', 'SHEEP', 'VOICE'), 'the shepherd, the sheep, the voice (John 10:3-4, 16, 27)'),
+ ('L1b', ('SHEPH', 'SHEEP', 'ONE'), 'one shepherd, one flock (John 10:16; Ezek 34:23, 37:24)'),
+ ('L2', ('SHEPH', 'WATER', 'LIFE'), 'the shepherd leads to the water of life (Rev 7:17; Ps 22 LXX)'),
+ ('L3', ('OPEN', 'GRAVE'), 'the graves opened (Ezek 37:12-13; John 5:28, 11:38-44)'),
+ ('L4', ('PIERCE', 'SEE'), 'they will see whom they pierced (John 19:37; Rev 1:7; Zech 12:10)'),
+ ('L5', ('RIVER', 'WATER', 'LIVE'), 'rivers of living water (John 7:38; Zech 14:8; Rev 22:1)'),
+ ('L5b', ('RIVER', 'WATER', 'LIFE'), 'the river of the water of life (Rev 22:1)'),
+ ('L6', ('MANNA', 'BREAD'), 'manna and bread (John 6:31, 49, 58; Exod 16)'),
+ ('L6b', ('MANNA', 'HIDDEN'), 'the hidden manna (Rev 2:17)'),
+ ('L7', ('SEEK', 'LOVE', 'HOLD'), 'seeking the beloved and holding (Song 3:1-4; John 20:15-17)'),
+ ('L8', ('VINE', 'FLAME'), 'the vine and the fire (John 15:6; Ezek 15:4-6; Rev 14:18)'),
+ ('L8b', ('VINE', 'BRANCH'), 'the vine and its branches or clusters (John 15:2-6; Rev 14:18)'),
+ ('L8c', ('VINE', 'PRESS'), 'the vine and the winepress (Rev 14:19; Isa 63:2-3)'),
  ('P12', ('LOGOS', 'TENT', 'GLORY'), 'the Logos tents, glory (John 1:14)'),
  ('P13', ('LOGOS', 'LIFE'), 'the Logos and life (John 1:4; 1 John 1:1)'),
  ('S1', ('SPIRIT', 'TRUTH'), 'spirit and truth (John 4:23-24, 14:17; 1 John 4:6)'),
@@ -91,7 +108,7 @@ out = {}
 for cid, slots, what in CONF:
     by = res.get(cid, {}); rowsC = {}
     for c in ('NT', 'LXX', 'PHILO', 'DSS'):
-        if c == 'DSS' and (cid.startswith('P') or not all(s in H for s in slots)): continue
+        if c == 'DSS' and (cid[0] in 'PL' or not all(s in H for s in slots)): continue
         obs = sum(len(v) for u, v in by.items() if u.startswith(c + ':'))
         p = rate[(c, slots[0])] / nwin[c] / (2 * WIN[c] + 1) if WIN[c] else rate[(c, slots[0])] / nwin[c]
         p1 = (rate[(c, slots[0])] / nwin[c]) / (2 * WIN[c] + 1)      # rate of the anchor slot in a single unit, approx
