@@ -21,6 +21,13 @@ Each has a seal (`SEAL-*.md`, hashed), a script, and a results file (`*-RESULTS.
 - **CFG-02, PHR-02, REL-02, REV-01.** The symmetric instruments (configuration, phrase, frame, verse), every text against every text.
 - **MAP-TS-01 and MAP-TS-02.** Thomas and the scrolls against every text. Neither calibrates. Both are kept as failed instruments, with their diagnoses.
 
+## Added 6 December, about 04:00
+
+- **A Greek Thomas by rule** (`configs/GTH-RESULTS.md`; the text is `configs/gth02-thomas-greek.json`). Tiers: the papyri (restored letters count), Thomas's own Greek–Coptic correspondences, loans, OT backoff (CoptOT, CC-BY-SA), NT backoff (Sahidica, © J. Warren Wells, academic use only; not seated). Leave-one-saying-out recall 0.42. The lexicon file gth-lex.json is not landed; `configs/gth_lex.py` regenerates it from Coptic SCRIPTORIUM's sahidic.ot and sahidica.nt.
+- **THO-01** (`configs/THO-01-RESULTS.md`): the Greek Thomas against every text. Precise and nearly blind: 4 of 116 sayings link, each at its own Synoptic locus.
+- **The Swete seat defect and a cleaned working copy** (`frames/clean_lxx.py`, `frames/lxx-clean.json`). In 2,293 verses Swete's apparatus is spliced into the text (41% of characters); a further 545 verses are flagged.
+- **FRAME-01/02** (`frames/FRAME-RESULTS.md`): a relation extractor (who does what to whom) by surface rules failed acceptance on held-out NT books under two seals. A tagger trained on MACULA is next. The author, 00:08: "our instruments are still checking words rather than transforms and relations."
+
 ## The received Septuagint–NT map (`map/`)
 
 `MAP-LXX-NT.md` (v0.7). The layers are WH 1881, Swete 1906, Charles 1920, Burton 1920 and Lightfoot 1890, Swete 1900, and our own reading of Galatians and Revelation (`map/reading/`, 484 rows, every quotation checked verbatim against the seat). Transcriptions, build scripts and the page images they were read from are kept beside it.
