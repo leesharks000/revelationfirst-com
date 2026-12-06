@@ -1,0 +1,83 @@
+{
+  "version": "0.1.0",
+  "policy": "External data are independent attributed layers. License scope and source lineage are required per input; access is not redistribution permission. Never treat devotional cross-reference, received allusion, manuscript variant, computed match, or proposed copying as equivalent observations. Overlap is preserved, not counted as independent corroboration.",
+  "sources": [
+    {
+      "id": "ubs-parallel-passages",
+      "url": "https://translation.bible/tools-resources/paratext-parallel-passages-database/",
+      "license": "CC BY-SA 4.0",
+      "standing": "publisher license verified; data pin and adapter owed",
+      "type": "word-aligned OT/NT parallel passages and quotations"
+    },
+    {
+      "id": "openbible-crossrefs",
+      "url": "https://www.openbible.info/labs/cross-references/",
+      "license": "CC BY (verify exact downloaded release)",
+      "standing": "candidate; primary release terms and hash owed",
+      "type": "community-weighted scripture cross references"
+    },
+    {
+      "id": "tsk-phrase",
+      "url": "https://github.com/CrossReferences-org/bible-cross-references",
+      "license": "CC BY 4.0 dataset as declared; check each translation separately",
+      "standing": "candidate; license and file pin owed",
+      "type": "TSK phrase anchors and versification"
+    },
+    {
+      "id": "tomim",
+      "url": "https://doi.org/10.5334/johd.608",
+      "license": "CC BY 4.0 as reported in paper",
+      "standing": "candidate; Zenodo file-level verification owed",
+      "type": "Hebrew Bible parallel passage and word alignment"
+    },
+    {
+      "id": "nestle-quotation-refs",
+      "url": "https://huggingface.co/datasets/NuBerea/nestle1904-quotation-refs",
+      "license": "unverified",
+      "standing": "candidate",
+      "type": "Nestle 1904 apparatus quotation references"
+    },
+    {
+      "id": "biblindex",
+      "url": "https://www.biblindex.org/en/corpus",
+      "license": "bulk reuse permission not established",
+      "standing": "link/permission only",
+      "type": "patristic quotations and allusions; Philo supplement"
+    },
+    {
+      "id": "intertextual-bible",
+      "url": "https://intertextual.bible/about",
+      "license": "bulk reuse permission not established",
+      "standing": "link/permission only",
+      "type": "ANE, Second Temple, DSS, classical, rabbinic and early Christian relations"
+    },
+    {
+      "id": "etcbc-dss-parallels",
+      "url": "https://github.com/ETCBC/dss",
+      "license": "CC BY-NC 4.0",
+      "standing": "noncommercial only; inspect parallels/tf files",
+      "type": "scroll alignment and textual parallels"
+    },
+    {
+      "id": "stepbible",
+      "url": "https://github.com/STEPBible/STEPBible-Data",
+      "license": "CC BY 4.0 declared",
+      "standing": "candidate; individual file review",
+      "type": "morphology, lexica, versification and entities; not automatically literary relations"
+    },
+    {
+      "id": "bible-quotation-db",
+      "url": "https://github.com/spookylukey/bible-quotation-database",
+      "license": "upstream rights not yet established",
+      "standing": "candidate; check both source datasets independently",
+      "type": "Bible quotation ranges"
+    },
+    {
+      "id": "synoptiq",
+      "url": "https://github.com/abderahmane-ai/SynoptiQ",
+      "license": "verify alignment and text rights separately",
+      "standing": "candidate; do not adopt copying-direction labels as fact",
+      "type": "synoptic pericope and token alignments"
+    }
+  ]
+}

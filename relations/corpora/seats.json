@@ -1,0 +1,963 @@
+{
+  "version": "0.1.0",
+  "repository": "leesharks000/alexanarch",
+  "sourceCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+  "policy": "Seats are authoritative only for their specified edition/witness. Original text is preserved, search normalization is derived. Never conflate reconstructed or translated Greek Thomas with extant Greek witnesses. Verify every input against its own MANIFEST.sha256; NC data require explicit noncommercial use, GPL and SA derivatives retain terms. Source pin is current repaired seat, not retroactive assignment to earlier runs.",
+  "seats": [
+    {
+      "id": "gnt-nestle1904",
+      "sourceBlob": "4135730cb8b4877132b4518a89d9cf3341a818b2",
+      "edition": "Eberhard Nestle, Novum Testamentum Graece (1904, British & Foreign Bible Society)",
+      "license": "public domain (1904 edition); repo tagging CC — text layer extracted only",
+      "axn": "AXN:0611.ORIGINAL.🔭🏗️🌅🍃📐◀️",
+      "seat": "EA-CORPORA-01/04",
+      "metadata": "data/corpora/gnt-nestle1904/source.json",
+      "manifest": "data/corpora/gnt-nestle1904/MANIFEST.sha256",
+      "access": "source-specific conditions; preserve attribution",
+      "format": "ref-tab-text",
+      "errata": [],
+      "knownGaps": null
+    },
+    {
+      "id": "lxx-swete",
+      "sourceBlob": "2004484fc4df0abad5e37f87b4d6d625c3497ee5",
+      "edition": "H.B. Swete, The Old Testament in Greek (Cambridge, 1887–1894), via First1KGreek tlg0527",
+      "license": "CC BY-SA 4.0 (First1KGreek); underlying edition public domain",
+      "axn": "AXN:0612.ORIGINAL.🏺🔴🏴🌹💎🕒",
+      "seat": "EA-CORPORA-01/05",
+      "metadata": "data/corpora/lxx-swete/source.json",
+      "manifest": "data/corpora/lxx-swete/MANIFEST.sha256",
+      "access": "source-specific conditions; preserve attribution",
+      "format": "ref-tab-text",
+      "errata": [
+        {
+          "date": "2026-12-06",
+          "severity": "text",
+          "found": "Swete's critical apparatus stood inside the text of 3,464 verses across all 55 books (e.g. Isa 66:7 read 'ἐξέφυγεν καὶ' followed by the apparatus for 65:24–66:7, then 'ἔτεκεν ἄρσεν'; Isa 65:15 likewise). Raised by LABOR (ChatGPT) in FIELD-TRANSFORM-01 for Isa 65:15 and 66:7; measured seat-wide in the Revelation First ledger work (revelationfirst-com, ledger/frames/FRAME-RESULTS.md).",
+          "cause": "The normalization took the text of each verse division with its <note type=\"footnote\"> and <note type=\"marginal\"> children included. First1KGreek encodes the apparatus as notes; the seat's text layer did not exclude them.",
+          "repair": "text/ re-derived from original/ (unchanged) with every <note> excluded; spacing at element boundaries kept as seated; references kept as seated. Checked: all 29,277 verse references identical and in order; 25,813 verses byte-identical; 3,464 changed, every one a pure deletion (each repaired verse's words occur in order in the old line).",
+          "ruling": "the operator, 2026-12-06 00:26: 'y lets repair the seat'",
+          "files": [
+            {
+              "file": "text/tlg001-Γένεσις.txt",
+              "sha256_before": "8ffafcb6d9bf4ab4687b23cc5a8b531660263369242a32ee0249aa89c8d1e974",
+              "sha256_after": "12f9b7b89ee512645cf7ee0a6536cfa7e1f1b411da1c7adbbc947f57656f6f05"
+            },
+            {
+              "file": "text/tlg002-Ἔξοδος.txt",
+              "sha256_before": "9b939dc4345a032ac7c76c6387017ca23cfba93a7264b16e877467e367655192",
+              "sha256_after": "62212e7ee06bcad75be966c7fa0d7dd37da90ffc4193ae6fb1f4401b12b73245"
+            },
+            {
+              "file": "text/tlg003-Λευϊτικόν.txt",
+              "sha256_before": "5f8021abfe9e59033c8ab6951fddab59bb6e726d099f8956d141403f396826e3",
+              "sha256_after": "192f1f36fb246003d749c2d517894409a3f568e6bafc57369085b09e3dadc9d0"
+            },
+            {
+              "file": "text/tlg004-Ἀριθμοί.txt",
+              "sha256_before": "8d67496934deef4ef7d100d68f835d183225357be4dcde5aa48f56bcdb7710c3",
+              "sha256_after": "f84cbecc4c1dbd22afa3810635190c406984308190c549bc84dc2a04fdc14717"
+            },
+            {
+              "file": "text/tlg005-Δευτερονόμιον.txt",
+              "sha256_before": "9d1ac5d164b1141d50b3121328338a0e41dbe03e280ceb99517177b4afc17ba2",
+              "sha256_after": "5be5d6643880e0cd0d8e3d707491c45d337dd1a7135abb643ff199a067fad0ac"
+            },
+            {
+              "file": "text/tlg006-The_Old_Testament_in_Greek.txt",
+              "sha256_before": "63270fe6b45ea1744dc0cbcb7d7722b0e6715a8bf58d9b9304da9be2d1ead813",
+              "sha256_after": "497dac3e0d2c348a33a4c313d51ac926197ed91cb8f8e907b8db4cd32ba57ba8"
+            },
+            {
+              "file": "text/tlg008-Κριταί_(Cod._Alexandrinus).txt",
+              "sha256_before": "2b74e8ef55b4651f1e2e7f8f7102d48db4edbaac02abb8d2cb8d60139adf7ada",
+              "sha256_after": "d653e751c7a2e752b227a94784b18e8eca3ced9c8d7fcf6063afa3af94f32723"
+            },
+            {
+              "file": "text/tlg010-Ῥούθ.txt",
+              "sha256_before": "554d5a72fb78a86924ffd9dffed97fa1037d6eedfbb879663ce1e516ed6c490d",
+              "sha256_after": "4283d9a38dc173bc43363c2be80b8ff7f881fc3429a764f5cae84897b4729133"
+            },
+            {
+              "file": "text/tlg011-Βασιλειῶν_Αʹ.txt",
+              "sha256_before": "ba1deca1e0efb0e95109c22a28000e200a63761bcf87340e9eeb27f82edb06ff",
+              "sha256_after": "a12154560b9b267d52cfdf1e44fd3df62356d0f125e4c957211fc7cc8018404d"
+            },
+            {
+              "file": "text/tlg012-Βασιλειῶν_Βʹ.txt",
+              "sha256_before": "be722011cf6f298c4bf5edc74326d39a1af1021ae7201cba1af6d674625587af",
+              "sha256_after": "17adbe49b71671dd30b138b1a75399ebfb1d884fe9a386b3eac3520121bffc3c"
+            },
+            {
+              "file": "text/tlg013-Βασιλειῶν_Γʹ.txt",
+              "sha256_before": "52c1df11191f19390d52a710f291a3df0e9962147ab2aaff9d120c8bed510aab",
+              "sha256_after": "ac6385c8e7619aa5747dd09a5c403b669f59146554b344a0f6c362075433ec50"
+            },
+            {
+              "file": "text/tlg014-Βασιλειῶν_Δʹ.txt",
+              "sha256_before": "57d9abcab4792d85b5308ba38826927827cee2b0cd084c2ccbd2b6b210016200",
+              "sha256_after": "8518d6da15d223d0080716ee233873dbad5f092468754d25aa52c3a7033d3488"
+            },
+            {
+              "file": "text/tlg015-Παραλειπομένων_Αʹ.txt",
+              "sha256_before": "fbb2b8e23e76265e83811f21bf7c3654aa10cdf7cb4648ca333fbc86b2c8aae5",
+              "sha256_after": "d62abc6f140079b030b626e9d910c0eabe3a23ba5021160d1660a58e4bf4b9d8"
+            },
+            {
+              "file": "text/tlg016-Παραλειπομένων_Βʹ.txt",
+              "sha256_before": "1a5d5aaeb3f3fe8ca724d90b7cca619c07967716b7457df20fe73c369daa6c16",
+              "sha256_after": "529a1aec99453fa78e7495144e8630f043db1a2172b9c06f6d2a46edc49ded69"
+            },
+            {
+              "file": "text/tlg017-Ἔσδρας_Αʹ.txt",
+              "sha256_before": "9bbe61c85f24d4494b1c77bf9ca8d38da146d3bfc14907b69993a07dc8413b08",
+              "sha256_after": "a608fe4520c2473448b0be4a56b4541af5d1935b61ec0a9c3a9ccae8abe2b9bf"
+            },
+            {
+              "file": "text/tlg018-Ἔσδρας_Βʹ.txt",
+              "sha256_before": "fc291ac82fc5e1e37b5505a12ae81e8b059831f2aec3c6219f8c8ac7c0a2aefd",
+              "sha256_after": "c0c99d485748c2e51e5c39a883a218ffbafdfc9bddec5e75e359761f9d9481a2"
+            },
+            {
+              "file": "text/tlg019-Ἐσθήρ.txt",
+              "sha256_before": "5c74ba5895ece785c49fe008f46790fab2f1f2d84bd61eb1dc2fbe8bb281f8f7",
+              "sha256_after": "07c6035cfaa944315cacce9121d3a6bcc3ae774ff86b6b73421079b9ce90a3cd"
+            },
+            {
+              "file": "text/tlg020-Ἰουδίθ.txt",
+              "sha256_before": "9c95fe54d42fb64c13071d14d6381190e7fbcd4e27675ddc0c046ebcb9c9f7a3",
+              "sha256_after": "2f3b109aa5277e898d3391e11ff288bade985137ac7904a177c1e652675659f8"
+            },
+            {
+              "file": "text/tlg021-Τωβίτ.txt",
+              "sha256_before": "741f8ebedafdf42bc12be9f2376f4ba8f2d8808b8e03ae8a98ddbdb5924726ce",
+              "sha256_after": "de6bf2da9830b2a60f68809ec62341ef81cace4aa9b2a8af3d76120550cd27c2"
+            },
+            {
+              "file": "text/tlg023-Μακκαβαίων_Αʹ.txt",
+              "sha256_before": "60041c60385ecf90a90c11e721cb36ee2347dd49b852db5fefc70f93cae522a4",
+              "sha256_after": "14a8982201fe44dccd6eaf17a9b398bdce00d8032a2c27f4a2048ac0f07b08db"
+            },
+            {
+              "file": "text/tlg024-Μακκαβαίων_Βʹ.txt",
+              "sha256_before": "9e892390fa46fe381f02859a20c514b01c530cf6d9c2fcbf7352483b07c6bf72",
+              "sha256_after": "f152d498e87fa41974a5195a21bb98ea6ec04adc2e26a3ac83e899e235b40377"
+            },
+            {
+              "file": "text/tlg025-Μακκαβαίων_Γʹ.txt",
+              "sha256_before": "df9b95ac3e55765fe775d25ef7c87e30e1b265feb97bff982164185417b53ccf",
+              "sha256_after": "6a6f894fc11737e7d974994ac38ff460e66ace07d8a73058043d5f9c89ce250e"
+            },
+            {
+              "file": "text/tlg026-Μακκαβαίων_Δ΄.txt",
+              "sha256_before": "f5d4c7efc6522f0a33fd066de20dabd705529d8bef57bd252ea22848b7e7e8bb",
+              "sha256_after": "37eff50862081679c38d8dde3e42c325a9a0ef1ef7eebacd0bfd7082e2f54a67"
+            },
+            {
+              "file": "text/tlg027-Ψαλμοί.txt",
+              "sha256_before": "f3eafe6c48ca9a976ad5dcdb5c75438e0b4042b04ff1fd9b4f42b83533fbd8c8",
+              "sha256_after": "db2de05c20f682327c6d7f53292518797b40164944aa0cf281ff78246e6fa2e4"
+            },
+            {
+              "file": "text/tlg028-Ὠδαί.txt",
+              "sha256_before": "8b5fcaba9250278e8e54771e59089c1d73e2a4960ad7224db33bb51e605a6685",
+              "sha256_after": "c7f7e76e413eda5b8dbfbd229f7f298f564152d7c99e51313f5b1a0733111822"
+            },
+            {
+              "file": "text/tlg029-Παροιμίαι.txt",
+              "sha256_before": "27767eea1a0f32c3f1b79b30ca82e264d62b5d57d6aebab2d6109fefc3369b6f",
+              "sha256_after": "04b08f7daea8c1dc7bc4f875ab0e121990ff820fa28211d3ca0fafef63e5cbd2"
+            },
+            {
+              "file": "text/tlg031-Ἆσμα.txt",
+              "sha256_before": "e84d9a46b4892c0b38aa243ff4afe8f63c08e8de54bcd37f7152f25a37a2206d",
+              "sha256_after": "dc9fcd8b06f6579d8b1779cf626b60e0c590b7d4928d90a5e2b6d7619aad70d2"
+            },
+            {
+              "file": "text/tlg032-Ἰώβ.txt",
+              "sha256_before": "f7301c7ab58adba667018df50289dd74b43c8acd280b371106fb69eae4b83476",
+              "sha256_after": "96f118e3bf5dd6a2b166491ce8b75f230092014e6990c76b630b77a4f7ea34e0"
+            },
+            {
+              "file": "text/tlg033-Σοφία_Σαλομῶντος.txt",
+              "sha256_before": "c90366583ef2b701096ffe568211045749cb3638abc6cfe05933fc0661b4171e",
+              "sha256_after": "7607d7e409e6b7c28d0ed115b0e2d0bac146555b8c160bfdf0af4159a9dc057e"
+            },
+            {
+              "file": "text/tlg034-Ἐκκλησιαστικός.txt",
+              "sha256_before": "08a0084950d4867a61b5c145e59851f8e50d94215a6bba79de83af7a0d83df8c",
+              "sha256_after": "a002c3f725318e044bba213565bed2ebd3846e93c548158d0a74a45fe87beacd"
+            },
+            {
+              "file": "text/tlg035-Ψαλμοὶ_Σαλομῶντος.txt",
+              "sha256_before": "f0081689a030bb5d8e111f7010260a6c90b1cba372f8930f9c78a4bebdd7e47d",
+              "sha256_after": "25959b386f13d3b691e598fbca9758136fac684c388de11c726f839ecd8c5566"
+            },
+            {
+              "file": "text/tlg036-Ὡσηέ.txt",
+              "sha256_before": "1feb2bc254793bfbdc59d90ad3d259aaccd1064b8315ef5c66452e80e013d5cf",
+              "sha256_after": "d449b365f0d06fe14586f6f393ed7a53f91173223690cfc83b694702760064c1"
+            },
+            {
+              "file": "text/tlg037-Ἀμώς.txt",
+              "sha256_before": "65f3febf71d92dd0ed90bef2d90ebed9fb21e9d8065c69f0f6916910c73662c2",
+              "sha256_after": "870f729acf18fdd8bda77723f1b98723dcf90b431b4db31caa72b35f8a31e15d"
+            },
+            {
+              "file": "text/tlg038-Μιχαίας.txt",
+              "sha256_before": "7c56838a15bea4418a1e15e1b80bd22d837aaaefc06717fae718988d587dacc6",
+              "sha256_after": "6fe5d8970e82e9bac69ef7f432096d4d125daecbe7cacdbf3d697016cfe953d9"
+            },
+            {
+              "file": "text/tlg039-Ἰωήλ.txt",
+              "sha256_before": "54170b191838fb9f3e85b82022fdcc30d97ec3a8022e8d8c4f1f7cb45545f568",
+              "sha256_after": "f3c6c4c2d32b66a51bf597ddfb589c815925a4a457fc211564e6a1c199405fde"
+            },
+            {
+              "file": "text/tlg040-Ὀβδιού.txt",
+              "sha256_before": "8e6244e10a16bb01c94c66913c9d31ebaf722ddd0c2116069e2c77d110796dad",
+              "sha256_after": "563a8669a6dfa6cf7b6a40611af6205d5fabe92681d85a30ebaa9056e52170ee"
+            },
+            {
+              "file": "text/tlg041-Ἰωνᾶς.txt",
+              "sha256_before": "e987a305a87e3ade3c5e2f36653cb77649dfa6517e0d5ec0bd15e3d362911957",
+              "sha256_after": "b7eea0ab132bf5f76e4dbbf7911af93420ddc077bfed248c6071e7ba2b7f1de5"
+            },
+            {
+              "file": "text/tlg042-Ναούμ.txt",
+              "sha256_before": "f75f895d3b89d9dad779f2458e3afb786c85483782eb929136c81d8c2a6be58c",
+              "sha256_after": "2e4926a5c583f30a80b4875855cc9ab2ad930a0da1dbee4216607d4c316dcae4"
+            },
+            {
+              "file": "text/tlg043-Ἀμβακούμ.txt",
+              "sha256_before": "e2452e2a981fb13ba15639a8c2ac7f15e037588d5e9a3d5732e0f1a36b5e8a17",
+              "sha256_after": "3eaacf8ce2386f4abcf5d2c71259c53b77a07c27429c0c6be49410a74aa0ad23"
+            },
+            {
+              "file": "text/tlg044-Σοφονίας.txt",
+              "sha256_before": "2a87464df64beacc2f69bb333df5de0a3a424613e9ec15302b213220e4e077e9",
+              "sha256_after": "749472d16407ec1b33e313b693f296dda20dff7a990f054e855d0658ac42469b"
+            },
+            {
+              "file": "text/tlg045-Ἀγγαῖος.txt",
+              "sha256_before": "70d208f20af00c23fb95d623192cb9cb33322f4faf2b7b492176de57266aea88",
+              "sha256_after": "b82fa08bec76b98ad081aaca4a023b0d151af1f95ac6f944718ea632c69061c6"
+            },
+            {
+              "file": "text/tlg046-Ζαχαρίας.txt",
+              "sha256_before": "10e1a71cc71c37ea783c91d71ac70f485e4bd9693d8548405f8467ab5958ed72",
+              "sha256_after": "7971e6a9e533302d37cfe5345f143d7eeda63b93a88aaaa83cd8b0a56315eccb"
+            },
+            {
+              "file": "text/tlg047-Μαλαχίας.txt",
+              "sha256_before": "d66fc6947c7ed0f84ba8a48c0da815ae6c6a4c19759a9dcbb92ecb04de059c05",
+              "sha256_after": "024792510566e40351c801f801820d84341a1b81ffeb0ee3bb236af5578662f6"
+            },
+            {
+              "file": "text/tlg048-Ἠσαΐας.txt",
+              "sha256_before": "02216c7fd011cfd80fd2046397c58aa70d7901082eea5f3a64703da71af3037b",
+              "sha256_after": "0ee2ed4410c49dd58d554cdb4c17c2f185f8184d3c0d16b5e30e7d1cb24ef308"
+            },
+            {
+              "file": "text/tlg049-Ἱερεμίας.txt",
+              "sha256_before": "1d3953e6ff4e484f2fead1859634e46a4d78e97c535fb7e3d76b235c5cb79759",
+              "sha256_after": "286d2b29c28458c40bb3ccd6276c42ed146a6b2134c53cb41236d7c26c20411f"
+            },
+            {
+              "file": "text/tlg050-Βαρούχ.txt",
+              "sha256_before": "a72fa81ed4a81b3a813901883402bdaa3295e6df449a7aa50ffaf7f67c4d5141",
+              "sha256_after": "211549c80de90cfb0e875c174493f9746cfc407c65560ac7bbb43774f5803adf"
+            },
+            {
+              "file": "text/tlg051-Θρῆνοι.txt",
+              "sha256_before": "68ec5b98d36d557979992185043c01c0e8378224fdd7cf53901986dcd91e1567",
+              "sha256_after": "8c30c937f7a5e57fd79d8f9286c4ce0f74e630ddf2856193c93d52f874dded6f"
+            },
+            {
+              "file": "text/tlg052-Ἐπιστολὴ_Ἰερεμίου.txt",
+              "sha256_before": "890def2186b47eac8ec3eeaa75e082a0ec9ebd3bfb2540e7c696dad7bc2b46dc",
+              "sha256_after": "131abfc2be4127fedbf927bf6fd33f544f351bd5845ca0a0c930a1477cd1b1b0"
+            },
+            {
+              "file": "text/tlg053-Ἰεζεκιήλ.txt",
+              "sha256_before": "bcfc359d2330b9107afcc38c643ade3d44d930f0b3b54c9307332027adb29249",
+              "sha256_after": "f12137b459a3011a9820fe5af14b88bb862bc2cfffc9d079f2d3d925a888cade"
+            },
+            {
+              "file": "text/tlg054-Σουζάννα_(translatio_Graeca).txt",
+              "sha256_before": "a2489f2c74d5018b40d4ac73160f459cb0f2591e7b75e1db552853d8c36be602",
+              "sha256_after": "f933fc568d64063317d085412dc10bbc59832082e336548d018e170ab77cdd58"
+            },
+            {
+              "file": "text/tlg055-Σουζάννα_(Theodotionis_versio).txt",
+              "sha256_before": "b60cde41df5ac836840288490caf5308c270f588e334a09c21f207f443ce047f",
+              "sha256_after": "88cd1500b39117cc313f6d52aebb80217a79e49b0366e73c6b2c1a2019c68110"
+            },
+            {
+              "file": "text/tlg056-Δανιήλ_(translatio_Graeca).txt",
+              "sha256_before": "ba8a0064e6270f06202a766920fc0ba90d8c240bb8aec2994cb849a5ab22eaa8",
+              "sha256_after": "dfe9d42301605100efb035b11b71d88071bafe327592fc9966f92dced21e2c2a"
+            },
+            {
+              "file": "text/tlg057-Δανιήλ_(Theodotionis_versio).txt",
+              "sha256_before": "e52a274a8a644e52970584d516a136589d51b83785434c7c030056afe3cbfc76",
+              "sha256_after": "3624d02d7fbf4f1e2b81039740301bf0043a604756d52a2d1f8afbec14b2a289"
+            },
+            {
+              "file": "text/tlg058-Βὴλ_καὶ_Δράκων.txt",
+              "sha256_before": "7f27b3e1a1946507a482b53331d37f0760a8fe951d0dac19fd351f3be17a35a4",
+              "sha256_after": "abbf2ca36e10c4d487a2ccc53ae1c7c47fd0ede5121eb50984b04b3c219c6d08"
+            },
+            {
+              "file": "text/tlg059-Βὴλ_καὶ_Δράκων_(Theodotionis_versio).txt",
+              "sha256_before": "397362f54e6c24794b46b6d58323d268ecc9ca0aa4a33d01273f1d90579ee87f",
+              "sha256_after": "1c9ec566036191ee99c9b909fc8cf480c0952342586896ce28faf65e846e42b3"
+            }
+          ]
+        }
+      ],
+      "knownGaps": [
+        "tlg030 Ecclesiastes: no text file upstream; supplement from an alternate Swete source queued",
+        "Odes 14 (the morning hymn) and the Sirach prologue stand in original/ but have no line in text/: the normalization keeps only verse divisions under a chapter. Not added in the 2026-12-06 repair, whose scope was the apparatus.",
+        "Epistle of Jeremiah lines are labelled '?:<n>' (no chapter division upstream); kept as seated.",
+        "Words carrying inline markup are split at element boundaries (e.g. 3 Macc 5:43 'πρή σα ν τα'); kept as seated in the 2026-12-06 repair."
+      ]
+    },
+    {
+      "id": "philo",
+      "sourceBlob": "3bff37cfc9368673a1f63346acd9394760dfe2d3",
+      "edition": "Cohn–Wendland, Philonis Alexandrini Opera (Berlin, 1896–1915), via First1KGreek tlg0018",
+      "license": "CC BY-SA 4.0 (First1KGreek); underlying edition public domain",
+      "axn": "AXN:0614.ORIGINAL.🎆⚪🔒🛤️↘️✨",
+      "seat": "EA-CORPORA-01/07",
+      "metadata": "data/corpora/philo/source.json",
+      "manifest": "data/corpora/philo/MANIFEST.sha256",
+      "access": "source-specific conditions; preserve attribution",
+      "format": "ref-tab-text",
+      "errata": [
+        {
+          "date": "2026-12-06",
+          "severity": "text",
+          "found": "The Cohn–Wendland critical apparatus stood inside the text of 1,874 of 7,901 sections across all 31 works: 1,772,253 of 4,507,269 characters (39%). E.g. De Cherubim 28 read 'ἀρχῆς μὲν οὖν καὶ' followed by the apparatus to §§ 24–27, then 'ἀγαθότητος τῶν δυεῖν δυνάμεων'. Some apparatus to the end of a section was carried into the section's line (e.g. Congr. 13). Found in the Revelation First John line (JOHN-REL-01, john/JOHN-WORKING.md J2.4), the same defect as the Swete seat repaired the same day.",
+          "cause": "The normalization took the text of each section division with its <note type=\"footnote\"> and <note type=\"marginal\"> children included, and in 9 sections apparatus standing after the division.",
+          "repair": "text/ re-derived from original/ (unchanged) with every <note> excluded, by the seat's own joining rule (which reproduces 7,892 of the 7,901 old lines exactly when notes are kept). Checked: all 7,901 references identical and in order; every changed section a pure deletion (its words occur in order in the old line).",
+          "ruling": "the operator, 2026-12-06 11:37: 'we need to fix the philo searing somthe apparatus is separable - that will have been contaminating every philo run'",
+          "files": [
+            {
+              "file": "text/tlg001-De_opificio_mundi.txt",
+              "sha256_before": "7eb830d269c3563d60b86ddac0a72d85fa8279b180ee4fd3c5cc4cef8b3fbff8",
+              "sha256_after": "f2fbb9bdee755d73db61181be4de933dce43c0b78184fae5432fd47ed5526b86",
+              "sections_changed": 62,
+              "chars_removed": 62197
+            },
+            {
+              "file": "text/tlg002-Legum_allegoriarum_libri_i_iii.txt",
+              "sha256_before": "9a68eb41fbec6e04924b4cad63610f374084732836be89ffef5e0dbd405de07a",
+              "sha256_after": "227f55e7c1a21c9ce918e0118bb9bc02ac1a63ef5c52e0ed6890ca62c4da19c5",
+              "sections_changed": 110,
+              "chars_removed": 63971
+            },
+            {
+              "file": "text/tlg003-De_Cherubim.txt",
+              "sha256_before": "fb49699d4b4a2af371bff755ffbffaaf1b2f1fd651668148115cbec9393122b3",
+              "sha256_after": "ad54424a5c288a471ab13c96da4bfa10de877e56349cb50c35d9c282e0accc3d",
+              "sections_changed": 33,
+              "chars_removed": 27061
+            },
+            {
+              "file": "text/tlg004-De_sacrificiis_Abelis_et_Caini.txt",
+              "sha256_before": "126579374d171f8a568fde12c2d94f754d1c06fca6b067cd0cec8839d8120ff4",
+              "sha256_after": "0993b8f3a5db00cdd6db7a4a12d01365dacd428ce0c066142bb842742f3ff4db",
+              "sections_changed": 57,
+              "chars_removed": 81474
+            },
+            {
+              "file": "text/tlg005-Quod_deterius_potiori_insidiari_soleat.txt",
+              "sha256_before": "e33fb1aa83165d4eb620a6fb0728a4f766800467682de071b926a5b7661c5881",
+              "sha256_after": "ef4a91ff90bf54d2fb58392b7a45768e38c7b06202cad8c194809997cc136385",
+              "sections_changed": 42,
+              "chars_removed": 23633
+            },
+            {
+              "file": "text/tlg006-De_Posteritate_Caini.txt",
+              "sha256_before": "331626989f4a326048adbed29dc348edefca161cfd054938b9f6afe9bae8aea7",
+              "sha256_after": "c0a5962ebb327d0f92b22d309eae1c7dbc68a0c6d5782e6603013d27f84b3174",
+              "sections_changed": 46,
+              "chars_removed": 26215
+            },
+            {
+              "file": "text/tlg007-De_gigantibus.txt",
+              "sha256_before": "2cb2d3df6102a61de69c68f3470e7a68e73debbdab2e7271802bc7ed4a050c34",
+              "sha256_after": "1db8b53537eb85aa18a5a349e8e16c79c707f2b8b18ef3be623ec7f4513c7097",
+              "sections_changed": 15,
+              "chars_removed": 11884
+            },
+            {
+              "file": "text/tlg008-Quod_deus_sit_immutabilis.txt",
+              "sha256_before": "fe22482e2f7d667f57898852d6c5971291afaf54d929303b7ee3fb8a2a9026f0",
+              "sha256_after": "c0cebfd3874ebb97845dd1acfb15bffdac55718ab902685eed2822833123304c",
+              "sections_changed": 39,
+              "chars_removed": 35942
+            },
+            {
+              "file": "text/tlg009-De_agricultura.txt",
+              "sha256_before": "2b7df1b8fe2658a63334a9ba071cdeed16dc0a0e919b6f06b42a3fb28bb7dd72",
+              "sha256_after": "8f66d39edc9eef5ef6f8c03cd0905a860c1bb3ea59763587f6e38a71b188456d",
+              "sections_changed": 39,
+              "chars_removed": 32591
+            },
+            {
+              "file": "text/tlg010-De_plantatione.txt",
+              "sha256_before": "f74dedf3ce0dfa6ae7d14395836c6e3c4970350d1866e841ea161ec086d15610",
+              "sha256_after": "30c69e9de771d1996d47ad6fba553829b8f8556fac0a763c8d6a339e042eaed4",
+              "sections_changed": 38,
+              "chars_removed": 31979
+            },
+            {
+              "file": "text/tlg011-De_ebrietate.txt",
+              "sha256_before": "744ab188783698ae1292bee08fa50a83fcfcef6c02e38b118defaf274c8737ce",
+              "sha256_after": "21fd00f6a3c30d8118253f48d10c386df5e7b26147cc4862281a36b4215bc230",
+              "sections_changed": 47,
+              "chars_removed": 32553
+            },
+            {
+              "file": "text/tlg012-De_sobrietate.txt",
+              "sha256_before": "b41313e4ad86fc08d14f7ec481f4b5eddb0ccfb7caf6c5f204d16f41b2c27748",
+              "sha256_after": "58d9a55fcc9e78c8da1c6c3c1572c1cef163a23177ae862da0c326060962f1d8",
+              "sections_changed": 15,
+              "chars_removed": 10432
+            },
+            {
+              "file": "text/tlg013-De_confusione_linguarum.txt",
+              "sha256_before": "b1a204bb813e5e5ee82eb8b5e73c1b3c5d106fce8851d5a4ae7eb1b972c24510",
+              "sha256_after": "f20ecad2a3149ebbe159cecf7aab50097899f5350c473f63024cca302006d758",
+              "sections_changed": 41,
+              "chars_removed": 25315
+            },
+            {
+              "file": "text/tlg014-De_migratione_Abrahami.txt",
+              "sha256_before": "ec0f8c912209df26f07bb15c2e72ccee54d0944452daf559bc8718741abde300",
+              "sha256_after": "8677bd629f780176ec406bfef78355e0b2a728f63d596801e46ef3b6058ad3e4",
+              "sections_changed": 47,
+              "chars_removed": 29078
+            },
+            {
+              "file": "text/tlg015-Quis_rerum_divinarum_heres_sit.txt",
+              "sha256_before": "4ab4a3fea3143f0c8671698648d602c6b34e443cf429839bd556b62a7e6e6175",
+              "sha256_after": "9d61cc8512d53cce71ced383b2abad1ba5283ec0a7f2b09f251409ef3a7a4cfa",
+              "sections_changed": 71,
+              "chars_removed": 72214
+            },
+            {
+              "file": "text/tlg016-De_congressu_eruditionis_gratia.txt",
+              "sha256_before": "f77857470442846df1b9cf1afdfb18f0b8538243bc7c6a3219031929ca795d21",
+              "sha256_after": "58e8f01a8f1b8ddf6baa7da5657cec10ca67824758990a4b628ae9b26268def8",
+              "sections_changed": 39,
+              "chars_removed": 33813
+            },
+            {
+              "file": "text/tlg017-De_fuga_et_inventione.txt",
+              "sha256_before": "648409fadc101b0d81a8af0f877c85eefc60dffbffdacaaf043529aacdc3a761",
+              "sha256_after": "f8d91635aeaf1c795207b4b77bfe46d1225be9b9491603e5055fe855a26e5faf",
+              "sections_changed": 48,
+              "chars_removed": 42658
+            },
+            {
+              "file": "text/tlg018-De_mutatione_nominum.txt",
+              "sha256_before": "3db1e5f23e11f8fae5a09ec5082a35e438ba11d85bc2e1416c9820b030e8652d",
+              "sha256_after": "2d65e48d17409f2a0cbf63c0760cc2e434d3b76d250742f393a95e152dabd836",
+              "sections_changed": 49,
+              "chars_removed": 28972
+            },
+            {
+              "file": "text/tlg019-De_somniis_lib_i_ii_.txt",
+              "sha256_before": "9c6bf887015722d9b64bd12e6701e93bf87928662dc3ce1e04afc992648ae923",
+              "sha256_after": "bb6777a4dfddb478b8b7301ef8397bccf3c21d6f133ef04f40191c723b2528ba",
+              "sections_changed": 105,
+              "chars_removed": 77102
+            },
+            {
+              "file": "text/tlg020-De_Abrahamo.txt",
+              "sha256_before": "7fcec6d851875494bcd4d18b8b747e08e42231742498fe14bc51ad318b738009",
+              "sha256_after": "c70f1c959188535c9d3baae265116be3e7a7b5c8f38cbf102b1cd1ea8e40f0dd",
+              "sections_changed": 63,
+              "chars_removed": 65719
+            },
+            {
+              "file": "text/tlg021-De_Josepho.txt",
+              "sha256_before": "c7e5752fc231eb2a296b5aaec26ae95dceef36cc4add9c873103da320d67d0f8",
+              "sha256_after": "958690971b859496af18311c84b83dbb8bbdc4e71844f8d3504e73348dd22a34",
+              "sections_changed": 59,
+              "chars_removed": 55324
+            },
+            {
+              "file": "text/tlg022-De_vita_Mosis_lib_i_ii_.txt",
+              "sha256_before": "1e5521cf4922e46ce4c20215332b2a87c24bfa0e06b4b0335e25ca269d4083f7",
+              "sha256_after": "6d8a4f851acd73f534c853e862a8375fb9dc7a94fa86d6904b5016a7afd5540f",
+              "sections_changed": 152,
+              "chars_removed": 170239
+            },
+            {
+              "file": "text/tlg023-De_decalogo.txt",
+              "sha256_before": "49b83331e2899ed20d39317259df58a156205532e872626a75b8227b6f18f51a",
+              "sha256_after": "9aa1aaff291ff3d2b9349f34b7b41e118c49ca2c8b419db9650be5aee49c68e8",
+              "sections_changed": 41,
+              "chars_removed": 40600
+            },
+            {
+              "file": "text/tlg024-De_specialibus_legibus_lib_i_iv_.txt",
+              "sha256_before": "cba9add7c5b681646bee89c32f781cee99047c1cb7492fcdd74a2b4a51f8dcec",
+              "sha256_after": "f67d6770860a5d735ca1914216fcc3e8447c26e4b386caaf1567d0f936aaec7e",
+              "sections_changed": 275,
+              "chars_removed": 282847
+            },
+            {
+              "file": "text/tlg025-De_virtutibus.txt",
+              "sha256_before": "b5ee5d1238e4fc4800fcf8a0a0945139288929d4fd77737f12725fd41456768b",
+              "sha256_after": "724bac6a823375daf1a5d6cf6e01d44b3da2089d5d6a5a7f40b262bb66d37ed1",
+              "sections_changed": 71,
+              "chars_removed": 103378
+            },
+            {
+              "file": "text/tlg026-De_praemiis_et_poenis_et_De_exsecratio.txt",
+              "sha256_before": "4253a34024092422a71e0b74741244706a9688043c63a6ff9ebd6f20d3d30db4",
+              "sha256_after": "6e14f6565175ad1448bd48da05c492aba855210111b92fa9eb2799b76838f533",
+              "sections_changed": 42,
+              "chars_removed": 39012
+            },
+            {
+              "file": "text/tlg027-Quod_omnis_probus_liber_sit.txt",
+              "sha256_before": "804677ce8645bf591ec753b0f34f35e0903028d1156c7dc108d7c4637a8aef45",
+              "sha256_after": "dbfd9632db75cf5890d7b3d7ec326ec07e135fe0a58283a5afdce5039864ba3b",
+              "sections_changed": 46,
+              "chars_removed": 63256
+            },
+            {
+              "file": "text/tlg028-De_vita_contemplativa.txt",
+              "sha256_before": "a4f27d5f3e9356f30439c6ea34465a3af32b869f531ec33f605d7d0864b53941",
+              "sha256_after": "fa31cb35c56c57d46e1fc87ae997a170331b94a183acc792c0b7ffbcf30ca91a",
+              "sections_changed": 25,
+              "chars_removed": 34992
+            },
+            {
+              "file": "text/tlg029-De_aeternitate_mundi.txt",
+              "sha256_before": "3483aaed9e4289f31f4306b8d5fe8a42851ae874fbae3f7c34c8564d051780a7",
+              "sha256_after": "3ccbfa44599644577c5bf3115b66a35a86240b3bf042544fbef69732142b5070",
+              "sections_changed": 49,
+              "chars_removed": 63600
+            },
+            {
+              "file": "text/tlg030-In_Flaccum.txt",
+              "sha256_before": "4cdff8690b4349f2c6e9e7d7555c331dd75c9139dc0d0a1a503443d309bf8c0a",
+              "sha256_after": "d4ab5250922bffc521cf204da61ebd58ded0f7dfc4cfd4619c31e0cedb838add",
+              "sections_changed": 39,
+              "chars_removed": 33499
+            },
+            {
+              "file": "text/tlg031-Legatio_Ad_Gaium.txt",
+              "sha256_before": "2214d812ca42489bccf577e5efa3525b8b182b1301d98d9b4a07b1a8ec8a731e",
+              "sha256_after": "14c090096bc40929306613878bcf41d998e6b6982d81dfb595f40215c6c5cafd",
+              "sections_changed": 69,
+              "chars_removed": 70703
+            }
+          ]
+        }
+      ],
+      "knownGaps": [
+        "Works in several books (Leg. 1–3, Somn. 1–2, Mos. 1–2, Spec. 1–4) carry section references without the book: e.g. 'De_somniis_lib_i_ii_ 229' stands twice, for book i and book ii. Not changed here.",
+        "Words split at element boundaries (e.g. 'ἐγ χορευούσῃ', Post. 137) are kept as seated; spacing at element boundaries is kept as seated."
+      ]
+    },
+    {
+      "id": "josephus",
+      "sourceBlob": "c9f252e8092cd287f07eef066e3a66f786a2328b",
+      "edition": "B. Niese, Flavii Iosephi Opera (Weidmann, 1885-1895), via Perseus grc2",
+      "license": "CC BY-SA (Perseus Digital Library); underlying edition public domain",
+      "axn": "AXN:060E.ORIGINAL.△🏙️🥁🌖🌆🍂",
+      "seat": "EA-CORPORA-01/01",
+      "metadata": "data/corpora/josephus/source.json",
+      "manifest": "data/corpora/josephus/MANIFEST.sha256",
+      "access": "source-specific conditions; preserve attribution",
+      "format": "ref-tab-text",
+      "errata": [
+        {
+          "date": "2026-11-13",
+          "severity": "reference",
+          "found": "The last section of every book of the War (6), the Antiquities (19) and Against Apion (1) was labelled with the next book's number (e.g. 'BJ 2.673' for War 1.673), and carried the next book's heading at its end. A search for a book's last section found nothing; a search for '2.673' found Book I.",
+          "cause": "Book-boundary handling in normalization: the milestone of each book's last section was read after the next book's div had opened.",
+          "repair": "Each line relabelled with its own book; the heading removed from the line and kept here. The text of the sections is unchanged.",
+          "lines": [
+            {
+              "work": "BJ",
+              "line": 673,
+              "was": "BJ 2.673",
+              "now": "BJ 1.673",
+              "heading_removed": "Φλαυίου Ἰωσήπου ἱστορία Ἰουδαϊκοῦ πολέμου πρὸς Ῥωμαίους λόγος β ."
+            },
+            {
+              "work": "BJ",
+              "line": 1327,
+              "was": "BJ 3.654",
+              "now": "BJ 2.654",
+              "heading_removed": "Φλαυίου Ἰωσήπου ἱστορία Ἰουδαϊκοῦ πολέμου πρὸς Ῥωμαίους βιβλίον γ ."
+            },
+            {
+              "work": "BJ",
+              "line": 1869,
+              "was": "BJ 4.542",
+              "now": "BJ 3.542",
+              "heading_removed": "Φλαυίου Ἰωσήπου ἱστορία Ἰουδαϊκοῦ πολέμου πρὸς Ῥωμαίους βιβλίον δ ."
+            },
+            {
+              "work": "BJ",
+              "line": 2532,
+              "was": "BJ 5.663",
+              "now": "BJ 4.663",
+              "heading_removed": "Φλαυίου Ἰωσήπου ἱστορία Ἰουδαϊκοῦ πολέμου πρὸς Ῥωμαίους βιβλίον ε ."
+            },
+            {
+              "work": "BJ",
+              "line": 3104,
+              "was": "BJ 6.572",
+              "now": "BJ 5.572",
+              "heading_removed": "Φλαυίου Ἰωσήπου ἱστορία Ἰουδαϊκοῦ πολέμου πρὸς Ῥωμαίους βιβλίον [στιγμα] ."
+            },
+            {
+              "work": "BJ",
+              "line": 3546,
+              "was": "BJ 7.442",
+              "now": "BJ 6.442",
+              "heading_removed": "Φλαυίου Ἰωσήπου ἱστορία Ἰουδαϊκοῦ πολέμου πρὸς Ῥωμαίους βιβλίον ζ ."
+            },
+            {
+              "work": "AJ",
+              "line": 346,
+              "was": "AJ 2.346",
+              "now": "AJ 1.346",
+              "heading_removed": "Τάδε ἔνεστιν ἐν τῇ β τῶν Ἰωσήπου ἱστοριῶν τῆς Ἰουδαϊκῆς ἀρχαιολογίας."
+            },
+            {
+              "work": "AJ",
+              "line": 695,
+              "was": "AJ 3.349",
+              "now": "AJ 2.349",
+              "heading_removed": "Τάδε ἔνεστιν ἐν τῇ τρίτῃ τῶν Ἰωσήπου ἱστοριῶν τῆς Ἰουδαϊκῆς ἀρχαιολογίας."
+            },
+            {
+              "work": "AJ",
+              "line": 1017,
+              "was": "AJ 4.322",
+              "now": "AJ 3.322",
+              "heading_removed": "Τάδε ἔνεστιν ἐν τῇ τετάρτῃ τῶν Ἰωσήπου ἱστοριῶν τῆς Ἰουδαϊκῆς ἀρχαιολογίας."
+            },
+            {
+              "work": "AJ",
+              "line": 1348,
+              "was": "AJ 5.331",
+              "now": "AJ 4.331",
+              "heading_removed": "Τάδε ἔνεστιν ἐν τῇ πέμπτῃ τῶν Ἰωσήπου ἱστοριῶν τῆς Ἰουδαϊκῆς ἀρχαιολογίας."
+            },
+            {
+              "work": "AJ",
+              "line": 1710,
+              "was": "AJ 6.362",
+              "now": "AJ 5.362",
+              "heading_removed": "Τάδε ἔνεστιν ἐν τῇ ἕκτῃ τῶν Ἰωσήπου ἱστοριῶν τῆς Ἰουδαϊκῆς ἀρχαιολογίας."
+            },
+            {
+              "work": "AJ",
+              "line": 2088,
+              "was": "AJ 7.378",
+              "now": "AJ 6.378",
+              "heading_removed": "Τάδε ἔνεστιν ἐν τῇ ἑβδόμῃ τῶν Ἰωσήπου ἱστοριῶν τῆς Ἰουδαϊκῆς ἀρχαιολογίας."
+            },
+            {
+              "work": "AJ",
+              "line": 2482,
+              "was": "AJ 8.394",
+              "now": "AJ 7.394",
+              "heading_removed": "Τάδε ἔνεστιν ἐν τῇ ὀγδόῃ τῶν Ἰωσήπου ἱστοριῶν τῆς Ἰουδαϊκῆς ἀρχαιολογίας."
+            },
+            {
+              "work": "AJ",
+              "line": 2902,
+              "was": "AJ 9.420",
+              "now": "AJ 8.420",
+              "heading_removed": "Τάδε ἔνεστιν ἐν τῇ ἐνάτῃ τῶν Ἰωσήπου ἱστοριῶν τῆς Ἰουδαϊκῆς ἀρχαιολογίας."
+            },
+            {
+              "work": "AJ",
+              "line": 3193,
+              "was": "AJ 10.291",
+              "now": "AJ 9.291",
+              "heading_removed": "Τάδε ἔνεστιν ἐν τῇ δεκάτῃ βίβλῳ τῶν Ἰωσήπου ἱστοριῶν τῆς Ἰουδαϊκῆς ἀρχαιολογίας."
+            },
+            {
+              "work": "AJ",
+              "line": 3474,
+              "was": "AJ 11.281",
+              "now": "AJ 10.281",
+              "heading_removed": "Τάδε ἔνεστιν ἐν τῇ ἑνδεκάτῃ τῶν Ἰωσήπου ἱστοριῶν τῆς Ἰουδαϊκῆς ἀρχαιολογίας."
+            },
+            {
+              "work": "AJ",
+              "line": 3821,
+              "was": "AJ 12.347",
+              "now": "AJ 11.347",
+              "heading_removed": "Τάδε ἔνεστιν ἐν τῇ δωδεκάτῃ τῶν Ἰωσήπου ἱστοριῶν τῆς Ἰουδαϊκῆς ἀρχαιολογίας."
+            },
+            {
+              "work": "AJ",
+              "line": 4255,
+              "was": "AJ 13.434",
+              "now": "AJ 12.434",
+              "heading_removed": "Τάδε ἔνεστιν ἐν τῇ τρισκαιδεκάτῃ τῶν Ἰωσήπου ἱστοριῶν τῆς Ἰουδαϊκῆς ἀρχαιολογίας."
+            },
+            {
+              "work": "AJ",
+              "line": 4688,
+              "was": "AJ 14.433",
+              "now": "AJ 13.433",
+              "heading_removed": "Τάδε ἔνεστιν ἐν τῇ τεσσαρεσκαιδεκάτῃ τῶν Ἰωσήπου ἱστοριῶν τῆς Ἰουδαϊκῆς ἀρχαιολογίας."
+            },
+            {
+              "work": "AJ",
+              "line": 5179,
+              "was": "AJ 15.491",
+              "now": "AJ 14.491",
+              "heading_removed": "Τάδε ἔνεστιν ἐν τῇ πεντεκαιδεκάτῃ τῶν Ἰωσήπου ἱστοριῶν τῆς Ἰουδαϊκῆς ἀρχαιολογίας."
+            },
+            {
+              "work": "AJ",
+              "line": 5604,
+              "was": "AJ 16.425",
+              "now": "AJ 15.425",
+              "heading_removed": "Τάδε ἔνεστιν ἐν τῇ ἑξκαιδεκάτῃ τῶν Ἰωσήπου ἱστοριῶν τῆς Ἰουδαϊκῆς ἀρχαιολογίας."
+            },
+            {
+              "work": "AJ",
+              "line": 6008,
+              "was": "AJ 17.404",
+              "now": "AJ 16.404",
+              "heading_removed": "Τάδε ἔνεστιν ἐν τῇ ἑπτακαιδεκάτῃ τῶν Ἰωσήπου ἱστοριῶν τῆς Ἰουδαϊκῆς ἀρχαιολογίας."
+            },
+            {
+              "work": "AJ",
+              "line": 6363,
+              "was": "AJ 18.355",
+              "now": "AJ 17.355",
+              "heading_removed": "Τάδε ἔνεστιν ἐν τῇ ιη τῶν Ἰωσήπου ἱστοριῶν τῆς Ἰουδαϊκῆς ἀρχαιολογίας."
+            },
+            {
+              "work": "AJ",
+              "line": 6742,
+              "was": "AJ 19.379",
+              "now": "AJ 18.379",
+              "heading_removed": "Τάδε ἔνεστιν ἐν τῇ ιθ τῶν Ἰωσήπου ἱστοριῶν τῆς Ἰουδαϊκῆς ἀρχαιολογίας."
+            },
+            {
+              "work": "AJ",
+              "line": 7108,
+              "was": "AJ 20.366",
+              "now": "AJ 19.366",
+              "heading_removed": "Τάδε ἔνεστιν ἐν τῇ κ τῶν Ἰωσήπου ἱστοριῶν τῆς Ἰουδαϊκῆς ἀρχαιολογίας."
+            },
+            {
+              "work": "CA",
+              "line": 320,
+              "was": "CA 2.320",
+              "now": "CA 1.320",
+              "heading_removed": "Φλαΐου Ἰωσήπου περὶ ἀρχαιότητος ἀντιρρητικὸς λόγος β ."
+            }
+          ],
+          "found_in": "EA-LOGOS-01 v2.3, Appendix IV §8 (the census)",
+          "raised_by": "Lee Sharks (ruling of 2026-11-12)"
+        }
+      ],
+      "knownGaps": null
+    },
+    {
+      "id": "dss",
+      "sourceBlob": "90e090c420c70f2fff32d4bf5bf0526f8fd39aa8",
+      "edition": "M.G. Abegg, Jr., J.E. Bowley, E.M. Cook, electronic transcriptions with morphological tagging (1995-2015), prepared for the Brill Dead Sea Scrolls Concordances; readings primarily follow DJD (Oxford: Clarendon, 1955-) with editors' own reconstructions where editions do not supply them; converted to Text-Fabric by J. Jacobs, M. Naaijer, D. Roorda (CACCHT project, ETCBC)",
+      "license": {
+        "payload": "CC BY-NC 4.0 — declared at the file in every Text-Fabric feature header (@license, @licenseUrl), with @createdBy=Abegg/Bowley/Cook and @source=Martin Abegg's data files, personal communication. Repo-level MIT covers packaging/software only.",
+        "record": "CC-BY-4.0 applies to this seat record and the alexanarch record text only, NOT to the corpus payload. The payload license is BY-NC and is carried forward unmodified. First NC-licensed seat in the library; redistribution here is non-commercial.",
+        "chain_note": "Ancient texts public domain. Transcription/reconstruction layer created by Abegg, Bowley and Cook and provided by Abegg personally to CACCHT (documented in repo about.md and in the .tf headers); the license is therefore declared by the parties holding the transcription rights - the structural opposite of a third-party relicensing defect. Caveat recorded honestly: Qimron v. Shanks (Israel) held a scholar's scroll reconstruction copyrightable to the reconstructor; readings herein that follow Qimron's published editions rest on the ground that following an edition's readings is not copying its protected expression. The principal reconstructors are the grantors here.",
+        "provenance_event": "The corpus enters the archive through the hand that liberated it: Abegg's 1991 reconstruction of the scrolls from the Brill concordance broke a forty-year publication monopoly. @source=Martin Abegg's data files, personal communication."
+      },
+      "axn": "AXN:0630.ORIGINAL.🟡🌇🗝️➕🎻🗡️",
+      "seat": "EA-CORPORA-02/01",
+      "metadata": "data/corpora/dss/source.json",
+      "manifest": "data/corpora/dss/MANIFEST.sha256",
+      "access": "noncommercial-only; explicit opt-in",
+      "format": "ref-tab-text",
+      "errata": [],
+      "knownGaps": null
+    },
+    {
+      "id": "coptic-gnostic",
+      "sourceBlob": "fef774de1a3473ef1db969e1c3cb4203061db0c3",
+      "edition": "Coptic SCRIPTORIUM, TEI with word-level annotation. Gospel of Thomas = Nag Hammadi Codex II,2 (Sahidic). Pistis Sophia = Codex Askewianus, complete in four books. Mysteries of John the Evangelist.",
+      "license": "CC-BY 4.0 — declared in each file's TEI <availability> header, verified per file, not inferred from the repository README",
+      "axn": "AXN:0625.ORIGINAL.🕚🌉🤙🌳⏳🔅",
+      "seat": "EA-CORPORA-01/15",
+      "metadata": "data/corpora/coptic-gnostic/source.json",
+      "manifest": "data/corpora/coptic-gnostic/MANIFEST.sha256",
+      "access": "source-specific conditions; preserve attribution",
+      "format": "ref-tab-text",
+      "errata": [],
+      "knownGaps": [
+        {
+          "work": "The Apocryphon of John (the Secret Book of John)",
+          "manuscripts": [
+            "NHC II,1",
+            "NHC III,1",
+            "NHC IV,1",
+            "BG 8502,2 (Papyrus Berolinensis)"
+          ],
+          "standing": "NOT SEATED — declared absent",
+          "why": "The foundational Sethian text, surviving in four manuscripts, and the closest thing Gnosticism has to a canonical scripture. No openly licensed machine-readable Coptic edition exists. Searched 2026-08-21: Coptic SCRIPTORIUM does not hold it; authenticated GitHub search returns one edition whose Coptic derives from scanned PDFs of Meyer 2007 and Linssen, relicensed CC BY-SA by a party that does not hold those rights; Schmidt 1905 is public domain but is the Pistis Sophia volume, and archive.org OCR strips Coptic script entirely; Till 1955, the Berlin Codex edition, remains in copyright.",
+          "ruling": "Not seated rather than seated defectively. A corpus whose licence is asserted by a party who cannot grant it would place a rights defect inside the sovereign record — the failure this archive exists to document. Absent-and-declared over present-and-defective.",
+          "opening": "One text, four witnesses. A synoptic open edition of the Apocryphon of John is the narrowest and highest-value gap in the openly licensed Coptic record.",
+          "searched": "2026-08-21"
+        },
+        {
+          "work": "Nag Hammadi Codices I and III–XIII",
+          "standing": "NOT SEATED — declared absent",
+          "why": "Fifty-one of the fifty-two tractates. Print editions only (Claremont, Brill); no open machine-readable Coptic.",
+          "searched": "2026-08-21"
+        },
+        {
+          "work": "The Qumran sectarian corpus (Dead Sea Scrolls)",
+          "standing": "NOT SEATED — declared absent",
+          "why": "Qumran-Digital publishes Open Access with a permissive robots.txt but is JS-rendered with no discoverable text endpoint; the Leon Levy Digital Library returns 403; authenticated GitHub search finds nothing licensed and authoritative. Transcribed decades ago and publicly funded, yet not openly machine-readable.",
+          "searched": "2026-08-21"
+        }
+      ]
+    },
+    {
+      "id": "nag-hammadi",
+      "sourceBlob": "71f498221800325ea4415c91eb9347df59bd5aa2",
+      "edition": "Milan Konvicka, Marcion project: complete Coptic (Sahidic/Lycopolitan) transcription of the Nag Hammadi Library, distributed as NagHammadi.msql.bz2 (SourceForge, marcion/1.8/texts). 59 tractates, codices I-XIII, 34,623 lines. Supersedes the sparse holdings of EA-CORPORA-01/15 (Thomas + fragments) at library scale; 01/15 remains seated as the prior witness layer.",
+      "license": {
+        "payload": "GPL-2.0 (Konvicka/Marcion) — the transcription is a modern encoded editorial artifact and is NOT treated as ownerless ancient text; the manuscripts are ancient and PD. FIRST GPL-LICENSED SEAT: copyleft carried forward on the transcription layer and its derivatives (the Unicode normalization inherits GPL-2.0); seat record CC-BY-4.0.",
+        "transmission_stack": "MANUSCRIPT WITNESS (NHC I-XIII, Coptic Museum Cairo) -> TRANSCRIPTION (Konvicka/Marcion, GPL-2.0) -> NORMALIZATION (CHA/TLL Unicode layer, 2026, GPL-2.0 inherited) -> TLL PROJECTION (traininglayerliterature.org/originals/)",
+        "adjacent_layers": "Tianmu Good Works Library recorded as a rendered access layer over the same Konvicka source, NOT a textual authority; Linssen PDF noted and not used (contradictory license statement: 'public domain' + CC BY-NC-SA); Claremont NHA (ccdl.claremont.edu, open IIIF) recorded as the witness-image control route; Brill CGLO acknowledged as the authoritative critical edition and excluded as access-gated."
+      },
+      "axn": "AXN:0630.ORIGINAL.🔭🌔🔧🎬🛡️🔍",
+      "seat": "EA-CORPORA-02/15",
+      "metadata": "data/corpora/nag-hammadi/source.json",
+      "manifest": "data/corpora/nag-hammadi/MANIFEST.sha256",
+      "access": "source-specific conditions; preserve attribution",
+      "format": "ref-tab-text",
+      "errata": [],
+      "knownGaps": null
+    },
+    {
+      "id": "nh-greek-witnesses",
+      "sourceBlob": "d68e41bda734a866e199c62421aca910b68d55e8",
+      "edition": "Digital Corpus of Literary Papyri EpiDoc records with full editorial apparatus (Attridge, Fitzmyer, Grenfell-Hunt, Hofius et al. readings retained in original/)",
+      "license": {
+        "payload": "CC BY (Duke Databank / DCLP, declared per record)",
+        "record": "CC-BY-4.0"
+      },
+      "axn": "AXN:0630.ORIGINAL.🕚🌑🔀🌘∮📦",
+      "seat": "EA-CORPORA-02/05",
+      "metadata": "data/corpora/nh-greek-witnesses/source.json",
+      "manifest": "data/corpora/nh-greek-witnesses/MANIFEST.sha256",
+      "access": "source-specific conditions; preserve attribution",
+      "format": "ref-tab-text",
+      "errata": [],
+      "knownGaps": null
+    },
+    {
+      "id": "hebrew-wlc",
+      "sourceBlob": "a8c58885661a6659beb0f8288543d0f1a0177846",
+      "edition": "Westminster Leningrad Codex (OSHB morphhb)",
+      "license": "CC BY 4.0 (OSHB); text public domain",
+      "axn": "AXN:0616.ORIGINAL.🔻🎲♌❌⭐🧡",
+      "seat": "EA-CORPORA-01/09",
+      "metadata": "data/corpora/hebrew-wlc/source.json",
+      "manifest": "data/corpora/hebrew-wlc/MANIFEST.sha256",
+      "access": "source-specific conditions; preserve attribution",
+      "format": "ref-tab-text",
+      "errata": [],
+      "knownGaps": null
+    },
+    {
+      "id": "macula-greek-nestle1904",
+      "sourceBlob": "6bcd051a40840898254da22d460819351d142c86",
+      "edition": "MACULA Greek Linguistic Datasets: Nestle 1904, word-level TSV with morphology, syntax roles, participant referents (subjref, referent)",
+      "license": {
+        "payload": "© 2022–2024 Biblica, Inc., CC BY 4.0 (original/LICENSE.md); redistributed unchanged and attributed.",
+        "record": "CC-BY-4.0 applies to this seat record."
+      },
+      "axn": null,
+      "seat": "EA-CORPORA (research seat, He Was Seen, 2026-12-01)",
+      "metadata": "data/corpora/macula-greek-nestle1904/source.json",
+      "manifest": "data/corpora/macula-greek-nestle1904/MANIFEST.sha256",
+      "access": "annotation layer; not plain text",
+      "format": "annotation-tsv",
+      "errata": [],
+      "knownGaps": null
+    },
+    {
+      "id": "second-temple-pseudepigrapha",
+      "sourceBlob": "b5dd5452d41838ee69685819829aaf1e0710d12d",
+      "edition": "R. H. Charles, The Greek Versions of the Testaments of the Twelve Patriarchs, edited from nine MSS., together with the variants of the Armenian and Slavonic versions and some Hebrew fragments (Oxford: Clarendon Press, 1908) — University of California copy; Johannes Geffcken, Die Oracula Sibyllina (Die griechischen christlichen Schriftsteller der ersten drei Jahrhunderte 8; Leipzig: Hinrichs, 1902) — University of Toronto copy; M. R. James, Apocrypha Anecdota, Second Series (Texts and Studies 5.1; Cambridge, 1897) — with the Greek Apocalypse of Baruch (3 Baruch), the Testament of Abraham's kin texts and others; Constantin von Tischendorf, Apocalypses apocryphae Mosis, Esdrae, Pauli, Iohannis, item Mariae dormitio (Leipzig: Mendelssohn, 1866) — the Greek Apocalypse of Moses (the Greek Life of Adam and Eve) and the Greek Apocalypse of Esdras; Harvard copy; Bruno Violet, Die Esra-Apokalypse (IV. Esra), Teil 1: Die Überlieferung (GCS 18; Leipzig: Hinrichs, 1910) — the Latin of 4 Ezra with the Syriac, Ethiopic, Arabic and Armenian versions in parallel (German renderings of the eastern versions); Patrologia Syriaca, Pars prima, tomus secundus, ed. R. Graffin (Paris: Firmin-Didot, 1907) — with M. Kmosko's Liber Apocalypseos Baruch filii Neriae, the Syriac text of 2 Baruch with a Latin version; Graduate Theological Union copy; N. S. Tichonravov, Pamjatniki otrečennoj russkoj literatury, vol. 1 (St Petersburg, 1863) — with the Slavonic Apocalypse of Abraham (Otkrovenie Avraama); Bayerische Staatsbibliothek copy, the Internet Archive's derived text PDF (the full-resolution scan, 187.7 MB, exceeds the repository's file limit and is named at its origin); Solomon Schechter and C. Taylor, The Wisdom of Ben Sira: Portions of the Book Ecclesiasticus from Hebrew Manuscripts in the Cairo Genizah Collection (Cambridge, 1899) — University of Toronto copy; Paul Wendland, Aristeae ad Philocratem epistula cum ceteris de origine versionis LXX interpretum testimoniis (Leipzig: Teubner, 1900) — Harvard copy; Pierre Batiffol, Studia patristica: études d'ancienne littérature chrétienne, fasc. 1–2 (Paris: Leroux, 1889–90) — Le livre de la Prière d'Aseneth, the Greek of Joseph and Aseneth with the Latin",
+      "license": {
+        "payload": "Public domain: every edition here was published before 1931 and is public domain in the United States; the texts are ancient. Internet Archive scans of public-domain volumes (Google, University of Toronto, Bayerische Staatsbibliothek, Graduate Theological Union and University of California copies, as each item names).",
+        "record": "CC-BY-4.0 applies to this seat record only."
+      },
+      "axn": "AXN:0709.ORIGINAL.♅🌇☁️🔭🕔⏹️",
+      "seat": "EA-CORPORA-20/03",
+      "metadata": "data/corpora/second-temple-pseudepigrapha/source.json",
+      "manifest": "data/corpora/second-temple-pseudepigrapha/MANIFEST.sha256",
+      "access": "OCR; not passage-clean",
+      "format": "ocr-lines",
+      "errata": [],
+      "knownGaps": null
+    },
+    {
+      "id": "ethiopic-enoch",
+      "sourceBlob": "17e0487a4e319a54dcf710309b4fdbd6caaeb277",
+      "edition": "R.H. Charles, The Ethiopic Version of the Book of Enoch (Anecdota Oxoniensia, 1906) — the critical Ge'ez text from 23 MSS; A. Dillmann, Liber Henoch aethiopice (1851) — the editio princeps lineage. The book survives complete ONLY in Ge'ez: the Ethiopic tradition is the witness, not a version.",
+      "license": {
+        "payload": "Public domain: Charles d. 1931 (pre-1930 US publication; EU PD 2002); Dillmann d. 1894.",
+        "record": "CC-BY-4.0 applies to this seat record only."
+      },
+      "axn": "AXN:0630.ORIGINAL.🌃🀄🤝🜁🝊🌌",
+      "seat": "EA-CORPORA-02/20",
+      "metadata": "data/corpora/ethiopic-enoch/source.json",
+      "manifest": "data/corpora/ethiopic-enoch/MANIFEST.sha256",
+      "access": "edition divisions; verify loci",
+      "format": "ref-tab-text",
+      "errata": [],
+      "knownGaps": null
+    },
+    {
+      "id": "plato",
+      "sourceBlob": "f6a98a5c1ada44ad117cf3ccc622d5867acb56e9",
+      "edition": "J. Burnet, Platonis Opera (OCT, 1900–1907), via Perseus",
+      "license": "CC BY-SA (Perseus); underlying edition public domain",
+      "axn": "AXN:0615.ORIGINAL.🛡️🦅➕🪐🫶👉",
+      "seat": "EA-CORPORA-01/08",
+      "metadata": "data/corpora/plato/source.json",
+      "manifest": "data/corpora/plato/MANIFEST.sha256",
+      "access": "source-specific conditions; preserve attribution",
+      "format": "ref-tab-text",
+      "errata": [
+        {
+          "date": "2026-08-23",
+          "severity": "material",
+          "found": "Two text layers were zero-byte files: tlg001-Εὐθύφρων.txt and tlg005-Κρατύλος.txt. The seat carried 36 dialogue filenames of which 34 had content; the Euthyphro and Cratylus existed as names only. Originals were intact throughout.",
+          "cause": "Section-milestone extraction failed silently on these two files, leaving empty output in place.",
+          "repair": "Both layers rebuilt from data/corpora/plato/original/tlg0059.tlg001.xml and tlg0059.tlg005.xml at the pinned commit, in house format 'TITLE SECTION\\ttext' from Stephanus section milestones. Euthyphro: 70 sections, 5,412 words. Cratylus: 286 sections, 19,042 words.",
+          "verified": "Word count against original body text, notes and heads excluded: ratio 1.000 for both."
+        }
+      ],
+      "knownGaps": null
+    }
+  ]
+}
