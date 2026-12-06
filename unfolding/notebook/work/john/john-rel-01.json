@@ -1,0 +1,5733 @@
+{
+"rule": "JOHN-REL-01 (post hoc, unsealed; 6 December 2026). John against Philo and the scrolls, read by configuration, not by word.\nA configuration is a set of slots that must all stand in one window: NT verse with its neighbours; a Philo section;\na Septuagint verse with its neighbours (NT and LXX: 2 either side, 5 verses); a non-biblical scroll line with its neighbours (3 lines, same scroll). Every unit of every\ncorpus is read on the same rule. Expected = windows x product of slot rates (independence); obs/exp reported with loci.\nGreek slots are regexes on accent-stripped forms; Hebrew slots are ETCBC lexemes (glex, points stripped); the P configurations are Greek only (דבר and כהן are not λόγος and ἀρχιερεύς).\nSeat caution: the Philo text files interleave the critical apparatus with the sections; apparatus Greek can enter a window.",
+"windows": {
+"NT": 7943,
+"PHILO": 7901,
+"LXX": 29277,
+"DSS": 32927
+},
+"results": {
+"P1": {
+"slots": [
+"LOGOS",
+"THEOS",
+"ARCHE"
+],
+"what": "the Logos, God, the beginning (John 1:1-2)",
+"corpora": {
+"NT": {
+"obs": 13,
+"exp": 2.51
+},
+"LXX": {
+"obs": 3,
+"exp": 4.53
+},
+"PHILO": {
+"obs": 18,
+"exp": 15.86
+}
+},
+"units": {
+"NT:Heb": {
+"n": 4,
+"loci": [
+"2:2",
+"5:11",
+"5:13",
+"6:1"
+]
+},
+"NT:1John": {
+"n": 3,
+"loci": [
+"2:5",
+"2:7",
+"2:14"
+]
+},
+"PHILO:Legum_allegoriarum_libri_i_iii": {
+"n": 3,
+"loci": [
+"19",
+"8",
+"167"
+]
+},
+"NT:John": {
+"n": 2,
+"loci": [
+"1:1",
+"8:43"
+]
+},
+"PHILO:De_Cherubim": {
+"n": 2,
+"loci": [
+"28",
+"36"
+]
+},
+"PHILO:De_Posteritate_Caini": {
+"n": 2,
+"loci": [
+"7",
+"127"
+]
+},
+"PHILO:De_Abrahamo": {
+"n": 2,
+"loci": [
+"164",
+"206"
+]
+},
+"PHILO:De_vita_Mosis_lib_i_ii_": {
+"n": 2,
+"loci": [
+"22",
+"259"
+]
+},
+"NT:2Pet": {
+"n": 1,
+"loci": [
+"3:5"
+]
+},
+"NT:2Thess": {
+"n": 1,
+"loci": [
+"2:15"
+]
+},
+"NT:Luke": {
+"n": 1,
+"loci": [
+"20:20"
+]
+},
+"NT:Phil": {
+"n": 1,
+"loci": [
+"4:17"
+]
+},
+"PHILO:De_opificio_mundi": {
+"n": 1,
+"loci": [
+"148"
+]
+},
+"PHILO:De_sacrificiis_Abelis_et_Caini": {
+"n": 1,
+"loci": [
+"59"
+]
+},
+"PHILO:De_confusione_linguarum": {
+"n": 1,
+"loci": [
+"146"
+]
+},
+"PHILO:De_migratione_Abrahami": {
+"n": 1,
+"loci": [
+"60"
+]
+},
+"PHILO:De_somniis_lib_i_ii_": {
+"n": 1,
+"loci": [
+"144"
+]
+},
+"PHILO:De_decalogo": {
+"n": 1,
+"loci": [
+"58"
+]
+},
+"PHILO:De_specialibus_legibus_lib_i_iv_": {
+"n": 1,
+"loci": [
+"157"
+]
+},
+"LXX:Ἔσδρας_Βʹ": {
+"n": 1,
+"loci": [
+"22:47"
+]
+},
+"LXX:Παροιμίαι": {
+"n": 1,
+"loci": [
+"1:6"
+]
+},
+"LXX:Σοφία_Σαλομῶντος": {
+"n": 1,
+"loci": [
+"12:9"
+]
+}
+}
+},
+"P2": {
+"slots": [
+"LOGOS",
+"KOSMOS"
+],
+"what": "the Logos and the world (John 1:10)",
+"corpora": {
+"NT": {
+"obs": 24,
+"exp": 16.8
+},
+"LXX": {
+"obs": 4,
+"exp": 5.34
+},
+"PHILO": {
+"obs": 122,
+"exp": 78.94
+}
+},
+"units": {
+"PHILO:De_aeternitate_mundi": {
+"n": 19,
+"loci": [
+"1",
+"11",
+"39",
+"47",
+"49",
+"70",
+"75",
+"76",
+"83",
+"85",
+"87",
+"93"
+]
+},
+"PHILO:De_somniis_lib_i_ii_": {
+"n": 14,
+"loci": [
+"23",
+"33",
+"39",
+"102",
+"103",
+"104",
+"109",
+"149",
+"175",
+"185",
+"215",
+"246"
+]
+},
+"PHILO:De_opificio_mundi": {
+"n": 12,
+"loci": [
+"12",
+"15",
+"20",
+"24",
+"25",
+"31",
+"36",
+"52",
+"69",
+"139",
+"143",
+"146"
+]
+},
+"NT:John": {
+"n": 11,
+"loci": [
+"4:41",
+"10:35",
+"12:48",
+"14:23",
+"14:24",
+"15:20",
+"17:6",
+"17:14",
+"17:17",
+"17:20",
+"21:23"
+]
+},
+"PHILO:De_vita_Mosis_lib_i_ii_": {
+"n": 10,
+"loci": [
+"111",
+"284",
+"317",
+"47",
+"51",
+"88",
+"117",
+"119",
+"127",
+"209"
+]
+},
+"PHILO:De_specialibus_legibus_lib_i_iv_": {
+"n": 8,
+"loci": [
+"13",
+"81",
+"84",
+"331",
+"337",
+"57",
+"150",
+"210"
+]
+},
+"PHILO:De_sacrificiis_Abelis_et_Caini": {
+"n": 6,
+"loci": [
+"8",
+"22",
+"26",
+"34",
+"65",
+"97"
+]
+},
+"PHILO:De_plantatione": {
+"n": 6,
+"loci": [
+"3",
+"8",
+"120",
+"127",
+"128",
+"162"
+]
+},
+"PHILO:Quis_rerum_divinarum_heres_sit": {
+"n": 6,
+"loci": [
+"110",
+"133",
+"140",
+"199",
+"207",
+"233"
+]
+},
+"PHILO:Legum_allegoriarum_libri_i_iii": {
+"n": 4,
+"loci": [
+"47",
+"8",
+"100",
+"175"
+]
+},
+"PHILO:De_Cherubim": {
+"n": 4,
+"loci": [
+"28",
+"113",
+"120",
+"127"
+]
+},
+"PHILO:De_fuga_et_inventione": {
+"n": 4,
+"loci": [
+"12",
+"95",
+"103",
+"110"
+]
+},
+"PHILO:De_Abrahamo": {
+"n": 4,
+"loci": [
+"61",
+"71",
+"159",
+"164"
+]
+},
+"PHILO:De_decalogo": {
+"n": 4,
+"loci": [
+"58",
+"97",
+"133",
+"134"
+]
+},
+"NT:1John": {
+"n": 3,
+"loci": [
+"1:10",
+"2:14",
+"3:18"
+]
+},
+"PHILO:De_congressu_eruditionis_gratia": {
+"n": 3,
+"loci": [
+"23",
+"102",
+"113"
+]
+},
+"PHILO:De_mutatione_nominum": {
+"n": 3,
+"loci": [
+"18",
+"76",
+"136"
+]
+},
+"NT:1Cor": {
+"n": 2,
+"loci": [
+"1:18",
+"14:9"
+]
+},
+"NT:2Pet": {
+"n": 2,
+"loci": [
+"3:5",
+"3:7"
+]
+},
+"PHILO:De_Posteritate_Caini": {
+"n": 2,
+"loci": [
+"5",
+"7"
+]
+},
+"PHILO:De_gigantibus": {
+"n": 2,
+"loci": [
+"7",
+"16"
+]
+},
+"PHILO:De_confusione_linguarum": {
+"n": 2,
+"loci": [
+"97",
+"98"
+]
+},
+"PHILO:De_migratione_Abrahami": {
+"n": 2,
+"loci": [
+"105",
+"131"
+]
+},
+"LXX:Σοφία_Σαλομῶντος": {
+"n": 2,
+"loci": [
+"9:1",
+"19:22"
+]
+},
+"NT:1Pet": {
+"n": 1,
+"loci": [
+"3:1"
+]
+},
+"NT:1Tim": {
+"n": 1,
+"loci": [
+"1:15"
+]
+},
+"NT:2Cor": {
+"n": 1,
+"loci": [
+"5:19"
+]
+},
+"NT:Col": {
+"n": 1,
+"loci": [
+"1:5"
+]
+},
+"NT:Heb": {
+"n": 1,
+"loci": [
+"4:2"
+]
+},
+"NT:Phil": {
+"n": 1,
+"loci": [
+"2:16"
+]
+},
+"PHILO:Quod_deterius_potiori_insidiari_soleat": {
+"n": 1,
+"loci": [
+"54"
+]
+},
+"PHILO:Quod_deus_sit_immutabilis": {
+"n": 1,
+"loci": [
+"57"
+]
+},
+"PHILO:De_agricultura": {
+"n": 1,
+"loci": [
+"51"
+]
+},
+"PHILO:De_Josepho": {
+"n": 1,
+"loci": [
+"29"
+]
+},
+"PHILO:De_praemiis_et_poenis_et_De_exsecratio": {
+"n": 1,
+"loci": [
+"111"
+]
+},
+"PHILO:De_vita_contemplativa": {
+"n": 1,
+"loci": [
+"90"
+]
+},
+"PHILO:Legatio_Ad_Gaium": {
+"n": 1,
+"loci": [
+"295"
+]
+},
+"LXX:Ὠδαί": {
+"n": 1,
+"loci": [
+"8:3"
+]
+},
+"LXX:Ἱερεμίας": {
+"n": 1,
+"loci": [
+"2:31"
+]
+}
+}
+},
+"P3": {
+"slots": [
+"LOGOS",
+"LIGHT"
+],
+"what": "the Logos and light (John 1:4-9)",
+"corpora": {
+"NT": {
+"obs": 9,
+"exp": 6.75
+},
+"LXX": {
+"obs": 9,
+"exp": 12.23
+},
+"PHILO": {
+"obs": 38,
+"exp": 24.22
+}
+},
+"units": {
+"PHILO:De_somniis_lib_i_ii_": {
+"n": 8,
+"loci": [
+"75",
+"78",
+"79",
+"84",
+"113",
+"117",
+"121",
+"283"
+]
+},
+"PHILO:Legum_allegoriarum_libri_i_iii": {
+"n": 7,
+"loci": [
+"46",
+"47",
+"45",
+"104",
+"167",
+"171",
+"179"
+]
+},
+"PHILO:De_specialibus_legibus_lib_i_iv_": {
+"n": 4,
+"loci": [
+"90",
+"178",
+"321",
+"210"
+]
+},
+"NT:Acts": {
+"n": 3,
+"loci": [
+"13:46",
+"13:48",
+"13:49"
+]
+},
+"PHILO:De_opificio_mundi": {
+"n": 3,
+"loci": [
+"31",
+"54",
+"73"
+]
+},
+"PHILO:Quod_deterius_potiori_insidiari_soleat": {
+"n": 3,
+"loci": [
+"118",
+"127",
+"131"
+]
+},
+"NT:John": {
+"n": 2,
+"loci": [
+"12:38",
+"12:48"
+]
+},
+"PHILO:De_Abrahamo": {
+"n": 2,
+"loci": [
+"159",
+"160"
+]
+},
+"PHILO:De_vita_Mosis_lib_i_ii_": {
+"n": 2,
+"loci": [
+"68",
+"292"
+]
+},
+"LXX:Ἐσθήρ": {
+"n": 2,
+"loci": [
+"prologue:11",
+"10:2"
+]
+},
+"NT:1John": {
+"n": 1,
+"loci": [
+"2:7"
+]
+},
+"NT:1Pet": {
+"n": 1,
+"loci": [
+"2:8"
+]
+},
+"NT:Jas": {
+"n": 1,
+"loci": [
+"1:18"
+]
+},
+"NT:Luke": {
+"n": 1,
+"loci": [
+"8:15"
+]
+},
+"PHILO:De_sacrificiis_Abelis_et_Caini": {
+"n": 1,
+"loci": [
+"34"
+]
+},
+"PHILO:De_Posteritate_Caini": {
+"n": 1,
+"loci": [
+"57"
+]
+},
+"PHILO:Quod_deus_sit_immutabilis": {
+"n": 1,
+"loci": [
+"59"
+]
+},
+"PHILO:De_plantatione": {
+"n": 1,
+"loci": [
+"124"
+]
+},
+"PHILO:De_ebrietate": {
+"n": 1,
+"loci": [
+"157"
+]
+},
+"PHILO:De_fuga_et_inventione": {
+"n": 1,
+"loci": [
+"110"
+]
+},
+"PHILO:De_decalogo": {
+"n": 1,
+"loci": [
+"138"
+]
+},
+"PHILO:De_virtutibus": {
+"n": 1,
+"loci": [
+"13"
+]
+},
+"PHILO:De_vita_contemplativa": {
+"n": 1,
+"loci": [
+"37"
+]
+},
+"LXX:Βασιλειῶν_Βʹ": {
+"n": 1,
+"loci": [
+"23:2"
+]
+},
+"LXX:Τωβίτ": {
+"n": 1,
+"loci": [
+"10:6"
+]
+},
+"LXX:Ὠδαί": {
+"n": 1,
+"loci": [
+"6:5"
+]
+},
+"LXX:Ἐκκλησιαστικός": {
+"n": 1,
+"loci": [
+"22:13"
+]
+},
+"LXX:Ἀμώς": {
+"n": 1,
+"loci": [
+"8:11"
+]
+},
+"LXX:Ἀμβακούμ": {
+"n": 1,
+"loci": [
+"3:5"
+]
+},
+"LXX:Ἠσαΐας": {
+"n": 1,
+"loci": [
+"2:3"
+]
+}
+}
+},
+"P4": {
+"slots": [
+"LOGOS",
+"FIRST"
+],
+"what": "the Logos firstborn or only-begotten (John 1:14, 18)",
+"corpora": {
+"NT": {
+"obs": 1,
+"exp": 1.13
+},
+"LXX": {
+"obs": 0,
+"exp": 0.91
+},
+"PHILO": {
+"obs": 4,
+"exp": 1.23
+}
+},
+"units": {
+"PHILO:De_agricultura": {
+"n": 2,
+"loci": [
+"51",
+"56"
+]
+},
+"NT:John": {
+"n": 1,
+"loci": [
+"1:14"
+]
+},
+"PHILO:De_confusione_linguarum": {
+"n": 1,
+"loci": [
+"146"
+]
+},
+"PHILO:De_somniis_lib_i_ii_": {
+"n": 1,
+"loci": [
+"215"
+]
+}
+}
+},
+"P5": {
+"slots": [
+"LOGOS",
+"HIGHPR"
+],
+"what": "the Logos as high priest",
+"corpora": {
+"NT": {
+"obs": 13,
+"exp": 12.71
+},
+"LXX": {
+"obs": 1,
+"exp": 2.88
+},
+"PHILO": {
+"obs": 16,
+"exp": 9.99
+}
+},
+"units": {
+"NT:Heb": {
+"n": 4,
+"loci": [
+"4:12",
+"4:13",
+"5:11",
+"7:28"
+]
+},
+"PHILO:De_vita_Mosis_lib_i_ii_": {
+"n": 4,
+"loci": [
+"3",
+"117",
+"122",
+"292"
+]
+},
+"PHILO:De_specialibus_legibus_lib_i_iv_": {
+"n": 4,
+"loci": [
+"72",
+"84",
+"123",
+"134"
+]
+},
+"NT:Luke": {
+"n": 3,
+"loci": [
+"20:3",
+"20:20",
+"24:19"
+]
+},
+"NT:John": {
+"n": 2,
+"loci": [
+"18:9",
+"19:8"
+]
+},
+"NT:Mark": {
+"n": 2,
+"loci": [
+"8:32",
+"11:29"
+]
+},
+"PHILO:Quis_rerum_divinarum_heres_sit": {
+"n": 2,
+"loci": [
+"185",
+"303"
+]
+},
+"PHILO:De_somniis_lib_i_ii_": {
+"n": 2,
+"loci": [
+"214",
+"215"
+]
+},
+"NT:Acts": {
+"n": 1,
+"loci": [
+"4:4"
+]
+},
+"NT:Matt": {
+"n": 1,
+"loci": [
+"21:24"
+]
+},
+"PHILO:De_gigantibus": {
+"n": 1,
+"loci": [
+"52"
+]
+},
+"PHILO:De_ebrietate": {
+"n": 1,
+"loci": [
+"85"
+]
+},
+"PHILO:De_migratione_Abrahami": {
+"n": 1,
+"loci": [
+"102"
+]
+},
+"PHILO:De_fuga_et_inventione": {
+"n": 1,
+"loci": [
+"108"
+]
+},
+"LXX:Μακκαβαίων_Βʹ": {
+"n": 1,
+"loci": [
+"3:6"
+]
+}
+}
+},
+"P6": {
+"slots": [
+"LOGOS",
+"SHEPH"
+],
+"what": "the Logos as shepherd (John 10)",
+"corpora": {
+"NT": {
+"obs": 2,
+"exp": 2.61
+},
+"LXX": {
+"obs": 8,
+"exp": 5.85
+},
+"PHILO": {
+"obs": 12,
+"exp": 7.66
+}
+},
+"units": {
+"PHILO:De_sacrificiis_Abelis_et_Caini": {
+"n": 3,
+"loci": [
+"46",
+"47",
+"51"
+]
+},
+"PHILO:De_agricultura": {
+"n": 3,
+"loci": [
+"51",
+"56",
+"67"
+]
+},
+"LXX:Ἱερεμίας": {
+"n": 3,
+"loci": [
+"22:29",
+"41:1",
+"51:1"
+]
+},
+"PHILO:Quod_deterius_potiori_insidiari_soleat": {
+"n": 2,
+"loci": [
+"5",
+"9"
+]
+},
+"PHILO:De_mutatione_nominum": {
+"n": 2,
+"loci": [
+"110",
+"116"
+]
+},
+"PHILO:Legatio_Ad_Gaium": {
+"n": 2,
+"loci": [
+"44",
+"48"
+]
+},
+"LXX:Ἰεζεκιήλ": {
+"n": 2,
+"loci": [
+"34:1",
+"34:7"
+]
+},
+"NT:1Pet": {
+"n": 1,
+"loci": [
+"3:1"
+]
+},
+"NT:Heb": {
+"n": 1,
+"loci": [
+"13:22"
+]
+},
+"LXX:Παραλειπομένων_Βʹ": {
+"n": 1,
+"loci": [
+"18:18"
+]
+},
+"LXX:Ἐκκλησιαστικός": {
+"n": 1,
+"loci": [
+"18:15"
+]
+},
+"LXX:Ζαχαρίας": {
+"n": 1,
+"loci": [
+"12:1"
+]
+}
+}
+},
+"P7": {
+"slots": [
+"MANNA",
+"BREAD",
+"HEAVEN"
+],
+"what": "manna, bread, heaven (John 6:31-33)",
+"corpora": {
+"NT": {
+"obs": 2,
+"exp": 0.02
+},
+"LXX": {
+"obs": 1,
+"exp": 0.05
+},
+"PHILO": {
+"obs": 0,
+"exp": 0.01
+}
+},
+"units": {
+"NT:John": {
+"n": 2,
+"loci": [
+"6:31",
+"6:49"
+]
+},
+"LXX:Ψαλμοί": {
+"n": 1,
+"loci": [
+"77:24"
+]
+}
+}
+},
+"P7b": {
+"slots": [
+"MANNA",
+"LOGOS"
+],
+"what": "manna as Logos",
+"corpora": {
+"NT": {
+"obs": 0,
+"exp": 0.55
+},
+"LXX": {
+"obs": 1,
+"exp": 1.27
+},
+"PHILO": {
+"obs": 8,
+"exp": 2.33
+}
+},
+"units": {
+"PHILO:Legum_allegoriarum_libri_i_iii": {
+"n": 3,
+"loci": [
+"86",
+"171",
+"175"
+]
+},
+"PHILO:Quis_rerum_divinarum_heres_sit": {
+"n": 2,
+"loci": [
+"79",
+"191"
+]
+},
+"PHILO:De_sacrificiis_Abelis_et_Caini": {
+"n": 1,
+"loci": [
+"86"
+]
+},
+"PHILO:Quod_deterius_potiori_insidiari_soleat": {
+"n": 1,
+"loci": [
+"118"
+]
+},
+"PHILO:De_congressu_eruditionis_gratia": {
+"n": 1,
+"loci": [
+"170"
+]
+},
+"LXX:Ἱερεμίας": {
+"n": 1,
+"loci": [
+"17:26"
+]
+}
+}
+},
+"P8": {
+"slots": [
+"SPRING",
+"WATER",
+"LIFE"
+],
+"what": "spring of the water of life (John 4:14; Rev 7:17, 21:6)",
+"corpora": {
+"NT": {
+"obs": 4,
+"exp": 0.03
+},
+"LXX": {
+"obs": 4,
+"exp": 0.28
+},
+"PHILO": {
+"obs": 1,
+"exp": 0.12
+}
+},
+"units": {
+"NT:Rev": {
+"n": 3,
+"loci": [
+"7:17",
+"16:4",
+"21:6"
+]
+},
+"LXX:Παροιμίαι": {
+"n": 2,
+"loci": [
+"9:18b",
+"18:4"
+]
+},
+"NT:John": {
+"n": 1,
+"loci": [
+"4:14"
+]
+},
+"PHILO:De_fuga_et_inventione": {
+"n": 1,
+"loci": [
+"197"
+]
+},
+"LXX:Γένεσις": {
+"n": 1,
+"loci": [
+"7:11"
+]
+},
+"LXX:Ἱερεμίας": {
+"n": 1,
+"loci": [
+"2:13"
+]
+}
+}
+},
+"P8b": {
+"slots": [
+"SPRING",
+"LOGOS"
+],
+"what": "the Logos as spring",
+"corpora": {
+"NT": {
+"obs": 0,
+"exp": 1.51
+},
+"LXX": {
+"obs": 9,
+"exp": 7.27
+},
+"PHILO": {
+"obs": 41,
+"exp": 29.55
+}
+},
+"units": {
+"PHILO:De_opificio_mundi": {
+"n": 5,
+"loci": [
+"22",
+"31",
+"52",
+"54",
+"107"
+]
+},
+"PHILO:Quod_deterius_potiori_insidiari_soleat": {
+"n": 5,
+"loci": [
+"40",
+"42",
+"82",
+"83",
+"92"
+]
+},
+"PHILO:De_vita_Mosis_lib_i_ii_": {
+"n": 5,
+"loci": [
+"48",
+"68",
+"189",
+"127",
+"186"
+]
+},
+"PHILO:De_Posteritate_Caini": {
+"n": 4,
+"loci": [
+"69",
+"127",
+"136",
+"153"
+]
+},
+"PHILO:De_somniis_lib_i_ii_": {
+"n": 4,
+"loci": [
+"242",
+"245",
+"281",
+"283"
+]
+},
+"PHILO:De_migratione_Abrahami": {
+"n": 3,
+"loci": [
+"70",
+"71",
+"137"
+]
+},
+"PHILO:Quod_omnis_probus_liber_sit": {
+"n": 3,
+"loci": [
+"47",
+"51",
+"57"
+]
+},
+"PHILO:Legum_allegoriarum_libri_i_iii": {
+"n": 2,
+"loci": [
+"172",
+"175"
+]
+},
+"PHILO:De_fuga_et_inventione": {
+"n": 2,
+"loci": [
+"97",
+"196"
+]
+},
+"LXX:Ἐσθήρ": {
+"n": 2,
+"loci": [
+"prologue:9",
+"10:3"
+]
+},
+"LXX:Παροιμίαι": {
+"n": 2,
+"loci": [
+"16:22",
+"18:4"
+]
+},
+"LXX:Ἐκκλησιαστικός": {
+"n": 2,
+"loci": [
+"1:5",
+"21:13"
+]
+},
+"PHILO:De_sacrificiis_Abelis_et_Caini": {
+"n": 1,
+"loci": [
+"131"
+]
+},
+"PHILO:De_gigantibus": {
+"n": 1,
+"loci": [
+"25"
+]
+},
+"PHILO:De_plantatione": {
+"n": 1,
+"loci": [
+"121"
+]
+},
+"PHILO:Quis_rerum_divinarum_heres_sit": {
+"n": 1,
+"loci": [
+"73"
+]
+},
+"PHILO:De_mutatione_nominum": {
+"n": 1,
+"loci": [
+"69"
+]
+},
+"PHILO:De_Abrahamo": {
+"n": 1,
+"loci": [
+"159"
+]
+},
+"PHILO:De_specialibus_legibus_lib_i_iv_": {
+"n": 1,
+"loci": [
+"123"
+]
+},
+"PHILO:De_vita_contemplativa": {
+"n": 1,
+"loci": [
+"39"
+]
+},
+"LXX:Ἰουδίθ": {
+"n": 1,
+"loci": [
+"7:7"
+]
+},
+"LXX:Ἠσαΐας": {
+"n": 1,
+"loci": [
+"58:11"
+]
+},
+"LXX:Ἱερεμίας": {
+"n": 1,
+"loci": [
+"17:13"
+]
+}
+}
+},
+"P9": {
+"slots": [
+"PARAKL"
+],
+"what": "the paraclete",
+"corpora": {
+"NT": {
+"obs": 5,
+"exp": 5.0
+},
+"LXX": {
+"obs": 3,
+"exp": 2.2
+},
+"PHILO": {
+"obs": 13,
+"exp": 13.0
+}
+},
+"units": {
+"PHILO:In_Flaccum": {
+"n": 5,
+"loci": [
+"13",
+"22",
+"23",
+"151",
+"181"
+]
+},
+"NT:John": {
+"n": 4,
+"loci": [
+"14:16",
+"14:26",
+"15:26",
+"16:7"
+]
+},
+"PHILO:De_opificio_mundi": {
+"n": 3,
+"loci": [
+"23",
+"25",
+"165"
+]
+},
+"LXX:Ἰώβ": {
+"n": 2,
+"loci": [
+"16:2",
+"16:3"
+]
+},
+"NT:1John": {
+"n": 1,
+"loci": [
+"2:1"
+]
+},
+"PHILO:De_Josepho": {
+"n": 1,
+"loci": [
+"239"
+]
+},
+"PHILO:De_vita_Mosis_lib_i_ii_": {
+"n": 1,
+"loci": [
+"134"
+]
+},
+"PHILO:De_specialibus_legibus_lib_i_iv_": {
+"n": 1,
+"loci": [
+"237"
+]
+},
+"PHILO:De_praemiis_et_poenis_et_De_exsecratio": {
+"n": 1,
+"loci": [
+"166"
+]
+},
+"PHILO:Legatio_Ad_Gaium": {
+"n": 1,
+"loci": [
+"322"
+]
+},
+"LXX:Ζαχαρίας": {
+"n": 1,
+"loci": [
+"1:13"
+]
+}
+}
+},
+"P10": {
+"slots": [
+"LOGOS",
+"SWORD"
+],
+"what": "the Logos and the ῥομφαία (Rev 19:13-15)",
+"corpora": {
+"NT": {
+"obs": 2,
+"exp": 0.93
+},
+"LXX": {
+"obs": 26,
+"exp": 13.89
+},
+"PHILO": {
+"obs": 5,
+"exp": 1.92
+}
+},
+"units": {
+"LXX:Ἰεζεκιήλ": {
+"n": 10,
+"loci": [
+"6:1",
+"6:3",
+"11:14",
+"12:17",
+"21:8",
+"21:18",
+"24:20",
+"31:1",
+"33:1",
+"33:7"
+]
+},
+"PHILO:De_Cherubim": {
+"n": 5,
+"loci": [
+"3",
+"21",
+"28",
+"30",
+"130"
+]
+},
+"LXX:Ἱερεμίας": {
+"n": 3,
+"loci": [
+"47:1",
+"49:15",
+"49:16"
+]
+},
+"NT:Rev": {
+"n": 2,
+"loci": [
+"6:9",
+"19:13"
+]
+},
+"LXX:Βασιλειῶν_Βʹ": {
+"n": 2,
+"loci": [
+"12:9",
+"24:11"
+]
+},
+"LXX:Ἰουδίθ": {
+"n": 2,
+"loci": [
+"11:9",
+"11:10"
+]
+},
+"LXX:Ψαλμοί": {
+"n": 2,
+"loci": [
+"44:2",
+"63:6"
+]
+},
+"LXX:Κριταί_(Cod._Alexandrinus)": {
+"n": 1,
+"loci": [
+"18:28"
+]
+},
+"LXX:Βασιλειῶν_Αʹ": {
+"n": 1,
+"loci": [
+"22:15"
+]
+},
+"LXX:Μακκαβαίων_Αʹ": {
+"n": 1,
+"loci": [
+"8:21"
+]
+},
+"LXX:Ἐκκλησιαστικός": {
+"n": 1,
+"loci": [
+"39:31"
+]
+},
+"LXX:Ἀμώς": {
+"n": 1,
+"loci": [
+"7:16"
+]
+},
+"LXX:Μιχαίας": {
+"n": 1,
+"loci": [
+"4:2"
+]
+},
+"LXX:Ἀγγαῖος": {
+"n": 1,
+"loci": [
+"2:20"
+]
+}
+}
+},
+"P10b": {
+"slots": [
+"LOGOS",
+"SWORD",
+"FLAME"
+],
+"what": "the Logos, the ῥομφαία, flame (Rev 19:12-15; Gen 3:24)",
+"corpora": {
+"NT": {
+"obs": 1,
+"exp": 0.03
+},
+"LXX": {
+"obs": 2,
+"exp": 0.97
+},
+"PHILO": {
+"obs": 5,
+"exp": 0.07
+}
+},
+"units": {
+"PHILO:De_Cherubim": {
+"n": 5,
+"loci": [
+"3",
+"21",
+"28",
+"30",
+"130"
+]
+},
+"NT:Rev": {
+"n": 1,
+"loci": [
+"19:13"
+]
+},
+"LXX:Κριταί_(Cod._Alexandrinus)": {
+"n": 1,
+"loci": [
+"18:28"
+]
+},
+"LXX:Ἐκκλησιαστικός": {
+"n": 1,
+"loci": [
+"39:31"
+]
+}
+}
+},
+"P11": {
+"slots": [
+"LOGOS",
+"NAME",
+"THEOS"
+],
+"what": "the name: the Logos of God (Rev 19:13)",
+"corpora": {
+"NT": {
+"obs": 21,
+"exp": 10.84
+},
+"LXX": {
+"obs": 21,
+"exp": 18.23
+},
+"PHILO": {
+"obs": 21,
+"exp": 9.67
+}
+},
+"units": {
+"NT:Acts": {
+"n": 8,
+"loci": [
+"4:29",
+"4:31",
+"8:14",
+"10:44",
+"11:1",
+"13:5",
+"13:7",
+"18:5"
+]
+},
+"LXX:Παραλειπομένων_Αʹ": {
+"n": 4,
+"loci": [
+"13:4",
+"17:23",
+"21:19",
+"22:8"
+]
+},
+"NT:Rev": {
+"n": 3,
+"loci": [
+"3:10",
+"6:9",
+"19:13"
+]
+},
+"PHILO:Legum_allegoriarum_libri_i_iii": {
+"n": 3,
+"loci": [
+"207",
+"208",
+"217"
+]
+},
+"PHILO:De_migratione_Abrahami": {
+"n": 3,
+"loci": [
+"48",
+"131",
+"196"
+]
+},
+"LXX:Βασιλειῶν_Γʹ": {
+"n": 3,
+"loci": [
+"12:24",
+"13:1",
+"13:2"
+]
+},
+"LXX:Ἱερεμίας": {
+"n": 3,
+"loci": [
+"11:1",
+"51:24",
+"51:26"
+]
+},
+"NT:Col": {
+"n": 2,
+"loci": [
+"3:16",
+"3:17"
+]
+},
+"NT:Luke": {
+"n": 2,
+"loci": [
+"1:29",
+"24:19"
+]
+},
+"PHILO:De_somniis_lib_i_ii_": {
+"n": 2,
+"loci": [
+"212",
+"230"
+]
+},
+"PHILO:De_Abrahamo": {
+"n": 2,
+"loci": [
+"54",
+"206"
+]
+},
+"PHILO:De_specialibus_legibus_lib_i_iv_": {
+"n": 2,
+"loci": [
+"224",
+"2"
+]
+},
+"NT:1Cor": {
+"n": 1,
+"loci": [
+"1:17"
+]
+},
+"NT:1John": {
+"n": 1,
+"loci": [
+"2:14"
+]
+},
+"NT:2Thess": {
+"n": 1,
+"loci": [
+"2:2"
+]
+},
+"NT:2Tim": {
+"n": 1,
+"loci": [
+"2:17"
+]
+},
+"NT:Heb": {
+"n": 1,
+"loci": [
+"13:17"
+]
+},
+"NT:John": {
+"n": 1,
+"loci": [
+"1:14"
+]
+},
+"PHILO:Quod_deterius_potiori_insidiari_soleat": {
+"n": 1,
+"loci": [
+"83"
+]
+},
+"PHILO:De_Posteritate_Caini": {
+"n": 1,
+"loci": [
+"69"
+]
+},
+"PHILO:De_gigantibus": {
+"n": 1,
+"loci": [
+"16"
+]
+},
+"PHILO:De_confusione_linguarum": {
+"n": 1,
+"loci": [
+"146"
+]
+},
+"PHILO:Quis_rerum_divinarum_heres_sit": {
+"n": 1,
+"loci": [
+"59"
+]
+},
+"PHILO:De_congressu_eruditionis_gratia": {
+"n": 1,
+"loci": [
+"170"
+]
+},
+"PHILO:De_mutatione_nominum": {
+"n": 1,
+"loci": [
+"13"
+]
+},
+"PHILO:De_decalogo": {
+"n": 1,
+"loci": [
+"83"
+]
+},
+"PHILO:De_virtutibus": {
+"n": 1,
+"loci": [
+"2"
+]
+},
+"LXX:Βασιλειῶν_Αʹ": {
+"n": 1,
+"loci": [
+"25:24"
+]
+},
+"LXX:Βασιλειῶν_Δʹ": {
+"n": 1,
+"loci": [
+"5:13"
+]
+},
+"LXX:Παραλειπομένων_Βʹ": {
+"n": 1,
+"loci": [
+"6:10"
+]
+},
+"LXX:Ἔσδρας_Βʹ": {
+"n": 1,
+"loci": [
+"16:12"
+]
+},
+"LXX:Ψαλμοί": {
+"n": 1,
+"loci": [
+"44:2"
+]
+},
+"LXX:Ὠδαί": {
+"n": 1,
+"loci": [
+"8:3"
+]
+},
+"LXX:Παροιμίαι": {
+"n": 1,
+"loci": [
+"24:31"
+]
+},
+"LXX:Ἀμώς": {
+"n": 1,
+"loci": [
+"5:1"
+]
+},
+"LXX:Ἠσαΐας": {
+"n": 1,
+"loci": [
+"29:21"
+]
+},
+"LXX:Σουζάννα_(Theodotionis_versio)": {
+"n": 1,
+"loci": [
+"1:47"
+]
+},
+"LXX:Δανιήλ_(Theodotionis_versio)": {
+"n": 1,
+"loci": [
+"4:14"
+]
+}
+}
+},
+"P14": {
+"slots": [
+"SWORD",
+"MOUTH"
+],
+"what": "the ῥομφαία from the mouth (Rev 1:16, 2:16, 19:15, 19:21)",
+"corpora": {
+"NT": {
+"obs": 4,
+"exp": 0.27
+},
+"LXX": {
+"obs": 28,
+"exp": 11.25
+},
+"PHILO": {
+"obs": 0,
+"exp": 0.17
+}
+},
+"units": {
+"LXX:Κριταί_(Cod._Alexandrinus)": {
+"n": 8,
+"loci": [
+"1:8",
+"1:25",
+"4:16",
+"18:27",
+"20:37",
+"20:46",
+"20:48",
+"21:10"
+]
+},
+"NT:Rev": {
+"n": 4,
+"loci": [
+"1:16",
+"2:16",
+"19:15",
+"19:21"
+]
+},
+"LXX:Ψαλμοί": {
+"n": 4,
+"loci": [
+"21:21",
+"58:8",
+"62:11",
+"143:11"
+]
+},
+"LXX:Ἰεζεκιήλ": {
+"n": 3,
+"loci": [
+"21:20",
+"24:21",
+"33:6"
+]
+},
+"LXX:Βασιλειῶν_Αʹ": {
+"n": 2,
+"loci": [
+"15:8",
+"22:19"
+]
+},
+"LXX:Μακκαβαίων_Αʹ": {
+"n": 2,
+"loci": [
+"5:28",
+"5:51"
+]
+},
+"LXX:The_Old_Testament_in_Greek": {
+"n": 1,
+"loci": [
+"8:24"
+]
+},
+"LXX:Βασιλειῶν_Γʹ": {
+"n": 1,
+"loci": [
+"19:17"
+]
+},
+"LXX:Βασιλειῶν_Δʹ": {
+"n": 1,
+"loci": [
+"10:25"
+]
+},
+"LXX:Ἰουδίθ": {
+"n": 1,
+"loci": [
+"2:27"
+]
+},
+"LXX:Ἐκκλησιαστικός": {
+"n": 1,
+"loci": [
+"21:3"
+]
+},
+"LXX:Ὡσηέ": {
+"n": 1,
+"loci": [
+"2:18"
+]
+},
+"LXX:Μιχαίας": {
+"n": 1,
+"loci": [
+"4:3"
+]
+},
+"LXX:Σουζάννα_(translatio_Graeca)": {
+"n": 1,
+"loci": [
+"1:59"
+]
+},
+"LXX:Σουζάννα_(Theodotionis_versio)": {
+"n": 1,
+"loci": [
+"1:59"
+]
+}
+}
+},
+"P15": {
+"slots": [
+"TREE",
+"LIFE",
+"PARAD"
+],
+"what": "the tree of life in paradise (Gen 2-3; Rev 2:7)",
+"corpora": {
+"NT": {
+"obs": 1,
+"exp": 0.0
+},
+"LXX": {
+"obs": 4,
+"exp": 0.02
+},
+"PHILO": {
+"obs": 6,
+"exp": 0.01
+}
+},
+"units": {
+"LXX:Γένεσις": {
+"n": 4,
+"loci": [
+"2:9",
+"3:12",
+"3:22",
+"3:24"
+]
+},
+"PHILO:Legum_allegoriarum_libri_i_iii": {
+"n": 3,
+"loci": [
+"56",
+"59",
+"61"
+]
+},
+"NT:Rev": {
+"n": 1,
+"loci": [
+"2:7"
+]
+},
+"PHILO:De_Cherubim": {
+"n": 1,
+"loci": [
+"1"
+]
+},
+"PHILO:De_plantatione": {
+"n": 1,
+"loci": [
+"44"
+]
+},
+"PHILO:De_migratione_Abrahami": {
+"n": 1,
+"loci": [
+"37"
+]
+}
+}
+},
+"P16": {
+"slots": [
+"SWORD",
+"FLAME",
+"SUN"
+],
+"what": "the flaming ῥομφαία and the sun (Rev 1:14-16; Philo Cher 26)",
+"corpora": {
+"NT": {
+"obs": 1,
+"exp": 0.01
+},
+"LXX": {
+"obs": 2,
+"exp": 0.3
+},
+"PHILO": {
+"obs": 2,
+"exp": 0.01
+}
+},
+"units": {
+"PHILO:De_Cherubim": {
+"n": 2,
+"loci": [
+"26",
+"28"
+]
+},
+"NT:Rev": {
+"n": 1,
+"loci": [
+"1:16"
+]
+},
+"LXX:Ναούμ": {
+"n": 1,
+"loci": [
+"3:15"
+]
+},
+"LXX:Ἱερεμίας": {
+"n": 1,
+"loci": [
+"50:11"
+]
+}
+}
+},
+"P12": {
+"slots": [
+"LOGOS",
+"TENT",
+"GLORY"
+],
+"what": "the Logos tents, glory (John 1:14)",
+"corpora": {
+"NT": {
+"obs": 1,
+"exp": 0.27
+},
+"LXX": {
+"obs": 0,
+"exp": 1.66
+},
+"PHILO": {
+"obs": 0,
+"exp": 0.29
+}
+},
+"units": {
+"NT:John": {
+"n": 1,
+"loci": [
+"1:14"
+]
+}
+}
+},
+"P13": {
+"slots": [
+"LOGOS",
+"LIFE"
+],
+"what": "the Logos and life (John 1:4; 1 John 1:1)",
+"corpora": {
+"NT": {
+"obs": 17,
+"exp": 14.22
+},
+"LXX": {
+"obs": 18,
+"exp": 20.19
+},
+"PHILO": {
+"obs": 16,
+"exp": 19.98
+}
+},
+"units": {
+"LXX:Ἐκκλησιαστικός": {
+"n": 6,
+"loci": [
+"19:7",
+"21:15",
+"22:13",
+"37:16",
+"48:13",
+"51:5"
+]
+},
+"NT:Acts": {
+"n": 5,
+"loci": [
+"11:19",
+"13:44",
+"13:46",
+"13:48",
+"13:49"
+]
+},
+"NT:John": {
+"n": 4,
+"loci": [
+"4:37",
+"5:24",
+"5:38",
+"12:48"
+]
+},
+"PHILO:De_Posteritate_Caini": {
+"n": 4,
+"loci": [
+"24",
+"26",
+"68",
+"69"
+]
+},
+"LXX:Ἰεζεκιήλ": {
+"n": 4,
+"loci": [
+"27:1",
+"32:1",
+"33:1",
+"37:4"
+]
+},
+"PHILO:De_decalogo": {
+"n": 3,
+"loci": [
+"56",
+"58",
+"83"
+]
+},
+"NT:1Tim": {
+"n": 2,
+"loci": [
+"1:15",
+"4:9"
+]
+},
+"NT:Titus": {
+"n": 2,
+"loci": [
+"1:3",
+"3:8"
+]
+},
+"PHILO:Quis_rerum_divinarum_heres_sit": {
+"n": 2,
+"loci": [
+"56",
+"59"
+]
+},
+"LXX:Παροιμίαι": {
+"n": 2,
+"loci": [
+"16:21",
+"18:4"
+]
+},
+"NT:1John": {
+"n": 1,
+"loci": [
+"1:1"
+]
+},
+"NT:2Cor": {
+"n": 1,
+"loci": [
+"2:17"
+]
+},
+"NT:Gal": {
+"n": 1,
+"loci": [
+"6:6"
+]
+},
+"NT:Phil": {
+"n": 1,
+"loci": [
+"2:16"
+]
+},
+"PHILO:De_opificio_mundi": {
+"n": 1,
+"loci": [
+"153"
+]
+},
+"PHILO:Legum_allegoriarum_libri_i_iii": {
+"n": 1,
+"loci": [
+"35"
+]
+},
+"PHILO:Quod_deterius_potiori_insidiari_soleat": {
+"n": 1,
+"loci": [
+"82"
+]
+},
+"PHILO:Quod_deus_sit_immutabilis": {
+"n": 1,
+"loci": [
+"50"
+]
+},
+"PHILO:De_plantatione": {
+"n": 1,
+"loci": [
+"20"
+]
+},
+"PHILO:De_fuga_et_inventione": {
+"n": 1,
+"loci": [
+"97"
+]
+},
+"PHILO:De_specialibus_legibus_lib_i_iv_": {
+"n": 1,
+"loci": [
+"31"
+]
+},
+"LXX:Δευτερονόμιον": {
+"n": 1,
+"loci": [
+"32:47"
+]
+},
+"LXX:Βασιλειῶν_Δʹ": {
+"n": 1,
+"loci": [
+"25:30"
+]
+},
+"LXX:Τωβίτ": {
+"n": 1,
+"loci": [
+"6:16"
+]
+},
+"LXX:Ψαλμοί": {
+"n": 1,
+"loci": [
+"55:11"
+]
+},
+"LXX:Σοφία_Σαλομῶντος": {
+"n": 1,
+"loci": [
+"17:12"
+]
+},
+"LXX:Ἱερεμίας": {
+"n": 1,
+"loci": [
+"17:15"
+]
+}
+}
+},
+"S1": {
+"slots": [
+"SPIRIT",
+"TRUTH"
+],
+"what": "spirit and truth (John 4:23-24, 14:17; 1 John 4:6)",
+"corpora": {
+"NT": {
+"obs": 23,
+"exp": 13.8
+},
+"LXX": {
+"obs": 12,
+"exp": 7.4
+},
+"PHILO": {
+"obs": 8,
+"exp": 7.49
+},
+"DSS": {
+"obs": 94,
+"exp": 16.29
+}
+},
+"units": {
+"DSS:1QS": {
+"n": 21,
+"loci": [
+"3 6",
+"3 7",
+"3 8",
+"3 18",
+"3 24",
+"3 25",
+"4 3",
+"4 4",
+"4 6",
+"4 20",
+"4 21",
+"4 22"
+]
+},
+"DSS:1QHa": {
+"n": 16,
+"loci": [
+"6 14",
+"6 36",
+"7 35",
+"8 21",
+"8 24",
+"8 25",
+"9 30",
+"9 31",
+"10 17",
+"15 32",
+"16 1",
+"17 16"
+]
+},
+"DSS:4Q257": {
+"n": 6,
+"loci": [
+"3 9",
+"3 10",
+"3 11",
+"5 1",
+"5 3",
+"6 2"
+]
+},
+"NT:John": {
+"n": 5,
+"loci": [
+"4:23",
+"4:24",
+"14:17",
+"15:26",
+"16:13"
+]
+},
+"LXX:Ἠσαΐας": {
+"n": 5,
+"loci": [
+"11:3",
+"11:4",
+"26:9",
+"42:1",
+"42:5"
+]
+},
+"DSS:4Q444": {
+"n": 5,
+"loci": [
+"f1_4i+5 1",
+"f1_4i+5 2",
+"f1_4i+5 3",
+"f1_4i+5 4",
+"f6 4"
+]
+},
+"DSS:4Q403": {
+"n": 4,
+"loci": [
+"f1i 37",
+"f1i 38",
+"f1i 46",
+"f1ii 1"
+]
+},
+"DSS:4Q405": {
+"n": 4,
+"loci": [
+"f17 3",
+"f19 3",
+"f19 4",
+"f19 5"
+]
+},
+"NT:1John": {
+"n": 3,
+"loci": [
+"4:6",
+"5:6",
+"5:8"
+]
+},
+"NT:2Cor": {
+"n": 3,
+"loci": [
+"3:18",
+"6:6",
+"7:13"
+]
+},
+"DSS:1QM": {
+"n": 3,
+"loci": [
+"13 2",
+"13 10",
+"13 11"
+]
+},
+"DSS:4Q259": {
+"n": 3,
+"loci": [
+"2 12",
+"3 3",
+"3 16"
+]
+},
+"NT:1Tim": {
+"n": 2,
+"loci": [
+"3:16",
+"4:1"
+]
+},
+"NT:2Thess": {
+"n": 2,
+"loci": [
+"2:8",
+"2:13"
+]
+},
+"NT:Eph": {
+"n": 2,
+"loci": [
+"1:13",
+"4:23"
+]
+},
+"PHILO:De_gigantibus": {
+"n": 2,
+"loci": [
+"24",
+"25"
+]
+},
+"LXX:Ψαλμοί": {
+"n": 2,
+"loci": [
+"30:6",
+"145:4"
+]
+},
+"DSS:4Q255": {
+"n": 2,
+"loci": [
+"f2 1",
+"f2 2"
+]
+},
+"DSS:4Q258": {
+"n": 2,
+"loci": [
+"7 4",
+"8 2"
+]
+},
+"DSS:4Q270": {
+"n": 2,
+"loci": [
+"f2ii 14",
+"f7i 8"
+]
+},
+"DSS:4Q416": {
+"n": 2,
+"loci": [
+"f1 12",
+"f2iii 6"
+]
+},
+"DSS:4Q418": {
+"n": 2,
+"loci": [
+"f2+2a_c 4",
+"f9+9a_c 5"
+]
+},
+"DSS:4Q428": {
+"n": 2,
+"loci": [
+"f10 7",
+"f14 5"
+]
+},
+"DSS:4Q495": {
+"n": 2,
+"loci": [
+"f2 2",
+"f2 3"
+]
+},
+"DSS:11Q17": {
+"n": 2,
+"loci": [
+"6 4",
+"6 5"
+]
+},
+"NT:2Pet": {
+"n": 1,
+"loci": [
+"1:21"
+]
+},
+"NT:Acts": {
+"n": 1,
+"loci": [
+"4:25"
+]
+},
+"NT:Col": {
+"n": 1,
+"loci": [
+"1:8"
+]
+},
+"NT:Gal": {
+"n": 1,
+"loci": [
+"5:5"
+]
+},
+"NT:Phil": {
+"n": 1,
+"loci": [
+"1:19"
+]
+},
+"NT:Rom": {
+"n": 1,
+"loci": [
+"9:1"
+]
+},
+"PHILO:De_opificio_mundi": {
+"n": 1,
+"loci": [
+"137"
+]
+},
+"PHILO:De_Posteritate_Caini": {
+"n": 1,
+"loci": [
+"22"
+]
+},
+"PHILO:Quis_rerum_divinarum_heres_sit": {
+"n": 1,
+"loci": [
+"266"
+]
+},
+"PHILO:De_Josepho": {
+"n": 1,
+"loci": [
+"116"
+]
+},
+"PHILO:De_vita_Mosis_lib_i_ii_": {
+"n": 1,
+"loci": [
+"265"
+]
+},
+"PHILO:De_specialibus_legibus_lib_i_iv_": {
+"n": 1,
+"loci": [
+"49"
+]
+},
+"LXX:Παραλειπομένων_Αʹ": {
+"n": 1,
+"loci": [
+"12:18"
+]
+},
+"LXX:Ἰουδίθ": {
+"n": 1,
+"loci": [
+"10:13"
+]
+},
+"LXX:Τωβίτ": {
+"n": 1,
+"loci": [
+"3:6"
+]
+},
+"LXX:Ὠδαί": {
+"n": 1,
+"loci": [
+"ivb:9"
+]
+},
+"LXX:Δανιήλ_(translatio_Graeca)": {
+"n": 1,
+"loci": [
+"2:3"
+]
+},
+"DSS:CD": {
+"n": 1,
+"loci": [
+"2 12"
+]
+},
+"DSS:1QSb": {
+"n": 1,
+"loci": [
+"3 1"
+]
+},
+"DSS:4Q177": {
+"n": 1,
+"loci": [
+"f12_13i 5"
+]
+},
+"DSS:4Q183": {
+"n": 1,
+"loci": [
+"f1ii 6"
+]
+},
+"DSS:4Q256": {
+"n": 1,
+"loci": [
+"18 1"
+]
+},
+"DSS:4Q266": {
+"n": 1,
+"loci": [
+"f2ii 12"
+]
+},
+"DSS:4Q372": {
+"n": 1,
+"loci": [
+"f13 2"
+]
+},
+"DSS:4Q381": {
+"n": 1,
+"loci": [
+"f76_77 13"
+]
+},
+"DSS:4Q404": {
+"n": 1,
+"loci": [
+"f5 5"
+]
+},
+"DSS:4Q410": {
+"n": 1,
+"loci": [
+"f1 7"
+]
+},
+"DSS:4Q417": {
+"n": 1,
+"loci": [
+"f13 5"
+]
+},
+"DSS:4Q427": {
+"n": 1,
+"loci": [
+"f2 1"
+]
+},
+"DSS:4Q434": {
+"n": 1,
+"loci": [
+"f1i 10"
+]
+},
+"DSS:4Q449": {
+"n": 1,
+"loci": [
+"f1 3"
+]
+},
+"DSS:4Q511": {
+"n": 1,
+"loci": [
+"f48_49+51 8"
+]
+},
+"DSS:11Q29": {
+"n": 1,
+"loci": [
+"f1 2"
+]
+}
+}
+},
+"S2": {
+"slots": [
+"SPIRIT",
+"TRUTH",
+"ERROR"
+],
+"what": "the spirit of truth and the spirit of error (1 John 4:6; 1QS III-IV)",
+"corpora": {
+"NT": {
+"obs": 2,
+"exp": 0.33
+},
+"LXX": {
+"obs": 1,
+"exp": 0.1
+},
+"PHILO": {
+"obs": 0,
+"exp": 0.08
+},
+"DSS": {
+"obs": 18,
+"exp": 0.28
+}
+},
+"units": {
+"DSS:1QS": {
+"n": 6,
+"loci": [
+"3 18",
+"4 20",
+"4 21",
+"4 22",
+"4 23",
+"9 18"
+]
+},
+"DSS:4Q259": {
+"n": 2,
+"loci": [
+"3 3",
+"3 16"
+]
+},
+"NT:1John": {
+"n": 1,
+"loci": [
+"4:6"
+]
+},
+"NT:2Thess": {
+"n": 1,
+"loci": [
+"2:13"
+]
+},
+"LXX:Ἠσαΐας": {
+"n": 1,
+"loci": [
+"42:1"
+]
+},
+"DSS:CD": {
+"n": 1,
+"loci": [
+"2 12"
+]
+},
+"DSS:1QHa": {
+"n": 1,
+"loci": [
+"6 36"
+]
+},
+"DSS:4Q183": {
+"n": 1,
+"loci": [
+"f1ii 6"
+]
+},
+"DSS:4Q257": {
+"n": 1,
+"loci": [
+"6 2"
+]
+},
+"DSS:4Q258": {
+"n": 1,
+"loci": [
+"8 2"
+]
+},
+"DSS:4Q266": {
+"n": 1,
+"loci": [
+"f2ii 12"
+]
+},
+"DSS:4Q381": {
+"n": 1,
+"loci": [
+"f76_77 13"
+]
+},
+"DSS:4Q416": {
+"n": 1,
+"loci": [
+"f1 12"
+]
+},
+"DSS:4Q418": {
+"n": 1,
+"loci": [
+"f2+2a_c 4"
+]
+},
+"DSS:4Q427": {
+"n": 1,
+"loci": [
+"f2 1"
+]
+}
+}
+},
+"S3": {
+"slots": [
+"LIGHT",
+"DARK"
+],
+"what": "light and darkness (John 1:5, 3:19, 8:12, 12:35)",
+"corpora": {
+"NT": {
+"obs": 32,
+"exp": 1.2
+},
+"LXX": {
+"obs": 47,
+"exp": 2.47
+},
+"PHILO": {
+"obs": 50,
+"exp": 1.97
+},
+"DSS": {
+"obs": 57,
+"exp": 2.14
+}
+},
+"units": {
+"PHILO:De_specialibus_legibus_lib_i_iv_": {
+"n": 12,
+"loci": [
+"54",
+"279",
+"288",
+"296",
+"319",
+"321",
+"155",
+"204",
+"210",
+"166",
+"187",
+"231"
+]
+},
+"LXX:Ἰώβ": {
+"n": 12,
+"loci": [
+"12:22",
+"12:25",
+"17:12",
+"18:5",
+"18:6",
+"18:18",
+"22:11",
+"24:16",
+"26:10",
+"29:3",
+"37:15",
+"38:19"
+]
+},
+"LXX:Ἠσαΐας": {
+"n": 11,
+"loci": [
+"5:20",
+"9:2",
+"42:16",
+"45:7",
+"50:10",
+"50:11",
+"58:8",
+"58:10",
+"59:9",
+"60:1",
+"60:3"
+]
+},
+"NT:John": {
+"n": 10,
+"loci": [
+"1:4",
+"1:5",
+"1:7",
+"3:19",
+"3:20",
+"3:21",
+"8:12",
+"12:35",
+"12:36",
+"12:46"
+]
+},
+"DSS:1QS": {
+"n": 8,
+"loci": [
+"1 9",
+"3 3",
+"3 19",
+"3 20",
+"3 24",
+"3 25",
+"10 1",
+"10 2"
+]
+},
+"DSS:1QM": {
+"n": 8,
+"loci": [
+"1 1",
+"1 8",
+"1 9",
+"1 11",
+"13 5",
+"13 15",
+"13 16",
+"14 17"
+]
+},
+"PHILO:De_somniis_lib_i_ii_": {
+"n": 6,
+"loci": [
+"76",
+"79",
+"117",
+"39",
+"106",
+"140"
+]
+},
+"NT:1John": {
+"n": 5,
+"loci": [
+"1:5",
+"1:7",
+"2:8",
+"2:9",
+"2:10"
+]
+},
+"PHILO:Quis_rerum_divinarum_heres_sit": {
+"n": 5,
+"loci": [
+"146",
+"163",
+"208",
+"290",
+"307"
+]
+},
+"DSS:1QHa": {
+"n": 5,
+"loci": [
+"17 26",
+"17 27",
+"20 9",
+"20 10",
+"21 15"
+]
+},
+"PHILO:De_opificio_mundi": {
+"n": 4,
+"loci": [
+"29",
+"30",
+"33",
+"35"
+]
+},
+"PHILO:De_vita_Mosis_lib_i_ii_": {
+"n": 4,
+"loci": [
+"125",
+"126",
+"145",
+"194"
+]
+},
+"LXX:Γένεσις": {
+"n": 4,
+"loci": [
+"1:3",
+"1:4",
+"1:5",
+"1:18"
+]
+},
+"DSS:4Q216": {
+"n": 4,
+"loci": [
+"6 6",
+"6 7",
+"6 9",
+"7 5"
+]
+},
+"DSS:4Q392": {
+"n": 4,
+"loci": [
+"f1 4",
+"f1 5",
+"f1 6",
+"f1 7"
+]
+},
+"DSS:4Q427": {
+"n": 4,
+"loci": [
+"f8ii 11",
+"f8ii 12",
+"f8ii 13",
+"f10 4"
+]
+},
+"NT:Eph": {
+"n": 3,
+"loci": [
+"5:8",
+"5:9",
+"5:13"
+]
+},
+"NT:Luke": {
+"n": 3,
+"loci": [
+"11:35",
+"11:36",
+"12:3"
+]
+},
+"NT:Matt": {
+"n": 3,
+"loci": [
+"4:16",
+"6:23",
+"10:27"
+]
+},
+"LXX:Σοφία_Σαλομῶντος": {
+"n": 3,
+"loci": [
+"18:20",
+"19:1",
+"19:4"
+]
+},
+"NT:2Cor": {
+"n": 2,
+"loci": [
+"4:6",
+"6:14"
+]
+},
+"NT:Rom": {
+"n": 2,
+"loci": [
+"2:19",
+"13:12"
+]
+},
+"PHILO:Legum_allegoriarum_libri_i_iii": {
+"n": 2,
+"loci": [
+"47",
+"167"
+]
+},
+"PHILO:De_sacrificiis_Abelis_et_Caini": {
+"n": 2,
+"loci": [
+"36",
+"38"
+]
+},
+"PHILO:Quod_deus_sit_immutabilis": {
+"n": 2,
+"loci": [
+"3",
+"123"
+]
+},
+"PHILO:De_ebrietate": {
+"n": 2,
+"loci": [
+"157",
+"168"
+]
+},
+"PHILO:De_Josepho": {
+"n": 2,
+"loci": [
+"106",
+"145"
+]
+},
+"PHILO:De_virtutibus": {
+"n": 2,
+"loci": [
+"164",
+"179"
+]
+},
+"PHILO:Legatio_Ad_Gaium": {
+"n": 2,
+"loci": [
+"103",
+"326"
+]
+},
+"LXX:Ψαλμοί": {
+"n": 2,
+"loci": [
+"111:4",
+"138:12"
+]
+},
+"LXX:Ἀμώς": {
+"n": 2,
+"loci": [
+"5:18",
+"5:20"
+]
+},
+"LXX:Ἰεζεκιήλ": {
+"n": 2,
+"loci": [
+"32:7",
+"32:8"
+]
+},
+"LXX:Δανιήλ_(translatio_Graeca)": {
+"n": 2,
+"loci": [
+"2:22",
+"3:72"
+]
+},
+"LXX:Δανιήλ_(Theodotionis_versio)": {
+"n": 2,
+"loci": [
+"2:22",
+"3:68"
+]
+},
+"DSS:4Q186": {
+"n": 2,
+"loci": [
+"f1ii 7",
+"f1iii 6"
+]
+},
+"DSS:4Q258": {
+"n": 2,
+"loci": [
+"8 11",
+"8 12"
+]
+},
+"DSS:4Q299": {
+"n": 2,
+"loci": [
+"f5 2",
+"f6ii 10"
+]
+},
+"DSS:4Q462": {
+"n": 2,
+"loci": [
+"f1 9",
+"f1 10"
+]
+},
+"DSS:11Q11": {
+"n": 2,
+"loci": [
+"2 12",
+"5 7"
+]
+},
+"DSS:11Q17": {
+"n": 2,
+"loci": [
+"10 4",
+"10 5"
+]
+},
+"NT:1Pet": {
+"n": 1,
+"loci": [
+"2:9"
+]
+},
+"NT:1Thess": {
+"n": 1,
+"loci": [
+"5:5"
+]
+},
+"NT:Acts": {
+"n": 1,
+"loci": [
+"26:18"
+]
+},
+"NT:Col": {
+"n": 1,
+"loci": [
+"1:12"
+]
+},
+"PHILO:Quod_deterius_potiori_insidiari_soleat": {
+"n": 1,
+"loci": [
+"101"
+]
+},
+"PHILO:De_gigantibus": {
+"n": 1,
+"loci": [
+"41"
+]
+},
+"PHILO:De_fuga_et_inventione": {
+"n": 1,
+"loci": [
+"136"
+]
+},
+"PHILO:De_Abrahamo": {
+"n": 1,
+"loci": [
+"205"
+]
+},
+"PHILO:De_vita_contemplativa": {
+"n": 1,
+"loci": [
+"34"
+]
+},
+"LXX:Ἔξοδος": {
+"n": 1,
+"loci": [
+"10:23"
+]
+},
+"LXX:Τωβίτ": {
+"n": 1,
+"loci": [
+"14:10"
+]
+},
+"LXX:Ὠδαί": {
+"n": 1,
+"loci": [
+"10:72"
+]
+},
+"LXX:Ἐκκλησιαστικός": {
+"n": 1,
+"loci": [
+"16:16"
+]
+},
+"LXX:Μιχαίας": {
+"n": 1,
+"loci": [
+"7:9"
+]
+},
+"LXX:Ἱερεμίας": {
+"n": 1,
+"loci": [
+"13:16"
+]
+},
+"LXX:Θρῆνοι": {
+"n": 1,
+"loci": [
+"3:2"
+]
+},
+"DSS:1Q27": {
+"n": 1,
+"loci": [
+"f1i 6"
+]
+},
+"DSS:4Q162": {
+"n": 1,
+"loci": [
+"3 2"
+]
+},
+"DSS:4Q255": {
+"n": 1,
+"loci": [
+"fA 5"
+]
+},
+"DSS:4Q257": {
+"n": 1,
+"loci": [
+"3 5"
+]
+},
+"DSS:4Q260": {
+"n": 1,
+"loci": [
+"2 2"
+]
+},
+"DSS:4Q293": {
+"n": 1,
+"loci": [
+"f2 1"
+]
+},
+"DSS:4Q300": {
+"n": 1,
+"loci": [
+"f3 5"
+]
+},
+"DSS:4Q365": {
+"n": 1,
+"loci": [
+"f6ai 12"
+]
+},
+"DSS:4Q408": {
+"n": 1,
+"loci": [
+"f3+3a 9"
+]
+},
+"DSS:4Q440": {
+"n": 1,
+"loci": [
+"f1 2"
+]
+},
+"DSS:4Q491": {
+"n": 1,
+"loci": [
+"f8_10i 14"
+]
+},
+"DSS:11Q12": {
+"n": 1,
+"loci": [
+"f1 3"
+]
+}
+}
+},
+"S4": {
+"slots": [
+"SONS",
+"LIGHT"
+],
+"what": "sons of light (John 12:36)",
+"corpora": {
+"NT": {
+"obs": 4,
+"exp": 1.85
+},
+"LXX": {
+"obs": 21,
+"exp": 36.21
+},
+"PHILO": {
+"obs": 2,
+"exp": 2.87
+},
+"DSS": {
+"obs": 57,
+"exp": 16.09
+}
+},
+"units": {
+"DSS:1QM": {
+"n": 14,
+"loci": [
+"1 1",
+"1 2",
+"1 3",
+"1 7",
+"1 8",
+"1 9",
+"1 10",
+"1 11",
+"1 13",
+"1 14",
+"13 10",
+"13 16"
+]
+},
+"DSS:1QS": {
+"n": 9,
+"loci": [
+"1 9",
+"1 10",
+"2 16",
+"3 13",
+"3 20",
+"3 21",
+"3 24",
+"3 25",
+"11 6"
+]
+},
+"LXX:Ἔξοδος": {
+"n": 5,
+"loci": [
+"10:23",
+"27:20",
+"27:21",
+"28:1",
+"39:19"
+]
+},
+"LXX:Λευϊτικόν": {
+"n": 3,
+"loci": [
+"23:44",
+"24:2",
+"24:3"
+]
+},
+"LXX:Σοφία_Σαλομῶντος": {
+"n": 3,
+"loci": [
+"5:5",
+"17:26",
+"19:4"
+]
+},
+"DSS:4Q177": {
+"n": 3,
+"loci": [
+"f10_11 7",
+"f12_13i 7",
+"f12_13i 11"
+]
+},
+"LXX:Ἠσαΐας": {
+"n": 2,
+"loci": [
+"4:4",
+"60:4"
+]
+},
+"LXX:Ἱερεμίας": {
+"n": 2,
+"loci": [
+"4:22",
+"13:14"
+]
+},
+"DSS:4Q174": {
+"n": 2,
+"loci": [
+"f1_2i 8",
+"f6_7 4"
+]
+},
+"DSS:4Q175": {
+"n": 2,
+"loci": [
+"1 13",
+"1 16"
+]
+},
+"DSS:4Q252": {
+"n": 2,
+"loci": [
+"2 8",
+"2 9"
+]
+},
+"DSS:4Q266": {
+"n": 2,
+"loci": [
+"f1a_b 1",
+"f3ii 20"
+]
+},
+"DSS:4Q392": {
+"n": 2,
+"loci": [
+"f1 4",
+"f1 6"
+]
+},
+"DSS:4Q503": {
+"n": 2,
+"loci": [
+"f7_9 3",
+"f48_50 8"
+]
+},
+"DSS:11Q19": {
+"n": 2,
+"loci": [
+"9 13",
+"58 19"
+]
+},
+"NT:1Thess": {
+"n": 1,
+"loci": [
+"5:5"
+]
+},
+"NT:Eph": {
+"n": 1,
+"loci": [
+"5:6"
+]
+},
+"NT:John": {
+"n": 1,
+"loci": [
+"12:36"
+]
+},
+"NT:Luke": {
+"n": 1,
+"loci": [
+"16:8"
+]
+},
+"PHILO:De_ebrietate": {
+"n": 1,
+"loci": [
+"138"
+]
+},
+"PHILO:De_somniis_lib_i_ii_": {
+"n": 1,
+"loci": [
+"117"
+]
+},
+"LXX:Ἀριθμοί": {
+"n": 1,
+"loci": [
+"4:15"
+]
+},
+"LXX:Ἔσδρας_Βʹ": {
+"n": 1,
+"loci": [
+"2:61"
+]
+},
+"LXX:Τωβίτ": {
+"n": 1,
+"loci": [
+"14:12"
+]
+},
+"LXX:Ψαλμοί": {
+"n": 1,
+"loci": [
+"35:8"
+]
+},
+"LXX:Βαρούχ": {
+"n": 1,
+"loci": [
+"3:21"
+]
+},
+"LXX:Ἰεζεκιήλ": {
+"n": 1,
+"loci": [
+"42:13"
+]
+},
+"DSS:CD": {
+"n": 1,
+"loci": [
+"13 13"
+]
+},
+"DSS:1QHa": {
+"n": 1,
+"loci": [
+"14 21"
+]
+},
+"DSS:4Q255": {
+"n": 1,
+"loci": [
+"fA 4"
+]
+},
+"DSS:4Q257": {
+"n": 1,
+"loci": [
+"5 4"
+]
+},
+"DSS:4Q267": {
+"n": 1,
+"loci": [
+"f9iv 10"
+]
+},
+"DSS:4Q280": {
+"n": 1,
+"loci": [
+"f2 1"
+]
+},
+"DSS:4Q369": {
+"n": 1,
+"loci": [
+"f1ii 6"
+]
+},
+"DSS:4Q376": {
+"n": 1,
+"loci": [
+"f1i 2"
+]
+},
+"DSS:4Q418": {
+"n": 1,
+"loci": [
+"f69ii 15"
+]
+},
+"DSS:4Q429": {
+"n": 1,
+"loci": [
+"f4i 5"
+]
+},
+"DSS:4Q491": {
+"n": 1,
+"loci": [
+"f8_10i 14"
+]
+},
+"DSS:4Q510": {
+"n": 1,
+"loci": [
+"f1 7"
+]
+},
+"DSS:4Q511": {
+"n": 1,
+"loci": [
+"f10 4"
+]
+},
+"DSS:4Q522": {
+"n": 1,
+"loci": [
+"f9ii 11"
+]
+},
+"DSS:8Q5": {
+"n": 1,
+"loci": [
+"f1 2"
+]
+},
+"DSS:11Q5": {
+"n": 1,
+"loci": [
+"27 2"
+]
+},
+"DSS:11Q13": {
+"n": 1,
+"loci": [
+"2 8"
+]
+}
+}
+},
+"S5": {
+"slots": [
+"WALK",
+"DARK"
+],
+"what": "walking in darkness (John 8:12, 12:35; 1 John 1:6, 2:11)",
+"corpora": {
+"NT": {
+"obs": 10,
+"exp": 1.62
+},
+"LXX": {
+"obs": 1,
+"exp": 0.47
+},
+"PHILO": {
+"obs": 0,
+"exp": 0.17
+},
+"DSS": {
+"obs": 12,
+"exp": 3.59
+}
+},
+"units": {
+"DSS:1QS": {
+"n": 6,
+"loci": [
+"3 18",
+"3 20",
+"3 21",
+"4 11",
+"4 12",
+"11 10"
+]
+},
+"NT:1John": {
+"n": 4,
+"loci": [
+"1:6",
+"1:7",
+"2:6",
+"2:11"
+]
+},
+"NT:John": {
+"n": 3,
+"loci": [
+"6:19",
+"8:12",
+"12:35"
+]
+},
+"DSS:1QM": {
+"n": 2,
+"loci": [
+"1 8",
+"13 12"
+]
+},
+"NT:Eph": {
+"n": 1,
+"loci": [
+"5:8"
+]
+},
+"NT:Matt": {
+"n": 1,
+"loci": [
+"4:18"
+]
+},
+"NT:Rom": {
+"n": 1,
+"loci": [
+"13:13"
+]
+},
+"LXX:Ἰώβ": {
+"n": 1,
+"loci": [
+"20:25"
+]
+},
+"DSS:4Q184": {
+"n": 1,
+"loci": [
+"f1 3"
+]
+},
+"DSS:4Q256": {
+"n": 1,
+"loci": [
+"2 1"
+]
+},
+"DSS:4Q495": {
+"n": 1,
+"loci": [
+"f2 4"
+]
+},
+"DSS:4Q525": {
+"n": 1,
+"loci": [
+"f15 2"
+]
+}
+}
+},
+"S5b": {
+"slots": [
+"WALK",
+"LIGHT"
+],
+"what": "walking in the light (John 11:9-10; 1 John 1:7; Rev 21:24)",
+"corpora": {
+"NT": {
+"obs": 14,
+"exp": 2.07
+},
+"LXX": {
+"obs": 5,
+"exp": 0.71
+},
+"PHILO": {
+"obs": 0,
+"exp": 0.34
+},
+"DSS": {
+"obs": 15,
+"exp": 8.86
+}
+},
+"units": {
+"DSS:1QS": {
+"n": 5,
+"loci": [
+"1 8",
+"2 2",
+"3 18",
+"3 20",
+"3 21"
+]
+},
+"NT:1John": {
+"n": 4,
+"loci": [
+"1:6",
+"1:7",
+"2:6",
+"2:11"
+]
+},
+"NT:John": {
+"n": 4,
+"loci": [
+"8:12",
+"11:9",
+"11:10",
+"12:35"
+]
+},
+"LXX:Ἰεζεκιήλ": {
+"n": 3,
+"loci": [
+"42:10",
+"42:11",
+"42:12"
+]
+},
+"NT:Eph": {
+"n": 2,
+"loci": [
+"5:8",
+"5:15"
+]
+},
+"NT:Col": {
+"n": 1,
+"loci": [
+"1:10"
+]
+},
+"NT:Matt": {
+"n": 1,
+"loci": [
+"4:18"
+]
+},
+"NT:Rev": {
+"n": 1,
+"loci": [
+"21:24"
+]
+},
+"NT:Rom": {
+"n": 1,
+"loci": [
+"13:13"
+]
+},
+"LXX:Ψαλμοί": {
+"n": 1,
+"loci": [
+"103:3"
+]
+},
+"LXX:Παροιμίαι": {
+"n": 1,
+"loci": [
+"6:22"
+]
+},
+"DSS:1QM": {
+"n": 1,
+"loci": [
+"1 8"
+]
+},
+"DSS:4Q257": {
+"n": 1,
+"loci": [
+"5 4"
+]
+},
+"DSS:4Q365": {
+"n": 1,
+"loci": [
+"f6ai 13"
+]
+},
+"DSS:4Q393": {
+"n": 1,
+"loci": [
+"f3 4"
+]
+},
+"DSS:4Q405": {
+"n": 1,
+"loci": [
+"f20ii_22 9"
+]
+},
+"DSS:4Q418": {
+"n": 1,
+"loci": [
+"f69ii 14"
+]
+},
+"DSS:4Q434": {
+"n": 1,
+"loci": [
+"f1i 10"
+]
+},
+"DSS:4Q468b": {
+"n": 1,
+"loci": [
+"f1 2"
+]
+},
+"DSS:11Q5": {
+"n": 1,
+"loci": [
+"26 10"
+]
+},
+"DSS:11Q17": {
+"n": 1,
+"loci": [
+"7 12"
+]
+}
+}
+},
+"S6": {
+"slots": [
+"DO",
+"TRUTH"
+],
+"what": "doing the truth (John 3:21; 1 John 1:6)",
+"corpora": {
+"NT": {
+"obs": 27,
+"exp": 21.56
+},
+"LXX": {
+"obs": 110,
+"exp": 56.02
+},
+"PHILO": {
+"obs": 33,
+"exp": 37.67
+},
+"DSS": {
+"obs": 49,
+"exp": 19.14
+}
+},
+"units": {
+"LXX:Ψαλμοί": {
+"n": 17,
+"loci": [
+"14:3",
+"30:24",
+"39:9",
+"50:6",
+"56:2",
+"85:9",
+"85:10",
+"87:11",
+"97:1",
+"99:3",
+"110:8",
+"110:10"
+]
+},
+"LXX:Τωβίτ": {
+"n": 10,
+"loci": [
+"1:3",
+"3:5",
+"3:6",
+"4:5",
+"4:6",
+"4:7",
+"4:8",
+"8:6",
+"13:6",
+"14:7"
+]
+},
+"NT:John": {
+"n": 9,
+"loci": [
+"3:21",
+"8:34",
+"8:38",
+"8:39",
+"8:40",
+"8:41",
+"8:44",
+"15:24",
+"18:35"
+]
+},
+"LXX:Ἠσαΐας": {
+"n": 9,
+"loci": [
+"10:20",
+"16:3",
+"26:10",
+"37:16",
+"38:3",
+"42:5",
+"45:18",
+"45:21",
+"48:3"
+]
+},
+"LXX:Δανιήλ_(translatio_Graeca)": {
+"n": 8,
+"loci": [
+"2:9",
+"2:46",
+"3:27",
+"3:28",
+"3:30",
+"8:24",
+"8:25",
+"11:3"
+]
+},
+"DSS:1QS": {
+"n": 7,
+"loci": [
+"1 5",
+"1 16",
+"1 26",
+"4 25",
+"5 3",
+"8 2",
+"8 3"
+]
+},
+"LXX:Γένεσις": {
+"n": 6,
+"loci": [
+"24:49",
+"32:9",
+"32:10",
+"32:12",
+"47:29",
+"47:30"
+]
+},
+"LXX:Παραλειπομένων_Βʹ": {
+"n": 6,
+"loci": [
+"19:7",
+"19:9",
+"19:10",
+"19:11",
+"31:20",
+"31:21"
+]
+},
+"LXX:Ψαλμοὶ_Σαλομῶντος": {
+"n": 6,
+"loci": [
+"3:5",
+"6:9",
+"16:10",
+"17:15",
+"17:16",
+"17:17"
+]
+},
+"LXX:Δανιήλ_(Theodotionis_versio)": {
+"n": 6,
+"loci": [
+"3:27",
+"3:28",
+"3:30",
+"9:14",
+"9:15",
+"11:3"
+]
+},
+"DSS:1QHa": {
+"n": 5,
+"loci": [
+"8 26",
+"14 13",
+"14 29",
+"18 21",
+"23 25"
+]
+},
+"NT:Rom": {
+"n": 4,
+"loci": [
+"1:32",
+"2:3",
+"2:19",
+"3:8"
+]
+},
+"PHILO:De_specialibus_legibus_lib_i_iv_": {
+"n": 4,
+"loci": [
+"11",
+"175",
+"157",
+"178"
+]
+},
+"LXX:Βασιλειῶν_Γʹ": {
+"n": 4,
+"loci": [
+"2:3",
+"2:5",
+"2:6",
+"3:6"
+]
+},
+"LXX:Ὠδαί": {
+"n": 4,
+"loci": [
+"ivb:10",
+"9:27",
+"9:28",
+"9:30"
+]
+},
+"LXX:Παροιμίαι": {
+"n": 4,
+"loci": [
+"11:17",
+"11:18",
+"26:28",
+"29:13"
+]
+},
+"LXX:Ἱερεμίας": {
+"n": 4,
+"loci": [
+"9:4",
+"9:7",
+"33:13",
+"33:14"
+]
+},
+"DSS:11Q19": {
+"n": 4,
+"loci": [
+"55 6",
+"55 20",
+"56 3",
+"56 5"
+]
+},
+"NT:3John": {
+"n": 3,
+"loci": [
+"1:5",
+"1:6",
+"1:10"
+]
+},
+"PHILO:Quis_rerum_divinarum_heres_sit": {
+"n": 3,
+"loci": [
+"231",
+"234",
+"260"
+]
+},
+"PHILO:De_vita_Mosis_lib_i_ii_": {
+"n": 3,
+"loci": [
+"47",
+"51",
+"100"
+]
+},
+"LXX:Βασιλειῶν_Βʹ": {
+"n": 3,
+"loci": [
+"2:5",
+"2:6",
+"15:20"
+]
+},
+"LXX:Ἔσδρας_Αʹ": {
+"n": 3,
+"loci": [
+"4:11",
+"4:35",
+"4:39"
+]
+},
+"LXX:Ἔσδρας_Βʹ": {
+"n": 3,
+"loci": [
+"19:31",
+"19:33",
+"19:34"
+]
+},
+"LXX:Ἰώβ": {
+"n": 3,
+"loci": [
+"19:2",
+"19:3",
+"23:9"
+]
+},
+"DSS:4Q200": {
+"n": 3,
+"loci": [
+"f2 4",
+"f2 5",
+"f2 6"
+]
+},
+"DSS:4Q223_224": {
+"n": 3,
+"loci": [
+"f2ii 4",
+"f2iii 7",
+"f2iii 8"
+]
+},
+"NT:1John": {
+"n": 2,
+"loci": [
+"1:6",
+"1:10"
+]
+},
+"NT:2Cor": {
+"n": 2,
+"loci": [
+"11:12",
+"13:7"
+]
+},
+"NT:Acts": {
+"n": 2,
+"loci": [
+"4:28",
+"10:33"
+]
+},
+"PHILO:De_opificio_mundi": {
+"n": 2,
+"loci": [
+"45",
+"171"
+]
+},
+"PHILO:Quod_deus_sit_immutabilis": {
+"n": 2,
+"loci": [
+"96",
+"99"
+]
+},
+"PHILO:De_plantatione": {
+"n": 2,
+"loci": [
+"31",
+"36"
+]
+},
+"PHILO:De_ebrietate": {
+"n": 2,
+"loci": [
+"10",
+"39"
+]
+},
+"PHILO:De_decalogo": {
+"n": 2,
+"loci": [
+"32",
+"133"
+]
+},
+"PHILO:De_aeternitate_mundi": {
+"n": 2,
+"loci": [
+"2",
+"27"
+]
+},
+"LXX:The_Old_Testament_in_Greek": {
+"n": 2,
+"loci": [
+"2:12",
+"2:14"
+]
+},
+"LXX:Κριταί_(Cod._Alexandrinus)": {
+"n": 2,
+"loci": [
+"9:16",
+"9:19"
+]
+},
+"LXX:Βασιλειῶν_Δʹ": {
+"n": 2,
+"loci": [
+"19:15",
+"20:3"
+]
+},
+"LXX:Ζαχαρίας": {
+"n": 2,
+"loci": [
+"8:15",
+"8:16"
+]
+},
+"DSS:1QM": {
+"n": 2,
+"loci": [
+"11 14",
+"13 11"
+]
+},
+"DSS:4Q219": {
+"n": 2,
+"loci": [
+"2 29",
+"2 32"
+]
+},
+"DSS:4Q256": {
+"n": 2,
+"loci": [
+"2 2",
+"18 3"
+]
+},
+"DSS:4Q258": {
+"n": 2,
+"loci": [
+"1 3",
+"8 4"
+]
+},
+"NT:2Pet": {
+"n": 1,
+"loci": [
+"1:10"
+]
+},
+"NT:2Tim": {
+"n": 1,
+"loci": [
+"4:5"
+]
+},
+"NT:Jas": {
+"n": 1,
+"loci": [
+"3:12"
+]
+},
+"NT:Luke": {
+"n": 1,
+"loci": [
+"4:23"
+]
+},
+"NT:Mark": {
+"n": 1,
+"loci": [
+"5:32"
+]
+},
+"PHILO:Legum_allegoriarum_libri_i_iii": {
+"n": 1,
+"loci": [
+"140"
+]
+},
+"PHILO:De_Cherubim": {
+"n": 1,
+"loci": [
+"121"
+]
+},
+"PHILO:De_confusione_linguarum": {
+"n": 1,
+"loci": [
+"159"
+]
+},
+"PHILO:De_congressu_eruditionis_gratia": {
+"n": 1,
+"loci": [
+"87"
+]
+},
+"PHILO:De_fuga_et_inventione": {
+"n": 1,
+"loci": [
+"71"
+]
+},
+"PHILO:De_somniis_lib_i_ii_": {
+"n": 1,
+"loci": [
+"296"
+]
+},
+"PHILO:De_Abrahamo": {
+"n": 1,
+"loci": [
+"121"
+]
+},
+"PHILO:De_virtutibus": {
+"n": 1,
+"loci": [
+"61"
+]
+},
+"PHILO:Quod_omnis_probus_liber_sit": {
+"n": 1,
+"loci": [
+"74"
+]
+},
+"PHILO:De_vita_contemplativa": {
+"n": 1,
+"loci": [
+"29"
+]
+},
+"PHILO:In_Flaccum": {
+"n": 1,
+"loci": [
+"96"
+]
+},
+"LXX:Ἔξοδος": {
+"n": 1,
+"loci": [
+"28:27"
+]
+},
+"LXX:Λευϊτικόν": {
+"n": 1,
+"loci": [
+"8:7"
+]
+},
+"LXX:Δευτερονόμιον": {
+"n": 1,
+"loci": [
+"22:21"
+]
+},
+"LXX:Μακκαβαίων_Γʹ": {
+"n": 1,
+"loci": [
+"4:17"
+]
+},
+"LXX:Μακκαβαίων_Δ΄": {
+"n": 1,
+"loci": [
+"5:9"
+]
+},
+"LXX:Ἐκκλησιαστικός": {
+"n": 1,
+"loci": [
+"45:9"
+]
+},
+"DSS:CD": {
+"n": 1,
+"loci": [
+"3 15"
+]
+},
+"DSS:1QSb": {
+"n": 1,
+"loci": [
+"1 1"
+]
+},
+"DSS:1QpHab": {
+"n": 1,
+"loci": [
+"7 11"
+]
+},
+"DSS:1Q22": {
+"n": 1,
+"loci": [
+"f1i 11"
+]
+},
+"DSS:2Q21": {
+"n": 1,
+"loci": [
+"f1 2"
+]
+},
+"DSS:4Q221": {
+"n": 1,
+"loci": [
+"f1 7"
+]
+},
+"DSS:4Q255": {
+"n": 1,
+"loci": [
+"f1 6"
+]
+},
+"DSS:4Q259": {
+"n": 1,
+"loci": [
+"2 10"
+]
+},
+"DSS:4Q266": {
+"n": 1,
+"loci": [
+"f11 12"
+]
+},
+"DSS:4Q269": {
+"n": 1,
+"loci": [
+"f16 10"
+]
+},
+"DSS:4Q286": {
+"n": 1,
+"loci": [
+"f7ii 11"
+]
+},
+"DSS:4Q287": {
+"n": 1,
+"loci": [
+"f6 10"
+]
+},
+"DSS:4Q372": {
+"n": 1,
+"loci": [
+"f1 17"
+]
+},
+"DSS:4Q381": {
+"n": 1,
+"loci": [
+"f76_77 13"
+]
+},
+"DSS:4Q417": {
+"n": 1,
+"loci": [
+"f13 3"
+]
+},
+"DSS:4Q418": {
+"n": 1,
+"loci": [
+"f127 5"
+]
+},
+"DSS:4Q424": {
+"n": 1,
+"loci": [
+"f3 9"
+]
+},
+"DSS:4Q429": {
+"n": 1,
+"loci": [
+"f4ii 8"
+]
+},
+"DSS:4Q495": {
+"n": 1,
+"loci": [
+"f2 3"
+]
+}
+}
+},
+"S7": {
+"slots": [
+"DO",
+"LIE"
+],
+"what": "doing the lie (Rev 21:27, 22:15)",
+"corpora": {
+"NT": {
+"obs": 25,
+"exp": 14.25
+},
+"LXX": {
+"obs": 78,
+"exp": 54.82
+},
+"PHILO": {
+"obs": 10,
+"exp": 16.13
+},
+"DSS": {
+"obs": 8,
+"exp": 4.05
+}
+},
+"units": {
+"LXX:Ἱερεμίας": {
+"n": 19,
+"loci": [
+"5:1",
+"6:8",
+"6:13",
+"7:4",
+"7:5",
+"7:8",
+"7:10",
+"8:6",
+"9:4",
+"9:7",
+"10:12",
+"10:13"
+]
+},
+"NT:Rev": {
+"n": 8,
+"loci": [
+"3:9",
+"14:7",
+"16:14",
+"19:19",
+"19:20",
+"21:27",
+"22:2",
+"22:15"
+]
+},
+"LXX:Παροιμίαι": {
+"n": 7,
+"loci": [
+"12:22",
+"14:27",
+"17:5",
+"21:3",
+"24:31",
+"26:28",
+"29:47"
+]
+},
+"LXX:Δανιήλ_(translatio_Graeca)": {
+"n": 6,
+"loci": [
+"2:9",
+"8:24",
+"8:25",
+"11:23",
+"11:24",
+"11:28"
+]
+},
+"NT:1John": {
+"n": 4,
+"loci": [
+"1:6",
+"1:10",
+"2:29",
+"5:10"
+]
+},
+"LXX:Ἐκκλησιαστικός": {
+"n": 4,
+"loci": [
+"7:10",
+"7:12",
+"8:18",
+"50:29"
+]
+},
+"LXX:Ἠσαΐας": {
+"n": 4,
+"loci": [
+"28:15",
+"28:17",
+"30:12",
+"44:19"
+]
+},
+"LXX:Ἰεζεκιήλ": {
+"n": 4,
+"loci": [
+"12:25",
+"33:29",
+"33:31",
+"33:32"
+]
+},
+"NT:Luke": {
+"n": 3,
+"loci": [
+"6:26",
+"6:27",
+"18:18"
+]
+},
+"PHILO:Legum_allegoriarum_libri_i_iii": {
+"n": 3,
+"loci": [
+"51",
+"55",
+"121"
+]
+},
+"LXX:Παραλειπομένων_Βʹ": {
+"n": 3,
+"loci": [
+"18:21",
+"30:12",
+"30:13"
+]
+},
+"LXX:Ζαχαρίας": {
+"n": 3,
+"loci": [
+"8:15",
+"8:16",
+"10:1"
+]
+},
+"LXX:Σουζάννα_(translatio_Graeca)": {
+"n": 3,
+"loci": [
+"1:52",
+"1:58",
+"1:60"
+]
+},
+"LXX:Σουζάννα_(Theodotionis_versio)": {
+"n": 3,
+"loci": [
+"1:43",
+"1:61",
+"1:62"
+]
+},
+"DSS:4Q200": {
+"n": 3,
+"loci": [
+"f2 4",
+"f2 5",
+"f2 6"
+]
+},
+"NT:2Cor": {
+"n": 2,
+"loci": [
+"11:12",
+"11:25"
+]
+},
+"NT:John": {
+"n": 2,
+"loci": [
+"8:44",
+"8:53"
+]
+},
+"NT:Mark": {
+"n": 2,
+"loci": [
+"10:17",
+"13:22"
+]
+},
+"NT:Matt": {
+"n": 2,
+"loci": [
+"7:17",
+"19:16"
+]
+},
+"PHILO:De_decalogo": {
+"n": 2,
+"loci": [
+"53",
+"172"
+]
+},
+"PHILO:De_specialibus_legibus_lib_i_iv_": {
+"n": 2,
+"loci": [
+"62",
+"2"
+]
+},
+"LXX:Ἰουδίθ": {
+"n": 2,
+"loci": [
+"11:4",
+"11:6"
+]
+},
+"LXX:Τωβίτ": {
+"n": 2,
+"loci": [
+"3:5",
+"3:6"
+]
+},
+"LXX:Ἰώβ": {
+"n": 2,
+"loci": [
+"16:8",
+"25:2"
+]
+},
+"LXX:Ὡσηέ": {
+"n": 2,
+"loci": [
+"10:3",
+"10:15"
+]
+},
+"LXX:Ἀμβακούμ": {
+"n": 2,
+"loci": [
+"2:18",
+"3:17"
+]
+},
+"NT:Jas": {
+"n": 1,
+"loci": [
+"3:12"
+]
+},
+"NT:Rom": {
+"n": 1,
+"loci": [
+"3:8"
+]
+},
+"PHILO:De_Cherubim": {
+"n": 1,
+"loci": [
+"116"
+]
+},
+"PHILO:Quod_deterius_potiori_insidiari_soleat": {
+"n": 1,
+"loci": [
+"58"
+]
+},
+"PHILO:De_migratione_Abrahami": {
+"n": 1,
+"loci": [
+"21"
+]
+},
+"LXX:Λευϊτικόν": {
+"n": 1,
+"loci": [
+"6:3"
+]
+},
+"LXX:The_Old_Testament_in_Greek": {
+"n": 1,
+"loci": [
+"24:31"
+]
+},
+"LXX:Βασιλειῶν_Γʹ": {
+"n": 1,
+"loci": [
+"22:22"
+]
+},
+"LXX:Ἔσδρας_Βʹ": {
+"n": 1,
+"loci": [
+"16:9"
+]
+},
+"LXX:Μακκαβαίων_Βʹ": {
+"n": 1,
+"loci": [
+"5:6"
+]
+},
+"LXX:Ψαλμοί": {
+"n": 1,
+"loci": [
+"39:6"
+]
+},
+"LXX:Ὠδαί": {
+"n": 1,
+"loci": [
+"6:17"
+]
+},
+"LXX:Σοφία_Σαλομῶντος": {
+"n": 1,
+"loci": [
+"14:29"
+]
+},
+"LXX:Ψαλμοὶ_Σαλομῶντος": {
+"n": 1,
+"loci": [
+"11:9"
+]
+},
+"LXX:Ἀμώς": {
+"n": 1,
+"loci": [
+"6:1"
+]
+},
+"LXX:Δανιήλ_(Theodotionis_versio)": {
+"n": 1,
+"loci": [
+"11:28"
+]
+},
+"LXX:Βὴλ_καὶ_Δράκων_(Theodotionis_versio)": {
+"n": 1,
+"loci": [
+"1:13"
+]
+},
+"DSS:1QpHab": {
+"n": 1,
+"loci": [
+"12 12"
+]
+},
+"DSS:4Q171": {
+"n": 1,
+"loci": [
+"f1_2i 18"
+]
+},
+"DSS:4Q371": {
+"n": 1,
+"loci": [
+"f2 2"
+]
+},
+"DSS:4Q372": {
+"n": 1,
+"loci": [
+"f1 12"
+]
+},
+"DSS:11Q19": {
+"n": 1,
+"loci": [
+"61 10"
+]
+}
+}
+},
+"S8": {
+"slots": [
+"TRUTH",
+"LIGHT"
+],
+"what": "truth and light (John 3:21)",
+"corpora": {
+"NT": {
+"obs": 8,
+"exp": 2.52
+},
+"LXX": {
+"obs": 6,
+"exp": 4.01
+},
+"PHILO": {
+"obs": 15,
+"exp": 9.68
+},
+"DSS": {
+"obs": 24,
+"exp": 7.22
+}
+},
+"units": {
+"DSS:1QS": {
+"n": 6,
+"loci": [
+"3 6",
+"3 7",
+"3 19",
+"3 24",
+"4 2",
+"11 4"
+]
+},
+"DSS:1QM": {
+"n": 4,
+"loci": [
+"13 9",
+"13 10",
+"13 15",
+"17 8"
+]
+},
+"PHILO:De_Josepho": {
+"n": 3,
+"loci": [
+"68",
+"106",
+"145"
+]
+},
+"DSS:4Q257": {
+"n": 3,
+"loci": [
+"3 9",
+"3 10",
+"5 4"
+]
+},
+"NT:1John": {
+"n": 2,
+"loci": [
+"1:6",
+"1:8"
+]
+},
+"NT:John": {
+"n": 2,
+"loci": [
+"3:21",
+"5:33"
+]
+},
+"PHILO:De_somniis_lib_i_ii_": {
+"n": 2,
+"loci": [
+"121",
+"106"
+]
+},
+"PHILO:De_specialibus_legibus_lib_i_iv_": {
+"n": 2,
+"loci": [
+"319",
+"52"
+]
+},
+"LXX:Ψαλμοί": {
+"n": 2,
+"loci": [
+"42:3",
+"88:15"
+]
+},
+"DSS:4Q495": {
+"n": 2,
+"loci": [
+"f2 1",
+"f2 2"
+]
+},
+"DSS:11Q17": {
+"n": 2,
+"loci": [
+"6 5",
+"10 6"
+]
+},
+"NT:Acts": {
+"n": 1,
+"loci": [
+"26:25"
+]
+},
+"NT:Eph": {
+"n": 1,
+"loci": [
+"5:9"
+]
+},
+"NT:Jas": {
+"n": 1,
+"loci": [
+"1:18"
+]
+},
+"NT:Rom": {
+"n": 1,
+"loci": [
+"2:20"
+]
+},
+"PHILO:Legum_allegoriarum_libri_i_iii": {
+"n": 1,
+"loci": [
+"45"
+]
+},
+"PHILO:De_gigantibus": {
+"n": 1,
+"loci": [
+"41"
+]
+},
+"PHILO:Quod_deus_sit_immutabilis": {
+"n": 1,
+"loci": [
+"96"
+]
+},
+"PHILO:Quis_rerum_divinarum_heres_sit": {
+"n": 1,
+"loci": [
+"266"
+]
+},
+"PHILO:De_fuga_et_inventione": {
+"n": 1,
+"loci": [
+"139"
+]
+},
+"PHILO:De_Abrahamo": {
+"n": 1,
+"loci": [
+"159"
+]
+},
+"PHILO:De_decalogo": {
+"n": 1,
+"loci": [
+"138"
+]
+},
+"PHILO:De_vita_contemplativa": {
+"n": 1,
+"loci": [
+"27"
+]
+},
+"LXX:Ὠδαί": {
+"n": 1,
+"loci": [
+"ivb:10"
+]
+},
+"LXX:Παροιμίαι": {
+"n": 1,
+"loci": [
+"20:22"
+]
+},
+"LXX:Σοφία_Σαλομῶντος": {
+"n": 1,
+"loci": [
+"5:6"
+]
+},
+"LXX:Ἠσαΐας": {
+"n": 1,
+"loci": [
+"26:10"
+]
+},
+"DSS:1QSb": {
+"n": 1,
+"loci": [
+"4 27"
+]
+},
+"DSS:4Q177": {
+"n": 1,
+"loci": [
+"f12_13i 7"
+]
+},
+"DSS:4Q403": {
+"n": 1,
+"loci": [
+"f1i 46"
+]
+},
+"DSS:4Q405": {
+"n": 1,
+"loci": [
+"f19 4"
+]
+},
+"DSS:4Q418": {
+"n": 1,
+"loci": [
+"f69ii 13"
+]
+},
+"DSS:4Q434": {
+"n": 1,
+"loci": [
+"f1i 9"
+]
+},
+"DSS:11Q5": {
+"n": 1,
+"loci": [
+"26 10"
+]
+}
+}
+},
+"S9": {
+"slots": [
+"SPIRIT",
+"ERROR"
+],
+"what": "spirit(s) of error, deceiving spirits (1 John 4:6; Rev 16:13-14)",
+"corpora": {
+"NT": {
+"obs": 6,
+"exp": 6.51
+},
+"LXX": {
+"obs": 9,
+"exp": 3.84
+},
+"PHILO": {
+"obs": 4,
+"exp": 1.54
+},
+"DSS": {
+"obs": 53,
+"exp": 9.36
+}
+},
+"units": {
+"DSS:1QS": {
+"n": 11,
+"loci": [
+"3 18",
+"4 9",
+"4 10",
+"4 20",
+"4 21",
+"4 22",
+"4 23",
+"8 12",
+"9 18",
+"9 22",
+"11 1"
+]
+},
+"DSS:1QHa": {
+"n": 7,
+"loci": [
+"6 36",
+"8 28",
+"8 29",
+"8 30",
+"11 19",
+"21 34",
+"25 8"
+]
+},
+"LXX:Ἠσαΐας": {
+"n": 5,
+"loci": [
+"19:14",
+"29:24",
+"30:1",
+"30:28",
+"42:1"
+]
+},
+"DSS:4Q258": {
+"n": 4,
+"loci": [
+"6 6",
+"6 8",
+"8 2",
+"8 6"
+]
+},
+"DSS:4Q266": {
+"n": 4,
+"loci": [
+"f1a_b 2",
+"f1a_b 4",
+"f2ii 12",
+"f2ii 22"
+]
+},
+"DSS:CD": {
+"n": 3,
+"loci": [
+"2 12",
+"3 3",
+"12 2"
+]
+},
+"DSS:4Q257": {
+"n": 3,
+"loci": [
+"5 7",
+"5 8",
+"6 2"
+]
+},
+"DSS:4Q259": {
+"n": 3,
+"loci": [
+"3 3",
+"3 16",
+"4 3"
+]
+},
+"LXX:Ἱερεμίας": {
+"n": 2,
+"loci": [
+"4:11",
+"4:12"
+]
+},
+"DSS:4Q510": {
+"n": 2,
+"loci": [
+"f1 5",
+"f1 6"
+]
+},
+"DSS:4Q511": {
+"n": 2,
+"loci": [
+"f10 1",
+"f10 2"
+]
+},
+"DSS:4Q525": {
+"n": 2,
+"loci": [
+"f6ii 2",
+"f6ii 3"
+]
+},
+"NT:1Cor": {
+"n": 1,
+"loci": [
+"6:11"
+]
+},
+"NT:1John": {
+"n": 1,
+"loci": [
+"4:6"
+]
+},
+"NT:2Thess": {
+"n": 1,
+"loci": [
+"2:13"
+]
+},
+"NT:Gal": {
+"n": 1,
+"loci": [
+"6:8"
+]
+},
+"NT:Rev": {
+"n": 1,
+"loci": [
+"13:15"
+]
+},
+"NT:Titus": {
+"n": 1,
+"loci": [
+"3:5"
+]
+},
+"PHILO:De_opificio_mundi": {
+"n": 1,
+"loci": [
+"113"
+]
+},
+"PHILO:Quod_deterius_potiori_insidiari_soleat": {
+"n": 1,
+"loci": [
+"17"
+]
+},
+"PHILO:De_vita_Mosis_lib_i_ii_": {
+"n": 1,
+"loci": [
+"108"
+]
+},
+"PHILO:De_praemiis_et_poenis_et_De_exsecratio": {
+"n": 1,
+"loci": [
+"41"
+]
+},
+"LXX:Ἐκκλησιαστικός": {
+"n": 1,
+"loci": [
+"9:9"
+]
+},
+"LXX:Ψαλμοὶ_Σαλομῶντος": {
+"n": 1,
+"loci": [
+"8:15"
+]
+},
+"DSS:4Q183": {
+"n": 1,
+"loci": [
+"f1ii 6"
+]
+},
+"DSS:4Q204": {
+"n": 1,
+"loci": [
+"f1v 2"
+]
+},
+"DSS:4Q271": {
+"n": 1,
+"loci": [
+"f5i 18"
+]
+},
+"DSS:4Q287": {
+"n": 1,
+"loci": [
+"f6 7"
+]
+},
+"DSS:4Q381": {
+"n": 1,
+"loci": [
+"f76_77 13"
+]
+},
+"DSS:4Q416": {
+"n": 1,
+"loci": [
+"f1 12"
+]
+},
+"DSS:4Q418": {
+"n": 1,
+"loci": [
+"f2+2a_c 4"
+]
+},
+"DSS:4Q418a": {
+"n": 1,
+"loci": [
+"f16b+17 2"
+]
+},
+"DSS:4Q427": {
+"n": 1,
+"loci": [
+"f2 1"
+]
+},
+"DSS:4Q428": {
+"n": 1,
+"loci": [
+"f17 1"
+]
+},
+"DSS:4Q432": {
+"n": 1,
+"loci": [
+"f5 7"
+]
+},
+"DSS:11Q13": {
+"n": 1,
+"loci": [
+"2 12"
+]
+}
+}
+}
+}
+}

@@ -400,3 +400,8 @@ The bearing of the methods results on it: production and custody are separable c
   - Whole map v0.3.2: RELn replaces RELr as the corrected frame layer; RELr kept as the record of the cleaning rule.
   - `john/JOHN-WORKING.md` v0.3: J2.0 The name (the seat table; ἀρνία at 21:15 to Simon son of John; the seer's "I" resolved to John in the frames; the Synoptic Baptist's locusts and honey against Rev 9:3, 9:7 and 10:9–10, nowhere else in the NT). J2.1's "inflated" sentence withdrawn.
   - Methods v0.4 §9.5: the case, with two rules for §11: a cleaning step is a hypothesis; state what a null holds constant.
+
+- 6 December, John against Philo and the scrolls (the author, 11:28: "what about philo and the scrolls?"):
+  - JOHN-REL-01 (`john/john_relational.py`, `john-rel-01.json`; post hoc, unsealed): configurations read on one window rule across the NT, Swete, Philo's 31 treatises and the non-biblical scrolls; obs against independence; loci kept. Seat caution: the Philo files interleave the apparatus with the sections.
+  - JOHN-WORKING v0.4, J2.4: the Logos with the flaming ῥομφαία (Gen 3:24) is Revelation's and *De Cherubim*'s alone (Cher. 26, 28, 30; Rev 1:14–16, 19:12–15, 2:7); the Logos of the beginning, the name and the firstborn is John's (Conf. 146, Somn. 1.229–230, Agr. 51); Conf. 146 is where both meet. 1 John 2:1–2 keeps the paraclete of Mos. 2.134. The spring of the water of life (John 4:14; Rev 7:17, 21:6) is a John–Revelation relation Philo does not mediate.
+  - J2.5: the two spirits, light and darkness, walking and doing the truth stand in John and 1 John, not in Revelation; 1 John 4:6 alone in the NT pairs the spirit of truth with the spirit of error (1QS III 18–19). Direction not given by the census (Unwarranted Arrow §6.5).
