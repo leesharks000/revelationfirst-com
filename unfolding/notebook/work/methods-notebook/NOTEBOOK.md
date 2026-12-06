@@ -448,3 +448,10 @@ The bearing of the methods results on it: production and custody are separable c
   - §1.4 Sanders conditional;
   - references entered, with † for collation;
   - `INSTRUMENT-REGISTER.json` (52 entries, evidence classes).
+
+## 6 December, after 13:22: John, the construction and the remaining tests
+
+- Lee Sharks, 13:22: "i agree with the evidentiary shift - i am not committted to john as first, and the paper should reflect that and weigh options. the remaining tests. and most of all: the construction from rev. refer to how to write matthew."
+- **Tests.** Q21 holds at its line (0.35 against 0.10). T1 releases (17 of 19; REVERSE 0.74 against 0.40). J3's second reader agrees on the objects (Synoptics; Thomas with the Synoptics) and does not replicate the replacement column. APERTURE-02 calibrates on Revelation (12/231) and fails for John (73/210). J4.1 undecided (plurality history 1). `john/readers/READERS-RESULTS.md`.
+- **Construction.** `john/THE-JOHANNINE-APERTURE-v0.1-draft.md`: parts I–VI on #1812's model; 78 rows (53 generable, 5 analogue, 17 assisted, 3 required); derivation 256 of 879 verses (29.1%), map 377 (42.9%). Data in `john/construction/`.
+- **Direction.** J0.2 sorted: only directional findings bear on order. John first not supported; John from Revelation's architecture with a Synoptic-shaped narrative tradition fits best at present; John–Revelation order not decided by any finding here.

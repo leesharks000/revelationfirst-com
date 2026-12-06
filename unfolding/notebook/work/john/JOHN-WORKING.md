@@ -1,8 +1,14 @@
 # The Johannine Aperture: How to Write the Gospel of John from Revelation
 
-Working file v0.8 (formerly *How to Write John from Revelation and Thomas*). Title the author's, 11:36. The subtitle names Revelation as the generative source. Thomas stays in the file as the position John answers (J4), and the generation (J5.8) uses both.
+Working file v0.9 (formerly *How to Write John from Revelation and Thomas*). Title the author's, 11:36. The subtitle names Revelation as the generative source. Thomas stays in the file as the position John answers (J4), and the generation (J5.8) uses both.
 
 Working file, not a deposit. Opened 6 December 2026; v0.2 and v0.3 the same day.
+
+**v0.9 changes.** Lee Sharks, 13:22, with a review of v0.8: "i agree with the evidentiary shift - i am not committted to john as first, and the paper should reflect that and weigh options. the remaining tests. and most of all: the construction from rev. refer to how to write matthew."
+- The construction is drafted on #1812's model: *The Johannine Aperture* v0.1, parts I–VI.
+- J0.2 is sorted by direction; symmetric findings no longer stand in directional columns. Four histories weighed; John first not supported.
+- The remaining tests run: Q21 holds at its line; T1 released; J3's second reader agrees on the objects and does not replicate the replacements; APERTURE-02 fails for John; J4.1 undecided.
+- Editorial repairs from the review: J2.1's CFG/PHR line (PHR has 4 phrases with Revelation); J2.2's Thomas figures on the repaired seats; the paragraphs after the epistles table on the RELn table; the duplicated quotations line removed.
 
 **v0.8 changes.** Lee Sharks, 13:13: "lets include those as competing evidence. im not irrevocably married to john as first..this is an investigation, not sacred writ... as long as it shows how it could be written from revelation and thomas".
 - The order of John among the Gospels is held open. The evidence is set out for and against it in one place (J0.2).
@@ -47,24 +53,28 @@ Working file, not a deposit. Opened 6 December 2026; v0.2 and v0.3 the same day.
 
 **How this file holds the hypothesis.** It is a hypothesis with three moves: Thomas transforms Revelation; John corrects Thomas; the Synoptics synthesize. Each move names an operation, and an operation is a relation the instruments and readers can look for. The order is what the moves would explain. It is not assumed in any count below. *The Unwarranted Arrow* (v0.4, §16.3) gives the reason John is a good place to try: "a text that identifies an earlier formulation and marks a correction supplies more than an unmarked distribution of differences." John marks corrections in its own text (J3).
 
-## J0.2 The question held open, and the evidence on both sides
+## J0.2 The question held open, and the evidence sorted by direction
 
-**What the file sets out to show.** How the Gospel of John could be written from Revelation and Thomas: a procedure, as for Matthew (#1812) and Galatians (#1823), that generates John's configurations from those two sources with the Septuagint, Philo and the scrolls as layers. That is a demonstration of possibility. It does not need John to be the first Gospel. Where a member of John needs a Synoptic formulation, the procedure says so (J5.8), and those members are the evidence on order.
+**What the file sets out to show.** How the Gospel of John could be written from Revelation, with Thomas as the position answered: a procedure, as for Matthew (#1812) and Galatians (#1823). That is a demonstration of possibility, and it is now drafted: *The Johannine Aperture* v0.1 (`THE-JOHANNINE-APERTURE-v0.1-draft.md`). It does not need John to be the first Gospel. Lee Sharks, 13:13: "an investigation, not sacred writ"; 13:22: "i am not committted to john as first, and the paper should reflect that and weigh options."
 
-**John first among the Gospels is a hypothesis under test**, as Lee Sharks put it at 13:13: "an investigation, not sacred writ". The evidence so far:
+**v0.9: the table of v0.8 counted symmetric findings as if they bore on order.** It is sorted again here. A finding is directional only if it says which text presupposes the other.
 
-| Bears toward John written from Revelation and Thomas before the Synoptics | Bears toward John after the Synoptics, or with them as a source | Bears on neither |
+**Directional.**
+
+| Finding | Standing | Bears toward |
 |---|---|---|
-| Corrected frames: Revelation is John's largest partner by excess after 1 John (RELn 203 against 121.0; 1 John 128 against 41.5); the Synoptics stand below their expectation with John once a formula counts once (J2.1) | J3: the external objects John corrects are held by the Synoptics. 21:23 against Mark 9:1 //; 20:29 against Luke 24:39–41; 18:20 against Mark 4:11, 34 (and Thomas prol., 62). A correction presupposes the formulation it corrects | Philo: each book takes its own configuration of the Logos, and neither takes the other's (J2.4) |
-| J3: where John replaces a corrected formulation, the replacement is Revelation's. "Until I come" (21:22) against Rev 2:25; the temple that is a body (2:21) against Rev 21:22; the living water that is the Spirit (7:39) against Rev 22:17 | C5: the temple saying stands as false witness in Mark 14:58, so Mark also corrects it. John and Mark share a correction, not only its object | The scrolls: the two dualisms, enacted and stated (J2.5); a genre-transform rule, not an order |
-| The frame instrument finds Revelation's act given to Jesus or his hearers (the signs, the voice) and the doors turned (J2.1a) | The lexical grains (PHR, CFG) make the Synoptics John's closest partners: Matthew 73, Mark 61, Luke 38 phrases (J2.6). The received account reads that as dependence; it is symmetric | APERTURE-01 fails at the frame grain (J0.1); that bears on the instrument's reach, not on order |
-| John 19:37 and Rev 1:7 share ἐξεκέντησαν against the Septuagint (J2.3). Matthew 24:30 has only the Septuagint's κόψονται | THO-03 on the repaired seats: Luke (77 against 62.5) stands ahead of John (77 against 64.5) as Thomas's partner (J2.7) | Rev 7:17 holds in one verse what John spreads over three chapters. Compression and distribution read either way |
-| The name: John and Revelation's John share one seat (J2.0) | | |
+| The formulations John marks as already said (21:23; 20:29; 18:20) are held by the Synoptics, or Thomas with the Synoptics; none by Revelation (J3) | two readers agree | John after a Synoptic-shaped formulation, at these loci |
+| The temple saying is corrected in Mark 14:58 as well as John 2:21 (J3 C5) | two readers | a shared correction; direction between John and Mark open |
+| John's replacements are Revelation's (J3: Rev 2:25, 21:22, 22:17) | **first reader only; not replicated** | a reading, not a result |
+| Three members are Synoptic-required (5:8; 12:3; 18:10–27; the definition in the paper, III.3) | the construction's ledger | a Synoptic-shaped source in any history |
 
-**What would decide more.**
-- The second reader on J3. The replacement column sealed and tested on John's other marked corrections and glosses.
-- The count in J5.8 of John's members that cannot be generated without a Synoptic formulation.
-- T1 and Q21 read blind (`SEAL-BLIND-READERS.md`).
+**Symmetric: a relation without a direction.** Corrected frames (Revelation John's largest partner by excess after 1 John); Q21 (holds at its line: John moves the bearer against Revelation and keeps it against the Synoptics); T1 (released: John's Thomas scenes are reversals); ἐξεκέντησαν shared against Swete; the lexical grains (the Synoptics nearest; 301 John verses carry a rare string shared only with them, 34 only with Revelation); Rev 7:17's compression; the name; Philo divided; the two dualisms; APERTURE-01 and -02 (the instrument does not see John's frame).
+
+**The four histories, weighed (the paper, V).**
+- John first among the Gospels (Revelation, Thomas, John, the Synoptics): **not supported**; not excluded.
+- John from Revelation as architecture, with a Synoptic-shaped narrative tradition it knows and corrects: **fits best at present.**
+- John before Revelation: no finding here is directional between John and Revelation alone. Their order rests on the programme's prior and on the transformations reading as operations on Revelation's members.
+- A common pool: explains the exclusive strings and the bearer-moves less well; not refuted.
 
 ## J0.1 The frame: the lens flicker (#1217)
 
@@ -237,11 +247,11 @@ Two further ties:
 - **The doors of John 20 are the TURN.** The scene in which Thomas is shown the hands and side happens behind shut doors (20:19, 26). Revelation's door is opened to the seer (4:1) and stands at the hearer (3:20). This joins the John 20 complex of J4.1.
 
 **Standing:** frames read from the corrected relations; not sealed; one reader. What would raise it is a blind coding of a random set of John's frames against the Synoptics, by the same operation types.
-- **CFG, PHR:** nothing between John and Revelation. The relation, if it is one, does not keep phrases.
+- **CFG, PHR:** CFG has no cell between John and Revelation. PHR has 4 phrases against an expectation near 0 (J2.8), against Matthew's 73 and Mark's 61. At the lexical grains the relation keeps few phrases; the rare strings exclusive to the two books are read in the construction (*The Johannine Aperture* v0.1, IV).
 
 ### J2.2 John and Thomas
 
-- **THO-03:** Thomas's largest partner is John, 77 against 63.9 (tested). Note: the Thomas–Revelation entry rests partly on NT-derived roots (THO-01-RESULTS l. 82).
+- **THO-03, rerun on the repaired seats:** John 77 against 64.5 (tested); Luke 77 against 62.5 stands ahead of John by excess (WHOLE-MAP v0.3.3). Before the repair the figure here was 77 against 63.9, with John first. Note: the Thomas–Revelation entry rests partly on NT-derived roots (THO-01-RESULTS l. 82).
 - **THOMAS-WORKING T1:** nineteen sealed pairs of a Thomas saying against John's verse, with John's Thomas scenes read as reversals:
   - the hidden sayings against "I have said nothing in secret" (18:20);
   - not tasting death against "let us go, that we may die with him" (11:16);
@@ -249,7 +259,7 @@ Two further ties:
   - the mouth that cannot say whom he is like (Th 13) against "my Lord and my God" (20:28);
   - seeing what is before the face (Th 5, 91) against "blessed are those who have not seen" (20:29).
 
-  **Standing: on hold.** The random speech baseline paired 10 of 30 of John's speeches against a sealed 8 or fewer (T2), so the pairing rate does not separate the Thomas scenes. The blocker is a second reader's blind typing of the reversals (T9.3).
+  **Standing: released (6 December).** The random speech baseline paired 10 of 30 of John's speeches against a sealed 8 or fewer (T2), so the pairing rate alone did not separate the Thomas scenes. The second reader's blind typing does: agreement 17 of 19 with the first reader, REVERSE 0.74 against 0.40 in the baseline (`readers/READERS-RESULTS.md`; rule in `SEAL-BLIND-READERS.md`). A reversal is a relation, not an order.
 - **R1:** 37 tested rows between Thomas and John.
 
 ### J2.3 John and the Septuagint
@@ -274,8 +284,6 @@ Two further ties:
   - Revelation: the angel with authority over fire calls the harvest. "The vine of the earth" is gathered and cast (ἔβαλεν) into the winepress of the wrath of God (14:18–19).
   - The true vine against the vine of the earth, with the same gathering and casting: read here as an EXCHANGE, not yet a sealed relation.
 - **The opened graves.** Ezek 37:12 (ἀνοίγω τὰ μνήματα) meets only Matt 27:52 at this rule. John 5:28 and 11:38–44 have the tomb and the voice, not the opening.
-- **Received quotations** (Westcott–Hort and Swete 1900): Psalms (13 and 6), Isaiah (5 and 4), Exodus, Zechariah, Ezekiel, Numbers, Genesis, Micah.
-
 - **Received quotations** (Westcott–Hort and Swete 1900): Psalms (13 and 6), Isaiah (5 and 4), Exodus, Zechariah, Ezekiel, Numbers, Genesis, Micah.
 
 ### J2.4 John and Philo
@@ -448,12 +456,12 @@ The author, 10:43: "the theory is bifurcating and i still dont know where or how
 
 **Read with care: most cells are small counts.** What stands on more than ten relations:
 - **1 John** is John's nearest partner (128 against 41.5, 3.08). It is also the only epistle tested against Thomas (15 against 12.0).
-- **Galatians** stands with John (29 against 9.6) and Luke (38 against 12.0), and below its expectation with Revelation (2 against 3.5). It is the same invisibility at frame grain as at every other grain (#1813 §3.3).
+- **Galatians** stands with John (30 against 14.1) and Luke (38 against 12.5), and below its expectation with Revelation (2 against 3.5). It is the same invisibility at frame grain as at every other grain (#1813 §3.3).
 - **1 and 2 Thessalonians** stand furthest above their expectation with Revelation (13 against 1.9; 8 against 1.0), and with Matthew and Mark. These are the apocalyptic letters.
-- **Hebrews** stands with Revelation (35 against 14.6) and Acts (78 against 40.1), and at its expectation with John (43 against 39.7).
-- **1 Peter** stands with Luke (28 against 9.1), Acts (23 against 8.5) and Revelation (13 against 5.7).
-- **James** stands with Mark (24 against 5.1) and Acts (30 against 11.6).
-- **1 Corinthians** stands with every Gospel and with Revelation (63 against 30.2).
+- **Hebrews** stands with Revelation (36 against 14.6) and Acts (80 against 42.7), and at its expectation with John (44 against 41.4).
+- **1 Peter** stands with Luke (28 against 9.3), Acts (23 against 9.0) and Revelation (13 against 5.7).
+- **James** stands with Mark (24 against 6.2) and Acts (30 against 12.0).
+- **1 Corinthians** stands with every Gospel and with Revelation (64 against 30.3).
 
 **What this offers the placement question.** At frame grain the epistles do not fall in one place:
 - the Johannine letters with John;
@@ -536,6 +544,21 @@ Only the external class is scored against the hypothesis. An internal correction
 
 **Standing.** One reader, who holds the hypothesis and named the candidates from memory (DESIGN-CORRECTIONS §5). The second reader owed by §5 is given §1 and §3 and the seats, not §2 or §4. The "replacement" column was not in the sealed design. It is a finding to be sealed and tested, not a result.
 
+**Result, second reader (6 December, blind; `readers/J3-READER-2-ANSWERS.md`).** Given §1 and §3 of the design and the seats, not the candidates or the first reading.
+
+| Item | Holders of the object | Holders of John's replacement |
+|---|---|---|
+| C1 | none strictly; nearest the Synoptics (Mark 9:1 //, predicate only) | none strictly; nearest 1 Thess 4:15, 17; Matt 16:28 |
+| C2 | none; nearest the Synoptic "he will baptize" (agent only) | Matt 28:19; Acts 8:38, 2:38–41, 10:48 |
+| C3 | none with the ranking; the act only, Mark 15:32 // | 1 Pet 1:8; 2 Cor 5:7; Mark 16:14 |
+| C4 | Luke 1:3; Acts 1:1 (partial Rev 20:12, 1:19) | 1 John 5:13 (partial Luke 1:4; Rev 10:4; Thomas incipit) |
+| C5 | Mark 14:58, 15:29 //; Matt 21:4–5 (partial Thomas 71; Rev 22:1; Acts 6:14) | Luke 24:6–8, 44–45 (partial Rev 21:22) |
+| C6 | Thomas (incipit; P.Oxy. 654; 13; 62); Mark 4:11, 34; Matt 10:27, 13:11; Luke 8:10 | Mark 14:49 //; Luke 21:37 (partial Luke 22:53; Mark 8:32) |
+
+- **The objects agree with the first reader.** No object is held by Revelation. The external objects stand with the Synoptics, or Thomas with the Synoptics. Reader 2 is stricter on C1 and C3 (no holder of the whole proposition), and finds the Synoptics nearest. H1 and H2 of the J3 design fail for this reader too.
+- **The replacement column does not replicate.** Reader 2 finds Revelation only partially (C4, C5) and the Synoptics or other letters holding three replacements (C2, C5, C6). Rev 2:25 at C1 is not found. The first reader's finding stands as a reading.
+- Disclosed: reader 2 is a fresh instance of the same model family.
+
 ## J4. What each move of the dialectic predicts
 
 | Move | Operation it names | What it predicts in the relations | Where to look |
@@ -549,7 +572,7 @@ Only the external class is scored against the hypothesis. An internal correction
 | Move | Operation | Support now | Standing |
 |---|---|---|---|
 | Thomas transforms Revelation | internalization, vision removed | #1821 D1 leans; 34 of 36 sealed pairs | leans |
-| John corrects Thomas | reversal and marked correction | T1 on hold, its blind packet sealed (`SEAL-BLIND-READERS.md`); J3 run by one reader: the objects lie with the Synoptics and Thomas, the replacements with Revelation; J4.1 sealed, not run; the doors found by the instrument (J2.1a) | **the weak joint**, and J3 moves it: John corrects the Synoptics as much as Thomas |
+| John corrects Thomas | reversal and marked correction | T1 released (two readers, 17 of 19; REVERSE 0.74 against 0.40); Q21 holds at its line; J3 by two readers: the objects lie with the Synoptics, and Thomas with the Synoptics; the replacement column not replicated; J4.1 undecided (plurality: John corrects Thomas with Revelation's apparatus); the doors found by the instrument (J2.1a) | **the reversal stands; the order does not.** John reverses Thomas, and the formulations it marks as corrected are Synoptic-shaped. The move reads better as "John corrects a tradition that holds Thomas's and the Synoptics' formulations" than as "John corrects Thomas before the Synoptics" |
 | The Synoptics synthesize | keeping both | the 32, 76 and 19 rows (Thomas keeps Revelation's member where Matthew lacks it) | stated, not tested as a synthesis |
 
 **T1's release condition.** T1 waits on a second reader. That reader types the nineteen Thomas–John pairs and the thirty baseline speeches blind, on the same operation types, with the agreement threshold and the separation margin sealed before reading.
@@ -598,17 +621,30 @@ LABOR's reading: John stages a problem of reception and turns its resolution int
 
 The decisive loci are those where John represents the formulation it opposes as already available (J3). The first history is preferred over the fourth only where the opposed formulation matches a particular extant text beyond what a staged position needs: wording, or two or more members held together. A single generic match goes to the fourth.
 
+**Result, first reader (6 December), by the sealed rule.**
+
+| Member | History |
+|---|---|
+| sayings written → signs written (20:30–31), with not tasting death → life in his name | 1: two members held together, with Revelation's "this book" (ἐν τῷ βιβλίῳ τούτῳ, in the NT only John 20:30 and Rev 22) |
+| Thomas 17's untouched → "put your hand" (20:27) | 1 |
+| Thomas 13 → "my Lord and my God" (20:28) | 2: Thomas's saying is the fuller form, and John's line reads as well as its extraction |
+| the wounds shown → the Lamb standing as slain | 3 |
+| the doors shut → the door opened | 3 |
+| interpretation → believing (20:31) | 4: one generic match |
+
+History 1 takes three members, 2 one, 3 two, 4 one. **Undecided under the sealed rule**; history 1 is the plurality. One reader, who holds the hypothesis; a second is owed.
+
 ## J5. Owed, in order
 
-0. **APERTURE-01: run; fails** (J0.1). The frame grain does not reach the homologies. A test at the grain of named figures and phrases, chapter against chapter, is owed. LABOR's design, as first set: It tests the architecture of the Gospel itself, independent of Revelation's priority.
+0. **APERTURE-01: run; fails** (J0.1). **APERTURE-02 (rare strings, sealed, `SEAL-APERTURE-02.md`): calibrates on Revelation (1–22 at 12th of 231); fails for John (1–21 at 73rd of 210).** The homology stands as a reading. The frame grain does not reach the homologies. A test at the grain of named figures and phrases, chapter against chapter, is owed. LABOR's design, as first set: It tests the architecture of the Gospel itself, independent of Revelation's priority.
    - **Freeze first:** the configurations of J0.1's table (the identity question; the two disciples; hearing and following; μένω; the follow-me imperative; Simon son of John named and commissioned; the Lamb and the lambs; the witness).
    - **Read:** compare John 1 and 21 against every other pair of chapters in the Gospel, by relations among participants (role transfers, repeated questions, reversed operations, completed commissions), not by shared vocabulary.
    - **It holds if:** the 1–21 pair stands highest, or within a sealed top rank, against the null of all chapter pairs.
 
 1. **Done (J2.8).** The full relation map of John at every grain, from the whole map, read by place, not by count: Revelation, Thomas, the Septuagint, the scrolls, Philo, Josephus, the epistles.
-2. **Packet ready, sealed (`Q21-BLIND-PACKET.md`; `SEAL-BLIND-READERS.md`, sha256 d662438a…); awaiting a reader.** Q21, second read: the first read is done (J2.1a). What remains is the blind coding of the 197 corrected relations by operation, with a random set of John's frames against the Synoptics as control.
-3. **Run by the first reader (J3); a second reader owed.** The marked corrections (J3), sealed: each correction, its object as worded, candidate holders named before the check.
-4. **Packet ready, sealed (`T1-BLIND-PACKET.md`; release rule in `SEAL-BLIND-READERS.md`); awaiting a reader.** The T1 blocker: a second reader's blind typing of the nineteen Thomas–John pairs and the thirty baseline speeches.
+2. **Done: holds at its line** (`readers/READERS-RESULTS.md`). Q21, second read: the first read is done (J2.1a). What remains is the blind coding of the 197 corrected relations by operation, with a random set of John's frames against the Synoptics as control.
+3. **Done by two readers (J3).** The objects agree; the replacement column does not replicate. The marked corrections (J3), sealed: each correction, its object as worded, candidate holders named before the check.
+4. **Done: T1 released** (`readers/READERS-RESULTS.md`). Owed: the four misprinted seat lines in `jt.json` (items 9, 17, 18, 20). The T1 blocker: a second reader's blind typing of the nineteen Thomas–John pairs and the thirty baseline speeches.
 5. **Done (J2.4), on the census.** John and Philo, read relationally:
    - the prologue against *De opificio*, *De confusione* 146 and *Quis heres*;
    - the Logos as image, firstborn, high priest, shepherd and bread;
@@ -616,7 +652,7 @@ The decisive loci are those where John represents the formulation it opposes as 
    - the vine, the light, the water.
 6. **Done (J2.5).** Revelation's side (1QM, the Sabbath Songs) stands in the sealed scrolls rows (`dss/rev/`, 22 of 26). John and the scrolls, read relationally: 1QS III–IV (two spirits, sons of light) against John 3:19–21, 8:12, 12:35–36 and 1 John; the TS3 partners above read as places.
 7. **Done on the census (J2.3).** The garden (Song 3) and the opened graves are not reached at this rule. John and the Septuagint beyond the quotations: Song of Songs (CFG 3); Ezekiel 34 and 37 against John 10 and 11; Exodus 16 against John 6; Zechariah 12:10 and 14:8 against John 19:37 and 7:38.
-8. **The Johannine Aperture: How to Write the Gospel of John from Revelation:** a generation procedure as for Matthew (#1812) and Galatians (#1823), with Revelation whole and Thomas as the two sources, and the Septuagint, Philo and the scrolls as layers. Built only after 1–7, so the generation has the full source map.
+8. **Drafted: `THE-JOHANNINE-APERTURE-v0.1-draft.md`.** Seventy-eight rows; 256 of 879 verses by derivation, 377 with the instrument; 3 Synoptic-required members. Owed: the ledger over the 623 underived verses. The original item: a generation procedure as for Matthew (#1812) and Galatians (#1823), with Revelation whole and Thomas as the two sources, and the Septuagint, Philo and the scrolls as layers. Built only after 1–7, so the generation has the full source map.
    - Its aim is possibility: how John could be written from Revelation and Thomas.
    - Every member is marked by what it needs: Revelation; Thomas; a layer; or a Synoptic formulation (as the objects of J3 do).
    - The count of Synoptic-needing members, and where they fall, is the evidence on order that the generation produces (J0.2).
