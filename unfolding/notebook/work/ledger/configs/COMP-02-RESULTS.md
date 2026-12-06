@@ -62,3 +62,8 @@ The most formal books besides Romans, John (0.58) and 1 Corinthians (0.45),, ove
 4.3 The partition shows in each shared field, and it takes one form throughout: image against proposition. That is the author's 18:34 ruling seen in the fields where it can be seen. Three fields cannot carry it statistically.
 
 4.4 The power problem is structural. WH list Galatians at 19 places in 12 chapters. Any index of Galatians' Septuagint that the hypothesis did not make will be about that small. The partition test at chapter grain has power for Revelation against the larger books (Romans 27 fields, Hebrews 25), not against Galatians. For Galatians the test has to be the record's own fields, read by an index that reads Revelation's figures in common words. That index is the instrument the ledger still lacks (DIRECTION-METHODS §10.4).
+
+
+## Rerun on the repaired seats, 6 December 2026
+
+COMP-02 rerun unchanged after the Swete and Philo seat repairs. The first run stays in git history (revelationfirst 2dbfab5). The verdicts are unchanged: WH z −1.06 → −0.79 (p 0.39 → 0.57); union z −1.25 → −0.93 (p 0.28 → 0.47).

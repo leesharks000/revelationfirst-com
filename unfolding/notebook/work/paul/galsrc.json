@@ -8,8 +8,8 @@
   },
   "Septuagint": {
    "windows": 29277,
-   "control_T95": 60.33,
-   "reached": 10
+   "control_T95": 53.4,
+   "reached": 14
   },
   "catholic letters": {
    "windows": 432,
@@ -18,7 +18,7 @@
   },
   "Philo": {
    "windows": 7901,
-   "control_T95": 84.09,
+   "control_T95": 77.35,
    "reached": 0
   },
   "Josephus": {
@@ -56,7 +56,7 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 35.19,
+    "score": 36.06,
     "place": "Μακκαβαίων_Βʹ 8:21",
     "shared": [
      "αδελφ",
@@ -81,14 +81,14 @@
     "reached": true
    },
    "Philo": {
-    "score": 45.87,
-    "place": "De_vita_contemplativa 79",
+    "score": 32.75,
+    "place": "De_somniis_lib_i_ii_ 187",
     "shared": [
+     "θεου",
      "κλησι",
-     "παντε",
-     "παυλο",
-     "στολο",
-     "χριστ"
+     "ρωπου",
+     "ρωπων",
+     "συν"
     ],
     "reached": false
    },
@@ -146,15 +146,13 @@
     "reached": true
    },
    "Septuagint": {
-    "score": 41.74,
-    "place": "Ἱερεμίας 39:11",
+    "score": 36.06,
+    "place": "Μακκαβαίων_Βʹ 8:21",
     "shared": [
      "αδελφ",
-     "ειρην",
-     "κυριο",
+     "γαλατ",
      "παντε",
-     "πατρο",
-     "χαρισ"
+     "συν"
     ],
     "reached": false
    },
@@ -176,14 +174,14 @@
     "reached": true
    },
    "Philo": {
-    "score": 45.87,
-    "place": "De_vita_contemplativa 79",
+    "score": 34.92,
+    "place": "De_ebrietate 61",
     "shared": [
+     "αδελφ",
+     "ειρην",
      "κλησι",
-     "παντε",
-     "παυλο",
-     "στολο",
-     "χριστ"
+     "πατρο",
+     "ρωπων"
     ],
     "reached": false
    },
@@ -243,20 +241,17 @@
     "reached": true
    },
    "Septuagint": {
-    "score": 63.85,
-    "place": "Ὠδαί 13:78",
+    "score": 39.32,
+    "place": "Δευτερονόμιον 9:11",
     "shared": [
-     "αιωνο",
-     "αμαρτ",
-     "ειρην",
-     "θελημ",
+     "εαυτο",
+     "εμοι",
      "θεου",
-     "ιησου",
+     "κλησι",
      "κυριο",
-     "πατρο",
-     "χριστ"
+     "παντε"
     ],
-    "reached": true
+    "reached": false
    },
    "catholic letters": {
     "score": 50.12,
@@ -274,16 +269,15 @@
     "reached": true
    },
    "Philo": {
-    "score": 44.39,
-    "place": "Legum_allegoriarum_libri_i_iii 80",
+    "score": 38.05,
+    "place": "De_Josepho 170",
     "shared": [
+     "αδελφ",
+     "αμαρτ",
      "εαυτο",
-     "ειρην",
-     "θεου",
-     "κλησι",
-     "κυριο",
+     "παντε",
      "πατρο",
-     "χαρισ"
+     "συν"
     ],
     "reached": false
    },
@@ -351,22 +345,17 @@
     "reached": true
    },
    "Septuagint": {
-    "score": 96.3,
-    "place": "Ὠδαί 13:78",
+    "score": 65.8,
+    "place": "Ψαλμοί 1:1",
     "shared": [
      "αιωνα",
-     "αιωνο",
+     "αιωνω",
      "αμαρτ",
      "αμην",
      "δοξα",
-     "ειρην",
      "θελημ",
-     "θεου",
-     "ιησου",
      "κυριο",
-     "πατρο",
-     "τουσ",
-     "χριστ"
+     "τουσ"
     ],
     "reached": true
    },
@@ -388,10 +377,9 @@
     "reached": true
    },
    "Philo": {
-    "score": 45.5,
-    "place": "Quis_rerum_divinarum_heres_sit 166",
+    "score": 37.36,
+    "place": "Quis_rerum_divinarum_heres_sit 165",
     "shared": [
-     "αιωνα",
      "αιωνο",
      "εστωτ",
      "θεου",
@@ -464,20 +452,16 @@
     "reached": true
    },
    "Septuagint": {
-    "score": 88.89,
-    "place": "Ὠδαί 13:78",
+    "score": 62.05,
+    "place": "Ψαλμοί 1:1",
     "shared": [
      "αιωνα",
-     "αιωνο",
+     "αιωνω",
      "αμαρτ",
      "αμην",
      "δοξα",
-     "ευαγγ",
      "θελημ",
-     "θεου",
-     "πατρο",
-     "τουσ",
-     "χριστ"
+     "τουσ"
     ],
     "reached": true
    },
@@ -498,14 +482,14 @@
     "reached": true
    },
    "Philo": {
-    "score": 42.06,
-    "place": "De_plantatione 57",
+    "score": 40.51,
+    "place": "De_ebrietate 85",
     "shared": [
-     "αιωνα",
-     "αιωνω",
+     "εστωτ",
      "θαυμα",
-     "θεου",
-     "οπωσ"
+     "πατρο",
+     "τιθεσ",
+     "τουσ"
     ],
     "reached": false
    },
@@ -571,14 +555,13 @@
     "reached": true
    },
    "Septuagint": {
-    "score": 54.66,
+    "score": 45.51,
     "place": "Μακκαβαίων_Δ΄ 18:23",
     "shared": [
      "αιωνα",
      "αιωνω",
      "αμην",
      "δοξα",
-     "ευαγγ",
      "τουσ"
     ],
     "reached": false
@@ -598,13 +581,13 @@
     "reached": true
    },
    "Philo": {
-    "score": 42.42,
-    "place": "De_vita_Mosis_lib_i_ii_ 16",
+    "score": 37.8,
+    "place": "De_specialibus_legibus_lib_i_iv_ 166",
     "shared": [
-     "αιωνα",
-     "αλλο",
-     "αμην",
+     "ετερο",
      "θαυμα",
+     "τιθεσ",
+     "τινεσ",
      "τουσ"
     ],
     "reached": false
@@ -660,7 +643,7 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 38.82,
+    "score": 39.62,
     "place": "Ἔσδρας_Βʹ 11:10",
     "shared": [
      "εστω",
@@ -683,14 +666,14 @@
     "reached": false
    },
    "Philo": {
-    "score": 43.44,
-    "place": "De_Abrahamo 175",
+    "score": 37.81,
+    "place": "De_aeternitate_mundi 47",
     "shared": [
+     "εστω",
      "ετερο",
-     "καλεσ",
+     "ουραν",
      "παρ",
-     "στρεψ",
-     "ταχεω"
+     "χαριτ"
     ],
     "reached": false
    },
@@ -747,7 +730,7 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 38.82,
+    "score": 39.62,
     "place": "Ἔσδρας_Βʹ 11:10",
     "shared": [
      "εστω",
@@ -769,15 +752,13 @@
     "reached": false
    },
    "Philo": {
-    "score": 39.37,
-    "place": "De_confusione_linguarum 173",
+    "score": 32.08,
+    "place": "De_somniis_lib_i_ii_ 3",
     "shared": [
      "αγγελ",
-     "λεγω",
+     "ελαβε",
      "ουραν",
-     "παλιν",
-     "παρ",
-     "τινεσ"
+     "στρεψ"
     ],
     "reached": false
    },
@@ -834,13 +815,12 @@
     "reached": true
    },
    "Septuagint": {
-    "score": 40.29,
-    "place": "Κριταί_(Cod._Alexandrinus) 13:19",
+    "score": 37.46,
+    "place": "Ἔσδρας_Βʹ 11:5",
     "shared": [
-     "αγγελ",
-     "ειρηκ",
-     "ελαβε",
-     "ετι",
+     "δουλο",
+     "εστω",
+     "ημην",
      "ουραν"
     ],
     "reached": false
@@ -857,15 +837,13 @@
     "reached": false
    },
    "Philo": {
-    "score": 43.54,
-    "place": "De_specialibus_legibus_lib_i_iv_ 38",
+    "score": 37.28,
+    "place": "De_Josepho 249",
     "shared": [
+     "αρτι",
+     "δουλο",
      "ετι",
-     "θεμα",
-     "θεον",
-     "παλιν",
-     "παρ",
-     "ρωπου"
+     "ευηγγ"
     ],
     "reached": false
    },
@@ -927,14 +905,14 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 42.45,
-    "place": "Ἔσδρας_Βʹ 12:16",
+    "score": 41.55,
+    "place": "Γένεσις 13:9",
     "shared": [
-     "δουλο",
+     "αδελφ",
      "εμου",
-     "ετι",
-     "ημην",
-     "παρ"
+     "εστω",
+     "θεον",
+     "ρωποι"
     ],
     "reached": false
    },
@@ -949,13 +927,13 @@
     "reached": false
    },
    "Philo": {
-    "score": 44.38,
-    "place": "De_specialibus_legibus_lib_i_iv_ 145",
+    "score": 43.97,
+    "place": "Legum_allegoriarum_libri_i_iii 52",
     "shared": [
-     "δουλο",
-     "εστω",
+     "ελαβε",
+     "εμου",
+     "θεον",
      "παλιν",
-     "παρ",
      "ρωπον",
      "ρωπου"
     ],
@@ -1019,11 +997,10 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 47.51,
+    "score": 40.43,
     "place": "The_Old_Testament_in_Greek 14:7",
     "shared": [
      "αδελφ",
-     "δουλο",
      "εμου",
      "ημην",
      "ιησου",
@@ -1043,15 +1020,14 @@
     "reached": false
    },
    "Philo": {
-    "score": 45.18,
-    "place": "Quod_omnis_probus_liber_sit 59",
+    "score": 40.11,
+    "place": "Quod_deus_sit_immutabilis 48",
     "shared": [
-     "αδελφ",
-     "αρεσκ",
-     "δουλο",
-     "ετι",
+     "ελαβο",
      "ουτε",
-     "ρωποι"
+     "ρωποι",
+     "ρωπον",
+     "ρωπου"
     ],
     "reached": false
    },
@@ -1108,7 +1084,7 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 51.71,
+    "score": 52.89,
     "place": "Ἔσδρας_Βʹ 15:14",
     "shared": [
      "αδελφ",
@@ -1134,14 +1110,13 @@
     "reached": false
    },
    "Philo": {
-    "score": 48.66,
+    "score": 42.87,
     "place": "Quod_deus_sit_immutabilis 48",
     "shared": [
      "αυτην",
      "ελαβο",
      "θεου",
      "ουτε",
-     "ποτε",
      "ρωπον",
      "ρωπου"
     ],
@@ -1208,7 +1183,7 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 45.0,
+    "score": 45.54,
     "place": "Μακκαβαίων_Βʹ 6:24",
     "shared": [
      "εμην",
@@ -1231,17 +1206,15 @@
     "reached": false
    },
    "Philo": {
-    "score": 65.34,
-    "place": "De_virtutibus 62",
+    "score": 51.68,
+    "place": "De_Josepho 167",
     "shared": [
-     "γενει",
-     "εδιδα",
-     "ελαβο",
-     "ζηλωτ",
-     "θεου",
-     "ουτε",
+     "εμην",
+     "ηλικι",
+     "πατρι",
      "πολλο",
-     "ποτε"
+     "ποτε",
+     "υπαρχ"
     ],
     "reached": false
    },
@@ -1305,7 +1278,7 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 45.0,
+    "score": 45.54,
     "place": "Μακκαβαίων_Βʹ 6:24",
     "shared": [
      "εμην",
@@ -1326,16 +1299,15 @@
     "reached": false
    },
    "Philo": {
-    "score": 52.21,
-    "place": "Quod_omnis_probus_liber_sit 75",
+    "score": 51.68,
+    "place": "De_Josepho 167",
     "shared": [
-     "αυτην",
-     "βολην",
-     "γενει",
      "εμην",
-     "θεου",
-     "ιουδα",
-     "καθ"
+     "ηλικι",
+     "πατρι",
+     "πολλο",
+     "ποτε",
+     "υπαρχ"
     ],
     "reached": false
    },
@@ -1398,7 +1370,7 @@
     "reached": true
    },
    "Septuagint": {
-    "score": 43.09,
+    "score": 43.98,
     "place": "Τωβίτ 4:3",
     "shared": [
      "εμοι",
@@ -1420,7 +1392,7 @@
     "reached": false
    },
    "Philo": {
-    "score": 52.1,
+    "score": 53.19,
     "place": "De_specialibus_legibus_lib_i_iv_ 179",
     "shared": [
      "αιματ",
@@ -1492,13 +1464,12 @@
     "reached": true
    },
    "Septuagint": {
-    "score": 45.57,
-    "place": "Ἰώβ 42:17c",
+    "score": 42.45,
+    "place": "Ἰώβ 42:17b",
     "shared": [
      "αραβι",
      "μητρο",
      "παλιν",
-     "τουσ",
      "υιον"
     ],
     "reached": false
@@ -1514,13 +1485,12 @@
     "reached": false
    },
    "Philo": {
-    "score": 50.48,
+    "score": 44.55,
     "place": "De_specialibus_legibus_lib_i_iv_ 268",
     "shared": [
      "αιματ",
      "ιεροσ",
      "κοιλι",
-     "οτε",
      "παλιν",
      "προ",
      "τουσ"
@@ -1589,11 +1559,10 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 46.1,
-    "place": "Βασιλειῶν_Βʹ 5:7",
+    "score": 39.42,
+    "place": "Βασιλειῶν_Βʹ 20:26",
     "shared": [
-     "απηλθ",
-     "εμου",
+     "αιματ",
      "ετη",
      "ημερα",
      "τουσ",
@@ -1612,15 +1581,15 @@
     "reached": false
    },
    "Philo": {
-    "score": 48.21,
-    "place": "De_aeternitate_mundi 18",
+    "score": 44.43,
+    "place": "De_specialibus_legibus_lib_i_iv_ 268",
     "shared": [
-     "εμου",
-     "επειτ",
-     "ημερα",
-     "ιστορ",
+     "αιματ",
+     "ιεροσ",
      "παλιν",
-     "προ"
+     "προ",
+     "τουσ",
+     "τρια"
     ],
     "reached": false
    },
@@ -1686,17 +1655,15 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 56.93,
-    "place": "Βασιλειῶν_Γʹ 13:33",
+    "score": 40.29,
+    "place": "Ἔσδρας_Βʹ 15:14",
     "shared": [
      "αδελφ",
-     "ειδον",
-     "ετερο",
+     "εμου",
+     "ετη",
      "ημερα",
      "κυριο",
-     "προ",
-     "στολο",
-     "τουσ"
+     "προ"
     ],
     "reached": false
    },
@@ -1712,13 +1679,13 @@
     "reached": false
    },
    "Philo": {
-    "score": 50.03,
-    "place": "De_aeternitate_mundi 20",
+    "score": 45.09,
+    "place": "De_Posteritate_Caini 89",
     "shared": [
-     "επειτ",
+     "εμου",
      "ετερο",
-     "ημερα",
-     "ιστορ",
+     "ιακωβ",
+     "κυριο",
      "παλιν",
      "προ",
      "τουσ"
@@ -1784,14 +1751,14 @@
     "reached": true
    },
    "Septuagint": {
-    "score": 37.81,
-    "place": "Δανιήλ_(Theodotionis_versio) 1:6",
+    "score": 34.0,
+    "place": "Τωβίτ 14:3",
     "shared": [
+     "αδελφ",
      "ετη",
-     "ημερα",
      "θεου",
-     "τρια",
-     "ωπιον"
+     "ιεροσ",
+     "κυριο"
     ],
     "reached": false
    },
@@ -1806,15 +1773,13 @@
     "reached": false
    },
    "Philo": {
-    "score": 52.58,
-    "place": "De_sacrificiis_Abelis_et_Caini 75",
+    "score": 44.24,
+    "place": "De_sacrificiis_Abelis_et_Caini 77",
     "shared": [
-     "γραφω",
      "επειτ",
-     "ετερο",
      "θεου",
      "ιεροσ",
-     "κυριο",
+     "ιστορ",
      "ψευδο"
     ],
     "reached": false
@@ -1873,14 +1838,13 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 37.62,
-    "place": "Κριταί_(Cod._Alexandrinus) 20:35",
+    "score": 36.24,
+    "place": "Κριταί_(Cod._Alexandrinus) 18:7",
     "shared": [
      "αδελφ",
-     "ειδον",
      "ηλθον",
-     "θεου",
      "κυριο",
+     "συρια",
      "ωπιον"
     ],
     "reached": false
@@ -1896,15 +1860,12 @@
     "reached": false
    },
    "Philo": {
-    "score": 44.51,
-    "place": "De_sacrificiis_Abelis_et_Caini 75",
+    "score": 38.2,
+    "place": "Legatio_Ad_Gaium 282",
     "shared": [
-     "γραφω",
-     "επειτ",
-     "ετερο",
-     "θεου",
-     "κυριο",
-     "ψευδο"
+     "κιλικ",
+     "κλιμα",
+     "συρια"
     ],
     "reached": false
    },
@@ -1960,13 +1921,13 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 45.09,
-    "place": "Ἐσθήρ 10:10",
+    "score": 44.31,
+    "place": "Βασιλειῶν_Δʹ 5:2",
     "shared": [
-     "γραφω",
      "ηλθον",
-     "ημην",
      "θεου",
+     "συρια",
+     "σωπω",
      "ωπιον"
     ],
     "reached": false
@@ -1982,7 +1943,7 @@
     "reached": false
    },
    "Philo": {
-    "score": 43.68,
+    "score": 44.82,
     "place": "Legatio_Ad_Gaium 282",
     "shared": [
      "ιουδα",
@@ -2043,12 +2004,11 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 37.96,
-    "place": "Ἰουδίθ 1:12",
+    "score": 34.31,
+    "place": "Μακκαβαίων_Δ΄ 4:1",
     "shared": [
-     "ηλθον",
-     "ιουδα",
      "κιλικ",
+     "ποτε",
      "συρια"
     ],
     "reached": false
@@ -2064,7 +2024,7 @@
     "reached": false
    },
    "Philo": {
-    "score": 49.42,
+    "score": 50.72,
     "place": "Legatio_Ad_Gaium 282",
     "shared": [
      "ιουδα",
@@ -2126,7 +2086,7 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 36.33,
+    "score": 36.99,
     "place": "Μακκαβαίων_Γʹ 5:32",
     "shared": [
      "εμοι",
@@ -2148,14 +2108,14 @@
     "reached": false
    },
    "Philo": {
-    "score": 37.02,
-    "place": "De_vita_Mosis_lib_i_ii_ 204",
+    "score": 34.46,
+    "place": "De_vita_Mosis_lib_i_ii_ 35",
     "shared": [
-     "ακουο",
+     "εμοι",
      "θεον",
-     "κλησι",
-     "νυν",
-     "ποτε"
+     "ιουδα",
+     "μονον",
+     "πιστι"
     ],
     "reached": false
    },
@@ -2211,11 +2171,11 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 34.03,
-    "place": "Ψαλμοὶ_Σαλομῶντος 13:3",
+    "score": 32.51,
+    "place": "Μακκαβαίων_Γʹ 3:23",
     "shared": [
-     "δεκατ",
-     "παραλ",
+     "επειτ",
+     "μονον",
      "ποτε"
     ],
     "reached": false
@@ -2231,7 +2191,7 @@
     "reached": false
    },
    "Philo": {
-    "score": 40.63,
+    "score": 41.78,
     "place": "De_specialibus_legibus_lib_i_iv_ 3",
     "shared": [
      "επειτ",
@@ -2294,7 +2254,7 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 38.23,
+    "score": 38.94,
     "place": "Μακκαβαίων_Γʹ 5:7",
     "shared": [
      "δοκου",
@@ -2311,7 +2271,7 @@
     "reached": false
    },
    "Philo": {
-    "score": 41.08,
+    "score": 42.06,
     "place": "Legum_allegoriarum_libri_i_iii 236",
     "shared": [
      "δοκου",
@@ -2374,7 +2334,7 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 36.79,
+    "score": 37.53,
     "place": "Βασιλειῶν_Βʹ 18:23",
     "shared": [
      "εδραμ",
@@ -2390,7 +2350,7 @@
     "reached": false
    },
    "Philo": {
-    "score": 42.31,
+    "score": 43.28,
     "place": "De_praemiis_et_poenis_et_De_exsecratio 45",
     "shared": [
      "αλλ",
@@ -2457,13 +2417,13 @@
     "reached": true
    },
    "Septuagint": {
-    "score": 43.32,
-    "place": "Ἱερεμίας 28:42",
+    "score": 41.55,
+    "place": "Βασιλειῶν_Βʹ 18:23",
     "shared": [
-     "ανεβη",
-     "εθνεσ",
-     "εισακ",
-     "πωσ"
+     "εδραμ",
+     "ευαγγ",
+     "τουσ",
+     "τρεχω"
     ],
     "reached": false
    },
@@ -2479,15 +2439,14 @@
     "reached": false
    },
    "Philo": {
-    "score": 48.94,
-    "place": "De_Josepho 234",
+    "score": 41.39,
+    "place": "Legum_allegoriarum_libri_i_iii 199",
     "shared": [
-     "ανεθε",
-     "δοκου",
-     "δουλω",
-     "κατ",
+     "αλλ",
+     "ελευθ",
+     "εμοι",
      "πωσ",
-     "τουσ"
+     "τρεχω"
     ],
     "reached": false
    },
@@ -2554,13 +2513,12 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 37.92,
-    "place": "Ἱερεμίας 23:6",
+    "score": 35.81,
+    "place": "Ψαλμοὶ_Σαλομῶντος 10:4",
     "shared": [
-     "εμοι",
-     "εχομε",
-     "οισ",
-     "συν",
+     "αληθε",
+     "δουλω",
+     "σκοπη",
      "τουσ"
     ],
     "reached": false
@@ -2577,15 +2535,14 @@
     "reached": false
    },
    "Philo": {
-    "score": 48.88,
-    "place": "De_vita_Mosis_lib_i_ii_ 140",
+    "score": 38.1,
+    "place": "De_Josepho 65",
     "shared": [
-     "αλλ",
-     "δουλω",
+     "αληθε",
      "ελευθ",
-     "ηναγκ",
-     "τουσ",
-     "ωραν"
+     "εμοι",
+     "εχομε",
+     "οισ"
     ],
     "reached": false
    },
@@ -2649,15 +2606,13 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 42.03,
-    "place": "Ὠδαί 13:78",
+    "score": 39.06,
+    "place": "Δανιήλ_(Theodotionis_versio) 9:9",
     "shared": [
-     "ευαγγ",
-     "θεοσ",
-     "ιησου",
+     "δουλω",
      "οισ",
-     "τουσ",
-     "χριστ"
+     "οιτιν",
+     "ωπον"
     ],
     "reached": false
    },
@@ -2673,18 +2628,15 @@
     "reached": false
    },
    "Philo": {
-    "score": 70.07,
-    "place": "De_vita_Mosis_lib_i_ii_ 140",
+    "score": 50.17,
+    "place": "De_vita_Mosis_lib_i_ii_ 141",
     "shared": [
      "δουλω",
      "ελευθ",
-     "θεοσ",
      "λαμβα",
      "οποιο",
-     "ουδεν",
      "τουσ",
-     "φερει",
-     "ωραν"
+     "φερει"
     ],
     "reached": false
    },
@@ -2749,11 +2701,10 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 48.63,
+    "score": 40.11,
     "place": "Μακκαβαίων_Γʹ 3:20",
     "shared": [
      "καθωσ",
-     "λαμβα",
      "ουδεν",
      "πεπισ",
      "φερει"
@@ -2771,16 +2722,15 @@
     "reached": false
    },
    "Philo": {
-    "score": 53.21,
-    "place": "De_mutatione_nominum 182",
+    "score": 48.19,
+    "place": "De_sacrificiis_Abelis_et_Caini 36",
     "shared": [
+     "δοκου",
+     "εμοι",
      "θεοσ",
-     "ουδεν",
-     "πεπισ",
-     "ποτε",
-     "ρωπου",
-     "φερει",
-     "ωραν"
+     "λαμβα",
+     "οποιο",
+     "ουδεν"
     ],
     "reached": false
    },
@@ -2832,11 +2782,10 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 48.63,
+    "score": 40.11,
     "place": "Μακκαβαίων_Γʹ 3:20",
     "shared": [
      "καθωσ",
-     "λαμβα",
      "ουδεν",
      "πεπισ",
      "φερει"
@@ -2854,7 +2803,7 @@
     "reached": false
    },
    "Philo": {
-    "score": 47.18,
+    "score": 48.19,
     "place": "De_sacrificiis_Abelis_et_Caini 36",
     "shared": [
      "δοκου",
@@ -2908,7 +2857,7 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 37.37,
+    "score": 37.89,
     "place": "Μακκαβαίων_Γʹ 3:21",
     "shared": [
      "καθωσ",
@@ -2924,7 +2873,7 @@
     "reached": false
    },
    "Philo": {
-    "score": 50.58,
+    "score": 51.58,
     "place": "Legatio_Ad_Gaium 238",
     "shared": [
      "δοθει",
@@ -2983,14 +2932,12 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 43.21,
-    "place": "Κριταί_(Cod._Alexandrinus) 17:1",
+    "score": 34.71,
+    "place": "Ἐπιστολὴ_Ἰερεμίου ?:27",
     "shared": [
      "αυτο",
-     "δεξια",
-     "εμοι",
-     "ποιησ",
-     "στυλο"
+     "γνοντ",
+     "πτωχω"
     ],
     "reached": false
    },
@@ -3001,14 +2948,14 @@
     "reached": false
    },
    "Philo": {
-    "score": 42.72,
-    "place": "Legatio_Ad_Gaium 256",
+    "score": 41.83,
+    "place": "De_confusione_linguarum 47",
     "shared": [
      "αυτο",
-     "εδωκα",
      "εθνη",
-     "μονον",
-     "πετρω"
+     "εσπου",
+     "κοινω",
+     "μονον"
     ],
     "reached": false
    },
@@ -3065,14 +3012,13 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 45.63,
-    "place": "Βασιλειῶν_Γʹ 13:33",
+    "score": 41.42,
+    "place": "Μακκαβαίων_Αʹ 5:1",
     "shared": [
      "αυτο",
-     "εδωκα",
-     "ηλθεν",
-     "ποιησ",
-     "χαριν",
+     "εθνη",
+     "ιακωβ",
+     "οτε",
      "ωπον"
     ],
     "reached": false
@@ -3088,7 +3034,7 @@
     "reached": false
    },
    "Philo": {
-    "score": 45.04,
+    "score": 45.77,
     "place": "De_plantatione 128",
     "shared": [
      "δοθει",
@@ -3155,15 +3101,15 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 49.01,
-    "place": "Ἐσθήρ 4:3",
+    "score": 45.03,
+    "place": "Γένεσις 19:9",
     "shared": [
      "εαυτο",
-     "εθνων",
-     "ελθει",
-     "ηλθεν",
+     "εγνωσ",
      "ηλθον",
-     "υπεστ"
+     "μονον",
+     "ποιησ",
+     "τουσ"
     ],
     "reached": false
    },
@@ -3178,13 +3124,12 @@
     "reached": false
    },
    "Philo": {
-    "score": 61.7,
+    "score": 55.18,
     "place": "Quis_rerum_divinarum_heres_sit 251",
     "shared": [
      "αυτο",
      "ελθει",
      "εσπου",
-     "ηλθεν",
      "ιακωβ",
      "προ",
      "τουσ",
@@ -3252,16 +3197,15 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 54.58,
-    "place": "Ἐσθήρ 4:3",
+    "score": 44.94,
+    "place": "Μιχαίας 2:12",
     "shared": [
-     "εαυτο",
-     "εθνων",
-     "ελθει",
      "ηλθεν",
      "ηλθον",
-     "ιουδα",
-     "υπεστ"
+     "ιακωβ",
+     "λοιπο",
+     "προ",
+     "τουσ"
     ],
     "reached": false
    },
@@ -3277,16 +3221,15 @@
     "reached": false
    },
    "Philo": {
-    "score": 49.53,
-    "place": "De_specialibus_legibus_lib_i_iv_ 103",
+    "score": 46.65,
+    "place": "De_somniis_lib_i_ii_ 24",
     "shared": [
      "εαυτο",
-     "εγνωσ",
-     "ελθει",
+     "κρισε",
+     "λοιπο",
      "οτε",
-     "τινασ",
-     "τουσ",
-     "ωστε"
+     "τομησ",
+     "τουσ"
     ],
     "reached": false
    },
@@ -3352,7 +3295,7 @@
     "reached": true
    },
    "Septuagint": {
-    "score": 54.0,
+    "score": 55.49,
     "place": "Ἀγγαῖος 2:2",
     "shared": [
      "ειπον",
@@ -3363,7 +3306,7 @@
      "τουσ",
      "υπαρχ"
     ],
-    "reached": false
+    "reached": true
    },
    "catholic letters": {
     "score": 28.76,
@@ -3377,18 +3320,16 @@
     "reached": false
    },
    "Philo": {
-    "score": 60.3,
-    "place": "De_Posteritate_Caini 90",
+    "score": 56.21,
+    "place": "Quod_omnis_probus_liber_sit 26",
     "shared": [
+     "αληθε",
      "αλλ",
-     "εαυτο",
-     "εθνη",
-     "εθνων",
-     "ιακωβ",
-     "οτε",
-     "προ",
-     "τουσ",
-     "ωστε"
+     "γκαζε",
+     "ειδον",
+     "προσθ",
+     "τινασ",
+     "τουσ"
     ],
     "reached": false
    },
@@ -3456,7 +3397,7 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 50.09,
+    "score": 51.47,
     "place": "Ἀγγαῖος 2:2",
     "shared": [
      "ειπον",
@@ -3479,7 +3420,7 @@
     "reached": false
    },
    "Philo": {
-    "score": 51.61,
+    "score": 52.89,
     "place": "De_mutatione_nominum 242",
     "shared": [
      "αλλ",
@@ -3552,15 +3493,15 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 47.64,
-    "place": "Ἰεζεκιήλ 36:21",
+    "score": 48.2,
+    "place": "Ἀγγαῖος 2:2",
     "shared": [
-     "αλλ",
-     "αμαρτ",
-     "εθνη",
-     "εθνων",
      "ειπον",
-     "προσθ"
+     "ιησου",
+     "ιουδα",
+     "προσθ",
+     "πωσ",
+     "υπαρχ"
     ],
     "reached": false
    },
@@ -3577,16 +3518,15 @@
     "reached": true
    },
    "Philo": {
-    "score": 59.28,
-    "place": "De_praemiis_et_poenis_et_De_exsecratio 36",
+    "score": 52.31,
+    "place": "De_opificio_mundi 129",
     "shared": [
-     "αληθε",
      "αλλ",
      "ειδοτ",
+     "εργων",
+     "νομου",
+     "οτε",
      "παντω",
-     "πασα",
-     "προσθ",
-     "πωσ",
      "φυσει"
     ],
     "reached": false
@@ -3655,7 +3595,7 @@
     "reached": true
    },
    "Septuagint": {
-    "score": 44.53,
+    "score": 45.23,
     "place": "Ἐκκλησιαστικός 44:18",
     "shared": [
      "δικαι",
@@ -3679,15 +3619,14 @@
     "reached": true
    },
    "Philo": {
-    "score": 47.41,
+    "score": 41.5,
     "place": "In_Flaccum 140",
     "shared": [
      "αυτοι",
      "ειδοτ",
      "εργων",
      "πασα",
-     "πιστε",
-     "ρωποσ"
+     "πιστε"
     ],
     "reached": false
    },
@@ -3750,14 +3689,13 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 39.54,
-    "place": "Ἠσαΐας 50:1",
+    "score": 37.77,
+    "place": "Δανιήλ_(Theodotionis_versio) 6:23",
     "shared": [
-     "αμαρτ",
-     "δικαι",
+     "αυτοι",
+     "ευρεθ",
      "πασα",
-     "ρωποσ",
-     "σαρξ"
+     "στευσ"
     ],
     "reached": false
    },
@@ -3774,15 +3712,15 @@
     "reached": true
    },
    "Philo": {
-    "score": 47.41,
-    "place": "In_Flaccum 140",
+    "score": 48.03,
+    "place": "Legum_allegoriarum_libri_i_iii 227",
     "shared": [
-     "αυτοι",
-     "ειδοτ",
-     "εργων",
-     "πασα",
+     "δικαι",
+     "ευρεθ",
+     "οικοδ",
+     "παλιν",
      "πιστε",
-     "ρωποσ"
+     "στευσ"
     ],
     "reached": false
    },
@@ -3845,14 +3783,13 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 41.55,
-    "place": "Μακκαβαίων_Αʹ 2:63",
+    "score": 34.58,
+    "place": "Ἠσαΐας 65:2",
     "shared": [
      "αμαρτ",
-     "δικαι",
+     "αυτοι",
      "ευρεθ",
-     "νομου",
-     "νομω"
+     "ζητου"
     ],
     "reached": false
    },
@@ -3869,7 +3806,7 @@
     "reached": false
    },
    "Philo": {
-    "score": 46.82,
+    "score": 47.89,
     "place": "Legum_allegoriarum_libri_i_iii 227",
     "shared": [
      "απεθα",
@@ -3940,15 +3877,14 @@
     "reached": true
    },
    "Septuagint": {
-    "score": 46.83,
-    "place": "Ἔσδρας_Βʹ 19:2",
+    "score": 40.12,
+    "place": "Μακκαβαίων_Βʹ 7:23",
     "shared": [
      "εαυτο",
-     "θεου",
-     "θεω",
      "νομου",
-     "νομω",
-     "υιου"
+     "νυν",
+     "παλιν",
+     "πιστε"
     ],
     "reached": false
    },
@@ -3966,7 +3902,7 @@
     "reached": false
    },
    "Philo": {
-    "score": 48.04,
+    "score": 49.27,
     "place": "Legum_allegoriarum_libri_i_iii 203",
     "shared": [
      "αγαπη",
@@ -4038,15 +3974,14 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 46.83,
-    "place": "Ἔσδρας_Βʹ 19:2",
+    "score": 38.96,
+    "place": "Μακκαβαίων_Αʹ 12:46",
     "shared": [
      "εαυτο",
-     "θεου",
-     "θεω",
-     "νομου",
-     "νομω",
-     "υιου"
+     "εμου",
+     "νυν",
+     "πιστε",
+     "χαριν"
     ],
     "reached": false
    },
@@ -4064,7 +3999,7 @@
     "reached": true
    },
    "Philo": {
-    "score": 48.04,
+    "score": 49.27,
     "place": "Legum_allegoriarum_libri_i_iii 203",
     "shared": [
      "αγαπη",
@@ -4137,14 +4072,13 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 43.54,
-    "place": "Βασιλειῶν_Γʹ 13:33",
+    "score": 40.33,
+    "place": "Μακκαβαίων_Αʹ 11:34",
     "shared": [
-     "εαυτο",
-     "θεου",
+     "δικαι",
+     "κατ",
+     "νομου",
      "νυν",
-     "οφθαλ",
-     "υιου",
      "χαριν"
     ],
     "reached": false
@@ -4163,7 +4097,7 @@
     "reached": true
    },
    "Philo": {
-    "score": 52.23,
+    "score": 53.5,
     "place": "De_mutatione_nominum 40",
     "shared": [
      "δικαι",
@@ -4237,15 +4171,13 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 40.29,
-    "place": "Ὠδαί 13:78",
+    "score": 40.2,
+    "place": "Ἐκκλησιαστικός 42:1",
     "shared": [
+     "ακοησ",
      "δικαι",
-     "θεου",
-     "ιησου",
-     "οισ",
-     "πνευμ",
-     "χριστ"
+     "νομου",
+     "χαριν"
     ],
     "reached": false
    },
@@ -4262,15 +4194,14 @@
     "reached": false
    },
    "Philo": {
-    "score": 52.38,
-    "place": "De_specialibus_legibus_lib_i_iv_ 97",
+    "score": 45.46,
+    "place": "De_Josepho 46",
     "shared": [
-     "δικαι",
+     "αρα",
      "δωρεα",
-     "ελαβε",
-     "εργων",
      "μονον",
      "οισ",
+     "οφθαλ",
      "χαριν"
     ],
     "reached": false
@@ -4332,7 +4263,7 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 39.98,
+    "score": 40.66,
     "place": "Μακκαβαίων_Βʹ 7:23",
     "shared": [
      "μονον",
@@ -4357,7 +4288,7 @@
     "reached": true
    },
    "Philo": {
-    "score": 48.22,
+    "score": 42.79,
     "place": "De_aeternitate_mundi 57",
     "shared": [
      "ελαβε",
@@ -4365,7 +4296,6 @@
      "νυν",
      "οισ",
      "οφθαλ",
-     "πιστε",
      "τελει"
     ],
     "reached": false
@@ -4418,7 +4348,7 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 39.98,
+    "score": 40.66,
     "place": "Μακκαβαίων_Βʹ 7:23",
     "shared": [
      "μονον",
@@ -4441,13 +4371,13 @@
     "reached": false
    },
    "Philo": {
-    "score": 42.45,
-    "place": "Quis_rerum_divinarum_heres_sit 19",
+    "score": 41.46,
+    "place": "Quis_rerum_divinarum_heres_sit 18",
     "shared": [
-     "εργων",
      "μαθει",
      "μονον",
      "πιστε",
+     "τελει",
      "τοσαυ"
     ],
     "reached": false
@@ -4495,12 +4425,13 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 31.51,
-    "place": "Ἐσθήρ 4:22a",
+    "score": 30.84,
+    "place": "Μακκαβαίων_Βʹ 7:23",
     "shared": [
-     "αρξαμ",
+     "νομου",
      "νυν",
-     "σαρκι"
+     "πιστε",
+     "πνευμ"
     ],
     "reached": false
    },
@@ -4516,7 +4447,7 @@
     "reached": false
    },
    "Philo": {
-    "score": 39.71,
+    "score": 40.56,
     "place": "De_vita_Mosis_lib_i_ii_ 14",
     "shared": [
      "δυναμ",
@@ -4570,7 +4501,7 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 35.6,
+    "score": 36.28,
     "place": "Γένεσις 15:5",
     "shared": [
      "δικαι",
@@ -4595,7 +4526,7 @@
     "reached": true
    },
    "Philo": {
-    "score": 48.97,
+    "score": 49.83,
     "place": "De_mutatione_nominum 176",
     "shared": [
      "αβραα",
@@ -4655,14 +4586,13 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 40.27,
-    "place": "Βασιλειῶν_Γʹ 10:8",
+    "score": 36.28,
+    "place": "Γένεσις 15:5",
     "shared": [
      "δικαι",
-     "καθωσ",
-     "ουτοι",
-     "στευσ",
-     "υιοι"
+     "ελογι",
+     "θεω",
+     "στευσ"
     ],
     "reached": false
    },
@@ -4681,7 +4611,7 @@
     "reached": true
    },
    "Philo": {
-    "score": 53.77,
+    "score": 54.85,
     "place": "Legum_allegoriarum_libri_i_iii 227",
     "shared": [
      "αβραα",
@@ -4751,16 +4681,16 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 53.4,
-    "place": "Βασιλειῶν_Γʹ 10:8",
+    "score": 48.35,
+    "place": "Τωβίτ 14:6",
     "shared": [
      "δικαι",
+     "εθνη",
      "ευλογ",
      "θεοσ",
+     "θεω",
      "καθωσ",
-     "ουτοι",
-     "στευσ",
-     "υιοι"
+     "παντα"
     ],
     "reached": false
    },
@@ -4779,7 +4709,7 @@
     "reached": true
    },
    "Philo": {
-    "score": 58.02,
+    "score": 59.25,
     "place": "Legum_allegoriarum_libri_i_iii 227",
     "shared": [
      "αβραα",
@@ -4847,15 +4777,15 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 42.9,
-    "place": "Βασιλειῶν_Γʹ 10:8",
+    "score": 42.37,
+    "place": "Τωβίτ 13:5",
     "shared": [
+     "γινωσ",
      "δικαι",
+     "εθνη",
      "ευλογ",
      "θεοσ",
-     "ουτοι",
-     "συν",
-     "υιοι"
+     "παντα"
     ],
     "reached": false
    },
@@ -4871,7 +4801,7 @@
     "reached": false
    },
    "Philo": {
-    "score": 42.28,
+    "score": 43.41,
     "place": "De_somniis_lib_i_ii_ 2",
     "shared": [
      "αβραα",
@@ -4943,7 +4873,7 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 70.95,
+    "score": 72.6,
     "place": "Δευτερονόμιον 28:1",
     "shared": [
      "ευλογ",
@@ -4971,16 +4901,15 @@
     "reached": true
    },
    "Philo": {
-    "score": 51.94,
-    "place": "Legum_allegoriarum_libri_i_iii 20",
+    "score": 51.13,
+    "place": "De_sobrietate 50",
     "shared": [
-     "βιβλι",
-     "γραφη",
-     "εργων",
+     "αραν",
      "ευλογ",
      "θεοσ",
+     "καταρ",
      "παντα",
-     "ποιησ"
+     "ωστε"
     ],
     "reached": false
    },
@@ -5042,17 +4971,16 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 66.09,
-    "place": "Ἔσδρας_Βʹ 18:13",
+    "score": 62.12,
+    "place": "Δευτερονόμιον 28:1",
     "shared": [
-     "βιβλι",
-     "γεγρα",
      "ευλογ",
+     "καταρ",
+     "μενει",
      "νομου",
-     "νομω",
      "πασ",
-     "ποιησ",
-     "συν"
+     "πασιν",
+     "ποιησ"
     ],
     "reached": true
    },
@@ -5069,7 +4997,7 @@
     "reached": true
    },
    "Philo": {
-    "score": 50.26,
+    "score": 51.46,
     "place": "De_sobrietate 50",
     "shared": [
      "αραν",
@@ -5136,7 +5064,7 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 52.85,
+    "score": 54.12,
     "place": "Δευτερονόμιον 27:25",
     "shared": [
      "καταρ",
@@ -5146,7 +5074,7 @@
      "πασιν",
      "ποιησ"
     ],
-    "reached": false
+    "reached": true
    },
    "catholic letters": {
     "score": 25.95,
@@ -5160,16 +5088,15 @@
     "reached": false
    },
    "Philo": {
-    "score": 48.91,
-    "place": "De_virtutibus 33",
+    "score": 46.34,
+    "place": "De_decalogo 48",
     "shared": [
      "αλλ",
-     "δικαι",
+     "γεγρα",
      "νομοσ",
      "νομου",
-     "ουδει",
-     "πασ",
-     "πασιν"
+     "οσοι",
+     "πασ"
     ],
     "reached": false
    },
@@ -5231,12 +5158,11 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 54.9,
+    "score": 48.56,
     "place": "The_Old_Testament_in_Greek 9:6",
     "shared": [
      "αρασ",
      "γεγρα",
-     "θεω",
      "νομου",
      "νομω",
      "πασ"
@@ -5254,15 +5180,14 @@
     "reached": false
    },
    "Philo": {
-    "score": 49.37,
+    "score": 43.46,
     "place": "Legum_allegoriarum_libri_i_iii 246",
     "shared": [
      "αλλ",
      "δικαι",
      "καταρ",
      "νομοσ",
-     "ξυλου",
-     "πιστε"
+     "ξυλου"
     ],
     "reached": false
    },
@@ -5324,15 +5249,15 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 54.81,
-    "place": "Ἠσαΐας 65:23",
+    "score": 52.19,
+    "place": "The_Old_Testament_in_Greek 9:6",
     "shared": [
-     "αλλ",
-     "γενητ",
+     "αρασ",
+     "γεγρα",
      "ευλογ",
-     "καταρ",
-     "ξυλου",
-     "ποιησ"
+     "ιησου",
+     "νομου",
+     "πασ"
     ],
     "reached": false
    },
@@ -5347,7 +5272,7 @@
     "reached": false
    },
    "Philo": {
-    "score": 44.94,
+    "score": 45.55,
     "place": "Legum_allegoriarum_libri_i_iii 245",
     "shared": [
      "αβραα",
@@ -5417,7 +5342,7 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 51.15,
+    "score": 52.19,
     "place": "The_Old_Testament_in_Greek 9:6",
     "shared": [
      "αρασ",
@@ -5442,18 +5367,15 @@
     "reached": true
    },
    "Philo": {
-    "score": 64.33,
-    "place": "De_virtutibus 58",
+    "score": 45.92,
+    "place": "De_virtutibus 65",
     "shared": [
      "αδελφ",
-     "αρασ",
      "γενητ",
-     "γενομ",
+     "επαγγ",
+     "ιησου",
      "ουδει",
-     "πιστε",
-     "πνευμ",
-     "ρωπον",
-     "ρωπου"
+     "πιστε"
     ],
     "reached": false
    },
@@ -5518,7 +5440,7 @@
     "reached": true
    },
    "Septuagint": {
-    "score": 52.98,
+    "score": 53.95,
     "place": "Γένεσις 17:6",
     "shared": [
      "αβραα",
@@ -5528,7 +5450,7 @@
      "πολλω",
      "σπερμ"
     ],
-    "reached": false
+    "reached": true
    },
    "catholic letters": {
     "score": 29.59,
@@ -5542,17 +5464,15 @@
     "reached": false
    },
    "Philo": {
-    "score": 55.56,
-    "place": "De_virtutibus 65",
+    "score": 46.29,
+    "place": "De_mutatione_nominum 201",
     "shared": [
-     "αδελφ",
      "αλλ",
      "γενητ",
+     "ενοσ",
      "επαγγ",
-     "ιησου",
-     "ουδει",
-     "πιστε",
-     "ρωπου"
+     "ευλογ",
+     "λεγω"
     ],
     "reached": false
    },
@@ -5617,7 +5537,7 @@
     "reached": true
    },
    "Septuagint": {
-    "score": 44.59,
+    "score": 45.41,
     "place": "Γένεσις 17:6",
     "shared": [
      "αβραα",
@@ -5641,7 +5561,7 @@
     "reached": false
    },
    "Philo": {
-    "score": 58.94,
+    "score": 60.2,
     "place": "De_opificio_mundi 104",
     "shared": [
      "ενοσ",
@@ -5716,7 +5636,7 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 49.85,
+    "score": 50.79,
     "place": "Γένεσις 17:6",
     "shared": [
      "αβραα",
@@ -5740,15 +5660,16 @@
     "reached": false
    },
    "Philo": {
-    "score": 49.07,
-    "place": "Legatio_Ad_Gaium 142",
+    "score": 49.7,
+    "place": "De_sacrificiis_Abelis_et_Caini 58",
     "shared": [
+     "αβραα",
      "αλλ",
-     "γεγον",
-     "ετη",
+     "θεοσ",
+     "θεου",
+     "θηκην",
      "κληρο",
-     "σπερμ",
-     "τριακ"
+     "ουκετ"
     ],
     "reached": false
    },
@@ -5810,15 +5731,13 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 46.57,
-    "place": "Γένεσις 6:14",
+    "score": 43.54,
+    "place": "Ἐσθήρ 4:7",
     "shared": [
-     "αγγελ",
-     "ετη",
-     "θεοσ",
-     "θεου",
-     "τετρα",
-     "τριακ"
+     "γεγον",
+     "επαγγ",
+     "επηγγ",
+     "χειρι"
     ],
     "reached": false
    },
@@ -5833,16 +5752,15 @@
     "reached": false
    },
    "Philo": {
-    "score": 63.81,
-    "place": "De_virtutibus 133",
+    "score": 48.31,
+    "place": "Legum_allegoriarum_libri_i_iii 243",
     "shared": [
-     "αχρισ",
-     "γεγον",
+     "αβραα",
+     "θεοσ",
      "θεου",
-     "νομοσ",
-     "νομου",
+     "κληρο",
+     "λεγω",
      "σπερμ",
-     "τετρα",
      "χαριν"
     ],
     "reached": false
@@ -5908,14 +5826,13 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 40.31,
-    "place": "Ἔσδρας_Βʹ 19:14",
+    "score": 36.59,
+    "place": "Μακκαβαίων_Βʹ 2:17",
     "shared": [
-     "αβραα",
+     "επηγγ",
      "θεοσ",
      "κληρο",
-     "νομου",
-     "χειρι"
+     "νομου"
     ],
     "reached": false
    },
@@ -5930,14 +5847,14 @@
     "reached": false
    },
    "Philo": {
-    "score": 44.25,
-    "place": "De_virtutibus 133",
+    "score": 39.53,
+    "place": "De_somniis_lib_i_ii_ 69",
     "shared": [
-     "αχρισ",
-     "νομοσ",
+     "αβραα",
+     "ελθη",
+     "θεοσ",
      "νομου",
-     "σπερμ",
-     "χαριν"
+     "ουκετ"
     ],
     "reached": false
    },
@@ -5992,7 +5909,7 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 43.27,
+    "score": 44.24,
     "place": "Ἔσδρας_Βʹ 9:8",
     "shared": [
      "εδοθη",
@@ -6015,17 +5932,17 @@
     "reached": false
    },
    "Philo": {
-    "score": 58.26,
-    "place": "De_virtutibus 33",
+    "score": 57.36,
+    "place": "De_specialibus_legibus_lib_i_iv_ 330",
     "shared": [
-     "δικαι",
+     "γενοι",
      "δυναμ",
      "ενοσ",
+     "θεοσ",
      "θεου",
      "νομοσ",
-     "νομου",
      "οντωσ",
-     "χειρι"
+     "χαριν"
     ],
     "reached": false
    },
@@ -6083,7 +6000,7 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 47.64,
+    "score": 48.53,
     "place": "Σοφία_Σαλομῶντος 2:12",
     "shared": [
      "αμαρτ",
@@ -6108,14 +6025,16 @@
     "reached": false
    },
    "Philo": {
-    "score": 49.63,
-    "place": "De_specialibus_legibus_lib_i_iv_ 130",
+    "score": 54.0,
+    "place": "De_specialibus_legibus_lib_i_iv_ 330",
     "shared": [
-     "δικαι",
-     "δοθη",
+     "γενοι",
+     "δυναμ",
      "ενοσ",
+     "θεοσ",
+     "θεου",
      "νομοσ",
-     "νομου",
+     "οντωσ",
      "παντα"
     ],
     "reached": false
@@ -6181,7 +6100,7 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 47.64,
+    "score": 48.53,
     "place": "Σοφία_Σαλομῶντος 2:12",
     "shared": [
      "αμαρτ",
@@ -6207,17 +6126,16 @@
     "reached": true
    },
    "Philo": {
-    "score": 52.77,
-    "place": "De_vita_Mosis_lib_i_ii_ 14",
+    "score": 53.43,
+    "place": "De_virtutibus 54",
     "shared": [
+     "γενοι",
      "δυναμ",
-     "ελθει",
+     "επαγγ",
      "θεου",
-     "νομον",
-     "νομοσ",
-     "νομου",
-     "παντα",
-     "προ"
+     "ιησου",
+     "οντωσ",
+     "πιστι"
     ],
     "reached": false
    },
@@ -6283,7 +6201,7 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 43.71,
+    "score": 44.37,
     "place": "Σοφία_Σαλομῶντος 2:12",
     "shared": [
      "αμαρτ",
@@ -6307,14 +6225,13 @@
     "reached": false
    },
    "Philo": {
-    "score": 44.42,
-    "place": "De_specialibus_legibus_lib_i_iv_ 55",
+    "score": 42.92,
+    "place": "De_virtutibus 54",
     "shared": [
-     "αμαρτ",
-     "γραφη",
-     "δικαι",
-     "μελλο",
-     "νομοσ",
+     "γεγον",
+     "επαγγ",
+     "ιησου",
+     "παιδα",
      "πιστι"
     ],
     "reached": false
@@ -6376,13 +6293,13 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 38.19,
-    "place": "Ἐσθήρ 4:15",
+    "score": 33.93,
+    "place": "Ἀμβακούμ 1:4",
     "shared": [
      "γεγον",
-     "ελθει",
-     "ελθου",
-     "νομον"
+     "δικαι",
+     "νομοσ",
+     "πιστε"
     ],
     "reached": false
    },
@@ -6398,14 +6315,14 @@
     "reached": false
    },
    "Philo": {
-    "score": 37.53,
-    "place": "De_vita_Mosis_lib_i_ii_ 8",
+    "score": 36.67,
+    "place": "De_somniis_lib_i_ii_ 222",
     "shared": [
      "δικαι",
-     "μελλο",
-     "νομον",
+     "ελθει",
      "νομοσ",
-     "προ"
+     "προ",
+     "ωστε"
     ],
     "reached": false
    },
@@ -6465,7 +6382,7 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 38.27,
+    "score": 39.04,
     "place": "The_Old_Testament_in_Greek 9:14",
     "shared": [
      "γεγον",
@@ -6488,7 +6405,7 @@
     "reached": false
    },
    "Philo": {
-    "score": 36.17,
+    "score": 36.82,
     "place": "De_confusione_linguarum 146",
     "shared": [
      "γεγον",
@@ -6555,14 +6472,12 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 35.81,
-    "place": "The_Old_Testament_in_Greek 5:5",
+    "score": 30.41,
+    "place": "Μακκαβαίων_Αʹ 3:2",
     "shared": [
-     "θεου",
-     "ιησου",
+     "εδυσα",
      "οσοι",
-     "παντε",
-     "υιοι"
+     "παντε"
     ],
     "reached": false
    },
@@ -6578,7 +6493,7 @@
     "reached": false
    },
    "Philo": {
-    "score": 29.41,
+    "score": 29.86,
     "place": "De_confusione_linguarum 40",
     "shared": [
      "εσμεν",
@@ -6640,7 +6555,7 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 49.43,
+    "score": 50.52,
     "place": "Μακκαβαίων_Αʹ 8:17",
     "shared": [
      "δουλο",
@@ -6665,13 +6580,13 @@
     "reached": false
    },
    "Philo": {
-    "score": 34.7,
-    "place": "De_vita_contemplativa 71",
+    "score": 31.53,
+    "place": "De_specialibus_legibus_lib_i_iv_ 123",
     "shared": [
      "δουλο",
      "ελευθ",
-     "υιοι",
-     "χριστ"
+     "παντε",
+     "υιοι"
     ],
     "reached": false
    },
@@ -6731,7 +6646,7 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 49.51,
+    "score": 50.74,
     "place": "Μακκαβαίων_Αʹ 8:17",
     "shared": [
      "δουλο",
@@ -6756,15 +6671,14 @@
     "reached": false
    },
    "Philo": {
-    "score": 43.61,
-    "place": "Legum_allegoriarum_libri_i_iii 203",
+    "score": 39.38,
+    "place": "De_confusione_linguarum 67",
     "shared": [
-     "αβραα",
-     "δουλο",
-     "ελευθ",
+     "αρα",
+     "ελλην",
      "κατ",
-     "παντε",
-     "σπερμ"
+     "οσοι",
+     "παντε"
     ],
     "reached": false
    },
@@ -6825,16 +6739,15 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 54.21,
-    "place": "Ἱερεμίας 41:5",
+    "score": 50.74,
+    "place": "Μακκαβαίων_Αʹ 8:17",
     "shared": [
-     "αβραα",
-     "αρα",
      "δουλο",
+     "ελλην",
+     "ενι",
      "ιουδα",
-     "κυριο",
-     "λεγω",
-     "σπερμ"
+     "κατ",
+     "παντε"
     ],
     "reached": false
    },
@@ -6852,18 +6765,17 @@
     "reached": true
    },
    "Philo": {
-    "score": 59.79,
-    "place": "Legum_allegoriarum_libri_i_iii 203",
+    "score": 59.44,
+    "place": "De_sacrificiis_Abelis_et_Caini 123",
     "shared": [
      "αβραα",
-     "δουλο",
      "ελευθ",
      "κατ",
-     "κυριο",
-     "ουδεν",
+     "οσον",
      "παντε",
      "παντω",
-     "σπερμ"
+     "σπερμ",
+     "χρονο"
     ],
     "reached": false
    },
@@ -6927,15 +6839,14 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 48.63,
-    "place": "Ἱερεμίας 41:5",
+    "score": 44.97,
+    "place": "Ἠσαΐας 14:20",
     "shared": [
-     "αβραα",
-     "αρα",
-     "δουλο",
-     "κυριο",
-     "λεγω",
-     "σπερμ"
+     "κληρο",
+     "πατρο",
+     "σπερμ",
+     "τροπο",
+     "χρονο"
     ],
     "reached": false
    },
@@ -6951,17 +6862,17 @@
     "reached": false
    },
    "Philo": {
-    "score": 58.15,
-    "place": "De_somniis_lib_i_ii_ 174",
+    "score": 54.8,
+    "place": "Legum_allegoriarum_libri_i_iii 202",
     "shared": [
      "αβραα",
-     "αρα",
-     "αχρι",
-     "κληρο",
+     "δουλο",
+     "κατ",
      "κυριο",
-     "λεγω",
-     "πατρο",
-     "φερει"
+     "ουδεν",
+     "παντω",
+     "σπερμ",
+     "τροπο"
     ],
     "reached": false
    },
@@ -7023,14 +6934,13 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 48.84,
+    "score": 41.06,
     "place": "Βασιλειῶν_Αʹ 25:16",
     "shared": [
      "ημεθα",
      "ημεν",
      "κυριο",
-     "οικον",
-     "ουδεν"
+     "οικον"
     ],
     "reached": false
    },
@@ -7046,7 +6956,7 @@
     "reached": false
    },
    "Philo": {
-    "score": 55.46,
+    "score": 49.82,
     "place": "De_somniis_lib_i_ii_ 174",
     "shared": [
      "αχρι",
@@ -7054,7 +6964,6 @@
      "κοσμο",
      "κυριο",
      "λεγω",
-     "οτε",
      "πατρο",
      "φερει"
     ],
@@ -7117,13 +7026,13 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 43.86,
-    "place": "Βασιλειῶν_Αʹ 25:16",
+    "score": 43.57,
+    "place": "Βασιλειῶν_Αʹ 25:15",
     "shared": [
      "απεστ",
+     "γυναι",
      "ημεθα",
-     "ημεν",
-     "οικον"
+     "ημεν"
     ],
     "reached": false
    },
@@ -7139,16 +7048,16 @@
     "reached": false
    },
    "Philo": {
-    "score": 52.24,
-    "place": "De_sacrificiis_Abelis_et_Caini 20",
+    "score": 50.94,
+    "place": "De_ebrietate 31",
     "shared": [
-     "γυναι",
+     "ηλθεν",
+     "θεοσ",
      "κοσμο",
-     "νομον",
-     "οικον",
+     "πατρο",
+     "πληρω",
      "τροπο",
-     "υιον",
-     "χρονο"
+     "υιον"
     ],
     "reached": false
    },
@@ -7211,14 +7120,13 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 47.16,
+    "score": 43.57,
     "place": "Βασιλειῶν_Αʹ 25:15",
     "shared": [
      "απεστ",
      "γυναι",
      "ημεθα",
-     "ημεν",
-     "τουσ"
+     "ημεν"
     ],
     "reached": false
    },
@@ -7234,14 +7142,14 @@
     "reached": false
    },
    "Philo": {
-    "score": 46.11,
-    "place": "De_sacrificiis_Abelis_et_Caini 20",
+    "score": 40.07,
+    "place": "De_vita_Mosis_lib_i_ii_ 64",
     "shared": [
-     "αγορα",
      "γυναι",
      "κοσμο",
-     "νομον",
-     "υιον",
+     "οτε",
+     "στοιχ",
+     "τουσ",
      "χρονο"
     ],
     "reached": false
@@ -7302,10 +7210,9 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 55.09,
-    "place": "Βασιλειῶν_Αʹ 14:51",
+    "score": 49.48,
+    "place": "Βασιλειῶν_Αʹ 14:50",
     "shared": [
-     "απεστ",
      "γυναι",
      "πατηρ",
      "τασ",
@@ -7329,7 +7236,7 @@
     "reached": false
    },
    "Philo": {
-    "score": 45.39,
+    "score": 46.31,
     "place": "De_vita_Mosis_lib_i_ii_ 63",
     "shared": [
      "γυναι",
@@ -7402,11 +7309,9 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 54.91,
-    "place": "Βασιλειῶν_Αʹ 14:51",
+    "score": 41.11,
+    "place": "Βασιλειῶν_Αʹ 14:50",
     "shared": [
-     "απεστ",
-     "κληρο",
      "πατηρ",
      "τασ",
      "τουσ",
@@ -7430,16 +7335,15 @@
     "reached": true
    },
    "Philo": {
-    "score": 44.23,
-    "place": "De_praemiis_et_poenis_et_De_exsecratio 24",
+    "score": 40.47,
+    "place": "Legum_allegoriarum_libri_i_iii 37",
     "shared": [
      "θεοσ",
-     "νομον",
-     "ουκετ",
-     "πατηρ",
+     "θεου",
+     "λαβωμ",
+     "πνευμ",
      "τασ",
-     "τουσ",
-     "υιοσ"
+     "ωστε"
     ],
     "reached": false
    },
@@ -7498,17 +7402,16 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 52.16,
-    "place": "Ἱερεμίας 3:23",
+    "score": 50.69,
+    "place": "Δευτερονόμιον 30:16",
     "shared": [
-     "δουλο",
+     "θεοισ",
      "θεον",
      "θεοσ",
      "θεου",
      "καρδι",
      "κληρο",
-     "τασ",
-     "υιοι"
+     "τασ"
     ],
     "reached": false
    },
@@ -7526,17 +7429,16 @@
     "reached": true
    },
    "Philo": {
-    "score": 61.36,
-    "place": "Quis_rerum_divinarum_heres_sit 96",
+    "score": 52.94,
+    "place": "Legatio_Ad_Gaium 164",
     "shared": [
+     "ειδοτ",
+     "θεοισ",
      "θεον",
      "θεοσ",
      "θεου",
-     "κληρο",
      "μεν",
-     "ουκετ",
-     "ουσιν",
-     "φυσει",
+     "τασ",
      "ωστε"
     ],
     "reached": false
@@ -7600,7 +7502,7 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 55.32,
+    "score": 56.5,
     "place": "Βασιλειῶν_Αʹ 26:20",
     "shared": [
      "δουλε",
@@ -7610,7 +7512,7 @@
      "νυν",
      "στρεφ"
     ],
-    "reached": false
+    "reached": true
    },
    "catholic letters": {
     "score": 26.93,
@@ -7623,16 +7525,15 @@
     "reached": false
    },
    "Philo": {
-    "score": 63.27,
-    "place": "Quis_rerum_divinarum_heres_sit 96",
+    "score": 56.44,
+    "place": "Quod_deterius_potiori_insidiari_soleat 87",
     "shared": [
-     "θεον",
+     "ανωθε",
      "θεου",
-     "κληρο",
      "μεν",
-     "οισ",
      "ουκετ",
-     "ουσιν",
+     "παλιν",
+     "πωσ",
      "φυσει",
      "ωστε"
     ],
@@ -7696,13 +7597,13 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 43.7,
-    "place": "Δευτερονόμιον 13:3",
+    "score": 44.01,
+    "place": "Βασιλειῶν_Γʹ 9:9",
     "shared": [
      "δουλε",
-     "θεοισ",
+     "εδουλ",
+     "ημερα",
      "θεον",
-     "θεου",
      "οισ"
     ],
     "reached": false
@@ -7718,17 +7619,15 @@
     "reached": false
    },
    "Philo": {
-    "score": 63.68,
-    "place": "De_specialibus_legibus_lib_i_iv_ 176",
+    "score": 54.97,
+    "place": "De_aeternitate_mundi 106",
     "shared": [
-     "ημερα",
-     "θεον",
+     "ασθεν",
      "θεου",
-     "καιρο",
      "μαλλο",
      "μεν",
      "οισ",
-     "παλιν",
+     "πωσ",
      "στοιχ",
      "φυσει"
     ],
@@ -7794,13 +7693,14 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 39.58,
-    "place": "Ἰώβ 39:11",
+    "score": 39.97,
+    "place": "Τωβίτ 14:5",
     "shared": [
-     "δουλε",
+     "θεον",
+     "θεου",
      "καιρο",
-     "μηνασ",
-     "φοβου"
+     "μαλλο",
+     "παλιν"
     ],
     "reached": false
    },
@@ -7815,11 +7715,10 @@
     "reached": false
    },
    "Philo": {
-    "score": 50.77,
+    "score": 45.87,
     "place": "De_specialibus_legibus_lib_i_iv_ 176",
     "shared": [
      "ημερα",
-     "θεον",
      "θεου",
      "καιρο",
      "μαλλο",
@@ -7889,7 +7788,7 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 42.25,
+    "score": 42.84,
     "place": "Μακκαβαίων_Αʹ 4:60",
     "shared": [
      "αδελφ",
@@ -7911,14 +7810,14 @@
     "reached": false
    },
    "Philo": {
-    "score": 42.27,
-    "place": "De_Josepho 227",
+    "score": 41.05,
+    "place": "Legatio_Ad_Gaium 307",
     "shared": [
-     "αδελφ",
-     "δεομα",
-     "ηδικη",
+     "γινεσ",
      "ημερα",
-     "πωσ"
+     "ιαυτο",
+     "ουδεν",
+     "τηρει"
     ],
     "reached": false
    },
@@ -7965,7 +7864,7 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 31.43,
+    "score": 32.34,
     "place": "Μακκαβαίων_Γʹ 3:7",
     "shared": [
      "γινεσ",
@@ -7985,13 +7884,14 @@
     "reached": false
    },
    "Philo": {
-    "score": 37.14,
-    "place": "De_Josepho 227",
+    "score": 37.13,
+    "place": "De_Josepho 215",
     "shared": [
      "αδελφ",
-     "δεομα",
-     "ηδικη",
-     "πωσ"
+     "ουδεν",
+     "πωσ",
+     "τερον",
+     "φοβου"
     ],
     "reached": false
    },
@@ -8042,7 +7942,7 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 39.4,
+    "score": 40.65,
     "place": "Βασιλειῶν_Αʹ 12:4",
     "shared": [
      "ηδικη",
@@ -8066,7 +7966,7 @@
     "reached": true
    },
    "Philo": {
-    "score": 35.66,
+    "score": 38.3,
     "place": "Legum_allegoriarum_libri_i_iii 67",
     "shared": [
      "επτυσ",
@@ -8133,13 +8033,12 @@
     "reached": true
    },
    "Septuagint": {
-    "score": 36.78,
-    "place": "Βασιλειῶν_Δʹ 19:17",
+    "score": 35.23,
+    "place": "Βασιλειῶν_Αʹ 11:3",
     "shared": [
      "αγγελ",
-     "εδωκα",
+     "ορυξα",
      "οφθαλ",
-     "που",
      "τουσ"
     ],
     "reached": false
@@ -8158,7 +8057,7 @@
     "reached": true
    },
    "Philo": {
-    "score": 44.22,
+    "score": 47.17,
     "place": "Legum_allegoriarum_libri_i_iii 66",
     "shared": [
      "δυνατ",
@@ -8230,15 +8129,13 @@
     "reached": true
    },
    "Septuagint": {
-    "score": 47.66,
-    "place": "Παραλειπομένων_Αʹ 12:18",
+    "score": 35.43,
+    "place": "Ψαλμοί 88:51",
     "shared": [
      "αληθε",
-     "δυνατ",
-     "εδεξα",
      "εχθρο",
-     "ιησου",
-     "τουσ"
+     "που",
+     "χριστ"
     ],
     "reached": false
    },
@@ -8255,7 +8152,7 @@
     "reached": false
    },
    "Philo": {
-    "score": 44.22,
+    "score": 47.17,
     "place": "Legum_allegoriarum_libri_i_iii 66",
     "shared": [
      "δυνατ",
@@ -8326,13 +8223,12 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 37.64,
-    "place": "Βασιλειῶν_Δʹ 19:17",
+    "score": 34.21,
+    "place": "Ψαλμοί 127:1",
     "shared": [
-     "αληθε",
-     "εδωκα",
-     "οφθαλ",
-     "που",
+     "εχθρο",
+     "καλωσ",
+     "μακαρ",
      "τουσ"
     ],
     "reached": false
@@ -8348,7 +8244,7 @@
     "reached": false
    },
    "Philo": {
-    "score": 43.26,
+    "score": 44.15,
     "place": "De_specialibus_legibus_lib_i_iv_ 49",
     "shared": [
      "αληθε",
@@ -8412,7 +8308,7 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 30.29,
+    "score": 30.81,
     "place": "Μακκαβαίων_Γʹ 3:23",
     "shared": [
      "καλον",
@@ -8428,14 +8324,15 @@
     "reached": false
    },
    "Philo": {
-    "score": 40.58,
-    "place": "De_Abrahamo 5",
+    "score": 41.45,
+    "place": "De_somniis_lib_i_ii_ 116",
     "shared": [
      "αληθε",
      "γεγον",
-     "θελου",
-     "καλωσ",
-     "μονον"
+     "εχθρο",
+     "μονον",
+     "παντο",
+     "ωστε"
     ],
     "reached": false
    },
@@ -8483,13 +8380,12 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 33.51,
-    "place": "Σοφία_Σαλομῶντος 17:25",
+    "score": 31.09,
+    "place": "Μακκαβαίων_Βʹ 15:39",
     "shared": [
-     "ουσ",
-     "παλιν",
-     "παντο",
-     "τεκνα"
+     "καλωσ",
+     "μεχρι",
+     "παλιν"
     ],
     "reached": false
    },
@@ -8504,14 +8400,13 @@
     "reached": false
    },
    "Philo": {
-    "score": 36.84,
-    "place": "De_aeternitate_mundi 63",
+    "score": 34.22,
+    "place": "De_vita_Mosis_lib_i_ii_ 186",
     "shared": [
      "ειναι",
-     "μεχρι",
+     "ζηλου",
      "μονον",
-     "ουσ",
-     "παλιν"
+     "παντο"
     ],
     "reached": false
    },
@@ -8570,12 +8465,12 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 35.76,
-    "place": "Λευϊτικόν 27:11",
+    "score": 33.9,
+    "place": "Μακκαβαίων_Βʹ 15:39",
     "shared": [
-     "αλλαξ",
-     "καλον",
-     "καλω"
+     "ηθελο",
+     "μεχρι",
+     "παλιν"
     ],
     "reached": false
    },
@@ -8590,14 +8485,13 @@
     "reached": false
    },
    "Philo": {
-    "score": 36.84,
-    "place": "De_aeternitate_mundi 63",
+    "score": 34.22,
+    "place": "De_vita_Mosis_lib_i_ii_ 186",
     "shared": [
      "ειναι",
-     "μεχρι",
+     "ζηλου",
      "μονον",
-     "ουσ",
-     "παλιν"
+     "παντο"
     ],
     "reached": false
    },
@@ -8657,12 +8551,12 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 33.57,
-    "place": "Μακκαβαίων_Αʹ 1:59",
+    "score": 33.9,
+    "place": "Μακκαβαίων_Βʹ 15:39",
     "shared": [
-     "αλλαξ",
-     "ειναι",
-     "τεκνα"
+     "ηθελο",
+     "μεχρι",
+     "παλιν"
     ],
     "reached": false
    },
@@ -8673,7 +8567,7 @@
     "reached": false
    },
    "Philo": {
-    "score": 33.34,
+    "score": 34.12,
     "place": "Legum_allegoriarum_libri_i_iii 217",
     "shared": [
      "ακουε",
@@ -8739,7 +8633,7 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 39.34,
+    "score": 40.18,
     "place": "Γένεσις 48:14",
     "shared": [
      "αβραα",
@@ -8756,7 +8650,7 @@
     "reached": false
    },
    "Philo": {
-    "score": 36.83,
+    "score": 37.57,
     "place": "De_congressu_eruditionis_gratia 43",
     "shared": [
      "αβραα",
@@ -8820,7 +8714,7 @@
     "reached": true
    },
    "Septuagint": {
-    "score": 37.18,
+    "score": 37.93,
     "place": "Παραλειπομένων_Βʹ 13:21",
     "shared": [
      "γεγρα",
@@ -8837,16 +8731,16 @@
     "reached": false
    },
    "Philo": {
-    "score": 51.41,
-    "place": "De_specialibus_legibus_lib_i_iv_ 57",
+    "score": 52.1,
+    "place": "Legum_allegoriarum_libri_i_iii 203",
     "shared": [
+     "αβραα",
      "αλλ",
      "γεγεν",
-     "γεγρα",
      "ελευθ",
-     "ενα",
-     "επαγγ",
-     "μεν"
+     "λεγετ",
+     "μεν",
+     "σαρκα"
     ],
     "reached": false
    },
@@ -8908,13 +8802,13 @@
     "reached": true
    },
    "Septuagint": {
-    "score": 41.89,
-    "place": "Λευϊτικόν 27:34",
+    "score": 42.63,
+    "place": "Γένεσις 25:11",
     "shared": [
+     "αβραα",
+     "αγαρ",
      "αυται",
-     "μια",
-     "σινα",
-     "υιουσ"
+     "παιδι"
     ],
     "reached": false
    },
@@ -8925,10 +8819,9 @@
     "reached": false
    },
    "Philo": {
-    "score": 60.44,
-    "place": "De_specialibus_legibus_lib_i_iv_ 57",
+    "score": 57.63,
+    "place": "De_specialibus_legibus_lib_i_iv_ 56",
     "shared": [
-     "αλλ",
      "γεγεν",
      "γεγρα",
      "δουλε",
@@ -8996,7 +8889,7 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 45.96,
+    "score": 47.07,
     "place": "Ἱερεμίας 41:8",
     "shared": [
      "αυται",
@@ -9018,13 +8911,12 @@
     "reached": false
    },
    "Philo": {
-    "score": 57.07,
+    "score": 47.27,
     "place": "De_praemiis_et_poenis_et_De_exsecratio 125",
     "shared": [
      "αλλ",
      "αλληγ",
      "αυται",
-     "γεννω",
      "δουλε",
      "ελευθ",
      "μεν"
@@ -9087,10 +8979,10 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 42.73,
-    "place": "Ἀριθμοί 33:37",
+    "score": 42.39,
+    "place": "Ἔξοδος 34:1",
     "shared": [
-     "μια",
+     "δυο",
      "οροσ",
      "ορουσ",
      "σινα"
@@ -9104,13 +8996,12 @@
     "reached": false
    },
    "Philo": {
-    "score": 62.54,
+    "score": 52.93,
     "place": "De_praemiis_et_poenis_et_De_exsecratio 125",
     "shared": [
      "αλληγ",
      "ανω",
      "αυται",
-     "γεννω",
      "δουλε",
      "ελευθ",
      "μεν"
@@ -9171,7 +9062,7 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 131.71,
+    "score": 134.28,
     "place": "Ἠσαΐας 53:12",
     "shared": [
      "ανδρα",
@@ -9196,18 +9087,16 @@
     "reached": false
    },
    "Philo": {
-    "score": 78.35,
-    "place": "De_praemiis_et_poenis_et_De_exsecratio 160",
+    "score": 63.54,
+    "place": "De_mutatione_nominum 144",
     "shared": [
-     "ανδρα",
-     "ερημο",
-     "ευφρα",
-     "εχουσ",
      "μαλλο",
+     "μητηρ",
+     "νυν",
      "πολλα",
      "στειρ",
      "τεκνα",
-     "τεκνω"
+     "τικτο"
     ],
     "reached": false
    },
@@ -9270,7 +9159,7 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 121.96,
+    "score": 124.25,
     "place": "Ἠσαΐας 53:12",
     "shared": [
      "ανδρα",
@@ -9298,17 +9187,15 @@
     "reached": false
    },
    "Philo": {
-    "score": 67.74,
-    "place": "De_praemiis_et_poenis_et_De_exsecratio 160",
+    "score": 56.78,
+    "place": "De_mutatione_nominum 144",
     "shared": [
-     "ανδρα",
-     "ερημο",
-     "ευφρα",
-     "εχουσ",
      "μαλλο",
+     "μητηρ",
      "πολλα",
      "στειρ",
-     "τεκνα"
+     "τεκνα",
+     "τικτο"
     ],
     "reached": false
    },
@@ -9371,10 +9258,9 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 128.92,
+    "score": 124.25,
     "place": "Ἠσαΐας 53:12",
     "shared": [
-     "αλλ",
      "ανδρα",
      "βοησο",
      "ερημο",
@@ -9401,10 +9287,9 @@
     "reached": false
    },
    "Philo": {
-    "score": 67.77,
+    "score": 60.63,
     "place": "De_mutatione_nominum 144",
     "shared": [
-     "γεννη",
      "μαλλο",
      "νυν",
      "πολλα",
@@ -9475,7 +9360,7 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 62.8,
+    "score": 64.44,
     "place": "Γένεσις 21:9",
     "shared": [
      "βαλε",
@@ -9499,7 +9384,7 @@
     "reached": false
    },
    "Philo": {
-    "score": 53.05,
+    "score": 54.18,
     "place": "Legum_allegoriarum_libri_i_iii 85",
     "shared": [
      "αλλ",
@@ -9573,7 +9458,7 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 52.28,
+    "score": 53.8,
     "place": "Γένεσις 21:9",
     "shared": [
      "βαλε",
@@ -9583,7 +9468,7 @@
      "υιοσ",
      "υιου"
     ],
-    "reached": false
+    "reached": true
    },
    "catholic letters": {
     "score": 30.71,
@@ -9597,7 +9482,7 @@
     "reached": false
    },
    "Philo": {
-    "score": 50.59,
+    "score": 52.01,
     "place": "Legum_allegoriarum_libri_i_iii 47",
     "shared": [
      "αλλ",
@@ -9670,7 +9555,7 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 52.28,
+    "score": 53.8,
     "place": "Γένεσις 21:9",
     "shared": [
      "βαλε",
@@ -9680,7 +9565,7 @@
      "υιοσ",
      "υιου"
     ],
-    "reached": false
+    "reached": true
    },
    "catholic letters": {
     "score": 24.06,
@@ -9693,7 +9578,7 @@
     "reached": false
    },
    "Philo": {
-    "score": 44.75,
+    "score": 45.38,
     "place": "Legum_allegoriarum_libri_i_iii 21",
     "shared": [
      "διο",
@@ -9752,12 +9637,12 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 34.68,
-    "place": "Ἱερεμίας 41:16",
+    "score": 35.0,
+    "place": "Τωβίτ 4:13",
     "shared": [
      "αδελφ",
      "δουλε",
-     "ελευθ",
+     "εσμεν",
      "παιδι"
     ],
     "reached": false
@@ -9773,15 +9658,13 @@
     "reached": false
    },
    "Philo": {
-    "score": 44.45,
-    "place": "De_specialibus_legibus_lib_i_iv_ 79",
+    "score": 39.95,
+    "place": "Legum_allegoriarum_libri_i_iii 21",
     "shared": [
-     "αδελφ",
-     "δουλε",
+     "διο",
      "ελευθ",
-     "ουδεν",
-     "παλιν",
-     "ωφελη"
+     "εσμεν",
+     "ηλευθ"
     ],
     "reached": false
    },
@@ -9833,7 +9716,7 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 40.33,
+    "score": 41.23,
     "place": "Μακκαβαίων_Γʹ 7:9",
     "shared": [
      "νομον",
@@ -9854,13 +9737,12 @@
     "reached": false
    },
    "Philo": {
-    "score": 49.14,
+    "score": 38.31,
     "place": "De_vita_Mosis_lib_i_ii_ 127",
     "shared": [
      "οφειλ",
      "παντι",
      "ρωπω",
-     "τεμνο",
      "ωφελη"
     ],
     "reached": false
@@ -9922,14 +9804,13 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 43.33,
-    "place": "Μακκαβαίων_Αʹ 13:48",
+    "score": 41.23,
+    "place": "Μακκαβαίων_Γʹ 7:9",
     "shared": [
-     "δικαι",
      "νομον",
-     "οιτιν",
+     "ολον",
      "οφειλ",
-     "ποιησ"
+     "παντι"
     ],
     "reached": false
    },
@@ -9944,13 +9825,12 @@
     "reached": false
    },
    "Philo": {
-    "score": 49.14,
+    "score": 38.31,
     "place": "De_vita_Mosis_lib_i_ii_ 127",
     "shared": [
      "οφειλ",
      "παντι",
      "ρωπω",
-     "τεμνο",
      "ωφελη"
     ],
     "reached": false
@@ -10014,14 +9894,13 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 43.33,
-    "place": "Μακκαβαίων_Αʹ 13:48",
+    "score": 41.23,
+    "place": "Μακκαβαίων_Γʹ 7:9",
     "shared": [
-     "δικαι",
      "νομον",
-     "οιτιν",
+     "ολον",
      "οφειλ",
-     "ποιησ"
+     "παντι"
     ],
     "reached": false
    },
@@ -10038,13 +9917,14 @@
     "reached": false
    },
    "Philo": {
-    "score": 38.51,
-    "place": "De_vita_Mosis_lib_i_ii_ 127",
+    "score": 36.81,
+    "place": "Legum_allegoriarum_libri_i_iii 161",
     "shared": [
-     "οφειλ",
+     "μαρτυ",
+     "νομω",
+     "παλιν",
      "παντι",
-     "ρωπω",
-     "τεμνο"
+     "πνευμ"
     ],
     "reached": false
    },
@@ -10107,12 +9987,12 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 30.96,
-    "place": "Σοφία_Σαλομῶντος 13:9",
+    "score": 29.98,
+    "place": "Ἐκκλησιαστικός 24:17",
     "shared": [
+     "αγαπη",
      "ελπιδ",
-     "οιτιν",
-     "ουτε"
+     "χαριτ"
     ],
     "reached": false
    },
@@ -10128,14 +10008,13 @@
     "reached": false
    },
    "Philo": {
-    "score": 40.61,
-    "place": "De_virtutibus 110",
+    "score": 32.42,
+    "place": "De_mutatione_nominum 156",
     "shared": [
-     "δικαι",
      "ελπιδ",
-     "νομω",
-     "οιτιν",
-     "ουτε"
+     "ουτε",
+     "πιστι",
+     "χαριτ"
     ],
     "reached": false
    },
@@ -10195,7 +10074,7 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 28.51,
+    "score": 29.31,
     "place": "Σοφία_Σαλομῶντος 16:15",
     "shared": [
      "ισχυε",
@@ -10216,15 +10095,13 @@
     "reached": false
    },
    "Philo": {
-    "score": 50.68,
+    "score": 39.24,
     "place": "De_virtutibus 68",
     "shared": [
-     "αληθε",
      "ελπιδ",
      "ιησου",
      "ισχυε",
-     "καλωσ",
-     "πιστε"
+     "καλωσ"
     ],
     "reached": false
    },
@@ -10284,12 +10161,12 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 28.34,
-    "place": "The_Old_Testament_in_Greek 5:2",
+    "score": 28.9,
+    "place": "Δευτερονόμιον 31:6",
     "shared": [
-     "ακροβ",
      "ιησου",
-     "καλου"
+     "ισχυε",
+     "ουτε"
     ],
     "reached": false
    },
@@ -10305,13 +10182,12 @@
     "reached": false
    },
    "Philo": {
-    "score": 38.85,
-    "place": "De_virtutibus 55",
+    "score": 32.92,
+    "place": "De_fuga_et_inventione 152",
     "shared": [
-     "αγαπη",
-     "αληθε",
-     "ιησου",
+     "καλου",
      "καλωσ",
+     "ουτε",
      "πιστι"
     ],
     "reached": false
@@ -10376,12 +10252,12 @@
     "reached": false
    },
    "Philo": {
-    "score": 31.37,
-    "place": "De_opificio_mundi 37",
+    "score": 29.33,
+    "place": "De_specialibus_legibus_lib_i_iv_ 235",
     "shared": [
-     "καλωσ",
-     "ολον",
-     "φυραμ"
+     "αληθε",
+     "μικρα",
+     "πειθε"
     ],
     "reached": false
    },
@@ -10426,12 +10302,12 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 30.67,
-    "place": "Ἠσαΐας 56:10",
+    "score": 26.3,
+    "place": "Ψαλμοὶ_Σαλομῶντος 9:10",
     "shared": [
-     "αλλο",
-     "κυριω",
-     "φρονη"
+     "καλου",
+     "κριμα",
+     "κυριω"
     ],
     "reached": false
    },
@@ -10442,14 +10318,13 @@
     "reached": false
    },
    "Philo": {
-    "score": 41.5,
-    "place": "De_vita_Mosis_lib_i_ii_ 156",
+    "score": 35.54,
+    "place": "De_opificio_mundi 38",
     "shared": [
-     "αλλο",
-     "κριμα",
      "κυριω",
      "ολον",
-     "ουδεν"
+     "ουδεν",
+     "φυραμ"
     ],
     "reached": false
    },
@@ -10490,13 +10365,12 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 34.88,
-    "place": "Μαλαχίας 2:14",
+    "score": 30.03,
+    "place": "Ἰεζεκιήλ 8:16",
     "shared": [
-     "αλλο",
      "ετι",
-     "κυριω",
-     "ουδεν"
+     "μικρα",
+     "πεποι"
     ],
     "reached": false
    },
@@ -10511,15 +10385,14 @@
     "reached": false
    },
    "Philo": {
-    "score": 43.0,
-    "place": "Quod_omnis_probus_liber_sit 85",
+    "score": 40.2,
+    "place": "De_somniis_lib_i_ii_ 45",
     "shared": [
      "αδελφ",
-     "ετι",
-     "ολον",
-     "ουδεν",
-     "πεποι",
-     "φρονη"
+     "αλλο",
+     "αρα",
+     "οστισ",
+     "ουδεν"
     ],
     "reached": false
    },
@@ -10570,13 +10443,12 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 34.88,
-    "place": "Μαλαχίας 2:14",
+    "score": 35.02,
+    "place": "Ψαλμοί 118:119",
     "shared": [
-     "αλλο",
-     "ετι",
-     "κυριω",
-     "ουδεν"
+     "κριμα",
+     "ουδεν",
+     "στατο"
     ],
     "reached": false
    },
@@ -10587,7 +10459,7 @@
     "reached": false
    },
    "Philo": {
-    "score": 39.09,
+    "score": 40.2,
     "place": "De_somniis_lib_i_ii_ 45",
     "shared": [
      "αδελφ",
@@ -10644,13 +10516,12 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 33.65,
-    "place": "Ἱερεμίας 41:16",
+    "score": 26.85,
+    "place": "Δευτερονόμιον 15:11",
     "shared": [
      "αδελφ",
      "δουλε",
-     "ελευθ",
-     "ετι"
+     "ελευθ"
     ],
     "reached": false
    },
@@ -10665,15 +10536,14 @@
     "reached": false
    },
    "Philo": {
-    "score": 43.95,
-    "place": "Quod_omnis_probus_liber_sit 59",
+    "score": 41.69,
+    "place": "De_vita_Mosis_lib_i_ii_ 179",
     "shared": [
      "αδελφ",
      "αλληλ",
-     "αρα",
-     "δουλε",
-     "ελευθ",
-     "ετι"
+     "διωκο",
+     "ετι",
+     "οφελο"
     ],
     "reached": false
    },
@@ -10727,13 +10597,12 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 45.73,
-    "place": "Βασιλειῶν_Γʹ 13:33",
+    "score": 38.68,
+    "place": "Λευϊτικόν 19:19",
     "shared": [
-     "αδελφ",
-     "κοψον",
-     "λογω",
-     "πασ",
+     "αγαπη",
+     "ελευθ",
+     "πλησι",
      "σεαυτ"
     ],
     "reached": false
@@ -10750,15 +10619,14 @@
     "reached": true
    },
    "Philo": {
-    "score": 52.86,
-    "place": "De_virtutibus 116",
+    "score": 49.09,
+    "place": "Legum_allegoriarum_libri_i_iii 193",
     "shared": [
+     "αγαπη",
      "αδελφ",
-     "αλληλ",
+     "δουλε",
      "ελευθ",
-     "μονον",
      "νομοσ",
-     "πλησι",
      "σεαυτ"
     ],
     "reached": false
@@ -10810,7 +10678,7 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 38.01,
+    "score": 38.68,
     "place": "Λευϊτικόν 19:19",
     "shared": [
      "αγαπη",
@@ -10832,15 +10700,14 @@
     "reached": true
    },
    "Philo": {
-    "score": 52.86,
-    "place": "De_virtutibus 116",
+    "score": 49.09,
+    "place": "Legum_allegoriarum_libri_i_iii 193",
     "shared": [
+     "αγαπη",
      "αδελφ",
-     "αλληλ",
+     "δουλε",
      "ελευθ",
-     "μονον",
      "νομοσ",
-     "πλησι",
      "σεαυτ"
     ],
     "reached": false
@@ -10892,14 +10759,12 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 44.28,
-    "place": "Σουζάννα_(Theodotionis_versio) 1:60",
+    "score": 32.21,
+    "place": "Ζαχαρίας 11:8",
     "shared": [
-     "αλληλ",
-     "θυμια",
-     "πασ",
-     "πλησι",
-     "σεαυτ"
+     "ενι",
+     "εσθιε",
+     "πλησι"
     ],
     "reached": false
    },
@@ -10915,15 +10780,13 @@
     "reached": true
    },
    "Philo": {
-    "score": 48.2,
-    "place": "De_virtutibus 172",
+    "score": 36.97,
+    "place": "De_congressu_eruditionis_gratia 162",
     "shared": [
-     "βλεπε",
-     "λεγω",
-     "λογω",
+     "εσθιε",
+     "θυμια",
      "νομοσ",
-     "πασ",
-     "πλησι"
+     "τελεσ"
     ],
     "reached": false
    },
@@ -10978,12 +10841,12 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 34.8,
-    "place": "Μαλαχίας 3:11",
+    "score": 29.23,
+    "place": "Σουζάννα_(Theodotionis_versio) 1:9",
     "shared": [
+     "αλληλ",
      "βλεπε",
-     "θελητ",
-     "τελεσ"
+     "θυμια"
     ],
     "reached": false
    },
@@ -10994,7 +10857,7 @@
     "reached": false
    },
    "Philo": {
-    "score": 38.18,
+    "score": 39.18,
     "place": "Legum_allegoriarum_libri_i_iii 249",
     "shared": [
      "θυμει",
@@ -11053,12 +10916,12 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 27.32,
-    "place": "Σουζάννα_(Theodotionis_versio) 1:61",
+    "score": 26.29,
+    "place": "Ὠδαί 9:39",
     "shared": [
-     "αλληλ",
      "θυμια",
-     "νομον"
+     "πνευμ",
+     "τελεσ"
     ],
     "reached": false
    },
@@ -11073,14 +10936,13 @@
     "reached": false
    },
    "Philo": {
-    "score": 38.56,
-    "place": "De_vita_contemplativa 79",
+    "score": 39.18,
+    "place": "Legum_allegoriarum_libri_i_iii 249",
     "shared": [
-     "αλληλ",
+     "θυμει",
      "θυμια",
-     "νομον",
-     "πνευμ",
-     "ποιητ"
+     "ποιητ",
+     "τελεσ"
     ],
     "reached": false
    },
@@ -11137,12 +10999,12 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 30.84,
-    "place": "Λευϊτικόν 17:14",
+    "score": 29.32,
+    "place": "Παροιμίαι 16:5",
     "shared": [
      "ακαθα",
-     "πορνε",
-     "σαρκο"
+     "εργα",
+     "φανερ"
     ],
     "reached": false
    },
@@ -11157,13 +11019,11 @@
     "reached": false
    },
    "Philo": {
-    "score": 39.98,
-    "place": "De_vita_contemplativa 79",
+    "score": 25.58,
+    "place": "De_virtutibus 140",
     "shared": [
      "αλληλ",
      "νομον",
-     "πνευμ",
-     "ποιητ",
      "φανερ"
     ],
     "reached": false
@@ -11217,13 +11077,13 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 41.44,
-    "place": "Ναούμ 3:5",
+    "score": 37.35,
+    "place": "Ἰεζεκιήλ 36:25",
     "shared": [
      "ακαθα",
-     "εργα",
-     "πορνε",
-     "φαρμα"
+     "ειδωλ",
+     "πνευμ",
+     "σαρκο"
     ],
     "reached": false
    },
@@ -11238,7 +11098,7 @@
     "reached": false
    },
    "Philo": {
-    "score": 35.78,
+    "score": 36.21,
     "place": "De_specialibus_legibus_lib_i_iv_ 23",
     "shared": [
      "αγεσθ",
@@ -11299,14 +11159,13 @@
     "reached": true
    },
    "Septuagint": {
-    "score": 49.97,
-    "place": "Ἰεζεκιήλ 16:43",
+    "score": 38.44,
+    "place": "Ναούμ 3:5",
     "shared": [
-     "ζηλοσ",
-     "καθωσ",
-     "ομοια",
+     "ακαθα",
+     "βασιλ",
      "πορνε",
-     "τουτο"
+     "φαρμα"
     ],
     "reached": false
    },
@@ -11322,7 +11181,7 @@
     "reached": true
    },
    "Philo": {
-    "score": 42.85,
+    "score": 43.45,
     "place": "De_praemiis_et_poenis_et_De_exsecratio 169",
     "shared": [
      "ακαθα",
@@ -11389,14 +11248,14 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 45.53,
-    "place": "Ἱερεμίας 38:13",
+    "score": 39.48,
+    "place": "Τωβίτ 13:10",
     "shared": [
      "αγαθω",
      "αγαπη",
-     "καρπο",
-     "μακρο",
-     "τουτο"
+     "βασιλ",
+     "θεου",
+     "μακρο"
     ],
     "reached": false
    },
@@ -11413,15 +11272,15 @@
     "reached": true
    },
    "Philo": {
-    "score": 54.18,
-    "place": "De_specialibus_legibus_lib_i_iv_ 193",
+    "score": 52.94,
+    "place": "De_plantatione 73",
     "shared": [
      "αγαθω",
-     "ειπον",
-     "ειρην",
      "θεου",
-     "κωμοι",
-     "πνευμ",
+     "καρπο",
+     "κληρο",
+     "ομοια",
+     "τοιαυ",
      "τουτο"
     ],
     "reached": false
@@ -11486,14 +11345,14 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 45.53,
-    "place": "Ἱερεμίας 38:13",
+    "score": 39.48,
+    "place": "Τωβίτ 13:10",
     "shared": [
      "αγαθω",
      "αγαπη",
-     "καρπο",
-     "μακρο",
-     "τουτο"
+     "βασιλ",
+     "θεου",
+     "μακρο"
     ],
     "reached": false
    },
@@ -11509,16 +11368,16 @@
     "reached": false
    },
    "Philo": {
-    "score": 62.5,
-    "place": "De_specialibus_legibus_lib_i_iv_ 193",
+    "score": 60.86,
+    "place": "De_plantatione 73",
     "shared": [
      "αγαθω",
-     "ειπον",
-     "ειρην",
      "θεου",
-     "κωμοι",
-     "νομοσ",
-     "πνευμ",
+     "καρπο",
+     "κληρο",
+     "ομοια",
+     "τοιαυ",
+     "τοιου",
      "τουτο"
     ],
     "reached": false
@@ -11583,13 +11442,12 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 38.24,
-    "place": "Ἱερεμίας 38:13",
+    "score": 30.38,
+    "place": "Ἱερεμίας 40:10",
     "shared": [
      "αγαθω",
-     "αγαπη",
-     "καρπο",
-     "μακρο"
+     "ειρην",
+     "χρηστ"
     ],
     "reached": false
    },
@@ -11604,14 +11462,15 @@
     "reached": false
    },
    "Philo": {
-    "score": 44.67,
-    "place": "De_specialibus_legibus_lib_i_iv_ 103",
+    "score": 45.51,
+    "place": "De_specialibus_legibus_lib_i_iv_ 192",
     "shared": [
-     "εγκρα",
+     "αγαθω",
+     "ειρην",
      "θυμια",
-     "μακρο",
      "νομοσ",
-     "χρηστ"
+     "πνευμ",
+     "συν"
     ],
     "reached": false
    },
@@ -11672,13 +11531,9 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 20.42,
-    "place": "Ὠδαί 13:78",
-    "shared": [
-     "ιησου",
-     "πνευμ",
-     "χριστ"
-    ],
+    "score": 0.0,
+    "place": null,
+    "shared": [],
     "reached": false
    },
    "catholic letters": {
@@ -11693,12 +11548,12 @@
     "reached": false
    },
    "Philo": {
-    "score": 31.96,
-    "place": "De_somniis_lib_i_ii_ 14",
+    "score": 32.38,
+    "place": "De_gigantibus 18",
     "shared": [
-     "εγκρα",
      "θυμια",
      "πνευμ",
+     "σαρκα",
      "τοιου"
     ],
     "reached": false
@@ -11754,13 +11609,9 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 24.72,
-    "place": "Σουζάννα_(translatio_Graeca) 1:48",
-    "shared": [
-     "αλληλ",
-     "θυμια",
-     "πνευμ"
-    ],
+    "score": 0.0,
+    "place": null,
+    "shared": [],
     "reached": false
    },
    "catholic letters": {
@@ -11775,7 +11626,7 @@
     "reached": false
    },
    "Philo": {
-    "score": 35.76,
+    "score": 36.64,
     "place": "De_specialibus_legibus_lib_i_iv_ 209",
     "shared": [
      "αλληλ",
@@ -11840,13 +11691,12 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 37.46,
-    "place": "Σοφία_Σαλομῶντος 17:15",
+    "score": 31.17,
+    "place": "Μακκαβαίων_Δ΄ 8:18",
     "shared": [
-     "λημφθ",
-     "πνευμ",
-     "ρωποσ",
-     "τοιου"
+     "αδελφ",
+     "καλου",
+     "κενοδ"
     ],
     "reached": false
    },
@@ -11861,7 +11711,7 @@
     "reached": false
    },
    "Philo": {
-    "score": 44.24,
+    "score": 45.29,
     "place": "De_mutatione_nominum 225",
     "shared": [
      "κενοδ",
@@ -11921,14 +11771,12 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 46.59,
-    "place": "Σοφία_Σαλομῶντος 17:15",
+    "score": 31.17,
+    "place": "Μακκαβαίων_Δ΄ 8:18",
     "shared": [
-     "λημφθ",
-     "νομον",
-     "πνευμ",
-     "ρωποσ",
-     "τοιου"
+     "αδελφ",
+     "καλου",
+     "κενοδ"
     ],
     "reached": false
    },
@@ -11943,7 +11791,7 @@
     "reached": false
    },
    "Philo": {
-    "score": 55.93,
+    "score": 57.11,
     "place": "De_mutatione_nominum 225",
     "shared": [
      "βαστα",
@@ -12008,14 +11856,13 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 46.59,
-    "place": "Σοφία_Σαλομῶντος 17:15",
+    "score": 31.65,
+    "place": "Μακκαβαίων_Δ΄ 13:12",
     "shared": [
-     "λημφθ",
-     "νομον",
-     "πνευμ",
-     "ρωποσ",
-     "τοιου"
+     "αδελφ",
+     "αλληλ",
+     "εαυτο",
+     "νομον"
     ],
     "reached": false
    },
@@ -12030,7 +11877,7 @@
     "reached": false
    },
    "Philo": {
-    "score": 46.9,
+    "score": 47.99,
     "place": "De_somniis_lib_i_ii_ 92",
     "shared": [
      "αδελφ",
@@ -12093,11 +11940,11 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 35.52,
-    "place": "Ἱερεμίας 38:34",
+    "score": 35.17,
+    "place": "Μακκαβαίων_Δ΄ 13:12",
     "shared": [
+     "αλληλ",
      "αστοσ",
-     "δοκιμ",
      "εαυτο",
      "νομον"
     ],
@@ -12114,7 +11961,7 @@
     "reached": false
    },
    "Philo": {
-    "score": 48.91,
+    "score": 50.12,
     "place": "Quis_rerum_divinarum_heres_sit 217",
     "shared": [
      "αλληλ",
@@ -12178,12 +12025,12 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 32.64,
-    "place": "Ἱερεμίας 17:23",
+    "score": 30.69,
+    "place": "Παροιμίαι 13:5",
     "shared": [
-     "βαστα",
-     "εργον",
-     "καυχη"
+     "εαυτο",
+     "εξει",
+     "μηδεν"
     ],
     "reached": false
    },
@@ -12198,15 +12045,15 @@
     "reached": false
    },
    "Philo": {
-    "score": 45.91,
-    "place": "De_migratione_Abrahami 117",
+    "score": 42.51,
+    "place": "Quis_rerum_divinarum_heres_sit 215",
     "shared": [
      "δοκει",
      "δοκιμ",
+     "εαυτο",
      "εργον",
      "ετερο",
-     "ιδιον",
-     "μηδεν"
+     "μονον"
     ],
     "reached": false
    },
@@ -12252,12 +12099,11 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 40.34,
-    "place": "Ἱερεμίας 17:23",
+    "score": 30.24,
+    "place": "Ἱερεμίας 17:21",
     "shared": [
      "βαστα",
      "εργον",
-     "καυχη",
      "λογον"
     ],
     "reached": false
@@ -12273,13 +12119,13 @@
     "reached": false
    },
    "Philo": {
-    "score": 48.78,
-    "place": "De_mutatione_nominum 225",
+    "score": 46.87,
+    "place": "Legum_allegoriarum_libri_i_iii 87",
     "shared": [
      "αγαθο",
-     "αστοσ",
-     "βαστα",
-     "εργον",
+     "εαυτο",
+     "εξει",
+     "ιδιον",
      "κοινω",
      "μονον"
     ],
@@ -12335,11 +12181,11 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 30.94,
-    "place": "Ἠσαΐας 19:13",
+    "score": 30.64,
+    "place": "Ἔσδρας_Αʹ 4:5",
     "shared": [
-     "πλανα",
-     "ρωποσ",
+     "θερισ",
+     "λογον",
      "σπειρ"
     ],
     "reached": false
@@ -12355,15 +12201,14 @@
     "reached": false
    },
    "Philo": {
-    "score": 44.16,
-    "place": "De_sacrificiis_Abelis_et_Caini 100",
+    "score": 41.41,
+    "place": "Quod_deterius_potiori_insidiari_soleat 9",
     "shared": [
      "αγαθο",
-     "θεοσ",
+     "βαστα",
      "ιδιον",
-     "κοινω",
-     "ρωποσ",
-     "σπειρ"
+     "λογον",
+     "ρωποσ"
     ],
     "reached": false
    },
@@ -12413,7 +12258,7 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 39.92,
+    "score": 40.47,
     "place": "Ψαλμοὶ_Σαλομῶντος 4:7",
     "shared": [
      "ζωην",
@@ -12435,8 +12280,8 @@
     "reached": false
    },
    "Philo": {
-    "score": 57.69,
-    "place": "Legum_allegoriarum_libri_i_iii 35",
+    "score": 51.96,
+    "place": "Legum_allegoriarum_libri_i_iii 36",
     "shared": [
      "αγαθο",
      "εαυτο",
@@ -12444,8 +12289,7 @@
      "θεοσ",
      "λογον",
      "μυκτη",
-     "πνευμ",
-     "ρωποσ"
+     "πνευμ"
     ],
     "reached": false
    },
@@ -12502,14 +12346,13 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 46.69,
-    "place": "Ἠσαΐας 19:13",
+    "score": 40.47,
+    "place": "Ψαλμοὶ_Σαλομῶντος 4:7",
     "shared": [
-     "πλανα",
-     "πνευμ",
-     "ποιου",
-     "ρωποσ",
-     "σπειρ"
+     "ζωην",
+     "θεοσ",
+     "μυκτη",
+     "σαρκο"
     ],
     "reached": false
    },
@@ -12525,15 +12368,14 @@
     "reached": false
    },
    "Philo": {
-    "score": 45.42,
-    "place": "Quis_rerum_divinarum_heres_sit 55",
+    "score": 38.61,
+    "place": "Legum_allegoriarum_libri_i_iii 36",
     "shared": [
      "εαυτο",
      "ζωην",
-     "πνευμ",
-     "ρωποσ",
-     "σαρκο",
-     "σπειρ"
+     "θεοσ",
+     "μυκτη",
+     "πνευμ"
     ],
     "reached": false
    },
@@ -12594,7 +12436,7 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 50.27,
+    "score": 51.41,
     "place": "Ἔσδρας_Αʹ 4:5",
     "shared": [
      "εργαζ",
@@ -12618,17 +12460,16 @@
     "reached": true
    },
    "Philo": {
-    "score": 59.45,
-    "place": "De_virtutibus 131",
+    "score": 51.09,
+    "place": "Quod_omnis_probus_liber_sit 25",
     "shared": [
      "αιωνι",
      "εαυτο",
      "καιρο",
-     "καιρω",
-     "μαλισ",
      "οικει",
-     "τουσ",
-     "φθορα"
+     "παντα",
+     "πνευμ",
+     "σαρκα"
     ],
     "reached": false
    },
@@ -12692,7 +12533,7 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 41.06,
+    "score": 42.05,
     "place": "Μακκαβαίων_Βʹ 8:7",
     "shared": [
      "εγραψ",
@@ -12714,16 +12555,15 @@
     "reached": false
    },
    "Philo": {
-    "score": 51.73,
-    "place": "De_sacrificiis_Abelis_et_Caini 83",
+    "score": 47.3,
+    "place": "Quis_rerum_divinarum_heres_sit 20",
     "shared": [
-     "αγαθο",
-     "ιδετε",
+     "αρα",
+     "εγραψ",
      "μαλισ",
      "οικει",
      "παντα",
-     "ποιου",
-     "τουσ"
+     "πιστε"
     ],
     "reached": false
    },
@@ -12787,7 +12627,7 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 46.07,
+    "score": 47.03,
     "place": "Γένεσις 34:21",
     "shared": [
      "μονον",
@@ -12811,17 +12651,17 @@
     "reached": false
    },
    "Philo": {
-    "score": 65.33,
-    "place": "De_sacrificiis_Abelis_et_Caini 83",
+    "score": 60.18,
+    "place": "De_gigantibus 36",
     "shared": [
      "αγαθο",
-     "ιδετε",
-     "μαλισ",
+     "καιρο",
+     "μονον",
      "οικει",
+     "οσοι",
+     "ουτοι",
      "παντα",
-     "σαρκι",
-     "τεμνε",
-     "τουσ"
+     "σαρκι"
     ],
     "reached": false
    },
@@ -12880,7 +12720,7 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 39.74,
+    "score": 40.56,
     "place": "Γένεσις 34:21",
     "shared": [
      "αυτοι",
@@ -12901,13 +12741,14 @@
     "reached": false
    },
    "Philo": {
-    "score": 41.46,
-    "place": "De_specialibus_legibus_lib_i_iv_ 198",
+    "score": 41.78,
+    "place": "De_gigantibus 36",
     "shared": [
-     "γκαζο",
+     "αυτοι",
      "μονον",
-     "τεμνε",
-     "τεμνο"
+     "οσοι",
+     "ουτοι",
+     "σαρκι"
     ],
     "reached": false
    },
@@ -12961,7 +12802,7 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 39.74,
+    "score": 40.56,
     "place": "Γένεσις 34:21",
     "shared": [
      "αυτοι",
@@ -12984,15 +12825,14 @@
     "reached": false
    },
    "Philo": {
-    "score": 46.89,
-    "place": "De_agricultura 51",
+    "score": 43.38,
+    "place": "De_somniis_lib_i_ii_ 178",
     "shared": [
-     "γκαζο",
-     "κοσμο",
-     "κοσμω",
-     "κυριο",
+     "γενοι",
+     "εμοι",
      "μονον",
-     "νομον"
+     "οσοι",
+     "φυλασ"
     ],
     "reached": false
    },
@@ -13053,13 +12893,12 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 44.87,
-    "place": "Ἠσαΐας 66:23",
+    "score": 40.53,
+    "place": "Ἱερεμίας 9:25",
     "shared": [
-     "εμοι",
-     "καινη",
+     "ακροβ",
+     "καυχα",
      "κυριο",
-     "ουτε",
      "σαρκι"
     ],
     "reached": false
@@ -13077,7 +12916,7 @@
     "reached": false
    },
    "Philo": {
-    "score": 43.32,
+    "score": 44.3,
     "place": "De_confusione_linguarum 191",
     "shared": [
      "αυτοι",
@@ -13140,17 +12979,14 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 55.16,
-    "place": "Ὠδαί 13:79",
+    "score": 45.48,
+    "place": "Ἱερεμίας 9:25",
     "shared": [
-     "ειρην",
+     "ακροβ",
      "ελεοσ",
-     "θεου",
-     "ιησου",
      "ισραη",
-     "κοσμο",
-     "κυριο",
-     "χριστ"
+     "καυχα",
+     "κυριο"
     ],
     "reached": false
    },
@@ -13168,7 +13004,7 @@
     "reached": true
    },
    "Philo": {
-    "score": 48.15,
+    "score": 49.12,
     "place": "Quis_rerum_divinarum_heres_sit 206",
     "shared": [
      "ειρην",
@@ -13234,14 +13070,13 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 38.1,
-    "place": "The_Old_Testament_in_Greek 6:12",
+    "score": 35.96,
+    "place": "The_Old_Testament_in_Greek 5:3",
     "shared": [
-     "θεου",
+     "ακροβ",
      "ιησου",
      "ισραη",
-     "λοιπο",
-     "μηδει"
+     "οσοι"
     ],
     "reached": false
    },
@@ -13258,12 +13093,12 @@
     "reached": false
    },
    "Philo": {
-    "score": 47.61,
-    "place": "De_opificio_mundi 85",
+    "score": 48.43,
+    "place": "De_specialibus_legibus_lib_i_iv_ 163",
     "shared": [
-     "βαστα",
-     "κτισι",
-     "ουτε",
+     "κανον",
+     "λοιπο",
+     "μηδει",
      "στοιχ",
      "σωματ"
     ],
@@ -13327,20 +13162,17 @@
     "reached": true
    },
    "Septuagint": {
-    "score": 63.46,
-    "place": "Ὠδαί 13:79",
+    "score": 40.13,
+    "place": "Παραλειπομένων_Αʹ 16:40",
     "shared": [
-     "αμην",
-     "ειρην",
+     "αδελφ",
      "ελεοσ",
      "θεου",
-     "ιησου",
      "ισραη",
      "κυριο",
-     "πνευμ",
-     "χριστ"
+     "λοιπο"
     ],
-    "reached": true
+    "reached": false
    },
    "catholic letters": {
     "score": 45.07,
@@ -13358,7 +13190,7 @@
     "reached": true
    },
    "Philo": {
-    "score": 47.51,
+    "score": 48.43,
     "place": "De_specialibus_legibus_lib_i_iv_ 163",
     "shared": [
      "κανον",
@@ -13427,14 +13259,13 @@
     "reached": false
    },
    "Septuagint": {
-    "score": 34.88,
-    "place": "Ὠδαί 13:78",
+    "score": 34.84,
+    "place": "Ἔσδρας_Βʹ 15:13",
     "shared": [
+     "αδελφ",
      "αμην",
-     "ιησου",
-     "κυριο",
-     "πνευμ",
-     "χριστ"
+     "κοπου",
+     "κυριο"
     ],
     "reached": false
    },
@@ -13451,13 +13282,12 @@
     "reached": false
    },
    "Philo": {
-    "score": 29.14,
-    "place": "De_mutatione_nominum 221",
+    "score": 29.25,
+    "place": "De_specialibus_legibus_lib_i_iv_ 101",
     "shared": [
-     "κυριο",
+     "εχετω",
      "μηδει",
-     "σωματ",
-     "χαρισ"
+     "σωματ"
     ],
     "reached": false
    },
@@ -13509,15 +13339,15 @@
   "G1": false,
   "G1_detail": {
    "3:6": [
-    "Βασιλειῶν_Γʹ 10:8",
-    false
+    "Γένεσις 15:5",
+    true
    ],
    "3:8": [
-    "Βασιλειῶν_Γʹ 10:8",
+    "Τωβίτ 13:5",
     false
    ],
    "3:10": [
-    "Ἔσδρας_Βʹ 18:13",
+    "Δευτερονόμιον 28:1",
     false
    ],
    "3:11": [
@@ -13529,7 +13359,7 @@
     false
    ],
    "3:13": [
-    "Ἠσαΐας 65:23",
+    "The_Old_Testament_in_Greek 9:6",
     false
    ],
    "4:27": [
@@ -13545,15 +13375,15 @@
     true
    ]
   },
-  "G1_n": 2,
+  "G1_n": 3,
   "G2": false,
   "G3": false,
   "G4": false,
-  "G4_share": 0.349,
-  "G5": true,
+  "G4_share": 0.376,
+  "G5": false,
   "reach": {
    "Revelation": 21,
-   "Septuagint": 10,
+   "Septuagint": 14,
    "catholic letters": 32,
    "Philo": 0,
    "Josephus": 0,
@@ -13561,16 +13391,14 @@
    "Sibyllines (OCR)": 3,
    "Scrolls": 8
   },
-  "union": 52,
+  "union": 56,
   "rev_only": [
    "Gal 1:9",
    "Gal 1:15",
    "Gal 1:16",
    "Gal 1:19",
    "Gal 2:3",
-   "Gal 2:13",
    "Gal 2:19",
-   "Gal 3:15",
    "Gal 4:15",
    "Gal 4:22",
    "Gal 4:23"
@@ -13584,16 +13412,18 @@
     "Gal 1:16",
     "Gal 1:19",
     "Gal 2:3",
-    "Gal 2:13",
     "Gal 2:19",
-    "Gal 3:15",
     "Gal 4:15",
     "Gal 4:22",
     "Gal 4:23"
    ],
    "Septuagint": [
+    "Gal 3:11",
+    "Gal 4:8",
     "Gal 4:28",
-    "Gal 4:29"
+    "Gal 4:29",
+    "Gal 4:30",
+    "Gal 4:31"
    ],
    "catholic letters": [
     "Gal 1:1",
@@ -13658,7 +13488,6 @@
    "Gal 3:3",
    "Gal 3:4",
    "Gal 3:8",
-   "Gal 3:11",
    "Gal 3:12",
    "Gal 3:13",
    "Gal 3:19",
@@ -13675,7 +13504,6 @@
    "Gal 4:3",
    "Gal 4:4",
    "Gal 4:5",
-   "Gal 4:8",
    "Gal 4:9",
    "Gal 4:10",
    "Gal 4:11",
@@ -13688,8 +13516,6 @@
    "Gal 4:21",
    "Gal 4:24",
    "Gal 4:25",
-   "Gal 4:30",
-   "Gal 4:31",
    "Gal 5:1",
    "Gal 5:2",
    "Gal 5:3",

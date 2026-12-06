@@ -40,3 +40,8 @@ This reading was made after the run, and it is not counted. Of the five verses s
 3.4 **Orientation (C3)** points the predicted way but cannot be decided on 14 fields.
 
 3.5 **Limits.** Our layer is one reading by one model family. The readers did not know the hypothesis, and no reader read both texts. On our reading alone (11 fields) the direction of every score is the same as on the decisive attachment: C1 below the null, C2 holding. That is the check that the result is not one source's habit.
+
+
+## Rerun on the repaired seats, 6 December 2026
+
+COMP-03 rerun unchanged after the Swete and Philo seat repairs (both had read their apparatus into the text). The first run stays in git history (revelationfirst 2dbfab5). One verdict moves: under "ours alone (probable, certain)" C3 goes from not holding to holding (Revelation more salient in 3 fields, Galatians in 1, from 3 and 3), with sign p 0.31, still undecidable. The other verdicts are unchanged.

@@ -94,3 +94,13 @@ In run N (no NT backoff), Revelation stands at 15 against 12.1: excess 2.9, just
 - These seven Revelation units in sayings' top fives are places to read, not tested pairs.
 
 **Standing.** THO-03 is the Thomas layer for the whole map: calibrated by rank, frame-free. Its tested rows enter with obs, exp and excess.
+
+
+## 6. THO-03 rerun on the repaired Philo seat, 6 December 2026
+
+THO-03 was rerun unchanged after the Philo seat repair (see MAP-TS-RESULTS §6). The first run stays in git history (revelationfirst 2dbfab5).
+- **Calibration unchanged:** 58 of 77 named Synoptic loci in the top 100; median rank 7; the null share moves from 4.0% to 4.4%. It holds.
+- **The tested set changes.**
+  - Run D tested 7 before: John, Luke, Matthew, Mark, Revelation, LXX Ezekiel, 1 John. It now tests 6: Luke 77 against 62.5, John 77 against 64.5, Matthew, Mark, LXX Ezekiel, 1 John. **Revelation leaves run D's tested set** (it had been 16 against 12.1).
+  - Run N (NT-derived roots removed) tested Luke, John, Matthew, Mark, 1 John. It now tests Luke, John, Matthew, Mark and **Revelation** (15 against 11.9).
+  - Revelation's place in THO-03 was already marked as resting partly on NT-derived roots. On the repaired seat it stands in run N and not in run D: the reverse of the first run. **Revelation stands at the entry line in both runs.**

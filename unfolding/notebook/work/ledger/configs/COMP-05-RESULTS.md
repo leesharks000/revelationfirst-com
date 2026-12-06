@@ -43,3 +43,8 @@ The segmentation: the open and closed paragraphs of the Leningrad Codex (WLC, se
 ## 4. Limits
 
 Rows in the excluded books leave the test: 219 of Revelation's and 28 of Galatians' on the decisive attachment, Exodus, Jeremiah and Daniel among them. The mapping is by identity of chapter and verse; where Swete's verse division departs from the Hebrew inside an included book, a verse may fall in a neighbouring paragraph. The segmentation was unseen; the attachments were not (SEAL §5.4).
+
+
+## Rerun on the repaired seats, 6 December 2026
+
+COMP-05 rerun unchanged after the Swete and Philo seat repairs. The first run stays in git history (revelationfirst 2dbfab5). The observed counts are the same in every arm. The across-episode excess strengthens: received + ours (all) E2 z 2.78 → 3.15; decisive E2 1.77 → 2.12. The within-episode arms stay at chance.

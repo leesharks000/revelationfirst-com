@@ -50,3 +50,11 @@ The author, 21:36: "if galatians is citing verses of a chapter, and revelation c
 - across a book, do the two texts take different paragraphs of the same chapter.
 
 To be sealed before any paragraph is mapped to Swete's numbering.
+
+
+## Rerun on the repaired seats, 6 December 2026
+
+COMP-04 rerun unchanged after the Swete and Philo seat repairs. The first run stays in git history (revelationfirst 2dbfab5). The observed counts are the same in every arm; the null means fall, so every z moves toward zero.
+- Decisive, five inspected verses removed: z −2.52 → −2.51, p 0.0044 unchanged.
+- **Received + ours (all confidences), five removed: z −2.00 → −1.71, p 0.0265 → 0.0572.** This arm crosses 0.05.
+- Ours alone, five removed: p 0.084 → 0.123.

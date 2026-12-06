@@ -1,30 +1,30 @@
 {
- "nodes": 439,
+ "nodes": 432,
  "by_corpus": {
   "NT": 27,
   "Thomas": 1,
   "LXX": 51,
-  "Scrolls": 322,
+  "Scrolls": 315,
   "Philo": 31,
   "Josephus": 4,
   "other": 3
  },
- "cells": 11485,
+ "cells": 10025,
  "cells_by_layer": {
   "R1": 240,
   "RCV": 249,
   "OURS": 69,
-  "CFG": 2761,
-  "PHR": 583,
+  "CFG": 2160,
+  "PHR": 665,
   "REL": 351,
   "RELr": 351,
   "RELn": 351,
-  "TS3": 7806,
-  "THO3": 108
+  "TS3": 6899,
+  "THO3": 107
  },
  "tested_by_layer": {
-  "TS3": 1329,
-  "THO3": 7
+  "TS3": 1192,
+  "THO3": 6
  },
  "not_in_any_symmetric_instrument": [
   "Scroll 4Q164",

@@ -121,3 +121,12 @@ The three changes, together:
 ## 5. Next
 - **Integration.** Put MAP-TS-03's pairs and THO-02's rows into `whole/` (build_whole stage 1) as tested layers, carrying obs, exp, z/excess and the seal.
 - **Read the strongest NT–scroll pairs as places,** using the verse–line links behind them: 4Q225 with Romans 4 and Galatians 3; 4Q521 with Galatians; 11Q17 and 4Q405 with Revelation; 11Q14 and 4Q285 with John.
+
+
+## 6. Rerun on the repaired seats, 6 December 2026
+
+The Philo seat had read the Cohn–Wendland apparatus into 1,874 of 7,901 sections (39% of its characters). It was repaired on 6 December (alexanarch, `data/corpora/philo/source.json`, errata). MAP-TS-03 was rerun unchanged on the repaired seat. Its first run (`mapts03.json` at revelationfirst 2dbfab5) already stood on the repaired Swete seat. The rerun replaces `mapts03.json`; the first run stays in git history.
+- **Calibration unchanged:** P1 8 of 10 (B 8, C 7), and P2 as before. The instrument still calibrates.
+- **Tested cells (obs ≥ 5, z ≥ 3): 1,329 → 1,192.** Philo cells go from 567 to 411. The others shift as well, because the contingency expectation takes its margins from every text.
+- **Revelation's partners hold and strengthen:** 11Q17 z 16.2 (was 15.5), 4Q405 11.2 (9.5), 4Q365, 4Q525, 4Q432.
+- **John's partners hold:** 11Q14, 4Q285, 4Q223–224, 4Q252, 4Q163, 4Q321. 4Q270 and CD now enter.

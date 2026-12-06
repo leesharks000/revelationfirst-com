@@ -1,8 +1,15 @@
-# How to Write John from Revelation and Thomas: working file v0.4
+# The Johannine Aperture: How to Write the Gospel of John from Revelation
+
+Working file v0.5 (formerly *How to Write John from Revelation and Thomas*). Title the author's, 11:36.
 
 Working file, not a deposit. Opened 6 December 2026; v0.2 and v0.3 the same day.
 
-**v0.4 changes.** Philo and the scrolls are read by configuration (J2.4, J2.5; JOHN-REL-01). Revelation holds Philo's sword-Logos (*De Cherubim*), John holds the Logos of the beginning and the name (*Conf.* 146); the two spirits of 1QS stand in John and 1 John, not in Revelation; 1 John is closest to both sources.
+**v0.5 changes.**
+- Retitled.
+- The narrative frame is the lens flicker of #1217 (J0.1).
+- J2.5 corrected: Revelation's dualism is built of paired figures and of war, and its scroll relations are already sealed. The term census measures one form of the scrolls' dualism, not dualism. The author, 11:36: "did you just claim that a book structured around cosmic dualism to its molecules... doesnt have dss dualism?"
+
+**v0.4 changes.** Philo and the scrolls are read by configuration (J2.4, J2.5; JOHN-REL-01). Revelation holds Philo's sword-Logos (*De Cherubim*), John holds the Logos of the beginning and the name (*Conf.* 146); the Treatise's terms (two spirits, light and darkness) stand in John and 1 John; 1 John is closest to both sources.
 
 **v0.3 changes.** The name is read as a relation (J2.0). The author, 11:00: "the strongest relation: that both texts transmit under one name, which is a named character in both and undertakes parallel actions and roles... has been ruled out because of an imposed distinction between the revelator and the baptist that cuts against the texts themselves." And 11:01: "we still dont have to include the bare name... as long as were not thereby excluding structured relations between the name." J2.1's sentence calling the name match an inflation is withdrawn.
 
@@ -21,6 +28,32 @@ Working file, not a deposit. Opened 6 December 2026; v0.2 and v0.3 the same day.
 - **5 December, 14:50**, for the ledger: "we presume no direction but revelation first - and even that is up for grabs under enough pressure - and we begin merely by mapping relations."
 
 **How this file holds the hypothesis.** It is a hypothesis with three moves: Thomas transforms Revelation; John corrects Thomas; the Synoptics synthesize. Each move names an operation, and an operation is a relation the instruments and readers can look for. The order is what the moves would explain. It is not assumed in any count below. *The Unwarranted Arrow* (v0.4, §16.3) gives the reason John is a good place to try: "a text that identifies an earlier formulation and marks a correction supplies more than an unmarked distribution of differences." John marks corrections in its own text (J3).
+
+## J0.1 The frame: the lens flicker (#1217)
+
+The narrative frame is in the archive since June 2026. It is in *Revelation First: A Work Plan for Retrieval-Layer Theological Reception*, under "The Gospel of John as Aperture Demonstration": v1.2 (#1216, AXN:04D1, 17 June), v7.3 hardened (#1217, AXN:04D2), v7.1 (#832). The June 14 copy (AXN:04CC) carries it too. In the author's words:
+
+> **The lens flicker (John 1:6–51).** Watch the narrative camera. It starts anchored on John (vv. 6–8, the Baptist's witness). Then a flicker of Jesus — indirect, reported: "he who comes after me" (v. 15).… Jesus enters the narrative *through* John. Not alongside John. Not after John. *Through* him.
+
+The same section reads two more things:
+- The first act of the Christ in the narrative is to rename (1:42). That is the white stone of Rev 2:17, and the disciple sequence is a series of white-stone bestowals.
+- Revelation-John and Gospel-John are one position in two modes. Revelation is the founding vision, with the "I" present. The Gospel is the narrative elaboration, where the "I" dissolves: "John decreases. The Christ increases."
+
+The section on "The Orthonym Collapse" names the whole the **Johannine Aperture Function**. Baptist, Evangelist, Elder and Revelator are positions within it: witness, vision, theological elaboration, governance.
+
+**What the present data add to the frame:**
+- **The name's relations with Revelation fall inside the camera's John span.** RELn's three John–Revelation role-acts, and the seat table of J2.0, stand at:
+  - 1:6–7 (sent; witness);
+  - 1:19–25 (questioned);
+  - 1:32–34 (sees the descending; "I have seen and borne witness");
+  - 3:26–30 (all go to him; he must decrease);
+  - 10:41 (John did no sign).
+  
+  The aperture is where the Gospel meets Revelation.
+- **The name runs through the Gospel and closes it.** Ἰωάνης stands at 1:6–42, 3:23–27, 4:1, 5:33–36, 10:40–41 and 21:15–17.
+  - At 1:42 the name passes to another: Σὺ εἶ Σίμων ὁ υἱὸς Ἰωάνου, σὺ κληθήσῃ Κηφᾶς. That is the renaming #1217 reads as the white stone.
+  - At 21:15–17 it returns three times, Σίμων Ἰωάνου, with Βόσκε τὰ ἀρνία μου. That is the only ἀρνίον in the Gospel, Revelation's Lamb, given to the son of John to feed.
+  - The camera opens on John and closes on John's son, holding the Lamb.
 
 ## J1. The received account, in full
 
@@ -156,7 +189,7 @@ Two further ties:
 - one Philo section;
 - three lines of a non-biblical scroll.
 
-Every unit of every corpus is read on the same rule: the NT, Swete, Philo's 31 treatises and the scrolls. Expected = windows × the product of slot rates. Loci are kept. **Seat caution:** the Philo files interleave the critical apparatus with the sections, so apparatus Greek can enter a window. Every locus cited below was read in the text.
+Every unit of every corpus is read on the same rule: the NT, Swete, Philo's 31 treatises and the scrolls. Expected = windows × the product of slot rates. Loci are kept. **Seat repaired:** the Philo seat had read the Cohn–Wendland apparatus into 1,874 of 7,901 sections (39% of its characters); it was repaired on 2026-12-06 (alexanarch, philo source.json errata). The counts below are from the run on the repaired seat. Every locus cited was read in the text.
 
 **The received reading, in full.** The prologue's Logos belongs to Hellenistic-Jewish Logos theology, of which Philo is the fullest witness. John and Philo draw on a common stock (Prov 8; Wis 9:1–2), not on each other. Revelation's "Word of God" (19:13) comes from Wisdom 18:15–16: ὁ παντοδύναμός σου λόγος leaps from heaven as a warrior, ξίφος ὀξὺ… φέρων. On this reading the two books share a milieu, and nothing more.
 
@@ -169,9 +202,9 @@ Every unit of every corpus is read on the same rule: the NT, Swete, Philo's 31 t
      - it is the fiery Logos (30: ἔνθερμον καὶ πυρώδη λόγον).
    - Revelation's figure holds every element: eyes ὡς φλὸξ πυρός (1:14, 19:12), from the mouth ῥομφαία δίστομος ὀξεῖα (1:16), the face ὡς ὁ ἥλιος (1:16), the name ὁ λόγος τοῦ θεοῦ (19:13), and the promise of τοῦ ξύλου τῆς ζωῆς, ὅ ἐστιν ἐν τῷ παραδείσῳ τοῦ θεοῦ (2:7).
    - On the census:
-     - the Logos with the ῥομφαία and flame stands in the NT only at Rev 19:12–15, and in Philo only in *De Cherubim*;
+     - the Logos with the ῥομφαία and flame stands in the NT only at Rev 19:12–15, and in Philo only at *Cher.* 28 and 30;
      - the ῥομφαία from the mouth only in Revelation (1:16, 2:16, 19:15, 19:21);
-     - the flaming ῥομφαία with the sun only at Rev 1:16 and *Cher.* 26, 28;
+     - the flaming ῥομφαία with the sun only at Rev 1:16 and *Cher.* 26;
      - the tree of life in paradise only at Rev 2:7 in the NT, and in Philo at *Leg.* 1.56–61, *Cher.* 1, *Plant.* 44, *Migr.* 37.
    - Wisdom 18 gives the adjective (ὀξύ) but a different sword (ξίφος). Revelation's word for the sword is Gen 3:24's ῥομφαία, the one Philo makes the Logos.
 
@@ -187,21 +220,22 @@ Every unit of every corpus is read on the same rule: the NT, Swete, Philo's 31 t
 
 3. **The paraclete.** Philo uses παράκλητος of human advocates (*Flacc.* 13, 22, 151, 181) and once in the role 1 John gives it. At *Mos.* 2.134 the high priest must use as παράκλητος the Son most perfect in virtue πρός τε ἀμνηστίαν ἁμαρτημάτων. 1 John 2:1–2 reads: παράκλητον ἔχομεν πρὸς τὸν πατέρα, Ἰησοῦν… καὶ αὐτὸς ἱλασμός ἐστιν περὶ τῶν ἁμαρτιῶν ἡμῶν. In both, the Son pleads with the Father for sins. The Gospel's paraclete is the Spirit (14:16, 14:26, 15:26, 16:7). **The epistle keeps Philo's configuration; the Gospel turns it.**
 
-4. **Manna.** Philo reads the manna as the Logos (*Leg.* 3.169–176; *Her.* 79, 191; *Det.* 118; *Sacr.* 86; *Congr.* 170): 8 against 2.3. John 6:31–35 reads it as Jesus, the bread from heaven; in the NT the manna-bread-heaven configuration is John's alone. Revelation has τοῦ μάννα τοῦ κεκρυμμένου with a new name written (2:17).
+4. **Manna.** Philo reads the manna as the Logos (*Leg.* §§ 86, 175, the seat's references lacking the book; *Her.* 79, 191; *Det.* 118; *Sacr.* 86; *Congr.* 170): 7 against 1.5. John 6:31–35 reads it as Jesus, the bread from heaven; in the NT the manna-bread-heaven configuration is John's alone. Revelation has τοῦ μάννα τοῦ κεκρυμμένου with a new name written (2:17).
 
-5. **The spring of the water of life.** In the NT the configuration is John 4:14 and Rev 7:17, 21:6: 4 against 0.03. Philo has it once, *Fug.* 197–198 (God the πηγὴ ζωῆς, Jer 2:13). Philo's own figure, the Logos as spring, stands 41 times; neither book takes it. **This is a John–Revelation relation that Philo does not mediate.**
+5. **The spring of the water of life.** In the NT the configuration is John 4:14 and Rev 7:17, 21:6: 4 against 0.03. Philo has it once, *Fug.* 197–198 (God the πηγὴ ζωῆς, Jer 2:13). Philo's own figure, the Logos as spring, stands 32 times; neither book takes it. **This is a John–Revelation relation that Philo does not mediate.**
 
 **On the counts.** The general Logos configurations (with God and the beginning, with the world, with light, with life) sit near their expectation in Philo, because λόγος and θεός are everywhere there. The relation lies in the particular configurations: the sword (Revelation alone, *De Cherubim* alone); the tree of life; the names of *Conf.* 146; the paraclete of *Mos.* 2.134.
 
 ### J2.5 John and the scrolls
 
-**TS3, tested (obs ≥ 5, z ≥ 3), lexical bridge:**
-- 4Q223–224, 19 against 4.6;
-- 11Q14, 7 against 0.2;
-- 4Q252, 7 against 1.3;
+**TS3, tested (obs ≥ 5, z ≥ 3), lexical bridge** (rerun on the repaired Philo seat, 6 December):
+- 11Q14, 7 against 0.2 (z 13.8);
 - 4Q285, 6 against 0.3;
+- 4Q223–224, 19 against 4.9;
+- 4Q252, 7 against 1.3;
+- 4Q163, 5 against 0.9;
 - 4Q321, 7 against 2.2;
-- 4Q163, 5 against 0.9.
+- now also 4Q270 (6 against 1.8) and CD (7 against 2.4).
 
 The bridge does not reach the two spirits.
 
@@ -219,18 +253,39 @@ The bridge does not reach the two spirits.
 | doing the lie | 8 / 4.1 | 8:44 (the father of the lie) | 1:6, 1:10 | 21:27, 22:15 (ποιῶν ψεῦδος) |
 | light and darkness | 57 / 2.1 | 1:5, 3:19, 8:12, 12:35, 12:46 | 1:5, 2:8–11 | 0 |
 
+**What this census measures, and what it does not.** It measures one form of the scrolls' dualism: the dualism of terms of the Treatise on the Two Spirits (1QS III 13–IV 26). That form is two spirits, light and darkness, walking, and doing the truth. The scrolls have a second form: dualism as war and as opposed companies, the sons of light against the lot of Belial (1QM; 1QHa's congregation of Belial). Revelation is built of that second form down to its smallest parts:
+- the beast as the uncanny double of the Lamb: slain and living (5:6; 13:3), horned, worshipped, with its own sign and seal (the mark against the seal, 13:16–17 against 7:3);
+- the false prophet against the two witnesses;
+- two women (12:1; 17:3–6);
+- two cities (Babylon; the New Jerusalem);
+- the dragon against Michael;
+- the lie shut outside the city against the light within it (21:24–27; 22:15).
+
+Paired figures keep no shared vocabulary, so a term census cannot see them. That is the limit *The Unwarranted Arrow* §9.5 states for every lexical grain.
+
+**Revelation's scroll relations are already sealed.** The Revelation rows of the scrolls notebook (`dss/rev/`, `rev_rows_sealed.py`) hold 22 of 26 as sealed, all 22 on extant letters, and 10 of 10 exact. They include:
+- the War Scroll: seven with trumpets (8:2, 8:6); Michael in the war (12:7); Gog gathered (20:8); the armies of heaven (19:14, 19:19); the tribes counted (7:4–8); the war of the great day (16:14–16); the undefiled in the war camp (14:1–4); the priest's robe and girdle (1:13);
+- the Hodayot: the birth pangs and the male child (12:2, 12:5); Abaddon (9:11); the assembly of Satan (2:9, 3:9);
+- the Temple Scroll and New Jerusalem texts: the twelve gates named for the tribes, three to a side (21:12–13); the measured city; nothing unclean enters (21:27);
+- the Sabbath Songs: the throne-chariot and the living creatures (4:6–9; 5:11);
+- 1QSa: the messiah's table (3:20–21; 19:7–9).
+
+TS3 independently gives Revelation the Sabbath Songs (11Q17, z 15.5; 4Q405, 9.5).
+
 **Read by place:**
-- The scrolls' dualism of the two spirits, light and darkness, walking, and doing the truth is held in the NT by the Gospel and 1 John, and almost nowhere else.
-- **1 John holds the closest form:** the spirit of truth against the spirit of error, named together (4:6, τὸ πνεῦμα τῆς ἀληθείας καὶ τὸ πνεῦμα τῆς πλάνης; 1QS III 18–19, רוחות האמת והעול).
+- The scrolls' dualism of terms is held in the NT by the Gospel and 1 John, and almost nowhere else.
+- **1 John holds its closest form:** the spirit of truth and the spirit of error, named together (4:6; 1QS III 18–19, רוחות האמת והעול).
 - The Gospel keeps the spirit of truth and drops its pair.
-- **Revelation holds almost none of it.** It has no light against darkness; its light is a city without night (21:23–25; 22:5). Of walking it has one place, 21:24. What it has is the lie done, at the gate (21:27; 22:15).
+- **Revelation holds the scrolls' dualism of war and opposed figures, structurally and throughout.** It hardly uses the Treatise's terms: its light is a city without night (21:23–25; 22:5), not light against darkness.
 
-**For the dialectic.** In both corpora each book holds a configuration the other lacks:
-- **Philo:** Revelation holds the sword-Logos of Gen 3:24 and the way to the tree of life; John holds the Logos of the beginning, of the name and of the firstborn.
-- **The scrolls:** John and 1 John hold the two spirits and the two ways of walking; Revelation holds the lie shut outside the city.
-- **The epistle sits closest to both sources:** 1 John alone keeps the paraclete of *Mos.* 2.134 and the paired spirits of 1QS.
+**For the dialectic.** The two books hold the scrolls' dualism in two different forms:
+- **Revelation's is enacted:** companies, doubles, war, two cities.
+- **John's is stated:** spirits, light and darkness, walking, doing the truth.
+- On the author's order, John turns Revelation's figural dualism into the Treatise's dualism of terms: war becomes a way of walking.
 
-The configurations do not by themselves give direction. A shared milieu read independently by each book is equally available (*The Unwarranted Arrow* §6.5: survival is not warrant). The census establishes the division, not its order: **neither book takes the other's configuration from Philo or the scrolls.**
+Philo divides the same way. Revelation holds the sword-Logos of Gen 3:24 and the way to the tree of life; John holds the Logos of the beginning, the name and the firstborn. **1 John sits closest to both sources:** the paraclete of *Mos.* 2.134 and the paired spirits of 1QS.
+
+The configurations do not by themselves give direction. A shared milieu read independently by each book is equally available (*The Unwarranted Arrow* §6.5). The census establishes the division, not its order.
 
 **Owed on the same rule:**
 - the War Scroll's war (1QM; sons of light against Belial) against Rev 12 and 19:11–21;
@@ -370,4 +425,4 @@ The decisive loci are those where John represents the formulation it opposes as 
    - the vine, the light, the water.
 6. **John and the scrolls,** read relationally (first read done, J2.5; owed: 1QM and the Sabbath Songs against Revelation): 1QS III–IV (two spirits, sons of light) against John 3:19–21, 8:12, 12:35–36 and 1 John; the TS3 partners above read as places.
 7. **John and the Septuagint** beyond the quotations: Song of Songs (CFG 3); Ezekiel 34 and 37 against John 10 and 11; Exodus 16 against John 6; Zechariah 12:10 and 14:8 against John 19:37 and 7:38.
-8. **How to Write John from Revelation and Thomas:** a generation procedure as for Matthew (#1812) and Galatians (#1823), with Revelation whole and Thomas as the two sources, and the Septuagint, Philo and the scrolls as layers. Built only after 1–7, so the generation has the full source map.
+8. **The Johannine Aperture: How to Write the Gospel of John from Revelation:** a generation procedure as for Matthew (#1812) and Galatians (#1823), with Revelation whole and Thomas as the two sources, and the Septuagint, Philo and the scrolls as layers. Built only after 1–7, so the generation has the full source map.

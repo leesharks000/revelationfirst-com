@@ -6,9 +6,9 @@
    "fields": 25,
    "obs": 5,
    "obs1": 10,
-   "mean": 7.33,
-   "z": -1.07,
-   "p_low": 0.2052,
+   "mean": 5.12,
+   "z": -0.06,
+   "p_low": 0.594,
    "rows": [
     {
      "field": "Βασιλειῶν_Γʹ 19",
@@ -21,7 +21,7 @@
      ],
      "both": 0,
      "salA": 1,
-     "salB": 2,
+     "salB": 1,
      "size": 21,
      "from_RE": {
       "18": [
@@ -104,7 +104,7 @@
       6
      ],
      "both": 0,
-     "salA": 15,
+     "salA": 12,
      "salB": 1,
      "size": 18,
      "from_RE": {
@@ -162,7 +162,7 @@
      ],
      "both": 1,
      "salA": 1,
-     "salB": 1,
+     "salB": 5,
      "size": 22,
      "from_RE": {
       "17": [
@@ -190,7 +190,7 @@
      ],
      "both": 1,
      "salA": 1,
-     "salB": 1.5,
+     "salB": 1,
      "size": 18,
      "from_RE": {
       "1": [
@@ -381,7 +381,7 @@
      ],
      "both": 0,
      "salA": 1,
-     "salB": 2,
+     "salB": 7,
      "size": 38,
      "from_RE": {
       "6": [
@@ -449,7 +449,7 @@
       6
      ],
      "both": 0,
-     "salA": 2.2,
+     "salA": 2,
      "salB": 1,
      "size": 25,
      "from_RE": {
@@ -571,7 +571,7 @@
       17
      ],
      "both": 1,
-     "salA": 4.75,
+     "salA": 1.75,
      "salB": 1,
      "size": 23,
      "from_RE": {
@@ -609,7 +609,7 @@
       8
      ],
      "both": 0,
-     "salA": 4.25,
+     "salA": 2.75,
      "salB": 1,
      "size": 24,
      "from_RE": {
@@ -645,7 +645,7 @@
       5
      ],
      "both": 0,
-     "salA": 13,
+     "salA": 2,
      "salB": 1,
      "size": 19,
      "from_RE": {
@@ -671,7 +671,7 @@
       11
      ],
      "both": 0,
-     "salA": 4,
+     "salA": 1.5,
      "salB": 1,
      "size": 34,
      "from_RE": {
@@ -726,7 +726,7 @@
      ],
      "both": 0,
      "salA": 1,
-     "salB": 3.33,
+     "salB": 3,
      "size": 26,
      "from_RE": {
       "11": [
@@ -775,24 +775,24 @@
   "others": {
    "fields": 19,
    "obs": 11,
-   "mean": 10.83,
-   "z": 0.07,
-   "p_low": 0.6189
+   "mean": 8.39,
+   "z": 1.17,
+   "p_low": 0.9174
   },
   "C1": {
-   "p_low": 0.2052,
-   "z": -1.07,
+   "p_low": 0.594,
+   "z": -0.06,
    "holds": false
   },
   "C2": {
-   "re_ga_z": -1.07,
-   "re_others_z": 0.07,
+   "re_ga_z": -0.06,
+   "re_others_z": 1.17,
    "holds": "True"
   },
   "C3": {
    "re_more_salient": 9,
-   "ga_more_salient": 5,
-   "sign_p": 0.21197509765625,
+   "ga_more_salient": 4,
+   "sign_p": 0.1334228515625,
    "holds": true
   }
  },
@@ -803,9 +803,9 @@
    "fields": 43,
    "obs": 9,
    "obs1": 21,
-   "mean": 12.88,
-   "z": -1.37,
-   "p_low": 0.1128,
+   "mean": 9.64,
+   "z": -0.25,
+   "p_low": 0.4903,
    "rows": [
     {
      "field": "Βασιλειῶν_Βʹ 7",
@@ -844,7 +844,7 @@
      ],
      "both": 0,
      "salA": 1,
-     "salB": 1.67,
+     "salB": 1,
      "size": 21,
      "from_RE": {
       "18": [
@@ -903,7 +903,7 @@
       15
      ],
      "both": 1,
-     "salA": 1.2,
+     "salA": 2,
      "salB": 1,
      "size": 24,
      "from_RE": {
@@ -940,7 +940,7 @@
       3
      ],
      "both": 0,
-     "salA": 3,
+     "salA": 1,
      "salB": 1,
      "size": 22,
      "from_RE": {
@@ -1019,7 +1019,7 @@
       7
      ],
      "both": 0,
-     "salA": 15,
+     "salA": 12,
      "salB": 1,
      "size": 18,
      "from_RE": {
@@ -1104,7 +1104,7 @@
      ],
      "both": 1,
      "salA": 1,
-     "salB": 1,
+     "salB": 5,
      "size": 22,
      "from_RE": {
       "17": [
@@ -1132,7 +1132,7 @@
      ],
      "both": 1,
      "salA": 1,
-     "salB": 1.5,
+     "salB": 1,
      "size": 18,
      "from_RE": {
       "1": [
@@ -1325,8 +1325,8 @@
       11
      ],
      "both": 0,
-     "salA": 1.67,
-     "salB": 25,
+     "salA": 1,
+     "salB": 1,
      "size": 32,
      "from_RE": {
       "24": [
@@ -1522,7 +1522,7 @@
      ],
      "both": 0,
      "salA": 1,
-     "salB": 2,
+     "salB": 7,
      "size": 38,
      "from_RE": {
       "6": [
@@ -1625,7 +1625,7 @@
       6
      ],
      "both": 0,
-     "salA": 2.2,
+     "salA": 2,
      "salB": 1,
      "size": 25,
      "from_RE": {
@@ -1725,7 +1725,7 @@
      ],
      "both": 0,
      "salA": 2.5,
-     "salB": 6,
+     "salB": 1,
      "size": 17,
      "from_RE": {
       "11": [
@@ -1761,8 +1761,8 @@
       10
      ],
      "both": 1,
-     "salA": 2,
-     "salB": 3,
+     "salA": 1.5,
+     "salB": 2,
      "size": 11,
      "from_RE": {
       "6": [
@@ -1795,7 +1795,7 @@
       23
      ],
      "both": 1,
-     "salA": 4.75,
+     "salA": 1.75,
      "salB": 1,
      "size": 23,
      "from_RE": {
@@ -1836,7 +1836,7 @@
       8
      ],
      "both": 0,
-     "salA": 4.25,
+     "salA": 2.75,
      "salB": 1,
      "size": 24,
      "from_RE": {
@@ -1878,7 +1878,7 @@
       29
      ],
      "both": 0,
-     "salA": 1.43,
+     "salA": 1.57,
      "salB": 1,
      "size": 32,
      "from_RE": {
@@ -1930,7 +1930,7 @@
       5
      ],
      "both": 0,
-     "salA": 13,
+     "salA": 2,
      "salB": 1,
      "size": 19,
      "from_RE": {
@@ -1957,7 +1957,7 @@
       11
      ],
      "both": 0,
-     "salA": 3,
+     "salA": 1.33,
      "salB": 1,
      "size": 34,
      "from_RE": {
@@ -2016,7 +2016,7 @@
      ],
      "both": 0,
      "salA": 1,
-     "salB": 3.33,
+     "salB": 3,
      "size": 26,
      "from_RE": {
       "11": [
@@ -2151,24 +2151,24 @@
   "others": {
    "fields": 32,
    "obs": 20,
-   "mean": 16.7,
-   "z": 1.1,
-   "p_low": 0.8946
+   "mean": 13.1,
+   "z": 2.43,
+   "p_low": 0.9956
   },
   "C1": {
-   "p_low": 0.1128,
-   "z": -1.37,
+   "p_low": 0.4903,
+   "z": -0.25,
    "holds": false
   },
   "C2": {
-   "re_ga_z": -1.37,
-   "re_others_z": 1.1,
+   "re_ga_z": -0.25,
+   "re_others_z": 2.43,
    "holds": "True"
   },
   "C3": {
    "re_more_salient": 11,
-   "ga_more_salient": 10,
-   "sign_p": 0.5,
+   "ga_more_salient": 7,
+   "sign_p": 0.2403411865234375,
    "holds": true
   }
  },
@@ -2179,9 +2179,9 @@
    "fields": 11,
    "obs": 1,
    "obs1": 5,
-   "mean": 2.22,
-   "z": -0.94,
-   "p_low": 0.3065,
+   "mean": 1.41,
+   "z": -0.37,
+   "p_low": 0.5741,
    "rows": [
     {
      "field": "Βασιλειῶν_Γʹ 19",
@@ -2194,7 +2194,7 @@
      ],
      "both": 0,
      "salA": 1,
-     "salB": 2,
+     "salB": 1,
      "size": 21,
      "from_RE": {
       "18": [
@@ -2267,7 +2267,7 @@
      ],
      "both": 1,
      "salA": 1,
-     "salB": 1.5,
+     "salB": 1,
      "size": 18,
      "from_RE": {
       "1": [
@@ -2373,7 +2373,7 @@
       6
      ],
      "both": 0,
-     "salA": 4,
+     "salA": 3.5,
      "salB": 1,
      "size": 25,
      "from_RE": {
@@ -2464,7 +2464,7 @@
       11
      ],
      "both": 0,
-     "salA": 4,
+     "salA": 1.5,
      "salB": 1,
      "size": 34,
      "from_RE": {
@@ -2488,25 +2488,25 @@
   "others": {
    "fields": 8,
    "obs": 5,
-   "mean": 3.15,
-   "z": 1.4,
-   "p_low": 0.9609
+   "mean": 2.31,
+   "z": 2.28,
+   "p_low": 0.9944
   },
   "C1": {
-   "p_low": 0.3065,
-   "z": -0.94,
+   "p_low": 0.5741,
+   "z": -0.37,
    "holds": false
   },
   "C2": {
-   "re_ga_z": -0.94,
-   "re_others_z": 1.4,
+   "re_ga_z": -0.37,
+   "re_others_z": 2.28,
    "holds": "True"
   },
   "C3": {
    "re_more_salient": 3,
-   "ga_more_salient": 3,
-   "sign_p": 0.65625,
-   "holds": false
+   "ga_more_salient": 1,
+   "sign_p": 0.3125,
+   "holds": true
   }
  },
  "received alone": {
@@ -2516,9 +2516,9 @@
    "fields": 4,
    "obs": 0,
    "obs1": 1,
-   "mean": 1.0,
-   "z": -1.24,
-   "p_low": 0.2871,
+   "mean": 0.69,
+   "z": -0.93,
+   "p_low": 0.4641,
    "rows": [
     {
      "field": "Γένεσις 15",
@@ -2529,7 +2529,7 @@
       6
      ],
      "both": 0,
-     "salA": 28,
+     "salA": 22,
      "salB": 1,
      "size": 18,
      "from_RE": {
@@ -2583,7 +2583,7 @@
       1
      ],
      "both": 0,
-     "salA": 2.2,
+     "salA": 2,
      "salB": 1,
      "size": 25,
      "from_RE": {
@@ -2658,18 +2658,18 @@
   "others": {
    "fields": 4,
    "obs": 1,
-   "mean": 3.52,
-   "z": -2.08,
-   "p_low": 0.0403
+   "mean": 2.52,
+   "z": -1.27,
+   "p_low": 0.1953
   },
   "C1": {
-   "p_low": 0.2871,
-   "z": -1.24,
+   "p_low": 0.4641,
+   "z": -0.93,
    "holds": false
   },
   "C2": {
-   "re_ga_z": -1.24,
-   "re_others_z": -2.08,
+   "re_ga_z": -0.93,
+   "re_others_z": -1.27,
    "holds": "False"
   },
   "C3": {

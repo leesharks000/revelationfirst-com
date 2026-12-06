@@ -5,32 +5,32 @@
    "top100_share": 0.753,
    "hits": 58,
    "of": 77,
-   "null_share": 0.0401,
+   "null_share": 0.0437,
    "p_a": 0.0,
    "median_rank": 7.0,
-   "null_median": 3905.5,
+   "null_median": 3714.0,
    "p_b": 0.0,
    "holds": true
   },
   "ranks": {
-   "1": 191,
+   "1": 190,
    "2": 206,
-   "3": 427,
+   "3": 426,
    "4": 2,
-   "5": 73,
-   "6": 26,
-   "8": 30,
+   "5": 75,
+   "6": 29,
+   "8": 31,
    "9": 3,
    "10": 8,
-   "11": 6767,
+   "11": 6896,
    "12": 9051,
-   "13": 2078,
+   "13": 2068,
    "14": 1,
-   "15": 109,
-   "16": 455,
+   "15": 111,
+   "16": 449,
    "20": 7,
-   "21": 455,
-   "22": 930,
+   "21": 451,
+   "22": 963,
    "23": 15,
    "24": 41,
    "26": 3,
@@ -41,39 +41,39 @@
    "34": 3,
    "35": 7,
    "36": 2,
-   "38": 1033,
+   "38": 1076,
    "39": 1,
-   "40": 17,
+   "40": 15,
    "41": 2,
-   "43": 50,
+   "43": 51,
    "44": 3,
    "45": 1,
    "47": 2,
-   "51": 2035,
-   "52": 1452,
+   "51": 2064,
+   "52": 1526,
    "54": 2,
    "55": 2,
    "57": 1,
    "58": 19,
-   "61": 374,
+   "61": 377,
    "62": 1,
    "63": 3,
    "64": 17,
    "65": 1,
    "66": 3,
-   "67": 2632,
+   "67": 2482,
    "68": 1,
    "69": 6,
-   "71": 473,
-   "72": 1788,
+   "71": 465,
+   "72": 1835,
    "73": 1,
    "75": 2,
    "76": 1,
    "78": 2,
-   "79": 10,
-   "82": 98,
+   "79": 9,
+   "82": 94,
    "86": 1,
-   "89": 153,
+   "89": 165,
    "90": 1,
    "91": 1,
    "92": 49,
@@ -82,151 +82,151 @@
    "95": 3,
    "96": 12,
    "99": 16,
-   "100": 86,
+   "100": 84,
    "101": 3,
-   "103": 72,
+   "103": 68,
    "104": 4,
    "107": 2,
    "109": 1,
-   "110": 2479,
-   "113": 22
+   "110": 2319,
+   "113": 21
   },
   "pairs": [
+   {
+    "X": "Luke",
+    "corpus": "NT",
+    "obs": 77,
+    "exp": 62.48,
+    "excess": 14.52,
+    "ratio": 1.23
+   },
    {
     "X": "John",
     "corpus": "NT",
     "obs": 77,
-    "exp": 63.88,
-    "excess": 13.12,
-    "ratio": 1.21
-   },
-   {
-    "X": "Luke",
-    "corpus": "NT",
-    "obs": 74,
-    "exp": 62.79,
-    "excess": 11.21,
-    "ratio": 1.18
+    "exp": 64.52,
+    "excess": 12.48,
+    "ratio": 1.19
    },
    {
     "X": "Matthew",
     "corpus": "NT",
-    "obs": 72,
-    "exp": 62.77,
-    "excess": 9.23,
-    "ratio": 1.15
+    "obs": 73,
+    "exp": 62.97,
+    "excess": 10.03,
+    "ratio": 1.16
    },
    {
     "X": "Mark",
     "corpus": "NT",
-    "obs": 50,
-    "exp": 41.98,
-    "excess": 8.02,
-    "ratio": 1.19
-   },
-   {
-    "X": "Revelation",
-    "corpus": "NT",
-    "obs": 16,
-    "exp": 12.06,
-    "excess": 3.94,
-    "ratio": 1.33
+    "obs": 48,
+    "exp": 41.7,
+    "excess": 6.3,
+    "ratio": 1.15
    },
    {
     "X": "LXX Ezekiel",
     "corpus": "LXX",
-    "obs": 26,
-    "exp": 22.61,
-    "excess": 3.39,
+    "obs": 25,
+    "exp": 21.75,
+    "excess": 3.25,
     "ratio": 1.15
    },
    {
     "X": "1 John",
     "corpus": "NT",
     "obs": 15,
-    "exp": 11.79,
-    "excess": 3.21,
-    "ratio": 1.27
+    "exp": 11.98,
+    "excess": 3.02,
+    "ratio": 1.25
    },
    {
-    "X": "LXX Daniel",
-    "corpus": "LXX",
-    "obs": 15,
-    "exp": 12.19,
-    "excess": 2.81,
-    "ratio": 1.23
-   },
-   {
-    "X": "Romans",
+    "X": "Revelation",
     "corpus": "NT",
-    "obs": 19,
-    "exp": 16.26,
-    "excess": 2.74,
-    "ratio": 1.17
+    "obs": 15,
+    "exp": 12.21,
+    "excess": 2.79,
+    "ratio": 1.23
    },
    {
     "X": "LXX Lamentations",
     "corpus": "LXX",
     "obs": 5,
-    "exp": 2.46,
-    "excess": 2.54,
-    "ratio": 2.03
+    "exp": 2.35,
+    "excess": 2.65,
+    "ratio": 2.12
    },
    {
     "X": "LXX 2 Maccabees",
     "corpus": "LXX",
     "obs": 4,
-    "exp": 1.48,
-    "excess": 2.52,
-    "ratio": 2.69
+    "exp": 1.5,
+    "excess": 2.5,
+    "ratio": 2.66
    },
    {
     "X": "Acts",
     "corpus": "NT",
     "obs": 20,
-    "exp": 17.56,
-    "excess": 2.44,
+    "exp": 17.58,
+    "excess": 2.42,
     "ratio": 1.14
+   },
+   {
+    "X": "LXX Daniel",
+    "corpus": "LXX",
+    "obs": 15,
+    "exp": 12.63,
+    "excess": 2.37,
+    "ratio": 1.19
+   },
+   {
+    "X": "Romans",
+    "corpus": "NT",
+    "obs": 19,
+    "exp": 16.79,
+    "excess": 2.21,
+    "ratio": 1.13
    },
    {
     "X": "LXX Zechariah",
     "corpus": "LXX",
     "obs": 8,
-    "exp": 5.94,
-    "excess": 2.06,
-    "ratio": 1.35
+    "exp": 6.08,
+    "excess": 1.92,
+    "ratio": 1.32
    },
    {
     "X": "LXX Joel",
     "corpus": "LXX",
     "obs": 2,
-    "exp": 0.68,
-    "excess": 1.32,
-    "ratio": 2.96
-   },
-   {
-    "X": "2 Timothy",
-    "corpus": "NT",
-    "obs": 2,
-    "exp": 0.99,
-    "excess": 1.01,
-    "ratio": 2.02
-   },
-   {
-    "X": "Philo Quis rerum divinarum heres sit",
-    "corpus": "Philo",
-    "obs": 1,
-    "exp": 0.01,
-    "excess": 0.98,
-    "ratio": 66.67
+    "exp": 0.66,
+    "excess": 1.34,
+    "ratio": 3.03
    },
    {
     "X": "LXX Song of Songs",
     "corpus": "LXX",
     "obs": 3,
-    "exp": 2.03,
+    "exp": 2.01,
+    "excess": 0.99,
+    "ratio": 1.49
+   },
+   {
+    "X": "Philo Quis rerum divinarum heres sit",
+    "corpus": "Philo",
+    "obs": 1,
+    "exp": 0.03,
     "excess": 0.97,
-    "ratio": 1.47
+    "ratio": 40.0
+   },
+   {
+    "X": "2 Timothy",
+    "corpus": "NT",
+    "obs": 2,
+    "exp": 1.06,
+    "excess": 0.94,
+    "ratio": 1.9
    },
    {
     "X": "Philo De somniis",
@@ -237,111 +237,111 @@
     "ratio": 8.33
    },
    {
-    "X": "Josephus War",
-    "corpus": "Josephus",
-    "obs": 2,
-    "exp": 1.31,
-    "excess": 0.69,
-    "ratio": 1.52
-   },
-   {
     "X": "LXX Obadiah",
     "corpus": "LXX",
     "obs": 1,
-    "exp": 0.34,
-    "excess": 0.66,
-    "ratio": 2.94
+    "exp": 0.31,
+    "excess": 0.69,
+    "ratio": 3.23
    },
    {
-    "X": "LXX Judith",
-    "corpus": "LXX",
-    "obs": 3,
-    "exp": 2.5,
-    "excess": 0.5,
-    "ratio": 1.2
-   },
-   {
-    "X": "LXX Amos",
-    "corpus": "LXX",
-    "obs": 3,
-    "exp": 2.53,
-    "excess": 0.47,
-    "ratio": 1.18
-   },
-   {
-    "X": "LXX Deuteronomy",
-    "corpus": "LXX",
-    "obs": 25,
-    "exp": 24.56,
-    "excess": 0.44,
-    "ratio": 1.02
-   },
-   {
-    "X": "LXX Wisdom",
-    "corpus": "LXX",
-    "obs": 4,
-    "exp": 3.61,
-    "excess": 0.39,
-    "ratio": 1.11
-   },
-   {
-    "X": "2 Thessalonians",
-    "corpus": "NT",
-    "obs": 1,
-    "exp": 0.75,
-    "excess": 0.25,
-    "ratio": 1.33
-   },
-   {
-    "X": "LXX Baruch",
-    "corpus": "LXX",
-    "obs": 12,
-    "exp": 11.76,
-    "excess": 0.24,
-    "ratio": 1.02
+    "X": "Josephus War",
+    "corpus": "Josephus",
+    "obs": 2,
+    "exp": 1.41,
+    "excess": 0.59,
+    "ratio": 1.42
    },
    {
     "X": "LXX Haggai",
     "corpus": "LXX",
     "obs": 2,
-    "exp": 1.82,
-    "excess": 0.18,
-    "ratio": 1.1
+    "exp": 1.41,
+    "excess": 0.59,
+    "ratio": 1.41
+   },
+   {
+    "X": "LXX Amos",
+    "corpus": "LXX",
+    "obs": 3,
+    "exp": 2.57,
+    "excess": 0.43,
+    "ratio": 1.17
    },
    {
     "X": "LXX Proverbs",
     "corpus": "LXX",
     "obs": 19,
-    "exp": 18.83,
-    "excess": 0.17,
-    "ratio": 1.01
+    "exp": 18.63,
+    "excess": 0.37,
+    "ratio": 1.02
    },
    {
-    "X": "LXX Micah",
+    "X": "LXX Judith",
     "corpus": "LXX",
     "obs": 3,
-    "exp": 2.89,
-    "excess": 0.11,
-    "ratio": 1.04
+    "exp": 2.66,
+    "excess": 0.34,
+    "ratio": 1.13
    },
    {
-    "X": "LXX Habakkuk",
+    "X": "LXX Ruth",
     "corpus": "LXX",
+    "obs": 2,
+    "exp": 1.88,
+    "excess": 0.12,
+    "ratio": 1.06
+   },
+   {
+    "X": "2 Thessalonians",
+    "corpus": "NT",
     "obs": 1,
     "exp": 0.9,
     "excess": 0.1,
     "ratio": 1.11
    },
    {
-    "X": "LXX Ruth",
+    "X": "LXX Habakkuk",
     "corpus": "LXX",
-    "obs": 2,
-    "exp": 1.98,
-    "excess": 0.02,
-    "ratio": 1.01
+    "obs": 1,
+    "exp": 0.92,
+    "excess": 0.08,
+    "ratio": 1.09
+   },
+   {
+    "X": "Philo De aeternitate mundi",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo Quod omnis probus liber sit",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "ratio": 0.0
    },
    {
     "X": "Philo De virtutibus",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De sobrietate",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo In Flaccum",
     "corpus": "Philo",
     "obs": 0,
     "exp": 0.01,
@@ -357,7 +357,23 @@
     "ratio": 0.0
    },
    {
-    "X": "Philo In Flaccum",
+    "X": "1 Peter",
+    "corpus": "NT",
+    "obs": 4,
+    "exp": 4.01,
+    "excess": -0.01,
+    "ratio": 1.0
+   },
+   {
+    "X": "Philo De Josepho",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De congressu eruditionis gratia",
     "corpus": "Philo",
     "obs": 0,
     "exp": 0.01,
@@ -381,79 +397,7 @@
     "ratio": 0.0
    },
    {
-    "X": "Philo De Josepho",
-    "corpus": "Philo",
-    "obs": 0,
-    "exp": 0.01,
-    "excess": -0.01,
-    "ratio": 0.0
-   },
-   {
-    "X": "Philo Quod omnis probus liber sit",
-    "corpus": "Philo",
-    "obs": 0,
-    "exp": 0.01,
-    "excess": -0.01,
-    "ratio": 0.0
-   },
-   {
-    "X": "Philo De Cherubim",
-    "corpus": "Philo",
-    "obs": 0,
-    "exp": 0.01,
-    "excess": -0.01,
-    "ratio": 0.0
-   },
-   {
-    "X": "Philo De sobrietate",
-    "corpus": "Philo",
-    "obs": 0,
-    "exp": 0.01,
-    "excess": -0.01,
-    "ratio": 0.0
-   },
-   {
     "X": "Philo Quod deus sit immutabilis",
-    "corpus": "Philo",
-    "obs": 0,
-    "exp": 0.01,
-    "excess": -0.01,
-    "ratio": 0.0
-   },
-   {
-    "X": "Philo De Abrahamo",
-    "corpus": "Philo",
-    "obs": 0,
-    "exp": 0.01,
-    "excess": -0.01,
-    "ratio": 0.0
-   },
-   {
-    "X": "Philo De congressu eruditionis gratia",
-    "corpus": "Philo",
-    "obs": 0,
-    "exp": 0.01,
-    "excess": -0.01,
-    "ratio": 0.0
-   },
-   {
-    "X": "Philo De gigantibus",
-    "corpus": "Philo",
-    "obs": 0,
-    "exp": 0.01,
-    "excess": -0.01,
-    "ratio": 0.0
-   },
-   {
-    "X": "Philo De fuga et inventione",
-    "corpus": "Philo",
-    "obs": 0,
-    "exp": 0.01,
-    "excess": -0.01,
-    "ratio": 0.0
-   },
-   {
-    "X": "Philo Legatio ad Gaium",
     "corpus": "Philo",
     "obs": 0,
     "exp": 0.01,
@@ -464,12 +408,20 @@
     "X": "Philo De decalogo",
     "corpus": "Philo",
     "obs": 0,
-    "exp": 0.01,
-    "excess": -0.01,
+    "exp": 0.02,
+    "excess": -0.02,
     "ratio": 0.0
    },
    {
-    "X": "Philo De vita Mosis",
+    "X": "Philo De Cherubim",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.02,
+    "excess": -0.02,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De Abrahamo",
     "corpus": "Philo",
     "obs": 0,
     "exp": 0.03,
@@ -477,16 +429,24 @@
     "ratio": 0.0
    },
    {
-    "X": "Philo De mutatione nominum",
+    "X": "Philo De fuga et inventione",
     "corpus": "Philo",
     "obs": 0,
-    "exp": 0.04,
-    "excess": -0.04,
+    "exp": 0.03,
+    "excess": -0.03,
     "ratio": 0.0
    },
    {
-    "X": "Titus",
-    "corpus": "NT",
+    "X": "Philo De confusione linguarum",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.03,
+    "excess": -0.03,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De vita Mosis",
+    "corpus": "Philo",
     "obs": 0,
     "exp": 0.05,
     "excess": -0.05,
@@ -501,31 +461,47 @@
     "ratio": 0.0
    },
    {
-    "X": "Philo De agricultura",
-    "corpus": "Philo",
-    "obs": 0,
-    "exp": 0.06,
+    "X": "LXX Baruch",
+    "corpus": "LXX",
+    "obs": 12,
+    "exp": 12.06,
     "excess": -0.06,
-    "ratio": 0.0
+    "ratio": 0.99
    },
    {
-    "X": "Philo De specialibus legibus",
+    "X": "Philo De posteritate Caini",
     "corpus": "Philo",
-    "obs": 0,
-    "exp": 0.06,
-    "excess": -0.06,
-    "ratio": 0.0
-   },
-   {
-    "X": "Josephus Life",
-    "corpus": "Josephus",
     "obs": 0,
     "exp": 0.07,
     "excess": -0.07,
     "ratio": 0.0
    },
    {
-    "X": "Philo De plantatione",
+    "X": "Titus",
+    "corpus": "NT",
+    "obs": 0,
+    "exp": 0.08,
+    "excess": -0.08,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De mutatione nominum",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.08,
+    "excess": -0.08,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De agricultura",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.08,
+    "excess": -0.08,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De specialibus legibus",
     "corpus": "Philo",
     "obs": 0,
     "exp": 0.09,
@@ -533,28 +509,28 @@
     "ratio": 0.0
    },
    {
-    "X": "Philo De confusione linguarum",
-    "corpus": "Philo",
+    "X": "Josephus Life",
+    "corpus": "Josephus",
     "obs": 0,
-    "exp": 0.1,
-    "excess": -0.1,
+    "exp": 0.09,
+    "excess": -0.09,
     "ratio": 0.0
    },
    {
-    "X": "Philo De posteritate Caini",
-    "corpus": "Philo",
-    "obs": 0,
-    "exp": 0.1,
-    "excess": -0.1,
-    "ratio": 0.0
-   },
-   {
-    "X": "LXX 4 Maccabees",
+    "X": "LXX Micah",
     "corpus": "LXX",
-    "obs": 2,
-    "exp": 2.13,
-    "excess": -0.13,
-    "ratio": 0.94
+    "obs": 3,
+    "exp": 3.1,
+    "excess": -0.1,
+    "ratio": 0.97
+   },
+   {
+    "X": "Philo De plantatione",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.12,
+    "excess": -0.12,
+    "ratio": 0.0
    },
    {
     "X": "Philemon",
@@ -563,6 +539,22 @@
     "exp": 0.13,
     "excess": -0.13,
     "ratio": 0.0
+   },
+   {
+    "X": "LXX Wisdom",
+    "corpus": "LXX",
+    "obs": 4,
+    "exp": 4.14,
+    "excess": -0.14,
+    "ratio": 0.97
+   },
+   {
+    "X": "LXX 4 Maccabees",
+    "corpus": "LXX",
+    "obs": 2,
+    "exp": 2.15,
+    "excess": -0.15,
+    "ratio": 0.93
    },
    {
     "X": "Jude",
@@ -576,80 +568,88 @@
     "X": "LXX Malachi",
     "corpus": "LXX",
     "obs": 0,
-    "exp": 0.2,
-    "excess": -0.2,
+    "exp": 0.18,
+    "excess": -0.18,
     "ratio": 0.0
    },
    {
     "X": "LXX Nahum",
     "corpus": "LXX",
     "obs": 0,
-    "exp": 0.27,
-    "excess": -0.27,
+    "exp": 0.24,
+    "excess": -0.24,
     "ratio": 0.0
    },
    {
     "X": "Philo Legum allegoriarum",
     "corpus": "Philo",
     "obs": 0,
-    "exp": 0.28,
-    "excess": -0.28,
+    "exp": 0.26,
+    "excess": -0.26,
     "ratio": 0.0
+   },
+   {
+    "X": "LXX Deuteronomy",
+    "corpus": "LXX",
+    "obs": 25,
+    "exp": 25.28,
+    "excess": -0.28,
+    "ratio": 0.99
    },
    {
     "X": "Josephus Against Apion",
     "corpus": "Josephus",
     "obs": 0,
-    "exp": 0.29,
-    "excess": -0.29,
+    "exp": 0.28,
+    "excess": -0.28,
     "ratio": 0.0
-   },
-   {
-    "X": "1 Peter",
-    "corpus": "NT",
-    "obs": 4,
-    "exp": 4.31,
-    "excess": -0.31,
-    "ratio": 0.93
    },
    {
     "X": "3 John",
     "corpus": "NT",
     "obs": 0,
-    "exp": 0.31,
-    "excess": -0.31,
+    "exp": 0.3,
+    "excess": -0.3,
     "ratio": 0.0
    },
    {
     "X": "LXX Judges",
     "corpus": "LXX",
     "obs": 6,
-    "exp": 6.49,
-    "excess": -0.49,
-    "ratio": 0.92
-   },
-   {
-    "X": "LXX Zephaniah",
-    "corpus": "LXX",
-    "obs": 0,
-    "exp": 0.51,
-    "excess": -0.51,
-    "ratio": 0.0
+    "exp": 6.39,
+    "excess": -0.39,
+    "ratio": 0.94
    },
    {
     "X": "LXX 3 Maccabees",
     "corpus": "LXX",
     "obs": 0,
-    "exp": 0.51,
-    "excess": -0.51,
+    "exp": 0.49,
+    "excess": -0.49,
     "ratio": 0.0
+   },
+   {
+    "X": "LXX Zephaniah",
+    "corpus": "LXX",
+    "obs": 0,
+    "exp": 0.49,
+    "excess": -0.49,
+    "ratio": 0.0
+   },
+   {
+    "X": "LXX Epistle of Jeremiah",
+    "corpus": "LXX",
+    "obs": 2,
+    "exp": 2.52,
+    "excess": -0.52,
+    "ratio": 0.79
    },
    {
     "X": "James",
     "corpus": "NT",
     "obs": 3,
-    "exp": 3.51,
-    "excess": -0.51,
+    "exp": 3.54,
+    "excess": -0.54,
     "ratio": 0.85
    },
    {
@@ -661,300 +661,292 @@
     "ratio": 0.0
    },
    {
+    "X": "Colossians",
+    "corpus": "NT",
+    "obs": 4,
+    "exp": 4.58,
+    "excess": -0.58,
+    "ratio": 0.87
+   },
+   {
     "X": "LXX Jonah",
     "corpus": "LXX",
     "obs": 0,
-    "exp": 0.6,
-    "excess": -0.6,
+    "exp": 0.58,
+    "excess": -0.58,
     "ratio": 0.0
-   },
-   {
-    "X": "LXX Epistle of Jeremiah",
-    "corpus": "LXX",
-    "obs": 2,
-    "exp": 2.71,
-    "excess": -0.71,
-    "ratio": 0.74
    },
    {
     "X": "2 Peter",
     "corpus": "NT",
     "obs": 0,
-    "exp": 0.73,
-    "excess": -0.73,
+    "exp": 0.83,
+    "excess": -0.83,
     "ratio": 0.0
-   },
-   {
-    "X": "Colossians",
-    "corpus": "NT",
-    "obs": 4,
-    "exp": 4.75,
-    "excess": -0.75,
-    "ratio": 0.84
    },
    {
     "X": "Josephus Antiquities",
     "corpus": "Josephus",
     "obs": 1,
-    "exp": 1.76,
-    "excess": -0.76,
-    "ratio": 0.57
+    "exp": 1.87,
+    "excess": -0.87,
+    "ratio": 0.53
    },
    {
-    "X": "1 Timothy",
+    "X": "Ephesians",
     "corpus": "NT",
-    "obs": 2,
-    "exp": 2.8,
-    "excess": -0.8,
-    "ratio": 0.71
+    "obs": 6,
+    "exp": 7.0,
+    "excess": -1.0,
+    "ratio": 0.86
    },
    {
     "X": "LXX Hosea",
     "corpus": "LXX",
     "obs": 1,
-    "exp": 2.32,
-    "excess": -1.32,
-    "ratio": 0.43
+    "exp": 2.07,
+    "excess": -1.07,
+    "ratio": 0.48
+   },
+   {
+    "X": "1 Timothy",
+    "corpus": "NT",
+    "obs": 2,
+    "exp": 3.17,
+    "excess": -1.17,
+    "ratio": 0.63
    },
    {
     "X": "LXX 1 Esdras",
     "corpus": "LXX",
     "obs": 6,
-    "exp": 7.36,
-    "excess": -1.36,
-    "ratio": 0.81
-   },
-   {
-    "X": "2 Corinthians",
-    "corpus": "NT",
-    "obs": 8,
-    "exp": 9.43,
-    "excess": -1.43,
-    "ratio": 0.85
-   },
-   {
-    "X": "1 Thessalonians",
-    "corpus": "NT",
-    "obs": 3,
-    "exp": 4.46,
-    "excess": -1.46,
-    "ratio": 0.67
-   },
-   {
-    "X": "LXX Joshua",
-    "corpus": "LXX",
-    "obs": 8,
-    "exp": 9.47,
-    "excess": -1.47,
-    "ratio": 0.84
-   },
-   {
-    "X": "Hebrews",
-    "corpus": "NT",
-    "obs": 4,
-    "exp": 5.49,
-    "excess": -1.49,
-    "ratio": 0.73
+    "exp": 7.24,
+    "excess": -1.24,
+    "ratio": 0.83
    },
    {
     "X": "LXX Odes",
     "corpus": "LXX",
     "obs": 2,
-    "exp": 3.59,
-    "excess": -1.59,
-    "ratio": 0.56
+    "exp": 3.35,
+    "excess": -1.35,
+    "ratio": 0.6
    },
    {
-    "X": "LXX Esther",
+    "X": "LXX Joshua",
     "corpus": "LXX",
+    "obs": 8,
+    "exp": 9.38,
+    "excess": -1.38,
+    "ratio": 0.85
+   },
+   {
+    "X": "Hebrews",
+    "corpus": "NT",
     "obs": 4,
-    "exp": 5.62,
-    "excess": -1.62,
-    "ratio": 0.71
+    "exp": 5.47,
+    "excess": -1.47,
+    "ratio": 0.73
    },
    {
     "X": "Philippians",
     "corpus": "NT",
     "obs": 1,
-    "exp": 2.62,
-    "excess": -1.62,
-    "ratio": 0.38
+    "exp": 2.47,
+    "excess": -1.47,
+    "ratio": 0.4
    },
    {
-    "X": "Ephesians",
+    "X": "LXX Esther",
+    "corpus": "LXX",
+    "obs": 4,
+    "exp": 5.51,
+    "excess": -1.51,
+    "ratio": 0.73
+   },
+   {
+    "X": "1 Thessalonians",
     "corpus": "NT",
-    "obs": 5,
-    "exp": 6.71,
-    "excess": -1.71,
-    "ratio": 0.75
+    "obs": 3,
+    "exp": 4.67,
+    "excess": -1.67,
+    "ratio": 0.64
    },
    {
-    "X": "LXX Job",
-    "corpus": "LXX",
-    "obs": 36,
-    "exp": 38.24,
-    "excess": -2.24,
-    "ratio": 0.94
-   },
-   {
-    "X": "LXX Psalms of Solomon",
-    "corpus": "LXX",
-    "obs": 7,
-    "exp": 9.28,
-    "excess": -2.28,
-    "ratio": 0.75
+    "X": "2 Corinthians",
+    "corpus": "NT",
+    "obs": 8,
+    "exp": 9.7,
+    "excess": -1.7,
+    "ratio": 0.82
    },
    {
     "X": "LXX Numbers",
     "corpus": "LXX",
     "obs": 12,
-    "exp": 14.28,
-    "excess": -2.28,
+    "exp": 14.25,
+    "excess": -2.25,
     "ratio": 0.84
    },
    {
-    "X": "LXX Psalms",
+    "X": "LXX Job",
     "corpus": "LXX",
-    "obs": 50,
-    "exp": 52.71,
-    "excess": -2.71,
-    "ratio": 0.95
-   },
-   {
-    "X": "LXX 4 Kingdoms",
-    "corpus": "LXX",
-    "obs": 8,
-    "exp": 10.78,
-    "excess": -2.78,
-    "ratio": 0.74
-   },
-   {
-    "X": "LXX 1 Kingdoms",
-    "corpus": "LXX",
-    "obs": 9,
-    "exp": 11.81,
-    "excess": -2.81,
-    "ratio": 0.76
-   },
-   {
-    "X": "LXX Jeremiah",
-    "corpus": "LXX",
-    "obs": 31,
-    "exp": 33.85,
-    "excess": -2.85,
-    "ratio": 0.92
-   },
-   {
-    "X": "LXX Genesis",
-    "corpus": "LXX",
-    "obs": 30,
-    "exp": 32.97,
-    "excess": -2.97,
-    "ratio": 0.91
+    "obs": 35,
+    "exp": 37.76,
+    "excess": -2.76,
+    "ratio": 0.93
    },
    {
     "X": "LXX 1 Paralipomena",
     "corpus": "LXX",
     "obs": 5,
-    "exp": 8.1,
-    "excess": -3.1,
-    "ratio": 0.62
+    "exp": 7.92,
+    "excess": -2.92,
+    "ratio": 0.63
    },
    {
-    "X": "LXX 1 Maccabees",
+    "X": "LXX 4 Kingdoms",
     "corpus": "LXX",
-    "obs": 9,
-    "exp": 12.95,
-    "excess": -3.95,
+    "obs": 8,
+    "exp": 10.97,
+    "excess": -2.97,
+    "ratio": 0.73
+   },
+   {
+    "X": "LXX Psalms of Solomon",
+    "corpus": "LXX",
+    "obs": 6,
+    "exp": 9.17,
+    "excess": -3.17,
+    "ratio": 0.65
+   },
+   {
+    "X": "LXX 1 Kingdoms",
+    "corpus": "LXX",
+    "obs": 8,
+    "exp": 11.56,
+    "excess": -3.56,
     "ratio": 0.69
    },
    {
-    "X": "LXX 2 Kingdoms",
+    "X": "LXX Jeremiah",
     "corpus": "LXX",
-    "obs": 4,
-    "exp": 7.99,
-    "excess": -3.99,
-    "ratio": 0.5
+    "obs": 30,
+    "exp": 33.61,
+    "excess": -3.61,
+    "ratio": 0.89
    },
    {
     "X": "LXX 3 Kingdoms",
     "corpus": "LXX",
     "obs": 10,
-    "exp": 14.07,
-    "excess": -4.07,
-    "ratio": 0.71
+    "exp": 13.81,
+    "excess": -3.81,
+    "ratio": 0.72
    },
    {
-    "X": "LXX Leviticus",
-    "corpus": "LXX",
-    "obs": 13,
-    "exp": 17.28,
-    "excess": -4.28,
-    "ratio": 0.75
+    "X": "Galatians",
+    "corpus": "NT",
+    "obs": 1,
+    "exp": 4.95,
+    "excess": -3.95,
+    "ratio": 0.2
    },
    {
     "X": "LXX Sirach",
     "corpus": "LXX",
     "obs": 31,
-    "exp": 35.64,
-    "excess": -4.64,
+    "exp": 35.1,
+    "excess": -4.1,
+    "ratio": 0.88
+   },
+   {
+    "X": "LXX Genesis",
+    "corpus": "LXX",
+    "obs": 29,
+    "exp": 33.15,
+    "excess": -4.15,
     "ratio": 0.87
+   },
+   {
+    "X": "LXX 2 Kingdoms",
+    "corpus": "LXX",
+    "obs": 4,
+    "exp": 8.16,
+    "excess": -4.16,
+    "ratio": 0.49
+   },
+   {
+    "X": "LXX Leviticus",
+    "corpus": "LXX",
+    "obs": 13,
+    "exp": 17.35,
+    "excess": -4.35,
+    "ratio": 0.75
+   },
+   {
+    "X": "LXX 2 Esdras",
+    "corpus": "LXX",
+    "obs": 6,
+    "exp": 10.71,
+    "excess": -4.71,
+    "ratio": 0.56
+   },
+   {
+    "X": "LXX Psalms",
+    "corpus": "LXX",
+    "obs": 49,
+    "exp": 53.92,
+    "excess": -4.92,
+    "ratio": 0.91
+   },
+   {
+    "X": "LXX Isaiah",
+    "corpus": "LXX",
+    "obs": 17,
+    "exp": 22.01,
+    "excess": -5.01,
+    "ratio": 0.77
    },
    {
     "X": "LXX 2 Paralipomena",
     "corpus": "LXX",
     "obs": 5,
-    "exp": 10.24,
-    "excess": -5.24,
+    "exp": 10.11,
+    "excess": -5.11,
     "ratio": 0.49
-   },
-   {
-    "X": "Galatians",
-    "corpus": "NT",
-    "obs": 0,
-    "exp": 5.26,
-    "excess": -5.26,
-    "ratio": 0.0
-   },
-   {
-    "X": "LXX 2 Esdras",
-    "corpus": "LXX",
-    "obs": 5,
-    "exp": 10.92,
-    "excess": -5.92,
-    "ratio": 0.46
-   },
-   {
-    "X": "LXX Isaiah",
-    "corpus": "LXX",
-    "obs": 16,
-    "exp": 22.38,
-    "excess": -6.38,
-    "ratio": 0.72
    },
    {
     "X": "LXX Exodus",
     "corpus": "LXX",
-    "obs": 10,
-    "exp": 16.86,
-    "excess": -6.86,
-    "ratio": 0.59
+    "obs": 11,
+    "exp": 17.0,
+    "excess": -6.0,
+    "ratio": 0.65
+   },
+   {
+    "X": "LXX 1 Maccabees",
+    "corpus": "LXX",
+    "obs": 7,
+    "exp": 13.44,
+    "excess": -6.44,
+    "ratio": 0.52
+   },
+   {
+    "X": "LXX Tobit",
+    "corpus": "LXX",
+    "obs": 4,
+    "exp": 10.65,
+    "excess": -6.65,
+    "ratio": 0.38
    },
    {
     "X": "1 Corinthians",
     "corpus": "NT",
     "obs": 11,
-    "exp": 18.03,
-    "excess": -7.03,
+    "exp": 17.89,
+    "excess": -6.89,
     "ratio": 0.61
-   },
-   {
-    "X": "LXX Tobit",
-    "corpus": "LXX",
-    "obs": 3,
-    "exp": 10.97,
-    "excess": -7.97,
-    "ratio": 0.27
    }
   ],
   "best5": {
@@ -1017,11 +1009,11 @@
     ],
     [
      "Revelation",
-     "12:8"
+     "20:11"
     ],
     [
-     "Mark",
-     "16:6"
+     "Revelation",
+     "12:8"
     ]
    ],
    "3": [
@@ -1052,12 +1044,12 @@
      "17:30"
     ],
     [
-     "Mark",
-     "10:31"
-    ],
-    [
      "Matthew",
      "19:30"
+    ],
+    [
+     "Mark",
+     "10:31"
     ],
     [
      "1 John",
@@ -1082,12 +1074,12 @@
      "12:2"
     ],
     [
-     "LXX Jeremiah",
-     "13:26"
-    ],
-    [
      "Luke",
      "18:34"
+    ],
+    [
+     "LXX Jeremiah",
+     "13:26"
     ]
    ],
    "6": [
@@ -1210,12 +1202,12 @@
      "1:4"
     ],
     [
-     "Romans",
-     "14:7"
-    ],
-    [
      "LXX Numbers",
      "19:11"
+    ],
+    [
+     "Romans",
+     "14:7"
     ],
     [
      "LXX Job",
@@ -1602,12 +1594,12 @@
      "8:9"
     ],
     [
-     "John",
-     "3:6"
-    ],
-    [
      "Romans",
      "8:5"
+    ],
+    [
+     "John",
+     "3:6"
     ],
     [
      "1 Corinthians",
@@ -1636,8 +1628,8 @@
      "6:4"
     ],
     [
-     "LXX 1 Kingdoms",
-     "6:14"
+     "LXX 1 Esdras",
+     "8:42"
     ]
    ],
    "31": [
@@ -1708,12 +1700,12 @@
    ],
    "34": [
     [
-     "LXX Sirach",
-     "12:16"
-    ],
-    [
      "LXX Jeremiah",
      "36:13"
+    ],
+    [
+     "LXX Sirach",
+     "12:16"
     ],
     [
      "Matthew",
@@ -1738,12 +1730,12 @@
      "8:17"
     ],
     [
-     "Luke",
-     "11:23"
-    ],
-    [
      "Matthew",
      "12:30"
+    ],
+    [
+     "Luke",
+     "11:23"
     ],
     [
      "LXX 2 Esdras",
@@ -1786,12 +1778,12 @@
      "44:34"
     ],
     [
-     "Hebrews",
-     "2:13"
+     "Luke",
+     "4:11"
     ],
     [
-     "LXX Micah",
-     "1:3"
+     "LXX Psalms",
+     "90:12"
     ]
    ],
    "38": [
@@ -1910,12 +1902,12 @@
      "7:20"
     ],
     [
-     "LXX Ezekiel",
-     "15:3"
-    ],
-    [
      "1 John",
      "3:19"
+    ],
+    [
+     "LXX Ezekiel",
+     "15:3"
     ],
     [
      "1 John",
@@ -2024,12 +2016,12 @@
      "10:30"
     ],
     [
-     "LXX 3 Kingdoms",
-     "6:24"
-    ],
-    [
      "Ephesians",
      "2:18"
+    ],
+    [
+     "LXX 3 Kingdoms",
+     "6:24"
     ],
     [
      "LXX Exodus",
@@ -2142,8 +2134,8 @@
      "62"
     ],
     [
-     "John",
-     "7:22"
+     "1 John",
+     "4:6"
     ]
    ],
    "54": [
@@ -2346,12 +2338,12 @@
    ],
    "63": [
     [
-     "Luke",
-     "12:34"
-    ],
-    [
      "Matthew",
      "6:21"
+    ],
+    [
+     "Luke",
+     "12:34"
     ],
     [
      "Luke",
@@ -2464,12 +2456,12 @@
      "5:11"
     ],
     [
-     "Matthew",
-     "24:46"
-    ],
-    [
      "Luke",
      "12:43"
+    ],
+    [
+     "Matthew",
+     "24:46"
     ],
     [
      "LXX Baruch",
@@ -2531,11 +2523,11 @@
     ],
     [
      "LXX 3 Kingdoms",
-     "6:14"
+     "6:8"
     ],
     [
      "LXX 3 Kingdoms",
-     "6:8"
+     "6:14"
     ],
     [
      "LXX 2 Paralipomena",
@@ -2592,20 +2584,20 @@
      "11:30"
     ],
     [
-     "LXX Sirach",
-     "38:9"
-    ],
-    [
      "LXX Joshua",
      "21:42"
     ],
     [
-     "LXX 2 Paralipomena",
-     "17:9"
+     "LXX Sirach",
+     "38:9"
     ],
     [
      "Matthew",
      "14:14"
+    ],
+    [
+     "LXX 2 Paralipomena",
+     "17:9"
     ]
    ],
    "75": [
@@ -2663,11 +2655,11 @@
     ],
     [
      "LXX Genesis",
-     "18:30"
+     "18:31"
     ],
     [
      "LXX Genesis",
-     "18:31"
+     "18:30"
     ],
     [
      "Luke",
@@ -2852,12 +2844,12 @@
    ],
    "86": [
     [
-     "Matthew",
-     "8:20"
-    ],
-    [
      "Luke",
      "9:58"
+    ],
+    [
+     "Matthew",
+     "8:20"
     ],
     [
      "LXX Daniel",
@@ -2930,12 +2922,12 @@
      "6:14"
     ],
     [
-     "LXX Ezekiel",
-     "23:31"
-    ],
-    [
      "LXX Psalms",
      "44:12"
+    ],
+    [
+     "Acts",
+     "16:30"
     ]
    ],
    "90": [
@@ -3032,12 +3024,12 @@
      "7:7"
     ],
     [
-     "Matthew",
-     "7:8"
-    ],
-    [
      "Luke",
      "11:10"
+    ],
+    [
+     "Matthew",
+     "7:8"
     ],
     [
      "Luke",
@@ -3081,7 +3073,7 @@
     ],
     [
      "Matthew",
-     "11:15"
+     "13:9"
     ],
     [
      "Mark",
@@ -3513,60 +3505,52 @@
   },
   "tested": [
    {
+    "X": "Luke",
+    "corpus": "NT",
+    "obs": 77,
+    "exp": 62.48,
+    "excess": 14.52,
+    "ratio": 1.23
+   },
+   {
     "X": "John",
     "corpus": "NT",
     "obs": 77,
-    "exp": 63.88,
-    "excess": 13.12,
-    "ratio": 1.21
-   },
-   {
-    "X": "Luke",
-    "corpus": "NT",
-    "obs": 74,
-    "exp": 62.79,
-    "excess": 11.21,
-    "ratio": 1.18
+    "exp": 64.52,
+    "excess": 12.48,
+    "ratio": 1.19
    },
    {
     "X": "Matthew",
     "corpus": "NT",
-    "obs": 72,
-    "exp": 62.77,
-    "excess": 9.23,
-    "ratio": 1.15
+    "obs": 73,
+    "exp": 62.97,
+    "excess": 10.03,
+    "ratio": 1.16
    },
    {
     "X": "Mark",
     "corpus": "NT",
-    "obs": 50,
-    "exp": 41.98,
-    "excess": 8.02,
-    "ratio": 1.19
-   },
-   {
-    "X": "Revelation",
-    "corpus": "NT",
-    "obs": 16,
-    "exp": 12.06,
-    "excess": 3.94,
-    "ratio": 1.33
+    "obs": 48,
+    "exp": 41.7,
+    "excess": 6.3,
+    "ratio": 1.15
    },
    {
     "X": "LXX Ezekiel",
     "corpus": "LXX",
-    "obs": 26,
-    "exp": 22.61,
-    "excess": 3.39,
+    "obs": 25,
+    "exp": 21.75,
+    "excess": 3.25,
     "ratio": 1.15
    },
    {
     "X": "1 John",
     "corpus": "NT",
     "obs": 15,
-    "exp": 11.79,
-    "excess": 3.21,
-    "ratio": 1.27
+    "exp": 11.98,
+    "excess": 3.02,
+    "ratio": 1.25
    }
   ]
  },
@@ -3578,29 +3562,29 @@
    "null_share": 0.0436,
    "p_a": 0.0,
    "median_rank": 8.0,
-   "null_median": 3846.0,
+   "null_median": 3738.5,
    "p_b": 0.0,
    "holds": true
   },
   "ranks": {
-   "1": 191,
+   "1": 190,
    "2": 177,
-   "3": 399,
+   "3": 398,
    "4": 2,
-   "5": 73,
-   "6": 26,
-   "8": 25,
+   "5": 75,
+   "6": 29,
+   "8": 26,
    "9": 5,
    "10": 8,
-   "11": 6055,
+   "11": 6186,
    "12": 9051,
-   "13": 1939,
+   "13": 1926,
    "14": 1,
-   "15": 78,
-   "16": 455,
-   "20": 119,
-   "21": 424,
-   "22": 930,
+   "15": 80,
+   "16": 449,
+   "20": 122,
+   "21": 420,
+   "22": 963,
    "23": 15,
    "24": 41,
    "26": 3,
@@ -3611,39 +3595,39 @@
    "34": 3,
    "35": 7,
    "36": 2,
-   "38": 1033,
+   "38": 1076,
    "39": 1,
-   "40": 17,
+   "40": 15,
    "41": 2,
-   "43": 50,
+   "43": 51,
    "44": 3,
    "45": 1,
    "47": 2,
-   "51": 2035,
-   "52": 1452,
+   "51": 2064,
+   "52": 1526,
    "54": 2,
    "55": 2,
    "57": 1,
    "58": 19,
-   "61": 340,
+   "61": 343,
    "62": 1,
    "63": 3,
    "64": 17,
    "65": 1,
    "66": 3,
-   "67": 2632,
+   "67": 2482,
    "68": 1,
    "69": 6,
-   "71": 473,
-   "72": 1788,
+   "71": 465,
+   "72": 1835,
    "73": 1,
    "75": 2,
    "76": 1,
    "78": 2,
-   "79": 10,
-   "82": 98,
+   "79": 9,
+   "82": 94,
    "86": 1,
-   "89": 153,
+   "89": 165,
    "90": 1,
    "91": 1,
    "92": 49,
@@ -3652,95 +3636,95 @@
    "95": 3,
    "96": 12,
    "99": 16,
-   "100": 86,
+   "100": 84,
    "101": 3,
-   "103": 72,
+   "103": 68,
    "104": 4,
    "107": 2,
    "109": 1,
-   "110": 2479,
-   "113": 22
+   "110": 2319,
+   "113": 21
   },
   "pairs": [
    {
     "X": "Luke",
     "corpus": "NT",
-    "obs": 75,
-    "exp": 62.92,
-    "excess": 12.08,
-    "ratio": 1.19
+    "obs": 77,
+    "exp": 63.16,
+    "excess": 13.84,
+    "ratio": 1.22
    },
    {
     "X": "John",
     "corpus": "NT",
     "obs": 76,
-    "exp": 64.3,
-    "excess": 11.7,
-    "ratio": 1.18
+    "exp": 65.01,
+    "excess": 10.99,
+    "ratio": 1.17
    },
    {
     "X": "Matthew",
     "corpus": "NT",
     "obs": 73,
-    "exp": 62.26,
-    "excess": 10.74,
+    "exp": 62.48,
+    "excess": 10.52,
     "ratio": 1.17
    },
    {
     "X": "Mark",
     "corpus": "NT",
-    "obs": 50,
-    "exp": 41.33,
-    "excess": 8.67,
-    "ratio": 1.21
-   },
-   {
-    "X": "1 John",
-    "corpus": "NT",
-    "obs": 15,
-    "exp": 11.96,
-    "excess": 3.04,
-    "ratio": 1.25
+    "obs": 48,
+    "exp": 41.49,
+    "excess": 6.51,
+    "ratio": 1.16
    },
    {
     "X": "Revelation",
     "corpus": "NT",
     "obs": 15,
-    "exp": 12.11,
-    "excess": 2.89,
-    "ratio": 1.24
+    "exp": 11.88,
+    "excess": 3.12,
+    "ratio": 1.26
+   },
+   {
+    "X": "1 John",
+    "corpus": "NT",
+    "obs": 15,
+    "exp": 12.18,
+    "excess": 2.82,
+    "ratio": 1.23
    },
    {
     "X": "LXX Lamentations",
     "corpus": "LXX",
     "obs": 5,
-    "exp": 2.41,
-    "excess": 2.59,
-    "ratio": 2.07
-   },
-   {
-    "X": "Acts",
-    "corpus": "NT",
-    "obs": 20,
-    "exp": 17.58,
-    "excess": 2.42,
-    "ratio": 1.14
+    "exp": 2.39,
+    "excess": 2.61,
+    "ratio": 2.09
    },
    {
     "X": "LXX 2 Maccabees",
     "corpus": "LXX",
     "obs": 4,
-    "exp": 1.74,
-    "excess": 2.26,
-    "ratio": 2.3
+    "exp": 1.44,
+    "excess": 2.56,
+    "ratio": 2.78
    },
    {
     "X": "LXX Daniel",
     "corpus": "LXX",
     "obs": 15,
-    "exp": 12.86,
-    "excess": 2.14,
-    "ratio": 1.17
+    "exp": 12.48,
+    "excess": 2.52,
+    "ratio": 1.2
+   },
+   {
+    "X": "Acts",
+    "corpus": "NT",
+    "obs": 20,
+    "exp": 17.51,
+    "excess": 2.49,
+    "ratio": 1.14
    },
    {
     "X": "LXX Zechariah",
@@ -3751,191 +3735,143 @@
     "ratio": 1.29
    },
    {
-    "X": "LXX Ezekiel",
-    "corpus": "LXX",
-    "obs": 24,
-    "exp": 22.41,
-    "excess": 1.59,
-    "ratio": 1.07
-   },
-   {
-    "X": "Romans",
-    "corpus": "NT",
-    "obs": 18,
-    "exp": 16.68,
-    "excess": 1.32,
-    "ratio": 1.08
-   },
-   {
     "X": "LXX Joel",
     "corpus": "LXX",
     "obs": 2,
-    "exp": 0.72,
-    "excess": 1.28,
-    "ratio": 2.78
+    "exp": 0.76,
+    "excess": 1.24,
+    "ratio": 2.63
    },
    {
     "X": "2 Timothy",
     "corpus": "NT",
     "obs": 2,
-    "exp": 0.92,
-    "excess": 1.08,
-    "ratio": 2.17
+    "exp": 0.9,
+    "excess": 1.1,
+    "ratio": 2.22
    },
    {
     "X": "LXX Habakkuk",
     "corpus": "LXX",
     "obs": 2,
-    "exp": 0.93,
-    "excess": 1.07,
-    "ratio": 2.15
+    "exp": 0.92,
+    "excess": 1.08,
+    "ratio": 2.19
    },
    {
     "X": "Philo Quis rerum divinarum heres sit",
     "corpus": "Philo",
     "obs": 1,
-    "exp": 0.03,
-    "excess": 0.97,
-    "ratio": 40.0
-   },
-   {
-    "X": "Philo De somniis",
-    "corpus": "Philo",
-    "obs": 1,
-    "exp": 0.12,
-    "excess": 0.88,
-    "ratio": 8.33
+    "exp": 0.04,
+    "excess": 0.96,
+    "ratio": 28.57
    },
    {
     "X": "LXX Song of Songs",
     "corpus": "LXX",
     "obs": 3,
-    "exp": 2.22,
-    "excess": 0.78,
-    "ratio": 1.35
+    "exp": 2.08,
+    "excess": 0.92,
+    "ratio": 1.44
+   },
+   {
+    "X": "Philo De somniis",
+    "corpus": "Philo",
+    "obs": 1,
+    "exp": 0.13,
+    "excess": 0.87,
+    "ratio": 7.69
+   },
+   {
+    "X": "LXX Ezekiel",
+    "corpus": "LXX",
+    "obs": 23,
+    "exp": 22.15,
+    "excess": 0.85,
+    "ratio": 1.04
    },
    {
     "X": "LXX Obadiah",
     "corpus": "LXX",
     "obs": 1,
-    "exp": 0.26,
-    "excess": 0.74,
-    "ratio": 3.85
+    "exp": 0.24,
+    "excess": 0.76,
+    "ratio": 4.17
+   },
+   {
+    "X": "Romans",
+    "corpus": "NT",
+    "obs": 18,
+    "exp": 17.35,
+    "excess": 0.65,
+    "ratio": 1.04
    },
    {
     "X": "Josephus War",
     "corpus": "Josephus",
     "obs": 2,
-    "exp": 1.39,
-    "excess": 0.61,
-    "ratio": 1.43
-   },
-   {
-    "X": "LXX Judith",
-    "corpus": "LXX",
-    "obs": 3,
-    "exp": 2.52,
-    "excess": 0.48,
-    "ratio": 1.19
-   },
-   {
-    "X": "LXX Haggai",
-    "corpus": "LXX",
-    "obs": 2,
-    "exp": 1.58,
-    "excess": 0.42,
-    "ratio": 1.26
-   },
-   {
-    "X": "LXX Ruth",
-    "corpus": "LXX",
-    "obs": 2,
-    "exp": 1.58,
-    "excess": 0.42,
-    "ratio": 1.27
+    "exp": 1.36,
+    "excess": 0.64,
+    "ratio": 1.47
    },
    {
     "X": "LXX Amos",
     "corpus": "LXX",
     "obs": 3,
-    "exp": 2.59,
-    "excess": 0.41,
-    "ratio": 1.16
+    "exp": 2.36,
+    "excess": 0.64,
+    "ratio": 1.27
    },
    {
     "X": "LXX Baruch",
     "corpus": "LXX",
     "obs": 11,
-    "exp": 10.66,
-    "excess": 0.34,
-    "ratio": 1.03
+    "exp": 10.38,
+    "excess": 0.62,
+    "ratio": 1.06
    },
    {
-    "X": "LXX Proverbs",
+    "X": "LXX Haggai",
     "corpus": "LXX",
-    "obs": 19,
-    "exp": 18.82,
-    "excess": 0.18,
-    "ratio": 1.01
+    "obs": 2,
+    "exp": 1.42,
+    "excess": 0.58,
+    "ratio": 1.41
+   },
+   {
+    "X": "LXX Judith",
+    "corpus": "LXX",
+    "obs": 3,
+    "exp": 2.65,
+    "excess": 0.35,
+    "ratio": 1.13
+   },
+   {
+    "X": "LXX Ruth",
+    "corpus": "LXX",
+    "obs": 2,
+    "exp": 1.79,
+    "excess": 0.21,
+    "ratio": 1.12
    },
    {
     "X": "2 Thessalonians",
     "corpus": "NT",
     "obs": 1,
-    "exp": 0.91,
-    "excess": 0.09,
-    "ratio": 1.1
+    "exp": 0.86,
+    "excess": 0.14,
+    "ratio": 1.16
    },
    {
-    "X": "Philo De virtutibus",
-    "corpus": "Philo",
-    "obs": 0,
-    "exp": 0.01,
-    "excess": -0.01,
-    "ratio": 0.0
-   },
-   {
-    "X": "Philo De praemiis et poenis",
-    "corpus": "Philo",
-    "obs": 0,
-    "exp": 0.01,
-    "excess": -0.01,
-    "ratio": 0.0
-   },
-   {
-    "X": "Philo De migratione Abrahami",
-    "corpus": "Philo",
-    "obs": 0,
-    "exp": 0.01,
-    "excess": -0.01,
-    "ratio": 0.0
-   },
-   {
-    "X": "Philo De Josepho",
-    "corpus": "Philo",
-    "obs": 0,
-    "exp": 0.01,
-    "excess": -0.01,
-    "ratio": 0.0
-   },
-   {
-    "X": "Philo De vita contemplativa",
-    "corpus": "Philo",
-    "obs": 0,
-    "exp": 0.01,
-    "excess": -0.01,
-    "ratio": 0.0
+    "X": "LXX Deuteronomy",
+    "corpus": "LXX",
+    "obs": 24,
+    "exp": 23.98,
+    "excess": 0.02,
+    "ratio": 1.0
    },
    {
     "X": "Philo Quod omnis probus liber sit",
-    "corpus": "Philo",
-    "obs": 0,
-    "exp": 0.01,
-    "excess": -0.01,
-    "ratio": 0.0
-   },
-   {
-    "X": "Philo De Cherubim",
     "corpus": "Philo",
     "obs": 0,
     "exp": 0.01,
@@ -3951,7 +3887,7 @@
     "ratio": 0.0
    },
    {
-    "X": "Philo De Abrahamo",
+    "X": "Philo In Flaccum",
     "corpus": "Philo",
     "obs": 0,
     "exp": 0.01,
@@ -3959,7 +3895,7 @@
     "ratio": 0.0
    },
    {
-    "X": "Philo De opificio mundi",
+    "X": "Philo De sacrificiis Abelis et Caini",
     "corpus": "Philo",
     "obs": 0,
     "exp": 0.01,
@@ -3967,7 +3903,31 @@
     "ratio": 0.0
    },
    {
-    "X": "Philo De decalogo",
+    "X": "Philo De Josepho",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De Cherubim",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De congressu eruditionis gratia",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.01,
+    "excess": -0.01,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De virtutibus",
     "corpus": "Philo",
     "obs": 0,
     "exp": 0.02,
@@ -3975,31 +3935,31 @@
     "ratio": 0.0
    },
    {
-    "X": "Philo Quod deterius potiori insidiari soleat",
+    "X": "Philo Legatio ad Gaium",
     "corpus": "Philo",
     "obs": 0,
-    "exp": 0.03,
-    "excess": -0.03,
+    "exp": 0.02,
+    "excess": -0.02,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De migratione Abrahami",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.02,
+    "excess": -0.02,
     "ratio": 0.0
    },
    {
     "X": "Philo Quod deus sit immutabilis",
     "corpus": "Philo",
     "obs": 0,
-    "exp": 0.03,
-    "excess": -0.03,
+    "exp": 0.02,
+    "excess": -0.02,
     "ratio": 0.0
    },
    {
-    "X": "Philo De congressu eruditionis gratia",
-    "corpus": "Philo",
-    "obs": 0,
-    "exp": 0.03,
-    "excess": -0.03,
-    "ratio": 0.0
-   },
-   {
-    "X": "Philo Legatio ad Gaium",
+    "X": "Philo De aeternitate mundi",
     "corpus": "Philo",
     "obs": 0,
     "exp": 0.03,
@@ -4010,12 +3970,20 @@
     "X": "Philo De vita Mosis",
     "corpus": "Philo",
     "obs": 0,
-    "exp": 0.03,
-    "excess": -0.03,
+    "exp": 0.04,
+    "excess": -0.04,
     "ratio": 0.0
    },
    {
-    "X": "Philo De mutatione nominum",
+    "X": "Philo De Abrahamo",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.04,
+    "excess": -0.04,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De decalogo",
     "corpus": "Philo",
     "obs": 0,
     "exp": 0.04,
@@ -4026,13 +3994,13 @@
     "X": "Philo De confusione linguarum",
     "corpus": "Philo",
     "obs": 0,
-    "exp": 0.05,
-    "excess": -0.05,
+    "exp": 0.04,
+    "excess": -0.04,
     "ratio": 0.0
    },
    {
-    "X": "Titus",
-    "corpus": "NT",
+    "X": "Philo De mutatione nominum",
+    "corpus": "Philo",
     "obs": 0,
     "exp": 0.05,
     "excess": -0.05,
@@ -4047,12 +4015,12 @@
     "ratio": 0.0
    },
    {
-    "X": "Philo De plantatione",
-    "corpus": "Philo",
-    "obs": 0,
-    "exp": 0.06,
+    "X": "LXX Wisdom",
+    "corpus": "LXX",
+    "obs": 4,
+    "exp": 4.06,
     "excess": -0.06,
-    "ratio": 0.0
+    "ratio": 0.98
    },
    {
     "X": "Philo De ebrietate",
@@ -4060,6 +4028,22 @@
     "obs": 0,
     "exp": 0.06,
     "excess": -0.06,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De agricultura",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.06,
+    "excess": -0.06,
+    "ratio": 0.0
+   },
+   {
+    "X": "Philo De posteritate Caini",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.08,
+    "excess": -0.08,
     "ratio": 0.0
    },
    {
@@ -4071,63 +4055,63 @@
     "ratio": 0.0
    },
    {
-    "X": "Philo De agricultura",
+    "X": "Philo De plantatione",
     "corpus": "Philo",
     "obs": 0,
-    "exp": 0.09,
-    "excess": -0.09,
+    "exp": 0.1,
+    "excess": -0.1,
+    "ratio": 0.0
+   },
+   {
+    "X": "Titus",
+    "corpus": "NT",
+    "obs": 0,
+    "exp": 0.11,
+    "excess": -0.11,
     "ratio": 0.0
    },
    {
     "X": "Philo De specialibus legibus",
     "corpus": "Philo",
     "obs": 0,
-    "exp": 0.1,
-    "excess": -0.1,
-    "ratio": 0.0
-   },
-   {
-    "X": "Philo De posteritate Caini",
-    "corpus": "Philo",
-    "obs": 0,
-    "exp": 0.1,
-    "excess": -0.1,
+    "exp": 0.11,
+    "excess": -0.11,
     "ratio": 0.0
    },
    {
     "X": "Philemon",
     "corpus": "NT",
     "obs": 0,
-    "exp": 0.1,
-    "excess": -0.1,
+    "exp": 0.13,
+    "excess": -0.13,
     "ratio": 0.0
    },
    {
-    "X": "LXX Wisdom",
+    "X": "LXX Proverbs",
     "corpus": "LXX",
-    "obs": 4,
-    "exp": 4.17,
+    "obs": 19,
+    "exp": 19.17,
     "excess": -0.17,
-    "ratio": 0.96
+    "ratio": 0.99
    },
    {
     "X": "Jude",
     "corpus": "NT",
     "obs": 0,
-    "exp": 0.21,
-    "excess": -0.21,
+    "exp": 0.2,
+    "excess": -0.2,
     "ratio": 0.0
    },
    {
-    "X": "LXX Deuteronomy",
+    "X": "LXX Nahum",
     "corpus": "LXX",
-    "obs": 24,
-    "exp": 24.22,
+    "obs": 0,
+    "exp": 0.22,
     "excess": -0.22,
-    "ratio": 0.99
+    "ratio": 0.0
    },
    {
-    "X": "LXX Nahum",
+    "X": "LXX Malachi",
     "corpus": "LXX",
     "obs": 0,
     "exp": 0.25,
@@ -4135,92 +4119,84 @@
     "ratio": 0.0
    },
    {
-    "X": "LXX Malachi",
-    "corpus": "LXX",
+    "X": "Josephus Against Apion",
+    "corpus": "Josephus",
     "obs": 0,
     "exp": 0.26,
     "excess": -0.26,
     "ratio": 0.0
    },
    {
-    "X": "Philo Legum allegoriarum",
-    "corpus": "Philo",
-    "obs": 0,
-    "exp": 0.28,
-    "excess": -0.28,
-    "ratio": 0.0
-   },
-   {
-    "X": "Josephus Against Apion",
-    "corpus": "Josephus",
-    "obs": 0,
-    "exp": 0.28,
-    "excess": -0.28,
-    "ratio": 0.0
-   },
-   {
     "X": "LXX 4 Maccabees",
     "corpus": "LXX",
     "obs": 2,
-    "exp": 2.29,
-    "excess": -0.29,
-    "ratio": 0.87
-   },
-   {
-    "X": "1 Peter",
-    "corpus": "NT",
-    "obs": 4,
-    "exp": 4.33,
-    "excess": -0.33,
-    "ratio": 0.92
+    "exp": 2.26,
+    "excess": -0.26,
+    "ratio": 0.88
    },
    {
     "X": "3 John",
     "corpus": "NT",
     "obs": 0,
-    "exp": 0.35,
-    "excess": -0.35,
+    "exp": 0.3,
+    "excess": -0.3,
     "ratio": 0.0
+   },
+   {
+    "X": "Philo Legum allegoriarum",
+    "corpus": "Philo",
+    "obs": 0,
+    "exp": 0.31,
+    "excess": -0.31,
+    "ratio": 0.0
+   },
+   {
+    "X": "2 Corinthians",
+    "corpus": "NT",
+    "obs": 9,
+    "exp": 9.36,
+    "excess": -0.36,
+    "ratio": 0.96
    },
    {
     "X": "James",
     "corpus": "NT",
     "obs": 3,
-    "exp": 3.42,
-    "excess": -0.42,
-    "ratio": 0.88
+    "exp": 3.36,
+    "excess": -0.36,
+    "ratio": 0.89
+   },
+   {
+    "X": "1 Peter",
+    "corpus": "NT",
+    "obs": 4,
+    "exp": 4.37,
+    "excess": -0.37,
+    "ratio": 0.91
+   },
+   {
+    "X": "LXX Micah",
+    "corpus": "LXX",
+    "obs": 2,
+    "exp": 2.39,
+    "excess": -0.39,
+    "ratio": 0.84
    },
    {
     "X": "LXX 3 Maccabees",
     "corpus": "LXX",
     "obs": 0,
-    "exp": 0.43,
-    "excess": -0.43,
+    "exp": 0.4,
+    "excess": -0.4,
     "ratio": 0.0
    },
    {
-    "X": "LXX Judges",
-    "corpus": "LXX",
-    "obs": 6,
-    "exp": 6.48,
-    "excess": -0.48,
-    "ratio": 0.93
-   },
-   {
-    "X": "LXX Jonah",
+    "X": "LXX Zephaniah",
     "corpus": "LXX",
     "obs": 0,
-    "exp": 0.49,
-    "excess": -0.49,
-    "ratio": 0.0
-   },
-   {
-    "X": "LXX Epistle of Jeremiah",
-    "corpus": "LXX",
-    "obs": 2,
-    "exp": 2.51,
+    "exp": 0.51,
     "excess": -0.51,
-    "ratio": 0.8
+    "ratio": 0.0
    },
    {
     "X": "2 John",
@@ -4231,299 +4207,299 @@
     "ratio": 0.0
    },
    {
-    "X": "LXX 1 Esdras",
+    "X": "LXX Judges",
     "corpus": "LXX",
-    "obs": 7,
-    "exp": 7.55,
-    "excess": -0.55,
-    "ratio": 0.93
+    "obs": 6,
+    "exp": 6.56,
+    "excess": -0.56,
+    "ratio": 0.91
    },
    {
-    "X": "LXX Micah",
-    "corpus": "LXX",
-    "obs": 2,
-    "exp": 2.55,
-    "excess": -0.55,
-    "ratio": 0.78
+    "X": "Ephesians",
+    "corpus": "NT",
+    "obs": 6,
+    "exp": 6.62,
+    "excess": -0.62,
+    "ratio": 0.91
    },
    {
-    "X": "LXX Zephaniah",
+    "X": "LXX Jonah",
     "corpus": "LXX",
     "obs": 0,
-    "exp": 0.6,
-    "excess": -0.6,
+    "exp": 0.65,
+    "excess": -0.65,
     "ratio": 0.0
    },
    {
     "X": "Philippians",
     "corpus": "NT",
     "obs": 2,
-    "exp": 2.64,
-    "excess": -0.64,
-    "ratio": 0.76
+    "exp": 2.66,
+    "excess": -0.66,
+    "ratio": 0.75
    },
    {
-    "X": "Josephus Antiquities",
-    "corpus": "Josephus",
-    "obs": 1,
-    "exp": 1.68,
-    "excess": -0.68,
-    "ratio": 0.6
+    "X": "LXX Epistle of Jeremiah",
+    "corpus": "LXX",
+    "obs": 2,
+    "exp": 2.69,
+    "excess": -0.69,
+    "ratio": 0.74
+   },
+   {
+    "X": "Colossians",
+    "corpus": "NT",
+    "obs": 4,
+    "exp": 4.71,
+    "excess": -0.71,
+    "ratio": 0.85
    },
    {
     "X": "2 Peter",
     "corpus": "NT",
     "obs": 0,
-    "exp": 0.76,
-    "excess": -0.76,
+    "exp": 0.71,
+    "excess": -0.71,
     "ratio": 0.0
    },
    {
-    "X": "2 Corinthians",
-    "corpus": "NT",
-    "obs": 9,
-    "exp": 9.84,
-    "excess": -0.84,
-    "ratio": 0.91
+    "X": "LXX 1 Esdras",
+    "corpus": "LXX",
+    "obs": 7,
+    "exp": 7.8,
+    "excess": -0.8,
+    "ratio": 0.9
    },
    {
-    "X": "LXX Hosea",
-    "corpus": "LXX",
+    "X": "Josephus Antiquities",
+    "corpus": "Josephus",
     "obs": 1,
     "exp": 1.85,
     "excess": -0.85,
     "ratio": 0.54
    },
    {
+    "X": "LXX Hosea",
+    "corpus": "LXX",
+    "obs": 1,
+    "exp": 1.87,
+    "excess": -0.87,
+    "ratio": 0.53
+   },
+   {
     "X": "1 Timothy",
     "corpus": "NT",
     "obs": 2,
-    "exp": 2.88,
-    "excess": -0.88,
-    "ratio": 0.69
-   },
-   {
-    "X": "Colossians",
-    "corpus": "NT",
-    "obs": 4,
-    "exp": 4.95,
-    "excess": -0.95,
-    "ratio": 0.81
-   },
-   {
-    "X": "LXX Odes",
-    "corpus": "LXX",
-    "obs": 2,
-    "exp": 3.36,
-    "excess": -1.36,
-    "ratio": 0.59
-   },
-   {
-    "X": "Ephesians",
-    "corpus": "NT",
-    "obs": 5,
-    "exp": 6.41,
-    "excess": -1.41,
-    "ratio": 0.78
-   },
-   {
-    "X": "LXX Psalms of Solomon",
-    "corpus": "LXX",
-    "obs": 8,
-    "exp": 9.45,
-    "excess": -1.45,
-    "ratio": 0.85
-   },
-   {
-    "X": "1 Thessalonians",
-    "corpus": "NT",
-    "obs": 3,
-    "exp": 4.59,
-    "excess": -1.59,
-    "ratio": 0.65
-   },
-   {
-    "X": "LXX Esther",
-    "corpus": "LXX",
-    "obs": 4,
-    "exp": 5.69,
-    "excess": -1.69,
-    "ratio": 0.7
+    "exp": 2.92,
+    "excess": -0.92,
+    "ratio": 0.68
    },
    {
     "X": "LXX Job",
     "corpus": "LXX",
     "obs": 35,
-    "exp": 36.88,
-    "excess": -1.88,
-    "ratio": 0.95
+    "exp": 36.14,
+    "excess": -1.14,
+    "ratio": 0.97
    },
    {
-    "X": "LXX Joshua",
+    "X": "LXX Odes",
     "corpus": "LXX",
-    "obs": 8,
-    "exp": 9.91,
-    "excess": -1.91,
-    "ratio": 0.81
+    "obs": 2,
+    "exp": 3.5,
+    "excess": -1.5,
+    "ratio": 0.57
+   },
+   {
+    "X": "1 Thessalonians",
+    "corpus": "NT",
+    "obs": 3,
+    "exp": 4.84,
+    "excess": -1.84,
+    "ratio": 0.62
+   },
+   {
+    "X": "LXX Esther",
+    "corpus": "LXX",
+    "obs": 4,
+    "exp": 5.9,
+    "excess": -1.9,
+    "ratio": 0.68
    },
    {
     "X": "LXX Numbers",
     "corpus": "LXX",
     "obs": 13,
-    "exp": 15.02,
-    "excess": -2.02,
-    "ratio": 0.87
+    "exp": 15.05,
+    "excess": -2.05,
+    "ratio": 0.86
+   },
+   {
+    "X": "LXX Joshua",
+    "corpus": "LXX",
+    "obs": 8,
+    "exp": 10.09,
+    "excess": -2.09,
+    "ratio": 0.79
    },
    {
     "X": "LXX 4 Kingdoms",
     "corpus": "LXX",
     "obs": 9,
-    "exp": 11.21,
-    "excess": -2.21,
+    "exp": 11.27,
+    "excess": -2.27,
     "ratio": 0.8
    },
    {
-    "X": "LXX Psalms",
+    "X": "LXX Psalms of Solomon",
     "corpus": "LXX",
-    "obs": 50,
-    "exp": 52.75,
-    "excess": -2.75,
-    "ratio": 0.95
-   },
-   {
-    "X": "LXX 1 Paralipomena",
-    "corpus": "LXX",
-    "obs": 5,
-    "exp": 7.78,
-    "excess": -2.78,
-    "ratio": 0.64
-   },
-   {
-    "X": "LXX Genesis",
-    "corpus": "LXX",
-    "obs": 30,
-    "exp": 32.78,
-    "excess": -2.78,
-    "ratio": 0.92
+    "obs": 7,
+    "exp": 9.34,
+    "excess": -2.34,
+    "ratio": 0.75
    },
    {
     "X": "Hebrews",
     "corpus": "NT",
     "obs": 3,
-    "exp": 5.83,
-    "excess": -2.83,
-    "ratio": 0.51
+    "exp": 5.52,
+    "excess": -2.52,
+    "ratio": 0.54
+   },
+   {
+    "X": "LXX Genesis",
+    "corpus": "LXX",
+    "obs": 30,
+    "exp": 32.58,
+    "excess": -2.58,
+    "ratio": 0.92
+   },
+   {
+    "X": "LXX 1 Paralipomena",
+    "corpus": "LXX",
+    "obs": 5,
+    "exp": 7.93,
+    "excess": -2.93,
+    "ratio": 0.63
    },
    {
     "X": "LXX 1 Kingdoms",
     "corpus": "LXX",
-    "obs": 9,
-    "exp": 11.94,
-    "excess": -2.94,
-    "ratio": 0.75
-   },
-   {
-    "X": "LXX Sirach",
-    "corpus": "LXX",
-    "obs": 32,
-    "exp": 35.59,
-    "excess": -3.59,
-    "ratio": 0.9
+    "obs": 8,
+    "exp": 11.36,
+    "excess": -3.36,
+    "ratio": 0.7
    },
    {
     "X": "LXX Leviticus",
     "corpus": "LXX",
     "obs": 14,
-    "exp": 17.77,
-    "excess": -3.77,
-    "ratio": 0.79
+    "exp": 17.38,
+    "excess": -3.38,
+    "ratio": 0.81
+   },
+   {
+    "X": "LXX Sirach",
+    "corpus": "LXX",
+    "obs": 32,
+    "exp": 35.49,
+    "excess": -3.49,
+    "ratio": 0.9
+   },
+   {
+    "X": "LXX Psalms",
+    "corpus": "LXX",
+    "obs": 49,
+    "exp": 52.69,
+    "excess": -3.69,
+    "ratio": 0.93
    },
    {
     "X": "LXX 2 Kingdoms",
     "corpus": "LXX",
     "obs": 4,
-    "exp": 7.82,
-    "excess": -3.82,
-    "ratio": 0.51
+    "exp": 7.94,
+    "excess": -3.94,
+    "ratio": 0.5
    },
    {
-    "X": "LXX 3 Kingdoms",
-    "corpus": "LXX",
-    "obs": 10,
-    "exp": 14.27,
-    "excess": -4.27,
-    "ratio": 0.7
-   },
-   {
-    "X": "LXX 1 Maccabees",
-    "corpus": "LXX",
-    "obs": 9,
-    "exp": 13.27,
-    "excess": -4.27,
-    "ratio": 0.68
+    "X": "Galatians",
+    "corpus": "NT",
+    "obs": 1,
+    "exp": 5.22,
+    "excess": -4.22,
+    "ratio": 0.19
    },
    {
     "X": "LXX 2 Paralipomena",
     "corpus": "LXX",
     "obs": 6,
-    "exp": 10.68,
-    "excess": -4.68,
-    "ratio": 0.56
+    "exp": 10.33,
+    "excess": -4.33,
+    "ratio": 0.58
    },
    {
-    "X": "Galatians",
-    "corpus": "NT",
-    "obs": 0,
-    "exp": 4.92,
-    "excess": -4.92,
-    "ratio": 0.0
+    "X": "LXX 3 Kingdoms",
+    "corpus": "LXX",
+    "obs": 10,
+    "exp": 14.6,
+    "excess": -4.6,
+    "ratio": 0.68
    },
    {
     "X": "LXX Jeremiah",
     "corpus": "LXX",
-    "obs": 29,
-    "exp": 34.19,
-    "excess": -5.19,
+    "obs": 28,
+    "exp": 32.95,
+    "excess": -4.95,
     "ratio": 0.85
-   },
-   {
-    "X": "LXX Isaiah",
-    "corpus": "LXX",
-    "obs": 17,
-    "exp": 22.74,
-    "excess": -5.74,
-    "ratio": 0.75
    },
    {
     "X": "LXX 2 Esdras",
     "corpus": "LXX",
-    "obs": 5,
-    "exp": 10.94,
-    "excess": -5.94,
-    "ratio": 0.46
+    "obs": 6,
+    "exp": 11.2,
+    "excess": -5.2,
+    "ratio": 0.54
    },
    {
     "X": "LXX Exodus",
     "corpus": "LXX",
-    "obs": 10,
-    "exp": 16.73,
-    "excess": -6.73,
-    "ratio": 0.6
+    "obs": 11,
+    "exp": 16.48,
+    "excess": -5.48,
+    "ratio": 0.67
+   },
+   {
+    "X": "LXX Isaiah",
+    "corpus": "LXX",
+    "obs": 18,
+    "exp": 23.58,
+    "excess": -5.58,
+    "ratio": 0.76
    },
    {
     "X": "LXX Tobit",
     "corpus": "LXX",
-    "obs": 4,
-    "exp": 11.04,
-    "excess": -7.04,
-    "ratio": 0.36
+    "obs": 5,
+    "exp": 10.97,
+    "excess": -5.97,
+    "ratio": 0.46
+   },
+   {
+    "X": "LXX 1 Maccabees",
+    "corpus": "LXX",
+    "obs": 7,
+    "exp": 13.25,
+    "excess": -6.25,
+    "ratio": 0.53
    },
    {
     "X": "1 Corinthians",
     "corpus": "NT",
     "obs": 11,
-    "exp": 18.2,
-    "excess": -7.2,
+    "exp": 18.47,
+    "excess": -7.47,
     "ratio": 0.6
    }
   ],
@@ -4622,12 +4598,12 @@
      "17:30"
     ],
     [
-     "Mark",
-     "10:31"
-    ],
-    [
      "Matthew",
      "19:30"
+    ],
+    [
+     "Mark",
+     "10:31"
     ],
     [
      "1 John",
@@ -4652,12 +4628,12 @@
      "12:2"
     ],
     [
-     "LXX Jeremiah",
-     "13:26"
-    ],
-    [
      "Luke",
      "18:34"
+    ],
+    [
+     "LXX Jeremiah",
+     "13:26"
     ]
    ],
    "6": [
@@ -4780,12 +4756,12 @@
      "1:4"
     ],
     [
-     "Romans",
-     "14:7"
-    ],
-    [
      "LXX Numbers",
      "19:11"
+    ],
+    [
+     "Romans",
+     "14:7"
     ],
     [
      "LXX Job",
@@ -5172,12 +5148,12 @@
      "8:9"
     ],
     [
-     "John",
-     "3:6"
-    ],
-    [
      "Romans",
      "8:5"
+    ],
+    [
+     "John",
+     "3:6"
     ],
     [
      "1 Corinthians",
@@ -5206,8 +5182,8 @@
      "6:4"
     ],
     [
-     "LXX 1 Kingdoms",
-     "6:14"
+     "LXX 1 Esdras",
+     "8:42"
     ]
    ],
    "31": [
@@ -5278,12 +5254,12 @@
    ],
    "34": [
     [
-     "LXX Sirach",
-     "12:16"
-    ],
-    [
      "LXX Jeremiah",
      "36:13"
+    ],
+    [
+     "LXX Sirach",
+     "12:16"
     ],
     [
      "Matthew",
@@ -5308,12 +5284,12 @@
      "8:17"
     ],
     [
-     "Luke",
-     "11:23"
-    ],
-    [
      "Matthew",
      "12:30"
+    ],
+    [
+     "Luke",
+     "11:23"
     ],
     [
      "LXX 2 Esdras",
@@ -5356,12 +5332,12 @@
      "44:34"
     ],
     [
-     "Hebrews",
-     "2:13"
-    ],
-    [
      "Luke",
      "4:11"
+    ],
+    [
+     "LXX Psalms",
+     "90:12"
     ]
    ],
    "38": [
@@ -5480,12 +5456,12 @@
      "7:20"
     ],
     [
-     "LXX Ezekiel",
-     "15:3"
-    ],
-    [
      "1 John",
      "3:19"
+    ],
+    [
+     "LXX Ezekiel",
+     "15:3"
     ],
     [
      "1 John",
@@ -5594,12 +5570,12 @@
      "10:30"
     ],
     [
-     "LXX 3 Kingdoms",
-     "6:24"
-    ],
-    [
      "Ephesians",
      "2:18"
+    ],
+    [
+     "LXX 3 Kingdoms",
+     "6:24"
     ],
     [
      "LXX Exodus",
@@ -5712,8 +5688,8 @@
      "62"
     ],
     [
-     "John",
-     "7:22"
+     "1 John",
+     "4:6"
     ]
    ],
    "54": [
@@ -5916,12 +5892,12 @@
    ],
    "63": [
     [
-     "Luke",
-     "12:34"
-    ],
-    [
      "Matthew",
      "6:21"
+    ],
+    [
+     "Luke",
+     "12:34"
     ],
     [
      "Luke",
@@ -6034,12 +6010,12 @@
      "5:11"
     ],
     [
-     "Matthew",
-     "24:46"
-    ],
-    [
      "Luke",
      "12:43"
+    ],
+    [
+     "Matthew",
+     "24:46"
     ],
     [
      "LXX Baruch",
@@ -6101,11 +6077,11 @@
     ],
     [
      "LXX 3 Kingdoms",
-     "6:14"
+     "6:8"
     ],
     [
      "LXX 3 Kingdoms",
-     "6:8"
+     "6:14"
     ],
     [
      "LXX 2 Paralipomena",
@@ -6162,20 +6138,20 @@
      "11:30"
     ],
     [
-     "LXX Sirach",
-     "38:9"
-    ],
-    [
      "LXX Joshua",
      "21:42"
     ],
     [
-     "LXX 2 Paralipomena",
-     "17:9"
+     "LXX Sirach",
+     "38:9"
     ],
     [
      "Matthew",
      "14:14"
+    ],
+    [
+     "LXX 2 Paralipomena",
+     "17:9"
     ]
    ],
    "75": [
@@ -6233,11 +6209,11 @@
     ],
     [
      "LXX Genesis",
-     "18:30"
+     "18:31"
     ],
     [
      "LXX Genesis",
-     "18:31"
+     "18:30"
     ],
     [
      "Luke",
@@ -6386,12 +6362,12 @@
      "31:6"
     ],
     [
-     "LXX 1 Paralipomena",
-     "10:5"
-    ],
-    [
      "LXX 1 Kingdoms",
      "31:5"
+    ],
+    [
+     "LXX 1 Paralipomena",
+     "10:5"
     ],
     [
      "John",
@@ -6422,12 +6398,12 @@
    ],
    "86": [
     [
-     "Matthew",
-     "8:20"
-    ],
-    [
      "Luke",
      "9:58"
+    ],
+    [
+     "Matthew",
+     "8:20"
     ],
     [
      "LXX Daniel",
@@ -6500,12 +6476,12 @@
      "6:14"
     ],
     [
-     "LXX Ezekiel",
-     "23:31"
-    ],
-    [
      "LXX Psalms",
      "44:12"
+    ],
+    [
+     "Acts",
+     "16:30"
     ]
    ],
    "90": [
@@ -6602,12 +6578,12 @@
      "7:7"
     ],
     [
-     "Matthew",
-     "7:8"
-    ],
-    [
      "Luke",
      "11:10"
+    ],
+    [
+     "Matthew",
+     "7:8"
     ],
     [
      "Luke",
@@ -6651,7 +6627,7 @@
     ],
     [
      "Matthew",
-     "11:15"
+     "13:9"
     ],
     [
      "Mark",
@@ -7085,42 +7061,42 @@
    {
     "X": "Luke",
     "corpus": "NT",
-    "obs": 75,
-    "exp": 62.92,
-    "excess": 12.08,
-    "ratio": 1.19
+    "obs": 77,
+    "exp": 63.16,
+    "excess": 13.84,
+    "ratio": 1.22
    },
    {
     "X": "John",
     "corpus": "NT",
     "obs": 76,
-    "exp": 64.3,
-    "excess": 11.7,
-    "ratio": 1.18
+    "exp": 65.01,
+    "excess": 10.99,
+    "ratio": 1.17
    },
    {
     "X": "Matthew",
     "corpus": "NT",
     "obs": 73,
-    "exp": 62.26,
-    "excess": 10.74,
+    "exp": 62.48,
+    "excess": 10.52,
     "ratio": 1.17
    },
    {
     "X": "Mark",
     "corpus": "NT",
-    "obs": 50,
-    "exp": 41.33,
-    "excess": 8.67,
-    "ratio": 1.21
+    "obs": 48,
+    "exp": 41.49,
+    "excess": 6.51,
+    "ratio": 1.16
    },
    {
-    "X": "1 John",
+    "X": "Revelation",
     "corpus": "NT",
     "obs": 15,
-    "exp": 11.96,
-    "excess": 3.04,
-    "ratio": 1.25
+    "exp": 11.88,
+    "excess": 3.12,
+    "ratio": 1.26
    }
   ]
  }

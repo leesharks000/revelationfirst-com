@@ -24,8 +24,8 @@
 "exp": 4.53
 },
 "PHILO": {
-"obs": 18,
-"exp": 15.86
+"obs": 7,
+"exp": 9.54
 }
 },
 "units": {
@@ -46,14 +46,6 @@
 "2:14"
 ]
 },
-"PHILO:Legum_allegoriarum_libri_i_iii": {
-"n": 3,
-"loci": [
-"19",
-"8",
-"167"
-]
-},
 "NT:John": {
 "n": 2,
 "loci": [
@@ -61,11 +53,11 @@
 "8:43"
 ]
 },
-"PHILO:De_Cherubim": {
+"PHILO:Legum_allegoriarum_libri_i_iii": {
 "n": 2,
 "loci": [
-"28",
-"36"
+"19",
+"8"
 ]
 },
 "PHILO:De_Posteritate_Caini": {
@@ -73,20 +65,6 @@
 "loci": [
 "7",
 "127"
-]
-},
-"PHILO:De_Abrahamo": {
-"n": 2,
-"loci": [
-"164",
-"206"
-]
-},
-"PHILO:De_vita_Mosis_lib_i_ii_": {
-"n": 2,
-"loci": [
-"22",
-"259"
 ]
 },
 "NT:2Pet": {
@@ -113,12 +91,6 @@
 "4:17"
 ]
 },
-"PHILO:De_opificio_mundi": {
-"n": 1,
-"loci": [
-"148"
-]
-},
 "PHILO:De_sacrificiis_Abelis_et_Caini": {
 "n": 1,
 "loci": [
@@ -129,24 +101,6 @@
 "n": 1,
 "loci": [
 "146"
-]
-},
-"PHILO:De_migratione_Abrahami": {
-"n": 1,
-"loci": [
-"60"
-]
-},
-"PHILO:De_somniis_lib_i_ii_": {
-"n": 1,
-"loci": [
-"144"
-]
-},
-"PHILO:De_decalogo": {
-"n": 1,
-"loci": [
-"58"
 ]
 },
 "PHILO:De_specialibus_legibus_lib_i_iv_": {
@@ -191,13 +145,13 @@
 "exp": 5.34
 },
 "PHILO": {
-"obs": 122,
-"exp": 78.94
+"obs": 87,
+"exp": 56.86
 }
 },
 "units": {
 "PHILO:De_aeternitate_mundi": {
-"n": 19,
+"n": 16,
 "loci": [
 "1",
 "11",
@@ -206,45 +160,11 @@
 "49",
 "70",
 "75",
-"76",
 "83",
 "85",
-"87",
-"93"
-]
-},
-"PHILO:De_somniis_lib_i_ii_": {
-"n": 14,
-"loci": [
-"23",
-"33",
-"39",
+"93",
 "102",
-"103",
-"104",
-"109",
-"149",
-"175",
-"185",
-"215",
-"246"
-]
-},
-"PHILO:De_opificio_mundi": {
-"n": 12,
-"loci": [
-"12",
-"15",
-"20",
-"24",
-"25",
-"31",
-"36",
-"52",
-"69",
-"139",
-"143",
-"146"
+"113"
 ]
 },
 "NT:John": {
@@ -263,54 +183,35 @@
 "21:23"
 ]
 },
-"PHILO:De_vita_Mosis_lib_i_ii_": {
+"PHILO:De_somniis_lib_i_ii_": {
+"n": 11,
+"loci": [
+"23",
+"33",
+"39",
+"102",
+"104",
+"109",
+"175",
+"185",
+"215",
+"45",
+"139"
+]
+},
+"PHILO:De_opificio_mundi": {
 "n": 10,
 "loci": [
-"111",
-"284",
-"317",
-"47",
-"51",
-"88",
-"117",
-"119",
-"127",
-"209"
-]
-},
-"PHILO:De_specialibus_legibus_lib_i_iv_": {
-"n": 8,
-"loci": [
-"13",
-"81",
-"84",
-"331",
-"337",
-"57",
-"150",
-"210"
-]
-},
-"PHILO:De_sacrificiis_Abelis_et_Caini": {
-"n": 6,
-"loci": [
-"8",
-"22",
-"26",
-"34",
-"65",
-"97"
-]
-},
-"PHILO:De_plantatione": {
-"n": 6,
-"loci": [
-"3",
-"8",
-"120",
-"127",
-"128",
-"162"
+"15",
+"20",
+"24",
+"25",
+"36",
+"52",
+"69",
+"139",
+"143",
+"146"
 ]
 },
 "PHILO:Quis_rerum_divinarum_heres_sit": {
@@ -324,22 +225,24 @@
 "233"
 ]
 },
-"PHILO:Legum_allegoriarum_libri_i_iii": {
-"n": 4,
+"PHILO:De_sacrificiis_Abelis_et_Caini": {
+"n": 5,
 "loci": [
-"47",
 "8",
-"100",
-"175"
+"26",
+"34",
+"65",
+"97"
 ]
 },
-"PHILO:De_Cherubim": {
-"n": 4,
+"PHILO:De_plantatione": {
+"n": 5,
 "loci": [
-"28",
-"113",
+"8",
 "120",
-"127"
+"127",
+"128",
+"162"
 ]
 },
 "PHILO:De_fuga_et_inventione": {
@@ -351,22 +254,13 @@
 "110"
 ]
 },
-"PHILO:De_Abrahamo": {
+"PHILO:De_vita_Mosis_lib_i_ii_": {
 "n": 4,
 "loci": [
-"61",
-"71",
-"159",
-"164"
-]
-},
-"PHILO:De_decalogo": {
-"n": 4,
-"loci": [
-"58",
-"97",
-"133",
-"134"
+"317",
+"88",
+"117",
+"127"
 ]
 },
 "NT:1John": {
@@ -377,20 +271,28 @@
 "3:18"
 ]
 },
-"PHILO:De_congressu_eruditionis_gratia": {
+"PHILO:De_Cherubim": {
 "n": 3,
 "loci": [
-"23",
-"102",
-"113"
+"113",
+"120",
+"127"
 ]
 },
-"PHILO:De_mutatione_nominum": {
+"PHILO:De_Abrahamo": {
 "n": 3,
 "loci": [
-"18",
-"76",
-"136"
+"61",
+"71",
+"159"
+]
+},
+"PHILO:De_specialibus_legibus_lib_i_iv_": {
+"n": 3,
+"loci": [
+"81",
+"331",
+"150"
 ]
 },
 "NT:1Cor": {
@@ -407,18 +309,11 @@
 "3:7"
 ]
 },
-"PHILO:De_Posteritate_Caini": {
+"PHILO:Legum_allegoriarum_libri_i_iii": {
 "n": 2,
 "loci": [
-"5",
-"7"
-]
-},
-"PHILO:De_gigantibus": {
-"n": 2,
-"loci": [
-"7",
-"16"
+"100",
+"175"
 ]
 },
 "PHILO:De_confusione_linguarum": {
@@ -428,11 +323,18 @@
 "98"
 ]
 },
-"PHILO:De_migratione_Abrahami": {
+"PHILO:De_mutatione_nominum": {
 "n": 2,
 "loci": [
-"105",
-"131"
+"18",
+"76"
+]
+},
+"PHILO:De_decalogo": {
+"n": 2,
+"loci": [
+"97",
+"134"
 ]
 },
 "LXX:Σοφία_Σαλομῶντος": {
@@ -484,6 +386,18 @@
 "54"
 ]
 },
+"PHILO:De_Posteritate_Caini": {
+"n": 1,
+"loci": [
+"7"
+]
+},
+"PHILO:De_gigantibus": {
+"n": 1,
+"loci": [
+"7"
+]
+},
 "PHILO:Quod_deus_sit_immutabilis": {
 "n": 1,
 "loci": [
@@ -496,22 +410,22 @@
 "51"
 ]
 },
+"PHILO:De_migratione_Abrahami": {
+"n": 1,
+"loci": [
+"105"
+]
+},
+"PHILO:De_congressu_eruditionis_gratia": {
+"n": 1,
+"loci": [
+"113"
+]
+},
 "PHILO:De_Josepho": {
 "n": 1,
 "loci": [
 "29"
-]
-},
-"PHILO:De_praemiis_et_poenis_et_De_exsecratio": {
-"n": 1,
-"loci": [
-"111"
-]
-},
-"PHILO:De_vita_contemplativa": {
-"n": 1,
-"loci": [
-"90"
 ]
 },
 "PHILO:Legatio_Ad_Gaium": {
@@ -550,29 +464,15 @@
 "exp": 12.23
 },
 "PHILO": {
-"obs": 38,
-"exp": 24.22
+"obs": 19,
+"exp": 16.43
 }
 },
 "units": {
-"PHILO:De_somniis_lib_i_ii_": {
-"n": 8,
-"loci": [
-"75",
-"78",
-"79",
-"84",
-"113",
-"117",
-"121",
-"283"
-]
-},
 "PHILO:Legum_allegoriarum_libri_i_iii": {
-"n": 7,
+"n": 6,
 "loci": [
 "46",
-"47",
 "45",
 "104",
 "167",
@@ -580,13 +480,13 @@
 "179"
 ]
 },
-"PHILO:De_specialibus_legibus_lib_i_iv_": {
+"PHILO:De_somniis_lib_i_ii_": {
 "n": 4,
 "loci": [
-"90",
-"178",
-"321",
-"210"
+"75",
+"79",
+"113",
+"117"
 ]
 },
 "NT:Acts": {
@@ -597,22 +497,6 @@
 "13:49"
 ]
 },
-"PHILO:De_opificio_mundi": {
-"n": 3,
-"loci": [
-"31",
-"54",
-"73"
-]
-},
-"PHILO:Quod_deterius_potiori_insidiari_soleat": {
-"n": 3,
-"loci": [
-"118",
-"127",
-"131"
-]
-},
 "NT:John": {
 "n": 2,
 "loci": [
@@ -620,18 +504,18 @@
 "12:48"
 ]
 },
-"PHILO:De_Abrahamo": {
+"PHILO:Quod_deterius_potiori_insidiari_soleat": {
 "n": 2,
 "loci": [
-"159",
-"160"
+"118",
+"127"
 ]
 },
-"PHILO:De_vita_Mosis_lib_i_ii_": {
+"PHILO:De_specialibus_legibus_lib_i_iv_": {
 "n": 2,
 "loci": [
-"68",
-"292"
+"90",
+"178"
 ]
 },
 "LXX:Ἐσθήρ": {
@@ -665,28 +549,16 @@
 "8:15"
 ]
 },
+"PHILO:De_opificio_mundi": {
+"n": 1,
+"loci": [
+"31"
+]
+},
 "PHILO:De_sacrificiis_Abelis_et_Caini": {
 "n": 1,
 "loci": [
 "34"
-]
-},
-"PHILO:De_Posteritate_Caini": {
-"n": 1,
-"loci": [
-"57"
-]
-},
-"PHILO:Quod_deus_sit_immutabilis": {
-"n": 1,
-"loci": [
-"59"
-]
-},
-"PHILO:De_plantatione": {
-"n": 1,
-"loci": [
-"124"
 ]
 },
 "PHILO:De_ebrietate": {
@@ -701,22 +573,10 @@
 "110"
 ]
 },
-"PHILO:De_decalogo": {
+"PHILO:De_Abrahamo": {
 "n": 1,
 "loci": [
-"138"
-]
-},
-"PHILO:De_virtutibus": {
-"n": 1,
-"loci": [
-"13"
-]
-},
-"PHILO:De_vita_contemplativa": {
-"n": 1,
-"loci": [
-"37"
+"159"
 ]
 },
 "LXX:Βασιλειῶν_Βʹ": {
@@ -779,22 +639,21 @@
 "exp": 0.91
 },
 "PHILO": {
-"obs": 4,
-"exp": 1.23
+"obs": 3,
+"exp": 0.68
 }
 },
 "units": {
-"PHILO:De_agricultura": {
-"n": 2,
-"loci": [
-"51",
-"56"
-]
-},
 "NT:John": {
 "n": 1,
 "loci": [
 "1:14"
+]
+},
+"PHILO:De_agricultura": {
+"n": 1,
+"loci": [
+"51"
 ]
 },
 "PHILO:De_confusione_linguarum": {
@@ -827,8 +686,8 @@
 "exp": 2.88
 },
 "PHILO": {
-"obs": 16,
-"exp": 9.99
+"obs": 9,
+"exp": 7.02
 }
 },
 "units": {
@@ -839,24 +698,6 @@
 "4:13",
 "5:11",
 "7:28"
-]
-},
-"PHILO:De_vita_Mosis_lib_i_ii_": {
-"n": 4,
-"loci": [
-"3",
-"117",
-"122",
-"292"
-]
-},
-"PHILO:De_specialibus_legibus_lib_i_iv_": {
-"n": 4,
-"loci": [
-"72",
-"84",
-"123",
-"134"
 ]
 },
 "NT:Luke": {
@@ -881,18 +722,18 @@
 "11:29"
 ]
 },
-"PHILO:Quis_rerum_divinarum_heres_sit": {
-"n": 2,
-"loci": [
-"185",
-"303"
-]
-},
 "PHILO:De_somniis_lib_i_ii_": {
 "n": 2,
 "loci": [
 "214",
 "215"
+]
+},
+"PHILO:De_specialibus_legibus_lib_i_iv_": {
+"n": 2,
+"loci": [
+"72",
+"134"
 ]
 },
 "NT:Acts": {
@@ -913,22 +754,28 @@
 "52"
 ]
 },
-"PHILO:De_ebrietate": {
-"n": 1,
-"loci": [
-"85"
-]
-},
 "PHILO:De_migratione_Abrahami": {
 "n": 1,
 "loci": [
 "102"
 ]
 },
+"PHILO:Quis_rerum_divinarum_heres_sit": {
+"n": 1,
+"loci": [
+"303"
+]
+},
 "PHILO:De_fuga_et_inventione": {
 "n": 1,
 "loci": [
 "108"
+]
+},
+"PHILO:De_vita_Mosis_lib_i_ii_": {
+"n": 1,
+"loci": [
+"117"
 ]
 },
 "LXX:Μακκαβαίων_Βʹ": {
@@ -955,27 +802,11 @@
 "exp": 5.85
 },
 "PHILO": {
-"obs": 12,
-"exp": 7.66
+"obs": 7,
+"exp": 5.44
 }
 },
 "units": {
-"PHILO:De_sacrificiis_Abelis_et_Caini": {
-"n": 3,
-"loci": [
-"46",
-"47",
-"51"
-]
-},
-"PHILO:De_agricultura": {
-"n": 3,
-"loci": [
-"51",
-"56",
-"67"
-]
-},
 "LXX:Ἱερεμίας": {
 "n": 3,
 "loci": [
@@ -984,25 +815,18 @@
 "51:1"
 ]
 },
+"PHILO:De_sacrificiis_Abelis_et_Caini": {
+"n": 2,
+"loci": [
+"46",
+"51"
+]
+},
 "PHILO:Quod_deterius_potiori_insidiari_soleat": {
 "n": 2,
 "loci": [
 "5",
 "9"
-]
-},
-"PHILO:De_mutatione_nominum": {
-"n": 2,
-"loci": [
-"110",
-"116"
-]
-},
-"PHILO:Legatio_Ad_Gaium": {
-"n": 2,
-"loci": [
-"44",
-"48"
 ]
 },
 "LXX:Ἰεζεκιήλ": {
@@ -1022,6 +846,24 @@
 "n": 1,
 "loci": [
 "13:22"
+]
+},
+"PHILO:De_agricultura": {
+"n": 1,
+"loci": [
+"51"
+]
+},
+"PHILO:De_mutatione_nominum": {
+"n": 1,
+"loci": [
+"116"
+]
+},
+"PHILO:Legatio_Ad_Gaium": {
+"n": 1,
+"loci": [
+"44"
 ]
 },
 "LXX:Παραλειπομένων_Βʹ": {
@@ -1062,7 +904,7 @@
 },
 "PHILO": {
 "obs": 0,
-"exp": 0.01
+"exp": 0.0
 }
 },
 "units": {
@@ -1097,16 +939,15 @@
 "exp": 1.27
 },
 "PHILO": {
-"obs": 8,
-"exp": 2.33
+"obs": 7,
+"exp": 1.47
 }
 },
 "units": {
 "PHILO:Legum_allegoriarum_libri_i_iii": {
-"n": 3,
+"n": 2,
 "loci": [
 "86",
-"171",
 "175"
 ]
 },
@@ -1161,7 +1002,7 @@
 },
 "PHILO": {
 "obs": 1,
-"exp": 0.12
+"exp": 0.08
 }
 },
 "units": {
@@ -1222,39 +1063,18 @@
 "exp": 7.27
 },
 "PHILO": {
-"obs": 41,
-"exp": 29.55
+"obs": 32,
+"exp": 21.18
 }
 },
 "units": {
-"PHILO:De_opificio_mundi": {
-"n": 5,
-"loci": [
-"22",
-"31",
-"52",
-"54",
-"107"
-]
-},
 "PHILO:Quod_deterius_potiori_insidiari_soleat": {
-"n": 5,
+"n": 4,
 "loci": [
 "40",
-"42",
 "82",
 "83",
 "92"
-]
-},
-"PHILO:De_vita_Mosis_lib_i_ii_": {
-"n": 5,
-"loci": [
-"48",
-"68",
-"189",
-"127",
-"186"
 ]
 },
 "PHILO:De_Posteritate_Caini": {
@@ -1266,13 +1086,12 @@
 "153"
 ]
 },
-"PHILO:De_somniis_lib_i_ii_": {
-"n": 4,
+"PHILO:De_opificio_mundi": {
+"n": 3,
 "loci": [
-"242",
-"245",
-"281",
-"283"
+"31",
+"52",
+"107"
 ]
 },
 "PHILO:De_migratione_Abrahami": {
@@ -1283,19 +1102,20 @@
 "137"
 ]
 },
-"PHILO:Quod_omnis_probus_liber_sit": {
+"PHILO:De_somniis_lib_i_ii_": {
 "n": 3,
 "loci": [
-"47",
-"51",
-"57"
+"242",
+"245",
+"281"
 ]
 },
-"PHILO:Legum_allegoriarum_libri_i_iii": {
-"n": 2,
+"PHILO:De_vita_Mosis_lib_i_ii_": {
+"n": 3,
 "loci": [
-"172",
-"175"
+"48",
+"189",
+"127"
 ]
 },
 "PHILO:De_fuga_et_inventione": {
@@ -1303,6 +1123,13 @@
 "loci": [
 "97",
 "196"
+]
+},
+"PHILO:Quod_omnis_probus_liber_sit": {
+"n": 2,
+"loci": [
+"47",
+"57"
 ]
 },
 "LXX:Ἐσθήρ": {
@@ -1324,6 +1151,12 @@
 "loci": [
 "1:5",
 "21:13"
+]
+},
+"PHILO:Legum_allegoriarum_libri_i_iii": {
+"n": 1,
+"loci": [
+"172"
 ]
 },
 "PHILO:De_sacrificiis_Abelis_et_Caini": {
@@ -1360,12 +1193,6 @@
 "n": 1,
 "loci": [
 "159"
-]
-},
-"PHILO:De_specialibus_legibus_lib_i_iv_": {
-"n": 1,
-"loci": [
-"123"
 ]
 },
 "PHILO:De_vita_contemplativa": {
@@ -1409,8 +1236,8 @@
 "exp": 2.2
 },
 "PHILO": {
-"obs": 13,
-"exp": 13.0
+"obs": 12,
+"exp": 12.0
 }
 },
 "units": {
@@ -1434,10 +1261,9 @@
 ]
 },
 "PHILO:De_opificio_mundi": {
-"n": 3,
+"n": 2,
 "loci": [
 "23",
-"25",
 "165"
 ]
 },
@@ -1508,8 +1334,8 @@
 "exp": 13.89
 },
 "PHILO": {
-"obs": 5,
-"exp": 1.92
+"obs": 2,
+"exp": 1.02
 }
 },
 "units": {
@@ -1528,16 +1354,6 @@
 "33:7"
 ]
 },
-"PHILO:De_Cherubim": {
-"n": 5,
-"loci": [
-"3",
-"21",
-"28",
-"30",
-"130"
-]
-},
 "LXX:Ἱερεμίας": {
 "n": 3,
 "loci": [
@@ -1551,6 +1367,13 @@
 "loci": [
 "6:9",
 "19:13"
+]
+},
+"PHILO:De_Cherubim": {
+"n": 2,
+"loci": [
+"28",
+"30"
 ]
 },
 "LXX:Βασιλειῶν_Βʹ": {
@@ -1635,19 +1458,16 @@
 "exp": 0.97
 },
 "PHILO": {
-"obs": 5,
-"exp": 0.07
+"obs": 2,
+"exp": 0.03
 }
 },
 "units": {
 "PHILO:De_Cherubim": {
-"n": 5,
+"n": 2,
 "loci": [
-"3",
-"21",
 "28",
-"30",
-"130"
+"30"
 ]
 },
 "NT:Rev": {
@@ -1687,8 +1507,8 @@
 "exp": 18.23
 },
 "PHILO": {
-"obs": 21,
-"exp": 9.67
+"obs": 13,
+"exp": 5.97
 }
 },
 "units": {
@@ -1730,14 +1550,6 @@
 "217"
 ]
 },
-"PHILO:De_migratione_Abrahami": {
-"n": 3,
-"loci": [
-"48",
-"131",
-"196"
-]
-},
 "LXX:Βασιλειῶν_Γʹ": {
 "n": 3,
 "loci": [
@@ -1766,20 +1578,6 @@
 "loci": [
 "1:29",
 "24:19"
-]
-},
-"PHILO:De_somniis_lib_i_ii_": {
-"n": 2,
-"loci": [
-"212",
-"230"
-]
-},
-"PHILO:De_Abrahamo": {
-"n": 2,
-"loci": [
-"54",
-"206"
 ]
 },
 "PHILO:De_specialibus_legibus_lib_i_iv_": {
@@ -1837,22 +1635,16 @@
 "69"
 ]
 },
-"PHILO:De_gigantibus": {
-"n": 1,
-"loci": [
-"16"
-]
-},
 "PHILO:De_confusione_linguarum": {
 "n": 1,
 "loci": [
 "146"
 ]
 },
-"PHILO:Quis_rerum_divinarum_heres_sit": {
+"PHILO:De_migratione_Abrahami": {
 "n": 1,
 "loci": [
-"59"
+"48"
 ]
 },
 "PHILO:De_congressu_eruditionis_gratia": {
@@ -1867,16 +1659,16 @@
 "13"
 ]
 },
-"PHILO:De_decalogo": {
+"PHILO:De_somniis_lib_i_ii_": {
 "n": 1,
 "loci": [
-"83"
+"230"
 ]
 },
-"PHILO:De_virtutibus": {
+"PHILO:De_Abrahamo": {
 "n": 1,
 "loci": [
-"2"
+"54"
 ]
 },
 "LXX:Βασιλειῶν_Αʹ": {
@@ -1964,7 +1756,7 @@
 },
 "PHILO": {
 "obs": 0,
-"exp": 0.17
+"exp": 0.1
 }
 },
 "units": {
@@ -2095,7 +1887,7 @@
 },
 "PHILO": {
 "obs": 6,
-"exp": 0.01
+"exp": 0.0
 }
 },
 "units": {
@@ -2159,22 +1951,21 @@
 "exp": 0.3
 },
 "PHILO": {
-"obs": 2,
+"obs": 1,
 "exp": 0.01
 }
 },
 "units": {
-"PHILO:De_Cherubim": {
-"n": 2,
-"loci": [
-"26",
-"28"
-]
-},
 "NT:Rev": {
 "n": 1,
 "loci": [
 "1:16"
+]
+},
+"PHILO:De_Cherubim": {
+"n": 1,
+"loci": [
+"26"
 ]
 },
 "LXX:Ναούμ": {
@@ -2209,7 +2000,7 @@
 },
 "PHILO": {
 "obs": 0,
-"exp": 0.29
+"exp": 0.18
 }
 },
 "units": {
@@ -2237,8 +2028,8 @@
 "exp": 20.19
 },
 "PHILO": {
-"obs": 16,
-"exp": 19.98
+"obs": 10,
+"exp": 13.71
 }
 },
 "units": {
@@ -2272,15 +2063,6 @@
 "12:48"
 ]
 },
-"PHILO:De_Posteritate_Caini": {
-"n": 4,
-"loci": [
-"24",
-"26",
-"68",
-"69"
-]
-},
 "LXX:Ἰεζεκιήλ": {
 "n": 4,
 "loci": [
@@ -2290,12 +2072,12 @@
 "37:4"
 ]
 },
-"PHILO:De_decalogo": {
+"PHILO:De_Posteritate_Caini": {
 "n": 3,
 "loci": [
-"56",
-"58",
-"83"
+"24",
+"68",
+"69"
 ]
 },
 "NT:1Tim": {
@@ -2310,13 +2092,6 @@
 "loci": [
 "1:3",
 "3:8"
-]
-},
-"PHILO:Quis_rerum_divinarum_heres_sit": {
-"n": 2,
-"loci": [
-"56",
-"59"
 ]
 },
 "LXX:Παροιμίαι": {
@@ -2362,28 +2137,28 @@
 "35"
 ]
 },
-"PHILO:Quod_deterius_potiori_insidiari_soleat": {
-"n": 1,
-"loci": [
-"82"
-]
-},
 "PHILO:Quod_deus_sit_immutabilis": {
 "n": 1,
 "loci": [
 "50"
 ]
 },
-"PHILO:De_plantatione": {
+"PHILO:Quis_rerum_divinarum_heres_sit": {
 "n": 1,
 "loci": [
-"20"
+"56"
 ]
 },
 "PHILO:De_fuga_et_inventione": {
 "n": 1,
 "loci": [
 "97"
+]
+},
+"PHILO:De_decalogo": {
+"n": 1,
+"loci": [
+"56"
 ]
 },
 "PHILO:De_specialibus_legibus_lib_i_iv_": {
@@ -2446,8 +2221,8 @@
 "exp": 7.4
 },
 "PHILO": {
-"obs": 8,
-"exp": 7.49
+"obs": 3,
+"exp": 5.21
 },
 "DSS": {
 "obs": 94,
@@ -2601,13 +2376,6 @@
 "4:23"
 ]
 },
-"PHILO:De_gigantibus": {
-"n": 2,
-"loci": [
-"24",
-"25"
-]
-},
 "LXX:Ψαλμοί": {
 "n": 2,
 "loci": [
@@ -2707,22 +2475,10 @@
 "9:1"
 ]
 },
-"PHILO:De_opificio_mundi": {
+"PHILO:De_gigantibus": {
 "n": 1,
 "loci": [
-"137"
-]
-},
-"PHILO:De_Posteritate_Caini": {
-"n": 1,
-"loci": [
-"22"
-]
-},
-"PHILO:Quis_rerum_divinarum_heres_sit": {
-"n": 1,
-"loci": [
-"266"
+"24"
 ]
 },
 "PHILO:De_Josepho": {
@@ -2735,12 +2491,6 @@
 "n": 1,
 "loci": [
 "265"
-]
-},
-"PHILO:De_specialibus_legibus_lib_i_iv_": {
-"n": 1,
-"loci": [
-"49"
 ]
 },
 "LXX:Παραλειπομένων_Αʹ": {
@@ -2889,7 +2639,7 @@
 },
 "PHILO": {
 "obs": 0,
-"exp": 0.08
+"exp": 0.04
 },
 "DSS": {
 "obs": 18,
@@ -3011,8 +2761,8 @@
 "exp": 2.47
 },
 "PHILO": {
-"obs": 50,
-"exp": 1.97
+"obs": 46,
+"exp": 1.38
 },
 "DSS": {
 "obs": 57,
@@ -3020,23 +2770,6 @@
 }
 },
 "units": {
-"PHILO:De_specialibus_legibus_lib_i_iv_": {
-"n": 12,
-"loci": [
-"54",
-"279",
-"288",
-"296",
-"319",
-"321",
-"155",
-"204",
-"210",
-"166",
-"187",
-"231"
-]
-},
 "LXX:Ἰώβ": {
 "n": 12,
 "loci": [
@@ -3052,6 +2785,22 @@
 "29:3",
 "37:15",
 "38:19"
+]
+},
+"PHILO:De_specialibus_legibus_lib_i_iv_": {
+"n": 11,
+"loci": [
+"54",
+"279",
+"288",
+"296",
+"319",
+"155",
+"204",
+"210",
+"166",
+"187",
+"231"
 ]
 },
 "LXX:Ἠσαΐας": {
@@ -3132,16 +2881,6 @@
 "2:10"
 ]
 },
-"PHILO:Quis_rerum_divinarum_heres_sit": {
-"n": 5,
-"loci": [
-"146",
-"163",
-"208",
-"290",
-"307"
-]
-},
 "DSS:1QHa": {
 "n": 5,
 "loci": [
@@ -3159,6 +2898,15 @@
 "30",
 "33",
 "35"
+]
+},
+"PHILO:Quis_rerum_divinarum_heres_sit": {
+"n": 4,
+"loci": [
+"146",
+"163",
+"208",
+"290"
 ]
 },
 "PHILO:De_vita_Mosis_lib_i_ii_": {
@@ -3250,20 +2998,6 @@
 "loci": [
 "2:19",
 "13:12"
-]
-},
-"PHILO:Legum_allegoriarum_libri_i_iii": {
-"n": 2,
-"loci": [
-"47",
-"167"
-]
-},
-"PHILO:De_sacrificiis_Abelis_et_Caini": {
-"n": 2,
-"loci": [
-"36",
-"38"
 ]
 },
 "PHILO:Quod_deus_sit_immutabilis": {
@@ -3400,6 +3134,18 @@
 "n": 1,
 "loci": [
 "1:12"
+]
+},
+"PHILO:Legum_allegoriarum_libri_i_iii": {
+"n": 1,
+"loci": [
+"167"
+]
+},
+"PHILO:De_sacrificiis_Abelis_et_Caini": {
+"n": 1,
+"loci": [
+"36"
 ]
 },
 "PHILO:Quod_deterius_potiori_insidiari_soleat": {
@@ -3564,8 +3310,8 @@
 "exp": 36.21
 },
 "PHILO": {
-"obs": 2,
-"exp": 2.87
+"obs": 1,
+"exp": 1.96
 },
 "DSS": {
 "obs": 57,
@@ -3723,12 +3469,6 @@
 "n": 1,
 "loci": [
 "16:8"
-]
-},
-"PHILO:De_ebrietate": {
-"n": 1,
-"loci": [
-"138"
 ]
 },
 "PHILO:De_somniis_lib_i_ii_": {
@@ -3894,7 +3634,7 @@
 },
 "PHILO": {
 "obs": 0,
-"exp": 0.17
+"exp": 0.1
 },
 "DSS": {
 "obs": 12,
@@ -4004,7 +3744,7 @@
 },
 "PHILO": {
 "obs": 0,
-"exp": 0.34
+"exp": 0.2
 },
 "DSS": {
 "obs": 15,
@@ -4169,8 +3909,8 @@
 "exp": 56.02
 },
 "PHILO": {
-"obs": 33,
-"exp": 37.67
+"obs": 15,
+"exp": 25.11
 },
 "DSS": {
 "obs": 49,
@@ -4326,15 +4066,6 @@
 "3:8"
 ]
 },
-"PHILO:De_specialibus_legibus_lib_i_iv_": {
-"n": 4,
-"loci": [
-"11",
-"175",
-"157",
-"178"
-]
-},
 "LXX:Βασιλειῶν_Γʹ": {
 "n": 4,
 "loci": [
@@ -4386,22 +4117,6 @@
 "1:5",
 "1:6",
 "1:10"
-]
-},
-"PHILO:Quis_rerum_divinarum_heres_sit": {
-"n": 3,
-"loci": [
-"231",
-"234",
-"260"
-]
-},
-"PHILO:De_vita_Mosis_lib_i_ii_": {
-"n": 3,
-"loci": [
-"47",
-"51",
-"100"
 ]
 },
 "LXX:Βασιλειῶν_Βʹ": {
@@ -4480,39 +4195,11 @@
 "171"
 ]
 },
-"PHILO:Quod_deus_sit_immutabilis": {
+"PHILO:Quis_rerum_divinarum_heres_sit": {
 "n": 2,
 "loci": [
-"96",
-"99"
-]
-},
-"PHILO:De_plantatione": {
-"n": 2,
-"loci": [
-"31",
-"36"
-]
-},
-"PHILO:De_ebrietate": {
-"n": 2,
-"loci": [
-"10",
-"39"
-]
-},
-"PHILO:De_decalogo": {
-"n": 2,
-"loci": [
-"32",
-"133"
-]
-},
-"PHILO:De_aeternitate_mundi": {
-"n": 2,
-"loci": [
-"2",
-"27"
+"231",
+"260"
 ]
 },
 "LXX:The_Old_Testament_in_Greek": {
@@ -4607,22 +4294,22 @@
 "140"
 ]
 },
-"PHILO:De_Cherubim": {
+"PHILO:Quod_deus_sit_immutabilis": {
 "n": 1,
 "loci": [
-"121"
+"96"
+]
+},
+"PHILO:De_ebrietate": {
+"n": 1,
+"loci": [
+"39"
 ]
 },
 "PHILO:De_confusione_linguarum": {
 "n": 1,
 "loci": [
 "159"
-]
-},
-"PHILO:De_congressu_eruditionis_gratia": {
-"n": 1,
-"loci": [
-"87"
 ]
 },
 "PHILO:De_fuga_et_inventione": {
@@ -4643,22 +4330,22 @@
 "121"
 ]
 },
-"PHILO:De_virtutibus": {
+"PHILO:De_vita_Mosis_lib_i_ii_": {
 "n": 1,
 "loci": [
-"61"
+"100"
+]
+},
+"PHILO:De_specialibus_legibus_lib_i_iv_": {
+"n": 1,
+"loci": [
+"157"
 ]
 },
 "PHILO:Quod_omnis_probus_liber_sit": {
 "n": 1,
 "loci": [
 "74"
-]
-},
-"PHILO:De_vita_contemplativa": {
-"n": 1,
-"loci": [
-"29"
 ]
 },
 "PHILO:In_Flaccum": {
@@ -4835,8 +4522,8 @@
 "exp": 54.82
 },
 "PHILO": {
-"obs": 10,
-"exp": 16.13
+"obs": 5,
+"exp": 10.0
 },
 "DSS": {
 "obs": 8,
@@ -4941,14 +4628,6 @@
 "18:18"
 ]
 },
-"PHILO:Legum_allegoriarum_libri_i_iii": {
-"n": 3,
-"loci": [
-"51",
-"55",
-"121"
-]
-},
 "LXX:Παραλειπομένων_Βʹ": {
 "n": 3,
 "loci": [
@@ -5017,18 +4696,11 @@
 "19:16"
 ]
 },
-"PHILO:De_decalogo": {
+"PHILO:Legum_allegoriarum_libri_i_iii": {
 "n": 2,
 "loci": [
-"53",
-"172"
-]
-},
-"PHILO:De_specialibus_legibus_lib_i_iv_": {
-"n": 2,
-"loci": [
-"62",
-"2"
+"51",
+"121"
 ]
 },
 "LXX:Ἰουδίθ": {
@@ -5090,10 +4762,10 @@
 "58"
 ]
 },
-"PHILO:De_migratione_Abrahami": {
+"PHILO:De_decalogo": {
 "n": 1,
 "loci": [
-"21"
+"172"
 ]
 },
 "LXX:Λευϊτικόν": {
@@ -5216,8 +4888,8 @@
 "exp": 4.01
 },
 "PHILO": {
-"obs": 15,
-"exp": 9.68
+"obs": 13,
+"exp": 6.68
 },
 "DSS": {
 "obs": 24,
@@ -5273,13 +4945,6 @@
 "loci": [
 "3:21",
 "5:33"
-]
-},
-"PHILO:De_somniis_lib_i_ii_": {
-"n": 2,
-"loci": [
-"121",
-"106"
 ]
 },
 "PHILO:De_specialibus_legibus_lib_i_iv_": {
@@ -5352,16 +5017,16 @@
 "96"
 ]
 },
-"PHILO:Quis_rerum_divinarum_heres_sit": {
-"n": 1,
-"loci": [
-"266"
-]
-},
 "PHILO:De_fuga_et_inventione": {
 "n": 1,
 "loci": [
 "139"
+]
+},
+"PHILO:De_somniis_lib_i_ii_": {
+"n": 1,
+"loci": [
+"106"
 ]
 },
 "PHILO:De_Abrahamo": {
@@ -5466,8 +5131,8 @@
 "exp": 3.84
 },
 "PHILO": {
-"obs": 4,
-"exp": 1.54
+"obs": 3,
+"exp": 0.96
 },
 "DSS": {
 "obs": 53,
@@ -5629,12 +5294,6 @@
 "n": 1,
 "loci": [
 "17"
-]
-},
-"PHILO:De_vita_Mosis_lib_i_ii_": {
-"n": 1,
-"loci": [
-"108"
 ]
 },
 "PHILO:De_praemiis_et_poenis_et_De_exsecratio": {

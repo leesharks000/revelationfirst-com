@@ -1,15 +1,11 @@
-== D {'top100_share': 0.753, 'hits': 58, 'of': 77, 'null_share': 0.0401, 'p_a': 0.0, 'median_rank': 7.0, 'null_median': 3905.5, 'p_b': 0.0, 'holds': True}
-   NT [('John', 77, 63.88, 13.12), ('Luke', 74, 62.79, 11.21), ('Matthew', 72, 62.77, 9.23), ('Mark', 50, 41.98, 8.02), ('Revelation', 16, 12.06, 3.94), ('1 John', 15, 11.79, 3.21), ('Romans', 19, 16.26, 2.74), ('Acts', 20, 17.56, 2.44)]
-   LXX [('LXX Ezekiel', 26, 22.61, 3.39), ('LXX Daniel', 15, 12.19, 2.81), ('LXX Lamentations', 5, 2.46, 2.54), ('LXX 2 Maccabees', 4, 1.48, 2.52), ('LXX Zechariah', 8, 5.94, 2.06), ('LXX Joel', 2, 0.68, 1.32), ('LXX Song of Songs', 3, 2.03, 0.97), ('LXX Obadiah', 1, 0.34, 0.66)]
-   Philo [('Philo Quis rerum divinarum heres sit', 1, 0.01, 0.98), ('Philo De somniis', 1, 0.12, 0.88), ('Philo De virtutibus', 0, 0.01, -0.01), ('Philo Quod deterius potiori insidiari soleat', 0, 0.01, -0.01), ('Philo In Flaccum', 0, 0.01, -0.01), ('Philo De migratione Abrahami', 0, 0.01, -0.01), ('Philo De vita contemplativa', 0, 0.01, -0.01), ('Philo De Josepho', 0, 0.01, -0.01)]
-   Josephus [('Josephus War', 2, 1.31, 0.69), ('Josephus Life', 0, 0.07, -0.07), ('Josephus Against Apion', 0, 0.29, -0.29), ('Josephus Antiquities', 1, 1.76, -0.76)]
-== N {'top100_share': 0.753, 'hits': 58, 'of': 77, 'null_share': 0.0436, 'p_a': 0.0, 'median_rank': 8.0, 'null_median': 3846.0, 'p_b': 0.0, 'holds': True}
-   NT [('Luke', 75, 62.92, 12.08), ('John', 76, 64.3, 11.7), ('Matthew', 73, 62.26, 10.74), ('Mark', 50, 41.33, 8.67), ('1 John', 15, 11.96, 3.04), ('Revelation', 15, 12.11, 2.89), ('Acts', 20, 17.58, 2.42), ('Romans', 18, 16.68, 1.32)]
-   LXX [('LXX Lamentations', 5, 2.41, 2.59), ('LXX 2 Maccabees', 4, 1.74, 2.26), ('LXX Daniel', 15, 12.86, 2.14), ('LXX Zechariah', 8, 6.18, 1.82), ('LXX Ezekiel', 24, 22.41, 1.59), ('LXX Joel', 2, 0.72, 1.28), ('LXX Habakkuk', 2, 0.93, 1.07), ('LXX Song of Songs', 3, 2.22, 0.78)]
-   Philo [('Philo Quis rerum divinarum heres sit', 1, 0.03, 0.97), ('Philo De somniis', 1, 0.12, 0.88), ('Philo De virtutibus', 0, 0.01, -0.01), ('Philo De praemiis et poenis', 0, 0.01, -0.01), ('Philo De migratione Abrahami', 0, 0.01, -0.01), ('Philo De Josepho', 0, 0.01, -0.01), ('Philo De vita contemplativa', 0, 0.01, -0.01), ('Philo Quod omnis probus liber sit', 0, 0.01, -0.01)]
-   Josephus [('Josephus War', 2, 1.39, 0.61), ('Josephus Life', 0, 0.09, -0.09), ('Josephus Against Apion', 0, 0.28, -0.28), ('Josephus Antiquities', 1, 1.68, -0.68)]
+== D {'top100_share': 0.753, 'hits': 58, 'of': 77, 'null_share': 0.0437, 'p_a': 0.0, 'median_rank': 7.0, 'null_median': 3714.0, 'p_b': 0.0, 'holds': True}
+   NT [('Luke', 77, 62.48, 14.52), ('John', 77, 64.52, 12.48), ('Matthew', 73, 62.97, 10.03), ('Mark', 48, 41.7, 6.3), ('1 John', 15, 11.98, 3.02), ('Revelation', 15, 12.21, 2.79), ('Acts', 20, 17.58, 2.42), ('Romans', 19, 16.79, 2.21)]
+   LXX [('LXX Ezekiel', 25, 21.75, 3.25), ('LXX Lamentations', 5, 2.35, 2.65), ('LXX 2 Maccabees', 4, 1.5, 2.5), ('LXX Daniel', 15, 12.63, 2.37), ('LXX Zechariah', 8, 6.08, 1.92), ('LXX Joel', 2, 0.66, 1.34), ('LXX Song of Songs', 3, 2.01, 0.99), ('LXX Obadiah', 1, 0.31, 0.69)]
+   Philo [('Philo Quis rerum divinarum heres sit', 1, 0.03, 0.97), ('Philo De somniis', 1, 0.12, 0.88), ('Philo De aeternitate mundi', 0, 0.01, -0.01), ('Philo Quod omnis probus liber sit', 0, 0.01, -0.01), ('Philo De virtutibus', 0, 0.01, -0.01), ('Philo De sobrietate', 0, 0.01, -0.01), ('Philo In Flaccum', 0, 0.01, -0.01), ('Philo Quod deterius potiori insidiari soleat', 0, 0.01, -0.01)]
+   Josephus [('Josephus War', 2, 1.41, 0.59), ('Josephus Life', 0, 0.09, -0.09), ('Josephus Against Apion', 0, 0.28, -0.28), ('Josephus Antiquities', 1, 1.87, -0.87)]
+== N {'top100_share': 0.753, 'hits': 58, 'of': 77, 'null_share': 0.0436, 'p_a': 0.0, 'median_rank': 8.0, 'null_median': 3738.5, 'p_b': 0.0, 'holds': True}
+   NT [('Luke', 77, 63.16, 13.84), ('John', 76, 65.01, 10.99), ('Matthew', 73, 62.48, 10.52), ('Mark', 48, 41.49, 6.51), ('Revelation', 15, 11.88, 3.12), ('1 John', 15, 12.18, 2.82), ('Acts', 20, 17.51, 2.49), ('2 Timothy', 2, 0.9, 1.1)]
+   LXX [('LXX Lamentations', 5, 2.39, 2.61), ('LXX 2 Maccabees', 4, 1.44, 2.56), ('LXX Daniel', 15, 12.48, 2.52), ('LXX Zechariah', 8, 6.18, 1.82), ('LXX Joel', 2, 0.76, 1.24), ('LXX Habakkuk', 2, 0.92, 1.08), ('LXX Song of Songs', 3, 2.08, 0.92), ('LXX Ezekiel', 23, 22.15, 0.85)]
+   Philo [('Philo Quis rerum divinarum heres sit', 1, 0.04, 0.96), ('Philo De somniis', 1, 0.13, 0.87), ('Philo Quod omnis probus liber sit', 0, 0.01, -0.01), ('Philo De sobrietate', 0, 0.01, -0.01), ('Philo In Flaccum', 0, 0.01, -0.01), ('Philo De sacrificiis Abelis et Caini', 0, 0.01, -0.01), ('Philo De Josepho', 0, 0.01, -0.01), ('Philo De Cherubim', 0, 0.01, -0.01)]
+   Josephus [('Josephus War', 2, 1.36, 0.64), ('Josephus Life', 0, 0.09, -0.09), ('Josephus Against Apion', 0, 0.26, -0.26), ('Josephus Antiquities', 1, 1.85, -0.85)]
 written tho03.json
-
-real	0m59.948s
-user	0m59.427s
-sys	0m0.195s

@@ -1,5 +1,7 @@
 # The whole map: working file v0.3.1
 
+**v0.3.3 (6 December).** The Philo seat is repaired: it had read the Cohn–Wendland apparatus into 1,874 of 7,901 sections (39% of its characters; alexanarch, philo `source.json` errata). Every layer that reads Philo or Swete has been rerun on the repaired seats: CFG (links 26,752 → 19,055), PHR (Q1 strict 196 → 243 against 13.2 → 25.2), TS3 (tested 1,329 → 1,192; calibration unchanged) and THO3 (calibration unchanged; tested 7 → 6, Revelation leaves run D and enters run N). The results files carry the rerun in an appended section. The layer table's "Septuagint cells on the Swete seat before its repair" no longer applies to CFG and PHR. Figures in the prose below that come from the first runs are marked where they changed.
+
 **v0.3.2 (6 December).** Layer **RELn** (`rel02-named.json`, post hoc, unsealed, same null and seed; REL-02-RESULTS §4.4) replaces RELr as the corrected frame layer. A name may carry a relation when it fills a role in a predicate frame, counted once per name, slot and act; the bare name does not. RELr's name list had also barred 30 rare common roots that collide with names (ἀρνίον, νύμφη, στέφανος, καινός among them). RELr is kept as the record of the two-Johns cleaning rule.
 
 **v0.3.1 (6 December, about 16:20 UTC).** REL-02's corrected counts (`rel02-robust.json`, post hoc, unsealed, same null and seed) enter as layer **RELr** beside REL. REL-02-RESULTS §4.2 had said the raw rate does not survive these corrections. §4.3 (11:00) adds that the name correction applies a historical determination, the two Johns, as a cleaning rule; RELr is read beside REL, not instead of it.
@@ -29,7 +31,7 @@ The whole map is one table of every pair of texts. Each cell holds every layer t
 | PHR | PHR-02, phrase grain (ordered roots), every pair, observed and expected | yes | 583 |
 | REL | REL-02, frame grain (who does what to whom; KEEP, EXCHANGE, TURN, INVERT), every pair of NT books, observed and expected | yes, within the NT | 351 |
 | TS3 | MAP-TS-03, every scroll against every Greek text through the Greek–Hebrew bridge (top lexeme, Dice ≥ 0.20), contingency expectation, Pearson residual; calibrated on the ten pesharim (8 of 10, sealed threshold 7) | yes, scrolls × Greek | 7,806 (1,329 tested) |
-| THO3 | THO-03, the Greek Thomas by rule (GTH-02) against every Greek unit, weight ln(N/df), speech frame removed; calibrated by rank (58 of 77 named Synoptic loci in the top 100, null 4.0%) | yes, Thomas × Greek | 108 (7 tested) |
+| THO3 | THO-03, the Greek Thomas by rule (GTH-02) against every Greek unit, weight ln(N/df), speech frame removed; calibrated by rank (58 of 77 named Synoptic loci in the top 100, null 4.0%; on the repaired Philo seat 4.4%) | yes, Thomas × Greek | 107 (6 tested; 7 before the Philo repair) |
 
 Unplaced: 19 received rows whose Septuagint locus has no verse in the seat, and 5 R1 labels with no text at all ("Philo passim" and the like). Listed in `coverage.json`.
 
@@ -58,7 +60,7 @@ The Septuagint, Philo and Josephus are read symmetrically by CFG and PHR, and th
 
 3.4 **What the two new layers add (v0.3).**
 - **Thomas's tested partners, frame removed:** John (77 against 63.9), Luke, Matthew, Mark, **Revelation (16 against 12.1, ratio 1.33, the highest)**, LXX Ezekiel, 1 John. In THO-02, with the speech frame in, Revelation stood at the null. Its relation to Thomas is in content, not in the frame of sayings. **But the entry rests partly on NT-derived roots:** without the 2% of words filled from the Sahidic NT (run N), Revelation stands at 15 against 12.1, just under the entry rule (THO-01-RESULTS l. 82). The NT backoff is the lexicon's known lean (GTH-02 check B2). The Revelation–Thomas cell is a place to read, not a tested relation.
-- **The scrolls' NT partners at obs ≥ 5, z ≥ 3:** 80 pairs. Revelation's are the Songs of the Sabbath Sacrifice (11Q17, z 15.5; 4Q405, 9.5), 4Q365, 4Q432 and 4Q525; Galatians' are 4Q521 (46.2) and 4Q225 (23.9); Romans' strongest is 4Q225 (32.8), which retells Gen 15:6. These are tested relations at text grain and places to read at verse grain.
+- **The scrolls' NT partners at obs ≥ 5, z ≥ 3:** 80 pairs. Revelation's are the Songs of the Sabbath Sacrifice (11Q17, z 15.5; 4Q405, 9.5; on the repaired Philo seat 16.2 and 11.2), 4Q365, 4Q432 and 4Q525; Galatians' are 4Q521 (46.2) and 4Q225 (23.9); Romans' strongest is 4Q225 (32.8), which retells Gen 15:6. These are tested relations at text grain and places to read at verse grain.
 - **Galatians–Revelation remains invisible at every symmetric grain,** and both stand in TS3 with separate scroll partners (Galatians with 4Q521 and 4Q225; Revelation with the Sabbath Songs). That is the same parting COMP-02 to COMP-06 measured on the Septuagint, now seen on the scrolls. It is reported, not tested: no seal named it.
 
 **One caution on the Septuagint cells.** CFG and PHR were run on 5 December on the Swete seat before its repair (commit c5bee907: apparatus spliced into 2,293 verses). TS3 ran on the repaired seat. Until CFG-02 and PHR-02 are rerun on the repaired seat, their Septuagint cells carry that defect.

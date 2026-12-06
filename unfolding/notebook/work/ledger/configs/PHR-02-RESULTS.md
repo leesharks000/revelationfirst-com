@@ -63,3 +63,16 @@ Same scorer, same ledger, same mode classes.
 5.2 The scrolls through the Greek–Hebrew bridge, scored by mode against the 109 scroll relations the ledger holds.
 
 5.3 Every p-value, when any is given, is computed over configurations, not links (see DIRECTION-METHODS §9).
+
+
+## 6. Rerun on the repaired seats, 6 December 2026
+
+The first run (5 December, 16:34) stood on the Swete seat and the Philo seat before either repair. Both had read their critical apparatus into the text: Swete was repaired at 00:36, Philo at about 12:00 (alexanarch errata in each seat's `source.json`). PHR-02 was rerun unchanged and rescored by `score_phr02.py`. `phr02.json` and `phr02-score.json` are replaced; the first run stays in git history (revelationfirst 2dbfab5). This rerun does not separate the two repairs' effects.
+- **Q1:** strict 196 observed against 13.2 → **243 against 25.2**; plain 2,562 against 23.3 → 2,774 against 31.7.
+- **Recall of the ledger by mode of use:**
+  - all rows 35 → 42;
+  - read 27 → 32 (0.084 → 0.099);
+  - generated 3 → 5 (0.017 → 0.028);
+  - TURN 0 → 0.016.
+- **Matthew's twelve:** 6 → 7.
+- **The main result stands:** a grain calibrated on quotation sees quotation, and its recall of the ledger's generated and restructured relations stays under 3%.

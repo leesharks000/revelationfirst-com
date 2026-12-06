@@ -1,63 +1,21 @@
 {
  "stretches": 2548,
  "distribution": {
-  "0.0": 46,
-  "0.5": 60,
-  "1.0": 340,
-  "1.5": 313,
-  "2.0": 625,
-  "2.5": 364,
-  "3.0": 389,
-  "3.5": 204,
-  "4.0": 130,
-  "4.5": 56,
-  "5.0": 12,
-  "5.5": 5,
-  "6.0": 4
+  "0.0": 56,
+  "0.5": 71,
+  "1.0": 400,
+  "1.5": 338,
+  "2.0": 675,
+  "2.5": 336,
+  "3.0": 361,
+  "3.5": 174,
+  "4.0": 92,
+  "4.5": 33,
+  "5.0": 10,
+  "5.5": 1,
+  "6.0": 1
  },
  "top": [
-  {
-   "book": "tlg005-Δευτερονόμιον",
-   "from": "Δευτερονόμιον 31:8",
-   "to": "Δευτερονόμιον 31:12",
-   "score": 6.0,
-   "features": [
-    "F1",
-    "F2",
-    "F4",
-    "F7",
-    "F8",
-    "F9"
-   ]
-  },
-  {
-   "book": "tlg022-De_vita_Mosis_lib_i_ii_",
-   "from": "De_vita_Mosis_lib_i_ii_ 287",
-   "to": "De_vita_Mosis_lib_i_ii_ 291",
-   "score": 6.0,
-   "features": [
-    "F1",
-    "F4",
-    "F6",
-    "F7",
-    "F8",
-    "F9"
-   ]
-  },
-  {
-   "book": "tlg028-De_vita_contemplativa",
-   "from": "De_vita_contemplativa 79",
-   "to": "De_vita_contemplativa 83",
-   "score": 6.0,
-   "features": [
-    "F1",
-    "F2",
-    "F5",
-    "F6",
-    "F7",
-    "F3"
-   ]
-  },
   {
    "book": "BJ",
    "from": "BJ 2.27",
@@ -70,62 +28,6 @@
     "F7",
     "F8",
     "F9"
-   ]
-  },
-  {
-   "book": "tlg057-Δανιήλ_(Theodotionis_versio)",
-   "from": "Δανιήλ_(Theodotionis_versio) 9:1",
-   "to": "Δανιήλ_(Theodotionis_versio) 9:5",
-   "score": 5.5,
-   "features": [
-    "F2",
-    "F4",
-    "F6",
-    "F8",
-    "F9",
-    "F3"
-   ]
-  },
-  {
-   "book": "tlg016-De_congressu_eruditionis_gratia",
-   "from": "De_congressu_eruditionis_gratia 107",
-   "to": "De_congressu_eruditionis_gratia 111",
-   "score": 5.5,
-   "features": [
-    "F1",
-    "F2",
-    "F6",
-    "F7",
-    "F9",
-    "F3"
-   ]
-  },
-  {
-   "book": "tlg022-De_vita_Mosis_lib_i_ii_",
-   "from": "De_vita_Mosis_lib_i_ii_ 156",
-   "to": "De_vita_Mosis_lib_i_ii_ 160",
-   "score": 5.5,
-   "features": [
-    "F1",
-    "F2",
-    "F5",
-    "F6",
-    "F9",
-    "F3"
-   ]
-  },
-  {
-   "book": "tlg031-Legatio_Ad_Gaium",
-   "from": "Legatio_Ad_Gaium 103",
-   "to": "Legatio_Ad_Gaium 107",
-   "score": 5.5,
-   "features": [
-    "F2",
-    "F6",
-    "F7",
-    "F8",
-    "F9",
-    "F3"
    ]
   },
   {
@@ -143,38 +45,25 @@
    ]
   },
   {
-   "book": "tlg008-Κριταί_(Cod._Alexandrinus)",
-   "from": "Κριταί_(Cod._Alexandrinus) 20:24",
-   "to": "Κριταί_(Cod._Alexandrinus) 20:28",
+   "book": "tlg005-Δευτερονόμιον",
+   "from": "Δευτερονόμιον 31:8",
+   "to": "Δευτερονόμιον 31:12",
    "score": 5.0,
    "features": [
+    "F1",
     "F2",
-    "F6",
     "F7",
     "F8",
     "F9"
    ]
   },
   {
-   "book": "tlg029-Παροιμίαι",
-   "from": "Παροιμίαι 29:44",
-   "to": "Παροιμίαι 29:48",
+   "book": "tlg008-Κριταί_(Cod._Alexandrinus)",
+   "from": "Κριταί_(Cod._Alexandrinus) 20:24",
+   "to": "Κριταί_(Cod._Alexandrinus) 20:28",
    "score": 5.0,
    "features": [
     "F2",
-    "F4",
-    "F6",
-    "F7",
-    "F8"
-   ]
-  },
-  {
-   "book": "tlg048-Ἠσαΐας",
-   "from": "Ἠσαΐας 24:21",
-   "to": "Ἠσαΐας 25:2",
-   "score": 5.0,
-   "features": [
-    "F1",
     "F6",
     "F7",
     "F8",
@@ -195,29 +84,16 @@
    ]
   },
   {
-   "book": "tlg001-De_opificio_mundi",
-   "from": "De_opificio_mundi 84",
-   "to": "De_opificio_mundi 88",
-   "score": 5.0,
-   "features": [
-    "F2",
-    "F6",
-    "F7",
-    "F8",
-    "F3"
-   ]
-  },
-  {
-   "book": "tlg015-Quis_rerum_divinarum_heres_sit",
-   "from": "Quis_rerum_divinarum_heres_sit 171",
-   "to": "Quis_rerum_divinarum_heres_sit 175",
+   "book": "tlg016-De_congressu_eruditionis_gratia",
+   "from": "De_congressu_eruditionis_gratia 110",
+   "to": "De_congressu_eruditionis_gratia 114",
    "score": 5.0,
    "features": [
     "F1",
-    "F2",
     "F4",
-    "F8",
-    "F3"
+    "F6",
+    "F7",
+    "F9"
    ]
   },
   {
@@ -230,6 +106,32 @@
     "F4",
     "F6",
     "F7",
+    "F3"
+   ]
+  },
+  {
+   "book": "tlg022-De_vita_Mosis_lib_i_ii_",
+   "from": "De_vita_Mosis_lib_i_ii_ 286",
+   "to": "De_vita_Mosis_lib_i_ii_ 290",
+   "score": 5.0,
+   "features": [
+    "F1",
+    "F6",
+    "F7",
+    "F8",
+    "F9"
+   ]
+  },
+  {
+   "book": "tlg022-De_vita_Mosis_lib_i_ii_",
+   "from": "De_vita_Mosis_lib_i_ii_ 158",
+   "to": "De_vita_Mosis_lib_i_ii_ 162",
+   "score": 5.0,
+   "features": [
+    "F1",
+    "F2",
+    "F6",
+    "F9",
     "F3"
    ]
   },
@@ -257,32 +159,6 @@
     "F6",
     "F8",
     "F3"
-   ]
-  },
-  {
-   "book": "tlg028-De_vita_contemplativa",
-   "from": "De_vita_contemplativa 66",
-   "to": "De_vita_contemplativa 70",
-   "score": 5.0,
-   "features": [
-    "F2",
-    "F5",
-    "F6",
-    "F7",
-    "F9"
-   ]
-  },
-  {
-   "book": "tlg031-Legatio_Ad_Gaium",
-   "from": "Legatio_Ad_Gaium 286",
-   "to": "Legatio_Ad_Gaium 290",
-   "score": 5.0,
-   "features": [
-    "F1",
-    "F4",
-    "F6",
-    "F7",
-    "F9"
    ]
   },
   {
@@ -364,19 +240,6 @@
    ]
   },
   {
-   "book": "tlg008-Κριταί_(Cod._Alexandrinus)",
-   "from": "Κριταί_(Cod._Alexandrinus) 6:23",
-   "to": "Κριταί_(Cod._Alexandrinus) 6:27",
-   "score": 4.5,
-   "features": [
-    "F1",
-    "F2",
-    "F6",
-    "F7",
-    "F3"
-   ]
-  },
-  {
    "book": "tlg011-Βασιλειῶν_Αʹ",
    "from": "Βασιλειῶν_Αʹ 14:22",
    "to": "Βασιλειῶν_Αʹ 14:26",
@@ -390,19 +253,6 @@
    ]
   },
   {
-   "book": "tlg013-Βασιλειῶν_Γʹ",
-   "from": "Βασιλειῶν_Γʹ 8:8",
-   "to": "Βασιλειῶν_Γʹ 8:14",
-   "score": 4.5,
-   "features": [
-    "F1",
-    "F2",
-    "F4",
-    "F9",
-    "F3"
-   ]
-  },
-  {
    "book": "tlg016-Παραλειπομένων_Βʹ",
    "from": "Παραλειπομένων_Βʹ 5:2",
    "to": "Παραλειπομένων_Βʹ 5:6",
@@ -411,32 +261,6 @@
     "F1",
     "F2",
     "F7",
-    "F9",
-    "F3"
-   ]
-  },
-  {
-   "book": "tlg016-Παραλειπομένων_Βʹ",
-   "from": "Παραλειπομένων_Βʹ 13:7",
-   "to": "Παραλειπομένων_Βʹ 13:11",
-   "score": 4.5,
-   "features": [
-    "F1",
-    "F6",
-    "F8",
-    "F9",
-    "F3"
-   ]
-  },
-  {
-   "book": "tlg023-Μακκαβαίων_Αʹ",
-   "from": "Μακκαβαίων_Αʹ 3:6",
-   "to": "Μακκαβαίων_Αʹ 3:10",
-   "score": 4.5,
-   "features": [
-    "F4",
-    "F6",
-    "F8",
     "F9",
     "F3"
    ]
@@ -455,84 +279,6 @@
    ]
   },
   {
-   "book": "tlg036-Ὡσηέ",
-   "from": "Ὡσηέ 2:21",
-   "to": "Ὡσηέ 3:2",
-   "score": 4.5,
-   "features": [
-    "F1",
-    "F2",
-    "F8",
-    "F9",
-    "F3"
-   ]
-  },
-  {
-   "book": "tlg046-Ζαχαρίας",
-   "from": "Ζαχαρίας 9:11",
-   "to": "Ζαχαρίας 9:15",
-   "score": 4.5,
-   "features": [
-    "F1",
-    "F7",
-    "F8",
-    "F9",
-    "F3"
-   ]
-  },
-  {
-   "book": "tlg048-Ἠσαΐας",
-   "from": "Ἠσαΐας 56:7",
-   "to": "Ἠσαΐας 56:11",
-   "score": 4.5,
-   "features": [
-    "F1",
-    "F4",
-    "F6",
-    "F9",
-    "F3"
-   ]
-  },
-  {
-   "book": "tlg049-Ἱερεμίας",
-   "from": "Ἱερεμίας 6:11",
-   "to": "Ἱερεμίας 6:15",
-   "score": 4.5,
-   "features": [
-    "F1",
-    "F2",
-    "F6",
-    "F7",
-    "F3"
-   ]
-  },
-  {
-   "book": "tlg049-Ἱερεμίας",
-   "from": "Ἱερεμίας 38:8",
-   "to": "Ἱερεμίας 38:12",
-   "score": 4.5,
-   "features": [
-    "F1",
-    "F2",
-    "F6",
-    "F8",
-    "F3"
-   ]
-  },
-  {
-   "book": "tlg055-Σουζάννα_(Theodotionis_versio)",
-   "from": "Σουζάννα_(Theodotionis_versio) 1:58",
-   "to": "Σουζάννα_(Theodotionis_versio) 1:62",
-   "score": 4.5,
-   "features": [
-    "F1",
-    "F4",
-    "F7",
-    "F8",
-    "F3"
-   ]
-  },
-  {
    "book": "tlg056-Δανιήλ_(translatio_Graeca)",
    "from": "Δανιήλ_(translatio_Graeca) 4:34c",
    "to": "Δανιήλ_(translatio_Graeca) 5:4",
@@ -541,6 +287,253 @@
     "F2",
     "F4",
     "F6",
+    "F8",
+    "F3"
+   ]
+  },
+  {
+   "book": "tlg001-De_opificio_mundi",
+   "from": "De_opificio_mundi 84",
+   "to": "De_opificio_mundi 88",
+   "score": 4.5,
+   "features": [
+    "F2",
+    "F6",
+    "F7",
+    "F8",
+    "F3"
+   ]
+  },
+  {
+   "book": "tlg004-De_sacrificiis_Abelis_et_Caini",
+   "from": "De_sacrificiis_Abelis_et_Caini 60",
+   "to": "De_sacrificiis_Abelis_et_Caini 64",
+   "score": 4.5,
+   "features": [
+    "F2",
+    "F4",
+    "F6",
+    "F9",
+    "F3"
+   ]
+  },
+  {
+   "book": "tlg005-Quod_deterius_potiori_insidiari_soleat",
+   "from": "Quod_deterius_potiori_insidiari_soleat 63",
+   "to": "Quod_deterius_potiori_insidiari_soleat 67",
+   "score": 4.5,
+   "features": [
+    "F4",
+    "F6",
+    "F7",
+    "F9",
+    "F3"
+   ]
+  },
+  {
+   "book": "tlg014-De_migratione_Abrahami",
+   "from": "De_migratione_Abrahami 104",
+   "to": "De_migratione_Abrahami 108",
+   "score": 4.5,
+   "features": [
+    "F1",
+    "F4",
+    "F6",
+    "F9",
+    "F3"
+   ]
+  },
+  {
+   "book": "tlg015-Quis_rerum_divinarum_heres_sit",
+   "from": "Quis_rerum_divinarum_heres_sit 171",
+   "to": "Quis_rerum_divinarum_heres_sit 175",
+   "score": 4.5,
+   "features": [
+    "F1",
+    "F2",
+    "F4",
+    "F8",
+    "F3"
+   ]
+  },
+  {
+   "book": "tlg017-De_fuga_et_inventione",
+   "from": "De_fuga_et_inventione 72",
+   "to": "De_fuga_et_inventione 76",
+   "score": 4.5,
+   "features": [
+    "F1",
+    "F4",
+    "F6",
+    "F7",
+    "F3"
+   ]
+  },
+  {
+   "book": "tlg021-De_Josepho",
+   "from": "De_Josepho 84",
+   "to": "De_Josepho 88",
+   "score": 4.5,
+   "features": [
+    "F2",
+    "F4",
+    "F6",
+    "F7",
+    "F3"
+   ]
+  },
+  {
+   "book": "tlg024-De_specialibus_legibus_lib_i_iv_",
+   "from": "De_specialibus_legibus_lib_i_iv_ 53",
+   "to": "De_specialibus_legibus_lib_i_iv_ 57",
+   "score": 4.5,
+   "features": [
+    "F1",
+    "F6",
+    "F7",
+    "F8",
+    "F3"
+   ]
+  },
+  {
+   "book": "tlg024-De_specialibus_legibus_lib_i_iv_",
+   "from": "De_specialibus_legibus_lib_i_iv_ 181",
+   "to": "De_specialibus_legibus_lib_i_iv_ 185",
+   "score": 4.5,
+   "features": [
+    "F1",
+    "F2",
+    "F6",
+    "F9",
+    "F3"
+   ]
+  },
+  {
+   "book": "tlg024-De_specialibus_legibus_lib_i_iv_",
+   "from": "De_specialibus_legibus_lib_i_iv_ 164",
+   "to": "De_specialibus_legibus_lib_i_iv_ 168",
+   "score": 4.5,
+   "features": [
+    "F1",
+    "F2",
+    "F4",
+    "F7",
+    "F3"
+   ]
+  },
+  {
+   "book": "tlg024-De_specialibus_legibus_lib_i_iv_",
+   "from": "De_specialibus_legibus_lib_i_iv_ 177",
+   "to": "De_specialibus_legibus_lib_i_iv_ 181",
+   "score": 4.5,
+   "features": [
+    "F1",
+    "F2",
+    "F4",
+    "F7",
+    "F3"
+   ]
+  },
+  {
+   "book": "tlg026-De_praemiis_et_poenis_et_De_exsecratio",
+   "from": "De_praemiis_et_poenis_et_De_exsecratio 76",
+   "to": "De_praemiis_et_poenis_et_De_exsecratio 80",
+   "score": 4.5,
+   "features": [
+    "F4",
+    "F6",
+    "F7",
+    "F8",
+    "F3"
+   ]
+  },
+  {
+   "book": "tlg030-In_Flaccum",
+   "from": "In_Flaccum 89",
+   "to": "In_Flaccum 93",
+   "score": 4.5,
+   "features": [
+    "F1",
+    "F6",
+    "F7",
+    "F9",
+    "F3"
+   ]
+  },
+  {
+   "book": "tlg031-Legatio_Ad_Gaium",
+   "from": "Legatio_Ad_Gaium 103",
+   "to": "Legatio_Ad_Gaium 107",
+   "score": 4.5,
+   "features": [
+    "F6",
+    "F7",
+    "F8",
+    "F9",
+    "F3"
+   ]
+  },
+  {
+   "book": "AJ",
+   "from": "AJ 6.35",
+   "to": "AJ 6.39",
+   "score": 4.5,
+   "features": [
+    "F1",
+    "F2",
+    "F4",
+    "F6",
+    "F3"
+   ]
+  },
+  {
+   "book": "AJ",
+   "from": "AJ 6.79",
+   "to": "AJ 6.83",
+   "score": 4.5,
+   "features": [
+    "F1",
+    "F2",
+    "F6",
+    "F8",
+    "F3"
+   ]
+  },
+  {
+   "book": "AJ",
+   "from": "AJ 7.256",
+   "to": "AJ 7.260",
+   "score": 4.5,
+   "features": [
+    "F4",
+    "F6",
+    "F8",
+    "F9",
+    "F3"
+   ]
+  },
+  {
+   "book": "AJ",
+   "from": "AJ 10.81",
+   "to": "AJ 10.85",
+   "score": 4.5,
+   "features": [
+    "F1",
+    "F6",
+    "F7",
+    "F8",
+    "F3"
+   ]
+  },
+  {
+   "book": "AJ",
+   "from": "AJ 11.103",
+   "to": "AJ 11.107",
+   "score": 4.5,
+   "features": [
+    "F1",
+    "F6",
+    "F7",
     "F8",
     "F3"
    ]

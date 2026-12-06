@@ -1,8 +1,8 @@
 {
  "design_sha256": "bdff01babf085a25934c29624c6380f1538d3ac16f49da3bbd26ca1b225ba7b3",
  "words": {
-  "LXX": 984596,
-  "Philo": 755145,
+  "LXX": 589114,
+  "Philo": 423735,
   "Josephus": 469631,
   "T12P (OCR)": 187864,
   "Sibyllines (OCR)": 130247,
@@ -14,31 +14,25 @@
   "rows": {
    "A1 (37) garment with shame": {
     "LXX": {
-     "n": 9,
-     "per_100k": 0.91,
+     "n": 5,
+     "per_100k": 0.85,
      "first": [
       "Ἔξοδος 22:26",
-      "Λευϊτικόν 18:11",
       "Ἐκκλησιαστικός 29:21",
       "Ἐκκλησιαστικός 42:13",
       "Ὡσηέ 2:9",
-      "Ἠσαΐας 50:9",
-      "Ἰεζεκιήλ 16:7",
-      "Ἰεζεκιήλ 16:18",
       "Ἰεζεκιήλ 16:38"
      ]
     },
     "Philo": {
-     "n": 7,
-     "per_100k": 0.93,
+     "n": 5,
+     "per_100k": 1.18,
      "first": [
       "De_somniis_lib_i_ii_ 92",
       "De_somniis_lib_i_ii_ 100",
       "De_somniis_lib_i_ii_ 109",
-      "De_somniis_lib_i_ii_ 112",
-      "De_Josepho 52",
-      "De_virtutibus 195",
-      "De_virtutibus 199"
+      "De_somniis_lib_i_ii_ 113",
+      "De_virtutibus 195"
      ]
     },
     "Josephus": {
@@ -92,7 +86,7 @@
    "A2 (18) beginning and end": {
     "LXX": {
      "n": 2,
-     "per_100k": 0.2,
+     "per_100k": 0.34,
      "first": [
       "Σοφία_Σαλομῶντος 7:18",
       "Ἠσαΐας 19:15"
@@ -100,7 +94,7 @@
     },
     "Philo": {
      "n": 8,
-     "per_100k": 1.06,
+     "per_100k": 1.89,
      "first": [
       "De_opificio_mundi 82",
       "Quod_deterius_potiori_insidiari_soleat 88",
@@ -155,8 +149,8 @@
    },
    "A3 (52) twenty-four": {
     "LXX": {
-     "n": 10,
-     "per_100k": 1.02,
+     "n": 9,
+     "per_100k": 1.53,
      "first": [
       "Ἀριθμοί 7:88",
       "Ἀριθμοί 25:9",
@@ -166,8 +160,7 @@
       "Παραλειπομένων_Αʹ 23:4",
       "Παραλειπομένων_Αʹ 27:1",
       "Παραλειπομένων_Αʹ 27:4",
-      "Ἔσδρας_Βʹ 17:23",
-      "Μακκαβαίων_Βʹ 10:35"
+      "Ἔσδρας_Βʹ 17:23"
      ]
     },
     "Philo": {
@@ -228,8 +221,8 @@
    },
    "A4 (51) rest with the dead": {
     "LXX": {
-     "n": 13,
-     "per_100k": 1.32,
+     "n": 11,
+     "per_100k": 1.87,
      "first": [
       "Ἔξοδος 31:15",
       "Ἔξοδος 35:2",
@@ -237,7 +230,6 @@
       "Ψαλμοί 114:7",
       "Ἰώβ 2:9d",
       "Ἰώβ 3:23",
-      "Ἰώβ 4:4",
       "Σοφία_Σαλομῶντος 4:7",
       "Ἐκκλησιαστικός 11:19",
       "Ἐκκλησιαστικός 22:13",
@@ -246,16 +238,14 @@
      ]
     },
     "Philo": {
-     "n": 8,
-     "per_100k": 1.06,
+     "n": 6,
+     "per_100k": 1.42,
      "first": [
-      "Quod_deus_sit_immutabilis 17",
       "De_fuga_et_inventione 173",
       "De_somniis_lib_i_ii_ 128",
       "De_Josepho 179",
       "De_decalogo 99",
       "De_specialibus_legibus_lib_i_iv_ 96",
-      "De_specialibus_legibus_lib_i_iv_ 207",
       "De_praemiis_et_poenis_et_De_exsecratio 157"
      ]
     },
@@ -311,7 +301,7 @@
    "A5 (21) sickle in hand": {
     "LXX": {
      "n": 3,
-     "per_100k": 0.3,
+     "per_100k": 0.51,
      "first": [
       "Δευτερονόμιον 16:9",
       "Βασιλειῶν_Αʹ 13:20",
@@ -320,7 +310,7 @@
     },
     "Philo": {
      "n": 1,
-     "per_100k": 0.13,
+     "per_100k": 0.24,
      "first": [
       "De_vita_Mosis_lib_i_ii_ 168"
      ]
@@ -367,39 +357,39 @@
    },
    "A6 (76) cargo": {
     "LXX": {
-     "n": 42,
-     "per_100k": 4.27,
+     "n": 35,
+     "per_100k": 5.94,
      "first": [
       "Γένεσις 10:19",
       "Γένεσις 13:10",
       "Γένεσις 14:2",
-      "Γένεσις 14:5",
       "Γένεσις 14:8",
       "Γένεσις 14:10",
       "Γένεσις 18:16",
       "Γένεσις 18:20",
-      "Γένεσις 18:23",
       "Γένεσις 19:24",
       "Γένεσις 19:28",
-      "Ἔξοδος 16:16"
+      "Ἔξοδος 16:16",
+      "Ἔξοδος 16:18",
+      "Ἔξοδος 16:22"
      ]
     },
     "Philo": {
-     "n": 23,
-     "per_100k": 3.05,
+     "n": 14,
+     "per_100k": 3.3,
      "first": [
       "De_sacrificiis_Abelis_et_Caini 32",
       "Quod_deus_sit_immutabilis 98",
-      "De_ebrietate 190",
       "De_ebrietate 222",
       "De_congressu_eruditionis_gratia 100",
-      "De_congressu_eruditionis_gratia 102",
       "De_fuga_et_inventione 82",
       "De_mutatione_nominum 168",
-      "De_mutatione_nominum 171",
       "De_somniis_lib_i_ii_ 85",
       "De_somniis_lib_i_ii_ 191",
-      "De_Josepho 205"
+      "De_specialibus_legibus_lib_i_iv_ 15",
+      "De_specialibus_legibus_lib_i_iv_ 186",
+      "De_praemiis_et_poenis_et_De_exsecratio 33",
+      "De_praemiis_et_poenis_et_De_exsecratio 157"
      ]
     },
     "Josephus": {
@@ -471,16 +461,16 @@
    "A1 (37) garment with shame": {
     "LXX": [
      [
-      3,
-      "Ἠσαΐας 50:9"
-     ],
-     [
-      1,
-      "Λευϊτικόν 18:11"
-     ],
-     [
       1,
       "Ἐκκλησιαστικός 42:13"
+     ],
+     [
+      1,
+      "Ἰεζεκιήλ 16:38"
+     ],
+     [
+      0,
+      "Ἔξοδος 22:26"
      ]
     ],
     "Philo": [
@@ -489,12 +479,12 @@
       "De_somniis_lib_i_ii_ 109"
      ],
      [
-      3,
-      "De_Josepho 52"
+      2,
+      "De_somniis_lib_i_ii_ 100"
      ],
      [
-      3,
-      "De_virtutibus 199"
+      2,
+      "De_virtutibus 195"
      ]
     ],
     "Josephus": [
@@ -654,11 +644,11 @@
      ],
      [
       1,
-      "Quod_deus_sit_immutabilis 17"
+      "De_fuga_et_inventione 173"
      ],
      [
       1,
-      "De_fuga_et_inventione 173"
+      "De_Josepho 179"
      ]
     ],
     "Josephus": [
@@ -724,22 +714,18 @@
     "LXX": [
      [
       2,
-      "Γένεσις 14:5"
+      "Ἔξοδος 16:32"
      ],
      [
       2,
-      "Γένεσις 18:23"
+      "Ἔξοδος 23:5"
      ],
      [
-      2,
-      "Ἔξοδος 16:20"
+      1,
+      "Γένεσις 10:19"
      ]
     ],
     "Philo": [
-     [
-      2,
-      "De_sacrificiis_Abelis_et_Caini 32"
-     ],
      [
       2,
       "De_ebrietate 222"
@@ -747,6 +733,10 @@
      [
       2,
       "De_mutatione_nominum 168"
+     ],
+     [
+      2,
+      "De_somniis_lib_i_ii_ 191"
      ]
     ],
     "Josephus": [
@@ -843,16 +833,15 @@
   "rows": {
    "B1 the standing one": {
     "LXX": {
-     "n": 2,
-     "per_100k": 0.2,
+     "n": 1,
+     "per_100k": 0.17,
      "first": [
-      "Ἱερεμίας 52:16",
       "Δανιήλ_(Theodotionis_versio) 10:16"
      ]
     },
     "Philo": {
-     "n": 8,
-     "per_100k": 1.06,
+     "n": 7,
+     "per_100k": 1.65,
      "first": [
       "Legum_allegoriarum_libri_i_iii 32",
       "De_Posteritate_Caini 23",
@@ -860,8 +849,7 @@
       "De_confusione_linguarum 30",
       "De_mutatione_nominum 54",
       "De_mutatione_nominum 87",
-      "De_mutatione_nominum 91",
-      "De_somniis_lib_i_ii_ 232"
+      "De_mutatione_nominum 91"
      ]
     },
     "Josephus": {
@@ -898,18 +886,17 @@
    },
    "B2 drunk, sober / not thirsty": {
     "LXX": {
-     "n": 4,
-     "per_100k": 0.41,
+     "n": 3,
+     "per_100k": 0.51,
      "first": [
-      "Βασιλειῶν_Βʹ 18:2",
       "Ἰουδίθ 7:13",
       "Ἰουδίθ 8:30",
       "Ἱερεμίας 38:25"
      ]
     },
     "Philo": {
-     "n": 48,
-     "per_100k": 6.36,
+     "n": 36,
+     "per_100k": 8.5,
      "first": [
       "De_opificio_mundi 71",
       "Legum_allegoriarum_libri_i_iii 84",
@@ -918,11 +905,11 @@
       "Legum_allegoriarum_libri_i_iii 82",
       "Legum_allegoriarum_libri_i_iii 210",
       "De_sacrificiis_Abelis_et_Caini 99",
-      "De_Posteritate_Caini 113",
       "De_Posteritate_Caini 175",
       "De_plantatione 101",
       "De_plantatione 165",
-      "De_plantatione 170"
+      "De_plantatione 172",
+      "De_ebrietate 4"
      ]
     },
     "Josephus": {
@@ -1009,7 +996,7 @@
    "B4 image with light": {
     "LXX": {
      "n": 3,
-     "per_100k": 0.3,
+     "per_100k": 0.51,
      "first": [
       "Σοφία_Σαλομῶντος 7:26",
       "Σοφία_Σαλομῶντος 18:21",
@@ -1017,13 +1004,12 @@
      ]
     },
     "Philo": {
-     "n": 22,
-     "per_100k": 2.91,
+     "n": 17,
+     "per_100k": 4.01,
      "first": [
       "De_opificio_mundi 31",
-      "De_opificio_mundi 70",
+      "De_opificio_mundi 71",
       "Legum_allegoriarum_libri_i_iii 45",
-      "Legum_allegoriarum_libri_i_iii 180",
       "Quod_deus_sit_immutabilis 4",
       "De_confusione_linguarum 62",
       "De_migratione_Abrahami 40",
@@ -1031,7 +1017,8 @@
       "De_fuga_et_inventione 12",
       "De_mutatione_nominum 93",
       "De_somniis_lib_i_ii_ 74",
-      "De_somniis_lib_i_ii_ 84"
+      "De_somniis_lib_i_ii_ 214",
+      "De_somniis_lib_i_ii_ 45"
      ]
     },
     "Josephus": {
@@ -1075,8 +1062,8 @@
    },
    "B5 naked, garment put off": {
     "LXX": {
-     "n": 13,
-     "per_100k": 1.32,
+     "n": 11,
+     "per_100k": 1.87,
      "first": [
       "Γένεσις 9:22",
       "Βασιλειῶν_Αʹ 19:24",
@@ -1086,19 +1073,17 @@
       "Ἰώβ 24:7",
       "Ὡσηέ 2:3",
       "Ἠσαΐας 32:11",
-      "Ἰεζεκιήλ 5:12",
       "Ἰεζεκιήλ 16:7",
       "Ἰεζεκιήλ 16:22",
       "Ἰεζεκιήλ 16:39"
      ]
     },
     "Philo": {
-     "n": 14,
-     "per_100k": 1.85,
+     "n": 13,
+     "per_100k": 3.07,
      "first": [
       "Legum_allegoriarum_libri_i_iii 54",
       "Legum_allegoriarum_libri_i_iii 56",
-      "De_sacrificiis_Abelis_et_Caini 84",
       "Quod_deterius_potiori_insidiari_soleat 41",
       "De_agricultura 160",
       "De_ebrietate 6",
@@ -1107,7 +1092,8 @@
       "De_somniis_lib_i_ii_ 43",
       "De_somniis_lib_i_ii_ 98",
       "De_vita_Mosis_lib_i_ii_ 145",
-      "De_specialibus_legibus_lib_i_iv_ 83"
+      "De_specialibus_legibus_lib_i_iv_ 83",
+      "De_specialibus_legibus_lib_i_iv_ 74"
      ]
     },
     "Josephus": {
@@ -1169,7 +1155,7 @@
     },
     "Philo": {
      "n": 3,
-     "per_100k": 0.4,
+     "per_100k": 0.71,
      "first": [
       "De_fuga_et_inventione 46",
       "De_somniis_lib_i_ii_ 57",
@@ -1205,39 +1191,38 @@
    },
    "B7 rest with sabbath": {
     "LXX": {
-     "n": 14,
-     "per_100k": 1.42,
+     "n": 11,
+     "per_100k": 1.87,
      "first": [
       "Ἔξοδος 16:23",
       "Ἔξοδος 23:12",
-      "Ἔξοδος 23:18",
       "Ἔξοδος 31:15",
       "Ἔξοδος 35:2",
-      "Ἔξοδος 35:21",
       "Λευϊτικόν 16:31",
-      "Λευϊτικόν 17:3",
       "Λευϊτικόν 23:3",
       "Λευϊτικόν 23:24",
       "Λευϊτικόν 23:39",
-      "Λευϊτικόν 25:2"
+      "Λευϊτικόν 25:2",
+      "Λευϊτικόν 25:4",
+      "Λευϊτικόν 25:8"
      ]
     },
     "Philo": {
-     "n": 17,
-     "per_100k": 2.25,
+     "n": 13,
+     "per_100k": 3.07,
      "first": [
       "De_Cherubim 87",
       "De_Cherubim 90",
       "Quod_deus_sit_immutabilis 12",
-      "Quod_deus_sit_immutabilis 17",
       "De_fuga_et_inventione 173",
       "De_Abrahamo 27",
       "De_decalogo 99",
       "De_specialibus_legibus_lib_i_iv_ 39",
       "De_specialibus_legibus_lib_i_iv_ 64",
-      "De_specialibus_legibus_lib_i_iv_ 66",
       "De_specialibus_legibus_lib_i_iv_ 69",
-      "De_specialibus_legibus_lib_i_iv_ 96"
+      "De_specialibus_legibus_lib_i_iv_ 96",
+      "De_specialibus_legibus_lib_i_iv_ 260",
+      "De_praemiis_et_poenis_et_De_exsecratio 153"
      ]
     },
     "Josephus": {
@@ -1284,13 +1269,12 @@
    },
    "B8 sabbatize the sabbath": {
     "LXX": {
-     "n": 5,
-     "per_100k": 0.51,
+     "n": 4,
+     "per_100k": 0.68,
      "first": [
       "Ἔξοδος 16:30",
       "Λευϊτικόν 26:35",
       "Παραλειπομένων_Βʹ 36:21",
-      "Παραλειπομένων_Βʹ 36:23",
       "Μακκαβαίων_Βʹ 6:6"
      ]
     },
@@ -1344,15 +1328,13 @@
    },
    "B9 the solitary, the one": {
     "LXX": {
-     "n": 1,
-     "per_100k": 0.1,
-     "first": [
-      "Ἔσδρας_Βʹ 23:31"
-     ]
+     "n": 0,
+     "per_100k": 0.0,
+     "first": []
     },
     "Philo": {
-     "n": 63,
-     "per_100k": 8.34,
+     "n": 55,
+     "per_100k": 12.98,
      "first": [
       "De_opificio_mundi 13",
       "De_opificio_mundi 15",
@@ -1428,19 +1410,18 @@
    },
    "B10 body or world a corpse": {
     "LXX": {
-     "n": 5,
-     "per_100k": 0.51,
+     "n": 4,
+     "per_100k": 0.68,
      "first": [
       "Βασιλειῶν_Δʹ 19:35",
-      "Ψαλμοί 142:12",
       "Ἐκκλησιαστικός 38:16",
       "Ἠσαΐας 37:36",
       "Σοφία_Σαλομῶντος 10:1"
      ]
     },
     "Philo": {
-     "n": 31,
-     "per_100k": 4.11,
+     "n": 29,
+     "per_100k": 6.84,
      "first": [
       "Legum_allegoriarum_libri_i_iii 108",
       "Legum_allegoriarum_libri_i_iii 69",
@@ -1451,9 +1432,9 @@
       "De_migratione_Abrahami 21",
       "Quis_rerum_divinarum_heres_sit 309",
       "De_fuga_et_inventione 55",
-      "De_fuga_et_inventione 59",
-      "De_fuga_et_inventione 199",
-      "De_mutatione_nominum 173"
+      "De_mutatione_nominum 173",
+      "De_somniis_lib_i_ii_ 237",
+      "De_Abrahamo 258"
      ]
     },
     "Josephus": {
@@ -1509,39 +1490,39 @@
    },
    "B11 light within": {
     "LXX": {
-     "n": 24,
-     "per_100k": 2.44,
+     "n": 15,
+     "per_100k": 2.55,
      "first": [
       "Γένεσις 1:5",
-      "Ἔσδρας_Βʹ 17:63",
       "Ἔσδρας_Βʹ 19:12",
-      "Ἐσθήρ 8:16",
       "Τωβίτ 14:10",
       "Ψαλμοί 33:6",
       "Ψαλμοί 43:4",
-      "Ὠδαί 13:79",
       "Ἰώβ 18:18",
       "Σοφία_Σαλομῶντος 19:4",
       "Ἐκκλησιαστικός 19:26",
-      "Ἐκκλησιαστικός 50:6"
+      "Ἐκκλησιαστικός 50:6",
+      "Ἐκκλησιαστικός 50:29",
+      "Σοφονίας 3:5",
+      "Ἠσαΐας 5:26"
      ]
     },
     "Philo": {
-     "n": 40,
-     "per_100k": 5.3,
+     "n": 22,
+     "per_100k": 5.19,
      "first": [
       "De_opificio_mundi 53",
       "Legum_allegoriarum_libri_i_iii 171",
       "De_Cherubim 48",
-      "De_Posteritate_Caini 5",
-      "Quod_deus_sit_immutabilis 135",
       "De_plantatione 24",
       "De_ebrietate 168",
       "De_ebrietate 190",
-      "Quis_rerum_divinarum_heres_sit 224",
       "De_congressu_eruditionis_gratia 90",
       "De_congressu_eruditionis_gratia 127",
-      "De_somniis_lib_i_ii_ 94"
+      "De_somniis_lib_i_ii_ 217",
+      "De_Josepho 114",
+      "De_vita_Mosis_lib_i_ii_ 114",
+      "De_vita_Mosis_lib_i_ii_ 145"
      ]
     },
     "Josephus": {
@@ -1618,10 +1599,9 @@
      "first": []
     },
     "Philo": {
-     "n": 6,
-     "per_100k": 0.79,
+     "n": 5,
+     "per_100k": 1.18,
      "first": [
-      "De_Cherubim 48",
       "De_sacrificiis_Abelis_et_Caini 33",
       "De_sacrificiis_Abelis_et_Caini 60",
       "De_sacrificiis_Abelis_et_Caini 62",
@@ -1668,28 +1648,25 @@
    },
    "B13 inside as outside": {
     "LXX": {
-     "n": 16,
-     "per_100k": 1.63,
+     "n": 10,
+     "per_100k": 1.7,
      "first": [
       "Γένεσις 6:14",
-      "Ἔξοδος 25:11",
       "Ἔξοδος 38:2",
       "The_Old_Testament_in_Greek 10:37",
       "The_Old_Testament_in_Greek 10:40",
-      "The_Old_Testament_in_Greek 11:7",
       "Βασιλειῶν_Γʹ 3:8",
       "Βασιλειῶν_Γʹ 6:28",
-      "Βασιλειῶν_Γʹ 8:8",
       "Ἰεζεκιήλ 40:19",
-      "Ἰεζεκιήλ 40:48",
-      "Ἰεζεκιήλ 41:17"
+      "Ἰεζεκιήλ 41:17",
+      "Βὴλ_καὶ_Δράκων 1:7",
+      "Βὴλ_καὶ_Δράκων_(Theodotionis_versio) 1:7"
      ]
     },
     "Philo": {
-     "n": 29,
-     "per_100k": 3.84,
+     "n": 22,
+     "per_100k": 5.19,
      "first": [
-      "De_opificio_mundi 119",
       "Legum_allegoriarum_libri_i_iii 60",
       "Legum_allegoriarum_libri_i_iii 40",
       "De_Posteritate_Caini 3",
@@ -1700,7 +1677,8 @@
       "De_congressu_eruditionis_gratia 136",
       "De_mutatione_nominum 43",
       "De_somniis_lib_i_ii_ 184",
-      "De_somniis_lib_i_ii_ 267"
+      "De_somniis_lib_i_ii_ 267",
+      "De_Abrahamo 128"
      ]
     },
     "Josephus": {
@@ -1739,7 +1717,7 @@
    }
   },
   "carried": {
-   "LXX": 10,
+   "LXX": 9,
    "Philo": 11,
    "Josephus": 9,
    "T12P (OCR)": 1,
@@ -1756,7 +1734,6 @@
     "B5 naked, garment put off",
     "B7 rest with sabbath",
     "B8 sabbatize the sabbath",
-    "B9 the solitary, the one",
     "B10 body or world a corpse",
     "B11 light within",
     "B13 inside as outside"
@@ -1835,8 +1812,8 @@
   "B-iv": {
    "sealed": "Philo carries more of the 13 than any other corpus, and more per 100k words than LXX and Josephus",
    "loci_total": {
-    "LXX": 87,
-    "Philo": 281,
+    "LXX": 62,
+    "Philo": 222,
     "Josephus": 50,
     "T12P (OCR)": 3,
     "Sibyllines (OCR)": 21,
@@ -1845,8 +1822,8 @@
     "Revelation": 3
    },
    "loci_per_100k": {
-    "LXX": 8.8,
-    "Philo": 37.2,
+    "LXX": 10.5,
+    "Philo": 52.4,
     "Josephus": 10.6,
     "T12P (OCR)": 1.6,
     "Sibyllines (OCR)": 16.1,

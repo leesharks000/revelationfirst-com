@@ -87,3 +87,14 @@ Those two go to the Philo layer of the ledger, as places to read. Josephus's *An
 2. **OPP conditional on SAME anchors** (CFG-01, next).
 3. **The scrolls**, through the Greek–Hebrew bridge of dss/bridge.py.
 4. **Frames** (A0/A1/A2) in the New Testament.
+
+
+## Rerun on the repaired seats, 6 December 2026
+
+The first run stood on the Swete and Philo seats before their repairs (both had read their apparatus into the text; see PHR-02-RESULTS §6). CFG-02 was rerun unchanged. `cfg04-multi.json` and `cfg04-multi-links.jsonl` are replaced; the first run stays in git history (revelationfirst 2dbfab5). This rerun does not separate the two repairs' effects.
+- **Links 26,752 → 19,055. Pairs 2,818 → 2,195; Philo pairs 1,966 → 1,602.**
+- **The NT findings hold.**
+  - Revelation's partners: *Antiquities* 8, Exodus 5, Ezekiel 4 (was 3), 1 Paralipomena 3 (was 4), *De vita Mosis* 2, *War* 2.
+  - John's: Mark 6, Matthew 4, Luke 4, Song of Songs 2 (was 3).
+  - Matthew's: Mark 63 (was 53), Luke 41 (35), Isaiah 5, 1 Paralipomena 5 (7).
+- `cfg04-score.json` was not regenerated in this pass and still scores the first run.
