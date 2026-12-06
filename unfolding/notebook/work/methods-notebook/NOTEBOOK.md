@@ -421,3 +421,10 @@ The bearing of the methods results on it: production and custody are separable c
     - The Galatians source runs (galsrc, galsrc2, anc) and Thomas's `jewish.json` moved in their figures. Their papers' prose is to be reconciled against the reruns.
     - Four scripts fail on rerun, by defects of their own, not of the seat: `sources/m2.py` and `sources/ops_auto.py` (a loader's `exec` lacks `__file__`), `blocks/phr.py` (index error), and `ledger/configs/comp01.py` (failed the same way before).
     - `cfg04-score.json` is not regenerated.
+
+- 6 December, John v0.6: PRAXIS's review of v0.5 and LABOR's reading of the aperture (the author, 12:31), checked against the seats before entry.
+  - Verified in Nestle 1904: LABOR's opening/close homologies. As a question of identity, Σὺ τίς εἶ; stands only at John 1:19, 8:25 and 21:12. The wording ἐκ τῶν μαθητῶν αὐτοῦ δύο stands only at 1:35 and 21:2. Ἀκολούθει μοι stands at 1:43 and at 21:19, 22. Added here: σημαίνων at 21:19 (Rev 1:1 ἐσήμανεν). The reading Ἰωάνου (Nestle 1904; NA28 Ἰωάννου) has Ἰωνᾶ in the Byzantine text and TR at 1:42 and 21:15–17, Matthew's form (16:17).
+  - PRAXIS's point on the Kind column, checked: the operation types are the instrument's (`rel02-matches.jsonl`); the doors are six TURN matches.
+  - Sealed: `john/DESIGN-J41-AND-TYPING.sealed.md`, sha256 9c7aa3b6a055e9a25415a988755f82dcf3306c7e094d94f2ee26aada0253a3cf. It types the corrections by object (only the external class is scored) and gives the John 20 complex four histories (PRAXIS's rhetorical staging added) with a decision rule.
+  - The epistles table (J2.7) is rebuilt on RELn and the repaired-seat THO-03 and MAP-TS-03.
+  - APERTURE-01 is designed (J5.0), not sealed.

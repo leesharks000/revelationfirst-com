@@ -1,8 +1,15 @@
 # The Johannine Aperture: How to Write the Gospel of John from Revelation
 
-Working file v0.5 (formerly *How to Write John from Revelation and Thomas*). Title the author's, 11:36.
+Working file v0.6 (formerly *How to Write John from Revelation and Thomas*). Title the author's, 11:36. The subtitle names Revelation as the generative source. Thomas stays in the file as the position John answers (J4), and the generation (J5.8) uses both.
 
 Working file, not a deposit. Opened 6 December 2026; v0.2 and v0.3 the same day.
+
+**v0.6 changes.** PRAXIS's review of v0.5 and LABOR's reading of the aperture, both checked against the seats before entry.
+- From LABOR: J0.1 has the opening and close of the Gospel as homologous scenes, verified in Nestle 1904. Two of them are distinctive in the NT: the wording ἐκ τῶν μαθητῶν αὐτοῦ δύο stands only at 1:35 and 21:2, and Σὺ τίς εἶ; as a question of identity only at 1:19, 8:25 and 21:12. The aperture's functions are handed on.
+- From LABOR: the genre-transform rule for the two dualisms goes to J2.5, and the epistles' placement question to J2.7. APERTURE-01 is designed in J5.
+- From PRAXIS: a glossary of the frame layers (J2.1); the J2.6 scale labelled; the "largest partner" claim made from Revelation's side. The operation types of J2.1a are now known to be the instrument's: the doors are six TURN matches in `rel02-matches.jsonl`.
+- From PRAXIS: the corrections are typed by object and J4.1 is given a fourth history, both sealed (`DESIGN-J41-AND-TYPING.sealed.md`, sha256 9c7aa3b6…). J4 has a dashboard, and T1 has its release condition.
+- From PRAXIS: hedges on the census claims; the standing of the aperture; the paraclete restated; the reading of the name checked (Ἰωάνου and the Ἰωνᾶ variant). The epistles table is rebuilt on RELn and the repaired-seat runs.
 
 **v0.5 changes.**
 - Retitled.
@@ -54,6 +61,33 @@ The section on "The Orthonym Collapse" names the whole the **Johannine Aperture 
   - At 1:42 the name passes to another: Σὺ εἶ Σίμων ὁ υἱὸς Ἰωάνου, σὺ κληθήσῃ Κηφᾶς. That is the renaming #1217 reads as the white stone.
   - At 21:15–17 it returns three times, Σίμων Ἰωάνου, with Βόσκε τὰ ἀρνία μου. That is the only ἀρνίον in the Gospel, Revelation's Lamb, given to the son of John to feed.
   - The camera opens on John and closes on John's son, holding the Lamb.
+- **The seat's spelling.** Nestle 1904 reads Ἰωάνου at 1:42 and 21:15, 16, 17; NA28 reads Ἰωάννου. The Byzantine text and the Textus Receptus read Ἰωνᾶ, "son of Jonah", at all four places. That is Matthew's form: Σίμων Βαριωνᾶ (Matt 16:17). The tie through the name stands on the reading of the critical texts. In the Byzantine text it becomes the Matthean patronym.
+
+**The opening and the close are homologous scenes** (LABOR, 6 December, checked against Nestle 1904):
+
+| Opening | Close |
+|---|---|
+| Σὺ τίς εἶ; asked of John (1:19) | no disciple dares ask Jesus Σὺ τίς εἶ; (21:12). As a question of identity it stands three times in the NT, all in John (1:19; 8:25, asked of Jesus; 21:12). Paul and James use σὺ τίς εἶ only rhetorically: who are you to answer back, or to judge (Rom 9:20, 14:4; Jas 4:12) |
+| John stands καὶ ἐκ τῶν μαθητῶν αὐτοῦ δύο (1:35) | ἄλλοι ἐκ τῶν μαθητῶν αὐτοῦ δύο (21:2). This wording stands only in these two places in the NT. The Synoptics' "two of his disciples" (δύο τῶν μαθητῶν αὐτοῦ, Mark 11:1, 14:13; Luke 19:29) are two sent on errands |
+| the two hear John speak and follow (ἤκουσαν… ἠκολούθησαν, 1:37) | Peter hears that it is the Lord and acts (ἀκούσας, 21:7) |
+| ποῦ μένεις; … ἔμειναν (1:38–39) | Ἐὰν αὐτὸν θέλω μένειν ἕως ἔρχομαι (21:22–23) |
+| Ἀκολούθει μοι to Philip (1:43) | Ἀκολούθει μοι, σύ μοι ἀκολούθει to Peter (21:19, 22): the imperative's only three places in John |
+| Σὺ εἶ Σίμων ὁ υἱὸς Ἰωάνου, σὺ κληθήσῃ Κηφᾶς (1:42) | Σίμων Ἰωάνου, three times, commissioned (21:15–17) |
+| Ἴδε ὁ ἀμνὸς τοῦ θεοῦ (1:29, 36) | Βόσκε τὰ ἀρνία μου (21:15) |
+| ἡ μαρτυρία τοῦ Ἰωάνου (1:19); ἦλθεν εἰς μαρτυρίαν (1:7) | ὁ μαθητὴς ὁ μαρτυρῶν… καὶ ὁ γράψας ταῦτα… ἀληθὴς αὐτοῦ ἡ μαρτυρία (21:24) |
+
+The identity question asked of John at the opening is the question no one needs to ask Jesus at the close. That closes the aperture formally. One more, read here: 21:19 τοῦτο δὲ εἶπεν σημαίνων ποίῳ θανάτῳ, which is Revelation's verb of transmission (ἐσήμανεν, Rev 1:1), used at the commission.
+
+**The aperture's functions are handed on** (LABOR):
+- John identifies the Lamb;
+- Jesus receives the disciples and names them;
+- the son of John tends the lambs;
+- the beloved disciple bears witness and writes;
+- the reader receives the written witness (20:31).
+
+The Gospel opens the aperture and ends by distributing its functions. LABOR's caution is kept: this is a compositional relation, and it does not require that Peter's father be the Baptist.
+
+**Standing.** The aperture is a reading. It rests on the seat table (J2.0), the #1217 frame and the homologies above, all checked in the seat. The instruments have not confirmed it: the name's role-acts with Revelation stand at 3 against 6.7, which the within-book null cannot judge (J2.0). APERTURE-01 (J5) is the test of the Gospel's own architecture.
 
 ## J1. The received account, in full
 
@@ -100,11 +134,17 @@ Two further ties:
 
 ### J2.1 John and Revelation
 
+**The frame layers, and their scales.**
+- **REL:** raw frame matches, counted as verse pairs (REL-02 as sealed). J2.6's figures are on this scale.
+- **RELr:** distinct relations, one formula counted once, proper names barred from carrying rarity. Kept as the record of the two-Johns cleaning rule.
+- **RELn:** distinct relations, one formula counted once, the name allowed in its roles (REL-02-RESULTS §4.4). The corrected layer.
+
+
 - **The plagues and the signs** (Unfolding Map §2A).
   - Revelation's σημεῖα that are done are all the adversary's (13:13, 13:14, 16:14, 19:20). John's are Jesus's.
   - The reversals with words: 18:23 and 3:29 (the bridegroom's voice); 18:23 and 5:35 (the lamp); 18:21 and 11:41 (the stone taken up); 19:18 and 6:53 (eat the flesh); 9:6 and 7:34 (seek and not find); 16:3–4 and 2:9 (water to blood, water to wine); 16:17 and 11:43–44 and 19:30 (the great voice; Γέγονεν, Τετέλεσται).
 - **R1:** 5 tested, 3 read, 2 failed (the planned and failed rows of #1813 §5.7).
-- **REL (frame grain):** raw, 514 frames against 172.7 expected. **Corrected (RELr: proper names carry no rarity, one formula counts once): 197 distinct relations against 112.3, 1.75×.** That is still Revelation's largest NT partner by excess, ahead of Acts (134 against 58.8) and 1 Corinthians (63 against 30.2). Of the raw 514, 190 carry the name Ἰωάνης. RELr barred names from carrying rarity, which applies the received distinction between the seer and the Baptist as a cleaning rule (REL-02-RESULTS §4.3; J2.0). **RELn** puts the name back in its roles: 203 against 121.0, 1.68×, still Revelation's largest NT partner by excess (§4.4). From John's side the frame partners by ratio are:
+- **REL (frame grain):** raw, 514 frames against 172.7 expected. **Corrected (RELr: proper names carry no rarity, one formula counts once): 197 distinct relations against 112.3, 1.75×.** Read from Revelation's side, John is its largest NT partner by excess, ahead of Acts (134 against 58.8) and 1 Corinthians (63 against 30.2) (#1813 v2.0 §3.2). Read from John's side, 1 John's excess (128 against 40.7, 87.3) is larger than Revelation's (84.7). Of the raw 514, 190 carry the name Ἰωάνης. RELr barred names from carrying rarity, which applies the received distinction between the seer and the Baptist as a cleaning rule (REL-02-RESULTS §4.3; J2.0). **RELn** puts the name back in its roles: 203 against 121.0, 1.68×, still Revelation's largest NT partner by excess (§4.4). From John's side the frame partners by ratio are:
 
   | Partner | Ratio |
   |---|---|
@@ -141,10 +181,12 @@ Two further ties:
 
 **J2.1a What carries the John–Revelation frames (Q21, first read).** The corrected relations were recovered from `rel02-matches.jsonl` by the robustness rule. There are 197 distinct relations; the largest by number of verse pairs are:
 
+**The Kind column.** The operation types (EXCHANGE, TURN) are REL-02's own, as the instrument assigned them in `rel02-matches.jsonl`. The doors are six TURN matches: John 20:19 and 20:26 against Rev 3:8, 3:20 and 4:1, with κλείω turned to ἀνοίγω and θύρα kept. The glosses after the type are the reader's.
+
 | Relation | John | Revelation | Kind |
 |---|---|---|---|
 | **who hears the voice** | the sheep hear his voice (10:3, 16, 27); Nicodemus (3:8); the dead hear the voice of the Son (5:25, 28); "you have never heard his voice" (5:37); everyone of the truth hears my voice (18:37) | John hears the voice (1:10, 4:1, 5:11, 9:13); "if anyone hears my voice" (3:20) | EXCHANGE: the seer's hearing given to the sheep, the dead, the hearers |
-| **who does the signs** | Jesus does signs (2:23, 4:54, 6:2, 6:14) | the beast (13:13), the spirits of demons (16:14), the false prophet (19:20) do signs | EXCHANGE: the doer of signs reversed. The instrument recovers Unfolding Map §2A blind |
+| **who does the signs** | Jesus does signs (2:23, 4:54, 6:2, 6:14) | the beast (13:13), the spirits of demons (16:14), the false prophet (19:20) do signs | EXCHANGE: the doer of signs reversed. **A calibration result:** the instrument recovers Unfolding Map §2A without being asked |
 | **who does the works** | Jesus does the works (5:36, 7:3, 7:21, 10:25) | "do the first works" (to Ephesus, 2:5) | EXCHANGE |
 | **who keeps the word** | whoever keeps my word will not see death (8:51–52) | Philadelphia has kept my word (3:8, 3:10) | EXCHANGE |
 | **who has authority** | Pilate has authority (19:10); I have authority to lay it down (10:18) | the two witnesses have authority (11:6); the angel with authority (14:18, 18:1) | EXCHANGE |
@@ -177,6 +219,8 @@ Two further ties:
 
 ### J2.3 John and the Septuagint
 
+*A placeholder: the relations are owed at J5.7.*
+
 - **Received quotations** (Westcott–Hort and Swete 1900): Psalms (13 and 6), Isaiah (5 and 4), Exodus, Zechariah, Ezekiel, Numbers, Genesis, Micah.
 - **CFG:** Song of Songs, 3 configurations against an expectation near zero. Unread.
 
@@ -193,7 +237,7 @@ Every unit of every corpus is read on the same rule: the NT, Swete, Philo's 31 t
 
 **The received reading, in full.** The prologue's Logos belongs to Hellenistic-Jewish Logos theology, of which Philo is the fullest witness. John and Philo draw on a common stock (Prov 8; Wis 9:1–2), not on each other. Revelation's "Word of God" (19:13) comes from Wisdom 18:15–16: ὁ παντοδύναμός σου λόγος leaps from heaven as a warrior, ξίφος ὀξὺ… φέρων. On this reading the two books share a milieu, and nothing more.
 
-**What the census finds: two Philonic Logos configurations, one in each book.**
+**What the census finds: two Philonic Logos configurations, one in each book.** *Conf.* 146 is, on the census, the one place where both books' Logos meet: John takes the ἀρχή, Revelation the name. The census is post hoc and unsealed; its "only" means only within its windows and slots.
 
 1. **The Logos with the flaming ῥομφαία is Revelation's** (*De Cherubim*).
    - Philo reads Gen 3:24, the cherubim and τὴν φλογίνην ῥομφαίαν guarding τὴν ὁδὸν τοῦ ξύλου τῆς ζωῆς (*Cher.* 1). He reads it three ways:
@@ -202,7 +246,7 @@ Every unit of every corpus is read on the same rule: the NT, Swete, Philo's 31 t
      - it is the fiery Logos (30: ἔνθερμον καὶ πυρώδη λόγον).
    - Revelation's figure holds every element: eyes ὡς φλὸξ πυρός (1:14, 19:12), from the mouth ῥομφαία δίστομος ὀξεῖα (1:16), the face ὡς ὁ ἥλιος (1:16), the name ὁ λόγος τοῦ θεοῦ (19:13), and the promise of τοῦ ξύλου τῆς ζωῆς, ὅ ἐστιν ἐν τῷ παραδείσῳ τοῦ θεοῦ (2:7).
    - On the census:
-     - the Logos with the ῥομφαία and flame stands in the NT only at Rev 19:12–15, and in Philo only at *Cher.* 28 and 30;
+     - the census finds the Logos with the ῥομφαία and flame in the NT only at Rev 19:12–15, and in Philo only at *Cher.* 28 and 30;
      - the ῥομφαία from the mouth only in Revelation (1:16, 2:16, 19:15, 19:21);
      - the flaming ῥομφαία with the sun only at Rev 1:16 and *Cher.* 26;
      - the tree of life in paradise only at Rev 2:7 in the NT, and in Philo at *Leg.* 1.56–61, *Cher.* 1, *Plant.* 44, *Migr.* 37.
@@ -213,12 +257,12 @@ Every unit of every corpus is read on the same rule: the NT, Swete, Philo's 31 t
      - John 1:1 has ἐν ἀρχῇ… ὁ λόγος.
      - John 1:47–51: "truly an Israelite"; "you will see"; angels ascending and descending on the Son of Man.
      - Rev 19:13: καὶ κέκληται τὸ ὄνομα αὐτοῦ ὁ λόγος τοῦ θεοῦ.
-     - **Conf. 146 is the one place where both books' Logos meet:** John takes the ἀρχή, Revelation the name.
+     - On the census, *Conf.* 146 is the one place where both books' Logos meet.
    - *Somn.* 1.229–230: Scripture marks the true God with the article and καλεῖ δὲ θεὸν τὸν πρεσβύτατον αὐτοῦ νυνὶ λόγον, calling his eldest Logos θεός without it. John 1:1: πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος.
    - *Agr.* 51: God, shepherd and king, sets over the flock of the cosmos τὸν ὀρθὸν αὐτοῦ λόγον καὶ πρωτόγονον υἱόν. That is shepherd and firstborn in one place (John 10; 1:14, 18).
    - John has none of the sword configuration: no ῥομφαία, no paradise, no tree of life, no flaming eyes.
 
-3. **The paraclete.** Philo uses παράκλητος of human advocates (*Flacc.* 13, 22, 151, 181) and once in the role 1 John gives it. At *Mos.* 2.134 the high priest must use as παράκλητος the Son most perfect in virtue πρός τε ἀμνηστίαν ἁμαρτημάτων. 1 John 2:1–2 reads: παράκλητον ἔχομεν πρὸς τὸν πατέρα, Ἰησοῦν… καὶ αὐτὸς ἱλασμός ἐστιν περὶ τῶν ἁμαρτιῶν ἡμῶν. In both, the Son pleads with the Father for sins. The Gospel's paraclete is the Spirit (14:16, 14:26, 15:26, 16:7). **The epistle keeps Philo's configuration; the Gospel turns it.**
+3. **The paraclete.** Philo uses παράκλητος of human advocates (*Flacc.* 13, 22, 151, 181) and once in the role 1 John gives it. At *Mos.* 2.134 the high priest must use as παράκλητος the Son most perfect in virtue πρός τε ἀμνηστίαν ἁμαρτημάτων. 1 John 2:1–2 reads: παράκλητον ἔχομεν πρὸς τὸν πατέρα, Ἰησοῦν… καὶ αὐτὸς ἱλασμός ἐστιν περὶ τῶν ἁμαρτιῶν ἡμῶν. In both, the Son pleads with the Father for sins. The Gospel's paraclete is the Spirit (14:16, 14:26, 15:26, 16:7), so the Gospel states it differently. Whether the Gospel moved from the configuration or the epistle toward it is a question about the Gospel and 1 John, and this census does not decide it. Their frame relation is the strongest among John's well-counted partners (J2.7: 128 against 41.5, 3.08×).
 
 4. **Manna.** Philo reads the manna as the Logos (*Leg.* §§ 86, 175, the seat's references lacking the book; *Her.* 79, 191; *Det.* 118; *Sacr.* 86; *Congr.* 170): 7 against 1.5. John 6:31–35 reads it as Jesus, the bread from heaven; in the NT the manna-bread-heaven configuration is John's alone. Revelation has τοῦ μάννα τοῦ κεκρυμμένου with a new name written (2:17).
 
@@ -241,7 +285,7 @@ The bridge does not reach the two spirits.
 
 **The received reading, in full.** The Treatise on the Two Spirits (1QS III 13–IV 26) and the War Scroll's sons of light are the closest Jewish parallels to Johannine dualism. One view holds direct contact (Kuhn; Charlesworth: Essene converts). Another holds a shared sectarian milieu. Bauckham and Frey hold that John's dualism is differently built, and that the shared terms come from shared scripture.
 
-**JOHN-REL-01 on the same rule** (Hebrew slots are ETCBC lexemes):
+**JOHN-REL-01 on the same rule** (Hebrew slots are ETCBC lexemes). *Term census only. Revelation's zeros are absences of the Treatise's terms, not of dualism; its figural dualism is set out below the table.*
 
 | Configuration | Scrolls | Gospel of John | 1 John | Revelation |
 |---|---|---|---|---|
@@ -278,6 +322,18 @@ TS3 independently gives Revelation the Sabbath Songs (11Q17, z 15.5; 4Q405, 9.5)
 - The Gospel keeps the spirit of truth and drops its pair.
 - **Revelation holds the scrolls' dualism of war and opposed figures, structurally and throughout.** It hardly uses the Treatise's terms: its light is a city without night (21:23–25; 22:5), not light against darkness.
 
+**A candidate genre-transform rule** (LABOR). The enacted dualism becomes an articulated one, and the configuration moves from cosmic architecture to conduct:
+
+| Revelation | John |
+|---|---|
+| war between companies | opposition of truth and error, of knowing and not knowing |
+| opposed cities | opposed ways of walking |
+| the city's light, the lie shut outside | walking in the light or in the darkness |
+| signs done by the adversaries | signs done by Jesus (J2.1a, the instrument's EXCHANGE) |
+| the seer hears the voice | everyone of the truth hears my voice (18:37; J2.1a) |
+
+The last two rows are the instrument's; the first three are the reader's. The rule is a candidate, read rather than tested. Its test is whether the same transfer holds across the rows of J2.1a by blind coding (Q21).
+
 **For the dialectic.** The two books hold the scrolls' dualism in two different forms:
 - **Revelation's is enacted:** companies, doubles, war, two cities.
 - **John's is stated:** spirits, light and darkness, walking, doing the truth.
@@ -294,7 +350,7 @@ The configurations do not by themselves give direction. A shared milieu read ind
 
 ### J2.6 John and the other Gospels
 
-- **REL:** Matthew 5,515 against 2,895; Mark 3,756 against 2,366; Luke 3,085 against 1,819.
+- **REL, raw frame matches (verse pairs):** Matthew 5,515 against 2,895; Mark 3,756 against 2,366; Luke 3,085 against 1,819. Corrected, the Synoptics stand *below* their expectation once a formula counts once (J2.1: Matthew 987 against 1,747).
 - **PHR:** Luke 32 against 0.2.
 - **CFG:** Mark 6, Luke 4, Matthew 3.
 
@@ -306,31 +362,33 @@ The author, 10:43: "the theory is bifurcating and i still dont know where or how
 
 | Epistle | John | Revelation | Matthew | Mark | Luke | Acts | Thomas (THO3 obs/exp) | scrolls tested (TS3) |
 |---|---|---|---|---|---|---|---|---|
-| Romans | 63/39.1 (1.61) | 29/18.1 (1.60) | 54/33.2 (1.63) | 30/17.3 (1.73) | 85/40.5 (2.10) | 212/177.2 (1.20) | 19/16.3 | 4 |
-| 1 Corinthians | 95/56.0 (1.70) | 63/30.2 (2.09) | 99/53.8 (1.84) | 79/34.5 (2.29) | 128/69.7 (1.84) | 207/185.2 (1.12) | 11/18.0 | 2 |
-| 2 Corinthians | 28/17.6 (1.59) | 10/6.5 (1.54) | 20/10.0 (2.00) | 9/7.1 (1.27) | 28/14.4 (1.94) | 157/163.9 (0.96) | 8/9.4 | 2 |
-| Galatians | 29/9.6 (3.02) | 2/3.5 (0.57) | 23/8.7 (2.64) | 15/6.0 (2.50) | 38/12.0 (3.17) | 84/65.7 (1.28) | 0/5.3 | 2 |
-| Ephesians | 26/10.6 (2.45) | 18/10.0 (1.80) | 22/10.4 (2.12) | 10/6.4 (1.56) | 18/12.9 (1.40) | 35/27.1 (1.29) | 5/6.7 | 5 |
-| Philippians | 8/4.4 (1.82) | 3/1.9 (1.58) | 3/2.6 (1.15) | 2/1.5 (1.33) | 9/4.4 (2.05) | 70/65.2 (1.07) | 1/2.6 | 4 |
-| Colossians | 10/6.2 (1.61) | 7/2.1 (3.33) | 16/6.2 (2.58) | 3/2.6 (1.15) | 14/6.9 (2.03) | 55/28.0 (1.96) | 4/4.8 | 1 |
-| 1 Thessalonians | 17/8.6 (1.98) | 13/1.9 (6.84) | 22/4.0 (5.50) | 12/3.5 (3.43) | 22/8.3 (2.65) | 58/33.6 (1.73) | 3/4.5 | 0 |
-| 2 Thessalonians | 14/5.0 (2.80) | 8/1.0 (8.00) | 8/4.3 (1.86) | 14/2.7 (5.19) | 15/7.6 (1.97) | 41/20.1 (2.04) | 1/0.8 | 0 |
-| 1 Timothy | 33/15.5 (2.13) | 18/5.8 (3.10) | 29/11.5 (2.52) | 18/10.1 (1.78) | 25/14.0 (1.79) | 46/34.7 (1.33) | 2/2.8 | 1 |
-| 2 Timothy | 10/6.9 (1.45) | 5/2.6 (1.92) | 4/5.9 (0.68) | 1/2.9 (0.34) | 8/6.4 (1.25) | 32/34.2 (0.94) | 2/1.0 | 3 |
-| Titus | 9/2.4 (3.75) | 1/1.7 (0.59) | 7/1.7 (4.12) | 2/1.2 (1.67) | 4/2.1 (1.90) | 34/22.9 (1.48) | 0/0.1 | 0 |
-| Philemon | 10/1.6 (6.25) | 1/0.4 (2.50) | 2/0.6 (3.33) | 3/0.2 (15.00) | 3/0.5 (6.00) | 18/14.7 (1.22) | 0/0.1 | 0 |
-| Hebrews | 43/39.7 (1.08) | 35/14.6 (2.40) | 49/34.3 (1.43) | 32/29.1 (1.10) | 47/46.4 (1.01) | 78/40.1 (1.95) | 4/5.5 | 6 |
-| James | 11/10.2 (1.08) | 11/4.5 (2.44) | 20/9.8 (2.04) | 24/5.1 (4.71) | 31/15.5 (2.00) | 30/11.6 (2.59) | 3/3.5 | 3 |
-| 1 Peter | 19/10.7 (1.78) | 13/5.7 (2.28) | 12/8.7 (1.38) | 9/5.0 (1.80) | 28/9.1 (3.08) | 23/8.5 (2.71) | 4/4.3 | 1 |
-| 2 Peter | 14/9.7 (1.44) | 4/5.0 (0.80) | 4/5.6 (0.71) | 5/2.5 (2.00) | 9/4.9 (1.84) | 8/5.3 (1.51) | 0/0.7 | 1 |
-| 1 John | 128/40.7 (3.14) | 18/14.0 (1.29) | 40/18.5 (2.16) | 19/10.8 (1.76) | 39/19.6 (1.99) | 21/14.9 (1.41) | 15/11.8 T | 0 |
-| 2 John | 2/2.1 (0.95) | 1/3.3 (0.30) | 1/1.2 (0.83) | 1/0.4 (2.50) | 0/1.1 (0.00) | 4/2.4 (1.67) | 0/0.6 | 0 |
-| 3 John | 9/2.2 (4.09) | 5/3.5 (1.43) | 1/0.6 (1.67) | 0/0.1 (0.00) | 3/1.5 (2.00) | 7/3.0 (2.33) | 0/0.3 | 0 |
-| Jude | 8/7.4 (1.08) | 1/2.9 (0.34) | 5/3.5 (1.43) | 2/1.2 (1.67) | 8/5.4 (1.48) | 6/4.4 (1.36) | 0/0.2 | 0 |
+| Romans | 70/44.2 (1.58) | 29/18.2 (1.59) | 54/34.3 (1.57) | 32/18.2 (1.76) | 85/41.8 (2.03) | 226/205.9 (1.10) | 19/16.8 | 4 |
+| 1 Corinthians | 97/56.6 (1.71) | 64/30.3 (2.11) | 99/54.2 (1.83) | 80/34.9 (2.29) | 128/70.3 (1.82) | 220/210.8 (1.04) | 11/17.9 | 3 |
+| 2 Corinthians | 28/17.6 (1.59) | 10/6.5 (1.54) | 20/10.1 (1.98) | 9/7.1 (1.27) | 28/14.4 (1.94) | 175/191.1 (0.92) | 8/9.7 | 2 |
+| Galatians | 30/14.1 (2.13) | 2/3.5 (0.57) | 23/9.1 (2.53) | 15/6.4 (2.34) | 38/12.5 (3.04) | 98/89.6 (1.09) | 1/5.0 | 2 |
+| Ephesians | 26/10.7 (2.43) | 18/10.1 (1.78) | 22/10.5 (2.10) | 10/6.4 (1.56) | 18/12.9 (1.40) | 39/35.7 (1.09) | 6/7.0 | 5 |
+| Philippians | 8/4.6 (1.74) | 3/2.0 (1.50) | 3/2.6 (1.15) | 2/1.5 (1.33) | 9/4.4 (2.05) | 85/85.5 (0.99) | 1/2.5 | 4 |
+| Colossians | 10/6.2 (1.61) | 7/2.1 (3.33) | 16/6.2 (2.58) | 3/2.6 (1.15) | 14/7.0 (2.00) | 59/38.2 (1.54) | 4/4.6 | 1 |
+| 1 Thessalonians | 17/11.1 (1.53) | 13/1.9 (6.84) | 22/4.3 (5.12) | 12/3.8 (3.16) | 22/8.3 (2.65) | 66/46.9 (1.41) | 3/4.7 | 0 |
+| 2 Thessalonians | 14/5.0 (2.80) | 8/1.0 (8.00) | 8/4.3 (1.86) | 14/2.7 (5.19) | 15/7.7 (1.95) | 47/25.9 (1.81) | 1/0.9 | 0 |
+| 1 Timothy | 33/15.7 (2.10) | 18/5.8 (3.10) | 29/11.6 (2.50) | 18/10.1 (1.78) | 26/14.0 (1.86) | 56/44.4 (1.26) | 2/3.2 | 1 |
+| 2 Timothy | 10/7.0 (1.43) | 6/2.6 (2.31) | 5/6.1 (0.82) | 1/3.0 (0.33) | 8/6.5 (1.23) | 40/44.4 (0.90) | 2/1.1 | 3 |
+| Titus | 9/2.5 (3.60) | 1/1.7 (0.59) | 7/1.7 (4.12) | 2/1.2 (1.67) | 4/2.6 (1.54) | 39/25.9 (1.51) | 0/0.1 | 0 |
+| Philemon | 10/1.6 (6.25) | 1/0.4 (2.50) | 2/0.6 (3.33) | 3/0.2 (15.00) | 3/0.9 (3.33) | 26/29.0 (0.90) | 0/0.1 | 0 |
+| Hebrews | 44/41.4 (1.06) | 36/14.6 (2.47) | 52/35.2 (1.48) | 33/30.0 (1.10) | 47/47.1 (1.00) | 80/42.7 (1.87) | 4/5.5 | 6 |
+| James | 11/10.5 (1.05) | 12/4.6 (2.61) | 20/10.6 (1.89) | 24/6.2 (3.87) | 31/15.7 (1.97) | 30/12.0 (2.50) | 3/3.5 | 3 |
+| 1 Peter | 19/11.0 (1.73) | 13/5.7 (2.28) | 12/8.9 (1.35) | 9/5.4 (1.67) | 28/9.3 (3.01) | 23/9.0 (2.56) | 4/4.0 | 1 |
+| 2 Peter | 14/9.7 (1.44) | 4/5.0 (0.80) | 4/5.6 (0.71) | 5/2.5 (2.00) | 9/4.9 (1.84) | 8/5.4 (1.48) | 0/0.8 | 1 |
+| 1 John | 128/41.5 (3.08) | 18/14.0 (1.29) | 40/18.6 (2.15) | 19/11.2 (1.70) | 39/19.6 (1.99) | 21/15.1 (1.39) | 15/12.0 T | 0 |
+| 2 John | 2/2.1 (0.95) | 1/3.3 (0.30) | 1/1.3 (0.77) | 1/0.4 (2.50) | 0/1.1 (0.00) | 4/2.4 (1.67) | 0/0.6 | 0 |
+| 3 John | 9/2.3 (3.91) | 5/3.5 (1.43) | 1/0.7 (1.43) | 0/0.2 (0.00) | 3/2.2 (1.36) | 7/3.1 (2.26) | 0/0.3 | 0 |
+| Jude | 22/12.4 (1.77) | 1/3.0 (0.33) | 5/4.0 (1.25) | 2/1.6 (1.25) | 8/5.4 (1.48) | 11/5.8 (1.90) | 0/0.2 | 0 |
 
+
+*Rebuilt on RELn and on the THO-03 and MAP-TS-03 reruns after the Philo seat repair. The Thomas and scrolls columns are mostly below their test thresholds: only 1 John's Thomas relation is tested (T). Ratios on expectations near 1 (2 Thessalonians–Revelation, 8 against 1.0) wait on the per-pair null for short books (#1813 Q13-own-null).*
 
 **Read with care: most cells are small counts.** What stands on more than ten relations:
-- **1 John** is John's nearest partner (128 against 40.7, 3.14). It is also the only epistle tested against Thomas (15 against 11.8).
+- **1 John** is John's nearest partner (128 against 41.5, 3.08). It is also the only epistle tested against Thomas (15 against 12.0).
 - **Galatians** stands with John (29 against 9.6) and Luke (38 against 12.0), and below its expectation with Revelation (2 against 3.5). It is the same invisibility at frame grain as at every other grain (#1813 §3.3).
 - **1 and 2 Thessalonians** stand furthest above their expectation with Revelation (13 against 1.9; 8 against 1.0), and with Matthew and Mark. These are the apocalyptic letters.
 - **Hebrews** stands with Revelation (35 against 14.6) and Acts (78 against 40.1), and at its expectation with John (43 against 39.7).
@@ -345,7 +403,7 @@ The author, 10:43: "the theory is bifurcating and i still dont know where or how
 - Hebrews with Revelation and Acts;
 - James with Mark.
 
-If the dialectic has the epistles at one step, these relations say they are not one body at this grain. If the theory is bifurcating, the relations bifurcate too, and these are the lines along which they split. No direction is in any of these cells.
+If the dialectic has the epistles at one step, these relations say they are not one body at this grain. LABOR's reading, from J2.4 and J2.5: 1 John holds two antecedent configurations in less transformed form (the paired spirits of 1QS; the Son as advocate of *Mos.* 2.134). The epistles' relations may then mark different compositional functions within one project, rather than one chronological stage called *the epistles*. If the theory is bifurcating, the relations bifurcate too, and these are the lines along which they split. No direction is in any of these cells.
 
 ## J3. John's marked corrections
 
@@ -362,6 +420,12 @@ The strongest kind of evidence named in *The Unwarranted Arrow* §16.3 is a text
 - 18:20 and 20:29 point at Thomas (prologue; 5, 91).
 - 21:23's saying ("remain until I come") stands nearest Revelation's "I come quickly" and the one who keeps until the end (Rev 2:25–26, 3:11, 22:7, 22:20). It also stands near the Synoptic "some standing here will not taste death" (Mark 9:1 and parallels). That saying is close to Thomas's own "will not taste death" (prologue, 1, 18, 19, 85, 111).
 
+**Typed by object, sealed before any reader runs (v0.6):** `DESIGN-J41-AND-TYPING.sealed.md`, sha256 9c7aa3b6a055e9a25415a988755f82dcf3306c7e094d94f2ee26aada0253a3cf.
+- External: 21:23 (a saying in circulation), 20:29 (a way of knowing), 18:20 (teaching in secret).
+- Internal: 4:1–2 (the text's own report, 3:22), 20:30–31 and 21:25 (the book's selection), 7:39, 2:21–22 and 12:16 (glosses).
+
+Only the external class is scored against the hypothesis. An internal correction with no extant holder is recorded as internal, not as "nothing extant".
+
 **Sealed (v0.2):** `DESIGN-CORRECTIONS.sealed.md`, sha256 a213780b729373411bdf82995430e58b2f0be107b1024cf9e4282ef7869a9cd1. The list, each object as worded, the candidate holders named before the check, and what counts as a holder are fixed by hash before any reading.
 
 ## J4. What each move of the dialectic predicts
@@ -371,6 +435,19 @@ The strongest kind of evidence named in *The Unwarranted Arrow* §16.3 is a text
 | Thomas transforms Revelation | internalization: the apocalyptic grammar turned inward (the kingdom within; the hidden; the light within) | Thomas holds Revelation's members with the vision removed; the places are Revelation's letters and close | THOMAS-WORKING T3, T7; #1821 |
 | John corrects Thomas | reversal and marked correction: the hidden made open, the untouched touched, seeing ranked below believing, the sayings made signs and flesh | John's Thomas scenes reverse Thomas sayings; John's marked corrections have Thomas objects; John restores Revelation's apparatus (the Lamb, signs, the great voice, the bridegroom) that Thomas removed | T1 (on hold); J3; Unfolding Map §2A |
 | The Synoptics synthesize | keeping both: sayings and signs, the hidden kingdom and the visible miracle | the Synoptics hold both Thomas members and John members; where Thomas and John differ, the Synoptics hold a composite or one side; the double tradition is Thomas-shaped | Thomas's composite rule (T3.7); the 32, 76, 19 rows (Thomas keeps Revelation's member where Matthew lacks it) |
+
+**Dashboard** (PRAXIS's form, 6 December):
+
+| Move | Operation | Support now | Standing |
+|---|---|---|---|
+| Thomas transforms Revelation | internalization, vision removed | #1821 D1 leans; 34 of 36 sealed pairs | leans |
+| John corrects Thomas | reversal and marked correction | T1 on hold; J3 sealed and typed, not run; J4.1 sealed, not run; the doors found by the instrument (J2.1a) | **the weak joint** |
+| The Synoptics synthesize | keeping both | the 32, 76 and 19 rows (Thomas keeps Revelation's member where Matthew lacks it) | stated, not tested as a synthesis |
+
+**T1's release condition.** T1 waits on a second reader. That reader types the nineteen Thomas–John pairs and the thirty baseline speeches blind, on the same operation types, with the agreement threshold and the separation margin sealed before reading.
+- **Release:** the two readers agree above the sealed threshold, and the reversal rate in the nineteen exceeds the baseline rate by the sealed margin.
+- **Against:** the baseline rate is not separated.
+- **Unresolved:** agreement falls below the threshold. The typing then needs a sharper definition before any rate is read.
 
 **Each prediction is a relation, and a relation is not an order.** The hypothesis gets support when the three predicted operations are found, in their places, at rates above what each book's own structure gives. Whether that order is the only history that realizes them is the next question (*The Unwarranted Arrow* §16.3, joint necessity). The marked corrections are where a restriction of the history class can be argued: a correction that names its object as already said.
 
@@ -405,14 +482,20 @@ John 20 ends on:
 
 LABOR's reading: John stages a problem of reception and turns its resolution into instructions for receiving the book. Thomas is invited to touch and is not said to touch. Belief without sight is then ranked above. The correction would itself be a means of inheritance. The door, found here by the frame instrument (J2.1a), is a member none of the three-way readings had named.
 
-**The test, sealed before reading.** For each member of the complex, which of three histories explains it?
+**The test, sealed before reading** (`DESIGN-J41-AND-TYPING.sealed.md` §B, sha256 9c7aa3b6…). For each member of the complex, which of four histories explains it?
 - John corrects Thomas, with Revelation's apparatus;
 - Thomas internalizes John;
-- both draw on Revelation independently.
+- both draw on Revelation independently;
+- John stages a position rhetorically, with no particular text behind it (PRAXIS).
 
-The decisive loci are those where John represents the formulation it opposes as already available (J3).
+The decisive loci are those where John represents the formulation it opposes as already available (J3). The first history is preferred over the fourth only where the opposed formulation matches a particular extant text beyond what a staged position needs: wording, or two or more members held together. A single generic match goes to the fourth.
 
 ## J5. Owed, in order
+
+0. **APERTURE-01** (LABOR's design; to be sealed before it runs). It tests the architecture of the Gospel itself, independent of Revelation's priority.
+   - **Freeze first:** the configurations of J0.1's table (the identity question; the two disciples; hearing and following; μένω; the follow-me imperative; Simon son of John named and commissioned; the Lamb and the lambs; the witness).
+   - **Read:** compare John 1 and 21 against every other pair of chapters in the Gospel, by relations among participants (role transfers, repeated questions, reversed operations, completed commissions), not by shared vocabulary.
+   - **It holds if:** the 1–21 pair stands highest, or within a sealed top rank, against the null of all chapter pairs.
 
 1. **The full relation map of John** at every grain, from the whole map, read by place, not by count: Revelation, Thomas, the Septuagint, the scrolls, Philo, Josephus, the epistles.
 2. **Q21, second read:** the first read is done (J2.1a). What remains is the blind coding of the 197 corrected relations by operation, with a random set of John's frames against the Synoptics as control.
