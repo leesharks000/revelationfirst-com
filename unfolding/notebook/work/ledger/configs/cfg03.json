@@ -1,0 +1,2391 @@
+{
+ "params": {
+  "W": 3,
+  "DFMAX": 60,
+  "T": 14.0,
+  "NULLS": 20,
+  "N": 7943,
+  "opp_roots": 75,
+  "lnn_pairs": 14737
+ },
+ "total_obs": 1437,
+ "total_exp": 626.9,
+ "by_class": {
+  "SAME only": {
+   "obs": 1377,
+   "exp": 560.2
+  },
+  "with OPP": {
+   "obs": 60,
+   "exp": 66.6
+  }
+ },
+ "by_order": {
+  "kept": {
+   "obs": 623,
+   "exp": 220.2
+  },
+  "reversed": {
+   "obs": 333,
+   "exp": 223.6
+  },
+  "flat": {
+   "obs": 481,
+   "exp": 183.1
+  }
+ },
+ "pairs": [
+  {
+   "pair": "MT – MR",
+   "nx": 1068,
+   "ny": 674,
+   "obs": 237,
+   "exp": 9.25,
+   "ratio": 24.36
+  },
+  {
+   "pair": "EPH – COL",
+   "nx": 155,
+   "ny": 95,
+   "obs": 16,
+   "exp": 0.4,
+   "ratio": 18.33
+  },
+  {
+   "pair": "GA – COL",
+   "nx": 149,
+   "ny": 95,
+   "obs": 10,
+   "exp": 0.2,
+   "ratio": 15.0
+  },
+  {
+   "pair": "MR – LU",
+   "nx": 674,
+   "ny": 1149,
+   "obs": 135,
+   "exp": 9.85,
+   "ratio": 13.09
+  },
+  {
+   "pair": "MT – LU",
+   "nx": 1068,
+   "ny": 1149,
+   "obs": 223,
+   "exp": 18.95,
+   "ratio": 11.49
+  },
+  {
+   "pair": "RO – GA",
+   "nx": 432,
+   "ny": 149,
+   "obs": 9,
+   "exp": 0.5,
+   "ratio": 9.5
+  },
+  {
+   "pair": "2PE – JUDE",
+   "nx": 61,
+   "ny": 25,
+   "obs": 7,
+   "exp": 0.3,
+   "ratio": 9.38
+  },
+  {
+   "pair": "1TI – TIT",
+   "nx": 113,
+   "ny": 46,
+   "obs": 14,
+   "exp": 1.05,
+   "ratio": 9.35
+  },
+  {
+   "pair": "MR – JOH",
+   "nx": 674,
+   "ny": 879,
+   "obs": 35,
+   "exp": 3.95,
+   "ratio": 7.98
+  },
+  {
+   "pair": "1TI – 2TI",
+   "nx": 113,
+   "ny": 83,
+   "obs": 7,
+   "exp": 0.5,
+   "ratio": 7.5
+  },
+  {
+   "pair": "PHP – 1TH",
+   "nx": 104,
+   "ny": 89,
+   "obs": 4,
+   "exp": 0.1,
+   "ratio": 7.5
+  },
+  {
+   "pair": "PHP – PHM",
+   "nx": 104,
+   "ny": 25,
+   "obs": 3,
+   "exp": 0.05,
+   "ratio": 6.36
+  },
+  {
+   "pair": "RO – 1PE",
+   "nx": 432,
+   "ny": 105,
+   "obs": 7,
+   "exp": 0.8,
+   "ratio": 5.77
+  },
+  {
+   "pair": "RO – 2PE",
+   "nx": 432,
+   "ny": 61,
+   "obs": 8,
+   "exp": 1.0,
+   "ratio": 5.67
+  },
+  {
+   "pair": "RO – EPH",
+   "nx": 432,
+   "ny": 155,
+   "obs": 7,
+   "exp": 0.85,
+   "ratio": 5.56
+  },
+  {
+   "pair": "MT – JOH",
+   "nx": 1068,
+   "ny": 879,
+   "obs": 31,
+   "exp": 5.2,
+   "ratio": 5.53
+  },
+  {
+   "pair": "1CO – EPH",
+   "nx": 437,
+   "ny": 155,
+   "obs": 5,
+   "exp": 0.5,
+   "ratio": 5.5
+  },
+  {
+   "pair": "1CO – GA",
+   "nx": 437,
+   "ny": 149,
+   "obs": 5,
+   "exp": 0.55,
+   "ratio": 5.24
+  },
+  {
+   "pair": "RO – COL",
+   "nx": 432,
+   "ny": 95,
+   "obs": 6,
+   "exp": 0.75,
+   "ratio": 5.2
+  },
+  {
+   "pair": "JAS – 1PE",
+   "nx": 108,
+   "ny": 105,
+   "obs": 5,
+   "exp": 0.6,
+   "ratio": 5.0
+  },
+  {
+   "pair": "2TI – TIT",
+   "nx": 83,
+   "ny": 46,
+   "obs": 3,
+   "exp": 0.2,
+   "ratio": 5.0
+  },
+  {
+   "pair": "1TH – 2TH",
+   "nx": 89,
+   "ny": 47,
+   "obs": 2,
+   "exp": 0.0,
+   "ratio": 5.0
+  },
+  {
+   "pair": "2CO – PHM",
+   "nx": 256,
+   "ny": 25,
+   "obs": 2,
+   "exp": 0.0,
+   "ratio": 5.0
+  },
+  {
+   "pair": "COL – PHM",
+   "nx": 95,
+   "ny": 25,
+   "obs": 2,
+   "exp": 0.0,
+   "ratio": 5.0
+  },
+  {
+   "pair": "1CO – 1PE",
+   "nx": 437,
+   "ny": 105,
+   "obs": 5,
+   "exp": 0.6,
+   "ratio": 5.0
+  },
+  {
+   "pair": "RO – PHP",
+   "nx": 432,
+   "ny": 104,
+   "obs": 5,
+   "exp": 0.6,
+   "ratio": 5.0
+  },
+  {
+   "pair": "1TH – 2TI",
+   "nx": 89,
+   "ny": 83,
+   "obs": 2,
+   "exp": 0.05,
+   "ratio": 4.55
+  },
+  {
+   "pair": "RO – 2CO",
+   "nx": 432,
+   "ny": 256,
+   "obs": 7,
+   "exp": 1.15,
+   "ratio": 4.55
+  },
+  {
+   "pair": "1CO – COL",
+   "nx": 437,
+   "ny": 95,
+   "obs": 4,
+   "exp": 0.5,
+   "ratio": 4.5
+  },
+  {
+   "pair": "1CO – 2CO",
+   "nx": 437,
+   "ny": 256,
+   "obs": 5,
+   "exp": 0.75,
+   "ratio": 4.4
+  },
+  {
+   "pair": "COL – 2TI",
+   "nx": 95,
+   "ny": 83,
+   "obs": 3,
+   "exp": 0.3,
+   "ratio": 4.38
+  },
+  {
+   "pair": "2CO – 1TI",
+   "nx": 256,
+   "ny": 113,
+   "obs": 5,
+   "exp": 0.8,
+   "ratio": 4.23
+  },
+  {
+   "pair": "LU – JOH",
+   "nx": 1149,
+   "ny": 879,
+   "obs": 30,
+   "exp": 6.8,
+   "ratio": 4.18
+  },
+  {
+   "pair": "GA – EPH",
+   "nx": 149,
+   "ny": 155,
+   "obs": 2,
+   "exp": 0.1,
+   "ratio": 4.17
+  },
+  {
+   "pair": "PHP – 2TH",
+   "nx": 104,
+   "ny": 47,
+   "obs": 2,
+   "exp": 0.1,
+   "ratio": 4.17
+  },
+  {
+   "pair": "COL – 2TH",
+   "nx": 95,
+   "ny": 47,
+   "obs": 2,
+   "exp": 0.1,
+   "ratio": 4.17
+  },
+  {
+   "pair": "RO – 1TH",
+   "nx": 432,
+   "ny": 89,
+   "obs": 4,
+   "exp": 0.65,
+   "ratio": 3.91
+  },
+  {
+   "pair": "RO – 2TH",
+   "nx": 432,
+   "ny": 47,
+   "obs": 3,
+   "exp": 0.4,
+   "ratio": 3.89
+  },
+  {
+   "pair": "RO – 1CO",
+   "nx": 432,
+   "ny": 437,
+   "obs": 6,
+   "exp": 1.25,
+   "ratio": 3.71
+  },
+  {
+   "pair": "PHP – COL",
+   "nx": 104,
+   "ny": 95,
+   "obs": 2,
+   "exp": 0.2,
+   "ratio": 3.57
+  },
+  {
+   "pair": "COL – 1TH",
+   "nx": 95,
+   "ny": 89,
+   "obs": 2,
+   "exp": 0.25,
+   "ratio": 3.33
+  },
+  {
+   "pair": "1CO – 2TH",
+   "nx": 437,
+   "ny": 47,
+   "obs": 2,
+   "exp": 0.25,
+   "ratio": 3.33
+  },
+  {
+   "pair": "GA – PHP",
+   "nx": 149,
+   "ny": 104,
+   "obs": 2,
+   "exp": 0.25,
+   "ratio": 3.33
+  },
+  {
+   "pair": "RO – 2TI",
+   "nx": 432,
+   "ny": 83,
+   "obs": 4,
+   "exp": 0.9,
+   "ratio": 3.21
+  },
+  {
+   "pair": "2CO – 2TH",
+   "nx": 256,
+   "ny": 47,
+   "obs": 2,
+   "exp": 0.3,
+   "ratio": 3.12
+  },
+  {
+   "pair": "RO – PHM",
+   "nx": 432,
+   "ny": 25,
+   "obs": 1,
+   "exp": 0.0,
+   "ratio": 3.0
+  },
+  {
+   "pair": "2TH – 1JO",
+   "nx": 47,
+   "ny": 105,
+   "obs": 1,
+   "exp": 0.0,
+   "ratio": 3.0
+  },
+  {
+   "pair": "2TH – PHM",
+   "nx": 47,
+   "ny": 25,
+   "obs": 1,
+   "exp": 0.0,
+   "ratio": 3.0
+  },
+  {
+   "pair": "2TI – PHM",
+   "nx": 83,
+   "ny": 25,
+   "obs": 1,
+   "exp": 0.0,
+   "ratio": 3.0
+  },
+  {
+   "pair": "1CO – 2TI",
+   "nx": 437,
+   "ny": 83,
+   "obs": 2,
+   "exp": 0.35,
+   "ratio": 2.94
+  },
+  {
+   "pair": "MR – JUDE",
+   "nx": 674,
+   "ny": 25,
+   "obs": 3,
+   "exp": 0.75,
+   "ratio": 2.8
+  },
+  {
+   "pair": "RO – JUDE",
+   "nx": 432,
+   "ny": 25,
+   "obs": 2,
+   "exp": 0.4,
+   "ratio": 2.78
+  },
+  {
+   "pair": "1TH – PHM",
+   "nx": 89,
+   "ny": 25,
+   "obs": 1,
+   "exp": 0.05,
+   "ratio": 2.73
+  },
+  {
+   "pair": "EPH – PHM",
+   "nx": 155,
+   "ny": 25,
+   "obs": 1,
+   "exp": 0.05,
+   "ratio": 2.73
+  },
+  {
+   "pair": "MR – 1CO",
+   "nx": 674,
+   "ny": 437,
+   "obs": 8,
+   "exp": 2.65,
+   "ratio": 2.7
+  },
+  {
+   "pair": "1CO – 1TI",
+   "nx": 437,
+   "ny": 113,
+   "obs": 3,
+   "exp": 0.8,
+   "ratio": 2.69
+  },
+  {
+   "pair": "2CO – GA",
+   "nx": 256,
+   "ny": 149,
+   "obs": 3,
+   "exp": 0.8,
+   "ratio": 2.69
+  },
+  {
+   "pair": "MT – JUDE",
+   "nx": 1068,
+   "ny": 25,
+   "obs": 3,
+   "exp": 0.85,
+   "ratio": 2.59
+  },
+  {
+   "pair": "2CO – 2PE",
+   "nx": 256,
+   "ny": 61,
+   "obs": 3,
+   "exp": 0.85,
+   "ratio": 2.59
+  },
+  {
+   "pair": "MR – COL",
+   "nx": 674,
+   "ny": 95,
+   "obs": 3,
+   "exp": 0.9,
+   "ratio": 2.5
+  },
+  {
+   "pair": "EPH – 1PE",
+   "nx": 155,
+   "ny": 105,
+   "obs": 1,
+   "exp": 0.1,
+   "ratio": 2.5
+  },
+  {
+   "pair": "MR – JAS",
+   "nx": 674,
+   "ny": 108,
+   "obs": 4,
+   "exp": 1.35,
+   "ratio": 2.43
+  },
+  {
+   "pair": "1TI – 2PE",
+   "nx": 113,
+   "ny": 61,
+   "obs": 2,
+   "exp": 0.55,
+   "ratio": 2.38
+  },
+  {
+   "pair": "GA – HEB",
+   "nx": 149,
+   "ny": 303,
+   "obs": 2,
+   "exp": 0.55,
+   "ratio": 2.38
+  },
+  {
+   "pair": "TIT – JAS",
+   "nx": 46,
+   "ny": 108,
+   "obs": 1,
+   "exp": 0.15,
+   "ratio": 2.31
+  },
+  {
+   "pair": "MT – 1CO",
+   "nx": 1068,
+   "ny": 437,
+   "obs": 12,
+   "exp": 5.1,
+   "ratio": 2.23
+  },
+  {
+   "pair": "MT – 1PE",
+   "nx": 1068,
+   "ny": 105,
+   "obs": 6,
+   "exp": 2.45,
+   "ratio": 2.2
+  },
+  {
+   "pair": "RO – HEB",
+   "nx": 432,
+   "ny": 303,
+   "obs": 8,
+   "exp": 3.45,
+   "ratio": 2.15
+  },
+  {
+   "pair": "EPH – 2PE",
+   "nx": 155,
+   "ny": 61,
+   "obs": 1,
+   "exp": 0.2,
+   "ratio": 2.14
+  },
+  {
+   "pair": "1JO – RE",
+   "nx": 105,
+   "ny": 405,
+   "obs": 1,
+   "exp": 0.2,
+   "ratio": 2.14
+  },
+  {
+   "pair": "COL – 2PE",
+   "nx": 95,
+   "ny": 61,
+   "obs": 1,
+   "exp": 0.2,
+   "ratio": 2.14
+  },
+  {
+   "pair": "GA – TIT",
+   "nx": 149,
+   "ny": 46,
+   "obs": 1,
+   "exp": 0.2,
+   "ratio": 2.14
+  },
+  {
+   "pair": "AC – 1TH",
+   "nx": 1002,
+   "ny": 89,
+   "obs": 4,
+   "exp": 1.65,
+   "ratio": 2.09
+  },
+  {
+   "pair": "2CO – JAS",
+   "nx": 256,
+   "ny": 108,
+   "obs": 2,
+   "exp": 0.7,
+   "ratio": 2.08
+  },
+  {
+   "pair": "JAS – RE",
+   "nx": 108,
+   "ny": 405,
+   "obs": 9,
+   "exp": 4.15,
+   "ratio": 2.04
+  },
+  {
+   "pair": "EPH – JUDE",
+   "nx": 155,
+   "ny": 25,
+   "obs": 1,
+   "exp": 0.25,
+   "ratio": 2.0
+  },
+  {
+   "pair": "PHP – 1PE",
+   "nx": 104,
+   "ny": 105,
+   "obs": 1,
+   "exp": 0.25,
+   "ratio": 2.0
+  },
+  {
+   "pair": "MT – HEB",
+   "nx": 1068,
+   "ny": 303,
+   "obs": 15,
+   "exp": 7.3,
+   "ratio": 1.99
+  },
+  {
+   "pair": "LU – COL",
+   "nx": 1149,
+   "ny": 95,
+   "obs": 3,
+   "exp": 1.3,
+   "ratio": 1.94
+  },
+  {
+   "pair": "AC – 2TH",
+   "nx": 1002,
+   "ny": 47,
+   "obs": 3,
+   "exp": 1.3,
+   "ratio": 1.94
+  },
+  {
+   "pair": "1CO – 2PE",
+   "nx": 437,
+   "ny": 61,
+   "obs": 2,
+   "exp": 0.8,
+   "ratio": 1.92
+  },
+  {
+   "pair": "GA – 1PE",
+   "nx": 149,
+   "ny": 105,
+   "obs": 1,
+   "exp": 0.3,
+   "ratio": 1.88
+  },
+  {
+   "pair": "RO – TIT",
+   "nx": 432,
+   "ny": 46,
+   "obs": 1,
+   "exp": 0.3,
+   "ratio": 1.88
+  },
+  {
+   "pair": "1TI – HEB",
+   "nx": 113,
+   "ny": 303,
+   "obs": 4,
+   "exp": 1.95,
+   "ratio": 1.84
+  },
+  {
+   "pair": "AC – 2TI",
+   "nx": 1002,
+   "ny": 83,
+   "obs": 7,
+   "exp": 3.65,
+   "ratio": 1.81
+  },
+  {
+   "pair": "1PE – 2PE",
+   "nx": 105,
+   "ny": 61,
+   "obs": 1,
+   "exp": 0.35,
+   "ratio": 1.76
+  },
+  {
+   "pair": "MT – 1JO",
+   "nx": 1068,
+   "ny": 105,
+   "obs": 1,
+   "exp": 0.35,
+   "ratio": 1.76
+  },
+  {
+   "pair": "1TI – JUDE",
+   "nx": 113,
+   "ny": 25,
+   "obs": 1,
+   "exp": 0.4,
+   "ratio": 1.67
+  },
+  {
+   "pair": "RO – JAS",
+   "nx": 432,
+   "ny": 108,
+   "obs": 2,
+   "exp": 1.0,
+   "ratio": 1.67
+  },
+  {
+   "pair": "1CO – 1TH",
+   "nx": 437,
+   "ny": 89,
+   "obs": 1,
+   "exp": 0.4,
+   "ratio": 1.67
+  },
+  {
+   "pair": "MT – RO",
+   "nx": 1068,
+   "ny": 432,
+   "obs": 8,
+   "exp": 4.65,
+   "ratio": 1.65
+  },
+  {
+   "pair": "2TI – RE",
+   "nx": 83,
+   "ny": 405,
+   "obs": 5,
+   "exp": 2.85,
+   "ratio": 1.64
+  },
+  {
+   "pair": "1CO – RE",
+   "nx": 437,
+   "ny": 405,
+   "obs": 13,
+   "exp": 7.95,
+   "ratio": 1.6
+  },
+  {
+   "pair": "EPH – RE",
+   "nx": 155,
+   "ny": 405,
+   "obs": 5,
+   "exp": 2.95,
+   "ratio": 1.59
+  },
+  {
+   "pair": "EPH – PHP",
+   "nx": 155,
+   "ny": 104,
+   "obs": 1,
+   "exp": 0.45,
+   "ratio": 1.58
+  },
+  {
+   "pair": "LU – AC",
+   "nx": 1149,
+   "ny": 1002,
+   "obs": 45,
+   "exp": 28.35,
+   "ratio": 1.58
+  },
+  {
+   "pair": "GA – JAS",
+   "nx": 149,
+   "ny": 108,
+   "obs": 1,
+   "exp": 0.45,
+   "ratio": 1.58
+  },
+  {
+   "pair": "MR – 2PE",
+   "nx": 674,
+   "ny": 61,
+   "obs": 2,
+   "exp": 1.1,
+   "ratio": 1.56
+  },
+  {
+   "pair": "2TI – 1PE",
+   "nx": 83,
+   "ny": 105,
+   "obs": 1,
+   "exp": 0.5,
+   "ratio": 1.5
+  },
+  {
+   "pair": "MR – 1PE",
+   "nx": 674,
+   "ny": 105,
+   "obs": 3,
+   "exp": 1.85,
+   "ratio": 1.49
+  },
+  {
+   "pair": "2CO – TIT",
+   "nx": 256,
+   "ny": 46,
+   "obs": 1,
+   "exp": 0.55,
+   "ratio": 1.43
+  },
+  {
+   "pair": "2CO – HEB",
+   "nx": 256,
+   "ny": 303,
+   "obs": 4,
+   "exp": 2.65,
+   "ratio": 1.43
+  },
+  {
+   "pair": "2TI – HEB",
+   "nx": 83,
+   "ny": 303,
+   "obs": 2,
+   "exp": 1.25,
+   "ratio": 1.43
+  },
+  {
+   "pair": "HEB – 1PE",
+   "nx": 303,
+   "ny": 105,
+   "obs": 3,
+   "exp": 1.95,
+   "ratio": 1.43
+  },
+  {
+   "pair": "MR – RO",
+   "nx": 674,
+   "ny": 432,
+   "obs": 4,
+   "exp": 2.75,
+   "ratio": 1.38
+  },
+  {
+   "pair": "PHP – 1TI",
+   "nx": 104,
+   "ny": 113,
+   "obs": 1,
+   "exp": 0.6,
+   "ratio": 1.36
+  },
+  {
+   "pair": "2TI – 2PE",
+   "nx": 83,
+   "ny": 61,
+   "obs": 1,
+   "exp": 0.6,
+   "ratio": 1.36
+  },
+  {
+   "pair": "MT – RE",
+   "nx": 1068,
+   "ny": 405,
+   "obs": 37,
+   "exp": 27.4,
+   "ratio": 1.34
+  },
+  {
+   "pair": "MR – RE",
+   "nx": 674,
+   "ny": 405,
+   "obs": 20,
+   "exp": 15.0,
+   "ratio": 1.32
+  },
+  {
+   "pair": "MT – 2PE",
+   "nx": 1068,
+   "ny": 61,
+   "obs": 4,
+   "exp": 2.9,
+   "ratio": 1.32
+  },
+  {
+   "pair": "AC – HEB",
+   "nx": 1002,
+   "ny": 303,
+   "obs": 20,
+   "exp": 15.25,
+   "ratio": 1.3
+  },
+  {
+   "pair": "2CO – PHP",
+   "nx": 256,
+   "ny": 104,
+   "obs": 1,
+   "exp": 0.65,
+   "ratio": 1.3
+  },
+  {
+   "pair": "LU – RO",
+   "nx": 1149,
+   "ny": 432,
+   "obs": 6,
+   "exp": 4.55,
+   "ratio": 1.29
+  },
+  {
+   "pair": "JOH – AC",
+   "nx": 879,
+   "ny": 1002,
+   "obs": 11,
+   "exp": 8.6,
+   "ratio": 1.26
+  },
+  {
+   "pair": "2CO – 2TI",
+   "nx": 256,
+   "ny": 83,
+   "obs": 1,
+   "exp": 0.7,
+   "ratio": 1.25
+  },
+  {
+   "pair": "LU – 1TI",
+   "nx": 1149,
+   "ny": 113,
+   "obs": 5,
+   "exp": 3.9,
+   "ratio": 1.25
+  },
+  {
+   "pair": "1TI – 1PE",
+   "nx": 113,
+   "ny": 105,
+   "obs": 1,
+   "exp": 0.7,
+   "ratio": 1.25
+  },
+  {
+   "pair": "LU – 1PE",
+   "nx": 1149,
+   "ny": 105,
+   "obs": 4,
+   "exp": 3.1,
+   "ratio": 1.25
+  },
+  {
+   "pair": "2PE – RE",
+   "nx": 61,
+   "ny": 405,
+   "obs": 5,
+   "exp": 3.95,
+   "ratio": 1.24
+  },
+  {
+   "pair": "GA – RE",
+   "nx": 149,
+   "ny": 405,
+   "obs": 3,
+   "exp": 2.35,
+   "ratio": 1.23
+  },
+  {
+   "pair": "JUDE – RE",
+   "nx": 25,
+   "ny": 405,
+   "obs": 2,
+   "exp": 1.55,
+   "ratio": 1.22
+  },
+  {
+   "pair": "AC – COL",
+   "nx": 1002,
+   "ny": 95,
+   "obs": 3,
+   "exp": 2.4,
+   "ratio": 1.21
+  },
+  {
+   "pair": "AC – GA",
+   "nx": 1002,
+   "ny": 149,
+   "obs": 4,
+   "exp": 3.25,
+   "ratio": 1.2
+  },
+  {
+   "pair": "AC – 1CO",
+   "nx": 1002,
+   "ny": 437,
+   "obs": 8,
+   "exp": 6.7,
+   "ratio": 1.18
+  },
+  {
+   "pair": "LU – RE",
+   "nx": 1149,
+   "ny": 405,
+   "obs": 31,
+   "exp": 27.35,
+   "ratio": 1.13
+  },
+  {
+   "pair": "RO – 1TI",
+   "nx": 432,
+   "ny": 113,
+   "obs": 1,
+   "exp": 0.85,
+   "ratio": 1.11
+  },
+  {
+   "pair": "PHP – HEB",
+   "nx": 104,
+   "ny": 303,
+   "obs": 1,
+   "exp": 0.85,
+   "ratio": 1.11
+  },
+  {
+   "pair": "LU – 2PE",
+   "nx": 1149,
+   "ny": 61,
+   "obs": 4,
+   "exp": 3.6,
+   "ratio": 1.1
+  },
+  {
+   "pair": "MR – AC",
+   "nx": 674,
+   "ny": 1002,
+   "obs": 16,
+   "exp": 15.05,
+   "ratio": 1.06
+  },
+  {
+   "pair": "COL – RE",
+   "nx": 95,
+   "ny": 405,
+   "obs": 3,
+   "exp": 2.85,
+   "ratio": 1.04
+  },
+  {
+   "pair": "AC – RO",
+   "nx": 1002,
+   "ny": 432,
+   "obs": 9,
+   "exp": 8.7,
+   "ratio": 1.03
+  },
+  {
+   "pair": "AC – EPH",
+   "nx": 1002,
+   "ny": 155,
+   "obs": 3,
+   "exp": 2.95,
+   "ratio": 1.01
+  },
+  {
+   "pair": "1CO – JAS",
+   "nx": 437,
+   "ny": 108,
+   "obs": 1,
+   "exp": 1.0,
+   "ratio": 1.0
+  },
+  {
+   "pair": "HEB – JUDE",
+   "nx": 303,
+   "ny": 25,
+   "obs": 1,
+   "exp": 1.05,
+   "ratio": 0.97
+  },
+  {
+   "pair": "2CO – EPH",
+   "nx": 256,
+   "ny": 155,
+   "obs": 1,
+   "exp": 1.05,
+   "ratio": 0.97
+  },
+  {
+   "pair": "JOH – 1TI",
+   "nx": 879,
+   "ny": 113,
+   "obs": 1,
+   "exp": 1.05,
+   "ratio": 0.97
+  },
+  {
+   "pair": "LU – 1CO",
+   "nx": 1149,
+   "ny": 437,
+   "obs": 5,
+   "exp": 5.15,
+   "ratio": 0.97
+  },
+  {
+   "pair": "EPH – HEB",
+   "nx": 155,
+   "ny": 303,
+   "obs": 1,
+   "exp": 1.05,
+   "ratio": 0.97
+  },
+  {
+   "pair": "MT – 2CO",
+   "nx": 1068,
+   "ny": 256,
+   "obs": 5,
+   "exp": 5.2,
+   "ratio": 0.96
+  },
+  {
+   "pair": "MT – PHM",
+   "nx": 1068,
+   "ny": 25,
+   "obs": 0,
+   "exp": 0.05,
+   "ratio": 0.91
+  },
+  {
+   "pair": "PHP – JUDE",
+   "nx": 104,
+   "ny": 25,
+   "obs": 0,
+   "exp": 0.05,
+   "ratio": 0.91
+  },
+  {
+   "pair": "PHM – 1PE",
+   "nx": 25,
+   "ny": 105,
+   "obs": 0,
+   "exp": 0.05,
+   "ratio": 0.91
+  },
+  {
+   "pair": "2TH – JUDE",
+   "nx": 47,
+   "ny": 25,
+   "obs": 0,
+   "exp": 0.05,
+   "ratio": 0.91
+  },
+  {
+   "pair": "1PE – 1JO",
+   "nx": 105,
+   "ny": 105,
+   "obs": 0,
+   "exp": 0.05,
+   "ratio": 0.91
+  },
+  {
+   "pair": "COL – TIT",
+   "nx": 95,
+   "ny": 46,
+   "obs": 0,
+   "exp": 0.05,
+   "ratio": 0.91
+  },
+  {
+   "pair": "JAS – 1JO",
+   "nx": 108,
+   "ny": 105,
+   "obs": 0,
+   "exp": 0.05,
+   "ratio": 0.91
+  },
+  {
+   "pair": "RO – 2JO",
+   "nx": 432,
+   "ny": 13,
+   "obs": 0,
+   "exp": 0.05,
+   "ratio": 0.91
+  },
+  {
+   "pair": "LU – 2JO",
+   "nx": 1149,
+   "ny": 13,
+   "obs": 0,
+   "exp": 0.05,
+   "ratio": 0.91
+  },
+  {
+   "pair": "TIT – 1JO",
+   "nx": 46,
+   "ny": 105,
+   "obs": 0,
+   "exp": 0.05,
+   "ratio": 0.91
+  },
+  {
+   "pair": "2TH – 1PE",
+   "nx": 47,
+   "ny": 105,
+   "obs": 0,
+   "exp": 0.05,
+   "ratio": 0.91
+  },
+  {
+   "pair": "1CO – PHM",
+   "nx": 437,
+   "ny": 25,
+   "obs": 0,
+   "exp": 0.05,
+   "ratio": 0.91
+  },
+  {
+   "pair": "2PE – 1JO",
+   "nx": 61,
+   "ny": 105,
+   "obs": 0,
+   "exp": 0.05,
+   "ratio": 0.91
+  },
+  {
+   "pair": "PHM – 2PE",
+   "nx": 25,
+   "ny": 61,
+   "obs": 0,
+   "exp": 0.05,
+   "ratio": 0.91
+  },
+  {
+   "pair": "JOH – PHM",
+   "nx": 879,
+   "ny": 25,
+   "obs": 0,
+   "exp": 0.05,
+   "ratio": 0.91
+  },
+  {
+   "pair": "2JO – RE",
+   "nx": 13,
+   "ny": 405,
+   "obs": 0,
+   "exp": 0.05,
+   "ratio": 0.91
+  },
+  {
+   "pair": "GA – 2PE",
+   "nx": 149,
+   "ny": 61,
+   "obs": 0,
+   "exp": 0.05,
+   "ratio": 0.91
+  },
+  {
+   "pair": "MT – 1TI",
+   "nx": 1068,
+   "ny": 113,
+   "obs": 3,
+   "exp": 3.35,
+   "ratio": 0.91
+  },
+  {
+   "pair": "1TI – 1JO",
+   "nx": 113,
+   "ny": 105,
+   "obs": 0,
+   "exp": 0.05,
+   "ratio": 0.91
+  },
+  {
+   "pair": "1TH – JAS",
+   "nx": 89,
+   "ny": 108,
+   "obs": 0,
+   "exp": 0.05,
+   "ratio": 0.91
+  },
+  {
+   "pair": "MT – AC",
+   "nx": 1068,
+   "ny": 1002,
+   "obs": 22,
+   "exp": 24.6,
+   "ratio": 0.9
+  },
+  {
+   "pair": "JOH – HEB",
+   "nx": 879,
+   "ny": 303,
+   "obs": 3,
+   "exp": 3.45,
+   "ratio": 0.89
+  },
+  {
+   "pair": "2CO – 1PE",
+   "nx": 256,
+   "ny": 105,
+   "obs": 1,
+   "exp": 1.2,
+   "ratio": 0.88
+  },
+  {
+   "pair": "JOH – 1JO",
+   "nx": 879,
+   "ny": 105,
+   "obs": 0,
+   "exp": 0.1,
+   "ratio": 0.83
+  },
+  {
+   "pair": "GA – 2TH",
+   "nx": 149,
+   "ny": 47,
+   "obs": 0,
+   "exp": 0.1,
+   "ratio": 0.83
+  },
+  {
+   "pair": "AC – 3JO",
+   "nx": 1002,
+   "ny": 15,
+   "obs": 0,
+   "exp": 0.1,
+   "ratio": 0.83
+  },
+  {
+   "pair": "MR – PHM",
+   "nx": 674,
+   "ny": 25,
+   "obs": 0,
+   "exp": 0.1,
+   "ratio": 0.83
+  },
+  {
+   "pair": "2CO – 3JO",
+   "nx": 256,
+   "ny": 15,
+   "obs": 0,
+   "exp": 0.1,
+   "ratio": 0.83
+  },
+  {
+   "pair": "2TH – 1TI",
+   "nx": 47,
+   "ny": 113,
+   "obs": 0,
+   "exp": 0.1,
+   "ratio": 0.83
+  },
+  {
+   "pair": "2TH – 2PE",
+   "nx": 47,
+   "ny": 61,
+   "obs": 0,
+   "exp": 0.1,
+   "ratio": 0.83
+  },
+  {
+   "pair": "2TH – 2TI",
+   "nx": 47,
+   "ny": 83,
+   "obs": 0,
+   "exp": 0.1,
+   "ratio": 0.83
+  },
+  {
+   "pair": "1TH – TIT",
+   "nx": 89,
+   "ny": 46,
+   "obs": 0,
+   "exp": 0.1,
+   "ratio": 0.83
+  },
+  {
+   "pair": "1TH – JUDE",
+   "nx": 89,
+   "ny": 25,
+   "obs": 0,
+   "exp": 0.1,
+   "ratio": 0.83
+  },
+  {
+   "pair": "1PE – RE",
+   "nx": 105,
+   "ny": 405,
+   "obs": 3,
+   "exp": 3.7,
+   "ratio": 0.83
+  },
+  {
+   "pair": "GA – 1JO",
+   "nx": 149,
+   "ny": 105,
+   "obs": 0,
+   "exp": 0.1,
+   "ratio": 0.83
+  },
+  {
+   "pair": "EPH – 2TH",
+   "nx": 155,
+   "ny": 47,
+   "obs": 0,
+   "exp": 0.1,
+   "ratio": 0.83
+  },
+  {
+   "pair": "HEB – 3JO",
+   "nx": 303,
+   "ny": 15,
+   "obs": 0,
+   "exp": 0.1,
+   "ratio": 0.83
+  },
+  {
+   "pair": "1CO – 1JO",
+   "nx": 437,
+   "ny": 105,
+   "obs": 0,
+   "exp": 0.1,
+   "ratio": 0.83
+  },
+  {
+   "pair": "MR – 1TI",
+   "nx": 674,
+   "ny": 113,
+   "obs": 1,
+   "exp": 1.35,
+   "ratio": 0.81
+  },
+  {
+   "pair": "MT – GA",
+   "nx": 1068,
+   "ny": 149,
+   "obs": 1,
+   "exp": 1.35,
+   "ratio": 0.81
+  },
+  {
+   "pair": "LU – JUDE",
+   "nx": 1149,
+   "ny": 25,
+   "obs": 1,
+   "exp": 1.4,
+   "ratio": 0.79
+  },
+  {
+   "pair": "LU – 2TI",
+   "nx": 1149,
+   "ny": 83,
+   "obs": 2,
+   "exp": 2.75,
+   "ratio": 0.77
+  },
+  {
+   "pair": "TIT – JUDE",
+   "nx": 46,
+   "ny": 25,
+   "obs": 0,
+   "exp": 0.15,
+   "ratio": 0.77
+  },
+  {
+   "pair": "GA – 1TI",
+   "nx": 149,
+   "ny": 113,
+   "obs": 0,
+   "exp": 0.15,
+   "ratio": 0.77
+  },
+  {
+   "pair": "RO – 1JO",
+   "nx": 432,
+   "ny": 105,
+   "obs": 0,
+   "exp": 0.15,
+   "ratio": 0.77
+  },
+  {
+   "pair": "JAS – JUDE",
+   "nx": 108,
+   "ny": 25,
+   "obs": 0,
+   "exp": 0.15,
+   "ratio": 0.77
+  },
+  {
+   "pair": "AC – PHM",
+   "nx": 1002,
+   "ny": 25,
+   "obs": 0,
+   "exp": 0.15,
+   "ratio": 0.77
+  },
+  {
+   "pair": "HEB – 1JO",
+   "nx": 303,
+   "ny": 105,
+   "obs": 0,
+   "exp": 0.15,
+   "ratio": 0.77
+  },
+  {
+   "pair": "LU – PHM",
+   "nx": 1149,
+   "ny": 25,
+   "obs": 0,
+   "exp": 0.15,
+   "ratio": 0.77
+  },
+  {
+   "pair": "EPH – 1TH",
+   "nx": 155,
+   "ny": 89,
+   "obs": 0,
+   "exp": 0.15,
+   "ratio": 0.77
+  },
+  {
+   "pair": "JOH – RO",
+   "nx": 879,
+   "ny": 432,
+   "obs": 1,
+   "exp": 1.45,
+   "ratio": 0.77
+  },
+  {
+   "pair": "LU – 3JO",
+   "nx": 1149,
+   "ny": 15,
+   "obs": 0,
+   "exp": 0.15,
+   "ratio": 0.77
+  },
+  {
+   "pair": "GA – 1TH",
+   "nx": 149,
+   "ny": 89,
+   "obs": 0,
+   "exp": 0.15,
+   "ratio": 0.77
+  },
+  {
+   "pair": "1TH – 1TI",
+   "nx": 89,
+   "ny": 113,
+   "obs": 0,
+   "exp": 0.15,
+   "ratio": 0.77
+  },
+  {
+   "pair": "JOH – RE",
+   "nx": 879,
+   "ny": 405,
+   "obs": 6,
+   "exp": 7.95,
+   "ratio": 0.77
+  },
+  {
+   "pair": "AC – 1PE",
+   "nx": 1002,
+   "ny": 105,
+   "obs": 3,
+   "exp": 4.35,
+   "ratio": 0.72
+  },
+  {
+   "pair": "PHM – HEB",
+   "nx": 25,
+   "ny": 303,
+   "obs": 0,
+   "exp": 0.2,
+   "ratio": 0.71
+  },
+  {
+   "pair": "PHP – TIT",
+   "nx": 104,
+   "ny": 46,
+   "obs": 0,
+   "exp": 0.2,
+   "ratio": 0.71
+  },
+  {
+   "pair": "2CO – JUDE",
+   "nx": 256,
+   "ny": 25,
+   "obs": 0,
+   "exp": 0.2,
+   "ratio": 0.71
+  },
+  {
+   "pair": "COL – JUDE",
+   "nx": 95,
+   "ny": 25,
+   "obs": 0,
+   "exp": 0.2,
+   "ratio": 0.71
+  },
+  {
+   "pair": "LU – 1JO",
+   "nx": 1149,
+   "ny": 105,
+   "obs": 0,
+   "exp": 0.2,
+   "ratio": 0.71
+  },
+  {
+   "pair": "2TH – JAS",
+   "nx": 47,
+   "ny": 108,
+   "obs": 0,
+   "exp": 0.2,
+   "ratio": 0.71
+  },
+  {
+   "pair": "3JO – RE",
+   "nx": 15,
+   "ny": 405,
+   "obs": 0,
+   "exp": 0.2,
+   "ratio": 0.71
+  },
+  {
+   "pair": "GA – JUDE",
+   "nx": 149,
+   "ny": 25,
+   "obs": 0,
+   "exp": 0.2,
+   "ratio": 0.71
+  },
+  {
+   "pair": "1TH – 2PE",
+   "nx": 89,
+   "ny": 61,
+   "obs": 0,
+   "exp": 0.2,
+   "ratio": 0.71
+  },
+  {
+   "pair": "2CO – 1JO",
+   "nx": 256,
+   "ny": 105,
+   "obs": 0,
+   "exp": 0.2,
+   "ratio": 0.71
+  },
+  {
+   "pair": "HEB – JAS",
+   "nx": 303,
+   "ny": 108,
+   "obs": 1,
+   "exp": 1.65,
+   "ratio": 0.7
+  },
+  {
+   "pair": "LU – JAS",
+   "nx": 1149,
+   "ny": 108,
+   "obs": 2,
+   "exp": 3.1,
+   "ratio": 0.69
+  },
+  {
+   "pair": "PHP – JAS",
+   "nx": 104,
+   "ny": 108,
+   "obs": 0,
+   "exp": 0.25,
+   "ratio": 0.67
+  },
+  {
+   "pair": "MR – 1JO",
+   "nx": 674,
+   "ny": 105,
+   "obs": 0,
+   "exp": 0.25,
+   "ratio": 0.67
+  },
+  {
+   "pair": "PHP – 2TI",
+   "nx": 104,
+   "ny": 83,
+   "obs": 0,
+   "exp": 0.25,
+   "ratio": 0.67
+  },
+  {
+   "pair": "EPH – TIT",
+   "nx": 155,
+   "ny": 46,
+   "obs": 0,
+   "exp": 0.25,
+   "ratio": 0.67
+  },
+  {
+   "pair": "PHP – 2PE",
+   "nx": 104,
+   "ny": 61,
+   "obs": 0,
+   "exp": 0.25,
+   "ratio": 0.67
+  },
+  {
+   "pair": "GA – 2TI",
+   "nx": 149,
+   "ny": 83,
+   "obs": 0,
+   "exp": 0.25,
+   "ratio": 0.67
+  },
+  {
+   "pair": "1CO – JUDE",
+   "nx": 437,
+   "ny": 25,
+   "obs": 0,
+   "exp": 0.25,
+   "ratio": 0.67
+  },
+  {
+   "pair": "HEB – RE",
+   "nx": 303,
+   "ny": 405,
+   "obs": 8,
+   "exp": 12.7,
+   "ratio": 0.64
+  },
+  {
+   "pair": "2CO – RE",
+   "nx": 256,
+   "ny": 405,
+   "obs": 5,
+   "exp": 8.25,
+   "ratio": 0.63
+  },
+  {
+   "pair": "JOH – 1TH",
+   "nx": 879,
+   "ny": 89,
+   "obs": 0,
+   "exp": 0.3,
+   "ratio": 0.62
+  },
+  {
+   "pair": "1TH – 1PE",
+   "nx": 89,
+   "ny": 105,
+   "obs": 0,
+   "exp": 0.3,
+   "ratio": 0.62
+  },
+  {
+   "pair": "1CO – TIT",
+   "nx": 437,
+   "ny": 46,
+   "obs": 0,
+   "exp": 0.3,
+   "ratio": 0.62
+  },
+  {
+   "pair": "1PE – JUDE",
+   "nx": 105,
+   "ny": 25,
+   "obs": 0,
+   "exp": 0.3,
+   "ratio": 0.62
+  },
+  {
+   "pair": "COL – 1PE",
+   "nx": 95,
+   "ny": 105,
+   "obs": 0,
+   "exp": 0.35,
+   "ratio": 0.59
+  },
+  {
+   "pair": "PHM – RE",
+   "nx": 25,
+   "ny": 405,
+   "obs": 0,
+   "exp": 0.35,
+   "ratio": 0.59
+  },
+  {
+   "pair": "AC – 1TI",
+   "nx": 1002,
+   "ny": 113,
+   "obs": 3,
+   "exp": 5.45,
+   "ratio": 0.59
+  },
+  {
+   "pair": "JOH – TIT",
+   "nx": 879,
+   "ny": 46,
+   "obs": 0,
+   "exp": 0.35,
+   "ratio": 0.59
+  },
+  {
+   "pair": "LU – PHP",
+   "nx": 1149,
+   "ny": 104,
+   "obs": 1,
+   "exp": 2.05,
+   "ratio": 0.59
+  },
+  {
+   "pair": "LU – EPH",
+   "nx": 1149,
+   "ny": 155,
+   "obs": 1,
+   "exp": 2.1,
+   "ratio": 0.58
+  },
+  {
+   "pair": "MR – HEB",
+   "nx": 674,
+   "ny": 303,
+   "obs": 3,
+   "exp": 5.5,
+   "ratio": 0.58
+  },
+  {
+   "pair": "MT – COL",
+   "nx": 1068,
+   "ny": 95,
+   "obs": 1,
+   "exp": 2.1,
+   "ratio": 0.58
+  },
+  {
+   "pair": "1CO – HEB",
+   "nx": 437,
+   "ny": 303,
+   "obs": 1,
+   "exp": 2.15,
+   "ratio": 0.57
+  },
+  {
+   "pair": "AC – JAS",
+   "nx": 1002,
+   "ny": 108,
+   "obs": 2,
+   "exp": 3.9,
+   "ratio": 0.57
+  },
+  {
+   "pair": "EPH – 1TI",
+   "nx": 155,
+   "ny": 113,
+   "obs": 0,
+   "exp": 0.4,
+   "ratio": 0.56
+  },
+  {
+   "pair": "TIT – 1PE",
+   "nx": 46,
+   "ny": 105,
+   "obs": 0,
+   "exp": 0.4,
+   "ratio": 0.56
+  },
+  {
+   "pair": "AC – 1JO",
+   "nx": 1002,
+   "ny": 105,
+   "obs": 0,
+   "exp": 0.4,
+   "ratio": 0.56
+  },
+  {
+   "pair": "2CO – 1TH",
+   "nx": 256,
+   "ny": 89,
+   "obs": 0,
+   "exp": 0.4,
+   "ratio": 0.56
+  },
+  {
+   "pair": "1TH – RE",
+   "nx": 89,
+   "ny": 405,
+   "obs": 1,
+   "exp": 2.3,
+   "ratio": 0.54
+  },
+  {
+   "pair": "COL – JAS",
+   "nx": 95,
+   "ny": 108,
+   "obs": 0,
+   "exp": 0.45,
+   "ratio": 0.53
+  },
+  {
+   "pair": "JOH – JUDE",
+   "nx": 879,
+   "ny": 25,
+   "obs": 0,
+   "exp": 0.45,
+   "ratio": 0.53
+  },
+  {
+   "pair": "COL – 1TI",
+   "nx": 95,
+   "ny": 113,
+   "obs": 0,
+   "exp": 0.45,
+   "ratio": 0.53
+  },
+  {
+   "pair": "EPH – 2TI",
+   "nx": 155,
+   "ny": 83,
+   "obs": 0,
+   "exp": 0.45,
+   "ratio": 0.53
+  },
+  {
+   "pair": "2CO – COL",
+   "nx": 256,
+   "ny": 95,
+   "obs": 0,
+   "exp": 0.45,
+   "ratio": 0.53
+  },
+  {
+   "pair": "1TI – JAS",
+   "nx": 113,
+   "ny": 108,
+   "obs": 0,
+   "exp": 0.45,
+   "ratio": 0.53
+  },
+  {
+   "pair": "LU – HEB",
+   "nx": 1149,
+   "ny": 303,
+   "obs": 5,
+   "exp": 10.05,
+   "ratio": 0.52
+  },
+  {
+   "pair": "EPH – JAS",
+   "nx": 155,
+   "ny": 108,
+   "obs": 0,
+   "exp": 0.5,
+   "ratio": 0.5
+  },
+  {
+   "pair": "MT – EPH",
+   "nx": 1068,
+   "ny": 155,
+   "obs": 1,
+   "exp": 2.55,
+   "ratio": 0.49
+  },
+  {
+   "pair": "TIT – 2PE",
+   "nx": 46,
+   "ny": 61,
+   "obs": 0,
+   "exp": 0.55,
+   "ratio": 0.48
+  },
+  {
+   "pair": "MT – PHP",
+   "nx": 1068,
+   "ny": 104,
+   "obs": 1,
+   "exp": 2.65,
+   "ratio": 0.48
+  },
+  {
+   "pair": "MR – 2TH",
+   "nx": 674,
+   "ny": 47,
+   "obs": 0,
+   "exp": 0.55,
+   "ratio": 0.48
+  },
+  {
+   "pair": "2TI – JAS",
+   "nx": 83,
+   "ny": 108,
+   "obs": 0,
+   "exp": 0.55,
+   "ratio": 0.48
+  },
+  {
+   "pair": "JOH – PHP",
+   "nx": 879,
+   "ny": 104,
+   "obs": 0,
+   "exp": 0.6,
+   "ratio": 0.45
+  },
+  {
+   "pair": "JOH – COL",
+   "nx": 879,
+   "ny": 95,
+   "obs": 0,
+   "exp": 0.6,
+   "ratio": 0.45
+  },
+  {
+   "pair": "1CO – PHP",
+   "nx": 437,
+   "ny": 104,
+   "obs": 0,
+   "exp": 0.6,
+   "ratio": 0.45
+  },
+  {
+   "pair": "2TH – HEB",
+   "nx": 47,
+   "ny": 303,
+   "obs": 0,
+   "exp": 0.6,
+   "ratio": 0.45
+  },
+  {
+   "pair": "AC – 2CO",
+   "nx": 1002,
+   "ny": 256,
+   "obs": 3,
+   "exp": 7.55,
+   "ratio": 0.43
+  },
+  {
+   "pair": "JOH – 2TH",
+   "nx": 879,
+   "ny": 47,
+   "obs": 0,
+   "exp": 0.65,
+   "ratio": 0.43
+  },
+  {
+   "pair": "MR – 1TH",
+   "nx": 674,
+   "ny": 89,
+   "obs": 0,
+   "exp": 0.7,
+   "ratio": 0.42
+  },
+  {
+   "pair": "JOH – GA",
+   "nx": 879,
+   "ny": 149,
+   "obs": 0,
+   "exp": 0.7,
+   "ratio": 0.42
+  },
+  {
+   "pair": "JOH – EPH",
+   "nx": 879,
+   "ny": 155,
+   "obs": 0,
+   "exp": 0.7,
+   "ratio": 0.42
+  },
+  {
+   "pair": "MT – JAS",
+   "nx": 1068,
+   "ny": 108,
+   "obs": 1,
+   "exp": 3.1,
+   "ratio": 0.42
+  },
+  {
+   "pair": "MT – TIT",
+   "nx": 1068,
+   "ny": 46,
+   "obs": 0,
+   "exp": 0.7,
+   "ratio": 0.42
+  },
+  {
+   "pair": "JOH – 2TI",
+   "nx": 879,
+   "ny": 83,
+   "obs": 0,
+   "exp": 0.75,
+   "ratio": 0.4
+  },
+  {
+   "pair": "1TH – HEB",
+   "nx": 89,
+   "ny": 303,
+   "obs": 0,
+   "exp": 0.75,
+   "ratio": 0.4
+  },
+  {
+   "pair": "JAS – 2PE",
+   "nx": 108,
+   "ny": 61,
+   "obs": 0,
+   "exp": 0.75,
+   "ratio": 0.4
+  },
+  {
+   "pair": "LU – TIT",
+   "nx": 1149,
+   "ny": 46,
+   "obs": 0,
+   "exp": 0.75,
+   "ratio": 0.4
+  },
+  {
+   "pair": "JOH – 2PE",
+   "nx": 879,
+   "ny": 61,
+   "obs": 0,
+   "exp": 0.8,
+   "ratio": 0.38
+  },
+  {
+   "pair": "AC – PHP",
+   "nx": 1002,
+   "ny": 104,
+   "obs": 1,
+   "exp": 3.45,
+   "ratio": 0.38
+  },
+  {
+   "pair": "MR – TIT",
+   "nx": 674,
+   "ny": 46,
+   "obs": 0,
+   "exp": 0.85,
+   "ratio": 0.37
+  },
+  {
+   "pair": "MR – EPH",
+   "nx": 674,
+   "ny": 155,
+   "obs": 0,
+   "exp": 0.85,
+   "ratio": 0.37
+  },
+  {
+   "pair": "MR – GA",
+   "nx": 674,
+   "ny": 149,
+   "obs": 0,
+   "exp": 0.9,
+   "ratio": 0.36
+  },
+  {
+   "pair": "JOH – JAS",
+   "nx": 879,
+   "ny": 108,
+   "obs": 0,
+   "exp": 0.95,
+   "ratio": 0.34
+  },
+  {
+   "pair": "AC – RE",
+   "nx": 1002,
+   "ny": 405,
+   "obs": 12,
+   "exp": 37.8,
+   "ratio": 0.33
+  },
+  {
+   "pair": "COL – HEB",
+   "nx": 95,
+   "ny": 303,
+   "obs": 0,
+   "exp": 1.05,
+   "ratio": 0.32
+  },
+  {
+   "pair": "JOH – 1PE",
+   "nx": 879,
+   "ny": 105,
+   "obs": 0,
+   "exp": 1.15,
+   "ratio": 0.3
+  },
+  {
+   "pair": "MR – PHP",
+   "nx": 674,
+   "ny": 104,
+   "obs": 0,
+   "exp": 1.15,
+   "ratio": 0.3
+  },
+  {
+   "pair": "TIT – HEB",
+   "nx": 46,
+   "ny": 303,
+   "obs": 0,
+   "exp": 1.15,
+   "ratio": 0.3
+  },
+  {
+   "pair": "TIT – RE",
+   "nx": 46,
+   "ny": 405,
+   "obs": 0,
+   "exp": 1.15,
+   "ratio": 0.3
+  },
+  {
+   "pair": "MR – 2TI",
+   "nx": 674,
+   "ny": 83,
+   "obs": 0,
+   "exp": 1.15,
+   "ratio": 0.3
+  },
+  {
+   "pair": "MT – 2TH",
+   "nx": 1068,
+   "ny": 47,
+   "obs": 0,
+   "exp": 1.25,
+   "ratio": 0.29
+  },
+  {
+   "pair": "MT – 1TH",
+   "nx": 1068,
+   "ny": 89,
+   "obs": 0,
+   "exp": 1.2,
+   "ratio": 0.29
+  },
+  {
+   "pair": "JOH – 2CO",
+   "nx": 879,
+   "ny": 256,
+   "obs": 0,
+   "exp": 1.25,
+   "ratio": 0.29
+  },
+  {
+   "pair": "2TH – RE",
+   "nx": 47,
+   "ny": 405,
+   "obs": 0,
+   "exp": 1.3,
+   "ratio": 0.28
+  },
+  {
+   "pair": "LU – 1TH",
+   "nx": 1149,
+   "ny": 89,
+   "obs": 0,
+   "exp": 1.45,
+   "ratio": 0.26
+  },
+  {
+   "pair": "LU – 2TH",
+   "nx": 1149,
+   "ny": 47,
+   "obs": 0,
+   "exp": 1.45,
+   "ratio": 0.26
+  },
+  {
+   "pair": "JOH – 1CO",
+   "nx": 879,
+   "ny": 437,
+   "obs": 0,
+   "exp": 1.4,
+   "ratio": 0.26
+  },
+  {
+   "pair": "LU – 2CO",
+   "nx": 1149,
+   "ny": 256,
+   "obs": 1,
+   "exp": 6.0,
+   "ratio": 0.23
+  },
+  {
+   "pair": "HEB – 2PE",
+   "nx": 303,
+   "ny": 61,
+   "obs": 0,
+   "exp": 2.15,
+   "ratio": 0.19
+  },
+  {
+   "pair": "MT – 2TI",
+   "nx": 1068,
+   "ny": 83,
+   "obs": 0,
+   "exp": 2.35,
+   "ratio": 0.18
+  },
+  {
+   "pair": "RO – RE",
+   "nx": 432,
+   "ny": 405,
+   "obs": 1,
+   "exp": 8.6,
+   "ratio": 0.16
+  },
+  {
+   "pair": "LU – GA",
+   "nx": 1149,
+   "ny": 149,
+   "obs": 0,
+   "exp": 2.6,
+   "ratio": 0.16
+  },
+  {
+   "pair": "MR – 2CO",
+   "nx": 674,
+   "ny": 256,
+   "obs": 0,
+   "exp": 2.6,
+   "ratio": 0.16
+  },
+  {
+   "pair": "AC – JUDE",
+   "nx": 1002,
+   "ny": 25,
+   "obs": 0,
+   "exp": 2.7,
+   "ratio": 0.16
+  },
+  {
+   "pair": "AC – TIT",
+   "nx": 1002,
+   "ny": 46,
+   "obs": 0,
+   "exp": 2.8,
+   "ratio": 0.15
+  },
+  {
+   "pair": "PHP – RE",
+   "nx": 104,
+   "ny": 405,
+   "obs": 0,
+   "exp": 3.15,
+   "ratio": 0.14
+  },
+  {
+   "pair": "AC – 2PE",
+   "nx": 1002,
+   "ny": 61,
+   "obs": 0,
+   "exp": 4.05,
+   "ratio": 0.11
+  },
+  {
+   "pair": "1TI – RE",
+   "nx": 113,
+   "ny": 405,
+   "obs": 0,
+   "exp": 5.45,
+   "ratio": 0.08
+  }
+ ]
+}

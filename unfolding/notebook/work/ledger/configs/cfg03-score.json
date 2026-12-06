@@ -1,0 +1,114 @@
+{
+ "table": {
+  "ALL|": {
+   "located": 612,
+   "rec": 26
+  },
+  "KEEP|ge3": {
+   "located": 36,
+   "rec": 1
+  },
+  "KEEP|lt3": {
+   "located": 21
+  },
+  "NONE|ge3": {
+   "located": 52,
+   "rec": 5
+  },
+  "NONE|lt3": {
+   "located": 263,
+   "rec": 6
+  },
+  "RESTRUCTURE|ge3": {
+   "located": 145,
+   "rec": 9,
+   "opp": 2
+  },
+  "RESTRUCTURE|lt3": {
+   "located": 33
+  },
+  "TURN|ge3": {
+   "located": 52,
+   "rec": 4
+  },
+  "TURN|lt3": {
+   "located": 10,
+   "rec": 1
+  },
+  "bucket|failed": {
+   "located": 3
+  },
+  "bucket|generated": {
+   "located": 178,
+   "rec": 6
+  },
+  "bucket|read": {
+   "located": 323,
+   "rec": 10
+  },
+  "bucket|tested": {
+   "located": 108,
+   "rec": 10
+  }
+ },
+ "unlocated": {
+  "not two texts": 83,
+  "no locus": 78,
+  "text not in instrument: Scrolls:1QSa": 7,
+  "text not in instrument: Scrolls:1QS": 17,
+  "text not in instrument: Scrolls:CD": 15,
+  "text not in instrument: Scrolls:11Q19": 11,
+  "text not in instrument: Scrolls:4Q521": 2,
+  "text not in instrument: Scrolls:1QM": 12,
+  "text not in instrument: Scrolls:4Q171": 1,
+  "text not in instrument: Scrolls:4Q525": 1,
+  "text not in instrument: Scrolls:1QHa": 10,
+  "text not in instrument: Scrolls:4Q174": 3,
+  "text not in instrument: Scrolls:4Q175": 3,
+  "text not in instrument: Scrolls:4Q339": 1,
+  "text not in instrument: Scrolls:4Q558": 1,
+  "text not in instrument: Scrolls:1QpHab": 3,
+  "text not in instrument: Scrolls:11Q13": 1,
+  "text not in instrument: Scrolls:4Q169": 3,
+  "text not in instrument: Scrolls:4Q385": 1,
+  "text not in instrument: Scrolls:4Q514": 1,
+  "text not in instrument: Thomas": 225,
+  "text not in instrument: Catholic letters": 25,
+  "text not in instrument: Testaments (OCR)": 6,
+  "text not in instrument: Scrolls:4Q223_224": 1,
+  "text not in instrument: Sibyllines (OCR)": 2,
+  "text not in instrument: Scrolls:4Q265": 1,
+  "text not in instrument: Scrolls:4Q504": 1,
+  "text not in instrument: Scrolls:1Q14": 1,
+  "text not in instrument: Scrolls:4Q164": 1,
+  "text not in instrument: Scrolls:5Q15": 2,
+  "text not in instrument: Scrolls:4Q554": 1,
+  "text not in instrument: Scrolls:4Q405": 2,
+  "text not in instrument: Scrolls:4Q403": 1
+ },
+ "TURN": {
+  "located": 62,
+  "rec": 5,
+  "recall": 0.081,
+  "opp_share": 0.0
+ },
+ "KEEP": {
+  "located": 57,
+  "rec": 1,
+  "recall": 0.018,
+  "opp_share": 0.0
+ },
+ "RESTRUCTURE": {
+  "located": 178,
+  "rec": 9,
+  "opp": 2,
+  "recall": 0.051,
+  "opp_share": 0.222
+ },
+ "NONE": {
+  "located": 315,
+  "rec": 11,
+  "recall": 0.035,
+  "opp_share": 0.0
+ }
+}

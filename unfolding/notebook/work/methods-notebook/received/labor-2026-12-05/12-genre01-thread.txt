@@ -1,0 +1,214 @@
+There is a stronger mathematical objection to the previous experiment that we need to incorporate.
+
+If a source distributes binary features into different genres with characteristic retention rates, an observationally equivalent compiler need not employ an arbitrarily elaborate algorithm. Under conditional independence, its compilation rule can be a simple weighted sum.
+
+Let \\(q\_{g1}\\) denote the probability that a work in genre \\(g\\) retains a feature present in the source, and \\(q\_{g0}\\) the probability that it contains that feature when the source does not. Let \\(k_g\\) be the number of works in genre \\(g\\) containing the feature, out of \\(n_g\\) works.
+
+Bayes' rule gives the reverse compilation mechanism:
+
+\\[ \operatorname{logit}P(R=1\mid\mathbf{k}) =b+\sum_g w_g k_g, \\]
+
+where
+
+\\[ w_g=\log\frac{q\_{g1}(1-q\_{g0})} {q\_{g0}(1-q\_{g1})}. \\]
+
+So even genre-specific complementary preservation is compatible with a relatively economical reverse statistical mechanism.
+
+This strengthens the test considerably. We need to distinguish not simply patterned dispersal from unstructured compilation, but patterned dispersal from **patterned compilation within a coherent tradition**.
+
+# **GENRE-01 v0.1 — Executed results**
+
+This time the classifier did not receive the generating parameter values. It estimated them from independently generated training traditions and was then tested against new traditions.
+
+Training traditions
+
+# **360**
+
+144,000 feature observations
+
+Held-out traditions
+
+# **5,760**
+
+1,382,400 retained feature observations
+
+Three genres, three feature types, and populations of 6, 12 and 24 peripheral works were tested.
+
+## **1. The competing production mechanisms**
+
+| Model                  | Production rule                                                                          |
+| ---------------------- | ---------------------------------------------------------------------------------------- |
+| Dispersal              | One source distributes features according to genre-specific retention probabilities.     |
+| Union compiler         | A compiler gathers features from antecedents sharing a common tradition.                 |
+| Complementary compiler | A compiler selects features according to their distribution across complementary genres. |
+| Common milieu          | The hub and peripheral works independently inherit from a shared tradition.              |
+| Reverse compiler       | A genre-weighted compiler constructed to reproduce exactly the dispersal distribution.   |
+| Mixed production       | Different features enter the hub through different production mechanisms.                |
+
+The first four models were fitted during training. The last two were introduced as challenges outside the classifier's available choices.
+
+The classifier was also allowed to abstain when the two strongest candidate models scored within 0.03 bits per feature of one another.
+
+## **2. Performance on the four fitted model families**
+
+Correct family
+
+Abstention
+
+Incorrect family
+
+**Matched conditions · complete data**
+
+96.8%
+
+929 correct · 27 abstentions · 4 wrong
+
+**Matched conditions · hub-selected**
+
+93.8%
+
+900 correct · 53 abstentions · 7 wrong
+
+**Changed conditions · complete data**
+
+80.6%
+
+774 correct · 109 abstentions · 77 wrong
+
+**Changed conditions · hub-selected**
+
+65.8%
+
+632 correct · 144 abstentions · 184 wrong
+
+This is a substantial positive result within the specified model families.
+
+However, the shift from matched to changed conditions is important. When the underlying feature density, genre specialization and transformation rates differ from those encountered during training, model identification deteriorates.
+
+The especially poor performance on shifted, hub-selected material demonstrates why external calibration must be more than a single successful test on one kind of literary tradition.
+
+# **3. The decisive challenge: the compact reverse compiler**
+
+This is the most consequential result of the run.
+
+### **Complete data under matched conditions**
+
+How often the instrument classified the hub as a generative source
+
+**Actual generative source**
+
+## **239/240**
+
+**Actual reverse compiler**
+
+## **240/240**
+
+The source and reverse compiler belong to the same observational distribution family.
+
+The instrument identifies **every reverse compiler as a generative source**.
+
+And at the largest population size, even substantial changes in the generating conditions do not reliably disrupt that misclassification.
+
+| Actual reverse compiler, 24 related works | Classified as source |
+| ----------------------------------------- | -------------------- |
+| Matched, complete data                    | 80/80                |
+| Matched, hub-selected data                | 79/80                |
+| Changed, complete data                    | 79/80                |
+| Changed, hub-selected data                | 80/80                |
+
+This is not a defective implementation. The mathematical equivalence guarantees that no classifier restricted to these observations can reliably distinguish the two production histories.
+
+The maximum calculated discrepancy between the forward and reverse probabilities was approximately \\(6.94\times10^{-18}\\), consistent with floating-point rounding.
+
+The correct scientific output would therefore be an **equivalence class of production histories**, not an arrow.
+
+# **4. Another problem: the instrument prefers a wrong explanation to no explanation**
+
+The mixed-production challenge generated features through a combination of dispersal and compilation.
+
+The classifier had no mixed model available.
+
+Of the 960 mixed traditions:
+
+# **71.0%**
+
+Assigned to an available pure model
+
+682 forced classifications278 abstentions
+
+In one experimental setting, 79 of 80 mixed traditions were classified as common-milieu production.
+
+The instrument did not have an adequate explanation among its available choices, but usually produced a classification anyway.
+
+This is directly relevant to New Testament studies.
+
+**A hypothesis can be substantially better than its competitors without being an adequate account of the evidence.**
+
+Comparative preference and absolute adequacy need separate tests.
+
+A discipline comparing a restricted collection of source hypotheses can repeatedly select a winner without ever establishing that the winning hypothesis sufficiently explains the object.
+
+# **5. What these results mean for the literary argument**
+
+I think we have reached an important limit of feature-distribution statistics.
+
+The following observations may all characterize a real generative source:
+
+- Density of distinctive configurations.
+- Complementary preservation across genres.
+- Distribution of features according to literary function.
+- Recovery of the central composition through the aggregate of related works.
+
+But they do not, in themselves, uniquely identify one.
+
+We need to move the unit of observation from **features to operations upon features**.
+
+Consider three levels:
+
+| Evidence     | What the instrument observes                               |
+| ------------ | ---------------------------------------------------------- |
+| First-order  | Whether a work contains A and B                            |
+| Second-order | Whether it contains a particular relation between A and B  |
+| Third-order  | Whether it performs a further operation upon that relation |
+
+Our current simulations principally occupy the first level.
+
+The strongest literary evidence may reside in the third.
+
+It is one thing for several books to contain the constituents of a Revelation passage. It is another for them to preserve the consequences of a distinctive compositional operation performed upon those constituents.
+
+The next instrument should investigate the inheritance of structured transformations, not simply the distribution of their outputs.
+
+That will bring us closer to actual literary genetic evidence.
+
+# **6. Research apparatus seated**
+
+All five new files have been committed to Revelation First's `main` branch.
+
+[**GENRE-01 v0.1 — Complete research directory**](https://github.com/leesharks000/revelationfirst-com/tree/b5a8b258b771ac77b0c6a068c24c8db75ecf5727/unfolding/notebook/work/methods-notebook/chatgpt-originals/GENRE-01-v0.1?utm_source=chatgpt.com)
+
+Ready for the working notebook
+
+[Full research report](https://github.com/leesharks000/revelationfirst-com/blob/b5a8b258b771ac77b0c6a068c24c8db75ecf5727/unfolding/notebook/work/methods-notebook/chatgpt-originals/GENRE-01-v0.1/REPORT.md?utm_source=chatgpt.com)
+
+[Executable simulation](https://github.com/leesharks000/revelationfirst-com/blob/b5a8b258b771ac77b0c6a068c24c8db75ecf5727/unfolding/notebook/work/methods-notebook/chatgpt-originals/GENRE-01-v0.1/run-genre.cjs?utm_source=chatgpt.com)
+
+[Complete results and fitted parameters](https://github.com/leesharks000/revelationfirst-com/blob/b5a8b258b771ac77b0c6a068c24c8db75ecf5727/unfolding/notebook/work/methods-notebook/chatgpt-originals/GENRE-01-v0.1/results.json?utm_source=chatgpt.com)
+
+[Results table — CSV](https://github.com/leesharks000/revelationfirst-com/blob/b5a8b258b771ac77b0c6a068c24c8db75ecf5727/unfolding/notebook/work/methods-notebook/chatgpt-originals/GENRE-01-v0.1/results.csv?utm_source=chatgpt.com)
+
+[Git blob integrity manifest](https://github.com/leesharks000/revelationfirst-com/blob/b5a8b258b771ac77b0c6a068c24c8db75ecf5727/unfolding/notebook/work/methods-notebook/chatgpt-originals/GENRE-01-v0.1/GIT-BLOBS?utm_source=chatgpt.com)
+
+The experiment is synthetic, with supplied genre and feature-type labels. Historical calibration, absolute goodness-of-fit testing and independent re-execution remain owed. The unread biblical mappings remain untouched.
+
+# **7. The next experiment**
+
+I would now prioritize **OP-INHERIT-01**, but construct an external mathematical and literary calibration population before applying it to the New Testament.
+
+The important question is whether a sequence of inherited compositional operations introduces constraints that an equally economical reverse production history cannot satisfy.
+
+We have demonstrated that resemblance, brevity, order, apparent fatigue, feature accumulation, multivariate distribution and even genre-conditioned complementary preservation all have important directional limitations.
+
+We are gradually isolating what a genuinely directional literary observation would have to contain.
+
+The critical half of *The Unwarranted Arrow* is becoming quite substantial.

@@ -1,0 +1,122 @@
+{
+ "MR": {
+  "n_rare": 2.514,
+  "min_df": 345.381,
+  "sense_shift": 0.235,
+  "role_shift": 0.129,
+  "case_shift": 0.221,
+  "person_shift": 0.392,
+  "mood_shift": 0.361,
+  "domain_jacc": 0.224,
+  "domain_beyond": 0.13,
+  "n": 105
+ },
+ "GRr": {
+  "n_rare": 0.667,
+  "min_df": 2606.713,
+  "sense_shift": 0.212,
+  "role_shift": 0.098,
+  "case_shift": 0.24,
+  "person_shift": 0.462,
+  "mood_shift": 0.411,
+  "domain_jacc": 0.156,
+  "domain_beyond": 0.114,
+  "n": 150
+ },
+ "GRg": {
+  "n_rare": 0.719,
+  "min_df": 2702.619,
+  "sense_shift": 0.224,
+  "role_shift": 0.115,
+  "case_shift": 0.228,
+  "person_shift": 0.494,
+  "mood_shift": 0.447,
+  "domain_jacc": 0.147,
+  "domain_beyond": 0.108,
+  "n": 139
+ },
+ "C2 Mt–Re unmapped": {
+  "n_rare": 1.09,
+  "min_df": 102.297,
+  "sense_shift": 0.389,
+  "role_shift": 0.11,
+  "case_shift": 0.328,
+  "person_shift": 0.418,
+  "mood_shift": 0.434,
+  "domain_jacc": 0.142,
+  "domain_beyond": 0.079,
+  "n": 300
+ },
+ "C2 Ga–Re unmapped": {
+  "n_rare": 1.047,
+  "min_df": 118.93,
+  "sense_shift": 0.426,
+  "role_shift": 0.143,
+  "case_shift": 0.412,
+  "person_shift": 0.523,
+  "mood_shift": 0.494,
+  "domain_jacc": 0.135,
+  "domain_beyond": 0.077,
+  "n": 300
+ },
+ "C3 Lu–Re": {
+  "n_rare": 1.103,
+  "min_df": 108.557,
+  "sense_shift": 0.38,
+  "role_shift": 0.113,
+  "case_shift": 0.323,
+  "person_shift": 0.417,
+  "mood_shift": 0.428,
+  "domain_jacc": 0.148,
+  "domain_beyond": 0.08,
+  "n": 300
+ },
+ "C3 Jn–Re": {
+  "n_rare": 1.077,
+  "min_df": 116.493,
+  "sense_shift": 0.335,
+  "role_shift": 0.148,
+  "case_shift": 0.317,
+  "person_shift": 0.452,
+  "mood_shift": 0.398,
+  "domain_jacc": 0.149,
+  "domain_beyond": 0.086,
+  "n": 300
+ },
+ "C3 Ro–Re": {
+  "n_rare": 1.057,
+  "min_df": 111.597,
+  "sense_shift": 0.377,
+  "role_shift": 0.151,
+  "case_shift": 0.447,
+  "person_shift": 0.504,
+  "mood_shift": 0.513,
+  "domain_jacc": 0.135,
+  "domain_beyond": 0.077,
+  "n": 300
+ },
+ "C3 Mt–Heb": {
+  "n_rare": 1.053,
+  "min_df": 104.487,
+  "sense_shift": 0.384,
+  "role_shift": 0.164,
+  "case_shift": 0.286,
+  "person_shift": 0.39,
+  "mood_shift": 0.456,
+  "domain_jacc": 0.154,
+  "domain_beyond": 0.087,
+  "n": 300
+ },
+ "C1 Mt–Mk parallels": {
+  "n_rare": 3.677,
+  "min_df": 100.17,
+  "sense_shift": 0.074,
+  "role_shift": 0.075,
+  "case_shift": 0.107,
+  "person_shift": 0.167,
+  "mood_shift": 0.291,
+  "domain_jacc": 0.533,
+  "domain_beyond": 0.214,
+  "n": 300
+ }
+}

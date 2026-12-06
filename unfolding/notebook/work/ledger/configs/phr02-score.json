@@ -1,0 +1,207 @@
+{
+ "table": {
+  "ALL|": {
+   "located": 612,
+   "rec": 35
+  },
+  "KEEP|ge3": {
+   "located": 36,
+   "rec": 5
+  },
+  "KEEP|lt3": {
+   "located": 21
+  },
+  "NONE|ge3": {
+   "located": 52,
+   "rec": 5
+  },
+  "NONE|lt3": {
+   "located": 263,
+   "rec": 22
+  },
+  "RESTRUCTURE|ge3": {
+   "located": 145,
+   "rec": 3
+  },
+  "RESTRUCTURE|lt3": {
+   "located": 33
+  },
+  "TURN|ge3": {
+   "located": 52
+  },
+  "TURN|lt3": {
+   "located": 10
+  },
+  "bucket|failed": {
+   "located": 3
+  },
+  "bucket|generated": {
+   "located": 178,
+   "rec": 3
+  },
+  "bucket|read": {
+   "located": 323,
+   "rec": 27
+  },
+  "bucket|tested": {
+   "located": 108,
+   "rec": 5
+  }
+ },
+ "unlocated": {
+  "not two texts": 83,
+  "no locus": 78,
+  "text not in instrument: Scrolls:1QSa": 7,
+  "text not in instrument: Scrolls:1QS": 17,
+  "text not in instrument: Scrolls:CD": 15,
+  "text not in instrument: Scrolls:11Q19": 11,
+  "text not in instrument: Scrolls:4Q521": 2,
+  "text not in instrument: Scrolls:1QM": 12,
+  "text not in instrument: Scrolls:4Q171": 1,
+  "text not in instrument: Scrolls:4Q525": 1,
+  "text not in instrument: Scrolls:1QHa": 10,
+  "text not in instrument: Scrolls:4Q174": 3,
+  "text not in instrument: Scrolls:4Q175": 3,
+  "text not in instrument: Scrolls:4Q339": 1,
+  "text not in instrument: Scrolls:4Q558": 1,
+  "text not in instrument: Scrolls:1QpHab": 3,
+  "text not in instrument: Scrolls:11Q13": 1,
+  "text not in instrument: Scrolls:4Q169": 3,
+  "text not in instrument: Scrolls:4Q385": 1,
+  "text not in instrument: Scrolls:4Q514": 1,
+  "text not in instrument: Thomas": 225,
+  "text not in instrument: Catholic letters": 25,
+  "text not in instrument: Testaments (OCR)": 6,
+  "text not in instrument: Scrolls:4Q223_224": 1,
+  "text not in instrument: Sibyllines (OCR)": 2,
+  "text not in instrument: Scrolls:4Q265": 1,
+  "text not in instrument: Scrolls:4Q504": 1,
+  "text not in instrument: Scrolls:1Q14": 1,
+  "text not in instrument: Scrolls:4Q164": 1,
+  "text not in instrument: Scrolls:5Q15": 2,
+  "text not in instrument: Scrolls:4Q554": 1,
+  "text not in instrument: Scrolls:4Q405": 2,
+  "text not in instrument: Scrolls:4Q403": 1
+ },
+ "TURN": {
+  "located": 62,
+  "recall": 0.0,
+  "opp_share": null
+ },
+ "KEEP": {
+  "located": 57,
+  "rec": 5,
+  "recall": 0.088,
+  "opp_share": 0.0
+ },
+ "RESTRUCTURE": {
+  "located": 178,
+  "rec": 3,
+  "recall": 0.017,
+  "opp_share": 0.0
+ },
+ "NONE": {
+  "located": 315,
+  "rec": 27,
+  "recall": 0.086,
+  "opp_share": 0.0
+ },
+ "Q1": {
+  "strict": {
+   "obs": 196,
+   "exp": 13.2
+  },
+  "plain": {
+   "obs": 2562,
+   "exp": 23.3
+  },
+  "phr01_opp": {
+   "obs": 225,
+   "exp": 11.5
+  }
+ },
+ "Q2": {
+  "TURN": null,
+  "KEEP": 0.0
+ },
+ "Q3": {
+  "KEEP": 0.088,
+  "RESTRUCTURE": 0.017
+ },
+ "Q4": {
+  "tested": {
+   "located": 108,
+   "rec": 5,
+   "recall": 0.046
+  },
+  "read": {
+   "located": 323,
+   "rec": 27,
+   "recall": 0.084
+  },
+  "failed": {
+   "located": 3,
+   "recall": 0.0
+  },
+  "generated": {
+   "located": 178,
+   "rec": 3,
+   "recall": 0.017
+  }
+ },
+ "Q5": [
+  [
+   "Δανιήλ_(translatio_Graeca)",
+   13,
+   0.0,
+   11
+  ],
+  [
+   "Ἰεζεκιήλ",
+   8,
+   0.0,
+   14
+  ],
+  [
+   "Ἔξοδος",
+   6,
+   0.0,
+   11
+  ],
+  [
+   "Παραλειπομένων_Αʹ",
+   6,
+   0.0,
+   11
+  ],
+  [
+   "Ψαλμοί",
+   6,
+   0.0,
+   7
+  ],
+  [
+   "Δανιήλ_(Theodotionis_versio)",
+   6,
+   0.0,
+   7
+  ],
+  [
+   "Ἠσαΐας",
+   6,
+   0.17,
+   6
+  ],
+  [
+   "Ἀριθμοί",
+   5,
+   0.0,
+   16
+  ]
+ ],
+ "Q6": {
+  "mic": [],
+  "zech": []
+ },
+ "matthew12": 6
+}

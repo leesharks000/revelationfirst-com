@@ -1,0 +1,1887 @@
+{
+ "T": {
+  "T-C coptic loans": {
+   "units": 116,
+   "units_with_rare": 35,
+   "rare_tokens": 45,
+   "pairs": [
+    {
+     "X": "LXX:Τωβίτ",
+     "obs": 1,
+     "exp": 0.01,
+     "excess": 0.99,
+     "x_units": 1
+    },
+    {
+     "X": "NT:LU",
+     "obs": 1,
+     "exp": 0.075,
+     "excess": 0.925,
+     "x_units": 2
+    },
+    {
+     "X": "NT:MT",
+     "obs": 1,
+     "exp": 0.11,
+     "excess": 0.89,
+     "x_units": 1
+    },
+    {
+     "X": "NT:MR",
+     "obs": 1,
+     "exp": 0.145,
+     "excess": 0.855,
+     "x_units": 2
+    },
+    {
+     "X": "PHILO:Quis_rerum_divinarum_heres_sit",
+     "obs": 0,
+     "exp": 0.01,
+     "excess": -0.01,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Βασιλειῶν_Γʹ",
+     "obs": 0,
+     "exp": 0.01,
+     "excess": -0.01,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Ἀριθμοί",
+     "obs": 0,
+     "exp": 0.01,
+     "excess": -0.01,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Παραλειπομένων_Βʹ",
+     "obs": 0,
+     "exp": 0.01,
+     "excess": -0.01,
+     "x_units": 0
+    },
+    {
+     "X": "JOS:Vita",
+     "obs": 0,
+     "exp": 0.01,
+     "excess": -0.01,
+     "x_units": 0
+    },
+    {
+     "X": "NT:HEB",
+     "obs": 0,
+     "exp": 0.01,
+     "excess": -0.01,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Ἔξοδος",
+     "obs": 0,
+     "exp": 0.01,
+     "excess": -0.01,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:Quod_omnis_probus_liber_sit",
+     "obs": 0,
+     "exp": 0.01,
+     "excess": -0.01,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:De_migratione_Abrahami",
+     "obs": 0,
+     "exp": 0.015,
+     "excess": -0.015,
+     "x_units": 0
+    },
+    {
+     "X": "NT:RO",
+     "obs": 0,
+     "exp": 0.015,
+     "excess": -0.015,
+     "x_units": 0
+    },
+    {
+     "X": "JOS:CA",
+     "obs": 0,
+     "exp": 0.015,
+     "excess": -0.015,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Ὡσηέ",
+     "obs": 0,
+     "exp": 0.015,
+     "excess": -0.015,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:De_opificio_mundi",
+     "obs": 0,
+     "exp": 0.015,
+     "excess": -0.015,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Μακκαβαίων_Αʹ",
+     "obs": 0,
+     "exp": 0.015,
+     "excess": -0.015,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Ἰεζεκιήλ",
+     "obs": 0,
+     "exp": 0.015,
+     "excess": -0.015,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:Legatio_Ad_Gaium",
+     "obs": 0,
+     "exp": 0.015,
+     "excess": -0.015,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Παροιμίαι",
+     "obs": 0,
+     "exp": 0.015,
+     "excess": -0.015,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Ἆσμα",
+     "obs": 0,
+     "exp": 0.02,
+     "excess": -0.02,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Ἰουδίθ",
+     "obs": 0,
+     "exp": 0.02,
+     "excess": -0.02,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:De_congressu_eruditionis_gratia",
+     "obs": 0,
+     "exp": 0.02,
+     "excess": -0.02,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Ζαχαρίας",
+     "obs": 0,
+     "exp": 0.02,
+     "excess": -0.02,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:De_vita_Mosis_lib_i_ii_",
+     "obs": 0,
+     "exp": 0.025,
+     "excess": -0.025,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:De_Abrahamo",
+     "obs": 0,
+     "exp": 0.03,
+     "excess": -0.03,
+     "x_units": 0
+    },
+    {
+     "X": "NT:EPH",
+     "obs": 0,
+     "exp": 0.03,
+     "excess": -0.03,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:De_vita_contemplativa",
+     "obs": 0,
+     "exp": 0.035,
+     "excess": -0.035,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Ἰωνᾶς",
+     "obs": 0,
+     "exp": 0.035,
+     "excess": -0.035,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Ἐσθήρ",
+     "obs": 0,
+     "exp": 0.035,
+     "excess": -0.035,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Δανιήλ_(translatio_Graeca)",
+     "obs": 0,
+     "exp": 0.04,
+     "excess": -0.04,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:De_virtutibus",
+     "obs": 0,
+     "exp": 0.045,
+     "excess": -0.045,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Δανιήλ_(Theodotionis_versio)",
+     "obs": 0,
+     "exp": 0.045,
+     "excess": -0.045,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:De_somniis_lib_i_ii_",
+     "obs": 0,
+     "exp": 0.045,
+     "excess": -0.045,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Ἱερεμίας",
+     "obs": 0,
+     "exp": 0.05,
+     "excess": -0.05,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:De_specialibus_legibus_lib_i_iv_",
+     "obs": 0,
+     "exp": 0.05,
+     "excess": -0.05,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Βασιλειῶν_Δʹ",
+     "obs": 0,
+     "exp": 0.065,
+     "excess": -0.065,
+     "x_units": 0
+    },
+    {
+     "X": "NT:1CO",
+     "obs": 0,
+     "exp": 0.065,
+     "excess": -0.065,
+     "x_units": 0
+    },
+    {
+     "X": "JOS:BJ",
+     "obs": 0,
+     "exp": 0.065,
+     "excess": -0.065,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Ἰώβ",
+     "obs": 0,
+     "exp": 0.07,
+     "excess": -0.07,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Ἠσαΐας",
+     "obs": 0,
+     "exp": 0.105,
+     "excess": -0.105,
+     "x_units": 0
+    },
+    {
+     "X": "JOS:AJ",
+     "obs": 0,
+     "exp": 0.125,
+     "excess": -0.125,
+     "x_units": 0
+    },
+    {
+     "X": "NT:RE",
+     "obs": 0,
+     "exp": 0.22,
+     "excess": -0.22,
+     "x_units": 0
+    }
+   ]
+  },
+  "T-G papyri preserved": {
+   "units": 139,
+   "units_with_rare": 87,
+   "rare_tokens": 132,
+   "pairs": [
+    {
+     "X": "LXX:Βασιλειῶν_Γʹ",
+     "obs": 3,
+     "exp": 0.11,
+     "excess": 2.89,
+     "x_units": 3
+    },
+    {
+     "X": "LXX:Γένεσις",
+     "obs": 3,
+     "exp": 0.185,
+     "excess": 2.815,
+     "x_units": 3
+    },
+    {
+     "X": "JOS:BJ",
+     "obs": 2,
+     "exp": 0.175,
+     "excess": 1.825,
+     "x_units": 1
+    },
+    {
+     "X": "LXX:Σοφία_Σαλομῶντος",
+     "obs": 2,
+     "exp": 0.19,
+     "excess": 1.81,
+     "x_units": 1
+    },
+    {
+     "X": "PHILO:De_praemiis_et_poenis_et_De_exsecratio",
+     "obs": 2,
+     "exp": 0.23,
+     "excess": 1.77,
+     "x_units": 1
+    },
+    {
+     "X": "LXX:Μαλαχίας",
+     "obs": 1,
+     "exp": 0.03,
+     "excess": 0.97,
+     "x_units": 1
+    },
+    {
+     "X": "LXX:Ψαλμοὶ_Σαλομῶντος",
+     "obs": 1,
+     "exp": 0.03,
+     "excess": 0.97,
+     "x_units": 1
+    },
+    {
+     "X": "PHILO:De_agricultura",
+     "obs": 1,
+     "exp": 0.03,
+     "excess": 0.97,
+     "x_units": 1
+    },
+    {
+     "X": "LXX:Σοφονίας",
+     "obs": 1,
+     "exp": 0.03,
+     "excess": 0.97,
+     "x_units": 1
+    },
+    {
+     "X": "LXX:Ὡσηέ",
+     "obs": 1,
+     "exp": 0.03,
+     "excess": 0.97,
+     "x_units": 1
+    },
+    {
+     "X": "PHILO:De_ebrietate",
+     "obs": 1,
+     "exp": 0.12,
+     "excess": 0.88,
+     "x_units": 1
+    },
+    {
+     "X": "LXX:Δανιήλ_(translatio_Graeca)",
+     "obs": 1,
+     "exp": 0.125,
+     "excess": 0.875,
+     "x_units": 1
+    },
+    {
+     "X": "LXX:Λευϊτικόν",
+     "obs": 1,
+     "exp": 0.16,
+     "excess": 0.84,
+     "x_units": 1
+    },
+    {
+     "X": "LXX:Παραλειπομένων_Βʹ",
+     "obs": 1,
+     "exp": 0.16,
+     "excess": 0.84,
+     "x_units": 1
+    },
+    {
+     "X": "PHILO:De_specialibus_legibus_lib_i_iv_",
+     "obs": 1,
+     "exp": 0.33,
+     "excess": 0.67,
+     "x_units": 1
+    },
+    {
+     "X": "LXX:Ἰεζεκιήλ",
+     "obs": 1,
+     "exp": 0.48,
+     "excess": 0.52,
+     "x_units": 3
+    },
+    {
+     "X": "LXX:Ψαλμοί",
+     "obs": 1,
+     "exp": 0.495,
+     "excess": 0.505,
+     "x_units": 1
+    },
+    {
+     "X": "JOS:AJ",
+     "obs": 1,
+     "exp": 0.52,
+     "excess": 0.48,
+     "x_units": 1
+    },
+    {
+     "X": "PHILO:Quod_deus_sit_immutabilis",
+     "obs": 0,
+     "exp": 0.03,
+     "excess": -0.03,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Βασιλειῶν_Αʹ",
+     "obs": 0,
+     "exp": 0.03,
+     "excess": -0.03,
+     "x_units": 0
+    },
+    {
+     "X": "NT:AC",
+     "obs": 0,
+     "exp": 0.03,
+     "excess": -0.03,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Ἐκκλησιαστικός",
+     "obs": 0,
+     "exp": 0.03,
+     "excess": -0.03,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Δευτερονόμιον",
+     "obs": 0,
+     "exp": 0.035,
+     "excess": -0.035,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Βασιλειῶν_Δʹ",
+     "obs": 0,
+     "exp": 0.04,
+     "excess": -0.04,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:Quis_rerum_divinarum_heres_sit",
+     "obs": 0,
+     "exp": 0.04,
+     "excess": -0.04,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:De_migratione_Abrahami",
+     "obs": 0,
+     "exp": 0.045,
+     "excess": -0.045,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:De_decalogo",
+     "obs": 0,
+     "exp": 0.045,
+     "excess": -0.045,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:De_confusione_linguarum",
+     "obs": 0,
+     "exp": 0.045,
+     "excess": -0.045,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Τωβίτ",
+     "obs": 0,
+     "exp": 0.045,
+     "excess": -0.045,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:De_vita_contemplativa",
+     "obs": 0,
+     "exp": 0.05,
+     "excess": -0.05,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:De_Cherubim",
+     "obs": 0,
+     "exp": 0.05,
+     "excess": -0.05,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:Legum_allegoriarum_libri_i_iii",
+     "obs": 0,
+     "exp": 0.05,
+     "excess": -0.05,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:Quod_deterius_potiori_insidiari_soleat",
+     "obs": 0,
+     "exp": 0.055,
+     "excess": -0.055,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:De_gigantibus",
+     "obs": 0,
+     "exp": 0.055,
+     "excess": -0.055,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Βασιλειῶν_Βʹ",
+     "obs": 0,
+     "exp": 0.055,
+     "excess": -0.055,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:Quod_omnis_probus_liber_sit",
+     "obs": 0,
+     "exp": 0.06,
+     "excess": -0.06,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Παροιμίαι",
+     "obs": 0,
+     "exp": 0.065,
+     "excess": -0.065,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:De_mutatione_nominum",
+     "obs": 0,
+     "exp": 0.065,
+     "excess": -0.065,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Ἔσδρας_Αʹ",
+     "obs": 0,
+     "exp": 0.07,
+     "excess": -0.07,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:Legatio_Ad_Gaium",
+     "obs": 0,
+     "exp": 0.07,
+     "excess": -0.07,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:De_Abrahamo",
+     "obs": 0,
+     "exp": 0.07,
+     "excess": -0.07,
+     "x_units": 0
+    },
+    {
+     "X": "NT:RE",
+     "obs": 0,
+     "exp": 0.07,
+     "excess": -0.07,
+     "x_units": 0
+    },
+    {
+     "X": "NT:JAS",
+     "obs": 0,
+     "exp": 0.07,
+     "excess": -0.07,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Ἰωήλ",
+     "obs": 0,
+     "exp": 0.08,
+     "excess": -0.08,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Ἀμώς",
+     "obs": 0,
+     "exp": 0.09,
+     "excess": -0.09,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Μακκαβαίων_Δ΄",
+     "obs": 0,
+     "exp": 0.09,
+     "excess": -0.09,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:De_somniis_lib_i_ii_",
+     "obs": 0,
+     "exp": 0.095,
+     "excess": -0.095,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Ἀριθμοί",
+     "obs": 0,
+     "exp": 0.1,
+     "excess": -0.1,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Μακκαβαίων_Βʹ",
+     "obs": 0,
+     "exp": 0.1,
+     "excess": -0.1,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:De_fuga_et_inventione",
+     "obs": 0,
+     "exp": 0.105,
+     "excess": -0.105,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Ἔσδρας_Βʹ",
+     "obs": 0,
+     "exp": 0.12,
+     "excess": -0.12,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Κριταί_(Cod._Alexandrinus)",
+     "obs": 0,
+     "exp": 0.13,
+     "excess": -0.13,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Ἔξοδος",
+     "obs": 0,
+     "exp": 0.14,
+     "excess": -0.14,
+     "x_units": 0
+    },
+    {
+     "X": "NT:MT",
+     "obs": 0,
+     "exp": 0.14,
+     "excess": -0.14,
+     "x_units": 0
+    },
+    {
+     "X": "NT:JOH",
+     "obs": 0,
+     "exp": 0.17,
+     "excess": -0.17,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:De_vita_Mosis_lib_i_ii_",
+     "obs": 0,
+     "exp": 0.2,
+     "excess": -0.2,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Ἰώβ",
+     "obs": 0,
+     "exp": 0.205,
+     "excess": -0.205,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Δανιήλ_(Theodotionis_versio)",
+     "obs": 0,
+     "exp": 0.215,
+     "excess": -0.215,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Παραλειπομένων_Αʹ",
+     "obs": 0,
+     "exp": 0.225,
+     "excess": -0.225,
+     "x_units": 0
+    },
+    {
+     "X": "NT:LU",
+     "obs": 0,
+     "exp": 0.24,
+     "excess": -0.24,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:De_opificio_mundi",
+     "obs": 0,
+     "exp": 0.305,
+     "excess": -0.305,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Ἱερεμίας",
+     "obs": 0,
+     "exp": 0.975,
+     "excess": -0.975,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Ἠσαΐας",
+     "obs": 0,
+     "exp": 1.34,
+     "excess": -1.34,
+     "x_units": 0
+    }
+   ]
+  },
+  "T-G papyri edited (not evidence)": {
+   "units": 139,
+   "units_with_rare": 113,
+   "rare_tokens": 217,
+   "pairs": [
+    {
+     "X": "PHILO:De_specialibus_legibus_lib_i_iv_",
+     "obs": 4,
+     "exp": 1.46,
+     "excess": 2.54,
+     "x_units": 2
+    },
+    {
+     "X": "LXX:Ἠσαΐας",
+     "obs": 4,
+     "exp": 2.1,
+     "excess": 1.9,
+     "x_units": 2
+    },
+    {
+     "X": "PHILO:De_praemiis_et_poenis_et_De_exsecratio",
+     "obs": 2,
+     "exp": 0.17,
+     "excess": 1.83,
+     "x_units": 1
+    },
+    {
+     "X": "LXX:Ἔσδρας_Βʹ",
+     "obs": 2,
+     "exp": 0.25,
+     "excess": 1.75,
+     "x_units": 1
+    },
+    {
+     "X": "LXX:Σοφία_Σαλομῶντος",
+     "obs": 2,
+     "exp": 0.325,
+     "excess": 1.675,
+     "x_units": 1
+    },
+    {
+     "X": "NT:LU",
+     "obs": 2,
+     "exp": 0.65,
+     "excess": 1.35,
+     "x_units": 1
+    },
+    {
+     "X": "NT:MT",
+     "obs": 2,
+     "exp": 0.705,
+     "excess": 1.295,
+     "x_units": 1
+    },
+    {
+     "X": "LXX:Μαλαχίας",
+     "obs": 1,
+     "exp": 0.035,
+     "excess": 0.965,
+     "x_units": 1
+    },
+    {
+     "X": "PHILO:De_congressu_eruditionis_gratia",
+     "obs": 1,
+     "exp": 0.055,
+     "excess": 0.945,
+     "x_units": 1
+    },
+    {
+     "X": "LXX:Ψαλμοὶ_Σαλομῶντος",
+     "obs": 1,
+     "exp": 0.065,
+     "excess": 0.935,
+     "x_units": 1
+    },
+    {
+     "X": "LXX:Σοφονίας",
+     "obs": 1,
+     "exp": 0.065,
+     "excess": 0.935,
+     "x_units": 1
+    },
+    {
+     "X": "LXX:Ὡσηέ",
+     "obs": 1,
+     "exp": 0.065,
+     "excess": 0.935,
+     "x_units": 1
+    },
+    {
+     "X": "PHILO:De_agricultura",
+     "obs": 1,
+     "exp": 0.125,
+     "excess": 0.875,
+     "x_units": 1
+    },
+    {
+     "X": "LXX:Γένεσις",
+     "obs": 1,
+     "exp": 0.17,
+     "excess": 0.83,
+     "x_units": 2
+    },
+    {
+     "X": "PHILO:De_ebrietate",
+     "obs": 1,
+     "exp": 0.17,
+     "excess": 0.83,
+     "x_units": 1
+    },
+    {
+     "X": "LXX:Δανιήλ_(translatio_Graeca)",
+     "obs": 1,
+     "exp": 0.175,
+     "excess": 0.825,
+     "x_units": 1
+    },
+    {
+     "X": "LXX:Βασιλειῶν_Γʹ",
+     "obs": 1,
+     "exp": 0.215,
+     "excess": 0.785,
+     "x_units": 1
+    },
+    {
+     "X": "LXX:Ἔξοδος",
+     "obs": 1,
+     "exp": 0.375,
+     "excess": 0.625,
+     "x_units": 1
+    },
+    {
+     "X": "LXX:Ἰεζεκιήλ",
+     "obs": 1,
+     "exp": 0.655,
+     "excess": 0.345,
+     "x_units": 3
+    },
+    {
+     "X": "LXX:Ψαλμοί",
+     "obs": 1,
+     "exp": 0.925,
+     "excess": 0.075,
+     "x_units": 1
+    },
+    {
+     "X": "NT:COL",
+     "obs": 0,
+     "exp": 0.01,
+     "excess": -0.01,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Μακκαβαίων_Αʹ",
+     "obs": 0,
+     "exp": 0.01,
+     "excess": -0.01,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:De_virtutibus",
+     "obs": 0,
+     "exp": 0.02,
+     "excess": -0.02,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Κριταί_(Cod._Alexandrinus)",
+     "obs": 0,
+     "exp": 0.035,
+     "excess": -0.035,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:De_sacrificiis_Abelis_et_Caini",
+     "obs": 0,
+     "exp": 0.04,
+     "excess": -0.04,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Δευτερονόμιον",
+     "obs": 0,
+     "exp": 0.045,
+     "excess": -0.045,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Ἰουδίθ",
+     "obs": 0,
+     "exp": 0.05,
+     "excess": -0.05,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Δανιήλ_(Theodotionis_versio)",
+     "obs": 0,
+     "exp": 0.05,
+     "excess": -0.05,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Ἐσθήρ",
+     "obs": 0,
+     "exp": 0.05,
+     "excess": -0.05,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Ζαχαρίας",
+     "obs": 0,
+     "exp": 0.06,
+     "excess": -0.06,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Παραλειπομένων_Βʹ",
+     "obs": 0,
+     "exp": 0.065,
+     "excess": -0.065,
+     "x_units": 0
+    },
+    {
+     "X": "NT:2CO",
+     "obs": 0,
+     "exp": 0.065,
+     "excess": -0.065,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Βασιλειῶν_Βʹ",
+     "obs": 0,
+     "exp": 0.065,
+     "excess": -0.065,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:De_migratione_Abrahami",
+     "obs": 0,
+     "exp": 0.07,
+     "excess": -0.07,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:De_Abrahamo",
+     "obs": 0,
+     "exp": 0.07,
+     "excess": -0.07,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:De_confusione_linguarum",
+     "obs": 0,
+     "exp": 0.07,
+     "excess": -0.07,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Ἔσδρας_Αʹ",
+     "obs": 0,
+     "exp": 0.075,
+     "excess": -0.075,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Βασιλειῶν_Δʹ",
+     "obs": 0,
+     "exp": 0.08,
+     "excess": -0.08,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Παραλειπομένων_Αʹ",
+     "obs": 0,
+     "exp": 0.08,
+     "excess": -0.08,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:De_aeternitate_mundi",
+     "obs": 0,
+     "exp": 0.085,
+     "excess": -0.085,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:De_gigantibus",
+     "obs": 0,
+     "exp": 0.085,
+     "excess": -0.085,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:Quis_rerum_divinarum_heres_sit",
+     "obs": 0,
+     "exp": 0.085,
+     "excess": -0.085,
+     "x_units": 0
+    },
+    {
+     "X": "JOS:AJ",
+     "obs": 1,
+     "exp": 1.09,
+     "excess": -0.09,
+     "x_units": 1
+    },
+    {
+     "X": "NT:AC",
+     "obs": 0,
+     "exp": 0.09,
+     "excess": -0.09,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Τωβίτ",
+     "obs": 0,
+     "exp": 0.09,
+     "excess": -0.09,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:In_Flaccum",
+     "obs": 0,
+     "exp": 0.095,
+     "excess": -0.095,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Θρῆνοι",
+     "obs": 0,
+     "exp": 0.095,
+     "excess": -0.095,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Βασιλειῶν_Αʹ",
+     "obs": 0,
+     "exp": 0.1,
+     "excess": -0.1,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:De_vita_contemplativa",
+     "obs": 0,
+     "exp": 0.105,
+     "excess": -0.105,
+     "x_units": 0
+    },
+    {
+     "X": "JOS:CA",
+     "obs": 0,
+     "exp": 0.105,
+     "excess": -0.105,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Ἐπιστολὴ_Ἰερεμίου",
+     "obs": 0,
+     "exp": 0.115,
+     "excess": -0.115,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Λευϊτικόν",
+     "obs": 0,
+     "exp": 0.12,
+     "excess": -0.12,
+     "x_units": 0
+    },
+    {
+     "X": "JOS:BJ",
+     "obs": 0,
+     "exp": 0.12,
+     "excess": -0.12,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Μακκαβαίων_Δ΄",
+     "obs": 0,
+     "exp": 0.13,
+     "excess": -0.13,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:De_Josepho",
+     "obs": 0,
+     "exp": 0.14,
+     "excess": -0.14,
+     "x_units": 0
+    },
+    {
+     "X": "NT:RE",
+     "obs": 0,
+     "exp": 0.145,
+     "excess": -0.145,
+     "x_units": 0
+    },
+    {
+     "X": "NT:MR",
+     "obs": 0,
+     "exp": 0.155,
+     "excess": -0.155,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:De_decalogo",
+     "obs": 0,
+     "exp": 0.165,
+     "excess": -0.165,
+     "x_units": 0
+    },
+    {
+     "X": "NT:JAS",
+     "obs": 0,
+     "exp": 0.17,
+     "excess": -0.17,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Ἰώβ",
+     "obs": 0,
+     "exp": 0.175,
+     "excess": -0.175,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Μακκαβαίων_Βʹ",
+     "obs": 0,
+     "exp": 0.18,
+     "excess": -0.18,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:De_Cherubim",
+     "obs": 0,
+     "exp": 0.18,
+     "excess": -0.18,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:De_fuga_et_inventione",
+     "obs": 0,
+     "exp": 0.195,
+     "excess": -0.195,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:Legatio_Ad_Gaium",
+     "obs": 0,
+     "exp": 0.215,
+     "excess": -0.215,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:De_mutatione_nominum",
+     "obs": 0,
+     "exp": 0.22,
+     "excess": -0.22,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:Quod_omnis_probus_liber_sit",
+     "obs": 0,
+     "exp": 0.255,
+     "excess": -0.255,
+     "x_units": 0
+    },
+    {
+     "X": "NT:JOH",
+     "obs": 0,
+     "exp": 0.275,
+     "excess": -0.275,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Ἀμώς",
+     "obs": 0,
+     "exp": 0.285,
+     "excess": -0.285,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:Quod_deterius_potiori_insidiari_soleat",
+     "obs": 0,
+     "exp": 0.3,
+     "excess": -0.3,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:De_somniis_lib_i_ii_",
+     "obs": 0,
+     "exp": 0.325,
+     "excess": -0.325,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Ἐκκλησιαστικός",
+     "obs": 0,
+     "exp": 0.33,
+     "excess": -0.33,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Ἀριθμοί",
+     "obs": 0,
+     "exp": 0.34,
+     "excess": -0.34,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Ἱερεμίας",
+     "obs": 0,
+     "exp": 0.355,
+     "excess": -0.355,
+     "x_units": 0
+    },
+    {
+     "X": "LXX:Παροιμίαι",
+     "obs": 0,
+     "exp": 0.4,
+     "excess": -0.4,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:De_opificio_mundi",
+     "obs": 0,
+     "exp": 0.46,
+     "excess": -0.46,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:Legum_allegoriarum_libri_i_iii",
+     "obs": 0,
+     "exp": 0.47,
+     "excess": -0.47,
+     "x_units": 0
+    },
+    {
+     "X": "PHILO:De_vita_Mosis_lib_i_ii_",
+     "obs": 0,
+     "exp": 0.78,
+     "excess": -0.78,
+     "x_units": 0
+    }
+   ]
+  },
+  "T2": {
+   "top3": [
+    "NT:LU",
+    "NT:MT",
+    "NT:MR"
+   ],
+   "holds": true
+  },
+  "T1": {
+   "links": 0,
+   "in_scope": 0,
+   "share": 0,
+   "null_mean": 0.0,
+   "p": 1.0,
+   "holds": false
+  },
+  "coptic_units": {
+   "0": [
+    "διδυ"
+   ],
+   "1": [],
+   "2": [],
+   "3": [],
+   "4": [],
+   "5": [],
+   "6": [],
+   "7": [],
+   "8": [],
+   "9": [],
+   "10": [],
+   "11": [],
+   "12": [],
+   "13": [
+    "~αναχωρ",
+    "ολωσ"
+   ],
+   "14": [],
+   "15": [],
+   "16": [
+    "~μοναχ"
+   ],
+   "17": [],
+   "18": [],
+   "19": [
+    "~παραδι"
+   ],
+   "20": [
+    "~σκεπ"
+   ],
+   "21": [
+    "λησ"
+   ],
+   "22": [],
+   "23": [],
+   "24": [],
+   "25": [],
+   "26": [],
+   "27": [],
+   "28": [],
+   "29": [],
+   "30": [],
+   "31": [],
+   "32": [],
+   "33": [
+    "λυχν"
+   ],
+   "34": [],
+   "35": [],
+   "36": [],
+   "37": [],
+   "38": [],
+   "39": [
+    "ακεραι",
+    "γνω"
+   ],
+   "40": [],
+   "41": [],
+   "42": [],
+   "43": [],
+   "44": [],
+   "45": [],
+   "46": [
+    "βαπτ"
+   ],
+   "47": [
+    "ασκ"
+   ],
+   "48": [],
+   "49": [
+    "~μοναχ"
+   ],
+   "50": [
+    "~αναπαυ"
+   ],
+   "51": [
+    "~αναπαυ"
+   ],
+   "52": [],
+   "53": [],
+   "54": [],
+   "55": [
+    "σταυρ"
+   ],
+   "56": [
+    "πτω"
+   ],
+   "57": [
+    "~μηπωσ",
+    "ζιζανι"
+   ],
+   "58": [],
+   "59": [],
+   "60": [
+    "~αναπαυ",
+    "πτω",
+    "σαμαρ"
+   ],
+   "61": [
+    "τραπεζ"
+   ],
+   "62": [
+    "μυστηρι"
+   ],
+   "63": [],
+   "64": [
+    "δειπν",
+    "εμπορ"
+   ],
+   "65": [
+    "κληρονο"
+   ],
+   "66": [],
+   "67": [],
+   "68": [],
+   "69": [],
+   "70": [],
+   "71": [],
+   "72": [],
+   "73": [],
+   "74": [],
+   "75": [
+    "~μοναχ"
+   ],
+   "76": [
+    "μαργαρι",
+    "φορτ"
+   ],
+   "77": [],
+   "78": [
+    "μεγισταν"
+   ],
+   "79": [],
+   "80": [],
+   "81": [
+    "αρν"
+   ],
+   "82": [],
+   "83": [],
+   "84": [],
+   "85": [],
+   "86": [],
+   "87": [
+    "ταλαιπωρ"
+   ],
+   "88": [],
+   "89": [
+    "ποτηρι"
+   ],
+   "90": [
+    "~αναπαυ"
+   ],
+   "91": [],
+   "92": [],
+   "93": [
+    "κοπρ",
+    "μαργαρι"
+   ],
+   "94": [],
+   "95": [],
+   "96": [],
+   "97": [],
+   "98": [
+    "μεγισταν"
+   ],
+   "99": [],
+   "100": [],
+   "101": [],
+   "102": [],
+   "103": [
+    "λησ"
+   ],
+   "104": [
+    "νηστ",
+    "νυμφ",
+    "νυμφων"
+   ],
+   "105": [
+    "πορν"
+   ],
+   "106": [],
+   "107": [],
+   "108": [],
+   "109": [],
+   "110": [
+    "αρν"
+   ],
+   "111": [],
+   "112": [],
+   "113": [],
+   "114": [],
+   "subtitle": [
+    "ευαγγελ"
+   ]
+  },
+  "papyri_preserved": {
+   "POxy654 l.1–3": [
+    "θωμασ"
+   ],
+   "POxy654 l.2–4": [
+    "θωμασ"
+   ],
+   "POxy654 l.3–5": [
+    "γευ",
+    "θωμασ"
+   ],
+   "POxy654 l.4–6": [
+    "~παυσασ",
+    "γευ"
+   ],
+   "POxy654 l.5–7": [
+    "~παυσασ",
+    "γευ"
+   ],
+   "POxy654 l.6–8": [
+    "~βασιλε",
+    "~παυσασ"
+   ],
+   "POxy654 l.7–9": [
+    "~βασιλε"
+   ],
+   "POxy654 l.8–10": [
+    "~βασιλε",
+    "ελκ"
+   ],
+   "POxy654 l.9–11": [
+    "ελκ",
+    "ουρ"
+   ],
+   "POxy654 l.10–12": [
+    "ελκ",
+    "ουρ",
+    "πετε"
+   ],
+   "POxy654 l.11–13": [
+    "ουρ",
+    "πετε"
+   ],
+   "POxy654 l.12–14": [
+    "ιχθ",
+    "ουρ",
+    "πετε"
+   ],
+   "POxy654 l.13–15": [
+    "ιχθ"
+   ],
+   "POxy654 l.14–16": [
+    "εντ",
+    "ιχθ"
+   ],
+   "POxy654 l.15–17": [
+    "εντ"
+   ],
+   "POxy654 l.16–18": [
+    "εντ"
+   ],
+   "POxy654 l.17–19": [],
+   "POxy654 l.18–20": [],
+   "POxy654 l.19–21": [
+    "πτω"
+   ],
+   "POxy654 l.20–22": [
+    "~αποκνη",
+    "πτω"
+   ],
+   "POxy654 l.21–23": [
+    "~ανθρ",
+    "~αποκνη",
+    "~περωτη",
+    "πτω"
+   ],
+   "POxy654 l.22–24": [
+    "~ανθρ",
+    "~αποκνη",
+    "~περωτη"
+   ],
+   "POxy654 l.23–25": [
+    "~περωτη"
+   ],
+   "POxy654 l.24–26": [],
+   "POxy654 l.25–27": [],
+   "POxy654 l.26–28": [
+    "σιν"
+   ],
+   "POxy654 l.27–29": [
+    "~οψεωσ",
+    "σιν"
+   ],
+   "POxy654 l.28–30": [
+    "~οψεωσ",
+    "σιν"
+   ],
+   "POxy654 l.29–31": [
+    "~οψεωσ",
+    "κρυπ"
+   ],
+   "POxy654 l.30–32": [
+    "κρυπ"
+   ],
+   "POxy654 l.31–33": [
+    "~εταζ",
+    "κρυπ"
+   ],
+   "POxy654 l.32–34": [
+    "~εταζ"
+   ],
+   "POxy654 l.33–35": [
+    "~εταζ",
+    "~νηστευ"
+   ],
+   "POxy654 l.34–36": [
+    "~νηστευ",
+    "~παρατη"
+   ],
+   "POxy654 l.35–37": [
+    "~παρατη"
+   ],
+   "POxy654 l.36–38": [
+    "~παρατη"
+   ],
+   "POxy654 l.37–39": [],
+   "POxy654 l.38–40": [
+    "αννασ"
+   ],
+   "POxy654 l.39–41": [
+    "αννασ"
+   ],
+   "POxy654 l.40–42": [
+    "~στιν"
+   ],
+   "POxy654 l.41–43": [
+    "~στιν"
+   ],
+   "POxy654 l.42–43": [],
+   "POxy654 l.43–43": [],
+   "POxy1 l.1–3": [
+    "καρφ"
+   ],
+   "POxy1 l.2–4": [
+    "~οφθαλμ",
+    "καρφ"
+   ],
+   "POxy1 l.3–5": [
+    "~νηστευ",
+    "~οφθαλμ"
+   ],
+   "POxy1 l.4–6": [
+    "~νηστευ"
+   ],
+   "POxy1 l.5–7": [
+    "~νηστευ"
+   ],
+   "POxy1 l.6–8": [],
+   "POxy1 l.7–9": [],
+   "POxy1 l.8–10": [
+    "~σαββατ"
+   ],
+   "POxy1 l.9–11": [
+    "~σαββατ",
+    "βατοσ (i)"
+   ],
+   "POxy1 l.10–12": [
+    "~σαββατ",
+    "βατοσ (i)"
+   ],
+   "POxy1 l.11–13": [
+    "βατοσ (i)"
+   ],
+   "POxy1 l.12–14": [
+    "~κοσμου"
+   ],
+   "POxy1 l.13–15": [
+    "~κοσμου"
+   ],
+   "POxy1 l.14–16": [
+    "~μεθυον"
+   ],
+   "POxy1 l.15–17": [
+    "~μεθυον",
+    "διψ"
+   ],
+   "POxy1 l.16–18": [
+    "~μεθυον",
+    "διψ"
+   ],
+   "POxy1 l.17–19": [
+    "διψ"
+   ],
+   "POxy1 l.18–20": [],
+   "POxy1 l.19–21": [
+    "~επιτ"
+   ],
+   "POxy1 l.20–22": [
+    "~επιτ",
+    "τυφλ"
+   ],
+   "POxy1 l.21–23": [
+    "τυφλ"
+   ],
+   "POxy1 l.22–24": [
+    "τυφλ"
+   ],
+   "POxy1 l.23–25": [],
+   "POxy1 l.24–26": [
+    "πτωχ"
+   ],
+   "POxy1 l.25–27": [
+    "πτωχ"
+   ],
+   "POxy1 l.26–28": [
+    "αθε",
+    "πτωχ"
+   ],
+   "POxy1 l.27–29": [
+    "αθε"
+   ],
+   "POxy1 l.28–30": [
+    "αθε"
+   ],
+   "POxy1 l.29–31": [
+    "αυτου"
+   ],
+   "POxy1 l.30–32": [
+    "αυτου"
+   ],
+   "POxy1 l.31–33": [
+    "σχιζ"
+   ],
+   "POxy1 l.32–34": [
+    "σχιζ"
+   ],
+   "POxy1 l.33–35": [
+    "δεκ",
+    "σχιζ"
+   ],
+   "POxy1 l.34–36": [
+    "δεκ"
+   ],
+   "POxy1 l.35–37": [
+    "αυτου",
+    "δεκ",
+    "ιατρ"
+   ],
+   "POxy1 l.36–38": [
+    "αυτου",
+    "ιατρ"
+   ],
+   "POxy1 l.37–39": [
+    "~γινωσκ",
+    "ιατρ"
+   ],
+   "POxy1 l.38–40": [
+    "~γινωσκ",
+    "~ωκοδο"
+   ],
+   "POxy1 l.39–41": [
+    "~γινωσκ",
+    "~ωκοδο",
+    "~ωκοδομ"
+   ],
+   "POxy1 l.40–42": [
+    "~ωκοδο",
+    "~ωκοδομ"
+   ],
+   "POxy1 l.41–43": [
+    "~ρουσ"
+   ],
+   "POxy1 l.42–44": [
+    "~ρουσ",
+    "στηρ"
+   ],
+   "POxy1 l.43–45": [
+    "~ρουσ",
+    "στηρ"
+   ],
+   "POxy1 l.44–46": [],
+   "POxy1 l.45–47": [
+    "~τιον"
+   ],
+   "POxy1 l.46–48": [
+    "~τιον"
+   ],
+   "POxy1 l.47–48": [
+    "~τιον"
+   ],
+   "POxy1 l.48–48": [],
+   "POxy655 l.1–3": [],
+   "POxy655 l.2–4": [],
+   "POxy655 l.3–5": [],
+   "POxy655 l.4–6": [],
+   "POxy655 l.5–7": [],
+   "POxy655 l.6–8": [],
+   "POxy655 l.7–9": [],
+   "POxy655 l.8–10": [],
+   "POxy655 l.9–11": [],
+   "POxy655 l.10–12": [],
+   "POxy655 l.11–13": [],
+   "POxy655 l.12–14": [],
+   "POxy655 l.13–15": [],
+   "POxy655 l.14–16": [],
+   "POxy655 l.15–17": [],
+   "POxy655 l.16–18": [],
+   "POxy655 l.17–19": [],
+   "POxy655 l.18–20": [],
+   "POxy655 l.19–21": [
+    "εμφαν",
+    "νησ"
+   ],
+   "POxy655 l.20–22": [
+    "εμφαν",
+    "νησ"
+   ],
+   "POxy655 l.21–23": [
+    "νησ"
+   ],
+   "POxy655 l.22–24": [
+    "~αισχυν"
+   ],
+   "POxy655 l.23–25": [
+    "~αισχυν"
+   ],
+   "POxy655 l.24–26": [
+    "~αισχυν"
+   ],
+   "POxy655 l.25–27": [],
+   "POxy655 l.26–28": [],
+   "POxy655 l.27–29": [],
+   "POxy655 l.28–30": [],
+   "POxy655 l.29–31": [],
+   "POxy655 l.30–32": [],
+   "POxy655 l.31–33": [],
+   "POxy655 l.32–34": [],
+   "POxy655 l.33–35": [],
+   "POxy655 l.34–36": [],
+   "POxy655 l.35–37": [],
+   "POxy655 l.36–38": [],
+   "POxy655 l.37–39": [],
+   "POxy655 l.38–40": [],
+   "POxy655 l.39–41": [],
+   "POxy655 l.40–42": [],
+   "POxy655 l.41–43": [],
+   "POxy655 l.42–44": [],
+   "POxy655 l.43–45": [],
+   "POxy655 l.44–46": [],
+   "POxy655 l.45–47": [
+    "κερασ"
+   ],
+   "POxy655 l.46–48": [
+    "κερασ"
+   ],
+   "POxy655 l.47–48": [
+    "κερασ"
+   ],
+   "POxy655 l.48–48": []
+  }
+ }
+}

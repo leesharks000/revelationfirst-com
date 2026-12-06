@@ -1,0 +1,215 @@
+# Swete, The Apocalypse of St John (London, 1906), §XIII "Use of the Old Testament and other literature", the table, pp. cxxxv–cxlviii.
+# Read from the page images of the Internet Archive scan apocalypseofstj00swet (PDF pages 151–164), seated at EA-CORPORA-47/19
+# (alexanarch data/corpora/swete-apocalypse-1906; the seat's text layer is the scan's two-column OCR, which interleaves the columns, so it was not used).
+# Read by TACHYON (Claude Opus 5.5), 2026-12-05. Only the references are transcribed; Swete's Greek of both columns is left on the page.
+# Format: REV <locus as printed> (<parallels Swete gives in brackets>) | <OT loci in the right column, in order> | <page>
+#   "cf " marks a locus Swete introduces with Cf.; [θ'] [α'] [σ'] [οἱ λ.] mark the Greek version Swete quotes where it is not the LXX;
+#   [B], [ℵA] mark a manuscript he names. Psalms keep Swete's double numbering, LXX first (as he prints). Kingdoms as "3 Regn".
+#   A locus continuing an earlier book ("xlviii. 12" after Isa.) is written with its book. Further loci Swete sets in round brackets
+#   after a quotation are recorded with "cf " like his Cf. loci. A row that runs over a page carries both pages.
+# Swete's own statement of scope (p. cxxxv): "The following table is not exhaustive".
+
+REV i.1 (iv.1, xxii.6) | Dan ii.28 | cxxxv
+REV i.4 (i.8, iv.8, xi.17, xvi.5) | Ex iii.14 | cxxxv
+REV i.5a (ii.13, iii.14) | Ps lxxxviii (lxxxix) 38 | cxxxv
+REV i.5b | Ps lxxxviii (lxxxix) 28 [σ'] | cxxxv
+REV i.5c | Isa xl.2 | cxxxvi
+REV i.6 (v.10, xx.6) | Ex xix.6; cf Isa lxi.6 | cxxxvi
+REV i.7a | Dan vii.13 [θ'] | cxxxvi
+REV i.7b | Zech xii.10 ff. [θ'] | cxxxvi
+REV i.8 | Am iv.13 | cxxxvi
+REV i.13a (xiv.14) | Dan vii.13; cf Dan x.16 [θ']; Ez i.26; Ez viii.2 | cxxxvi
+REV i.13b | Ez ix.11; cf Dan x.5 | cxxxvi
+REV i.14 (cf ii.18, xix.12) | Dan vii.9 [θ']; Dan x.6 | cxxxvi
+REV i.15 (xiv.2, xix.6) | Ez i.24; Ez xliii.2; cf Dan x.6 [θ'] | cxxxvi
+REV i.16a (ii.12) | Isa xlix.2 | cxxxvi
+REV i.16b (cf x.1) | Jud v.31 [B] | cxxxvi
+REV i.17a | Dan x.9, 12 | cxxxvi
+REV i.17b (ii.8, xxii.13) | Isa xliv.6; Isa xlviii.12 | cxxxvi
+REV i.18 (vi.8, xx.13 f.) | Hos xiii.14 | cxxxvii
+REV i.19 | Isa xlviii.6 | cxxxvii
+REV i.20 | Dan ii.29 | cxxxvii
+REV ii.7 (xxii.2, 14, 19) | Gen ii.9; cf Gen iii.22 f.; cf Ez xxxi.8 | cxxxvii
+REV ii.10 | Dan i.12, 14 | cxxxvii
+REV ii.14 (cf ii.20) | Num xxv.1 f.; cf Num xxxi.16 | cxxxvii
+REV ii.17a | Ps lxxvii (lxxviii) 24 | cxxxvii
+REV ii.17b (iii.12) | Isa lxii.2; cf Isa lxv.15 | cxxxvii
+REV ii.20 | 3 Regn xx (xxi) 25 | cxxxvii
+REV ii.23a | Jer xvii.10; cf Jer xi.20; cf Jer xx.12; cf Ps vii.10; cf Ps xxv (xxvi) 2 | cxxxvii
+REV ii.23b (xxii.12) | Ps lxi (lxii) 13 | cxxxvii
+REV ii.26 (xii.5, xix.15) | Ps ii.8 f. | cxxxvii
+REV iii.5 (xiii.8, xvii.8, xx.12, 15, xxi.27) | Ex xxxii.32 f.; Isa iv.3; cf Ps cxxxviii (cxxxix) 16; cf Mal iii.16; cf Dan xii.1 | cxxxvii
+REV iii.7 | Isa xxii.22 [B] [α' θ'] | cxxxvii
+REV iii.9a | Isa xlv.14; cf Isa xlix.23; cf Isa lx.14 | cxxxvii
+REV iii.9b | Isa xliii.4 | cxxxviii
+REV iii.12a | Ez xlviii.35 | cxxxviii
+REV iii.14b | Prov viii.22 | cxxxviii
+REV iii.17 | Hos xii.8; cf Zech xii.5 | cxxxviii
+REV iii.19 | Prov iii.12 [ℵA] [οἱ λ.] | cxxxviii
+REV iii.20 | Cant v.2 | cxxxviii
+REV iv.1 | Ex xix.16 | cxxxviii
+REV iv.2 | 3 Regn xxii.19; cf Isa vi.1; cf Ps xlvi (xlvii) 9 | cxxxviii
+REV iv.3 | Ez i.28 | cxxxviii
+REV iv.5 (cf viii.5, xi.15, 19, xvi.18) | Ex xix.16; Ez i.13 | cxxxviii
+REV iv.6a (cf xv.2) | Ez i.22 | cxxxviii
+REV iv.6b (cf 8) | Ez i.5; Ez i.18 | cxxxviii
+REV iv.7 | Ez i.10; cf Ez x.14 [α' θ'] | cxxxviii
+REV iv.8a | Isa vi.2 | cxxxviii
+REV iv.8b | Isa vi.3 | cxxxviii
+REV iv.10 | Dan iv.31 (34) [θ']; cf Dan vi.26 (27); cf Dan xii.7 | cxxxviii
+REV v.1 | Ez ii.9 f.; Isa xxix.11 | cxxxviii
+REV v.5 (xxii.16) | Gen xlix.9; Isa xi.1, 10; cf Jer xxiii.5; cf Zech iii.8; cf Zech vi.12 | cxxxviii–cxxxix
+REV v.6a (12, xiii.8) | Ex xii.5 f.; cf Lev i.10 f.; Isa liii.7; Jer xi.19 [α' σ'] | cxxxix
+REV v.6b | Zech iv.10 | cxxxix
+REV v.8 (viii.3b) | Ps cxl (cxli) 2 | cxxxix
+REV v.9 (xiv.3) | Ps cxliii (cxliv) 9 | cxxxix
+REV v.11 | Dan vii.10 | cxxxix
+REV vi.2 ff. | Zech i.8; Zech vi.2 ff. | cxxxix
+REV vi.8 | Jer xiv.12; Ez xiv.21; cf Jer xxi.7; cf Ez v.12, 17; cf Ez xxix.5; cf Ez xxxiii.27; cf Ez xxxiv.28 | cxxxix
+REV vi.10 (cf xix.2) | Zech i.12; Deut xxxii.43b; Hos iv.1 | cxxxix
+REV vi.12 | Joel ii.31 | cxxxix
+REV vi.13 | Isa xxxiv.4 | cxxxix
+REV vi.14 | Isa xxxiv.4 | cxxxix
+REV vi.15a | Ps ii.2; cf Ps xlvii (xlviii) 5 [A]; cf Isa xxiv.21; cf Isa xxxiv.12 | cxxxix
+REV vi.15b, 16 | Isa ii.10, 19; cf Jer iv.29 | cxxxix
+REV vi.17 | Joel ii.11; Zeph i.14 f., 18; Nah i.6; cf Ps lxxv (lxxvi) 8; cf Mal iii.2 | cxl
+REV vii.1 (xx.8) | Ez vii.2 | cxl
+REV vii.3 (ix.4, xiv.1, xxii.4) | Ez ix.4 | cxl
+REV vii.14a | Dan xii.1 | cxl
+REV vii.14b (xxii.14) | Gen xlix.11 | cxl
+REV vii.16 f. | Isa xlix.10; cf Jer ii.13 | cxl
+REV vii.17b (xxi.4) | Isa xxv.8 [σ'] | cxl
+REV viii.3a | Am ix.1 | cxl
+REV viii.5 | Lev xvi.12 | cxl
+REV viii.7 | Ex ix.24; Ez xxxviii.22; Joel ii.30 | cxl
+REV viii.8a | Jer xxviii (li) 25 | cxl
+REV viii.8b (xvi.3) | Ex vii.19 f. | cxl
+REV viii.10 (ix.1) | Isa xiv.12 | cxl
+REV ix.2 | Gen xix.28; Ex xix.18 | cxl
+REV ix.3 f. | Ex x.12 ff. | cxli
+REV ix.6 | Job iii.21 | cxli
+REV ix.7 | Joel ii.4 | cxli
+REV ix.8 | Joel i.6 | cxli
+REV ix.9 | Joel ii.5 | cxli
+REV ix.14 (cf xvi.12) | Gen xv.18; cf Deut i.7; cf Jos i.4 | cxli
+REV ix.20a | Isa xvii.8 | cxli
+REV ix.20b | Deut xxxii.17 | cxli
+REV ix.20c | Dan v.23 [θ']; cf Dan v.3 [θ'] | cxli
+REV ix.20d | Ps cxiii (cxv) 13 ff. [Heb cxv.5 ff.] | cxli
+REV ix.21 | 4 Regn ix.22 | cxli
+REV x.3 | Hos xi.10 | cxli
+REV x.4 (xxii.10) | Dan viii.26 [θ']; Dan xii.4 [θ'] | cxli
+REV x.5 f. | Gen xiv.22; Dan xii.7 [θ'] [σ']; Deut xxxii.40; Ex xx.11; cf Ps cxlv (cxlvi) 6; cf 2 Esdr xix.6 | cxli
+REV x.7 | Am iii.7 [θ']; cf Dan ix.6, 10; cf Zech i.6 | cxli
+REV x.10 | Ez iii.1, 3 | cxlii
+REV x.11 | Jer i.10; cf Dan iii.4; cf Dan vii.14 | cxlii
+REV xi.1 (cf xxi.15 ff.) | Ez xl.3 f.; Zech ii.1 (5) f. | cxlii
+REV xi.2 | Zech xii.3 | cxlii
+REV xi.4 | Zech iv.2 ff., 14 | cxlii
+REV xi.5 | 2 Regn xxii.9; 4 Regn i.10 | cxlii
+REV xi.7 (xvii.8, cf xiii.1) | Dan vii.3; Dan vii.21 [θ'] | cxlii
+REV xi.8 | Isa i.10 | cxlii
+REV xi.10 | Ps civ (cv) 38; 2 Esdr xviii.12 | cxlii
+REV xi.11a | Ez xxxvii.5, 10 | cxlii
+REV xi.11b | Ps civ (cv) 38 [Swete: "Ps. l.c."] | cxlii
+REV xi.12 f. | 4 Regn ii.11 | cxlii
+REV xi.13 | Dan ii.44 | cxlii
+REV xi.15 | Ps ii.2; cf 1 Regn xii.3; Ps ix.37 (x.16); cf Ex xv.18 | cxlii
+REV xi.17 f. | Ps xcviii (xcix) 1; cf Ps ii.5, 12 | cxlii
+REV xi.18 | Ps cxiii (cxv) 21 [Heb cxv.13] | cxliii
+REV xii.2, 5 | Isa lxvi.6 f. | cxliii
+REV xii.3 | Dan vii.7 [θ'] | cxliii
+REV xii.7 | Dan x.13; Dan x.20 [θ'] | cxliii
+REV xii.8 (xx.11) | Dan ii.35 [θ'] | cxliii
+REV xii.9a | Gen iii.13 | cxliii
+REV xii.9b (xx.12) | Job i.6; cf Zech iii.1 [α'] [θ'] | cxliii   # the parallel is printed "xx. 12" (checked at 400 dpi); Rev xx.2 carries the words; kept as printed
+REV xii.12 | Isa xliv.23; cf Isa xlix.13 | cxliii
+REV xii.14 | Dan vii.25 [θ']; Dan xii.7 | cxliii
+REV xiii.2 | Dan vii.6; Dan vii.16; Dan vii.4 | cxliii   # printed "Dan. vii. 6 ... 16 ἄρκου, 4 ὡσεὶ λέαινα" (checked at 400 dpi); the bear is at vii.5
+REV xiii.4 | Ex xv.11; cf Ps xxxiv (xxxv) 10; cf Ps lxx (lxxi) 19; cf Isa xiv.4 | cxliii
+REV xiii.5 | Dan vii.20 | cxliii
+REV xiii.7 | Dan vii.21 [θ'] | cxliii
+REV xiii.10 | Jer xv.2 | cxliii
+REV xiii.15 | Dan iii.6 | cxliii
+REV xiv.5 | Isa liii.9; cf Zeph iii.13 | cxliii
+REV xiv.7 | Ex xx.11 [B^ab AF] | cxliii
+REV xiv.8 (xvi.19, xvii.5, xviii.2, 10, 21) | Isa xxi.9; Jer xxviii (li) 8 [B]; Dan iv.27 [B] | cxliii
+REV xiv.10a | Isa li.17; cf Ps lxxiv (lxxv) 8 | cxliii–cxliv
+REV xiv.10b | Gen xix.24; cf Ez xxxviii.22 | cxliv
+REV xiv.11 (cp xix.3, xx.10) | Gen xix.28; Isa xxxiv.10 | cxliv
+REV xiv.15, 18 | Joel iii (iv) 13 | cxliv
+REV xiv.19 f. | Isa lxiii.6; Lam i.15 | cxliv
+REV xv.1 | Lev xxvi.21 | cxliv
+REV xv.3a | Ex xv.1; Deut xxxi.30; Jos xiv.7 | cxliv
+REV xv.3b | Ps cx (cxi) 2; Ps cxxxviii (cxxxix) 14 | cxliv
+REV xv.3c | Deut xxxii.4 | cxliv
+REV xv.4 | Jer x.7 [M.T.] [θ']; Ps lxxxv (lxxxvi) 9 | cxliv
+REV xv.8a | Isa vi.4; Ex xl.28 (34) | cxliv
+REV xv.8b | Ex xl.29 | cxliv
+REV xvi.1 | Ps lxviii (lxix) 25; cf Jer x.25; cf Zeph iii.8 | cxliv
+REV xvi.2 | Ex ix.10; Deut xxviii.35 | cxliv
+REV xvi.3 | Ex vii.21 | cxliv
+REV xvi.4 | Ps lxxvii (lxxviii) 44; cf Ex vii.20 | cxliv
+REV xvi.5 | Ps cxliv (cxlv) 17 | cxliv
+REV xvi.6 | Ps lxxviii (lxxix) 3; Isa xlix.26 | cxlv
+REV xvi.7 | Ps cxviii (cxix) 137 | cxlv
+REV xvi.10 | Ex x.21 | cxlv
+REV xvi.12 | Isa xliv.27; Jer xxvii (l) 38 [Heb] | cxlv
+REV xvi.13 | Ex viii.3 (vii.28) | cxlv
+REV xvi.16 | Zech xii.11 | cxlv
+REV xvi.18 | Dan xii.1 [θ'] | cxlv
+REV xvii.1 | Jer xxviii (li) 13 [Q] | cxlv
+REV xvii.2 | Isa xxiii.17; Jer xxviii (li) 7 | cxlv
+REV xvii.14 (xix.16) | Deut x.17; Dan ii.47; cf Dan iv.34 | cxlv
+REV xviii.2 | Isa xiii.21 f.; cf Isa xxxiv.14; Jer ix.11 | cxlv
+REV xviii.4 | Jer xxviii (li) 45 [θ' (?), as Swete prints] | cxlv
+REV xviii.6 | Ps cxxxvi (cxxxvii) 8; cf Jer xxvii (l) 29 | cxlv
+REV xviii.7 | Isa xlvii.7 f. | cxlv
+REV xviii.8 | Jer xxvii (l) 34 | cxlv
+REV xviii.9–19 | Ez xxvi; Ez xxvii [Swete: "passim"] | cxlv
+REV xviii.21 | Jer xxviii (li) 63 f. | cxlv–cxlvi
+REV xviii.22 | Ez xxvi.13 | cxlvi
+REV xviii.23a | Jer xxv.10 [Heb; LXX codd. Syro-hex.] | cxlvi
+REV xviii.23b | Isa xxiii.8 | cxlvi
+REV xix.1 ff. | Ps civ (cv) tit. [and others] | cxlvi
+REV xix.3 | Isa xxxiv.10 | cxlvi
+REV xix.6 f. | Dan x.6 [θ']; Ps xcvi (xcvii) 1 | cxlvi
+REV xix.11 | Ez i.1 | cxlvi
+REV xix.17 f. | Ez xxxix.17 | cxlvi
+REV xix.21 | Ez xxxix.20 | cxlvi
+REV xx.4 | Dan vii.9, 22 [θ'] | cxlvi
+REV xx.8 | Ez xxxviii.1, 4 | cxlvi   # printed "xxxviii. 1, 4" (checked at 400 dpi)
+REV xx.9a | Hab i.6 [A] | cxlvi
+REV xx.9b | Jer xi.15; cf Ps lxxxvi (lxxxvii) 1 | cxlvi
+REV xx.9c | 4 Regn i.10 | cxlvi
+REV xx.11 | Ps cxiii (cxiv) 3, 7; Dan ii.35 [θ'] | cxlvi
+REV xx.12 | Dan vii.10 | cxlvi
+REV xx.15 | Dan xii.1 [θ']; cf Ps lxviii (lxix) 29 | cxlvi
+REV xxi.1 | Isa lxv.17; cf Isa lxvi.22 | cxlvi
+REV xxi.2a | Isa lii.1 | cxlvii
+REV xxi.2b | Isa lxi.10 | cxlvii
+REV xxi.3 | Ez xxxvii.27; cf Zech ii.10 (14) | cxlvii
+REV xxi.5 | Isa xliii.19 | cxlvii
+REV xxi.6 | Isa lv.1 | cxlvii
+REV xxi.7 | 2 Regn vii.14; cf Ps lxxxviii (lxxxix) 29 f. | cxlvii
+REV xxi.10 | Ez xl.1 f. | cxlvii
+REV xxi.11 | Isa lviii.8; cf Isa lx.1 f. | cxlvii
+REV xxi.12 f. | Ez xlviii.31 ff. | cxlvii
+REV xxi.16 | Ez xliii.16 | cxlvii
+REV xxi.18 | Isa liv.12 | cxlvii
+REV xxi.19 | Isa liv.11 | cxlvii
+REV xxi.23 (xxii.5) | Isa lx.19 | cxlvii
+REV xxi.24 (26) | Isa lx.3; cf Isa lx.11; Ps lxxi (lxxii) 10 | cxlvii   # Swete's "cf. 11b" is Isa lx.11
+REV xxi.25 | Isa lx.11 | cxlvii
+REV xxi.27 | Isa lii.1 | cxlvii
+REV xxii.1 | Ez xlvii.1 | cxlvii
+REV xxii.2 | Ez xlvii.12 | cxlvii
+REV xxii.3 | Zech xiv.11 | cxlvii
+REV xxii.4 | Ps xvi (xvii) 15 | cxlviii
+REV xxii.5 | Dan vii.18 | cxlviii
+REV xxii.13 | Isa xl.10 | cxlviii   # printed "xxii. 13 ὁ μισθός μου μετ' ἐμοῦ"; the words stand at Rev xxii.12; kept as printed
+REV xxii.18 f. | Deut iv.2 [= xii.32 = xiii.1] | cxlviii
+REV xxii.19 | Deut xxix.20 (19) | cxlviii
+
+# Swete's own count (p. cxlviii n. 1): "The numbers in our list are: Psalms, 27; Isaiah, 46; Ezekiel, 29; Daniel, 31; after these come
+# Genesis, Exodus, Deuteronomy, Jeremiah, Joel, and Zechariah."

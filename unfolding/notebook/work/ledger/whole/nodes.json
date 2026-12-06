@@ -1,0 +1,1163 @@
+[
+ {
+  "node": "1 Corinthians",
+  "corpus": "NT",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "REL",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "1 John",
+  "corpus": "NT",
+  "seen_by_symmetric": [
+   "REL",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "1 Peter",
+  "corpus": "NT",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "REL",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "1 Thessalonians",
+  "corpus": "NT",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "REL",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "1 Timothy",
+  "corpus": "NT",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "REL",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "2 Corinthians",
+  "corpus": "NT",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "REL",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "2 John",
+  "corpus": "NT",
+  "seen_by_symmetric": [
+   "REL",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "2 Peter",
+  "corpus": "NT",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "REL",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "2 Thessalonians",
+  "corpus": "NT",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "REL",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "2 Timothy",
+  "corpus": "NT",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "REL",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "3 John",
+  "corpus": "NT",
+  "seen_by_symmetric": [
+   "REL",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "Acts",
+  "corpus": "NT",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "REL",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "Colossians",
+  "corpus": "NT",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "REL",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "Ephesians",
+  "corpus": "NT",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "REL",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "Galatians",
+  "corpus": "NT",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "REL",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "Hebrews",
+  "corpus": "NT",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "REL",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "James",
+  "corpus": "NT",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "REL",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "John",
+  "corpus": "NT",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "REL",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "Jude",
+  "corpus": "NT",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "REL",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "Luke",
+  "corpus": "NT",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "REL",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "Mark",
+  "corpus": "NT",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "REL",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "Matthew",
+  "corpus": "NT",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "REL",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "Philemon",
+  "corpus": "NT",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "REL",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "Philippians",
+  "corpus": "NT",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "REL",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "Revelation",
+  "corpus": "NT",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "REL",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "Romans",
+  "corpus": "NT",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "REL",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "Titus",
+  "corpus": "NT",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "REL",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "Thomas",
+  "corpus": "Thomas",
+  "seen_by_symmetric": []
+ },
+ {
+  "node": "LXX 1 Esdras",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX 1 Kingdoms",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX 1 Maccabees",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX 1 Paralipomena",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX 2 Esdras",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX 2 Kingdoms",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX 2 Maccabees",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX 2 Paralipomena",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX 3 Kingdoms",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX 3 Maccabees",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX 4 Kingdoms",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX 4 Maccabees",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX Amos",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX Baruch",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX Daniel",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX Deuteronomy",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX Ecclesiastes",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX Epistle of Jeremiah",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX Esther",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX Exodus",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX Ezekiel",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX Genesis",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX Habakkuk",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX Haggai",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX Hosea",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX Isaiah",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX Jeremiah",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX Job",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX Joel",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX Jonah",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX Joshua",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX Judges",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX Judith",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX Lamentations",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX Leviticus",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX Malachi",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX Micah",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX Nahum",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX Numbers",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX Obadiah",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX Odes",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX Proverbs",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX Psalms",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX Psalms of Solomon",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX Ruth",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX Sirach",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX Song of Songs",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX Tobit",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX Wisdom",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX Zechariah",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "LXX Zephaniah",
+  "corpus": "LXX",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR",
+   "RCV(NT×LXX)"
+  ]
+ },
+ {
+  "node": "Scroll 11Q13",
+  "corpus": "Scrolls",
+  "seen_by_symmetric": []
+ },
+ {
+  "node": "Scroll 11Q19",
+  "corpus": "Scrolls",
+  "seen_by_symmetric": []
+ },
+ {
+  "node": "Scroll 1Q14",
+  "corpus": "Scrolls",
+  "seen_by_symmetric": []
+ },
+ {
+  "node": "Scroll 1Q20",
+  "corpus": "Scrolls",
+  "seen_by_symmetric": []
+ },
+ {
+  "node": "Scroll 1QHa",
+  "corpus": "Scrolls",
+  "seen_by_symmetric": []
+ },
+ {
+  "node": "Scroll 1QM",
+  "corpus": "Scrolls",
+  "seen_by_symmetric": []
+ },
+ {
+  "node": "Scroll 1QS",
+  "corpus": "Scrolls",
+  "seen_by_symmetric": []
+ },
+ {
+  "node": "Scroll 1QSa",
+  "corpus": "Scrolls",
+  "seen_by_symmetric": []
+ },
+ {
+  "node": "Scroll 1QpHab",
+  "corpus": "Scrolls",
+  "seen_by_symmetric": []
+ },
+ {
+  "node": "Scroll 4Q164",
+  "corpus": "Scrolls",
+  "seen_by_symmetric": []
+ },
+ {
+  "node": "Scroll 4Q169",
+  "corpus": "Scrolls",
+  "seen_by_symmetric": []
+ },
+ {
+  "node": "Scroll 4Q171",
+  "corpus": "Scrolls",
+  "seen_by_symmetric": []
+ },
+ {
+  "node": "Scroll 4Q174",
+  "corpus": "Scrolls",
+  "seen_by_symmetric": []
+ },
+ {
+  "node": "Scroll 4Q175",
+  "corpus": "Scrolls",
+  "seen_by_symmetric": []
+ },
+ {
+  "node": "Scroll 4Q223_224",
+  "corpus": "Scrolls",
+  "seen_by_symmetric": []
+ },
+ {
+  "node": "Scroll 4Q265",
+  "corpus": "Scrolls",
+  "seen_by_symmetric": []
+ },
+ {
+  "node": "Scroll 4Q339",
+  "corpus": "Scrolls",
+  "seen_by_symmetric": []
+ },
+ {
+  "node": "Scroll 4Q385",
+  "corpus": "Scrolls",
+  "seen_by_symmetric": []
+ },
+ {
+  "node": "Scroll 4Q403",
+  "corpus": "Scrolls",
+  "seen_by_symmetric": []
+ },
+ {
+  "node": "Scroll 4Q405",
+  "corpus": "Scrolls",
+  "seen_by_symmetric": []
+ },
+ {
+  "node": "Scroll 4Q504",
+  "corpus": "Scrolls",
+  "seen_by_symmetric": []
+ },
+ {
+  "node": "Scroll 4Q514",
+  "corpus": "Scrolls",
+  "seen_by_symmetric": []
+ },
+ {
+  "node": "Scroll 4Q521",
+  "corpus": "Scrolls",
+  "seen_by_symmetric": []
+ },
+ {
+  "node": "Scroll 4Q525",
+  "corpus": "Scrolls",
+  "seen_by_symmetric": []
+ },
+ {
+  "node": "Scroll 4Q554",
+  "corpus": "Scrolls",
+  "seen_by_symmetric": []
+ },
+ {
+  "node": "Scroll 4Q558",
+  "corpus": "Scrolls",
+  "seen_by_symmetric": []
+ },
+ {
+  "node": "Scroll 5Q15",
+  "corpus": "Scrolls",
+  "seen_by_symmetric": []
+ },
+ {
+  "node": "Scroll CD",
+  "corpus": "Scrolls",
+  "seen_by_symmetric": []
+ },
+ {
+  "node": "Philo De Abrahamo",
+  "corpus": "Philo",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR"
+  ]
+ },
+ {
+  "node": "Philo De Cherubim",
+  "corpus": "Philo",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR"
+  ]
+ },
+ {
+  "node": "Philo De Josepho",
+  "corpus": "Philo",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR"
+  ]
+ },
+ {
+  "node": "Philo De aeternitate mundi",
+  "corpus": "Philo",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR"
+  ]
+ },
+ {
+  "node": "Philo De agricultura",
+  "corpus": "Philo",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR"
+  ]
+ },
+ {
+  "node": "Philo De confusione linguarum",
+  "corpus": "Philo",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR"
+  ]
+ },
+ {
+  "node": "Philo De congressu eruditionis gratia",
+  "corpus": "Philo",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR"
+  ]
+ },
+ {
+  "node": "Philo De decalogo",
+  "corpus": "Philo",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR"
+  ]
+ },
+ {
+  "node": "Philo De ebrietate",
+  "corpus": "Philo",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR"
+  ]
+ },
+ {
+  "node": "Philo De fuga et inventione",
+  "corpus": "Philo",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR"
+  ]
+ },
+ {
+  "node": "Philo De gigantibus",
+  "corpus": "Philo",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR"
+  ]
+ },
+ {
+  "node": "Philo De migratione Abrahami",
+  "corpus": "Philo",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR"
+  ]
+ },
+ {
+  "node": "Philo De mutatione nominum",
+  "corpus": "Philo",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR"
+  ]
+ },
+ {
+  "node": "Philo De opificio mundi",
+  "corpus": "Philo",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR"
+  ]
+ },
+ {
+  "node": "Philo De plantatione",
+  "corpus": "Philo",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR"
+  ]
+ },
+ {
+  "node": "Philo De posteritate Caini",
+  "corpus": "Philo",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR"
+  ]
+ },
+ {
+  "node": "Philo De praemiis et poenis",
+  "corpus": "Philo",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR"
+  ]
+ },
+ {
+  "node": "Philo De sacrificiis Abelis et Caini",
+  "corpus": "Philo",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR"
+  ]
+ },
+ {
+  "node": "Philo De sobrietate",
+  "corpus": "Philo",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR"
+  ]
+ },
+ {
+  "node": "Philo De somniis",
+  "corpus": "Philo",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR"
+  ]
+ },
+ {
+  "node": "Philo De specialibus legibus",
+  "corpus": "Philo",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR"
+  ]
+ },
+ {
+  "node": "Philo De virtutibus",
+  "corpus": "Philo",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR"
+  ]
+ },
+ {
+  "node": "Philo De vita Mosis",
+  "corpus": "Philo",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR"
+  ]
+ },
+ {
+  "node": "Philo De vita contemplativa",
+  "corpus": "Philo",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR"
+  ]
+ },
+ {
+  "node": "Philo In Flaccum",
+  "corpus": "Philo",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR"
+  ]
+ },
+ {
+  "node": "Philo Legatio ad Gaium",
+  "corpus": "Philo",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR"
+  ]
+ },
+ {
+  "node": "Philo Legum allegoriarum",
+  "corpus": "Philo",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR"
+  ]
+ },
+ {
+  "node": "Philo Quis rerum divinarum heres sit",
+  "corpus": "Philo",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR"
+  ]
+ },
+ {
+  "node": "Philo Quod deterius potiori insidiari soleat",
+  "corpus": "Philo",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR"
+  ]
+ },
+ {
+  "node": "Philo Quod deus sit immutabilis",
+  "corpus": "Philo",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR"
+  ]
+ },
+ {
+  "node": "Philo Quod omnis probus liber sit",
+  "corpus": "Philo",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR"
+  ]
+ },
+ {
+  "node": "Josephus Against Apion",
+  "corpus": "Josephus",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR"
+  ]
+ },
+ {
+  "node": "Josephus Antiquities",
+  "corpus": "Josephus",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR"
+  ]
+ },
+ {
+  "node": "Josephus Life",
+  "corpus": "Josephus",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR"
+  ]
+ },
+ {
+  "node": "Josephus War",
+  "corpus": "Josephus",
+  "seen_by_symmetric": [
+   "CFG",
+   "PHR"
+  ]
+ },
+ {
+  "node": "Plato Republic",
+  "corpus": "other",
+  "seen_by_symmetric": []
+ },
+ {
+  "node": "Sibyllines",
+  "corpus": "other",
+  "seen_by_symmetric": []
+ },
+ {
+  "node": "Testaments",
+  "corpus": "other",
+  "seen_by_symmetric": []
+ }
+]

@@ -1,0 +1,40 @@
+# Burton (ICC Galatians, Edinburgh 1920) and Lightfoot (St Paul's Epistle to the Galatians, 10th ed., London 1890): their judgements on the
+# text of each formal quotation in Galatians.
+# Neither commentary has a table of the Old Testament's use. Burton's Index III ("Biblical passages, not in Galatians, discussed in this
+# commentary") and Lightfoot's general index list only passages commented on, and those are the formal quotations, which WH
+# already carries. What the two add is a judgement, quotation by quotation, on which text Paul's words stand on; that is this layer.
+# Read from the seated text layers (alexanarch data/corpora/burton-galatians-icc-1920, criticalexegetic0035burt; lightfoot-pauline-1873-1890,
+# saintpaulsepistl00lighuoft). The notes are prose and the OCR reads cleanly; the Greek in it is garbled and is not used. Pages are taken from
+# the running heads and agree with each commentator's index wherever the index names the passage (Burton: Gen 12:3 p. 160 f., Gen 13:15 p. 181 f.,
+# Gen 21:10 p. 267, Lev 18:5 p. 167, Lev 19:18 p. 296, Deut 27:26 p. 164, Isa 54:1 p. 264, Hab 2:4 p. 166 f.; Lightfoot: Deut 21:23 p. 152 sq.,
+# Hab 2:4 p. 156, Deut 27:26 iii. 10, Gen 21:9-10 iv. 29-30, Ex 12:40 iii. 17). Read by TACHYON (Claude Opus 5.5), 2026-12-05.
+# Format: SOURCE | GAL <ch:v> | <OT loci> | <pages> | <judgement> | <the commentator's words, short>
+# Judgements: LXX (Paul follows the Septuagint) · LXX, adapted (follows it with changes Paul makes) · LXX against the Hebrew (the Septuagint
+# differs from the Hebrew and Paul has the Septuagint's reading) · LXX = Hebrew (the two agree, so the quotation cannot show which) ·
+# free citation · LXX text uncertain · no judgement on the text (the commentator names the passage and does not judge its form)
+
+BURTON | GAL 2:16 | Ps 142 (143):2 | 123–124 | LXX, adapted | "following substantially the Lxx (which itself renders the Hebrew exactly)", ἐνώπιόν σου omitted and πᾶσα σάρξ for πᾶς ζῶν; ἐξ ἔργων νόμου "are not in the psalm"
+BURTON | GAL 3:6 | Gen 15:6 | 153–154 | no judgement on the text | λογίζομαι "is the translation of חשב" in the LXX; the form of the quotation is not discussed
+BURTON | GAL 3:8 | Gen 12:3; Gen 18:18 | 160–161 | LXX against the Hebrew | "follows the Lxx of Gen 12:3, but ... substitutes πάντα τὰ ἔθνη of Gen 18:18"; "in following the Lxx with the passive ... the apostle has probably missed the meaning of the Hebrew"
+BURTON | GAL 3:10 | Deut 27:26 | 164 | LXX, adapted | "with variations that do not materially affect the sense"
+BURTON | GAL 3:11 | Hab 2:4 | 166–167 | LXX | "he took the passage at what was for him the face value of the Lxx translation"
+BURTON | GAL 3:12 | Lev 18:5 | 167 | no judgement on the text | "this statement of O.T. (Lev 18:5), which the apostle takes as a statement of the principle of legalism"
+BURTON | GAL 3:13 | Deut 21:23 | 173–175 | LXX, adapted | "the omission of the ὑπὸ θεοῦ of the Lxx naturally implies the carrying forward of a reference to the law"
+BURTON | GAL 3:16 | Gen 13:15; Gen 17:7; Gen 17:8 | 181–182 | no judgement on the text | "In the original passage, Gen 13:15, 17:7, 8"
+BURTON | GAL 3:17 | Ex 12:40 | 183–184 | LXX against the Hebrew | the 430 years "derived by the apostle from Exod 12:40", where the Hebrew has the time in Egypt and the Vatican LXX, "with which agrees also the Samaritan Pentateuch", adds καὶ ἐν γῇ Χανάαν, "for which there is no equivalent in Hebrew"
+BURTON | GAL 4:27 | Is 54:1 | 264 | LXX against the Hebrew | "follows exactly the text of the Lxx (BℵAQ), which neglects to translate the רנה, 'rejoicing,' 'singing,' of the Hebrew"
+BURTON | GAL 4:30 | Gen 21:10 | 267 | LXX, adapted | "follows the Lxx except that it omits ταύτην ... and substitutes τῆς ἐλευθέρας for μου Ἰσαάκ"
+BURTON | GAL 5:14 | Lev 19:18 | 296 | LXX | "quoted from Lev 19:18, following the Lxx"
+
+LIGHTFOOT | GAL 2:16 | Ps 142 (143):2 | 115–116 | free citation | "a free citation of Psalm cxliii. 2"
+LIGHTFOOT | GAL 3:6 | Gen 15:6 | 136 | LXX against the Hebrew | "from the Lxx of Gen xv. 6. The Hebrew has in the second clause ... '(He) imputed it'"; "quoted as in the Lxx also in Rom iv. 3, James ii. 23, Clem. Rom. § 10, Justin"
+LIGHTFOOT | GAL 3:8 | Gen 12:3; Gen 18:18 | 137 | LXX = Hebrew | "A fusion of the two passages ... in both of which the Lxx agrees with the Hebrew"
+LIGHTFOOT | GAL 3:10 | Deut 27:26 | 138 | LXX against the Hebrew | "a slight modification is introduced by St Paul"; "The words πᾶς, πᾶσιν, are absent in the Hebrew, though the former is found in the Peshito, and the latter in the Samar. Pentat."
+LIGHTFOOT | GAL 3:11 | Hab 2:4 | 138; 156 | LXX text uncertain | the LXX's μου stands in different places in the MSS; if it "had no place in the original text of the lxx ... St Paul may have quoted directly from the lxx"; in the first clause "the Lxx ... differs widely from the Hebrew"
+LIGHTFOOT | GAL 3:12 | Lev 18:5 | 138 | LXX = Hebrew | "substantially the same as in Heb., Syr., Samar. Pent., and Lxx"
+LIGHTFOOT | GAL 3:13 | Deut 21:23 | 139; 152–154 | no judgement on the text | the LXX is set out (κεκατηραμένος ὑπὸ θεοῦ ...); the detached note on the passage treats the ambiguity of the Hebrew and its use in Jewish and Christian controversy
+LIGHTFOOT | GAL 3:16 | Gen 13:15; Gen 17:8 | 142 | no judgement on the text | "These considerations restrict the reference to Gen xiii. 15, xvii. 8"
+LIGHTFOOT | GAL 3:17 | Ex 12:40 | 143 | LXX against the Hebrew | "The Hebrew text in both passages implies that the residence in Egypt occupied the whole time. In the latter however the Lxx inserts words so as to include the sojourn of the patriarchs in Canaan"
+LIGHTFOOT | GAL 4:27 | Is 54:1 | 182 | LXX | "from the Lxx where some few texts add καὶ τέρπου after βόησον with the Hebrew"
+LIGHTFOOT | GAL 4:30 | Gen 21:10 | 184 | LXX, adapted | "taken from the Lxx which again is a close translation of the Hebrew"; at the end Paul "has substituted ... in order to adapt it to his own context"
+LIGHTFOOT | GAL 5:14 | Lev 19:18 | 209 | no judgement on the text | "In the original text (Lev xix. 18) the word 'neighbour' is apparently restricted to the Jewish people"
