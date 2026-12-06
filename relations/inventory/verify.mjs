@@ -1,0 +1,7 @@
+import fs from 'node:fs';
+import {execFileSync} from 'node:child_process';
+import {createHash} from 'node:crypto';
+import {parse,project} from './core.mjs';
+const d=new URL('./',import.meta.url);const m=JSON.parse(fs.readFileSync(new URL('manifest.json',d),'utf8'));const idx={version:m.version,sourceCommit:m.sourceCommit,works:{},unplaced:{}};
+for(const s of m.sources.filter(s=>s.status==='indexed')){const raw=execFileSync('git',['show',m.sourceCommit+':'+s.path],{maxBuffer:64*1024*1024});const h=createHash('sha1').update('blob '+raw.length+'\0').update(raw).digest('hex');if(h!==s.blob)throw Error('blob mismatch '+s.id);const rows=parse(s,raw.toString('utf8'));if(rows.length!==s.count)throw Error('row count '+s.id);const seen=new Set();for(const row of rows){const p=project(s,row);if(seen.has(p.id))throw Error('duplicate '+p.id);seen.add(p.id);if(!p.participants.length)idx.unplaced[s.id]=(idx.unplaced[s.id]||0)+1;for(const w of new Set(p.participants.map(x=>x.work))){const x=idx.works[w]??={};(x[s.id]??=[]).push(row.key)}}}
+const old=JSON.parse(fs.readFileSync(new URL('work-index.json',d),'utf8'));const norm=x=>Array.isArray(x)?x.map(norm):x&&typeof x==='object'?Object.fromEntries(Object.keys(x).sort().map(k=>[k,norm(x[k])])):x;if(JSON.stringify(norm(old))!==JSON.stringify(norm(idx)))throw Error('index mismatch');console.log('PASS: blob, row count, unique record id, work index round trip');
