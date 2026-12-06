@@ -1,0 +1,1701 @@
+{
+  "selection": "C01-C07 consecutive prefix, exploratory; normalized rdgGrp equality, not verbatim or proof of same operation",
+  "totals": [
+    {
+      "path": "spine_C01.xml",
+      "sha": "24b4bb0b7513b9e77061f9988e85ba741e564710",
+      "n": 17,
+      "thomasChanged": 0,
+      "bothChanged": 0,
+      "agreement": 0,
+      "novelAgreement": 0
+    },
+    {
+      "path": "spine_C02.xml",
+      "sha": "53497e4662c375315fc76187980c9ee5c1b41bc6",
+      "n": 31,
+      "thomasChanged": 2,
+      "bothChanged": 0,
+      "agreement": 0,
+      "novelAgreement": 0
+    },
+    {
+      "path": "spine_C03.xml",
+      "sha": "045032aa2de2472dd281c2260b5855894505ef84",
+      "n": 46,
+      "thomasChanged": 4,
+      "bothChanged": 3,
+      "agreement": 0,
+      "novelAgreement": 0
+    },
+    {
+      "path": "spine_C04.xml",
+      "sha": "a17f3c109390cb4f131ebcad24144dab5b59599a",
+      "n": 32,
+      "thomasChanged": 5,
+      "bothChanged": 1,
+      "agreement": 0,
+      "novelAgreement": 0
+    },
+    {
+      "path": "spine_C05.xml",
+      "sha": "098ea60e9236d16b27e7bc4701578270010adb40",
+      "n": 29,
+      "thomasChanged": 4,
+      "bothChanged": 1,
+      "agreement": 0,
+      "novelAgreement": 0
+    },
+    {
+      "path": "spine_C06.xml",
+      "sha": "066a40a7eca7c919670b166b9d52838d77facee1",
+      "n": 40,
+      "thomasChanged": 4,
+      "bothChanged": 2,
+      "agreement": 1,
+      "novelAgreement": 1
+    },
+    {
+      "path": "spine_C07.xml",
+      "sha": "ef19adc9621cca16f290d781b1b700106e773e39",
+      "n": 38,
+      "thomasChanged": 3,
+      "bothChanged": 3,
+      "agreement": 0,
+      "novelAgreement": 0
+    }
+  ],
+  "rows": [
+    {
+      "id": "C01_app1",
+      "a": "C01_app1_rg1",
+      "b": "C01_app1_rg1",
+      "c": "C01_app1_rg1",
+      "d": "C01_app1_rg1"
+    },
+    {
+      "id": "C01_app2",
+      "a": "C01_app2_rg2",
+      "b": "C01_app2_rg2",
+      "c": "C01_app2_rg2",
+      "d": "C01_app2_rg1"
+    },
+    {
+      "id": "C01_app3",
+      "a": "C01_app3_rg1",
+      "b": "C01_app3_rg1",
+      "c": "C01_app3_rg1",
+      "d": "C01_app3_rg1"
+    },
+    {
+      "id": "C01_app4",
+      "a": "C01_app4_rg1",
+      "b": "C01_app4_rg1",
+      "c": "C01_app4_rg2",
+      "d": "C01_app4_rg2"
+    },
+    {
+      "id": "C01_app5",
+      "a": "C01_app5_rg1",
+      "b": "C01_app5_rg1",
+      "c": "C01_app5_rg1",
+      "d": "C01_app5_rg1"
+    },
+    {
+      "id": "C01_app6",
+      "a": "C01_app6_rg1",
+      "b": "C01_app6_rg1",
+      "c": "C01_app6_rg1",
+      "d": "C01_app6_rg2"
+    },
+    {
+      "id": "C01_app7",
+      "a": "C01_app7_rg1",
+      "b": "C01_app7_rg1",
+      "c": "C01_app7_rg1",
+      "d": "C01_app7_rg1"
+    },
+    {
+      "id": "C01_app8",
+      "a": "C01_app8_rg1",
+      "b": "C01_app8_rg1",
+      "c": "C01_app8_rg2",
+      "d": "C01_app8_rg3"
+    },
+    {
+      "id": "C01_app9",
+      "a": "C01_app9_rg1",
+      "b": "C01_app9_rg1",
+      "c": "C01_app9_rg1",
+      "d": "C01_app9_rg1"
+    },
+    {
+      "id": "C01_app10",
+      "a": "C01_app10_rg1",
+      "b": "C01_app10_rg1",
+      "c": "C01_app10_rg2",
+      "d": "C01_app10_rg3"
+    },
+    {
+      "id": "C01_app11",
+      "a": "C01_app11_rg1",
+      "b": "C01_app11_rg1",
+      "c": "C01_app11_rg1",
+      "d": "C01_app11_rg_empty"
+    },
+    {
+      "id": "C01_app12",
+      "a": "C01_app12_rg1",
+      "b": "C01_app12_rg1",
+      "c": "C01_app12_rg1",
+      "d": "C01_app12_rg1"
+    },
+    {
+      "id": "C01_app13",
+      "a": "C01_app13_rg1",
+      "b": "C01_app13_rg1",
+      "c": "C01_app13_rg2",
+      "d": "C01_app13_rg2"
+    },
+    {
+      "id": "C01_app14",
+      "a": "C01_app14_rg1",
+      "b": "C01_app14_rg1",
+      "c": "C01_app14_rg1",
+      "d": "C01_app14_rg1"
+    },
+    {
+      "id": "C01_app15",
+      "a": "C01_app15_rg1",
+      "b": "C01_app15_rg1",
+      "c": "C01_app15_rg2",
+      "d": "C01_app15_rg1"
+    },
+    {
+      "id": "C01_app16",
+      "a": "C01_app16_rg1",
+      "b": "C01_app16_rg1",
+      "c": "C01_app16_rg1",
+      "d": "C01_app16_rg1"
+    },
+    {
+      "id": "C01_app17",
+      "a": "C01_app17_rg1",
+      "b": "C01_app17_rg1",
+      "c": "C01_app17_rg1",
+      "d": "C01_app17_rg2"
+    },
+    {
+      "id": "C02_app1",
+      "a": "C02_app1_rg1",
+      "b": "C02_app1_rg1",
+      "c": "C02_app1_rg1",
+      "d": "C02_app1_rg1"
+    },
+    {
+      "id": "C02_app2",
+      "a": "C02_app2_rg1",
+      "b": "C02_app2_rg1",
+      "c": "C02_app2_rg2",
+      "d": "C02_app2_rg2"
+    },
+    {
+      "id": "C02_app3",
+      "a": "C02_app3_rg1",
+      "b": "C02_app3_rg1",
+      "c": "C02_app3_rg1",
+      "d": "C02_app3_rg1"
+    },
+    {
+      "id": "C02_app4",
+      "a": "C02_app4_rg1",
+      "b": "C02_app4_rg1",
+      "c": "C02_app4_rg3",
+      "d": "C02_app4_rg2"
+    },
+    {
+      "id": "C02_app5",
+      "a": "C02_app5_rg1",
+      "b": "C02_app5_rg1",
+      "c": "C02_app5_rg1",
+      "d": "C02_app5_rg1"
+    },
+    {
+      "id": "C02_app6",
+      "a": "C02_app6_rg2",
+      "b": "C02_app6_rg1",
+      "c": "C02_app6_rg2",
+      "d": "C02_app6_rg2"
+    },
+    {
+      "id": "C02_app7",
+      "a": "C02_app7_rg1",
+      "b": "C02_app7_rg1",
+      "c": "C02_app7_rg1",
+      "d": "C02_app7_rg1"
+    },
+    {
+      "id": "C02_app8",
+      "a": "C02_app8_rg2",
+      "b": "C02_app8_rg2",
+      "c": "C02_app8_rg1",
+      "d": "C02_app8_rg1"
+    },
+    {
+      "id": "C02_app9",
+      "a": "C02_app9_rg1",
+      "b": "C02_app9_rg1",
+      "c": "C02_app9_rg1",
+      "d": "C02_app9_rg1"
+    },
+    {
+      "id": "C02_app10",
+      "a": "C02_app10_rg2",
+      "b": "C02_app10_rg1",
+      "c": "C02_app10_rg2",
+      "d": "C02_app10_rg2"
+    },
+    {
+      "id": "C02_app11",
+      "a": "C02_app11_rg1",
+      "b": "C02_app11_rg1",
+      "c": "C02_app11_rg1",
+      "d": "C02_app11_rg1"
+    },
+    {
+      "id": "C02_app12",
+      "a": "C02_app12_rg2",
+      "b": "C02_app12_rg2",
+      "c": "C02_app12_rg2",
+      "d": "C02_app12_rg1"
+    },
+    {
+      "id": "C02_app13",
+      "a": "C02_app13_rg1",
+      "b": "C02_app13_rg1",
+      "c": "C02_app13_rg1",
+      "d": "C02_app13_rg1"
+    },
+    {
+      "id": "C02_app14",
+      "a": "C02_app14_rg1",
+      "b": "C02_app14_rg1",
+      "c": "C02_app14_rg1",
+      "d": "C02_app14_rg2"
+    },
+    {
+      "id": "C02_app15",
+      "a": "C02_app15_rg1",
+      "b": "C02_app15_rg1",
+      "c": "C02_app15_rg1",
+      "d": "C02_app15_rg1"
+    },
+    {
+      "id": "C02_app16",
+      "a": "C02_app16_rg1",
+      "b": "C02_app16_rg1",
+      "c": "C02_app16_rg2",
+      "d": "C02_app16_rg2"
+    },
+    {
+      "id": "C02_app17",
+      "a": "C02_app17_rg1",
+      "b": "C02_app17_rg1",
+      "c": "C02_app17_rg1",
+      "d": "C02_app17_rg1"
+    },
+    {
+      "id": "C02_app18",
+      "a": "C02_app18_rg2",
+      "b": "C02_app18_rg2",
+      "c": "C02_app18_rg2",
+      "d": "C02_app18_rg1"
+    },
+    {
+      "id": "C02_app19",
+      "a": "C02_app19_rg1",
+      "b": "C02_app19_rg1",
+      "c": "C02_app19_rg1",
+      "d": "C02_app19_rg1"
+    },
+    {
+      "id": "C02_app20",
+      "a": "C02_app20_rg2",
+      "b": "C02_app20_rg2",
+      "c": "C02_app20_rg2",
+      "d": "C02_app20_rg1"
+    },
+    {
+      "id": "C02_app21",
+      "a": "C02_app21_rg1",
+      "b": "C02_app21_rg1",
+      "c": "C02_app21_rg1",
+      "d": "C02_app21_rg1"
+    },
+    {
+      "id": "C02_app22",
+      "a": "C02_app22_rg2",
+      "b": "C02_app22_rg2",
+      "c": "C02_app22_rg2",
+      "d": "C02_app22_rg1"
+    },
+    {
+      "id": "C02_app23",
+      "a": "C02_app23_rg1",
+      "b": "C02_app23_rg1",
+      "c": "C02_app23_rg1",
+      "d": "C02_app23_rg1"
+    },
+    {
+      "id": "C02_app24",
+      "a": "C02_app24_rg1",
+      "b": "C02_app24_rg1",
+      "c": "C02_app24_rg1",
+      "d": "C02_app24_rg2"
+    },
+    {
+      "id": "C02_app25",
+      "a": "C02_app25_rg1",
+      "b": "C02_app25_rg1",
+      "c": "C02_app25_rg1",
+      "d": "C02_app25_rg1"
+    },
+    {
+      "id": "C02_app26",
+      "a": "C02_app26_rg1",
+      "b": "C02_app26_rg1",
+      "c": "C02_app26_rg2",
+      "d": "C02_app26_rg1"
+    },
+    {
+      "id": "C02_app27",
+      "a": "C02_app27_rg1",
+      "b": "C02_app27_rg1",
+      "c": "C02_app27_rg1",
+      "d": "C02_app27_rg1"
+    },
+    {
+      "id": "C02_app28",
+      "a": "C02_app28_rg2",
+      "b": "C02_app28_rg2",
+      "c": "C02_app28_rg2",
+      "d": "C02_app28_rg1"
+    },
+    {
+      "id": "C02_app29",
+      "a": "C02_app29_rg1",
+      "b": "C02_app29_rg1",
+      "c": "C02_app29_rg1",
+      "d": "C02_app29_rg1"
+    },
+    {
+      "id": "C02_app30",
+      "a": "C02_app30_rg1",
+      "b": "C02_app30_rg1",
+      "c": "C02_app30_rg_empty",
+      "d": "C02_app30_rg_empty"
+    },
+    {
+      "id": "C02_app31",
+      "a": "C02_app31_rg1",
+      "b": "C02_app31_rg1",
+      "c": "C02_app31_rg1",
+      "d": "C02_app31_rg1"
+    },
+    {
+      "id": "C03_app1",
+      "a": "C03_app1_rg1",
+      "b": "C03_app1_rg1",
+      "c": "C03_app1_rg1",
+      "d": "C03_app1_rg1"
+    },
+    {
+      "id": "C03_app2",
+      "a": "C03_app2_rg3",
+      "b": "C03_app2_rg3",
+      "c": "C03_app2_rg2",
+      "d": "C03_app2_rg1"
+    },
+    {
+      "id": "C03_app3",
+      "a": "C03_app3_rg1",
+      "b": "C03_app3_rg1",
+      "c": "C03_app3_rg1",
+      "d": "C03_app3_rg1"
+    },
+    {
+      "id": "C03_app4",
+      "a": "C03_app4_rg2",
+      "b": "C03_app4_rg2",
+      "c": "C03_app4_rg2",
+      "d": "C03_app4_rg1"
+    },
+    {
+      "id": "C03_app5",
+      "a": "C03_app5_rg1",
+      "b": "C03_app5_rg1",
+      "c": "C03_app5_rg1",
+      "d": "C03_app5_rg1"
+    },
+    {
+      "id": "C03_app6",
+      "a": "C03_app6_rg1",
+      "b": "C03_app6_rg1",
+      "c": "C03_app6_rg1",
+      "d": "C03_app6_rg2"
+    },
+    {
+      "id": "C03_app7",
+      "a": "C03_app7_rg1",
+      "b": "C03_app7_rg1",
+      "c": "C03_app7_rg1",
+      "d": "C03_app7_rg1"
+    },
+    {
+      "id": "C03_app8",
+      "a": "C03_app8_rg2",
+      "b": "C03_app8_rg2",
+      "c": "C03_app8_rg2",
+      "d": "C03_app8_rg1"
+    },
+    {
+      "id": "C03_app9",
+      "a": "C03_app9_rg1",
+      "b": "C03_app9_rg1",
+      "c": "C03_app9_rg1",
+      "d": "C03_app9_rg1"
+    },
+    {
+      "id": "C03_app10",
+      "a": "C03_app10_rg1",
+      "b": "C03_app10_rg1",
+      "c": "C03_app10_rg1",
+      "d": "C03_app10_rg2"
+    },
+    {
+      "id": "C03_app11",
+      "a": "C03_app11_rg1",
+      "b": "C03_app11_rg1",
+      "c": "C03_app11_rg1",
+      "d": "C03_app11_rg1"
+    },
+    {
+      "id": "C03_app12",
+      "a": "C03_app12_rg1",
+      "b": "C03_app12_rg1",
+      "c": "C03_app12_rg1",
+      "d": "C03_app12_rg2"
+    },
+    {
+      "id": "C03_app13",
+      "a": "C03_app13_rg1",
+      "b": "C03_app13_rg1",
+      "c": "C03_app13_rg1",
+      "d": "C03_app13_rg1"
+    },
+    {
+      "id": "C03_app14",
+      "a": "C03_app14_rg2",
+      "b": "C03_app14_rg2",
+      "c": "C03_app14_rg1",
+      "d": "C03_app14_rg1"
+    },
+    {
+      "id": "C03_app15",
+      "a": "C03_app15_rg1",
+      "b": "C03_app15_rg1",
+      "c": "C03_app15_rg1",
+      "d": "C03_app15_rg1"
+    },
+    {
+      "id": "C03_app16",
+      "a": "C03_app16_rg1",
+      "b": "C03_app16_rg1",
+      "c": "C03_app16_rg1",
+      "d": "C03_app16_rg2"
+    },
+    {
+      "id": "C03_app17",
+      "a": "C03_app17_rg2",
+      "b": "C03_app17_rg1",
+      "c": "C03_app17_rg2",
+      "d": "C03_app17_rg_empty"
+    },
+    {
+      "id": "C03_app18",
+      "a": "C03_app18_rg1",
+      "b": "C03_app18_rg1",
+      "c": "C03_app18_rg1",
+      "d": "C03_app18_rg1"
+    },
+    {
+      "id": "C03_app19",
+      "a": "C03_app19_rg1",
+      "b": "C03_app19_rg1",
+      "c": "C03_app19_rg1",
+      "d": "C03_app19_rg2"
+    },
+    {
+      "id": "C03_app20",
+      "a": "C03_app20_rg1",
+      "b": "C03_app20_rg1",
+      "c": "C03_app20_rg1",
+      "d": "C03_app20_rg1"
+    },
+    {
+      "id": "C03_app21",
+      "a": "C03_app21_rg1",
+      "b": "C03_app21_rg1",
+      "c": "C03_app21_rg2",
+      "d": "C03_app21_rg1"
+    },
+    {
+      "id": "C03_app22",
+      "a": "C03_app22_rg1",
+      "b": "C03_app22_rg1",
+      "c": "C03_app22_rg1",
+      "d": "C03_app22_rg1"
+    },
+    {
+      "id": "C03_app23",
+      "a": "C03_app23_rg1",
+      "b": "C03_app23_rg1",
+      "c": "C03_app23_rg1",
+      "d": "C03_app23_rg2"
+    },
+    {
+      "id": "C03_app24",
+      "a": "C03_app24_rg2",
+      "b": "C03_app24_rg1",
+      "c": "C03_app24_rg2",
+      "d": "C03_app24_rg_empty"
+    },
+    {
+      "id": "C03_app25",
+      "a": "C03_app25_rg1",
+      "b": "C03_app25_rg1",
+      "c": "C03_app25_rg1",
+      "d": "C03_app25_rg_empty"
+    },
+    {
+      "id": "C03_app26",
+      "a": "C03_app26_rg2",
+      "b": "C03_app26_rg1",
+      "c": "C03_app26_rg2",
+      "d": "C03_app26_rg_empty"
+    },
+    {
+      "id": "C03_app27",
+      "a": "C03_app27_rg1",
+      "b": "C03_app27_rg1",
+      "c": "C03_app27_rg1",
+      "d": "C03_app27_rg1"
+    },
+    {
+      "id": "C03_app28",
+      "a": "C03_app28_rg1",
+      "b": "C03_app28_rg1",
+      "c": "C03_app28_rg1",
+      "d": "C03_app28_rg2"
+    },
+    {
+      "id": "C03_app29",
+      "a": "C03_app29_rg1",
+      "b": "C03_app29_rg1",
+      "c": "C03_app29_rg1",
+      "d": "C03_app29_rg1"
+    },
+    {
+      "id": "C03_app30",
+      "a": "C03_app30_rg1",
+      "b": "C03_app30_rg1",
+      "c": "C03_app30_rg1",
+      "d": "C03_app30_rg2"
+    },
+    {
+      "id": "C03_app31",
+      "a": "C03_app31_rg1",
+      "b": "C03_app31_rg1",
+      "c": "C03_app31_rg1",
+      "d": "C03_app31_rg1"
+    },
+    {
+      "id": "C03_app32",
+      "a": "C03_app32_rg2",
+      "b": "C03_app32_rg2",
+      "c": "C03_app32_rg1",
+      "d": "C03_app32_rg1"
+    },
+    {
+      "id": "C03_app33",
+      "a": "C03_app33_rg1",
+      "b": "C03_app33_rg1",
+      "c": "C03_app33_rg1",
+      "d": "C03_app33_rg1"
+    },
+    {
+      "id": "C03_app34",
+      "a": "C03_app34_rg2",
+      "b": "C03_app34_rg2",
+      "c": "C03_app34_rg1",
+      "d": "C03_app34_rg1"
+    },
+    {
+      "id": "C03_app35",
+      "a": "C03_app35_rg1",
+      "b": "C03_app35_rg1",
+      "c": "C03_app35_rg1",
+      "d": "C03_app35_rg1"
+    },
+    {
+      "id": "C03_app36",
+      "a": "C03_app36_rg1",
+      "b": "C03_app36_rg1",
+      "c": "C03_app36_rg1",
+      "d": "C03_app36_rg2"
+    },
+    {
+      "id": "C03_app37",
+      "a": "C03_app37_rg1",
+      "b": "C03_app37_rg1",
+      "c": "C03_app37_rg1",
+      "d": "C03_app37_rg1"
+    },
+    {
+      "id": "C03_app38",
+      "a": "C03_app38_rg1",
+      "b": "C03_app38_rg2",
+      "c": "C03_app38_rg1",
+      "d": "C03_app38_rg1"
+    },
+    {
+      "id": "C03_app39",
+      "a": "C03_app39_rg2",
+      "b": "C03_app39_rg2",
+      "c": "C03_app39_rg2",
+      "d": "C03_app39_rg1"
+    },
+    {
+      "id": "C03_app40",
+      "a": "C03_app40_rg1",
+      "b": "C03_app40_rg1",
+      "c": "C03_app40_rg1",
+      "d": "C03_app40_rg1"
+    },
+    {
+      "id": "C03_app41",
+      "a": "C03_app41_rg1",
+      "b": "C03_app41_rg1",
+      "c": "C03_app41_rg1",
+      "d": "C03_app41_rg2"
+    },
+    {
+      "id": "C03_app42",
+      "a": "C03_app42_rg1",
+      "b": "C03_app42_rg1",
+      "c": "C03_app42_rg1",
+      "d": "C03_app42_rg2"
+    },
+    {
+      "id": "C03_app43",
+      "a": "C03_app43_rg1",
+      "b": "C03_app43_rg1",
+      "c": "C03_app43_rg1",
+      "d": "C03_app43_rg_empty"
+    },
+    {
+      "id": "C03_app44",
+      "a": "C03_app44_rg1",
+      "b": "C03_app44_rg1",
+      "c": "C03_app44_rg1",
+      "d": "C03_app44_rg1"
+    },
+    {
+      "id": "C03_app45",
+      "a": "C03_app45_rg1",
+      "b": "C03_app45_rg1",
+      "c": "C03_app45_rg_empty",
+      "d": "C03_app45_rg1"
+    },
+    {
+      "id": "C03_app46",
+      "a": "C03_app46_rg1",
+      "b": "C03_app46_rg1",
+      "c": "C03_app46_rg1",
+      "d": "C03_app46_rg1"
+    },
+    {
+      "id": "C04_app1",
+      "a": "C04_app1_rg1",
+      "b": "C04_app1_rg1",
+      "c": "C04_app1_rg1",
+      "d": "C04_app1_rg1"
+    },
+    {
+      "id": "C04_app2",
+      "a": "C04_app2_rg2",
+      "b": "C04_app2_rg2",
+      "c": "C04_app2_rg2",
+      "d": "C04_app2_rg1"
+    },
+    {
+      "id": "C04_app3",
+      "a": "C04_app3_rg1",
+      "b": "C04_app3_rg1",
+      "c": "C04_app3_rg1",
+      "d": "C04_app3_rg1"
+    },
+    {
+      "id": "C04_app4",
+      "a": "C04_app4_rg1",
+      "b": "C04_app4_rg1",
+      "c": "C04_app4_rg1",
+      "d": "C04_app4_rg2"
+    },
+    {
+      "id": "C04_app5",
+      "a": "C04_app5_rg1",
+      "b": "C04_app5_rg1",
+      "c": "C04_app5_rg1",
+      "d": "C04_app5_rg1"
+    },
+    {
+      "id": "C04_app6",
+      "a": "C04_app6_rg1",
+      "b": "C04_app6_rg1",
+      "c": "C04_app6_rg1",
+      "d": "C04_app6_rg2"
+    },
+    {
+      "id": "C04_app7",
+      "a": "C04_app7_rg1",
+      "b": "C04_app7_rg1",
+      "c": "C04_app7_rg1",
+      "d": "C04_app7_rg1"
+    },
+    {
+      "id": "C04_app8",
+      "a": "C04_app8_rg2",
+      "b": "C04_app8_rg1",
+      "c": "C04_app8_rg2",
+      "d": "C04_app8_rg2"
+    },
+    {
+      "id": "C04_app9",
+      "a": "C04_app9_rg1",
+      "b": "C04_app9_rg1",
+      "c": "C04_app9_rg1",
+      "d": "C04_app9_rg1"
+    },
+    {
+      "id": "C04_app10",
+      "a": "C04_app10_rg2",
+      "b": "C04_app10_rg1",
+      "c": "C04_app10_rg2",
+      "d": "C04_app10_rg2"
+    },
+    {
+      "id": "C04_app11",
+      "a": "C04_app11_rg1",
+      "b": "C04_app11_rg1",
+      "c": "C04_app11_rg1",
+      "d": "C04_app11_rg1"
+    },
+    {
+      "id": "C04_app12",
+      "a": "C04_app12_rg1",
+      "b": "C04_app12_rg2",
+      "c": "C04_app12_rg1",
+      "d": "C04_app12_rg1"
+    },
+    {
+      "id": "C04_app13",
+      "a": "C04_app13_rg2",
+      "b": "C04_app13_rg2",
+      "c": "C04_app13_rg1",
+      "d": "C04_app13_rg1"
+    },
+    {
+      "id": "C04_app14",
+      "a": "C04_app14_rg1",
+      "b": "C04_app14_rg1",
+      "c": "C04_app14_rg1",
+      "d": "C04_app14_rg1"
+    },
+    {
+      "id": "C04_app15",
+      "a": "C04_app15_rg2",
+      "b": "C04_app15_rg1",
+      "c": "C04_app15_rg2",
+      "d": "C04_app15_rg2"
+    },
+    {
+      "id": "C04_app16",
+      "a": "C04_app16_rg1",
+      "b": "C04_app16_rg1",
+      "c": "C04_app16_rg1",
+      "d": "C04_app16_rg1"
+    },
+    {
+      "id": "C04_app17",
+      "a": "C04_app17_rg2",
+      "b": "C04_app17_rg1",
+      "c": "C04_app17_rg2",
+      "d": "C04_app17_rg3"
+    },
+    {
+      "id": "C04_app18",
+      "a": "C04_app18_rg1",
+      "b": "C04_app18_rg1",
+      "c": "C04_app18_rg1",
+      "d": "C04_app18_rg1"
+    },
+    {
+      "id": "C04_app19",
+      "a": "C04_app19_rg2",
+      "b": "C04_app19_rg2",
+      "c": "C04_app19_rg2",
+      "d": "C04_app19_rg1"
+    },
+    {
+      "id": "C04_app20",
+      "a": "C04_app20_rg1",
+      "b": "C04_app20_rg1",
+      "c": "C04_app20_rg1",
+      "d": "C04_app20_rg1"
+    },
+    {
+      "id": "C04_app21",
+      "a": "C04_app21_rg2",
+      "b": "C04_app21_rg2",
+      "c": "C04_app21_rg1",
+      "d": "C04_app21_rg1"
+    },
+    {
+      "id": "C04_app22",
+      "a": "C04_app22_rg1",
+      "b": "C04_app22_rg1",
+      "c": "C04_app22_rg1",
+      "d": "C04_app22_rg1"
+    },
+    {
+      "id": "C04_app23",
+      "a": "C04_app23_rg2",
+      "b": "C04_app23_rg2",
+      "c": "C04_app23_rg1",
+      "d": "C04_app23_rg1"
+    },
+    {
+      "id": "C04_app24",
+      "a": "C04_app24_rg1",
+      "b": "C04_app24_rg1",
+      "c": "C04_app24_rg1",
+      "d": "C04_app24_rg1"
+    },
+    {
+      "id": "C04_app25",
+      "a": "C04_app25_rg2",
+      "b": "C04_app25_rg2",
+      "c": "C04_app25_rg2",
+      "d": "C04_app25_rg1"
+    },
+    {
+      "id": "C04_app26",
+      "a": "C04_app26_rg1",
+      "b": "C04_app26_rg1",
+      "c": "C04_app26_rg1",
+      "d": "C04_app26_rg1"
+    },
+    {
+      "id": "C04_app27",
+      "a": "C04_app27_rg1",
+      "b": "C04_app27_rg1",
+      "c": "C04_app27_rg1",
+      "d": "C04_app27_rg2"
+    },
+    {
+      "id": "C04_app28",
+      "a": "C04_app28_rg1",
+      "b": "C04_app28_rg1",
+      "c": "C04_app28_rg1",
+      "d": "C04_app28_rg1"
+    },
+    {
+      "id": "C04_app29",
+      "a": "C04_app29_rg2",
+      "b": "C04_app29_rg2",
+      "c": "C04_app29_rg1",
+      "d": "C04_app29_rg2"
+    },
+    {
+      "id": "C04_app30",
+      "a": "C04_app30_rg1",
+      "b": "C04_app30_rg1",
+      "c": "C04_app30_rg1",
+      "d": "C04_app30_rg1"
+    },
+    {
+      "id": "C04_app31",
+      "a": "C04_app31_rg1",
+      "b": "C04_app31_rg1",
+      "c": "C04_app31_rg_empty",
+      "d": "C04_app31_rg1"
+    },
+    {
+      "id": "C04_app32",
+      "a": "C04_app32_rg1",
+      "b": "C04_app32_rg1",
+      "c": "C04_app32_rg1",
+      "d": "C04_app32_rg1"
+    },
+    {
+      "id": "C05_app1",
+      "a": "C05_app1_rg1",
+      "b": "C05_app1_rg1",
+      "c": "C05_app1_rg1",
+      "d": "C05_app1_rg1"
+    },
+    {
+      "id": "C05_app2",
+      "a": "C05_app2_rg2",
+      "b": "C05_app2_rg2",
+      "c": "C05_app2_rg2",
+      "d": "C05_app2_rg1"
+    },
+    {
+      "id": "C05_app3",
+      "a": "C05_app3_rg1",
+      "b": "C05_app3_rg1",
+      "c": "C05_app3_rg1",
+      "d": "C05_app3_rg1"
+    },
+    {
+      "id": "C05_app4",
+      "a": "C05_app4_rg2",
+      "b": "C05_app4_rg1",
+      "c": "C05_app4_rg2",
+      "d": "C05_app4_rg2"
+    },
+    {
+      "id": "C05_app5",
+      "a": "C05_app5_rg1",
+      "b": "C05_app5_rg1",
+      "c": "C05_app5_rg1",
+      "d": "C05_app5_rg1"
+    },
+    {
+      "id": "C05_app6",
+      "a": "C05_app6_rg1",
+      "b": "C05_app6_rg1",
+      "c": "C05_app6_rg1",
+      "d": "C05_app6_rg2"
+    },
+    {
+      "id": "C05_app7",
+      "a": "C05_app7_rg1",
+      "b": "C05_app7_rg1",
+      "c": "C05_app7_rg1",
+      "d": "C05_app7_rg1"
+    },
+    {
+      "id": "C05_app8",
+      "a": "C05_app8_rg2",
+      "b": "C05_app8_rg1",
+      "c": "C05_app8_rg2",
+      "d": "C05_app8_rg2"
+    },
+    {
+      "id": "C05_app9",
+      "a": "C05_app9_rg1",
+      "b": "C05_app9_rg1",
+      "c": "C05_app9_rg1",
+      "d": "C05_app9_rg1"
+    },
+    {
+      "id": "C05_app10",
+      "a": "C05_app10_rg2",
+      "b": "C05_app10_rg1",
+      "c": "C05_app10_rg2",
+      "d": "C05_app10_rg2"
+    },
+    {
+      "id": "C05_app11",
+      "a": "C05_app11_rg1",
+      "b": "C05_app11_rg1",
+      "c": "C05_app11_rg1",
+      "d": "C05_app11_rg1"
+    },
+    {
+      "id": "C05_app12",
+      "a": "C05_app12_rg1",
+      "b": "C05_app12_rg1",
+      "c": "C05_app12_rg2",
+      "d": "C05_app12_rg2"
+    },
+    {
+      "id": "C05_app13",
+      "a": "C05_app13_rg1",
+      "b": "C05_app13_rg1",
+      "c": "C05_app13_rg1",
+      "d": "C05_app13_rg1"
+    },
+    {
+      "id": "C05_app14",
+      "a": "C05_app14_rg2",
+      "b": "C05_app14_rg2",
+      "c": "C05_app14_rg1",
+      "d": "C05_app14_rg1"
+    },
+    {
+      "id": "C05_app15",
+      "a": "C05_app15_rg1",
+      "b": "C05_app15_rg1",
+      "c": "C05_app15_rg1",
+      "d": "C05_app15_rg1"
+    },
+    {
+      "id": "C05_app16",
+      "a": "C05_app16_rg2",
+      "b": "C05_app16_rg2",
+      "c": "C05_app16_rg2",
+      "d": "C05_app16_rg1"
+    },
+    {
+      "id": "C05_app17",
+      "a": "C05_app17_rg1",
+      "b": "C05_app17_rg1",
+      "c": "C05_app17_rg1",
+      "d": "C05_app17_rg1"
+    },
+    {
+      "id": "C05_app18",
+      "a": "C05_app18_rg2",
+      "b": "C05_app18_rg2",
+      "c": "C05_app18_rg2",
+      "d": "C05_app18_rg1"
+    },
+    {
+      "id": "C05_app19",
+      "a": "C05_app19_rg1",
+      "b": "C05_app19_rg1",
+      "c": "C05_app19_rg1",
+      "d": "C05_app19_rg1"
+    },
+    {
+      "id": "C05_app20",
+      "a": "C05_app20_rg1",
+      "b": "C05_app20_rg1",
+      "c": "C05_app20_rg1",
+      "d": "C05_app20_rg2"
+    },
+    {
+      "id": "C05_app21",
+      "a": "C05_app21_rg1",
+      "b": "C05_app21_rg1",
+      "c": "C05_app21_rg1",
+      "d": "C05_app21_rg1"
+    },
+    {
+      "id": "C05_app22",
+      "a": "C05_app22_rg2",
+      "b": "C05_app22_rg2",
+      "c": "C05_app22_rg2",
+      "d": "C05_app22_rg1"
+    },
+    {
+      "id": "C05_app23",
+      "a": "C05_app23_rg1",
+      "b": "C05_app23_rg1",
+      "c": "C05_app23_rg1",
+      "d": "C05_app23_rg1"
+    },
+    {
+      "id": "C05_app24",
+      "a": "C05_app24_rg3",
+      "b": "C05_app24_rg3",
+      "c": "C05_app24_rg2",
+      "d": "C05_app24_rg1"
+    },
+    {
+      "id": "C05_app25",
+      "a": "C05_app25_rg1",
+      "b": "C05_app25_rg1",
+      "c": "C05_app25_rg1",
+      "d": "C05_app25_rg1"
+    },
+    {
+      "id": "C05_app26",
+      "a": "C05_app26_rg2",
+      "b": "C05_app26_rg2",
+      "c": "C05_app26_rg2",
+      "d": "C05_app26_rg1"
+    },
+    {
+      "id": "C05_app27",
+      "a": "C05_app27_rg1",
+      "b": "C05_app27_rg1",
+      "c": "C05_app27_rg1",
+      "d": "C05_app27_rg1"
+    },
+    {
+      "id": "C05_app28",
+      "a": "C05_app28_rg2",
+      "b": "C05_app28_rg1",
+      "c": "C05_app28_rg2",
+      "d": "C05_app28_rg_empty"
+    },
+    {
+      "id": "C05_app29",
+      "a": "C05_app29_rg1",
+      "b": "C05_app29_rg1",
+      "c": "C05_app29_rg1",
+      "d": "C05_app29_rg1"
+    },
+    {
+      "id": "C06_app1",
+      "a": "C06_app1_rg1",
+      "b": "C06_app1_rg1",
+      "c": "C06_app1_rg1",
+      "d": "C06_app1_rg1"
+    },
+    {
+      "id": "C06_app2",
+      "a": "C06_app2_rg1",
+      "b": "C06_app2_rg1",
+      "c": "C06_app2_rg1",
+      "d": "C06_app2_rg2"
+    },
+    {
+      "id": "C06_app3",
+      "a": "C06_app3_rg1",
+      "b": "C06_app3_rg1",
+      "c": "C06_app3_rg1",
+      "d": "C06_app3_rg1"
+    },
+    {
+      "id": "C06_app4",
+      "a": "C06_app4_rg1",
+      "b": "C06_app4_rg2",
+      "c": "C06_app4_rg1",
+      "d": "C06_app4_rg1"
+    },
+    {
+      "id": "C06_app5",
+      "a": "C06_app5_rg1",
+      "b": "C06_app5_rg1",
+      "c": "C06_app5_rg1",
+      "d": "C06_app5_rg2"
+    },
+    {
+      "id": "C06_app6",
+      "a": "C06_app6_rg1",
+      "b": "C06_app6_rg1",
+      "c": "C06_app6_rg1",
+      "d": "C06_app6_rg1"
+    },
+    {
+      "id": "C06_app7",
+      "a": "C06_app7_rg1",
+      "b": "C06_app7_rg1",
+      "c": "C06_app7_rg1",
+      "d": "C06_app7_rg2"
+    },
+    {
+      "id": "C06_app8",
+      "a": "C06_app8_rg_empty",
+      "b": "C06_app8_rg1",
+      "c": "C06_app8_rg_empty",
+      "d": "C06_app8_rg1"
+    },
+    {
+      "id": "C06_app9",
+      "a": "C06_app9_rg2",
+      "b": "C06_app9_rg2",
+      "c": "C06_app9_rg2",
+      "d": "C06_app9_rg1"
+    },
+    {
+      "id": "C06_app10",
+      "a": "C06_app10_rg2",
+      "b": "C06_app10_rg1",
+      "c": "C06_app10_rg2",
+      "d": "C06_app10_rg_empty"
+    },
+    {
+      "id": "C06_app11",
+      "a": "C06_app11_rg2",
+      "b": "C06_app11_rg2",
+      "c": "C06_app11_rg1",
+      "d": "C06_app11_rg_empty"
+    },
+    {
+      "id": "C06_app12",
+      "a": "C06_app12_rg1",
+      "b": "C06_app12_rg1",
+      "c": "C06_app12_rg1",
+      "d": "C06_app12_rg1"
+    },
+    {
+      "id": "C06_app13",
+      "a": "C06_app13_rg1",
+      "b": "C06_app13_rg1",
+      "c": "C06_app13_rg1",
+      "d": "C06_app13_rg2"
+    },
+    {
+      "id": "C06_app14",
+      "a": "C06_app14_rg1",
+      "b": "C06_app14_rg1",
+      "c": "C06_app14_rg1",
+      "d": "C06_app14_rg1"
+    },
+    {
+      "id": "C06_app15",
+      "a": "C06_app15_rg1",
+      "b": "C06_app15_rg1",
+      "c": "C06_app15_rg2",
+      "d": "C06_app15_rg2"
+    },
+    {
+      "id": "C06_app16",
+      "a": "C06_app16_rg1",
+      "b": "C06_app16_rg1",
+      "c": "C06_app16_rg1",
+      "d": "C06_app16_rg1"
+    },
+    {
+      "id": "C06_app17",
+      "a": "C06_app17_rg1",
+      "b": "C06_app17_rg1",
+      "c": "C06_app17_rg1",
+      "d": "C06_app17_rg2"
+    },
+    {
+      "id": "C06_app18",
+      "a": "C06_app18_rg1",
+      "b": "C06_app18_rg1",
+      "c": "C06_app18_rg1",
+      "d": "C06_app18_rg1"
+    },
+    {
+      "id": "C06_app19",
+      "a": "C06_app19_rg1",
+      "b": "C06_app19_rg1",
+      "c": "C06_app19_rg1",
+      "d": "C06_app19_rg2"
+    },
+    {
+      "id": "C06_app20",
+      "a": "C06_app20_rg1",
+      "b": "C06_app20_rg1",
+      "c": "C06_app20_rg1",
+      "d": "C06_app20_rg1"
+    },
+    {
+      "id": "C06_app21",
+      "a": "C06_app21_rg2",
+      "b": "C06_app21_rg2",
+      "c": "C06_app21_rg2",
+      "d": "C06_app21_rg1"
+    },
+    {
+      "id": "C06_app22",
+      "a": "C06_app22_rg1",
+      "b": "C06_app22_rg1",
+      "c": "C06_app22_rg1",
+      "d": "C06_app22_rg1"
+    },
+    {
+      "id": "C06_app23",
+      "a": "C06_app23_rg2",
+      "b": "C06_app23_rg2",
+      "c": "C06_app23_rg2",
+      "d": "C06_app23_rg1"
+    },
+    {
+      "id": "C06_app24",
+      "a": "C06_app24_rg1",
+      "b": "C06_app24_rg1",
+      "c": "C06_app24_rg1",
+      "d": "C06_app24_rg1"
+    },
+    {
+      "id": "C06_app25",
+      "a": "C06_app25_rg2",
+      "b": "C06_app25_rg2",
+      "c": "C06_app25_rg2",
+      "d": "C06_app25_rg1"
+    },
+    {
+      "id": "C06_app26",
+      "a": "C06_app26_rg1",
+      "b": "C06_app26_rg1",
+      "c": "C06_app26_rg1",
+      "d": "C06_app26_rg1"
+    },
+    {
+      "id": "C06_app27",
+      "a": "C06_app27_rg1",
+      "b": "C06_app27_rg1",
+      "c": "C06_app27_rg2",
+      "d": "C06_app27_rg2"
+    },
+    {
+      "id": "C06_app28",
+      "a": "C06_app28_rg1",
+      "b": "C06_app28_rg1",
+      "c": "C06_app28_rg1",
+      "d": "C06_app28_rg1"
+    },
+    {
+      "id": "C06_app29",
+      "a": "C06_app29_rg1",
+      "b": "C06_app29_rg1",
+      "c": "C06_app29_rg1",
+      "d": "C06_app29_rg2"
+    },
+    {
+      "id": "C06_app30",
+      "a": "C06_app30_rg1",
+      "b": "C06_app30_rg1",
+      "c": "C06_app30_rg1",
+      "d": "C06_app30_rg1"
+    },
+    {
+      "id": "C06_app31",
+      "a": "C06_app31_rg1",
+      "b": "C06_app31_rg1",
+      "c": "C06_app31_rg1",
+      "d": "C06_app31_rg2"
+    },
+    {
+      "id": "C06_app32",
+      "a": "C06_app32_rg1",
+      "b": "C06_app32_rg1",
+      "c": "C06_app32_rg1",
+      "d": "C06_app32_rg1"
+    },
+    {
+      "id": "C06_app33",
+      "a": "C06_app33_rg2",
+      "b": "C06_app33_rg2",
+      "c": "C06_app33_rg1",
+      "d": "C06_app33_rg1"
+    },
+    {
+      "id": "C06_app34",
+      "a": "C06_app34_rg1",
+      "b": "C06_app34_rg1",
+      "c": "C06_app34_rg1",
+      "d": "C06_app34_rg1"
+    },
+    {
+      "id": "C06_app35",
+      "a": "C06_app35_rg1",
+      "b": "C06_app35_rg1",
+      "c": "C06_app35_rg1",
+      "d": "C06_app35_rg2"
+    },
+    {
+      "id": "C06_app36",
+      "a": "C06_app36_rg1",
+      "b": "C06_app36_rg1",
+      "c": "C06_app36_rg1",
+      "d": "C06_app36_rg1"
+    },
+    {
+      "id": "C06_app37",
+      "a": "C06_app37_rg2",
+      "b": "C06_app37_rg1",
+      "c": "C06_app37_rg2",
+      "d": "C06_app37_rg2"
+    },
+    {
+      "id": "C06_app38",
+      "a": "C06_app38_rg2",
+      "b": "C06_app38_rg2",
+      "c": "C06_app38_rg2",
+      "d": "C06_app38_rg1"
+    },
+    {
+      "id": "C06_app39",
+      "a": "C06_app39_rg1",
+      "b": "C06_app39_rg1",
+      "c": "C06_app39_rg1",
+      "d": "C06_app39_rg1"
+    },
+    {
+      "id": "C06_app40",
+      "a": "C06_app40_rg1",
+      "b": "C06_app40_rg1",
+      "c": "C06_app40_rg1",
+      "d": "C06_app40_rg_empty"
+    },
+    {
+      "id": "C07_app1",
+      "a": "C07_app1_rg1",
+      "b": "C07_app1_rg1",
+      "c": "C07_app1_rg1",
+      "d": "C07_app1_rg1"
+    },
+    {
+      "id": "C07_app2",
+      "a": "C07_app2_rg1",
+      "b": "C07_app2_rg1",
+      "c": "C07_app2_rg1",
+      "d": "C07_app2_rg2"
+    },
+    {
+      "id": "C07_app3",
+      "a": "C07_app3_rg1",
+      "b": "C07_app3_rg1",
+      "c": "C07_app3_rg1",
+      "d": "C07_app3_rg1"
+    },
+    {
+      "id": "C07_app4",
+      "a": "C07_app4_rg2",
+      "b": "C07_app4_rg2",
+      "c": "C07_app4_rg2",
+      "d": "C07_app4_rg1"
+    },
+    {
+      "id": "C07_app5",
+      "a": "C07_app5_rg1",
+      "b": "C07_app5_rg1",
+      "c": "C07_app5_rg1",
+      "d": "C07_app5_rg1"
+    },
+    {
+      "id": "C07_app6",
+      "a": "C07_app6_rg2",
+      "b": "C07_app6_rg2",
+      "c": "C07_app6_rg2",
+      "d": "C07_app6_rg1"
+    },
+    {
+      "id": "C07_app7",
+      "a": "C07_app7_rg1",
+      "b": "C07_app7_rg1",
+      "c": "C07_app7_rg1",
+      "d": "C07_app7_rg1"
+    },
+    {
+      "id": "C07_app8",
+      "a": "C07_app8_rg1",
+      "b": "C07_app8_rg1",
+      "c": "C07_app8_rg1",
+      "d": "C07_app8_rg_empty"
+    },
+    {
+      "id": "C07_app9",
+      "a": "C07_app9_rg1",
+      "b": "C07_app9_rg1",
+      "c": "C07_app9_rg1",
+      "d": "C07_app9_rg1"
+    },
+    {
+      "id": "C07_app10",
+      "a": "C07_app10_rg2",
+      "b": "C07_app10_rg2",
+      "c": "C07_app10_rg2",
+      "d": "C07_app10_rg1"
+    },
+    {
+      "id": "C07_app11",
+      "a": "C07_app11_rg1",
+      "b": "C07_app11_rg1",
+      "c": "C07_app11_rg1",
+      "d": "C07_app11_rg1"
+    },
+    {
+      "id": "C07_app12",
+      "a": "C07_app12_rg2",
+      "b": "C07_app12_rg2",
+      "c": "C07_app12_rg2",
+      "d": "C07_app12_rg1"
+    },
+    {
+      "id": "C07_app13",
+      "a": "C07_app13_rg1",
+      "b": "C07_app13_rg1",
+      "c": "C07_app13_rg1",
+      "d": "C07_app13_rg1"
+    },
+    {
+      "id": "C07_app14",
+      "a": "C07_app14_rg2",
+      "b": "C07_app14_rg2",
+      "c": "C07_app14_rg2",
+      "d": "C07_app14_rg1"
+    },
+    {
+      "id": "C07_app15",
+      "a": "C07_app15_rg1",
+      "b": "C07_app15_rg1",
+      "c": "C07_app15_rg1",
+      "d": "C07_app15_rg1"
+    },
+    {
+      "id": "C07_app16",
+      "a": "C07_app16_rg1",
+      "b": "C07_app16_rg1",
+      "c": "C07_app16_rg1",
+      "d": "C07_app16_rg2"
+    },
+    {
+      "id": "C07_app17",
+      "a": "C07_app17_rg1",
+      "b": "C07_app17_rg1",
+      "c": "C07_app17_rg1",
+      "d": "C07_app17_rg1"
+    },
+    {
+      "id": "C07_app18",
+      "a": "C07_app18_rg1",
+      "b": "C07_app18_rg1",
+      "c": "C07_app18_rg2",
+      "d": "C07_app18_rg2"
+    },
+    {
+      "id": "C07_app19",
+      "a": "C07_app19_rg1",
+      "b": "C07_app19_rg1",
+      "c": "C07_app19_rg1",
+      "d": "C07_app19_rg2"
+    },
+    {
+      "id": "C07_app20",
+      "a": "C07_app20_rg1",
+      "b": "C07_app20_rg1",
+      "c": "C07_app20_rg1",
+      "d": "C07_app20_rg1"
+    },
+    {
+      "id": "C07_app21",
+      "a": "C07_app21_rg1",
+      "b": "C07_app21_rg1",
+      "c": "C07_app21_rg1",
+      "d": "C07_app21_rg2"
+    },
+    {
+      "id": "C07_app22",
+      "a": "C07_app22_rg1",
+      "b": "C07_app22_rg1",
+      "c": "C07_app22_rg1",
+      "d": "C07_app22_rg1"
+    },
+    {
+      "id": "C07_app23",
+      "a": "C07_app23_rg1",
+      "b": "C07_app23_rg1",
+      "c": "C07_app23_rg1",
+      "d": "C07_app23_rg2"
+    },
+    {
+      "id": "C07_app24",
+      "a": "C07_app24_rg1",
+      "b": "C07_app24_rg1",
+      "c": "C07_app24_rg1",
+      "d": "C07_app24_rg1"
+    },
+    {
+      "id": "C07_app25",
+      "a": "C07_app25_rg1",
+      "b": "C07_app25_rg1",
+      "c": "C07_app25_rg2",
+      "d": "C07_app25_rg2"
+    },
+    {
+      "id": "C07_app26",
+      "a": "C07_app26_rg1",
+      "b": "C07_app26_rg1",
+      "c": "C07_app26_rg1",
+      "d": "C07_app26_rg1"
+    },
+    {
+      "id": "C07_app27",
+      "a": "C07_app27_rg1",
+      "b": "C07_app27_rg1",
+      "c": "C07_app27_rg1",
+      "d": "C07_app27_rg_empty"
+    },
+    {
+      "id": "C07_app28",
+      "a": "C07_app28_rg2",
+      "b": "C07_app28_rg1",
+      "c": "C07_app28_rg2",
+      "d": "C07_app28_rg_empty"
+    },
+    {
+      "id": "C07_app29",
+      "a": "C07_app29_rg1",
+      "b": "C07_app29_rg1",
+      "c": "C07_app29_rg1",
+      "d": "C07_app29_rg_empty"
+    },
+    {
+      "id": "C07_app30",
+      "a": "C07_app30_rg2",
+      "b": "C07_app30_rg1",
+      "c": "C07_app30_rg3",
+      "d": "C07_app30_rg_empty"
+    },
+    {
+      "id": "C07_app31",
+      "a": "C07_app31_rg1",
+      "b": "C07_app31_rg1",
+      "c": "C07_app31_rg1",
+      "d": "C07_app31_rg_empty"
+    },
+    {
+      "id": "C07_app32",
+      "a": "C07_app32_rg2",
+      "b": "C07_app32_rg2",
+      "c": "C07_app32_rg1",
+      "d": "C07_app32_rg_empty"
+    },
+    {
+      "id": "C07_app33",
+      "a": "C07_app33_rg1",
+      "b": "C07_app33_rg1",
+      "c": "C07_app33_rg1",
+      "d": "C07_app33_rg_empty"
+    },
+    {
+      "id": "C07_app34",
+      "a": "C07_app34_rg1",
+      "b": "C07_app34_rg1",
+      "c": "C07_app34_rg2",
+      "d": "C07_app34_rg_empty"
+    },
+    {
+      "id": "C07_app35",
+      "a": "C07_app35_rg2",
+      "b": "C07_app35_rg1",
+      "c": "C07_app35_rg2",
+      "d": "C07_app35_rg_empty"
+    },
+    {
+      "id": "C07_app36",
+      "a": "C07_app36_rg1",
+      "b": "C07_app36_rg1",
+      "c": "C07_app36_rg1",
+      "d": "C07_app36_rg_empty"
+    },
+    {
+      "id": "C07_app37",
+      "a": "C07_app37_rg1",
+      "b": "C07_app37_rg1",
+      "c": "C07_app37_rg1",
+      "d": "C07_app37_rg1"
+    },
+    {
+      "id": "C07_app38",
+      "a": "C07_app38_rg1",
+      "b": "C07_app38_rg1",
+      "c": "C07_app38_rg1",
+      "d": "C07_app38_rg2"
+    }
+  ]
+}
