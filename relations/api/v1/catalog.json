@@ -1,5 +1,5 @@
 {
-  "version": "0.2.0",
+  "version": "0.3.0",
   "schema": "RF-RELATIONS-STATIC/1",
   "title": "The New Testament and Its Extended Literature — Total Relations Inventory",
   "status": "static backend with materialized passage-address index; incomplete census; no settled historical orientation",
@@ -22,7 +22,9 @@
     "ubsIndex": "/relations/external/ubs/book-index.json",
     "queryModule": "/relations/api/v1/query.mjs",
     "passageIndex": "/relations/api/v1/passage-index.json",
-    "passageIndexBuilder": "/relations/api/v1/build-passage-index.mjs"
+    "passageIndexBuilder": "/relations/api/v1/build-passage-index.mjs",
+    "textCatalog": "/relations/api/v1/text-catalog.json",
+    "textModule": "/relations/api/v1/text.mjs"
   },
   "sources": [
     {
@@ -217,7 +219,9 @@
     "mappedLabels": 484,
     "unmappedLabels": 295,
     "passageIndexSourceRecords": 8275,
-    "passageIndexWorks": 139
+    "passageIndexWorks": 147,
+    "textCatalogFiles": 318,
+    "browserTextWorks": 151
   },
   "semantics": {
     "missing": "Unseen, unindexed, not tested and zero are distinct. No edge is not a negative verdict.",
