@@ -1,0 +1,1262 @@
+{
+  "source_sha": "6077bf958e5e4744648dc79f48498ebdecc1ef06",
+  "summary": {
+    "n": 149,
+    "covered": 85,
+    "uncovered": 64,
+    "counts": {
+      "SPEAKER": 6,
+      "SCHEMA": 9,
+      "FRAME": 3,
+      "RUN": 3,
+      "SPLIT": 11,
+      "WORDS": 27,
+      "INVERT": 33,
+      "TRANSFER": 17,
+      "POSITION": 16,
+      "CITE": 2,
+      "TURN": 34,
+      "INTERIORIZE": 16,
+      "DIVIDE": 6,
+      "FUSE": 1,
+      "ALLEGORIZE": 10,
+      "EXCLUDE": 3
+    },
+    "byStanding": {
+      "sourced": {
+        "n": 109,
+        "covered": 77
+      },
+      "candidate": {
+        "n": 31,
+        "covered": 8
+      },
+      "residue": {
+        "n": 9,
+        "covered": 0
+      }
+    }
+  },
+  "entries": [
+    {
+      "verse": "1:1",
+      "operation": "SPEAKER; SCHEMA (the title of the speaker, as each of Revelation's letters opens).",
+      "standing": "sourced",
+      "source": "- Source: R 1:1, the chain God → Jesus Christ → angel → servant, none of it human. R 2:8 and 1:18, the speaker's title in Smyrna, ὃς ἐγένετο νεκρὸς καὶ ἔζησεν, and 1:5, ὁ πρωτότοκος τῶν νεκρῶν.",
+      "development_complexes": [
+        "A01"
+      ]
+    },
+    {
+      "verse": "1:2",
+      "operation": "FRAME.",
+      "standing": "sourced",
+      "source": "- Source: R 1:4, Ἰωάνης ταῖς ἑπτὰ ἐκκλησίαις ταῖς ἐν τῇ Ἀσίᾳ: churches in the plural, of a province. R 1:9, ὁ ἀδελφὸς ὑμῶν; 22:9, \"your fellow servant and of your brothers\". **New.**",
+      "development_complexes": [
+        "A02"
+      ]
+    },
+    {
+      "verse": "1:3",
+      "operation": "FRAME, RUN.",
+      "standing": "sourced",
+      "source": "- Source: R 1:4, χάρις ὑμῖν καὶ εἰρήνη ἀπὸ…, word for word to ἀπό.",
+      "development_complexes": [
+        "A02"
+      ]
+    },
+    {
+      "verse": "1:4",
+      "operation": "RUN, SPLIT.",
+      "standing": "sourced",
+      "source": "- Source: R 1:5, τῷ ἀγαπῶντι ἡμᾶς καὶ λύσαντι ἡμᾶς ἐκ τῶν ἁμαρτιῶν ἡμῶν: the deed for sins, with \"loves us\" held back until 2:20.",
+      "development_complexes": [
+        "A02"
+      ]
+    },
+    {
+      "verse": "1:5",
+      "operation": "RUN, WORDS.",
+      "standing": "sourced",
+      "source": "- Source: R 1:6, αὐτῷ ἡ δόξα καὶ τὸ κράτος εἰς τοὺς αἰῶνας τῶν αἰώνων· ἀμήν. LXX 4 Macc 18:24, ᾧ ἡ δόξα εἰς τοὺς αἰῶνας τῶν αἰώνων· ἀμήν (the relative ᾧ is the Septuagint's).",
+      "development_complexes": [
+        "A02"
+      ]
+    },
+    {
+      "verse": "1:6",
+      "operation": "SCHEMA; INVERT.",
+      "standing": "sourced",
+      "source": "- Source: R 2:4–5, ἔχω κατὰ σοῦ ὅτι τὴν ἀγάπην σου τὴν πρώτην ἀφῆκες· μνημόνευε οὖν πόθεν πέπτωκες (Ephesus). Sardis and Laodicea, the two letters of Revelation without praise. R ἐν τάχει (1:1, 22:6) and ἔρχομαι ταχύ (2:16, 3:11, 22:7, 12, 20): the quickness of the coming becomes the quickness of the leaving. **New:** R 13:3, ἐθαυμάσθη ὅλη ἡ γῆ ὀπίσω τοῦ θηρίου, and 17:6–7, ἐθαύμασα… Διὰ τί ἐθαύμασας; the marvelling that goes after the beast, said by the sender of the church that goes after another gospel (a candidate feature).",
+      "development_complexes": [
+        "A03"
+      ]
+    },
+    {
+      "verse": "1:7",
+      "operation": "TRANSFER.",
+      "standing": "candidate",
+      "source": "- Source: R 2:14, ἔχεις ἐκεῖ κρατοῦντας τὴν διδαχὴν Βαλαάμ, and 2:20, the woman \"who teaches and deceives my servants\": teachers within the church, not named by their own names, who turn its teaching. **New.**",
+      "development_complexes": []
+    },
+    {
+      "verse": "1:8",
+      "operation": "POSITION, TRANSFER, INVERT, WORDS.",
+      "standing": "sourced",
+      "source": "- Source:\n  - R 14:6, the one angel in Revelation who preaches a gospel from heaven (ἄγγελον πετόμενον ἐν μεσουρανήματι, ἔχοντα εὐαγγέλιον αἰώνιον εὐαγγελίσαι).\n  - R 22:18–19, the curse on whoever alters the book (TRANSFER, P11.2).\n  - **New, the Septuagint field.** LXX Deut 12:32: πᾶν ῥῆμα… οὐ προσθήσεις ἐπ’ αὐτό, οὐδὲ ἀφελεῖς ἀπ’ αὐτοῦ. It is followed at once by 13:1–5: \"if a prophet or a dreamer arises among you and gives you a sign or a wonder… you shall not listen… that prophet shall die, for he spoke to lead you astray (πλανῆσαι)\". Revelation takes the first half of the field, adding and taking away (22:18–19, with Deut 4:2). Galatians takes the second, the one who comes with authority and is not to be heard even if his sign comes true, and raises the prophet to an angel from heaven. This is the curse configuration P11 owed (Deut 4:2, 13:1), and it is P13.4's rule.\n  - **New:** LXX Zech 14:11, καὶ ἀνάθεμα οὐκ ἔσται ἔτι. Rev 22:3, πᾶν κατάθεμα οὐκ ἔσται ἔτι, takes Zechariah's \"no more curse\" for the city. Galatians takes the word and pronounces it.",
+      "development_complexes": [
+        "A04"
+      ]
+    },
+    {
+      "verse": "1:9",
+      "operation": "TRANSFER; SCHEMA (Sardis).",
+      "standing": "sourced",
+      "source": "- Source: as 1:8, with εἴ τις, the conditional of Rev 22:18–19 (ἐάν τις ἐπιθῇ… ἐάν τις ἀφέλῃ). **New:** R 3:3, μνημόνευε οὖν πῶς εἴληφας καὶ ἤκουσας, καὶ τήρει (Sardis): what you received, which is to be kept.",
+      "development_complexes": [
+        "A04"
+      ]
+    },
+    {
+      "verse": "1:10",
+      "operation": "POSITION.",
+      "standing": "sourced",
+      "source": "- Source: R 1:1, τῷ δούλῳ αὐτοῦ Ἰωάνῃ: the sender takes the seer's title. R 1:1 again, the chain in which nothing passes through a human.",
+      "development_complexes": [
+        "A01"
+      ]
+    },
+    {
+      "verse": "1:11",
+      "operation": "CITE (framing).",
+      "standing": "sourced",
+      "source": "- Source: R 1:1, the chain; with 1:12, the citation.",
+      "development_complexes": [
+        "A01"
+      ]
+    },
+    {
+      "verse": "1:12",
+      "operation": "CITE.",
+      "standing": "sourced",
+      "source": "- Source: R 1:1, Ἀποκάλυψις Ἰησοῦ Χριστοῦ, the title in the case the preposition requires (PF.3). The instrument found it without being told (P15.3).",
+      "development_complexes": [
+        "A01"
+      ]
+    },
+    {
+      "verse": "1:13",
+      "operation": "POSITION.",
+      "standing": "sourced",
+      "source": "- Source: R 12:13, ἐδίωξεν τὴν γυναῖκα, διώκω's one place in Revelation; and 12:17, the war on the rest of her seed. The sender stands in the dragon's place before the turn.",
+      "development_complexes": [
+        "A05"
+      ]
+    },
+    {
+      "verse": "1:14",
+      "operation": "SPLIT.",
+      "standing": "candidate",
+      "source": "- Source: R 3:19, ζήλευε οὖν καὶ μετανόησον (Laodicea): the commanded zeal, said first as the persecutor's (P16.4, item 5).",
+      "development_complexes": []
+    },
+    {
+      "verse": "1:15",
+      "operation": "TURN, WORDS.",
+      "standing": "sourced",
+      "source": "- Source:\n  - R 10:9–11, the book eaten, bitter in the belly (κοιλία), and \"you must prophesy again about many peoples and nations\". R 12:2–5, the woman in labour, the son.\n  - **New, the Septuagint field.** LXX Isa 49:1, ἐκ κοιλίας μητρός μου ἐκάλεσε τὸ ὄνομά μου. Jer 1:5, πρὸ τοῦ με πλάσαι σε ἐν κοιλίᾳ… προφήτην εἰς ἔθνη τέθεικά σε. Revelation takes Isa 49 at 49:10, the end of hunger, thirst and heat for the multitude (Rev 7:16–17: οὐ πεινάσουσιν… οὐδὲ διψήσουσιν… ἐπὶ ζωῆς πηγὰς ὑδάτων). Galatians takes 49:1–6, the servant's call from the womb. One Septuagint chapter, two parts, one to each.",
+      "development_complexes": [
+        "A06"
+      ]
+    },
+    {
+      "verse": "1:16",
+      "operation": "INTERIORIZE, TURN.",
+      "standing": "sourced",
+      "source": "- Source: R 1:1, ἀποκάλυψις, now ἐν ἐμοί. R 10:11, προφητεῦσαι ἐπὶ λαοῖς καὶ ἔθνεσιν. LXX Isa 49:6, εἰς φῶς ἐθνῶν, and Jer 1:5, προφήτην εἰς ἔθνη.",
+      "development_complexes": [
+        "A06"
+      ]
+    },
+    {
+      "verse": "1:17",
+      "operation": "POSITION.",
+      "standing": "sourced",
+      "source": "- Source: R 12:6, the woman flees into the wilderness after the son is caught up. Gal 4:25 makes Arabia Sinai's place; Ἀραβία stands in the New Testament at Gal 1:17 and 4:25 only.",
+      "development_complexes": []
+    },
+    {
+      "verse": "1:18",
+      "operation": "POSITION.",
+      "standing": "candidate",
+      "source": "- Source: R 12:6, 12:14, the wilderness term (1,260 days; a time, times and half a time) against three years (P16.4, item 6).",
+      "development_complexes": []
+    },
+    {
+      "verse": "1:19",
+      "operation": "",
+      "standing": "residue",
+      "source": "- Source: none in Revelation. James is a catholic letter's name (K), and a pillar at 2:9.",
+      "development_complexes": []
+    },
+    {
+      "verse": "1:20",
+      "operation": "SPEAKER, INVERT (the lie of the false Jews, answered by the true writing of a Jew).",
+      "standing": "sourced",
+      "source": "- Source: **new.** R 21:5 and 22:6, γράψον, ὅτι οὗτοι οἱ λόγοι πιστοὶ καὶ ἀληθινοί: the written word certified true. R 3:9, \"those who say they are Jews and are not, but lie (ψεύδονται)\": ψεύδομαι's one place in Revelation, at the claim to be Jewish. Galatians 1:13–14 is the sender's own Judaism, sworn to without lying. R 14:5, \"in their mouth no lie (ψεῦδος) was found\". ἐνώπιον τοῦ Θεοῦ is the presence-formula of the throne (Rev 3:2, 8:2, 9:13, 12:10).",
+      "development_complexes": []
+    },
+    {
+      "verse": "1:21",
+      "operation": "",
+      "standing": "residue",
+      "source": "",
+      "development_complexes": []
+    },
+    {
+      "verse": "1:22",
+      "operation": "",
+      "standing": "residue",
+      "source": "",
+      "development_complexes": []
+    },
+    {
+      "verse": "1:23",
+      "operation": "POSITION, TURN.",
+      "standing": "candidate",
+      "source": "- Source: R 12:13 (as 1:13), now reversed: the persecutor preaches. The turn of the dragon's place.",
+      "development_complexes": [
+        "A05"
+      ]
+    },
+    {
+      "verse": "1:24",
+      "operation": "WORDS (the servant field), TURN.",
+      "standing": "sourced",
+      "source": "- Source: **new.** LXX Isa 49:3, Δοῦλός μου εἶ σύ, Ἰσραήλ, καὶ ἐν σοὶ ἐνδοξασθήσομαι, and 49:5, δοξασθήσομαι: God glorified *in* the servant. This is the same chapter as 1:15–16. R 11:13, after the witnesses are raised, \"the rest… gave glory (ἔδωκαν δόξαν) to the God of heaven\"; 15:4.",
+      "development_complexes": []
+    },
+    {
+      "verse": "2:1",
+      "operation": "TURN.",
+      "standing": "candidate",
+      "source": "- Source: R 4:1, Ἀνάβα ὧδε; 11:12, ἀνέβησαν (P16.4, item 7).",
+      "development_complexes": [
+        "A07"
+      ]
+    },
+    {
+      "verse": "2:2",
+      "operation": "TURN, WORDS.",
+      "standing": "sourced",
+      "source": "- Source: R 4:1, the ascent at the call \"come up here\", made \"by revelation\". **New:** LXX Isa 49:4, Κενῶς ἐκοπίασα, εἰς μάταιον καὶ εἰς οὐδὲν ἔδωκα τὴν ἰσχύν μου: the servant's fear of labour in vain, the same field again. It recurs at 4:11, μή πως εἰκῇ κεκοπίακα εἰς ὑμᾶς, with the servant's κοπιάω.",
+      "development_complexes": [
+        "A07"
+      ]
+    },
+    {
+      "verse": "2:3",
+      "operation": "INVERT (through the field of marks).",
+      "standing": "candidate",
+      "source": "- Source: R by absence: Revelation has no circumcision. Belonging is marked by the seal on the forehead (7:3–4, 14:1; P16.2).",
+      "development_complexes": []
+    },
+    {
+      "verse": "2:4",
+      "operation": "SPEAKER.",
+      "standing": "sourced",
+      "source": "- Source: R 2:2, those who call themselves apostles and are not, found false (ψευδεῖς). R 13:16, 6:15, 19:18, slave and free in Revelation's lists.",
+      "development_complexes": []
+    },
+    {
+      "verse": "2:5",
+      "operation": "INVERT.",
+      "standing": "candidate",
+      "source": "- Source: R 17:12–13, the kings receive authority \"one hour\" with the beast and give it to him: the hour of submission. R 3:10, the hour of trial.",
+      "development_complexes": []
+    },
+    {
+      "verse": "2:6",
+      "operation": "TRANSFER, WORDS.",
+      "standing": "sourced",
+      "source": "- Source: R 2:24, οὐ βάλλω ἐφ’ ὑμᾶς ἄλλο βάρος (Thyatira): no other burden laid. LXX Lev 19:15, οὐ λήμψῃ πρόσωπον πτωχοῦ, and Deut 10:17, οὐ θαυμάζει πρόσωπον: the formula of impartiality. K 1 Pet 1:17, ἀπροσωπολήμπτως κρίνοντα (the A7 triangle, P10).",
+      "development_complexes": []
+    },
+    {
+      "verse": "2:7",
+      "operation": "DIVIDE.",
+      "standing": "sourced",
+      "source": "- Source: R 7:4–9, the sealed of the tribes of Israel and the multitude from every nation (P16.4, item 8).",
+      "development_complexes": [
+        "A08"
+      ]
+    },
+    {
+      "verse": "2:8",
+      "operation": "DIVIDE.",
+      "standing": "sourced",
+      "source": "- Source: as 2:7. R 21:12–14, the gates with the names of the twelve tribes and the foundations with the names of the twelve apostles: the two twelves of the city.",
+      "development_complexes": [
+        "A08"
+      ]
+    },
+    {
+      "verse": "2:9",
+      "operation": "POSITION, DIVIDE.",
+      "standing": "sourced",
+      "source": "- Source: R 3:12, ποιήσω αὐτὸν στῦλον ἐν τῷ ναῷ (Philadelphia): the promise of a pillar, made to three named positions, the catholic letters' names (P10). R 7:4–9 (DIVIDE).",
+      "development_complexes": [
+        "A08"
+      ]
+    },
+    {
+      "verse": "2:10",
+      "operation": "TRANSFER.",
+      "standing": "sourced",
+      "source": "- Source: R 2:9, οἶδά σου τὴν θλῖψιν καὶ τὴν πτωχείαν (Smyrna); 3:17, πτωχός (Laodicea). **New:** R 2:5 and 3:3, μνημόνευε (Ephesus, Sardis), the command to remember.",
+      "development_complexes": []
+    },
+    {
+      "verse": "2:11",
+      "operation": "POSITION, SCHEMA.",
+      "standing": "candidate",
+      "source": "- Source: **new.** R 2:4, 2:14, 2:20, ἀλλὰ ἔχω κατὰ σοῦ: the Lord's rebuke of a church's angel. The sender takes the place of the rebuke, against a named leader.",
+      "development_complexes": [
+        "A09"
+      ]
+    },
+    {
+      "verse": "2:12",
+      "operation": "INVERT.",
+      "standing": "sourced",
+      "source": "- Source: R 2:14, 2:20, φαγεῖν εἰδωλόθυτα (Pergamum, Thyatira): the forbidden table. Galatians rebukes the leaving of a table.",
+      "development_complexes": [
+        "A09"
+      ]
+    },
+    {
+      "verse": "2:13",
+      "operation": "TRANSFER.",
+      "standing": "candidate",
+      "source": "- Source: R 3:1, ὄνομα ἔχεις ὅτι ζῇς, καὶ νεκρὸς εἶ (Sardis): the name against the state. R 2:20, \"deceives my servants\": others carried along.",
+      "development_complexes": [
+        "A09"
+      ]
+    },
+    {
+      "verse": "2:14",
+      "operation": "INVERT.",
+      "standing": "sourced",
+      "source": "- Source: R 3:9, τῶν λεγόντων ἑαυτοὺς Ἰουδαίους εἶναι, καὶ οὐκ εἰσίν (Philadelphia): the Jewish name claimed against the life lived. Galatians turns it: a Jew living as the nations, who compels the nations to live as Jews.",
+      "development_complexes": [
+        "A09",
+        "A10"
+      ]
+    },
+    {
+      "verse": "2:15",
+      "operation": "INVERT.",
+      "standing": "sourced",
+      "source": "- Source: R 3:9, as 2:14; and 2:9, \"those who say they are Jews\". Jews \"by nature\", against those who say they are.",
+      "development_complexes": [
+        "A10"
+      ]
+    },
+    {
+      "verse": "2:16",
+      "operation": "INVERT, WORDS.",
+      "standing": "sourced",
+      "source": "- Source:\n  - LXX Ps 142:2, ὅτι οὐ δικαιωθήσεται ἐνώπιόν σου πᾶς ζῶν. πᾶς ζῶν becomes πᾶσα σάρξ, and \"by works of law\" is added.\n  - **New:** R 20:12–13, \"the dead were judged… according to their works (κατὰ τὰ ἔργα αὐτῶν)\"; 2:23, 22:12. Revelation judges by works and has no law (P16.2). Galatians denies justification by works *of law*. The law is the term Galatians supplies to the works that Revelation judges.",
+      "development_complexes": [
+        "A11"
+      ]
+    },
+    {
+      "verse": "2:17",
+      "operation": "INVERT.",
+      "standing": "candidate",
+      "source": "- Source: R 14:5, ἐν τῷ στόματι αὐτῶν οὐχ εὑρέθη ψεῦδος· ἄμωμοί εἰσιν: found blameless, against \"found sinners\".",
+      "development_complexes": []
+    },
+    {
+      "verse": "2:18",
+      "operation": "",
+      "standing": "residue",
+      "source": "",
+      "development_complexes": []
+    },
+    {
+      "verse": "2:19",
+      "operation": "INTERIORIZE.",
+      "standing": "sourced",
+      "source": "- Source: R 11:8–11, the witnesses dead in the city \"where also their Lord was crucified (ἐσταυρώθη)\", then \"the breath of life from God entered into them\" (P16.4, item 9).",
+      "development_complexes": [
+        "A12"
+      ]
+    },
+    {
+      "verse": "2:20",
+      "operation": "INTERIORIZE, SPLIT.",
+      "standing": "sourced",
+      "source": "- Source: R 11:11, εἰσῆλθεν ἐν αὐτοῖς: life entering *in*. R 1:5, τῷ ἀγαπῶντι ἡμᾶς: the love held back at 1:4, returned here.",
+      "development_complexes": [
+        "A12"
+      ]
+    },
+    {
+      "verse": "2:21",
+      "operation": "INVERT.",
+      "standing": "candidate",
+      "source": "- Source: **new.** R 21:6, ἐγὼ τῷ διψῶντι δώσω ἐκ τῆς πηγῆς τοῦ ὕδατος τῆς ζωῆς δωρεάν; 22:17, λαβέτω ὕδωρ ζωῆς δωρεάν. δωρεάν stands in Revelation only at these two places, as the gift of life given freely. In Galatians it is the death that would be for nothing. With χάρις (Rev 22:21, the book's last word before ἀμήν).",
+      "development_complexes": []
+    },
+    {
+      "verse": "3:1",
+      "operation": "TRANSFER, TURN.",
+      "standing": "sourced",
+      "source": "- Source: R 11:8, the great city \"where also their Lord was crucified (ἐσταυρώθη)\" (P11.2). R 5:6, Ἀρνίον ἑστηκὸς ὡς ἐσφαγμένον: the slain one seen. Galatians has κατ' ὀφθαλμοὺς… προεγράφη ἐσταυρωμένος, the crucified one set before the eyes. R 18:23, ἐν τῇ φαρμακείᾳ σου ἐπλανήθησαν πάντα τὰ ἔθνη: the deceiving sorcery against \"who bewitched (ἐβάσκανεν) you?\" (P16.4, item 10).",
+      "development_complexes": []
+    },
+    {
+      "verse": "3:2",
+      "operation": "SCHEMA, TURN.",
+      "standing": "sourced",
+      "source": "- Source: R the refrain of the seven letters, ὁ ἔχων οὖς ἀκουσάτω τί τὸ Πνεῦμα λέγει ταῖς ἐκκλησίαις: the Spirit heard becomes the Spirit received by hearing (ἐξ ἀκοῆς πίστεως) (P16.3). Revelation has no law, so \"works of law\" is Galatians' own term (P16.2).",
+      "development_complexes": []
+    },
+    {
+      "verse": "3:3",
+      "operation": "INTERIORIZE.",
+      "standing": "sourced",
+      "source": "- Source: R 1:10, 4:2, 17:3, 21:10, ἐγενόμην ἐν Πνεύματι: the seer's state, said of a church that began in the Spirit (P16.4, item 25).",
+      "development_complexes": [
+        "A25"
+      ]
+    },
+    {
+      "verse": "3:4",
+      "operation": "TURN.",
+      "standing": "candidate",
+      "source": "- Source: **New.** R 2:10, μηδὲν φοβοῦ ἃ μέλλεις πάσχειν (Smyrna). πάσχω stands in Revelation only here: \"so many things you suffered (ἐπάθετε)\" against \"what you are about to suffer\". The J4 field (P13): Revelation's future suffering said as past.",
+      "development_complexes": []
+    },
+    {
+      "verse": "3:5",
+      "operation": "SCHEMA, TURN.",
+      "standing": "sourced",
+      "source": "- Source: R as 3:2 (the hearing). R 13:13–14, the signs the beast is given to work; 11:6, the witnesses' power: the δυνάμεις worked among them.",
+      "development_complexes": []
+    },
+    {
+      "verse": "3:6",
+      "operation": "WORDS.",
+      "standing": "sourced",
+      "source": "- Source: LXX Gen 15:6, ἐπίστευσεν Ἀβραὰμ τῷ θεῷ, καὶ ἐλογίσθη αὐτῷ εἰς δικαιοσύνην (cited). R the run 3:6–14 to the tree, 22:2–3 (P11.2). Revelation never names Abraham: the patriarch is the Septuagint's, supplied at the place.",
+      "development_complexes": []
+    },
+    {
+      "verse": "3:7",
+      "operation": "INVERT.",
+      "standing": "candidate",
+      "source": "- Source: R 3:9 and 2:9, those who say they are Jews: descent claimed, against \"those of faith, these are sons of Abraham\". R 21:7, ἔσται μοι υἱός.",
+      "development_complexes": []
+    },
+    {
+      "verse": "3:8",
+      "operation": "TURN, WORDS.",
+      "standing": "sourced",
+      "source": "- Source: LXX Gen 12:3 with 18:18 (πάντα τὰ ἔθνη; P15.2). R 10:7, ὡς εὐηγγέλισεν τοὺς ἑαυτοῦ δούλους τοὺς προφήτας: the gospel announced beforehand, now to Abraham (προευηγγελίσατο; P16.4, item 3). R 22:2, the nations (P11.2).",
+      "development_complexes": [
+        "A14"
+      ]
+    },
+    {
+      "verse": "3:9",
+      "operation": "WORDS.",
+      "standing": "sourced",
+      "source": "- Source: LXX Gen 12:3 (the blessing). R 22:2–3 (P11.2).",
+      "development_complexes": [
+        "A14"
+      ]
+    },
+    {
+      "verse": "3:10",
+      "operation": "FUSE, WORDS, INVERT.",
+      "standing": "sourced",
+      "source": "- Source: LXX Deut 27:26 (cited), departing towards \"the things written in the book\" of Deut 28:58 and 29:20, 27. R 22:18–19, τὰς πληγὰς τὰς γεγραμμένας ἐν τῷ βιβλίῳ τούτῳ: one Septuagint field of the curses written in the book, Revelation taking it for its book, Galatians for the book of the law (P16.4, item 11). R 22:3, no more curse (P11.2).",
+      "development_complexes": [
+        "A14"
+      ]
+    },
+    {
+      "verse": "3:11",
+      "operation": "DIVIDE, WORDS.",
+      "standing": "sourced",
+      "source": "- Source: LXX Hab 2:4, ὁ δὲ δίκαιος ἐκ πίστεώς μου ζήσεται (μου dropped). **New:** R 22:11, ὁ δίκαιος δικαιοσύνην ποιησάτω ἔτι: in Revelation the righteous one *does* righteousness. Galatians divides that line in two, the righteous one who lives by faith (Hab 2:4, here) and the one who does them and lives (Lev 18:5, at 3:12). **New:** the first clause of Hab 2:4 is ἐὰν ὑποστείληται, \"if he shrinks back\", the verb of Cephas's withdrawal at 2:12 (ὑπέστελλεν). The verse cited at 3:11 has already been enacted in the narratio.",
+      "development_complexes": [
+        "A14"
+      ]
+    },
+    {
+      "verse": "3:12",
+      "operation": "DIVIDE, WORDS.",
+      "standing": "sourced",
+      "source": "- Source: LXX Lev 18:5, ὃ ποιήσας ἄνθρωπος ζήσεται ἐν αὐτοῖς (cited). R 22:11, as 3:11 (the doing). R 22:14, the right to the tree of life (ἐπὶ τὸ ξύλον τῆς ζωῆς): life at the tree, in the next run (3:13).",
+      "development_complexes": [
+        "A14"
+      ]
+    },
+    {
+      "verse": "3:13",
+      "operation": "INVERT, TURN, WORDS.",
+      "standing": "sourced",
+      "source": "- Source: LXX Deut 21:23 (cited, ἐπικατάρατος πᾶς ὁ κρεμάμενος ἐπὶ ξύλου). **Seat defect:** Deut 21:22–23 is missing from the Swete seat (21:21 runs to 22:1). That is why P15's calibration could not find it. R 22:2–3, the tree of life where there is no more curse becomes the tree where the curse is borne (INVERT, P8.4). R 5:9, ἠγόρασας τῷ Θεῷ ἐν τῷ αἵματί σου: the purchase, as ἐξηγόρασεν (P16.4, item 12). K 1 Pet 2:24 (the A14 triangle, P10).",
+      "development_complexes": [
+        "A14"
+      ]
+    },
+    {
+      "verse": "3:14",
+      "operation": "INVERT, TURN.",
+      "standing": "sourced",
+      "source": "- Source: R 22:2, the leaves for the healing of the nations (τῶν ἐθνῶν): the blessing of Abraham to the nations. R 22:17, τὸ Πνεῦμα… λαβέτω: the Spirit's invitation, here the promise of the Spirit received.",
+      "development_complexes": [
+        "A14"
+      ]
+    },
+    {
+      "verse": "3:15",
+      "operation": "TRANSFER.",
+      "standing": "sourced",
+      "source": "- Source: R 22:18, ἐάν τις ἐπιθῇ ἐπ' αὐτά: no one annuls or adds (ἐπιδιατάσσεται) to a ratified covenant. The prohibition on the book becomes a rule of covenants (TRANSFER, P11.2). LXX Deut 12:32, οὐ προσθήσεις ἐπ' αὐτό (P17.3).",
+      "development_complexes": [
+        "A15"
+      ]
+    },
+    {
+      "verse": "3:16",
+      "operation": "SPLIT, WORDS.",
+      "standing": "sourced",
+      "source": "- Source: LXX Gen 13:15, 17:8, 22:18, καὶ τῷ σπέρματί σου. R 12:5 and 12:17: the woman's son, one, caught up, and \"the rest of her seed (τοῦ σπέρματος αὐτῆς)\", many. Galatians' argument from the singular takes the son as the one seed (here) and the rest as the many who are Abraham's seed (3:29) (SPLIT, P11.2).",
+      "development_complexes": [
+        "A16"
+      ]
+    },
+    {
+      "verse": "3:17",
+      "operation": "WORDS.",
+      "standing": "candidate",
+      "source": "- Source: LXX Exod 12:40, the sojourn in Egypt and Canaan. Swete's seat reads 435 years (ἔτη τετρακόσια τριάκοντα πέντε), Galatians 430. R 11:8, Egypt (Αἴγυπτος); 15:3, Moses: the law after the sojourn.",
+      "development_complexes": []
+    },
+    {
+      "verse": "3:18",
+      "operation": "TURN, SCHEMA.",
+      "standing": "sourced",
+      "source": "- Source: R 21:7, ὁ νικῶν κληρονομήσει ταῦτα: inheritance by promise, the promise to the conqueror (the instrument reached it, P15.3).",
+      "development_complexes": []
+    },
+    {
+      "verse": "3:19",
+      "operation": "DIVIDE, INVERT.",
+      "standing": "sourced",
+      "source": "- Source: R 15:3–6: the song of Moses with the song of the Lamb, then the tent of the testimony opened and the seven angels coming out of it. The law through angels, by a mediator unnamed (P16.2). R 1:1, the chain through an angel (INVERT, P11.2). R 20:3, ἄχρι: until the seed should come (P16.4, item 13).",
+      "development_complexes": []
+    },
+    {
+      "verse": "3:20",
+      "operation": "WORDS.",
+      "standing": "candidate",
+      "source": "- Source: LXX Deut 6:4, Κύριος εἷς ἐστιν: God is one. Revelation has no such line.",
+      "development_complexes": []
+    },
+    {
+      "verse": "3:21",
+      "operation": "INVERT.",
+      "standing": "candidate",
+      "source": "- Source: R 11:11, πνεῦμα ζωῆς ἐκ τοῦ Θεοῦ: what makes alive. A law that could make alive (ζωοποιῆσαι).",
+      "development_complexes": []
+    },
+    {
+      "verse": "3:22",
+      "operation": "INVERT.",
+      "standing": "sourced",
+      "source": "- Source: R 20:3, ἔκλεισεν καὶ ἐσφράγισεν… ἄχρι: shut in until a term. Scripture shut up (συνέκλεισεν) all under sin (P16.4, item 13).",
+      "development_complexes": [
+        "A17"
+      ]
+    },
+    {
+      "verse": "3:23",
+      "operation": "INVERT, TURN.",
+      "standing": "sourced",
+      "source": "- Source: R 20:3, as 3:22. R 1:19, ἃ μέλλει γίνεσθαι, and the title: the faith \"about to be revealed (μέλλουσαν… ἀποκαλυφθῆναι)\", μέλλω with ἀποκαλύπτω (J4, P13).",
+      "development_complexes": [
+        "A17"
+      ]
+    },
+    {
+      "verse": "3:24",
+      "operation": "INVERT.",
+      "standing": "candidate",
+      "source": "- Source: R 3:19, ἐλέγχω καὶ παιδεύω (Laodicea): the discipline, become the law as παιδαγωγός (P16.4, item 14).",
+      "development_complexes": [
+        "A17"
+      ]
+    },
+    {
+      "verse": "3:25",
+      "operation": "INVERT.",
+      "standing": "candidate",
+      "source": "- Source: As 3:24.",
+      "development_complexes": [
+        "A17"
+      ]
+    },
+    {
+      "verse": "3:26",
+      "operation": "TURN.",
+      "standing": "sourced",
+      "source": "- Source: R 21:7, ἔσομαι αὐτῷ Θεὸς καὶ αὐτὸς ἔσται μοι υἱός: the promise of sonship to the conqueror, said as present to all through faith.",
+      "development_complexes": [
+        "A18"
+      ]
+    },
+    {
+      "verse": "3:27",
+      "operation": "INTERIORIZE.",
+      "standing": "sourced",
+      "source": "- Source: R 7:9, 7:14, στολὰς λευκάς… ἔπλυναν τὰς στολὰς αὐτῶν… ἐν τῷ αἵματι τοῦ Ἀρνίου; 3:4–5, 3:18; 1:13 and 19:14, ἐνδεδυμένον: clothed in white, become clothed in Christ (P16.4, item 15).",
+      "development_complexes": [
+        "A19"
+      ]
+    },
+    {
+      "verse": "3:28",
+      "operation": "INVERT.",
+      "standing": "sourced",
+      "source": "- Source: R 13:16, 19:18, 6:15, the lists \"small and great, rich and poor, free and slave\": in Revelation the marked and the slain, in Galatians one in Christ (INVERT, P11.2). R 7:9, every nation: neither Jew nor Greek.",
+      "development_complexes": [
+        "A20"
+      ]
+    },
+    {
+      "verse": "3:29",
+      "operation": "SPLIT.",
+      "standing": "sourced",
+      "source": "- Source: R 12:17, the rest of her seed (SPLIT, P11.2). R 21:7, the heir.",
+      "development_complexes": [
+        "A16"
+      ]
+    },
+    {
+      "verse": "4:1",
+      "operation": "TURN.",
+      "standing": "candidate",
+      "source": "- Source: R 21:7, the heir; 22:3, οἱ δοῦλοι αὐτοῦ: the heir no different from a slave.",
+      "development_complexes": []
+    },
+    {
+      "verse": "4:2",
+      "operation": "TURN.",
+      "standing": "candidate",
+      "source": "- Source: R 6:11, ἀναπαύσωνται ἔτι χρόνον μικρόν, ἕως πληρωθῶσιν: kept until a term set. R 1:3, ὁ καιρὸς ἐγγύς. Here ἄχρι τῆς προθεσμίας τοῦ πατρός.",
+      "development_complexes": []
+    },
+    {
+      "verse": "4:3",
+      "operation": "TURN.",
+      "standing": "candidate",
+      "source": "- Source: R 8:12, sun, moon and stars struck; 12:1, the woman with the sun, moon and stars. Here τὰ στοιχεῖα τοῦ κόσμου, the elements read on the received account as the astral powers (from memory).",
+      "development_complexes": []
+    },
+    {
+      "verse": "4:4",
+      "operation": "TURN.",
+      "standing": "sourced",
+      "source": "- Source: R 12:1–5, the woman in labour bears the son (TURN, P11.2). R 6:11, χρόνον… ἕως πληρωθῶσιν, and 10:6, χρόνος οὐκέτι ἔσται: the fullness of the time (P16.4, item 16).",
+      "development_complexes": [
+        "A21"
+      ]
+    },
+    {
+      "verse": "4:5",
+      "operation": "TURN.",
+      "standing": "sourced",
+      "source": "- Source: R 5:9, 14:3–4, purchase (ἠγόρασας; ἠγορασμένοι), become redemption (ἐξαγοράσῃ) from under the law (P16.4, item 12). R 21:7, the son: adoption (υἱοθεσία).",
+      "development_complexes": [
+        "A18",
+        "A21"
+      ]
+    },
+    {
+      "verse": "4:6",
+      "operation": "TURN, INTERIORIZE.",
+      "standing": "sourced",
+      "source": "- Source: R 12:2, κράζει ὠδίνουσα: the woman cries out in labour; here the Spirit of the Son cries out (κρᾶζον) in the heart (TURN, P11.2).",
+      "development_complexes": [
+        "A18",
+        "A21"
+      ]
+    },
+    {
+      "verse": "4:7",
+      "operation": "TURN.",
+      "standing": "sourced",
+      "source": "- Source: R 21:7, κληρονομήσει… ἔσται μοι υἱός: son and heir together, word for word in the pairing (the instrument reached it, P15.3).",
+      "development_complexes": [
+        "A18"
+      ]
+    },
+    {
+      "verse": "4:8",
+      "operation": "TRANSFER.",
+      "standing": "sourced",
+      "source": "- Source: R 9:20, προσκυνήσουσιν τὰ δαιμόνια καὶ τὰ εἴδωλα…: the worship of what are not gods (P11.2).",
+      "development_complexes": []
+    },
+    {
+      "verse": "4:9",
+      "operation": "TRANSFER.",
+      "standing": "sourced",
+      "source": "- Source: R 2:5, πόθεν πέπτωκες… (Ephesus): the turning back. R 3:17, πτωχός (Laodicea): the \"beggarly (πτωχά)\" elements.",
+      "development_complexes": []
+    },
+    {
+      "verse": "4:10",
+      "operation": "INVERT.",
+      "standing": "sourced",
+      "source": "- Source: R 9:15, εἰς τὴν ὥραν καὶ ἡμέραν καὶ μῆνα καὶ ἐνιαυτόν: Revelation's reckoning of hour, day, month and year, here observed (P11.2).",
+      "development_complexes": []
+    },
+    {
+      "verse": "4:11",
+      "operation": "WORDS.",
+      "standing": "sourced",
+      "source": "- Source: LXX Isa 49:4, Κενῶς ἐκοπίασα: the servant's labour in vain (P17.3), as at 2:2. R 2:2, τὸν κόπον σου (Ephesus); 14:13, the rest from labours.",
+      "development_complexes": []
+    },
+    {
+      "verse": "4:12",
+      "operation": "POSITION.",
+      "standing": "candidate",
+      "source": "- Source: R 11:5, εἴ τις αὐτοὺς θέλει ἀδικῆσαι: the witnesses, whom none may harm; \"you did me no wrong (οὐδέν με ἠδικήσατε)\". R 22:11, ὁ ἀδικῶν ἀδικησάτω ἔτι.",
+      "development_complexes": []
+    },
+    {
+      "verse": "4:13",
+      "operation": "",
+      "standing": "residue",
+      "source": "- Source: None in Revelation: the weakness of the flesh in which the gospel was first preached.",
+      "development_complexes": []
+    },
+    {
+      "verse": "4:14",
+      "operation": "POSITION, INVERT.",
+      "standing": "sourced",
+      "source": "- Source: R 1:1, 1:20, 22:8–9: John falls at the feet of the angel to worship and is told \"See you do not; I am your fellow servant\". The Galatians received the sender \"as an angel of God, as Christ Jesus\": the honour the angel refuses, accepted (POSITION, P11.2). R 1:9, the seer's tribulation; the trial in the flesh (πειρασμόν; J2, P13).",
+      "development_complexes": [
+        "A22"
+      ]
+    },
+    {
+      "verse": "4:15",
+      "operation": "INVERT.",
+      "standing": "sourced",
+      "source": "- Source: R 1:3, Μακάριος ὁ ἀναγινώσκων: the first of Revelation's seven blessings; \"where then is your blessedness (μακαρισμός)?\". R 3:18, κολλούριον ἐγχρῖσαι τοὺς ὀφθαλμούς σου: the eye-salve to see, become eyes dug out and given (P16.4, item 17).",
+      "development_complexes": []
+    },
+    {
+      "verse": "4:16",
+      "operation": "POSITION.",
+      "standing": "candidate",
+      "source": "- Source: R 3:14, ὁ μάρτυς ὁ πιστὸς καὶ ἀληθινός (Laodicea); 11:5, 11:12, the witnesses' enemies (P16.4, item 18).",
+      "development_complexes": []
+    },
+    {
+      "verse": "4:17",
+      "operation": "INVERT, SPLIT.",
+      "standing": "sourced",
+      "source": "- Source: R 3:19, ζήλευε (Laodicea): the rivals' zeal. **New:** R 3:7–8, ὁ ἀνοίγων καὶ οὐδεὶς κλείσει… θύραν ἠνεῳγμένην, ἣν οὐδεὶς δύναται κλεῖσαι (Philadelphia): the door no one can shut, against \"they want to shut you out (ἐκκλεῖσαι)\". R 22:15, ἔξω.",
+      "development_complexes": [
+        "A13"
+      ]
+    },
+    {
+      "verse": "4:18",
+      "operation": "SPLIT.",
+      "standing": "candidate",
+      "source": "- Source: R 3:19 (the good zeal).",
+      "development_complexes": []
+    },
+    {
+      "verse": "4:19",
+      "operation": "POSITION, INTERIORIZE.",
+      "standing": "sourced",
+      "source": "- Source: R 12:2, ὠδίνουσα: the woman in labour; the sender in labour \"until Christ be formed in you\" (P11.2).",
+      "development_complexes": [
+        "A21",
+        "A35"
+      ]
+    },
+    {
+      "verse": "4:20",
+      "operation": "",
+      "standing": "residue",
+      "source": "- Source: None: the wish to be present and change the voice.",
+      "development_complexes": []
+    },
+    {
+      "verse": "4:21",
+      "operation": "ALLEGORIZE, TURN.",
+      "standing": "sourced",
+      "source": "- Source: R the refrain, ἀκουσάτω: \"do you not hear the law?\", the hearing turned to the law (P16.3). R 12; 21:2 (the allegory that follows, ALLEGORIZE, P11.2).",
+      "development_complexes": []
+    },
+    {
+      "verse": "4:22",
+      "operation": "ALLEGORIZE, WORDS.",
+      "standing": "sourced",
+      "source": "- Source: LXX Gen 16; 21 (Abraham's two sons). R 12:1–17 with 21:2: the woman and the city, read as two women (ALLEGORIZE, P11.2).",
+      "development_complexes": []
+    },
+    {
+      "verse": "4:23",
+      "operation": "ALLEGORIZE.",
+      "standing": "sourced",
+      "source": "- Source: As 4:22. R 12:5, the son born, against the one born κατὰ σάρκα.",
+      "development_complexes": []
+    },
+    {
+      "verse": "4:24",
+      "operation": "ALLEGORIZE.",
+      "standing": "sourced",
+      "source": "- Source: **New:** R 11:8, ἥτις καλεῖται πνευματικῶς Σόδομα καὶ Αἴγυπτος: Revelation's one marker that a place is to be read figurally (πνευματικῶς), at the city where the Lord was crucified. Galatians' ἅτινά ἐστιν ἀλληγορούμενα is the same act, named. R 12, 21:2 (two women, two covenants).",
+      "development_complexes": [
+        "A23"
+      ]
+    },
+    {
+      "verse": "4:25",
+      "operation": "ALLEGORIZE.",
+      "standing": "sourced",
+      "source": "- Source: R 11:8: the earthly city named figurally (Sodom and Egypt), here Hagar, Sinai, Arabia, \"the present Jerusalem\", in slavery. R 12:6, the wilderness (Arabia, 1:17).",
+      "development_complexes": [
+        "A23"
+      ]
+    },
+    {
+      "verse": "4:26",
+      "operation": "ALLEGORIZE.",
+      "standing": "sourced",
+      "source": "- Source: R 21:2, 21:10, τὴν πόλιν τὴν ἁγίαν Ἰερουσαλὴμ καινὴν καταβαίνουσαν ἐκ τοῦ οὐρανοῦ: the Jerusalem above. R 12:1, the woman in heaven: \"our mother\".",
+      "development_complexes": [
+        "A23"
+      ]
+    },
+    {
+      "verse": "4:27",
+      "operation": "ALLEGORIZE, INVERT, WORDS.",
+      "standing": "sourced",
+      "source": "- Source: LXX Isa 54:1, ἡ οὐκ ὠδίνουσα (cited; the seat's OCR reads ὠίνουσα). R 12:2, κράζει ὠδίνουσα καὶ βασανιζομένη τεκεῖν, which is LXX Isa 26:17, ὡς ἡ ὠδίνουσα ἐγγίζει τεκεῖν, ἐπὶ τῇ ὠδῖνι αὐτῆς ἐκέκραξεν. Revelation takes Isaiah's woman crying out in labour (26:17); Galatians takes Isaiah's woman who did not labour (54:1). One Septuagint field, a part to each (P13.4's rule; P15.4). Philo Praem. 158–160, the desolate mother of vices or virtues, at a place Revelation holds (P15.4). Scrolls 4Q265 f1, the same field through the bridge (P15.4; to be read in the seat).",
+      "development_complexes": []
+    },
+    {
+      "verse": "4:28",
+      "operation": "ALLEGORIZE, SPLIT.",
+      "standing": "sourced",
+      "source": "- Source: R 12:17, the rest of her seed: children of promise.",
+      "development_complexes": []
+    },
+    {
+      "verse": "4:29",
+      "operation": "POSITION, ALLEGORIZE.",
+      "standing": "sourced",
+      "source": "- Source: R 12:13, ἐδίωξεν τὴν γυναῖκα: the persecutor (P16.4, item 19).",
+      "development_complexes": [
+        "A24"
+      ]
+    },
+    {
+      "verse": "4:30",
+      "operation": "POSITION, WORDS.",
+      "standing": "sourced",
+      "source": "- Source: LXX Gen 21:10, Ἔκβαλε τὴν παιδίσκην… οὐ γὰρ μὴ κληρονομήσει (cited). R 12:9, ἐβλήθη: the persecutor is cast out. R 21:7, ὁ νικῶν κληρονομήσει: who inherits, who does not (P16.4, item 19).",
+      "development_complexes": [
+        "A24"
+      ]
+    },
+    {
+      "verse": "4:31",
+      "operation": "ALLEGORIZE.",
+      "standing": "sourced",
+      "source": "- Source: R 21:2 and 12:1–17: children of the free woman (ALLEGORIZE, P11.2).",
+      "development_complexes": []
+    },
+    {
+      "verse": "5:1",
+      "operation": "INVERT.",
+      "standing": "candidate",
+      "source": "- Source: R 6:5, ὁ καθήμενος ἐπ' αὐτὸν ἔχων ζυγὸν ἐν τῇ χειρὶ αὐτοῦ: ζυγός's one place in Revelation, the third rider's balance. Here ζυγὸς δουλείας, the yoke of slavery: the same word, its sense turned. R 2:24, οὐ βάλλω ἐφ' ὑμᾶς ἄλλο βάρος, no other burden laid.",
+      "development_complexes": []
+    },
+    {
+      "verse": "5:2",
+      "operation": "SPEAKER.",
+      "standing": "sourced",
+      "source": "- Source: R 1:9, 22:8, Ἐγὼ Ἰωάνης; 22:16, Ἐγὼ Ἰησοῦς: the self-naming in the first person (P16.4, item 21).",
+      "development_complexes": []
+    },
+    {
+      "verse": "5:3",
+      "operation": "TRANSFER.",
+      "standing": "sourced",
+      "source": "- Source: R 22:18, Μαρτυρῶ ἐγὼ παντὶ τῷ ἀκούοντι… ἐάν τις ἐπιθῇ ἐπ' αὐτά, ἐπιθήσει ὁ Θεὸς ἐπ' αὐτὸν τὰς πληγάς: testifying to everyone, on a condition, with what is added in return (P16.4, item 20).",
+      "development_complexes": [
+        "A15"
+      ]
+    },
+    {
+      "verse": "5:4",
+      "operation": "SCHEMA, SPEAKER.",
+      "standing": "sourced",
+      "source": "- Source: R 2:5, μνημόνευε οὖν πόθεν πέπτωκες (Ephesus): τῆς χάριτος ἐξεπέσατε (P16.4, item 22).",
+      "development_complexes": [
+        "A03"
+      ]
+    },
+    {
+      "verse": "5:5",
+      "operation": "TURN.",
+      "standing": "candidate",
+      "source": "- Source: R 22:17, 22:20, Ἔρχου… Ἀμήν, ἔρχου: the waiting of the end. R 6:10–11, the waiting under the altar. Here ἐλπίδα δικαιοσύνης ἀπεκδεχόμεθα.",
+      "development_complexes": []
+    },
+    {
+      "verse": "5:6",
+      "operation": "TURN.",
+      "standing": "sourced",
+      "source": "- Source: R 2:19, οἶδά σου τὰ ἔργα καὶ τὴν ἀγάπην καὶ τὴν πίστιν (Thyatira): works, love and faith in one line, become πίστις δι' ἀγάπης ἐνεργουμένη (the instrument reached it, P15.3).",
+      "development_complexes": []
+    },
+    {
+      "verse": "5:7",
+      "operation": "SCHEMA.",
+      "standing": "candidate",
+      "source": "- Source: R 2:4–5, τὴν ἀγάπην σου τὴν πρώτην ἀφῆκες (Ephesus): the good beginning, left. Here \"you were running well; who hindered you?\".",
+      "development_complexes": [
+        "A03"
+      ]
+    },
+    {
+      "verse": "5:8",
+      "operation": "TRANSFER.",
+      "standing": "candidate",
+      "source": "- Source: R 2:20, διδάσκει καὶ πλανᾷ τοὺς ἐμοὺς δούλους: the persuasion that is not from the caller (1:6).",
+      "development_complexes": []
+    },
+    {
+      "verse": "5:9",
+      "operation": "",
+      "standing": "residue",
+      "source": "- Source: None in Revelation. The proverb of the leaven stands also at 1 Cor 5:6.",
+      "development_complexes": []
+    },
+    {
+      "verse": "5:10",
+      "operation": "TRANSFER, SPLIT.",
+      "standing": "sourced",
+      "source": "- Source: R 2:22–23, Jezebel and her children judged; 17:1, τὸ κρίμα τῆς πόρνης: the troubler shall bear the judgement (βαστάσει τὸ κρίμα). R 2:2–3, βαστάζω (Ephesus; P16.4, item 23).",
+      "development_complexes": [
+        "A28"
+      ]
+    },
+    {
+      "verse": "5:11",
+      "operation": "INVERT, POSITION.",
+      "standing": "sourced",
+      "source": "- Source: R 2:14, βαλεῖν σκάνδαλον ἐνώπιον τῶν υἱῶν Ἰσραήλ (Pergamum): σκάνδαλον's one place in Revelation, become τὸ σκάνδαλον τοῦ σταυροῦ (P11.2). R 12:13, διώκω: \"why am I still persecuted?\".",
+      "development_complexes": []
+    },
+    {
+      "verse": "5:12",
+      "operation": "TRANSFER.",
+      "standing": "sourced",
+      "source": "- Source: R 3:15, ὄφελον ψυχρὸς ἦς ἢ ζεστός (Laodicea): ὄφελον, the wish, become \"I would that they would even cut themselves off\" (P11.2).",
+      "development_complexes": []
+    },
+    {
+      "verse": "5:13",
+      "operation": "TURN.",
+      "standing": "candidate",
+      "source": "- Source: R 2:14, 2:20, the teaching that turns freedom to fornication and the idols' table; 22:3, οἱ δοῦλοι αὐτοῦ λατρεύσουσιν αὐτῷ: serve one another through love.",
+      "development_complexes": []
+    },
+    {
+      "verse": "5:14",
+      "operation": "WORDS.",
+      "standing": "sourced",
+      "source": "- Source: LXX Lev 19:18, ἀγαπήσεις τὸν πλησίον σου ὡς σεαυτόν (cited; found by the instrument at its verse, P15.2). R 2:4, the first love; 2:19, love among the works. Revelation has no law, so \"the whole law fulfilled in one word\" is the Septuagint's law at the place of Revelation's love.",
+      "development_complexes": []
+    },
+    {
+      "verse": "5:15",
+      "operation": "INTERIORIZE.",
+      "standing": "sourced",
+      "source": "- Source: R 11:5, fire out of the witnesses' mouth devours (κατεσθίει) their enemies; 12:4, the dragon waits to devour; 20:9, fire devours (κατέφαγεν) the armies: the devouring said of a church devouring itself (P16.4, item 24).",
+      "development_complexes": [
+        "A36"
+      ]
+    },
+    {
+      "verse": "5:16",
+      "operation": "INTERIORIZE.",
+      "standing": "sourced",
+      "source": "- Source: R 1:10, 4:2, ἐγενόμην ἐν Πνεύματι: the seer's state, become the walking (P16.4, item 25).",
+      "development_complexes": [
+        "A25"
+      ]
+    },
+    {
+      "verse": "5:17",
+      "operation": "INTERIORIZE.",
+      "standing": "candidate",
+      "source": "- Source: R 1:10, as 5:16: the Spirit against the flesh, the vision's state against the body.",
+      "development_complexes": [
+        "A25"
+      ]
+    },
+    {
+      "verse": "5:18",
+      "operation": "INTERIORIZE.",
+      "standing": "sourced",
+      "source": "- Source: **New:** R 17:3, ἀπήνεγκέν με εἰς ἔρημον ἐν Πνεύματι, and 21:10, ἀπήνεγκέν με ἐν Πνεύματι: the seer carried, led by the Spirit. Here Πνεύματι ἄγεσθε. Revelation has no law: \"you are not under law\".",
+      "development_complexes": [
+        "A25"
+      ]
+    },
+    {
+      "verse": "5:19",
+      "operation": "EXCLUDE, WORDS.",
+      "standing": "sourced",
+      "source": "- Source: R 21:8, 22:15, 9:21: Revelation's lists, with fornication (πορνεία), sorcery (φαρμακεία), idolatry and murder. R 21:7–8: the inheritance to the conqueror, then the list of those whose part is the lake. Galatians runs the list, then \"they shall not inherit\" (5:21) (EXCLUDE, P11.2). Josephus BJ 4.562: uncleanness, licentiousness and fornication of the Zealots in Jerusalem (P15.4). Philo Praem. 159: the children of a soul thick with passions are vices (P15.4), at a place Revelation holds.",
+      "development_complexes": [
+        "A26"
+      ]
+    },
+    {
+      "verse": "5:20",
+      "operation": "EXCLUDE, SPLIT.",
+      "standing": "sourced",
+      "source": "- Source: R 9:21, φαρμακεία; 21:8, φαρμάκοις; 22:15, φάρμακοι; 21:8, εἰδωλολάτραις: φαρμακεία and εἰδωλολατρία head Revelation's lists, and stand together here. Scrolls 4Q504: enmity, jealousy, wrath, through the bridge (P15.4). R 3:19, ζήλευε; ζῆλος with ἐριθεία, against Laodicea (J5, P13).",
+      "development_complexes": [
+        "A26"
+      ]
+    },
+    {
+      "verse": "5:21",
+      "operation": "EXCLUDE.",
+      "standing": "sourced",
+      "source": "- Source: R 21:7–8: ὁ νικῶν κληρονομήσει… τοῖς δὲ… τὸ μέρος αὐτῶν ἐν τῇ λίμνῃ: inherit, and the list excluded, in that order. Here the list, then οὐ κληρονομήσουσιν. R 22:15, ἔξω (EXCLUDE, P11.2).",
+      "development_complexes": [
+        "A26"
+      ]
+    },
+    {
+      "verse": "5:22",
+      "operation": "INTERIORIZE, WORDS.",
+      "standing": "sourced",
+      "source": "- Source: **New:** R 22:2, ξύλον ζωῆς ποιοῦν καρποὺς δώδεκα, κατὰ μῆνα ἕκαστον ἀποδιδοῦν τὸν καρπὸν αὐτοῦ: the tree of life bearing its fruit. Here ὁ δὲ καρπὸς τοῦ Πνεύματος, the fruit in the singular, named nine ways. LXX Exod 34:6, μακρόθυμος καὶ πολυέλεος καὶ ἀληθινός: the credo's patience (P13.2, J1). Scrolls 1QHa 8, the credo's vocabulary through the bridge (P15.4). Philo Praem. 160, the virtues the barren soul bears (P15.4).",
+      "development_complexes": [
+        "A27"
+      ]
+    },
+    {
+      "verse": "5:23",
+      "operation": "INTERIORIZE.",
+      "standing": "sourced",
+      "source": "- Source: As 5:22. Revelation has no law: κατὰ τῶν τοιούτων οὐκ ἔστιν νόμος. K 2 Pet 1:6, ἐγκράτεια in a list of virtues, the word's one place in the catholic letters beside Gal 5:23.",
+      "development_complexes": [
+        "A27"
+      ]
+    },
+    {
+      "verse": "5:24",
+      "operation": "INTERIORIZE.",
+      "standing": "sourced",
+      "source": "- Source: R 11:8, ὅπου καὶ ὁ Κύριος αὐτῶν ἐσταυρώθη: the crucifixion at the city, said as \"those of Christ have crucified the flesh with its passions\" (with 2:19–20, 6:14). The word is παθήματα, J4's word, here the passions (P13).",
+      "development_complexes": []
+    },
+    {
+      "verse": "5:25",
+      "operation": "INTERIORIZE.",
+      "standing": "sourced",
+      "source": "- Source: R 11:11, πνεῦμα ζωῆς ἐκ τοῦ Θεοῦ εἰσῆλθεν ἐν αὐτοῖς: living by the Spirit (P16.4, item 25).",
+      "development_complexes": []
+    },
+    {
+      "verse": "5:26",
+      "operation": "",
+      "standing": "residue",
+      "source": "- Source: None in Revelation: conceit, provoking and envying one another.",
+      "development_complexes": []
+    },
+    {
+      "verse": "6:1",
+      "operation": "TURN.",
+      "standing": "candidate",
+      "source": "- Source: R 2:10, ἵνα πειρασθῆτε (Smyrna); 3:10, τῆς ὥρας τοῦ πειρασμοῦ: \"watching yourself, lest you also be tempted (πειρασθῇς)\" (J2, P13). R 3:2, στήρισον τὰ λοιπά (Sardis): restore (καταρτίζετε).",
+      "development_complexes": []
+    },
+    {
+      "verse": "6:2",
+      "operation": "TRANSFER, SPLIT.",
+      "standing": "sourced",
+      "source": "- Source: R 2:24, οὐ βάλλω ἐφ' ὑμᾶς ἄλλο βάρος (Thyatira); 2:2–3, βαστάσαι… ἐβάστασας (Ephesus). Here ἀλλήλων τὰ βάρη βαστάζετε: Revelation's burden and its bearing in one line (P11.2).",
+      "development_complexes": [
+        "A28"
+      ]
+    },
+    {
+      "verse": "6:3",
+      "operation": "TRANSFER.",
+      "standing": "sourced",
+      "source": "- Source: R 3:17, λέγεις ὅτι Πλούσιός εἰμι… καὶ οὐκ οἶδας ὅτι σὺ εἶ ὁ ταλαίπωρος (Laodicea); 3:1, ὄνομα ἔχεις ὅτι ζῇς, καὶ νεκρὸς εἶ (Sardis): the self-estimate against the state (P16.4, item 26).",
+      "development_complexes": [
+        "A29"
+      ]
+    },
+    {
+      "verse": "6:4",
+      "operation": "TURN.",
+      "standing": "sourced",
+      "source": "- Source: R 2:23, δώσω ὑμῖν ἑκάστῳ κατὰ τὰ ἔργα ὑμῶν; 22:12: the recompense of each one's work, become each one's testing of his own work (δοκιμαζέτω; J2, P13; P16.4, item 27).",
+      "development_complexes": [
+        "A30"
+      ]
+    },
+    {
+      "verse": "6:5",
+      "operation": "TRANSFER.",
+      "standing": "sourced",
+      "source": "- Source: R 2:24 and 22:12: no other burden, and to each his own work. ἕκαστος γὰρ τὸ ἴδιον φορτίον βαστάσει (P11.2).",
+      "development_complexes": [
+        "A28",
+        "A30"
+      ]
+    },
+    {
+      "verse": "6:6",
+      "operation": "",
+      "standing": "residue",
+      "source": "- Source: None in Revelation: sharing all good things with the one who teaches.",
+      "development_complexes": []
+    },
+    {
+      "verse": "6:7",
+      "operation": "TURN, WORDS.",
+      "standing": "sourced",
+      "source": "- Source: R 14:14–19, the harvest: θέρισον, ὅτι ἦλθεν ἡ ὥρα θερίσαι (P11.2). **New, the Septuagint field.** Revelation's harvest is LXX Joel 3:13 (Swete), ἐξαποστείλατε δρέπανα, ὅτι παρέστηκεν τρυγητός… πλήρης ἡ ληνός: the sickle, the vintage and the winepress (Rev 14:15–20). Galatians' is LXX Prov 22:8, ὁ σπείρων φαῦλα θερίσει κακά, and Job 4:8, οἱ σπείροντες… θεριοῦσιν: what one sows one reaps. The Septuagint's harvest figures, the end-time harvest to Revelation and the sowing proverb to Galatians. R 12:9, ὁ πλανῶν: μὴ πλανᾶσθε.",
+      "development_complexes": [
+        "A31"
+      ]
+    },
+    {
+      "verse": "6:8",
+      "operation": "TURN, WORDS.",
+      "standing": "sourced",
+      "source": "- Source: **New:** LXX Hos 8:7, ἀνεμόφθορα ἔσπειραν (they sowed what the wind corrupts), and Hos 10:12, σπείρατε ἑαυτοῖς εἰς δικαιοσύνην, τρυγήσατε εἰς καρπὸν ζωῆς: corruption sown, and life reaped. Galatians has both halves: φθοράν against ζωὴν αἰώνιον. R 19:2, the harlot ἥτις ἔφθειρεν τὴν γῆν, and 11:18, διαφθεῖραι τοὺς διαφθείροντας τὴν γῆν: corruption in Revelation is Babylon's. R 14:15–19, the harvest. Scrolls 1Q14, sowing and reaping through the bridge (P15.4).",
+      "development_complexes": [
+        "A31"
+      ]
+    },
+    {
+      "verse": "6:9",
+      "operation": "TURN.",
+      "standing": "sourced",
+      "source": "- Source: **New:** R 2:3, καὶ ὑπομονὴν ἔχεις, καὶ ἐβάστασας διὰ τὸ ὄνομά μου, καὶ οὐ κεκοπίακες (Ephesus): \"you have not grown weary\". Here μὴ ἐγκακῶμεν… μὴ ἐκλυόμενοι. R 14:15, ἦλθεν ἡ ὥρα θερίσαι: the reaping in its own season (καιρῷ ἰδίῳ).",
+      "development_complexes": [
+        "A31"
+      ]
+    },
+    {
+      "verse": "6:10",
+      "operation": "INVERT.",
+      "standing": "sourced",
+      "source": "- Source: R 12:12, εἰδὼς ὅτι ὀλίγον καιρὸν ἔχει: the devil's short time, become ὡς καιρὸν ἔχωμεν (P16.4, item 29).",
+      "development_complexes": []
+    },
+    {
+      "verse": "6:11",
+      "operation": "SPEAKER.",
+      "standing": "sourced",
+      "source": "- Source: R 1:11, Ὃ βλέπεις γράψον εἰς βιβλίον καὶ πέμψον ταῖς ἑπτὰ ἐκκλησίαις: the writing sent to the churches. Here \"see with what large letters I have written to you with my own hand\" (P11.2). R 22:16, Ἐγὼ Ἰησοῦς.",
+      "development_complexes": [
+        "A34"
+      ]
+    },
+    {
+      "verse": "6:12",
+      "operation": "INVERT.",
+      "standing": "sourced",
+      "source": "- Source: R 7:3–4, 14:1, the seal on the forehead; 13:16–17, 14:9–11, the mark of the beast: Revelation's two marks, become circumcision, \"a good showing in the flesh\" (P16.2).",
+      "development_complexes": [
+        "A33"
+      ]
+    },
+    {
+      "verse": "6:13",
+      "operation": "INVERT.",
+      "standing": "sourced",
+      "source": "- Source: As 6:12: \"that they may boast in your flesh\" (P16.2).",
+      "development_complexes": [
+        "A33"
+      ]
+    },
+    {
+      "verse": "6:14",
+      "operation": "INTERIORIZE.",
+      "standing": "sourced",
+      "source": "- Source: R 11:8, the city where the Lord was crucified: \"the world has been crucified to me, and I to the world\" (P11.2; INTERIORIZE, with 2:19–20, 5:24).",
+      "development_complexes": [
+        "A33"
+      ]
+    },
+    {
+      "verse": "6:15",
+      "operation": "TURN.",
+      "standing": "sourced",
+      "source": "- Source: R 21:5, Ἰδοὺ καινὰ ποιῶ πάντα; 3:14, ἡ ἀρχὴ τῆς κτίσεως: καινὴ κτίσις (P11.2).",
+      "development_complexes": [
+        "A33"
+      ]
+    },
+    {
+      "verse": "6:16",
+      "operation": "TURN, WORDS.",
+      "standing": "sourced",
+      "source": "- Source: R 11:1, κάλαμος ὅμοιος ῥάβδῳ… μέτρησον… τοὺς προσκυνοῦντας: the measuring of those within, become the rule (κανών) (P16.4, item 30). R 7:4, the sealed of Israel. **New:** LXX Ps 124:5 and 127:6, εἰρήνη ἐπὶ τὸν Ἰσραήλ: the blessing that closes two Songs of Ascents (ᾨδαὶ τῶν ἀναβαθμῶν), here εἰρήνη ἐπ' αὐτοὺς καὶ ἔλεος, καὶ ἐπὶ τὸν Ἰσραὴλ τοῦ Θεοῦ.",
+      "development_complexes": [
+        "A32",
+        "A33"
+      ]
+    },
+    {
+      "verse": "6:17",
+      "operation": "INVERT, POSITION.",
+      "standing": "sourced",
+      "source": "- Source: R 14:9–11, the beast's mark and no rest; 14:13, ἀπάρτι… ἀναπαήσονται ἐκ τῶν κόπων αὐτῶν: \"from now on let no one give me labours, for I bear the marks (στίγματα) of Jesus in my body\" (P16.4, item 31).",
+      "development_complexes": [
+        "A28",
+        "A33"
+      ]
+    },
+    {
+      "verse": "6:18",
+      "operation": "FRAME.",
+      "standing": "sourced",
+      "source": "- Source: R 22:21, Ἡ χάρις τοῦ Κυρίου Ἰησοῦ μετὰ πάντων: the book's last line, become the letter's (the instrument reached it, P15.3). Ἀμήν in both.",
+      "development_complexes": []
+    }
+  ]
+}
