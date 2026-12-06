@@ -334,3 +334,9 @@ The bearing of the methods results on it: production and custody are separable c
   - **THO-02** (sealed 17c34401): weighted score with rank calibration. It calibrates: 55 of 77 named loci in the top 100 of 57,544 units, median rank 7 against null 3,398. The text-level map is weak (frame vocabulary); THO-03 is proposed.
   - `configs/MAP-TS-RESULTS.md` §4, `configs/THO-01-RESULTS.md` §4.
 - 2026-12-06 ~08:05 UTC. **The author, 02:58:** "yup. tho 03". THO-03 (sealed 09680064) is THO-02 with Thomas's speech frame removed by a fixed root set. It calibrates: 58 of 77 named loci in the top 100, median rank 7. Frame top hits fall from 15 to 3 of 116. The tested rows: John, Luke, Matthew, Mark, **Revelation (16 against 12.1, ratio 1.33)**, Ezekiel, 1 John. Revelation enters the Thomas row for the first time; in run N it is just under the cut (excess 2.9). Content top hits read as places: Th 19 → Rev 22:14, Th 1 → Rev 9:6, Th 17 → 1 Cor 2:9. `configs/THO-01-RESULTS.md` §5.
+- 2026-12-06 ~08:20 UTC. LABOR's NOVEL-LOGIA-01 (5e55a70) received. Its claim about the apparatus was checked against #71 as served: the table has 7 Original (4, 7, 9, 10, 15, 57, 66) against the summary's 52, and its other counts also disagree with the summary. Its request was answered from the blind 114 × 114 run:
+  - 10 12/12, 4 11/12, 15 10/12, 7 6/12 and 9 4/12 (opus readers recover both, both ways), 57 0/12, 66 1/12;
+  - off-number convergences: Antioch 97 ← Thomas 57 and 96; Antioch 57 ← Thomas 109; Antioch 76 ← Thomas 97;
+  - 98 recovered 5/6 Antioch → Thomas against 1/6 Thomas → Antioch.
+
+  The author: "thomas and antioch are the perfect controls for calibrating instruments on artifacts with known provenance. as i said: antioch is perhaps the most beautiful thing i have ever written. there are no extant readers who can read it." `ledger/arrow/antioch/NOVEL-LOGIA-READERS.md`.
