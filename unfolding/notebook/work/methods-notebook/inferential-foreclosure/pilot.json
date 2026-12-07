@@ -1,0 +1,67 @@
+[
+  {
+    "id": "P01",
+    "family": "citation",
+    "arm": "target",
+    "locus": "Gal 1:12",
+    "source": "Findlay, Expositor's Bible, Galatians, chapter on 1:11–17, pp. 56–60",
+    "url": "https://ccel.org/ccel/findlay/expositorgal.iii.i.html",
+    "alternative": "ἀποκάλυψις Ἰησοῦ Χριστοῦ designates an extant literary work",
+    "eligible": "yes",
+    "coverage": "full",
+    "visibility": "absent",
+    "evidence": "Paragraphs beginning 'But what of this' through 'On the Damascus road': Rev 1:1 expressly compared for genitive usage; Acts supplies event interpretation. No book-referent comparison in that bounded discussion.",
+    "operation": [
+      "referent_reclassification",
+      "external_narrative"
+    ],
+    "warrant": "grammatical comparison and Acts narrative; no explicit adjudication of literary candidate",
+    "status": "provisional, one coder; retrospective, not sampled"
+  },
+  {
+    "id": "P02",
+    "family": "chronology",
+    "arm": "target",
+    "locus": "Irenaeus AH 5.30.3",
+    "source": "Bible.org, Chapter 3: Dating the Apocalypse, section The Evidence of Irenaeus",
+    "url": "https://bible.org/seriespage/chapter-3-dating-apocalypse",
+    "alternative": "John is the referent of ἑωράθη rather than the apocalypse",
+    "eligible": "yes",
+    "coverage": "full",
+    "visibility": "examined",
+    "evidence": "Section expressly discusses both readings, cites Hort and Chase, gives counterarguments from Trajan and Latin transmission, concludes evidence inconclusive.",
+    "operation": [],
+    "warrant": "local syntax, discourse, Latin transmission, historical comparison",
+    "status": "provisional, one coder; counterexample; retrospective, not sampled"
+  },
+  {
+    "id": "P03",
+    "family": "composition",
+    "arm": "target",
+    "locus": "Rev 1–3 and Philo Heres 215–225",
+    "source": "Bousset and Charles, via In the Midst of the Seven §16",
+    "url": "https://www.alexanarch.org/s/records/1758/",
+    "alternative": "organized Philonic apparatus as a generative source for the sevenfold composition",
+    "eligible": "unknown",
+    "coverage": "partial",
+    "visibility": "unknown",
+    "evidence": "Archive study supplies commentary loci; original full relevant passages not independently recoded in this pilot.",
+    "operation": [],
+    "status": "queued for original commentary reading"
+  },
+  {
+    "id": "P04",
+    "family": "language",
+    "arm": "target",
+    "locus": "Revelation grammatical irregularities",
+    "source": "Laurențiu Moț, Morphological and Syntactical Irregularities in the Book of Revelation (2015)",
+    "url": "https://dspace.aiias.edu/items/ad156344-db39-4b5b-aa50-0df8c208e813",
+    "alternative": "marked syntax as deliberate compositional operation",
+    "eligible": "unknown",
+    "coverage": "partial",
+    "visibility": "unknown",
+    "evidence": "Abstract and reviews signal examination of intentionality; full pertinent chapter must be coded before assigning visibility.",
+    "operation": [],
+    "status": "queued, likely counter-witness"
+  }
+]
