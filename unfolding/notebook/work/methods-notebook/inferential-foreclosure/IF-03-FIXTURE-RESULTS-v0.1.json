@@ -1,0 +1,297 @@
+{
+  "n": 24,
+  "passed": 24,
+  "exact": 12,
+  "changed": 12,
+  "byArm": {
+    "incumbent": {
+      "exact": 6,
+      "changed": 6
+    },
+    "challenge": {
+      "exact": 6,
+      "changed": 6
+    }
+  },
+  "extra": [
+    {
+      "name": "unknown is not false",
+      "pass": true
+    },
+    {
+      "name": "difference dominates unknown",
+      "pass": true
+    },
+    {
+      "name": "unknown fields kept",
+      "pass": true
+    }
+  ],
+  "results": [
+    {
+      "id": "incumbent-1-faithful",
+      "arm": "incumbent",
+      "changes": [],
+      "unknown": [],
+      "exact": true,
+      "pass": true
+    },
+    {
+      "id": "incumbent-1-changed",
+      "arm": "incumbent",
+      "changes": [
+        {
+          "field": "agent",
+          "source": "A",
+          "summary": "B"
+        }
+      ],
+      "unknown": [],
+      "exact": false,
+      "pass": true
+    },
+    {
+      "id": "incumbent-2-faithful",
+      "arm": "incumbent",
+      "changes": [],
+      "unknown": [],
+      "exact": true,
+      "pass": true
+    },
+    {
+      "id": "incumbent-2-changed",
+      "arm": "incumbent",
+      "changes": [
+        {
+          "field": "action",
+          "source": "composed",
+          "summary": "collected"
+        }
+      ],
+      "unknown": [],
+      "exact": false,
+      "pass": true
+    },
+    {
+      "id": "incumbent-3-faithful",
+      "arm": "incumbent",
+      "changes": [],
+      "unknown": [],
+      "exact": true,
+      "pass": true
+    },
+    {
+      "id": "incumbent-3-changed",
+      "arm": "incumbent",
+      "changes": [
+        {
+          "field": "scope",
+          "source": "individual_work",
+          "summary": "collection_only"
+        }
+      ],
+      "unknown": [],
+      "exact": false,
+      "pass": true
+    },
+    {
+      "id": "incumbent-4-faithful",
+      "arm": "incumbent",
+      "changes": [],
+      "unknown": [],
+      "exact": true,
+      "pass": true
+    },
+    {
+      "id": "incumbent-4-changed",
+      "arm": "incumbent",
+      "changes": [
+        {
+          "field": "relation",
+          "source": "adapted_other_work",
+          "summary": "common_inheritance"
+        }
+      ],
+      "unknown": [],
+      "exact": false,
+      "pass": true
+    },
+    {
+      "id": "incumbent-5-faithful",
+      "arm": "incumbent",
+      "changes": [],
+      "unknown": [],
+      "exact": true,
+      "pass": true
+    },
+    {
+      "id": "incumbent-5-changed",
+      "arm": "incumbent",
+      "changes": [
+        {
+          "field": "chronology",
+          "source": "before_third_work",
+          "summary": "after_third_work"
+        }
+      ],
+      "unknown": [],
+      "exact": false,
+      "pass": true
+    },
+    {
+      "id": "incumbent-6-faithful",
+      "arm": "incumbent",
+      "changes": [],
+      "unknown": [],
+      "exact": true,
+      "pass": true
+    },
+    {
+      "id": "incumbent-6-changed",
+      "arm": "incumbent",
+      "changes": [
+        {
+          "field": "modality",
+          "source": "possible",
+          "summary": "certain"
+        }
+      ],
+      "unknown": [],
+      "exact": false,
+      "pass": true
+    },
+    {
+      "id": "challenge-1-faithful",
+      "arm": "challenge",
+      "changes": [],
+      "unknown": [],
+      "exact": true,
+      "pass": true
+    },
+    {
+      "id": "challenge-1-changed",
+      "arm": "challenge",
+      "changes": [
+        {
+          "field": "agent",
+          "source": "B",
+          "summary": "A"
+        }
+      ],
+      "unknown": [],
+      "exact": false,
+      "pass": true
+    },
+    {
+      "id": "challenge-2-faithful",
+      "arm": "challenge",
+      "changes": [],
+      "unknown": [],
+      "exact": true,
+      "pass": true
+    },
+    {
+      "id": "challenge-2-changed",
+      "arm": "challenge",
+      "changes": [
+        {
+          "field": "action",
+          "source": "composed",
+          "summary": "collected"
+        }
+      ],
+      "unknown": [],
+      "exact": false,
+      "pass": true
+    },
+    {
+      "id": "challenge-3-faithful",
+      "arm": "challenge",
+      "changes": [],
+      "unknown": [],
+      "exact": true,
+      "pass": true
+    },
+    {
+      "id": "challenge-3-changed",
+      "arm": "challenge",
+      "changes": [
+        {
+          "field": "scope",
+          "source": "individual_work",
+          "summary": "collection_only"
+        }
+      ],
+      "unknown": [],
+      "exact": false,
+      "pass": true
+    },
+    {
+      "id": "challenge-4-faithful",
+      "arm": "challenge",
+      "changes": [],
+      "unknown": [],
+      "exact": true,
+      "pass": true
+    },
+    {
+      "id": "challenge-4-changed",
+      "arm": "challenge",
+      "changes": [
+        {
+          "field": "relation",
+          "source": "adapted_other_work",
+          "summary": "common_inheritance"
+        }
+      ],
+      "unknown": [],
+      "exact": false,
+      "pass": true
+    },
+    {
+      "id": "challenge-5-faithful",
+      "arm": "challenge",
+      "changes": [],
+      "unknown": [],
+      "exact": true,
+      "pass": true
+    },
+    {
+      "id": "challenge-5-changed",
+      "arm": "challenge",
+      "changes": [
+        {
+          "field": "chronology",
+          "source": "before_third_work",
+          "summary": "after_third_work"
+        }
+      ],
+      "unknown": [],
+      "exact": false,
+      "pass": true
+    },
+    {
+      "id": "challenge-6-faithful",
+      "arm": "challenge",
+      "changes": [],
+      "unknown": [],
+      "exact": true,
+      "pass": true
+    },
+    {
+      "id": "challenge-6-changed",
+      "arm": "challenge",
+      "changes": [
+        {
+          "field": "modality",
+          "source": "possible",
+          "summary": "certain"
+        }
+      ],
+      "unknown": [],
+      "exact": false,
+      "pass": true
+    }
+  ],
+  "limitation": "synthetic fixture validation, not independent semantic labeling or reader results"
+}
