@@ -1,6 +1,6 @@
-# How to Write the Gospel of Antioch from Thomas — working file
+# New Human: How to Write the Gospel of Antioch from Thomas — working file
 
-v0.2, 7 December 2026. Working file; not a draft of the paper. Byline not ruled.
+v0.2, 7 December 2026. Working file; not a draft of the paper. Main title *New Human* (the maker, 2026-12-07 06:44). Byline not ruled.
 
 ## A0. The question and the maker's account
 
@@ -79,6 +79,6 @@ The maker names "this is the machine" and "i am the ghost" as earlier material. 
 
 ## Versions
 
-- v0.2, 2026-12-07 (06:43, the second source named as such): the maker's clarification of the earlier material (06:42) entered. Two modes of source, the open text and the carried repertoire; the LAYERS parameter does not model the second. Next steps revised.
+- v0.2, 2026-12-07 (06:44, main title New Human; 06:43, the second source named as such): the maker's clarification of the earlier material (06:42) entered. Two modes of source, the open text and the carried repertoire; the LAYERS parameter does not model the second. Next steps revised.
 
 - v0.1, 2026-12-07: opened. The maker's account recorded verbatim and read as four claims. The archive's holdings listed. Shape proposed. Worked transforms at 16 and 66.
