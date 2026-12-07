@@ -17,12 +17,12 @@ export async function neighborhood(ctx,workId,layers=[]){const w=ctx.works.find(
 
 let indexPromise;
 export async function openPassageIndex(ctx){
- if(!indexPromise)indexPromise=fetchJson(ctx.catalog.endpoints.passageIndex).catch(e=>{indexPromise=null;throw e});
+ if(!indexPromise)indexPromise=(async()=>{const base=await fetchJson(ctx.catalog.endpoints.passageIndex);base.details={};for(const url of ctx.catalog.endpoints.passageIndexExtensions||[]){const ext=await fetchJson(url);for(const id of Object.keys(ext.records))if(base.records[id])throw Error('Duplicate extension record '+id);Object.assign(base.records,ext.records);Object.assign(base.sourceFiles,ext.sourceFiles);Object.assign(base.details,ext.details);Object.assign(base.counts,ext.counts);for(const [w,x] of Object.entries(ext.works)){const dest=base.works[w]??={addressed:[],unresolved:[]};dest.addressed.push(...x.addressed);dest.unresolved.push(...x.unresolved)}}return base})().catch(e=>{indexPromise=null;throw e});
  return indexPromise;
 }
 export function indexRange(workId,range){
  if(!range)return null;
- if(workId==='work:Thomas'){const m=range.trim().match(/^(?:log(?:ion|ia)?\.?\s*)?(\d+)(?:\s*[-–—]\s*(\d+))?$/i);if(!m||+m[1]>+(m[2]??m[1])||+(m[2]??m[1])>114)throw Error('Thomas: enter a logion number or range (0–114).');return {scheme:'logion',range:[+m[1],+(m[2]??m[1])]} }
+ if(workId==='work:Thomas'||workId==='work:Gospel%20of%20Antioch'){const m=range.trim().match(/^(?:log(?:ion|ia)?\.?\s*)?(\d+)(?:\s*[-–—]\s*(\d+))?$/i);if(!m||+m[1]>+(m[2]??m[1])||+(m[2]??m[1])>114)throw Error('Enter a logion number or range (0–114).');return {scheme:'logion',range:[+m[1],+(m[2]??m[1])]} }
  const p=parseRange(range);if(!p)throw Error('Enter a chapter:verse or range, such as 1:1–14.');return {scheme:'chapter-verse',range:p.map(a=>a[0]*100000+a[1])}
 }
 export function selectIndex(index,workId,{range=null,sources=null,ubs=true}={}){
@@ -38,6 +38,7 @@ export async function indexedSelection(ctx,workId,options={}){
  const i=await openPassageIndex(ctx),sel=selectIndex(i,workId,options),wanted=new Set([...sel.ids,...sel.unresolved]),data=new Map(),errors=[];
  const sourceIds=[...new Set([...wanted].map(id=>i.records[id][0]))];
  await Promise.all(sourceIds.map(async id=>{try{
+ if(ctx.catalog.sources.find(x=>x.id===id)?.extension){for(const k of wanted)if(i.records[k][0]===id&&i.details[k])data.set(k,i.details[k]);return}
  if(id==='ubs'){const r=await fetch(ctx.catalog.endpoints.ubsGroups);if(!r.ok)throw Error(r.status);for(const g of (await r.text()).trim().split('\n').map(JSON.parse)){if(wanted.has(g.id))data.set(g.id,g)}return}
  const s=ctx.catalog.sources.find(x=>x.id===id);if(!s)throw Error('Unknown source '+id);
  for(const row of await load(s)){const k=s.id+':'+row.key;if(!wanted.has(k))continue;const p=project(s,row);p.provenance={source:s.id,blob:s.blob,sourceCommit:ctx.catalog.sourceCommit,sourceUrl:s.url,pointer:row.pointer};data.set(k,p)}
