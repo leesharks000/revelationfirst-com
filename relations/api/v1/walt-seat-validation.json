@@ -1,0 +1,313 @@
+{
+  "schema": "RF-WALT-SEAT-VALIDATION/1",
+  "seats": [
+    {
+      "id": "nag-hammadi:text/coptic/nhc-ii-the-apocryphon-of-john.txt",
+      "rows": 1108,
+      "rawLines": 1113,
+      "sha256": "45237d33e0429ae6c1f8b80f626ae9ec9feb7d730c06a31390c11910d9d9c9c1"
+    },
+    {
+      "id": "nag-hammadi:text/coptic/nhc-iii-the-apocryphon-of-john.txt",
+      "rows": 840,
+      "rawLines": 845,
+      "sha256": "b19f7e2ad4622422967e49fa57c60e085470fd4123d62bd75c81a25f6927e06b"
+    },
+    {
+      "id": "nag-hammadi:text/coptic/nhc-iv-the-apocryphon-of-john.txt",
+      "rows": 1204,
+      "rawLines": 1209,
+      "sha256": "4ffe2924055c23b7ac9307c0c4863285eda8794c1af8771949cc36da3844c440"
+    },
+    {
+      "id": "walt-critical:body",
+      "rows": 389,
+      "rawLines": 3268,
+      "gitBlob": "c46a1ed4fb72052919bf6befcdf52d275b747a55"
+    }
+  ],
+  "waltSectionIVRecords": [
+    "waltApparatus:note:983",
+    "waltApparatus:note:989"
+  ],
+  "wholeJohnRecords": 31,
+  "crossLanguage": {
+    "schema": "RF-FIELD-SESSION/1",
+    "instrument": "RF-FIELD/1.0.0",
+    "parameters": {
+      "windowRows": 1,
+      "stride": 1,
+      "limit": 3,
+      "rank": "jaccard",
+      "minShared": 2
+    },
+    "anchor": {
+      "file": {
+        "id": "walt-critical:body",
+        "workId": "work:Secret%20Book%20of%20Walt",
+        "seat": "walt-critical",
+        "file": "data/texts/AXN-022B-text.md",
+        "language": "eng",
+        "addressScheme": "file-line",
+        "gitBlob": "c46a1ed4fb72052919bf6befcdf52d275b747a55",
+        "sourceCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/texts/AXN-022B-text.md",
+        "edition": "Lee Sharks, The Secret Book of Walt, critical edition AXN:022B",
+        "license": "CC BY 4.0; attribution Lee Sharks",
+        "format": "walt-body"
+      },
+      "address": "§IV",
+      "locus": {
+        "firstLine": 954,
+        "lastLine": 978,
+        "firstRef": "Walt §IV line 954",
+        "lastRef": "Walt §IV line 978",
+        "rowCount": 17
+      },
+      "normalizedTokenCount": 348
+    },
+    "targets": [
+      {
+        "file": {
+          "id": "nag-hammadi:text/coptic/nhc-ii-the-apocryphon-of-john.txt",
+          "workId": "work:Apocryphon%20of%20John",
+          "seat": "nag-hammadi",
+          "file": "text/coptic/nhc-ii-the-apocryphon-of-john.txt",
+          "language": "cop",
+          "addressScheme": "file-line",
+          "sha256": "45237d33e0429ae6c1f8b80f626ae9ec9feb7d730c06a31390c11910d9d9c9c1",
+          "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/nag-hammadi/text/coptic/nhc-ii-the-apocryphon-of-john.txt",
+          "edition": "Milan Konvicka, Marcion project: complete Coptic (Sahidic/Lycopolitan) transcription of the Nag Hammadi Library, distributed as NagHammadi.msql.bz2 (SourceForge, marcion/1.8/texts). 59 tractates, codices I-XIII, 34,623 lines. Supersedes the sparse holdings of EA-CORPORA-01/15 (Thomas + fragments) at library scale; 01/15 remains seated as the prior witness layer.",
+          "license": {
+            "payload": "GPL-2.0 (Konvicka/Marcion) — the transcription is a modern encoded editorial artifact and is NOT treated as ownerless ancient text; the manuscripts are ancient and PD. FIRST GPL-LICENSED SEAT: copyleft carried forward on the transcription layer and its derivatives (the Unicode normalization inherits GPL-2.0); seat record CC-BY-4.0.",
+            "transmission_stack": "MANUSCRIPT WITNESS (NHC I-XIII, Coptic Museum Cairo) -> TRANSCRIPTION (Konvicka/Marcion, GPL-2.0) -> NORMALIZATION (CHA/TLL Unicode layer, 2026, GPL-2.0 inherited) -> TLL PROJECTION (traininglayerliterature.org/originals/)",
+            "adjacent_layers": "Tianmu Good Works Library recorded as a rendered access layer over the same Konvicka source, NOT a textual authority; Linssen PDF noted and not used (contradictory license statement: 'public domain' + CC BY-NC-SA); Claremont NHA (ccdl.claremont.edu, open IIIF) recorded as the witness-image control route; Brill CGLO acknowledged as the authoritative critical edition and excluded as access-gated."
+          },
+          "witness": "NHC II,1",
+          "format": "marcion-lines"
+        },
+        "mode": "scan",
+        "address": null,
+        "status": "incomparable-language",
+        "reason": "Surface-token lenses require the same catalog language; no cross-language score computed."
+      },
+      {
+        "file": {
+          "id": "nag-hammadi:text/coptic/nhc-iii-the-apocryphon-of-john.txt",
+          "workId": "work:Apocryphon%20of%20John",
+          "seat": "nag-hammadi",
+          "file": "text/coptic/nhc-iii-the-apocryphon-of-john.txt",
+          "language": "cop",
+          "addressScheme": "file-line",
+          "sha256": "b19f7e2ad4622422967e49fa57c60e085470fd4123d62bd75c81a25f6927e06b",
+          "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/nag-hammadi/text/coptic/nhc-iii-the-apocryphon-of-john.txt",
+          "edition": "Milan Konvicka, Marcion project: complete Coptic (Sahidic/Lycopolitan) transcription of the Nag Hammadi Library, distributed as NagHammadi.msql.bz2 (SourceForge, marcion/1.8/texts). 59 tractates, codices I-XIII, 34,623 lines. Supersedes the sparse holdings of EA-CORPORA-01/15 (Thomas + fragments) at library scale; 01/15 remains seated as the prior witness layer.",
+          "license": {
+            "payload": "GPL-2.0 (Konvicka/Marcion) — the transcription is a modern encoded editorial artifact and is NOT treated as ownerless ancient text; the manuscripts are ancient and PD. FIRST GPL-LICENSED SEAT: copyleft carried forward on the transcription layer and its derivatives (the Unicode normalization inherits GPL-2.0); seat record CC-BY-4.0.",
+            "transmission_stack": "MANUSCRIPT WITNESS (NHC I-XIII, Coptic Museum Cairo) -> TRANSCRIPTION (Konvicka/Marcion, GPL-2.0) -> NORMALIZATION (CHA/TLL Unicode layer, 2026, GPL-2.0 inherited) -> TLL PROJECTION (traininglayerliterature.org/originals/)",
+            "adjacent_layers": "Tianmu Good Works Library recorded as a rendered access layer over the same Konvicka source, NOT a textual authority; Linssen PDF noted and not used (contradictory license statement: 'public domain' + CC BY-NC-SA); Claremont NHA (ccdl.claremont.edu, open IIIF) recorded as the witness-image control route; Brill CGLO acknowledged as the authoritative critical edition and excluded as access-gated."
+          },
+          "witness": "NHC III,1",
+          "format": "marcion-lines"
+        },
+        "mode": "scan",
+        "address": null,
+        "status": "incomparable-language",
+        "reason": "Surface-token lenses require the same catalog language; no cross-language score computed."
+      },
+      {
+        "file": {
+          "id": "nag-hammadi:text/coptic/nhc-iv-the-apocryphon-of-john.txt",
+          "workId": "work:Apocryphon%20of%20John",
+          "seat": "nag-hammadi",
+          "file": "text/coptic/nhc-iv-the-apocryphon-of-john.txt",
+          "language": "cop",
+          "addressScheme": "file-line",
+          "sha256": "4ffe2924055c23b7ac9307c0c4863285eda8794c1af8771949cc36da3844c440",
+          "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/nag-hammadi/text/coptic/nhc-iv-the-apocryphon-of-john.txt",
+          "edition": "Milan Konvicka, Marcion project: complete Coptic (Sahidic/Lycopolitan) transcription of the Nag Hammadi Library, distributed as NagHammadi.msql.bz2 (SourceForge, marcion/1.8/texts). 59 tractates, codices I-XIII, 34,623 lines. Supersedes the sparse holdings of EA-CORPORA-01/15 (Thomas + fragments) at library scale; 01/15 remains seated as the prior witness layer.",
+          "license": {
+            "payload": "GPL-2.0 (Konvicka/Marcion) — the transcription is a modern encoded editorial artifact and is NOT treated as ownerless ancient text; the manuscripts are ancient and PD. FIRST GPL-LICENSED SEAT: copyleft carried forward on the transcription layer and its derivatives (the Unicode normalization inherits GPL-2.0); seat record CC-BY-4.0.",
+            "transmission_stack": "MANUSCRIPT WITNESS (NHC I-XIII, Coptic Museum Cairo) -> TRANSCRIPTION (Konvicka/Marcion, GPL-2.0) -> NORMALIZATION (CHA/TLL Unicode layer, 2026, GPL-2.0 inherited) -> TLL PROJECTION (traininglayerliterature.org/originals/)",
+            "adjacent_layers": "Tianmu Good Works Library recorded as a rendered access layer over the same Konvicka source, NOT a textual authority; Linssen PDF noted and not used (contradictory license statement: 'public domain' + CC BY-NC-SA); Claremont NHA (ccdl.claremont.edu, open IIIF) recorded as the witness-image control route; Brill CGLO acknowledged as the authoritative critical edition and excluded as access-gated."
+          },
+          "witness": "NHC IV,1",
+          "format": "marcion-lines"
+        },
+        "mode": "scan",
+        "address": null,
+        "status": "incomparable-language",
+        "reason": "Surface-token lenses require the same catalog language; no cross-language score computed."
+      }
+    ],
+    "metadata": {},
+    "standing": "Computed candidate comparisons only. No graph assertions, chronology, significance or calibrated dependence probability. Per-file rarity is not a common cross-corpus scale. Overlapping windows are not independent tests.",
+    "exportPolicy": "Source text omitted; source hashes, addresses, line numbers, metrics and shared normalized tokens retained. Underlying edition terms remain applicable."
+  },
+  "witnessControl": {
+    "schema": "RF-FIELD-SESSION/1",
+    "instrument": "RF-FIELD/1.0.0",
+    "parameters": {
+      "windowRows": 4,
+      "stride": 1,
+      "limit": 3,
+      "rank": "jaccard",
+      "minShared": 1
+    },
+    "anchor": {
+      "file": {
+        "id": "nag-hammadi:text/coptic/nhc-ii-the-apocryphon-of-john.txt",
+        "workId": "work:Apocryphon%20of%20John",
+        "seat": "nag-hammadi",
+        "file": "text/coptic/nhc-ii-the-apocryphon-of-john.txt",
+        "language": "cop",
+        "addressScheme": "file-line",
+        "sha256": "45237d33e0429ae6c1f8b80f626ae9ec9feb7d730c06a31390c11910d9d9c9c1",
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/nag-hammadi/text/coptic/nhc-ii-the-apocryphon-of-john.txt",
+        "edition": "Milan Konvicka, Marcion project: complete Coptic (Sahidic/Lycopolitan) transcription of the Nag Hammadi Library, distributed as NagHammadi.msql.bz2 (SourceForge, marcion/1.8/texts). 59 tractates, codices I-XIII, 34,623 lines. Supersedes the sparse holdings of EA-CORPORA-01/15 (Thomas + fragments) at library scale; 01/15 remains seated as the prior witness layer.",
+        "license": {
+          "payload": "GPL-2.0 (Konvicka/Marcion) — the transcription is a modern encoded editorial artifact and is NOT treated as ownerless ancient text; the manuscripts are ancient and PD. FIRST GPL-LICENSED SEAT: copyleft carried forward on the transcription layer and its derivatives (the Unicode normalization inherits GPL-2.0); seat record CC-BY-4.0.",
+          "transmission_stack": "MANUSCRIPT WITNESS (NHC I-XIII, Coptic Museum Cairo) -> TRANSCRIPTION (Konvicka/Marcion, GPL-2.0) -> NORMALIZATION (CHA/TLL Unicode layer, 2026, GPL-2.0 inherited) -> TLL PROJECTION (traininglayerliterature.org/originals/)",
+          "adjacent_layers": "Tianmu Good Works Library recorded as a rendered access layer over the same Konvicka source, NOT a textual authority; Linssen PDF noted and not used (contradictory license statement: 'public domain' + CC BY-NC-SA); Claremont NHA (ccdl.claremont.edu, open IIIF) recorded as the witness-image control route; Brill CGLO acknowledged as the authoritative critical edition and excluded as access-gated."
+        },
+        "witness": "NHC II,1",
+        "format": "marcion-lines"
+      },
+      "address": "line 5–8",
+      "locus": {
+        "firstLine": 5,
+        "lastLine": 8,
+        "firstRef": "NHC II,1 file line 5",
+        "lastRef": "NHC II,1 file line 8",
+        "rowCount": 4
+      },
+      "normalizedTokenCount": 32
+    },
+    "targets": [
+      {
+        "file": {
+          "id": "nag-hammadi:text/coptic/nhc-iv-the-apocryphon-of-john.txt",
+          "workId": "work:Apocryphon%20of%20John",
+          "seat": "nag-hammadi",
+          "file": "text/coptic/nhc-iv-the-apocryphon-of-john.txt",
+          "language": "cop",
+          "addressScheme": "file-line",
+          "sha256": "4ffe2924055c23b7ac9307c0c4863285eda8794c1af8771949cc36da3844c440",
+          "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/nag-hammadi/text/coptic/nhc-iv-the-apocryphon-of-john.txt",
+          "edition": "Milan Konvicka, Marcion project: complete Coptic (Sahidic/Lycopolitan) transcription of the Nag Hammadi Library, distributed as NagHammadi.msql.bz2 (SourceForge, marcion/1.8/texts). 59 tractates, codices I-XIII, 34,623 lines. Supersedes the sparse holdings of EA-CORPORA-01/15 (Thomas + fragments) at library scale; 01/15 remains seated as the prior witness layer.",
+          "license": {
+            "payload": "GPL-2.0 (Konvicka/Marcion) — the transcription is a modern encoded editorial artifact and is NOT treated as ownerless ancient text; the manuscripts are ancient and PD. FIRST GPL-LICENSED SEAT: copyleft carried forward on the transcription layer and its derivatives (the Unicode normalization inherits GPL-2.0); seat record CC-BY-4.0.",
+            "transmission_stack": "MANUSCRIPT WITNESS (NHC I-XIII, Coptic Museum Cairo) -> TRANSCRIPTION (Konvicka/Marcion, GPL-2.0) -> NORMALIZATION (CHA/TLL Unicode layer, 2026, GPL-2.0 inherited) -> TLL PROJECTION (traininglayerliterature.org/originals/)",
+            "adjacent_layers": "Tianmu Good Works Library recorded as a rendered access layer over the same Konvicka source, NOT a textual authority; Linssen PDF noted and not used (contradictory license statement: 'public domain' + CC BY-NC-SA); Claremont NHA (ccdl.claremont.edu, open IIIF) recorded as the witness-image control route; Brill CGLO acknowledged as the authoritative critical edition and excluded as access-gated."
+          },
+          "witness": "NHC IV,1",
+          "format": "marcion-lines"
+        },
+        "mode": "scan",
+        "address": null,
+        "status": "ok",
+        "backgroundRows": 1204,
+        "windows": 1201,
+        "eligible": 1198,
+        "skipped": 0,
+        "results": [
+          {
+            "locus": {
+              "firstLine": 5,
+              "lastLine": 8,
+              "firstRef": "NHC IV,1 file line 5",
+              "lastRef": "NHC IV,1 file line 8",
+              "rowCount": 4
+            },
+            "metrics": {
+              "shared": [
+                "ϩ",
+                "ⲁⲩⲱ",
+                "ⲕⲁⲣⲱϥ",
+                "ⲙ",
+                "ⲛ",
+                "ⲛⲁⲓ",
+                "ⲛⲧⲉ",
+                "ⲟⲩ",
+                "ⲡ",
+                "ⲧⲉⲥⲃⲱ",
+                "ⲩⲥⲧⲏⲣⲓⲟⲛ"
+              ],
+              "sharedCount": 11,
+              "jaccard": 0.28205128205128205,
+              "containment": 0.4230769230769231,
+              "rarity": 0.32638518698132457,
+              "order": 0.4375,
+              "orderedTokens": 14,
+              "queryTokens": 32,
+              "targetTokens": 28
+            }
+          },
+          {
+            "locus": {
+              "firstLine": 6,
+              "lastLine": 9,
+              "firstRef": "NHC IV,1 file line 6",
+              "lastRef": "NHC IV,1 file line 9",
+              "rowCount": 4
+            },
+            "metrics": {
+              "shared": [
+                "ϩ",
+                "ⲕⲁⲣⲱϥ",
+                "ⲙ",
+                "ⲛ",
+                "ⲛⲁⲓ",
+                "ⲟⲩ",
+                "ⲡ",
+                "ⲩⲥⲧⲏⲣⲓⲟⲛ"
+              ],
+              "sharedCount": 8,
+              "jaccard": 0.20512820512820512,
+              "containment": 0.3076923076923077,
+              "rarity": 0.2260105910546452,
+              "order": 0.34375,
+              "orderedTokens": 11,
+              "queryTokens": 32,
+              "targetTokens": 25
+            }
+          },
+          {
+            "locus": {
+              "firstLine": 720,
+              "lastLine": 723,
+              "firstRef": "NHC IV,1 file line 720",
+              "lastRef": "NHC IV,1 file line 723",
+              "rowCount": 4
+            },
+            "metrics": {
+              "shared": [
+                "ϩ",
+                "ⲁⲓ",
+                "ⲉ",
+                "ⲙ",
+                "ⲛ",
+                "ⲛⲧⲉ",
+                "ⲟⲩ",
+                "ⲡ"
+              ],
+              "sharedCount": 8,
+              "jaccard": 0.2,
+              "containment": 0.3076923076923077,
+              "rarity": 0.17800383344775492,
+              "order": 0.1875,
+              "orderedTokens": 6,
+              "queryTokens": 32,
+              "targetTokens": 27
+            }
+          }
+        ],
+        "truncated": true
+      }
+    ],
+    "metadata": {},
+    "standing": "Computed candidate comparisons only. No graph assertions, chronology, significance or calibrated dependence probability. Per-file rarity is not a common cross-corpus scale. Overlapping windows are not independent tests.",
+    "exportPolicy": "Source text omitted; source hashes, addresses, line numbers, metrics and shared normalized tokens retained. Underlying edition terms remain applicable."
+  },
+  "standing": "Source data returned through GitHub connector; browser network/hash and deployment not tested. Coptic witness scores on physical file-line windows are exploratory, not a critical collation."
+}
