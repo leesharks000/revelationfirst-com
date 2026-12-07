@@ -1,8 +1,8 @@
 {
-  "version": "0.3.0",
+  "version": "0.4.0",
   "schema": "RF-RELATIONS-STATIC/1",
   "title": "The New Testament and Its Extended Literature — Total Relations Inventory",
-  "status": "static relations and text catalogs; passage navigation and candidate discovery; incomplete census; no settled historical orientation",
+  "status": "static relations and text catalogs; passage navigation, candidate discovery and multi-source field comparisons; incomplete census; no settled historical orientation",
   "sourceCommit": "4f57b9b2f53619563759235db009862ed271a8b9",
   "repository": "leesharks000/revelationfirst-com",
   "corpusCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
@@ -24,7 +24,10 @@
     "passageIndex": "/relations/api/v1/passage-index.json",
     "passageIndexBuilder": "/relations/api/v1/build-passage-index.mjs",
     "textCatalog": "/relations/api/v1/text-catalog.json",
-    "textModule": "/relations/api/v1/text.mjs"
+    "textModule": "/relations/api/v1/text.mjs",
+    "fieldWorkspace": "/relations/field/",
+    "fieldModule": "/relations/api/v1/field.mjs",
+    "fieldControl": "/relations/api/v1/field-control-matthew-1-23.json"
   },
   "sources": [
     {
