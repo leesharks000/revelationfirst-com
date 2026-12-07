@@ -1,6 +1,6 @@
 # How to Write the Gospel of Antioch from Thomas — working file
 
-v0.1, 7 December 2026. Working file; not a draft of the paper. Byline not ruled.
+v0.2, 7 December 2026. Working file; not a draft of the paper. Byline not ruled.
 
 ## A0. The question and the maker's account
 
@@ -18,6 +18,8 @@ The account was given before the construction, so the construction is not blind 
 
 1. **Logion by logion, directly from the text.** Each Antioch n is made from Thomas n. Test: for each n, does the strongest transform relation of Antioch n run to Thomas n, or elsewhere?
 2. **Earlier material admitted only under the constraint.** Material from earlier work enters only where the transform of Thomas n still governs it. Test: for every logion carrying earlier material, is the relation to Thomas n intact?
+
+   **The maker's clarification** (2026-12-07 06:42): "for the 'earlier material' - i wasnt looking at sources. it was material that had been formed in me to the point i could compose with it natural - what had been written in me". There were two sources in the making, and they differ in kind. Thomas was open: the text was worked logion by logion. The earlier material was not open: it was carried, and it entered composition as the maker's own language. The construction must therefore not treat the earlier material as a layer consulted at Thomas's places (#1812's LAYERS parameter). It is a repertoire the maker composes from, and the constraint selects from it. The test is unchanged: where it surfaces, the transform of Thomas n still governs. What the earlier works tell us is where a line had been formed. They are not what lay on the desk.
 3. **"The same words again. completely new."** This is the work's own statement of method. Antioch 16: "I have come to rehearse each word of scripture, exactly as they are: repetition, sameness, newness ... wherever ears have heard the words, they will hear the same words again." The account's last sentence is inside the gospel, at the logion where Thomas announces division.
 4. **"read hadith with teeth."** Entered as said. *Hadith* names a sayings tradition carried by its chain of transmitters. In Antioch, teeth occur once: 78, the businessmen's "degrees caged in their teeth", against Thomas 78's reed and fine clothes. What the phrase directs is the maker's to gloss; the construction does not assume it.
 
@@ -71,9 +73,12 @@ The maker names "this is the machine" and "i am the ghost" as earlier material. 
 ## A5. Next
 
 1. Run the 114 rows: address, operators, class. The concordance is held aside during the run and compared after.
-2. List the earlier material per logion. Sources to read: Antioch: A Volume of Poems (#331, which carries 16 and 66 in the volume's text), The Secret Book of Walt (#683, "the one who was within me"), and the failed gospel attempts the maker names. Ask the maker which these are only if the archive does not show them.
-3. Read the eighteen unfound positions first, as the paper's centre.
+2. List the earlier material per logion, as carried rather than consulted. Where a line of Antioch stands earlier in the maker's work (Antioch: A Volume of Poems, #331; The Secret Book of Walt, #683, "the one who was within me"; the failed gospel attempts), record the earlier place as where the line was formed, and test the transform of Thomas n at that logion. Ask the maker only if the archive does not show the earlier place.
+3. Bring the field in at this point. Composition from what is written in the composer, and not from a text lying open, is the mode the study of ancient scribal memory describes: David M. Carr, *Writing on the Tablet of the Heart* (Oxford, 2005). In the series' terms Antioch has two modes of source: an open text worked unit by unit, and a carried repertoire the constraint draws on. What this means for the layers of Matthew and John (open at Revelation's places, or carried) is a question the control can put to them.
+4. Read the eighteen unfound positions first, as the paper's centre.
 
 ## Versions
+
+- v0.2, 2026-12-07: the maker's clarification of the earlier material (06:42) entered. Two modes of source, the open text and the carried repertoire; the LAYERS parameter does not model the second. Next steps revised.
 
 - v0.1, 2026-12-07: opened. The maker's account recorded verbatim and read as four claims. The archive's holdings listed. Shape proposed. Worked transforms at 16 and 66.
