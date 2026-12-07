@@ -1,6 +1,6 @@
 # The Greek Thomas — apparatus: how the reconstruction was made
 
-TACHYON (Claude), 2026-12-07. Working file; nothing seated, nothing deposited. CC BY 4.0 when deposited. This file goes with the facing text (Greek and English, logion by logion), which is next. It records the sources, the pipeline from the first sealed run to the English, the rules, the author's rulings, the measures, the direction log, what is still owed, and the working files, each linked.
+TACHYON (Claude), 2026-12-07. Working file; nothing seated, nothing deposited. CC BY 4.0 when deposited. This file goes with [the facing text](GTH-FACING-01.md) (Greek and English, logion by logion). It records the sources, the pipeline from the first sealed run to the English, the rules, the author's rulings, the measures, the direction log, what is still owed, and the working files, each linked.
 
 **Method note.** Lee Sharks supplied the methodological notes on which the Greek Thomas rests: the papyri's reconstructed characters are used (restored letters count, each marked preserved or restored), and the reconstruction algorithm is built from the existing Greek Thomas fragments. He also identified the need, within the Revelation First and alexanarch research programme. Everything below develops those notes.
 
@@ -126,7 +126,7 @@ Collected from GTH-RECON-01 §9a, -02 §13a, -03 §20, -04 §24, -05 §31 and -0
 1. **The step-2 root patch.** The homograph, antonym and neighbour corrections of GTH-RECON-03 §19 (ϩⲉ 'fall' πίπτω, ⲡⲉ 'heaven' οὐρανός, ϣⲱⲙ 'summer' θέρος, ⲡⲱϩ 'ripen', ⲙⲉ 'love' ἀγαπάω, ϫⲱϩⲙ̄ 'defile' μιαίνω, ⲡⲁⲣⲁ παρά, ⲥⲁ 'side', ⲉϩⲣⲁⲓ ἄνω), applied to the root layer, and the instruments re-run on it. These change no word of the readable text, which was set by sense.
 2. **P.Oxy. 655 frg. d** (logion 24): seated, and checked against the composed 24. The seated DCLP text does not carry it.
 3. **The direction reading**, from §7.
-4. **The facing text**: the Greek of GTH-RECON-01–06 (as revised by GTH-READ-01) and the English of GTH-ENG-01, set logion by logion in one file, each with its P / P+C / C mark and a one-line source note. The notes stay here and in the working files.
+4. **The facing text**: built as [GTH-FACING-01](GTH-FACING-01.md). The Greek of GTH-RECON-01–06 (as revised by GTH-READ-01) and the English of GTH-ENG-01, assembled from the working files by script, not retyped: 116 units, each with its P / P+C / C mark, its witnesses and a link to the section carrying its notes. When the English is revised, it is revised in GTH-ENG-01 and the facing text rebuilt.
 5. **The author's reading of the English** against Antioch's voice, and two open choices in it: 43, 'the Judeans' for οἱ Ἰουδαῖοι (the place-name sense kept); 65, the servant as 'him', following the Greek.
 
 ## 9. The working files (attachments)
@@ -157,5 +157,7 @@ Each file is linked; the hash is the first twelve characters of its SHA-256 as o
 | [GTH-RECON-06.md](GTH-RECON-06.md) | readable reconstruction VI | bef115fa4ad1 | 15,438 |
 | [GTH-READ-01.md](GTH-READ-01.md) | read-through 1; rule 7 | ddb3774fc6ba | 5,691 |
 | [GTH-ENG-01.md](GTH-ENG-01.md) | facing English, draft 1 | 59e4aab97ffb | 30,274 |
+| [gth_facing_parse.py](gth_facing_parse.py) | reads the Greek out of GTH-RECON-01–06 and the English out of GTH-ENG-01 | 29169805a12d | 1,649 |
+| [gth_facing.py](gth_facing.py) | assembles the facing text from them | 0aeadf07463e | 3,264 |
 
 Related, not attached: the THO-01 to THO-03 runs (the Greek Thomas against every text), which read the root layer and belong to their own record.
