@@ -9901,5 +9901,71 @@
     "author": "Lee Sharks",
     "axn": "AXN:022E",
     "sourceUrl": "https://www.alexanarch.org/s/records/71/"
+  },
+  {
+    "id": "work:Secret%20Book%20of%20Walt",
+    "label": "Secret Book of Walt",
+    "area": "Modern compositions",
+    "coverage": [
+      "waltApparatus",
+      "waltProvenance"
+    ],
+    "sourceLabel": null,
+    "aliases": [
+      "Secret Book of Walt",
+      "The Secret Book of Walt"
+    ],
+    "rawLabels": [],
+    "sourceCounts": {
+      "waltApparatus": 30,
+      "waltProvenance": 1
+    },
+    "ubsCodes": [],
+    "text": null,
+    "author": "Lee Sharks",
+    "axn": "AXN:022B",
+    "chronology": {
+      "standing": "Modern composition; critical edition includes fictional editorial frame"
+    },
+    "sourceUrl": "https://www.alexanarch.org/data/texts/AXN-022B-text.md"
+  },
+  {
+    "id": "work:Apocryphon%20of%20John",
+    "label": "Apocryphon of John",
+    "area": "Nag Hammadi",
+    "coverage": [
+      "waltApparatus",
+      "waltProvenance"
+    ],
+    "sourceLabel": null,
+    "aliases": [
+      "Apocryphon of John",
+      "Secret Book of John"
+    ],
+    "rawLabels": [],
+    "sourceCounts": {
+      "waltApparatus": 30,
+      "waltProvenance": 1
+    },
+    "ubsCodes": [],
+    "text": null,
+    "witnesses": [
+      {
+        "id": "NHC II,1",
+        "standing": "seated"
+      },
+      {
+        "id": "NHC III,1",
+        "standing": "seated"
+      },
+      {
+        "id": "NHC IV,1",
+        "standing": "seated"
+      },
+      {
+        "id": "BG 8502,2",
+        "standing": "not seated"
+      }
+    ]
   }
 ]
