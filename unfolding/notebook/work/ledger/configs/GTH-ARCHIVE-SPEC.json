@@ -1,0 +1,38 @@
+{
+ "id": "The Greek Thomas working files",
+ "for": "The Greek Thomas: A Reconstruction of the Greek Version of the Gospel of Thomas, with Facing English (EA-REVFIRST-GTH-01)",
+ "ruling": "the author, 7 December 2026: \"i havent been stashing the interim files - well include those as attachments with the deposit and seating\"; standalone deposit (14:05); gth-lex.json never (it carries counts drawn from Sahidica, academic use only)",
+ "groups": [
+  {
+   "name": "the root layer: seals, instruments, results",
+   "what": "GTH-01 and GTH-02 sealed and run, GTH-03 steps 1 and 2: the lexicon builder, the instruments, their measures, and each state of the root layer",
+   "attach": [
+    "unfolding/notebook/work/ledger/configs/SEAL-GTH-*.md",
+    "unfolding/notebook/work/ledger/configs/GTH-RESULTS.md",
+    "unfolding/notebook/work/ledger/configs/GTH-03-STEP1.md",
+    "unfolding/notebook/work/ledger/configs/gth_lex.py",
+    "unfolding/notebook/work/ledger/configs/gth0*.py",
+    "unfolding/notebook/work/ledger/configs/gth0*.json",
+    "unfolding/notebook/work/ledger/configs/gth03_*.py"
+   ]
+  },
+  {
+   "name": "the readable reconstruction",
+   "what": "the six composition files, the read-throughs, the facing English, the facing text and its builder, and the apparatus",
+   "attach": [
+    "unfolding/notebook/work/ledger/configs/GTH-RECON-0*.md",
+    "unfolding/notebook/work/ledger/configs/GTH-READ-01.md",
+    "unfolding/notebook/work/ledger/configs/GTH-ENG-01.md",
+    "unfolding/notebook/work/ledger/configs/GTH-FACING-01.md",
+    "unfolding/notebook/work/ledger/configs/gth_facing*.py",
+    "unfolding/notebook/work/ledger/configs/GTH-APPARATUS.md",
+    "unfolding/notebook/work/ledger/configs/GTH-ARCHIVE-SPEC.json"
+   ]
+  }
+ ],
+ "reference": [],
+ "never": [
+  "**/gth-lex.json",
+  "**/__pycache__/**"
+ ]
+}
