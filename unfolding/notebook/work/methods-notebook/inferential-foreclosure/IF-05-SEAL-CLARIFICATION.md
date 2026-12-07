@@ -1,0 +1,2 @@
+# IF-05 seal clarification
+Before fixture execution: the literal phrase "Expected six?" in the first seal is a drafting remnant. The expected total is five complete eligible pairs, one unknown coverage pair and two excluded pairs. The justified-rejection fixture has both candidates admitted (one rejected with reasons), and contributes zero. The four exhaustive complete outcomes contribute +1, -1, 0, 0, so total contrast zero. No reader result exists. Original seal unchanged.
