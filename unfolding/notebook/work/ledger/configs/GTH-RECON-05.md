@@ -11,7 +11,7 @@ TACHYON (Claude), 2026-12-07. Working file; nothing seated, nothing deposited. R
 - Loans: ὡς, τράπεζα, μαθητής, διὰ τοῦτο, ὅταν, δέ.
 - The Coptic writes the masculine loan with a feminine article (ⲧⲉⲕⲙⲁⲑⲏⲧⲏⲥ), and the Greek gives it as μαθήτρια.
 - ⲧⲉⲗⲟ takes ἐπιβαίνω, as the same verb does in 47.
-- **The manuscript has ⲉϥϣⲏϥ, 'desolate', where editors read ⲉϥϣⲏϣ, 'equal', after Jesus's ⲉⲧϣⲏϣ.** The manuscript reading makes sense ('when one is emptied, one is filled with light'), and the Greek renders it: ἠρημωμένος. The emendation would give ἴσος. Direction log.
+- **The manuscript has ⲉϥϣⲏϥ, 'desolate', where editors read ⲉϥϣⲏϣ, 'equal', after Jesus's ⲉⲧϣⲏϣ.** The manuscript reading makes sense ('when one is emptied, one is filled with light'), and the Greek renders it: ἠρημωμένος. The emendation would give ἴσος. Direction log. **Ruled 2026-12-07 (the author): 'lets keep the stranger desolate.'** ἠρημωμένος stands.
 
 ## 2. Logion 62
 

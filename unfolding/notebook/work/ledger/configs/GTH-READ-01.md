@@ -57,7 +57,7 @@ Read again after the change, these parables move as P.Oxy. 1's logion 28 moves.
 ## 5. Not yet right
 
 - **33**: the ear/bushel play is lost in Greek and cannot be recovered without inventing a Greek pun. It is left lost and logged.
-- **61**: ἠρημωμένος renders the manuscript's ϣⲏϥ by policy. Read as Greek, the antithesis wants ἴσος / μεμερισμένος, which is the emendation. This is the one place where the policy and the Greek reader pull apart. It is recorded for the author's ruling at the read-through stage, not decided here.
+- **61**: ἠρημωμένος renders the manuscript's ϣⲏϥ by policy. Read as Greek, the antithesis wants ἴσος / μεμερισμένος, which is the emendation. This is the one place where the policy and the Greek reader pull apart. **Ruled 2026-12-07: 'lets keep the stranger desolate.'** ἠρημωμένος stands.
 - **30**: the gap at r.4–5 stays open in the readable text.
 
 ## 6. Next
