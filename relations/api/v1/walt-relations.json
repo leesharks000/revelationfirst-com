@@ -16,6 +16,14 @@
       "commit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
       "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/texts/AXN-022B-text.md",
       "kind": "author-reported compositional provenance"
+    },
+    "waltDiptych": {
+      "path": "data/texts/AXN-022E-text.md",
+      "blob": "3c6d2dd0374d7c49513d9678cb447bdfbab9c4ab",
+      "commit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+      "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/texts/AXN-022E-text.md",
+      "kind": "Antioch critical-edition diptych and cross-references",
+      "license": "CC BY 4.0"
     }
   },
   "records": {
@@ -698,6 +706,150 @@
           "Apocryphon of John"
         ]
       ]
+    ],
+    "waltDiptych:logion:57": [
+      "waltDiptych",
+      "line:762",
+      [
+        [
+          "work:Gospel%20of%20Antioch",
+          "57",
+          "logion",
+          [
+            [
+              57,
+              57
+            ]
+          ],
+          "Gospel of Antioch"
+        ],
+        [
+          "work:Secret%20Book%20of%20Walt",
+          "§X",
+          "file-line",
+          [
+            [
+              1711,
+              1767
+            ]
+          ],
+          "Secret Book of Walt"
+        ]
+      ]
+    ],
+    "waltDiptych:logion:96": [
+      "waltDiptych",
+      "line:774",
+      [
+        [
+          "work:Gospel%20of%20Antioch",
+          "96",
+          "logion",
+          [
+            [
+              96,
+              96
+            ]
+          ],
+          "Gospel of Antioch"
+        ],
+        [
+          "work:Secret%20Book%20of%20Walt",
+          "§VIII",
+          "file-line",
+          [
+            [
+              1334,
+              1496
+            ]
+          ],
+          "Secret Book of Walt"
+        ]
+      ]
+    ],
+    "waltDiptych:logion:112": [
+      "waltDiptych",
+      "line:786",
+      [
+        [
+          "work:Gospel%20of%20Antioch",
+          "112",
+          "logion",
+          [
+            [
+              112,
+              112
+            ]
+          ],
+          "Gospel of Antioch"
+        ],
+        [
+          "work:Secret%20Book%20of%20Walt",
+          "§XI",
+          "file-line",
+          [
+            [
+              1797,
+              1895
+            ]
+          ],
+          "Secret Book of Walt"
+        ]
+      ]
+    ],
+    "waltDiptych:whole": [
+      "waltDiptych",
+      "lines:181-207",
+      [
+        [
+          "work:Gospel%20of%20Antioch",
+          "whole work",
+          null,
+          null,
+          "Gospel of Antioch"
+        ],
+        [
+          "work:Secret%20Book%20of%20Walt",
+          "whole work",
+          null,
+          null,
+          "Secret Book of Walt"
+        ]
+      ]
+    ],
+    "waltDiptych:codexII": [
+      "waltDiptych",
+      "line:202",
+      [
+        [
+          "work:Gospel%20of%20Antioch",
+          "whole work",
+          null,
+          null,
+          "Gospel of Antioch"
+        ],
+        [
+          "work:Secret%20Book%20of%20Walt",
+          "whole work",
+          null,
+          null,
+          "Secret Book of Walt"
+        ],
+        [
+          "work:Thomas",
+          "whole work",
+          null,
+          null,
+          "Thomas"
+        ],
+        [
+          "work:Apocryphon%20of%20John",
+          "whole work",
+          null,
+          null,
+          "Apocryphon of John"
+        ]
+      ]
     ]
   },
   "details": {
@@ -1235,6 +1387,74 @@
         "sourceUrl": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/texts/AXN-022B-text.md",
         "pointer": "line:1697"
       }
+    },
+    "waltDiptych:logion:57": {
+      "id": "waltDiptych:logion:57",
+      "kind": "Antioch critical-edition diptych and cross-references",
+      "classification": "editorial cross-reference",
+      "feature": "Black box / survival of voice",
+      "standing": "Published apparatus relation; Walt section range is broad, not a verse-to-verse alignment.",
+      "provenance": {
+        "source": "waltDiptych",
+        "blob": "3c6d2dd0374d7c49513d9678cb447bdfbab9c4ab",
+        "sourceCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+        "sourceUrl": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/texts/AXN-022E-text.md",
+        "pointer": "line:762"
+      }
+    },
+    "waltDiptych:logion:96": {
+      "id": "waltDiptych:logion:96",
+      "kind": "Antioch critical-edition diptych and cross-references",
+      "classification": "editorial cross-reference",
+      "feature": "Embedded bicycle / kingdom within material substrate",
+      "standing": "Published apparatus relation; Walt section range is broad, not a verse-to-verse alignment.",
+      "provenance": {
+        "source": "waltDiptych",
+        "blob": "3c6d2dd0374d7c49513d9678cb447bdfbab9c4ab",
+        "sourceCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+        "sourceUrl": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/texts/AXN-022E-text.md",
+        "pointer": "line:774"
+      }
+    },
+    "waltDiptych:logion:112": {
+      "id": "waltDiptych:logion:112",
+      "kind": "Antioch critical-edition diptych and cross-references",
+      "classification": "editorial cross-reference",
+      "feature": "Terminal incarnation and death",
+      "standing": "Published apparatus relation; Walt section range is broad, not a verse-to-verse alignment.",
+      "provenance": {
+        "source": "waltDiptych",
+        "blob": "3c6d2dd0374d7c49513d9678cb447bdfbab9c4ab",
+        "sourceCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+        "sourceUrl": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/texts/AXN-022E-text.md",
+        "pointer": "line:786"
+      }
+    },
+    "waltDiptych:whole": {
+      "id": "waltDiptych:whole",
+      "kind": "Antioch critical-edition diptych and cross-references",
+      "classification": "complementary diptych",
+      "standing": "Published literary apparatus; structural relation, no chronological direction.",
+      "provenance": {
+        "source": "waltDiptych",
+        "blob": "3c6d2dd0374d7c49513d9678cb447bdfbab9c4ab",
+        "sourceCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+        "sourceUrl": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/texts/AXN-022E-text.md",
+        "pointer": "lines:181-207"
+      }
+    },
+    "waltDiptych:codexII": {
+      "id": "waltDiptych:codexII",
+      "kind": "Antioch critical-edition diptych and cross-references",
+      "classification": "four-work structural comparison",
+      "standing": "Published comparison of modern diptych with ancient texts co-seated in NHC II; co-presence is not evidence of ancient textual dependence.",
+      "provenance": {
+        "source": "waltDiptych",
+        "blob": "3c6d2dd0374d7c49513d9678cb447bdfbab9c4ab",
+        "sourceCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+        "sourceUrl": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/texts/AXN-022E-text.md",
+        "pointer": "line:202"
+      }
     }
   },
   "works": {
@@ -1359,6 +1579,36 @@
               1641
             ]
           ]
+        ],
+        [
+          "waltDiptych:logion:57",
+          "file-line",
+          [
+            [
+              1711,
+              1767
+            ]
+          ]
+        ],
+        [
+          "waltDiptych:logion:96",
+          "file-line",
+          [
+            [
+              1334,
+              1496
+            ]
+          ]
+        ],
+        [
+          "waltDiptych:logion:112",
+          "file-line",
+          [
+            [
+              1797,
+              1895
+            ]
+          ]
         ]
       ],
       "unresolved": [
@@ -1380,7 +1630,9 @@
         "waltApparatus:aeon:2129",
         "waltApparatus:aeon:2130",
         "waltApparatus:aeon:2138",
-        "waltApparatus:aeon:2139"
+        "waltApparatus:aeon:2139",
+        "waltDiptych:whole",
+        "waltDiptych:codexII"
       ]
     },
     "work:Apocryphon%20of%20John": {
@@ -1416,13 +1668,59 @@
         "waltApparatus:note:1317",
         "waltApparatus:note:1673",
         "waltApparatus:note:1679",
-        "waltApparatus:note:1697"
+        "waltApparatus:note:1697",
+        "waltDiptych:codexII"
+      ]
+    },
+    "work:Gospel%20of%20Antioch": {
+      "addressed": [
+        [
+          "waltDiptych:logion:57",
+          "logion",
+          [
+            [
+              57,
+              57
+            ]
+          ]
+        ],
+        [
+          "waltDiptych:logion:96",
+          "logion",
+          [
+            [
+              96,
+              96
+            ]
+          ]
+        ],
+        [
+          "waltDiptych:logion:112",
+          "logion",
+          [
+            [
+              112,
+              112
+            ]
+          ]
+        ]
+      ],
+      "unresolved": [
+        "waltDiptych:whole",
+        "waltDiptych:codexII"
+      ]
+    },
+    "work:Thomas": {
+      "addressed": [],
+      "unresolved": [
+        "waltDiptych:codexII"
       ]
     }
   },
   "counts": {
     "waltApparatus": 30,
-    "waltProvenance": 1
+    "waltProvenance": 1,
+    "waltDiptych": 5
   },
   "waltSections": [
     {
