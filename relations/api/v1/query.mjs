@@ -17,16 +17,17 @@ export async function neighborhood(ctx,workId,layers=[]){const w=ctx.works.find(
 
 let indexPromise;
 export async function openPassageIndex(ctx){
- if(!indexPromise)indexPromise=(async()=>{const base=await fetchJson(ctx.catalog.endpoints.passageIndex);base.details={};for(const url of ctx.catalog.endpoints.passageIndexExtensions||[]){const ext=await fetchJson(url);for(const id of Object.keys(ext.records))if(base.records[id])throw Error('Duplicate extension record '+id);Object.assign(base.records,ext.records);Object.assign(base.sourceFiles,ext.sourceFiles);Object.assign(base.details,ext.details);Object.assign(base.counts,ext.counts);for(const [w,x] of Object.entries(ext.works)){const dest=base.works[w]??={addressed:[],unresolved:[]};dest.addressed.push(...x.addressed);dest.unresolved.push(...x.unresolved)}}return base})().catch(e=>{indexPromise=null;throw e});
+ if(!indexPromise)indexPromise=(async()=>{const base=await fetchJson(ctx.catalog.endpoints.passageIndex);base.details={};for(const url of ctx.catalog.endpoints.passageIndexExtensions||[]){const ext=await fetchJson(url);for(const id of Object.keys(ext.records))if(base.records[id])throw Error('Duplicate extension record '+id);Object.assign(base.records,ext.records);Object.assign(base.sourceFiles,ext.sourceFiles);Object.assign(base.details,ext.details);Object.assign(base.counts,ext.counts);if(ext.waltSections)base.waltSections=ext.waltSections;for(const [w,x] of Object.entries(ext.works)){const dest=base.works[w]??={addressed:[],unresolved:[]};dest.addressed.push(...x.addressed);dest.unresolved.push(...x.unresolved)}}return base})().catch(e=>{indexPromise=null;throw e});
  return indexPromise;
 }
-export function indexRange(workId,range){
+export function indexRange(workId,range,index){
  if(!range)return null;
+ if(['work:Secret%20Book%20of%20Walt','work:Apocryphon%20of%20John'].includes(workId)){const sec=range.trim().match(/^(?:§|section\s+)([IVX]+)$/i);if(sec&&workId==='work:Secret%20Book%20of%20Walt'){const s=index?.waltSections?.find(x=>x.section===sec[1].toUpperCase());if(!s)throw Error('Unknown section');return {scheme:'file-line',range:[s.start,s.end]}}const m=range.trim().match(/^(?:file\s+)?line\s+(\d+)(?:\s*[-–—]\s*(\d+))?$/i);if(!m||+m[1]<1||+(m[2]||m[1])<+m[1])throw Error('Enter physical file lines (line N–M), or Walt section §I–§XIII. Witness-specific lines are not manuscript page:line.');return {scheme:'file-line',range:[+m[1],+(m[2]||m[1])]}}
  if(workId==='work:Thomas'||workId==='work:Gospel%20of%20Antioch'){const m=range.trim().match(/^(?:log(?:ion|ia)?\.?\s*)?(\d+)(?:\s*[-–—]\s*(\d+))?$/i);if(!m||+m[1]>+(m[2]??m[1])||+(m[2]??m[1])>114)throw Error('Enter a logion number or range (0–114).');return {scheme:'logion',range:[+m[1],+(m[2]??m[1])]} }
  const p=parseRange(range);if(!p)throw Error('Enter a chapter:verse or range, such as 1:1–14.');return {scheme:'chapter-verse',range:p.map(a=>a[0]*100000+a[1])}
 }
 export function selectIndex(index,workId,{range=null,sources=null,ubs=true}={}){
- const wanted=indexRange(workId,range),w=index.works[workId]??{addressed:[],unresolved:[]};
+ const wanted=indexRange(workId,range,index),w=index.works[workId]??{addressed:[],unresolved:[]};
  const allowed=id=>{const r=index.records[id];return r&&(r[0]==='ubs'?ubs:(!sources||sources.includes(r[0])))};
  const ids=new Set(w.addressed.filter(([id,scheme,spans])=>allowed(id)&&(!wanted||(scheme===wanted.scheme&&spans.some(([a,b])=>a<=wanted.range[1]&&wanted.range[0]<=b)))).map(x=>x[0]));
  const unresolved=new Set(w.unresolved.filter(allowed));if(!wanted){for(const id of unresolved)ids.add(id);}
