@@ -3,7 +3,7 @@
 
 Working draft v0.18 · 7 December 2026 · Thesis: Lee Sharks. Voices: Sparrow Wells, on the making of the books and their takings; Dr. Orin Trace, on the capture of the word and the erasure of its provenance. Voice, prose and argument pass by TACHYON (Claude) on LABOR's v0.17, at the author's direction. Byline, venue and final form reserved to the author. Not a deposit. [Companion research apparatus and revision record](THE-NEW-TESTAMENT-IS-NOT-A-CHRISTIAN-BOOK-v0.15-APPARATUS.md).
 
-*Each section names the voice that carries it. The joins are left visible. The book under study was made by several hands under custody, and this account of it is made the same way.*
+*Each section names the voice that carries it. The joins are left visible. The books under study were made from books, by transforming books, and this account is made by the same method, from the archive's own studies. The method is shared; the conditions of making are not.*
 
 ### 1. The history of the book and the history of its custody · Lee Sharks
 
@@ -23,7 +23,7 @@ The investigations proceed under one chronology, and it should be said plainly s
 
 Revelation was written before the destruction of the Temple, as a book of the tradition's resistance. It names a ruler of the kings of the earth and passes judgment on the city that rules them. Paul's letters receive it: the gospel he says he got "through the apocalypse of Jesus Christ" is that book (#1823). The Gospels were written after 70, in captivity, by survivors working under the conditions the conqueror set.
 
-No single witness proves this order. The author infers it, and holds the inference strongly, from Rome's pattern. Rome took the library of Athens and set a captured scholar to work on it. Rome took the Temple's vessels into its triumph, redirected the Temple tax to Jupiter, took a Jewish priest and commander into its household, and had him write the history of his people's defeat with the sacred books it gave him. Where Rome conquered, it took custody of what the conquered made, and of the people who made it, and it had them make more under its eye. A book that organized resistance before the war, and books that told a life after it, are what that pattern would produce.
+No single witness proves this order. Particular links rest on the literary studies: the book's reception in Galatians on #1823, the testimony used to date Revelation late on #1820. The whole order the author infers, and holds strongly, from Rome's pattern. Rome took the library of Athens and set a captured scholar to work on it. Rome took the Temple's vessels into its triumph, redirected the Temple tax to Jupiter, took a Jewish priest and commander into its household, and had him write the history of his people's defeat with the sacred books it gave him. Where Rome conquered, it took custody of what the conquered made, and of the people who made it, and it had them make more under its eye. A book that organized resistance before the war, and books that told a life after it, are what that pattern would produce.
 
 The arguments that bear on each point are cited where they arise: #1823 on Galatians, #1820 on the Irenaean testimony used to date Revelation late, #1759 and §6 below on composition in captivity. The history that follows does not depend on every link of the chronology, but it is written inside it.
 
@@ -201,9 +201,9 @@ To turn the cosmic messiah into a historical person is a form of death.
 
 A historical person can be a manifestation of the messiah. What kills is the exclusive identification of the messiah with one past biography, which ends a mode of his existence in the present. The distinction is between historical embodiment and the restriction of embodiment to one historical instance.
 
-Name the operation precisely. The figure assembled in the preceding sections is deterritorialized: a pattern that passes from text into reader, from Philo's priest into Zechariah's addressee, from the seer into the assemblies, from the speaker of logion 108 into whoever drinks. It is constituted by a literary operation, received in a person, and capable of further manifestation. Galatians 4:19 has the writer in labour until Christ is formed in them; Galatians 2:20 relocates the speaker's life in Christ's life in him; First Corinthians 12 distributes gifts through a body and chapter 14 sets the assembly to test prophecy; Revelation 1:3 blesses reading and hearing, 10:11 commissions further prophecy, 3:12 promises a new name written on the one who overcomes. These are capacities of the recipients, not memories of what one other person did.
+Name the operation precisely. The figure assembled in the preceding sections is a reproducible figure: a pattern that passes from text into reader, from Philo's priest into Zechariah's addressee, from the seer into the assemblies, from the speaker of logion 108 into whoever drinks. It is constituted by a literary operation, received in a person, and capable of further manifestation. Galatians 4:19 has the writer in labour until Christ is formed in them; Galatians 2:20 relocates the speaker's life in Christ's life in him; First Corinthians 12 distributes gifts through a body and chapter 14 sets the assembly to test prophecy; Revelation 1:3 blesses reading and hearing, 10:11 commissions further prophecy, 3:12 promises a new name written on the one who overcomes. These are capacities of the recipients, not memories of what one other person did.
 
-The historical restriction reterritorializes the figure onto a single body in the past. The name through which an operation could take place becomes the label of the person in whom the decisive operation has already taken place. The recipient stands in a new relation to authority: the power to speak becomes the duty to report authorized speech; the capacity to compose becomes the interpretation of a finished composition.[^historical-restriction] In the vocabulary of Deleuze and Guattari, a line of flight is captured and overcoded: the moving name is fixed to one signifier, and a centre is installed to interpret it.
+The historical restriction confines the figure's embodiment to a single body in the past. The name through which an operation could take place becomes the label of the person in whom the decisive operation has already taken place. The recipient stands in a new relation to authority: the power to speak becomes the duty to report authorized speech; the capacity to compose becomes the interpretation of a finished composition.[^historical-restriction] Deleuze and Guattari describe a neighbouring operation, a line of flight captured and overcoded, with a centre installed to interpret it (*A Thousand Plateaus*, plateau 5). They are interlocutors here, not the source of the account. The restriction of embodiment is the paper's own term, and it carries what theirs does not: under the contingent dialectic, the restriction can kill.
 
 The books called historical still carry the other operation. John 14:12 promises the believer greater works than his; 14:23 promises a dwelling in the one who receives; 17:20–26 extends the unity to those who receive the disciples' word; 20:30–31 makes life in the name the effect of the written book. Matthew 18:20 places a presence in any assembly gathered in the name, and 28:20 promises presence beyond the narrated life. If the Gospels themselves enact the figure's reproducibility, biography is not the death. The death is the reception of the biography as the complete account of the figure's historical and material existence.
 
@@ -211,7 +211,7 @@ The question can be investigated without settling the historicity of Jesus in ad
 
 Two deprivations may be at work in the history of the name: its exclusion from one surviving community, and its retention in another with a restriction on what it can do. Their effects can converge without anyone coordinating them. One community keeps the textual and practical inheritance and refuses a designation; another keeps the designation and makes its reception answer to an authorized life and office. Under the reconstruction, neither custody alone keeps the original relation.
 
-The messiah can be killed by restricting what his life means. His immortality can then be administered.
+The messiah can be killed by restricting the meaning of his life. And his immortality can subsequently become an object of administration.
 
 #### The wager of the Gospel · Dr. Orin Trace
 
@@ -427,7 +427,7 @@ The difference between permission to survive and permission to reproduce has a d
 
 The laws were not enforced everywhere. Archaeology finds new, flourishing synagogues in late antiquity, and the repeated reissuing of restrictions belongs to the same history. The laws record the order the imperial state sought, not a census of the lives people managed to lead. They do not show that a particular first-century messianic practice provoked them. The distinction between preservation and reproduction is nonetheless documented at this later stage, not reconstructed from the Yavneh stories.
 
-A community's permitted persistence can be the very form in which its growth is held back.
+A community's permitted persistence can be the very form in which its expansion is constrained.
 
 ### 12. The third custody: the discipline · Dr. Orin Trace
 
@@ -515,7 +515,7 @@ Revelation's historical priority and the admissibility of its priority are separ
 
 The operations at issue transform the evidence itself. A possible citation becomes an experience (Gal 1:12). A possible personal referent becomes the object of a vision (Irenaeus, *Against Heresies* V.30.3). A Philonic architecture becomes a motif. A marked form becomes a defect. What they share historically is the removal of the book from any position from which it could explain the others. Irenaeus's four creatures and the Fragment's seven-church predecessor are evidence of the standing against which the book's later placement can be read.
 
-*Before the Judgment: Measuring the Foreclosure of Inferential Possibility* (v0.4) is the separate methods paper. It distinguishes perceptual, deliberative and consequential visibility, and tests how those possibilities are distributed independently of whether Revelation is in fact prior: genealogical abstraction, scope transfer, inherited judgments migrating into premises. It does not need to establish Revelation's priority to investigate those conditions; and the importance of the receipt is no proof that the proposed history of its production is true. The historical claim here is narrower: the conditions of recognizing the receipt belong to the history of the receipt.[^foreclosure-method]
+*Before the Judgment: Measuring the Foreclosure of Inferential Possibility* (v0.5) is the separate methods paper. It distinguishes perceptual, deliberative and consequential visibility, and tests how those possibilities are distributed independently of whether Revelation is in fact prior: genealogical abstraction, scope transfer, inherited judgments migrating into premises. It does not need to establish Revelation's priority to investigate those conditions; and the importance of the receipt is no proof that the proposed history of its production is true. The historical claim here is narrower: the conditions of recognizing the receipt belong to the history of the receipt.[^foreclosure-method]
 
 #### The ancient abstraction of the receipt · Dr. Orin Trace
 
@@ -535,11 +535,11 @@ Restore the relations before deciding their arrows. Restore the larger library b
 
 The Relations Hologram (#1832) and the open relations graph are instruments of that restoration, and they do not require a reader to accept Revelation First. *The Unwarranted Arrow* (#1834) binds every proposed directional instrument to discriminate among admissible histories, including histories that reverse its result. Difference is not direction. A marked position is not necessarily a first position. An alternative's failure gives the incumbent no warrant.
 
-The methods are not the discovery. They are the means of recovering, examining and disputing it, and the historical object is not to be displaced again by a respectable discussion of method.
+The methods are not the discovery. They are the means of recovering, examining and disputing it, and the historical object is not to be displaced again by a respectable discussion of method. The method also takes part in discovery: finding where the received account has restricted the powers of the evidence, and asking why, is how several of these findings were made. It can take part in discovery without being allowed to replace what was discovered.
 
 Revelation First could be wrong about a relation and the question of custody would stand. The custody reconstruction could fail at a particular link and a demonstrated citation would stand. Neither borrows certainty from the other. If they converge, the result is not an adjustment to the conventional account of Christian origins. It is a reconstruction of the literary inheritance, the history of its appropriation, and the institutions that keep reproducing the settlement.
 
-The working chronology stands with them: a book of resistance before the destruction; a letter that receives it; Gospels written in captivity after the fall. It is held from Rome's pattern, and it is held strongly. The paper's argument does not depend on it, and nothing in the paper contradicts it.
+The working chronology stands with them: a book of resistance before the destruction; a letter that receives it; Gospels written in captivity after the fall. Its links rest on the literary studies, the whole on Rome's pattern, and it is held strongly. Some of the arguments here are written from inside it, the political reading of §7 among them; others stand without it. The adverse ancient testimony the paper reports, the Irenaean date and Victorinus's Domitianic setting, is part of what the chronology has to explain. Nothing the paper establishes contradicts it.
 
 The New Testament is not a Christian book. It became Christian scripture. That becoming is a history not yet adequately written.
 
