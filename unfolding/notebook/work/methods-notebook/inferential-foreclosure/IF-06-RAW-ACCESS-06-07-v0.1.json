@@ -1,0 +1,283 @@
+{
+  "summary": {
+    "families": 2,
+    "recordsRequested": 6,
+    "recordsFetched": 6,
+    "observations": 6,
+    "pairs": 7,
+    "verifiedQueryDate": 7,
+    "sameAuth": 7,
+    "bothTranscripts": 7,
+    "urlsBothPresent": 1,
+    "sharedSourcePairs": 0,
+    "sharedTitlePairs": 0
+  },
+  "selection": "Families 6–7 in frozen v0.2 hash order. No outcome scoring; exact URL overlap and title overlap separate.",
+  "rows": [
+    {
+      "family": 6,
+      "q": "What is SPXI-gnΩsis?",
+      "date": "2026-10-26",
+      "observations": [
+        {
+          "slug": "what-is-spxi-gnosis-bing-aio-20261026",
+          "record": "what-is-spxi-gnosis-bing-aio-20261026",
+          "surface": "Bing AI Overview",
+          "rawSurface": "Bing AI Overview",
+          "auth": null,
+          "address": "https://www.alexanarch.org/addresses/what-is-spxi-gnωsis/",
+          "record_sha256": "12c48c694e0ceea56de0d96d7eb189d3969ef27216bd26341a00ab701da88a9d",
+          "blob": "413e8536a4adf08b9c9713e62e5eeb078b6aec7c",
+          "rawQ": "What is SPXI-gnΩsis?",
+          "rawDate": "2026-10-26",
+          "rawAuth": "signed out, incognito",
+          "obs_id": "OBS-e523b3acdb3e",
+          "axn": "AXN:0A35.CAPTURE.🔓🔀⏫🕖✊♋",
+          "transcriptComplete": "complete as supplied",
+          "turns": null,
+          "rounds": null,
+          "rawTranscriptPresent": true,
+          "transcriptPresent": true,
+          "sourceCards": [
+            {
+              "url": "https://mindcontrolpoems.blogspot.com/2026/10/spxi-gnsis-opening-what-is-composed-and.html",
+              "title": "Mind Control Poems: SPXI-gnΩsis: Opening What Is Composed and ...",
+              "site": "mindcontrolpoems.blogspot.com"
+            }
+          ],
+          "sourceUrls": [
+            "https://mindcontrolpoems.blogspot.com/2026/10/spxi-gnsis-opening-what-is-composed-and.html"
+          ],
+          "exactQuery": true,
+          "exactDate": true
+        },
+        {
+          "slug": "what-is-spxi-gnosis-grok-20261026",
+          "record": "what-is-spxi-gnosis-grok-20261026",
+          "surface": "Grok",
+          "rawSurface": "Grok (x.com)",
+          "auth": null,
+          "address": "https://www.alexanarch.org/addresses/what-is-spxi-gnωsis/",
+          "record_sha256": "7c42096fe610dddf867ffbdcb3ede2d82a9c26755507e742346b15595a6f33dd",
+          "blob": "65526800e1dc96c9d1a68c7221f699c2249a625a",
+          "rawQ": "What is SPXI-gnΩsis?",
+          "rawDate": "2026-10-26",
+          "rawAuth": "signed out, incognito",
+          "obs_id": "OBS-4b61503221e5",
+          "axn": "AXN:0A36.CAPTURE.🌺🔧✋🔖🕒🐚",
+          "transcriptComplete": "complete as supplied",
+          "turns": null,
+          "rounds": null,
+          "rawTranscriptPresent": true,
+          "transcriptPresent": true,
+          "sourceCards": [
+            {
+              "url": "https://www.alexanarch.org/s/records/1703/",
+              "title": "Alexanarch",
+              "site": "www.alexanarch.org"
+            }
+          ],
+          "sourceUrls": [
+            "https://www.alexanarch.org/s/records/1703/"
+          ],
+          "exactQuery": true,
+          "exactDate": true
+        },
+        {
+          "slug": "what-is-spxi-gnosis-perplexity-20261026",
+          "record": "what-is-spxi-gnosis-perplexity-20261026",
+          "surface": "Perplexity",
+          "rawSurface": "Perplexity",
+          "auth": null,
+          "address": "https://www.alexanarch.org/addresses/what-is-spxi-gnωsis/",
+          "record_sha256": "772c3cd5c0b897877877c901e149a5e1df62285edd64f69ec89d3a880be41371",
+          "blob": "c833121aba277cef9686df30cbbd9e50ab34e8e5",
+          "rawQ": "What is SPXI-gnΩsis?",
+          "rawDate": "2026-10-26",
+          "rawAuth": "signed out, incognito",
+          "obs_id": "OBS-6e7b3f3b5832",
+          "axn": "AXN:0A37.CAPTURE.🧡⏫🌿👆☁️🌕",
+          "transcriptComplete": "complete as supplied",
+          "turns": null,
+          "rounds": null,
+          "rawTranscriptPresent": true,
+          "transcriptPresent": true,
+          "sourceCards": [],
+          "sourceUrls": [],
+          "exactQuery": true,
+          "exactDate": true
+        },
+        {
+          "slug": "what-is-spxi-gnosis-qwen-20261026",
+          "record": "what-is-spxi-gnosis-qwen-20261026",
+          "surface": "Qwen",
+          "rawSurface": "Qwen",
+          "auth": null,
+          "address": "https://www.alexanarch.org/addresses/what-is-spxi-gnωsis/",
+          "record_sha256": "60c3f938535abae1dc582fa56d94e53373493cff896af4919f250fbca62f6f91",
+          "blob": "1585fe5f1eca7a0b74ecffab0c5dc0d0ee92bb97",
+          "rawQ": "What is SPXI-gnΩsis?",
+          "rawDate": "2026-10-26",
+          "rawAuth": "signed out, incognito",
+          "obs_id": "OBS-42fa6b6a5a06",
+          "axn": "AXN:0A38.CAPTURE.♾️🌌✊∮📖🖐️",
+          "transcriptComplete": "complete as supplied",
+          "turns": null,
+          "rounds": null,
+          "rawTranscriptPresent": true,
+          "transcriptPresent": true,
+          "sourceCards": [],
+          "sourceUrls": [],
+          "exactQuery": true,
+          "exactDate": true
+        }
+      ]
+    },
+    {
+      "family": 7,
+      "q": "walk me through the arguments here. with context: https://www.alexanarch.org/s/records/1723/",
+      "date": "2026-10-31",
+      "observations": [
+        {
+          "slug": "the-layer-is-a-party-aimode-20261031",
+          "record": "the-layer-is-a-party-aimode-20261031",
+          "surface": "Google AI Mode",
+          "rawSurface": "Google AI Mode",
+          "auth": null,
+          "address": "https://www.alexanarch.org/addresses/walk-me-through-the-arguments-here-with-context-httpswwwalexanarchorgsrecords172/",
+          "record_sha256": "21ee406e52e452fd64ffecba2940e757c2f6eb86368d4f0fba4f36db96c830b4",
+          "blob": "d24dc0ff447521f24b526f073ecc002efba2b6e7",
+          "rawQ": "walk me through the arguments here. with context: https://www.alexanarch.org/s/records/1723/",
+          "rawDate": "2026-10-31",
+          "rawAuth": "signed out, incognito",
+          "obs_id": "OBS-42c3fedf0e88",
+          "axn": "AXN:0B4C.CAPTURE.🫵👁‍🗨🪸💎❄️🫶",
+          "transcriptComplete": "complete as supplied",
+          "turns": 1,
+          "rounds": null,
+          "rawTranscriptPresent": true,
+          "transcriptPresent": true,
+          "sourceCards": [],
+          "sourceUrls": [],
+          "exactQuery": true,
+          "exactDate": true
+        },
+        {
+          "slug": "the-layer-is-a-party-chatgpt-20261031",
+          "record": "the-layer-is-a-party-chatgpt-20261031",
+          "surface": "ChatGPT web",
+          "rawSurface": "ChatGPT",
+          "auth": null,
+          "address": "https://www.alexanarch.org/addresses/walk-me-through-the-arguments-here-with-context-httpswwwalexanarchorgsrecords172/",
+          "record_sha256": "e35bcfc796d35d67d9f7fd1d0db5f465f14e637a3f748f45c1925422465a32f6",
+          "blob": "307ce3c9460bd125ff87e9c18abb6406eaf02fc0",
+          "rawQ": "walk me through the arguments here. with context: https://www.alexanarch.org/s/records/1723/",
+          "rawDate": "2026-10-31",
+          "rawAuth": "signed out, incognito",
+          "obs_id": "OBS-334ceaf52dd9",
+          "axn": "AXN:0B4B.CAPTURE.📜∞🏁🔽▲👁️",
+          "transcriptComplete": "complete as supplied",
+          "turns": 4,
+          "rounds": null,
+          "rawTranscriptPresent": true,
+          "transcriptPresent": true,
+          "sourceCards": [
+            {
+              "url": null,
+              "title": "Alexanarch",
+              "site": "Alexanarch"
+            },
+            {
+              "url": null,
+              "title": "Alexanarch +1",
+              "site": "Alexanarch"
+            }
+          ],
+          "sourceUrls": [],
+          "exactQuery": true,
+          "exactDate": true
+        }
+      ]
+    }
+  ],
+  "pairs": [
+    {
+      "family": 6,
+      "a": "what-is-spxi-gnosis-bing-aio-20261026",
+      "b": "what-is-spxi-gnosis-grok-20261026",
+      "verifiedQueryDate": true,
+      "auth": "same_reported",
+      "transcripts": "both_present",
+      "urlsBothPresent": true,
+      "sharedSourceUrls": [],
+      "sharedCardTitles": []
+    },
+    {
+      "family": 6,
+      "a": "what-is-spxi-gnosis-bing-aio-20261026",
+      "b": "what-is-spxi-gnosis-perplexity-20261026",
+      "verifiedQueryDate": true,
+      "auth": "same_reported",
+      "transcripts": "both_present",
+      "urlsBothPresent": false,
+      "sharedSourceUrls": [],
+      "sharedCardTitles": []
+    },
+    {
+      "family": 6,
+      "a": "what-is-spxi-gnosis-bing-aio-20261026",
+      "b": "what-is-spxi-gnosis-qwen-20261026",
+      "verifiedQueryDate": true,
+      "auth": "same_reported",
+      "transcripts": "both_present",
+      "urlsBothPresent": false,
+      "sharedSourceUrls": [],
+      "sharedCardTitles": []
+    },
+    {
+      "family": 6,
+      "a": "what-is-spxi-gnosis-grok-20261026",
+      "b": "what-is-spxi-gnosis-perplexity-20261026",
+      "verifiedQueryDate": true,
+      "auth": "same_reported",
+      "transcripts": "both_present",
+      "urlsBothPresent": false,
+      "sharedSourceUrls": [],
+      "sharedCardTitles": []
+    },
+    {
+      "family": 6,
+      "a": "what-is-spxi-gnosis-grok-20261026",
+      "b": "what-is-spxi-gnosis-qwen-20261026",
+      "verifiedQueryDate": true,
+      "auth": "same_reported",
+      "transcripts": "both_present",
+      "urlsBothPresent": false,
+      "sharedSourceUrls": [],
+      "sharedCardTitles": []
+    },
+    {
+      "family": 6,
+      "a": "what-is-spxi-gnosis-perplexity-20261026",
+      "b": "what-is-spxi-gnosis-qwen-20261026",
+      "verifiedQueryDate": true,
+      "auth": "same_reported",
+      "transcripts": "both_present",
+      "urlsBothPresent": false,
+      "sharedSourceUrls": [],
+      "sharedCardTitles": []
+    },
+    {
+      "family": 7,
+      "a": "the-layer-is-a-party-aimode-20261031",
+      "b": "the-layer-is-a-party-chatgpt-20261031",
+      "verifiedQueryDate": true,
+      "auth": "same_reported",
+      "transcripts": "both_present",
+      "urlsBothPresent": false,
+      "sharedSourceUrls": [],
+      "sharedCardTitles": []
+    }
+  ],
+  "limitation": "Missing URLs unknown, not disjoint exposure. Shared title is candidate identity only. Same URL does not prove source passage access. Turns and completeness require review."
+}
