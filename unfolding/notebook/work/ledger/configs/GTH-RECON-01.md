@@ -48,7 +48,7 @@ He also identified the need, within the Revelation First and alexanarch research
 
 - οἱ ἕλκοντες ὑμᾶς is preserved and matches ⲛⲉⲧⲥⲱⲕ ϩⲏⲧ ⲧⲏⲩⲧⲛ̄ ('those who lead you').
 - Supported: [φθήσεται] and [προφθάσαντες] (ⲛⲁⲣϣⲟⲣⲡ 'will precede you', twice); [ἐστι κἀκτός] (ⲥⲙ̄ⲡⲉⲧⲛ̄ϩⲟⲩⲛ ⲁⲩⲱ ⲥⲙ̄ⲡⲉⲧⲛ̄ⲃⲁⲗ 'inside you and outside you'); [εἴσεσθε ὅτι υἱοί] (ⲧⲉⲧⲛⲁⲉⲓⲙⲉ ϫⲉ ⲛ̄ⲧⲱⲧⲛ̄ ⲡⲉ ⲛ̄ϣⲏⲣⲉ); [τῇ πτωχείᾳ] (ⲙⲛ̄ⲧϩⲏⲕⲉ).
-- **Space-filled: [τοῦ θεοῦ].** The Coptic has the bare kingdom (ⲧⲙⲛ̄ⲧⲉⲣⲟ), but l.15 needs the letters.
+- **Space-filled: [τοῦ θεοῦ].** The Coptic has the bare kingdom (ⲧⲙⲛ̄ⲧⲉⲣⲟ), but l.15 needs the letters. P.Oxy. 1 v.7–8 preserves τὴν βασιλείαν τοῦ θεοῦ in logion 27, where the Coptic again has the bare kingdom (GTH-RECON-02 §2). The restoration follows the Greek copy's own habit.
 - Divergences:
   - Where the papyrus preserves 'under the earth', the Coptic has 'in the sea'.
   - Where the papyrus preserves 'whoever knows himself will find it', the Coptic has 'then you will be known' (ⲧⲟⲧⲉ ⲥⲉⲛⲁⲥⲟⲩⲱⲛ ⲧⲏⲛⲉ).
