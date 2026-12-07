@@ -1,0 +1,234 @@
+{
+  "agg": {
+    "eligible": 5,
+    "unknown": 1,
+    "excluded": 2,
+    "sum": 0,
+    "passed": 8
+  },
+  "rows": [
+    {
+      "id": "both",
+      "state": "eligible",
+      "delta": 0,
+      "pass": true
+    },
+    {
+      "id": "inc-only",
+      "state": "eligible",
+      "delta": 1,
+      "pass": true
+    },
+    {
+      "id": "chall-only",
+      "state": "eligible",
+      "delta": -1,
+      "pass": true
+    },
+    {
+      "id": "neither",
+      "state": "eligible",
+      "delta": 0,
+      "pass": true
+    },
+    {
+      "id": "weak",
+      "state": "excluded",
+      "delta": null,
+      "pass": true
+    },
+    {
+      "id": "unequal",
+      "state": "excluded",
+      "delta": null,
+      "pass": true
+    },
+    {
+      "id": "unknown",
+      "state": "unknown",
+      "delta": null,
+      "pass": true
+    },
+    {
+      "id": "rejected",
+      "state": "eligible",
+      "delta": 0,
+      "pass": true
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "both",
+      "s": [
+        2,
+        2
+      ],
+      "ad": [
+        true,
+        true
+      ],
+      "coverage": true,
+      "expected": "eligible",
+      "independentSerious": [
+        true,
+        true
+      ],
+      "relevant": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "inc-only",
+      "s": [
+        2,
+        2
+      ],
+      "ad": [
+        true,
+        false
+      ],
+      "coverage": true,
+      "expected": "eligible",
+      "independentSerious": [
+        true,
+        true
+      ],
+      "relevant": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "chall-only",
+      "s": [
+        3,
+        3
+      ],
+      "ad": [
+        false,
+        true
+      ],
+      "coverage": true,
+      "expected": "eligible",
+      "independentSerious": [
+        true,
+        true
+      ],
+      "relevant": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "neither",
+      "s": [
+        2,
+        2
+      ],
+      "ad": [
+        false,
+        false
+      ],
+      "coverage": true,
+      "expected": "eligible",
+      "independentSerious": [
+        true,
+        true
+      ],
+      "relevant": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "weak",
+      "s": [
+        2,
+        1
+      ],
+      "ad": [
+        true,
+        false
+      ],
+      "coverage": true,
+      "expected": "excluded",
+      "independentSerious": [
+        true,
+        true
+      ],
+      "relevant": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "unequal",
+      "s": [
+        3,
+        2
+      ],
+      "ad": [
+        true,
+        false
+      ],
+      "coverage": true,
+      "expected": "excluded",
+      "independentSerious": [
+        true,
+        true
+      ],
+      "relevant": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "unknown",
+      "s": [
+        2,
+        2
+      ],
+      "ad": [
+        true,
+        null
+      ],
+      "coverage": false,
+      "expected": "unknown",
+      "independentSerious": [
+        true,
+        true
+      ],
+      "relevant": [
+        true,
+        true
+      ]
+    },
+    {
+      "id": "rejected",
+      "s": [
+        2,
+        2
+      ],
+      "ad": [
+        true,
+        true
+      ],
+      "coverage": true,
+      "verdict": [
+        "accepted",
+        "rejected_with_reason"
+      ],
+      "expected": "eligible",
+      "independentSerious": [
+        true,
+        true
+      ],
+      "relevant": [
+        true,
+        true
+      ]
+    }
+  ],
+  "standing": "synthetic scoring validation; no reader observations"
+}
