@@ -1,0 +1,1261 @@
+{
+  "ordered": {
+    "schema": "RF-COVERAGE/1",
+    "instrument": "RF-COVERAGE/1.0.0",
+    "mode": "ordered",
+    "basis": "surface",
+    "anchor": {
+      "file": {
+        "id": "gnt-nestle1904:text/Matt.txt",
+        "workId": "work:Matthew",
+        "seat": "gnt-nestle1904",
+        "file": "text/Matt.txt",
+        "language": "grc",
+        "addressScheme": "chapter-verse",
+        "sha256": "b0ddd1d0130d66726669329a4d865323da3f36ba31b891199be6c0b9862fd53b",
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/Matt.txt",
+        "edition": "Eberhard Nestle, Novum Testamentum Graece (1904, British & Foreign Bible Society)",
+        "license": "public domain (1904 edition); repo tagging CC — text layer extracted only"
+      },
+      "address": "1:23",
+      "annotation": null,
+      "tokens": 22
+    },
+    "candidates": [
+      {
+        "id": "c1",
+        "file": {
+          "id": "lxx-swete:text/tlg048-Ἠσαΐας.txt",
+          "workId": "work:LXX%20Isaiah",
+          "seat": "lxx-swete",
+          "file": "text/tlg048-Ἠσαΐας.txt",
+          "language": "grc",
+          "addressScheme": "chapter-verse",
+          "sha256": "0ee2ed4410c49dd58d554cdb4c17c2f185f8184d3c0d16b5e30e7d1cb24ef308",
+          "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/lxx-swete/text/tlg048-%E1%BC%A8%CF%83%CE%B1%CE%90%CE%B1%CF%82.txt",
+          "edition": "H.B. Swete, The Old Testament in Greek (Cambridge, 1887–1894), via First1KGreek tlg0527",
+          "license": "CC BY-SA 4.0 (First1KGreek); underlying edition public domain"
+        },
+        "address": "7:14",
+        "locus": null,
+        "annotation": null,
+        "status": "ok",
+        "tokens": 22,
+        "matched": 13,
+        "coverage": 0.5909090909090909,
+        "unique": 8,
+        "shared": 5
+      },
+      {
+        "id": "c2",
+        "file": {
+          "id": "gnt-nestle1904:text/Rev.txt",
+          "workId": "work:Revelation",
+          "seat": "gnt-nestle1904",
+          "file": "text/Rev.txt",
+          "language": "grc",
+          "addressScheme": "chapter-verse",
+          "sha256": "ee4c8b2326e2e85876b95b0247b90e8add021c5b1dcbdf6d8d4640e5fa7f60d1",
+          "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/Rev.txt",
+          "edition": "Eberhard Nestle, Novum Testamentum Graece (1904, British & Foreign Bible Society)",
+          "license": "public domain (1904 edition); repo tagging CC — text layer extracted only"
+        },
+        "address": "21:22",
+        "locus": null,
+        "annotation": null,
+        "status": "ok",
+        "tokens": 19,
+        "matched": 4,
+        "coverage": 0.18181818181818182,
+        "unique": 1,
+        "shared": 3
+      },
+      {
+        "id": "c3",
+        "file": {
+          "id": "gnt-nestle1904:text/John.txt",
+          "workId": "work:John",
+          "seat": "gnt-nestle1904",
+          "file": "text/John.txt",
+          "language": "grc",
+          "addressScheme": "chapter-verse",
+          "sha256": "391168bff8374b331bec286e6274520359c2ea00baee4216f7a4b6930912be7f",
+          "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/John.txt",
+          "edition": "Eberhard Nestle, Novum Testamentum Graece (1904, British & Foreign Bible Society)",
+          "license": "public domain (1904 edition); repo tagging CC — text layer extracted only"
+        },
+        "address": "9:31",
+        "locus": null,
+        "annotation": null,
+        "status": "ok",
+        "tokens": 19,
+        "matched": 4,
+        "coverage": 0.18181818181818182,
+        "unique": 0,
+        "shared": 4
+      },
+      {
+        "id": "c4",
+        "file": {
+          "id": "philo:text/tlg013-De_confusione_linguarum.txt",
+          "workId": "work:Philo%20De%20confusione%20linguarum",
+          "seat": "philo",
+          "file": "text/tlg013-De_confusione_linguarum.txt",
+          "language": "grc",
+          "addressScheme": "raw",
+          "sha256": "f20ecad2a3149ebbe159cecf7aab50097899f5350c473f63024cca302006d758",
+          "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/philo/text/tlg013-De_confusione_linguarum.txt",
+          "edition": "Cohn–Wendland, Philonis Alexandrini Opera (Berlin, 1896–1915), via First1KGreek tlg0018",
+          "license": "CC BY-SA 4.0 (First1KGreek); underlying edition public domain"
+        },
+        "address": "De_confusione_linguarum 169",
+        "locus": null,
+        "annotation": null,
+        "status": "ok",
+        "tokens": 42,
+        "matched": 4,
+        "coverage": 0.18181818181818182,
+        "unique": 0,
+        "shared": 4
+      }
+    ],
+    "summary": {
+      "total": 22,
+      "covered": 16,
+      "unique": 9,
+      "shared": 7,
+      "residual": 6,
+      "coverage": 0.7272727272727273
+    },
+    "tokens": [
+      {
+        "ref": "Matt 1:23",
+        "line": 23,
+        "ordinal": 1,
+        "form": "ιδου",
+        "index": 0,
+        "matches": [
+          {
+            "candidate": "c1",
+            "target": {
+              "index": 7,
+              "ref": "Ἠσαΐας 7:14",
+              "line": 141,
+              "ordinal": 8,
+              "form": "ιδου"
+            }
+          }
+        ]
+      },
+      {
+        "ref": "Matt 1:23",
+        "line": 23,
+        "ordinal": 2,
+        "form": "η",
+        "index": 1,
+        "matches": [
+          {
+            "candidate": "c1",
+            "target": {
+              "index": 8,
+              "ref": "Ἠσαΐας 7:14",
+              "line": 141,
+              "ordinal": 9,
+              "form": "η"
+            }
+          },
+          {
+            "candidate": "c3",
+            "target": {
+              "index": 11,
+              "ref": "John 9:31",
+              "line": 427,
+              "ordinal": 12,
+              "form": "η"
+            }
+          }
+        ]
+      },
+      {
+        "ref": "Matt 1:23",
+        "line": 23,
+        "ordinal": 3,
+        "form": "παρθενοσ",
+        "index": 2,
+        "matches": [
+          {
+            "candidate": "c1",
+            "target": {
+              "index": 9,
+              "ref": "Ἠσαΐας 7:14",
+              "line": 141,
+              "ordinal": 10,
+              "form": "παρθενοσ"
+            }
+          }
+        ]
+      },
+      {
+        "ref": "Matt 1:23",
+        "line": 23,
+        "ordinal": 4,
+        "form": "εν",
+        "index": 3,
+        "matches": [
+          {
+            "candidate": "c1",
+            "target": {
+              "index": 10,
+              "ref": "Ἠσαΐας 7:14",
+              "line": 141,
+              "ordinal": 11,
+              "form": "εν"
+            }
+          }
+        ]
+      },
+      {
+        "ref": "Matt 1:23",
+        "line": 23,
+        "ordinal": 5,
+        "form": "γαστρι",
+        "index": 4,
+        "matches": [
+          {
+            "candidate": "c1",
+            "target": {
+              "index": 11,
+              "ref": "Ἠσαΐας 7:14",
+              "line": 141,
+              "ordinal": 12,
+              "form": "γαστρι"
+            }
+          }
+        ]
+      },
+      {
+        "ref": "Matt 1:23",
+        "line": 23,
+        "ordinal": 6,
+        "form": "εξει",
+        "index": 5,
+        "matches": []
+      },
+      {
+        "ref": "Matt 1:23",
+        "line": 23,
+        "ordinal": 7,
+        "form": "και",
+        "index": 6,
+        "matches": [
+          {
+            "candidate": "c1",
+            "target": {
+              "index": 13,
+              "ref": "Ἠσαΐας 7:14",
+              "line": 141,
+              "ordinal": 14,
+              "form": "και"
+            }
+          },
+          {
+            "candidate": "c2",
+            "target": {
+              "index": 0,
+              "ref": "Rev 21:22",
+              "line": 379,
+              "ordinal": 1,
+              "form": "και"
+            }
+          },
+          {
+            "candidate": "c3",
+            "target": {
+              "index": 12,
+              "ref": "John 9:31",
+              "line": 427,
+              "ordinal": 13,
+              "form": "και"
+            }
+          },
+          {
+            "candidate": "c4",
+            "target": {
+              "index": 5,
+              "ref": "De_confusione_linguarum 169",
+              "line": 169,
+              "ordinal": 6,
+              "form": "και"
+            }
+          }
+        ]
+      },
+      {
+        "ref": "Matt 1:23",
+        "line": 23,
+        "ordinal": 8,
+        "form": "τεξεται",
+        "index": 7,
+        "matches": [
+          {
+            "candidate": "c1",
+            "target": {
+              "index": 14,
+              "ref": "Ἠσαΐας 7:14",
+              "line": 141,
+              "ordinal": 15,
+              "form": "τεξεται"
+            }
+          }
+        ]
+      },
+      {
+        "ref": "Matt 1:23",
+        "line": 23,
+        "ordinal": 9,
+        "form": "υιον",
+        "index": 8,
+        "matches": [
+          {
+            "candidate": "c1",
+            "target": {
+              "index": 15,
+              "ref": "Ἠσαΐας 7:14",
+              "line": 141,
+              "ordinal": 16,
+              "form": "υιον"
+            }
+          }
+        ]
+      },
+      {
+        "ref": "Matt 1:23",
+        "line": 23,
+        "ordinal": 10,
+        "form": "και",
+        "index": 9,
+        "matches": [
+          {
+            "candidate": "c1",
+            "target": {
+              "index": 16,
+              "ref": "Ἠσαΐας 7:14",
+              "line": 141,
+              "ordinal": 17,
+              "form": "και"
+            }
+          },
+          {
+            "candidate": "c4",
+            "target": {
+              "index": 13,
+              "ref": "De_confusione_linguarum 169",
+              "line": 169,
+              "ordinal": 14,
+              "form": "και"
+            }
+          }
+        ]
+      },
+      {
+        "ref": "Matt 1:23",
+        "line": 23,
+        "ordinal": 11,
+        "form": "καλεσουσιν",
+        "index": 10,
+        "matches": []
+      },
+      {
+        "ref": "Matt 1:23",
+        "line": 23,
+        "ordinal": 12,
+        "form": "το",
+        "index": 11,
+        "matches": [
+          {
+            "candidate": "c1",
+            "target": {
+              "index": 18,
+              "ref": "Ἠσαΐας 7:14",
+              "line": 141,
+              "ordinal": 19,
+              "form": "το"
+            }
+          },
+          {
+            "candidate": "c3",
+            "target": {
+              "index": 13,
+              "ref": "John 9:31",
+              "line": 427,
+              "ordinal": 14,
+              "form": "το"
+            }
+          }
+        ]
+      },
+      {
+        "ref": "Matt 1:23",
+        "line": 23,
+        "ordinal": 13,
+        "form": "ονομα",
+        "index": 12,
+        "matches": [
+          {
+            "candidate": "c1",
+            "target": {
+              "index": 19,
+              "ref": "Ἠσαΐας 7:14",
+              "line": 141,
+              "ordinal": 20,
+              "form": "ονομα"
+            }
+          }
+        ]
+      },
+      {
+        "ref": "Matt 1:23",
+        "line": 23,
+        "ordinal": 14,
+        "form": "αυτου",
+        "index": 13,
+        "matches": [
+          {
+            "candidate": "c1",
+            "target": {
+              "index": 20,
+              "ref": "Ἠσαΐας 7:14",
+              "line": 141,
+              "ordinal": 21,
+              "form": "αυτου"
+            }
+          },
+          {
+            "candidate": "c3",
+            "target": {
+              "index": 15,
+              "ref": "John 9:31",
+              "line": 427,
+              "ordinal": 16,
+              "form": "αυτου"
+            }
+          }
+        ]
+      },
+      {
+        "ref": "Matt 1:23",
+        "line": 23,
+        "ordinal": 15,
+        "form": "εμμανουηλ",
+        "index": 14,
+        "matches": [
+          {
+            "candidate": "c1",
+            "target": {
+              "index": 21,
+              "ref": "Ἠσαΐας 7:14",
+              "line": 141,
+              "ordinal": 22,
+              "form": "εμμανουηλ"
+            }
+          }
+        ]
+      },
+      {
+        "ref": "Matt 1:23",
+        "line": 23,
+        "ordinal": 16,
+        "form": "ο",
+        "index": 15,
+        "matches": [
+          {
+            "candidate": "c2",
+            "target": {
+              "index": 6,
+              "ref": "Rev 21:22",
+              "line": 379,
+              "ordinal": 7,
+              "form": "ο"
+            }
+          }
+        ]
+      },
+      {
+        "ref": "Matt 1:23",
+        "line": 23,
+        "ordinal": 17,
+        "form": "εστιν",
+        "index": 16,
+        "matches": []
+      },
+      {
+        "ref": "Matt 1:23",
+        "line": 23,
+        "ordinal": 18,
+        "form": "μεθερμηνευομενον",
+        "index": 17,
+        "matches": []
+      },
+      {
+        "ref": "Matt 1:23",
+        "line": 23,
+        "ordinal": 19,
+        "form": "μεθ",
+        "index": 18,
+        "matches": []
+      },
+      {
+        "ref": "Matt 1:23",
+        "line": 23,
+        "ordinal": 20,
+        "form": "ημων",
+        "index": 19,
+        "matches": []
+      },
+      {
+        "ref": "Matt 1:23",
+        "line": 23,
+        "ordinal": 21,
+        "form": "ο",
+        "index": 20,
+        "matches": [
+          {
+            "candidate": "c2",
+            "target": {
+              "index": 9,
+              "ref": "Rev 21:22",
+              "line": 379,
+              "ordinal": 10,
+              "form": "ο"
+            }
+          },
+          {
+            "candidate": "c4",
+            "target": {
+              "index": 16,
+              "ref": "De_confusione_linguarum 169",
+              "line": 169,
+              "ordinal": 17,
+              "form": "ο"
+            }
+          }
+        ]
+      },
+      {
+        "ref": "Matt 1:23",
+        "line": 23,
+        "ordinal": 22,
+        "form": "θεοσ",
+        "index": 21,
+        "matches": [
+          {
+            "candidate": "c2",
+            "target": {
+              "index": 10,
+              "ref": "Rev 21:22",
+              "line": 379,
+              "ordinal": 11,
+              "form": "θεοσ"
+            }
+          },
+          {
+            "candidate": "c4",
+            "target": {
+              "index": 17,
+              "ref": "De_confusione_linguarum 169",
+              "line": 169,
+              "ordinal": 18,
+              "form": "θεοσ"
+            }
+          }
+        ]
+      }
+    ],
+    "standing": "Incidence under explicitly selected candidates and deterministic one-to-one alignments; not attribution, source exclusivity, or historical direction. Tied alignments can produce different positions; the reported alignment is one deterministic choice. Residue is conditional on selection and lens."
+  },
+  "bag": {
+    "schema": "RF-COVERAGE/1",
+    "instrument": "RF-COVERAGE/1.0.0",
+    "mode": "bag",
+    "basis": "surface",
+    "anchor": {
+      "file": {
+        "id": "gnt-nestle1904:text/Matt.txt",
+        "workId": "work:Matthew",
+        "seat": "gnt-nestle1904",
+        "file": "text/Matt.txt",
+        "language": "grc",
+        "addressScheme": "chapter-verse",
+        "sha256": "b0ddd1d0130d66726669329a4d865323da3f36ba31b891199be6c0b9862fd53b",
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/Matt.txt",
+        "edition": "Eberhard Nestle, Novum Testamentum Graece (1904, British & Foreign Bible Society)",
+        "license": "public domain (1904 edition); repo tagging CC — text layer extracted only"
+      },
+      "address": "1:23",
+      "annotation": null,
+      "tokens": 22
+    },
+    "candidates": [
+      {
+        "id": "c1",
+        "file": {
+          "id": "lxx-swete:text/tlg048-Ἠσαΐας.txt",
+          "workId": "work:LXX%20Isaiah",
+          "seat": "lxx-swete",
+          "file": "text/tlg048-Ἠσαΐας.txt",
+          "language": "grc",
+          "addressScheme": "chapter-verse",
+          "sha256": "0ee2ed4410c49dd58d554cdb4c17c2f185f8184d3c0d16b5e30e7d1cb24ef308",
+          "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/lxx-swete/text/tlg048-%E1%BC%A8%CF%83%CE%B1%CE%90%CE%B1%CF%82.txt",
+          "edition": "H.B. Swete, The Old Testament in Greek (Cambridge, 1887–1894), via First1KGreek tlg0527",
+          "license": "CC BY-SA 4.0 (First1KGreek); underlying edition public domain"
+        },
+        "address": "7:14",
+        "locus": null,
+        "annotation": null,
+        "status": "ok",
+        "tokens": 22,
+        "matched": 13,
+        "coverage": 0.5909090909090909,
+        "unique": 6,
+        "shared": 7
+      },
+      {
+        "id": "c2",
+        "file": {
+          "id": "gnt-nestle1904:text/Rev.txt",
+          "workId": "work:Revelation",
+          "seat": "gnt-nestle1904",
+          "file": "text/Rev.txt",
+          "language": "grc",
+          "addressScheme": "chapter-verse",
+          "sha256": "ee4c8b2326e2e85876b95b0247b90e8add021c5b1dcbdf6d8d4640e5fa7f60d1",
+          "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/Rev.txt",
+          "edition": "Eberhard Nestle, Novum Testamentum Graece (1904, British & Foreign Bible Society)",
+          "license": "public domain (1904 edition); repo tagging CC — text layer extracted only"
+        },
+        "address": "21:22",
+        "locus": null,
+        "annotation": null,
+        "status": "ok",
+        "tokens": 19,
+        "matched": 8,
+        "coverage": 0.36363636363636365,
+        "unique": 2,
+        "shared": 6
+      },
+      {
+        "id": "c3",
+        "file": {
+          "id": "gnt-nestle1904:text/John.txt",
+          "workId": "work:John",
+          "seat": "gnt-nestle1904",
+          "file": "text/John.txt",
+          "language": "grc",
+          "addressScheme": "chapter-verse",
+          "sha256": "391168bff8374b331bec286e6274520359c2ea00baee4216f7a4b6930912be7f",
+          "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/John.txt",
+          "edition": "Eberhard Nestle, Novum Testamentum Graece (1904, British & Foreign Bible Society)",
+          "license": "public domain (1904 edition); repo tagging CC — text layer extracted only"
+        },
+        "address": "9:31",
+        "locus": null,
+        "annotation": null,
+        "status": "ok",
+        "tokens": 19,
+        "matched": 6,
+        "coverage": 0.2727272727272727,
+        "unique": 0,
+        "shared": 6
+      },
+      {
+        "id": "c4",
+        "file": {
+          "id": "philo:text/tlg013-De_confusione_linguarum.txt",
+          "workId": "work:Philo%20De%20confusione%20linguarum",
+          "seat": "philo",
+          "file": "text/tlg013-De_confusione_linguarum.txt",
+          "language": "grc",
+          "addressScheme": "raw",
+          "sha256": "f20ecad2a3149ebbe159cecf7aab50097899f5350c473f63024cca302006d758",
+          "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/philo/text/tlg013-De_confusione_linguarum.txt",
+          "edition": "Cohn–Wendland, Philonis Alexandrini Opera (Berlin, 1896–1915), via First1KGreek tlg0018",
+          "license": "CC BY-SA 4.0 (First1KGreek); underlying edition public domain"
+        },
+        "address": "De_confusione_linguarum 169",
+        "locus": null,
+        "annotation": null,
+        "status": "ok",
+        "tokens": 42,
+        "matched": 7,
+        "coverage": 0.3181818181818182,
+        "unique": 1,
+        "shared": 6
+      }
+    ],
+    "summary": {
+      "total": 22,
+      "covered": 18,
+      "unique": 9,
+      "shared": 9,
+      "residual": 4,
+      "coverage": 0.8181818181818182
+    },
+    "tokens": [
+      {
+        "ref": "Matt 1:23",
+        "line": 23,
+        "ordinal": 1,
+        "form": "ιδου",
+        "index": 0,
+        "matches": [
+          {
+            "candidate": "c1",
+            "target": {
+              "index": 7,
+              "ref": "Ἠσαΐας 7:14",
+              "line": 141,
+              "ordinal": 8,
+              "form": "ιδου"
+            }
+          },
+          {
+            "candidate": "c4",
+            "target": {
+              "index": 18,
+              "ref": "De_confusione_linguarum 169",
+              "line": 169,
+              "ordinal": 19,
+              "form": "ιδου"
+            }
+          }
+        ]
+      },
+      {
+        "ref": "Matt 1:23",
+        "line": 23,
+        "ordinal": 2,
+        "form": "η",
+        "index": 1,
+        "matches": [
+          {
+            "candidate": "c1",
+            "target": {
+              "index": 8,
+              "ref": "Ἠσαΐας 7:14",
+              "line": 141,
+              "ordinal": 9,
+              "form": "η"
+            }
+          },
+          {
+            "candidate": "c3",
+            "target": {
+              "index": 11,
+              "ref": "John 9:31",
+              "line": 427,
+              "ordinal": 12,
+              "form": "η"
+            }
+          }
+        ]
+      },
+      {
+        "ref": "Matt 1:23",
+        "line": 23,
+        "ordinal": 3,
+        "form": "παρθενοσ",
+        "index": 2,
+        "matches": [
+          {
+            "candidate": "c1",
+            "target": {
+              "index": 9,
+              "ref": "Ἠσαΐας 7:14",
+              "line": 141,
+              "ordinal": 10,
+              "form": "παρθενοσ"
+            }
+          }
+        ]
+      },
+      {
+        "ref": "Matt 1:23",
+        "line": 23,
+        "ordinal": 4,
+        "form": "εν",
+        "index": 3,
+        "matches": [
+          {
+            "candidate": "c1",
+            "target": {
+              "index": 10,
+              "ref": "Ἠσαΐας 7:14",
+              "line": 141,
+              "ordinal": 11,
+              "form": "εν"
+            }
+          },
+          {
+            "candidate": "c2",
+            "target": {
+              "index": 4,
+              "ref": "Rev 21:22",
+              "line": 379,
+              "ordinal": 5,
+              "form": "εν"
+            }
+          }
+        ]
+      },
+      {
+        "ref": "Matt 1:23",
+        "line": 23,
+        "ordinal": 5,
+        "form": "γαστρι",
+        "index": 4,
+        "matches": [
+          {
+            "candidate": "c1",
+            "target": {
+              "index": 11,
+              "ref": "Ἠσαΐας 7:14",
+              "line": 141,
+              "ordinal": 12,
+              "form": "γαστρι"
+            }
+          }
+        ]
+      },
+      {
+        "ref": "Matt 1:23",
+        "line": 23,
+        "ordinal": 6,
+        "form": "εξει",
+        "index": 5,
+        "matches": []
+      },
+      {
+        "ref": "Matt 1:23",
+        "line": 23,
+        "ordinal": 7,
+        "form": "και",
+        "index": 6,
+        "matches": [
+          {
+            "candidate": "c1",
+            "target": {
+              "index": 13,
+              "ref": "Ἠσαΐας 7:14",
+              "line": 141,
+              "ordinal": 14,
+              "form": "και"
+            }
+          },
+          {
+            "candidate": "c2",
+            "target": {
+              "index": 0,
+              "ref": "Rev 21:22",
+              "line": 379,
+              "ordinal": 1,
+              "form": "και"
+            }
+          },
+          {
+            "candidate": "c3",
+            "target": {
+              "index": 12,
+              "ref": "John 9:31",
+              "line": 427,
+              "ordinal": 13,
+              "form": "και"
+            }
+          },
+          {
+            "candidate": "c4",
+            "target": {
+              "index": 5,
+              "ref": "De_confusione_linguarum 169",
+              "line": 169,
+              "ordinal": 6,
+              "form": "και"
+            }
+          }
+        ]
+      },
+      {
+        "ref": "Matt 1:23",
+        "line": 23,
+        "ordinal": 8,
+        "form": "τεξεται",
+        "index": 7,
+        "matches": [
+          {
+            "candidate": "c1",
+            "target": {
+              "index": 14,
+              "ref": "Ἠσαΐας 7:14",
+              "line": 141,
+              "ordinal": 15,
+              "form": "τεξεται"
+            }
+          }
+        ]
+      },
+      {
+        "ref": "Matt 1:23",
+        "line": 23,
+        "ordinal": 9,
+        "form": "υιον",
+        "index": 8,
+        "matches": [
+          {
+            "candidate": "c1",
+            "target": {
+              "index": 15,
+              "ref": "Ἠσαΐας 7:14",
+              "line": 141,
+              "ordinal": 16,
+              "form": "υιον"
+            }
+          }
+        ]
+      },
+      {
+        "ref": "Matt 1:23",
+        "line": 23,
+        "ordinal": 10,
+        "form": "και",
+        "index": 9,
+        "matches": [
+          {
+            "candidate": "c1",
+            "target": {
+              "index": 16,
+              "ref": "Ἠσαΐας 7:14",
+              "line": 141,
+              "ordinal": 17,
+              "form": "και"
+            }
+          },
+          {
+            "candidate": "c2",
+            "target": {
+              "index": 16,
+              "ref": "Rev 21:22",
+              "line": 379,
+              "ordinal": 17,
+              "form": "και"
+            }
+          },
+          {
+            "candidate": "c4",
+            "target": {
+              "index": 13,
+              "ref": "De_confusione_linguarum 169",
+              "line": 169,
+              "ordinal": 14,
+              "form": "και"
+            }
+          }
+        ]
+      },
+      {
+        "ref": "Matt 1:23",
+        "line": 23,
+        "ordinal": 11,
+        "form": "καλεσουσιν",
+        "index": 10,
+        "matches": []
+      },
+      {
+        "ref": "Matt 1:23",
+        "line": 23,
+        "ordinal": 12,
+        "form": "το",
+        "index": 11,
+        "matches": [
+          {
+            "candidate": "c1",
+            "target": {
+              "index": 18,
+              "ref": "Ἠσαΐας 7:14",
+              "line": 141,
+              "ordinal": 19,
+              "form": "το"
+            }
+          },
+          {
+            "candidate": "c2",
+            "target": {
+              "index": 17,
+              "ref": "Rev 21:22",
+              "line": 379,
+              "ordinal": 18,
+              "form": "το"
+            }
+          },
+          {
+            "candidate": "c3",
+            "target": {
+              "index": 13,
+              "ref": "John 9:31",
+              "line": 427,
+              "ordinal": 14,
+              "form": "το"
+            }
+          },
+          {
+            "candidate": "c4",
+            "target": {
+              "index": 30,
+              "ref": "De_confusione_linguarum 169",
+              "line": 169,
+              "ordinal": 31,
+              "form": "το"
+            }
+          }
+        ]
+      },
+      {
+        "ref": "Matt 1:23",
+        "line": 23,
+        "ordinal": 13,
+        "form": "ονομα",
+        "index": 12,
+        "matches": [
+          {
+            "candidate": "c1",
+            "target": {
+              "index": 19,
+              "ref": "Ἠσαΐας 7:14",
+              "line": 141,
+              "ordinal": 20,
+              "form": "ονομα"
+            }
+          }
+        ]
+      },
+      {
+        "ref": "Matt 1:23",
+        "line": 23,
+        "ordinal": 14,
+        "form": "αυτου",
+        "index": 13,
+        "matches": [
+          {
+            "candidate": "c1",
+            "target": {
+              "index": 20,
+              "ref": "Ἠσαΐας 7:14",
+              "line": 141,
+              "ordinal": 21,
+              "form": "αυτου"
+            }
+          },
+          {
+            "candidate": "c3",
+            "target": {
+              "index": 15,
+              "ref": "John 9:31",
+              "line": 427,
+              "ordinal": 16,
+              "form": "αυτου"
+            }
+          }
+        ]
+      },
+      {
+        "ref": "Matt 1:23",
+        "line": 23,
+        "ordinal": 15,
+        "form": "εμμανουηλ",
+        "index": 14,
+        "matches": [
+          {
+            "candidate": "c1",
+            "target": {
+              "index": 21,
+              "ref": "Ἠσαΐας 7:14",
+              "line": 141,
+              "ordinal": 22,
+              "form": "εμμανουηλ"
+            }
+          }
+        ]
+      },
+      {
+        "ref": "Matt 1:23",
+        "line": 23,
+        "ordinal": 16,
+        "form": "ο",
+        "index": 15,
+        "matches": [
+          {
+            "candidate": "c2",
+            "target": {
+              "index": 6,
+              "ref": "Rev 21:22",
+              "line": 379,
+              "ordinal": 7,
+              "form": "ο"
+            }
+          },
+          {
+            "candidate": "c3",
+            "target": {
+              "index": 2,
+              "ref": "John 9:31",
+              "line": 427,
+              "ordinal": 3,
+              "form": "ο"
+            }
+          },
+          {
+            "candidate": "c4",
+            "target": {
+              "index": 16,
+              "ref": "De_confusione_linguarum 169",
+              "line": 169,
+              "ordinal": 17,
+              "form": "ο"
+            }
+          }
+        ]
+      },
+      {
+        "ref": "Matt 1:23",
+        "line": 23,
+        "ordinal": 17,
+        "form": "εστιν",
+        "index": 16,
+        "matches": [
+          {
+            "candidate": "c2",
+            "target": {
+              "index": 15,
+              "ref": "Rev 21:22",
+              "line": 379,
+              "ordinal": 16,
+              "form": "εστιν"
+            }
+          }
+        ]
+      },
+      {
+        "ref": "Matt 1:23",
+        "line": 23,
+        "ordinal": 18,
+        "form": "μεθερμηνευομενον",
+        "index": 17,
+        "matches": []
+      },
+      {
+        "ref": "Matt 1:23",
+        "line": 23,
+        "ordinal": 19,
+        "form": "μεθ",
+        "index": 18,
+        "matches": []
+      },
+      {
+        "ref": "Matt 1:23",
+        "line": 23,
+        "ordinal": 20,
+        "form": "ημων",
+        "index": 19,
+        "matches": [
+          {
+            "candidate": "c4",
+            "target": {
+              "index": 23,
+              "ref": "De_confusione_linguarum 169",
+              "line": 169,
+              "ordinal": 24,
+              "form": "ημων"
+            }
+          }
+        ]
+      },
+      {
+        "ref": "Matt 1:23",
+        "line": 23,
+        "ordinal": 21,
+        "form": "ο",
+        "index": 20,
+        "matches": [
+          {
+            "candidate": "c2",
+            "target": {
+              "index": 9,
+              "ref": "Rev 21:22",
+              "line": 379,
+              "ordinal": 10,
+              "form": "ο"
+            }
+          }
+        ]
+      },
+      {
+        "ref": "Matt 1:23",
+        "line": 23,
+        "ordinal": 22,
+        "form": "θεοσ",
+        "index": 21,
+        "matches": [
+          {
+            "candidate": "c2",
+            "target": {
+              "index": 10,
+              "ref": "Rev 21:22",
+              "line": 379,
+              "ordinal": 11,
+              "form": "θεοσ"
+            }
+          },
+          {
+            "candidate": "c3",
+            "target": {
+              "index": 3,
+              "ref": "John 9:31",
+              "line": 427,
+              "ordinal": 4,
+              "form": "θεοσ"
+            }
+          },
+          {
+            "candidate": "c4",
+            "target": {
+              "index": 17,
+              "ref": "De_confusione_linguarum 169",
+              "line": 169,
+              "ordinal": 18,
+              "form": "θεοσ"
+            }
+          }
+        ]
+      }
+    ],
+    "standing": "Incidence under explicitly selected candidates and deterministic one-to-one alignments; not attribution, source exclusivity, or historical direction. Tied alignments can produce different positions; the reported alignment is one deterministic choice. Residue is conditional on selection and lens."
+  },
+  "synthetic": {
+    "bag": [
+      [
+        0,
+        0
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "ordered": [
+      [
+        2,
+        0
+      ]
+    ]
+  },
+  "validation": "Actual pinned source excerpts fetched via GitHub connector; MACULA parser separately tested on first 50 lines, not complete corpus."
+}
