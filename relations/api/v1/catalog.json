@@ -1,5 +1,5 @@
 {
-  "version": "0.6.0",
+  "version": "0.7.0",
   "schema": "RF-RELATIONS-STATIC/1",
   "title": "The New Testament and Its Extended Literature — Total Relations Inventory",
   "status": "static relation and text catalogs including modern provenance controls; separate source layers; incomplete census",
@@ -34,7 +34,8 @@
     "maculaInflectionControl": "/relations/api/v1/macula-control-inflection.json",
     "maculaSampleControl": "/relations/api/v1/macula-control-matthew-1-1.json",
     "passageIndexExtensions": [
-      "/relations/api/v1/antioch-relations.json"
+      "/relations/api/v1/antioch-relations.json",
+      "/relations/api/v1/walt-relations.json"
     ]
   },
   "sources": [
@@ -223,6 +224,18 @@
       "kind": "reader observations",
       "count": 473,
       "extension": true
+    },
+    {
+      "id": "waltApparatus",
+      "kind": "published literary apparatus",
+      "count": 30,
+      "extension": true
+    },
+    {
+      "id": "waltProvenance",
+      "kind": "author-reported work-level provenance",
+      "count": 1,
+      "extension": true
     }
   ],
   "external": [
@@ -242,18 +255,18 @@
     "hologram": 133,
     "aggregate": 10025,
     "ubsGroups": 2193,
-    "canonicalWorkNodes": 471,
+    "canonicalWorkNodes": 473,
     "originalWholeMapNodes": 432,
     "provisionalLabels": 926,
     "mappedLabels": 693,
     "unmappedLabels": 233,
     "passageIndexSourceRecords": 8275,
     "passageIndexWorks": 147,
-    "textCatalogFiles": 321,
-    "browserTextWorks": 152,
-    "extensionRecords": 701,
-    "totalIndexedRecords": 8976,
-    "totalIndexedWorks": 148
+    "textCatalogFiles": 322,
+    "browserTextWorks": 154,
+    "extensionRecords": 732,
+    "totalIndexedRecords": 9007,
+    "totalIndexedWorks": 150
   },
   "semantics": {
     "missing": "Unseen, unindexed, not tested and zero are distinct. No edge is not a negative verdict.",
