@@ -36,7 +36,8 @@
     "passageIndexExtensions": [
       "/relations/api/v1/antioch-relations.json",
       "/relations/api/v1/walt-relations.json"
-    ]
+    ],
+    "waltSeatValidation": "/relations/api/v1/walt-seat-validation.json"
   },
   "sources": [
     {
@@ -236,6 +237,12 @@
       "kind": "author-reported work-level provenance",
       "count": 1,
       "extension": true
+    },
+    {
+      "id": "waltDiptych",
+      "kind": "Antioch critical-edition diptych and cross-references",
+      "count": 5,
+      "extension": true
     }
   ],
   "external": [
@@ -264,8 +271,8 @@
     "passageIndexWorks": 147,
     "textCatalogFiles": 322,
     "browserTextWorks": 154,
-    "extensionRecords": 732,
-    "totalIndexedRecords": 9007,
+    "extensionRecords": 737,
+    "totalIndexedRecords": 9012,
     "totalIndexedWorks": 150
   },
   "semantics": {
