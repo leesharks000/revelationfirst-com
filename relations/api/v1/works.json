@@ -960,7 +960,8 @@
     "label": "Thomas",
     "area": "Thomas",
     "coverage": [
-      "THO3"
+      "THO3",
+      "waltDiptych"
     ],
     "sourceLabel": "Thomas",
     "aliases": [
@@ -974,7 +975,8 @@
       "r1": 229,
       "r2": 34,
       "thomas": 210,
-      "whole": 113
+      "whole": 113,
+      "waltDiptych": 1
     },
     "ubsCodes": []
   },
@@ -9879,7 +9881,8 @@
     "coverage": [
       "antiochApparatus",
       "antiochDesign",
-      "antiochReaders"
+      "antiochReaders",
+      "waltDiptych"
     ],
     "sourceLabel": null,
     "aliases": [
@@ -9889,7 +9892,8 @@
     "rawLabels": [],
     "sourceCounts": {
       "antiochApparatus": 114,
-      "antiochDesign": 114
+      "antiochDesign": 114,
+      "waltDiptych": 5
     },
     "ubsCodes": [],
     "text": null,
@@ -9908,7 +9912,8 @@
     "area": "Modern compositions",
     "coverage": [
       "waltApparatus",
-      "waltProvenance"
+      "waltProvenance",
+      "waltDiptych"
     ],
     "sourceLabel": null,
     "aliases": [
@@ -9918,7 +9923,8 @@
     "rawLabels": [],
     "sourceCounts": {
       "waltApparatus": 30,
-      "waltProvenance": 1
+      "waltProvenance": 1,
+      "waltDiptych": 5
     },
     "ubsCodes": [],
     "text": null,
@@ -9935,7 +9941,8 @@
     "area": "Nag Hammadi",
     "coverage": [
       "waltApparatus",
-      "waltProvenance"
+      "waltProvenance",
+      "waltDiptych"
     ],
     "sourceLabel": null,
     "aliases": [
@@ -9945,7 +9952,8 @@
     "rawLabels": [],
     "sourceCounts": {
       "waltApparatus": 30,
-      "waltProvenance": 1
+      "waltProvenance": 1,
+      "waltDiptych": 1
     },
     "ubsCodes": [],
     "text": null,
