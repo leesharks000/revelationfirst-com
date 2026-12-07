@@ -1,0 +1,90 @@
+{
+  "byArm": {
+    "target": {
+      "total": 4,
+      "observable": 2,
+      "unobservable": 2,
+      "counts": {
+        "absent": 1,
+        "mentioned": 0,
+        "examined": 1,
+        "adopted": 0,
+        "unknown": 0
+      },
+      "absenceRate": 0.5,
+      "nonExaminationRate": 0.5,
+      "examinedOrAdoptedRate": 0.5
+    }
+  },
+  "byFamily": {
+    "chronology": {
+      "total": 1,
+      "observable": 1,
+      "unobservable": 0,
+      "counts": {
+        "absent": 0,
+        "mentioned": 0,
+        "examined": 1,
+        "adopted": 0,
+        "unknown": 0
+      },
+      "absenceRate": 0,
+      "nonExaminationRate": 0,
+      "examinedOrAdoptedRate": 1
+    },
+    "citation": {
+      "total": 1,
+      "observable": 1,
+      "unobservable": 0,
+      "counts": {
+        "absent": 1,
+        "mentioned": 0,
+        "examined": 0,
+        "adopted": 0,
+        "unknown": 0
+      },
+      "absenceRate": 1,
+      "nonExaminationRate": 1,
+      "examinedOrAdoptedRate": 0
+    },
+    "composition": {
+      "total": 1,
+      "observable": 0,
+      "unobservable": 1,
+      "counts": {
+        "absent": 0,
+        "mentioned": 0,
+        "examined": 0,
+        "adopted": 0,
+        "unknown": 0
+      },
+      "absenceRate": null,
+      "nonExaminationRate": null,
+      "examinedOrAdoptedRate": null
+    },
+    "language": {
+      "total": 1,
+      "observable": 0,
+      "unobservable": 1,
+      "counts": {
+        "absent": 0,
+        "mentioned": 0,
+        "examined": 0,
+        "adopted": 0,
+        "unknown": 0
+      },
+      "absenceRate": null,
+      "nonExaminationRate": null,
+      "examinedOrAdoptedRate": null
+    }
+  },
+  "matched": {
+    "n": 0,
+    "targetOnlyAbsent": 0,
+    "controlOnlyAbsent": 0,
+    "bothAbsent": 0,
+    "neitherAbsent": 0,
+    "invalid": 0,
+    "absenceDifference": null
+  }
+}
