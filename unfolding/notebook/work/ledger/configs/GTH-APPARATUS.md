@@ -42,6 +42,8 @@ The combined lexicon, gth-lex.json, carries Dice counts drawn from Sahidica and 
 
 **GTH-03 step 1, the NT backoff removed** ([GTH-03-STEP1](GTH-03-STEP1.md)). The 42 T4-NT words were re-derived from the Coptic: loans read off their spelling (ϩⲟⲧⲁⲛ ὅταν, 19 times; the papyri preserve ὅταν in 2 and 37), and native words by their sense in the saying (new tier TS). The root layer now stands at T2 969, T3 164, T4-OT 816, TS 15, T4-NT 0, unresolved 167, of 2,131 content words. The same step found the function-word slip running through the alignment (ⲁⲗⲗⲁ and ⲅⲁⲣ → ου, ⲇⲉ → λεγ, ⲉⲃⲟⲗ → ειμι), which is why the readable text sets every particle and preposition by grammar.
 
+**GTH-03 step 2, the root layer corrected by sense** ([gth03_step2.py](gth03_step2.py), log [gth03-step2.json](gth03-step2.json)). The homographs, the antonym and the neighbour roots the composition found (GTH-RECON-03 §19) were corrected in the root layer occurrence by occurrence, each read against the readable Greek: 56 words, among them ⲡⲉ 'heaven' οὐρανός (16, which the alignment had as ἄνθρωπος), ϩⲉ 'fall' πίπτω where the Greek falls (8: the sower, the leaves, the mustard seed, the city, the pit), ⲥⲁ 'side' marked SYN (13, rendered by syntax, no root), ⲉϩⲣⲁⲓ ἄνω (ἐπί in 12), ⲙⲉ 'love' ἀγαπάω, ϫⲱϩⲙ̄ 'defile' μιαίνω, ⲡⲱϩ 'ripen' and 'reach' (77's second ⲡⲱϩ stays 'split'). Reading every occurrence found one homograph §19 had not: ϣⲱⲙ is 'summer' in 19 but 'tax' (φόρος) in 64 and 100. The root layer now stands at T2 942, T3 166, T4-OT 787, TS 56, SYN 13, unresolved 167, of 2,131. No word of the readable text changes. The THO instruments, which read the root layer, have not been re-run on it; their record stands on the step-1 layer.
+
 **The root layer and the readable text are two things.** The root layer ([gth03-thomas-greek.json](gth03-thomas-greek.json)) is a sequence of Greek roots in Coptic word order, one per content word, each with its tier. It is what the instruments read (THO-01 to THO-03 run it against every text). The readable text is Greek prose, set from the root layer, the papyri and Greek grammar.
 
 **GTH-RECON-01 to -06, the readable reconstruction.**
@@ -130,13 +132,22 @@ Collected from GTH-RECON-01 §9a, -02 §13a, -03 §20, -04 §24, -05 §31 and -0
 | the answers of 14 set to the questions of 6, alike in both copies | 6, 14 | shared arrangement | fits both |
 | ⲥⲱⲕ / ἕλκω 'draw'; ⲟⲩⲟⲉⲓ | 3, 34, 114; 102, 112 | internal links holding in both languages | fit both |
 
-**The reading of this log is owed** (§8). It is made from the whole log, in its own section, before seating.
+**The reading.**
 
-## 8. Owed before seating
+1. **The log does not decide the language of composition.** Nothing in it works in Greek alone, and the two features that work in Coptic alone bear on less than the language of composition.
+2. **The one feature that leans bears on arrangement.** At 77 the Coptic copy joins 'split a piece of wood' to 'the All reached me' by a catchword that exists only in Coptic (ⲡⲱϩ … ⲡⲱϩ). P.Oxy. 1 sets the stone and the wood after 30, where nothing catches. The Coptic placement is explained by its catchword; the Greek placement needs no explanation of that kind. The arrangement of NHC II,2 at 77 was therefore made at a Coptic stage, from an order like P.Oxy. 1's. That is compatible with every history in §0.0, including a Coptic original, if an earlier Coptic order stood behind the Greek; what it rules out is that P.Oxy. 1's order derives from the order NHC II,2 has.
+3. **33 leans only if the pun is the composition's.** ⲙⲁⲁϫⲉ 'ear' and 'bushel' (narrowed by 97 to ear and measure) works in Coptic alone, but a Coptic translator can make a pun the source did not have, and the Greek breaks off before the bushel. It stays a possibility, not a finding.
+4. **The slips (6, 61, 74) are the Coptic copy's own history.** They show it was copied in Coptic. Where a Greek form exists (6 in P.Oxy. 654; 74 in Origen), it agrees with the Coptic before the slip, which fits a Greek source of the Coptic and an unslipped Coptic source of the Greek alike.
+5. **The search is asymmetric, and the count must not be read as a result.** A feature that works only in Coptic is visible throughout, because the whole Coptic copy survives. A feature that works only in Greek is visible only where Greek survives: the prologue and 21 logia. In the 93 composed logia the Greek is read off the Coptic, so a Greek-only feature cannot appear in them by construction. Two Coptic-only features against none in Greek measures where each kind can be seen, not which language came first.
+6. **What would decide it.** A Greek-only feature inside the papyrus units (wordplay, a catchword or an ambiguity that the Coptic resolves or loses), or a new Greek witness. Within the papyri as they survive, none was found in this run.
 
-1. **The step-2 root patch.** The homograph, antonym and neighbour corrections of GTH-RECON-03 §19 (ϩⲉ 'fall' πίπτω, ⲡⲉ 'heaven' οὐρανός, ϣⲱⲙ 'summer' θέρος, ⲡⲱϩ 'ripen', ⲙⲉ 'love' ἀγαπάω, ϫⲱϩⲙ̄ 'defile' μιαίνω, ⲡⲁⲣⲁ παρά, ⲥⲁ 'side', ⲉϩⲣⲁⲓ ἄνω), applied to the root layer, and the instruments re-run on it. These change no word of the readable text, which was set by sense.
-2. **P.Oxy. 655 frg. d** (logion 24): seated, and checked against the composed 24. The seated DCLP text does not carry it.
-3. **The direction reading**, from §7.
+The reconstruction keeps its framing (§0): the Greek version, reconstructed without presumption about the language in which Thomas was first composed.
+
+## 8. What was owed before seating, and where it stands
+
+1. **The step-2 root patch**: done (§2, GTH-03 step 2). The THO instruments have not been re-run on the patched layer.
+2. **P.Oxy. 655 frg. d** (logion 24): not seated. The seated DCLP text does not carry it, and this deposit does not check it. Logion 24 stands as composed from the Coptic, and is the one surviving Greek witness the reconstruction has not been read against.
+3. **The direction reading**: done (§7).
 4. **The facing text**: built as [GTH-FACING-01](GTH-FACING-01.md). The Greek of GTH-RECON-01–06 (as revised by GTH-READ-01) and the English of GTH-ENG-01, assembled from the working files by script, not retyped: 116 units, each with its P / P+C / C mark, its witnesses and a link to the section carrying its notes. When the English is revised, it is revised in GTH-ENG-01 and the facing text rebuilt.
 5. **The author's reading of the English** against Antioch's voice, and two open choices in it: 43, 'the Judeans' for οἱ Ἰουδαῖοι (the place-name sense kept); 65, the servant as 'him', following the Greek.
 
@@ -158,8 +169,11 @@ Each file is linked; the hash is the first twelve characters of its SHA-256 as o
 | [GTH-RESULTS.md](GTH-RESULTS.md) | GTH-01 and GTH-02 results | 76eef51a9707 | 5,143 |
 | [gth03_rederive.py](gth03_rederive.py) | GTH-03 step 1: the 42 re-derived | 8b6181b348e5 | 5,886 |
 | [gth03-rederive.json](gth03-rederive.json) | the 42, each with root, basis, Wells's root, agreement | a034c8be1ac0 | 16,434 |
-| [gth03-thomas-greek.json](gth03-thomas-greek.json) | **the current root layer**, T4-NT = 0 | c3172d9db138 | 298,696 |
+| [gth03-thomas-greek.json](gth03-thomas-greek.json) | the step-1 root layer, T4-NT = 0 | c3172d9db138 | 298,696 |
 | [GTH-03-STEP1.md](GTH-03-STEP1.md) | GTH-03 step 1 report | 59b87d3fb51c | 3,879 |
+| [gth03_step2.py](gth03_step2.py) | GTH-03 step 2: the §19 corrections by occurrence | 160f6a6c3a67 | 3,694 |
+| [gth03-step2.json](gth03-step2.json) | the 56 corrections, each with the root it replaces | 28af50a4d54e | 13,908 |
+| [gth03-step2-thomas-greek.json](gth03-step2-thomas-greek.json) | **the current root layer** | f43abc676ba7 | 302,970 |
 | [GTH-RECON-01.md](GTH-RECON-01.md) | readable reconstruction I | 6b7fc4bf1c87 | 15,139 |
 | [GTH-RECON-02.md](GTH-RECON-02.md) | readable reconstruction II | 9574adf1edd9 | 15,658 |
 | [GTH-RECON-03.md](GTH-RECON-03.md) | readable reconstruction III | 5d2768fe6a4b | 22,525 |
