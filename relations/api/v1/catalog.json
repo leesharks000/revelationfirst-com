@@ -1,8 +1,8 @@
 {
-  "version": "0.5.0",
+  "version": "0.6.0",
   "schema": "RF-RELATIONS-STATIC/1",
   "title": "The New Testament and Its Extended Literature — Total Relations Inventory",
-  "status": "static relations and text catalogs; passage navigation, candidate discovery, comparative field and selected-candidate token coverage; incomplete census; no settled historical orientation",
+  "status": "static relation and text catalogs including modern provenance controls; separate source layers; incomplete census",
   "sourceCommit": "4f57b9b2f53619563759235db009862ed271a8b9",
   "repository": "leesharks000/revelationfirst-com",
   "corpusCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
@@ -32,7 +32,10 @@
     "maculaModule": "/relations/api/v1/macula.mjs",
     "coverageControl": "/relations/api/v1/coverage-control-matthew-1-23.json",
     "maculaInflectionControl": "/relations/api/v1/macula-control-inflection.json",
-    "maculaSampleControl": "/relations/api/v1/macula-control-matthew-1-1.json"
+    "maculaSampleControl": "/relations/api/v1/macula-control-matthew-1-1.json",
+    "passageIndexExtensions": [
+      "/relations/api/v1/antioch-relations.json"
+    ]
   },
   "sources": [
     {
@@ -202,6 +205,24 @@
       "status": "indexed",
       "url": "https://raw.githubusercontent.com/leesharks000/revelationfirst-com/4f57b9b2f53619563759235db009862ed271a8b9/unfolding/notebook/work/ledger/whole/cells.jsonl",
       "sitePath": "/unfolding/notebook/work/ledger/whole/cells.jsonl"
+    },
+    {
+      "id": "antiochApparatus",
+      "kind": "published apparatus",
+      "count": 114,
+      "extension": true
+    },
+    {
+      "id": "antiochDesign",
+      "kind": "experiment design",
+      "count": 114,
+      "extension": true
+    },
+    {
+      "id": "antiochReaders",
+      "kind": "reader observations",
+      "count": 473,
+      "extension": true
     }
   ],
   "external": [
@@ -221,15 +242,18 @@
     "hologram": 133,
     "aggregate": 10025,
     "ubsGroups": 2193,
-    "canonicalWorkNodes": 470,
+    "canonicalWorkNodes": 471,
     "originalWholeMapNodes": 432,
     "provisionalLabels": 926,
     "mappedLabels": 693,
     "unmappedLabels": 233,
     "passageIndexSourceRecords": 8275,
     "passageIndexWorks": 147,
-    "textCatalogFiles": 318,
-    "browserTextWorks": 151
+    "textCatalogFiles": 321,
+    "browserTextWorks": 152,
+    "extensionRecords": 701,
+    "totalIndexedRecords": 8976,
+    "totalIndexedWorks": 148
   },
   "semantics": {
     "missing": "Unseen, unindexed, not tested and zero are distinct. No edge is not a negative verdict.",
