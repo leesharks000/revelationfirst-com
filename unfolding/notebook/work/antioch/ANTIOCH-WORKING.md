@@ -29,7 +29,7 @@ The account was given before the construction, so the construction is not blind 
 
 The paper's main title names this practice, and the gospel performs it: Jack Feist speaks Thomas's sayings in one voice with them, and across the distance from Thomas's century to this one. The introduction should give the practice from its own documents, in this order.
 
-**1. The founding statement: "Make It Human"** (Pearl and Other Poems, #1121, New Human Press 2014, Appendix, pp. 91–95, the book's numbering). New Human is announced as a practice of invention, not as a school:
+**1. The founding statement: "Make It Human"** (Pearl and Other Poems, #1121, New Human Press 2014, Appendix, pp. 91 ff., the book's numbering). New Human is announced as a practice of invention, not as a school:
 - "The New Human poetry began just now, when I announced it. ... it consists in material I am making up just now: pseudonyms, fabricated Wiki articles, academic essays, fantastic biographies, and mythic anthologies. It is a social movement, an unfolding history, as poem, and I am writing it, right now."
 - the human is not given but made: "A New Human is an invented thing. One cannot find it in the wild"; "'the human' in human expression as a concept that is always coming to be, evolving in time"; "the human has always and only been found [in] such elongated protrusions, such memory-quirky fingerholds, called poems."
 - it is set in the century of the machine reader: "Genetic engineering. Artificial intelligence. ... a world in which the informatic representation of the human is more total, more complete, in an unprecedented way; even as it is flat, dead, cut off from life."
