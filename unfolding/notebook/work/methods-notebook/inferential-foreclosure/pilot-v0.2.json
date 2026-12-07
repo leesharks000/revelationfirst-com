@@ -1,0 +1,69 @@
+{
+  "rows": [
+    {
+      "id": "P01-R",
+      "arm": "target",
+      "source": "Findlay, Galatians 1:11–17 (existing pilot P01)",
+      "locus": "Gal 1:12",
+      "candidate": "literary referent to Revelation",
+      "family": "citation",
+      "historical": "unknown",
+      "retrospective": "yes",
+      "coverage": "full",
+      "present": false,
+      "examined": false,
+      "accepted": false,
+      "evidence": "prior bounded pilot: Rev 1:1 compared for genitive, no book referent discussed",
+      "coder": "LABOR, prior single coding",
+      "support": "unrated"
+    },
+    {
+      "id": "P02-R",
+      "arm": "target",
+      "source": "Dating the Apocalypse, ch. 3 (existing pilot P02)",
+      "locus": "AH 5.30.3",
+      "candidate": "John as referent of passive",
+      "family": "chronology",
+      "historical": "yes",
+      "retrospective": "yes",
+      "coverage": "full",
+      "present": true,
+      "examined": true,
+      "accepted": null,
+      "evidence": "prior bounded pilot: compares both referents, suspends verdict",
+      "coder": "LABOR, prior single coding",
+      "support": "unrated"
+    },
+    {
+      "id": "P03-R",
+      "arm": "target",
+      "source": "Bousset and Charles (prior P03, grouped lead)",
+      "locus": "Rev 1–3 / Philo Heres",
+      "candidate": "organized Philonic source",
+      "family": "composition",
+      "historical": "unknown",
+      "retrospective": "unknown",
+      "coverage": "partial",
+      "present": null,
+      "examined": null,
+      "accepted": null,
+      "support": "unrated"
+    },
+    {
+      "id": "P04-R",
+      "arm": "target",
+      "source": "Mot 2015 (prior P04)",
+      "locus": "Revelation syntax",
+      "candidate": "deliberate composition",
+      "family": "language",
+      "historical": "unknown",
+      "retrospective": "unknown",
+      "coverage": "partial",
+      "present": null,
+      "examined": null,
+      "accepted": null,
+      "support": "unrated"
+    }
+  ],
+  "transfers": []
+}
