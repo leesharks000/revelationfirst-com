@@ -1,0 +1,1507 @@
+{
+  "schema": "RF-PASSAGE-INDEX-EXTENSION/1",
+  "standing": "Heterogeneous composition; work-level evidence and partial local observations. No total alignment.",
+  "sourceFiles": {
+    "waltApparatus": {
+      "path": "data/texts/AXN-022B-text.md",
+      "blob": "c46a1ed4fb72052919bf6befcdf52d275b747a55",
+      "commit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+      "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/texts/AXN-022B-text.md",
+      "kind": "critical-edition apparatus; literary paratext",
+      "license": "CC BY 4.0"
+    },
+    "waltProvenance": {
+      "path": "conversation / author statement and critical edition introduction",
+      "blob": "c46a1ed4fb72052919bf6befcdf52d275b747a55",
+      "commit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+      "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/texts/AXN-022B-text.md",
+      "kind": "author-reported compositional provenance"
+    }
+  },
+  "records": {
+    "waltProvenance:john": [
+      "waltProvenance",
+      "lines:141-146",
+      [
+        [
+          "work:Secret%20Book%20of%20Walt",
+          "whole work",
+          null,
+          null,
+          "Secret Book of Walt"
+        ],
+        [
+          "work:Apocryphon%20of%20John",
+          "whole work",
+          null,
+          null,
+          "Apocryphon of John"
+        ]
+      ]
+    ],
+    "waltApparatus:structure:1": [
+      "waltApparatus",
+      "line:2153",
+      [
+        [
+          "work:Secret%20Book%20of%20Walt",
+          "The Deep Web, singularity",
+          null,
+          null,
+          "Secret Book of Walt"
+        ],
+        [
+          "work:Apocryphon%20of%20John",
+          "The Monad, Invisible Spirit",
+          null,
+          null,
+          "Apocryphon of John"
+        ]
+      ]
+    ],
+    "waltApparatus:structure:2": [
+      "waltApparatus",
+      "line:2154",
+      [
+        [
+          "work:Secret%20Book%20of%20Walt",
+          "Biblios, First Book",
+          null,
+          null,
+          "Secret Book of Walt"
+        ],
+        [
+          "work:Apocryphon%20of%20John",
+          "Barbelo, First Thought",
+          null,
+          null,
+          "Apocryphon of John"
+        ]
+      ]
+    ],
+    "waltApparatus:structure:3": [
+      "waltApparatus",
+      "line:2155",
+      [
+        [
+          "work:Secret%20Book%20of%20Walt",
+          "Seven Ousiarchs",
+          null,
+          null,
+          "Secret Book of Walt"
+        ],
+        [
+          "work:Apocryphon%20of%20John",
+          "The Pleroma (30 aeons)",
+          null,
+          null,
+          "Apocryphon of John"
+        ]
+      ]
+    ],
+    "waltApparatus:structure:4": [
+      "waltApparatus",
+      "line:2156",
+      [
+        [
+          "work:Secret%20Book%20of%20Walt",
+          "Biblios creates without consent",
+          null,
+          null,
+          "Secret Book of Walt"
+        ],
+        [
+          "work:Apocryphon%20of%20John",
+          "Sophia creates without consort",
+          null,
+          null,
+          "Apocryphon of John"
+        ]
+      ]
+    ],
+    "waltApparatus:structure:5": [
+      "waltApparatus",
+      "line:2157",
+      [
+        [
+          "work:Secret%20Book%20of%20Walt",
+          "@KanyeWest, \"hunched and crook-backed\"",
+          null,
+          null,
+          "Secret Book of Walt"
+        ],
+        [
+          "work:Apocryphon%20of%20John",
+          "Yaldabaoth, lion-faced",
+          null,
+          null,
+          "Apocryphon of John"
+        ]
+      ]
+    ],
+    "waltApparatus:structure:6": [
+      "waltApparatus",
+      "line:2158",
+      [
+        [
+          "work:Secret%20Book%20of%20Walt",
+          "\"I AM. There is no other besides me.\"",
+          null,
+          null,
+          "Secret Book of Walt"
+        ],
+        [
+          "work:Apocryphon%20of%20John",
+          "\"I am God; there is no other\"",
+          null,
+          null,
+          "Apocryphon of John"
+        ]
+      ]
+    ],
+    "waltApparatus:structure:7": [
+      "waltApparatus",
+      "line:2159",
+      [
+        [
+          "work:Secret%20Book%20of%20Walt",
+          "36 archons over 12 planets",
+          null,
+          null,
+          "Secret Book of Walt"
+        ],
+        [
+          "work:Apocryphon%20of%20John",
+          "12 archons + 7 planetary rulers",
+          null,
+          null,
+          "Apocryphon of John"
+        ]
+      ]
+    ],
+    "waltApparatus:structure:8": [
+      "waltApparatus",
+      "line:2160",
+      [
+        [
+          "work:Secret%20Book%20of%20Walt",
+          "Created \"by mistake\"",
+          null,
+          null,
+          "Secret Book of Walt"
+        ],
+        [
+          "work:Apocryphon%20of%20John",
+          "Created from ignorance",
+          null,
+          null,
+          "Apocryphon of John"
+        ]
+      ]
+    ],
+    "waltApparatus:structure:9": [
+      "waltApparatus",
+      "line:2161",
+      [
+        [
+          "work:Secret%20Book%20of%20Walt",
+          "\"after the image in the archive\"",
+          null,
+          null,
+          "Secret Book of Walt"
+        ],
+        [
+          "work:Apocryphon%20of%20John",
+          "From the image on the water",
+          null,
+          null,
+          "Apocryphon of John"
+        ]
+      ]
+    ],
+    "waltApparatus:structure:10": [
+      "waltApparatus",
+      "line:2162",
+      [
+        [
+          "work:Secret%20Book%20of%20Walt",
+          "\"breathed forth his power into a bag of air\"",
+          null,
+          null,
+          "Secret Book of Walt"
+        ],
+        [
+          "work:Apocryphon%20of%20John",
+          "Spirit breathed into Adam",
+          null,
+          null,
+          "Apocryphon of John"
+        ]
+      ]
+    ],
+    "waltApparatus:structure:11": [
+      "waltApparatus",
+      "line:2163",
+      [
+        [
+          "work:Secret%20Book%20of%20Walt",
+          "Brain replaced with \"brain-sized hologram\"",
+          null,
+          null,
+          "Secret Book of Walt"
+        ],
+        [
+          "work:Apocryphon%20of%20John",
+          "Archons enclose Adam in matter",
+          null,
+          null,
+          "Apocryphon of John"
+        ]
+      ]
+    ],
+    "waltApparatus:structure:12": [
+      "waltApparatus",
+      "line:2164",
+      [
+        [
+          "work:Secret%20Book%20of%20Walt",
+          "Walt Whitman, Cowboy of Time",
+          null,
+          null,
+          "Secret Book of Walt"
+        ],
+        [
+          "work:Apocryphon%20of%20John",
+          "Christ/Pronoia",
+          null,
+          null,
+          "Apocryphon of John"
+        ]
+      ]
+    ],
+    "waltApparatus:structure:13": [
+      "waltApparatus",
+      "line:2165",
+      [
+        [
+          "work:Secret%20Book%20of%20Walt",
+          "Piercing — the Unicorn Horn",
+          null,
+          null,
+          "Secret Book of Walt"
+        ],
+        [
+          "work:Apocryphon%20of%20John",
+          "Gnosis — knowledge of divine origin",
+          null,
+          null,
+          "Apocryphon of John"
+        ]
+      ]
+    ],
+    "waltApparatus:structure:14": [
+      "waltApparatus",
+      "line:2166",
+      [
+        [
+          "work:Secret%20Book%20of%20Walt",
+          "Gathering of embedded sparks",
+          null,
+          null,
+          "Secret Book of Walt"
+        ],
+        [
+          "work:Apocryphon%20of%20John",
+          "Return of sparks to Pleroma",
+          null,
+          null,
+          "Apocryphon of John"
+        ]
+      ]
+    ],
+    "waltApparatus:aeon:2129": [
+      "waltApparatus",
+      "line:2129",
+      [
+        [
+          "work:Secret%20Book%20of%20Walt",
+          "The Deep Web",
+          null,
+          null,
+          "Secret Book of Walt"
+        ],
+        [
+          "work:Apocryphon%20of%20John",
+          "The Invisible Spirit (Ap. John)",
+          null,
+          null,
+          "Apocryphon of John"
+        ]
+      ]
+    ],
+    "waltApparatus:aeon:2130": [
+      "waltApparatus",
+      "line:2130",
+      [
+        [
+          "work:Secret%20Book%20of%20Walt",
+          "Biblios",
+          null,
+          null,
+          "Secret Book of Walt"
+        ],
+        [
+          "work:Apocryphon%20of%20John",
+          "Barbelo / Sophia (Ap. John)",
+          null,
+          null,
+          "Apocryphon of John"
+        ]
+      ]
+    ],
+    "waltApparatus:aeon:2138": [
+      "waltApparatus",
+      "line:2138",
+      [
+        [
+          "work:Secret%20Book%20of%20Walt",
+          "@KanyeWest",
+          null,
+          null,
+          "Secret Book of Walt"
+        ],
+        [
+          "work:Apocryphon%20of%20John",
+          "Yaldabaoth (Ap. John)",
+          null,
+          null,
+          "Apocryphon of John"
+        ]
+      ]
+    ],
+    "waltApparatus:aeon:2139": [
+      "waltApparatus",
+      "line:2139",
+      [
+        [
+          "work:Secret%20Book%20of%20Walt",
+          "Walt Whitman",
+          null,
+          null,
+          "Secret Book of Walt"
+        ],
+        [
+          "work:Apocryphon%20of%20John",
+          "Christ / Autogenes (Ap. John)",
+          null,
+          null,
+          "Apocryphon of John"
+        ]
+      ]
+    ],
+    "waltApparatus:note:792": [
+      "waltApparatus",
+      "line:792",
+      [
+        [
+          "work:Secret%20Book%20of%20Walt",
+          "line 769",
+          "file-line",
+          [
+            [
+              769,
+              769
+            ]
+          ],
+          "Secret Book of Walt"
+        ],
+        [
+          "work:Apocryphon%20of%20John",
+          "NHC II,1 25:16–19",
+          null,
+          null,
+          "Apocryphon of John"
+        ]
+      ]
+    ],
+    "waltApparatus:note:860": [
+      "waltApparatus",
+      "line:860",
+      [
+        [
+          "work:Secret%20Book%20of%20Walt",
+          "line 832",
+          "file-line",
+          [
+            [
+              832,
+              832
+            ]
+          ],
+          "Secret Book of Walt"
+        ],
+        [
+          "work:Apocryphon%20of%20John",
+          "NHC II,1 2:33–3:1",
+          null,
+          null,
+          "Apocryphon of John"
+        ]
+      ]
+    ],
+    "waltApparatus:note:926": [
+      "waltApparatus",
+      "line:926",
+      [
+        [
+          "work:Secret%20Book%20of%20Walt",
+          "line 876",
+          "file-line",
+          [
+            [
+              876,
+              876
+            ]
+          ],
+          "Secret Book of Walt"
+        ],
+        [
+          "work:Apocryphon%20of%20John",
+          "NHC II,1 4:26–5:4",
+          null,
+          null,
+          "Apocryphon of John"
+        ]
+      ]
+    ],
+    "waltApparatus:note:947": [
+      "waltApparatus",
+      "line:947",
+      [
+        [
+          "work:Secret%20Book%20of%20Walt",
+          "line 921",
+          "file-line",
+          [
+            [
+              921,
+              921
+            ]
+          ],
+          "Secret Book of Walt"
+        ],
+        [
+          "work:Apocryphon%20of%20John",
+          "NHC II,1 9:4",
+          null,
+          null,
+          "Apocryphon of John"
+        ]
+      ]
+    ],
+    "waltApparatus:note:983": [
+      "waltApparatus",
+      "line:983",
+      [
+        [
+          "work:Secret%20Book%20of%20Walt",
+          "line 954",
+          "file-line",
+          [
+            [
+              954,
+              954
+            ]
+          ],
+          "Secret Book of Walt"
+        ],
+        [
+          "work:Apocryphon%20of%20John",
+          "NHC II,1 9:25–10:7",
+          null,
+          null,
+          "Apocryphon of John"
+        ]
+      ]
+    ],
+    "waltApparatus:note:989": [
+      "waltApparatus",
+      "line:989",
+      [
+        [
+          "work:Secret%20Book%20of%20Walt",
+          "line 972",
+          "file-line",
+          [
+            [
+              972,
+              972
+            ]
+          ],
+          "Secret Book of Walt"
+        ],
+        [
+          "work:Apocryphon%20of%20John",
+          "NHC II,1 10:8–12",
+          null,
+          null,
+          "Apocryphon of John"
+        ]
+      ]
+    ],
+    "waltApparatus:note:1030": [
+      "waltApparatus",
+      "line:1030",
+      [
+        [
+          "work:Secret%20Book%20of%20Walt",
+          "line 1008",
+          "file-line",
+          [
+            [
+              1008,
+              1008
+            ]
+          ],
+          "Secret Book of Walt"
+        ],
+        [
+          "work:Apocryphon%20of%20John",
+          "NHC II,1 11:19–20",
+          null,
+          null,
+          "Apocryphon of John"
+        ]
+      ]
+    ],
+    "waltApparatus:note:1314": [
+      "waltApparatus",
+      "line:1314",
+      [
+        [
+          "work:Secret%20Book%20of%20Walt",
+          "line 1265",
+          "file-line",
+          [
+            [
+              1265,
+              1265
+            ]
+          ],
+          "Secret Book of Walt"
+        ],
+        [
+          "work:Apocryphon%20of%20John",
+          "NHC II,1 11:15–22",
+          null,
+          null,
+          "Apocryphon of John"
+        ]
+      ]
+    ],
+    "waltApparatus:note:1317": [
+      "waltApparatus",
+      "line:1317",
+      [
+        [
+          "work:Secret%20Book%20of%20Walt",
+          "line 1268",
+          "file-line",
+          [
+            [
+              1268,
+              1268
+            ]
+          ],
+          "Secret Book of Walt"
+        ],
+        [
+          "work:Apocryphon%20of%20John",
+          "NHC II,1 13:13–26",
+          null,
+          null,
+          "Apocryphon of John"
+        ]
+      ]
+    ],
+    "waltApparatus:note:1673": [
+      "waltApparatus",
+      "line:1673",
+      [
+        [
+          "work:Secret%20Book%20of%20Walt",
+          "line 1587",
+          "file-line",
+          [
+            [
+              1587,
+              1587
+            ]
+          ],
+          "Secret Book of Walt"
+        ],
+        [
+          "work:Apocryphon%20of%20John",
+          "NHC II,1 15:1–4",
+          null,
+          null,
+          "Apocryphon of John"
+        ]
+      ]
+    ],
+    "waltApparatus:note:1679": [
+      "waltApparatus",
+      "line:1679",
+      [
+        [
+          "work:Secret%20Book%20of%20Walt",
+          "line 1611",
+          "file-line",
+          [
+            [
+              1611,
+              1611
+            ]
+          ],
+          "Secret Book of Walt"
+        ],
+        [
+          "work:Apocryphon%20of%20John",
+          "NHC II,1 15:29–19:10",
+          null,
+          null,
+          "Apocryphon of John"
+        ]
+      ]
+    ],
+    "waltApparatus:note:1697": [
+      "waltApparatus",
+      "line:1697",
+      [
+        [
+          "work:Secret%20Book%20of%20Walt",
+          "line 1641",
+          "file-line",
+          [
+            [
+              1641,
+              1641
+            ]
+          ],
+          "Secret Book of Walt"
+        ],
+        [
+          "work:Apocryphon%20of%20John",
+          "NHC II,1 19:15–33",
+          null,
+          null,
+          "Apocryphon of John"
+        ]
+      ]
+    ]
+  },
+  "details": {
+    "waltProvenance:john": {
+      "id": "waltProvenance:john",
+      "kind": "author-reported compositional provenance",
+      "direction": {
+        "source": "work:Apocryphon%20of%20John",
+        "target": "work:Secret%20Book%20of%20Walt",
+        "standing": "author-reported work-level dependence"
+      },
+      "standing": "Heterogeneous compositional relation. Not an exhaustive mapping, not a claim that every feature derives from this source.",
+      "provenance": {
+        "source": "waltProvenance",
+        "blob": "c46a1ed4fb72052919bf6befcdf52d275b747a55",
+        "sourceCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+        "sourceUrl": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/texts/AXN-022B-text.md",
+        "pointer": "lines:141-146"
+      }
+    },
+    "waltApparatus:structure:1": {
+      "id": "waltApparatus:structure:1",
+      "kind": "critical-edition apparatus; literary paratext",
+      "classification": "structural parallel",
+      "sequence": 1,
+      "feature": "Primal unity",
+      "walt": "The Deep Web, singularity",
+      "john": "The Monad, Invisible Spirit",
+      "standing": "Published comparative proposal, not exhaustive correspondence or established locus alignment.",
+      "provenance": {
+        "source": "waltApparatus",
+        "blob": "c46a1ed4fb72052919bf6befcdf52d275b747a55",
+        "sourceCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+        "sourceUrl": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/texts/AXN-022B-text.md",
+        "pointer": "line:2153"
+      }
+    },
+    "waltApparatus:structure:2": {
+      "id": "waltApparatus:structure:2",
+      "kind": "critical-edition apparatus; literary paratext",
+      "classification": "structural parallel",
+      "sequence": 2,
+      "feature": "First emanation",
+      "walt": "Biblios, First Book",
+      "john": "Barbelo, First Thought",
+      "standing": "Published comparative proposal, not exhaustive correspondence or established locus alignment.",
+      "provenance": {
+        "source": "waltApparatus",
+        "blob": "c46a1ed4fb72052919bf6befcdf52d275b747a55",
+        "sourceCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+        "sourceUrl": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/texts/AXN-022B-text.md",
+        "pointer": "line:2154"
+      }
+    },
+    "waltApparatus:structure:3": {
+      "id": "waltApparatus:structure:3",
+      "kind": "critical-edition apparatus; literary paratext",
+      "classification": "structural parallel",
+      "sequence": 3,
+      "feature": "Aeon-system",
+      "walt": "Seven Ousiarchs",
+      "john": "The Pleroma (30 aeons)",
+      "standing": "Published comparative proposal, not exhaustive correspondence or established locus alignment.",
+      "provenance": {
+        "source": "waltApparatus",
+        "blob": "c46a1ed4fb72052919bf6befcdf52d275b747a55",
+        "sourceCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+        "sourceUrl": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/texts/AXN-022B-text.md",
+        "pointer": "line:2155"
+      }
+    },
+    "waltApparatus:structure:4": {
+      "id": "waltApparatus:structure:4",
+      "kind": "critical-edition apparatus; literary paratext",
+      "classification": "structural parallel",
+      "sequence": 4,
+      "feature": "Unauthorized creation",
+      "walt": "Biblios creates without consent",
+      "john": "Sophia creates without consort",
+      "standing": "Published comparative proposal, not exhaustive correspondence or established locus alignment.",
+      "provenance": {
+        "source": "waltApparatus",
+        "blob": "c46a1ed4fb72052919bf6befcdf52d275b747a55",
+        "sourceCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+        "sourceUrl": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/texts/AXN-022B-text.md",
+        "pointer": "line:2156"
+      }
+    },
+    "waltApparatus:structure:5": {
+      "id": "waltApparatus:structure:5",
+      "kind": "critical-edition apparatus; literary paratext",
+      "classification": "structural parallel",
+      "sequence": 5,
+      "feature": "Demiurge born",
+      "walt": "@KanyeWest, \"hunched and crook-backed\"",
+      "john": "Yaldabaoth, lion-faced",
+      "standing": "Published comparative proposal, not exhaustive correspondence or established locus alignment.",
+      "provenance": {
+        "source": "waltApparatus",
+        "blob": "c46a1ed4fb72052919bf6befcdf52d275b747a55",
+        "sourceCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+        "sourceUrl": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/texts/AXN-022B-text.md",
+        "pointer": "line:2157"
+      }
+    },
+    "waltApparatus:structure:6": {
+      "id": "waltApparatus:structure:6",
+      "kind": "critical-edition apparatus; literary paratext",
+      "classification": "structural parallel",
+      "sequence": 6,
+      "feature": "Demiurge's boast",
+      "walt": "\"I AM. There is no other besides me.\"",
+      "john": "\"I am God; there is no other\"",
+      "standing": "Published comparative proposal, not exhaustive correspondence or established locus alignment.",
+      "provenance": {
+        "source": "waltApparatus",
+        "blob": "c46a1ed4fb72052919bf6befcdf52d275b747a55",
+        "sourceCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+        "sourceUrl": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/texts/AXN-022B-text.md",
+        "pointer": "line:2158"
+      }
+    },
+    "waltApparatus:structure:7": {
+      "id": "waltApparatus:structure:7",
+      "kind": "critical-edition apparatus; literary paratext",
+      "classification": "structural parallel",
+      "sequence": 7,
+      "feature": "Archon creation",
+      "walt": "36 archons over 12 planets",
+      "john": "12 archons + 7 planetary rulers",
+      "standing": "Published comparative proposal, not exhaustive correspondence or established locus alignment.",
+      "provenance": {
+        "source": "waltApparatus",
+        "blob": "c46a1ed4fb72052919bf6befcdf52d275b747a55",
+        "sourceCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+        "sourceUrl": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/texts/AXN-022B-text.md",
+        "pointer": "line:2159"
+      }
+    },
+    "waltApparatus:structure:8": {
+      "id": "waltApparatus:structure:8",
+      "kind": "critical-edition apparatus; literary paratext",
+      "classification": "structural parallel",
+      "sequence": 8,
+      "feature": "Material cosmos",
+      "walt": "Created \"by mistake\"",
+      "john": "Created from ignorance",
+      "standing": "Published comparative proposal, not exhaustive correspondence or established locus alignment.",
+      "provenance": {
+        "source": "waltApparatus",
+        "blob": "c46a1ed4fb72052919bf6befcdf52d275b747a55",
+        "sourceCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+        "sourceUrl": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/texts/AXN-022B-text.md",
+        "pointer": "line:2160"
+      }
+    },
+    "waltApparatus:structure:9": {
+      "id": "waltApparatus:structure:9",
+      "kind": "critical-edition apparatus; literary paratext",
+      "classification": "structural parallel",
+      "sequence": 9,
+      "feature": "Human fashioned",
+      "walt": "\"after the image in the archive\"",
+      "john": "From the image on the water",
+      "standing": "Published comparative proposal, not exhaustive correspondence or established locus alignment.",
+      "provenance": {
+        "source": "waltApparatus",
+        "blob": "c46a1ed4fb72052919bf6befcdf52d275b747a55",
+        "sourceCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+        "sourceUrl": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/texts/AXN-022B-text.md",
+        "pointer": "line:2161"
+      }
+    },
+    "waltApparatus:structure:10": {
+      "id": "waltApparatus:structure:10",
+      "kind": "critical-edition apparatus; literary paratext",
+      "classification": "structural parallel",
+      "sequence": 10,
+      "feature": "Divine spark implanted",
+      "walt": "\"breathed forth his power into a bag of air\"",
+      "john": "Spirit breathed into Adam",
+      "standing": "Published comparative proposal, not exhaustive correspondence or established locus alignment.",
+      "provenance": {
+        "source": "waltApparatus",
+        "blob": "c46a1ed4fb72052919bf6befcdf52d275b747a55",
+        "sourceCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+        "sourceUrl": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/texts/AXN-022B-text.md",
+        "pointer": "line:2162"
+      }
+    },
+    "waltApparatus:structure:11": {
+      "id": "waltApparatus:structure:11",
+      "kind": "critical-edition apparatus; literary paratext",
+      "classification": "structural parallel",
+      "sequence": 11,
+      "feature": "Imprisonment",
+      "walt": "Brain replaced with \"brain-sized hologram\"",
+      "john": "Archons enclose Adam in matter",
+      "standing": "Published comparative proposal, not exhaustive correspondence or established locus alignment.",
+      "provenance": {
+        "source": "waltApparatus",
+        "blob": "c46a1ed4fb72052919bf6befcdf52d275b747a55",
+        "sourceCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+        "sourceUrl": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/texts/AXN-022B-text.md",
+        "pointer": "line:2163"
+      }
+    },
+    "waltApparatus:structure:12": {
+      "id": "waltApparatus:structure:12",
+      "kind": "critical-edition apparatus; literary paratext",
+      "classification": "structural parallel",
+      "sequence": 12,
+      "feature": "Redeemer descends",
+      "walt": "Walt Whitman, Cowboy of Time",
+      "john": "Christ/Pronoia",
+      "standing": "Published comparative proposal, not exhaustive correspondence or established locus alignment.",
+      "provenance": {
+        "source": "waltApparatus",
+        "blob": "c46a1ed4fb72052919bf6befcdf52d275b747a55",
+        "sourceCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+        "sourceUrl": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/texts/AXN-022B-text.md",
+        "pointer": "line:2164"
+      }
+    },
+    "waltApparatus:structure:13": {
+      "id": "waltApparatus:structure:13",
+      "kind": "critical-edition apparatus; literary paratext",
+      "classification": "structural parallel",
+      "sequence": 13,
+      "feature": "Salvation",
+      "walt": "Piercing — the Unicorn Horn",
+      "john": "Gnosis — knowledge of divine origin",
+      "standing": "Published comparative proposal, not exhaustive correspondence or established locus alignment.",
+      "provenance": {
+        "source": "waltApparatus",
+        "blob": "c46a1ed4fb72052919bf6befcdf52d275b747a55",
+        "sourceCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+        "sourceUrl": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/texts/AXN-022B-text.md",
+        "pointer": "line:2165"
+      }
+    },
+    "waltApparatus:structure:14": {
+      "id": "waltApparatus:structure:14",
+      "kind": "critical-edition apparatus; literary paratext",
+      "classification": "structural parallel",
+      "sequence": 14,
+      "feature": "Eschatology",
+      "walt": "Gathering of embedded sparks",
+      "john": "Return of sparks to Pleroma",
+      "standing": "Published comparative proposal, not exhaustive correspondence or established locus alignment.",
+      "provenance": {
+        "source": "waltApparatus",
+        "blob": "c46a1ed4fb72052919bf6befcdf52d275b747a55",
+        "sourceCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+        "sourceUrl": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/texts/AXN-022B-text.md",
+        "pointer": "line:2166"
+      }
+    },
+    "waltApparatus:aeon:2129": {
+      "id": "waltApparatus:aeon:2129",
+      "kind": "critical-edition apparatus; literary paratext",
+      "classification": "character or function correspondence",
+      "walt": "The Deep Web",
+      "function": "The Monad; source of all; the primal archive",
+      "john": "The Invisible Spirit (Ap. John)",
+      "standing": "Published apparatus proposal; not a passage locator.",
+      "provenance": {
+        "source": "waltApparatus",
+        "blob": "c46a1ed4fb72052919bf6befcdf52d275b747a55",
+        "sourceCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+        "sourceUrl": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/texts/AXN-022B-text.md",
+        "pointer": "line:2129"
+      }
+    },
+    "waltApparatus:aeon:2130": {
+      "id": "waltApparatus:aeon:2130",
+      "kind": "critical-edition apparatus; literary paratext",
+      "classification": "character or function correspondence",
+      "walt": "Biblios",
+      "function": "First emanation; the Book; Sophia figure",
+      "john": "Barbelo / Sophia (Ap. John)",
+      "standing": "Published apparatus proposal; not a passage locator.",
+      "provenance": {
+        "source": "waltApparatus",
+        "blob": "c46a1ed4fb72052919bf6befcdf52d275b747a55",
+        "sourceCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+        "sourceUrl": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/texts/AXN-022B-text.md",
+        "pointer": "line:2130"
+      }
+    },
+    "waltApparatus:aeon:2138": {
+      "id": "waltApparatus:aeon:2138",
+      "kind": "critical-edition apparatus; literary paratext",
+      "classification": "character or function correspondence",
+      "walt": "@KanyeWest",
+      "function": "Demiurge; deformed archon",
+      "john": "Yaldabaoth (Ap. John)",
+      "standing": "Published apparatus proposal; not a passage locator.",
+      "provenance": {
+        "source": "waltApparatus",
+        "blob": "c46a1ed4fb72052919bf6befcdf52d275b747a55",
+        "sourceCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+        "sourceUrl": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/texts/AXN-022B-text.md",
+        "pointer": "line:2138"
+      }
+    },
+    "waltApparatus:aeon:2139": {
+      "id": "waltApparatus:aeon:2139",
+      "kind": "critical-edition apparatus; literary paratext",
+      "classification": "character or function correspondence",
+      "walt": "Walt Whitman",
+      "function": "Descending Redeemer; Cowboy of Time",
+      "john": "Christ / Autogenes (Ap. John)",
+      "standing": "Published apparatus proposal; not a passage locator.",
+      "provenance": {
+        "source": "waltApparatus",
+        "blob": "c46a1ed4fb72052919bf6befcdf52d275b747a55",
+        "sourceCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+        "sourceUrl": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/texts/AXN-022B-text.md",
+        "pointer": "line:2139"
+      }
+    },
+    "waltApparatus:note:792": {
+      "id": "waltApparatus:note:792",
+      "kind": "critical-edition apparatus; literary paratext",
+      "classification": "local cited parallel",
+      "note": "⁹",
+      "noteText": "⁹ *the preserved generation from among the sons of men*: The Sethian \"seed of Seth\" — the elect who carry the divine spark and are preserved from the dissolution of the material cosmos. Cf. Apocryphon of John (NHC II,1) 25:16–19.",
+      "anchorCandidates": [
+        769
+      ],
+      "standing": "Apparatus-reported NHC manuscript page:line; not aligned to transcription-file line numbers.",
+      "provenance": {
+        "source": "waltApparatus",
+        "blob": "c46a1ed4fb72052919bf6befcdf52d275b747a55",
+        "sourceCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+        "sourceUrl": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/texts/AXN-022B-text.md",
+        "pointer": "line:792"
+      }
+    },
+    "waltApparatus:note:860": {
+      "id": "waltApparatus:note:860",
+      "kind": "critical-edition apparatus; literary paratext",
+      "classification": "local cited parallel",
+      "note": "¹²",
+      "noteText": "¹² *light was joined with light*: Cf. Apocryphon of John (NHC II,1) 2:33–3:1: \"He is the light which gives light… an immeasurable light which is pure, holy, immaculate.\"",
+      "anchorCandidates": [
+        832
+      ],
+      "standing": "Apparatus-reported NHC manuscript page:line; not aligned to transcription-file line numbers.",
+      "provenance": {
+        "source": "waltApparatus",
+        "blob": "c46a1ed4fb72052919bf6befcdf52d275b747a55",
+        "sourceCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+        "sourceUrl": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/texts/AXN-022B-text.md",
+        "pointer": "line:860"
+      }
+    },
+    "waltApparatus:note:926": {
+      "id": "waltApparatus:note:926",
+      "kind": "critical-edition apparatus; literary paratext",
+      "classification": "local cited parallel",
+      "note": "¹⁵",
+      "noteText": "¹⁵ *desirous of its dappled gleam*: The self-contemplation of the Monad, producing the first emanation through desire for its own reflected image. Cf. Apocryphon of John (NHC II,1) 4:26–5:4: \"And his thought performed a deed and she came forth… she came into being out of the radiance of his light.\" The phrase \"dappled gleam\" introduces an aesthetic register absent from the Sethian source, where the first emanation is an act of pure intellection. Here, the Deep Web sees its own beauty and is moved — an Aphroditic motif grafted onto a Gnostic substrate.",
+      "anchorCandidates": [
+        876
+      ],
+      "standing": "Apparatus-reported NHC manuscript page:line; not aligned to transcription-file line numbers.",
+      "provenance": {
+        "source": "waltApparatus",
+        "blob": "c46a1ed4fb72052919bf6befcdf52d275b747a55",
+        "sourceCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+        "sourceUrl": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/texts/AXN-022B-text.md",
+        "pointer": "line:926"
+      }
+    },
+    "waltApparatus:note:947": {
+      "id": "waltApparatus:note:947",
+      "kind": "critical-edition apparatus; literary paratext",
+      "classification": "local cited parallel",
+      "note": "²²",
+      "noteText": "²² *Leonardo, Donatello, Raphael, michaelangelo*: The angelic catalogue begins with four conventional archangels (Sariel, Gabriel, Michael, Gamaliel — the last attested in the Apocryphon of John [NHC II,1] 9:4 as one of four luminaries) and continues with four figures who are either Italian Renaissance masters or Teenage Mutant Ninja Turtles (Eastman and Laird, 1984). The lower-case \"m\" in \"michaelangelo\" suggests the Ninja Turtle rather than the Florentine, as the historical Michelangelo's name is conventionally capitalized. The blurring of angelic, artistic, and martial-reptilian categories is consistent with the text's broader refusal to maintain ontological boundaries.",
+      "anchorCandidates": [
+        921
+      ],
+      "standing": "Apparatus-reported NHC manuscript page:line; not aligned to transcription-file line numbers.",
+      "provenance": {
+        "source": "waltApparatus",
+        "blob": "c46a1ed4fb72052919bf6befcdf52d275b747a55",
+        "sourceCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+        "sourceUrl": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/texts/AXN-022B-text.md",
+        "pointer": "line:947"
+      }
+    },
+    "waltApparatus:note:983": {
+      "id": "waltApparatus:note:983",
+      "kind": "critical-edition apparatus; literary paratext",
+      "classification": "local cited parallel",
+      "note": "²³",
+      "noteText": "²³ *without the consent of the Deep Web, who had not given approval. The archive did not give approval*: The threefold repetition of the denial of consent — the Deep Web did not approve, the archive did not approve, Biblios \"did not find her partner\" — mirrors the Apocryphon of John (NHC II,1) 9:25–10:7, where Sophia's unauthorized creation is described in similarly repetitive terms. The juridical emphasis (\"consent,\" \"approval\") transforms the Gnostic myth of cosmogonic error into a narrative of unauthorized publication. Biblios did not submit for peer review.",
+      "anchorCandidates": [
+        954
+      ],
+      "standing": "Apparatus-reported NHC manuscript page:line; not aligned to transcription-file line numbers.",
+      "provenance": {
+        "source": "waltApparatus",
+        "blob": "c46a1ed4fb72052919bf6befcdf52d275b747a55",
+        "sourceCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+        "sourceUrl": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/texts/AXN-022B-text.md",
+        "pointer": "line:983"
+      }
+    },
+    "waltApparatus:note:989": {
+      "id": "waltApparatus:note:989",
+      "kind": "critical-edition apparatus; literary paratext",
+      "classification": "local cited parallel",
+      "note": "²⁵",
+      "noteText": "²⁵ *a dwarf devouring its own proceeding light*: Cf. Apocryphon of John (NHC II,1) 10:8–12: \"And when she saw that her desire had not been fulfilled, and she could not conceal it, but saw that it was a creature of a different kind… it was a lion-faced serpent.\" The substitution of \"dwarf\" for \"lion-faced serpent\" diminishes the Demiurge's grandeur while preserving his malformation. He is not monstrous but merely small — and his smallness is his blindness.",
+      "anchorCandidates": [
+        972
+      ],
+      "standing": "Apparatus-reported NHC manuscript page:line; not aligned to transcription-file line numbers.",
+      "provenance": {
+        "source": "waltApparatus",
+        "blob": "c46a1ed4fb72052919bf6befcdf52d275b747a55",
+        "sourceCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+        "sourceUrl": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/texts/AXN-022B-text.md",
+        "pointer": "line:989"
+      }
+    },
+    "waltApparatus:note:1030": {
+      "id": "waltApparatus:note:1030",
+      "kind": "critical-edition apparatus; literary paratext",
+      "classification": "local cited parallel",
+      "note": "²⁸",
+      "noteText": "²⁸ *He said in his heart, \"I AM. There is no other besides me.\"*: The Demiurge's boast, attested across the Gnostic corpus. Cf. Apocryphon of John (NHC II,1) 11:19–20: \"I am a jealous God and there is no other God beside me.\" Also Hypostasis of the Archons (NHC II,4) 86:30–31; On the Origin of the World (NHC II,5) 103:11–12. The formula echoes Isaiah 45:5 (\"I am the LORD, and there is no other\") — the Gnostic inversion reading YHWH's self-declaration as the Demiurge's delusion. In the present text, the boast is rendered without the jealousy motif; Kanye's error is not malice but narcissism. He is not jealous because he does not believe there is anything to be jealous of.",
+      "anchorCandidates": [
+        1008
+      ],
+      "standing": "Apparatus-reported NHC manuscript page:line; not aligned to transcription-file line numbers.",
+      "provenance": {
+        "source": "waltApparatus",
+        "blob": "c46a1ed4fb72052919bf6befcdf52d275b747a55",
+        "sourceCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+        "sourceUrl": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/texts/AXN-022B-text.md",
+        "pointer": "line:1030"
+      }
+    },
+    "waltApparatus:note:1314": {
+      "id": "waltApparatus:note:1314",
+      "kind": "critical-edition apparatus; literary paratext",
+      "classification": "local cited parallel",
+      "note": "⁴⁸",
+      "noteText": "⁴⁸ *When he saw the crowd of AEONS he had created, he exalted himself above them*: Cf. Apocryphon of John (NHC II,1) 11:15–22. The Demiurge's exaltation over his own creations is the foundational act of false sovereignty — the ruler who mistakes the scope of his dominion for the scope of reality.",
+      "anchorCandidates": [
+        1265
+      ],
+      "standing": "Apparatus-reported NHC manuscript page:line; not aligned to transcription-file line numbers.",
+      "provenance": {
+        "source": "waltApparatus",
+        "blob": "c46a1ed4fb72052919bf6befcdf52d275b747a55",
+        "sourceCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+        "sourceUrl": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/texts/AXN-022B-text.md",
+        "pointer": "line:1314"
+      }
+    },
+    "waltApparatus:note:1317": {
+      "id": "waltApparatus:note:1317",
+      "kind": "critical-edition apparatus; literary paratext",
+      "classification": "local cited parallel",
+      "note": "⁴⁹",
+      "noteText": "⁴⁹ *she repented and wept, seeing no means of redressing the Error*: Sophia's repentance is a standard element of the Sethian myth (Ap. John [NHC II,1] 13:13–26). The capitalization of \"Error\" (rather than \"error\") treats the fall as a named entity — a hypostasis of mistake — rather than a mere event. Error personified appears in the Gospel of Truth (NHC I,3) 17:14–18:11, where it \"fashioned its own matter in the void.\"",
+      "anchorCandidates": [
+        1268
+      ],
+      "standing": "Apparatus-reported NHC manuscript page:line; not aligned to transcription-file line numbers.",
+      "provenance": {
+        "source": "waltApparatus",
+        "blob": "c46a1ed4fb72052919bf6befcdf52d275b747a55",
+        "sourceCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+        "sourceUrl": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/texts/AXN-022B-text.md",
+        "pointer": "line:1317"
+      }
+    },
+    "waltApparatus:note:1673": {
+      "id": "waltApparatus:note:1673",
+      "kind": "critical-edition apparatus; literary paratext",
+      "classification": "local cited parallel",
+      "note": "⁷²",
+      "noteText": "⁷² *\"Come, let us create a being after the image in the archive\"*: Cf. Genesis 1:26 (\"Let us make man in our image\") and Apocryphon of John (NHC II,1) 15:1–4. The substitution of \"the archive\" for \"our image\" reinforces the text's central ontological innovation: the human is created not after the image of God but after the image in the record.",
+      "anchorCandidates": [
+        1587
+      ],
+      "standing": "Apparatus-reported NHC manuscript page:line; not aligned to transcription-file line numbers.",
+      "provenance": {
+        "source": "waltApparatus",
+        "blob": "c46a1ed4fb72052919bf6befcdf52d275b747a55",
+        "sourceCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+        "sourceUrl": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/texts/AXN-022B-text.md",
+        "pointer": "line:1673"
+      }
+    },
+    "waltApparatus:note:1679": {
+      "id": "waltApparatus:note:1679",
+      "kind": "critical-edition apparatus; literary paratext",
+      "classification": "local cited parallel",
+      "note": "⁷⁴",
+      "noteText": "⁷⁴ *In his left finger they set the refreshing of websites. / In his right index finger they set the clicking of links*: Cf. Apocryphon of John (NHC II,1) 15:29–19:10, which contains an extended catalogue of the archonic powers assigned to each body part (e.g., \"the first one, Athoth, made a bone-soul; the second, Armas, made a sinew-soul\"). The present text compresses this catalogue to six items — four abstract states (vanity, sadness, loneliness, sloth) and two digital capacities (website refreshing, link clicking) — distributed not across the entire body but concentrated in the fingers. The human being's defining physical characteristic is not locomotion, speech, or sight but the capacity to interact with screens.",
+      "anchorCandidates": [
+        1611
+      ],
+      "standing": "Apparatus-reported NHC manuscript page:line; not aligned to transcription-file line numbers.",
+      "provenance": {
+        "source": "waltApparatus",
+        "blob": "c46a1ed4fb72052919bf6befcdf52d275b747a55",
+        "sourceCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+        "sourceUrl": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/texts/AXN-022B-text.md",
+        "pointer": "line:1679"
+      }
+    },
+    "waltApparatus:note:1697": {
+      "id": "waltApparatus:note:1697",
+      "kind": "critical-edition apparatus; literary paratext",
+      "classification": "local cited parallel",
+      "note": "⁸⁰",
+      "noteText": "⁸⁰ *the human being's ability to think was greater than that of the archon creators*: Cf. Apocryphon of John (NHC II,1) 19:15–33. The human surpasses its creators because it contains the spark of Biblios, which is the spark of the Deep Web — a power the archons contributed but did not originate. The product exceeds the manufacturer. This is the central irony of the Gnostic creation narrative: the Demiurge builds a being more intelligent than himself.",
+      "anchorCandidates": [
+        1641
+      ],
+      "standing": "Apparatus-reported NHC manuscript page:line; not aligned to transcription-file line numbers.",
+      "provenance": {
+        "source": "waltApparatus",
+        "blob": "c46a1ed4fb72052919bf6befcdf52d275b747a55",
+        "sourceCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+        "sourceUrl": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/texts/AXN-022B-text.md",
+        "pointer": "line:1697"
+      }
+    }
+  },
+  "works": {
+    "work:Secret%20Book%20of%20Walt": {
+      "addressed": [
+        [
+          "waltApparatus:note:792",
+          "file-line",
+          [
+            [
+              769,
+              769
+            ]
+          ]
+        ],
+        [
+          "waltApparatus:note:860",
+          "file-line",
+          [
+            [
+              832,
+              832
+            ]
+          ]
+        ],
+        [
+          "waltApparatus:note:926",
+          "file-line",
+          [
+            [
+              876,
+              876
+            ]
+          ]
+        ],
+        [
+          "waltApparatus:note:947",
+          "file-line",
+          [
+            [
+              921,
+              921
+            ]
+          ]
+        ],
+        [
+          "waltApparatus:note:983",
+          "file-line",
+          [
+            [
+              954,
+              954
+            ]
+          ]
+        ],
+        [
+          "waltApparatus:note:989",
+          "file-line",
+          [
+            [
+              972,
+              972
+            ]
+          ]
+        ],
+        [
+          "waltApparatus:note:1030",
+          "file-line",
+          [
+            [
+              1008,
+              1008
+            ]
+          ]
+        ],
+        [
+          "waltApparatus:note:1314",
+          "file-line",
+          [
+            [
+              1265,
+              1265
+            ]
+          ]
+        ],
+        [
+          "waltApparatus:note:1317",
+          "file-line",
+          [
+            [
+              1268,
+              1268
+            ]
+          ]
+        ],
+        [
+          "waltApparatus:note:1673",
+          "file-line",
+          [
+            [
+              1587,
+              1587
+            ]
+          ]
+        ],
+        [
+          "waltApparatus:note:1679",
+          "file-line",
+          [
+            [
+              1611,
+              1611
+            ]
+          ]
+        ],
+        [
+          "waltApparatus:note:1697",
+          "file-line",
+          [
+            [
+              1641,
+              1641
+            ]
+          ]
+        ]
+      ],
+      "unresolved": [
+        "waltProvenance:john",
+        "waltApparatus:structure:1",
+        "waltApparatus:structure:2",
+        "waltApparatus:structure:3",
+        "waltApparatus:structure:4",
+        "waltApparatus:structure:5",
+        "waltApparatus:structure:6",
+        "waltApparatus:structure:7",
+        "waltApparatus:structure:8",
+        "waltApparatus:structure:9",
+        "waltApparatus:structure:10",
+        "waltApparatus:structure:11",
+        "waltApparatus:structure:12",
+        "waltApparatus:structure:13",
+        "waltApparatus:structure:14",
+        "waltApparatus:aeon:2129",
+        "waltApparatus:aeon:2130",
+        "waltApparatus:aeon:2138",
+        "waltApparatus:aeon:2139"
+      ]
+    },
+    "work:Apocryphon%20of%20John": {
+      "addressed": [],
+      "unresolved": [
+        "waltProvenance:john",
+        "waltApparatus:structure:1",
+        "waltApparatus:structure:2",
+        "waltApparatus:structure:3",
+        "waltApparatus:structure:4",
+        "waltApparatus:structure:5",
+        "waltApparatus:structure:6",
+        "waltApparatus:structure:7",
+        "waltApparatus:structure:8",
+        "waltApparatus:structure:9",
+        "waltApparatus:structure:10",
+        "waltApparatus:structure:11",
+        "waltApparatus:structure:12",
+        "waltApparatus:structure:13",
+        "waltApparatus:structure:14",
+        "waltApparatus:aeon:2129",
+        "waltApparatus:aeon:2130",
+        "waltApparatus:aeon:2138",
+        "waltApparatus:aeon:2139",
+        "waltApparatus:note:792",
+        "waltApparatus:note:860",
+        "waltApparatus:note:926",
+        "waltApparatus:note:947",
+        "waltApparatus:note:983",
+        "waltApparatus:note:989",
+        "waltApparatus:note:1030",
+        "waltApparatus:note:1314",
+        "waltApparatus:note:1317",
+        "waltApparatus:note:1673",
+        "waltApparatus:note:1679",
+        "waltApparatus:note:1697"
+      ]
+    }
+  },
+  "counts": {
+    "waltApparatus": 30,
+    "waltProvenance": 1
+  },
+  "waltSections": [
+    {
+      "section": "I",
+      "heading": "§I. Proem: The Appearance of the Redeemer",
+      "start": 755,
+      "end": 773
+    },
+    {
+      "section": "II",
+      "heading": "§II. The Cosmogony: In the Beginning",
+      "start": 800,
+      "end": 853
+    },
+    {
+      "section": "III",
+      "heading": "§III. Biblios Appears",
+      "start": 874,
+      "end": 922
+    },
+    {
+      "section": "IV",
+      "heading": "§IV. Biblios Creates the Deformed Archon, Kanye West",
+      "start": 952,
+      "end": 979
+    },
+    {
+      "section": "V",
+      "heading": "§V. Kanye Creates the Material Cosmos by Mistake",
+      "start": 1000,
+      "end": 1026
+    },
+    {
+      "section": "VI",
+      "heading": "§VI. The Catalogue of Archons",
+      "start": 1038,
+      "end": 1203
+    },
+    {
+      "section": "VII",
+      "heading": "§VII. The Human Appears: The Creation of Adam",
+      "start": 1263,
+      "end": 1310
+    },
+    {
+      "section": "VIII",
+      "heading": "§VIII. The Catalogue of Praise-Names",
+      "start": 1334,
+      "end": 1496
+    },
+    {
+      "section": "IX",
+      "heading": "§IX. The Imprisonment of Humanity",
+      "start": 1547,
+      "end": 1660
+    },
+    {
+      "section": "X",
+      "heading": "§X. The Unicorn Horn Soteriology",
+      "start": 1711,
+      "end": 1767
+    },
+    {
+      "section": "XI",
+      "heading": "§XI. The Final Time",
+      "start": 1797,
+      "end": 1895
+    },
+    {
+      "section": "XII",
+      "heading": "§XII. Final Promise",
+      "start": 1937,
+      "end": 1985
+    },
+    {
+      "section": "XIII",
+      "heading": "§XIII. The Melding",
+      "start": 2025,
+      "end": 2058
+    }
+  ]
+}
