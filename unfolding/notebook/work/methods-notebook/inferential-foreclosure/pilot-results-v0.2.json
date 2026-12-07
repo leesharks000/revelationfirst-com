@@ -1,0 +1,438 @@
+{
+  "populations": {
+    "historical": {
+      "present": {
+        "overall": {
+          "registered": 4,
+          "eligible": 1,
+          "unknownEligibility": 3,
+          "observable": 1,
+          "absent": 0,
+          "unobservedEligible": 0,
+          "rate": 0,
+          "bounds": [
+            0,
+            0
+          ]
+        },
+        "arms": {
+          "target": {
+            "registered": 4,
+            "eligible": 1,
+            "unknownEligibility": 3,
+            "observable": 1,
+            "absent": 0,
+            "unobservedEligible": 0,
+            "rate": 0,
+            "bounds": [
+              0,
+              0
+            ]
+          }
+        },
+        "families": {
+          "citation": {
+            "registered": 1,
+            "eligible": 0,
+            "unknownEligibility": 1,
+            "observable": 0,
+            "absent": 0,
+            "unobservedEligible": 0,
+            "rate": null,
+            "bounds": null
+          },
+          "chronology": {
+            "registered": 1,
+            "eligible": 1,
+            "unknownEligibility": 0,
+            "observable": 1,
+            "absent": 0,
+            "unobservedEligible": 0,
+            "rate": 0,
+            "bounds": [
+              0,
+              0
+            ]
+          },
+          "composition": {
+            "registered": 1,
+            "eligible": 0,
+            "unknownEligibility": 1,
+            "observable": 0,
+            "absent": 0,
+            "unobservedEligible": 0,
+            "rate": null,
+            "bounds": null
+          },
+          "language": {
+            "registered": 1,
+            "eligible": 0,
+            "unknownEligibility": 1,
+            "observable": 0,
+            "absent": 0,
+            "unobservedEligible": 0,
+            "rate": null,
+            "bounds": null
+          }
+        },
+        "support": {
+          "unrated": {
+            "registered": 4,
+            "eligible": 1,
+            "unknownEligibility": 3,
+            "observable": 1,
+            "absent": 0,
+            "unobservedEligible": 0,
+            "rate": 0,
+            "bounds": [
+              0,
+              0
+            ]
+          }
+        },
+        "pairs": {
+          "registered": 0,
+          "m": 0,
+          "n10": 0,
+          "n01": 0,
+          "n11": 0,
+          "n00": 0,
+          "malformed": 0,
+          "incomplete": 0,
+          "ineligible": 0,
+          "difference": null
+        }
+      },
+      "examined": {
+        "overall": {
+          "registered": 4,
+          "eligible": 1,
+          "unknownEligibility": 3,
+          "observable": 1,
+          "absent": 0,
+          "unobservedEligible": 0,
+          "rate": 0,
+          "bounds": [
+            0,
+            0
+          ]
+        },
+        "arms": {
+          "target": {
+            "registered": 4,
+            "eligible": 1,
+            "unknownEligibility": 3,
+            "observable": 1,
+            "absent": 0,
+            "unobservedEligible": 0,
+            "rate": 0,
+            "bounds": [
+              0,
+              0
+            ]
+          }
+        },
+        "families": {
+          "citation": {
+            "registered": 1,
+            "eligible": 0,
+            "unknownEligibility": 1,
+            "observable": 0,
+            "absent": 0,
+            "unobservedEligible": 0,
+            "rate": null,
+            "bounds": null
+          },
+          "chronology": {
+            "registered": 1,
+            "eligible": 1,
+            "unknownEligibility": 0,
+            "observable": 1,
+            "absent": 0,
+            "unobservedEligible": 0,
+            "rate": 0,
+            "bounds": [
+              0,
+              0
+            ]
+          },
+          "composition": {
+            "registered": 1,
+            "eligible": 0,
+            "unknownEligibility": 1,
+            "observable": 0,
+            "absent": 0,
+            "unobservedEligible": 0,
+            "rate": null,
+            "bounds": null
+          },
+          "language": {
+            "registered": 1,
+            "eligible": 0,
+            "unknownEligibility": 1,
+            "observable": 0,
+            "absent": 0,
+            "unobservedEligible": 0,
+            "rate": null,
+            "bounds": null
+          }
+        },
+        "support": {
+          "unrated": {
+            "registered": 4,
+            "eligible": 1,
+            "unknownEligibility": 3,
+            "observable": 1,
+            "absent": 0,
+            "unobservedEligible": 0,
+            "rate": 0,
+            "bounds": [
+              0,
+              0
+            ]
+          }
+        },
+        "pairs": {
+          "registered": 0,
+          "m": 0,
+          "n10": 0,
+          "n01": 0,
+          "n11": 0,
+          "n00": 0,
+          "malformed": 0,
+          "incomplete": 0,
+          "ineligible": 0,
+          "difference": null
+        }
+      }
+    },
+    "retrospective": {
+      "present": {
+        "overall": {
+          "registered": 4,
+          "eligible": 2,
+          "unknownEligibility": 2,
+          "observable": 2,
+          "absent": 1,
+          "unobservedEligible": 0,
+          "rate": 0.5,
+          "bounds": [
+            0.5,
+            0.5
+          ]
+        },
+        "arms": {
+          "target": {
+            "registered": 4,
+            "eligible": 2,
+            "unknownEligibility": 2,
+            "observable": 2,
+            "absent": 1,
+            "unobservedEligible": 0,
+            "rate": 0.5,
+            "bounds": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "families": {
+          "citation": {
+            "registered": 1,
+            "eligible": 1,
+            "unknownEligibility": 0,
+            "observable": 1,
+            "absent": 1,
+            "unobservedEligible": 0,
+            "rate": 1,
+            "bounds": [
+              1,
+              1
+            ]
+          },
+          "chronology": {
+            "registered": 1,
+            "eligible": 1,
+            "unknownEligibility": 0,
+            "observable": 1,
+            "absent": 0,
+            "unobservedEligible": 0,
+            "rate": 0,
+            "bounds": [
+              0,
+              0
+            ]
+          },
+          "composition": {
+            "registered": 1,
+            "eligible": 0,
+            "unknownEligibility": 1,
+            "observable": 0,
+            "absent": 0,
+            "unobservedEligible": 0,
+            "rate": null,
+            "bounds": null
+          },
+          "language": {
+            "registered": 1,
+            "eligible": 0,
+            "unknownEligibility": 1,
+            "observable": 0,
+            "absent": 0,
+            "unobservedEligible": 0,
+            "rate": null,
+            "bounds": null
+          }
+        },
+        "support": {
+          "unrated": {
+            "registered": 4,
+            "eligible": 2,
+            "unknownEligibility": 2,
+            "observable": 2,
+            "absent": 1,
+            "unobservedEligible": 0,
+            "rate": 0.5,
+            "bounds": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "pairs": {
+          "registered": 0,
+          "m": 0,
+          "n10": 0,
+          "n01": 0,
+          "n11": 0,
+          "n00": 0,
+          "malformed": 0,
+          "incomplete": 0,
+          "ineligible": 0,
+          "difference": null
+        }
+      },
+      "examined": {
+        "overall": {
+          "registered": 4,
+          "eligible": 2,
+          "unknownEligibility": 2,
+          "observable": 2,
+          "absent": 1,
+          "unobservedEligible": 0,
+          "rate": 0.5,
+          "bounds": [
+            0.5,
+            0.5
+          ]
+        },
+        "arms": {
+          "target": {
+            "registered": 4,
+            "eligible": 2,
+            "unknownEligibility": 2,
+            "observable": 2,
+            "absent": 1,
+            "unobservedEligible": 0,
+            "rate": 0.5,
+            "bounds": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "families": {
+          "citation": {
+            "registered": 1,
+            "eligible": 1,
+            "unknownEligibility": 0,
+            "observable": 1,
+            "absent": 1,
+            "unobservedEligible": 0,
+            "rate": 1,
+            "bounds": [
+              1,
+              1
+            ]
+          },
+          "chronology": {
+            "registered": 1,
+            "eligible": 1,
+            "unknownEligibility": 0,
+            "observable": 1,
+            "absent": 0,
+            "unobservedEligible": 0,
+            "rate": 0,
+            "bounds": [
+              0,
+              0
+            ]
+          },
+          "composition": {
+            "registered": 1,
+            "eligible": 0,
+            "unknownEligibility": 1,
+            "observable": 0,
+            "absent": 0,
+            "unobservedEligible": 0,
+            "rate": null,
+            "bounds": null
+          },
+          "language": {
+            "registered": 1,
+            "eligible": 0,
+            "unknownEligibility": 1,
+            "observable": 0,
+            "absent": 0,
+            "unobservedEligible": 0,
+            "rate": null,
+            "bounds": null
+          }
+        },
+        "support": {
+          "unrated": {
+            "registered": 4,
+            "eligible": 2,
+            "unknownEligibility": 2,
+            "observable": 2,
+            "absent": 1,
+            "unobservedEligible": 0,
+            "rate": 0.5,
+            "bounds": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "pairs": {
+          "registered": 0,
+          "m": 0,
+          "n10": 0,
+          "n01": 0,
+          "n11": 0,
+          "n00": 0,
+          "malformed": 0,
+          "incomplete": 0,
+          "ineligible": 0,
+          "difference": null
+        }
+      }
+    }
+  },
+  "transfer": {
+    "registered": 0,
+    "eligible": 0,
+    "observable": 0,
+    "notAdmitted": 0,
+    "states": {
+      "preserved": 0,
+      "narrowed_with_reason": 0,
+      "narrowed_without_stated_reason": 0,
+      "rejected_with_reason": 0,
+      "absent": 0,
+      "unknown": 0,
+      "not_applicable": 0
+    },
+    "rate": null
+  }
+}
