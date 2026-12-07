@@ -2525,9 +2525,9 @@
       "id": "nag-hammadi:text/coptic/nhc-ii-the-apocryphon-of-john.txt",
       "seat": "nag-hammadi",
       "file": "text/coptic/nhc-ii-the-apocryphon-of-john.txt",
-      "workId": null,
+      "workId": "work:Apocryphon%20of%20John",
       "language": "cop",
-      "addressScheme": "raw",
+      "addressScheme": "file-line",
       "sha256": "45237d33e0429ae6c1f8b80f626ae9ec9feb7d730c06a31390c11910d9d9c9c1",
       "label": "nhc-ii-the-apocryphon-of-john.txt",
       "edition": "Milan Konvicka, Marcion project: complete Coptic (Sahidic/Lycopolitan) transcription of the Nag Hammadi Library, distributed as NagHammadi.msql.bz2 (SourceForge, marcion/1.8/texts). 59 tractates, codices I-XIII, 34,623 lines. Supersedes the sparse holdings of EA-CORPORA-01/15 (Thomas + fragments) at library scale; 01/15 remains seated as the prior witness layer.",
@@ -2536,9 +2536,11 @@
         "transmission_stack": "MANUSCRIPT WITNESS (NHC I-XIII, Coptic Museum Cairo) -> TRANSCRIPTION (Konvicka/Marcion, GPL-2.0) -> NORMALIZATION (CHA/TLL Unicode layer, 2026, GPL-2.0 inherited) -> TLL PROJECTION (traininglayerliterature.org/originals/)",
         "adjacent_layers": "Tianmu Good Works Library recorded as a rendered access layer over the same Konvicka source, NOT a textual authority; Linssen PDF noted and not used (contradictory license statement: 'public domain' + CC BY-NC-SA); Claremont NHA (ccdl.claremont.edu, open IIIF) recorded as the witness-image control route; Brill CGLO acknowledged as the authoritative critical edition and excluded as access-gated."
       },
-      "browser": false,
-      "note": "GPL transcription layer; linked source only until line-format adapter and license presentation reviewed.",
-      "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/nag-hammadi/text/coptic/nhc-ii-the-apocryphon-of-john.txt"
+      "browser": true,
+      "note": "Unicode normalization of Marcion GPL-2.0 transcription; physical file lines, not manuscript page:line; lexical scores are exploratory and sensitive to editorial marks, damaged text and line breaks. Source and license retained.",
+      "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/nag-hammadi/text/coptic/nhc-ii-the-apocryphon-of-john.txt",
+      "witness": "NHC II,1",
+      "format": "marcion-lines"
     },
     {
       "id": "nag-hammadi:text/coptic/nhc-ii-the-book-of-thomas-the-contender.txt",
@@ -2658,9 +2660,9 @@
       "id": "nag-hammadi:text/coptic/nhc-iii-the-apocryphon-of-john.txt",
       "seat": "nag-hammadi",
       "file": "text/coptic/nhc-iii-the-apocryphon-of-john.txt",
-      "workId": null,
+      "workId": "work:Apocryphon%20of%20John",
       "language": "cop",
-      "addressScheme": "raw",
+      "addressScheme": "file-line",
       "sha256": "b19f7e2ad4622422967e49fa57c60e085470fd4123d62bd75c81a25f6927e06b",
       "label": "nhc-iii-the-apocryphon-of-john.txt",
       "edition": "Milan Konvicka, Marcion project: complete Coptic (Sahidic/Lycopolitan) transcription of the Nag Hammadi Library, distributed as NagHammadi.msql.bz2 (SourceForge, marcion/1.8/texts). 59 tractates, codices I-XIII, 34,623 lines. Supersedes the sparse holdings of EA-CORPORA-01/15 (Thomas + fragments) at library scale; 01/15 remains seated as the prior witness layer.",
@@ -2669,9 +2671,11 @@
         "transmission_stack": "MANUSCRIPT WITNESS (NHC I-XIII, Coptic Museum Cairo) -> TRANSCRIPTION (Konvicka/Marcion, GPL-2.0) -> NORMALIZATION (CHA/TLL Unicode layer, 2026, GPL-2.0 inherited) -> TLL PROJECTION (traininglayerliterature.org/originals/)",
         "adjacent_layers": "Tianmu Good Works Library recorded as a rendered access layer over the same Konvicka source, NOT a textual authority; Linssen PDF noted and not used (contradictory license statement: 'public domain' + CC BY-NC-SA); Claremont NHA (ccdl.claremont.edu, open IIIF) recorded as the witness-image control route; Brill CGLO acknowledged as the authoritative critical edition and excluded as access-gated."
       },
-      "browser": false,
-      "note": "GPL transcription layer; linked source only until line-format adapter and license presentation reviewed.",
-      "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/nag-hammadi/text/coptic/nhc-iii-the-apocryphon-of-john.txt"
+      "browser": true,
+      "note": "Unicode normalization of Marcion GPL-2.0 transcription; physical file lines, not manuscript page:line; lexical scores are exploratory and sensitive to editorial marks, damaged text and line breaks. Source and license retained.",
+      "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/nag-hammadi/text/coptic/nhc-iii-the-apocryphon-of-john.txt",
+      "witness": "NHC III,1",
+      "format": "marcion-lines"
     },
     {
       "id": "nag-hammadi:text/coptic/nhc-iii-the-dialogue-of-the-saviour.txt",
@@ -2734,9 +2738,9 @@
       "id": "nag-hammadi:text/coptic/nhc-iv-the-apocryphon-of-john.txt",
       "seat": "nag-hammadi",
       "file": "text/coptic/nhc-iv-the-apocryphon-of-john.txt",
-      "workId": null,
+      "workId": "work:Apocryphon%20of%20John",
       "language": "cop",
-      "addressScheme": "raw",
+      "addressScheme": "file-line",
       "sha256": "4ffe2924055c23b7ac9307c0c4863285eda8794c1af8771949cc36da3844c440",
       "label": "nhc-iv-the-apocryphon-of-john.txt",
       "edition": "Milan Konvicka, Marcion project: complete Coptic (Sahidic/Lycopolitan) transcription of the Nag Hammadi Library, distributed as NagHammadi.msql.bz2 (SourceForge, marcion/1.8/texts). 59 tractates, codices I-XIII, 34,623 lines. Supersedes the sparse holdings of EA-CORPORA-01/15 (Thomas + fragments) at library scale; 01/15 remains seated as the prior witness layer.",
@@ -2745,9 +2749,11 @@
         "transmission_stack": "MANUSCRIPT WITNESS (NHC I-XIII, Coptic Museum Cairo) -> TRANSCRIPTION (Konvicka/Marcion, GPL-2.0) -> NORMALIZATION (CHA/TLL Unicode layer, 2026, GPL-2.0 inherited) -> TLL PROJECTION (traininglayerliterature.org/originals/)",
         "adjacent_layers": "Tianmu Good Works Library recorded as a rendered access layer over the same Konvicka source, NOT a textual authority; Linssen PDF noted and not used (contradictory license statement: 'public domain' + CC BY-NC-SA); Claremont NHA (ccdl.claremont.edu, open IIIF) recorded as the witness-image control route; Brill CGLO acknowledged as the authoritative critical edition and excluded as access-gated."
       },
-      "browser": false,
-      "note": "GPL transcription layer; linked source only until line-format adapter and license presentation reviewed.",
-      "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/nag-hammadi/text/coptic/nhc-iv-the-apocryphon-of-john.txt"
+      "browser": true,
+      "note": "Unicode normalization of Marcion GPL-2.0 transcription; physical file lines, not manuscript page:line; lexical scores are exploratory and sensitive to editorial marks, damaged text and line breaks. Source and license retained.",
+      "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/nag-hammadi/text/coptic/nhc-iv-the-apocryphon-of-john.txt",
+      "witness": "NHC IV,1",
+      "format": "marcion-lines"
     },
     {
       "id": "nag-hammadi:text/coptic/nhc-iv-the-gospel-of-the-egyptians.txt",
@@ -3646,9 +3652,9 @@
       "id": "nag-hammadi:text/ascii-marcion/nhc-ii-the-apocryphon-of-john.txt",
       "seat": "nag-hammadi",
       "file": "text/ascii-marcion/nhc-ii-the-apocryphon-of-john.txt",
-      "workId": null,
+      "workId": "work:Apocryphon%20of%20John",
       "language": "cop",
-      "addressScheme": "raw",
+      "addressScheme": "file-line",
       "sha256": "c328507acc83d98e898ec32d41dbf02cf12f535b10dbd682e1b13f369552b674",
       "label": "nhc-ii-the-apocryphon-of-john.txt",
       "edition": "Milan Konvicka, Marcion project: complete Coptic (Sahidic/Lycopolitan) transcription of the Nag Hammadi Library, distributed as NagHammadi.msql.bz2 (SourceForge, marcion/1.8/texts). 59 tractates, codices I-XIII, 34,623 lines. Supersedes the sparse holdings of EA-CORPORA-01/15 (Thomas + fragments) at library scale; 01/15 remains seated as the prior witness layer.",
@@ -3658,8 +3664,10 @@
         "adjacent_layers": "Tianmu Good Works Library recorded as a rendered access layer over the same Konvicka source, NOT a textual authority; Linssen PDF noted and not used (contradictory license statement: 'public domain' + CC BY-NC-SA); Claremont NHA (ccdl.claremont.edu, open IIIF) recorded as the witness-image control route; Brill CGLO acknowledged as the authoritative critical edition and excluded as access-gated."
       },
       "browser": false,
-      "note": "GPL transcription layer; linked source only until line-format adapter and license presentation reviewed.",
-      "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/nag-hammadi/text/ascii-marcion/nhc-ii-the-apocryphon-of-john.txt"
+      "note": "ASCII transcription of record, linked, not scored as Unicode Coptic.",
+      "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/nag-hammadi/text/ascii-marcion/nhc-ii-the-apocryphon-of-john.txt",
+      "witness": "NHC II,1",
+      "format": "marcion-lines"
     },
     {
       "id": "nag-hammadi:text/ascii-marcion/nhc-ii-the-book-of-thomas-the-contender.txt",
@@ -3779,9 +3787,9 @@
       "id": "nag-hammadi:text/ascii-marcion/nhc-iii-the-apocryphon-of-john.txt",
       "seat": "nag-hammadi",
       "file": "text/ascii-marcion/nhc-iii-the-apocryphon-of-john.txt",
-      "workId": null,
+      "workId": "work:Apocryphon%20of%20John",
       "language": "cop",
-      "addressScheme": "raw",
+      "addressScheme": "file-line",
       "sha256": "a9f6ce005ea1fd6c16256a5f5348695354323633275e67865c4c95cc63e44cbc",
       "label": "nhc-iii-the-apocryphon-of-john.txt",
       "edition": "Milan Konvicka, Marcion project: complete Coptic (Sahidic/Lycopolitan) transcription of the Nag Hammadi Library, distributed as NagHammadi.msql.bz2 (SourceForge, marcion/1.8/texts). 59 tractates, codices I-XIII, 34,623 lines. Supersedes the sparse holdings of EA-CORPORA-01/15 (Thomas + fragments) at library scale; 01/15 remains seated as the prior witness layer.",
@@ -3791,8 +3799,10 @@
         "adjacent_layers": "Tianmu Good Works Library recorded as a rendered access layer over the same Konvicka source, NOT a textual authority; Linssen PDF noted and not used (contradictory license statement: 'public domain' + CC BY-NC-SA); Claremont NHA (ccdl.claremont.edu, open IIIF) recorded as the witness-image control route; Brill CGLO acknowledged as the authoritative critical edition and excluded as access-gated."
       },
       "browser": false,
-      "note": "GPL transcription layer; linked source only until line-format adapter and license presentation reviewed.",
-      "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/nag-hammadi/text/ascii-marcion/nhc-iii-the-apocryphon-of-john.txt"
+      "note": "ASCII transcription of record, linked, not scored as Unicode Coptic.",
+      "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/nag-hammadi/text/ascii-marcion/nhc-iii-the-apocryphon-of-john.txt",
+      "witness": "NHC III,1",
+      "format": "marcion-lines"
     },
     {
       "id": "nag-hammadi:text/ascii-marcion/nhc-iii-the-dialogue-of-the-saviour.txt",
@@ -3855,9 +3865,9 @@
       "id": "nag-hammadi:text/ascii-marcion/nhc-iv-the-apocryphon-of-john.txt",
       "seat": "nag-hammadi",
       "file": "text/ascii-marcion/nhc-iv-the-apocryphon-of-john.txt",
-      "workId": null,
+      "workId": "work:Apocryphon%20of%20John",
       "language": "cop",
-      "addressScheme": "raw",
+      "addressScheme": "file-line",
       "sha256": "d70f5b84949c85cc9c1fed6899e9471ff0a08f880c74090388fba8e064aa28bc",
       "label": "nhc-iv-the-apocryphon-of-john.txt",
       "edition": "Milan Konvicka, Marcion project: complete Coptic (Sahidic/Lycopolitan) transcription of the Nag Hammadi Library, distributed as NagHammadi.msql.bz2 (SourceForge, marcion/1.8/texts). 59 tractates, codices I-XIII, 34,623 lines. Supersedes the sparse holdings of EA-CORPORA-01/15 (Thomas + fragments) at library scale; 01/15 remains seated as the prior witness layer.",
@@ -3867,8 +3877,10 @@
         "adjacent_layers": "Tianmu Good Works Library recorded as a rendered access layer over the same Konvicka source, NOT a textual authority; Linssen PDF noted and not used (contradictory license statement: 'public domain' + CC BY-NC-SA); Claremont NHA (ccdl.claremont.edu, open IIIF) recorded as the witness-image control route; Brill CGLO acknowledged as the authoritative critical edition and excluded as access-gated."
       },
       "browser": false,
-      "note": "GPL transcription layer; linked source only until line-format adapter and license presentation reviewed.",
-      "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/nag-hammadi/text/ascii-marcion/nhc-iv-the-apocryphon-of-john.txt"
+      "note": "ASCII transcription of record, linked, not scored as Unicode Coptic.",
+      "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/nag-hammadi/text/ascii-marcion/nhc-iv-the-apocryphon-of-john.txt",
+      "witness": "NHC IV,1",
+      "format": "marcion-lines"
     },
     {
       "id": "nag-hammadi:text/ascii-marcion/nhc-iv-the-gospel-of-the-egyptians.txt",
@@ -5314,6 +5326,103 @@
       "jsonKey": "Thomas",
       "note": "Frozen experiment transcription; not independently character-collated; not a Greek/Coptic witness.",
       "url": "https://raw.githubusercontent.com/leesharks000/revelationfirst-com/4f57b9b2f53619563759235db009862ed271a8b9/unfolding/notebook/work/methods-notebook/chatgpt-originals/RECOGNITION-ARROW-02-v0.2/ADMIN-CORPUS.json"
+    },
+    {
+      "id": "walt-critical:body",
+      "seat": "walt-critical",
+      "file": "data/texts/AXN-022B-text.md",
+      "workId": "work:Secret%20Book%20of%20Walt",
+      "language": "eng",
+      "addressScheme": "file-line",
+      "gitBlob": "c46a1ed4fb72052919bf6befcdf52d275b747a55",
+      "sourceCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+      "label": "Critical edition — body, sections I–XIII",
+      "edition": "Lee Sharks, The Secret Book of Walt, critical edition AXN:022B",
+      "license": "CC BY 4.0; attribution Lee Sharks",
+      "browser": true,
+      "format": "walt-body",
+      "sections": [
+        {
+          "section": "I",
+          "heading": "§I. Proem: The Appearance of the Redeemer",
+          "start": 755,
+          "end": 773
+        },
+        {
+          "section": "II",
+          "heading": "§II. The Cosmogony: In the Beginning",
+          "start": 800,
+          "end": 853
+        },
+        {
+          "section": "III",
+          "heading": "§III. Biblios Appears",
+          "start": 874,
+          "end": 922
+        },
+        {
+          "section": "IV",
+          "heading": "§IV. Biblios Creates the Deformed Archon, Kanye West",
+          "start": 952,
+          "end": 979
+        },
+        {
+          "section": "V",
+          "heading": "§V. Kanye Creates the Material Cosmos by Mistake",
+          "start": 1000,
+          "end": 1026
+        },
+        {
+          "section": "VI",
+          "heading": "§VI. The Catalogue of Archons",
+          "start": 1038,
+          "end": 1203
+        },
+        {
+          "section": "VII",
+          "heading": "§VII. The Human Appears: The Creation of Adam",
+          "start": 1263,
+          "end": 1310
+        },
+        {
+          "section": "VIII",
+          "heading": "§VIII. The Catalogue of Praise-Names",
+          "start": 1334,
+          "end": 1496
+        },
+        {
+          "section": "IX",
+          "heading": "§IX. The Imprisonment of Humanity",
+          "start": 1547,
+          "end": 1660
+        },
+        {
+          "section": "X",
+          "heading": "§X. The Unicorn Horn Soteriology",
+          "start": 1711,
+          "end": 1767
+        },
+        {
+          "section": "XI",
+          "heading": "§XI. The Final Time",
+          "start": 1797,
+          "end": 1895
+        },
+        {
+          "section": "XII",
+          "heading": "§XII. Final Promise",
+          "start": 1937,
+          "end": 1985
+        },
+        {
+          "section": "XIII",
+          "heading": "§XIII. The Melding",
+          "start": 2025,
+          "end": 2058
+        }
+      ],
+      "note": "Physical source-file lines in selected body spans; poetry lineation retained. Apparatus, separator and introduction excluded. Section XIII separated editorially from earlier body.",
+      "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/texts/AXN-022B-text.md"
     }
   ],
   "byWork": {
@@ -5778,6 +5887,17 @@
     "work:Gospel%20of%20Antioch": [
       "antioch-critical:logia",
       "recognition-arrow-02:Antioch"
+    ],
+    "work:Secret%20Book%20of%20Walt": [
+      "walt-critical:body"
+    ],
+    "work:Apocryphon%20of%20John": [
+      "nag-hammadi:text/coptic/nhc-ii-the-apocryphon-of-john.txt",
+      "nag-hammadi:text/coptic/nhc-iii-the-apocryphon-of-john.txt",
+      "nag-hammadi:text/coptic/nhc-iv-the-apocryphon-of-john.txt",
+      "nag-hammadi:text/ascii-marcion/nhc-ii-the-apocryphon-of-john.txt",
+      "nag-hammadi:text/ascii-marcion/nhc-iii-the-apocryphon-of-john.txt",
+      "nag-hammadi:text/ascii-marcion/nhc-iv-the-apocryphon-of-john.txt"
     ]
   }
 }
