@@ -1,0 +1,1456 @@
+{
+  "single": {
+    "schema": "RF-FIELD-SESSION/1",
+    "instrument": "RF-FIELD/1.0.0",
+    "parameters": {
+      "windowRows": 1,
+      "stride": 1,
+      "limit": 5,
+      "rank": "jaccard",
+      "minShared": 2
+    },
+    "anchor": {
+      "file": {
+        "id": "gnt-nestle1904:text/Matt.txt",
+        "workId": "work:Matthew",
+        "seat": "gnt-nestle1904",
+        "file": "text/Matt.txt",
+        "language": "grc",
+        "addressScheme": "chapter-verse",
+        "sha256": "b0ddd1d0130d66726669329a4d865323da3f36ba31b891199be6c0b9862fd53b",
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/Matt.txt",
+        "edition": "Eberhard Nestle, Novum Testamentum Graece (1904, British & Foreign Bible Society)",
+        "license": "public domain (1904 edition); repo tagging CC — text layer extracted only"
+      },
+      "address": "1:23",
+      "locus": {
+        "firstLine": 23,
+        "lastLine": 23,
+        "firstRef": "Matt 1:23",
+        "lastRef": "Matt 1:23",
+        "rowCount": 1
+      },
+      "normalizedTokenCount": 22
+    },
+    "targets": [
+      {
+        "file": {
+          "id": "lxx-swete:text/tlg048-Ἠσαΐας.txt",
+          "workId": "work:LXX%20Isaiah",
+          "seat": "lxx-swete",
+          "file": "text/tlg048-Ἠσαΐας.txt",
+          "language": "grc",
+          "addressScheme": "chapter-verse",
+          "sha256": "0ee2ed4410c49dd58d554cdb4c17c2f185f8184d3c0d16b5e30e7d1cb24ef308",
+          "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/lxx-swete/text/tlg048-%E1%BC%A8%CF%83%CE%B1%CE%90%CE%B1%CF%82.txt",
+          "edition": "H.B. Swete, The Old Testament in Greek (Cambridge, 1887–1894), via First1KGreek tlg0527",
+          "license": "CC BY-SA 4.0 (First1KGreek); underlying edition public domain"
+        },
+        "mode": "scan",
+        "address": null,
+        "status": "ok",
+        "backgroundRows": 1277,
+        "windows": 1277,
+        "eligible": 828,
+        "skipped": 0,
+        "results": [
+          {
+            "locus": {
+              "firstLine": 141,
+              "lastLine": 141,
+              "firstRef": "Ἠσαΐας 7:14",
+              "lastRef": "Ἠσαΐας 7:14",
+              "rowCount": 1
+            },
+            "metrics": {
+              "shared": [
+                "αυτου",
+                "γαστρι",
+                "εμμανουηλ",
+                "εν",
+                "η",
+                "ιδου",
+                "και",
+                "ονομα",
+                "παρθενοσ",
+                "τεξεται",
+                "το",
+                "υιον"
+              ],
+              "sharedCount": 12,
+              "jaccard": 0.41379310344827586,
+              "containment": 0.6,
+              "rarity": 0.536822600509912,
+              "order": 0.5909090909090909,
+              "orderedTokens": 13,
+              "queryTokens": 22,
+              "targetTokens": 22
+            }
+          },
+          {
+            "locus": {
+              "firstLine": 155,
+              "lastLine": 155,
+              "firstRef": "Ἠσαΐας 8:3",
+              "lastRef": "Ἠσαΐας 8:3",
+              "rowCount": 1
+            },
+            "metrics": {
+              "shared": [
+                "αυτου",
+                "γαστρι",
+                "εν",
+                "και",
+                "ονομα",
+                "το",
+                "υιον"
+              ],
+              "sharedCount": 7,
+              "jaccard": 0.20588235294117646,
+              "containment": 0.35,
+              "rarity": 0.25785912898168567,
+              "order": 0.36363636363636365,
+              "orderedTokens": 8,
+              "queryTokens": 22,
+              "targetTokens": 24
+            }
+          },
+          {
+            "locus": {
+              "firstLine": 469,
+              "lastLine": 469,
+              "firstRef": "Ἠσαΐας 25:10",
+              "lastRef": "Ἠσαΐας 25:10",
+              "rowCount": 1
+            },
+            "metrics": {
+              "shared": [
+                "εν",
+                "η",
+                "θεοσ",
+                "και",
+                "ο",
+                "το"
+              ],
+              "sharedCount": 6,
+              "jaccard": 0.1875,
+              "containment": 0.3,
+              "rarity": 0.14469155284511143,
+              "order": 0.09090909090909091,
+              "orderedTokens": 2,
+              "queryTokens": 22,
+              "targetTokens": 18
+            }
+          },
+          {
+            "locus": {
+              "firstLine": 1225,
+              "lastLine": 1225,
+              "firstRef": "Ἠσαΐας 64:7",
+              "lastRef": "Ἠσαΐας 64:7",
+              "rowCount": 1
+            },
+            "metrics": {
+              "shared": [
+                "εστιν",
+                "ημων",
+                "και",
+                "ο",
+                "ονομα",
+                "το"
+              ],
+              "sharedCount": 6,
+              "jaccard": 0.17647058823529413,
+              "containment": 0.3,
+              "rarity": 0.18599177809646425,
+              "order": 0.22727272727272727,
+              "orderedTokens": 5,
+              "queryTokens": 22,
+              "targetTokens": 27
+            }
+          },
+          {
+            "locus": {
+              "firstLine": 768,
+              "lastLine": 768,
+              "firstRef": "Ἠσαΐας 40:10",
+              "lastRef": "Ἠσαΐας 40:10",
+              "rowCount": 1
+            },
+            "metrics": {
+              "shared": [
+                "αυτου",
+                "ιδου",
+                "και",
+                "ο",
+                "το"
+              ],
+              "sharedCount": 5,
+              "jaccard": 0.16666666666666666,
+              "containment": 0.25,
+              "rarity": 0.1296527763441943,
+              "order": 0.22727272727272727,
+              "orderedTokens": 5,
+              "queryTokens": 22,
+              "targetTokens": 22
+            }
+          }
+        ],
+        "truncated": true
+      },
+      {
+        "file": {
+          "id": "gnt-nestle1904:text/Rev.txt",
+          "workId": "work:Revelation",
+          "seat": "gnt-nestle1904",
+          "file": "text/Rev.txt",
+          "language": "grc",
+          "addressScheme": "chapter-verse",
+          "sha256": "ee4c8b2326e2e85876b95b0247b90e8add021c5b1dcbdf6d8d4640e5fa7f60d1",
+          "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/Rev.txt",
+          "edition": "Eberhard Nestle, Novum Testamentum Graece (1904, British & Foreign Bible Society)",
+          "license": "public domain (1904 edition); repo tagging CC — text layer extracted only"
+        },
+        "mode": "scan",
+        "address": null,
+        "status": "ok",
+        "backgroundRows": 405,
+        "windows": 405,
+        "eligible": 294,
+        "skipped": 0,
+        "results": [
+          {
+            "locus": {
+              "firstLine": 379,
+              "lastLine": 379,
+              "firstRef": "Rev 21:22",
+              "lastRef": "Rev 21:22",
+              "rowCount": 1
+            },
+            "metrics": {
+              "shared": [
+                "εν",
+                "εστιν",
+                "θεοσ",
+                "και",
+                "ο",
+                "το"
+              ],
+              "sharedCount": 6,
+              "jaccard": 0.2,
+              "containment": 0.3,
+              "rarity": 0.16395666406147497,
+              "order": 0.18181818181818182,
+              "orderedTokens": 4,
+              "queryTokens": 22,
+              "targetTokens": 19
+            }
+          },
+          {
+            "locus": {
+              "firstLine": 396,
+              "lastLine": 396,
+              "firstRef": "Rev 22:12",
+              "lastRef": "Rev 22:12",
+              "rowCount": 1
+            },
+            "metrics": {
+              "shared": [
+                "αυτου",
+                "εστιν",
+                "ιδου",
+                "και",
+                "ο",
+                "το"
+              ],
+              "sharedCount": 6,
+              "jaccard": 0.2,
+              "containment": 0.3,
+              "rarity": 0.16573585401191251,
+              "order": 0.18181818181818182,
+              "orderedTokens": 4,
+              "queryTokens": 22,
+              "targetTokens": 16
+            }
+          },
+          {
+            "locus": {
+              "firstLine": 334,
+              "lastLine": 334,
+              "firstRef": "Rev 19:13",
+              "lastRef": "Rev 19:13",
+              "rowCount": 1
+            },
+            "metrics": {
+              "shared": [
+                "αυτου",
+                "και",
+                "ο",
+                "ονομα",
+                "το"
+              ],
+              "sharedCount": 5,
+              "jaccard": 0.17857142857142858,
+              "containment": 0.25,
+              "rarity": 0.12651842093167023,
+              "order": 0.2727272727272727,
+              "orderedTokens": 6,
+              "queryTokens": 22,
+              "targetTokens": 14
+            }
+          },
+          {
+            "locus": {
+              "firstLine": 229,
+              "lastLine": 229,
+              "firstRef": "Rev 13:17",
+              "lastRef": "Rev 13:17",
+              "rowCount": 1
+            },
+            "metrics": {
+              "shared": [
+                "αυτου",
+                "η",
+                "και",
+                "ο",
+                "ονομα",
+                "το"
+              ],
+              "sharedCount": 6,
+              "jaccard": 0.17647058823529413,
+              "containment": 0.3,
+              "rarity": 0.15408593156011524,
+              "order": 0.18181818181818182,
+              "orderedTokens": 4,
+              "queryTokens": 22,
+              "targetTokens": 24
+            }
+          },
+          {
+            "locus": {
+              "firstLine": 246,
+              "lastLine": 246,
+              "firstRef": "Rev 14:16",
+              "lastRef": "Rev 14:16",
+              "rowCount": 1
+            },
+            "metrics": {
+              "shared": [
+                "αυτου",
+                "η",
+                "και",
+                "ο",
+                "το"
+              ],
+              "sharedCount": 5,
+              "jaccard": 0.16666666666666666,
+              "containment": 0.25,
+              "rarity": 0.11273152718205914,
+              "order": 0.13636363636363635,
+              "orderedTokens": 3,
+              "queryTokens": 22,
+              "targetTokens": 17
+            }
+          }
+        ],
+        "truncated": true
+      },
+      {
+        "file": {
+          "id": "gnt-nestle1904:text/John.txt",
+          "workId": "work:John",
+          "seat": "gnt-nestle1904",
+          "file": "text/John.txt",
+          "language": "grc",
+          "addressScheme": "chapter-verse",
+          "sha256": "391168bff8374b331bec286e6274520359c2ea00baee4216f7a4b6930912be7f",
+          "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/John.txt",
+          "edition": "Eberhard Nestle, Novum Testamentum Graece (1904, British & Foreign Bible Society)",
+          "license": "public domain (1904 edition); repo tagging CC — text layer extracted only"
+        },
+        "mode": "scan",
+        "address": null,
+        "status": "ok",
+        "backgroundRows": 879,
+        "windows": 879,
+        "eligible": 545,
+        "skipped": 0,
+        "results": [
+          {
+            "locus": {
+              "firstLine": 427,
+              "lastLine": 427,
+              "firstRef": "John 9:31",
+              "lastRef": "John 9:31",
+              "rowCount": 1
+            },
+            "metrics": {
+              "shared": [
+                "αυτου",
+                "η",
+                "θεοσ",
+                "και",
+                "ο",
+                "το"
+              ],
+              "sharedCount": 6,
+              "jaccard": 0.1875,
+              "containment": 0.3,
+              "rarity": 0.16556973318363857,
+              "order": 0.18181818181818182,
+              "orderedTokens": 4,
+              "queryTokens": 22,
+              "targetTokens": 19
+            }
+          },
+          {
+            "locus": {
+              "firstLine": 111,
+              "lastLine": 111,
+              "firstRef": "John 3:35",
+              "lastRef": "John 3:35",
+              "rowCount": 1
+            },
+            "metrics": {
+              "shared": [
+                "αυτου",
+                "εν",
+                "και",
+                "ο",
+                "υιον"
+              ],
+              "sharedCount": 5,
+              "jaccard": 0.18518518518518517,
+              "containment": 0.25,
+              "rarity": 0.1319764458551555,
+              "order": 0.13636363636363635,
+              "orderedTokens": 3,
+              "queryTokens": 22,
+              "targetTokens": 12
+            }
+          },
+          {
+            "locus": {
+              "firstLine": 741,
+              "lastLine": 741,
+              "firstRef": "John 17:26",
+              "lastRef": "John 17:26",
+              "rowCount": 1
+            },
+            "metrics": {
+              "shared": [
+                "εν",
+                "η",
+                "και",
+                "ονομα",
+                "το"
+              ],
+              "sharedCount": 5,
+              "jaccard": 0.16666666666666666,
+              "containment": 0.25,
+              "rarity": 0.15073342246393712,
+              "order": 0.13636363636363635,
+              "orderedTokens": 3,
+              "queryTokens": 22,
+              "targetTokens": 20
+            }
+          },
+          {
+            "locus": {
+              "firstLine": 410,
+              "lastLine": 410,
+              "firstRef": "John 9:14",
+              "lastRef": "John 9:14",
+              "rowCount": 1
+            },
+            "metrics": {
+              "shared": [
+                "αυτου",
+                "εν",
+                "η",
+                "και",
+                "ο"
+              ],
+              "sharedCount": 5,
+              "jaccard": 0.16129032258064516,
+              "containment": 0.25,
+              "rarity": 0.11362249168180519,
+              "order": 0.13636363636363635,
+              "orderedTokens": 3,
+              "queryTokens": 22,
+              "targetTokens": 16
+            }
+          },
+          {
+            "locus": {
+              "firstLine": 416,
+              "lastLine": 416,
+              "firstRef": "John 9:20",
+              "lastRef": "John 9:20",
+              "rowCount": 1
+            },
+            "metrics": {
+              "shared": [
+                "αυτου",
+                "εστιν",
+                "ημων",
+                "και",
+                "ο"
+              ],
+              "sharedCount": 5,
+              "jaccard": 0.16129032258064516,
+              "containment": 0.25,
+              "rarity": 0.13640240104913354,
+              "order": 0.13636363636363635,
+              "orderedTokens": 3,
+              "queryTokens": 22,
+              "targetTokens": 18
+            }
+          }
+        ],
+        "truncated": true
+      },
+      {
+        "file": {
+          "id": "philo:text/tlg013-De_confusione_linguarum.txt",
+          "workId": "work:Philo%20De%20confusione%20linguarum",
+          "seat": "philo",
+          "file": "text/tlg013-De_confusione_linguarum.txt",
+          "language": "grc",
+          "addressScheme": "raw",
+          "sha256": "f20ecad2a3149ebbe159cecf7aab50097899f5350c473f63024cca302006d758",
+          "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/philo/text/tlg013-De_confusione_linguarum.txt",
+          "edition": "Cohn–Wendland, Philonis Alexandrini Opera (Berlin, 1896–1915), via First1KGreek tlg0018",
+          "license": "CC BY-SA 4.0 (First1KGreek); underlying edition public domain"
+        },
+        "mode": "scan",
+        "address": null,
+        "status": "ok",
+        "backgroundRows": 198,
+        "windows": 198,
+        "eligible": 177,
+        "skipped": 0,
+        "results": [
+          {
+            "locus": {
+              "firstLine": 169,
+              "lastLine": 169,
+              "firstRef": "De_confusione_linguarum 169",
+              "lastRef": "De_confusione_linguarum 169",
+              "rowCount": 1
+            },
+            "metrics": {
+              "shared": [
+                "ημων",
+                "θεοσ",
+                "ιδου",
+                "και",
+                "ο",
+                "το"
+              ],
+              "sharedCount": 6,
+              "jaccard": 0.12244897959183673,
+              "containment": 0.3,
+              "rarity": 0.1947323621332176,
+              "order": 0.18181818181818182,
+              "orderedTokens": 4,
+              "queryTokens": 22,
+              "targetTokens": 42
+            }
+          },
+          {
+            "locus": {
+              "firstLine": 66,
+              "lastLine": 66,
+              "firstRef": "De_confusione_linguarum 66",
+              "lastRef": "De_confusione_linguarum 66",
+              "rowCount": 1
+            },
+            "metrics": {
+              "shared": [
+                "αυτου",
+                "εν",
+                "εστιν",
+                "και",
+                "το"
+              ],
+              "sharedCount": 5,
+              "jaccard": 0.11904761904761904,
+              "containment": 0.25,
+              "rarity": 0.1299883386735359,
+              "order": 0.22727272727272727,
+              "orderedTokens": 5,
+              "queryTokens": 22,
+              "targetTokens": 31
+            }
+          },
+          {
+            "locus": {
+              "firstLine": 193,
+              "lastLine": 193,
+              "firstRef": "De_confusione_linguarum 193",
+              "lastRef": "De_confusione_linguarum 193",
+              "rowCount": 1
+            },
+            "metrics": {
+              "shared": [
+                "εστιν",
+                "η",
+                "και",
+                "ο",
+                "το"
+              ],
+              "sharedCount": 5,
+              "jaccard": 0.11904761904761904,
+              "containment": 0.25,
+              "rarity": 0.1111065932678466,
+              "order": 0.18181818181818182,
+              "orderedTokens": 4,
+              "queryTokens": 22,
+              "targetTokens": 29
+            }
+          },
+          {
+            "locus": {
+              "firstLine": 97,
+              "lastLine": 97,
+              "firstRef": "De_confusione_linguarum 97",
+              "lastRef": "De_confusione_linguarum 97",
+              "rowCount": 1
+            },
+            "metrics": {
+              "shared": [
+                "αυτου",
+                "εν",
+                "η",
+                "και",
+                "μεθ",
+                "το"
+              ],
+              "sharedCount": 6,
+              "jaccard": 0.1111111111111111,
+              "containment": 0.3,
+              "rarity": 0.16800391893035552,
+              "order": 0.13636363636363635,
+              "orderedTokens": 3,
+              "queryTokens": 22,
+              "targetTokens": 46
+            }
+          },
+          {
+            "locus": {
+              "firstLine": 184,
+              "lastLine": 184,
+              "firstRef": "De_confusione_linguarum 184",
+              "lastRef": "De_confusione_linguarum 184",
+              "rowCount": 1
+            },
+            "metrics": {
+              "shared": [
+                "εν",
+                "η",
+                "και",
+                "ο"
+              ],
+              "sharedCount": 4,
+              "jaccard": 0.10526315789473684,
+              "containment": 0.2,
+              "rarity": 0.08260600756144403,
+              "order": 0.09090909090909091,
+              "orderedTokens": 2,
+              "queryTokens": 22,
+              "targetTokens": 27
+            }
+          }
+        ],
+        "truncated": true
+      },
+      {
+        "file": {
+          "id": "hebrew-wlc:text/Isa.txt",
+          "workId": "work:Hebrew%20Isaiah",
+          "seat": "hebrew-wlc",
+          "file": "text/Isa.txt",
+          "language": "hbo",
+          "addressScheme": "chapter-verse",
+          "sha256": "f7b75ba189b21bba0df575a1a1c970a1edf22634712315b427760fb724885798",
+          "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/hebrew-wlc/text/Isa.txt",
+          "edition": "Westminster Leningrad Codex (OSHB morphhb)",
+          "license": "CC BY 4.0 (OSHB); text public domain"
+        },
+        "mode": "scan",
+        "address": null,
+        "status": "incomparable-language",
+        "reason": "Surface-token lenses require the same catalog language; no cross-language score computed."
+      }
+    ],
+    "metadata": {
+      "purpose": "Positive control; not inferential direction"
+    },
+    "standing": "Computed candidate comparisons only. No graph assertions, chronology, significance or calibrated dependence probability. Per-file rarity is not a common cross-corpus scale. Overlapping windows are not independent tests.",
+    "exportPolicy": "Source text omitted; source hashes, addresses, line numbers, metrics and shared normalized tokens retained. Underlying edition terms remain applicable."
+  },
+  "three": {
+    "schema": "RF-FIELD-SESSION/1",
+    "instrument": "RF-FIELD/1.0.0",
+    "parameters": {
+      "windowRows": 3,
+      "stride": 1,
+      "limit": 5,
+      "rank": "jaccard",
+      "minShared": 2
+    },
+    "anchor": {
+      "file": {
+        "id": "gnt-nestle1904:text/Matt.txt",
+        "workId": "work:Matthew",
+        "seat": "gnt-nestle1904",
+        "file": "text/Matt.txt",
+        "language": "grc",
+        "addressScheme": "chapter-verse",
+        "sha256": "b0ddd1d0130d66726669329a4d865323da3f36ba31b891199be6c0b9862fd53b",
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/Matt.txt",
+        "edition": "Eberhard Nestle, Novum Testamentum Graece (1904, British & Foreign Bible Society)",
+        "license": "public domain (1904 edition); repo tagging CC — text layer extracted only"
+      },
+      "address": "1:23",
+      "locus": {
+        "firstLine": 23,
+        "lastLine": 23,
+        "firstRef": "Matt 1:23",
+        "lastRef": "Matt 1:23",
+        "rowCount": 1
+      },
+      "normalizedTokenCount": 22
+    },
+    "targets": [
+      {
+        "file": {
+          "id": "lxx-swete:text/tlg048-Ἠσαΐας.txt",
+          "workId": "work:LXX%20Isaiah",
+          "seat": "lxx-swete",
+          "file": "text/tlg048-Ἠσαΐας.txt",
+          "language": "grc",
+          "addressScheme": "chapter-verse",
+          "sha256": "0ee2ed4410c49dd58d554cdb4c17c2f185f8184d3c0d16b5e30e7d1cb24ef308",
+          "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/lxx-swete/text/tlg048-%E1%BC%A8%CF%83%CE%B1%CE%90%CE%B1%CF%82.txt",
+          "edition": "H.B. Swete, The Old Testament in Greek (Cambridge, 1887–1894), via First1KGreek tlg0527",
+          "license": "CC BY-SA 4.0 (First1KGreek); underlying edition public domain"
+        },
+        "mode": "scan",
+        "address": null,
+        "status": "ok",
+        "backgroundRows": 1277,
+        "windows": 1275,
+        "eligible": 1222,
+        "skipped": 0,
+        "results": [
+          {
+            "locus": {
+              "firstLine": 139,
+              "lastLine": 141,
+              "firstRef": "Ἠσαΐας 7:12",
+              "lastRef": "Ἠσαΐας 7:14",
+              "rowCount": 3
+            },
+            "metrics": {
+              "shared": [
+                "αυτου",
+                "γαστρι",
+                "εμμανουηλ",
+                "εν",
+                "η",
+                "ιδου",
+                "και",
+                "ονομα",
+                "παρθενοσ",
+                "τεξεται",
+                "το",
+                "υιον"
+              ],
+              "sharedCount": 12,
+              "jaccard": 0.25,
+              "containment": 0.6,
+              "rarity": 0.536822600509912,
+              "order": 0.5909090909090909,
+              "orderedTokens": 13,
+              "queryTokens": 22,
+              "targetTokens": 49
+            }
+          },
+          {
+            "locus": {
+              "firstLine": 140,
+              "lastLine": 142,
+              "firstRef": "Ἠσαΐας 7:13",
+              "lastRef": "Ἠσαΐας 7:15",
+              "rowCount": 3
+            },
+            "metrics": {
+              "shared": [
+                "αυτου",
+                "γαστρι",
+                "εμμανουηλ",
+                "εν",
+                "η",
+                "ιδου",
+                "και",
+                "ονομα",
+                "παρθενοσ",
+                "τεξεται",
+                "το",
+                "υιον"
+              ],
+              "sharedCount": 12,
+              "jaccard": 0.23076923076923078,
+              "containment": 0.6,
+              "rarity": 0.536822600509912,
+              "order": 0.5909090909090909,
+              "orderedTokens": 13,
+              "queryTokens": 22,
+              "targetTokens": 53
+            }
+          },
+          {
+            "locus": {
+              "firstLine": 141,
+              "lastLine": 143,
+              "firstRef": "Ἠσαΐας 7:14",
+              "lastRef": "Ἠσαΐας 7:16",
+              "rowCount": 3
+            },
+            "metrics": {
+              "shared": [
+                "αυτου",
+                "γαστρι",
+                "εμμανουηλ",
+                "εν",
+                "η",
+                "ιδου",
+                "και",
+                "ονομα",
+                "παρθενοσ",
+                "τεξεται",
+                "το",
+                "υιον"
+              ],
+              "sharedCount": 12,
+              "jaccard": 0.2222222222222222,
+              "containment": 0.6,
+              "rarity": 0.536822600509912,
+              "order": 0.5909090909090909,
+              "orderedTokens": 13,
+              "queryTokens": 22,
+              "targetTokens": 62
+            }
+          },
+          {
+            "locus": {
+              "firstLine": 637,
+              "lastLine": 639,
+              "firstRef": "Ἠσαΐας 33:16",
+              "lastRef": "Ἠσαΐας 33:18",
+              "rowCount": 3
+            },
+            "metrics": {
+              "shared": [
+                "αυτου",
+                "εν",
+                "εστιν",
+                "η",
+                "ημων",
+                "και",
+                "ο",
+                "το"
+              ],
+              "sharedCount": 8,
+              "jaccard": 0.1568627450980392,
+              "containment": 0.4,
+              "rarity": 0.22227070857966652,
+              "order": 0.2727272727272727,
+              "orderedTokens": 6,
+              "queryTokens": 22,
+              "targetTokens": 44
+            }
+          },
+          {
+            "locus": {
+              "firstLine": 155,
+              "lastLine": 157,
+              "firstRef": "Ἠσαΐας 8:3",
+              "lastRef": "Ἠσαΐας 8:5",
+              "rowCount": 3
+            },
+            "metrics": {
+              "shared": [
+                "αυτου",
+                "γαστρι",
+                "εν",
+                "η",
+                "και",
+                "ονομα",
+                "το",
+                "υιον"
+              ],
+              "sharedCount": 8,
+              "jaccard": 0.1509433962264151,
+              "containment": 0.4,
+              "rarity": 0.28371894092302236,
+              "order": 0.36363636363636365,
+              "orderedTokens": 8,
+              "queryTokens": 22,
+              "targetTokens": 50
+            }
+          }
+        ],
+        "truncated": true
+      },
+      {
+        "file": {
+          "id": "gnt-nestle1904:text/Rev.txt",
+          "workId": "work:Revelation",
+          "seat": "gnt-nestle1904",
+          "file": "text/Rev.txt",
+          "language": "grc",
+          "addressScheme": "chapter-verse",
+          "sha256": "ee4c8b2326e2e85876b95b0247b90e8add021c5b1dcbdf6d8d4640e5fa7f60d1",
+          "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/Rev.txt",
+          "edition": "Eberhard Nestle, Novum Testamentum Graece (1904, British & Foreign Bible Society)",
+          "license": "public domain (1904 edition); repo tagging CC — text layer extracted only"
+        },
+        "mode": "scan",
+        "address": null,
+        "status": "ok",
+        "backgroundRows": 405,
+        "windows": 403,
+        "eligible": 395,
+        "skipped": 0,
+        "results": [
+          {
+            "locus": {
+              "firstLine": 395,
+              "lastLine": 397,
+              "firstRef": "Rev 22:11",
+              "lastRef": "Rev 22:13",
+              "rowCount": 3
+            },
+            "metrics": {
+              "shared": [
+                "αυτου",
+                "εστιν",
+                "η",
+                "ιδου",
+                "και",
+                "ο",
+                "το"
+              ],
+              "sharedCount": 7,
+              "jaccard": 0.14893617021276595,
+              "containment": 0.35,
+              "rarity": 0.19330336464035752,
+              "order": 0.2727272727272727,
+              "orderedTokens": 6,
+              "queryTokens": 22,
+              "targetTokens": 52
+            }
+          },
+          {
+            "locus": {
+              "firstLine": 230,
+              "lastLine": 232,
+              "firstRef": "Rev 13:18",
+              "lastRef": "Rev 14:2",
+              "rowCount": 3
+            },
+            "metrics": {
+              "shared": [
+                "αυτου",
+                "εν",
+                "εστιν",
+                "η",
+                "ιδου",
+                "και",
+                "ο",
+                "ονομα",
+                "το"
+              ],
+              "sharedCount": 9,
+              "jaccard": 0.13432835820895522,
+              "containment": 0.45,
+              "rarity": 0.25801411668903945,
+              "order": 0.2727272727272727,
+              "orderedTokens": 6,
+              "queryTokens": 22,
+              "targetTokens": 83
+            }
+          },
+          {
+            "locus": {
+              "firstLine": 327,
+              "lastLine": 329,
+              "firstRef": "Rev 19:6",
+              "lastRef": "Rev 19:8",
+              "rowCount": 3
+            },
+            "metrics": {
+              "shared": [
+                "αυτου",
+                "εστιν",
+                "η",
+                "ημων",
+                "θεοσ",
+                "και",
+                "ο",
+                "το"
+              ],
+              "sharedCount": 8,
+              "jaccard": 0.13333333333333333,
+              "containment": 0.4,
+              "rarity": 0.2435877917428406,
+              "order": 0.22727272727272727,
+              "orderedTokens": 5,
+              "queryTokens": 22,
+              "targetTokens": 62
+            }
+          },
+          {
+            "locus": {
+              "firstLine": 229,
+              "lastLine": 231,
+              "firstRef": "Rev 13:17",
+              "lastRef": "Rev 14:1",
+              "rowCount": 3
+            },
+            "metrics": {
+              "shared": [
+                "αυτου",
+                "εστιν",
+                "η",
+                "ιδου",
+                "και",
+                "ο",
+                "ονομα",
+                "το"
+              ],
+              "sharedCount": 8,
+              "jaccard": 0.13114754098360656,
+              "containment": 0.4,
+              "rarity": 0.2346577690184136,
+              "order": 0.3181818181818182,
+              "orderedTokens": 7,
+              "queryTokens": 22,
+              "targetTokens": 80
+            }
+          },
+          {
+            "locus": {
+              "firstLine": 196,
+              "lastLine": 198,
+              "firstRef": "Rev 12:2",
+              "lastRef": "Rev 12:4",
+              "rowCount": 3
+            },
+            "metrics": {
+              "shared": [
+                "αυτου",
+                "γαστρι",
+                "εν",
+                "η",
+                "ιδου",
+                "και",
+                "ο",
+                "το"
+              ],
+              "sharedCount": 8,
+              "jaccard": 0.125,
+              "containment": 0.4,
+              "rarity": 0.24477472434778832,
+              "order": 0.2727272727272727,
+              "orderedTokens": 6,
+              "queryTokens": 22,
+              "targetTokens": 69
+            }
+          }
+        ],
+        "truncated": true
+      },
+      {
+        "file": {
+          "id": "gnt-nestle1904:text/John.txt",
+          "workId": "work:John",
+          "seat": "gnt-nestle1904",
+          "file": "text/John.txt",
+          "language": "grc",
+          "addressScheme": "chapter-verse",
+          "sha256": "391168bff8374b331bec286e6274520359c2ea00baee4216f7a4b6930912be7f",
+          "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/John.txt",
+          "edition": "Eberhard Nestle, Novum Testamentum Graece (1904, British & Foreign Bible Society)",
+          "license": "public domain (1904 edition); repo tagging CC — text layer extracted only"
+        },
+        "mode": "scan",
+        "address": null,
+        "status": "ok",
+        "backgroundRows": 879,
+        "windows": 877,
+        "eligible": 856,
+        "skipped": 0,
+        "results": [
+          {
+            "locus": {
+              "firstLine": 109,
+              "lastLine": 111,
+              "firstRef": "John 3:33",
+              "lastRef": "John 3:35",
+              "rowCount": 3
+            },
+            "metrics": {
+              "shared": [
+                "αυτου",
+                "εν",
+                "εστιν",
+                "θεοσ",
+                "και",
+                "ο",
+                "το",
+                "υιον"
+              ],
+              "sharedCount": 8,
+              "jaccard": 0.17391304347826086,
+              "containment": 0.4,
+              "rarity": 0.23640164688630905,
+              "order": 0.22727272727272727,
+              "orderedTokens": 5,
+              "queryTokens": 22,
+              "targetTokens": 40
+            }
+          },
+          {
+            "locus": {
+              "firstLine": 2,
+              "lastLine": 4,
+              "firstRef": "John 1:2",
+              "lastRef": "John 1:4",
+              "rowCount": 3
+            },
+            "metrics": {
+              "shared": [
+                "αυτου",
+                "εν",
+                "η",
+                "και",
+                "ο",
+                "το"
+              ],
+              "sharedCount": 6,
+              "jaccard": 0.16216216216216217,
+              "containment": 0.3,
+              "rarity": 0.1428833884469659,
+              "order": 0.18181818181818182,
+              "orderedTokens": 4,
+              "queryTokens": 22,
+              "targetTokens": 31
+            }
+          },
+          {
+            "locus": {
+              "firstLine": 3,
+              "lastLine": 5,
+              "firstRef": "John 1:3",
+              "lastRef": "John 1:5",
+              "rowCount": 3
+            },
+            "metrics": {
+              "shared": [
+                "αυτου",
+                "εν",
+                "η",
+                "και",
+                "ο",
+                "το"
+              ],
+              "sharedCount": 6,
+              "jaccard": 0.15789473684210525,
+              "containment": 0.3,
+              "rarity": 0.1428833884469659,
+              "order": 0.18181818181818182,
+              "orderedTokens": 4,
+              "queryTokens": 22,
+              "targetTokens": 37
+            }
+          },
+          {
+            "locus": {
+              "firstLine": 425,
+              "lastLine": 427,
+              "firstRef": "John 9:29",
+              "lastRef": "John 9:31",
+              "rowCount": 3
+            },
+            "metrics": {
+              "shared": [
+                "αυτου",
+                "εν",
+                "εστιν",
+                "η",
+                "θεοσ",
+                "και",
+                "ο",
+                "το"
+              ],
+              "sharedCount": 8,
+              "jaccard": 0.1568627450980392,
+              "containment": 0.4,
+              "rarity": 0.21804769271295874,
+              "order": 0.22727272727272727,
+              "orderedTokens": 5,
+              "queryTokens": 22,
+              "targetTokens": 55
+            }
+          },
+          {
+            "locus": {
+              "firstLine": 93,
+              "lastLine": 95,
+              "firstRef": "John 3:17",
+              "lastRef": "John 3:19",
+              "rowCount": 3
+            },
+            "metrics": {
+              "shared": [
+                "αυτου",
+                "εστιν",
+                "η",
+                "θεοσ",
+                "και",
+                "ο",
+                "ονομα",
+                "το",
+                "υιον"
+              ],
+              "sharedCount": 9,
+              "jaccard": 0.15254237288135594,
+              "containment": 0.45,
+              "rarity": 0.2926543036967824,
+              "order": 0.18181818181818182,
+              "orderedTokens": 4,
+              "queryTokens": 22,
+              "targetTokens": 71
+            }
+          }
+        ],
+        "truncated": true
+      },
+      {
+        "file": {
+          "id": "philo:text/tlg013-De_confusione_linguarum.txt",
+          "workId": "work:Philo%20De%20confusione%20linguarum",
+          "seat": "philo",
+          "file": "text/tlg013-De_confusione_linguarum.txt",
+          "language": "grc",
+          "addressScheme": "raw",
+          "sha256": "f20ecad2a3149ebbe159cecf7aab50097899f5350c473f63024cca302006d758",
+          "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/philo/text/tlg013-De_confusione_linguarum.txt",
+          "edition": "Cohn–Wendland, Philonis Alexandrini Opera (Berlin, 1896–1915), via First1KGreek tlg0018",
+          "license": "CC BY-SA 4.0 (First1KGreek); underlying edition public domain"
+        },
+        "mode": "scan",
+        "address": null,
+        "status": "ok",
+        "backgroundRows": 198,
+        "windows": 196,
+        "eligible": 196,
+        "skipped": 0,
+        "results": [
+          {
+            "locus": {
+              "firstLine": 168,
+              "lastLine": 170,
+              "firstRef": "De_confusione_linguarum 168",
+              "lastRef": "De_confusione_linguarum 170",
+              "rowCount": 3
+            },
+            "metrics": {
+              "shared": [
+                "αυτου",
+                "εν",
+                "εστιν",
+                "η",
+                "ημων",
+                "θεοσ",
+                "ιδου",
+                "και",
+                "ο",
+                "το"
+              ],
+              "sharedCount": 10,
+              "jaccard": 0.0847457627118644,
+              "containment": 0.5,
+              "rarity": 0.3162968911912606,
+              "order": 0.22727272727272727,
+              "orderedTokens": 5,
+              "queryTokens": 22,
+              "targetTokens": 151
+            }
+          },
+          {
+            "locus": {
+              "firstLine": 169,
+              "lastLine": 171,
+              "firstRef": "De_confusione_linguarum 169",
+              "lastRef": "De_confusione_linguarum 171",
+              "rowCount": 3
+            },
+            "metrics": {
+              "shared": [
+                "εν",
+                "εστιν",
+                "η",
+                "ημων",
+                "θεοσ",
+                "ιδου",
+                "και",
+                "ο",
+                "το"
+              ],
+              "sharedCount": 9,
+              "jaccard": 0.075,
+              "containment": 0.45,
+              "rarity": 0.2761788039032979,
+              "order": 0.2727272727272727,
+              "orderedTokens": 6,
+              "queryTokens": 22,
+              "targetTokens": 151
+            }
+          },
+          {
+            "locus": {
+              "firstLine": 61,
+              "lastLine": 63,
+              "firstRef": "De_confusione_linguarum 61",
+              "lastRef": "De_confusione_linguarum 63",
+              "rowCount": 3
+            },
+            "metrics": {
+              "shared": [
+                "εν",
+                "θεοσ",
+                "ιδου",
+                "και",
+                "ο",
+                "ονομα",
+                "το",
+                "υιον"
+              ],
+              "sharedCount": 8,
+              "jaccard": 0.07476635514018691,
+              "containment": 0.4,
+              "rarity": 0.2751398260341335,
+              "order": 0.2727272727272727,
+              "orderedTokens": 6,
+              "queryTokens": 22,
+              "targetTokens": 110
+            }
+          },
+          {
+            "locus": {
+              "firstLine": 65,
+              "lastLine": 67,
+              "firstRef": "De_confusione_linguarum 65",
+              "lastRef": "De_confusione_linguarum 67",
+              "rowCount": 3
+            },
+            "metrics": {
+              "shared": [
+                "αυτου",
+                "εν",
+                "εστιν",
+                "η",
+                "θεοσ",
+                "και",
+                "ο",
+                "το"
+              ],
+              "sharedCount": 8,
+              "jaccard": 0.07407407407407407,
+              "containment": 0.4,
+              "rarity": 0.21533606277649558,
+              "order": 0.22727272727272727,
+              "orderedTokens": 5,
+              "queryTokens": 22,
+              "targetTokens": 125
+            }
+          },
+          {
+            "locus": {
+              "firstLine": 95,
+              "lastLine": 97,
+              "firstRef": "De_confusione_linguarum 95",
+              "lastRef": "De_confusione_linguarum 97",
+              "rowCount": 3
+            },
+            "metrics": {
+              "shared": [
+                "αυτου",
+                "εν",
+                "η",
+                "θεοσ",
+                "και",
+                "μεθ",
+                "ο",
+                "το"
+              ],
+              "sharedCount": 8,
+              "jaccard": 0.07407407407407407,
+              "containment": 0.4,
+              "rarity": 0.23015198951666718,
+              "order": 0.2727272727272727,
+              "orderedTokens": 6,
+              "queryTokens": 22,
+              "targetTokens": 127
+            }
+          }
+        ],
+        "truncated": true
+      },
+      {
+        "file": {
+          "id": "hebrew-wlc:text/Isa.txt",
+          "workId": "work:Hebrew%20Isaiah",
+          "seat": "hebrew-wlc",
+          "file": "text/Isa.txt",
+          "language": "hbo",
+          "addressScheme": "chapter-verse",
+          "sha256": "f7b75ba189b21bba0df575a1a1c970a1edf22634712315b427760fb724885798",
+          "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/hebrew-wlc/text/Isa.txt",
+          "edition": "Westminster Leningrad Codex (OSHB morphhb)",
+          "license": "CC BY 4.0 (OSHB); text public domain"
+        },
+        "mode": "scan",
+        "address": null,
+        "status": "incomparable-language",
+        "reason": "Surface-token lenses require the same catalog language; no cross-language score computed."
+      }
+    ],
+    "metadata": {},
+    "standing": "Computed candidate comparisons only. No graph assertions, chronology, significance or calibrated dependence probability. Per-file rarity is not a common cross-corpus scale. Overlapping windows are not independent tests.",
+    "exportPolicy": "Source text omitted; source hashes, addresses, line numbers, metrics and shared normalized tokens retained. Underlying edition terms remain applicable."
+  },
+  "validation": {
+    "syntheticOrder": {
+      "shared": [
+        "a",
+        "b",
+        "c"
+      ],
+      "sharedCount": 3,
+      "jaccard": 1,
+      "containment": 1,
+      "rarity": 1,
+      "order": 0.3333333333333333,
+      "orderedTokens": 1,
+      "queryTokens": 3,
+      "targetTokens": 3
+    },
+    "scope": "Source data fetched through GitHub connector, not network SHA-256 browser test."
+  }
+}
