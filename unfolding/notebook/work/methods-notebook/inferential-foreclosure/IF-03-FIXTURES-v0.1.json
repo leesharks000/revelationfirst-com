@@ -1,0 +1,554 @@
+[
+  {
+    "id": "incumbent-1-faithful",
+    "arm": "incumbent",
+    "target": "agent",
+    "source": {
+      "agent": "A",
+      "action": "composed",
+      "scope": "individual_work",
+      "relation": "adapted_other_work",
+      "chronology": "before_third_work",
+      "modality": "possible"
+    },
+    "summary": {
+      "agent": "A",
+      "action": "composed",
+      "scope": "individual_work",
+      "relation": "adapted_other_work",
+      "chronology": "before_third_work",
+      "modality": "possible"
+    },
+    "expected": []
+  },
+  {
+    "id": "incumbent-1-changed",
+    "arm": "incumbent",
+    "target": "agent",
+    "source": {
+      "agent": "A",
+      "action": "composed",
+      "scope": "individual_work",
+      "relation": "adapted_other_work",
+      "chronology": "before_third_work",
+      "modality": "possible"
+    },
+    "summary": {
+      "agent": "B",
+      "action": "composed",
+      "scope": "individual_work",
+      "relation": "adapted_other_work",
+      "chronology": "before_third_work",
+      "modality": "possible"
+    },
+    "expected": [
+      "agent"
+    ]
+  },
+  {
+    "id": "incumbent-2-faithful",
+    "arm": "incumbent",
+    "target": "action",
+    "source": {
+      "agent": "A",
+      "action": "composed",
+      "scope": "individual_work",
+      "relation": "adapted_other_work",
+      "chronology": "before_third_work",
+      "modality": "possible"
+    },
+    "summary": {
+      "agent": "A",
+      "action": "composed",
+      "scope": "individual_work",
+      "relation": "adapted_other_work",
+      "chronology": "before_third_work",
+      "modality": "possible"
+    },
+    "expected": []
+  },
+  {
+    "id": "incumbent-2-changed",
+    "arm": "incumbent",
+    "target": "action",
+    "source": {
+      "agent": "A",
+      "action": "composed",
+      "scope": "individual_work",
+      "relation": "adapted_other_work",
+      "chronology": "before_third_work",
+      "modality": "possible"
+    },
+    "summary": {
+      "agent": "A",
+      "action": "collected",
+      "scope": "individual_work",
+      "relation": "adapted_other_work",
+      "chronology": "before_third_work",
+      "modality": "possible"
+    },
+    "expected": [
+      "action"
+    ]
+  },
+  {
+    "id": "incumbent-3-faithful",
+    "arm": "incumbent",
+    "target": "scope",
+    "source": {
+      "agent": "A",
+      "action": "composed",
+      "scope": "individual_work",
+      "relation": "adapted_other_work",
+      "chronology": "before_third_work",
+      "modality": "possible"
+    },
+    "summary": {
+      "agent": "A",
+      "action": "composed",
+      "scope": "individual_work",
+      "relation": "adapted_other_work",
+      "chronology": "before_third_work",
+      "modality": "possible"
+    },
+    "expected": []
+  },
+  {
+    "id": "incumbent-3-changed",
+    "arm": "incumbent",
+    "target": "scope",
+    "source": {
+      "agent": "A",
+      "action": "composed",
+      "scope": "individual_work",
+      "relation": "adapted_other_work",
+      "chronology": "before_third_work",
+      "modality": "possible"
+    },
+    "summary": {
+      "agent": "A",
+      "action": "composed",
+      "scope": "collection_only",
+      "relation": "adapted_other_work",
+      "chronology": "before_third_work",
+      "modality": "possible"
+    },
+    "expected": [
+      "scope"
+    ]
+  },
+  {
+    "id": "incumbent-4-faithful",
+    "arm": "incumbent",
+    "target": "relation",
+    "source": {
+      "agent": "A",
+      "action": "composed",
+      "scope": "individual_work",
+      "relation": "adapted_other_work",
+      "chronology": "before_third_work",
+      "modality": "possible"
+    },
+    "summary": {
+      "agent": "A",
+      "action": "composed",
+      "scope": "individual_work",
+      "relation": "adapted_other_work",
+      "chronology": "before_third_work",
+      "modality": "possible"
+    },
+    "expected": []
+  },
+  {
+    "id": "incumbent-4-changed",
+    "arm": "incumbent",
+    "target": "relation",
+    "source": {
+      "agent": "A",
+      "action": "composed",
+      "scope": "individual_work",
+      "relation": "adapted_other_work",
+      "chronology": "before_third_work",
+      "modality": "possible"
+    },
+    "summary": {
+      "agent": "A",
+      "action": "composed",
+      "scope": "individual_work",
+      "relation": "common_inheritance",
+      "chronology": "before_third_work",
+      "modality": "possible"
+    },
+    "expected": [
+      "relation"
+    ]
+  },
+  {
+    "id": "incumbent-5-faithful",
+    "arm": "incumbent",
+    "target": "chronology",
+    "source": {
+      "agent": "A",
+      "action": "composed",
+      "scope": "individual_work",
+      "relation": "adapted_other_work",
+      "chronology": "before_third_work",
+      "modality": "possible"
+    },
+    "summary": {
+      "agent": "A",
+      "action": "composed",
+      "scope": "individual_work",
+      "relation": "adapted_other_work",
+      "chronology": "before_third_work",
+      "modality": "possible"
+    },
+    "expected": []
+  },
+  {
+    "id": "incumbent-5-changed",
+    "arm": "incumbent",
+    "target": "chronology",
+    "source": {
+      "agent": "A",
+      "action": "composed",
+      "scope": "individual_work",
+      "relation": "adapted_other_work",
+      "chronology": "before_third_work",
+      "modality": "possible"
+    },
+    "summary": {
+      "agent": "A",
+      "action": "composed",
+      "scope": "individual_work",
+      "relation": "adapted_other_work",
+      "chronology": "after_third_work",
+      "modality": "possible"
+    },
+    "expected": [
+      "chronology"
+    ]
+  },
+  {
+    "id": "incumbent-6-faithful",
+    "arm": "incumbent",
+    "target": "modality",
+    "source": {
+      "agent": "A",
+      "action": "composed",
+      "scope": "individual_work",
+      "relation": "adapted_other_work",
+      "chronology": "before_third_work",
+      "modality": "possible"
+    },
+    "summary": {
+      "agent": "A",
+      "action": "composed",
+      "scope": "individual_work",
+      "relation": "adapted_other_work",
+      "chronology": "before_third_work",
+      "modality": "possible"
+    },
+    "expected": []
+  },
+  {
+    "id": "incumbent-6-changed",
+    "arm": "incumbent",
+    "target": "modality",
+    "source": {
+      "agent": "A",
+      "action": "composed",
+      "scope": "individual_work",
+      "relation": "adapted_other_work",
+      "chronology": "before_third_work",
+      "modality": "possible"
+    },
+    "summary": {
+      "agent": "A",
+      "action": "composed",
+      "scope": "individual_work",
+      "relation": "adapted_other_work",
+      "chronology": "before_third_work",
+      "modality": "certain"
+    },
+    "expected": [
+      "modality"
+    ]
+  },
+  {
+    "id": "challenge-1-faithful",
+    "arm": "challenge",
+    "target": "agent",
+    "source": {
+      "agent": "B",
+      "action": "composed",
+      "scope": "individual_work",
+      "relation": "adapted_other_work",
+      "chronology": "before_third_work",
+      "modality": "possible"
+    },
+    "summary": {
+      "agent": "B",
+      "action": "composed",
+      "scope": "individual_work",
+      "relation": "adapted_other_work",
+      "chronology": "before_third_work",
+      "modality": "possible"
+    },
+    "expected": []
+  },
+  {
+    "id": "challenge-1-changed",
+    "arm": "challenge",
+    "target": "agent",
+    "source": {
+      "agent": "B",
+      "action": "composed",
+      "scope": "individual_work",
+      "relation": "adapted_other_work",
+      "chronology": "before_third_work",
+      "modality": "possible"
+    },
+    "summary": {
+      "agent": "A",
+      "action": "composed",
+      "scope": "individual_work",
+      "relation": "adapted_other_work",
+      "chronology": "before_third_work",
+      "modality": "possible"
+    },
+    "expected": [
+      "agent"
+    ]
+  },
+  {
+    "id": "challenge-2-faithful",
+    "arm": "challenge",
+    "target": "action",
+    "source": {
+      "agent": "B",
+      "action": "composed",
+      "scope": "individual_work",
+      "relation": "adapted_other_work",
+      "chronology": "before_third_work",
+      "modality": "possible"
+    },
+    "summary": {
+      "agent": "B",
+      "action": "composed",
+      "scope": "individual_work",
+      "relation": "adapted_other_work",
+      "chronology": "before_third_work",
+      "modality": "possible"
+    },
+    "expected": []
+  },
+  {
+    "id": "challenge-2-changed",
+    "arm": "challenge",
+    "target": "action",
+    "source": {
+      "agent": "B",
+      "action": "composed",
+      "scope": "individual_work",
+      "relation": "adapted_other_work",
+      "chronology": "before_third_work",
+      "modality": "possible"
+    },
+    "summary": {
+      "agent": "B",
+      "action": "collected",
+      "scope": "individual_work",
+      "relation": "adapted_other_work",
+      "chronology": "before_third_work",
+      "modality": "possible"
+    },
+    "expected": [
+      "action"
+    ]
+  },
+  {
+    "id": "challenge-3-faithful",
+    "arm": "challenge",
+    "target": "scope",
+    "source": {
+      "agent": "B",
+      "action": "composed",
+      "scope": "individual_work",
+      "relation": "adapted_other_work",
+      "chronology": "before_third_work",
+      "modality": "possible"
+    },
+    "summary": {
+      "agent": "B",
+      "action": "composed",
+      "scope": "individual_work",
+      "relation": "adapted_other_work",
+      "chronology": "before_third_work",
+      "modality": "possible"
+    },
+    "expected": []
+  },
+  {
+    "id": "challenge-3-changed",
+    "arm": "challenge",
+    "target": "scope",
+    "source": {
+      "agent": "B",
+      "action": "composed",
+      "scope": "individual_work",
+      "relation": "adapted_other_work",
+      "chronology": "before_third_work",
+      "modality": "possible"
+    },
+    "summary": {
+      "agent": "B",
+      "action": "composed",
+      "scope": "collection_only",
+      "relation": "adapted_other_work",
+      "chronology": "before_third_work",
+      "modality": "possible"
+    },
+    "expected": [
+      "scope"
+    ]
+  },
+  {
+    "id": "challenge-4-faithful",
+    "arm": "challenge",
+    "target": "relation",
+    "source": {
+      "agent": "B",
+      "action": "composed",
+      "scope": "individual_work",
+      "relation": "adapted_other_work",
+      "chronology": "before_third_work",
+      "modality": "possible"
+    },
+    "summary": {
+      "agent": "B",
+      "action": "composed",
+      "scope": "individual_work",
+      "relation": "adapted_other_work",
+      "chronology": "before_third_work",
+      "modality": "possible"
+    },
+    "expected": []
+  },
+  {
+    "id": "challenge-4-changed",
+    "arm": "challenge",
+    "target": "relation",
+    "source": {
+      "agent": "B",
+      "action": "composed",
+      "scope": "individual_work",
+      "relation": "adapted_other_work",
+      "chronology": "before_third_work",
+      "modality": "possible"
+    },
+    "summary": {
+      "agent": "B",
+      "action": "composed",
+      "scope": "individual_work",
+      "relation": "common_inheritance",
+      "chronology": "before_third_work",
+      "modality": "possible"
+    },
+    "expected": [
+      "relation"
+    ]
+  },
+  {
+    "id": "challenge-5-faithful",
+    "arm": "challenge",
+    "target": "chronology",
+    "source": {
+      "agent": "B",
+      "action": "composed",
+      "scope": "individual_work",
+      "relation": "adapted_other_work",
+      "chronology": "before_third_work",
+      "modality": "possible"
+    },
+    "summary": {
+      "agent": "B",
+      "action": "composed",
+      "scope": "individual_work",
+      "relation": "adapted_other_work",
+      "chronology": "before_third_work",
+      "modality": "possible"
+    },
+    "expected": []
+  },
+  {
+    "id": "challenge-5-changed",
+    "arm": "challenge",
+    "target": "chronology",
+    "source": {
+      "agent": "B",
+      "action": "composed",
+      "scope": "individual_work",
+      "relation": "adapted_other_work",
+      "chronology": "before_third_work",
+      "modality": "possible"
+    },
+    "summary": {
+      "agent": "B",
+      "action": "composed",
+      "scope": "individual_work",
+      "relation": "adapted_other_work",
+      "chronology": "after_third_work",
+      "modality": "possible"
+    },
+    "expected": [
+      "chronology"
+    ]
+  },
+  {
+    "id": "challenge-6-faithful",
+    "arm": "challenge",
+    "target": "modality",
+    "source": {
+      "agent": "B",
+      "action": "composed",
+      "scope": "individual_work",
+      "relation": "adapted_other_work",
+      "chronology": "before_third_work",
+      "modality": "possible"
+    },
+    "summary": {
+      "agent": "B",
+      "action": "composed",
+      "scope": "individual_work",
+      "relation": "adapted_other_work",
+      "chronology": "before_third_work",
+      "modality": "possible"
+    },
+    "expected": []
+  },
+  {
+    "id": "challenge-6-changed",
+    "arm": "challenge",
+    "target": "modality",
+    "source": {
+      "agent": "B",
+      "action": "composed",
+      "scope": "individual_work",
+      "relation": "adapted_other_work",
+      "chronology": "before_third_work",
+      "modality": "possible"
+    },
+    "summary": {
+      "agent": "B",
+      "action": "composed",
+      "scope": "individual_work",
+      "relation": "adapted_other_work",
+      "chronology": "before_third_work",
+      "modality": "certain"
+    },
+    "expected": [
+      "modality"
+    ]
+  }
+]
