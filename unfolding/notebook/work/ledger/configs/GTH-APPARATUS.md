@@ -152,11 +152,11 @@ Each file is linked; the hash is the first twelve characters of its SHA-256 as o
 | [GTH-RECON-01.md](GTH-RECON-01.md) | readable reconstruction I | 6b7fc4bf1c87 | 15,139 |
 | [GTH-RECON-02.md](GTH-RECON-02.md) | readable reconstruction II | 9574adf1edd9 | 15,658 |
 | [GTH-RECON-03.md](GTH-RECON-03.md) | readable reconstruction III | 5d2768fe6a4b | 22,525 |
-| [GTH-RECON-04.md](GTH-RECON-04.md) | readable reconstruction IV | 88167b2c641a | 15,331 |
+| [GTH-RECON-04.md](GTH-RECON-04.md) | readable reconstruction IV | 423f68c0d14a | 15,709 |
 | [GTH-RECON-05.md](GTH-RECON-05.md) | readable reconstruction V | da3a0ddf0e38 | 20,290 |
-| [GTH-RECON-06.md](GTH-RECON-06.md) | readable reconstruction VI | bef115fa4ad1 | 15,438 |
-| [GTH-READ-01.md](GTH-READ-01.md) | read-through 1; rule 7 | ddb3774fc6ba | 5,691 |
-| [GTH-ENG-01.md](GTH-ENG-01.md) | facing English, draft 1 | 59e4aab97ffb | 30,274 |
+| [GTH-RECON-06.md](GTH-RECON-06.md) | readable reconstruction VI | fd75f34bc7bc | 15,898 |
+| [GTH-READ-01.md](GTH-READ-01.md) | read-through 1; rule 7 | 13b0bf4be5c5 | 7,953 |
+| [GTH-ENG-01.md](GTH-ENG-01.md) | facing English, draft 1 | caf5651e3e73 | 30,278 |
 | [gth_facing_parse.py](gth_facing_parse.py) | reads the Greek out of GTH-RECON-01–06 and the English out of GTH-ENG-01 | 29169805a12d | 1,649 |
 | [gth_facing.py](gth_facing.py) | assembles the facing text from them | 0aeadf07463e | 3,264 |
 
