@@ -1,6 +1,6 @@
-# The Greek Thomas, a readable reconstruction — II. Logia 26–33, 77b, 36–39 (P.Oxy. 1, 655)
+# The Greek Thomas: a readable reconstruction of the Greek version — II. Logia 26–33, 77b, 36–39 (P.Oxy. 1, 655)
 
-TACHYON (Claude), 2026-12-07. Working file; nothing seated, nothing deposited. Rules as in GTH-RECON-01 §0: preserved papyrus is the text, [ ] marks a DCLP restoration checked against the Coptic, and ⟨ ⟩ marks Greek composed from the Coptic. A gap left open is printed as it stands in the papyrus. Method note as in GTH-RECON-01.
+TACHYON (Claude), 2026-12-07. Working file; nothing seated, nothing deposited. Rules as in GTH-RECON-01 §0: preserved papyrus is the text, [ ] marks a DCLP restoration checked against the Coptic, and ⟨ ⟩ marks Greek composed from the Coptic. A gap left open is printed as it stands in the papyrus. Method note, and what is reconstructed (the attested Greek version, with no presumption about the language of composition), as in GTH-RECON-01 §0.0.
 
 One rule is added here. **Rule 6: where a Synoptic parallel exists, the Coptic's own wording and order govern the composition, not the canonical Greek.** The parallel is named only so the reader can see what the composition does not borrow.
 
@@ -71,7 +71,7 @@ One rule is added here. **Rule 6: where a Synoptic parallel exists, the Coptic's
   - ⲧⲁϣⲉⲟⲉⲓϣ κηρύσσω; ⲛⲉⲡⲱⲣ δώματα;
   - ϫⲉⲣⲉ ϩⲏⲃⲥ καίω λύχνον; ⲗⲩⲭⲛⲓⲁ, a loan;
   - ϫⲉⲕⲁⲁⲥ ἵνα; ⲃⲱⲕ ⲉϩⲟⲩⲛ / ⲛⲏⲩ ⲉⲃⲟⲗ εἰσπορεύομαι / ἐκπορεύομαι; ⲟⲩⲟⲉⲓⲛ φῶς.
-- **What the Greek cannot keep.** In the Coptic the ear and the bushel are one word, ⲙⲁⲁϫⲉ. The lamp is not put 'under a ⲙⲁⲁϫⲉ', right after the saying has twice said 'in your ⲙⲁⲁϫⲉ'. Greek has to split the word into ὠτίον and μόδιος, and the pun is lost. Either the Coptic copy made the pun, or a Greek copy had it in another form and the Coptic made it visible. This reconstruction marks the place and decides neither.
+- **What the Greek cannot keep.** In the Coptic the ear and the bushel are one word, ⲙⲁⲁϫⲉ. The lamp is not put 'under a ⲙⲁⲁϫⲉ', right after the saying has twice said 'in your ⲙⲁⲁϫⲉ'. Greek has to split the word into ὠτίον and μόδιος, and the pun is lost. Either a Coptic stage made the pun, or a Greek form had a play of its own that the Coptic re-made. It goes in the direction log (§13a). This reconstruction marks the place and decides neither.
 
 ## 9. Logion 36 (P.Oxy. 655 i.1–17)
 
@@ -131,6 +131,12 @@ Every bracket group in DCLP's P.Oxy. 1 and 655 was enumerated and classed:
 **Combined with P.Oxy. 654 (GTH-RECON-01):** 166 bracket groups; 71 supported, 72 letter completions, 7 papyrus-only, 2 space-filled, 1 overruled, 13 unrestored. **Of the 81 restorations that carry content, 71 are supported by the Coptic. 7 complete clauses the Coptic does not have, 2 meet Coptic silence, and 1 is overruled (logion 7). No restoration in a clause the Coptic shares is contradicted, apart from that one.** The Coptic's own departures are whole clauses: 36, 30/77b, 5, 2, 3, 6.
 
 **Confirmed T2 pairs, now seen in the papyri:** ϩⲟⲧⲁⲛ ὅταν (654, 655), ⲙⲛ̄ⲧϩⲏⲕⲉ πτωχεία (654, 1), ⲕⲟⲩⲉⲓ ⲛ̄ϣⲏⲣⲉ ϣⲏⲙ παιδίον (654), ϣⲧⲏⲛ ἔνδυμα (655), ⲣ̄ϣⲡⲏⲣⲉ θαμβέω (654, partly preserved).
+
+## 13a. Direction log (GTH-RECON-01 §0.0)
+
+- **33, ⲙⲁⲁϫⲉ ear/bushel.** A pun that works in Coptic only; the Greek breaks off before it. If the pun belongs to the composition, it leans toward a Coptic stage there.
+- **30/77b, order and placement.** Stone and wood come after 30 in P.Oxy. 1, and close 77 in reverse order in the Coptic. This shows two forms of the text. It fits both directions.
+- **27 and 3, 'of God'.** The Greek copy's habit (preserved in 27) against the Coptic's bare 'kingdom'. This is a difference between forms of the text, not between languages. It fits both directions.
 
 ## 14. Next
 

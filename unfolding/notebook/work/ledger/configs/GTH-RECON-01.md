@@ -1,4 +1,4 @@
-# The Greek Thomas, a readable reconstruction — I. Prologue and logia 1–7 (P.Oxy. 654)
+# The Greek Thomas: a readable reconstruction of the Greek version — I. Prologue and logia 1–7 (P.Oxy. 654)
 
 TACHYON (Claude), 2026-12-07. Working file; nothing seated, nothing deposited. CC BY 4.0 when deposited.
 
@@ -8,6 +8,26 @@ TACHYON (Claude), 2026-12-07. Working file; nothing seated, nothing deposited. C
 
 He also identified the need, within the Revelation First and alexanarch research programme. The rules below develop those notes.
 
+## 0.0 What is reconstructed
+
+**The Greek version of Thomas**, which is known to have existed: three Greek copies survive, P.Oxy. 1, 654 and 655, of about 200–250. Where they survive, the reconstruction is those witnesses. Where they break off, or where no Greek copy survives at all, it is composed from the Coptic copy (NHC II,2, about 350).
+
+The reconstruction makes **no claim about the language in which Thomas was first composed.** A Greek original is likely, but not because of anything in this work. That is a judgement of direction, and #1834's rule applies: relation is not direction. The evidence here establishes relation. The Greek and Coptic copies agree word for word wherever both survive in a shared clause (§9). They also descend from different forms of the text: each has clauses the other lacks, so neither is the other's source. That evidence fits several histories, and the reconstruction presumes none of them. Words like 'retroversion' and 'from the Coptic' in the earlier GTH files (GTH-RESULTS §4; GTH-03) describe the operation, not a history. In this work, 'composed from the Coptic' means only that the Greek of a passage is read off the Coptic copy, the one witness that has the passage.
+
+**The direction question, kept open.** The candidate histories:
+
+- (a) a Greek original, from which the Coptic was translated;
+- (b) a Coptic original, from which the Greek versions were translated;
+- (c) a Syriac or Aramaic original behind both;
+- (d) composition across languages, with the work circulating and growing in more than one at once.
+
+Most of what the copies share fits all four. Shared Greek vocabulary is a case in point: Coptic borrows Greek words as a matter of course, so a Greek translator of a Coptic text would turn its loans back into the same Greek. **The evidence that can carry direction is a feature that works in one language only.** Two are noted so far:
+
+- **Logion 6, truth against heaven.** The papyrus has truth where the Coptic has heaven, and in Coptic the two words differ by one letter, ⲧⲙⲉ against ⲧⲡⲉ. The slip happened within Coptic script. If Coptic copyists slipped, the slip implies nothing about direction. If a Greek translator misread a Coptic ⲧⲡⲉ, a Coptic text stood before P.Oxy. 654. The variant does not decide between the two (GTH-RECON-01 §7).
+- **Logion 33, the ear and the bushel.** The pun on ⲙⲁⲁϫⲉ, 'ear' and 'bushel', works in Coptic only. The Greek breaks off before the bushel (GTH-RECON-02 §8).
+
+Features like these are logged as the composition proceeds. The direction question is read from the whole log when the reconstruction is complete, and not before.
+
 ## 0. Rules
 
 1. **Preserved papyrus letters are the text.** Where P.Oxy. 654 survives, this is the Greek Thomas. Scribal slips are regularized (DCLP's reg/orig pairs: βασιλεύσει, ὑμᾶς, ἐπερωτῆσαι, γνώσεσθε, μισεῖτε, τεθαμμένον, ζήσεται).
@@ -16,7 +36,7 @@ He also identified the need, within the Revelation First and alexanarch research
    - **space-filled**: the Coptic is silent, the line needs letters, the restoration stands, marked;
    - **overruled**: the Coptic positively gives a different word, which replaces the restoration, inside ⟨ ⟩.
 3. **Composed, ⟨ ⟩.** Where neither papyrus nor restoration covers the Coptic, the Greek is composed from the Coptic. Content words come from the GTH-03 roots. Particles, prepositions and syntax are set by Greek grammar, never by alignment (GTH-03-STEP1 §4).
-4. **Divergences are recorded, not harmonized.** Where papyrus and Coptic differ in content, the papyrus text stands in the Greek and the Coptic reading goes in the apparatus. P.Oxy. 654 is a Greek copy of Thomas; NHC II,2 is a later Coptic one. Neither is the other's source.
+4. **Divergences are recorded, not harmonized.** Where papyrus and Coptic differ in content, the papyrus text stands in the Greek and the Coptic reading goes in the apparatus. P.Oxy. 654 is a Greek copy of Thomas; NHC II,2 is a Coptic copy, about a century and a half later. Neither is the other's source (§0.0).
 5. **Limit of the check.** The papyrus logia cannot serve as a blind test of composition: the composer has read P.Oxy. 654 and its restorations. What the papyrus does test is the Coptic itself: how often it confirms the Greek that survives, and where it departs. That measure (§9) carries over to the logia with no papyrus.
 
 ## 1. Prologue
@@ -114,6 +134,10 @@ Every bracket group in DCLP's P.Oxy. 654 (ll.1–42) was enumerated and classed:
 | Content divergences, papyrus against Coptic | 10 (Prol. Didymos; 2 troubled/marvel and All/rest; 3 earth/sea and find/be known; 4 the last first; 5 buried/raised; 6 want/how, truth/heaven, covered/uncovered) |
 
 **What carries over.** Across eight units the Coptic confirms the papyrus's Greek in vocabulary nearly everywhere a word survives in both. The differences are in clauses: the Coptic adds clauses, drops them and swaps one image for another. It almost never puts a different word in the same slot. For the 93 logia with no Greek witness this sets the limit of the claim. Composition from the Coptic can recover the Greek words with confidence. It recovers the Greek text, clause by clause, only as the Coptic copy has it.
+
+## 9a. Direction log (§0.0)
+
+- **6, ⲧⲙⲉ/ⲧⲡⲉ.** A one-letter variant in Coptic script; fits both directions.
 
 ## 10. Next
 
