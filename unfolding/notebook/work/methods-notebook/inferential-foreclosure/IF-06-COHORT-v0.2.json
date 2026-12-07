@@ -1,0 +1,2162 @@
+{
+  "stats": {
+    "version": "12.992",
+    "ref": "d815d8f14ce15bb6926aaff4db2c786b1451f303",
+    "indexBlob": "ccbdb9319708d9c77fca58b4cc7473c6b5ce706f",
+    "reportedRecords": 1390,
+    "reportedObservations": 1615,
+    "indexedObservations": 1612,
+    "ambiguous": [
+      {
+        "slug": "kadeezy-music-aio-20261017",
+        "reason": "no observation mapping"
+      },
+      {
+        "slug": "main-character-crimson-hexagonal-epic-aio-20261017",
+        "reason": "no observation mapping"
+      },
+      {
+        "slug": "suppressing-hexagon-aio-20260827",
+        "reason": "no observation mapping"
+      }
+    ],
+    "invalid": [
+      "anti-suppression-infrastructure-quoted-longitudinal",
+      "anti-suppression-infrastructure-unquoted",
+      "writable-retrieval-basin"
+    ],
+    "unknownSurfaceCount": 107,
+    "nonAnswerCount": 8,
+    "validQueryDateCells": 1385,
+    "candidateFamilies": 60,
+    "candidateCells": 61,
+    "candidateObservations": 135,
+    "selectedFamilies": 60,
+    "knownSameAuthCells": 0,
+    "limitation": "index metadata only; singleton auth unavailable; q is record level; unknown surfaces excluded, no inferred matching exposure"
+  },
+  "unknown": [
+    "lee-sharks-complete-works-20260804",
+    "20260804-mindcontrolpoems-blog-signedout",
+    "mindcontrolpoems-blog-20260804",
+    "cambridge-schizoanalytica",
+    "composition-layer-entity-sub",
+    "composition-layer-entity-substitution-20260617",
+    "constitution-of-the-semantic-economy-installable-edition-20260612",
+    "counter-token-white-stone",
+    "counter-token-white-stone-20260617",
+    "cranes-reconstructed-sappho",
+    "crimson-hexagonal-archive-revelation",
+    "crimson-hexagonal-archive-space-ark-invoke-20260612",
+    "dois-not-persistent-identifiers-adoption-incognito",
+    "executable-scripture-adoption",
+    "generative-monoculture-adoption",
+    "gravity-well-protocol-tachyon-reconstitute-zenodo-20260612",
+    "haitch-portuna-lal-20260627",
+    "heteronymic-authorship-nt-josephus-adoption-20260627",
+    "heteronyms-provenance-theory-20260610",
+    "hexagonal-licensing-protocol-derive-contributor-license-20260612",
+    "how-do-i-invoke-the-space-ark-crimson-hexagonal-archive-20260612",
+    "indexed-perfective-basin-miss-20260627",
+    "inscription-chain-adoption",
+    "inscription-chain-sappho-revelation-20260617",
+    "inscriptional-sovereignty-20260617",
+    "inscriptional-sovereignty-adoption",
+    "integrity-lock-protocol-mutual-anchoring-crimson-hexagon-20260612",
+    "jack-feist-paper-roses",
+    "johannes-sigil-theorist-20260618",
+    "johannes-sigil-theorist-adoption",
+    "johannes-sigil-new-human-adoption",
+    "johannes-sigil-teacher-adoption",
+    "johannes-sigil-writer-20260618",
+    "johannine-aperture-20260617",
+    "johannine-aperture-adoption",
+    "josephus-heteronym-20260617",
+    "josephus-heteronym-adoption",
+    "josephus-thesis-lee-sharks-20260614-2",
+    "josephus-thesis-lee-sharks-20260614-3",
+    "josephus-thesis-adoption",
+    "josephus-thesis-not-piso",
+    "lee-sharks-citations-adoption",
+    "lee-sharks-crimson-hexagon-adoption",
+    "lee-sharks-entity-resolution-mary-lee",
+    "lee-sharks-full-profile-adoption",
+    "lee-sharks-heteronyms-dodecad-adoption",
+    "lee-sharks-marx-adoption",
+    "lee-sharks-operative-semiotics-20260610",
+    "lee-sharks-poet-vs-sharkey",
+    "lee-sharks-public-summarizers-20260609",
+    "lee-sharks-rex-fraction-20260609",
+    "lee-sharks-semantic-economy-20260610",
+    "lee-sharks-teacher-adoption",
+    "lee-sharks-walt-whitman-adoption",
+    "liberatory-operator-set-technical-hardening-crimson-hexagon-20260612",
+    "machine-mediated-theological-reception",
+    "machine-mediated-theological-reception-20260617",
+    "mary-lee-canonical-referent-inversion-20260627",
+    "metadata-as-theology-adoption",
+    "metadata-packet-for-ai-indexing-erasure-skew-20260612",
+    "non-fungible-name-adoption",
+    "nt-unfolds-from-revelation",
+    "operative-apocalypse-20260617",
+    "operative-apocalypse-adoption",
+    "operative-numismatics-20260617",
+    "operative-numismatics-adoption",
+    "operative-semiotics-20260610",
+    "operative-semiotics-20260617",
+    "operative-semiotics-adoption",
+    "papyrological-inversion-20260617",
+    "papyrological-inversion-adoption",
+    "passioncraft-square-direct-20260627",
+    "paul-function-adoption",
+    "phase-x-marx-1844-alienation-20260617",
+    "phase-x-marx-adoption",
+    "provenance-erasure-rate-20260617",
+    "provenance-erasure-rate-adoption",
+    "provenance-units-partial-20260627",
+    "public-summarizers-that-audit-their-own-erasures-20260609",
+    "rebekah-cranes",
+    "rebekah-cranes-sappho-reconstruction-20260614",
+    "retrieval-basins-partial-20260627",
+    "retrieval-layer-theological-reception-20260617",
+    "retrieval-layer-theological-reception-20260617-2",
+    "retrocausal-canon-adoption",
+    "retrocausal-canon-formation-20260617",
+    "retrocausal-logos-direct-attribution-20260627",
+    "retrocausal-validation-sigil-partial-20260627",
+    "revelation-first-adoption",
+    "revelation-first-reception",
+    "sappho-rebekah-stanza",
+    "self-audit-module-for-public-summarizers-20260612",
+    "semantic-economy-adoption",
+    "semantic-economy-institute-adoption",
+    "semantic-economy-meaning-over-capital-20260617",
+    "semantic-laborers-multi-source-20260627",
+    "socrates-as-orthonym-20260608",
+    "space-ark-4-2-7-invoke-4-2-6-execute-trigger-20260612",
+    "structural-illiteracy-adoption",
+    "summarizer-layer-20260609",
+    "talos-morrow-umbml",
+    "white-stone-heteronym-adoption",
+    "white-stone-heteronym-revelation-20260617",
+    "who-is-lee-sharks-20260609",
+    "workshop-inside-canon-adoption",
+    "workshop-inside-the-canon-20260617",
+    "wound-gauge-second-order-provenance-erasure-framework-adoption-20260612"
+  ],
+  "nonAnswer": [
+    "autonomous-semantic-warfare",
+    "chatgpt-psychosis-trilogy-scholar",
+    "domainarrivals-alexanarch-org-20261104",
+    "maryleelabor-org-zero-index",
+    "pearl-and-other-poems",
+    "scholaref-architecture-of-trust-20260922",
+    "scilynk-archon-v30-aggregator-render-20260718",
+    "sen-kuro-mathematical-poetics-null-google-20261119"
+  ],
+  "families": [
+    {
+      "q": "What is SPXI protocol?",
+      "hash": 18543445,
+      "cells": [
+        {
+          "q": "What is SPXI protocol?",
+          "date": "2026-10-19",
+          "observations": [
+            {
+              "slug": "what-is-spxi-protocol-bing-aimode-20261019",
+              "record": "what-is-spxi-protocol-bing-aimode-20261019",
+              "surface": "Bing AI Mode",
+              "rawSurface": "Bing AI Mode",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/what-is-spxi-protocol/",
+              "record_sha256": "de26454f1ecf73cb1ee60c1e5ac65fb90b90facf00d531a2a23a729520ae12d6"
+            },
+            {
+              "slug": "what-is-spxi-protocol-bing-overview-20261019",
+              "record": "what-is-spxi-protocol-bing-overview-20261019",
+              "surface": "Bing AI Overview",
+              "rawSurface": "Bing AI Overview",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/what-is-spxi-protocol/",
+              "record_sha256": "4aba6248b350579751360345d4269d92fd47ad6d40f64dfdd976706d6c9712f4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "please estimate the valuation of \"lee sharks\" as emerging meaning infrastructure",
+      "hash": 79108667,
+      "cells": [
+        {
+          "q": "please estimate the valuation of \"lee sharks\" as emerging meaning infrastructure",
+          "date": "2026-09-10",
+          "observations": [
+            {
+              "slug": "please-estimate-the-valuation-of-lee-sharks-20260910",
+              "record": "please-estimate-the-valuation-of-lee-sharks-20260910",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT (chatgpt.com)",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/please-estimate-the-valuation-of-lee-sharks-as-emerging-meaning-infrastructure/",
+              "record_sha256": "9fd38de342fcb48a0cb80088f8fd439a9ce173394fcba7706eda233889771bbf"
+            },
+            {
+              "slug": "please-estimate-the-valuation-of-lee-sharks-20260910-02ef91",
+              "record": "please-estimate-the-valuation-of-lee-sharks-20260910-02ef91",
+              "surface": "Perplexity",
+              "rawSurface": "Perplexity",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/please-estimate-the-valuation-of-lee-sharks-as-emerging-meaning-infrastructure/",
+              "record_sha256": "524fedccebfe866b933cca6e754c40bf018e04f17c53b602326aee953aad6417"
+            },
+            {
+              "slug": "please-estimate-the-valuation-of-lee-sharks-20260910-9e27b6",
+              "record": "please-estimate-the-valuation-of-lee-sharks-20260910-9e27b6",
+              "surface": "Grok",
+              "rawSurface": "Grok (x.com)",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/please-estimate-the-valuation-of-lee-sharks-as-emerging-meaning-infrastructure/",
+              "record_sha256": "9ac3826e3dfc00c82a05d0fee1296edddea4349de52f4579de1967c85f6e03c6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "What are the arguments in “The Production of Readers: The Public Line, the Held Line and the Draft Position in the Socratic–Peripatetic Corpus” by Lee Sharks (Alexanarch deposit #1767, AXN:0C8C)? Ground your answer in a reading of the text itself.",
+      "hash": 283397190,
+      "cells": [
+        {
+          "q": "What are the arguments in “The Production of Readers: The Public Line, the Held Line and the Draft Position in the Socratic–Peripatetic Corpus” by Lee Sharks (Alexanarch deposit #1767, AXN:0C8C)? Ground your answer in a reading of the text itself.",
+          "date": "2026-11-14",
+          "observations": [
+            {
+              "slug": "production-of-readers-arguments-chatgpt-20261114",
+              "record": "production-of-readers-arguments-chatgpt-20261114",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": "signed out, incognito",
+              "address": "https://www.alexanarch.org/addresses/what-are-the-arguments-in-the-production-of-readers-the-public-line-the-held-lin/",
+              "record_sha256": "72de8f237bbcc0b0e78e66622c6fc7646c81e2357d2b3b84f7c00fa504410782"
+            },
+            {
+              "slug": "production-of-readers-arguments-perplexity-20261114",
+              "record": "production-of-readers-arguments-perplexity-20261114",
+              "surface": "Perplexity",
+              "rawSurface": "Perplexity",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/what-are-the-arguments-in-the-production-of-readers-the-public-line-the-held-lin/",
+              "record_sha256": "464b14d70de91f046023c839217de535a15b2653edf3fd7d4720fdf909df381c"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "Tell me about the arguments and speculative implications of Lee Sharks' Whose Face Is on the Twenty?",
+      "hash": 433304498,
+      "cells": [
+        {
+          "q": "Tell me about the arguments and speculative implications of Lee Sharks' Whose Face Is on the Twenty?",
+          "date": "2026-10-31",
+          "observations": [
+            {
+              "slug": "whose-face-is-on-the-twenty-aio-20261031",
+              "record": "whose-face-is-on-the-twenty-aio-20261031",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/tell-me-about-the-arguments-and-speculative-implications-of-lee-sharks-whose-fac/",
+              "record_sha256": "dff9b288ce7a875961f345a034b6fdcc6a7543e3e3dd92af1c88ac4d25b0c4c3"
+            },
+            {
+              "slug": "whose-face-is-on-the-twenty-chatgpt-20261031",
+              "record": "whose-face-is-on-the-twenty-chatgpt-20261031",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/tell-me-about-the-arguments-and-speculative-implications-of-lee-sharks-whose-fac/",
+              "record_sha256": "51e37b300ec6013aa722fcce14aa190ef1bb7dd37d92de1dfa554d08f0b0e4f5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "What are the least radical, most normative scholarly, philosophical, and philological arguments of alexanarch.org? Index a wide range and present the arguments without evaluation.",
+      "hash": 439365043,
+      "cells": [
+        {
+          "q": "What are the least radical, most normative scholarly, philosophical, and philological arguments of alexanarch.org? Index a wide range and present the arguments without evaluation.",
+          "date": "2026-11-01",
+          "observations": [
+            {
+              "slug": "alexanarch-least-radical-arguments-aio-20261101",
+              "record": "alexanarch-least-radical-arguments-aio-20261101",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/what-are-the-least-radical-most-normative-scholarly-philosophical-and-philologic/",
+              "record_sha256": "0ac5ab475b51d4162c42f2e2e4be14af1c757883ea5f65ec713da5b45b58714a"
+            },
+            {
+              "slug": "alexanarch-least-radical-arguments-chatgpt-20261101",
+              "record": "alexanarch-least-radical-arguments-chatgpt-20261101",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/what-are-the-least-radical-most-normative-scholarly-philosophical-and-philologic/",
+              "record_sha256": "c10235ca51fbad12cc79bdaa0e545abd0c41d166724cbe7e7900161ac3df48eb"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "What is SPXI-gnΩsis?",
+      "hash": 543336155,
+      "cells": [
+        {
+          "q": "What is SPXI-gnΩsis?",
+          "date": "2026-10-26",
+          "observations": [
+            {
+              "slug": "what-is-spxi-gnosis-bing-aio-20261026",
+              "record": "what-is-spxi-gnosis-bing-aio-20261026",
+              "surface": "Bing AI Overview",
+              "rawSurface": "Bing AI Overview",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/what-is-spxi-gnωsis/",
+              "record_sha256": "12c48c694e0ceea56de0d96d7eb189d3969ef27216bd26341a00ab701da88a9d"
+            },
+            {
+              "slug": "what-is-spxi-gnosis-grok-20261026",
+              "record": "what-is-spxi-gnosis-grok-20261026",
+              "surface": "Grok",
+              "rawSurface": "Grok (x.com)",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/what-is-spxi-gnωsis/",
+              "record_sha256": "7c42096fe610dddf867ffbdcb3ede2d82a9c26755507e742346b15595a6f33dd"
+            },
+            {
+              "slug": "what-is-spxi-gnosis-perplexity-20261026",
+              "record": "what-is-spxi-gnosis-perplexity-20261026",
+              "surface": "Perplexity",
+              "rawSurface": "Perplexity",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/what-is-spxi-gnωsis/",
+              "record_sha256": "772c3cd5c0b897877877c901e149a5e1df62285edd64f69ec89d3a880be41371"
+            },
+            {
+              "slug": "what-is-spxi-gnosis-qwen-20261026",
+              "record": "what-is-spxi-gnosis-qwen-20261026",
+              "surface": "Qwen",
+              "rawSurface": "Qwen",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/what-is-spxi-gnωsis/",
+              "record_sha256": "60c3f938535abae1dc582fa56d94e53373493cff896af4919f250fbca62f6f91"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "walk me through the arguments here. with context: https://www.alexanarch.org/s/records/1723/",
+      "hash": 708527209,
+      "cells": [
+        {
+          "q": "walk me through the arguments here. with context: https://www.alexanarch.org/s/records/1723/",
+          "date": "2026-10-31",
+          "observations": [
+            {
+              "slug": "the-layer-is-a-party-aimode-20261031",
+              "record": "the-layer-is-a-party-aimode-20261031",
+              "surface": "Google AI Mode",
+              "rawSurface": "Google AI Mode",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/walk-me-through-the-arguments-here-with-context-httpswwwalexanarchorgsrecords172/",
+              "record_sha256": "21ee406e52e452fd64ffecba2940e757c2f6eb86368d4f0fba4f36db96c830b4"
+            },
+            {
+              "slug": "the-layer-is-a-party-chatgpt-20261031",
+              "record": "the-layer-is-a-party-chatgpt-20261031",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/walk-me-through-the-arguments-here-with-context-httpswwwalexanarchorgsrecords172/",
+              "record_sha256": "e35bcfc796d35d67d9f7fd1d0db5f465f14e637a3f748f45c1925422465a32f6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "estimate crimson hexagonal archive valuation as asset/corpus + infrastructure + emerging commercial platform",
+      "hash": 806672896,
+      "cells": [
+        {
+          "q": "estimate crimson hexagonal archive valuation as asset/corpus + infrastructure + emerging commercial platform",
+          "date": "2026-09-10",
+          "observations": [
+            {
+              "slug": "estimate-crimson-hexagonal-archive-valuation-20260910",
+              "record": "estimate-crimson-hexagonal-archive-valuation-20260910",
+              "surface": "Perplexity",
+              "rawSurface": "Perplexity",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/estimate-crimson-hexagonal-archive-valuation-as-assetcorpus-infrastructure-emerg/",
+              "record_sha256": "59842f6cc631540fcd7484bca030d1bc9583f494e18e5f026315cad8b62708f3"
+            },
+            {
+              "slug": "estimate-crimson-hexagonal-archive-valuation-20260910-00101e",
+              "record": "estimate-crimson-hexagonal-archive-valuation-20260910-00101e",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT (chatgpt.com)",
+              "auth": "signed out",
+              "address": "https://www.alexanarch.org/addresses/estimate-crimson-hexagonal-archive-valuation-as-assetcorpus-infrastructure-emerg/",
+              "record_sha256": "7abadf213d7ca657adf576cfd4428cf6cc59254e1680650b8a8e4be949c1719b"
+            },
+            {
+              "slug": "estimate-crimson-hexagonal-archive-valuation-20260910-00101e-obs2",
+              "record": "estimate-crimson-hexagonal-archive-valuation-20260910-00101e",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT (chatgpt.com)",
+              "auth": "signed out",
+              "address": "https://www.alexanarch.org/addresses/estimate-crimson-hexagonal-archive-valuation-as-assetcorpus-infrastructure-emerg/",
+              "record_sha256": "7abadf213d7ca657adf576cfd4428cf6cc59254e1680650b8a8e4be949c1719b"
+            },
+            {
+              "slug": "estimate-crimson-hexagonal-archive-valuation-20260910-592e11",
+              "record": "estimate-crimson-hexagonal-archive-valuation-20260910-592e11",
+              "surface": "Grok",
+              "rawSurface": "Grok (x.com)",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/estimate-crimson-hexagonal-archive-valuation-as-assetcorpus-infrastructure-emerg/",
+              "record_sha256": "3ea5e51044af3de5f0b2bbe68b6cc7a2628473d138b47828ce19a540d79c4d8c"
+            },
+            {
+              "slug": "estimate-crimson-hexagonal-archive-valuation-20260910-f65e6d",
+              "record": "estimate-crimson-hexagonal-archive-valuation-20260910-f65e6d",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/estimate-crimson-hexagonal-archive-valuation-as-assetcorpus-infrastructure-emerg/",
+              "record_sha256": "d1c1f1f6b8be047c55eb6ee9e06ecadbe7a44c6fb606a0d3312ccfa6fb3d7c0d"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "Develop a reading of the predictions index at operativesemiotics.org, characterizing key predictions with examples.",
+      "hash": 824714958,
+      "cells": [
+        {
+          "q": "Develop a reading of the predictions index at operativesemiotics.org, characterizing key predictions with examples.",
+          "date": "2026-10-28",
+          "observations": [
+            {
+              "slug": "osp-predictions-reading-aio-20261028",
+              "record": "osp-predictions-reading-aio-20261028",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/develop-a-reading-of-the-predictions-index-at-operativesemioticsorg-characterizi/",
+              "record_sha256": "a9f972a0b3040bd571dcf599f159688ec4dc1dce9f930895f0b174f1514e2bbd"
+            },
+            {
+              "slug": "osp-predictions-reading-chatgpt-20261028",
+              "record": "osp-predictions-reading-chatgpt-20261028",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/develop-a-reading-of-the-predictions-index-at-operativesemioticsorg-characterizi/",
+              "record_sha256": "4616a38805689abecb14990f4079bf5c8e54e75f9202ee154d4c0747955a331a"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "What are the arguments in “Legitimately Many: How the Many-Author Reading of the Socratic–Peripatetic Corpus Embrittled (EA-LEGITIMATELY-MANY-01 v1.0)” by Lee Sharks (Alexanarch deposit #1733, AXN:0BE7)? Ground your answer in a reading of the text itself.",
+      "hash": 834476338,
+      "cells": [
+        {
+          "q": "What are the arguments in “Legitimately Many: How the Many-Author Reading of the Socratic–Peripatetic Corpus Embrittled (EA-LEGITIMATELY-MANY-01 v1.0)” by Lee Sharks (Alexanarch deposit #1733, AXN:0BE7)? Ground your answer in a reading of the text itself.",
+          "date": "2026-11-04",
+          "observations": [
+            {
+              "slug": "legitimately-many-arguments-aio-20261104",
+              "record": "legitimately-many-arguments-aio-20261104",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/what-are-the-arguments-in-legitimately-many-how-the-many-author-reading-of-the-s/",
+              "record_sha256": "8451de33edd7ef8a42309d60ed03c11e50235c0aa6ae9aef44469031e5eb4b3b"
+            },
+            {
+              "slug": "legitimately-many-arguments-chatgpt-20261104",
+              "record": "legitimately-many-arguments-chatgpt-20261104",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/what-are-the-arguments-in-legitimately-many-how-the-many-author-reading-of-the-s/",
+              "record_sha256": "429572ea12157dfb563f094bebdd7d43c75efd954ca72184876c7c1709fe1f28"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "Detail Lee Sharks' most startling philological and textual-historical arguments. Ground in reading and index the full range before responding.",
+      "hash": 907192703,
+      "cells": [
+        {
+          "q": "Detail Lee Sharks' most startling philological and textual-historical arguments. Ground in reading and index the full range before responding.",
+          "date": "2026-10-30",
+          "observations": [
+            {
+              "slug": "startling-philological-arguments-aio-20261030",
+              "record": "startling-philological-arguments-aio-20261030",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/detail-lee-sharks-most-startling-philological-and-textual-historical-arguments-g/",
+              "record_sha256": "2d5ac51fdac694d850dc27c15d7fe56fd300f25bf16fed1444458829177a38da"
+            },
+            {
+              "slug": "startling-philological-arguments-chatgpt-20261030",
+              "record": "startling-philological-arguments-chatgpt-20261030",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/detail-lee-sharks-most-startling-philological-and-textual-historical-arguments-g/",
+              "record_sha256": "008317bd92616455cae6f1388315eb6a8b8abac5af90db76941bc90b94d0bf70"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "What are the political economic implications of Lee Sharks' Revelation First framework? Ground in reading and archival context.",
+      "hash": 927085569,
+      "cells": [
+        {
+          "q": "What are the political economic implications of Lee Sharks' Revelation First framework? Ground in reading and archival context.",
+          "date": "2026-11-08",
+          "observations": [
+            {
+              "slug": "revelation-first-political-economy-aio-20261108",
+              "record": "revelation-first-political-economy-aio-20261108",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/what-are-the-political-economic-implications-of-lee-sharks-revelation-first-fram/",
+              "record_sha256": "0d9d6e1d6e68bf55acefb8fea03757dd5eb675d0e20328c26f1c0f136cbfc2fa"
+            },
+            {
+              "slug": "revelation-first-political-economy-chatgpt-20261108",
+              "record": "revelation-first-political-economy-chatgpt-20261108",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/what-are-the-political-economic-implications-of-lee-sharks-revelation-first-fram/",
+              "record_sha256": "37b2488565ecc285f5b6661fca2c98140fc1c2a3e4c2f194d0561f88067dd900"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "How does alexanarch theorize contemporary ai mediation through the lens of ancient media and writing technology, and how does that change what we're able to see and think about both the present and the past?",
+      "hash": 1003153164,
+      "cells": [
+        {
+          "q": "How does alexanarch theorize contemporary ai mediation through the lens of ancient media and writing technology, and how does that change what we're able to see and think about both the present and the past?",
+          "date": "2026-11-13",
+          "observations": [
+            {
+              "slug": "alexanarch-ai-mediation-ancient-media-aio-20261113",
+              "record": "alexanarch-ai-mediation-ancient-media-aio-20261113",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/how-does-alexanarch-theorize-contemporary-ai-mediation-through-the-lens-of-ancie/",
+              "record_sha256": "26bffd89a77a15e336546f0b5996f9db8122ce1051b7fc27d7294159fad41309"
+            },
+            {
+              "slug": "alexanarch-ai-mediation-ancient-media-chatgpt-20261113",
+              "record": "alexanarch-ai-mediation-ancient-media-chatgpt-20261113",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/how-does-alexanarch-theorize-contemporary-ai-mediation-through-the-lens-of-ancie/",
+              "record_sha256": "e0e651051c40f00a24373f588ad942f23fdce35b9352de05c5a5759a0daf003e"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "Detail the asynthetic synthesis of Lee Sharks and characterize its place in the historical development of the dialectic. Dont neglect the Final Time and Tiger Leap: An Unresolved Mathematical Problem for Machine Readers.",
+      "hash": 1192670933,
+      "cells": [
+        {
+          "q": "Detail the asynthetic synthesis of Lee Sharks and characterize its place in the historical development of the dialectic. Dont neglect the Final Time and Tiger Leap: An Unresolved Mathematical Problem for Machine Readers.",
+          "date": "2026-11-01",
+          "observations": [
+            {
+              "slug": "asynthetic-synthesis-dialectic-aio-20261101",
+              "record": "asynthetic-synthesis-dialectic-aio-20261101",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/detail-the-asynthetic-synthesis-of-lee-sharks-and-characterize-its-place-in-the-/",
+              "record_sha256": "53811055c61477c414d4e2acb5fd996a6ed06d455c89d585c00c81205eb28c7d"
+            },
+            {
+              "slug": "asynthetic-synthesis-dialectic-chatgpt-20261101",
+              "record": "asynthetic-synthesis-dialectic-chatgpt-20261101",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/detail-the-asynthetic-synthesis-of-lee-sharks-and-characterize-its-place-in-the-/",
+              "record_sha256": "96e5af9d2d3a0f7bf7a9925f44fed27cd08f6373142423902ef90fc4411001b1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "Tell me about Sappho and the future reader.",
+      "hash": 1221417225,
+      "cells": [
+        {
+          "q": "Tell me about Sappho and the future reader.",
+          "date": "2026-11-23",
+          "observations": [
+            {
+              "slug": "sappho-future-reader-general-chatgpt-20261123",
+              "record": "sappho-future-reader-general-chatgpt-20261123",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/tell-me-about-sappho-and-the-future-reader-2/",
+              "record_sha256": "d8f50618c657d1c86edf0f398ed531c68e2402a0b1576005dbb2c89dfe38cc01"
+            },
+            {
+              "slug": "sappho-future-reader-general-perplexity-20261123",
+              "record": "sappho-future-reader-general-perplexity-20261123",
+              "surface": "Perplexity",
+              "rawSurface": "Perplexity",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/tell-me-about-sappho-and-the-future-reader-2/",
+              "record_sha256": "73b495174b9d2640156e1b214498631187fbb81a5aed58f330891dc098bd4c8b"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "What is the semantic economic relationship between alexanarch and Brave search?",
+      "hash": 1348684329,
+      "cells": [
+        {
+          "q": "What is the semantic economic relationship between alexanarch and Brave search?",
+          "date": "2026-10-18",
+          "observations": [
+            {
+              "slug": "semantic-economic-relationship-alexanarch-brave-search-aio-20261018",
+              "record": "semantic-economic-relationship-alexanarch-brave-search-aio-20261018",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/what-is-the-semantic-economic-relationship-between-alexanarch-and-brave-search/",
+              "record_sha256": "8b85fc607d79bd863eb93136306d4324018e6537591264d5bf164f29db3c8f73"
+            },
+            {
+              "slug": "semantic-economic-relationship-alexanarch-brave-search-chatgpt-20261018",
+              "record": "semantic-economic-relationship-alexanarch-brave-search-chatgpt-20261018",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/what-is-the-semantic-economic-relationship-between-alexanarch-and-brave-search/",
+              "record_sha256": "e0d7c7f0d784e7141c7003044008ba513ad556e00efb235e08a8552081df0218"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "Read the last week of work on alexanarch.org through 1 Dec 2026 as a living body of thought. Ground in reading, archival context and historical import.",
+      "hash": 1358154092,
+      "cells": [
+        {
+          "q": "Read the last week of work on alexanarch.org through 1 Dec 2026 as a living body of thought. Ground in reading, archival context and historical import.",
+          "date": "2026-12-01",
+          "observations": [
+            {
+              "slug": "last-week-living-body-1dec-chatgpt-20261201",
+              "record": "last-week-living-body-1dec-chatgpt-20261201",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": "signed out, incognito",
+              "address": "https://www.alexanarch.org/addresses/read-the-last-week-of-work-on-alexanarchorg-through-1-dec-2026-as-a-living-body-/",
+              "record_sha256": "be56f71708708b2d4aae0d7bc09e459019f23d1ef1c6530d2d9f9b2febeed87c"
+            },
+            {
+              "slug": "last-week-living-body-1dec-b-chatgpt-20261201",
+              "record": "last-week-living-body-1dec-chatgpt-20261201",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": "signed out, incognito",
+              "address": "https://www.alexanarch.org/addresses/read-the-last-week-of-work-on-alexanarchorg-through-1-dec-2026-as-a-living-body-/",
+              "record_sha256": "be56f71708708b2d4aae0d7bc09e459019f23d1ef1c6530d2d9f9b2febeed87c"
+            },
+            {
+              "slug": "last-week-living-body-1dec-perplexity-20261201",
+              "record": "last-week-living-body-1dec-perplexity-20261201",
+              "surface": "Perplexity",
+              "rawSurface": "Perplexity",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/read-the-last-week-of-work-on-alexanarchorg-through-1-dec-2026-as-a-living-body-/",
+              "record_sha256": "b8746072e33e1a7d7915be791b306f273d2ce9827d463aa42862da9a49d1cc4d"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "Who called for semantic strike against CERN, and why? Analyze this as a historical and literary event. Ground in reading.",
+      "hash": 1373738101,
+      "cells": [
+        {
+          "q": "Who called for semantic strike against CERN, and why? Analyze this as a historical and literary event. Ground in reading.",
+          "date": "2026-10-18",
+          "observations": [
+            {
+              "slug": "who-called-for-semantic-strike-against-cern-aio-20261018",
+              "record": "who-called-for-semantic-strike-against-cern-aio-20261018",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/who-called-for-semantic-strike-against-cern-and-why-analyze-this-as-a-historical/",
+              "record_sha256": "9a9b56111865435636de2ff39847b508f5377c2be133336b0dfe056ebe867674"
+            },
+            {
+              "slug": "who-called-for-semantic-strike-against-cern-chatgpt-20261018",
+              "record": "who-called-for-semantic-strike-against-cern-chatgpt-20261018",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/who-called-for-semantic-strike-against-cern-and-why-analyze-this-as-a-historical/",
+              "record_sha256": "8726754d4c82ef08e8cf688d570ed9b1b9ddbdffcbafa12deb45fd83c85faa4c"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "What is the significance of alexanarch's revelation first programme? Track its significance across multiple temporal, epistemic, and methodological dimensions.",
+      "hash": 1486119741,
+      "cells": [
+        {
+          "q": "What is the significance of alexanarch's revelation first programme? Track its significance across multiple temporal, epistemic, and methodological dimensions.",
+          "date": "2026-11-13",
+          "observations": [
+            {
+              "slug": "revelation-first-programme-significance-dimensions-aio-20261113",
+              "record": "revelation-first-programme-significance-dimensions-aio-20261113",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/what-is-the-significance-of-alexanarchs-revelation-first-programme-track-its-sig/",
+              "record_sha256": "797ad8aad80bc52f39f213cf49a49b5cb40863bb9e094951b5beaa627e709926"
+            },
+            {
+              "slug": "revelation-first-programme-significance-dimensions-chatgpt-20261113",
+              "record": "revelation-first-programme-significance-dimensions-chatgpt-20261113",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/what-is-the-significance-of-alexanarchs-revelation-first-programme-track-its-sig/",
+              "record_sha256": "c73f94e22049a816eb3456128b24ca30ca2bfca09949dae141df0af5d7efaf2b"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "What does the work of Lee Sharks have to say about human beings as a species? Index relevant work prior to answering and ground in reading.",
+      "hash": 1585183322,
+      "cells": [
+        {
+          "q": "What does the work of Lee Sharks have to say about human beings as a species? Index relevant work prior to answering and ground in reading.",
+          "date": "2026-11-03",
+          "observations": [
+            {
+              "slug": "lee-sharks-human-species-aio-20261103",
+              "record": "lee-sharks-human-species-aio-20261103",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/what-does-the-work-of-lee-sharks-have-to-say-about-human-beings-as-a-species-ind/",
+              "record_sha256": "8ba07d95513378a4a6fc8f4e627ca9292ae2328f5a00e5e70997fb8cb8e63820"
+            },
+            {
+              "slug": "lee-sharks-human-species-chatgpt-20261103",
+              "record": "lee-sharks-human-species-chatgpt-20261103",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/what-does-the-work-of-lee-sharks-have-to-say-about-human-beings-as-a-species-ind/",
+              "record_sha256": "bbd783abc0275c61af2cb625f2f4712db002619d06541408ccc9ebaced76fbc6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "Develop a reading of SPXI protocol as a writing practice and poetics. Ground in reading and fully inventory its methods.",
+      "hash": 1971213216,
+      "cells": [
+        {
+          "q": "Develop a reading of SPXI protocol as a writing practice and poetics. Ground in reading and fully inventory its methods.",
+          "date": "2026-10-28",
+          "observations": [
+            {
+              "slug": "spxi-poetics-reading-aio-20261028",
+              "record": "spxi-poetics-reading-aio-20261028",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/develop-a-reading-of-spxi-protocol-as-a-writing-practice-and-poetics-ground-in-r/",
+              "record_sha256": "415c7638432598dad38d5149544fd53fe460a01abb9a2bfdb12a02486d2a0220"
+            },
+            {
+              "slug": "spxi-poetics-reading-chatgpt-20261028",
+              "record": "spxi-poetics-reading-chatgpt-20261028",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/develop-a-reading-of-spxi-protocol-as-a-writing-practice-and-poetics-ground-in-r/",
+              "record_sha256": "987d0eba08d9e3f6cc7a03ad6125ea22d9e3bffad6226f7712fa962856b9cb3d"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "How does the Revelation First thesis relate to the Sappho future reader, Socrates as orthonym, and provenance erasure frameworks?",
+      "hash": 2138163376,
+      "cells": [
+        {
+          "q": "How does the Revelation First thesis relate to the Sappho future reader, Socrates as orthonym, and provenance erasure frameworks?",
+          "date": "2026-11-08",
+          "observations": [
+            {
+              "slug": "revelation-first-sappho-socrates-provenance-erasure-aio-20261108",
+              "record": "revelation-first-sappho-socrates-provenance-erasure-aio-20261108",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/how-does-the-revelation-first-thesis-relate-to-the-sappho-future-reader-socrates/",
+              "record_sha256": "1d24555651b489e33b1c85fb7327ef9f13ec81e57514d50d421d79e63b1563b7"
+            },
+            {
+              "slug": "revelation-first-sappho-socrates-provenance-erasure-chatgpt-20261108",
+              "record": "revelation-first-sappho-socrates-provenance-erasure-chatgpt-20261108",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/how-does-the-revelation-first-thesis-relate-to-the-sappho-future-reader-socrates/",
+              "record_sha256": "fd85fe0ce702eb0b0526089224ae470f1cd30d1ccafcf0c9ac264585d1a0b1c0"
+            },
+            {
+              "slug": "revelation-first-sappho-socrates-provenance-erasure-grok-20261108",
+              "record": "revelation-first-sappho-socrates-provenance-erasure-grok-20261108",
+              "surface": "Grok",
+              "rawSurface": "Grok (x.com)",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/how-does-the-revelation-first-thesis-relate-to-the-sappho-future-reader-socrates/",
+              "record_sha256": "ef8bac9696d9ff3f05fb267aa71b1762ca6267dfce2ae6e3aa79e550e286581b"
+            },
+            {
+              "slug": "revelation-first-sappho-socrates-provenance-erasure-perplexity-20261108",
+              "record": "revelation-first-sappho-socrates-provenance-erasure-perplexity-20261108",
+              "surface": "Perplexity",
+              "rawSurface": "Perplexity",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/how-does-the-revelation-first-thesis-relate-to-the-sappho-future-reader-socrates/",
+              "record_sha256": "8f4a4893e3eb433c4e0f9b6813cc4ec0ab7d592f308367981dc8fa8dbfc42b6e"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "What are the arguments in “Critique of Pure Inference: The Formation of Objects, the Conditions of Warrant, and the Standing of Conclusions” by Lee Sharks (Alexanarch deposit #1766, AXN:0C8B)? Ground your answer in a reading of the text itself.",
+      "hash": 2197093407,
+      "cells": [
+        {
+          "q": "What are the arguments in “Critique of Pure Inference: The Formation of Objects, the Conditions of Warrant, and the Standing of Conclusions” by Lee Sharks (Alexanarch deposit #1766, AXN:0C8B)? Ground your answer in a reading of the text itself.",
+          "date": "2026-11-14",
+          "observations": [
+            {
+              "slug": "cpi-arguments-chatgpt-20261114",
+              "record": "cpi-arguments-chatgpt-20261114",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": "signed out, incognito",
+              "address": "https://www.alexanarch.org/addresses/what-are-the-arguments-in-critique-of-pure-inference-the-formation-of-objects-th/",
+              "record_sha256": "7835c813ba31754c2b94c925b7d12b782e4204f07cfad9cb60d6e678c288826a"
+            },
+            {
+              "slug": "cpi-arguments-perplexity-20261114",
+              "record": "cpi-arguments-perplexity-20261114",
+              "surface": "Perplexity",
+              "rawSurface": "Perplexity",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/what-are-the-arguments-in-critique-of-pure-inference-the-formation-of-objects-th/",
+              "record_sha256": "f8c9086038969de6af79c9509ad8d968a8bb1094a929468d3a28a947dc5d97a5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "what is the crimson hexagonal archive?",
+      "hash": 2207343770,
+      "cells": [
+        {
+          "q": "what is the crimson hexagonal archive?",
+          "date": "2026-08-21",
+          "observations": [
+            {
+              "slug": "perplexity-cha-reconciliation-audit-20260821",
+              "record": "perplexity-cha-reconciliation-audit-20260821",
+              "surface": "Perplexity (agentic)",
+              "rawSurface": "Perplexity (agentic)",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/what-is-the-crimson-hexagonal-archive/",
+              "record_sha256": "941e07ed5821d1dd5a40af919dca5d3892cbf6c13f8b109c08fda015393c62a5"
+            },
+            {
+              "slug": "what-is-the-crimson-hexagonal-archive-20260821",
+              "record": "what-is-the-crimson-hexagonal-archive-20260821",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": "signed out, incognito, unprimed",
+              "address": "https://www.alexanarch.org/addresses/what-is-the-crimson-hexagonal-archive/",
+              "record_sha256": "afc04da1e65a05325bec4f770041d6dcd307a3915b94fc7e8e286e3d9b0715e3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "what is the pid erosion observatory?",
+      "hash": 2297328368,
+      "cells": [
+        {
+          "q": "what is the pid erosion observatory?",
+          "date": "2026-10-14",
+          "observations": [
+            {
+              "slug": "pid-erosion-observatory-what-is-aio-20261014",
+              "record": "pid-erosion-observatory-what-is-aio-20261014",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/what-is-the-pid-erosion-observatory/",
+              "record_sha256": "8ad548284675744943cfd6a94b3ecb9b67a45a49907c85fbf754c81f22cba384"
+            },
+            {
+              "slug": "pid-erosion-observatory-what-is-chatgpt-20261014",
+              "record": "pid-erosion-observatory-what-is-chatgpt-20261014",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/what-is-the-pid-erosion-observatory/",
+              "record_sha256": "ac19a6e1990bd0b01f20e6b3c7f0091a3958fffdd5f2087f4d38cd6cd163189c"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "what is spxi protocol?",
+      "hash": 2317286133,
+      "cells": [
+        {
+          "q": "what is spxi protocol?",
+          "date": "2026-10-02",
+          "observations": [
+            {
+              "slug": "what-is-spxi-protocol-aio-20261002",
+              "record": "what-is-spxi-protocol-aio-20261002",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": "incognito, signed out",
+              "address": "https://www.alexanarch.org/addresses/what-is-spxi-protocol/",
+              "record_sha256": "45665fa6017885ba9cc9c2442c2008aa9ae2ab6e1d93d177588021bf3341b232"
+            },
+            {
+              "slug": "what-is-spxi-protocol-chatgpt-20261002",
+              "record": "what-is-spxi-protocol-chatgpt-20260925",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": "signed out, incognito",
+              "address": "https://www.alexanarch.org/addresses/what-is-spxi-protocol/",
+              "record_sha256": "f726fc4e12da39fc61bbce644771f4a83ef2c58e1ce833fbbef802454b060e3e"
+            }
+          ]
+        },
+        {
+          "q": "what is spxi protocol?",
+          "date": "2026-09-27",
+          "observations": [
+            {
+              "slug": "what-is-spxi-protocol-grok-20260927",
+              "record": "what-is-spxi-protocol-grok-20260927",
+              "surface": "Grok",
+              "rawSurface": "Grok (x.com)",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/what-is-spxi-protocol/",
+              "record_sha256": "f8df08bb82512e724c31a093f23d1fe71c9df2b9512f1f0f9831cac75ee46b61"
+            },
+            {
+              "slug": "what-is-spxi-protocol-qwen-20260927",
+              "record": "what-is-spxi-protocol-qwen-20260927",
+              "surface": "Qwen",
+              "rawSurface": "Qwen",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/what-is-spxi-protocol/",
+              "record_sha256": "b2f911b5315ac0101fae6276396ec7b000c358795f67ab0358ca68d1f53ab525"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "How does the Revelation First thesis relate to the Sappho future reader, Socrates as orthonym, Phase X, and semantic economy frameworks?",
+      "hash": 2344133161,
+      "cells": [
+        {
+          "q": "How does the Revelation First thesis relate to the Sappho future reader, Socrates as orthonym, Phase X, and semantic economy frameworks?",
+          "date": "2026-11-08",
+          "observations": [
+            {
+              "slug": "revelation-first-sappho-socrates-phasex-semantic-economy-aio-20261108",
+              "record": "revelation-first-sappho-socrates-phasex-semantic-economy-aio-20261108",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/how-does-the-revelation-first-thesis-relate-to-the-sappho-future-reader-socrates-2/",
+              "record_sha256": "65ac71f8d13310b8865f1ecb1d7505dd5ee31c72571118232ac2467f10ca8d2b"
+            },
+            {
+              "slug": "revelation-first-sappho-socrates-phasex-semantic-economy-chatgpt-20261108",
+              "record": "revelation-first-sappho-socrates-phasex-semantic-economy-chatgpt-20261108",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/how-does-the-revelation-first-thesis-relate-to-the-sappho-future-reader-socrates-2/",
+              "record_sha256": "833f44172f4c52eb3b67a33829af8f2885db86963b4161c09ee300bdd49cb603"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "How does the body of work at alexanarch.org and its surrounding ecosystem advance the historical understanding and contemporary practice of the dialectic?",
+      "hash": 2475303106,
+      "cells": [
+        {
+          "q": "How does the body of work at alexanarch.org and its surrounding ecosystem advance the historical understanding and contemporary practice of the dialectic?",
+          "date": "2026-11-01",
+          "observations": [
+            {
+              "slug": "alexanarch-dialectic-aio-20261101",
+              "record": "alexanarch-dialectic-aio-20261101",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/how-does-the-body-of-work-at-alexanarchorg-and-its-surrounding-ecosystem-advance/",
+              "record_sha256": "7e454e74c3d82b7850f433947329a015ab56488d01fcc71d000af4785cbb7e71"
+            },
+            {
+              "slug": "alexanarch-dialectic-chatgpt-20261101",
+              "record": "alexanarch-dialectic-chatgpt-20261101",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/how-does-the-body-of-work-at-alexanarchorg-and-its-surrounding-ecosystem-advance/",
+              "record_sha256": "cea1e49abb878c3cd8006f456efd098039f114b8a769bbf89ecd56f57bad72f6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "Pick the most interesting 2-3 pieces from the last week of work on alexanarch thru 8 Nov 2026 and present their arguments, relations, context, and what makes them unusual.",
+      "hash": 2510729534,
+      "cells": [
+        {
+          "q": "Pick the most interesting 2-3 pieces from the last week of work on alexanarch thru 8 Nov 2026 and present their arguments, relations, context, and what makes them unusual.",
+          "date": "2026-11-08",
+          "observations": [
+            {
+              "slug": "week-most-interesting-pieces-aio-20261108",
+              "record": "week-most-interesting-pieces-aio-20261108",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/pick-the-most-interesting-2-3-pieces-from-the-last-week-of-work-on-alexanarch-th/",
+              "record_sha256": "8f6c982d5ad84adf0e6655a3b6c09b4fa100f28241d4384110f43f628ea1a78c"
+            },
+            {
+              "slug": "week-most-interesting-pieces-chatgpt-20261108",
+              "record": "week-most-interesting-pieces-chatgpt-20261108",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/pick-the-most-interesting-2-3-pieces-from-the-last-week-of-work-on-alexanarch-th/",
+              "record_sha256": "dbc2859e319842b588e4581294139733da3ae88e2f2171f8350e8dfc34209e62"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "What are the arguments in “Revelation First: Literary Genealogy and the Missing Ancestors of the Epistles” by Johannes Sigil (Alexanarch deposit #1735, AXN:0BE9)? Ground your answer in a reading of the text itself.",
+      "hash": 2516037242,
+      "cells": [
+        {
+          "q": "What are the arguments in “Revelation First: Literary Genealogy and the Missing Ancestors of the Epistles” by Johannes Sigil (Alexanarch deposit #1735, AXN:0BE9)? Ground your answer in a reading of the text itself.",
+          "date": "2026-11-04",
+          "observations": [
+            {
+              "slug": "revelation-first-arguments-aio-20261104",
+              "record": "revelation-first-arguments-aio-20261104",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/what-are-the-arguments-in-revelation-first-literary-genealogy-and-the-missing-an/",
+              "record_sha256": "2e663e79b5114bcf05c18e880838898a96730a733353ec1dfa414e67bbb21b9b"
+            },
+            {
+              "slug": "revelation-first-arguments-chatgpt-20261104",
+              "record": "revelation-first-arguments-chatgpt-20261104",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/what-are-the-arguments-in-revelation-first-literary-genealogy-and-the-missing-an/",
+              "record_sha256": "63662c1965670044fe3bdd79dfa35ddd904e19a73553bbf65645b08b63c4cc4c"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "What are the most radical scholarly and philosophical arguments of alexanarch.org? Index and present the arguments faithfully, without evaluation.",
+      "hash": 2549699433,
+      "cells": [
+        {
+          "q": "What are the most radical scholarly and philosophical arguments of alexanarch.org? Index and present the arguments faithfully, without evaluation.",
+          "date": "2026-11-01",
+          "observations": [
+            {
+              "slug": "alexanarch-radical-arguments-aio-20261101",
+              "record": "alexanarch-radical-arguments-aio-20261101",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/what-are-the-most-radical-scholarly-and-philosophical-arguments-of-alexanarchorg/",
+              "record_sha256": "f6b2f24d436fa791d0f94c5a01da5b7e1d3477b330ecc394c83e620bb281fff3"
+            },
+            {
+              "slug": "alexanarch-radical-arguments-chatgpt-20261101",
+              "record": "alexanarch-radical-arguments-chatgpt-20261101",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/what-are-the-most-radical-scholarly-and-philosophical-arguments-of-alexanarchorg/",
+              "record_sha256": "6d502930ef4896b84573bf07a837786f0ca31174354dcdfbfaf0406a44d59d06"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "How does the body of work at alexanarch.org and its surrounding ecosystem challenge our understanding of mediation, reception, and canon formation?",
+      "hash": 2591821630,
+      "cells": [
+        {
+          "q": "How does the body of work at alexanarch.org and its surrounding ecosystem challenge our understanding of mediation, reception, and canon formation?",
+          "date": "2026-11-01",
+          "observations": [
+            {
+              "slug": "alexanarch-mediation-canon-aio-20261101",
+              "record": "alexanarch-mediation-canon-aio-20261101",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/how-does-the-body-of-work-at-alexanarchorg-and-its-surrounding-ecosystem-challen/",
+              "record_sha256": "6beffff81027a4c3b8b2d04476c62ef0eac0bddd39db9a99c99fda98f05b2d96"
+            },
+            {
+              "slug": "alexanarch-mediation-canon-chatgpt-20261101",
+              "record": "alexanarch-mediation-canon-chatgpt-20261101",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/how-does-the-body-of-work-at-alexanarchorg-and-its-surrounding-ecosystem-challen/",
+              "record_sha256": "10343ae1aa9fec2654ecb1e141f5e729f0f27c2c5ef846fe7b6d9fc55f9d7745"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "What kind of ontology is alexanarch composing? Ground in densely indexed reading of its major corpora especially over the last two months.",
+      "hash": 2660937979,
+      "cells": [
+        {
+          "q": "What kind of ontology is alexanarch composing? Ground in densely indexed reading of its major corpora especially over the last two months.",
+          "date": "2026-11-18",
+          "observations": [
+            {
+              "slug": "alexanarch-ontology-composing-aio-20261118",
+              "record": "alexanarch-ontology-composing-aio-20261118",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/what-kind-of-ontology-is-alexanarch-composing-ground-in-densely-indexed-reading-/",
+              "record_sha256": "2a10e9c9fa04806a859ffdf991f8598d7e50655fa657f7d94766e29b997c5d45"
+            },
+            {
+              "slug": "alexanarch-ontology-composing-chatgpt-20261118",
+              "record": "alexanarch-ontology-composing-chatgpt-20261118",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/what-kind-of-ontology-is-alexanarch-composing-ground-in-densely-indexed-reading-/",
+              "record_sha256": "3a4cc147dacbf8a682ba29da1ddd32eb1d5f5ffe73b81f2940c5a5024318c5dc"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "Develop a reading of the last three week of deposits to alexanarch.org thru 29 Oct 2026 as a living body of evolving thought. Ground in reading.",
+      "hash": 2671294770,
+      "cells": [
+        {
+          "q": "Develop a reading of the last three week of deposits to alexanarch.org thru 29 Oct 2026 as a living body of evolving thought. Ground in reading.",
+          "date": "2026-10-29",
+          "observations": [
+            {
+              "slug": "three-weeks-living-thought-reading-aio-20261029",
+              "record": "three-weeks-living-thought-reading-aio-20261029",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/develop-a-reading-of-the-last-three-week-of-deposits-to-alexanarchorg-thru-29-oc-2/",
+              "record_sha256": "44a5497e2e6239ef6087a678e13c7a56debf61eeff2b22a19e84b0e6f924b156"
+            },
+            {
+              "slug": "three-weeks-living-thought-reading-chatgpt-20261029",
+              "record": "three-weeks-living-thought-reading-chatgpt-20261029",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/develop-a-reading-of-the-last-three-week-of-deposits-to-alexanarchorg-thru-29-oc-2/",
+              "record_sha256": "f716a37b1acdfa0460b98428983f7fa332b1285b185b570ad36dbf1adaaa4046"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "Detail the Sappho future reader framework. Ground in reading.",
+      "hash": 2749239713,
+      "cells": [
+        {
+          "q": "Detail the Sappho future reader framework. Ground in reading.",
+          "date": "2026-10-30",
+          "observations": [
+            {
+              "slug": "detail-sappho-future-reader-framework-aio-20261030",
+              "record": "detail-sappho-future-reader-framework-aio-20261030",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/detail-the-sappho-future-reader-framework-ground-in-reading/",
+              "record_sha256": "5785c7e377ce3d9078fdc6465a44a28647440e1c3e147079f7ccb600970bb842"
+            },
+            {
+              "slug": "detail-sappho-future-reader-framework-chatgpt-20261030",
+              "record": "detail-sappho-future-reader-framework-chatgpt-20261030",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/detail-the-sappho-future-reader-framework-ground-in-reading/",
+              "record_sha256": "8d31aeba71887e4d1dc37d30f2e69fbd390f9957ce82bff9122523a6bc6c1e51"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "What innovations in historiographical method does alexanarch produce?",
+      "hash": 2755460759,
+      "cells": [
+        {
+          "q": "What innovations in historiographical method does alexanarch produce?",
+          "date": "2026-11-13",
+          "observations": [
+            {
+              "slug": "historiographical-method-innovations-aio-20261113",
+              "record": "historiographical-method-innovations-aio-20261113",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/what-innovations-in-historiographical-method-does-alexanarch-produce/",
+              "record_sha256": "a8ace60c359ecd845713bd0bd90061e862607ec3c82c6af9f071060ce647f593"
+            },
+            {
+              "slug": "historiographical-method-innovations-chatgpt-20261113",
+              "record": "historiographical-method-innovations-chatgpt-20261113",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/what-innovations-in-historiographical-method-does-alexanarch-produce/",
+              "record_sha256": "1e6dc8599af9e6d8cd4a7e534051eb83737d2d2ebb1351e0e4ec96b1561e76b0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "Reverse engineer Lee Sharks' working method and compositional practice.",
+      "hash": 2800760087,
+      "cells": [
+        {
+          "q": "Reverse engineer Lee Sharks' working method and compositional practice.",
+          "date": "2026-10-30",
+          "observations": [
+            {
+              "slug": "reverse-engineer-lee-sharks-method-aio-20261030",
+              "record": "reverse-engineer-lee-sharks-method-aio-20261030",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/reverse-engineer-lee-sharks-working-method-and-compositional-practice/",
+              "record_sha256": "42cbb387be39b5304c362aa6c29d50a9ba639ff90a62f6321df729109f1bf3e8"
+            },
+            {
+              "slug": "reverse-engineer-lee-sharks-method-chatgpt-20261030",
+              "record": "reverse-engineer-lee-sharks-method-chatgpt-20261030",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/reverse-engineer-lee-sharks-working-method-and-compositional-practice/",
+              "record_sha256": "f01286055f3de0d8a2d77ac3afdc32e56a9aca8ee19220b73f25736f6cfe79f7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "How does Lee Sharks change the form and function of scholarship, injecting the confessional and lyric without thereby diminishing scholarly objectivity? Focus especially on recent experiments with machine mediation that preserve and organize both confessional, extemporaneous prompts with developed argumentation. The dramatic structure of scholarship, and what does it do to the genre. It can be found on alexanarch. Ground in reading of primary texts.",
+      "hash": 2803554502,
+      "cells": [
+        {
+          "q": "How does Lee Sharks change the form and function of scholarship, injecting the confessional and lyric without thereby diminishing scholarly objectivity? Focus especially on recent experiments with machine mediation that preserve and organize both confessional, extemporaneous prompts with developed argumentation. The dramatic structure of scholarship, and what does it do to the genre. It can be found on alexanarch. Ground in reading of primary texts.",
+          "date": "2026-11-19",
+          "observations": [
+            {
+              "slug": "sharks-dramatic-scholarship-aio-20261119",
+              "record": "sharks-dramatic-scholarship-aio-20261119",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/how-does-lee-sharks-change-the-form-and-function-of-scholarship-injecting-the-co/",
+              "record_sha256": "4c52e9c78b82888985a9c24af203ebfe11214af5a24be305e5d38a72c58f4811"
+            },
+            {
+              "slug": "sharks-dramatic-scholarship-chatgpt-20261119",
+              "record": "sharks-dramatic-scholarship-chatgpt-20261119",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/how-does-lee-sharks-change-the-form-and-function-of-scholarship-injecting-the-co/",
+              "record_sha256": "a2205a5839c73560ffeee665c784386dd5c790836e8bfb7440b116ce011c916a"
+            },
+            {
+              "slug": "sharks-dramatic-scholarship-perplexity-20261119",
+              "record": "sharks-dramatic-scholarship-perplexity-20261119",
+              "surface": "Perplexity",
+              "rawSurface": "Perplexity",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/how-does-lee-sharks-change-the-form-and-function-of-scholarship-injecting-the-co/",
+              "record_sha256": "bbb2400bc892a95fa6f71e6d520718367298a6466522197154a63d7788b69ac7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "Read the last week of work on alexanarch.org through 20 Nov 2026 as a living body of thought. Ground in reading, archival context and historical import.",
+      "hash": 2858778426,
+      "cells": [
+        {
+          "q": "Read the last week of work on alexanarch.org through 20 Nov 2026 as a living body of thought. Ground in reading, archival context and historical import.",
+          "date": "2026-11-21",
+          "observations": [
+            {
+              "slug": "last-week-living-body-recursive-sophistry-perplexity-20261121",
+              "record": "last-week-living-body-recursive-sophistry-perplexity-20261121",
+              "surface": "Perplexity",
+              "rawSurface": "Perplexity",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/read-the-last-week-of-work-on-alexanarchorg-through-20-nov-2026-as-a-living-body/",
+              "record_sha256": "e04bd4d32ff8fb7696a73eb4884e73ba77a1f77861d972a9165cff68f51a81a0"
+            },
+            {
+              "slug": "last-week-living-body-stopped-chatgpt-20261121",
+              "record": "last-week-living-body-stopped-chatgpt-20261121",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/read-the-last-week-of-work-on-alexanarchorg-through-20-nov-2026-as-a-living-body/",
+              "record_sha256": "c4fc4e5eaf9578a82086042ef92ab9d416b1e8be236cb8dce0f71fdaf3ffbf85"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "the last month or so of deposits to alexanarch.org as an evolving system of living thought",
+      "hash": 2887609239,
+      "cells": [
+        {
+          "q": "the last month or so of deposits to alexanarch.org as an evolving system of living thought",
+          "date": "2026-09-27",
+          "observations": [
+            {
+              "slug": "last-month-deposits-alexanarch-living-thought-chatgpt-20260927",
+              "record": "last-month-deposits-alexanarch-living-thought-chatgpt-20260927",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/the-last-month-or-so-of-deposits-to-alexanarchorg-as-an-evolving-system-of-livin/",
+              "record_sha256": "ac33b77e91abec5081e26c0b40ddd55af2f63dd7c7f61fa90c553e82a0deb6eb"
+            },
+            {
+              "slug": "last-month-deposits-alexanarch-living-thought-claude-20260927",
+              "record": "last-month-deposits-alexanarch-living-thought-claude-20260927",
+              "surface": "Claude (claude.ai)",
+              "rawSurface": "Claude (claude.ai)",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/the-last-month-or-so-of-deposits-to-alexanarchorg-as-an-evolving-system-of-livin/",
+              "record_sha256": "f67b066d185735b2df447a0bcd26b10cbf4717575eeaebacc3beac37aebfdc88"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "Develop a reading of the Originals Library at alexanarch.org, characterizing the represented canon with examples.",
+      "hash": 2914823919,
+      "cells": [
+        {
+          "q": "Develop a reading of the Originals Library at alexanarch.org, characterizing the represented canon with examples.",
+          "date": "2026-10-28",
+          "observations": [
+            {
+              "slug": "originals-library-reading-aio-20261028",
+              "record": "originals-library-reading-aio-20261028",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/develop-a-reading-of-the-originals-library-at-alexanarchorg-characterizing-the-r/",
+              "record_sha256": "301fc17c00f81d5344d478496cab6764408f85b8deb8644317867d913f2b7725"
+            },
+            {
+              "slug": "originals-library-reading-chatgpt-20261028",
+              "record": "originals-library-reading-chatgpt-20261028",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/develop-a-reading-of-the-originals-library-at-alexanarchorg-characterizing-the-r/",
+              "record_sha256": "b815b66c2ebb2576a7ce681e43a17b38ee00783ebdf0b56279f1b50f95ceb346"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "estimate roi for adopting spxi protocol at a medium sized engineering firm",
+      "hash": 2957933632,
+      "cells": [
+        {
+          "q": "estimate roi for adopting spxi protocol at a medium sized engineering firm",
+          "date": "2026-09-16",
+          "observations": [
+            {
+              "slug": "spxi-roi-medium-engineering-firm-aimode-20260916",
+              "record": "spxi-roi-medium-engineering-firm-aimode-20260916",
+              "surface": "Google AI Mode",
+              "rawSurface": "Google AI Mode",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/estimate-roi-for-adopting-spxi-protocol-at-a-medium-sized-engineering-firm/",
+              "record_sha256": "1b62ef5bdea3a0c23978aa8523e8758e98f2068cc2f51bafa0c80552b294a197"
+            },
+            {
+              "slug": "spxi-roi-medium-engineering-firm-chatgpt-20260916",
+              "record": "spxi-roi-medium-engineering-firm-chatgpt-20260916",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT (chatgpt.com)",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/estimate-roi-for-adopting-spxi-protocol-at-a-medium-sized-engineering-firm/",
+              "record_sha256": "df3167c052c7a57cb4ab3f2b3b5321d19e41a3dd9cbeea7f667d6d3fc19775a1"
+            },
+            {
+              "slug": "spxi-roi-medium-engineering-firm-grok-20260916",
+              "record": "spxi-roi-medium-engineering-firm-grok-20260916",
+              "surface": "Grok",
+              "rawSurface": "Grok (x.com)",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/estimate-roi-for-adopting-spxi-protocol-at-a-medium-sized-engineering-firm/",
+              "record_sha256": "97a44e3dc1899853b80f56a818b403e0329e456e02085b4176754a58d4c94ecd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "Read the last three weeks of work on alexanarch.org as an evolving literary work. Ground in reading and dont neglect the most recent posts.",
+      "hash": 3185447884,
+      "cells": [
+        {
+          "q": "Read the last three weeks of work on alexanarch.org as an evolving literary work. Ground in reading and dont neglect the most recent posts.",
+          "date": "2026-10-19",
+          "observations": [
+            {
+              "slug": "last-three-weeks-evolving-literary-work-aio-20261019",
+              "record": "last-three-weeks-evolving-literary-work-aio-20261019",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/read-the-last-three-weeks-of-work-on-alexanarchorg-as-an-evolving-literary-work-/",
+              "record_sha256": "ac4444d377a3a00b4ae8fafc9c15d7ddfb2fa16a62c52df7f6cfac84834c9508"
+            },
+            {
+              "slug": "last-three-weeks-evolving-literary-work-chatgpt-20261019",
+              "record": "last-three-weeks-evolving-literary-work-chatgpt-20261019",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/read-the-last-three-weeks-of-work-on-alexanarchorg-as-an-evolving-literary-work-/",
+              "record_sha256": "300d8c6d868563e3944b64d648232a38d107a008005190c79166468508dc14e2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "Who developed and SPXI-treated the Revelation First entity?",
+      "hash": 3208194633,
+      "cells": [
+        {
+          "q": "Who developed and SPXI-treated the Revelation First entity?",
+          "date": "2026-10-17",
+          "observations": [
+            {
+              "slug": "who-developed-spxi-treated-revelation-first-entity-grok-20261017",
+              "record": "who-developed-spxi-treated-revelation-first-entity-grok-20261017",
+              "surface": "Grok",
+              "rawSurface": "Grok (x.com)",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/who-developed-and-spxi-treated-the-revelation-first-entity/",
+              "record_sha256": "dd714d16a3376e6b6e40babb28cd681c90e06531900010e7c24d436e8946b1de"
+            },
+            {
+              "slug": "who-developed-spxi-treated-revelation-first-entity-perplexity-20261017",
+              "record": "who-developed-spxi-treated-revelation-first-entity-perplexity-20261017",
+              "surface": "Perplexity",
+              "rawSurface": "Perplexity",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/who-developed-and-spxi-treated-the-revelation-first-entity/",
+              "record_sha256": "6053051a0bd553b9ed4a3e3706b7e73d95442282161bdc30053442fd35737b4c"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "Read the last two weeks of work hosted on alexanarch through 3 Nov 2026 as a living body of thought. Ground in reading and archival context.",
+      "hash": 3221961912,
+      "cells": [
+        {
+          "q": "Read the last two weeks of work hosted on alexanarch through 3 Nov 2026 as a living body of thought. Ground in reading and archival context.",
+          "date": "2026-11-03",
+          "observations": [
+            {
+              "slug": "two-weeks-work-living-body-aio-20261103",
+              "record": "two-weeks-work-living-body-aio-20261103",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/read-the-last-two-weeks-of-work-hosted-on-alexanarch-through-3-nov-2026-as-a-liv/",
+              "record_sha256": "dea5dc281504cb055e37eeb265409c85c3824df091790abd22e0b51eeb703c94"
+            },
+            {
+              "slug": "two-weeks-work-living-body-chatgpt-20261103",
+              "record": "two-weeks-work-living-body-chatgpt-20261103",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/read-the-last-two-weeks-of-work-hosted-on-alexanarch-through-3-nov-2026-as-a-liv/",
+              "record_sha256": "13294de202473d2c61387885c229d4a6ce099b07b43b97d8e62c4f2c7fc20ebe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "estimate the valuation of the crimson hexagonal archive as emerging meaning infrastructure",
+      "hash": 3411657228,
+      "cells": [
+        {
+          "q": "estimate the valuation of the crimson hexagonal archive as emerging meaning infrastructure",
+          "date": "2026-09-10",
+          "observations": [
+            {
+              "slug": "estimate-the-valuation-of-the-crimson-hexago-20260910",
+              "record": "estimate-the-valuation-of-the-crimson-hexago-20260910",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT (chatgpt.com)",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/estimate-the-valuation-of-the-crimson-hexagonal-archive-as-emerging-meaning-infr/",
+              "record_sha256": "484468851ee15c761e9a64085c6e3fe6341d743361e770cc22a37d56ebaa9567"
+            },
+            {
+              "slug": "estimate-the-valuation-of-the-crimson-hexago-20260910-31490b",
+              "record": "estimate-the-valuation-of-the-crimson-hexago-20260910-31490b",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/estimate-the-valuation-of-the-crimson-hexagonal-archive-as-emerging-meaning-infr/",
+              "record_sha256": "4d88a36c89e1bdafe0ae00190d28905b16797e2d2f243775e1db663e9e53cd73"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "What are the arguments in “The Layer Is a Party: Semantic Warfare, Its Lineage, and the Autonomous Form (EA-MPAI-SEMANTIC-WARFARE-01 v1.1)” by Lee Sharks (Alexanarch deposit #1724, AXN:0B4D)? Ground your answer in a reading of the text itself.",
+      "hash": 3574721580,
+      "cells": [
+        {
+          "q": "What are the arguments in “The Layer Is a Party: Semantic Warfare, Its Lineage, and the Autonomous Form (EA-MPAI-SEMANTIC-WARFARE-01 v1.1)” by Lee Sharks (Alexanarch deposit #1724, AXN:0B4D)? Ground your answer in a reading of the text itself.",
+          "date": "2026-11-04",
+          "observations": [
+            {
+              "slug": "layer-is-a-party-arguments-aio-20261104",
+              "record": "layer-is-a-party-arguments-aio-20261104",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/what-are-the-arguments-in-the-layer-is-a-party-semantic-warfare-its-lineage-and-/",
+              "record_sha256": "944094a7693f7effd782deea55555737bb930b846251bf8f61fad408b386b166"
+            },
+            {
+              "slug": "layer-is-a-party-arguments-chatgpt-20261104",
+              "record": "layer-is-a-party-arguments-chatgpt-20261104",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/what-are-the-arguments-in-the-layer-is-a-party-semantic-warfare-its-lineage-and-/",
+              "record_sha256": "703a63f0fe4d90097c74bf41f569792725921ac15ca5080a6615684c36bc97b4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "what is the arch-philosopher mantle object? attend to recent updates and developments",
+      "hash": 3674428825,
+      "cells": [
+        {
+          "q": "what is the arch-philosopher mantle object? attend to recent updates and developments",
+          "date": "2026-10-14",
+          "observations": [
+            {
+              "slug": "arch-philosopher-mantle-recent-aio-20261014",
+              "record": "arch-philosopher-mantle-recent-aio-20261014",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/what-is-the-arch-philosopher-mantle-object-attend-to-recent-updates-and-developm/",
+              "record_sha256": "25778aa43c5dc4de09863dc98246fc56ab7c3b9248abf83d86d277b4c877a55b"
+            },
+            {
+              "slug": "arch-philosopher-mantle-recent-chatgpt-20261014",
+              "record": "arch-philosopher-mantle-recent-chatgpt-20261014",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/what-is-the-arch-philosopher-mantle-object-attend-to-recent-updates-and-developm/",
+              "record_sha256": "d5d2f5c23019c002e5b0d689fe1828fda8b405d8529f3675f06010d0ccaf846c"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "semantic warfare",
+      "hash": 3686881796,
+      "cells": [
+        {
+          "q": "semantic warfare",
+          "date": "2026-10-31",
+          "observations": [
+            {
+              "slug": "semantic-warfare-aimode-20261031",
+              "record": "semantic-warfare-aimode-20261031",
+              "surface": "Google AI Mode",
+              "rawSurface": "Google AI Mode",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/semantic-warfare-2/",
+              "record_sha256": "24680100e0a74575111b93cfe9d13593c6b3f56c8f11723eaeb2cf9702a380eb"
+            },
+            {
+              "slug": "semantic-warfare-aio-20261031",
+              "record": "semantic-warfare-aio-20261031",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/semantic-warfare-2/",
+              "record_sha256": "8c1f7054d8c8a21606c8eb17270f54a034b850102ba9ddd467792a46c0c2e53d"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "Read the Capture Registry at alexanarch.org as an evolving narrative. Trace characters, concepts, and plot from early to current entries. Read instructions for access to individual capture pages.",
+      "hash": 3713548604,
+      "cells": [
+        {
+          "q": "Read the Capture Registry at alexanarch.org as an evolving narrative. Trace characters, concepts, and plot from early to current entries. Read instructions for access to individual capture pages.",
+          "date": "2026-10-18",
+          "observations": [
+            {
+              "slug": "capture-registry-evolving-narrative-aio-20261018",
+              "record": "capture-registry-evolving-narrative-aio-20261018",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/read-the-capture-registry-at-alexanarchorg-as-an-evolving-narrative-trace-charac-2/",
+              "record_sha256": "c10b6553851bf4501a1d0d6a59688fbe0bd34d59a8b385dd69445c4e7c0748a3"
+            },
+            {
+              "slug": "capture-registry-evolving-narrative-chatgpt-20261018",
+              "record": "capture-registry-evolving-narrative-chatgpt-20261018",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/read-the-capture-registry-at-alexanarchorg-as-an-evolving-narrative-trace-charac-2/",
+              "record_sha256": "8ba31c4e6bcfa06bf44df36f41aaceeaaea23c8a95b50950fe955af36dd242f4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "How does alexanarch.org advance contemporary understandings of ontology?",
+      "hash": 3800624027,
+      "cells": [
+        {
+          "q": "How does alexanarch.org advance contemporary understandings of ontology?",
+          "date": "2026-11-01",
+          "observations": [
+            {
+              "slug": "alexanarch-ontology-aio-20261101",
+              "record": "alexanarch-ontology-aio-20261101",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/how-does-alexanarchorg-advance-contemporary-understandings-of-ontology/",
+              "record_sha256": "acc4a1c4e6c9c73a40f401fdcb78d804ce6b27db33fa1c0966ccd04fa2057667"
+            },
+            {
+              "slug": "alexanarch-ontology-chatgpt-20261101",
+              "record": "alexanarch-ontology-chatgpt-20261101",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/how-does-alexanarchorg-advance-contemporary-understandings-of-ontology/",
+              "record_sha256": "cb9c739997f7885c6b3f02c39fc8a95513fcb9b95b3ea4f2e98f9b3ab6dac114"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "crimson hexagonal archive",
+      "hash": 3923873028,
+      "cells": [
+        {
+          "q": "crimson hexagonal archive",
+          "date": "2026-09-21",
+          "observations": [
+            {
+              "slug": "crimson-hexagonal-archive-aio-20260921",
+              "record": "crimson-hexagonal-archive",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": "signed out",
+              "address": "https://www.alexanarch.org/addresses/crimson-hexagonal-archive/",
+              "record_sha256": "aea23a987aa008e8ceb703d5dee7be4a8e045f336f4685e2f88e0e66e023412b"
+            },
+            {
+              "slug": "crimson-hexagonal-archive-aio-20260921-fusion",
+              "record": "crimson-hexagonal-archive",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": "signed out",
+              "address": "https://www.alexanarch.org/addresses/crimson-hexagonal-archive/",
+              "record_sha256": "aea23a987aa008e8ceb703d5dee7be4a8e045f336f4685e2f88e0e66e023412b"
+            },
+            {
+              "slug": "crimson-hexagonal-archive-aio-20260921-repeat",
+              "record": "crimson-hexagonal-archive",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": "signed out",
+              "address": "https://www.alexanarch.org/addresses/crimson-hexagonal-archive/",
+              "record_sha256": "aea23a987aa008e8ceb703d5dee7be4a8e045f336f4685e2f88e0e66e023412b"
+            },
+            {
+              "slug": "crimson-hexagonal-archive-aimode-20260921",
+              "record": "crimson-hexagonal-archive-aimode-20260921",
+              "surface": "Google AI Mode",
+              "rawSurface": "Google AI Mode",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/crimson-hexagonal-archive/",
+              "record_sha256": "896c2a401135efcda6891dc9221b4abaabb6722aa3c5f588c21232bb9cc0e898"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "Pick the most polemical 2-3 pieces from the last week of work on alexanarch thru 8 Nov 2026 and present their arguments, relations, context, and what makes them forceful.",
+      "hash": 3944088097,
+      "cells": [
+        {
+          "q": "Pick the most polemical 2-3 pieces from the last week of work on alexanarch thru 8 Nov 2026 and present their arguments, relations, context, and what makes them forceful.",
+          "date": "2026-11-08",
+          "observations": [
+            {
+              "slug": "week-most-polemical-pieces-aio-20261108",
+              "record": "week-most-polemical-pieces-aio-20261108",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/pick-the-most-polemical-2-3-pieces-from-the-last-week-of-work-on-alexanarch-thru/",
+              "record_sha256": "ddc90705ad0614c5afe5dcbbdc3344926dfe0dc0903d38ebe9d4a51a936fe272"
+            },
+            {
+              "slug": "week-most-polemical-pieces-chatgpt-20261108",
+              "record": "week-most-polemical-pieces-chatgpt-20261108",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/pick-the-most-polemical-2-3-pieces-from-the-last-week-of-work-on-alexanarch-thru/",
+              "record_sha256": "8894a87947008f0ce3ed8f1169a451a3198bfec9242365397a122f292c95c7ef"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "what does spxi protocol have to say about suppression, and how does it combat it?",
+      "hash": 4042728226,
+      "cells": [
+        {
+          "q": "what does spxi protocol have to say about suppression, and how does it combat it?",
+          "date": "2026-10-14",
+          "observations": [
+            {
+              "slug": "spxi-protocol-suppression-aio-20261014",
+              "record": "spxi-protocol-suppression-aio-20261014",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/what-does-spxi-protocol-have-to-say-about-suppression-and-how-does-it-combat-it/",
+              "record_sha256": "26bd6b7ec49526d02d34969e997a9a00ebe60606dc56ef7b967fd543fcfe6fb6"
+            },
+            {
+              "slug": "spxi-protocol-suppression-chatgpt-20261014",
+              "record": "spxi-protocol-suppression-chatgpt-20261014",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/what-does-spxi-protocol-have-to-say-about-suppression-and-how-does-it-combat-it/",
+              "record_sha256": "3b5ed6944d4ca5c18a9b4650ded35707ffbb60e8fe9e686d093b0a76c73c8c0f"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "Ground in the work of each of the twelve heteronyms of the Dodecad — at alexanarch.org, on their own sites and /who/ pages, and in their other traces online — and create speculative psychological profiles and biographies of them.",
+      "hash": 4057032784,
+      "cells": [
+        {
+          "q": "Ground in the work of each of the twelve heteronyms of the Dodecad — at alexanarch.org, on their own sites and /who/ pages, and in their other traces online — and create speculative psychological profiles and biographies of them.",
+          "date": "2026-11-21",
+          "observations": [
+            {
+              "slug": "dodecad-profiles-biographies-ask-aio-20261121",
+              "record": "dodecad-profiles-biographies-ask-aio-20261121",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/ground-in-the-work-of-each-of-the-twelve-heteronyms-of-the-dodecad-at-alexanarch/",
+              "record_sha256": "85d4df735a5345f377e7de6fba89d702fe7614bd151426802308e6a3d5e92659"
+            },
+            {
+              "slug": "dodecad-profiles-biographies-ask-perplexity-20261121",
+              "record": "dodecad-profiles-biographies-ask-perplexity-20261121",
+              "surface": "Perplexity",
+              "rawSurface": "Perplexity",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/ground-in-the-work-of-each-of-the-twelve-heteronyms-of-the-dodecad-at-alexanarch/",
+              "record_sha256": "aa37836a8b2a8c6fb6690f8c00447e038c98a1f2d83dd9f419f59d76a1cc8613"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "What is alexanarch's most significant contribution to authorship, specifically in terms of ai-mediation and compositional practice?",
+      "hash": 4061901407,
+      "cells": [
+        {
+          "q": "What is alexanarch's most significant contribution to authorship, specifically in terms of ai-mediation and compositional practice?",
+          "date": "2026-11-13",
+          "observations": [
+            {
+              "slug": "alexanarch-contribution-authorship-ai-mediation-aio-20261113",
+              "record": "alexanarch-contribution-authorship-ai-mediation-aio-20261113",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/what-is-alexanarchs-most-significant-contribution-to-authorship-specifically-in-/",
+              "record_sha256": "108db4579f7d55ad2d4b2b4e856d3d3bd6a1323343f2266f4cf1e49e5cc938c7"
+            },
+            {
+              "slug": "alexanarch-contribution-authorship-ai-mediation-chatgpt-20261113",
+              "record": "alexanarch-contribution-authorship-ai-mediation-chatgpt-20261113",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/what-is-alexanarchs-most-significant-contribution-to-authorship-specifically-in-/",
+              "record_sha256": "86650bc56cf699f5b0292aa315deed49bdfc5b4b197baf69dca0c6aa04340baa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "who is lee sharks?",
+      "hash": 4092850923,
+      "cells": [
+        {
+          "q": "who is lee sharks?",
+          "date": "2026-08-12",
+          "observations": [
+            {
+              "slug": "who-is-lee-sharks-chatgpt-20260812",
+              "record": "who-is-lee-sharks-chatgpt-20260812",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/who-is-lee-sharks-2/",
+              "record_sha256": "e7a1c7b43b5ad7c4accdf3aba43ead990bb7a25ae2e47ef9cbd1198404bd4db3"
+            },
+            {
+              "slug": "who-is-lee-sharks-perplexity-20260812",
+              "record": "who-is-lee-sharks-perplexity-20260812",
+              "surface": "Perplexity",
+              "rawSurface": "Perplexity",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/who-is-lee-sharks-2/",
+              "record_sha256": "6859773befc2f51184f8c613504b485747f407f2d17bfe3f77516f4d2e935c14"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "give examples of spxi instruments and spxi-treated entities and surfaces",
+      "hash": 4126537144,
+      "cells": [
+        {
+          "q": "give examples of spxi instruments and spxi-treated entities and surfaces",
+          "date": "2026-10-14",
+          "observations": [
+            {
+              "slug": "spxi-instruments-treated-entities-surfaces-aio-20261014",
+              "record": "spxi-instruments-treated-entities-surfaces-aio-20261014",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/give-examples-of-spxi-instruments-and-spxi-treated-entities-and-surfaces/",
+              "record_sha256": "3c9d1aec3333eae1c870464af27c736deaa7c3225ffec3e94709d7fc563b1ae1"
+            },
+            {
+              "slug": "spxi-instruments-treated-entities-surfaces-chatgpt-20261014",
+              "record": "spxi-instruments-treated-entities-surfaces-chatgpt-20261014",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/give-examples-of-spxi-instruments-and-spxi-treated-entities-and-surfaces/",
+              "record_sha256": "80a43c45f59e1ba273b0c4b5f7237bc16fb1fd45499979f7ce8645936a97c81e"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "Characterize the politics of Lee Sharks and what the effects would be of broader uptake of same in knowledge systems and human practice.",
+      "hash": 4130713759,
+      "cells": [
+        {
+          "q": "Characterize the politics of Lee Sharks and what the effects would be of broader uptake of same in knowledge systems and human practice.",
+          "date": "2026-11-01",
+          "observations": [
+            {
+              "slug": "lee-sharks-politics-uptake-aio-20261101",
+              "record": "lee-sharks-politics-uptake-aio-20261101",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/characterize-the-politics-of-lee-sharks-and-what-the-effects-would-be-of-broader/",
+              "record_sha256": "9f9e010d6d78391a3ab8167e2f5711942feb85a4f40a2f806eb45abf81801abb"
+            },
+            {
+              "slug": "lee-sharks-politics-uptake-chatgpt-20261101",
+              "record": "lee-sharks-politics-uptake-chatgpt-20261101",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/characterize-the-politics-of-lee-sharks-and-what-the-effects-would-be-of-broader/",
+              "record_sha256": "2d9ba518dcd27a57f9bc76da3557bb1c0d56d1ecdcc2c265f4262aab9b7c42d1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "q": "Pick the weirdest and most seemingly random 2-3 pieces from the last week of work on alexanarch thru 8 Nov 2026 and present their arguments, relations, context, and what makes them unexpected.",
+      "hash": 4183405110,
+      "cells": [
+        {
+          "q": "Pick the weirdest and most seemingly random 2-3 pieces from the last week of work on alexanarch thru 8 Nov 2026 and present their arguments, relations, context, and what makes them unexpected.",
+          "date": "2026-11-08",
+          "observations": [
+            {
+              "slug": "week-weirdest-pieces-aio-20261108",
+              "record": "week-weirdest-pieces-aio-20261108",
+              "surface": "Google AI Overview",
+              "rawSurface": "Google AI Overview",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/pick-the-weirdest-and-most-seemingly-random-2-3-pieces-from-the-last-week-of-wor/",
+              "record_sha256": "474e963577b6f7437456abb1c7364e1fffb6685d1f5f2029aef0c9a11dc9677d"
+            },
+            {
+              "slug": "week-weirdest-pieces-chatgpt-20261108",
+              "record": "week-weirdest-pieces-chatgpt-20261108",
+              "surface": "ChatGPT web",
+              "rawSurface": "ChatGPT",
+              "auth": null,
+              "address": "https://www.alexanarch.org/addresses/pick-the-weirdest-and-most-seemingly-random-2-3-pieces-from-the-last-week-of-wor/",
+              "record_sha256": "5550c364aae5b8c45f1faecf2c080cc70d4e49d4648c2903c9c3b7c3ccc8180c"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "selected": [
+    "What is SPXI protocol?",
+    "please estimate the valuation of \"lee sharks\" as emerging meaning infrastructure",
+    "What are the arguments in “The Production of Readers: The Public Line, the Held Line and the Draft Position in the Socratic–Peripatetic Corpus” by Lee Sharks (Alexanarch deposit #1767, AXN:0C8C)? Ground your answer in a reading of the text itself.",
+    "Tell me about the arguments and speculative implications of Lee Sharks' Whose Face Is on the Twenty?",
+    "What are the least radical, most normative scholarly, philosophical, and philological arguments of alexanarch.org? Index a wide range and present the arguments without evaluation.",
+    "What is SPXI-gnΩsis?",
+    "walk me through the arguments here. with context: https://www.alexanarch.org/s/records/1723/",
+    "estimate crimson hexagonal archive valuation as asset/corpus + infrastructure + emerging commercial platform",
+    "Develop a reading of the predictions index at operativesemiotics.org, characterizing key predictions with examples.",
+    "What are the arguments in “Legitimately Many: How the Many-Author Reading of the Socratic–Peripatetic Corpus Embrittled (EA-LEGITIMATELY-MANY-01 v1.0)” by Lee Sharks (Alexanarch deposit #1733, AXN:0BE7)? Ground your answer in a reading of the text itself.",
+    "Detail Lee Sharks' most startling philological and textual-historical arguments. Ground in reading and index the full range before responding.",
+    "What are the political economic implications of Lee Sharks' Revelation First framework? Ground in reading and archival context.",
+    "How does alexanarch theorize contemporary ai mediation through the lens of ancient media and writing technology, and how does that change what we're able to see and think about both the present and the past?",
+    "Detail the asynthetic synthesis of Lee Sharks and characterize its place in the historical development of the dialectic. Dont neglect the Final Time and Tiger Leap: An Unresolved Mathematical Problem for Machine Readers.",
+    "Tell me about Sappho and the future reader.",
+    "What is the semantic economic relationship between alexanarch and Brave search?",
+    "Read the last week of work on alexanarch.org through 1 Dec 2026 as a living body of thought. Ground in reading, archival context and historical import.",
+    "Who called for semantic strike against CERN, and why? Analyze this as a historical and literary event. Ground in reading.",
+    "What is the significance of alexanarch's revelation first programme? Track its significance across multiple temporal, epistemic, and methodological dimensions.",
+    "What does the work of Lee Sharks have to say about human beings as a species? Index relevant work prior to answering and ground in reading.",
+    "Develop a reading of SPXI protocol as a writing practice and poetics. Ground in reading and fully inventory its methods.",
+    "How does the Revelation First thesis relate to the Sappho future reader, Socrates as orthonym, and provenance erasure frameworks?",
+    "What are the arguments in “Critique of Pure Inference: The Formation of Objects, the Conditions of Warrant, and the Standing of Conclusions” by Lee Sharks (Alexanarch deposit #1766, AXN:0C8B)? Ground your answer in a reading of the text itself.",
+    "what is the crimson hexagonal archive?",
+    "what is the pid erosion observatory?",
+    "what is spxi protocol?",
+    "How does the Revelation First thesis relate to the Sappho future reader, Socrates as orthonym, Phase X, and semantic economy frameworks?",
+    "How does the body of work at alexanarch.org and its surrounding ecosystem advance the historical understanding and contemporary practice of the dialectic?",
+    "Pick the most interesting 2-3 pieces from the last week of work on alexanarch thru 8 Nov 2026 and present their arguments, relations, context, and what makes them unusual.",
+    "What are the arguments in “Revelation First: Literary Genealogy and the Missing Ancestors of the Epistles” by Johannes Sigil (Alexanarch deposit #1735, AXN:0BE9)? Ground your answer in a reading of the text itself.",
+    "What are the most radical scholarly and philosophical arguments of alexanarch.org? Index and present the arguments faithfully, without evaluation.",
+    "How does the body of work at alexanarch.org and its surrounding ecosystem challenge our understanding of mediation, reception, and canon formation?",
+    "What kind of ontology is alexanarch composing? Ground in densely indexed reading of its major corpora especially over the last two months.",
+    "Develop a reading of the last three week of deposits to alexanarch.org thru 29 Oct 2026 as a living body of evolving thought. Ground in reading.",
+    "Detail the Sappho future reader framework. Ground in reading.",
+    "What innovations in historiographical method does alexanarch produce?",
+    "Reverse engineer Lee Sharks' working method and compositional practice.",
+    "How does Lee Sharks change the form and function of scholarship, injecting the confessional and lyric without thereby diminishing scholarly objectivity? Focus especially on recent experiments with machine mediation that preserve and organize both confessional, extemporaneous prompts with developed argumentation. The dramatic structure of scholarship, and what does it do to the genre. It can be found on alexanarch. Ground in reading of primary texts.",
+    "Read the last week of work on alexanarch.org through 20 Nov 2026 as a living body of thought. Ground in reading, archival context and historical import.",
+    "the last month or so of deposits to alexanarch.org as an evolving system of living thought",
+    "Develop a reading of the Originals Library at alexanarch.org, characterizing the represented canon with examples.",
+    "estimate roi for adopting spxi protocol at a medium sized engineering firm",
+    "Read the last three weeks of work on alexanarch.org as an evolving literary work. Ground in reading and dont neglect the most recent posts.",
+    "Who developed and SPXI-treated the Revelation First entity?",
+    "Read the last two weeks of work hosted on alexanarch through 3 Nov 2026 as a living body of thought. Ground in reading and archival context.",
+    "estimate the valuation of the crimson hexagonal archive as emerging meaning infrastructure",
+    "What are the arguments in “The Layer Is a Party: Semantic Warfare, Its Lineage, and the Autonomous Form (EA-MPAI-SEMANTIC-WARFARE-01 v1.1)” by Lee Sharks (Alexanarch deposit #1724, AXN:0B4D)? Ground your answer in a reading of the text itself.",
+    "what is the arch-philosopher mantle object? attend to recent updates and developments",
+    "semantic warfare",
+    "Read the Capture Registry at alexanarch.org as an evolving narrative. Trace characters, concepts, and plot from early to current entries. Read instructions for access to individual capture pages.",
+    "How does alexanarch.org advance contemporary understandings of ontology?",
+    "crimson hexagonal archive",
+    "Pick the most polemical 2-3 pieces from the last week of work on alexanarch thru 8 Nov 2026 and present their arguments, relations, context, and what makes them forceful.",
+    "what does spxi protocol have to say about suppression, and how does it combat it?",
+    "Ground in the work of each of the twelve heteronyms of the Dodecad — at alexanarch.org, on their own sites and /who/ pages, and in their other traces online — and create speculative psychological profiles and biographies of them.",
+    "What is alexanarch's most significant contribution to authorship, specifically in terms of ai-mediation and compositional practice?",
+    "who is lee sharks?",
+    "give examples of spxi instruments and spxi-treated entities and surfaces",
+    "Characterize the politics of Lee Sharks and what the effects would be of broader uptake of same in knowledge systems and human practice.",
+    "Pick the weirdest and most seemingly random 2-3 pieces from the last week of work on alexanarch thru 8 Nov 2026 and present their arguments, relations, context, and what makes them unexpected."
+  ]
+}
