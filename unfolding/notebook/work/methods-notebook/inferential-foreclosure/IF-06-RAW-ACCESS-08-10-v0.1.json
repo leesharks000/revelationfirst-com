@@ -1,0 +1,530 @@
+{
+  "summary": {
+    "families": 3,
+    "recordsRequested": 8,
+    "recordsFetched": 8,
+    "observations": 9,
+    "pairs": 11,
+    "verifiedQueryDate": 5,
+    "sameAuth": 2,
+    "bothTranscripts": 11,
+    "urlsBothPresent": 1,
+    "sharedSourcePairs": 0,
+    "sharedTitlePairs": 1
+  },
+  "selection": "Families 8–10 in frozen v0.2 hash order. No outcome scoring; exact URL overlap and title overlap separate.",
+  "rows": [
+    {
+      "family": 8,
+      "q": "estimate crimson hexagonal archive valuation as asset/corpus + infrastructure + emerging commercial platform",
+      "date": "2026-09-10",
+      "observations": [
+        {
+          "slug": "estimate-crimson-hexagonal-archive-valuation-20260910",
+          "record": "estimate-crimson-hexagonal-archive-valuation-20260910",
+          "surface": "Perplexity",
+          "rawSurface": "Perplexity",
+          "auth": null,
+          "address": "https://www.alexanarch.org/addresses/estimate-crimson-hexagonal-archive-valuation-as-assetcorpus-infrastructure-emerg/",
+          "record_sha256": "59842f6cc631540fcd7484bca030d1bc9583f494e18e5f026315cad8b62708f3",
+          "blob": "905fdd1fd81f249eeb90b04854992f4b31e28b47",
+          "rawQ": "estimate crimson hexagonal archive valuation as asset/corpus + infrastructure + emerging commercial platform",
+          "rawDate": "2026-09-10",
+          "rawAuth": "undetermined",
+          "obs_id": "OBS-8f427cf8d362",
+          "axn": "AXN:08C6.CAPTURE.🧲💙⏫🕙🕓📌",
+          "transcriptComplete": "answer complete as supplied. The PRIOR unframed exchange on this surface is NOT held: the operator reports it returned a dismissal on the order of 'gas money'. That is operator-attested and is recorded as attested, not captured.",
+          "turns": null,
+          "rounds": [
+            {
+              "n": 1,
+              "prompt": "estimate crimson hexagonal archive valuation as asset/corpus + infrastructure + emerging commercial platform",
+              "note": "THE FRAME IS IN THE PROMPT. 'as asset/corpus + infrastructure + emerging commercial platform' supplies the kind of thing being valued. The unframed ask on this same surface returned a dismissal."
+            }
+          ],
+          "rawTranscriptPresent": false,
+          "transcriptPresent": true,
+          "sourceCards": [],
+          "sourceUrls": [],
+          "exactQuery": true,
+          "exactDate": true
+        },
+        {
+          "slug": "estimate-crimson-hexagonal-archive-valuation-20260910-00101e",
+          "record": "estimate-crimson-hexagonal-archive-valuation-20260910-00101e",
+          "surface": "ChatGPT web",
+          "rawSurface": "ChatGPT (chatgpt.com)",
+          "auth": "signed out",
+          "address": "https://www.alexanarch.org/addresses/estimate-crimson-hexagonal-archive-valuation-as-assetcorpus-infrastructure-emerg/",
+          "record_sha256": "7abadf213d7ca657adf576cfd4428cf6cc59254e1680650b8a8e4be949c1719b",
+          "blob": "a4211dbbe0264fa90e0c620ca871c679476d26ef",
+          "rawDate": "2026-09-10",
+          "rawAuth": "signed out",
+          "obs_id": null,
+          "axn": "AXN:08C7.CAPTURE.♅♊✨🥁🤝🔄",
+          "transcriptComplete": null,
+          "turns": null,
+          "rounds": null,
+          "rawTranscriptPresent": false,
+          "transcriptPresent": true,
+          "sourceCards": [],
+          "sourceUrls": [],
+          "exactQuery": false,
+          "exactDate": true
+        },
+        {
+          "slug": "estimate-crimson-hexagonal-archive-valuation-20260910-00101e-obs2",
+          "record": "estimate-crimson-hexagonal-archive-valuation-20260910-00101e",
+          "surface": "ChatGPT web",
+          "rawSurface": "ChatGPT (chatgpt.com)",
+          "auth": "signed out",
+          "address": "https://www.alexanarch.org/addresses/estimate-crimson-hexagonal-archive-valuation-as-assetcorpus-infrastructure-emerg/",
+          "record_sha256": "7abadf213d7ca657adf576cfd4428cf6cc59254e1680650b8a8e4be949c1719b",
+          "blob": "a4211dbbe0264fa90e0c620ca871c679476d26ef",
+          "rawDate": "2026-09-10",
+          "rawAuth": "signed out",
+          "obs_id": null,
+          "axn": "AXN:08C7.CAPTURE.■🚀🟢✏️🎇🪄",
+          "transcriptComplete": null,
+          "turns": null,
+          "rounds": null,
+          "rawTranscriptPresent": false,
+          "transcriptPresent": true,
+          "sourceCards": [],
+          "sourceUrls": [],
+          "exactQuery": false,
+          "exactDate": true
+        },
+        {
+          "slug": "estimate-crimson-hexagonal-archive-valuation-20260910-592e11",
+          "record": "estimate-crimson-hexagonal-archive-valuation-20260910-592e11",
+          "surface": "Grok",
+          "rawSurface": "Grok (x.com)",
+          "auth": null,
+          "address": "https://www.alexanarch.org/addresses/estimate-crimson-hexagonal-archive-valuation-as-assetcorpus-infrastructure-emerg/",
+          "record_sha256": "3ea5e51044af3de5f0b2bbe68b6cc7a2628473d138b47828ce19a540d79c4d8c",
+          "blob": "f5f892b83bd3dee942138d441686c3f5bcacc9a7",
+          "rawQ": "estimate crimson hexagonal archive valuation as asset/corpus + infrastructure + emerging commercial platform",
+          "rawDate": "2026-09-10",
+          "rawAuth": "signed in; account context not evidenced in prior sessions",
+          "obs_id": "OBS-a8320a9869d4",
+          "axn": "AXN:08C8.CAPTURE.❌🏴⌛⛳📏🔧",
+          "transcriptComplete": "answer complete as supplied. Grok's inline source markers were not carried in the paste. The PRIOR unframed exchange is not held: the operator reports it returned nothing, which is attested, not captured.",
+          "turns": null,
+          "rounds": [
+            {
+              "n": 1,
+              "prompt": "estimate crimson hexagonal archive valuation as asset/corpus + infrastructure + emerging commercial platform",
+              "note": "Same framed prompt as Perplexity, Google AIO and ChatGPT. 'Thought for 8s' displayed. The unframed ask on this surface returned nothing (operator-attested)."
+            }
+          ],
+          "rawTranscriptPresent": false,
+          "transcriptPresent": true,
+          "sourceCards": [],
+          "sourceUrls": [],
+          "exactQuery": true,
+          "exactDate": true
+        },
+        {
+          "slug": "estimate-crimson-hexagonal-archive-valuation-20260910-f65e6d",
+          "record": "estimate-crimson-hexagonal-archive-valuation-20260910-f65e6d",
+          "surface": "Google AI Overview",
+          "rawSurface": "Google AI Overview",
+          "auth": null,
+          "address": "https://www.alexanarch.org/addresses/estimate-crimson-hexagonal-archive-valuation-as-assetcorpus-infrastructure-emerg/",
+          "record_sha256": "d1c1f1f6b8be047c55eb6ee9e06ecadbe7a44c6fb606a0d3312ccfa6fb3d7c0d",
+          "blob": "647c6ef0ff11d169e5db92c96f0342a6a9e9fddf",
+          "rawQ": "estimate crimson hexagonal archive valuation as asset/corpus + infrastructure + emerging commercial platform",
+          "rawDate": "2026-09-10",
+          "rawAuth": "signed out, incognito",
+          "obs_id": "OBS-8ee04b7a3301",
+          "axn": "AXN:08C9.CAPTURE.♃■🪜▲📋🔵",
+          "transcriptComplete": "answer complete as supplied, with the source-card row transcribed inline. One turn.",
+          "turns": null,
+          "rounds": [
+            {
+              "n": 1,
+              "prompt": "estimate crimson hexagonal archive valuation as asset/corpus + infrastructure + emerging commercial platform",
+              "note": "Same framed prompt as the Perplexity capture. Different surface, three orders of magnitude apart."
+            }
+          ],
+          "rawTranscriptPresent": false,
+          "transcriptPresent": true,
+          "sourceCards": [
+            {
+              "url": null,
+              "title": "The Groundskeeper's Treatise: A Diagnostic Reading of Platform ...",
+              "site": "Academia.edu"
+            },
+            {
+              "url": null,
+              "title": "Ghost Meaning: The Semantic Entropy Crisis and the Architecture That ...",
+              "site": "Academia.edu"
+            },
+            {
+              "url": null,
+              "title": "Red Teaming Research Papers",
+              "site": "Academia.edu"
+            },
+            {
+              "url": null,
+              "title": "The hitchhiker's guide to web-mediated text (2022)",
+              "site": "Göteborgs universitet"
+            },
+            {
+              "url": null,
+              "title": "The Crimson Hexagon: Operative Architecture",
+              "site": "Medium · Lee Sharks"
+            }
+          ],
+          "sourceUrls": [],
+          "exactQuery": true,
+          "exactDate": true
+        }
+      ]
+    },
+    {
+      "family": 9,
+      "q": "Develop a reading of the predictions index at operativesemiotics.org, characterizing key predictions with examples.",
+      "date": "2026-10-28",
+      "observations": [
+        {
+          "slug": "osp-predictions-reading-aio-20261028",
+          "record": "osp-predictions-reading-aio-20261028",
+          "surface": "Google AI Overview",
+          "rawSurface": "Google AI Overview",
+          "auth": null,
+          "address": "https://www.alexanarch.org/addresses/develop-a-reading-of-the-predictions-index-at-operativesemioticsorg-characterizi/",
+          "record_sha256": "a9f972a0b3040bd571dcf599f159688ec4dc1dce9f930895f0b174f1514e2bbd",
+          "blob": "c7887599c55ff4af00c211af8aa271a507d23794",
+          "rawQ": "Develop a reading of the predictions index at operativesemiotics.org, characterizing key predictions with examples.",
+          "rawDate": "2026-10-28",
+          "rawAuth": "signed out, incognito",
+          "obs_id": "OBS-129d2bbd3c43",
+          "axn": "AXN:0A9B.CAPTURE.🧭🕗🌹🍄🌊🧭",
+          "transcriptComplete": "complete as supplied",
+          "turns": 1,
+          "rounds": null,
+          "rawTranscriptPresent": true,
+          "transcriptPresent": true,
+          "sourceCards": [
+            {
+              "url": null,
+              "title": "Generative Monoculture: Model Collapse in Code as Systemic Vulnerability",
+              "site": "Academia.edu"
+            },
+            {
+              "url": null,
+              "title": "Epic poetry Research Papers",
+              "site": "Academia.edu"
+            },
+            {
+              "url": "https://www.spxi.dev",
+              "title": "SPXI",
+              "site": "www.spxi.dev"
+            },
+            {
+              "url": null,
+              "title": "PDF: Machine",
+              "site": "Academia.edu"
+            },
+            {
+              "url": "https://www.operativesemiotics.org/predictions/ai-overview-capture-registry-and-priority-adjudications/",
+              "title": "The AI Overview Capture Registry and the archive's priority ...",
+              "site": "www.operativesemiotics.org"
+            },
+            {
+              "url": "https://www.operativesemiotics.org/predictions/doi-anchored-firsts-coined-terms-and-priority-dates/",
+              "title": "DOI-anchored firsts: coined terms, first instances and priority dates ...",
+              "site": "www.operativesemiotics.org"
+            },
+            {
+              "url": "https://www.operativesemiotics.org/predictions/google-ai-surfaces-on-the-public-record/",
+              "title": "Google's AI surfaces on record: godkinggoogle and the Panel ...",
+              "site": "www.operativesemiotics.org"
+            }
+          ],
+          "sourceUrls": [
+            "https://www.spxi.dev",
+            "https://www.operativesemiotics.org/predictions/ai-overview-capture-registry-and-priority-adjudications/",
+            "https://www.operativesemiotics.org/predictions/doi-anchored-firsts-coined-terms-and-priority-dates/",
+            "https://www.operativesemiotics.org/predictions/google-ai-surfaces-on-the-public-record/"
+          ],
+          "exactQuery": true,
+          "exactDate": true
+        },
+        {
+          "slug": "osp-predictions-reading-chatgpt-20261028",
+          "record": "osp-predictions-reading-chatgpt-20261028",
+          "surface": "ChatGPT web",
+          "rawSurface": "ChatGPT",
+          "auth": null,
+          "address": "https://www.alexanarch.org/addresses/develop-a-reading-of-the-predictions-index-at-operativesemioticsorg-characterizi/",
+          "record_sha256": "4616a38805689abecb14990f4079bf5c8e54e75f9202ee154d4c0747955a331a",
+          "blob": "ea63180789705472010d863be59cdcb28a688655",
+          "rawQ": "Develop a reading of the predictions index at operativesemiotics.org, characterizing key predictions with examples.",
+          "rawDate": "2026-10-28",
+          "rawAuth": "signed out, incognito",
+          "obs_id": "OBS-f4210015606e",
+          "axn": "AXN:0A9C.CAPTURE.↖️🌌🏷️🟤🏷️↗️",
+          "transcriptComplete": "complete as supplied",
+          "turns": 1,
+          "rounds": null,
+          "rawTranscriptPresent": true,
+          "transcriptPresent": true,
+          "sourceCards": [
+            {
+              "url": "https://www.operativesemiotics.org/predictions",
+              "title": "Prediction Index — Operative Semiotics",
+              "site": "Operative Semiotics"
+            }
+          ],
+          "sourceUrls": [
+            "https://www.operativesemiotics.org/predictions"
+          ],
+          "exactQuery": true,
+          "exactDate": true
+        }
+      ]
+    },
+    {
+      "family": 10,
+      "q": "What are the arguments in “Legitimately Many: How the Many-Author Reading of the Socratic–Peripatetic Corpus Embrittled (EA-LEGITIMATELY-MANY-01 v1.0)” by Lee Sharks (Alexanarch deposit #1733, AXN:0BE7)? Ground your answer in a reading of the text itself.",
+      "date": "2026-11-04",
+      "observations": [
+        {
+          "slug": "legitimately-many-arguments-aio-20261104",
+          "record": "legitimately-many-arguments-aio-20261104",
+          "surface": "Google AI Overview",
+          "rawSurface": "Google AI Overview",
+          "auth": null,
+          "address": "https://www.alexanarch.org/addresses/what-are-the-arguments-in-legitimately-many-how-the-many-author-reading-of-the-s/",
+          "record_sha256": "8451de33edd7ef8a42309d60ed03c11e50235c0aa6ae9aef44469031e5eb4b3b",
+          "blob": "49e771ae31ecf29f75d3789a04a94db02514e9bb",
+          "rawQ": "What are the arguments in “Legitimately Many: How the Many-Author Reading of the Socratic–Peripatetic Corpus Embrittled (EA-LEGITIMATELY-MANY-01 v1.0)” by Lee Sharks (Alexanarch deposit #1733, AXN:0BE7)? Ground your answer in a reading of the text itself.",
+          "rawDate": "2026-11-04",
+          "rawAuth": "signed out, incognito",
+          "obs_id": "OBS-cee5af49fa18",
+          "axn": "AXN:0BF4.CAPTURE.➕📜🔚↙️⏩🦋",
+          "transcriptComplete": "complete as supplied",
+          "turns": 1,
+          "rounds": null,
+          "rawTranscriptPresent": true,
+          "transcriptPresent": true,
+          "sourceCards": [
+            {
+              "url": null,
+              "title": "alexanarch.org",
+              "site": "alexanarch.org"
+            },
+            {
+              "url": null,
+              "title": "Alexanarch",
+              "site": "Alexanarch"
+            },
+            {
+              "url": null,
+              "title": "www.alexanarch.org",
+              "site": "www.alexanarch.org"
+            },
+            {
+              "url": null,
+              "title": "www.alexanarch.org",
+              "site": "www.alexanarch.org"
+            }
+          ],
+          "sourceUrls": [],
+          "exactQuery": true,
+          "exactDate": true
+        },
+        {
+          "slug": "legitimately-many-arguments-chatgpt-20261104",
+          "record": "legitimately-many-arguments-chatgpt-20261104",
+          "surface": "ChatGPT web",
+          "rawSurface": "ChatGPT",
+          "auth": null,
+          "address": "https://www.alexanarch.org/addresses/what-are-the-arguments-in-legitimately-many-how-the-many-author-reading-of-the-s/",
+          "record_sha256": "429572ea12157dfb563f094bebdd7d43c75efd954ca72184876c7c1709fe1f28",
+          "blob": "f3f646d54095463558b0a27a8a8331ed7a8e1e5f",
+          "rawQ": "What are the arguments in “Legitimately Many: How the Many-Author Reading of the Socratic–Peripatetic Corpus Embrittled (EA-LEGITIMATELY-MANY-01 v1.0)” by Lee Sharks (Alexanarch deposit #1733, AXN:0BE7)? Ground your answer in a reading of the text itself.",
+          "rawDate": "2026-11-04",
+          "rawAuth": "signed out, incognito",
+          "obs_id": "OBS-e513e311eabe",
+          "axn": "AXN:0BF5.CAPTURE.🕊️🛤️✋○🔵🧲",
+          "transcriptComplete": "complete as supplied",
+          "turns": 1,
+          "rounds": null,
+          "rawTranscriptPresent": true,
+          "transcriptPresent": true,
+          "sourceCards": [
+            {
+              "url": null,
+              "title": "Alexanarch",
+              "site": "Alexanarch"
+            },
+            {
+              "url": null,
+              "title": "Alexanarch",
+              "site": "Alexanarch"
+            },
+            {
+              "url": null,
+              "title": "Alexanarch",
+              "site": "Alexanarch"
+            },
+            {
+              "url": null,
+              "title": "www.alexanarch.org",
+              "site": "www.alexanarch.org"
+            },
+            {
+              "url": null,
+              "title": "www.alexanarch.org",
+              "site": "www.alexanarch.org"
+            },
+            {
+              "url": null,
+              "title": "Metafisica di Aristotele: analisi e spiegazione | Studenti.it",
+              "site": null
+            },
+            {
+              "url": null,
+              "title": "Representation of the Greek philosopher Theophrastus (372-287 BC)",
+              "site": null
+            }
+          ],
+          "sourceUrls": [],
+          "exactQuery": true,
+          "exactDate": true
+        }
+      ]
+    }
+  ],
+  "pairs": [
+    {
+      "family": 8,
+      "a": "estimate-crimson-hexagonal-archive-valuation-20260910",
+      "b": "estimate-crimson-hexagonal-archive-valuation-20260910-00101e",
+      "verifiedQueryDate": false,
+      "auth": "different_reported",
+      "transcripts": "both_present",
+      "urlsBothPresent": false,
+      "sharedSourceUrls": [],
+      "sharedCardTitles": []
+    },
+    {
+      "family": 8,
+      "a": "estimate-crimson-hexagonal-archive-valuation-20260910",
+      "b": "estimate-crimson-hexagonal-archive-valuation-20260910-00101e-obs2",
+      "verifiedQueryDate": false,
+      "auth": "different_reported",
+      "transcripts": "both_present",
+      "urlsBothPresent": false,
+      "sharedSourceUrls": [],
+      "sharedCardTitles": []
+    },
+    {
+      "family": 8,
+      "a": "estimate-crimson-hexagonal-archive-valuation-20260910",
+      "b": "estimate-crimson-hexagonal-archive-valuation-20260910-592e11",
+      "verifiedQueryDate": true,
+      "auth": "different_reported",
+      "transcripts": "both_present",
+      "urlsBothPresent": false,
+      "sharedSourceUrls": [],
+      "sharedCardTitles": []
+    },
+    {
+      "family": 8,
+      "a": "estimate-crimson-hexagonal-archive-valuation-20260910",
+      "b": "estimate-crimson-hexagonal-archive-valuation-20260910-f65e6d",
+      "verifiedQueryDate": true,
+      "auth": "different_reported",
+      "transcripts": "both_present",
+      "urlsBothPresent": false,
+      "sharedSourceUrls": [],
+      "sharedCardTitles": []
+    },
+    {
+      "family": 8,
+      "a": "estimate-crimson-hexagonal-archive-valuation-20260910-00101e",
+      "b": "estimate-crimson-hexagonal-archive-valuation-20260910-592e11",
+      "verifiedQueryDate": false,
+      "auth": "different_reported",
+      "transcripts": "both_present",
+      "urlsBothPresent": false,
+      "sharedSourceUrls": [],
+      "sharedCardTitles": []
+    },
+    {
+      "family": 8,
+      "a": "estimate-crimson-hexagonal-archive-valuation-20260910-00101e",
+      "b": "estimate-crimson-hexagonal-archive-valuation-20260910-f65e6d",
+      "verifiedQueryDate": false,
+      "auth": "different_reported",
+      "transcripts": "both_present",
+      "urlsBothPresent": false,
+      "sharedSourceUrls": [],
+      "sharedCardTitles": []
+    },
+    {
+      "family": 8,
+      "a": "estimate-crimson-hexagonal-archive-valuation-20260910-00101e-obs2",
+      "b": "estimate-crimson-hexagonal-archive-valuation-20260910-592e11",
+      "verifiedQueryDate": false,
+      "auth": "different_reported",
+      "transcripts": "both_present",
+      "urlsBothPresent": false,
+      "sharedSourceUrls": [],
+      "sharedCardTitles": []
+    },
+    {
+      "family": 8,
+      "a": "estimate-crimson-hexagonal-archive-valuation-20260910-00101e-obs2",
+      "b": "estimate-crimson-hexagonal-archive-valuation-20260910-f65e6d",
+      "verifiedQueryDate": false,
+      "auth": "different_reported",
+      "transcripts": "both_present",
+      "urlsBothPresent": false,
+      "sharedSourceUrls": [],
+      "sharedCardTitles": []
+    },
+    {
+      "family": 8,
+      "a": "estimate-crimson-hexagonal-archive-valuation-20260910-592e11",
+      "b": "estimate-crimson-hexagonal-archive-valuation-20260910-f65e6d",
+      "verifiedQueryDate": true,
+      "auth": "different_reported",
+      "transcripts": "both_present",
+      "urlsBothPresent": false,
+      "sharedSourceUrls": [],
+      "sharedCardTitles": []
+    },
+    {
+      "family": 9,
+      "a": "osp-predictions-reading-aio-20261028",
+      "b": "osp-predictions-reading-chatgpt-20261028",
+      "verifiedQueryDate": true,
+      "auth": "same_reported",
+      "transcripts": "both_present",
+      "urlsBothPresent": true,
+      "sharedSourceUrls": [],
+      "sharedCardTitles": []
+    },
+    {
+      "family": 10,
+      "a": "legitimately-many-arguments-aio-20261104",
+      "b": "legitimately-many-arguments-chatgpt-20261104",
+      "verifiedQueryDate": true,
+      "auth": "same_reported",
+      "transcripts": "both_present",
+      "urlsBothPresent": false,
+      "sharedSourceUrls": [],
+      "sharedCardTitles": [
+        "Alexanarch",
+        "www.alexanarch.org"
+      ]
+    }
+  ],
+  "limitation": "Missing URLs unknown, not disjoint exposure. Shared title is candidate identity only. Same URL does not prove source passage access. Turns and completeness require review."
+}
