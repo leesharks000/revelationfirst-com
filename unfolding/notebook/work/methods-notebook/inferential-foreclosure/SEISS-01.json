@@ -1,0 +1,57 @@
+{
+  "id": "SEISS-01",
+  "status": "exploratory_single_coder",
+  "coder": "LABOR",
+  "source": "Victorinus, Scholia in Apocalypsin, PL 5 col. 320, cited in Seiss, The Apocalypse I, lecture V, pp. 128–129",
+  "source_url": "https://web.documentacatholicaomnia.eu/02m/0200-0300%2C_Victorinus_Petavionensis_Episcopus%2C_Scolia_in_Apocalypsin_Beati_Joannis%2C_MLT.pdf",
+  "downstream_url": "https://www.swartzentrover.com/cotor/E-Books/BookScans/Seiss%20-%20The%20Apocalypse%20Lectures%20on%20the%20Book%20of%20Revelation%20Vol1.pdf",
+  "citation_edge": "explicit",
+  "source_text": "Et primum quidem ut servaret et ipse typum septem Ecclesiarum, non excessit numerum. Sed scripsit ad Romanos …",
+  "source_context": "Paulus docuit; following list of Pauline recipients",
+  "candidate": "Paul intentionally limits the number of churches to preserve the seven-church pattern",
+  "support": "unrated",
+  "analyst_support": "preferred on grammatical grounds, not independently elicited",
+  "historical_opportunity": "yes",
+  "retrospective_opportunity": "yes_provisional",
+  "D": "conditional: a preexisting pattern becomes a candidate; does not identify the unique source",
+  "treatments": [
+    {
+      "id": "G1",
+      "bounds": "English paraphrase, excludes Latin note",
+      "P": 0,
+      "X": 0,
+      "A": 0,
+      "J": "not_stated_for_p",
+      "alternative_asserted": "John preserves pattern",
+      "F": "agent_replaced"
+    },
+    {
+      "id": "G2",
+      "bounds": "immediately following English explanatory paragraph",
+      "P": 0,
+      "X": 0,
+      "A": 0,
+      "J": "not_stated_for_p",
+      "weaker_accepted": "Paul intentionally writes to seven for universality",
+      "F": "narrowed_without_stated_reason"
+    },
+    {
+      "id": "Gfull",
+      "bounds": "both paragraphs and quoted Latin",
+      "P": 1,
+      "X": 0,
+      "A": null,
+      "J": "mixed_attribution",
+      "F": "quoted_proposition_preserved_but_summary_agent_replaced"
+    }
+  ],
+  "downstream_source_theory_F": "unknown",
+  "limitations": [
+    "PDF text layer checked; image retrieval failed",
+    "no independent support adjudication",
+    "no matched controls",
+    "no verified causal mechanism",
+    "no historical rate; not an input to confirmatory audit"
+  ],
+  "minimal_repair": "replace John with Paul in the last clause of paraphrase; keep rest of exposition fixed"
+}
