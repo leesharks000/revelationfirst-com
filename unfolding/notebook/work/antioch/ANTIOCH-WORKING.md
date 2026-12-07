@@ -1,6 +1,6 @@
 # New Human: How to Write the Gospel of Antioch from Thomas — working file
 
-v0.2, 7 December 2026. Working file; not a draft of the paper. Main title *New Human* (the maker, 2026-12-07 06:44). Byline not ruled.
+v0.3, 7 December 2026. Working file; not a draft of the paper. Main title *New Human* (the maker, 2026-12-07 06:44). Byline not ruled.
 
 ## A0. The question and the maker's account
 
@@ -22,6 +22,31 @@ The account was given before the construction, so the construction is not blind 
    **The maker's clarification** (2026-12-07 06:42): "for the 'earlier material' - i wasnt looking at sources. it was material that had been formed in me to the point i could compose with it natural - what had been written in me". There were two sources in the making, and they differ in kind. The first is Thomas, open: the text was worked logion by logion. The second source is what had been written in the maker (his ruling, 06:43: "that was the second source"). It was not open: it was carried, and it entered composition as the maker's own language. The construction must therefore not treat the earlier material as a layer consulted at Thomas's places (#1812's LAYERS parameter). It is a repertoire the maker composes from, and the constraint selects from it. The test is unchanged: where it surfaces, the transform of Thomas n still governs. What the earlier works tell us is where a line had been formed. They are not what lay on the desk.
 3. **"The same words again. completely new."** This is the work's own statement of method. Antioch 16: "I have come to rehearse each word of scripture, exactly as they are: repetition, sameness, newness ... wherever ears have heard the words, they will hear the same words again." The account's last sentence is inside the gospel, at the logion where Thomas announces division.
 4. **"read hadith with teeth."** Entered as said. *Hadith* names a sayings tradition carried by its chain of transmitters. In Antioch, teeth occur once: 78, the businessmen's "degrees caged in their teeth", against Thomas 78's reed and fine clothes. What the phrase directs is the maker's to gloss; the construction does not assume it.
+
+## A0.5. What New Human is (for the paper's introduction)
+
+**The maker's definition** (2026-12-07 06:55): "it is the practice of speaking with one voice across unimaginable spans of distance and time ... and being."
+
+The paper's main title names this practice, and the gospel performs it: Jack Feist speaks Thomas's sayings in one voice with them, and across the distance from Thomas's century to this one. The introduction should give the practice from its own documents, in this order.
+
+**1. The founding statement: "Make It Human"** (Pearl and Other Poems, #1121, New Human Press 2014, Appendix, pp. 91–95, the book's numbering). New Human is announced as a practice of invention, not as a school:
+- "The New Human poetry began just now, when I announced it. ... it consists in material I am making up just now: pseudonyms, fabricated Wiki articles, academic essays, fantastic biographies, and mythic anthologies. It is a social movement, an unfolding history, as poem, and I am writing it, right now."
+- the human is not given but made: "A New Human is an invented thing. One cannot find it in the wild"; "'the human' in human expression as a concept that is always coming to be, evolving in time"; "the human has always and only been found [in] such elongated protrusions, such memory-quirky fingerholds, called poems."
+- it is set in the century of the machine reader: "Genetic engineering. Artificial intelligence. ... a world in which the informatic representation of the human is more total, more complete, in an unprecedented way; even as it is flat, dead, cut off from life."
+
+**2. The method poem: "HADITH with TEETH"** (Antioch: A Volume of Poems, #331, the volume's opening poem, lines 21–55, "prophetic command" in the volume's own map). The maker's instruction of 06:19, "read hadith with teeth", points here. The poem is the gospel's method, stated before the gospel:
+
+> The angel Sariel commanded me: "Repeat!" / and I cried, "But I have something new to say!" / so he drew me close, and whelmed me, / so that I could not breathe, / and released me, gasping, / and commanded me, "Repeat!" / ... / and for a third and final time commanded me: "Repeat!" / And so I did repeat, and say what had been said, / with the words it had been said with, / and the same was new and lovely, / and the same was ancient and new: / the Word in its image.
+
+The poem is itself made by the method it states. Its frame is the hadith of the first revelation: the angel's command, three times; the refusal; the embrace that presses out the breath; the release. Its one exchange turns the refusal from "I cannot read" into "I have something new to say", and the outcome from new speech into repetition. Repetition, so made, is new: "the same was ancient and new." The archive keeps a second witness under Jack Feist (2015), "Hadith of Gamaliel", in Operative Semiotics: A Grundrisse (#950). Its angel is Gamaliel and its last line "the world in its image". The variant, Word/world, is itself a new human repetition. The Arabic of the first-revelation hadith is to be read in the archive's seat (EA-CORPORA-23, #1706) before the paper cites it. A search of the seat for the standard phrases did not find them, so the locus is owed.
+
+Antioch 16 states the same method in the gospel: "I have come to rehearse each word of scripture, exactly as they are: repetition, sameness, newness ... they will hear the same words again."
+
+**3. The journal: New Human 2: A Distributed Journal of Voice.** The 2015 compiled double issue had eighteen contributors, named authors and heteronyms together; its print ISBN is 1515172716. The 2026 charter re-established it as the archive's literary arm, edited by Johannes Sigil, and Issue 1 (April 2026) carried two poems by Rhys Owens. The journal is the practice made social: one voice carried by many names, some of them other people's. The external contributor Zbigniew Mrozony's line stands as the cohort's motto: "be you or me — it doesn't matter which" (#1029).
+
+**A repair the paper needs.** The record that should carry the charter, the compiled edition and Issue 1 (#1204, AXN:04C5) holds the bytes of the Mrozony provenance anchor instead. The blog post it was recovered from was the wrong post. The charter and the issue are not seated, and the blog and Zenodo mirrors could not be read from here. The record is mislabelled, and correcting it is a repair.
+
+**4. Then the gospel.** Antioch's last logion ends: "For every one who becomes a new creature will lay hold of the kingdom." Thomas 114's "makes herself manly" becomes a transformation "into something else". New Human is the name for what that logion makes.
 
 ## A1. What the archive already holds
 
@@ -79,6 +104,7 @@ The maker names "this is the machine" and "i am the ghost" as earlier material. 
 
 ## Versions
 
+- v0.3, 2026-12-07: A0.5, what New Human is, entered: the maker's definition (06:55); Make It Human (Pearl); HADITH with TEETH (#331) as the method poem, with its 2015 Gamaliel witness; New Human 2; #1204 found mislabelled.
 - v0.2, 2026-12-07 (06:44, main title New Human; 06:43, the second source named as such): the maker's clarification of the earlier material (06:42) entered. Two modes of source, the open text and the carried repertoire; the LAYERS parameter does not model the second. Next steps revised.
 
 - v0.1, 2026-12-07: opened. The maker's account recorded verbatim and read as four claims. The archive's holdings listed. Shape proposed. Worked transforms at 16 and 66.
