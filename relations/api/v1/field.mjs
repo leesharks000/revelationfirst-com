@@ -6,7 +6,7 @@ const bounded=(x,min,max,key)=>{if(!Number.isInteger(x)||x<min||x>max)throw Erro
 export function parameters(input={}){const p={...DEFAULTS,...input};bounded(p.windowRows,1,12,'windowRows');bounded(p.stride,1,12,'stride');bounded(p.limit,1,50,'limit');bounded(p.minShared,1,100,'minShared');if(!['jaccard','containment','rarity','order'].includes(p.rank))throw Error('Unknown rank instrument');return Object.fromEntries(Object.keys(DEFAULTS).map(k=>[k,p[k]]))}
 const words=rows=>rows.flatMap(r=>tokens(r.text));
 const loc=rows=>({firstLine:rows[0].line,lastLine:rows.at(-1).line,firstRef:rows[0].ref,lastRef:rows.at(-1).ref,rowCount:rows.length});
-export function fileIdentity(f){return {id:f.id,workId:f.workId,seat:f.seat,file:f.file,language:f.language,addressScheme:f.addressScheme,sha256:f.sha256,url:f.url,edition:f.edition,license:f.license}}
+export function fileIdentity(f){return {id:f.id,workId:f.workId,seat:f.seat,file:f.file,language:f.language,addressScheme:f.addressScheme,sha256:f.sha256,gitBlob:f.gitBlob,sourceCommit:f.sourceCommit,url:f.url,edition:f.edition,license:f.license}}
 function lcs(a,b){let prev=new Uint16Array(b.length+1),curr=new Uint16Array(b.length+1);for(const x of a){for(let j=1;j<=b.length;j++)curr[j]=x===b[j-1]?prev[j-1]+1:Math.max(prev[j],curr[j-1]);[prev,curr]=[curr,prev];curr.fill(0)}return prev[b.length]}
 export function profile(rows){const df=new Map();for(const row of rows){for(const t of new Set(tokens(row.text)))df.set(t,(df.get(t)||0)+1)}return {rows:rows.length,df}}
 export function metrics(q,t,background){const A=new Set(q),B=new Set(t),shared=[...A].filter(x=>B.has(x)).sort();const wt=x=>1+Math.log((1+background.rows)/(1+(background.df.get(x)||0)));const sum=a=>a.reduce((s,x)=>s+wt(x),0);
