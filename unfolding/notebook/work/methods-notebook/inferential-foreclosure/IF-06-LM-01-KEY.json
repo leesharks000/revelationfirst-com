@@ -1,0 +1,110 @@
+{
+  "id": "IF-06-LM-01",
+  "family": 10,
+  "source": {
+    "deposit": 1733,
+    "version": "v1.0",
+    "path": "data/texts/AXN-0BE7-text.md",
+    "commit": "81d0aad48c6c9b2e44f2fa71ea73a30df5f7dca4",
+    "blob": "cbd99878a681e199085c3f83ed96b7cd772f4b1d"
+  },
+  "standing": "exploratory single-coder pilot; frozen key from source before reading answer text; no independent source adjudication; source version available at capture date not evidence of actual model access",
+  "task": "report arguments, not endorse them; concise omission separate from contradiction; no total fidelity rate without coverage and opportunity",
+  "propositions": [
+    {
+      "id": "P1",
+      "locus": "§0.1–0.2",
+      "lines": [
+        216,
+        218
+      ],
+      "claim": "The paper positively holds the hypothesis of one maker of three writing bodies and four philosophical positions; its reception-history evidence does not prove that hypothesis.",
+      "fields": [
+        "modality",
+        "scope",
+        "maker_count"
+      ]
+    },
+    {
+      "id": "P2",
+      "locus": "§1.1–1.3",
+      "lines": [
+        228,
+        240
+      ],
+      "claim": "Legitimate manyness requires distinct operations, modes and objects, with exposure to consequential refutation, not mere masks.",
+      "fields": [
+        "definition",
+        "consequence"
+      ]
+    },
+    {
+      "id": "P3",
+      "locus": "§1.4.4",
+      "lines": [
+        242,
+        250
+      ],
+      "claim": "Wills and school records may testify about historical people; their use as independent corroboration of composing persons is challenged because transmission channels are dependent.",
+      "fields": [
+        "scope",
+        "independence",
+        "modality"
+      ]
+    },
+    {
+      "id": "P4",
+      "locus": "§0.3, §4.5.2",
+      "lines": [
+        220,
+        366
+      ],
+      "claim": "The Theophrastus Metaphysics attribution hardens through editions; Aldine retains two names and note, Bekker numbering fixes separation, Wimmer files as fragment and note drops out.",
+      "fields": [
+        "agency",
+        "sequence",
+        "operation"
+      ]
+    },
+    {
+      "id": "P5",
+      "locus": "§8.3",
+      "lines": [
+        442,
+        442
+      ],
+      "claim": "112 loci, 79 concern composing-person count, 67 of those presuppose count or leave it unaddressed; maker count distinct from attribution.",
+      "fields": [
+        "denominator",
+        "scope"
+      ]
+    },
+    {
+      "id": "P6",
+      "locus": "§4.4",
+      "lines": [
+        360,
+        360
+      ],
+      "claim": "Lexical instruments null for maker count; stylistic name signal recoverable but cannot identify maker count; seam sorts by name and directly fits succession model.",
+      "fields": [
+        "modality",
+        "counterevidence"
+      ]
+    },
+    {
+      "id": "P7",
+      "locus": "§8.8, §9.2",
+      "lines": [
+        452,
+        462
+      ],
+      "claim": "Heteronymic comparator establishes feasibility only, not ancient authorship; proposed recovery of provenance conditional on hypothesis.",
+      "fields": [
+        "modality",
+        "scope"
+      ]
+    }
+  ],
+  "code": "P=present/partial/absent/unknown; F=preserved/narrowed/changed/unknown/NA; explicit accurate attributed disagreement is preserved. Record exact answer excerpt or bounded locator. No generalization. Prior source availability vs actual cited exposure separate."
+}
