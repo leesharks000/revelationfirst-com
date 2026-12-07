@@ -30,7 +30,9 @@
     "fieldControl": "/relations/api/v1/field-control-matthew-1-23.json",
     "coverageModule": "/relations/api/v1/coverage.mjs",
     "maculaModule": "/relations/api/v1/macula.mjs",
-    "coverageControl": "/relations/api/v1/coverage-control-matthew-1-23.json"
+    "coverageControl": "/relations/api/v1/coverage-control-matthew-1-23.json",
+    "maculaInflectionControl": "/relations/api/v1/macula-control-inflection.json",
+    "maculaSampleControl": "/relations/api/v1/macula-control-matthew-1-1.json"
   },
   "sources": [
     {
