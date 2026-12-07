@@ -5261,6 +5261,59 @@
       "browser": false,
       "note": "Adapter and work identity crosswalk pending.",
       "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/plato/text/tlg037-Definitiones.txt"
+    },
+    {
+      "id": "antioch-critical:logia",
+      "seat": "antioch-critical",
+      "file": "data/texts/AXN-022E-text.md",
+      "workId": "work:Gospel%20of%20Antioch",
+      "language": "eng",
+      "addressScheme": "logion",
+      "gitBlob": "3c6d2dd0374d7c49513d9678cb447bdfbab9c4ab",
+      "sourceCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+      "label": "Critical edition — 114 logia",
+      "edition": "Lee Sharks, Gospel of Antioch (2015; critical edition April 2026)",
+      "license": "CC BY 4.0; attribution Lee Sharks",
+      "browser": true,
+      "format": "antioch-markdown",
+      "note": "Logia only; incipit, apparatus and appendices excluded. Original archive markdown retained.",
+      "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/texts/AXN-022E-text.md"
+    },
+    {
+      "id": "recognition-arrow-02:Antioch",
+      "seat": "recognition-arrow-02",
+      "file": "unfolding/notebook/work/methods-notebook/chatgpt-originals/RECOGNITION-ARROW-02-v0.2/ADMIN-CORPUS.json",
+      "workId": "work:Gospel%20of%20Antioch",
+      "language": "eng",
+      "addressScheme": "logion",
+      "gitBlob": "6be2ec76bd269ed30f75c869e531020883127d78",
+      "sourceCommit": "4f57b9b2f53619563759235db009862ed271a8b9",
+      "label": "Antioch — experiment transcription",
+      "edition": "Author-provided text, experimental transcription, Dec 6 2026",
+      "license": "CC BY 4.0; attribution Lee Sharks (critical edition); experimental transcription",
+      "browser": true,
+      "format": "logia-json",
+      "jsonKey": "Antioch",
+      "note": "Frozen experiment transcription; not independently character-collated; not a Greek/Coptic witness.",
+      "url": "https://raw.githubusercontent.com/leesharks000/revelationfirst-com/4f57b9b2f53619563759235db009862ed271a8b9/unfolding/notebook/work/methods-notebook/chatgpt-originals/RECOGNITION-ARROW-02-v0.2/ADMIN-CORPUS.json"
+    },
+    {
+      "id": "recognition-arrow-02:Thomas",
+      "seat": "recognition-arrow-02",
+      "file": "unfolding/notebook/work/methods-notebook/chatgpt-originals/RECOGNITION-ARROW-02-v0.2/ADMIN-CORPUS.json",
+      "workId": "work:Thomas",
+      "language": "eng",
+      "addressScheme": "logion",
+      "gitBlob": "6be2ec76bd269ed30f75c869e531020883127d78",
+      "sourceCommit": "4f57b9b2f53619563759235db009862ed271a8b9",
+      "label": "Thomas — experiment transcription",
+      "edition": "Mark M. Mattison English translation, experimental transcription, Dec 6 2026",
+      "license": "Public domain as recorded in experiment provenance; translation attribution Mark M. Mattison",
+      "browser": true,
+      "format": "logia-json",
+      "jsonKey": "Thomas",
+      "note": "Frozen experiment transcription; not independently character-collated; not a Greek/Coptic witness.",
+      "url": "https://raw.githubusercontent.com/leesharks000/revelationfirst-com/4f57b9b2f53619563759235db009862ed271a8b9/unfolding/notebook/work/methods-notebook/chatgpt-originals/RECOGNITION-ARROW-02-v0.2/ADMIN-CORPUS.json"
     }
   ],
   "byWork": {
@@ -5719,7 +5772,12 @@
       "coptic-gnostic:text/thomas-gospel-cop.txt",
       "nh-greek-witnesses:text/gospel-of-thomas-greek.txt",
       "nag-hammadi:text/coptic/nhc-ii-the-gospel-of-thomas.txt",
-      "nag-hammadi:text/ascii-marcion/nhc-ii-the-gospel-of-thomas.txt"
+      "nag-hammadi:text/ascii-marcion/nhc-ii-the-gospel-of-thomas.txt",
+      "recognition-arrow-02:Thomas"
+    ],
+    "work:Gospel%20of%20Antioch": [
+      "antioch-critical:logia",
+      "recognition-arrow-02:Antioch"
     ]
   }
 }
