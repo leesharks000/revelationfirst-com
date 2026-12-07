@@ -1,0 +1,435 @@
+{
+  "surface": {
+    "schema": "RF-COVERAGE/1",
+    "instrument": "RF-COVERAGE/1.0.0",
+    "mode": "bag",
+    "basis": "surface",
+    "anchor": {
+      "file": {
+        "id": "gnt-nestle1904:text/Matt.txt",
+        "workId": "work:Matthew",
+        "seat": "gnt-nestle1904",
+        "file": "text/Matt.txt",
+        "language": "grc",
+        "addressScheme": "chapter-verse",
+        "sha256": "b0ddd1d0130d66726669329a4d865323da3f36ba31b891199be6c0b9862fd53b",
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/Matt.txt",
+        "edition": "Eberhard Nestle, Novum Testamentum Graece (1904, British & Foreign Bible Society)",
+        "license": "public domain (1904 edition); repo tagging CC — text layer extracted only"
+      },
+      "address": "1:1",
+      "annotation": {
+        "schema": "RF-ANNOTATION-SEAT/1",
+        "id": "macula-greek-nestle1904",
+        "sourceCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+        "sourceRepository": "leesharks000/alexanarch",
+        "file": "data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv",
+        "sha256": "c7cf33b8273c0f549e3582d1610603c86210c18e1f245bb80a69281622385fa5",
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv",
+        "upstream": "https://github.com/Clear-Bible/macula-greek/tree/8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+        "license": "MACULA Greek Linguistic Datasets © 2022–2024 Biblica, Inc., CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "language": "grc",
+        "edition": "Nestle 1904; separate annotation seat; word ids and morphology retained",
+        "standing": "Adapter for NT only; explicit MACULA token coordinates. Full source hash verification required for browser ingestion."
+      },
+      "tokens": 8
+    },
+    "candidates": [
+      {
+        "id": "c1",
+        "file": {
+          "id": "gnt-nestle1904:text/Matt.txt",
+          "workId": "work:Matthew",
+          "seat": "gnt-nestle1904",
+          "file": "text/Matt.txt",
+          "language": "grc",
+          "addressScheme": "chapter-verse",
+          "sha256": "b0ddd1d0130d66726669329a4d865323da3f36ba31b891199be6c0b9862fd53b",
+          "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/Matt.txt",
+          "edition": "Eberhard Nestle, Novum Testamentum Graece (1904, British & Foreign Bible Society)",
+          "license": "public domain (1904 edition); repo tagging CC — text layer extracted only"
+        },
+        "address": "1:2",
+        "locus": null,
+        "annotation": {
+          "schema": "RF-ANNOTATION-SEAT/1",
+          "id": "macula-greek-nestle1904",
+          "sourceCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+          "sourceRepository": "leesharks000/alexanarch",
+          "file": "data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv",
+          "sha256": "c7cf33b8273c0f549e3582d1610603c86210c18e1f245bb80a69281622385fa5",
+          "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv",
+          "upstream": "https://github.com/Clear-Bible/macula-greek/tree/8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+          "license": "MACULA Greek Linguistic Datasets © 2022–2024 Biblica, Inc., CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "language": "grc",
+          "edition": "Nestle 1904; separate annotation seat; word ids and morphology retained",
+          "standing": "Adapter for NT only; explicit MACULA token coordinates. Full source hash verification required for browser ingestion."
+        },
+        "status": "ok",
+        "tokens": 18,
+        "matched": 1,
+        "coverage": 0.125,
+        "unique": 1,
+        "shared": 0
+      }
+    ],
+    "summary": {
+      "total": 8,
+      "covered": 1,
+      "unique": 1,
+      "shared": 0,
+      "residual": 7,
+      "coverage": 0.125
+    },
+    "tokens": [
+      {
+        "tokenId": "n40001001001",
+        "ref": "MAT 1:1",
+        "line": 2,
+        "ordinal": 1,
+        "coord": 100001,
+        "form": "βιβλοσ",
+        "lemma": "βιβλοσ",
+        "morph": "N-NSF",
+        "role": "",
+        "class": "noun",
+        "index": 0,
+        "matches": []
+      },
+      {
+        "tokenId": "n40001001002",
+        "ref": "MAT 1:1",
+        "line": 3,
+        "ordinal": 2,
+        "coord": 100001,
+        "form": "γενεσεωσ",
+        "lemma": "γενεσισ",
+        "morph": "N-GSF",
+        "role": "",
+        "class": "noun",
+        "index": 1,
+        "matches": []
+      },
+      {
+        "tokenId": "n40001001003",
+        "ref": "MAT 1:1",
+        "line": 4,
+        "ordinal": 3,
+        "coord": 100001,
+        "form": "ιησου",
+        "lemma": "ιησουσ",
+        "morph": "N-GSM",
+        "role": "",
+        "class": "noun",
+        "index": 2,
+        "matches": []
+      },
+      {
+        "tokenId": "n40001001004",
+        "ref": "MAT 1:1",
+        "line": 5,
+        "ordinal": 4,
+        "coord": 100001,
+        "form": "χριστου",
+        "lemma": "χριστοσ",
+        "morph": "N-GSM",
+        "role": "",
+        "class": "noun",
+        "index": 3,
+        "matches": []
+      },
+      {
+        "tokenId": "n40001001005",
+        "ref": "MAT 1:1",
+        "line": 6,
+        "ordinal": 5,
+        "coord": 100001,
+        "form": "υιου",
+        "lemma": "υιοσ",
+        "morph": "N-GSM",
+        "role": "",
+        "class": "noun",
+        "index": 4,
+        "matches": []
+      },
+      {
+        "tokenId": "n40001001006",
+        "ref": "MAT 1:1",
+        "line": 7,
+        "ordinal": 6,
+        "coord": 100001,
+        "form": "δαυειδ",
+        "lemma": "δαυιδ",
+        "morph": "N-PRI",
+        "role": "",
+        "class": "noun",
+        "index": 5,
+        "matches": []
+      },
+      {
+        "tokenId": "n40001001007",
+        "ref": "MAT 1:1",
+        "line": 8,
+        "ordinal": 7,
+        "coord": 100001,
+        "form": "υιου",
+        "lemma": "υιοσ",
+        "morph": "N-GSM",
+        "role": "",
+        "class": "noun",
+        "index": 6,
+        "matches": []
+      },
+      {
+        "tokenId": "n40001001008",
+        "ref": "MAT 1:1",
+        "line": 9,
+        "ordinal": 8,
+        "coord": 100001,
+        "form": "αβρααμ",
+        "lemma": "αβρααμ",
+        "morph": "N-PRI",
+        "role": "",
+        "class": "noun",
+        "index": 7,
+        "matches": [
+          {
+            "candidate": "c1",
+            "target": {
+              "index": 0,
+              "ref": "MAT 1:2",
+              "line": 10,
+              "ordinal": 1,
+              "form": "αβρααμ",
+              "lemma": "αβρααμ",
+              "tokenId": "n40001002001"
+            }
+          }
+        ]
+      }
+    ],
+    "standing": "Incidence under explicitly selected candidates and deterministic one-to-one alignments; not attribution, source exclusivity, or historical direction. Tied alignments can produce different positions; the reported alignment is one deterministic choice. Residue is conditional on selection and lens."
+  },
+  "lemma": {
+    "schema": "RF-COVERAGE/1",
+    "instrument": "RF-COVERAGE/1.0.0",
+    "mode": "bag",
+    "basis": "lemma",
+    "anchor": {
+      "file": {
+        "id": "gnt-nestle1904:text/Matt.txt",
+        "workId": "work:Matthew",
+        "seat": "gnt-nestle1904",
+        "file": "text/Matt.txt",
+        "language": "grc",
+        "addressScheme": "chapter-verse",
+        "sha256": "b0ddd1d0130d66726669329a4d865323da3f36ba31b891199be6c0b9862fd53b",
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/Matt.txt",
+        "edition": "Eberhard Nestle, Novum Testamentum Graece (1904, British & Foreign Bible Society)",
+        "license": "public domain (1904 edition); repo tagging CC — text layer extracted only"
+      },
+      "address": "1:1",
+      "annotation": {
+        "schema": "RF-ANNOTATION-SEAT/1",
+        "id": "macula-greek-nestle1904",
+        "sourceCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+        "sourceRepository": "leesharks000/alexanarch",
+        "file": "data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv",
+        "sha256": "c7cf33b8273c0f549e3582d1610603c86210c18e1f245bb80a69281622385fa5",
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv",
+        "upstream": "https://github.com/Clear-Bible/macula-greek/tree/8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+        "license": "MACULA Greek Linguistic Datasets © 2022–2024 Biblica, Inc., CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "language": "grc",
+        "edition": "Nestle 1904; separate annotation seat; word ids and morphology retained",
+        "standing": "Adapter for NT only; explicit MACULA token coordinates. Full source hash verification required for browser ingestion."
+      },
+      "tokens": 8
+    },
+    "candidates": [
+      {
+        "id": "c1",
+        "file": {
+          "id": "gnt-nestle1904:text/Matt.txt",
+          "workId": "work:Matthew",
+          "seat": "gnt-nestle1904",
+          "file": "text/Matt.txt",
+          "language": "grc",
+          "addressScheme": "chapter-verse",
+          "sha256": "b0ddd1d0130d66726669329a4d865323da3f36ba31b891199be6c0b9862fd53b",
+          "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/Matt.txt",
+          "edition": "Eberhard Nestle, Novum Testamentum Graece (1904, British & Foreign Bible Society)",
+          "license": "public domain (1904 edition); repo tagging CC — text layer extracted only"
+        },
+        "address": "1:2",
+        "locus": null,
+        "annotation": {
+          "schema": "RF-ANNOTATION-SEAT/1",
+          "id": "macula-greek-nestle1904",
+          "sourceCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+          "sourceRepository": "leesharks000/alexanarch",
+          "file": "data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv",
+          "sha256": "c7cf33b8273c0f549e3582d1610603c86210c18e1f245bb80a69281622385fa5",
+          "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv",
+          "upstream": "https://github.com/Clear-Bible/macula-greek/tree/8423afe47b9e8f24b7772e808af45c7159a6fe7e",
+          "license": "MACULA Greek Linguistic Datasets © 2022–2024 Biblica, Inc., CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "language": "grc",
+          "edition": "Nestle 1904; separate annotation seat; word ids and morphology retained",
+          "standing": "Adapter for NT only; explicit MACULA token coordinates. Full source hash verification required for browser ingestion."
+        },
+        "status": "ok",
+        "tokens": 18,
+        "matched": 1,
+        "coverage": 0.125,
+        "unique": 1,
+        "shared": 0
+      }
+    ],
+    "summary": {
+      "total": 8,
+      "covered": 1,
+      "unique": 1,
+      "shared": 0,
+      "residual": 7,
+      "coverage": 0.125
+    },
+    "tokens": [
+      {
+        "tokenId": "n40001001001",
+        "ref": "MAT 1:1",
+        "line": 2,
+        "ordinal": 1,
+        "coord": 100001,
+        "form": "βιβλοσ",
+        "lemma": "βιβλοσ",
+        "morph": "N-NSF",
+        "role": "",
+        "class": "noun",
+        "index": 0,
+        "matches": []
+      },
+      {
+        "tokenId": "n40001001002",
+        "ref": "MAT 1:1",
+        "line": 3,
+        "ordinal": 2,
+        "coord": 100001,
+        "form": "γενεσεωσ",
+        "lemma": "γενεσισ",
+        "morph": "N-GSF",
+        "role": "",
+        "class": "noun",
+        "index": 1,
+        "matches": []
+      },
+      {
+        "tokenId": "n40001001003",
+        "ref": "MAT 1:1",
+        "line": 4,
+        "ordinal": 3,
+        "coord": 100001,
+        "form": "ιησου",
+        "lemma": "ιησουσ",
+        "morph": "N-GSM",
+        "role": "",
+        "class": "noun",
+        "index": 2,
+        "matches": []
+      },
+      {
+        "tokenId": "n40001001004",
+        "ref": "MAT 1:1",
+        "line": 5,
+        "ordinal": 4,
+        "coord": 100001,
+        "form": "χριστου",
+        "lemma": "χριστοσ",
+        "morph": "N-GSM",
+        "role": "",
+        "class": "noun",
+        "index": 3,
+        "matches": []
+      },
+      {
+        "tokenId": "n40001001005",
+        "ref": "MAT 1:1",
+        "line": 6,
+        "ordinal": 5,
+        "coord": 100001,
+        "form": "υιου",
+        "lemma": "υιοσ",
+        "morph": "N-GSM",
+        "role": "",
+        "class": "noun",
+        "index": 4,
+        "matches": []
+      },
+      {
+        "tokenId": "n40001001006",
+        "ref": "MAT 1:1",
+        "line": 7,
+        "ordinal": 6,
+        "coord": 100001,
+        "form": "δαυειδ",
+        "lemma": "δαυιδ",
+        "morph": "N-PRI",
+        "role": "",
+        "class": "noun",
+        "index": 5,
+        "matches": []
+      },
+      {
+        "tokenId": "n40001001007",
+        "ref": "MAT 1:1",
+        "line": 8,
+        "ordinal": 7,
+        "coord": 100001,
+        "form": "υιου",
+        "lemma": "υιοσ",
+        "morph": "N-GSM",
+        "role": "",
+        "class": "noun",
+        "index": 6,
+        "matches": []
+      },
+      {
+        "tokenId": "n40001001008",
+        "ref": "MAT 1:1",
+        "line": 9,
+        "ordinal": 8,
+        "coord": 100001,
+        "form": "αβρααμ",
+        "lemma": "αβρααμ",
+        "morph": "N-PRI",
+        "role": "",
+        "class": "noun",
+        "index": 7,
+        "matches": [
+          {
+            "candidate": "c1",
+            "target": {
+              "index": 0,
+              "ref": "MAT 1:2",
+              "line": 10,
+              "ordinal": 1,
+              "form": "αβρααμ",
+              "lemma": "αβρααμ",
+              "tokenId": "n40001002001"
+            }
+          }
+        ]
+      }
+    ],
+    "standing": "Incidence under explicitly selected candidates and deterministic one-to-one alignments; not attribution, source exclusivity, or historical direction. Tied alignments can produce different positions; the reported alignment is one deterministic choice. Residue is conditional on selection and lens."
+  },
+  "validation": {
+    "sampleRows": 199,
+    "bookLabels": {
+      "40": "MAT"
+    },
+    "scope": "First 200 lines of pinned TSV returned by GitHub, not full annotation ingestion or hash verification."
+  }
+}
