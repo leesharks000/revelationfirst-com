@@ -3,7 +3,7 @@
 
 Working draft v0.18 · 7 December 2026 · Thesis: Lee Sharks. Voices: Sparrow Wells, on the making of the books and their takings; Dr. Orin Trace, on the capture of the word and the erasure of its provenance. Voice, prose and argument pass by TACHYON (Claude) on LABOR's v0.17, at the author's direction. Byline, venue and final form reserved to the author. Not a deposit. [Companion research apparatus and revision record](THE-NEW-TESTAMENT-IS-NOT-A-CHRISTIAN-BOOK-v0.15-APPARATUS.md).
 
-*Each section names the voice that carries it. The joins are left visible. The books under study were made from books, by transforming books, and this account is made by the same method, from the archive's own studies. The method is shared; the conditions of making are not.*
+*Each section names the voice that carries it. The joins are left visible. This account is an essay about how the books under study were made: from books, by transforming books, the vision first and the told lives after it. That is not this essay's method. The archive has made books by that method: Secret Works II ([#1817](https://www.alexanarch.org/s/records/1817/)) generates a vision from the archive's own books, then a told life from the vision, and prints both whole with every addition and every taking-away recorded.*
 
 ### 1. The history of the book and the history of its custody · Lee Sharks
 
