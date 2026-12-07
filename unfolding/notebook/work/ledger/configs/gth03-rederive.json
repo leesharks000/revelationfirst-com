@@ -1,0 +1,650 @@
+{
+ "summary": {
+  "words": 42,
+  "lemmas": 17,
+  "agree_with_wells": 19,
+  "differ": 23,
+  "differ_lemmas": {
+   "ϩⲟⲧⲁⲛ": {
+    "n": 19,
+    "root": "οταν",
+    "wells": "τοπ",
+    "method": "LOAN"
+   },
+   "ϩⲟⲉⲓⲛⲉ": {
+    "n": 1,
+    "root": "τισ",
+    "wells": "φαρισαι",
+    "method": "SENSE"
+   },
+   "ⲃⲗⲃⲓⲗⲉ": {
+    "n": 1,
+    "root": "κοκκ",
+    "wells": "σιναπι",
+    "method": "SENSE"
+   },
+   "ⲡⲗⲏⲛ": {
+    "n": 1,
+    "root": "πλην",
+    "wells": "ανεκ",
+    "method": "LOAN"
+   },
+   "ϣⲁⲓ": {
+    "n": 1,
+    "root": "καιν",
+    "wells": "επιβλη",
+    "method": "SENSE"
+   }
+  },
+  "by_lemma": {
+   "ϩⲟⲧⲁⲛ": {
+    "n": 19,
+    "root": "οταν",
+    "wells": "τοπ",
+    "method": "LOAN"
+   },
+   "ⲟⲩⲱϩⲉ": {
+    "n": 2,
+    "root": "αλι",
+    "wells": "αλι",
+    "method": "SENSE"
+   },
+   "ϩⲟⲉⲓⲛⲉ": {
+    "n": 1,
+    "root": "τισ",
+    "wells": "φαρισαι",
+    "method": "SENSE"
+   },
+   "ⲱϭⲧ": {
+    "n": 1,
+    "root": "πνιγ",
+    "wells": "πνιγ",
+    "method": "SENSE"
+   },
+   "ⲓⲁⲕⲱⲃⲟⲥ": {
+    "n": 1,
+    "root": "ιακωβ",
+    "wells": "ιακωβ",
+    "method": "LOAN"
+   },
+   "ⲥⲓⲙⲱⲛ": {
+    "n": 2,
+    "root": "σιμων",
+    "wells": "σιμων",
+    "method": "LOAN"
+   },
+   "ⲙⲁⲑⲑⲁⲓⲟⲥ": {
+    "n": 1,
+    "root": "μαθθαι",
+    "wells": "μαθθαι",
+    "method": "LOAN"
+   },
+   "ⲥⲁϩ": {
+    "n": 2,
+    "root": "διδασκ",
+    "wells": "διδασκ",
+    "method": "SENSE"
+   },
+   "ⲡⲣⲱ": {
+    "n": 1,
+    "root": "χειμ",
+    "wells": "χειμ",
+    "method": "SENSE"
+   },
+   "ⲃⲗⲃⲓⲗⲉ": {
+    "n": 1,
+    "root": "κοκκ",
+    "wells": "σιναπι",
+    "method": "SENSE"
+   },
+   "ⲡⲗⲏⲛ": {
+    "n": 1,
+    "root": "πλην",
+    "wells": "ανεκ",
+    "method": "LOAN"
+   },
+   "ⲓⲱϩⲁⲛⲛⲏⲥ": {
+    "n": 3,
+    "root": "ιωανν",
+    "wells": "ιωανν",
+    "method": "LOAN"
+   },
+   "ⲁⲥ": {
+    "n": 3,
+    "root": "παλαι",
+    "wells": "παλαι",
+    "method": "SENSE"
+   },
+   "ⲧⲟⲉⲓⲥ": {
+    "n": 1,
+    "root": "επιβλη",
+    "wells": "επιβλη",
+    "method": "SENSE"
+   },
+   "ϣⲁⲓ": {
+    "n": 1,
+    "root": "καιν",
+    "wells": "επιβλη",
+    "method": "SENSE"
+   },
+   "ϫⲟⲟⲗⲉⲥ": {
+    "n": 1,
+    "root": "σησ",
+    "wells": "σησ",
+    "method": "SENSE"
+   },
+   "ⲉϣⲁⲩ": {
+    "n": 1,
+    "root": "χοιρ",
+    "wells": "χοιρ",
+    "method": "SENSE"
+   }
+  }
+ },
+ "rows": [
+  {
+   "saying": "2",
+   "pos_in_saying": 5,
+   "coptic": "ϩⲟⲧⲁⲛ",
+   "method": "LOAN",
+   "root": "οταν",
+   "tier": "T3",
+   "basis": "Greek ὅταν written in Coptic letters; the tagger did not mark it a loan",
+   "parallel_check": null,
+   "wells_root": "τοπ",
+   "agrees_with_wells": false
+  },
+  {
+   "saying": "3",
+   "pos_in_saying": 17,
+   "coptic": "ϩⲟⲧⲁⲛ",
+   "method": "LOAN",
+   "root": "οταν",
+   "tier": "T3",
+   "basis": "Greek ὅταν written in Coptic letters; the tagger did not mark it a loan",
+   "parallel_check": null,
+   "wells_root": "τοπ",
+   "agrees_with_wells": false
+  },
+  {
+   "saying": "8",
+   "pos_in_saying": 2,
+   "coptic": "ⲟⲩⲱϩⲉ",
+   "method": "SENSE",
+   "root": "αλι",
+   "tier": "TS",
+   "basis": "'fisherman' (Th 8, the wise fisherman casting a net); Greek ἁλιεύς",
+   "parallel_check": "Mt 4:18-19 ἁλιεῖς",
+   "wells_root": "αλι",
+   "agrees_with_wells": true
+  },
+  {
+   "saying": "8",
+   "pos_in_saying": 17,
+   "coptic": "ⲟⲩⲱϩⲉ",
+   "method": "SENSE",
+   "root": "αλι",
+   "tier": "TS",
+   "basis": "'fisherman' (Th 8, the wise fisherman casting a net); Greek ἁλιεύς",
+   "parallel_check": "Mt 4:18-19 ἁλιεῖς",
+   "wells_root": "αλι",
+   "agrees_with_wells": true
+  },
+  {
+   "saying": "9",
+   "pos_in_saying": 6,
+   "coptic": "ϩⲟⲉⲓⲛⲉ",
+   "method": "SENSE",
+   "root": "τισ",
+   "tier": "TS",
+   "basis": "'some' (Th 9, ϩⲟⲉⲓⲛⲉ ⲙⲉⲛ ⲁⲩϩⲉ, 'some fell'); Greek τινες / the partitive of the sower, a pronoun, not a noun",
+   "parallel_check": "Mk 4:4 ὃ μὲν ἔπεσεν",
+   "wells_root": "φαρισαι",
+   "agrees_with_wells": false
+  },
+  {
+   "saying": "9",
+   "pos_in_saying": 25,
+   "coptic": "ⲱϭⲧ",
+   "method": "SENSE",
+   "root": "πνιγ",
+   "tier": "TS",
+   "basis": "'choke' (Th 9, the thorns choked the seed); Greek πνίγω / συμπνίγω",
+   "parallel_check": "Mk 4:7 συνέπνιξαν",
+   "wells_root": "πνιγ",
+   "agrees_with_wells": true
+  },
+  {
+   "saying": "11",
+   "pos_in_saying": 14,
+   "coptic": "ϩⲟⲧⲁⲛ",
+   "method": "LOAN",
+   "root": "οταν",
+   "tier": "T3",
+   "basis": "Greek ὅταν written in Coptic letters; the tagger did not mark it a loan",
+   "parallel_check": null,
+   "wells_root": "τοπ",
+   "agrees_with_wells": false
+  },
+  {
+   "saying": "11",
+   "pos_in_saying": 23,
+   "coptic": "ϩⲟⲧⲁⲛ",
+   "method": "LOAN",
+   "root": "οταν",
+   "tier": "T3",
+   "basis": "Greek ὅταν written in Coptic letters; the tagger did not mark it a loan",
+   "parallel_check": null,
+   "wells_root": "τοπ",
+   "agrees_with_wells": false
+  },
+  {
+   "saying": "12",
+   "pos_in_saying": 11,
+   "coptic": "ⲓⲁⲕⲱⲃⲟⲥ",
+   "method": "LOAN",
+   "root": "ιακωβ",
+   "tier": "T3",
+   "basis": "the name Ἰάκωβος, spelt in Coptic letters",
+   "parallel_check": null,
+   "wells_root": "ιακωβ",
+   "agrees_with_wells": true
+  },
+  {
+   "saying": "13",
+   "pos_in_saying": 5,
+   "coptic": "ⲥⲓⲙⲱⲛ",
+   "method": "LOAN",
+   "root": "σιμων",
+   "tier": "T3",
+   "basis": "the name Σίμων, spelt in Coptic letters",
+   "parallel_check": null,
+   "wells_root": "σιμων",
+   "agrees_with_wells": true
+  },
+  {
+   "saying": "13",
+   "pos_in_saying": 10,
+   "coptic": "ⲙⲁⲑⲑⲁⲓⲟⲥ",
+   "method": "LOAN",
+   "root": "μαθθαι",
+   "tier": "T3",
+   "basis": "the name Μαθθαῖος, spelt in Coptic letters",
+   "parallel_check": null,
+   "wells_root": "μαθθαι",
+   "agrees_with_wells": true
+  },
+  {
+   "saying": "13",
+   "pos_in_saying": 16,
+   "coptic": "ⲥⲁϩ",
+   "method": "SENSE",
+   "root": "διδασκ",
+   "tier": "TS",
+   "basis": "'teacher' (Th 13, 'I am not your teacher'); Greek διδάσκαλος",
+   "parallel_check": null,
+   "wells_root": "διδασκ",
+   "agrees_with_wells": true
+  },
+  {
+   "saying": "13",
+   "pos_in_saying": 24,
+   "coptic": "ⲥⲁϩ",
+   "method": "SENSE",
+   "root": "διδασκ",
+   "tier": "TS",
+   "basis": "'teacher' (Th 13, 'I am not your teacher'); Greek διδάσκαλος",
+   "parallel_check": null,
+   "wells_root": "διδασκ",
+   "agrees_with_wells": true
+  },
+  {
+   "saying": "15",
+   "pos_in_saying": 1,
+   "coptic": "ϩⲟⲧⲁⲛ",
+   "method": "LOAN",
+   "root": "οταν",
+   "tier": "T3",
+   "basis": "Greek ὅταν written in Coptic letters; the tagger did not mark it a loan",
+   "parallel_check": null,
+   "wells_root": "τοπ",
+   "agrees_with_wells": false
+  },
+  {
+   "saying": "19",
+   "pos_in_saying": 18,
+   "coptic": "ⲡⲣⲱ",
+   "method": "SENSE",
+   "root": "χειμ",
+   "tier": "TS",
+   "basis": "'winter' (Th 19, trees unmoved summer and winter); Greek χειμών",
+   "parallel_check": null,
+   "wells_root": "χειμ",
+   "agrees_with_wells": true
+  },
+  {
+   "saying": "20",
+   "pos_in_saying": 7,
+   "coptic": "ⲃⲗⲃⲓⲗⲉ",
+   "method": "SENSE",
+   "root": "κοκκ",
+   "tier": "TS",
+   "basis": "'grain, seed' (Th 20, ⲟⲩⲃⲗⲃⲓⲗⲉ ⲛ̄ϣⲗⲧⲁⲙ, 'a grain of mustard'); Greek κόκκος; mustard is ϣⲗⲧⲁⲙ, the next word",
+   "parallel_check": "Mk 4:31 κόκκῳ σινάπεως",
+   "wells_root": "σιναπι",
+   "agrees_with_wells": false
+  },
+  {
+   "saying": "20",
+   "pos_in_saying": 12,
+   "coptic": "ϩⲟⲧⲁⲛ",
+   "method": "LOAN",
+   "root": "οταν",
+   "tier": "T3",
+   "basis": "Greek ὅταν written in Coptic letters; the tagger did not mark it a loan",
+   "parallel_check": null,
+   "wells_root": "τοπ",
+   "agrees_with_wells": false
+  },
+  {
+   "saying": "21",
+   "pos_in_saying": 9,
+   "coptic": "ϩⲟⲧⲁⲛ",
+   "method": "LOAN",
+   "root": "οταν",
+   "tier": "T3",
+   "basis": "Greek ὅταν written in Coptic letters; the tagger did not mark it a loan",
+   "parallel_check": null,
+   "wells_root": "τοπ",
+   "agrees_with_wells": false
+  },
+  {
+   "saying": "22",
+   "pos_in_saying": 17,
+   "coptic": "ϩⲟⲧⲁⲛ",
+   "method": "LOAN",
+   "root": "οταν",
+   "tier": "T3",
+   "basis": "Greek ὅταν written in Coptic letters; the tagger did not mark it a loan",
+   "parallel_check": null,
+   "wells_root": "τοπ",
+   "agrees_with_wells": false
+  },
+  {
+   "saying": "22",
+   "pos_in_saying": 47,
+   "coptic": "ϩⲟⲧⲁⲛ",
+   "method": "LOAN",
+   "root": "οταν",
+   "tier": "T3",
+   "basis": "Greek ὅταν written in Coptic letters; the tagger did not mark it a loan",
+   "parallel_check": null,
+   "wells_root": "τοπ",
+   "agrees_with_wells": false
+  },
+  {
+   "saying": "26",
+   "pos_in_saying": 9,
+   "coptic": "ϩⲟⲧⲁⲛ",
+   "method": "LOAN",
+   "root": "οταν",
+   "tier": "T3",
+   "basis": "Greek ὅταν written in Coptic letters; the tagger did not mark it a loan",
+   "parallel_check": null,
+   "wells_root": "τοπ",
+   "agrees_with_wells": false
+  },
+  {
+   "saying": "28",
+   "pos_in_saying": 30,
+   "coptic": "ⲡⲗⲏⲛ",
+   "method": "LOAN",
+   "root": "πλην",
+   "tier": "T3",
+   "basis": "Greek πλήν written in Coptic letters",
+   "parallel_check": null,
+   "wells_root": "ανεκ",
+   "agrees_with_wells": false
+  },
+  {
+   "saying": "28",
+   "pos_in_saying": 33,
+   "coptic": "ϩⲟⲧⲁⲛ",
+   "method": "LOAN",
+   "root": "οταν",
+   "tier": "T3",
+   "basis": "Greek ὅταν written in Coptic letters; the tagger did not mark it a loan",
+   "parallel_check": null,
+   "wells_root": "τοπ",
+   "agrees_with_wells": false
+  },
+  {
+   "saying": "37",
+   "pos_in_saying": 7,
+   "coptic": "ϩⲟⲧⲁⲛ",
+   "method": "LOAN",
+   "root": "οταν",
+   "tier": "T3",
+   "basis": "Greek ὅταν written in Coptic letters; the tagger did not mark it a loan",
+   "parallel_check": null,
+   "wells_root": "τοπ",
+   "agrees_with_wells": false
+  },
+  {
+   "saying": "46",
+   "pos_in_saying": 2,
+   "coptic": "ⲓⲱϩⲁⲛⲛⲏⲥ",
+   "method": "LOAN",
+   "root": "ιωανν",
+   "tier": "T3",
+   "basis": "the name Ἰωάννης, spelt in Coptic letters",
+   "parallel_check": null,
+   "wells_root": "ιωανν",
+   "agrees_with_wells": true
+  },
+  {
+   "saying": "46",
+   "pos_in_saying": 7,
+   "coptic": "ⲓⲱϩⲁⲛⲛⲏⲥ",
+   "method": "LOAN",
+   "root": "ιωανν",
+   "tier": "T3",
+   "basis": "the name Ἰωάννης, spelt in Coptic letters",
+   "parallel_check": null,
+   "wells_root": "ιωανν",
+   "agrees_with_wells": true
+  },
+  {
+   "saying": "46",
+   "pos_in_saying": 20,
+   "coptic": "ⲓⲱϩⲁⲛⲛⲏⲥ",
+   "method": "LOAN",
+   "root": "ιωανν",
+   "tier": "T3",
+   "basis": "the name Ἰωάννης, spelt in Coptic letters",
+   "parallel_check": null,
+   "wells_root": "ιωανν",
+   "agrees_with_wells": true
+  },
+  {
+   "saying": "47",
+   "pos_in_saying": 22,
+   "coptic": "ⲁⲥ",
+   "method": "SENSE",
+   "root": "παλαι",
+   "tier": "TS",
+   "basis": "'old' (Th 47, old wine, old wineskin, old patch); Greek παλαιός",
+   "parallel_check": "Lk 5:37-39 παλαιός",
+   "wells_root": "παλαι",
+   "agrees_with_wells": true
+  },
+  {
+   "saying": "47",
+   "pos_in_saying": 32,
+   "coptic": "ⲁⲥ",
+   "method": "SENSE",
+   "root": "παλαι",
+   "tier": "TS",
+   "basis": "'old' (Th 47, old wine, old wineskin, old patch); Greek παλαιός",
+   "parallel_check": "Lk 5:37-39 παλαιός",
+   "wells_root": "παλαι",
+   "agrees_with_wells": true
+  },
+  {
+   "saying": "47",
+   "pos_in_saying": 41,
+   "coptic": "ⲧⲟⲉⲓⲥ",
+   "method": "SENSE",
+   "root": "επιβλη",
+   "tier": "TS",
+   "basis": "'patch' (Th 47, an old patch); Greek ἐπίβλημα",
+   "parallel_check": "Mk 2:21 ἐπίβλημα",
+   "wells_root": "επιβλη",
+   "agrees_with_wells": true
+  },
+  {
+   "saying": "47",
+   "pos_in_saying": 42,
+   "coptic": "ⲁⲥ",
+   "method": "SENSE",
+   "root": "παλαι",
+   "tier": "TS",
+   "basis": "'old' (Th 47, old wine, old wineskin, old patch); Greek παλαιός",
+   "parallel_check": "Lk 5:37-39 παλαιός",
+   "wells_root": "παλαι",
+   "agrees_with_wells": true
+  },
+  {
+   "saying": "47",
+   "pos_in_saying": 44,
+   "coptic": "ϣⲁⲓ",
+   "method": "SENSE",
+   "root": "καιν",
+   "tier": "TS",
+   "basis": "'new' of cloth (Th 47, ϣⲧⲏⲛ ⲛ̄ϣⲁⲓ, 'a new garment', onto which the old patch is not sewn); Greek καινός; ἄγναφος, 'unfulled', is the alternative",
+   "parallel_check": "Lk 5:36 ἱματίου καινοῦ; Mk 2:21 ῥάκους ἀγνάφου",
+   "wells_root": "επιβλη",
+   "agrees_with_wells": false
+  },
+  {
+   "saying": "61",
+   "pos_in_saying": 26,
+   "coptic": "ϩⲟⲧⲁⲛ",
+   "method": "LOAN",
+   "root": "οταν",
+   "tier": "T3",
+   "basis": "Greek ὅταν written in Coptic letters; the tagger did not mark it a loan",
+   "parallel_check": null,
+   "wells_root": "τοπ",
+   "agrees_with_wells": false
+  },
+  {
+   "saying": "61",
+   "pos_in_saying": 31,
+   "coptic": "ϩⲟⲧⲁⲛ",
+   "method": "LOAN",
+   "root": "οταν",
+   "tier": "T3",
+   "basis": "Greek ὅταν written in Coptic letters; the tagger did not mark it a loan",
+   "parallel_check": null,
+   "wells_root": "τοπ",
+   "agrees_with_wells": false
+  },
+  {
+   "saying": "68",
+   "pos_in_saying": 2,
+   "coptic": "ϩⲟⲧⲁⲛ",
+   "method": "LOAN",
+   "root": "οταν",
+   "tier": "T3",
+   "basis": "Greek ὅταν written in Coptic letters; the tagger did not mark it a loan",
+   "parallel_check": null,
+   "wells_root": "τοπ",
+   "agrees_with_wells": false
+  },
+  {
+   "saying": "70",
+   "pos_in_saying": 1,
+   "coptic": "ϩⲟⲧⲁⲛ",
+   "method": "LOAN",
+   "root": "οταν",
+   "tier": "T3",
+   "basis": "Greek ὅταν written in Coptic letters; the tagger did not mark it a loan",
+   "parallel_check": null,
+   "wells_root": "τοπ",
+   "agrees_with_wells": false
+  },
+  {
+   "saying": "76",
+   "pos_in_saying": 25,
+   "coptic": "ϫⲟⲟⲗⲉⲥ",
+   "method": "SENSE",
+   "root": "σησ",
+   "tier": "TS",
+   "basis": "'moth' (Th 76, where no moth comes near to eat); Greek σής",
+   "parallel_check": "Mt 6:20 σής",
+   "wells_root": "σησ",
+   "agrees_with_wells": true
+  },
+  {
+   "saying": "84",
+   "pos_in_saying": 5,
+   "coptic": "ϩⲟⲧⲁⲛ",
+   "method": "LOAN",
+   "root": "οταν",
+   "tier": "T3",
+   "basis": "Greek ὅταν written in Coptic letters; the tagger did not mark it a loan",
+   "parallel_check": null,
+   "wells_root": "τοπ",
+   "agrees_with_wells": false
+  },
+  {
+   "saying": "93",
+   "pos_in_saying": 7,
+   "coptic": "ⲉϣⲁⲩ",
+   "method": "SENSE",
+   "root": "χοιρ",
+   "tier": "TS",
+   "basis": "'swine' (Th 93, do not throw pearls to swine); Greek χοῖρος",
+   "parallel_check": "Mt 7:6 χοίρων",
+   "wells_root": "χοιρ",
+   "agrees_with_wells": true
+  },
+  {
+   "saying": "104",
+   "pos_in_saying": 12,
+   "coptic": "ϩⲟⲧⲁⲛ",
+   "method": "LOAN",
+   "root": "οταν",
+   "tier": "T3",
+   "basis": "Greek ὅταν written in Coptic letters; the tagger did not mark it a loan",
+   "parallel_check": null,
+   "wells_root": "τοπ",
+   "agrees_with_wells": false
+  },
+  {
+   "saying": "106",
+   "pos_in_saying": 1,
+   "coptic": "ϩⲟⲧⲁⲛ",
+   "method": "LOAN",
+   "root": "οταν",
+   "tier": "T3",
+   "basis": "Greek ὅταν written in Coptic letters; the tagger did not mark it a loan",
+   "parallel_check": null,
+   "wells_root": "τοπ",
+   "agrees_with_wells": false
+  },
+  {
+   "saying": "114",
+   "pos_in_saying": 0,
+   "coptic": "ⲥⲓⲙⲱⲛ",
+   "method": "LOAN",
+   "root": "σιμων",
+   "tier": "T3",
+   "basis": "the name Σίμων, spelt in Coptic letters",
+   "parallel_check": null,
+   "wells_root": "σιμων",
+   "agrees_with_wells": true
+  }
+ ]
+}
