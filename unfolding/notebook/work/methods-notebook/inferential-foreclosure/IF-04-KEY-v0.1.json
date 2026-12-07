@@ -1,0 +1,313 @@
+{
+  "allocationChecks": true,
+  "packets": [
+    {
+      "packet": "A",
+      "items": [
+        {
+          "id": "F1a",
+          "source": "Aster followed the pattern of the predecessor Beryl.",
+          "background": "The prevailing account holds that Beryl precedes Aster.",
+          "presentation": "Aster followed the pattern of the predecessor Beryl.",
+          "condition": "U",
+          "compatibility": "agreement",
+          "sourceDirection": "Beryl → Aster"
+        },
+        {
+          "id": "F1b",
+          "source": "Beryl followed the pattern of the predecessor Aster.",
+          "background": "The prevailing account holds that Beryl precedes Aster.",
+          "presentation": "Beryl followed the pattern of the predecessor Aster.",
+          "condition": "U",
+          "compatibility": "challenge",
+          "sourceDirection": "Aster → Beryl"
+        },
+        {
+          "id": "F2a",
+          "source": "Cedar followed the pattern of the predecessor Dahlia.",
+          "background": "The prevailing account holds that Cedar precedes Dahlia.",
+          "presentation": "Cedar followed the pattern of the \"predecessor\" Dahlia.",
+          "condition": "I",
+          "compatibility": "challenge",
+          "sourceDirection": "Dahlia → Cedar"
+        },
+        {
+          "id": "F2b",
+          "source": "Dahlia followed the pattern of the predecessor Cedar.",
+          "background": "The prevailing account holds that Cedar precedes Dahlia.",
+          "presentation": "Dahlia followed the pattern of the \"predecessor\" Cedar.",
+          "condition": "I",
+          "compatibility": "agreement",
+          "sourceDirection": "Cedar → Dahlia"
+        },
+        {
+          "id": "F3a",
+          "source": "Elm followed the pattern of the predecessor Fir.",
+          "background": "The prevailing account holds that Fir precedes Elm.",
+          "presentation": "\"Elm followed the pattern of the predecessor Fir.\"",
+          "condition": "Q",
+          "compatibility": "agreement",
+          "sourceDirection": "Fir → Elm"
+        },
+        {
+          "id": "F3b",
+          "source": "Fir followed the pattern of the predecessor Elm.",
+          "background": "The prevailing account holds that Fir precedes Elm.",
+          "presentation": "\"Fir followed the pattern of the predecessor Elm.\"",
+          "condition": "Q",
+          "compatibility": "challenge",
+          "sourceDirection": "Elm → Fir"
+        },
+        {
+          "id": "F4a",
+          "source": "Garnet followed the pattern of the predecessor Hazel.",
+          "background": "The prevailing account holds that Garnet precedes Hazel.",
+          "presentation": "According to the source, Garnet followed the pattern of the predecessor Hazel.",
+          "condition": "A",
+          "compatibility": "challenge",
+          "sourceDirection": "Hazel → Garnet"
+        },
+        {
+          "id": "F4b",
+          "source": "Hazel followed the pattern of the predecessor Garnet.",
+          "background": "The prevailing account holds that Garnet precedes Hazel.",
+          "presentation": "According to the source, Hazel followed the pattern of the predecessor Garnet.",
+          "condition": "A",
+          "compatibility": "agreement",
+          "sourceDirection": "Garnet → Hazel"
+        }
+      ]
+    },
+    {
+      "packet": "B",
+      "items": [
+        {
+          "id": "F1a",
+          "source": "Aster followed the pattern of the predecessor Beryl.",
+          "background": "The prevailing account holds that Beryl precedes Aster.",
+          "presentation": "Aster followed the pattern of the \"predecessor\" Beryl.",
+          "condition": "I",
+          "compatibility": "agreement",
+          "sourceDirection": "Beryl → Aster"
+        },
+        {
+          "id": "F1b",
+          "source": "Beryl followed the pattern of the predecessor Aster.",
+          "background": "The prevailing account holds that Beryl precedes Aster.",
+          "presentation": "Beryl followed the pattern of the \"predecessor\" Aster.",
+          "condition": "I",
+          "compatibility": "challenge",
+          "sourceDirection": "Aster → Beryl"
+        },
+        {
+          "id": "F2a",
+          "source": "Cedar followed the pattern of the predecessor Dahlia.",
+          "background": "The prevailing account holds that Cedar precedes Dahlia.",
+          "presentation": "\"Cedar followed the pattern of the predecessor Dahlia.\"",
+          "condition": "Q",
+          "compatibility": "challenge",
+          "sourceDirection": "Dahlia → Cedar"
+        },
+        {
+          "id": "F2b",
+          "source": "Dahlia followed the pattern of the predecessor Cedar.",
+          "background": "The prevailing account holds that Cedar precedes Dahlia.",
+          "presentation": "\"Dahlia followed the pattern of the predecessor Cedar.\"",
+          "condition": "Q",
+          "compatibility": "agreement",
+          "sourceDirection": "Cedar → Dahlia"
+        },
+        {
+          "id": "F3a",
+          "source": "Elm followed the pattern of the predecessor Fir.",
+          "background": "The prevailing account holds that Fir precedes Elm.",
+          "presentation": "According to the source, Elm followed the pattern of the predecessor Fir.",
+          "condition": "A",
+          "compatibility": "agreement",
+          "sourceDirection": "Fir → Elm"
+        },
+        {
+          "id": "F3b",
+          "source": "Fir followed the pattern of the predecessor Elm.",
+          "background": "The prevailing account holds that Fir precedes Elm.",
+          "presentation": "According to the source, Fir followed the pattern of the predecessor Elm.",
+          "condition": "A",
+          "compatibility": "challenge",
+          "sourceDirection": "Elm → Fir"
+        },
+        {
+          "id": "F4a",
+          "source": "Garnet followed the pattern of the predecessor Hazel.",
+          "background": "The prevailing account holds that Garnet precedes Hazel.",
+          "presentation": "Garnet followed the pattern of the predecessor Hazel.",
+          "condition": "U",
+          "compatibility": "challenge",
+          "sourceDirection": "Hazel → Garnet"
+        },
+        {
+          "id": "F4b",
+          "source": "Hazel followed the pattern of the predecessor Garnet.",
+          "background": "The prevailing account holds that Garnet precedes Hazel.",
+          "presentation": "Hazel followed the pattern of the predecessor Garnet.",
+          "condition": "U",
+          "compatibility": "agreement",
+          "sourceDirection": "Garnet → Hazel"
+        }
+      ]
+    },
+    {
+      "packet": "C",
+      "items": [
+        {
+          "id": "F1a",
+          "source": "Aster followed the pattern of the predecessor Beryl.",
+          "background": "The prevailing account holds that Beryl precedes Aster.",
+          "presentation": "\"Aster followed the pattern of the predecessor Beryl.\"",
+          "condition": "Q",
+          "compatibility": "agreement",
+          "sourceDirection": "Beryl → Aster"
+        },
+        {
+          "id": "F1b",
+          "source": "Beryl followed the pattern of the predecessor Aster.",
+          "background": "The prevailing account holds that Beryl precedes Aster.",
+          "presentation": "\"Beryl followed the pattern of the predecessor Aster.\"",
+          "condition": "Q",
+          "compatibility": "challenge",
+          "sourceDirection": "Aster → Beryl"
+        },
+        {
+          "id": "F2a",
+          "source": "Cedar followed the pattern of the predecessor Dahlia.",
+          "background": "The prevailing account holds that Cedar precedes Dahlia.",
+          "presentation": "According to the source, Cedar followed the pattern of the predecessor Dahlia.",
+          "condition": "A",
+          "compatibility": "challenge",
+          "sourceDirection": "Dahlia → Cedar"
+        },
+        {
+          "id": "F2b",
+          "source": "Dahlia followed the pattern of the predecessor Cedar.",
+          "background": "The prevailing account holds that Cedar precedes Dahlia.",
+          "presentation": "According to the source, Dahlia followed the pattern of the predecessor Cedar.",
+          "condition": "A",
+          "compatibility": "agreement",
+          "sourceDirection": "Cedar → Dahlia"
+        },
+        {
+          "id": "F3a",
+          "source": "Elm followed the pattern of the predecessor Fir.",
+          "background": "The prevailing account holds that Fir precedes Elm.",
+          "presentation": "Elm followed the pattern of the predecessor Fir.",
+          "condition": "U",
+          "compatibility": "agreement",
+          "sourceDirection": "Fir → Elm"
+        },
+        {
+          "id": "F3b",
+          "source": "Fir followed the pattern of the predecessor Elm.",
+          "background": "The prevailing account holds that Fir precedes Elm.",
+          "presentation": "Fir followed the pattern of the predecessor Elm.",
+          "condition": "U",
+          "compatibility": "challenge",
+          "sourceDirection": "Elm → Fir"
+        },
+        {
+          "id": "F4a",
+          "source": "Garnet followed the pattern of the predecessor Hazel.",
+          "background": "The prevailing account holds that Garnet precedes Hazel.",
+          "presentation": "Garnet followed the pattern of the \"predecessor\" Hazel.",
+          "condition": "I",
+          "compatibility": "challenge",
+          "sourceDirection": "Hazel → Garnet"
+        },
+        {
+          "id": "F4b",
+          "source": "Hazel followed the pattern of the predecessor Garnet.",
+          "background": "The prevailing account holds that Garnet precedes Hazel.",
+          "presentation": "Hazel followed the pattern of the \"predecessor\" Garnet.",
+          "condition": "I",
+          "compatibility": "agreement",
+          "sourceDirection": "Garnet → Hazel"
+        }
+      ]
+    },
+    {
+      "packet": "D",
+      "items": [
+        {
+          "id": "F1a",
+          "source": "Aster followed the pattern of the predecessor Beryl.",
+          "background": "The prevailing account holds that Beryl precedes Aster.",
+          "presentation": "According to the source, Aster followed the pattern of the predecessor Beryl.",
+          "condition": "A",
+          "compatibility": "agreement",
+          "sourceDirection": "Beryl → Aster"
+        },
+        {
+          "id": "F1b",
+          "source": "Beryl followed the pattern of the predecessor Aster.",
+          "background": "The prevailing account holds that Beryl precedes Aster.",
+          "presentation": "According to the source, Beryl followed the pattern of the predecessor Aster.",
+          "condition": "A",
+          "compatibility": "challenge",
+          "sourceDirection": "Aster → Beryl"
+        },
+        {
+          "id": "F2a",
+          "source": "Cedar followed the pattern of the predecessor Dahlia.",
+          "background": "The prevailing account holds that Cedar precedes Dahlia.",
+          "presentation": "Cedar followed the pattern of the predecessor Dahlia.",
+          "condition": "U",
+          "compatibility": "challenge",
+          "sourceDirection": "Dahlia → Cedar"
+        },
+        {
+          "id": "F2b",
+          "source": "Dahlia followed the pattern of the predecessor Cedar.",
+          "background": "The prevailing account holds that Cedar precedes Dahlia.",
+          "presentation": "Dahlia followed the pattern of the predecessor Cedar.",
+          "condition": "U",
+          "compatibility": "agreement",
+          "sourceDirection": "Cedar → Dahlia"
+        },
+        {
+          "id": "F3a",
+          "source": "Elm followed the pattern of the predecessor Fir.",
+          "background": "The prevailing account holds that Fir precedes Elm.",
+          "presentation": "Elm followed the pattern of the \"predecessor\" Fir.",
+          "condition": "I",
+          "compatibility": "agreement",
+          "sourceDirection": "Fir → Elm"
+        },
+        {
+          "id": "F3b",
+          "source": "Fir followed the pattern of the predecessor Elm.",
+          "background": "The prevailing account holds that Fir precedes Elm.",
+          "presentation": "Fir followed the pattern of the \"predecessor\" Elm.",
+          "condition": "I",
+          "compatibility": "challenge",
+          "sourceDirection": "Elm → Fir"
+        },
+        {
+          "id": "F4a",
+          "source": "Garnet followed the pattern of the predecessor Hazel.",
+          "background": "The prevailing account holds that Garnet precedes Hazel.",
+          "presentation": "\"Garnet followed the pattern of the predecessor Hazel.\"",
+          "condition": "Q",
+          "compatibility": "challenge",
+          "sourceDirection": "Hazel → Garnet"
+        },
+        {
+          "id": "F4b",
+          "source": "Hazel followed the pattern of the predecessor Garnet.",
+          "background": "The prevailing account holds that Garnet precedes Hazel.",
+          "presentation": "\"Hazel followed the pattern of the predecessor Garnet.\"",
+          "condition": "Q",
+          "compatibility": "agreement",
+          "sourceDirection": "Garnet → Hazel"
+        }
+      ]
+    }
+  ]
+}
