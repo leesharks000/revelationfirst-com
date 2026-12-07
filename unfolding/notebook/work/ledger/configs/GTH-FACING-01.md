@@ -297,9 +297,9 @@ Jesus said, "If a blind person draws a blind person, both fall down into a pit."
 
 *C · NHC II,2 · notes: [GTH-RECON-04 §2](GTH-RECON-04.md)*
 
-λέγει Ἰησοῦς· οὐ δύναταί τις εἰσελθεῖν εἰς τὸν οἶκον τοῦ ἰσχυροῦ καὶ λαβεῖν αὐτὸν βίᾳ, εἰ μήτι δήσῃ τὰς χεῖρας αὐτοῦ· τότε μεταστήσει ἐκ τοῦ οἴκου αὐτοῦ.
+λέγει Ἰησοῦς· οὐ δύναταί τις εἰσελθεῖν εἰς τὸν οἶκον τοῦ ἰσχυροῦ καὶ λαβεῖν αὐτὸν βίᾳ, εἰ μήτι δήσῃ τὰς χεῖρας αὐτοῦ· τότε μεταστήσει τὸν οἶκον αὐτοῦ.
 
-Jesus said, "No one can go into the house of the strong and take it by force without tying that one's hands. Then they will move out of the house."
+Jesus said, "No one can go into the house of the strong and take it by force without tying that one's hands. Then they will move that one's house out."
 
 ## 36
 
@@ -881,7 +881,7 @@ Jesus said, "The kingdom is like a shepherd who had a hundred sheep. One of them
 
 *C · NHC II,2 · notes: [GTH-RECON-06 §18](GTH-RECON-06.md)*
 
-λέγει Ἰησοῦς· ὁ πίνων ἐκ τοῦ στόματός μου γενήσεται ὡς ἐγώ· κἀγὼ αὐτὸς γενήσομαι αὐτός, καὶ τὰ κρυπτὰ φανερωθήσεται αὐτῷ.
+λέγει Ἰησοῦς· ὁ πίνων ἐκ τοῦ στόματός μου γενήσεται ὡς ἐγώ· κἀγὼ αὐτὸς γενήσομαι ἐκεῖνος, καὶ τὰ κρυπτὰ φανερωθήσεται αὐτῷ.
 
 Jesus said, "Whoever drinks from my mouth will become like me. I myself will become that person, and the hidden things will be revealed to them."
 

@@ -64,3 +64,16 @@ Read again after the change, these parables move as P.Oxy. 1's logion 28 moves.
 
 1. The facing English translation, from this Greek, with the Gospel of Antioch as the style layer. Antioch is the author's own 114-logion text: its plain declaratives, its curly-quoted speech, its 'Blessed is … And cursed …'. The English translates the Greek reconstruction, not the Coptic, and borrows no other translation's wording.
 2. The single continuous text, built after the English, so the two face each other logion by logion.
+
+## 7. Read-through 2: a reviewer's points on the English (2026-12-07)
+
+The author passed GTH-ENG-01 to ChatGPT, which read the English only, without the Greek or this apparatus. Each point was checked against the Coptic and the Greek before anything was touched.
+
+- **35, upheld, and the fault was in the Greek.** The reviewer found 'Then they will move out of the house' awkward, obscuring the despoiling. The Coptic is ϥⲛⲁⲡⲱⲱⲛⲉ ⲉⲃⲟⲗ ⲙ̄ⲡⲉϥⲏⲉⲓ, 'he will move his house out', with the house as object. The composition had read ⲙ̄ as 'from' (ἐκ τοῦ οἴκου). Corrected in GTH-RECON-04 §2 to μεταστήσει τὸν οἶκον αὐτοῦ, and the English to 'Then they will move that one's house out.' The one-word rule holds: μεθίστημι is still 'move'.
+- **108, upheld as a caution; the English already kept it.** 'I myself will become that person' renders ⲁⲛⲟⲕ ϩⲱ ϯⲛⲁϣⲱⲡⲉ ⲉⲛⲧⲟϥ ⲡⲉ as identity, not resemblance. The Greek predicate was αὐτός, which blurs it; now ἐκεῖνος (GTH-RECON-06 §18).
+- **43, 'the Judeans'.** Already an open choice for the author, set as a note, not a lexical rule (GTH-ENG-01 §2). Unchanged; awaits the ruling.
+- **61, 'desolate'.** The reviewer asked for the basis. It is in GTH-RECON-05 §1: the manuscript's ϣⲏϥ, kept by policy and ruled. Unchanged.
+- **The reviewer's readings for the historical paper, checked against the text:**
+  - 52 is not an identification the saying endorses: the disciples say the prophets all spoke in him, and Jesus answers that they have left the living one and talk about the dead. It is a rebuke.
+  - 60 ends on the disciples, not on the lamb: 'look for a place of rest for yourselves, so that you do not become a corpse and be eaten.' A reading of the killed Word as the eaten one has to reckon with that turn.
+  - Status of the reviewer's list: the prologue, 1 and 39 are P (P.Oxy. 654 and 655); 28 is P+C, its first half in P.Oxy. 1 ('appeared to them in flesh' is preserved); 77's wood and stone are also in P.Oxy. 1, after 30; 13, 52, 60, 79, 100, 108 and 113 are C. A paper that argues from 108 cites NHC II,2, with the reconstruction as the Greek form, not as a witness.

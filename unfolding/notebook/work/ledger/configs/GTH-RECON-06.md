@@ -106,9 +106,10 @@ TACHYON (Claude), 2026-12-07. Working file; nothing seated, nothing deposited. R
 
 ## 18. Logion 108
 
-λέγει Ἰησοῦς· ὁ πίνων ἐκ τοῦ στόματός μου γενήσεται ὡς ἐγώ· κἀγὼ αὐτὸς γενήσομαι αὐτός, καὶ τὰ κρυπτὰ φανερωθήσεται αὐτῷ.
+λέγει Ἰησοῦς· ὁ πίνων ἐκ τοῦ στόματός μου γενήσεται ὡς ἐγώ· κἀγὼ αὐτὸς γενήσομαι ἐκεῖνος, καὶ τὰ κρυπτὰ φανερωθήσεται αὐτῷ.
 
 - ⲉⲑⲏⲡ takes κρυπτά, attested as κρυπτόν (654, logion 5).
+- **The reciprocal is kept exactly.** ⲁⲛⲟⲕ ϩⲱ ϯⲛⲁϣⲱⲡⲉ ⲉⲛⲧⲟϥ ⲡⲉ: 'I myself will become him', the drinker. Not imitation and not resemblance: the first clause is likeness (ⲛ̄ⲧⲁϩⲉ, ὡς ἐγώ), the second is identity. **Corrected 2026-12-07 (read-through 2):** the predicate is ἐκεῖνος. The first composition had αὐτός, which in the nominative reads as 'he himself' and blurs who becomes whom.
 
 ## 19. Logion 109
 

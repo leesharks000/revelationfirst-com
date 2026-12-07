@@ -101,7 +101,7 @@ TACHYON (Claude), 2026-12-07. Translated from the Greek reconstruction (GTH-RECO
 
 **34** (C). Jesus said, "If a blind person draws a blind person, both fall down into a pit."
 
-**35** (C). Jesus said, "No one can go into the house of the strong and take it by force without tying that one's hands. Then they will move out of the house."
+**35** (C). Jesus said, "No one can go into the house of the strong and take it by force without tying that one's hands. Then they will move that one's house out."
 
 **36** (P). Jesus said, "Do not worry from morning to evening, or from evening to morning, about your food and what you will eat, or about your clothing and what you will wear. You are far better than the lilies, which do not card and do not spin. Having no garment, what do you lack? Which of you can add to your stature? The one who gives you your garment will give it."
 

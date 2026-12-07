@@ -20,10 +20,11 @@ TACHYON (Claude), 2026-12-07. Working file; nothing seated, nothing deposited. R
 
 ## 2. Logion 35
 
-λέγει Ἰησοῦς· οὐ δύναταί τις εἰσελθεῖν εἰς τὸν οἶκον τοῦ ἰσχυροῦ καὶ λαβεῖν αὐτὸν βίᾳ, εἰ μήτι δήσῃ τὰς χεῖρας αὐτοῦ· τότε μεταστήσει ἐκ τοῦ οἴκου αὐτοῦ.
+λέγει Ἰησοῦς· οὐ δύναταί τις εἰσελθεῖν εἰς τὸν οἶκον τοῦ ἰσχυροῦ καὶ λαβεῖν αὐτὸν βίᾳ, εἰ μήτι δήσῃ τὰς χεῖρας αὐτοῦ· τότε μεταστήσει τὸν οἶκον αὐτοῦ.
 
 - εἰ μήτι and τότε are loans.
 - ⲡⲱⲱⲛⲉ takes μεθίστημι, and so does the same verb in 48. One Coptic verb gets one Greek verb.
+- **Corrected 2026-12-07 (read-through 2):** ϥⲛⲁⲡⲱⲱⲛⲉ ⲉⲃⲟⲗ ⲙ̄ⲡⲉϥⲏⲉⲓ is 'he will move his house out': ⲙ̄ marks the house as the object, not the place moved from. The first composition read it as 'from' (ἐκ τοῦ οἴκου). The Greek now takes the house as the object of μεθίστημι, and the robber empties the strong one's house.
 
 ## 3. Logion 40
 
