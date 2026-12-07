@@ -270,9 +270,9 @@ TACHYON (Claude), 2026-12-07. Translated from the Greek reconstruction (GTH-RECO
 - **6.** 'Before the truth', the papyrus reading, where the Coptic has 'heaven'.
 - **7.** 'Abominable' renders the overruling (GTH-RECON-01 §8). Both halves end with 'the lion becomes human', as the Coptic has them.
 - **42.** 'Be passersby' renders γίνεσθε παράγοντες. It is the participle of the verb that is 'pass away' in 11.
-- **43.** 'The Judeans' renders οἱ Ἰουδαῖοι. Keeping the place-name sense is a choice the author may revise.
+- **43.** 'The Judeans' renders οἱ Ἰουδαῖοι, the people named from Judea. Ruled by the author, 2026-12-07: "judaeans is true to the greek."
 - **61.** 'Desolate', by ruling (2026-12-07).
-- **65.** The son is 'him' because the Greek son is a son. The servant is 'him' by the same Greek, and the farmers and master stay unspecified.
+- **65.** The son is 'him' because the Greek son is a son. The servant is 'him' by the same Greek, and the farmers and master stay unspecified. Left as set at the author's word, 2026-12-07.
 - **111.** 'Does not Jesus say' keeps the third-person voice. The Greek οὐχ ὅτι strains (GTH-READ-01 §3), and the English takes its evident sense.
 
 ## 3. Next

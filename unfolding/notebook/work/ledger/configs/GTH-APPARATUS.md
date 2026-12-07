@@ -88,6 +88,7 @@ The combined lexicon, gth-lex.json, carries Dice counts drawn from Sahidica and 
 | 2026-12-07 | byline TACHYON; the author's method note is a note, "not a byline - just a note" | the head of every file |
 | 2026-12-07 | a reconstruction of the attested Greek version, "without presumption" | §0; GTH-RECON-01 §0.0 |
 | 2026-12-07 | logion 61: "lets keep the stranger desolate" (ἠρημωμένος, the manuscript's ϣⲏϥ) | GTH-RECON-05 §1; GTH-READ-01 §5 |
+| 2026-12-07, 14:28 | the English: 43 "the Judeans" ("judaeans is true to the greek"); 65 left as set; frg. d left to TACHYON | GTH-ENG-01 §2; §8 |
 
 ## 5. What the papyri measure
 
@@ -146,10 +147,10 @@ The reconstruction keeps its framing (§0): the Greek version, reconstructed wit
 ## 8. What was owed before seating, and where it stands
 
 1. **The step-2 root patch**: done (§2, GTH-03 step 2). The THO instruments have not been re-run on the patched layer.
-2. **P.Oxy. 655 frg. d** (logion 24): not seated. The seated DCLP text does not carry it, and this deposit does not check it. Logion 24 stands as composed from the Coptic, and is the one surviving Greek witness the reconstruction has not been read against.
+2. **P.Oxy. 655 frg. d** (logion 24): not seated (left to TACHYON by the author, 2026-12-07; declared here, for a later version). The seated DCLP text does not carry it, and this deposit does not check it. Logion 24 stands as composed from the Coptic, and is the one surviving Greek witness the reconstruction has not been read against.
 3. **The direction reading**: done (§7).
 4. **The facing text**: built as [GTH-FACING-01](GTH-FACING-01.md). The Greek of GTH-RECON-01–06 (as revised by GTH-READ-01) and the English of GTH-ENG-01, assembled from the working files by script, not retyped: 116 units, each with its P / P+C / C mark, its witnesses and a link to the section carrying its notes. When the English is revised, it is revised in GTH-ENG-01 and the facing text rebuilt.
-5. **The author's reading of the English** against Antioch's voice, and two open choices in it: 43, 'the Judeans' for οἱ Ἰουδαῖοι (the place-name sense kept); 65, the servant as 'him', following the Greek.
+5. **The author's two choices in the English**: ruled (§4). 43 keeps 'the Judeans' for οἱ Ἰουδαῖοι; 65 keeps the servant as 'him', following the Greek.
 
 ## 9. The working files (attachments)
 
@@ -181,7 +182,7 @@ Each file is linked; the hash is the first twelve characters of its SHA-256 as o
 | [GTH-RECON-05.md](GTH-RECON-05.md) | readable reconstruction V | da3a0ddf0e38 | 20,290 |
 | [GTH-RECON-06.md](GTH-RECON-06.md) | readable reconstruction VI | fd75f34bc7bc | 15,898 |
 | [GTH-READ-01.md](GTH-READ-01.md) | read-through 1; rule 7 | 13b0bf4be5c5 | 7,953 |
-| [GTH-ENG-01.md](GTH-ENG-01.md) | facing English, draft 1 | caf5651e3e73 | 30,278 |
+| [GTH-ENG-01.md](GTH-ENG-01.md) | facing English, draft 1 | 52a95c54fc1e | 30,355 |
 | [gth_facing_parse.py](gth_facing_parse.py) | reads the Greek out of GTH-RECON-01–06 and the English out of GTH-ENG-01 | 29169805a12d | 1,649 |
 | [gth_facing.py](gth_facing.py) | assembles the facing text from them | 0aeadf07463e | 3,264 |
 
