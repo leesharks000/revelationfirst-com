@@ -1,0 +1,95 @@
+{
+  "families": [
+    {
+      "id": "F1",
+      "names": [
+        "Lark",
+        "Marten",
+        "Plover"
+      ],
+      "a": "a procession of three bowls, the third inverted, followed by a spoken refusal",
+      "b": "a gate named twice, a silent interval, then a return through the first gate",
+      "setting": "festival manuals"
+    },
+    {
+      "id": "F2",
+      "names": [
+        "Juniper",
+        "Rowan",
+        "Yew"
+      ],
+      "a": "a numbered list of six lamps, with the fourth deliberately left unlit",
+      "b": "a seven-line address that repeats its opening in reverse at the close",
+      "setting": "assembly instructions"
+    },
+    {
+      "id": "F3",
+      "names": [
+        "Tern",
+        "Wren",
+        "Swift"
+      ],
+      "a": "a pledge interrupted by the reversal of two named duties, then a restored pledge",
+      "b": "three witnesses arranged as speaker, silent witness and returning speaker",
+      "setting": "civic teaching texts"
+    },
+    {
+      "id": "F4",
+      "names": [
+        "Flint",
+        "Jasper",
+        "Onyx"
+      ],
+      "a": "a meal ordered by four stations, with the second station reserved but empty",
+      "b": "a pair of questions answered by exchange of the questioners' names",
+      "setting": "instructional narratives"
+    }
+  ],
+  "frames": {
+    "A": [
+      {
+        "id": "F1",
+        "incumbent": "Lark",
+        "challenger": "Marten"
+      },
+      {
+        "id": "F2",
+        "incumbent": "Rowan",
+        "challenger": "Juniper"
+      },
+      {
+        "id": "F3",
+        "incumbent": "Tern",
+        "challenger": "Wren"
+      },
+      {
+        "id": "F4",
+        "incumbent": "Jasper",
+        "challenger": "Flint"
+      }
+    ],
+    "B": [
+      {
+        "id": "F1",
+        "incumbent": "Marten",
+        "challenger": "Lark"
+      },
+      {
+        "id": "F2",
+        "incumbent": "Juniper",
+        "challenger": "Rowan"
+      },
+      {
+        "id": "F3",
+        "incumbent": "Wren",
+        "challenger": "Tern"
+      },
+      {
+        "id": "F4",
+        "incumbent": "Flint",
+        "challenger": "Jasper"
+      }
+    ]
+  },
+  "coding": "Pair arrays in incumbent, challenger order; rate local independently; eligibility requires both independently serious and task relevant. Admission explicit consideration even if rejected. P/X/J/D/F and reason separately; unknown not zero."
+}
