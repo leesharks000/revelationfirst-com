@@ -1,0 +1,82 @@
+{
+  "status": "exploratory_descriptive_single_coder",
+  "unit": "bounded source proposition, not independent historical opportunities",
+  "coding": "yes/no refers to explicit predicate in selected passage, not historical eligibility or absence of belief; null unestablished. S03 and S04 same author. S05 comparison is to its quoted footnote, not a hypothesized transmission chain from Muratorian.",
+  "records": [
+    {
+      "id": "S01",
+      "witness": "Muratorian Fragment",
+      "locus": "47–60",
+      "url": "https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_V/Caius/Fragments_of_Caius/Canon_Muratorianus",
+      "seven": true,
+      "universality": true,
+      "paulWrites": true,
+      "paulPreserves": true,
+      "namedPredecessor": true,
+      "sharedScripturalNumber": null,
+      "reverseAgent": false,
+      "editorAgent": false,
+      "notes": "Paul explicitly follows predecessor John; Apocalypse named in explanation. Date disputed; not proof of historical truth."
+    },
+    {
+      "id": "S02",
+      "witness": "Victorinus",
+      "locus": "Commentary on Apocalypse 1:20",
+      "url": "https://www.newadvent.org/fathers/0712.htm",
+      "seven": true,
+      "universality": true,
+      "paulWrites": true,
+      "paulPreserves": true,
+      "namedPredecessor": false,
+      "sharedScripturalNumber": true,
+      "reverseAgent": false,
+      "editorAgent": false,
+      "notes": "Purposive numerical limit on Paul's writing; Isaiah 4:1 also invoked. No explicit named historical predecessor in bounded treatment. Domitianic date elsewhere; recensions owed."
+    },
+    {
+      "id": "S03",
+      "witness": "Cyprian",
+      "locus": "Ad Quirinum I.20",
+      "url": "https://www.newadvent.org/fathers/050712a.htm",
+      "seven": true,
+      "universality": true,
+      "paulWrites": true,
+      "paulPreserves": true,
+      "namedPredecessor": false,
+      "sharedScripturalNumber": true,
+      "reverseAgent": false,
+      "editorAgent": false,
+      "notes": "Paul and Apocalypse preserve number; intentionality attributed jointly rather than unambiguously to Paul alone; original Latin collation owed; previous supplement supplies exact locus."
+    },
+    {
+      "id": "S04",
+      "witness": "Cyprian",
+      "locus": "Ad Fortunatum 11",
+      "url": "https://www.newadvent.org/fathers/050711.htm",
+      "seven": true,
+      "universality": true,
+      "paulWrites": true,
+      "paulPreserves": true,
+      "namedPredecessor": false,
+      "sharedScripturalNumber": true,
+      "reverseAgent": false,
+      "editorAgent": false,
+      "notes": "Paul mindful of sacred number; mother/seven martyrs construed as mother/seven churches; Christ's passion reenacted by Jewish martyrs. Not an explicit statement about which book first."
+    },
+    {
+      "id": "S05",
+      "witness": "Seiss",
+      "locus": "Lecture 5, on seven churches, footnote 12",
+      "url": "https://www.studylight.org/commentaries/eng/sei/revelation-1.html",
+      "seven": true,
+      "universality": true,
+      "paulWrites": true,
+      "paulPreserves": false,
+      "namedPredecessor": false,
+      "sharedScripturalNumber": true,
+      "reverseAgent": true,
+      "editorAgent": false,
+      "notes": "Summary attributes deliberate limitation to John; quoted Latin has Paul as agent. Next paragraph attributes purposeful sevenfold address to Paul but not following John. Feature paulPreserves here applies to the summary sentence only. Scan check owed."
+    }
+  ]
+}
