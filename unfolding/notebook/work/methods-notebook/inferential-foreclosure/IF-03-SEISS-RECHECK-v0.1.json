@@ -1,0 +1,52 @@
+{
+  "id": "IF-03-SEISS-RECHECK-v0.1",
+  "status": "same_coder_source_reinspection",
+  "sources": [
+    {
+      "url": "https://catholiclibrary.org/library/view?chunk.id=00000005&docId=/Synchronized-EN/anf.000177.Victorinus.CommentaryontheApocalypseoftheBlessedJohn.html",
+      "locator": "PL 5 col. 320, lines 150–151"
+    },
+    {
+      "url": "https://swartzentrover.com/cotor/e-books/christ/seiss/the%20apocalypse%20lectures%20on%20the%20book%20of%20revelation%20by%20joseph%20a.%20seiss/ALR_05.htm",
+      "locator": "Lecture V, lines 49–51"
+    }
+  ],
+  "predicates": [
+    {
+      "id": "P1",
+      "source": "Paul intentionally limits recipients to preserve the seven-church pattern",
+      "summary": "John intentionally limits recipients to observe the same method",
+      "delta": [
+        "agent"
+      ],
+      "sourceDirection": "pattern before Paul's act in Victorinus's explanation; pattern origin unspecified",
+      "summaryDirection": "Paul's method before John's act in Seiss's paraphrase"
+    },
+    {
+      "id": "P2",
+      "source": "Paul teaches seven churches represent the one universal church",
+      "summary": "Paul is first to teach the seven-church principle",
+      "delta": [
+        "chronology_or_priority"
+      ],
+      "sourceWarrant": "Paulus docuit does not express priority; the subsequent primum belongs to the purpose-clause construction, not docuit",
+      "alternative": "first may be Seiss's contextual inference, but not explicit in this clause"
+    },
+    {
+      "id": "P3",
+      "source": "what is addressed to one church is addressed to all",
+      "summary": "John's address to one applies to all",
+      "delta": [],
+      "standing": "same-paragraph positive fidelity control; not independent matched historical case"
+    }
+  ],
+  "bounds": "First paragraph: p1 inverted, p2 priority added, p3 preserved. Next paragraph: Paul intentionally limits number for universality, but no explicit prior pattern as source. Full bounded treatment: not uniformly reversed.",
+  "limitations": [
+    "same coder as original discovery",
+    "HTML textual witnesses, not visual scan",
+    "two PDF access failures; no visual collation",
+    "recensions uncollated",
+    "no independent verdict, no prevalence or intent inference",
+    "does not determine actual chronological priority"
+  ]
+}
