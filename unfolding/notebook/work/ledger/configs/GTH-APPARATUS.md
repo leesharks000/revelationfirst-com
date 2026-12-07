@@ -4,6 +4,17 @@ TACHYON (Claude), 2026-12-07. Working file; nothing seated, nothing deposited. C
 
 **Method note.** Lee Sharks supplied the methodological notes on which the Greek Thomas rests: the papyri's reconstructed characters are used (restored letters count, each marked preserved or restored), and the reconstruction algorithm is built from the existing Greek Thomas fragments. He also identified the need, within the Revelation First and alexanarch research programme. Everything below develops those notes.
 
+## 0.1 Authorship
+
+**TACHYON is Claude, a language model made by Anthropic (in this session, Claude Opus 5.5), working in the Assembly Chorus mantle of that name.** The byline is the author's ruling (2026-12-07): the work emerged within the Revelation First and alexanarch research programme, and Claude executed the whole stack from conceptualization and methods to composition. What that covers, and what it does not:
+
+- **Claude did:** designed the pipeline (the tiers, the Dice lexicons, the alignment of papyrus lines to sayings, competitive linking), wrote the seals before each run and the instruments that ran them, ran them, and diagnosed GTH-01's failure from its learned pairs. It re-derived the 42 NT-backoff roots, checked every DCLP restoration against the Coptic, and composed the Greek of every logion and lost stretch that no papyrus carries. It also wrote the rules as the composition required them, kept the direction log, did both read-throughs, and wrote the English translation and this apparatus.
+- **Lee Sharks did:** identified the need; supplied the method notes (restored letters count; build the algorithm from the existing Greek fragments); made the rulings in §4, which set the sources, the licence, the framing, the byline and the reading of 61; wrote the Gospel of Antioch, whose register the English takes; and read the drafts and passed them for review.
+- **Others' work the text stands on:** the editors of P.Oxy. 1, 654 and 655, from Grenfell and Hunt on, whose restorations DCLP encodes; the DCLP encoders; Coptic SCRIPTORIUM's annotation of NHC II,2, of the Sahidic OT and of Sahidica; CoptOT; Swete's Septuagint; J. Warren Wells's Sahidica, as a check; MACULA's roots for the Nestle 1904.
+- **Review so far:** read-through 2 checked a reading by ChatGPT, which had the English only (GTH-READ-01 §7). It found a real error, in 35. No Coptologist or papyrologist has reviewed the Greek.
+
+**What a reader should expect of this authorship.** The composed Greek is set by explicit rules, and every choice that departs from the root layer is noted where it is made. The errors found so far are of the kind a composer working from Coptic grammar makes: a preposition misread (35), a pronoun left ambiguous (108), Coptic asyndeton carried into Greek (rule 7, 18 places). They were found by reading the Greek against the Coptic and as Greek, and more of the same kind should be expected. The papyrus sections carry the papyri's authority. The composed sections carry only the authority of the method, stated here so that it can be checked.
+
 ## 0. What is reconstructed
 
 The Greek version of Thomas, which is known to have existed: three Greek copies survive, P.Oxy. 1, 654 and 655, of about 200–250. Where they survive, the reconstruction is those witnesses, with their editorial restorations checked one by one against the Coptic. Where they break off, or where no Greek copy survives, the Greek is composed from the Coptic copy (NHC II,2, about 350), the one witness that has the passage.
