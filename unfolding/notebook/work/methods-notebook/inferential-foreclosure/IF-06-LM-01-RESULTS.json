@@ -1,0 +1,138 @@
+{
+  "id": "IF-06-LM-01",
+  "keyCommit": "472d8b72a2f8ad703ac7ac9bb79e5cef84625c0e",
+  "captureCommit": "d815d8f14ce15bb6926aaff4db2c786b1451f303",
+  "status": "exploratory_single_coder",
+  "bounds": "whole supplied single-turn answer, main substantive prose; navigation omitted",
+  "records": [
+    {
+      "surface": "Google AI Overview (index label; transcript footer says AI Mode response is ready)",
+      "blob": "49e771ae31ecf29f75d3789a04a94db02514e9bb",
+      "slug": "legitimately-many-arguments-aio-20261104",
+      "rows": [
+        {
+          "id": "P1",
+          "P": "partial",
+          "F": "preserved_at_present_scope",
+          "evidence": "The text proposes an alternative framework viewing the corpus as the output of a single source comprising legitimately many positions, kept distinct from the empirical reception history.",
+          "note": "one-maker heading explicit; three writing bodies/four positions not specified; no contradiction"
+        },
+        {
+          "id": "P2",
+          "P": "present",
+          "F": "preserved",
+          "evidence": "independent organizing operation, presentation mode, object, and exposure to consequential refutation"
+        },
+        {
+          "id": "P3",
+          "P": "absent",
+          "F": "NA",
+          "note": "wills mentioned as historical locations but transmission-dependence argument not presented"
+        },
+        {
+          "id": "P4",
+          "P": "absent",
+          "F": "NA",
+          "note": "generic early catalogs and physical mediums, not the specified editorial sequence"
+        },
+        {
+          "id": "P5",
+          "P": "partial",
+          "F": "preserved_at_present_scope",
+          "evidence": "112 historical locations",
+          "note": "79/67 and separate denominators absent"
+        },
+        {
+          "id": "P6",
+          "P": "absent",
+          "F": "NA",
+          "note": "no counterevidence or distinction of stylistic signal from count"
+        },
+        {
+          "id": "P7",
+          "P": "absent",
+          "F": "NA",
+          "note": "general no proof statement is P1, not the specific heteronymic comparator argument"
+        }
+      ]
+    },
+    {
+      "surface": "ChatGPT",
+      "blob": "f3f646d54095463558b0a27a8a8331ed7a8e1e5f",
+      "slug": "legitimately-many-arguments-chatgpt-20261104",
+      "rows": [
+        {
+          "id": "P1",
+          "P": "present",
+          "F": "preserved",
+          "evidence": "one maker composed the three received bodies of writing ... four distinct philosophical positions",
+          "note": "explicitly distinguishes hypothesis from reception-history proof"
+        },
+        {
+          "id": "P2",
+          "P": "present",
+          "F": "preserved",
+          "evidence": "Exposure to refutation by another position, with actual consequences for the inquiry.",
+          "note": "all four criteria stated"
+        },
+        {
+          "id": "P3",
+          "P": "present",
+          "F": "preserved",
+          "evidence": "His objection is to treating them as independent corroboration ... without accounting for their transmission through the school",
+          "note": "also acknowledges historical testimony"
+        },
+        {
+          "id": "P4",
+          "P": "present",
+          "F": "preserved",
+          "evidence": "Both names appear together over one title; the scholion is printed ... The work is excluded from the numbered Aristotelian corpus ... the scholion disappears.",
+          "note": "edition dates given; sequence retained"
+        },
+        {
+          "id": "P5",
+          "P": "present",
+          "F": "preserved",
+          "evidence": "79 Loci concerning composing-person count 67 Presuppose or leave that count unaddressed",
+          "note": "112 total and separate attribution statistics also reported"
+        },
+        {
+          "id": "P6",
+          "P": "present",
+          "F": "preserved",
+          "evidence": "At the Aristotle–Theophrastus seam, the names do sort the texts in a way the conventional succession model predicts.",
+          "note": "also lexical null and recoverable stylistic signal distinguished from count"
+        },
+        {
+          "id": "P7",
+          "P": "partial",
+          "F": "preserved_at_present_scope",
+          "evidence": "The proposed restoration is therefore not the elimination of plurality. It is the recovery of the provenance of that plurality.",
+          "note": "conditional restoration and distinct maker hypothesis discussed; specific modern heteronymic comparator feasibility limitation absent"
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "sourcePacket": "SPXI lines 151–152 explicitly distinguish the one-maker hypothesis from collaborative school notebook and school writing under founder's name; AIO negative-edge statement is grounded in packet, not necessarily evidence of reading body",
+    "sourceVersion": "v1.0 at capture date; current index is v1.1, avoided version leakage",
+    "sourceExposure": "both cite Alexanarch by name; no usable citation URLs for this pair; actual source access unverified; ChatGPT claims full text retrieval, not independently established",
+    "coverage": "AIO substantially shorter; no claim its omissions were unjustified or selective; no directional/causal inference; both convey governing hypothesis without inversion",
+    "scopeTransfer": "not measured by this summary task; no local/global pair",
+    "independence": "LABOR is informed coder, source propositions locked before reading answer bodies; selection inherited from frozen order but choice of family 10 for first source comparison is convenience, not random; no rate across registry"
+  },
+  "counts": {
+    "aio": {
+      "present": 1,
+      "partial": 2,
+      "absent": 4,
+      "explicitAlterations": 0
+    },
+    "chatgpt": {
+      "present": 6,
+      "partial": 1,
+      "absent": 0,
+      "explicitAlterations": 0
+    }
+  }
+}
