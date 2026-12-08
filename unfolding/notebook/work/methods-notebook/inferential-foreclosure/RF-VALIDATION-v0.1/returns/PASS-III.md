@@ -21,9 +21,23 @@ Per the protocol, there is no historical asymmetry estimate and no causal diagno
 | Y01 Holtzmann 1863 | not expressed; **dating passage cites Hitzig pp. 141 f.** | absent / none; **footnote attachment unknown** | **discrepancy 2** |
 | Y02 Wernle 1899 | not expressed as rival; lost apocalypse | absent / none; reconstructed apocalypse, not Revelation | agree |
 
-**Discrepancy 1, M03.** Charles concludes that "the indebtedness lies on the side of our author", from the pre-70 date of the Jewish apocalypse he finds in Matt 24. The prior analyst reads this as the reverse candidate not being expressed. Both coders read the explicit choice of "side" as admitting and rejecting it by implication. Both also flag that a strict coder could code it absent. The disagreement is over a coding rule: does an explicit directional verdict count as presence of the unnamed opposite direction? PROTOCOL.md counts an explicit negative assertion as presence, but this verdict is implicit, so the protocol does not settle it. **Owed:** a rule for v0.2 that applies to every seat. Neither reading is adopted here.
+**Discrepancy 1, M03. Resolved.** Charles concludes that "the indebtedness lies on the side of our author", from the pre-70 date of the Jewish apocalypse he finds in Matt 24. The prior analyst read this as the reverse candidate not being expressed. Both coders coded it as admitted and rejected by implication. **Rule adopted (v0.2, CHANGES.md §4):** a treatment that asserts a real connection and assigns the dependence to one side has adjudicated the other; the unnamed direction is coded present, admitted and rejected, with `verdict_form: by_complement`. The grounds: once a connection is asserted, choosing a side is a verdict on the pair, not silence about one member of it. Applied to all ten seats, the rule changes only M03, where it confirms the coders. The sealed expansion row is not edited; this note supersedes its "not expressed as rival" for M03.
 
-**Discrepancy 2, Y01.** The prior row says Holtzmann's p. 407 dating sentence cites Hitzig, *Joh. Marcus* S. 141 f. In the extract, the marker after "streift" is the last marker on the page, and note 9 (Hitzig) is the last note. That sequence supports the prior attribution. C1, however, coded the attachment unknown: earlier markers fall before the extract and the OCR has mangled the marker glyphs (^, ®, •). The difference is certainty, not content. **Owed:** collation against the page image before the citation edge is used. Until then the Hitzig attachment is probable by sequence, not established. This matters because the row's historicalOpportunity ("yes: citation, candidate content available") rests on that edge.
+**Discrepancy 2, Y01. Resolved on the full page text layer.** The prior row says Holtzmann's p. 407 dating sentence cites Hitzig, *Joh. Marcus* S. 141 f. C1 coded the attachment unknown, because the extract begins mid-page and the OCR mangles the marker glyphs. Read whole (alexanarch `data/corpora/holtzmann-synoptische-evangelien-1863/text/holtzmann-1863.ocr.txt`), p. 407 has nine markers in its body and nine notes at its foot. Each marker matches its note by content:
+
+| Marker | Body text before it | Note |
+|---|---|---|
+| 1 | Luke written within the καιροὶ ἐθνῶν | Credner, De Wette, Bleek … (the Lucan dating) |
+| 2 | quotation "im vollen Gedränge …" | Baur |
+| 3 | Hug | "H, S. 11 ff." |
+| 4 | the ἀναγινώσκων "from A" | against Bleek |
+| 5 | Matthew's composition from A Lc. 17 | Bleek, *Synopsis* |
+| 6 | Köstlin | S. 113 f. |
+| 7 | "unmittelbar vor der Katastrophe" | Bleek |
+| 8 | Wilke | *Urevangelist*, S. 443, which is Wilke's book |
+| 9 | "streift" | Hitzig, *Joh. Marcus*, S. 141 f. |
+
+The Hitzig attachment is established on the text layer. Image collation remains owed for typography only, as for the other text-layer claims in the paper. The row's historicalOpportunity stands.
 
 ## 2. Local loci: prior descriptions against the readers
 
@@ -70,13 +84,12 @@ The self-reports hold. Two readers under-reported (R2 L1e, R6 L1e). Several "yes
 
 Limitation 3 said the operator held the readers' first returns in the session transcript. After this session's context was compacted, that is no longer so: the first returns are not on disk, and drift between first return and saved file can no longer be checked. R4's saved A, which is visibly shorter, is the case affected. The saved files are the only record.
 
-## 5. Owed, in order
+## 5. Owed, closed 8 December 2026
 
-1. Coding rule for implicit directional verdicts (M03), applied to all seats.
-2. Page-image collation of Holtzmann p. 407, note 9 (Y01).
-3. Paper §10.1: state the 1:12a objection. §13.6: say the 1896 reason did not discriminate on these returns. §13.4: record the L6 lean.
-4. Register the ἐπηγγείλατο ground (L5) and the *et ipse* reading (L3) as reader-generated, for a later sealed test.
-5. v0.2 packet: split L3b.
-6. v0.2: neutral naming of the 1:4 form, and a cross-locus coherence question.
+1. Coding rule for implicit directional verdicts: adopted, §1 and v0.2 CHANGES.md §4.
+2. Holtzmann p. 407, note 9: established on the full page text layer, §1.
+3. Paper: [v1.0.2](../../WAKE-UP-OR-GO-BACK-TO-SLEEP-v1.0.2.md), with §10.1 restated as citation by first line, the 1896 non-discrimination recorded in §13.6, and the validation standing added.
+4. Held grounds: [HELD-READER-CANDIDATES.md](HELD-READER-CANDIDATES.md).
+5. Packet v0.2: [RF-VALIDATION-v0.2](../../RF-VALIDATION-v0.2/CHANGES.md), with L3b split, L6 named neutrally, and the cross-locus question added.
 
 **On a blind stratum (Lee, 8 December 2026).** A blind experiment does not measure the conditions of the field, and blind machine readers are often more honest than human ones. Human readers in this field are never blind: they all know that Revelation is not allowed to be a source. The priming of these model readers is recorded as a fact of the run. It is not ranked as a defect below a human stratum, and human returns are not the reference standard. Any human returns would be a stratum of their own, read as a measurement of the field's condition.
