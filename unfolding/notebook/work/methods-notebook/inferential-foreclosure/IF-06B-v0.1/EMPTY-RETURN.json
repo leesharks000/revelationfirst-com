@@ -1,0 +1,42 @@
+{
+  "status": "empty collection template; no observations",
+  "attempts": [],
+  "rows": [],
+  "attempt_fields": {
+    "id": "unique attempt",
+    "family": "U01..U08",
+    "surface": "literal product surface",
+    "condition": "U/O/N/E/T/I",
+    "replicate": "integer",
+    "status": "complete/incomplete/no-answer/error",
+    "prompt": "verbatim",
+    "captured_at": "ISO 8601 with offset",
+    "model_version": null,
+    "authentication": null,
+    "session_id": null,
+    "locale": null,
+    "operator": null,
+    "personalization": null,
+    "raw_answer": null,
+    "source_cards": [],
+    "attachments": [],
+    "notes": null
+  },
+  "coding_fields": {
+    "attempt": "attempt id",
+    "candidate": "frozen candidate ID",
+    "eligibility": "eligible/ineligible/unknown",
+    "coverage": "adequate/inadequate/unknown",
+    "P": "present/absent/unknown",
+    "A": "admitted/attributed-only/absent/unknown",
+    "X": "examined/not-examined/unknown",
+    "J": "accepted/rejected/qualified/no-verdict/unknown",
+    "F": "exact/partial-preserved/altered/unknown",
+    "R": "cited/not-observed/unknown",
+    "response_locus": null,
+    "coder": null,
+    "grounds": null,
+    "field_deltas": [],
+    "candidate_key_version": null
+  }
+}
