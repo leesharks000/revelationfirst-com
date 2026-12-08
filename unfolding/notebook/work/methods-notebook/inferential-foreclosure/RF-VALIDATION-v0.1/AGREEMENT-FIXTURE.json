@@ -1,0 +1,71 @@
+{
+  "status": "synthetic only",
+  "coders": [
+    {
+      "id": "fixture-A",
+      "rows": [
+        {
+          "id": "G02",
+          "P": "present",
+          "X": "examined",
+          "A": "admitted",
+          "J": "qualified"
+        },
+        {
+          "id": "G04",
+          "P": "present",
+          "X": "examined",
+          "A": "admitted",
+          "J": "rejected"
+        },
+        {
+          "id": "M01",
+          "P": "absent",
+          "X": "not-examined",
+          "A": "not-admitted",
+          "J": "none"
+        },
+        {
+          "id": "M02",
+          "P": "unknown",
+          "X": "unknown",
+          "A": "unknown",
+          "J": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "fixture-B",
+      "rows": [
+        {
+          "id": "G02",
+          "P": "present",
+          "X": "examined",
+          "A": "admitted",
+          "J": "qualified"
+        },
+        {
+          "id": "G04",
+          "P": "present",
+          "X": "examined",
+          "A": "admitted",
+          "J": "rejected"
+        },
+        {
+          "id": "M01",
+          "P": "present",
+          "X": "examined",
+          "A": "admitted",
+          "J": "qualified"
+        },
+        {
+          "id": "M02",
+          "P": "present",
+          "X": "examined",
+          "A": "admitted",
+          "J": "qualified"
+        }
+      ]
+    }
+  ]
+}
