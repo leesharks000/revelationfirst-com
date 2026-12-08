@@ -29,7 +29,7 @@ ld = {"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline":
       "author": [{"@type": "Person", "name": "Lee Sharks", "identifier": "https://orcid.org/0009-0000-1599-0703"},
                  {"@type": "Person", "name": "Sparrow Wells", "description": "heteronym of Lee Sharks; the making of the books and their takings"},
                  {"@type": "Person", "name": "Dr. Orin Trace", "description": "heteronym of Lee Sharks; the capture of the word and the erasure of its provenance"}],
-      "datePublished": "2026-12-07", "version": "v1.0", "license": "https://creativecommons.org/licenses/by/4.0/",
+      "datePublished": "2026-12-07", "version": "v1.1", "license": "https://creativecommons.org/licenses/by/4.0/",
       "identifier": ["EA-REVFIRST-NTNC-01", axn], "url": URL, "isBasedOn": REC, "sameAs": [REC]}
 page = f"""<!DOCTYPE html>
 <html lang="en">
@@ -55,7 +55,7 @@ page = f"""<!DOCTYPE html>
 <div class="wrap">
 <div class="nav"><a href="/">Revelation First</a><a href="/secondary-source/">Custodies</a><a href="/ladder/logos/">Logos</a><a href="/works-cited/">Works cited</a><a href="{REC}">#{num} · the deposit</a></div>
 <h1>{html.escape(TITLE)}</h1>
-<p class="byline">Lee Sharks, with Sparrow Wells and Dr. Orin Trace · EA-REVFIRST-NTNC-01 v1.0 · 7 December 2026 · <a class="axn-chip" href="{REC}">#{num} · {html.escape(axn)}</a> · CC BY 4.0</p>
+<p class="byline">Lee Sharks, with Sparrow Wells and Dr. Orin Trace · EA-REVFIRST-NTNC-01 v1.1 · 7 December 2026 · <a class="axn-chip" href="{REC}">#{num} · {html.escape(axn)}</a> · CC BY 4.0</p>
 <div class="correction"><b>What this is.</b> The programme's history of the books' custody: what Revelation First means for the history of Christianity, of Judaism and of Rome, carried in three voices with the joins left visible. The text of this page as Markdown: <a href="/{PATH}/{html.escape(src.name)}">{html.escape(src.name)}</a>. The working drafts, v0.16–v0.18, and the companion research apparatus: <a href="{DRAFTS}">the drafts folder</a>.</div>
 <div class="art">
 {body}
