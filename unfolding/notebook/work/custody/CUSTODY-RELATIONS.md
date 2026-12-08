@@ -144,6 +144,22 @@ These are stem counts and have not been reviewed instance by instance. σωτή�
 | 2.6.4 | **The name.** Saul becomes Paul, Παῦλος, *Paullus*, a Roman cognomen, at the moment he is before a Roman governor, Sergius Paulus, proconsul of Cyprus (Acts 13:7–12): the name change is staged at a Roman official's side. Josephus takes the patron's name, Flavius. | V (Acts) / M |
 | 2.6.5 | **Who reckons whose orders.** In Titus the "I" gives the orders and the young man in command carries them out (§2.3). On Lee's reading the letter voices Vespasian's orders through the go-between, so the "I" of the Pastorals is the heteronym speaking for the absent ruler. | reading |
 
+
+### 2.7 "Jewish myths" (Titus 1:14)
+
+**Lee, 2026-12-08 03:23:** "what do you suppose paul means by jewish myths?" Answered in session; **15:00:** "yup lets add it to the Notebook."
+
+**The received reading, in full.** μὴ προσέχοντες Ἰουδαϊκοῖς μύθοις καὶ ἐντολαῖς ἀνθρώπων ἀποστρεφομένων τὴν ἀλήθειαν (Titus 1:14). The sources are named at 1:10: μάλιστα οἱ ἐκ τῆς περιτομῆς. They are to be muzzled (ἐπιστομίζειν), for they overturn whole households, teaching for shameful gain (1:11). "Commandments of people" is answered at 1:15, πάντα καθαρὰ τοῖς καθαροῖς: purity rules. The cluster in the Pastorals: μύθοις καὶ γενεαλογίαις ἀπεράντοις (1 Tim 1:4), βεβήλους καὶ γραώδεις μύθους (1 Tim 4:7), τοὺς μύθους against the truth (2 Tim 4:4), ζητήσεις καὶ γενεαλογίας… μάχας νομικάς (Titus 3:9). Commentators read the myths as haggadic legend, rewritten-Bible expansion (Jubilees), speculation on the patriarchal genealogies, or, after Irenaeus applied 1 Tim 1:4 to the Valentinians, proto-gnostic aeon genealogies. On every one of these, the myths are an internal Jewish-Christian teaching problem.
+
+| # | Relation | Status |
+|---|---|---|
+| 2.7.1 | **Josephus's myth-followers.** AJ 1.22: οἱ μὲν γὰρ ἄλλοι νομοθέται τοῖς μύθοις ἐξακολουθήσαντες… "the other lawgivers, following myths, transferred the shame of human sins to the gods." Moses is set against the myth-followers. | V (AJ, seated `josephus/text/AJ.txt` l. 22) |
+| 2.7.2 | **The same construction in 2 Peter.** 2 Pet 1:16: οὐ γὰρ σεσοφισμένοις μύθοις ἐξακολουθήσαντες, "we did not follow cleverly devised myths". μύθοις ἐξακολουθήσαντες in both. The parallel was noticed, as far as is known without checking, by E. A. Abbott in the 1880s, arguing 2 Peter used the Antiquities; to be verified before citation. | V (Greek) / M (Abbott) |
+| 2.7.3 | **The oracle that roused the war.** BJ 6.312: τὸ δ' ἐπᾶραν αὐτοὺς μάλιστα πρὸς τὸν πόλεμον ἦν χρησμὸς ἀμφίβολος ὁμοίως ἐν τοῖς ἱεροῖς εὑρημένος γράμμασιν, ὡς κατὰ τὸν καιρὸν ἐκεῖνον ἀπὸ τῆς χώρας αὐτῶν τις ἄρξει τῆς οἰκουμένης. Josephus says they misread it; it meant Vespasian. | V (BJ, seated `josephus/text/BJ.txt` l. 3416) |
+| 2.7.4 | **The reading in the Titus frame (§§2.3–2.6).** Handed to a commander, "Jewish myths and commandments of people who turn from the truth" are the Jewish reading of their own oracles as a world ruler out of Judaea, with the purity zealotry that went with it. "The truth" they turn from is the correct reading, the one the prophet-interpreter gave Vespasian. Those of the circumcision who overturn households for gain spread that reading. They are to be muzzled, not argued with: administration, not theology. | reading |
+| 2.7.5 | **The genealogies.** Josephus prizes priestly genealogy: the *Vita* opens with his own (Vita 1–6), and the priestly registers are defended (CA 1.30–36). "Endless genealogies" can be his target only if they are lineages of a ruler, the Davidic line a world-ruler oracle needs. Matt 1:1 opens Βίβλος γενέσεως Ἰησοῦ Χριστοῦ υἱοῦ Δαυείδ. | V (Greek) / M (Vita, CA loci) / reading |
+| 2.7.6 | **The oracle and Revelation.** If the oracle "in the sacred writings" is, or includes, a reading of Revelation (11:15 ἐγένετο ἡ βασιλεία τοῦ κόσμου τοῦ Κυρίου ἡμῶν; the rider of ch. 19), the Pastorals forbid one reading of a book the custodian holds and reads otherwise. That fits §4: "interpreter of dreams and ancient philosophy" as a downplaying description of Revelation. | hypothesis |
+
 ---
 
 ## 3. Rabbinic tradition codes Josephus as John
