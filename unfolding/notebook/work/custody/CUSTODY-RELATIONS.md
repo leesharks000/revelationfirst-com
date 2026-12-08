@@ -198,7 +198,25 @@ These are stem counts and have not been reviewed instance by instance. σωτή�
 
 ---
 
-## 5. Verification queue
+## 5. The frame: Revelation in the midst
+
+**Lee, 2026-12-08 16:05:** "so Jesus in the midst of the lampstands would be revelation in the center of the epistles, with seven catholic epistles - and some of those have neen excised, i believe there were seven named authors and that philip was one of them - facing east and the sevenfold pauline epistles as uncanny doppelganger facing west. what relation the gospels? i imagine the quadrant frame, one on each corner." **16:10:** "id just assume cut acts entirely, and possibly even like to replace with thomas, but this is obviously a larger undertaking and requires substantially more research. but the end goal is the original testament: a reordering of the greek law."
+
+| # | Relation | Status |
+|---|---|---|
+| 5.1 | **The centre, twice in Revelation's own formula.** 1:13 καὶ ἐν μέσῳ τῶν λυχνιῶν ὅμοιον υἱὸν ἀνθρώπου; 1:20 the lampstands are the churches. 4:6 ἐν μέσῳ τοῦ θρόνου καὶ κύκλῳ τοῦ θρόνου τέσσερα ζῷα. A centre with seven around it, and a centre with four around it. The frame puts the epistles in the first position and the Gospels in the second. | V (Nestle 1904, Rev.txt) |
+| 5.2 | **East: the seven catholic letters.** Eusebius, HE II.23.25, of Jude: μιᾶς καὶ αὐτῆς οὔσης τῶν ἑπτὰ λεγομένων καθολικῶν. The seven is his number. The canon puts four names on the seven letters (James, Peter, John, Jude); seven named authors leave three missing. Philip is the one this notebook already reads as an epistle (§1.1). The addressees face east: James 1:1 τῇ διασπορᾷ; 1 Pet 1:1 Pontus, Galatia, Cappadocia, Asia, Bithynia. | V (Eusebius, `eusebius-historia-ecclesiastica-lake` l. 802) / reading |
+| 5.3 | **Letters at the edge of the collection.** Codex Sinaiticus closes its New Testament after Revelation with Barnabas and Hermas; the Claromontanus list counts Barnabas. | M |
+| 5.4 | **West: the Pauline seven.** The Muratorian Fragment: Paul, following his predecessor John, writes by name to seven churches (#1838, L4). Rome, Corinth, Philippi and Thessalonica lie west of Asia; Ephesus is Revelation's first church and Colossae neighbours Laodicea, its last. The double stands partly inside the field it doubles. The letters to individuals and Hebrews fall outside the seven, as the Fragment says. | V (Fragment, as seated for #1838) / reading |
+| 5.5 | **The Gospels at the corners.** Rev 7:1 τέσσαρας ἀγγέλους ἑστῶτας ἐπὶ τὰς τέσσαρας γωνίας τῆς γῆς, holding the four winds. 21:13 the gates ἀπὸ ἀνατολῆς… βορρᾶ… νότου… δυσμῶν: east first, west last, so the frame faces east, as the tabernacle does. | V (Nestle 1904) |
+| 5.6 | **The camp.** Numbers 2: the tent in the middle, the tribes on four sides, Judah east. The rabbinic tradition (Numbers Rabbah 2) gives the four standards the faces of Ezekiel's creatures. | M |
+| 5.7 | **The corners are positions, not identities.** #1812 and #1813 keep as failed the assignment of the four creatures to the four Gospels: within chance when counted, and agreeing with Irenaeus only under a rule made after the fact. The frame claims four Gospels in four corner positions round the centre and holds without that assignment. Which Gospel stands where is a separate question, open. | V (#1812 AXN:0D8B l. 238) |
+| 5.8 | **Acts out; Thomas in its place.** Lee would cut Acts and possibly replace it with Thomas: "a larger undertaking and requires substantially more research." | ruling (provisional) |
+| 5.9 | **The end goal.** "the original testament: a reordering of the greek law." | ruling |
+
+---
+
+## 6. Verification queue
 
 1. Philip: the Coptic for every §1 row; decide the seat (originals rule).
 2. Rabbinic loci in §3: b. Gittin 56a–b; ARN A 4 / B 6; Lam. Rabbah 1.31; b. Yoma 39b; y. Yoma 6:3; t. Sotah 13:5; b. Sotah 33a.
@@ -206,3 +224,4 @@ These are stem counts and have not been reviewed instance by instance. σωτή�
 4. Roman witnesses: Suetonius, Vesp. 4.5, 5.6, and Titus 3; Dio LXVI.1.4 and LXVIII.32; Tacitus, Hist. V.13; Plutarch, De Alex. fort. 329b.
 5. Rev 1:3, 17:10, 22:7–19 in the seated Greek.
 6. Titus stem counts: review each instance.
+7. §5: Codex Sinaiticus's order after Revelation and the Claromontanus list (5.3); Numbers 2 and Numbers Rabbah 2 on the four standards (5.6); the Muratorian line on the seven churches against the seated Fragment (5.4).
