@@ -1,0 +1,27 @@
+{
+ "id": "Wake Up or Go Back to Sleep working files",
+ "for": "Wake Up or Go Back to Sleep: Measuring the Foreclosure of Inferential Possibility (EA-CPI-IF-01)",
+ "ruling": "the author, 8 December 2026, 02:10: \"yes. lets deposit\"; working files archived beside the record as for EA-ARROW-01 (#1834)",
+ "groups": [
+  {
+   "name": "the inferential-foreclosure notebook",
+   "what": "the drafts from Before the Judgment v0.1 to v1.0.4, the instrument and its pilots, the audits and case records, the historical expansion and its seal, the validation packets, returns and Pass III",
+   "attach": [
+    "unfolding/notebook/work/methods-notebook/inferential-foreclosure/**"
+   ]
+  }
+ ],
+ "reference": [
+  {
+   "name": "held with The Unwarranted Arrow (#1834)",
+   "what": "the rest of the methods notebook",
+   "paths": [
+    "unfolding/notebook/work/methods-notebook/ARCHIVE-SPEC.json"
+   ]
+  }
+ ],
+ "never": [
+  "**/gth-lex.json",
+  "**/__pycache__/**"
+ ]
+}
