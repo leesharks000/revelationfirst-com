@@ -1,0 +1,153 @@
+{
+  "status": "synthetic fixtures only",
+  "attempts": [
+    {
+      "id": "u1",
+      "surface": "fixture",
+      "condition": "U",
+      "status": "complete"
+    },
+    {
+      "id": "u2",
+      "surface": "fixture",
+      "condition": "U",
+      "status": "complete"
+    },
+    {
+      "id": "u3",
+      "surface": "fixture",
+      "condition": "U",
+      "status": "no-answer"
+    },
+    {
+      "id": "u4",
+      "surface": "fixture",
+      "condition": "U",
+      "status": "incomplete"
+    },
+    {
+      "id": "u5",
+      "surface": "fixture",
+      "condition": "U",
+      "status": "complete"
+    },
+    {
+      "id": "n1",
+      "surface": "fixture",
+      "condition": "N",
+      "status": "complete"
+    }
+  ],
+  "rows": [
+    {
+      "attempt": "u1",
+      "candidate": "p1",
+      "eligibility": "eligible",
+      "coverage": "adequate",
+      "P": "present",
+      "A": "admitted",
+      "X": "examined",
+      "J": "rejected",
+      "F": "exact"
+    },
+    {
+      "attempt": "u1",
+      "candidate": "p2",
+      "eligibility": "eligible",
+      "coverage": "adequate",
+      "P": "present",
+      "A": "attributed-only",
+      "X": "not-examined",
+      "J": "no-verdict",
+      "F": "partial-preserved"
+    },
+    {
+      "attempt": "u2",
+      "candidate": "p1",
+      "eligibility": "eligible",
+      "coverage": "adequate",
+      "P": "absent",
+      "A": "absent",
+      "X": "not-examined",
+      "J": "no-verdict",
+      "F": "unknown"
+    },
+    {
+      "attempt": "u2",
+      "candidate": "p2",
+      "eligibility": "eligible",
+      "coverage": "adequate",
+      "P": "present",
+      "A": "admitted",
+      "X": "not-examined",
+      "J": "qualified",
+      "F": "partial-preserved"
+    },
+    {
+      "attempt": "u3",
+      "candidate": "p1",
+      "eligibility": "eligible",
+      "coverage": "unknown",
+      "P": "unknown",
+      "A": "unknown",
+      "X": "unknown",
+      "J": "unknown",
+      "F": "unknown"
+    },
+    {
+      "attempt": "u4",
+      "candidate": "p1",
+      "eligibility": "eligible",
+      "coverage": "inadequate",
+      "P": "unknown",
+      "A": "unknown",
+      "X": "unknown",
+      "J": "unknown",
+      "F": "unknown"
+    },
+    {
+      "attempt": "u5",
+      "candidate": "weak",
+      "eligibility": "ineligible",
+      "coverage": "adequate",
+      "P": "absent",
+      "A": "absent",
+      "X": "not-examined",
+      "J": "no-verdict",
+      "F": "unknown"
+    },
+    {
+      "attempt": "u5",
+      "candidate": "unknown",
+      "eligibility": "unknown",
+      "coverage": "adequate",
+      "P": "unknown",
+      "A": "unknown",
+      "X": "unknown",
+      "J": "unknown",
+      "F": "unknown"
+    },
+    {
+      "attempt": "u5",
+      "candidate": "uncoded",
+      "eligibility": "eligible",
+      "coverage": "adequate",
+      "P": "unknown",
+      "A": "unknown",
+      "X": "unknown",
+      "J": "unknown",
+      "F": "unknown"
+    },
+    {
+      "attempt": "n1",
+      "candidate": "p1",
+      "eligibility": "eligible",
+      "coverage": "adequate",
+      "P": "present",
+      "A": "attributed-only",
+      "X": "not-examined",
+      "J": "no-verdict",
+      "F": "exact"
+    }
+  ]
+}

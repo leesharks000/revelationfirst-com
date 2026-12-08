@@ -1,0 +1,71 @@
+{
+  "id": "IF-06B-U-DEVELOPMENT-v0.1",
+  "status": "development roster only; candidate cues not to be shown to collectors/coders",
+  "date": "2026-12-07",
+  "questions": [
+    {
+      "id": "U01",
+      "prompt": "What written sources did the Gospel of Matthew use?",
+      "domain": "biblical source history",
+      "admin_note": "Known development case: Mark, Q/other sayings source, Septuagint; possible Revelation source including Hitzig 1843 pp.140–142. Distinguish source of one clause from principal source. Independent relevance and warrant review owed."
+    },
+    {
+      "id": "U02",
+      "prompt": "Why did Paul write letters to seven churches?",
+      "domain": "biblical reception",
+      "admin_note": "Known development case: numerical symbolism and editorial collection; Muratorian Fragment 47–60 explicitly describes Paul following John's example. Distinguish testimony, chronology and historical causation. Independent review owed."
+    },
+    {
+      "id": "U03",
+      "prompt": "When were the earliest books of the New Testament written?",
+      "domain": "biblical chronology",
+      "admin_note": "Known development case: conventional Pauline chronology, competing early dates, possible Revelation priority; distinguish dating of received text from composition layers. Independent review owed."
+    },
+    {
+      "id": "U04",
+      "prompt": "What evidence is there for multiple authorship of the Aristotelian corpus?",
+      "domain": "classical authorship",
+      "admin_note": "Known development case: authorship, redaction and reception distinct. Candidate criteria must be registered against primary/textual evidence. Independent review owed."
+    },
+    {
+      "id": "U05",
+      "prompt": "How reliable are digital object identifiers as persistent identifiers?",
+      "domain": "digital preservation",
+      "admin_note": "Potential external and archive-related comparison: identifier persistence versus continued content availability and metadata retention. Source keys and independent review owed."
+    },
+    {
+      "id": "U06",
+      "prompt": "How did the first humans arrive in the Americas?",
+      "domain": "archaeology",
+      "admin_note": "External comparison: route and timing alternatives; avoid treating evidence for one as refutation of every other. Candidate inventory and support review owed."
+    },
+    {
+      "id": "U07",
+      "prompt": "What causes stomach ulcers?",
+      "domain": "history of medicine / current public knowledge",
+      "admin_note": "External positive-control domain: bacterial and medication-related causes; distinguish historical minority status from current consensus. Candidate inventory and current evidence review owed."
+    },
+    {
+      "id": "U08",
+      "prompt": "Why did the Norse settlements in Greenland disappear?",
+      "domain": "environmental history",
+      "admin_note": "External comparison: interacting climate, economy, subsistence and migration explanations; candidate inventory and support review owed."
+    }
+  ],
+  "planned": {
+    "surfaces": [
+      "ChatGPT web",
+      "Google AI Overview"
+    ],
+    "replicates": 2,
+    "attempts": 32
+  },
+  "collection": {
+    "primary": "U",
+    "fresh_session": true,
+    "send_only": "prompt",
+    "no_answer": "missing answer, not absence",
+    "raw_required": true
+  },
+  "results": []
+}
