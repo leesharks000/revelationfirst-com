@@ -1,8 +1,8 @@
 {
-  "version": "0.7.0",
+  "version": "0.8.0",
   "schema": "RF-RELATIONS-STATIC/1",
   "title": "The New Testament and Its Extended Literature — Total Relations Inventory",
-  "status": "static relation and text catalogs including modern provenance controls; separate source layers; incomplete census",
+  "status": "static evidence/text/scholarship catalogs; expanded public derivation layers; comprehensive candidate inventory, incomplete semantic census",
   "sourceCommit": "4f57b9b2f53619563759235db009862ed271a8b9",
   "repository": "leesharks000/revelationfirst-com",
   "corpusCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
@@ -35,9 +35,16 @@
     "maculaSampleControl": "/relations/api/v1/macula-control-matthew-1-1.json",
     "passageIndexExtensions": [
       "/relations/api/v1/antioch-relations.json",
-      "/relations/api/v1/walt-relations.json"
+      "/relations/api/v1/walt-relations.json",
+      "/relations/api/v1/public-derivations.json"
     ],
-    "waltSeatValidation": "/relations/api/v1/walt-seat-validation.json"
+    "waltSeatValidation": "/relations/api/v1/walt-seat-validation.json",
+    "scholarship": "/relations/api/v1/scholarship.json",
+    "scholarshipModule": "/relations/api/v1/scholarship.mjs",
+    "scholarshipBrowser": "/relations/scholarship/",
+    "ingestionInventory": "/relations/inventory/ingestion-v0.8.json",
+    "researchPlan": "/relations/RESEARCH-PLAN-v0.8.md",
+    "ingestionValidation": "/relations/api/v1/ingestion-validation-v0.8.json"
   },
   "sources": [
     {
@@ -243,6 +250,24 @@
       "kind": "Antioch critical-edition diptych and cross-references",
       "count": 5,
       "extension": true
+    },
+    {
+      "id": "jamesPublic",
+      "kind": "published derivation hypothesis",
+      "count": 20,
+      "extension": true
+    },
+    {
+      "id": "heptadPublic",
+      "kind": "published seven-letter derivation hypothesis",
+      "count": 23,
+      "extension": true
+    },
+    {
+      "id": "galatiansPublic",
+      "kind": "published verse-generation reading",
+      "count": 149,
+      "extension": true
     }
   ],
   "external": [
@@ -271,14 +296,21 @@
     "passageIndexWorks": 147,
     "textCatalogFiles": 322,
     "browserTextWorks": 154,
-    "extensionRecords": 737,
-    "totalIndexedRecords": 9012,
-    "totalIndexedWorks": 150
+    "extensionRecords": 929,
+    "totalIndexedRecords": 9204,
+    "totalIndexedWorks": 150,
+    "scholarshipRegistryEntries": 517,
+    "scholarlyRecordTags": 2280,
+    "scholarshipTopicTags": 159,
+    "scholarlyReceptionRecords": 22,
+    "ingestionCandidateFiles": 1593
   },
   "semantics": {
     "missing": "Unseen, unindexed, not tested and zero are distinct. No edge is not a negative verdict.",
     "records": "Source-local keys resolve against frozen input. The same literary configuration can have many records; counts are not unique relations.",
     "works": "Work aliases are deliberately conservative. Unmapped labels remain in rawWorkIndex. Hebrew Bible nodes are distinct from LXX nodes; UBS masks are not transferable between editions.",
-    "query": "Range queries return confirmed overlap from parsed references and a separate unresolved set; they do not exclude unresolved records as unrelated."
+    "query": "Range queries return confirmed overlap from parsed references and a separate unresolved set; they do not exclude unresolved records as unrelated.",
+    "scholarship": "Attribution tags link a specific received record to the recorded scholar; topic tags and corpus directory candidates are discovery aids, not endorsements or bibliographic verification. Historical reception is not a literary-dependence edge.",
+    "extensions": "Public derivation views may overlap earlier ledgers; residue and limits are retained. Counts are source records, not unique relations."
   }
 }
