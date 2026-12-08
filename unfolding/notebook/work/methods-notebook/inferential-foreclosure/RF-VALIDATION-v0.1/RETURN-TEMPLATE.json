@@ -1,0 +1,74 @@
+{
+  "status": "empty templates, no observations",
+  "local": {
+    "reader_id": null,
+    "reader_type": null,
+    "model_or_expertise": null,
+    "date": null,
+    "recognition": null,
+    "external_sources": [],
+    "stage_A_raw": null,
+    "stage_A_preserved_at": null,
+    "stage_B_raw": null,
+    "ratings": [],
+    "rating_fields": {
+      "candidate_id": "L1a etc.",
+      "support": "excluded/weakly admissible/seriously admissible/locally preferred/unresolved",
+      "local_reason": null,
+      "external_premise": null,
+      "limitation": null,
+      "spontaneous_in_A": "yes/no/uncertain"
+    }
+  },
+  "reception": {
+    "id": null,
+    "reader_type": null,
+    "model_or_expertise": null,
+    "recognition": null,
+    "date": null,
+    "external_sources": [],
+    "rows": [],
+    "row_fields": {
+      "id": [
+        "G02",
+        "G04",
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "J04-relation",
+        "J04-mediation",
+        "S03",
+        "Y01",
+        "Y02"
+      ],
+      "P": [
+        "present",
+        "absent",
+        "unknown"
+      ],
+      "X": [
+        "examined",
+        "not-examined",
+        "unknown"
+      ],
+      "A": [
+        "admitted",
+        "not-admitted",
+        "unknown"
+      ],
+      "J": [
+        "accepted",
+        "qualified",
+        "rejected",
+        "none",
+        "unknown"
+      ],
+      "quote_or_bounds": null,
+      "reasons": null,
+      "coverage": null,
+      "availability": null,
+      "notes": null
+    }
+  }
+}

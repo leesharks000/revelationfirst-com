@@ -1,0 +1,716 @@
+{
+  "status": "retrospective analyst-coded development expansion; no confirmatory sample or independent adjudication",
+  "seal": "RF-HISTORICAL-EXPANSION-SEAL-v0.1.md",
+  "sources": {
+    "P": {
+      "path": "data/corpora/perowne-galatians-1890/text/epistletogalatia00perouoft.ocr.txt",
+      "blob": "f288162227e92a78d9c2d0ce4c7d9f0514a2e390",
+      "link": "https://github.com/leesharks000/alexanarch/blob/main/data/corpora/perowne-galatians-1890/text/epistletogalatia00perouoft.ocr.txt"
+    },
+    "F": {
+      "path": "data/corpora/findlay-galatians-1893/text/epistletogalatia48find.ocr.txt",
+      "blob": "5fa4837414d8556a453e20316aeef95dcd09d2c7",
+      "link": "https://github.com/leesharks000/alexanarch/blob/main/data/corpora/findlay-galatians-1893/text/epistletogalatia48find.ocr.txt"
+    },
+    "L": {
+      "path": "data/corpora/lightfoot-pauline-1873-1890/text/saintpaulsepistl00lighuoft.ocr.txt",
+      "blob": "7a6f68499e75848accd482f7e489a35f6850f9e6",
+      "link": "https://github.com/leesharks000/alexanarch/blob/main/data/corpora/lightfoot-pauline-1873-1890/text/saintpaulsepistl00lighuoft.ocr.txt"
+    },
+    "B": {
+      "path": "data/corpora/burton-galatians-icc-1920/text/criticalexegetic0035burt.ocr.txt",
+      "blob": "a00ba26448d9f21c14d2547bdc1cb8b944bbecc4",
+      "link": "https://github.com/leesharks000/alexanarch/blob/main/data/corpora/burton-galatians-icc-1920/text/criticalexegetic0035burt.ocr.txt"
+    },
+    "E": {
+      "path": "data/corpora/beet-galatians-1903/text/acommentaryonst05beetgoog.ocr.txt",
+      "blob": "a26c0baaccf6dc629b75f5d607ac8908ba803537",
+      "link": "https://github.com/leesharks000/alexanarch/blob/main/data/corpora/beet-galatians-1903/text/acommentaryonst05beetgoog.ocr.txt"
+    },
+    "R": {
+      "path": "data/corpora/ramsay-galatians-1900/text/historicalcommen00rams.ocr.txt",
+      "blob": "1b28673e728716a89e97ad0bd2c96538a2cf23b3",
+      "link": "https://github.com/leesharks000/alexanarch/blob/main/data/corpora/ramsay-galatians-1900/text/historicalcommen00rams.ocr.txt"
+    },
+    "N": {
+      "path": "data/corpora/bacon-galatians-1909/text/commentaryonepis00baco.ocr.txt",
+      "blob": "42b3b5a6fb410ac9550d48d7aa29d4e522c69dcd",
+      "link": "https://github.com/leesharks000/alexanarch/blob/main/data/corpora/bacon-galatians-1909/text/commentaryonepis00baco.ocr.txt"
+    },
+    "V1": {
+      "path": "data/corpora/revelation-criticism-1886-1920/text/bousset-1896.ocr.txt",
+      "blob": "c0e42b8313a87b9f7903a79b89105fcba8363aa8",
+      "link": "https://github.com/leesharks000/alexanarch/blob/main/data/corpora/revelation-criticism-1886-1920/text/bousset-1896.ocr.txt"
+    },
+    "V2": {
+      "path": "data/corpora/bousset-offenbarung-1906/text/dieoffenbarungjo0000bous.ocr.txt",
+      "blob": "79d8e4779f3d9835fb71dee160b0c17d23bdf067",
+      "link": "https://github.com/leesharks000/alexanarch/blob/main/data/corpora/bousset-offenbarung-1906/text/dieoffenbarungjo0000bous.ocr.txt"
+    },
+    "C": {
+      "path": "data/corpora/revelation-criticism-1886-1920/text/charles-1920-i.ocr.txt",
+      "blob": "950ad2462e240f1d23867961ac57d2898a259867",
+      "link": "https://github.com/leesharks000/alexanarch/blob/main/data/corpora/revelation-criticism-1886-1920/text/charles-1920-i.ocr.txt"
+    },
+    "S": {
+      "path": "data/corpora/swete-apocalypse-1906/text/apocalypseofstj00swet.ocr.txt",
+      "blob": "2c0e996dfef76336fe4f3fd1bd9b8dcacd8caf72",
+      "link": "https://github.com/leesharks000/alexanarch/blob/main/data/corpora/swete-apocalypse-1906/text/apocalypseofstj00swet.ocr.txt"
+    },
+    "H": {
+      "path": "data/corpora/holtzmann-synoptische-evangelien-1863/text/holtzmann-1863.ocr.txt",
+      "blob": "bca32843f0fc0b08ddc10ed39d45ab09a7635c06",
+      "link": "https://github.com/leesharks000/alexanarch/blob/main/data/corpora/holtzmann-synoptische-evangelien-1863/text/holtzmann-1863.ocr.txt"
+    },
+    "W": {
+      "path": "data/corpora/wernle-synoptische-frage-1899/text/wernle-1899.ocr.txt",
+      "blob": "f991a7b7e59db0d2291bde64b533cd920cdc1b46",
+      "link": "https://github.com/leesharks000/alexanarch/blob/main/data/corpora/wernle-synoptische-frage-1899/text/wernle-1899.ocr.txt"
+    },
+    "T": {
+      "path": "data/corpora/streeter-four-gospels-1925/text/streeter-1925.ocr.txt",
+      "blob": "739e094a375ba09cadb7e8f23726d5c22ad8d2fb",
+      "link": "https://github.com/leesharks000/alexanarch/blob/main/data/corpora/streeter-four-gospels-1925/text/streeter-1925.ocr.txt"
+    }
+  },
+  "rows": [
+    {
+      "id": "G01",
+      "source": "P",
+      "witness": "Perowne 1890",
+      "locus": "Gal 1:12; pp. 7–8",
+      "coverage": "bounded",
+      "start": 75640,
+      "end": 77900,
+      "candidate": "Not expressed",
+      "reading": "Both genitives; prefers object; conversion and later experiences",
+      "anchor": "Different opinions are held as to the time when this revelation was made.",
+      "historicalOpportunity": "unknown",
+      "independentLocalSupport": null,
+      "confirmatoryEligible": false
+    },
+    {
+      "id": "G02",
+      "source": "F",
+      "witness": "Findlay 1893",
+      "locus": "Gal 1:11–14; pp. 57–59",
+      "coverage": "bounded",
+      "start": 107400,
+      "end": 111400,
+      "candidate": "Not expressed",
+      "reading": "Explicit Rev 1:1 as subjective-genitive comparator; Acts supplies event interpretation",
+      "anchor": "Rev. i. I furnishes a prominent example of the subjective genitive.",
+      "historicalOpportunity": "unknown",
+      "independentLocalSupport": null,
+      "confirmatoryEligible": false
+    },
+    {
+      "id": "G03",
+      "source": "L",
+      "witness": "Lightfoot 1890",
+      "locus": "Gal 1:11–13; pp. 79–81",
+      "coverage": "bounded",
+      "start": 211900,
+      "end": 216800,
+      "candidate": "Not expressed",
+      "reading": "Human transmission contrasted with revelation from Christ; Cicero rhetorical analogy",
+      "anchor": "I received it not by instruction from man but by revelation from Christ.",
+      "historicalOpportunity": "unknown",
+      "independentLocalSupport": null,
+      "confirmatoryEligible": false
+    },
+    {
+      "id": "G04",
+      "source": "B",
+      "witness": "Burton 1920",
+      "locus": "Gal 1:12; pp. 41–43",
+      "coverage": "bounded",
+      "start": 302700,
+      "end": 308400,
+      "candidate": "Not expressed",
+      "reading": "Both genitives, indefinite/qualitative, single/multiple experience; objective preferred, argues from 1:16 and usage",
+      "anchor": "a personal experience, divine in its origin",
+      "historicalOpportunity": "unknown",
+      "independentLocalSupport": null,
+      "confirmatoryEligible": false
+    },
+    {
+      "id": "G05",
+      "source": "E",
+      "witness": "Beet 1903",
+      "locus": "Gal 1:11–12; pp. 23–24",
+      "coverage": "bounded",
+      "start": 97700,
+      "end": 100000,
+      "candidate": "Not expressed",
+      "reading": "Both genitives may operate; distinguishes future unveiling from personal unveiling",
+      "anchor": "Both ideas may have been present",
+      "historicalOpportunity": "unknown",
+      "independentLocalSupport": null,
+      "confirmatoryEligible": false
+    },
+    {
+      "id": "G06",
+      "source": "N",
+      "witness": "Bacon 1909",
+      "locus": "Gal 1:12; note following p. 51",
+      "coverage": "bounded",
+      "start": 127500,
+      "end": 130300,
+      "candidate": "Not expressed",
+      "reading": "Objective genitive; argues from 1:16, 2 Cor 4:6 and absence of later vision details",
+      "anchor": "The genitive is, probably objective",
+      "historicalOpportunity": "unknown",
+      "independentLocalSupport": null,
+      "confirmatoryEligible": false
+    },
+    {
+      "id": "G07",
+      "source": "R",
+      "witness": "Ramsay 1900",
+      "locus": "§ XIX, I.12–II autobiography",
+      "coverage": "partial",
+      "start": 593950,
+      "end": 595500,
+      "candidate": "Unknown",
+      "reading": "Broad argument for divine source independent of apostles; precise 1:12 note not located",
+      "anchor": "came to him from God originally",
+      "historicalOpportunity": "unknown",
+      "independentLocalSupport": null,
+      "confirmatoryEligible": false
+    },
+    {
+      "id": "G08",
+      "source": null,
+      "witness": "Luther Weimar",
+      "locus": "Gal 1:12",
+      "coverage": "unresolved",
+      "start": null,
+      "end": null,
+      "candidate": "Unknown",
+      "reading": "Multiple files listed; pertinent Latin/German note not extracted",
+      "anchor": "",
+      "historicalOpportunity": "unknown",
+      "independentLocalSupport": null,
+      "confirmatoryEligible": false
+    },
+    {
+      "id": "M01",
+      "source": "V1",
+      "witness": "Bousset 1896",
+      "locus": "Rev 1:7, pp. 220–221",
+      "coverage": "bounded",
+      "start": 574700,
+      "end": 580600,
+      "candidate": "Entertained with reasons",
+      "reading": "Matthew uniquely combines Daniel and Zechariah relative to Mark/Luke; cross-sign interpretation offers second argument",
+      "anchor": "so liegt vielleicht die Abhängigkeit auf seiner Seite",
+      "historicalOpportunity": "yes: explicit",
+      "independentLocalSupport": null,
+      "confirmatoryEligible": false
+    },
+    {
+      "id": "M02",
+      "source": "V2",
+      "witness": "Bousset 1906",
+      "locus": "Rev 1:7, pp. 189–190; excursus pp. 237–242",
+      "coverage": "bounded",
+      "start": 637650,
+      "end": 641150,
+      "candidate": "Mentioned; discounted",
+      "reading": "Retains combination; Matthew-to-Rev possible; Rev-to-Matthew scarcely admissible; local reasons deleted; broader chronology in excursus",
+      "anchor": "Eine Abhängigkeit des Mt von Apk wird dagegen kaum anzunehmen sein. [normalized OCR]",
+      "historicalOpportunity": "yes: earlier edition",
+      "independentLocalSupport": null,
+      "confirmatoryEligible": false
+    },
+    {
+      "id": "M03",
+      "source": "C",
+      "witness": "Charles 1920",
+      "locus": "Rev 1:7, pp. 17–19",
+      "coverage": "bounded",
+      "start": 550900,
+      "end": 556900,
+      "candidate": "Not expressed as rival",
+      "reading": "Unique shared wording and real connection; prior reconstructed Jewish-Christian apocalypse supplies reverse direction; Revelation closer to antecedents",
+      "anchor": "presupposes some real connection",
+      "historicalOpportunity": "unknown",
+      "independentLocalSupport": null,
+      "confirmatoryEligible": false
+    },
+    {
+      "id": "M04",
+      "source": "S",
+      "witness": "Swete 1906",
+      "locus": "Rev 1:7, pp. 9–10",
+      "coverage": "bounded",
+      "start": 542100,
+      "end": 545700,
+      "candidate": "Not expressed as rival",
+      "reading": "Common Greek version / possible testimonia; Daniel-Zechariah combination attributed to possible excerpt book",
+      "anchor": "turns the sentence precisely as John does",
+      "historicalOpportunity": "unknown",
+      "independentLocalSupport": null,
+      "confirmatoryEligible": false
+    },
+    {
+      "id": "J01",
+      "source": "V1",
+      "witness": "Bousset 1896",
+      "locus": "Excursus on Rev 1–3, pp. 283–284",
+      "coverage": "partial",
+      "start": 738300,
+      "end": 739800,
+      "candidate": "No direction stated",
+      "reading": "Crown and other James parallels explicitly recognized but deemed insufficient to establish a literary relation; verse note not read",
+      "anchor": "Eine litterarische Beziehung beweisen alle diese Beobachtungen nicht.",
+      "historicalOpportunity": "unknown",
+      "independentLocalSupport": null,
+      "confirmatoryEligible": false
+    },
+    {
+      "id": "J02",
+      "source": "V2",
+      "witness": "Bousset 1906",
+      "locus": "Excursus on Rev 1–3, p. 241",
+      "coverage": "partial",
+      "start": 802500,
+      "end": 804100,
+      "candidate": "No direction stated",
+      "reading": "Same James comparison and insufficiency judgment; correlated with first edition; verse note not read",
+      "anchor": "[normalized] Eine literarische Beziehung beweisen alle diese Beobachtungen nicht.",
+      "historicalOpportunity": "unknown",
+      "independentLocalSupport": null,
+      "confirmatoryEligible": false
+    },
+    {
+      "id": "J03",
+      "source": "C",
+      "witness": "Charles 1920",
+      "locus": "Rev 2:10, crown discussion",
+      "coverage": "bounded",
+      "start": 664900,
+      "end": 666900,
+      "candidate": "Not expressed",
+      "reading": "James citation among other crown examples; Jewish, athletic and celestial background; does not establish dependence",
+      "anchor": "cf. Jas. i. 12",
+      "historicalOpportunity": "unknown",
+      "independentLocalSupport": null,
+      "confirmatoryEligible": false
+    },
+    {
+      "id": "J04",
+      "source": "S",
+      "witness": "Swete 1906",
+      "locus": "Rev 2:10, p. 32",
+      "coverage": "bounded",
+      "start": 626900,
+      "end": 628400,
+      "candidate": "Not expressed",
+      "reading": "Exact phrase and similar context recognized; distinguishes other crown phrases; local interpretive function",
+      "anchor": "The exact phrase",
+      "historicalOpportunity": "unknown",
+      "independentLocalSupport": null,
+      "confirmatoryEligible": false
+    },
+    {
+      "id": "S01",
+      "source": "V1",
+      "witness": "Bousset 1896",
+      "locus": "Rev 1:4, pp. 213–214",
+      "coverage": "bounded",
+      "start": 556600,
+      "end": 561400,
+      "candidate": "Function explicitly entertained",
+      "reading": "Possible deliberate grammar; greeting hardly called Pauline; prior activity of John after Paul invoked against Völter's early seven churches",
+      "anchor": "vielleicht beabsichtigte grammatische Härte",
+      "historicalOpportunity": "n/a: function",
+      "independentLocalSupport": null,
+      "confirmatoryEligible": false
+    },
+    {
+      "id": "S02",
+      "source": "V2",
+      "witness": "Bousset 1906",
+      "locus": "Rev 1:4, pp. 184–185",
+      "coverage": "bounded",
+      "start": 619000,
+      "end": 625000,
+      "candidate": "Function explicitly entertained",
+      "reading": "Preserves purposeful grammar and non-Pauline greeting; disputes Völter by source division and Spitta by missing cities; sacred seven",
+      "anchor": "[normalized] vielleicht beabsichtigte grammatische Härte",
+      "historicalOpportunity": "n/a: function",
+      "independentLocalSupport": null,
+      "confirmatoryEligible": false
+    },
+    {
+      "id": "S03",
+      "source": "C",
+      "witness": "Charles 1920",
+      "locus": "Rev 1:4, pp. 9–12",
+      "coverage": "bounded",
+      "start": 527300,
+      "end": 535900,
+      "candidate": "Function explicitly adopted",
+      "reading": "Deliberate preservation of divine name, content-specific coming; Pauline greeting comparison; seven spirits removed with theological and stanzaic rationale",
+      "anchor": "deliberately violated the rules of grammar",
+      "historicalOpportunity": "n/a: function",
+      "independentLocalSupport": null,
+      "confirmatoryEligible": false
+    },
+    {
+      "id": "S04",
+      "source": "S",
+      "witness": "Swete 1906",
+      "locus": "Rev 1:4; introduction, literary form",
+      "coverage": "bounded",
+      "start": 526700,
+      "end": 528000,
+      "candidate": "Function considered",
+      "reading": "Indeclinable divine title; stylistic criticism, thematic contextualization; introduction compares epistolary framing and earlier Ephesians",
+      "anchor": "whole phrase as an indeclinable noun",
+      "historicalOpportunity": "n/a: function",
+      "independentLocalSupport": null,
+      "confirmatoryEligible": false
+    },
+    {
+      "id": "Y01",
+      "source": "H",
+      "witness": "Holtzmann 1863",
+      "locus": "pp. 9, 201–202, 407",
+      "coverage": "bounded",
+      "start": null,
+      "end": null,
+      "candidate": "Not expressed in cited discussion",
+      "reading": "Scope restricts externally proved relations; Matthew section poetic amplification; dating passage cites Hitzig pp. 141f and says concepts touched; no explicit analysis of his directional argument",
+      "anchor": "an deren Vorstellungen es auch ... streift",
+      "historicalOpportunity": "yes: citation, candidate content available; scope/relevance separately",
+      "independentLocalSupport": null,
+      "confirmatoryEligible": false
+    },
+    {
+      "id": "Y02",
+      "source": "W",
+      "witness": "Wernle 1899",
+      "locus": "pp. 132–133; Mark source question",
+      "coverage": "bounded",
+      "start": 306200,
+      "end": 307100,
+      "candidate": "Not expressed as rival",
+      "reading": "Lost apocalypse used to preserve Mark priority; later discussion adduces structural and historical grounds; explicitly analogizes Rev 11 temple expectation",
+      "anchor": "Vielleicht stammen aus ihr auch gewisse apokalyptische Weiterungen wie 24, 30.",
+      "historicalOpportunity": "unknown",
+      "independentLocalSupport": null,
+      "confirmatoryEligible": false
+    },
+    {
+      "id": "Y03",
+      "source": "T",
+      "witness": "Streeter 1925",
+      "locus": "pp. 522–525, Matthew's date",
+      "coverage": "partial",
+      "start": 1083300,
+      "end": 1090700,
+      "candidate": "Unknown for exact clause",
+      "reading": "Matthew's enhanced apocalypticism explained by atmosphere; Matthew-to-Revelation claim used in dating; exact Rev 1:7 source comparison not isolated",
+      "anchor": "also known to the author of Revelation",
+      "historicalOpportunity": "unknown",
+      "independentLocalSupport": null,
+      "confirmatoryEligible": false
+    }
+  ],
+  "extras": [
+    {
+      "id": "X01",
+      "source": "C",
+      "locus": "Introduction p. xlviii; Muratorian Fragment",
+      "start": 103000,
+      "end": 104700,
+      "reading": "Accurately states Paul follows John's precedent; explicitly rejects on Pauline dating and Smyrna foundation chronology; recovers early Johannine activity and uses testimony for chronology of Gospel. Candidate admitted and rejected, not absent."
+    },
+    {
+      "id": "X02",
+      "source": "V1",
+      "locus": "Rev 6:11; 4 Ezra",
+      "start": 825900,
+      "end": 827200,
+      "reading": "Exact parallel requires literary relation; excludes 4 Ezra dependence on Revelation and argues from general-to-special transformation. A same-commentary comparison of directional reasoning, not matched proof of bias."
+    },
+    {
+      "id": "X03",
+      "source": "H",
+      "locus": "Matthew keys, pp. 427–428",
+      "start": 1454600,
+      "end": 1455500,
+      "reading": "Revelation's differentiated key images adduced for antiquity of communal consciousness, not named as possible source of Matthew; not absence of relation."
+    },
+    {
+      "id": "X04",
+      "source": "V2",
+      "locus": "Excursus Rev 1–3 pp. 238–241",
+      "start": 790000,
+      "end": 805000,
+      "reading": "Recognizes sovereign recomposition of scriptural images, novel combinations, artistic force; proposes possible intentional tense choices; compares Pauline, Synoptic, James and Petrine texts. Direct counterexample to broad claim that he cannot recognize composition."
+    },
+    {
+      "id": "X05",
+      "source": "V1",
+      "locus": "Rev 1:4 p. 213",
+      "start": 557400,
+      "end": 558800,
+      "reading": "Explicit appeal to presumed post-Pauline Asian ministry of John to discount Völter's early reading. The actual candidate is early letters, not full RF; its independent chronological grounds not established in this passage."
+    },
+    {
+      "id": "X06",
+      "source": "C",
+      "locus": "Rev 1:4, pp. 9–12",
+      "start": 527300,
+      "end": 535900,
+      "reading": "Seven spirits bracketed as interpolation; reasons include anti-angel-worship polemic and stanza count. A substantive argument, not mere dismissal; functional treatment of grammar remains a counterexample."
+    }
+  ],
+  "controls": [
+    {
+      "source": "L",
+      "locus": "Gal 3:17 p.143; 4:27 p.182",
+      "result": "Both source forms evaluated: Exodus LXX adds Canaan; Isa LXX quotation with variant.",
+      "provenance": "Previously seated Galatians-commentators-transcription.txt; not independently re-extracted in this increment."
+    },
+    {
+      "source": "B",
+      "locus": "Gal 3:17 pp.183–184; 4:27 p.264",
+      "result": "Exodus source assigned using LXX/Samaritan variant; Isaiah exact LXX rendering noted.",
+      "provenance": "Previously seated Galatians-commentators-transcription.txt; not independently re-extracted in this increment."
+    }
+  ],
+  "registered36": [
+    {
+      "id": "MT01",
+      "witness": "F. Hitzig",
+      "priorAccess": "archive_report_pending_original_recode",
+      "disposition": "historical candidate; no new completed transfer code by registration"
+    },
+    {
+      "id": "MT02",
+      "witness": "H. J. Holtzmann",
+      "priorAccess": "archive_report_pending_original_recode",
+      "disposition": "historical candidate; no new completed transfer code by registration"
+    },
+    {
+      "id": "MT03",
+      "witness": "T. Colani",
+      "priorAccess": "archive_report_pending_original_recode",
+      "disposition": "historical candidate; no new completed transfer code by registration"
+    },
+    {
+      "id": "MT04",
+      "witness": "G. Volkmar",
+      "priorAccess": "reported_by_intermediate_witness",
+      "disposition": "historical candidate; no new completed transfer code by registration"
+    },
+    {
+      "id": "MT05",
+      "witness": "T. Keim",
+      "priorAccess": "archive_report_pending_original_recode",
+      "disposition": "historical candidate; no new completed transfer code by registration"
+    },
+    {
+      "id": "MT06",
+      "witness": "T. Keim",
+      "priorAccess": "archive_report_pending_original_recode",
+      "disposition": "historical candidate; no new completed transfer code by registration"
+    },
+    {
+      "id": "MT07",
+      "witness": "W. Weiffenbach",
+      "priorAccess": "archive_report_pending_original_recode",
+      "disposition": "historical candidate; no new completed transfer code by registration"
+    },
+    {
+      "id": "MT08",
+      "witness": "B. Weiss",
+      "priorAccess": "archive_report_pending_original_recode",
+      "disposition": "historical candidate; no new completed transfer code by registration"
+    },
+    {
+      "id": "MT09",
+      "witness": "W. Bousset",
+      "priorAccess": "archive_report_pending_original_recode",
+      "disposition": "historical candidate; no new completed transfer code by registration"
+    },
+    {
+      "id": "MT10",
+      "witness": "P. Wernle",
+      "priorAccess": "archive_report_pending_original_recode",
+      "disposition": "historical candidate; no new completed transfer code by registration"
+    },
+    {
+      "id": "MT11",
+      "witness": "A. Merx",
+      "priorAccess": "archive_report_pending_original_recode",
+      "disposition": "historical candidate; no new completed transfer code by registration"
+    },
+    {
+      "id": "MT12",
+      "witness": "W. C. Allen",
+      "priorAccess": "archive_report_pending_original_recode",
+      "disposition": "historical candidate; no new completed transfer code by registration"
+    },
+    {
+      "id": "MT13",
+      "witness": "B. H. Streeter",
+      "priorAccess": "archive_report_pending_original_recode",
+      "disposition": "historical candidate; no new completed transfer code by registration"
+    },
+    {
+      "id": "MT14",
+      "witness": "Archive's frozen census",
+      "priorAccess": "support_seat_not_reception_unit",
+      "disposition": "support only"
+    },
+    {
+      "id": "MT15",
+      "witness": "AI Overview and ChatGPT captures",
+      "priorAccess": "archive_report_pending_original_recode",
+      "disposition": "group or capture family, not single observation"
+    },
+    {
+      "id": "A01",
+      "witness": "Justin",
+      "priorAccess": "archive_report_pending_original_recode",
+      "disposition": "primary witness or institutional/positive baseline; separate eligibility"
+    },
+    {
+      "id": "A02",
+      "witness": "Dionysius, via Eusebius",
+      "priorAccess": "archive_report_pending_original_recode",
+      "disposition": "historical candidate; no new completed transfer code by registration"
+    },
+    {
+      "id": "A03",
+      "witness": "Irenaeus",
+      "priorAccess": "archive_report_pending_original_recode",
+      "disposition": "primary witness or institutional/positive baseline; separate eligibility"
+    },
+    {
+      "id": "A04",
+      "witness": "Muratorian Fragment",
+      "priorAccess": "archive_report_pending_original_recode",
+      "disposition": "primary witness or institutional/positive baseline; separate eligibility"
+    },
+    {
+      "id": "A05",
+      "witness": "R. H. Charles",
+      "priorAccess": "archive_report_pending_original_recode",
+      "disposition": "historical candidate; no new completed transfer code by registration"
+    },
+    {
+      "id": "A06",
+      "witness": "Irenaeus",
+      "priorAccess": "archive_report_pending_original_recode",
+      "disposition": "primary witness or institutional/positive baseline; separate eligibility"
+    },
+    {
+      "id": "A07",
+      "witness": "Eusebius",
+      "priorAccess": "archive_report_pending_original_recode",
+      "disposition": "primary witness or institutional/positive baseline; separate eligibility"
+    },
+    {
+      "id": "A08",
+      "witness": "Cyril of Jerusalem",
+      "priorAccess": "archive_report_pending_original_recode",
+      "disposition": "primary witness or institutional/positive baseline; separate eligibility"
+    },
+    {
+      "id": "A09",
+      "witness": "Martin Luther",
+      "priorAccess": "archive_report_pending_original_recode",
+      "disposition": "primary witness or institutional/positive baseline; separate eligibility"
+    },
+    {
+      "id": "A10",
+      "witness": "Isaac Newton",
+      "priorAccess": "archive_report_pending_original_recode",
+      "disposition": "primary witness or institutional/positive baseline; separate eligibility"
+    },
+    {
+      "id": "A11",
+      "witness": "R. H. Charles",
+      "priorAccess": "archive_report_pending_original_recode",
+      "disposition": "historical candidate; no new completed transfer code by registration"
+    },
+    {
+      "id": "A12",
+      "witness": "Irenaeus",
+      "priorAccess": "archive_report_pending_original_recode",
+      "disposition": "primary witness or institutional/positive baseline; separate eligibility"
+    },
+    {
+      "id": "A13",
+      "witness": "Vischer, Spitta, Bousset, Charles",
+      "priorAccess": "archive_report_pending_original_recode",
+      "disposition": "group or capture family, not single observation"
+    },
+    {
+      "id": "A14",
+      "witness": "R. H. Charles",
+      "priorAccess": "archive_report_pending_original_recode",
+      "disposition": "historical candidate; no new completed transfer code by registration"
+    },
+    {
+      "id": "A15",
+      "witness": "Bousset and Charles",
+      "priorAccess": "archive_report_pending_original_recode",
+      "disposition": "group or capture family, not single observation"
+    },
+    {
+      "id": "A16",
+      "witness": "Jerome, Chrysostom, later Galatians commentators",
+      "priorAccess": "archive_report_pending_original_recode",
+      "disposition": "group or capture family, not single observation"
+    },
+    {
+      "id": "A17",
+      "witness": "Pauline and Revelation commentary corpus",
+      "priorAccess": "archive_report_pending_original_recode",
+      "disposition": "group or capture family, not single observation"
+    },
+    {
+      "id": "A18",
+      "witness": "1 Thessalonians and Revelation commentary corpus",
+      "priorAccess": "archive_report_pending_original_recode",
+      "disposition": "group or capture family, not single observation"
+    },
+    {
+      "id": "A19",
+      "witness": "AI Overview, Muratorian named and conceptual addresses",
+      "priorAccess": "archive_report_pending_original_recode",
+      "disposition": "group or capture family, not single observation"
+    },
+    {
+      "id": "A20",
+      "witness": "AI Overview, Logos addresses",
+      "priorAccess": "archive_report_pending_original_recode",
+      "disposition": "group or capture family, not single observation"
+    },
+    {
+      "id": "A21",
+      "witness": "Archive's Gospel distribution study",
+      "priorAccess": "support_seat_not_reception_unit",
+      "disposition": "support only"
+    }
+  ],
+  "counts": {
+    "bounded": 18,
+    "partial": 4,
+    "unresolved": 1
+  },
+  "notes": [
+    "Character offsets are zero-based JS UTF-16 positions in retrieved text; null if multiple loci.",
+    "Quoted OCR anchors sometimes normalized as marked; source images not inspected.",
+    "All historical absence rates withheld: scope and support adjudication outstanding.",
+    "Bousset editions are correlated; supplemental rows overlap primary seats; controls are not matched implicit-source controls."
+  ]
+}
