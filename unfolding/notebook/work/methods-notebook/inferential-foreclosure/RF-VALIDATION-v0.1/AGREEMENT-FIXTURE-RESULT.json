@@ -1,0 +1,148 @@
+{
+  "tests": {
+    "counts": true,
+    "unknown": true,
+    "missing": true,
+    "agreement": true,
+    "degenerate": true,
+    "rejectBad": true
+  },
+  "result": {
+    "status": "synthetic only",
+    "expectedCells": 11,
+    "coders": [
+      {
+        "id": "fixture-A",
+        "returned": 4
+      },
+      {
+        "id": "fixture-B",
+        "returned": 4
+      }
+    ],
+    "fields": {
+      "P": {
+        "n": 3,
+        "same": 2,
+        "unknown": 1,
+        "missing": 7,
+        "counts": [
+          {
+            "present": 2,
+            "absent": 1,
+            "unknown": 1
+          },
+          {
+            "present": 4,
+            "absent": 0,
+            "unknown": 0
+          }
+        ],
+        "observed": 0.6666666666666666,
+        "expectedAgreement": 0.6666666666666666,
+        "kappa": 0,
+        "disagreements": [
+          {
+            "id": "M01",
+            "a": "absent",
+            "b": "present"
+          }
+        ]
+      },
+      "X": {
+        "n": 3,
+        "same": 2,
+        "unknown": 1,
+        "missing": 7,
+        "counts": [
+          {
+            "examined": 2,
+            "not-examined": 1,
+            "unknown": 1
+          },
+          {
+            "examined": 4,
+            "not-examined": 0,
+            "unknown": 0
+          }
+        ],
+        "observed": 0.6666666666666666,
+        "expectedAgreement": 0.6666666666666666,
+        "kappa": 0,
+        "disagreements": [
+          {
+            "id": "M01",
+            "a": "not-examined",
+            "b": "examined"
+          }
+        ]
+      },
+      "A": {
+        "n": 3,
+        "same": 2,
+        "unknown": 1,
+        "missing": 7,
+        "counts": [
+          {
+            "admitted": 2,
+            "not-admitted": 1,
+            "unknown": 1
+          },
+          {
+            "admitted": 4,
+            "not-admitted": 0,
+            "unknown": 0
+          }
+        ],
+        "observed": 0.6666666666666666,
+        "expectedAgreement": 0.6666666666666666,
+        "kappa": 0,
+        "disagreements": [
+          {
+            "id": "M01",
+            "a": "not-admitted",
+            "b": "admitted"
+          }
+        ]
+      },
+      "J": {
+        "n": 3,
+        "same": 2,
+        "unknown": 1,
+        "missing": 7,
+        "counts": [
+          {
+            "accepted": 0,
+            "qualified": 1,
+            "rejected": 1,
+            "none": 1,
+            "unknown": 1
+          },
+          {
+            "accepted": 0,
+            "qualified": 3,
+            "rejected": 1,
+            "none": 0,
+            "unknown": 0
+          }
+        ],
+        "observed": 0.6666666666666666,
+        "expectedAgreement": 0.3333333333333333,
+        "kappa": 0.49999999999999994,
+        "disagreements": [
+          {
+            "id": "M01",
+            "a": "none",
+            "b": "qualified"
+          }
+        ]
+      }
+    },
+    "limitations": [
+      "eleven candidate cells in ten purposively chosen correlated seats",
+      "jointly determinate agreement only; missingness separately reported",
+      "coder independence and evidence must be checked outside this script",
+      "no foreclosure prevalence or local warrant estimate"
+    ]
+  }
+}
