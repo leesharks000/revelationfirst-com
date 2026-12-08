@@ -446,8 +446,17 @@
         [
           "work:James",
           "1:19, 1:25",
-          null,
-          null,
+          "chapter-verse",
+          [
+            [
+              100019,
+              100019
+            ],
+            [
+              100025,
+              100025
+            ]
+          ],
           "James"
         ]
       ]
@@ -995,54 +1004,6 @@
             ]
           ],
           "Revelation"
-        ],
-        [
-          "work:1%20John",
-          "3:11",
-          "chapter-verse",
-          [
-            [
-              300011,
-              300011
-            ]
-          ],
-          "1 John"
-        ],
-        [
-          "work:1%20John",
-          "2:7",
-          "chapter-verse",
-          [
-            [
-              200007,
-              200007
-            ]
-          ],
-          "1 John"
-        ],
-        [
-          "work:1%20John",
-          "4:1",
-          "chapter-verse",
-          [
-            [
-              400001,
-              400001
-            ]
-          ],
-          "1 John"
-        ],
-        [
-          "work:1%20John",
-          "2:19",
-          "chapter-verse",
-          [
-            [
-              200019,
-              200019
-            ]
-          ],
-          "1 John"
         ]
       ]
     ],
@@ -1083,8 +1044,17 @@
         [
           "work:1%20Corinthians",
           "8:1, 8",
-          null,
-          null,
+          "chapter-verse",
+          [
+            [
+              800001,
+              800001
+            ],
+            [
+              800008,
+              800008
+            ]
+          ],
           "1 Corinthians"
         ]
       ]
@@ -1194,49 +1164,6 @@
             ]
           ],
           "Revelation"
-        ],
-        [
-          "work:1%20Corinthians",
-          "8:1, 8",
-          null,
-          null,
-          "1 Corinthians"
-        ],
-        [
-          "work:1%20Corinthians",
-          "10:8",
-          "chapter-verse",
-          [
-            [
-              1000008,
-              1000008
-            ]
-          ],
-          "1 Corinthians"
-        ],
-        [
-          "work:1%20Corinthians",
-          "10:3",
-          "chapter-verse",
-          [
-            [
-              1000003,
-              1000003
-            ]
-          ],
-          "1 Corinthians"
-        ],
-        [
-          "work:1%20Corinthians",
-          "8:9",
-          "chapter-verse",
-          [
-            [
-              800009,
-              800009
-            ]
-          ],
-          "1 Corinthians"
         ]
       ]
     ],
@@ -1345,42 +1272,6 @@
             ]
           ],
           "Revelation"
-        ],
-        [
-          "work:Philippians",
-          "1:9",
-          "chapter-verse",
-          [
-            [
-              100009,
-              100009
-            ]
-          ],
-          "Philippians"
-        ],
-        [
-          "work:Philippians",
-          "2:15–16",
-          "chapter-verse",
-          [
-            [
-              200015,
-              200016
-            ]
-          ],
-          "Philippians"
-        ],
-        [
-          "work:Philippians",
-          "4:1",
-          "chapter-verse",
-          [
-            [
-              400001,
-              400001
-            ]
-          ],
-          "Philippians"
         ]
       ]
     ],
@@ -1483,42 +1374,6 @@
             ]
           ],
           "Revelation"
-        ],
-        [
-          "work:1%20Thessalonians",
-          "5:2",
-          "chapter-verse",
-          [
-            [
-              500002,
-              500002
-            ]
-          ],
-          "1 Thessalonians"
-        ],
-        [
-          "work:1%20Thessalonians",
-          "5:6",
-          "chapter-verse",
-          [
-            [
-              500006,
-              500006
-            ]
-          ],
-          "1 Thessalonians"
-        ],
-        [
-          "work:1%20Thessalonians",
-          "5:10",
-          "chapter-verse",
-          [
-            [
-              500010,
-              500010
-            ]
-          ],
-          "1 Thessalonians"
         ]
       ]
     ],
@@ -1579,30 +1434,6 @@
             ]
           ],
           "Revelation"
-        ],
-        [
-          "work:1%20Thessalonians",
-          "4:9",
-          "chapter-verse",
-          [
-            [
-              400009,
-              400009
-            ]
-          ],
-          "1 Thessalonians"
-        ],
-        [
-          "work:Hebrews",
-          "13:1",
-          "chapter-verse",
-          [
-            [
-              1300001,
-              1300001
-            ]
-          ],
-          "Hebrews"
         ]
       ]
     ],
@@ -1637,8 +1468,17 @@
         [
           "work:Colossians",
           "1:15, 18",
-          null,
-          null,
+          "chapter-verse",
+          [
+            [
+              100015,
+              100015
+            ],
+            [
+              100018,
+              100018
+            ]
+          ],
           "Colossians"
         ]
       ]
@@ -1748,49 +1588,6 @@
             ]
           ],
           "Revelation"
-        ],
-        [
-          "work:Colossians",
-          "1:15, 18",
-          null,
-          null,
-          "Colossians"
-        ],
-        [
-          "work:Colossians",
-          "2:1–3",
-          "chapter-verse",
-          [
-            [
-              200001,
-              200003
-            ]
-          ],
-          "Colossians"
-        ],
-        [
-          "work:Colossians",
-          "3:9–12",
-          "chapter-verse",
-          [
-            [
-              300009,
-              300012
-            ]
-          ],
-          "Colossians"
-        ],
-        [
-          "work:Colossians",
-          "4:16",
-          "chapter-verse",
-          [
-            [
-              400016,
-              400016
-            ]
-          ],
-          "Colossians"
         ]
       ]
     ],
@@ -2003,7 +1800,7 @@
           "Revelation"
         ],
         [
-          null,
+          "work:LXX%204%20Maccabees",
           "18:24",
           "chapter-verse",
           [
@@ -2261,7 +2058,7 @@
           "Revelation"
         ],
         [
-          null,
+          "work:LXX%20Deuteronomy",
           "4:2",
           "chapter-verse",
           [
@@ -2273,7 +2070,7 @@
           "Δευτερονόμιον"
         ],
         [
-          null,
+          "work:LXX%20Deuteronomy",
           "12:32",
           "chapter-verse",
           [
@@ -2285,7 +2082,7 @@
           "Δευτερονόμιον"
         ],
         [
-          null,
+          "work:LXX%20Zechariah",
           "14:11",
           "chapter-verse",
           [
@@ -2639,7 +2436,7 @@
           "Revelation"
         ],
         [
-          null,
+          "work:LXX%20Isaiah",
           "49:1",
           "chapter-verse",
           [
@@ -2651,7 +2448,7 @@
           "Ἠσαΐας"
         ],
         [
-          null,
+          "work:LXX%20Jeremiah",
           "1:5",
           "chapter-verse",
           [
@@ -2705,7 +2502,7 @@
           "Revelation"
         ],
         [
-          null,
+          "work:LXX%20Isaiah",
           "49:6",
           "chapter-verse",
           [
@@ -2717,7 +2514,7 @@
           "Ἠσαΐας"
         ],
         [
-          null,
+          "work:LXX%20Jeremiah",
           "1:5",
           "chapter-verse",
           [
@@ -3041,7 +2838,7 @@
           "Revelation"
         ],
         [
-          null,
+          "work:LXX%20Isaiah",
           "49:3",
           "chapter-verse",
           [
@@ -3125,7 +2922,7 @@
           "Revelation"
         ],
         [
-          null,
+          "work:LXX%20Isaiah",
           "49:4",
           "chapter-verse",
           [
@@ -3341,7 +3138,7 @@
           "Revelation"
         ],
         [
-          null,
+          "work:LXX%20Leviticus",
           "19:15",
           "chapter-verse",
           [
@@ -3353,7 +3150,7 @@
           "Λευϊτικόν"
         ],
         [
-          null,
+          "work:LXX%20Deuteronomy",
           "10:17",
           "chapter-verse",
           [
@@ -3953,7 +3750,7 @@
           "Revelation"
         ],
         [
-          null,
+          "work:LXX%20Psalms",
           "142:2",
           "chapter-verse",
           [
@@ -4523,7 +4320,7 @@
           "Revelation"
         ],
         [
-          null,
+          "work:LXX%20Genesis",
           "15:6",
           "chapter-verse",
           [
@@ -4631,7 +4428,7 @@
           "Revelation"
         ],
         [
-          null,
+          "work:LXX%20Genesis",
           "12:3",
           "chapter-verse",
           [
@@ -4685,7 +4482,7 @@
           "Revelation"
         ],
         [
-          null,
+          "work:LXX%20Genesis",
           "12:3",
           "chapter-verse",
           [
@@ -4751,7 +4548,7 @@
           "Revelation"
         ],
         [
-          null,
+          "work:LXX%20Deuteronomy",
           "27:26",
           "chapter-verse",
           [
@@ -4763,7 +4560,7 @@
           "Δευτερονόμιον"
         ],
         [
-          null,
+          "work:LXX%20Deuteronomy",
           "28:58",
           "chapter-verse",
           [
@@ -4805,7 +4602,7 @@
           "Revelation"
         ],
         [
-          null,
+          "work:LXX%20Habakkuk",
           "2:4",
           "chapter-verse",
           [
@@ -4859,7 +4656,7 @@
           "Revelation"
         ],
         [
-          null,
+          "work:LXX%20Leviticus",
           "18:5",
           "chapter-verse",
           [
@@ -4925,7 +4722,7 @@
           "Revelation"
         ],
         [
-          null,
+          "work:LXX%20Deuteronomy",
           "21:21",
           "chapter-verse",
           [
@@ -5009,7 +4806,7 @@
           "Revelation"
         ],
         [
-          null,
+          "work:LXX%20Deuteronomy",
           "12:32",
           "chapter-verse",
           [
@@ -5063,7 +4860,7 @@
           "Revelation"
         ],
         [
-          null,
+          "work:LXX%20Genesis",
           "13:15",
           "chapter-verse",
           [
@@ -5117,7 +4914,7 @@
           "Revelation"
         ],
         [
-          null,
+          "work:LXX%20Exodus",
           "12:40",
           "chapter-verse",
           [
@@ -5267,7 +5064,7 @@
           "Galatians"
         ],
         [
-          null,
+          "work:LXX%20Deuteronomy",
           "6:4",
           "chapter-verse",
           [
@@ -6179,7 +5976,7 @@
           "Revelation"
         ],
         [
-          null,
+          "work:LXX%20Isaiah",
           "49:4",
           "chapter-verse",
           [
@@ -6821,7 +6618,7 @@
           "Revelation"
         ],
         [
-          null,
+          "work:LXX%20Genesis",
           "16:1",
           "chapter-verse",
           [
@@ -6833,7 +6630,7 @@
           "Γένεσις"
         ],
         [
-          null,
+          "work:LXX%20Genesis",
           "21:1",
           "chapter-verse",
           [
@@ -7043,7 +6840,7 @@
           "Revelation"
         ],
         [
-          null,
+          "work:LXX%20Isaiah",
           "26:17",
           "chapter-verse",
           [
@@ -7055,7 +6852,7 @@
           "Ἠσαΐας"
         ],
         [
-          null,
+          "work:LXX%20Isaiah",
           "54:1",
           "chapter-verse",
           [
@@ -7169,7 +6966,7 @@
           "Revelation"
         ],
         [
-          null,
+          "work:LXX%20Genesis",
           "21:10",
           "chapter-verse",
           [
@@ -8003,7 +7800,7 @@
           "Revelation"
         ],
         [
-          null,
+          "work:LXX%20Leviticus",
           "19:18",
           "chapter-verse",
           [
@@ -8399,7 +8196,7 @@
           "Revelation"
         ],
         [
-          null,
+          "work:LXX%20Exodus",
           "34:6",
           "chapter-verse",
           [
@@ -8885,7 +8682,7 @@
           "Revelation"
         ],
         [
-          null,
+          "work:LXX%20Proverbs",
           "22:8",
           "chapter-verse",
           [
@@ -8897,7 +8694,7 @@
           "Παροιμίαι"
         ],
         [
-          null,
+          "work:LXX%20Job",
           "4:8",
           "chapter-verse",
           [
@@ -8909,7 +8706,7 @@
           "Ἰώβ"
         ],
         [
-          null,
+          "work:LXX%20Joel",
           "3:13",
           "chapter-verse",
           [
@@ -9023,7 +8820,7 @@
           "Revelation"
         ],
         [
-          null,
+          "work:LXX%20Hosea",
           "8:7",
           "chapter-verse",
           [
@@ -9035,7 +8832,7 @@
           "Ὡσηέ"
         ],
         [
-          null,
+          "work:LXX%20Hosea",
           "10:12",
           "chapter-verse",
           [
@@ -9503,7 +9300,7 @@
           "Revelation"
         ],
         [
-          null,
+          "work:LXX%20Psalms",
           "124:5",
           "chapter-verse",
           [
@@ -20156,6 +19953,20 @@
           ]
         ],
         [
+          "jamesPublic:emissions:7",
+          "chapter-verse",
+          [
+            [
+              100019,
+              100019
+            ],
+            [
+              100025,
+              100025
+            ]
+          ]
+        ],
+        [
           "jamesPublic:emissions:8",
           "chapter-verse",
           [
@@ -20336,9 +20147,7 @@
           ]
         ]
       ],
-      "unresolved": [
-        "jamesPublic:emissions:7"
-      ]
+      "unresolved": []
     },
     "work:1%20John": {
       "addressed": [
@@ -20381,52 +20190,26 @@
               200019
             ]
           ]
-        ],
-        [
-          "heptadPublic:limits:0",
-          "chapter-verse",
-          [
-            [
-              300011,
-              300011
-            ]
-          ]
-        ],
-        [
-          "heptadPublic:limits:0",
-          "chapter-verse",
-          [
-            [
-              200007,
-              200007
-            ]
-          ]
-        ],
-        [
-          "heptadPublic:limits:0",
-          "chapter-verse",
-          [
-            [
-              400001,
-              400001
-            ]
-          ]
-        ],
-        [
-          "heptadPublic:limits:0",
-          "chapter-verse",
-          [
-            [
-              200019,
-              200019
-            ]
-          ]
         ]
       ],
       "unresolved": []
     },
     "work:1%20Corinthians": {
       "addressed": [
+        [
+          "heptadPublic:letters:2:emissions:0",
+          "chapter-verse",
+          [
+            [
+              800001,
+              800001
+            ],
+            [
+              800008,
+              800008
+            ]
+          ]
+        ],
         [
           "heptadPublic:letters:2:emissions:1",
           "chapter-verse",
@@ -20456,42 +20239,9 @@
               800009
             ]
           ]
-        ],
-        [
-          "heptadPublic:limits:2",
-          "chapter-verse",
-          [
-            [
-              1000008,
-              1000008
-            ]
-          ]
-        ],
-        [
-          "heptadPublic:limits:2",
-          "chapter-verse",
-          [
-            [
-              1000003,
-              1000003
-            ]
-          ]
-        ],
-        [
-          "heptadPublic:limits:2",
-          "chapter-verse",
-          [
-            [
-              800009,
-              800009
-            ]
-          ]
         ]
       ],
-      "unresolved": [
-        "heptadPublic:letters:2:emissions:0",
-        "heptadPublic:limits:2"
-      ]
+      "unresolved": []
     },
     "work:Philippians": {
       "addressed": [
@@ -20517,36 +20267,6 @@
         ],
         [
           "heptadPublic:letters:3:emissions:2",
-          "chapter-verse",
-          [
-            [
-              400001,
-              400001
-            ]
-          ]
-        ],
-        [
-          "heptadPublic:limits:3",
-          "chapter-verse",
-          [
-            [
-              100009,
-              100009
-            ]
-          ]
-        ],
-        [
-          "heptadPublic:limits:3",
-          "chapter-verse",
-          [
-            [
-              200015,
-              200016
-            ]
-          ]
-        ],
-        [
-          "heptadPublic:limits:3",
           "chapter-verse",
           [
             [
@@ -20591,47 +20311,7 @@
           ]
         ],
         [
-          "heptadPublic:limits:4",
-          "chapter-verse",
-          [
-            [
-              500002,
-              500002
-            ]
-          ]
-        ],
-        [
-          "heptadPublic:limits:4",
-          "chapter-verse",
-          [
-            [
-              500006,
-              500006
-            ]
-          ]
-        ],
-        [
-          "heptadPublic:limits:4",
-          "chapter-verse",
-          [
-            [
-              500010,
-              500010
-            ]
-          ]
-        ],
-        [
           "heptadPublic:letters:5:emissions:0",
-          "chapter-verse",
-          [
-            [
-              400009,
-              400009
-            ]
-          ]
-        ],
-        [
-          "heptadPublic:limits:5",
           "chapter-verse",
           [
             [
@@ -20654,22 +20334,26 @@
               1300001
             ]
           ]
-        ],
-        [
-          "heptadPublic:limits:5",
-          "chapter-verse",
-          [
-            [
-              1300001,
-              1300001
-            ]
-          ]
         ]
       ],
       "unresolved": []
     },
     "work:Colossians": {
       "addressed": [
+        [
+          "heptadPublic:letters:6:emissions:0",
+          "chapter-verse",
+          [
+            [
+              100015,
+              100015
+            ],
+            [
+              100018,
+              100018
+            ]
+          ]
+        ],
         [
           "heptadPublic:letters:6:emissions:1",
           "chapter-verse",
@@ -20699,42 +20383,9 @@
               400016
             ]
           ]
-        ],
-        [
-          "heptadPublic:limits:6",
-          "chapter-verse",
-          [
-            [
-              200001,
-              200003
-            ]
-          ]
-        ],
-        [
-          "heptadPublic:limits:6",
-          "chapter-verse",
-          [
-            [
-              300009,
-              300012
-            ]
-          ]
-        ],
-        [
-          "heptadPublic:limits:6",
-          "chapter-verse",
-          [
-            [
-              400016,
-              400016
-            ]
-          ]
         ]
       ],
-      "unresolved": [
-        "heptadPublic:letters:6:emissions:0",
-        "heptadPublic:limits:6"
-      ]
+      "unresolved": []
     },
     "work:Galatians": {
       "addressed": [
@@ -22225,6 +21876,466 @@
             [
               600018,
               600018
+            ]
+          ]
+        ]
+      ],
+      "unresolved": []
+    },
+    "work:LXX%204%20Maccabees": {
+      "addressed": [
+        [
+          "galatiansPublic:1:5",
+          "chapter-verse",
+          [
+            [
+              1800024,
+              1800024
+            ]
+          ]
+        ]
+      ],
+      "unresolved": []
+    },
+    "work:LXX%20Deuteronomy": {
+      "addressed": [
+        [
+          "galatiansPublic:1:8",
+          "chapter-verse",
+          [
+            [
+              400002,
+              400002
+            ]
+          ]
+        ],
+        [
+          "galatiansPublic:1:8",
+          "chapter-verse",
+          [
+            [
+              1200032,
+              1200032
+            ]
+          ]
+        ],
+        [
+          "galatiansPublic:2:6",
+          "chapter-verse",
+          [
+            [
+              1000017,
+              1000017
+            ]
+          ]
+        ],
+        [
+          "galatiansPublic:3:10",
+          "chapter-verse",
+          [
+            [
+              2700026,
+              2700026
+            ]
+          ]
+        ],
+        [
+          "galatiansPublic:3:10",
+          "chapter-verse",
+          [
+            [
+              2800058,
+              2800058
+            ]
+          ]
+        ],
+        [
+          "galatiansPublic:3:13",
+          "chapter-verse",
+          [
+            [
+              2100021,
+              2100021
+            ]
+          ]
+        ],
+        [
+          "galatiansPublic:3:15",
+          "chapter-verse",
+          [
+            [
+              1200032,
+              1200032
+            ]
+          ]
+        ],
+        [
+          "galatiansPublic:3:20",
+          "chapter-verse",
+          [
+            [
+              600004,
+              600004
+            ]
+          ]
+        ]
+      ],
+      "unresolved": []
+    },
+    "work:LXX%20Zechariah": {
+      "addressed": [
+        [
+          "galatiansPublic:1:8",
+          "chapter-verse",
+          [
+            [
+              1400011,
+              1400011
+            ]
+          ]
+        ]
+      ],
+      "unresolved": []
+    },
+    "work:LXX%20Isaiah": {
+      "addressed": [
+        [
+          "galatiansPublic:1:15",
+          "chapter-verse",
+          [
+            [
+              4900001,
+              4900001
+            ]
+          ]
+        ],
+        [
+          "galatiansPublic:1:16",
+          "chapter-verse",
+          [
+            [
+              4900006,
+              4900006
+            ]
+          ]
+        ],
+        [
+          "galatiansPublic:1:24",
+          "chapter-verse",
+          [
+            [
+              4900003,
+              4900003
+            ]
+          ]
+        ],
+        [
+          "galatiansPublic:2:2",
+          "chapter-verse",
+          [
+            [
+              4900004,
+              4900004
+            ]
+          ]
+        ],
+        [
+          "galatiansPublic:4:11",
+          "chapter-verse",
+          [
+            [
+              4900004,
+              4900004
+            ]
+          ]
+        ],
+        [
+          "galatiansPublic:4:27",
+          "chapter-verse",
+          [
+            [
+              2600017,
+              2600017
+            ]
+          ]
+        ],
+        [
+          "galatiansPublic:4:27",
+          "chapter-verse",
+          [
+            [
+              5400001,
+              5400001
+            ]
+          ]
+        ]
+      ],
+      "unresolved": []
+    },
+    "work:LXX%20Jeremiah": {
+      "addressed": [
+        [
+          "galatiansPublic:1:15",
+          "chapter-verse",
+          [
+            [
+              100005,
+              100005
+            ]
+          ]
+        ],
+        [
+          "galatiansPublic:1:16",
+          "chapter-verse",
+          [
+            [
+              100005,
+              100005
+            ]
+          ]
+        ]
+      ],
+      "unresolved": []
+    },
+    "work:LXX%20Leviticus": {
+      "addressed": [
+        [
+          "galatiansPublic:2:6",
+          "chapter-verse",
+          [
+            [
+              1900015,
+              1900015
+            ]
+          ]
+        ],
+        [
+          "galatiansPublic:3:12",
+          "chapter-verse",
+          [
+            [
+              1800005,
+              1800005
+            ]
+          ]
+        ],
+        [
+          "galatiansPublic:5:14",
+          "chapter-verse",
+          [
+            [
+              1900018,
+              1900018
+            ]
+          ]
+        ]
+      ],
+      "unresolved": []
+    },
+    "work:LXX%20Psalms": {
+      "addressed": [
+        [
+          "galatiansPublic:2:16",
+          "chapter-verse",
+          [
+            [
+              14200002,
+              14200002
+            ]
+          ]
+        ],
+        [
+          "galatiansPublic:6:16",
+          "chapter-verse",
+          [
+            [
+              12400005,
+              12400005
+            ]
+          ]
+        ]
+      ],
+      "unresolved": []
+    },
+    "work:LXX%20Genesis": {
+      "addressed": [
+        [
+          "galatiansPublic:3:6",
+          "chapter-verse",
+          [
+            [
+              1500006,
+              1500006
+            ]
+          ]
+        ],
+        [
+          "galatiansPublic:3:8",
+          "chapter-verse",
+          [
+            [
+              1200003,
+              1200003
+            ]
+          ]
+        ],
+        [
+          "galatiansPublic:3:9",
+          "chapter-verse",
+          [
+            [
+              1200003,
+              1200003
+            ]
+          ]
+        ],
+        [
+          "galatiansPublic:3:16",
+          "chapter-verse",
+          [
+            [
+              1300015,
+              1300015
+            ]
+          ]
+        ],
+        [
+          "galatiansPublic:4:22",
+          "chapter-verse",
+          [
+            [
+              1600001,
+              1600001
+            ]
+          ]
+        ],
+        [
+          "galatiansPublic:4:22",
+          "chapter-verse",
+          [
+            [
+              2100001,
+              2100001
+            ]
+          ]
+        ],
+        [
+          "galatiansPublic:4:30",
+          "chapter-verse",
+          [
+            [
+              2100010,
+              2100010
+            ]
+          ]
+        ]
+      ],
+      "unresolved": []
+    },
+    "work:LXX%20Habakkuk": {
+      "addressed": [
+        [
+          "galatiansPublic:3:11",
+          "chapter-verse",
+          [
+            [
+              200004,
+              200004
+            ]
+          ]
+        ]
+      ],
+      "unresolved": []
+    },
+    "work:LXX%20Exodus": {
+      "addressed": [
+        [
+          "galatiansPublic:3:17",
+          "chapter-verse",
+          [
+            [
+              1200040,
+              1200040
+            ]
+          ]
+        ],
+        [
+          "galatiansPublic:5:22",
+          "chapter-verse",
+          [
+            [
+              3400006,
+              3400006
+            ]
+          ]
+        ]
+      ],
+      "unresolved": []
+    },
+    "work:LXX%20Proverbs": {
+      "addressed": [
+        [
+          "galatiansPublic:6:7",
+          "chapter-verse",
+          [
+            [
+              2200008,
+              2200008
+            ]
+          ]
+        ]
+      ],
+      "unresolved": []
+    },
+    "work:LXX%20Job": {
+      "addressed": [
+        [
+          "galatiansPublic:6:7",
+          "chapter-verse",
+          [
+            [
+              400008,
+              400008
+            ]
+          ]
+        ]
+      ],
+      "unresolved": []
+    },
+    "work:LXX%20Joel": {
+      "addressed": [
+        [
+          "galatiansPublic:6:7",
+          "chapter-verse",
+          [
+            [
+              300013,
+              300013
+            ]
+          ]
+        ]
+      ],
+      "unresolved": []
+    },
+    "work:LXX%20Hosea": {
+      "addressed": [
+        [
+          "galatiansPublic:6:8",
+          "chapter-verse",
+          [
+            [
+              800007,
+              800007
+            ]
+          ]
+        ],
+        [
+          "galatiansPublic:6:8",
+          "chapter-verse",
+          [
+            [
+              1000012,
+              1000012
             ]
           ]
         ]
