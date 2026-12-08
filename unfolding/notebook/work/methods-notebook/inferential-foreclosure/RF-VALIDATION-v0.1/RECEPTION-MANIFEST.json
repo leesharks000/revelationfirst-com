@@ -1,0 +1,172 @@
+[
+  {
+    "id": "G04",
+    "path": "data/corpora/burton-galatians-icc-1920/text/criticalexegetic0035burt.ocr.txt",
+    "sha": "a00ba26448d9f21c14d2547bdc1cb8b944bbecc4",
+    "priorSha": "a00ba26448d9f21c14d2547bdc1cb8b944bbecc4",
+    "bounds": [
+      [
+        302700,
+        308400
+      ]
+    ],
+    "lengths": [
+      5700
+    ]
+  },
+  {
+    "id": "M04",
+    "path": "data/corpora/swete-apocalypse-1906/text/apocalypseofstj00swet.ocr.txt",
+    "sha": "2c0e996dfef76336fe4f3fd1bd9b8dcacd8caf72",
+    "priorSha": "2c0e996dfef76336fe4f3fd1bd9b8dcacd8caf72",
+    "bounds": [
+      [
+        542100,
+        545700
+      ]
+    ],
+    "lengths": [
+      3600
+    ]
+  },
+  {
+    "id": "S03",
+    "path": "data/corpora/revelation-criticism-1886-1920/text/charles-1920-i.ocr.txt",
+    "sha": "950ad2462e240f1d23867961ac57d2898a259867",
+    "priorSha": "950ad2462e240f1d23867961ac57d2898a259867",
+    "bounds": [
+      [
+        527300,
+        535900
+      ]
+    ],
+    "lengths": [
+      8600
+    ]
+  },
+  {
+    "id": "Y02",
+    "path": "data/corpora/wernle-synoptische-frage-1899/text/wernle-1899.ocr.txt",
+    "sha": "f991a7b7e59db0d2291bde64b533cd920cdc1b46",
+    "priorSha": "f991a7b7e59db0d2291bde64b533cd920cdc1b46",
+    "bounds": [
+      [
+        306200,
+        307100
+      ],
+      [
+        484850,
+        489900
+      ]
+    ],
+    "lengths": [
+      900,
+      5050
+    ]
+  },
+  {
+    "id": "M01",
+    "path": "data/corpora/revelation-criticism-1886-1920/text/bousset-1896.ocr.txt",
+    "sha": "c0e42b8313a87b9f7903a79b89105fcba8363aa8",
+    "priorSha": "c0e42b8313a87b9f7903a79b89105fcba8363aa8",
+    "bounds": [
+      [
+        574700,
+        580600
+      ]
+    ],
+    "lengths": [
+      5900
+    ]
+  },
+  {
+    "id": "J04",
+    "path": "data/corpora/swete-apocalypse-1906/text/apocalypseofstj00swet.ocr.txt",
+    "sha": "2c0e996dfef76336fe4f3fd1bd9b8dcacd8caf72",
+    "priorSha": "2c0e996dfef76336fe4f3fd1bd9b8dcacd8caf72",
+    "bounds": [
+      [
+        626900,
+        628400
+      ]
+    ],
+    "lengths": [
+      1500
+    ]
+  },
+  {
+    "id": "G02",
+    "path": "data/corpora/findlay-galatians-1893/text/epistletogalatia48find.ocr.txt",
+    "sha": "5fa4837414d8556a453e20316aeef95dcd09d2c7",
+    "priorSha": "5fa4837414d8556a453e20316aeef95dcd09d2c7",
+    "bounds": [
+      [
+        107400,
+        111400
+      ]
+    ],
+    "lengths": [
+      4000
+    ]
+  },
+  {
+    "id": "Y01",
+    "path": "data/corpora/holtzmann-synoptische-evangelien-1863/text/holtzmann-1863.ocr.txt",
+    "sha": "bca32843f0fc0b08ddc10ed39d45ab09a7635c06",
+    "priorSha": "bca32843f0fc0b08ddc10ed39d45ab09a7635c06",
+    "bounds": [
+      [
+        57500,
+        59000
+      ],
+      [
+        731000,
+        734000
+      ],
+      [
+        1404300,
+        1406800
+      ]
+    ],
+    "lengths": [
+      1500,
+      3000,
+      2500
+    ]
+  },
+  {
+    "id": "M03",
+    "path": "data/corpora/revelation-criticism-1886-1920/text/charles-1920-i.ocr.txt",
+    "sha": "950ad2462e240f1d23867961ac57d2898a259867",
+    "priorSha": "950ad2462e240f1d23867961ac57d2898a259867",
+    "bounds": [
+      [
+        550900,
+        556900
+      ]
+    ],
+    "lengths": [
+      6000
+    ]
+  },
+  {
+    "id": "M02",
+    "path": "data/corpora/bousset-offenbarung-1906/text/dieoffenbarungjo0000bous.ocr.txt",
+    "sha": "79d8e4779f3d9835fb71dee160b0c17d23bdf067",
+    "priorSha": "79d8e4779f3d9835fb71dee160b0c17d23bdf067",
+    "bounds": [
+      [
+        637650,
+        641150
+      ],
+      [
+        799000,
+        804500
+      ]
+    ],
+    "lengths": [
+      3500,
+      5500
+    ]
+  }
+]
