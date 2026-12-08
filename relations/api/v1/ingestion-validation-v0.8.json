@@ -1,0 +1,23 @@
+{
+  "standing": "Repository-data checks only, no live browser/network test",
+  "recordCount": 9204,
+  "workCount": 150,
+  "extensionCount": 192,
+  "recordTagCount": 2280,
+  "checks": [
+    "no duplicate IDs across base and extensions",
+    "all indexed work IDs registered",
+    "all direct scholarly tags resolve to indexed records and registry sources",
+    "all topic and reception sources resolve",
+    "all public-derivation participants have parsed addresses and matching index entries"
+  ],
+  "sourceBlobs": {
+    "catalog": "343f719d3da1a9aedc83bcb3a51cc535354f0658",
+    "base": "52db75610514ab5b428283111c4e2f621c30b9b6",
+    "antioch": "70b2721e23c8f4bd288e39dbc50f72ce34c3508b",
+    "walt": "1a829d57cdf8f819b3c9a7d2f74633cc44a38137",
+    "derivations": "666e25c9fc292271d59d9b706a4359117c9d9f87",
+    "scholarship": "51f6b6c6415c7a9f2ffd8649deb708dc6568e0a1",
+    "works": "66011e2143daf7f183f534afb0bae0f953822326"
+  }
+}
