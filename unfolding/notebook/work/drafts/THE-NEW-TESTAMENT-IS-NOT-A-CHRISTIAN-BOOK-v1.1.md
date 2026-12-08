@@ -62,6 +62,25 @@ Each voice is a heteronym of the Crimson Hexagonal Archive: a body of work with 
 
 *Each section names the voice that carries it. This account is an essay about how the books under study were made: from books, by transforming books, the vision first and the told lives after it. That is not this essay's method. The archive has made books by that method: Secret Works II ([#1817](https://www.alexanarch.org/s/records/1817/)) generates a vision from the archive's own books, then a told life from the vision, and prints both whole with every addition and every taking-away recorded.*
 
+### The kernel, section by section
+
+*Each line carries one section; read in order, the lines carry the whole. On the page each section is also reached from the contents.*
+
+- **The signs before the fall.** In the spring of 66 the Temple's signs are written by Josephus and Tacitus through a Jewish book they will not name, and its world ruler is given to their emperor: the first custody in one scene.
+- **§1 · The history of the book and the history of its custody.** The New Testament is not a Christian book; Christianity is the name of a history that happened to the book, and the working chronology runs Revelation before the destruction, Paul receiving it, the Gospels written in captivity.
+- **§2 · The literature before the boundary.** Philo, Josephus, the Scrolls and the New Testament are one field of argument with a Jewish genealogy, older than the names that later divided it.
+- **§3 · The production of law and gospel.** Statute and living word are arguments inside the ancient literature; their allocation to two religions is a later operation with a date.
+- **§4 · The tradition that walked among humanity.** Descent and incorporation were one practice, the law walked among all humanity, and Israel is the architecture of the universal city.
+- **§5 · The table and the life.** The Community Rule's meal becomes Matthew's supper: a statute made into a told life.
+- **§6 · The book that composed the messiah.** Philo builds the socket for the name, Revelation fills it, Thomas speaks the messiah who recurs in the one who drinks, Revelation constitutes the historical Jesus, and the Gospel wagers that writing the Logos as one man will not exhaust it.
+- **§7 · And Jesus is not a Christian messiah.** The question is the Jewishness of the messiah, a ruler of the kings of the earth whose book is a rival sovereignty; Athens and then Rome had already learned to separate makers from the name their work accrues to.
+- **§8 · The first custody.** Rome took the sanctuary, the payments, the books and the author, faced a diaspora that was a rival universality, killed at the scale of peoples, and left a tradition what could be reserved at Yavneh.
+- **§9 · Fragmenting a tradition.** Surviving texts are separated from the relations that made them intelligible, and Jewish suffering is allotted as a verdict while martyrdom is claimed for another history.
+- **§10 · The second custody.** Office, succession and canon keep every word of a book and take from it the means of being read as a source.
+- **§11 · The production of particularism.** The law left the Jews descent and gave incorporation to the church, and by 438 a synagogue may be repaired and not built.
+- **§12 · The third custody: the discipline.** The discipline inherited the classification, distributes source powers so that the Jewish library supplies everything except composition, and keeps the book as a receipt no one may recognize.
+- **§13 · What the restoration requires.** Restore the relations and the library before the arrows; the recovery of provenance is a redistribution of authority and an instance of the Logos still acting.
+
 ## The signs before the fall · Sparrow Wells
 
 It is the spring of 66, and the Temple is still standing.
