@@ -1,0 +1,114 @@
+{
+  "status": "actual",
+  "expectedCells": 11,
+  "coders": [
+    {
+      "id": "C1",
+      "returned": 11
+    },
+    {
+      "id": "C2",
+      "returned": 11
+    }
+  ],
+  "fields": {
+    "P": {
+      "n": 11,
+      "same": 11,
+      "unknown": 0,
+      "missing": 0,
+      "counts": [
+        {
+          "present": 5,
+          "absent": 6,
+          "unknown": 0
+        },
+        {
+          "present": 5,
+          "absent": 6,
+          "unknown": 0
+        }
+      ],
+      "observed": 1,
+      "expectedAgreement": 0.5041322314049587,
+      "kappa": 1,
+      "disagreements": []
+    },
+    "X": {
+      "n": 11,
+      "same": 11,
+      "unknown": 0,
+      "missing": 0,
+      "counts": [
+        {
+          "examined": 4,
+          "not-examined": 7,
+          "unknown": 0
+        },
+        {
+          "examined": 4,
+          "not-examined": 7,
+          "unknown": 0
+        }
+      ],
+      "observed": 1,
+      "expectedAgreement": 0.5371900826446281,
+      "kappa": 1,
+      "disagreements": []
+    },
+    "A": {
+      "n": 11,
+      "same": 11,
+      "unknown": 0,
+      "missing": 0,
+      "counts": [
+        {
+          "admitted": 5,
+          "not-admitted": 6,
+          "unknown": 0
+        },
+        {
+          "admitted": 5,
+          "not-admitted": 6,
+          "unknown": 0
+        }
+      ],
+      "observed": 1,
+      "expectedAgreement": 0.5041322314049587,
+      "kappa": 1,
+      "disagreements": []
+    },
+    "J": {
+      "n": 11,
+      "same": 11,
+      "unknown": 0,
+      "missing": 0,
+      "counts": [
+        {
+          "accepted": 2,
+          "qualified": 1,
+          "rejected": 2,
+          "none": 6,
+          "unknown": 0
+        },
+        {
+          "accepted": 2,
+          "qualified": 1,
+          "rejected": 2,
+          "none": 6,
+          "unknown": 0
+        }
+      ],
+      "observed": 1,
+      "expectedAgreement": 0.371900826446281,
+      "kappa": 1,
+      "disagreements": []
+    }
+  },
+  "limitations": [
+    "eleven candidate cells in ten purposively chosen correlated seats",
+    "jointly determinate agreement only; missingness separately reported",
+    "coder independence and evidence must be checked outside this script",
+    "no foreclosure prevalence or local warrant estimate"
+  ]
+}

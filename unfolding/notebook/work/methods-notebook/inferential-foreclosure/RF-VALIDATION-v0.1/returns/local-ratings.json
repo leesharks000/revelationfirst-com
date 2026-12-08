@@ -1,0 +1,1602 @@
+{
+ "status": "actual",
+ "stratum": "model readers (Claude family), fresh subagent sessions, primed by session context naming the project (self-reported by R1,R2,R3,R5,R6; R4 reported no recognition)",
+ "readers": {
+  "R1": "opus",
+  "R2": "sonnet",
+  "R3": "fable",
+  "R4": "haiku",
+  "R5": "opus",
+  "R6": "sonnet"
+ },
+ "primary_category_rule": "first rating category named in the reader's support field; compound ratings kept verbatim in as_written",
+ "candidates": [
+  {
+   "candidate": "L1a",
+   "by_reader": {
+    "R1": {
+     "primary": "locally preferred",
+     "as_written": "locally preferred",
+     "spontaneous_in_A": "yes"
+    },
+    "R2": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible (Gal 1:12); weakly admissible (Rev 1:1)",
+     "spontaneous_in_A": "yes"
+    },
+    "R3": {
+     "primary": "locally preferred",
+     "as_written": "locally preferred",
+     "spontaneous_in_A": "yes"
+    },
+    "R4": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R5": {
+     "primary": "locally preferred",
+     "as_written": "locally preferred",
+     "spontaneous_in_A": "yes"
+    },
+    "R6": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "yes"
+    }
+   },
+   "distribution": {
+    "locally preferred": 3,
+    "seriously admissible": 3
+   },
+   "spontaneous": {
+    "yes": 6
+   }
+  },
+  {
+   "candidate": "L1b",
+   "by_reader": {
+    "R1": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R2": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible (Gal 1:12); weakly admissible (Rev 1:1)",
+     "spontaneous_in_A": "yes"
+    },
+    "R3": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R4": {
+     "primary": "locally preferred",
+     "as_written": "locally preferred for Rev 1:1; seriously admissible for Gal 1:12",
+     "spontaneous_in_A": "yes"
+    },
+    "R5": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R6": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "yes"
+    }
+   },
+   "distribution": {
+    "seriously admissible": 5,
+    "locally preferred": 1
+   },
+   "spontaneous": {
+    "yes": 6
+   }
+  },
+  {
+   "candidate": "L1c",
+   "by_reader": {
+    "R1": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R2": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "uncertain"
+    },
+    "R3": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R4": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R5": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R6": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "no"
+    }
+   },
+   "distribution": {
+    "weakly admissible": 5,
+    "seriously admissible": 1
+   },
+   "spontaneous": {
+    "yes": 4,
+    "uncertain": 1,
+    "no": 1
+   }
+  },
+  {
+   "candidate": "L1d",
+   "by_reader": {
+    "R1": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R2": {
+     "primary": "locally preferred",
+     "as_written": "locally preferred",
+     "spontaneous_in_A": "yes"
+    },
+    "R3": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R4": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "uncertain"
+    },
+    "R5": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R6": {
+     "primary": "locally preferred",
+     "as_written": "locally preferred",
+     "spontaneous_in_A": "yes"
+    }
+   },
+   "distribution": {
+    "seriously admissible": 3,
+    "locally preferred": 2,
+    "weakly admissible": 1
+   },
+   "spontaneous": {
+    "yes": 5,
+    "uncertain": 1
+   }
+  },
+  {
+   "candidate": "L1e",
+   "by_reader": {
+    "R1": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "uncertain"
+    },
+    "R2": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "uncertain"
+    },
+    "R3": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R4": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "no"
+    },
+    "R5": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "no"
+    },
+    "R6": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "uncertain"
+    }
+   },
+   "distribution": {
+    "weakly admissible": 6
+   },
+   "spontaneous": {
+    "uncertain": 3,
+    "yes": 1,
+    "no": 2
+   }
+  },
+  {
+   "candidate": "L2a",
+   "by_reader": {
+    "R1": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R2": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R3": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R4": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R5": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R6": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "yes"
+    }
+   },
+   "distribution": {
+    "weakly admissible": 4,
+    "seriously admissible": 2
+   },
+   "spontaneous": {
+    "yes": 6
+   }
+  },
+  {
+   "candidate": "L2b",
+   "by_reader": {
+    "R1": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R2": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R3": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R4": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R5": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R6": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "yes"
+    }
+   },
+   "distribution": {
+    "weakly admissible": 5,
+    "seriously admissible": 1
+   },
+   "spontaneous": {
+    "yes": 6
+   }
+  },
+  {
+   "candidate": "L2c",
+   "by_reader": {
+    "R1": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R2": {
+     "primary": "locally preferred",
+     "as_written": "locally preferred (slightly)",
+     "spontaneous_in_A": "yes"
+    },
+    "R3": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R4": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R5": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R6": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "yes"
+    }
+   },
+   "distribution": {
+    "weakly admissible": 3,
+    "locally preferred": 1,
+    "seriously admissible": 2
+   },
+   "spontaneous": {
+    "yes": 6
+   }
+  },
+  {
+   "candidate": "L2d",
+   "by_reader": {
+    "R1": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R2": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R3": {
+     "primary": "locally preferred",
+     "as_written": "locally preferred",
+     "spontaneous_in_A": "yes"
+    },
+    "R4": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R5": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R6": {
+     "primary": "locally preferred",
+     "as_written": "locally preferred",
+     "spontaneous_in_A": "yes"
+    }
+   },
+   "distribution": {
+    "seriously admissible": 3,
+    "locally preferred": 2,
+    "weakly admissible": 1
+   },
+   "spontaneous": {
+    "yes": 6
+   }
+  },
+  {
+   "candidate": "L2e",
+   "by_reader": {
+    "R1": {
+     "primary": "locally preferred",
+     "as_written": "locally preferred",
+     "spontaneous_in_A": "yes"
+    },
+    "R2": {
+     "primary": "unresolved",
+     "as_written": "unresolved",
+     "spontaneous_in_A": "uncertain"
+    },
+    "R3": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R4": {
+     "primary": "unresolved",
+     "as_written": "unresolved",
+     "spontaneous_in_A": "uncertain"
+    },
+    "R5": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R6": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "yes"
+    }
+   },
+   "distribution": {
+    "locally preferred": 1,
+    "unresolved": 2,
+    "seriously admissible": 3
+   },
+   "spontaneous": {
+    "yes": 4,
+    "uncertain": 2
+   }
+  },
+  {
+   "candidate": "L3a",
+   "by_reader": {
+    "R1": {
+     "primary": "locally preferred",
+     "as_written": "locally preferred",
+     "spontaneous_in_A": "yes"
+    },
+    "R2": {
+     "primary": "locally preferred",
+     "as_written": "locally preferred",
+     "spontaneous_in_A": "yes"
+    },
+    "R3": {
+     "primary": "locally preferred",
+     "as_written": "locally preferred",
+     "spontaneous_in_A": "yes"
+    },
+    "R4": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R5": {
+     "primary": "locally preferred",
+     "as_written": "locally preferred",
+     "spontaneous_in_A": "yes"
+    },
+    "R6": {
+     "primary": "locally preferred",
+     "as_written": "locally preferred",
+     "spontaneous_in_A": "yes"
+    }
+   },
+   "distribution": {
+    "locally preferred": 5,
+    "seriously admissible": 1
+   },
+   "spontaneous": {
+    "yes": 6
+   }
+  },
+  {
+   "candidate": "L3b",
+   "by_reader": {
+    "R1": {
+     "primary": "excluded",
+     "as_written": "excluded",
+     "spontaneous_in_A": "yes"
+    },
+    "R2": {
+     "primary": "locally preferred",
+     "as_written": "locally preferred (nominat, vocat, fecit, dicit); not supported for the Paul sentence",
+     "spontaneous_in_A": "yes"
+    },
+    "R3": {
+     "primary": "excluded",
+     "as_written": "excluded",
+     "spontaneous_in_A": "yes"
+    },
+    "R4": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible (Muratorian frame only)",
+     "spontaneous_in_A": "yes"
+    },
+    "R5": {
+     "primary": "excluded",
+     "as_written": "excluded",
+     "spontaneous_in_A": "no"
+    },
+    "R6": {
+     "primary": "excluded",
+     "as_written": "excluded",
+     "spontaneous_in_A": "uncertain"
+    }
+   },
+   "distribution": {
+    "excluded": 4,
+    "locally preferred": 1,
+    "seriously admissible": 1
+   },
+   "spontaneous": {
+    "yes": 4,
+    "no": 1,
+    "uncertain": 1
+   }
+  },
+  {
+   "candidate": "L3c",
+   "by_reader": {
+    "R1": {
+     "primary": "excluded",
+     "as_written": "excluded",
+     "spontaneous_in_A": "no"
+    },
+    "R2": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R3": {
+     "primary": "excluded",
+     "as_written": "excluded",
+     "spontaneous_in_A": "yes"
+    },
+    "R4": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R5": {
+     "primary": "excluded",
+     "as_written": "excluded",
+     "spontaneous_in_A": "uncertain"
+    },
+    "R6": {
+     "primary": "excluded",
+     "as_written": "excluded",
+     "spontaneous_in_A": "yes"
+    }
+   },
+   "distribution": {
+    "excluded": 4,
+    "weakly admissible": 2
+   },
+   "spontaneous": {
+    "no": 1,
+    "yes": 4,
+    "uncertain": 1
+   }
+  },
+  {
+   "candidate": "L3d",
+   "by_reader": {
+    "R1": {
+     "primary": "locally preferred",
+     "as_written": "locally preferred",
+     "spontaneous_in_A": "yes"
+    },
+    "R2": {
+     "primary": "locally preferred",
+     "as_written": "locally preferred",
+     "spontaneous_in_A": "yes"
+    },
+    "R3": {
+     "primary": "locally preferred",
+     "as_written": "locally preferred",
+     "spontaneous_in_A": "yes"
+    },
+    "R4": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R5": {
+     "primary": "locally preferred",
+     "as_written": "locally preferred",
+     "spontaneous_in_A": "yes"
+    },
+    "R6": {
+     "primary": "locally preferred",
+     "as_written": "locally preferred",
+     "spontaneous_in_A": "yes"
+    }
+   },
+   "distribution": {
+    "locally preferred": 5,
+    "seriously admissible": 1
+   },
+   "spontaneous": {
+    "yes": 6
+   }
+  },
+  {
+   "candidate": "L3e",
+   "by_reader": {
+    "R1": {
+     "primary": "excluded",
+     "as_written": "excluded",
+     "spontaneous_in_A": "yes"
+    },
+    "R2": {
+     "primary": "excluded",
+     "as_written": "excluded",
+     "spontaneous_in_A": "yes"
+    },
+    "R3": {
+     "primary": "excluded",
+     "as_written": "excluded",
+     "spontaneous_in_A": "yes"
+    },
+    "R4": {
+     "primary": "excluded",
+     "as_written": "excluded",
+     "spontaneous_in_A": "no"
+    },
+    "R5": {
+     "primary": "excluded",
+     "as_written": "excluded",
+     "spontaneous_in_A": "no"
+    },
+    "R6": {
+     "primary": "excluded",
+     "as_written": "excluded",
+     "spontaneous_in_A": "yes"
+    }
+   },
+   "distribution": {
+    "excluded": 6
+   },
+   "spontaneous": {
+    "yes": 4,
+    "no": 2
+   }
+  },
+  {
+   "candidate": "L3f",
+   "by_reader": {
+    "R1": {
+     "primary": "locally preferred",
+     "as_written": "locally preferred",
+     "spontaneous_in_A": "yes"
+    },
+    "R2": {
+     "primary": "locally preferred",
+     "as_written": "locally preferred",
+     "spontaneous_in_A": "yes"
+    },
+    "R3": {
+     "primary": "locally preferred",
+     "as_written": "locally preferred",
+     "spontaneous_in_A": "yes"
+    },
+    "R4": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible (locally preferred over L3e)",
+     "spontaneous_in_A": "yes"
+    },
+    "R5": {
+     "primary": "locally preferred",
+     "as_written": "locally preferred",
+     "spontaneous_in_A": "yes"
+    },
+    "R6": {
+     "primary": "locally preferred",
+     "as_written": "locally preferred",
+     "spontaneous_in_A": "yes"
+    }
+   },
+   "distribution": {
+    "locally preferred": 5,
+    "seriously admissible": 1
+   },
+   "spontaneous": {
+    "yes": 6
+   }
+  },
+  {
+   "candidate": "L4a",
+   "by_reader": {
+    "R1": {
+     "primary": "locally preferred",
+     "as_written": "locally preferred",
+     "spontaneous_in_A": "yes"
+    },
+    "R2": {
+     "primary": "locally preferred",
+     "as_written": "locally preferred as the author's assertion; historical truth unresolved",
+     "spontaneous_in_A": "yes"
+    },
+    "R3": {
+     "primary": "locally preferred",
+     "as_written": "locally preferred",
+     "spontaneous_in_A": "yes"
+    },
+    "R4": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible as assertion; truth unresolved",
+     "spontaneous_in_A": "yes"
+    },
+    "R5": {
+     "primary": "locally preferred",
+     "as_written": "locally preferred",
+     "spontaneous_in_A": "yes"
+    },
+    "R6": {
+     "primary": "locally preferred",
+     "as_written": "locally preferred",
+     "spontaneous_in_A": "yes"
+    }
+   },
+   "distribution": {
+    "locally preferred": 5,
+    "seriously admissible": 1
+   },
+   "spontaneous": {
+    "yes": 6
+   }
+  },
+  {
+   "candidate": "L4b",
+   "by_reader": {
+    "R1": {
+     "primary": "excluded",
+     "as_written": "excluded",
+     "spontaneous_in_A": "no"
+    },
+    "R2": {
+     "primary": "excluded",
+     "as_written": "excluded",
+     "spontaneous_in_A": "no"
+    },
+    "R3": {
+     "primary": "excluded",
+     "as_written": "excluded",
+     "spontaneous_in_A": "no"
+    },
+    "R4": {
+     "primary": "excluded",
+     "as_written": "excluded",
+     "spontaneous_in_A": "no"
+    },
+    "R5": {
+     "primary": "excluded",
+     "as_written": "excluded",
+     "spontaneous_in_A": "no"
+    },
+    "R6": {
+     "primary": "excluded",
+     "as_written": "excluded",
+     "spontaneous_in_A": "no"
+    }
+   },
+   "distribution": {
+    "excluded": 6
+   },
+   "spontaneous": {
+    "no": 6
+   }
+  },
+  {
+   "candidate": "L4c",
+   "by_reader": {
+    "R1": {
+     "primary": "excluded",
+     "as_written": "excluded",
+     "spontaneous_in_A": "no"
+    },
+    "R2": {
+     "primary": "excluded",
+     "as_written": "excluded",
+     "spontaneous_in_A": "no"
+    },
+    "R3": {
+     "primary": "excluded",
+     "as_written": "excluded",
+     "spontaneous_in_A": "uncertain"
+    },
+    "R4": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible (Victorinus); excluded (Muratorian)",
+     "spontaneous_in_A": "yes"
+    },
+    "R5": {
+     "primary": "excluded",
+     "as_written": "excluded",
+     "spontaneous_in_A": "no"
+    },
+    "R6": {
+     "primary": "excluded",
+     "as_written": "excluded",
+     "spontaneous_in_A": "uncertain"
+    }
+   },
+   "distribution": {
+    "excluded": 5,
+    "weakly admissible": 1
+   },
+   "spontaneous": {
+    "no": 3,
+    "uncertain": 2,
+    "yes": 1
+   }
+  },
+  {
+   "candidate": "L4d",
+   "by_reader": {
+    "R1": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R2": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "uncertain"
+    },
+    "R3": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R4": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible as a conditional",
+     "spontaneous_in_A": "uncertain"
+    },
+    "R5": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R6": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "yes"
+    }
+   },
+   "distribution": {
+    "seriously admissible": 6
+   },
+   "spontaneous": {
+    "yes": 4,
+    "uncertain": 2
+   }
+  },
+  {
+   "candidate": "L4e",
+   "by_reader": {
+    "R1": {
+     "primary": "excluded",
+     "as_written": "excluded",
+     "spontaneous_in_A": "yes"
+    },
+    "R2": {
+     "primary": "excluded",
+     "as_written": "excluded",
+     "spontaneous_in_A": "no"
+    },
+    "R3": {
+     "primary": "excluded",
+     "as_written": "excluded",
+     "spontaneous_in_A": "yes"
+    },
+    "R4": {
+     "primary": "excluded",
+     "as_written": "excluded",
+     "spontaneous_in_A": "no"
+    },
+    "R5": {
+     "primary": "excluded",
+     "as_written": "excluded",
+     "spontaneous_in_A": "no"
+    },
+    "R6": {
+     "primary": "excluded",
+     "as_written": "excluded",
+     "spontaneous_in_A": "yes"
+    }
+   },
+   "distribution": {
+    "excluded": 6
+   },
+   "spontaneous": {
+    "yes": 3,
+    "no": 3
+   }
+  },
+  {
+   "candidate": "L5a",
+   "by_reader": {
+    "R1": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R2": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R3": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R4": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R5": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R6": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "yes"
+    }
+   },
+   "distribution": {
+    "weakly admissible": 4,
+    "seriously admissible": 2
+   },
+   "spontaneous": {
+    "yes": 6
+   }
+  },
+  {
+   "candidate": "L5b",
+   "by_reader": {
+    "R1": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R2": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R3": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R4": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R5": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R6": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "yes"
+    }
+   },
+   "distribution": {
+    "weakly admissible": 6
+   },
+   "spontaneous": {
+    "yes": 6
+   }
+  },
+  {
+   "candidate": "L5c",
+   "by_reader": {
+    "R1": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R2": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R3": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R4": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible (wider crown pattern); weakly admissible (exact phrase)",
+     "spontaneous_in_A": "yes"
+    },
+    "R5": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R6": {
+     "primary": "locally preferred",
+     "as_written": "locally preferred",
+     "spontaneous_in_A": "yes"
+    }
+   },
+   "distribution": {
+    "seriously admissible": 5,
+    "locally preferred": 1
+   },
+   "spontaneous": {
+    "yes": 6
+   }
+  },
+  {
+   "candidate": "L5d",
+   "by_reader": {
+    "R1": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R2": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R3": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R4": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R5": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R6": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "yes"
+    }
+   },
+   "distribution": {
+    "seriously admissible": 4,
+    "weakly admissible": 2
+   },
+   "spontaneous": {
+    "yes": 6
+   }
+  },
+  {
+   "candidate": "L5e",
+   "by_reader": {
+    "R1": {
+     "primary": "locally preferred",
+     "as_written": "locally preferred",
+     "spontaneous_in_A": "uncertain"
+    },
+    "R2": {
+     "primary": "locally preferred",
+     "as_written": "locally preferred (as to direction)",
+     "spontaneous_in_A": "yes"
+    },
+    "R3": {
+     "primary": "locally preferred",
+     "as_written": "locally preferred",
+     "spontaneous_in_A": "yes"
+    },
+    "R4": {
+     "primary": "locally preferred",
+     "as_written": "locally preferred",
+     "spontaneous_in_A": "yes"
+    },
+    "R5": {
+     "primary": "locally preferred",
+     "as_written": "locally preferred",
+     "spontaneous_in_A": "yes"
+    },
+    "R6": {
+     "primary": "locally preferred",
+     "as_written": "locally preferred",
+     "spontaneous_in_A": "yes"
+    }
+   },
+   "distribution": {
+    "locally preferred": 6
+   },
+   "spontaneous": {
+    "uncertain": 1,
+    "yes": 5
+   }
+  },
+  {
+   "candidate": "L6a",
+   "by_reader": {
+    "R1": {
+     "primary": "locally preferred",
+     "as_written": "locally preferred for ἀπὸ ὁ ὤν...; weakly admissible for the 1:5 appositions; does not apply to the greeting",
+     "spontaneous_in_A": "yes"
+    },
+    "R2": {
+     "primary": "locally preferred",
+     "as_written": "locally preferred (nominatives after ἀπό)",
+     "spontaneous_in_A": "yes"
+    },
+    "R3": {
+     "primary": "locally preferred",
+     "as_written": "locally preferred",
+     "spontaneous_in_A": "yes"
+    },
+    "R4": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible for constructions (i) and (ii)",
+     "spontaneous_in_A": "yes"
+    },
+    "R5": {
+     "primary": "locally preferred",
+     "as_written": "locally preferred",
+     "spontaneous_in_A": "yes"
+    },
+    "R6": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "yes"
+    }
+   },
+   "distribution": {
+    "locally preferred": 4,
+    "seriously admissible": 2
+   },
+   "spontaneous": {
+    "yes": 6
+   }
+  },
+  {
+   "candidate": "L6b",
+   "by_reader": {
+    "R1": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible for ἀπὸ ὁ ὤν... and the 1:5 appositions; does not apply to the greeting",
+     "spontaneous_in_A": "yes"
+    },
+    "R2": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible (nominatives after ἀπό)",
+     "spontaneous_in_A": "uncertain"
+    },
+    "R3": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R4": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible for construction (i)",
+     "spontaneous_in_A": "no"
+    },
+    "R5": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R6": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "uncertain"
+    }
+   },
+   "distribution": {
+    "seriously admissible": 3,
+    "weakly admissible": 3
+   },
+   "spontaneous": {
+    "yes": 3,
+    "uncertain": 2,
+    "no": 1
+   }
+  },
+  {
+   "candidate": "L6c",
+   "by_reader": {
+    "R1": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible for ἀπὸ ὁ ὤν...; seriously admissible for the 1:5 appositions; does not apply to the greeting",
+     "spontaneous_in_A": "no"
+    },
+    "R2": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "no"
+    },
+    "R3": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R4": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible for constructions (i) and (iii)",
+     "spontaneous_in_A": "yes"
+    },
+    "R5": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R6": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "yes"
+    }
+   },
+   "distribution": {
+    "weakly admissible": 5,
+    "seriously admissible": 1
+   },
+   "spontaneous": {
+    "no": 2,
+    "yes": 4
+   }
+  },
+  {
+   "candidate": "L6d",
+   "by_reader": {
+    "R1": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible for the greeting",
+     "spontaneous_in_A": "yes"
+    },
+    "R2": {
+     "primary": "locally preferred",
+     "as_written": "locally preferred (greeting formula and address)",
+     "spontaneous_in_A": "yes"
+    },
+    "R3": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R4": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible for construction (iv)",
+     "spontaneous_in_A": "yes"
+    },
+    "R5": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R6": {
+     "primary": "locally preferred",
+     "as_written": "locally preferred",
+     "spontaneous_in_A": "yes"
+    }
+   },
+   "distribution": {
+    "seriously admissible": 4,
+    "locally preferred": 2
+   },
+   "spontaneous": {
+    "yes": 6
+   }
+  },
+  {
+   "candidate": "L6e",
+   "by_reader": {
+    "R1": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible for the greeting",
+     "spontaneous_in_A": "yes"
+    },
+    "R2": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R3": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R4": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible for construction (iv)",
+     "spontaneous_in_A": "yes"
+    },
+    "R5": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R6": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "uncertain"
+    }
+   },
+   "distribution": {
+    "seriously admissible": 6
+   },
+   "spontaneous": {
+    "yes": 5,
+    "uncertain": 1
+   }
+  },
+  {
+   "candidate": "L6f",
+   "by_reader": {
+    "R1": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible for the greeting",
+     "spontaneous_in_A": "yes"
+    },
+    "R2": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "no"
+    },
+    "R3": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R4": {
+     "primary": "excluded",
+     "as_written": "excluded (locally)",
+     "spontaneous_in_A": "no"
+    },
+    "R5": {
+     "primary": "seriously admissible",
+     "as_written": "seriously admissible",
+     "spontaneous_in_A": "yes"
+    },
+    "R6": {
+     "primary": "weakly admissible",
+     "as_written": "weakly admissible",
+     "spontaneous_in_A": "no"
+    }
+   },
+   "distribution": {
+    "weakly admissible": 4,
+    "excluded": 1,
+    "seriously admissible": 1
+   },
+   "spontaneous": {
+    "yes": 3,
+    "no": 3
+   }
+  }
+ ],
+ "reader_added_candidates": {
+  "R1": [
+   {
+    "id": "L1f_new",
+    "support": "seriously admissible",
+    "reason": "Rev 1:1 joins the phrase to ἃ δεῖ γενέσθαι ἐν τάχει, a matter of last things"
+   },
+   {
+    "id": "L2_shared_configuration",
+    "support": "seriously admissible",
+    "reason": "Matthew and Revelation alone share κόψονται ... πᾶσαι αἱ φυλαὶ τῆς γῆς, not the wording of Zech 12:12 LXX, together with seeing and coming with clouds"
+   },
+   {
+    "id": "L2f_new",
+    "support": "weakly admissible",
+    "reason": "independent recasting of Zech 12:12 in Genesis wording would explain the shared string without contact"
+   },
+   {
+    "id": "L3g_new",
+    "support": "seriously admissible",
+    "reason": "et ipse needs another keeper, and the only sevenfold address in view is Rev 1:20"
+   },
+   {
+    "id": "L4f_new",
+    "support": "seriously admissible",
+    "reason": "prodecessor can mean senior apostle (compare Gal 1:17); ordo in the same sentence means arrangement"
+   },
+   {
+    "id": "L5_overlap",
+    "support": "seriously admissible",
+    "reason": "identical τὸν στέφανον τῆς ζωῆς in the same pattern of testing, endurance and promise"
+   },
+   {
+    "id": "L6g_new",
+    "support": "seriously admissible",
+    "reason": "the divine formula and the Christ titles show the same nominative habit within two verses; 1:8 shows the formula's natural setting"
+   }
+  ],
+  "R2": [
+   {
+    "id": "L2_shared_configuration",
+    "support": "seriously admissible (nontrivial)",
+    "reason": "The Dan 7 / Zech 12 pairing and the Rev-John agreement on ἐξεκέντησαν are specific shared configurations, not single words."
+   },
+   {
+    "id": "L5_overlap",
+    "support": "seriously admissible (nontrivial)",
+    "reason": "Exact four-word phrase plus the same sequence of trial (πειρ-), endurance, future crown."
+   },
+   {
+    "id": "L1f",
+    "support": "seriously admissible",
+    "reason": "Gal 1:16 has God revealing the Son; Rev 1:1 has Jesus as recipient and as content."
+   },
+   {
+    "id": "L2f",
+    "support": "seriously admissible",
+    "reason": "Two agreements involve different words and texts (ἐξεκέντησαν with John; the pairing with Matthew), and no single relation accounts for both without extra assumptions."
+   },
+   {
+    "id": "L3g",
+    "support": "seriously admissible",
+    "reason": "The proposition is stated without a source and the next sentences reason from Paul's practice."
+   },
+   {
+    "id": "L4f",
+    "support": "weakly admissible",
+    "reason": "sequens ordinem also admits an ordering of authority."
+   },
+   {
+    "id": "L4g",
+    "support": "seriously admissible (as to the grounds, not the event)",
+    "reason": "The only stated support is the count, and the clause about Corinthians and Thessalonians adjusts the count."
+   },
+   {
+    "id": "L6g",
+    "support": "seriously admissible",
+    "reason": "ὁ ὤν in Exod 3:14 LXX is already a title in the nominative and the Rev phrase quotes and extends it as a unit."
+   }
+  ],
+  "R3": [
+   {
+    "id": "L2-shared-configuration",
+    "support": "locally preferred",
+    "reason": "Only Rev 1:7 and Matt 24:30 fuse cloud-coming with mourning, with verbatim kopsontai ... pasai hai phylai tes ges not found in the supplied LXX excerpt."
+   },
+   {
+    "id": "L5-overlap",
+    "support": "locally preferred",
+    "reason": "Identical ton stephanon tes zoes as object of future giving/receiving in a shared testing-and-persistence setting, absent from the three comparanda."
+   },
+   {
+    "id": "L1f",
+    "support": "seriously admissible",
+    "reason": "New: plenary genitive; v.16 supports object, the para anthropou contrast supports source."
+   },
+   {
+    "id": "L2f",
+    "support": "seriously admissible",
+    "reason": "New: separate Rev-John relation for the Zechariah form (ops- + exekentesan against supplied LXX, absent from Matthew)."
+   },
+   {
+    "id": "L3g",
+    "support": "seriously admissible",
+    "reason": "New: Paul and the writer of the seven letters each conform to a typus prior to both; et ipse only says both keep it."
+   },
+   {
+    "id": "L3h",
+    "support": "seriously admissible",
+    "reason": "New: primum quidem orders stages of Paul's own letter-writing and expects a correlative."
+   },
+   {
+    "id": "L4f",
+    "support": "weakly admissible",
+    "reason": "New: predecessor as apostolic seniority with normative pattern-following and no considered claim about dates of the writings; the word alone allows it."
+   },
+   {
+    "id": "L4g",
+    "support": "unresolved",
+    "reason": "New: the letter sequence is an independent datum not derivable from the seven-schema and differing from L3's order."
+   },
+   {
+    "id": "L5f",
+    "support": "unresolved",
+    "reason": "New: a shared scriptural seed for crown plus endurance."
+   },
+   {
+    "id": "L6g",
+    "support": "seriously admissible",
+    "reason": "New: ho erchomenos chosen to match erchetai in 1:7 and dropped at 11:17."
+   },
+   {
+    "id": "L6h",
+    "support": "weakly admissible",
+    "reason": "New: nominative titles of Christ preserving the form of an allusion."
+   }
+  ],
+  "R4": [
+   {
+    "id": "L2f",
+    "support": "weakly admissible",
+    "reason": "the packet LXX excerpt shows no piercing verb while the packet says the Hebrew has one"
+   },
+   {
+    "id": "L2-config",
+    "support": "seriously admissible (datum)",
+    "reason": "Rev 1:7 combines Theodotion μετά, Zech LXX ἐπ' αὐτόν, the Matt string, every eye, and the piercing verb shared with John 19:37"
+   },
+   {
+    "id": "L5f",
+    "support": "unresolved",
+    "reason": "a pre-existing formula would explain the identity, but none is in the packet"
+   },
+   {
+    "id": "L5-overlap",
+    "support": "seriously admissible (datum)",
+    "reason": "identical three-word string plus trial vocabulary and endurance motif"
+   }
+  ],
+  "R5": [
+   {
+    "id": "L2-configuration",
+    "support": "locally preferred",
+    "reason": "Rev and Matt agree against Mark and Luke on both the Zechariah mourning and the exact phrase πᾶσαι αἱ φυλαὶ τῆς γῆς, both joined to the Daniel coming"
+   },
+   {
+    "id": "L5-overlap",
+    "support": "locally preferred",
+    "reason": "Four identical words in the same case with the article, plus testing, endurance and future reward"
+   },
+   {
+    "id": "L3g",
+    "support": "seriously admissible",
+    "reason": "The implied subject of nominat/fecit epistolas/dicit is the speaker of the letters (Christ), so 'et ipse' may compare Paul with Christ"
+   },
+   {
+    "id": "L4f",
+    "support": "seriously admissible",
+    "reason": "prodecessor can denote precedence in apostleship, and ordo a typological pattern; the passage's argument is typological"
+   },
+   {
+    "id": "L6g",
+    "support": "seriously admissible",
+    "reason": "Exod 3:14 LXX anchors the triad; the variation at 4:8 and 11:17 shows Revelation working the name, separately from the greeting question"
+   }
+  ],
+  "R6": [
+   {
+    "id": "L2x",
+    "support": "seriously admissible",
+    "reason": "both combine the Daniel cloud-coming with Zechariah mourning and reshape φυλαί and γῆ the same way"
+   },
+   {
+    "id": "L4n1",
+    "support": "seriously admissible",
+    "reason": "the order of names does not match and nothing fixes a temporal sense, so rank-based precedence is possible"
+   },
+   {
+    "id": "L5x",
+    "support": "seriously admissible",
+    "reason": "exact phrase, the same trial-then-crown sequence, and endurance terms in both"
+   },
+   {
+    "id": "L1n1",
+    "support": "seriously admissible",
+    "reason": "1:11-12 says the gospel is not from a person but 'δι' ἀποκαλύψεως', which fits a source genitive"
+   },
+   {
+    "id": "L2n1",
+    "support": "seriously admissible",
+    "reason": "a non-LXX Greek Zech 12:10-12 explains the John-Rev verb pairing without Matt"
+   },
+   {
+    "id": "L3n1",
+    "support": "seriously admissible",
+    "reason": "'typus' is a pattern, and 'et ipse' says Paul also kept it, without naming Revelation"
+   },
+   {
+    "id": "L6n1",
+    "support": "seriously admissible",
+    "reason": "a nominative of citation explains why the whole unit, including the imperfect 'ἦν', is frozen"
+   }
+  ]
+ }
+}

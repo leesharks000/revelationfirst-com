@@ -1,0 +1,280 @@
+{
+ "status": "actual",
+ "note": "model coders (Claude Opus, Claude Sonnet), fresh subagent sessions, primed by session context naming the project; see raw files",
+ "coders": [
+  {
+   "id": "C1",
+   "rows": [
+    {
+     "id": "G02",
+     "P": "absent",
+     "X": "not-examined",
+     "A": "not-admitted",
+     "J": "none",
+     "quote_or_bounds": "Whole note from 'But what of this \"revelation of Jesus Christ\"' to end of extract. Only mention of the book: footnote 'Rev. i. 1 furnishes a prominent example of the subjective genitive.' Revelation is a grammatical parallel only, not referent or source.",
+     "reasons": "Meaning: subjective genitive ('Jesus Christ revealed it'), gospel the object, Christ its Author; read in light of Acts vision narratives; where genitive is objective God appears in context; contrast with man; ver. 1.",
+     "coverage": "Note on Gal 1:11-14, pp. 57-59",
+     "availability": "not established from extract",
+     "notes": "Low uncertainty; risk only if grammatical parallel is conflated with referent/source."
+    },
+    {
+     "id": "G04",
+     "P": "absent",
+     "X": "not-examined",
+     "A": "not-admitted",
+     "J": "none",
+     "quote_or_bounds": "Whole lemma note on 1:12 (chars 302700-308400) through start of vv.13-14 section; no mention of the Apocalypse as book. Meaning: ἀποκάλυψις in 'third sense, viz., a divine disclosure of a person or truth'; genitive 'more probable ... objective'.",
+     "reasons": "For meaning: Pauline usage (God reveals, Christ revealed), v.16 ἀποκαλύψαι τὸν υἱὸν αὐτοῦ ἐν ἐμοί; counter-arguments 'by no means decisive'.",
+     "coverage": "Lemma note on Gal 1:12, pp. 41-43",
+     "availability": "Cross-referenced detached note p. 433 not supplied; its content unknown",
+     "notes": "Low uncertainty within extract; p.433 note is a gap."
+    },
+    {
+     "id": "M01",
+     "P": "present",
+     "X": "examined",
+     "A": "admitted",
+     "J": "qualified",
+     "quote_or_bounds": "'Da das Matthaeusevangelium hier gegenüber Markus Lukas ... einen singulären Text bietet, so liegt vielleicht die Abhängigkeit auf seiner Seite; es wäre damit zugleich die Erklärung für die Abweichung des Matthaeusevangeliums von den Synoptikern gegeben.' Also: 'Demgemäss ist es möglich, dass bereits Mt 24:30 die Stelle gedeutet hat ... So ergäbe sich ein neuer Beweis für den sekundären Charakter des Matthaeus.'",
+     "reasons": "Direction Mt dependent on Rev 1:7. Grounds: Zech+Dan combination, κόψονται πᾶσαι αἱ φυλαί, ὄψονται; Mt singular vs Mk/Lk (who lack the combination), which dependence would explain; Mt's σημεῖον read as interpreting Rev 1:7 (cross at judgment, Didache 16:6); fn: conflation not accidental.",
+     "coverage": "Lemma note on Rev 1:7, pp. 220-221",
+     "availability": "Author defers fuller discussion ('Ehe wir dieser Frage weiter nachgehen'); not supplied",
+     "notes": "Hedged ('vielleicht', 'möglich') but built upon ('neuer Beweis'); qualified vs accepted is the main uncertainty."
+    },
+    {
+     "id": "M02",
+     "P": "present",
+     "X": "not-examined",
+     "A": "admitted",
+     "J": "rejected",
+     "quote_or_bounds": "'Ob die Spuren zum Beweise einer Abhängigkeit der Apk von Mt ausreichen steht dahin (s. u.). Eine Abhängigkeit des Mt von Apk wird dagegen kaum anzunehmen sein.' Excursus p.241: 'spezielle Anklänge an Matthäus (1:7f. 3:5)'.",
+     "reasons": "No reason given specifically against Mt-uses-Rev; listed contacts (Zech+Dan, κόψονται πᾶσαι αἱ φυλαί, ὄψονται, 3:5) are direction-neutral. 1896 singularity argument and 'sekundärer Charakter des Matthaeus' dropped; σημεῖον now read 'unter Kombination mit' Mt 24:30.",
+     "coverage": "Lemma note pp. 189-190; excursus §5 pp. 240-241",
+     "availability": "'(s. u.)' target not clearly in supplied text",
+     "notes": "Revised against 1896 edition; X not-examined per packet rule."
+    },
+    {
+     "id": "M03",
+     "P": "present",
+     "X": "examined",
+     "A": "admitted",
+     "J": "rejected",
+     "quote_or_bounds": "'the close parallelism of our text, i. 7 and Matt. xxiv. 30 ... presupposes some real connection; and since the Jewish Apocalypse just referred to was written before 70 A.D., it is reasonable to conclude that the indebtedness lies on the side of our author, and that Matt. xxiv. 30 first suggested to him the combination of Zech. and Daniel'",
+     "reasons": "Real connection from ὄψεσθαι and πᾶσαι αἱ φυλαὶ τῆς γῆς (unique in NT/LXX) and shared transformation of Zech; Mt 24:29-31 from a Jewish Christian apocalypse dated before 70; Rev's author follows Dan/Zech more fully with own diction (independent translation from Hebrew); Swete's testimonia source declined.",
+     "coverage": "Note on Rev 1:7, pp. 17-19; extract opens mid-argument",
+     "availability": "Cites Swete 1906 (established); dating relies on his Eschatology pp. 379-385 (not supplied)",
+     "notes": "Reverse direction never named; P/A rest on choice of 'side'. Strict coder may code absent/none."
+    },
+    {
+     "id": "M04",
+     "P": "absent",
+     "X": "not-examined",
+     "A": "not-admitted",
+     "J": "none",
+     "quote_or_bounds": "'Mt., who also (xxiv. 30) blends Dan. vii. 13 with Zech. xii. 10, turns the sentence precisely as John does—a circumstance which increases the probability that the quotation came as it stands from a book of excerpts.'",
+     "reasons": "Parallel recognized but explained by common source (Greek version other than LXX / collection of prophetic testimonies): ἐξεκέντησαν in Aq., Th., Justin Dial. 32; Mt's identical turn of sentence.",
+     "coverage": "Lemma notes on Rev 1:7, pp. 9-10; extract begins mid-argument",
+     "availability": "not established from extract; 'both Gospel and Apocalypse' probably refers to John 19:37 in preceding text (inference)",
+     "notes": "Common-source account competes implicitly with direct dependence but neither direction is named."
+    },
+    {
+     "id": "J04-relation",
+     "P": "present",
+     "X": "examined",
+     "A": "admitted",
+     "J": "accepted",
+     "quote_or_bounds": "'The exact phrase ὁ στέφανος τ. ζ. occurs in the very similar passage, Jac. i. 12 μακάριος ἀνὴρ ὃς ὑπομένει πειρασμόν ...'",
+     "reasons": "Exact phrase; very similar passage (trial/endurance). Set among other crown-genitive phrases (Isa 28:5, Ezek, 1 Thess 2:19, 2 Tim 4:8, 1 Pet 5:4, Mart. Polyc.) as a 'familiar metaphor'.",
+     "coverage": "Lemma note on Rev 2:10, p. 32",
+     "availability": "not established from extract",
+     "notes": "OCR 'ἘΣ familiar' probably 'So familiar'."
+    },
+    {
+     "id": "J04-mediation",
+     "P": "absent",
+     "X": "not-examined",
+     "A": "not-admitted",
+     "J": "none",
+     "quote_or_bounds": "Whole lemma note on δώσω σοι τὸν στέφανον τῆς ζωῆς to start of v. 11: no statement of direct literary dependence in either direction. 'need not have been suggested by local circumstances' concerns Smyrna, not literary mediation.",
+     "reasons": "None given on mediation; stock-metaphor catalogue is at most implicit.",
+     "coverage": "Lemma note on Rev 2:10, p. 32",
+     "availability": "not established from extract",
+     "notes": "Outside this row: Bousset 1906 p.241 (M02 extract) notes Jak 1:12 parallel and states 'Eine literarische Beziehung beweisen alle diese Beobachtungen nicht'; not used to code Swete."
+    },
+    {
+     "id": "S03",
+     "P": "present",
+     "X": "examined",
+     "A": "admitted",
+     "J": "accepted",
+     "quote_or_bounds": "'The Seer has deliberately violated the rules of grammar in order to preserve the divine name inviolate from the change which it would necessarily have undergone if declined. Hence the divine name is here in the nominative.'",
+     "reasons": "Declension would change the name; classical alternative ἀπὸ τοῦ ὁ ὤν noted but author 'shows no knowledge of this construction'. Distinguished: ὁ ἦν explained as Hebraism (participle continued by finite verb), article by assimilation to other members; ἐρχόμενος for ἐσόμενος by reference to Christ's coming and author's non-use of future participle; usual 'no past participle' explanation rejected.",
+     "coverage": "Lemma note on Rev 1:4, p. 10",
+     "availability": "not established from extract",
+     "notes": "Low uncertainty."
+    },
+    {
+     "id": "Y01",
+     "P": "absent",
+     "X": "not-examined",
+     "A": "not-admitted",
+     "J": "none",
+     "quote_or_bounds": "Scope rule p.9: 'alle Folgerungen vermeiden, die ... Aufstellungen über das Verhältniss anderer neutestamentlicher Schriften, wie z. B. der Apokalypse, zu unsern Evangelien voraussetzen.' Local attribution p.201: 'Mt. 29—35 ist zum Theil poetisch amplificirt, namentlich durch Beibringung des Signals 30'. Conceptual/date p.407: 'Das Evangelium ist ungefähr gleichzeitig mit der Apokalypse entstanden, an deren Vorstellungen es auch 23, 30. 31 streift.'",
+     "reasons": "Signal at 24:30 attributed to Matthew's own amplification of source A; Revelation excluded from inference by stated method; date: Mt written immediately before 70 (εὐθέως argument); relation to Rev only 'streift' (conceptual).",
+     "coverage": "pp. 9, 201-202, 407-408",
+     "availability": "Footnote attached to 'streift' unrecoverable from OCR (unknown); '23, 30. 31' likely error for 24:30-31 (uncertain)",
+     "notes": "Moderate uncertainty: p.407 conceptual contact could be coded admitted/qualified; kept absent because candidate is literary source of wording."
+    },
+    {
+     "id": "Y02",
+     "P": "absent",
+     "X": "not-examined",
+     "A": "not-admitted",
+     "J": "none",
+     "quote_or_bounds": "'Mt hat die Mr 13 zu Grunde liegende Apokalypse noch gekannt. Vielleicht stammen aus ihr auch gewisse apokalyptische Weiterungen wie 24, 30.' The source is the reconstructed pre-70 little apocalypse (Flugblatt), not Revelation. Actual Revelation appears only as 'wie der Autor von Apk 11, 1 ff.' (attitude toward Temple).",
+     "reasons": "For reconstructed source: Mt preserves older traits (μηδὲ σαββάτῳ, εὐθέως); Mk post-70, apocalypse pre-70; 'Für die Priorität des Mt liegt gerade hier kein Beweis vor.'",
+     "coverage": "pp. 132-133 and §2 Quellenfrage on Mark 13",
+     "availability": "not established from extract",
+     "notes": "Reconstructed apocalypse present as possible source (hedged 'vielleicht'); actual Revelation absent as source."
+    }
+   ]
+  },
+  {
+   "id": "C2",
+   "rows": [
+    {
+     "id": "G02",
+     "P": "absent",
+     "X": "not-examined",
+     "A": "not-admitted",
+     "J": "none",
+     "quote_or_bounds": "Referent is the Damascus-road vision ('the vision of Jesus thrice related in the Acts'). Only mention of the book: fn 'Rev. i. 1 furnishes a prominent example of the subjective genitive' (grammatical parallel only).",
+     "reasons": "Objective genitive argued from ver.16 and Pauline usage; no reasons for the book as referent or source.",
+     "coverage": "pp. 57-59 window only",
+     "availability": "none",
+     "notes": "Low uncertainty."
+    },
+    {
+     "id": "G04",
+     "P": "absent",
+     "X": "not-examined",
+     "A": "not-admitted",
+     "J": "none",
+     "quote_or_bounds": "'a divine disclosure of a person or truth ... a personal experience, divine in its origin'; objective genitive preferred; fn ties it to the Damascus experience. Cross-reference to detached note p. 433 (content not supplied).",
+     "reasons": "None for the book as referent or source.",
+     "coverage": "pp. 41-43 window only",
+     "availability": "none",
+     "notes": "p. 433 detached note not seen."
+    },
+    {
+     "id": "M01",
+     "P": "present",
+     "X": "examined",
+     "A": "admitted",
+     "J": "qualified",
+     "quote_or_bounds": "'Da das Matthaeusevangelium hier gegenueber Markus Lukas ... einen singulaeren Text bietet, so liegt vielleicht die Abhaengigkeit auf seiner Seite'; 'moeglich, dass bereits Mt 24,30 die Stelle gedeutet hat ... neuer Beweis fuer den sekundaeren Charakter des Matthaeus'.",
+     "reasons": "Zech+Dan combination, pasai ai phylai, ophontai for epibleps, Mt singular vs Mk/Lk; Mt's deviation from the Synoptics explained.",
+     "coverage": "pp. 220-221 window; question deferred ('Ehe wir dieser Frage weiter nachgehen')",
+     "availability": "not established",
+     "notes": "Direction: Mt depends on Apk. Hedged (vielleicht/moeglich). 'seiner Seite' antecedent ambiguous but context fixes direction; OCR noisy."
+    },
+    {
+     "id": "M02",
+     "P": "present",
+     "X": "not-examined",
+     "A": "admitted",
+     "J": "rejected",
+     "quote_or_bounds": "'Ob die Spuren zum Beweise einer Abhaengigkeit der Apk von Mt ausreichen steht dahin (s. u.). Eine Abhaengigkeit des Mt von Apk wird dagegen kaum anzunehmen sein.' Excursus: 'spezielle Anklaenge an Matthaeus (1,7f. 3,5)'.",
+     "reasons": "No reason stated for the rejection in the window; contacts noted (Zech+Dan, pasai ai phylai, ophontai).",
+     "coverage": "pp. 189-190 and excursus pp. 239-241",
+     "availability": "not established",
+     "notes": "Apk from Mt: left open; Mt from Apk: kaum. Excursus sentence 'Eine literarische Beziehung beweisen alle diese Beobachtungen nicht' read as limited to the James parallels (uncertain). Fraktur OCR poor."
+    },
+    {
+     "id": "M03",
+     "P": "present",
+     "X": "examined",
+     "A": "admitted",
+     "J": "rejected",
+     "quote_or_bounds": "'the close parallelism of our text, i. 7 and Matt. xxiv. 30 ... presupposes some real connection; and since the Jewish Apocalypse just referred to was written before 70 A.D., it is reasonable to conclude that the indebtedness lies on the side of our author, and that Matt. xxiv. 30 first suggested to him the combination of Zech. and Daniel'.",
+     "reasons": "Shared opsesthai and pasai ai phylai (unique in NT/LXX); Mt xxiv contains a pre-70 Jewish Christian apocalypse (vv. 6-8, 15-22, 29-31, 34, 35) that includes v.30; Swete's testimonia suggestion considered and set aside.",
+     "coverage": "pp. 17-19 window",
+     "availability": "source apocalypse pre-70; date of Rev not stated in window",
+     "notes": "Direction: Rev indebted to Matthew's source. Mt-uses-Rev not named as a candidate; excluded by implication from the date argument. If implicit exclusion does not count, A could be not-admitted."
+    },
+    {
+     "id": "M04",
+     "P": "absent",
+     "X": "not-examined",
+     "A": "not-admitted",
+     "J": "none",
+     "quote_or_bounds": "'both Gospel and Apocalypse were indebted to a Greek version of the prophecy other than the Lxx., perhaps to some collection of prophetic testimonies'; 'Mt., who also (xxiv. 30) blends Dan. vii. 13 with Zech. xii. 10, turns the sentence precisely as John does ... increases the probability that the quotation came ... from a book of excerpts.'",
+     "reasons": "Matthew's parallel turn supports a shared excerpt source; no reason given against Mt using Rev as such.",
+     "coverage": "pp. 9-10 window",
+     "availability": "not established",
+     "notes": "Common-source explanation; direct use in either direction not discussed. 'Gospel' in the first quote is John 19:37."
+    },
+    {
+     "id": "J04-relation",
+     "P": "present",
+     "X": "examined",
+     "A": "admitted",
+     "J": "accepted",
+     "quote_or_bounds": "'The exact phrase o stephanos t. z. occurs in the very similar passage, Jac. i. 12 makarios aner hos hypomenei peirasmon, hoti dokimos genomenos lempsetai ton st. t. z. ...'",
+     "reasons": "Exact phrase match and very similar passage; contrast with thanatos; other genitive uses listed; local imagery (Smyrna games, temple garlands) considered.",
+     "coverage": "p. 32 window",
+     "availability": "not established",
+     "notes": "Low uncertainty."
+    },
+    {
+     "id": "J04-mediation",
+     "P": "absent",
+     "X": "not-examined",
+     "A": "not-admitted",
+     "J": "none",
+     "quote_or_bounds": "No statement in the window that Rev depends on James, James on Rev, or a common source; 'so familiar a metaphor need not have been suggested by local circumstances' addresses local origin only.",
+     "reasons": "None.",
+     "coverage": "p. 32 window",
+     "availability": "none",
+     "notes": "'So familiar a metaphor' could be read as implying a commonplace; coded as not addressing literary mediation."
+    },
+    {
+     "id": "S03",
+     "P": "present",
+     "X": "examined",
+     "A": "admitted",
+     "J": "accepted",
+     "quote_or_bounds": "'The Seer has deliberately violated the rules of grammar in order to preserve the divine name inviolate from the change which it would necessarily have undergone if declined. Hence the divine name is here in the nominative.'",
+     "reasons": "Classical apo tou ho on was available but author shows no knowledge of it. Other irregularities explained separately: eh as Hebraism (reproduces the Hebrew formula), article before en by parallel with other elements of the name (admitted harder), erchomenos for esomenos by reference to Christ's coming, no future participle.",
+     "coverage": "pp. 9-12 window; includes bracketed seven-spirits interpolation discussion",
+     "availability": "not established",
+     "notes": "Preservation of the name is distinguished from the explanations of other irregularities (Hebraism, theological reference, authorial habit). Low uncertainty."
+    },
+    {
+     "id": "Y02",
+     "P": "absent",
+     "X": "not-examined",
+     "A": "not-admitted",
+     "J": "none",
+     "quote_or_bounds": "'Mt hat die Mr 13 zugrunde liegende Apokalypse noch gekannt. Vielleicht stammen aus ihr auch gewisse apokalyptische Weiterungen wie 24, 30.' Canonical Apk named only as parallel in thought (Apk 11,1 ff., Temple spared), not as source.",
+     "reasons": "For the reconstructed apocalypse: Matthew kept archaic features (me sabbato, eutheos) that Mark dropped, which point to a written source Matthew knew. No reasons for the actual Revelation.",
+     "coverage": "Extract 1 (pp. 132-133) and Extract 2 (Mk 13 source discussion)",
+     "availability": "reconstructed apocalypse dated pre-70 (Caligula or early 60s); nothing established for the actual Revelation",
+     "notes": "Reconstructed pre-Markan apocalypse admitted tentatively (vielleicht) as source of 24,30 wording; actual Revelation absent."
+    },
+    {
+     "id": "Y01",
+     "P": "absent",
+     "X": "not-examined",
+     "A": "not-admitted",
+     "J": "none",
+     "quote_or_bounds": "p.9 scope rule: 'Folgerungen vermeiden ... ueber das Verhaeltniss anderer neutestamentlicher Schriften, wie z. B. der Apokalypse, zu unsern Evangelien'; p.201 local attribution: 'Dieser Mt. 29-35 ist zum Theil poetisch amplificirt, namentlich durch Beibringung des Signals 30 und der Posaune 31'; p.407: 'Das Evangelium ist ungefaehr gleichzeitig mit der Apokalypse entstanden, an deren Vorstellungen es auch 23[?],30.31 streift.'",
+     "reasons": "Scope rule disclaims conclusions on Apocalypse-Gospel relation; local attribution is Matthew's own amplification; conceptual contact and rough contemporaneity stated without direction or citation.",
+     "coverage": "pp. 9, 201-202, 407 windows",
+     "availability": "concurrent dating (Matthew written just before the catastrophe, roughly contemporary with Rev)",
+     "notes": "Conceptual relation and date present; literary source absent. OCR '23' for 24,30.31 uncertain; direction not stated."
+    }
+   ]
+  }
+ ]
+}
