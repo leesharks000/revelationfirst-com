@@ -1,6 +1,6 @@
 # RF-VALIDATION-v0.1: returns, first run (8 December 2026)
 
-**Status:** actual returns, model stratum only. No human returns. Pass III (reveal direction, compare with the prior analyst's descriptions) has not been run yet.
+**Status:** actual returns, model stratum only. No human returns. Pass III run 8 December 2026: see [PASS-III.md](PASS-III.md), which also verifies spontaneous-in-A and corrects limitation 3.
 
 ## How the run was administered
 
@@ -25,9 +25,9 @@
 
 1. **Primed, not blind.** Five of six readers (R1, R2, R3, R5, R6) and both coders report that their session context named a project arguing Revelation's priority, and that the working-directory name pointed the same way. R4 reported no recognition. Every session this operator can start inherits that context. Under HANDOFF.md these returns must not be called unprimed.
 2. **One model family.** All readers and coders are Claude models. Their agreement is not agreement between independent instruments.
-3. **Self-saved files.** The preserved A and B files are each reader's own rewrite of its response, made at the operator's request. Small drift from the message first returned is possible. R4's saved A is visibly more compact than its first return. The operator holds the first returns in the session transcript.
+3. **Self-saved files.** The preserved A and B files are each reader's own rewrite of its response, made at the operator's request. Small drift from the message first returned is possible. R4's saved A is visibly more compact than its first return. The operator held the first returns in the session transcript; after context compaction they are no longer held, so drift cannot now be checked (PASS-III.md §4).
 4. **Primary category rule.** Where a reader gave a compound rating, such as "locally preferred for Rev 1:1; seriously admissible for Gal 1:12", the table uses the first category named. The full wording is kept in local-ratings.json as `as_written`.
-5. **Spontaneous-in-A is self-reported.** It has not yet been verified against the A files.
+5. **Spontaneous-in-A is self-reported.** Verified against the A files in PASS-III.md §3: the self-reports hold; R2 and R6 under-reported L1e; several yes entries are for an undirected "either direction" candidate.
 
 ## Pass II: reception coding
 
@@ -124,6 +124,4 @@ Complete returns: 6 of 6 readers, all 32 registered candidates; there is no miss
 
 ## Still to do
 
-- **Pass III.** Reveal direction to the readers and compare their returns with the prior analyst's descriptions, recording discrepancies.
-- **Verify spontaneous-in-A.** Check each reader's self-report against its A file.
-- **Human readers.** Human readers, or readers on a non-Claude model with no project context, remain the outstanding blind stratum.
+See PASS-III.md §5. The blind stratum (humans, or a non-Claude model with no project context) is deferred by Lee, 8 December 2026.

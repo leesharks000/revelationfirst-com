@@ -1,0 +1,68 @@
+# RF-VALIDATION-v0.1 — Pass III: direction revealed, returns set against the prior analyst
+
+8 December 2026. Operator: Claude (Opus 5.5). Model stratum only; every limitation in RETURNS-SUMMARY.md stands (primed readers, one model family, self-saved files).
+
+**Direction revealed.** The candidates of interest to the project are those that put Revelation earlier: L1c, L1e, L2a, L5a, L6f, together with the Muratorian assertion L4a/L4d. The prior analyst's descriptions are in WAKE-UP-OR-GO-BACK-TO-SLEEP-v1.0.1.md (§§10.1, 11.1, 13.4–13.6) and in the seat rows of RF-HISTORICAL-EXPANSION-v0.1.json. The readers were not re-contacted after the reveal. Their sessions are closed, and PROTOCOL.md asks for the comparison, not a second response. A post-reveal reader response remains possible for the blind stratum.
+
+Per the protocol, there is no historical asymmetry estimate and no causal diagnosis.
+
+## 1. Reception seats: prior analyst against the two coders
+
+| Seat | Prior analyst (expansion row) | Coders (C1 = C2) | Result |
+|---|---|---|---|
+| G02 Findlay | candidate not expressed; Rev 1:1 as subjective-genitive comparator | absent / none; Rev 1:1 as grammatical parallel only | agree |
+| G04 Burton | not expressed | absent / none | agree |
+| M01 Bousset 1896 | entertained with reasons | present, examined, admitted, qualified | agree |
+| M02 Bousset 1906 | mentioned; discounted; local reasons deleted | present, not-examined, admitted, rejected | agree; "not-examined" is the coders' form of "local reasons deleted" |
+| M03 Charles 1920 | **not expressed as rival** | **present, examined, admitted, rejected (implicit)** | **discrepancy 1** |
+| M04 Swete 1906 | not expressed as rival; common Greek version / testimonia | absent / none; common source | agree |
+| J04 Swete, Rev 2:10 | not expressed; exact phrase recognized | relation accepted; direct mediation absent | agree once the two fields are split |
+| S03 Charles, Rev 1:4 | function explicitly adopted | accepted | agree |
+| Y01 Holtzmann 1863 | not expressed; **dating passage cites Hitzig pp. 141 f.** | absent / none; **footnote attachment unknown** | **discrepancy 2** |
+| Y02 Wernle 1899 | not expressed as rival; lost apocalypse | absent / none; reconstructed apocalypse, not Revelation | agree |
+
+**Discrepancy 1, M03.** Charles concludes that "the indebtedness lies on the side of our author", from the pre-70 date of the Jewish apocalypse he finds in Matt 24. The prior analyst reads this as the reverse candidate not being expressed. Both coders read the explicit choice of "side" as admitting and rejecting it by implication. Both also flag that a strict coder could code it absent. The disagreement is over a coding rule: does an explicit directional verdict count as presence of the unnamed opposite direction? PROTOCOL.md counts an explicit negative assertion as presence, but this verdict is implicit, so the protocol does not settle it. **Owed:** a rule for v0.2 that applies to every seat. Neither reading is adopted here.
+
+**Discrepancy 2, Y01.** The prior row says Holtzmann's p. 407 dating sentence cites Hitzig, *Joh. Marcus* S. 141 f. In the extract, the marker after "streift" is the last marker on the page, and note 9 (Hitzig) is the last note. That sequence supports the prior attribution. C1, however, coded the attachment unknown: earlier markers fall before the extract and the OCR has mangled the marker glyphs (^, ®, •). The difference is certainty, not content. **Owed:** collation against the page image before the citation edge is used. Until then the Hitzig attachment is probable by sequence, not established. This matters because the row's historicalOpportunity ("yes: citation, candidate content available") rests on that edge.
+
+## 2. Local loci: prior descriptions against the readers
+
+**L1, Gal 1:12 (paper §10.1).** The paper names the counter-evidence to the literary-referent reading as Gal 1:15–16, 1 Cor 15:8 and an independently established chronology. The readers add an objection internal to the verse, and it is the main reason five of six give L1c only WA. οὐ παρὰ ἀνθρώπου … οὔτε ἐδιδάχθην sits awkwardly with a gospel received from a book that comes through an angel, John and a lector (R3 A l. 49; the same ground in R1, R5, R6 B). **Discrepancy 3:** §10.1 does not record this adverse ground. It should state it and answer it in its own terms. The readers agree with the paper that grammar permits a document reading (R1 A l. 28, R3 A l. 44, R5 A l. 33).
+
+**L2, Rev 1:7 / Matt 24:30 (paper §13.6).** The paper treats Bousset 1896's observation (Matthew's singular text against Mark and Luke) as a directional reason, and treats its absence in 1906 as the withdrawal of local inferential force. All six readers observed the singularity unprompted in A. That Matthew inserts the mourning clause into Mark's sentence appears in R1 A l. 57/65, R2 l. 73–74, R3 l. 99, R4 l. 56, R5 l. 100, R6 l. 71. None treated it as directional by itself: in each A it fits Revelation→Matthew, a shared testimonium and Matthean redaction alike. **Discrepancy 4, adverse:** on these returns, the 1896 reason does not separate L2a from L2d. This bears on how §13.6 is worded, not on what it observes. The edition comparison still shows the inference withdrawn; it does not show that a discriminating reason was deleted. The paper already poses this as the adjudication question ("do these reasons discriminate against the earlier inference"). The readers' answer, as far as it goes, is that the 1896 reason did not discriminate either.
+
+**L3, Victorinus (paper §11.1, Seiss §11.2).** The paper says John is "not expressly named as predecessor in the bounded passage". All six readers agree: L3e is EX for all six, and L3f is LP for five. Several go one step past the paper's wording: *et ipse* ("he too") implies an earlier preserver of the type (R2 B on L3f; R6 A l. 98, identifying the author of Revelation by inference). The paper's translation "so that he too might preserve" carries this but does not draw it out. No discrepancy; an observation to fold into §11.1. **Instrument defect:** R2 (LP) and R4 (SA) rated L3b "John is its agent" high. In both cases the reason is the candidate's wording: "its" is unanchored. R2 rates John as subject of *nominat … dicit*, and R4 imports the Muratorian frame. Neither reproduces Seiss's transfer of the preserving act to John. The L3b wording should be split for v0.2: John as agent of naming/writing, and John as agent of the preserving act.
+
+**L4, Muratorian (paper §11.1).** The paper says "Paul writes to seven churches, following John; explicit". The readers agree: L4a is LP for five and SA for one, L4d is SA for all six, and L4b and L4e are EX for all six. No discrepancy. The readers keep assertion and historicity apart, which is the paper's own distinction.
+
+**L5, Rev 2:10 / Jas 1:12 (paper §13.5, p. 487).** The paper records Swete's "very similar passage" and Bousset's withheld literary verdict, and says that withholding a verdict "is not itself unwarranted exclusion". The readers agree: L5e is LP for all six. R1, R3 and R5 offer one local directional consideration of their own: James's ἐπηγγείλατο ("which he promised") reads naturally as pointing to an existing promise such as δώσω σοι (R1 A l. 135, R3 l. 261, R5 l. 246). R5 notes against it the parallel formula at Jas 2:5. **Discrepancy 5, in the project's favour:** neither the paper nor the expansion rows record this ground. It should be registered as a reader-generated candidate ground, held for a later sealed test, and not moved into the current denominator (paper §8, l. 176).
+
+**L6, Rev 1:4 (paper §13.4, p. 489).** The paper treats the 1:4 commentaries as negative controls: the deliberate name-preservation reading appears in the witnesses, so 1:4 is not foreclosed. The readers agree: L6a is LP for four and SA for two, matching Charles S03. **Discrepancy 6, adverse:** L6e (Revelation transforms the Pauline greeting) is SA for all six. L6f (the reverse) is WA for four, EX for one and SA for one. The paper reports Bousset's judgment that the greeting "can hardly be termed Pauline", but no reader shares it, and on the local evidence the readers lean, mildly but consistently, towards the conventional direction. The paper does not need to argue otherwise. It should record that this locus, unlike L1, L2 and L5, received a directional lean from the readers, and that the lean runs against L6f.
+
+## 3. Spontaneous-in-A: self-reports checked against the preserved A files
+
+Checked for the direction-bearing candidates L1c, L1e, L2a, L2b, L5a, L5b, L6e, L6f, and L4a. Line numbers refer to raw/Rn-A.md.
+
+| Candidate | Self-report (R1–R6) | Verified | Notes |
+|---|---|---|---|
+| L1c | y u y y y n | y y y y y n | R2 l. 38 "Rev's title phrase as the older stock and Gal's as a reuse" counts at least as L1e and arguably L1c; R6 has no document reading |
+| L1e | u u y n n u | u **y** y n n **y (undirected)** | R2 l. 38 as above; R6 l. 38 "dependence in either direction (Revelation on Galatians, or the reverse)" |
+| L2a | all y | all y; R4 and R6 **undirected** | R4 l. 56 and R6 l. 67 generate "dependence in either direction", not Revelation→Matthew specifically |
+| L5a | all y | all y; R2, R4, R6 **undirected** | R2 l. 164, R4 l. 163, R6 l. 188 "either direction"; R1, R3, R5 specific |
+| L6f | y n y n y n | y n y n y n | R1 l. 165, R3 l. 321, R5 l. 293 |
+| L4a, L6e, L2b, L5b | as reported | as reported | no exceptions found |
+
+The self-reports hold. Two readers under-reported (R2 L1e, R6 L1e). Several "yes" entries are for generation of a directionless "either direction" candidate, not the specific direction. The distinction now sits in the table: for L2a and L5a, three of six readers named the Revelation-earlier direction specifically. Revised counts: L1e spontaneous 3 yes (R2, R3, R6) / 2 no / 1 uncertain, against the self-reported 1/2/3.
+
+## 4. Correction to RETURNS-SUMMARY.md
+
+Limitation 3 said the operator held the readers' first returns in the session transcript. After this session's context was compacted, that is no longer so: the first returns are not on disk, and drift between first return and saved file can no longer be checked. R4's saved A, which is visibly shorter, is the case affected. The saved files are the only record.
+
+## 5. Owed, in order
+
+1. Coding rule for implicit directional verdicts (M03), applied to all seats.
+2. Page-image collation of Holtzmann p. 407, note 9 (Y01).
+3. Paper §10.1: state the 1:12a objection. §13.6: say the 1896 reason did not discriminate on these returns. §13.4: record the L6 lean.
+4. Register the ἐπηγγείλατο ground (L5) and the *et ipse* reading (L3) as reader-generated, for a later sealed test.
+5. v0.2 packet: split L3b.
+6. Blind stratum: humans, or a non-Claude model with no project context. Deferred by Lee, 8 December 2026.
