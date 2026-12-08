@@ -132,6 +132,18 @@ These are stem counts and have not been reviewed instance by instance. σωτή�
 | 2.5.3 | **The paradox.** A Cretan prophet says Cretans always lie, and the letter certifies it. Read with Josephus behind it, the native witness is true when in Roman custody. | reading |
 | 2.5.4 | **Titus defends the prophet's honour.** On the fulfilment, Titus urged that the chain be cut with an axe and not merely unfastened, so Josephus would carry no mark of having been bound (War IV.628–629). | M |
 
+### 2.6 Paul as the Josephus heteronym in Vespasian's holdings
+
+**Lee, 2026-12-08 00:18:** "so speculating on titus ... paul is then the josephus heteronym proselytizing, administering, and going between among vespasians holdings." This is speculation, and recorded as such.
+
+| # | Relation | Status |
+|---|---|---|
+| 2.6.1 | **Going between.** Paul's own account is of journeys among cities and provinces: Galatia, Macedonia, Achaia, Asia, with Crete and Nicopolis in Titus and Dalmatia in 2 Tim 4:10. At the siege, Josephus's office is the go-between: Titus's interpreter, sent to the walls to speak to his own people (War V.361 and following). | M |
+| 2.6.2 | **Administering.** Elders appointed city by city (Titus 1:5); orders and delegates (Artemas, Tychicus, Zenas the νομικός, Apollos, 3:12–13); the provinces of the Pastorals (Crete, Ephesus, Macedonia, Dalmatia) are imperial ground. | V (Titus) |
+| 2.6.3 | **Proselytizing.** Paul is the apostle to the nations who removes circumcision as the condition of entry (Gal 2:3: Titus "not compelled to be circumcised"). Philip's first line is the proselyte (§1.1.5). | V (Gal) / T (Philip) |
+| 2.6.4 | **The name.** Saul becomes Paul, Παῦλος, *Paullus*, a Roman cognomen, at the moment he is before a Roman governor, Sergius Paulus, proconsul of Cyprus (Acts 13:7–12): the name change is staged at a Roman official's side. Josephus takes the patron's name, Flavius. | V (Acts) / M |
+| 2.6.5 | **Who reckons whose orders.** In Titus the "I" gives the orders and the young man in command carries them out (§2.3). On Lee's reading the letter voices Vespasian's orders through the go-between, so the "I" of the Pastorals is the heteronym speaking for the absent ruler. | reading |
+
 ---
 
 ## 3. Rabbinic tradition codes Josephus as John
