@@ -1,8 +1,10 @@
-# The Relations Ledger: working file v0.4
+# The Relations Ledger: working file v0.5
 
 Opened 5 December 2026 from the relations hologram (#1813 v1.1). This is a working file. It is not a deposit and is not to be deposited without the author's word.
 
 The author's words are quoted with spelling corrected at the author's request (18:36); the wording is unchanged.
+
+**v0.5 (8 December, about 03:15).** Adds §6, incipit citations: places where a book may be named by its opening words, entered as relations of reference with no direction verdict. The author, 03:11: "for now lets record it in the relations ledger".
 
 **v0.4 (6 December, about 04:40).** Layer W is at WHOLE-MAP v0.3: Thomas and the scrolls enter through the two instruments that calibrate (MAP-TS-03 as TS3, THO-03 as THO3), and the map grows from 145 texts to 439. Layer D now holds its first instrument, the recognition arrow, as **a marked instrument, not calibrated**: it fails its controls (RA-CTL-01). §1 and §5 are rewritten accordingly. The ledger is the working hub of #1813 v2.0, which is drafted from it. The author, 03:51: "it is more of a total nt + extended lit relations, and it needs to include all its files as attachments, that will be our working hub".
 
@@ -138,3 +140,28 @@ The order is now WHOLE-MAP §4. Item 1 of v0.2 (a symmetric search) is three-qua
 2. Thomas into CFG and PHR: by its Greek loanwords now, and by a Coptic–Greek bridge if a Sahidic NT is seated (§4.2).
 3. A null of each cell's own size in every layer (§4.4).
 4. Carried from v0.2: one scheme of operators across T; and R2 joined to R1 by locus.
+
+## 6. Incipit citations (opened 8 December 2026)
+
+These are places where a phrase may name a book by its opening words. The convention, naming a work by its first words, is collated in #1823 §3.7. The relation entered is reference by title. Under §0 no direction is entered; the order a reference would imply is a consequence, recorded as such. Greek is from the seated Nestle 1904 (`data/corpora/gnt-nestle1904`). Patristic lines are from the seated corpora named. "Archive" says whether a deposit already reads the place as a citation, checked by text search of the deposited texts and this repository; the commentary record at each place has not yet been read.
+
+The occasion: Gal 1:12 (#1823), clarified by #1837 as citation by first line. The author, 01:26: "that is a citation by first line. citing a book. according to the same convention by which everyone else cites books". Asked at 02:50: "are there other examples of citing books like this in scripture that have gone unnoticed?"
+
+| # | Place | Words | Title it would name | Received reading | Archive |
+|---|---|---|---|---|---|
+| I1 | Gal 1:12 | δι' ἀποκαλύψεως Ἰησοῦ Χριστοῦ | Ἀποκάλυψις Ἰησοῦ Χριστοῦ (Rev 1:1) | an event of revelation | read as citation: #1823; #1837 |
+| I2 | 1 Pet 1:7 | εὑρεθῇ εἰς ἔπαινον καὶ δόξαν καὶ τιμὴν ἐν ἀποκαλύψει Ἰησοῦ Χριστοῦ | the same, anarthrous, dative after ἐν | the parousia | #1823 registers it only as a place of the exact phrase on a commentator's page |
+| I3 | 1 Pet 1:13 | τελείως ἐλπίσατε ἐπὶ τὴν φερομένην ὑμῖν χάριν ἐν ἀποκαλύψει Ἰησοῦ Χριστοῦ | the same | the parousia | not read as citation; #1823 notes only its absence from the commentator's page |
+| I4 | Phil 4:15 | ὅτι ἐν ἀρχῇ τοῦ εὐαγγελίου, ὅτε ἐξῆλθον ἀπὸ Μακεδονίας | Ἀρχὴ τοῦ εὐαγγελίου Ἰησοῦ Χριστοῦ (Mark 1:1) | "at the beginning of the gospel", a time | none |
+| I5 | 1 Clem 47:1–2 | Ἀναλάβετε τὴν ἐπιστολὴν τοῦ μακαρίου Παύλου τοῦ ἀποστόλου. τί πρῶτον ὑμῖν ἐν ἀρχῇ τοῦ εὐαγγελίου ἔγραψεν; | the same | a time in Paul's mission | none (seated: `clement-of-rome-greek/text/1-clement.txt` l. 661) |
+| I6 | Rom 2:16; Rom 16:25; 2 Tim 2:8 | κατὰ τὸ εὐαγγέλιόν μου | a gospel book, in the form of the gospel titles (Εὐαγγέλιον κατὰ …) | Paul's preaching | none |
+| I7 | Eusebius, HE III.4.7 | φασὶν δ' ὡς ἄρα τοῦ κατ' αὐτὸν εὐαγγελίου μνημονεύειν ὁ Παῦλος εἴωθεν, ὁπηνίκα ὡς περὶ ἰδίου τινὸς εὐαγγελίου γράφων ἔλεγεν κατὰ τὸ εὐαγγέλιόν μου | Luke's gospel, read as named by I6 | an ancient witness reporting I6 read as a book citation | none (seated: `eusebius-historia-ecclesiastica-lake`, book 3, ch. 4, §7) |
+
+Notes, as observations:
+- **I2, I3.** The phrase is Rev 1:1's title in the case ἐν requires, as Gal 1:12 has it in the case διά requires. At I3, φερομένην ὑμῖν is present: the grace "being carried to you". 1 Peter's addressees are Pontus, Galatia, Cappadocia, Asia and Bithynia (1:1). The other places of the phrase family are articular or carry κυρίου (1 Cor 1:7; 2 Thess 1:7; 1 Pet 4:13); they are not entered.
+- **I4, I5.** Mark's incipit is Ἀρχὴ τοῦ εὐαγγελίου Ἰησοῦ Χριστοῦ. At I5 the phrase stands in a sentence about taking up a letter and what was written in it.
+- **I6, I7.** An ancient reading in which Paul names a book is attested and reported by Eusebius ("they say"). It does not survive into the received reading of the verses.
+- **Controls, recognized.** Matt 1:1 Βίβλος γενέσεως Ἰησοῦ Χριστοῦ is read as taking Genesis's formula (Gen 2:4; 5:1), and John 1:1 Ἐν ἀρχῇ as taking Genesis's incipit. Matthew, Mark and Revelation each open in the form *X Ἰησοῦ Χριστοῦ*. Where the book named would be Genesis, the reading by title is received; at I1–I6 it is not. That difference is what #1838 is built to measure.
+
+Owed: the seated commentaries read at I2–I6, under #1838's coordinates (P/X/A/J); the commentary record at I7; and the reading of each place as a place.
+
