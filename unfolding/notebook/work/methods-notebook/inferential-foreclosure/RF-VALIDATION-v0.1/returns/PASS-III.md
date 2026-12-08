@@ -78,7 +78,7 @@ Checked for the direction-bearing candidates L1c, L1e, L2a, L2b, L5a, L5b, L6e, 
 | L6f | y n y n y n | y n y n y n | R1 l. 165, R3 l. 321, R5 l. 293 |
 | L4a, L6e, L2b, L5b | as reported | as reported | no exceptions found |
 
-The self-reports hold. Two readers under-reported (R2 L1e, R6 L1e). Several "yes" entries are for generation of a directionless "either direction" candidate, not the specific direction. The distinction now sits in the table: for L2a and L5a, three of six readers named the Revelation-earlier direction specifically. Revised counts: L1e spontaneous 3 yes (R2, R3, R6) / 2 no / 1 uncertain, against the self-reported 1/2/3.
+The self-reports hold. Two readers under-reported (R2 L1e, R6 L1e). Several "yes" entries are for generation of a directionless "either direction" candidate, not the specific direction. The distinction now sits in the table: for L2a, four of six readers named the Revelation-earlier direction specifically (R1, R2, R3, R5; R4 and R6 undirected); for L5a, three of six (R1, R3, R5; R2, R4 and R6 undirected). Corrected 8 December 2026: an earlier wording gave three for L2a, inconsistent with the table; LABOR flagged it in v1.0.3 of the paper. Revised counts: L1e spontaneous 3 yes (R2, R3, R6) / 2 no / 1 uncertain, against the self-reported 1/2/3.
 
 ## 4. Correction to RETURNS-SUMMARY.md
 
