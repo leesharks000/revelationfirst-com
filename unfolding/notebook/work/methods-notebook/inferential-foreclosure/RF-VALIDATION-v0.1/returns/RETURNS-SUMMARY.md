@@ -111,7 +111,7 @@ Complete returns: 6 of 6 readers, all 32 registered candidates; there is no miss
 - **Adverse to a strong Revelation-first reading.**
   - No reader found a local feature that fixes the direction of dependence for L1, L2, L5 or L6.
   - L5e ("insufficient directional evidence") is locally preferred by all six.
-  - L1c (Gal 1:12 refers to the book) is weakly admissible for five of six. The readers' stated reason is the "not from a human" and "taught" contrast together with the event narrative of 1:15–17.
+  - L1c (Gal 1:12 refers to the book) is weakly admissible for five of six. The readers' stated reason is the "not from a human" and "taught" contrast together with the event narrative of 1:15–17. PASS-III.md §2 codes this as a reader premise that fails: it imports Revelation's angel-and-John chain into Paul's phrase.
 
 ## Files
 
@@ -124,4 +124,4 @@ Complete returns: 6 of 6 readers, all 32 registered candidates; there is no miss
 
 ## Still to do
 
-See PASS-III.md §5. The blind stratum (humans, or a non-Claude model with no project context) is deferred by Lee, 8 December 2026.
+See PASS-III.md §5. PASS-III.md also records Lee's ruling on blinding: human readers in this field are never blind, so human returns are not the reference standard.
