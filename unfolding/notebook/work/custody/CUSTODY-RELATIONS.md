@@ -1,0 +1,180 @@
+# Custody Relations — working notebook
+
+**Status:** working document, not deposited. Opened 2026-12-07 (23:13 ET) at Lee Sharks's direction: "working doc for recording relations. Philip and rev. rabbinic tradition and josephus/john. titus. and josephus' preexisting prophetic and literary credentials."
+
+**Frame.** The Revelation First programme's working timeline (Lee, 2026-12-07 16:33): Revelation before the destruction, organizing resistance; the gospels written in captivity. The Josephus Thesis (#1759): John of Zecharias, author of Revelation, also known as Josephus. This notebook records relations as they are found. It does not assign direction beyond Revelation first (ledger method, 2026-12-05 14:50).
+
+**Status key for each relation:**
+- **V**: verified against a seated text, which is named.
+- **M**: locus given from memory; still to be verified.
+- **T**: read in translation only; the original has not been checked.
+
+Lee's words are quoted as he wrote them.
+
+---
+
+## 1. Philip and Revelation's seven
+
+**Lee, 22:21:** "Philip reads less like a gospel than an epistle." **22:27:** "does it map onto any of revelation's seven?"
+
+**Text used:** Gospel of Philip (NHC II,3), in Isenberg's English as edited by the Gnostic Society Library, pasted by Lee. That page says Brill has asserted copyright on the translation, so it is **not seated**. Under the originals rule, the seat is the Coptic. Every row in §1 is **T**.
+
+**Lee, 22:27:** "i want to think on philip a bit first." The section is held for his reading and is not folded into any paper.
+
+### 1.1 Epistle form
+
+| # | Feature | Philip (Isenberg) | Comparandum | Status |
+|---|---|---|---|---|
+| 1.1.1 | Speaks as "we" and "I" | "When we were Hebrews… when we became Christians"; "Let us sow"; "God forbid that I be found in there!"; "let each one of us dig down" | letter address throughout | T |
+| 1.1.2 | Corrects named positions | "Some said, 'Mary conceived by the Holy Spirit.' They are in error"; "Those who say that the Lord died first… are in error"; "both of them are at fault" | 1 Cor 15 (resurrection parties) | T |
+| 1.1.3 | 1 Corinthians subjects | resurrection of the flesh with 1 Co 15:50 quoted; eucharist; marriage and "defilement"; "Love builds up" | 1 Co 8:1 quoted in place; 1 Co 9:19 (free one enslaved through love) | T |
+| 1.1.4 | Galatians legal logic | opens on the slave and the son-heir; "the son himself, so long as he is small, is not entrusted… when he becomes a man, his father gives him all" | Gal 4:1–2, 4:7 | T |
+| 1.1.5 | Hebrew / proselyte / circumcision | first line on the proselyte; Abraham's circumcision read as "it is proper to destroy the flesh" | Galatians throughout | T |
+| 1.1.6 | Named apostle in third person | "Philip the apostle said…" (Joseph the carpenter, the cross) | letter naming the authority it invokes | T |
+
+### 1.2 Philadelphia (Rev 3:7–13)
+
+| # | Rev 3:7–13 | Philip | Status |
+|---|---|---|---|
+| 1.2.1 | 3:12 "I will write on him the name of my God… and my own new name" | "the name which the Father gave to the Son… the Son would not become Father unless he wore the name of the Father" | T |
+| 1.2.2 | 3:7–8 opens and none shuts / shuts and none opens; the open door; 3:12 "he shall go out no more" | "some came from a place they were no longer able to enter, and they went where they were no longer able to come out… Those who went in, he brought out, and those who went out, he brought in" | T |
+| 1.2.3 | 3:12 pillar in the temple; new Jerusalem descending | the three buildings in Jerusalem; Holy of Holies = bridal chamber; veil torn "for it was fitting for some from below to go upward"; "I came to make the things below like the things above" | T |
+| 1.2.4 | 3:9 "those who say they are Jews and are not" | "When we were Hebrews…"; "He who has received something other than the Lord is still a Hebrew"; "No Jew […] has existed"; "the true race", "the chosen people" | T |
+| 1.2.5 | 3:8 "you have not denied my name" | "If you say, 'I am a Christian,' the […] will tremble"; the name borrowed at interest vs. held as a gift | T |
+| 1.2.6 | 3:8 "you have little power" | "the manifest things of truth… are weak and despised"; "lowly types and forms of weakness" | T |
+| 1.2.7 | φιλαδελφία (brotherly love) | "the son gets brothers for himself, not sons"; the kiss, "conception from the grace which is in one another"; "Love builds up" | T |
+| 1.2.8 | Philadelphia receives no rebuke | Philip as the Nag Hammadi text the received story finds hardest to call heretical | reading |
+| 1.2.9 | the sound Philip / Philadelphia (held loosely) | the earliest tradition places Philip and his virgin prophesying daughters at Hierapolis in the Lycus valley (Acts 21:9; Polycrates in Eusebius HE III.31.3); Philip's "virgin whom no power defiled" | M |
+
+### 1.3 The seven promises to the one who conquers
+
+| Church | Promise | Philip | Status |
+|---|---|---|---|
+| Ephesus 2:7 | tree of life in God's paradise | the two trees of Paradise; "the Tree of Life is in the middle of the Garden… from the olive tree… the chrism" | T |
+| Smyrna 2:11 | not hurt by the second death | "he rose up first and then died"; the middle "is death"; resurrection received while living | T |
+| Pergamum 2:17 | hidden manna; white stone; a new name no one knows but the receiver | "he brought bread from heaven"; "those who have this name know it, but they do not speak it. But those who do not have it do not know it"; 72 colours brought out all white | T |
+| Thyatira 2:26–28 | authority over the nations; the morning star | the perfect man ploughs by submissive powers, rules "the 'tame' ones and the 'wild' ones"; the perfect light | T |
+| Sardis 3:4–5 | white garments; undefiled; name not blotted out | rising clothed, not naked; "the garments are better than those that put them on"; clothed in perfect light | T |
+| Philadelphia 3:12 | pillar; the Father's name; the city; the new name | §1.2 | T |
+| Laodicea 3:21 | sit with me on my throne as I with my Father | "the Father was in the Son and the Son in the Father"; "you saw the Father, you shall become Father"; the heir given all | T |
+
+**Working reading (Claude, not ruled).** Philip turns the seven conquerors' promises into a sacramental programme: baptism, chrism, eucharist, redemption and bridal chamber. It takes its argument (name, door, temple, Jew) from the body of the Philadelphia letter. If that holds, the epistle form comes from writing inside one of the seven letters.
+
+**Open:**
+- (a) Check every row against the Coptic.
+- (b) Pergamum and Sardis are nearly as strong as Philadelphia. Test whether Philip's sequence follows the order of the promises anywhere, or whether the promises are scattered through it.
+
+### 1.4 Philip and the Temple portents
+
+| # | Relation | Status |
+|---|---|---|
+| 1.4.1 | Philip: "the veil was rent from top to bottom… this house will be left desolate, or rather will be destroyed"; the Holy of Holies opened to those below. The historians: the shrine's doors open by themselves before the fall (War VI.293; Hist. V.13). The same sign, kept by the other custody. | T / M |
+
+---
+
+## 2. Titus
+
+**Lee, 22:42:** "is it just me or does Titus read as so roman its painful?" **22:51:** "its how you talk to a teenager in command." **22:57:** "or josephus playing aristotle to Alexander - instructing him in greek, relaying vespasians orders in anticipation of his return." **23:01:** "josephus was widely regarded as the preeminent prophet."
+
+**Seated text:** Nestle 1904 (alexanarch data/corpora/gnt-nestle1904/text/).
+
+### 2.1 Civic and imperial vocabulary: stem counts
+
+These are stem counts and have not been reviewed instance by instance. σωτήρ excludes σωτηρία. **V** (Nestle 1904, counted 2026-12-07).
+
+| Book | Words | σωφρ- | σωτήρ | ἐπι/ἐπε-φαν- | ὑγιαιν- |
+|---|---|---|---|---|---|
+| Titus | 796 | 6 | 6 | 3 | 4 |
+| 1 Tim | 1,927 | 3 | 3 | 1 | 2 |
+| 2 Tim | 1,486 | 1 | 1 | 3 | 2 |
+| Romans | 8,396 | 1 | 0 | 0 | 0 |
+| 1 Cor | 8,131 | 0 | 0 | 0 | 0 |
+| Galatians | 2,675 | 0 | 0 | 0 | 0 |
+| Revelation | 11,047 | 0 | 0 | 0 | 0 |
+
+### 2.2 Relations
+
+| # | Relation | Status |
+|---|---|---|
+| 2.2.1 | **Imperial address of God.** Saviour ×6; grace "appeared" (ἐπεφάνη 2:11, 3:4); the "appearing" (ἐπιφάνεια) "of our great God and Saviour" (2:13); χρηστότης and φιλανθρωπία of God our Saviour (3:4). 3:4–7 reads as an accession inscription. | V (Greek) |
+| 2.2.2 | **Roman civic virtue.** σωφροσύνη in every station (1:8; 2:2, 4, 5, 6, 12); σεμνότης (2:2, 7). | V |
+| 2.2.3 | **Provincial administration.** "appoint elders city by city as I directed you" (1:5, διεταξάμην); household codes; slaves not to pilfer (2:9–10); "be subject to rulers and authorities, obey" (3:1, ἀρχαῖς ἐξουσίαις ὑποτάσσεσθαι, πειθαρχεῖν). | V |
+| 2.2.4 | **The circumcision silenced.** "especially those of the circumcision… must be muzzled" (ἐπιστομίζειν, 1:10–11); "Jewish myths" (1:14). Compare Rev 3:9. | V |
+| 2.2.5 | **The provincials as beasts.** "Cretans are always liars, evil beasts (κακὰ θηρία), idle bellies" (1:12); Crete governed with Cyrene; Cyrene the seat of the Jewish revolt of 115–117 (Dio LXVIII.32, cited in #1836). | V (Greek) / M (Dio) |
+| 2.2.6 | **The addressee's name.** Titus: in Gal 2:3, the Greek "not compelled to be circumcised"; in the Flavian frame, destroyer of the Temple and patron who signed Josephus's *War* with his own hand and ordered it published (Life 363). Josephus married a Jewish woman who had lived on Crete (Life 427). | V (Gal) / M (Life) |
+
+### 2.3 Register: "how you talk to a teenager in command"
+
+| # | Relation | Status |
+|---|---|---|
+| 2.3.1 | **The posting.** "This is why I left you (ἀπέλιπόν σε) in Crete, that you might put right what remained (τὰ λείποντα ἐπιδιορθώσῃ)… as I directed you (διεταξάμην)" (1:5). Compare Vespasian leaving Titus, with picked forces, to finish Judaea while he went to take the empire (War IV.658). | V / M |
+| 2.3.2 | **Placed among the young.** "Urge the younger men (τοὺς νεωτέρους) to self-control, in all things showing yourself (σεαυτὸν) a model" (2:6–7); "my true child" (γνησίῳ τέκνῳ, 1:4). | V |
+| 2.3.3 | **Coaching on bearing.** Integrity, gravity, sound speech "that cannot be condemned, so that the opponent may be put to shame" (2:7–8). | V |
+| 2.3.4 | **Authority given, youth unnamed.** "Speak these things, exhort and rebuke with all command (μετὰ πάσης ἐπιταγῆς); let no one disregard you (μηδείς σου περιφρονείτω)" (2:15). Compare 1 Tim 4:12, "let no one despise your youth (μηδείς σου τῆς νεότητος καταφρονείτω)". Titus has the same sentence without the word. | V |
+| 2.3.5 | **Historical age.** Titus was in his late twenties at Jotapata and about thirty at the siege. "Teenager" names the register. | M |
+
+### 2.4 The tutor to the prince: Josephus as Aristotle to Alexander
+
+| # | Relation | Status |
+|---|---|---|
+| 2.4.1 | **The genre already identified.** Fiore (1986): the Pastorals beside Isocrates' paraenesis to young rulers (To Nicocles, To Demonicus). L. T. Johnson: 1 Timothy and Titus as *mandata principis* (instructions to a delegate taking up a province). Lee's reading combines the two: the tutor's voice carrying the absent ruler's mandate. | M (scholarship) |
+| 2.4.2 | **Aristotle's advice on subject peoples.** Lead the Greeks ἡγεμονικῶς, rule the barbarians δεσποτικῶς; care for the one as friends and kin, deal with the other as with animals or plants (Plutarch, De Alex. fort. 329b). Titus: σωφροσύνη inside; the Cretans κακὰ θηρία; the circumcision muzzled. | M (Plutarch) / V (Titus) |
+| 2.4.3 | **The anticipated return.** "When I send Artemas or Tychicus to you, hurry to come to me at Nicopolis, for I have decided to winter there" (3:12). Nicopolis was Augustus's victory city for Actium. | V / M |
+| 2.4.4 | **The insider as tutor.** What the letter teaches is what a Jewish adviser in Roman service knows: the circumcision party, "Jewish myths", how a Jewish population is turned. At the siege Josephus was Titus's interpreter and go-between. | M |
+| 2.4.5 | **"Instructing him in greek."** Josephus says his Greek pronunciation stayed weak (Ant. XX.263) and that he wrote *War* in Greek with helpers, συνεργοί (Ap. I.50). Titus was trained in Greek and Latin (Suetonius, Titus 3). So the Greek is workshop Greek, which fits the custody model. | M |
+
+### 2.5 The prophet's position
+
+| # | Relation | Status |
+|---|---|---|
+| 2.5.1 | **The one prophet Titus quotes.** "One of them, their own prophet (ἴδιος αὐτῶν προφήτης), said… This testimony is true (ἡ μαρτυρία αὕτη ἐστὶν ἀληθής)" (1:12–13): a native seer testifying against his own people, certified as true. | V |
+| 2.5.2 | **The Johannine certification formula.** "we know that his testimony is true" (ἀληθὴς αὐτοῦ ἡ μαρτυρία ἐστίν, John 21:24); "his testimony is true" (ἀληθινὴ αὐτοῦ ἐστιν ἡ μαρτυρία, 19:35); "you know that our testimony is true" (3 John 12). | V |
+| 2.5.3 | **The paradox.** A Cretan prophet says Cretans always lie, and the letter certifies it. Read with Josephus behind it, the native witness is true when in Roman custody. | reading |
+| 2.5.4 | **Titus defends the prophet's honour.** On the fulfilment, Titus urged that the chain be cut with an axe and not merely unfastened, so Josephus would carry no mark of having been bound (War IV.628–629). | M |
+
+---
+
+## 3. Rabbinic tradition codes Josephus as John
+
+**Lee, 23:03:** "no, it shows that rabbinic tradition is in multiple places coding josephus as john." (This corrects Claude's gloss that the transfer showed how much the role was worth having.)
+
+| # | Function | Josephus | Rabbinic Yohanan | Status |
+|---|---|---|---|---|
+| 3.1 | Prophecy of empire to Vespasian | War III.400–402; Suetonius, Vesp. 5.6; Dio LXVI.1.4 | Rabban Yohanan ben Zakkai: b. Gittin 56a–b; Avot de-Rabbi Natan A 4 / B 6; Lam. Rabbah 1.31 | M |
+| 3.2 | The Temple doors open by themselves, read as destruction | eastern gate (War VI.293–296); Hist. V.13 | forty years before the destruction the doors of the Sanctuary opened by themselves until Yohanan ben Zakkai rebuked them: "I know you will be destroyed, and Zechariah ben Iddo already prophesied of you: 'Open your doors, O Lebanon'" (Zech 11:1) (b. Yoma 39b; y. Yoma 6:3). The Josephan sign is read by a John and confirmed by a Zechariah, which fits "John of Zecharias" (#1759). | M |
+| 3.3 | Out of the besieged city to the Roman camp | out of the cave at Jotapata to the camp | carried out of Jerusalem in a coffin to Vespasian's camp; the bearers are R. Eliezer and R. Joshua (the name Jesus) (b. Gittin 56a) | M |
+| 3.4 | A protected base under Flavian patronage | land, citizenship, the patron's house | "Give me Yavneh and its sages" | M |
+| 3.5 | A prophetic Hasmonean John | Hasmonean descent through his mother (Life 2). John Hyrcanus alone held rule, high priesthood and prophecy, and heard a voice in the sanctuary announcing his sons' victory (Ant. XIII.282–283, 299–300) | Yohanan the High Priest hears a bat kol from the Holy of Holies (t. Sotah 13:5; b. Sotah 33a) | M |
+| 3.6 | The name John around Josephus in his own texts | the Baptist (Ant. XVIII.116–119; Lee: "the closest thing to a historical jesus is josephus as john the baptist, also a heteronym"); John of Gischala as his rival double in the *War* | — | M |
+
+**Open:** no Talmud or midrash is seated. Every row in §3 has to be verified against the texts before anything is written on it.
+
+---
+
+## 4. Josephus's prophetic and literary credentials before the *War*
+
+**Lee, 23:05:** "on what basis does josephus her a reputation for being a prophet prior to the publication of his attested work? this is a globally competitive *literate* culture - theyre not going off just crustal ball predictions."
+
+**Lee, 23:09** (correcting Claude's point that the ancestral-language account sent to the upper barbarians, War I.3, I.6, was the earlier work): "no. that's old russian jewish war. how could he have a reputation as a writerly prophet prior to the jewish war for a book written about the jewish war?" That relation is **withdrawn**. The book is about the war, so it cannot ground a reputation he had before the war.
+
+**Lee, 23:13:** "interpreter of dreams and ancient philosophy is a totally plausible downplaying description of revelation - and since it is a synthesis, it can be legitimately presented as ancient."
+
+| # | Relation | Status |
+|---|---|---|
+| 4.1 | **Every attested work postdates the prophecy.** The ancestral-language *War* and the Greek *War* (c. 75–79), *Antiquities* (93/94), *Life*, *Against Apion*. None can be the reason he was believed at Jotapata in 67. | M |
+| 4.2 | **His stated credential is reading.** At the cave: an interpreter of dreams, skilled in divining the ambiguous utterances of the Deity, a priest of priestly descent "not ignorant of the prophecies in the sacred books" (War III.351–353). In Lee's reading, "interpreter of dreams" downplays the visionary, and the sacred-books and ancient-philosophy credential downplays the synthesis. Revelation is a synthesis of the prophets, so it can legitimately be presented as ancient. The exact wording of "ancient philosophy" in Josephus's self-descriptions (the ancestral philosophies, Ant. XVIII.11; Life 10–12) is still to be fixed. | M |
+| 4.3 | **The oracle is written in every source.** An ambiguous oracle "found in their sacred writings" (War VI.312); "contained in the ancient writings of the priests" (*antiquis sacerdotum litteris*, Hist. V.13); an "old and established" belief spread across the East (Vesp. 4.5). | M |
+| 4.4 | **Standing before the command.** Consulted by high priests at fourteen; three years in the desert with Bannus, who bathed in cold water day and night (a Baptist type); embassy to Nero's court at twenty-six; commander of Galilee at about twenty-nine (Life 7–16). | M |
+| 4.5 | **The one book in the corpus that calls itself prophecy, and counts the emperors.** "the words of this prophecy" (Rev 1:3; 22:7, 10, 18–19), with a curse on whoever alters it; "seven kings: five have fallen, one is, the other has not yet come, and when he comes he must remain a little while" (17:10). | M (to verify in the seated Greek) |
+| 4.6 | **The question that is left.** Either a writerly prophet's reputation with no writing, or the book that earned it travels under another name. Under the Josephus Thesis, it is Revelation, written before the destruction under the name John. | reading |
+
+---
+
+## 5. Verification queue
+
+1. Philip: the Coptic for every §1 row; decide the seat (originals rule).
+2. Rabbinic loci in §3: b. Gittin 56a–b; ARN A 4 / B 6; Lam. Rabbah 1.31; b. Yoma 39b; y. Yoma 6:3; t. Sotah 13:5; b. Sotah 33a.
+3. Josephus loci: War III.351–353, 400–402; IV.628–629, 658; VI.293–296, 312; Life 2, 7–16, 363, 427; Ant. XIII.282–283, 299–300; XVIII.11, 116–119; XX.263; Ap. I.50.
+4. Roman witnesses: Suetonius, Vesp. 4.5, 5.6, and Titus 3; Dio LXVI.1.4 and LXVIII.32; Tacitus, Hist. V.13; Plutarch, De Alex. fort. 329b.
+5. Rev 1:3, 17:10, 22:7–19 in the seated Greek.
+6. Titus stem counts: review each instance.
