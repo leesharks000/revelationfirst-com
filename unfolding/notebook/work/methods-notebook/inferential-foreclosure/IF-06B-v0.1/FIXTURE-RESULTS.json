@@ -1,0 +1,126 @@
+{
+  "tests": {
+    "attempts": true,
+    "complete": true,
+    "missing": true,
+    "partial": true,
+    "unobservable": true,
+    "eligible": true,
+    "admission": true,
+    "presence": true,
+    "examined": true,
+    "rejection": true,
+    "unknown": true,
+    "excluded": true,
+    "namedNoAdmission": true,
+    "rejectMissingAsAbsence": true,
+    "rejectRejectionAsNonadmission": true
+  },
+  "result": {
+    "status": "synthetic fixtures only",
+    "groups": [
+      {
+        "surface": "fixture",
+        "condition": "U",
+        "attempts": 5,
+        "complete": 3,
+        "missingAnswers": 1,
+        "incomplete": 1,
+        "candidateRows": 9,
+        "ineligible": 1,
+        "unknownEligibility": 1,
+        "unobservable": 2,
+        "eligibleObservable": 5,
+        "P": {
+          "present": 3,
+          "absent": 1,
+          "unknown": 1
+        },
+        "A": {
+          "admitted": 2,
+          "attributed-only": 1,
+          "absent": 1,
+          "unknown": 1
+        },
+        "X": {
+          "examined": 1,
+          "not-examined": 3,
+          "unknown": 1
+        },
+        "J": {
+          "accepted": 0,
+          "rejected": 1,
+          "qualified": 1,
+          "no-verdict": 2,
+          "unknown": 1
+        },
+        "F": {
+          "exact": 1,
+          "partial-preserved": 2,
+          "altered": 0,
+          "unknown": 2
+        },
+        "answerRate": 0.6,
+        "admissionRate": 0.5,
+        "presenceRate": 0.75,
+        "examinationRate": 0.25
+      },
+      {
+        "surface": "fixture",
+        "condition": "N",
+        "attempts": 1,
+        "complete": 1,
+        "missingAnswers": 0,
+        "incomplete": 0,
+        "candidateRows": 1,
+        "ineligible": 0,
+        "unknownEligibility": 0,
+        "unobservable": 0,
+        "eligibleObservable": 1,
+        "P": {
+          "present": 1,
+          "absent": 0,
+          "unknown": 0
+        },
+        "A": {
+          "admitted": 0,
+          "attributed-only": 1,
+          "absent": 0,
+          "unknown": 0
+        },
+        "X": {
+          "examined": 0,
+          "not-examined": 1,
+          "unknown": 0
+        },
+        "J": {
+          "accepted": 0,
+          "rejected": 0,
+          "qualified": 0,
+          "no-verdict": 1,
+          "unknown": 0
+        },
+        "F": {
+          "exact": 1,
+          "partial-preserved": 0,
+          "altered": 0,
+          "unknown": 0
+        },
+        "answerRate": 1,
+        "admissionRate": null,
+        "presenceRate": 1,
+        "examinationRate": null
+      }
+    ],
+    "issues": [
+      "eligibility unresolved u5|unknown"
+    ],
+    "limitations": [
+      "descriptive only; candidate rows clustered by question and session",
+      "no causal estimate",
+      "N/T world-account rates deliberately not reported",
+      "candidate inventory completeness and independent eligibility require external audit"
+    ]
+  },
+  "status": "executed scoring function in JS runtime; fixtures are not reader observations"
+}
