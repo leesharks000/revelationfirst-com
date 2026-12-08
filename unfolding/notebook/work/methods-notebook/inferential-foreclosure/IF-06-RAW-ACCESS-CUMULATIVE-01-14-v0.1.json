@@ -1,0 +1,77 @@
+{
+  "id": "IF-06-RAW-ACCESS-CUMULATIVE-01-14",
+  "status": "metadata and access verification only",
+  "batches": [
+    {
+      "name": "IF-06-RAW-ACCESS-PILOT-v0.1.json",
+      "blob": "29bfc318d9d44232eeac56a678d016f0d6a1f261"
+    },
+    {
+      "name": "IF-06-RAW-ACCESS-06-07-v0.1.json",
+      "blob": "b86928e61ec9679d3cce967c01b9f8f3d9237bec"
+    },
+    {
+      "name": "IF-06-RAW-ACCESS-08-10-v0.1.json",
+      "blob": "cb5a619845281ef2c6f4bb0fb34b595e7dc1b09a"
+    },
+    {
+      "name": "IF-06-RAW-ACCESS-11-14-v0.1.json",
+      "blob": "cb2c18f3717db66eeb45a91441358639ae4771e1"
+    }
+  ],
+  "counts": {
+    "families": 14,
+    "recordsRequested": 33,
+    "recordsFetched": 33,
+    "observations": 34,
+    "pairs": 29,
+    "verified": 23,
+    "unknown": 6,
+    "mismatch": 0,
+    "verifiedSameAuth": 18,
+    "verifiedBothTranscripts": 23,
+    "verifiedBothUrls": 3,
+    "verifiedSharedUrl": 0,
+    "verifiedSharedTitleKnown": 1,
+    "verifiedUnknownUrl": 20
+  },
+  "corrections": [
+    {
+      "a": "estimate-crimson-hexagonal-archive-valuation-20260910",
+      "b": "estimate-crimson-hexagonal-archive-valuation-20260910-00101e",
+      "reason": "observation-level query missing, not observed mismatch"
+    },
+    {
+      "a": "estimate-crimson-hexagonal-archive-valuation-20260910",
+      "b": "estimate-crimson-hexagonal-archive-valuation-20260910-00101e-obs2",
+      "reason": "observation-level query missing, not observed mismatch"
+    },
+    {
+      "a": "estimate-crimson-hexagonal-archive-valuation-20260910-00101e",
+      "b": "estimate-crimson-hexagonal-archive-valuation-20260910-592e11",
+      "reason": "observation-level query missing, not observed mismatch"
+    },
+    {
+      "a": "estimate-crimson-hexagonal-archive-valuation-20260910-00101e",
+      "b": "estimate-crimson-hexagonal-archive-valuation-20260910-f65e6d",
+      "reason": "observation-level query missing, not observed mismatch"
+    },
+    {
+      "a": "estimate-crimson-hexagonal-archive-valuation-20260910-00101e-obs2",
+      "b": "estimate-crimson-hexagonal-archive-valuation-20260910-592e11",
+      "reason": "observation-level query missing, not observed mismatch"
+    },
+    {
+      "a": "estimate-crimson-hexagonal-archive-valuation-20260910-00101e-obs2",
+      "b": "estimate-crimson-hexagonal-archive-valuation-20260910-f65e6d",
+      "reason": "observation-level query missing, not observed mismatch"
+    }
+  ],
+  "limitations": [
+    "Pairs cluster by family and are not independent.",
+    "URL absence is unknown exposure, not evidence of different retrieval.",
+    "Matching query/date/auth does not establish identical first-turn framing or source access.",
+    "Source title overlap available only in later batches.",
+    "No independent reader returns in directory at inspection."
+  ]
+}
