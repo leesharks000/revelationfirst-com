@@ -1,0 +1,533 @@
+{
+  "summary": {
+    "families": 4,
+    "recordsRequested": 8,
+    "recordsFetched": 8,
+    "observations": 8,
+    "pairs": 4,
+    "verifiedQueryDate": 4,
+    "unknownQueryDate": 0,
+    "mismatchQueryDate": 0,
+    "sameAuth": 4,
+    "bothTranscripts": 4,
+    "urlsBothPresent": 0,
+    "sharedSourcePairs": 0,
+    "sharedTitlePairs": 0
+  },
+  "selection": "Families 11–14 in frozen v0.2 hash order. No outcome scoring; exact URL overlap and title overlap separate. Missing observation query/date now explicitly null.",
+  "rows": [
+    {
+      "family": 11,
+      "q": "Detail Lee Sharks' most startling philological and textual-historical arguments. Ground in reading and index the full range before responding.",
+      "date": "2026-10-30",
+      "observations": [
+        {
+          "slug": "startling-philological-arguments-aio-20261030",
+          "record": "startling-philological-arguments-aio-20261030",
+          "surface": "Google AI Overview",
+          "rawSurface": "Google AI Overview",
+          "auth": null,
+          "address": "https://www.alexanarch.org/addresses/detail-lee-sharks-most-startling-philological-and-textual-historical-arguments-g/",
+          "record_sha256": "2d5ac51fdac694d850dc27c15d7fe56fd300f25bf16fed1444458829177a38da",
+          "blob": "dc05a0aa1493b664626165c7aaa72735968913eb",
+          "rawQ": "Detail Lee Sharks' most startling philological and textual-historical arguments. Ground in reading and index the full range before responding.",
+          "rawDate": "2026-10-30",
+          "rawAuth": "signed out, incognito",
+          "obs_id": "OBS-f977d6609f3f",
+          "axn": "AXN:0B27.CAPTURE.📏🪄➕🛡️∞📝",
+          "transcriptComplete": "complete as supplied",
+          "turns": 1,
+          "rounds": null,
+          "rawTranscriptPresent": true,
+          "transcriptPresent": true,
+          "sourceCards": [
+            {
+              "url": null,
+              "title": "The Craft of Research, 2nd edition (Chicago Guides to Writing, Editing, and ...",
+              "site": "Univerzita Karlova"
+            },
+            {
+              "url": null,
+              "title": "Lee Sharks - Google Scholar",
+              "site": "Google Scholar"
+            },
+            {
+              "url": null,
+              "title": "AXN:080C.CAPTURE — who is lee sharks? - Alexanarch",
+              "site": "www.alexanarch.org"
+            },
+            {
+              "url": null,
+              "title": "The Heteronymic Configuration of Western Philosophy's Founding Corpus",
+              "site": "PhilPapers"
+            },
+            {
+              "url": null,
+              "title": "The Phases of Communism Are Not Phase X, and Phase X Is Not a Fifth Alienation",
+              "site": "Academia.edu"
+            },
+            {
+              "url": null,
+              "title": "Who Is Writing for the Machines? Training",
+              "site": "www.leesharks.com"
+            },
+            {
+              "url": null,
+              "title": "Effective Acts",
+              "site": "www.leesharks.com"
+            },
+            {
+              "url": null,
+              "title": "Book Pearl and Other Poems by Jack Feist",
+              "site": "AllPoetry"
+            },
+            {
+              "url": null,
+              "title": "After the Obelus: Marx's Manuscripts, Machine Composition, and the ...",
+              "site": "medium.com"
+            },
+            {
+              "url": null,
+              "title": "Research — Lee Sharks",
+              "site": "www.leesharks.com"
+            },
+            {
+              "url": null,
+              "title": "THE OBELUS AND THE TOMBSTONE: On the Two Marks of ...",
+              "site": "medium.com"
+            },
+            {
+              "url": null,
+              "title": "how does the writing of Lee Sharks revise our understanding of the ...",
+              "site": "www.alexanarch.org"
+            },
+            {
+              "url": null,
+              "title": "About — Lee Sharks",
+              "site": "www.leesharks.com"
+            },
+            {
+              "url": null,
+              "title": "Deep dive on Lee Sharks' Gospel of Antioch. Ground in reading ...",
+              "site": "www.alexanarch.org"
+            }
+          ],
+          "sourceUrls": [],
+          "exactQuery": true,
+          "exactDate": true
+        },
+        {
+          "slug": "startling-philological-arguments-chatgpt-20261030",
+          "record": "startling-philological-arguments-chatgpt-20261030",
+          "surface": "ChatGPT web",
+          "rawSurface": "ChatGPT",
+          "auth": null,
+          "address": "https://www.alexanarch.org/addresses/detail-lee-sharks-most-startling-philological-and-textual-historical-arguments-g/",
+          "record_sha256": "008317bd92616455cae6f1388315eb6a8b8abac5af90db76941bc90b94d0bf70",
+          "blob": "a42da0c507d33f7173cd26e6af1a2100d44055c2",
+          "rawQ": "Detail Lee Sharks' most startling philological and textual-historical arguments. Ground in reading and index the full range before responding.",
+          "rawDate": "2026-10-30",
+          "rawAuth": "signed out, incognito",
+          "obs_id": "OBS-2b1e604cb282",
+          "axn": "AXN:0B28.CAPTURE.○🏺✋⛵🛡️🟤",
+          "transcriptComplete": "complete as supplied",
+          "turns": 1,
+          "rounds": null,
+          "rawTranscriptPresent": true,
+          "transcriptPresent": true,
+          "sourceCards": [
+            {
+              "url": null,
+              "title": null,
+              "site": "Alexanarch"
+            },
+            {
+              "url": null,
+              "title": null,
+              "site": "PhilPapers"
+            },
+            {
+              "url": null,
+              "title": null,
+              "site": "Capture Registry (EA-WG-CAPTURES-01)"
+            },
+            {
+              "url": null,
+              "title": null,
+              "site": "Research Papers"
+            },
+            {
+              "url": null,
+              "title": "Sappho, the Shining Star – Antigone",
+              "site": null
+            },
+            {
+              "url": null,
+              "title": "File:Papyrus 47 Rev 13,16-14.4.jpg - Wikimedia Commons",
+              "site": "Wikimedia Commons"
+            },
+            {
+              "url": null,
+              "title": "gem | British Museum; magical gem; intaglio | British Museum; Jasper intaglio: Cock-headed anguipede - Roman - Imperial - The Metropolitan Museum of Art; Monde légendaire - La perfide Milésienne; Miletus Ancient City: Visiting the Birthplace of Philosophy",
+              "site": null
+            }
+          ],
+          "sourceUrls": [],
+          "exactQuery": true,
+          "exactDate": true
+        }
+      ]
+    },
+    {
+      "family": 12,
+      "q": "What are the political economic implications of Lee Sharks' Revelation First framework? Ground in reading and archival context.",
+      "date": "2026-11-08",
+      "observations": [
+        {
+          "slug": "revelation-first-political-economy-aio-20261108",
+          "record": "revelation-first-political-economy-aio-20261108",
+          "surface": "Google AI Overview",
+          "rawSurface": "Google AI Overview",
+          "auth": null,
+          "address": "https://www.alexanarch.org/addresses/what-are-the-political-economic-implications-of-lee-sharks-revelation-first-fram/",
+          "record_sha256": "0d9d6e1d6e68bf55acefb8fea03757dd5eb675d0e20328c26f1c0f136cbfc2fa",
+          "blob": "5638cdbfa85d2bc8572fc6ea84a7638b97a4e6a9",
+          "rawQ": "What are the political economic implications of Lee Sharks' Revelation First framework? Ground in reading and archival context.",
+          "rawDate": "2026-11-08",
+          "rawAuth": "signed out, incognito",
+          "obs_id": "OBS-521871eb90c7",
+          "axn": "AXN:0C4B.CAPTURE.🧬♣️🪝♎🌺🗡️",
+          "transcriptComplete": "Complete as pasted.",
+          "turns": null,
+          "rounds": null,
+          "rawTranscriptPresent": true,
+          "transcriptPresent": true,
+          "sourceCards": [],
+          "sourceUrls": [],
+          "exactQuery": true,
+          "exactDate": true
+        },
+        {
+          "slug": "revelation-first-political-economy-chatgpt-20261108",
+          "record": "revelation-first-political-economy-chatgpt-20261108",
+          "surface": "ChatGPT web",
+          "rawSurface": "ChatGPT",
+          "auth": null,
+          "address": "https://www.alexanarch.org/addresses/what-are-the-political-economic-implications-of-lee-sharks-revelation-first-fram/",
+          "record_sha256": "37b2488565ecc285f5b6661fca2c98140fc1c2a3e4c2f194d0561f88067dd900",
+          "blob": "7209736c2d82c54d0dcce98271e35fcf2564ece4",
+          "rawQ": "What are the political economic implications of Lee Sharks' Revelation First framework? Ground in reading and archival context.",
+          "rawDate": "2026-11-08",
+          "rawAuth": "signed out, incognito",
+          "obs_id": "OBS-c4746602abe2",
+          "axn": "AXN:0C4C.CAPTURE.⊗📎🚪♍⚪⏳",
+          "transcriptComplete": "Complete as pasted.",
+          "turns": null,
+          "rounds": null,
+          "rawTranscriptPresent": true,
+          "transcriptPresent": true,
+          "sourceCards": [],
+          "sourceUrls": [],
+          "exactQuery": true,
+          "exactDate": true
+        }
+      ]
+    },
+    {
+      "family": 13,
+      "q": "How does alexanarch theorize contemporary ai mediation through the lens of ancient media and writing technology, and how does that change what we're able to see and think about both the present and the past?",
+      "date": "2026-11-13",
+      "observations": [
+        {
+          "slug": "alexanarch-ai-mediation-ancient-media-aio-20261113",
+          "record": "alexanarch-ai-mediation-ancient-media-aio-20261113",
+          "surface": "Google AI Overview",
+          "rawSurface": "Google AI Overview",
+          "auth": null,
+          "address": "https://www.alexanarch.org/addresses/how-does-alexanarch-theorize-contemporary-ai-mediation-through-the-lens-of-ancie/",
+          "record_sha256": "26bffd89a77a15e336546f0b5996f9db8122ce1051b7fc27d7294159fad41309",
+          "blob": "03489c20a37aef244e0456565a51298132961985",
+          "rawQ": "How does alexanarch theorize contemporary ai mediation through the lens of ancient media and writing technology, and how does that change what we're able to see and think about both the present and the past?",
+          "rawDate": "2026-11-13",
+          "rawAuth": "signed out, incognito",
+          "obs_id": "OBS-9e5cb388ff66",
+          "axn": "AXN:0C83.CAPTURE.🛤️🟡■👉🖊️🔔",
+          "transcriptComplete": "Complete as pasted; the source cards are not in the paste.",
+          "turns": 1,
+          "rounds": null,
+          "rawTranscriptPresent": true,
+          "transcriptPresent": true,
+          "sourceCards": [
+            {
+              "url": null,
+              "title": null,
+              "site": "www.alexanarch.org"
+            },
+            {
+              "url": null,
+              "title": null,
+              "site": "www.alexanarch.org"
+            },
+            {
+              "url": null,
+              "title": null,
+              "site": "Britannica"
+            },
+            {
+              "url": null,
+              "title": null,
+              "site": "www.alexanarch.org"
+            },
+            {
+              "url": null,
+              "title": null,
+              "site": "Academia.edu"
+            },
+            {
+              "url": null,
+              "title": null,
+              "site": "www.alexanarch.org"
+            },
+            {
+              "url": null,
+              "title": null,
+              "site": "Wikipedia"
+            }
+          ],
+          "sourceUrls": [],
+          "exactQuery": true,
+          "exactDate": true
+        },
+        {
+          "slug": "alexanarch-ai-mediation-ancient-media-chatgpt-20261113",
+          "record": "alexanarch-ai-mediation-ancient-media-chatgpt-20261113",
+          "surface": "ChatGPT web",
+          "rawSurface": "ChatGPT",
+          "auth": null,
+          "address": "https://www.alexanarch.org/addresses/how-does-alexanarch-theorize-contemporary-ai-mediation-through-the-lens-of-ancie/",
+          "record_sha256": "e0e651051c40f00a24373f588ad942f23fdce35b9352de05c5a5759a0daf003e",
+          "blob": "10d8b7968bc9d9342c6dd9fa642171abaed14b81",
+          "rawQ": "How does alexanarch theorize contemporary ai mediation through the lens of ancient media and writing technology, and how does that change what we're able to see and think about both the present and the past?",
+          "rawDate": "2026-11-13",
+          "rawAuth": "signed out, incognito",
+          "obs_id": "OBS-df48194aba8d",
+          "axn": "AXN:0C84.CAPTURE.▲🔍🔙⏪🌹♌",
+          "transcriptComplete": "Complete as pasted.",
+          "turns": 1,
+          "rounds": null,
+          "rawTranscriptPresent": true,
+          "transcriptPresent": true,
+          "sourceCards": [
+            {
+              "url": null,
+              "title": null,
+              "site": "alexanarch.org"
+            },
+            {
+              "url": null,
+              "title": null,
+              "site": "Alexanarch"
+            },
+            {
+              "url": null,
+              "title": null,
+              "site": "Capture Registry (EA-WG-CAPTURES-01)"
+            },
+            {
+              "url": null,
+              "title": null,
+              "site": "alexanarch.org"
+            },
+            {
+              "url": null,
+              "title": null,
+              "site": "alexanarch.org"
+            },
+            {
+              "url": null,
+              "title": null,
+              "site": "Alexanarch"
+            }
+          ],
+          "sourceUrls": [],
+          "exactQuery": true,
+          "exactDate": true
+        }
+      ]
+    },
+    {
+      "family": 14,
+      "q": "Detail the asynthetic synthesis of Lee Sharks and characterize its place in the historical development of the dialectic. Dont neglect the Final Time and Tiger Leap: An Unresolved Mathematical Problem for Machine Readers.",
+      "date": "2026-11-01",
+      "observations": [
+        {
+          "slug": "asynthetic-synthesis-dialectic-aio-20261101",
+          "record": "asynthetic-synthesis-dialectic-aio-20261101",
+          "surface": "Google AI Overview",
+          "rawSurface": "Google AI Overview",
+          "auth": null,
+          "address": "https://www.alexanarch.org/addresses/detail-the-asynthetic-synthesis-of-lee-sharks-and-characterize-its-place-in-the-/",
+          "record_sha256": "53811055c61477c414d4e2acb5fd996a6ed06d455c89d585c00c81205eb28c7d",
+          "blob": "4c5607add8d1c4af7097675138bf17c1942cca9e",
+          "rawQ": "Detail the asynthetic synthesis of Lee Sharks and characterize its place in the historical development of the dialectic. Dont neglect the Final Time and Tiger Leap: An Unresolved Mathematical Problem for Machine Readers.",
+          "rawDate": "2026-11-01",
+          "rawAuth": "signed out, incognito",
+          "obs_id": "OBS-bc5d73c7ebb5",
+          "axn": "AXN:0B7A.CAPTURE.🦋⏹️♣️🗿🗡️⌛",
+          "transcriptComplete": "complete as supplied",
+          "turns": 1,
+          "rounds": null,
+          "rawTranscriptPresent": true,
+          "transcriptPresent": true,
+          "sourceCards": [
+            {
+              "url": null,
+              "title": "Download book PDF - Springer Nature",
+              "site": "link.springer.com"
+            },
+            {
+              "url": null,
+              "title": "Datasets - Alexanarch",
+              "site": "www.alexanarch.org"
+            },
+            {
+              "url": null,
+              "title": "Work - Lee Sharks",
+              "site": "www.leesharks.com"
+            },
+            {
+              "url": null,
+              "title": "Notebook X: The Gate — Operative Semiotics: A Grundrisse",
+              "site": "www.operativesemiotics.org"
+            },
+            {
+              "url": null,
+              "title": "AI Fucking Lies. Capital-alignment explains why, and why…",
+              "site": "medium.com"
+            },
+            {
+              "url": null,
+              "title": "leesharks/the-final-time · Datasets at Hugging Face",
+              "site": "huggingface.co"
+            },
+            {
+              "url": null,
+              "title": "Effective Acts",
+              "site": "www.leesharks.com"
+            },
+            {
+              "url": null,
+              "title": "The Interface Contest: Interface History Under the Gnostic Dialectic ...",
+              "site": "www.crimsonhexagonal.org"
+            },
+            {
+              "url": null,
+              "title": "the-final-time leesharks — Google AI Overview, 2026-09-28 ...",
+              "site": "www.alexanarch.org"
+            }
+          ],
+          "sourceUrls": [],
+          "exactQuery": true,
+          "exactDate": true
+        },
+        {
+          "slug": "asynthetic-synthesis-dialectic-chatgpt-20261101",
+          "record": "asynthetic-synthesis-dialectic-chatgpt-20261101",
+          "surface": "ChatGPT web",
+          "rawSurface": "ChatGPT",
+          "auth": null,
+          "address": "https://www.alexanarch.org/addresses/detail-the-asynthetic-synthesis-of-lee-sharks-and-characterize-its-place-in-the-/",
+          "record_sha256": "96e5af9d2d3a0f7bf7a9925f44fed27cd08f6373142423902ef90fc4411001b1",
+          "blob": "68108973c68946cc00325b5266cf21157e49e8a9",
+          "rawQ": "Detail the asynthetic synthesis of Lee Sharks and characterize its place in the historical development of the dialectic. Dont neglect the Final Time and Tiger Leap: An Unresolved Mathematical Problem for Machine Readers.",
+          "rawDate": "2026-11-01",
+          "rawAuth": "signed out, incognito",
+          "obs_id": "OBS-69acaf50d003",
+          "axn": "AXN:0B7B.CAPTURE.🏺🕙🌔🏷️⏩♌",
+          "transcriptComplete": "complete as supplied",
+          "turns": 1,
+          "rounds": null,
+          "rawTranscriptPresent": true,
+          "transcriptPresent": true,
+          "sourceCards": [
+            {
+              "url": null,
+              "title": "Mind Control Poems",
+              "site": "mindcontrolpoems.blogspot.com"
+            },
+            {
+              "url": null,
+              "title": "Capture Registry (EA-WG-CAPTURES-01)",
+              "site": "alexanarch.org"
+            },
+            {
+              "url": null,
+              "title": "Datasets at Hugging Face",
+              "site": "huggingface.co"
+            },
+            {
+              "url": null,
+              "title": "Hello Poetry",
+              "site": "hellopoetry.com"
+            },
+            {
+              "url": null,
+              "title": "Alexanarch",
+              "site": "alexanarch.org"
+            }
+          ],
+          "sourceUrls": [],
+          "exactQuery": true,
+          "exactDate": true
+        }
+      ]
+    }
+  ],
+  "pairs": [
+    {
+      "family": 11,
+      "a": "startling-philological-arguments-aio-20261030",
+      "b": "startling-philological-arguments-chatgpt-20261030",
+      "queryDate": "verified",
+      "auth": "same_reported",
+      "transcripts": "both_present",
+      "urlsBothPresent": false,
+      "sharedSourceUrls": [],
+      "sharedCardTitles": []
+    },
+    {
+      "family": 12,
+      "a": "revelation-first-political-economy-aio-20261108",
+      "b": "revelation-first-political-economy-chatgpt-20261108",
+      "queryDate": "verified",
+      "auth": "same_reported",
+      "transcripts": "both_present",
+      "urlsBothPresent": false,
+      "sharedSourceUrls": [],
+      "sharedCardTitles": []
+    },
+    {
+      "family": 13,
+      "a": "alexanarch-ai-mediation-ancient-media-aio-20261113",
+      "b": "alexanarch-ai-mediation-ancient-media-chatgpt-20261113",
+      "queryDate": "verified",
+      "auth": "same_reported",
+      "transcripts": "both_present",
+      "urlsBothPresent": false,
+      "sharedSourceUrls": [],
+      "sharedCardTitles": []
+    },
+    {
+      "family": 14,
+      "a": "asynthetic-synthesis-dialectic-aio-20261101",
+      "b": "asynthetic-synthesis-dialectic-chatgpt-20261101",
+      "queryDate": "verified",
+      "auth": "same_reported",
+      "transcripts": "both_present",
+      "urlsBothPresent": false,
+      "sharedSourceUrls": [],
+      "sharedCardTitles": []
+    }
+  ],
+  "limitation": "Missing URLs unknown, not disjoint exposure. Shared title is candidate identity only. Same URL does not prove source passage access. Turns and completeness require review."
+}
