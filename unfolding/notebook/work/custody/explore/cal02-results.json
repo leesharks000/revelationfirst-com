@@ -1,0 +1,889 @@
+{
+ "sha256_of_this_file": "297ff73f659aca616862a0f17d9de8f27fb47885e3c802dcfd9abb2b64166da7",
+ "L": 74,
+ "part1": {
+  "G1": {
+   "probe": "2TH",
+   "expected": [
+    "1TH"
+   ],
+   "windows": 4,
+   "hits": 2,
+   "PASS": false,
+   "rows": [
+    {
+     "window": "2TH 1:1–1:10",
+     "tokens": 81,
+     "top3": [
+      [
+       "1TH",
+       2.69
+      ],
+      [
+       "ACT",
+       1.44
+      ],
+      [
+       "2CO",
+       1.24
+      ]
+     ],
+     "hit": true,
+     "rank_expected": 1
+    },
+    {
+     "window": "2TH 1:11–2:7",
+     "tokens": 80,
+     "top3": [
+      [
+       "1CO",
+       2.57
+      ],
+      [
+       "ROM",
+       2.43
+      ],
+      [
+       "GAL",
+       2.42
+      ]
+     ],
+     "hit": false,
+     "rank_expected": 19
+    },
+    {
+     "window": "2TH 2:8–2:16",
+     "tokens": 78,
+     "top3": [
+      [
+       "EPH",
+       2.59
+      ],
+      [
+       "HEB",
+       2.08
+      ],
+      [
+       "COL",
+       1.76
+      ]
+     ],
+     "hit": false,
+     "rank_expected": 8
+    },
+    {
+     "window": "2TH 2:17–3:18",
+     "tokens": 133,
+     "top3": [
+      [
+       "1TH",
+       3.47
+      ],
+      [
+       "2CO",
+       2.49
+      ],
+      [
+       "COL",
+       2.38
+      ]
+     ],
+     "hit": true,
+     "rank_expected": 1
+    }
+   ]
+  },
+  "G2": {
+   "probe": "TIT",
+   "expected": [
+    "1TI",
+    "2TI"
+   ],
+   "windows": 5,
+   "hits": 5,
+   "PASS": true,
+   "rows": [
+    {
+     "window": "TIT 1:1–1:8",
+     "tokens": 76,
+     "top3": [
+      [
+       "1TI",
+       9.54
+      ],
+      [
+       "1PE",
+       2.69
+      ],
+      [
+       "1CO",
+       1.93
+      ]
+     ],
+     "hit": true,
+     "rank_expected": 1
+    },
+    {
+     "window": "TIT 1:9–1:16",
+     "tokens": 75,
+     "top3": [
+      [
+       "2TI",
+       3.84
+      ],
+      [
+       "1TI",
+       3.45
+      ],
+      [
+       "HEB",
+       2.43
+      ]
+     ],
+     "hit": true,
+     "rank_expected": 1
+    },
+    {
+     "window": "TIT 2:1–2:10",
+     "tokens": 81,
+     "top3": [
+      [
+       "1TI",
+       4.77
+      ],
+      [
+       "ROM",
+       1.64
+      ],
+      [
+       "EPH",
+       1.1
+      ]
+     ],
+     "hit": true,
+     "rank_expected": 1
+    },
+    {
+     "window": "TIT 2:11–3:3",
+     "tokens": 77,
+     "top3": [
+      [
+       "1TI",
+       4.3
+      ],
+      [
+       "2TI",
+       3.04
+      ],
+      [
+       "1PE",
+       2.81
+      ]
+     ],
+     "hit": true,
+     "rank_expected": 1
+    },
+    {
+     "window": "TIT 3:4–3:15",
+     "tokens": 90,
+     "top3": [
+      [
+       "2TI",
+       5.17
+      ],
+      [
+       "1TI",
+       3.86
+      ],
+      [
+       "1CO",
+       2.97
+      ]
+     ],
+     "hit": true,
+     "rank_expected": 1
+    }
+   ]
+  },
+  "G3": {
+   "probe": "1TI",
+   "expected": [
+    "2TI",
+    "TIT"
+   ],
+   "windows": 12,
+   "hits": 8,
+   "PASS": true,
+   "rows": [
+    {
+     "window": "1TI 1:1–1:10",
+     "tokens": 79,
+     "top3": [
+      [
+       "TIT",
+       6.27
+      ],
+      [
+       "2TI",
+       5.75
+      ],
+      [
+       "1CO",
+       3.33
+      ]
+     ],
+     "hit": true,
+     "rank_expected": 1
+    },
+    {
+     "window": "1TI 1:11–1:19",
+     "tokens": 75,
+     "top3": [
+      [
+       "ROM",
+       3.9
+      ],
+      [
+       "2TI",
+       2.42
+      ],
+      [
+       "ACT",
+       1.17
+      ]
+     ],
+     "hit": false,
+     "rank_expected": 2
+    },
+    {
+     "window": "1TI 1:20–2:9",
+     "tokens": 85,
+     "top3": [
+      [
+       "TIT",
+       4.06
+      ],
+      [
+       "1PE",
+       2.67
+      ],
+      [
+       "2TI",
+       2.09
+      ]
+     ],
+     "hit": true,
+     "rank_expected": 1
+    },
+    {
+     "window": "1TI 2:10–3:5",
+     "tokens": 79,
+     "top3": [
+      [
+       "TIT",
+       9.03
+      ],
+      [
+       "1PE",
+       2.52
+      ],
+      [
+       "2TH",
+       1.7
+      ]
+     ],
+     "hit": true,
+     "rank_expected": 1
+    },
+    {
+     "window": "1TI 3:6–3:15",
+     "tokens": 85,
+     "top3": [
+      [
+       "TIT",
+       4.33
+      ],
+      [
+       "ROM",
+       1.52
+      ],
+      [
+       "2TI",
+       1.48
+      ]
+     ],
+     "hit": true,
+     "rank_expected": 1
+    },
+    {
+     "window": "1TI 3:16–4:7",
+     "tokens": 74,
+     "top3": [
+      [
+       "2TI",
+       4.67
+      ],
+      [
+       "2PE",
+       2.17
+      ],
+      [
+       "MRK",
+       1.91
+      ]
+     ],
+     "hit": true,
+     "rank_expected": 1
+    },
+    {
+     "window": "1TI 4:8–5:1",
+     "tokens": 75,
+     "top3": [
+      [
+       "2TI",
+       4.05
+      ],
+      [
+       "ACT",
+       2.49
+      ],
+      [
+       "TIT",
+       1.59
+      ]
+     ],
+     "hit": true,
+     "rank_expected": 1
+    },
+    {
+     "window": "1TI 5:2–5:10",
+     "tokens": 75,
+     "top3": [
+      [
+       "JHN",
+       2.01
+      ],
+      [
+       "MRK",
+       1.98
+      ],
+      [
+       "GAL",
+       1.33
+      ]
+     ],
+     "hit": false,
+     "rank_expected": 5
+    },
+    {
+     "window": "1TI 5:11–5:19",
+     "tokens": 75,
+     "top3": [
+      [
+       "1CO",
+       3.2
+      ],
+      [
+       "TIT",
+       2.3
+      ],
+      [
+       "GAL",
+       2.05
+      ]
+     ],
+     "hit": false,
+     "rank_expected": 2
+    },
+    {
+     "window": "1TI 5:20–6:2",
+     "tokens": 81,
+     "top3": [
+      [
+       "ACT",
+       2.47
+      ],
+      [
+       "HEB",
+       0.91
+      ],
+      [
+       "1TH",
+       0.8
+      ]
+     ],
+     "hit": false,
+     "rank_expected": 4
+    },
+    {
+     "window": "1TI 6:3–6:11",
+     "tokens": 79,
+     "top3": [
+      [
+       "2TI",
+       3.48
+      ],
+      [
+       "TIT",
+       3.0
+      ],
+      [
+       "LUK",
+       2.36
+      ]
+     ],
+     "hit": true,
+     "rank_expected": 1
+    },
+    {
+     "window": "1TI 6:12–6:21",
+     "tokens": 90,
+     "top3": [
+      [
+       "2TI",
+       5.85
+      ],
+      [
+       "1CO",
+       2.82
+      ],
+      [
+       "HEB",
+       2.44
+      ]
+     ],
+     "hit": true,
+     "rank_expected": 1
+    }
+   ]
+  },
+  "G4": {
+   "probe": "LUK",
+   "expected": [
+    "MAT"
+   ],
+   "windows": 9,
+   "hits": 9,
+   "PASS": true,
+   "rows": [
+    {
+     "window": "LUK 6:20–6:29",
+     "tokens": 78,
+     "top3": [
+      [
+       "MAT",
+       4.2
+      ],
+      [
+       "MRK",
+       2.67
+      ],
+      [
+       "JHN",
+       2.52
+      ]
+     ],
+     "hit": true,
+     "rank_expected": 1
+    },
+    {
+     "window": "LUK 6:30–6:38",
+     "tokens": 84,
+     "top3": [
+      [
+       "MAT",
+       2.85
+      ],
+      [
+       "MRK",
+       2.13
+      ],
+      [
+       "HEB",
+       1.25
+      ]
+     ],
+     "hit": true,
+     "rank_expected": 1
+    },
+    {
+     "window": "LUK 6:39–6:49",
+     "tokens": 143,
+     "top3": [
+      [
+       "MAT",
+       8.42
+      ],
+      [
+       "MRK",
+       4.63
+      ],
+      [
+       "HEB",
+       2.2
+      ]
+     ],
+     "hit": true,
+     "rank_expected": 1
+    },
+    {
+     "window": "LUK 7:1–7:10",
+     "tokens": 90,
+     "top3": [
+      [
+       "MAT",
+       6.11
+      ],
+      [
+       "ACT",
+       5.14
+      ],
+      [
+       "JHN",
+       4.84
+      ]
+     ],
+     "hit": true,
+     "rank_expected": 1
+    },
+    {
+     "window": "LUK 7:18–7:25",
+     "tokens": 79,
+     "top3": [
+      [
+       "MAT",
+       7.19
+      ],
+      [
+       "MRK",
+       7.01
+      ],
+      [
+       "JHN",
+       3.86
+      ]
+     ],
+     "hit": true,
+     "rank_expected": 1
+    },
+    {
+     "window": "LUK 7:26–7:35",
+     "tokens": 84,
+     "top3": [
+      [
+       "MAT",
+       7.3
+      ],
+      [
+       "MRK",
+       2.98
+      ],
+      [
+       "ACT",
+       1.41
+      ]
+     ],
+     "hit": true,
+     "rank_expected": 1
+    },
+    {
+     "window": "LUK 11:1–11:13",
+     "tokens": 117,
+     "top3": [
+      [
+       "MAT",
+       5.15
+      ],
+      [
+       "ACT",
+       2.22
+      ],
+      [
+       "REV",
+       2.15
+      ]
+     ],
+     "hit": true,
+     "rank_expected": 1
+    },
+    {
+     "window": "LUK 12:22–12:34",
+     "tokens": 109,
+     "top3": [
+      [
+       "MAT",
+       9.29
+      ],
+      [
+       "JAS",
+       3.48
+      ],
+      [
+       "ACT",
+       2.59
+      ]
+     ],
+     "hit": true,
+     "rank_expected": 1
+    },
+    {
+     "window": "LUK 17:22–17:37",
+     "tokens": 124,
+     "top3": [
+      [
+       "MAT",
+       7.54
+      ],
+      [
+       "MRK",
+       5.13
+      ],
+      [
+       "REV",
+       3.15
+      ]
+     ],
+     "hit": true,
+     "rank_expected": 1
+    }
+   ]
+  }
+ },
+ "part2": {
+  "prediction": {
+   "John": "Ephesus",
+   "James": "Smyrna",
+   "Peter": "Pergamum",
+   "Hebrews": "Thyatira",
+   "Jude": "Sardis"
+  },
+  "total": 1.937,
+  "rank_of_2520": 1670,
+  "p": 0.6627,
+  "PASS": false,
+  "best": {
+   "John": "Philadelphia",
+   "James": "Ephesus",
+   "Peter": "Laodicea",
+   "Hebrews": "Pergamum",
+   "Jude": "Sardis"
+  },
+  "best_matches": 1,
+  "churches": {
+   "Ephesus": {
+    "top3": [
+     [
+      "Mark",
+      3.19
+     ],
+     [
+      "Matthew",
+      2.85
+     ],
+     [
+      "Luke",
+      2.39
+     ]
+    ],
+    "ranks_of_names": {
+     "John": 8,
+     "James": 11,
+     "Peter": 21,
+     "Hebrews": 6,
+     "Jude": 9
+    }
+   },
+   "Smyrna": {
+    "top3": [
+     [
+      "John",
+      0.98
+     ],
+     [
+      "GJohn",
+      0.85
+     ],
+     [
+      "W:Rome",
+      0.84
+     ]
+    ],
+    "ranks_of_names": {
+     "John": 1,
+     "James": 15,
+     "Peter": 17,
+     "Hebrews": 18,
+     "Jude": 7
+    }
+   },
+   "Pergamum": {
+    "top3": [
+     [
+      "Acts",
+      1.96
+     ],
+     [
+      "Luke",
+      1.92
+     ],
+     [
+      "GJohn",
+      1.84
+     ]
+    ],
+    "ranks_of_names": {
+     "John": 8,
+     "James": 11,
+     "Peter": 21,
+     "Hebrews": 4,
+     "Jude": 13
+    }
+   },
+   "Thyatira": {
+    "top3": [
+     [
+      "W:Corinth",
+      3.41
+     ],
+     [
+      "Luke",
+      2.77
+     ],
+     [
+      "Matthew",
+      2.34
+     ]
+    ],
+    "ranks_of_names": {
+     "John": 9,
+     "James": 20,
+     "Peter": 13,
+     "Hebrews": 11,
+     "Jude": 10
+    }
+   },
+   "Sardis": {
+    "top3": [
+     [
+      "Mark",
+      3.33
+     ],
+     [
+      "Matthew",
+      3.01
+     ],
+     [
+      "Acts",
+      2.6
+     ]
+    ],
+    "ranks_of_names": {
+     "John": 7,
+     "James": 18,
+     "Peter": 20,
+     "Hebrews": 21,
+     "Jude": 8
+    }
+   },
+   "Philadelphia": {
+    "top3": [
+     [
+      "Luke",
+      2.98
+     ],
+     [
+      "John",
+      2.9
+     ],
+     [
+      "GJohn",
+      2.33
+     ]
+    ],
+    "ranks_of_names": {
+     "John": 2,
+     "James": 18,
+     "Peter": 19,
+     "Hebrews": 6,
+     "Jude": 12
+    }
+   },
+   "Laodicea": {
+    "top3": [
+     [
+      "W:Corinth",
+      3.96
+     ],
+     [
+      "Luke",
+      3.0
+     ],
+     [
+      "GJohn",
+      2.46
+     ]
+    ],
+    "ranks_of_names": {
+     "John": 5,
+     "James": 21,
+     "Peter": 11,
+     "Hebrews": 8,
+     "Jude": 10
+    }
+   }
+  },
+  "matrix": {
+   "John": {
+    "Ephesus": 0.908,
+    "Smyrna": 0.979,
+    "Pergamum": 0.879,
+    "Thyatira": 0.823,
+    "Sardis": 0.918,
+    "Philadelphia": 2.897,
+    "Laodicea": 1.693
+   },
+   "James": {
+    "Ephesus": 0.671,
+    "Smyrna": -0.054,
+    "Pergamum": 0.577,
+    "Thyatira": -0.409,
+    "Sardis": -0.201,
+    "Philadelphia": -0.154,
+    "Laodicea": -0.517
+   },
+   "Peter": {
+    "Ephesus": -0.337,
+    "Smyrna": -0.085,
+    "Pergamum": -0.43,
+    "Thyatira": 0.15,
+    "Sardis": -0.305,
+    "Philadelphia": -0.237,
+    "Laodicea": 0.651
+   },
+   "Hebrews": {
+    "Ephesus": 1.151,
+    "Smyrna": -0.118,
+    "Pergamum": 1.702,
+    "Thyatira": 0.602,
+    "Sardis": -0.408,
+    "Philadelphia": 1.387,
+    "Laodicea": 1.584
+   },
+   "Jude": {
+    "Ephesus": 0.901,
+    "Smyrna": -0.015,
+    "Pergamum": -0.088,
+    "Thyatira": 0.808,
+    "Sardis": 0.911,
+    "Philadelphia": -0.045,
+    "Laodicea": 0.75
+   }
+  }
+ },
+ "pooled": {
+  "windows": 30,
+  "hits": 24,
+  "rate": 0.8
+ },
+ "CALIBRATED": true
+}
