@@ -150,3 +150,5 @@ E6-CH-01 saved results fail both declared score gates (ranks 1514 and 1317 of 25
 Next instrument tranche: source-summary reconciliation and new research intake, historical-collection work/source indexing, native/remote/mobile acceptance, calibrated unit-level measurement, and remaining locus/exposure/rerun recovery. No new observations or seals. The neutral record standing and thesis-led displayed model remain distinct.
 
 Review cutoff update: UNIT-CAL-02 passes its revised prespecified gate on 24 of 30 saved windows (three of four families at >=60%, pooled >=70%). E6-CH-02 then fails, rank 1670 of 2520, using that A2 statistic. Its failure is retained independently of UNIT-CAL-01's non-calibration and reporting discrepancy. All four new calibration/E6 identities await typed intake; counts in the current combined methods index remain unchanged. Review source cutoff is pinned, not a claim to continuously follow concurrent research commits.
+
+Introduction live desktop check passed after publication: prose/table/headings render, graph entry reaches explorer and its new guide link returns to the introduction. No new mobile/native/all-route acceptance claimed.

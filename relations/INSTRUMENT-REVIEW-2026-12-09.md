@@ -79,3 +79,5 @@ This is the instrument's development queue. The working formulation's narrower r
 ## Verification standing
 
 Prior live desktop checks are recorded for the graph, home/nav entrance, selection/search, zoom, dragging/reset, relation layers, dashed candidate links and fullscreen fallback. They do not close the native-reader, remote CORS, mobile or all-route acceptance items. The earlier code-check records and frozen architecture packets remain in place. This review adds repository-pinned count/identity checks and saved-result arithmetic; it adds zero independent readers or historical experimental reruns.
+
+The new introduction was also checked live on desktop after publication: headings, prose and table rendered, its graph entry opened the explorer, and the explorer guide link returned to the introduction. This closes the introductory-page desktop check only; mobile/native/all-route items remain open.

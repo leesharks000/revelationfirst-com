@@ -193,7 +193,17 @@
       "Full native-reader remote CORS/hash/annotation interactions",
       "All-route deployment acceptance",
       "Independent reader execution and historical experiment reproduction"
-    ]
+    ],
+    "introductionLiveDesktop": {
+      "date": "2026-12-09",
+      "url": "https://www.revelationfirst.com/relations/introduction/",
+      "checks": [
+        "Introduction headings, prose and table render",
+        "Graph entry link reaches explorer",
+        "Explorer guide link returns to introduction"
+      ],
+      "mobileVerified": false
+    }
   },
   "nextQueue": [
     {
