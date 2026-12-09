@@ -35,7 +35,11 @@ export function openSpatial({works,onSelect}){
  $('mapReset').onclick=()=>{const fresh=makeModel(works);nodes.forEach((n,i)=>{n.x=fresh[i].x;n.y=fresh[i].y});view=[0,0,1400,1080];setView();draw()};
  $('mapCenter').onclick=()=>{view=[300,190,800,620];setView()};
  $('mapEdges').onchange=e=>{showEdges=e.target.checked;paintEdges()};
- $('mapFullscreen').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await $('mapStage').requestFullscreen()}catch(e){$('mapDetailStatus').textContent='Fullscreen is unavailable in this browser.'}};
+ const stage=$('mapStage'),fullButton=$('mapFullscreen');
+ function fullLabel(){fullButton.textContent=(document.fullscreenElement||stage.classList.contains('is-expanded'))?'Exit fullscreen':'Fullscreen'}
+ document.addEventListener('fullscreenchange',fullLabel);
+ fullButton.onclick=async()=>{if(stage.classList.contains('is-expanded')){stage.classList.remove('is-expanded');document.body.classList.remove('map-expanded');fullLabel();return}try{if(document.fullscreenElement)await document.exitFullscreen();else await stage.requestFullscreen()}catch(e){stage.classList.add('is-expanded');document.body.classList.add('map-expanded')}fullLabel()};
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&stage.classList.contains('is-expanded')){stage.classList.remove('is-expanded');document.body.classList.remove('map-expanded');fullLabel()}});
  const search=$('mapSearch'),results=$('mapSearchResults');search.oninput=()=>{filter=search.value.trim().toLowerCase();highlight();results.replaceChildren();if(!filter)return;const matches=works.filter(w=>w.label.toLowerCase().includes(filter));for(const w of matches.slice(0,25)){const b=document.createElement('button');b.textContent=w.label;b.onclick=()=>{onSelect(w);search.value='';filter='';results.replaceChildren();highlight()};results.append(b)}if(matches.length>25){const p=document.createElement('p');p.textContent=matches.length+' matches; refine to narrow the list.';results.append(p)}};
  draw();setView();choose(nodes[0],false);
  return {update(w,list,{kind='work cells'}={}){selectedWork=w;neighbors=list;mode=kind;projected=projectNeighbors(nodes,works,neighbors);const n=nodes.find(n=>n.workIds.includes(w.id));if(n){choose(n,false);$('mapMemberSelect').value=w.id}paintEdges();highlight();$('mapSelection').textContent=w.label+' · '+list.length+' neighbors · '+kind;},model:MODEL};

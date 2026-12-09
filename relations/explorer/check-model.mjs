@@ -20,4 +20,8 @@ assert.equal(projected.get('tradition:Philo').length,2);assert.equal(projected.g
 assert.equal(projected.get('tradition:Philo')[0].count,4);assert.deepEqual(projected.get('west:Corinth')[0].layers,{CFG:2,REL:7});
 assert.ok(![...projected.keys()].some(id=>id.startsWith('open:')));
 const json=JSON.parse(fs.readFileSync(new URL('./working-model.json',import.meta.url)));assert.equal(json.id,MODEL.id);assert.deepEqual(json.candidates,MODEL.candidates);
+const html=fs.readFileSync(new URL('./index.html',import.meta.url),'utf8');
+const ids=[...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);assert.equal(new Set(ids).size,ids.length);
+for(const name of ['spatial.mjs','explorer.mjs']){const source=fs.readFileSync(new URL('./'+name,import.meta.url),'utf8');for(const match of source.matchAll(/\$\('([^']+)'\)/g))assert.ok(ids.includes(match[1]),name+' missing control '+match[1])}
+assert.ok(html.indexOf('id="graph"')<html.indexOf('id="area"'));
 console.log(JSON.stringify({passed:true,positions:nodes.length,registeredWorks:works.length,westGroups:7,eastReceivedNames:4,eastOpenPositions:3,candidates:3,projection:'preserves work-level counts and lenses; no generated open-position edges'}));
