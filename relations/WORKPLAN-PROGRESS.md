@@ -1,6 +1,6 @@
 # Relations workplan progress
 
-Checkpoint: v0.12.13 · 2026-12-09
+Checkpoint: v0.12.14 · 2026-12-09
 
 [Workplan](RESEARCH-PLAN-v0.8.md) · [Machine-readable checkpoint](api/v1/workplan-progress.json)
 
@@ -12,21 +12,21 @@ Update this checkpoint at each completed tranche: what closed, what advanced, wh
 | WP2 — Public derivation layers | Separate public-derivations layer listed in the catalog; Passage union retains 11,348 source records | Check source-specific coverage and retained negative/residue rows; Do not treat whole-map aggregate cells as granular literary edges |
 | WP3 — Scholarship and exact source links | 517 scholarship entries; 2280 record tags; Technical report has 69 resolved register/notebook citation occurrences | Connect new classical sources and consultation standing to scholarship records; Verify edition-specific loci before stronger alignment claims; Preserve unavailable/named-not-consulted scholarship and contrary readings |
 | WP4 — Native texts: Philo, Josephus, Scrolls | 31 of 31 Philo files audited; 7,901 rows and 38 physical segments; 4 of 4 Josephus files audited; 997 registered Scrolls raw document/witness labels; Three of five Natural Order manifest entries SHA256-checked | Map physical Philo segments to independently verified canonical books; Complete manuscript/fragment/column/line addressing and explicit NC route for Scrolls; Validate cross-edition loci and end-to-end native passage/source retrieval; Check two remaining Natural Order original-XML manifest entries and printed editions |
-| WP5 — Methods and research history | 4898 December methods records / 34 dataset projections; August register, notebook, original registrations and September technical report seated; September claims, reversals, controls and code variants separately indexed | Recover raw access batches/cohort overlaps and remaining DSS ranking details; Recover 61 cross-author and 23 within-author null pairs and leak script; Recover manifests/configurations needed to reproduce historical axis/battery figures; Continue semantic ingestion of dependency and splice instruments; Complete architectural frame scoring/seals; designs are not execution |
+| WP5 — Methods and research history | 5084 December typed methods records / 37 dataset projections; August register, notebook, original registrations and September technical report seated; All four existing raw-access batches and both cohort versions projected with overlap; All 189 DSS event rank entries verified inside 63 existing comparisons | 46 of 60 cohort-v0.2 families have no raw-access batch in the inspected inventory; source bodies and exposures still require review; First-turn/source-proposition eligibility and independent blind outcome scoring remain unrun; Recover 61 cross-author and 23 within-author null pairs and leak script; Recover manifests/configurations needed to reproduce historical axis/battery figures; Continue semantic ingestion of dependency and splice instruments; Complete architectural frame scoring/seals; designs are not execution |
 | WP6 — Comparative composition workspace | Field, coverage and MACULA modules listed in catalog; Historical seams and competing explanations retained without forced arrows | Extend multi-anchor role/event transformations and ambiguity handling; Complete heterogeneous calibration, candidate overlap and ablation controls; Integrate work-level structural roles and competing histories |
 | WP7 — Public browsing and verification | Catalog and methods landing page expose separate historical collections; Durable workplan progress JSON and Markdown added | Work/participant indexing for later method shards and historical collections; Integrate source/edition/structural browsing and exports; Verify deployed resources, browser network hashes and mobile interactions; Publish omissions and licensing limits |
 
 ## Current tranche
 
-v0.12.13: Remaining 27 Philo file audits closed; 31 of 31 now audited; Native-selector controls passed; all duplicated labels retained; Progress checkpoint updated with canonical-book and live verification still open.
+v0.12.14: Existing frozen raw-access/cohort artifact intake closed; DSS event ranking coverage closed by verifying already seated payloads; Progress and loader updated; no new captures, readers or experimental reruns.
 
-December methods: **4,898 records / 34 dataset projections**. Passage evidence: **11,348 records across 198 indexed nodes**. September historical projections overlap earlier sources and versions and are not added to either count.
+December methods: **5,084 typed records / 37 dataset projections**. Passage evidence: **11,348 records across 198 indexed nodes**. The 186 added access/cohort rows are metadata or derived pairs, not new captures or independent samples. September historical projections remain separate.
 
 Four bounded code repairs reproduced; one unresolved koronis normalization probe. These are engineering checks, not historical corpus reruns. Three of five facing-seat manifest entries verified; two original XML entries and printed-edition checks remain open.
 
 ## Next queue
 
-1. Recover raw methods access/cohort and DSS ranking details (WP5).
-2. Finish AD/FRAME execution seals and scoring (WP5, WP6).
-3. Scrolls fragment-native addresses and noncommercial route; Philo canonical-book mapping (WP4, WP7).
-4. Work indexing, source traversal and live/mobile checks (WP3, WP7).
+1. Finish AD/FRAME execution seals and scoring (WP5, WP6).
+2. Scrolls fragment-native addresses and noncommercial route; Philo canonical-book mapping (WP4, WP7).
+3. Work indexing, source traversal and live/mobile checks (WP3, WP7).
+4. Further raw access/exposure recovery and blind source-fidelity study; remaining historical inputs (WP5).

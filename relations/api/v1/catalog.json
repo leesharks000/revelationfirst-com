@@ -1,5 +1,5 @@
 {
-  "version": "0.12.13",
+  "version": "0.12.14",
   "schema": "RF-RELATIONS-STATIC/1",
   "title": "The New Testament and Its Extended Literature — Total Relations Inventory",
   "status": "Native corpus audits, Scrolls document registry expansion, body/custody notebook projections and versioned architecture forecast; incomplete semantic census.",
@@ -63,7 +63,8 @@
     "methodsValidation": "/relations/api/v1/methods-validation.json",
     "methodsShards": [
       "/relations/api/v1/methods-foreclosure-shard.json",
-      "/relations/api/v1/methods-ranking-shard.json"
+      "/relations/api/v1/methods-ranking-shard.json",
+      "/relations/api/v1/methods-access-shard.json"
     ],
     "sapphoMethods": "/relations/api/v1/sappho-methods.json",
     "augustMethodsAntecedents": "/relations/api/v1/august-methods-antecedents.json",
@@ -87,7 +88,12 @@
     "workplanProgressHuman": "/relations/WORKPLAN-PROGRESS.md",
     "workplanProgressBuilder": "/relations/api/v1/build-workplan-progress.py",
     "philoNativeAudit": "/relations/api/v1/philo-native-audit.json",
-    "philoNativeAuditBuilder": "/relations/api/v1/build-philo-native-audit.mjs"
+    "philoNativeAuditBuilder": "/relations/api/v1/build-philo-native-audit.mjs",
+    "methodsAccessAudit": "/relations/api/v1/methods-access-audit.json",
+    "methodsAccessInputs": "/relations/api/v1/methods-access-inputs.json",
+    "methodsAccessBuilder": "/relations/api/v1/build-methods-access-audit.py",
+    "methodsAccessLoaderCheck": "/relations/api/v1/check-methods-access-loader.mjs",
+    "dssEventCoverage": "/relations/api/v1/dss-event-coverage.json"
   },
   "sources": [
     {
@@ -401,13 +407,13 @@
     "totalIndexedWorks": 198,
     "methodsInventoryFiles": 292,
     "methodsInstrumentRegisterRows": 52,
-    "methodsExperiments": 34,
-    "methodsObservations": 4898,
+    "methodsExperiments": 37,
+    "methodsObservations": 5084,
     "sapphoAntecedentRecords": 95,
     "architectureReadingUnits": 115,
     "architectureMemberRows": 22,
     "methodsBaseObservations": 3286,
-    "methodsShardedObservations": 1612,
+    "methodsShardedObservations": 1798,
     "augustAntecedentRecords": 81,
     "augustAntecedentSourcePapers": 8,
     "augustAntecedentReceptionEdges": 9,
@@ -455,7 +461,13 @@
     "philoPhysicalSegments": 38,
     "philoDuplicateRawLabels": 918,
     "philoNativeSelectionControls": 76,
-    "philoInvalidRangeControls": 31
+    "philoInvalidRangeControls": 31,
+    "methodsAccessMetadataRecords": 186,
+    "methodsAccessObservationRows": 34,
+    "methodsAccessRecordContentGroups": 33,
+    "methodsAccessDerivedPairs": 29,
+    "methodsCohortFamilyRows": 123,
+    "dssEventRankEntriesCoverageVerified": 189
   },
   "semantics": {
     "missing": "Unseen, unindexed, not tested and zero are distinct. No edge is not a negative verdict.",
@@ -466,7 +478,7 @@
     "extensions": "Public derivation views may overlap earlier ledgers; residue and limits are retained. Counts are source records, not unique relations.",
     "nativeAddress": "Philo reported section may be ambiguous by book; Josephus Niese section; Scroll reported column:line, not biblical verse. Complex and secondary-scripture locators unresolved; no native textual verification inferred.",
     "architecture": "Corpus models and forecast are separate work-level objects, never counted as observed passage evidence. Notebook readings, M/T/V and nulls are source-reported; no same-author identity inferred.",
-    "methods": "Separate experiment observations and instrument registry; counts do not increment literary passage index. Raw standing and source pointers retained; unreviewed inventory files do not imply semantic ingestion. Base methods.json v0.12.2 plus two listed shards produce methods loader v0.12.3 (4898 records). August antecedent sections, reception edges ordered station projections and control-history sections overlap other historical projections and do not increment methodsObservations or totalIndexedRecords.",
+    "methods": "Separate typed methods records and instrument registry; counts do not increment literary passage evidence or count independent samples. Base methods.json v0.12.2 (3286 rows) plus three listed shards produce loader v0.12.14 (5084 records / 37 dataset projections). The access shard adds 123 overlapping cohort-family metadata rows, 34 raw metadata observation rows and 29 derived pairs, with no new captures or reader returns. DSS coverage verifies 189 ranking entries already retained in 63 comparisons and adds no records. Raw standing, corrections and exact pointers retained; unreviewed inventory files do not imply semantic ingestion. August/September historical collections remain separate and overlap source projections.",
     "authorship": "Historical cumulative authorship register and companion pointers, separate from methods and literary passage totals. Tables and blocks overlap source sections; statuses, voids, refutations and excluded controls retained. No original experiment rerun or new maker identity inference. Notebook heading projections, exact source mirrors, dispositions and SNUB supporting extractions overlap existing historical evidence; no additions to methods or passage totals."
   }
 }

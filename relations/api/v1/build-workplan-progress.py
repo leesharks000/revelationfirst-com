@@ -9,14 +9,19 @@ def build():
     context=json.loads((ROOT/'relations/sources/september-authorship/context.json').read_text())
     september=json.loads((ROOT/'relations/api/v1/september-authorship.json').read_text())
     philo=json.loads((ROOT/'relations/api/v1/philo-native-audit.json').read_text())
+    access=json.loads((ROOT/'relations/api/v1/methods-access-audit.json').read_text())
+    dss=json.loads((ROOT/'relations/api/v1/dss-event-coverage.json').read_text())
     assert philo['summary']['files']==31 and philo['summary']['rejectedRows']==0
-    c=context['catalogCounts'];s=september['counts']
+    c=dict(context['catalogCounts']);s=september['counts']
+    c['methodsObservations']=access['counts']['combinedMethodsRecords']
+    c['methodsExperiments']=access['counts']['combinedDatasetProjections']
+    assert dss['counts']['rankEntriesVerified']==189 and dss['counts']['newObservationRecords']==0
     rows=[
       {'id':'WP1','area':'Inventory and provenance','state':'baseline-inventory-established; ongoing-intake',
        'verifiedOrSeated':[f"{c['ingestionCandidateFiles']} candidate files in baseline inventory",f"{c['methodsInventoryFiles']} pinned methods files",'September source mirrors and distinct code versions hash-checked'],
        'openAcceptance':['Refresh inventories as new sources enter','Resolve current successor of registry-marked superseded notebook editions','Preserve source, projection, design, outcome and interpretation distinctions'],
        'evidence':['/relations/inventory/ingestion-v0.8.json','/relations/api/v1/september-authorship.json'],
-       'thisTranche':'September intake retained; full Philo source-byte and native-selector verification added'},
+       'thisTranche':'Frozen raw-access/cohort inputs match their inventory blobs; overlap and existing DSS coverage checked'},
       {'id':'WP2','area':'Public derivation layers','state':'projected; coverage-review-open',
        'verifiedOrSeated':['Separate public-derivations layer listed in the catalog','Passage union retains 11,348 source records'],
        'openAcceptance':['Check source-specific coverage and retained negative/residue rows','Do not treat whole-map aggregate cells as granular literary edges'],
@@ -31,12 +36,12 @@ def build():
        'verifiedOrSeated':['31 of 31 Philo files audited; 7,901 rows and 38 physical segments','4 of 4 Josephus files audited',f"{c['scrollDocumentLabels']} registered Scrolls raw document/witness labels",'Three of five Natural Order manifest entries SHA256-checked'],
        'openAcceptance':['Map physical Philo segments to independently verified canonical books','Complete manuscript/fragment/column/line addressing and explicit NC route for Scrolls','Validate cross-edition loci and end-to-end native passage/source retrieval','Check two remaining Natural Order original-XML manifest entries and printed editions'],
        'evidence':['/relations/api/v1/philo-native-audit.json','/relations/api/v1/native-seat-audit-multibook-josephus.json','/relations/api/v1/scrolls-document-audit.json','/relations/api/v1/september-authorship.json'],
-       'thisTranche':'Closed all 31 Philo file audits; 38 full-segment, 38 first-section and 31 invalid-range controls pass; 918 duplicate raw labels remain explicit'},
+       'thisTranche':'Unchanged; full Philo file audit retained, canonical-book/edition and Scrolls acceptance still open'},
       {'id':'WP5','area':'Methods and research history','state':'substantial-ingestion; raw-data-and-reruns-open',
-       'verifiedOrSeated':[f"{c['methodsObservations']} December methods records / {c['methodsExperiments']} dataset projections",'August register, notebook, original registrations and September technical report seated','September claims, reversals, controls and code variants separately indexed'],
-       'openAcceptance':['Recover raw access batches/cohort overlaps and remaining DSS ranking details','Recover 61 cross-author and 23 within-author null pairs and leak script','Recover manifests/configurations needed to reproduce historical axis/battery figures','Continue semantic ingestion of dependency and splice instruments','Complete architectural frame scoring/seals; designs are not execution'],
-       'evidence':['/relations/api/v1/methods.json','/relations/api/v1/methods-foreclosure-shard.json','/relations/api/v1/methods-ranking-shard.json','/relations/api/v1/september-authorship.json'],
-       'thisTranche':'Unchanged; September code probes and missing historical inputs retained'},
+       'verifiedOrSeated':[f"{c['methodsObservations']} December typed methods records / {c['methodsExperiments']} dataset projections",'August register, notebook, original registrations and September technical report seated','All four existing raw-access batches and both cohort versions projected with overlap','All 189 DSS event rank entries verified inside 63 existing comparisons'],
+       'openAcceptance':['46 of 60 cohort-v0.2 families have no raw-access batch in the inspected inventory; source bodies and exposures still require review','First-turn/source-proposition eligibility and independent blind outcome scoring remain unrun','Recover 61 cross-author and 23 within-author null pairs and leak script','Recover manifests/configurations needed to reproduce historical axis/battery figures','Continue semantic ingestion of dependency and splice instruments','Complete architectural frame scoring/seals; designs are not execution'],
+       'evidence':['/relations/api/v1/methods.json','/relations/api/v1/methods-foreclosure-shard.json','/relations/api/v1/methods-ranking-shard.json','/relations/api/v1/methods-access-shard.json','/relations/api/v1/methods-access-audit.json','/relations/api/v1/dss-event-coverage.json','/relations/api/v1/september-authorship.json'],
+       'thisTranche':'Closed existing frozen-batch/cohort intake and DSS ranking coverage; 186 typed metadata/derived rows added, six unknown pairs corrected in view, no new captures or duplicate DSS observations'},
       {'id':'WP6','area':'Comparative composition workspace','state':'field-and-coverage-tools-implemented; calibration-open',
        'verifiedOrSeated':['Field, coverage and MACULA modules listed in catalog','Historical seams and competing explanations retained without forced arrows'],
        'openAcceptance':['Extend multi-anchor role/event transformations and ambiguity handling','Complete heterogeneous calibration, candidate overlap and ablation controls','Integrate work-level structural roles and competing histories'],
@@ -46,18 +51,18 @@ def build():
        'verifiedOrSeated':['Catalog and methods landing page expose separate historical collections','Durable workplan progress JSON and Markdown added'],
        'openAcceptance':['Work/participant indexing for later method shards and historical collections','Integrate source/edition/structural browsing and exports','Verify deployed resources, browser network hashes and mobile interactions','Publish omissions and licensing limits'],
        'evidence':['/relations/methods/','/relations/api/v1/catalog.json','/relations/WORKPLAN-PROGRESS.md'],
-       'thisTranche':'Checkpoint updated to close Philo file audits; live/browser acceptance remains open'},
+       'thisTranche':'Combined loader serves the access shard; integration checks pass. Work indexing and live/browser acceptance remain open'},
     ]
-    return {'schema':'revelationfirst.workplan-progress.v1','release':'0.12.13','date':'2026-12-09',
+    return {'schema':'revelationfirst.workplan-progress.v1','release':'0.12.14','date':'2026-12-09',
       'plan':'/relations/RESEARCH-PLAN-v0.8.md','planBlobAtCheckpoint':context['planBlob'],
       'baselineCommit':context['baselineCommit'],
       'rule':'Update this checkpoint at each completed tranche: what closed, what advanced, what remains, evidence and verification level. No overall completion percentage: the plan is expansible and file/row counts do not measure acceptance.',
       'verificationLevels':['discovered','source-seated','projection-verified','code-probed','historical-experiment-reproduced','live-browser-verified'],
       'areas':rows,
-      'counts':{'decemberMethodsRecords':c['methodsObservations'],'decemberDatasetProjections':c['methodsExperiments'],'passageEvidenceRecords':c['totalIndexedRecords'],'indexedWorkNodes':c['totalIndexedWorks'],'septemberSourceMirrors':s['sourceMirrors'],'septemberHistoricalTableRows':s['tableRows'],'codeRepairsReproduced':4,'unresolvedCodeProbes':1,'philoFilesAudited':31,'philoNativeRows':7901,'philoPhysicalSegments':38,'philoDuplicateRawLabels':918,'historicalExperimentsReproducedThisTranche':0},
-      'completedTranches':[{'release':'0.12.12','completed':['September source/section/table intake and version history','Original code-version checks and four repair probes','Seven-area progress checkpoint']},{'release':'0.12.13','completed':['All 31 Philo files audited by pinned hash','All 7,901 rows parsed','38 full-segment, 38 first-section and 31 invalid-range native-selector controls passed']}],
-      'tranche':{'release':'0.12.13','completed':['Remaining 27 Philo file audits closed; 31 of 31 now audited','Native-selector controls passed; all duplicated labels retained','Progress checkpoint updated with canonical-book and live verification still open'],'advanced':['WP1','WP4','WP7'],'unchanged':['WP2','WP3','WP5','WP6'],'stillOpen':['Full plan acceptance','Canonical book/edition alignment','Historical experiment reproduction','Live browser/mobile verification']},
-      'nextQueue':[{'task':'Recover raw methods access/cohort and DSS ranking details','areas':['WP5']},{'task':'Finish AD/FRAME execution seals and scoring','areas':['WP5','WP6']},{'task':'Scrolls fragment-native addresses and noncommercial route; Philo canonical-book mapping','areas':['WP4','WP7']},{'task':'Work indexing, source traversal and live/mobile checks','areas':['WP3','WP7']} ]}
+      'counts':{'decemberMethodsRecords':c['methodsObservations'],'decemberDatasetProjections':c['methodsExperiments'],'passageEvidenceRecords':c['totalIndexedRecords'],'indexedWorkNodes':c['totalIndexedWorks'],'septemberSourceMirrors':s['sourceMirrors'],'septemberHistoricalTableRows':s['tableRows'],'codeRepairsReproduced':4,'unresolvedCodeProbes':1,'philoFilesAudited':31,'philoNativeRows':7901,'philoPhysicalSegments':38,'philoDuplicateRawLabels':918,'rawAccessMetadataRows':34,'rawAccessRecordContentGroups':33,'rawAccessDerivedPairs':29,'cohortMetadataFamilyRows':123,'dssRankEntriesCoverageVerified':189,'historicalExperimentsReproducedThisTranche':0},
+      'completedTranches':[{'release':'0.12.12','completed':['September source/section/table intake and version history','Original code-version checks and four repair probes','Seven-area progress checkpoint']},{'release':'0.12.13','completed':['All 31 Philo files audited by pinned hash','All 7,901 rows parsed','38 full-segment, 38 first-section and 31 invalid-range native-selector controls passed']},{'release':'0.12.14','completed':['All four existing frozen raw-access batches and both cohort frames projected','Cumulative correction and duplicate-content controls pass','189 DSS ranking entries verified inside 63 existing records; no duplicate ingestion','Actual combined loader integration passes at 5,084 typed records / 37 dataset projections']}],
+      'tranche':{'release':'0.12.14','completed':['Existing frozen raw-access/cohort artifact intake closed','DSS event ranking coverage closed by verifying already seated payloads','Progress and loader updated; no new captures, readers or experimental reruns'],'advanced':['WP1','WP5','WP7'],'unchanged':['WP2','WP3','WP4','WP6'],'stillOpen':['46 cohort families without raw batch in inspected inventory','Source-exposure and blind outcome study acceptance','Full plan acceptance','Canonical book/edition alignment','Historical experiment reproduction','Live browser/mobile verification']},
+      'nextQueue':[{'task':'Finish AD/FRAME execution seals and scoring','areas':['WP5','WP6']},{'task':'Scrolls fragment-native addresses and noncommercial route; Philo canonical-book mapping','areas':['WP4','WP7']},{'task':'Work indexing, source traversal and live/mobile checks','areas':['WP3','WP7']},{'task':'Further raw access/exposure recovery and blind source-fidelity study; remaining historical inputs','areas':['WP5']} ]}
 
 
 def markdown(p):
@@ -67,7 +72,7 @@ def markdown(p):
     for r in p['areas']:
       out.append('| '+r['id']+' — '+r['area']+' | '+'; '.join(r['verifiedOrSeated'])+' | '+'; '.join(r['openAcceptance'])+' |')
     out+=['','## Current tranche','',f"v{p['release']}: "+'; '.join(p['tranche']['completed'])+'.','',
-      'December methods: **4,898 records / 34 dataset projections**. Passage evidence: **11,348 records across 198 indexed nodes**. September historical projections overlap earlier sources and versions and are not added to either count.','',
+      f"December methods: **{p['counts']['decemberMethodsRecords']:,} typed records / {p['counts']['decemberDatasetProjections']} dataset projections**. Passage evidence: **11,348 records across 198 indexed nodes**. The 186 added access/cohort rows are metadata or derived pairs, not new captures or independent samples. September historical projections remain separate.",'',
       'Four bounded code repairs reproduced; one unresolved koronis normalization probe. These are engineering checks, not historical corpus reruns. Three of five facing-seat manifest entries verified; two original XML entries and printed-edition checks remain open.','',
       '## Next queue','']
     out += [f"{i}. {x['task']} ({', '.join(x['areas'])})." for i,x in enumerate(p['nextQueue'],1)]
@@ -78,7 +83,7 @@ if __name__=='__main__':
     parser=argparse.ArgumentParser();parser.add_argument('--check',action='store_true');args=parser.parse_args()
     p=build();outputs={'relations/api/v1/workplan-progress.json':json.dumps(p,ensure_ascii=False,indent=2)+'\n','relations/WORKPLAN-PROGRESS.md':markdown(p)}
     assert [x['id'] for x in p['areas']]==[f'WP{i}' for i in range(1,8)]
-    assert p['counts']['decemberMethodsRecords']==4898 and p['counts']['passageEvidenceRecords']==11348
+    assert p['counts']['decemberMethodsRecords']==5084 and p['counts']['passageEvidenceRecords']==11348
     for path,text in outputs.items():
       if args.check:assert (ROOT/path).read_text()==text,path
       else:(ROOT/path).write_text(text)

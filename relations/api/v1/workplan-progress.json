@@ -1,6 +1,6 @@
 {
   "schema": "revelationfirst.workplan-progress.v1",
-  "release": "0.12.13",
+  "release": "0.12.14",
   "date": "2026-12-09",
   "plan": "/relations/RESEARCH-PLAN-v0.8.md",
   "planBlobAtCheckpoint": "040cacb52f799beaa5d255161b961a8fd030e6c8",
@@ -33,7 +33,7 @@
         "/relations/inventory/ingestion-v0.8.json",
         "/relations/api/v1/september-authorship.json"
       ],
-      "thisTranche": "September intake retained; full Philo source-byte and native-selector verification added"
+      "thisTranche": "Frozen raw-access/cohort inputs match their inventory blobs; overlap and existing DSS coverage checked"
     },
     {
       "id": "WP2",
@@ -95,19 +95,21 @@
         "/relations/api/v1/scrolls-document-audit.json",
         "/relations/api/v1/september-authorship.json"
       ],
-      "thisTranche": "Closed all 31 Philo file audits; 38 full-segment, 38 first-section and 31 invalid-range controls pass; 918 duplicate raw labels remain explicit"
+      "thisTranche": "Unchanged; full Philo file audit retained, canonical-book/edition and Scrolls acceptance still open"
     },
     {
       "id": "WP5",
       "area": "Methods and research history",
       "state": "substantial-ingestion; raw-data-and-reruns-open",
       "verifiedOrSeated": [
-        "4898 December methods records / 34 dataset projections",
+        "5084 December typed methods records / 37 dataset projections",
         "August register, notebook, original registrations and September technical report seated",
-        "September claims, reversals, controls and code variants separately indexed"
+        "All four existing raw-access batches and both cohort versions projected with overlap",
+        "All 189 DSS event rank entries verified inside 63 existing comparisons"
       ],
       "openAcceptance": [
-        "Recover raw access batches/cohort overlaps and remaining DSS ranking details",
+        "46 of 60 cohort-v0.2 families have no raw-access batch in the inspected inventory; source bodies and exposures still require review",
+        "First-turn/source-proposition eligibility and independent blind outcome scoring remain unrun",
         "Recover 61 cross-author and 23 within-author null pairs and leak script",
         "Recover manifests/configurations needed to reproduce historical axis/battery figures",
         "Continue semantic ingestion of dependency and splice instruments",
@@ -117,9 +119,12 @@
         "/relations/api/v1/methods.json",
         "/relations/api/v1/methods-foreclosure-shard.json",
         "/relations/api/v1/methods-ranking-shard.json",
+        "/relations/api/v1/methods-access-shard.json",
+        "/relations/api/v1/methods-access-audit.json",
+        "/relations/api/v1/dss-event-coverage.json",
         "/relations/api/v1/september-authorship.json"
       ],
-      "thisTranche": "Unchanged; September code probes and missing historical inputs retained"
+      "thisTranche": "Closed existing frozen-batch/cohort intake and DSS ranking coverage; 186 typed metadata/derived rows added, six unknown pairs corrected in view, no new captures or duplicate DSS observations"
     },
     {
       "id": "WP6",
@@ -160,12 +165,12 @@
         "/relations/api/v1/catalog.json",
         "/relations/WORKPLAN-PROGRESS.md"
       ],
-      "thisTranche": "Checkpoint updated to close Philo file audits; live/browser acceptance remains open"
+      "thisTranche": "Combined loader serves the access shard; integration checks pass. Work indexing and live/browser acceptance remain open"
     }
   ],
   "counts": {
-    "decemberMethodsRecords": 4898,
-    "decemberDatasetProjections": 34,
+    "decemberMethodsRecords": 5084,
+    "decemberDatasetProjections": 37,
     "passageEvidenceRecords": 11348,
     "indexedWorkNodes": 198,
     "septemberSourceMirrors": 13,
@@ -176,6 +181,11 @@
     "philoNativeRows": 7901,
     "philoPhysicalSegments": 38,
     "philoDuplicateRawLabels": 918,
+    "rawAccessMetadataRows": 34,
+    "rawAccessRecordContentGroups": 33,
+    "rawAccessDerivedPairs": 29,
+    "cohortMetadataFamilyRows": 123,
+    "dssRankEntriesCoverageVerified": 189,
     "historicalExperimentsReproducedThisTranche": 0
   },
   "completedTranches": [
@@ -194,27 +204,38 @@
         "All 7,901 rows parsed",
         "38 full-segment, 38 first-section and 31 invalid-range native-selector controls passed"
       ]
+    },
+    {
+      "release": "0.12.14",
+      "completed": [
+        "All four existing frozen raw-access batches and both cohort frames projected",
+        "Cumulative correction and duplicate-content controls pass",
+        "189 DSS ranking entries verified inside 63 existing records; no duplicate ingestion",
+        "Actual combined loader integration passes at 5,084 typed records / 37 dataset projections"
+      ]
     }
   ],
   "tranche": {
-    "release": "0.12.13",
+    "release": "0.12.14",
     "completed": [
-      "Remaining 27 Philo file audits closed; 31 of 31 now audited",
-      "Native-selector controls passed; all duplicated labels retained",
-      "Progress checkpoint updated with canonical-book and live verification still open"
+      "Existing frozen raw-access/cohort artifact intake closed",
+      "DSS event ranking coverage closed by verifying already seated payloads",
+      "Progress and loader updated; no new captures, readers or experimental reruns"
     ],
     "advanced": [
       "WP1",
-      "WP4",
+      "WP5",
       "WP7"
     ],
     "unchanged": [
       "WP2",
       "WP3",
-      "WP5",
+      "WP4",
       "WP6"
     ],
     "stillOpen": [
+      "46 cohort families without raw batch in inspected inventory",
+      "Source-exposure and blind outcome study acceptance",
       "Full plan acceptance",
       "Canonical book/edition alignment",
       "Historical experiment reproduction",
@@ -222,12 +243,6 @@
     ]
   },
   "nextQueue": [
-    {
-      "task": "Recover raw methods access/cohort and DSS ranking details",
-      "areas": [
-        "WP5"
-      ]
-    },
     {
       "task": "Finish AD/FRAME execution seals and scoring",
       "areas": [
@@ -247,6 +262,12 @@
       "areas": [
         "WP3",
         "WP7"
+      ]
+    },
+    {
+      "task": "Further raw access/exposure recovery and blind source-fidelity study; remaining historical inputs",
+      "areas": [
+        "WP5"
       ]
     }
   ]
