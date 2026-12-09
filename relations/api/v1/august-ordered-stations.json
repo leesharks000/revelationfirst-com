@@ -1,0 +1,607 @@
+{
+  "schema": "RF-AUGUST-ORDERED-STATIONS/1",
+  "version": "0.1",
+  "standing": "Derivative of deposit 1493 and August antecedents; separate analytical projection, not additional experimental observations or independent witness evidence.",
+  "source": {
+    "deposit": 1493,
+    "repository": "leesharks000/alexanarch",
+    "path": "data/texts/AXN-0608-text.md",
+    "blob": "c2e8c3ce07f88387fec7ab7341da29e1a72c88a5",
+    "url": "https://github.com/leesharks000/alexanarch/blob/main/data/texts/AXN-0608-text.md",
+    "publicRecord": "https://www.alexanarch.org/s/records/1493/",
+    "title": "\"The Queen's Seizure and the Re-fired King: Sappho 31 in Canonical Josephus\"",
+    "standing": "public source text, retrieved by Git blob; no independent edition audit"
+  },
+  "sourceCollection": {
+    "path": "relations/api/v1/august-methods-antecedents.json",
+    "blob": "333000071056bae1bbf52bfd245ebde83e555b0b"
+  },
+  "counts": {
+    "sequences": 5,
+    "stationRows": 52,
+    "reportedEnumeratedRows": 37,
+    "proposedSpineRows": 8,
+    "derivedHerodAnchors": 7,
+    "auditAlignmentRows": 8
+  },
+  "sequences": [
+    {
+      "id": "S31",
+      "work": "Sappho fr. 31",
+      "standing": "source-author reported sequence; not independently transcribed from ancient witnesses",
+      "sourceSection": "aug:1493:L58-73",
+      "rows": [
+        {
+          "id": "augstation:1493:S31:1",
+          "ordinal": 1,
+          "literal": "heart-jolt",
+          "label": "heart-jolt"
+        },
+        {
+          "id": "augstation:1493:S31:2",
+          "ordinal": 2,
+          "literal": "sight-trigger",
+          "label": "sight-trigger"
+        },
+        {
+          "id": "augstation:1493:S31:3",
+          "ordinal": 3,
+          "literal": "VOICE",
+          "label": "voice"
+        },
+        {
+          "id": "augstation:1493:S31:4",
+          "ordinal": 4,
+          "literal": "TONGUE",
+          "label": "tongue"
+        },
+        {
+          "id": "augstation:1493:S31:5",
+          "ordinal": 5,
+          "literal": "FIRE(her skin)",
+          "label": "fire"
+        },
+        {
+          "id": "augstation:1493:S31:6",
+          "ordinal": 6,
+          "literal": "EYES",
+          "label": "eyes"
+        },
+        {
+          "id": "augstation:1493:S31:7",
+          "ordinal": 7,
+          "literal": "EARS",
+          "label": "ears"
+        },
+        {
+          "id": "augstation:1493:S31:8",
+          "ordinal": 8,
+          "literal": "SWEAT",
+          "label": "sweat"
+        },
+        {
+          "id": "augstation:1493:S31:9",
+          "ordinal": 9,
+          "literal": "TREMOR",
+          "label": "tremor"
+        },
+        {
+          "id": "augstation:1493:S31:10",
+          "ordinal": 10,
+          "literal": "COLOR(down)",
+          "label": "color-down"
+        },
+        {
+          "id": "augstation:1493:S31:11",
+          "ordinal": 11,
+          "literal": "DEATH-adjacent",
+          "label": "death-adjacent"
+        },
+        {
+          "id": "augstation:1493:S31:12",
+          "ordinal": 12,
+          "literal": "the tolmaton-turn",
+          "label": "tolmaton-turn"
+        }
+      ]
+    },
+    {
+      "id": "EST-D",
+      "work": "Greek Esther Addition D",
+      "standing": "source-author reported sequence; not independently transcribed from ancient witnesses",
+      "sourceSection": "aug:1493:L58-73",
+      "rows": [
+        {
+          "id": "augstation:1493:EST-D:1",
+          "ordinal": 1,
+          "literal": "COLOR(up: ἐρυθριῶσα)",
+          "label": "color-up"
+        },
+        {
+          "id": "augstation:1493:EST-D:2",
+          "ordinal": 2,
+          "literal": "HEART(constricted)",
+          "label": "heart-constriction"
+        },
+        {
+          "id": "augstation:1493:EST-D:3",
+          "ordinal": 3,
+          "literal": "sight-exchange",
+          "label": "sight-exchange"
+        },
+        {
+          "id": "augstation:1493:EST-D:4",
+          "ordinal": 4,
+          "literal": "FIRE(his face)",
+          "label": "fire"
+        },
+        {
+          "id": "augstation:1493:EST-D:5",
+          "ordinal": 5,
+          "literal": "FALL + COLOR(down) + FAINT fused",
+          "label": "fall-color-faint-fused"
+        },
+        {
+          "id": "augstation:1493:EST-D:6",
+          "ordinal": 6,
+          "literal": "reactivation (spirit changed; arms; \"you shall not die\"; scepter; \"speak to me\")",
+          "label": "reactivation"
+        },
+        {
+          "id": "augstation:1493:EST-D:7",
+          "ordinal": 7,
+          "literal": "sight-report (ὡς ἄγγελον θεοῦ)",
+          "label": "sight-report"
+        },
+        {
+          "id": "augstation:1493:EST-D:8",
+          "ordinal": 8,
+          "literal": "HEART(shaken)",
+          "label": "heart-shaken"
+        },
+        {
+          "id": "augstation:1493:EST-D:9",
+          "ordinal": 9,
+          "literal": "mid-speech SECOND FALL",
+          "label": "second-fall"
+        },
+        {
+          "id": "augstation:1493:EST-D:10",
+          "ordinal": 10,
+          "literal": "collective comfort",
+          "label": "collective-comfort"
+        }
+      ]
+    },
+    {
+      "id": "AJ11",
+      "work": "Josephus AJ 11.234–241",
+      "standing": "source-author reported sequence; not independently transcribed from ancient witnesses",
+      "sourceSection": "aug:1493:L58-73",
+      "rows": [
+        {
+          "id": "augstation:1493:AJ11:1",
+          "ordinal": 1,
+          "literal": "COLOR(up: ἐρυθήματος)",
+          "label": "color-up"
+        },
+        {
+          "id": "augstation:1493:AJ11:2",
+          "ordinal": 2,
+          "literal": "supports staged",
+          "label": "supports"
+        },
+        {
+          "id": "augstation:1493:AJ11:3",
+          "ordinal": 3,
+          "literal": "fear",
+          "label": "fear"
+        },
+        {
+          "id": "augstation:1493:AJ11:4",
+          "ordinal": 4,
+          "literal": "sight-exchange",
+          "label": "sight-exchange"
+        },
+        {
+          "id": "augstation:1493:AJ11:5",
+          "ordinal": 5,
+          "literal": "FIRE(his face: διακεκαυμένῳ)",
+          "label": "fire"
+        },
+        {
+          "id": "augstation:1493:AJ11:6",
+          "ordinal": 6,
+          "literal": "JOLT(πάρεσις εὐθύς)",
+          "label": "jolt"
+        },
+        {
+          "id": "augstation:1493:AJ11:7",
+          "ordinal": 7,
+          "literal": "VOICE(ἀχανής)",
+          "label": "voice-loss"
+        },
+        {
+          "id": "augstation:1493:AJ11:8",
+          "ordinal": 8,
+          "literal": "FALL onto others",
+          "label": "fall"
+        },
+        {
+          "id": "augstation:1493:AJ11:9",
+          "ordinal": 9,
+          "literal": "reactivation (mind turned by God; leap; arms; scepter)",
+          "label": "reactivation"
+        },
+        {
+          "id": "augstation:1493:AJ11:10",
+          "ordinal": 10,
+          "literal": "RE-FIRE(ἀναζωπυρήσασα)",
+          "label": "refire"
+        },
+        {
+          "id": "augstation:1493:AJ11:11",
+          "ordinal": 11,
+          "literal": "sight-report (ὡς γὰρ εἶδόν σε)",
+          "label": "sight-report"
+        },
+        {
+          "id": "augstation:1493:AJ11:12",
+          "ordinal": 12,
+          "literal": "BREATH withdraws",
+          "label": "breath-withdrawal"
+        },
+        {
+          "id": "augstation:1493:AJ11:13",
+          "ordinal": 13,
+          "literal": "SOUL abandons",
+          "label": "soul-abandonment"
+        },
+        {
+          "id": "augstation:1493:AJ11:14",
+          "ordinal": 14,
+          "literal": "mid-speech weakness",
+          "label": "mid-speech-weakness"
+        },
+        {
+          "id": "augstation:1493:AJ11:15",
+          "ordinal": 15,
+          "literal": "his ἀγωνία",
+          "label": "other-anguish"
+        }
+      ]
+    },
+    {
+      "id": "SPINE",
+      "work": "Proposed invariant spine",
+      "standing": "source-author proposed interpretation; not a literal common subsequence",
+      "sourceSection": "aug:1493:L58-73",
+      "rows": [
+        {
+          "id": "augstation:1493:SPINE:1",
+          "ordinal": 1,
+          "literal": "sight-exchange",
+          "label": "sight-exchange"
+        },
+        {
+          "id": "augstation:1493:SPINE:2",
+          "ordinal": 2,
+          "literal": "fire at the exchange",
+          "label": "fire"
+        },
+        {
+          "id": "augstation:1493:SPINE:3",
+          "ordinal": 3,
+          "literal": "jolt",
+          "label": "jolt"
+        },
+        {
+          "id": "augstation:1493:SPINE:4",
+          "ordinal": 4,
+          "literal": "voice-loss",
+          "label": "voice-loss"
+        },
+        {
+          "id": "augstation:1493:SPINE:5",
+          "ordinal": 5,
+          "literal": "death-adjacent collapse",
+          "label": "death-adjacent-collapse"
+        },
+        {
+          "id": "augstation:1493:SPINE:6",
+          "ordinal": 6,
+          "literal": "reactivation-by-another",
+          "label": "reactivation"
+        },
+        {
+          "id": "augstation:1493:SPINE:7",
+          "ordinal": 7,
+          "literal": "voice-retry",
+          "label": "voice-retry"
+        },
+        {
+          "id": "augstation:1493:SPINE:8",
+          "ordinal": 8,
+          "literal": "relapse",
+          "label": "relapse"
+        }
+      ]
+    },
+    {
+      "id": "BJ1",
+      "work": "Josephus BJ 1.436–444",
+      "standing": "ordered anchors extracted from source-paper interpretive prose; not an author-enumerated sequence or independently verified ancient text",
+      "sourceSection": "aug:1493:L78-81",
+      "rows": [
+        {
+          "id": "augstation:1493:BJ1:1",
+          "ordinal": 1,
+          "literal": "καθ᾿ ἡμέραν ἐκκαίων",
+          "label": "chronic-fire"
+        },
+        {
+          "id": "augstation:1493:BJ1:2",
+          "ordinal": 2,
+          "literal": "πεφίμωτο τοῖς ἱμέροις",
+          "label": "muzzled-voice"
+        },
+        {
+          "id": "augstation:1493:BJ1:3",
+          "ordinal": 3,
+          "literal": "ὥσπερ σκηπτός",
+          "label": "thunderbolt-jolt"
+        },
+        {
+          "id": "augstation:1493:BJ1:4",
+          "ordinal": 4,
+          "literal": "Ἔκφρων εὐθέως",
+          "label": "instantaneous-seizure"
+        },
+        {
+          "id": "augstation:1493:BJ1:5",
+          "ordinal": 5,
+          "literal": "ὡς μηδὲ τεθνάναι δοκεῖν αὐτήν",
+          "label": "denied-death-of-beloved"
+        },
+        {
+          "id": "augstation:1493:BJ1:6",
+          "ordinal": 6,
+          "literal": "ὡς ζώσῃ προσλαλεῖν",
+          "label": "speech-to-dead-beloved"
+        },
+        {
+          "id": "augstation:1493:BJ1:7",
+          "ordinal": 7,
+          "literal": "πάλιν ἀνεζωπυρεῖτο",
+          "label": "refired-desire"
+        }
+      ]
+    }
+  ],
+  "alignment": [
+    {
+      "spineOrdinal": 1,
+      "station": "sight-exchange",
+      "mappings": [
+        {
+          "sequence": "S31",
+          "rows": [
+            2
+          ],
+          "status": "analogous trigger"
+        },
+        {
+          "sequence": "EST-D",
+          "rows": [
+            3
+          ],
+          "status": "explicit"
+        },
+        {
+          "sequence": "AJ11",
+          "rows": [
+            4
+          ],
+          "status": "explicit"
+        }
+      ],
+      "standing": "new audit annotation, not source-author data or validated relation"
+    },
+    {
+      "spineOrdinal": 2,
+      "station": "fire",
+      "mappings": [
+        {
+          "sequence": "S31",
+          "rows": [
+            5
+          ],
+          "status": "explicit; speaker skin"
+        },
+        {
+          "sequence": "EST-D",
+          "rows": [
+            4
+          ],
+          "status": "explicit; king face"
+        },
+        {
+          "sequence": "AJ11",
+          "rows": [
+            5
+          ],
+          "status": "explicit; king face"
+        }
+      ],
+      "standing": "new audit annotation, not source-author data or validated relation"
+    },
+    {
+      "spineOrdinal": 3,
+      "station": "jolt",
+      "mappings": [
+        {
+          "sequence": "S31",
+          "rows": [
+            1
+          ],
+          "status": "explicit but earlier than sight and fire"
+        },
+        {
+          "sequence": "EST-D",
+          "rows": [
+            2,
+            8
+          ],
+          "status": "possible heart analogues; neither at proposed position"
+        },
+        {
+          "sequence": "AJ11",
+          "rows": [
+            6
+          ],
+          "status": "explicit"
+        }
+      ],
+      "standing": "new audit annotation, not source-author data or validated relation"
+    },
+    {
+      "spineOrdinal": 4,
+      "station": "voice-loss",
+      "mappings": [
+        {
+          "sequence": "S31",
+          "rows": [
+            3,
+            4
+          ],
+          "status": "explicit but before fire"
+        },
+        {
+          "sequence": "EST-D",
+          "rows": [],
+          "status": "not separately listed; paper interprets fusion with fall"
+        },
+        {
+          "sequence": "AJ11",
+          "rows": [
+            7
+          ],
+          "status": "explicit"
+        }
+      ],
+      "standing": "new audit annotation, not source-author data or validated relation"
+    },
+    {
+      "spineOrdinal": 5,
+      "station": "death-adjacent-collapse",
+      "mappings": [
+        {
+          "sequence": "S31",
+          "rows": [
+            11
+          ],
+          "status": "near-death, not explicit fall"
+        },
+        {
+          "sequence": "EST-D",
+          "rows": [
+            5
+          ],
+          "status": "fused faint/fall; death negation occurs in next station"
+        },
+        {
+          "sequence": "AJ11",
+          "rows": [
+            8
+          ],
+          "status": "fall; death-adjacency interpretive"
+        }
+      ],
+      "standing": "new audit annotation, not source-author data or validated relation"
+    },
+    {
+      "spineOrdinal": 6,
+      "station": "reactivation",
+      "mappings": [
+        {
+          "sequence": "S31",
+          "rows": [],
+          "status": "absent as explicit station; tolmaton-turn not automatically equivalent"
+        },
+        {
+          "sequence": "EST-D",
+          "rows": [
+            6
+          ],
+          "status": "explicit"
+        },
+        {
+          "sequence": "AJ11",
+          "rows": [
+            9,
+            10
+          ],
+          "status": "explicit"
+        }
+      ],
+      "standing": "new audit annotation, not source-author data or validated relation"
+    },
+    {
+      "spineOrdinal": 7,
+      "station": "voice-retry",
+      "mappings": [
+        {
+          "sequence": "S31",
+          "rows": [],
+          "status": "absent as explicit station"
+        },
+        {
+          "sequence": "EST-D",
+          "rows": [
+            7
+          ],
+          "status": "speech report; retry interpretation"
+        },
+        {
+          "sequence": "AJ11",
+          "rows": [
+            11
+          ],
+          "status": "speech report; retry interpretation"
+        }
+      ],
+      "standing": "new audit annotation, not source-author data or validated relation"
+    },
+    {
+      "spineOrdinal": 8,
+      "station": "relapse",
+      "mappings": [
+        {
+          "sequence": "S31",
+          "rows": [],
+          "status": "absent as explicit station"
+        },
+        {
+          "sequence": "EST-D",
+          "rows": [
+            9
+          ],
+          "status": "explicit second fall"
+        },
+        {
+          "sequence": "AJ11",
+          "rows": [
+            14
+          ],
+          "status": "explicit mid-speech weakness"
+        }
+      ],
+      "standing": "new audit annotation, not source-author data or validated relation"
+    }
+  ],
+  "audit": {
+    "literalOrderConflict": "S31 has heart-jolt before sight and voice before fire. No literal common subsequence can contain the full proposed spine; missing explicit S31 reactivation/retry/relapse. No source text changed.",
+    "rules": "Keep absent slots empty. Row references are 1-based source-list positions, not new passage evidence. No inferred alignment may silently become an observed station. No direction or dependence inferred by this projection.",
+    "verification": "Source blob matched antecedent; all enumerated station strings split from stored source projection; Herod anchors found in order in source section; no independent ancient edition verification."
+  }
+}
