@@ -1,0 +1,13 @@
+{
+ "sha256_of_this_file": "dbf7b3891b166905c08f0b4877d4eb7065403e78f9c8b88b773447468bbd1e08",
+ "accuracy": 0.447,
+ "per_part": {
+  "title": "0/7",
+  "promise": "3/10",
+  "body": "18/30"
+ },
+ "null_mean": 0.325,
+ "null_q95": 0.489,
+ "p": 0.134,
+ "PASS": false
+}
