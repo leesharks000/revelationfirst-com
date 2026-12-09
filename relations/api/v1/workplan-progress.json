@@ -1,6 +1,6 @@
 {
   "schema": "revelationfirst.workplan-progress.v1",
-  "release": "0.12.16",
+  "release": "0.12.17",
   "date": "2026-12-09",
   "plan": "/relations/RESEARCH-PLAN-v0.8.md",
   "planBlobAtCheckpoint": "040cacb52f799beaa5d255161b961a8fd030e6c8",
@@ -34,7 +34,7 @@
         "/relations/inventory/ingestion-v0.8.json",
         "/relations/api/v1/september-authorship.json"
       ],
-      "thisTranche": "Architecture corpus provenance and exact reader text bytes verified; design artifacts remain distinct from observations"
+      "thisTranche": "Expanded custody notebook inspected; existing 69-record projection remains pinned to an older edition and is not current coverage"
     },
     {
       "id": "WP2",
@@ -115,7 +115,7 @@
         "Recover 61 cross-author and 23 within-author null pairs and leak script",
         "Recover manifests/configurations needed to reproduce historical axis/battery figures",
         "Continue semantic ingestion of dependency and splice instruments",
-        "Independent FRAME family-map seal and two complete reader returns; prospective AD held-out/calibrated directional design remains unsealed"
+        "Revise FRAME author-name population and outcome scope before reader execution; independent inputs and prospective AD calibration remain absent"
       ],
       "evidence": [
         "/relations/api/v1/methods.json",
@@ -127,7 +127,7 @@
         "/relations/api/v1/september-authorship.json",
         "/relations/architecture-tests/v0.2/seal.json"
       ],
-      "thisTranche": "Legacy FRAME extraction failures distinguished from FRAME-PAIR; executable exploratory scoring prepared, with no independent reader results"
+      "thisTranche": "Custody scope review records mismatch with v0.2; no reader work or new methods observations"
     },
     {
       "id": "WP6",
@@ -147,9 +147,10 @@
         "/relations/api/v1/field.mjs",
         "/relations/api/v1/coverage.mjs",
         "/relations/api/v1/macula.mjs",
-        "/relations/AD-PRED-01-FRAME-PAIR-01-PROTOCOL-v0.2.md"
+        "/relations/AD-PRED-01-FRAME-PAIR-01-PROTOCOL-v0.2.md",
+        "/relations/architecture-tests/v0.2/SCOPE-REVIEW.md"
       ],
-      "thisTranche": "Scoring gates and synthetic controls pass; no actual affinity returns. Registered 56-cell lexical baseline executed separately; no historical direction verdict."
+      "thisTranche": "Distinguish author-name architecture, Gospel orientation and literary affinity; original sealed baseline retained without a forecast verdict"
     },
     {
       "id": "WP7",
@@ -239,35 +240,51 @@
         "Executed registered lexical baseline after packet-seal commit",
         "All 56 baseline cells and six balanced comparisons retained; unrestricted signs reported without forcing balance"
       ]
+    },
+    {
+      "release": "0.12.17",
+      "completed": [
+        "Expanded custody ledger read at pinned blob d5bbc659d0a617fd3eec414b4592e25a49e75f05",
+        "Eastern author-name versus letter-position mismatch and affinity/orientation distinction recorded",
+        "v0.2 reader execution held for scope revision; original seal and numerical baseline preserved"
+      ]
     }
   ],
   "tranche": {
-    "release": "0.12.16",
+    "release": "0.12.17",
     "completed": [
-      "Executed registered lexical baseline after packet-seal commit",
-      "All 56 baseline cells and six balanced comparisons retained; unrestricted signs reported without forcing balance"
+      "Expanded custody ledger read at pinned blob d5bbc659d0a617fd3eec414b4592e25a49e75f05",
+      "Eastern author-name versus letter-position mismatch and affinity/orientation distinction recorded",
+      "v0.2 reader execution held for scope revision; original seal and numerical baseline preserved"
     ],
     "advanced": [
       "WP1",
       "WP5",
-      "WP6",
-      "WP7"
+      "WP6"
     ],
     "unchanged": [
       "WP2",
       "WP3",
-      "WP4"
+      "WP4",
+      "WP7"
     ],
     "stillOpen": [
-      "Independent FRAME source-family map and two complete reader returns",
-      "Prospective AD held-out targets and calibrated rival-history controls",
-      "Full plan acceptance",
-      "Canonical book/edition alignment and Scrolls fragment-native addresses",
-      "Historical experiment reproduction",
+      "Expanded custody projection and stable revision/row correspondence",
+      "Architecture population/outcome revision before another execution seal",
+      "Independent readers, source-family coding and calibrated prospective AD",
+      "Canonical-book and Scrolls native alignment",
       "Live browser/mobile verification"
     ]
   },
   "nextQueue": [
+    {
+      "task": "Refresh expanded custody projection with revision correspondence; revise architecture author-name population and outcome scope before new scoring",
+      "areas": [
+        "WP1",
+        "WP5",
+        "WP6"
+      ]
+    },
     {
       "task": "Scrolls fragment-native addresses and noncommercial route; Philo canonical-book mapping",
       "areas": [
@@ -297,7 +314,7 @@
     }
   ],
   "architectureStatus": {
-    "FRAME-PAIR-01": "contract/input/packet seal complete; independent family-map seal and two reader returns pending; lexical baseline completed separately, no independent reader result",
+    "FRAME-PAIR-01": "v0.2 preparation retained; reader execution held for author-name population/outcome scope revision; lexical baseline is descriptive only",
     "AD-PRED-01": "retrospective packet seal complete; prospective held-out/calibrated test unsealed"
   }
 }

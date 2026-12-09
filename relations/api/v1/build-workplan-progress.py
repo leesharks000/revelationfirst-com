@@ -92,6 +92,19 @@ def build():
     if not has_baseline:checkpoint['nextQueue'].insert(0,{'task':'Run registered lexical baseline only after committing the input/contract seal','areas':['WP5','WP6']})
     checkpoint['architectureStatus']=seal['status']
     if has_baseline:checkpoint['architectureStatus']['FRAME-PAIR-01']+='; lexical baseline completed separately, no independent reader result'
+    review=ROOT/'relations/architecture-tests/v0.2/SCOPE-REVIEW.md'
+    if review.exists():
+      checkpoint['release']='0.12.17'
+      completed=['Expanded custody ledger read at pinned blob d5bbc659d0a617fd3eec414b4592e25a49e75f05','Eastern author-name versus letter-position mismatch and affinity/orientation distinction recorded','v0.2 reader execution held for scope revision; original seal and numerical baseline preserved']
+      checkpoint['completedTranches'].append({'release':'0.12.17','completed':completed})
+      checkpoint['tranche']={'release':'0.12.17','completed':completed,'advanced':['WP1','WP5','WP6'],'unchanged':['WP2','WP3','WP4','WP7'],'stillOpen':['Expanded custody projection and stable revision/row correspondence','Architecture population/outcome revision before another execution seal','Independent readers, source-family coding and calibrated prospective AD','Canonical-book and Scrolls native alignment','Live browser/mobile verification']}
+      checkpoint['architectureStatus']['FRAME-PAIR-01']='v0.2 preparation retained; reader execution held for author-name population/outcome scope revision; lexical baseline is descriptive only'
+      rows[0]['thisTranche']='Expanded custody notebook inspected; existing 69-record projection remains pinned to an older edition and is not current coverage'
+      rows[4]['openAcceptance'][-1]='Revise FRAME author-name population and outcome scope before reader execution; independent inputs and prospective AD calibration remain absent'
+      rows[4]['thisTranche']='Custody scope review records mismatch with v0.2; no reader work or new methods observations'
+      rows[5]['thisTranche']='Distinguish author-name architecture, Gospel orientation and literary affinity; original sealed baseline retained without a forecast verdict'
+      rows[5]['evidence'].append('/relations/architecture-tests/v0.2/SCOPE-REVIEW.md')
+      checkpoint['nextQueue'].insert(0,{'task':'Refresh expanded custody projection with revision correspondence; revise architecture author-name population and outcome scope before new scoring','areas':['WP1','WP5','WP6']})
     return checkpoint
 
 
