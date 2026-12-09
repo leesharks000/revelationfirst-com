@@ -10,7 +10,9 @@
     "registeredNodes": 1176,
     "scrollLabels": 997,
     "newScrollLabels": 682,
-    "architectureForecasts": 1
+    "architectureForecasts": 1,
+    "totalIndexedWorks": 198,
+    "totalIndexedRecords": 11348
   },
   "checks": [
     "all notebook section pointers located",
@@ -18,12 +20,38 @@
     "unique extension record IDs",
     "Philo multiple sections retained and segment selection works in synthetic control",
     "Josephus native section selector control",
-    "source status, nulls and alternative comparanda retained"
+    "source status, nulls and alternative comparanda retained",
+    "All base and extension record IDs distinct; all non-null participants registered; full union work count recomputed",
+    "Actual pinned Philo Somn. 229 gives two rows; segment 2 selects one; Josephus BJ 2.135 selects one"
   ],
   "limitations": [
     "Full Philo remaining 27 files not audited; book ordinal mapping not independently verified.",
     "No public DSS text adapter or restricted text redistribution.",
     "Some custody prose, authorial hypotheses and unseated/translation-only evidence are not passage-indexable; no claim of complete notebook ingestion.",
-    "Live browser verification outstanding; total unique indexed works must be recomputed across extensions."
-  ]
+    "Live browser verification outstanding."
+  ],
+  "controls": {
+    "philoSection229": [
+      {
+        "line": 229,
+        "segment": 1
+      },
+      {
+        "line": 485,
+        "segment": 2
+      }
+    ],
+    "philoSegment2": [
+      {
+        "line": 485,
+        "segment": 2
+      }
+    ],
+    "josephusWar2_135": [
+      {
+        "line": 808,
+        "ref": "BJ 2.135"
+      }
+    ]
+  }
 }
