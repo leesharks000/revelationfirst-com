@@ -6,6 +6,8 @@
 
 **Lee, 2026-12-08 21:09:** "lets proceed with the garments et al. and a exploratory body mapping should proceed by reading, not instruments"
 
+**Lee, 2026-12-08 21:51:** "i would i think keep the four gospels at the corners and keep thomas in the center with revelation. revelation is the garment. thomas is the son." (Custody notebook §5.14; the forecast that follows from the frame is §5.15.) §3 reads the same pair from the garment side: Revelation clothes, Thomas strips; Revelation shows the son of man clothed to the feet (1:13), and Thomas asks when the disciples will see the son of the living one (37).
+
 **What changed from v0.1.** v0.1 built the map by instrument: lemma lists of body words, curated, tabulated per saying and per verse. v0.2 is built by reading: all of Thomas straight through (NHC II,2, Coptic SCRIPTORIUM segmentation, saying by saying), then all of Revelation straight through (Nestle 1904, Rev 1:1–22:21). The v0.1 locks survive because each was read in context; they are carried into §4 as readings. The v0.1 tables are demoted to a finding aid (Appendix A); they decide nothing.
 
 Coptic below is quoted in the seat's segmentation (morphs spaced). Seats: Thomas `coptic-gnostic` (TEI, `div1 n` = saying), cross-checked against `nag-hammadi/text/coptic/nhc-ii-the-gospel-of-thomas.txt`; Revelation and the synoptics `gnt-nestle1904/text/`.
