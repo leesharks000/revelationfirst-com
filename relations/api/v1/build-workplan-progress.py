@@ -105,6 +105,31 @@ def build():
       rows[5]['thisTranche']='Distinguish author-name architecture, Gospel orientation and literary affinity; original sealed baseline retained without a forecast verdict'
       rows[5]['evidence'].append('/relations/architecture-tests/v0.2/SCOPE-REVIEW.md')
       checkpoint['nextQueue'].insert(0,{'task':'Refresh expanded custody projection with revision correspondence; revise architecture author-name population and outcome scope before new scoring','areas':['WP1','WP5','WP6']})
+    native_path=ROOT/'relations/api/v1/native-mapping-controls.json'
+    if native_path.exists():
+      native=json.loads(native_path.read_text());assert native['status']=='passed'
+      counts=native['counters'];assert counts['philoRowsSelected']==7901 and counts['scrollRowsSelected']==52878
+      mapping=json.loads((ROOT/'relations/api/v1/philo-book-map.json').read_text())
+      scrolls=json.loads((ROOT/'relations/api/v1/scrolls-native-index.json').read_text())
+      checkpoint['release']='0.12.18'
+      completed=['All 31 original Philo XML files verified and every one of 7901 repaired rows text-matched','All 38 physical Philo segments mapped to explicit XML books or section-only works','52878 Scrolls rows indexed under 11179 exact source-unit labels; joins and letters preserved','Native retrieval, SHA/Git hashes and cold/warm-cache noncommercial access gates pass','Native reader and source/license documentation implemented; browser launch blocked by absent executable']
+      checkpoint['completedTranches'].append({'release':'0.12.18','completed':completed})
+      checkpoint['tranche']={'release':'0.12.18','completed':completed,'advanced':['WP1','WP4','WP6','WP7'],'unchanged':['WP2','WP3','WP5'],'stillOpen':['Original Text-Fabric parent/node hierarchy and annotation channels','Independent printed and cross-edition collation; historically ambiguous relation loci','Live/mobile browser and remote-source CORS verification','Expanded custody projection and architecture scope revision','Historical experiment reproduction and independent readers']}
+      checkpoint['counts'].update(philoRowsXmlTextMatched=7901,philoMappedSourceSegments=38,philoExplicitSourceBooks=11,scrollNativeRows=52878,scrollNativeSourceUnits=scrolls['counts']['sourceUnits'],scrollComplexUnitLabels=scrolls['counts']['complexUnitLabels'])
+      rows[0]['thisTranche']='64 source inputs verified against two pinned manifests; no new passage or methods observations'
+      rows[3]['state']='edition-qualified-Philo-book-map-and-Scrolls-flat-addressing-verified; original-node-and-live-acceptance-open'
+      rows[3]['verifiedOrSeated'].extend(['31 original Philo XML / repaired-text pairs verified; 7901 exact section-text matches','38 source segments mapped: 11 explicit books and 27 section-only works','52878 Scrolls native rows / 11179 opaque source units indexed','Explicit noncommercial native-reader route implemented with verified source loader'])
+      rows[3]['openAcceptance']=['Recover original Text-Fabric parent/fragment/column nodes and full uncertainty/correction/alternate/removal channels','Independently collate printed and other editions; resolve ambiguous historical relation citations','Verify deployed/native reader, remote CORS and mobile interactions','Check two remaining Natural Order original-XML manifest entries and printed editions']
+      rows[3]['evidence'].extend(['/relations/api/v1/philo-book-map.json','/relations/api/v1/scrolls-native-index.json','/relations/api/v1/native-mapping-audit.json','/relations/api/v1/native-mapping-controls.json','/relations/native/'])
+      rows[3]['thisTranche']='Edition-qualified book mapping and exact flat-source addressing closed; original-node hierarchy, other annotation channels and live/cross-edition checks remain open'
+      rows[4]['thisTranche']='No new methods records or independent reader results; architecture scope-review hold remains in force'
+      rows[5]['verifiedOrSeated'].append('Native Philo/Scrolls loader and selectors verify hashes and preserve source-unit identity')
+      rows[5]['thisTranche']='Native retrieval module added; literary affinity, historical direction and work-level architecture remain separate'
+      rows[6]['verifiedOrSeated'].append('Native passage reader linked from atlas, with source terms and explicit Scrolls opt-in')
+      rows[6]['thisTranche']='Page implemented and module syntax/core controls pass; browser could not launch because executable is absent, so no live/mobile acceptance'
+      rows[6]['evidence'].extend(['/relations/NATIVE-ADDRESSING.md','/relations/api/v1/native-browser-controls.json'])
+      checkpoint['nextQueue']=[q for q in checkpoint['nextQueue'] if q['task']!='Scrolls fragment-native addresses and noncommercial route; Philo canonical-book mapping']
+      checkpoint['nextQueue'].append({'task':'Original Scrolls Text-Fabric hierarchy/annotations, historical Philo locus disambiguation and independent edition collation','areas':['WP3','WP4']})
     return checkpoint
 
 

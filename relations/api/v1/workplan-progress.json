@@ -1,6 +1,6 @@
 {
   "schema": "revelationfirst.workplan-progress.v1",
-  "release": "0.12.17",
+  "release": "0.12.18",
   "date": "2026-12-09",
   "plan": "/relations/RESEARCH-PLAN-v0.8.md",
   "planBlobAtCheckpoint": "040cacb52f799beaa5d255161b961a8fd030e6c8",
@@ -34,7 +34,7 @@
         "/relations/inventory/ingestion-v0.8.json",
         "/relations/api/v1/september-authorship.json"
       ],
-      "thisTranche": "Expanded custody notebook inspected; existing 69-record projection remains pinned to an older edition and is not current coverage"
+      "thisTranche": "64 source inputs verified against two pinned manifests; no new passage or methods observations"
     },
     {
       "id": "WP2",
@@ -77,26 +77,35 @@
     {
       "id": "WP4",
       "area": "Native texts: Philo, Josephus, Scrolls",
-      "state": "Philo-and-Josephus-file-audits-complete; alignment-and-Scrolls-open",
+      "state": "edition-qualified-Philo-book-map-and-Scrolls-flat-addressing-verified; original-node-and-live-acceptance-open",
       "verifiedOrSeated": [
         "31 of 31 Philo files audited; 7,901 rows and 38 physical segments",
         "4 of 4 Josephus files audited",
         "997 registered Scrolls raw document/witness labels",
-        "Three of five Natural Order manifest entries SHA256-checked"
+        "Three of five Natural Order manifest entries SHA256-checked",
+        "31 original Philo XML / repaired-text pairs verified; 7901 exact section-text matches",
+        "38 source segments mapped: 11 explicit books and 27 section-only works",
+        "52878 Scrolls native rows / 11179 opaque source units indexed",
+        "Explicit noncommercial native-reader route implemented with verified source loader"
       ],
       "openAcceptance": [
-        "Map physical Philo segments to independently verified canonical books",
-        "Complete manuscript/fragment/column/line addressing and explicit NC route for Scrolls",
-        "Validate cross-edition loci and end-to-end native passage/source retrieval",
+        "Recover original Text-Fabric parent/fragment/column nodes and full uncertainty/correction/alternate/removal channels",
+        "Independently collate printed and other editions; resolve ambiguous historical relation citations",
+        "Verify deployed/native reader, remote CORS and mobile interactions",
         "Check two remaining Natural Order original-XML manifest entries and printed editions"
       ],
       "evidence": [
         "/relations/api/v1/philo-native-audit.json",
         "/relations/api/v1/native-seat-audit-multibook-josephus.json",
         "/relations/api/v1/scrolls-document-audit.json",
-        "/relations/api/v1/september-authorship.json"
+        "/relations/api/v1/september-authorship.json",
+        "/relations/api/v1/philo-book-map.json",
+        "/relations/api/v1/scrolls-native-index.json",
+        "/relations/api/v1/native-mapping-audit.json",
+        "/relations/api/v1/native-mapping-controls.json",
+        "/relations/native/"
       ],
-      "thisTranche": "Unchanged; full Philo file audit retained, canonical-book/edition and Scrolls acceptance still open"
+      "thisTranche": "Edition-qualified book mapping and exact flat-source addressing closed; original-node hierarchy, other annotation channels and live/cross-edition checks remain open"
     },
     {
       "id": "WP5",
@@ -127,7 +136,7 @@
         "/relations/api/v1/september-authorship.json",
         "/relations/architecture-tests/v0.2/seal.json"
       ],
-      "thisTranche": "Custody scope review records mismatch with v0.2; no reader work or new methods observations"
+      "thisTranche": "No new methods records or independent reader results; architecture scope-review hold remains in force"
     },
     {
       "id": "WP6",
@@ -136,7 +145,8 @@
       "verifiedOrSeated": [
         "Field, coverage and MACULA modules listed in catalog",
         "Historical seams and competing explanations retained without forced arrows",
-        "56-cell FRAME contract, six balanced partitions and 16 unrestricted assignments sealed with scorer"
+        "56-cell FRAME contract, six balanced partitions and 16 unrestricted assignments sealed with scorer",
+        "Native Philo/Scrolls loader and selectors verify hashes and preserve source-unit identity"
       ],
       "openAcceptance": [
         "Extend multi-anchor role/event transformations and ambiguity handling",
@@ -150,7 +160,7 @@
         "/relations/AD-PRED-01-FRAME-PAIR-01-PROTOCOL-v0.2.md",
         "/relations/architecture-tests/v0.2/SCOPE-REVIEW.md"
       ],
-      "thisTranche": "Distinguish author-name architecture, Gospel orientation and literary affinity; original sealed baseline retained without a forecast verdict"
+      "thisTranche": "Native retrieval module added; literary affinity, historical direction and work-level architecture remain separate"
     },
     {
       "id": "WP7",
@@ -158,7 +168,8 @@
       "state": "data-and-navigation-present; live-mobile-verification-open",
       "verifiedOrSeated": [
         "Catalog and methods landing page expose separate historical collections",
-        "Durable workplan progress JSON and Markdown added"
+        "Durable workplan progress JSON and Markdown added",
+        "Native passage reader linked from atlas, with source terms and explicit Scrolls opt-in"
       ],
       "openAcceptance": [
         "Work/participant indexing for later method shards and historical collections",
@@ -169,9 +180,11 @@
       "evidence": [
         "/relations/methods/",
         "/relations/api/v1/catalog.json",
-        "/relations/WORKPLAN-PROGRESS.md"
+        "/relations/WORKPLAN-PROGRESS.md",
+        "/relations/NATIVE-ADDRESSING.md",
+        "/relations/api/v1/native-browser-controls.json"
       ],
-      "thisTranche": "Catalog and methods navigation expose packet seal and protocol; live/mobile acceptance remains open"
+      "thisTranche": "Page implemented and module syntax/core controls pass; browser could not launch because executable is absent, so no live/mobile acceptance"
     }
   ],
   "counts": {
@@ -197,7 +210,13 @@
     "architectureMatrixCells": 56,
     "architectureReaderPackets": 4,
     "independentArchitectureReaderReturns": 0,
-    "lexicalBaselineCells": 56
+    "lexicalBaselineCells": 56,
+    "philoRowsXmlTextMatched": 7901,
+    "philoMappedSourceSegments": 38,
+    "philoExplicitSourceBooks": 11,
+    "scrollNativeRows": 52878,
+    "scrollNativeSourceUnits": 11179,
+    "scrollComplexUnitLabels": 2219
   },
   "completedTranches": [
     {
@@ -248,32 +267,44 @@
         "Eastern author-name versus letter-position mismatch and affinity/orientation distinction recorded",
         "v0.2 reader execution held for scope revision; original seal and numerical baseline preserved"
       ]
+    },
+    {
+      "release": "0.12.18",
+      "completed": [
+        "All 31 original Philo XML files verified and every one of 7901 repaired rows text-matched",
+        "All 38 physical Philo segments mapped to explicit XML books or section-only works",
+        "52878 Scrolls rows indexed under 11179 exact source-unit labels; joins and letters preserved",
+        "Native retrieval, SHA/Git hashes and cold/warm-cache noncommercial access gates pass",
+        "Native reader and source/license documentation implemented; browser launch blocked by absent executable"
+      ]
     }
   ],
   "tranche": {
-    "release": "0.12.17",
+    "release": "0.12.18",
     "completed": [
-      "Expanded custody ledger read at pinned blob d5bbc659d0a617fd3eec414b4592e25a49e75f05",
-      "Eastern author-name versus letter-position mismatch and affinity/orientation distinction recorded",
-      "v0.2 reader execution held for scope revision; original seal and numerical baseline preserved"
+      "All 31 original Philo XML files verified and every one of 7901 repaired rows text-matched",
+      "All 38 physical Philo segments mapped to explicit XML books or section-only works",
+      "52878 Scrolls rows indexed under 11179 exact source-unit labels; joins and letters preserved",
+      "Native retrieval, SHA/Git hashes and cold/warm-cache noncommercial access gates pass",
+      "Native reader and source/license documentation implemented; browser launch blocked by absent executable"
     ],
     "advanced": [
       "WP1",
-      "WP5",
-      "WP6"
+      "WP4",
+      "WP6",
+      "WP7"
     ],
     "unchanged": [
       "WP2",
       "WP3",
-      "WP4",
-      "WP7"
+      "WP5"
     ],
     "stillOpen": [
-      "Expanded custody projection and stable revision/row correspondence",
-      "Architecture population/outcome revision before another execution seal",
-      "Independent readers, source-family coding and calibrated prospective AD",
-      "Canonical-book and Scrolls native alignment",
-      "Live browser/mobile verification"
+      "Original Text-Fabric parent/node hierarchy and annotation channels",
+      "Independent printed and cross-edition collation; historically ambiguous relation loci",
+      "Live/mobile browser and remote-source CORS verification",
+      "Expanded custody projection and architecture scope revision",
+      "Historical experiment reproduction and independent readers"
     ]
   },
   "nextQueue": [
@@ -283,13 +314,6 @@
         "WP1",
         "WP5",
         "WP6"
-      ]
-    },
-    {
-      "task": "Scrolls fragment-native addresses and noncommercial route; Philo canonical-book mapping",
-      "areas": [
-        "WP4",
-        "WP7"
       ]
     },
     {
@@ -310,6 +334,13 @@
       "task": "Further raw access/exposure recovery and blind source-fidelity study; remaining historical inputs",
       "areas": [
         "WP5"
+      ]
+    },
+    {
+      "task": "Original Scrolls Text-Fabric hierarchy/annotations, historical Philo locus disambiguation and independent edition collation",
+      "areas": [
+        "WP3",
+        "WP4"
       ]
     }
   ],
