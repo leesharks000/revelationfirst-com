@@ -1,0 +1,161 @@
+{
+  "schema": "september-authorship-source-manifest.v1",
+  "sources": [
+    {
+      "id": "axis",
+      "mirror": "relations/sources/september-authorship/axis-v0.7.md",
+      "repository": "leesharks000/alexanarch",
+      "commit": "9f154ddb1385ab9ae1aa91727eccfd74b8371df0",
+      "path": "data/deposits/AXN-0679.md",
+      "blob": "cd04482f9c0ce745aacc5ffc16720045afd0a3e1",
+      "standing": "historical-source",
+      "sha256": "7404c2328a1c6521b01b70445eabb2d21eb14c774fbc843e21bb1ea444574c65",
+      "bytes": 55786,
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "draft",
+      "mirror": "relations/sources/september-authorship/draft-v0.21.md",
+      "repository": "leesharks000/alexanarch",
+      "commit": "8dbf9111e19f34097ec65ed12b8a733d9e5244bd",
+      "path": "data/deposits/AXN-067F.md",
+      "blob": "a50b7d8748a5d62c5a7c72bced1e3d1c263d6f93",
+      "standing": "historical-source",
+      "sha256": "64f1b6cef3f58d0d15f75ec7ea0c726720d4b7360ba5498129a17986cfa3bb76",
+      "bytes": 146112,
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "draftMiddle",
+      "mirror": "relations/sources/september-authorship/draft-v0.42.md",
+      "repository": "leesharks000/alexanarch",
+      "commit": "0ec35e7d97d6fa2742ccf19ce50eae161ac25f72",
+      "path": "data/deposits/AXN-0687.md",
+      "blob": "92715d57384962eff7f7b90e8e4a3691a31726fc",
+      "standing": "historical-source",
+      "sha256": "fbfdc90c8b0b59fee25f87b20073769f68dd09ba2b8020cf61bf34116fc052d0",
+      "bytes": 238992,
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "finalDraft",
+      "mirror": "relations/sources/september-authorship/draft-v1.0-final.md",
+      "repository": "leesharks000/alexanarch",
+      "commit": "c797b204733f8de4f461b76f8d0e5f36dcc7d102",
+      "path": "data/deposits/AXN-0695.md",
+      "blob": "df9ede13d852cb535531b27ced1a3d76e5b4ad97",
+      "standing": "historical-source",
+      "sha256": "92d522b878e7fe8964cbaedd7ee4a6ca5319c371926401046e35cf5099d97371",
+      "bytes": 253400,
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "operationPaper",
+      "mirror": "relations/sources/september-authorship/operation-protocol-v0.5.md",
+      "repository": "leesharks000/alexanarch",
+      "commit": "278bd47cd310c5b4a7c4cfc7ff3b65925732319d",
+      "path": "data/deposits/AXN-0686.md",
+      "blob": "f3d248d27bef75f4148efe87de1c1eb54d5e567d",
+      "standing": "historical-source",
+      "sha256": "f6105f525b359d1f813be5d061f7922ad408ebbf1200b6d282379767604ac86a",
+      "bytes": 65002,
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "natural",
+      "mirror": "relations/sources/september-authorship/natural-order-plan.md",
+      "repository": "leesharks000/alexanarch",
+      "commit": "39ed761337091bc62c75bdb935abd5d3e4194de5",
+      "path": "data/deposits/AXN-068B.md",
+      "blob": "8b67243983e162d9384eea8e9b6e10493aafbdac",
+      "standing": "historical-source",
+      "sha256": "5c7d20769391e7298617de1212484956ae8add1c1ae857dfecd74693c9f2d2f2",
+      "bytes": 11382,
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "axisScript",
+      "mirror": "relations/sources/september-authorship/code/operation-axis-original.py",
+      "repository": "leesharks000/alexanarch",
+      "commit": "0ec35e7d97d6fa2742ccf19ce50eae161ac25f72",
+      "path": "data/attachments/operation_axis.py",
+      "blob": "1d2326829e47e8e1b25f6480ef28a8a03b3a300b",
+      "standing": "earlier-reference-implementation",
+      "sha256": "0c9b89e6217253b1a22c8e951f3ec98852a5676cd79415c751e6fb9d0c5e775f",
+      "bytes": 15903,
+      "license": "CC0"
+    },
+    {
+      "id": "axisScriptV2",
+      "mirror": "relations/sources/september-authorship/code/operation-axis-v0.5.py",
+      "repository": "leesharks000/alexanarch",
+      "commit": "278bd47cd310c5b4a7c4cfc7ff3b65925732319d",
+      "path": "data/attachments/measuring-the-operation/operation_axis.py",
+      "blob": "225810e145f9337ec894073fcce765bc6246cf55",
+      "standing": "v0.5-reference-implementation",
+      "sha256": "fb9ff4d958c1012c319c4691d9af167f127c7b94b99f58b27896b7f476b0a61e",
+      "bytes": 20641,
+      "license": "CC0"
+    },
+    {
+      "id": "rigorScript",
+      "mirror": "relations/sources/september-authorship/code/rigor.py",
+      "repository": "leesharks000/alexanarch",
+      "commit": "278bd47cd310c5b4a7c4cfc7ff3b65925732319d",
+      "path": "data/attachments/measuring-the-operation/rigor.py",
+      "blob": "8c3610a68f2d389a3a4b86119d8c09477b5a24e8",
+      "standing": "referee-working-script",
+      "sha256": "9130a81f757c1a5df82f6ec29ff14de544e900855e1517d1a566adb9e56bb899",
+      "bytes": 4557,
+      "license": "CC BY 4.0 via parent deposit; no standalone header"
+    },
+    {
+      "id": "naturalSource",
+      "mirror": "relations/sources/september-authorship/natural-order/source.json",
+      "repository": "leesharks000/alexanarch",
+      "commit": "39ed761337091bc62c75bdb935abd5d3e4194de5",
+      "path": "data/corpora/natural-order/source.json",
+      "blob": "b4ce37882ae4c7f1b410d6045b9327eb92896cc8",
+      "standing": "historical-source",
+      "sha256": "3d39b1f6741855cb790e18d3d0abeace07e6148a8d98665923627e900574196f",
+      "bytes": 5669,
+      "license": "CC BY-SA 4.0 per source.json; editions public domain"
+    },
+    {
+      "id": "naturalManifest",
+      "mirror": "relations/sources/september-authorship/natural-order/MANIFEST.sha256",
+      "repository": "leesharks000/alexanarch",
+      "commit": "39ed761337091bc62c75bdb935abd5d3e4194de5",
+      "path": "data/corpora/natural-order/MANIFEST.sha256",
+      "blob": "91f3c599cb010d3b45d9c1abd1ca6645491a22e8",
+      "standing": "historical-source",
+      "sha256": "178242e2ab63d6bdef4f691b88a9e875c9dd8d8edc8a2fe3e1aa83844a2ef459",
+      "bytes": 496,
+      "license": "CC BY-SA 4.0 per source.json; editions public domain"
+    },
+    {
+      "id": "naturalGreek",
+      "mirror": "relations/sources/september-authorship/natural-order/text/theophrastus-de-principiis.txt",
+      "repository": "leesharks000/alexanarch",
+      "commit": "39ed761337091bc62c75bdb935abd5d3e4194de5",
+      "path": "data/corpora/natural-order/text/theophrastus-de-principiis.txt",
+      "blob": "c3a442f48faf500d646d18549b114ab14626524b",
+      "standing": "historical-source",
+      "sha256": "23253d8001b2f0a009d5d907ff994125ee835b4cd60c807480766a407ec66815",
+      "bytes": 37092,
+      "license": "CC BY-SA 4.0 per source.json; editions public domain"
+    },
+    {
+      "id": "naturalLambda",
+      "mirror": "relations/sources/september-authorship/natural-order/text/aristotle-metaphysics-lambda.txt",
+      "repository": "leesharks000/alexanarch",
+      "commit": "39ed761337091bc62c75bdb935abd5d3e4194de5",
+      "path": "data/corpora/natural-order/text/aristotle-metaphysics-lambda.txt",
+      "blob": "7a63deac693162533505401968ed2453572ed446",
+      "standing": "historical-source",
+      "sha256": "2089e08cca4ef5a2c47dc7df06bd7e61fecfaa89aa1c7f507564799c0b139408",
+      "bytes": 54374,
+      "license": "CC BY-SA 4.0 per source.json; editions public domain"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "version": "0.12.11",
+  "version": "0.12.12",
   "schema": "RF-RELATIONS-STATIC/1",
   "title": "The New Testament and Its Extended Literature — Total Relations Inventory",
   "status": "Native corpus audits, Scrolls document registry expansion, body/custody notebook projections and versioned architecture forecast; incomplete semantic census.",
@@ -80,7 +80,12 @@
     "authorshipPreregVerifier": "/relations/api/v1/verify-authorship-prereg-recovery.py",
     "authorshipTechnicalReport": "/relations/api/v1/authorship-technical-report.json",
     "authorshipTechnicalReportSource": "/relations/sources/authorship/EA-MEASURES-REPORT-01.md",
-    "authorshipTechnicalReportBuilder": "/relations/api/v1/build-authorship-technical-report.py"
+    "authorshipTechnicalReportBuilder": "/relations/api/v1/build-authorship-technical-report.py",
+    "septemberAuthorship": "/relations/api/v1/september-authorship.json",
+    "septemberAuthorshipBuilder": "/relations/api/v1/build-september-authorship.py",
+    "workplanProgress": "/relations/api/v1/workplan-progress.json",
+    "workplanProgressHuman": "/relations/WORKPLAN-PROGRESS.md",
+    "workplanProgressBuilder": "/relations/api/v1/build-workplan-progress.py"
   },
   "sources": [
     {
@@ -436,7 +441,13 @@
     "authorshipTechnicalReportAssignments": 12,
     "authorshipTechnicalReportUnrunDesigns": 7,
     "authorshipTechnicalReportCitations": 69,
-    "authorshipTechnicalReportCorrectionOverlays": 4
+    "authorshipTechnicalReportCorrectionOverlays": 4,
+    "septemberAuthorshipSourceMirrors": 13,
+    "septemberAuthorshipSections": 218,
+    "septemberAuthorshipTableRows": 682,
+    "septemberAuthorshipCodeProbes": 5,
+    "septemberAuthorshipRepairsReproduced": 4,
+    "septemberAuthorshipUnresolvedCodeProbes": 1
   },
   "semantics": {
     "missing": "Unseen, unindexed, not tested and zero are distinct. No edge is not a negative verdict.",
