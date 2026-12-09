@@ -27,3 +27,6 @@ Freeze positions and scoring before reading held-out candidates. Separate anchor
 
 ## Next implementation
 v0.12: remaining recognition, lacuna, genre, multi-select and foreclosure packets plus full rank matrices; register architecture records separately from passage evidence; preregister heptad/Gospel comparison before scoring. Preserve raw provenance, failed predictions and older seals. Outstanding: 27 Philo audits, NC text route, fragment addressing, independent reruns, hashes, live browser validation. No new experiment claimed here.
+
+## Completed reading checkpoint (2026-12-09)
+The earlier 7ac3bb3 pin preserves the original authorial forecast. The completed generation is d4517a5e46f137415f6f3d407ef4640261e0b746 (115 units: 86 operation, 17 weak, 12 none). The second body pass is 104fb84e81d8f638cc239cec12f05abcd3a54ff7. Both are projected in api/v1/architecture-reading-v03.json (ac9535d). The three acts (Thomas 22,37,114 against Revelation 1,3,12) and vesture partition are retrospective findings; do not describe their discovery as preregistered. Seal an independent test before new readers or held-out candidates.
