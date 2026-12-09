@@ -5,8 +5,8 @@
     "inventoryFiles": 292,
     "instrumentRegisterRows": 52,
     "distinctInstrumentLabels": 50,
-    "experiments": 12,
-    "observations": 1170,
+    "experiments": 17,
+    "observations": 1883,
     "byKind": {
       "predicate-graph-development-case": 36,
       "operation-census-entry": 149,
@@ -27,7 +27,11 @@
       "genre-reverse-equivalence": 3,
       "genre-fitted-parameters": 3,
       "selection-classification-cell": 300,
-      "multi-work-reverse-equivalence": 15
+      "multi-work-reverse-equivalence": 15,
+      "recognition-complex": 30,
+      "recognition-logion-score": 456,
+      "recognition-control-query": 217,
+      "reciprocal-control-statistic": 10
     },
     "worksLinked": 13
   },
@@ -39,15 +43,17 @@
     "36 graph cases, 63 event-pair groups, 15 fields, 90 path configurations, 44 recoveries",
     "work and experiment selection controls",
     "frozen provenance retrieval control",
-    "v0.12: two result JSON source blobs match frozen inventory; 393 source array elements projected verbatim with unique IDs"
+    "v0.12: two result JSON source blobs match frozen inventory; 393 source array elements projected verbatim with unique IDs",
+    "v0.12.1: five original recognition result JSON files retrieved; 713 typed records; unique observation IDs checked. Sources outside original 292-file inventory are explicitly distinguished."
   ],
   "limitations": [
     "No independent experiment rerun or full file hash re-execution in this tranche.",
     "Partial semantic ingestion: genre and multi-select result JSON arrays now projected; full rank matrices, recognition/lacuna/foreclosure packets and other unprojected files remain outstanding.",
-    "No browser or deployment test. No new historical inference."
+    "No browser or deployment test. No new historical inference.",
+    "RA-GR-01/02 report inspected but original result arrays not yet projected; RUN-F01 and remaining rankings/lacuna/foreclosure pending. Recognition scores are repeated views of shared readers, not independent observations. No new rerun or browser test."
   ],
   "previousValidation": {
-    "version": "0.11.0",
-    "blob": "47030b8bbb81820cbbbfa9b20f9d0508f309a8c8"
+    "version": "0.12.0",
+    "blob": "2eea376fd2c1d6e4289d02dea6bb5bb0b5933590"
   }
 }
