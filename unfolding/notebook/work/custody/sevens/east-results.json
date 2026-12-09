@@ -1,0 +1,516 @@
+{
+ "version": "links2 v0.3.1 (5.19bl) / EAST-01",
+ "barnabas_lemmatization_coverage": 0.568,
+ "not_runnable": {
+  "G5BP": "Philip has no Greek text (Coptic only, Nag Hammadi); cannot stand in a Greek instrument",
+  "G5P": "as G5BP"
+ },
+ "results": {
+  "C7|FULL|four sevens": {
+   "assignment": {
+    "James": "Smyrna",
+    "1 Pet": "Sardis",
+    "2 Pet": "Laodicea",
+    "1 John": "Thyatira",
+    "2 John": "Pergamum",
+    "3 John": "Ephesus",
+    "Jude": "Philadelphia"
+   },
+   "total": 0.54,
+   "p_vs_shifts": 0.846,
+   "stability": {
+    "James": 0.65,
+    "1 Pet": 0.6,
+    "2 Pet": 0.47,
+    "1 John": 0.64,
+    "2 John": 0.58,
+    "3 John": 0.67,
+    "Jude": 0.35
+   },
+   "mean_stability": 0.57
+  },
+  "C7|FULL|letters": {
+   "assignment": {
+    "James": "Laodicea",
+    "1 Pet": "Smyrna",
+    "2 Pet": "Ephesus",
+    "1 John": "Sardis",
+    "2 John": "Pergamum",
+    "3 John": "Philadelphia",
+    "Jude": "Thyatira"
+   },
+   "total": 0.64,
+   "p_vs_shifts": 1.0,
+   "stability": {
+    "James": 0.53,
+    "1 Pet": 0.68,
+    "2 Pet": 0.33,
+    "1 John": 0.36,
+    "2 John": 0.26,
+    "3 John": 0.76,
+    "Jude": 0.38
+   },
+   "mean_stability": 0.47
+  },
+  "C7|LEX|four sevens": {
+   "assignment": {
+    "James": "Smyrna",
+    "1 Pet": "Sardis",
+    "2 Pet": "Laodicea",
+    "1 John": "Thyatira",
+    "2 John": "Pergamum",
+    "3 John": "Ephesus",
+    "Jude": "Philadelphia"
+   },
+   "total": 0.483,
+   "p_vs_shifts": 0.564,
+   "stability": {
+    "James": 0.39,
+    "1 Pet": 0.6,
+    "2 Pet": 0.42,
+    "1 John": 0.54,
+    "2 John": 0.59,
+    "3 John": 0.65,
+    "Jude": 0.25
+   },
+   "mean_stability": 0.49
+  },
+  "C7|LEX|letters": {
+   "assignment": {
+    "James": "Laodicea",
+    "1 Pet": "Smyrna",
+    "2 Pet": "Philadelphia",
+    "1 John": "Sardis",
+    "2 John": "Pergamum",
+    "3 John": "Ephesus",
+    "Jude": "Thyatira"
+   },
+   "total": 0.498,
+   "p_vs_shifts": 1.0,
+   "stability": {
+    "James": 0.46,
+    "1 Pet": 0.53,
+    "2 Pet": 0.41,
+    "1 John": 0.39,
+    "2 John": 0.47,
+    "3 John": 0.32,
+    "Jude": 0.34
+   },
+   "mean_stability": 0.42
+  },
+  "C7H|FULL|four sevens": {
+   "assignment": {
+    "James": "left out",
+    "1 Pet": "Sardis",
+    "2 Pet": "Laodicea",
+    "1 John": "Thyatira",
+    "2 John": "Pergamum",
+    "3 John": "Ephesus",
+    "Jude": "Philadelphia",
+    "Hebrews": "Smyrna"
+   },
+   "total": 0.588,
+   "p_vs_shifts": 0.667,
+   "stability": {
+    "James": 0.58,
+    "1 Pet": 0.6,
+    "2 Pet": 0.41,
+    "1 John": 0.63,
+    "2 John": 0.51,
+    "3 John": 0.66,
+    "Jude": 0.3,
+    "Hebrews": 0.56
+   },
+   "mean_stability": 0.53
+  },
+  "C7H|FULL|letters": {
+   "assignment": {
+    "James": "Laodicea",
+    "1 Pet": "Smyrna",
+    "2 Pet": "left out",
+    "1 John": "Ephesus",
+    "2 John": "Sardis",
+    "3 John": "Philadelphia",
+    "Jude": "Thyatira",
+    "Hebrews": "Pergamum"
+   },
+   "total": 0.732,
+   "p_vs_shifts": 1.0,
+   "stability": {
+    "James": 0.55,
+    "1 Pet": 0.79,
+    "2 Pet": 0.27,
+    "1 John": 0.23,
+    "2 John": 0.59,
+    "3 John": 0.86,
+    "Jude": 0.48,
+    "Hebrews": 0.55
+   },
+   "mean_stability": 0.54
+  },
+  "C7H|LEX|four sevens": {
+   "assignment": {
+    "James": "left out",
+    "1 Pet": "Sardis",
+    "2 Pet": "Laodicea",
+    "1 John": "Thyatira",
+    "2 John": "Pergamum",
+    "3 John": "Ephesus",
+    "Jude": "Philadelphia",
+    "Hebrews": "Smyrna"
+   },
+   "total": 0.529,
+   "p_vs_shifts": 0.436,
+   "stability": {
+    "James": 0.5,
+    "1 Pet": 0.6,
+    "2 Pet": 0.47,
+    "1 John": 0.55,
+    "2 John": 0.58,
+    "3 John": 0.64,
+    "Jude": 0.3,
+    "Hebrews": 0.58
+   },
+   "mean_stability": 0.53
+  },
+  "C7H|LEX|letters": {
+   "assignment": {
+    "James": "Laodicea",
+    "1 Pet": "Smyrna",
+    "2 Pet": "Philadelphia",
+    "1 John": "Sardis",
+    "2 John": "Pergamum",
+    "3 John": "Ephesus",
+    "Jude": "Thyatira",
+    "Hebrews": "left out"
+   },
+   "total": 0.487,
+   "p_vs_shifts": 1.0,
+   "stability": {
+    "James": 0.55,
+    "1 Pet": 0.55,
+    "2 Pet": 0.33,
+    "1 John": 0.35,
+    "2 John": 0.46,
+    "3 John": 0.36,
+    "Jude": 0.32,
+    "Hebrews": 0.51
+   },
+   "mean_stability": 0.43
+  },
+  "G5|FULL|four sevens": {
+   "assignment": {
+    "James": "Smyrna",
+    "Peter": "Laodicea",
+    "John": "Ephesus",
+    "Jude": "Thyatira",
+    "Hebrews": "Philadelphia"
+   },
+   "total": 0.279,
+   "p_vs_shifts": 0.821,
+   "stability": {
+    "James": 0.2,
+    "Peter": 0.64,
+    "John": 0.79,
+    "Jude": 0.32,
+    "Hebrews": 0.27
+   },
+   "mean_stability": 0.44
+  },
+  "G5|FULL|letters": {
+   "assignment": {
+    "James": "Laodicea",
+    "Peter": "Smyrna",
+    "John": "Sardis",
+    "Jude": "Philadelphia",
+    "Hebrews": "Pergamum"
+   },
+   "total": 0.393,
+   "p_vs_shifts": 1.0,
+   "stability": {
+    "James": 0.71,
+    "Peter": 0.8,
+    "John": 0.71,
+    "Jude": 0.41,
+    "Hebrews": 0.88
+   },
+   "mean_stability": 0.7
+  },
+  "G5|LEX|four sevens": {
+   "assignment": {
+    "James": "Thyatira",
+    "Peter": "Laodicea",
+    "John": "Ephesus",
+    "Jude": "Philadelphia",
+    "Hebrews": "Smyrna"
+   },
+   "total": 0.249,
+   "p_vs_shifts": 0.744,
+   "stability": {
+    "James": 0.27,
+    "Peter": 0.46,
+    "John": 0.86,
+    "Jude": 0.26,
+    "Hebrews": 0.7
+   },
+   "mean_stability": 0.51
+  },
+  "G5|LEX|letters": {
+   "assignment": {
+    "James": "Laodicea",
+    "Peter": "Smyrna",
+    "John": "Ephesus",
+    "Jude": "Philadelphia",
+    "Hebrews": "Pergamum"
+   },
+   "total": 0.298,
+   "p_vs_shifts": 0.974,
+   "stability": {
+    "James": 0.69,
+    "Peter": 0.75,
+    "John": 0.53,
+    "Jude": 0.36,
+    "Hebrews": 0.9
+   },
+   "mean_stability": 0.64
+  },
+  "G5B|LEX|four sevens": {
+   "assignment": {
+    "James": "Sardis",
+    "Peter": "Laodicea",
+    "John": "Ephesus",
+    "Jude": "Thyatira",
+    "Hebrews": "Smyrna",
+    "Barnabas": "Philadelphia"
+   },
+   "total": 0.293,
+   "p_vs_shifts": 0.923,
+   "stability": {
+    "James": 0.38,
+    "Peter": 0.56,
+    "John": 0.92,
+    "Jude": 0.28,
+    "Hebrews": 0.7,
+    "Barnabas": 0.51
+   },
+   "mean_stability": 0.56
+  },
+  "G5B|LEX|letters": {
+   "assignment": {
+    "James": "Laodicea",
+    "Peter": "Smyrna",
+    "John": "Ephesus",
+    "Jude": "Philadelphia",
+    "Hebrews": "Thyatira",
+    "Barnabas": "Pergamum"
+   },
+   "total": 0.299,
+   "p_vs_shifts": 1.0,
+   "stability": {
+    "James": 0.59,
+    "Peter": 0.62,
+    "John": 0.6,
+    "Jude": 0.36,
+    "Hebrews": 0.13,
+    "Barnabas": 0.69
+   },
+   "mean_stability": 0.5
+  },
+  "PAUL|FULL|four sevens": {
+   "assignment": {
+    "Corinth": "Thyatira",
+    "Ephesus": "Laodicea",
+    "Philippi": "Ephesus",
+    "Colossae": "Philadelphia",
+    "Galatia": "Pergamum",
+    "Thessalonica": "Smyrna",
+    "Rome": "Sardis"
+   },
+   "total": 0.212,
+   "p_vs_shifts": 0.974,
+   "stability": {
+    "Corinth": 0.51,
+    "Ephesus": 0.66,
+    "Philippi": 0.43,
+    "Colossae": 0.61,
+    "Galatia": 0.44,
+    "Thessalonica": 0.38,
+    "Rome": 0.21
+   },
+   "mean_stability": 0.46
+  },
+  "PAUL|FULL|letters": {
+   "assignment": {
+    "Corinth": "Thyatira",
+    "Ephesus": "Philadelphia",
+    "Philippi": "Sardis",
+    "Colossae": "Laodicea",
+    "Galatia": "Ephesus",
+    "Thessalonica": "Pergamum",
+    "Rome": "Smyrna"
+   },
+   "total": 0.325,
+   "p_vs_shifts": 1.0,
+   "stability": {
+    "Corinth": 0.75,
+    "Ephesus": 0.56,
+    "Philippi": 0.59,
+    "Colossae": 0.63,
+    "Galatia": 0.3,
+    "Thessalonica": 0.38,
+    "Rome": 0.49
+   },
+   "mean_stability": 0.53
+  },
+  "PAUL|LEX|four sevens": {
+   "assignment": {
+    "Corinth": "Ephesus",
+    "Ephesus": "Thyatira",
+    "Philippi": "Sardis",
+    "Colossae": "Philadelphia",
+    "Galatia": "Pergamum",
+    "Thessalonica": "Laodicea",
+    "Rome": "Smyrna"
+   },
+   "total": 0.171,
+   "p_vs_shifts": 1.0,
+   "stability": {
+    "Corinth": 0.27,
+    "Ephesus": 0.43,
+    "Philippi": 0.48,
+    "Colossae": 0.64,
+    "Galatia": 0.32,
+    "Thessalonica": 0.35,
+    "Rome": 0.3
+   },
+   "mean_stability": 0.4
+  },
+  "PAUL|LEX|letters": {
+   "assignment": {
+    "Corinth": "Thyatira",
+    "Ephesus": "Philadelphia",
+    "Philippi": "Sardis",
+    "Colossae": "Laodicea",
+    "Galatia": "Ephesus",
+    "Thessalonica": "Pergamum",
+    "Rome": "Smyrna"
+   },
+   "total": 0.262,
+   "p_vs_shifts": 0.974,
+   "stability": {
+    "Corinth": 0.46,
+    "Ephesus": 0.29,
+    "Philippi": 0.6,
+    "Colossae": 0.53,
+    "Galatia": 0.27,
+    "Thessalonica": 0.42,
+    "Rome": 0.69
+   },
+   "mean_stability": 0.46
+  }
+ },
+ "frame": {
+  "JAS|FULL": {
+   "ratio": 1.07,
+   "p": 0.225,
+   "edge_verses_each_end": 22,
+   "verses": 108
+  },
+  "1PE|FULL": {
+   "ratio": 1.118,
+   "p": 0.185,
+   "edge_verses_each_end": 21,
+   "verses": 105
+  },
+  "2PE|FULL": {
+   "ratio": 0.817,
+   "p": 0.905,
+   "edge_verses_each_end": 12,
+   "verses": 61
+  },
+  "1JN|FULL": {
+   "ratio": 1.237,
+   "p": 0.01,
+   "edge_verses_each_end": 21,
+   "verses": 105
+  },
+  "2JN|FULL": {
+   "ratio": 0.819,
+   "p": 0.805,
+   "edge_verses_each_end": 3,
+   "verses": 13
+  },
+  "3JN|FULL": {
+   "ratio": 0.478,
+   "p": 0.97,
+   "edge_verses_each_end": 3,
+   "verses": 15
+  },
+  "JUD|FULL": {
+   "ratio": 1.259,
+   "p": 0.17,
+   "edge_verses_each_end": 5,
+   "verses": 25
+  },
+  "HEB|FULL": {
+   "ratio": 1.04,
+   "p": 0.305,
+   "edge_verses_each_end": 61,
+   "verses": 303
+  },
+  "JAS|LEX": {
+   "ratio": 1.028,
+   "p": 0.42,
+   "edge_verses_each_end": 22,
+   "verses": 108
+  },
+  "1PE|LEX": {
+   "ratio": 1.063,
+   "p": 0.335,
+   "edge_verses_each_end": 21,
+   "verses": 105
+  },
+  "2PE|LEX": {
+   "ratio": 0.886,
+   "p": 0.8,
+   "edge_verses_each_end": 12,
+   "verses": 61
+  },
+  "1JN|LEX": {
+   "ratio": 1.178,
+   "p": 0.06,
+   "edge_verses_each_end": 21,
+   "verses": 105
+  },
+  "2JN|LEX": {
+   "ratio": 0.884,
+   "p": 0.63,
+   "edge_verses_each_end": 3,
+   "verses": 13
+  },
+  "3JN|LEX": {
+   "ratio": 0.528,
+   "p": 0.96,
+   "edge_verses_each_end": 3,
+   "verses": 15
+  },
+  "JUD|LEX": {
+   "ratio": 1.289,
+   "p": 0.155,
+   "edge_verses_each_end": 5,
+   "verses": 25
+  },
+  "HEB|LEX": {
+   "ratio": 1.044,
+   "p": 0.31,
+   "edge_verses_each_end": 61,
+   "verses": 303
+  },
+  "BAR|LEX": {
+   "ratio": 0.805,
+   "p": 1.0,
+   "edge_verses_each_end": 39,
+   "verses": 194
+  }
+ }
+}
