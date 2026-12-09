@@ -54,7 +54,7 @@ export function selectScrolls(rows,collection,{document,unit,range}={}) {
  }
  const expected=[...desired.values()].filter(n=>n>=a&&n<=b);if(selected.length!==expected.length)throw Error('Indexed native rows missing from supplied text.');
  const missingNativeLines=[];if(range)for(let n=a;n<=b;n++)if(!found.has(n))missingNativeLines.push(n);
- return {rows:selected,document,unit,missingNativeLines,edition:collection.edition,license:collection.license,source:collection.url,standing:'Exact source-unit addressing; absent flat rows are not evidence of absent manuscript text. Reconstruction brackets retained; other TF annotation channels require original features.'};
+ return {rows:selected,collectionId:collection.id,sourceSha256:collection.sha256,document,unit,missingNativeLines,edition:collection.edition,license:collection.license,source:collection.url,standing:'Exact source-unit addressing; absent flat rows are not evidence of absent manuscript text. Reconstruction brackets retained; other TF annotation channels require original features.'};
 }
 export async function loadNativeFile(file,{noncommercial=false,fetchImpl=globalThis.fetch}={}) {
  const dss=file.id.startsWith('dss:');
