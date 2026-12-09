@@ -130,6 +130,28 @@ def build():
       rows[6]['evidence'].extend(['/relations/NATIVE-ADDRESSING.md','/relations/api/v1/native-browser-controls.json'])
       checkpoint['nextQueue']=[q for q in checkpoint['nextQueue'] if q['task']!='Scrolls fragment-native addresses and noncommercial route; Philo canonical-book mapping']
       checkpoint['nextQueue'].append({'task':'Original Scrolls Text-Fabric hierarchy/annotations, historical Philo locus disambiguation and independent edition collation','areas':['WP3','WP4']})
+    bridge_path=ROOT/'relations/api/v1/scrolls-tf-controls.json'
+    if bridge_path.exists():
+      bridge=json.loads((ROOT/'relations/api/v1/scrolls-tf-bridge.json').read_text())
+      controls=json.loads(bridge_path.read_text());assert controls['status']=='passed' and controls['checks']['readableRowsJoined']==52878
+      loci=json.loads((ROOT/'relations/api/v1/philo-locus-resolution.json').read_text())
+      checkpoint['release']='0.12.19'
+      completed=['14 original TF features and both flat source files verified against manifest hashes','All 52878 emitted rows joined to original line/fragment/scroll/sign nodes and five annotation channels','17 whitespace-only original lines retained; four reused raw scroll labels and three shared flat-unit groups retain separate original nodes','Independent source-feature rendering reproduces every flat line under declared normalization','1371 existing Philo participant loci reviewed: 946 unique current-edition candidates and 425 ambiguous books retained','Consent/hash/source-identity/feature-scope controls pass; native page exposes optional original annotation details']
+      checkpoint['completedTranches'].append({'release':'0.12.19','completed':completed})
+      checkpoint['tranche']={'release':'0.12.19','completed':completed,'advanced':['WP1','WP3','WP4','WP6'],'unchanged':['WP2','WP5','WP7'],'stillOpen':['425 ambiguous Philo participant citations need original quotation/context evidence','Other relation collections and nonstandard citation coverage','Independent printed/manuscript-image collation and physical fragment joins','Live/mobile/deployed browser verification','Expanded custody projection and architecture scope revision','Historical reruns and independent readers']}
+      checkpoint['counts'].update(scrollRowsOriginalNodesJoined=52878,scrollOriginalLineNodes=52895,scrollOmittedWhitespaceLines=17,scrollOriginalFragmentNodes=11182,scrollOriginalScrollNodes=1001,philoReportedParticipantsReviewed=1371,philoUniqueCurrentEditionCandidates=946,philoAmbiguousParticipantsRetained=425)
+      rows[0]['thisTranche']='Original TF source and flat export reconciled; omitted blank lines and reused node labels recorded without new evidence records'
+      rows[2]['thisTranche']='Existing Philo citation participants now have explicit edition-qualified candidate loci; 425 ambiguous cases remain open'
+      rows[2]['evidence'].append('/relations/api/v1/philo-locus-resolution.json')
+      rows[3]['state']='original-TF-node-and-five-sign-annotation-bridge-verified; historical-locus-and-independent-collation-open'
+      rows[3]['verifiedOrSeated'].extend(['All 52878 emitted Scrolls rows linked to original sign/line/fragment/scroll nodes','All direct reconstruction/uncertainty/correction/alternate/removal sign flags linked','17 whitespace-only original line nodes retained outside flat export','1371 Philo reported participants enumerated against verified book map'])
+      rows[3]['openAcceptance']=['Adjudicate 425 ambiguous Philo citations from original quotation/context; audit other relation collections','Independently collate printed editions/manuscript images and verify physical joins; original TF has no separate column node type','Verify deployed/native reader, remote CORS and mobile interactions','Check two remaining Natural Order original-XML manifest entries and printed editions']
+      rows[3]['thisTranche']='Original-node hierarchy and five direct-sign annotation channels closed within the pinned TF model; source normalization fully reproduced, physical/cross-edition claims remain open'
+      rows[3]['evidence'].extend(['/relations/api/v1/scrolls-tf-bridge.json','/relations/api/v1/scrolls-tf-controls.json','/relations/api/v1/philo-locus-resolution.json'])
+      rows[5]['thisTranche']='Optional source-node/annotation attachment added with separate slot coordinates, hash/source identity checks and cold/warm-cache noncommercial gates'
+      rows[6]['thisTranche']='Original-node details implemented in native reader; browser/mobile/deployed behavior still unverified'
+      checkpoint['nextQueue']=[q for q in checkpoint['nextQueue'] if q['task']!='Original Scrolls Text-Fabric hierarchy/annotations, historical Philo locus disambiguation and independent edition collation']
+      checkpoint['nextQueue'].append({'task':'Resolve 425 ambiguous Philo participant citations from source quotations/context; extend coverage and collate independent editions/images','areas':['WP3','WP4']})
     return checkpoint
 
 
