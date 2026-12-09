@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {MODEL,makeModel,projectNeighbors} from './model.mjs';
+import {MODEL,makeModel,projectNeighbors,candidateLinks,candidateLinkPath} from './model.mjs';
+import {staticModel} from './static-model.mjs';
 const works=JSON.parse(fs.readFileSync(new URL('../api/v1/works.json',import.meta.url)));
 const nodes=makeModel(works),kind=k=>nodes.filter(n=>n.kind===k);
 assert.equal(kind('west').length,7);assert.equal(kind('west').flatMap(n=>n.workIds).length,9);
@@ -24,4 +25,12 @@ const html=fs.readFileSync(new URL('./index.html',import.meta.url),'utf8');
 const ids=[...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);assert.equal(new Set(ids).size,ids.length);
 for(const name of ['spatial.mjs','explorer.mjs']){const source=fs.readFileSync(new URL('./'+name,import.meta.url),'utf8');for(const match of source.matchAll(/\$\('([^']+)'\)/g))assert.ok(ids.includes(match[1]),name+' missing control '+match[1])}
 assert.ok(html.indexOf('id="graph"')<html.indexOf('id="area"'));
-console.log(JSON.stringify({passed:true,positions:nodes.length,registeredWorks:works.length,westGroups:7,eastReceivedNames:4,eastOpenPositions:3,candidates:3,projection:'preserves work-level counts and lenses; no generated open-position edges'}));
+const hypotheses=candidateLinks(nodes);assert.equal(hypotheses.length,9);
+assert.equal(new Set(hypotheses.map(l=>l.source.id+'|'+l.target.id)).size,9);
+assert.ok(hypotheses.every(l=>l.source.kind==='candidate'&&l.source.label.endsWith('?')&&l.target.kind==='open'&&!l.target.workIds.length));
+assert.ok(hypotheses.every(l=>l.kind==='possible-eastern-epistle'&&!('count' in l)&&!('layers' in l)));
+const before=candidateLinkPath(hypotheses[0]);hypotheses[0].source.x+=10;assert.notEqual(candidateLinkPath(hypotheses[0]),before);hypotheses[0].source.x-=10;
+const home=fs.readFileSync(new URL('../../index.html',import.meta.url),'utf8');assert.ok(home.includes(staticModel()),'Home preview must match the shared model');
+assert.equal([...staticModel().matchAll(/data-model-node=/g)].length,nodes.length);
+assert.equal([...staticModel().matchAll(/class="candidate-link"/g)].length,9);
+console.log(JSON.stringify({passed:true,positions:nodes.length,registeredWorks:works.length,westGroups:7,eastReceivedNames:4,eastOpenPositions:3,candidates:3,tentativeConnections:9,staticPreview:'matches shared model',projection:'preserves work-level counts and lenses; no generated open-position edges'}));

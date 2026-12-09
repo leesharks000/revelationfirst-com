@@ -1,5 +1,5 @@
 // The arrangement expresses the working thesis. Membership is not an evidence edge.
-export const MODEL={id:'RF-SPATIAL-2026-12-09',standing:'Author-directed working model',
+export const MODEL={id:'RF-SPATIAL-2026-12-09',standing:'Author-directed working model',revision:2,candidateStanding:'Possible eastern epistles; connections to all three open eastern positions are tentative and assign no occupant.',
  center:['Revelation','Thomas'],
  west:[['Corinth','1 Corinthians','2 Corinthians'],['Ephesus','Ephesians'],['Philippi','Philippians'],['Colossae','Colossians'],['Galatia','Galatians'],['Thessalonica','1 Thessalonians','2 Thessalonians'],['Rome','Romans']],
  east:[['James','James'],['Peter','1 Peter','2 Peter'],['John','1 John','2 John','3 John'],['Jude','Jude']],
@@ -26,3 +26,7 @@ export function projectNeighbors(nodes,works,list){
  const registry=new Map();for(const w of works){registry.set(w.id,w);if(w.sourceLabel)registry.set(w.sourceLabel,w);registry.set(w.label,w)}
  const result=new Map();for(const item of list){const w=registry.get(item.workId)||registry.get(item.neighbor),id=w&&lookup.get(w.id);if(!id)continue;if(!result.has(id))result.set(id,[]);result.get(id).push({...item,workId:w.id})}return result;
 }
+
+// These are spatial hypotheses only. Every candidate remains possible at every open slot.
+export function candidateLinks(nodes){return nodes.filter(n=>n.kind==='candidate').flatMap(source=>nodes.filter(n=>n.kind==='open').map(target=>({source,target,kind:'possible-eastern-epistle',standing:'tentative; no slot assignment'})))}
+export function candidateLinkPath({source,target}){return `M ${source.x+15} ${source.y-15} C 1120 ${source.y-100}, 1120 ${target.y}, ${target.x+target.r} ${target.y}`}

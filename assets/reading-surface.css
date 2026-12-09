@@ -56,7 +56,7 @@
 
 /* Relations instrument: a first-class home entrance. */
 .rf-mast nav a[href="/relations/explorer/"]{color:#efd08b;border-bottom:1px solid #b08a43}
-.rf-home .rf-graph-feature{display:grid;grid-template-columns:1.1fr 1fr;gap:2rem;align-items:center;margin:2rem 0 3rem;padding:2rem;border:1px solid #67533b;border-radius:12px;background:radial-gradient(ellipse at right,#302317,#13100e 72%);color:#eadfce}
+.rf-home .rf-graph-feature{display:grid;grid-template-columns:1fr;gap:1rem;align-items:center;margin:2rem 0 3rem;padding:2rem;border:1px solid #67533b;border-radius:12px;background:radial-gradient(ellipse at right,#302317,#13100e 72%);color:#eadfce}
 .rf-home .rf-graph-kicker{color:#e0b96a;font:11px var(--mono);letter-spacing:.13em;text-transform:uppercase}
 .rf-home .rf-graph-feature h2{font:clamp(1.7rem,3vw,2.7rem)/1.1 Georgia,serif;text-transform:none;letter-spacing:0;border:0;margin:.5rem 0 1rem;padding:0;color:#f0dfbd}
 .rf-home .rf-graph-feature p{font:16px/1.6 var(--sans,system-ui,sans-serif);margin-bottom:1rem}
@@ -65,3 +65,5 @@
 .rf-home .rf-graph-feature .rf-graph-secondary{font-size:12px;margin:1rem 0 0}.rf-home .rf-graph-feature a{color:#e8c682}.rf-home .rf-graph-feature .rf-graph-enter{color:#20180e}
 .rf-home .rf-graph-preview{text-decoration:none;text-align:center;display:block}.rf-home .rf-graph-preview svg{display:block;width:100%;height:auto}.rf-home .rf-graph-preview span{font-size:12px}
 @media(max-width:760px){.rf-home .rf-graph-feature{grid-template-columns:1fr;padding:1.2rem;gap:1rem}.rf-home .rf-graph-preview{max-width:480px;margin:auto}.rf-home .rf-graph-feature p{font-size:15px}}
+
+.rf-home .rf-graph-feature>div{max-width:76ch}.rf-home .rf-graph-preview{width:100%;max-width:none}.rf-home .rf-graph-preview svg{background:#100f0e;border-radius:8px}.rf-home .rf-graph-preview .rf-preview-note{display:block;font-size:12px;line-height:1.5;margin:.7rem auto;max-width:65ch}
