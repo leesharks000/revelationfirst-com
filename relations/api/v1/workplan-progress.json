@@ -1,6 +1,6 @@
 {
   "schema": "revelationfirst.workplan-progress.v1",
-  "release": "0.12.15",
+  "release": "0.12.16",
   "date": "2026-12-09",
   "plan": "/relations/RESEARCH-PLAN-v0.8.md",
   "planBlobAtCheckpoint": "040cacb52f799beaa5d255161b961a8fd030e6c8",
@@ -149,7 +149,7 @@
         "/relations/api/v1/macula.mjs",
         "/relations/AD-PRED-01-FRAME-PAIR-01-PROTOCOL-v0.2.md"
       ],
-      "thisTranche": "Scoring gates and synthetic controls pass; no actual affinity returns. Lexical baseline not yet run; commit packet seal first."
+      "thisTranche": "Scoring gates and synthetic controls pass; no actual affinity returns. Registered 56-cell lexical baseline executed separately; no historical direction verdict."
     },
     {
       "id": "WP7",
@@ -196,7 +196,7 @@
     "architectureMatrixCells": 56,
     "architectureReaderPackets": 4,
     "independentArchitectureReaderReturns": 0,
-    "lexicalBaselineCells": 0
+    "lexicalBaselineCells": 56
   },
   "completedTranches": [
     {
@@ -232,15 +232,20 @@
         "Retrospective AD audit packet prepared; prospective direction test explicitly unsealed",
         "Synthetic scoring/gate checks pass; no independent returns or new methods observations"
       ]
+    },
+    {
+      "release": "0.12.16",
+      "completed": [
+        "Executed registered lexical baseline after packet-seal commit",
+        "All 56 baseline cells and six balanced comparisons retained; unrestricted signs reported without forcing balance"
+      ]
     }
   ],
   "tranche": {
-    "release": "0.12.15",
+    "release": "0.12.16",
     "completed": [
-      "28 exact corpus inputs and native reader-row mappings verified",
-      "56-cell FRAME contract and four reader packets sealed with scorer",
-      "Retrospective AD audit packet prepared; prospective direction test explicitly unsealed",
-      "Synthetic scoring/gate checks pass; no independent returns or new methods observations"
+      "Executed registered lexical baseline after packet-seal commit",
+      "All 56 baseline cells and six balanced comparisons retained; unrestricted signs reported without forcing balance"
     ],
     "advanced": [
       "WP1",
@@ -263,13 +268,6 @@
     ]
   },
   "nextQueue": [
-    {
-      "task": "Run registered lexical baseline only after committing the input/contract seal",
-      "areas": [
-        "WP5",
-        "WP6"
-      ]
-    },
     {
       "task": "Scrolls fragment-native addresses and noncommercial route; Philo canonical-book mapping",
       "areas": [
@@ -299,7 +297,7 @@
     }
   ],
   "architectureStatus": {
-    "FRAME-PAIR-01": "contract/input/packet seal complete; independent family-map seal and two reader returns pending",
+    "FRAME-PAIR-01": "contract/input/packet seal complete; independent family-map seal and two reader returns pending; lexical baseline completed separately, no independent reader result",
     "AD-PRED-01": "retrospective packet seal complete; prospective held-out/calibrated test unsealed"
   }
 }

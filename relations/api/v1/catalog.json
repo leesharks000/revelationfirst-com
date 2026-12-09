@@ -1,5 +1,5 @@
 {
-  "version": "0.12.15",
+  "version": "0.12.16",
   "schema": "RF-RELATIONS-STATIC/1",
   "title": "The New Testament and Its Extended Literature — Total Relations Inventory",
   "status": "Native corpus audits, Scrolls document registry expansion, body/custody notebook projections and versioned architecture forecast; incomplete semantic census.",
@@ -102,7 +102,10 @@
     "adPredictionContract": "/relations/architecture-tests/v0.2/ad-contract.json",
     "framePairScorer": "/relations/api/v1/score-frame-pair.py",
     "architecturePacketBuilder": "/relations/api/v1/build-architecture-seal.py",
-    "architecturePacketChecks": "/relations/api/v1/check-architecture-seal.py"
+    "architecturePacketChecks": "/relations/api/v1/check-architecture-seal.py",
+    "framePairLexicalBaseline": "/relations/architecture-tests/v0.2/lexical-baseline.json",
+    "framePairLexicalBaselineAudit": "/relations/architecture-tests/v0.2/lexical-baseline-audit.json",
+    "framePairLexicalBaselineReport": "/relations/architecture-tests/v0.2/BASELINE.md"
   },
   "sources": [
     {
@@ -480,7 +483,8 @@
     "architecturePacketCorpusFiles": 28,
     "framePairMatrixCells": 56,
     "architectureReaderPackets": 4,
-    "independentArchitectureReaderReturns": 0
+    "independentArchitectureReaderReturns": 0,
+    "framePairLexicalBaselineCells": 56
   },
   "semantics": {
     "missing": "Unseen, unindexed, not tested and zero are distinct. No edge is not a negative verdict.",
@@ -490,7 +494,7 @@
     "scholarship": "Attribution tags link a specific received record to the recorded scholar; topic tags and corpus directory candidates are discovery aids, not endorsements or bibliographic verification. Historical reception is not a literary-dependence edge.",
     "extensions": "Public derivation views may overlap earlier ledgers; residue and limits are retained. Counts are source records, not unique relations.",
     "nativeAddress": "Philo reported section may be ambiguous by book; Josephus Niese section; Scroll reported column:line, not biblical verse. Complex and secondary-scripture locators unresolved; no native textual verification inferred.",
-    "architecture": "Corpus models and forecast are separate work-level objects, never counted as observed passage evidence. Notebook readings, M/T/V and nulls are source-reported; no same-author identity inferred. v0.2 seals 28 corpus inputs, a 56-cell scoring contract and four empty reader packets; no independent reader result, family-map seal or prospective AD directional test. Legacy FRAME extraction failures are a distinct instrument namespace.",
+    "architecture": "Corpus models and forecast are separate work-level objects, never counted as observed passage evidence. Notebook readings, M/T/V and nulls are source-reported; no same-author identity inferred. v0.2 seals 28 corpus inputs, a 56-cell scoring contract and four empty reader packets; no independent reader result, family-map seal or prospective AD directional test. Legacy FRAME extraction failures are a distinct instrument namespace. The registered lexical-only baseline ran after seal commit 0c451fb8aa1131affb9f663d892efb82039b71f8: all four unrestricted contrasts are eastward, not two-and-two. It is a descriptive computation under uncalibrated exposure normalization, not a reader result or historical arrow.",
     "methods": "Separate typed methods records and instrument registry; counts do not increment literary passage evidence or count independent samples. Base methods.json v0.12.2 (3286 rows) plus three listed shards produce loader v0.12.14 (5084 records / 37 dataset projections). The access shard adds 123 overlapping cohort-family metadata rows, 34 raw metadata observation rows and 29 derived pairs, with no new captures or reader returns. DSS coverage verifies 189 ranking entries already retained in 63 comparisons and adds no records. Raw standing, corrections and exact pointers retained; unreviewed inventory files do not imply semantic ingestion. August/September historical collections remain separate and overlap source projections.",
     "authorship": "Historical cumulative authorship register and companion pointers, separate from methods and literary passage totals. Tables and blocks overlap source sections; statuses, voids, refutations and excluded controls retained. No original experiment rerun or new maker identity inference. Notebook heading projections, exact source mirrors, dispositions and SNUB supporting extractions overlap existing historical evidence; no additions to methods or passage totals."
   }

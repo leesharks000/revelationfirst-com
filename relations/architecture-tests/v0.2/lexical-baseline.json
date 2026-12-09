@@ -1,0 +1,517 @@
+{
+  "schema": "RF-FRAME-LEXICAL-BASELINE/2",
+  "sealSha256": "64a1c5c676e5f38f0dc26d2d7d7b392203886090d159945ea66957830f8dd9c0",
+  "standing": "Predeclared full-row bag baseline only; no reader, role/sequence, source-conditioned or historical direction result. Exposure normalization remains an instrument choice requiring calibration.",
+  "cells": [
+    {
+      "id": "P8e4035b259-G68048897aa",
+      "bagJaccard": 0.0838255338482508,
+      "sharedTypes": 369,
+      "unionTypes": 4402,
+      "exposureTokenPairs": 31821961,
+      "density": 0.0026342039024009486
+    },
+    {
+      "id": "P8e4035b259-G14fb0355fd",
+      "bagJaccard": 0.09053254437869822,
+      "sharedTypes": 306,
+      "unionTypes": 3380,
+      "exposureTokenPairs": 19610703,
+      "density": 0.004616486434917617
+    },
+    {
+      "id": "P8e4035b259-Ge5997e39dd",
+      "bagJaccard": 0.07664742185944655,
+      "sharedTypes": 385,
+      "unionTypes": 5023,
+      "exposureTokenPairs": 33833984,
+      "density": 0.002265397473127804
+    },
+    {
+      "id": "P8e4035b259-G7e83065436",
+      "bagJaccard": 0.09864603481624758,
+      "sharedTypes": 306,
+      "unionTypes": 3102,
+      "exposureTokenPairs": 27203177,
+      "density": 0.0036262689029390783
+    },
+    {
+      "id": "Pee997bb898-G68048897aa",
+      "bagJaccard": 0.06898876404494382,
+      "sharedTypes": 307,
+      "unionTypes": 4450,
+      "exposureTokenPairs": 30669124,
+      "density": 0.0022494533604854126
+    },
+    {
+      "id": "Pee997bb898-G14fb0355fd",
+      "bagJaccard": 0.07368421052631578,
+      "sharedTypes": 252,
+      "unionTypes": 3420,
+      "exposureTokenPairs": 18900252,
+      "density": 0.0038985834964695596
+    },
+    {
+      "id": "Pee997bb898-Ge5997e39dd",
+      "bagJaccard": 0.06558672461477677,
+      "sharedTypes": 332,
+      "unionTypes": 5062,
+      "exposureTokenPairs": 32608256,
+      "density": 0.002011353339926452
+    },
+    {
+      "id": "Pee997bb898-G7e83065436",
+      "bagJaccard": 0.08227040816326531,
+      "sharedTypes": 258,
+      "unionTypes": 3136,
+      "exposureTokenPairs": 26217668,
+      "density": 0.003137975817043122
+    },
+    {
+      "id": "P6536d7bd20-G68048897aa",
+      "bagJaccard": 0.05896061524120252,
+      "sharedTypes": 253,
+      "unionTypes": 4291,
+      "exposureTokenPairs": 20092302,
+      "density": 0.002934487807380285
+    },
+    {
+      "id": "P6536d7bd20-G14fb0355fd",
+      "bagJaccard": 0.06726319037334157,
+      "sharedTypes": 218,
+      "unionTypes": 3241,
+      "exposureTokenPairs": 12382146,
+      "density": 0.005432272432689904
+    },
+    {
+      "id": "P6536d7bd20-Ge5997e39dd",
+      "bagJaccard": 0.056484502446982054,
+      "sharedTypes": 277,
+      "unionTypes": 4904,
+      "exposureTokenPairs": 21362688,
+      "density": 0.0026440728080184507
+    },
+    {
+      "id": "P6536d7bd20-G7e83065436",
+      "bagJaccard": 0.07720961733830004,
+      "sharedTypes": 228,
+      "unionTypes": 2953,
+      "exposureTokenPairs": 17176014,
+      "density": 0.004495199953743635
+    },
+    {
+      "id": "P938bff832a-G68048897aa",
+      "bagJaccard": 0.0631452581032413,
+      "sharedTypes": 263,
+      "unionTypes": 4165,
+      "exposureTokenPairs": 39086664,
+      "density": 0.0016155192498198696
+    },
+    {
+      "id": "P938bff832a-G14fb0355fd",
+      "bagJaccard": 0.073538856775851,
+      "sharedTypes": 229,
+      "unionTypes": 3114,
+      "exposureTokenPairs": 24087672,
+      "density": 0.0030529665455362805
+    },
+    {
+      "id": "P938bff832a-Ge5997e39dd",
+      "bagJaccard": 0.056528994576554026,
+      "sharedTypes": 271,
+      "unionTypes": 4794,
+      "exposureTokenPairs": 41558016,
+      "density": 0.0013602428608852266
+    },
+    {
+      "id": "P938bff832a-G7e83065436",
+      "bagJaccard": 0.11252268602540835,
+      "sharedTypes": 310,
+      "unionTypes": 2755,
+      "exposureTokenPairs": 33413448,
+      "density": 0.0033675867879725658
+    },
+    {
+      "id": "P84a8de7ae5-G68048897aa",
+      "bagJaccard": 0.026084775520441434,
+      "sharedTypes": 104,
+      "unionTypes": 3987,
+      "exposureTokenPairs": 4483255,
+      "density": 0.0058182672010495574
+    },
+    {
+      "id": "P84a8de7ae5-G14fb0355fd",
+      "bagJaccard": 0.033344792024750776,
+      "sharedTypes": 97,
+      "unionTypes": 2909,
+      "exposureTokenPairs": 2762865,
+      "density": 0.01206891832382356
+    },
+    {
+      "id": "P84a8de7ae5-Ge5997e39dd",
+      "bagJaccard": 0.02204928664072633,
+      "sharedTypes": 102,
+      "unionTypes": 4626,
+      "exposureTokenPairs": 4766720,
+      "density": 0.004625672714303825
+    },
+    {
+      "id": "P84a8de7ae5-G7e83065436",
+      "bagJaccard": 0.040824112933994655,
+      "sharedTypes": 107,
+      "unionTypes": 2621,
+      "exposureTokenPairs": 3832535,
+      "density": 0.010651986983548658
+    },
+    {
+      "id": "Pcd750c329e-G68048897aa",
+      "bagJaccard": 0.022965551672491265,
+      "sharedTypes": 92,
+      "unionTypes": 4006,
+      "exposureTokenPairs": 4007481,
+      "density": 0.005730670132307867
+    },
+    {
+      "id": "Pcd750c329e-G14fb0355fd",
+      "bagJaccard": 0.02832764505119454,
+      "sharedTypes": 83,
+      "unionTypes": 2930,
+      "exposureTokenPairs": 2469663,
+      "density": 0.011470247175908025
+    },
+    {
+      "id": "Pcd750c329e-Ge5997e39dd",
+      "bagJaccard": 0.020474137931034482,
+      "sharedTypes": 95,
+      "unionTypes": 4640,
+      "exposureTokenPairs": 4260864,
+      "density": 0.004805161096677688
+    },
+    {
+      "id": "Pcd750c329e-G7e83065436",
+      "bagJaccard": 0.03598484848484849,
+      "sharedTypes": 95,
+      "unionTypes": 2640,
+      "exposureTokenPairs": 3425817,
+      "density": 0.010504019474726317
+    },
+    {
+      "id": "Pf954ab11d2-G68048897aa",
+      "bagJaccard": 0.034432234432234435,
+      "sharedTypes": 141,
+      "unionTypes": 4095,
+      "exposureTokenPairs": 8362643,
+      "density": 0.004117386624328509
+    },
+    {
+      "id": "Pf954ab11d2-G14fb0355fd",
+      "bagJaccard": 0.040620871862615586,
+      "sharedTypes": 123,
+      "unionTypes": 3028,
+      "exposureTokenPairs": 5153589,
+      "density": 0.007882054983937521
+    },
+    {
+      "id": "Pf954ab11d2-Ge5997e39dd",
+      "bagJaccard": 0.03307186771252915,
+      "sharedTypes": 156,
+      "unionTypes": 4717,
+      "exposureTokenPairs": 8891392,
+      "density": 0.0037195376958443797
+    },
+    {
+      "id": "Pf954ab11d2-G7e83065436",
+      "bagJaccard": 0.043968023255813955,
+      "sharedTypes": 121,
+      "unionTypes": 2752,
+      "exposureTokenPairs": 7148851,
+      "density": 0.006150362240843172
+    },
+    {
+      "id": "P4c732259ed-G68048897aa",
+      "bagJaccard": 0.14233025984911987,
+      "sharedTypes": 849,
+      "unionTypes": 5965,
+      "exposureTokenPairs": 206577411,
+      "density": 0.000688992369301791
+    },
+    {
+      "id": "P4c732259ed-G14fb0355fd",
+      "bagJaccard": 0.13535473642489101,
+      "sharedTypes": 683,
+      "unionTypes": 5046,
+      "exposureTokenPairs": 127306053,
+      "density": 0.00106322310082845
+    },
+    {
+      "id": "P4c732259ed-Ge5997e39dd",
+      "bagJaccard": 0.13790470372632865,
+      "sharedTypes": 903,
+      "unionTypes": 6548,
+      "exposureTokenPairs": 219638784,
+      "density": 0.0006278704571881469
+    },
+    {
+      "id": "P4c732259ed-G7e83065436",
+      "bagJaccard": 0.149514972585407,
+      "sharedTypes": 709,
+      "unionTypes": 4742,
+      "exposureTokenPairs": 176593827,
+      "density": 0.0008466602435962102
+    },
+    {
+      "id": "P0eb7dddb4e-G68048897aa",
+      "bagJaccard": 0.08753675638995702,
+      "sharedTypes": 387,
+      "unionTypes": 4421,
+      "exposureTokenPairs": 44265281,
+      "density": 0.001977548869281029
+    },
+    {
+      "id": "P0eb7dddb4e-G14fb0355fd",
+      "bagJaccard": 0.10017730496453901,
+      "sharedTypes": 339,
+      "unionTypes": 3384,
+      "exposureTokenPairs": 27279063,
+      "density": 0.003672314733264079
+    },
+    {
+      "id": "P0eb7dddb4e-Ge5997e39dd",
+      "bagJaccard": 0.08078602620087336,
+      "sharedTypes": 407,
+      "unionTypes": 5038,
+      "exposureTokenPairs": 47064064,
+      "density": 0.0017165119060027064
+    },
+    {
+      "id": "P0eb7dddb4e-G7e83065436",
+      "bagJaccard": 0.10028744809964868,
+      "sharedTypes": 314,
+      "unionTypes": 3131,
+      "exposureTokenPairs": 37840417,
+      "density": 0.002650273333395049
+    },
+    {
+      "id": "Pb53283d37a-G68048897aa",
+      "bagJaccard": 0.06828703703703703,
+      "sharedTypes": 295,
+      "unionTypes": 4320,
+      "exposureTokenPairs": 29827370,
+      "density": 0.002289408588053088
+    },
+    {
+      "id": "Pb53283d37a-G14fb0355fd",
+      "bagJaccard": 0.07720476045163259,
+      "sharedTypes": 253,
+      "unionTypes": 3277,
+      "exposureTokenPairs": 18381510,
+      "density": 0.004200131569802078
+    },
+    {
+      "id": "Pb53283d37a-Ge5997e39dd",
+      "bagJaccard": 0.06337315246001214,
+      "sharedTypes": 313,
+      "unionTypes": 4939,
+      "exposureTokenPairs": 31713280,
+      "density": 0.0019983159250639526
+    },
+    {
+      "id": "Pb53283d37a-G7e83065436",
+      "bagJaccard": 0.08871777703381319,
+      "sharedTypes": 265,
+      "unionTypes": 2987,
+      "exposureTokenPairs": 25498090,
+      "density": 0.003479389124197663
+    },
+    {
+      "id": "Pf4e37e2356-G68048897aa",
+      "bagJaccard": 0.0638347260909935,
+      "sharedTypes": 275,
+      "unionTypes": 4308,
+      "exposureTokenPairs": 28820925,
+      "density": 0.0022148743002174116
+    },
+    {
+      "id": "Pf4e37e2356-G14fb0355fd",
+      "bagJaccard": 0.07300613496932515,
+      "sharedTypes": 238,
+      "unionTypes": 3260,
+      "exposureTokenPairs": 17761275,
+      "density": 0.004110410709215704
+    },
+    {
+      "id": "Pf4e37e2356-Ge5997e39dd",
+      "bagJaccard": 0.05753646677471637,
+      "sharedTypes": 284,
+      "unionTypes": 4936,
+      "exposureTokenPairs": 30643200,
+      "density": 0.0018776259259710595
+    },
+    {
+      "id": "Pf4e37e2356-G7e83065436",
+      "bagJaccard": 0.07945021790144151,
+      "sharedTypes": 237,
+      "unionTypes": 2983,
+      "exposureTokenPairs": 24637725,
+      "density": 0.0032247384002151783
+    },
+    {
+      "id": "P2ccec9d053-G68048897aa",
+      "bagJaccard": 0.0840317100792752,
+      "sharedTypes": 371,
+      "unionTypes": 4415,
+      "exposureTokenPairs": 40770172,
+      "density": 0.0020611075685252247
+    },
+    {
+      "id": "P2ccec9d053-G14fb0355fd",
+      "bagJaccard": 0.09367612293144208,
+      "sharedTypes": 317,
+      "unionTypes": 3384,
+      "exposureTokenPairs": 25125156,
+      "density": 0.003728379753401017
+    },
+    {
+      "id": "P2ccec9d053-Ge5997e39dd",
+      "bagJaccard": 0.07577861535409641,
+      "sharedTypes": 382,
+      "unionTypes": 5041,
+      "exposureTokenPairs": 43347968,
+      "density": 0.0017481468878563446
+    },
+    {
+      "id": "P2ccec9d053-G7e83065436",
+      "bagJaccard": 0.10776699029126213,
+      "sharedTypes": 333,
+      "unionTypes": 3090,
+      "exposureTokenPairs": 34852604,
+      "density": 0.003092078580161819
+    },
+    {
+      "id": "Pa81e6d7134-G68048897aa",
+      "bagJaccard": 0.07729247656071347,
+      "sharedTypes": 338,
+      "unionTypes": 4373,
+      "exposureTokenPairs": 41996205,
+      "density": 0.0018404633599801096
+    },
+    {
+      "id": "Pa81e6d7134-G14fb0355fd",
+      "bagJaccard": 0.09085439229843562,
+      "sharedTypes": 302,
+      "unionTypes": 3324,
+      "exposureTokenPairs": 25880715,
+      "density": 0.0035105054979522638
+    },
+    {
+      "id": "Pa81e6d7134-Ge5997e39dd",
+      "bagJaccard": 0.07260328920978741,
+      "sharedTypes": 362,
+      "unionTypes": 4986,
+      "exposureTokenPairs": 44651520,
+      "density": 0.0016259981566089444
+    },
+    {
+      "id": "Pa81e6d7134-G7e83065436",
+      "bagJaccard": 0.09698558322411534,
+      "sharedTypes": 296,
+      "unionTypes": 3052,
+      "exposureTokenPairs": 35900685,
+      "density": 0.0027014967325585944
+    },
+    {
+      "id": "P7d28b20136-G68048897aa",
+      "bagJaccard": 0.12309741248097412,
+      "sharedTypes": 647,
+      "unionTypes": 5256,
+      "exposureTokenPairs": 129922900,
+      "density": 0.0009474650926124196
+    },
+    {
+      "id": "P7d28b20136-G14fb0355fd",
+      "bagJaccard": 0.12020460358056266,
+      "sharedTypes": 517,
+      "unionTypes": 4301,
+      "exposureTokenPairs": 80066700,
+      "density": 0.0015013058310204199
+    },
+    {
+      "id": "P7d28b20136-Ge5997e39dd",
+      "bagJaccard": 0.11737570476678626,
+      "sharedTypes": 687,
+      "unionTypes": 5853,
+      "exposureTokenPairs": 138137600,
+      "density": 0.0008497013468221993
+    },
+    {
+      "id": "P7d28b20136-G7e83065436",
+      "bagJaccard": 0.13984433843836305,
+      "sharedTypes": 557,
+      "unionTypes": 3983,
+      "exposureTokenPairs": 111065300,
+      "density": 0.0012591181803710343
+    }
+  ],
+  "contrasts": [
+    -0.3523755803035549,
+    -0.37937747621252504,
+    -0.34469200331554417,
+    -0.4169763805736242
+  ],
+  "noEvidence": [
+    false,
+    false,
+    false,
+    false
+  ],
+  "balancedPartitions": [
+    {
+      "westIndices": [
+        0,
+        2
+      ],
+      "score": 0.024821568291762533
+    },
+    {
+      "westIndices": [
+        1,
+        2
+      ],
+      "score": 0.011320620337277473
+    },
+    {
+      "westIndices": [
+        0,
+        1
+      ],
+      "score": 0.007478831843272096
+    },
+    {
+      "westIndices": [
+        2,
+        3
+      ],
+      "score": -0.007478831843272096
+    },
+    {
+      "westIndices": [
+        0,
+        3
+      ],
+      "score": -0.011320620337277473
+    },
+    {
+      "westIndices": [
+        1,
+        3
+      ],
+      "score": -0.024821568291762533
+    }
+  ],
+  "unrestrictedSigns": [
+    -1,
+    -1,
+    -1,
+    -1
+  ]
+}

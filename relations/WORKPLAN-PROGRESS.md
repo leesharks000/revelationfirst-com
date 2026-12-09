@@ -1,6 +1,6 @@
 # Relations workplan progress
 
-Checkpoint: v0.12.15 · 2026-12-09
+Checkpoint: v0.12.16 · 2026-12-09
 
 [Workplan](RESEARCH-PLAN-v0.8.md) · [Machine-readable checkpoint](api/v1/workplan-progress.json)
 
@@ -18,7 +18,7 @@ Update this checkpoint at each completed tranche: what closed, what advanced, wh
 
 ## Current tranche
 
-v0.12.15: 28 exact corpus inputs and native reader-row mappings verified; 56-cell FRAME contract and four reader packets sealed with scorer; Retrospective AD audit packet prepared; prospective direction test explicitly unsealed; Synthetic scoring/gate checks pass; no independent returns or new methods observations.
+v0.12.16: Executed registered lexical baseline after packet-seal commit; All 56 baseline cells and six balanced comparisons retained; unrestricted signs reported without forcing balance.
 
 December methods: **5,084 typed records / 37 dataset projections**. Passage evidence: **11,348 records across 198 indexed nodes**. The 186 added access/cohort rows are metadata or derived pairs, not new captures or independent samples. September historical projections remain separate.
 
@@ -26,8 +26,7 @@ Four bounded code repairs reproduced; one unresolved koronis normalization probe
 
 ## Next queue
 
-1. Run registered lexical baseline only after committing the input/contract seal (WP5, WP6).
-2. Scrolls fragment-native addresses and noncommercial route; Philo canonical-book mapping (WP4, WP7).
-3. Work indexing, source traversal and live/mobile checks (WP3, WP7).
-4. Independent FRAME family-map/reader execution and prospective AD calibration; await real inputs (WP5, WP6).
-5. Further raw access/exposure recovery and blind source-fidelity study; remaining historical inputs (WP5).
+1. Scrolls fragment-native addresses and noncommercial route; Philo canonical-book mapping (WP4, WP7).
+2. Work indexing, source traversal and live/mobile checks (WP3, WP7).
+3. Independent FRAME family-map/reader execution and prospective AD calibration; await real inputs (WP5, WP6).
+4. Further raw access/exposure recovery and blind source-fidelity study; remaining historical inputs (WP5).
