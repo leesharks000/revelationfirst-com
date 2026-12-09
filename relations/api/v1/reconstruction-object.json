@@ -80,6 +80,12 @@
       "Separate prospective predictions from retrospectively discovered fits.",
       "Compare internal closure and competing historical models.",
       "Do not infer a lost composition from an empty position."
-    ]
+    ],
+    "completedReading": {
+      "generationCommit": "d4517a5e46f137415f6f3d407ef4640261e0b746",
+      "bodyCommit": "104fb84e81d8f638cc239cec12f05abcd3a54ff7",
+      "collection": "/relations/api/v1/architecture-reading-v03.json",
+      "standing": "exploratory single-reader; original forecast pin retained; no historical inference"
+    }
   }
 }
