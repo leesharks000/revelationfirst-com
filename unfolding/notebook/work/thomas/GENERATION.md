@@ -624,6 +624,153 @@
 - **The openings test.** Nothing in 61–80 adds an opening Revelation lacks. The parables (63, 64, 65, 76) take Revelation's merchants, cargo, rich and refrain and close as the letters close.
 - **Order.** 61–80 is the run of the letters (Thyatira at 61, Laodicea at 63 and 67) and of Babylon (63, 64, 76, 78, 80), with the woman of chapter 12 at 68–70 and the end of the temple at 71.
 
+---
+
+## The letter to Laodicea, read whole against Thomas
+
+Revelation 3:14–22 is nine verses. Each verse stands under one or more sayings of Thomas. **V** (Nestle 1904; the sayings as read above and below)
+
+| Rev | the verse | Thomas |
+|---|---|---|
+| 3:14 | Τάδε λέγει ὁ Ἀμήν, ὁ μάρτυς ὁ πιστὸς καὶ ἀληθινός, ἡ ἀρχὴ τῆς κτίσεως | 18 (stand in the beginning); 0 (the speaker named before the words) |
+| 3:15–16 | neither cold nor hot … μέλλω σε ἐμέσαι ἐκ τοῦ στόματός μου | 14 (what comes out of the mouth); 82 (near me, near the fire) |
+| 3:17 | Πλούσιός εἰμι … οὐδὲν χρείαν ἔχω, καὶ οὐκ οἶδας ὅτι σὺ εἶ ὁ ταλαίπωρος καὶ ἐλεεινὸς καὶ πτωχὸς καὶ τυφλὸς καὶ γυμνός | the rich: 63, 81, 85, 110; the need of nothing: 63, 67; not knowing: 3, 67, 97; ταλαίπωρος: 87, 112; poor: 3, 29, 54; blind: 28, 34; naked: 21, 37 |
+| 3:18 | buy from me gold refined by fire … white garments, so that the shame of your nakedness not be seen … eye-salve, so that you see | gold and buying: 95, 100; garment, shame, nakedness: 21, 36, 37; the eye cleared: 26 |
+| 3:19 | those I love I rebuke; be zealous and repent | 28 (they will repent when they shake off the wine) |
+| 3:20 | Ἰδοὺ ἕστηκα ἐπὶ τὴν θύραν καὶ κρούω … δειπνήσω μετ’ αὐτοῦ | the door: 75, 94; the supper: 61, 64 |
+| 3:21 | ὁ νικῶν δώσω αὐτῷ καθίσαι μετ’ ἐμοῦ ἐν τῷ θρόνῳ μου | reigning: 2, 81 |
+| 3:22 | ὁ ἔχων οὖς | the refrain: 8, 21, 24, 63, 65, 96 |
+
+- **What the table shows.** Every member of the Laodicea letter has a saying, and no saying holds the letter whole. The letter is broken up and set out across the book, from 0 to 112.
+- **The keyword.** ταλαίπωρος, the letter's first word of judgment, occurs in the New Testament only at Rev 3:17 and Rom 7:24 ("Ταλαίπωρος ἐγὼ ἄνθρωπος· τίς με ῥύσεται ἐκ τοῦ σώματος τοῦ θανάτου τούτου;"). Thomas 87 has ⲧⲁⲗⲁⲓⲡⲱⲣⲟⲛ and ⲧⲁⲗⲁⲓⲡⲱⲣⲟⲥ, set with the body. **V**
+- **The two horns (T3.5).** The letter rebukes a church that says it is rich and needs nothing. Thomas says "whoever has become rich, let them reign" (81), and then has them renounce it (81, 110). Read against Revelation, one horn is a Thomas-shaped position that Revelation answers. The other horn is a Thomas that has taken in the letter's judgment and turned it inward: the rich renounce, the lack is in the self (67), the wretchedness is the body's (87).
+- **The openings test.** The letter's openings are the door it knocks at (3:20) and the supper it promises. Thomas stands the many at that door (75), makes the hearer the one who knocks (94), and sets the supper (61, 64).
+
+---
+
+## 81–100
+
+**81.** Whoever has become rich (ⲣ̄ⲣⲙ̄ⲙⲁⲟ), let them reign (ⲣ̄ⲣ̄ⲣⲟ); whoever has power (ⲇⲩⲛⲁⲙⲓⲥ), let them renounce. **[R]**
+- *Innocent:* 1 Cor 4:8 (#1821, T7.6).
+- *Revelation:* 3:17, Πλούσιός εἰμι; 3:21, καθίσαι μετ’ ἐμοῦ ἐν τῷ θρόνῳ μου; 5:12, λαβεῖν τὴν δύναμιν καὶ πλοῦτον. **V**
+- *Operation:* INVERT (the reverse horn, T3.5). Revelation gives the throne to the conqueror and calls the rich poor. Thomas gives rule to the rich, then has power renounced.
+
+**82.** Whoever is near me is near the fire; whoever is far from me is far from the kingdom. **[new]**
+- *Innocent:* the agraphon in Origen, *Hom. in Jer.* 20.3 (**M**).
+- *Revelation:* 1:14–15, οἱ ὀφθαλμοὶ αὐτοῦ ὡς φλὸξ πυρός, καὶ οἱ πόδες αὐτοῦ … ὡς ἐν καμίνῳ πεπυρωμένης; 2:18; 3:15–16, ζεστός. **V**
+- *Operation:* KEEP, as reading. The speaker of the letters is fire in eyes and feet. Nearness to the speaker is nearness to fire. Laodicea is rebuked for being neither hot nor cold.
+
+**83.** Images are visible to people, and the light within them is hidden in the image of the Father's light. He will be revealed (ϭⲱⲗⲡ ⲉⲃⲟⲗ), and his image is hidden by his light. **[R]**
+- *Revelation:* 1:16, ἡ ὄψις αὐτοῦ ὡς ὁ ἥλιος φαίνει; 21:23; 13:14–15, the image (εἰκών) of the beast, given breath and speech. **V**
+- *Operation:* INVERT (T3). Revelation's image is the beast's, made visible and made to speak. Thomas's image is the human, with the light hidden inside it. Revelation's face shines like the sun. Thomas's Father's image is hidden by its own light. The verb of revelation, ϭⲱⲗⲡ ⲉⲃⲟⲗ, is held for the Father.
+
+**84.** When you see your likeness you rejoice; but when you see your images that came into being before you, which neither die nor appear, how much you will bear. **[R]**
+- *Revelation:* 13:14–15, the image given πνεῦμα, which speaks and has those who do not worship it killed; 20:4, those who did not worship τὴν εἰκόνα. **V**
+- *Operation:* INVERT (T3). Revelation's image lives, speaks and kills. Thomas's images neither die nor appear, and seeing them is what must be borne.
+
+**85.** Adam came from a great power (ⲇⲩⲛⲁⲙⲓⲥ) and a great wealth (ⲙⲛ̄ⲧⲣⲙ̄ⲙⲁⲟ), and he was not worthy (ⲁⲝⲓⲟⲥ) of you; had he been worthy, he would not have tasted death. **[new]**
+- *Innocent:* Gen 2–3 (#1821).
+- *Revelation:* 5:12, Ἄξιός ἐστιν τὸ Ἀρνίον τὸ ἐσφαγμένον λαβεῖν τὴν δύναμιν καὶ πλοῦτον. **V**
+- *Operation:* INVERT. Revelation's slain Lamb is worthy to receive power and wealth. Thomas's Adam came out of power and wealth and was not worthy. The three members are worthy, power, wealth, the δύναμις and πλοῦτος of the hymn in the same order. The worthy one who died is turned into the unworthy one who tasted death.
+- *Strength:* among the firmest. Three members, in one configuration, against a single verse.
+
+**86.** Foxes have holes and birds have nests, but the son of man has no place to lay his head and rest. **[new]**
+- *Innocent:* Matt 8:20; Luke 9:58.
+- *Revelation:* 1:13–14 and 14:14, ὅμοιον υἱὸν ἀνθρώπου, each with his head (white; crowned with gold); 14:11 and 14:13, rest and no rest. **V** (BODY-MAP 4.2)
+- *Operation:* INVERT, as reading. Revelation's son of man is shown with his head honoured. Thomas's has nowhere to lay it. Thomas adds "and rest", which the Q saying lacks, and rest is Revelation's word (14:13).
+
+**87.** Wretched (ⲧⲁⲗⲁⲓⲡⲱⲣⲟⲛ) is the body that depends on a body, and wretched (ⲧⲁⲗⲁⲓⲡⲱⲣⲟⲥ) is the soul that depends on these two. **[new]**
+- *Innocent:* Philo (#1821; one of the three Philo-only units); Rom 7:24, Ταλαίπωρος ἐγὼ ἄνθρωπος … ἐκ τοῦ σώματος τοῦ θανάτου τούτου.
+- *Revelation:* 3:17, σὺ εἶ ὁ ταλαίπωρος. **V**
+- *Operation:* INWARD. ταλαίπωρος occurs only at Rev 3:17 and Rom 7:24. Laodicea's wretchedness is moved into the body and the soul. Paul's sentence already sets it with the body. Thomas, Paul and Revelation stand at one word.
+
+**88.** The angels (ⲁⲅⲅⲉⲗⲟⲥ) and the prophets (ⲡⲣⲟⲫⲏⲧⲏⲥ) will come to you and give you what is yours. You, give them what you have, and say to yourselves: when will they come and take what is theirs? **[R]**
+- *Revelation:* 22:9, σύνδουλός σού εἰμι καὶ τῶν ἀδελφῶν σου τῶν προφητῶν (the angel and the prophets as one company); 22:6, ἀπέστειλεν τὸν ἄγγελον αὐτοῦ; 22:12, ἀποδοῦναι ἑκάστῳ; 22:20, Ἔρχου. **V**
+- *Operation:* KEEP (T3). Revelation's close pairs the angel with the prophets, and promises to give each what is theirs. Thomas has the angels and prophets come to give, and the hearers wait for them to come, the close's "come".
+
+**89.** Why do you wash the outside of the cup? The one who made the inside also made the outside. **[new]**
+- *Revelation:* 5:1, βιβλίον γεγραμμένον ἔσωθεν καὶ ὄπισθεν; 17:4, ποτήριον χρυσοῦν … γέμον. **V** (BODY-MAP 4.12)
+- *Operation:* INVERT, as reading. The cup full within is the harlot's. The scroll written inside and out is the Lamb's. Thomas joins inside and outside as one making.
+
+**90.** Come to me, for my yoke is easy and my lordship gentle, and you will find rest (ⲁⲛⲁⲡⲁⲩⲥⲓⲥ) for yourselves.
+- *Innocent:* Matt 11:28–30; Sir 51:26–27.
+- *Revelation:* 2:24, οὐ βάλλω ἐφ’ ὑμᾶς ἄλλο βάρος (Thyatira); 14:13, ἀναπαήσονται; 22:17, Ἔρχου. **V**
+- *Operation:* reading, weak. Matthew and Sirach carry it.
+
+**91.** Tell us who you are, so that we may believe in you. You test the face of sky and earth, and you have not known the one who is before you, and you do not know how to test this moment (ⲕⲁⲓⲣⲟⲥ). **[new]**
+- *Innocent:* Luke 12:54–56.
+- *Revelation:* 1:3 and 22:10, ὁ γὰρ καιρὸς ἐγγύς; 20:11, ἀπὸ τοῦ προσώπου; 2:2, ἐπείρασας τοὺς λέγοντας ἑαυτοὺς ἀποστόλους (Ephesus tests). **V**
+- *Operation:* MODE. Revelation's καιρός is near. Thomas's is here, and missed. The one "before you" is the speaker present, where Revelation's is coming. The question "who are you" is 43's.
+
+**92.** Seek and you will find. But what you asked me about in those days I did not tell you then; now I wish to tell it, and you do not seek it. **[new]**
+- *Innocent:* Matt 7:7; John 16:4–5, 12.
+- *Revelation:* 10:4, Σφράγισον ἃ ἐλάλησαν αἱ ἑπτὰ βρονταί, καὶ μὴ αὐτὰ γράψῃς; 22:10, Μὴ σφραγίσῃς τοὺς λόγους τῆς προφητείας τοῦ βιβλίου τούτου. **V**
+- *Operation:* MODE. Revelation itself moves from sealing (10:4) to unsealing (22:10). Thomas states that move as the speaker's: not told then, told now. The opening of 23:21 (the unwritten thunders) appears here as speech withheld and then offered, with no one asking.
+
+**93.** Do not give what is holy to the dogs, lest they throw it on the dung heap; do not throw pearls to swine, lest they […]. **[R]**
+- *Innocent:* Matt 7:6.
+- *Revelation:* 22:15, ἔξω οἱ κύνες; 21:21, μαργαρῖται. **V**
+- *Operation:* KEEP (T3). The dogs outside the city and the pearls of its gates.
+
+**94.** Whoever seeks will find; whoever knocks, it will be opened to them. **[new]**
+- *Innocent:* Matt 7:7–8.
+- *Revelation:* 3:20, ἕστηκα ἐπὶ τὴν θύραν καὶ κρούω· ἐάν τις … ἀνοίξῃ τὴν θύραν; 3:8, θύραν ἠνεῳγμένην, ἣν οὐδεὶς δύναται κλεῖσαι. **V**
+- *Operation:* INVERT, as reading. In Revelation the speaker knocks and the hearer opens. In Thomas the hearer knocks and is opened to.
+- *Status:* Matthew carries the saying.
+
+**95.** If you have money, do not lend at interest, but give it to one from whom you will not get it back.
+- *Innocent:* Luke 6:34–35; Exod 22:24.
+- *Revelation:* 3:18, ἀγοράσαι παρ’ ἐμοῦ; 22:17, λαβέτω ὕδωρ ζωῆς δωρεάν. **V**
+- *Operation:* reading, weak. Revelation's buying from the speaker and its water given freely.
+
+**96.** The kingdom of the Father is like a woman who took a little leaven, hid it in dough, and made large loaves. Whoever has ears. **[R]**
+- *Innocent:* Matt 13:33.
+- *Revelation:* the refrain; 12:1, the woman. **V**
+- *Operation:* KEEP (the refrain closes it). Thomas's 96–98 are three kingdom parables, two with a woman, closing as a letter closes.
+
+**97.** The kingdom of the Father is like a woman carrying a jar full of meal on a long road. The handle broke and the meal poured out behind her on the road. She did not know; she had noticed no trouble. When she reached her house she set the jar down and found it empty. (#1821's residue)
+- *Innocent:* none located.
+- *Revelation:* 3:17, καὶ οὐκ οἶδας; 18:13, σεμίδαλιν in the cargo; 12:6, 14, the woman on her way into the desert. **V**
+- *Operation:* reading only. Loss unnoticed until the end ("she did not know") is the Laodicea condition (οὐκ οἶδας). Nothing else in Revelation stands under the parable.
+- *Left over:* the parable. It stays residue.
+
+**98.** The kingdom of the Father is like someone who wanted to kill a powerful one (ⲙⲉⲅⲓⲥⲧⲁⲛⲟⲥ). At home he drew the sword (ⲥⲏϥⲉ) and thrust it into the wall to know whether his hand would be strong; then he killed the powerful one. **[R]**
+- *Revelation:* 6:15 and 18:23, οἱ μεγιστᾶνες; 19:15, 21, the sword from the mouth that kills the kings' armies; 19:18, σάρκας ἰσχυρῶν. **V**
+- *Operation:* DENARRATE (T3). Revelation's battle against the kings and great ones becomes one person's preparation and one killing.
+- *Note:* Thomas uses μεγιστάν twice (78, 98). It is a word the New Testament has only at Mark 6:21 and Rev 6:15 and 18:23.
+
+**99.** The disciples: your brothers and your mother are standing outside. Those here who do the will of my Father are my brothers and my mother; they will enter the kingdom of my Father.
+- *Innocent:* Mark 3:31–35.
+- *Revelation:* 22:14, μακάριοι οἱ πλύνοντες τὰς στολὰς … ἵνα … τοῖς πυλῶσιν εἰσέλθωσιν εἰς τὴν πόλιν; 12:17, τῶν λοιπῶν τοῦ σπέρματος αὐτῆς, τῶν τηρούντων τὰς ἐντολάς. **V**
+- *Operation:* reading, weak. Revelation's mother (12) has "the rest of her seed" who keep the commandments. Thomas's mother stands outside, and the kin are those who do the will.
+
+**100.** They showed Jesus a gold coin and said: Caesar's people demand taxes from us. He said: give Caesar what is Caesar's, give God what is God's, and give me what is mine. **[new]**
+- *Innocent:* Mark 12:13–17.
+- *Revelation:* 13:16–17, ἵνα μή τις δύνηται ἀγοράσαι ἢ πωλῆσαι εἰ μὴ ὁ ἔχων τὸ χάραγμα; 3:18, χρυσίον; 22:3, ὁ θρόνος τοῦ Θεοῦ καὶ τοῦ Ἀρνίου. **V**
+- *Operation:* reading. Thomas adds a third term to the Synoptic pair: "give me what is mine". Revelation's throne is God's and the Lamb's (22:3), two claimants on one seat. The coin is gold (the Synoptic coin is a denarius), and the buying power belongs to the beast.
+- *Status:* moderate. The third term is Thomas's. Revelation supplies a second claimant beside God.
+
+---
+
+## Tally after 0–100
+
+- **101 units read.**
+- **81–100:**
+  - With a Revelation operation: 16.
+    - Already **[R]**: 81, 83, 84, 88, 93, 96, 98.
+    - New: 82, 85, 86, 87, 89, 91, 92, 94, 100.
+  - Weak: 90, 95, 99.
+  - Residue: 97.
+- **0–100 together:** 76 units with a Revelation operation, 38 of them new by reading.
+- **Sharpest of 81–100:**
+  - 85: Revelation 5:12's hymn (worthy, power, wealth) inverted onto Adam, three members, one verse.
+  - 87: ταλαίπωρος, the New Testament's word for Laodicea and for Paul's body (Rev 3:17; Rom 7:24), set with body and soul.
+  - 92: Revelation's own move from sealing (10:4) to unsealing (22:10), stated as the speaker's.
+  - 98: μεγιστάν again, with the sword.
+- **The Laodicea letter.** All nine verses are placed (table above). It is the most fully generated unit of Revelation in Thomas so far: no verse is unused, and no saying holds the whole letter.
+- **The residue.** 97 stays. 70 now reads from Revelation 12. 74 and 102 remain open.
+- **The openings test.** 92 is the clearest case of Thomas filling a marked opening: the withheld words of 10:4, told now.
+
 ## Next
 
-81–100. 81 opens the Laodicea letter read whole as one configuration: 3, 26, 28, 29, 34, 37, 54, 63, 67, 81, 108, 110.
+101–114, and then the whole: the operators over all 114, the order across the book, the residue, and what the generation says about the book.
