@@ -9,6 +9,14 @@
 - Thomas 13 withholds three words where Revelation sealed seven thunders (entry 13).
 - On this reading the generation recovers one part of an unfinished whole, the part written as sayings.
 
+**Lee, 23:21:** "that is perhaps the strongest argument yet for revelation coming first: its archotecture is only partislly realized."
+- *The argument's form.* A book compressed from existing books closes over its sources. Revelation leaves its own openings marked inside the text: the thunders sealed and unwritten (10:4), prophecy owed again to many peoples, nations, tongues and kings (10:11), the command to write what is still to come (1:19), seven letters that are one chapter each (2–3).
+- *What it predicts.* The books downstream fill marked openings, and they do not add openings Revelation lacks:
+  - the sayings (Thomas, where 13 withholds words as 10:4 sealed them);
+  - the letters to the churches, west and east (custody §5.2–5.4, 5.15);
+  - the narrative Gospels.
+- *The test.* Each downstream book is read against the openings: which opening it fills, and whether any of its structure needs an opening Revelation does not mark.
+
 **What this file is.** The owed item T9.7 of THOMAS-WORKING (a blocker): the 114 sayings read in order, each set against Revelation read whole. Be Passersby (#1821) gave a source map, with counterparts named for 111 of 115 units. This file gives the generation: for each saying, what in Revelation it is made from, by which operation, and what is left over. Its object is the book: how Thomas is composed, saying by saying, out of the book it answers.
 
 **Method.**
