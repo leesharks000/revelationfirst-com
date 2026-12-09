@@ -1,0 +1,640 @@
+{
+ "sha256_of_this_file": "e624e45c4dac9c2aa4b2ba9c0c0c24b0191ec42ae90cc33b1c1aefd46aa746b6",
+ "L_median_church_tokens": 74,
+ "families": {
+  "F1": {
+   "probe": "2PE (2, 1)–(3, 3)",
+   "expected": [
+    "JUD"
+   ],
+   "windows": 3,
+   "A_hits": 3,
+   "A_rate": 1.0,
+   "PASS_A": true,
+   "S1_hits_diagnostic": 3,
+   "rows": [
+    {
+     "window": "2PE 2:1–2:8",
+     "tokens": 82,
+     "rare_types": 30,
+     "A_top3": [
+      [
+       "JUD",
+       5.92
+      ],
+      [
+       "1TI",
+       2.35
+      ],
+      [
+       "2TH",
+       1.95
+      ]
+     ],
+     "A_first_is_expected": true,
+     "A_rank_expected": 1,
+     "S1_top3": [
+      "JUD",
+      "2TI",
+      "1TI"
+     ],
+     "S1_first_is_expected": true
+    },
+    {
+     "window": "2PE 2:9–2:15",
+     "tokens": 80,
+     "rare_types": 29,
+     "A_top3": [
+      [
+       "JUD",
+       10.37
+      ],
+      [
+       "JAS",
+       4.81
+      ],
+      [
+       "EPH",
+       2.81
+      ]
+     ],
+     "A_first_is_expected": true,
+     "A_rank_expected": 1,
+     "S1_top3": [
+      "JUD",
+      "JAS",
+      "EPH"
+     ],
+     "S1_first_is_expected": true
+    },
+    {
+     "window": "2PE 2:16–3:3",
+     "tokens": 103,
+     "rare_types": 37,
+     "A_top3": [
+      [
+       "JUD",
+       7.15
+      ],
+      [
+       "PHP",
+       2.87
+      ],
+      [
+       "GAL",
+       2.68
+      ]
+     ],
+     "A_first_is_expected": true,
+     "A_rank_expected": 1,
+     "S1_top3": [
+      "JUD",
+      "2TI",
+      "JHN"
+     ],
+     "S1_first_is_expected": true
+    }
+   ]
+  },
+  "F2": {
+   "probe": "JUD (1, 3)–(1, 19)",
+   "expected": [
+    "2PE"
+   ],
+   "windows": 2,
+   "A_hits": 1,
+   "A_rate": 0.5,
+   "PASS_A": false,
+   "S1_hits_diagnostic": 2,
+   "rows": [
+    {
+     "window": "JUD 1:3–1:8",
+     "tokens": 79,
+     "rare_types": 18,
+     "A_top3": [
+      [
+       "HEB",
+       4.78
+      ],
+      [
+       "2PE",
+       4.62
+      ],
+      [
+       "TIT",
+       3.59
+      ]
+     ],
+     "A_first_is_expected": false,
+     "A_rank_expected": 2,
+     "S1_top3": [
+      "2PE",
+      "HEB",
+      "TIT"
+     ],
+     "S1_first_is_expected": true
+    },
+    {
+     "window": "JUD 1:9–1:19",
+     "tokens": 110,
+     "rare_types": 38,
+     "A_top3": [
+      [
+       "2PE",
+       11.08
+      ],
+      [
+       "HEB",
+       3.84
+      ],
+      [
+       "REV",
+       3.71
+      ]
+     ],
+     "A_first_is_expected": true,
+     "A_rank_expected": 1,
+     "S1_top3": [
+      "2PE",
+      "MRK",
+      "MAT"
+     ],
+     "S1_first_is_expected": true
+    }
+   ]
+  },
+  "F3": {
+   "probe": "COL (3, 5)–(4, 9)",
+   "expected": [
+    "EPH"
+   ],
+   "windows": 3,
+   "A_hits": 2,
+   "A_rate": 0.667,
+   "PASS_A": false,
+   "S1_hits_diagnostic": 3,
+   "rows": [
+    {
+     "window": "COL 3:5–3:14",
+     "tokens": 76,
+     "rare_types": 18,
+     "A_top3": [
+      [
+       "EPH",
+       7.05
+      ],
+      [
+       "ROM",
+       7.0
+      ],
+      [
+       "GAL",
+       6.16
+      ]
+     ],
+     "A_first_is_expected": true,
+     "A_rank_expected": 1,
+     "S1_top3": [
+      "EPH",
+      "ROM",
+      "GAL"
+     ],
+     "S1_first_is_expected": true
+    },
+    {
+     "window": "COL 3:15–3:23",
+     "tokens": 75,
+     "rare_types": 17,
+     "A_top3": [
+      [
+       "EPH",
+       13.64
+      ],
+      [
+       "PHM",
+       4.66
+      ],
+      [
+       "ROM",
+       3.14
+      ]
+     ],
+     "A_first_is_expected": true,
+     "A_rank_expected": 1,
+     "S1_top3": [
+      "EPH",
+      "PHM",
+      "2CO"
+     ],
+     "S1_first_is_expected": true
+    },
+    {
+     "window": "COL 3:24–4:9",
+     "tokens": 76,
+     "rare_types": 10,
+     "A_top3": [
+      [
+       "2JN",
+       10.19
+      ],
+      [
+       "PHM",
+       6.19
+      ],
+      [
+       "ROM",
+       4.62
+      ]
+     ],
+     "A_first_is_expected": false,
+     "A_rank_expected": 5,
+     "S1_top3": [
+      "EPH",
+      "MRK",
+      "GAL"
+     ],
+     "S1_first_is_expected": true
+    }
+   ]
+  },
+  "F4": {
+   "probe": "EPH (5, 15)–(6, 22)",
+   "expected": [
+    "COL"
+   ],
+   "windows": 3,
+   "A_hits": 2,
+   "A_rate": 0.667,
+   "PASS_A": false,
+   "S1_hits_diagnostic": 2,
+   "rows": [
+    {
+     "window": "EPH 5:15–5:26",
+     "tokens": 76,
+     "rare_types": 14,
+     "A_top3": [
+      [
+       "COL",
+       11.98
+      ],
+      [
+       "1CO",
+       5.22
+      ],
+      [
+       "1TH",
+       4.63
+      ]
+     ],
+     "A_first_is_expected": true,
+     "A_rank_expected": 1,
+     "S1_top3": [
+      "COL",
+      "TIT",
+      "1PE"
+     ],
+     "S1_first_is_expected": true
+    },
+    {
+     "window": "EPH 5:27–6:4",
+     "tokens": 80,
+     "rare_types": 12,
+     "A_top3": [
+      [
+       "1CO",
+       3.15
+      ],
+      [
+       "1TH",
+       2.35
+      ],
+      [
+       "TIT",
+       2.07
+      ]
+     ],
+     "A_first_is_expected": false,
+     "A_rank_expected": 4,
+     "S1_top3": [
+      "ROM",
+      "1TH",
+      "COL"
+     ],
+     "S1_first_is_expected": false
+    },
+    {
+     "window": "EPH 6:5–6:22",
+     "tokens": 144,
+     "rare_types": 32,
+     "A_top3": [
+      [
+       "COL",
+       6.14
+      ],
+      [
+       "1TH",
+       6.05
+      ],
+      [
+       "2TI",
+       4.31
+      ]
+     ],
+     "A_first_is_expected": true,
+     "A_rank_expected": 1,
+     "S1_top3": [
+      "COL",
+      "1TH",
+      "2CO"
+     ],
+     "S1_first_is_expected": true
+    }
+   ]
+  },
+  "F5": {
+   "probe": "MRK (1, 1)–(3, 35)",
+   "expected": [
+    "LUK",
+    "MAT"
+   ],
+   "windows": 10,
+   "A_hits": 8,
+   "A_rate": 0.8,
+   "PASS_A": true,
+   "S1_hits_diagnostic": 8,
+   "rows": [
+    {
+     "window": "MRK 1:1–1:10",
+     "tokens": 78,
+     "rare_types": 17,
+     "A_top3": [
+      [
+       "MAT",
+       8.77
+      ],
+      [
+       "JHN",
+       7.32
+      ],
+      [
+       "LUK",
+       4.6
+      ]
+     ],
+     "A_first_is_expected": true,
+     "A_rank_expected": 1,
+     "S1_top3": [
+      "MAT",
+      "JHN",
+      "LUK"
+     ],
+     "S1_first_is_expected": true
+    },
+    {
+     "window": "MRK 1:11–1:22",
+     "tokens": 80,
+     "rare_types": 13,
+     "A_top3": [
+      [
+       "MAT",
+       7.09
+      ],
+      [
+       "JHN",
+       6.26
+      ],
+      [
+       "LUK",
+       4.27
+      ]
+     ],
+     "A_first_is_expected": true,
+     "A_rank_expected": 1,
+     "S1_top3": [
+      "MAT",
+      "JHN",
+      "LUK"
+     ],
+     "S1_first_is_expected": true
+    },
+    {
+     "window": "MRK 1:23–1:33",
+     "tokens": 76,
+     "rare_types": 22,
+     "A_top3": [
+      [
+       "LUK",
+       8.54
+      ],
+      [
+       "JHN",
+       6.18
+      ],
+      [
+       "MAT",
+       6.08
+      ]
+     ],
+     "A_first_is_expected": true,
+     "A_rank_expected": 1,
+     "S1_top3": [
+      "LUK",
+      "MAT",
+      "JHN"
+     ],
+     "S1_first_is_expected": true
+    },
+    {
+     "window": "MRK 1:34–1:44",
+     "tokens": 77,
+     "rare_types": 19,
+     "A_top3": [
+      [
+       "MAT",
+       8.14
+      ],
+      [
+       "2JN",
+       7.08
+      ],
+      [
+       "JHN",
+       6.81
+      ]
+     ],
+     "A_first_is_expected": true,
+     "A_rank_expected": 1,
+     "S1_top3": [
+      "MAT",
+      "JHN",
+      "LUK"
+     ],
+     "S1_first_is_expected": true
+    },
+    {
+     "window": "MRK 1:45–2:8",
+     "tokens": 80,
+     "rare_types": 18,
+     "A_top3": [
+      [
+       "JHN",
+       8.06
+      ],
+      [
+       "MAT",
+       5.63
+      ],
+      [
+       "LUK",
+       4.38
+      ]
+     ],
+     "A_first_is_expected": false,
+     "A_rank_expected": 2,
+     "S1_top3": [
+      "JHN",
+      "MAT",
+      "LUK"
+     ],
+     "S1_first_is_expected": false
+    },
+    {
+     "window": "MRK 2:9–2:16",
+     "tokens": 78,
+     "rare_types": 13,
+     "A_top3": [
+      [
+       "MAT",
+       7.92
+      ],
+      [
+       "JHN",
+       7.44
+      ],
+      [
+       "LUK",
+       5.69
+      ]
+     ],
+     "A_first_is_expected": true,
+     "A_rank_expected": 1,
+     "S1_top3": [
+      "MAT",
+      "JHN",
+      "LUK"
+     ],
+     "S1_first_is_expected": true
+    },
+    {
+     "window": "MRK 2:17–2:22",
+     "tokens": 79,
+     "rare_types": 15,
+     "A_top3": [
+      [
+       "MAT",
+       9.51
+      ],
+      [
+       "LUK",
+       5.1
+      ],
+      [
+       "JHN",
+       3.5
+      ]
+     ],
+     "A_first_is_expected": true,
+     "A_rank_expected": 1,
+     "S1_top3": [
+      "MAT",
+      "LUK",
+      "JHN"
+     ],
+     "S1_first_is_expected": true
+    },
+    {
+     "window": "MRK 2:23–3:4",
+     "tokens": 81,
+     "rare_types": 11,
+     "A_top3": [
+      [
+       "MAT",
+       7.0
+      ],
+      [
+       "LUK",
+       6.42
+      ],
+      [
+       "3JN",
+       6.35
+      ]
+     ],
+     "A_first_is_expected": true,
+     "A_rank_expected": 1,
+     "S1_top3": [
+      "MAT",
+      "LUK",
+      "JHN"
+     ],
+     "S1_first_is_expected": true
+    },
+    {
+     "window": "MRK 3:5–3:17",
+     "tokens": 77,
+     "rare_types": 19,
+     "A_top3": [
+      [
+       "JHN",
+       6.81
+      ],
+      [
+       "MAT",
+       6.09
+      ],
+      [
+       "ACT",
+       6.03
+      ]
+     ],
+     "A_first_is_expected": false,
+     "A_rank_expected": 2,
+     "S1_top3": [
+      "JHN",
+      "MAT",
+      "LUK"
+     ],
+     "S1_first_is_expected": false
+    },
+    {
+     "window": "MRK 3:19–3:35",
+     "tokens": 123,
+     "rare_types": 12,
+     "A_top3": [
+      [
+       "MAT",
+       5.75
+      ],
+      [
+       "LUK",
+       4.56
+      ],
+      [
+       "1CO",
+       4.28
+      ]
+     ],
+     "A_first_is_expected": true,
+     "A_rank_expected": 1,
+     "S1_top3": [
+      "MAT",
+      "1CO",
+      "LUK"
+     ],
+     "S1_first_is_expected": true
+    }
+   ]
+  }
+ },
+ "CALIBRATED": false
+}
