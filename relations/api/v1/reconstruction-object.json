@@ -33,5 +33,53 @@
     "Model incomplete positions without filling them by assumption."
   ],
   "architecture": "/relations/api/v1/corpus-architecture.json",
-  "methods": "/relations/api/v1/methods.json"
+  "methods": "/relations/api/v1/methods.json",
+  "architecturalDirectionality": {
+    "id": "AD-01",
+    "standing": "research hypothesis; untested",
+    "memorandum": "/relations/ARCHITECTURAL-DIRECTIONALITY.md",
+    "sourceCommit": "7ac3bb38ffb22bf68f9faf2e86e299d32e803f5b",
+    "recordTypes": [
+      "position",
+      "occupancy",
+      "commission",
+      "fulfillment",
+      "vacancy"
+    ],
+    "occupancyStates": [
+      "unsearched",
+      "searched-no-match",
+      "ambiguous",
+      "internal-closure",
+      "candidate-occupied",
+      "independently-supported-loss"
+    ],
+    "anchors": [
+      {
+        "locus": "Rev 10:4",
+        "role": "withheld inscription"
+      },
+      {
+        "locus": "Rev 10:11",
+        "role": "renewed commission"
+      },
+      {
+        "locus": "Rev 1:19",
+        "role": "writing commission; internal closure possible"
+      },
+      {
+        "locus": "Rev 2–3",
+        "role": "seven addressed messages"
+      },
+      {
+        "locus": "Thomas 13",
+        "role": "candidate functional analogy"
+      }
+    ],
+    "constraints": [
+      "Separate prospective predictions from retrospectively discovered fits.",
+      "Compare internal closure and competing historical models.",
+      "Do not infer a lost composition from an empty position."
+    ]
+  }
 }
