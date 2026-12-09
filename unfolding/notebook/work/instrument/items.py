@@ -14,6 +14,7 @@ sys.path.insert(0, str(W / 'custody' / 'root')); import root2, rel
 TSV = pathlib.Path('/home/claude/repos/alexanarch/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv')
 csv.field_size_limit(10**8)
 _rows = None
+NEGATORS = {'οὐ', 'μή', 'οὐδέ', 'μηδέ', 'οὐκέτι', 'μηκέτι', 'οὐδείς', 'μηδείς', 'οὔτε', 'μήτε', 'οὐχί'}
 def _read():
     global _rows
     if _rows is None:
@@ -30,6 +31,7 @@ def items(books=None, proper=False):
         if books and bk not in books: continue
         if r['class'] not in ('noun', 'verb', 'adj', 'adv'): continue
         if r['type'] == 'proper' and not proper: continue
+        if r['lemma'] in NEGATORS: continue   # polarity, not content: carried by relations.py's FRAME polarity
         out[(bk, cv)] |= rids(r['lemma'])
     return out
 def text(books):
