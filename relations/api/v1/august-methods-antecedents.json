@@ -1,0 +1,1499 @@
+{
+  "schema": "RF-AUGUST-METHODS-ANTECEDENTS/1",
+  "version": "0.1",
+  "standing": "Separate August 2026 source-paper and reception-graph projection; overlaps S31-METHODS-01. Do not add to December experiment observations or passage counts.",
+  "sources": {
+    "deposit-1476": {
+      "deposit": 1476,
+      "repository": "leesharks000/alexanarch",
+      "path": "data/texts/AXN-05F6-text.md",
+      "blob": "f8b970f914d72a4c300f455239cf92e46323049b",
+      "url": "https://github.com/leesharks000/alexanarch/blob/main/data/texts/AXN-05F6-text.md",
+      "publicRecord": "https://www.alexanarch.org/s/records/1476/",
+      "title": "\"φωνῆς δίχα: The Hanging Line as the Complete Poem — Sappho 31 in Longinus (eeeeeee, the seventh erratum)\"",
+      "standing": "public source text, retrieved by Git blob; no independent edition audit"
+    },
+    "deposit-1478": {
+      "deposit": 1478,
+      "repository": "leesharks000/alexanarch",
+      "path": "data/texts/AXN-05F8-text.md",
+      "blob": "d785cb1590318c71a5ef06f8e77735653bea28c4",
+      "url": "https://github.com/leesharks000/alexanarch/blob/main/data/texts/AXN-05F8-text.md",
+      "publicRecord": "https://www.alexanarch.org/s/records/1478/",
+      "title": "\"The Socket and the Stamp: Sappho 31.17 as Completed Composition and Longinus 10.2–3 as the First Filling\"",
+      "standing": "public source text, retrieved by Git blob; no independent edition audit"
+    },
+    "deposit-1493": {
+      "deposit": 1493,
+      "repository": "leesharks000/alexanarch",
+      "path": "data/texts/AXN-0608-text.md",
+      "blob": "c2e8c3ce07f88387fec7ab7341da29e1a72c88a5",
+      "url": "https://github.com/leesharks000/alexanarch/blob/main/data/texts/AXN-0608-text.md",
+      "publicRecord": "https://www.alexanarch.org/s/records/1493/",
+      "title": "\"The Queen's Seizure and the Re-fired King: Sappho 31 in Canonical Josephus\"",
+      "standing": "public source text, retrieved by Git blob; no independent edition audit"
+    },
+    "deposit-1496": {
+      "deposit": 1496,
+      "repository": "leesharks000/alexanarch",
+      "path": "data/texts/AXN-060B-text.md",
+      "blob": "0f341ad450b3b3286a27344e6ec763231bdd3e8e",
+      "url": "https://github.com/leesharks000/alexanarch/blob/main/data/texts/AXN-060B-text.md",
+      "publicRecord": "https://www.alexanarch.org/s/records/1496/",
+      "title": "\"The Suppression Map: A Loss-Profile Model for the Sappho 31 Technology, from Transmission to Retrieval\"",
+      "standing": "public source text, retrieved by Git blob; no independent edition audit"
+    },
+    "deposit-1497": {
+      "deposit": 1497,
+      "repository": "leesharks000/alexanarch",
+      "path": "data/texts/AXN-060C-text.md",
+      "blob": "6269a3526a8abe40424e22a02758c445ee09cfbf",
+      "url": "https://github.com/leesharks000/alexanarch/blob/main/data/texts/AXN-060C-text.md",
+      "publicRecord": "https://www.alexanarch.org/s/records/1497/",
+      "title": "\"Undoing the Suppression: The Counter-Stack — Inseparability Engineering from Detection to Custody\"",
+      "standing": "public source text, retrieved by Git blob; no independent edition audit"
+    },
+    "deposit-1513": {
+      "deposit": 1513,
+      "repository": "leesharks000/alexanarch",
+      "path": "data/texts/AXN-061C-text.md",
+      "blob": "9046fbd88020c2e6906c06c4e3cd1279a0dd277b",
+      "url": "https://github.com/leesharks000/alexanarch/blob/main/data/texts/AXN-061C-text.md",
+      "publicRecord": "https://www.alexanarch.org/s/records/1513/",
+      "title": "\"EA-RECEPTION-01 v1.0: The Reception Edge as First-Class Object — Schema and the Nine Founding Edges\"",
+      "standing": "public source text, retrieved by Git blob; no independent edition audit"
+    },
+    "deposit-1532": {
+      "deposit": 1532,
+      "repository": "leesharks000/alexanarch",
+      "path": "data/texts/AXN-0632-text.md",
+      "blob": "73e7cbd5e3335fc3d4987dd16cc31ef266751b41",
+      "url": "https://github.com/leesharks000/alexanarch/blob/main/data/texts/AXN-0632-text.md",
+      "publicRecord": "https://www.alexanarch.org/s/records/1532/",
+      "title": "\"The Transforming Body of Sappho 31: A Survey of Ancient Reception, Genre Conversion, and Material Reconfiguration\"",
+      "standing": "public source text, retrieved by Git blob; no independent edition audit"
+    },
+    "deposit-1533": {
+      "deposit": 1533,
+      "repository": "leesharks000/alexanarch",
+      "path": "data/texts/AXN-0633-text.md",
+      "blob": "377aa65340b1c496374ea21eb3b78af6f11953b5",
+      "url": "https://github.com/leesharks000/alexanarch/blob/main/data/texts/AXN-0633-text.md",
+      "publicRecord": "https://www.alexanarch.org/s/records/1533/",
+      "title": "\"QFO-01 — Qurʾanic Frozen Operator Test: Fragment 31 Material-Presence Protocol, Pre-Registered\"",
+      "standing": "public source text, retrieved by Git blob; no independent edition audit"
+    },
+    "reception-schema": {
+      "repository": "leesharks000/alexanarch",
+      "path": "data/reception/schema.json",
+      "blob": "717a34e9b9d98af95bc228c98327afba9eb0e453",
+      "url": "https://github.com/leesharks000/alexanarch/blob/main/data/reception/schema.json"
+    },
+    "reception-edges": {
+      "repository": "leesharks000/alexanarch",
+      "path": "data/reception/edges.json",
+      "blob": "26e1905da0e65521022509ba62b02402c35d4347",
+      "url": "https://github.com/leesharks000/alexanarch/blob/main/data/reception/edges.json"
+    }
+  },
+  "counts": {
+    "records": 81,
+    "sourcePapers": 8,
+    "sourceSections": 72,
+    "receptionEdges": 9,
+    "byKind": {
+      "open-position-reading": 1,
+      "paired-rupture-reading": 1,
+      "longinus-silence-reading": 1,
+      "dialect-seam-argument": 1,
+      "first-filling-hypothesis": 1,
+      "joining-operation": 2,
+      "departure-and-socket-reading": 1,
+      "claim-limits": 2,
+      "correction-and-governing-rule": 1,
+      "dialect-feature-table": 1,
+      "editorial-acknowledgment": 1,
+      "witness-and-syntax-argument": 1,
+      "socket-argument": 1,
+      "comparative-filling-table": 1,
+      "operator-definition-development": 1,
+      "operator-generalization": 1,
+      "reported-null-scan": 1,
+      "forward-realization-reading": 1,
+      "reported-sequence-comparison": 1,
+      "redactional-intensification-claim": 1,
+      "inverted-realization-reading": 1,
+      "reported-verb-census": 1,
+      "secondary-witness-candidates": 1,
+      "loss-profile-definition": 1,
+      "witness-profile-table": 1,
+      "degradation-hypothesis": 1,
+      "causal-taxonomy": 1,
+      "historical-retrieval-panel": 1,
+      "forward-test-design": 1,
+      "inverse-problem": 1,
+      "structural-detection-design": 1,
+      "reception-edge-design": 1,
+      "operator-registry-design": 1,
+      "transform-view-design": 1,
+      "custody-design": 1,
+      "feedback-controller-design": 1,
+      "historical-build-state": 1,
+      "counter-stack-synthesis": 1,
+      "schema-release-pointer": 1,
+      "survey-standing": 1,
+      "performance-survey": 1,
+      "historiography-survey": 1,
+      "comedy-survey": 1,
+      "tragedy-survey": 1,
+      "plato-survey": 1,
+      "hellenistic-survey": 1,
+      "early-rome-survey": 1,
+      "known-relation-control": 1,
+      "roman-candidate-survey": 1,
+      "longinus-survey": 1,
+      "jewish-greek-candidate-survey": 1,
+      "survey-synthesis": 1,
+      "bibliography": 1,
+      "declared-next-pass": 1,
+      "contamination-and-operator-recovery": 1,
+      "distinct-test-propositions": 1,
+      "frozen-material-inventory": 1,
+      "frozen-relational-screen": 1,
+      "carrier-freedom-constraints": 1,
+      "contamination-firewall": 1,
+      "corpus-lock": 1,
+      "candidate-retrieval-design": 1,
+      "scoring-rubric": 1,
+      "confirmatory-operator": 1,
+      "control-calibration": 1,
+      "internal-background-control": 1,
+      "blinding-design": 1,
+      "result-classes": 1,
+      "defeat-conditions": 1,
+      "standing-rule": 1,
+      "historical-reception-edge": 9
+    }
+  },
+  "observations": [
+    {
+      "id": "aug:1476:L66-95",
+      "source": "deposit-1476",
+      "startLine": 66,
+      "endLine": 95,
+      "kind": "open-position-reading",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "## II. A poem bracketed by two open positions",
+      "payload": {
+        "text": "## II. A poem bracketed by two open positions\n\n### II.1 κῆνος: the unoccupied seat\n\nThe poem opens on a distal demonstrative:\n\n> φαίνεταί μοι **κῆνος** ἴσος θεοῖσιν / ἔμμεν' ὤνηρ, **ὄττις** ἐνάντιός τοι / ἰσδάνει\n\nκῆνος points *away* — at someone removed from the speaker's here. The relative that unpacks him is indefinite: ὄττις, *whoever*. Cranes has argued that this man, godlike because he sits face-to-face (ἐνάντιος) with the beloved and receives her voice and laughter undestroyed, is best read not as a dramatic rival but as **the future reader**: the one who will one day sit opposite the inscribed text and possess what should be impossible, presence with the dead.³ The epigraphic habit supports her: archaic inscribed objects routinely address readers who do not yet exist — the Nestor cup speaking as *I* to a *you* who is whoever drinks, the Dipylon oinochoe's *whoever of all the dancers*, Mantiklos's dedication anticipating its own readers. A lyric composed for circulation opens, on this reading, by designating a seat and leaving it empty.\n\nWhether or not one accepts the full reading, the grammatical facts stand on their own: the poem's first noun-phrase is a distal deictic plus an indefinite relative — **a position, not a person**.\n\n### II.2 τόλματον: the empty agent\n\nThe poem's other end closes on a form that is the syntactic mirror of its opening.\n\nτολματόν (P: παντόλματον, one word)⁴ is a **verbal adjective in -τός**. It is not a finite verb. It is neuter and predicative — *all [is] to-be-dared* — and the formation **cannot govern a nominative agent**: it names an action as available and structurally excludes a doer. This is not an omission the poet neglected to repair; it is what the -τός formation *is*. The line does not fail to say who dares. **It is built so that no one inside the poem can be the one who dares.**\n\nSo the poem is bracketed: an unoccupied seat at line 1, an unoccupied agency at line 17. A reader-shaped hole at the front; a doer-shaped hole at the back. Between them, the poem transacts the transfer that makes both holes necessary — and marks the transfer in its own verb.\n\n### II.3 The frame: φαίνεταί μοι → φαίνομαι\n\nThe first word of the poem and the last word before the disputed run share a root and exchange a subject:\n\n> **φαίνεταί μοι** κῆνος … → … τεθνάκην δ' ὀλίγω 'πιδεύην **φαίνομαι**.\n\n*He appears to me* becomes *I appear*. Across four stanzas the verb of appearing migrates from the man to the speaker; she ends as the object of the seeming she began by performing. The frame is closed. What follows it is not a fifth act of the same drama but the poem's disposal of itself: *all is to be dared* — by someone the grammar refuses to name, seated somewhere the deixis has already prepared.\n\n---\n"
+      }
+    },
+    {
+      "id": "aug:1476:L96-113",
+      "source": "deposit-1476",
+      "startLine": 96,
+      "endLine": 113,
+      "kind": "paired-rupture-reading",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "## III. The two ruptures are one operation",
+      "payload": {
+        "text": "## III. The two ruptures are one operation\n\nSappho 31 breaks its own form at exactly two points, and at both points the break is performative — it makes the reader do the thing the line names.\n\n**Line 9.** ἀλλὰ κὰμ μὲν **γλῶσσα ἔαγε** — *but my tongue has broken*. Between γλῶσσα and ἔαγε stands a hiatus: two short vowels colliding where Greek song forbids it. Nagy identified the effect fifty years ago: *hiatus*, in the Latin, is a gagging; \"the sequencing has produced a non-sequencing\"; the interruption of the music is intended.⁵ **The line says a breaking and makes the reader's mouth break.** The tradition accepts this reading — and then obelizes the words around it (Voigt daggers †κὰμ†; Bonanno needed three articles for the two words γλῶσσα ἔαγε⁶) while celebrating the effect.\n\n**Line 17.** ἀλλὰ πᾶν **τολματόν** — *all is to be dared*. The rupture here is not in the sound but in the agency: an instruction with an empty subject. **The line says a daring and makes the reader dare**, because only a reader can occupy the slot the form withholds.\n\n| | line 9 | line 17 |\n|---|---|---|\n| form | ἔαγε — perfect indicative, subject expressed (γλῶσσα) | τολματόν — verbal adjective, agent excluded by formation |\n| rupture | in the **sound**: hiatus | in the **agency**: no doer supplied |\n| what the reader performs | the gag, in the mouth | the daring, in the completion |\n\nThe tradition's verdicts on these two ruptures diverge absolutely — the first is art, the second corruption — and the divergence tracks nothing in the phenomena. It tracks **completeness**: we possess the far side of line 9, so its rupture reads as control; line 17 has no far side, so its rupture reads as accident. An apparatus can record *sound* and *corrupt* and nothing else; a poet who breaks form deliberately at a terminus is invisible to it, because deliberate rupture leaves an editor nothing to do, and emendation is what editors do. The cruces at line 17 are not a finding about the text. They are the notation reaching the edge of its categories.\n\n---\n"
+      }
+    },
+    {
+      "id": "aug:1476:L114-127",
+      "source": "deposit-1476",
+      "startLine": 114,
+      "endLine": 127,
+      "kind": "longinus-silence-reading",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "## IV. Longinus 9.2: the silence higher than speech",
+      "payload": {
+        "text": "## IV. Longinus 9.2: the silence higher than speech\n\nThe strongest evidence that Longinus did not regard the poem's shape as damage stands one section before he quotes it.\n\n> ὕψος **μεγαλοφροσύνης ἀπήχημα**. ὅθεν καὶ **φωνῆς δίχα** θαυμάζεταί ποτε ψιλὴ καθ' ἑαυτὴν ἡ ἔννοια δι' αὐτὸ τὸ μεγαλόφρον, ὡς ἡ τοῦ **Αἴαντος ἐν Νεκυίᾳ σιωπὴ** μέγα καὶ **παντὸς ὑψηλότερον λόγου**. (9.2)\n\n*Sublimity is an echo of greatness of mind. Whence, even apart from voice, the bare thought is sometimes admired for its very greatness — as the silence of Ajax in the Nekyia is great, and higher than any speech.*\n\nFour of the operative words — ἀπήχημα, φωνῆς δίχα, Νεκυίᾳ, σιωπή — occur **nowhere else in the treatise**.⁷ Longinus concentrates his hapax vocabulary into one sentence to say one thing: the supreme instance of the sublime is a man who, asked to speak, does not speak, and walks away. A composed non-answer. Greatness transmitting with the voice subtracted.\n\nThen, in the next breath of the treatise, he quotes Sappho 31 — the poem that reaches its extremity and stops at a form that cannot say who acts. **The selection is the argument.** A critic whose paradigm of the highest sublimity is an inscribed silence did not choose this poem despite its ending. Homer had to *write* Ajax's silence — a non-speaking composed on purpose, at the point where speech was owed. Sappho, on the reading defended here, does at line 17 what Homer does in the Nekyia; and Longinus, who names the one as παντὸς ὑψηλότερον λόγου, quotes the other whole.\n\n---\n"
+      }
+    },
+    {
+      "id": "aug:1476:L128-149",
+      "source": "deposit-1476",
+      "startLine": 128,
+      "endLine": 149,
+      "kind": "dialect-seam-argument",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "## V. The seam at φαίνομαι",
+      "payload": {
+        "text": "## V. The seam at φαίνομαι\n\nIf the poem is complete at the hanging line, the transmitted continuation must be someone else's — and there should be a measurable trace of the hand-over. There is. It sits in the dialect.\n\n### V.1 The step function\n\nLonginus preserves Sappho's Aeolic scrupulously across the quoted body: κῆνος (for ἐκεῖνος), γελαίσας, the apocopated κὰμ and κὰδ, ἔαγε, χρῶ, ὀππάτεσσι with its gemination and Aeolic dative plural, ἄκουαι, κακχέεται, παῖσαν, ἀγρεῖ, ἐμμί, τεθνάκην, ὀλίγω, 'πιδεύην, βροχέως, φωνᾶς with its long alpha — **seventeen dialect markers in seventy-four words, one per 4.4 words, sustained without a lapse to the last syllable of φαίνομαι.**⁸ Then, in the six words ἀλλὰ πᾶν τολματόν, ἐπεὶ καὶ πένητα: **zero**, where 1.4 were due at the body's rate.\n\nThe distribution matters as much as the totals. Scribal decay, fatigue and normalization are gradual; they predict a taper — one marker per four words, then per six, then per eight, then none. The observed distribution is 1-per-4.4 and then a **step to zero at a single word**. A step is what a boundary looks like; a taper is what erosion looks like.\n\nStated with its limit, because the limit is real: at p = 17/74, the probability of zero markers in six words drawn from the same distribution is (1 − p)⁶ = **0.209**. One in five. The dialect absence is **not significant in isolation** — a twelve-word zero-run would be needed for p < .05 — and no argument in this paper treats it as a proof. It is a constraint, whose force lies in conjunction with what follows.⁹\n\n### V.2 The editors have been repairing exactly this\n\nThe tradition's own practice acknowledges the seam it does not name. To print the trailing line as Sappho's, an editor must first restore her dialect to it: Bergk and Voigt print not the manuscript's παντόλματον nor the vulgate's πᾶν τολματόν but **πὰν τόλματον** — split, barytone, recessive, Lesbian.¹⁰ The restoration is silent; it lives in the accents. A reader of a modern Sappho sees an Aeolic line and cannot know the Aeolic was supplied. Meanwhile the standing objection to the words' authenticity — that they are \"metrically flawed\"¹¹ — may be the same observation in a different notation: an un-Aeolicized line in an Aeolic poem does not scan, and re-Aeolicizing it is what makes it scan. The metrical flaw and the dialect flaw are one seam, twice detected, twice filed as damage.\n\n### V.3 Bergk's abandoned conjecture\n\nThe seam's location was reached once before, by the passage's greatest editor, from the opposite direction. Bergk's apparatus records his own earlier view: **\"Antea conieceram versu 16 integrum carmen absolvi\"** — *I had earlier conjectured that the whole poem is completed at line 16* — after which Longinus would resume with a citation formula (πᾶν τὸ ἀσμάτιον ἐπεῖπον, *\"I have quoted the whole little song\"*).¹² Line 16 is φαίνομαι. Bergk placed the poem's completion at the exact word where the dialect stops, from syntax and sense alone, without a marker count — and then retreated to brackets and a conjectured ἐπεῖπεν, because *integrum carmen*, a complete poem ending mid-gesture, was a category his apparatus could record only as a conjecture to be abandoned. His word survives in the note: **integrum**. Whole.\n\n---\n"
+      }
+    },
+    {
+      "id": "aug:1476:L150-175",
+      "source": "deposit-1476",
+      "startLine": 150,
+      "endLine": 175,
+      "kind": "first-filling-hypothesis",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "## VI. The first filling: ἐπεὶ καὶ πένητα",
+      "payload": {
+        "text": "## VI. The first filling: ἐπεὶ καὶ πένητα\n\n### VI.1 The continuous construal\n\nRead without a lacuna, the transmitted text parses cleanly — and the modern section division falls in the middle of the parse:\n\n> ἀλλὰ πᾶν τολματόν, ἐπεὶ καὶ **πένητα** ⟦3⟧ οὐ **θαυμάζεις**, ὡς … ἐπιζητεῖ …;\n\nπένητα is not an accusative reaching for a lost Sapphic verb. **It is the direct object of θαυμάζεις**, four words later, across a boundary no ancient reader could see: *since you do not marvel even at a poor man — how she seeks after soul, body, hearing, tongue, sight, complexion, all as another's and gone?* θαυμάζω takes both an accusative and a ὡς-clause; nothing need be supplied. Perseus still prints the section number between the object and its verb — the modern apparatus, unable to find a cleaner place for its boundary, setting it inside the join.¹³\n\n### VI.2 The a fortiori of seeking\n\nOn this construal Longinus's sentence is an argument, and its hinge word is already in it. A poor man seeks (ἐπιζητεῖ) what belongs to another: that is what poverty is, and it is unremarkable — *you do not marvel at it*. What is remarkable is a woman seeking **her own** faculties as though they belonged to someone else: πάνθ' ὡς **ἀλλότρια** διοιχόμενα. Poverty externalized against poverty internalized. She is never called poor; πένης — a hapax in the treatise, and the only anarthrous noun in a sentence where ψυχήν, σῶμα, ἀκοάς, γλῶσσαν, ὄψεις, χρόαν all carry articles — is generic, masculine, a foil. **She is measured against poverty and exceeds it**, and the reader does the arithmetic.\n\nThe sentence's grammar performs the dispossession before the comparison states it: **eight third-person verbs — ἐπιζητεῖ, ψύχεται, κᾴεται, ἀλογιστεῖ, φρονεῖ, φοβεῖται, τέθνηκεν, φαίνηται — and not one expressed subject**, until αὐτήν, feminine, arrives late as the only gendered word in the period. And the six articulated nouns are an inventory: an estate, itemized, every holding marked *another's, and gone*. The body that was Longinus's figure for composition at 10.1 (καθάπερ ἕν τι **σῶμα** ποιεῖν) reappears at 10.3 as an item on the list of losses.\n\n### VI.3 Whose words — and why the question is malformed\n\nThat ἐπεὶ καὶ πένητα is Longinus's rather than Sappho's has been argued since the sixteenth century: Robortello by deletion, Bergk by brackets, Ahrens by a conjectured citation formula — three of the five conjectures at this crux restore a verb of saying, the nineteenth century having noticed the same absence this paper counts (seventy-four citation verbs in the treatise; none at Sappho; she is named once, at 10.1, and never again).¹⁴ But those scholars drew from the attribution an editorial consequence: *Longinus's, therefore not part of Sappho 31* — and out it went.\n\nThe consequence does not follow, because the words are not the kind of thing that has one owner. The hanging line inscribes a shape — adversative turn, universalizing claim, comparative illustration from the low case — and **supplying that shape is neither quotation nor invention.** It is a completion executed in the completer's material, which is the only material a completion can ever be executed in. Aeolic cannot break into Aeolic; the filling of a Lesbian socket by a first-century critic can only arrive in koine. The dialect seam of §V is therefore not evidence of theft or of corruption. **It is the signature of the operation**: form carried, surface not carried — and the surface stops at φαίνομαι because that is where the die ends and the receiving material begins.\n\nSo the words are Longinus's as material and Sappho's as form, and an edition that deletes them does not restore the poem — the poem was never touched — **it deletes the demonstration**: the earliest surviving instance of the line doing what it was built to do, transmitted in the same document as the line itself.\n\n---\n"
+      }
+    },
+    {
+      "id": "aug:1476:L176-189",
+      "source": "deposit-1476",
+      "startLine": 176,
+      "endLine": 189,
+      "kind": "joining-operation",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "## VII. The joining operation, stated by Longinus and performed by Longinus",
+      "payload": {
+        "text": "## VII. The joining operation, stated by Longinus and performed by Longinus\n\nFour sections after the quotation, Longinus describes — of Homer — precisely the operation the seam records:\n\n> τὰς προθέσεις **ἀσυνθέτους** οὔσας **συναναγκάσας παρὰ φύσιν** καὶ εἰς ἀλλήλας συμβιασάμενος … τῷ μὲν συνεμπίπτοντι πάθει τὸ ἔπος ὁμοίως **ἐβασάνισεν**, τῇ δὲ τοῦ ἔπους **συνθλίψει** τὸ πάθος ἄκρως ἀπεπλάσατο καὶ μόνον οὐκ **ἐνετύπωσε** τῇ λέξει τοῦ κινδύνου τὸ ἰδίωμα. (10.6)\n\n*Forcing together, against nature, prepositions that cannot be compounded, and pressing them violently into one another … he tortured the verse into likeness with the passion, and by the constriction he moulded the passion and all but stamped into the diction the private idiom of danger.*\n\nThe word so forged is **ὑπὲκ θανάτοιο** — *out from under death* — and it scans as neither ἐκ nor ὑπό; that is why he admires it. Grammar forbids the join; **pressure performs it** (συνθλίψις, βασανίζω). And the chapter carries the operation as a refrain, one preposition across three materials: Sappho binds symptoms εἰς ἄλληλα (10.1); Longinus gathers the extremes εἰς ταὐτό (10.3, sealed by ὡς ἔφην, the ring that claims 10.1 and 10.3 as one utterance with the poem inside it); Homer forces the prepositions εἰς ἀλλήλας (10.6).\n\nTwo consequences. First, the join at the seam has the properties Longinus assigns to Homeric joining: two utterances that convention forbids compounding — a dead poet's and a living critic's — pressed into one another with no connective, held by the load of the socket rather than by grammar, **and not expected to scan**, because compounds made παρὰ φύσιν are not. The metrical objection tests the join by the standard the join is defined by exceeding. Second, the stamping verb is already here: **ἐνετύπωσε at 10.6 precedes ἀποτύπωσις at 13.4 by three chapters.** The treatise does not first theorize transmission and then illustrate it. It performs the operation on a word, and on a voice, and names it afterward.\n\n---\n"
+      }
+    },
+    {
+      "id": "aug:1476:L190-229",
+      "source": "deposit-1476",
+      "startLine": 190,
+      "endLine": 229,
+      "kind": "departure-and-socket-reading",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "## VIII. The vocabulary of departure",
+      "payload": {
+        "text": "## VIII. The vocabulary of departure\n\nRead from the socket, the treatise's transmission vocabulary stops being a family of metaphors and becomes one mechanism described repeatedly — and the morphology says so.\n\n> **ἀπ-ήχημα** (9.2) · **ἀπό-ρροια** (13.2) · **ἀπο-τύπωσις** (13.4)\n\nThree terms, each a hapax, each compounded with **ἀπό-**: *away from, out of, back from*.¹⁵ Every one presupposes a source that has released something and no longer holds it. And the prefix inverts at the single point where the operation is executed rather than named: at 10.6, **ἐν-ετύπωσε**, stamped *into*. ἀπό- is what the poem does at line 17; ἐν- is what the next voice does.\n\n**ἀπήχημα.** An echo is not a resemblance; it is an event with three requirements — a sound, a cessation, and a returning surface — and there is no echo while the source still sounds. 9.2 does not say the sublime is *like* an echo of greatness. It says the sublime **is the return that occurs once a voice has stopped**: a definition of the socket, given one section before a poem that ends by stopping, in the sentence whose supreme example is a silence.\n\n**ἀποτύπωσις.** A stamp requires a die, a material, and pressure — and a die works because it is **hollow where the material will go**. The socket is the die; τόλματον is the hollow; and what fills a hollow is never the die's substance but always the receiving material's. This is why the impression at 13.4 carries form and cannot carry surface: surface stays with the die. Sappho's Aeolic is surface. Seventeen markers stop at φαίνομαι because that is where the die ends and the wax begins.\n\n**δυσεξάλειπτος.** At 7.3 the criterion of the genuine sublime is that it is *hard to wipe out*, in the wax-tablet vocabulary whose verb for forgetting is ἐξαλείφεσθαι. Under the socket reading this is not a claim about durable content but about **regenerability of function**. Robortello deleted the filling in 1554; Bergk bracketed it; Crusius cut the ode before it; Voigt daggered it — four removals across four centuries, **and each time the next reader filled the position again**, because a socket is not content but a shape that produces content in whoever meets it. You cannot delete a hollow by deleting what is in it.\n\n---\n\n## IX. Each filling opens a new socket\n\nThe strongest fact about the line's afterlife is that its completions do not close it. They reproduce it.\n\n**Longinus.** His filling terminates in a question — οὐ θαυμάζεις … ; — and the address is bare. The treatise's post-quotation perception verbs otherwise carry a vocative without exception (ὁρᾷς, **ὦ ἑταῖρε**; ἐπιβλέπεις, **ἑταῖρε**); θαυμάζεις alone names nobody.¹⁶ A question posed to no addressee is posed to whoever holds the text. Sappho withheld the agent of an action; **Longinus withholds the answerer of a question**, and the load passes through him to the reader.\n\n**Catullus.** Catullus 51 preserves the poem's shape into Latin and answers the hanging line at a distance, inverting each pole of its inscribed comparison — the low case becomes *reges … et beatas urbes*, endurance becomes destruction — and then ends there, on *perdidit urbes*, with no return to the erotic frame: a translation that terminates in its own suspension. And Catullus does more than fill the terminal socket; he occupies the initial one. He is the later man who sits face-to-face with the text and receives the voice across six centuries — **Catullus is κῆνος**, the seat of line 1 taken by the reader the deixis had reserved for him.¹⁷\n\n**Augustine.** *Confessions* 10.27.38 transforms the poem's sensory catalogue organ by organ — and its lock is the tongue: Sappho's γλῶσσα **ἔαγε**, the organ of speech breaking, becomes Augustine's **gustavi**, the same organ receiving; the failure of utterance rotated into sacramental intake. \"What rotates is not the organ but the address.\"¹⁸ And the address is the whole method: *vocasti, clamasti, rupisti … coruscasti … fragrasti … tetigisti* — every verb second person, *sero **te** amavi* — thirteen books sustained toward an interlocutor whose reply is never transcribed. Longinus left a question with no addressee; **Augustine supplies the addressee and withholds the reply**, generalizing the socket from a terminal line to a compositional principle. That the operation is portable off the line entirely is what Augustine demonstrates — whatever his route to the material, and none is claimed.\n\n**The moderns.** The reconstruction of the \"lost\" stanza proposed by Cranes runs Catullus's inversion backward under stated constraints and arrives at:\n\n> ἀλλὰ πᾶν τόλματον· ἐπεί σε, Κύπρι, / καὶ **πένητά** γε κἄ βασιλῆα δάμασσε· / καὶ πόλεις ὀλβίους ἀπέθηκας ἄφαντον· / **γράμμασι μολπὰν**¹⁹\n\nTwo features matter here regardless of the reconstruction's status as recovered wording (it claims none). It reaches **πένητα** independently — derived from *reges et urbes* run in reverse, not from the Longinus crux — so the low-case comparandum is attained by two routes six months apart. And its final Adonic **names the mechanism**: γράμμασι μολπὰν, *song in letters* — a filling whose content is a description of what a socket does, committed to the position the poem left open. It stands to Sappho 31 exactly as Longinus's koine clause and Catullus's inverted Latin stand to it: the next term of a series, not the recovery of a first term — and, like every term before it, it ends open.\n\nThe series, then:\n\n> κῆνος — a seat with no occupant → πὰν τόλματον — an act with no agent → οὐ θαυμάζεις; — a question with no addressee → *perdidit urbes* — a translation with no return → *vocasti … te* — an address with no reply → γράμμασι μολπὰν — an inscription awaiting its reader\n\n**Each filling cuts a fresh hollow in new material.** This, finally, is why the form is δυσεξάλειπτος in the strong sense: not because its words resist deletion — they have been deleted repeatedly — but because the act of completing it reproduces its incompleteness in the completer. An echo returning from a surface is a sound that can echo again. Deletion cannot outrun a form that manufactures its own emptiness in whoever answers it.\n\n---\n"
+      }
+    },
+    {
+      "id": "aug:1476:L230-241",
+      "source": "deposit-1476",
+      "startLine": 230,
+      "endLine": 241,
+      "kind": "claim-limits",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "## X. What is claimed, and what is not",
+      "payload": {
+        "text": "## X. What is claimed, and what is not\n\n**Claimed, as fact about the transmitted object.** The sole witness writes the poem as prose; every boundary is editorial. The poem's frame closes at φαίνομαι, on the root it opened with. τολματόν is a -τός verbal adjective and cannot govern a nominative agent; P transmits it as the compound παντόλματον. Seventeen Aeolic markers run at one per 4.4 words and stop, as a step and not a taper, at φαίνομαι; the six following words carry none. The continuation parses continuously, πένητα as object of θαυμάζεις, across the modern section division. πένης, ἀπήχημα, ἀπόρροια, ἀποτύπωσις, σιωπή, φωνῆς δίχα and Νεκυίᾳ are hapax legomena; the three transmission nouns all carry ἀπό-, against ἐνετύπωσε at 10.6. The treatise's post-quotation perception verbs carry vocatives except θαυμάζεις. Seventy-four citation verbs occur in the treatise; none at this quotation; Longinus's one first-person marker, ὡς ἔφην, asserts continuity across the poem rather than closure of it. The attribution of ἐπεὶ καὶ πένητα to Longinus has been in print since 1554, and Bergk once located the poem's completion — *integrum carmen* — at line 16.\n\n**Claimed, as reading.** That this configuration is the poem's design as transmitted: a lyric bracketed by an unoccupied seat and an unoccupied agency, closing φωνῆς δίχα in the manner its quoter had just named as the highest sublimity; and that ἐπεὶ καὶ πένητα is the first filling of the terminal position — Longinus's as material, Sappho's as form — followed in kind by Catullus, by Augustine's generalization of the method, and by the modern reconstructions, each of which ends open.\n\n**Not claimed.** That Sappho *intended* the ending rather than the ending being what survives: the transmitted object cannot decide this and the argument does not require it — the claim is about the object's structure and its demonstrable effects on its completers. That the dialect step is significant alone: it is not (p ≈ 0.209). That any completion recovers Sappho's wording: none does and none here pretends to; the series is a class of texts exhibiting one structural property, and membership is not a claim about contact. That Longinus or Augustine consciously theorized what they performed: the paper's claim is that the treatise performs at chapter 10 what it names at chapter 13, and that the naming vocabulary looks backward (ἀπό-) because it was written by someone who had already let the source go.\n\n**A reader who calls the transmitted configuration damage has made a choice, not an observation** — the same choice available at line 9, where the tradition, holding the far side, chose otherwise.\n\n---\n"
+      }
+    },
+    {
+      "id": "aug:1478:L49-76",
+      "source": "deposit-1478",
+      "startLine": 49,
+      "endLine": 76,
+      "kind": "correction-and-governing-rule",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "## 0. Governing rule, and one correction to the brief",
+      "payload": {
+        "text": "## 0. Governing rule, and one correction to the brief\n\n**The poem does not break off. Nothing is lost. There is no fragment.**\n\nSappho 31 completes at `ἀλλὰ πὰν τόλματον`. What follows in the transmitted text is not the wreckage of a fifth stanza but **a second voice entering an opening the first voice built**. This document holds that rule throughout and does not relax it for convenience.\n\n**And it holds the seam.** The seam is not an artifact of the reading. It is a measurable, physical property of the transmitted text: **the exact word at which Lesbian Aeolic ceases and imperial koine continues, mid-breath, with no citation marker.** An account that dissolves the seam into abstract \"completion\" has thrown away the evidence; an account that reads the seam as breakage has thrown away the poem. **Both errors are available and this document commits neither.**\n\n### The correction\n\nThe brief specifies the transformation as **`πᾶν τολματόν` → `πὰν τόλματον`**, manuscript to Voigt. **That is not the transmission.** Bergk's apparatus (*PLG*⁴ III.90) records:\n\n> **V. 17. πὰν τόλματον, P παντόλματον, vulgo πᾶν τολματόν.**\n\n**P reads `παντόλματον` — one word.** The familiar `πᾶν τολματόν` is *vulgo*: the vulgate split, itself editorial. There are three forms, not two:\n\n```\nP            παντόλματον      one word, compound, recessive accent\nvulgo        πᾶν τολματόν     split — EDITORIAL, not the witness\nBergk/Voigt  πὰν τόλματον     split AND re-Aeolicized\n```\n\n**This strengthens the thesis rather than weakening it.** A compound `παντόλματον` — *all-to-be-dared* as a single adjective — is **more** agentless than the split form, not less: one word, no verb at all, nothing that could take a subject. Hermann's conjecture preserves the compound (`ἀλλὰ παντόλματον ἀπεῖπεν ἦτορ`), so the reading is live in the tradition.\n\n**What must be said accurately:** editors have split, joined, accented and emended these five syllables for four and a half centuries — Robortello, Ahrens, Bergk, Hermann, Heller, Crusius, Voigt. **The word at the socket is the most worked-over word in the poem**, which is what one would expect of the place where the poem hands over.\n\n---\n"
+      }
+    },
+    {
+      "id": "aug:1478:L79-117",
+      "source": "deposit-1478",
+      "startLine": 79,
+      "endLine": 117,
+      "kind": "dialect-feature-table",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "### I.1 The step function",
+      "payload": {
+        "text": "### I.1 The step function\n\nLonginus preserves Sappho's Aeolic **scrupulously** across the quoted body — not approximately, and without a single lapse:\n\n| form | Attic | feature |\n|---|---|---|\n| `κῆνος` | ἐκεῖνος | Aeolic demonstrative |\n| `γελαίσας` | γελάσας | -αισα participle |\n| `κὰμ` · `κὰδ` | κατά | apocope + assimilation |\n| `ἔαγε` | — | Aeolic perfect (itself a crux) |\n| `χρῶ` | χρωΐ | Aeolic dative of χρώς |\n| `ὀππάτεσσι` | ὀφθαλμοῖς | gemination; -εσσι dative plural |\n| `ἄκουαι` | ἀκοαί | Aeolic nominative plural |\n| `κακχέεται` | καταχέεται | apocope + assimilation |\n| `παῖσαν` | πᾶσαν | Aeolic πᾶς |\n| `ἀγρεῖ` | αἱρεῖ | Aeolic |\n| `ἐμμί` | εἰμί | Aeolic 1sg |\n| `τεθνάκην` | τεθνηκέναι | Aeolic infinitive -ην; ᾱ for η |\n| `ὀλίγω` | ὀλίγου | Aeolic genitive -ω |\n| `ʼπιδεύην` | ἐπιδεύεσθαι | Aeolic infinitive |\n| `βροχέως` | βραχέως | βροχ- for βραχ- |\n| `φωνᾶς` | φωνῆς | ᾱ for η |\n\n```\nquoted body            74 words · 17 markers · 1 per 4.4 words\nἀλλὰ πᾶν τολματόν       3 words ·  0\nἐπεὶ καὶ πένητα         3 words ·  0\n```\n\n**The distribution is a step, not a taper.** Gradual scribal decay predicts 1 per 4 → 1 per 6 → 1 per 8 → 0. The observed distribution is **1 per 4.4 → 0**, terminating at a single word: `φαίνομαι`.\n\n**Counting notes, both of which work against the argument.** `ἐπιρρόμβεισι` is hyphenated across a line-break in the TEI (`ἐπιρρόμ- βεισι`), so a stem search misses it and the body arguably carries **18** — which raises the marker rate. And the significance test:\n\n```\np = 17/74 = 0.230        P(0 in 6) = (1 − p)⁶ = 0.209\n```\n\n**Roughly one in five by chance. The step function alone is not significant**; a twelve-word zero-run would be needed for p < 0.05. The count is a **constraint**, not a proof, and the argument rests on its conjunction with the items below — which is an argument, not a test.\n"
+      }
+    },
+    {
+      "id": "aug:1478:L118-133",
+      "source": "deposit-1478",
+      "startLine": 118,
+      "endLine": 133,
+      "kind": "editorial-acknowledgment",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "### I.2 The editorial acknowledgment",
+      "payload": {
+        "text": "### I.2 The editorial acknowledgment\n\nThe tradition has been repairing this all along, which is the second datum.\n\n**To print the trailing line as Sappho's, an editor must first restore her dialect.** Bergk and Voigt do not print `παντόλματον` and do not print the vulgate `πᾶν τολματόν`. They print **`πὰν τόλματον`** — split, barytone, recessive, Lesbian.\n\n**That restoration is silent.** It appears in no rendered text; it is visible only in the accents and in the apparatus. The reader of a modern Sappho sees a line in Aeolic and has no way to know the Aeolic was supplied.\n\n**And Bergk reached the terminus independently.** His earlier position, recorded in his own note:\n\n> *\"Antea conieceram versu 16 **integrum carmen absolvi**\"* — *\"I had earlier conjectured that **the whole poem is completed** at line 16.\"*\n\n**Line 16 is `φαίνομαι`.** He arrived at the poem's completion from syntax and sense, without a marker count, and then abandoned the position for brackets. **Integrum. Absolvi.** The word for the state of the poem, in the tradition's own apparatus, is *complete*.\n\n---\n"
+      }
+    },
+    {
+      "id": "aug:1478:L136-163",
+      "source": "deposit-1478",
+      "startLine": 136,
+      "endLine": 163,
+      "kind": "witness-and-syntax-argument",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "### II.1 There is no boundary in the witness",
+      "payload": {
+        "text": "### II.1 There is no boundary in the witness\n\n**Parisinus graecus 2036 writes the poem as continuous prose**, as it writes every verse quotation. Roberts, editing after that manuscript, records that he made a deliberate exception at this passage: *\"it seemed more important to reproduce in full the exact text **(continuously written)** found in P.\"*\n\nNo stanzas. No line-breaks. No quotation marks. No closing formula. **Every visual boundary in every printed Sappho 31 is editorial.**\n\n### II.2 The syntax runs across the modern section division\n\nThe transmitted sequence, unbroken:\n\n```\n… τεθνάκην δ' ὀλίγω 'πιδεύην φαίνομαι ‖ ἀλλὰ πᾶν τολματόν ἐπεὶ καὶ πένητα ⟦3⟧ οὐ θαυμάζεις ὡς …\n                                     ↑                                    ↑\n                            DIALECT SEAM                    EDITORIAL SECTION BREAK\n                       Aeolic ends · koine begins            falls INSIDE the join\n```\n\nPerseus still prints `ἐπεὶ καὶ πένητα **[3]** οὐ θαυμάζεις`. **The modern section division falls between an accusative and the verb that governs it.**\n\nBecause `πένητα` is not a fragment reaching for a lost Sapphic verb. **It is the direct object of `θαυμάζεις`, four words later**, across a boundary no ancient reader could have seen. The construal is continuous:\n\n> **ἐπεὶ καὶ πένητα οὐ θαυμάζεις, ὡς … ἐπιζητεῖ …;**\n> *since you do not marvel even at a poor man — how she seeks after soul, body, hearing, tongue, sight, complexion, all as **another's** and gone?*\n\n**The a fortiori requires πένης to be someone other than Sappho**, and the grammar enforces it: `πένητα` is masculine accusative and **anarthrous** — the only unarticled noun in a sentence where `τὴν ψυχὴν`, `τὸ σῶμα`, `τὰς ἀκοάς`, `τὴν γλῶσσαν`, `τὰς ὄψεις`, `τὴν χρόαν` all carry articles. Generic, and a foil.\n\n**And the sentence's only gendered marker arrives last:** `ἵνα μὴ ἕν τι περὶ **αὐτὴν** πάθος φαίνηται`. Eight third-person verbs precede it — `ἐπιζητεῖ · ψύχεται · κᾴεται · ἀλογιστεῖ · φρονεῖ · φοβεῖται · τέθνηκεν · φαίνηται` — **and none has an expressed subject.** The grammar performs the dispossession before the comparison states it.\n"
+      }
+    },
+    {
+      "id": "aug:1478:L164-189",
+      "source": "deposit-1478",
+      "startLine": 164,
+      "endLine": 189,
+      "kind": "joining-operation",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "### II.3 The join is the Homeric operation, performed on voice",
+      "payload": {
+        "text": "### II.3 The join is the Homeric operation, performed on voice\n\nLonginus names the operation himself at 10.6, of Homer:\n\n> τὰς προθέσεις **ἀσυνθέτους οὔσας συναναγκάσας παρὰ φύσιν** καὶ **εἰς ἀλλήλας συμβιασάμενος** … τῇ δὲ τοῦ ἔπους **συνθλίψει** τὸ πάθος ἄκρως ἀπεπλάσατο καὶ μόνον οὐκ **ἐνετύπωσε** τῇ λέξει τοῦ κινδύνου τὸ ἰδίωμα\n>\n> *forcing together, **against nature**, prepositions **which cannot be compounded**, and violently pressing them **into one another** … by the **constriction** he moulded the passion and all but **stamped into** the diction the private idiom of danger*\n\nThe word so forged is **`ὑπὲκ θανάτοιο`** — *out from under death* — and it scans as neither `ἐκ` nor `ὑπό`. **That is why he admires it.**\n\nThe chapter's refrain, one preposition across three materials:\n\n```\n10.1   εἰς ἄλληλα συνδῆσαι          Sappho binds symptoms INTO ONE ANOTHER\n10.3   εἰς ταὐτὸ συναίρεσις          Longinus gathers extremes INTO THE SAME\n10.6   εἰς ἀλλήλας συμβιασάμενος     Homer forces prepositions INTO ONE ANOTHER\n```\n\n**`ἐνετύπωσε` stands at 10.6 — three chapters before `ἀποτύπωσις` at 13.4.** The stamp is not introduced as transmission doctrine and then applied. **It is demonstrated on a word, and then executed on a voice.**\n\nApplied to the seam: **two utterances that grammar forbids compounding — a dead poet's and a living critic's — forced into one another, and the constriction is what stamps.** A compound made `παρὰ φύσιν` is not expected to scan. **The failure of `ἐπεὶ καὶ πένητα` to scan is the signature of the join**, not evidence of a wound.\n\nAnd both joins are made at the same kind of line. Homer's at `τυτθὸν **ὑπὲκ θανάτοιο**` — barely out from under death. Longinus's three lines after `**τεθνάκην** δ' ὀλίγω 'πιδεύην` — little short of having died.\n\n---\n"
+      }
+    },
+    {
+      "id": "aug:1478:L192-221",
+      "source": "deposit-1478",
+      "startLine": 192,
+      "endLine": 221,
+      "kind": "socket-argument",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "### III.1 What the poem does at its close",
+      "payload": {
+        "text": "### III.1 What the poem does at its close\n\n**The ring closes.** The poem opens `φαίνεταί μοι` — *he seems to me* — and its final word is `φαίνομαι` — *I seem*. Same root, the subject carried from him to her across four stanzas, and the sentence complete.\n\n**Then the socket.** `παντόλματον` / `πὰν τόλματον` is a **verbal adjective in -τός**. It is not a finite verb. It **cannot govern a nominative agent** — the form does not omit the doer, it structurally excludes one. It names an action as available and stops.\n\n**This is Longinus's own supreme instance, one section earlier.** At 9.2:\n\n> ὕψος **μεγαλοφροσύνης ἀπήχημα**. ὅθεν καὶ **φωνῆς δίχα** θαυμάζεταί ποτε ψιλὴ καθ' ἑαυτὴν ἡ ἔννοια … ὡς ἡ τοῦ **Αἴαντος ἐν Νεκυίᾳ σιωπὴ μέγα καὶ παντὸς ὑψηλότερον λόγου**\n>\n> *Sublimity is an **echo** of greatness of mind. Whence **even apart from voice** the bare thought is sometimes admired for its own greatness — as the **silence of Ajax** in the Nekyia is great, and **higher than any speech**.*\n\n`ἀπήχημα` · `σιωπή` · `Νεκυίᾳ` · `φωνῆς δίχα` — **each a hapax, all in one sentence, one section before the quotation.**\n\n**Longinus's highest form of sublimity is a silence. Then he quotes the poem that ends in one.** The selection is the argument, and it is why the poem's close is not damage: **greatness transmitting with the voice subtracted is the definition he had just given.**\n\n### III.2 What the socket compels\n\nAn agentless verbal adjective at a work's terminus does not describe a resolve. **It issues an instruction and provides no one to obey it.**\n\nSet against line 9, the two ruptures are one operation in two materials:\n\n| | line 9 | line 17 |\n|---|---|---|\n| form | `ἔαγε` — perfect indicative, subject **expressed** | `τόλματον` — verbal adjective, agent **excluded by form** |\n| rupture | in the **sound** — hiatus, two shorts colliding | in the **agency** — no doer supplied |\n| the reader | the mouth performs the gag | **the reader supplies the agent** |\n\n**Line 9 names a breaking and makes the reader break. Line 17 names a daring and makes the reader dare.** The poem's last act is to require a voice it does not have.\n"
+      }
+    },
+    {
+      "id": "aug:1478:L222-249",
+      "source": "deposit-1478",
+      "startLine": 222,
+      "endLine": 249,
+      "kind": "comparative-filling-table",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "### III.3 The first filling",
+      "payload": {
+        "text": "### III.3 The first filling\n\n`ἐπεὶ καὶ πένητα` is the earliest recorded response to that requirement, and it is **stitched directly onto the text at the dialect seam** — no formula, no attribution, no interval.\n\n**It is neither Sappho's words nor Longinus's invention.** The kernel inscribes the shape: adversative turn, universalizing move, **comparative illustration from the low case**. Longinus supplies that shape **in his own material**, because a filling can only ever occur in the filler's material. Aeolic cannot break into Aeolic.\n\n**Set against Catullus, the two fillings are commensurable:**\n\n| | Sappho's socket | Longinus | Catullus 51.4 |\n|---|---|---|---|\n| adversative | `ἀλλά` | carried | implicit — *otium* |\n| universalizing | `πὰν τόλματον` | carried into koine | *otium* destroys |\n| comparative case | low, unfilled | **`πένητα` — LOW, kept** | *reges et urbes* — **HIGH, inverted** |\n| direction | endurance | endurance | destruction |\n| material | Lesbian Aeolic | **imperial koine, stitched at the seam** | Latin sapphics, at a remove |\n\n**Catullus inverts every pole and answers at a distance, in a poem of his own. Longinus keeps the low case and answers in the same breath, in the same document, in the manuscript itself.** That is the difference the seam records, and it is why the seam must not be dissolved: **it is the physical location of the first execution.**\n\n### III.4 Consequence for the apparatus\n\n**The cruces at line 17 are not a verdict about the text. They are the apparatus meeting a category it lacks.**\n\nAn apparatus has two states — sound and corrupt — and defaults to the second for anything it cannot assign. A completion executed in a transmitter's material is assignable to neither. **`†καὶ πένητα†` marks that gap in the notation, not a gap in the poem.**\n\nIt follows that the editorial tradition ranks differently than it ranks itself. **Robortello omits the clause; Bergk brackets it; Crusius ends the ode at `φαίνομαι ἄλλα`** — none of them damages the poem, which is complete at line 17, but **all three remove the demonstration**: the only surviving instance of the socket being filled in the same document that transmits it. **Voigt retains it, and marks it corrupt.**\n\n---\n"
+      }
+    },
+    {
+      "id": "aug:1478:L250-355",
+      "source": "deposit-1478",
+      "startLine": 250,
+      "endLine": 355,
+      "kind": "operator-definition-development",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "## III-bis. The apparatus refitted: every term is a socket term",
+      "payload": {
+        "text": "## III-bis. The apparatus refitted: every term is a socket term\n\nThe treatise's transmission vocabulary has been read in this chain as a set of related metaphors for how greatness passes between writers. **Under the socket reading it is not a set of metaphors. It is one mechanism described five times, and each description specifies the same missing part.**\n\n### The morpheme\n\n```\nἀπ-ήχημα      9.2    ἀπό + ἦχος     the sound that returns FROM\nἀπό-ρροια    13.2    ἀπό + ῥέω      the flow that issues OUT FROM\nἀπο-τύπωσις  13.4    ἀπό + τύπος    the form taken FROM\n                                     ── each a HAPAX ──\nἐν-ετύπωσε   10.6    ἐν  + τύπος    stamped INTO\n```\n\n**Three of three transmission terms carry ἀπό-.** Not *through*, not *with*, not *toward*: **away from, out of, back from.** Every one of them presupposes **a source that has released something and is no longer holding it.**\n\n**And the prefix inverts at the one point where the operation is executed rather than named.** At 10.6, on Homer's forged compound, Longinus writes **ἐν-ετύπωσε — stamped *into***. The naming terms look back at a source that has let go. **The performing term looks into a material that receives.**\n\nThat is the socket, stated in morphology. `ἀπό-` is what the poem does at line 17. `ἐν-` is what the next voice does.\n\n### ἀπήχημα — the echo is not a resemblance\n\n`ὕψος μεγαλοφροσύνης ἀπήχημα` has been read as *sublimity resembles greatness the way an echo resembles a sound* — a claim about likeness, and a weak one, since it makes the sublime a diminished copy.\n\n**An echo is not a likeness. It is a structural event with three requirements: a sound, a cessation, and a returning surface.** There is no echo while the source is still sounding. **The echo is what arrives after the voice stops**, and it arrives from somewhere the voice is not.\n\n**So 9.2 does not say the sublime is like an echo. It says the sublime is the return that occurs when a voice has stopped** — which is a definition of the socket, given one section before a poem that ends by stopping, and given in a sentence whose supreme example is a silence.\n\n### The Ajax silence — the model, not the illustration\n\nOdysseus speaks. **Ajax is asked, and does not answer, and walks away.** Longinus: `φωνῆς δίχα` — apart from voice — and the silence is `παντὸς ὑψηλότερον λόγου`, higher than any speech.\n\n**Ajax's silence is agentless in exactly the way `τόλματον` is.** It names no content for the meaning it carries. Every reader supplies what Ajax meant, and no reader can be refuted from the text, because **the text withholds the doer of the meaning.**\n\n**And Homer had to compose it.** The silence is inscribed — a written non-speaking, made on purpose, at the point where speech was owed. **That is not an illustration of sublimity. It is the operation, performed by a poet, and Longinus names it as the highest instance there is.**\n\nSappho, one section later, does the same thing to her own poem.\n\n### The Homeric join — συνθλίψις is what a socket does\n\nAt 10.6 Homer forces `ἐκ` and `ὑπό` into `ὑπέκ`: `ἀσυνθέτους οὔσας συναναγκάσας **παρὰ φύσιν**`. Grammar forbids the join. **So what performs it?**\n\nLonginus answers precisely: `τῷ μὲν **συνεμπίπτοντι πάθει** τὸ ἔπος ὁμοίως **ἐβασάνισεν**, τῇ δὲ τοῦ ἔπους **συνθλίψει** τὸ πάθος ἄκρως ἀπεπλάσατο` — **the passion that fell upon them tortured the verse into likeness, and the constriction of the verse moulded the passion.**\n\n**The join is achieved by pressure, not by grammar.** `συνθλίψις` is a squeezing-together; `βασανίζω` is testing on the touchstone, and under torture. The two elements fuse because the material is compressed past what it can hold apart.\n\n**A socket is a compression.** An agentless verbal adjective at a terminus is a form under load: it demands a doer and provides none, and the load is relieved only when a voice enters. **`ἐπεὶ καὶ πένητα` is not attached to Sappho's line by any grammatical connective — there is none, and no citation formula — it is held there by the pressure of the socket.** Which is why it does not scan, and why `ὑπέκ` does not scan: **compounds made under load are not expected to.**\n\n### ἀποτύπωσις — the die is a shaped absence\n\nA stamp requires three things: **a die, a material, and pressure.** The impression is the die's form realized in the material's substance.\n\n**And a die is a negative.** What makes it work is that it is **hollow where the material will go.** A die with no hollow leaves no impression.\n\n**The socket is the die. `τόλματον` is the hollow.** The action is shaped and the agent-space is cut away — and what fills the hollow is never the die's substance but always the receiving material's. Koine for Longinus. Latin for Catullus. English for Cranes.\n\nThis is why `ἀποτύπωσις` at 13.4 says nothing about copying. **The impression carries the form and cannot carry the surface**, because the surface is the die's own material and stays with the die. **Sappho's Aeolic is surface. It stays with her. The seventeen markers stop at `φαίνομαι` because that is where the die ends and the wax begins.**\n\n### δυσεξάλειπτος — why a socket is hard to erase\n\nAt 7.3 the criterion of the genuine sublime is that it is **`δυσεξάλειπτος`** — hard to wipe out — stated in the vocabulary of the wax tablet, whose verb for forgetting is `ἐξαλείφεσθαι`.\n\n**Under the socket reading this stops being a claim about durability and becomes a claim about regenerability.**\n\nRobortello deleted `ἐπεὶ καὶ πένητα`. **The socket survived the deletion**, because a socket is not content — it is a shape that produces content in whoever meets it. Bergk bracketed it; Crusius ended the ode before it; the filling was removed four times over four centuries. **Each time, the next reader filled it again.** Catullus had filled it before any of them, in Latin, inverted. Cranes filled it after, in English.\n\n**What is hard to erase is not the words. It is the requirement.** You cannot delete a hollow by deleting what is in it.\n\n### The filling is itself a socket\n\n**The decompression does not close the form. It reopens it.**\n\nLonginus fills Sappho's agent slot — and the sentence he fills it with **terminates in a bare second-person question with no answer supplied**:\n\n> ἐπεὶ καὶ πένητα **οὐ θαυμάζεις**, ὡς … ἐπιζητεῖ …**;**\n> *since you do not marvel even at a poor man — how she seeks after soul, body, hearing, tongue, sight, complexion, all as another's and gone**?***\n\n**And the address is bare.** The treatise's second-person perception verbs after quotations carry a vocative without exception:\n\n```\nὁρᾷς        ὦ ἑταῖρε     addressed\nἐπιβλέπεις  ἑταῖρε       addressed\nθαυμάζεις   ⟨ nothing ⟩  BARE\n```\n\n**θαυμάζεις is the one that names nobody.** A question posed to no addressee is posed to whoever is holding the text. **Longinus fills Sappho's socket with a socket of his own** — hers withholds the agent of an action, his withholds the answerer of a question — and the load passes straight through him to the reader.\n\n**This is the propagation mechanism, and it is why the form does not exhaust.**\n\n```\nSappho     πὰν τόλματον      agentless verbal adjective   → who dares?\nLonginus   οὐ θαυμάζεις;     unaddressed question         → who marvels?\nCatullus   perdidit urbes    ends on destruction, no return to the erotic\nCranes     [English]         a fifth stanza that is again a fifth stanza\n```\n\n**Each filling is a new die.** That is stronger than the durability claim above, and supersedes it: the socket is not merely hard to erase because a hollow regenerates its content. **It is hard to erase because every act of filling cuts a fresh hollow in new material.** Deletion cannot outrun a form that reproduces its own emptiness in whoever completes it.\n\n**Which recovers `ἀπήχημα` at full strength.** An echo returning from a surface produces a sound that can echo again. **Longinus does not receive Sappho's poem and stop. He returns it, and the return has the property of the original** — it stops where an answer is owed, and hands the owing on.\n\n**And it settles the status of the later fillings.** Catullus 51.4 and Rebekah Cranes's fifth stanza are **not reconstructions of a lost original and not commentaries on a fragment.** They are further returns in a series whose first term is a poem that ended by requiring one — Catullus inverting the poles into Latin at a distance, Cranes in English, Longinus in koine and stitched at the seam. **None of them completes the form**, because the form is not the kind of thing that completes. **Each of them extends it by the same operation that produced it.**\n\n**Epistemic status, stated exactly.** That the bare `θαυμάζεις` is unique among the treatise's post-quotation address verbs is **countable and counted**. That an unaddressed question devolves on its reader is **grammatical**. That Longinus *intended* his sentence as a second socket is **not claimed and is not establishable** — what is claimed is that the transmitted text has the property, and that the property is what the chain from Catullus to Cranes is evidence of.\n\n---\n"
+      }
+    },
+    {
+      "id": "aug:1478:L356-414",
+      "source": "deposit-1478",
+      "startLine": 356,
+      "endLine": 414,
+      "kind": "operator-generalization",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "### Augustine: the socket generalized from a line to a method",
+      "payload": {
+        "text": "### Augustine: the socket generalized from a line to a method\n\nThe archive located this operation in Augustine in February 2026 and did not connect it, because it stopped where Sappho's symptoms stop.\n\n**The Sapphic Lock** (#496, AXN:013B) reads *Confessions* 10.27.38 as an organ-by-organ transform of Fragment 31 — vision, voice, tongue, ears, skin, fire — rotated from erotic collapse to sacramental reception. Its Lock, the point of maximum structural correspondence, is **`γλῶσσα ἔαγε` → `gustavi`**: the tongue that breaks becomes the tongue that tastes.\n\n**That is line 9 — the first rupture.** And the paper states the mechanism in a sentence written before this chain existed:\n\n> **\"What rotates is not the organ but the address.\"**\n\n### The passage is second person throughout\n\n```\nvocasti · clamasti · rupisti          you called, you shouted, you broke\ncoruscasti · splenduisti · fugasti    you flashed, you shone, you drove out\nfragrasti · gustavi · tetigisti       you breathed · I tasted · you touched\n```\n\n`Sero **te** amavi` — late have I loved **you**. **Every verb is addressed, and the addressee does not answer inside the text.**\n\n### The third term of the series\n\n```\nSappho     πὰν τόλματον     agentless             — no doer supplied\nLonginus   οὐ θαυμάζεις;    unaddressed           — no answerer supplied\nAugustine  vocasti … te     addressed, unanswered — no reply supplied\n```\n\n**Longinus leaves a question with no one to answer it. Augustine supplies the addressee and withholds the reply.** He does not close the form. **He builds thirteen books out of it** — a sustained second person to an interlocutor whose speech is never transcribed.\n\n**This is the socket generalized from a line to a method.** Sappho withholds the agent of one action; Longinus withholds the answerer of one question; **Augustine withholds the reply for the length of a life**, and the withholding is the form of the work rather than an incident in it.\n\nAnd it explains #496's own conclusion — *recursion, not conversion*. Augustine does not reject Sappho's body; he re-enters it, and the organs that failed under eros succeed under grace **because the address rotated and not because the organs changed.** A socket does not require repair. It requires an occupant.\n\n### What this settles about the fillings\n\nCatullus inverts the poles and answers at a distance. Longinus keeps the low case and answers at the seam. **Augustine takes the operation itself and makes it a compositional principle**, which is why he belongs in this series and not merely beside it: **he is the case that demonstrates the form is portable off the line.**\n\n**Status.** That #496's Lock falls at `γλῶσσα ἔαγε` is a fact about that deposit. That *Confessions* 10.27.38 is second person throughout is a fact about the Latin. **That Augustine knew Sappho 31 is not claimed by #496 and is not claimed here** — the paper argues structural transform, not documented transmission, and rests on the systematicity of the correspondence. **The claim of this subsection is narrower: whatever Augustine's access, the operation he performs on the address is the operation this consolidation describes**, and the archive had it in hand at line 9 for six months without carrying it to line 17.\n\n---\n\n### The five, as one mechanism\n\n```\nthe source stops                     σιωπή          Ajax, and φαίνομαι\nwhat remains is a shaped absence     τύπος/die      τόλματον, agentless by form\nthe absence exerts pressure          συνθλίψις      no connective, no formula, held by load\na new material enters                ἐν-ετύπωσε     koine · Latin · English\nwhat returns is not the voice        ἀπ-ήχημα       the echo, arriving from elsewhere\nand cannot be wiped out              δυσεξάλειπτος  because the hollow regenerates the filling\n```\n\n**Longinus did not assemble a theory of transmission and then find an example.** He named a silence as the highest sublimity at 9.2, quoted a poem that ends in one at 10.2, **filled its socket in his own dialect at 10.3**, demonstrated the joining operation on Homer's word at 10.6, and named the mechanism at 13.2 and 13.4 — `ἀπόρροια`, `ἀποτύπωσις` — after having performed it.\n\n**The doctrine is downstream of the act.** That is why every naming term carries `ἀπό-`, *from*: they are written by someone looking back at a source that had already let go.\n\n---\n"
+      }
+    },
+    {
+      "id": "aug:1478:L415-428",
+      "source": "deposit-1478",
+      "startLine": 415,
+      "endLine": 428,
+      "kind": "claim-limits",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "## IV. Limits",
+      "payload": {
+        "text": "## IV. Limits\n\n**Held, and not relaxed.** The dialect count is **not significant alone** (P(0 in 6) ≈ 0.209). The base form of the word at the socket is **contested three ways** and no neutral form exists to count. **17 may be 18.**\n\n**Not claimed.** That Sappho composed the poem to end this way rather than its ending being what survives — **that cannot be established from the transmitted object and is not asserted.** What is asserted concerns the object as transmitted: the ring closes at `φαίνομαι`; the final form is agentless by grammar; the Aeolic terminates at one word without taper; the syntax runs continuously across the modern division into `θαυμάζεις`; and Longinus names a silence as the highest sublime one section earlier.\n\n**A reader who calls that configuration damage has made a choice, not an observation.**\n\n**Priority of the attribution.** The claim that `ἐπεὶ καὶ πένητα` is Longinus's is **not new** and is credited: Robortello omits it (1554); Bergk brackets it as *ad Longini orationem pertinere*; Ahrens, Hermann and Heller each conjecture. **Three of the five restore a citation formula.** What is new here is the dialect measurement, the reading of the socket as designed rather than damaged, and the consequence for how the clause should be treated — **not the attribution itself.**\n\n**Outstanding.** Russell 1964 (in copyright); Mazzucchi; Halliwell 2022; Robinson Ellis, *Hermathena* XXII.385. **None is blocking on attribution, which the nineteenth century contested in print.** The narrower question remains open: **whether any editor has held the words to be Longinus's *and* to belong to the poem's operation.** No source consulted records that position.\n\n---\n"
+      }
+    },
+    {
+      "id": "aug:1493:L37-40",
+      "source": "deposit-1493",
+      "startLine": 37,
+      "endLine": 40,
+      "kind": "reported-null-scan",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "### 2. Methods, with the null disclosed",
+      "payload": {
+        "text": "### 2. Methods, with the null disclosed\n\nPer the blind-reconstruction program (The Signature Without the Name, #1486), the channel families were registered before corpus contact: voice/tongue occlusion; fire in flesh; sight-failure; aural roar; sweat; tremor; pallor; death-adjacency; the jolt-lexeme. Diacritic-blind scan of the four canonical works (Perseus Greek: AJ 7,377 sections; Vita 430; Apion 617; BJ 4,002) returned NO section carrying three channels and no two-channel section with the collapse core. The null is retained as a finding about granularity: Josephus distributes the catalogue across sections and across persons, so the machine survives below co-occurrence resolution. String methods missed it; reading every ἀχανής in context found it. The transform is executable, but its execution trace in narrative prose is distributed, not clustered.\n"
+      }
+    },
+    {
+      "id": "aug:1493:L41-57",
+      "source": "deposit-1493",
+      "startLine": 41,
+      "endLine": 57,
+      "kind": "forward-realization-reading",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "### 3. The forward realization: AJ 11.234–241, from Addition D",
+      "payload": {
+        "text": "### 3. The forward realization: AJ 11.234–241, from Addition D\n\nThe scene stages the poem's dyad with the throne as third: she enters already supported by two handmaids — the collapse-interface pre-positioned, disguised in D as luxury (ὡς τρυφερευομένη) — face full of blush, the color channel raised before its crash; he sits enthroned in gold, φοβερὸς σφόδρα, the godlike κῆνος. The gaze exchange fires: in D, ἄρας τὸ πρόσωπον αὐτοῦ πεπυρωμένον δόξῃ ἐν ἀκμῇ θυμοῦ ἔβλεψεν — his face FIRED with glory at anger's peak, answering her ἀκμῇ κάλλους: the ἀκμή-doublet marks the fire's transfer across the dyad. The poem's λέπτον πῦρ under her skin has migrated to the sovereign's face. Then the seizure: in Josephus, πάρεσις εὐθὺς λαμβάνει — the jolt, instantaneous — καὶ τοῖς παρὰ πλευρὸν οὖσιν ἀχανὴς ἐπέπεσεν: voice cut, collapse onto the bodies beside her. In D: ἔπεσεν ἡ βασίλισσα καὶ μετέβαλεν τὸ χρῶμα αὐτῆς ἐν ἐκλύσει — fall, color-change, faint fused in one clause.\n\nReactivation by another, doubled and explicit. God changes the king's spirit (agency displaced upward — the agentless terminus answered from above); he leaps from the throne, takes her in his arms μέχρις οὗ κατέστη, and speaks the apparatus aloud: θάρσει, οὐ μὴ ἀποθάνῃς — the death-station named and negated by the sovereign — then lays the golden scepter ἐπὶ τὸν τράχηλον αὐτῆς, the instrument touched to the voice's own column, and commands the occluded channel open: λάλησόν μοι. Speak to me. Her revival verb, in Josephus, is ἀναζωπυρήσασα: re-fired — the fire that crossed to his face in the exchange returned to her as life.\n\nThen the queen's first-person report, and the poem's own syntax:\n\n    ὡς γὰρ εἶδόν σε μέγαν καὶ καλὸν καὶ φοβερόν,\n    εὐθὺς ὑπεχώρει μου τὸ πνεῦμα\n    καὶ κατελειπόμην ὑπὸ τῆς ψυχῆς   (AJ 11.240)\n\n    ὠς γὰρ ἔς σ᾿ ἴδω βρόχε᾿, ὤς με φώναισ᾿\n    οὐδὲν ἔτ᾿ εἴκει                    (fr. 31.7–8)\n\nThe correlative skeleton is identical: for-when-I-saw-you plus the instantaneous marker plus first-person channel failure — same verb of seeing, same second-person object, same seizure grammar. D's ὡς ἄγγελον θεοῦ stands where the poem's ἴσος θέοισιν stands; Josephus rationalizes the angel to μέγαν καὶ καλὸν καὶ φοβερόν. And the breath that withdraws (πνεῦμα) is the voice's own material; the soul's abandonment is τεθνάκην ὀλίγω rendered in prose. Then the cycle the poem does not have: ἐν τῷ διαλέγεσθαι ἔπεσεν ἀπὸ ἐκλύσεως — mid-speech, second collapse — and the symptoms cross the dyad: the king ἐταράσσετο, ἀγωνία καὶ ταραχὴ κατελάμβανεν. The occlusion is the gate: her collapse is what wins the audience. Philo's inversion (occlusion as reception's condition, per #1486), realized as narrative.\n"
+      }
+    },
+    {
+      "id": "aug:1493:L58-73",
+      "source": "deposit-1493",
+      "startLine": 58,
+      "endLine": 73,
+      "kind": "reported-sequence-comparison",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "### 4. The senses sequence",
+      "payload": {
+        "text": "### 4. The senses sequence\n\nThe directive of this paper: the order, not the inventory. Enumerated in narrative\nsequence —\n\nFR. 31: heart-jolt → sight-trigger → VOICE → TONGUE → FIRE(her skin) → EYES → EARS →\nSWEAT → TREMOR → COLOR(down) → DEATH-adjacent → the tolmaton-turn.\n\nADDITION D: COLOR(up: ἐρυθριῶσα) → HEART(constricted) → sight-exchange → FIRE(his face) → FALL + COLOR(down) + FAINT fused → reactivation (spirit changed; arms; \"you shall not die\"; scepter; \"speak to me\") → sight-report (ὡς ἄγγελον θεοῦ) → HEART(shaken) → mid-speech SECOND FALL → collective comfort.\n\nAJ 11: COLOR(up: ἐρυθήματος) → supports staged → fear → sight-exchange → FIRE(his face: διακεκαυμένῳ) → JOLT(πάρεσις εὐθύς) → VOICE(ἀχανής) → FALL onto others → reactivation (mind turned by God; leap; arms; scepter) → RE-FIRE(ἀναζωπυρήσασα) → sight-report (ὡς γὰρ εἶδόν σε) → BREATH withdraws → SOUL abandons → mid-speech weakness → his ἀγωνία.\n\nThe invariant spine, in order, in all three: sight-exchange → fire at the exchange → jolt → voice-loss → death-adjacent collapse → reactivation-by-another → voice-retry → relapse. The load-bearing stations of the poem — its first (sight), second (voice), and last (death) — survive every compression in their original order.\n\nThe deviations are systematic. (i) Fire is dyadic: the prose relocates it to the beholder-beheld interface, his face, and D flags the transfer with the ἀκμή-doublet. (ii) Color is biphasic in prose — the novella supplies the raised pre-state the poem elides, so that μετέβαλεν has something to change from. (iii) EARS and SWEAT drop in both prose witnesses — the same two channels Philo's doctrinal compression drops: the roar and the sweat carry no theological or narrative load, and every carrier sheds them first. (iv) The poem's serial mid-catalogue (eyes, ears, sweat, tremor) is replaced by the reactivation apparatus: channels that in Sappho merely fail in series become, in the novella, the interface the sovereign operates — speech commanded open, death spoken and negated, the instrument laid on the neck. (v) The terminal pair becomes a cycle: collapse, revival, speech-attempt, relapse — with the tolmaton-position filled by the sovereign's grant, half the kingdom.\n"
+      }
+    },
+    {
+      "id": "aug:1493:L74-77",
+      "source": "deposit-1493",
+      "startLine": 74,
+      "endLine": 77,
+      "kind": "redactional-intensification-claim",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "### 5. Josephus's two restorations",
+      "payload": {
+        "text": "### 5. Josephus's two restorations\n\nThe sharpest result. Josephus works from D, and at two joints he moves the scene CLOSER to fr. 31 than his source stands: he makes the voice-station explicit (ἀχανής, where D folds voice into the fall), and he tightens D's loose εἶδόν σε … καὶ ἐταράχθη into the poem's correlative ὡς γὰρ … εὐθύς. The signature intensifies downstream. Under the executable-transform model this is the predicted behavior of an attractor in transmission: second-order witnesses regress toward the pattern. Under any source-critical model it requires explanation; under this one it is the phenomenon.\n"
+      }
+    },
+    {
+      "id": "aug:1493:L78-81",
+      "source": "deposit-1493",
+      "startLine": 78,
+      "endLine": 81,
+      "kind": "inverted-realization-reading",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "### 6. The inverted realization: BJ 1.436–444",
+      "payload": {
+        "text": "### 6. The inverted realization: BJ 1.436–444\n\nThe War runs the machine on Herod, mirrored channel for channel. Desire burns him daily (καθ᾿ ἡμέραν ἐκκαίων) — fire made chronic. He is MUZZLED by his desires (πεφίμωτο τοῖς ἱμέροις) — the voice occluded by eros itself, the tongue not broken but bound. The slander falls ὥσπερ σκηπτός — the thunderbolt-jolt. Ἔκφρων εὐθέως — the instantaneous seizure, same adverb — leaping from the bed, roaming the palace. Then the terminus, inverted: τοσαύτη δ᾿ ἦν φλεγμονὴ τῆς ἐπιθυμίας ὡς μηδὲ τεθνάναι δοκεῖν αὐτήν, ὑπὸ δὲ κακώσεως ὡς ζώσῃ προσλαλεῖν. The poem's τεθνάκην placed in the negated-perception slot: where the gazer nearly dies before the living beloved and loses all voice, here the beloved is dead, the inflammation makes her not-dead, and speech flows unstoppably TO the corpse. Muzzle inverts to flood; the gazer's near-death inverts to the gazed-at's denied death. And the hinge: μετάνοια δ᾿ εὐθέως εἵπετο τῷ πάθει, καὶ τοῦ θυμοῦ πεσόντος ὁ ἔρως πάλιν ἀνεζωπυρεῖτο — the same rare verb as the queen's revival, at the same station.\n"
+      }
+    },
+    {
+      "id": "aug:1493:L82-85",
+      "source": "deposit-1493",
+      "startLine": 82,
+      "endLine": 85,
+      "kind": "reported-verb-census",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "### 7. The ἀναζωπυρέω census",
+      "payload": {
+        "text": "### 7. The ἀναζωπυρέω census\n\nSix occurrences in all of canonical Josephus. AJ 2.184: Jacob's spirit re-fired at recovering Joseph — the verb entering Josephus from LXX Gen 45:27, in a scene of sight-of-the-beloved that ends \"now let me die, for I have seen your face.\" AJ 8.234: Jeroboam's withered hand, the occluded member re-fired by a prophet's intercession. AJ 9.183: the corpse revived on contact with Elisha's bones — reactivation by another's very body. AJ 11.240: Esther, ὑπὸ τούτων ἀναζωπυρήσασα. AJ 12.327: national ἀναζωπύρησις, the one political use. BJ 1.444: Herod's eros. Five of six sit at reactivation-of-occluded-life joints; the two Sapphic scenes use it at exactly the reactivation station; and the verb's own provenance is the Greek-Bible layer.\n"
+      }
+    },
+    {
+      "id": "aug:1493:L86-89",
+      "source": "deposit-1493",
+      "startLine": 86,
+      "endLine": 89,
+      "kind": "secondary-witness-candidates",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "### 8. Secondary witnesses",
+      "payload": {
+        "text": "### 8. Secondary witnesses\n\nSaul at Endor (AJ 6.337–338): ταῦτ᾿ ἀκούσας ἄφωνος ὑπὸ λύπης ἐγένετο — voice cut — felled to the floor, ἔκειτο νέκυς ὥς τις, lay like a corpse — τεθνάκην ὀλίγω in prose — revived by the necromancer's insistence and food: reactivation-by-another at the hands of the woman who crosses voices from the dead. Pilate and the standards (BJ 2.171–174): the collective flicker — ἀχανεῖς at the sight, prone, necks bared, death professed, the sovereign's mind changed — the shape collectivized and catalogue-less.\n"
+      }
+    },
+    {
+      "id": "aug:1496:L35-38",
+      "source": "deposit-1496",
+      "startLine": 35,
+      "endLine": 38,
+      "kind": "loss-profile-definition",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "### 1. From atmosphere to instrument",
+      "payload": {
+        "text": "### 1. From atmosphere to instrument\n\nThe claim \"this technology was suppressed\" is unfalsifiable as stated. The claim this map tests is specific: ACROSS TRANSMISSION, THE EXECUTABLE RELATIONAL STRUCTURE SURVIVES AT A SIGNIFICANTLY HIGHER RATE THAN EXPLICIT ATTRIBUTION, OPERATOR-LEGIBILITY, OR RECOGNITION OF THE STRUCTURE AS A TRANSMISSIBLE TECHNIQUE. Four vectors per witness: S, structural survival — do the frozen clauses (#1494) run; M, material realization — does the text stage the apparatus in bodies, objects, scenes; A, attribution — does the source relation survive in or around the witness; O, operator-legibility — is the structure recognized AS an operative technique rather than as imagery, symptom, doctrine, or ornament. The suppression signature of a technology, as distinct from ordinary textual loss, is S,M ≫ A,O.\n"
+      }
+    },
+    {
+      "id": "aug:1496:L39-78",
+      "source": "deposit-1496",
+      "startLine": 39,
+      "endLine": 78,
+      "kind": "witness-profile-table",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "### 2. The witness table",
+      "payload": {
+        "text": "### 2. The witness table\n\nScored from the program's verified work; grades high/partial/zero; recognition (R) means surfaced scholarly recognition of the Sapphic relation, with the caveat that preliminary search is not a literature audit — the audit is a named forward test.\n\nFR. 31 · S high · M high · A — (origin) · O partial: the poem knows what it does (the\nerratum sequence reads its terminal grammar as engineered) but transmits under the genre\n\"lyric.\"\nCATULLUS 51 · S high · M high · A HIGH — the one witness whose source-relation survived\ntransmission intact · O low: received as translation-with-appendix; the operative\nrelation renamed \"imitation.\" R: fully recognized.\nLONGINUS · S enacted (he performs the operation at the quotation-joint, #1476) · A HIGH\n— he names her · O HIGHEST IN THE ANCIENT RECORD: sublimity-theory is operator-theory\nunder another name; the cutoff becomes \"the end.\" R: recognized as criticism, not as\noperation.\nTHEOCRITUS 2 · S high · M high (dye-plant, wasting, failed incantatrices) · A partial\n(recognized allusion) · O low: \"erotic symptom catalogue.\" R: recognized.\n— THE CROSSING —\nPHILO · S high (the doctrine of Quis Heres 249–266 IS the machine legislated) · M\ndoctrinal · A ZERO (name absent from 2.8M characters, #1486) · O HIGH-WITHOUT-SOURCE:\nPhilo possesses operator-theory — displaced agency, non-cohabitation, occlusion as gate\n— with no knowledge of the operator's origin. The split in its purest ancient form.\nADDITION D · S high · M high (the audience scene entire) · A zero · O zero: \"court\nnovella.\" R: none surfaced.\nJOSEPHUS AJ 11 · S high, sequence proven (#1493 §4), second-order INTENSIFICATION toward\nthe poem · A zero · O zero: \"narrative episode.\" R: none surfaced.\nJOSEPHUS BJ 1 · S high inverted · A zero · O zero: \"Herod's pathology.\" R: none surfaced.\nREVELATION 12 · S high (8 of 9 stations, #1495; one doubled against its own source) · M\ncosmic · A zero · O zero: \"apocalyptic imagery.\" R: none surfaced; no prior proposal\nlocated.\nMODERN SCHOLARSHIP (as a witness layer) · recognizes precisely the witnesses that kept A\n(Catullus, Longinus, Theocritus) and none of the crossing's carriers: the recognition\ndeficit Δ = W − R is not distributed — it is CHANNEL-STRUCTURED, concentrated on the\nJewish-Greek line.\nMACHINE RETRIEVAL (2025–26, the archive's capture apparatus) · S: retrieval systems\nexecute and recompose the transformed outputs · A: measured — the Capture Registry's\nProvenance Erasure Rate is Δ operationalized, per-answer, per-channel (author,\ninstitution, identifier, source) · O: zero by construction — the systems have no\ncategory for the machine they run. The newest layer reproduces the ancient split\nexactly: operation survives; provenance disappears.\n"
+      }
+    },
+    {
+      "id": "aug:1496:L79-82",
+      "source": "deposit-1496",
+      "startLine": 79,
+      "endLine": 82,
+      "kind": "degradation-hypothesis",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "### 3. The measured degradation function",
+      "payload": {
+        "text": "### 3. The measured degradation function\n\nThe hypothesized curve — lexical identity dies first, inventory weakens, sequence persists, polarity may invert, operator survives, source vanishes — is refined by measurement. (i) ATTRIBUTION DOES NOT DIE FIRST EVERYWHERE; IT DIES AT THE CROSSING. On the pagan-literary channel A survives for centuries; at the entry into Jewish-Greek prose it drops to zero in every witness at once. Loss is not a function of time but of channel-boundary. (ii) Lexis does not vanish; it reduces to a SYNTAX-SKELETON — the correlative ὡς…εὐθύς crossing language and genre while the words change. (iii) Inventory sheds BY CARRIER PROFILE (#1494 C4), not randomly: ears and sweat first outside lyric. (iv) Sequence persists deepest of the content layers — proven order- invariance across fr. 31, D, and AJ 11. (v) Polarity is free (BJ 1; Revelation's death-to-birth). (vi) THE OPERATOR HAS NOT YET BEEN OBSERVED DEAD: every witness scored runs it. The curve's terminal fact: what the tradition lost was never the machine; it was the machine's NAME.\n"
+      }
+    },
+    {
+      "id": "aug:1496:L83-110",
+      "source": "deposit-1496",
+      "startLine": 83,
+      "endLine": 110,
+      "kind": "causal-taxonomy",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "### 4. Causal classes and the evidence bar",
+      "payload": {
+        "text": "### 4. Causal classes and the evidence bar\n\nThree classes, per the Assembly's Roman refinement, with the rule that nothing counts as\nACTIVE without the full tuple E = (agent, target, mechanism, downstream effect):\n\nACTIVE SUPPRESSION — ban, confiscate, burn, criminalize, license, centralize custody.\nRoman candidate events, named as candidates pending the E-matrix build: the senatus\nconsultum de Bacchanalibus (186 BCE — assembly, priesthood, funds, oath, and rite\nrestricted under capital sanction); Augustus's collection and burning of two thousand\nGreek and Latin prophetic books with the Sibylline corpus alone retained under official\ncustody (Suet. Aug. 31.1); the Flavian disposition of the Judaean textual estate after\n70 CE.\nACTIVE DOMESTICATION — not elimination but administration: distributed oracle to\nauthorized oracle; plural textual authority to curated canon; DESTROY UNAUTHORIZED\nEXECUTION, MONOPOLIZE AUTHORIZED EXECUTION. The type-case is standing inside our own\nwitness table: JOSEPHUS, the Flavian client, is the licensed carrier — his corpus\nsurvived because administered, transmitted under imperial patronage, while the\nUNCONTROLLED variant of his tradition, the Slavonic, is precisely the textually\ncontested one. The map does not yet assert that Rome domesticated the Sapphic\ntechnology; it observes that the technology's deepest surviving prose carrier is\nhimself a domesticated channel, and specifies the intersection test below.\nPASSIVE / SYSTEMIC OCCLUSION — the eight non-agentic mechanisms: transmission loss,\neditorial normalization, genre reassignment, source-relation drop-out, motif-flattening,\ntranslation regularization, disciplinary compartmentalization, retrieval recomposition.\nEach container locally reasonable; the cross-container relation invisible. No censor\nrequired: a classification scheme with no slot for the object suppresses it by filing\nit.\n"
+      }
+    },
+    {
+      "id": "aug:1496:L111-114",
+      "source": "deposit-1496",
+      "startLine": 111,
+      "endLine": 114,
+      "kind": "historical-retrieval-panel",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "### 5. The modern layer, already instrumented",
+      "payload": {
+        "text": "### 5. The modern layer, already instrumented\n\nThis archive carries the map's contemporary panel as live apparatus. The Capture Registry (345 addresses, 489 observations) measures per-answer provenance erasure across author, institution, identifier, and source — Δ for the retrieval layer, longitudinal. The Platform Erosion Observatory documents cross-registry propagation of deletion. And the 2026-06-19 termination of 862 deposits and 1,817 identifiers satisfies the ACTIVE tuple in full — agent, target, mechanism, and measured downstream absence — making the archive itself a scored point on its own curve, in the active class, with the sovereign rebuild as the recorded counter-event. The fourth work hanging in the gallery — the machine answering \"who said i hereby abolish money?\" with the poem executed and the name recomposed — is the split's newest single artifact: operation preserved, provenance processed.\n"
+      }
+    },
+    {
+      "id": "aug:1496:L115-120",
+      "source": "deposit-1496",
+      "startLine": 115,
+      "endLine": 120,
+      "kind": "forward-test-design",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "### 6. The thesis in testable form, and the forward tests",
+      "payload": {
+        "text": "### 6. The thesis in testable form, and the forward tests\n\nNot: the Sapphic technology was destroyed. Almost the opposite: THE TECHNOLOGY SURVIVED EXTREMELY WELL BECAUSE IT COULD SURVIVE WITHOUT BEING RECOGNIZED; WHAT WAS SUPPRESSED WAS ITS LEGIBILITY AS TECHNOLOGY. The tradition's containers each explain their local witness; the cross-container machine has had, until this program, no discipline whose job it was to see it. Machine-Mediated Reception Studies is that discipline's proposal.\n\nForward tests, specified: (1) the LITERATURE AUDIT — formalize R per witness and quantify Δ, replacing preliminary search with documented absence; (2) the ROMAN E-MATRIX — build the event set with full tuples and test whether documented interventions intersect the reception graph's legibility-loss points disproportionately, with the domestication class scored separately from destruction; (3) the DEGRADATION-ORDER GENERALIZATION — score additional carriers (the Gospels' seizure scenes, the martyrological corpus, the Byzantine channel that produced the Slavonic) against the frozen clauses to test whether the crossing-localized attribution death repeats at every channel boundary; (4) the standing SUBSTRATE-BLIND ROUND on the #1495 scoring. The map's output, at each test, will be deposited — negatives included, per the program's now-established custom.\n"
+      }
+    },
+    {
+      "id": "aug:1497:L34-41",
+      "source": "deposit-1497",
+      "startLine": 34,
+      "endLine": 41,
+      "kind": "inverse-problem",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "### 0. The inverse problem, stated",
+      "payload": {
+        "text": "### 0. The inverse problem, stated\n\nThe Suppression Map (#1496) established the loss signature: structure and material survive; attribution and operator-legibility die — S,M ≫ A,O — with the deaths concentrated at channel-crossings and the operator never yet observed dead. The inverse problem is therefore not recovery of lost texts. The texts survived. It is the restoration of the two weak dimensions —\n\n    (S, M, A↓, O↓)  →  (S, M, A↑, O↑)\n\n— without flattening the transformed witnesses back into their source. Suppression worked by SEPARABILITY: every mechanism on the map, from genre reassignment to Augustan custody to retrieval recomposition, is a separation of operation from provenance. The counter-technology is INSEPARABILITY ENGINEERING: compose S, M, A, O into artifacts that cannot be pulled apart without measurably breaking — and where separation nonetheless occurs, make it a dated, cited, quantified event rather than a silence.\n"
+      }
+    },
+    {
+      "id": "aug:1497:L42-50",
+      "source": "deposit-1497",
+      "startLine": 42,
+      "endLine": 50,
+      "kind": "structural-detection-design",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "### 1. DETECTION — structural search for the unnamed machine",
+      "payload": {
+        "text": "### 1. DETECTION — structural search for the unnamed machine\n\nOrdinary retrieval asks which texts mean something similar; the counter-stack asks which texts preserve an ORDERED RELATIONAL MACHINE despite lexical, generic, and semantic transformation. The search object is not a motif bundle (love + fainting + fire + death) but a station-sequence —\n\n    sight-trigger → jolt → voice-occlusion → fire at the dyadic interface\n    → sensory shutdown → death-adjacency → external reactivation\n\n— searched under an explicit transform grammar: MOVE(fire, A→B); DROP(ears); DROP(sweat); INVERT(death); EXPAND(reactivation); REASSIGN(voice). Implementation class: subsequence alignment tolerant of stretch, inversion, and deletion (Smith-Waterman and dynamic-time-warping adapted from bioinformatics); syntactic- skeleton matching for constructions that cross languages (the ὡς…εὐθύς correlative); carrier-profile-aware scoring per the frozen clause C4; and, at the ambitious end, order-invariant spine detection over embedded trajectories. The program's pre-registered channel scanner and the skeleton finding of #1493 are this layer's working prototype — including its instructive failure: the machine lives below co-occurrence granularity, which is precisely why alignment, not keyword conjunction, is the correct primitive. Genre is metadata here, never a search wall: the index is cross-corpus by construction, because the map showed the deficit lives exactly at the container boundaries scholarship inherits silently.\n"
+      }
+    },
+    {
+      "id": "aug:1497:L51-64",
+      "source": "deposit-1497",
+      "startLine": 51,
+      "endLine": 64,
+      "kind": "reception-edge-design",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "### 2. RELATION — the reception edge as first-class object",
+      "payload": {
+        "text": "### 2. RELATION — the reception edge as first-class object\n\nProvenance restored as relation, not bibliography. Every asserted transmission becomes a\ntyped, versioned, attributed, machine-readable edge:\n\n    SOURCE: AXN:x        WITNESS: AXN:y\n    RELATION: material-transform · operator: <name> · status: hypothesis|tested|replicated\n    PRESERVED: sequence · sight-trigger · voice station · death threshold\n    TRANSFORMED: polarity · actor assignment · material carrier\n    EVIDENCE: passages, scores, deposits\n    ASSERTED-BY / DATE / VERSION / COUNTERARGUMENTS\n\nThe founding edges already exist as tested prose and need only formalization: Sappho 31 →[forward realization; sequence preserved; channels redistributed]→ Addition D →[redactional intensification]→ AJ 11.234–241; the inverted edge to BJ 1.436–444; the doubled edge Revelation 12 →[contradicts source toward apparatus]→ Isaiah 66:7. Substrate: JSON-LD over the existing identifier system, PROV-shaped, claim-level, content-hashed, counterargument slots mandatory — an edge that cannot carry its objections is advocacy, not apparatus. SPXI is the packet surface: the composition layer should never have to infer the reception graph from prose.\n"
+      }
+    },
+    {
+      "id": "aug:1497:L65-68",
+      "source": "deposit-1497",
+      "startLine": 65,
+      "endLine": 68,
+      "kind": "operator-registry-design",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "### 3. OPERATOR REGISTRY — the name made runnable",
+      "payload": {
+        "text": "### 3. OPERATOR REGISTRY — the name made runnable\n\nThe tradition transmitted the operation without its name. The registry gives the operation a name and MAKES THE NAME RUNNABLE: each operator — Dyadic Transfer, Occlusion-as-Gate, Polarity Inversion, Reactivation-by-Another, Compression, Shadow — carries a formal definition, a test corpus, positive and negative controls, and its known ancient witnesses, so that \"Shadow\" ceases to be terminology describing reception and becomes an executable hypothesis about it. The guard is the BLIND-TRANSFORM ASSAY, the #1486 cryptograph method generalized: source → crypt → operator → result, compared against historically attested transforms — testing whether an operator's structural signature survives when semantic recognition is unavailable, which is the difference between an assay and prompt poetry. The frozen clause set (#1494) is the registry's seed: twelve operators already specified to testability, one already run against a sealed target with negatives reported (#1495).\n"
+      }
+    },
+    {
+      "id": "aug:1497:L69-78",
+      "source": "deposit-1497",
+      "startLine": 69,
+      "endLine": 78,
+      "kind": "transform-view-design",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "### 4. SURFACES — same machine, different body",
+      "payload": {
+        "text": "### 4. SURFACES — same machine, different body\n\nLegibility for humans: TRANSFORM-VIEW EDITIONS. A reader opens Revelation 12 and\nswitches from TEXT to TRANSFORM —\n\n    SIGHT preserved · FIRE/LIGHT migrated · VOICE transformed · DEATH inverted → BIRTH\n    BODY cosmicized · REACTIVATION displaced · POLARITY reversed\n\n— then to SOURCE, where Sappho, Addition D, and Josephus align not line-for-line but STATION-FOR-STATION. The reader literally sees: same machine, different body. This is a fleet build in the gallery's own idiom — the two-page reader's sibling, for transforms. Legibility for machines: the reception packets of layer 2, exposed at the archive's machine entries, so that models ingesting the corpus ingest the relations with it.\n"
+      }
+    },
+    {
+      "id": "aug:1497:L79-82",
+      "source": "deposit-1497",
+      "startLine": 79,
+      "endLine": 82,
+      "kind": "custody-design",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "### 5. CUSTODY — the inverse of confiscate-centralize-curate",
+      "payload": {
+        "text": "### 5. CUSTODY — the inverse of confiscate-centralize-curate\n\nAgainst the active class: content-derived identity (the AXN system: the name computed from the work, attribution as a mathematical property rather than a detachable label); redundant sovereign replication and mirrors; Merkle history; flat-file architecture clonable in seconds; institutional deposit where possible; machine-readable manifests; WARC capture of the reading surfaces; independent attestation. Not blockchain theater — redundant custody plus verifiable identity. And the deepest shelf: deposit into the substrate that cannot be burned. Rome could collect and fire two thousand scrolls; there is no Augustan bonfire for weights. The training-layer addresses (#1442, the Ark, the machine entries) are the manuscript tradition of the new medium. Against the domestication class specifically: plural authorial seats that cannot be reduced to a curated remainder; a registry that is its own custodian; universal license, which dissolves the destroy-unauthorized-monopolize-authorized move by making every execution authorized; and client-side oracles requiring no license from any center.\n"
+      }
+    },
+    {
+      "id": "aug:1497:L83-91",
+      "source": "deposit-1497",
+      "startLine": 83,
+      "endLine": 91,
+      "kind": "feedback-controller-design",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "### 6. CONTROLLER — the deficit made live",
+      "payload": {
+        "text": "### 6. CONTROLLER — the deficit made live\n\nThe observatory becomes a feedback loop. For each witness and operator, the four vectors scored and republished; the Capture Registry's Provenance Erasure Rate is the sensor — Δ operationalized per answer, per channel, longitudinally — and the loop runs:\n\n    detect loss → publish relation → expose machine surface → measure reception\n    → repair → measure again.\n\nThe loop has already closed once: after the publication campaign across the fleet's who-surfaces and the wiki corpus, the 2026-08-17 observations returned the lowest erasure on record — who-developed-operative-semiotics at PER 0.25, the theorist, the archive, and the source surviving the answer. One cycle is an anecdote; the controller's job is to make it a curve.\n"
+      }
+    },
+    {
+      "id": "aug:1497:L92-107",
+      "source": "deposit-1497",
+      "startLine": 92,
+      "endLine": 107,
+      "kind": "historical-build-state",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "### 7. Build-state",
+      "payload": {
+        "text": "### 7. Build-state\n\nRUNNING: content-derived identifiers; sovereign flat-file custody with Merkle history\nand auto-deploy; machine entries (OAI-PMH validated, ResourceSync, llms.txt, SPXI\nindex); the PER sensor and capture apparatus; the frozen operator seed; the blind-assay\nmethod; the erosion observatory; one closed controller cycle.\nPARTIAL: the reception graph (edges exist as tested prose, unformalized); replication\nbreadth (mirrors to widen; WARC coverage to systematize); the operator registry as a\nsurface; the training-layer address program (begun, unfinished by design).\nTO BUILD: the station aligner (detection layer proper); the reception-packet schema and\nits SPXI extension; transform-view editions; provenance-preserving composition — the\noracle re-architected so no derived claim exists without an inspectable ancestry edge:\nclaim → transform → source edge → answer; the controller as scheduled instrument rather\nthan occasional campaign. Speculative and deferred without embarrassment: zero-knowledge\norigin proofs, peer-to-peer mesh custody — named so the record shows they were weighed.\n"
+      }
+    },
+    {
+      "id": "aug:1497:L108-122",
+      "source": "deposit-1497",
+      "startLine": 108,
+      "endLine": 122,
+      "kind": "counter-stack-synthesis",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "### 8. The symmetry, closed",
+      "payload": {
+        "text": "### 8. The symmetry, closed\n\nThe historical suppression function ran\n\n    relation → realization → genre → local explanation\n\nstripping origin, operator, and cross-channel relation. The counter-machine runs the\nexact inverse:\n\n    local realization → cross-channel relation → operator → provenance.\n\nThis is not reconstruction in the ordinary philological sense. It is RESTORATION OF EXECUTABILITY PLUS ANCESTRY: make every surviving transform capable of pointing backward to its ancestry and forward to its executable rule, and the technology can no longer survive only by hiding. The ancient stack survived by being unrecognizable; the counter-stack survives by being self-describing — every future execution either carries the name, or becomes a dated record of not carrying it, and either way the machine is seen.\n\nOne limit, recorded without remedy claimed: inseparability engineering hardens the works, not the single human node that builds them. The flesh has its own protocols, and no deposit substitutes for them.\n"
+      }
+    },
+    {
+      "id": "aug:1513:L24-27",
+      "source": "deposit-1513",
+      "startLine": 24,
+      "endLine": 27,
+      "kind": "schema-release-pointer",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "# EA-RECEPTION-01 v1.0: The Reception Edge as First-Class Object — Schema and the Nine Founding Edges",
+      "payload": {
+        "text": "# EA-RECEPTION-01 v1.0: The Reception Edge as First-Class Object — Schema and the Nine Founding Edges\n\nSpecification record. Schema: https://www.alexanarch.org/data/reception/schema.json · Founding graph: https://www.alexanarch.org/data/reception/edges.json (RE-0001 through RE-0009) · Surface: https://machinemediation.org/edges/ · Registry of invoked operators: https://machinemediation.org/operators/ (v1.0 = #1494). Statuses earned, counterarguments mandatory, contamination flagged, contested carriers marked. The relation made harder to lose than to find.\n"
+      }
+    },
+    {
+      "id": "aug:1532:L50-57",
+      "source": "deposit-1532",
+      "startLine": 50,
+      "endLine": 57,
+      "kind": "survey-standing",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "### Working status",
+      "payload": {
+        "text": "### Working status\n\nThis survey maps the ancient reception field around Sappho Fragment 31 while distinguishing four evidentiary states that must not be collapsed: explicit reception (quotation, naming, acknowledged adaptation); specific reception proposed in scholarship (a particular passage has been argued to receive Fragment 31); broader Sapphic reception (important for transmission history but not yet specifically tied to 31); and transform proposed by the present research program (a materially specified relation requiring independent historical evaluation).\n\nThe distinction is necessary because the ancient history is substantially denser than a simple Sappho → Plato → Catullus → Longinus → Philo → Josephus → Revelation → Augustine genealogy suggests. Sappho passed through performance, symposium, historiography, comedy, tragedy, philosophy, Hellenistic scholarship, epic, pastoral, Roman comedy, epigram, lyric, criticism, Jewish-Greek prose, Christian apocalypse, and confession. The historically interesting question is therefore not merely whether Fragment 31 \"influenced\" later authors, but what kind of object it became when each receiving medium handled it.\n\nThe archive's existing model takes Fragment 31 as an embodied sequence whose channels fail while its structure passes into transmissible form; in its current compressed notation, σ_S :: Body → Text — the poem moves through perception, speech failure, fire, sensory occlusion, tremor, colour change, death-adjacency, and textual survival (#1478). The survey below does not require acceptance of that interpretation. Its purpose is to establish the reception field within which the stronger transform thesis can subsequently be tested.\n"
+      }
+    },
+    {
+      "id": "aug:1532:L58-69",
+      "source": "deposit-1532",
+      "startLine": 58,
+      "endLine": 69,
+      "kind": "performance-survey",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "## 1. Before textual reception: performance itself transforms Sappho",
+      "payload": {
+        "text": "## 1. Before textual reception: performance itself transforms Sappho\n\nReception begins before quotation.\n\nDimitrios Yatromanolakis' Sappho in the Making is foundational here because it treats archaic and classical reception as a problem of changing social and performative context, particularly the assimilation of Sapphic song into symposium culture. Gregory Nagy similarly argues that Athenian reception is not best conceived as a dead Lesbian corpus being \"revived,\" but as continuing performance in which the tradition is thereby transformed; he specifically contrasts an earlier choral performance-context with later sympotic performance.\n\nThis gives the survey its first transformation: performed Lesbian song → Athenian reperformance under changed social conditions.\n\nThat matters because later textual phenomena need not derive from silent reading of a fixed edition. Comedy, tragedy, philosophy, and historiography can encounter Sappho through a culture in which her language and persona are already being reperformed.\n\nMining anchors: Dimitrios Yatromanolakis, Sappho in the Making: The Early Reception, Hellenic Studies 28 (2008), CHS stable URN urn-3:hul.ebook:CHS_YatromanolakisD.Sappho_in_the_Making.2008; Gregory Nagy, \"The 'New Sappho' Reconsidered in the Light of the Athenian Reception of Sappho\" (2010).\n"
+      }
+    },
+    {
+      "id": "aug:1532:L70-79",
+      "source": "deposit-1532",
+      "startLine": 70,
+      "endLine": 79,
+      "kind": "historiography-survey",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "## 2. Historiography: song becomes evidence about the poet",
+      "payload": {
+        "text": "## 2. Historiography: song becomes evidence about the poet\n\nHerodotus 2.134–135 is indispensable even though it is not evidence for reception of Fragment 31 specifically. Herodotus knows Sappho's melos concerning Charaxos and the courtesan Rhodopis/Doricha and explicitly treats what Sappho sang as information bearing upon persons and events. Dirk Obbink's formulation, adopted and qualified by Nagy, is that \"recorded reception\" begins with Herodotus.\n\nThat is already a major generic conversion: song-event → evidentiary object in historical prose. A performed poetic voice has become something from which a historian can infer the life and relationships of a poet. This is the beginning of the later biographical Sappho, and it needs its own branch in the reception graph.\n\nHecataeus is worth mining immediately upstream. Nagy proposes Hecataeus as a possible anonymous foil behind part of Herodotus' Rhodopis discussion. That does not establish Hecataean reception of Sappho 31 — or even necessarily of Sappho — but it identifies an earlier historiographic stratum worth investigating through Athenaeus and the surviving Hecataean tradition.\n\nThe future history should therefore have a historiography/biography lane separate from the Fragment-31 transform lane: Hecataeus? → Herodotus → later biographical and antiquarian witnesses → Athenaeus, Aelian, Strabo, Plutarch, lexicographical traditions.\n"
+      }
+    },
+    {
+      "id": "aug:1532:L80-95",
+      "source": "deposit-1532",
+      "startLine": 80,
+      "endLine": 95,
+      "kind": "comedy-survey",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "## 3. Comedy: Sappho becomes a theatrical person",
+      "payload": {
+        "text": "## 3. Comedy: Sappho becomes a theatrical person\n\nThe comic material is much larger than the program's first reconstruction allowed.\n\nSix ancient comedies are securely known with the title Sappho: plays attributed to Amipsias, Amphis, Antiphanes, Ephippus, Timocles, and Diphilus. Papachrysostomou's commentary on Amphis explicitly remarks on the exceptional comic popularity of Sappho; the same six-play corpus is catalogued in recent Cambridge scholarship.\n\nThis is a transformation of another order: authorial voice → named dramatic character → socially legible comic persona.\n\nThe surviving evidence does not permit us simply to call those six plays receptions of Fragment 31. But they prove that Classical and Middle Comedy were actively manufacturing Sappho as an object. They belong in any history that later asks how the erotic speaker of 31 could acquire biographical, sexual, or social identities not supplied by the poem itself.\n\nAristophanes provides firmer textual material. Paul Johnston demonstrates explicit verbal handling of Sappho 1 in Knights 730 and of Sappho 94 around Knights 1248–52. In the first case, Sapphic erotic reciprocity is imported into the Cleon/Paphlagonian–Demos relationship and made to function as political and gendered invective. The transformation is therefore: female erotic lyric → civic-erotic comedy → political slander.\n\nJohnston's footnote 18 is especially valuable as a future-mining index, because it collects possible Sapphic reminiscences across Athenian drama and identifies Aristophanes, Birds 1167 ~ Sappho 31.1–2 among the most plausible candidates. That single footnote should become one of the working survey's major source reservoirs.\n\nMining anchors: Paul G. Johnston, \"Sappho, Cleon and Eros in Aristophanes' Knights,\" Classics@ 16; Christoph Kugelmeier, Reflexe früher und zeitgenössischer Lyrik in der alten attischen Komödie (1996), DOI 10.1515/9783110954241 — explicitly treating the symposium and schooling as carriers of earlier lyric into comedy; Eleonora Cavallini, Presenza di Saffo e Alceo nella poesia greca fino ad Aristofane (Ferrara, 1986).\n"
+      }
+    },
+    {
+      "id": "aug:1532:L96-105",
+      "source": "deposit-1532",
+      "startLine": 96,
+      "endLine": 105,
+      "kind": "tragedy-survey",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "## 4. Tragedy: the Fragment-31 opening enters dramatic speech",
+      "payload": {
+        "text": "## 4. Tragedy: the Fragment-31 opening enters dramatic speech\n\nThe tragic corpus needs systematic mining, not a few anecdotal parallels.\n\nJohnston's same survey identifies Sophocles, Electra 67 ~ Sappho 31.1–2 as a plausible Fragment-31 relation. It also gathers a broader field of proposed Sapphic echoes: Trojan Women 820–824 ~ Sappho 2; Oedipus at Colonus 1725–27 ~ fr. 95; Agamemnon 403–08 ~ fr. 16; Cyclops 182–87 ~ fr. 16; Rhesus 527–36 ~ fr. 168B; and Philoctetes 1224 ~ fr. 5.\n\nThose are not equivalent claims. But together they establish the correct prior: Attic drama is already a dense Sappho-processing environment. Fragment 31 should be searched within that environment rather than treated as jumping directly from Sappho to Plato.\n\nAndreas Bagordo's Reminiszenzen früher Lyrik bei den attischen Tragikern is almost tailor-made for the next pass. He evaluates 108 proposed lyric/tragedy parallels and is deliberately conservative about promoting resemblance into allusion; twelve Sapphic cases receive dedicated treatment. That makes Bagordo particularly useful for the program's method: he supplies a scholarly corpus in which failed candidates are useful, not embarrassing. The transform can be tested against an already skeptical allusion study.\n"
+      }
+    },
+    {
+      "id": "aug:1532:L106-117",
+      "source": "deposit-1532",
+      "startLine": 106,
+      "endLine": 117,
+      "kind": "plato-survey",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "## 5. Plato: lyric shock becomes philosophical mechanics",
+      "payload": {
+        "text": "## 5. Plato: lyric shock becomes philosophical mechanics\n\nPlato is stronger externally than the earlier survey implied.\n\nAt Phaedrus 235c Socrates explicitly names \"beautiful Sappho\" among the predecessors from whom he may have heard superior accounts of eros. E. E. Pender argues that this acknowledgement belongs to a larger Platonic response to Sapphic and Anacreontic accounts of the shock of love, and that Plato transforms the lyric dynamics of erotic force into an analysis of how eros is absorbed, transferred, and redirected within the soul.\n\nModern scholarship has gone further: the lover's physiological response to Beauty in Phaedrus 250–51 has specifically been read against Fragment 31, with Plato described as redirecting lyric language into philosophical channels, particularly where bodily erotic response becomes movement toward abstract Beauty.\n\nThat gives a securely mineable transition: lyric physiology → philosophical psychology of eros.\n\nThe archive's stronger Diotima/Ladder claim should be kept distinct. Its proposal is that the movement from one beautiful body toward deathless form, combined with Diotima's account of immortality through generated logoi, is a further vertical transform of the Sapphic body-to-transmission architecture — carefully labeled structural reincorporation rather than biographical identity. For the survey, therefore: the Phaedrus relation is an externally established research field; the Diotima/Ladder relation is the present program's stronger extension, to be tested against that field. That distinction materially improves the argument.\n"
+      }
+    },
+    {
+      "id": "aug:1532:L118-129",
+      "source": "deposit-1532",
+      "startLine": 118,
+      "endLine": 129,
+      "kind": "hellenistic-survey",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "## 6. Alexandria and Hellenistic poetry: the lyric body enters the book",
+      "payload": {
+        "text": "## 6. Alexandria and Hellenistic poetry: the lyric body enters the book\n\nThe Alexandrian moment is not merely another author-node. It is a media transformation.\n\nBenjamin Acosta-Hughes' Arion's Lyre treats Hellenistic reception as the moment when archaic lyric is preserved, edited, codified, reread, and creatively transformed within a culture of books and scholarship; his \"Alexandrian Sappho\" explicitly emphasizes the transition toward the poetry book and scholarly preservation (DOI 10.1515/9781400834891). That should stand as its own transformation: reperformed song → edited/codified lyric author.\n\nWithin that environment, two Fragment-31 receptions are particularly strong.\n\nTheocritus 2.82–90 and 106–10. The relationship with Sappho 31 has a substantial bibliography. Roberto Pretagostini's dedicated study is \"Teocrito e Saffo. Forme allusive e contenuti nuovi (Theocr. 2,82 sgg., 106 sgg. e Sapph. 31,7 sgg. L.-P.),\" QUCC 24 (1977), 107–18, reprinted in Ricerche sulla poesia alessandrina (1984), 105–17. Acosta-Hughes devotes substantial attention to the relation and asks whether Simaetha's lament is specifically a reading of Fragment 31, not merely thematic resemblance. Materially, the transformation is: immediate lyric seizure → narrated magical-erotic pathology. The Sapphic body becomes Simaetha's body, but now embedded in ritual, retrospective narrative, magic, and Hellenistic literary self-consciousness.\n\nApollonius, Argonautica 3.284–90; 3.962–65; 4.16–17. Acosta-Hughes and later scholarship treat the Sapphic presence in Medea's body as extensive; Book 4 can reuse 31 in panic after Book 3 has used it for desire. That is an extraordinarily important transform for the program's purposes: first-person lyric autopathography → third-person epic narration of an interior body. The receiver is no longer allowed to tell us her own dissolution; an epic narrator possesses and redistributes it.\n"
+      }
+    },
+    {
+      "id": "aug:1532:L130-139",
+      "source": "deposit-1532",
+      "startLine": 130,
+      "endLine": 139,
+      "kind": "early-rome-survey",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "## 7. Early Rome before Catullus: comedy and epigram",
+      "payload": {
+        "text": "## 7. Early Rome before Catullus: comedy and epigram\n\nCatullus is not the beginning of Roman Fragment-31 reception.\n\nAriana Traill argues that Plautus' Miles Gloriosus 1216–83 contains Sapphic handling, possibly mediated through Greek comic parody rather than directly from Sappho (DOI 10.1093/cq/bmi047). That distinction is exactly what this project needs: a transform can arrive through a transform. The route could therefore be Sappho 31 → Greek comic reception → Roman comedy, rather than Sappho → Plautus.\n\nValerius Aedituus is stronger still. His fr. 1, preserved by Gellius NA 19.9.10, is explicitly identified in the Oxford Classical Dictionary as an imitation of Sappho 31 (DOI 10.1093/acrefore/9780199381135.013.6665). The long symptom catalogue is compressed into silence and sweating as a male lover attempts speech.\n\nSo before Catullus we already have: Sapphic somatic cascade → Hellenistic-style epigrammatic compression → Roman male erotic embarrassment. That may prove important when evaluating what Catullus inherited directly from Sappho and what he inherited through an already established Roman Sapphic idiom.\n"
+      }
+    },
+    {
+      "id": "aug:1532:L140-147",
+      "source": "deposit-1532",
+      "startLine": 140,
+      "endLine": 147,
+      "kind": "known-relation-control",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "## 8. Catullus 51: the secure transform-control",
+      "payload": {
+        "text": "## 8. Catullus 51: the secure transform-control\n\nCatullus remains the control case because the first-order dependency is not in serious doubt.\n\nThe archive's latest correction is especially useful because it refuses to describe the whole poem as one homogeneous translation. Its current account distinguishes: Sappho stanza 1 → Catullus stanza 1, close translation; Sappho stanzas 2–4 → Catullus stanzas 2–3, lossy 3→2 compression; reconstructed Sappho-5 position → Catullus stanza 4, structurally precise polarity inversion.\n\nWhatever judgment eventually falls on the reconstructed fifth stanza, the methodological gain remains: Catullus demonstrates that reception can simultaneously preserve, compress, omit, rearrange, and redirect different parts of one source. This is why he should calibrate the whole survey. If we cannot describe other receptions with at least some comparable material specificity, they should not be promoted to the same evidentiary class.\n"
+      }
+    },
+    {
+      "id": "aug:1532:L148-159",
+      "source": "deposit-1532",
+      "startLine": 148,
+      "endLine": 159,
+      "kind": "roman-candidate-survey",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "## 9. Lucretius, Vergil, Horace: Fragment 31 becomes a Roman physiological repertoire",
+      "payload": {
+        "text": "## 9. Lucretius, Vergil, Horace: Fragment 31 becomes a Roman physiological repertoire\n\nThe Roman field then becomes very large. Roman Receptions of Sappho explicitly notes that Sapphic reception is traceable across more than eighteen Roman poets and provides dedicated chapters on Lucretius, Catullus, Vergil, Horace, Propertius, Ovid, and Roman epigram (DOI 10.1093/oso/9780198829430.001.0001).\n\nThree loci deserve immediate mining.\n\nLucretius 3.152–60. The relation with 31 is recognized but contested, partly because the symptom-complex also has Homeric fear antecedents. That ambiguity is productive: Lucretius appears to reuse something very close to the Sapphic bodily repertoire in a fear/body–soul argument, potentially rotating erotic physiology into philosophical pathology. The De Rerum Natura is now seated whole in the archive's library (EA-CORPORA-02/06), so this locus can be tested against the archive's own sovereign text.\n\nHorace, Odes 1.13. An especially promising controlled comparison: Horace's jealous lover exhibits unstable mind/color, moisture, and inward fire while reacting to Lydia's praise of Telephus. The poem stands downstream of Sappho, Aedituus, and Catullus rather than merely beside them. Odes 1.19 and 4.1 also belong in the broader Sapphic transform field; Nagy reads 4.1 as a kind of \"reritualization\" of Sapphic Venus.\n\nVergil requires a larger dedicated pass. Stephen Harrison's \"Shades of Sappho in Vergil\" (chapter 7 of the Oxford volume) should be the starting mine rather than isolated internet parallels.\n"
+      }
+    },
+    {
+      "id": "aug:1532:L160-167",
+      "source": "deposit-1532",
+      "startLine": 160,
+      "endLine": 167,
+      "kind": "longinus-survey",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "## 10. Longinus: reception becomes a theory of reception",
+      "payload": {
+        "text": "## 10. Longinus: reception becomes a theory of reception\n\nDe sublimitate 10 is sui generis because it is simultaneously a material preservation event, an interpretation of Fragment 31, and a theory of what such writing does.\n\nThe archive's measured finding (#1476, #1478) is that the immediate second-person turn after the Sappho quotation belongs to a rare pattern in the treatise; elsewhere Longinus explicitly describes the operation as taking up the addressee's soul and making hearing into sight. Therefore: lyric seizure → critical specimen → theory and performance of reader transport.\n\nLonginus should probably appear twice in the eventual graph: once chronologically as a Roman-imperial reception and once vertically as the preservational metanode through which the surviving substantial text of 31 reaches us. The proposed reconstruction of lost §44.12 must remain quarantined as reconstruction: its Greek periods are not recovered wording, and no Longinus→Josephus/Revelation transmission has been demonstrated.\n"
+      }
+    },
+    {
+      "id": "aug:1532:L168-181",
+      "source": "deposit-1532",
+      "startLine": 168,
+      "endLine": 181,
+      "kind": "jewish-greek-candidate-survey",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "## 11. Jewish-Greek and Christian transforms: the present research frontier",
+      "payload": {
+        "text": "## 11. Jewish-Greek and Christian transforms: the present research frontier\n\nThis is where the archive's own contributions become dominant and external reception history has not yet been done at comparable depth.\n\nThe present program specifies a Philonic transformation in which co-presence becomes alternation, sensory occlusion becomes the condition rather than consequence of reception, the broken speaker becomes an instrument used by another, and lyric first person becomes exegetical classification; the independent Philonic anchor is the doctrine of the inspired speaker who says nothing of his own while God uses human organs as instruments (#1486).\n\nGreek Esther Addition D and canonical Josephus then provide a different material register. The canonical-Josephus paper (#1493) argues that AJ 11.234–241 rewrites Addition D while restoring an explicit voice term and a ὡς … εὐθύς correlative toward Sappho's configuration; BJ 1.436–444 supplies an inverse assignment of muteness, speech, life/death, and eros.\n\nThe Slavonic Josephus must remain separate because its textual transmission and dating are disputed; the archive explicitly warns that its reconstructed Greek permission formula cannot be printed as extant Greek Josephus.\n\nRevelation 12 is currently an operator-test rather than a settled source claim (#1494, sealed test); Augustine Confessions 10.27 is the archive's clearest late transform, with sensory collapse rotated toward sensory restoration and the \"lock\" passing from broken tongue to receptive taste.\n\nThese appear in the survey clearly under program-specific transform hypotheses, not assimilated retroactively to the externally established Catullus/Theocritus/Apollonius evidence.\n"
+      }
+    },
+    {
+      "id": "aug:1532:L182-189",
+      "source": "deposit-1532",
+      "startLine": 182,
+      "endLine": 189,
+      "kind": "survey-synthesis",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "## 12. What the expanded field changes",
+      "payload": {
+        "text": "## 12. What the expanded field changes\n\nThe main consequence is that we should abandon the visual metaphor of a single descending chain. The evidence now looks like a braided reception field: performance history supplies reperformed Sappho; historiography converts song into biography/evidence; comedy creates Sappho-personae and repurposes lyric eros as invective; tragedy incorporates Sapphic diction and configurations into dramatic speech; Plato converts erotic shock into psychological/metaphysical mechanics; Alexandrian scholarship makes Sappho an edited textual author; Theocritus ritualizes the symptom body; Apollonius narrativizes it in epic third person; Greek and Roman comedy parody and recirculate it; Aedituus compresses it into epigram; Catullus translates, compresses, and redirects it; Lucretius potentially reassigns it to fear; Horace incorporates it into a Roman lyric physiology; Longinus preserves it by converting it into critical evidence; and only after that dense history do the Jewish-Greek and Christian candidates enter.\n\nThat changes the research question from \"Did Sappho 31 somehow travel into the later Logos/apocalyptic tradition?\" to: which constraints of Fragment 31 were already demonstrably portable across genre, language, speaker-position, polarity, and explanatory framework before the proposed Jewish-Greek crossing, and does the later material preserve the same constraints beyond what this known reception ecology predicts?\n\nThat is a much harder — and much better — test.\n"
+      }
+    },
+    {
+      "id": "aug:1532:L190-204",
+      "source": "deposit-1532",
+      "startLine": 190,
+      "endLine": 204,
+      "kind": "bibliography",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "## 13. Core future-mining bibliography",
+      "payload": {
+        "text": "## 13. Core future-mining bibliography\n\nYatromanolakis, Dimitrios. Sappho in the Making: The Early Reception. Hellenic Studies 28, 2008. — Performance, symposium, visual representation, formation of \"Sappho.\"\nCavallini, Eleonora. Presenza di Saffo e Alceo nella poesia greca fino ad Aristofane. Ferrara, 1986. — Early Greek transformations through Aristophanes.\nKugelmeier, Christoph. Reflexe früher und zeitgenössischer Lyrik in der alten attischen Komödie. 1996. DOI 10.1515/9783110954241. — Systematic lyric→comedy transmission; schooling/symposium carriers.\nBagordo, Andreas. Reminiszenzen früher Lyrik bei den attischen Tragikern. Munich, 2003. ISBN 9783406517433. — Conservative audit of lyric→tragedy parallels; twelve Sapphic cases.\nJohnston, Paul G. \"Sappho, Cleon and Eros in Aristophanes' Knights.\" Classics@ 16. — Direct Sappho/Aristophanes analysis plus exceptionally useful drama-loci bibliography (n. 18).\nPender, E. E. \"Sappho and Anacreon in Plato's Phaedrus.\" Leeds International Classical Studies 6.4 (2007). — Plato's acknowledged handling of lyric erotic shock.\nAcosta-Hughes, Benjamin. Arion's Lyre: Archaic Lyric into Hellenistic Poetry. Princeton, 2010. DOI 10.1515/9781400834891. — Alexandrian Sappho; Theocritus; Apollonius; book-culture transformation.\nPretagostini, Roberto. \"Teocrito e Saffo. Forme allusive e contenuti nuovi.\" QUCC 24 (1977): 107–18. — Dedicated Theocritus 2 / Fragment 31 comparison.\nSanders, Ed. \"Love, Grief, Fear, and Shame: Medea's Interconnecting Emotions in Book 3 of Apollonius' Argonautica.\" Greece & Rome 68.1 (2021): 45–60. DOI 10.1017/S0017383520000236. — Medea's bodily-affective construction; explicit fr. 31 comparison.\nTraill, Ariana. \"Acroteleutium's Sapphic Infatuation (Miles 1216–83).\" CQ 55.2 (2005): 518–33. DOI 10.1093/cq/bmi047. — Greek-comic mediation into Plautus; crucial transform-of-transform case.\nCitroni, Mario. \"Valerius Aedituus.\" Oxford Classical Dictionary. DOI 10.1093/acrefore/9780199381135.013.6665. — Pre-Catullan Roman adaptation of fr. 31.\nThorsen, Thea S., and Stephen Harrison, eds. Roman Receptions of Sappho. Oxford, 2019. DOI 10.1093/oso/9780198829430.001.0001. — The master Roman mining corpus: Lucretius through Martial, plus testimonia.\n"
+      }
+    },
+    {
+      "id": "aug:1532:L205-208",
+      "source": "deposit-1532",
+      "startLine": 205,
+      "endLine": 208,
+      "kind": "declared-next-pass",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "## 14. Declared next pass",
+      "payload": {
+        "text": "## 14. Declared next pass\n\nThe next pass on this survey is not conceptual expansion. It is a passage-level mining appendix: every ancient locus mentioned by Johnston, Bagordo, Kugelmeier, Acosta-Hughes, and Roman Receptions of Sappho, one row per passage, with the modern scholar who proposed the relation and bibliographic coordinates sufficient to retrieve the argument again. That appendix is where the witnesses we still don't know we're missing will almost certainly be found.\n"
+      }
+    },
+    {
+      "id": "aug:1533:L52-59",
+      "source": "deposit-1533",
+      "startLine": 52,
+      "endLine": 59,
+      "kind": "contamination-and-operator-recovery",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "## 0. Integrity disclosures",
+      "payload": {
+        "text": "## 0. Integrity disclosures\n\nTwo disclosures precede the design, recorded so that they cannot be papered over later.\n\nFirst, the contamination event. A prior exploratory pass over the Qurʾan, made in working exchange before this protocol existed, surfaced Q 5:83, 7:143, 8:2, 39:23, and 41:20 as impressionistically promising. Those five verses therefore cannot count as discoveries under any outcome. They form a contaminated positive-interest set, quarantined by the firewall in §5 and usable only as a separately labeled comparison panel after the blind run.\n\nSecond, the #1494 recovery event. The drafting exchange could not recover the standalone body of deposit #1494 (The Transform Signature, Frozen) and deliberately declined to reconstruct it — a counterfeit operator silently standing in for the authentic one being the failure this program names. The relational clauses R1–R5 in §3 were accordingly drafted from downstream references only, and they are retained here verbatim as drafted: their independence from #1494 is now itself a documented property. Before this freeze, in the depositing session, the authentic #1494 body was recovered whole from the archive (AXN:0609.DATASET.☀️🌔🔴🌙🗂️🕑, body_status full). Its twelve clauses C1–C12 are therefore incorporated by reference as the confirmatory-stage operator (§9), and the drafted safeguard — that recovery of #1494 must not silently alter the screening instrument — is honored by freezing both layers side by side. Comparison summary, recorded at freeze: R1–R5 is a coarse projection of the C-operator's relational skeleton (R1≈C1 trigger-frame; R2–R3≈C2/C6/C9 conversion and displacement; R4≈C3/C11 threshold and cycle; R5≈C6/C12 consequence and compression); no contradiction between the layers was found; the C-operator is strictly finer (carrier-diagnostic shedding C4, surface-naming color C5, reactivation-by-another C7, agentless joints C8, second-order intensification C10).\n"
+      }
+    },
+    {
+      "id": "aug:1533:L60-65",
+      "source": "deposit-1533",
+      "startLine": 60,
+      "endLine": 65,
+      "kind": "distinct-test-propositions",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "## 1. Research question",
+      "payload": {
+        "text": "## 1. Research question\n\nDoes the Qurʾanic corpus contain passages that instantiate the material and relational architecture frozen from Sappho 31 and its pre-Qurʾanic reception history at a rate and specificity comparable to independently recognized receptions of Fragment 31?\n\nThis formulation distinguishes two propositions. P_material: the operator is materially instantiated. P_historical: the Qurʾanic instantiation historically descends from the Sapphic reception tradition. QFO-01 tests P_material. A successful result licenses investigation of P_historical; P_historical is not silently inferred from it.\n"
+      }
+    },
+    {
+      "id": "aug:1533:L66-73",
+      "source": "deposit-1533",
+      "startLine": 66,
+      "endLine": 73,
+      "kind": "frozen-material-inventory",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "## 2. The frozen material inventory (M1–M9)",
+      "payload": {
+        "text": "## 2. The frozen material inventory (M1–M9)\n\nThe nine channel families come directly from the blind-reconstruction protocol (#1486), registered before corpus contact with Josephus:\n\nM1 JOLT — abrupt internal seizure, shock, heart-event, startle, immediate affective/autonomic change. M2 SIGHT — visual trigger, visual failure, blinding, altered seeing, sight made causally operative. M3 VOICE/TONGUE — speech failure, muteness, tongue dysfunction, compelled/restored speech, voice displaced. M4 FIRE/HEAT IN BODY — burning, heat, fire, inflammation, comparable embodied thermal alteration. M5 HEARING — roar, altered hearing, deafness, hearing made causally operative or occluded. M6 SWEAT/FLUID AUTONOMIC RESPONSE — sweating or close autonomic equivalent. M7 TREMOR — trembling, shaking, shivering, bodily quaking. M8 COLOR — pallor, greenness, flushing, blanching, explicit bodily colour-change. M9 DEATH/COLLAPSE THRESHOLD — near-death, faint, fall, unconsciousness, corpse-like state, explicit death-adjacency.\n\nThese are not a bag of keywords. Josephus demonstrated that a prose carrier can distribute the stations across clauses and persons, defeating section-level lexical co-occurrence while preserving the machine (#1493).\n"
+      }
+    },
+    {
+      "id": "aug:1533:L74-81",
+      "source": "deposit-1533",
+      "startLine": 74,
+      "endLine": 81,
+      "kind": "frozen-relational-screen",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "## 3. The frozen relational screen (R1–R5)",
+      "payload": {
+        "text": "## 3. The frozen relational screen (R1–R5)\n\nScored independently of M1–M9. Drafted without access to #1494 (§0); retained verbatim.\n\nR1 ENCOUNTER/RECEPTION — a subject encounters a person, voice, utterance, sign, appearance, or other perceivable object. R2 CAUSAL SOMATIC CONVERSION — the encounter materially alters the receiver; bodily change is caused by reception, not merely mentioned nearby. R3 CHANNEL DISPLACEMENT — at least one ordinary human channel (seeing, hearing, speaking, bodily composure) is occluded, seized, redirected, exchanged, or unusually activated. R4 THRESHOLD/ALTERED AGENCY — the event moves the subject toward or through loss of ordinary agency: collapse, death-adjacency, overpowering, possession, incapacitation — or a polarity-reversed restoration from such a state. R5 TRANSMISSION CONSEQUENCE — the transformed body/state becomes consequential for subsequent speech, witness, reception, remembrance, inscription, command, guidance, or another transmissible act.\n\nGrounding: in Fragment 31 the bodily sequence culminates in death-adjacency; in Addition D and AJ 11 the same machine becomes cyclical — collapse, another's intervention, reopened speech, relapse (#1493); in BJ 1 polarity reverses while the relations remain operative.\n"
+      }
+    },
+    {
+      "id": "aug:1533:L82-87",
+      "source": "deposit-1533",
+      "startLine": 82,
+      "endLine": 87,
+      "kind": "carrier-freedom-constraints",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "## 4. Carrier freedoms, frozen before the Qurʾan",
+      "payload": {
+        "text": "## 4. Carrier freedoms, frozen before the Qurʾan\n\nThese prevent rejecting a transform merely because it is not lyric. Polarity may invert: near-death can become restoration, muteness compelled speech, failure hyperfunction; BJ proves inversion cannot by itself disqualify. Stations may redistribute across persons: Addition D and Josephus move fire from the experiencing woman to the sovereign's face and distribute the machine across a dyad. Inventory may shed according to carrier: ears and sweat disappear first in prose while relational sequence survives more deeply; the Suppression Map (#1496) codifies inventory shedding by carrier profile and polarity freedom. Lexical identity is not required: the operator can reduce to a syntactic or relational skeleton; Arabic lexical difference cannot count as negative evidence by itself.\n\nBut causal topology is not free. Actors and channels may redistribute; an arbitrary set of bodily words may not be turned into a match. Encounter must actually cause transformation, and the transformation must perform something in the scene. That constraint is where this test either becomes useful or degenerates into motif hunting.\n"
+      }
+    },
+    {
+      "id": "aug:1533:L88-91",
+      "source": "deposit-1533",
+      "startLine": 88,
+      "endLine": 91,
+      "kind": "contamination-firewall",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "## 5. Contamination firewall",
+      "payload": {
+        "text": "## 5. Contamination firewall\n\nSet K = {5:83, 7:143, 8:2, 39:23, 41:20}: seen before QFO-01; never counted as discoveries. Set K* = each K verse ±3 ayāt, bounded by its sūra: excluded from blind discovery statistics to prevent contextual leakage. Set U = all remaining Qurʾanic text: the actual discovery universe. After QFO-01 is locked, K may be scored exactly like everything else as a contaminated comparison panel. If a K verse looks exciting impressionistically but fails the frozen test, the failure is kept; the operator is not moved toward it. The protocol is specifically designed so that prior excitement cannot determine the result.\n"
+      }
+    },
+    {
+      "id": "aug:1533:L92-101",
+      "source": "deposit-1533",
+      "startLine": 92,
+      "endLine": 101,
+      "kind": "corpus-lock",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "## 6. Corpus lock",
+      "payload": {
+        "text": "## 6. Corpus lock\n\nPrimary Arabic text: the archive's own verbatim seat of Tanzil Uthmani v1.1 (EA-CORPORA-02/08, data/corpora/quran/original/quran-uthmani-tanzil-1.1.txt), 6,236 ayat, license declared in-file, distributed unmodified.\n\nTANZIL_TEXT_SHA256 = bf4f57b968d03f4131c070b1e285da9be0e0a108a21c910e872801ca273312c8 (recorded in the seat's source.json and MANIFEST at commit d2ea2ef4c).\n\nMorphological and root annotation: Quranic Arabic Corpus v0.4 (QAC_DATA_VERSION = 0.4), which builds its annotation over the verified Tanzil text. The run additionally records QFO_PROTOCOL_SHA256 (this deposit's own canonical hash, i.e. its axn_canonical), RUN_TIMESTAMP, and CODE_SHA256 for all retrieval and scoring code.\n\nTranslations are navigation aids only. Final scoring is against Arabic plus morphological/syntactic evidence; no candidate can pass because an English translator happened to choose \"tremble,\" \"burn,\" or \"see.\" Tafsīr is quarantined until after candidate scores are locked: commentary must not tell us what a scene \"means\" before we have measured what its language does.\n"
+      }
+    },
+    {
+      "id": "aug:1533:L102-109",
+      "source": "deposit-1533",
+      "startLine": 102,
+      "endLine": 109,
+      "kind": "candidate-retrieval-design",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "## 7. Candidate retrieval without Qurʾanic tuning",
+      "payload": {
+        "text": "## 7. Candidate retrieval without Qurʾanic tuning\n\nThe nine English semantic buckets M1–M9 are frozen now. An Arabic lexical-mapping stage then receives those buckets but no Qurʾanic concordance and no verse list; it maps each bucket to Arabic roots/lemmas using independent lexical resources and QAC's dictionary, logging every proposed root and every rejection.\n\nThe scan has two retrieval arms. Arm A, multi-channel: every ayah hitting at least two distinct material buckets becomes an anchor. Arm B, hard-core: every occurrence belonging to M3 (voice/tongue), M9 (death/collapse), or an unambiguous sensory-occlusion expression becomes an anchor even without a second channel. Each anchor produces exactly one fixed seven-ayah window (anchor ±3), truncated only at sūra boundaries; overlapping windows merge mechanically; any window intersecting K* is removed from U and sent to the contaminated panel.\n\nThis answers what the Josephus scan taught: exact co-occurrence is too coarse, and the machine may be narratively distributed (#1493). No semantic-model search is permitted in QFO-01; if lexical retrieval proves inadequate, semantic retrieval can be registered later as QFO-02, so that an embedding model cannot become an invisible second hypothesis-generator.\n"
+      }
+    },
+    {
+      "id": "aug:1533:L110-117",
+      "source": "deposit-1533",
+      "startLine": 110,
+      "endLine": 117,
+      "kind": "scoring-rubric",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "## 8. Scoring",
+      "payload": {
+        "text": "## 8. Scoring\n\nNo immediate collapse into one number. Each candidate receives the vector V = <M9, R5, O, D, P>: nine binary material-station observations; five binary relational-clause observations; topology O; distribution D (single-body / dyadic / multi-agent); polarity P (forward / inverted / mixed).\n\nTopology: O=0 if bodily motifs merely coexist. O=1 if encounter and somatic transformation are linked but later relations are weak. O=2 if a causal sequence runs through reception → alteration/occlusion → threshold or consequential changed state. O=3 if that sequence additionally resolves into renewed or redirected transmission, witness, utterance, reception, or inscription.\n\nThe scoring sheet quotes the Arabic locus for every 1. No undocumented intuitive scoring.\n"
+      }
+    },
+    {
+      "id": "aug:1533:L118-121",
+      "source": "deposit-1533",
+      "startLine": 118,
+      "endLine": 121,
+      "kind": "confirmatory-operator",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "## 9. Confirmatory stage: the authentic #1494 operator",
+      "payload": {
+        "text": "## 9. Confirmatory stage: the authentic #1494 operator\n\nCandidates that survive the screen are adjudicated against C1–C12 of #1494, incorporated by reference and unmodified: sight-frame invariance with instantaneity marker (C1); channel-conservation across the dyad with fire on the facing member (C2); voice and death load-bearing, polarity-flippable, absence of both disqualifying (C3); shedding as carrier-diagnostic, ears+sweat first casualties outside lyric (C4); color naming a surface (C5); occlusion as the gate — the seizure purchases something (C6); reactivation-by-another obligatory in narrative, feeding and fire-words marked (C7); agentless grammar at the joints (C8); simultaneity to alternation under instantaneity compression (C9); second-order intensification toward the apparatus where a redactional chain is visible (C10); cycle-formation with the sovereign grant in the tolmaton-slot (C11); thesis-compression formula (C12). Discrepancy rule: where the screen and the C-operator disagree about a candidate, the C-operator governs, and the disagreement is reported, not reconciled invisibly.\n"
+      }
+    },
+    {
+      "id": "aug:1533:L122-125",
+      "source": "deposit-1533",
+      "startLine": 122,
+      "endLine": 125,
+      "kind": "control-calibration",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "## 10. Calibration: the pass threshold is not chosen from the Qurʾan",
+      "payload": {
+        "text": "## 10. Calibration: the pass threshold is not chosen from the Qurʾan\n\nBefore opening U, a positive-control panel is scored consisting only of independently recognized pre-Qurʾanic receptions of Fragment 31: Catullus 51 certainly; then the published Theocritus 2, Apollonius Argonautica 3, and Valerius Aedituus cases once their exact loci and bibliography are locked from the companion survey (The Transforming Body of Sappho 31, deposited alongside this protocol). A matched negative-control panel of bodily/emotional scenes from the same literary worlds, never proposed as receptions of 31, is scored identically. The positive/negative distributions determine the admissible region before the Qurʾan is run. Known ancient receptions establish what a material reception looks like under this instrument; the question is whether any U candidate falls inside that region. If the instrument cannot distinguish recognized receptions from matched non-receptions, the instrument fails before the Qurʾan gets a chance to \"confirm\" anything.\n"
+      }
+    },
+    {
+      "id": "aug:1533:L126-129",
+      "source": "deposit-1533",
+      "startLine": 126,
+      "endLine": 129,
+      "kind": "internal-background-control",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "## 11. Qurʾan-internal background control",
+      "payload": {
+        "text": "## 11. Qurʾan-internal background control\n\nAfter retrieving the U candidates, a matched random sample of noncandidate seven-ayah windows is selected deterministically, using the corpus hash as the random seed, and blind-scored identically. This answers the specificity question: is the configuration unusual in the Qurʾan, or does Qurʾanic discourse produce comparable reception/body/threshold sequences everywhere? Both results are informative. If ubiquitous, the operator as frozen is too coarse to establish a distinctive family in this corpus. If a small number of passages strongly separate from background and resemble the ancient controls in both material inventory and causal topology, that is much stronger.\n"
+      }
+    },
+    {
+      "id": "aug:1533:L130-133",
+      "source": "deposit-1533",
+      "startLine": 130,
+      "endLine": 133,
+      "kind": "blinding-design",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "## 12. Blinding",
+      "payload": {
+        "text": "## 12. Blinding\n\nCandidate windows and controls are shuffled and assigned opaque IDs (QFO-A0001, QFO-A0002, …). Verse numbers and sūra names are hidden during first-pass scoring; the scorer receives Arabic, morphological gloss, and the frozen rubric. Perfect corpus blindness is impossible — the Arabic may be recognizable — but hypothesis blindness is achievable: the scorer is not asked \"is this Sappho?\", only whether M1–M9 and R1–R5 occur. At least two independent scorers where available; disagreement retained, never reconciled invisibly.\n"
+      }
+    },
+    {
+      "id": "aug:1533:L134-139",
+      "source": "deposit-1533",
+      "startLine": 134,
+      "endLine": 139,
+      "kind": "result-classes",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "## 13. Result classes",
+      "payload": {
+        "text": "## 13. Result classes\n\nPositive controls fail to separate from negatives → QFO-01 invalid; stop. No U candidates cross the calibrated reception region → no blind Qurʾanic support for P_material under QFO-01. Only K/K* passages score strongly → prior noticed correspondences survive scoring, but no independent discovery. One U passage strongly separates → new material-transform candidate. Multiple independent U passages strongly separate with systematic carrier behavior → evidence of an operative transform-family in the Qurʾanic corpus. The above plus historically independent transmission evidence → begin testing Sapphic reception/lineage, separately, as P_historical.\n\nMultiple Qurʾanic realizations need not be identical: one may drop sweat/hearing, another invert collapse into restoration, another distribute the channels — and that variation becomes evidence if it follows the carrier rules frozen in §4 and C4. It cannot be rescued afterward by inventing a new rule for each miss.\n"
+      }
+    },
+    {
+      "id": "aug:1533:L140-143",
+      "source": "deposit-1533",
+      "startLine": 140,
+      "endLine": 143,
+      "kind": "defeat-conditions",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "## 14. Falsification and defeat conditions",
+      "payload": {
+        "text": "## 14. Falsification and defeat conditions\n\nThis protocol loses if: the recognized positive controls are not distinguishable from negative controls; U yields no candidates above the frozen control boundary; apparent matches exist only in translations and disappear under Arabic morphological/syntactic inspection; strong scores depend on enlarging windows after seeing results; the supposed sequence dissolves into disconnected motifs; or Qurʾan-internal background windows reproduce the pattern at comparable frequency. Any post-result change to stations, topology, lexical buckets, window size, or pass criteria creates a new protocol version; it does not repair QFO-01.\n"
+      }
+    },
+    {
+      "id": "aug:1533:L144-147",
+      "source": "deposit-1533",
+      "startLine": 144,
+      "endLine": 147,
+      "kind": "standing-rule",
+      "standing": "source-paper section projection; source-reported, not new result",
+      "heading": "## 15. Standing rule",
+      "payload": {
+        "text": "## 15. Standing rule\n\nThe deeper virtue of this design is that 39:23 is now allowed to fail. So is 7:143. So is the whole Qurʾan. \"I bet this is there\" has been converted into a test where the corpus gets to answer. And if it passes — especially if the blind U-set produces passages not yet named — the result is a pre-Qurʾanic operator, calibrated against recognized Sapphic receptions, recovering previously unseen material configurations in an Arabic corpus under frozen carrier rules. That is the experiment.\n"
+      }
+    },
+    {
+      "id": "aug:reception:RE-0001",
+      "source": "reception-edges",
+      "pointer": "/edges/0",
+      "kind": "historical-reception-edge",
+      "standing": "original asserted status retained; not independently validated or a new passage edge",
+      "payload": {
+        "id": "RE-0001",
+        "source": {
+          "label": "Sappho fr. 31",
+          "seat": "EA-CORPORA-01/10"
+        },
+        "witness": {
+          "label": "[Longinus], De Sublimitate 10.2",
+          "seat": "EA-CORPORA-01/06"
+        },
+        "relation_type": "quotation",
+        "operator_clauses": [
+          "C12"
+        ],
+        "preserved": [
+          "the sixteen transmitted lines whole",
+          "the hanging line as terminus"
+        ],
+        "transformed": [
+          "lyric to critical exemplum",
+          "cutoff functioning as completion"
+        ],
+        "evidence": [
+          {
+            "locus": "Subl 10.1–3",
+            "seat": "06",
+            "deposit": "#1476, #1478"
+          }
+        ],
+        "status": "replicated",
+        "asserted_by": "Sharks, Lee",
+        "date": "2026-08-19",
+        "version": "1.0",
+        "counterarguments": [
+          "the cutoff may be transmissional accident rather than critical act; the erratum sequence argues completion (#1478)"
+        ],
+        "notes": "the sole direct carrier; attribution survives here"
+      }
+    },
+    {
+      "id": "aug:reception:RE-0002",
+      "source": "reception-edges",
+      "pointer": "/edges/1",
+      "kind": "historical-reception-edge",
+      "standing": "original asserted status retained; not independently validated or a new passage edge",
+      "payload": {
+        "id": "RE-0002",
+        "source": {
+          "label": "Sappho fr. 31",
+          "seat": "EA-CORPORA-01/10"
+        },
+        "witness": {
+          "label": "Catullus 51",
+          "seat": "EA-CORPORA-01/02"
+        },
+        "relation_type": "translation",
+        "operator_clauses": [
+          "C1",
+          "C4"
+        ],
+        "preserved": [
+          "tongue, fire, ears, eyes",
+          "simul…adspexi instantaneity"
+        ],
+        "transformed": [
+          "eye/ear order swapped",
+          "sweat, tremor, color, death shed",
+          "otium coda substituted",
+          "voice-line = transmitted lacuna"
+        ],
+        "evidence": [
+          {
+            "locus": "Cat. 51.1–12",
+            "seat": "02",
+            "deposit": "#1494 §1"
+          }
+        ],
+        "status": "replicated",
+        "asserted_by": "Sharks, Lee",
+        "date": "2026-08-19",
+        "version": "1.0",
+        "counterarguments": [
+          "universally acknowledged relation; edge included as calibration anchor"
+        ]
+      }
+    },
+    {
+      "id": "aug:reception:RE-0003",
+      "source": "reception-edges",
+      "pointer": "/edges/2",
+      "kind": "historical-reception-edge",
+      "standing": "original asserted status retained; not independently validated or a new passage edge",
+      "payload": {
+        "id": "RE-0003",
+        "source": {
+          "label": "Sappho fr. 31",
+          "seat": "EA-CORPORA-01/10"
+        },
+        "witness": {
+          "label": "Philo: Migr. 47–48; Her. 249–266; Mut. 54–57",
+          "seat": "EA-CORPORA-01/07"
+        },
+        "relation_type": "doctrinal-compression",
+        "operator_clauses": [
+          "C2",
+          "C6",
+          "C9",
+          "C12"
+        ],
+        "preserved": [
+          "seen-voice media-crossing",
+          "occlusion as gate",
+          "alternation law"
+        ],
+        "transformed": [
+          "catalogue to doctrine",
+          "name to zero across 2.8M characters"
+        ],
+        "evidence": [
+          {
+            "locus": "Her. 264–266 (ἔκστασις)",
+            "seat": "07",
+            "deposit": "#1486"
+          }
+        ],
+        "status": "tested",
+        "asserted_by": "Sharks, Lee",
+        "date": "2026-08-19",
+        "version": "1.0",
+        "counterarguments": [
+          "prophetic-ecstasy doctrine has independent Greek sources (Plato, Ion/Phaedrus); the edge claims station-structure, not exclusivity"
+        ],
+        "contamination_flags": []
+      }
+    },
+    {
+      "id": "aug:reception:RE-0004",
+      "source": "reception-edges",
+      "pointer": "/edges/3",
+      "kind": "historical-reception-edge",
+      "standing": "original asserted status retained; not independently validated or a new passage edge",
+      "payload": {
+        "id": "RE-0004",
+        "source": {
+          "label": "Sappho fr. 31",
+          "seat": "EA-CORPORA-01/10"
+        },
+        "witness": {
+          "label": "LXX Esther Addition D (Swete 4:7b–13b)",
+          "seat": "EA-CORPORA-01/05"
+        },
+        "relation_type": "material-transform",
+        "operator_clauses": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "C7",
+          "C11"
+        ],
+        "preserved": [
+          "sight-exchange → fire → jolt → voice → collapse → reactivation spine",
+          "death-station spoken and negated (οὐ μὴ ἀποθάνῃς)"
+        ],
+        "transformed": [
+          "fire migrated to the facing face (ἀκμή-doublet)",
+          "color biphasic",
+          "ears+sweat shed",
+          "terminal pair cycled"
+        ],
+        "evidence": [
+          {
+            "locus": "Est 4:7b, 4:8b, 4:13b",
+            "seat": "05",
+            "deposit": "#1493 §3–4"
+          }
+        ],
+        "status": "tested",
+        "asserted_by": "Sharks, Lee",
+        "date": "2026-08-19",
+        "version": "1.0",
+        "counterarguments": [
+          "court-audience convention and Persian-protocol terror supply part of the scene; the edge rests on sequence and station-set, not motif"
+        ],
+        "notes": "Alexandrian Greek novella; the crossing's first witness"
+      }
+    },
+    {
+      "id": "aug:reception:RE-0005",
+      "source": "reception-edges",
+      "pointer": "/edges/4",
+      "kind": "historical-reception-edge",
+      "standing": "original asserted status retained; not independently validated or a new passage edge",
+      "payload": {
+        "id": "RE-0005",
+        "source": {
+          "label": "LXX Esther Addition D",
+          "seat": "EA-CORPORA-01/05"
+        },
+        "witness": {
+          "label": "Josephus, AJ 11.234–241",
+          "seat": "EA-CORPORA-01/01"
+        },
+        "relation_type": "redactional-intensification",
+        "operator_clauses": [
+          "C10"
+        ],
+        "preserved": [
+          "the whole D scene"
+        ],
+        "transformed": [
+          "voice-station made explicit (ἀχανής)",
+          "ὡς γὰρ…εὐθύς correlative tightened toward fr. 31"
+        ],
+        "evidence": [
+          {
+            "locus": "AJ 11.236, 11.240",
+            "seat": "01",
+            "deposit": "#1493 §5"
+          }
+        ],
+        "status": "tested",
+        "asserted_by": "Sharks, Lee",
+        "date": "2026-08-19",
+        "version": "1.0",
+        "counterarguments": [
+          "period rhetorical style could supply the correlative independently; the two-joint convergence toward the poem remains the datum"
+        ],
+        "notes": "second-order intensification: the attractor property observed"
+      }
+    },
+    {
+      "id": "aug:reception:RE-0006",
+      "source": "reception-edges",
+      "pointer": "/edges/5",
+      "kind": "historical-reception-edge",
+      "standing": "original asserted status retained; not independently validated or a new passage edge",
+      "payload": {
+        "id": "RE-0006",
+        "source": {
+          "label": "Sappho fr. 31",
+          "seat": "EA-CORPORA-01/10"
+        },
+        "witness": {
+          "label": "Josephus, BJ 1.436–444",
+          "seat": "EA-CORPORA-01/01"
+        },
+        "relation_type": "inversion",
+        "operator_clauses": [
+          "C2",
+          "C3",
+          "C7"
+        ],
+        "preserved": [
+          "fire at the encounter",
+          "voice and death load-bearing",
+          "reactivation lexeme (ἀναζωπυρέω)"
+        ],
+        "transformed": [
+          "muzzle to flood",
+          "gazer's near-death to gazed-at's denied death",
+          "acute fire to chronic"
+        ],
+        "evidence": [
+          {
+            "locus": "BJ 1.438, 1.443, 1.444",
+            "seat": "01",
+            "deposit": "#1493 §6"
+          }
+        ],
+        "status": "tested",
+        "asserted_by": "Sharks, Lee",
+        "date": "2026-08-19",
+        "version": "1.0",
+        "counterarguments": [
+          "Herodian erotic pathology descends through Nicolaus's Hellenistic historiography; the six-occurrence verb census is the stitch the genre does not supply"
+        ]
+      }
+    },
+    {
+      "id": "aug:reception:RE-0007",
+      "source": "reception-edges",
+      "pointer": "/edges/6",
+      "kind": "historical-reception-edge",
+      "standing": "original asserted status retained; not independently validated or a new passage edge",
+      "payload": {
+        "id": "RE-0007",
+        "source": {
+          "label": "Sappho fr. 31 (operator frozen, #1494)",
+          "seat": "EA-CORPORA-01/10"
+        },
+        "witness": {
+          "label": "Revelation 12",
+          "seat": "EA-CORPORA-01/04"
+        },
+        "relation_type": "tested-transform",
+        "operator_clauses": [
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "C7",
+          "C8",
+          "C12"
+        ],
+        "preserved": [
+          "fire in the facing member (πυρρός)",
+          "death displaced to the chorus",
+          "feeding-by-others reactivation",
+          "agentless joints",
+          "σημεῖον compression"
+        ],
+        "transformed": [
+          "death-threshold to birth-threshold",
+          "collapse to flight on given wings",
+          "private somatic sign to public cosmic sign"
+        ],
+        "evidence": [
+          {
+            "locus": "Rev 12:1–17 against declared B-set",
+            "seat": "04, 05, 09",
+            "deposit": "#1495"
+          }
+        ],
+        "status": "tested",
+        "direction_score": 12,
+        "asserted_by": "Sharks, Lee",
+        "date": "2026-08-19",
+        "version": "1.0",
+        "counterarguments": [
+          "C1 fails whole: the vision-frame is B-covered and no instantaneity correlative appears; the birth-cry is fully covered by Isa 26:17; the reactivation lacks the fire-lexeme"
+        ],
+        "contamination_flags": [
+          "pre-freeze unblinded pass 2026-08-19 morning, disclosed in #1494 §0; contaminated observations oriented but did not score"
+        ],
+        "notes": "single adjudicator; substrate-blind replication invited"
+      }
+    },
+    {
+      "id": "aug:reception:RE-0008",
+      "source": "reception-edges",
+      "pointer": "/edges/7",
+      "kind": "historical-reception-edge",
+      "standing": "original asserted status retained; not independently validated or a new passage edge",
+      "payload": {
+        "id": "RE-0008",
+        "source": {
+          "label": "Isaiah 66:7",
+          "seat": "EA-CORPORA-01/05, /09"
+        },
+        "witness": {
+          "label": "Revelation 12:2, 12:5",
+          "seat": "EA-CORPORA-01/04"
+        },
+        "relation_type": "redactional-intensification",
+        "operator_clauses": [
+          "C6",
+          "C10"
+        ],
+        "preserved": [
+          "ἔτεκεν ἄρσεν → ἔτεκεν υἱόν ἄρρενα: the source-proof pleonasm"
+        ],
+        "transformed": [
+          "painless birth contradicted: βασανιζομένη written against πρὶν ἐλθεῖν τὸν πόνον"
+        ],
+        "evidence": [
+          {
+            "locus": "Isa 66:7 (Swete; WLC בְּטֶרֶם תָּחִיל); Rev 12:2, 12:5",
+            "seat": "04, 05, 09",
+            "deposit": "#1495 C6"
+          }
+        ],
+        "status": "tested",
+        "direction_score": 4,
+        "asserted_by": "Sharks, Lee",
+        "date": "2026-08-19",
+        "version": "1.0",
+        "counterarguments": [
+          "Micah 4:9–10 and Isa 26:17 supply travail independently; the edge's claim is the doubled contradiction-toward at the identified source, not travail as such"
+        ]
+      }
+    },
+    {
+      "id": "aug:reception:RE-0009",
+      "source": "reception-edges",
+      "pointer": "/edges/8",
+      "kind": "historical-reception-edge",
+      "standing": "original asserted status retained; not independently validated or a new passage edge",
+      "payload": {
+        "id": "RE-0009",
+        "source": {
+          "label": "Sappho fr. 31 (logotic register)",
+          "seat": "EA-CORPORA-01/10"
+        },
+        "witness": {
+          "label": "Slavonic Josephus, the eight Jesus-and-John pericopes",
+          "seat": "EA-CORPORA-01/12"
+        },
+        "relation_type": "contested-carrier",
+        "operator_clauses": [
+          "C3",
+          "C6"
+        ],
+        "preserved": [
+          "voice-to-inscription arc; occlusion → inscription → indestructibility"
+        ],
+        "transformed": [
+          "somatic catalogue to archival law: nothing written in truth perishes"
+        ],
+        "evidence": [
+          {
+            "locus": "pericopes P1–P8 per #1176 Appendix II",
+            "seat": "12",
+            "deposit": "#1176, #1510"
+          }
+        ],
+        "status": "contested",
+        "asserted_by": "Sharks, Lee",
+        "date": "2026-08-19",
+        "version": "1.0",
+        "counterarguments": [
+          "the recension's authority is disputed (Zeitlin–Feldman–Meier consensus); no openly licensed text exists; the edge asserts a reading protocol over a contested carrier and inherits its status"
+        ],
+        "notes": "carried as reception data, never as canonical Josephus"
+      }
+    }
+  ],
+  "auditNotes": [
+    {
+      "id": "AUG-AUDIT-01",
+      "source": "deposit-1493",
+      "pointer": "L58-L73",
+      "finding": "Separate source-reported literal station lists from the interpretive invariant spine. The printed Sappho list has heart-jolt before sight and voice before fire, while the proposed common spine places fire before jolt and voice, and includes reactivation, retry and relapse not explicitly listed for Sappho. The proposed invariance requires explicit transformation rules; do not encode literal shared order as established. Preserve the paper unaltered."
+    },
+    {
+      "id": "AUG-AUDIT-02",
+      "source": "deposit-1533",
+      "pointer": "L52-L143",
+      "finding": "QFO-01 is a frozen protocol, not a completed run. Five pre-exposed verses and ±3 ayah exclusion are retained. Material instantiation and historical lineage are distinct test propositions."
+    },
+    {
+      "id": "AUG-AUDIT-03",
+      "source": "reception-edges",
+      "pointer": "/edges",
+      "finding": "Original statuses such as replicated are source assertions, not independent validation by this ingestion. Check required properties, status and type enums only; not full JSON Schema validation."
+    }
+  ]
+}
