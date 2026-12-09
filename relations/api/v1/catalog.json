@@ -1,5 +1,5 @@
 {
-  "version": "0.12.1",
+  "version": "0.12.2",
   "schema": "RF-RELATIONS-STATIC/1",
   "title": "The New Testament and Its Extended Literature — Total Relations Inventory",
   "status": "Native corpus audits, Scrolls document registry expansion, body/custody notebook projections and versioned architecture forecast; incomplete semantic census.",
@@ -374,8 +374,8 @@
     "totalIndexedWorks": 198,
     "methodsInventoryFiles": 292,
     "methodsInstrumentRegisterRows": 52,
-    "methodsExperiments": 17,
-    "methodsObservations": 1883,
+    "methodsExperiments": 24,
+    "methodsObservations": 3286,
     "sapphoAntecedentRecords": 95,
     "architectureReadingUnits": 115,
     "architectureMemberRows": 22
