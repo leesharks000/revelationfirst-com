@@ -1,0 +1,1018 @@
+{
+  "schema": "RF-ARCHITECTURE-READING/1",
+  "standing": "Single-reader exploratory reading; not independent direction test. Preserve earlier body-map versions.",
+  "sources": {
+    "generation": {
+      "commit": "d4517a5e46f137415f6f3d407ef4640261e0b746",
+      "blob": "57805ea9520f3fca74cca78ede1ec460a8a00ce7",
+      "path": "unfolding/notebook/work/thomas/GENERATION.md"
+    },
+    "body": {
+      "commit": "104fb84e81d8f638cc239cec12f05abcd3a54ff7",
+      "blob": "91c10d8ca9f0f5f0068a0329e15ff6d56f6ea75f",
+      "path": "unfolding/notebook/work/body/BODY-MAP.md"
+    }
+  },
+  "counts": {
+    "units": 115,
+    "classes": {
+      "A Revelation operation, read and checked": 86,
+      "A weak reading or a candidate": 17,
+      "None located": 12
+    },
+    "memberRows": 22
+  },
+  "units": [
+    {
+      "unit": 0,
+      "classification": "A Revelation operation, read and checked",
+      "sourceSection": "incipit; consult source",
+      "reading": null
+    },
+    {
+      "unit": 1,
+      "classification": "A Revelation operation, read and checked",
+      "line": 43,
+      "endLine": 48,
+      "reading": "**1.** Whoever finds the interpretation (ⲉⲣⲙⲏⲛⲉⲓⲁ) of these words will not taste death. **[new]** (labelled [R] in the first pass; #1821's Revelation class does not hold 1)\n- *Innocent:* \"will not taste death\" (Mark 9:1).\n- *Revelation:* 1:3, Μακάριος ὁ ἀναγινώσκων καὶ οἱ ἀκούοντες τοὺς λόγους … καὶ τηροῦντες; 2:11, the conqueror οὐ μὴ ἀδικηθῇ ἐκ τοῦ θανάτου τοῦ δευτέρου; 20:6. **V**\n- *Operation:* KEEP, with a shift. Revelation's blessing on the one who reads, hears and keeps the words of the book becomes a promise to the one who interprets them. The book's opening makarism and the letters' promise against the second death are joined in one sentence.\n- *Left over:* ἑρμηνεία. Revelation's reading is ἀναγινώσκειν. Thomas's is interpretation, the work 17:9 and 13:18 ask for (Ὧδε ὁ νοῦς; ὁ ἔχων νοῦν)."
+    },
+    {
+      "unit": 2,
+      "classification": "A Revelation operation, read and checked",
+      "line": 49,
+      "endLine": 54,
+      "reading": "**2.** Let the one who seeks not stop seeking until finding; when finding, troubled; when troubled, astonished; and will reign over the all (ⲣ̄ⲣ̄ⲟ ⲉϫⲙ̄ ⲡⲧⲏⲣϥ). **[R]**\n- *Innocent:* seek and find (Matt 7:7).\n- *Revelation:* 17:6–7, Καὶ ἐθαύμασα ἰδὼν αὐτὴν θαῦμα μέγα … Διὰ τί ἐθαύμασας; 3:21, the conqueror sits on the throne; 20:4, 6 and 22:5, βασιλεύσουσιν. **V**\n- *Operation:* INWARD. Revelation's seer is astonished at what is shown, then told its mystery. Thomas's seeker is troubled and astonished at what is found, then reigns. The sequence vision → wonder → explanation becomes find → trouble → wonder → rule. Rule is the throne promise of 3:21, moved from the end of the conquest to the end of the seeking.\n- *Left over:* the Greek of P.Oxy. 654 adds rest after reigning (ἀναπαήσεται), Revelation's ἀνάπαυσις (14:13). **M**"
+    },
+    {
+      "unit": 3,
+      "classification": "A Revelation operation, read and checked",
+      "line": 55,
+      "endLine": 60,
+      "reading": "**3.** If your leaders say the kingdom is in the sky, the birds will precede you; in the sea, the fish. The kingdom is inside you and outside you. Know yourselves and you will be known, and know you are sons of the living father; if not, you are in poverty and you are the poverty. **[R]**\n- *Innocent:* Deut 30:12–13 (not in heaven, not beyond the sea); Luke 17:21.\n- *Revelation:* 5:13, every creature ἐν τῷ οὐρανῷ … καὶ ἐπὶ τῆς θαλάσσης; 3:17, Laodicea, πτωχός … καὶ οὐκ οἶδας; 1:6, ἐποίησεν ἡμᾶς βασιλείαν. **V**\n- *Operation:* INVERT (T3, a correction of a Revelation-shaped expectation, R2). The kingdom placed in sky and sea is answered: it is within and without. Laodicea does not know it is poor; Thomas's reader who does not know themselves is the poverty.\n- *Left over:* \"know yourselves\" (Philo's room; #1821 T5)."
+    },
+    {
+      "unit": 4,
+      "classification": "A Revelation operation, read and checked",
+      "line": 61,
+      "endLine": 66,
+      "reading": "**4.** An old man will not hesitate to ask a little child seven days old about the place of life. Many first will be last, and become one alone. **[R]**\n- *Innocent:* first and last (Mark 10:31).\n- *Revelation:* 7:13–14, εἷς ἐκ τῶν πρεσβυτέρων asks the seer Οὗτοι … τίνες εἰσίν, and the seer answers Κύριέ μου, σὺ οἶδας; 12:5, the male child; 22:1–2, the water and the tree of life; 1:17 and 22:13, ὁ πρῶτος καὶ ὁ ἔσχατος. **V**\n- *Operation:* DENARRATE and INVERT. An elder questions the younger in both. In Revelation the seer defers back (\"you know\"). In Thomas the questioning itself is the act: the old one asks the seven-day child. The first and the last, a title of the one speaking in Revelation, become a reversal of rank among the hearers.\n- *Left over:* \"seven days\" carries Revelation's seven onto the child (reading)."
+    },
+    {
+      "unit": 5,
+      "classification": "A Revelation operation, read and checked",
+      "line": 67,
+      "endLine": 72,
+      "reading": "**5.** Know what is before your face, and what is hidden from you will be revealed (ϭⲱⲗⲡ ⲉⲃⲟⲗ) to you; nothing hidden will not be manifest. **[new]**\n- *Innocent:* Mark 4:22 / Luke 8:17.\n- *Revelation:* 1:1, Ἀποκάλυψις. ϭⲱⲗⲡ ⲉⲃⲟⲗ is the Coptic of ἀποκαλύπτειν. 20:12–13, the books opened, the sea giving up its dead. P.Oxy. 654 adds καὶ τεθαμμένον ὃ οὐκ ἐγερθήσεται, the line on the shroud (BODY-MAP §1.2). **V** (Coptic and Revelation); **M** (Greek)\n- *Operation:* MODE. Revelation's book-title event (an unveiling that \"must take place soon\", 1:1) becomes an unveiling now, before the face, conditional on knowing what is there.\n- *Left over:* the condition, \"know what is before your face\"."
+    },
+    {
+      "unit": 6,
+      "classification": "A Revelation operation, read and checked",
+      "line": 73,
+      "endLine": 78,
+      "reading": "**6.** The disciples ask about fasting, prayer, alms and diet. Do not lie, and do not do what you hate; all is revealed before the face of heaven; nothing hidden will not be manifest. **[new]**\n- *Innocent:* Matt 6:1–18; the golden rule (Matt 7:12, negative form Tob 4:15).\n- *Revelation:* 14:5, ἐν τῷ στόματι αὐτῶν οὐχ εὑρέθη ψεῦδος; 21:8, 27 and 22:15, πᾶς φιλῶν καὶ ποιῶν ψεῦδος outside; 20:12, ἐκρίθησαν … κατὰ τὰ ἔργα αὐτῶν, the books opened before the throne. **V**\n- *Operation:* KEEP and INWARD. The cultic questions are set aside. What remains is Revelation's one ethical constant across its close, no lie, and its judgment of works before the throne, moved to \"before heaven\" now.\n- *Left over:* \"do not do what you hate\"."
+    },
+    {
+      "unit": 7,
+      "classification": "A weak reading or a candidate",
+      "line": 79,
+      "endLine": 84,
+      "reading": "**7.** Blessed the lion that the human eats, and the lion becomes human; cursed the human whom the lion eats, and the lion will become human. **[new]**\n- *Innocent:* Plato, *Republic* 588d–589b, the lion within (#1821, T7.6).\n- *Revelation:* 5:5–6, ἰδοὺ ἐνίκησεν ὁ Λέων ὁ ἐκ τῆς φυλῆς Ἰούδα, and the seer turns and sees Ἀρνίον ἑστηκὸς ὡς ἐσφαγμένον; 4:7, the first creature ὅμοιον λέοντι, the third ἔχων τὸ πρόσωπον ὡς ἀνθρώπου; 13:2, the beast's mouth ὡς στόμα λέοντος; the makarism form (seven in Revelation). **V**\n- *Operation:* reading. Revelation's lion is announced and is seen as another form, the slain Lamb. Thomas's lion becomes another form, the human, by being eaten. In both, a lion turns into a second figure. Lion and human stand side by side among the four creatures.\n- *Status:* a candidate, not a lock. Plato carries the saying's terms, and Revelation carries only the transformation."
+    },
+    {
+      "unit": 8,
+      "classification": "A Revelation operation, read and checked",
+      "line": 85,
+      "endLine": 89,
+      "reading": "**8.** The human is like a wise fisherman who cast his net into the sea, drew it up full of small fish, found a large good fish, threw the small back into the sea, and chose the large without trouble. Whoever has ears. **[R]** (the refrain)\n- *Innocent:* Matt 13:47–48.\n- *Revelation:* the refrain ὁ ἔχων οὖς ἀκουσάτω closes each of the seven letters (2:7 … 3:22) and stands at 13:9. 20:13, the sea gives up what is in it. **V**\n- *Operation:* KEEP (the refrain). The parable is Matthew's. The refrain's placement closing a unit is Revelation's."
+    },
+    {
+      "unit": 9,
+      "classification": "None located",
+      "line": 90,
+      "endLine": 95,
+      "reading": "**9.** The sower: the road, the birds, the rock, the thorns and the worm, the good earth; sixty and a hundred twenty.\n- *Innocent:* Mark 4:3–8.\n- *Revelation:* 14:14–16, the harvest of the earth; 19:17–21, the birds gathered to eat. **V**\n- *Operation:* none located. Synoptic. The fruit \"rising to heaven\" (ϯ ⲕⲁⲣⲡⲟⲥ ⲉϩⲣⲁⲓ̈ ⲉ ⲧⲡⲉ) has no counterpart in Revelation that I find.\n- *Left over:* the saying."
+    },
+    {
+      "unit": 10,
+      "classification": "A Revelation operation, read and checked",
+      "line": 96,
+      "endLine": 100,
+      "reading": "**10.** I have cast fire on the world, and see, I guard it until it blazes. **[R]**\n- *Innocent:* Luke 12:49.\n- *Revelation:* 8:5, ὁ ἄγγελος … ἐγέμισεν αὐτὸν ἐκ τοῦ πυρὸς τοῦ θυσιαστηρίου καὶ ἔβαλεν εἰς τὴν γῆν. **V**\n- *Operation:* KEEP, with the agent moved. The angel's act at the altar (cast, fire, earth) becomes the speaker's own: ⲁⲉⲓⲛⲟⲩϫⲉ, \"I have cast\". Luke has the wish (\"I came to cast\"). Thomas has the completed act and a keeping (ϩⲁⲣⲉϩ, Revelation's τηρεῖν) until it blazes."
+    },
+    {
+      "unit": 11,
+      "classification": "A Revelation operation, read and checked",
+      "line": 101,
+      "endLine": 105,
+      "reading": "**11.** This heaven will pass away, and the one above it will pass away; the dead are not alive, the living will not die; when you ate what is dead you made it alive; when you come to be in the light, what will you do; when you were one you became two. **[R]**\n- *Innocent:* Mark 13:31.\n- *Revelation:* 21:1, ὁ γὰρ πρῶτος οὐρανὸς καὶ ἡ πρώτη γῆ ἀπῆλθαν; 3:1, Sardis, ὄνομα ἔχεις ὅτι ζῇς, καὶ νεκρὸς εἶ; 21:23 and 22:5, the light. **V**\n- *Operation:* MODE (T3). The passing of the first heaven is stated as the future of this heaven and the one above it. Sardis's rebuke (alive in name, dead in fact) is restated as a law: the dead are not alive. This is the reverse horn of T3.5: Revelation rebukes a church shaped like this saying."
+    },
+    {
+      "unit": 12,
+      "classification": "A weak reading or a candidate",
+      "line": 106,
+      "endLine": 112,
+      "reading": "**12.** The disciples: we know you will leave us; who will be great over us? Go to James the Just, for whose sake heaven and earth came into being.\n- *Innocent:* Mark 9:34; the James traditions (Hegesippus in Eusebius, HE II.23).\n- *Revelation:* 4:11, σὺ ἔκτισας τὰ πάντα, καὶ διὰ τὸ θέλημά σου ἦσαν καὶ ἐκτίσθησαν. **V**\n- *Operation:* reading. Revelation sets creation's cause in the will of the one on the throne. Thomas sets it in a person, \"for whose sake heaven and earth came into being\".\n- *Status:* weak.\n- *Left over:* James. In the custody frame (custody §5.2), James is the first name on the eastern side."
+    },
+    {
+      "unit": 13,
+      "classification": "A Revelation operation, read and checked",
+      "line": 113,
+      "endLine": 122,
+      "reading": "**13.** Compare me: Peter, a righteous angel (ⲁⲅⲅⲉⲗⲟⲥ ⲛ̄ⲇⲓⲕⲁⲓⲟⲥ); Matthew, a wise philosopher; Thomas, my mouth cannot say. You have drunk from the bubbling spring (ⲡⲏⲅⲏ) I measured out. Three words; if I tell you one, you will take up stones, and fire will come out of the stones and burn you. **[R]**\n- *Innocent:* Mark 8:27–30 (who do people say I am).\n- *Revelation:* 19:10 and 22:8–9, the seer falls to worship the angel and is told Ὅρα μή; 10:4, the seven thunders' words not to be written; 7:17 and 21:6, ἐκ τῆς πηγῆς τοῦ ὕδατος τῆς ζωῆς; 21:15–17, the measuring; 20:9, κατέβη πῦρ ἐκ τοῦ οὐρανοῦ. **V**\n- *Operation:* INVERT and INWARD.\n  - Peter's answer is the seer's mistake in Revelation: taking the speaker for an angel.\n  - Thomas's answer is the thunders: words heard and not to be said.\n  - The spring of the water of life, given by the Lamb, has been drunk already, and the speaker measured it out.\n  - The three words are withheld as the seven were sealed, and fire falls on those who would stone the hearer.\n- *Left over:* Matthew the philosopher."
+    },
+    {
+      "unit": 14,
+      "classification": "A Revelation operation, read and checked",
+      "line": 123,
+      "endLine": 128,
+      "reading": "**14.** If you fast you will beget sin; if you pray you will be condemned; if you give alms you will harm your spirits. When you go into any land, eat what they set before you and heal the sick. What goes into your mouth will not defile you; what comes out of your mouth will. **[new]**\n- *Innocent:* Luke 10:8–9; Mark 7:15.\n- *Revelation:* 2:14 and 2:20, φαγεῖν εἰδωλόθυτα (Pergamum and Thyatira rebuked for eating); 1:16 and 19:15, the sword out of the mouth; 3:16, spewed out of the mouth; 14:5, no lie found in the mouth. **V**\n- *Operation:* INVERT. Revelation's letters condemn eating what the nations set before you. Thomas commands it. What defiles is moved from the food into the mouth's issue, which is where Revelation's own weapon is: the sword out of the mouth.\n- *Status:* BODY-MAP 4.5 (mouth) plus the letters' food rule."
+    },
+    {
+      "unit": 15,
+      "classification": "A Revelation operation, read and checked",
+      "line": 129,
+      "endLine": 133,
+      "reading": "**15.** When you see the one not born of woman, fall on your faces and worship; that one is your Father. **[new]**\n- *Innocent:* Matt 11:11 (born of women).\n- *Revelation:* 4:10, 5:14, 11:16 and 19:4, the elders fall and worship the one on the throne; 19:10 and 22:9, τῷ Θεῷ προσκύνησον. **V**\n- *Operation:* KEEP (BODY-MAP 4.8). Revelation corrects misplaced worship twice and directs it to the one on the throne. Thomas gives the criterion for where to fall: not born of woman, and 12:5 is the one born of a woman."
+    },
+    {
+      "unit": 16,
+      "classification": "A Revelation operation, read and checked",
+      "line": 134,
+      "endLine": 139,
+      "reading": "**16.** People think I came to cast peace on the world; they do not know I came to cast divisions on the earth: fire, sword, war (ⲡⲟⲗⲉⲙⲟⲥ). Five in a house: three against two, father against son. They will stand as solitaries. **[R]**\n- *Innocent:* Matt 10:34 (sword); Luke 12:49–53 (fire, division, five in a house).\n- *Revelation:* 6:4, the red horse's rider ἐδόθη … λαβεῖν τὴν εἰρήνην ἐκ τῆς γῆς … καὶ ἐδόθη αὐτῷ μάχαιρα μεγάλη; πόλεμος at 12:7, 19:19 and elsewhere. **V**\n- *Operation:* KEEP. Thomas's triad, fire, sword and war, has no single Synoptic source: Luke has fire and division, Matthew the sword, and neither has war. Revelation's second seal takes peace from the earth with a great sword, in a book whose word for the conflict is πόλεμος.\n- *Left over:* \"stand as solitaries\" (ⲙⲟⲛⲁⲭⲟⲥ)."
+    },
+    {
+      "unit": 17,
+      "classification": "A weak reading or a candidate",
+      "line": 140,
+      "endLine": 145,
+      "reading": "**17.** I will give you what eye has not seen, ear not heard, hand not touched, and has not arisen in the human heart. **[new]**\n- *Innocent:* 1 Cor 2:9; Isa 64:3 LXX.\n- *Revelation:* 1:7, ὄψεται αὐτὸν πᾶς ὀφθαλμός; the ear of the letters. **V**\n- *Operation:* INVERT, as reading. Revelation: every eye will see him. Thomas: what no eye has seen.\n- *Status:* weak. Paul carries the saying whole, and the inversion is of one clause."
+    },
+    {
+      "unit": 18,
+      "classification": "A Revelation operation, read and checked",
+      "line": 146,
+      "endLine": 149,
+      "reading": "**18.** Tell us how our end will be. Have you found the beginning, that you seek the end? Where the beginning is, the end will be. Blessed who stands at the beginning: will know the end and not taste death. **[R]**\n- *Revelation:* 21:6 and 22:13, ἡ ἀρχὴ καὶ τὸ τέλος (only there in the New Testament, T3.5). **V**\n- *Operation:* MODE, a correction (R2): the question about the end, Revelation's whole subject, answered by the beginning. Revelation's self-title, the beginning and the end, becomes a place a hearer can stand."
+    },
+    {
+      "unit": 19,
+      "classification": "A Revelation operation, read and checked",
+      "line": 150,
+      "endLine": 154,
+      "reading": "**19.** Blessed the one who was before coming to be. If you become disciples, these stones will serve you. Five trees in paradise (ⲡⲁⲣⲁⲇⲓⲥⲟⲥ) that do not move in summer or winter, whose leaves do not fall; whoever knows them will not taste death. **[R]**\n- *Revelation:* 2:7, τῷ νικῶντι δώσω αὐτῷ φαγεῖν ἐκ τοῦ ξύλου τῆς ζωῆς, ὅ ἐστιν ἐν τῷ παραδείσῳ; 22:2, ξύλον ζωῆς ποιοῦν καρποὺς δώδεκα, κατὰ μῆνα ἕκαστον … καὶ τὰ φύλλα τοῦ ξύλου εἰς θεραπείαν. **V**\n- *Operation:* KEEP and INWARD. Revelation's tree bears every month (it has no season), and its leaves heal. Thomas's trees do not change with summer or winter, and their leaves do not fall. Eating from the tree becomes knowing the trees.\n- *Left over:* five, not one. Stones that serve."
+    },
+    {
+      "unit": 20,
+      "classification": "A weak reading or a candidate",
+      "line": 155,
+      "endLine": 160,
+      "reading": "**20.** The kingdom is like a mustard seed, smallest of all seeds; when it falls on tilled earth it puts out a great branch and becomes a shelter (ⲥⲕⲉⲡⲏ) for the birds of heaven.\n- *Innocent:* Mark 4:30–32.\n- *Revelation:* 18:2, Babylon ἐγένετο κατοικητήριον δαιμονίων … καὶ φυλακὴ παντὸς ὀρνέου ἀκαθάρτου. **V**\n- *Operation:* INVERT, as reading. The fallen city becomes a cage of unclean birds; the kingdom becomes a shelter for the birds of heaven.\n- *Status:* weak. The Synoptic parable carries it."
+    },
+    {
+      "unit": 21,
+      "classification": "A Revelation operation, read and checked",
+      "line": 186,
+      "endLine": 191,
+      "reading": "**21.** Mary asks what the disciples are like. Little children living in a field not theirs; the owners come, and they strip naked before them to give it back. If the householder knows the thief is coming he will watch; you, watch before the world, gird your loins with great power so the robbers find no way. When the fruit ripened he came quickly, sickle in hand, and reaped it. Whoever has ears. **[R]**\n- *Innocent:* Matt 24:43; Mark 4:29.\n- *Revelation:* 3:3–5 and 16:15 (thief, watching, garments, nakedness seen); 14:14–16 (the sickle in the hand, the harvest ripe); 22:12, ἔρχομαι ταχύ. **V** (BODY-MAP §3.1)\n- *Operation:* INVERT. The same four members are kept (thief, watch, garment, nakedness before eyes). Revelation keeps the garments so as not to be seen naked; Thomas's children strip before the owners. The harvest is KEEP, with \"quickly\" (ϩⲛ̄ ⲟⲩϭⲉⲡⲏ) answering ταχύ.\n- *Left over:* the field not theirs, and Mary as the asker."
+    },
+    {
+      "unit": 22,
+      "classification": "A Revelation operation, read and checked",
+      "line": 192,
+      "endLine": 197,
+      "reading": "**22.** Jesus sees infants nursing: these are like those who enter the kingdom. Shall we enter as little ones? When you make the two one, the inside as the outside, the upper as the lower, the male and the female one; when you make eyes in place of an eye, a hand for a hand, a foot for a foot, an image for an image, then you will enter. **[new]**\n- *Innocent:* Mark 10:15; Gal 3:28; Eph 2:14–15.\n- *Revelation:* 1:13–16 (the son of man shown part by part: likeness, eyes, feet, right hand); 5:1 (written ἔσωθεν καὶ ὄπισθεν); 21:27, οὐ μὴ εἰσέλθῃ … εἰ μή; 12:2, 5 (the woman with child, the male child). **V** (BODY-MAP 4.17)\n- *Operation:* INWARD. Revelation shows a body member by member. Thomas makes one member by member, and the making is the condition of entry. Revelation's entry condition, being written in the Lamb's book (21:27), becomes a remaking of the body.\n- *Left over:* male and female one."
+    },
+    {
+      "unit": 23,
+      "classification": "A Revelation operation, read and checked",
+      "line": 198,
+      "endLine": 202,
+      "reading": "**23.** I will choose you, one out of a thousand and two out of ten thousand, and they will stand as one single one. **[R]**\n- *Innocent:* Deut 32:30 (one chases a thousand).\n- *Revelation:* 7:4, the sealed, ἑκατὸν τεσσεράκοντα τέσσαρες χιλιάδες; 14:1–4, those bought from the earth, ἀπαρχή; 5:11, μυριάδες μυριάδων καὶ χιλιάδες χιλιάδων. **V**\n- *Operation:* DENARRATE (T3). The sealed number becomes an act of choosing, and the counted company stands as one."
+    },
+    {
+      "unit": 24,
+      "classification": "A Revelation operation, read and checked",
+      "line": 203,
+      "endLine": 207,
+      "reading": "**24.** Show us the place where you are. Whoever has ears. There is light within a person of light, and it lights the whole world; if it does not shine, it is darkness. **[R]**\n- *Innocent:* Matt 6:22–23; John 14:2–5.\n- *Revelation:* 21:23, the city needs no sun, ἡ γὰρ δόξα τοῦ Θεοῦ ἐφώτισεν αὐτήν, καὶ ὁ λύχνος αὐτῆς τὸ Ἀρνίον; 21:24, the nations walk by its light; 22:5, νὺξ οὐκ ἔσται. **V**\n- *Operation:* INWARD. The place asked for is Revelation's city, whose light is not sun but glory and the Lamb. Thomas puts that light in a person and has it light the world, which is what the city's light does for the nations. The refrain sits in the middle, between the question and the answer."
+    },
+    {
+      "unit": 25,
+      "classification": "A weak reading or a candidate",
+      "line": 208,
+      "endLine": 212,
+      "reading": "**25.** Love your brother as your soul; guard (ⲧⲏⲣⲉⲓ) him as the pupil of your eye.\n- *Innocent:* Lev 19:18; Deut 32:10 (the apple of the eye).\n- *Revelation:* 1:9, ὁ ἀδελφὸς ὑμῶν; τηρεῖν throughout (1:3; 3:10; 22:7). **V**\n- *Operation:* none located beyond one word. The Septuagint carries it."
+    },
+    {
+      "unit": 26,
+      "classification": "A Revelation operation, read and checked",
+      "line": 213,
+      "endLine": 218,
+      "reading": "**26.** The mote in your brother's eye; the beam in yours; cast it out, then you will see. **[new]**\n- *Innocent:* Matt 7:3–5.\n- *Revelation:* 3:18, κολλούριον ἐγχρῖσαι τοὺς ὀφθαλμούς σου ἵνα βλέπῃς. **V** (BODY-MAP 4.6)\n- *Operation:* KEEP, as reading. The eye cleared in order to see stands in the verse of the white garments, in the Laodicea letter.\n- *Status:* thin. Matthew carries the saying."
+    },
+    {
+      "unit": 27,
+      "classification": "A weak reading or a candidate",
+      "line": 219,
+      "endLine": 224,
+      "reading": "**27.** If you do not fast from the world, you will not find the kingdom; if you do not keep the sabbath as sabbath, you will not see the Father.\n- *Innocent:* the sabbath of Lev 23:32 (#1821).\n- *Revelation:* 18:4, Ἐξέλθατε ὁ λαός μου ἐξ αὐτῆς; 22:4, ὄψονται τὸ πρόσωπον αὐτοῦ. **V**\n- *Operation:* reading. Revelation's call out of the city and its sight of the face are set as conditions: fast from the world, then see the Father.\n- *Status:* weak. Revelation has no sabbath."
+    },
+    {
+      "unit": 28,
+      "classification": "A Revelation operation, read and checked",
+      "line": 225,
+      "endLine": 239,
+      "reading": "**28.** I stood in the midst of the world and appeared to them in flesh. I found all of them drunk, none thirsty, and my soul was pained for them, because they are blind in their heart; they came empty and seek to leave empty; when they shake off their wine, then they will repent (ⲙⲉⲧⲁⲛⲟⲉⲓ). **[R]**\n- *Innocent:* John 1:14; Bar 3:38.\n- *Revelation:*\n  - 1:13 and 5:6, ἐν μέσῳ;\n  - 17:2, ἐμεθύσθησαν οἱ κατοικοῦντες τὴν γῆν ἐκ τοῦ οἴνου;\n  - 3:17, τυφλός;\n  - 22:17, ὁ διψῶν ἐρχέσθω;\n  - 9:21 and 16:9, 11, οὐ μετενόησαν.\n  - **V** (BODY-MAP 4.1)\n- *Operation:* KEEP and MODE.\n  - The figure in the midst is Revelation's, and the earth's dwellers drunk on the wine are Revelation's.\n  - The thirsty one invited to come is turned into none thirsty.\n  - Revelation's plagues end in \"they did not repent\". Thomas puts repentance in the future, after the wine is shaken off.\n- Five Revelation members in one saying. This is the densest saying so far."
+    },
+    {
+      "unit": 29,
+      "classification": "A Revelation operation, read and checked",
+      "line": 240,
+      "endLine": 245,
+      "reading": "**29.** If the flesh came to be for the spirit, a wonder; if spirit for the body, a wonder of wonders. I marvel how this great wealth (ⲙⲛ̄ⲧⲣⲙ̄ⲙⲁⲟ) has come to dwell in this poverty (ⲙⲛ̄ⲧϩⲏⲕⲉ). **[new]**\n- *Innocent:* Philo on the soul in the body (#1821, T5).\n- *Revelation:* 2:9, Smyrna, Οἶδά σου … τὴν πτωχείαν, ἀλλὰ πλούσιος εἶ; 3:17, Laodicea, Πλούσιός εἰμι … καὶ οὐκ οἶδας ὅτι σὺ εἶ … πτωχός; 17:6–7, ἐθαύμασα … θαῦμα μέγα. **V**\n- *Operation:* INWARD. Revelation's two letters set wealth and poverty against each other in opposite directions: Smyrna is poor and rich, Laodicea says rich and is poor. Thomas puts both in one body, the wealth dwelling in the poverty, and marvels at it as the seer marvels.\n- *Note:* the rich/poor pair is the Laodicea configuration (3, 81, 110), now with Smyrna beside it."
+    },
+    {
+      "unit": 30,
+      "classification": "A weak reading or a candidate",
+      "line": 246,
+      "endLine": 250,
+      "reading": "**30.** Where there are three gods, they are gods; where there are two or one, I am with that one. **[new]**\n- *Innocent:* Matt 18:20; P.Oxy. 1 differs. **M**\n- *Revelation:* 21:3, Ἰδοὺ ἡ σκηνὴ τοῦ Θεοῦ μετὰ τῶν ἀνθρώπων … καὶ αὐτὸς ὁ Θεὸς μετ’ αὐτῶν ἔσται. **V**\n- *Operation:* reading, weak. \"With them\", said of the city, becomes \"with that one\", said of the few."
+    },
+    {
+      "unit": 31,
+      "classification": "A weak reading or a candidate",
+      "line": 251,
+      "endLine": 256,
+      "reading": "**31.** No prophet is accepted in his own village; no physician heals (ⲣ̄ ⲑⲉⲣⲁⲡⲉⲩⲉ) those who know him. **[new]**\n- *Innocent:* Mark 6:4; Luke 4:23–24.\n- *Revelation:* 11:10, the two prophets ἐβασάνισαν τοὺς κατοικοῦντας ἐπὶ τῆς γῆς, and the earth rejoices at their death; 22:2, the leaves εἰς θεραπείαν τῶν ἐθνῶν. **V**\n- *Operation:* reading. Prophet and healing stand together only in this saying; Revelation has its rejected prophets (11:10) and its healing (22:2) apart.\n- *Status:* weak. The Synoptics carry it."
+    },
+    {
+      "unit": 32,
+      "classification": "A Revelation operation, read and checked",
+      "line": 257,
+      "endLine": 264,
+      "reading": "**32.** A city built on a high mountain and fortified cannot fall, nor can it be hidden. **[R]**\n- *Innocent:* Matt 5:14.\n- *Revelation:* 21:10, ἐπὶ ὄρος μέγα καὶ ὑψηλόν … τὴν πόλιν; 21:12, τεῖχος μέγα καὶ ὑψηλόν; 14:8 and 18:2, Ἔπεσεν ἔπεσεν Βαβυλών; 6:15–16, the kings hide. **V**\n- *Operation:* KEEP and INVERT.\n  - Matthew has the city on a hill that cannot be hidden.\n  - Thomas adds two things Matthew lacks: \"fortified\" (Revelation's wall) and \"cannot fall\" (against Revelation's fallen city).\n  - Revelation has two cities, one on the high mountain with its great wall and one that falls. Thomas's single city is the first, defined against the second."
+    },
+    {
+      "unit": 33,
+      "classification": "A Revelation operation, read and checked",
+      "line": 265,
+      "endLine": 274,
+      "reading": "**33.** What you hear in your ear, proclaim on your housetops. No one lights a lamp and puts it under a basket or in a hidden place, but on the lampstand (ⲗⲩⲭⲛⲓⲁ), so that all who go in and come out will see its light. **[new]**\n- *Innocent:* Matt 10:27; Mark 4:21; Luke 11:33.\n- *Revelation:*\n  - 1:12, 20, the seven λυχνίαι;\n  - 2:5, κινήσω τὴν λυχνίαν σου;\n  - 21:24–25, the nations walk by its light, and its gates are never shut;\n  - 3:12, ἔξω οὐ μὴ ἐξέλθῃ ἔτι.\n  - **V**\n- *Operation:* KEEP (the lampstand: BODY-MAP's earlier note) and INVERT. The ear is the letters' ear. Revelation's lampstand can be removed (2:5), and the conqueror will not go out again (3:12). Thomas's lampstand is where the light is set, for all who go in and come out."
+    },
+    {
+      "unit": 34,
+      "classification": "None located",
+      "line": 275,
+      "endLine": 279,
+      "reading": "**34.** If a blind person leads a blind person, both fall into a pit.\n- *Innocent:* Matt 15:14.\n- *Revelation:* 3:17, τυφλός. **V**\n- *Operation:* none beyond one word. Synoptic."
+    },
+    {
+      "unit": 35,
+      "classification": "A Revelation operation, read and checked",
+      "line": 280,
+      "endLine": 286,
+      "reading": "**35.** No one can enter the strong one's (ⲡϫⲱⲱⲣⲉ) house and take it by force unless they bind his hands; then they will plunder his house. **[new]**\n- *Innocent:* Mark 3:27.\n- *Revelation:* 20:2–3, ἐκράτησεν τὸν δράκοντα … καὶ ἔδησεν αὐτὸν χίλια ἔτη … καὶ ἔκλεισεν καὶ ἐσφράγισεν; 5:2, 10:1 and 18:21, ἄγγελος ἰσχυρός. **V**\n- *Operation:* DENARRATE, as reading. Revelation's binding of the dragon is a scene. Mark and Thomas make it a maxim: bind the strong one, then take his house.\n- *Left over:* Thomas binds the hands. Mark binds the strong one.\n- *Status:* Mark carries the saying. Revelation carries the scene behind it."
+    },
+    {
+      "unit": 36,
+      "classification": "None located",
+      "line": 287,
+      "endLine": 291,
+      "reading": "**36.** Do not be anxious from morning to evening and evening to morning about what you will wear.\n- *Innocent:* Matt 6:25, 28; P.Oxy. 655 is longer. **M**\n- *Revelation:* the garment axis (BODY-MAP §3); 4:8 and 14:11, day and night. **V**\n- *Operation:* none located as a lock (BODY-MAP 3.7). It belongs to the garment axis, which runs straight into 37."
+    },
+    {
+      "unit": 37,
+      "classification": "A Revelation operation, read and checked",
+      "line": 292,
+      "endLine": 295,
+      "reading": "**37.** When will you appear to us, and when will we see you? When you strip without shame, take your garments and put them under your feet like little children and trample them, then you will see the son of the living one and not fear. **[R]**\n- *Revelation:* 3:17–18; 16:15; 1:7, 13–18. **V** (BODY-MAP §3.2)\n- *Operation:* INVERT. The correction of a Revelation-shaped question (R2). Garment, shame, feet, the son seen, fear: all five are kept, and the valence is turned. 36 and 37 stand together: what you will wear, then what you take off."
+    },
+    {
+      "unit": 38,
+      "classification": "A Revelation operation, read and checked",
+      "line": 296,
+      "endLine": 300,
+      "reading": "**38.** Many times you desired to hear these words I speak to you, and you have no other from whom to hear them. Days will come when you will seek me and not find me. **[new]**\n- *Innocent:* Matt 13:17; John 7:34.\n- *Revelation:* 1:3, οἱ ἀκούοντες τοὺς λόγους; 9:6, ζητήσουσιν οἱ ἄνθρωποι τὸν θάνατον καὶ οὐ μὴ εὑρήσουσιν αὐτόν, καὶ ἐπιθυμήσουσιν. **V**\n- *Operation:* KEEP. Revelation 9:6 has the days (ἐν ταῖς ἡμέραις ἐκείναις), the seeking that does not find, and the desiring (ἐπιθυμήσουσιν), in one verse. Thomas has the desiring (ⲉⲡⲓⲑⲩⲙⲉⲓ), the days that will come, and the seeking that does not find, in one saying. What is not found is turned from death to the speaker."
+    },
+    {
+      "unit": 39,
+      "classification": "A Revelation operation, read and checked",
+      "line": 301,
+      "endLine": 311,
+      "reading": "**39.** The Pharisees and scribes have taken the keys of knowledge and hidden them; they did not go in and did not let those who wish to go in. Be wise as serpents and innocent as doves. **[new]**\n- *Innocent:* Luke 11:52; Matt 23:13; Matt 10:16.\n- *Revelation:*\n  - 3:7, ὁ ἔχων τὴν κλεῖν Δαυείδ, ὁ ἀνοίγων καὶ οὐδεὶς κλείσει;\n  - 3:8, θύραν ἠνεῳγμένην;\n  - 1:18 and 20:1, the keys;\n  - 12:9 and 20:2, ὁ ὄφις ὁ ἀρχαῖος … ὁ πλανῶν;\n  - 21:27, who will not go in.\n  - **V**\n- *Operation:* INVERT. Revelation's key-holder opens and none can shut. Thomas's key-holders shut and none can go in. Revelation's serpent is the deceiver, Thomas's is the model of wisdom."
+    },
+    {
+      "unit": 40,
+      "classification": "A Revelation operation, read and checked",
+      "line": 312,
+      "endLine": 316,
+      "reading": "**40.** A vine has been planted outside the Father; since it is not strong it will be pulled up by its root and perish. **[new]**\n- *Innocent:* Matt 15:13.\n- *Revelation:* 14:18–19, τρύγησον τοὺς βότρυας τῆς ἀμπέλου τῆς γῆς … καὶ ἐτρύγησεν τὴν ἄμπελον τῆς γῆς καὶ ἔβαλεν εἰς τὴν ληνὸν τοῦ θυμοῦ. **V**\n- *Operation:* KEEP. A vine judged and removed. Revelation's is the vine of the earth, harvested into the winepress. Thomas's is the vine planted outside the Father, uprooted. Matthew has a plant (φυτεία), not a vine. The vine is Revelation's."
+    },
+    {
+      "unit": 41,
+      "classification": "A Revelation operation, read and checked",
+      "line": 339,
+      "endLine": 344,
+      "reading": "**41.** Whoever has something in hand (ϩⲛ̄ ⲧⲉϥϭⲓϫ) will be given more; whoever has nothing, even the little they have will be taken. **[new]**\n- *Innocent:* Mark 4:25.\n- *Revelation:* 3:11, ἔρχομαι ταχύ· κράτει ὃ ἔχεις, ἵνα μηδεὶς λάβῃ τὸν στέφανόν σου; 2:25, ὃ ἔχετε κρατήσατε. **V**\n- *Operation:* KEEP, as reading. Revelation's command is to hold what you have so that it is not taken. Thomas has what is held in the hand (Mark has no hand) and the taking away.\n- *Status:* Mark carries the saying. Revelation carries the hand and the threat of taking."
+    },
+    {
+      "unit": 42,
+      "classification": "A weak reading or a candidate",
+      "line": 345,
+      "endLine": 350,
+      "reading": "**42.** Become passersby (ⲣ̄ ⲡⲁⲣⲁⲅⲉ).\n- *Innocent:* none settled (#1821's title saying).\n- *Revelation:* 18:4, Ἐξέλθατε ὁ λαός μου ἐξ αὐτῆς. **V**\n- *Operation:* reading. The call out of the city becomes a standing condition: pass by and do not dwell.\n- *Status:* weak. **Left over:** the saying itself."
+    },
+    {
+      "unit": 43,
+      "classification": "A Revelation operation, read and checked",
+      "line": 351,
+      "endLine": 363,
+      "reading": "**43.** The disciples: who are you, that you say these things to us? From what I say you do not know who I am, but you have become like the Jews: they love the tree and hate its fruit, or love the fruit and hate the tree. **[new]**\n- *Innocent:* John 8:25; Matt 7:16–20 and 12:33 (tree and fruit).\n- *Revelation:*\n  - 2:9 and 3:9, τῶν λεγόντων ἑαυτοὺς Ἰουδαίους εἶναι, καὶ οὐκ εἰσίν;\n  - 22:2, ξύλον ζωῆς … ἀποδιδοῦν τὸν καρπὸν αὐτοῦ;\n  - each letter opens Τάδε λέγει ὁ … with the speaker named by titles taken from 1:12–20.\n  - **V**\n- *Operation:* INVERT.\n  - Revelation tells who the speaker is before every letter, by the speaker's own titles. Thomas's disciples cannot tell who the speaker is from the words.\n  - Revelation sets \"those who say they are Jews\" against the speaker's people. Thomas sets the disciples beside the Jews.\n  - Revelation's tree gives its fruit. Thomas's hearers split tree from fruit.\n- *Left over:* the love/hate pairing."
+    },
+    {
+      "unit": 44,
+      "classification": "A weak reading or a candidate",
+      "line": 364,
+      "endLine": 369,
+      "reading": "**44.** Whoever blasphemes the Father will be forgiven, and the Son, but whoever blasphemes the holy spirit will not be forgiven, neither on earth nor in heaven.\n- *Innocent:* Mark 3:28–29; Matt 12:31–32.\n- *Revelation:* 13:6, βλασφημῆσαι τὸ ὄνομα αὐτοῦ καὶ τὴν σκηνὴν αὐτοῦ, τοὺς ἐν τῷ οὐρανῷ σκηνοῦντας; 16:9, 11, blasphemy and no repentance; 5:3, οὐδεὶς … ἐν τῷ οὐρανῷ οὐδὲ ἐπὶ τῆς γῆς. **V**\n- *Operation:* reading. \"Neither on earth nor in heaven\" is Revelation's range formula (5:3). The rest is Synoptic.\n- *Status:* weak."
+    },
+    {
+      "unit": 45,
+      "classification": "None located",
+      "line": 370,
+      "endLine": 374,
+      "reading": "**45.** Grapes are not gathered from thorns, nor figs from thistles; a good person brings good out of the treasure; a bad person brings evil from the evil treasure in the heart.\n- *Innocent:* Luke 6:43–45.\n- *Revelation:* 14:18, τοὺς βότρυας; 6:13, ὡς συκῆ βάλλει τοὺς ὀλύνθους. **V**\n- *Operation:* none located beyond the fruits named. Synoptic."
+    },
+    {
+      "unit": 46,
+      "classification": "A weak reading or a candidate",
+      "line": 375,
+      "endLine": 380,
+      "reading": "**46.** From Adam to John the Baptist, none born of women is higher than John; whoever among you becomes a child will know the kingdom and be higher than John.\n- *Innocent:* Matt 11:11.\n- *Revelation:* 12:5, the male child; John the seer, 1:1, 4, 9 and 22:8. **V**\n- *Operation:* reading. Revelation's John is the seer, not the Baptist. The programme's John line (#1833, the lens flicker) reads one John across both books; on that reading, Thomas sets the child above the John of the book.\n- *Status:* weak. Held open."
+    },
+    {
+      "unit": 47,
+      "classification": "A Revelation operation, read and checked",
+      "line": 381,
+      "endLine": 387,
+      "reading": "**47.** One cannot mount two horses or stretch two bows; a servant cannot serve two masters. No one drinks old wine and at once wants new; new wine is not put into old skins; an old patch is not sewn on a new garment. **[new]**\n- *Innocent:* Matt 6:24; Luke 5:36–39.\n- *Revelation:* 6:2, ἵππος λευκός, καὶ ὁ καθήμενος ἐπ’ αὐτὸν ἔχων τόξον; 6:1–8, the four horses; 21:5, καινὰ ποιῶ πάντα. **V**\n- *Note:* τόξον occurs once in the New Testament, at Rev 6:2. **V** (Nestle 1904, all books)\n- *Operation:* KEEP. Thomas opens with two members the Synoptic saying lacks, horse and bow. They stand together in the New Testament only on Revelation's first rider. The two masters follow. The old and new wine and the old and new garment end it, and Revelation's newness (21:5) is where the old is not mixed with the new.\n- *Strength:* among the strongest so far, because the members are word-level and the bow is unique."
+    },
+    {
+      "unit": 48,
+      "classification": "A Revelation operation, read and checked",
+      "line": 388,
+      "endLine": 392,
+      "reading": "**48.** If two make peace with each other in one house, they will say to the mountain \"move\", and it will move. **[new]**\n- *Innocent:* Matt 17:20 and 21:21; Matt 18:19.\n- *Revelation:* 6:4, λαβεῖν τὴν εἰρήνην ἐκ τῆς γῆς; 6:14, πᾶν ὄρος καὶ νῆσος ἐκ τῶν τόπων αὐτῶν ἐκινήθησαν; 8:8; 16:20, ὄρη οὐχ εὑρέθησαν. **V**\n- *Operation:* INVERT and INWARD. In Revelation 6 peace is taken from the earth (6:4) and every mountain is moved from its place (6:14), both under the seals. Thomas makes peace in one house, and the mountain moves at a word. Matthew's mover is faith. Thomas's is peace, Revelation's lost peace restored between two."
+    },
+    {
+      "unit": 49,
+      "classification": "A weak reading or a candidate",
+      "line": 393,
+      "endLine": 397,
+      "reading": "**49.** Blessed are the solitary and the chosen (ⲉⲧⲥⲟⲧⲡ), for you will find the kingdom; you come from it and will return there.\n- *Innocent:* Philo (#1821; one of the three Philo-only units).\n- *Revelation:* 17:14, οἱ μετ’ αὐτοῦ κλητοὶ καὶ ἐκλεκτοὶ καὶ πιστοί; 22:14, the makarism with entry into the city. **V**\n- *Operation:* reading, weak. The makarism and the chosen are Revelation's; the return is Philo's."
+    },
+    {
+      "unit": 50,
+      "classification": "A Revelation operation, read and checked",
+      "line": 398,
+      "endLine": 412,
+      "reading": "**50.** If they ask where you came from, say: we came from the light, where the light came into being by itself, stood, and appeared in their image (ϩⲓⲕⲱⲛ). If they say \"is it you?\", say: we are its children, the chosen of the living Father. If they ask the sign of your Father in you, say: movement and rest (ⲁⲛⲁⲡⲁⲩⲥⲓⲥ). **[new]**\n- *Innocent:* Philo's light and image (#1821, T5); the ascent catechism.\n- *Revelation:*\n  - 4:8, the four creatures ἀνάπαυσιν οὐκ ἔχουσιν ἡμέρας καὶ νυκτός, ceaseless in their praise;\n  - 14:13, ἵνα ἀναπαήσονται;\n  - 14:11, οὐκ ἔχουσιν ἀνάπαυσιν … οἱ προσκυνοῦντες τὸ θηρίον καὶ τὴν εἰκόνα αὐτοῦ;\n  - 21:23–24, the light of the city;\n  - 21:7, αὐτὸς ἔσται μοι υἱός.\n  - **V** (BODY-MAP 4.13)\n- *Operation:* INWARD and DENARRATE.\n  - Revelation's throne has ceaseless motion without rest (4:8). Its blessed dead rest (14:13). The image-worshippers have no rest (14:11).\n  - Thomas's sign of the Father within is both: movement and rest.\n  - The one who stood in the midst (1:13; 5:6, ἑστηκός) is here the light that \"stood\" (ⲁϥⲱϩⲉ ⲉⲣⲁⲧϥ) and appeared in an image.\n  - The questioning (\"if they say to you … say to them\") is the form of 7:13–14: who are these and where did they come from."
+    },
+    {
+      "unit": 51,
+      "classification": "A Revelation operation, read and checked",
+      "line": 413,
+      "endLine": 416,
+      "reading": "**51.** When will the rest of the dead come, and when the new world? What you look for has come, but you do not know it. **[R]**\n- *Revelation:* 14:13; 21:1, 5. **V**\n- *Operation:* MODE (T3; the correction R2: the rest with the dead stands only at 14:13 in the New Testament)."
+    },
+    {
+      "unit": 52,
+      "classification": "A Revelation operation, read and checked",
+      "line": 417,
+      "endLine": 420,
+      "reading": "**52.** Twenty-four prophets spoke in Israel, and all spoke of you. You have left the living one before you and spoken of the dead. **[R]**\n- *Revelation:* 4:4, 10; 19:4. **V** (BODY-MAP 4.9)\n- *Operation:* INVERT (R2). The twenty-four are kept. The living one they worship becomes the one the twenty-four left out."
+    },
+    {
+      "unit": 53,
+      "classification": "None located",
+      "line": 421,
+      "endLine": 425,
+      "reading": "**53.** Is circumcision useful? If it were, their father would beget them circumcised from their mother. True circumcision in spirit is useful in every way.\n- *Innocent:* Rom 2:25–29; Jer 4:4.\n- *Revelation:* none located.\n- *Left over:* the saying."
+    },
+    {
+      "unit": 54,
+      "classification": "A Revelation operation, read and checked",
+      "line": 426,
+      "endLine": 431,
+      "reading": "**54.** Blessed are the poor, for yours is the kingdom of heaven. **[new]**\n- *Innocent:* Luke 6:20; Matt 5:3.\n- *Revelation:* 2:9, Οἶδά σου … τὴν πτωχείαν, ἀλλὰ πλούσιος εἶ; 3:17; 1:6, ἐποίησεν ἡμᾶς βασιλείαν. **V**\n- *Operation:* KEEP, as reading. The poor who are rich in the kingdom is Smyrna's letter. Thomas's \"kingdom of heaven\" is Matthew's wording.\n- *Status:* the Laodicea configuration again (3, 29, 54, 81, 110). Thin by itself."
+    },
+    {
+      "unit": 55,
+      "classification": "None located",
+      "line": 432,
+      "endLine": 436,
+      "reading": "**55.** Whoever does not hate father and mother cannot be my disciple; whoever does not hate brothers and sisters and take up the cross like me will not be worthy (ⲁⲝⲓⲟⲥ) of me.\n- *Innocent:* Luke 14:26–27; Matt 10:37–38 (ἄξιος).\n- *Revelation:* 3:4, ἄξιοί εἰσιν; 12:11, οὐκ ἠγάπησαν τὴν ψυχὴν αὐτῶν ἄχρι θανάτου. **V**\n- *Operation:* none beyond what Matthew has. Synoptic."
+    },
+    {
+      "unit": 56,
+      "classification": "A Revelation operation, read and checked",
+      "line": 437,
+      "endLine": 441,
+      "reading": "**56.** Whoever has known the world has found a corpse (ⲡⲧⲱⲙⲁ); whoever has found a corpse, the world is not worthy of them. **[R]**\n- *Revelation:* 11:8–9, τὸ πτῶμα, the two witnesses lying in the street of the great city (elsewhere in the New Testament πτῶμα is only in the Gospels: Matt 14:12, 24:28; Mark 6:29, 15:45; **V**). **V**\n- *Operation:* DENARRATE (T3). The corpse in the street of the world's city becomes what the world is.\n- *Note:* \"the world is not worthy\" is Heb 11:38."
+    },
+    {
+      "unit": 57,
+      "classification": "None located",
+      "line": 442,
+      "endLine": 446,
+      "reading": "**57.** The kingdom of the Father is like a man with good seed; his enemy sowed weeds; on the harvest day the weeds appear and are pulled and burned.\n- *Innocent:* Matt 13:24–30.\n- *Revelation:* 14:15, ὁ θερισμός; 18:8, ἐν πυρὶ κατακαυθήσεται. **V**\n- *Operation:* none beyond the harvest. Synoptic."
+    },
+    {
+      "unit": 58,
+      "classification": "A Revelation operation, read and checked",
+      "line": 447,
+      "endLine": 452,
+      "reading": "**58.** Blessed the one who has suffered (ϩⲓⲥⲉ): that one has found life. **[new]**\n- *Innocent:* 1 Pet 3:14; Jas 1:12.\n- *Revelation:* 2:10, Smyrna, μὴ φοβοῦ ἃ μέλλεις πάσχειν … γίνου πιστὸς ἄχρι θανάτου, καὶ δώσω σοι τὸν στέφανον τῆς ζωῆς. **V**\n- *Operation:* KEEP and MODE. Revelation's promise is suffering, then the crown of life given. Thomas's blessing is suffering, and life already found.\n- *Note:* James 1:12 (Μακάριος … ὃς ὑπομένει πειρασμόν … λήμψεται τὸν στέφανον τῆς ζωῆς) is the counter-witness #1838 registers at Rev 2:10 (L5). Thomas 58 is a third text at the same locus: a makarism (James's form), suffering (Revelation's πάσχειν), and life (both)."
+    },
+    {
+      "unit": 59,
+      "classification": "A Revelation operation, read and checked",
+      "line": 453,
+      "endLine": 457,
+      "reading": "**59.** Look to the living one while you are alive, lest you die and seek to see him and cannot see. **[new]**\n- *Innocent:* John 7:34.\n- *Revelation:* 1:18, ὁ Ζῶν; 1:7, ὄψεται αὐτὸν πᾶς ὀφθαλμός; 9:6, ζητήσουσιν … καὶ οὐ μὴ εὑρήσουσιν; 22:4, ὄψονται τὸ πρόσωπον αὐτοῦ. **V**\n- *Operation:* MODE. Revelation's sight of the living one is promised at the end, to every eye. Thomas puts it now, while alive, and the end becomes the seeking that cannot see (38's verse, 9:6, again)."
+    },
+    {
+      "unit": 60,
+      "classification": "A Revelation operation, read and checked",
+      "line": 458,
+      "endLine": 466,
+      "reading": "**60.** A Samaritan carrying a lamb into Judaea. Why does he carry it? To kill and eat it. While it lives he will not eat it, only when he has killed it and it has become a corpse (ⲡⲧⲱⲙⲁ). You too, seek a place of rest (ⲁⲛⲁⲡⲁⲩⲥⲓⲥ), so that you do not become a corpse and be eaten. **[R]**\n- *Revelation:*\n  - 5:6, Ἀρνίον ἑστηκὸς ὡς ἐσφαγμένον;\n  - 11:8–9, τὸ πτῶμα;\n  - 17:16 and 19:17–18, flesh eaten;\n  - 14:13, ἀνάπαυσις.\n  - **V** (BODY-MAP 4.7)\n- *Operation:* DENARRATE (T3). The slain lamb standing alive becomes a lamb that is eaten only once dead. The rest that keeps one from becoming a corpse is 14:13's rest of the dead in the Lord."
+    },
+    {
+      "unit": 61,
+      "classification": "A Revelation operation, read and checked",
+      "line": 492,
+      "endLine": 503,
+      "reading": "**61.** Two will rest on a couch (ϭⲗⲟϭ); one will die, one will live. Salome: who are you, man, that you have come up on my couch and eaten from my table? I am the one who comes from the undivided; I was given some of the things of my Father. — I am your disciple. — When one becomes undivided, one is filled with light; when divided, filled with darkness. **[R]**\n- *Innocent:* Luke 17:34.\n- *Revelation:* the letter to Thyatira.\n  - 2:18, ὁ Υἱὸς τοῦ Θεοῦ;\n  - 2:20, the woman who teaches φαγεῖν εἰδωλόθυτα;\n  - 2:22, βάλλω αὐτὴν εἰς κλίνην;\n  - 2:23, her children killed ἐν θανάτῳ;\n  - 2:27–28, ὡς κἀγὼ εἴληφα παρὰ τοῦ Πατρός μου, καὶ δώσω αὐτῷ τὸν ἀστέρα τὸν πρωϊνόν.\n  - **V** (BODY-MAP 4.10)\n- *Operation:* DENARRATE and INVERT. The whole Thyatira letter stands behind this one saying. The order of the letter is kept: a woman, her bed, eating at her table, death, and the speaker's \"as I received from my Father\", then light (the morning star). Thomas turns it. The woman in Thomas is not cast on the bed; she asks who has come up on hers, and becomes a disciple. \"Given of the things of my Father\" is 2:28's \"as I received from my Father\", and the light that fills the undivided is 2:28's morning star.\n- *Strength:* among the strongest units so far. One letter, in its own order, inside one saying."
+    },
+    {
+      "unit": 62,
+      "classification": "A Revelation operation, read and checked",
+      "line": 504,
+      "endLine": 508,
+      "reading": "**62.** I tell my mysteries (ⲙⲩⲥⲧⲏⲣⲓⲟⲛ) to those worthy of my mysteries. Do not let your left hand know what your right hand does. **[R]**\n- *Innocent:* Mark 4:11; Matt 6:3.\n- *Revelation:* 1:20, τὸ μυστήριον τῶν ἑπτὰ ἀστέρων οὓς εἶδες ἐπὶ τῆς δεξιᾶς μου; 10:7, ἐτελέσθη τὸ μυστήριον τοῦ Θεοῦ; 10:2, τὸν πόδα αὐτοῦ τὸν δεξιὸν ἐπὶ τῆς θαλάσσης, τὸν δὲ εὐώνυμον ἐπὶ τῆς γῆς (Revelation's only left). **V**\n- *Operation:* KEEP and INWARD. Revelation's mystery is in the right hand (1:20). Thomas tells the mystery and keeps the right hand's act from the left. The right and the left together, once in Revelation, are the angel with the little scroll (10:2), the angel who says the mystery will be finished (10:7)."
+    },
+    {
+      "unit": 63,
+      "classification": "A Revelation operation, read and checked",
+      "line": 509,
+      "endLine": 516,
+      "reading": "**63.** A rich man (ⲡⲗⲟⲩⲥⲓⲟⲥ) with much money says: I will use my money to sow, reap, plant, and fill my storehouses with fruit, so that I lack nothing. That was his thinking in his heart, and that night he died. Whoever has ears. **[R]**\n- *Innocent:* Luke 12:16–21.\n- *Revelation:* 3:17, Πλούσιός εἰμι … καὶ οὐδὲν χρείαν ἔχω; 18:7–8, ἐν τῇ καρδίᾳ αὐτῆς λέγει ὅτι Κάθημαι βασίλισσα … διὰ τοῦτο ἐν μιᾷ ἡμέρᾳ ἥξουσιν αἱ πληγαὶ αὐτῆς, θάνατος; the ear refrain. **V**\n- *Operation:* KEEP. Three Revelation members with the Lukan parable:\n  - \"so that I lack nothing\" is Laodicea's οὐδὲν χρείαν ἔχω (Luke has \"take your rest, eat, drink\");\n  - the saying in the heart, then sudden death, is Babylon's (18:7–8);\n  - the refrain closes it, as it closes a letter."
+    },
+    {
+      "unit": 64,
+      "classification": "A Revelation operation, read and checked",
+      "line": 517,
+      "endLine": 520,
+      "reading": "**64.** The supper, the guests, the merchants (ⲉⲙⲡⲟⲣⲟⲥ) and buyers shut out. **[R]**\n- *Revelation:* 19:7–9; 18:3, 11, 15, 23; 13:17; 21:27. **V** (BODY-MAP §3.5)\n- *Operation:* KEEP and INVERT. Revelation's merchants lose their buyers, and its supper is a wedding. Thomas's supper turns on buying and shuts the merchants out."
+    },
+    {
+      "unit": 65,
+      "classification": "A Revelation operation, read and checked",
+      "line": 521,
+      "endLine": 525,
+      "reading": "**65.** A good man had a vineyard and gave it to tenants. He sent a servant for its fruit; they beat him. He sent another; they beat him. He sent his son; they killed him. Whoever has ears. **[R]**\n- *Innocent:* Mark 12:1–9.\n- *Revelation:* 14:18–20, the vine of the earth; 11:7–8, the witnesses killed; 5:9, ἐσφάγης; the ear refrain. **V**\n- *Operation:* KEEP (the refrain closing a parable). The parable is Mark's, without Mark's ending. Thomas stops at the killing and the ear, as a letter stops at the ear."
+    },
+    {
+      "unit": 66,
+      "classification": "None located",
+      "line": 526,
+      "endLine": 530,
+      "reading": "**66.** Show me the stone the builders rejected: it is the cornerstone.\n- *Innocent:* Ps 117:22 LXX; Mark 12:10.\n- *Revelation:* 21:14, 19, the foundations of precious stone; 2:17, ψῆφον λευκήν. **V**\n- *Operation:* none beyond stones. The Psalm carries it."
+    },
+    {
+      "unit": 67,
+      "classification": "A Revelation operation, read and checked",
+      "line": 531,
+      "endLine": 536,
+      "reading": "**67.** Whoever knows the all but lacks (ϭⲣⲱϩ) in themselves lacks everything. **[new]**\n- *Innocent:* \"know yourself\" (#1821, Philo's room).\n- *Revelation:* 3:17, Laodicea, οὐδὲν χρείαν ἔχω, καὶ οὐκ οἶδας ὅτι σὺ εἶ ὁ ταλαίπωρος … καὶ πτωχὸς καὶ τυφλὸς καὶ γυμνός. **V**\n- *Operation:* INVERT and INWARD. Laodicea needs nothing and does not know it lacks everything. Thomas: knowing all while lacking in oneself is lacking everything. The same not-knowing and the same lack, turned from a church's boast into a condition of the self.\n- *Note:* Laodicea again. 63 and 67 hold it on either side of the supper."
+    },
+    {
+      "unit": 68,
+      "classification": "A Revelation operation, read and checked",
+      "line": 537,
+      "endLine": 541,
+      "reading": "**68.** Blessed are you when you are hated and persecuted, and they will find no place (ⲧⲟⲡⲟⲥ) where they have persecuted you. **[new]**\n- *Innocent:* Matt 5:10–11; Luke 6:22.\n- *Revelation:* 12:13, ὁ δράκων … ἐδίωξεν τὴν γυναῖκα; 12:8, οὐδὲ τόπος εὑρέθη αὐτῶν ἔτι ἐν τῷ οὐρανῷ; 20:11, καὶ τόπος οὐχ εὑρέθη αὐτοῖς; 12:6 and 14, the woman's τόπος prepared in the desert. **V**\n- *Operation:* KEEP. The member the Synoptic beatitude lacks is \"no place will be found\", and it is Revelation's, twice (12:8; 20:11), in the same chapter as the persecution (12:13). In Revelation the dragon and his angels lose their place, and the persecuted woman is given hers. Thomas gives the persecuted the blessing and leaves the persecutors with no place."
+    },
+    {
+      "unit": 69,
+      "classification": "A Revelation operation, read and checked",
+      "line": 542,
+      "endLine": 547,
+      "reading": "**69.** Blessed are those persecuted in their heart; they have truly known the Father. Blessed are the hungry, for the belly of the one who desires will be filled. **[new]**\n- *Innocent:* Matt 5:6, 8, 10; Luke 6:21.\n- *Revelation:* 7:16, οὐ πεινάσουσιν ἔτι; 12:13. **V**\n- *Operation:* INWARD. The persecution moves to the heart. The hunger that ends for the multitude in white (7:16) is the belly filled.\n- *Status:* thin; the beatitudes carry it."
+    },
+    {
+      "unit": 70,
+      "classification": "A Revelation operation, read and checked",
+      "line": 548,
+      "endLine": 553,
+      "reading": "**70.** If you bring forth (ϫⲡⲉ-, give birth to) what is in you, what you have will save you; if you do not have it in you, what you do not have in you will kill you. **[new]** (#1821's residue)\n- *Innocent:* none located (#1821, T7.5).\n- *Revelation:* 12:2, ἐν γαστρὶ ἔχουσα, καὶ κράζει ὠδίνουσα καὶ βασανιζομένη τεκεῖν; 12:5, καὶ ἔτεκεν υἱόν … καὶ ἡρπάσθη τὸ τέκνον αὐτῆς πρὸς τὸν Θεόν. **V**\n- *Operation:* INWARD, as reading. The Coptic verb is the verb of birth. Revelation's woman has a child within her, gives birth, and the child is caught up and saved from the dragon. Thomas makes it the reader's: bring to birth what is in you, and it will save you.\n- *Status:* a reading, offered for the residue. #1821 (T7.7b) read 70 as the compositional purpose of the book in one sentence. If this reading holds, the purpose is Revelation 12 turned inward."
+    },
+    {
+      "unit": 71,
+      "classification": "A Revelation operation, read and checked",
+      "line": 554,
+      "endLine": 559,
+      "reading": "**71.** I will destroy [this] house, and no one will be able to build it [again]. **[new]**\n- *Innocent:* Mark 14:58; John 2:19 (the temple destroyed and raised in three days).\n- *Revelation:* 11:1–2, the temple measured, the outer court given to the nations to trample; 21:22, Καὶ ναὸν οὐκ εἶδον ἐν αὐτῇ. **V**\n- *Operation:* INVERT. John and Mark have the temple destroyed and rebuilt. Thomas has it destroyed and never rebuilt. That is Revelation's end-state: the city has no temple (21:22).\n- *Left over:* lacunose. **M**"
+    },
+    {
+      "unit": 72,
+      "classification": "None located",
+      "line": 560,
+      "endLine": 564,
+      "reading": "**72.** Someone: tell my brothers to divide my father's possessions with me. Who made me a divider? He turned to his disciples: I am not a divider, am I?\n- *Innocent:* Luke 12:13–14.\n- *Revelation:* none located.\n- *Left over:* the saying. Its \"divider\" stands with 61's \"undivided\" (reading)."
+    },
+    {
+      "unit": 73,
+      "classification": "None located",
+      "line": 565,
+      "endLine": 569,
+      "reading": "**73.** The harvest is great but the workers are few; beg the Lord to send workers to the harvest.\n- *Innocent:* Matt 9:37–38.\n- *Revelation:* 14:15, ἐξηράνθη ὁ θερισμὸς τῆς γῆς. **V**\n- *Operation:* none beyond the harvest. Synoptic."
+    },
+    {
+      "unit": 74,
+      "classification": "None located",
+      "line": 570,
+      "endLine": 575,
+      "reading": "**74.** Lord, there are many around the drinking trough, but nothing in the well. (#1821's residue)\n- *Innocent:* none located; Origen, *Contra Celsum* 8.15, quotes a near form (**M**).\n- *Revelation:* 7:17 and 21:6, the springs of the water of life; 9:1–2, τὸ φρέαρ τῆς ἀβύσσου. **V**\n- *Operation:* none located.\n- *Left over:* the saying. The Coptic word is uncertain (ϣⲱⲛⲉ as written; ϣⲱⲧⲉ \"well\" by emendation). **M**"
+    },
+    {
+      "unit": 75,
+      "classification": "A Revelation operation, read and checked",
+      "line": 576,
+      "endLine": 579,
+      "reading": "**75.** Many stand at the door, but the solitary will enter the bridal chamber. **[R]**\n- *Revelation:* 3:20; 19:7–9. **V** (BODY-MAP §3.5)\n- *Operation:* INVERT. Revelation's one stands at the door and knocks. Thomas's many stand at the door outside."
+    },
+    {
+      "unit": 76,
+      "classification": "A Revelation operation, read and checked",
+      "line": 580,
+      "endLine": 583,
+      "reading": "**76.** The merchant with cargo (ⲫⲟⲣⲧⲓⲟⲛ) sells it and buys the one pearl; treasure where no moth comes near to eat and no worm destroys. **[R]**\n- *Revelation:* 18:11–12, the γόμος and μαργαριτῶν no one buys; 21:21, ἐξ ἑνὸς μαργαρίτου. **V** (BODY-MAP 4.11)\n- *Operation:* INVERT. Revelation's merchants weep over cargo no one buys. Thomas's merchant sells the cargo and keeps the one pearl, which Revelation makes into the gates."
+    },
+    {
+      "unit": 77,
+      "classification": "A Revelation operation, read and checked",
+      "line": 584,
+      "endLine": 591,
+      "reading": "**77.** I am the light over all. I am the all; the all came forth from me and the all reached me. Split wood, I am there; lift the stone, you will find me there. **[R]**\n- *Innocent:* John 8:12; Eccl 10:9 (wood and stone; #1821); Wis 7.\n- *Revelation:* 1:8 and 22:13, Ἐγώ εἰμι τὸ Ἄλφα καὶ τὸ Ὦ … ἡ ἀρχὴ καὶ τὸ τέλος; 4:11, σὺ ἔκτισας τὰ πάντα; 21:5, καινὰ ποιῶ πάντα; 21:23, the light of the city. **V**\n- *Operation:* INWARD (T3).\n  - The I-am of beginning and end becomes \"the all came forth from me and reached me\", which is Alpha and Omega stated as a path.\n  - The light over the city becomes the light over all.\n  - The presence moves into wood and stone, the materials of the idols Revelation condemns (9:20, τὰ εἴδωλα … τὰ λίθινα καὶ τὰ ξύλινα). This is an INVERT within the INWARD."
+    },
+    {
+      "unit": 78,
+      "classification": "A Revelation operation, read and checked",
+      "line": 592,
+      "endLine": 595,
+      "reading": "**78.** Why have you come out to the field? To see a reed shaken by the wind, and a person in soft garments like your kings and great ones (ⲙⲉⲅⲓⲥⲧⲁⲛⲟⲥ)? They wear soft garments and cannot know the truth. **[new]**\n- *Revelation:* 6:15; 17:3–4; 18:16, 23; 11:1 and 21:15 (the reed). **V** (BODY-MAP §3.3; μεγιστάν only Mark 6:21, Rev 6:15, 18:23)\n- *Operation:* KEEP and INVERT. The pair of kings and great ones is Revelation's, added to the saying about John. The clothed figure seen in the desert is Revelation's harlot."
+    },
+    {
+      "unit": 79,
+      "classification": "A Revelation operation, read and checked",
+      "line": 596,
+      "endLine": 601,
+      "reading": "**79.** A woman in the crowd: blessed the womb that bore you and the breasts that fed you. He: blessed those who have heard the word (ⲗⲟⲅⲟⲥ) of the Father and kept it in truth. Days will come when you will say: blessed the womb that has not conceived and the breasts that have not given milk. **[new]**\n- *Innocent:* Luke 11:27–28; 23:29.\n- *Revelation:* 1:3 and 22:7, μακάριος ὁ τηρῶν τοὺς λόγους; 12:2, ἐν γαστρὶ ἔχουσα; 19:13, ὁ Λόγος τοῦ Θεοῦ. **V** (BODY-MAP 4.4)\n- *Operation:* KEEP. The womb is kept, and the blessing moves from it to hearing and keeping the word: Revelation's first makarism. The woman bearing in Revelation 12 stands behind the womb, and the \"days will come\" is the barren blessing.\n- *Status:* Luke carries both halves. Revelation carries the makarism's form."
+    },
+    {
+      "unit": 80,
+      "classification": "A Revelation operation, read and checked",
+      "line": 602,
+      "endLine": 605,
+      "reading": "**80.** Whoever has known the world has found the body (ⲥⲱⲙⲁ); whoever has found the body, the world is not worthy of them. **[R]**\n- *Revelation:* 11:8–9 (the bodies in the street; 56 has πτῶμα where 80 has σῶμα); 18:13, σωμάτων, Revelation's only σῶμα, in the cargo list: bodies and souls of men. **V**\n- *Operation:* DENARRATE (T3, with 56). 56 and 80 are the one saying twice. The second takes σῶμα, which in Revelation occurs only among Babylon's cargo (18:13). The world known is the market that sells bodies."
+    },
+    {
+      "unit": 81,
+      "classification": "A Revelation operation, read and checked",
+      "line": 653,
+      "endLine": 657,
+      "reading": "**81.** Whoever has become rich (ⲣ̄ⲣⲙ̄ⲙⲁⲟ), let them reign (ⲣ̄ⲣ̄ⲣⲟ); whoever has power (ⲇⲩⲛⲁⲙⲓⲥ), let them renounce. **[new]** (T3.5 b pairs it with 3:17; #1821's Revelation class does not hold 81)\n- *Innocent:* 1 Cor 4:8 (#1821, T7.6).\n- *Revelation:* 3:17, Πλούσιός εἰμι; 3:21, καθίσαι μετ’ ἐμοῦ ἐν τῷ θρόνῳ μου; 5:12, λαβεῖν τὴν δύναμιν καὶ πλοῦτον. **V**\n- *Operation:* INVERT (the reverse horn, T3.5). Revelation gives the throne to the conqueror and calls the rich poor. Thomas gives rule to the rich, then has power renounced."
+    },
+    {
+      "unit": 82,
+      "classification": "A Revelation operation, read and checked",
+      "line": 658,
+      "endLine": 662,
+      "reading": "**82.** Whoever is near me is near the fire; whoever is far from me is far from the kingdom. **[new]**\n- *Innocent:* the agraphon in Origen, *Hom. in Jer.* 20.3 (**M**).\n- *Revelation:* 1:14–15, οἱ ὀφθαλμοὶ αὐτοῦ ὡς φλὸξ πυρός, καὶ οἱ πόδες αὐτοῦ … ὡς ἐν καμίνῳ πεπυρωμένης; 2:18; 3:15–16, ζεστός. **V**\n- *Operation:* KEEP, as reading. The speaker of the letters is fire in eyes and feet. Nearness to the speaker is nearness to fire. Laodicea is rebuked for being neither hot nor cold."
+    },
+    {
+      "unit": 83,
+      "classification": "A Revelation operation, read and checked",
+      "line": 663,
+      "endLine": 666,
+      "reading": "**83.** Images are visible to people, and the light within them is hidden in the image of the Father's light. He will be revealed (ϭⲱⲗⲡ ⲉⲃⲟⲗ), and his image is hidden by his light. **[R]**\n- *Revelation:* 1:16, ἡ ὄψις αὐτοῦ ὡς ὁ ἥλιος φαίνει; 21:23; 13:14–15, the image (εἰκών) of the beast, given breath and speech. **V**\n- *Operation:* INVERT (T3). Revelation's image is the beast's, made visible and made to speak. Thomas's image is the human, with the light hidden inside it. Revelation's face shines like the sun. Thomas's Father's image is hidden by its own light. The verb of revelation, ϭⲱⲗⲡ ⲉⲃⲟⲗ, is held for the Father."
+    },
+    {
+      "unit": 84,
+      "classification": "A Revelation operation, read and checked",
+      "line": 667,
+      "endLine": 670,
+      "reading": "**84.** When you see your likeness you rejoice; but when you see your images that came into being before you, which neither die nor appear, how much you will bear. **[R]**\n- *Revelation:* 13:14–15, the image given πνεῦμα, which speaks and has those who do not worship it killed; 20:4, those who did not worship τὴν εἰκόνα. **V**\n- *Operation:* INVERT (T3). Revelation's image lives, speaks and kills. Thomas's images neither die nor appear, and seeing them is what must be borne."
+    },
+    {
+      "unit": 85,
+      "classification": "A Revelation operation, read and checked",
+      "line": 671,
+      "endLine": 676,
+      "reading": "**85.** Adam came from a great power (ⲇⲩⲛⲁⲙⲓⲥ) and a great wealth (ⲙⲛ̄ⲧⲣⲙ̄ⲙⲁⲟ), and he was not worthy (ⲁⲝⲓⲟⲥ) of you; had he been worthy, he would not have tasted death. **[new]**\n- *Innocent:* Gen 2–3 (#1821).\n- *Revelation:* 5:12, Ἄξιός ἐστιν τὸ Ἀρνίον τὸ ἐσφαγμένον λαβεῖν τὴν δύναμιν καὶ πλοῦτον. **V**\n- *Operation:* INVERT. Revelation's slain Lamb is worthy to receive power and wealth. Thomas's Adam came out of power and wealth and was not worthy. The three members are worthy, power, wealth, the δύναμις and πλοῦτος of the hymn in the same order. The worthy one who died is turned into the unworthy one who tasted death.\n- *Strength:* among the firmest. Three members, in one configuration, against a single verse."
+    },
+    {
+      "unit": 86,
+      "classification": "A Revelation operation, read and checked",
+      "line": 677,
+      "endLine": 681,
+      "reading": "**86.** Foxes have holes and birds have nests, but the son of man has no place to lay his head and rest. **[new]**\n- *Innocent:* Matt 8:20; Luke 9:58.\n- *Revelation:* 1:13–14 and 14:14, ὅμοιον υἱὸν ἀνθρώπου, each with his head (white; crowned with gold); 14:11 and 14:13, rest and no rest. **V** (BODY-MAP 4.2)\n- *Operation:* INVERT, as reading. Revelation's son of man is shown with his head honoured. Thomas's has nowhere to lay it. Thomas adds \"and rest\", which the Q saying lacks, and rest is Revelation's word (14:13)."
+    },
+    {
+      "unit": 87,
+      "classification": "A Revelation operation, read and checked",
+      "line": 682,
+      "endLine": 686,
+      "reading": "**87.** Wretched (ⲧⲁⲗⲁⲓⲡⲱⲣⲟⲛ) is the body that depends on a body, and wretched (ⲧⲁⲗⲁⲓⲡⲱⲣⲟⲥ) is the soul that depends on these two. **[new]**\n- *Innocent:* Philo (#1821; one of the three Philo-only units); Rom 7:24, Ταλαίπωρος ἐγὼ ἄνθρωπος … ἐκ τοῦ σώματος τοῦ θανάτου τούτου.\n- *Revelation:* 3:17, σὺ εἶ ὁ ταλαίπωρος. **V**\n- *Operation:* INWARD. ταλαίπωρος occurs only at Rev 3:17 and Rom 7:24. Laodicea's wretchedness is moved into the body and the soul. Paul's sentence already sets it with the body. Thomas, Paul and Revelation stand at one word."
+    },
+    {
+      "unit": 88,
+      "classification": "A Revelation operation, read and checked",
+      "line": 687,
+      "endLine": 690,
+      "reading": "**88.** The angels (ⲁⲅⲅⲉⲗⲟⲥ) and the prophets (ⲡⲣⲟⲫⲏⲧⲏⲥ) will come to you and give you what is yours. You, give them what you have, and say to yourselves: when will they come and take what is theirs? **[R]**\n- *Revelation:* 22:9, σύνδουλός σού εἰμι καὶ τῶν ἀδελφῶν σου τῶν προφητῶν (the angel and the prophets as one company); 22:6, ἀπέστειλεν τὸν ἄγγελον αὐτοῦ; 22:12, ἀποδοῦναι ἑκάστῳ; 22:20, Ἔρχου. **V**\n- *Operation:* KEEP (T3). Revelation's close pairs the angel with the prophets, and promises to give each what is theirs. Thomas has the angels and prophets come to give, and the hearers wait for them to come, the close's \"come\"."
+    },
+    {
+      "unit": 89,
+      "classification": "A Revelation operation, read and checked",
+      "line": 691,
+      "endLine": 694,
+      "reading": "**89.** Why do you wash the outside of the cup? The one who made the inside also made the outside. **[new]**\n- *Revelation:* 5:1, βιβλίον γεγραμμένον ἔσωθεν καὶ ὄπισθεν; 17:4, ποτήριον χρυσοῦν … γέμον. **V** (BODY-MAP 4.12)\n- *Operation:* INVERT, as reading. The cup full within is the harlot's. The scroll written inside and out is the Lamb's. Thomas joins inside and outside as one making."
+    },
+    {
+      "unit": 90,
+      "classification": "A weak reading or a candidate",
+      "line": 695,
+      "endLine": 699,
+      "reading": "**90.** Come to me, for my yoke is easy and my lordship gentle, and you will find rest (ⲁⲛⲁⲡⲁⲩⲥⲓⲥ) for yourselves.\n- *Innocent:* Matt 11:28–30; Sir 51:26–27.\n- *Revelation:* 2:24, οὐ βάλλω ἐφ’ ὑμᾶς ἄλλο βάρος (Thyatira); 14:13, ἀναπαήσονται; 22:17, Ἔρχου. **V**\n- *Operation:* reading, weak. Matthew and Sirach carry it."
+    },
+    {
+      "unit": 91,
+      "classification": "A Revelation operation, read and checked",
+      "line": 700,
+      "endLine": 704,
+      "reading": "**91.** Tell us who you are, so that we may believe in you. You test the face of sky and earth, and you have not known the one who is before you, and you do not know how to test this moment (ⲕⲁⲓⲣⲟⲥ). **[new]**\n- *Innocent:* Luke 12:54–56.\n- *Revelation:* 1:3 and 22:10, ὁ γὰρ καιρὸς ἐγγύς; 20:11, ἀπὸ τοῦ προσώπου; 2:2, ἐπείρασας τοὺς λέγοντας ἑαυτοὺς ἀποστόλους (Ephesus tests). **V**\n- *Operation:* MODE. Revelation's καιρός is near. Thomas's is here, and missed. The one \"before you\" is the speaker present, where Revelation's is coming. The question \"who are you\" is 43's."
+    },
+    {
+      "unit": 92,
+      "classification": "A Revelation operation, read and checked",
+      "line": 705,
+      "endLine": 709,
+      "reading": "**92.** Seek and you will find. But what you asked me about in those days I did not tell you then; now I wish to tell it, and you do not seek it. **[new]**\n- *Innocent:* Matt 7:7; John 16:4–5, 12.\n- *Revelation:* 10:4, Σφράγισον ἃ ἐλάλησαν αἱ ἑπτὰ βρονταί, καὶ μὴ αὐτὰ γράψῃς; 22:10, Μὴ σφραγίσῃς τοὺς λόγους τῆς προφητείας τοῦ βιβλίου τούτου. **V**\n- *Operation:* MODE. Revelation itself moves from sealing (10:4) to unsealing (22:10). Thomas states that move as the speaker's: not told then, told now. The opening of 23:21 (the unwritten thunders) appears here as speech withheld and then offered, with no one asking."
+    },
+    {
+      "unit": 93,
+      "classification": "A Revelation operation, read and checked",
+      "line": 710,
+      "endLine": 714,
+      "reading": "**93.** Do not give what is holy to the dogs, lest they throw it on the dung heap; do not throw pearls to swine, lest they […]. **[R]**\n- *Innocent:* Matt 7:6.\n- *Revelation:* 22:15, ἔξω οἱ κύνες; 21:21, μαργαρῖται. **V**\n- *Operation:* KEEP (T3). The dogs outside the city and the pearls of its gates."
+    },
+    {
+      "unit": 94,
+      "classification": "A Revelation operation, read and checked",
+      "line": 715,
+      "endLine": 720,
+      "reading": "**94.** Whoever seeks will find; whoever knocks, it will be opened to them. **[new]**\n- *Innocent:* Matt 7:7–8.\n- *Revelation:* 3:20, ἕστηκα ἐπὶ τὴν θύραν καὶ κρούω· ἐάν τις … ἀνοίξῃ τὴν θύραν; 3:8, θύραν ἠνεῳγμένην, ἣν οὐδεὶς δύναται κλεῖσαι. **V**\n- *Operation:* INVERT, as reading. In Revelation the speaker knocks and the hearer opens. In Thomas the hearer knocks and is opened to.\n- *Status:* Matthew carries the saying."
+    },
+    {
+      "unit": 95,
+      "classification": "A weak reading or a candidate",
+      "line": 721,
+      "endLine": 725,
+      "reading": "**95.** If you have money, do not lend at interest, but give it to one from whom you will not get it back.\n- *Innocent:* Luke 6:34–35; Exod 22:24.\n- *Revelation:* 3:18, ἀγοράσαι παρ’ ἐμοῦ; 22:17, λαβέτω ὕδωρ ζωῆς δωρεάν. **V**\n- *Operation:* reading, weak. Revelation's buying from the speaker and its water given freely."
+    },
+    {
+      "unit": 96,
+      "classification": "A Revelation operation, read and checked",
+      "line": 726,
+      "endLine": 730,
+      "reading": "**96.** The kingdom of the Father is like a woman who took a little leaven, hid it in dough, and made large loaves. Whoever has ears. **[R]**\n- *Innocent:* Matt 13:33.\n- *Revelation:* the refrain; 12:1, the woman. **V**\n- *Operation:* KEEP (the refrain closes it). Thomas's 96–98 are three kingdom parables, two with a woman, closing as a letter closes."
+    },
+    {
+      "unit": 97,
+      "classification": "A weak reading or a candidate",
+      "line": 731,
+      "endLine": 736,
+      "reading": "**97.** The kingdom of the Father is like a woman carrying a jar full of meal on a long road. The handle broke and the meal poured out behind her on the road. She did not know; she had noticed no trouble. When she reached her house she set the jar down and found it empty. (#1821's residue)\n- *Innocent:* none located.\n- *Revelation:* 3:17, καὶ οὐκ οἶδας; 18:13, σεμίδαλιν in the cargo; 12:6, 14, the woman on her way into the desert. **V**\n- *Operation:* reading only. Loss unnoticed until the end (\"she did not know\") is the Laodicea condition (οὐκ οἶδας). Nothing else in Revelation stands under the parable.\n- *Left over:* the parable. It stays residue."
+    },
+    {
+      "unit": 98,
+      "classification": "A Revelation operation, read and checked",
+      "line": 737,
+      "endLine": 741,
+      "reading": "**98.** The kingdom of the Father is like someone who wanted to kill a powerful one (ⲙⲉⲅⲓⲥⲧⲁⲛⲟⲥ). At home he drew the sword (ⲥⲏϥⲉ) and thrust it into the wall to know whether his hand would be strong; then he killed the powerful one. **[R]**\n- *Revelation:* 6:15 and 18:23, οἱ μεγιστᾶνες; 19:15, 21, the sword from the mouth that kills the kings' armies; 19:18, σάρκας ἰσχυρῶν. **V**\n- *Operation:* DENARRATE (T3). Revelation's battle against the kings and great ones becomes one person's preparation and one killing.\n- *Note:* Thomas uses μεγιστάν twice (78, 98). It is a word the New Testament has only at Mark 6:21 and Rev 6:15 and 18:23."
+    },
+    {
+      "unit": 99,
+      "classification": "A weak reading or a candidate",
+      "line": 742,
+      "endLine": 746,
+      "reading": "**99.** The disciples: your brothers and your mother are standing outside. Those here who do the will of my Father are my brothers and my mother; they will enter the kingdom of my Father.\n- *Innocent:* Mark 3:31–35.\n- *Revelation:* 22:14, μακάριοι οἱ πλύνοντες τὰς στολὰς … ἵνα … τοῖς πυλῶσιν εἰσέλθωσιν εἰς τὴν πόλιν; 12:17, τῶν λοιπῶν τοῦ σπέρματος αὐτῆς, τῶν τηρούντων τὰς ἐντολάς. **V**\n- *Operation:* reading, weak. Revelation's mother (12) has \"the rest of her seed\" who keep the commandments. Thomas's mother stands outside, and the kin are those who do the will."
+    },
+    {
+      "unit": 100,
+      "classification": "A Revelation operation, read and checked",
+      "line": 747,
+      "endLine": 752,
+      "reading": "**100.** They showed Jesus a gold coin and said: Caesar's people demand taxes from us. He said: give Caesar what is Caesar's, give God what is God's, and give me what is mine. **[new]**\n- *Innocent:* Mark 12:13–17.\n- *Revelation:* 13:16–17, ἵνα μή τις δύνηται ἀγοράσαι ἢ πωλῆσαι εἰ μὴ ὁ ἔχων τὸ χάραγμα; 3:18, χρυσίον; 22:3, ὁ θρόνος τοῦ Θεοῦ καὶ τοῦ Ἀρνίου. **V**\n- *Operation:* reading. Thomas adds a third term to the Synoptic pair: \"give me what is mine\". Revelation's throne is God's and the Lamb's (22:3), two claimants on one seat. The coin is gold (the Synoptic coin is a denarius), and the buying power belongs to the beast.\n- *Status:* moderate. The third term is Thomas's. Revelation supplies a second claimant beside God."
+    },
+    {
+      "unit": 101,
+      "classification": "A Revelation operation, read and checked",
+      "line": 778,
+      "endLine": 782,
+      "reading": "**101.** Whoever does not hate father and mother as I do cannot be my disciple, and whoever does [not] love father and mother as I do cannot be my disciple. For my mother […], but my true mother gave me life (ⲡⲱⲛϩ). **[new]**\n- *Innocent:* Luke 14:26 (with 55).\n- *Revelation:* two women. The woman of 12:1–5 bears the male child, who is caught up to God and lives. The woman of 17:5 is Η ΜΗΤΗΡ ΤΩΝ ΠΟΡΝΩΝ. **V**\n- *Operation:* INWARD, as reading. Thomas has two mothers, one hated and one true, who gives life. Revelation has two women, the mother of the child who is saved and the mother of harlots. 105 (the son of a harlot) stands four sayings on."
+    },
+    {
+      "unit": 102,
+      "classification": "None located",
+      "line": 783,
+      "endLine": 788,
+      "reading": "**102.** Woe to the Pharisees: they are like a dog sleeping in the cattle's manger, which neither eats nor lets the cattle eat. (#1821's residue)\n- *Innocent:* Aesop (not seated).\n- *Revelation:* 22:15, ἔξω οἱ κύνες; οὐαί (8:13). **V**\n- *Operation:* none beyond the dog and the woe.\n- *Left over:* the fable. It stays residue."
+    },
+    {
+      "unit": 103,
+      "classification": "A Revelation operation, read and checked",
+      "line": 789,
+      "endLine": 793,
+      "reading": "**103.** Blessed the one who knows where the robbers will come in, so as to rise, gather their kingdom, and gird their loins before they come. **[new]**\n- *Innocent:* Luke 12:39; Matt 24:43.\n- *Revelation:* 3:3 and 16:15, ὡς κλέπτης; 1:13, περιεζωσμένον. **V** (BODY-MAP 3.7)\n- *Operation:* KEEP, with 21. Thomas's second thief saying keeps the watch and the girding. Revelation girds at the breasts, Thomas at the loins."
+    },
+    {
+      "unit": 104,
+      "classification": "A Revelation operation, read and checked",
+      "line": 794,
+      "endLine": 797,
+      "reading": "**104.** Come, let us pray and fast today. What sin have I done, or in what have I been overcome? When the bridegroom (ⲛⲩⲙⲫⲓⲟⲥ) leaves the bridal chamber (ⲛⲩⲙⲫⲱⲛ), then let them fast and pray. **[R]**\n- *Revelation:* 18:23, φωνὴ νυμφίου καὶ νύμφης οὐ μὴ ἀκουσθῇ ἐν σοὶ ἔτι; 19:7. **V** (BODY-MAP §3.5)\n- *Operation:* KEEP. The bridegroom's absence, in Babylon's ending and in Thomas's fasting."
+    },
+    {
+      "unit": 105,
+      "classification": "A Revelation operation, read and checked",
+      "line": 798,
+      "endLine": 801,
+      "reading": "**105.** Whoever knows father and mother will be called the son of a harlot (ⲡⲟⲣⲛⲏ). **[new]**\n- *Revelation:* 17:5, Η ΜΗΤΗΡ ΤΩΝ ΠΟΡΝΩΝ. **V** (BODY-MAP §3.4)\n- *Operation:* INVERT. Thomas's only πόρνη, beside 101's two mothers."
+    },
+    {
+      "unit": 106,
+      "classification": "A Revelation operation, read and checked",
+      "line": 802,
+      "endLine": 806,
+      "reading": "**106.** When you make the two one, you will become sons of man (ϣⲏⲣⲉ ⲙ̄ⲡⲣⲱⲙⲉ), and when you say \"mountain, move\", it will move. **[new]**\n- *Innocent:* Matt 17:20; Eph 2:14–15.\n- *Revelation:* 1:13 and 14:14, ὅμοιον υἱὸν ἀνθρώπου; 6:14, πᾶν ὄρος … ἐκ τῶν τόπων αὐτῶν ἐκινήθησαν. **V**\n- *Operation:* INWARD. The one like a son of man becomes what the unified become. The mountain moved under the sixth seal moves at their word. 106 repeats 48 and 22: the two made one, the mountain moved."
+    },
+    {
+      "unit": 107,
+      "classification": "A Revelation operation, read and checked",
+      "line": 807,
+      "endLine": 812,
+      "reading": "**107.** The kingdom is like a shepherd with a hundred sheep. One of them, the largest, went astray. He left the ninety-nine and sought the one until he found it. Having laboured, he said to the sheep: I love you more than the ninety-nine. **[new]**\n- *Innocent:* Luke 15:3–7; Matt 18:12–14.\n- *Revelation:* 7:17, τὸ Ἀρνίον … ποιμανεῖ αὐτούς; 3:9, Philadelphia, καὶ γνῶσιν ὅτι ἐγὼ ἠγάπησά σε; 2:3–4, Ephesus, κεκοπίακες … τὴν ἀγάπην σου τὴν πρώτην ἀφῆκες. **V**\n- *Operation:* KEEP, as reading. The Synoptic parable has no declaration of love and no \"largest\". Thomas adds the love said aloud to the one (Revelation's \"they will know that I have loved you\") and the labour (κοπιᾶν, Ephesus's word).\n- *Status:* moderate."
+    },
+    {
+      "unit": 108,
+      "classification": "A Revelation operation, read and checked",
+      "line": 813,
+      "endLine": 816,
+      "reading": "**108.** Whoever drinks from my mouth will become as I am, and I will become that person, and the hidden things will be revealed to them. **[R]**\n- *Revelation:* 10:9–10, the little scroll eaten, sweet in the mouth; 22:17, λαβέτω ὕδωρ ζωῆς; 1:16, the mouth. **V** (BODY-MAP 4.19)\n- *Operation:* INWARD. Revelation's seer eats the scroll from the angel's hand. Thomas's reader drinks from the speaker's mouth, and the two become each other. The hidden things revealed is 0's hidden words and 5's unveiling."
+    },
+    {
+      "unit": 109,
+      "classification": "A weak reading or a candidate",
+      "line": 817,
+      "endLine": 821,
+      "reading": "**109.** The kingdom is like someone with a hidden treasure in their field, not knowing it. At death it went to the son, who did not know either and sold the field. The buyer, ploughing, found the treasure and began to lend money at interest to whomever he wished.\n- *Innocent:* Matt 13:44.\n- *Revelation:* 3:17, οὐκ οἶδας; 13:17 and 18:11, buying and selling. **V**\n- *Operation:* reading, weak. Not knowing what one holds (Laodicea) runs through it. The lending at interest turns against 95."
+    },
+    {
+      "unit": 110,
+      "classification": "A Revelation operation, read and checked",
+      "line": 822,
+      "endLine": 825,
+      "reading": "**110.** Whoever has found the world and become rich, let them renounce the world. **[new]**\n- *Revelation:* 3:17; 18:3, 15, 19, οἱ ἔμποροι … ἐπλούτησαν. **V**\n- *Operation:* INVERT. The second half of 81. The merchants grew rich from Babylon and weep. The rich of Thomas renounce the world."
+    },
+    {
+      "unit": 111,
+      "classification": "A Revelation operation, read and checked",
+      "line": 826,
+      "endLine": 829,
+      "reading": "**111.** The heavens and the earth will be rolled up (ϭⲱⲗ) in your presence, and the living one from the living one will not see death. Does not Jesus say: whoever finds themselves, the world is not worthy of them? **[R]**\n- *Revelation:* 6:14, ὁ οὐρανὸς ἀπεχωρίσθη ὡς βιβλίον ἑλισσόμενον; 20:11, ἀπὸ τοῦ προσώπου ἔφυγεν ἡ γῆ καὶ ὁ οὐρανός; 2:11 and 20:6, the second death. **V** (BODY-MAP §3.6)\n- *Operation:* MODE. Revelation's end of heaven and earth, before the face on the throne, becomes an end \"in your presence\"."
+    },
+    {
+      "unit": 112,
+      "classification": "A Revelation operation, read and checked",
+      "line": 830,
+      "endLine": 834,
+      "reading": "**112.** Woe (ⲟⲩⲟⲉⲓ) to the flesh that depends on the soul; woe to the soul that depends on the flesh. **[new]**\n- *Innocent:* Philo (#1821).\n- *Revelation:* 8:13, Οὐαὶ οὐαὶ οὐαί; 12:12, οὐαὶ τὴν γῆν καὶ τὴν θάλασσαν; 18:10, 16, 19, Οὐαὶ οὐαί. **V**\n- *Operation:* INWARD. Revelation's double woes over the earth and over the city become a double woe over flesh and soul. With 87 (ταλαίπωρος), Thomas sets Revelation's two judgment words, the wretched and the woe, on the body."
+    },
+    {
+      "unit": 113,
+      "classification": "A Revelation operation, read and checked",
+      "line": 835,
+      "endLine": 839,
+      "reading": "**113.** When will the kingdom come? It will not come by watching for it. No one will say \"here it is\" or \"there it is\". The kingdom of the Father is spread out over the earth, and people do not see it. **[new]**\n- *Innocent:* Luke 17:20–21.\n- *Revelation:* 11:15, Ἐγένετο ἡ βασιλεία τοῦ κόσμου τοῦ Κυρίου ἡμῶν; 1:7, ὄψεται αὐτὸν πᾶς ὀφθαλμός; 21:1, γῆν καινήν. **V**\n- *Operation:* MODE and INVERT. Revelation's kingdom of the world comes at the seventh trumpet, and every eye will see. Thomas's kingdom is already spread over the earth, and no one sees it."
+    },
+    {
+      "unit": 114,
+      "classification": "A Revelation operation, read and checked",
+      "line": 840,
+      "endLine": 843,
+      "reading": "**114.** Simon Peter: let Mary leave us, for women are not worthy of life. Jesus: I myself will lead her to make her male (ϩⲟⲟⲩⲧ), so that she too may become a living spirit like you males. Every woman who makes herself male will enter the kingdom of heaven. **[R]**\n- *Revelation:* 12:5, ἔτεκεν υἱόν, ἄρσεν; 12:13, τὸν ἄρσενα (ἄρσεν only here in Revelation); 14:4, οἳ μετὰ γυναικῶν οὐκ ἐμολύνθησαν; 21:27, entry. **V**\n- *Operation:* INVERT (T3). Revelation's woman bears the male child, and its redeemed are those not defiled with women. Thomas's woman is made male herself, and enters. The book ends where Revelation's chapter 12 began: a woman, and a male."
+    }
+  ],
+  "members": [
+    {
+      "line": 138,
+      "columns": [
+        "ὅμοιον υἱὸν ἀνθρώπου (1:13)",
+        "—",
+        "86 (the son of man with no place for his head); 106 (the two made one become sons of man)"
+      ]
+    },
+    {
+      "line": 139,
+      "columns": [
+        "ἐνδεδυμένον ποδήρη, robe to the feet (1:13)",
+        "vesture",
+        "37: the garments taken off and put under the feet"
+      ]
+    },
+    {
+      "line": 140,
+      "columns": [
+        "ζώνην χρυσᾶν at the breasts (1:13)",
+        "vesture",
+        "none. The breasts are there without the sash: 22 (infants nursing), 79 (the breasts that fed you)"
+      ]
+    },
+    {
+      "line": 141,
+      "columns": [
+        "head, hair white as wool (1:14)",
+        "body, colour of age",
+        "86: no place to lay the head. Hair: none in Thomas (**V**, seat)"
+      ]
+    },
+    {
+      "line": 142,
+      "columns": [
+        "eyes as flame of fire (1:14; 19:12)",
+        "body",
+        "the eyes are the hearer's (17, 22, 26). The fire stands next to the speaker: 82, \"whoever is near me is near the fire\""
+      ]
+    },
+    {
+      "line": 143,
+      "columns": [
+        "feet like burnished bronze (1:15)",
+        "body",
+        "22, a foot for a foot; 37, under your feet"
+      ]
+    },
+    {
+      "line": 144,
+      "columns": [
+        "voice as of many waters (1:15)",
+        "body",
+        "the hearer's ear instead (the refrain ×6; 33), and the spring drunk (13)"
+      ]
+    },
+    {
+      "line": 145,
+      "columns": [
+        "seven stars in the right hand (1:16, 20)",
+        "insignia",
+        "62: the mystery, and the right hand's act kept from the left. Stars: none in Thomas (**V**)"
+      ]
+    },
+    {
+      "line": 146,
+      "columns": [
+        "the sword out of the mouth (1:16; 19:15)",
+        "insignia",
+        "the mouth without the sword. What comes out of the mouth (14), the mouth that cannot say (13), the mouth drunk from (108). The sword in Thomas is never in a mouth (16, 98)"
+      ]
+    },
+    {
+      "line": 147,
+      "columns": [
+        "the face as the sun (1:16)",
+        "body, as light",
+        "24: light within a person of light that lights the whole world; 83: the Father's image hidden by its light"
+      ]
+    },
+    {
+      "line": 148,
+      "columns": [
+        "diadems on the head (19:12)",
+        "insignia",
+        "none. No crown in Thomas (**V**)"
+      ]
+    },
+    {
+      "line": 149,
+      "columns": [
+        "the name no one knows (19:12)",
+        "—",
+        "0 (hidden words); 13 (three words not said); 92 (not told then, told now)"
+      ]
+    },
+    {
+      "line": 150,
+      "columns": [
+        "the robe dipped in blood (19:13)",
+        "vesture",
+        "stripped (21, 37)"
+      ]
+    },
+    {
+      "line": 151,
+      "columns": [
+        "the name on the robe and the thigh (19:16)",
+        "inscription",
+        "none. Thomas writes on no one (§3.6)"
+      ]
+    },
+    {
+      "line": 152,
+      "columns": [
+        "ὁ Λόγος τοῦ Θεοῦ (19:13)",
+        "—",
+        "79: hearing the word of the Father and keeping it"
+      ]
+    },
+    {
+      "line": 158,
+      "columns": [
+        "περιβεβλημένη τὸν ἥλιον, clothed with the sun (12:1)",
+        "vesture",
+        "24: the light is within, not worn"
+      ]
+    },
+    {
+      "line": 159,
+      "columns": [
+        "the moon under her feet (12:1)",
+        "ornament",
+        "37: garments under the feet"
+      ]
+    },
+    {
+      "line": 160,
+      "columns": [
+        "crown of twelve stars (12:1)",
+        "insignia",
+        "none (no crown, no stars)"
+      ]
+    },
+    {
+      "line": 161,
+      "columns": [
+        "ἐν γαστρὶ ἔχουσα, crying out to give birth (12:2)",
+        "body",
+        "70: bring forth what is in you, and it will save you; 79: the womb"
+      ]
+    },
+    {
+      "line": 162,
+      "columns": [
+        "ἔτεκεν υἱόν, ἄρσεν (12:5)",
+        "body",
+        "114: the woman made male herself"
+      ]
+    },
+    {
+      "line": 163,
+      "columns": [
+        "the child caught up to God (12:5)",
+        "—",
+        "70: what is brought forth saves"
+      ]
+    },
+    {
+      "line": 164,
+      "columns": [
+        "τόπον ἡτοιμασμένον, her place in the desert (12:6, 14)",
+        "—",
+        "68: the persecutors find no place; 4, 24, 60: \"the place of life\", \"the place where you are\", \"a place of rest\""
+      ]
+    }
+  ],
+  "bodyPass": {
+    "line": 126,
+    "endLine": 194,
+    "reading": "## 5. The second pass: does the generation build a body? (v0.3)\n\n**Lee, 2026-12-09 00:23:** \"now that we have it, id like to do another pass seeing if it builds a body - by reading, not instrument\". The pass reads the completed generation (work/thomas/GENERATION.md, all 115 units) for the body. The question is whether the members Thomas names assemble into a figure, and which of Revelation's figures that is. The seat was opened only to check words.\n\n**5.1 The innocent reading.** Thomas is a sayings collection. Body words fall where the sayings need them (an eye for the beam, a mouth for defilement, a hand for the plough). No figure is assembled, and v0.1's count found no head-to-foot order (4.18). On this reading there is no body to find.\n\n**5.2 What the generation shows instead.** Revelation's figures are shown member by member and clothed. Each is listed below with its members, and with what Thomas does to each member at the sayings the generation places there.\n\n*The one like a son of man, 1:13–16 (with 19:11–16).*\n\n| member in Revelation | body or vesture | Thomas |\n|---|---|---|\n| ὅμοιον υἱὸν ἀνθρώπου (1:13) | — | 86 (the son of man with no place for his head); 106 (the two made one become sons of man) |\n| ἐνδεδυμένον ποδήρη, robe to the feet (1:13) | vesture | 37: the garments taken off and put under the feet |\n| ζώνην χρυσᾶν at the breasts (1:13) | vesture | none. The breasts are there without the sash: 22 (infants nursing), 79 (the breasts that fed you) |\n| head, hair white as wool (1:14) | body, colour of age | 86: no place to lay the head. Hair: none in Thomas (**V**, seat) |\n| eyes as flame of fire (1:14; 19:12) | body | the eyes are the hearer's (17, 22, 26). The fire stands next to the speaker: 82, \"whoever is near me is near the fire\" |\n| feet like burnished bronze (1:15) | body | 22, a foot for a foot; 37, under your feet |\n| voice as of many waters (1:15) | body | the hearer's ear instead (the refrain ×6; 33), and the spring drunk (13) |\n| seven stars in the right hand (1:16, 20) | insignia | 62: the mystery, and the right hand's act kept from the left. Stars: none in Thomas (**V**) |\n| the sword out of the mouth (1:16; 19:15) | insignia | the mouth without the sword. What comes out of the mouth (14), the mouth that cannot say (13), the mouth drunk from (108). The sword in Thomas is never in a mouth (16, 98) |\n| the face as the sun (1:16) | body, as light | 24: light within a person of light that lights the whole world; 83: the Father's image hidden by its light |\n| diadems on the head (19:12) | insignia | none. No crown in Thomas (**V**) |\n| the name no one knows (19:12) | — | 0 (hidden words); 13 (three words not said); 92 (not told then, told now) |\n| the robe dipped in blood (19:13) | vesture | stripped (21, 37) |\n| the name on the robe and the thigh (19:16) | inscription | none. Thomas writes on no one (§3.6) |\n| ὁ Λόγος τοῦ Θεοῦ (19:13) | — | 79: hearing the word of the Father and keeping it |\n\n*The woman, 12:1–6.*\n\n| member | body or vesture | Thomas |\n|---|---|---|\n| περιβεβλημένη τὸν ἥλιον, clothed with the sun (12:1) | vesture | 24: the light is within, not worn |\n| the moon under her feet (12:1) | ornament | 37: garments under the feet |\n| crown of twelve stars (12:1) | insignia | none (no crown, no stars) |\n| ἐν γαστρὶ ἔχουσα, crying out to give birth (12:2) | body | 70: bring forth what is in you, and it will save you; 79: the womb |\n| ἔτεκεν υἱόν, ἄρσεν (12:5) | body | 114: the woman made male herself |\n| the child caught up to God (12:5) | — | 70: what is brought forth saves |\n| τόπον ἡτοιμασμένον, her place in the desert (12:6, 14) | — | 68: the persecutors find no place; 4, 24, 60: \"the place of life\", \"the place where you are\", \"a place of rest\" |\n\n*The city, the bride, 21:2, 9–21.*\n- 21:2, the city ἡτοιμασμένην ὡς νύμφην κεκοσμημένην τῷ ἀνδρὶ αὐτῆς. 21:16–17, measured: τετράγωνος, and the wall μέτρον ἀνθρώπου, ὅ ἐστιν ἀγγέλου.\n- The city is measured by the measure of a human body. **V**\n- Thomas 3: the kingdom is inside you and outside you. 22: inside as outside. 113: the kingdom spread over the earth, unseen. 77: split wood, lift the stone, I am there.\n- The measured city, the size of a human, becomes the human.\n\n**5.3 The finding.** The generation builds a body, and it is Revelation's body without its vesture.\n- **Every bodily member of the son of man and of the woman has its place in Thomas**, and Thomas sets it on the hearer: face, eyes, mouth, hands, feet, breasts, womb, the head (homeless).\n- **None of the vesture or insignia comes across.** Robe, sash, crown, diadems, stars, the sword from the mouth, the sun worn as a garment, the name written on the thigh: Thomas has none of them.\n  - Each absence is checked against the seat, not inferred: no crown, no star, no throne, no rod, no girdle, no robe-word, no hair; gold only as a coin (100); the sword only in war and murder (16, 98). **V**\n  - The garments Thomas does name are taken off (37), patched (47), or worn by kings who cannot know the truth (78).\n- **This is the author's line of 21:51 found in the texts:** \"revelation is the garment. thomas is the son.\" Revelation's figure is the son clothed and crowned. Thomas's is the son unclothed. The garment axis (§3) is the hinge: in Revelation the robe goes on, in Thomas it comes off.\n- **The body is not laid out head to foot (4.18). It is built by three acts across the book.**\n  - 22, **made**: eyes for an eye, a hand for a hand, a foot for a foot, an image for an image.\n  - 37, **stripped**: the garments under the feet, and the son of the living one seen.\n  - 114, **transformed**: made male, a living spirit.\n  - Between them the body is weighed as flesh, corpse and soul (28, 29, 56, 60, 80, 87, 112). Revelation's judgment words, ταλαίπωρος and οὐαί, fall on it (87, 112).\n- **The three acts follow the order of Revelation's figures.**\n  - The son of man is shown at chapter 1. Thomas's body is made at 22, against the figure of 1:13–16 (4.17).\n  - The garments are given and judged in the letters, chapter 3 (Sardis, Laodicea). Thomas's are taken off at 37, against 3:17–18.\n  - The woman bears the male child at chapter 12. Thomas's woman is made male at 114.\n  - Read in order, Thomas meets Revelation's three figures in Revelation's order: the son (1), the garments (3), the woman and the male (12). **reading**; the order test of the generation (owed) is where this is registered and sealed.\n\n**5.4 What it is and is not.**\n- It is one reader's pass over one reader's generation. The membership tables are checked against both seats. The division into body and vesture is the reader's, made from Revelation's own grammar: the members the figures *are* (eyes, feet, face), against what they *wear* or *hold* (ἐνδεδυμένον, περιεζωσμένον, περιβεβλημένη, ἔχων).\n- It is not a direction test. A text could add vesture to a bare body as easily as strip it. What bears on direction is the generation's whole shape (GENERATION, \"The whole\") together with this: the vesture Thomas lacks is exactly the vesture Revelation's figures wear, and the garments Thomas names are the ones it removes.\n\n---\n"
+  },
+  "limitations": [
+    "The member/vesture categorization and proposed ordered three acts are retrospective reader interpretations, not a sealed test.",
+    "Incipit may have a section pointer rather than exact extracted text. No primary text verification or independent reader rerun here."
+  ]
+}
