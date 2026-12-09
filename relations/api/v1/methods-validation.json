@@ -5,8 +5,8 @@
     "inventoryFiles": 292,
     "instrumentRegisterRows": 52,
     "distinctInstrumentLabels": 50,
-    "experiments": 24,
-    "observations": 3286,
+    "experiments": 34,
+    "observations": 4898,
     "byKind": {
       "predicate-graph-development-case": 36,
       "operation-census-entry": 149,
@@ -38,7 +38,15 @@
       "reception-transfer-record": 13,
       "constructed-collision-history": 48,
       "law-heldout-fold": 36,
-      "lacuna-feature-reconstruction": 684
+      "lacuna-feature-reconstruction": 684,
+      "synthetic-scoring-fixture": 36,
+      "same-coder-source-reinspection": 3,
+      "exploratory-model-reception-coding": 2,
+      "metadata-access-correction": 6,
+      "historical-reception-development": 31,
+      "historical-candidate-registration": 36,
+      "graph-matrix-row": 108,
+      "relation-recovery-query-rank": 1390
     },
     "worksLinked": 13
   },
@@ -52,17 +60,19 @@
     "frozen provenance retrieval control",
     "v0.12: two result JSON source blobs match frozen inventory; 393 source array elements projected verbatim with unique IDs",
     "v0.12.1: five original recognition result JSON files retrieved; 713 typed records; unique observation IDs checked. Sources outside original 292-file inventory are explicitly distinguished.",
-    "v0.12.2: unique IDs; frozen-inventory blob matches for fatigue, foreclosure and lacuna sources; 12 groups of three identical observable digest strings plus separate coherent-restyle control per scene; RA-GR current source blobs recorded."
+    "v0.12.2: unique IDs; frozen-inventory blob matches for fatigue, foreclosure and lacuna sources; 12 groups of three identical observable digest strings plus separate coherent-restyle control per scene; RA-GR current source blobs recorded.",
+    "v0.12.3: re-read base and both committed shards; 4898 distinct record IDs across 34 distinct dataset projections; all added record sources resolve; base retains 3286 records."
   ],
   "limitations": [
     "No independent experiment rerun or full file hash re-execution in this tranche.",
     "Partial semantic ingestion: genre and multi-select result JSON arrays now projected; full rank matrices, recognition/lacuna/foreclosure packets and other unprojected files remain outstanding.",
     "No browser or deployment test. No new historical inference.",
     "RA-GR-01/02 report inspected but original result arrays not yet projected; RUN-F01 and remaining rankings/lacuna/foreclosure pending. Recognition scores are repeated views of shared readers, not independent observations. No new rerun or browser test.",
-    "No new rerun; no independent digest recomputation; 36 law-fold records include nested rankings, not independent folds; reused RA-GR-01 arm B; full remaining foreclosure and ranking ingestion outstanding. Protocol v0.1 registered, execution seal not yet complete."
+    "No new rerun; no independent digest recomputation; 36 law-fold records include nested rankings, not independent folds; reused RA-GR-01 arm B; full remaining foreclosure and ranking ingestion outstanding. Protocol v0.1 registered, execution seal not yet complete.",
+    "Combined counts include fixtures, candidate registrations and additional views of existing experiments, not independent observations. Browser loader not independently executed in deployment. Remaining raw-access/cohort data and other ranking artifacts not yet projected."
   ],
   "previousValidation": {
-    "version": "0.12.1",
-    "blob": "4728215526b679945bc7b9f49baf973cf8edffca"
+    "version": "0.12.2",
+    "blob": "f9414c69d7cbcff00a95463d0871505a006265b7"
   }
 }
