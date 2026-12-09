@@ -1,0 +1,3251 @@
+{
+  "schema": "RF-AUTHORSHIP-REGISTER/1",
+  "version": "0.1",
+  "opened": "2026-08-29",
+  "scope": "Cumulative source-reported historical measurements and refutations; includes later revisions, not an August-only execution snapshot.",
+  "standing": "Separate historical collection. No independent replication, new observation or maker-identity inference. Full source mirror retained. Counts are overlapping projections, not additive independent observations.",
+  "sources": {
+    "register": {
+      "repository": "leesharks000/alexanarch",
+      "path": "research/authorship/EA-AUTHORSHIP-MEASURES-01.md",
+      "blob": "d97c7ea6c0f13a8b81940d8ffaa88dbaee3c89d6",
+      "blobUrl": "https://github.com/leesharks000/alexanarch/blob/main/research/authorship/EA-AUTHORSHIP-MEASURES-01.md",
+      "reportedManifestSha256": "752eb40f69e2e36d6ed4e835068af6b1b737f735dc3dfc98e29bcd8d151c217f",
+      "mirror": "/relations/sources/authorship/EA-AUTHORSHIP-MEASURES-01.md",
+      "lines": 3100,
+      "mirrorBlob": "d97c7ea6c0f13a8b81940d8ffaa88dbaee3c89d6"
+    },
+    "notebook": {
+      "repository": "leesharks000/alexanarch",
+      "path": "research/authorship/EA-NOTEBOOK-01.md",
+      "blob": "69396c55803825fe85ee011adf9d240fd3e47072",
+      "blobUrl": "https://github.com/leesharks000/alexanarch/blob/main/research/authorship/EA-NOTEBOOK-01.md",
+      "reportedManifestSha256": "079079e8f4084faf07624dc108e9d8c214a64f5d04aa0025973c51b376f317d7",
+      "lines": 6359
+    },
+    "prereg": {
+      "repository": "leesharks000/alexanarch",
+      "path": "research/authorship/PREREG-LEDGER.md",
+      "blob": "b682591d26120fd63091654642b04e3c69eb3579",
+      "blobUrl": "https://github.com/leesharks000/alexanarch/blob/main/research/authorship/PREREG-LEDGER.md",
+      "reportedManifestSha256": "645e9620e857f30abfcd21001a40af4dacb3672090a30978a6441270908a01d2",
+      "lines": 1481
+    },
+    "manifest": {
+      "repository": "leesharks000/alexanarch",
+      "path": "research/authorship/MANIFEST.json",
+      "blob": "a639b76d0ba05ec16f2d6faf1835db2f15385240",
+      "blobUrl": "https://github.com/leesharks000/alexanarch/blob/main/research/authorship/MANIFEST.json",
+      "reportedManifestSha256": null
+    }
+  },
+  "counts": {
+    "sourceLines": 3100,
+    "sectionPointers": 100,
+    "measurementAnchors": 54,
+    "distinctMeasurementLabels": 52,
+    "numericBlocks": 49,
+    "typedTableRows": 59,
+    "notebookHeadingPointers": 55,
+    "preregistrationEntries": 11,
+    "correctionIndex": 10,
+    "auditNotes": 4
+  },
+  "measurementLabels": [
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "M5",
+    "M6",
+    "M7",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M16",
+    "M17",
+    "M18",
+    "M19",
+    "M20",
+    "M21",
+    "M22",
+    "M23",
+    "M24",
+    "M25",
+    "M26",
+    "M27",
+    "M28",
+    "M29",
+    "M30",
+    "M31",
+    "M32",
+    "M33",
+    "M34",
+    "M35",
+    "M36",
+    "M37",
+    "M38",
+    "M39",
+    "M40",
+    "M41",
+    "M42",
+    "M43",
+    "M44",
+    "M45",
+    "M46",
+    "M47",
+    "M48",
+    "M49",
+    "M50",
+    "M51",
+    "M52"
+  ],
+  "sections": [
+    {
+      "id": "am:sec:1",
+      "kind": "source_section",
+      "heading": "Front matter",
+      "startLine": 1,
+      "endLine": 16
+    },
+    {
+      "id": "am:sec:17",
+      "kind": "source_section",
+      "heading": "# The Measurement Register",
+      "startLine": 17,
+      "endLine": 18
+    },
+    {
+      "id": "am:sec:19",
+      "kind": "source_section",
+      "heading": "## 0. How to read this",
+      "startLine": 19,
+      "endLine": 44
+    },
+    {
+      "id": "am:sec:45",
+      "kind": "source_section",
+      "heading": "## 0A. M40 — THE PROVENANCE QUESTION: WHAT COUNTS AS A PRIOR PARTLY-WORKED-OUT CONTRIBUTION?",
+      "startLine": 45,
+      "endLine": 51
+    },
+    {
+      "id": "am:sec:52",
+      "kind": "source_section",
+      "heading": "## 0A.1 THE THREE TEXTS",
+      "startLine": 52,
+      "endLine": 82
+    },
+    {
+      "id": "am:sec:83",
+      "kind": "source_section",
+      "heading": "## 0A.2 ⚠ THE CONVENTIONAL READING IS MUCH STRONGER THAN THIS ENTRY PREVIOUSLY ALLOWED",
+      "startLine": 83,
+      "endLine": 120
+    },
+    {
+      "id": "am:sec:121",
+      "kind": "source_section",
+      "heading": "## 0A.3 THE SIX READINGS",
+      "startLine": 121,
+      "endLine": 152
+    },
+    {
+      "id": "am:sec:153",
+      "kind": "source_section",
+      "heading": "## 0A.4 WHAT SURVIVES — the question, not a contradiction",
+      "startLine": 153,
+      "endLine": 178
+    },
+    {
+      "id": "am:sec:179",
+      "kind": "source_section",
+      "heading": "## 0A.5 THE PRESSURE POINT, LOCATED EXACTLY",
+      "startLine": 179,
+      "endLine": 193
+    },
+    {
+      "id": "am:sec:194",
+      "kind": "source_section",
+      "heading": "## 0A.6 THE STRUCTURE, STATED WITHOUT INTENTIONAL MACHINERY",
+      "startLine": 194,
+      "endLine": 213
+    },
+    {
+      "id": "am:sec:214",
+      "kind": "source_section",
+      "heading": "## 0A.7 STATUS",
+      "startLine": 214,
+      "endLine": 229
+    },
+    {
+      "id": "am:sec:230",
+      "kind": "source_section",
+      "heading": "## 1. CALIBRATION CONSTANTS",
+      "startLine": 230,
+      "endLine": 329
+    },
+    {
+      "id": "am:sec:330",
+      "kind": "source_section",
+      "heading": "## 2. THE PLATO–ARISTOTLE MEASUREMENTS",
+      "startLine": 330,
+      "endLine": 366
+    },
+    {
+      "id": "am:sec:367",
+      "kind": "source_section",
+      "heading": "## 3. WHAT ARISTOTLE'S HETEROGENEITY IS",
+      "startLine": 367,
+      "endLine": 449
+    },
+    {
+      "id": "am:sec:450",
+      "kind": "source_section",
+      "heading": "## 4. WHAT PLATO'S HETEROGENEITY IS",
+      "startLine": 450,
+      "endLine": 510
+    },
+    {
+      "id": "am:sec:511",
+      "kind": "source_section",
+      "heading": "## 5. THE CALIBRATION CORPORA (known-designed)",
+      "startLine": 511,
+      "endLine": 534
+    },
+    {
+      "id": "am:sec:535",
+      "kind": "source_section",
+      "heading": "## 6. THE NEW TESTAMENT AS COMPARATOR",
+      "startLine": 535,
+      "endLine": 560
+    },
+    {
+      "id": "am:sec:561",
+      "kind": "source_section",
+      "heading": "## 7. NULL RESULTS THAT ARE NEGATIVE, NOT MERELY EMPTY",
+      "startLine": 561,
+      "endLine": 582
+    },
+    {
+      "id": "am:sec:583",
+      "kind": "source_section",
+      "heading": "## 8. FIVE BROKEN NULLS — do not rebuild these",
+      "startLine": 583,
+      "endLine": 602
+    },
+    {
+      "id": "am:sec:603",
+      "kind": "source_section",
+      "heading": "## 9. PRE-REGISTRATIONS",
+      "startLine": 603,
+      "endLine": 620
+    },
+    {
+      "id": "am:sec:621",
+      "kind": "source_section",
+      "heading": "## 10. OPEN, IN PRIORITY ORDER",
+      "startLine": 621,
+      "endLine": 640
+    },
+    {
+      "id": "am:sec:641",
+      "kind": "source_section",
+      "heading": "# PART II — THE TERRAIN",
+      "startLine": 641,
+      "endLine": 651
+    },
+    {
+      "id": "am:sec:652",
+      "kind": "source_section",
+      "heading": "## 11. MEASURED, THEN SUPERSEDED OR FOUND CIRCULAR",
+      "startLine": 652,
+      "endLine": 709
+    },
+    {
+      "id": "am:sec:710",
+      "kind": "source_section",
+      "heading": "## 12. DOCUMENTARY FINDINGS (non-stylometric, and they hold)",
+      "startLine": 710,
+      "endLine": 741
+    },
+    {
+      "id": "am:sec:742",
+      "kind": "source_section",
+      "heading": "## 13. CORPUS AVAILABILITY — what exists, what does not, and how retrieval fails",
+      "startLine": 742,
+      "endLine": 785
+    },
+    {
+      "id": "am:sec:786",
+      "kind": "source_section",
+      "heading": "## 14. TRIED AND LEFT DANGLING",
+      "startLine": 786,
+      "endLine": 801
+    },
+    {
+      "id": "am:sec:802",
+      "kind": "source_section",
+      "heading": "## 15. PROPOSED AND NEVER ATTEMPTED",
+      "startLine": 802,
+      "endLine": 818
+    },
+    {
+      "id": "am:sec:819",
+      "kind": "source_section",
+      "heading": "## 16. THE STATE OF THE QUESTION, STATED FLATLY",
+      "startLine": 819,
+      "endLine": 883
+    },
+    {
+      "id": "am:sec:884",
+      "kind": "source_section",
+      "heading": "## 17. M29 — THE PROCEDURAL INSTRUMENT",
+      "startLine": 884,
+      "endLine": 943
+    },
+    {
+      "id": "am:sec:944",
+      "kind": "source_section",
+      "heading": "## 18. M30 — THE NAMING-GAP REFLEX",
+      "startLine": 944,
+      "endLine": 1048
+    },
+    {
+      "id": "am:sec:1049",
+      "kind": "source_section",
+      "heading": "## 19. M31 — αὐτεπιτακτική: the coined self-commanding position",
+      "startLine": 1049,
+      "endLine": 1086
+    },
+    {
+      "id": "am:sec:1087",
+      "kind": "source_section",
+      "heading": "## 20. M32 — κερματισμός and the two demands for recombination",
+      "startLine": 1087,
+      "endLine": 1120
+    },
+    {
+      "id": "am:sec:1121",
+      "kind": "source_section",
+      "heading": "## 21. EA-KERMA-01 — the reconstruction",
+      "startLine": 1121,
+      "endLine": 1138
+    },
+    {
+      "id": "am:sec:1139",
+      "kind": "source_section",
+      "heading": "## 22. EA-PINAX-01 — the calibration-object hypothesis",
+      "startLine": 1139,
+      "endLine": 1171
+    },
+    {
+      "id": "am:sec:1172",
+      "kind": "source_section",
+      "heading": "## 23. M34 — THE EXCLUDED TWIN",
+      "startLine": 1172,
+      "endLine": 1234
+    },
+    {
+      "id": "am:sec:1235",
+      "kind": "source_section",
+      "heading": "## 24. M35 — THE FORGERY AND LEGITIMACY CENSUS",
+      "startLine": 1235,
+      "endLine": 1294
+    },
+    {
+      "id": "am:sec:1295",
+      "kind": "source_section",
+      "heading": "## 25. M36 — THE THEOPHRASTUS RESULT IS VOID AS A CONTROL",
+      "startLine": 1295,
+      "endLine": 1356
+    },
+    {
+      "id": "am:sec:1357",
+      "kind": "source_section",
+      "heading": "## 26. M37 — COMPLEMENTARITY: THE MEASURE FAILS ON VOCABULARY AND THE OBJECT IS LEVEL-DEPENDENT",
+      "startLine": 1357,
+      "endLine": 1439
+    },
+    {
+      "id": "am:sec:1440",
+      "kind": "source_section",
+      "heading": "## 27. M38 — THE AUXILIARY LEDGER: CHARGING BOTH MODELS",
+      "startLine": 1440,
+      "endLine": 1609
+    },
+    {
+      "id": "am:sec:1610",
+      "kind": "source_section",
+      "heading": "## 28. M39 — THE CERTIFICATION ASYMMETRY: ARISTOTLE IS THE ONLY ANCHORED POSITION",
+      "startLine": 1610,
+      "endLine": 1695
+    },
+    {
+      "id": "am:sec:1696",
+      "kind": "source_section",
+      "heading": "## 30. M41 — THE CLASSICAL LAYER BENEATH OPERATIVE NUMISMATICS",
+      "startLine": 1696,
+      "endLine": 1746
+    },
+    {
+      "id": "am:sec:1747",
+      "kind": "source_section",
+      "heading": "## 31. M42 — READING *οὔτε ὅ τι ἐνδέχεται συλλογίσασθαι διαιρούμενοι ξυνίεσαν* THROUGH THE CONFIGURATION",
+      "startLine": 1747,
+      "endLine": 1806
+    },
+    {
+      "id": "am:sec:1807",
+      "kind": "source_section",
+      "heading": "## 32. M43 — ⚠ THE CONTROL PROBLEM IS **NOT** SOLVED: WHAT SCHOLASTIC PAIRS DO AND DO NOT SUPPLY",
+      "startLine": 1807,
+      "endLine": 1856
+    },
+    {
+      "id": "am:sec:1857",
+      "kind": "source_section",
+      "heading": "## 32a. M43 — SCHOLASTIC AND RELIGIOUS SUCCESSION PAIRS (person-distinctness only)",
+      "startLine": 1857,
+      "endLine": 1966
+    },
+    {
+      "id": "am:sec:1967",
+      "kind": "source_section",
+      "heading": "## 32.1 M43d — ALBERT RETRIEVED, AND THE COMMENTARY CONTAMINATION",
+      "startLine": 1967,
+      "endLine": 2016
+    },
+    {
+      "id": "am:sec:2017",
+      "kind": "source_section",
+      "heading": "## 33. M44 — THE AUTHORIAL ECONOMY, AND THE CIRCULARITY OF ITS ADJUDICATION",
+      "startLine": 2017,
+      "endLine": 2023
+    },
+    {
+      "id": "am:sec:2024",
+      "kind": "source_section",
+      "heading": "## 33.1 What is established about the practice",
+      "startLine": 2024,
+      "endLine": 2044
+    },
+    {
+      "id": "am:sec:2045",
+      "kind": "source_section",
+      "heading": "## 33.2 ⚠ AND THE CORRECTION — the adjudication apparatus is inside the object",
+      "startLine": 2045,
+      "endLine": 2078
+    },
+    {
+      "id": "am:sec:2079",
+      "kind": "source_section",
+      "heading": "## 33.3 Consequence for M38's ledger",
+      "startLine": 2079,
+      "endLine": 2088
+    },
+    {
+      "id": "am:sec:2089",
+      "kind": "source_section",
+      "heading": "## 33.4 CITATIONS — for development, not yet worked",
+      "startLine": 2089,
+      "endLine": 2133
+    },
+    {
+      "id": "am:sec:2134",
+      "kind": "source_section",
+      "heading": "## 34. M45 — THE ARGUMENTATIVE SPINE: A DEFAULT EARNS PRIOR, NOT LIKELIHOOD",
+      "startLine": 2134,
+      "endLine": 2138
+    },
+    {
+      "id": "am:sec:2139",
+      "kind": "source_section",
+      "heading": "## 34.1 The distinction that has to become the spine",
+      "startLine": 2139,
+      "endLine": 2169
+    },
+    {
+      "id": "am:sec:2170",
+      "kind": "source_section",
+      "heading": "## 34.2 THE TABLE — with the column that makes it honest",
+      "startLine": 2170,
+      "endLine": 2207
+    },
+    {
+      "id": "am:sec:2208",
+      "kind": "source_section",
+      "heading": "## 34.3 ⚠ H_H IS NOT ONE MODEL — Round 25's consequence for the formalization",
+      "startLine": 2208,
+      "endLine": 2225
+    },
+    {
+      "id": "am:sec:2226",
+      "kind": "source_section",
+      "heading": "## 34.4 The one measured row, stated at its real strength",
+      "startLine": 2226,
+      "endLine": 2246
+    },
+    {
+      "id": "am:sec:2247",
+      "kind": "source_section",
+      "heading": "## 34.5 What this asks of the objection",
+      "startLine": 2247,
+      "endLine": 2262
+    },
+    {
+      "id": "am:sec:2263",
+      "kind": "source_section",
+      "heading": "## 35. M46 — RECEPTION CAPTURE: THE VOCABULARY BY WHICH A POSITION IS KNOWN",
+      "startLine": 2263,
+      "endLine": 2268
+    },
+    {
+      "id": "am:sec:2269",
+      "kind": "source_section",
+      "heading": "## 35.1 The structure",
+      "startLine": 2269,
+      "endLine": 2283
+    },
+    {
+      "id": "am:sec:2284",
+      "kind": "source_section",
+      "heading": "## 35.2 H-CLASS CALIBRATION — Pessoa, where authorship is documented",
+      "startLine": 2284,
+      "endLine": 2311
+    },
+    {
+      "id": "am:sec:2312",
+      "kind": "source_section",
+      "heading": "## 35.3 S-CLASS CONTROL — Aquinas on Aristotle",
+      "startLine": 2312,
+      "endLine": 2332
+    },
+    {
+      "id": "am:sec:2333",
+      "kind": "source_section",
+      "heading": "## 35.3b SECOND H-CLASS CASE — Kierkegaard, *Either/Or*",
+      "startLine": 2333,
+      "endLine": 2361
+    },
+    {
+      "id": "am:sec:2362",
+      "kind": "source_section",
+      "heading": "## 35.4 THE FOUR CASES SIDE BY SIDE",
+      "startLine": 2362,
+      "endLine": 2382
+    },
+    {
+      "id": "am:sec:2383",
+      "kind": "source_section",
+      "heading": "## 35.5 STATUS — what this is and is not",
+      "startLine": 2383,
+      "endLine": 2409
+    },
+    {
+      "id": "am:sec:2410",
+      "kind": "source_section",
+      "heading": "## 36. M47 — RECEPTION CAPTURE, CONTROLLED: HEGEL/MARX, WORDSWORTH/COLERIDGE, AND TWO MIS-SHAPED PAIRS",
+      "startLine": 2410,
+      "endLine": 2414
+    },
+    {
+      "id": "am:sec:2415",
+      "kind": "source_section",
+      "heading": "## 36.1 The question, restated correctly",
+      "startLine": 2415,
+      "endLine": 2426
+    },
+    {
+      "id": "am:sec:2427",
+      "kind": "source_section",
+      "heading": "## 36.2 ⚠ EA-CAPTURE-01 VOID — the registered rule could not be applied uniformly",
+      "startLine": 2427,
+      "endLine": 2437
+    },
+    {
+      "id": "am:sec:2438",
+      "kind": "source_section",
+      "heading": "## 36.3 THE CONTROL-CLASS ERROR, COMMITTED TWICE IN OPPOSITE DIRECTIONS",
+      "startLine": 2438,
+      "endLine": 2451
+    },
+    {
+      "id": "am:sec:2452",
+      "kind": "source_section",
+      "heading": "## 36.4 HEGEL ← MARX — run, and it supports the observation",
+      "startLine": 2452,
+      "endLine": 2486
+    },
+    {
+      "id": "am:sec:2487",
+      "kind": "source_section",
+      "heading": "## 36.5 WORDSWORTH ← COLERIDGE — run, and it is creative→creative",
+      "startLine": 2487,
+      "endLine": 2504
+    },
+    {
+      "id": "am:sec:2505",
+      "kind": "source_section",
+      "heading": "## 36.6 STANDING",
+      "startLine": 2505,
+      "endLine": 2518
+    },
+    {
+      "id": "am:sec:2519",
+      "kind": "source_section",
+      "heading": "## 36.7 FREUD ← SOPHOCLES — the non-practitioner control, RUN",
+      "startLine": 2519,
+      "endLine": 2562
+    },
+    {
+      "id": "am:sec:2563",
+      "kind": "source_section",
+      "heading": "## 36.9 ⚠ AND I THEN OVERSTATED THE WITHDRAWAL — corrected",
+      "startLine": 2563,
+      "endLine": 2583
+    },
+    {
+      "id": "am:sec:2584",
+      "kind": "source_section",
+      "heading": "## 36.10 THE ATTRIBUTION TEST — proposed, run, and it REFUTES MY OWN RESCUE",
+      "startLine": 2584,
+      "endLine": 2614
+    },
+    {
+      "id": "am:sec:2615",
+      "kind": "source_section",
+      "heading": "## 36.11 AND THE RESULT CUTS AGAINST H_S TOO — this is the part to keep",
+      "startLine": 2615,
+      "endLine": 2640
+    },
+    {
+      "id": "am:sec:2641",
+      "kind": "source_section",
+      "heading": "## 36.8 GINSBERG ← KEROUAC — BLOCKED",
+      "startLine": 2641,
+      "endLine": 2656
+    },
+    {
+      "id": "am:sec:2657",
+      "kind": "source_section",
+      "heading": "## 37. M48 — THE RELATION-TYPE BATTERY: FULL RESULTS, AND NO DISCRIMINATORY POWER",
+      "startLine": 2657,
+      "endLine": 2663
+    },
+    {
+      "id": "am:sec:2664",
+      "kind": "source_section",
+      "heading": "## 37.1 THE CLASSES, AND THE ADMISSION STANDARD",
+      "startLine": 2664,
+      "endLine": 2682
+    },
+    {
+      "id": "am:sec:2683",
+      "kind": "source_section",
+      "heading": "## 37.2 THE NINE-FEATURE BATTERY — definitions",
+      "startLine": 2683,
+      "endLine": 2693
+    },
+    {
+      "id": "am:sec:2694",
+      "kind": "source_section",
+      "heading": "## 37.3 FULL RESULTS, SIZE-MATCHED (master 89,655 tok / pupil 217,762, 15 resamples)",
+      "startLine": 2694,
+      "endLine": 2712
+    },
+    {
+      "id": "am:sec:2713",
+      "kind": "source_section",
+      "heading": "## 37.4 UNMATCHED RESULTS — the wider survey (14 pairs)",
+      "startLine": 2713,
+      "endLine": 2733
+    },
+    {
+      "id": "am:sec:2734",
+      "kind": "source_section",
+      "heading": "## 37.5 DEEPER MEASURES (size-matched)",
+      "startLine": 2734,
+      "endLine": 2750
+    },
+    {
+      "id": "am:sec:2751",
+      "kind": "source_section",
+      "heading": "## 37.6 COVERAGE GEOMETRY",
+      "startLine": 2751,
+      "endLine": 2764
+    },
+    {
+      "id": "am:sec:2765",
+      "kind": "source_section",
+      "heading": "## 37.7 THE FOUR THINGS THAT KILLED FOUR LEADS — do not rebuild these",
+      "startLine": 2765,
+      "endLine": 2787
+    },
+    {
+      "id": "am:sec:2788",
+      "kind": "source_section",
+      "heading": "## 37.8 THE FINDING",
+      "startLine": 2788,
+      "endLine": 2802
+    },
+    {
+      "id": "am:sec:2803",
+      "kind": "source_section",
+      "heading": "## 37.9 WHAT A LATER ATTEMPT SHOULD START FROM",
+      "startLine": 2803,
+      "endLine": 2825
+    },
+    {
+      "id": "am:sec:2826",
+      "kind": "source_section",
+      "heading": "## 38. M49 — ATTESTATION OF THE TEACHING RELATION (counts only; see Notebook Round 40)",
+      "startLine": 2826,
+      "endLine": 2848
+    },
+    {
+      "id": "am:sec:2849",
+      "kind": "source_section",
+      "heading": "## 39. M50 — NON-IDENTIFIABILITY: THE MASTER-STUDENT RELATION IS NOT EVIDENCE OF MAKER PLURALITY",
+      "startLine": 2849,
+      "endLine": 2854
+    },
+    {
+      "id": "am:sec:2855",
+      "kind": "source_section",
+      "heading": "## 39.1 THE OPPOSITION WAS WRONGLY DRAWN ALL DAY",
+      "startLine": 2855,
+      "endLine": 2874
+    },
+    {
+      "id": "am:sec:2875",
+      "kind": "source_section",
+      "heading": "## 39.2 WHAT THE DAY'S MEASUREMENTS ACTUALLY SHOWED",
+      "startLine": 2875,
+      "endLine": 2899
+    },
+    {
+      "id": "am:sec:2900",
+      "kind": "source_section",
+      "heading": "## 39.3 THE CONSEQUENCE FOR THE RECEIVED ACCOUNT",
+      "startLine": 2900,
+      "endLine": 2919
+    },
+    {
+      "id": "am:sec:2920",
+      "kind": "source_section",
+      "heading": "## 39.4 THE FORMULATION",
+      "startLine": 2920,
+      "endLine": 2927
+    },
+    {
+      "id": "am:sec:2928",
+      "kind": "source_section",
+      "heading": "## 39.5 WHAT COULD BEAR ON M RATHER THAN R",
+      "startLine": 2928,
+      "endLine": 2951
+    },
+    {
+      "id": "am:sec:2952",
+      "kind": "source_section",
+      "heading": "## 39.6 THE RESULT AS IT SHOULD BE STATED",
+      "startLine": 2952,
+      "endLine": 2968
+    },
+    {
+      "id": "am:sec:2969",
+      "kind": "source_section",
+      "heading": "## 40. M51 — THE TRANSFER CLASS, ENUMERATED",
+      "startLine": 2969,
+      "endLine": 2974
+    },
+    {
+      "id": "am:sec:2975",
+      "kind": "source_section",
+      "heading": "## 40.1 THE TEST",
+      "startLine": 2975,
+      "endLine": 2996
+    },
+    {
+      "id": "am:sec:2997",
+      "kind": "source_section",
+      "heading": "## 40.2 THE PURE CASE — μεταφορά",
+      "startLine": 2997,
+      "endLine": 3018
+    },
+    {
+      "id": "am:sec:3019",
+      "kind": "source_section",
+      "heading": "## 40.3 THE PATTERN, WITH ITS TWO EARLIER INSTANCES",
+      "startLine": 3019,
+      "endLine": 3041
+    },
+    {
+      "id": "am:sec:3042",
+      "kind": "source_section",
+      "heading": "## 40.4 WHAT THIS IS AND IS NOT",
+      "startLine": 3042,
+      "endLine": 3058
+    },
+    {
+      "id": "am:sec:3059",
+      "kind": "source_section",
+      "heading": "## 40.5 EXTENSION",
+      "startLine": 3059,
+      "endLine": 3072
+    },
+    {
+      "id": "am:sec:3073",
+      "kind": "source_section",
+      "heading": "## 41. M52 — [MOVED] the commentary tradition on the M40 passages",
+      "startLine": 3073,
+      "endLine": 3100
+    }
+  ],
+  "measurementAnchors": [
+    {
+      "id": "am:M40:45",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M40",
+      "line": 45,
+      "heading": "## 0A. M40 — THE PROVENANCE QUESTION: WHAT COUNTS AS A PRIOR PARTLY-WORKED-OUT CONTRIBUTION?",
+      "startLine": 45,
+      "endLine": 229
+    },
+    {
+      "id": "am:M1:235",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M1",
+      "line": 235,
+      "heading": "**M1 — Same-author band, Greek prose. ⚠ RECOMPUTED — Josephus only.**",
+      "startLine": 235,
+      "endLine": 250
+    },
+    {
+      "id": "am:M2:251",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M2",
+      "line": 251,
+      "heading": "**M2 — Within-author dispersion, per work, by author.**",
+      "startLine": 251,
+      "endLine": 262
+    },
+    {
+      "id": "am:M3:263",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M3",
+      "line": 263,
+      "heading": "**M3 — Genre versus author effect. ⚠ CIRCULAR — the author term is void.**",
+      "startLine": 263,
+      "endLine": 276
+    },
+    {
+      "id": "am:M33:277",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M33",
+      "line": 277,
+      "heading": "**M33 — THE CANDIDATE CLUSTER, AND WHAT MAY NOT BE ASSUMED ABOUT IT.**",
+      "startLine": 277,
+      "endLine": 329
+    },
+    {
+      "id": "am:M4:332",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M4",
+      "line": 332,
+      "heading": "**M4 — Raw separation.** Plato|Aristotle per work: **0.1578**. Rank **29 of 45**",
+      "startLine": 332,
+      "endLine": 334
+    },
+    {
+      "id": "am:M5:335",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M5",
+      "line": 335,
+      "heading": "**M5 — Standardised separation.** Between-author distance divided by the mean of",
+      "startLine": 335,
+      "endLine": 343
+    },
+    {
+      "id": "am:M6:344",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M6",
+      "line": 344,
+      "heading": "**M6 — Declared-author partition strength.** Plato vs Aristotle by declared",
+      "startLine": 344,
+      "endLine": 348
+    },
+    {
+      "id": "am:M7:349",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M7",
+      "line": 349,
+      "heading": "**M7 — Reference point for M6.** The New Testament by listed author, same test:",
+      "startLine": 349,
+      "endLine": 353
+    },
+    {
+      "id": "am:M8:354",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M8",
+      "line": 354,
+      "heading": "**M8 — Plato is closer to Xenophon than to Aristotle.** Plato dialogues |",
+      "startLine": 354,
+      "endLine": 360
+    },
+    {
+      "id": "am:M9:361",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M9",
+      "line": 361,
+      "heading": "**M9 — Aristotle's isolation.** His self-distance (0.1033) **exceeds** his",
+      "startLine": 361,
+      "endLine": 366
+    },
+    {
+      "id": "am:M10:369",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M10",
+      "line": 369,
+      "heading": "**M10 — Exceeds multi-author pools. ⚠ SUPERSEDED BY M28 — the anomaly is the",
+      "startLine": 369,
+      "endLine": 377
+    },
+    {
+      "id": "am:M11:378",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M11",
+      "line": 378,
+      "heading": "**M11 — What the dispersion tracks.** Partition tests inside Aristotle, 30 works,",
+      "startLine": 378,
+      "endLine": 393
+    },
+    {
+      "id": "am:M12:394",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M12",
+      "line": 394,
+      "heading": "**M12 — Conservative headline. ⚠ REVISED BY M28.** The earlier form —",
+      "startLine": 394,
+      "endLine": 400
+    },
+    {
+      "id": "am:M28:401",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M28",
+      "line": 401,
+      "heading": "**M28 — THE SUBJECT DETERMINES THE SHAPE.** *(2026-08-29, supersedes M10, revises",
+      "startLine": 401,
+      "endLine": 449
+    },
+    {
+      "id": "am:M13:452",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M13",
+      "line": 452,
+      "heading": "**M13 — Plato's variance is temporal, Aristotle's is topical.** Same partition",
+      "startLine": 452,
+      "endLine": 468
+    },
+    {
+      "id": "am:M14:469",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M14",
+      "line": 469,
+      "heading": "**M14 — Plato's internal speaker structure.** From TEI `<said who=…>` markup:",
+      "startLine": 469,
+      "endLine": 476
+    },
+    {
+      "id": "am:M15:477",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M15",
+      "line": 477,
+      "heading": "**M15 — The equilateral.** Socrates | Athenian | Eleatic form a near-perfect",
+      "startLine": 477,
+      "endLine": 483
+    },
+    {
+      "id": "am:M26:484",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M26",
+      "line": 484,
+      "heading": "**M26 — Plato writes in the form he banishes.** *Republic* 392d–394c defines the",
+      "startLine": 484,
+      "endLine": 491
+    },
+    {
+      "id": "am:M27:492",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M27",
+      "line": 492,
+      "heading": "**M27 — Aristotle on the same axis.** Reporting **0.1** (lower than Plato's",
+      "startLine": 492,
+      "endLine": 499
+    },
+    {
+      "id": "am:M16:500",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M16",
+      "line": 500,
+      "heading": "**M16 — Plato does not construct heteronymically.** Symposium speeches by",
+      "startLine": 500,
+      "endLine": 510
+    },
+    {
+      "id": "am:M17:513",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M17",
+      "line": 513,
+      "heading": "**M17 — ∮ = 1 on Pessoa.** Pooling the three heteronyms recovers the orthonym at",
+      "startLine": 513,
+      "endLine": 524
+    },
+    {
+      "id": "am:M18:525",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M18",
+      "line": 525,
+      "heading": "**M18 — Ownership statistic.** Feature-ownership concentration, n=3 groups:",
+      "startLine": 525,
+      "endLine": 534
+    },
+    {
+      "id": "am:M19:537",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M19",
+      "line": 537,
+      "heading": "**M19 — Dionysius replicated.** Revelation | Gospel of John = **0.1319 / 0.1189**,",
+      "startLine": 537,
+      "endLine": 540
+    },
+    {
+      "id": "am:M20:541",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M20",
+      "line": 541,
+      "heading": "**M20 — Revelation's nearest neighbour is Mark**, at **0.0329 / 0.0460** — inside",
+      "startLine": 541,
+      "endLine": 545
+    },
+    {
+      "id": "am:M21:546",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M21",
+      "line": 546,
+      "heading": "**M21 — The Pauline ordering inverts the consensus.** Undisputed Paul | Pastorals",
+      "startLine": 546,
+      "endLine": 551
+    },
+    {
+      "id": "am:M22:552",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M22",
+      "line": 552,
+      "heading": "**M22 — NT criteria applied to Plato/Aristotle: one of five holds.**",
+      "startLine": 552,
+      "endLine": 560
+    },
+    {
+      "id": "am:M23:563",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M23",
+      "line": 563,
+      "heading": "**M23 — No whole-text operator.** Monotone alignment (DTW on 40 blocks, 60-shuffle",
+      "startLine": 563,
+      "endLine": 567
+    },
+    {
+      "id": "am:M24:568",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M24",
+      "line": 568,
+      "heading": "**M24 — Mediation through Aristophanes fails.** 100 routes, 2,000-shuffle direct",
+      "startLine": 568,
+      "endLine": 573
+    },
+    {
+      "id": "am:M25:574",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M25",
+      "line": 574,
+      "heading": "**M25 — Corpus-layer leak deficit: TEST VOID.** EA-LEAK-DEFICIT-02",
+      "startLine": 574,
+      "endLine": 582
+    },
+    {
+      "id": "am:M29:884",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M29",
+      "line": 884,
+      "heading": "## 17. M29 — THE PROCEDURAL INSTRUMENT",
+      "startLine": 884,
+      "endLine": 943
+    },
+    {
+      "id": "am:M30:944",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M30",
+      "line": 944,
+      "heading": "## 18. M30 — THE NAMING-GAP REFLEX",
+      "startLine": 944,
+      "endLine": 1048
+    },
+    {
+      "id": "am:M31:1049",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M31",
+      "line": 1049,
+      "heading": "## 19. M31 — αὐτεπιτακτική: the coined self-commanding position",
+      "startLine": 1049,
+      "endLine": 1086
+    },
+    {
+      "id": "am:M32:1087",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M32",
+      "line": 1087,
+      "heading": "## 20. M32 — κερματισμός and the two demands for recombination",
+      "startLine": 1087,
+      "endLine": 1120
+    },
+    {
+      "id": "am:M34:1172",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M34",
+      "line": 1172,
+      "heading": "## 23. M34 — THE EXCLUDED TWIN",
+      "startLine": 1172,
+      "endLine": 1234
+    },
+    {
+      "id": "am:M35:1235",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M35",
+      "line": 1235,
+      "heading": "## 24. M35 — THE FORGERY AND LEGITIMACY CENSUS",
+      "startLine": 1235,
+      "endLine": 1294
+    },
+    {
+      "id": "am:M36:1295",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M36",
+      "line": 1295,
+      "heading": "## 25. M36 — THE THEOPHRASTUS RESULT IS VOID AS A CONTROL",
+      "startLine": 1295,
+      "endLine": 1356
+    },
+    {
+      "id": "am:M37:1357",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M37",
+      "line": 1357,
+      "heading": "## 26. M37 — COMPLEMENTARITY: THE MEASURE FAILS ON VOCABULARY AND THE OBJECT IS LEVEL-DEPENDENT",
+      "startLine": 1357,
+      "endLine": 1439
+    },
+    {
+      "id": "am:M38:1440",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M38",
+      "line": 1440,
+      "heading": "## 27. M38 — THE AUXILIARY LEDGER: CHARGING BOTH MODELS",
+      "startLine": 1440,
+      "endLine": 1609
+    },
+    {
+      "id": "am:M39:1610",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M39",
+      "line": 1610,
+      "heading": "## 28. M39 — THE CERTIFICATION ASYMMETRY: ARISTOTLE IS THE ONLY ANCHORED POSITION",
+      "startLine": 1610,
+      "endLine": 1695
+    },
+    {
+      "id": "am:M41:1696",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M41",
+      "line": 1696,
+      "heading": "## 30. M41 — THE CLASSICAL LAYER BENEATH OPERATIVE NUMISMATICS",
+      "startLine": 1696,
+      "endLine": 1746
+    },
+    {
+      "id": "am:M42:1747",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M42",
+      "line": 1747,
+      "heading": "## 31. M42 — READING *οὔτε ὅ τι ἐνδέχεται συλλογίσασθαι διαιρούμενοι ξυνίεσαν* THROUGH THE CONFIGURATION",
+      "startLine": 1747,
+      "endLine": 1806
+    },
+    {
+      "id": "am:M43:1807",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M43",
+      "line": 1807,
+      "heading": "## 32. M43 — ⚠ THE CONTROL PROBLEM IS **NOT** SOLVED: WHAT SCHOLASTIC PAIRS DO AND DO NOT SUPPLY",
+      "startLine": 1807,
+      "endLine": 1856
+    },
+    {
+      "id": "am:M43:1857",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M43",
+      "line": 1857,
+      "heading": "## 32a. M43 — SCHOLASTIC AND RELIGIOUS SUCCESSION PAIRS (person-distinctness only)",
+      "startLine": 1857,
+      "endLine": 1966
+    },
+    {
+      "id": "am:M43d:1967",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M43d",
+      "line": 1967,
+      "heading": "## 32.1 M43d — ALBERT RETRIEVED, AND THE COMMENTARY CONTAMINATION",
+      "startLine": 1967,
+      "endLine": 2016
+    },
+    {
+      "id": "am:M44:2017",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M44",
+      "line": 2017,
+      "heading": "## 33. M44 — THE AUTHORIAL ECONOMY, AND THE CIRCULARITY OF ITS ADJUDICATION",
+      "startLine": 2017,
+      "endLine": 2133
+    },
+    {
+      "id": "am:M45:2134",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M45",
+      "line": 2134,
+      "heading": "## 34. M45 — THE ARGUMENTATIVE SPINE: A DEFAULT EARNS PRIOR, NOT LIKELIHOOD",
+      "startLine": 2134,
+      "endLine": 2262
+    },
+    {
+      "id": "am:M46:2263",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M46",
+      "line": 2263,
+      "heading": "## 35. M46 — RECEPTION CAPTURE: THE VOCABULARY BY WHICH A POSITION IS KNOWN",
+      "startLine": 2263,
+      "endLine": 2409
+    },
+    {
+      "id": "am:M47:2410",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M47",
+      "line": 2410,
+      "heading": "## 36. M47 — RECEPTION CAPTURE, CONTROLLED: HEGEL/MARX, WORDSWORTH/COLERIDGE, AND TWO MIS-SHAPED PAIRS",
+      "startLine": 2410,
+      "endLine": 2656
+    },
+    {
+      "id": "am:M48:2657",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M48",
+      "line": 2657,
+      "heading": "## 37. M48 — THE RELATION-TYPE BATTERY: FULL RESULTS, AND NO DISCRIMINATORY POWER",
+      "startLine": 2657,
+      "endLine": 2825
+    },
+    {
+      "id": "am:M49:2826",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M49",
+      "line": 2826,
+      "heading": "## 38. M49 — ATTESTATION OF THE TEACHING RELATION (counts only; see Notebook Round 40)",
+      "startLine": 2826,
+      "endLine": 2848
+    },
+    {
+      "id": "am:M50:2849",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M50",
+      "line": 2849,
+      "heading": "## 39. M50 — NON-IDENTIFIABILITY: THE MASTER-STUDENT RELATION IS NOT EVIDENCE OF MAKER PLURALITY",
+      "startLine": 2849,
+      "endLine": 2968
+    },
+    {
+      "id": "am:M51:2969",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M51",
+      "line": 2969,
+      "heading": "## 40. M51 — THE TRANSFER CLASS, ENUMERATED",
+      "startLine": 2969,
+      "endLine": 3072
+    },
+    {
+      "id": "am:M52:3073",
+      "kind": "measurement_or_argument_anchor",
+      "label": "M52",
+      "line": 3073,
+      "heading": "## 41. M52 — [MOVED] the commentary tradition on the M40 passages",
+      "startLine": 3073,
+      "endLine": 3100
+    }
+  ],
+  "typedTableRows": [
+    {
+      "id": "am:row:253",
+      "dataset": "M2-dispersion",
+      "line": 253,
+      "raw": "    thucydides   0.0097    (n=8)",
+      "values": {
+        "corpus": "thucydides",
+        "dispersion": 0.0097,
+        "n": 8
+      },
+      "standing": "historical descriptive; candidate cluster cannot calibrate author identity"
+    },
+    {
+      "id": "am:row:254",
+      "dataset": "M2-dispersion",
+      "line": 254,
+      "raw": "    herodotus    0.0103    (n=9)",
+      "values": {
+        "corpus": "herodotus",
+        "dispersion": 0.0103,
+        "n": 9
+      },
+      "standing": "historical descriptive; candidate cluster cannot calibrate author identity"
+    },
+    {
+      "id": "am:row:255",
+      "dataset": "M2-dispersion",
+      "line": 255,
+      "raw": "    plotinus     0.0130    (n=6)",
+      "values": {
+        "corpus": "plotinus",
+        "dispersion": 0.013,
+        "n": 6
+      },
+      "standing": "historical descriptive; candidate cluster cannot calibrate author identity"
+    },
+    {
+      "id": "am:row:256",
+      "dataset": "M2-dispersion",
+      "line": 256,
+      "raw": "    philo        0.0197    (n=29)",
+      "values": {
+        "corpus": "philo",
+        "dispersion": 0.0197,
+        "n": 29
+      },
+      "standing": "historical descriptive; candidate cluster cannot calibrate author identity"
+    },
+    {
+      "id": "am:row:257",
+      "dataset": "M2-dispersion",
+      "line": 257,
+      "raw": "    josephus     0.0264    (n=4)",
+      "values": {
+        "corpus": "josephus",
+        "dispersion": 0.0264,
+        "n": 4
+      },
+      "standing": "historical descriptive; candidate cluster cannot calibrate author identity"
+    },
+    {
+      "id": "am:row:258",
+      "dataset": "M2-dispersion",
+      "line": 258,
+      "raw": "    aristophanes 0.0358    (n=11)",
+      "values": {
+        "corpus": "aristophanes",
+        "dispersion": 0.0358,
+        "n": 11
+      },
+      "standing": "historical descriptive; candidate cluster cannot calibrate author identity"
+    },
+    {
+      "id": "am:row:259",
+      "dataset": "M2-dispersion",
+      "line": 259,
+      "raw": "    xenophon     0.0533    (n=9)",
+      "values": {
+        "corpus": "xenophon",
+        "dispersion": 0.0533,
+        "n": 9
+      },
+      "standing": "historical descriptive; candidate cluster cannot calibrate author identity"
+    },
+    {
+      "id": "am:row:260",
+      "dataset": "M2-dispersion",
+      "line": 260,
+      "raw": "    plato        0.0570    (n=24)",
+      "values": {
+        "corpus": "plato",
+        "dispersion": 0.057,
+        "n": 24
+      },
+      "standing": "historical descriptive; candidate cluster cannot calibrate author identity"
+    },
+    {
+      "id": "am:row:261",
+      "dataset": "M2-dispersion",
+      "line": 261,
+      "raw": "    ARISTOTLE    0.1033    (n=30)   ← highest in the sample by a factor of two",
+      "values": {
+        "corpus": "ARISTOTLE",
+        "dispersion": 0.1033,
+        "n": 30
+      },
+      "standing": "historical descriptive; candidate cluster cannot calibrate author identity"
+    },
+    {
+      "id": "am:row:961",
+      "dataset": "M30-naming-gap",
+      "line": 961,
+      "raw": "    ARISTOTLE                     8.43    81 /   960,910             30.9",
+      "values": {
+        "corpus": "ARISTOTLE",
+        "gapPer100k": 8.43,
+        "rawCount": 81,
+        "tokens": 960910,
+        "divisionPer10k": 30.9
+      },
+      "standing": "descriptive token rates; token-level inference withdrawn; work-level result not diagnostic of maker count"
+    },
+    {
+      "id": "am:row:962",
+      "dataset": "M30-naming-gap",
+      "line": 962,
+      "raw": "    Diogenes Laertius             2.74     3 /   109,679             16.1",
+      "values": {
+        "corpus": "Diogenes Laertius",
+        "gapPer100k": 2.74,
+        "rawCount": 3,
+        "tokens": 109679,
+        "divisionPer10k": 16.1
+      },
+      "standing": "descriptive token rates; token-level inference withdrawn; work-level result not diagnostic of maker count"
+    },
+    {
+      "id": "am:row:963",
+      "dataset": "M30-naming-gap",
+      "line": 963,
+      "raw": "    PLATO                         2.60    15 /   576,894             15.4",
+      "values": {
+        "corpus": "PLATO",
+        "gapPer100k": 2.6,
+        "rawCount": 15,
+        "tokens": 576894,
+        "divisionPer10k": 15.4
+      },
+      "standing": "descriptive token rates; token-level inference withdrawn; work-level result not diagnostic of maker count"
+    },
+    {
+      "id": "am:row:964",
+      "dataset": "M30-naming-gap",
+      "line": 964,
+      "raw": "    Herodotus                     2.16     4 /   184,935              3.7",
+      "values": {
+        "corpus": "Herodotus",
+        "gapPer100k": 2.16,
+        "rawCount": 4,
+        "tokens": 184935,
+        "divisionPer10k": 3.7
+      },
+      "standing": "descriptive token rates; token-level inference withdrawn; work-level result not diagnostic of maker count"
+    },
+    {
+      "id": "am:row:965",
+      "dataset": "M30-naming-gap",
+      "line": 965,
+      "raw": "    Aristophanes                  1.96     2 /   102,058              4.0",
+      "values": {
+        "corpus": "Aristophanes",
+        "gapPer100k": 1.96,
+        "rawCount": 2,
+        "tokens": 102058,
+        "divisionPer10k": 4
+      },
+      "standing": "descriptive token rates; token-level inference withdrawn; work-level result not diagnostic of maker count"
+    },
+    {
+      "id": "am:row:966",
+      "dataset": "M30-naming-gap",
+      "line": 966,
+      "raw": "    Josephus                      0.64     3 /   467,569              5.4",
+      "values": {
+        "corpus": "Josephus",
+        "gapPer100k": 0.64,
+        "rawCount": 3,
+        "tokens": 467569,
+        "divisionPer10k": 5.4
+      },
+      "standing": "descriptive token rates; token-level inference withdrawn; work-level result not diagnostic of maker count"
+    },
+    {
+      "id": "am:row:967",
+      "dataset": "M30-naming-gap",
+      "line": 967,
+      "raw": "    Plotinus                      0.47     1 /   214,028             36.8",
+      "values": {
+        "corpus": "Plotinus",
+        "gapPer100k": 0.47,
+        "rawCount": 1,
+        "tokens": 214028,
+        "divisionPer10k": 36.8
+      },
+      "standing": "descriptive token rates; token-level inference withdrawn; work-level result not diagnostic of maker count"
+    },
+    {
+      "id": "am:row:968",
+      "dataset": "M30-naming-gap",
+      "line": 968,
+      "raw": "    Philo                         0.35     2 /   575,592             13.3",
+      "values": {
+        "corpus": "Philo",
+        "gapPer100k": 0.35,
+        "rawCount": 2,
+        "tokens": 575592,
+        "divisionPer10k": 13.3
+      },
+      "standing": "descriptive token rates; token-level inference withdrawn; work-level result not diagnostic of maker count"
+    },
+    {
+      "id": "am:row:969",
+      "dataset": "M30-naming-gap",
+      "line": 969,
+      "raw": "    Xenophon                      0.32     1 /   310,278              1.7",
+      "values": {
+        "corpus": "Xenophon",
+        "gapPer100k": 0.32,
+        "rawCount": 1,
+        "tokens": 310278,
+        "divisionPer10k": 1.7
+      },
+      "standing": "descriptive token rates; token-level inference withdrawn; work-level result not diagnostic of maker count"
+    },
+    {
+      "id": "am:row:970",
+      "dataset": "M30-naming-gap",
+      "line": 970,
+      "raw": "    Thucydides                    0.00     0 /   150,157              1.2",
+      "values": {
+        "corpus": "Thucydides",
+        "gapPer100k": 0,
+        "rawCount": 0,
+        "tokens": 150157,
+        "divisionPer10k": 1.2
+      },
+      "standing": "descriptive token rates; token-level inference withdrawn; work-level result not diagnostic of maker count"
+    },
+    {
+      "id": "am:row:971",
+      "dataset": "M30-naming-gap",
+      "line": 971,
+      "raw": "    Hippocratic (multi-hand)      0.00     0 /    98,175              2.4",
+      "values": {
+        "corpus": "Hippocratic (multi-hand)",
+        "gapPer100k": 0,
+        "rawCount": 0,
+        "tokens": 98175,
+        "divisionPer10k": 2.4
+      },
+      "standing": "descriptive token rates; token-level inference withdrawn; work-level result not diagnostic of maker count"
+    },
+    {
+      "id": "am:row:972",
+      "dataset": "M30-naming-gap",
+      "line": 972,
+      "raw": "    Greek NT                      0.00     0 /   116,244              1.3",
+      "values": {
+        "corpus": "Greek NT",
+        "gapPer100k": 0,
+        "rawCount": 0,
+        "tokens": 116244,
+        "divisionPer10k": 1.3
+      },
+      "standing": "descriptive token rates; token-level inference withdrawn; work-level result not diagnostic of maker count"
+    },
+    {
+      "id": "am:row:996",
+      "dataset": "M30-work-level",
+      "line": 996,
+      "raw": "    Plato + Aristotle       16 of 32 works    50.0%",
+      "values": {
+        "group": "Plato + Aristotle",
+        "positiveWorks": 16,
+        "works": 32,
+        "percent": 50
+      },
+      "standing": "reported work-level analysis; missing independent control for maker plurality"
+    },
+    {
+      "id": "am:row:997",
+      "dataset": "M30-work-level",
+      "line": 997,
+      "raw": "    Plotinus + Philo         1 of 21 works     4.8%",
+      "values": {
+        "group": "Plotinus + Philo",
+        "positiveWorks": 1,
+        "works": 21,
+        "percent": 4.8
+      },
+      "standing": "reported work-level analysis; missing independent control for maker plurality"
+    },
+    {
+      "id": "am:row:2697",
+      "dataset": "M48-size-matched",
+      "line": 2697,
+      "raw": "    Wundt → Titchener     98.3   0.618    26.1    7.3   0.349   0.739",
+      "values": {
+        "pair": "Wundt → Titchener",
+        "F2": 98.3,
+        "F3": 0.618,
+        "F4": 26.1,
+        "F5": 7.3,
+        "F8": 0.349,
+        "F9": 0.739
+      },
+      "standing": "historical; no relation-type discriminatory power; Albert/Aquinas shared-source contamination"
+    },
+    {
+      "id": "am:row:2698",
+      "dataset": "M48-size-matched",
+      "line": 2698,
+      "raw": "    Freud → Jung          99.7   0.740    26.1    1.7   0.508   0.739",
+      "values": {
+        "pair": "Freud → Jung",
+        "F2": 99.7,
+        "F3": 0.74,
+        "F4": 26.1,
+        "F5": 1.7,
+        "F8": 0.508,
+        "F9": 0.739
+      },
+      "standing": "historical; no relation-type discriminatory power; Albert/Aquinas shared-source contamination"
+    },
+    {
+      "id": "am:row:2699",
+      "dataset": "M48-size-matched",
+      "line": 2699,
+      "raw": "    Albert → Aquinas      90.7   1.013    50.4    3.7   0.451   0.509",
+      "values": {
+        "pair": "Albert → Aquinas",
+        "F2": 90.7,
+        "F3": 1.013,
+        "F4": 50.4,
+        "F5": 3.7,
+        "F8": 0.451,
+        "F9": 0.509
+      },
+      "standing": "historical; no relation-type discriminatory power; Albert/Aquinas shared-source contamination"
+    },
+    {
+      "id": "am:row:2700",
+      "dataset": "M48-size-matched",
+      "line": 2700,
+      "raw": "    PLATO → ARISTOTLE     92.0   0.679    30.6    2.7   0.378   0.694",
+      "values": {
+        "pair": "PLATO → ARISTOTLE",
+        "F2": 92,
+        "F3": 0.679,
+        "F4": 30.6,
+        "F5": 2.7,
+        "F8": 0.378,
+        "F9": 0.694
+      },
+      "standing": "historical; no relation-type discriminatory power; Albert/Aquinas shared-source contamination"
+    },
+    {
+      "id": "am:row:2716",
+      "dataset": "M48-unmatched",
+      "line": 2716,
+      "raw": "    Isocrates → Isaeus          [excluded]   0.27   94.0  0.691   32.6  11.7  0.278  0.674",
+      "values": {
+        "pair": "Isocrates → Isaeus",
+        "reportedClass": "[excluded]",
+        "F1": 0.27,
+        "F2": 94,
+        "F3": 0.691,
+        "F4": 32.6,
+        "F5": 11.7,
+        "F8": 0.278,
+        "F9": 0.674
+      },
+      "standing": "historical; source labels retained; excluded controls not admitted; no relation-type discriminatory power"
+    },
+    {
+      "id": "am:row:2717",
+      "dataset": "M48-unmatched",
+      "line": 2717,
+      "raw": "    Isaeus → Demosthenes        [excluded]   8.80   96.7  0.665   25.9   3.0  0.384  0.741",
+      "values": {
+        "pair": "Isaeus → Demosthenes",
+        "reportedClass": "[excluded]",
+        "F1": 8.8,
+        "F2": 96.7,
+        "F3": 0.665,
+        "F4": 25.9,
+        "F5": 3,
+        "F8": 0.384,
+        "F9": 0.741
+      },
+      "standing": "historical; source labels retained; excluded controls not admitted; no relation-type discriminatory power"
+    },
+    {
+      "id": "am:row:2718",
+      "dataset": "M48-unmatched",
+      "line": 2718,
+      "raw": "    Lysias → Isocrates          contemp.     2.18  100.0  0.712   32.3   0.7  0.404  0.677",
+      "values": {
+        "pair": "Lysias → Isocrates",
+        "reportedClass": "contemp.",
+        "F1": 2.18,
+        "F2": 100,
+        "F3": 0.712,
+        "F4": 32.3,
+        "F5": 0.7,
+        "F8": 0.404,
+        "F9": 0.677
+      },
+      "standing": "historical; source labels retained; excluded controls not admitted; no relation-type discriminatory power"
+    },
+    {
+      "id": "am:row:2719",
+      "dataset": "M48-unmatched",
+      "line": 2719,
+      "raw": "    Herodotus → Thucydides      contemp.     0.82   76.0  0.705   34.2  22.7  0.244  0.658",
+      "values": {
+        "pair": "Herodotus → Thucydides",
+        "reportedClass": "contemp.",
+        "F1": 0.82,
+        "F2": 76,
+        "F3": 0.705,
+        "F4": 34.2,
+        "F5": 22.7,
+        "F8": 0.244,
+        "F9": 0.658
+      },
+      "standing": "historical; source labels retained; excluded controls not admitted; no relation-type discriminatory power"
+    },
+    {
+      "id": "am:row:2720",
+      "dataset": "M48-unmatched",
+      "line": 2720,
+      "raw": "    Thucydides → Xenophon       continuation 2.08   98.7  0.658   29.1   4.0  0.383  0.709",
+      "values": {
+        "pair": "Thucydides → Xenophon",
+        "reportedClass": "continuation",
+        "F1": 2.08,
+        "F2": 98.7,
+        "F3": 0.658,
+        "F4": 29.1,
+        "F5": 4,
+        "F8": 0.383,
+        "F9": 0.709
+      },
+      "standing": "historical; source labels retained; excluded controls not admitted; no relation-type discriminatory power"
+    },
+    {
+      "id": "am:row:2721",
+      "dataset": "M48-unmatched",
+      "line": 2721,
+      "raw": "    Herodotus → Josephus        distant      2.71   79.3  0.493   21.8  23.7  0.230  0.782",
+      "values": {
+        "pair": "Herodotus → Josephus",
+        "reportedClass": "distant",
+        "F1": 2.71,
+        "F2": 79.3,
+        "F3": 0.493,
+        "F4": 21.8,
+        "F5": 23.7,
+        "F8": 0.23,
+        "F9": 0.782
+      },
+      "standing": "historical; source labels retained; excluded controls not admitted; no relation-type discriminatory power"
+    },
+    {
+      "id": "am:row:2722",
+      "dataset": "M48-unmatched",
+      "line": 2722,
+      "raw": "    Thucydides → Philo          distant      3.91   91.3  0.346   20.1   7.7  0.223  0.799",
+      "values": {
+        "pair": "Thucydides → Philo",
+        "reportedClass": "distant",
+        "F1": 3.91,
+        "F2": 91.3,
+        "F3": 0.346,
+        "F4": 20.1,
+        "F5": 7.7,
+        "F8": 0.223,
+        "F9": 0.799
+      },
+      "standing": "historical; source labels retained; excluded controls not admitted; no relation-type discriminatory power"
+    },
+    {
+      "id": "am:row:2723",
+      "dataset": "M48-unmatched",
+      "line": 2723,
+      "raw": "    Herodotus → Plotinus        distant      1.11   65.7  0.545   33.5  22.7  0.169  0.665",
+      "values": {
+        "pair": "Herodotus → Plotinus",
+        "reportedClass": "distant",
+        "F1": 1.11,
+        "F2": 65.7,
+        "F3": 0.545,
+        "F4": 33.5,
+        "F5": 22.7,
+        "F8": 0.169,
+        "F9": 0.665
+      },
+      "standing": "historical; source labels retained; excluded controls not admitted; no relation-type discriminatory power"
+    },
+    {
+      "id": "am:row:2724",
+      "dataset": "M48-unmatched",
+      "line": 2724,
+      "raw": "    Homer → Apollonius          constructed  0.10   85.0  0.567   19.6   5.0  0.286  0.804",
+      "values": {
+        "pair": "Homer → Apollonius",
+        "reportedClass": "constructed",
+        "F1": 0.1,
+        "F2": 85,
+        "F3": 0.567,
+        "F4": 19.6,
+        "F5": 5,
+        "F8": 0.286,
+        "F9": 0.804
+      },
+      "standing": "historical; source labels retained; excluded controls not admitted; no relation-type discriminatory power"
+    },
+    {
+      "id": "am:row:2725",
+      "dataset": "M48-unmatched",
+      "line": 2725,
+      "raw": "    Hesiod → Apollonius         constructed  2.47   97.7  0.521   27.3  17.0  0.214  0.727",
+      "values": {
+        "pair": "Hesiod → Apollonius",
+        "reportedClass": "constructed",
+        "F1": 2.47,
+        "F2": 97.7,
+        "F3": 0.521,
+        "F4": 27.3,
+        "F5": 17,
+        "F8": 0.214,
+        "F9": 0.727
+      },
+      "standing": "historical; source labels retained; excluded controls not admitted; no relation-type discriminatory power"
+    },
+    {
+      "id": "am:row:2726",
+      "dataset": "M48-unmatched",
+      "line": 2726,
+      "raw": "    Homer → Hesiod              contemp.     0.04   83.7  0.587   23.9   1.5  0.277  0.761",
+      "values": {
+        "pair": "Homer → Hesiod",
+        "reportedClass": "contemp.",
+        "F1": 0.04,
+        "F2": 83.7,
+        "F3": 0.587,
+        "F4": 23.9,
+        "F5": 1.5,
+        "F8": 0.277,
+        "F9": 0.761
+      },
+      "standing": "historical; source labels retained; excluded controls not admitted; no relation-type discriminatory power"
+    },
+    {
+      "id": "am:row:2727",
+      "dataset": "M48-unmatched",
+      "line": 2727,
+      "raw": "    Caeiro → Reis               heteronymic  2.54   96.6  0.477   15.5  16.7  0.353  0.845",
+      "values": {
+        "pair": "Caeiro → Reis",
+        "reportedClass": "heteronymic",
+        "F1": 2.54,
+        "F2": 96.6,
+        "F3": 0.477,
+        "F4": 15.5,
+        "F5": 16.7,
+        "F8": 0.353,
+        "F9": 0.845
+      },
+      "standing": "historical; source labels retained; excluded controls not admitted; no relation-type discriminatory power"
+    },
+    {
+      "id": "am:row:2728",
+      "dataset": "M48-unmatched",
+      "line": 2728,
+      "raw": "    Caeiro → Campos             heteronymic  6.12   99.6  0.609   20.2   9.3  0.380  0.798",
+      "values": {
+        "pair": "Caeiro → Campos",
+        "reportedClass": "heteronymic",
+        "F1": 6.12,
+        "F2": 99.6,
+        "F3": 0.609,
+        "F4": 20.2,
+        "F5": 9.3,
+        "F8": 0.38,
+        "F9": 0.798
+      },
+      "standing": "historical; source labels retained; excluded controls not admitted; no relation-type discriminatory power"
+    },
+    {
+      "id": "am:row:2729",
+      "dataset": "M48-unmatched",
+      "line": 2729,
+      "raw": "    Caeiro → Mora               heteronymic  2.58   89.3  0.481   23.9  22.7  0.274  0.761",
+      "values": {
+        "pair": "Caeiro → Mora",
+        "reportedClass": "heteronymic",
+        "F1": 2.58,
+        "F2": 89.3,
+        "F3": 0.481,
+        "F4": 23.9,
+        "F5": 22.7,
+        "F8": 0.274,
+        "F9": 0.761
+      },
+      "standing": "historical; source labels retained; excluded controls not admitted; no relation-type discriminatory power"
+    },
+    {
+      "id": "am:row:2730",
+      "dataset": "M48-unmatched",
+      "line": 2730,
+      "raw": "    Caeiro → Soares (unrelated) heteronymic  7.31   95.7  0.549   19.6  10.3  0.377  0.804",
+      "values": {
+        "pair": "Caeiro → Soares (unrelated)",
+        "reportedClass": "heteronymic",
+        "F1": 7.31,
+        "F2": 95.7,
+        "F3": 0.549,
+        "F4": 19.6,
+        "F5": 10.3,
+        "F8": 0.377,
+        "F9": 0.804
+      },
+      "standing": "historical; source labels retained; excluded controls not admitted; no relation-type discriminatory power"
+    },
+    {
+      "id": "am:row:2731",
+      "dataset": "M48-unmatched",
+      "line": 2731,
+      "raw": "    Either/Or A → B             heteronymic  1.03   98.7  0.981   48.0   1.0  0.535  0.520",
+      "values": {
+        "pair": "Either/Or A → B",
+        "reportedClass": "heteronymic",
+        "F1": 1.03,
+        "F2": 98.7,
+        "F3": 0.981,
+        "F4": 48,
+        "F5": 1,
+        "F8": 0.535,
+        "F9": 0.52
+      },
+      "standing": "historical; source labels retained; excluded controls not admitted; no relation-type discriminatory power"
+    },
+    {
+      "id": "am:row:2732",
+      "dataset": "M48-unmatched",
+      "line": 2732,
+      "raw": "    A → signed                  heteronymic  0.85   94.7  0.438   10.9  34.0  0.280  0.891",
+      "values": {
+        "pair": "A → signed",
+        "reportedClass": "heteronymic",
+        "F1": 0.85,
+        "F2": 94.7,
+        "F3": 0.438,
+        "F4": 10.9,
+        "F5": 34,
+        "F8": 0.28,
+        "F9": 0.891
+      },
+      "standing": "historical; source labels retained; excluded controls not admitted; no relation-type discriminatory power"
+    },
+    {
+      "id": "am:row:2740",
+      "dataset": "M48-deeper",
+      "line": 2740,
+      "raw": "    Wundt → Titchener    0.533   92.1   57.0    +5.7  0.991   98/93",
+      "values": {
+        "pair": "Wundt → Titchener",
+        "G1": 0.533,
+        "G2": 92.1,
+        "G3": 57,
+        "G4": 5.7,
+        "G5": 0.991,
+        "forwardReverseReported": "98/93"
+      },
+      "standing": "historical; no relation-type discriminatory power"
+    },
+    {
+      "id": "am:row:2741",
+      "dataset": "M48-deeper",
+      "line": 2741,
+      "raw": "    Freud → Jung         0.684   98.8   78.8    +1.5  0.990  100/98",
+      "values": {
+        "pair": "Freud → Jung",
+        "G1": 0.684,
+        "G2": 98.8,
+        "G3": 78.8,
+        "G4": 1.5,
+        "G5": 0.99,
+        "forwardReverseReported": "100/98"
+      },
+      "standing": "historical; no relation-type discriminatory power"
+    },
+    {
+      "id": "am:row:2742",
+      "dataset": "M48-deeper",
+      "line": 2742,
+      "raw": "    Albert → Aquinas     0.699   94.2   51.5    −5.0  0.963   91/96",
+      "values": {
+        "pair": "Albert → Aquinas",
+        "G1": 0.699,
+        "G2": 94.2,
+        "G3": 51.5,
+        "G4": -5,
+        "G5": 0.963,
+        "forwardReverseReported": "91/96"
+      },
+      "standing": "historical; no relation-type discriminatory power"
+    },
+    {
+      "id": "am:row:2743",
+      "dataset": "M48-deeper",
+      "line": 2743,
+      "raw": "    PLATO → ARISTOTLE    0.570   89.7   56.9    −4.7  0.973   92/97",
+      "values": {
+        "pair": "PLATO → ARISTOTLE",
+        "G1": 0.57,
+        "G2": 89.7,
+        "G3": 56.9,
+        "G4": -4.7,
+        "G5": 0.973,
+        "forwardReverseReported": "92/97"
+      },
+      "standing": "historical; no relation-type discriminatory power"
+    },
+    {
+      "id": "am:row:2746",
+      "dataset": "M48-ngram",
+      "line": 2746,
+      "raw": "    Wundt → Titchener     95.0     88.2",
+      "values": {
+        "pair": "Wundt → Titchener",
+        "bigram": 95,
+        "trigram": 88.2
+      },
+      "standing": "historical; language confound"
+    },
+    {
+      "id": "am:row:2747",
+      "dataset": "M48-ngram",
+      "line": 2747,
+      "raw": "    Freud → Jung         100.0     89.9",
+      "values": {
+        "pair": "Freud → Jung",
+        "bigram": 100,
+        "trigram": 89.9
+      },
+      "standing": "historical; language confound"
+    },
+    {
+      "id": "am:row:2748",
+      "dataset": "M48-ngram",
+      "line": 2748,
+      "raw": "    Albert → Aquinas      93.8     87.2",
+      "values": {
+        "pair": "Albert → Aquinas",
+        "bigram": 93.8,
+        "trigram": 87.2
+      },
+      "standing": "historical; language confound"
+    },
+    {
+      "id": "am:row:2749",
+      "dataset": "M48-ngram",
+      "line": 2749,
+      "raw": "    PLATO → ARISTOTLE     90.9     77.2",
+      "values": {
+        "pair": "PLATO → ARISTOTLE",
+        "bigram": 90.9,
+        "trigram": 77.2
+      },
+      "standing": "historical; language confound"
+    },
+    {
+      "id": "am:row:2757",
+      "dataset": "M48-coverage",
+      "line": 2757,
+      "raw": "    Albert → Aquinas          97.5    96.0      0.0",
+      "values": {
+        "pair": "Albert → Aquinas",
+        "COV": 97.5,
+        "REV": 96,
+        "contiguousSizeMatchedCOV": 0
+      },
+      "standing": "historical; size confound; contiguous windows required"
+    },
+    {
+      "id": "am:row:2758",
+      "dataset": "M48-coverage",
+      "line": 2758,
+      "raw": "    Freud → Jung              92.3    92.7     50.0",
+      "values": {
+        "pair": "Freud → Jung",
+        "COV": 92.3,
+        "REV": 92.7,
+        "contiguousSizeMatchedCOV": 50
+      },
+      "standing": "historical; size confound; contiguous windows required"
+    },
+    {
+      "id": "am:row:2759",
+      "dataset": "M48-coverage",
+      "line": 2759,
+      "raw": "    Wundt → Titchener         68.6    93.1     25.0",
+      "values": {
+        "pair": "Wundt → Titchener",
+        "COV": 68.6,
+        "REV": 93.1,
+        "contiguousSizeMatchedCOV": 25
+      },
+      "standing": "historical; size confound; contiguous windows required"
+    },
+    {
+      "id": "am:row:2760",
+      "dataset": "M48-coverage",
+      "line": 2760,
+      "raw": "    PLATO → ARISTOTLE         66.8    87.5     18.8",
+      "values": {
+        "pair": "PLATO → ARISTOTLE",
+        "COV": 66.8,
+        "REV": 87.5,
+        "contiguousSizeMatchedCOV": 18.8
+      },
+      "standing": "historical; size confound; contiguous windows required"
+    },
+    {
+      "id": "am:row:2761",
+      "dataset": "M48-coverage",
+      "line": 2761,
+      "raw": "    [het] Caeiro → Campos     20.0    51.5     20.0",
+      "values": {
+        "pair": "[het] Caeiro → Campos",
+        "COV": 20,
+        "REV": 51.5,
+        "contiguousSizeMatchedCOV": 20
+      },
+      "standing": "historical; size confound; contiguous windows required"
+    },
+    {
+      "id": "am:row:2762",
+      "dataset": "M48-coverage",
+      "line": 2762,
+      "raw": "    [het] Caeiro → Reis        0.0    30.8      0.0",
+      "values": {
+        "pair": "[het] Caeiro → Reis",
+        "COV": 0,
+        "REV": 30.8,
+        "contiguousSizeMatchedCOV": 0
+      },
+      "standing": "historical; size confound; contiguous windows required"
+    },
+    {
+      "id": "am:row:2763",
+      "dataset": "M48-coverage",
+      "line": 2763,
+      "raw": "    [het] Caeiro → Mora        0.0     0.0      0.0",
+      "values": {
+        "pair": "[het] Caeiro → Mora",
+        "COV": 0,
+        "REV": 0,
+        "contiguousSizeMatchedCOV": 0
+      },
+      "standing": "historical; size confound; contiguous windows required"
+    }
+  ],
+  "numericTextBlocks": [
+    {
+      "id": "am:block:241",
+      "kind": "numeric_text_block",
+      "startLine": 241,
+      "endLine": 244,
+      "raw": "    **Xenophon is inside the candidate cluster (M33) and cannot calibrate a\n    same-author band without assuming the answer.** His within-author dispersion\n    is mean 0.0530, max 0.1598 — including him would have raised the ceiling from\n    0.0323 to 0.1598, a fivefold inflation of what counts as \"one author.\"",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:246",
+      "kind": "numeric_text_block",
+      "startLine": 246,
+      "endLine": 247,
+      "raw": "    hypothesis space.** Every band comparison in this register should be read\n    against 0.0148–0.0323.",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:253",
+      "kind": "numeric_text_block",
+      "startLine": 253,
+      "endLine": 261,
+      "raw": "    thucydides   0.0097    (n=8)\n    herodotus    0.0103    (n=9)\n    plotinus     0.0130    (n=6)\n    philo        0.0197    (n=29)\n    josephus     0.0264    (n=4)\n    aristophanes 0.0358    (n=11)\n    xenophon     0.0533    (n=9)\n    plato        0.0570    (n=24)\n    ARISTOTLE    0.1033    (n=30)   ← highest in the sample by a factor of two",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:295",
+      "kind": "numeric_text_block",
+      "startLine": 295,
+      "endLine": 297,
+      "raw": "    OUTSIDE the cluster    n=10   mean +0.0760   range +0.0316 to +0.1358\n    CROSS cluster/outside  n=20   mean +0.0729\n    WITHIN the cluster     n= 6   mean +0.0587   range +0.0299 to +0.0787",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:358",
+      "kind": "numeric_text_block",
+      "startLine": 358,
+      "endLine": 359,
+      "raw": "    **withdrawn** (M33). The measurement stands; the independence it assumed does\n    not.",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:381",
+      "kind": "numeric_text_block",
+      "startLine": 381,
+      "endLine": 383,
+      "raw": "    DOMAIN (subject matter)        ratio 1.373   100th pct   Z = +4.25\n    received authenticity          ratio 1.506   100th pct   Z = +3.47\n    EDITION (Perseus / First1K)    ratio 0.993    50th pct   Z = −0.10",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:406",
+      "kind": "numeric_text_block",
+      "startLine": 406,
+      "endLine": 408,
+      "raw": "    author      n    within-domain   cross-domain   ratio       Z\n    Aristotle   26         0.0667         0.0993   1.489   +4.54\n    Plato       20         0.0499         0.0592   1.186   +1.75",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:417",
+      "kind": "numeric_text_block",
+      "startLine": 417,
+      "endLine": 423,
+      "raw": "    ethics   0.0226  →   0.5th pct of multi-author pools\n    psych    0.0390  →   6.5th\n    nat      0.0465  →  16.2th\n    polit    0.0584  →  39.0th\n    bio      0.0680  →  56.8th\n    poet     0.0707  →  61.2th\n    logic    0.0942  →  88.5th",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:455",
+      "kind": "numeric_text_block",
+      "startLine": 455,
+      "endLine": 457,
+      "raw": "    CHRONOLOGY (early/middle/late)   ratio 1.442   100th pct   Z = +6.92\n    DOMAIN (subject)                 ratio 1.130    91st pct   Z = +1.42\n    FORM (dialogue / expository)     ratio 1.225    85th pct   Z = +1.08",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:461",
+      "kind": "numeric_text_block",
+      "startLine": 461,
+      "endLine": 462,
+      "raw": "    about*; Plato's by *where along a sequence*. Magnitudes fit: Plato 0.0570 is\n    roughly half of Aristotle's 0.1033 — a subset, not an expansion.",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:464",
+      "kind": "numeric_text_block",
+      "startLine": 464,
+      "endLine": 467,
+      "raw": "    stylometry, so this risks the circularity of M11. Denyer's argument (that\n    Plato could write any style at any time) makes E/M/L a *repertoire* rather\n    than a record — in which case Z=+6.92 detects a staged development, which is\n    what \"artificed\" would claim. The measurement does not distinguish these.",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:847",
+      "kind": "numeric_text_block",
+      "startLine": 847,
+      "endLine": 850,
+      "raw": "    substrate stylometry           no anomaly; the pair is ordinary or close\n    Aristotle's heterogeneity      explained — it is the object (M28)\n    whole-text transform           negative (M23)\n    MECHANISM                      NEGATIVE — Plato's constructed Aristophanes",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:960",
+      "kind": "numeric_text_block",
+      "startLine": 960,
+      "endLine": 972,
+      "raw": "    corpus                    gap/100k    raw / tokens        division/10k\n    ARISTOTLE                     8.43    81 /   960,910             30.9\n    Diogenes Laertius             2.74     3 /   109,679             16.1\n    PLATO                         2.60    15 /   576,894             15.4\n    Herodotus                     2.16     4 /   184,935              3.7\n    Aristophanes                  1.96     2 /   102,058              4.0\n    Josephus                      0.64     3 /   467,569              5.4\n    Plotinus                      0.47     1 /   214,028             36.8\n    Philo                         0.35     2 /   575,592             13.3\n    Xenophon                      0.32     1 /   310,278              1.7\n    Thucydides                    0.00     0 /   150,157              1.2\n    Hippocratic (multi-hand)      0.00     0 /    98,175              2.4\n    Greek NT                      0.00     0 /   116,244              1.3",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:982",
+      "kind": "numeric_text_block",
+      "startLine": 982,
+      "endLine": 984,
+      "raw": "    Plato + Aristotle                       96 in 1,537,804  =  6.24 /100k\n    Plotinus + Philo + Diogenes              6 in   899,299  =  0.67 /100k\n    RATIO                                                        9.4x",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:996",
+      "kind": "numeric_text_block",
+      "startLine": 996,
+      "endLine": 999,
+      "raw": "    Plato + Aristotle       16 of 32 works    50.0%\n    Plotinus + Philo         1 of 21 works     4.8%\n    RATIO                                      10.5x\n    Fisher exact, two-sided                    p = 0.0007",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:1100",
+      "kind": "numeric_text_block",
+      "startLine": 1100,
+      "endLine": 1101,
+      "raw": "    Rep 395b   0.237  κατακεκερματίσθαι ἡ τοῦ ἀνθρώπου φύσις → οἱ αὐτοὶ οὐ δύνανται\n    Rep 473d   0.509  εἰς ταὐτὸν συμπέσῃ, δύναμίς τε πολιτικὴ καὶ φιλοσοφία;",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:1181",
+      "kind": "numeric_text_block",
+      "startLine": 1181,
+      "endLine": 1184,
+      "raw": "    ῥίς      nose      102        ΚΑΛΛΙΑΣ            5\n    σάρξ     flesh      14        ἄνθρωπος           4\n    ὀφθαλμός eye         5        ζῷον, σκέλος     3, 3\n    χαλκός, κύκλος    1, 1        **ΣΩΚΡΑΤΗΣ         0**",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:1203",
+      "kind": "numeric_text_block",
+      "startLine": 1203,
+      "endLine": 1206,
+      "raw": "    Callias  in snub contexts     5 / 35   = 14.3%\n    Socrates in snub contexts     0 / 144  =  0.0%\n    Fisher exact, two-sided                  p = 0.00022\n    At Callias's rate, expected 20.6.  Observed 0.",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:1241",
+      "kind": "numeric_text_block",
+      "startLine": 1241,
+      "endLine": 1255,
+      "raw": "    term                            PLATO   ARIST\n    σύγγραμμα writing-as-thing         37       3\n    εἴδωλον image                      72      13\n    μίμημα copy                        54       7\n    κίβδηλος counterfeit/debased       13       4\n    δόκιμος assayed, approved          28      24\n    ἀδόκιμος rejected in assay          3       2\n    πλάσμα / πλαστός fabricated        16      32\n    φάντασμα appearance                31      47\n    ὑποκριτής actor                    10      32\n    γνήσιος legitimate                 16       6\n    νόθος bastard                      11       4\n    παράσημος false-stamped             1       4\n    ψευδεπίγραφος                       0       0\n    προσωπεῖον mask                     0       0",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:1338",
+      "kind": "numeric_text_block",
+      "startLine": 1338,
+      "endLine": 1339,
+      "raw": "    member of the candidate cluster satisfies it: **Aristotle**, by FD III 1, 400.\n    Socrates, Plato and Aristophanes do not. Theophrastus",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:1371",
+      "kind": "numeric_text_block",
+      "startLine": 1371,
+      "endLine": 1377,
+      "raw": "    pair                                    redund   union gain\n    PLATO | ARISTOTLE                        0.340       1.493\n    Isaeus | Demosthenes  (succession)       0.310       1.527\n    Herodotus | Thucydides (independent)     0.198       1.669\n    Aristotle | Theophrastus                 0.323       1.511\n    Plato | Xenophon                         0.302       1.537\n    Philo | Plotinus (independent)           0.296       1.543",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:1394",
+      "kind": "numeric_text_block",
+      "startLine": 1394,
+      "endLine": 1396,
+      "raw": "    εἴδωλον 72/13 · μίμημα 54/7 · σύγγραμμα 37/3      ← Plato: representation\n    πλάσμα 16/32 · φάντασμα 31/47 · ὑποκριτής 10/32   ← Aristotle: detection\n    δόκιμος 28/24                                      ← shared: the assay",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:1455",
+      "kind": "numeric_text_block",
+      "startLine": 1455,
+      "endLine": 1456,
+      "raw": "    complementary vocabulary and roles      → specialisation\n    substrate separation at Z = +39.18      → genre, register, object",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:1501",
+      "kind": "numeric_text_block",
+      "startLine": 1501,
+      "endLine": 1502,
+      "raw": "    L1  successor completes abandoned executions      UNMEASURED\n    L2  arbitrary procedural reflexes transmit",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:1629",
+      "kind": "numeric_text_block",
+      "startLine": 1629,
+      "endLine": 1631,
+      "raw": "    XENOPHON      held apart as a candidate position (M33).\n    ─────────────────────────────────────────────────────────────────────────\n    ARISTOTLE     **FD III 1, 400** (*ante* 329) — a contemporary Delphic decree",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:2109",
+      "kind": "numeric_text_block",
+      "startLine": 2109,
+      "endLine": 2110,
+      "raw": "    Baumgarten/Bremmer et al. on ancient pseudepigraphy — to be located\n    Dillon, J. (2003) The Heirs of Plato — the Academy under Speusippus,",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:2172",
+      "kind": "numeric_text_block",
+      "startLine": 2172,
+      "endLine": 2174,
+      "raw": "    observation                    H_H              H_S              STATUS\n    ─────────────────────────────────────────────────────────────────────────\n    M40 priority structure      literal          requires scope    ASSERTED",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:2230",
+      "kind": "numeric_text_block",
+      "startLine": 2230,
+      "endLine": 2231,
+      "raw": "    Albert (non-Aristotle works)    0.00/100k in 1,140,474 tokens, division 16.4\n    Thomas (independent works)      1.07/100k in 5,219,700 tokens, division 26.6",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:2234",
+      "kind": "numeric_text_block",
+      "startLine": 2234,
+      "endLine": 2235,
+      "raw": "    Plato                           2.60/100k, division 15.4\n    Aristotle                       8.43/100k, division 30.9",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:2277",
+      "kind": "numeric_text_block",
+      "startLine": 2277,
+      "endLine": 2280,
+      "raw": "    ἀόριστος  the Indefinite      Aristotle 108    Plato   3\n    δυάς      the Dyad                      41            4\n    χωριστ-   separation                   411          165\n    ἀριθμ-    Forms as numbers             977          246",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:2292",
+      "kind": "numeric_text_block",
+      "startLine": 2292,
+      "endLine": 2302,
+      "raw": "    term                Caeiro/10k   interpreters/10k   ratio\n    pagan-                    0.00              15.88     ∞\n    paganismo                 0.00              15.49     ∞\n    pagã                      0.00              14.04     ∞\n    sensibilidade             0.00               6.61     ∞\n    mestre  (the master)      0.00               5.89     ∞\n    objectiv-                 0.00               5.79     ∞\n    sensacion-                0.00               1.21     ∞\n    ────────────────────────────────────────────────────────\n    natureza                 23.48               7.14    0.3\n    realidade                15.13              11.68    0.8",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:2316",
+      "kind": "numeric_text_block",
+      "startLine": 2316,
+      "endLine": 2327,
+      "raw": "    pair                          Aquinas/10k   Aristotle/10k\n    esse / εἶναι                        54.36           81.68\n    essentia / οὐσία                    13.09           90.51\n    substantia / οὐσία                  14.48           90.51\n    forma / εἶδος                       24.11           27.83\n    materia / ὕλη                       18.93           56.57\n    potentia / δύναμις                  22.37           15.62\n    accidens / συμβεβηκός                5.55            8.17\n    participatio / μέθεξις               3.83            3.59\n    analogia / ἀναλογία                  0.29            3.33\n    quidditas / τὸ τί ἦν εἶναι           0.29            1.23\n    actus purus / ἐνέργεια               0.14            6.67",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:2342",
+      "kind": "numeric_text_block",
+      "startLine": 2342,
+      "endLine": 2352,
+      "raw": "    term          A/10k    B/10k     B/A\n    ethisk         1.33    18.73    14.0\n    fortvivlelse   1.49    12.64     8.5    (despair)\n    vælge          2.04    14.59     7.1    (to choose)\n    valget         0.55     3.84     7.0    (the choice)\n    æsthetisk      3.93    18.28     4.7\n    ─────────────────────────────────────\n    umiddelbar     5.26     5.12     1.0\n    sandselig      6.99     2.93     0.4    (the sensuous)\n    ironi          2.51     0.90     0.4\n    forfører       5.73     1.05     0.2    (the seducer)",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:2364",
+      "kind": "numeric_text_block",
+      "startLine": 2364,
+      "endLine": 2367,
+      "raw": "    CAEIRO / interpreters   H, documented   0.00 in the interpreted   TOTAL\n    PLATO / ARISTOTLE       under test      25-35× thinner            PARTIAL\n    EITHER-OR A / B         H, documented   4.7-14× thinner           PARTIAL\n    ARISTOTLE / AQUINAS     S, documented   counterparts present,     NONE",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:2461",
+      "kind": "numeric_text_block",
+      "startLine": 2461,
+      "endLine": 2467,
+      "raw": "    term                     Marx/10k   Hegel/10k      M/H\n    negation of the negation     0.80        0.03     24.2\n    estrange-                    8.33        0.54     15.5\n    alienat-                     6.73        0.92      7.3\n    material                    16.77        3.18      5.3\n    inver-                       1.60        0.43      3.7\n    mystif- · ideolog- ·         ~0.4        0.00        ∞",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:2470",
+      "kind": "numeric_text_block",
+      "startLine": 2470,
+      "endLine": 2477,
+      "raw": "    ─────────────────────────────────────────────────────\n    dialectic                    3.31        3.41      1.0\n    speculative                  1.08        3.46      0.3\n    consciousness               12.03       41.73      0.3\n    self-consciousness           4.05       12.00      0.3\n    absolute                     4.68       20.77      0.2\n    spirit                       2.62       25.99      0.1\n    notion                       1.71       16.47      0.1",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:2491",
+      "kind": "numeric_text_block",
+      "startLine": 2491,
+      "endLine": 2499,
+      "raw": "    objective                     1.16 / 0.01        100.1\n    subjective                    0.87 / 0.03         25.0\n    philosophic                   4.48 / 0.22         20.4\n    diction                       5.13 / 0.51         10.1\n    imagination                   4.62 / 1.52          3.0\n    ──────────────────────────────────────────────────────\n    fancy                         3.40 / 3.68          0.9\n    soul                          4.12 / 9.32          0.4\n    heart                         6.86 / 17.67         0.4",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:2507",
+      "kind": "numeric_text_block",
+      "startLine": 2507,
+      "endLine": 2509,
+      "raw": "    Caeiro ← Mora/Campos/Reis    H, documented   key terms 0.00 in Caeiro\n    Either/Or A ← B              H, documented   ratios 4.7-14\n    PLATO ← ARISTOTLE            under test      ἀόριστος 108/3, δυάς 41/4,",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:2526",
+      "kind": "numeric_text_block",
+      "startLine": 2526,
+      "endLine": 2548,
+      "raw": "    term                  Freud/10k   Sophocles/10k     F/S\n    sexual                    62.80            0.00       ∞\n    neuro-                    26.02            0.00       ∞\n    psychoanaly-              14.98            0.00       ∞\n    libido                    13.68            0.00       ∞\n    symbol                    11.04            0.00       ∞\n    manifest / latent         10.33 / 4.97     0.00       ∞\n    infantile                  9.89            0.00       ∞\n    censor                     5.12            0.00       ∞\n    complex · Oedipus complex  3.35 / 0.12     0.00       ∞\n    dream                    110.18            1.62      68.2\n    unconscious               15.10            0.36      42.1\n    repress-                   5.16            0.18      28.8\n    ────────────────────────────────────────────────────────\n    incest                     1.70            1.44       1.2\n    mother                     6.74           13.82       0.5\n    father                     5.99           22.26       0.3\n    guilt                      0.51            4.13       0.1\n    fate                       0.83            8.62       0.1\n    blind                      0.32            9.33       0.0\n    oracle                     0.16            7.54       0.0\n    curse                      0.12            9.87       0.0\n    parricide · prophecy       0.00            1.08/1.26  0.0",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:2620",
+      "kind": "numeric_text_block",
+      "startLine": 2620,
+      "endLine": 2622,
+      "raw": "    reception capture     occurs in H pairs AND S pairs\n    attribution           tracked in H pairs AND S pairs\n    presence (mechanical) 90-100% in EVERY pair, no separation",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:2668",
+      "kind": "numeric_text_block",
+      "startLine": 2668,
+      "endLine": 2669,
+      "raw": "    2  DISTANT CONSTRUCTED       a later writer constructs the relation\n    3  HETERONYMIC CONSTRUCTED   one maker constructs both positions",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:2685",
+      "kind": "numeric_text_block",
+      "startLine": 2685,
+      "endLine": 2692,
+      "raw": "    F1  corpus size ratio (pupil/master)\n    F2  % of master's 300 most distinctive terms occurring in the pupil\n    F3  median density ratio across inherited terms\n    F4  % of inherited terms DENSER in the pupil\n    F5  % of pupil's distinctive terms ABSENT from the master\n    F6  type-token ratio delta        F7  hapax fraction delta\n    F8  top-1000 vocabulary Jaccard\n    F9  uniformity of density direction",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:2696",
+      "kind": "numeric_text_block",
+      "startLine": 2696,
+      "endLine": 2704,
+      "raw": "    pair                    F2      F3      F4     F5      F8      F9\n    Wundt → Titchener     98.3   0.618    26.1    7.3   0.349   0.739\n    Freud → Jung          99.7   0.740    26.1    1.7   0.508   0.739\n    Albert → Aquinas      90.7   1.013    50.4    3.7   0.451   0.509\n    PLATO → ARISTOTLE     92.0   0.679    30.6    2.7   0.378   0.694\n\n    resampling sd ≤ 1.2 on every cell.\n\n    TARGET vs CLASS 1        F2 INSIDE z=−1.06   F3 INSIDE z=−0.67",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:2715",
+      "kind": "numeric_text_block",
+      "startLine": 2715,
+      "endLine": 2732,
+      "raw": "    pair                        class          F1     F2     F3     F4    F5     F8     F9\n    Isocrates → Isaeus          [excluded]   0.27   94.0  0.691   32.6  11.7  0.278  0.674\n    Isaeus → Demosthenes        [excluded]   8.80   96.7  0.665   25.9   3.0  0.384  0.741\n    Lysias → Isocrates          contemp.     2.18  100.0  0.712   32.3   0.7  0.404  0.677\n    Herodotus → Thucydides      contemp.     0.82   76.0  0.705   34.2  22.7  0.244  0.658\n    Thucydides → Xenophon       continuation 2.08   98.7  0.658   29.1   4.0  0.383  0.709\n    Herodotus → Josephus        distant      2.71   79.3  0.493   21.8  23.7  0.230  0.782\n    Thucydides → Philo          distant      3.91   91.3  0.346   20.1   7.7  0.223  0.799\n    Herodotus → Plotinus        distant      1.11   65.7  0.545   33.5  22.7  0.169  0.665\n    Homer → Apollonius          constructed  0.10   85.0  0.567   19.6   5.0  0.286  0.804\n    Hesiod → Apollonius         constructed  2.47   97.7  0.521   27.3  17.0  0.214  0.727\n    Homer → Hesiod              contemp.     0.04   83.7  0.587   23.9   1.5  0.277  0.761\n    Caeiro → Reis               heteronymic  2.54   96.6  0.477   15.5  16.7  0.353  0.845\n    Caeiro → Campos             heteronymic  6.12   99.6  0.609   20.2   9.3  0.380  0.798\n    Caeiro → Mora               heteronymic  2.58   89.3  0.481   23.9  22.7  0.274  0.761\n    Caeiro → Soares (unrelated) heteronymic  7.31   95.7  0.549   19.6  10.3  0.377  0.804\n    Either/Or A → B             heteronymic  1.03   98.7  0.981   48.0   1.0  0.535  0.520\n    A → signed                  heteronymic  0.85   94.7  0.438   10.9  34.0  0.280  0.891",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:2736",
+      "kind": "numeric_text_block",
+      "startLine": 2736,
+      "endLine": 2749,
+      "raw": "    G1 Spearman rank-corr · G2 bigram overlap · G3 master rare-word survival\n    G4 asymmetry (fwd−rev) · G5 function-word cosine\n\n    pair                    G1     G2     G3      G4     G5   fwd/rev\n    Wundt → Titchener    0.533   92.1   57.0    +5.7  0.991   98/93\n    Freud → Jung         0.684   98.8   78.8    +1.5  0.990  100/98\n    Albert → Aquinas     0.699   94.2   51.5    −5.0  0.963   91/96\n    PLATO → ARISTOTLE    0.570   89.7   56.9    −4.7  0.973   92/97\n\n    n-GRAM DEPTH        2-gram   3-gram\n    Wundt → Titchener     95.0     88.2\n    Freud → Jung         100.0     89.9\n    Albert → Aquinas      93.8     87.2\n    PLATO → ARISTOTLE     90.9     77.2",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:2756",
+      "kind": "numeric_text_block",
+      "startLine": 2756,
+      "endLine": 2763,
+      "raw": "    pair                       COV     REV     COV @size-matched (contiguous)\n    Albert → Aquinas          97.5    96.0      0.0\n    Freud → Jung              92.3    92.7     50.0\n    Wundt → Titchener         68.6    93.1     25.0\n    PLATO → ARISTOTLE         66.8    87.5     18.8\n    [het] Caeiro → Campos     20.0    51.5     20.0\n    [het] Caeiro → Reis        0.0    30.8      0.0\n    [het] Caeiro → Mora        0.0     0.0      0.0",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:2863",
+      "kind": "numeric_text_block",
+      "startLine": 2863,
+      "endLine": 2864,
+      "raw": "    H_S    M = 2    R = master → student\n    H_H    M = 1    R = master-POSITION → student-POSITION",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:2980",
+      "kind": "numeric_text_block",
+      "startLine": 2980,
+      "endLine": 2989,
+      "raw": "    the charge                        Plato/10k  Arist/10k     A/P   verdict\n    the ONE and the ἀόριστος               0.05       1.10   21.40   TRANSFER\n    soul as SELF-MOVING                    0.26       4.09   15.97   TRANSFER\n    the forms as NUMBERS (ἀριθμ-)          4.20       9.93    2.36   TRANSFER\n    SEPARATION of the forms (χωριστ-)      3.03       5.21    1.72   TRANSFER\n    METAPHOR as explanation (μεταφορ-)     0.00       1.14       ∞   TRANSFER\n    ────────────────────────────────────────────────────────────────────────\n    MYTH instead of argument (μῦθ-)        2.32       1.03    0.44   CHARGE HOLDS\n    participation as empty (μεθεξ-)        3.91       3.55    0.91   —\n    coining unestablished names            0.68       0.91    1.34   —",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    },
+    {
+      "id": "am:block:3030",
+      "kind": "numeric_text_block",
+      "startLine": 3030,
+      "endLine": 3031,
+      "raw": "    Metaph 991a       faults Plato for METAPHOR, using a word Plato never uses.\n    Metaph A          faults Plato for SEPARATION — and χωριστ- is 1.72× denser",
+      "standing": "verbatim candidate table; not automatically interpreted or independent"
+    }
+  ],
+  "correctionIndex": [
+    {
+      "subject": "M1/M3/M8/M33",
+      "standing": "calibration corrected; M3 author term void; M8 independence withdrawn",
+      "lines": [
+        235,
+        329
+      ]
+    },
+    {
+      "subject": "M10/M28",
+      "standing": "pool comparison superseded; subject partition retained as descriptive",
+      "lines": [
+        369,
+        449
+      ]
+    },
+    {
+      "subject": "M25",
+      "standing": "void; values preserved only in source, not promoted into typed result rows",
+      "lines": [
+        574,
+        580
+      ]
+    },
+    {
+      "subject": "M30",
+      "standing": "token independence p withdrawn; work-level Fisher reported, not maker diagnostic",
+      "lines": [
+        979,
+        1048
+      ]
+    },
+    {
+      "subject": "M36",
+      "standing": "Theophrastus control void, not an independently established comparator",
+      "lines": [
+        1295,
+        1356
+      ]
+    },
+    {
+      "subject": "M43",
+      "standing": "person-distinctness does not secure corpus independence; shared commentary source",
+      "lines": [
+        1807,
+        2016
+      ]
+    },
+    {
+      "subject": "M47",
+      "standing": "EA-CAPTURE-01 void; attribution rescue refuted",
+      "lines": [
+        2410,
+        2656
+      ]
+    },
+    {
+      "subject": "M48",
+      "standing": "relation type non-discriminatory; size, language, period/dialect and broken block control",
+      "lines": [
+        2657,
+        2825
+      ]
+    },
+    {
+      "subject": "M49/M52",
+      "standing": "attestation and commentary moved to notebook Rounds 40 and 42; register stubs not independent data",
+      "lines": [
+        2826,
+        2848
+      ],
+      "relatedNotebookRounds": [
+        40,
+        42
+      ]
+    },
+    {
+      "subject": "M50",
+      "standing": "reported non-identifiability: relationship is not maker plurality",
+      "lines": [
+        2849,
+        2968
+      ]
+    }
+  ],
+  "auditNotes": [
+    {
+      "issue": "M20 band label",
+      "detail": "0.0329 and 0.0460 are both above corrected M1 upper limit 0.0323; retain source text, do not mark inside corrected band.",
+      "lines": [
+        235,
+        541
+      ]
+    },
+    {
+      "issue": "M48 unmatched count",
+      "detail": "Heading says 14 pairs; enumerated table has 17 rows, including two excluded controls. Project all 17, do not infer independence.",
+      "lines": [
+        2713,
+        2732
+      ]
+    },
+    {
+      "issue": "M1 vs M2 Josephus",
+      "detail": "M1 mean 0.0248 versus M2 dispersion 0.0264; conditions may differ; no reconciliation without underlying code/data.",
+      "lines": [
+        235,
+        257
+      ]
+    },
+    {
+      "issue": "manifest versus current ledger",
+      "detail": "Manifest has pending states for designs with dispositions in the living ledger. Use ledger disposition, retain both sources; no independent date/seal audit."
+    }
+  ],
+  "companions": {
+    "notebookHeadingPointers": [
+      {
+        "id": "am:notebook:193",
+        "heading": "# ROUND 2 — the base rate, run. The positional claim does not survive.",
+        "line": 193,
+        "startLine": 193,
+        "endLine": 275,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:276",
+        "heading": "# ROUND 3–4 — the doctrine has no Platonic shadow; the *arguments* partly do",
+        "line": 276,
+        "startLine": 276,
+        "endLine": 349,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:350",
+        "heading": "# ROUND 5 — the symbolon test on *Parmenides* / *Sophist*, and a corrected criterion",
+        "line": 350,
+        "startLine": 350,
+        "endLine": 404,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:405",
+        "heading": "# ROUND 6 — a contradiction on the question itself",
+        "line": 405,
+        "startLine": 405,
+        "endLine": 470,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:471",
+        "heading": "# ROUND 7 — the base rate declines the question, and the observation moves to philology",
+        "line": 471,
+        "startLine": 471,
+        "endLine": 582,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:583",
+        "heading": "# ROUND 8 — the coined position: αὐτεπιτακτική",
+        "line": 583,
+        "startLine": 583,
+        "endLine": 686,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:687",
+        "heading": "# ROUND 9 — κερματισμός: the fragmentation metaphor and the two demands for recombination",
+        "line": 687,
+        "startLine": 687,
+        "endLine": 1309,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:1310",
+        "heading": "# ROUND 10 — the Lucretian terminus, and a course correction",
+        "line": 1310,
+        "startLine": 1310,
+        "endLine": 1399,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:1400",
+        "heading": "# ROUND 11 — the transmission lens, tested by explanatory yield",
+        "line": 1400,
+        "startLine": 1400,
+        "endLine": 1532,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:1533",
+        "heading": "# ROUND 12 — EA-YIELD-02 executed: convergent slot-filling across Plato and Aristotle",
+        "line": 1533,
+        "startLine": 1533,
+        "endLine": 1654,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:1655",
+        "heading": "# ROUND 13 — EA-COMPLETE-01: the verdict, reversed by the operator's own error",
+        "line": 1655,
+        "startLine": 1655,
+        "endLine": 1775,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:1776",
+        "heading": "# ROUND 14 — the orator control: what it decided, and what it could not",
+        "line": 1776,
+        "startLine": 1776,
+        "endLine": 1894,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:1895",
+        "heading": "# ROUND 15 — the coin: κέρμα, κίβδηλος, δόκιμος, and what Aristotle says the corpus is for",
+        "line": 1895,
+        "startLine": 1895,
+        "endLine": 2020,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:2021",
+        "heading": "# ROUND 16 — THE STRONG READING, RUN ALL THE WAY THROUGH",
+        "line": 2021,
+        "startLine": 2021,
+        "endLine": 2210,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:2211",
+        "heading": "# ROUND 17 — T-F RUN AND SCORED NULL; AND THE DE ANIMA MECHANISM",
+        "line": 2211,
+        "startLine": 2211,
+        "endLine": 2327,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:2328",
+        "heading": "# ROUND 18 — DISCOVERY, NOT PLAN: THE OPERATION APPLIED TO ITS OPERATOR",
+        "line": 2328,
+        "startLine": 2328,
+        "endLine": 2470,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:2471",
+        "heading": "# ROUND 19 — THE FIRST EXTERNALLY-SECURED CONTROL, AND WHAT IT DID AND DID NOT REFUTE",
+        "line": 2471,
+        "startLine": 2471,
+        "endLine": 2641,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:2642",
+        "heading": "# ROUND 20 — THE HETERONYMIC SEATS ARE TOO THIN, AND BOTH BLOCKERS MOVE",
+        "line": 2642,
+        "startLine": 2642,
+        "endLine": 2716,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:2717",
+        "heading": "# ROUND 21 — PESSOA EXPANDED; AND CONTROLLING FOR THE MECHANISM, TWICE",
+        "line": 2717,
+        "startLine": 2717,
+        "endLine": 2796,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:2797",
+        "heading": "# ROUND 22 — THE NATIVE SHAPE OF A DOCUMENTED HETERONYMIC SYSTEM",
+        "line": 2797,
+        "startLine": 2797,
+        "endLine": 2886,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:2887",
+        "heading": "# ROUND 23 — EA-SPEC-01 RUN: P2 HOLDS, P1 PARTIAL, MOST OF THE RANKING UNTESTABLE",
+        "line": 2887,
+        "startLine": 2887,
+        "endLine": 2954,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:2955",
+        "heading": "# ROUND 24 — R3 RUN ON A DOCUMENTED MASTER-STUDENT PAIR: THE REFLEX DOES NOT TRANSMIT",
+        "line": 2955,
+        "startLine": 2955,
+        "endLine": 3041,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:3042",
+        "heading": "# ROUND 25 — TWO ARCHITECTURES OF HETERONYMY: CLOSURE BY SUM, CLOSURE BY REMAINDER",
+        "line": 3042,
+        "startLine": 3042,
+        "endLine": 3128,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:3129",
+        "heading": "# ROUND 26 — THE DEATH OF THE MASTER: A PROVENANCE ITEM, AND WHY IT PROVES LESS THAN IT SHOWS",
+        "line": 3129,
+        "startLine": 3129,
+        "endLine": 3210,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:3211",
+        "heading": "# ROUND 27 — THE FULFILLMENT OPERATOR, CALIBRATED ON CATULLUS",
+        "line": 3211,
+        "startLine": 3211,
+        "endLine": 3293,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:3294",
+        "heading": "# ROUND 28 — ⚠ VOID AS A TEST OF THE OPERATOR (see Round 30). Retained for the announcement and expansion figures only.",
+        "line": 3294,
+        "startLine": 3294,
+        "endLine": 3295,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:3296",
+        "heading": "# ROUND 28 — WHAT A SCHOOL ACTUALLY PRODUCES: COMMENTARY, NOT FULFILLMENT",
+        "line": 3296,
+        "startLine": 3296,
+        "endLine": 3400,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:3401",
+        "heading": "# ROUND 29 — ⚠ VOID AS A TEST OF THE OPERATOR (see Round 30). The Theophrastus figure is a true fact about Greek citation convention and belongs there, not here.",
+        "line": 3401,
+        "startLine": 3401,
+        "endLine": 3402,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:3403",
+        "heading": "# ROUND 29 — DISTANCE, MEDIATION, AND THE PROXIMITY ANOMALY",
+        "line": 3403,
+        "startLine": 3403,
+        "endLine": 3491,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:3492",
+        "heading": "# ROUND 30 — THREE CORRECTIONS, AND THE DISAGGREGATED FRAME",
+        "line": 3492,
+        "startLine": 3492,
+        "endLine": 3578,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:3579",
+        "heading": "# ROUND 31 — CHARACTERISING DIRECT INHERITANCE, TARGET NOT IN VIEW",
+        "line": 3579,
+        "startLine": 3579,
+        "endLine": 3656,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:3657",
+        "heading": "# ROUND 32 — THE CHARACTERISATION BATTERY: NINE FEATURES, TWO DIRECT PAIRS",
+        "line": 3657,
+        "startLine": 3657,
+        "endLine": 3737,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:3738",
+        "heading": "# ROUND 33 — ⚠ §129's REFUTATION IS PREMATURE AND WITHDRAWN (see Round 34)",
+        "line": 3738,
+        "startLine": 3738,
+        "endLine": 3739,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:3740",
+        "heading": "# ROUND 33 — THREE CLASSES, GENRE CONTROLLED, AND THE BATTERY REFUTED",
+        "line": 3740,
+        "startLine": 3740,
+        "endLine": 3828,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:3829",
+        "heading": "# ROUND 34 — THE BASELINE MUST BE BUILT BEFORE IT CAN BE USED",
+        "line": 3829,
+        "startLine": 3829,
+        "endLine": 3908,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:3909",
+        "heading": "# ROUND 35 — THE ATTESTATION STANDARD: DOCUMENTARY, NOT BIOGRAPHICAL",
+        "line": 3909,
+        "startLine": 3909,
+        "endLine": 3988,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:3989",
+        "heading": "# ROUND 36 — ἈΝΑΜΝΗΣΙΣ AS A HERMENEUTIC KEY: THE TWO HALVES",
+        "line": 3989,
+        "startLine": 3989,
+        "endLine": 4108,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:4109",
+        "heading": "# ROUND 37 — CLASS 1 AT n=3, DOCUMENTARY ONLY",
+        "line": 4109,
+        "startLine": 4109,
+        "endLine": 4178,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:4179",
+        "heading": "# ROUND 38 — THE SIZE CONTROL, AND THE TARGET PLACED DESCRIPTIVELY",
+        "line": 4179,
+        "startLine": 4179,
+        "endLine": 4266,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:4267",
+        "heading": "# ROUND 39 — DEEPER MEASURES, THREE LEADS, THREE CONTROLS THAT KILLED THEM",
+        "line": 4267,
+        "startLine": 4267,
+        "endLine": 4394,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:4395",
+        "heading": "# ROUND 40 — WHO FIRST SAYS ARISTOTLE WAS PLATO'S PUPIL, AND ON WHAT BASIS",
+        "line": 4395,
+        "startLine": 4395,
+        "endLine": 4491,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:4492",
+        "heading": "# ROUND 41 — THE ANECDOTE INVERTS, AND THE TRANSFER CLASS",
+        "line": 4492,
+        "startLine": 4492,
+        "endLine": 4582,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:4583",
+        "heading": "# ROUND 42 — THE COMMENTARY TRADITION ON THE M40 PASSAGES",
+        "line": 4583,
+        "startLine": 4583,
+        "endLine": 4687,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:4688",
+        "heading": "# ROUND 43 — THERE IS NO OUTSIDE: THE ATTESTATION OF SOCRATES IS CONFINED TO THE CLUSTER",
+        "line": 4688,
+        "startLine": 4688,
+        "endLine": 4850,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:4851",
+        "heading": "# ROUND 44 — THE SOCKET, CORRECTED: LONGINUS EXTENDS THE HANGING LINE",
+        "line": 4851,
+        "startLine": 4851,
+        "endLine": 4950,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:4951",
+        "heading": "# ROUND 45 — PLATO TELLS, ARISTOTLE SHOWS: THE COMEDY-AND-TRAGEDY PROPOSITION AND ITS WITHHELD ARGUMENT",
+        "line": 4951,
+        "startLine": 4951,
+        "endLine": 5144,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:5145",
+        "heading": "# ROUND 46 — THREE ARISTOTLES OR ONE: THE PARSIMONY ARGUMENT",
+        "line": 5145,
+        "startLine": 5145,
+        "endLine": 5263,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:5264",
+        "heading": "# ROUND 47 — THE CORPUS CONSTITUTES THE FIELD IT REVIEWS",
+        "line": 5264,
+        "startLine": 5264,
+        "endLine": 5378,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:5379",
+        "heading": "# ROUND 48 — RANKING THE DISCRIMINATIONS: WHAT THE SURFACE ENCODES AND WHAT IT DOES NOT",
+        "line": 5379,
+        "startLine": 5379,
+        "endLine": 5487,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:5488",
+        "heading": "# ROUND 49 — THE TWO QUESTIONS: CAN WORDS BE MADE A PERSON, AND CAN A PERSON BE MADE WORDS",
+        "line": 5488,
+        "startLine": 5488,
+        "endLine": 5619,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:5620",
+        "heading": "# ROUND 50 — THE LADDER IS THE DEVELOPMENTAL TRACK: RELOCATION, NOT ABOLITION",
+        "line": 5620,
+        "startLine": 5620,
+        "endLine": 5755,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:5756",
+        "heading": "# ROUND 51 — THREE §I DRAFTS SEATED AS EVIDENTIARY MATERIAL, NOT AS PRIMARY WRITING",
+        "line": 5756,
+        "startLine": 5756,
+        "endLine": 5880,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:5881",
+        "heading": "# ROUND 52 — THE PRECEPT, AND THE MATERIALS",
+        "line": 5881,
+        "startLine": 5881,
+        "endLine": 6009,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:6010",
+        "heading": "# ROUND 53 — THE COMMENTARY TRADITION: WHAT THE PAPER HAS NO APPARATUS FOR",
+        "line": 6010,
+        "startLine": 6010,
+        "endLine": 6236,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      },
+      {
+        "id": "am:notebook:6237",
+        "heading": "# ROUND 54 — THE COMIC LAYER: TESTED, AND IT SPLITS",
+        "line": 6237,
+        "startLine": 6237,
+        "endLine": 6359,
+        "standing": "companion source pointer; heading may be warning or combined round"
+      }
+    ],
+    "preregistrationEntries": [
+      {
+        "id": "EA-LEAK-DEFICIT-01",
+        "line": 21,
+        "startLine": 21,
+        "endLine": 194,
+        "dispositionLine": 189,
+        "disposition": "SPENT — degenerate lower tail; found before the test pair was computed\n\n---",
+        "originalSha256": "fbbd13a53a5b29afb4c07c27aa63d49be7f39b6cfa96d84acec41d69e0c3ccfd",
+        "standing": "source-reported frozen registration and disposition; original hash and temporal ordering not independently verified"
+      },
+      {
+        "id": "EA-LEAK-DEFICIT-02",
+        "line": 195,
+        "startLine": 195,
+        "endLine": 360,
+        "dispositionLine": 355,
+        "disposition": "DISCHARGED VOID — sanity control fired; no number from that run may be quoted\n\n---",
+        "originalSha256": "493514a2f142385fc4b957c7b22f137662295555f570118e95b0e37c5f17ce0b",
+        "standing": "source-reported frozen registration and disposition; original hash and temporal ordering not independently verified"
+      },
+      {
+        "id": "EA-YIELD-01",
+        "line": 361,
+        "startLine": 361,
+        "endLine": 485,
+        "dispositionLine": 480,
+        "disposition": "SPENT — marker co-variance was the wrong observable; saturation defect predicted in its own §9 and realised\n\n---",
+        "originalSha256": "db3cb8aeec79d36afb8af8e59fe3cf515bb2ccfd19f501c793ab1940f2a0c815",
+        "standing": "source-reported frozen registration and disposition; original hash and temporal ordering not independently verified"
+      },
+      {
+        "id": "EA-YIELD-02",
+        "line": 486,
+        "startLine": 486,
+        "endLine": 635,
+        "dispositionLine": 630,
+        "disposition": "DISCHARGED — prediction confirmed; both corpora fill 6/6 at L1 with matched slots\n\n---",
+        "originalSha256": "7bcbbb0fbe69c82ce307c3f7c54c9c828c66914dfc80510b64bdc669453e4e88",
+        "standing": "source-reported frozen registration and disposition; original hash and temporal ordering not independently verified"
+      },
+      {
+        "id": "EA-COMPLETE-01",
+        "line": 636,
+        "startLine": 636,
+        "endLine": 751,
+        "dispositionLine": 746,
+        "disposition": "DISCHARGED — predictions 1,2 hold 5/6; prediction 3 first scored FAILED then CORRECTED to holds on 3 of 4\n\n---",
+        "originalSha256": "c185adb40e7b33df31218460b313a5e5db8d330bdcab75b04b0fa36ee40a1c80",
+        "standing": "source-reported frozen registration and disposition; original hash and temporal ordering not independently verified"
+      },
+      {
+        "id": "EA-UNRES-01",
+        "line": 752,
+        "startLine": 752,
+        "endLine": 892,
+        "dispositionLine": 887,
+        "disposition": "PART B DOES NOT FAIL (2 of 6 candidates, orator control zero); PART A BLOCKED on attribution metadata\n\n---",
+        "originalSha256": "a68bf7f2ee54b1af2777bc5964ab92a1936bc38c489e549a0bf254450ae71b87",
+        "standing": "source-reported frozen registration and disposition; original hash and temporal ordering not independently verified"
+      },
+      {
+        "id": "EA-UNLOCK-01",
+        "line": 893,
+        "startLine": 893,
+        "endLine": 1009,
+        "dispositionLine": 998,
+        "disposition": "**RUNNING.** T-F run 2026-08-29 and scored **NULL** — three of four resolve in\nForm A with exact Greek (Theaetetus→De Anima 412a, Sophist→De interpretatione 16a,\nStatesman→Politics 1275a), but inheritance predicts Form A equally strongly, so\nthe differential-determinacy requirement of §5 is not met. Notebook Round 17 §62.\n\n**Running total: 0 unlocks, 1 null, 5 targets remaining (T-A, T-B, T-C, T-D, T-E),\nthreshold 3.**\n\n---",
+        "originalSha256": null,
+        "standing": "source-reported frozen registration and disposition; original hash and temporal ordering not independently verified"
+      },
+      {
+        "id": "EA-RELFORM-01",
+        "line": 1010,
+        "startLine": 1010,
+        "endLine": 1135,
+        "dispositionLine": 1130,
+        "disposition": "PENDING — registered before any control corpus is seated or scored.\n\n---",
+        "originalSha256": null,
+        "standing": "source-reported frozen registration and disposition; original hash and temporal ordering not independently verified"
+      },
+      {
+        "id": "EA-SPEC-01",
+        "line": 1136,
+        "startLine": 1136,
+        "endLine": 1251,
+        "dispositionLine": 1237,
+        "disposition": "**RUN 2026-08-29. P2 HOLDS** — Socrates rank 1 of 7 from the loose end at 1.166,\nand Timaeus tightest at 1.649, both as frozen. **P1 PARTIAL** — the direction\nholds but the Eleatic Stranger lands second-loosest where he was ranked\nconstrained. **Most of the frozen ranking was untestable**: Diotima, Aristophanes,\nParmenides, Protagoras and Callicles all fall under the 6,000-token threshold.\nExtraction flaw recorded: ΤΙ and ΤΙΜ-mono overlap.\n\n**And the UNIT is wrong** — M16 shows speaker-differentiation is sometimes\ndeliberately switched off, so a per-speaker measure reads absence of construction\nas absence of a position. Work-level is the next run. Notebook Round 23.\n\n---",
+        "originalSha256": null,
+        "standing": "source-reported frozen registration and disposition; original hash and temporal ordering not independently verified"
+      },
+      {
+        "id": "EA-CAPTURE-01",
+        "line": 1252,
+        "startLine": 1252,
+        "endLine": 1366,
+        "dispositionLine": 1355,
+        "disposition": "**VOID.** The registered rule required same-language reference corpora that do not\nexist in the archive for Portuguese, Danish or English. Four of five pairs fell\nback to raw rate while Plato–Aristotle alone received reference-normalisation, so\nits higher score is a method artifact. §5 forbids altering the rule mid-run; it was\naltered for four of five. A further bug passed Latin extraction over Greek.\n**Superseded by the simpler reading-level comparison in M47**, which does not\nrequire the apparatus.\n\n---",
+        "originalSha256": null,
+        "standing": "source-reported frozen registration and disposition; original hash and temporal ordering not independently verified"
+      },
+      {
+        "id": "EA-FULFIL-01",
+        "line": 1367,
+        "startLine": 1367,
+        "endLine": 1481,
+        "dispositionLine": 1475,
+        "disposition": "PENDING — registered before scoring.\n\n\n∮ = 1",
+        "originalSha256": null,
+        "standing": "source-reported frozen registration and disposition; original hash and temporal ordering not independently verified"
+      }
+    ]
+  },
+  "unrecovered": [
+    {
+      "object": "61 matched-pair empirical null, pair-level data and original feature matrix",
+      "standing": "reported in register; individual pair data not recovered in this tranche"
+    },
+    {
+      "object": "original execution scripts and resampling data",
+      "standing": "not recovered; bounded public tree search of research/authorship, attachments, scripts and corpora; do not infer absence"
+    }
+  ]
+}
