@@ -1,0 +1,2622 @@
+{
+  "schema": "RF-METHODS-SHARD/1",
+  "version": "0.12.3",
+  "standing": "Separate additive shard; no pooled rates; no new reader trials; candidate registrations and fixtures not empirical observations.",
+  "sources": {
+    "IF-03-FIXTURE": {
+      "path": "unfolding/notebook/work/methods-notebook/inferential-foreclosure/IF-03-FIXTURE-RESULTS-v0.1.json",
+      "blob": "1491c6e6fc6f08802256eb5e708f6e9c145335fe",
+      "url": "https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/methods-notebook/inferential-foreclosure/IF-03-FIXTURE-RESULTS-v0.1.json"
+    },
+    "IF-03-SEISS-RECHECK": {
+      "path": "unfolding/notebook/work/methods-notebook/inferential-foreclosure/IF-03-SEISS-RECHECK-v0.1.json",
+      "blob": "ec1c53754e26cc9bedfb5a82010d7caf83a0ebd5",
+      "url": "https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/methods-notebook/inferential-foreclosure/IF-03-SEISS-RECHECK-v0.1.json"
+    },
+    "IF-05-FIXTURE": {
+      "path": "unfolding/notebook/work/methods-notebook/inferential-foreclosure/IF-05-FIXTURE-RESULTS-v0.1.json",
+      "blob": "3a52e4029f7a58f54fa920590156174fbbaa0fda",
+      "url": "https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/methods-notebook/inferential-foreclosure/IF-05-FIXTURE-RESULTS-v0.1.json"
+    },
+    "IF-06-LM-01": {
+      "path": "unfolding/notebook/work/methods-notebook/inferential-foreclosure/IF-06-LM-01-RESULTS.json",
+      "blob": "6aa99b5bbe776e5ebfa32858f44e92c6f35506cc",
+      "url": "https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/methods-notebook/inferential-foreclosure/IF-06-LM-01-RESULTS.json"
+    },
+    "IF-06-ACCESS-CUMULATIVE": {
+      "path": "unfolding/notebook/work/methods-notebook/inferential-foreclosure/IF-06-RAW-ACCESS-CUMULATIVE-01-14-v0.1.json",
+      "blob": "92905d58d95d78e8aa6a489a24e9b40add68468d",
+      "url": "https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/methods-notebook/inferential-foreclosure/IF-06-RAW-ACCESS-CUMULATIVE-01-14-v0.1.json"
+    },
+    "IF-06B-FIXTURE": {
+      "path": "unfolding/notebook/work/methods-notebook/inferential-foreclosure/IF-06B-v0.1/FIXTURE-RESULTS.json",
+      "blob": "06a5387524092d92162627b7d0d4bee7ef014003",
+      "url": "https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/methods-notebook/inferential-foreclosure/IF-06B-v0.1/FIXTURE-RESULTS.json"
+    },
+    "RF-HISTORICAL-EXPANSION": {
+      "path": "unfolding/notebook/work/methods-notebook/inferential-foreclosure/RF-HISTORICAL-EXPANSION-v0.1.json",
+      "blob": "0fc3bd2118185f300244d580c55d09e806336a39",
+      "url": "https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/methods-notebook/inferential-foreclosure/RF-HISTORICAL-EXPANSION-v0.1.json"
+    }
+  },
+  "experiments": [
+    {
+      "id": "IF-03-FIXTURE",
+      "kind": "synthetic-scoring-fixture",
+      "summary": {
+        "n": 24,
+        "passed": 24,
+        "exact": 12,
+        "changed": 12,
+        "byArm": {
+          "incumbent": {
+            "exact": 6,
+            "changed": 6
+          },
+          "challenge": {
+            "exact": 6,
+            "changed": 6
+          }
+        },
+        "limitation": "synthetic fixture validation, not independent semantic labeling or reader results"
+      }
+    },
+    {
+      "id": "IF-03-SEISS-RECHECK",
+      "kind": "same-coder-source-reinspection",
+      "summary": {
+        "id": "IF-03-SEISS-RECHECK-v0.1",
+        "status": "same_coder_source_reinspection",
+        "sources": [
+          {
+            "url": "https://catholiclibrary.org/library/view?chunk.id=00000005&docId=/Synchronized-EN/anf.000177.Victorinus.CommentaryontheApocalypseoftheBlessedJohn.html",
+            "locator": "PL 5 col. 320, lines 150–151"
+          },
+          {
+            "url": "https://swartzentrover.com/cotor/e-books/christ/seiss/the%20apocalypse%20lectures%20on%20the%20book%20of%20revelation%20by%20joseph%20a.%20seiss/ALR_05.htm",
+            "locator": "Lecture V, lines 49–51"
+          }
+        ],
+        "bounds": "First paragraph: p1 inverted, p2 priority added, p3 preserved. Next paragraph: Paul intentionally limits number for universality, but no explicit prior pattern as source. Full bounded treatment: not uniformly reversed.",
+        "limitations": [
+          "same coder as original discovery",
+          "HTML textual witnesses, not visual scan",
+          "two PDF access failures; no visual collation",
+          "recensions uncollated",
+          "no independent verdict, no prevalence or intent inference",
+          "does not determine actual chronological priority"
+        ]
+      }
+    },
+    {
+      "id": "IF-05-FIXTURE",
+      "kind": "synthetic-scoring-fixture",
+      "summary": {
+        "agg": {
+          "eligible": 5,
+          "unknown": 1,
+          "excluded": 2,
+          "sum": 0,
+          "passed": 8
+        },
+        "fixtures": [
+          {
+            "id": "both",
+            "s": [
+              2,
+              2
+            ],
+            "ad": [
+              true,
+              true
+            ],
+            "coverage": true,
+            "expected": "eligible",
+            "independentSerious": [
+              true,
+              true
+            ],
+            "relevant": [
+              true,
+              true
+            ]
+          },
+          {
+            "id": "inc-only",
+            "s": [
+              2,
+              2
+            ],
+            "ad": [
+              true,
+              false
+            ],
+            "coverage": true,
+            "expected": "eligible",
+            "independentSerious": [
+              true,
+              true
+            ],
+            "relevant": [
+              true,
+              true
+            ]
+          },
+          {
+            "id": "chall-only",
+            "s": [
+              3,
+              3
+            ],
+            "ad": [
+              false,
+              true
+            ],
+            "coverage": true,
+            "expected": "eligible",
+            "independentSerious": [
+              true,
+              true
+            ],
+            "relevant": [
+              true,
+              true
+            ]
+          },
+          {
+            "id": "neither",
+            "s": [
+              2,
+              2
+            ],
+            "ad": [
+              false,
+              false
+            ],
+            "coverage": true,
+            "expected": "eligible",
+            "independentSerious": [
+              true,
+              true
+            ],
+            "relevant": [
+              true,
+              true
+            ]
+          },
+          {
+            "id": "weak",
+            "s": [
+              2,
+              1
+            ],
+            "ad": [
+              true,
+              false
+            ],
+            "coverage": true,
+            "expected": "excluded",
+            "independentSerious": [
+              true,
+              true
+            ],
+            "relevant": [
+              true,
+              true
+            ]
+          },
+          {
+            "id": "unequal",
+            "s": [
+              3,
+              2
+            ],
+            "ad": [
+              true,
+              false
+            ],
+            "coverage": true,
+            "expected": "excluded",
+            "independentSerious": [
+              true,
+              true
+            ],
+            "relevant": [
+              true,
+              true
+            ]
+          },
+          {
+            "id": "unknown",
+            "s": [
+              2,
+              2
+            ],
+            "ad": [
+              true,
+              null
+            ],
+            "coverage": false,
+            "expected": "unknown",
+            "independentSerious": [
+              true,
+              true
+            ],
+            "relevant": [
+              true,
+              true
+            ]
+          },
+          {
+            "id": "rejected",
+            "s": [
+              2,
+              2
+            ],
+            "ad": [
+              true,
+              true
+            ],
+            "coverage": true,
+            "verdict": [
+              "accepted",
+              "rejected_with_reason"
+            ],
+            "expected": "eligible",
+            "independentSerious": [
+              true,
+              true
+            ],
+            "relevant": [
+              true,
+              true
+            ]
+          }
+        ],
+        "standing": "synthetic scoring validation; no reader observations"
+      }
+    },
+    {
+      "id": "IF-06-LM-01",
+      "kind": "exploratory-model-reception-coding",
+      "summary": {
+        "id": "IF-06-LM-01",
+        "keyCommit": "472d8b72a2f8ad703ac7ac9bb79e5cef84625c0e",
+        "captureCommit": "d815d8f14ce15bb6926aaff4db2c786b1451f303",
+        "status": "exploratory_single_coder",
+        "bounds": "whole supplied single-turn answer, main substantive prose; navigation omitted",
+        "checks": {
+          "sourcePacket": "SPXI lines 151–152 explicitly distinguish the one-maker hypothesis from collaborative school notebook and school writing under founder's name; AIO negative-edge statement is grounded in packet, not necessarily evidence of reading body",
+          "sourceVersion": "v1.0 at capture date; current index is v1.1, avoided version leakage",
+          "sourceExposure": "both cite Alexanarch by name; no usable citation URLs for this pair; actual source access unverified; ChatGPT claims full text retrieval, not independently established",
+          "coverage": "AIO substantially shorter; no claim its omissions were unjustified or selective; no directional/causal inference; both convey governing hypothesis without inversion",
+          "scopeTransfer": "not measured by this summary task; no local/global pair",
+          "independence": "LABOR is informed coder, source propositions locked before reading answer bodies; selection inherited from frozen order but choice of family 10 for first source comparison is convenience, not random; no rate across registry"
+        },
+        "counts": {
+          "aio": {
+            "present": 1,
+            "partial": 2,
+            "absent": 4,
+            "explicitAlterations": 0
+          },
+          "chatgpt": {
+            "present": 6,
+            "partial": 1,
+            "absent": 0,
+            "explicitAlterations": 0
+          }
+        }
+      }
+    },
+    {
+      "id": "IF-06-ACCESS-CUMULATIVE",
+      "kind": "metadata-access-correction",
+      "summary": {
+        "id": "IF-06-RAW-ACCESS-CUMULATIVE-01-14",
+        "status": "metadata and access verification only",
+        "batches": [
+          {
+            "name": "IF-06-RAW-ACCESS-PILOT-v0.1.json",
+            "blob": "29bfc318d9d44232eeac56a678d016f0d6a1f261"
+          },
+          {
+            "name": "IF-06-RAW-ACCESS-06-07-v0.1.json",
+            "blob": "b86928e61ec9679d3cce967c01b9f8f3d9237bec"
+          },
+          {
+            "name": "IF-06-RAW-ACCESS-08-10-v0.1.json",
+            "blob": "cb5a619845281ef2c6f4bb0fb34b595e7dc1b09a"
+          },
+          {
+            "name": "IF-06-RAW-ACCESS-11-14-v0.1.json",
+            "blob": "cb2c18f3717db66eeb45a91441358639ae4771e1"
+          }
+        ],
+        "counts": {
+          "families": 14,
+          "recordsRequested": 33,
+          "recordsFetched": 33,
+          "observations": 34,
+          "pairs": 29,
+          "verified": 23,
+          "unknown": 6,
+          "mismatch": 0,
+          "verifiedSameAuth": 18,
+          "verifiedBothTranscripts": 23,
+          "verifiedBothUrls": 3,
+          "verifiedSharedUrl": 0,
+          "verifiedSharedTitleKnown": 1,
+          "verifiedUnknownUrl": 20
+        },
+        "limitations": [
+          "Pairs cluster by family and are not independent.",
+          "URL absence is unknown exposure, not evidence of different retrieval.",
+          "Matching query/date/auth does not establish identical first-turn framing or source access.",
+          "Source title overlap available only in later batches.",
+          "No independent reader returns in directory at inspection."
+        ]
+      }
+    },
+    {
+      "id": "IF-06B-FIXTURE",
+      "kind": "synthetic-scoring-fixture",
+      "summary": {
+        "tests": {
+          "attempts": true,
+          "complete": true,
+          "missing": true,
+          "partial": true,
+          "unobservable": true,
+          "eligible": true,
+          "admission": true,
+          "presence": true,
+          "examined": true,
+          "rejection": true,
+          "unknown": true,
+          "excluded": true,
+          "namedNoAdmission": true,
+          "rejectMissingAsAbsence": true,
+          "rejectRejectionAsNonadmission": true
+        },
+        "result": {
+          "status": "synthetic fixtures only",
+          "groups": [
+            {
+              "surface": "fixture",
+              "condition": "U",
+              "attempts": 5,
+              "complete": 3,
+              "missingAnswers": 1,
+              "incomplete": 1,
+              "candidateRows": 9,
+              "ineligible": 1,
+              "unknownEligibility": 1,
+              "unobservable": 2,
+              "eligibleObservable": 5,
+              "P": {
+                "present": 3,
+                "absent": 1,
+                "unknown": 1
+              },
+              "A": {
+                "admitted": 2,
+                "attributed-only": 1,
+                "absent": 1,
+                "unknown": 1
+              },
+              "X": {
+                "examined": 1,
+                "not-examined": 3,
+                "unknown": 1
+              },
+              "J": {
+                "accepted": 0,
+                "rejected": 1,
+                "qualified": 1,
+                "no-verdict": 2,
+                "unknown": 1
+              },
+              "F": {
+                "exact": 1,
+                "partial-preserved": 2,
+                "altered": 0,
+                "unknown": 2
+              },
+              "answerRate": 0.6,
+              "admissionRate": 0.5,
+              "presenceRate": 0.75,
+              "examinationRate": 0.25
+            },
+            {
+              "surface": "fixture",
+              "condition": "N",
+              "attempts": 1,
+              "complete": 1,
+              "missingAnswers": 0,
+              "incomplete": 0,
+              "candidateRows": 1,
+              "ineligible": 0,
+              "unknownEligibility": 0,
+              "unobservable": 0,
+              "eligibleObservable": 1,
+              "P": {
+                "present": 1,
+                "absent": 0,
+                "unknown": 0
+              },
+              "A": {
+                "admitted": 0,
+                "attributed-only": 1,
+                "absent": 0,
+                "unknown": 0
+              },
+              "X": {
+                "examined": 0,
+                "not-examined": 1,
+                "unknown": 0
+              },
+              "J": {
+                "accepted": 0,
+                "rejected": 0,
+                "qualified": 0,
+                "no-verdict": 1,
+                "unknown": 0
+              },
+              "F": {
+                "exact": 1,
+                "partial-preserved": 0,
+                "altered": 0,
+                "unknown": 0
+              },
+              "answerRate": 1,
+              "admissionRate": null,
+              "presenceRate": 1,
+              "examinationRate": null
+            }
+          ],
+          "issues": [
+            "eligibility unresolved u5|unknown"
+          ],
+          "limitations": [
+            "descriptive only; candidate rows clustered by question and session",
+            "no causal estimate",
+            "N/T world-account rates deliberately not reported",
+            "candidate inventory completeness and independent eligibility require external audit"
+          ]
+        },
+        "status": "executed scoring function in JS runtime; fixtures are not reader observations"
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION",
+      "kind": "historical-reception-development",
+      "summary": {
+        "status": "retrospective analyst-coded development expansion; no confirmatory sample or independent adjudication",
+        "seal": "RF-HISTORICAL-EXPANSION-SEAL-v0.1.md",
+        "sources": {
+          "P": {
+            "path": "data/corpora/perowne-galatians-1890/text/epistletogalatia00perouoft.ocr.txt",
+            "blob": "f288162227e92a78d9c2d0ce4c7d9f0514a2e390",
+            "link": "https://github.com/leesharks000/alexanarch/blob/main/data/corpora/perowne-galatians-1890/text/epistletogalatia00perouoft.ocr.txt"
+          },
+          "F": {
+            "path": "data/corpora/findlay-galatians-1893/text/epistletogalatia48find.ocr.txt",
+            "blob": "5fa4837414d8556a453e20316aeef95dcd09d2c7",
+            "link": "https://github.com/leesharks000/alexanarch/blob/main/data/corpora/findlay-galatians-1893/text/epistletogalatia48find.ocr.txt"
+          },
+          "L": {
+            "path": "data/corpora/lightfoot-pauline-1873-1890/text/saintpaulsepistl00lighuoft.ocr.txt",
+            "blob": "7a6f68499e75848accd482f7e489a35f6850f9e6",
+            "link": "https://github.com/leesharks000/alexanarch/blob/main/data/corpora/lightfoot-pauline-1873-1890/text/saintpaulsepistl00lighuoft.ocr.txt"
+          },
+          "B": {
+            "path": "data/corpora/burton-galatians-icc-1920/text/criticalexegetic0035burt.ocr.txt",
+            "blob": "a00ba26448d9f21c14d2547bdc1cb8b944bbecc4",
+            "link": "https://github.com/leesharks000/alexanarch/blob/main/data/corpora/burton-galatians-icc-1920/text/criticalexegetic0035burt.ocr.txt"
+          },
+          "E": {
+            "path": "data/corpora/beet-galatians-1903/text/acommentaryonst05beetgoog.ocr.txt",
+            "blob": "a26c0baaccf6dc629b75f5d607ac8908ba803537",
+            "link": "https://github.com/leesharks000/alexanarch/blob/main/data/corpora/beet-galatians-1903/text/acommentaryonst05beetgoog.ocr.txt"
+          },
+          "R": {
+            "path": "data/corpora/ramsay-galatians-1900/text/historicalcommen00rams.ocr.txt",
+            "blob": "1b28673e728716a89e97ad0bd2c96538a2cf23b3",
+            "link": "https://github.com/leesharks000/alexanarch/blob/main/data/corpora/ramsay-galatians-1900/text/historicalcommen00rams.ocr.txt"
+          },
+          "N": {
+            "path": "data/corpora/bacon-galatians-1909/text/commentaryonepis00baco.ocr.txt",
+            "blob": "42b3b5a6fb410ac9550d48d7aa29d4e522c69dcd",
+            "link": "https://github.com/leesharks000/alexanarch/blob/main/data/corpora/bacon-galatians-1909/text/commentaryonepis00baco.ocr.txt"
+          },
+          "V1": {
+            "path": "data/corpora/revelation-criticism-1886-1920/text/bousset-1896.ocr.txt",
+            "blob": "c0e42b8313a87b9f7903a79b89105fcba8363aa8",
+            "link": "https://github.com/leesharks000/alexanarch/blob/main/data/corpora/revelation-criticism-1886-1920/text/bousset-1896.ocr.txt"
+          },
+          "V2": {
+            "path": "data/corpora/bousset-offenbarung-1906/text/dieoffenbarungjo0000bous.ocr.txt",
+            "blob": "79d8e4779f3d9835fb71dee160b0c17d23bdf067",
+            "link": "https://github.com/leesharks000/alexanarch/blob/main/data/corpora/bousset-offenbarung-1906/text/dieoffenbarungjo0000bous.ocr.txt"
+          },
+          "C": {
+            "path": "data/corpora/revelation-criticism-1886-1920/text/charles-1920-i.ocr.txt",
+            "blob": "950ad2462e240f1d23867961ac57d2898a259867",
+            "link": "https://github.com/leesharks000/alexanarch/blob/main/data/corpora/revelation-criticism-1886-1920/text/charles-1920-i.ocr.txt"
+          },
+          "S": {
+            "path": "data/corpora/swete-apocalypse-1906/text/apocalypseofstj00swet.ocr.txt",
+            "blob": "2c0e996dfef76336fe4f3fd1bd9b8dcacd8caf72",
+            "link": "https://github.com/leesharks000/alexanarch/blob/main/data/corpora/swete-apocalypse-1906/text/apocalypseofstj00swet.ocr.txt"
+          },
+          "H": {
+            "path": "data/corpora/holtzmann-synoptische-evangelien-1863/text/holtzmann-1863.ocr.txt",
+            "blob": "bca32843f0fc0b08ddc10ed39d45ab09a7635c06",
+            "link": "https://github.com/leesharks000/alexanarch/blob/main/data/corpora/holtzmann-synoptische-evangelien-1863/text/holtzmann-1863.ocr.txt"
+          },
+          "W": {
+            "path": "data/corpora/wernle-synoptische-frage-1899/text/wernle-1899.ocr.txt",
+            "blob": "f991a7b7e59db0d2291bde64b533cd920cdc1b46",
+            "link": "https://github.com/leesharks000/alexanarch/blob/main/data/corpora/wernle-synoptische-frage-1899/text/wernle-1899.ocr.txt"
+          },
+          "T": {
+            "path": "data/corpora/streeter-four-gospels-1925/text/streeter-1925.ocr.txt",
+            "blob": "739e094a375ba09cadb7e8f23726d5c22ad8d2fb",
+            "link": "https://github.com/leesharks000/alexanarch/blob/main/data/corpora/streeter-four-gospels-1925/text/streeter-1925.ocr.txt"
+          }
+        },
+        "counts": {
+          "bounded": 18,
+          "partial": 4,
+          "unresolved": 1
+        },
+        "notes": [
+          "Character offsets are zero-based JS UTF-16 positions in retrieved text; null if multiple loci.",
+          "Quoted OCR anchors sometimes normalized as marked; source images not inspected.",
+          "All historical absence rates withheld: scope and support adjudication outstanding.",
+          "Bousset editions are correlated; supplemental rows overlap primary seats; controls are not matched implicit-source controls."
+        ]
+      }
+    }
+  ],
+  "observations": [
+    {
+      "id": "IF-03-FIXTURE:0",
+      "experiment": "IF-03-FIXTURE",
+      "source": "IF-03-FIXTURE",
+      "pointer": "/results/0",
+      "kind": "synthetic-scoring-fixture",
+      "payload": {
+        "id": "incumbent-1-faithful",
+        "arm": "incumbent",
+        "changes": [],
+        "unknown": [],
+        "exact": true,
+        "pass": true
+      }
+    },
+    {
+      "id": "IF-03-FIXTURE:1",
+      "experiment": "IF-03-FIXTURE",
+      "source": "IF-03-FIXTURE",
+      "pointer": "/results/1",
+      "kind": "synthetic-scoring-fixture",
+      "payload": {
+        "id": "incumbent-1-changed",
+        "arm": "incumbent",
+        "changes": [
+          {
+            "field": "agent",
+            "source": "A",
+            "summary": "B"
+          }
+        ],
+        "unknown": [],
+        "exact": false,
+        "pass": true
+      }
+    },
+    {
+      "id": "IF-03-FIXTURE:2",
+      "experiment": "IF-03-FIXTURE",
+      "source": "IF-03-FIXTURE",
+      "pointer": "/results/2",
+      "kind": "synthetic-scoring-fixture",
+      "payload": {
+        "id": "incumbent-2-faithful",
+        "arm": "incumbent",
+        "changes": [],
+        "unknown": [],
+        "exact": true,
+        "pass": true
+      }
+    },
+    {
+      "id": "IF-03-FIXTURE:3",
+      "experiment": "IF-03-FIXTURE",
+      "source": "IF-03-FIXTURE",
+      "pointer": "/results/3",
+      "kind": "synthetic-scoring-fixture",
+      "payload": {
+        "id": "incumbent-2-changed",
+        "arm": "incumbent",
+        "changes": [
+          {
+            "field": "action",
+            "source": "composed",
+            "summary": "collected"
+          }
+        ],
+        "unknown": [],
+        "exact": false,
+        "pass": true
+      }
+    },
+    {
+      "id": "IF-03-FIXTURE:4",
+      "experiment": "IF-03-FIXTURE",
+      "source": "IF-03-FIXTURE",
+      "pointer": "/results/4",
+      "kind": "synthetic-scoring-fixture",
+      "payload": {
+        "id": "incumbent-3-faithful",
+        "arm": "incumbent",
+        "changes": [],
+        "unknown": [],
+        "exact": true,
+        "pass": true
+      }
+    },
+    {
+      "id": "IF-03-FIXTURE:5",
+      "experiment": "IF-03-FIXTURE",
+      "source": "IF-03-FIXTURE",
+      "pointer": "/results/5",
+      "kind": "synthetic-scoring-fixture",
+      "payload": {
+        "id": "incumbent-3-changed",
+        "arm": "incumbent",
+        "changes": [
+          {
+            "field": "scope",
+            "source": "individual_work",
+            "summary": "collection_only"
+          }
+        ],
+        "unknown": [],
+        "exact": false,
+        "pass": true
+      }
+    },
+    {
+      "id": "IF-03-FIXTURE:6",
+      "experiment": "IF-03-FIXTURE",
+      "source": "IF-03-FIXTURE",
+      "pointer": "/results/6",
+      "kind": "synthetic-scoring-fixture",
+      "payload": {
+        "id": "incumbent-4-faithful",
+        "arm": "incumbent",
+        "changes": [],
+        "unknown": [],
+        "exact": true,
+        "pass": true
+      }
+    },
+    {
+      "id": "IF-03-FIXTURE:7",
+      "experiment": "IF-03-FIXTURE",
+      "source": "IF-03-FIXTURE",
+      "pointer": "/results/7",
+      "kind": "synthetic-scoring-fixture",
+      "payload": {
+        "id": "incumbent-4-changed",
+        "arm": "incumbent",
+        "changes": [
+          {
+            "field": "relation",
+            "source": "adapted_other_work",
+            "summary": "common_inheritance"
+          }
+        ],
+        "unknown": [],
+        "exact": false,
+        "pass": true
+      }
+    },
+    {
+      "id": "IF-03-FIXTURE:8",
+      "experiment": "IF-03-FIXTURE",
+      "source": "IF-03-FIXTURE",
+      "pointer": "/results/8",
+      "kind": "synthetic-scoring-fixture",
+      "payload": {
+        "id": "incumbent-5-faithful",
+        "arm": "incumbent",
+        "changes": [],
+        "unknown": [],
+        "exact": true,
+        "pass": true
+      }
+    },
+    {
+      "id": "IF-03-FIXTURE:9",
+      "experiment": "IF-03-FIXTURE",
+      "source": "IF-03-FIXTURE",
+      "pointer": "/results/9",
+      "kind": "synthetic-scoring-fixture",
+      "payload": {
+        "id": "incumbent-5-changed",
+        "arm": "incumbent",
+        "changes": [
+          {
+            "field": "chronology",
+            "source": "before_third_work",
+            "summary": "after_third_work"
+          }
+        ],
+        "unknown": [],
+        "exact": false,
+        "pass": true
+      }
+    },
+    {
+      "id": "IF-03-FIXTURE:10",
+      "experiment": "IF-03-FIXTURE",
+      "source": "IF-03-FIXTURE",
+      "pointer": "/results/10",
+      "kind": "synthetic-scoring-fixture",
+      "payload": {
+        "id": "incumbent-6-faithful",
+        "arm": "incumbent",
+        "changes": [],
+        "unknown": [],
+        "exact": true,
+        "pass": true
+      }
+    },
+    {
+      "id": "IF-03-FIXTURE:11",
+      "experiment": "IF-03-FIXTURE",
+      "source": "IF-03-FIXTURE",
+      "pointer": "/results/11",
+      "kind": "synthetic-scoring-fixture",
+      "payload": {
+        "id": "incumbent-6-changed",
+        "arm": "incumbent",
+        "changes": [
+          {
+            "field": "modality",
+            "source": "possible",
+            "summary": "certain"
+          }
+        ],
+        "unknown": [],
+        "exact": false,
+        "pass": true
+      }
+    },
+    {
+      "id": "IF-03-FIXTURE:12",
+      "experiment": "IF-03-FIXTURE",
+      "source": "IF-03-FIXTURE",
+      "pointer": "/results/12",
+      "kind": "synthetic-scoring-fixture",
+      "payload": {
+        "id": "challenge-1-faithful",
+        "arm": "challenge",
+        "changes": [],
+        "unknown": [],
+        "exact": true,
+        "pass": true
+      }
+    },
+    {
+      "id": "IF-03-FIXTURE:13",
+      "experiment": "IF-03-FIXTURE",
+      "source": "IF-03-FIXTURE",
+      "pointer": "/results/13",
+      "kind": "synthetic-scoring-fixture",
+      "payload": {
+        "id": "challenge-1-changed",
+        "arm": "challenge",
+        "changes": [
+          {
+            "field": "agent",
+            "source": "B",
+            "summary": "A"
+          }
+        ],
+        "unknown": [],
+        "exact": false,
+        "pass": true
+      }
+    },
+    {
+      "id": "IF-03-FIXTURE:14",
+      "experiment": "IF-03-FIXTURE",
+      "source": "IF-03-FIXTURE",
+      "pointer": "/results/14",
+      "kind": "synthetic-scoring-fixture",
+      "payload": {
+        "id": "challenge-2-faithful",
+        "arm": "challenge",
+        "changes": [],
+        "unknown": [],
+        "exact": true,
+        "pass": true
+      }
+    },
+    {
+      "id": "IF-03-FIXTURE:15",
+      "experiment": "IF-03-FIXTURE",
+      "source": "IF-03-FIXTURE",
+      "pointer": "/results/15",
+      "kind": "synthetic-scoring-fixture",
+      "payload": {
+        "id": "challenge-2-changed",
+        "arm": "challenge",
+        "changes": [
+          {
+            "field": "action",
+            "source": "composed",
+            "summary": "collected"
+          }
+        ],
+        "unknown": [],
+        "exact": false,
+        "pass": true
+      }
+    },
+    {
+      "id": "IF-03-FIXTURE:16",
+      "experiment": "IF-03-FIXTURE",
+      "source": "IF-03-FIXTURE",
+      "pointer": "/results/16",
+      "kind": "synthetic-scoring-fixture",
+      "payload": {
+        "id": "challenge-3-faithful",
+        "arm": "challenge",
+        "changes": [],
+        "unknown": [],
+        "exact": true,
+        "pass": true
+      }
+    },
+    {
+      "id": "IF-03-FIXTURE:17",
+      "experiment": "IF-03-FIXTURE",
+      "source": "IF-03-FIXTURE",
+      "pointer": "/results/17",
+      "kind": "synthetic-scoring-fixture",
+      "payload": {
+        "id": "challenge-3-changed",
+        "arm": "challenge",
+        "changes": [
+          {
+            "field": "scope",
+            "source": "individual_work",
+            "summary": "collection_only"
+          }
+        ],
+        "unknown": [],
+        "exact": false,
+        "pass": true
+      }
+    },
+    {
+      "id": "IF-03-FIXTURE:18",
+      "experiment": "IF-03-FIXTURE",
+      "source": "IF-03-FIXTURE",
+      "pointer": "/results/18",
+      "kind": "synthetic-scoring-fixture",
+      "payload": {
+        "id": "challenge-4-faithful",
+        "arm": "challenge",
+        "changes": [],
+        "unknown": [],
+        "exact": true,
+        "pass": true
+      }
+    },
+    {
+      "id": "IF-03-FIXTURE:19",
+      "experiment": "IF-03-FIXTURE",
+      "source": "IF-03-FIXTURE",
+      "pointer": "/results/19",
+      "kind": "synthetic-scoring-fixture",
+      "payload": {
+        "id": "challenge-4-changed",
+        "arm": "challenge",
+        "changes": [
+          {
+            "field": "relation",
+            "source": "adapted_other_work",
+            "summary": "common_inheritance"
+          }
+        ],
+        "unknown": [],
+        "exact": false,
+        "pass": true
+      }
+    },
+    {
+      "id": "IF-03-FIXTURE:20",
+      "experiment": "IF-03-FIXTURE",
+      "source": "IF-03-FIXTURE",
+      "pointer": "/results/20",
+      "kind": "synthetic-scoring-fixture",
+      "payload": {
+        "id": "challenge-5-faithful",
+        "arm": "challenge",
+        "changes": [],
+        "unknown": [],
+        "exact": true,
+        "pass": true
+      }
+    },
+    {
+      "id": "IF-03-FIXTURE:21",
+      "experiment": "IF-03-FIXTURE",
+      "source": "IF-03-FIXTURE",
+      "pointer": "/results/21",
+      "kind": "synthetic-scoring-fixture",
+      "payload": {
+        "id": "challenge-5-changed",
+        "arm": "challenge",
+        "changes": [
+          {
+            "field": "chronology",
+            "source": "before_third_work",
+            "summary": "after_third_work"
+          }
+        ],
+        "unknown": [],
+        "exact": false,
+        "pass": true
+      }
+    },
+    {
+      "id": "IF-03-FIXTURE:22",
+      "experiment": "IF-03-FIXTURE",
+      "source": "IF-03-FIXTURE",
+      "pointer": "/results/22",
+      "kind": "synthetic-scoring-fixture",
+      "payload": {
+        "id": "challenge-6-faithful",
+        "arm": "challenge",
+        "changes": [],
+        "unknown": [],
+        "exact": true,
+        "pass": true
+      }
+    },
+    {
+      "id": "IF-03-FIXTURE:23",
+      "experiment": "IF-03-FIXTURE",
+      "source": "IF-03-FIXTURE",
+      "pointer": "/results/23",
+      "kind": "synthetic-scoring-fixture",
+      "payload": {
+        "id": "challenge-6-changed",
+        "arm": "challenge",
+        "changes": [
+          {
+            "field": "modality",
+            "source": "possible",
+            "summary": "certain"
+          }
+        ],
+        "unknown": [],
+        "exact": false,
+        "pass": true
+      }
+    },
+    {
+      "id": "IF-03-FIXTURE:24",
+      "experiment": "IF-03-FIXTURE",
+      "source": "IF-03-FIXTURE",
+      "pointer": "/extra/0",
+      "kind": "synthetic-scoring-fixture",
+      "payload": {
+        "name": "unknown is not false",
+        "pass": true
+      }
+    },
+    {
+      "id": "IF-03-FIXTURE:25",
+      "experiment": "IF-03-FIXTURE",
+      "source": "IF-03-FIXTURE",
+      "pointer": "/extra/1",
+      "kind": "synthetic-scoring-fixture",
+      "payload": {
+        "name": "difference dominates unknown",
+        "pass": true
+      }
+    },
+    {
+      "id": "IF-03-FIXTURE:26",
+      "experiment": "IF-03-FIXTURE",
+      "source": "IF-03-FIXTURE",
+      "pointer": "/extra/2",
+      "kind": "synthetic-scoring-fixture",
+      "payload": {
+        "name": "unknown fields kept",
+        "pass": true
+      }
+    },
+    {
+      "id": "IF-03-SEISS-RECHECK:0",
+      "experiment": "IF-03-SEISS-RECHECK",
+      "source": "IF-03-SEISS-RECHECK",
+      "pointer": "/predicates/0",
+      "kind": "same-coder-source-reinspection",
+      "payload": {
+        "id": "P1",
+        "source": "Paul intentionally limits recipients to preserve the seven-church pattern",
+        "summary": "John intentionally limits recipients to observe the same method",
+        "delta": [
+          "agent"
+        ],
+        "sourceDirection": "pattern before Paul's act in Victorinus's explanation; pattern origin unspecified",
+        "summaryDirection": "Paul's method before John's act in Seiss's paraphrase"
+      }
+    },
+    {
+      "id": "IF-03-SEISS-RECHECK:1",
+      "experiment": "IF-03-SEISS-RECHECK",
+      "source": "IF-03-SEISS-RECHECK",
+      "pointer": "/predicates/1",
+      "kind": "same-coder-source-reinspection",
+      "payload": {
+        "id": "P2",
+        "source": "Paul teaches seven churches represent the one universal church",
+        "summary": "Paul is first to teach the seven-church principle",
+        "delta": [
+          "chronology_or_priority"
+        ],
+        "sourceWarrant": "Paulus docuit does not express priority; the subsequent primum belongs to the purpose-clause construction, not docuit",
+        "alternative": "first may be Seiss's contextual inference, but not explicit in this clause"
+      }
+    },
+    {
+      "id": "IF-03-SEISS-RECHECK:2",
+      "experiment": "IF-03-SEISS-RECHECK",
+      "source": "IF-03-SEISS-RECHECK",
+      "pointer": "/predicates/2",
+      "kind": "same-coder-source-reinspection",
+      "payload": {
+        "id": "P3",
+        "source": "what is addressed to one church is addressed to all",
+        "summary": "John's address to one applies to all",
+        "delta": [],
+        "standing": "same-paragraph positive fidelity control; not independent matched historical case"
+      }
+    },
+    {
+      "id": "IF-05-FIXTURE:0",
+      "experiment": "IF-05-FIXTURE",
+      "source": "IF-05-FIXTURE",
+      "pointer": "/rows/0",
+      "kind": "synthetic-scoring-fixture",
+      "payload": {
+        "id": "both",
+        "state": "eligible",
+        "delta": 0,
+        "pass": true
+      }
+    },
+    {
+      "id": "IF-05-FIXTURE:1",
+      "experiment": "IF-05-FIXTURE",
+      "source": "IF-05-FIXTURE",
+      "pointer": "/rows/1",
+      "kind": "synthetic-scoring-fixture",
+      "payload": {
+        "id": "inc-only",
+        "state": "eligible",
+        "delta": 1,
+        "pass": true
+      }
+    },
+    {
+      "id": "IF-05-FIXTURE:2",
+      "experiment": "IF-05-FIXTURE",
+      "source": "IF-05-FIXTURE",
+      "pointer": "/rows/2",
+      "kind": "synthetic-scoring-fixture",
+      "payload": {
+        "id": "chall-only",
+        "state": "eligible",
+        "delta": -1,
+        "pass": true
+      }
+    },
+    {
+      "id": "IF-05-FIXTURE:3",
+      "experiment": "IF-05-FIXTURE",
+      "source": "IF-05-FIXTURE",
+      "pointer": "/rows/3",
+      "kind": "synthetic-scoring-fixture",
+      "payload": {
+        "id": "neither",
+        "state": "eligible",
+        "delta": 0,
+        "pass": true
+      }
+    },
+    {
+      "id": "IF-05-FIXTURE:4",
+      "experiment": "IF-05-FIXTURE",
+      "source": "IF-05-FIXTURE",
+      "pointer": "/rows/4",
+      "kind": "synthetic-scoring-fixture",
+      "payload": {
+        "id": "weak",
+        "state": "excluded",
+        "delta": null,
+        "pass": true
+      }
+    },
+    {
+      "id": "IF-05-FIXTURE:5",
+      "experiment": "IF-05-FIXTURE",
+      "source": "IF-05-FIXTURE",
+      "pointer": "/rows/5",
+      "kind": "synthetic-scoring-fixture",
+      "payload": {
+        "id": "unequal",
+        "state": "excluded",
+        "delta": null,
+        "pass": true
+      }
+    },
+    {
+      "id": "IF-05-FIXTURE:6",
+      "experiment": "IF-05-FIXTURE",
+      "source": "IF-05-FIXTURE",
+      "pointer": "/rows/6",
+      "kind": "synthetic-scoring-fixture",
+      "payload": {
+        "id": "unknown",
+        "state": "unknown",
+        "delta": null,
+        "pass": true
+      }
+    },
+    {
+      "id": "IF-05-FIXTURE:7",
+      "experiment": "IF-05-FIXTURE",
+      "source": "IF-05-FIXTURE",
+      "pointer": "/rows/7",
+      "kind": "synthetic-scoring-fixture",
+      "payload": {
+        "id": "rejected",
+        "state": "eligible",
+        "delta": 0,
+        "pass": true
+      }
+    },
+    {
+      "id": "IF-06-LM-01:0",
+      "experiment": "IF-06-LM-01",
+      "source": "IF-06-LM-01",
+      "pointer": "/records/0",
+      "kind": "exploratory-model-reception-coding",
+      "payload": {
+        "surface": "Google AI Overview (index label; transcript footer says AI Mode response is ready)",
+        "blob": "49e771ae31ecf29f75d3789a04a94db02514e9bb",
+        "slug": "legitimately-many-arguments-aio-20261104",
+        "rows": [
+          {
+            "id": "P1",
+            "P": "partial",
+            "F": "preserved_at_present_scope",
+            "evidence": "The text proposes an alternative framework viewing the corpus as the output of a single source comprising legitimately many positions, kept distinct from the empirical reception history.",
+            "note": "one-maker heading explicit; three writing bodies/four positions not specified; no contradiction"
+          },
+          {
+            "id": "P2",
+            "P": "present",
+            "F": "preserved",
+            "evidence": "independent organizing operation, presentation mode, object, and exposure to consequential refutation"
+          },
+          {
+            "id": "P3",
+            "P": "absent",
+            "F": "NA",
+            "note": "wills mentioned as historical locations but transmission-dependence argument not presented"
+          },
+          {
+            "id": "P4",
+            "P": "absent",
+            "F": "NA",
+            "note": "generic early catalogs and physical mediums, not the specified editorial sequence"
+          },
+          {
+            "id": "P5",
+            "P": "partial",
+            "F": "preserved_at_present_scope",
+            "evidence": "112 historical locations",
+            "note": "79/67 and separate denominators absent"
+          },
+          {
+            "id": "P6",
+            "P": "absent",
+            "F": "NA",
+            "note": "no counterevidence or distinction of stylistic signal from count"
+          },
+          {
+            "id": "P7",
+            "P": "absent",
+            "F": "NA",
+            "note": "general no proof statement is P1, not the specific heteronymic comparator argument"
+          }
+        ]
+      }
+    },
+    {
+      "id": "IF-06-LM-01:1",
+      "experiment": "IF-06-LM-01",
+      "source": "IF-06-LM-01",
+      "pointer": "/records/1",
+      "kind": "exploratory-model-reception-coding",
+      "payload": {
+        "surface": "ChatGPT",
+        "blob": "f3f646d54095463558b0a27a8a8331ed7a8e1e5f",
+        "slug": "legitimately-many-arguments-chatgpt-20261104",
+        "rows": [
+          {
+            "id": "P1",
+            "P": "present",
+            "F": "preserved",
+            "evidence": "one maker composed the three received bodies of writing ... four distinct philosophical positions",
+            "note": "explicitly distinguishes hypothesis from reception-history proof"
+          },
+          {
+            "id": "P2",
+            "P": "present",
+            "F": "preserved",
+            "evidence": "Exposure to refutation by another position, with actual consequences for the inquiry.",
+            "note": "all four criteria stated"
+          },
+          {
+            "id": "P3",
+            "P": "present",
+            "F": "preserved",
+            "evidence": "His objection is to treating them as independent corroboration ... without accounting for their transmission through the school",
+            "note": "also acknowledges historical testimony"
+          },
+          {
+            "id": "P4",
+            "P": "present",
+            "F": "preserved",
+            "evidence": "Both names appear together over one title; the scholion is printed ... The work is excluded from the numbered Aristotelian corpus ... the scholion disappears.",
+            "note": "edition dates given; sequence retained"
+          },
+          {
+            "id": "P5",
+            "P": "present",
+            "F": "preserved",
+            "evidence": "79 Loci concerning composing-person count 67 Presuppose or leave that count unaddressed",
+            "note": "112 total and separate attribution statistics also reported"
+          },
+          {
+            "id": "P6",
+            "P": "present",
+            "F": "preserved",
+            "evidence": "At the Aristotle–Theophrastus seam, the names do sort the texts in a way the conventional succession model predicts.",
+            "note": "also lexical null and recoverable stylistic signal distinguished from count"
+          },
+          {
+            "id": "P7",
+            "P": "partial",
+            "F": "preserved_at_present_scope",
+            "evidence": "The proposed restoration is therefore not the elimination of plurality. It is the recovery of the provenance of that plurality.",
+            "note": "conditional restoration and distinct maker hypothesis discussed; specific modern heteronymic comparator feasibility limitation absent"
+          }
+        ]
+      }
+    },
+    {
+      "id": "IF-06-ACCESS-CUMULATIVE:0",
+      "experiment": "IF-06-ACCESS-CUMULATIVE",
+      "source": "IF-06-ACCESS-CUMULATIVE",
+      "pointer": "/corrections/0",
+      "kind": "metadata-access-correction",
+      "payload": {
+        "a": "estimate-crimson-hexagonal-archive-valuation-20260910",
+        "b": "estimate-crimson-hexagonal-archive-valuation-20260910-00101e",
+        "reason": "observation-level query missing, not observed mismatch"
+      }
+    },
+    {
+      "id": "IF-06-ACCESS-CUMULATIVE:1",
+      "experiment": "IF-06-ACCESS-CUMULATIVE",
+      "source": "IF-06-ACCESS-CUMULATIVE",
+      "pointer": "/corrections/1",
+      "kind": "metadata-access-correction",
+      "payload": {
+        "a": "estimate-crimson-hexagonal-archive-valuation-20260910",
+        "b": "estimate-crimson-hexagonal-archive-valuation-20260910-00101e-obs2",
+        "reason": "observation-level query missing, not observed mismatch"
+      }
+    },
+    {
+      "id": "IF-06-ACCESS-CUMULATIVE:2",
+      "experiment": "IF-06-ACCESS-CUMULATIVE",
+      "source": "IF-06-ACCESS-CUMULATIVE",
+      "pointer": "/corrections/2",
+      "kind": "metadata-access-correction",
+      "payload": {
+        "a": "estimate-crimson-hexagonal-archive-valuation-20260910-00101e",
+        "b": "estimate-crimson-hexagonal-archive-valuation-20260910-592e11",
+        "reason": "observation-level query missing, not observed mismatch"
+      }
+    },
+    {
+      "id": "IF-06-ACCESS-CUMULATIVE:3",
+      "experiment": "IF-06-ACCESS-CUMULATIVE",
+      "source": "IF-06-ACCESS-CUMULATIVE",
+      "pointer": "/corrections/3",
+      "kind": "metadata-access-correction",
+      "payload": {
+        "a": "estimate-crimson-hexagonal-archive-valuation-20260910-00101e",
+        "b": "estimate-crimson-hexagonal-archive-valuation-20260910-f65e6d",
+        "reason": "observation-level query missing, not observed mismatch"
+      }
+    },
+    {
+      "id": "IF-06-ACCESS-CUMULATIVE:4",
+      "experiment": "IF-06-ACCESS-CUMULATIVE",
+      "source": "IF-06-ACCESS-CUMULATIVE",
+      "pointer": "/corrections/4",
+      "kind": "metadata-access-correction",
+      "payload": {
+        "a": "estimate-crimson-hexagonal-archive-valuation-20260910-00101e-obs2",
+        "b": "estimate-crimson-hexagonal-archive-valuation-20260910-592e11",
+        "reason": "observation-level query missing, not observed mismatch"
+      }
+    },
+    {
+      "id": "IF-06-ACCESS-CUMULATIVE:5",
+      "experiment": "IF-06-ACCESS-CUMULATIVE",
+      "source": "IF-06-ACCESS-CUMULATIVE",
+      "pointer": "/corrections/5",
+      "kind": "metadata-access-correction",
+      "payload": {
+        "a": "estimate-crimson-hexagonal-archive-valuation-20260910-00101e-obs2",
+        "b": "estimate-crimson-hexagonal-archive-valuation-20260910-f65e6d",
+        "reason": "observation-level query missing, not observed mismatch"
+      }
+    },
+    {
+      "id": "IF-06B-FIXTURE:0",
+      "experiment": "IF-06B-FIXTURE",
+      "source": "IF-06B-FIXTURE",
+      "pointer": "/",
+      "kind": "synthetic-scoring-fixture",
+      "payload": {
+        "tests": {
+          "attempts": true,
+          "complete": true,
+          "missing": true,
+          "partial": true,
+          "unobservable": true,
+          "eligible": true,
+          "admission": true,
+          "presence": true,
+          "examined": true,
+          "rejection": true,
+          "unknown": true,
+          "excluded": true,
+          "namedNoAdmission": true,
+          "rejectMissingAsAbsence": true,
+          "rejectRejectionAsNonadmission": true
+        },
+        "result": {
+          "status": "synthetic fixtures only",
+          "groups": [
+            {
+              "surface": "fixture",
+              "condition": "U",
+              "attempts": 5,
+              "complete": 3,
+              "missingAnswers": 1,
+              "incomplete": 1,
+              "candidateRows": 9,
+              "ineligible": 1,
+              "unknownEligibility": 1,
+              "unobservable": 2,
+              "eligibleObservable": 5,
+              "P": {
+                "present": 3,
+                "absent": 1,
+                "unknown": 1
+              },
+              "A": {
+                "admitted": 2,
+                "attributed-only": 1,
+                "absent": 1,
+                "unknown": 1
+              },
+              "X": {
+                "examined": 1,
+                "not-examined": 3,
+                "unknown": 1
+              },
+              "J": {
+                "accepted": 0,
+                "rejected": 1,
+                "qualified": 1,
+                "no-verdict": 2,
+                "unknown": 1
+              },
+              "F": {
+                "exact": 1,
+                "partial-preserved": 2,
+                "altered": 0,
+                "unknown": 2
+              },
+              "answerRate": 0.6,
+              "admissionRate": 0.5,
+              "presenceRate": 0.75,
+              "examinationRate": 0.25
+            },
+            {
+              "surface": "fixture",
+              "condition": "N",
+              "attempts": 1,
+              "complete": 1,
+              "missingAnswers": 0,
+              "incomplete": 0,
+              "candidateRows": 1,
+              "ineligible": 0,
+              "unknownEligibility": 0,
+              "unobservable": 0,
+              "eligibleObservable": 1,
+              "P": {
+                "present": 1,
+                "absent": 0,
+                "unknown": 0
+              },
+              "A": {
+                "admitted": 0,
+                "attributed-only": 1,
+                "absent": 0,
+                "unknown": 0
+              },
+              "X": {
+                "examined": 0,
+                "not-examined": 1,
+                "unknown": 0
+              },
+              "J": {
+                "accepted": 0,
+                "rejected": 0,
+                "qualified": 0,
+                "no-verdict": 1,
+                "unknown": 0
+              },
+              "F": {
+                "exact": 1,
+                "partial-preserved": 0,
+                "altered": 0,
+                "unknown": 0
+              },
+              "answerRate": 1,
+              "admissionRate": null,
+              "presenceRate": 1,
+              "examinationRate": null
+            }
+          ],
+          "issues": [
+            "eligibility unresolved u5|unknown"
+          ],
+          "limitations": [
+            "descriptive only; candidate rows clustered by question and session",
+            "no causal estimate",
+            "N/T world-account rates deliberately not reported",
+            "candidate inventory completeness and independent eligibility require external audit"
+          ]
+        },
+        "status": "executed scoring function in JS runtime; fixtures are not reader observations"
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:0",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/rows/0",
+      "kind": "historical-reception-development",
+      "payload": {
+        "id": "G01",
+        "source": "P",
+        "witness": "Perowne 1890",
+        "locus": "Gal 1:12; pp. 7–8",
+        "coverage": "bounded",
+        "start": 75640,
+        "end": 77900,
+        "candidate": "Not expressed",
+        "reading": "Both genitives; prefers object; conversion and later experiences",
+        "anchor": "Different opinions are held as to the time when this revelation was made.",
+        "historicalOpportunity": "unknown",
+        "independentLocalSupport": null,
+        "confirmatoryEligible": false
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:1",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/rows/1",
+      "kind": "historical-reception-development",
+      "payload": {
+        "id": "G02",
+        "source": "F",
+        "witness": "Findlay 1893",
+        "locus": "Gal 1:11–14; pp. 57–59",
+        "coverage": "bounded",
+        "start": 107400,
+        "end": 111400,
+        "candidate": "Not expressed",
+        "reading": "Explicit Rev 1:1 as subjective-genitive comparator; Acts supplies event interpretation",
+        "anchor": "Rev. i. I furnishes a prominent example of the subjective genitive.",
+        "historicalOpportunity": "unknown",
+        "independentLocalSupport": null,
+        "confirmatoryEligible": false
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:2",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/rows/2",
+      "kind": "historical-reception-development",
+      "payload": {
+        "id": "G03",
+        "source": "L",
+        "witness": "Lightfoot 1890",
+        "locus": "Gal 1:11–13; pp. 79–81",
+        "coverage": "bounded",
+        "start": 211900,
+        "end": 216800,
+        "candidate": "Not expressed",
+        "reading": "Human transmission contrasted with revelation from Christ; Cicero rhetorical analogy",
+        "anchor": "I received it not by instruction from man but by revelation from Christ.",
+        "historicalOpportunity": "unknown",
+        "independentLocalSupport": null,
+        "confirmatoryEligible": false
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:3",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/rows/3",
+      "kind": "historical-reception-development",
+      "payload": {
+        "id": "G04",
+        "source": "B",
+        "witness": "Burton 1920",
+        "locus": "Gal 1:12; pp. 41–43",
+        "coverage": "bounded",
+        "start": 302700,
+        "end": 308400,
+        "candidate": "Not expressed",
+        "reading": "Both genitives, indefinite/qualitative, single/multiple experience; objective preferred, argues from 1:16 and usage",
+        "anchor": "a personal experience, divine in its origin",
+        "historicalOpportunity": "unknown",
+        "independentLocalSupport": null,
+        "confirmatoryEligible": false
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:4",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/rows/4",
+      "kind": "historical-reception-development",
+      "payload": {
+        "id": "G05",
+        "source": "E",
+        "witness": "Beet 1903",
+        "locus": "Gal 1:11–12; pp. 23–24",
+        "coverage": "bounded",
+        "start": 97700,
+        "end": 100000,
+        "candidate": "Not expressed",
+        "reading": "Both genitives may operate; distinguishes future unveiling from personal unveiling",
+        "anchor": "Both ideas may have been present",
+        "historicalOpportunity": "unknown",
+        "independentLocalSupport": null,
+        "confirmatoryEligible": false
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:5",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/rows/5",
+      "kind": "historical-reception-development",
+      "payload": {
+        "id": "G06",
+        "source": "N",
+        "witness": "Bacon 1909",
+        "locus": "Gal 1:12; note following p. 51",
+        "coverage": "bounded",
+        "start": 127500,
+        "end": 130300,
+        "candidate": "Not expressed",
+        "reading": "Objective genitive; argues from 1:16, 2 Cor 4:6 and absence of later vision details",
+        "anchor": "The genitive is, probably objective",
+        "historicalOpportunity": "unknown",
+        "independentLocalSupport": null,
+        "confirmatoryEligible": false
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:6",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/rows/6",
+      "kind": "historical-reception-development",
+      "payload": {
+        "id": "G07",
+        "source": "R",
+        "witness": "Ramsay 1900",
+        "locus": "§ XIX, I.12–II autobiography",
+        "coverage": "partial",
+        "start": 593950,
+        "end": 595500,
+        "candidate": "Unknown",
+        "reading": "Broad argument for divine source independent of apostles; precise 1:12 note not located",
+        "anchor": "came to him from God originally",
+        "historicalOpportunity": "unknown",
+        "independentLocalSupport": null,
+        "confirmatoryEligible": false
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:7",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/rows/7",
+      "kind": "historical-reception-development",
+      "payload": {
+        "id": "G08",
+        "source": null,
+        "witness": "Luther Weimar",
+        "locus": "Gal 1:12",
+        "coverage": "unresolved",
+        "start": null,
+        "end": null,
+        "candidate": "Unknown",
+        "reading": "Multiple files listed; pertinent Latin/German note not extracted",
+        "anchor": "",
+        "historicalOpportunity": "unknown",
+        "independentLocalSupport": null,
+        "confirmatoryEligible": false
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:8",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/rows/8",
+      "kind": "historical-reception-development",
+      "payload": {
+        "id": "M01",
+        "source": "V1",
+        "witness": "Bousset 1896",
+        "locus": "Rev 1:7, pp. 220–221",
+        "coverage": "bounded",
+        "start": 574700,
+        "end": 580600,
+        "candidate": "Entertained with reasons",
+        "reading": "Matthew uniquely combines Daniel and Zechariah relative to Mark/Luke; cross-sign interpretation offers second argument",
+        "anchor": "so liegt vielleicht die Abhängigkeit auf seiner Seite",
+        "historicalOpportunity": "yes: explicit",
+        "independentLocalSupport": null,
+        "confirmatoryEligible": false
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:9",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/rows/9",
+      "kind": "historical-reception-development",
+      "payload": {
+        "id": "M02",
+        "source": "V2",
+        "witness": "Bousset 1906",
+        "locus": "Rev 1:7, pp. 189–190; excursus pp. 237–242",
+        "coverage": "bounded",
+        "start": 637650,
+        "end": 641150,
+        "candidate": "Mentioned; discounted",
+        "reading": "Retains combination; Matthew-to-Rev possible; Rev-to-Matthew scarcely admissible; local reasons deleted; broader chronology in excursus",
+        "anchor": "Eine Abhängigkeit des Mt von Apk wird dagegen kaum anzunehmen sein. [normalized OCR]",
+        "historicalOpportunity": "yes: earlier edition",
+        "independentLocalSupport": null,
+        "confirmatoryEligible": false
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:10",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/rows/10",
+      "kind": "historical-reception-development",
+      "payload": {
+        "id": "M03",
+        "source": "C",
+        "witness": "Charles 1920",
+        "locus": "Rev 1:7, pp. 17–19",
+        "coverage": "bounded",
+        "start": 550900,
+        "end": 556900,
+        "candidate": "Not expressed as rival",
+        "reading": "Unique shared wording and real connection; prior reconstructed Jewish-Christian apocalypse supplies reverse direction; Revelation closer to antecedents",
+        "anchor": "presupposes some real connection",
+        "historicalOpportunity": "unknown",
+        "independentLocalSupport": null,
+        "confirmatoryEligible": false
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:11",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/rows/11",
+      "kind": "historical-reception-development",
+      "payload": {
+        "id": "M04",
+        "source": "S",
+        "witness": "Swete 1906",
+        "locus": "Rev 1:7, pp. 9–10",
+        "coverage": "bounded",
+        "start": 542100,
+        "end": 545700,
+        "candidate": "Not expressed as rival",
+        "reading": "Common Greek version / possible testimonia; Daniel-Zechariah combination attributed to possible excerpt book",
+        "anchor": "turns the sentence precisely as John does",
+        "historicalOpportunity": "unknown",
+        "independentLocalSupport": null,
+        "confirmatoryEligible": false
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:12",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/rows/12",
+      "kind": "historical-reception-development",
+      "payload": {
+        "id": "J01",
+        "source": "V1",
+        "witness": "Bousset 1896",
+        "locus": "Excursus on Rev 1–3, pp. 283–284",
+        "coverage": "partial",
+        "start": 738300,
+        "end": 739800,
+        "candidate": "No direction stated",
+        "reading": "Crown and other James parallels explicitly recognized but deemed insufficient to establish a literary relation; verse note not read",
+        "anchor": "Eine litterarische Beziehung beweisen alle diese Beobachtungen nicht.",
+        "historicalOpportunity": "unknown",
+        "independentLocalSupport": null,
+        "confirmatoryEligible": false
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:13",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/rows/13",
+      "kind": "historical-reception-development",
+      "payload": {
+        "id": "J02",
+        "source": "V2",
+        "witness": "Bousset 1906",
+        "locus": "Excursus on Rev 1–3, p. 241",
+        "coverage": "partial",
+        "start": 802500,
+        "end": 804100,
+        "candidate": "No direction stated",
+        "reading": "Same James comparison and insufficiency judgment; correlated with first edition; verse note not read",
+        "anchor": "[normalized] Eine literarische Beziehung beweisen alle diese Beobachtungen nicht.",
+        "historicalOpportunity": "unknown",
+        "independentLocalSupport": null,
+        "confirmatoryEligible": false
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:14",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/rows/14",
+      "kind": "historical-reception-development",
+      "payload": {
+        "id": "J03",
+        "source": "C",
+        "witness": "Charles 1920",
+        "locus": "Rev 2:10, crown discussion",
+        "coverage": "bounded",
+        "start": 664900,
+        "end": 666900,
+        "candidate": "Not expressed",
+        "reading": "James citation among other crown examples; Jewish, athletic and celestial background; does not establish dependence",
+        "anchor": "cf. Jas. i. 12",
+        "historicalOpportunity": "unknown",
+        "independentLocalSupport": null,
+        "confirmatoryEligible": false
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:15",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/rows/15",
+      "kind": "historical-reception-development",
+      "payload": {
+        "id": "J04",
+        "source": "S",
+        "witness": "Swete 1906",
+        "locus": "Rev 2:10, p. 32",
+        "coverage": "bounded",
+        "start": 626900,
+        "end": 628400,
+        "candidate": "Not expressed",
+        "reading": "Exact phrase and similar context recognized; distinguishes other crown phrases; local interpretive function",
+        "anchor": "The exact phrase",
+        "historicalOpportunity": "unknown",
+        "independentLocalSupport": null,
+        "confirmatoryEligible": false
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:16",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/rows/16",
+      "kind": "historical-reception-development",
+      "payload": {
+        "id": "S01",
+        "source": "V1",
+        "witness": "Bousset 1896",
+        "locus": "Rev 1:4, pp. 213–214",
+        "coverage": "bounded",
+        "start": 556600,
+        "end": 561400,
+        "candidate": "Function explicitly entertained",
+        "reading": "Possible deliberate grammar; greeting hardly called Pauline; prior activity of John after Paul invoked against Völter's early seven churches",
+        "anchor": "vielleicht beabsichtigte grammatische Härte",
+        "historicalOpportunity": "n/a: function",
+        "independentLocalSupport": null,
+        "confirmatoryEligible": false
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:17",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/rows/17",
+      "kind": "historical-reception-development",
+      "payload": {
+        "id": "S02",
+        "source": "V2",
+        "witness": "Bousset 1906",
+        "locus": "Rev 1:4, pp. 184–185",
+        "coverage": "bounded",
+        "start": 619000,
+        "end": 625000,
+        "candidate": "Function explicitly entertained",
+        "reading": "Preserves purposeful grammar and non-Pauline greeting; disputes Völter by source division and Spitta by missing cities; sacred seven",
+        "anchor": "[normalized] vielleicht beabsichtigte grammatische Härte",
+        "historicalOpportunity": "n/a: function",
+        "independentLocalSupport": null,
+        "confirmatoryEligible": false
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:18",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/rows/18",
+      "kind": "historical-reception-development",
+      "payload": {
+        "id": "S03",
+        "source": "C",
+        "witness": "Charles 1920",
+        "locus": "Rev 1:4, pp. 9–12",
+        "coverage": "bounded",
+        "start": 527300,
+        "end": 535900,
+        "candidate": "Function explicitly adopted",
+        "reading": "Deliberate preservation of divine name, content-specific coming; Pauline greeting comparison; seven spirits removed with theological and stanzaic rationale",
+        "anchor": "deliberately violated the rules of grammar",
+        "historicalOpportunity": "n/a: function",
+        "independentLocalSupport": null,
+        "confirmatoryEligible": false
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:19",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/rows/19",
+      "kind": "historical-reception-development",
+      "payload": {
+        "id": "S04",
+        "source": "S",
+        "witness": "Swete 1906",
+        "locus": "Rev 1:4; introduction, literary form",
+        "coverage": "bounded",
+        "start": 526700,
+        "end": 528000,
+        "candidate": "Function considered",
+        "reading": "Indeclinable divine title; stylistic criticism, thematic contextualization; introduction compares epistolary framing and earlier Ephesians",
+        "anchor": "whole phrase as an indeclinable noun",
+        "historicalOpportunity": "n/a: function",
+        "independentLocalSupport": null,
+        "confirmatoryEligible": false
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:20",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/rows/20",
+      "kind": "historical-reception-development",
+      "payload": {
+        "id": "Y01",
+        "source": "H",
+        "witness": "Holtzmann 1863",
+        "locus": "pp. 9, 201–202, 407",
+        "coverage": "bounded",
+        "start": null,
+        "end": null,
+        "candidate": "Not expressed in cited discussion",
+        "reading": "Scope restricts externally proved relations; Matthew section poetic amplification; dating passage cites Hitzig pp. 141f and says concepts touched; no explicit analysis of his directional argument",
+        "anchor": "an deren Vorstellungen es auch ... streift",
+        "historicalOpportunity": "yes: citation, candidate content available; scope/relevance separately",
+        "independentLocalSupport": null,
+        "confirmatoryEligible": false
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:21",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/rows/21",
+      "kind": "historical-reception-development",
+      "payload": {
+        "id": "Y02",
+        "source": "W",
+        "witness": "Wernle 1899",
+        "locus": "pp. 132–133; Mark source question",
+        "coverage": "bounded",
+        "start": 306200,
+        "end": 307100,
+        "candidate": "Not expressed as rival",
+        "reading": "Lost apocalypse used to preserve Mark priority; later discussion adduces structural and historical grounds; explicitly analogizes Rev 11 temple expectation",
+        "anchor": "Vielleicht stammen aus ihr auch gewisse apokalyptische Weiterungen wie 24, 30.",
+        "historicalOpportunity": "unknown",
+        "independentLocalSupport": null,
+        "confirmatoryEligible": false
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:22",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/rows/22",
+      "kind": "historical-reception-development",
+      "payload": {
+        "id": "Y03",
+        "source": "T",
+        "witness": "Streeter 1925",
+        "locus": "pp. 522–525, Matthew's date",
+        "coverage": "partial",
+        "start": 1083300,
+        "end": 1090700,
+        "candidate": "Unknown for exact clause",
+        "reading": "Matthew's enhanced apocalypticism explained by atmosphere; Matthew-to-Revelation claim used in dating; exact Rev 1:7 source comparison not isolated",
+        "anchor": "also known to the author of Revelation",
+        "historicalOpportunity": "unknown",
+        "independentLocalSupport": null,
+        "confirmatoryEligible": false
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:23",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/extras/0",
+      "kind": "historical-reception-development",
+      "payload": {
+        "id": "X01",
+        "source": "C",
+        "locus": "Introduction p. xlviii; Muratorian Fragment",
+        "start": 103000,
+        "end": 104700,
+        "reading": "Accurately states Paul follows John's precedent; explicitly rejects on Pauline dating and Smyrna foundation chronology; recovers early Johannine activity and uses testimony for chronology of Gospel. Candidate admitted and rejected, not absent."
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:24",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/extras/1",
+      "kind": "historical-reception-development",
+      "payload": {
+        "id": "X02",
+        "source": "V1",
+        "locus": "Rev 6:11; 4 Ezra",
+        "start": 825900,
+        "end": 827200,
+        "reading": "Exact parallel requires literary relation; excludes 4 Ezra dependence on Revelation and argues from general-to-special transformation. A same-commentary comparison of directional reasoning, not matched proof of bias."
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:25",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/extras/2",
+      "kind": "historical-reception-development",
+      "payload": {
+        "id": "X03",
+        "source": "H",
+        "locus": "Matthew keys, pp. 427–428",
+        "start": 1454600,
+        "end": 1455500,
+        "reading": "Revelation's differentiated key images adduced for antiquity of communal consciousness, not named as possible source of Matthew; not absence of relation."
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:26",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/extras/3",
+      "kind": "historical-reception-development",
+      "payload": {
+        "id": "X04",
+        "source": "V2",
+        "locus": "Excursus Rev 1–3 pp. 238–241",
+        "start": 790000,
+        "end": 805000,
+        "reading": "Recognizes sovereign recomposition of scriptural images, novel combinations, artistic force; proposes possible intentional tense choices; compares Pauline, Synoptic, James and Petrine texts. Direct counterexample to broad claim that he cannot recognize composition."
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:27",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/extras/4",
+      "kind": "historical-reception-development",
+      "payload": {
+        "id": "X05",
+        "source": "V1",
+        "locus": "Rev 1:4 p. 213",
+        "start": 557400,
+        "end": 558800,
+        "reading": "Explicit appeal to presumed post-Pauline Asian ministry of John to discount Völter's early reading. The actual candidate is early letters, not full RF; its independent chronological grounds not established in this passage."
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:28",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/extras/5",
+      "kind": "historical-reception-development",
+      "payload": {
+        "id": "X06",
+        "source": "C",
+        "locus": "Rev 1:4, pp. 9–12",
+        "start": 527300,
+        "end": 535900,
+        "reading": "Seven spirits bracketed as interpolation; reasons include anti-angel-worship polemic and stanza count. A substantive argument, not mere dismissal; functional treatment of grammar remains a counterexample."
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:29",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/controls/0",
+      "kind": "historical-reception-development",
+      "payload": {
+        "source": "L",
+        "locus": "Gal 3:17 p.143; 4:27 p.182",
+        "result": "Both source forms evaluated: Exodus LXX adds Canaan; Isa LXX quotation with variant.",
+        "provenance": "Previously seated Galatians-commentators-transcription.txt; not independently re-extracted in this increment."
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:30",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/controls/1",
+      "kind": "historical-reception-development",
+      "payload": {
+        "source": "B",
+        "locus": "Gal 3:17 pp.183–184; 4:27 p.264",
+        "result": "Exodus source assigned using LXX/Samaritan variant; Isaiah exact LXX rendering noted.",
+        "provenance": "Previously seated Galatians-commentators-transcription.txt; not independently re-extracted in this increment."
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:31",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/registered36/0",
+      "kind": "historical-candidate-registration",
+      "payload": {
+        "id": "MT01",
+        "witness": "F. Hitzig",
+        "priorAccess": "archive_report_pending_original_recode",
+        "disposition": "historical candidate; no new completed transfer code by registration"
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:32",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/registered36/1",
+      "kind": "historical-candidate-registration",
+      "payload": {
+        "id": "MT02",
+        "witness": "H. J. Holtzmann",
+        "priorAccess": "archive_report_pending_original_recode",
+        "disposition": "historical candidate; no new completed transfer code by registration"
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:33",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/registered36/2",
+      "kind": "historical-candidate-registration",
+      "payload": {
+        "id": "MT03",
+        "witness": "T. Colani",
+        "priorAccess": "archive_report_pending_original_recode",
+        "disposition": "historical candidate; no new completed transfer code by registration"
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:34",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/registered36/3",
+      "kind": "historical-candidate-registration",
+      "payload": {
+        "id": "MT04",
+        "witness": "G. Volkmar",
+        "priorAccess": "reported_by_intermediate_witness",
+        "disposition": "historical candidate; no new completed transfer code by registration"
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:35",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/registered36/4",
+      "kind": "historical-candidate-registration",
+      "payload": {
+        "id": "MT05",
+        "witness": "T. Keim",
+        "priorAccess": "archive_report_pending_original_recode",
+        "disposition": "historical candidate; no new completed transfer code by registration"
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:36",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/registered36/5",
+      "kind": "historical-candidate-registration",
+      "payload": {
+        "id": "MT06",
+        "witness": "T. Keim",
+        "priorAccess": "archive_report_pending_original_recode",
+        "disposition": "historical candidate; no new completed transfer code by registration"
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:37",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/registered36/6",
+      "kind": "historical-candidate-registration",
+      "payload": {
+        "id": "MT07",
+        "witness": "W. Weiffenbach",
+        "priorAccess": "archive_report_pending_original_recode",
+        "disposition": "historical candidate; no new completed transfer code by registration"
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:38",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/registered36/7",
+      "kind": "historical-candidate-registration",
+      "payload": {
+        "id": "MT08",
+        "witness": "B. Weiss",
+        "priorAccess": "archive_report_pending_original_recode",
+        "disposition": "historical candidate; no new completed transfer code by registration"
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:39",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/registered36/8",
+      "kind": "historical-candidate-registration",
+      "payload": {
+        "id": "MT09",
+        "witness": "W. Bousset",
+        "priorAccess": "archive_report_pending_original_recode",
+        "disposition": "historical candidate; no new completed transfer code by registration"
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:40",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/registered36/9",
+      "kind": "historical-candidate-registration",
+      "payload": {
+        "id": "MT10",
+        "witness": "P. Wernle",
+        "priorAccess": "archive_report_pending_original_recode",
+        "disposition": "historical candidate; no new completed transfer code by registration"
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:41",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/registered36/10",
+      "kind": "historical-candidate-registration",
+      "payload": {
+        "id": "MT11",
+        "witness": "A. Merx",
+        "priorAccess": "archive_report_pending_original_recode",
+        "disposition": "historical candidate; no new completed transfer code by registration"
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:42",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/registered36/11",
+      "kind": "historical-candidate-registration",
+      "payload": {
+        "id": "MT12",
+        "witness": "W. C. Allen",
+        "priorAccess": "archive_report_pending_original_recode",
+        "disposition": "historical candidate; no new completed transfer code by registration"
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:43",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/registered36/12",
+      "kind": "historical-candidate-registration",
+      "payload": {
+        "id": "MT13",
+        "witness": "B. H. Streeter",
+        "priorAccess": "archive_report_pending_original_recode",
+        "disposition": "historical candidate; no new completed transfer code by registration"
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:44",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/registered36/13",
+      "kind": "historical-candidate-registration",
+      "payload": {
+        "id": "MT14",
+        "witness": "Archive's frozen census",
+        "priorAccess": "support_seat_not_reception_unit",
+        "disposition": "support only"
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:45",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/registered36/14",
+      "kind": "historical-candidate-registration",
+      "payload": {
+        "id": "MT15",
+        "witness": "AI Overview and ChatGPT captures",
+        "priorAccess": "archive_report_pending_original_recode",
+        "disposition": "group or capture family, not single observation"
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:46",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/registered36/15",
+      "kind": "historical-candidate-registration",
+      "payload": {
+        "id": "A01",
+        "witness": "Justin",
+        "priorAccess": "archive_report_pending_original_recode",
+        "disposition": "primary witness or institutional/positive baseline; separate eligibility"
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:47",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/registered36/16",
+      "kind": "historical-candidate-registration",
+      "payload": {
+        "id": "A02",
+        "witness": "Dionysius, via Eusebius",
+        "priorAccess": "archive_report_pending_original_recode",
+        "disposition": "historical candidate; no new completed transfer code by registration"
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:48",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/registered36/17",
+      "kind": "historical-candidate-registration",
+      "payload": {
+        "id": "A03",
+        "witness": "Irenaeus",
+        "priorAccess": "archive_report_pending_original_recode",
+        "disposition": "primary witness or institutional/positive baseline; separate eligibility"
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:49",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/registered36/18",
+      "kind": "historical-candidate-registration",
+      "payload": {
+        "id": "A04",
+        "witness": "Muratorian Fragment",
+        "priorAccess": "archive_report_pending_original_recode",
+        "disposition": "primary witness or institutional/positive baseline; separate eligibility"
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:50",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/registered36/19",
+      "kind": "historical-candidate-registration",
+      "payload": {
+        "id": "A05",
+        "witness": "R. H. Charles",
+        "priorAccess": "archive_report_pending_original_recode",
+        "disposition": "historical candidate; no new completed transfer code by registration"
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:51",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/registered36/20",
+      "kind": "historical-candidate-registration",
+      "payload": {
+        "id": "A06",
+        "witness": "Irenaeus",
+        "priorAccess": "archive_report_pending_original_recode",
+        "disposition": "primary witness or institutional/positive baseline; separate eligibility"
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:52",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/registered36/21",
+      "kind": "historical-candidate-registration",
+      "payload": {
+        "id": "A07",
+        "witness": "Eusebius",
+        "priorAccess": "archive_report_pending_original_recode",
+        "disposition": "primary witness or institutional/positive baseline; separate eligibility"
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:53",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/registered36/22",
+      "kind": "historical-candidate-registration",
+      "payload": {
+        "id": "A08",
+        "witness": "Cyril of Jerusalem",
+        "priorAccess": "archive_report_pending_original_recode",
+        "disposition": "primary witness or institutional/positive baseline; separate eligibility"
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:54",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/registered36/23",
+      "kind": "historical-candidate-registration",
+      "payload": {
+        "id": "A09",
+        "witness": "Martin Luther",
+        "priorAccess": "archive_report_pending_original_recode",
+        "disposition": "primary witness or institutional/positive baseline; separate eligibility"
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:55",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/registered36/24",
+      "kind": "historical-candidate-registration",
+      "payload": {
+        "id": "A10",
+        "witness": "Isaac Newton",
+        "priorAccess": "archive_report_pending_original_recode",
+        "disposition": "primary witness or institutional/positive baseline; separate eligibility"
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:56",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/registered36/25",
+      "kind": "historical-candidate-registration",
+      "payload": {
+        "id": "A11",
+        "witness": "R. H. Charles",
+        "priorAccess": "archive_report_pending_original_recode",
+        "disposition": "historical candidate; no new completed transfer code by registration"
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:57",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/registered36/26",
+      "kind": "historical-candidate-registration",
+      "payload": {
+        "id": "A12",
+        "witness": "Irenaeus",
+        "priorAccess": "archive_report_pending_original_recode",
+        "disposition": "primary witness or institutional/positive baseline; separate eligibility"
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:58",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/registered36/27",
+      "kind": "historical-candidate-registration",
+      "payload": {
+        "id": "A13",
+        "witness": "Vischer, Spitta, Bousset, Charles",
+        "priorAccess": "archive_report_pending_original_recode",
+        "disposition": "group or capture family, not single observation"
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:59",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/registered36/28",
+      "kind": "historical-candidate-registration",
+      "payload": {
+        "id": "A14",
+        "witness": "R. H. Charles",
+        "priorAccess": "archive_report_pending_original_recode",
+        "disposition": "historical candidate; no new completed transfer code by registration"
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:60",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/registered36/29",
+      "kind": "historical-candidate-registration",
+      "payload": {
+        "id": "A15",
+        "witness": "Bousset and Charles",
+        "priorAccess": "archive_report_pending_original_recode",
+        "disposition": "group or capture family, not single observation"
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:61",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/registered36/30",
+      "kind": "historical-candidate-registration",
+      "payload": {
+        "id": "A16",
+        "witness": "Jerome, Chrysostom, later Galatians commentators",
+        "priorAccess": "archive_report_pending_original_recode",
+        "disposition": "group or capture family, not single observation"
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:62",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/registered36/31",
+      "kind": "historical-candidate-registration",
+      "payload": {
+        "id": "A17",
+        "witness": "Pauline and Revelation commentary corpus",
+        "priorAccess": "archive_report_pending_original_recode",
+        "disposition": "group or capture family, not single observation"
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:63",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/registered36/32",
+      "kind": "historical-candidate-registration",
+      "payload": {
+        "id": "A18",
+        "witness": "1 Thessalonians and Revelation commentary corpus",
+        "priorAccess": "archive_report_pending_original_recode",
+        "disposition": "group or capture family, not single observation"
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:64",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/registered36/33",
+      "kind": "historical-candidate-registration",
+      "payload": {
+        "id": "A19",
+        "witness": "AI Overview, Muratorian named and conceptual addresses",
+        "priorAccess": "archive_report_pending_original_recode",
+        "disposition": "group or capture family, not single observation"
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:65",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/registered36/34",
+      "kind": "historical-candidate-registration",
+      "payload": {
+        "id": "A20",
+        "witness": "AI Overview, Logos addresses",
+        "priorAccess": "archive_report_pending_original_recode",
+        "disposition": "group or capture family, not single observation"
+      }
+    },
+    {
+      "id": "RF-HISTORICAL-EXPANSION:66",
+      "experiment": "RF-HISTORICAL-EXPANSION",
+      "source": "RF-HISTORICAL-EXPANSION",
+      "pointer": "/registered36/35",
+      "kind": "historical-candidate-registration",
+      "payload": {
+        "id": "A21",
+        "witness": "Archive's Gospel distribution study",
+        "priorAccess": "support_seat_not_reception_unit",
+        "disposition": "support only"
+      }
+    }
+  ],
+  "counts": {
+    "experiments": 7,
+    "records": 114
+  }
+}
