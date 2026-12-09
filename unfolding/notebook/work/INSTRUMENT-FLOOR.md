@@ -1,4 +1,4 @@
-# The instrument floor
+# What the instruments can see
 
 Opened 9 December 2026 (custody 5.19bg). Read this before building or running any instrument in the notebook.
 
@@ -6,11 +6,16 @@ Lee, 2026-12-09 17:37: "we keep saying and then developing instruments that go b
 
 ## The rule
 
-**No instrument reads bare lemmas.** A lemma match is blind to change of part of speech and form: δουλεύω and δοῦλος, εὐσχημόνως and ἀσχημοσύνη, ὠδίν and ὠδίνω, φίλημα and φιλέω are each two items to it, and the relations the work turns on are exactly those changes. Lee's ruling, 2026-12 (How to Write Matthew XIII.1d): "we need lemmas that can handle transformations - merciful --> giving mercy, even mercy --> cruelty. its the relations that will hold, not the specific lexical form." And 2026-12-06 00:08 (methods notebook): "our instruments are still checking words rather than transforms and relations."
+Lee, 2026-12-09 17:48: "no on the no bare lemma rule. its not that bade lemmas should be excluded - its that i dont want to think were running a proper mapping and find out we could only see exact matches." And 17:47: "for exploratory mapping, we gather all links, and weight them differently. and the weight depends on the total emergent relations."
 
-**The floor is the relation, held under transform.** Lee, 2026-12-09 17:39: "it must also cover reversals and other transforms. weve already covered this - blessing to cursing, if the relations hold, is way stronger than exact matches withoit the relations." A shared word with no relation counts for nothing; a relation held under a transform counts as fully as one held identically. Every new instrument reads MACULA through `instrument/items.py` (root ids per verse, negators taken out of content and into polarity, `opposed()`) and scores through `instrument/relations.py` (relations held: PAIR and FRAME, with the transforms KIN, OPPOSE, NEGATE/UNDO, EXCHANGE/REVERSE-DOER). Nothing below that is built, sealed or run. An instrument that needs something the module lacks adds it to the module, so the next instrument has it too.
+**Nothing is excluded; every instrument says what it can see.** The exact word is one kind of link among others, and it stays in. What is not allowed is a mapping that can see only exact matches and is taken for a full one. So:
 
-**The floor is not the ceiling.** Above it stand the instruments of relation and transformation. They are the direction of the work, and the floor exists so that nothing falls back below them by default.
+1. Every instrument states at its head which kinds of link it gathers: LEMMA (the same word, names included), ROOT (one root across part of speech and form), OPP (opposed families), FIELD (a shared Louw–Nida subdomain), PAIR (two roots held together), FRAME (a verb with its doer or receiver), and the transforms on them (NEGATE/UNDO, EXCHANGE/REVERSE-DOER, OPPOSE). Every result it reports carries that list.
+2. An exploratory mapping gathers all of them and weights them differently (`instrument/links.py`); it does not fix a unit inside which a link counts.
+3. A sealed test may use fewer kinds, and says so; its result is never reported as a mapping.
+4. `instrument/check_floor.py` lists the scripts that can see exact matches only, so that their results are read as what they are.
+
+Earlier wording of this section (5.19bg–bh: "no instrument reads bare lemmas"; "a word without a relation counts for nothing") is withdrawn by Lee's rulings above. A shared word with no other relation is a link (Ephesus in Ephesus).
 
 ## What is at the floor
 
@@ -36,9 +41,9 @@ Also calibrated: **PHR-ROOT-01** (`custody/root/phr_root01.py`, sealed a2808d3):
 - **Readers:** RECOGNITION-ARROW (`ledger/arrow/`), calibrated in sign on known direction (RA-CAL-01).
 - **Reading itself:** the custody readings (Corinth, Thessalonica) find what the instruments miss and are the calibration for the next instrument.
 
-## Below the floor: superseded, kept as record
+## Exact matches only: kept as record
 
-These read bare lemmas. Their results stand as recorded, with this standing, and nothing new is built on them:
+These see only the same lemma. Their results stand as recorded, read as exact-match results; none is a mapping:
 
 - `custody/explore/`: t1, cal01–cal05, foot01, part01, map01, slot02, sev01, phr01, working_match, corinth_map, recurring, recurring_robust, explore, ordo_explore, sevens_explore.
 - `custody/corinth/candidates.py`, `custody/thessalonica/candidates.py` (the reading tables built beside them stand; they were made by reading).
@@ -47,4 +52,4 @@ These read bare lemmas. Their results stand as recorded, with this standing, and
 
 ## Checking
 
-`instrument/check_floor.py` lists every script under `notebook/work/` written after this file that reads the TSV's `lemma` column directly, without `instrument/items.py`. Run it before a seal.
+`instrument/check_floor.py` lists every script under `notebook/work/` that reads the TSV's `lemma` column and nothing that sees roots, opposites or relations: exact matches only. It does not stop anything; it says what each can see. Run it before reporting a mapping.

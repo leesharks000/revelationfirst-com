@@ -1,7 +1,7 @@
 # Methods notebook: the direction of literary production
 
 
-**Instrument floor (5.19bg).** Before building or running any instrument, read `unfolding/notebook/work/INSTRUMENT-FLOOR.md`. No instrument reads bare lemmas; every new one reads MACULA through `unfolding/notebook/work/instrument/items.py` (root ids with opposition), and `instrument/check_floor.py` is run before a seal.
+**What the instruments can see (5.19bg, revised 5.19bi).** Before building, running or reporting any instrument, read `unfolding/notebook/work/INSTRUMENT-FLOOR.md`. Nothing is excluded, exact words included; every instrument states which kinds of link it gathers, and a mapping gathers all of them (`instrument/links.py`), so that no exact-match result is taken for a mapping.
 Working notebook, opened 5 December 2026, 21:14. Not a deposit. It holds material for the methods paper until it is time to write it. Nothing here is drafted for publication; everything is kept as received or as run, with where it came from.
 
 The author, 21:14 (spelling corrected, wording unchanged): "here's the in process with chatgpt - let's stash all this in a working notebook, we're going to need that methods paper, but lots of threads running at once. need to preserve material until it's time to write"
