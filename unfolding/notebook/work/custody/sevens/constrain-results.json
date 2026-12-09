@@ -1,0 +1,468 @@
+{
+ "version": "links2 v0.3.1 (5.19bl) / CONSTRAIN-01",
+ "units": {
+  "Corinth": {
+   "seven_share_ratio": {
+    "value": 1.044,
+    "ci90": [
+     1.024,
+     1.065
+    ]
+   },
+   "focus_KL": {
+    "value": 0.002,
+    "ci90": [
+     0.002,
+     0.003
+    ]
+   },
+   "book_spread_KL": {
+    "value": 0.001,
+    "ci90": [
+     0.001,
+     0.002
+    ]
+   },
+   "verses": 693
+  },
+  "Ephesus": {
+   "seven_share_ratio": {
+    "value": 0.97,
+    "ci90": [
+     0.931,
+     1.004
+    ]
+   },
+   "focus_KL": {
+    "value": 0.003,
+    "ci90": [
+     0.002,
+     0.005
+    ]
+   },
+   "book_spread_KL": {
+    "value": 0.002,
+    "ci90": [
+     0.002,
+     0.004
+    ]
+   },
+   "verses": 155
+  },
+  "Philippi": {
+   "seven_share_ratio": {
+    "value": 1.03,
+    "ci90": [
+     0.973,
+     1.08
+    ]
+   },
+   "focus_KL": {
+    "value": 0.006,
+    "ci90": [
+     0.004,
+     0.009
+    ]
+   },
+   "book_spread_KL": {
+    "value": 0.004,
+    "ci90": [
+     0.004,
+     0.007
+    ]
+   },
+   "verses": 104
+  },
+  "Colossae": {
+   "seven_share_ratio": {
+    "value": 0.955,
+    "ci90": [
+     0.889,
+     1.01
+    ]
+   },
+   "focus_KL": {
+    "value": 0.003,
+    "ci90": [
+     0.002,
+     0.005
+    ]
+   },
+   "book_spread_KL": {
+    "value": 0.002,
+    "ci90": [
+     0.002,
+     0.004
+    ]
+   },
+   "verses": 95
+  },
+  "Galatia": {
+   "seven_share_ratio": {
+    "value": 1.062,
+    "ci90": [
+     1.018,
+     1.105
+    ]
+   },
+   "focus_KL": {
+    "value": 0.004,
+    "ci90": [
+     0.003,
+     0.005
+    ]
+   },
+   "book_spread_KL": {
+    "value": 0.003,
+    "ci90": [
+     0.003,
+     0.005
+    ]
+   },
+   "verses": 149
+  },
+  "Thessalonica": {
+   "seven_share_ratio": {
+    "value": 1.065,
+    "ci90": [
+     1.018,
+     1.122
+    ]
+   },
+   "focus_KL": {
+    "value": 0.003,
+    "ci90": [
+     0.002,
+     0.006
+    ]
+   },
+   "book_spread_KL": {
+    "value": 0.007,
+    "ci90": [
+     0.006,
+     0.01
+    ]
+   },
+   "verses": 136
+  },
+  "Rome": {
+   "seven_share_ratio": {
+    "value": 1.022,
+    "ci90": [
+     0.999,
+     1.055
+    ]
+   },
+   "focus_KL": {
+    "value": 0.003,
+    "ci90": [
+     0.002,
+     0.004
+    ]
+   },
+   "book_spread_KL": {
+    "value": 0.003,
+    "ci90": [
+     0.003,
+     0.004
+    ]
+   },
+   "verses": 432
+  },
+  "James": {
+   "seven_share_ratio": {
+    "value": 1.057,
+    "ci90": [
+     0.992,
+     1.121
+    ]
+   },
+   "focus_KL": {
+    "value": 0.001,
+    "ci90": [
+     0.001,
+     0.004
+    ]
+   },
+   "book_spread_KL": {
+    "value": 0.002,
+    "ci90": [
+     0.001,
+     0.004
+    ]
+   },
+   "verses": 108
+  },
+  "1 Peter": {
+   "seven_share_ratio": {
+    "value": 0.886,
+    "ci90": [
+     0.841,
+     0.93
+    ]
+   },
+   "focus_KL": {
+    "value": 0.002,
+    "ci90": [
+     0.001,
+     0.005
+    ]
+   },
+   "book_spread_KL": {
+    "value": 0.007,
+    "ci90": [
+     0.006,
+     0.009
+    ]
+   },
+   "verses": 105
+  },
+  "2 Peter": {
+   "seven_share_ratio": {
+    "value": 0.9,
+    "ci90": [
+     0.824,
+     0.968
+    ]
+   },
+   "focus_KL": {
+    "value": 0.0,
+    "ci90": [
+     0.0,
+     0.003
+    ]
+   },
+   "book_spread_KL": {
+    "value": 0.004,
+    "ci90": [
+     0.002,
+     0.008
+    ]
+   },
+   "verses": 61
+  },
+  "1 John": {
+   "seven_share_ratio": {
+    "value": 1.255,
+    "ci90": [
+     1.21,
+     1.309
+    ]
+   },
+   "focus_KL": {
+    "value": 0.004,
+    "ci90": [
+     0.002,
+     0.006
+    ]
+   },
+   "book_spread_KL": {
+    "value": 0.012,
+    "ci90": [
+     0.01,
+     0.015
+    ]
+   },
+   "verses": 105
+  },
+  "2 John": {
+   "seven_share_ratio": {
+    "value": 1.288,
+    "ci90": [
+     1.109,
+     1.434
+    ]
+   },
+   "focus_KL": {
+    "value": 0.013,
+    "ci90": [
+     0.01,
+     0.03
+    ]
+   },
+   "book_spread_KL": {
+    "value": 0.011,
+    "ci90": [
+     0.008,
+     0.021
+    ]
+   },
+   "verses": 13
+  },
+  "3 John": {
+   "seven_share_ratio": {
+    "value": 1.32,
+    "ci90": [
+     1.171,
+     1.507
+    ]
+   },
+   "focus_KL": {
+    "value": 0.01,
+    "ci90": [
+     0.007,
+     0.023
+    ]
+   },
+   "book_spread_KL": {
+    "value": 0.021,
+    "ci90": [
+     0.014,
+     0.039
+    ]
+   },
+   "verses": 15
+  },
+  "Jude": {
+   "seven_share_ratio": {
+    "value": 0.932,
+    "ci90": [
+     0.816,
+     1.029
+    ]
+   },
+   "focus_KL": {
+    "value": 0.002,
+    "ci90": [
+     0.001,
+     0.009
+    ]
+   },
+   "book_spread_KL": {
+    "value": 0.005,
+    "ci90": [
+     0.004,
+     0.011
+    ]
+   },
+   "verses": 25
+  },
+  "Hebrews": {
+   "seven_share_ratio": {
+    "value": 0.965,
+    "ci90": [
+     0.939,
+     0.994
+    ]
+   },
+   "focus_KL": {
+    "value": 0.001,
+    "ci90": [
+     0.001,
+     0.003
+    ]
+   },
+   "book_spread_KL": {
+    "value": 0.002,
+    "ci90": [
+     0.001,
+     0.002
+    ]
+   },
+   "verses": 303
+  }
+ },
+ "comparison": {
+  "catholic seven|seven_share_ratio": {
+   "east_minus_paul": 0.07,
+   "p_one_sided": 0.1688
+  },
+  "catholic seven|focus_KL": {
+   "east_minus_paul": 0.001,
+   "p_one_sided": 0.2606
+  },
+  "catholic seven|book_spread_KL": {
+   "east_minus_paul": 0.006,
+   "p_one_sided": 0.0134
+  },
+  "catholic seven + Hebrews|seven_share_ratio": {
+   "east_minus_paul": 0.054,
+   "p_one_sided": 0.2164
+  },
+  "catholic seven + Hebrews|focus_KL": {
+   "east_minus_paul": 0.001,
+   "p_one_sided": 0.3268
+  },
+  "catholic seven + Hebrews|book_spread_KL": {
+   "east_minus_paul": 0.005,
+   "p_one_sided": 0.0288
+  }
+ },
+ "size_control": {
+  "Corinth": {
+   "seven_share_pct_vs_paul_samples": 0.93,
+   "focus_pct_vs_paul_samples": 0.18,
+   "spread_pct_vs_paul_samples": 0.0
+  },
+  "Ephesus": {
+   "seven_share_pct_vs_paul_samples": 0.02,
+   "focus_pct_vs_paul_samples": 0.82,
+   "spread_pct_vs_paul_samples": 0.71
+  },
+  "Philippi": {
+   "seven_share_pct_vs_paul_samples": 0.47,
+   "focus_pct_vs_paul_samples": 1.0,
+   "spread_pct_vs_paul_samples": 1.0
+  },
+  "Colossae": {
+   "seven_share_pct_vs_paul_samples": 0.01,
+   "focus_pct_vs_paul_samples": 0.52,
+   "spread_pct_vs_paul_samples": 0.35
+  },
+  "Galatia": {
+   "seven_share_pct_vs_paul_samples": 0.91,
+   "focus_pct_vs_paul_samples": 0.9,
+   "spread_pct_vs_paul_samples": 0.99
+  },
+  "Thessalonica": {
+   "seven_share_pct_vs_paul_samples": 0.94,
+   "focus_pct_vs_paul_samples": 0.5,
+   "spread_pct_vs_paul_samples": 1.0
+  },
+  "Rome": {
+   "seven_share_pct_vs_paul_samples": 0.33,
+   "focus_pct_vs_paul_samples": 0.96,
+   "spread_pct_vs_paul_samples": 1.0
+  },
+  "James": {
+   "seven_share_pct_vs_paul_samples": 0.84,
+   "focus_pct_vs_paul_samples": 0.02,
+   "spread_pct_vs_paul_samples": 0.29
+  },
+  "1 Peter": {
+   "seven_share_pct_vs_paul_samples": 0.0,
+   "focus_pct_vs_paul_samples": 0.3,
+   "spread_pct_vs_paul_samples": 1.0
+  },
+  "2 Peter": {
+   "seven_share_pct_vs_paul_samples": 0.0,
+   "focus_pct_vs_paul_samples": 0.0,
+   "spread_pct_vs_paul_samples": 0.88
+  },
+  "1 John": {
+   "seven_share_pct_vs_paul_samples": 1.0,
+   "focus_pct_vs_paul_samples": 0.8,
+   "spread_pct_vs_paul_samples": 1.0
+  },
+  "2 John": {
+   "seven_share_pct_vs_paul_samples": 0.99,
+   "focus_pct_vs_paul_samples": 0.94,
+   "spread_pct_vs_paul_samples": 0.9
+  },
+  "3 John": {
+   "seven_share_pct_vs_paul_samples": 1.0,
+   "focus_pct_vs_paul_samples": 0.83,
+   "spread_pct_vs_paul_samples": 1.0
+  },
+  "Jude": {
+   "seven_share_pct_vs_paul_samples": 0.07,
+   "focus_pct_vs_paul_samples": 0.07,
+   "spread_pct_vs_paul_samples": 0.71
+  },
+  "Hebrews": {
+   "seven_share_pct_vs_paul_samples": 0.0,
+   "focus_pct_vs_paul_samples": 0.01,
+   "spread_pct_vs_paul_samples": 0.17
+  }
+ }
+}
