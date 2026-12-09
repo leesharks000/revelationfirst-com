@@ -1,4 +1,4 @@
-# Thomas and Revelation as bodies — body map v0.2 (by reading)
+# Thomas and Revelation as bodies — body map v0.3 (by reading)
 
 *Working file, revelationfirst unfolding notebook. Opened 2026-12-08; v0.2 the same day. Status keys: V = checked against a seated text; M = to verify; count = a count, not a claim.*
 
@@ -123,7 +123,76 @@ The v0.1 locks (4.2.1–4.2.7 there) were each read in context and stand; they a
 
 ---
 
-## 5. Open
+## 5. The second pass: does the generation build a body? (v0.3)
+
+**Lee, 2026-12-09 00:23:** "now that we have it, id like to do another pass seeing if it builds a body - by reading, not instrument". The pass reads the completed generation (work/thomas/GENERATION.md, all 115 units) for the body. The question is whether the members Thomas names assemble into a figure, and which of Revelation's figures that is. The seat was opened only to check words.
+
+**5.1 The innocent reading.** Thomas is a sayings collection. Body words fall where the sayings need them (an eye for the beam, a mouth for defilement, a hand for the plough). No figure is assembled, and v0.1's count found no head-to-foot order (4.18). On this reading there is no body to find.
+
+**5.2 What the generation shows instead.** Revelation's figures are shown member by member and clothed. Each is listed below with its members, and with what Thomas does to each member at the sayings the generation places there.
+
+*The one like a son of man, 1:13–16 (with 19:11–16).*
+
+| member in Revelation | body or vesture | Thomas |
+|---|---|---|
+| ὅμοιον υἱὸν ἀνθρώπου (1:13) | — | 86 (the son of man with no place for his head); 106 (the two made one become sons of man) |
+| ἐνδεδυμένον ποδήρη, robe to the feet (1:13) | vesture | 37: the garments taken off and put under the feet |
+| ζώνην χρυσᾶν at the breasts (1:13) | vesture | none. The breasts are there without the sash: 22 (infants nursing), 79 (the breasts that fed you) |
+| head, hair white as wool (1:14) | body, colour of age | 86: no place to lay the head. Hair: none in Thomas (**V**, seat) |
+| eyes as flame of fire (1:14; 19:12) | body | the eyes are the hearer's (17, 22, 26). The fire stands next to the speaker: 82, "whoever is near me is near the fire" |
+| feet like burnished bronze (1:15) | body | 22, a foot for a foot; 37, under your feet |
+| voice as of many waters (1:15) | body | the hearer's ear instead (the refrain ×6; 33), and the spring drunk (13) |
+| seven stars in the right hand (1:16, 20) | insignia | 62: the mystery, and the right hand's act kept from the left. Stars: none in Thomas (**V**) |
+| the sword out of the mouth (1:16; 19:15) | insignia | the mouth without the sword. What comes out of the mouth (14), the mouth that cannot say (13), the mouth drunk from (108). The sword in Thomas is never in a mouth (16, 98) |
+| the face as the sun (1:16) | body, as light | 24: light within a person of light that lights the whole world; 83: the Father's image hidden by its light |
+| diadems on the head (19:12) | insignia | none. No crown in Thomas (**V**) |
+| the name no one knows (19:12) | — | 0 (hidden words); 13 (three words not said); 92 (not told then, told now) |
+| the robe dipped in blood (19:13) | vesture | stripped (21, 37) |
+| the name on the robe and the thigh (19:16) | inscription | none. Thomas writes on no one (§3.6) |
+| ὁ Λόγος τοῦ Θεοῦ (19:13) | — | 79: hearing the word of the Father and keeping it |
+
+*The woman, 12:1–6.*
+
+| member | body or vesture | Thomas |
+|---|---|---|
+| περιβεβλημένη τὸν ἥλιον, clothed with the sun (12:1) | vesture | 24: the light is within, not worn |
+| the moon under her feet (12:1) | ornament | 37: garments under the feet |
+| crown of twelve stars (12:1) | insignia | none (no crown, no stars) |
+| ἐν γαστρὶ ἔχουσα, crying out to give birth (12:2) | body | 70: bring forth what is in you, and it will save you; 79: the womb |
+| ἔτεκεν υἱόν, ἄρσεν (12:5) | body | 114: the woman made male herself |
+| the child caught up to God (12:5) | — | 70: what is brought forth saves |
+| τόπον ἡτοιμασμένον, her place in the desert (12:6, 14) | — | 68: the persecutors find no place; 4, 24, 60: "the place of life", "the place where you are", "a place of rest" |
+
+*The city, the bride, 21:2, 9–21.*
+- 21:2, the city ἡτοιμασμένην ὡς νύμφην κεκοσμημένην τῷ ἀνδρὶ αὐτῆς. 21:16–17, measured: τετράγωνος, and the wall μέτρον ἀνθρώπου, ὅ ἐστιν ἀγγέλου.
+- The city is measured by the measure of a human body. **V**
+- Thomas 3: the kingdom is inside you and outside you. 22: inside as outside. 113: the kingdom spread over the earth, unseen. 77: split wood, lift the stone, I am there.
+- The measured city, the size of a human, becomes the human.
+
+**5.3 The finding.** The generation builds a body, and it is Revelation's body without its vesture.
+- **Every bodily member of the son of man and of the woman has its place in Thomas**, and Thomas sets it on the hearer: face, eyes, mouth, hands, feet, breasts, womb, the head (homeless).
+- **None of the vesture or insignia comes across.** Robe, sash, crown, diadems, stars, the sword from the mouth, the sun worn as a garment, the name written on the thigh: Thomas has none of them.
+  - Each absence is checked against the seat, not inferred: no crown, no star, no throne, no rod, no girdle, no robe-word, no hair; gold only as a coin (100); the sword only in war and murder (16, 98). **V**
+  - The garments Thomas does name are taken off (37), patched (47), or worn by kings who cannot know the truth (78).
+- **This is the author's line of 21:51 found in the texts:** "revelation is the garment. thomas is the son." Revelation's figure is the son clothed and crowned. Thomas's is the son unclothed. The garment axis (§3) is the hinge: in Revelation the robe goes on, in Thomas it comes off.
+- **The body is not laid out head to foot (4.18). It is built by three acts across the book.**
+  - 22, **made**: eyes for an eye, a hand for a hand, a foot for a foot, an image for an image.
+  - 37, **stripped**: the garments under the feet, and the son of the living one seen.
+  - 114, **transformed**: made male, a living spirit.
+  - Between them the body is weighed as flesh, corpse and soul (28, 29, 56, 60, 80, 87, 112). Revelation's judgment words, ταλαίπωρος and οὐαί, fall on it (87, 112).
+- **The three acts follow the order of Revelation's figures.**
+  - The son of man is shown at chapter 1. Thomas's body is made at 22, against the figure of 1:13–16 (4.17).
+  - The garments are given and judged in the letters, chapter 3 (Sardis, Laodicea). Thomas's are taken off at 37, against 3:17–18.
+  - The woman bears the male child at chapter 12. Thomas's woman is made male at 114.
+  - Read in order, Thomas meets Revelation's three figures in Revelation's order: the son (1), the garments (3), the woman and the male (12). **reading**; the order test of the generation (owed) is where this is registered and sealed.
+
+**5.4 What it is and is not.**
+- It is one reader's pass over one reader's generation. The membership tables are checked against both seats. The division into body and vesture is the reader's, made from Revelation's own grammar: the members the figures *are* (eyes, feet, face), against what they *wear* or *hold* (ἐνδεδυμένον, περιεζωσμένον, περιβεβλημένη, ἔχων).
+- It is not a direction test. A text could add vesture to a bare body as easily as strip it. What bears on direction is the generation's whole shape (GENERATION, "The whole") together with this: the vesture Thomas lacks is exactly the vesture Revelation's figures wear, and the garments Thomas names are the ones it removes.
+
+---
+
+## 6. Open
 
 1. **Position.** Do the locks fall in an order? Revelation gives its body to the seven letters (right hand 2:1, sword-mouth 2:12, 16, eyes and feet 2:18, kidneys and hearts 2:23, feet 3:9, eye-salve and garments 3:18, ear ×7). Thomas's garment locks fall at 21, 37, 64, 78, 105; Revelation's at 3:3–5, 3:17–18, 16:15, 17–19. Read whether the order holds across the 114.
 2. **The Greek.** Check 4.1 and 26–33 against P.Oxy. 1 (Grenfell–Hunt 1897), and 36–37 against P.Oxy. 655, for the shame verb and the garment of 36.
