@@ -1,5 +1,5 @@
 {
-  "version": "0.12.6",
+  "version": "0.12.7",
   "schema": "RF-RELATIONS-STATIC/1",
   "title": "The New Testament and Its Extended Literature — Total Relations Inventory",
   "status": "Native corpus audits, Scrolls document registry expansion, body/custody notebook projections and versioned architecture forecast; incomplete semantic census.",
@@ -69,6 +69,7 @@
     "augustMethodsAntecedents": "/relations/api/v1/august-methods-antecedents.json",
     "augustOrderedStations": "/relations/api/v1/august-ordered-stations.json",
     "augustControlHistory": "/relations/api/v1/august-control-history.json",
+    "augustResearchHistory": "/relations/api/v1/august-research-history.json",
     "architectureReading": "/relations/api/v1/architecture-reading-v03.json"
   },
   "sources": [
@@ -397,7 +398,10 @@
     "augustOrderedStationSequences": 5,
     "augustStationAuditAlignments": 8,
     "augustControlHistorySections": 20,
-    "augustControlTranscriptPointers": 7
+    "augustControlTranscriptPointers": 7,
+    "augustResearchHistoryNodes": 57,
+    "augustResearchHistoryEdges": 72,
+    "augustResearchBodyProjections": 6
   },
   "semantics": {
     "missing": "Unseen, unindexed, not tested and zero are distinct. No edge is not a negative verdict.",
