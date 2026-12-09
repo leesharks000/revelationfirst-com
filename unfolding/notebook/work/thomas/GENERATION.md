@@ -40,7 +40,7 @@
 - *The first line answers the first line.* Revelation's incipit is its title (#1837). Thomas's incipit is the inverted title.
 - *Left over:* the name Didymus Judas Thomas.
 
-**1.** Whoever finds the interpretation (ⲉⲣⲙⲏⲛⲉⲓⲁ) of these words will not taste death. **[R]**
+**1.** Whoever finds the interpretation (ⲉⲣⲙⲏⲛⲉⲓⲁ) of these words will not taste death. **[new]** (labelled [R] in the first pass; #1821's Revelation class does not hold 1)
 - *Innocent:* "will not taste death" (Mark 9:1).
 - *Revelation:* 1:3, Μακάριος ὁ ἀναγινώσκων καὶ οἱ ἀκούοντες τοὺς λόγους … καὶ τηροῦντες; 2:11, the conqueror οὐ μὴ ἀδικηθῇ ἐκ τοῦ θανάτου τοῦ δευτέρου; 20:6. **V**
 - *Operation:* KEEP, with a shift. Revelation's blessing on the one who reads, hears and keeps the words of the book becomes a promise to the one who interprets them. The book's opening makarism and the letters' promise against the second death are joined in one sentence.
@@ -650,7 +650,7 @@ Revelation 3:14–22 is nine verses. Each verse stands under one or more sayings
 
 ## 81–100
 
-**81.** Whoever has become rich (ⲣ̄ⲣⲙ̄ⲙⲁⲟ), let them reign (ⲣ̄ⲣ̄ⲣⲟ); whoever has power (ⲇⲩⲛⲁⲙⲓⲥ), let them renounce. **[R]**
+**81.** Whoever has become rich (ⲣ̄ⲣⲙ̄ⲙⲁⲟ), let them reign (ⲣ̄ⲣ̄ⲣⲟ); whoever has power (ⲇⲩⲛⲁⲙⲓⲥ), let them renounce. **[new]** (T3.5 b pairs it with 3:17; #1821's Revelation class does not hold 81)
 - *Innocent:* 1 Cor 4:8 (#1821, T7.6).
 - *Revelation:* 3:17, Πλούσιός εἰμι; 3:21, καθίσαι μετ’ ἐμοῦ ἐν τῷ θρόνῳ μου; 5:12, λαβεῖν τὴν δύναμιν καὶ πλοῦτον. **V**
 - *Operation:* INVERT (the reverse horn, T3.5). Revelation gives the throne to the conqueror and calls the rich poor. Thomas gives rule to the rich, then has power renounced.
@@ -771,6 +771,139 @@ Revelation 3:14–22 is nine verses. Each verse stands under one or more sayings
 - **The residue.** 97 stays. 70 now reads from Revelation 12. 74 and 102 remain open.
 - **The openings test.** 92 is the clearest case of Thomas filling a marked opening: the withheld words of 10:4, told now.
 
+---
+
+## 101–114
+
+**101.** Whoever does not hate father and mother as I do cannot be my disciple, and whoever does [not] love father and mother as I do cannot be my disciple. For my mother […], but my true mother gave me life (ⲡⲱⲛϩ). **[new]**
+- *Innocent:* Luke 14:26 (with 55).
+- *Revelation:* two women. The woman of 12:1–5 bears the male child, who is caught up to God and lives. The woman of 17:5 is Η ΜΗΤΗΡ ΤΩΝ ΠΟΡΝΩΝ. **V**
+- *Operation:* INWARD, as reading. Thomas has two mothers, one hated and one true, who gives life. Revelation has two women, the mother of the child who is saved and the mother of harlots. 105 (the son of a harlot) stands four sayings on.
+
+**102.** Woe to the Pharisees: they are like a dog sleeping in the cattle's manger, which neither eats nor lets the cattle eat. (#1821's residue)
+- *Innocent:* Aesop (not seated).
+- *Revelation:* 22:15, ἔξω οἱ κύνες; οὐαί (8:13). **V**
+- *Operation:* none beyond the dog and the woe.
+- *Left over:* the fable. It stays residue.
+
+**103.** Blessed the one who knows where the robbers will come in, so as to rise, gather their kingdom, and gird their loins before they come. **[new]**
+- *Innocent:* Luke 12:39; Matt 24:43.
+- *Revelation:* 3:3 and 16:15, ὡς κλέπτης; 1:13, περιεζωσμένον. **V** (BODY-MAP 3.7)
+- *Operation:* KEEP, with 21. Thomas's second thief saying keeps the watch and the girding. Revelation girds at the breasts, Thomas at the loins.
+
+**104.** Come, let us pray and fast today. What sin have I done, or in what have I been overcome? When the bridegroom (ⲛⲩⲙⲫⲓⲟⲥ) leaves the bridal chamber (ⲛⲩⲙⲫⲱⲛ), then let them fast and pray. **[R]**
+- *Revelation:* 18:23, φωνὴ νυμφίου καὶ νύμφης οὐ μὴ ἀκουσθῇ ἐν σοὶ ἔτι; 19:7. **V** (BODY-MAP §3.5)
+- *Operation:* KEEP. The bridegroom's absence, in Babylon's ending and in Thomas's fasting.
+
+**105.** Whoever knows father and mother will be called the son of a harlot (ⲡⲟⲣⲛⲏ). **[new]**
+- *Revelation:* 17:5, Η ΜΗΤΗΡ ΤΩΝ ΠΟΡΝΩΝ. **V** (BODY-MAP §3.4)
+- *Operation:* INVERT. Thomas's only πόρνη, beside 101's two mothers.
+
+**106.** When you make the two one, you will become sons of man (ϣⲏⲣⲉ ⲙ̄ⲡⲣⲱⲙⲉ), and when you say "mountain, move", it will move. **[new]**
+- *Innocent:* Matt 17:20; Eph 2:14–15.
+- *Revelation:* 1:13 and 14:14, ὅμοιον υἱὸν ἀνθρώπου; 6:14, πᾶν ὄρος … ἐκ τῶν τόπων αὐτῶν ἐκινήθησαν. **V**
+- *Operation:* INWARD. The one like a son of man becomes what the unified become. The mountain moved under the sixth seal moves at their word. 106 repeats 48 and 22: the two made one, the mountain moved.
+
+**107.** The kingdom is like a shepherd with a hundred sheep. One of them, the largest, went astray. He left the ninety-nine and sought the one until he found it. Having laboured, he said to the sheep: I love you more than the ninety-nine. **[new]**
+- *Innocent:* Luke 15:3–7; Matt 18:12–14.
+- *Revelation:* 7:17, τὸ Ἀρνίον … ποιμανεῖ αὐτούς; 3:9, Philadelphia, καὶ γνῶσιν ὅτι ἐγὼ ἠγάπησά σε; 2:3–4, Ephesus, κεκοπίακες … τὴν ἀγάπην σου τὴν πρώτην ἀφῆκες. **V**
+- *Operation:* KEEP, as reading. The Synoptic parable has no declaration of love and no "largest". Thomas adds the love said aloud to the one (Revelation's "they will know that I have loved you") and the labour (κοπιᾶν, Ephesus's word).
+- *Status:* moderate.
+
+**108.** Whoever drinks from my mouth will become as I am, and I will become that person, and the hidden things will be revealed to them. **[R]**
+- *Revelation:* 10:9–10, the little scroll eaten, sweet in the mouth; 22:17, λαβέτω ὕδωρ ζωῆς; 1:16, the mouth. **V** (BODY-MAP 4.19)
+- *Operation:* INWARD. Revelation's seer eats the scroll from the angel's hand. Thomas's reader drinks from the speaker's mouth, and the two become each other. The hidden things revealed is 0's hidden words and 5's unveiling.
+
+**109.** The kingdom is like someone with a hidden treasure in their field, not knowing it. At death it went to the son, who did not know either and sold the field. The buyer, ploughing, found the treasure and began to lend money at interest to whomever he wished.
+- *Innocent:* Matt 13:44.
+- *Revelation:* 3:17, οὐκ οἶδας; 13:17 and 18:11, buying and selling. **V**
+- *Operation:* reading, weak. Not knowing what one holds (Laodicea) runs through it. The lending at interest turns against 95.
+
+**110.** Whoever has found the world and become rich, let them renounce the world. **[new]**
+- *Revelation:* 3:17; 18:3, 15, 19, οἱ ἔμποροι … ἐπλούτησαν. **V**
+- *Operation:* INVERT. The second half of 81. The merchants grew rich from Babylon and weep. The rich of Thomas renounce the world.
+
+**111.** The heavens and the earth will be rolled up (ϭⲱⲗ) in your presence, and the living one from the living one will not see death. Does not Jesus say: whoever finds themselves, the world is not worthy of them? **[R]**
+- *Revelation:* 6:14, ὁ οὐρανὸς ἀπεχωρίσθη ὡς βιβλίον ἑλισσόμενον; 20:11, ἀπὸ τοῦ προσώπου ἔφυγεν ἡ γῆ καὶ ὁ οὐρανός; 2:11 and 20:6, the second death. **V** (BODY-MAP §3.6)
+- *Operation:* MODE. Revelation's end of heaven and earth, before the face on the throne, becomes an end "in your presence".
+
+**112.** Woe (ⲟⲩⲟⲉⲓ) to the flesh that depends on the soul; woe to the soul that depends on the flesh. **[new]**
+- *Innocent:* Philo (#1821).
+- *Revelation:* 8:13, Οὐαὶ οὐαὶ οὐαί; 12:12, οὐαὶ τὴν γῆν καὶ τὴν θάλασσαν; 18:10, 16, 19, Οὐαὶ οὐαί. **V**
+- *Operation:* INWARD. Revelation's double woes over the earth and over the city become a double woe over flesh and soul. With 87 (ταλαίπωρος), Thomas sets Revelation's two judgment words, the wretched and the woe, on the body.
+
+**113.** When will the kingdom come? It will not come by watching for it. No one will say "here it is" or "there it is". The kingdom of the Father is spread out over the earth, and people do not see it. **[new]**
+- *Innocent:* Luke 17:20–21.
+- *Revelation:* 11:15, Ἐγένετο ἡ βασιλεία τοῦ κόσμου τοῦ Κυρίου ἡμῶν; 1:7, ὄψεται αὐτὸν πᾶς ὀφθαλμός; 21:1, γῆν καινήν. **V**
+- *Operation:* MODE and INVERT. Revelation's kingdom of the world comes at the seventh trumpet, and every eye will see. Thomas's kingdom is already spread over the earth, and no one sees it.
+
+**114.** Simon Peter: let Mary leave us, for women are not worthy of life. Jesus: I myself will lead her to make her male (ϩⲟⲟⲩⲧ), so that she too may become a living spirit like you males. Every woman who makes herself male will enter the kingdom of heaven. **[R]**
+- *Revelation:* 12:5, ἔτεκεν υἱόν, ἄρσεν; 12:13, τὸν ἄρσενα (ἄρσεν only here in Revelation); 14:4, οἳ μετὰ γυναικῶν οὐκ ἐμολύνθησαν; 21:27, entry. **V**
+- *Operation:* INVERT (T3). Revelation's woman bears the male child, and its redeemed are those not defiled with women. Thomas's woman is made male herself, and enters. The book ends where Revelation's chapter 12 began: a woman, and a male.
+
+---
+
+## The whole
+
+**The count.** Every unit was read and placed in one of three classes. This count supersedes the running tallies above, which were kept by hand and drifted by one or two at each step.
+
+| class | units | n |
+|---|---|---|
+| A Revelation operation, read and checked | 0, 1, 2, 3, 4, 5, 6, 8, 10, 11, 13, 14, 15, 16, 18, 19, 21, 22, 23, 24, 26, 28, 29, 32, 33, 35, 37, 38, 39, 40, 41, 43, 47, 48, 50, 51, 52, 54, 56, 58, 59, 60, 61, 62, 63, 64, 65, 67, 68, 69, 70, 71, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 91, 92, 93, 94, 96, 98, 100, 101, 103, 104, 105, 106, 107, 108, 110, 111, 112, 113, 114 | **86** |
+| A weak reading or a candidate | 7, 12, 17, 20, 25, 27, 30, 31, 42, 44, 46, 49, 90, 95, 97, 99, 109 | **17** |
+| None located | 9, 34, 36, 45, 53, 55, 57, 66, 72, 73, 74, 102 | **12** |
+
+- **Total:** 115 (the incipit and 114 sayings).
+- **The forty already in #1821's Revelation class all hold on reading.** The other 46 of the 86 are new.
+- **36:** placed with "none" because it carries no lock of its own. It sits on the garment axis, with 37.
+
+**What the generation does.**
+1. **Thomas opens on Revelation's opening and ends on Revelation's end.**
+   - 0, 1 and 5 take Revelation 1:1–3: the title inverted, the blessing on the words, the unveiling now.
+   - 111, 113 and 114 take the end: the heavens rolled up before the face, the kingdom over the earth, entry. 114 adds the woman and the male of chapter 12.
+   - Between them the sayings do not run in Revelation's order (T3.6 found a weak rho of 0.31). They move among the letters, the throne, the seals, Babylon, the woman and the city.
+2. **Whole units of Revelation are generated inside Thomas.**
+   - The Laodicea letter is set out across the book, all nine verses, with no saying holding it whole.
+   - The Thyatira letter is held whole, in its own order, inside one saying (61).
+   - The garment axis runs 21, 36, 37, 78, 103.
+   - The seals are at 47 and 48, the rider's bow, the taken peace and the moved mountain.
+   - The throne is at 50 and 52, the ceaseless creatures and the twenty-four.
+   - Babylon is in the parables: 63, 64, 76, 78, 80, 98, 104, 110.
+   - The woman of chapter 12 is at 68–70, 101 and 114.
+3. **Every operation runs one way.** KEEP, DENARRATE, INVERT, MODE, INWARD: in each, a scene becomes a saying, a future becomes now, a claim is turned, or what is above moves within. No saying adds a scene, a time to come or a place above that Revelation lacks. This is the openings test of 23:21, passed at every unit read.
+4. **Where a Synoptic parallel exists, Thomas's surplus over it is Revelation's.**
+   - 16: war.
+   - 21: the garment and nakedness, set with the thief.
+   - 32: fortified, cannot fall.
+   - 40: the vine.
+   - 41: the hand that holds.
+   - 47: horse and bow (τόξον, once in the New Testament, at Rev 6:2).
+   - 48: peace, beside the moved mountain.
+   - 61: the woman, her table, "as I received from my Father", the light (Luke 17:34 has only the two on one bed).
+   - 63: "lack nothing", and death on the day of the boast.
+   - 68: no place found.
+   - 71: not rebuilt.
+   - 78: kings and μεγιστᾶνες.
+   - 86: rest.
+   - 107: the love declared.
+   
+   This is the composite pattern of T3.7, now at fourteen units. The order of Thomas and the Synoptics stays unassigned (T11, the author's ruling of 2026-12-01).
+5. **The book announces itself as the inversion of the one it answers.** Revelation is the unveiling of Jesus Christ, seen and written down. Thomas is the hidden words of the living Jesus, spoken and written down. Revelation clothes and Thomas strips (BODY-MAP §3). Revelation's figure is the garment and Thomas's is the son (21:51).
+
+**The residue.** Of #1821's four unsourced sayings:
+- 70 now reads from Revelation 12: the birth that saves.
+- 97 has only Laodicea's "you do not know".
+- 74 and 102 have nothing. 102 is Aesop's.
+
+**What this is and is not.**
+- **It is** one reader's generation, by reading, checked word by word against the seated Greek and the seated Coptic.
+- **It is not** a test of direction. Each operation could be read backwards, as a saying dramatized into a vision. The direction argument is in the shape of the whole: points 1 to 5, the five-to-two of T3.5, and the openings.
+- **Owed before it bears weight:**
+  - a second reader, blind, over the 86 and the 17;
+  - a sealed order test, in which Thomas's opening and close against Revelation's are registered in advance;
+  - the Synoptic surplus (point 4) run as a sealed rule over every Synoptic-shared saying;
+  - the Greek of P.Oxy. 1, 654 and 655 at the sayings they preserve.
+
 ## Next
 
-101–114, and then the whole: the operators over all 114, the order across the book, the residue, and what the generation says about the book.
+The generation becomes the body of the Thomas sayings-source paper (the author's object of 2026-12-05 13:51), or a v1.2 of #1821, at the author's ruling.
