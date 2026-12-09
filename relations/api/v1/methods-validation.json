@@ -5,8 +5,8 @@
     "inventoryFiles": 292,
     "instrumentRegisterRows": 52,
     "distinctInstrumentLabels": 50,
-    "experiments": 10,
-    "observations": 777,
+    "experiments": 12,
+    "observations": 1170,
     "byKind": {
       "predicate-graph-development-case": 36,
       "operation-census-entry": 149,
@@ -22,7 +22,12 @@
       "absolute-fit-summary": 12,
       "calibration-result": 8,
       "reception-coding-return": 22,
-      "agreement-summary": 1
+      "agreement-summary": 1,
+      "genre-classification-cell": 72,
+      "genre-reverse-equivalence": 3,
+      "genre-fitted-parameters": 3,
+      "selection-classification-cell": 300,
+      "multi-work-reverse-equivalence": 15
     },
     "worksLinked": 13
   },
@@ -33,11 +38,16 @@
     "registered work IDs",
     "36 graph cases, 63 event-pair groups, 15 fields, 90 path configurations, 44 recoveries",
     "work and experiment selection controls",
-    "frozen provenance retrieval control"
+    "frozen provenance retrieval control",
+    "v0.12: two result JSON source blobs match frozen inventory; 393 source array elements projected verbatim with unique IDs"
   ],
   "limitations": [
     "No independent experiment rerun or full file hash re-execution in this tranche.",
-    "Partial semantic ingestion: raw notebook inventory complete at source commit; unprojected files remain inventory only. Full rank matrices, all per-query rankings, recognition/lacuna/foreclosure packets, genre and multi-select still require further typed ingestion; original source files remain linked.",
+    "Partial semantic ingestion: genre and multi-select result JSON arrays now projected; full rank matrices, recognition/lacuna/foreclosure packets and other unprojected files remain outstanding.",
     "No browser or deployment test. No new historical inference."
-  ]
+  ],
+  "previousValidation": {
+    "version": "0.11.0",
+    "blob": "47030b8bbb81820cbbbfa9b20f9d0508f309a8c8"
+  }
 }
