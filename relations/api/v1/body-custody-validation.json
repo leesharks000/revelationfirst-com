@@ -1,0 +1,29 @@
+{
+  "standing": "Projection/selector checks performed in connector session; no full browser/deployment test. Manual curated participant mapping; status preserved as reported; original notebooks linked by immutable commit and line span.",
+  "sourceCommit": "bac648a7a8f08bd0bbf700a6dc34f3d162e77049",
+  "counts": {
+    "added": 96,
+    "bySource": {
+      "bodyMap": 27,
+      "custodyNotebook": 69
+    },
+    "registeredNodes": 1176,
+    "scrollLabels": 997,
+    "newScrollLabels": 682,
+    "architectureForecasts": 1
+  },
+  "checks": [
+    "all notebook section pointers located",
+    "all participant work IDs registered",
+    "unique extension record IDs",
+    "Philo multiple sections retained and segment selection works in synthetic control",
+    "Josephus native section selector control",
+    "source status, nulls and alternative comparanda retained"
+  ],
+  "limitations": [
+    "Full Philo remaining 27 files not audited; book ordinal mapping not independently verified.",
+    "No public DSS text adapter or restricted text redistribution.",
+    "Some custody prose, authorial hypotheses and unseated/translation-only evidence are not passage-indexable; no claim of complete notebook ingestion.",
+    "Live browser verification outstanding; total unique indexed works must be recomputed across extensions."
+  ]
+}
