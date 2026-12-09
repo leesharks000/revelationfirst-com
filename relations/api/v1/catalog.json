@@ -1,5 +1,5 @@
 {
-  "version": "0.11.0",
+  "version": "0.12.0",
   "schema": "RF-RELATIONS-STATIC/1",
   "title": "The New Testament and Its Extended Literature — Total Relations Inventory",
   "status": "Native corpus audits, Scrolls document registry expansion, body/custody notebook projections and versioned architecture forecast; incomplete semantic census.",
@@ -374,8 +374,8 @@
     "totalIndexedWorks": 198,
     "methodsInventoryFiles": 292,
     "methodsInstrumentRegisterRows": 52,
-    "methodsExperiments": 10,
-    "methodsObservations": 777
+    "methodsExperiments": 12,
+    "methodsObservations": 1170
   },
   "semantics": {
     "missing": "Unseen, unindexed, not tested and zero are distinct. No edge is not a negative verdict.",
