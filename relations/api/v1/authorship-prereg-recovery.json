@@ -1,0 +1,1003 @@
+{
+  "schema": "revelationfirst.authorship-prereg-recovery.v1",
+  "version": "0.1",
+  "release": "0.12.10",
+  "recoveredDate": "2026-12-09",
+  "standing": "Historical registration and source recovery; no new experiment, replication or historical authorship conclusion. All source files originate in the public Alexanarch repository. Counts overlap existing authorship collections and are not additive independent evidence.",
+  "sources": [
+    {
+      "registrationId": "EA-LEAK-DEFICIT-01",
+      "suffix": "md",
+      "repository": "leesharks000/alexanarch",
+      "commit": "64d00915d7a7c80bee1ab1f8500d8066df2c1595",
+      "path": "research/prereg/EA-LEAK-DEFICIT-01.md",
+      "blob": "44dd51d58996d264fa0cddafe8d4d5db81529da5",
+      "sha256": "fbbd13a53a5b29afb4c07c27aa63d49be7f39b6cfa96d84acec41d69e0c3ccfd",
+      "bytes": 8336,
+      "mirror": "/relations/sources/authorship/prereg-originals/EA-LEAK-DEFICIT-01.md",
+      "url": "https://github.com/leesharks000/alexanarch/blob/64d00915d7a7c80bee1ab1f8500d8066df2c1595/research/prereg/EA-LEAK-DEFICIT-01.md"
+    },
+    {
+      "registrationId": "EA-LEAK-DEFICIT-01",
+      "suffix": "registration.json",
+      "repository": "leesharks000/alexanarch",
+      "commit": "64d00915d7a7c80bee1ab1f8500d8066df2c1595",
+      "path": "research/prereg/EA-LEAK-DEFICIT-01.registration.json",
+      "blob": "4acab794ee8f1a4e3c7b6d784dd9c9d95a248388",
+      "sha256": "514992c4d40eb773421242cc19a1c71fad10029392f8c981ab6ca8c5fd1c4cf3",
+      "bytes": 1851,
+      "mirror": "/relations/sources/authorship/prereg-originals/EA-LEAK-DEFICIT-01.registration.json",
+      "url": "https://github.com/leesharks000/alexanarch/blob/64d00915d7a7c80bee1ab1f8500d8066df2c1595/research/prereg/EA-LEAK-DEFICIT-01.registration.json"
+    },
+    {
+      "registrationId": "EA-LEAK-DEFICIT-01",
+      "suffix": "sha256",
+      "repository": "leesharks000/alexanarch",
+      "commit": "64d00915d7a7c80bee1ab1f8500d8066df2c1595",
+      "path": "research/prereg/EA-LEAK-DEFICIT-01.sha256",
+      "blob": "d02a3314337dc984f1bc90c0d88c5588ddfd591d",
+      "sha256": "c529f8713d8a1689e2c5fa608b623440ca350ed3b4bd499124310515e2a915de",
+      "bytes": 88,
+      "mirror": "/relations/sources/authorship/prereg-originals/EA-LEAK-DEFICIT-01.sha256",
+      "url": "https://github.com/leesharks000/alexanarch/blob/64d00915d7a7c80bee1ab1f8500d8066df2c1595/research/prereg/EA-LEAK-DEFICIT-01.sha256"
+    },
+    {
+      "registrationId": "EA-LEAK-DEFICIT-02",
+      "suffix": "md",
+      "repository": "leesharks000/alexanarch",
+      "commit": "a5b5ef45ebb86ae8df2a92de50f13177418ae56f",
+      "path": "research/prereg/EA-LEAK-DEFICIT-02.md",
+      "blob": "3645a55874806826598410fb81b1652f117dcd1e",
+      "sha256": "493514a2f142385fc4b957c7b22f137662295555f570118e95b0e37c5f17ce0b",
+      "bytes": 8300,
+      "mirror": "/relations/sources/authorship/prereg-originals/EA-LEAK-DEFICIT-02.md",
+      "url": "https://github.com/leesharks000/alexanarch/blob/a5b5ef45ebb86ae8df2a92de50f13177418ae56f/research/prereg/EA-LEAK-DEFICIT-02.md"
+    },
+    {
+      "registrationId": "EA-LEAK-DEFICIT-02",
+      "suffix": "registration.json",
+      "repository": "leesharks000/alexanarch",
+      "commit": "a5b5ef45ebb86ae8df2a92de50f13177418ae56f",
+      "path": "research/prereg/EA-LEAK-DEFICIT-02.registration.json",
+      "blob": "bdab996c62a02883f1096e87319bec446358f025",
+      "sha256": "7b9fce102ce5084d4b418d033202df279876cb38894b7d08168a52e35e8622cd",
+      "bytes": 3198,
+      "mirror": "/relations/sources/authorship/prereg-originals/EA-LEAK-DEFICIT-02.registration.json",
+      "url": "https://github.com/leesharks000/alexanarch/blob/a5b5ef45ebb86ae8df2a92de50f13177418ae56f/research/prereg/EA-LEAK-DEFICIT-02.registration.json"
+    },
+    {
+      "registrationId": "EA-LEAK-DEFICIT-02",
+      "suffix": "sha256",
+      "repository": "leesharks000/alexanarch",
+      "commit": "a5b5ef45ebb86ae8df2a92de50f13177418ae56f",
+      "path": "research/prereg/EA-LEAK-DEFICIT-02.sha256",
+      "blob": "4b046c91b225fb40e997e81c8ef5e8ec1a68a525",
+      "sha256": "e3d4c0e497b28c9e870ea860d02268c903a8d388d7834ad68bcb726757c490c9",
+      "bytes": 88,
+      "mirror": "/relations/sources/authorship/prereg-originals/EA-LEAK-DEFICIT-02.sha256",
+      "url": "https://github.com/leesharks000/alexanarch/blob/a5b5ef45ebb86ae8df2a92de50f13177418ae56f/research/prereg/EA-LEAK-DEFICIT-02.sha256"
+    },
+    {
+      "registrationId": "EA-YIELD-01",
+      "suffix": "md",
+      "repository": "leesharks000/alexanarch",
+      "commit": "6a11c5f4783765c2785fdcea89da7a68474bed84",
+      "path": "research/authorship/prereg/EA-YIELD-01.md",
+      "blob": "a87ca67fe18d96cbf22b0f69ec27219be61d6c99",
+      "sha256": "db3cb8aeec79d36afb8af8e59fe3cf515bb2ccfd19f501c793ab1940f2a0c815",
+      "bytes": 6029,
+      "mirror": "/relations/sources/authorship/prereg-originals/EA-YIELD-01.md",
+      "url": "https://github.com/leesharks000/alexanarch/blob/6a11c5f4783765c2785fdcea89da7a68474bed84/research/authorship/prereg/EA-YIELD-01.md"
+    },
+    {
+      "registrationId": "EA-YIELD-01",
+      "suffix": "registration.json",
+      "repository": "leesharks000/alexanarch",
+      "commit": "6a11c5f4783765c2785fdcea89da7a68474bed84",
+      "path": "research/authorship/prereg/EA-YIELD-01.registration.json",
+      "blob": "9b9e77f341359cff1e917bcf30e1b7ce1cb3e509",
+      "sha256": "6a706cadb828ca59c3c3ca7904850678fd4dd9b03f4a53b8b95ecc978dc5bab8",
+      "bytes": 1284,
+      "mirror": "/relations/sources/authorship/prereg-originals/EA-YIELD-01.registration.json",
+      "url": "https://github.com/leesharks000/alexanarch/blob/6a11c5f4783765c2785fdcea89da7a68474bed84/research/authorship/prereg/EA-YIELD-01.registration.json"
+    },
+    {
+      "registrationId": "EA-YIELD-01",
+      "suffix": "sha256",
+      "repository": "leesharks000/alexanarch",
+      "commit": "6a11c5f4783765c2785fdcea89da7a68474bed84",
+      "path": "research/authorship/prereg/EA-YIELD-01.sha256",
+      "blob": "d6662046a2f9810ac9a6b89a9299b5bba5f0c62e",
+      "sha256": "997108c2e9947043072ef1f11b1d16e23abda888d856a00cbfdabead152dea8e",
+      "bytes": 81,
+      "mirror": "/relations/sources/authorship/prereg-originals/EA-YIELD-01.sha256",
+      "url": "https://github.com/leesharks000/alexanarch/blob/6a11c5f4783765c2785fdcea89da7a68474bed84/research/authorship/prereg/EA-YIELD-01.sha256"
+    },
+    {
+      "registrationId": "EA-YIELD-02",
+      "suffix": "md",
+      "repository": "leesharks000/alexanarch",
+      "commit": "4ffa2c8edfad15840c37d526ee1cd81fa4e1914d",
+      "path": "research/authorship/prereg/EA-YIELD-02.md",
+      "blob": "eb4974e50c37fa7fba588d3fce007bdc01910108",
+      "sha256": "7bcbbb0fbe69c82ce307c3f7c54c9c828c66914dfc80510b64bdc669453e4e88",
+      "bytes": 7288,
+      "mirror": "/relations/sources/authorship/prereg-originals/EA-YIELD-02.md",
+      "url": "https://github.com/leesharks000/alexanarch/blob/4ffa2c8edfad15840c37d526ee1cd81fa4e1914d/research/authorship/prereg/EA-YIELD-02.md"
+    },
+    {
+      "registrationId": "EA-YIELD-02",
+      "suffix": "registration.json",
+      "repository": "leesharks000/alexanarch",
+      "commit": "4ffa2c8edfad15840c37d526ee1cd81fa4e1914d",
+      "path": "research/authorship/prereg/EA-YIELD-02.registration.json",
+      "blob": "317c765e80a26f5d272e7bb7dd9732f0c5958e89",
+      "sha256": "6408fd4a0df6f4af3c87c3d5786169cebc5d4e57216d79953b452ad95d0dcd8a",
+      "bytes": 2351,
+      "mirror": "/relations/sources/authorship/prereg-originals/EA-YIELD-02.registration.json",
+      "url": "https://github.com/leesharks000/alexanarch/blob/4ffa2c8edfad15840c37d526ee1cd81fa4e1914d/research/authorship/prereg/EA-YIELD-02.registration.json"
+    },
+    {
+      "registrationId": "EA-YIELD-02",
+      "suffix": "sha256",
+      "repository": "leesharks000/alexanarch",
+      "commit": "4ffa2c8edfad15840c37d526ee1cd81fa4e1914d",
+      "path": "research/authorship/prereg/EA-YIELD-02.sha256",
+      "blob": "4189aad1e6624a5051775ffe25dcbeba081c8850",
+      "sha256": "8043e7ad5c732e652cfb26c55e04c9e14bd445774a398251f8e70c9c9c5e3289",
+      "bytes": 81,
+      "mirror": "/relations/sources/authorship/prereg-originals/EA-YIELD-02.sha256",
+      "url": "https://github.com/leesharks000/alexanarch/blob/4ffa2c8edfad15840c37d526ee1cd81fa4e1914d/research/authorship/prereg/EA-YIELD-02.sha256"
+    },
+    {
+      "registrationId": "EA-COMPLETE-01",
+      "suffix": "md",
+      "repository": "leesharks000/alexanarch",
+      "commit": "8194c18aa533c0922a4d1428f2b070b4e7f1163e",
+      "path": "research/authorship/prereg/EA-COMPLETE-01.md",
+      "blob": "99a39a45aa9990f7560262dea2668fbe2e540024",
+      "sha256": "c185adb40e7b33df31218460b313a5e5db8d330bdcab75b04b0fa36ee40a1c80",
+      "bytes": 5978,
+      "mirror": "/relations/sources/authorship/prereg-originals/EA-COMPLETE-01.md",
+      "url": "https://github.com/leesharks000/alexanarch/blob/8194c18aa533c0922a4d1428f2b070b4e7f1163e/research/authorship/prereg/EA-COMPLETE-01.md"
+    },
+    {
+      "registrationId": "EA-COMPLETE-01",
+      "suffix": "registration.json",
+      "repository": "leesharks000/alexanarch",
+      "commit": "8194c18aa533c0922a4d1428f2b070b4e7f1163e",
+      "path": "research/authorship/prereg/EA-COMPLETE-01.registration.json",
+      "blob": "432e963f7a0b5c8cb5586f373f51a86908ceac63",
+      "sha256": "184a93b8a87cf523c57a22348900e67db85f44dc5ac64c4397b0431863109fe0",
+      "bytes": 1684,
+      "mirror": "/relations/sources/authorship/prereg-originals/EA-COMPLETE-01.registration.json",
+      "url": "https://github.com/leesharks000/alexanarch/blob/8194c18aa533c0922a4d1428f2b070b4e7f1163e/research/authorship/prereg/EA-COMPLETE-01.registration.json"
+    },
+    {
+      "registrationId": "EA-COMPLETE-01",
+      "suffix": "sha256",
+      "repository": "leesharks000/alexanarch",
+      "commit": "8194c18aa533c0922a4d1428f2b070b4e7f1163e",
+      "path": "research/authorship/prereg/EA-COMPLETE-01.sha256",
+      "blob": "f08f0d59437f9762dc9e370ee3108c0e04baa08a",
+      "sha256": "e9327171196ccd6b77e409e822e9bed0d24798e1008e4fe83bf5d5dc6fca7d2b",
+      "bytes": 84,
+      "mirror": "/relations/sources/authorship/prereg-originals/EA-COMPLETE-01.sha256",
+      "url": "https://github.com/leesharks000/alexanarch/blob/8194c18aa533c0922a4d1428f2b070b4e7f1163e/research/authorship/prereg/EA-COMPLETE-01.sha256"
+    },
+    {
+      "registrationId": "EA-UNRES-01",
+      "suffix": "md",
+      "repository": "leesharks000/alexanarch",
+      "commit": "bd4d505b475b2a3b58f7ca100b68f043bbc8d329",
+      "path": "research/authorship/prereg/EA-UNRES-01.md",
+      "blob": "637eba06bc8db01dc0712fd83c1ee39fee825901",
+      "sha256": "a68bf7f2ee54b1af2777bc5964ab92a1936bc38c489e549a0bf254450ae71b87",
+      "bytes": 7905,
+      "mirror": "/relations/sources/authorship/prereg-originals/EA-UNRES-01.md",
+      "url": "https://github.com/leesharks000/alexanarch/blob/bd4d505b475b2a3b58f7ca100b68f043bbc8d329/research/authorship/prereg/EA-UNRES-01.md"
+    },
+    {
+      "registrationId": "EA-UNRES-01",
+      "suffix": "registration.json",
+      "repository": "leesharks000/alexanarch",
+      "commit": "bd4d505b475b2a3b58f7ca100b68f043bbc8d329",
+      "path": "research/authorship/prereg/EA-UNRES-01.registration.json",
+      "blob": "1b75ca4751335df975bb8e3cef80ada13a43e4f8",
+      "sha256": "903c36634d81e630a6f3356674c445ac5b2c726ff2bc1226a35e2b59e98754cf",
+      "bytes": 2240,
+      "mirror": "/relations/sources/authorship/prereg-originals/EA-UNRES-01.registration.json",
+      "url": "https://github.com/leesharks000/alexanarch/blob/bd4d505b475b2a3b58f7ca100b68f043bbc8d329/research/authorship/prereg/EA-UNRES-01.registration.json"
+    },
+    {
+      "registrationId": "EA-UNRES-01",
+      "suffix": "sha256",
+      "repository": "leesharks000/alexanarch",
+      "commit": "bd4d505b475b2a3b58f7ca100b68f043bbc8d329",
+      "path": "research/authorship/prereg/EA-UNRES-01.sha256",
+      "blob": "a59ab0109abb7f0b1858d7c4a369020cc2e60538",
+      "sha256": "ef1be08323724494ec3f495e50c0178c1840b6a392513dd40042435bb3fa369b",
+      "bytes": 81,
+      "mirror": "/relations/sources/authorship/prereg-originals/EA-UNRES-01.sha256",
+      "url": "https://github.com/leesharks000/alexanarch/blob/bd4d505b475b2a3b58f7ca100b68f043bbc8d329/research/authorship/prereg/EA-UNRES-01.sha256"
+    }
+  ],
+  "registrations": [
+    {
+      "id": "EA-LEAK-DEFICIT-01",
+      "commit": "64d00915d7a7c80bee1ab1f8500d8066df2c1595",
+      "commitParents": [
+        "758baa1b26a22a37e292ef552e066727988a5c83"
+      ],
+      "repositoryRecordedDate": "2026-08-29T15:44:18Z",
+      "registeredDate": "2026-08-29",
+      "sha256": "fbbd13a53a5b29afb4c07c27aa63d49be7f39b6cfa96d84acec41d69e0c3ccfd",
+      "bytes": 8336,
+      "markdownMirror": "/relations/sources/authorship/prereg-originals/EA-LEAK-DEFICIT-01.md",
+      "registrationMirror": "/relations/sources/authorship/prereg-originals/EA-LEAK-DEFICIT-01.registration.json",
+      "metadataPayload": {
+        "id": "EA-LEAK-DEFICIT-01",
+        "type": "pre-registration",
+        "registered": "2026-08-29",
+        "file": "research/prereg/EA-LEAK-DEFICIT-01.md",
+        "sha256": "fbbd13a53a5b29afb4c07c27aa63d49be7f39b6cfa96d84acec41d69e0c3ccfd",
+        "bytes": 8336,
+        "repo_head_at_registration": "758baa1b26a22a37e292ef552e066727988a5c83",
+        "binding": "Thresholds, matching rules and kill condition are fixed at this hash. Any result reported against this pre-registration must cite this SHA-256. A test run under altered parameters is a different test and requires its own registration.",
+        "statistic": "L = block-pairs above tau per 10^4 block-pairs; monotone under smoothing",
+        "required_terms": [
+          "L_corpus",
+          "variance of {L_ij}"
+        ],
+        "null": "empirical — real Greek prose author-pairs, n>=60 target; synthetic nulls excluded by prior failure",
+        "kill_condition": "L_corpus inside the central 90% of the natural distribution -> the smoothing claim fails and is reported as failed",
+        "controls": {
+          "positive": "Pessoa four voices (documented 1935 attribution); Kierkegaard second",
+          "sanity": "Josephus four works, one author four registers, must fall INSIDE the natural distribution"
+        },
+        "corpora_required": [
+          "plato",
+          "aristotle",
+          "xenophon",
+          "plotinus",
+          "philo",
+          "josephus",
+          "longinus",
+          "gnt-nestle1904",
+          "pessoa",
+          "kierkegaard",
+          "aristophanes"
+        ],
+        "prior_failures_informing_design": [
+          "deviation-from-group measure forced to -1 by the sum-to-zero constraint",
+          "shared-region correlation dominated by the frequency baseline",
+          "DTW mediation null biased upward by the path's own selection of high-similarity cells (mean Z +0.76)",
+          "coherence-destroying null inverted in sign: homogenised blocks are more similar, not less"
+        ],
+        "note": "Registered before the null set is built and before any leak value is computed for the test pair."
+      },
+      "commitMessage": "Pre-register EA-LEAK-DEFICIT-01 before running it\n\nA test of Plato as a technician rather than a doctrinarian: does the\nPlatonic-Aristotelian corpus behave, at the aggregate layer, like natural Greek\nprose?\n\nNatural corpora leak. Two long texts by any two authors of a period deposit\naccidental correspondences nobody placed, and that rate is measurable across many\nreal Greek author-pairs. A corpus composed against resolution would fall below it\n— not because its parts resemble each other, since the parts would be\ndeliberately varied, but because the ensemble of relations among them would be\nsmoother than accident produces. The pairings carry the noise; the aggregate\ncarries the design.\n\nEvery measurement before this registration operated text-to-text or treated a\ncorpus as a point. If per-pair variation is where the noise is placed, that is\nexactly the layer where nothing would show, and exactly where all of it was\nmeasured. So the statistic is computed on the ensemble, with per-pair variance as\na required second term rather than averaged away.\n\nRegistered with thresholds binding: statistic monotone under smoothing, tau fixed\nfrom the null corpora only, empirical null of real author-pairs rather than a\nshuffle, positive control on Pessoa, sanity control on Josephus, and a kill\ncondition that fails the claim if the corpus falls inside the central 90% of the\nnatural distribution.\n\nThe null is empirical because four synthetic nulls were built and broken in the\nsession preceding this: sum-to-zero forced one to -1, the frequency baseline\ndominated another, the DTW path's own selection biased a third upward by +0.76,\nand a coherence-destroying null inverted its sign. Each was reported as a\ncrossing before the artifact was found. They are listed in the registration so\nthe next instance does not rebuild them.\n\nWhat a positive would license is stated, and it is not design: heavy editorial\nnormalisation, a single recension, or a house style would each produce smoothing\nwithout intent, and Andronicus alone is sufficient.\n\nsha256 fbbd13a53a5b29afb4c07c27aa63d49be7f39b6cfa96d84acec41d69e0c3ccfd\nRegistered before the null set is built and before any leak value is computed.",
+      "repositoryOrder": {
+        "id": "EA-LEAK-DEFICIT-01",
+        "registration": "64d00915d7a7c80bee1ab1f8500d8066df2c1595",
+        "laterRecord": "a5b5ef45ebb86ae8df2a92de50f13177418ae56f",
+        "status": "ahead",
+        "aheadBy": 1,
+        "behindBy": 0,
+        "totalCommits": 1,
+        "mergeBase": "64d00915d7a7c80bee1ab1f8500d8066df2c1595",
+        "compareUrl": "https://github.com/leesharks000/alexanarch/compare/64d00915d7a7c80bee1ab1f8500d8066df2c1595...a5b5ef45ebb86ae8df2a92de50f13177418ae56f"
+      },
+      "verification": {
+        "sha256MatchesRegistrationAndSidecar": true,
+        "bytesMatchRegistration": true,
+        "allThreeGitBlobsVerified": true,
+        "registrationCommitPrecedesLaterSavedRecord": true
+      },
+      "limits": "Content identity and repository ancestry verified. Execution timing, pre-exposure and independent timestamps are not established by this check. Later dispositions remain as recorded in PREREG-LEDGER.md."
+    },
+    {
+      "id": "EA-LEAK-DEFICIT-02",
+      "commit": "a5b5ef45ebb86ae8df2a92de50f13177418ae56f",
+      "commitParents": [
+        "64d00915d7a7c80bee1ab1f8500d8066df2c1595"
+      ],
+      "repositoryRecordedDate": "2026-08-29T15:50:47Z",
+      "registeredDate": "2026-08-29",
+      "sha256": "493514a2f142385fc4b957c7b22f137662295555f570118e95b0e37c5f17ce0b",
+      "bytes": 8300,
+      "markdownMirror": "/relations/sources/authorship/prereg-originals/EA-LEAK-DEFICIT-02.md",
+      "registrationMirror": "/relations/sources/authorship/prereg-originals/EA-LEAK-DEFICIT-02.registration.json",
+      "metadataPayload": {
+        "id": "EA-LEAK-DEFICIT-02",
+        "type": "pre-registration",
+        "registered": "2026-08-29",
+        "file": "research/prereg/EA-LEAK-DEFICIT-02.md",
+        "sha256": "493514a2f142385fc4b957c7b22f137662295555f570118e95b0e37c5f17ce0b",
+        "bytes": 8300,
+        "repo_head_at_registration": "64d00915d7a7c80bee1ab1f8500d8066df2c1595",
+        "supersedes": {
+          "id": "EA-LEAK-DEFICIT-01",
+          "sha256": "fbbd13a53a5b29afb4c07c27aa63d49be7f39b6cfa96d84acec41d69e0c3ccfd",
+          "status": "SPENT, not withdrawn",
+          "reason": "tau at the 99th percentile produced a degenerate lower tail — 8 of 61 natural pairs leak exactly zero, 5th and 10th percentiles both 0.0, and L is bounded below at 0, so the predicted deficit was unobservable. Found while building the null, BEFORE the test-pair value was computed."
+        },
+        "tau": {
+          "percentile": 0.9,
+          "value": 0.290523,
+          "selected_from": "null corpora only, by sweep, before any test-pair value existed"
+        },
+        "threshold_sweep_null_only": {
+          "0.70": {
+            "tau": 0.218567,
+            "p05": 693.8,
+            "median": 2656.2,
+            "p90": 5450.0,
+            "zeros": 0
+          },
+          "0.75": {
+            "tau": 0.232537,
+            "p05": 475.0,
+            "median": 2112.5,
+            "p90": 4725.0,
+            "zeros": 0
+          },
+          "0.80": {
+            "tau": 0.248073,
+            "p05": 312.5,
+            "median": 1637.5,
+            "p90": 3943.8,
+            "zeros": 0
+          },
+          "0.85": {
+            "tau": 0.26682,
+            "p05": 193.8,
+            "median": 1212.5,
+            "p90": 2987.5,
+            "zeros": 0
+          },
+          "0.90": {
+            "tau": 0.290499,
+            "p05": 81.2,
+            "median": 706.2,
+            "p90": 2087.5,
+            "zeros": 0
+          },
+          "0.95": {
+            "tau": 0.327001,
+            "p05": 18.8,
+            "median": 312.5,
+            "p90": 1162.5,
+            "zeros": 0
+          },
+          "0.97": {
+            "tau": 0.350594,
+            "p05": 6.2,
+            "median": 162.5,
+            "p90": 731.2,
+            "zeros": 3
+          },
+          "0.99": {
+            "tau": 0.396582,
+            "p05": 0.0,
+            "median": 43.8,
+            "p90": 212.5,
+            "zeros": 8
+          }
+        },
+        "null": {
+          "n_cross_author_pairs": 61,
+          "distinct_author_pairings": 19,
+          "cap_per_pairing": 6,
+          "authors": [
+            "xenophon",
+            "philo",
+            "plotinus",
+            "josephus",
+            "longinus",
+            "herodotus",
+            "thucydides",
+            "nt-mark",
+            "nt-matthew",
+            "nt-luke-acts",
+            "nt-john",
+            "nt-paul"
+          ],
+          "within_author_register_pairs": 23
+        },
+        "preconditions_binding": [
+          "zero null pairs with L=0 and 5th percentile > 0",
+          "null 90th percentile >= 5x its 5th percentile",
+          "n >= 60 matched cross-author pairs"
+        ],
+        "kill_condition": "L_corpus inside the central 90% of the natural distribution -> the smoothing claim fails and is reported as failed",
+        "controls": {
+          "positive": "Pessoa four voices; Kierkegaard second",
+          "sanity": "Josephus four works must fall INSIDE the null"
+        },
+        "synthetic_nulls_excluded_by_prior_failure": [
+          "deviation-from-group forced to -1 by sum-to-zero",
+          "shared-region correlation dominated by frequency baseline",
+          "DTW mediation null biased upward by path selection (mean Z +0.76 over 100 routes)",
+          "coherence-destroying null inverted in sign (homogenised blocks are MORE similar)",
+          "within-row permutation left the global multiset unchanged — real and null identical by construction"
+        ],
+        "note": "Registered after the null was built and the threshold regime selected from it, before any leak value was computed for Plato-Aristotle or for either control."
+      },
+      "commitMessage": "EA-LEAK-DEFICIT-02: threshold regime corrected, degeneracy made a binding precondition\n\n01 is SPENT, not withdrawn. Its tau at the 99th percentile produced a degenerate\nlower tail: 8 of 61 natural Greek prose pairs leak exactly zero, the 5th and 10th\npercentiles are both 0.0, and L is bounded below at zero. The predicted deficit\nwas unobservable with the statistic registered — the threshold built a floor and\nthe hypothesis predicted something would fall beneath it.\n\nThe defect surfaced while building the null, BEFORE the Platonic-Aristotelian\nvalue was computed. That sequence is the whole reason the registration existed,\nand it is recorded rather than quietly corrected.\n\n02 fixes tau at the 90th percentile (0.290523), selected by sweeping candidate\npercentiles against the null alone, before any test-pair value existed. The sweep\nis in the registration JSON. No value from Plato, Aristotle, Pessoa, Kierkegaard\nor Josephus entered the selection.\n\nNew binding preconditions, checked on the null before the test pair may be\ncomputed: zero null pairs with L=0 and a strictly positive 5th percentile; the\n90th percentile at least 5x the 5th; n >= 60. All three pass — zeros 0, 5th pct\n81.2, spread 25.7x, n 61.\n\nThe null is built and is empirical: 61 matched cross-author pairs across 19\nauthor-pairings from Xenophon, Philo, Plotinus, Josephus, Longinus, Herodotus and\nThucydides by book, and the New Testament authors, capped at 6 per pairing.\n\nIt is empirical because five synthetic nulls were built and broken beforehand,\nfour of them reported as crossings before the artifact was found. All five are\nlisted in the registration by failure mode so the next instance does not rebuild\nthem.\n\nsha256 493514a2f142385fc4b957c7b22f137662295555f570118e95b0e37c5f17ce0b",
+      "repositoryOrder": {
+        "id": "EA-LEAK-DEFICIT-02",
+        "registration": "a5b5ef45ebb86ae8df2a92de50f13177418ae56f",
+        "laterRecord": "63ecf50f6bd31f472cf619c4ab1824cfc5cf803a",
+        "status": "ahead",
+        "aheadBy": 3,
+        "behindBy": 0,
+        "totalCommits": 3,
+        "mergeBase": "a5b5ef45ebb86ae8df2a92de50f13177418ae56f",
+        "compareUrl": "https://github.com/leesharks000/alexanarch/compare/a5b5ef45ebb86ae8df2a92de50f13177418ae56f...63ecf50f6bd31f472cf619c4ab1824cfc5cf803a"
+      },
+      "verification": {
+        "sha256MatchesRegistrationAndSidecar": true,
+        "bytesMatchRegistration": true,
+        "allThreeGitBlobsVerified": true,
+        "registrationCommitPrecedesLaterSavedRecord": true
+      },
+      "limits": "Content identity and repository ancestry verified. Execution timing, pre-exposure and independent timestamps are not established by this check. Later dispositions remain as recorded in PREREG-LEDGER.md."
+    },
+    {
+      "id": "EA-YIELD-01",
+      "commit": "6a11c5f4783765c2785fdcea89da7a68474bed84",
+      "commitParents": [
+        "c5d8aeb01a922f6666e2a5b7856ab650f2117ecb"
+      ],
+      "repositoryRecordedDate": "2026-08-29T21:35:24Z",
+      "registeredDate": "2026-08-29",
+      "sha256": "db3cb8aeec79d36afb8af8e59fe3cf515bb2ccfd19f501c793ab1940f2a0c815",
+      "bytes": 6029,
+      "markdownMirror": "/relations/sources/authorship/prereg-originals/EA-YIELD-01.md",
+      "registrationMirror": "/relations/sources/authorship/prereg-originals/EA-YIELD-01.registration.json",
+      "metadataPayload": {
+        "id": "EA-YIELD-01",
+        "type": "pre-registration",
+        "registered": "2026-08-29",
+        "sha256": "db3cb8aeec79d36afb8af8e59fe3cf515bb2ccfd19f501c793ab1940f2a0c815",
+        "bytes": 6029,
+        "repo_head": "c5d8aeb01a922f6666e2a5b7856ab650f2117ecb",
+        "status": "FROZEN before execution",
+        "prediction_by": "Lee Sharks",
+        "prediction": "strong convergent yield across Plato-Aristotle — both substantially above the comparison corpora and comparable to each other",
+        "statistic": "Y = (mean pairwise marker correlation across works - null mean) / null sd, null = 500 frequency-matched random stem-sets",
+        "lens_frozen": [
+          "naming-gap",
+          "form/matter",
+          "persistence",
+          "definition",
+          "homonymy",
+          "memory/writing"
+        ],
+        "corpora": [
+          "plato",
+          "aristotle",
+          "xenophon",
+          "herodotus",
+          "thucydides",
+          "philo",
+          "plotinus",
+          "josephus",
+          "aristophanes"
+        ],
+        "kill_condition": "fails unless Plato AND Aristotle both above the nine-corpus median",
+        "void_condition": "if the null cannot be frequency-matched for a corpus, VOID for that corpus",
+        "registered_limitations": [
+          "measures coherence not truth",
+          "low yield is ambiguous between absence and saturation — the principal defect",
+          "genre not controlled; residue-absorption is the required follow-up and is not run here"
+        ]
+      },
+      "commitMessage": "EA-YIELD-01 registered: comparative interpretive yield, frozen before execution\n\nA lens has yield in a corpus when its markers behave as one thing there — when the\nfeatures it groups actually co-vary across that corpus's works. If transmission\nengineering is a real dimension of Plato, naming-gaps, form/matter, definition,\nhomonymy and persistence should rise and fall together across his works. If the\nlens is imposed, the markers will be independent, each tracking its own subject.\n\nY = (mean pairwise marker correlation across works, minus null mean) / null sd,\nwith the null drawn from 500 frequency-matched random stem-sets of the same\ncardinality. Raw correlation is uninterpretable because any vocabulary co-varies\nsomewhat and heterogeneous corpora inflate it for any marker set.\n\nSix marker families frozen in section 5 and not adjustable after results. Nine\ncorpora. Unit is the work. Corpora under 8 works of 5k tokens excluded with the\nexclusion list published.\n\nLee Sharks's prediction, registered before execution: strong convergent yield\nacross Plato-Aristotle, both substantially above the comparison corpora and\ncomparable to each other. Four outcome patterns and their readings are tabled.\n\nKill condition binding: fails unless Plato AND Aristotle are both above the\nnine-corpus median. Void condition if the null cannot be frequency-matched.\n\nThree limitations registered before the first number. It measures coherence, not\ntruth — a well-constructed wrong lens scores high. A lens can fail by being too\nsuccessful, since a concern saturating every work shows no variance and therefore\nno correlation, which makes low yield ambiguous between absence and saturation;\nthat is the measure's principal defect and is registered rather than discovered.\nAnd genre is not controlled — M28 established subject determines shape at Z=+4.25,\nso the companion residue-absorption test is specified as the required follow-up\nand is not run here. A positive licenses that test and nothing further.",
+      "repositoryOrder": {
+        "id": "EA-YIELD-01",
+        "registration": "6a11c5f4783765c2785fdcea89da7a68474bed84",
+        "laterRecord": "4ffa2c8edfad15840c37d526ee1cd81fa4e1914d",
+        "status": "ahead",
+        "aheadBy": 1,
+        "behindBy": 0,
+        "totalCommits": 1,
+        "mergeBase": "6a11c5f4783765c2785fdcea89da7a68474bed84",
+        "compareUrl": "https://github.com/leesharks000/alexanarch/compare/6a11c5f4783765c2785fdcea89da7a68474bed84...4ffa2c8edfad15840c37d526ee1cd81fa4e1914d"
+      },
+      "verification": {
+        "sha256MatchesRegistrationAndSidecar": true,
+        "bytesMatchRegistration": true,
+        "allThreeGitBlobsVerified": true,
+        "registrationCommitPrecedesLaterSavedRecord": true
+      },
+      "limits": "Content identity and repository ancestry verified. Execution timing, pre-exposure and independent timestamps are not established by this check. Later dispositions remain as recorded in PREREG-LEDGER.md."
+    },
+    {
+      "id": "EA-YIELD-02",
+      "commit": "4ffa2c8edfad15840c37d526ee1cd81fa4e1914d",
+      "commitParents": [
+        "6a11c5f4783765c2785fdcea89da7a68474bed84"
+      ],
+      "repositoryRecordedDate": "2026-08-29T21:50:31Z",
+      "registeredDate": "2026-08-29",
+      "sha256": "7bcbbb0fbe69c82ce307c3f7c54c9c828c66914dfc80510b64bdc669453e4e88",
+      "bytes": 7288,
+      "markdownMirror": "/relations/sources/authorship/prereg-originals/EA-YIELD-02.md",
+      "registrationMirror": "/relations/sources/authorship/prereg-originals/EA-YIELD-02.registration.json",
+      "metadataPayload": {
+        "id": "EA-YIELD-02",
+        "type": "pre-registration",
+        "registered": "2026-08-29",
+        "sha256": "7bcbbb0fbe69c82ce307c3f7c54c9c828c66914dfc80510b64bdc669453e4e88",
+        "bytes": 7288,
+        "repo_head": "6a11c5f4783765c2785fdcea89da7a68474bed84",
+        "status": "FROZEN before assignment or execution",
+        "supersedes": "EA-YIELD-01",
+        "why_supersedes": "marker co-variance was the wrong observable; interpretive yield is reorganization, not lexis",
+        "measure": "coverage + sharpness + development of a frozen six-slot lens, against four frozen rival lenses, at four unit levels",
+        "lens_frozen": [
+          "T1 encoding",
+          "T2 substrate",
+          "T3 decommissioning",
+          "T4 withholding",
+          "T5 recovery",
+          "T6 verification"
+        ],
+        "rivals_frozen": [
+          "R1 four causes+2",
+          "R2 divided line",
+          "R3 cardinal virtues+2",
+          "R4 random control"
+        ],
+        "unit_levels": [
+          "L1 book/work",
+          "L2 author-group",
+          "L3 whole corpus",
+          "L4 cross-corpus"
+        ],
+        "corpora": [
+          "plato",
+          "aristotle",
+          "gnt-nestle1904",
+          "philo",
+          "xenophon",
+          "herodotus"
+        ],
+        "nt_role": "included at all four levels; the most informative case, having documented multi-author structure with contested attributions — the condition the Platonic corpus is tested for",
+        "prediction_by": "Lee Sharks",
+        "prediction": "strong convergent yield across Plato-Aristotle",
+        "derived_predictions": [
+          "Plato at L1 fills all six slots with six different dialogues",
+          "NT fills poorly at L1, better at L2, best at L3",
+          "if Plato behaves like the NT the Platonic corpus is organized above the level of its dialogues",
+          "if Plato fills at L1 where the NT fills only at L3 they are structurally different objects and the extended-corpus thesis loses its closest analogue"
+        ],
+        "kill_conditions": [
+          "any rival within 1 slot of the transmission lens on Plato = no differential yield",
+          "R4 random control above 3/6 on any corpus = assignment protocol too permissive, entire run VOID",
+          "no slot redefinition after seeing an assignment"
+        ],
+        "anti_circularity": "assignments from received characterization only; passages discovered in this investigation (Letter XIII symbolon, Phaedo 59b, M34) are development predictions and score only in that column",
+        "principal_weakness": "the assigner is not blind; a genuinely blind protocol would need an assigner ignorant of which lens is under test, unavailable here"
+      },
+      "commitMessage": "EA-YIELD-02 registered: reorganization yield at four unit levels, superseding EA-YIELD-01\n\nEA-YIELD-01 measured whether a lens's vocabulary co-varies across a corpus's\nworks. Plato +0.85, Aristotle +1.20, Philo +1.08, six of nine corpora void or\nexcluded because narrative and comic Greek carry no frequency-matched stems for\ndefinition or naming-gap. Correlations near zero everywhere. Marked spent,\nprediction unconfirmed, saturation defect predicted in its own section 9 and\nrealised.\n\nThat was the wrong observable. Interpretive yield is not lexical. It is the degree\nto which a lens reorganizes and develops a corpus according to the lens's own\nshape — Parry's criterion, that the tradition reorganizes around the\nreconstruction with more coherence than under the alternatives.\n\nThe new measure scores coverage, sharpness and development of a six-slot frozen\nlens — encoding, substrate, decommissioning, withholding, recovery, verification —\nagainst four frozen rivals including a random control, at four unit levels: book,\nauthor-group, whole corpus, cross-corpus.\n\nThe New Testament is included at all four levels on Lee's specification and is the\nmeasure's most informative case, having a documented multi-author structure with\ncontested attributions, which is the condition the Platonic corpus is being tested\nfor. The Johannine group spans Gospel, epistles and Revelation.\n\nRegistered predictions include four that can fail: Plato at L1 filling all six\nslots with six different dialogues; the NT filling poorly at L1, better at L2,\nbest at L3; and the decisive fork — if Plato behaves like the NT the Platonic\ncorpus is organized above the level of its dialogues, but if Plato fills at L1\nwhere the NT fills only at L3 they are structurally different objects and the\nextended-corpus thesis loses its closest analogue.\n\nKill conditions binding, including that if the random control scores above 3 of 6\non any corpus the assignment protocol is too permissive and the entire run is\nvoid. Anti-circularity rule: assignments from received characterization only, with\npassages discovered during this investigation scoring in the development column\nonly. Principal weakness registered before execution: the assigner is not blind.",
+      "repositoryOrder": {
+        "id": "EA-YIELD-02",
+        "registration": "4ffa2c8edfad15840c37d526ee1cd81fa4e1914d",
+        "laterRecord": "7c726fef301ac2d39e0ff1f004a029ca2ef900c0",
+        "status": "ahead",
+        "aheadBy": 1,
+        "behindBy": 0,
+        "totalCommits": 1,
+        "mergeBase": "4ffa2c8edfad15840c37d526ee1cd81fa4e1914d",
+        "compareUrl": "https://github.com/leesharks000/alexanarch/compare/4ffa2c8edfad15840c37d526ee1cd81fa4e1914d...7c726fef301ac2d39e0ff1f004a029ca2ef900c0"
+      },
+      "verification": {
+        "sha256MatchesRegistrationAndSidecar": true,
+        "bytesMatchRegistration": true,
+        "allThreeGitBlobsVerified": true,
+        "registrationCommitPrecedesLaterSavedRecord": true
+      },
+      "limits": "Content identity and repository ancestry verified. Execution timing, pre-exposure and independent timestamps are not established by this check. Later dispositions remain as recorded in PREREG-LEDGER.md."
+    },
+    {
+      "id": "EA-COMPLETE-01",
+      "commit": "8194c18aa533c0922a4d1428f2b070b4e7f1163e",
+      "commitParents": [
+        "7c726fef301ac2d39e0ff1f004a029ca2ef900c0"
+      ],
+      "repositoryRecordedDate": "2026-08-29T22:30:32Z",
+      "registeredDate": "2026-08-29",
+      "sha256": "c185adb40e7b33df31218460b313a5e5db8d330bdcab75b04b0fa36ee40a1c80",
+      "bytes": 5978,
+      "markdownMirror": "/relations/sources/authorship/prereg-originals/EA-COMPLETE-01.md",
+      "registrationMirror": "/relations/sources/authorship/prereg-originals/EA-COMPLETE-01.registration.json",
+      "metadataPayload": {
+        "id": "EA-COMPLETE-01",
+        "type": "pre-registration",
+        "registered": "2026-08-29",
+        "sha256": "c185adb40e7b33df31218460b313a5e5db8d330bdcab75b04b0fa36ee40a1c80",
+        "bytes": 5978,
+        "repo_head": "7c726fef301ac2d39e0ff1f004a029ca2ef900c0",
+        "status": "FROZEN before the remaining five slots examined",
+        "question": "what would isolate single-author convergence that school transmission would not produce",
+        "rejected_observable": "reported correction — Aristotle names Plato four times in the Organon, all as definitional errors; that is evidence FOR the school and cannot discriminate, because statements are what schools transmit",
+        "right_observable": "completion of an ABANDONED execution — a hole with a shape, not a statement; completing it requires reading a failure as unfinished rather than refuted, and Plato presents them as refuted",
+        "motivating_case": "T2: Theaetetus 196c wax block abandoned at ho ephamen adynaton; De anima 424a same analogy as doctrine, completed by aneu tes hyles",
+        "predictions": [
+          "Plato terminates in aporia/abandonment at the slot operation",
+          "Aristotle terminates in doctrine",
+          "STRONG CONJUNCT: the completing mechanism is the SAME across slots — influence predicts various means, one configuration predicts one means"
+        ],
+        "kill_conditions": [
+          "fewer than 3 of 6 slots show the pattern = failed",
+          "heterogeneous completing mechanisms = only ordinary influence supported, no advance",
+          "Plato terminating in doctrine = premise wrong, void",
+          "no slot reassignment"
+        ],
+        "principal_confound": "aporia is a Platonic genre convention with a high base rate; the test must compare the OPERATION's termination, not the dialogue's"
+      },
+      "commitMessage": "EA-COMPLETE-01 registered: completion of abandoned executions, the test that separates inheritance from configuration\n\nEvery positive result in this investigation is consistent with school\ntransmission. The question is what would not be.\n\nReported correction is the wrong observable, and the attempt is recorded as such.\nInside the Organon — the works about method — Plato appears four times, all in the\nTopica, and all four as examples of definitional error: genus in species,\nnon-established names, soul as self-moving number, mortal attached in animal\ndefinitions. That is evidence FOR the school hypothesis and is admitted as such. A\nstudent cataloguing the master's errors in a methodology textbook is what teaching\nlooks like. But a reported correction is a statement, and statements are precisely\nwhat a school transmits, including the statement that the master erred.\n\nThe right observable is what happens at the operation. Three relations are\npossible at each matched slot: same, corrected, or completed. Completion is the\ndiagnostic case, because an abandoned operation is not a statement but a hole with\na shape, and completing it requires reading a failure as unfinished rather than\nrefuted — while Plato presents these as refuted, ho ephamen adynaton. A student\ninherits the refutation. Completion inherits the shape of what failed.\n\nThis is Maas's errores coniunctivi one level up. Shared correct method proves\nnothing since both hypotheses predict it. What separates them is a shared\nstructure that could not be transmitted as doctrine because the doctrine says it\nfailed.\n\nThe motivating case is T2. Theaetetus 196c abandons the wax block at ho ephamen\nadynaton; De anima 424a states the same analogy as doctrine, completed by aneu tes\nhyles — form without matter, which is the snub doctrine, and which is exactly the\npart Plato's block lacked.\n\nThree predictions, of which the third is what would make this more than influence:\nthat the completing mechanism is the SAME across slots. Influence predicts\ncompletion by various means; one configuration predicts one means.\n\nKill conditions binding at fewer than 3 of 6, at heterogeneous mechanisms, and at\nPlato terminating in doctrine. Principal confound registered before execution:\naporia is a Platonic genre convention with a high base rate, so the test must\ncompare the operation's termination and not the dialogue's.",
+      "repositoryOrder": {
+        "id": "EA-COMPLETE-01",
+        "registration": "8194c18aa533c0922a4d1428f2b070b4e7f1163e",
+        "laterRecord": "915105b29e58e9e2c7c19eab640c4d0b46130460",
+        "status": "ahead",
+        "aheadBy": 1,
+        "behindBy": 0,
+        "totalCommits": 1,
+        "mergeBase": "8194c18aa533c0922a4d1428f2b070b4e7f1163e",
+        "compareUrl": "https://github.com/leesharks000/alexanarch/compare/8194c18aa533c0922a4d1428f2b070b4e7f1163e...915105b29e58e9e2c7c19eab640c4d0b46130460"
+      },
+      "verification": {
+        "sha256MatchesRegistrationAndSidecar": true,
+        "bytesMatchRegistration": true,
+        "allThreeGitBlobsVerified": true,
+        "registrationCommitPrecedesLaterSavedRecord": true
+      },
+      "limits": "Content identity and repository ancestry verified. Execution timing, pre-exposure and independent timestamps are not established by this check. Later dispositions remain as recorded in PREREG-LEDGER.md."
+    },
+    {
+      "id": "EA-UNRES-01",
+      "commit": "bd4d505b475b2a3b58f7ca100b68f043bbc8d329",
+      "commitParents": [
+        "ce7c2852c2ef8f0b8aecb6b38ad7ce1a41b73faa"
+      ],
+      "repositoryRecordedDate": "2026-08-29T23:10:48Z",
+      "registeredDate": "2026-08-29",
+      "sha256": "a68bf7f2ee54b1af2777bc5964ab92a1936bc38c489e549a0bf254450ae71b87",
+      "bytes": 7905,
+      "markdownMirror": "/relations/sources/authorship/prereg-originals/EA-UNRES-01.md",
+      "registrationMirror": "/relations/sources/authorship/prereg-originals/EA-UNRES-01.registration.json",
+      "metadataPayload": {
+        "id": "EA-UNRES-01",
+        "type": "pre-registration",
+        "registered": "2026-08-29",
+        "sha256": "a68bf7f2ee54b1af2777bc5964ab92a1936bc38c489e549a0bf254450ae71b87",
+        "bytes": 7905,
+        "repo_head": "ce7c2852c2ef8f0b8aecb6b38ad7ce1a41b73faa",
+        "status": "Part A BLOCKED on metadata assembly; Part B runnable",
+        "reframing": "non-resolution treated as instrument failure throughout the investigation is, under the transmission reading, the artifact behaving as specified — EA-FLOOD-01 and corrected EA-PINAX-01 both already said so and were not acted on",
+        "falsifiable_because": "ordinary corpora are ambiguous unevenly; engineered unresolvability would be ambiguous cleanly",
+        "partA_observables": [
+          "A1 instrument-invariance",
+          "A2 flatness of per-work resolution",
+          "A3 persistence under rising attention"
+        ],
+        "partA_control": "EA-CORPORA-08 Attic orators — same period, language, transmission conditions, no configurational hypothesis, and their attribution questions largely resolved",
+        "partA_blocker": "only Aristotle carries per-work attribution status (48/48); Plato has none, the nine orator seats have none; requires metadata assembly before any number is reported",
+        "partB_constraint": "engineered unresolvability must contain its key — a placed signature confirming artifice; Round 5 correction applied forward",
+        "key_criteria": [
+          "K1 prominent",
+          "K2 inert under the ordinary reading",
+          "K3 decisive under the configurational reading",
+          "K4 indicates MAKING not merely absence"
+        ],
+        "candidates_frozen": [
+          "C1 Letter II 314c",
+          "C2 Letter XIII 360a athetesis + symbolon",
+          "C3 Symposium 223d",
+          "C4 Phaedo 59b",
+          "C5 Statesman 260e",
+          "C6 Theaetetus 209c"
+        ],
+        "kill_conditions": [
+          "Part A fails unless flatter/more persistent/more instrument-invariant on 2 of 3",
+          "Part B fails if the orator control yields K1-K4 candidates at a comparable rate",
+          "candidate set frozen",
+          "no Part A result before metadata exists"
+        ],
+        "limitations": [
+          "attention confounded with everything; if not normalisable Part A is VOID not adjusted",
+          "survivorship may be the finding or a confound but cannot be both — decide before running",
+          "Part B assigner not blind; the orator base rate is doing all the work"
+        ]
+      },
+      "commitMessage": "EA-UNRES-01 registered: engineered unresolvability and its key\n\nThe investigation has repeatedly filed non-resolution as instrument failure —\nsubstrate stylometry ordinary, the Poisson voiding on its own sanity control,\nYIELD-01 correlations at zero, the base rate declining the Republic/Symposium\nquestion. Under the transmission reading these are the artifact behaving as\nspecified, and both EA-FLOOD-01 and corrected EA-PINAX-01 already said so. The\ninvestigation recorded that twice and then went on trying to make the criteria\nconverge, which is what a corpus of this kind would produce in its readers.\n\nThe reading is falsifiable: ordinary corpora are ambiguous unevenly, engineered\nunresolvability would be ambiguous cleanly. Three observables — instrument\ninvariance, flatness of per-work resolution, and persistence under rising\nattention — against the Attic orators as control, same period, same language, same\ntransmission conditions, no configurational hypothesis, and attribution questions\nthat largely resolved.\n\nPart A is BLOCKED and the blocker is stated before any result: only Aristotle\ncarries per-work attribution status, 48 of 48. Plato has none and the nine orator\nseats have none. No Part A number may be reported until that metadata exists.\n\nPart B registers Lee's constraint that engineered unresolvability must contain its\nkey — a placed signature confirming artifice, which is Round 5's correction\napplied forward, since a construction good enough to be undetectable must leave\nsomething that confirms it. Four key criteria are frozen: prominent, inert under\nthe ordinary reading, decisive under the configurational one, and indicating\nMAKING rather than merely absence. Six candidates are frozen before scoring,\nheaded by Letter II 314c and Letter XIII's transmitted athetesis followed by a\nsymbolon named as credential.\n\nKill conditions binding, including that Part B fails if the orator control yields\ncandidates meeting all four criteria at a comparable rate — which is the only real\ncontrol and is doing all the work, since the assigner is not blind and the\ncandidate set was assembled by the reader who formed the hypothesis.\n\nLimitations registered: attention is confounded with everything and if it cannot\nbe normalised Part A is void rather than adjusted; and survivorship may be the\nfinding or a confound but cannot be both, and which it is must be decided before\nPart A runs.",
+      "repositoryOrder": {
+        "id": "EA-UNRES-01",
+        "registration": "bd4d505b475b2a3b58f7ca100b68f043bbc8d329",
+        "laterRecord": "1f2fec235e1678532b267a1e3e58a779e1567565",
+        "status": "ahead",
+        "aheadBy": 1,
+        "behindBy": 0,
+        "totalCommits": 1,
+        "mergeBase": "bd4d505b475b2a3b58f7ca100b68f043bbc8d329",
+        "compareUrl": "https://github.com/leesharks000/alexanarch/compare/bd4d505b475b2a3b58f7ca100b68f043bbc8d329...1f2fec235e1678532b267a1e3e58a779e1567565"
+      },
+      "verification": {
+        "sha256MatchesRegistrationAndSidecar": true,
+        "bytesMatchRegistration": true,
+        "allThreeGitBlobsVerified": true,
+        "registrationCommitPrecedesLaterSavedRecord": true
+      },
+      "limits": "Content identity and repository ancestry verified. Execution timing, pre-exposure and independent timestamps are not established by this check. Later dispositions remain as recorded in PREREG-LEDGER.md."
+    }
+  ],
+  "thresholdSweep": [
+    {
+      "id": "AUTH-LEAK02-SWEEP-070",
+      "kind": "source-reported-null-threshold-summary",
+      "quantile": "0.70",
+      "sourceMirror": "/relations/sources/authorship/prereg-originals/EA-LEAK-DEFICIT-02.registration.json",
+      "sourcePointer": "/threshold_sweep_null_only/0.70",
+      "payload": {
+        "tau": 0.218567,
+        "p05": 693.8,
+        "median": 2656.2,
+        "p90": 5450.0,
+        "zeros": 0
+      },
+      "standing": "Historical aggregate copied verbatim from the original registration JSON; no individual pair values recovered."
+    },
+    {
+      "id": "AUTH-LEAK02-SWEEP-075",
+      "kind": "source-reported-null-threshold-summary",
+      "quantile": "0.75",
+      "sourceMirror": "/relations/sources/authorship/prereg-originals/EA-LEAK-DEFICIT-02.registration.json",
+      "sourcePointer": "/threshold_sweep_null_only/0.75",
+      "payload": {
+        "tau": 0.232537,
+        "p05": 475.0,
+        "median": 2112.5,
+        "p90": 4725.0,
+        "zeros": 0
+      },
+      "standing": "Historical aggregate copied verbatim from the original registration JSON; no individual pair values recovered."
+    },
+    {
+      "id": "AUTH-LEAK02-SWEEP-080",
+      "kind": "source-reported-null-threshold-summary",
+      "quantile": "0.80",
+      "sourceMirror": "/relations/sources/authorship/prereg-originals/EA-LEAK-DEFICIT-02.registration.json",
+      "sourcePointer": "/threshold_sweep_null_only/0.80",
+      "payload": {
+        "tau": 0.248073,
+        "p05": 312.5,
+        "median": 1637.5,
+        "p90": 3943.8,
+        "zeros": 0
+      },
+      "standing": "Historical aggregate copied verbatim from the original registration JSON; no individual pair values recovered."
+    },
+    {
+      "id": "AUTH-LEAK02-SWEEP-085",
+      "kind": "source-reported-null-threshold-summary",
+      "quantile": "0.85",
+      "sourceMirror": "/relations/sources/authorship/prereg-originals/EA-LEAK-DEFICIT-02.registration.json",
+      "sourcePointer": "/threshold_sweep_null_only/0.85",
+      "payload": {
+        "tau": 0.26682,
+        "p05": 193.8,
+        "median": 1212.5,
+        "p90": 2987.5,
+        "zeros": 0
+      },
+      "standing": "Historical aggregate copied verbatim from the original registration JSON; no individual pair values recovered."
+    },
+    {
+      "id": "AUTH-LEAK02-SWEEP-090",
+      "kind": "source-reported-null-threshold-summary",
+      "quantile": "0.90",
+      "sourceMirror": "/relations/sources/authorship/prereg-originals/EA-LEAK-DEFICIT-02.registration.json",
+      "sourcePointer": "/threshold_sweep_null_only/0.90",
+      "payload": {
+        "tau": 0.290499,
+        "p05": 81.2,
+        "median": 706.2,
+        "p90": 2087.5,
+        "zeros": 0
+      },
+      "standing": "Historical aggregate copied verbatim from the original registration JSON; no individual pair values recovered."
+    },
+    {
+      "id": "AUTH-LEAK02-SWEEP-095",
+      "kind": "source-reported-null-threshold-summary",
+      "quantile": "0.95",
+      "sourceMirror": "/relations/sources/authorship/prereg-originals/EA-LEAK-DEFICIT-02.registration.json",
+      "sourcePointer": "/threshold_sweep_null_only/0.95",
+      "payload": {
+        "tau": 0.327001,
+        "p05": 18.8,
+        "median": 312.5,
+        "p90": 1162.5,
+        "zeros": 0
+      },
+      "standing": "Historical aggregate copied verbatim from the original registration JSON; no individual pair values recovered."
+    },
+    {
+      "id": "AUTH-LEAK02-SWEEP-097",
+      "kind": "source-reported-null-threshold-summary",
+      "quantile": "0.97",
+      "sourceMirror": "/relations/sources/authorship/prereg-originals/EA-LEAK-DEFICIT-02.registration.json",
+      "sourcePointer": "/threshold_sweep_null_only/0.97",
+      "payload": {
+        "tau": 0.350594,
+        "p05": 6.2,
+        "median": 162.5,
+        "p90": 731.2,
+        "zeros": 3
+      },
+      "standing": "Historical aggregate copied verbatim from the original registration JSON; no individual pair values recovered."
+    },
+    {
+      "id": "AUTH-LEAK02-SWEEP-099",
+      "kind": "source-reported-null-threshold-summary",
+      "quantile": "0.99",
+      "sourceMirror": "/relations/sources/authorship/prereg-originals/EA-LEAK-DEFICIT-02.registration.json",
+      "sourcePointer": "/threshold_sweep_null_only/0.99",
+      "payload": {
+        "tau": 0.396582,
+        "p05": 0.0,
+        "median": 43.8,
+        "p90": 212.5,
+        "zeros": 8
+      },
+      "standing": "Historical aggregate copied verbatim from the original registration JSON; no individual pair values recovered."
+    }
+  ],
+  "nullDesign": {
+    "sourceMirror": "/relations/sources/authorship/prereg-originals/EA-LEAK-DEFICIT-02.registration.json",
+    "sourcePointer": "/null",
+    "payload": {
+      "n_cross_author_pairs": 61,
+      "distinct_author_pairings": 19,
+      "cap_per_pairing": 6,
+      "authors": [
+        "xenophon",
+        "philo",
+        "plotinus",
+        "josephus",
+        "longinus",
+        "herodotus",
+        "thucydides",
+        "nt-mark",
+        "nt-matthew",
+        "nt-luke-acts",
+        "nt-john",
+        "nt-paul"
+      ],
+      "within_author_register_pairs": 23
+    },
+    "standing": "Reported design and counts; this is not a recovered 61-row pair dataset."
+  },
+  "auditNotes": [
+    {
+      "id": "AUTH-PREREG-AUDIT-01",
+      "kind": "numeric-discrepancy",
+      "finding": "EA-LEAK-DEFICIT-02 metadata fixes tau.value at 0.290523; the 0.90 sweep row reports 0.290499. Both retained. No execution script or raw similarity matrix recovered to resolve the difference.",
+      "sourcePointers": [
+        "/tau/value",
+        "/threshold_sweep_null_only/0.90/tau"
+      ]
+    },
+    {
+      "id": "AUTH-PREREG-AUDIT-02",
+      "kind": "author-inventory-discrepancy",
+      "finding": "Original LEAK-02 markdown section 3 names Hebrews among New Testament authors; the registration JSON /null/authors lists Mark, Matthew, Luke-Acts, John and Paul, without Hebrews. Preserve both; actual pair membership is unresolved."
+    },
+    {
+      "id": "AUTH-PREREG-AUDIT-03",
+      "kind": "control-membership-unresolved",
+      "finding": "Josephus is named among the null authors and as the held-out sanity-control author, while the selection prose says no Josephus value entered threshold selection. Author inclusion does not establish reuse of a particular held-out pair; pair identities and execution inputs are needed to resolve the scope."
+    }
+  ],
+  "searchScope": {
+    "historical": [
+      {
+        "repository": "leesharks000/alexanarch",
+        "commit": "a5b5ef45ebb86ae8df2a92de50f13177418ae56f",
+        "directory": "artifacts",
+        "tree": "29305c6f8e9d638ea5856ea0c9b691fd85033490",
+        "truncated": false,
+        "totalPaths": 4,
+        "method": "filename screening; no claim to exhaustive content or history search"
+      },
+      {
+        "repository": "leesharks000/alexanarch",
+        "commit": "a5b5ef45ebb86ae8df2a92de50f13177418ae56f",
+        "directory": "data",
+        "tree": "d9004b70d248ed4cdedf90be66d6b965349f7351",
+        "truncated": false,
+        "totalPaths": 11717,
+        "method": "filename screening; no claim to exhaustive content or history search"
+      },
+      {
+        "repository": "leesharks000/alexanarch",
+        "commit": "a5b5ef45ebb86ae8df2a92de50f13177418ae56f",
+        "directory": "datasets",
+        "tree": "4764af6024f35818cb09152e167c223c20d82406",
+        "truncated": false,
+        "totalPaths": 515,
+        "method": "filename screening; no claim to exhaustive content or history search"
+      },
+      {
+        "repository": "leesharks000/alexanarch",
+        "commit": "a5b5ef45ebb86ae8df2a92de50f13177418ae56f",
+        "directory": "research",
+        "tree": "5a68b437415c16367a18de4cd80b6c3deb0cd726",
+        "truncated": false,
+        "totalPaths": 47,
+        "method": "filename screening; no claim to exhaustive content or history search"
+      },
+      {
+        "repository": "leesharks000/alexanarch",
+        "commit": "a5b5ef45ebb86ae8df2a92de50f13177418ae56f",
+        "directory": "scripts",
+        "tree": "7c80badcff4222ab6ca21c202739ad1d60149d5b",
+        "truncated": false,
+        "totalPaths": 213,
+        "method": "filename screening; no claim to exhaustive content or history search"
+      }
+    ],
+    "method": "Historical filenames and six recovered registration bodies inspected. Related authenticated repositories also screened locally; no private content or paths included in this public report. Search is bounded, not proof of absence.",
+    "publicCommitQueries": [
+      "null committer-date:2026-08-01..2026-09-10",
+      "LEAK"
+    ],
+    "confirmedOriginalExecutionScriptsRecovered": 0
+  },
+  "unrecovered": [
+    {
+      "object": "61 cross-author null-pair identities, sampled units, token/TTR matching values, L values and original feature/similarity matrices",
+      "standing": "not recovered; do not synthesize from the eight aggregate sweep rows"
+    },
+    {
+      "object": "23 within-author register-pair identities and values",
+      "standing": "reported in LEAK-02 metadata, not recovered"
+    },
+    {
+      "object": "Original leak execution script, random state and run environment",
+      "standing": "not recovered"
+    },
+    {
+      "object": "Standalone original bytes and chronology for five later ledger-only registrations",
+      "standing": "not authenticated in this tranche; six earlier original registrations are now verified separately"
+    }
+  ],
+  "counts": {
+    "registrations": 6,
+    "originalFiles": 18,
+    "sha256VerifiedMarkdownFiles": 6,
+    "gitBlobVerifiedFiles": 18,
+    "verifiedRegistrationByteCounts": 6,
+    "repositoryAncestryChecks": 6,
+    "thresholdSweepRows": 8,
+    "auditNotes": 3,
+    "reportedCrossAuthorPairs": 61,
+    "reportedWithinAuthorPairs": 23,
+    "recoveredIndividualNullPairs": 0,
+    "newExperimentalObservations": 0
+  },
+  "verification": {
+    "command": "python relations/api/v1/verify-authorship-prereg-recovery.py",
+    "scope": "Recompute all 18 Git blob/SHA256/byte identities, six registration and sidecar agreements, exact threshold projections and saved ancestry field consistency. Live ancestry comparisons were performed through GitHub; the offline verifier does not authenticate remote history or execution times."
+  },
+  "next": [
+    "Recover raw null pairs and scripts from further saved artifacts or original executor files; do not reconstruct invented historical data.",
+    "Trace later technical-report and September execution artifacts to public sources before publication.",
+    "Continue outstanding methods raw batches/cohort overlap, DSS rankings, architectural seals, corpus audits and live browser validation."
+  ]
+}
