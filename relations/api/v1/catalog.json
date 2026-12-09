@@ -1,5 +1,5 @@
 {
-  "version": "0.12.12",
+  "version": "0.12.13",
   "schema": "RF-RELATIONS-STATIC/1",
   "title": "The New Testament and Its Extended Literature — Total Relations Inventory",
   "status": "Native corpus audits, Scrolls document registry expansion, body/custody notebook projections and versioned architecture forecast; incomplete semantic census.",
@@ -85,7 +85,9 @@
     "septemberAuthorshipBuilder": "/relations/api/v1/build-september-authorship.py",
     "workplanProgress": "/relations/api/v1/workplan-progress.json",
     "workplanProgressHuman": "/relations/WORKPLAN-PROGRESS.md",
-    "workplanProgressBuilder": "/relations/api/v1/build-workplan-progress.py"
+    "workplanProgressBuilder": "/relations/api/v1/build-workplan-progress.py",
+    "philoNativeAudit": "/relations/api/v1/philo-native-audit.json",
+    "philoNativeAuditBuilder": "/relations/api/v1/build-philo-native-audit.mjs"
   },
   "sources": [
     {
@@ -447,7 +449,13 @@
     "septemberAuthorshipTableRows": 682,
     "septemberAuthorshipCodeProbes": 5,
     "septemberAuthorshipRepairsReproduced": 4,
-    "septemberAuthorshipUnresolvedCodeProbes": 1
+    "septemberAuthorshipUnresolvedCodeProbes": 1,
+    "philoAuditedFiles": 31,
+    "philoAuditedRows": 7901,
+    "philoPhysicalSegments": 38,
+    "philoDuplicateRawLabels": 918,
+    "philoNativeSelectionControls": 76,
+    "philoInvalidRangeControls": 31
   },
   "semantics": {
     "missing": "Unseen, unindexed, not tested and zero are distinct. No edge is not a negative verdict.",

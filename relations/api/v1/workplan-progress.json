@@ -1,6 +1,6 @@
 {
   "schema": "revelationfirst.workplan-progress.v1",
-  "release": "0.12.12",
+  "release": "0.12.13",
   "date": "2026-12-09",
   "plan": "/relations/RESEARCH-PLAN-v0.8.md",
   "planBlobAtCheckpoint": "040cacb52f799beaa5d255161b961a8fd030e6c8",
@@ -33,7 +33,7 @@
         "/relations/inventory/ingestion-v0.8.json",
         "/relations/api/v1/september-authorship.json"
       ],
-      "thisTranche": "13 source mirrors; 218 section pointers and 682 overlapping table rows; original versions retained"
+      "thisTranche": "September intake retained; full Philo source-byte and native-selector verification added"
     },
     {
       "id": "WP2",
@@ -71,30 +71,31 @@
         "/relations/api/v1/scholarship.json",
         "/relations/api/v1/authorship-technical-report.json"
       ],
-      "thisTranche": "Greek seat provenance and four literal-opening checks retained; no claim to printed-edition collation"
+      "thisTranche": "Unchanged; September seat provenance and literal checks retained"
     },
     {
       "id": "WP4",
       "area": "Native texts: Philo, Josephus, Scrolls",
-      "state": "partially-audited; acceptance-open",
+      "state": "Philo-and-Josephus-file-audits-complete; alignment-and-Scrolls-open",
       "verifiedOrSeated": [
-        "4 of 31 Philo files audited in existing native-seat audit",
+        "31 of 31 Philo files audited; 7,901 rows and 38 physical segments",
         "4 of 4 Josephus files audited",
         "997 registered Scrolls raw document/witness labels",
         "Three of five Natural Order manifest entries SHA256-checked"
       ],
       "openAcceptance": [
-        "Audit remaining 27 Philo files",
+        "Map physical Philo segments to independently verified canonical books",
         "Complete manuscript/fragment/column/line addressing and explicit NC route for Scrolls",
         "Validate cross-edition loci and end-to-end native passage/source retrieval",
         "Check two remaining Natural Order original-XML manifest entries and printed editions"
       ],
       "evidence": [
+        "/relations/api/v1/philo-native-audit.json",
         "/relations/api/v1/native-seat-audit-multibook-josephus.json",
         "/relations/api/v1/scrolls-document-audit.json",
         "/relations/api/v1/september-authorship.json"
       ],
-      "thisTranche": "Two facing Greek text seats checked by hash and source-provided literal needles; historical ordering and edition alignment remain separate"
+      "thisTranche": "Closed all 31 Philo file audits; 38 full-segment, 38 first-section and 31 invalid-range controls pass; 918 duplicate raw labels remain explicit"
     },
     {
       "id": "WP5",
@@ -118,7 +119,7 @@
         "/relations/api/v1/methods-ranking-shard.json",
         "/relations/api/v1/september-authorship.json"
       ],
-      "thisTranche": "Four documented code repairs reproduced; one unresolved koronis probe. No historical experiment rerun, and no additional December observations"
+      "thisTranche": "Unchanged; September code probes and missing historical inputs retained"
     },
     {
       "id": "WP6",
@@ -138,7 +139,7 @@
         "/relations/api/v1/coverage.mjs",
         "/relations/api/v1/macula.mjs"
       ],
-      "thisTranche": "Historical operations and source code recovered; no new workspace behavior claimed"
+      "thisTranche": "Unchanged; no new workspace behavior claimed"
     },
     {
       "id": "WP7",
@@ -159,7 +160,7 @@
         "/relations/api/v1/catalog.json",
         "/relations/WORKPLAN-PROGRESS.md"
       ],
-      "thisTranche": "Progress checkpoint linked; no live browser/deployment acceptance claim"
+      "thisTranche": "Checkpoint updated to close Philo file audits; live/browser acceptance remains open"
     }
   ],
   "counts": {
@@ -171,39 +172,56 @@
     "septemberHistoricalTableRows": 682,
     "codeRepairsReproduced": 4,
     "unresolvedCodeProbes": 1,
+    "philoFilesAudited": 31,
+    "philoNativeRows": 7901,
+    "philoPhysicalSegments": 38,
+    "philoDuplicateRawLabels": 918,
     "historicalExperimentsReproducedThisTranche": 0
   },
+  "completedTranches": [
+    {
+      "release": "0.12.12",
+      "completed": [
+        "September source/section/table intake and version history",
+        "Original code-version checks and four repair probes",
+        "Seven-area progress checkpoint"
+      ]
+    },
+    {
+      "release": "0.12.13",
+      "completed": [
+        "All 31 Philo files audited by pinned hash",
+        "All 7,901 rows parsed",
+        "38 full-segment, 38 first-section and 31 invalid-range native-selector controls passed"
+      ]
+    }
+  ],
   "tranche": {
-    "release": "0.12.12",
+    "release": "0.12.13",
     "completed": [
-      "September source/section/table intake and version history",
-      "Original code-version checks and four repair probes",
-      "Progress checkpoint in both human and machine-readable form"
+      "Remaining 27 Philo file audits closed; 31 of 31 now audited",
+      "Native-selector controls passed; all duplicated labels retained",
+      "Progress checkpoint updated with canonical-book and live verification still open"
     ],
     "advanced": [
       "WP1",
-      "WP3",
       "WP4",
-      "WP5",
       "WP7"
     ],
     "unchanged": [
       "WP2",
+      "WP3",
+      "WP5",
       "WP6"
     ],
     "stillOpen": [
       "Full plan acceptance",
+      "Canonical book/edition alignment",
       "Historical experiment reproduction",
       "Live browser/mobile verification"
     ]
   },
   "nextQueue": [
-    {
-      "task": "Complete remaining 27 Philo file audits",
-      "areas": [
-        "WP4"
-      ]
-    },
     {
       "task": "Recover raw methods access/cohort and DSS ranking details",
       "areas": [
@@ -218,7 +236,7 @@
       ]
     },
     {
-      "task": "Scrolls fragment-native addresses and noncommercial route",
+      "task": "Scrolls fragment-native addresses and noncommercial route; Philo canonical-book mapping",
       "areas": [
         "WP4",
         "WP7"
