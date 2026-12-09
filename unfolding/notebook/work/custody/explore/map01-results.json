@@ -1,0 +1,21 @@
+{
+ "sha256_of_this_file": "6bc7add070875cfc9071d9924c9fd9e2f906fb9468fc20d2c46bfcd5615f960a",
+ "verses_mapped": 47,
+ "grains": {
+  "SECTION": {
+   "accuracy": 0.106,
+   "null_mean": 0.145,
+   "null_q95": 0.255,
+   "p": 0.796,
+   "PASS": false
+  },
+  "VERSE": {
+   "accuracy": 0.106,
+   "null_mean": 0.142,
+   "null_q95": 0.234,
+   "p": 0.753,
+   "PASS": false
+  }
+ },
+ "PASS": false
+}
