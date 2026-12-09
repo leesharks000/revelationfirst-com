@@ -13,6 +13,8 @@ The instrument excludes proper nouns, so Colossians' four naming of Laodicea (Co
 
 The position is the seventh of each seven: Laodicea (3:14–22), the seventh seal (8:1–5), the seventh trumpet (11:15–19), the seventh bowl (16:17–21).
 
+*Instrument note (5.19bf).* The candidates in `candidates.json` and RECURRING-01 were built on bare lemmas, blind to change of part of speech and form; the reading below found those relations by hand. From 5.19bf the instrument is PHR-ROOT-01 on ROOT2 (`../root/`), and its candidates for 1–2 Thessalonians are in `../root/phr_root01-results.json`. Under it, and within Paul's seven, Thessalonica's strongest cell is still Laodicea; under one-to-one assignment it goes to Thyatira.
+
 ## Protocol
 
 As for Corinth (`../corinth/CORINTH-READING.md`): Nestle 1904 as seated; every verse of 1–2 Thessalonians against the whole of Revelation; `candidates.json` gives the top three by PAIR and by SENSE for each verse (the reading decides; a rejected candidate is not entered); the Galatians Generation's operations; *sourced* = two or more features held together, *candidate* = one, *residue* = none; relation, not direction; "only at" means only in Revelation unless the NT is said.
