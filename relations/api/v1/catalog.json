@@ -1,5 +1,5 @@
 {
-  "version": "0.12.8",
+  "version": "0.12.9",
   "schema": "RF-RELATIONS-STATIC/1",
   "title": "The New Testament and Its Extended Literature — Total Relations Inventory",
   "status": "Native corpus audits, Scrolls document registry expansion, body/custody notebook projections and versioned architecture forecast; incomplete semantic census.",
@@ -72,7 +72,10 @@
     "augustResearchHistory": "/relations/api/v1/august-research-history.json",
     "architectureReading": "/relations/api/v1/architecture-reading-v03.json",
     "authorshipRegister": "/relations/api/v1/authorship-register.json",
-    "authorshipRegisterSource": "/relations/sources/authorship/EA-AUTHORSHIP-MEASURES-01.md"
+    "authorshipRegisterSource": "/relations/sources/authorship/EA-AUTHORSHIP-MEASURES-01.md",
+    "authorshipNotebook": "/relations/api/v1/authorship-notebook.json",
+    "authorshipNotebookSource": "/relations/sources/authorship/EA-NOTEBOOK-01.md",
+    "authorshipPreregLedger": "/relations/sources/authorship/PREREG-LEDGER.md"
   },
   "sources": [
     {
@@ -408,7 +411,18 @@
     "authorshipMeasurementLabels": 52,
     "authorshipTypedTableRows": 59,
     "authorshipPreregistrationEntries": 11,
-    "authorshipNumericBlocks": 49
+    "authorshipNumericBlocks": 49,
+    "authorshipNotebookLines": 6359,
+    "authorshipNotebookHeadings": 345,
+    "authorshipRoundHeadings": 55,
+    "authorshipDistinctNumberedRounds": 53,
+    "authorshipStandingReviewPointers": 46,
+    "authorshipSnubLoci": 48,
+    "authorshipSnubStrictList": 30,
+    "authorshipSnubStrictReported": 31,
+    "authorshipSnubArgumentFamilies": 5,
+    "authorshipSnubArgumentCandidates": 15,
+    "authorshipSourceFiles": 6
   },
   "semantics": {
     "missing": "Unseen, unindexed, not tested and zero are distinct. No edge is not a negative verdict.",
@@ -420,6 +434,6 @@
     "nativeAddress": "Philo reported section may be ambiguous by book; Josephus Niese section; Scroll reported column:line, not biblical verse. Complex and secondary-scripture locators unresolved; no native textual verification inferred.",
     "architecture": "Corpus models and forecast are separate work-level objects, never counted as observed passage evidence. Notebook readings, M/T/V and nulls are source-reported; no same-author identity inferred.",
     "methods": "Separate experiment observations and instrument registry; counts do not increment literary passage index. Raw standing and source pointers retained; unreviewed inventory files do not imply semantic ingestion. Base methods.json v0.12.2 plus two listed shards produce methods loader v0.12.3 (4898 records). August antecedent sections, reception edges ordered station projections and control-history sections overlap other historical projections and do not increment methodsObservations or totalIndexedRecords.",
-    "authorship": "Historical cumulative authorship register and companion pointers, separate from methods and literary passage totals. Tables and blocks overlap source sections; statuses, voids, refutations and excluded controls retained. No original experiment rerun or new maker identity inference."
+    "authorship": "Historical cumulative authorship register and companion pointers, separate from methods and literary passage totals. Tables and blocks overlap source sections; statuses, voids, refutations and excluded controls retained. No original experiment rerun or new maker identity inference. Notebook heading projections, exact source mirrors, dispositions and SNUB supporting extractions overlap existing historical evidence; no additions to methods or passage totals."
   }
 }

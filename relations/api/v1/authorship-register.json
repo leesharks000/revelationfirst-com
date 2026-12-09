@@ -21,7 +21,9 @@
       "blob": "69396c55803825fe85ee011adf9d240fd3e47072",
       "blobUrl": "https://github.com/leesharks000/alexanarch/blob/main/research/authorship/EA-NOTEBOOK-01.md",
       "reportedManifestSha256": "079079e8f4084faf07624dc108e9d8c214a64f5d04aa0025973c51b376f317d7",
-      "lines": 6359
+      "lines": 6359,
+      "mirror": "/relations/sources/authorship/EA-NOTEBOOK-01.md",
+      "mirrorBlob": "69396c55803825fe85ee011adf9d240fd3e47072"
     },
     "prereg": {
       "repository": "leesharks000/alexanarch",
@@ -29,14 +31,18 @@
       "blob": "b682591d26120fd63091654642b04e3c69eb3579",
       "blobUrl": "https://github.com/leesharks000/alexanarch/blob/main/research/authorship/PREREG-LEDGER.md",
       "reportedManifestSha256": "645e9620e857f30abfcd21001a40af4dacb3672090a30978a6441270908a01d2",
-      "lines": 1481
+      "lines": 1481,
+      "mirror": "/relations/sources/authorship/PREREG-LEDGER.md",
+      "mirrorBlob": "b682591d26120fd63091654642b04e3c69eb3579"
     },
     "manifest": {
       "repository": "leesharks000/alexanarch",
       "path": "research/authorship/MANIFEST.json",
       "blob": "a639b76d0ba05ec16f2d6faf1835db2f15385240",
       "blobUrl": "https://github.com/leesharks000/alexanarch/blob/main/research/authorship/MANIFEST.json",
-      "reportedManifestSha256": null
+      "reportedManifestSha256": null,
+      "mirror": "/relations/sources/authorship/MANIFEST.json",
+      "mirrorBlob": "a639b76d0ba05ec16f2d6faf1835db2f15385240"
     }
   },
   "counts": {
@@ -3247,5 +3253,6 @@
       "object": "original execution scripts and resampling data",
       "standing": "not recovered; bounded public tree search of research/authorship, attachments, scripts and corpora; do not infer absence"
     }
-  ]
+  ],
+  "companionNotebookIndex": "/relations/api/v1/authorship-notebook.json"
 }
