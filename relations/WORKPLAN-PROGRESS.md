@@ -31,3 +31,13 @@ Four bounded code repairs reproduced; one unresolved koronis normalization probe
 3. Develop and calibrate outcome-specific architecture measurement before a new execution seal; independent inputs remain required (WP5, WP6).
 4. Adjudicate Philo historical loci and new custody source claims; continue independent edition/image checks (WP3, WP4).
 5. Further raw access/exposure recovery, source-fidelity study and missing historical rerun inputs (WP5).
+
+## Interface 0.12.21 — working model foregrounded (9 December 2026)
+
+The home page now introduces the instrument before the expanded thesis discussion, and the primary masthead has a dedicated Relations tab. The instrument opens on a large spatial map, ahead of evidence filters and comparison tools. Pessoagraph was inspected as a reference for graph prominence, search, and node details.
+
+The default model nests Thomas inside Revelation; places seven Pauline church-address groups west and four received Catholic author-name groups plus three empty positions east; gives the Gospels four quadrants; and surrounds the frame with expandable traditions. Barnabas, Philip, and Hebrews are separate, unassigned possibilities. North/south Gospel placement remains a display choice. The full 1,176-work registry is reachable through map groups or search.
+
+Checks completed before publication: model membership covers each registered work exactly once; seven west groups contain nine letters; four received east groups contain seven letters; three empty positions have no works; all three candidate works resolve; Thomas is enclosed by Revelation; all initial labels fit the map bounds; relation projection retains individual counts and lens names; no empty-position edges are fabricated. JavaScript syntax and unique HTML IDs pass. Graph precedes filters in document order. Browser verification follows deployment.
+
+No passage/methods observations were added; no frozen architecture packet or forecast was changed. The visual model and current research architecture scope are separately identified in the interface notes.

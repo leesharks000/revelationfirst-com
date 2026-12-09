@@ -1,0 +1,100 @@
+{
+  "schema": "RF-SPATIAL-MODEL/1",
+  "date": "2026-12-09",
+  "id": "RF-SPATIAL-2026-12-09",
+  "standing": "Author-directed working model",
+  "center": [
+    "Revelation",
+    "Thomas"
+  ],
+  "west": [
+    [
+      "Corinth",
+      "1 Corinthians",
+      "2 Corinthians"
+    ],
+    [
+      "Ephesus",
+      "Ephesians"
+    ],
+    [
+      "Philippi",
+      "Philippians"
+    ],
+    [
+      "Colossae",
+      "Colossians"
+    ],
+    [
+      "Galatia",
+      "Galatians"
+    ],
+    [
+      "Thessalonica",
+      "1 Thessalonians",
+      "2 Thessalonians"
+    ],
+    [
+      "Rome",
+      "Romans"
+    ]
+  ],
+  "east": [
+    [
+      "James",
+      "James"
+    ],
+    [
+      "Peter",
+      "1 Peter",
+      "2 Peter"
+    ],
+    [
+      "John",
+      "1 John",
+      "2 John",
+      "3 John"
+    ],
+    [
+      "Jude",
+      "Jude"
+    ]
+  ],
+  "candidates": [
+    [
+      "Barnabas?",
+      "Epistle of Barnabas"
+    ],
+    [
+      "Philip?",
+      "Gospel of Philip"
+    ],
+    [
+      "Hebrews?",
+      "Hebrews"
+    ]
+  ],
+  "corners": [
+    [
+      "Mark",
+      490,
+      170
+    ],
+    [
+      "Matthew",
+      910,
+      170
+    ],
+    [
+      "Luke",
+      490,
+      830
+    ],
+    [
+      "John",
+      910,
+      830
+    ]
+  ],
+  "note": "Four quadrant display; north/south placements are adjustable display choices, not sealed historical assignments. Three eastern occupants remain unassigned. Candidate names do not fill the open positions."
+}
