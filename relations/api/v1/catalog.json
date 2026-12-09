@@ -1,5 +1,5 @@
 {
-  "version": "0.12.10",
+  "version": "0.12.11",
   "schema": "RF-RELATIONS-STATIC/1",
   "title": "The New Testament and Its Extended Literature — Total Relations Inventory",
   "status": "Native corpus audits, Scrolls document registry expansion, body/custody notebook projections and versioned architecture forecast; incomplete semantic census.",
@@ -77,7 +77,10 @@
     "authorshipNotebookSource": "/relations/sources/authorship/EA-NOTEBOOK-01.md",
     "authorshipPreregLedger": "/relations/sources/authorship/PREREG-LEDGER.md",
     "authorshipPreregRecovery": "/relations/api/v1/authorship-prereg-recovery.json",
-    "authorshipPreregVerifier": "/relations/api/v1/verify-authorship-prereg-recovery.py"
+    "authorshipPreregVerifier": "/relations/api/v1/verify-authorship-prereg-recovery.py",
+    "authorshipTechnicalReport": "/relations/api/v1/authorship-technical-report.json",
+    "authorshipTechnicalReportSource": "/relations/sources/authorship/EA-MEASURES-REPORT-01.md",
+    "authorshipTechnicalReportBuilder": "/relations/api/v1/build-authorship-technical-report.py"
   },
   "sources": [
     {
@@ -427,7 +430,13 @@
     "authorshipSourceFiles": 6,
     "authorshipOriginalRegistrationsVerified": 6,
     "authorshipOriginalRegistrationFiles": 18,
-    "authorshipNullThresholdSweepRows": 8
+    "authorshipNullThresholdSweepRows": 8,
+    "authorshipTechnicalReportSections": 32,
+    "authorshipTechnicalReportParagraphs": 123,
+    "authorshipTechnicalReportAssignments": 12,
+    "authorshipTechnicalReportUnrunDesigns": 7,
+    "authorshipTechnicalReportCitations": 69,
+    "authorshipTechnicalReportCorrectionOverlays": 4
   },
   "semantics": {
     "missing": "Unseen, unindexed, not tested and zero are distinct. No edge is not a negative verdict.",
