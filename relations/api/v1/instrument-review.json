@@ -1,6 +1,6 @@
 {
   "schema": "RF-INSTRUMENT-REVIEW/1",
-  "version": "0.1",
+  "version": "0.2",
   "date": "2026-12-09",
   "sourceCommit": "a3a4711ecc8f6921cbabff938131e7fe0504ed59",
   "dataRelease": "0.12.20",
@@ -49,7 +49,7 @@
     {
       "id": "E6-CH-01",
       "source": "/unfolding/notebook/work/custody/explore/t1-results.json",
-      "standing": "Source-reported sealed test; saved result inspected, experiment not rerun here.",
+      "standing": "Saved vocabulary scores retained with original failed gates; set aside as tests of the frame after UNIT-CAL-03 target-calibration failure and correction of church-letter boundary.",
       "S1": {
         "rank": 1514,
         "assignments": 2520,
@@ -61,7 +61,8 @@
         "pass": false
       },
       "gate": "Top 5 percent, rank <=126.",
-      "indexedInCombinedMethods": false
+      "indexedInCombinedMethods": false,
+      "scope": "Shared-vocabulary measurements within church-letter boundaries; not a calibrated test of distributed compositional architecture."
     },
     {
       "id": "UNIT-CAL-01",
@@ -171,17 +172,80 @@
         "hits": 24
       },
       "calibrated": true,
-      "indexedInCombinedMethods": false
+      "indexedInCombinedMethods": false,
+      "scope": "Passes declared Pastorals/Synoptic affinity controls; no transfer of calibration to distributed Revelation-Paul composition."
     },
     {
       "id": "E6-CH-02",
       "source": "/unfolding/notebook/work/custody/explore/cal02-results.json",
-      "standing": "Source-reported sealed application after UNIT-CAL-02 gate passed; result inspected, not rerun here.",
+      "standing": "Saved vocabulary scores retained with original failed gates; set aside as tests of the frame after UNIT-CAL-03 target-calibration failure and correction of church-letter boundary.",
       "rank": 1670,
       "assignments": 2520,
       "pass": false,
       "gate": "Top 5 percent, rank <=126.",
-      "scope": "Five E6 name-to-church assignments under calibrated A2 unit-level measurement; not all finer-grained literary or voice operations.",
+      "scope": "Shared-vocabulary measurements within church-letter boundaries; not a calibrated test of distributed compositional architecture.",
+      "indexedInCombinedMethods": false
+    },
+    {
+      "id": "UNIT-CAL-03",
+      "source": "/unfolding/notebook/work/custody/explore/cal03-results.json",
+      "standing": "Code-only seal commit and saved results inspected; script hash and rank arithmetic checked; corpus not rerun. Relevant positive control fails.",
+      "sealCommit": "93e26425f95636af507591b18f4c788b88237a7b",
+      "scriptSha256": "daf5efadb5328dd0703fa078b1c6d07fdc2e0b7f7dbe787c022298b4ee9e2d39",
+      "C1": {
+        "windows": 14,
+        "top3": 0,
+        "median_rank": 20.0,
+        "SEES": false
+      },
+      "C2": {
+        "windows": 25,
+        "top3": 0,
+        "median_rank": 20,
+        "SEES": false
+      },
+      "comparison1Thessalonians": {
+        "medianRank": 18,
+        "standing": "No supplied mapping; not an established unrelated negative control."
+      },
+      "indexedInCombinedMethods": false
+    },
+    {
+      "id": "UNIT-CAL-04",
+      "source": "/unfolding/notebook/work/custody/explore/cal04-results.json",
+      "standing": "Code-only seal commit and saved results inspected; script hash and rank arithmetic checked; corpus not rerun. Supplied mapped-partner recovery passes at verse grain.",
+      "sealCommit": "58a114c1010b6347ace382bc37b92744aa8d78cd",
+      "scriptSha256": "072255019e5de6f411d1518ac99cdb6e759cf04783c3f9f303b20298ea8d0d67",
+      "sourcedVerses": 109,
+      "candidateRevelationVerses": 405,
+      "gate": "recall@20 >=0.30 and above 95th percentile of 200 mapping derangements",
+      "scores": {
+        "LEM": {
+          "recall@20": 0.55,
+          "MRR": 0.255,
+          "null_mean": 0.108,
+          "null_q95": 0.156,
+          "SEES": true,
+          "hits": 60
+        },
+        "SUB": {
+          "recall@20": 0.505,
+          "MRR": 0.165,
+          "null_mean": 0.124,
+          "null_q95": 0.174,
+          "SEES": true,
+          "hits": 55
+        },
+        "SENSE": {
+          "recall@20": 0.532,
+          "MRR": 0.238,
+          "null_mean": 0.087,
+          "null_q95": 0.128,
+          "SEES": true,
+          "hits": 58
+        }
+      },
+      "scope": "Recovery of known mappings; not yet prospective detection on unmapped branches, an operation classifier, absence of larger structures or historical direction.",
       "indexedInCombinedMethods": false
     }
   ],
@@ -203,11 +267,12 @@
         "Explorer guide link returns to introduction"
       ],
       "mobileVerified": false
-    }
+    },
+    "calibrationCorrection": "Saved CAL03/CAL04 script hashes and result-rank arithmetic checked; code-only Git seal commits inspected. No corpus rerun or independent observation of execution timing."
   },
   "nextQueue": [
     {
-      "task": "Reconcile fresh custody/test source summaries and ingest E6-CH-01, UNIT-CAL-01, UNIT-CAL-02 and E6-CH-02 with their distinct gates, failures, calibration and provenance; keep new architecture proposals separate",
+      "task": "Reconcile source summaries and ingest all six E6/calibration identities, including CAL03/CAL04 and the corrected vocabulary-only scope of the church tests; refresh custody with revision correspondence",
       "areas": [
         "WP1",
         "WP5",
@@ -231,7 +296,7 @@
       ]
     },
     {
-      "task": "Consolidate calibrated unit-level measurement and define branch/voice/movement outcomes with appropriate controls before further architecture execution seals",
+      "task": "Queue 28: build units from local detections, define discovery hits/nulls, freeze and transfer to a second known relation, then survey every western address against the whole of Revelation",
       "areas": [
         "WP5",
         "WP6"
@@ -327,6 +392,32 @@
     {
       "path": "unfolding/notebook/work/custody/explore/cal02.py",
       "gitBlob": "a0517fc77e179805fcd82bf77b606c21d5d24938"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/explore/cal03.py",
+      "gitBlob": "1f86fbb9223e5b8697a3f9cfe6973b86e3800a1d"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/explore/cal03-results.json",
+      "gitBlob": "3697dd863ed89e9392cc219089c26fcd743412ef"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/explore/cal04.py",
+      "gitBlob": "7ac3a26e5a0be299ac51f9557a3f6700d4c8c962"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/explore/cal04-results.json",
+      "gitBlob": "5ec71880495d4ad5965febde79bbec8df5df2c34"
     }
-  ]
+  ],
+  "calibrationUpdate": {
+    "date": "2026-12-09",
+    "sourceCommit": "7f9c36f97b2165b7eccccc3fbcf9bfbd1a8b00cb",
+    "custodyRow": "5.19ar",
+    "brief": "/relations/CALIBRATION-TARGET.md",
+    "standing": "Saved results and scripts inspected; ranks and script hashes checked; corpus not rerun. Original count checkpoint retained.",
+    "organizationalAnchor": "Muratorian seven recipient groups compared explicitly with John's seven churches; direction bracketed; not a supplied church-to-branch bijection.",
+    "correction": "UNIT-CAL-02 affinity calibration does not establish sensitivity to Revelation-Paul transformations. E6-CH-01 and E6-CH-02 retain failed numerical gates as vocabulary results and are set aside as tests of the frame.",
+    "next": "Queue 28: aggregate local detections; define discovery hits/nulls; freeze before second-relation transfer; survey all western addresses against whole Revelation."
+  }
 }

@@ -130,7 +130,7 @@
         "Combined methods records now indexed by explicit participant, reported locus or declared experiment scope; source payloads unchanged"
       ],
       "openAcceptance": [
-        "Reconcile UNIT-CAL-01 summary counts and ingest all four new E6/calibration identities; retain distinct gates, failures and source versions",
+        "Reconcile UNIT-CAL-01 summary counts and ingest all six new E6/calibration identities; retain distinct gates, target-calibration failure, verse recovery and corrected church-test scope",
         "46 of 60 cohort-v0.2 families have no raw-access batch in the inspected inventory; source bodies and exposures still require review",
         "First-turn/source-proposition eligibility and independent blind outcome scoring remain unrun",
         "Recover 61 cross-author and 23 within-author null pairs and leak script",
@@ -374,7 +374,7 @@
   },
   "nextQueue": [
     {
-      "task": "Reconcile fresh custody/test source summaries and ingest E6-CH-01, UNIT-CAL-01, UNIT-CAL-02 and E6-CH-02 with their distinct gates, failures, calibration and provenance; keep new architecture proposals separate",
+      "task": "Reconcile source summaries and ingest all six E6/calibration identities, including CAL03/CAL04 and the corrected vocabulary-only scope of the church tests; refresh custody with revision correspondence",
       "areas": [
         "WP1",
         "WP5",
@@ -398,7 +398,7 @@
       ]
     },
     {
-      "task": "Consolidate calibrated unit-level measurement and define branch/voice/movement outcomes with appropriate controls before further architecture execution seals",
+      "task": "Queue 28: build units from local detections, define discovery hits/nulls, freeze and transfer to a second known relation, then survey every western address against the whole of Revelation",
       "areas": [
         "WP5",
         "WP6"
@@ -419,7 +419,7 @@
   },
   "latestReview": {
     "date": "2026-12-09",
-    "version": "0.1",
+    "version": "0.2",
     "sourceCommit": "a3a4711ecc8f6921cbabff938131e7fe0504ed59",
     "dataRelease": "0.12.20",
     "introduction": "/relations/introduction/",
@@ -460,14 +460,25 @@
           "Explorer guide link returns to introduction"
         ],
         "mobileVerified": false
-      }
+      },
+      "calibrationCorrection": "Saved CAL03/CAL04 script hashes and result-rank arithmetic checked; code-only Git seal commits inspected. No corpus rerun or independent observation of execution timing."
+    },
+    "calibrationUpdate": {
+      "date": "2026-12-09",
+      "sourceCommit": "7f9c36f97b2165b7eccccc3fbcf9bfbd1a8b00cb",
+      "custodyRow": "5.19ar",
+      "brief": "/relations/CALIBRATION-TARGET.md",
+      "standing": "Saved results and scripts inspected; ranks and script hashes checked; corpus not rerun. Original count checkpoint retained.",
+      "organizationalAnchor": "Muratorian seven recipient groups compared explicitly with John's seven churches; direction bracketed; not a supplied church-to-branch bijection.",
+      "correction": "UNIT-CAL-02 affinity calibration does not establish sensitivity to Revelation-Paul transformations. E6-CH-01 and E6-CH-02 retain failed numerical gates as vocabulary results and are set aside as tests of the frame.",
+      "next": "Queue 28: aggregate local detections; define discovery hits/nulls; freeze before second-relation transfer; survey all western addresses against whole Revelation."
     },
     "machineReview": "/relations/api/v1/instrument-review.json",
     "researchIntake": [
       {
         "id": "E6-CH-01",
         "indexedInCombinedMethods": false,
-        "standing": "Source-reported sealed test; saved result inspected, experiment not rerun here."
+        "standing": "Saved vocabulary scores retained with original failed gates; set aside as tests of the frame after UNIT-CAL-03 target-calibration failure and correction of church-letter boundary."
       },
       {
         "id": "UNIT-CAL-01",
@@ -482,7 +493,17 @@
       {
         "id": "E6-CH-02",
         "indexedInCombinedMethods": false,
-        "standing": "Source-reported sealed application after UNIT-CAL-02 gate passed; result inspected, not rerun here."
+        "standing": "Saved vocabulary scores retained with original failed gates; set aside as tests of the frame after UNIT-CAL-03 target-calibration failure and correction of church-letter boundary."
+      },
+      {
+        "id": "UNIT-CAL-03",
+        "indexedInCombinedMethods": false,
+        "standing": "Code-only seal commit and saved results inspected; script hash and rank arithmetic checked; corpus not rerun. Relevant positive control fails."
+      },
+      {
+        "id": "UNIT-CAL-04",
+        "indexedInCombinedMethods": false,
+        "standing": "Code-only seal commit and saved results inspected; script hash and rank arithmetic checked; corpus not rerun. Supplied mapped-partner recovery passes at verse grain."
       }
     ]
   },

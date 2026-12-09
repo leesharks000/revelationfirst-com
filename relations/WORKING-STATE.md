@@ -152,3 +152,11 @@ Next instrument tranche: source-summary reconciliation and new research intake, 
 Review cutoff update: UNIT-CAL-02 passes its revised prespecified gate on 24 of 30 saved windows (three of four families at >=60%, pooled >=70%). E6-CH-02 then fails, rank 1670 of 2520, using that A2 statistic. Its failure is retained independently of UNIT-CAL-01's non-calibration and reporting discrepancy. All four new calibration/E6 identities await typed intake; counts in the current combined methods index remain unchanged. Review source cutoff is pinned, not a claim to continuously follow concurrent research commits.
 
 Introduction live desktop check passed after publication: prose/table/headings render, graph entry reaches explorer and its new guide link returns to the introduction. No new mobile/native/all-route acceptance claimed.
+# Calibration-scope correction — 9 December 2026
+
+Saved-result review at `7f9c36f97b2165b7eccccc3fbcf9bfbd1a8b00cb`, custody §5.19ar: UNIT-CAL-03 fails the relevant Galatians–Revelation positive control (median rank 20/26 both ways, no top-three windows). UNIT-CAL-04 recovers supplied partners at verse grain across the whole of Revelation: LEM 60/109, SUB 55/109, SENSE 58/109; each passes its declared mapping-shuffle gate. Script hashes and saved-rank arithmetic checked; no corpus rerun or independent observation of execution timing.
+
+The introduction, dated review and generated workplan now distinguish UNIT-CAL-02's narrower affinity calibration from target sensitivity. E6-CH-01 and E6-CH-02 keep their original failed numerical gates as vocabulary results; set aside as tests of the frame after target-calibration failure and the church-letter boundary correction. No rank-one architecture adopted. The Muratorian organizational correspondence remains a positive anchor with historical direction bracketed.
+
+`relations/CALIBRATION-TARGET.md` develops queue 28: preserve local detections when aggregating, define a hit and null for unmapped branches, freeze before a second-relation transfer check, then survey western address groups against the whole of Revelation. This is a development brief, not a new seal. All six research identities await typed intake; indexed counts remain unchanged. Claude's sealed scripts and results are preserved without duplicate runs.
+
