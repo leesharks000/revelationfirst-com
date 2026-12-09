@@ -1,5 +1,5 @@
 {
-  "version": "0.12.4",
+  "version": "0.12.5",
   "schema": "RF-RELATIONS-STATIC/1",
   "title": "The New Testament and Its Extended Literature — Total Relations Inventory",
   "status": "Native corpus audits, Scrolls document registry expansion, body/custody notebook projections and versioned architecture forecast; incomplete semantic census.",
@@ -67,6 +67,7 @@
     ],
     "sapphoMethods": "/relations/api/v1/sappho-methods.json",
     "augustMethodsAntecedents": "/relations/api/v1/august-methods-antecedents.json",
+    "augustOrderedStations": "/relations/api/v1/august-ordered-stations.json",
     "architectureReading": "/relations/api/v1/architecture-reading-v03.json"
   },
   "sources": [
@@ -390,7 +391,10 @@
     "methodsShardedObservations": 1612,
     "augustAntecedentRecords": 81,
     "augustAntecedentSourcePapers": 8,
-    "augustAntecedentReceptionEdges": 9
+    "augustAntecedentReceptionEdges": 9,
+    "augustOrderedStationRows": 52,
+    "augustOrderedStationSequences": 5,
+    "augustStationAuditAlignments": 8
   },
   "semantics": {
     "missing": "Unseen, unindexed, not tested and zero are distinct. No edge is not a negative verdict.",
@@ -401,6 +405,6 @@
     "extensions": "Public derivation views may overlap earlier ledgers; residue and limits are retained. Counts are source records, not unique relations.",
     "nativeAddress": "Philo reported section may be ambiguous by book; Josephus Niese section; Scroll reported column:line, not biblical verse. Complex and secondary-scripture locators unresolved; no native textual verification inferred.",
     "architecture": "Corpus models and forecast are separate work-level objects, never counted as observed passage evidence. Notebook readings, M/T/V and nulls are source-reported; no same-author identity inferred.",
-    "methods": "Separate experiment observations and instrument registry; counts do not increment literary passage index. Raw standing and source pointers retained; unreviewed inventory files do not imply semantic ingestion. Base methods.json v0.12.2 plus two listed shards produce methods loader v0.12.3 (4898 records). August antecedent sections and reception edges overlap other historical projections and do not increment methodsObservations or totalIndexedRecords."
+    "methods": "Separate experiment observations and instrument registry; counts do not increment literary passage index. Raw standing and source pointers retained; unreviewed inventory files do not imply semantic ingestion. Base methods.json v0.12.2 plus two listed shards produce methods loader v0.12.3 (4898 records). August antecedent sections, reception edges and ordered station projections overlap other historical projections and do not increment methodsObservations or totalIndexedRecords."
   }
 }
