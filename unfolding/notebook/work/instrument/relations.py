@@ -1,5 +1,6 @@
-"""The instrument floor's relation layer (custody 5.19bh). A match counts only as a relation held; a relation held under a
-transform counts as fully as one held identically. A shared word with no relation counts for nothing.
+"""The relation layer (custody 5.19bh; wording revised 5.19bj). It scores relations held, identically or under a transform, each
+transform counting as fully as identity. It is one view among others: it does not see single shared words, which are links in
+their own right (Lee, 2026-12-09 17:47, "that would exclude Ephesus in Ephesus"); the exploratory map is links2.py.
 Lee, 2026-12-09 17:39: "it must also cover reversals and other transforms. weve already covered this - blessing to cursing,
 if the relations hold, is way stronger than exact matches withoit the relations".
 The transforms are the ones already declared in the work: OPPOSE (the opposite family, rel.py's table: bless/curse, bind/loose,

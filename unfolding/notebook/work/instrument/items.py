@@ -1,7 +1,8 @@
-"""The instrument floor's one reader of MACULA Greek (Nestle 1904). Every new instrument in the notebook reads verses
-through this module and not through the TSV's lemma column. See INSTRUMENT-FLOOR.md (custody 5.19bg).
+"""A shared reader of MACULA Greek (Nestle 1904): root ids per verse, and opposition on root ids (custody 5.19bg; wording revised
+5.19bj). It sits beside the lemma, not in place of it: nothing is excluded (Lee, 17:48). See INSTRUMENT-FLOOR.md.
 Lee, 2026-12-09 17:37: "we keep saying and then developing instruments that go beyond basic lemma, but it doesn't carry
-forward. and we already know that is a trash instrument. it is a next to useless instrument."
+forward. and we already know that is a trash instrument. it is a next to useless instrument." 17:48: "its not that bade lemmas
+should be excluded - its that i dont want to think were running a proper mapping and find out we could only see exact matches."
 
 items(books=None, proper=False) -> {(book, 'c:v'): set of root ids}   ROOT2 (custody/root/root2.py): rel.py's ROOT, its
     second pass, compounds carrying each part's root. Verb and noun, adjective and adverb, privative and plain: one item.

@@ -1,0 +1,1830 @@
+{
+ "version": "links2 v0.2 (5.19bj)",
+ "development_benchmark_not_acceptance": {
+  "letters": {
+   "assignment": {
+    "Corinth": "Pergamum",
+    "Ephesus": "Ephesus",
+    "Philippi": "Laodicea",
+    "Colossae": "Philadelphia",
+    "Galatia": "Thyatira",
+    "Thessalonica": "Sardis",
+    "Rome": "Smyrna"
+   },
+   "log_obs_over_exp": {
+    "Corinth": {
+     "Ephesus": -0.212,
+     "Smyrna": -0.156,
+     "Pergamum": 0.389,
+     "Thyatira": -0.137,
+     "Sardis": -0.561,
+     "Philadelphia": -0.329,
+     "Laodicea": 0.237
+    },
+    "Ephesus": {
+     "Ephesus": 0.572,
+     "Smyrna": 0.176,
+     "Pergamum": -0.29,
+     "Thyatira": -0.961,
+     "Sardis": 0.357,
+     "Philadelphia": 0.457,
+     "Laodicea": -0.123
+    },
+    "Philippi": {
+     "Ephesus": 0.291,
+     "Smyrna": 0.204,
+     "Pergamum": -0.754,
+     "Thyatira": -0.321,
+     "Sardis": 0.039,
+     "Philadelphia": 0.766,
+     "Laodicea": -0.129
+    },
+    "Colossae": {
+     "Ephesus": -0.12,
+     "Smyrna": -0.293,
+     "Pergamum": -0.313,
+     "Thyatira": -0.779,
+     "Sardis": 0.335,
+     "Philadelphia": 0.817,
+     "Laodicea": -0.18
+    },
+    "Galatia": {
+     "Ephesus": -0.395,
+     "Smyrna": -0.481,
+     "Pergamum": -0.496,
+     "Thyatira": 0.725,
+     "Sardis": 0.283,
+     "Philadelphia": -0.748,
+     "Laodicea": -0.708
+    },
+    "Thessalonica": {
+     "Ephesus": 0.18,
+     "Smyrna": -0.033,
+     "Pergamum": -1.009,
+     "Thyatira": -0.025,
+     "Sardis": 0.895,
+     "Philadelphia": -0.276,
+     "Laodicea": -0.091
+    },
+    "Rome": {
+     "Ephesus": 0.046,
+     "Smyrna": 0.355,
+     "Pergamum": -0.391,
+     "Thyatira": 0.261,
+     "Sardis": -0.067,
+     "Philadelphia": 0.094,
+     "Laodicea": -0.19
+    }
+   }
+  },
+  "four sevens": {
+   "assignment": {
+    "Corinth": "Pergamum",
+    "Ephesus": "Ephesus",
+    "Philippi": "Sardis",
+    "Colossae": "Philadelphia",
+    "Galatia": "Thyatira",
+    "Thessalonica": "Laodicea",
+    "Rome": "Smyrna"
+   },
+   "log_obs_over_exp": {
+    "Corinth": {
+     "Ephesus": -0.185,
+     "Smyrna": 0.081,
+     "Pergamum": 0.277,
+     "Thyatira": -0.024,
+     "Sardis": -0.17,
+     "Philadelphia": -0.078,
+     "Laodicea": 0.064
+    },
+    "Ephesus": {
+     "Ephesus": 0.543,
+     "Smyrna": 0.071,
+     "Pergamum": -0.127,
+     "Thyatira": -0.793,
+     "Sardis": 0.108,
+     "Philadelphia": 0.157,
+     "Laodicea": -0.173
+    },
+    "Philippi": {
+     "Ephesus": 0.172,
+     "Smyrna": 0.049,
+     "Pergamum": -0.58,
+     "Thyatira": -0.534,
+     "Sardis": 0.317,
+     "Philadelphia": 0.22,
+     "Laodicea": -0.248
+    },
+    "Colossae": {
+     "Ephesus": 0.053,
+     "Smyrna": -0.169,
+     "Pergamum": -0.138,
+     "Thyatira": -0.7,
+     "Sardis": 0.223,
+     "Philadelphia": 0.178,
+     "Laodicea": -0.094
+    },
+    "Galatia": {
+     "Ephesus": -0.311,
+     "Smyrna": -0.524,
+     "Pergamum": -0.333,
+     "Thyatira": 0.474,
+     "Sardis": -0.05,
+     "Philadelphia": -0.11,
+     "Laodicea": 0.21
+    },
+    "Thessalonica": {
+     "Ephesus": -0.051,
+     "Smyrna": -0.252,
+     "Pergamum": -0.7,
+     "Thyatira": -0.172,
+     "Sardis": 0.373,
+     "Philadelphia": 0.001,
+     "Laodicea": 0.235
+    },
+    "Rome": {
+     "Ephesus": 0.099,
+     "Smyrna": 0.079,
+     "Pergamum": -0.168,
+     "Thyatira": 0.228,
+     "Sardis": -0.011,
+     "Philadelphia": 0.03,
+     "Laodicea": -0.218
+    }
+   }
+  }
+ },
+ "coverage": "(what this instrument can see; every result carries it):\n  lexical      LEMMA (the same word, names included), ROOT (one root across part of speech and form, ROOT2), OPP (opposed\n               families, rel.py's table on root ids), FIELD (a shared Louw-Nida subdomain)\n  relational   PAIR (two roots held together), FRAME (a verb with doer A0 or receiver A1, MACULA frames; pronouns through referents)\n  transform    on FRAME, each labelled: F_SAME, F_NEGATE (polarity turned), F_EXCHANGE (A0 and A1 exchanged, with or without the voice turned: the rest killed / the rest kill), F_VOICE (voice\n               turned), F_OPPOSE (the verb replaced by its opposite); on lexical items, OPP\n  span/scale   address: the verse. Lexical and PAIR are detected within one verse; FRAME arguments may lie in another verse\n               (referents). Not yet seen: relations spanning verses as one unit, distributed or fused correspondences, sequence.\n  not seen     reciprocity (X done as X was done), sequence and order, discontinuous anchors",
+ "weights_by_round": [
+  {
+   "lift": {
+    "LEMMA": 1.144,
+    "ROOT": 1.129,
+    "OPP": 0.994,
+    "FIELD": 1.045,
+    "PAIR": 1.314,
+    "F_SAME": 1.05,
+    "F_NEGATE": 1.036,
+    "F_EXCHANGE": 1.065,
+    "F_VOICE": 0.974,
+    "F_OPPOSE": 1.168
+   },
+   "w": {
+    "LEMMA": 1.048,
+    "ROOT": 1.034,
+    "OPP": 0.91,
+    "FIELD": 0.957,
+    "PAIR": 1.203,
+    "F_SAME": 0.961,
+    "F_NEGATE": 0.949,
+    "F_EXCHANGE": 0.975,
+    "F_VOICE": 0.892,
+    "F_OPPOSE": 1.07
+   }
+  },
+  {
+   "lift": {
+    "LEMMA": 1.144,
+    "ROOT": 1.129,
+    "OPP": 0.994,
+    "FIELD": 1.045,
+    "PAIR": 1.314,
+    "F_SAME": 1.051,
+    "F_NEGATE": 1.037,
+    "F_EXCHANGE": 1.066,
+    "F_VOICE": 0.974,
+    "F_OPPOSE": 1.165
+   },
+   "w": {
+    "LEMMA": 1.048,
+    "ROOT": 1.034,
+    "OPP": 0.91,
+    "FIELD": 0.957,
+    "PAIR": 1.203,
+    "F_SAME": 0.963,
+    "F_NEGATE": 0.95,
+    "F_EXCHANGE": 0.977,
+    "F_VOICE": 0.892,
+    "F_OPPOSE": 1.067
+   }
+  },
+  {
+   "lift": {
+    "LEMMA": 1.144,
+    "ROOT": 1.129,
+    "OPP": 0.994,
+    "FIELD": 1.045,
+    "PAIR": 1.314,
+    "F_SAME": 1.051,
+    "F_NEGATE": 1.037,
+    "F_EXCHANGE": 1.066,
+    "F_VOICE": 0.974,
+    "F_OPPOSE": 1.165
+   },
+   "w": {
+    "LEMMA": 1.048,
+    "ROOT": 1.034,
+    "OPP": 0.91,
+    "FIELD": 0.957,
+    "PAIR": 1.203,
+    "F_SAME": 0.963,
+    "F_NEGATE": 0.95,
+    "F_EXCHANGE": 0.977,
+    "F_VOICE": 0.892,
+    "F_OPPOSE": 1.067
+   }
+  },
+  {
+   "lift": {
+    "LEMMA": 1.144,
+    "ROOT": 1.129,
+    "OPP": 0.994,
+    "FIELD": 1.045,
+    "PAIR": 1.314,
+    "F_SAME": 1.051,
+    "F_NEGATE": 1.037,
+    "F_EXCHANGE": 1.066,
+    "F_VOICE": 0.974,
+    "F_OPPOSE": 1.165
+   },
+   "w": {
+    "LEMMA": 1.048,
+    "ROOT": 1.034,
+    "OPP": 0.91,
+    "FIELD": 0.957,
+    "PAIR": 1.203,
+    "F_SAME": 0.963,
+    "F_NEGATE": 0.95,
+    "F_EXCHANGE": 0.977,
+    "F_VOICE": 0.892,
+    "F_OPPOSE": 1.067
+   }
+  },
+  {
+   "lift": {
+    "LEMMA": 1.144,
+    "ROOT": 1.129,
+    "OPP": 0.994,
+    "FIELD": 1.045,
+    "PAIR": 1.314,
+    "F_SAME": 1.051,
+    "F_NEGATE": 1.037,
+    "F_EXCHANGE": 1.066,
+    "F_VOICE": 0.974,
+    "F_OPPOSE": 1.165
+   },
+   "w": {
+    "LEMMA": 1.048,
+    "ROOT": 1.034,
+    "OPP": 0.91,
+    "FIELD": 0.957,
+    "PAIR": 1.203,
+    "F_SAME": 0.963,
+    "F_NEGATE": 0.95,
+    "F_EXCHANGE": 0.977,
+    "F_VOICE": 0.892,
+    "F_OPPOSE": 1.067
+   }
+  }
+ ],
+ "lambda": {
+  "local": 0.5,
+  "global": 0.5
+ },
+ "median_direct": 2.7934167058449533e-07,
+ "checks": {
+  "Ephesus in Ephesus": {
+   "pair": [
+    "EPH 1:1",
+    "REV 2:1"
+   ],
+   "rank_direct": 94,
+   "rank_S": 94,
+   "contributions": {
+    "direct": {
+     "LEMMA": 9.094,
+     "ROOT": 7.329,
+     "FIELD": 0.832
+    },
+    "local_context": 0.029,
+    "global_context": 0.12,
+    "S_over_median_direct": 17.403
+   },
+   "witness": {
+    "LEMMA": [
+     {
+      "item": "εφεσοσ",
+      "x": [
+       "Ἐφέσῳ"
+      ],
+      "y": [
+       "Ἐφέσῳ"
+      ],
+      "rarity": 6.21
+     }
+    ],
+    "ROOT": [
+     {
+      "item": "εφεσ",
+      "x": [
+       "Ἐφέσῳ"
+      ],
+      "y": [
+       "Ἐφέσῳ"
+      ],
+      "rarity": 5.98
+     }
+    ],
+    "FIELD": [
+     {
+      "item": "011002",
+      "x": [
+       "ἁγίοις",
+       "πιστοῖς"
+      ],
+      "y": [
+       "ἐκκλησίας"
+      ],
+      "rarity": 1.32
+     },
+     {
+      "item": "012001",
+      "x": [
+       "Θεοῦ"
+      ],
+      "y": [
+       "ἀγγέλῳ"
+      ],
+      "rarity": 1.02
+     },
+     {
+      "item": "013001",
+      "x": [
+       "οὖσιν"
+      ],
+      "y": [
+       "κρατῶν"
+      ],
+      "rarity": 0.64
+     },
+     {
+      "item": "033015",
+      "x": [
+       "ἀπόστολος"
+      ],
+      "y": [
+       "ἀγγέλῳ"
+      ],
+      "rarity": 2.05
+     },
+     {
+      "item": "093002",
+      "x": [
+       "Ἐφέσῳ"
+      ],
+      "y": [
+       "Ἐφέσῳ"
+      ],
+      "rarity": 2.01
+     }
+    ]
+   }
+  },
+  "Ephesus in the list": {
+   "pair": [
+    "EPH 1:1",
+    "REV 1:11"
+   ],
+   "rank_direct": 95,
+   "rank_S": 95,
+   "contributions": {
+    "direct": {
+     "LEMMA": 9.094,
+     "ROOT": 7.329,
+     "FIELD": 0.459
+    },
+    "local_context": 0.261,
+    "global_context": 0.066,
+    "S_over_median_direct": 17.209
+   },
+   "witness": {
+    "LEMMA": [
+     {
+      "item": "εφεσοσ",
+      "x": [
+       "Ἐφέσῳ"
+      ],
+      "y": [
+       "Ἔφεσον"
+      ],
+      "rarity": 6.21
+     }
+    ],
+    "ROOT": [
+     {
+      "item": "εφεσ",
+      "x": [
+       "Ἐφέσῳ"
+      ],
+      "y": [
+       "Ἔφεσον"
+      ],
+      "rarity": 5.98
+     }
+    ],
+    "FIELD": [
+     {
+      "item": "011002",
+      "x": [
+       "ἁγίοις",
+       "πιστοῖς"
+      ],
+      "y": [
+       "ἐκκλησίαις"
+      ],
+      "rarity": 1.32
+     },
+     {
+      "item": "013004",
+      "x": [
+       "οὖσιν"
+      ],
+      "y": [
+       "βλέπεις"
+      ],
+      "rarity": 0.55
+     },
+     {
+      "item": "093002",
+      "x": [
+       "Ἐφέσῳ"
+      ],
+      "y": [
+       "Ἔφεσον",
+       "Σμύρναν",
+       "Πέργαμον",
+       "Θυάτειρα",
+       "Σάρδεις",
+       "Φιλαδελφίαν",
+       "Λαοδικίαν"
+      ],
+      "rarity": 2.01
+     }
+    ]
+   }
+  },
+  "Laodicea named": {
+   "pair": [
+    "COL 4:16",
+    "REV 3:14"
+   ],
+   "rank_direct": 2,
+   "rank_S": 2,
+   "contributions": {
+    "direct": {
+     "LEMMA": 16.787,
+     "ROOT": 14.034,
+     "FIELD": 1.138,
+     "PAIR": 23.761
+    },
+    "local_context": 0.114,
+    "global_context": 0.078,
+    "S_over_median_direct": 55.911
+   },
+   "witness": {
+    "LEMMA": [
+     {
+      "item": "εκκλησια",
+      "x": [
+       "ἐκκλησίᾳ"
+      ],
+      "y": [
+       "ἐκκλησίας"
+      ],
+      "rarity": 4.27
+     },
+     {
+      "item": "λαοδικεια",
+      "x": [
+       "Λαοδικίας"
+      ],
+      "y": [
+       "Λαοδικίᾳ"
+      ],
+      "rarity": 7.19
+     }
+    ],
+    "ROOT": [
+     {
+      "item": "εκκλησ",
+      "x": [
+       "ἐκκλησίᾳ"
+      ],
+      "y": [
+       "ἐκκλησίας"
+      ],
+      "rarity": 4.27
+     },
+     {
+      "item": "λαοδικ",
+      "x": [
+       "Λαοδικέων",
+       "Λαοδικίας"
+      ],
+      "y": [
+       "Λαοδικίᾳ"
+      ],
+      "rarity": 7.19
+     }
+    ],
+    "FIELD": [
+     {
+      "item": "011002",
+      "x": [
+       "ἐκκλησίᾳ"
+      ],
+      "y": [
+       "ἐκκλησίας",
+       "πιστὸς"
+      ],
+      "rarity": 1.32
+     },
+     {
+      "item": "011003",
+      "x": [
+       "ἐκκλησίᾳ"
+      ],
+      "y": [
+       "ἐκκλησίας"
+      ],
+      "rarity": 1.65
+     },
+     {
+      "item": "033005",
+      "x": [
+       "ἀναγνωσθῇ",
+       "ἐπιστολή",
+       "ἀναγνωσθῇ",
+       "ἀναγνῶτε"
+      ],
+      "y": [
+       "γράψον"
+      ],
+      "rarity": 2.05
+     },
+     {
+      "item": "042003",
+      "x": [
+       "ποιήσατε"
+      ],
+      "y": [
+       "κτίσεως"
+      ],
+      "rarity": 2.6
+     },
+     {
+      "item": "093002",
+      "x": [
+       "Λαοδικέων",
+       "Λαοδικίας"
+      ],
+      "y": [
+       "Λαοδικίᾳ"
+      ],
+      "rarity": 2.01
+     }
+    ],
+    "PAIR": [
+     [
+      "εκκλησ",
+      "λαοδικ"
+     ]
+    ]
+   }
+  },
+  "Laodicea in the list": {
+   "pair": [
+    "COL 4:16",
+    "REV 1:11"
+   ],
+   "rank_direct": 1,
+   "rank_S": 1,
+   "contributions": {
+    "direct": {
+     "LEMMA": 16.787,
+     "ROOT": 14.034,
+     "FIELD": 1.327,
+     "PAIR": 23.761
+    },
+    "local_context": 0.151,
+    "global_context": 0.034,
+    "S_over_median_direct": 56.094
+   },
+   "witness": {
+    "LEMMA": [
+     {
+      "item": "εκκλησια",
+      "x": [
+       "ἐκκλησίᾳ"
+      ],
+      "y": [
+       "ἐκκλησίαις"
+      ],
+      "rarity": 4.27
+     },
+     {
+      "item": "λαοδικεια",
+      "x": [
+       "Λαοδικίας"
+      ],
+      "y": [
+       "Λαοδικίαν"
+      ],
+      "rarity": 7.19
+     }
+    ],
+    "ROOT": [
+     {
+      "item": "εκκλησ",
+      "x": [
+       "ἐκκλησίᾳ"
+      ],
+      "y": [
+       "ἐκκλησίαις"
+      ],
+      "rarity": 4.27
+     },
+     {
+      "item": "λαοδικ",
+      "x": [
+       "Λαοδικέων",
+       "Λαοδικίας"
+      ],
+      "y": [
+       "Λαοδικίαν"
+      ],
+      "rarity": 7.19
+     }
+    ],
+    "FIELD": [
+     {
+      "item": "006010",
+      "x": [
+       "ἐπιστολή"
+      ],
+      "y": [
+       "βιβλίον"
+      ],
+      "rarity": 4.2
+     },
+     {
+      "item": "011002",
+      "x": [
+       "ἐκκλησίᾳ"
+      ],
+      "y": [
+       "ἐκκλησίαις"
+      ],
+      "rarity": 1.32
+     },
+     {
+      "item": "011003",
+      "x": [
+       "ἐκκλησίᾳ"
+      ],
+      "y": [
+       "ἐκκλησίαις"
+      ],
+      "rarity": 1.65
+     },
+     {
+      "item": "033005",
+      "x": [
+       "ἀναγνωσθῇ",
+       "ἐπιστολή",
+       "ἀναγνωσθῇ",
+       "ἀναγνῶτε"
+      ],
+      "y": [
+       "γράψον",
+       "βιβλίον"
+      ],
+      "rarity": 2.05
+     },
+     {
+      "item": "093002",
+      "x": [
+       "Λαοδικέων",
+       "Λαοδικίας"
+      ],
+      "y": [
+       "Ἔφεσον",
+       "Σμύρναν",
+       "Πέργαμον",
+       "Θυάτειρα",
+       "Σάρδεις",
+       "Φιλαδελφίαν",
+       "Λαοδικίαν"
+      ],
+      "rarity": 2.01
+     }
+    ],
+    "PAIR": [
+     [
+      "εκκλησ",
+      "λαοδικ"
+     ]
+    ]
+   }
+  },
+  "bound/loosed": {
+   "pair": [
+    "LUK 13:16",
+    "REV 20:3"
+   ],
+   "rank_direct": 1,
+   "rank_S": 1,
+   "contributions": {
+    "direct": {
+     "LEMMA": 21.667,
+     "ROOT": 18.114,
+     "FIELD": 4.493,
+     "PAIR": 75.252,
+     "F_NEGATE": 4649.746
+    },
+    "local_context": 0.216,
+    "global_context": 0.231,
+    "S_over_median_direct": 4769.719
+   },
+   "witness": {
+    "LEMMA": [
+     {
+      "item": "δει",
+      "x": [
+       "ἔδει"
+      ],
+      "y": [
+       "δεῖ"
+      ],
+      "rarity": 4.36
+     },
+     {
+      "item": "ετοσ",
+      "x": [
+       "ἔτη"
+      ],
+      "y": [
+       "ἔτη"
+      ],
+      "rarity": 5.11
+     },
+     {
+      "item": "λυω",
+      "x": [
+       "λυθῆναι"
+      ],
+      "y": [
+       "λυθῆναι"
+      ],
+      "rarity": 5.32
+     }
+    ],
+    "ROOT": [
+     {
+      "item": "δει",
+      "x": [
+       "ἔδει"
+      ],
+      "y": [
+       "δεῖ"
+      ],
+      "rarity": 4.36
+     },
+     {
+      "item": "ετοσ",
+      "x": [
+       "ἔτη"
+      ],
+      "y": [
+       "ἔτη"
+      ],
+      "rarity": 5.11
+     },
+     {
+      "item": "λυω",
+      "x": [
+       "λυθῆναι"
+      ],
+      "y": [
+       "λυθῆναι"
+      ],
+      "rarity": 5.32
+     }
+    ],
+    "FIELD": [
+     {
+      "item": "011003",
+      "x": [
+       "θυγατέρα"
+      ],
+      "y": [
+       "ἔθνη"
+      ],
+      "rarity": 1.65
+     },
+     {
+      "item": "013001",
+      "x": [
+       "οὖσαν",
+       "λυθῆναι"
+      ],
+      "y": [
+       "ἔβαλεν",
+       "λυθῆναι"
+      ],
+      "rarity": 0.64
+     },
+     {
+      "item": "013003",
+      "x": [
+       "οὖσαν",
+       "λυθῆναι"
+      ],
+      "y": [
+       "λυθῆναι"
+      ],
+      "rarity": 0.72
+     },
+     {
+      "item": "013004",
+      "x": [
+       "οὖσαν",
+       "ἰδοὺ"
+      ],
+      "y": [
+       "τελεσθῇ"
+      ],
+      "rarity": 0.55
+     },
+     {
+      "item": "015014",
+      "x": [
+       "λυθῆναι"
+      ],
+      "y": [
+       "λυθῆναι"
+      ],
+      "rarity": 4.4
+     },
+     {
+      "item": "018002",
+      "x": [
+       "ἔδησεν",
+       "λυθῆναι"
+      ],
+      "y": [
+       "λυθῆναι"
+      ],
+      "rarity": 4.34
+     },
+     {
+      "item": "020003",
+      "x": [
+       "λυθῆναι"
+      ],
+      "y": [
+       "λυθῆναι"
+      ],
+      "rarity": 2.68
+     },
+     {
+      "item": "023009",
+      "x": [
+       "ἔδησεν",
+       "δεσμοῦ"
+      ],
+      "y": [
+       "ἔβαλεν"
+      ],
+      "rarity": 1.91
+     },
+     {
+      "item": "036003",
+      "x": [
+       "λυθῆναι"
+      ],
+      "y": [
+       "τελεσθῇ",
+       "λυθῆναι"
+      ],
+      "rarity": 2.27
+     },
+     {
+      "item": "037003",
+      "x": [
+       "ἔδησεν",
+       "λυθῆναι"
+      ],
+      "y": [
+       "λυθῆναι"
+      ],
+      "rarity": 3.7
+     },
+     {
+      "item": "037010",
+      "x": [
+       "λυθῆναι"
+      ],
+      "y": [
+       "λυθῆναι"
+      ],
+      "rarity": 3.39
+     },
+     {
+      "item": "067002",
+      "x": [
+       "ἔτη",
+       "ἡμέρᾳ"
+      ],
+      "y": [
+       "ἔτη"
+      ],
+      "rarity": 1.44
+     },
+     {
+      "item": "067005",
+      "x": [
+       "ἔτη",
+       "ἡμέρᾳ"
+      ],
+      "y": [
+       "ἔτη",
+       "μικρὸν",
+       "χρόνον"
+      ],
+      "rarity": 1.12
+     },
+     {
+      "item": "067009",
+      "x": [
+       "ἔτη",
+       "ἡμέρᾳ",
+       "σαββάτου"
+      ],
+      "y": [
+       "ἔτη"
+      ],
+      "rarity": 2.44
+     },
+     {
+      "item": "071004",
+      "x": [
+       "ἔδει"
+      ],
+      "y": [
+       "δεῖ"
+      ],
+      "rarity": 3.45
+     },
+     {
+      "item": "071005",
+      "x": [
+       "ἔδει"
+      ],
+      "y": [
+       "δεῖ"
+      ],
+      "rarity": 3.31
+     }
+    ],
+    "PAIR": [
+     [
+      "δει",
+      "ετοσ"
+     ],
+     [
+      "δει",
+      "λυω"
+     ],
+     [
+      "ετοσ",
+      "λυω"
+     ]
+    ],
+    "FRAME": [
+     {
+      "transform": "F_NEGATE",
+      "x": [
+       "δει",
+       "A0",
+       "λυω",
+       true,
+       "A"
+      ],
+      "y": [
+       "δει",
+       "A0",
+       "λυω",
+       false,
+       "A"
+      ],
+      "kept": [
+       "verb",
+       "role",
+       "argument",
+       "voice"
+      ],
+      "changed": [
+       "polarity"
+      ]
+     }
+    ]
+   }
+  },
+  "the rest killed, voice turned": {
+   "pair": [
+    "MAT 22:6",
+    "REV 19:21"
+   ],
+   "rank_direct": 1,
+   "rank_S": 1,
+   "contributions": {
+    "direct": {
+     "LEMMA": 14.216,
+     "ROOT": 11.841,
+     "FIELD": 1.885,
+     "PAIR": 23.761,
+     "F_EXCHANGE": 5216.016
+    },
+    "local_context": 0.273,
+    "global_context": 0.291,
+    "S_over_median_direct": 5268.284
+   },
+   "witness": {
+    "LEMMA": [
+     {
+      "item": "αποκτεινω",
+      "x": [
+       "ἀπέκτειναν"
+      ],
+      "y": [
+       "ἀπεκτάνθησαν"
+      ],
+      "rarity": 4.73
+     },
+     {
+      "item": "λοιποσ",
+      "x": [
+       "λοιποὶ"
+      ],
+      "y": [
+       "λοιποὶ"
+      ],
+      "rarity": 4.97
+     }
+    ],
+    "ROOT": [
+     {
+      "item": "αποκτειν",
+      "x": [
+       "ἀπέκτειναν"
+      ],
+      "y": [
+       "ἀπεκτάνθησαν"
+      ],
+      "rarity": 4.73
+     },
+     {
+      "item": "λοιπ",
+      "x": [
+       "λοιποὶ"
+      ],
+      "y": [
+       "λοιποὶ"
+      ],
+      "rarity": 4.94
+     }
+    ],
+    "FIELD": [
+     {
+      "item": "013001",
+      "x": [
+       "κρατήσαντες",
+       "ἀπέκτειναν"
+      ],
+      "y": [
+       "ἀπεκτάνθησαν"
+      ],
+      "rarity": 0.64
+     },
+     {
+      "item": "020004",
+      "x": [
+       "ἀπέκτειναν"
+      ],
+      "y": [
+       "ἀπεκτάνθησαν"
+      ],
+      "rarity": 2.58
+     },
+     {
+      "item": "061",
+      "x": [
+       "λοιποὶ"
+      ],
+      "y": [
+       "λοιποὶ"
+      ],
+      "rarity": 2.88
+     },
+     {
+      "item": "063005",
+      "x": [
+       "λοιποὶ"
+      ],
+      "y": [
+       "λοιποὶ"
+      ],
+      "rarity": 4.9
+     },
+     {
+      "item": "067006",
+      "x": [
+       "λοιποὶ"
+      ],
+      "y": [
+       "λοιποὶ"
+      ],
+      "rarity": 2.76
+     },
+     {
+      "item": "089017",
+      "x": [
+       "λοιποὶ"
+      ],
+      "y": [
+       "λοιποὶ"
+      ],
+      "rarity": 2.18
+     }
+    ],
+    "PAIR": [
+     [
+      "αποκτειν",
+      "λοιπ"
+     ]
+    ],
+    "FRAME": [
+     {
+      "transform": "F_EXCHANGE",
+      "x": [
+       "αποκτειν",
+       "A0",
+       "λοιπ",
+       false,
+       "A"
+      ],
+      "y": [
+       "αποκτειν",
+       "A1",
+       "λοιπ",
+       false,
+       "P"
+      ],
+      "kept": [
+       "verb",
+       "argument",
+       "polarity"
+      ],
+      "changed": [
+       "role",
+       "voice"
+      ]
+     }
+    ]
+   }
+  },
+  "the lamp": {
+   "pair": [
+    "JHN 5:35",
+    "REV 18:23"
+   ],
+   "rank_direct": 1,
+   "rank_S": 1,
+   "contributions": {
+    "direct": {
+     "LEMMA": 26.524,
+     "ROOT": 21.638,
+     "FIELD": 4.169,
+     "PAIR": 129.758
+    },
+    "local_context": 0.496,
+    "global_context": 0.277,
+    "S_over_median_direct": 182.863
+   },
+   "witness": {
+    "LEMMA": [
+     {
+      "item": "ειμι",
+      "x": [
+       "ἦν"
+      ],
+      "y": [
+       "ἦσαν"
+      ],
+      "rarity": 1.33
+     },
+     {
+      "item": "λυχνοσ",
+      "x": [
+       "λύχνος"
+      ],
+      "y": [
+       "λύχνου"
+      ],
+      "rarity": 6.34
+     },
+     {
+      "item": "φαινω",
+      "x": [
+       "φαίνων"
+      ],
+      "y": [
+       "φάνῃ"
+      ],
+      "rarity": 5.55
+     },
+     {
+      "item": "φωσ",
+      "x": [
+       "φωτὶ"
+      ],
+      "y": [
+       "φῶς"
+      ],
+      "rarity": 4.89
+     }
+    ],
+    "ROOT": [
+     {
+      "item": "ειμι",
+      "x": [
+       "ἦν"
+      ],
+      "y": [
+       "ἦσαν"
+      ],
+      "rarity": 1.33
+     },
+     {
+      "item": "λυχν",
+      "x": [
+       "λύχνος"
+      ],
+      "y": [
+       "λύχνου"
+      ],
+      "rarity": 5.94
+     },
+     {
+      "item": "φαιν",
+      "x": [
+       "φαίνων"
+      ],
+      "y": [
+       "φάνῃ"
+      ],
+      "rarity": 5.55
+     },
+     {
+      "item": "φωσ",
+      "x": [
+       "φωτὶ"
+      ],
+      "y": [
+       "φῶς"
+      ],
+      "rarity": 4.85
+     }
+    ],
+    "FIELD": [
+     {
+      "item": "002003",
+      "x": [
+       "φωτὶ"
+      ],
+      "y": [
+       "φῶς"
+      ],
+      "rarity": 4.08
+     },
+     {
+      "item": "006014",
+      "x": [
+       "λύχνος",
+       "φωτὶ"
+      ],
+      "y": [
+       "φῶς",
+       "λύχνου"
+      ],
+      "rarity": 4.53
+     },
+     {
+      "item": "011002",
+      "x": [
+       "φωτὶ"
+      ],
+      "y": [
+       "φῶς",
+       "ἔθνη"
+      ],
+      "rarity": 1.32
+     },
+     {
+      "item": "013001",
+      "x": [
+       "ἦν"
+      ],
+      "y": [
+       "ἦσαν"
+      ],
+      "rarity": 0.64
+     },
+     {
+      "item": "013002",
+      "x": [
+       "ἦν"
+      ],
+      "y": [
+       "ἦσαν"
+      ],
+      "rarity": 0.85
+     },
+     {
+      "item": "013003",
+      "x": [
+       "ἦν"
+      ],
+      "y": [
+       "ἦσαν"
+      ],
+      "rarity": 0.72
+     },
+     {
+      "item": "013004",
+      "x": [
+       "ἦν"
+      ],
+      "y": [
+       "ἦσαν"
+      ],
+      "rarity": 0.55
+     },
+     {
+      "item": "014006",
+      "x": [
+       "φαίνων",
+       "φωτὶ"
+      ],
+      "y": [
+       "φῶς",
+       "φάνῃ"
+      ],
+      "rarity": 2.48
+     },
+     {
+      "item": "023007",
+      "x": [
+       "ἦν"
+      ],
+      "y": [
+       "ἦσαν"
+      ],
+      "rarity": 0.75
+     },
+     {
+      "item": "024001",
+      "x": [
+       "φαίνων"
+      ],
+      "y": [
+       "φάνῃ"
+      ],
+      "rarity": 1.88
+     },
+     {
+      "item": "028003",
+      "x": [
+       "φαίνων"
+      ],
+      "y": [
+       "φάνῃ"
+      ],
+      "rarity": 3.12
+     },
+     {
+      "item": "028004",
+      "x": [
+       "φωτὶ"
+      ],
+      "y": [
+       "φῶς"
+      ],
+      "rarity": 3.52
+     },
+     {
+      "item": "034001",
+      "x": [
+       "ἦν"
+      ],
+      "y": [
+       "ἦσαν"
+      ],
+      "rarity": 1.26
+     },
+     {
+      "item": "058010",
+      "x": [
+       "ἦν"
+      ],
+      "y": [
+       "ἦσαν"
+      ],
+      "rarity": 1.15
+     },
+     {
+      "item": "067001",
+      "x": [
+       "ὥραν"
+      ],
+      "y": [
+       "πάντα"
+      ],
+      "rarity": 1.53
+     },
+     {
+      "item": "068002",
+      "x": [
+       "ἦν"
+      ],
+      "y": [
+       "ἦσαν"
+      ],
+      "rarity": 1.25
+     },
+     {
+      "item": "071001",
+      "x": [
+       "ἦν"
+      ],
+      "y": [
+       "ἦσαν"
+      ],
+      "rarity": 1.25
+     },
+     {
+      "item": "085001",
+      "x": [
+       "ἦν"
+      ],
+      "y": [
+       "ἦσαν"
+      ],
+      "rarity": 1.0
+     },
+     {
+      "item": "087003",
+      "x": [
+       "ἦν"
+      ],
+      "y": [
+       "ἦσαν",
+       "μεγιστᾶνες"
+      ],
+      "rarity": 0.81
+     },
+     {
+      "item": "087005",
+      "x": [
+       "ἦν"
+      ],
+      "y": [
+       "ἦσαν"
+      ],
+      "rarity": 1.24
+     },
+     {
+      "item": "089019",
+      "x": [
+       "ἦν"
+      ],
+      "y": [
+       "ἦσαν"
+      ],
+      "rarity": 1.33
+     }
+    ],
+    "PAIR": [
+     [
+      "ειμι",
+      "λυχν"
+     ],
+     [
+      "ειμι",
+      "φαιν"
+     ],
+     [
+      "ειμι",
+      "φωσ"
+     ],
+     [
+      "λυχν",
+      "φαιν"
+     ],
+     [
+      "λυχν",
+      "φωσ"
+     ],
+     [
+      "φαιν",
+      "φωσ"
+     ]
+    ]
+   }
+  },
+  "the thief": {
+   "pair": [
+    "1TH 5:2",
+    "REV 3:3"
+   ],
+   "rank_direct": 18,
+   "rank_S": 18,
+   "contributions": {
+    "direct": {
+     "LEMMA": 9.094,
+     "ROOT": 7.106,
+     "FIELD": 2.722
+    },
+    "local_context": 0.301,
+    "global_context": 0.04,
+    "S_over_median_direct": 19.262
+   },
+   "witness": {
+    "LEMMA": [
+     {
+      "item": "κλεπτησ",
+      "x": [
+       "κλέπτης"
+      ],
+      "y": [
+       "κλέπτης"
+      ],
+      "rarity": 6.21
+     }
+    ],
+    "ROOT": [
+     {
+      "item": "κλεπ",
+      "x": [
+       "κλέπτης"
+      ],
+      "y": [
+       "κλέπτης"
+      ],
+      "rarity": 5.8
+     }
+    ],
+    "FIELD": [
+     {
+      "item": "013004",
+      "x": [
+       "ἔρχεται"
+      ],
+      "y": [
+       "ἥξω",
+       "ἥξω"
+      ],
+      "rarity": 0.55
+     },
+     {
+      "item": "015006",
+      "x": [
+       "ἔρχεται"
+      ],
+      "y": [
+       "ἥξω",
+       "ἥξω"
+      ],
+      "rarity": 2.3
+     },
+     {
+      "item": "028001",
+      "x": [
+       "οἴδατε"
+      ],
+      "y": [
+       "γνῷς"
+      ],
+      "rarity": 2.38
+     },
+     {
+      "item": "029002",
+      "x": [
+       "οἴδατε"
+      ],
+      "y": [
+       "μνημόνευε"
+      ],
+      "rarity": 3.06
+     },
+     {
+      "item": "032001",
+      "x": [
+       "οἴδατε"
+      ],
+      "y": [
+       "ἤκουσας"
+      ],
+      "rarity": 2.35
+     },
+     {
+      "item": "037004",
+      "x": [
+       "Κυρίου"
+      ],
+      "y": [
+       "εἴληφας"
+      ],
+      "rarity": 1.56
+     },
+     {
+      "item": "057021",
+      "x": [
+       "κλέπτης"
+      ],
+      "y": [
+       "κλέπτης"
+      ],
+      "rarity": 4.48
+     },
+     {
+      "item": "067002",
+      "x": [
+       "ἡμέρα"
+      ],
+      "y": [
+       "ὥραν"
+      ],
+      "rarity": 1.44
+     },
+     {
+      "item": "067008",
+      "x": [
+       "ἡμέρα"
+      ],
+      "y": [
+       "ὥραν"
+      ],
+      "rarity": 2.44
+     },
+     {
+      "item": "067009",
+      "x": [
+       "ἡμέρα",
+       "νυκτὶ"
+      ],
+      "y": [
+       "ὥραν"
+      ],
+      "rarity": 2.44
+     }
+    ]
+   }
+  },
+  "πορνεία": {
+   "pair": [
+    "1TH 4:3",
+    "REV 2:21"
+   ],
+   "rank_direct": 2,
+   "rank_S": 2,
+   "contributions": {
+    "direct": {
+     "LEMMA": 8.5,
+     "ROOT": 10.419,
+     "FIELD": 1.56,
+     "PAIR": 24.661
+    },
+    "local_context": 0.235,
+    "global_context": 0.057,
+    "S_over_median_direct": 45.431
+   },
+   "witness": {
+    "LEMMA": [
+     {
+      "item": "πορνεια",
+      "x": [
+       "πορνείας"
+      ],
+      "y": [
+       "πορνείας"
+      ],
+      "rarity": 5.8
+     }
+    ],
+    "ROOT": [
+     {
+      "item": "θελ",
+      "x": [
+       "θέλημα"
+      ],
+      "y": [
+       "θέλει"
+      ],
+      "rarity": 3.44
+     },
+     {
+      "item": "πορν",
+      "x": [
+       "πορνείας"
+      ],
+      "y": [
+       "πορνείας"
+      ],
+      "rarity": 5.07
+     }
+    ],
+    "FIELD": [
+     {
+      "item": "013004",
+      "x": [
+       "ἐστιν",
+       "ἀπέχεσθαι"
+      ],
+      "y": [
+       "ἔδωκα"
+      ],
+      "rarity": 0.55
+     },
+     {
+      "item": "023007",
+      "x": [
+       "ἐστιν"
+      ],
+      "y": [
+       "ἔδωκα"
+      ],
+      "rarity": 0.75
+     },
+     {
+      "item": "025001",
+      "x": [
+       "θέλημα"
+      ],
+      "y": [
+       "θέλει"
+      ],
+      "rarity": 2.75
+     },
+     {
+      "item": "030004",
+      "x": [
+       "θέλημα"
+      ],
+      "y": [
+       "θέλει"
+      ],
+      "rarity": 3.09
+     },
+     {
+      "item": "053006",
+      "x": [
+       "ἁγιασμὸς"
+      ],
+      "y": [
+       "ἔδωκα"
+      ],
+      "rarity": 2.38
+     },
+     {
+      "item": "088036",
+      "x": [
+       "πορνείας"
+      ],
+      "y": [
+       "πορνείας"
+      ],
+      "rarity": 3.68
+     }
+    ],
+    "PAIR": [
+     [
+      "θελ",
+      "πορν"
+     ]
+    ]
+   }
+  }
+ }
+}

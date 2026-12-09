@@ -17,6 +17,17 @@ Lee, 2026-12-09 17:48: "no on the no bare lemma rule. its not that bade lemmas s
 
 Earlier wording of this section (5.19bg–bh: "no instrument reads bare lemmas"; "a word without a relation counts for nothing") is withdrawn by Lee's rulings above. A shared word with no other relation is a link (Ephesus in Ephesus).
 
+## The evidence contract (5.19bj)
+
+From the review Lee brought at 17:55 (ChatGPT), checked against the code before anything was changed. Governing sentence, adopted as the review gave it: **"An exploratory mapping preserves every supported correspondence, declares its detection coverage, and organizes the evidence through explicit, revisable weights. Context can change a correspondence's significance; its recorded witness remains inspectable."**
+
+1. **Levels kept apart.** Lexical correspondence (word, name, root, domain, opposed term); relational structure (co-occurrence, predication: doer and receiver); transformation (negation, role exchange, voice, opposite act), each labelled with what is kept and what changes; context (support from around).
+2. **Span and scale declared.** The verse is an address, not a boundary of admissibility. Each kind states the span at which it is detected (`links2.py` COVERAGE); what no kind yet sees (relations spanning verses as a unit, distributions, fusions, sequence, reciprocity) is stated.
+3. **Dependent evidence grouped.** LEX (LEMMA, ROOT, OPP, FIELD, PAIR) and FRM (the frame kinds) are dependency groups; a kind's weight is measured against the other group's context only, and against a block-shifted background (Revelation's verse order shifted by 37, 101, 173: local density kept, alignment broken).
+4. **Witnesses kept.** `witness(x, y)` returns the matched items with the Greek as printed, and for frames the transform with kept and changed. `contributions(x, y)` returns each direct kind's part and the two context parts separately.
+5. **Additive, bounded context.** S = Σ w_k B_k + λ_L C_L + λ_G C_G, each context bounded to [0, 1) and scaled to at most half the median direct link: context can raise a link; it cannot remove one.
+6. **Acceptance split.** Evidence preservation (named links and known transforms collected, retained, retrievable with witnesses) is the acceptance test. The working Paul–church assignment (5.19bf) is a development benchmark, not acceptance; transfer to relations not used in development is the next evidence.
+
 ## What is at the floor
 
 | level | what it joins | where | standing |

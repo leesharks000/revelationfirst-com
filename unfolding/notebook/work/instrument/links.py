@@ -1,4 +1,6 @@
-"""LINKS — exploratory mapping by all links, weighted by the emergent whole (custody 5.19bi).
+"""LINKS v0.1 — SUPERSEDED by links2.py (5.19bj): it fixed units, let dependent evidence support itself, flattened
+frame transforms and multiplied direct links by context. Kept as record.
+exploratory mapping by all links, weighted by the emergent whole (custody 5.19bi).
 Lee, 2026-12-09 17:47: "that would exclude Ephesus in Ephesus. that is not preserving relations - it is fixing a specific unit
 within which something counts as a relation, like the amish with technology. for exploratory mapping, we gather all links, and
 weight them differently. and the weight depends on the total emergent relations."
