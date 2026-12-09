@@ -171,6 +171,159 @@
 - **Order.** Revelation's loci in Thomas order: 1:1, 1:3, 17:6, 5:13 and 3:17, 7:13, 1:1, 14:5 and 20:12, 5:5, the letters, 8:5, 21:1 and 3:1, 4:11, 19:10 and 10:4, 2:14, 4:10, 6:4, 1:7, 21:6, 2:7 and 22:2, 18:2. Thomas opens on Revelation's opening (0, 1, 5). The rest moves between the letters, the throne, the seals and the close. No running excerpt.
 - **The first line answers the first line (0).** If 0 holds, the book is announced as Revelation's inversion before any saying is spoken.
 
+---
+
+## 21–40
+
+**21.** Mary asks what the disciples are like. Little children living in a field not theirs; the owners come, and they strip naked before them to give it back. If the householder knows the thief is coming he will watch; you, watch before the world, gird your loins with great power so the robbers find no way. When the fruit ripened he came quickly, sickle in hand, and reaped it. Whoever has ears. **[R]**
+- *Innocent:* Matt 24:43; Mark 4:29.
+- *Revelation:* 3:3–5 and 16:15 (thief, watching, garments, nakedness seen); 14:14–16 (the sickle in the hand, the harvest ripe); 22:12, ἔρχομαι ταχύ. **V** (BODY-MAP §3.1)
+- *Operation:* INVERT. The same four members are kept (thief, watch, garment, nakedness before eyes). Revelation keeps the garments so as not to be seen naked; Thomas's children strip before the owners. The harvest is KEEP, with "quickly" (ϩⲛ̄ ⲟⲩϭⲉⲡⲏ) answering ταχύ.
+- *Left over:* the field not theirs, and Mary as the asker.
+
+**22.** Jesus sees infants nursing: these are like those who enter the kingdom. Shall we enter as little ones? When you make the two one, the inside as the outside, the upper as the lower, the male and the female one; when you make eyes in place of an eye, a hand for a hand, a foot for a foot, an image for an image, then you will enter. **[new]**
+- *Innocent:* Mark 10:15; Gal 3:28; Eph 2:14–15.
+- *Revelation:* 1:13–16 (the son of man shown part by part: likeness, eyes, feet, right hand); 5:1 (written ἔσωθεν καὶ ὄπισθεν); 21:27, οὐ μὴ εἰσέλθῃ … εἰ μή; 12:2, 5 (the woman with child, the male child). **V** (BODY-MAP 4.17)
+- *Operation:* INWARD. Revelation shows a body member by member. Thomas makes one member by member, and the making is the condition of entry. Revelation's entry condition, being written in the Lamb's book (21:27), becomes a remaking of the body.
+- *Left over:* male and female one.
+
+**23.** I will choose you, one out of a thousand and two out of ten thousand, and they will stand as one single one. **[R]**
+- *Innocent:* Deut 32:30 (one chases a thousand).
+- *Revelation:* 7:4, the sealed, ἑκατὸν τεσσεράκοντα τέσσαρες χιλιάδες; 14:1–4, those bought from the earth, ἀπαρχή; 5:11, μυριάδες μυριάδων καὶ χιλιάδες χιλιάδων. **V**
+- *Operation:* DENARRATE (T3). The sealed number becomes an act of choosing, and the counted company stands as one.
+
+**24.** Show us the place where you are. Whoever has ears. There is light within a person of light, and it lights the whole world; if it does not shine, it is darkness. **[R]**
+- *Innocent:* Matt 6:22–23; John 14:2–5.
+- *Revelation:* 21:23, the city needs no sun, ἡ γὰρ δόξα τοῦ Θεοῦ ἐφώτισεν αὐτήν, καὶ ὁ λύχνος αὐτῆς τὸ Ἀρνίον; 21:24, the nations walk by its light; 22:5, νὺξ οὐκ ἔσται. **V**
+- *Operation:* INWARD. The place asked for is Revelation's city, whose light is not sun but glory and the Lamb. Thomas puts that light in a person and has it light the world, which is what the city's light does for the nations. The refrain sits in the middle, between the question and the answer.
+
+**25.** Love your brother as your soul; guard (ⲧⲏⲣⲉⲓ) him as the pupil of your eye.
+- *Innocent:* Lev 19:18; Deut 32:10 (the apple of the eye).
+- *Revelation:* 1:9, ὁ ἀδελφὸς ὑμῶν; τηρεῖν throughout (1:3; 3:10; 22:7). **V**
+- *Operation:* none located beyond one word. The Septuagint carries it.
+
+**26.** The mote in your brother's eye; the beam in yours; cast it out, then you will see. **[new]**
+- *Innocent:* Matt 7:3–5.
+- *Revelation:* 3:18, κολλούριον ἐγχρῖσαι τοὺς ὀφθαλμούς σου ἵνα βλέπῃς. **V** (BODY-MAP 4.6)
+- *Operation:* KEEP, as reading. The eye cleared in order to see stands in the verse of the white garments, in the Laodicea letter.
+- *Status:* thin. Matthew carries the saying.
+
+**27.** If you do not fast from the world, you will not find the kingdom; if you do not keep the sabbath as sabbath, you will not see the Father.
+- *Innocent:* the sabbath of Lev 23:32 (#1821).
+- *Revelation:* 18:4, Ἐξέλθατε ὁ λαός μου ἐξ αὐτῆς; 22:4, ὄψονται τὸ πρόσωπον αὐτοῦ. **V**
+- *Operation:* reading. Revelation's call out of the city and its sight of the face are set as conditions: fast from the world, then see the Father.
+- *Status:* weak. Revelation has no sabbath.
+
+**28.** I stood in the midst of the world and appeared to them in flesh. I found all of them drunk, none thirsty, and my soul was pained for them, because they are blind in their heart; they came empty and seek to leave empty; when they shake off their wine, then they will repent (ⲙⲉⲧⲁⲛⲟⲉⲓ). **[R]**
+- *Innocent:* John 1:14; Bar 3:38.
+- *Revelation:*
+  - 1:13 and 5:6, ἐν μέσῳ;
+  - 17:2, ἐμεθύσθησαν οἱ κατοικοῦντες τὴν γῆν ἐκ τοῦ οἴνου;
+  - 3:17, τυφλός;
+  - 22:17, ὁ διψῶν ἐρχέσθω;
+  - 9:21 and 16:9, 11, οὐ μετενόησαν.
+  - **V** (BODY-MAP 4.1)
+- *Operation:* KEEP and MODE.
+  - The figure in the midst is Revelation's, and the earth's dwellers drunk on the wine are Revelation's.
+  - The thirsty one invited to come is turned into none thirsty.
+  - Revelation's plagues end in "they did not repent". Thomas puts repentance in the future, after the wine is shaken off.
+- Five Revelation members in one saying. This is the densest saying so far.
+
+**29.** If the flesh came to be for the spirit, a wonder; if spirit for the body, a wonder of wonders. I marvel how this great wealth (ⲙⲛ̄ⲧⲣⲙ̄ⲙⲁⲟ) has come to dwell in this poverty (ⲙⲛ̄ⲧϩⲏⲕⲉ). **[new]**
+- *Innocent:* Philo on the soul in the body (#1821, T5).
+- *Revelation:* 2:9, Smyrna, Οἶδά σου … τὴν πτωχείαν, ἀλλὰ πλούσιος εἶ; 3:17, Laodicea, Πλούσιός εἰμι … καὶ οὐκ οἶδας ὅτι σὺ εἶ … πτωχός; 17:6–7, ἐθαύμασα … θαῦμα μέγα. **V**
+- *Operation:* INWARD. Revelation's two letters set wealth and poverty against each other in opposite directions: Smyrna is poor and rich, Laodicea says rich and is poor. Thomas puts both in one body, the wealth dwelling in the poverty, and marvels at it as the seer marvels.
+- *Note:* the rich/poor pair is the Laodicea configuration (3, 81, 110), now with Smyrna beside it.
+
+**30.** Where there are three gods, they are gods; where there are two or one, I am with that one. **[new]**
+- *Innocent:* Matt 18:20; P.Oxy. 1 differs. **M**
+- *Revelation:* 21:3, Ἰδοὺ ἡ σκηνὴ τοῦ Θεοῦ μετὰ τῶν ἀνθρώπων … καὶ αὐτὸς ὁ Θεὸς μετ’ αὐτῶν ἔσται. **V**
+- *Operation:* reading, weak. "With them", said of the city, becomes "with that one", said of the few.
+
+**31.** No prophet is accepted in his own village; no physician heals (ⲣ̄ ⲑⲉⲣⲁⲡⲉⲩⲉ) those who know him. **[new]**
+- *Innocent:* Mark 6:4; Luke 4:23–24.
+- *Revelation:* 11:10, the two prophets ἐβασάνισαν τοὺς κατοικοῦντας ἐπὶ τῆς γῆς, and the earth rejoices at their death; 22:2, the leaves εἰς θεραπείαν τῶν ἐθνῶν. **V**
+- *Operation:* reading. Prophet and healing stand together only in this saying; Revelation has its rejected prophets (11:10) and its healing (22:2) apart.
+- *Status:* weak. The Synoptics carry it.
+
+**32.** A city built on a high mountain and fortified cannot fall, nor can it be hidden. **[R]**
+- *Innocent:* Matt 5:14.
+- *Revelation:* 21:10, ἐπὶ ὄρος μέγα καὶ ὑψηλόν … τὴν πόλιν; 21:12, τεῖχος μέγα καὶ ὑψηλόν; 14:8 and 18:2, Ἔπεσεν ἔπεσεν Βαβυλών; 6:15–16, the kings hide. **V**
+- *Operation:* KEEP and INVERT.
+  - Matthew has the city on a hill that cannot be hidden.
+  - Thomas adds two things Matthew lacks: "fortified" (Revelation's wall) and "cannot fall" (against Revelation's fallen city).
+  - Revelation has two cities, one on the high mountain with its great wall and one that falls. Thomas's single city is the first, defined against the second.
+
+**33.** What you hear in your ear, proclaim on your housetops. No one lights a lamp and puts it under a basket or in a hidden place, but on the lampstand (ⲗⲩⲭⲛⲓⲁ), so that all who go in and come out will see its light. **[new]**
+- *Innocent:* Matt 10:27; Mark 4:21; Luke 11:33.
+- *Revelation:*
+  - 1:12, 20, the seven λυχνίαι;
+  - 2:5, κινήσω τὴν λυχνίαν σου;
+  - 21:24–25, the nations walk by its light, and its gates are never shut;
+  - 3:12, ἔξω οὐ μὴ ἐξέλθῃ ἔτι.
+  - **V**
+- *Operation:* KEEP (the lampstand: BODY-MAP's earlier note) and INVERT. The ear is the letters' ear. Revelation's lampstand can be removed (2:5), and the conqueror will not go out again (3:12). Thomas's lampstand is where the light is set, for all who go in and come out.
+
+**34.** If a blind person leads a blind person, both fall into a pit.
+- *Innocent:* Matt 15:14.
+- *Revelation:* 3:17, τυφλός. **V**
+- *Operation:* none beyond one word. Synoptic.
+
+**35.** No one can enter the strong one's (ⲡϫⲱⲱⲣⲉ) house and take it by force unless they bind his hands; then they will plunder his house. **[new]**
+- *Innocent:* Mark 3:27.
+- *Revelation:* 20:2–3, ἐκράτησεν τὸν δράκοντα … καὶ ἔδησεν αὐτὸν χίλια ἔτη … καὶ ἔκλεισεν καὶ ἐσφράγισεν; 5:2, 10:1 and 18:21, ἄγγελος ἰσχυρός. **V**
+- *Operation:* DENARRATE, as reading. Revelation's binding of the dragon is a scene. Mark and Thomas make it a maxim: bind the strong one, then take his house.
+- *Left over:* Thomas binds the hands. Mark binds the strong one.
+- *Status:* Mark carries the saying. Revelation carries the scene behind it.
+
+**36.** Do not be anxious from morning to evening and evening to morning about what you will wear.
+- *Innocent:* Matt 6:25, 28; P.Oxy. 655 is longer. **M**
+- *Revelation:* the garment axis (BODY-MAP §3); 4:8 and 14:11, day and night. **V**
+- *Operation:* none located as a lock (BODY-MAP 3.7). It belongs to the garment axis, which runs straight into 37.
+
+**37.** When will you appear to us, and when will we see you? When you strip without shame, take your garments and put them under your feet like little children and trample them, then you will see the son of the living one and not fear. **[R]**
+- *Revelation:* 3:17–18; 16:15; 1:7, 13–18. **V** (BODY-MAP §3.2)
+- *Operation:* INVERT. The correction of a Revelation-shaped question (R2). Garment, shame, feet, the son seen, fear: all five are kept, and the valence is turned. 36 and 37 stand together: what you will wear, then what you take off.
+
+**38.** Many times you desired to hear these words I speak to you, and you have no other from whom to hear them. Days will come when you will seek me and not find me. **[new]**
+- *Innocent:* Matt 13:17; John 7:34.
+- *Revelation:* 1:3, οἱ ἀκούοντες τοὺς λόγους; 9:6, ζητήσουσιν οἱ ἄνθρωποι τὸν θάνατον καὶ οὐ μὴ εὑρήσουσιν αὐτόν, καὶ ἐπιθυμήσουσιν. **V**
+- *Operation:* KEEP. Revelation 9:6 has the days (ἐν ταῖς ἡμέραις ἐκείναις), the seeking that does not find, and the desiring (ἐπιθυμήσουσιν), in one verse. Thomas has the desiring (ⲉⲡⲓⲑⲩⲙⲉⲓ), the days that will come, and the seeking that does not find, in one saying. What is not found is turned from death to the speaker.
+
+**39.** The Pharisees and scribes have taken the keys of knowledge and hidden them; they did not go in and did not let those who wish to go in. Be wise as serpents and innocent as doves. **[new]**
+- *Innocent:* Luke 11:52; Matt 23:13; Matt 10:16.
+- *Revelation:*
+  - 3:7, ὁ ἔχων τὴν κλεῖν Δαυείδ, ὁ ἀνοίγων καὶ οὐδεὶς κλείσει;
+  - 3:8, θύραν ἠνεῳγμένην;
+  - 1:18 and 20:1, the keys;
+  - 12:9 and 20:2, ὁ ὄφις ὁ ἀρχαῖος … ὁ πλανῶν;
+  - 21:27, who will not go in.
+  - **V**
+- *Operation:* INVERT. Revelation's key-holder opens and none can shut. Thomas's key-holders shut and none can go in. Revelation's serpent is the deceiver, Thomas's is the model of wisdom.
+
+**40.** A vine has been planted outside the Father; since it is not strong it will be pulled up by its root and perish. **[new]**
+- *Innocent:* Matt 15:13.
+- *Revelation:* 14:18–19, τρύγησον τοὺς βότρυας τῆς ἀμπέλου τῆς γῆς … καὶ ἐτρύγησεν τὴν ἄμπελον τῆς γῆς καὶ ἔβαλεν εἰς τὴν ληνὸν τοῦ θυμοῦ. **V**
+- *Operation:* KEEP. A vine judged and removed. Revelation's is the vine of the earth, harvested into the winepress. Thomas's is the vine planted outside the Father, uprooted. Matthew has a plant (φυτεία), not a vine. The vine is Revelation's.
+
+---
+
+## Tally after 0–40
+
+- **41 units read.**
+- **21–40:**
+  - With a Revelation operation: 15. Already **[R]**: 21, 23, 24, 28, 32, 37. New: 22, 26, 29, 33, 35, 38, 39, 40, and 30 (weak).
+  - Weak or one word: 25, 27, 30, 31, 34.
+  - On the garment axis but not a lock: 36.
+- **0–40 together:** 33 units with a Revelation operation, of which 14 are new by reading.
+- **The sharpest finds of 21–40, each with a member the Synoptic parallel lacks and Revelation has:**
+  - 38: Revelation 9:6 holds the days, the seeking that does not find, and the desire, in one verse.
+  - 40: a vine, where Matthew has a plant.
+  - 32: fortified and cannot fall, where Matthew has neither.
+  - 28: five Revelation members in one saying.
+  - 29: Smyrna and Laodicea folded into one body.
+- **Order.** Revelation's loci for 21–40: 3:3 and 16:15; 1:13 and 5:1; 7:4; 21:23; 1:9; 3:18; 18:4; 1:13 and 17:2; 2:9 and 3:17; 21:3; 11:10 and 22:2; 21:10; 1:12 and 2:5; 3:17; 20:2; garments; 3:17 and 1:13; 9:6; 3:7; 14:18. The letters recur through the run (Sardis, Laodicea, Smyrna, Philadelphia, Ephesus), and the close and the city come in among them. Laodicea (3:17–18) stands at 26, 28, 29, 34 and 37.
+
 ## Next
 
-21–40, then on to 114 in order. The letter to Laodicea, as one configuration (3, 37, 81, 108, 110), is read when 81 is reached.
+41–60. The Laodicea letter as one configuration (3, 26, 28, 29, 34, 37, 81, 108, 110) is read when 81 is reached.
