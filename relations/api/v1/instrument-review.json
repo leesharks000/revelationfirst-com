@@ -1,0 +1,322 @@
+{
+  "schema": "RF-INSTRUMENT-REVIEW/1",
+  "version": "0.1",
+  "date": "2026-12-09",
+  "sourceCommit": "a3a4711ecc8f6921cbabff938131e7fe0504ed59",
+  "dataRelease": "0.12.20",
+  "introduction": "/relations/introduction/",
+  "report": "/relations/INSTRUMENT-REVIEW-2026-12-09.md",
+  "standing": "Dated source/data and workplan review. No new literary records, experimental observations, seals or historical reruns.",
+  "counts": {
+    "registeredWorkNodes": 1176,
+    "passageRecords": 11348,
+    "uniquePassageRecords": 11348,
+    "indexedWorkNodes": 198,
+    "scholarshipEntries": 517,
+    "scholarlyRecordTags": 2280,
+    "textFiles": 322,
+    "workResourceIds": 65,
+    "combinedMethodsRecords": 5084,
+    "methodsDatasetProjections": 37
+  },
+  "countVerification": {
+    "passageUnion": "Object-key union across the base index and six catalogued extensions: 11348 unique records and 198 work keys.",
+    "methods": "Base plus three shards: 5084 observations with unique IDs and 37 experiment projections with unique IDs.",
+    "scholarship": "517 source keys and 2280 record-tag keys.",
+    "workRegistry": "1176 reported by current catalog; model membership controls previously passed.",
+    "resourceIndex": "65 work IDs with indexed custody/methods/architecture resources.",
+    "noIndependenceClaim": true
+  },
+  "sourceDrift": {
+    "projectedCustody": {
+      "relationRows": 112,
+      "browseRecords": 122,
+      "sourceBlob": "d5bbc659d0a617fd3eec414b4592e25a49e75f05"
+    },
+    "currentCustody": {
+      "relationRows": 149,
+      "sourceBlob": "8f1af47fe35c980f72030ca8c53760dae2f18add",
+      "sourceCommit": "a3a4711ecc8f6921cbabff938131e7fe0504ed59"
+    },
+    "standing": "Current notebook has advanced beyond the pinned projection; the difference is not counted as new passage evidence."
+  },
+  "architectureDrift": {
+    "display": "RF-SPATIAL-2026-12-09 revision 2: quadrants, four received east groups, three open positions and three unassigned candidate works.",
+    "newerWorkingFormulation": "/unfolding/notebook/work/custody/UNFINISHED-ORIGINAL-v0.2.md",
+    "standing": "E6, voice-based branch interpretation, Gospel poles and movement remain separate research proposals; not promoted to displayed or tested facts."
+  },
+  "newResearch": [
+    {
+      "id": "E6-CH-01",
+      "source": "/unfolding/notebook/work/custody/explore/t1-results.json",
+      "standing": "Source-reported sealed test; saved result inspected, experiment not rerun here.",
+      "S1": {
+        "rank": 1514,
+        "assignments": 2520,
+        "pass": false
+      },
+      "S2": {
+        "rank": 1317,
+        "assignments": 2520,
+        "pass": false
+      },
+      "gate": "Top 5 percent, rank <=126.",
+      "indexedInCombinedMethods": false
+    },
+    {
+      "id": "UNIT-CAL-01",
+      "source": "/unfolding/notebook/work/custody/explore/cal01-results.json",
+      "standing": "Arithmetic audit of saved JSON; not an experiment rerun",
+      "families": [
+        {
+          "id": "F1",
+          "windows": 3,
+          "declaredWindows": 3,
+          "A": 3,
+          "declaredA": 3,
+          "S1": 3,
+          "declaredS1": 3,
+          "pass": true
+        },
+        {
+          "id": "F2",
+          "windows": 2,
+          "declaredWindows": 2,
+          "A": 1,
+          "declaredA": 1,
+          "S1": 2,
+          "declaredS1": 2,
+          "pass": false
+        },
+        {
+          "id": "F3",
+          "windows": 3,
+          "declaredWindows": 3,
+          "A": 2,
+          "declaredA": 2,
+          "S1": 3,
+          "declaredS1": 3,
+          "pass": false
+        },
+        {
+          "id": "F4",
+          "windows": 3,
+          "declaredWindows": 3,
+          "A": 2,
+          "declaredA": 2,
+          "S1": 2,
+          "declaredS1": 2,
+          "pass": false
+        },
+        {
+          "id": "F5",
+          "windows": 10,
+          "declaredWindows": 10,
+          "A": 8,
+          "declaredA": 8,
+          "S1": 8,
+          "declaredS1": 8,
+          "pass": true
+        }
+      ],
+      "totals": {
+        "windows": 21,
+        "A": 16,
+        "S1": 18
+      },
+      "calibrated": false,
+      "notebookReported": {
+        "A": 22,
+        "windows": 31,
+        "S1EpistolaryHits": 18,
+        "S1EpistolaryWindows": 21
+      },
+      "indexedInCombinedMethods": false,
+      "action": "Resolve human-summary versus JSON count discrepancy before typed ingestion; retain original source, source-reported numbers and corrected arithmetic as distinct records."
+    },
+    {
+      "id": "UNIT-CAL-02",
+      "source": "/unfolding/notebook/work/custody/explore/cal02-results.json",
+      "standing": "Source-reported sealed calibration on new declared families; saved rows recounted; experiment and seal chronology not rerun here.",
+      "statistic": "A2 = (obs - exp) / sqrt(exp + 1)",
+      "gate": "Pooled >=70% and at least 3 of 4 families each >=60%; a different prespecified rule from UNIT-CAL-01.",
+      "families": [
+        {
+          "id": "G1",
+          "windows": 4,
+          "hits": 2,
+          "pass": false
+        },
+        {
+          "id": "G2",
+          "windows": 5,
+          "hits": 5,
+          "pass": true
+        },
+        {
+          "id": "G3",
+          "windows": 12,
+          "hits": 8,
+          "pass": true
+        },
+        {
+          "id": "G4",
+          "windows": 9,
+          "hits": 9,
+          "pass": true
+        }
+      ],
+      "totals": {
+        "windows": 30,
+        "hits": 24
+      },
+      "calibrated": true,
+      "indexedInCombinedMethods": false
+    },
+    {
+      "id": "E6-CH-02",
+      "source": "/unfolding/notebook/work/custody/explore/cal02-results.json",
+      "standing": "Source-reported sealed application after UNIT-CAL-02 gate passed; result inspected, not rerun here.",
+      "rank": 1670,
+      "assignments": 2520,
+      "pass": false,
+      "gate": "Top 5 percent, rank <=126.",
+      "scope": "Five E6 name-to-church assignments under calibrated A2 unit-level measurement; not all finer-grained literary or voice operations.",
+      "indexedInCombinedMethods": false
+    }
+  ],
+  "verification": {
+    "previousLiveDesktop": "Recorded in explorer/WORKING-MODEL.md: home/nav, graph selection, search, zoom, dragging/reset, evidence layers, candidate links and fullscreen fallback.",
+    "thisReview": "Repository-pinned data unions, uniqueness, source-version comparison and saved-result arithmetic.",
+    "stillOpen": [
+      "Mobile behavior",
+      "Full native-reader remote CORS/hash/annotation interactions",
+      "All-route deployment acceptance",
+      "Independent reader execution and historical experiment reproduction"
+    ]
+  },
+  "nextQueue": [
+    {
+      "task": "Reconcile fresh custody/test source summaries and ingest E6-CH-01, UNIT-CAL-01, UNIT-CAL-02 and E6-CH-02 with their distinct gates, failures, calibration and provenance; keep new architecture proposals separate",
+      "areas": [
+        "WP1",
+        "WP5",
+        "WP6",
+        "WP7"
+      ]
+    },
+    {
+      "task": "Extend historical-collection work indexing and exact classical-source/edition links; retain unresolved identities",
+      "areas": [
+        "WP3",
+        "WP5",
+        "WP7"
+      ]
+    },
+    {
+      "task": "Complete native-reader remote source and mobile acceptance, then remaining structural browsing/export gaps",
+      "areas": [
+        "WP4",
+        "WP7"
+      ]
+    },
+    {
+      "task": "Consolidate calibrated unit-level measurement and define branch/voice/movement outcomes with appropriate controls before further architecture execution seals",
+      "areas": [
+        "WP5",
+        "WP6"
+      ]
+    },
+    {
+      "task": "Continue Philo locus adjudication, independent collation, raw access/exposure recovery and missing historical rerun inputs",
+      "areas": [
+        "WP3",
+        "WP4",
+        "WP5"
+      ]
+    }
+  ],
+  "interfaceProgressMarkdown": "## Interface 0.12.21 — working model foregrounded (9 December 2026)\n\nThe home page now introduces the instrument before the expanded thesis discussion, and the primary masthead has a dedicated Relations tab. The instrument opens on a large spatial map, ahead of evidence filters and comparison tools. Pessoagraph was inspected as a reference for graph prominence, search, and node details.\n\nThe default model nests Thomas inside Revelation; places seven Pauline church-address groups west and four received Catholic author-name groups plus three empty positions east; gives the Gospels four quadrants; and surrounds the frame with expandable traditions. Barnabas, Philip, and Hebrews are separate, unassigned possibilities. North/south Gospel placement remains a display choice. The full 1,176-work registry is reachable through map groups or search.\n\nChecks completed before publication: model membership covers each registered work exactly once; seven west groups contain nine letters; four received east groups contain seven letters; three empty positions have no works; all three candidate works resolve; Thomas is enclosed by Revelation; all initial labels fit the map bounds; relation projection retains individual counts and lens names; no empty-position edges are fabricated. JavaScript syntax and unique HTML IDs pass. Graph precedes filters in document order. Live desktop verification passed after correcting an initial detail-panel reference: home entrance, source loading, Thomas selection, Philo search, empty positions, zoom, drag/reset, whole-work layer and relation visibility. A full-window fallback supplements native fullscreen. Details are in `explorer/WORKING-MODEL.md`.\n\nNo passage/methods observations were added; no frozen architecture packet or forecast was changed. The visual model and current research architecture scope are separately identified in the interface notes.\n",
+  "sourceFiles": [
+    {
+      "path": "relations/api/v1/catalog.json",
+      "gitBlob": "d4ff3f027d0b1cf84403f08a473e3b3c5ff3b599"
+    },
+    {
+      "path": "relations/api/v1/passage-index.json",
+      "gitBlob": "52db75610514ab5b428283111c4e2f621c30b9b6"
+    },
+    {
+      "path": "relations/api/v1/antioch-relations.json",
+      "gitBlob": "70b2721e23c8f4bd288e39dbc50f72ce34c3508b"
+    },
+    {
+      "path": "relations/api/v1/walt-relations.json",
+      "gitBlob": "1a829d57cdf8f819b3c9a7d2f74633cc44a38137"
+    },
+    {
+      "path": "relations/api/v1/public-derivations.json",
+      "gitBlob": "666e25c9fc292271d59d9b706a4359117c9d9f87"
+    },
+    {
+      "path": "relations/api/v1/extended-lexical.json",
+      "gitBlob": "d410cf8eaa710c463d249de9dc150f69a059282c"
+    },
+    {
+      "path": "relations/api/v1/extended-scrolls.json",
+      "gitBlob": "18cd82ee62f80574dde73bbf78cfddbe30dffd93"
+    },
+    {
+      "path": "relations/api/v1/body-custody-relations.json",
+      "gitBlob": "8f96d46383aa95e73c6372f1d625100bad9ad928"
+    },
+    {
+      "path": "relations/api/v1/methods.json",
+      "gitBlob": "3f00b7bb8b71747a53a83d70c706116992052329"
+    },
+    {
+      "path": "relations/api/v1/methods-foreclosure-shard.json",
+      "gitBlob": "cb700cca1543a2cf45c2f13c8591c9e5d86201e9"
+    },
+    {
+      "path": "relations/api/v1/methods-ranking-shard.json",
+      "gitBlob": "0ed792cb7a41b44313aa5c0f9116e3c8010735a9"
+    },
+    {
+      "path": "relations/api/v1/methods-access-shard.json",
+      "gitBlob": "b5efdf1ef5b5b0e12959890321333d38352bf7e5"
+    },
+    {
+      "path": "relations/api/v1/scholarship.json",
+      "gitBlob": "51f6b6c6415c7a9f2ffd8649deb708dc6568e0a1"
+    },
+    {
+      "path": "relations/api/v1/work-resource-index.json",
+      "gitBlob": "0b3997f8ce858f59df285f5aac9e68a0c28a259e"
+    },
+    {
+      "path": "relations/api/v1/custody-ledger.json",
+      "gitBlob": "eb04eb2fcb12ec9918192450b3f1354e8982ba4c"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/CUSTODY-RELATIONS.md",
+      "gitBlob": "8f1af47fe35c980f72030ca8c53760dae2f18add"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/explore/t1-results.json",
+      "gitBlob": "ab61ab35371745d6abbcb08f6d2e6f86ffe6ece1"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/explore/cal01-results.json",
+      "gitBlob": "24c092248abb93627621645e117a53197edfe860"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/explore/cal02-results.json",
+      "gitBlob": "0d51e0bc471ec1fdee95b3b4c3b83daaf3c89515"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/explore/cal02.py",
+      "gitBlob": "a0517fc77e179805fcd82bf77b606c21d5d24938"
+    }
+  ]
+}

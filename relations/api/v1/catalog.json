@@ -135,7 +135,12 @@
     "methodsWorkIndexBuilder": "/relations/api/v1/build-methods-work-index.py",
     "workResources": "/relations/api/v1/work-resource-index.json",
     "workResourceBrowser": "/relations/work-index/",
-    "workResourceBuilder": "/relations/api/v1/build-work-resource-index.py"
+    "workResourceBuilder": "/relations/api/v1/build-work-resource-index.py",
+    "introduction": "/relations/introduction/",
+    "introductionSource": "/relations/INTRODUCTION.md",
+    "instrumentReview": "/relations/api/v1/instrument-review.json",
+    "instrumentReviewHuman": "/relations/INSTRUMENT-REVIEW-2026-12-09.md",
+    "currentWorkingFormulation": "/unfolding/notebook/work/custody/UNFINISHED-ORIGINAL-v0.2.md"
   },
   "sources": [
     {

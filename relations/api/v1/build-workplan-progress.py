@@ -177,6 +177,24 @@ def build():
       rows[6]['thisTranche']='Actual-data index and source/provenance controls pass; new page syntax/element checks pass, browser/mobile/deployed acceptance remains open'
       rows[6]['evidence'].extend(['/relations/custody/','/relations/work-index/','/relations/api/v1/custody-scope-indexing-controls.json'])
       checkpoint['nextQueue']=[{'task':'Extend historical-collection work indexing and exact classical-source links; retain unresolved identities','areas':['WP3','WP5','WP7']},{'task':'Verify deployed readers, network/source hashes and mobile interactions','areas':['WP7']},{'task':'Develop and calibrate outcome-specific architecture measurement before a new execution seal; independent inputs remain required','areas':['WP5','WP6']},{'task':'Adjudicate Philo historical loci and new custody source claims; continue independent edition/image checks','areas':['WP3','WP4']},{'task':'Further raw access/exposure recovery, source-fidelity study and missing historical rerun inputs','areas':['WP5']}]
+    review_path=ROOT/'relations/api/v1/instrument-review.json'
+    if review_path.exists():
+      review=json.loads(review_path.read_text())
+      assert review['counts']['uniquePassageRecords']==checkpoint['counts']['passageEvidenceRecords']
+      assert review['counts']['combinedMethodsRecords']==checkpoint['counts']['decemberMethodsRecords']
+      checkpoint['latestReview']={k:review[k] for k in ['date','version','sourceCommit','dataRelease','introduction','report','sourceDrift','architectureDrift','verification']}
+      checkpoint['latestReview']['machineReview']='/relations/api/v1/instrument-review.json'
+      checkpoint['latestReview']['researchIntake']=[{'id':r['id'],'indexedInCombinedMethods':r['indexedInCombinedMethods'],'standing':r['standing']} for r in review['newResearch']]
+      checkpoint['interfaceProgressMarkdown']=review.get('interfaceProgressMarkdown','')
+      checkpoint['nextQueue']=review['nextQueue']
+      rows[0]['openAcceptance'].append('Current custody source has advanced beyond its pinned projection; refresh with exact revision correspondence')
+      rows[4]['openAcceptance'].insert(0,'Reconcile UNIT-CAL-01 summary counts and ingest all four new E6/calibration identities; retain distinct gates, failures and source versions')
+      rows[4]['evidence'].append('/relations/api/v1/instrument-review.json')
+      rows[6]['state']='live-desktop-graph-verified; native-mobile-and-all-route-acceptance-open'
+      rows[6]['verifiedOrSeated'].append('Graph-first interface and dedicated home/nav entrance; recorded live desktop checks for search/selection, zoom, drag/reset, source layers and fullscreen fallback')
+      rows[6]['verifiedOrSeated'].append('Standalone instrument introduction and dated source/data review implemented')
+      rows[6]['evidence'].extend(['/relations/introduction/','/relations/INTRODUCTION.md','/relations/explorer/WORKING-MODEL.md','/relations/INSTRUMENT-REVIEW-2026-12-09.md'])
+      rows[6]['thisTranche']='Latest review distinguishes indexed release, live desktop interface checks, newer source/tests awaiting intake and open native/mobile acceptance'
     return checkpoint
 
 
@@ -191,6 +209,14 @@ def markdown(p):
       'Four bounded code repairs reproduced; one unresolved koronis normalization probe. These are engineering checks, not historical corpus reruns. Three of five facing-seat manifest entries verified; two original XML entries and printed-edition checks remain open.','',
       '## Next queue','']
     out += [f"{i}. {x['task']} ({', '.join(x['areas'])})." for i,x in enumerate(p['nextQueue'],1)]
+    if p.get('interfaceProgressMarkdown'):
+      out+=['',p['interfaceProgressMarkdown'].strip()]
+    if p.get('latestReview'):
+      r=p['latestReview']
+      out+=['','## Latest instrument review — '+r['date'],'',
+        '[Read the introduction]('+r['introduction']+') · [Dated status review]('+r['report']+') · [Machine review]('+r['machineReview']+')','',
+        'The indexed data release remains v'+r['dataRelease']+'. The newer custody notebook and formulation are ahead of that projection. E6-CH-01, UNIT-CAL-01, UNIT-CAL-02 and E6-CH-02 remain outside the combined methods records; source-summary arithmetic must be reconciled before intake. UNIT-CAL-02 passes its own revised calibration gate and E6-CH-02 fails the predicted assignment. Original failure flags are retained.','',
+        'Live desktop checks for the graph are recorded separately from open native-reader, remote-source, mobile and all-route acceptance. The revised next queue above is the instrument development queue; the working formulation keeps its own research sequence.']
     return '\n'.join(out)+'\n'
 
 

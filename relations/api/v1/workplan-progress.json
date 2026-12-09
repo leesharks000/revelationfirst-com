@@ -28,7 +28,8 @@
       "openAcceptance": [
         "Refresh inventories as new sources enter",
         "Resolve current successor of registry-marked superseded notebook editions",
-        "Preserve source, projection, design, outcome and interpretation distinctions"
+        "Preserve source, projection, design, outcome and interpretation distinctions",
+        "Current custody source has advanced beyond its pinned projection; refresh with exact revision correspondence"
       ],
       "evidence": [
         "/relations/inventory/ingestion-v0.8.json",
@@ -129,6 +130,7 @@
         "Combined methods records now indexed by explicit participant, reported locus or declared experiment scope; source payloads unchanged"
       ],
       "openAcceptance": [
+        "Reconcile UNIT-CAL-01 summary counts and ingest all four new E6/calibration identities; retain distinct gates, failures and source versions",
         "46 of 60 cohort-v0.2 families have no raw-access batch in the inspected inventory; source bodies and exposures still require review",
         "First-turn/source-proposition eligibility and independent blind outcome scoring remain unrun",
         "Recover 61 cross-author and 23 within-author null pairs and leak script",
@@ -145,7 +147,8 @@
         "/relations/api/v1/dss-event-coverage.json",
         "/relations/api/v1/september-authorship.json",
         "/relations/architecture-tests/v0.2/seal.json",
-        "/relations/api/v1/methods-work-index.json"
+        "/relations/api/v1/methods-work-index.json",
+        "/relations/api/v1/instrument-review.json"
       ],
       "thisTranche": "Repaired shard participant preservation and rebuilt all work links; counts remain 5084 records / 37 dataset projections"
     },
@@ -178,12 +181,14 @@
     {
       "id": "WP7",
       "area": "Public browsing and verification",
-      "state": "data-and-navigation-present; live-mobile-verification-open",
+      "state": "live-desktop-graph-verified; native-mobile-and-all-route-acceptance-open",
       "verifiedOrSeated": [
         "Catalog and methods landing page expose separate historical collections",
         "Durable workplan progress JSON and Markdown added",
         "Native passage reader linked from atlas, with source terms and explicit Scrolls opt-in",
-        "Current custody browser and 65-work resource index implemented; methods scope links can be excluded"
+        "Current custody browser and 65-work resource index implemented; methods scope links can be excluded",
+        "Graph-first interface and dedicated home/nav entrance; recorded live desktop checks for search/selection, zoom, drag/reset, source layers and fullscreen fallback",
+        "Standalone instrument introduction and dated source/data review implemented"
       ],
       "openAcceptance": [
         "Extend indexing to historical collections outside combined methods and resolve unregistered named-source identities",
@@ -199,9 +204,13 @@
         "/relations/api/v1/native-browser-controls.json",
         "/relations/custody/",
         "/relations/work-index/",
-        "/relations/api/v1/custody-scope-indexing-controls.json"
+        "/relations/api/v1/custody-scope-indexing-controls.json",
+        "/relations/introduction/",
+        "/relations/INTRODUCTION.md",
+        "/relations/explorer/WORKING-MODEL.md",
+        "/relations/INSTRUMENT-REVIEW-2026-12-09.md"
       ],
-      "thisTranche": "Actual-data index and source/provenance controls pass; new page syntax/element checks pass, browser/mobile/deployed acceptance remains open"
+      "thisTranche": "Latest review distinguishes indexed release, live desktop interface checks, newer source/tests awaiting intake and open native/mobile acceptance"
     }
   ],
   "counts": {
@@ -365,7 +374,16 @@
   },
   "nextQueue": [
     {
-      "task": "Extend historical-collection work indexing and exact classical-source links; retain unresolved identities",
+      "task": "Reconcile fresh custody/test source summaries and ingest E6-CH-01, UNIT-CAL-01, UNIT-CAL-02 and E6-CH-02 with their distinct gates, failures, calibration and provenance; keep new architecture proposals separate",
+      "areas": [
+        "WP1",
+        "WP5",
+        "WP6",
+        "WP7"
+      ]
+    },
+    {
+      "task": "Extend historical-collection work indexing and exact classical-source/edition links; retain unresolved identities",
       "areas": [
         "WP3",
         "WP5",
@@ -373,28 +391,24 @@
       ]
     },
     {
-      "task": "Verify deployed readers, network/source hashes and mobile interactions",
+      "task": "Complete native-reader remote source and mobile acceptance, then remaining structural browsing/export gaps",
       "areas": [
+        "WP4",
         "WP7"
       ]
     },
     {
-      "task": "Develop and calibrate outcome-specific architecture measurement before a new execution seal; independent inputs remain required",
+      "task": "Consolidate calibrated unit-level measurement and define branch/voice/movement outcomes with appropriate controls before further architecture execution seals",
       "areas": [
         "WP5",
         "WP6"
       ]
     },
     {
-      "task": "Adjudicate Philo historical loci and new custody source claims; continue independent edition/image checks",
+      "task": "Continue Philo locus adjudication, independent collation, raw access/exposure recovery and missing historical rerun inputs",
       "areas": [
         "WP3",
-        "WP4"
-      ]
-    },
-    {
-      "task": "Further raw access/exposure recovery, source-fidelity study and missing historical rerun inputs",
-      "areas": [
+        "WP4",
         "WP5"
       ]
     }
@@ -402,5 +416,65 @@
   "architectureStatus": {
     "FRAME-PAIR-01": "Entity/outcome scope revised; old v0.2 seal retained and reader execution held; revised measurement/calibration/execution seal still outstanding",
     "AD-PRED-01": "retrospective packet seal complete; prospective held-out/calibrated test unsealed"
-  }
+  },
+  "latestReview": {
+    "date": "2026-12-09",
+    "version": "0.1",
+    "sourceCommit": "a3a4711ecc8f6921cbabff938131e7fe0504ed59",
+    "dataRelease": "0.12.20",
+    "introduction": "/relations/introduction/",
+    "report": "/relations/INSTRUMENT-REVIEW-2026-12-09.md",
+    "sourceDrift": {
+      "projectedCustody": {
+        "relationRows": 112,
+        "browseRecords": 122,
+        "sourceBlob": "d5bbc659d0a617fd3eec414b4592e25a49e75f05"
+      },
+      "currentCustody": {
+        "relationRows": 149,
+        "sourceBlob": "8f1af47fe35c980f72030ca8c53760dae2f18add",
+        "sourceCommit": "a3a4711ecc8f6921cbabff938131e7fe0504ed59"
+      },
+      "standing": "Current notebook has advanced beyond the pinned projection; the difference is not counted as new passage evidence."
+    },
+    "architectureDrift": {
+      "display": "RF-SPATIAL-2026-12-09 revision 2: quadrants, four received east groups, three open positions and three unassigned candidate works.",
+      "newerWorkingFormulation": "/unfolding/notebook/work/custody/UNFINISHED-ORIGINAL-v0.2.md",
+      "standing": "E6, voice-based branch interpretation, Gospel poles and movement remain separate research proposals; not promoted to displayed or tested facts."
+    },
+    "verification": {
+      "previousLiveDesktop": "Recorded in explorer/WORKING-MODEL.md: home/nav, graph selection, search, zoom, dragging/reset, evidence layers, candidate links and fullscreen fallback.",
+      "thisReview": "Repository-pinned data unions, uniqueness, source-version comparison and saved-result arithmetic.",
+      "stillOpen": [
+        "Mobile behavior",
+        "Full native-reader remote CORS/hash/annotation interactions",
+        "All-route deployment acceptance",
+        "Independent reader execution and historical experiment reproduction"
+      ]
+    },
+    "machineReview": "/relations/api/v1/instrument-review.json",
+    "researchIntake": [
+      {
+        "id": "E6-CH-01",
+        "indexedInCombinedMethods": false,
+        "standing": "Source-reported sealed test; saved result inspected, experiment not rerun here."
+      },
+      {
+        "id": "UNIT-CAL-01",
+        "indexedInCombinedMethods": false,
+        "standing": "Arithmetic audit of saved JSON; not an experiment rerun"
+      },
+      {
+        "id": "UNIT-CAL-02",
+        "indexedInCombinedMethods": false,
+        "standing": "Source-reported sealed calibration on new declared families; saved rows recounted; experiment and seal chronology not rerun here."
+      },
+      {
+        "id": "E6-CH-02",
+        "indexedInCombinedMethods": false,
+        "standing": "Source-reported sealed application after UNIT-CAL-02 gate passed; result inspected, not rerun here."
+      }
+    ]
+  },
+  "interfaceProgressMarkdown": "## Interface 0.12.21 — working model foregrounded (9 December 2026)\n\nThe home page now introduces the instrument before the expanded thesis discussion, and the primary masthead has a dedicated Relations tab. The instrument opens on a large spatial map, ahead of evidence filters and comparison tools. Pessoagraph was inspected as a reference for graph prominence, search, and node details.\n\nThe default model nests Thomas inside Revelation; places seven Pauline church-address groups west and four received Catholic author-name groups plus three empty positions east; gives the Gospels four quadrants; and surrounds the frame with expandable traditions. Barnabas, Philip, and Hebrews are separate, unassigned possibilities. North/south Gospel placement remains a display choice. The full 1,176-work registry is reachable through map groups or search.\n\nChecks completed before publication: model membership covers each registered work exactly once; seven west groups contain nine letters; four received east groups contain seven letters; three empty positions have no works; all three candidate works resolve; Thomas is enclosed by Revelation; all initial labels fit the map bounds; relation projection retains individual counts and lens names; no empty-position edges are fabricated. JavaScript syntax and unique HTML IDs pass. Graph precedes filters in document order. Live desktop verification passed after correcting an initial detail-panel reference: home entrance, source loading, Thomas selection, Philo search, empty positions, zoom, drag/reset, whole-work layer and relation visibility. A full-window fallback supplements native fullscreen. Details are in `explorer/WORKING-MODEL.md`.\n\nNo passage/methods observations were added; no frozen architecture packet or forecast was changed. The visual model and current research architecture scope are separately identified in the interface notes.\n"
 }
