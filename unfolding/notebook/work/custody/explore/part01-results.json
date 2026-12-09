@@ -1,0 +1,184 @@
+{
+ "sha256_of_this_file": "75bbffbd9990b7c4b863f904b806d4fdda6b7b4719ba6536cd366bea6cbdee08",
+ "P1": {
+  "found": {
+   "Ephesus": true,
+   "Smyrna": true,
+   "Pergamum": true,
+   "Thyatira": true,
+   "Sardis": true,
+   "Philadelphia": true,
+   "Laodicea": true
+  },
+  "hits": 7,
+  "PASS": true,
+  "own_best_rank": {
+   "Ephesus": 1,
+   "Smyrna": 6,
+   "Pergamum": 3,
+   "Thyatira": 1,
+   "Sardis": 5,
+   "Philadelphia": 1,
+   "Laodicea": 17
+  }
+ },
+ "P2": {
+  "own_first": {
+   "Ephesus": true,
+   "Smyrna": true,
+   "Pergamum": true,
+   "Thyatira": true,
+   "Sardis": true,
+   "Philadelphia": true,
+   "Laodicea": false
+  },
+  "recovered": 6,
+  "p": 0.0002,
+  "PASS": true,
+  "ranks": {
+   "Ephesus": {
+    "Ephesus": 1,
+    "Smyrna": 117,
+    "Pergamum": 354,
+    "Thyatira": 28,
+    "Sardis": 45,
+    "Philadelphia": 15,
+    "Laodicea": 20
+   },
+   "Smyrna": {
+    "Ephesus": 87,
+    "Smyrna": 6,
+    "Pergamum": 354,
+    "Thyatira": 35,
+    "Sardis": 10,
+    "Philadelphia": 47,
+    "Laodicea": 87
+   },
+   "Pergamum": {
+    "Ephesus": 51,
+    "Smyrna": 354,
+    "Pergamum": 3,
+    "Thyatira": 43,
+    "Sardis": 9,
+    "Philadelphia": 16,
+    "Laodicea": 54
+   },
+   "Thyatira": {
+    "Ephesus": 46,
+    "Smyrna": 354,
+    "Pergamum": 354,
+    "Thyatira": 1,
+    "Sardis": 46,
+    "Philadelphia": 20,
+    "Laodicea": 18
+   },
+   "Sardis": {
+    "Ephesus": 15,
+    "Smyrna": 354,
+    "Pergamum": 111,
+    "Thyatira": 95,
+    "Sardis": 5,
+    "Philadelphia": 20,
+    "Laodicea": 127
+   },
+   "Philadelphia": {
+    "Ephesus": 8,
+    "Smyrna": 172,
+    "Pergamum": 32,
+    "Thyatira": 67,
+    "Sardis": 81,
+    "Philadelphia": 1,
+    "Laodicea": 44
+   },
+   "Laodicea": {
+    "Ephesus": 354,
+    "Smyrna": 354,
+    "Pergamum": 354,
+    "Thyatira": 17,
+    "Sardis": 42,
+    "Philadelphia": 61,
+    "Laodicea": 17
+   }
+  }
+ },
+ "T2": {
+  "own_first": {
+   "Ephesus": false,
+   "Smyrna": true,
+   "Pergamum": false,
+   "Thyatira": true,
+   "Sardis": false,
+   "Philadelphia": false,
+   "Laodicea": true
+  },
+  "recovered": 3,
+  "p": 0.0004,
+  "PASS": false,
+  "ranks": {
+   "Ephesus": {
+    "Ephesus": 1,
+    "Smyrna": 15,
+    "Pergamum": 33,
+    "Thyatira": 354,
+    "Sardis": 1,
+    "Philadelphia": 354,
+    "Laodicea": 354
+   },
+   "Smyrna": {
+    "Ephesus": 12,
+    "Smyrna": 1,
+    "Pergamum": 354,
+    "Thyatira": 354,
+    "Sardis": 12,
+    "Philadelphia": 9,
+    "Laodicea": 58
+   },
+   "Pergamum": {
+    "Ephesus": 1,
+    "Smyrna": 137,
+    "Pergamum": 1,
+    "Thyatira": 354,
+    "Sardis": 1,
+    "Philadelphia": 354,
+    "Laodicea": 354
+   },
+   "Thyatira": {
+    "Ephesus": 15,
+    "Smyrna": 21,
+    "Pergamum": 354,
+    "Thyatira": 2,
+    "Sardis": 15,
+    "Philadelphia": 354,
+    "Laodicea": 354
+   },
+   "Sardis": {
+    "Ephesus": 3,
+    "Smyrna": 22,
+    "Pergamum": 45,
+    "Thyatira": 354,
+    "Sardis": 3,
+    "Philadelphia": 22,
+    "Laodicea": 77
+   },
+   "Philadelphia": {
+    "Ephesus": 10,
+    "Smyrna": 14,
+    "Pergamum": 354,
+    "Thyatira": 354,
+    "Sardis": 10,
+    "Philadelphia": 14,
+    "Laodicea": 354
+   },
+   "Laodicea": {
+    "Ephesus": 10,
+    "Smyrna": 180,
+    "Pergamum": 354,
+    "Thyatira": 354,
+    "Sardis": 10,
+    "Philadelphia": 354,
+    "Laodicea": 4
+   }
+  }
+ },
+ "CALIBRATED": false
+}
