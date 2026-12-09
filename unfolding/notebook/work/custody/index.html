@@ -1186,8 +1186,95 @@ ul.notclaim b{color:var(--fg)}
 <td><strong>The review checked; the evidence contract; links v0.2</strong> (Lee, 2026-12-09 17:55, a review from ChatGPT on the rule and <code>links.py</code>). Checked against the code before any change, every concrete claim holds: (1) v0.1's seven kinds mixed levels (lexical, relational, transform, context); (2) it fixed units (features inside verses; a two-verse window; a book-to-chapter term); (3) leaving out one kind left its dependent evidence in (FRAME and FRAMEX are one frame base, and lifted each other: v0.1 weights 2.05 and 2.02); (4) FRAMEX kept verb and argument and threw away role, polarity and voice, so it could not say which transform; module docstrings still carried the withdrawn rule (<code>relations.py</code> "counts for nothing", <code>items.py</code> "not through the TSV's lemma column"); (5) multiplying by context drowned isolated direct links (Eph 1:1 → 2:1 at rank 138); (6) queue 43's shuffle within chapters cannot test the book-to-chapter term, whose totals it leaves unchanged. Adopted: the review's governing sentence and an evidence contract (<code>INSTRUMENT-FLOOR.md</code>: levels apart; span and scale declared; dependency groups; witnesses; additive bounded context; acceptance split from benchmark). <strong><code>instrument/links2.py</code> v0.2:</strong> kinds LEMMA (names in), ROOT, OPP, FIELD, PAIR, and frame kinds each labelled (F_SAME, F_NEGATE, F_EXCHANGE with or without the voice turned, F_VOICE, F_OPPOSE); groups LEX and FRM; a kind's weight is its lift against the other group's local context over a block-shifted background (shifts 37, 101, 173); score additive with context bounded at half the median direct link; <code>witness()</code> and <code>contributions()</code> for every pair; matrices rebuilt from MACULA, not stored. Weights now near even (LEMMA 1.05, ROOT 1.03, OPP 0.91, FIELD 0.96, PAIR 1.20, F_SAME 0.96, F_NEGATE 0.95, F_EXCHANGE 0.98, F_VOICE 0.89, F_OPPOSE 1.07): no kind runs away. <strong>Evidence preservation</strong> (<code>links2-summary.json</code>, with witnesses): Eph 1:1 → 2:1 and → 1:11 recorded (Ἐφέσῳ / Ἐφέσῳ, LEMMA, ROOT, FIELD), ranked 94 and 95 among Eph 1:1's links because the verse's other links (ἀπόστολος, θέλημα, ἅγιος, πιστός …) sum higher; Col 4:16 → 3:14 rank 2, → 1:11 rank 1; Luke 13:16 → 20:3 rank 1 with F_NEGATE; Matt 22:6 → 19:21 rank 1 with F_EXCHANGE (role and voice changed: οἱ λοιποὶ ἀπεκτάνθησαν / οἱ λοιποὶ … ἀπέκτειναν); John 5:35 → 18:23 rank 1; 1 Thess 4:3 → 2:21 rank 2; 1 Thess 5:2 → 3:3 rank 18 (κλέπτης; ἔρχομαι/ἥκω only by FIELD). Context moves none of these ranks. <strong>Development benchmark</strong> (four sevens): Corinth–Pergamum, Ephesus–Ephesus, Philippi–Sardis, Colossae–Philadelphia, Galatia–Thyatira, Thessalonica–Laodicea, Rome–Smyrna; against 5.19bf's working assignment: Ephesus–Ephesus and Philippi–Sardis the same, Corinth and Rome exchanged (Smyrna/Pergamum), Thessalonica on its strongest cell. v0.1 (<code>links.py</code>) marked superseded; its stored matrix removed. Queue 43 replaced by 44.</td>
 <td></td>
 </tr>
+<tr>
+<td>5.19bk</td>
+<td><strong>links v0.3 run (queue 44); the assignments against the ancient lists</strong> — see §5.19bk below the table.</td>
+<td></td>
+</tr>
 </tbody>
 </table>
+<p><strong>§5.19bk. links v0.3 run (queue 44); the Paul–church assignments against the ancient lists.</strong> Lee, 2026-12-09 18:03: "lets run it. and in the table display as against muratorian and tertullian's (irenaeus or tertullian? tertullian's,.right?) match lists".</p>
+<p><em>Which list.</em> Neither Irenaeus nor Tertullian gives a seven. Tertullian, <em>Adv. Marc.</em> 4.5 (CSEL, <code>tertullian-adv-marcionem.txt</code> l. 187), names six apostolic churches in order — <em>quod lac a Paulo Corinthii hauserint, ad quam regulam Galatae sint recorrecti, quid legant Philipenses Thesalonicenses Ephesii, quid etiam Romani de proximo sonent</em> — and goes straight on: <em>habemus et Iohannis alumnas ecclesias</em>. The explicit seven is Victorinus of Pettau, on the Apocalypse, as Routh quotes him (<em>Reliquiae sacrae</em> VII, 1846, ll. 24196–24203): <em>ut servaret et ipse typum septem ecclesiarum, non excessit numerum … scripsit ad Romanos, ad Corinthios, ad Galatas, ad Ephesios, ad Thessalonicenses, ad Philippenses, ad Colossenses</em>. Cyprian before him (<em>Testim.</em> 1.20, quoted there) has Paul write to seven churches, without the list. Each list is set against Revelation's order by position. That is a reading of the list: the Fragment says Paul follows John's <em>ordo</em>; Tertullian sets his six beside John's churches; Victorinus keeps the number.</p>
+<p><em>The run</em> (<code>instrument/links2.py</code> v0.3; <code>links2-summary.json</code>). (a) SPAN: a relation spread over neighbouring verses in one text and held in one verse, or spread, in the other. (b) The book-to-chapter term against Revelation's chapters rolled by 3, 7 and 11: lift 1.00 for every group, so by the rule fixed before the run it is set to zero. (c) Transfer: REL-CAL-01's 23 transforms, not used to set any weight, put their Revelation place in the top 10 for 18 (13 in the top 3; median rank 3), against 13 (median 4) for the calibrated relation layer of 5.19bh. (d) RECIP, reciprocity: 1 Thess 5:15 → Rev 18:6 from rank 405 to 10 (ἀποδίδωμι; repaying in kind, commanded there, forbidden here). Kind weights: SPAN 1.41, PAIR 1.14, the others 0.87–1.03. Ephesus in Ephesus recorded (rank 83 among Eph 1:1's links).</p>
+<table>
+<thead>
+<tr>
+<th>Paul</th>
+<th>Muratorian (by position)</th>
+<th>Victorinus (by position)</th>
+<th>Tertullian, Adv. Marc. 4.5 (by position)</th>
+<th>working (5.19bf)</th>
+<th>links v0.3, letters</th>
+<th>links v0.3, four sevens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Corinth</td>
+<td>Ephesus</td>
+<td>Smyrna</td>
+<td>Ephesus</td>
+<td>Smyrna</td>
+<td>Pergamum</td>
+<td>Pergamum</td>
+</tr>
+<tr>
+<td>Ephesus</td>
+<td>Smyrna</td>
+<td>Thyatira</td>
+<td>Sardis</td>
+<td>Ephesus</td>
+<td>Ephesus</td>
+<td>Ephesus</td>
+</tr>
+<tr>
+<td>Philippi</td>
+<td>Pergamum</td>
+<td>Philadelphia</td>
+<td>Pergamum</td>
+<td>Sardis</td>
+<td>Smyrna</td>
+<td>Smyrna</td>
+</tr>
+<tr>
+<td>Colossae</td>
+<td>Thyatira</td>
+<td>Laodicea</td>
+<td>—</td>
+<td>Laodicea</td>
+<td>Philadelphia</td>
+<td>Sardis</td>
+</tr>
+<tr>
+<td>Galatia</td>
+<td>Sardis</td>
+<td>Pergamum</td>
+<td>Smyrna</td>
+<td>Philadelphia</td>
+<td>Thyatira</td>
+<td>Thyatira</td>
+</tr>
+<tr>
+<td>Thessalonica</td>
+<td>Philadelphia</td>
+<td>Sardis</td>
+<td>Thyatira</td>
+<td>Thyatira</td>
+<td>Sardis</td>
+<td>Laodicea</td>
+</tr>
+<tr>
+<td>Rome</td>
+<td>Laodicea</td>
+<td>Ephesus</td>
+<td>Philadelphia</td>
+<td>Pergamum</td>
+<td>Laodicea</td>
+<td>Philadelphia</td>
+</tr>
+</tbody>
+</table>
+<p><em>Reading the table.</em> Two random assignments of seven agree on one place on average. Against the working assignment, Victorinus agrees twice (Corinth–Smyrna, Colossae–Laodicea), Tertullian once (Thessalonica–Thyatira), the Fragment not at all. links v0.3 agrees with the working assignment once (Ephesus–Ephesus) and with each ancient list at most once. Between v0.2 and v0.3 its own assignment moved (Philippi Sardis → Smyrna; Rome Smyrna → Philadelphia; Colossae Philadelphia → Sardis); only Ephesus–Ephesus, Corinth–Pergamum and Galatia–Thyatira held. The verse-level map has improved on everything with a known answer (transfer 18 of 23); the seven-to-seven assignment built from it is not yet stable, and none of the four columns is yet supported over chance by it.</p>
 <hr />
 <h2 id="rf-section-6-the-body-composed-together">6. The body composed together</h2>
 <p>The cross-citation between the fronts, moved here from §5 (2026-12-09 05:17). It bears on §2.6 (Paul as the Josephus heteronym) as much as on the frame.</p>
@@ -1343,6 +1430,7 @@ ul.notclaim b{color:var(--fg)}
 <li>§5.19bh: FIELD narrowed and sealed before it runs (candidates: FIELD only where no identical relation holds; FIELD at half weight; Louw–Nida entry rather than subdomain), on REL-CAL-01's two tests unchanged; extend the OPPOSE table from the map's declared list (shut/open/roll away, kill/raise, come down/go up, hide/reveal, weep/rejoice, give or cast/take) and test; a reciprocity relation (X done as X was done) for 1 Thess 5:15 / Rev 18:6 and Matt 7:2.</li>
 <li>§5.19bi: replaced by 44 (5.19bj).</li>
 <li>§5.19bj: links2 — (a) a verse-spanning detector (relations whose parts lie in neighbouring verses, read as one unit; distributions and fusions with several anchors); (b) the global term's own background (chapter assignment permuted among chapters of like size); (c) transfer: hold out the 5.19bf assignment and a set of relations not used in development, fix the weights, report; (d) a reciprocity relation for 1 Thess 5:15 / Rev 18:6.</li>
+<li>§5.19bk: the assignment's stability — bootstrap Paul's verses and Revelation's within each position, report how often each Paul–church cell is chosen, and test each column of the 5.19bk table (Muratorian, Victorinus, Tertullian by position; working) against the distribution of agreements under random assignment.</li>
 </ol>
 </div>
 </div>

@@ -1,4 +1,4 @@
-"""LINKS v0.2 — the exploratory map as an evidence graph whose edges keep their witnesses (custody 5.19bj).
+"""LINKS v0.3 (5.19bk; v0.2 was 5.19bj) — the exploratory map as an evidence graph whose edges keep their witnesses (custody 5.19bj).
 Lee, 2026-12-09 17:47–17:48 (all links gathered, weighted by the emergent whole; nothing excluded; never take an exact-match
 result for a mapping), and the review he brought at 17:55 (ChatGPT, checked against the code before this was written: the kinds
 of v0.1 mixed levels; v0.1 fixed units; leaving out one kind left its dependent evidence in; FRAMEX threw away which transform;
@@ -10,10 +10,16 @@ COVERAGE (what this instrument can see; every result carries it):
   relational   PAIR (two roots held together), FRAME (a verb with doer A0 or receiver A1, MACULA frames; pronouns through referents)
   transform    on FRAME, each labelled: F_SAME, F_NEGATE (polarity turned), F_EXCHANGE (A0 and A1 exchanged, with or without the voice turned: the rest killed / the rest kill), F_VOICE (voice
                turned), F_OPPOSE (the verb replaced by its opposite); on lexical items, OPP
-  span/scale   address: the verse. Lexical and PAIR are detected within one verse; FRAME arguments may lie in another verse
-               (referents). Not yet seen: relations spanning verses as one unit, distributed or fused correspondences, sequence.
-  not seen     reciprocity (X done as X was done), sequence and order, discontinuous anchors
-DEPENDENCY GROUPS: LEX = {LEMMA, ROOT, OPP, FIELD, PAIR} (one lexical evidence base); FRM = {F_*} (one frame base).
+  span/scale   address: the verse. Lexical and PAIR within one verse; FRAME arguments may lie in another verse (referents);
+               SPAN (v0.3): two roots with one in the verse and the other in the verse before or after (same book), matched to a
+               pair held in one verse or spread the same way on the other side: a relation distributed in one text and fused in
+               the other, or distributed in both. RECIP (v0.3): reciprocity, X done as X was done (a root repeated in the verse
+               with ὡς, καθώς, καθάπερ, ὥσπερ or ἀντί), matched on the verse's verbs, labelled same or negated (repay as repaid,
+               commanded at Rev 18:6; evil for evil, forbidden at 1 Thess 5:15).
+  not seen     spans wider than three verses, sequence and order, discontinuous anchors
+DEPENDENCY GROUPS: LEX = {LEMMA, ROOT, OPP, FIELD, PAIR, SPAN} (one lexical base); FRM = {F_*} (frames); REC = {RECIP}.
+GLOBAL TERM (v0.3): kept only if it carries signal: its lift against Revelation's chapters rolled by 3, 7 and 11 must exceed
+1.05; otherwise lam_G = 0. Decided before the run.
 SCORE (inspectable, additive): S(x,y) = sum_k w_k B_k(x,y) + lam_L C_L(x,y) + lam_G C_G(x,y).
   B_k   direct evidence of kind k: the rarity (ln N/df) of each matched item, summed; kept for every pair, whatever S does.
   w_k   a kind's weight: its LIFT, how much more of its evidence lies where the OTHER group's local context is strong than it
@@ -29,13 +35,13 @@ import numpy as np, scipy.sparse as sp
 H = pathlib.Path(__file__).resolve().parent; sys.path.insert(0, str(H))
 import items, relations as R
 rel = items.rel
-VERSION = 'links2 v0.2 (5.19bj)'
+VERSION = 'links2 v0.3 (5.19bk)'
 key = lambda cv: tuple(map(int, cv.split(':')))
 ORDER = ['MAT', 'MRK', 'LUK', 'JHN', 'ACT', 'ROM', '1CO', '2CO', 'GAL', 'EPH', 'PHP', 'COL', '1TH', '2TH', '1TI', '2TI', 'TIT', 'PHM',
          'HEB', 'JAS', '1PE', '2PE', '1JN', '2JN', '3JN', 'JUD', 'REV']
-LEVEL = {'LEMMA': 'lexical', 'ROOT': 'lexical', 'OPP': 'lexical/transform', 'FIELD': 'lexical', 'PAIR': 'relational',
+LEVEL = {'LEMMA': 'lexical', 'ROOT': 'lexical', 'OPP': 'lexical/transform', 'FIELD': 'lexical', 'PAIR': 'relational', 'SPAN': 'relational (distributed/fused)', 'RECIP': 'relational (reciprocity)',
          'F_SAME': 'relational', 'F_NEGATE': 'transform', 'F_EXCHANGE': 'transform', 'F_VOICE': 'transform', 'F_OPPOSE': 'transform'}
-GROUP = {k: ('LEX' if k in ('LEMMA', 'ROOT', 'OPP', 'FIELD', 'PAIR') else 'FRM') for k in LEVEL}
+GROUP = {k: ('LEX' if k in ('LEMMA', 'ROOT', 'OPP', 'FIELD', 'PAIR', 'SPAN') else 'REC' if k == 'RECIP' else 'FRM') for k in LEVEL}
 # ---- features
 lex = {k: collections.defaultdict(set) for k in ('LEMMA', 'ROOT', 'FIELD', 'PAIR')}
 form = collections.defaultdict(lambda: collections.defaultdict(list))   # verse -> item -> Greek forms, for witnesses
@@ -52,6 +58,22 @@ for k in verses:
 NT = sorted(verses | set(R.FRAMES), key=lambda k: (ORDER.index(k[0]), key(k[1])))
 RV = [k for k in NT if k[0] == 'REV']; N = len(NT)
 ix = {k: i for i, k in enumerate(NT)}; jx = {k: j for j, k in enumerate(RV)}
+# SPAN: cross-verse pairs; RECIP: reciprocal verses' verbs with polarity
+XP = {}
+for i, k in enumerate(NT):
+    nb = [NT[j] for j in (i - 1, i + 1) if 0 <= j < N and NT[j][0] == k[0]]
+    a = lex['ROOT'].get(k, set()); b = set().union(*[lex['ROOT'].get(x, set()) for x in nb]) if nb else set()
+    XP[k] = {tuple(sorted((x, y))) for x in a for y in b - a}
+RECIP = collections.defaultdict(set); EXCH = {'ὡς', 'καθώς', 'καθάπερ', 'ὥσπερ', 'ἀντί'}
+_seq = collections.defaultdict(list)
+for r in items._read():
+    bk, cv = r['ref'].split('!')[0].split(); _seq[(bk, cv)].append(r)
+for k, ws in _seq.items():
+    cnt = collections.Counter(x for w_ in ws if w_['class'] in ('noun', 'verb', 'adj', 'adv') for x in items.rids(w_['lemma']))
+    if not (any(c >= 2 for c in cnt.values()) and any(w_['lemma'] in EXCH for w_ in ws)): continue
+    for i, w_ in enumerate(ws):
+        if w_['class'] == 'verb':
+            RECIP[k].add((min(items.rids(w_['lemma'])), any(z['lemma'] in items.NEGATORS for z in ws[max(0, i - 4):i])))
 # opposition partners on root ids
 roots_with_side = [x for x in items._side]
 PART = collections.defaultdict(set)
@@ -96,6 +118,17 @@ for kind in ('F_SAME', 'F_NEGATE', 'F_EXCHANGE', 'F_VOICE', 'F_OPPOSE'):
     fid = {f: i for i, f in enumerate(allf)}
     w = np.array([math.log(N / max(1, fdf[tuple(sorted((f[0], f[2])))])) for f in fid])
     B[kind] = (sparse(feats_a, fid) @ sp.diags(w) @ sparse(feats_b, fid).T).toarray()
+def _mm(fa, fb, idf_of):
+    allf = {f for _, fs in fa for f in fs} | {f for _, fs in fb for f in fs}
+    fid = {f: i for i, f in enumerate(allf)}; wv = np.array([idf_of(f) for f in fid])
+    return (sparse(fa, fid) @ sp.diags(wv) @ sparse(fb, fid).T).toarray()
+pdf = collections.Counter(p for k in NT for p in lex['PAIR'].get(k, set()) | XP.get(k, set()))
+pidf = lambda p: math.log(N / max(1, pdf[p]))
+B['SPAN'] = (_mm([(i, XP.get(k, set())) for i, k in enumerate(NT)], [(j, lex['PAIR'].get(k, set()) | XP.get(k, set())) for j, k in enumerate(RV)], pidf)
+             + _mm([(i, lex['PAIR'].get(k, set())) for i, k in enumerate(NT)], [(j, XP.get(k, set())) for j, k in enumerate(RV)], pidf))
+vdf = collections.Counter(v for k in NT for (v, _) in RECIP.get(k, ()))
+B['RECIP'] = _mm([(i, {v for v, _ in RECIP.get(k, ())}) for i, k in enumerate(NT)], [(j, {v for v, _ in RECIP.get(k, ())}) for j, k in enumerate(RV)],
+                 lambda v: math.log(N / max(1, vdf[v])))
 KINDS = list(LEVEL)
 for kind in KINDS:
     for k in RV: B[kind][ix[k], jx[k]] = 0   # no verse links to itself
@@ -122,7 +155,7 @@ SHIFTS = (37, 101, 173)
 w = {k: 1.0 for k in KINDS}; history = []
 for rnd in range(5):
     lift = {}
-    for g in ('LEX', 'FRM'):
+    for g in ('LEX', 'FRM', 'REC'):
         other = sum(w[k] * B[k] for k in KINDS if GROUP[k] != g)
         CL = local(other)
         for k in [k for k in KINDS if GROUP[k] == g]:
@@ -134,8 +167,19 @@ for rnd in range(5):
     history.append({'lift': {k: round(v, 3) for k, v in lift.items()}, 'w': {k: round(v, 3) for k, v in w.items()}})
 D = sum(w[k] * B[k] for k in KINDS)
 scale = float(np.median(D[D > 0]))
-LAM_L = LAM_G = 0.5
+LAM_L = 0.5
 CL, CG = local(D), globl(D)
+def glift(M):
+    obs = float((M * CG).sum())
+    bg = []
+    for s_ in (3, 7, 11):
+        chs = (ch_of - 1 + s_) % 22
+        Chs = sp.csr_matrix((np.ones(len(RV)), (np.arange(len(RV)), chs)), shape=(len(RV), 22))
+        bg.append(float((M * bound(Bk.T @ (Bk @ D @ Chs) @ Chs.T)).sum()))
+    return obs / np.mean(bg)
+GLIFT = {g: round(glift(sum(B[k] for k in KINDS if GROUP[k] == g)), 3) for g in ('LEX', 'FRM', 'REC')}
+GLIFT['all'] = round(glift(D), 3)
+LAM_G = 0.5 if GLIFT['all'] > 1.05 else 0.0
 S = D + LAM_L * scale * CL + LAM_G * scale * CG
 def witness(x, y):
     """x a NT verse key, y a Revelation verse key: what links them, kind by kind, with the Greek as printed."""
@@ -145,6 +189,10 @@ def witness(x, y):
         if sh: out[kind] = [{'item': str(f), 'x': form[x][(kind, f)], 'y': form[y][(kind, f)], 'rarity': round(math.log(N / sum(1 for k in NT if f in lex[kind].get(k, ()))), 2)} for f in sorted(sh, key=str)]
     sh = lex['PAIR'].get(x, set()) & lex['PAIR'].get(y, set())
     if sh: out['PAIR'] = [list(p) for p in sorted(sh)]
+    xs = XP.get(x, set()) & (lex['PAIR'].get(y, set()) | XP.get(y, set())); ys = lex['PAIR'].get(x, set()) & XP.get(y, set())
+    if xs or ys: out['SPAN'] = {'spread_in_x': [list(p) for p in sorted(xs)], 'spread_in_y': [list(p) for p in sorted(ys)]}
+    rc = [(v1, p1, p2) for (v1, p1) in RECIP.get(x, ()) for (v2, p2) in RECIP.get(y, ()) if v1 == v2]
+    if rc: out['RECIP'] = [{'verb': v, 'label': 'same' if p1 == p2 else 'negated', 'x_negated': p1, 'y_negated': p2} for v, p1, p2 in rc]
     op = [(a, b) for a in lex['ROOT'].get(x, ()) for b in lex['ROOT'].get(y, ()) if b in PART.get(a, ())]
     if op: out['OPP'] = [{'x': form[x][('ROOT', a)], 'y': form[y][('ROOT', b)], 'roots': [a, b]} for a, b in op]
     fr = []
@@ -171,16 +219,31 @@ def contributions(x, y):
 def rank(M, x, y):
     r = M[ix[x]]; return int((r > r[jx[y]]).sum() + 1)
 if __name__ == '__main__':
-    print(VERSION); print('kind weights by round (lift against block-shifted Revelation, from the other group):')
-    for h in history: print('  ', h['w'])
+    print(VERSION); print('kind weights, last round (lift against block-shifted Revelation, from the other groups):', history[-1]['w'])
     checks = {}
     for a, b, label in [(('EPH', '1:1'), ('REV', '2:1'), 'Ephesus in Ephesus'), (('EPH', '1:1'), ('REV', '1:11'), 'Ephesus in the list'),
                         (('COL', '4:16'), ('REV', '3:14'), 'Laodicea named'), (('COL', '4:16'), ('REV', '1:11'), 'Laodicea in the list'),
                         (('LUK', '13:16'), ('REV', '20:3'), 'bound/loosed'), (('MAT', '22:6'), ('REV', '19:21'), 'the rest killed, voice turned'),
-                        (('JHN', '5:35'), ('REV', '18:23'), 'the lamp'), (('1TH', '5:2'), ('REV', '3:3'), 'the thief'), (('1TH', '4:3'), ('REV', '2:21'), 'πορνεία')]:
+                        (('JHN', '5:35'), ('REV', '18:23'), 'the lamp'), (('1TH', '5:2'), ('REV', '3:3'), 'the thief'), (('1TH', '4:3'), ('REV', '2:21'), 'πορνεία'),
+                        (('1TH', '5:15'), ('REV', '18:6'), 'repaying in kind')]:
         checks[label] = {'pair': [' '.join(a), ' '.join(b)], 'rank_direct': rank(D, a, b), 'rank_S': rank(S, a, b),
                          'contributions': contributions(a, b), 'witness': witness(a, b)}
         c = checks[label]; print(f"{label:<30} direct rank {c['rank_direct']:>3}  S rank {c['rank_S']:>3}  kinds {sorted(c['contributions']['direct'])}")
+    print('global term lift (chapters rolled 3, 7, 11):', GLIFT, '-> lam_G', LAM_G)
+    # TRANSFER: REL-CAL-01's 23 transforms, read before and not used to set any weight here
+    import statistics
+    span_ = lambda a_, b_: [k for k in RV if key(a_) <= key(k[1]) <= key(b_)]
+    T = [('JHN', '3:29', ['18:23']), ('JHN', '5:35', ['18:23']), ('JHN', '11:41', ['18:21']), ('JHN', '6:53', ['19:18']), ('JHN', '7:34', ['9:6']),
+         ('JHN', '2:9', ['16:3', '16:4']), ('JHN', '11:43', ['16:17']), ('JHN', '6:35', ['7:16']),
+         ('LUK', '13:16', ['20:2', '20:3']), ('LUK', '8:31', ['20:3']), ('LUK', '19:17', ['17:12']), ('LUK', '22:69', ['14:14']), ('LUK', '22:36', ['13:17']),
+         ('LUK', '10:19', ['9:3', '9:4', '9:5']), ('MAT', '28:2', ['20:3']), ('MAT', '22:6', ['19:21']),
+         ('1TH', '1:8', ['3:17']), ('1TH', '1:9', ['9:20']), ('1TH', '4:3', ['2:21']), ('1TH', '4:12', ['16:15']), ('1TH', '5:2', ['3:3']),
+         ('1TH', '5:4', ['3:3']), ('1TH', '5:15', ['18:6'])]
+    transfer = {}
+    for lab, M in (('direct', D), ('S', S)):
+        rk = {f'{b} {c}': min(rank(M, (b, c), ('REV', t)) for t in tg) for b, c, tg in T}
+        transfer[lab] = {'ranks': rk, 'top10': sum(v <= 10 for v in rk.values()), 'top3': sum(v <= 3 for v in rk.values()), 'median': statistics.median(rk.values())}
+        print('transfer', lab, transfer[lab]['top10'], 'in top 10;', transfer[lab]['top3'], 'in top 3; median', transfer[lab]['median'])
     import itertools
     LAY = {'letter': [((2, 1), (2, 7)), ((2, 8), (2, 11)), ((2, 12), (2, 17)), ((2, 18), (2, 29)), ((3, 1), (3, 6)), ((3, 7), (3, 13)), ((3, 14), (3, 22))],
            'seal': [((6, 1), (6, 2)), ((6, 3), (6, 4)), ((6, 5), (6, 6)), ((6, 7), (6, 8)), ((6, 9), (6, 11)), ((6, 12), (7, 17)), ((8, 1), (8, 5))],
@@ -201,6 +264,19 @@ if __name__ == '__main__':
         best = max(itertools.permutations(range(7)), key=lambda p: sum(Lr[i, p[i]] for i in range(7)))
         bench[lab] = {'assignment': {u: names[best[i]] for i, u in enumerate(U)}, 'log_obs_over_exp': {u: dict(zip(names, map(lambda z: round(float(z), 3), Lr[i]))) for i, u in enumerate(U)}}
         print(lab, bench[lab]['assignment'])
-    json.dump({'version': VERSION, 'development_benchmark_not_acceptance': bench, 'coverage': __doc__.split('COVERAGE')[1].split('DEPENDENCY')[0].strip(), 'weights_by_round': history,
+    LISTS = {'Muratorian (ordo, by position)': ['Corinth', 'Ephesus', 'Philippi', 'Colossae', 'Galatia', 'Thessalonica', 'Rome'],
+             'Victorinus (seven, by position)': ['Rome', 'Corinth', 'Galatia', 'Ephesus', 'Thessalonica', 'Philippi', 'Colossae'],
+             'Tertullian Adv. Marc. 4.5 (six, by position)': ['Corinth', 'Galatia', 'Philippi', 'Thessalonica', 'Ephesus', 'Rome', None],
+             'working (5.19bf)': None}
+    WORK = {'Corinth': 'Smyrna', 'Ephesus': 'Ephesus', 'Philippi': 'Sardis', 'Colossae': 'Laodicea', 'Galatia': 'Philadelphia', 'Thessalonica': 'Thyatira', 'Rome': 'Pergamum'}
+    lists = {n: ({u: names[i] for i, u in enumerate(L) if u} if L else WORK) for n, L in LISTS.items()}
+    print('\n' + 'Paul'.ljust(13) + ''.join(c.split(' (')[0][:13].ljust(14) for c in list(lists) + ['links v0.3 letters', 'links v0.3 four']))
+    for u in U:
+        row = [lists[n].get(u, '—') for n in lists] + [bench['letters']['assignment'][u], bench['four sevens']['assignment'][u]]
+        print(u.ljust(13) + ''.join(x.ljust(14) for x in row))
+    agree = {n: {lab: sum(bench[lab]['assignment'][u] == lists[n].get(u) for u in U) for lab in bench} for n in lists}
+    print('agreements (of 7):', agree)
+    json.dump({'version': VERSION, 'global_lift': GLIFT, 'lam_G': LAM_G, 'transfer_rel_cal01_set': transfer, 'ancient_lists': lists, 'agreements': agree,
+               'development_benchmark_not_acceptance': bench, 'coverage': __doc__.split('COVERAGE')[1].split('DEPENDENCY')[0].strip(), 'weights_by_round': history,
                'lambda': {'local': LAM_L, 'global': LAM_G}, 'median_direct': scale, 'checks': checks},
               open(H / 'links2-summary.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1, default=str)

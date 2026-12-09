@@ -1,79 +1,203 @@
 {
- "version": "links2 v0.2 (5.19bj)",
+ "version": "links2 v0.3 (5.19bk)",
+ "global_lift": {
+  "LEX": 1.0,
+  "FRM": 1.0,
+  "REC": 1.0,
+  "all": 1.0
+ },
+ "lam_G": 0.0,
+ "transfer_rel_cal01_set": {
+  "direct": {
+   "ranks": {
+    "JHN 3:29": 1,
+    "JHN 5:35": 1,
+    "JHN 11:41": 1,
+    "JHN 6:53": 1,
+    "JHN 7:34": 2,
+    "JHN 2:9": 3,
+    "JHN 11:43": 15,
+    "JHN 6:35": 8,
+    "LUK 13:16": 1,
+    "LUK 8:31": 4,
+    "LUK 19:17": 95,
+    "LUK 22:69": 1,
+    "LUK 22:36": 2,
+    "LUK 10:19": 1,
+    "MAT 28:2": 291,
+    "MAT 22:6": 1,
+    "1TH 1:8": 3,
+    "1TH 1:9": 49,
+    "1TH 4:3": 2,
+    "1TH 4:12": 6,
+    "1TH 5:2": 19,
+    "1TH 5:4": 4,
+    "1TH 5:15": 10
+   },
+   "top10": 18,
+   "top3": 13,
+   "median": 3
+  },
+  "S": {
+   "ranks": {
+    "JHN 3:29": 1,
+    "JHN 5:35": 1,
+    "JHN 11:41": 1,
+    "JHN 6:53": 1,
+    "JHN 7:34": 2,
+    "JHN 2:9": 3,
+    "JHN 11:43": 16,
+    "JHN 6:35": 8,
+    "LUK 13:16": 1,
+    "LUK 8:31": 4,
+    "LUK 19:17": 93,
+    "LUK 22:69": 1,
+    "LUK 22:36": 2,
+    "LUK 10:19": 1,
+    "MAT 28:2": 292,
+    "MAT 22:6": 1,
+    "1TH 1:8": 3,
+    "1TH 1:9": 50,
+    "1TH 4:3": 2,
+    "1TH 4:12": 6,
+    "1TH 5:2": 19,
+    "1TH 5:4": 4,
+    "1TH 5:15": 10
+   },
+   "top10": 18,
+   "top3": 13,
+   "median": 3
+  }
+ },
+ "ancient_lists": {
+  "Muratorian (ordo, by position)": {
+   "Corinth": "Ephesus",
+   "Ephesus": "Smyrna",
+   "Philippi": "Pergamum",
+   "Colossae": "Thyatira",
+   "Galatia": "Sardis",
+   "Thessalonica": "Philadelphia",
+   "Rome": "Laodicea"
+  },
+  "Victorinus (seven, by position)": {
+   "Rome": "Ephesus",
+   "Corinth": "Smyrna",
+   "Galatia": "Pergamum",
+   "Ephesus": "Thyatira",
+   "Thessalonica": "Sardis",
+   "Philippi": "Philadelphia",
+   "Colossae": "Laodicea"
+  },
+  "Tertullian Adv. Marc. 4.5 (six, by position)": {
+   "Corinth": "Ephesus",
+   "Galatia": "Smyrna",
+   "Philippi": "Pergamum",
+   "Thessalonica": "Thyatira",
+   "Ephesus": "Sardis",
+   "Rome": "Philadelphia"
+  },
+  "working (5.19bf)": {
+   "Corinth": "Smyrna",
+   "Ephesus": "Ephesus",
+   "Philippi": "Sardis",
+   "Colossae": "Laodicea",
+   "Galatia": "Philadelphia",
+   "Thessalonica": "Thyatira",
+   "Rome": "Pergamum"
+  }
+ },
+ "agreements": {
+  "Muratorian (ordo, by position)": {
+   "letters": 1,
+   "four sevens": 0
+  },
+  "Victorinus (seven, by position)": {
+   "letters": 1,
+   "four sevens": 0
+  },
+  "Tertullian Adv. Marc. 4.5 (six, by position)": {
+   "letters": 0,
+   "four sevens": 1
+  },
+  "working (5.19bf)": {
+   "letters": 1,
+   "four sevens": 1
+  }
+ },
  "development_benchmark_not_acceptance": {
   "letters": {
    "assignment": {
     "Corinth": "Pergamum",
     "Ephesus": "Ephesus",
-    "Philippi": "Laodicea",
+    "Philippi": "Smyrna",
     "Colossae": "Philadelphia",
     "Galatia": "Thyatira",
     "Thessalonica": "Sardis",
-    "Rome": "Smyrna"
+    "Rome": "Laodicea"
    },
    "log_obs_over_exp": {
     "Corinth": {
-     "Ephesus": -0.212,
-     "Smyrna": -0.156,
-     "Pergamum": 0.389,
-     "Thyatira": -0.137,
-     "Sardis": -0.561,
-     "Philadelphia": -0.329,
-     "Laodicea": 0.237
+     "Ephesus": -0.194,
+     "Smyrna": -0.138,
+     "Pergamum": 0.395,
+     "Thyatira": -0.076,
+     "Sardis": -0.489,
+     "Philadelphia": -0.288,
+     "Laodicea": 0.198
     },
     "Ephesus": {
-     "Ephesus": 0.572,
-     "Smyrna": 0.176,
-     "Pergamum": -0.29,
-     "Thyatira": -0.961,
-     "Sardis": 0.357,
-     "Philadelphia": 0.457,
-     "Laodicea": -0.123
+     "Ephesus": 0.579,
+     "Smyrna": 0.163,
+     "Pergamum": -0.219,
+     "Thyatira": -0.878,
+     "Sardis": 0.197,
+     "Philadelphia": 0.476,
+     "Laodicea": -0.001
     },
     "Philippi": {
-     "Ephesus": 0.291,
-     "Smyrna": 0.204,
-     "Pergamum": -0.754,
-     "Thyatira": -0.321,
-     "Sardis": 0.039,
-     "Philadelphia": 0.766,
-     "Laodicea": -0.129
+     "Ephesus": 0.296,
+     "Smyrna": 0.186,
+     "Pergamum": -0.731,
+     "Thyatira": -0.253,
+     "Sardis": 0.167,
+     "Philadelphia": 0.675,
+     "Laodicea": -0.26
     },
     "Colossae": {
-     "Ephesus": -0.12,
-     "Smyrna": -0.293,
-     "Pergamum": -0.313,
-     "Thyatira": -0.779,
-     "Sardis": 0.335,
-     "Philadelphia": 0.817,
-     "Laodicea": -0.18
+     "Ephesus": -0.148,
+     "Smyrna": -0.299,
+     "Pergamum": -0.361,
+     "Thyatira": -0.505,
+     "Sardis": 0.456,
+     "Philadelphia": 0.709,
+     "Laodicea": -0.361
     },
     "Galatia": {
-     "Ephesus": -0.395,
-     "Smyrna": -0.481,
-     "Pergamum": -0.496,
-     "Thyatira": 0.725,
-     "Sardis": 0.283,
-     "Philadelphia": -0.748,
-     "Laodicea": -0.708
+     "Ephesus": -0.317,
+     "Smyrna": -0.365,
+     "Pergamum": -0.423,
+     "Thyatira": 0.616,
+     "Sardis": 0.204,
+     "Philadelphia": -0.642,
+     "Laodicea": -0.757
     },
     "Thessalonica": {
-     "Ephesus": 0.18,
-     "Smyrna": -0.033,
-     "Pergamum": -1.009,
-     "Thyatira": -0.025,
-     "Sardis": 0.895,
-     "Philadelphia": -0.276,
-     "Laodicea": -0.091
+     "Ephesus": 0.172,
+     "Smyrna": 0.039,
+     "Pergamum": -0.934,
+     "Thyatira": -0.076,
+     "Sardis": 0.751,
+     "Philadelphia": -0.227,
+     "Laodicea": -0.093
     },
     "Rome": {
-     "Ephesus": 0.046,
-     "Smyrna": 0.355,
-     "Pergamum": -0.391,
-     "Thyatira": 0.261,
-     "Sardis": -0.067,
-     "Philadelphia": 0.094,
-     "Laodicea": -0.19
+     "Ephesus": -0.001,
+     "Smyrna": 0.28,
+     "Pergamum": -0.413,
+     "Thyatira": 0.203,
+     "Sardis": -0.004,
+     "Philadelphia": 0.042,
+     "Laodicea": -0.053
     }
    }
   },
@@ -81,234 +205,255 @@
    "assignment": {
     "Corinth": "Pergamum",
     "Ephesus": "Ephesus",
-    "Philippi": "Sardis",
-    "Colossae": "Philadelphia",
+    "Philippi": "Smyrna",
+    "Colossae": "Sardis",
     "Galatia": "Thyatira",
     "Thessalonica": "Laodicea",
-    "Rome": "Smyrna"
+    "Rome": "Philadelphia"
    },
    "log_obs_over_exp": {
     "Corinth": {
-     "Ephesus": -0.185,
-     "Smyrna": 0.081,
-     "Pergamum": 0.277,
-     "Thyatira": -0.024,
-     "Sardis": -0.17,
-     "Philadelphia": -0.078,
-     "Laodicea": 0.064
+     "Ephesus": -0.179,
+     "Smyrna": 0.024,
+     "Pergamum": 0.211,
+     "Thyatira": -0.028,
+     "Sardis": -0.061,
+     "Philadelphia": -0.047,
+     "Laodicea": 0.06
     },
     "Ephesus": {
-     "Ephesus": 0.543,
-     "Smyrna": 0.071,
-     "Pergamum": -0.127,
-     "Thyatira": -0.793,
-     "Sardis": 0.108,
-     "Philadelphia": 0.157,
-     "Laodicea": -0.173
+     "Ephesus": 0.365,
+     "Smyrna": 0.065,
+     "Pergamum": -0.094,
+     "Thyatira": -0.698,
+     "Sardis": 0.01,
+     "Philadelphia": 0.126,
+     "Laodicea": -0.032
     },
     "Philippi": {
-     "Ephesus": 0.172,
-     "Smyrna": 0.049,
-     "Pergamum": -0.58,
-     "Thyatira": -0.534,
-     "Sardis": 0.317,
-     "Philadelphia": 0.22,
-     "Laodicea": -0.248
+     "Ephesus": -0.051,
+     "Smyrna": 0.266,
+     "Pergamum": -0.601,
+     "Thyatira": -0.427,
+     "Sardis": 0.204,
+     "Philadelphia": 0.189,
+     "Laodicea": -0.239
     },
     "Colossae": {
-     "Ephesus": 0.053,
-     "Smyrna": -0.169,
-     "Pergamum": -0.138,
-     "Thyatira": -0.7,
-     "Sardis": 0.223,
-     "Philadelphia": 0.178,
-     "Laodicea": -0.094
+     "Ephesus": 0.225,
+     "Smyrna": -0.075,
+     "Pergamum": -0.024,
+     "Thyatira": -0.427,
+     "Sardis": 0.183,
+     "Philadelphia": 0.049,
+     "Laodicea": -0.126
     },
     "Galatia": {
-     "Ephesus": -0.311,
-     "Smyrna": -0.524,
-     "Pergamum": -0.333,
-     "Thyatira": 0.474,
-     "Sardis": -0.05,
-     "Philadelphia": -0.11,
-     "Laodicea": 0.21
+     "Ephesus": -0.08,
+     "Smyrna": -0.623,
+     "Pergamum": -0.147,
+     "Thyatira": 0.478,
+     "Sardis": -0.223,
+     "Philadelphia": -0.064,
+     "Laodicea": 0.174
     },
     "Thessalonica": {
-     "Ephesus": -0.051,
-     "Smyrna": -0.252,
-     "Pergamum": -0.7,
-     "Thyatira": -0.172,
-     "Sardis": 0.373,
-     "Philadelphia": 0.001,
-     "Laodicea": 0.235
+     "Ephesus": -0.101,
+     "Smyrna": 0.191,
+     "Pergamum": -0.701,
+     "Thyatira": -0.251,
+     "Sardis": 0.189,
+     "Philadelphia": 0.072,
+     "Laodicea": 0.113
     },
     "Rome": {
-     "Ephesus": 0.099,
-     "Smyrna": 0.079,
-     "Pergamum": -0.168,
-     "Thyatira": 0.228,
-     "Sardis": -0.011,
-     "Philadelphia": 0.03,
-     "Laodicea": -0.218
+     "Ephesus": 0.151,
+     "Smyrna": -0.018,
+     "Pergamum": -0.083,
+     "Thyatira": 0.218,
+     "Sardis": 0.021,
+     "Philadelphia": -0.018,
+     "Laodicea": -0.181
     }
    }
   }
  },
- "coverage": "(what this instrument can see; every result carries it):\n  lexical      LEMMA (the same word, names included), ROOT (one root across part of speech and form, ROOT2), OPP (opposed\n               families, rel.py's table on root ids), FIELD (a shared Louw-Nida subdomain)\n  relational   PAIR (two roots held together), FRAME (a verb with doer A0 or receiver A1, MACULA frames; pronouns through referents)\n  transform    on FRAME, each labelled: F_SAME, F_NEGATE (polarity turned), F_EXCHANGE (A0 and A1 exchanged, with or without the voice turned: the rest killed / the rest kill), F_VOICE (voice\n               turned), F_OPPOSE (the verb replaced by its opposite); on lexical items, OPP\n  span/scale   address: the verse. Lexical and PAIR are detected within one verse; FRAME arguments may lie in another verse\n               (referents). Not yet seen: relations spanning verses as one unit, distributed or fused correspondences, sequence.\n  not seen     reciprocity (X done as X was done), sequence and order, discontinuous anchors",
+ "coverage": "(what this instrument can see; every result carries it):\n  lexical      LEMMA (the same word, names included), ROOT (one root across part of speech and form, ROOT2), OPP (opposed\n               families, rel.py's table on root ids), FIELD (a shared Louw-Nida subdomain)\n  relational   PAIR (two roots held together), FRAME (a verb with doer A0 or receiver A1, MACULA frames; pronouns through referents)\n  transform    on FRAME, each labelled: F_SAME, F_NEGATE (polarity turned), F_EXCHANGE (A0 and A1 exchanged, with or without the voice turned: the rest killed / the rest kill), F_VOICE (voice\n               turned), F_OPPOSE (the verb replaced by its opposite); on lexical items, OPP\n  span/scale   address: the verse. Lexical and PAIR within one verse; FRAME arguments may lie in another verse (referents);\n               SPAN (v0.3): two roots with one in the verse and the other in the verse before or after (same book), matched to a\n               pair held in one verse or spread the same way on the other side: a relation distributed in one text and fused in\n               the other, or distributed in both. RECIP (v0.3): reciprocity, X done as X was done (a root repeated in the verse\n               with ὡς, καθώς, καθάπερ, ὥσπερ or ἀντί), matched on the verse's verbs, labelled same or negated (repay as repaid,\n               commanded at Rev 18:6; evil for evil, forbidden at 1 Thess 5:15).\n  not seen     spans wider than three verses, sequence and order, discontinuous anchors",
  "weights_by_round": [
   {
    "lift": {
-    "LEMMA": 1.144,
-    "ROOT": 1.129,
-    "OPP": 0.994,
-    "FIELD": 1.045,
-    "PAIR": 1.314,
-    "F_SAME": 1.05,
-    "F_NEGATE": 1.036,
-    "F_EXCHANGE": 1.065,
-    "F_VOICE": 0.974,
-    "F_OPPOSE": 1.168
+    "LEMMA": 1.116,
+    "ROOT": 1.101,
+    "OPP": 0.985,
+    "FIELD": 1.04,
+    "PAIR": 1.275,
+    "SPAN": 1.577,
+    "F_SAME": 1.067,
+    "F_NEGATE": 1.053,
+    "F_EXCHANGE": 1.088,
+    "F_VOICE": 1.011,
+    "F_OPPOSE": 1.164,
+    "RECIP": 0.977
    },
    "w": {
-    "LEMMA": 1.048,
-    "ROOT": 1.034,
-    "OPP": 0.91,
-    "FIELD": 0.957,
-    "PAIR": 1.203,
-    "F_SAME": 0.961,
-    "F_NEGATE": 0.949,
-    "F_EXCHANGE": 0.975,
-    "F_VOICE": 0.892,
-    "F_OPPOSE": 1.07
+    "LEMMA": 0.995,
+    "ROOT": 0.982,
+    "OPP": 0.879,
+    "FIELD": 0.928,
+    "PAIR": 1.137,
+    "SPAN": 1.407,
+    "RECIP": 0.872,
+    "F_SAME": 0.952,
+    "F_NEGATE": 0.939,
+    "F_EXCHANGE": 0.971,
+    "F_VOICE": 0.902,
+    "F_OPPOSE": 1.038
    }
   },
   {
    "lift": {
-    "LEMMA": 1.144,
-    "ROOT": 1.129,
-    "OPP": 0.994,
-    "FIELD": 1.045,
-    "PAIR": 1.314,
-    "F_SAME": 1.051,
-    "F_NEGATE": 1.037,
-    "F_EXCHANGE": 1.066,
-    "F_VOICE": 0.974,
-    "F_OPPOSE": 1.165
+    "LEMMA": 1.116,
+    "ROOT": 1.102,
+    "OPP": 0.985,
+    "FIELD": 1.04,
+    "PAIR": 1.276,
+    "SPAN": 1.58,
+    "F_SAME": 1.072,
+    "F_NEGATE": 1.059,
+    "F_EXCHANGE": 1.096,
+    "F_VOICE": 1.018,
+    "F_OPPOSE": 1.16,
+    "RECIP": 0.977
    },
    "w": {
-    "LEMMA": 1.048,
-    "ROOT": 1.034,
-    "OPP": 0.91,
-    "FIELD": 0.957,
-    "PAIR": 1.203,
-    "F_SAME": 0.963,
-    "F_NEGATE": 0.95,
-    "F_EXCHANGE": 0.977,
-    "F_VOICE": 0.892,
-    "F_OPPOSE": 1.067
+    "LEMMA": 0.994,
+    "ROOT": 0.981,
+    "OPP": 0.877,
+    "FIELD": 0.926,
+    "PAIR": 1.136,
+    "SPAN": 1.406,
+    "RECIP": 0.87,
+    "F_SAME": 0.954,
+    "F_NEGATE": 0.942,
+    "F_EXCHANGE": 0.976,
+    "F_VOICE": 0.906,
+    "F_OPPOSE": 1.032
    }
   },
   {
    "lift": {
-    "LEMMA": 1.144,
-    "ROOT": 1.129,
-    "OPP": 0.994,
-    "FIELD": 1.045,
-    "PAIR": 1.314,
-    "F_SAME": 1.051,
-    "F_NEGATE": 1.037,
-    "F_EXCHANGE": 1.066,
-    "F_VOICE": 0.974,
-    "F_OPPOSE": 1.165
+    "LEMMA": 1.116,
+    "ROOT": 1.102,
+    "OPP": 0.985,
+    "FIELD": 1.04,
+    "PAIR": 1.276,
+    "SPAN": 1.58,
+    "F_SAME": 1.072,
+    "F_NEGATE": 1.059,
+    "F_EXCHANGE": 1.096,
+    "F_VOICE": 1.018,
+    "F_OPPOSE": 1.16,
+    "RECIP": 0.977
    },
    "w": {
-    "LEMMA": 1.048,
-    "ROOT": 1.034,
-    "OPP": 0.91,
-    "FIELD": 0.957,
-    "PAIR": 1.203,
-    "F_SAME": 0.963,
-    "F_NEGATE": 0.95,
-    "F_EXCHANGE": 0.977,
-    "F_VOICE": 0.892,
-    "F_OPPOSE": 1.067
+    "LEMMA": 0.994,
+    "ROOT": 0.981,
+    "OPP": 0.877,
+    "FIELD": 0.926,
+    "PAIR": 1.136,
+    "SPAN": 1.407,
+    "RECIP": 0.87,
+    "F_SAME": 0.954,
+    "F_NEGATE": 0.942,
+    "F_EXCHANGE": 0.976,
+    "F_VOICE": 0.906,
+    "F_OPPOSE": 1.032
    }
   },
   {
    "lift": {
-    "LEMMA": 1.144,
-    "ROOT": 1.129,
-    "OPP": 0.994,
-    "FIELD": 1.045,
-    "PAIR": 1.314,
-    "F_SAME": 1.051,
-    "F_NEGATE": 1.037,
-    "F_EXCHANGE": 1.066,
-    "F_VOICE": 0.974,
-    "F_OPPOSE": 1.165
+    "LEMMA": 1.116,
+    "ROOT": 1.102,
+    "OPP": 0.985,
+    "FIELD": 1.04,
+    "PAIR": 1.276,
+    "SPAN": 1.58,
+    "F_SAME": 1.072,
+    "F_NEGATE": 1.059,
+    "F_EXCHANGE": 1.096,
+    "F_VOICE": 1.018,
+    "F_OPPOSE": 1.16,
+    "RECIP": 0.977
    },
    "w": {
-    "LEMMA": 1.048,
-    "ROOT": 1.034,
-    "OPP": 0.91,
-    "FIELD": 0.957,
-    "PAIR": 1.203,
-    "F_SAME": 0.963,
-    "F_NEGATE": 0.95,
-    "F_EXCHANGE": 0.977,
-    "F_VOICE": 0.892,
-    "F_OPPOSE": 1.067
+    "LEMMA": 0.994,
+    "ROOT": 0.981,
+    "OPP": 0.877,
+    "FIELD": 0.926,
+    "PAIR": 1.136,
+    "SPAN": 1.407,
+    "RECIP": 0.87,
+    "F_SAME": 0.954,
+    "F_NEGATE": 0.942,
+    "F_EXCHANGE": 0.976,
+    "F_VOICE": 0.906,
+    "F_OPPOSE": 1.032
    }
   },
   {
    "lift": {
-    "LEMMA": 1.144,
-    "ROOT": 1.129,
-    "OPP": 0.994,
-    "FIELD": 1.045,
-    "PAIR": 1.314,
-    "F_SAME": 1.051,
-    "F_NEGATE": 1.037,
-    "F_EXCHANGE": 1.066,
-    "F_VOICE": 0.974,
-    "F_OPPOSE": 1.165
+    "LEMMA": 1.116,
+    "ROOT": 1.102,
+    "OPP": 0.985,
+    "FIELD": 1.04,
+    "PAIR": 1.276,
+    "SPAN": 1.58,
+    "F_SAME": 1.072,
+    "F_NEGATE": 1.059,
+    "F_EXCHANGE": 1.096,
+    "F_VOICE": 1.018,
+    "F_OPPOSE": 1.16,
+    "RECIP": 0.977
    },
    "w": {
-    "LEMMA": 1.048,
-    "ROOT": 1.034,
-    "OPP": 0.91,
-    "FIELD": 0.957,
-    "PAIR": 1.203,
-    "F_SAME": 0.963,
-    "F_NEGATE": 0.95,
-    "F_EXCHANGE": 0.977,
-    "F_VOICE": 0.892,
-    "F_OPPOSE": 1.067
+    "LEMMA": 0.994,
+    "ROOT": 0.981,
+    "OPP": 0.877,
+    "FIELD": 0.926,
+    "PAIR": 1.136,
+    "SPAN": 1.407,
+    "RECIP": 0.87,
+    "F_SAME": 0.954,
+    "F_NEGATE": 0.942,
+    "F_EXCHANGE": 0.976,
+    "F_VOICE": 0.906,
+    "F_OPPOSE": 1.032
    }
   }
  ],
  "lambda": {
   "local": 0.5,
-  "global": 0.5
+  "global": 0.0
  },
- "median_direct": 2.7934167058449533e-07,
+ "median_direct": 3.817763004228463e-07,
  "checks": {
   "Ephesus in Ephesus": {
    "pair": [
     "EPH 1:1",
     "REV 2:1"
    ],
-   "rank_direct": 94,
-   "rank_S": 94,
+   "rank_direct": 83,
+   "rank_S": 84,
    "contributions": {
     "direct": {
-     "LEMMA": 9.094,
-     "ROOT": 7.329,
-     "FIELD": 0.832
+     "LEMMA": 6.309,
+     "ROOT": 5.086,
+     "FIELD": 0.589,
+     "SPAN": 3.786
     },
-    "local_context": 0.029,
-    "global_context": 0.12,
-    "S_over_median_direct": 17.403
+    "local_context": 0.023,
+    "global_context": 0.0,
+    "S_over_median_direct": 15.793
    },
    "witness": {
     "LEMMA": [
@@ -387,7 +532,20 @@
       ],
       "rarity": 2.01
      }
-    ]
+    ],
+    "SPAN": {
+     "spread_in_x": [],
+     "spread_in_y": [
+      [
+       "αποστολ",
+       "εφεσ"
+      ],
+      [
+       "ειμι",
+       "εφεσ"
+      ]
+     ]
+    }
    }
   },
   "Ephesus in the list": {
@@ -395,17 +553,18 @@
     "EPH 1:1",
     "REV 1:11"
    ],
-   "rank_direct": 95,
-   "rank_S": 95,
+   "rank_direct": 96,
+   "rank_S": 96,
    "contributions": {
     "direct": {
-     "LEMMA": 9.094,
-     "ROOT": 7.329,
-     "FIELD": 0.459
+     "LEMMA": 6.309,
+     "ROOT": 5.086,
+     "FIELD": 0.325,
+     "SPAN": 1.724
     },
-    "local_context": 0.261,
-    "global_context": 0.066,
-    "S_over_median_direct": 17.209
+    "local_context": 0.268,
+    "global_context": 0.0,
+    "S_over_median_direct": 13.713
    },
    "witness": {
     "LEMMA": [
@@ -470,7 +629,16 @@
       ],
       "rarity": 2.01
      }
-    ]
+    ],
+    "SPAN": {
+     "spread_in_x": [
+      [
+       "εφεσ",
+       "κυρ"
+      ]
+     ],
+     "spread_in_y": []
+    }
    }
   },
   "Laodicea named": {
@@ -482,14 +650,15 @@
    "rank_S": 2,
    "contributions": {
     "direct": {
-     "LEMMA": 16.787,
-     "ROOT": 14.034,
-     "FIELD": 1.138,
-     "PAIR": 23.761
+     "LEMMA": 11.647,
+     "ROOT": 9.739,
+     "FIELD": 0.806,
+     "PAIR": 16.416,
+     "SPAN": 3.404
     },
-    "local_context": 0.114,
-    "global_context": 0.078,
-    "S_over_median_direct": 55.911
+    "local_context": 0.144,
+    "global_context": 0.0,
+    "S_over_median_direct": 42.155
    },
    "witness": {
     "LEMMA": [
@@ -599,7 +768,20 @@
       "εκκλησ",
       "λαοδικ"
      ]
-    ]
+    ],
+    "SPAN": {
+     "spread_in_x": [
+      [
+       "εκκλησ",
+       "λεγ"
+      ],
+      [
+       "λαοδικ",
+       "λεγ"
+      ]
+     ],
+     "spread_in_y": []
+    }
    }
   },
   "Laodicea in the list": {
@@ -611,14 +793,15 @@
    "rank_S": 1,
    "contributions": {
     "direct": {
-     "LEMMA": 16.787,
-     "ROOT": 14.034,
-     "FIELD": 1.327,
-     "PAIR": 23.761
+     "LEMMA": 11.647,
+     "ROOT": 9.739,
+     "FIELD": 0.94,
+     "PAIR": 16.416,
+     "SPAN": 11.055
     },
-    "local_context": 0.151,
-    "global_context": 0.034,
-    "S_over_median_direct": 56.094
+    "local_context": 0.169,
+    "global_context": 0.0,
+    "S_over_median_direct": 49.965
    },
    "witness": {
     "LEMMA": [
@@ -734,7 +917,36 @@
       "εκκλησ",
       "λαοδικ"
      ]
-    ]
+    ],
+    "SPAN": {
+     "spread_in_x": [
+      [
+       "βλεπ",
+       "εκκλησ"
+      ],
+      [
+       "βλεπ",
+       "λαοδικ"
+      ],
+      [
+       "εκκλησ",
+       "κυρ"
+      ],
+      [
+       "εκκλησ",
+       "λεγ"
+      ],
+      [
+       "κυρ",
+       "λαοδικ"
+      ],
+      [
+       "λαοδικ",
+       "λεγ"
+      ]
+     ],
+     "spread_in_y": []
+    }
    }
   },
   "bound/loosed": {
@@ -746,15 +958,16 @@
    "rank_S": 1,
    "contributions": {
     "direct": {
-     "LEMMA": 21.667,
-     "ROOT": 18.114,
-     "FIELD": 4.493,
-     "PAIR": 75.252,
-     "F_NEGATE": 4649.746
+     "LEMMA": 15.033,
+     "ROOT": 12.571,
+     "FIELD": 3.181,
+     "PAIR": 51.989,
+     "SPAN": 21.078,
+     "F_NEGATE": 3375.117
     },
-    "local_context": 0.216,
-    "global_context": 0.231,
-    "S_over_median_direct": 4769.719
+    "local_context": 0.268,
+    "global_context": 0.0,
+    "S_over_median_direct": 3479.236
    },
    "witness": {
     "LEMMA": [
@@ -1011,6 +1224,59 @@
       "λυω"
      ]
     ],
+    "SPAN": {
+     "spread_in_x": [],
+     "spread_in_y": [
+      [
+       "δει",
+       "δεω"
+      ],
+      [
+       "δει",
+       "ειμι"
+      ],
+      [
+       "δει",
+       "ορα"
+      ],
+      [
+       "δει",
+       "σατανασ"
+      ],
+      [
+       "δεω",
+       "ετοσ"
+      ],
+      [
+       "δεω",
+       "λυω"
+      ],
+      [
+       "ειμι",
+       "ετοσ"
+      ],
+      [
+       "ειμι",
+       "λυω"
+      ],
+      [
+       "ετοσ",
+       "ορα"
+      ],
+      [
+       "ετοσ",
+       "σατανασ"
+      ],
+      [
+       "λυω",
+       "ορα"
+      ],
+      [
+       "λυω",
+       "σατανασ"
+      ]
+     ]
+    },
     "FRAME": [
      {
       "transform": "F_NEGATE",
@@ -1050,15 +1316,16 @@
    "rank_S": 1,
    "contributions": {
     "direct": {
-     "LEMMA": 14.216,
-     "ROOT": 11.841,
-     "FIELD": 1.885,
-     "PAIR": 23.761,
-     "F_EXCHANGE": 5216.016
+     "LEMMA": 9.863,
+     "ROOT": 8.218,
+     "FIELD": 1.335,
+     "PAIR": 16.416,
+     "SPAN": 2.999,
+     "F_EXCHANGE": 3813.561
     },
-    "local_context": 0.273,
-    "global_context": 0.291,
-    "S_over_median_direct": 5268.284
+    "local_context": 0.264,
+    "global_context": 0.0,
+    "S_over_median_direct": 3852.655
    },
    "witness": {
     "LEMMA": [
@@ -1174,6 +1441,19 @@
       "λοιπ"
      ]
     ],
+    "SPAN": {
+     "spread_in_x": [
+      [
+       "αποκτειν",
+       "ερχ"
+      ],
+      [
+       "ερχ",
+       "λοιπ"
+      ]
+     ],
+     "spread_in_y": []
+    },
     "FRAME": [
      {
       "transform": "F_EXCHANGE",
@@ -1213,14 +1493,14 @@
    "rank_S": 1,
    "contributions": {
     "direct": {
-     "LEMMA": 26.524,
-     "ROOT": 21.638,
-     "FIELD": 4.169,
-     "PAIR": 129.758
+     "LEMMA": 18.403,
+     "ROOT": 15.016,
+     "FIELD": 2.952,
+     "PAIR": 89.645
     },
-    "local_context": 0.496,
-    "global_context": 0.277,
-    "S_over_median_direct": 182.863
+    "local_context": 0.495,
+    "global_context": 0.0,
+    "S_over_median_direct": 126.511
    },
    "witness": {
     "LEMMA": [
@@ -1558,17 +1838,18 @@
     "1TH 5:2",
     "REV 3:3"
    ],
-   "rank_direct": 18,
-   "rank_S": 18,
+   "rank_direct": 19,
+   "rank_S": 19,
    "contributions": {
     "direct": {
-     "LEMMA": 9.094,
-     "ROOT": 7.106,
-     "FIELD": 2.722
+     "LEMMA": 6.309,
+     "ROOT": 4.931,
+     "FIELD": 1.927,
+     "SPAN": 1.724
     },
-    "local_context": 0.301,
-    "global_context": 0.04,
-    "S_over_median_direct": 19.262
+    "local_context": 0.305,
+    "global_context": 0.0,
+    "S_over_median_direct": 15.197
    },
    "witness": {
     "LEMMA": [
@@ -1699,7 +1980,16 @@
       ],
       "rarity": 2.44
      }
-    ]
+    ],
+    "SPAN": {
+     "spread_in_x": [
+      [
+       "εχω",
+       "κλεπ"
+      ]
+     ],
+     "spread_in_y": []
+    }
    }
   },
   "πορνεία": {
@@ -1711,14 +2001,15 @@
    "rank_S": 2,
    "contributions": {
     "direct": {
-     "LEMMA": 8.5,
-     "ROOT": 10.419,
-     "FIELD": 1.56,
-     "PAIR": 24.661
+     "LEMMA": 5.897,
+     "ROOT": 7.23,
+     "FIELD": 1.105,
+     "PAIR": 17.037,
+     "SPAN": 2.822
     },
-    "local_context": 0.235,
-    "global_context": 0.057,
-    "S_over_median_direct": 45.431
+    "local_context": 0.259,
+    "global_context": 0.0,
+    "S_over_median_direct": 34.35
    },
    "witness": {
     "LEMMA": [
@@ -1823,6 +2114,163 @@
       "θελ",
       "πορν"
      ]
+    ],
+    "SPAN": {
+     "spread_in_x": [
+      [
+       "διδω",
+       "θελ"
+      ],
+      [
+       "διδω",
+       "πορν"
+      ]
+     ],
+     "spread_in_y": []
+    }
+   }
+  },
+  "repaying in kind": {
+   "pair": [
+    "1TH 5:15",
+    "REV 18:6"
+   ],
+   "rank_direct": 10,
+   "rank_S": 10,
+   "contributions": {
+    "direct": {
+     "LEMMA": 5.236,
+     "ROOT": 2.268,
+     "FIELD": 1.755,
+     "SPAN": 1.063,
+     "RECIP": 860.0
+    },
+    "local_context": 0.162,
+    "global_context": 0.0,
+    "S_over_median_direct": 870.485
+   },
+   "witness": {
+    "LEMMA": [
+     {
+      "item": "αποδιδωμι",
+      "x": [
+       "ἀποδῷ"
+      ],
+      "y": [
+       "ἀπόδοτε",
+       "ἀπέδωκεν"
+      ],
+      "rarity": 5.15
+     }
+    ],
+    "ROOT": [
+     {
+      "item": "διδω",
+      "x": [
+       "ἀποδῷ"
+      ],
+      "y": [
+       "ἀπόδοτε",
+       "ἀπέδωκεν"
+      ],
+      "rarity": 2.67
+     }
+    ],
+    "FIELD": [
+     {
+      "item": "013004",
+      "x": [
+       "ὁρᾶτε",
+       "ἀποδῷ"
+      ],
+      "y": [
+       "ἀπόδοτε",
+       "ἀπέδωκεν"
+      ],
+      "rarity": 0.55
+     },
+     {
+      "item": "038002",
+      "x": [
+       "ἀποδῷ"
+      ],
+      "y": [
+       "ἀπόδοτε",
+       "ἀπέδωκεν"
+      ],
+      "rarity": 4.51
+     },
+     {
+      "item": "057",
+      "x": [
+       "ἀποδῷ"
+      ],
+      "y": [
+       "ἀπόδοτε",
+       "ἀπέδωκεν"
+      ],
+      "rarity": 5.15
+     },
+     {
+      "item": "057012",
+      "x": [
+       "ἀποδῷ"
+      ],
+      "y": [
+       "ἀπόδοτε",
+       "ἀπέδωκεν"
+      ],
+      "rarity": 2.43
+     },
+     {
+      "item": "057015",
+      "x": [
+       "ἀποδῷ"
+      ],
+      "y": [
+       "ἀπόδοτε",
+       "ἀπέδωκεν"
+      ],
+      "rarity": 4.41
+     },
+     {
+      "item": "090011",
+      "x": [
+       "ἀποδῷ"
+      ],
+      "y": [
+       "ἀπόδοτε",
+       "ἀπέδωκεν"
+      ],
+      "rarity": 2.11
+     },
+     {
+      "item": "091002",
+      "x": [
+       "ὁρᾶτε"
+      ],
+      "y": [
+       "καὶ"
+      ],
+      "rarity": 1.8
+     }
+    ],
+    "SPAN": {
+     "spread_in_x": [],
+     "spread_in_y": [
+      [
+       "διδω",
+       "ορα"
+      ]
+     ]
+    },
+    "RECIP": [
+     {
+      "verb": "διδω",
+      "label": "same",
+      "x_negated": false,
+      "y_negated": false
+     }
     ]
    }
   }
