@@ -485,6 +485,145 @@
 - **Order.** Revelation's loci for 41–60: 3:11 and 2:25, 18:4, 2:9 and 3:9 and 22:2, 13:6, 14:18, 12:5, 6:2, 6:4 and 6:14, 17:14, 4:8 and 14:13, 14:13 and 21:1, 4:4, none, 2:9, 3:4, 11:8, 14:15, 2:10, 1:18 and 9:6, 5:6. The letters again (Thyatira, Philadelphia, Smyrna, Sardis), now with the seals (6:2, 4, 14) and the throne (4:4, 8).
 - **The openings test (23:21).** Of 41–60, none adds a scene, a future or a place above that Revelation lacks. 47 and 48 take seal members (the rider, the peace, the mountain) and set them as conditions of a disciple's life.
 
+---
+
+## 61–80
+
+**61.** Two will rest on a couch (ϭⲗⲟϭ); one will die, one will live. Salome: who are you, man, that you have come up on my couch and eaten from my table? I am the one who comes from the undivided; I was given some of the things of my Father. — I am your disciple. — When one becomes undivided, one is filled with light; when divided, filled with darkness. **[R]**
+- *Innocent:* Luke 17:34.
+- *Revelation:* the letter to Thyatira.
+  - 2:18, ὁ Υἱὸς τοῦ Θεοῦ;
+  - 2:20, the woman who teaches φαγεῖν εἰδωλόθυτα;
+  - 2:22, βάλλω αὐτὴν εἰς κλίνην;
+  - 2:23, her children killed ἐν θανάτῳ;
+  - 2:27–28, ὡς κἀγὼ εἴληφα παρὰ τοῦ Πατρός μου, καὶ δώσω αὐτῷ τὸν ἀστέρα τὸν πρωϊνόν.
+  - **V** (BODY-MAP 4.10)
+- *Operation:* DENARRATE and INVERT. The whole Thyatira letter stands behind this one saying. The order of the letter is kept: a woman, her bed, eating at her table, death, and the speaker's "as I received from my Father", then light (the morning star). Thomas turns it. The woman in Thomas is not cast on the bed; she asks who has come up on hers, and becomes a disciple. "Given of the things of my Father" is 2:28's "as I received from my Father", and the light that fills the undivided is 2:28's morning star.
+- *Strength:* among the strongest units so far. One letter, in its own order, inside one saying.
+
+**62.** I tell my mysteries (ⲙⲩⲥⲧⲏⲣⲓⲟⲛ) to those worthy of my mysteries. Do not let your left hand know what your right hand does. **[R]**
+- *Innocent:* Mark 4:11; Matt 6:3.
+- *Revelation:* 1:20, τὸ μυστήριον τῶν ἑπτὰ ἀστέρων οὓς εἶδες ἐπὶ τῆς δεξιᾶς μου; 10:7, ἐτελέσθη τὸ μυστήριον τοῦ Θεοῦ; 10:2, τὸν πόδα αὐτοῦ τὸν δεξιὸν ἐπὶ τῆς θαλάσσης, τὸν δὲ εὐώνυμον ἐπὶ τῆς γῆς (Revelation's only left). **V**
+- *Operation:* KEEP and INWARD. Revelation's mystery is in the right hand (1:20). Thomas tells the mystery and keeps the right hand's act from the left. The right and the left together, once in Revelation, are the angel with the little scroll (10:2), the angel who says the mystery will be finished (10:7).
+
+**63.** A rich man (ⲡⲗⲟⲩⲥⲓⲟⲥ) with much money says: I will use my money to sow, reap, plant, and fill my storehouses with fruit, so that I lack nothing. That was his thinking in his heart, and that night he died. Whoever has ears. **[R]**
+- *Innocent:* Luke 12:16–21.
+- *Revelation:* 3:17, Πλούσιός εἰμι … καὶ οὐδὲν χρείαν ἔχω; 18:7–8, ἐν τῇ καρδίᾳ αὐτῆς λέγει ὅτι Κάθημαι βασίλισσα … διὰ τοῦτο ἐν μιᾷ ἡμέρᾳ ἥξουσιν αἱ πληγαὶ αὐτῆς, θάνατος; the ear refrain. **V**
+- *Operation:* KEEP. Three Revelation members with the Lukan parable:
+  - "so that I lack nothing" is Laodicea's οὐδὲν χρείαν ἔχω (Luke has "take your rest, eat, drink");
+  - the saying in the heart, then sudden death, is Babylon's (18:7–8);
+  - the refrain closes it, as it closes a letter.
+
+**64.** The supper, the guests, the merchants (ⲉⲙⲡⲟⲣⲟⲥ) and buyers shut out. **[R]**
+- *Revelation:* 19:7–9; 18:3, 11, 15, 23; 13:17; 21:27. **V** (BODY-MAP §3.5)
+- *Operation:* KEEP and INVERT. Revelation's merchants lose their buyers, and its supper is a wedding. Thomas's supper turns on buying and shuts the merchants out.
+
+**65.** A good man had a vineyard and gave it to tenants. He sent a servant for its fruit; they beat him. He sent another; they beat him. He sent his son; they killed him. Whoever has ears. **[R]**
+- *Innocent:* Mark 12:1–9.
+- *Revelation:* 14:18–20, the vine of the earth; 11:7–8, the witnesses killed; 5:9, ἐσφάγης; the ear refrain. **V**
+- *Operation:* KEEP (the refrain closing a parable). The parable is Mark's, without Mark's ending. Thomas stops at the killing and the ear, as a letter stops at the ear.
+
+**66.** Show me the stone the builders rejected: it is the cornerstone.
+- *Innocent:* Ps 117:22 LXX; Mark 12:10.
+- *Revelation:* 21:14, 19, the foundations of precious stone; 2:17, ψῆφον λευκήν. **V**
+- *Operation:* none beyond stones. The Psalm carries it.
+
+**67.** Whoever knows the all but lacks (ϭⲣⲱϩ) in themselves lacks everything. **[new]**
+- *Innocent:* "know yourself" (#1821, Philo's room).
+- *Revelation:* 3:17, Laodicea, οὐδὲν χρείαν ἔχω, καὶ οὐκ οἶδας ὅτι σὺ εἶ ὁ ταλαίπωρος … καὶ πτωχὸς καὶ τυφλὸς καὶ γυμνός. **V**
+- *Operation:* INVERT and INWARD. Laodicea needs nothing and does not know it lacks everything. Thomas: knowing all while lacking in oneself is lacking everything. The same not-knowing and the same lack, turned from a church's boast into a condition of the self.
+- *Note:* Laodicea again. 63 and 67 hold it on either side of the supper.
+
+**68.** Blessed are you when you are hated and persecuted, and they will find no place (ⲧⲟⲡⲟⲥ) where they have persecuted you. **[new]**
+- *Innocent:* Matt 5:10–11; Luke 6:22.
+- *Revelation:* 12:13, ὁ δράκων … ἐδίωξεν τὴν γυναῖκα; 12:8, οὐδὲ τόπος εὑρέθη αὐτῶν ἔτι ἐν τῷ οὐρανῷ; 20:11, καὶ τόπος οὐχ εὑρέθη αὐτοῖς; 12:6 and 14, the woman's τόπος prepared in the desert. **V**
+- *Operation:* KEEP. The member the Synoptic beatitude lacks is "no place will be found", and it is Revelation's, twice (12:8; 20:11), in the same chapter as the persecution (12:13). In Revelation the dragon and his angels lose their place, and the persecuted woman is given hers. Thomas gives the persecuted the blessing and leaves the persecutors with no place.
+
+**69.** Blessed are those persecuted in their heart; they have truly known the Father. Blessed are the hungry, for the belly of the one who desires will be filled. **[new]**
+- *Innocent:* Matt 5:6, 8, 10; Luke 6:21.
+- *Revelation:* 7:16, οὐ πεινάσουσιν ἔτι; 12:13. **V**
+- *Operation:* INWARD. The persecution moves to the heart. The hunger that ends for the multitude in white (7:16) is the belly filled.
+- *Status:* thin; the beatitudes carry it.
+
+**70.** If you bring forth (ϫⲡⲉ-, give birth to) what is in you, what you have will save you; if you do not have it in you, what you do not have in you will kill you. **[new]** (#1821's residue)
+- *Innocent:* none located (#1821, T7.5).
+- *Revelation:* 12:2, ἐν γαστρὶ ἔχουσα, καὶ κράζει ὠδίνουσα καὶ βασανιζομένη τεκεῖν; 12:5, καὶ ἔτεκεν υἱόν … καὶ ἡρπάσθη τὸ τέκνον αὐτῆς πρὸς τὸν Θεόν. **V**
+- *Operation:* INWARD, as reading. The Coptic verb is the verb of birth. Revelation's woman has a child within her, gives birth, and the child is caught up and saved from the dragon. Thomas makes it the reader's: bring to birth what is in you, and it will save you.
+- *Status:* a reading, offered for the residue. #1821 (T7.7b) read 70 as the compositional purpose of the book in one sentence. If this reading holds, the purpose is Revelation 12 turned inward.
+
+**71.** I will destroy [this] house, and no one will be able to build it [again]. **[new]**
+- *Innocent:* Mark 14:58; John 2:19 (the temple destroyed and raised in three days).
+- *Revelation:* 11:1–2, the temple measured, the outer court given to the nations to trample; 21:22, Καὶ ναὸν οὐκ εἶδον ἐν αὐτῇ. **V**
+- *Operation:* INVERT. John and Mark have the temple destroyed and rebuilt. Thomas has it destroyed and never rebuilt. That is Revelation's end-state: the city has no temple (21:22).
+- *Left over:* lacunose. **M**
+
+**72.** Someone: tell my brothers to divide my father's possessions with me. Who made me a divider? He turned to his disciples: I am not a divider, am I?
+- *Innocent:* Luke 12:13–14.
+- *Revelation:* none located.
+- *Left over:* the saying. Its "divider" stands with 61's "undivided" (reading).
+
+**73.** The harvest is great but the workers are few; beg the Lord to send workers to the harvest.
+- *Innocent:* Matt 9:37–38.
+- *Revelation:* 14:15, ἐξηράνθη ὁ θερισμὸς τῆς γῆς. **V**
+- *Operation:* none beyond the harvest. Synoptic.
+
+**74.** Lord, there are many around the drinking trough, but nothing in the well. (#1821's residue)
+- *Innocent:* none located; Origen, *Contra Celsum* 8.15, quotes a near form (**M**).
+- *Revelation:* 7:17 and 21:6, the springs of the water of life; 9:1–2, τὸ φρέαρ τῆς ἀβύσσου. **V**
+- *Operation:* none located.
+- *Left over:* the saying. The Coptic word is uncertain (ϣⲱⲛⲉ as written; ϣⲱⲧⲉ "well" by emendation). **M**
+
+**75.** Many stand at the door, but the solitary will enter the bridal chamber. **[R]**
+- *Revelation:* 3:20; 19:7–9. **V** (BODY-MAP §3.5)
+- *Operation:* INVERT. Revelation's one stands at the door and knocks. Thomas's many stand at the door outside.
+
+**76.** The merchant with cargo (ⲫⲟⲣⲧⲓⲟⲛ) sells it and buys the one pearl; treasure where no moth comes near to eat and no worm destroys. **[R]**
+- *Revelation:* 18:11–12, the γόμος and μαργαριτῶν no one buys; 21:21, ἐξ ἑνὸς μαργαρίτου. **V** (BODY-MAP 4.11)
+- *Operation:* INVERT. Revelation's merchants weep over cargo no one buys. Thomas's merchant sells the cargo and keeps the one pearl, which Revelation makes into the gates.
+
+**77.** I am the light over all. I am the all; the all came forth from me and the all reached me. Split wood, I am there; lift the stone, you will find me there. **[R]**
+- *Innocent:* John 8:12; Eccl 10:9 (wood and stone; #1821); Wis 7.
+- *Revelation:* 1:8 and 22:13, Ἐγώ εἰμι τὸ Ἄλφα καὶ τὸ Ὦ … ἡ ἀρχὴ καὶ τὸ τέλος; 4:11, σὺ ἔκτισας τὰ πάντα; 21:5, καινὰ ποιῶ πάντα; 21:23, the light of the city. **V**
+- *Operation:* INWARD (T3).
+  - The I-am of beginning and end becomes "the all came forth from me and reached me", which is Alpha and Omega stated as a path.
+  - The light over the city becomes the light over all.
+  - The presence moves into wood and stone, the materials of the idols Revelation condemns (9:20, τὰ εἴδωλα … τὰ λίθινα καὶ τὰ ξύλινα). This is an INVERT within the INWARD.
+
+**78.** Why have you come out to the field? To see a reed shaken by the wind, and a person in soft garments like your kings and great ones (ⲙⲉⲅⲓⲥⲧⲁⲛⲟⲥ)? They wear soft garments and cannot know the truth. **[new]**
+- *Revelation:* 6:15; 17:3–4; 18:16, 23; 11:1 and 21:15 (the reed). **V** (BODY-MAP §3.3; μεγιστάν only Mark 6:21, Rev 6:15, 18:23)
+- *Operation:* KEEP and INVERT. The pair of kings and great ones is Revelation's, added to the saying about John. The clothed figure seen in the desert is Revelation's harlot.
+
+**79.** A woman in the crowd: blessed the womb that bore you and the breasts that fed you. He: blessed those who have heard the word (ⲗⲟⲅⲟⲥ) of the Father and kept it in truth. Days will come when you will say: blessed the womb that has not conceived and the breasts that have not given milk. **[new]**
+- *Innocent:* Luke 11:27–28; 23:29.
+- *Revelation:* 1:3 and 22:7, μακάριος ὁ τηρῶν τοὺς λόγους; 12:2, ἐν γαστρὶ ἔχουσα; 19:13, ὁ Λόγος τοῦ Θεοῦ. **V** (BODY-MAP 4.4)
+- *Operation:* KEEP. The womb is kept, and the blessing moves from it to hearing and keeping the word: Revelation's first makarism. The woman bearing in Revelation 12 stands behind the womb, and the "days will come" is the barren blessing.
+- *Status:* Luke carries both halves. Revelation carries the makarism's form.
+
+**80.** Whoever has known the world has found the body (ⲥⲱⲙⲁ); whoever has found the body, the world is not worthy of them. **[R]**
+- *Revelation:* 11:8–9 (the bodies in the street; 56 has πτῶμα where 80 has σῶμα); 18:13, σωμάτων, Revelation's only σῶμα, in the cargo list: bodies and souls of men. **V**
+- *Operation:* DENARRATE (T3, with 56). 56 and 80 are the one saying twice. The second takes σῶμα, which in Revelation occurs only among Babylon's cargo (18:13). The world known is the market that sells bodies.
+
+---
+
+## Tally after 0–80
+
+- **81 units read.**
+- **61–80:**
+  - With a Revelation operation: 15.
+    - Already **[R]**: 61, 62, 63, 64, 65, 75, 76, 77, 80.
+    - New: 67, 68, 69, 70, 71, 78, 79.
+  - None located: 66, 72, 73, 74.
+- **0–80 together:** 60 units with a Revelation operation, 29 of them new by reading.
+- **Sharpest of 61–80:**
+  - 61: the Thyatira letter in its own order inside one saying (woman, bed, table, death, "as I received from my Father", light).
+  - 68: "no place will be found", Revelation 12:8 and 20:11, the member the beatitude lacks, in the chapter of the persecution.
+  - 71: the house destroyed and not rebuilt, Revelation's city without a temple.
+  - 63: Laodicea's "lack nothing" and Babylon's "said in her heart … in one day death" inside Luke's parable.
+  - 67: Laodicea's not-knowing, turned inward.
+- **The residue.** #1821 left four sayings unsourced (70, 74, 97, 102). 70 now has a reading from Revelation 12 (the birth that saves). 74 has none.
+- **The openings test.** Nothing in 61–80 adds an opening Revelation lacks. The parables (63, 64, 65, 76) take Revelation's merchants, cargo, rich and refrain and close as the letters close.
+- **Order.** 61–80 is the run of the letters (Thyatira at 61, Laodicea at 63 and 67) and of Babylon (63, 64, 76, 78, 80), with the woman of chapter 12 at 68–70 and the end of the temple at 71.
+
 ## Next
 
-61–80. 61 (the couch, Thyatira) and 64 (the supper and the merchants) are already read in BODY-MAP. The Laodicea letter as one configuration (3, 26, 28, 29, 34, 37, 54, 81, 108, 110) is read at 81.
+81–100. 81 opens the Laodicea letter read whole as one configuration: 3, 26, 28, 29, 34, 37, 54, 63, 67, 81, 108, 110.
