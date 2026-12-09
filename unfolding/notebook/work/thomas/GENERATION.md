@@ -332,6 +332,159 @@
   - 29: Smyrna and Laodicea folded into one body.
 - **Order.** Revelation's loci for 21–40: 3:3 and 16:15; 1:13 and 5:1; 7:4; 21:23; 1:9; 3:18; 18:4; 1:13 and 17:2; 2:9 and 3:17; 21:3; 11:10 and 22:2; 21:10; 1:12 and 2:5; 3:17; 20:2; garments; 3:17 and 1:13; 9:6; 3:7; 14:18. The letters recur through the run (Sardis, Laodicea, Smyrna, Philadelphia, Ephesus), and the close and the city come in among them. Laodicea (3:17–18) stands at 26, 28, 29, 34 and 37.
 
+---
+
+## 41–60
+
+**41.** Whoever has something in hand (ϩⲛ̄ ⲧⲉϥϭⲓϫ) will be given more; whoever has nothing, even the little they have will be taken. **[new]**
+- *Innocent:* Mark 4:25.
+- *Revelation:* 3:11, ἔρχομαι ταχύ· κράτει ὃ ἔχεις, ἵνα μηδεὶς λάβῃ τὸν στέφανόν σου; 2:25, ὃ ἔχετε κρατήσατε. **V**
+- *Operation:* KEEP, as reading. Revelation's command is to hold what you have so that it is not taken. Thomas has what is held in the hand (Mark has no hand) and the taking away.
+- *Status:* Mark carries the saying. Revelation carries the hand and the threat of taking.
+
+**42.** Become passersby (ⲣ̄ ⲡⲁⲣⲁⲅⲉ).
+- *Innocent:* none settled (#1821's title saying).
+- *Revelation:* 18:4, Ἐξέλθατε ὁ λαός μου ἐξ αὐτῆς. **V**
+- *Operation:* reading. The call out of the city becomes a standing condition: pass by and do not dwell.
+- *Status:* weak. **Left over:** the saying itself.
+
+**43.** The disciples: who are you, that you say these things to us? From what I say you do not know who I am, but you have become like the Jews: they love the tree and hate its fruit, or love the fruit and hate the tree. **[new]**
+- *Innocent:* John 8:25; Matt 7:16–20 and 12:33 (tree and fruit).
+- *Revelation:*
+  - 2:9 and 3:9, τῶν λεγόντων ἑαυτοὺς Ἰουδαίους εἶναι, καὶ οὐκ εἰσίν;
+  - 22:2, ξύλον ζωῆς … ἀποδιδοῦν τὸν καρπὸν αὐτοῦ;
+  - each letter opens Τάδε λέγει ὁ … with the speaker named by titles taken from 1:12–20.
+  - **V**
+- *Operation:* INVERT.
+  - Revelation tells who the speaker is before every letter, by the speaker's own titles. Thomas's disciples cannot tell who the speaker is from the words.
+  - Revelation sets "those who say they are Jews" against the speaker's people. Thomas sets the disciples beside the Jews.
+  - Revelation's tree gives its fruit. Thomas's hearers split tree from fruit.
+- *Left over:* the love/hate pairing.
+
+**44.** Whoever blasphemes the Father will be forgiven, and the Son, but whoever blasphemes the holy spirit will not be forgiven, neither on earth nor in heaven.
+- *Innocent:* Mark 3:28–29; Matt 12:31–32.
+- *Revelation:* 13:6, βλασφημῆσαι τὸ ὄνομα αὐτοῦ καὶ τὴν σκηνὴν αὐτοῦ, τοὺς ἐν τῷ οὐρανῷ σκηνοῦντας; 16:9, 11, blasphemy and no repentance; 5:3, οὐδεὶς … ἐν τῷ οὐρανῷ οὐδὲ ἐπὶ τῆς γῆς. **V**
+- *Operation:* reading. "Neither on earth nor in heaven" is Revelation's range formula (5:3). The rest is Synoptic.
+- *Status:* weak.
+
+**45.** Grapes are not gathered from thorns, nor figs from thistles; a good person brings good out of the treasure; a bad person brings evil from the evil treasure in the heart.
+- *Innocent:* Luke 6:43–45.
+- *Revelation:* 14:18, τοὺς βότρυας; 6:13, ὡς συκῆ βάλλει τοὺς ὀλύνθους. **V**
+- *Operation:* none located beyond the fruits named. Synoptic.
+
+**46.** From Adam to John the Baptist, none born of women is higher than John; whoever among you becomes a child will know the kingdom and be higher than John.
+- *Innocent:* Matt 11:11.
+- *Revelation:* 12:5, the male child; John the seer, 1:1, 4, 9 and 22:8. **V**
+- *Operation:* reading. Revelation's John is the seer, not the Baptist. The programme's John line (#1833, the lens flicker) reads one John across both books; on that reading, Thomas sets the child above the John of the book.
+- *Status:* weak. Held open.
+
+**47.** One cannot mount two horses or stretch two bows; a servant cannot serve two masters. No one drinks old wine and at once wants new; new wine is not put into old skins; an old patch is not sewn on a new garment. **[new]**
+- *Innocent:* Matt 6:24; Luke 5:36–39.
+- *Revelation:* 6:2, ἵππος λευκός, καὶ ὁ καθήμενος ἐπ’ αὐτὸν ἔχων τόξον; 6:1–8, the four horses; 21:5, καινὰ ποιῶ πάντα. **V**
+- *Note:* τόξον occurs once in the New Testament, at Rev 6:2. **V** (Nestle 1904, all books)
+- *Operation:* KEEP. Thomas opens with two members the Synoptic saying lacks, horse and bow. They stand together in the New Testament only on Revelation's first rider. The two masters follow. The old and new wine and the old and new garment end it, and Revelation's newness (21:5) is where the old is not mixed with the new.
+- *Strength:* among the strongest so far, because the members are word-level and the bow is unique.
+
+**48.** If two make peace with each other in one house, they will say to the mountain "move", and it will move. **[new]**
+- *Innocent:* Matt 17:20 and 21:21; Matt 18:19.
+- *Revelation:* 6:4, λαβεῖν τὴν εἰρήνην ἐκ τῆς γῆς; 6:14, πᾶν ὄρος καὶ νῆσος ἐκ τῶν τόπων αὐτῶν ἐκινήθησαν; 8:8; 16:20, ὄρη οὐχ εὑρέθησαν. **V**
+- *Operation:* INVERT and INWARD. In Revelation 6 peace is taken from the earth (6:4) and every mountain is moved from its place (6:14), both under the seals. Thomas makes peace in one house, and the mountain moves at a word. Matthew's mover is faith. Thomas's is peace, Revelation's lost peace restored between two.
+
+**49.** Blessed are the solitary and the chosen (ⲉⲧⲥⲟⲧⲡ), for you will find the kingdom; you come from it and will return there.
+- *Innocent:* Philo (#1821; one of the three Philo-only units).
+- *Revelation:* 17:14, οἱ μετ’ αὐτοῦ κλητοὶ καὶ ἐκλεκτοὶ καὶ πιστοί; 22:14, the makarism with entry into the city. **V**
+- *Operation:* reading, weak. The makarism and the chosen are Revelation's; the return is Philo's.
+
+**50.** If they ask where you came from, say: we came from the light, where the light came into being by itself, stood, and appeared in their image (ϩⲓⲕⲱⲛ). If they say "is it you?", say: we are its children, the chosen of the living Father. If they ask the sign of your Father in you, say: movement and rest (ⲁⲛⲁⲡⲁⲩⲥⲓⲥ). **[new]**
+- *Innocent:* Philo's light and image (#1821, T5); the ascent catechism.
+- *Revelation:*
+  - 4:8, the four creatures ἀνάπαυσιν οὐκ ἔχουσιν ἡμέρας καὶ νυκτός, ceaseless in their praise;
+  - 14:13, ἵνα ἀναπαήσονται;
+  - 14:11, οὐκ ἔχουσιν ἀνάπαυσιν … οἱ προσκυνοῦντες τὸ θηρίον καὶ τὴν εἰκόνα αὐτοῦ;
+  - 21:23–24, the light of the city;
+  - 21:7, αὐτὸς ἔσται μοι υἱός.
+  - **V** (BODY-MAP 4.13)
+- *Operation:* INWARD and DENARRATE.
+  - Revelation's throne has ceaseless motion without rest (4:8). Its blessed dead rest (14:13). The image-worshippers have no rest (14:11).
+  - Thomas's sign of the Father within is both: movement and rest.
+  - The one who stood in the midst (1:13; 5:6, ἑστηκός) is here the light that "stood" (ⲁϥⲱϩⲉ ⲉⲣⲁⲧϥ) and appeared in an image.
+  - The questioning ("if they say to you … say to them") is the form of 7:13–14: who are these and where did they come from.
+
+**51.** When will the rest of the dead come, and when the new world? What you look for has come, but you do not know it. **[R]**
+- *Revelation:* 14:13; 21:1, 5. **V**
+- *Operation:* MODE (T3; the correction R2: the rest with the dead stands only at 14:13 in the New Testament).
+
+**52.** Twenty-four prophets spoke in Israel, and all spoke of you. You have left the living one before you and spoken of the dead. **[R]**
+- *Revelation:* 4:4, 10; 19:4. **V** (BODY-MAP 4.9)
+- *Operation:* INVERT (R2). The twenty-four are kept. The living one they worship becomes the one the twenty-four left out.
+
+**53.** Is circumcision useful? If it were, their father would beget them circumcised from their mother. True circumcision in spirit is useful in every way.
+- *Innocent:* Rom 2:25–29; Jer 4:4.
+- *Revelation:* none located.
+- *Left over:* the saying.
+
+**54.** Blessed are the poor, for yours is the kingdom of heaven. **[new]**
+- *Innocent:* Luke 6:20; Matt 5:3.
+- *Revelation:* 2:9, Οἶδά σου … τὴν πτωχείαν, ἀλλὰ πλούσιος εἶ; 3:17; 1:6, ἐποίησεν ἡμᾶς βασιλείαν. **V**
+- *Operation:* KEEP, as reading. The poor who are rich in the kingdom is Smyrna's letter. Thomas's "kingdom of heaven" is Matthew's wording.
+- *Status:* the Laodicea configuration again (3, 29, 54, 81, 110). Thin by itself.
+
+**55.** Whoever does not hate father and mother cannot be my disciple; whoever does not hate brothers and sisters and take up the cross like me will not be worthy (ⲁⲝⲓⲟⲥ) of me.
+- *Innocent:* Luke 14:26–27; Matt 10:37–38 (ἄξιος).
+- *Revelation:* 3:4, ἄξιοί εἰσιν; 12:11, οὐκ ἠγάπησαν τὴν ψυχὴν αὐτῶν ἄχρι θανάτου. **V**
+- *Operation:* none beyond what Matthew has. Synoptic.
+
+**56.** Whoever has known the world has found a corpse (ⲡⲧⲱⲙⲁ); whoever has found a corpse, the world is not worthy of them. **[R]**
+- *Revelation:* 11:8–9, τὸ πτῶμα, the two witnesses lying in the street of the great city (elsewhere in the New Testament πτῶμα is only in the Gospels: Matt 14:12, 24:28; Mark 6:29, 15:45; **V**). **V**
+- *Operation:* DENARRATE (T3). The corpse in the street of the world's city becomes what the world is.
+- *Note:* "the world is not worthy" is Heb 11:38.
+
+**57.** The kingdom of the Father is like a man with good seed; his enemy sowed weeds; on the harvest day the weeds appear and are pulled and burned.
+- *Innocent:* Matt 13:24–30.
+- *Revelation:* 14:15, ὁ θερισμός; 18:8, ἐν πυρὶ κατακαυθήσεται. **V**
+- *Operation:* none beyond the harvest. Synoptic.
+
+**58.** Blessed the one who has suffered (ϩⲓⲥⲉ): that one has found life. **[new]**
+- *Innocent:* 1 Pet 3:14; Jas 1:12.
+- *Revelation:* 2:10, Smyrna, μὴ φοβοῦ ἃ μέλλεις πάσχειν … γίνου πιστὸς ἄχρι θανάτου, καὶ δώσω σοι τὸν στέφανον τῆς ζωῆς. **V**
+- *Operation:* KEEP and MODE. Revelation's promise is suffering, then the crown of life given. Thomas's blessing is suffering, and life already found.
+- *Note:* James 1:12 (Μακάριος … ὃς ὑπομένει πειρασμόν … λήμψεται τὸν στέφανον τῆς ζωῆς) is the counter-witness #1838 registers at Rev 2:10 (L5). Thomas 58 is a third text at the same locus: a makarism (James's form), suffering (Revelation's πάσχειν), and life (both).
+
+**59.** Look to the living one while you are alive, lest you die and seek to see him and cannot see. **[new]**
+- *Innocent:* John 7:34.
+- *Revelation:* 1:18, ὁ Ζῶν; 1:7, ὄψεται αὐτὸν πᾶς ὀφθαλμός; 9:6, ζητήσουσιν … καὶ οὐ μὴ εὑρήσουσιν; 22:4, ὄψονται τὸ πρόσωπον αὐτοῦ. **V**
+- *Operation:* MODE. Revelation's sight of the living one is promised at the end, to every eye. Thomas puts it now, while alive, and the end becomes the seeking that cannot see (38's verse, 9:6, again).
+
+**60.** A Samaritan carrying a lamb into Judaea. Why does he carry it? To kill and eat it. While it lives he will not eat it, only when he has killed it and it has become a corpse (ⲡⲧⲱⲙⲁ). You too, seek a place of rest (ⲁⲛⲁⲡⲁⲩⲥⲓⲥ), so that you do not become a corpse and be eaten. **[R]**
+- *Revelation:*
+  - 5:6, Ἀρνίον ἑστηκὸς ὡς ἐσφαγμένον;
+  - 11:8–9, τὸ πτῶμα;
+  - 17:16 and 19:17–18, flesh eaten;
+  - 14:13, ἀνάπαυσις.
+  - **V** (BODY-MAP 4.7)
+- *Operation:* DENARRATE (T3). The slain lamb standing alive becomes a lamb that is eaten only once dead. The rest that keeps one from becoming a corpse is 14:13's rest of the dead in the Lord.
+
+---
+
+## Tally after 0–60
+
+- **61 units read.**
+- **41–60:**
+  - With a Revelation operation: 12.
+    - Already **[R]**: 51, 52, 56, 60.
+    - New: 41, 43, 47, 48, 50, 54, 58, 59.
+  - Weak readings: 42, 44, 46, 49.
+  - Synoptic or none: 45, 53, 55, 57.
+- **0–60 together:** 45 units with a Revelation operation, 22 of them new by reading.
+- **Sharpest of 41–60:**
+  - 47: horse and bow, the New Testament's one τόξον, Revelation's first rider, set before the two masters.
+  - 48: Revelation 6's lost peace and moved mountain in one saying.
+  - 50: the throne's ceaseless motion and the dead's rest as the Father's sign within.
+  - 58: Smyrna's suffering and crown of life, beside James 1:12.
+  - 43: the speaker unknown from the words, against Revelation's named speaker.
+- **Order.** Revelation's loci for 41–60: 3:11 and 2:25, 18:4, 2:9 and 3:9 and 22:2, 13:6, 14:18, 12:5, 6:2, 6:4 and 6:14, 17:14, 4:8 and 14:13, 14:13 and 21:1, 4:4, none, 2:9, 3:4, 11:8, 14:15, 2:10, 1:18 and 9:6, 5:6. The letters again (Thyatira, Philadelphia, Smyrna, Sardis), now with the seals (6:2, 4, 14) and the throne (4:4, 8).
+- **The openings test (23:21).** Of 41–60, none adds a scene, a future or a place above that Revelation lacks. 47 and 48 take seal members (the rider, the peace, the mountain) and set them as conditions of a disciple's life.
+
 ## Next
 
-41–60. The Laodicea letter as one configuration (3, 26, 28, 29, 34, 37, 81, 108, 110) is read when 81 is reached.
+61–80. 61 (the couch, Thyatira) and 64 (the supper and the merchants) are already read in BODY-MAP. The Laodicea letter as one configuration (3, 26, 28, 29, 34, 37, 54, 81, 108, 110) is read at 81.
