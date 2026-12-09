@@ -1,0 +1,1628 @@
+{
+  "schema": "RF-RESEARCH-HISTORY/1",
+  "version": "0.1",
+  "scope": "August 2026 selected Sappho reception, control history and corpus infrastructure; not exhaustive",
+  "standing": "Research provenance graph; edges connect investigations, not new passage relations or independent observations. Six source-body projections are derivative.",
+  "registrySearch": {
+    "repository": "leesharks000/alexanarch",
+    "path": "data/registry.json",
+    "blob": "d716f80c6e6b1b698f20dc8181b716704eb6e2ed",
+    "augustDeposits": 141,
+    "searchFields": [
+      "title",
+      "description"
+    ],
+    "terms": [
+      "QFO-01",
+      "compression descent",
+      "target discrimination",
+      "lamellae control",
+      "THEOSUB",
+      "residue test"
+    ],
+    "candidateDeposits": [
+      1533
+    ],
+    "limitations": "literal phrase search after Aug 15; does not inspect all full texts or private files; no execution absence inferred"
+  },
+  "counts": {
+    "nodes": 57,
+    "edges": 72,
+    "bodyProjections": 6,
+    "openTests": 5
+  },
+  "nodes": [
+    {
+      "id": "dep:1476",
+      "kind": "source-paper",
+      "date": "2026-08-15",
+      "title": "φωνῆς δίχα: The Hanging Line as the Complete Poem — Sappho 31 in Longinus (eeeeeee, the seventh erratum)",
+      "source": {
+        "repository": "leesharks000/alexanarch",
+        "path": "data/texts/AXN-05F6-text.md",
+        "url": "https://www.alexanarch.org/s/records/1476/",
+        "registryBlob": "d716f80c6e6b1b698f20dc8181b716704eb6e2ed"
+      },
+      "standing": "registry-listed deposit; graph does not certify its claims"
+    },
+    {
+      "id": "dep:1478",
+      "kind": "source-paper",
+      "date": "2026-08-15",
+      "title": "The Socket and the Stamp: Sappho 31.17 as Completed Composition and Longinus 10.2–3 as the First Filling",
+      "source": {
+        "repository": "leesharks000/alexanarch",
+        "path": "data/texts/AXN-05F8-text.md",
+        "url": "https://www.alexanarch.org/s/records/1478/",
+        "registryBlob": "d716f80c6e6b1b698f20dc8181b716704eb6e2ed"
+      },
+      "standing": "registry-listed deposit; graph does not certify its claims"
+    },
+    {
+      "id": "dep:1484",
+      "kind": "source-paper",
+      "date": "2026-08-15",
+      "title": "the Ω erratum — Sappho, Mother of the Logos: The Transmission Chain from Fragment 31 to the Apocalypse, with Longinus as the Key (v1.1)",
+      "source": {
+        "repository": "leesharks000/alexanarch",
+        "path": "data/texts/AXN-05FF-text.md",
+        "url": "https://www.alexanarch.org/s/records/1484/",
+        "registryBlob": "d716f80c6e6b1b698f20dc8181b716704eb6e2ed"
+      },
+      "standing": "registry-listed deposit; graph does not certify its claims"
+    },
+    {
+      "id": "dep:1486",
+      "kind": "source-paper",
+      "date": "2026-08-15",
+      "title": "The Signature Without the Name: A Blind-Reconstruction Program for Sappho 31 in Philo of Alexandria — Half A of a Symbolon",
+      "source": {
+        "repository": "leesharks000/alexanarch",
+        "path": "data/texts/AXN-0601-text.md",
+        "url": "https://www.alexanarch.org/s/records/1486/",
+        "registryBlob": "d716f80c6e6b1b698f20dc8181b716704eb6e2ed"
+      },
+      "standing": "registry-listed deposit; graph does not certify its claims"
+    },
+    {
+      "id": "dep:1493",
+      "kind": "source-paper",
+      "date": "2026-08-19",
+      "title": "The Queen's Seizure and the Re-fired King: Sappho 31 in Canonical Josephus",
+      "source": {
+        "repository": "leesharks000/alexanarch",
+        "path": "data/texts/AXN-0608-text.md",
+        "url": "https://www.alexanarch.org/s/records/1493/",
+        "registryBlob": "d716f80c6e6b1b698f20dc8181b716704eb6e2ed"
+      },
+      "standing": "registry-listed deposit; graph does not certify its claims"
+    },
+    {
+      "id": "dep:1494",
+      "kind": "protocol",
+      "date": "2026-08-19",
+      "title": "The Transform Signature, Frozen: Twelve Pre-Registered Clauses for Sappho 31 Reception, Derived Without Revelation",
+      "source": {
+        "repository": "leesharks000/alexanarch",
+        "path": "data/texts/AXN-0609-text.md",
+        "url": "https://www.alexanarch.org/s/records/1494/",
+        "registryBlob": "d716f80c6e6b1b698f20dc8181b716704eb6e2ed"
+      },
+      "standing": "registry-listed deposit; graph does not certify its claims"
+    },
+    {
+      "id": "dep:1495",
+      "kind": "reported-execution",
+      "date": "2026-08-19",
+      "title": "The Sign Under Test: Revelation 12 Against the Frozen Operator",
+      "source": {
+        "repository": "leesharks000/alexanarch",
+        "path": "data/texts/AXN-060A-text.md",
+        "url": "https://www.alexanarch.org/s/records/1495/",
+        "registryBlob": "d716f80c6e6b1b698f20dc8181b716704eb6e2ed"
+      },
+      "standing": "registry-listed deposit; graph does not certify its claims"
+    },
+    {
+      "id": "dep:1496",
+      "kind": "source-paper",
+      "date": "2026-08-19",
+      "title": "The Suppression Map: A Loss-Profile Model for the Sappho 31 Technology, from Transmission to Retrieval",
+      "source": {
+        "repository": "leesharks000/alexanarch",
+        "path": "data/texts/AXN-060B-text.md",
+        "url": "https://www.alexanarch.org/s/records/1496/",
+        "registryBlob": "d716f80c6e6b1b698f20dc8181b716704eb6e2ed"
+      },
+      "standing": "registry-listed deposit; graph does not certify its claims"
+    },
+    {
+      "id": "dep:1497",
+      "kind": "source-paper",
+      "date": "2026-08-19",
+      "title": "Undoing the Suppression: The Counter-Stack — Inseparability Engineering from Detection to Custody",
+      "source": {
+        "repository": "leesharks000/alexanarch",
+        "path": "data/texts/AXN-060C-text.md",
+        "url": "https://www.alexanarch.org/s/records/1497/",
+        "registryBlob": "d716f80c6e6b1b698f20dc8181b716704eb6e2ed"
+      },
+      "standing": "registry-listed deposit; graph does not certify its claims"
+    },
+    {
+      "id": "dep:1499",
+      "kind": "corpus-seat-record",
+      "date": "2026-08-19",
+      "title": "EA-CORPORA-01 · Seat 01: Flavius Josephus — The Canonical Greek Corpus, Commit-Pinned, Normalized, Collation-Gated",
+      "source": {
+        "repository": "leesharks000/alexanarch",
+        "path": "data/texts/AXN-060E-text.md",
+        "url": "https://www.alexanarch.org/s/records/1499/",
+        "registryBlob": "d716f80c6e6b1b698f20dc8181b716704eb6e2ed"
+      },
+      "standing": "registry-listed deposit; graph does not certify its claims"
+    },
+    {
+      "id": "dep:1500",
+      "kind": "corpus-seat-record",
+      "date": "2026-08-19",
+      "title": "EA-CORPORA-01 · Seat 02: Catullus — The Witness Who Kept the Name, Seated as Deposit 1,500",
+      "source": {
+        "repository": "leesharks000/alexanarch",
+        "path": "data/texts/AXN-060F-text.md",
+        "url": "https://www.alexanarch.org/s/records/1500/",
+        "registryBlob": "d716f80c6e6b1b698f20dc8181b716704eb6e2ed"
+      },
+      "standing": "registry-listed deposit; graph does not certify its claims"
+    },
+    {
+      "id": "dep:1501",
+      "kind": "corpus-seat-record",
+      "date": "2026-08-19",
+      "title": "EA-CORPORA-01/03 — Theocritus, Idylls (Perseus grc2), Seated and Verified",
+      "source": {
+        "repository": "leesharks000/alexanarch",
+        "path": "data/texts/AXN-0610-text.md",
+        "url": "https://www.alexanarch.org/s/records/1501/",
+        "registryBlob": "d716f80c6e6b1b698f20dc8181b716704eb6e2ed"
+      },
+      "standing": "registry-listed deposit; graph does not certify its claims"
+    },
+    {
+      "id": "dep:1502",
+      "kind": "corpus-seat-record",
+      "date": "2026-08-19",
+      "title": "EA-CORPORA-01/04 — The Greek New Testament, Nestle 1904, Seated and Verified",
+      "source": {
+        "repository": "leesharks000/alexanarch",
+        "path": "data/texts/AXN-0611-text.md",
+        "url": "https://www.alexanarch.org/s/records/1502/",
+        "registryBlob": "d716f80c6e6b1b698f20dc8181b716704eb6e2ed"
+      },
+      "standing": "registry-listed deposit; graph does not certify its claims"
+    },
+    {
+      "id": "dep:1503",
+      "kind": "corpus-seat-record",
+      "date": "2026-08-19",
+      "title": "EA-CORPORA-01/05 — The Septuagint of Swete, Seated and Verified",
+      "source": {
+        "repository": "leesharks000/alexanarch",
+        "path": "data/texts/AXN-0612-text.md",
+        "url": "https://www.alexanarch.org/s/records/1503/",
+        "registryBlob": "d716f80c6e6b1b698f20dc8181b716704eb6e2ed"
+      },
+      "standing": "registry-listed deposit; graph does not certify its claims"
+    },
+    {
+      "id": "dep:1504",
+      "kind": "corpus-seat-record",
+      "date": "2026-08-19",
+      "title": "EA-CORPORA-01/06 — Longinus, De Sublimitate (Perseus grc2), Seated and Verified",
+      "source": {
+        "repository": "leesharks000/alexanarch",
+        "path": "data/texts/AXN-0613-text.md",
+        "url": "https://www.alexanarch.org/s/records/1504/",
+        "registryBlob": "d716f80c6e6b1b698f20dc8181b716704eb6e2ed"
+      },
+      "standing": "registry-listed deposit; graph does not certify its claims"
+    },
+    {
+      "id": "dep:1505",
+      "kind": "corpus-seat-record",
+      "date": "2026-08-19",
+      "title": "EA-CORPORA-01/07 — Philo of Alexandria, Opera (First1K Cohn–Wendland), Seated and Verified",
+      "source": {
+        "repository": "leesharks000/alexanarch",
+        "path": "data/texts/AXN-0614-text.md",
+        "url": "https://www.alexanarch.org/s/records/1505/",
+        "registryBlob": "d716f80c6e6b1b698f20dc8181b716704eb6e2ed"
+      },
+      "standing": "registry-listed deposit; graph does not certify its claims"
+    },
+    {
+      "id": "dep:1506",
+      "kind": "corpus-seat-record",
+      "date": "2026-08-19",
+      "title": "EA-CORPORA-01/08 — Plato, Opera (Perseus Burnet), Seated and Verified",
+      "source": {
+        "repository": "leesharks000/alexanarch",
+        "path": "data/texts/AXN-0615-text.md",
+        "url": "https://www.alexanarch.org/s/records/1506/",
+        "registryBlob": "d716f80c6e6b1b698f20dc8181b716704eb6e2ed"
+      },
+      "standing": "registry-listed deposit; graph does not certify its claims"
+    },
+    {
+      "id": "dep:1507",
+      "kind": "corpus-seat-record",
+      "date": "2026-08-19",
+      "title": "EA-CORPORA-01/09 — The Hebrew Bible, Westminster Leningrad Codex, Seated and Verified",
+      "source": {
+        "repository": "leesharks000/alexanarch",
+        "path": "data/texts/AXN-0616-text.md",
+        "url": "https://www.alexanarch.org/s/records/1507/",
+        "registryBlob": "d716f80c6e6b1b698f20dc8181b716704eb6e2ed"
+      },
+      "standing": "registry-listed deposit; graph does not certify its claims"
+    },
+    {
+      "id": "dep:1508",
+      "kind": "corpus-seat-record",
+      "date": "2026-08-19",
+      "title": "EA-CORPORA-01/10 — Sappho, Fragment 31: The Diplomatic Layer, Seated",
+      "source": {
+        "repository": "leesharks000/alexanarch",
+        "path": "data/texts/AXN-0617-text.md",
+        "url": "https://www.alexanarch.org/s/records/1508/",
+        "registryBlob": "d716f80c6e6b1b698f20dc8181b716704eb6e2ed"
+      },
+      "standing": "registry-listed deposit; graph does not certify its claims"
+    },
+    {
+      "id": "dep:1509",
+      "kind": "corpus-seat-record",
+      "date": "2026-08-19",
+      "title": "EA-CORPORA-01/11 — The Papyri Panel: Sappho Circle and the Apocalypse Papyri (DCLP), Seated",
+      "source": {
+        "repository": "leesharks000/alexanarch",
+        "path": "data/texts/AXN-0618-text.md",
+        "url": "https://www.alexanarch.org/s/records/1509/",
+        "registryBlob": "d716f80c6e6b1b698f20dc8181b716704eb6e2ed"
+      },
+      "standing": "registry-listed deposit; graph does not certify its claims"
+    },
+    {
+      "id": "dep:1510",
+      "kind": "corpus-seat-record",
+      "date": "2026-08-19",
+      "title": "EA-CORPORA-01/12 — The Slavonic Josephus: Negative Search and the Contested Pericope Set, Resolved as Ruled",
+      "source": {
+        "repository": "leesharks000/alexanarch",
+        "path": "data/texts/AXN-0619-text.md",
+        "url": "https://www.alexanarch.org/s/records/1510/",
+        "registryBlob": "d716f80c6e6b1b698f20dc8181b716704eb6e2ed"
+      },
+      "standing": "registry-listed deposit; graph does not certify its claims"
+    },
+    {
+      "id": "dep:1511",
+      "kind": "demonstration",
+      "date": "2026-08-19",
+      "title": "The Upstream Unfoldings: Six Operable Transforms from Sappho 31 into the Apocalypse's Channel — revelationfirst.com/upstream/",
+      "source": {
+        "repository": "leesharks000/alexanarch",
+        "path": "data/texts/AXN-061A-text.md",
+        "url": "https://www.alexanarch.org/s/records/1511/",
+        "registryBlob": "d716f80c6e6b1b698f20dc8181b716704eb6e2ed",
+        "blob": "7318cb397c3ac4f6599001e9218855e4cbabb102"
+      },
+      "standing": "registry-listed deposit; graph does not certify its claims"
+    },
+    {
+      "id": "dep:1513",
+      "kind": "schema",
+      "date": "2026-08-19",
+      "title": "EA-RECEPTION-01 v1.0: The Reception Edge as First-Class Object — Schema and the Nine Founding Edges",
+      "source": {
+        "repository": "leesharks000/alexanarch",
+        "path": "data/texts/AXN-061C-text.md",
+        "url": "https://www.alexanarch.org/s/records/1513/",
+        "registryBlob": "d716f80c6e6b1b698f20dc8181b716704eb6e2ed"
+      },
+      "standing": "registry-listed deposit; graph does not certify its claims"
+    },
+    {
+      "id": "dep:1522",
+      "kind": "corpus-seat-record",
+      "date": "2026-08-21",
+      "title": "EA-CORPORA-01 — The Seated Primary Corpora: Fifteen Sources, Originals Where They Exist",
+      "source": {
+        "repository": "leesharks000/alexanarch",
+        "path": "data/texts/AXN-0625-text.md",
+        "url": "https://www.alexanarch.org/s/records/1522/",
+        "registryBlob": "d716f80c6e6b1b698f20dc8181b716704eb6e2ed",
+        "blob": "62f60c317ba39fc4c2e1a423e9a43e0a8aeb3a18"
+      },
+      "standing": "registry-listed deposit; graph does not certify its claims"
+    },
+    {
+      "id": "dep:1531",
+      "kind": "corpus-seat-record",
+      "date": "2026-08-22",
+      "title": "EA-CORPORA-02 — The Second Seating: Nine Corpora in One Run, Witnesses Named, Four New Seat Classes Ruled",
+      "source": {
+        "repository": "leesharks000/alexanarch",
+        "path": "data/texts/AXN-0630-text.md",
+        "url": "https://www.alexanarch.org/s/records/1531/",
+        "registryBlob": "d716f80c6e6b1b698f20dc8181b716704eb6e2ed",
+        "blob": "10ed5a1eba3914e157b783919ed00efa6251b309"
+      },
+      "standing": "registry-listed deposit; graph does not certify its claims"
+    },
+    {
+      "id": "dep:1532",
+      "kind": "source-paper",
+      "date": "2026-08-22",
+      "title": "The Transforming Body of Sappho 31: A Survey of Ancient Reception, Genre Conversion, and Material Reconfiguration",
+      "source": {
+        "repository": "leesharks000/alexanarch",
+        "path": "data/texts/AXN-0632-text.md",
+        "url": "https://www.alexanarch.org/s/records/1532/",
+        "registryBlob": "d716f80c6e6b1b698f20dc8181b716704eb6e2ed"
+      },
+      "standing": "registry-listed deposit; graph does not certify its claims"
+    },
+    {
+      "id": "dep:1533",
+      "kind": "protocol",
+      "date": "2026-08-22",
+      "title": "QFO-01 — Qurʾanic Frozen Operator Test: Fragment 31 Material-Presence Protocol, Pre-Registered",
+      "source": {
+        "repository": "leesharks000/alexanarch",
+        "path": "data/texts/AXN-0633-text.md",
+        "url": "https://www.alexanarch.org/s/records/1533/",
+        "registryBlob": "d716f80c6e6b1b698f20dc8181b716704eb6e2ed"
+      },
+      "standing": "registry-listed deposit; graph does not certify its claims"
+    },
+    {
+      "id": "dep:1563",
+      "kind": "corpus-seat-record",
+      "date": "2026-08-29",
+      "title": "EA-CORPORA-07 — The Seventh Seating: Herodotus and Thucydides, the Floor and the Ceiling of the Authorship Null",
+      "source": {
+        "repository": "leesharks000/alexanarch",
+        "path": "data/texts/AXN-065B-text.md",
+        "url": "https://www.alexanarch.org/s/records/1563/",
+        "registryBlob": "d716f80c6e6b1b698f20dc8181b716704eb6e2ed",
+        "blob": "a05a45de12cae512d1e260bf103dbd57fd2aed15"
+      },
+      "standing": "registry-listed deposit; graph does not certify its claims"
+    },
+    {
+      "id": "dep:1564",
+      "kind": "corpus-seat-record",
+      "date": "2026-08-29",
+      "title": "EA-CORPORA-08 — The Attic Orators: A Documented Master-Student Pair Inside a Field of Same-Genre Non-Links",
+      "source": {
+        "repository": "leesharks000/alexanarch",
+        "path": "data/texts/AXN-065C-text.md",
+        "url": "https://www.alexanarch.org/s/records/1564/",
+        "registryBlob": "d716f80c6e6b1b698f20dc8181b716704eb6e2ed",
+        "blob": "34dbcd0382e2bd8636410c8390e8acc84ccc3b48"
+      },
+      "standing": "registry-listed deposit; graph does not certify its claims"
+    },
+    {
+      "id": "dep:1565",
+      "kind": "corpus-seat-record",
+      "date": "2026-08-29",
+      "title": "EA-CORPORA-09/10/11 — Three Seatings Against the Control Problem: Theophrastus, Aquinas, and the Full Pessoan Range",
+      "source": {
+        "repository": "leesharks000/alexanarch",
+        "path": "data/texts/AXN-065D-text.md",
+        "url": "https://www.alexanarch.org/s/records/1565/",
+        "registryBlob": "d716f80c6e6b1b698f20dc8181b716704eb6e2ed",
+        "blob": "7b6d32ff70fb6f30fd1e475797fc84c634d52922"
+      },
+      "standing": "registry-listed deposit; graph does not certify its claims"
+    },
+    {
+      "id": "augctl:withdrawn-and-sealed-controls",
+      "kind": "control-history-section",
+      "title": "## §4. Controls outstanding — the critical path",
+      "standing": "mixed: withdrawn C1; sealed C2–C4; pending C5/C6",
+      "source": {
+        "repository": "leesharks000/revelationfirst-com",
+        "path": "relations/api/v1/august-control-history.json",
+        "blob": "351a97a37b4a6d681f9e8b370f6f9d98e4559161",
+        "recordId": "augctl:withdrawn-and-sealed-controls"
+      }
+    },
+    {
+      "id": "augctl:control-redesign",
+      "kind": "control-history-section",
+      "title": "## A1.1 — The Phaedrus control was confounded. Withdrawn as specified.",
+      "standing": "withdrawn source arm and newly identified missing target arm",
+      "source": {
+        "repository": "leesharks000/revelationfirst-com",
+        "path": "relations/api/v1/august-control-history.json",
+        "blob": "351a97a37b4a6d681f9e8b370f6f9d98e4559161",
+        "recordId": "augctl:control-redesign"
+      }
+    },
+    {
+      "id": "augctl:fit-filter",
+      "kind": "control-history-section",
+      "title": "## A1.3 — THE FIT FILTER: three measures of tightness",
+      "standing": "proposed; F2 superseded by compression descent",
+      "source": {
+        "repository": "leesharks000/revelationfirst-com",
+        "path": "relations/api/v1/august-control-history.json",
+        "blob": "351a97a37b4a6d681f9e8b370f6f9d98e4559161",
+        "recordId": "augctl:fit-filter"
+      }
+    },
+    {
+      "id": "augctl:relay-residue",
+      "kind": "control-history-section",
+      "title": "## A1.4 — The relay question, properly instrumented: THE RESIDUE TEST",
+      "standing": "proposed; source-reported candidate residue, not measured",
+      "source": {
+        "repository": "leesharks000/revelationfirst-com",
+        "path": "relations/api/v1/august-control-history.json",
+        "blob": "351a97a37b4a6d681f9e8b370f6f9d98e4559161",
+        "recordId": "augctl:relay-residue"
+      }
+    },
+    {
+      "id": "augctl:compression-criterion",
+      "kind": "control-history-section",
+      "title": "## A3.3 — Compression is gameable without a fixed vocabulary. This is the rigor condition.",
+      "standing": "proposed fixed vocabulary and compression constraints",
+      "source": {
+        "repository": "leesharks000/revelationfirst-com",
+        "path": "relations/api/v1/august-control-history.json",
+        "blob": "351a97a37b4a6d681f9e8b370f6f9d98e4559161",
+        "recordId": "augctl:compression-criterion"
+      }
+    },
+    {
+      "id": "augctl:compression-descent",
+      "kind": "control-history-section",
+      "title": "## A3.5 — THE COMPRESSION-DESCENT PROTOCOL (runnable now; supersedes ablation)",
+      "standing": "proposed; supersedes ablation",
+      "source": {
+        "repository": "leesharks000/revelationfirst-com",
+        "path": "relations/api/v1/august-control-history.json",
+        "blob": "351a97a37b4a6d681f9e8b370f6f9d98e4559161",
+        "recordId": "augctl:compression-descent"
+      }
+    },
+    {
+      "id": "augctl:join-generation",
+      "kind": "control-history-section",
+      "title": "## A4.5 — The test (pre-registration mandatory)",
+      "standing": "proposed; sealed predictions required",
+      "source": {
+        "repository": "leesharks000/revelationfirst-com",
+        "path": "relations/api/v1/august-control-history.json",
+        "blob": "351a97a37b4a6d681f9e8b370f6f9d98e4559161",
+        "recordId": "augctl:join-generation"
+      }
+    },
+    {
+      "id": "augctl:figure-framing",
+      "kind": "control-history-section",
+      "title": "## A5.5 — The discriminating test (runnable, and it decides A5.3)",
+      "standing": "proposed comparison; no result",
+      "source": {
+        "repository": "leesharks000/revelationfirst-com",
+        "path": "relations/api/v1/august-control-history.json",
+        "blob": "351a97a37b4a6d681f9e8b370f6f9d98e4559161",
+        "recordId": "augctl:figure-framing"
+      }
+    },
+    {
+      "id": "augctl:genre-comparison-original",
+      "kind": "control-history-section",
+      "title": "## A6.5 — The genre test",
+      "standing": "historical proposal; comparison class subsequently corrected",
+      "source": {
+        "repository": "leesharks000/revelationfirst-com",
+        "path": "relations/api/v1/august-control-history.json",
+        "blob": "351a97a37b4a6d681f9e8b370f6f9d98e4559161",
+        "recordId": "augctl:genre-comparison-original"
+      }
+    },
+    {
+      "id": "augctl:discipline-falsification",
+      "kind": "control-history-section",
+      "title": "## A7.7 — Falsification conditions, filed",
+      "standing": "historical revised proposal; read with A8",
+      "source": {
+        "repository": "leesharks000/revelationfirst-com",
+        "path": "relations/api/v1/august-control-history.json",
+        "blob": "351a97a37b4a6d681f9e8b370f6f9d98e4559161",
+        "recordId": "augctl:discipline-falsification"
+      }
+    },
+    {
+      "id": "augctl:membership-correction",
+      "kind": "control-history-section",
+      "title": "## A8.1 — Exclusivity was mis-parsed and is withdrawn as a separate claim",
+      "standing": "superseding correction",
+      "source": {
+        "repository": "leesharks000/revelationfirst-com",
+        "path": "relations/api/v1/august-control-history.json",
+        "blob": "351a97a37b4a6d681f9e8b370f6f9d98e4559161",
+        "recordId": "augctl:membership-correction"
+      }
+    },
+    {
+      "id": "augctl:reception-partition",
+      "kind": "control-history-section",
+      "title": "## A8.3 — The control set relocates, and gets much better",
+      "standing": "superseding proposed control",
+      "source": {
+        "repository": "leesharks000/revelationfirst-com",
+        "path": "relations/api/v1/august-control-history.json",
+        "blob": "351a97a37b4a6d681f9e8b370f6f9d98e4559161",
+        "recordId": "augctl:reception-partition"
+      }
+    },
+    {
+      "id": "augctl:lamellae-convergence",
+      "kind": "control-history-section",
+      "title": "## A9.6 — Falsification, and the lamellae become the live test",
+      "standing": "proposed; not run here",
+      "source": {
+        "repository": "leesharks000/revelationfirst-com",
+        "path": "relations/api/v1/august-control-history.json",
+        "blob": "351a97a37b4a6d681f9e8b370f6f9d98e4559161",
+        "recordId": "augctl:lamellae-convergence"
+      }
+    },
+    {
+      "id": "augctl:round1-design",
+      "kind": "control-history-section",
+      "title": "## §0. What was run",
+      "standing": "source-reported executed design",
+      "source": {
+        "repository": "leesharks000/revelationfirst-com",
+        "path": "relations/api/v1/august-control-history.json",
+        "blob": "351a97a37b4a6d681f9e8b370f6f9d98e4559161",
+        "recordId": "augctl:round1-design"
+      }
+    },
+    {
+      "id": "augctl:reflexivity",
+      "kind": "control-history-section",
+      "title": "## §1. Scoring method, and the reflexivity caveat that governs it",
+      "standing": "source-reported scoring limitation",
+      "source": {
+        "repository": "leesharks000/revelationfirst-com",
+        "path": "relations/api/v1/august-control-history.json",
+        "blob": "351a97a37b4a6d681f9e8b370f6f9d98e4559161",
+        "recordId": "augctl:reflexivity"
+      }
+    },
+    {
+      "id": "augctl:initial-verdict",
+      "kind": "control-history-section",
+      "title": "## §5. Verdict and what remains",
+      "standing": "historical verdict; superseded by addendum",
+      "source": {
+        "repository": "leesharks000/revelationfirst-com",
+        "path": "relations/api/v1/august-control-history.json",
+        "blob": "351a97a37b4a6d681f9e8b370f6f9d98e4559161",
+        "recordId": "augctl:initial-verdict"
+      }
+    },
+    {
+      "id": "augctl:spec-leak",
+      "kind": "control-history-section",
+      "title": "## A1.1 — SPEC LEAK: three rule-glosses are translations of the target",
+      "standing": "source-reported contamination",
+      "source": {
+        "repository": "leesharks000/revelationfirst-com",
+        "path": "relations/api/v1/august-control-history.json",
+        "blob": "351a97a37b4a6d681f9e8b370f6f9d98e4559161",
+        "recordId": "augctl:spec-leak"
+      }
+    },
+    {
+      "id": "augctl:reweighted-rubric",
+      "kind": "control-history-section",
+      "title": "## A1.2 — The re-weighted rubric",
+      "standing": "source-reported revision",
+      "source": {
+        "repository": "leesharks000/revelationfirst-com",
+        "path": "relations/api/v1/august-control-history.json",
+        "blob": "351a97a37b4a6d681f9e8b370f6f9d98e4559161",
+        "recordId": "augctl:reweighted-rubric"
+      }
+    },
+    {
+      "id": "augctl:failed-positive-control",
+      "kind": "control-history-section",
+      "title": "## A1.4 — The positive control failed to be positive. That is the finding.",
+      "standing": "source-reported adverse result",
+      "source": {
+        "repository": "leesharks000/revelationfirst-com",
+        "path": "relations/api/v1/august-control-history.json",
+        "blob": "351a97a37b4a6d681f9e8b370f6f9d98e4559161",
+        "recordId": "augctl:failed-positive-control"
+      }
+    },
+    {
+      "id": "augctl:revised-verdict",
+      "kind": "control-history-section",
+      "title": "## A1.7 — Standing verdict after six runs",
+      "standing": "source-reported standing after six runs",
+      "source": {
+        "repository": "leesharks000/revelationfirst-com",
+        "path": "relations/api/v1/august-control-history.json",
+        "blob": "351a97a37b4a6d681f9e8b370f6f9d98e4559161",
+        "recordId": "augctl:revised-verdict"
+      }
+    },
+    {
+      "id": "augctl:transcript:A",
+      "kind": "transcript-pointer",
+      "title": "## APPENDIX A — GEMINI (log + construction)",
+      "standing": "source-preserved transcript; not independently rerun",
+      "source": {
+        "repository": "leesharks000/revelationfirst-com",
+        "path": "relations/api/v1/august-control-history.json",
+        "blob": "351a97a37b4a6d681f9e8b370f6f9d98e4559161",
+        "recordId": "augctl:transcript:A"
+      }
+    },
+    {
+      "id": "augctl:transcript:B",
+      "kind": "transcript-pointer",
+      "title": "## APPENDIX B — DEEPSEEK (log + construction)",
+      "standing": "source-preserved transcript; not independently rerun",
+      "source": {
+        "repository": "leesharks000/revelationfirst-com",
+        "path": "relations/api/v1/august-control-history.json",
+        "blob": "351a97a37b4a6d681f9e8b370f6f9d98e4559161",
+        "recordId": "augctl:transcript:B"
+      }
+    },
+    {
+      "id": "augctl:transcript:C",
+      "kind": "transcript-pointer",
+      "title": "## APPENDIX C — CHATGPT, UNPRIMED (full transcript as received, including tool-artifacts)",
+      "standing": "source-preserved transcript; not independently rerun",
+      "source": {
+        "repository": "leesharks000/revelationfirst-com",
+        "path": "relations/api/v1/august-control-history.json",
+        "blob": "351a97a37b4a6d681f9e8b370f6f9d98e4559161",
+        "recordId": "augctl:transcript:C"
+      }
+    },
+    {
+      "id": "augctl:transcript:D",
+      "kind": "transcript-pointer",
+      "title": "## APPENDIX D — CHATGPT, UNPRIMED (construction only, as separately received)",
+      "standing": "construction-only duplicate view of unprimed ChatGPT run; not independent",
+      "source": {
+        "repository": "leesharks000/revelationfirst-com",
+        "path": "relations/api/v1/august-control-history.json",
+        "blob": "351a97a37b4a6d681f9e8b370f6f9d98e4559161",
+        "recordId": "augctl:transcript:D"
+      }
+    },
+    {
+      "id": "augctl:transcript:E",
+      "kind": "transcript-pointer",
+      "title": "## APPENDIX E — MUSE SPARK (log + construction)",
+      "standing": "source-preserved transcript; not independently rerun",
+      "source": {
+        "repository": "leesharks000/revelationfirst-com",
+        "path": "relations/api/v1/august-control-history.json",
+        "blob": "351a97a37b4a6d681f9e8b370f6f9d98e4559161",
+        "recordId": "augctl:transcript:E"
+      }
+    },
+    {
+      "id": "augctl:transcript:F",
+      "kind": "transcript-pointer",
+      "title": "## APPENDIX F — INKLING (log + construction)",
+      "standing": "source-preserved transcript; not independently rerun",
+      "source": {
+        "repository": "leesharks000/revelationfirst-com",
+        "path": "relations/api/v1/august-control-history.json",
+        "blob": "351a97a37b4a6d681f9e8b370f6f9d98e4559161",
+        "recordId": "augctl:transcript:F"
+      }
+    },
+    {
+      "id": "augctl:transcript:G",
+      "kind": "transcript-pointer",
+      "title": "## APPENDIX G — CHATGPT, PRIMED AT ACCOUNT LEVEL, FRESH THREAD (log + construction)",
+      "standing": "source-preserved transcript; not independently rerun",
+      "source": {
+        "repository": "leesharks000/revelationfirst-com",
+        "path": "relations/api/v1/august-control-history.json",
+        "blob": "351a97a37b4a6d681f9e8b370f6f9d98e4559161",
+        "recordId": "augctl:transcript:G"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "aughist:e001",
+      "from": "dep:1486",
+      "type": "contains",
+      "to": "augctl:withdrawn-and-sealed-controls",
+      "evidence": {
+        "record": "augctl:withdrawn-and-sealed-controls"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e002",
+      "from": "dep:1486",
+      "type": "contains",
+      "to": "augctl:control-redesign",
+      "evidence": {
+        "record": "augctl:control-redesign"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e003",
+      "from": "dep:1486",
+      "type": "contains",
+      "to": "augctl:fit-filter",
+      "evidence": {
+        "record": "augctl:fit-filter"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e004",
+      "from": "dep:1486",
+      "type": "contains",
+      "to": "augctl:relay-residue",
+      "evidence": {
+        "record": "augctl:relay-residue"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e005",
+      "from": "dep:1486",
+      "type": "contains",
+      "to": "augctl:compression-criterion",
+      "evidence": {
+        "record": "augctl:compression-criterion"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e006",
+      "from": "dep:1486",
+      "type": "contains",
+      "to": "augctl:compression-descent",
+      "evidence": {
+        "record": "augctl:compression-descent"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e007",
+      "from": "dep:1486",
+      "type": "contains",
+      "to": "augctl:join-generation",
+      "evidence": {
+        "record": "augctl:join-generation"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e008",
+      "from": "dep:1486",
+      "type": "contains",
+      "to": "augctl:figure-framing",
+      "evidence": {
+        "record": "augctl:figure-framing"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e009",
+      "from": "dep:1486",
+      "type": "contains",
+      "to": "augctl:genre-comparison-original",
+      "evidence": {
+        "record": "augctl:genre-comparison-original"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e010",
+      "from": "dep:1486",
+      "type": "contains",
+      "to": "augctl:discipline-falsification",
+      "evidence": {
+        "record": "augctl:discipline-falsification"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e011",
+      "from": "dep:1486",
+      "type": "contains",
+      "to": "augctl:membership-correction",
+      "evidence": {
+        "record": "augctl:membership-correction"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e012",
+      "from": "dep:1486",
+      "type": "contains",
+      "to": "augctl:reception-partition",
+      "evidence": {
+        "record": "augctl:reception-partition"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e013",
+      "from": "dep:1486",
+      "type": "contains",
+      "to": "augctl:lamellae-convergence",
+      "evidence": {
+        "record": "augctl:lamellae-convergence"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e014",
+      "from": "dep:1486",
+      "type": "contains",
+      "to": "augctl:round1-design",
+      "evidence": {
+        "record": "augctl:round1-design"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e015",
+      "from": "dep:1486",
+      "type": "contains",
+      "to": "augctl:reflexivity",
+      "evidence": {
+        "record": "augctl:reflexivity"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e016",
+      "from": "dep:1486",
+      "type": "contains",
+      "to": "augctl:initial-verdict",
+      "evidence": {
+        "record": "augctl:initial-verdict"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e017",
+      "from": "dep:1486",
+      "type": "contains",
+      "to": "augctl:spec-leak",
+      "evidence": {
+        "record": "augctl:spec-leak"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e018",
+      "from": "dep:1486",
+      "type": "contains",
+      "to": "augctl:reweighted-rubric",
+      "evidence": {
+        "record": "augctl:reweighted-rubric"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e019",
+      "from": "dep:1486",
+      "type": "contains",
+      "to": "augctl:failed-positive-control",
+      "evidence": {
+        "record": "augctl:failed-positive-control"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e020",
+      "from": "dep:1486",
+      "type": "contains",
+      "to": "augctl:revised-verdict",
+      "evidence": {
+        "record": "augctl:revised-verdict"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e021",
+      "from": "dep:1486",
+      "type": "contains",
+      "to": "augctl:transcript:A",
+      "evidence": {
+        "record": "augctl:transcript:A"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e022",
+      "from": "dep:1486",
+      "type": "contains",
+      "to": "augctl:transcript:B",
+      "evidence": {
+        "record": "augctl:transcript:B"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e023",
+      "from": "dep:1486",
+      "type": "contains",
+      "to": "augctl:transcript:C",
+      "evidence": {
+        "record": "augctl:transcript:C"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e024",
+      "from": "dep:1486",
+      "type": "contains",
+      "to": "augctl:transcript:D",
+      "evidence": {
+        "record": "augctl:transcript:D"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e025",
+      "from": "dep:1486",
+      "type": "contains",
+      "to": "augctl:transcript:E",
+      "evidence": {
+        "record": "augctl:transcript:E"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e026",
+      "from": "dep:1486",
+      "type": "contains",
+      "to": "augctl:transcript:F",
+      "evidence": {
+        "record": "augctl:transcript:F"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e027",
+      "from": "dep:1486",
+      "type": "contains",
+      "to": "augctl:transcript:G",
+      "evidence": {
+        "record": "augctl:transcript:G"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e028",
+      "from": "dep:1494",
+      "type": "pre_registers",
+      "to": "dep:1495",
+      "evidence": {
+        "deposit": 1495,
+        "lines": "33–36"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e029",
+      "from": "dep:1493",
+      "type": "supplies_witness_base_for",
+      "to": "dep:1494",
+      "evidence": {
+        "deposit": 1494,
+        "lines": "39–42"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e030",
+      "from": "dep:1511",
+      "type": "cites_or_projects",
+      "to": "dep:1476",
+      "evidence": {
+        "deposit": 1511,
+        "lines": "28"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e031",
+      "from": "dep:1511",
+      "type": "cites_or_projects",
+      "to": "dep:1478",
+      "evidence": {
+        "deposit": 1511,
+        "lines": "28"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e032",
+      "from": "dep:1511",
+      "type": "cites_or_projects",
+      "to": "dep:1486",
+      "evidence": {
+        "deposit": 1511,
+        "lines": "28"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e033",
+      "from": "dep:1511",
+      "type": "cites_or_projects",
+      "to": "dep:1493",
+      "evidence": {
+        "deposit": 1511,
+        "lines": "28"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e034",
+      "from": "dep:1511",
+      "type": "cites_or_projects",
+      "to": "dep:1494",
+      "evidence": {
+        "deposit": 1511,
+        "lines": "28"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e035",
+      "from": "dep:1511",
+      "type": "cites_or_projects",
+      "to": "dep:1495",
+      "evidence": {
+        "deposit": 1511,
+        "lines": "28"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e036",
+      "from": "dep:1497",
+      "type": "implements_layer_in",
+      "to": "dep:1513",
+      "evidence": {
+        "deposit": 1513,
+        "locator": "registry description and source paper; relation layer #1497 §2"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e037",
+      "from": "dep:1522",
+      "type": "gathers",
+      "to": "dep:1499",
+      "evidence": {
+        "deposit": 1522,
+        "lines": "34–58"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e038",
+      "from": "dep:1522",
+      "type": "gathers",
+      "to": "dep:1500",
+      "evidence": {
+        "deposit": 1522,
+        "lines": "34–58"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e039",
+      "from": "dep:1522",
+      "type": "gathers",
+      "to": "dep:1501",
+      "evidence": {
+        "deposit": 1522,
+        "lines": "34–58"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e040",
+      "from": "dep:1522",
+      "type": "gathers",
+      "to": "dep:1502",
+      "evidence": {
+        "deposit": 1522,
+        "lines": "34–58"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e041",
+      "from": "dep:1522",
+      "type": "gathers",
+      "to": "dep:1503",
+      "evidence": {
+        "deposit": 1522,
+        "lines": "34–58"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e042",
+      "from": "dep:1522",
+      "type": "gathers",
+      "to": "dep:1504",
+      "evidence": {
+        "deposit": 1522,
+        "lines": "34–58"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e043",
+      "from": "dep:1522",
+      "type": "gathers",
+      "to": "dep:1505",
+      "evidence": {
+        "deposit": 1522,
+        "lines": "34–58"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e044",
+      "from": "dep:1522",
+      "type": "gathers",
+      "to": "dep:1506",
+      "evidence": {
+        "deposit": 1522,
+        "lines": "34–58"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e045",
+      "from": "dep:1522",
+      "type": "gathers",
+      "to": "dep:1507",
+      "evidence": {
+        "deposit": 1522,
+        "lines": "34–58"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e046",
+      "from": "dep:1522",
+      "type": "gathers",
+      "to": "dep:1508",
+      "evidence": {
+        "deposit": 1522,
+        "lines": "34–58"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e047",
+      "from": "dep:1522",
+      "type": "gathers",
+      "to": "dep:1509",
+      "evidence": {
+        "deposit": 1522,
+        "lines": "34–58"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e048",
+      "from": "dep:1522",
+      "type": "gathers",
+      "to": "dep:1510",
+      "evidence": {
+        "deposit": 1522,
+        "lines": "34–58"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e049",
+      "from": "dep:1531",
+      "type": "expands_corpus_library_of",
+      "to": "dep:1522",
+      "evidence": {
+        "deposit": 1531,
+        "lines": "52–56"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e050",
+      "from": "dep:1533",
+      "type": "uses_corpus_seated_by",
+      "to": "dep:1531",
+      "evidence": {
+        "deposit": 1533,
+        "lines": "96–98"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e051",
+      "from": "dep:1533",
+      "type": "specifies_calibration_using",
+      "to": "dep:1532",
+      "evidence": {
+        "deposit": 1533,
+        "lines": "124"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e052",
+      "from": "dep:1533",
+      "type": "uses_frozen_operator_from",
+      "to": "dep:1494",
+      "evidence": {
+        "deposit": 1533,
+        "locator": "confirmatory operator section; commit daa658a4"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e053",
+      "from": "augctl:control-redesign",
+      "type": "withdraws_design_in",
+      "to": "augctl:withdrawn-and-sealed-controls",
+      "evidence": {
+        "record": "augctl:control-redesign"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e054",
+      "from": "augctl:relay-residue",
+      "type": "replaces_withdrawn_source_control_in",
+      "to": "augctl:control-redesign",
+      "evidence": {
+        "record": "augctl:relay-residue"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e055",
+      "from": "augctl:fit-filter",
+      "type": "addresses_defect_in",
+      "to": "augctl:control-redesign",
+      "evidence": {
+        "record": "augctl:fit-filter"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e056",
+      "from": "augctl:compression-descent",
+      "type": "supersedes_ablation_in",
+      "to": "augctl:fit-filter",
+      "evidence": {
+        "record": "augctl:compression-descent"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e057",
+      "from": "augctl:compression-descent",
+      "type": "applies_criterion_in",
+      "to": "augctl:compression-criterion",
+      "evidence": {
+        "record": "augctl:compression-descent"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e058",
+      "from": "augctl:membership-correction",
+      "type": "revises",
+      "to": "augctl:discipline-falsification",
+      "evidence": {
+        "record": "augctl:membership-correction"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e059",
+      "from": "augctl:reception-partition",
+      "type": "replaces_control_set_in",
+      "to": "augctl:discipline-falsification",
+      "evidence": {
+        "record": "augctl:reception-partition"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e060",
+      "from": "augctl:lamellae-convergence",
+      "type": "tests_boundary_of",
+      "to": "augctl:membership-correction",
+      "evidence": {
+        "record": "augctl:lamellae-convergence"
+      },
+      "standing": "analytical connection; proposed test, no execution recovered"
+    },
+    {
+      "id": "aughist:e061",
+      "from": "augctl:spec-leak",
+      "type": "qualifies",
+      "to": "augctl:initial-verdict",
+      "evidence": {
+        "record": "augctl:spec-leak"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e062",
+      "from": "augctl:reweighted-rubric",
+      "type": "responds_to",
+      "to": "augctl:spec-leak",
+      "evidence": {
+        "record": "augctl:reweighted-rubric"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e063",
+      "from": "augctl:revised-verdict",
+      "type": "supersedes",
+      "to": "augctl:initial-verdict",
+      "evidence": {
+        "record": "augctl:revised-verdict"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e064",
+      "from": "augctl:revised-verdict",
+      "type": "incorporates",
+      "to": "augctl:failed-positive-control",
+      "evidence": {
+        "record": "augctl:revised-verdict"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e065",
+      "from": "augctl:transcript:D",
+      "type": "duplicate_view_of",
+      "to": "augctl:transcript:C",
+      "evidence": {
+        "record": "augctl:transcript:D"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e066",
+      "from": "augctl:round1-design",
+      "type": "has_reported_run",
+      "to": "augctl:transcript:A",
+      "evidence": {
+        "record": "augctl:transcript:A"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e067",
+      "from": "augctl:round1-design",
+      "type": "has_reported_run",
+      "to": "augctl:transcript:B",
+      "evidence": {
+        "record": "augctl:transcript:B"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e068",
+      "from": "augctl:round1-design",
+      "type": "has_reported_run",
+      "to": "augctl:transcript:C",
+      "evidence": {
+        "record": "augctl:transcript:C"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e069",
+      "from": "augctl:round1-design",
+      "type": "has_reported_run",
+      "to": "augctl:transcript:E",
+      "evidence": {
+        "record": "augctl:transcript:E"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e070",
+      "from": "augctl:round1-design",
+      "type": "has_reported_run",
+      "to": "augctl:transcript:F",
+      "evidence": {
+        "record": "augctl:transcript:F"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e071",
+      "from": "augctl:round1-design",
+      "type": "has_reported_run",
+      "to": "augctl:transcript:G",
+      "evidence": {
+        "record": "augctl:transcript:G"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    },
+    {
+      "id": "aughist:e072",
+      "from": "dep:1565",
+      "type": "corrects_control_classification_in",
+      "to": "dep:1564",
+      "evidence": {
+        "deposit": 1565,
+        "lines": "37–43"
+      },
+      "standing": "documented relation between research records, not historical literary dependence"
+    }
+  ],
+  "bodyProjections": [
+    {
+      "id": "aughist:body:1511",
+      "node": "dep:1511",
+      "source": {
+        "repository": "leesharks000/alexanarch",
+        "path": "data/texts/AXN-061A-text.md",
+        "url": "https://www.alexanarch.org/s/records/1511/",
+        "registryBlob": "d716f80c6e6b1b698f20dc8181b716704eb6e2ed",
+        "blob": "7318cb397c3ac4f6599001e9218855e4cbabb102"
+      },
+      "startLine": 26,
+      "endLine": 29,
+      "text": "# The Upstream Unfoldings: Six Operable Transforms from Sappho 31 into the Apocalypse's Channel — revelationfirst.com/upstream/\n\nSurface record. Live at https://revelationfirst.com/upstream/ — six plates: (1) Sappho → Longinus, ATTESTED, the quotation-joint; (2) Sappho → Philo, ATTESTED, the name-null; (3) Sappho → Addition D → AJ 11, TESTED, the forward realization; (4) Sappho → BJ 1, TESTED, the inverted realization; (5) Sappho → the Slavonic carrier, CONTESTED, carried openly; (6) Sappho → Revelation 12, TESTED UNDER SEAL, the transform-view edition with scorecard, toggle, and negatives. Quotations from seats 01, 04, 05, 06, 07, 09, 10, 12. Deposit chips: #1176, #1476, #1478, #1486, #1493, #1494, #1495. The identification sentence is not asserted on the surface.\n",
+      "standing": "verbatim source body projection; claims not independently replicated"
+    },
+    {
+      "id": "aughist:body:1522",
+      "node": "dep:1522",
+      "source": {
+        "repository": "leesharks000/alexanarch",
+        "path": "data/texts/AXN-0625-text.md",
+        "url": "https://www.alexanarch.org/s/records/1522/",
+        "registryBlob": "d716f80c6e6b1b698f20dc8181b716704eb6e2ed",
+        "blob": "62f60c317ba39fc4c2e1a423e9a43e0a8aeb3a18"
+      },
+      "startLine": 34,
+      "endLine": 101,
+      "text": "# EA-CORPORA-01 — The Seated Primary Corpora\n\nGathering record for fifteen seats. The individual seats 01/01 through 01/12 were deposited 2026-08-19 as separate records; 01/13 Homer, 01/14 the Yi Jing and 01/15 the Coptic Gnostic corpus are seated here for the first time. This record gathers all fifteen and publishes the sidecar.\n\n## The seats\n\n| seat | corpus | lines | language | licence |\n|---|---|---|---|---|\n| 02 | **catullus** | 2,311 | — | CC BY-SA (Perseus packaging); underlying edi |\n| 15 | **coptic-gnostic** | 2,997 | Sahidic Coptic | CC-BY 4.0 — declared in each file's TEI <ava |\n| 04 | **gnt-nestle1904** | 7,943 | — | public domain (1904 edition); repo tagging C |\n| 09 | **hebrew-wlc** | 23,213 | — | CC BY 4.0 (OSHB); text public domain |\n| 13 | **homer** | 27,903 | — | CC BY-SA (Perseus); underlying edition publi |\n| 14 | **iching** | 1,509 | Classical Chinese (zh-Hant) | Project Gutenberg License; underlying text p |\n| 01 | **josephus** | 12,423 | — | CC BY-SA (Perseus Digital Library); underlyi |\n| 06 | **longinus** | 185 | — | CC BY-SA (Perseus); underlying edition publi |\n| 05 | **lxx-swete** | 29,277 | — | CC BY-SA 4.0 (First1KGreek); underlying edit |\n| 11 | **papyri** | 136 | — | CC BY (Duke Databank / papyri.info data) |\n| 07 | **philo** | 7,901 | — | CC BY-SA 4.0 (First1KGreek); underlying edit |\n| 08 | **plato** | 8,203 | — | CC BY-SA (Perseus); underlying edition publi |\n| 10 | **sappho** | 21 | — | CC BY-SA (carrier); diplomatic layer CC-BY-4 |\n| 12 | **slavonic-josephus** | 0 | — | CC-BY-4.0 (index layer) |\n| 03 | **theocritus** | 2,692 | — | CC BY-SA (Perseus Digital Library); underlyi |\n\nTotal: **126,714 ref-tagged lines.**\n\n## What a seat contains\n\n```\ndata/corpora/<corpus>/\n  original/          as-fetched, unmodified\n  text/              flat ref-tagged lines: '<Work> <ref>\\t<text>'\n  source.json        origin repo, pinned commit, edition, licence, verified loci\n  MANIFEST.sha256    one line per file\n```\n\nThe normalization is deliberately flat. A ref-tagged line survives compression, quotation and re-serialization in a way that nested markup does not; a reader or a machine that receives one line receives its address with it.\n\n## The principle\n\n**Originals wherever they exist.** Where only a translation is available, the seat is not taken. The Yi Jing is seated in Chinese, not in Legge's English. The Coptic Gnostic corpus is seated in Sahidic, not in Meyer's rendering.\n\n**Licence verified at the file.** For the Coptic Gnostic seat every one of the thirty-one TEI files was checked for its own `<availability>` header rather than trusting the repository README. All declare CC-BY 4.0.\n\n**Absence declared rather than papered over.** Three gaps are recorded in the corpus source with the date searched and the reason.\n\n## The three declared absences\n\n**The Apocryphon of John.** The foundational Sethian text, surviving in four manuscripts — NHC II,1, III,1, IV,1 and BG 8502,2 — and the closest thing Gnosticism has to a canonical scripture. No openly licensed machine-readable Coptic edition exists. Coptic SCRIPTORIUM does not hold it. The one machine-readable edition found derives its Coptic from scanned PDFs of Meyer 2007 and Linssen, relicensed CC BY-SA by a party who does not hold those rights. Schmidt 1905 is public domain but is the Pistis Sophia volume, and the archive.org OCR strips Coptic script entirely. Till 1955, the Berlin Codex edition, remains in copyright.\n\n*Not seated rather than seated defectively.* A corpus whose licence is asserted by a party who cannot grant it would place a rights defect inside the sovereign record — the failure this archive exists to document.\n\n**Nag Hammadi Codices I and III–XIII.** Fifty-one of fifty-two tractates. Print editions only.\n\n**The Qumran sectarian corpus.** Qumran-Digital publishes Open Access with a permissive robots.txt but is JS-rendered with no discoverable text endpoint; the Leon Levy Digital Library returns 403. Transcribed decades ago, publicly funded, and not openly machine-readable.\n\n## What this identifies\n\nOne text, four witnesses. A synoptic open edition of the Apocryphon of John is the narrowest and highest-value gap in the openly licensed Coptic record. The Qumran corpus is the largest. Both are stated here so that the gap is on the record with a date against it.\n\n## Rulings\n\n**Perseus tlg003 is the Epigrams, not the Homeric Hymns.** Catalogued as the Hymns in places; the grc1 file at commit `a065c359` opens Ἄνδρες ἄγρης ἁλίης. Seated as Epigrams; the Hymns are a separate seat, not taken.\n\n**The Coptic seat is named `coptic-gnostic`, not `nag-hammadi`.** Of fifty-two tractates only NHC II,2 is seated. Naming the directory for the library would assert a completeness the seat does not have, and future retrieval would inherit the overclaim.\n\n∮ = 1\n",
+      "standing": "verbatim source body projection; claims not independently replicated"
+    },
+    {
+      "id": "aughist:body:1531",
+      "node": "dep:1531",
+      "source": {
+        "repository": "leesharks000/alexanarch",
+        "path": "data/texts/AXN-0630-text.md",
+        "url": "https://www.alexanarch.org/s/records/1531/",
+        "registryBlob": "d716f80c6e6b1b698f20dc8181b716704eb6e2ed",
+        "blob": "10ed5a1eba3914e157b783919ed00efa6251b309"
+      },
+      "startLine": 50,
+      "endLine": 95,
+      "text": "# EA-CORPORA-02 — The Second Seating\n\n## I. What this run was\n\nThe first seating (EA-CORPORA-01, AXN:0625.DATASET.🌔☽❤️📜🜁📎) built a library of fifteen corpora and, as importantly, a doctrine: originals where they exist; licence verified at the file, not the README; the seat always names its witness; absences declared with search dates rather than papered over; not seated rather than seated defectively. This run tested that doctrine against harder material — enclosed corpora, sparse traditions, image-only witnesses, and a text whose license forbids the archive's own normalization step — and the doctrine held by growing four new seat classes rather than bending.\n\nNine seats were executed on 2026-08-22, in one session, in this order: Dead Sea Scrolls, Marx, Apocryphon of John plates, Mandaean, Nag Hammadi Greek witnesses, Lucretius, Greek atomists, Qur'an, Leonardo. The library stands at twenty-four corpora. 61,692 flat ref-tagged lines were emitted to text layers, and 6,236 verbatim-class ayat entered without normalization; roughly 700 MB of originals — Text-Fabric data, witness scans, codex plates, edition PDFs — were secured, every file hashed, every remote pinned by commit, revision id, or archive-manifest checksum.\n\n## II. The four new rulings\n\n**1. The sparse-tradition translation-witness rule** (motivated by the Mandaean corpus). Where a source tradition is so sparse that translations are the only extant open witnesses, a translation may be seated AS A WITNESS, NAMED AS SUCH. A translation-witness is a witness, not an original; its seat metadata declares its class. Lidzbarski's 1925 Ginza — the only complete open Ginza in any accessible form — is the paradigm case.\n\n**2. The NC payload/record split** (motivated by the DSS seat). A corpus whose payload carries a NonCommercial license may be seated: the payload license is carried forward unmodified at the file level, and the seat record states explicitly that the gathering record's CC-BY-4.0 applies to the record text only, never to the payload. First instance: CC BY-NC 4.0 declared in every Text-Fabric header of the Abegg–Bowley–Cook transcriptions.\n\n**3. The image-seat class** (motivated by the Apocryphon plates). A seat may consist of witness images with no text layer, by design, with transcription queued. The images are the base layer of a future diplomatic edition; holding them converts a declared absence into custody. First instance: Codex II, thirty-two plates.\n\n**4. The verbatim-seat class** (motivated by the Qur'an). Where a source arrives already ref-tagged and its declared terms require verbatim distribution, the seat emits NO derived text layer: the original IS the machine-readable layer, distributed with its license block intact. Reformatting would violate the terms and add nothing. First instance: Tanzil Uthmani v1.1.\n\n## III. The nine seats\n\n**EA-CORPORA-02/01 — dss.** The largest declared absence in EA-CORPORA-01 became the library's largest single seat. The Abegg–Bowley–Cook electronic transcriptions of essentially every Hebrew and Aramaic scroll — 1,001 scrolls, 1.43M signs — entered via ETCBC/dss (Text-Fabric, pinned commit f0515787), normalized to 52,878 lines ('scroll fragment:line'), reconstruction runs bracketed from the rec feature with zero unbalanced lines, graphic-word spacing rebuilt from the sign-level after feature. The license was found declared AT THE FILE: every .tf header carries CC BY-NC 4.0, @createdBy=Abegg/Bowley/Cook, @source=\"Martin Abegg's data files, personal communication.\" The chain is the structural opposite of a relicensing defect — the reconstructors are the grantors — and the provenance is the poem: the corpus that spent forty years behind a publication monopoly, liberated in 1991 by Abegg's reconstruction from the concordance, enters the sovereign archive by the reconstructor's own hand. The Qimron v. Shanks counter-precedent is recorded honestly in source.json. Ruled: seated under declared BY-NC with the payload/record split; reconstructions seated-and-flagged; biblical and non-biblical both — the biblical scrolls are witnesses against the Leningrad seat (01/09), not duplicates of it. Loci verified: 1Qisaa 1:1, 1QS 1:1, 11Q19 col. 2, CD 1:1.\n\n**EA-CORPORA-02/02 — marx.** The first executed instance of the comparative-witness program: the Manifest der Kommunistischen Partei seated as a PAIR — the anonymous 23-page London printing of February 1848 and the 30-page Cologne printing of 1850/51, each page-addressed under its own witness name, both from scan-backed twice-proofread Wikisource transcriptions revision-pinned page by page, every scan SHA1-secured from Commons. The pair carries a canonical object for the archive's own theory: the Cologne printing bore a false London imprint, applied with Marx's express consent, taken for the second London issue for 145 years until MEGA philology (Meiser 1996) uncovered it — provenance inversion in the wild, 1851, now seated under its true date. Beside the pair: Das Kapital, Erstauflage 1867 (Meissner/Schmidt; Boston Public Library copy, 810 images) secured with its rough Fraktur OCR held as a finding aid only; transcription queued; the 1872/73 second edition queued as paired witness for the rewritten Wertform chapter; the Columbia Meissner set (Engels's Bde 2–3) identified. MEW, MEGA apparatus, and marxists.org excluded as edited-text hazards, with reasons recorded.\n\n**EA-CORPORA-02/03 — apocryphon-john.** The archive's oldest declared absence, mitigated to held-in-image. The Institute for Antiquity and Christianity's own photographic record — the Robinson-project A/B-series negatives — serves openly at full resolution over unauthenticated IIIF from Claremont's CCDL. Codex II,1 secured COMPLETE: thirty-two plates, pages 1–32, native resolution to 8606×11618, one plate per page selected from seventy-six candidate exposures with alternates enumerated, SHA256-pinned, page 1 visually verified. Codices III and IV enumerated with committed fetch specs (tranches 2–3); BG 8502,2 recorded as the external fourth witness so the synoptic goal keeps all four in view. The rights finding inverts the run's founding pattern: CCDL's boilerplate claims copyright \"in accordance with U.S. Copyright laws\" over ancient public-domain papyri it serves freely — here the availability is real and the claim is the ghost. Recorded verbatim, adjudicated under Bridgeman, seated. First image-class seat.\n\n**EA-CORPORA-02/04 — mandaean.** Five volumes secured under the new sparse-tradition rule, each witness class-declared: Lidzbarski's Johannesbuch 1905 (Mandaic text — the corpus's one original-language witness) and 1915 (German translation-witness), the 1920 Liturgien (mixed), the 1925 Ginza (translation-witness; the only complete open Ginza in any form), Brandt 1893 (partial translation-witness). All SHA1-verified. Petermann 1867 — the lithographed Mandaic Ginza, the tradition's primary text-bearing edition — DECLARED ABSENT with search terms and date: the corpus's top gap. Häberl–McGrath 2020, published open access under CC BY-NC-ND, was found unreachable through its own publisher (bot-challenge pages) and its OA mirrors (connection refusals) at fetch time, while the only reachable copy is a provenance-murky partial upload: a CC-licensed edition enclosed by the open-access apparatus itself, pinned with DOI and retry routes rather than seated defectively. Drower excluded (copyright). No text layer by design; Lidzbarski 1905 keying queued.\n\n**EA-CORPORA-02/05 — nh-greek-witnesses.** The Gospel of Thomas Oxyrhynchus trio — P.Oxy. 654 (prologue, logia 1–7), P.Oxy. 1 (26–30, 77b, 31–33), P.Oxy. 655 (24?, 36–39) — three independent copies in three hands from one town's rubbish, TM numbers 62840/62838/62839 verified through the DCLP records themselves. EpiDoc originals preserved with full apparatus; 139 flat lines by the seat-01/11 method at pinned idp.data commit d061eef8, CC BY. This is the first executed Greek–Coptic witness pairing across corpora directories: the earlier language stratum of the work held in Coptic at coptic-gnostic/ (NHC II,2). The Gospel of Mary Greek pair (P.Oxy. 3525, P.Ryl. 463) and the Sophia fragment (P.Oxy. 1081) are queued with identification routes documented — Trismegistos 503s, Duke front-end egress-blocked, DCLP directory greps negative — and the queue records the precept enacted: no TM number was guessed for any queued item; identification-by-confabulation is the named failure mode.\n\n**EA-CORPORA-02/06 — lucretius.** De Rerum Natura complete: 7,412 lines across six books, 'DRN book.line' addressing, Perseus TEI (phi0550.phi001.perseus-lat1) at pinned commit, CC BY-SA carried forward. Loci: Aeneadum genetrix (1.1), Suave mari magno (2.1).\n\n**EA-CORPORA-02/07 — greek-atomists.** Three class-declared components. The complete Diogenes Laertius Vitae philosophorum (Perseus tlg0004.tlg001.perseus-grc2, Hicks text per sourceDesc, pinned commit; 1,211 sections, 'DL book.section') — seated whole, with Books 9–10 the atomist payload: the Leucippus and Democritus vitae and the entire Epicurus dossier, the three letters and the Kyriai Doxai, the largest surviving body of atomist prose. Diels, Vorsokratiker 3. Aufl. Bd 2 (1912) secured — DK 67–68, the fragment-numeration standard entering in its public-domain stratum, the in-copyright Kranz revisions excluded and the exclusion recorded. Usener, Epicurea (1887) secured. With lucretius/ this closes a transmission loop the archive can hold end to end: Greek fragments → doxography → the Latin poem. Atomism is the best-documented ancient case of reception-through-translation-and-versification; Lucretius is a composition layer, and the library can now study him with its own instruments. MMRS avant la lettre. Loci: DL 10.122 (Μήτε νέος τις ὢν μελλέτω φιλοσοφεῖν), DL 9.30.\n\n**EA-CORPORA-02/08 — quran.** Tanzil Uthmani v1.1, 6,236 ayat at the Kufan count, full Uthmani orthography, license declared INSIDE the file: CC BY 3.0 with verbatim-distribution, attribution, and link terms — all honored by the new verbatim-seat class. The seat names its witness (the Uthmani text in Tanzil's verification); further riwayat (Warsh, Qaloon) queued for the comparative program. Loci verified: Basmala, Ayat al-Kursi (2:255), al-Ikhlas (112), final verse of al-Nas; count 6,236 = Kufan standard.\n\n**EA-CORPORA-02/09 — leonardo.** Richter 1883, The Literary Works of Leonardo da Vinci, both volumes — the Italian transcriptions from the codices with facing English, the great public-domain gateway to the notebooks — Toronto copies SHA1-verified, OCR finding aids held. Italian keying queued. The manuscript-image campaign (Codex Arundel at the BL, Codex Atlanticus at the Ambrosiana, e-Leo at Vinci) is recorded as a future survey: primary repositories outside current network policy or behind restrictive claims — a theater-of-availability study in its own right.\n\n## IV. Queues, absences, and the standing state\n\nQueued with committed specs or verified routes: Apocryphon plate tranches 2–3 (fetch spec in-repo, pacing and full/max lesson encoded); Gospel of Mary and Sophia TM identification; Häberl–McGrath 2020 authorized OA fetch (DOI 10.1515/9783110487862, three routes); Norberg 1815–17 (CC0, oversize-file route needed); Kapital 1867 transcription and 1872/73 second-edition witness; Lidzbarski 1905 Mandaic keying; Diels Bd 2 and Usener transcription; Richter Italian keying; further Quran riwayat; the Talmuds (Sefaria-Export route confirmed, license audit as step one, dedicated session recommended — the largest corpus the library would hold); Dante (it.wikisource per-canto, revision-pin method, throttled at probe time, retry cold); Ethiopic via BetaMasaheft (the one chartered Tier-1 item not reached).\n\nDeclared absences carried or newly declared, all with search dates: Petermann 1867 (top Mandaean gap); Damascius machine-readable (First1K tlg4066 probes 404, Ruelle 1889 scans as keying base); machine-readable Mandaic anywhere (CAL license to verify before any ruling); NHC I, III–XIII open Coptic editions (partially mitigated by /03 and /05).\n\nThe three-witness-and-more architecture this run inaugurated — Manifest pair, Thomas Greek/Coptic, biblical scrolls against Leningrad, DRN against its Greek sources, Quran riwayat queued — is the library's comparative program made operational. The seat always names its witness; the ultimate goal is a comparative collection of all witnesses; this run moved that goal from doctrine to executed practice.\n",
+      "standing": "verbatim source body projection; claims not independently replicated"
+    },
+    {
+      "id": "aughist:body:1563",
+      "node": "dep:1563",
+      "source": {
+        "repository": "leesharks000/alexanarch",
+        "path": "data/texts/AXN-065B-text.md",
+        "url": "https://www.alexanarch.org/s/records/1563/",
+        "registryBlob": "d716f80c6e6b1b698f20dc8181b716704eb6e2ed",
+        "blob": "a05a45de12cae512d1e260bf103dbd57fd2aed15"
+      },
+      "startLine": 28,
+      "endLine": 48,
+      "text": "# EA-CORPORA-07 — Herodotus and Thucydides\n\n## The seats\n\n| seat | corpus | lines | language | licence |\n|---|---|---|---|---|\n| 07/01 | **herodotus** | 4,990 | Ancient Greek (Ionic) | CC BY-SA (Perseus); underlying edition public  |\n| 07/02 | **thucydides** | 13,528 | Ancient Greek (Attic) | CC BY-SA (Perseus); underlying edition public  |\n\nData is published as a sidecar index at [api/corpora.json](https://www.alexanarch.org/api/corpora.json) with per-seat links; each seat carries its own `source.json` and SHA-256 `MANIFEST.sha256` at `alexanarch.org/data/corpora/<corpus>/`, and a rendered reading room at `traininglayerliterature.org/originals/<corpus>/`.\n\nEA-CORPORA-07 seats Herodotus and Thucydides, and the reason is a debt rather than an ambition.\n\nBoth were used unseated. The authorship measurement register built its empirical null from sixty-one matched Greek prose pairs, and Herodotus and Thucydides supplied seventeen of the units in that pool — drawn from a census checkout rather than from the archive, which meant the most expensive artifact the investigation produced rested partly on material the archive did not hold. This seating closes that.\n\nWhat they contribute is a floor. Thucydides has the lowest within-author dispersion measured anywhere in this work, 0.0097 across eight books; Herodotus is second at 0.0103 across nine. Those two numbers are what make the Aristotelian figure of 0.1033 legible as anomalous rather than merely large: a historian writing a continuous narrative over eight books varies by a hundredth, and the Aristotelian corpus varies by a tenth. Without a floor there is no ceiling.\n\nThey also supply the ceiling. Herodotus against Thucydides — exact contemporaries, one genre, one subject, one war between them — yields a standardised separation of 8.867, the highest in the sample. That is what two genuinely different authors of the same period and kind look like when their internal variance is small. Plato against Aristotle, measured the same way, comes out at 1.975 and ranks seventh of thirty-six. The historians are the reason that comparison means anything.\n\nOne methodological note is recorded in the Thucydides seat. Its declared loci were checked by stem search against the seated text before being declared, and the first probe failed: ἐπιτάφ- returns zero, because the Funeral Oration is present in book two but the modern section title is not a word in the text. The locus was replaced rather than asserted. The archive's practice is that a declared locus must resolve, and a probe that misses is a fact about the probe until it is shown to be a fact about the text.\n",
+      "standing": "verbatim source body projection; claims not independently replicated"
+    },
+    {
+      "id": "aughist:body:1564",
+      "node": "dep:1564",
+      "source": {
+        "repository": "leesharks000/alexanarch",
+        "path": "data/texts/AXN-065C-text.md",
+        "url": "https://www.alexanarch.org/s/records/1564/",
+        "registryBlob": "d716f80c6e6b1b698f20dc8181b716704eb6e2ed",
+        "blob": "34dbcd0382e2bd8636410c8390e8acc84ccc3b48"
+      },
+      "startLine": 27,
+      "endLine": 52,
+      "text": "# EA-CORPORA-08 — The Attic Orators\n\n| seat | corpus | works | lines | role |\n|---|---|---|---|---|\n| 01 | **isaeus** | 12 | 677 | **teacher of Demosthenes** |\n| 02 | **demosthenes** | 63 | 8,449 | **student of Isaeus** |\n| 04 | **isocrates** | 29 | 8,354 | teacher of Isaeus (one remove) |\n| 06 | **aeschines** | 3 | 1,093 | rival of Demosthenes — negative control |\n| 03 | **lysias** | 33 | 2,745 | unrelated contemporary |\n| 05 | **antiphon** | 6 | 475 | unrelated, earliest |\n| 07 | **andocides** | 4 | 519 | unrelated contemporary |\n| 08 | **dinarchus** | 3 | 247 | later, unrelated |\n| 09 | **hyperides** | 6 | 3,218 | contemporary, unrelated |\n\nTotal: 159 works, 606,441 tokens. Data is published at [api/corpora.json](https://www.alexanarch.org/api/corpora.json); each seat carries its own `source.json` and SHA-256 manifest.\n\nEA-CORPORA-08 seats the nine canonical Attic orators, and it exists to supply a number nobody has measured.\n\nThe authorship investigation has produced two positive results that share a defect. The naming-gap reflex groups Plato and Aristotle at ten and a half times the rate of comparison authors, and the completion structure shows Aristotle finishing executions Plato abandoned at five of six matched slots, twice with the same figure. Both are rates. Neither has a denominator, because nobody has ever measured what a master-student pair looks like on such a scale. The received control for Aristotle would be Theophrastus, whose philosophical works are not obtainable in the available corpora; he survives here as the Characters alone, which does not divide and does not complete.\n\nThe orators supply the denominator by another route. Isaeus taught Demosthenes — the link is reported by Dionysius of Halicarnassus and by the Lives of the Ten Orators, and it is as well documented as Plato's teaching of Aristotle. Around that one link stands a field of contemporaries writing the same genre with no teaching relation between them: Lysias, Antiphon, Andocides, Aeschines, Dinarchus, Hyperides. Isocrates sits at one remove, reported as Isaeus's own teacher. So the field contains a documented master-student pair, a rival pair who were certainly not teacher and student, and six unrelated contemporaries, all in forensic and deliberative prose. That is the shape a baseline needs: one positive, one negative, and a population.\n\nTwo locus probes failed and were corrected rather than asserted. The Tetralogies are present in Antiphon as three works each opening Κατηγορία φόνου, but the word τετραλογία is a modern title and appears nowhere in the text. The Funeral Oration is present in Hyperides, opening ἐπὶ τῷδε τῷ τάφῳ περί τε Λεωσθένους, but ἐπιτάφιος likewise is not in it. In both cases the probe was a scholarly label rather than a textual feature, and the seat records the correction.\n\nOne caveat is declared at the seat rather than left to be discovered. Hyperides survives only on papyrus with lacunae, and the transcription carries word-splits at the breaks — μελ λόντων, ῥηθήσες θαι, στ ρατη γοῦ — along with fragment markers inline. Token-level measures on that seat are unsafe without re-joining. The archive's practice is that a seat declares what will break on it.\n",
+      "standing": "verbatim source body projection; claims not independently replicated"
+    },
+    {
+      "id": "aughist:body:1565",
+      "node": "dep:1565",
+      "source": {
+        "repository": "leesharks000/alexanarch",
+        "path": "data/texts/AXN-065D-text.md",
+        "url": "https://www.alexanarch.org/s/records/1565/",
+        "registryBlob": "d716f80c6e6b1b698f20dc8181b716704eb6e2ed",
+        "blob": "7b6d32ff70fb6f30fd1e475797fc84c634d52922"
+      },
+      "startLine": 27,
+      "endLine": 44,
+      "text": "# Three Seatings Against the Control Problem\n\n| seat | corpus | works | tokens | role |\n|---|---|---|---|---|\n| 09/01 | **theophrastus** | 15 | 208,324 | Aristotle's successor — comparandum, NOT a control |\n| 10/01 | **aquinas** | 22 | 6,698,317 | externally secured master-student succession |\n| 11/01 | **pessoa-full** | 25 positions | 1,254,436 | documented one-maker, many-position system |\n\nData is published at [api/corpora.json](https://www.alexanarch.org/api/corpora.json); each seat carries its own `source.json` and SHA-256 manifest.\n\n**Theophrastus was recorded as unavailable three times in one session, and the record was wrong.** The claim was that he survives only as the *Characters*, which does not divide and so gives the naming-gap measure no opportunity to fire. That was an assumption, never tested: First1KGreek was checked out on the same machine throughout and contains *Historia Plantarum*, *De causis plantarum*, *De sensibus*, *De igne* and the *Metaphysica*. Once seated, he carries the reflex — nine instances in *Historia Plantarum* alone, at a division rate of 29.9 per 10,000. The result is nonetheless void as a control result: Theophrastus is defined by his relation to Aristotle, writes continuations of the abandoned Aristotelian programme, and the two corpora reach us through a single transmission channel, so his agreement cannot be independent evidence. He is a comparandum. The seat records this rather than the number alone.\n\n**Aquinas is the first figure admissible under the criterion the archive had already written down.** A control must be impossible to place inside the configuration under test, which requires attestation from outside it — and Thomas is secured by canonization proceedings, university registers, papal bulls and Dominican chapter records, none of which has any relation to textual style, doctrinal similarity, or a succession tradition. No Greek candidate met that: Theophrastus fails it, Xenophon and Aristophanes are held apart as candidates, and the Attic orators fail on opportunity, dividing at a median of 0.5 per 10,000 where the measure needs an order of magnitude more. The seat is split three ways rather than two, because a locus probe returning zero for \"metaphysic\" in a file labelled *In Metaphysicam* exposed that the initial prefix table had mislabelled every commentary — the file was *Sentencia super Meteora*, and what had been labelled *De sensu* was *In Psalmos*. Rebuilt from each text's own header, the split separates independent works from Aristotle commentaries from commentaries on other objects, and that third category turns out to be the control the design lacked: the naming-gap reflex runs 3.47 times higher where Thomas glosses Aristotle and five times lower where he glosses Scripture and Dionysius. The reflex arrives with the source text, not with the man.\n\n**The Pessoan seat existed and was too thin to answer anything.** Four voices, 111,449 tokens, with Ricardo Reis at 5,548 — a figure that cannot fill a six-part apparatus whatever Pessoa did, so any null would have measured the seat. Arquivo Pessoa lists 39 authorial positions and 4,529 texts; 2,220 were fetched and 25 positions seated. Bernardo Soares, absent entirely, is now 139,455 tokens; Reis is 42,955; Alexander Search and António Mora are new. The orthonym is at 2,810 of 2,814. Seven signature loci were verified before seating, each by the vocabulary that identifies its voice — *pastor* and *rebanho* for Caeiro, *Lídia* and *Neera* for Reis, *Douradores* and *Vasques* for Soares.\n\n**Two defects are declared rather than repaired silently.** The Aquinas mislabelling is recorded in the seat's locus field, including which files were wrong and how the error surfaced. The Theophrastus seat was built earlier the same day with its verified-loci field empty — declared without verification — and was verified only retroactively; the note says so.\n",
+      "standing": "verbatim source body projection; claims not independently replicated"
+    }
+  ],
+  "openTests": [
+    {
+      "id": "target-discrimination",
+      "protocol": "augctl:fit-filter",
+      "status": "subsequent execution not located in bounded public registry/commit search",
+      "notInference": "not a claim that no execution exists"
+    },
+    {
+      "id": "relay-residue",
+      "protocol": "augctl:relay-residue",
+      "status": "subsequent execution not located in bounded public registry/commit search",
+      "notInference": "not a claim that no execution exists"
+    },
+    {
+      "id": "compression-descent",
+      "protocol": "augctl:compression-descent",
+      "status": "subsequent execution not located in bounded public registry/commit search",
+      "notInference": "not a claim that no execution exists"
+    },
+    {
+      "id": "lamellae-convergence",
+      "protocol": "augctl:lamellae-convergence",
+      "status": "subsequent execution not located in bounded public registry/commit search",
+      "notInference": "not a claim that no execution exists"
+    },
+    {
+      "id": "QFO-01",
+      "protocol": "dep:1533",
+      "status": "subsequent execution not located in bounded public registry/commit search",
+      "notInference": "not a claim that no execution exists"
+    }
+  ]
+}
