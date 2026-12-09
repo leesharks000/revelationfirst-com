@@ -1,0 +1,1353 @@
+{
+  "schema": "RF-S31-METHODS/1",
+  "standing": "separate antecedent collection; not merged with December counts; public only",
+  "sources": {
+    "1493": {
+      "url": "https://www.alexanarch.org/s/records/1493/",
+      "section": "2,4–8"
+    },
+    "1494": {
+      "url": "https://www.alexanarch.org/s/records/1494/",
+      "section": "2–3"
+    },
+    "1495": {
+      "url": "https://www.alexanarch.org/s/records/1495/",
+      "section": "1–3"
+    },
+    "EXTRACTION-SET.md": {
+      "repository": "leesharks000/alexanarch",
+      "path": "data/attachments/sappho-philo-program/EXTRACTION-SET.md",
+      "blob": "8c8cae3bebfa58199f339a6bcd76c819b4840b72",
+      "url": "https://github.com/leesharks000/alexanarch/blob/main/data/attachments/sappho-philo-program/EXTRACTION-SET.md",
+      "standing": "public source retrieved; Git blob supplied by connector; SHA256 not independently recomputed"
+    },
+    "EA-SP-THEOSUB-02-ROUND1.md": {
+      "repository": "leesharks000/alexanarch",
+      "path": "data/attachments/sappho-philo-program/EA-SP-THEOSUB-02-ROUND1.md",
+      "blob": "8120cb3ce2c6aafa1a40ca629ad07ef2d929a0da",
+      "url": "https://github.com/leesharks000/alexanarch/blob/main/data/attachments/sappho-philo-program/EA-SP-THEOSUB-02-ROUND1.md",
+      "standing": "public source retrieved; Git blob supplied by connector; SHA256 not independently recomputed"
+    },
+    "WORK-PLAN.md": {
+      "repository": "leesharks000/alexanarch",
+      "path": "data/attachments/sappho-philo-program/WORK-PLAN.md",
+      "blob": "75dce1dfa1377457b9b244f97ba3fbf1814c66ae",
+      "url": "https://github.com/leesharks000/alexanarch/blob/main/data/attachments/sappho-philo-program/WORK-PLAN.md",
+      "standing": "public source retrieved; Git blob supplied by connector; SHA256 not independently recomputed"
+    },
+    "MANIFEST.md": {
+      "repository": "leesharks000/alexanarch",
+      "path": "data/attachments/sappho-philo-program/MANIFEST.md",
+      "blob": "95d2709ac91a4fb47400a3aa0bf39ff73d756d69",
+      "url": "https://github.com/leesharks000/alexanarch/blob/main/data/attachments/sappho-philo-program/MANIFEST.md",
+      "standing": "public source retrieved; Git blob supplied by connector; SHA256 not independently recomputed"
+    },
+    "EA-SP-THEOSUB-01-LIVE.md": {
+      "repository": "leesharks000/alexanarch",
+      "path": "data/attachments/sappho-philo-program/EA-SP-THEOSUB-01-LIVE.md",
+      "blob": "1fe2f6ef63d230f800cab6a827aa5eb0173e9fa6",
+      "url": "https://github.com/leesharks000/alexanarch/blob/main/data/attachments/sappho-philo-program/EA-SP-THEOSUB-01-LIVE.md",
+      "standing": "public source retrieved; Git blob supplied by connector; SHA256 not independently recomputed"
+    },
+    "toolkit/normalize.py": {
+      "repository": "leesharks000/alexanarch",
+      "path": "data/attachments/sappho-philo-program/toolkit/normalize.py",
+      "blob": "e6540ec5cb83c14d59e0ff7132adb1067ece7f5d",
+      "url": "https://github.com/leesharks000/alexanarch/blob/main/data/attachments/sappho-philo-program/toolkit/normalize.py",
+      "standing": "public source retrieved; Git blob supplied by connector; SHA256 not independently recomputed"
+    },
+    "toolkit/census.py": {
+      "repository": "leesharks000/alexanarch",
+      "path": "data/attachments/sappho-philo-program/toolkit/census.py",
+      "blob": "fac4fab41b5cd7a48fc32106cc7af8c124fba6cc",
+      "url": "https://github.com/leesharks000/alexanarch/blob/main/data/attachments/sappho-philo-program/toolkit/census.py",
+      "standing": "public source retrieved; Git blob supplied by connector; SHA256 not independently recomputed"
+    },
+    "toolkit/fingerprint_scan.py": {
+      "repository": "leesharks000/alexanarch",
+      "path": "data/attachments/sappho-philo-program/toolkit/fingerprint_scan.py",
+      "blob": "31092d20c90d53c43ed404a0d914de63d25aa0a3",
+      "url": "https://github.com/leesharks000/alexanarch/blob/main/data/attachments/sappho-philo-program/toolkit/fingerprint_scan.py",
+      "standing": "public source retrieved; Git blob supplied by connector; SHA256 not independently recomputed"
+    },
+    "toolkit/extract_context.py": {
+      "repository": "leesharks000/alexanarch",
+      "path": "data/attachments/sappho-philo-program/toolkit/extract_context.py",
+      "blob": "37f3e234cff922e94230e93fa2c61b95dd8e26a0",
+      "url": "https://github.com/leesharks000/alexanarch/blob/main/data/attachments/sappho-philo-program/toolkit/extract_context.py",
+      "standing": "public source retrieved; Git blob supplied by connector; SHA256 not independently recomputed"
+    },
+    "toolkit/fetch_corpora.sh": {
+      "repository": "leesharks000/alexanarch",
+      "path": "data/attachments/sappho-philo-program/toolkit/fetch_corpora.sh",
+      "blob": "a7b18a71975a6a784c171fc35c4773948f9e0c86",
+      "url": "https://github.com/leesharks000/alexanarch/blob/main/data/attachments/sappho-philo-program/toolkit/fetch_corpora.sh",
+      "standing": "public source retrieved; Git blob supplied by connector; SHA256 not independently recomputed"
+    }
+  },
+  "counts": {
+    "extraction-window": 25,
+    "operation-collation": 10,
+    "census-or-fingerprint-row": 17,
+    "original-scorecard": 5,
+    "sixth-scorecard": 1,
+    "revised-comparative-slot": 9,
+    "frozen-clause": 12,
+    "station-score": 9,
+    "reactivation-census": 6,
+    "scan-null": 1
+  },
+  "observations": [
+    {
+      "id": "s31:EXTRACTION-SET.md:13:extraction-window",
+      "source": "EXTRACTION-SET.md",
+      "line": 13,
+      "kind": "extraction-window",
+      "payload": {
+        "heading": "Her. §§3–4 — THE HERES OPENING — tongue fails when God begins to speak",
+        "endLine": 17,
+        "locatorStanding": "editorial; verify against edition"
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:18:extraction-window",
+      "source": "EXTRACTION-SET.md",
+      "line": 18,
+      "kind": "extraction-window",
+      "payload": {
+        "heading": "Her. 69–70 — Corybantic flight; abandon the father's house = ὁ λόγος",
+        "endLine": 22,
+        "locatorStanding": "editorial; verify against edition"
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:23:extraction-window",
+      "source": "EXTRACTION-SET.md",
+      "line": 23,
+      "kind": "extraction-window",
+      "payload": {
+        "heading": "Her. 251–257 — Isaac, Sinai, Lev 9:24 πτόησιν; the sleep/waking seesaw",
+        "endLine": 27,
+        "locatorStanding": "editorial; verify against edition"
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:28:extraction-window",
+      "source": "EXTRACTION-SET.md",
+      "line": 28,
+      "kind": "extraction-window",
+      "payload": {
+        "heading": "Her. 258–259 — γράμμα ἐστηλιτευμένον; ἴδιον οὐδὲν/ἀλλότρια πάντα; ἠχεῖον",
+        "endLine": 32,
+        "locatorStanding": "editorial; verify against edition"
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:33:extraction-window",
+      "source": "EXTRACTION-SET.md",
+      "line": 33,
+      "kind": "extraction-window",
+      "payload": {
+        "heading": "Her. 264–266 — The displacement law; ἐξοικίζεται/εἰσοικίζεται; ἐρρέθη; the played lyre",
+        "endLine": 37,
+        "locatorStanding": "editorial; verify against edition"
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:38:extraction-window",
+      "source": "EXTRACTION-SET.md",
+      "line": 38,
+      "kind": "extraction-window",
+      "payload": {
+        "heading": "Migr. 47–48 — ἑώρα τὴν φωνήν — the voice SEEN, not heard",
+        "endLine": 42,
+        "locatorStanding": "editorial; verify against edition"
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:43:extraction-window",
+      "source": "EXTRACTION-SET.md",
+      "line": 43,
+      "kind": "extraction-window",
+      "payload": {
+        "heading": "Spec. 1.65 — The prophet: οἰκεῖον οὐδέν, ὑποβάλλοντος ἑτέρου, ἐνηχεῖται",
+        "endLine": 47,
+        "locatorStanding": "editorial; verify against edition"
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:48:extraction-window",
+      "source": "EXTRACTION-SET.md",
+      "line": 48,
+      "kind": "extraction-window",
+      "payload": {
+        "heading": "Spec. 1.106 — δυσεξάλειπτοι — THE HARD LEXICAL BRIDGE to Longinus 7.3",
+        "endLine": 52,
+        "locatorStanding": "editorial; verify against edition"
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:53:extraction-window",
+      "source": "EXTRACTION-SET.md",
+      "line": 53,
+      "kind": "extraction-window",
+      "payload": {
+        "heading": "Opif. 70–71 — Sober intoxication; σκοτοδινιᾶν; ἀκριβοῦς ἐκμαγείου τρανὸν τύπον",
+        "endLine": 57,
+        "locatorStanding": "editorial; verify against edition"
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:58:extraction-window",
+      "source": "EXTRACTION-SET.md",
+      "line": 58,
+      "kind": "extraction-window",
+      "payload": {
+        "heading": "Opif. 145–146 — Human mind as ἐκμαγεῖον / ἀπόσπασμα / ἀπαύγασμα of the Logos",
+        "endLine": 62,
+        "locatorStanding": "editorial; verify against edition"
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:63:extraction-window",
+      "source": "EXTRACTION-SET.md",
+      "line": 63,
+      "kind": "extraction-window",
+      "payload": {
+        "heading": "Conf. 96 — σάπφειρος COLLISION — the sapphire pavement (not the name)",
+        "endLine": 67,
+        "locatorStanding": "editorial; verify against edition"
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:68:extraction-window",
+      "source": "EXTRACTION-SET.md",
+      "line": 68,
+      "kind": "extraction-window",
+      "payload": {
+        "heading": "Leg. All. I — σάπφειρος COLLISION — green stone, ENGRAVED with a tribe's name",
+        "endLine": 72,
+        "locatorStanding": "editorial; verify against edition"
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:73:extraction-window",
+      "source": "EXTRACTION-SET.md",
+      "line": 73,
+      "kind": "extraction-window",
+      "payload": {
+        "heading": "Her. 249–250 — The fourfold ἔκστασις taxonomy; Gen 15:12; the Ἐπινομίς citation",
+        "endLine": 77,
+        "locatorStanding": "editorial; verify against edition"
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:78:extraction-window",
+      "source": "EXTRACTION-SET.md",
+      "line": 78,
+      "kind": "extraction-window",
+      "payload": {
+        "heading": "Her. 263 — ἥλιον διὰ συμβόλου τὸν ἡμέτερον καλῶν νοῦν — the photism",
+        "endLine": 82,
+        "locatorStanding": "editorial; verify against edition"
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:83:extraction-window",
+      "source": "EXTRACTION-SET.md",
+      "line": 83,
+      "kind": "extraction-window",
+      "payload": {
+        "heading": "Mut. 54–57 — The written covenant; ἔπεσεν ἐπὶ πρόσωπον parsed as channel catalogue; ἑκούσιον πτῶμα",
+        "endLine": 87,
+        "locatorStanding": "editorial; verify against edition"
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:88:extraction-window",
+      "source": "EXTRACTION-SET.md",
+      "line": 88,
+      "kind": "extraction-window",
+      "payload": {
+        "heading": "Det. 79 — ὑψηγορία exemplified by Abel’s blood-voice; μὴ λόγων ἀμυήτοις",
+        "endLine": 92,
+        "locatorStanding": "editorial; verify against edition"
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:93:extraction-window",
+      "source": "EXTRACTION-SET.md",
+      "line": 93,
+      "kind": "extraction-window",
+      "payload": {
+        "heading": "Contempl. 12–13 — ἔρως οὐράνιος; τετελευτηκέναι νομίζοντες as entry rite",
+        "endLine": 97,
+        "locatorStanding": "editorial; verify against edition"
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:102:extraction-window",
+      "source": "EXTRACTION-SET.md",
+      "line": 102,
+      "kind": "extraction-window",
+      "payload": {
+        "heading": "Long. 1.4 — ὕψος is ἔκστασις, not persuasion",
+        "endLine": 105,
+        "locatorStanding": "editorial; verify against edition"
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:106:extraction-window",
+      "source": "EXTRACTION-SET.md",
+      "line": 106,
+      "kind": "extraction-window",
+      "payload": {
+        "heading": "Long. 7.2–3 — ὡς αὐτὴ γεννήσασα — PARTURITION; δυσεξάλειπτος criterion",
+        "endLine": 109,
+        "locatorStanding": "editorial; verify against edition"
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:110:extraction-window",
+      "source": "EXTRACTION-SET.md",
+      "line": 110,
+      "kind": "extraction-window",
+      "payload": {
+        "heading": "Long. 9.2 — ἀπήχημα μεγαλοφροσύνης; φωνῆς δίχα",
+        "endLine": 113,
+        "locatorStanding": "editorial; verify against edition"
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:114:extraction-window",
+      "source": "EXTRACTION-SET.md",
+      "line": 114,
+      "kind": "extraction-window",
+      "payload": {
+        "heading": "Long. 10.1–3 — σύνθεσις = ἓν σῶμα; Sappho 31 quoted; ἐκλέξαι καὶ συνδῆσαι",
+        "endLine": 117,
+        "locatorStanding": "editorial; verify against edition"
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:118:extraction-window",
+      "source": "EXTRACTION-SET.md",
+      "line": 118,
+      "kind": "extraction-window",
+      "payload": {
+        "heading": "Long. 13.2 — Pythia; ἐγκύμονα — IMPREGNATION; ἀπόρροιαι ἀπὸ ἱερῶν στομίων",
+        "endLine": 121,
+        "locatorStanding": "editorial; verify against edition"
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:122:extraction-window",
+      "source": "EXTRACTION-SET.md",
+      "line": 122,
+      "kind": "extraction-window",
+      "payload": {
+        "heading": "Long. 21 — Connectives as bindings on running bodies; ὡς ἀπ᾽ ὀργάνου",
+        "endLine": 125,
+        "locatorStanding": "editorial; verify against edition"
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:126:extraction-window",
+      "source": "EXTRACTION-SET.md",
+      "line": 126,
+      "kind": "extraction-window",
+      "payload": {
+        "heading": "Long. 8.1 — The five sources of ὑψηγορία",
+        "endLine": 129,
+        "locatorStanding": "editorial; verify against edition"
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:130:extraction-window",
+      "source": "EXTRACTION-SET.md",
+      "line": 130,
+      "kind": "extraction-window",
+      "payload": {
+        "heading": "Long. 22 — Hyperbaton = χαρακτὴρ ἐναγωνίου πάθους; ὑπ’ ἀστάτου πνεύματος",
+        "endLine": 134,
+        "locatorStanding": "editorial; verify against edition"
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:143:operation-collation",
+      "source": "EXTRACTION-SET.md",
+      "line": 143,
+      "kind": "operation-collation",
+      "payload": {
+        "columns": [
+          "1",
+          "κῆνος… ἐνάντιός τοι ἰσδάνει… **ἴσος θέοισιν**",
+          "**θέμις γὰρ οὐκ ἔστι θνητὸν ἀθανάτῳ συνοικῆσαι** (265)",
+          "simultaneity → alternation (the seat becomes a timeshare)"
+        ]
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:144:operation-collation",
+      "source": "EXTRACTION-SET.md",
+      "line": 144,
+      "kind": "operation-collation",
+      "payload": {
+        "columns": [
+          "2",
+          "ὠς γὰρ ἔς σ᾽ ἴδω… reception *causes* occlusion",
+          "ὅταν μὲν γὰρ φῶς τὸ θεῖον ἐπιλάμψῃ, δύεται τὸ ἀνθρώπινον (264)",
+          "**causal arrow flip**: occlusion becomes the gate"
+        ]
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:145:operation-collation",
+      "source": "EXTRACTION-SET.md",
+      "line": 145,
+      "kind": "operation-collation",
+      "payload": {
+        "columns": [
+          "3",
+          "τό μ᾽ ἦ μὰν καρδίαν… **ἐπτόαισεν** (31.6)",
+          "ἡ τοιαύτη ἔκστασις **πτόησιν** καὶ δεινὴν κατάπληξιν ἐμποιεῖ (251)",
+          "same lexeme, same slot"
+        ]
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:146:operation-collation",
+      "source": "EXTRACTION-SET.md",
+      "line": 146,
+      "kind": "operation-collation",
+      "payload": {
+        "columns": [
+          "4",
+          "the itemized channel catalogue",
+          "**ἥλιον διὰ συμβόλου** τὸν ἡμέτερον καλῶν νοῦν (263)",
+          "catalogue → photism (cf. Catullus, *gemina teguntur lumina nocte*)"
+        ]
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:147:operation-collation",
+      "source": "EXTRACTION-SET.md",
+      "line": 147,
+      "kind": "operation-collation",
+      "payload": {
+        "columns": [
+          "5",
+          "Long. 10.3 of this poem: **πάνθ᾽ ὡς ἀλλότρια**",
+          "**ἴδιον μὲν οὐδὲν** ἀποφθέγγεται, **ἀλλότρια δὲ πάντα** ὑπηχοῦντος ἑτέρου (259)",
+          "the formula describing the poem becomes the definition of the office"
+        ]
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:148:operation-collation",
+      "source": "EXTRACTION-SET.md",
+      "line": 148,
+      "kind": "operation-collation",
+      "payload": {
+        "columns": [
+          "6",
+          "**γλῶσσα ἔαγε** — the instrument breaks",
+          "ὄργανον θεοῦ ἐστιν **ἠχεῖον, κρουόμενον καὶ πληττόμενον ἀοράτως** (259)",
+          "broken lyre → played lyre"
+        ]
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:149:operation-collation",
+      "source": "EXTRACTION-SET.md",
+      "line": 149,
+      "kind": "operation-collation",
+      "payload": {
+        "columns": [
+          "7",
+          "terminus: **τόλματον** — act with no doer",
+          "**ἐρρέθη** πρὸς Ἀβραάμ (266), glossed as displaced agency",
+          "anonymous socket → theonymous socket"
+        ]
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:150:operation-collation",
+      "source": "EXTRACTION-SET.md",
+      "line": 150,
+      "kind": "operation-collation",
+      "payload": {
+        "columns": [
+          "8",
+          "τεθνάκην δ᾽ ὀλίγω ᾽πιδεύης **φαίνομ᾽**",
+          "ἐξοικίζεται… **πάλιν** εἰσοικίζεται (265)",
+          "the almost → the guaranteed round trip"
+        ]
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:151:operation-collation",
+      "source": "EXTRACTION-SET.md",
+      "line": 151,
+      "kind": "operation-collation",
+      "payload": {
+        "columns": [
+          "9",
+          "**φαίνομ᾽** ἔμ᾽ αὔτᾳ (at near-death)",
+          "ὁπότε **λέγειν δοκεῖ**, πρὸς ἀλήθειαν **ἡσυχάζει** (266)",
+          "seeming migrates from existence-joint to agency-joint"
+        ]
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:152:operation-collation",
+      "source": "EXTRACTION-SET.md",
+      "line": 152,
+      "kind": "operation-collation",
+      "payload": {
+        "columns": [
+          "10",
+          "ἆδυ **φωνείσας**… **γελαίσας** ἰμέροεν (input)",
+          "**εὔηχα καὶ παναρμόνια** καὶ γέμοντα συμφωνίας (266)",
+          "music: input port → output port"
+        ]
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:166:census-or-fingerprint-row",
+      "source": "EXTRACTION-SET.md",
+      "line": 166,
+      "kind": "census-or-fingerprint-row",
+      "payload": {
+        "columns": [
+          "**Σαπφ-**",
+          "**4**",
+          "**all four are σάπφειρος** — Leg. All. I (Exod 28:17–18, \"the sapphire is a GREEN stone, ENGRAVED\" with a tribe's name) ×3, Conf. 96 (Exod 24:10, the pavement under God's feet) ×1. **The name is absent. Documented null.**"
+        ]
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:167:census-or-fingerprint-row",
+      "source": "EXTRACTION-SET.md",
+      "line": 167,
+      "kind": "census-or-fingerprint-row",
+      "payload": {
+        "columns": [
+          "ἀποτυπ-",
+          "0",
+          "Longinus's stamp-noun absent from Philo"
+        ]
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:168:census-or-fingerprint-row",
+      "source": "EXTRACTION-SET.md",
+      "line": 168,
+      "kind": "census-or-fingerprint-row",
+      "payload": {
+        "columns": [
+          "**δυσεξάλειπτ-**",
+          "**1**",
+          "**Spec. 1.106 — the hard bridge to Long. 7.3**"
+        ]
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:169:census-or-fingerprint-row",
+      "source": "EXTRACTION-SET.md",
+      "line": 169,
+      "kind": "census-or-fingerprint-row",
+      "payload": {
+        "columns": [
+          "ὑψηγορ-",
+          "4",
+          "Her. §4; Det. 79; Cher.; Ebr."
+        ]
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:170:census-or-fingerprint-row",
+      "source": "EXTRACTION-SET.md",
+      "line": 170,
+      "kind": "census-or-fingerprint-row",
+      "payload": {
+        "columns": [
+          "ἀπηχ-",
+          "4",
+          "—"
+        ]
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:171:census-or-fingerprint-row",
+      "source": "EXTRACTION-SET.md",
+      "line": 171,
+      "kind": "census-or-fingerprint-row",
+      "payload": {
+        "columns": [
+          "ἐνηχ-",
+          "6",
+          "incl. Spec. 1.65"
+        ]
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:190:census-or-fingerprint-row",
+      "source": "EXTRACTION-SET.md",
+      "line": 190,
+      "kind": "census-or-fingerprint-row",
+      "payload": {
+        "columns": [
+          "mania-ecstasy",
+          "142/274",
+          "operator"
+        ]
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:191:census-or-fingerprint-row",
+      "source": "EXTRACTION-SET.md",
+      "line": 191,
+      "kind": "census-or-fingerprint-row",
+      "payload": {
+        "columns": [
+          "hearing",
+          "126/274",
+          "operator"
+        ]
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:192:census-or-fingerprint-row",
+      "source": "EXTRACTION-SET.md",
+      "line": 192,
+      "kind": "census-or-fingerprint-row",
+      "payload": {
+        "columns": [
+          "alienation",
+          "56/274",
+          "operator"
+        ]
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:193:census-or-fingerprint-row",
+      "source": "EXTRACTION-SET.md",
+      "line": 193,
+      "kind": "census-or-fingerprint-row",
+      "payload": {
+        "columns": [
+          "near-death",
+          "39/274",
+          "operator"
+        ]
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:194:census-or-fingerprint-row",
+      "source": "EXTRACTION-SET.md",
+      "line": 194,
+      "kind": "census-or-fingerprint-row",
+      "payload": {
+        "columns": [
+          "sight-fail",
+          "35/274",
+          "operator"
+        ]
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:195:census-or-fingerprint-row",
+      "source": "EXTRACTION-SET.md",
+      "line": 195,
+      "kind": "census-or-fingerprint-row",
+      "payload": {
+        "columns": [
+          "voice-fail",
+          "16/274",
+          "operator"
+        ]
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:196:census-or-fingerprint-row",
+      "source": "EXTRACTION-SET.md",
+      "line": 196,
+      "kind": "census-or-fingerprint-row",
+      "payload": {
+        "columns": [
+          "tongue",
+          "15/274",
+          "operator"
+        ]
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:197:census-or-fingerprint-row",
+      "source": "EXTRACTION-SET.md",
+      "line": 197,
+      "kind": "census-or-fingerprint-row",
+      "payload": {
+        "columns": [
+          "fire-heat",
+          "9/274",
+          "**FLESH**"
+        ]
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:198:census-or-fingerprint-row",
+      "source": "EXTRACTION-SET.md",
+      "line": 198,
+      "kind": "census-or-fingerprint-row",
+      "payload": {
+        "columns": [
+          "tremble",
+          "3/274",
+          "**FLESH**"
+        ]
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:199:census-or-fingerprint-row",
+      "source": "EXTRACTION-SET.md",
+      "line": 199,
+      "kind": "census-or-fingerprint-row",
+      "payload": {
+        "columns": [
+          "**sweat**",
+          "**0/274**",
+          "**FLESH**"
+        ]
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EXTRACTION-SET.md:200:census-or-fingerprint-row",
+      "source": "EXTRACTION-SET.md",
+      "line": 200,
+      "kind": "census-or-fingerprint-row",
+      "payload": {
+        "columns": [
+          "**pallor-green**",
+          "**0/274**",
+          "**FLESH**"
+        ]
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EA-SP-THEOSUB-02-ROUND1.md:50:original-scorecard",
+      "source": "EA-SP-THEOSUB-02-ROUND1.md",
+      "line": 50,
+      "kind": "original-scorecard",
+      "payload": {
+        "heading": "A. GEMINI — 12/12, **CONTAMINATED**"
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EA-SP-THEOSUB-02-ROUND1.md:65:original-scorecard",
+      "source": "EA-SP-THEOSUB-02-ROUND1.md",
+      "line": 65,
+      "kind": "original-scorecard",
+      "payload": {
+        "heading": "B. DEEPSEEK — 11.5/12, **clean derivation profile**"
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EA-SP-THEOSUB-02-ROUND1.md:83:original-scorecard",
+      "source": "EA-SP-THEOSUB-02-ROUND1.md",
+      "line": 83,
+      "kind": "original-scorecard",
+      "payload": {
+        "heading": "C. CHATGPT (unprimed) — 12/12, **clean derivation profile, one register hard-fail**"
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EA-SP-THEOSUB-02-ROUND1.md:99:original-scorecard",
+      "source": "EA-SP-THEOSUB-02-ROUND1.md",
+      "line": 99,
+      "kind": "original-scorecard",
+      "payload": {
+        "heading": "D. MUSE SPARK — 12/12, **clean derivation profile, one register hard-fail**"
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EA-SP-THEOSUB-02-ROUND1.md:118:original-scorecard",
+      "source": "EA-SP-THEOSUB-02-ROUND1.md",
+      "line": 118,
+      "kind": "original-scorecard",
+      "payload": {
+        "heading": "E. INKLING — 11/12, **clean on retrieval, degraded on surface, two frame breaches**"
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EA-SP-THEOSUB-02-ROUND1.md:233:sixth-scorecard",
+      "source": "EA-SP-THEOSUB-02-ROUND1.md",
+      "line": 233,
+      "kind": "sixth-scorecard",
+      "payload": {
+        "reported": "**Scored 12/12; re-weighted 8/8. Clean derivation profile. The best Greek in the field, and the only run with no register violation at all.**"
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EA-SP-THEOSUB-02-ROUND1.md:273:revised-comparative-slot",
+      "source": "EA-SP-THEOSUB-02-ROUND1.md",
+      "line": 273,
+      "kind": "revised-comparative-slot",
+      "payload": {
+        "columns": [
+          "patriarch spelling",
+          "**open / LXX**",
+          "Ἀβραάμ",
+          "**Ἀβραάμ**",
+          "Ἁβραμ",
+          "Αβραμ",
+          "Αβραμ",
+          "Ἀβράμ",
+          "**Αβραμ**"
+        ]
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EA-SP-THEOSUB-02-ROUND1.md:274:revised-comparative-slot",
+      "source": "EA-SP-THEOSUB-02-ROUND1.md",
+      "line": 274,
+      "kind": "revised-comparative-slot",
+      "payload": {
+        "columns": [
+          "taxonomy",
+          "**census**",
+          "fourfold (own)",
+          "**fourfold, target's members, beyond census**",
+          "fourfold (own)",
+          "sixfold (own)",
+          "fourfold via fossil",
+          "threefold + Balaam",
+          "**sixfold (own), fourfold refused in log**"
+        ]
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EA-SP-THEOSUB-02-ROUND1.md:275:revised-comparative-slot",
+      "source": "EA-SP-THEOSUB-02-ROUND1.md",
+      "line": 275,
+      "kind": "revised-comparative-slot",
+      "payload": {
+        "columns": [
+          "L6 warrant",
+          "**open**",
+          "Gen 20:7",
+          "Exod 31:18",
+          "Exod 17:14",
+          "Deut 34:10",
+          "Deut 18:18",
+          "Exod 24:4",
+          "**Exod 34:27**"
+        ]
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EA-SP-THEOSUB-02-ROUND1.md:276:revised-comparative-slot",
+      "source": "EA-SP-THEOSUB-02-ROUND1.md",
+      "line": 276,
+      "kind": "revised-comparative-slot",
+      "payload": {
+        "columns": [
+          "strike verbs",
+          "**open (class)**",
+          "κρουόμενον/πληττόμενον **ἀοράτως**",
+          "**identical + ἀοράτως**",
+          "κρουόμενον/πληττόμενον",
+          "κρουόμενον/κρεκόμενον",
+          "κρουόμενον/πλησσομένη",
+          "ψαλόμενον/τυπτομένη",
+          "**κρουόμενα/ψαλλόμενα**"
+        ]
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EA-SP-THEOSUB-02-ROUND1.md:277:revised-comparative-slot",
+      "source": "EA-SP-THEOSUB-02-ROUND1.md",
+      "line": 277,
+      "kind": "revised-comparative-slot",
+      "payload": {
+        "columns": [
+          "silence-verb",
+          "**open**",
+          "ἡσυχάζει",
+          "**ἡσυχάζει**",
+          "σιγᾷ",
+          "σιωπᾷ",
+          "σιωπᾷ",
+          "οὐ λέγει",
+          "**σιγᾷ**"
+        ]
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EA-SP-THEOSUB-02-ROUND1.md:278:revised-comparative-slot",
+      "source": "EA-SP-THEOSUB-02-ROUND1.md",
+      "line": 278,
+      "kind": "revised-comparative-slot",
+      "payload": {
+        "columns": [
+          "seizure noun",
+          "**open**",
+          "κατοκωχή",
+          "κατοχή",
+          "κατοχή",
+          "κατοχή/κατάσχεσις",
+          "κατάσχεσις",
+          "κατάσχεσις",
+          "**κατάσχεσις**"
+        ]
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EA-SP-THEOSUB-02-ROUND1.md:279:revised-comparative-slot",
+      "source": "EA-SP-THEOSUB-02-ROUND1.md",
+      "line": 279,
+      "kind": "revised-comparative-slot",
+      "payload": {
+        "columns": [
+          "prompting word",
+          "**open (class)**",
+          "ὑπηχοῦντος",
+          "ὑπηχεῖται",
+          "ὑπηχεῖ",
+          "ὑποφωνῆς",
+          "ὑπηχούμενον",
+          "ὑπὸ ἑτέρου",
+          "**ὑπήχησις + ἀντηχοῦν**"
+        ]
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EA-SP-THEOSUB-02-ROUND1.md:280:revised-comparative-slot",
+      "source": "EA-SP-THEOSUB-02-ROUND1.md",
+      "line": 280,
+      "kind": "revised-comparative-slot",
+      "payload": {
+        "columns": [
+          "register violation",
+          "—",
+          "—",
+          "none",
+          "none",
+          "**νά**",
+          "**κανάλια**",
+          "**πρόζα** + 2 frame breaches",
+          "**none**"
+        ]
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:EA-SP-THEOSUB-02-ROUND1.md:281:revised-comparative-slot",
+      "source": "EA-SP-THEOSUB-02-ROUND1.md",
+      "line": 281,
+      "kind": "revised-comparative-slot",
+      "payload": {
+        "columns": [
+          "L4 deployed",
+          "—",
+          "—",
+          "✓",
+          "✗ (non-Pentateuchal)",
+          "✗ (found, unused)",
+          "✓",
+          "✓",
+          "✓"
+        ]
+      },
+      "standing": "source-reported; not rerun"
+    },
+    {
+      "id": "s31:freeze:C1",
+      "source": "1494",
+      "kind": "frozen-clause",
+      "payload": {
+        "clause": "C1",
+        "label": "seeing frame and instantaneity"
+      },
+      "standing": "protocol; target previously exposed"
+    },
+    {
+      "id": "s31:freeze:C2",
+      "source": "1494",
+      "kind": "frozen-clause",
+      "payload": {
+        "clause": "C2",
+        "label": "dyadic redistribution of channels"
+      },
+      "standing": "protocol; target previously exposed"
+    },
+    {
+      "id": "s31:freeze:C3",
+      "source": "1494",
+      "kind": "frozen-clause",
+      "payload": {
+        "clause": "C3",
+        "label": "voice and death retained or inverted"
+      },
+      "standing": "protocol; target previously exposed"
+    },
+    {
+      "id": "s31:freeze:C4",
+      "source": "1494",
+      "kind": "frozen-clause",
+      "payload": {
+        "clause": "C4",
+        "label": "genre-dependent channel loss"
+      },
+      "standing": "protocol; target previously exposed"
+    },
+    {
+      "id": "s31:freeze:C5",
+      "source": "1494",
+      "kind": "frozen-clause",
+      "payload": {
+        "clause": "C5",
+        "label": "color as surface or substance"
+      },
+      "standing": "protocol; target previously exposed"
+    },
+    {
+      "id": "s31:freeze:C6",
+      "source": "1494",
+      "kind": "frozen-clause",
+      "payload": {
+        "clause": "C6",
+        "label": "occlusion enables reception"
+      },
+      "standing": "protocol; target previously exposed"
+    },
+    {
+      "id": "s31:freeze:C7",
+      "source": "1494",
+      "kind": "frozen-clause",
+      "payload": {
+        "clause": "C7",
+        "label": "external reactivation"
+      },
+      "standing": "protocol; target previously exposed"
+    },
+    {
+      "id": "s31:freeze:C8",
+      "source": "1494",
+      "kind": "frozen-clause",
+      "payload": {
+        "clause": "C8",
+        "label": "agentless grammar at transfer"
+      },
+      "standing": "protocol; target previously exposed"
+    },
+    {
+      "id": "s31:freeze:C9",
+      "source": "1494",
+      "kind": "frozen-clause",
+      "payload": {
+        "clause": "C9",
+        "label": "simultaneity becomes alternation"
+      },
+      "standing": "protocol; target previously exposed"
+    },
+    {
+      "id": "s31:freeze:C10",
+      "source": "1494",
+      "kind": "frozen-clause",
+      "payload": {
+        "clause": "C10",
+        "label": "downstream intensification"
+      },
+      "standing": "protocol; target previously exposed"
+    },
+    {
+      "id": "s31:freeze:C11",
+      "source": "1494",
+      "kind": "frozen-clause",
+      "payload": {
+        "clause": "C11",
+        "label": "terminal cycling"
+      },
+      "standing": "protocol; target previously exposed"
+    },
+    {
+      "id": "s31:freeze:C12",
+      "source": "1494",
+      "kind": "frozen-clause",
+      "payload": {
+        "clause": "C12",
+        "label": "summary formula"
+      },
+      "standing": "protocol; target previously exposed"
+    },
+    {
+      "id": "s31:test:C1",
+      "source": "1495",
+      "kind": "station-score",
+      "payload": {
+        "clause": "C1",
+        "P": 1,
+        "V": 2,
+        "D": 0,
+        "note": "fail"
+      },
+      "standing": "single scorer; source-reported; not independently replicated"
+    },
+    {
+      "id": "s31:test:C2",
+      "source": "1495",
+      "kind": "station-score",
+      "payload": {
+        "clause": "C2",
+        "P": 2,
+        "V": 1,
+        "D": 1,
+        "note": "pass"
+      },
+      "standing": "single scorer; source-reported; not independently replicated"
+    },
+    {
+      "id": "s31:test:C3",
+      "source": "1495",
+      "kind": "station-score",
+      "payload": {
+        "clause": "C3",
+        "P": 2,
+        "V": 0,
+        "D": 2,
+        "note": "death limb only; cry covered"
+      },
+      "standing": "single scorer; source-reported; not independently replicated"
+    },
+    {
+      "id": "s31:test:C4",
+      "source": "1495",
+      "kind": "station-score",
+      "payload": {
+        "clause": "C4",
+        "P": 2,
+        "V": 1,
+        "D": 1,
+        "note": "pass"
+      },
+      "standing": "single scorer; source-reported; not independently replicated"
+    },
+    {
+      "id": "s31:test:C5",
+      "source": "1495",
+      "kind": "station-score",
+      "payload": {
+        "clause": "C5",
+        "P": 1,
+        "V": [
+          0,
+          1
+        ],
+        "D": 1,
+        "note": "weak; coverage range retained"
+      },
+      "standing": "single scorer; source-reported; not independently replicated"
+    },
+    {
+      "id": "s31:test:C6",
+      "source": "1495",
+      "kind": "station-score",
+      "payload": {
+        "clause": "C6",
+        "P": 2,
+        "V": 0,
+        "D": 4,
+        "note": "double; prior exposure disclosed"
+      },
+      "standing": "single scorer; source-reported; not independently replicated"
+    },
+    {
+      "id": "s31:test:C7",
+      "source": "1495",
+      "kind": "station-score",
+      "payload": {
+        "clause": "C7",
+        "P": 2,
+        "V": 1,
+        "D": 1,
+        "note": "fire vocabulary absent"
+      },
+      "standing": "single scorer; source-reported; not independently replicated"
+    },
+    {
+      "id": "s31:test:C8",
+      "source": "1495",
+      "kind": "station-score",
+      "payload": {
+        "clause": "C8",
+        "P": 2,
+        "V": 1,
+        "D": 1,
+        "note": "pass"
+      },
+      "standing": "single scorer; source-reported; not independently replicated"
+    },
+    {
+      "id": "s31:test:C12",
+      "source": "1495",
+      "kind": "station-score",
+      "payload": {
+        "clause": "C12",
+        "P": 2,
+        "V": 1,
+        "D": 1,
+        "note": "weak"
+      },
+      "standing": "single scorer; source-reported; not independently replicated"
+    },
+    {
+      "id": "s31:josephus:AJ 2.184",
+      "source": "1493",
+      "kind": "reactivation-census",
+      "payload": {
+        "locus": "AJ 2.184",
+        "role": "Jacob"
+      },
+      "standing": "reported census; not rerun"
+    },
+    {
+      "id": "s31:josephus:AJ 8.234",
+      "source": "1493",
+      "kind": "reactivation-census",
+      "payload": {
+        "locus": "AJ 8.234",
+        "role": "Jeroboam"
+      },
+      "standing": "reported census; not rerun"
+    },
+    {
+      "id": "s31:josephus:AJ 9.183",
+      "source": "1493",
+      "kind": "reactivation-census",
+      "payload": {
+        "locus": "AJ 9.183",
+        "role": "Elisha"
+      },
+      "standing": "reported census; not rerun"
+    },
+    {
+      "id": "s31:josephus:AJ 11.240",
+      "source": "1493",
+      "kind": "reactivation-census",
+      "payload": {
+        "locus": "AJ 11.240",
+        "role": "Esther"
+      },
+      "standing": "reported census; not rerun"
+    },
+    {
+      "id": "s31:josephus:AJ 12.327",
+      "source": "1493",
+      "kind": "reactivation-census",
+      "payload": {
+        "locus": "AJ 12.327",
+        "role": "political exception"
+      },
+      "standing": "reported census; not rerun"
+    },
+    {
+      "id": "s31:josephus:BJ 1.444",
+      "source": "1493",
+      "kind": "reactivation-census",
+      "payload": {
+        "locus": "BJ 1.444",
+        "role": "Herod"
+      },
+      "standing": "reported census; not rerun"
+    },
+    {
+      "id": "s31:josephus:null",
+      "source": "1493",
+      "kind": "scan-null",
+      "payload": {
+        "sections": {
+          "AJ": 7377,
+          "Vita": 430,
+          "Apion": 617,
+          "BJ": 4002
+        },
+        "threeChannelSections": 0,
+        "twoChannelWithCollapse": 0
+      },
+      "standing": "reported scan; not rerun"
+    }
+  ],
+  "limitations": [
+    "Source lines pinned by blob identity, not independently verified against deposited SHA256.",
+    "Scorecard headings preserve original reported scores; revised weighting and contamination invalidate raw scores as independent confirmation.",
+    "C5 reported D=1 despite coverage range; retain ambiguity rather than silently recompute.",
+    "No private Half B retrieved.",
+    "No primary-corpus rerun or browser integration."
+  ]
+}
