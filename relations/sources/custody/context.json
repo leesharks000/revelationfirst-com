@@ -1,0 +1,32 @@
+{
+  "release": "0.12.20",
+  "sourcePath": "unfolding/notebook/work/custody/CUSTODY-RELATIONS.md",
+  "old": {
+    "commit": "bac648a7a8f08bd0bbf700a6dc34f3d162e77049",
+    "blob": "2dced581500f2d1b281085d1df062093d8e63e2b",
+    "mirror": "relations/sources/custody/notebook-v0.10.md"
+  },
+  "current": {
+    "commit": "f4343487eb684100aa131628894ec587c0dde420",
+    "blob": "d5bbc659d0a617fd3eec414b4592e25a49e75f05",
+    "mirror": "relations/sources/custody/notebook-v0.20.md"
+  },
+  "legacyProjection": {
+    "path": "relations/api/v1/body-custody-relations.json",
+    "blob": "8f96d46383aa95e73c6372f1d625100bad9ad928"
+  },
+  "workRegistry": {
+    "path": "relations/api/v1/works.json",
+    "blob": "858c566d734d455df4b9c1f2669ab49f9f4c0479"
+  },
+  "aliases": {
+    "path": "relations/api/v1/aliases.json",
+    "blob": "1d5fbf67caaef6c471e106f47fe46bd33a2abf99"
+  },
+  "legacyArchitecture": {
+    "path": "relations/sources/custody/architecture-v0.10.json",
+    "sourcePath": "relations/api/v1/corpus-architecture.json",
+    "sourceCommit": "f4343487eb684100aa131628894ec587c0dde420",
+    "blob": "fb88fca55584b7e0d5f148913ae97595f79b4f36"
+  }
+}

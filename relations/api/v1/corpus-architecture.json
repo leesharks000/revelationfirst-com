@@ -1,9 +1,9 @@
 {
-  "schema": "RF-CORPUS-ARCHITECTURE/1",
-  "standing": "Registered work-level proposals and forecast, not textual relation counts or established canon history.",
-  "sourceCommit": "bac648a7a8f08bd0bbf700a6dc34f3d162e77049",
+  "schema": "RF-CORPUS-ARCHITECTURE/2",
+  "standing": "Versioned provisional models and exposed readings; no historical identity, chronological priority or new test verdict inferred.",
+  "sourceCommit": "f4343487eb684100aa131628894ec587c0dde420",
   "sourcePath": "unfolding/notebook/work/custody/CUSTODY-RELATIONS.md",
-  "sourceBlob": "2dced581500f2d1b281085d1df062093d8e63e2b",
+  "sourceBlob": "d5bbc659d0a617fd3eec414b4592e25a49e75f05",
   "models": [
     {
       "id": "RF-FRAME-v0.8",
@@ -38,7 +38,8 @@
       "unassigned": [
         "Acts",
         "Hebrews"
-      ]
+      ],
+      "sourceVersion": "legacySource"
     },
     {
       "id": "RF-FRAME-v0.10",
@@ -92,7 +93,190 @@
         ]
       },
       "Acts": "provisionally excluded",
-      "Hebrews": "unassigned"
+      "Hebrews": "unassigned",
+      "sourceVersion": "legacySource"
+    },
+    {
+      "id": "RF-FRAME-v0.20",
+      "standing": "Current provisional author-name/address architecture, source-described reading; not established canon history",
+      "sourceRecords": [
+        "custody:511de56549467e01101a",
+        "custody:9e326c399ca6630d40c3",
+        "custody:a2004e177804a723d128",
+        "custody:985d5ff60483882685f9"
+      ],
+      "center": [
+        {
+          "workId": "work:Revelation",
+          "role": "garment"
+        },
+        {
+          "workId": "work:Thomas",
+          "role": "son"
+        }
+      ],
+      "east": {
+        "proposedNamedPositions": 7,
+        "receivedAuthorityGroups": [
+          {
+            "id": "arch:east-author-name:James",
+            "type": "received-author-name",
+            "name": "James",
+            "receivedWorks": [
+              "work:James"
+            ],
+            "standing": "Received author attribution, not an independently established historical identity"
+          },
+          {
+            "id": "arch:east-author-name:Peter",
+            "type": "received-author-name",
+            "name": "Peter",
+            "receivedWorks": [
+              "work:1%20Peter",
+              "work:2%20Peter"
+            ],
+            "standing": "Received author attribution, not an independently established historical identity"
+          },
+          {
+            "id": "arch:east-author-name:John",
+            "type": "received-author-name",
+            "name": "John",
+            "receivedWorks": [
+              "work:1%20John",
+              "work:2%20John",
+              "work:3%20John"
+            ],
+            "standing": "Received author attribution, not an independently established historical identity"
+          },
+          {
+            "id": "arch:east-author-name:Jude",
+            "type": "received-author-name",
+            "name": "Jude",
+            "receivedWorks": [
+              "work:Jude"
+            ],
+            "standing": "Received author attribution, not an independently established historical identity"
+          }
+        ],
+        "receivedLetterCount": 7,
+        "receivedNameCount": 4,
+        "unrecoveredPositionCount": 3,
+        "unrecoveredPositions": [
+          {
+            "id": "arch:east-unrecovered:1",
+            "type": "unrecovered-position",
+            "occupant": null,
+            "standing": "Proposed missing position; no recovered author or text assigned"
+          },
+          {
+            "id": "arch:east-unrecovered:2",
+            "type": "unrecovered-position",
+            "occupant": null,
+            "standing": "Proposed missing position; no recovered author or text assigned"
+          },
+          {
+            "id": "arch:east-unrecovered:3",
+            "type": "unrecovered-position",
+            "occupant": null,
+            "standing": "Proposed missing position; no recovered author or text assigned"
+          }
+        ],
+        "candidateOccupants": [
+          {
+            "workId": "work:Gospel%20of%20Philip",
+            "status": "candidate only; translation-based reading, Coptic verification pending",
+            "assignedPosition": null
+          },
+          {
+            "workId": "work:Epistle%20of%20Barnabas",
+            "status": "authorial candidate reading; no slot assignment or historical author identification",
+            "assignedPosition": null
+          }
+        ],
+        "doNotTreatLettersAsDistinctAuthorNames": true
+      },
+      "west": {
+        "addressGroups": [
+          {
+            "id": "arch:west-address:Corinth",
+            "type": "church-address-group",
+            "name": "Corinth",
+            "receivedWorks": [
+              "work:1%20Corinthians",
+              "work:2%20Corinthians"
+            ]
+          },
+          {
+            "id": "arch:west-address:Ephesus",
+            "type": "church-address-group",
+            "name": "Ephesus",
+            "receivedWorks": [
+              "work:Ephesians"
+            ]
+          },
+          {
+            "id": "arch:west-address:Philippi",
+            "type": "church-address-group",
+            "name": "Philippi",
+            "receivedWorks": [
+              "work:Philippians"
+            ]
+          },
+          {
+            "id": "arch:west-address:Colossae",
+            "type": "church-address-group",
+            "name": "Colossae",
+            "receivedWorks": [
+              "work:Colossians"
+            ]
+          },
+          {
+            "id": "arch:west-address:Galatia",
+            "type": "church-address-group",
+            "name": "Galatia",
+            "receivedWorks": [
+              "work:Galatians"
+            ]
+          },
+          {
+            "id": "arch:west-address:Thessalonica",
+            "type": "church-address-group",
+            "name": "Thessalonica",
+            "receivedWorks": [
+              "work:1%20Thessalonians",
+              "work:2%20Thessalonians"
+            ]
+          },
+          {
+            "id": "arch:west-address:Rome",
+            "type": "church-address-group",
+            "name": "Rome",
+            "receivedWorks": [
+              "work:Romans"
+            ]
+          }
+        ],
+        "addressCount": 7,
+        "receivedLetterCount": 9,
+        "doNotCountCorinthOrThessalonicaTwice": true
+      },
+      "corners": {
+        "gospels": [
+          "work:Matthew",
+          "work:Mark",
+          "work:Luke",
+          "work:John"
+        ],
+        "fixedCreatureAssignments": null,
+        "northSouthAssignments": null,
+        "status": "Open; Matthew/Judah/east is an exposed reading anchor, not a sealed assignment"
+      },
+      "Acts": "provisionally excluded; source ruling not a finding that Acts was historically absent",
+      "Hebrews": "unassigned",
+      "Hermas": {
+        "workId": "work:Shepherd%20of%20Hermas",
+        "role": "custody/recomposition comparandum; not silently added as an epistle position"
+      }
     }
   ],
   "forecasts": [
@@ -105,7 +289,8 @@
       "standing": "Author-stated before testing; no pairing chosen; test not yet designed or run.",
       "statement": "Western Pauline heptad corresponds to two Gospels and eastern Catholic heptad to the other two.",
       "partitionCount": 6,
-      "nullPolicy": "Null or reversed result reported; no rescue by relabeling after observation."
+      "nullPolicy": "Null or reversed result reported; no rescue by relabeling after observation.",
+      "sourceVersion": "legacySource"
     }
   ],
   "candidateAssignments": [
@@ -123,7 +308,8 @@
         "Matthew",
         "John"
       ],
-      "limitations": "Original candidate miscounts Pauline church addresses; not a sealed test or result."
+      "limitations": "Original candidate miscounts Pauline church addresses; not a sealed test or result.",
+      "sourceVersion": "legacySource"
     }
   ],
   "withdrawals": [
@@ -132,14 +318,16 @@
         213,
         213
       ],
-      "standing": "Prior lexical test null preserved; not treated as disconfirmation of mapping by a stronger criterion."
+      "standing": "Prior lexical test null preserved; not treated as disconfirmation of mapping by a stronger criterion.",
+      "sourceVersion": "legacySource"
     },
     {
       "pointer": [
         186,
         186
       ],
-      "standing": "Ancestral-language War cannot explain prewar reputation; withdrawn as explanation."
+      "standing": "Ancestral-language War cannot explain prewar reputation; withdrawn as explanation.",
+      "sourceVersion": "legacySource"
     }
   ],
   "authorshipHypotheses": [
@@ -157,7 +345,16 @@
         "common tradition",
         "transmission/custody",
         "unrelated"
-      ]
+      ],
+      "sourceVersion": "legacySource"
     }
-  ]
+  ],
+  "release": "0.12.20",
+  "legacySource": {
+    "sourceCommit": "bac648a7a8f08bd0bbf700a6dc34f3d162e77049",
+    "sourcePath": "unfolding/notebook/work/custody/CUSTODY-RELATIONS.md",
+    "sourceBlob": "2dced581500f2d1b281085d1df062093d8e63e2b"
+  },
+  "currentModelId": "RF-FRAME-v0.20",
+  "scopeEndpoint": "/relations/api/v1/architecture-scope.json"
 }

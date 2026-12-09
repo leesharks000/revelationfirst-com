@@ -1,0 +1,292 @@
+{
+  "standing": "Manual work-scope tags for current notebook rows not already covered by the exact legacy projection. Tags locate discussion, not literary relations or independent verification. Persons and unspecified scripture editions are not silently converted to works.",
+  "rowWorks": {
+    "section3/3.7": [
+      "Babylonian Talmud Gittin",
+      "Lamentations Rabbah",
+      "Mark",
+      "Revelation"
+    ],
+    "section3/3.8": [
+      "Babylonian Talmud Gittin",
+      "Lamentations Rabbah",
+      "Eusebius Ecclesiastical History"
+    ],
+    "section2/2.3.5": [
+      "Titus",
+      "Suetonius Titus"
+    ],
+    "section2/2.4.1": [
+      "Titus",
+      "1 Timothy"
+    ],
+    "section2/2.4.3": [
+      "Titus"
+    ],
+    "section2/2.4.4": [
+      "Titus",
+      "Josephus War"
+    ],
+    "section2/2.5.3": [
+      "Titus"
+    ],
+    "section2/2.6.5": [
+      "Titus"
+    ],
+    "section4/4.6": [
+      "Revelation"
+    ],
+    "section5/5.7": [
+      "Revelation",
+      "Matthew",
+      "Mark",
+      "Luke",
+      "John"
+    ],
+    "section5/5.8": [
+      "Acts",
+      "Thomas"
+    ],
+    "section5/5.9": [],
+    "section5/5.14": [
+      "Revelation",
+      "Thomas",
+      "Matthew",
+      "Mark",
+      "Luke",
+      "John"
+    ],
+    "section5/5.15": [
+      "Revelation",
+      "Matthew",
+      "Mark",
+      "Luke",
+      "John"
+    ],
+    "section5/5.16": [
+      "Revelation",
+      "Matthew",
+      "Mark",
+      "Luke",
+      "John",
+      "James",
+      "1 Peter",
+      "2 Peter",
+      "1 John",
+      "2 John",
+      "3 John",
+      "Jude",
+      "Muratorian Fragment"
+    ],
+    "section5/5.17": [
+      "Matthew",
+      "Mark",
+      "Luke",
+      "John",
+      "Galatians"
+    ],
+    "section5/5.17a": [
+      "Galatians"
+    ],
+    "section5/5.17b": [
+      "Philemon",
+      "2 Timothy",
+      "Colossians",
+      "1 Peter",
+      "Matthew",
+      "Revelation",
+      "Galatians",
+      "2 John",
+      "3 John"
+    ],
+    "section5/5.17c": [
+      "Matthew",
+      "James",
+      "Revelation",
+      "John",
+      "Mark",
+      "Romans",
+      "Galatians",
+      "Luke",
+      "1 Corinthians",
+      "1 Timothy"
+    ],
+    "section5/5.17d": [
+      "Matthew",
+      "Mark",
+      "Luke",
+      "John"
+    ],
+    "section5/5.17e": [
+      "Matthew",
+      "Romans",
+      "Galatians",
+      "1 Thessalonians",
+      "Colossians",
+      "Ephesians",
+      "James",
+      "1 Peter",
+      "Mark",
+      "Luke"
+    ],
+    "section5/5.17f": [
+      "Revelation",
+      "Luke",
+      "Matthew"
+    ],
+    "section5/6.1": [
+      "Revelation",
+      "Romans",
+      "James",
+      "Mark"
+    ],
+    "section5/6.1a": [
+      "Revelation",
+      "Eusebius Ecclesiastical History"
+    ],
+    "section5/6.1b": [
+      "Revelation"
+    ],
+    "section5/6.1c": [
+      "Revelation",
+      "2 Peter",
+      "2 John",
+      "3 John",
+      "Jude"
+    ],
+    "section5/6.1d": [
+      "Revelation"
+    ],
+    "section6/6.1": [
+      "Galatians",
+      "Mark",
+      "Luke",
+      "1 Timothy",
+      "2 Timothy",
+      "2 Peter",
+      "James"
+    ],
+    "section6/6.1a": [
+      "1 Timothy",
+      "Luke",
+      "Matthew"
+    ],
+    "section6/6.1b": [
+      "2 Timothy",
+      "Philemon"
+    ],
+    "section6/6.1c": [
+      "Mark",
+      "Romans",
+      "Galatians"
+    ],
+    "section6/6.1d": [
+      "Romans",
+      "James",
+      "Galatians"
+    ],
+    "section6/6.1e": [
+      "2 Peter"
+    ],
+    "section6/6.1f": [
+      "1 Timothy",
+      "2 Peter",
+      "Colossians",
+      "Philemon",
+      "Mark",
+      "Romans",
+      "Galatians",
+      "James"
+    ],
+    "section7/7.1": [
+      "Josephus War",
+      "Josephus Antiquities",
+      "Josephus Life",
+      "Tacitus Histories",
+      "Suetonius Vespasian"
+    ],
+    "section7/7.2": [
+      "Josephus War",
+      "Suetonius Vespasian",
+      "Cassius Dio Roman History",
+      "Revelation"
+    ],
+    "section7/7.3": [
+      "Revelation",
+      "Josephus War",
+      "Tacitus Histories"
+    ],
+    "section7/7.4": [
+      "Josephus War",
+      "Josephus Antiquities",
+      "Josephus Against Apion"
+    ],
+    "section7/7.5": [
+      "Josephus War",
+      "Josephus Life",
+      "Josephus Against Apion",
+      "Eusebius Ecclesiastical History",
+      "Cassius Dio Roman History"
+    ],
+    "section7/7.6": [
+      "Josephus Life",
+      "Cassius Dio Roman History"
+    ],
+    "section7/7.7": [
+      "Josephus War",
+      "Josephus Antiquities",
+      "Cassius Dio Roman History",
+      "Tacitus Histories"
+    ],
+    "section7/7.8": [
+      "Suetonius Vespasian",
+      "Suetonius Titus",
+      "Cassius Dio Roman History",
+      "Eusebius Ecclesiastical History",
+      "Irenaeus Against Heresies"
+    ],
+    "section7/7.9": [
+      "Cassius Dio Roman History",
+      "Eusebius Ecclesiastical History",
+      "Josephus War",
+      "Irenaeus Against Heresies"
+    ],
+    "section1/1.2.8": [
+      "Revelation",
+      "Gospel of Philip"
+    ]
+  },
+  "unregisteredSourceMentions": {
+    "section7/7.4": [
+      "Pliny Letters"
+    ],
+    "section7/7.5": [
+      "Suetonius Caligula",
+      "Suetonius Domitian",
+      "Suetonius Augustus",
+      "Tacitus Agricola",
+      "Ovid Tristia",
+      "P.Vindob. G 29810",
+      "Masada Virgil papyrus"
+    ],
+    "section7/7.6": [
+      "Suetonius Domitian"
+    ],
+    "section7/7.7": [
+      "Suetonius Domitian",
+      "Juvenal Satires"
+    ],
+    "section7/7.8": [
+      "Suetonius Domitian"
+    ],
+    "section7/7.9": [
+      "Pliny Letters"
+    ],
+    "section5/6.1b": [
+      "Epiphanius Panarion",
+      "Cyril Catecheses",
+      "Gregory of Nazianzus Poems",
+      "Luther 1522 preface"
+    ]
+  }
+}

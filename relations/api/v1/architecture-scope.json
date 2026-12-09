@@ -1,0 +1,369 @@
+{
+  "schema": "RF-ARCHITECTURE-SCOPE/1",
+  "release": "0.12.20",
+  "currentModel": {
+    "id": "RF-FRAME-v0.20",
+    "standing": "Current provisional author-name/address architecture, source-described reading; not established canon history",
+    "sourceRecords": [
+      "custody:511de56549467e01101a",
+      "custody:9e326c399ca6630d40c3",
+      "custody:a2004e177804a723d128",
+      "custody:985d5ff60483882685f9"
+    ],
+    "center": [
+      {
+        "workId": "work:Revelation",
+        "role": "garment"
+      },
+      {
+        "workId": "work:Thomas",
+        "role": "son"
+      }
+    ],
+    "east": {
+      "proposedNamedPositions": 7,
+      "receivedAuthorityGroups": [
+        {
+          "id": "arch:east-author-name:James",
+          "type": "received-author-name",
+          "name": "James",
+          "receivedWorks": [
+            "work:James"
+          ],
+          "standing": "Received author attribution, not an independently established historical identity"
+        },
+        {
+          "id": "arch:east-author-name:Peter",
+          "type": "received-author-name",
+          "name": "Peter",
+          "receivedWorks": [
+            "work:1%20Peter",
+            "work:2%20Peter"
+          ],
+          "standing": "Received author attribution, not an independently established historical identity"
+        },
+        {
+          "id": "arch:east-author-name:John",
+          "type": "received-author-name",
+          "name": "John",
+          "receivedWorks": [
+            "work:1%20John",
+            "work:2%20John",
+            "work:3%20John"
+          ],
+          "standing": "Received author attribution, not an independently established historical identity"
+        },
+        {
+          "id": "arch:east-author-name:Jude",
+          "type": "received-author-name",
+          "name": "Jude",
+          "receivedWorks": [
+            "work:Jude"
+          ],
+          "standing": "Received author attribution, not an independently established historical identity"
+        }
+      ],
+      "receivedLetterCount": 7,
+      "receivedNameCount": 4,
+      "unrecoveredPositionCount": 3,
+      "unrecoveredPositions": [
+        {
+          "id": "arch:east-unrecovered:1",
+          "type": "unrecovered-position",
+          "occupant": null,
+          "standing": "Proposed missing position; no recovered author or text assigned"
+        },
+        {
+          "id": "arch:east-unrecovered:2",
+          "type": "unrecovered-position",
+          "occupant": null,
+          "standing": "Proposed missing position; no recovered author or text assigned"
+        },
+        {
+          "id": "arch:east-unrecovered:3",
+          "type": "unrecovered-position",
+          "occupant": null,
+          "standing": "Proposed missing position; no recovered author or text assigned"
+        }
+      ],
+      "candidateOccupants": [
+        {
+          "workId": "work:Gospel%20of%20Philip",
+          "status": "candidate only; translation-based reading, Coptic verification pending",
+          "assignedPosition": null
+        },
+        {
+          "workId": "work:Epistle%20of%20Barnabas",
+          "status": "authorial candidate reading; no slot assignment or historical author identification",
+          "assignedPosition": null
+        }
+      ],
+      "doNotTreatLettersAsDistinctAuthorNames": true
+    },
+    "west": {
+      "addressGroups": [
+        {
+          "id": "arch:west-address:Corinth",
+          "type": "church-address-group",
+          "name": "Corinth",
+          "receivedWorks": [
+            "work:1%20Corinthians",
+            "work:2%20Corinthians"
+          ]
+        },
+        {
+          "id": "arch:west-address:Ephesus",
+          "type": "church-address-group",
+          "name": "Ephesus",
+          "receivedWorks": [
+            "work:Ephesians"
+          ]
+        },
+        {
+          "id": "arch:west-address:Philippi",
+          "type": "church-address-group",
+          "name": "Philippi",
+          "receivedWorks": [
+            "work:Philippians"
+          ]
+        },
+        {
+          "id": "arch:west-address:Colossae",
+          "type": "church-address-group",
+          "name": "Colossae",
+          "receivedWorks": [
+            "work:Colossians"
+          ]
+        },
+        {
+          "id": "arch:west-address:Galatia",
+          "type": "church-address-group",
+          "name": "Galatia",
+          "receivedWorks": [
+            "work:Galatians"
+          ]
+        },
+        {
+          "id": "arch:west-address:Thessalonica",
+          "type": "church-address-group",
+          "name": "Thessalonica",
+          "receivedWorks": [
+            "work:1%20Thessalonians",
+            "work:2%20Thessalonians"
+          ]
+        },
+        {
+          "id": "arch:west-address:Rome",
+          "type": "church-address-group",
+          "name": "Rome",
+          "receivedWorks": [
+            "work:Romans"
+          ]
+        }
+      ],
+      "addressCount": 7,
+      "receivedLetterCount": 9,
+      "doNotCountCorinthOrThessalonicaTwice": true
+    },
+    "corners": {
+      "gospels": [
+        "work:Matthew",
+        "work:Mark",
+        "work:Luke",
+        "work:John"
+      ],
+      "fixedCreatureAssignments": null,
+      "northSouthAssignments": null,
+      "status": "Open; Matthew/Judah/east is an exposed reading anchor, not a sealed assignment"
+    },
+    "Acts": "provisionally excluded; source ruling not a finding that Acts was historically absent",
+    "Hebrews": "unassigned",
+    "Hermas": {
+      "workId": "work:Shepherd%20of%20Hermas",
+      "role": "custody/recomposition comparandum; not silently added as an epistle position"
+    }
+  },
+  "entityPolicy": "Works, received author names, church addresses, proposed positions, named persons and source claims are distinct. No Josephus/Paul or imperial/epistolary Titus identity is merged into a registry fact.",
+  "outcomes": [
+    {
+      "id": "literary-affinity",
+      "question": "Which texts share verbal, role/sequence or compositional configurations?",
+      "standing": "May cross architectural fronts; never substitutes automatically for affiliation or orientation",
+      "sourceRecords": [
+        "custody:985d5ff60483882685f9"
+      ]
+    },
+    {
+      "id": "named-affiliation",
+      "question": "Which named figures/associates connect a Gospel to either front?",
+      "standing": "Allow both fronts, ambiguity and names without historical identity adjudication",
+      "sourceRecords": [
+        "custody:537b7f94dc99b4d54e13"
+      ]
+    },
+    {
+      "id": "mission-orientation",
+      "question": "How does each Gospel address nations, circumcision and Israel across its whole course?",
+      "standing": "Retain changes within a work and contrary loci; no fitted aggregation or threshold chosen here",
+      "sourceRecords": [
+        "custody:5b93984fb9a639d9ea78",
+        "custody:8f9f08232c12409845d6"
+      ]
+    },
+    {
+      "id": "corner-creature-placement",
+      "question": "Do independent criteria assign individual corners or creatures?",
+      "standing": "Open; north/south assignments remain unassigned",
+      "sourceRecords": [
+        "custody:2167e84f637faa8f642b",
+        "custody:43e607c8d89f53126bb1"
+      ]
+    },
+    {
+      "id": "collection-closure-and-removal",
+      "question": "What changes when a collection receives, excludes or relocates Revelation?",
+      "standing": "Structural centrality and chronological priority are different claims; reception disputes are separately sourced",
+      "sourceRecords": [
+        "custody:8710f71c809e106f9c9c",
+        "custody:39367d68a0e73a94de51",
+        "custody:ae8783a1dbaa09226fc6",
+        "custody:75a8064c1edbb5bc2705",
+        "custody:5f343c9e86f7a21b9e07"
+      ]
+    }
+  ],
+  "candidatePopulations": [
+    {
+      "id": "received-name-address-partial",
+      "eastGroups": 4,
+      "westGroups": 7,
+      "gospels": 4,
+      "candidateCells": 44,
+      "status": "Explicitly partial received-corpus view, not execution of a recovered seven-name eastern architecture",
+      "missingPositionPolicy": "Three unrecovered positions are missing data, not zero matches or named occupants"
+    },
+    {
+      "id": "received-letter-sensitivity",
+      "eastGroups": 7,
+      "westGroups": 7,
+      "gospels": 4,
+      "candidateCells": 56,
+      "status": "Different letter-position weighting retained as a sensitivity population, not the primary author-name claim"
+    }
+  ],
+  "forecastHistory": [
+    {
+      "id": "RF-FRAME-FORECAST-01",
+      "status": "Historical unpaired two-and-two forecast; no individual Gospel pairing specified",
+      "sourceRecords": [
+        "custody:9e326c399ca6630d40c3"
+      ],
+      "balancedOrientedPartitions": 6,
+      "unrestrictedAssignments": 16
+    },
+    {
+      "id": "FRAME-READER-SUGGESTION",
+      "status": "DeepSeek exposed suggestion; original church-count error retained in source",
+      "east": [
+        "Matthew",
+        "John"
+      ],
+      "west": [
+        "Mark",
+        "Luke"
+      ],
+      "sourceRecords": [
+        "custody:a2004e177804a723d128"
+      ]
+    },
+    {
+      "id": "FRAME-DEVELOPED-READING",
+      "status": "Later exposed reading reaches same pairing using names/orientation; not independent corroboration or newly held-out prediction",
+      "east": [
+        "Matthew",
+        "John"
+      ],
+      "west": [
+        "Mark",
+        "Luke"
+      ],
+      "sourceRecords": [
+        "custody:cd41c184b0a240430b23",
+        "custody:4c69a665932fd2dbd2e5",
+        "custody:985d5ff60483882685f9"
+      ]
+    }
+  ],
+  "execution": {
+    "v0.2": "Held for scope revision. Original seal, scorer, templates and all-east lexical baseline remain unchanged; no new readers or scores.",
+    "currentRevision": "Entity/outcome scope clarified; measurement, calibration, family coding and independent inputs are not sealed for a revised run.",
+    "AD": "Retrospective packet preserved; prospective held-out directional test still unsealed",
+    "nextAcceptance": [
+      "Fix independent evidence universe, outcome-specific coding and aggregation before a new run",
+      "Calibrate group-size/text-length and source-family effects; retain alternative and null cases",
+      "Disclose prior exposure to pairing, texts and earlier baseline",
+      "Do not infer full architecture recovery from the four available eastern names",
+      "Keep historical identity and chronological direction hypotheses separate from affinity and work orientation"
+    ]
+  },
+  "identityClaims": [
+    {
+      "id": "TITUS-JOSEPHUS-INTERPRETATION",
+      "sourceRecords": [
+        "C-TITUS-01",
+        "C-TITUS-02",
+        "C-TITUS-03"
+      ],
+      "status": "Conditional authorial reading and alternatives recorded; no person-node merger or historical identity verdict",
+      "alternatives": [
+        "Josephus composing as Paul to imperial Titus",
+        "Later writer representing that proposed relationship",
+        "Pauline pseudonymous composition reusing the literary companion Titus without a Josephan identity"
+      ],
+      "textualLimits": [
+        "Galatians narrates Titus accompanying Paul to Jerusalem, not an explicit dispatch to administer Galatia",
+        "Titus 1:5 names Crete for the delegated appointment task"
+      ],
+      "candidateLinks": [
+        {
+          "from": "arch:persona:Paul",
+          "to": "arch:person:Josephus",
+          "relation": "proposed-persona-identification",
+          "standing": "authorial hypothesis; alternatives retained"
+        },
+        {
+          "from": "arch:persona:Titus-letter",
+          "to": "arch:person:Titus-Flavian",
+          "relation": "proposed-person-identification",
+          "standing": "authorial hypothesis; alternatives retained"
+        }
+      ],
+      "alternativesExhaustive": false
+    }
+  ],
+  "newMethodsObservations": 0,
+  "newPassageRecords": 0,
+  "newExecutionSeals": 0,
+  "namedPersonsAndPersonae": [
+    {
+      "id": "arch:persona:Paul",
+      "type": "textual-speaker",
+      "label": "Paul in the Pauline letters"
+    },
+    {
+      "id": "arch:person:Josephus",
+      "type": "named-person",
+      "label": "Josephus"
+    },
+    {
+      "id": "arch:persona:Titus-letter",
+      "type": "textual-addressee-or-companion",
+      "label": "Titus in Pauline correspondence"
+    },
+    {
+      "id": "arch:person:Titus-Flavian",
+      "type": "named-person",
+      "label": "Titus (Flavian)"
+    }
+  ]
+}

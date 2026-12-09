@@ -1,0 +1,2 @@
+export async function openCustody(url='/relations/api/v1/custody-ledger.json'){const r=await fetch(url);if(!r.ok)throw Error('Custody ledger HTTP '+r.status);return r.json();}
+export function selectCustody(ledger,{workId=null,section=null,kind=null,status=null,query=''}={}){const ids=workId?new Set(ledger.byWork[workId]||[]):null,q=query.trim().toLowerCase();return ledger.records.filter(r=>(!ids||ids.has(r.id))&&(!section||r.section===section)&&(!kind||r.kind===kind)&&(!status||(r.statusCodes||[]).includes(status))&&(!q||JSON.stringify(r).toLowerCase().includes(q)));}

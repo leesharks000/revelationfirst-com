@@ -152,6 +152,31 @@ def build():
       rows[6]['thisTranche']='Original-node details implemented in native reader; browser/mobile/deployed behavior still unverified'
       checkpoint['nextQueue']=[q for q in checkpoint['nextQueue'] if q['task']!='Original Scrolls Text-Fabric hierarchy/annotations, historical Philo locus disambiguation and independent edition collation']
       checkpoint['nextQueue'].append({'task':'Resolve 425 ambiguous Philo participant citations from source quotations/context; extend coverage and collate independent editions/images','areas':['WP3','WP4']})
+    custody_check=ROOT/'relations/api/v1/custody-scope-indexing-controls.json'
+    if custody_check.exists():
+      control=json.loads(custody_check.read_text());assert control['status']=='passed'
+      ledger=json.loads((ROOT/'relations/api/v1/custody-ledger.json').read_text());methods_work=json.loads((ROOT/'relations/api/v1/methods-work-index.json').read_text());resources=json.loads((ROOT/'relations/api/v1/work-resource-index.json').read_text())
+      checkpoint['release']='0.12.20'
+      completed=['Current custody source census: 112 relation rows, seven reported count summaries, 54 prose blocks and three dated session interpretations','All 69 legacy projected rows correspond to exact current bodies; no duplicate passage ingestion','Architecture entity/outcome scope revised: four received eastern names, seven letters, three unrecovered positions; no new execution seal','Methods participant preservation repaired and work index rebuilt over all 5084 combined records; direct/locus/scope links distinguished','65-work resource browser connects custody, methods and provisional architecture; exact-data and frozen-seal controls pass']
+      checkpoint['completedTranches'].append({'release':'0.12.20','completed':completed})
+      checkpoint['tranche']={'release':'0.12.20','completed':completed,'advanced':['WP1','WP3','WP5','WP6','WP7'],'unchanged':['WP2','WP4'],'stillOpen':['Primary-source reinspection and atomic relation extraction beyond the notebook table census','Architecture measurement, calibration, missing texts and independent execution inputs','Historical-collection indexing outside combined methods base/shards','Unregistered named classical sources and exact edition loci','Live/mobile/deployed browsing verification','Historical reruns and independent readers']}
+      checkpoint['counts'].update(custodyNotebookTableRows=112,custodyBrowseRecords=122,custodyLegacyCorrespondences=69,custodyWorkIds=51,methodsWorkIdsLinked=16,methodsRecordsWithWorkLinks=2599,workResourceIds=65,architectureReceivedEasternNames=4,architectureUnrecoveredPositions=3)
+      checkpoint['architectureStatus']['FRAME-PAIR-01']='Entity/outcome scope revised; old v0.2 seal retained and reader execution held; revised measurement/calibration/execution seal still outstanding'
+      rows[0]['thisTranche']='Exact old/current source mirrors and complete table/prose coverage; 69 old projected rows map without duplicate ingestion'
+      rows[0]['evidence'].append('/relations/api/v1/custody-ledger.json')
+      rows[2]['thisTranche']='Work discussion tags and unresolved named-source queue exposed; source statuses preserved and no new scholarship verification inferred'
+      rows[4]['verifiedOrSeated'].append('Combined methods records now indexed by explicit participant, reported locus or declared experiment scope; source payloads unchanged')
+      rows[4]['thisTranche']='Repaired shard participant preservation and rebuilt all work links; counts remain 5084 records / 37 dataset projections'
+      rows[4]['openAcceptance'][-1]='Architecture entity/outcome revision complete; revised measurement, calibration, independent family coding/reader execution and prospective AD still outstanding'
+      rows[4]['evidence'].append('/relations/api/v1/methods-work-index.json')
+      rows[5]['verifiedOrSeated'].append('Typed current architecture preserves four received eastern name groups, missing positions, work populations and distinct outcome channels')
+      rows[5]['thisTranche']='Entity/outcome scope closed as a revision; 44-cell partial and 56-cell sensitivity populations distinguished without a new run'
+      rows[5]['evidence'].append('/relations/api/v1/architecture-scope.json')
+      rows[6]['verifiedOrSeated'].append('Current custody browser and 65-work resource index implemented; methods scope links can be excluded')
+      rows[6]['openAcceptance'][0]='Extend indexing to historical collections outside combined methods and resolve unregistered named-source identities'
+      rows[6]['thisTranche']='Actual-data index and source/provenance controls pass; new page syntax/element checks pass, browser/mobile/deployed acceptance remains open'
+      rows[6]['evidence'].extend(['/relations/custody/','/relations/work-index/','/relations/api/v1/custody-scope-indexing-controls.json'])
+      checkpoint['nextQueue']=[{'task':'Extend historical-collection work indexing and exact classical-source links; retain unresolved identities','areas':['WP3','WP5','WP7']},{'task':'Verify deployed readers, network/source hashes and mobile interactions','areas':['WP7']},{'task':'Develop and calibrate outcome-specific architecture measurement before a new execution seal; independent inputs remain required','areas':['WP5','WP6']},{'task':'Adjudicate Philo historical loci and new custody source claims; continue independent edition/image checks','areas':['WP3','WP4']},{'task':'Further raw access/exposure recovery, source-fidelity study and missing historical rerun inputs','areas':['WP5']}]
     return checkpoint
 
 

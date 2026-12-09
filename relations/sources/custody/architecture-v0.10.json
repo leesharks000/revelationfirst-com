@@ -1,0 +1,163 @@
+{
+  "schema": "RF-CORPUS-ARCHITECTURE/1",
+  "standing": "Registered work-level proposals and forecast, not textual relation counts or established canon history.",
+  "sourceCommit": "bac648a7a8f08bd0bbf700a6dc34f3d162e77049",
+  "sourcePath": "unfolding/notebook/work/custody/CUSTODY-RELATIONS.md",
+  "sourceBlob": "2dced581500f2d1b281085d1df062093d8e63e2b",
+  "models": [
+    {
+      "id": "RF-FRAME-v0.8",
+      "standing": "Earlier proposal preserved",
+      "center": [
+        "Revelation"
+      ],
+      "east": [
+        "James",
+        "1 Peter",
+        "2 Peter",
+        "1 John",
+        "2 John",
+        "3 John",
+        "Jude"
+      ],
+      "westChurchAddresses": [
+        "Corinth",
+        "Ephesus",
+        "Philippi",
+        "Colossae",
+        "Galatia",
+        "Thessalonica",
+        "Rome"
+      ],
+      "corners": [
+        "Matthew",
+        "Mark",
+        "Luke",
+        "John"
+      ],
+      "unassigned": [
+        "Acts",
+        "Hebrews"
+      ]
+    },
+    {
+      "id": "RF-FRAME-v0.10",
+      "standing": "Authorial provisional refinement, not adopted as proven",
+      "pointer": [
+        220,
+        220
+      ],
+      "center": [
+        {
+          "workId": "work:Revelation",
+          "role": "garment"
+        },
+        {
+          "workId": "work:Thomas",
+          "role": "son"
+        }
+      ],
+      "east": {
+        "positions": 7,
+        "receivedWorks": [
+          "work:James",
+          "work:1%20Peter",
+          "work:2%20Peter",
+          "work:1%20John",
+          "work:2%20John",
+          "work:3%20John",
+          "work:Jude"
+        ],
+        "originalNamedAuthorPositions": "open; Philip and Barnabas candidates, not recovered authors"
+      },
+      "west": {
+        "positions": 7,
+        "churchAddresses": [
+          "Corinth",
+          "Ephesus",
+          "Philippi",
+          "Colossae",
+          "Galatia",
+          "Thessalonica",
+          "Rome"
+        ],
+        "doNotCountLettersAsChurches": true
+      },
+      "corners": {
+        "unassigned": [
+          "work:Matthew",
+          "work:Mark",
+          "work:Luke",
+          "work:John"
+        ]
+      },
+      "Acts": "provisionally excluded",
+      "Hebrews": "unassigned"
+    }
+  ],
+  "forecasts": [
+    {
+      "id": "RF-FRAME-FORECAST-01",
+      "pointer": [
+        221,
+        221
+      ],
+      "standing": "Author-stated before testing; no pairing chosen; test not yet designed or run.",
+      "statement": "Western Pauline heptad corresponds to two Gospels and eastern Catholic heptad to the other two.",
+      "partitionCount": 6,
+      "nullPolicy": "Null or reversed result reported; no rescue by relabeling after observation."
+    }
+  ],
+  "candidateAssignments": [
+    {
+      "source": "DeepSeek reader suggestion, not author-adopted",
+      "pointer": [
+        222,
+        222
+      ],
+      "west": [
+        "Mark",
+        "Luke"
+      ],
+      "east": [
+        "Matthew",
+        "John"
+      ],
+      "limitations": "Original candidate miscounts Pauline church addresses; not a sealed test or result."
+    }
+  ],
+  "withdrawals": [
+    {
+      "pointer": [
+        213,
+        213
+      ],
+      "standing": "Prior lexical test null preserved; not treated as disconfirmation of mapping by a stronger criterion."
+    },
+    {
+      "pointer": [
+        186,
+        186
+      ],
+      "standing": "Ancestral-language War cannot explain prewar reputation; withdrawn as explanation."
+    }
+  ],
+  "authorshipHypotheses": [
+    {
+      "standing": "Research question; no identification asserted",
+      "pointer": [
+        220,
+        220
+      ],
+      "alternatives": [
+        "shared author",
+        "school/workshop",
+        "shared compositional practice",
+        "imitation",
+        "common tradition",
+        "transmission/custody",
+        "unrelated"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1195 @@
+{
+  "schema": "RF-WORK-RESOURCE-INDEX/1",
+  "release": "0.12.20",
+  "standing": "Additional work discovery over current custody rows, all combined methods base/shards and provisional architecture. Existing 11348-record passage index and 198 passage-indexed nodes are unchanged. This is not a replacement or expanded passage-evidence count.",
+  "sources": {
+    "custody": "/relations/api/v1/custody-ledger.json",
+    "methods": "/relations/api/v1/methods-work-index.json",
+    "architecture": "/relations/api/v1/architecture-scope.json",
+    "registry": "/relations/api/v1/works.json"
+  },
+  "records": {
+    "work:1%20Corinthians": {
+      "workId": "work:1%20Corinthians",
+      "label": "1 Corinthians",
+      "area": "NT",
+      "counts": {
+        "custodyBrowseRecords": 4,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 1
+      },
+      "architectureRoles": [
+        "western address group: Corinth"
+      ],
+      "links": {
+        "custody": "/relations/custody/?work=work%3A1%2520Corinthians",
+        "methods": null,
+        "architecture": "/relations/api/v1/architecture-scope.json"
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:1%20Enoch": {
+      "workId": "work:1%20Enoch",
+      "label": "1 Enoch",
+      "area": "Second Temple and related literature",
+      "counts": {
+        "custodyBrowseRecords": 1,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 0
+      },
+      "architectureRoles": [],
+      "links": {
+        "custody": "/relations/custody/?work=work%3A1%2520Enoch",
+        "methods": null,
+        "architecture": null
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:1%20John": {
+      "workId": "work:1%20John",
+      "label": "1 John",
+      "area": "NT",
+      "counts": {
+        "custodyBrowseRecords": 1,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 1
+      },
+      "architectureRoles": [
+        "received attribution: John"
+      ],
+      "links": {
+        "custody": "/relations/custody/?work=work%3A1%2520John",
+        "methods": null,
+        "architecture": "/relations/api/v1/architecture-scope.json"
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:1%20Peter": {
+      "workId": "work:1%20Peter",
+      "label": "1 Peter",
+      "area": "NT",
+      "counts": {
+        "custodyBrowseRecords": 4,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 1
+      },
+      "architectureRoles": [
+        "received attribution: Peter"
+      ],
+      "links": {
+        "custody": "/relations/custody/?work=work%3A1%2520Peter",
+        "methods": null,
+        "architecture": "/relations/api/v1/architecture-scope.json"
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:1%20Thessalonians": {
+      "workId": "work:1%20Thessalonians",
+      "label": "1 Thessalonians",
+      "area": "NT",
+      "counts": {
+        "custodyBrowseRecords": 1,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 1
+      },
+      "architectureRoles": [
+        "western address group: Thessalonica"
+      ],
+      "links": {
+        "custody": "/relations/custody/?work=work%3A1%2520Thessalonians",
+        "methods": null,
+        "architecture": "/relations/api/v1/architecture-scope.json"
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:1%20Timothy": {
+      "workId": "work:1%20Timothy",
+      "label": "1 Timothy",
+      "area": "NT",
+      "counts": {
+        "custodyBrowseRecords": 7,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 0
+      },
+      "architectureRoles": [],
+      "links": {
+        "custody": "/relations/custody/?work=work%3A1%2520Timothy",
+        "methods": null,
+        "architecture": null
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:2%20Corinthians": {
+      "workId": "work:2%20Corinthians",
+      "label": "2 Corinthians",
+      "area": "NT",
+      "counts": {
+        "custodyBrowseRecords": 1,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 1
+      },
+      "architectureRoles": [
+        "western address group: Corinth"
+      ],
+      "links": {
+        "custody": "/relations/custody/?work=work%3A2%2520Corinthians",
+        "methods": null,
+        "architecture": "/relations/api/v1/architecture-scope.json"
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:2%20John": {
+      "workId": "work:2%20John",
+      "label": "2 John",
+      "area": "NT",
+      "counts": {
+        "custodyBrowseRecords": 3,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 1
+      },
+      "architectureRoles": [
+        "received attribution: John"
+      ],
+      "links": {
+        "custody": "/relations/custody/?work=work%3A2%2520John",
+        "methods": null,
+        "architecture": "/relations/api/v1/architecture-scope.json"
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:2%20Peter": {
+      "workId": "work:2%20Peter",
+      "label": "2 Peter",
+      "area": "NT",
+      "counts": {
+        "custodyBrowseRecords": 6,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 1
+      },
+      "architectureRoles": [
+        "received attribution: Peter"
+      ],
+      "links": {
+        "custody": "/relations/custody/?work=work%3A2%2520Peter",
+        "methods": null,
+        "architecture": "/relations/api/v1/architecture-scope.json"
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:2%20Thessalonians": {
+      "workId": "work:2%20Thessalonians",
+      "label": "2 Thessalonians",
+      "area": "NT",
+      "counts": {
+        "custodyBrowseRecords": 0,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 1
+      },
+      "architectureRoles": [
+        "western address group: Thessalonica"
+      ],
+      "links": {
+        "custody": null,
+        "methods": null,
+        "architecture": "/relations/api/v1/architecture-scope.json"
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:2%20Timothy": {
+      "workId": "work:2%20Timothy",
+      "label": "2 Timothy",
+      "area": "NT",
+      "counts": {
+        "custodyBrowseRecords": 5,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 0
+      },
+      "architectureRoles": [],
+      "links": {
+        "custody": "/relations/custody/?work=work%3A2%2520Timothy",
+        "methods": null,
+        "architecture": null
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:3%20John": {
+      "workId": "work:3%20John",
+      "label": "3 John",
+      "area": "NT",
+      "counts": {
+        "custodyBrowseRecords": 4,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 1
+      },
+      "architectureRoles": [
+        "received attribution: John"
+      ],
+      "links": {
+        "custody": "/relations/custody/?work=work%3A3%2520John",
+        "methods": null,
+        "architecture": "/relations/api/v1/architecture-scope.json"
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:4%20Ezra": {
+      "workId": "work:4%20Ezra",
+      "label": "4 Ezra",
+      "area": "Second Temple and related literature",
+      "counts": {
+        "custodyBrowseRecords": 0,
+        "typedMethodsRecords": 1,
+        "provisionalArchitectureRoles": 0
+      },
+      "architectureRoles": [],
+      "links": {
+        "custody": null,
+        "methods": "/relations/methods/?work=work%3A4%2520Ezra",
+        "architecture": null
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:Acts": {
+      "workId": "work:Acts",
+      "label": "Acts",
+      "area": "NT",
+      "counts": {
+        "custodyBrowseRecords": 3,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 1
+      },
+      "architectureRoles": [
+        "provisionally excluded; source ruling not a finding that Acts was historically absent"
+      ],
+      "links": {
+        "custody": "/relations/custody/?work=work%3AActs",
+        "methods": null,
+        "architecture": "/relations/api/v1/architecture-scope.json"
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:Avot%20de-Rabbi%20Natan": {
+      "workId": "work:Avot%20de-Rabbi%20Natan",
+      "label": "Avot de-Rabbi Natan",
+      "area": "Rabbinic tradition",
+      "counts": {
+        "custodyBrowseRecords": 1,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 0
+      },
+      "architectureRoles": [],
+      "links": {
+        "custody": "/relations/custody/?work=work%3AAvot%2520de-Rabbi%2520Natan",
+        "methods": null,
+        "architecture": null
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:Babylonian%20Talmud%20Gittin": {
+      "workId": "work:Babylonian%20Talmud%20Gittin",
+      "label": "Babylonian Talmud Gittin",
+      "area": "Rabbinic tradition",
+      "counts": {
+        "custodyBrowseRecords": 5,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 0
+      },
+      "architectureRoles": [],
+      "links": {
+        "custody": "/relations/custody/?work=work%3ABabylonian%2520Talmud%2520Gittin",
+        "methods": null,
+        "architecture": null
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:Babylonian%20Talmud%20Sotah": {
+      "workId": "work:Babylonian%20Talmud%20Sotah",
+      "label": "Babylonian Talmud Sotah",
+      "area": "Rabbinic tradition",
+      "counts": {
+        "custodyBrowseRecords": 1,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 0
+      },
+      "architectureRoles": [],
+      "links": {
+        "custody": "/relations/custody/?work=work%3ABabylonian%2520Talmud%2520Sotah",
+        "methods": null,
+        "architecture": null
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:Babylonian%20Talmud%20Yoma": {
+      "workId": "work:Babylonian%20Talmud%20Yoma",
+      "label": "Babylonian Talmud Yoma",
+      "area": "Rabbinic tradition",
+      "counts": {
+        "custodyBrowseRecords": 1,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 0
+      },
+      "architectureRoles": [],
+      "links": {
+        "custody": "/relations/custody/?work=work%3ABabylonian%2520Talmud%2520Yoma",
+        "methods": null,
+        "architecture": null
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:Cassius%20Dio%20Roman%20History": {
+      "workId": "work:Cassius%20Dio%20Roman%20History",
+      "label": "Cassius Dio Roman History",
+      "area": "Roman historiography",
+      "counts": {
+        "custodyBrowseRecords": 8,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 0
+      },
+      "architectureRoles": [],
+      "links": {
+        "custody": "/relations/custody/?work=work%3ACassius%2520Dio%2520Roman%2520History",
+        "methods": null,
+        "architecture": null
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:Colossians": {
+      "workId": "work:Colossians",
+      "label": "Colossians",
+      "area": "NT",
+      "counts": {
+        "custodyBrowseRecords": 3,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 1
+      },
+      "architectureRoles": [
+        "western address group: Colossae"
+      ],
+      "links": {
+        "custody": "/relations/custody/?work=work%3AColossians",
+        "methods": null,
+        "architecture": "/relations/api/v1/architecture-scope.json"
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:Ephesians": {
+      "workId": "work:Ephesians",
+      "label": "Ephesians",
+      "area": "NT",
+      "counts": {
+        "custodyBrowseRecords": 1,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 1
+      },
+      "architectureRoles": [
+        "western address group: Ephesus"
+      ],
+      "links": {
+        "custody": "/relations/custody/?work=work%3AEphesians",
+        "methods": null,
+        "architecture": "/relations/api/v1/architecture-scope.json"
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:Epistle%20of%20Barnabas": {
+      "workId": "work:Epistle%20of%20Barnabas",
+      "label": "Epistle of Barnabas",
+      "area": "Apostolic Fathers",
+      "counts": {
+        "custodyBrowseRecords": 2,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 1
+      },
+      "architectureRoles": [
+        "unassigned candidate occupant; authorial candidate reading; no slot assignment or historical author identification"
+      ],
+      "links": {
+        "custody": "/relations/custody/?work=work%3AEpistle%2520of%2520Barnabas",
+        "methods": null,
+        "architecture": "/relations/api/v1/architecture-scope.json"
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:Eusebius%20Ecclesiastical%20History": {
+      "workId": "work:Eusebius%20Ecclesiastical%20History",
+      "label": "Eusebius Ecclesiastical History",
+      "area": "Early Christian reception",
+      "counts": {
+        "custodyBrowseRecords": 7,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 0
+      },
+      "architectureRoles": [],
+      "links": {
+        "custody": "/relations/custody/?work=work%3AEusebius%2520Ecclesiastical%2520History",
+        "methods": null,
+        "architecture": null
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:Galatians": {
+      "workId": "work:Galatians",
+      "label": "Galatians",
+      "area": "NT",
+      "counts": {
+        "custodyBrowseRecords": 16,
+        "typedMethodsRecords": 2516,
+        "provisionalArchitectureRoles": 1
+      },
+      "architectureRoles": [
+        "western address group: Galatia"
+      ],
+      "links": {
+        "custody": "/relations/custody/?work=work%3AGalatians",
+        "methods": "/relations/methods/?work=work%3AGalatians",
+        "architecture": "/relations/api/v1/architecture-scope.json"
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:Gospel%20of%20Philip": {
+      "workId": "work:Gospel%20of%20Philip",
+      "label": "Gospel of Philip",
+      "area": "Nag Hammadi",
+      "counts": {
+        "custodyBrowseRecords": 24,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 1
+      },
+      "architectureRoles": [
+        "unassigned candidate occupant; candidate only; translation-based reading, Coptic verification pending"
+      ],
+      "links": {
+        "custody": "/relations/custody/?work=work%3AGospel%2520of%2520Philip",
+        "methods": null,
+        "architecture": "/relations/api/v1/architecture-scope.json"
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:Hebrews": {
+      "workId": "work:Hebrews",
+      "label": "Hebrews",
+      "area": "NT",
+      "counts": {
+        "custodyBrowseRecords": 0,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 1
+      },
+      "architectureRoles": [
+        "unassigned"
+      ],
+      "links": {
+        "custody": null,
+        "methods": null,
+        "architecture": "/relations/api/v1/architecture-scope.json"
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:Irenaeus%20Against%20Heresies": {
+      "workId": "work:Irenaeus%20Against%20Heresies",
+      "label": "Irenaeus Against Heresies",
+      "area": "Early Christian reception",
+      "counts": {
+        "custodyBrowseRecords": 3,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 0
+      },
+      "architectureRoles": [],
+      "links": {
+        "custody": "/relations/custody/?work=work%3AIrenaeus%2520Against%2520Heresies",
+        "methods": null,
+        "architecture": null
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:James": {
+      "workId": "work:James",
+      "label": "James",
+      "area": "NT",
+      "counts": {
+        "custodyBrowseRecords": 8,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 1
+      },
+      "architectureRoles": [
+        "received attribution: James"
+      ],
+      "links": {
+        "custody": "/relations/custody/?work=work%3AJames",
+        "methods": null,
+        "architecture": "/relations/api/v1/architecture-scope.json"
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:Jerusalem%20Talmud%20Yoma": {
+      "workId": "work:Jerusalem%20Talmud%20Yoma",
+      "label": "Jerusalem Talmud Yoma",
+      "area": "Rabbinic tradition",
+      "counts": {
+        "custodyBrowseRecords": 1,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 0
+      },
+      "architectureRoles": [],
+      "links": {
+        "custody": "/relations/custody/?work=work%3AJerusalem%2520Talmud%2520Yoma",
+        "methods": null,
+        "architecture": null
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:John": {
+      "workId": "work:John",
+      "label": "John",
+      "area": "NT",
+      "counts": {
+        "custodyBrowseRecords": 9,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 1
+      },
+      "architectureRoles": [
+        "Gospel corner remains individually unassigned"
+      ],
+      "links": {
+        "custody": "/relations/custody/?work=work%3AJohn",
+        "methods": null,
+        "architecture": "/relations/api/v1/architecture-scope.json"
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:Josephus%20Against%20Apion": {
+      "workId": "work:Josephus%20Against%20Apion",
+      "label": "Josephus Against Apion",
+      "area": "Josephus",
+      "counts": {
+        "custodyBrowseRecords": 5,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 0
+      },
+      "architectureRoles": [],
+      "links": {
+        "custody": "/relations/custody/?work=work%3AJosephus%2520Against%2520Apion",
+        "methods": null,
+        "architecture": null
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:Josephus%20Antiquities": {
+      "workId": "work:Josephus%20Antiquities",
+      "label": "Josephus Antiquities",
+      "area": "Josephus",
+      "counts": {
+        "custodyBrowseRecords": 10,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 0
+      },
+      "architectureRoles": [],
+      "links": {
+        "custody": "/relations/custody/?work=work%3AJosephus%2520Antiquities",
+        "methods": null,
+        "architecture": null
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:Josephus%20Life": {
+      "workId": "work:Josephus%20Life",
+      "label": "Josephus Life",
+      "area": "Josephus",
+      "counts": {
+        "custodyBrowseRecords": 11,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 0
+      },
+      "architectureRoles": [],
+      "links": {
+        "custody": "/relations/custody/?work=work%3AJosephus%2520Life",
+        "methods": null,
+        "architecture": null
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:Josephus%20War": {
+      "workId": "work:Josephus%20War",
+      "label": "Josephus War",
+      "area": "Josephus",
+      "counts": {
+        "custodyBrowseRecords": 22,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 0
+      },
+      "architectureRoles": [],
+      "links": {
+        "custody": "/relations/custody/?work=work%3AJosephus%2520War",
+        "methods": null,
+        "architecture": null
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:Jude": {
+      "workId": "work:Jude",
+      "label": "Jude",
+      "area": "NT",
+      "counts": {
+        "custodyBrowseRecords": 2,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 1
+      },
+      "architectureRoles": [
+        "received attribution: Jude"
+      ],
+      "links": {
+        "custody": "/relations/custody/?work=work%3AJude",
+        "methods": null,
+        "architecture": "/relations/api/v1/architecture-scope.json"
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:LXX%20Deuteronomy": {
+      "workId": "work:LXX%20Deuteronomy",
+      "label": "LXX Deuteronomy",
+      "area": "LXX",
+      "counts": {
+        "custodyBrowseRecords": 0,
+        "typedMethodsRecords": 5,
+        "provisionalArchitectureRoles": 0
+      },
+      "architectureRoles": [],
+      "links": {
+        "custody": null,
+        "methods": "/relations/methods/?work=work%3ALXX%2520Deuteronomy",
+        "architecture": null
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:LXX%20Genesis": {
+      "workId": "work:LXX%20Genesis",
+      "label": "LXX Genesis",
+      "area": "LXX",
+      "counts": {
+        "custodyBrowseRecords": 0,
+        "typedMethodsRecords": 3,
+        "provisionalArchitectureRoles": 0
+      },
+      "architectureRoles": [],
+      "links": {
+        "custody": null,
+        "methods": "/relations/methods/?work=work%3ALXX%2520Genesis",
+        "architecture": null
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:LXX%20Hosea": {
+      "workId": "work:LXX%20Hosea",
+      "label": "LXX Hosea",
+      "area": "LXX",
+      "counts": {
+        "custodyBrowseRecords": 0,
+        "typedMethodsRecords": 1,
+        "provisionalArchitectureRoles": 0
+      },
+      "architectureRoles": [],
+      "links": {
+        "custody": null,
+        "methods": "/relations/methods/?work=work%3ALXX%2520Hosea",
+        "architecture": null
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:LXX%20Isaiah": {
+      "workId": "work:LXX%20Isaiah",
+      "label": "LXX Isaiah",
+      "area": "LXX",
+      "counts": {
+        "custodyBrowseRecords": 0,
+        "typedMethodsRecords": 4,
+        "provisionalArchitectureRoles": 0
+      },
+      "architectureRoles": [],
+      "links": {
+        "custody": null,
+        "methods": "/relations/methods/?work=work%3ALXX%2520Isaiah",
+        "architecture": null
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:LXX%20Leviticus": {
+      "workId": "work:LXX%20Leviticus",
+      "label": "LXX Leviticus",
+      "area": "LXX",
+      "counts": {
+        "custodyBrowseRecords": 0,
+        "typedMethodsRecords": 1,
+        "provisionalArchitectureRoles": 0
+      },
+      "architectureRoles": [],
+      "links": {
+        "custody": null,
+        "methods": "/relations/methods/?work=work%3ALXX%2520Leviticus",
+        "architecture": null
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:LXX%20Numbers": {
+      "workId": "work:LXX%20Numbers",
+      "label": "LXX Numbers",
+      "area": "LXX",
+      "counts": {
+        "custodyBrowseRecords": 1,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 0
+      },
+      "architectureRoles": [],
+      "links": {
+        "custody": "/relations/custody/?work=work%3ALXX%2520Numbers",
+        "methods": null,
+        "architecture": null
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:LXX%20Psalms": {
+      "workId": "work:LXX%20Psalms",
+      "label": "LXX Psalms",
+      "area": "LXX",
+      "counts": {
+        "custodyBrowseRecords": 0,
+        "typedMethodsRecords": 1,
+        "provisionalArchitectureRoles": 0
+      },
+      "architectureRoles": [],
+      "links": {
+        "custody": null,
+        "methods": "/relations/methods/?work=work%3ALXX%2520Psalms",
+        "architecture": null
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:LXX%20Zechariah": {
+      "workId": "work:LXX%20Zechariah",
+      "label": "LXX Zechariah",
+      "area": "LXX",
+      "counts": {
+        "custodyBrowseRecords": 1,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 0
+      },
+      "architectureRoles": [],
+      "links": {
+        "custody": "/relations/custody/?work=work%3ALXX%2520Zechariah",
+        "methods": null,
+        "architecture": null
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:Lamentations%20Rabbah": {
+      "workId": "work:Lamentations%20Rabbah",
+      "label": "Lamentations Rabbah",
+      "area": "Rabbinic tradition",
+      "counts": {
+        "custodyBrowseRecords": 3,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 0
+      },
+      "architectureRoles": [],
+      "links": {
+        "custody": "/relations/custody/?work=work%3ALamentations%2520Rabbah",
+        "methods": null,
+        "architecture": null
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:Luke": {
+      "workId": "work:Luke",
+      "label": "Luke",
+      "area": "NT",
+      "counts": {
+        "custodyBrowseRecords": 12,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 1
+      },
+      "architectureRoles": [
+        "Gospel corner remains individually unassigned"
+      ],
+      "links": {
+        "custody": "/relations/custody/?work=work%3ALuke",
+        "methods": null,
+        "architecture": "/relations/api/v1/architecture-scope.json"
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:Mark": {
+      "workId": "work:Mark",
+      "label": "Mark",
+      "area": "NT",
+      "counts": {
+        "custodyBrowseRecords": 14,
+        "typedMethodsRecords": 1,
+        "provisionalArchitectureRoles": 1
+      },
+      "architectureRoles": [
+        "Gospel corner remains individually unassigned"
+      ],
+      "links": {
+        "custody": "/relations/custody/?work=work%3AMark",
+        "methods": "/relations/methods/?work=work%3AMark",
+        "architecture": "/relations/api/v1/architecture-scope.json"
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:Matthew": {
+      "workId": "work:Matthew",
+      "label": "Matthew",
+      "area": "NT",
+      "counts": {
+        "custodyBrowseRecords": 13,
+        "typedMethodsRecords": 65,
+        "provisionalArchitectureRoles": 1
+      },
+      "architectureRoles": [
+        "Gospel corner remains individually unassigned"
+      ],
+      "links": {
+        "custody": "/relations/custody/?work=work%3AMatthew",
+        "methods": "/relations/methods/?work=work%3AMatthew",
+        "architecture": "/relations/api/v1/architecture-scope.json"
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:Muratorian%20Fragment": {
+      "workId": "work:Muratorian%20Fragment",
+      "label": "Muratorian Fragment",
+      "area": "Early Christian reception",
+      "counts": {
+        "custodyBrowseRecords": 2,
+        "typedMethodsRecords": 1,
+        "provisionalArchitectureRoles": 0
+      },
+      "architectureRoles": [],
+      "links": {
+        "custody": "/relations/custody/?work=work%3AMuratorian%2520Fragment",
+        "methods": "/relations/methods/?work=work%3AMuratorian%2520Fragment",
+        "architecture": null
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:Numbers%20Rabbah": {
+      "workId": "work:Numbers%20Rabbah",
+      "label": "Numbers Rabbah",
+      "area": "Rabbinic tradition",
+      "counts": {
+        "custodyBrowseRecords": 1,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 0
+      },
+      "architectureRoles": [],
+      "links": {
+        "custody": "/relations/custody/?work=work%3ANumbers%2520Rabbah",
+        "methods": null,
+        "architecture": null
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:Philemon": {
+      "workId": "work:Philemon",
+      "label": "Philemon",
+      "area": "NT",
+      "counts": {
+        "custodyBrowseRecords": 3,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 0
+      },
+      "architectureRoles": [],
+      "links": {
+        "custody": "/relations/custody/?work=work%3APhilemon",
+        "methods": null,
+        "architecture": null
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:Philippians": {
+      "workId": "work:Philippians",
+      "label": "Philippians",
+      "area": "NT",
+      "counts": {
+        "custodyBrowseRecords": 0,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 1
+      },
+      "architectureRoles": [
+        "western address group: Philippi"
+      ],
+      "links": {
+        "custody": null,
+        "methods": null,
+        "architecture": "/relations/api/v1/architecture-scope.json"
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:Plutarch%20On%20the%20Fortune%20or%20Virtue%20of%20Alexander": {
+      "workId": "work:Plutarch%20On%20the%20Fortune%20or%20Virtue%20of%20Alexander",
+      "label": "Plutarch On the Fortune or Virtue of Alexander",
+      "area": "Greek literature",
+      "counts": {
+        "custodyBrowseRecords": 1,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 0
+      },
+      "architectureRoles": [],
+      "links": {
+        "custody": "/relations/custody/?work=work%3APlutarch%2520On%2520the%2520Fortune%2520or%2520Virtue%2520of%2520Alexander",
+        "methods": null,
+        "architecture": null
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:Revelation": {
+      "workId": "work:Revelation",
+      "label": "Revelation",
+      "area": "NT",
+      "counts": {
+        "custodyBrowseRecords": 45,
+        "typedMethodsRecords": 2374,
+        "provisionalArchitectureRoles": 1
+      },
+      "architectureRoles": [
+        "provisional center: garment"
+      ],
+      "links": {
+        "custody": "/relations/custody/?work=work%3ARevelation",
+        "methods": "/relations/methods/?work=work%3ARevelation",
+        "architecture": "/relations/api/v1/architecture-scope.json"
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:Romans": {
+      "workId": "work:Romans",
+      "label": "Romans",
+      "area": "NT",
+      "counts": {
+        "custodyBrowseRecords": 7,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 1
+      },
+      "architectureRoles": [
+        "western address group: Rome"
+      ],
+      "links": {
+        "custody": "/relations/custody/?work=work%3ARomans",
+        "methods": null,
+        "architecture": "/relations/api/v1/architecture-scope.json"
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:Scroll%2011Q19": {
+      "workId": "work:Scroll%2011Q19",
+      "label": "Scroll 11Q19",
+      "area": "Scrolls",
+      "counts": {
+        "custodyBrowseRecords": 0,
+        "typedMethodsRecords": 9,
+        "provisionalArchitectureRoles": 0
+      },
+      "architectureRoles": [],
+      "links": {
+        "custody": null,
+        "methods": "/relations/methods/?work=work%3AScroll%252011Q19",
+        "architecture": null
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:Scroll%201QS": {
+      "workId": "work:Scroll%201QS",
+      "label": "Scroll 1QS",
+      "area": "Scrolls",
+      "counts": {
+        "custodyBrowseRecords": 0,
+        "typedMethodsRecords": 36,
+        "provisionalArchitectureRoles": 0
+      },
+      "architectureRoles": [],
+      "links": {
+        "custody": null,
+        "methods": "/relations/methods/?work=work%3AScroll%25201QS",
+        "architecture": null
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:Scroll%201QSa": {
+      "workId": "work:Scroll%201QSa",
+      "label": "Scroll 1QSa",
+      "area": "Scrolls",
+      "counts": {
+        "custodyBrowseRecords": 0,
+        "typedMethodsRecords": 9,
+        "provisionalArchitectureRoles": 0
+      },
+      "architectureRoles": [],
+      "links": {
+        "custody": null,
+        "methods": "/relations/methods/?work=work%3AScroll%25201QSa",
+        "architecture": null
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:Scroll%20CD": {
+      "workId": "work:Scroll%20CD",
+      "label": "Scroll CD",
+      "area": "Scrolls",
+      "counts": {
+        "custodyBrowseRecords": 0,
+        "typedMethodsRecords": 9,
+        "provisionalArchitectureRoles": 0
+      },
+      "architectureRoles": [],
+      "links": {
+        "custody": null,
+        "methods": "/relations/methods/?work=work%3AScroll%2520CD",
+        "architecture": null
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:Shepherd%20of%20Hermas": {
+      "workId": "work:Shepherd%20of%20Hermas",
+      "label": "Shepherd of Hermas",
+      "area": "Apostolic Fathers",
+      "counts": {
+        "custodyBrowseRecords": 2,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 1
+      },
+      "architectureRoles": [
+        "custody/recomposition comparandum; not silently added as an epistle position"
+      ],
+      "links": {
+        "custody": "/relations/custody/?work=work%3AShepherd%2520of%2520Hermas",
+        "methods": null,
+        "architecture": "/relations/api/v1/architecture-scope.json"
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:Suetonius%20Titus": {
+      "workId": "work:Suetonius%20Titus",
+      "label": "Suetonius Titus",
+      "area": "Roman historiography",
+      "counts": {
+        "custodyBrowseRecords": 3,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 0
+      },
+      "architectureRoles": [],
+      "links": {
+        "custody": "/relations/custody/?work=work%3ASuetonius%2520Titus",
+        "methods": null,
+        "architecture": null
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:Suetonius%20Vespasian": {
+      "workId": "work:Suetonius%20Vespasian",
+      "label": "Suetonius Vespasian",
+      "area": "Roman historiography",
+      "counts": {
+        "custodyBrowseRecords": 5,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 0
+      },
+      "architectureRoles": [],
+      "links": {
+        "custody": "/relations/custody/?work=work%3ASuetonius%2520Vespasian",
+        "methods": null,
+        "architecture": null
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:Tacitus%20Histories": {
+      "workId": "work:Tacitus%20Histories",
+      "label": "Tacitus Histories",
+      "area": "Roman historiography",
+      "counts": {
+        "custodyBrowseRecords": 6,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 0
+      },
+      "architectureRoles": [],
+      "links": {
+        "custody": "/relations/custody/?work=work%3ATacitus%2520Histories",
+        "methods": null,
+        "architecture": null
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:Thomas": {
+      "workId": "work:Thomas",
+      "label": "Thomas",
+      "area": "Thomas",
+      "counts": {
+        "custodyBrowseRecords": 2,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 1
+      },
+      "architectureRoles": [
+        "provisional center: son"
+      ],
+      "links": {
+        "custody": "/relations/custody/?work=work%3AThomas",
+        "methods": null,
+        "architecture": "/relations/api/v1/architecture-scope.json"
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:Titus": {
+      "workId": "work:Titus",
+      "label": "Titus",
+      "area": "NT",
+      "counts": {
+        "custodyBrowseRecords": 28,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 0
+      },
+      "architectureRoles": [],
+      "links": {
+        "custody": "/relations/custody/?work=work%3ATitus",
+        "methods": null,
+        "architecture": null
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    },
+    "work:Tosefta%20Sotah": {
+      "workId": "work:Tosefta%20Sotah",
+      "label": "Tosefta Sotah",
+      "area": "Rabbinic tradition",
+      "counts": {
+        "custodyBrowseRecords": 1,
+        "typedMethodsRecords": 0,
+        "provisionalArchitectureRoles": 0
+      },
+      "architectureRoles": [],
+      "links": {
+        "custody": "/relations/custody/?work=work%3ATosefta%2520Sotah",
+        "methods": null,
+        "architecture": null
+      },
+      "standing": "Discovery counts across different resource types; do not sum as literary relations or independent observations."
+    }
+  },
+  "counts": {
+    "workIdsWithResources": 65,
+    "custodyWorkIds": 51,
+    "methodsWorkIds": 16,
+    "architectureWorkIds": 27
+  },
+  "unregisteredNamedSources": [
+    "Cyril Catecheses",
+    "Epiphanius Panarion",
+    "Gregory of Nazianzus Poems",
+    "Juvenal Satires",
+    "Luther 1522 preface",
+    "Masada Virgil papyrus",
+    "Ovid Tristia",
+    "P.Vindob. G 29810",
+    "Pliny Letters",
+    "Suetonius Augustus",
+    "Suetonius Caligula",
+    "Suetonius Domitian",
+    "Tacitus Agricola"
+  ],
+  "newPassageRecords": 0,
+  "newMethodsObservations": 0
+}

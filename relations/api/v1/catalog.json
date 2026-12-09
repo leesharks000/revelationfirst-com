@@ -1,5 +1,5 @@
 {
-  "version": "0.12.19",
+  "version": "0.12.20",
   "schema": "RF-RELATIONS-STATIC/1",
   "title": "The New Testament and Its Extended Literature — Total Relations Inventory",
   "status": "Native corpus audits, Scrolls document registry expansion, body/custody notebook projections and versioned architecture forecast; incomplete semantic census.",
@@ -122,7 +122,20 @@
     "scrollsTFControls": "/relations/api/v1/scrolls-tf-controls.json",
     "scrollsTFBuilder": "/relations/api/v1/build-scrolls-tf-bridge.py",
     "philoLocusResolution": "/relations/api/v1/philo-locus-resolution.json",
-    "philoLocusResolutionBuilder": "/relations/api/v1/build-philo-locus-resolution.py"
+    "philoLocusResolutionBuilder": "/relations/api/v1/build-philo-locus-resolution.py",
+    "custodyLedger": "/relations/api/v1/custody-ledger.json",
+    "custodyBrowser": "/relations/custody/",
+    "custodyModule": "/relations/api/v1/custody.mjs",
+    "custodyLedgerBuilder": "/relations/api/v1/build-custody-ledger.py",
+    "custodyIndexingGuide": "/relations/CUSTODY-ARCHITECTURE-INDEXING.md",
+    "custodyIndexingControls": "/relations/api/v1/custody-scope-indexing-controls.json",
+    "architectureScope": "/relations/api/v1/architecture-scope.json",
+    "architectureScopeBuilder": "/relations/api/v1/build-architecture-scope.py",
+    "methodsWorkIndex": "/relations/api/v1/methods-work-index.json",
+    "methodsWorkIndexBuilder": "/relations/api/v1/build-methods-work-index.py",
+    "workResources": "/relations/api/v1/work-resource-index.json",
+    "workResourceBrowser": "/relations/work-index/",
+    "workResourceBuilder": "/relations/api/v1/build-work-resource-index.py"
   },
   "sources": [
     {
@@ -515,7 +528,18 @@
     "scrollOriginalScrollNodes": 1001,
     "philoReportedParticipantsReviewed": 1371,
     "philoUniqueCurrentEditionCandidates": 946,
-    "philoAmbiguousParticipantsRetained": 425
+    "philoAmbiguousParticipantsRetained": 425,
+    "custodyCurrentNotebookRows": 112,
+    "custodyReportedCountSummaries": 7,
+    "custodySessionInterpretations": 3,
+    "custodyBrowseRecords": 122,
+    "custodyLegacyCorrespondences": 69,
+    "custodyWorkIdsLinked": 51,
+    "methodsWorkIdsLinked": 16,
+    "methodsRecordsWithWorkLinks": 2599,
+    "workResourceIds": 65,
+    "architectureReceivedEasternNames": 4,
+    "architectureUnrecoveredPositions": 3
   },
   "semantics": {
     "missing": "Unseen, unindexed, not tested and zero are distinct. No edge is not a negative verdict.",
@@ -525,8 +549,10 @@
     "scholarship": "Attribution tags link a specific received record to the recorded scholar; topic tags and corpus directory candidates are discovery aids, not endorsements or bibliographic verification. Historical reception is not a literary-dependence edge.",
     "extensions": "Public derivation views may overlap earlier ledgers; residue and limits are retained. Counts are source records, not unique relations.",
     "nativeAddress": "Philo reported section may be ambiguous by book; Josephus Niese section; Scroll reported column:line, not biblical verse. Complex and secondary-scripture locators unresolved; no native textual verification inferred. v0.12.18 adds an edition-qualified Philo XML book map: 31 source XML files match all 7901 repaired rows, with 11 explicit book divisions and 27 section-only works. Scrolls native index preserves all 52878 flat addresses, 11179 source units and 2219 complex labels; no biblical verse mapping or TF ancestor hierarchy inferred. Separate native route requires explicit noncommercial opt-in for CC BY-NC Scrolls and verifies SHA256/Git blobs even for cached-access eligibility. Existing broad catalog gating and raw sources remain unchanged. Browser/mobile and remote CORS checks remain unverified because the browser executable was absent. v0.12.19 recovers original TF sign/line/fragment/scroll parents and all five direct-sign annotation channels for every emitted flat row. Seventeen whitespace-only original line nodes omitted by flat export are retained; reused raw labels retain separate node IDs. Original TF has no separate column node type; physical joins and image/edition collation are not inferred. The existing lexical projection has 1371 Philo participant loci reviewed: 946 unique current-edition candidates, 425 multiple-book candidates preserved. These links add no passage evidence or methods observations.",
-    "architecture": "Corpus models and forecast are separate work-level objects, never counted as observed passage evidence. Notebook readings, M/T/V and nulls are source-reported; no same-author identity inferred. v0.2 seals 28 corpus inputs, a 56-cell scoring contract and four empty reader packets; no independent reader result, family-map seal or prospective AD directional test. Legacy FRAME extraction failures are a distinct instrument namespace. The registered lexical-only baseline ran after seal commit 0c451fb8aa1131affb9f663d892efb82039b71f8: all four unrestricted contrasts are eastward, not two-and-two. It is a descriptive computation under uncalibrated exposure normalization, not a reader result or historical arrow. Scope review v0.12.17: expanded custody ledger distinguishes four received eastern author names from seven surviving letters, and Gospel orientation from literary affinity. v0.2 reader execution is held for scope revision; original seal and descriptive lexical result remain unchanged. The existing 69-record custody projection is an older snapshot, not current expanded-ledger coverage.",
-    "methods": "Separate typed methods records and instrument registry; counts do not increment literary passage evidence or count independent samples. Base methods.json v0.12.2 (3286 rows) plus three listed shards produce loader v0.12.14 (5084 records / 37 dataset projections). The access shard adds 123 overlapping cohort-family metadata rows, 34 raw metadata observation rows and 29 derived pairs, with no new captures or reader returns. DSS coverage verifies 189 ranking entries already retained in 63 comparisons and adds no records. Raw standing, corrections and exact pointers retained; unreviewed inventory files do not imply semantic ingestion. August/September historical collections remain separate and overlap source projections.",
-    "authorship": "Historical cumulative authorship register and companion pointers, separate from methods and literary passage totals. Tables and blocks overlap source sections; statuses, voids, refutations and excluded controls retained. No original experiment rerun or new maker identity inference. Notebook heading projections, exact source mirrors, dispositions and SNUB supporting extractions overlap existing historical evidence; no additions to methods or passage totals."
+    "architecture": "Corpus models and forecast are separate work-level objects, never counted as observed passage evidence. Notebook readings, M/T/V and nulls are source-reported; no same-author identity inferred. v0.2 seals 28 corpus inputs, a 56-cell scoring contract and four empty reader packets; no independent reader result, family-map seal or prospective AD directional test. Legacy FRAME extraction failures are a distinct instrument namespace. The registered lexical-only baseline ran after seal commit 0c451fb8aa1131affb9f663d892efb82039b71f8: all four unrestricted contrasts are eastward, not two-and-two. It is a descriptive computation under uncalibrated exposure normalization, not a reader result or historical arrow. Scope review v0.12.17: expanded custody ledger distinguishes four received eastern author names from seven surviving letters, and Gospel orientation from literary affinity. v0.2 reader execution is held for scope revision; original seal and descriptive lexical result remain unchanged. The existing 69-record custody projection is an older snapshot, not current expanded-ledger coverage. v0.12.20 explicitly separates four received eastern author-name groups from seven letters, seven western church-address groups, missing positions, provisional occupants and Gospel orientation/affinity. New scope revision is not a new execution seal; historical and exposed readings remain separately dated. Proposed person identifications are not registry mergers.",
+    "methods": "Separate typed methods records and instrument registry; counts do not increment literary passage evidence or count independent samples. Base methods.json v0.12.2 (3286 rows) plus three listed shards produce loader v0.12.14 (5084 records / 37 dataset projections). The access shard adds 123 overlapping cohort-family metadata rows, 34 raw metadata observation rows and 29 derived pairs, with no new captures or reader returns. DSS coverage verifies 189 ranking entries already retained in 63 comparisons and adds no records. Raw standing, corrections and exact pointers retained; unreviewed inventory files do not imply semantic ingestion. August/September historical collections remain separate and overlap source projections. v0.12.20 default loader additionally applies a source/population-checked work-index sidecar, preserving explicit participants and distinguishing reported-locus links from parent-experiment scope. Record counts and original source payloads remain unchanged; custom URLs retain base-only behavior.",
+    "authorship": "Historical cumulative authorship register and companion pointers, separate from methods and literary passage totals. Tables and blocks overlap source sections; statuses, voids, refutations and excluded controls retained. No original experiment rerun or new maker identity inference. Notebook heading projections, exact source mirrors, dispositions and SNUB supporting extractions overlap existing historical evidence; no additions to methods or passage totals.",
+    "custody": "Current ledger has 112 source relation-table rows, seven reported count summaries and three session interpretations; the 69 earlier passage-projected rows map to exact current bodies without duplicate ingestion. Full prose retained. Work tags locate discussion and preserve source-reported V/M/T/mixed/ruling status; no new primary verification or passage edges inferred.",
+    "workResources": "Additional 65-work discovery index spans custody discussion, methods and provisional architecture. Different resource types are not summed as passage evidence; existing 11348 passage records and 198 indexed nodes remain unchanged."
   }
 }

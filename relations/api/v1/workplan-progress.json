@@ -1,6 +1,6 @@
 {
   "schema": "revelationfirst.workplan-progress.v1",
-  "release": "0.12.19",
+  "release": "0.12.20",
   "date": "2026-12-09",
   "plan": "/relations/RESEARCH-PLAN-v0.8.md",
   "planBlobAtCheckpoint": "040cacb52f799beaa5d255161b961a8fd030e6c8",
@@ -32,9 +32,10 @@
       ],
       "evidence": [
         "/relations/inventory/ingestion-v0.8.json",
-        "/relations/api/v1/september-authorship.json"
+        "/relations/api/v1/september-authorship.json",
+        "/relations/api/v1/custody-ledger.json"
       ],
-      "thisTranche": "Original TF source and flat export reconciled; omitted blank lines and reused node labels recorded without new evidence records"
+      "thisTranche": "Exact old/current source mirrors and complete table/prose coverage; 69 old projected rows map without duplicate ingestion"
     },
     {
       "id": "WP2",
@@ -73,7 +74,7 @@
         "/relations/api/v1/authorship-technical-report.json",
         "/relations/api/v1/philo-locus-resolution.json"
       ],
-      "thisTranche": "Existing Philo citation participants now have explicit edition-qualified candidate loci; 425 ambiguous cases remain open"
+      "thisTranche": "Work discussion tags and unresolved named-source queue exposed; source statuses preserved and no new scholarship verification inferred"
     },
     {
       "id": "WP4",
@@ -124,7 +125,8 @@
         "August register, notebook, original registrations and September technical report seated",
         "All four existing raw-access batches and both cohort versions projected with overlap",
         "All 189 DSS event rank entries verified inside 63 existing comparisons",
-        "AD/FRAME v0.2 input, contract and four reader packets sealed; empty templates are not results"
+        "AD/FRAME v0.2 input, contract and four reader packets sealed; empty templates are not results",
+        "Combined methods records now indexed by explicit participant, reported locus or declared experiment scope; source payloads unchanged"
       ],
       "openAcceptance": [
         "46 of 60 cohort-v0.2 families have no raw-access batch in the inspected inventory; source bodies and exposures still require review",
@@ -132,7 +134,7 @@
         "Recover 61 cross-author and 23 within-author null pairs and leak script",
         "Recover manifests/configurations needed to reproduce historical axis/battery figures",
         "Continue semantic ingestion of dependency and splice instruments",
-        "Revise FRAME author-name population and outcome scope before reader execution; independent inputs and prospective AD calibration remain absent"
+        "Architecture entity/outcome revision complete; revised measurement, calibration, independent family coding/reader execution and prospective AD still outstanding"
       ],
       "evidence": [
         "/relations/api/v1/methods.json",
@@ -142,9 +144,10 @@
         "/relations/api/v1/methods-access-audit.json",
         "/relations/api/v1/dss-event-coverage.json",
         "/relations/api/v1/september-authorship.json",
-        "/relations/architecture-tests/v0.2/seal.json"
+        "/relations/architecture-tests/v0.2/seal.json",
+        "/relations/api/v1/methods-work-index.json"
       ],
-      "thisTranche": "No new methods records or independent reader results; architecture scope-review hold remains in force"
+      "thisTranche": "Repaired shard participant preservation and rebuilt all work links; counts remain 5084 records / 37 dataset projections"
     },
     {
       "id": "WP6",
@@ -154,7 +157,8 @@
         "Field, coverage and MACULA modules listed in catalog",
         "Historical seams and competing explanations retained without forced arrows",
         "56-cell FRAME contract, six balanced partitions and 16 unrestricted assignments sealed with scorer",
-        "Native Philo/Scrolls loader and selectors verify hashes and preserve source-unit identity"
+        "Native Philo/Scrolls loader and selectors verify hashes and preserve source-unit identity",
+        "Typed current architecture preserves four received eastern name groups, missing positions, work populations and distinct outcome channels"
       ],
       "openAcceptance": [
         "Extend multi-anchor role/event transformations and ambiguity handling",
@@ -166,9 +170,10 @@
         "/relations/api/v1/coverage.mjs",
         "/relations/api/v1/macula.mjs",
         "/relations/AD-PRED-01-FRAME-PAIR-01-PROTOCOL-v0.2.md",
-        "/relations/architecture-tests/v0.2/SCOPE-REVIEW.md"
+        "/relations/architecture-tests/v0.2/SCOPE-REVIEW.md",
+        "/relations/api/v1/architecture-scope.json"
       ],
-      "thisTranche": "Optional source-node/annotation attachment added with separate slot coordinates, hash/source identity checks and cold/warm-cache noncommercial gates"
+      "thisTranche": "Entity/outcome scope closed as a revision; 44-cell partial and 56-cell sensitivity populations distinguished without a new run"
     },
     {
       "id": "WP7",
@@ -177,10 +182,11 @@
       "verifiedOrSeated": [
         "Catalog and methods landing page expose separate historical collections",
         "Durable workplan progress JSON and Markdown added",
-        "Native passage reader linked from atlas, with source terms and explicit Scrolls opt-in"
+        "Native passage reader linked from atlas, with source terms and explicit Scrolls opt-in",
+        "Current custody browser and 65-work resource index implemented; methods scope links can be excluded"
       ],
       "openAcceptance": [
-        "Work/participant indexing for later method shards and historical collections",
+        "Extend indexing to historical collections outside combined methods and resolve unregistered named-source identities",
         "Integrate source/edition/structural browsing and exports",
         "Verify deployed resources, browser network hashes and mobile interactions",
         "Publish omissions and licensing limits"
@@ -190,9 +196,12 @@
         "/relations/api/v1/catalog.json",
         "/relations/WORKPLAN-PROGRESS.md",
         "/relations/NATIVE-ADDRESSING.md",
-        "/relations/api/v1/native-browser-controls.json"
+        "/relations/api/v1/native-browser-controls.json",
+        "/relations/custody/",
+        "/relations/work-index/",
+        "/relations/api/v1/custody-scope-indexing-controls.json"
       ],
-      "thisTranche": "Original-node details implemented in native reader; browser/mobile/deployed behavior still unverified"
+      "thisTranche": "Actual-data index and source/provenance controls pass; new page syntax/element checks pass, browser/mobile/deployed acceptance remains open"
     }
   ],
   "counts": {
@@ -232,7 +241,16 @@
     "scrollOriginalScrollNodes": 1001,
     "philoReportedParticipantsReviewed": 1371,
     "philoUniqueCurrentEditionCandidates": 946,
-    "philoAmbiguousParticipantsRetained": 425
+    "philoAmbiguousParticipantsRetained": 425,
+    "custodyNotebookTableRows": 112,
+    "custodyBrowseRecords": 122,
+    "custodyLegacyCorrespondences": 69,
+    "custodyWorkIds": 51,
+    "methodsWorkIdsLinked": 16,
+    "methodsRecordsWithWorkLinks": 2599,
+    "workResourceIds": 65,
+    "architectureReceivedEasternNames": 4,
+    "architectureUnrecoveredPositions": 3
   },
   "completedTranches": [
     {
@@ -304,77 +322,85 @@
         "1371 existing Philo participant loci reviewed: 946 unique current-edition candidates and 425 ambiguous books retained",
         "Consent/hash/source-identity/feature-scope controls pass; native page exposes optional original annotation details"
       ]
+    },
+    {
+      "release": "0.12.20",
+      "completed": [
+        "Current custody source census: 112 relation rows, seven reported count summaries, 54 prose blocks and three dated session interpretations",
+        "All 69 legacy projected rows correspond to exact current bodies; no duplicate passage ingestion",
+        "Architecture entity/outcome scope revised: four received eastern names, seven letters, three unrecovered positions; no new execution seal",
+        "Methods participant preservation repaired and work index rebuilt over all 5084 combined records; direct/locus/scope links distinguished",
+        "65-work resource browser connects custody, methods and provisional architecture; exact-data and frozen-seal controls pass"
+      ]
     }
   ],
   "tranche": {
-    "release": "0.12.19",
+    "release": "0.12.20",
     "completed": [
-      "14 original TF features and both flat source files verified against manifest hashes",
-      "All 52878 emitted rows joined to original line/fragment/scroll/sign nodes and five annotation channels",
-      "17 whitespace-only original lines retained; four reused raw scroll labels and three shared flat-unit groups retain separate original nodes",
-      "Independent source-feature rendering reproduces every flat line under declared normalization",
-      "1371 existing Philo participant loci reviewed: 946 unique current-edition candidates and 425 ambiguous books retained",
-      "Consent/hash/source-identity/feature-scope controls pass; native page exposes optional original annotation details"
+      "Current custody source census: 112 relation rows, seven reported count summaries, 54 prose blocks and three dated session interpretations",
+      "All 69 legacy projected rows correspond to exact current bodies; no duplicate passage ingestion",
+      "Architecture entity/outcome scope revised: four received eastern names, seven letters, three unrecovered positions; no new execution seal",
+      "Methods participant preservation repaired and work index rebuilt over all 5084 combined records; direct/locus/scope links distinguished",
+      "65-work resource browser connects custody, methods and provisional architecture; exact-data and frozen-seal controls pass"
     ],
     "advanced": [
       "WP1",
       "WP3",
-      "WP4",
-      "WP6"
+      "WP5",
+      "WP6",
+      "WP7"
     ],
     "unchanged": [
       "WP2",
-      "WP5",
-      "WP7"
+      "WP4"
     ],
     "stillOpen": [
-      "425 ambiguous Philo participant citations need original quotation/context evidence",
-      "Other relation collections and nonstandard citation coverage",
-      "Independent printed/manuscript-image collation and physical fragment joins",
-      "Live/mobile/deployed browser verification",
-      "Expanded custody projection and architecture scope revision",
+      "Primary-source reinspection and atomic relation extraction beyond the notebook table census",
+      "Architecture measurement, calibration, missing texts and independent execution inputs",
+      "Historical-collection indexing outside combined methods base/shards",
+      "Unregistered named classical sources and exact edition loci",
+      "Live/mobile/deployed browsing verification",
       "Historical reruns and independent readers"
     ]
   },
   "nextQueue": [
     {
-      "task": "Refresh expanded custody projection with revision correspondence; revise architecture author-name population and outcome scope before new scoring",
-      "areas": [
-        "WP1",
-        "WP5",
-        "WP6"
-      ]
-    },
-    {
-      "task": "Work indexing, source traversal and live/mobile checks",
+      "task": "Extend historical-collection work indexing and exact classical-source links; retain unresolved identities",
       "areas": [
         "WP3",
+        "WP5",
         "WP7"
       ]
     },
     {
-      "task": "Independent FRAME family-map/reader execution and prospective AD calibration; await real inputs",
+      "task": "Verify deployed readers, network/source hashes and mobile interactions",
+      "areas": [
+        "WP7"
+      ]
+    },
+    {
+      "task": "Develop and calibrate outcome-specific architecture measurement before a new execution seal; independent inputs remain required",
       "areas": [
         "WP5",
         "WP6"
       ]
     },
     {
-      "task": "Further raw access/exposure recovery and blind source-fidelity study; remaining historical inputs",
-      "areas": [
-        "WP5"
-      ]
-    },
-    {
-      "task": "Resolve 425 ambiguous Philo participant citations from source quotations/context; extend coverage and collate independent editions/images",
+      "task": "Adjudicate Philo historical loci and new custody source claims; continue independent edition/image checks",
       "areas": [
         "WP3",
         "WP4"
       ]
+    },
+    {
+      "task": "Further raw access/exposure recovery, source-fidelity study and missing historical rerun inputs",
+      "areas": [
+        "WP5"
+      ]
     }
   ],
   "architectureStatus": {
-    "FRAME-PAIR-01": "v0.2 preparation retained; reader execution held for author-name population/outcome scope revision; lexical baseline is descriptive only",
+    "FRAME-PAIR-01": "Entity/outcome scope revised; old v0.2 seal retained and reader execution held; revised measurement/calibration/execution seal still outstanding",
     "AD-PRED-01": "retrospective packet seal complete; prospective held-out/calibrated test unsealed"
   }
 }
