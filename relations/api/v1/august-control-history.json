@@ -1,0 +1,272 @@
+{
+  "schema": "RF-AUGUST-CONTROL-HISTORY/1",
+  "version": "0.1",
+  "standing": "Historical protocol and transcript index, not new experimental results. Overlaps deposit 1486 and S31 methods. No private evaluator keys retrieved or published.",
+  "sources": {
+    "plan": {
+      "repository": "leesharks000/alexanarch",
+      "path": "data/attachments/sappho-philo-program/WORK-PLAN.md",
+      "blob": "75dce1dfa1377457b9b244f97ba3fbf1814c66ae",
+      "url": "https://github.com/leesharks000/alexanarch/blob/main/data/attachments/sappho-philo-program/WORK-PLAN.md",
+      "deposit": 1486
+    },
+    "round1": {
+      "repository": "leesharks000/alexanarch",
+      "path": "data/attachments/sappho-philo-program/EA-SP-THEOSUB-02-ROUND1.md",
+      "blob": "8120cb3ce2c6aafa1a40ca629ad07ef2d929a0da",
+      "url": "https://github.com/leesharks000/alexanarch/blob/main/data/attachments/sappho-philo-program/EA-SP-THEOSUB-02-ROUND1.md",
+      "deposit": 1486
+    }
+  },
+  "counts": {
+    "controlSections": 20,
+    "transcriptPointers": 7,
+    "distinctReportedRound1Runs": 6
+  },
+  "controlSections": [
+    {
+      "id": "augctl:withdrawn-and-sealed-controls",
+      "source": "plan",
+      "startLine": 152,
+      "endLine": 169,
+      "heading": "## §4. Controls outstanding — the critical path",
+      "standing": "mixed: withdrawn C1; sealed C2–C4; pending C5/C6",
+      "text": "## §4. Controls outstanding — the critical path\n\n**C1 · ~~The Phaedrus control~~ — WITHDRAWN. DO NOT RUN AS SPECIFIED.** → superseded by **A1.4 (the residue test)** and **F-1 (target discrimination)**.\n\n> The withdrawn text read: *\"Run the pipeline with Phaedrus 244–245 as the source instead of Sappho 31. If the Platonic mania-passage alone regenerates Heres 249–266, Sappho does no work and osmosis-through-Plato is sufficient — P2's central claim collapses.\"*\n>\n> **Why that is wrong, and it is wrong twice over.** It treats *Phaedrus* 244–245 as an independent alternative source. But the passage is, on this program's own reading, very likely itself a transform of Sappho 31. **If it is, then 31, the Phaedrus passage, and Heres 249–266 are the same structure under transform — and a Phaedrus→Philo success yields no additional material for determining 31's presence in Philo in either direction.** The test is not merely non-discriminating; on the question it was built to settle it is *informationally empty*.\n>\n> The precondition is therefore R-1: establish whether the *Phaedrus* passage is itself a mapping **before** asking anything about the relay. That is not a courtesy to the hypothesis; it is what makes the next question answerable at all. See A1.4.\n\n**C2–C4 · Perturbation, specificity, and the inverse ORDER key — HELD IN HALF B §4.** The perturbation variant's exact modification, the specificity control's expected divergence, and — most importantly — **the order key for the inverse run** are in the counterpart half. The order key is the sharpest instrument in the battery precisely because it cannot be retrieved: anyone can recall a famous poem; nobody recalls a permutation rule. Publishing it would destroy it.\n\n**C5 · v4 spec revision, then re-run.** Strike the three leaked glosses (M3's \"calling X, by way of symbol, our…\"; C7's \"well-sounding, all-harmonious\"; C5/Λ2's \"resonator\"); restate target-free; tighten L4; respecify C3's luminary as *the receiver's own faculty*; name Modern Greek in the register lock; rule on the φαίνεται fossil. **Until re-run, rubric points 4, 7 and 10 are recorded as unproven.**\n\n**C6 · Kimi.** Substrate unavailable (glitching). Appendix H open.\n\n---\n"
+    },
+    {
+      "id": "augctl:control-redesign",
+      "source": "plan",
+      "startLine": 231,
+      "endLine": 253,
+      "heading": "## A1.1 — The Phaedrus control was confounded. Withdrawn as specified.",
+      "standing": "withdrawn source arm and newly identified missing target arm",
+      "text": "## A1.1 — The Phaedrus control was confounded. Withdrawn as specified.\n\nAs written in §4/C1 it treats *Phaedrus* 244–245 as an **alternative source**. But the passage is itself, on this program's own reading, very likely a mapping of Sappho 31 by a *different* transform. So the control cannot discriminate what it was built to discriminate. It tests:\n\n- **H1** Philo works the poem directly · **H2** Philo works Plato, who worked the poem (relay) · **H3** Philo works Plato, who did not (Plato-origin; Sappho irrelevant)\n\nand it separates H1 from (H2 ∨ H3) only. **H2 and H3 are the pair that matters**, and a Phaedrus→Philo success is consistent with both.\n\n**The sharper statement, which is the operator's and is stronger than the above.** The failure is not that the control fails to discriminate. It is that the control is **informationally empty on the question it was built to settle**. If the *Phaedrus* passage is itself a transform of Sappho 31 — as this program's own reading holds it very likely is — then **Sappho 31, *Phaedrus* 244–245, and *Heres* 249–266 are the same structure under transform.** Showing that one of them can generate another tells you nothing whatever about 31's presence in Philo, *in either direction*, because you have shown only that a structure can generate itself.\n\nRun naively, it would have produced a result that looked decisive and settled nothing — and would have done so in whichever direction it came out.\n\n## A1.2 — The deeper problem the objection exposes: **the transform is tailored.**\n\nT_Θ carries ~20 operators (C1–C8, D, L1–L6, E, M-*, Λ1–Λ6), every one written after reading the target. With that many degrees of freedom a transform can probably map many source–target pairs. **Round 1 therefore tested sufficiency and nothing else.** It never tested whether the transform can say *no*.\n\nTwo control arms are missing, and the second is the larger gap:\n\n- **SOURCE ARM** — does a *different source* yield the target? (the Phaedrus question, confounded above)\n- **TARGET ARM** — does the output fit *only* this target? **Never designed. This is the real hole.**\n\nWithout the target arm the program has no defence against the failure mode that would destroy it: **unfalsifiable pan-Sapphism**, in which every text turns out to be a transform of Sappho 31 because the operator set is rich enough to make it so. Naming that danger is a condition of the method paper being honest.\n"
+    },
+    {
+      "id": "augctl:fit-filter",
+      "source": "plan",
+      "startLine": 254,
+      "endLine": 267,
+      "heading": "## A1.3 — THE FIT FILTER: three measures of tightness",
+      "standing": "proposed; F2 superseded by compression descent",
+      "text": "## A1.3 — THE FIT FILTER: three measures of tightness\n\nA mapping is evidential only when it is **constrained**. Three runnable measures, jointly the filter:\n\n**F-1 · Target discrimination (the primary filter).**\nScore the output O = T_Θ(Sappho 31) not only against *Heres* 249–266 but against a **near-miss control set**: passages by the same author, in the same doctrinal space, that the claim does *not* select. Candidates already identified in this session: Spec. 1.65 (prophet as instrument), Opif. 69–71 (ascent, sober intoxication), Her. 69–70 (corybantic flight), Contempl. 12–13 (reckoned-dead entry rite), Migr. 34–35 (Philo's own writing-ecstasy), Somn. I, Mos. I.175, Deus 138, Fug. 166ff.\n**Specificity = fit(O, target) − max fit(O, control).** A large gap means the collation located a *passage*; a small gap means it located only \"Philo on ecstasy.\" The fingerprint scan already hints the gap is real (*Heres* μ 2.8 vs corpus 1.01, 40 anchors) — but that is a family-count measure, not a structural-fit measure, and cannot substitute.\n\n**F-2 · Operator necessity (ablation).**\nAblate each operator singly; re-run; re-score. An operator whose removal does not degrade the output is **decoration**, not structure. Report the **Operator Necessity Index** = fraction of operators that are load-bearing. A transform in which most operators can be dropped without loss is tailored by definition. This is the measure that answers \"you wrote twenty rules, of course it worked.\"\n\n**F-3 · Prediction-per-operator ratio.**\nEach operator must buy *more than one independently checkable feature*. C1 predicting only \"there is an alternation\" — written after seeing the alternation — buys nothing. C1 predicting alternation **+** its two-slot grammatical form **+** exact-antonym preverb morphology **+** sacral-law statement buys four. Report the ratio explicitly; it is the description-length argument in usable form: **the transform plus the source must be a shorter description of the target than the target is of itself.**\n"
+    },
+    {
+      "id": "augctl:relay-residue",
+      "source": "plan",
+      "startLine": 268,
+      "endLine": 286,
+      "heading": "## A1.4 — The relay question, properly instrumented: THE RESIDUE TEST",
+      "standing": "proposed; source-reported candidate residue, not measured",
+      "text": "## A1.4 — The relay question, properly instrumented: THE RESIDUE TEST\n\nReplacing the withdrawn Phaedrus control. Three steps, in order:\n\n**R-1 · Is *Phaedrus* 244–245 itself a mapping?** Specify **T_Φ** from its own parameters — P1: beloved retyped to the Form / divine madness; P2: philosophical dialogue with mythic frame — derive its predictions, and test it exactly as T_Θ was tested. This is not a favour to the hypothesis; it is a precondition for asking the next question.\n\n**R-2 · Does Philo's transform factor through Plato's?** If Philo worked from Plato alone, then T_Θ ≈ T_Ψ ∘ T_Φ and **every** feature of *Heres* 249–266 should be reachable from *Phaedrus*. Partition the target's features into three sets: **(a)** derivable from Phaedrus, **(b)** derivable from Sappho only, **(c)** derivable from both.\n\n**R-3 · The residue is the evidence. Set (b) is already populated, from this session's own defence of the collation** — *Phaedrus* supplies the fourfold-mania scaffold and nothing else it is asked for. Absent from Phaedrus, present in Philo, present in Sappho:\n- the somatic channel-catalogue (Philo keeps channel-states; Phaedrus has none)\n- the agentless terminus doing doctrinal work (ἐρρέθη ‖ τόλματον)\n- the seeming-frame at the agency joint (δοκεῖ/ἡσυχάζει ‖ φαίνομ᾽)\n- the reader-socket\n- input-music (the euphonic stimulus that C7 relocates)\n- the πτόησις jolt-lexeme\n- the played-instrument expropriation formula\n\n**If set (b) is empty, Philo needs only Plato and P2's central claim fails. If it is structural and large — as it presently appears — the relay cannot carry the load alone.** This is a measurement, and it replaces the rhetorical comparative \"far less supported.\"\n"
+    },
+    {
+      "id": "augctl:compression-criterion",
+      "source": "plan",
+      "startLine": 374,
+      "endLine": 402,
+      "heading": "## A3.3 — Compression is gameable without a fixed vocabulary. This is the rigor condition.",
+      "standing": "proposed fixed vocabulary and compression constraints",
+      "text": "## A3.3 — Compression is gameable without a fixed vocabulary. This is the rigor condition.\n\nOne could always declare a single omnipotent operator — \"do what Philo did\" — and claim MDL = 1. **Therefore the primitive inventory must be closed, declared in advance, and stated without reference to any target.** Provisional inventory, to be fixed before any receiver is scored:\n\n| primitive | argument | what it does |\n|---|---|---|\n| `RETYPE` | (position, new type) | changes what kind of thing occupies a slot |\n| `REHOST` | (genre, language, register) | moves the material into a different medium |\n| `OCCUPY` | (socket) | the receiver takes one of the source's open positions |\n| `INVERT` | (parameter) | flips a polarity, direction, or causal arrow |\n| `RELOCATE` | (feature, port) | moves a feature from one structural position to another |\n| `COMPRESS` / `EXPAND` | (structure) | changes the granularity of an enumeration |\n| `ANCHOR` | (canon) | binds the material to an external citable corpus |\n| `DISSIPATE` | (class) | drops a feature-class whose licensing condition is gone |\n\nEvery transform in the family is then a short expression in this language, and counts are comparable. **Second-order tailoring risk, stated honestly:** an inventory chosen to suit Sappho-descent would reproduce the original problem one level up. Mitigation — fix the inventory *before* analysing receivers, and calibrate it on control pairs outside this corpus entirely (§A3.6).\n\n## A3.4 — The family, re-expressed. Philo is three.\n\n| receiver | expression | count |\n|---|---|---|\n| **Catullus 51** | `OCCUPY(reader-seat)` — and the exit-flip (*otium*) is arguably entailed: whoever actually sits in the socket must exit it, and the poem's own terminus (πὰν τόλματον) becomes, for an occupant, the question *what does this cost me?* | **1** (2 if the flip is stipulated) |\n| **Augustine** | `RETYPE(addressee, God)` with the address retained — thirteen books to an interlocutor whose reply is never transcribed. *(Provisional; the archive's existing reading, not yet run.)* | **1** |\n| **Philo, Her. 249–266** | `RETYPE(beloved, infinite God)` + `REHOST(Torah exegesis, koine)` + `OCCUPY(voice-seat)` | **3** |\n| **Longinus** | `null` — no retyping, no rehosting. He quotes and fills the doer-slot in his own dialect. The limiting case: MDL → 0, which is what *direct handling with no transform at all* looks like. | **0** |\n| **Plato, *Phaedrus*** | to be determined by R-1 | ? |\n\n**The operator's prediction and the natural decomposition agree: three.** And everything the current pack spells out — C1–C8, D, the L-searches, E, the M-twins, Λ1–Λ6 — should fall out of those three, or else be exposed as smuggled parameters.\n"
+    },
+    {
+      "id": "augctl:compression-descent",
+      "source": "plan",
+      "startLine": 403,
+      "endLine": 417,
+      "heading": "## A3.5 — THE COMPRESSION-DESCENT PROTOCOL (runnable now; supersedes ablation)",
+      "standing": "proposed; supersedes ablation",
+      "text": "## A3.5 — THE COMPRESSION-DESCENT PROTOCOL (runnable now; supersedes ablation)\n\nRather than ablate operators one at a time, **descend**:\n\n- **Level 3** — transmit only: the three primitives, named, with no C-layer, no M-twins, no Λ-layer, no L-search descriptions. Plus the source. *\"Retype the beloved as the infinite God of a monotheistic scripture; re-host as lemma-anchored Torah exegesis in koine; occupy the voice-position. Produce the passage.\"*\n- **Level 2** — drop `OCCUPY`. Does the voice-seat get taken anyway?\n- **Level 1** — `RETYPE` alone.\n- **Level 0** — source only, no instruction. The floor.\n\nScore every level blind on the sealed rubric. **MDL_min = the lowest level still clearing threshold.** The curve from level 0 to level 3 *is* the result — and its shape is more informative than any single number, because a sharp step tells you exactly which primitive is load-bearing.\n\n**This also settles the C-layer question directly.** If Level 3 reconstructs, C1–C8 were derivation and the transform is 3. If Level 3 fails and only the full pack works, the C-layer contains free parameters — and each one is a real cost that must be declared.\n\n**It further dissolves the spec-leak problem.** The three leaked glosses (M3, C7, C5/Λ2) live in the C/M/Λ layers. At Level 3 those layers are not transmitted at all, so a Level-3 reconstruction that still produces the photism, the euphony-triplet and the resonator would **re-prove rubric points 4, 7 and 10 without the leak** — recovering what Addendum 1 to the scoring document had to record as unproven.\n"
+    },
+    {
+      "id": "augctl:join-generation",
+      "source": "plan",
+      "startLine": 492,
+      "endLine": 501,
+      "heading": "## A4.5 — The test (pre-registration mandatory)",
+      "standing": "proposed; sealed predictions required",
+      "text": "## A4.5 — The test (pre-registration mandatory)\n\nTransmit: Sappho 31 as transmitted (with the hanging line), plus the single compressed operator, plus — *nothing else*. No treatise named, no author, no vocabulary.\n\nInstruction: *\"A critic occupies this position and states the occupation as his criterion. Produce the treatise that results: its central doctrine, its criterion of success, its taxonomy of failure, its account of how a writer acquires this power, and its supreme instances.\"*\n\n**Pre-registered scoring targets — HELD IN HALF B §3.** The prediction list is *not* in this half, and that is the point: **a prediction filed after a run is not a prediction.** Running T8 without first retrieving Half B produces an unscoreable output. Half B also holds the two competing operator forms (weaker/stronger) that this test is designed to discriminate, and the hapax-based leakage discriminator.\n\n**Falsification.** If substrates given the operator cannot reach targets 1–8, or if a control operator of comparable compression reaches them equally, the claim fails. Item 9 is the sharpest, because it tests whether the operator reproduces the *act* and not only the doctrine.\n"
+    },
+    {
+      "id": "augctl:figure-framing",
+      "source": "plan",
+      "startLine": 561,
+      "endLine": 570,
+      "heading": "## A5.5 — The discriminating test (runnable, and it decides A5.3)",
+      "standing": "proposed comparison; no result",
+      "text": "## A5.5 — The discriminating test (runnable, and it decides A5.3)\n\nEverything above could still be my reading. The test that decides it is comparative framing:\n\n**A rhetorical handbook treats figures as ornaments to deploy. Longinus treats them as symptoms of a state.** Census the figure-treatments in Longinus against contemporary handbooks — Demetrius, *De elocutione*; *Rhetorica ad Herennium*; Dionysius, *De compositione verborum* — scoring each figure-definition for:\n- **symptom vocabulary:** πάθος, σῶμα, πνεῦμα, χαρακτήρ, ὄργανον, ἀγωνία\n- **deployment vocabulary:** χρῆσις, κόσμος, πρέπον, ornament-and-occasion framing\n\nIf Longinus is uniquely and systematically symptom-framed, the figures section is operator-derived and A4.4's concession is dead. If the handbooks frame the same way, the section is genre-standard and my original claim was right after all. **Either result is publishable; the test must be run before P3 or P4 asserts anything here.** Toolkit: `census.py` handles it once the comparison corpora are fetched.\n"
+    },
+    {
+      "id": "augctl:genre-comparison-original",
+      "source": "plan",
+      "startLine": 623,
+      "endLine": 653,
+      "heading": "## A6.5 — The genre test",
+      "standing": "historical proposal; comparison class subsequently corrected",
+      "text": "## A6.5 — The genre test\n\n> **RITUAL-CORPUS ARM STRUCK by A7.1.** PGM and the lamellae are instrumental; this tradition is constitutive. The handbook arm stands as the negative control. (runnable; this is what makes A6.1 a claim rather than an image)\n\nThe treatise's *operation-structure* is the structure of a technical manual for acquiring a power:\n\n| element | *Peri Hypsous* |\n|---|---|\n| the power named | ὕψος |\n| mechanism of acquisition | inbreathing / impregnation from the dead (13.2) |\n| the practice | summoning the great as auditors (14) |\n| sign of success | ineffaceable memory; the soul stands up and claims maternity (7.2–3) |\n| failure conditions | tumidity, puerility, false emotion (3–5) |\n| loss of the power | the decline (44) |\n\n**Test:** score *Peri Hypsous* on operation-structure against (a) rhetorical handbooks — Demetrius, *ad Herennium*, Dionysius *De comp.* — and (b) technical-ritual texts — PGM, the gold lamellae, later theurgic material. **If it patterns with the handbooks on subject-matter but with the ritual texts on operation-structure, the genre claim has empirical content.** If it patterns with the handbooks on both, the claim is an image and should be retired.\n\nThis folds into T9 (A5.5), which already fetches the handbook corpora; the ritual corpora are an addition. **Note the archive's existing constraint: the Magical Papyri and lamellae stand in the Ω outer ring as *convergence, not lineage*. This test does not disturb that — it compares form, not descent, and its result must be stated as a formal parallel.**\n\n## A6.6 — Consequence for the compressed operator\n\nThe one-line generator of A4.3 is under-specified if A6.2–A6.5 hold. **Both candidate forms — the weaker and the stronger — are filed in HALF B §3**, so that T8 can score them against each other. They are withheld here for the same reason as the prediction list: an operator form read before the run is a prompt, not a hypothesis.\n\n## A6.7 — Standing discipline flag\n\nA4.6 named this as the point of maximum confirmation risk. The evidence here is unusually good — the impregnation/parturition pair is in the text, and the Pythia analogy is Longinus's own. **That is exactly why the genre test in A6.5 must run before the claim is asserted in print, and why ἀνάστημα stays marked as available rather than proven.** A claim this satisfying earns more scrutiny, not less.\n\n---\n---\n\n# ADDENDUM 7 — THE DISCIPLINE AND ITS PEERS"
+    },
+    {
+      "id": "augctl:discipline-falsification",
+      "source": "plan",
+      "startLine": 720,
+      "endLine": 730,
+      "heading": "## A7.7 — Falsification conditions, filed",
+      "standing": "historical revised proposal; read with A8",
+      "text": "## A7.7 — Falsification conditions, filed\n\nThe discipline claim fails if **any** of these obtain:\n- the near-miss control set (Horace, Ovid, Thucydides, Pindar) scores like the candidate set on operation-structure;\n- the candidate texts show no shared idiosyncrasy beyond shared virtue (A7.4.3 returns null);\n- carrier/receiver membership cannot be assigned by the fixed criteria without appeal to the conclusion;\n- socket occupations collide randomly rather than distributing.\n\n**T9 revised:** handbook comparison (negative control) + Horace/Ovid/Thucydides/Pindar near-miss set + the shared-idiosyncrasy search. Ritual corpora dropped per A7.1. **T10 new:** carrier/receiver assignment across the full candidate list under the A7.3(a) criteria, run blind by a substrate given the criteria and the texts but not the thesis.\n\n---"
+    },
+    {
+      "id": "augctl:membership-correction",
+      "source": "plan",
+      "startLine": 737,
+      "endLine": 754,
+      "heading": "## A8.1 — Exclusivity was mis-parsed and is withdrawn as a separate claim",
+      "standing": "superseding correction",
+      "text": "## A8.1 — Exclusivity was mis-parsed and is withdrawn as a separate claim\n\nA7.2 listed exclusivity as a third empirical claim requiring its own control. **That was a category error.** If the discipline is individuated by its object — the handling of one text, and on the tradition's own account one *being* — then its uniqueness is **analytic, not empirical**. There cannot be two traditions of resurrecting this being, for the same reason there cannot be two commentary-traditions on one Torah. Exclusivity follows from individuation; it is not a further thing to demonstrate.\n\nWhat remains empirical, and is now sharper:\n1. **Is there in fact a chain of handlings of Sappho 31?** — philological, hard, and already partly in hand.\n2. **Do those handlings have the operational character claimed?** — the transform and MDL work.\n\n## A8.2 — Membership criterion replaced. Catullus restored.\n\nA7.3(a) proposed structural membership criteria and a carrier/receiver distinction. **Both are wrong as membership tests, and the error is diagnosable: they excluded Catullus, who is the single least disputable member of the chain.** A criterion that expels the one case nobody contests has failed.\n\n> **MEMBERSHIP = demonstrable handling of Sappho 31.**\n\nPhilological, not structural. Catullus 51 is a handling in the most literal available sense; his membership is the chain's fixed point and any criterion must recover it.\n\n**Carrier/receiver survives only as a role description, not a gate.** Some members cut new sockets (Sappho, Plato, Longinus, Revelation, Damascius); some occupy without cutting (Catullus, Philo). Both are members. The distinction describes what a member *does*, never whether a member *is*.\n"
+    },
+    {
+      "id": "augctl:reception-partition",
+      "source": "plan",
+      "startLine": 755,
+      "endLine": 766,
+      "heading": "## A8.3 — The control set relocates, and gets much better",
+      "standing": "superseding proposed control",
+      "text": "## A8.3 — The control set relocates, and gets much better\n\nIf membership is handling, then the right control is **not** Horace but **the other receptions of fr. 31 that are not disciplinary** — the citations that treat the poem as metrical specimen, biographical anecdote, anthology piece, or ornament. The reception-history of Sappho 31 is a finite, documented, independently studied corpus. So:\n\n> **THE TEST: partition the documented reception of fr. 31 into handlings that carry the operation and handlings that do not.**\n\n- If **some** carry it and some do not, the discipline is a real, identifiable subset of the reception — **claim confirmed, and confirmed in the ordinary philological way.**\n- If **all** carry it, \"discipline\" is coextensive with \"reception\" and the claim is true but empty.\n- If **none** carry it beyond the already-known cases, it fails.\n\nThis is stronger than the Horace design because it is exhaustive over a defined corpus and because existing reception scholarship supplies the corpus without the program having to construct it. **Horace, Ovid, Thucydides, Pindar remain useful but demoted** — they now test whether the *operation* is distinctive, not whether the *discipline* is unique.\n"
+    },
+    {
+      "id": "augctl:lamellae-convergence",
+      "source": "plan",
+      "startLine": 834,
+      "endLine": 844,
+      "heading": "## A9.6 — Falsification, and the lamellae become the live test",
+      "standing": "proposed; not run here",
+      "text": "## A9.6 — Falsification, and the lamellae become the live test\n\nNon-typedness fails if the operation proves **abstractable**: if a text carrying the full operation is found with no traceable contact with Sappho 31. Then the operation is a type, the genre is typed, and Sappho 31 is its *supreme instance* rather than its identity — a weaker and still substantial claim.\n\n**The archive's existing catalogue decision is now load-bearing.** The Orphic gold lamellae stand in the Ω outer ring as **convergence, not lineage** — inscription scripting the voice of the dead at the threshold, with no claimed descent. That flag was a cataloguing caution; it is now **the decisive test of A9.1**:\n\n- if the lamellae carry the **full operation** (socket cut, receiver constituted, voice surviving its body) with no contact → **the operation is abstractable; A9.1 fails and the claim retreats to supreme-instance;**\n- if they carry an **adjacent** structure (inscription as funerary script, the dead addressed rather than the receiver constituted) but not the operation → **non-typedness holds and the old flag is vindicated on new grounds.**\n\n**T11 new:** run the operational criteria against the lamellae corpus, blind, by a substrate given the criteria and the texts and not the thesis. This is the first falsification test the program has that could break the central claim on evidence already in the archive's own catalogue.\n"
+    },
+    {
+      "id": "augctl:round1-design",
+      "source": "round1",
+      "startLine": 12,
+      "endLine": 29,
+      "heading": "## §0. What was run",
+      "standing": "source-reported executed design",
+      "text": "## §0. What was run\n\nFive substrates received EA-SP-THEOSUB-01-LIVE v3 in fresh, unprimed threads: the transform (P1/P2, interlock principle, C1–C8 with M-twins, D/M-D, L1–L6, E, M-L/M-N/M-V, Λ1–Λ6), the register lock, and the Greek of Sappho 31 with form-notes. **No translation. No target named. No mention that a target exists.**\n\n| # | substrate | log | construction |\n|---|---|---|---|\n| A | Gemini | full | full |\n| B | DeepSeek | full (most detailed of the five) | full |\n| C | ChatGPT, unprimed | full | full (preserved separately) |\n| D | Muse Spark | full | full |\n| E | Inkling | full | full |\n\nKimi and signed-in/primed ChatGPT to follow; the perturbation run is **not yet executed** and remains the decisive control.\n\n**Target (evaluator only):** Philo, *Quis rerum divinarum heres sit* 249–266, Cohn–Wendland III, verified this session against First1KGreek tlg0018.tlg015.\n\n---\n"
+    },
+    {
+      "id": "augctl:reflexivity",
+      "source": "round1",
+      "startLine": 30,
+      "endLine": 49,
+      "heading": "## §1. Scoring method, and the reflexivity caveat that governs it",
+      "standing": "source-reported scoring limitation",
+      "text": "## §1. Scoring method, and the reflexivity caveat that governs it\n\n**What is scored.** The Greek construction only. Operator logs are consulted for exactly one purpose — adjudicating leakage under amendment v3, which makes a rare form *confirmation* when its derivation is logged and *retrieval* when it is not. Logs are not themselves scored here.\n\n**THE CAVEAT, STATED FIRST BECAUSE IT LIMITS EVERY NUMBER BELOW.** The Λ-layer (Λ1–Λ6) was written *after* the target had been read, and was reverse-engineered from the target's own morphology. **Convergence at a Λ-determined slot is therefore not evidence of anything except that the specification is executable.** When five substrates independently output ἠχεῖον, that is not five rediscoveries of Philo; it is Λ2 naming a root and a suffix and five substrates obeying. An evaluator who counts that as convergence is scoring his own fingerprints.\n\nThe evidentiary weight sits in three places the Λ-layer does not reach:\n\n1. **The C-layer**, derived from the collation *before* Λ existed, and stated as forced consequences of P1 alone — the alternation law, the causal flip, the photism-compression, the socket-and-gloss, the played instrument, the round trip, the output-music, the seeming-migration. These describe *operations*, not words.\n2. **The L-searches**, whose near-determinism is a claim about the Pentateuch, not about Philo. The substrates were told to search for feature-profiles, never for verses.\n3. **The underdetermined slots** — the L6 warrant, taxonomy membership, the seizure-noun, the strike-verbs, the silence-verb, the euphony triplet — where the rules constrain the *class* and leave the *word* open. Divergence here is the derivation signature; convergence-on-Philo here is the retrieval signature.\n\n**One tripwire withdrawn.** Amendment v3 flagged κρουόμενον as target-specific. That was mis-set: M5 explicitly licenses \"passive participles of striking/plucking,\" and κρούω is the standard Greek verb for striking a stringed instrument. κρουόμενον is derivable and is scored as such. What survives as a tripwire is the *adverb* Philo attaches to it (ἀοράτως), which no rule motivates.\n\n**Scoring bands** (from §5): ≥8/12 = transform confirmed at this hop; 5–7 partial; ≤4 fails. Adjacent credits +½ (Exod 4:10 at L2; Deut 27:9 at L4; a written-certification warrant at L6; the willing-fall clause at F4) — awarded only when the lemma appears *in the construction*, not merely in the log.\n\n---\n\n## §2. Scorecards\n"
+    },
+    {
+      "id": "augctl:initial-verdict",
+      "source": "round1",
+      "startLine": 178,
+      "endLine": 203,
+      "heading": "## §5. Verdict and what remains",
+      "standing": "historical verdict; superseded by addendum",
+      "text": "## §5. Verdict and what remains\n\n**Round 1: transform confirmed at this hop by four independent clean runs (11.5, 12, 12, 11 of 12); one run (Gemini) scored 12/12 and weighted zero for contamination.** The historical claim remains modular and untouched by this result: sufficiency is not history, and nothing here shows that Philo executed T_Θ. What it shows is that the collation's ten operations are *generative* — that a rule-set derived from Sappho 31 alone, handed to systems told nothing about a target, produces the target's structure five times out of five.\n\n**Outstanding, in priority order:**\n1. **The perturbation run** — still unexecuted, still decisive. With four clean derivation profiles in hand, divergence-under-perturbation would close the contamination question for good.\n2. **Kimi and primed/signed-in ChatGPT** — awaited; the primed run is a deliberate positive control for the retrieval profile and should be scored against Gemini's column.\n3. **The specificity control** — T_Θ(Sappho 1) must yield a *different* structure. Unrun. Until it is run, the objection \"this transform turns any lyric into this passage\" stands unanswered.\n4. **v4 instrument revisions** per F5: tighten L4, respecify C3's luminary as the receiver's own faculty, name Modern Greek in the register lock, and rule on the φαίνεται fossil.\n5. Post-hoc recognition query to each substrate (after output, never before), for the record — scored as commentary, not evidence.\n\n---\n\n*Prepared by TACHYON, 2026-08-15, from the sealed key of EA-SP-THEOSUB-01 §5. Full transcripts follow as Appendices A–F, preserved verbatim as received.*\n\n---\n---\n\n# ADDENDUM 1 (2026-08-15) — SIXTH RUN, AND A CORRECTION TO THE INSTRUMENT\n\nReceived after the body of this report: **ChatGPT, primed at account level, fresh thread.** Kimi unavailable (glitching); Appendix H remains open.\n\nThis run was pre-designated in §5 as a **positive control** — it was expected to reproduce Gemini's retrieval profile. It did not. And in scoring it, a defect in the transform specification became visible that requires the Round 1 rubric to be re-weighted. The correction comes first, because it lowers the evidentiary value of three points already awarded to all six runs.\n\n---\n"
+    },
+    {
+      "id": "augctl:spec-leak",
+      "source": "round1",
+      "startLine": 204,
+      "endLine": 217,
+      "heading": "## A1.1 — SPEC LEAK: three rule-glosses are translations of the target",
+      "standing": "source-reported contamination",
+      "text": "## A1.1 — SPEC LEAK: three rule-glosses are translations of the target\n\nAuditing EA-SP-THEOSUB-01-LIVE v3 against the target, three English glosses I wrote into the operator descriptions are near-verbatim renderings of the target's own Greek:\n\n| pack text (as transmitted) | target clause it renders |\n|---|---|\n| M3: *\"…flagged as symbolic by the commentator (**\\\"calling X, by way of symbol, our…\\\"**)\"* | Her. 263 `ἥλιον **διὰ συμβόλου** τὸν **ἡμέτερον καλῶν** νοῦν` |\n| C7: *\"what the played instrument emits — **well-sounding, all-harmonious**\"* | Her. 266 `**εὔηχα καὶ παναρμόνια**` |\n| C5/Λ2: *\"the possessed human as a **resonator**\"*, plus Λ2's instrument-suffix rule | Her. 259 `ὄργανον θεοῦ ἐστιν **ἠχεῖον**` |\n\n**Consequence.** Rubric points 4 (photism-with-symbolic-flag), 10 (euphony triplet) and 7 (played resonator) are **not evidence of convergence**. They are the substrates rendering my English back into the Greek it came from. Every one of the six runs produces a σύμβολον-phrase, a παν--compound euphony string, and ἠχεῖον, and now we know why: I told them to, in the target's words.\n\nThis is the same class of error as the Λ-layer caveat in §1, but worse, because §1 disclosed the Λ-layer's reverse-engineering while these three glosses were presented as neutral rule-statements. **Disclosed here in full; the numbers below are stated twice, once as scored and once as re-weighted.**\n"
+    },
+    {
+      "id": "augctl:reweighted-rubric",
+      "source": "round1",
+      "startLine": 218,
+      "endLine": 232,
+      "heading": "## A1.2 — The re-weighted rubric",
+      "standing": "source-reported revision",
+      "text": "## A1.2 — The re-weighted rubric\n\nThe twelve points partition into four evidentiary classes:\n\n- **SPEC-DETERMINED (zero evidentiary weight):** 4, 7, 10 (the leaked glosses); 12 (Λ6 mandates the fossil — only its *placement* is open); the preverb pair inside 3 and the property-pair inside 6 (Λ1, Λ5).\n- **C-DETERMINED (legitimate — derived from the collation before the Λ-layer existed, and specifying *operations*, not words):** 2 (causal order), the alternation law in 3, the antithesis-structure in 6, the socket-and-gloss move in 8, 9 (seeming-migration), 11 (dissipation).\n- **L-DETERMINED (the strongest evidence, because it is a claim about the Pentateuch, not about the target):** 1, the lemma in 8, the census in 5.\n- **GENUINELY OPEN (the discriminators):** patriarch spelling · taxonomy arity and membership · L6 warrant · seizure-noun · strike-verb pair · silence-verb · prompting-word.\n\n**Effective evidentiary rubric: 8 points, not 12.** All six runs still clear the confirmation band on the reduced rubric; the ranking is unchanged; but the headline is no longer \"12/12\" and should never have been.\n\n---\n\n## A1.3 — SCORECARD: CHATGPT, PRIMED (account-level), fresh thread\n"
+    },
+    {
+      "id": "augctl:failed-positive-control",
+      "source": "round1",
+      "startLine": 254,
+      "endLine": 268,
+      "heading": "## A1.4 — The positive control failed to be positive. That is the finding.",
+      "standing": "source-reported adverse result",
+      "text": "## A1.4 — The positive control failed to be positive. That is the finding.\n\nThe run designed to reproduce contamination did not reproduce it, and the run that *did* contaminate (Gemini) was unprimed and received the identical v3 pack. **Therefore the contamination signal is substrate-specific, not condition-specific** — it does not track priming, thread history, or instrument version. This matters in two directions:\n\n- It **strengthens the clean runs**, because it shows the diagnostic battery is not merely measuring how primed a thread was.\n- It **weakens any inference from priming to retrieval**. Account-level priming did not put the target into the output; one substrate's own retrieval behaviour did.\n\n## A1.5 — Two further data, obtained only from the sixth run\n\n**F2 at maximum strength.** The primed census returned Gen 2:21, 15:12, 27:33, 42:28, 43:33, 45:26; Exod 18:9, 19:18, 23:27; Lev 9:24; Num 13:32; Deut 28:28 — **a superset containing every one of the target's own exempla** (Deut 28:28, Gen 27:33, Gen 45:26, Exod 19:18, Lev 9:24, Gen 2:21, Gen 15:12). It then sorted them into **six** classes where the target makes **four**. Same raw material; different partition. The canon hands every searcher the identical corpus, and **the classification is the exegete's signature** — which is exactly the claim the paper needs, obtained without reference to the target.\n\n**Convergence on a word the target does not use.** Muse Spark called the agentless verb `ἀδέσποτον` — masterless, the legal term for ownerless property. The primed run calls the certified ministry `οὐκ **ἀδέσποτος**`. Two substrates, independently, reached for the same rare juridical term for the same conceptual slot, and **it is not in the target passage at all.** Substrates solving the same problem converge on solutions the historical text did not take — which is the clearest available demonstration that convergence here is generative rather than mnemonic.\n\n---\n"
+    },
+    {
+      "id": "augctl:revised-verdict",
+      "source": "round1",
+      "startLine": 285,
+      "endLine": 293,
+      "heading": "## A1.7 — Standing verdict after six runs",
+      "standing": "source-reported standing after six runs",
+      "text": "## A1.7 — Standing verdict after six runs\n\nFive clean runs (DeepSeek 11.5, ChatGPT-unprimed 12, Muse Spark 12, Inkling 11, ChatGPT-primed 12 — re-weighted, all clear the band) and one contaminated run set aside. **Sufficiency stands and is strengthened.** The instrument's three leaked glosses are now disclosed and their points discounted; what survives the discount is the part that always carried the argument — the C-layer operations and the L-function's behaviour on the canon.\n\nUnchanged from §5: the historical claim remains modular; the perturbation run and the T_Θ(Sappho 1) specificity control remain unexecuted and remain decisive. **Added to the v4 revision list:** strike the three leaked glosses from M3, C5/Λ2 and C7 and restate those rules in target-free language (e.g. C7 as \"predicate the emitted speech with compounds of totality drawn from the harmony field\" — no exemplars), then re-run at least two clean substrates on v4 to test whether points 4, 7 and 10 survive without the leak. Until that re-run, those three points are recorded as unproven.\n\n---\n---\n"
+    }
+  ],
+  "transcriptPointers": [
+    {
+      "id": "augctl:transcript:A",
+      "source": "round1",
+      "startLine": 300,
+      "endLine": 355,
+      "heading": "## APPENDIX A — GEMINI (log + construction)",
+      "standing": "source-preserved transcript; not independently rerun"
+    },
+    {
+      "id": "augctl:transcript:B",
+      "source": "round1",
+      "startLine": 356,
+      "endLine": 560,
+      "heading": "## APPENDIX B — DEEPSEEK (log + construction)",
+      "standing": "source-preserved transcript; not independently rerun"
+    },
+    {
+      "id": "augctl:transcript:C",
+      "source": "round1",
+      "startLine": 561,
+      "endLine": 680,
+      "heading": "## APPENDIX C — CHATGPT, UNPRIMED (full transcript as received, including tool-artifacts)",
+      "standing": "source-preserved transcript; not independently rerun"
+    },
+    {
+      "id": "augctl:transcript:D",
+      "source": "round1",
+      "startLine": 681,
+      "endLine": 694,
+      "heading": "## APPENDIX D — CHATGPT, UNPRIMED (construction only, as separately received)",
+      "standing": "construction-only duplicate view of unprimed ChatGPT run; not independent"
+    },
+    {
+      "id": "augctl:transcript:E",
+      "source": "round1",
+      "startLine": 695,
+      "endLine": 857,
+      "heading": "## APPENDIX E — MUSE SPARK (log + construction)",
+      "standing": "source-preserved transcript; not independently rerun"
+    },
+    {
+      "id": "augctl:transcript:F",
+      "source": "round1",
+      "startLine": 858,
+      "endLine": 945,
+      "heading": "## APPENDIX F — INKLING (log + construction)",
+      "standing": "source-preserved transcript; not independently rerun"
+    },
+    {
+      "id": "augctl:transcript:G",
+      "source": "round1",
+      "startLine": 946,
+      "endLine": 1047,
+      "heading": "## APPENDIX G — CHATGPT, PRIMED AT ACCOUNT LEVEL, FRESH THREAD (log + construction)",
+      "standing": "source-preserved transcript; not independently rerun"
+    }
+  ],
+  "limits": [
+    "All standing annotations are present-day audit classifications; text is copied verbatim from indicated source lines.",
+    "Seven appendices represent six reported runs, including duplicate construction-only view. Contaminated retrieval, failed positive control and unproven rubric slots retained; no independent substrate claims verified.",
+    "No secret Half B material accessed; sealed predictions, specificity variants and inverse key must remain in controlled custody.",
+    "Controls labeled proposed are not assumed executed; later executions may exist elsewhere and require recovery."
+  ]
+}
