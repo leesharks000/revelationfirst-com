@@ -1,0 +1,5546 @@
+{
+ "Corinth": {
+  "links": 211,
+  "into_letters": {
+   "Sardis": 5,
+   "Thyatira": 17,
+   "Pergamum": 8,
+   "Philadelphia": 11,
+   "Ephesus": 4,
+   "Smyrna": 7
+  },
+  "enrichment_in_church_maps": {
+   "Ephesus": 1.09,
+   "Smyrna": 1.42,
+   "Pergamum": 1.6,
+   "Thyatira": 1.54,
+   "Sardis": 1.18,
+   "Philadelphia": 1.3,
+   "Laodicea": 1.28
+  },
+  "section_counts": {
+   "2–3 letters": 52,
+   "1 prologue, vision": 16,
+   "19:11–20 rider, thousand years, judgment": 7,
+   "6–8:5 seals": 18,
+   "4–5 throne, scroll": 10,
+   "15–16 bowls": 5,
+   "17–19:10 Babylon": 33,
+   "22:6–21 close": 3,
+   "8:6–11 trumpets": 26,
+   "12–14 woman, beasts, Lamb": 27,
+   "21–22:5 new Jerusalem": 14
+  },
+  "section_enrichment": {
+   "1 prologue, vision": 1.54,
+   "2–3 letters": 1.96,
+   "4–5 throne, scroll": 0.77,
+   "6–8:5 seals": 0.89,
+   "8:6–11 trumpets": 0.85,
+   "12–14 woman, beasts, Lamb": 0.93,
+   "15–16 bowls": 0.33,
+   "17–19:10 Babylon": 1.22,
+   "19:11–20 rider, thousand years, judgment": 0.52,
+   "21–22:5 new Jerusalem": 0.84,
+   "22:6–21 close": 0.36
+  },
+  "all_links": [
+   {
+    "src": "1CO 1:2",
+    "rev": "3:1",
+    "shared_lemmas": 2,
+    "score": 31.9,
+    "lemmas": [
+     "ἐκκλησία",
+     "ὄνομα"
+    ]
+   },
+   {
+    "src": "1CO 1:3",
+    "rev": "1:4",
+    "shared_lemmas": 2,
+    "score": 6.1,
+    "lemmas": [
+     "εἰρήνη",
+     "χάρις"
+    ]
+   },
+   {
+    "src": "1CO 1:9",
+    "rev": "19:11",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "καλέω",
+     "πιστός"
+    ]
+   },
+   {
+    "src": "1CO 1:16",
+    "rev": "2:24",
+    "shared_lemmas": 2,
+    "score": 19.9,
+    "lemmas": [
+     "λοιπός",
+     "ἄλλος"
+    ]
+   },
+   {
+    "src": "1CO 1:20",
+    "rev": "7:12",
+    "shared_lemmas": 2,
+    "score": 19.5,
+    "lemmas": [
+     "αἰών",
+     "σοφία"
+    ]
+   },
+   {
+    "src": "1CO 1:24",
+    "rev": "7:12",
+    "shared_lemmas": 2,
+    "score": 18.5,
+    "lemmas": [
+     "δύναμις",
+     "σοφία"
+    ]
+   },
+   {
+    "src": "1CO 2:4",
+    "rev": "5:12",
+    "shared_lemmas": 2,
+    "score": 7.0,
+    "lemmas": [
+     "δύναμις",
+     "σοφία"
+    ]
+   },
+   {
+    "src": "1CO 2:5",
+    "rev": "5:12",
+    "shared_lemmas": 2,
+    "score": 19.2,
+    "lemmas": [
+     "δύναμις",
+     "σοφία"
+    ]
+   },
+   {
+    "src": "1CO 2:6",
+    "rev": "7:12",
+    "shared_lemmas": 2,
+    "score": 7.6,
+    "lemmas": [
+     "αἰών",
+     "σοφία"
+    ]
+   },
+   {
+    "src": "1CO 2:7",
+    "rev": "7:12",
+    "shared_lemmas": 3,
+    "score": 38.1,
+    "lemmas": [
+     "αἰών",
+     "δόξα",
+     "σοφία"
+    ]
+   },
+   {
+    "src": "1CO 2:8",
+    "rev": "15:8",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "δόξα",
+     "οὐδείς"
+    ]
+   },
+   {
+    "src": "1CO 2:9",
+    "rev": "17:8",
+    "shared_lemmas": 2,
+    "score": 36.7,
+    "lemmas": [
+     "γράφω",
+     "ἀναβαίνω"
+    ]
+   },
+   {
+    "src": "1CO 2:11",
+    "rev": "2:17",
+    "shared_lemmas": 2,
+    "score": 35.4,
+    "lemmas": [
+     "οἶδα",
+     "οὐδείς"
+    ]
+   },
+   {
+    "src": "1CO 2:12",
+    "rev": "2:17",
+    "shared_lemmas": 2,
+    "score": 19.3,
+    "lemmas": [
+     "λαμβάνω",
+     "οἶδα"
+    ]
+   },
+   {
+    "src": "1CO 3:8",
+    "rev": "22:12",
+    "shared_lemmas": 2,
+    "score": 21.7,
+    "lemmas": [
+     "μισθός",
+     "ἕκαστος"
+    ]
+   },
+   {
+    "src": "1CO 3:10",
+    "rev": "11:9",
+    "shared_lemmas": 2,
+    "score": 7.4,
+    "lemmas": [
+     "βλέπω",
+     "τίθημι"
+    ]
+   },
+   {
+    "src": "1CO 3:11",
+    "rev": "3:8",
+    "shared_lemmas": 2,
+    "score": 5.5,
+    "lemmas": [
+     "δύναμαι",
+     "οὐδείς"
+    ]
+   },
+   {
+    "src": "1CO 3:12",
+    "rev": "18:12",
+    "shared_lemmas": 3,
+    "score": 23.8,
+    "lemmas": [
+     "λίθος",
+     "ξύλον",
+     "τίμιος"
+    ]
+   },
+   {
+    "src": "1CO 3:13",
+    "rev": "2:23",
+    "shared_lemmas": 2,
+    "score": 18.3,
+    "lemmas": [
+     "ἔργον",
+     "ἕκαστος"
+    ]
+   },
+   {
+    "src": "1CO 3:14",
+    "rev": "22:12",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "μισθός",
+     "ἔργον"
+    ]
+   },
+   {
+    "src": "1CO 3:15",
+    "rev": "9:17",
+    "shared_lemmas": 2,
+    "score": 7.4,
+    "lemmas": [
+     "οὕτω",
+     "πῦρ"
+    ]
+   },
+   {
+    "src": "1CO 3:17",
+    "rev": "11:2",
+    "shared_lemmas": 2,
+    "score": 7.6,
+    "lemmas": [
+     "ναός",
+     "ἅγιος"
+    ]
+   },
+   {
+    "src": "1CO 3:19",
+    "rev": "17:8",
+    "shared_lemmas": 2,
+    "score": 17.3,
+    "lemmas": [
+     "γράφω",
+     "κόσμος"
+    ]
+   },
+   {
+    "src": "1CO 3:22",
+    "rev": "17:8",
+    "shared_lemmas": 3,
+    "score": 21.7,
+    "lemmas": [
+     "ζωή",
+     "κόσμος",
+     "μέλλω"
+    ]
+   },
+   {
+    "src": "1CO 4:2",
+    "rev": "3:2",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "εὑρίσκω",
+     "λοιπός"
+    ]
+   },
+   {
+    "src": "1CO 4:5",
+    "rev": "11:18",
+    "shared_lemmas": 2,
+    "score": 22.4,
+    "lemmas": [
+     "καιρός",
+     "κρίνω"
+    ]
+   },
+   {
+    "src": "1CO 4:9",
+    "rev": "15:1",
+    "shared_lemmas": 2,
+    "score": 20.4,
+    "lemmas": [
+     "ἄγγελος",
+     "ἔσχατος"
+    ]
+   },
+   {
+    "src": "1CO 4:11",
+    "rev": "7:16",
+    "shared_lemmas": 2,
+    "score": 6.8,
+    "lemmas": [
+     "διψάω",
+     "πεινάω"
+    ]
+   },
+   {
+    "src": "1CO 4:17",
+    "rev": "2:23",
+    "shared_lemmas": 2,
+    "score": 34.5,
+    "lemmas": [
+     "τέκνον",
+     "ἐκκλησία"
+    ]
+   },
+   {
+    "src": "1CO 4:20",
+    "rev": "12:10",
+    "shared_lemmas": 2,
+    "score": 17.6,
+    "lemmas": [
+     "βασιλεία",
+     "δύναμις"
+    ]
+   },
+   {
+    "src": "1CO 5:1",
+    "rev": "17:4",
+    "shared_lemmas": 2,
+    "score": 20.4,
+    "lemmas": [
+     "γυνή",
+     "πορνεία"
+    ]
+   },
+   {
+    "src": "1CO 5:4",
+    "rev": "3:8",
+    "shared_lemmas": 2,
+    "score": 6.9,
+    "lemmas": [
+     "δύναμις",
+     "ὄνομα"
+    ]
+   },
+   {
+    "src": "1CO 5:6",
+    "rev": "3:8",
+    "shared_lemmas": 2,
+    "score": 17.9,
+    "lemmas": [
+     "μικρός",
+     "οἶδα"
+    ]
+   },
+   {
+    "src": "1CO 5:10",
+    "rev": "21:8",
+    "shared_lemmas": 2,
+    "score": 7.2,
+    "lemmas": [
+     "εἰδωλολάτρης",
+     "πόρνος"
+    ]
+   },
+   {
+    "src": "1CO 5:11",
+    "rev": "21:8",
+    "shared_lemmas": 2,
+    "score": 22.9,
+    "lemmas": [
+     "εἰδωλολάτρης",
+     "πόρνος"
+    ]
+   },
+   {
+    "src": "1CO 6:1",
+    "rev": "6:10",
+    "shared_lemmas": 2,
+    "score": 7.4,
+    "lemmas": [
+     "κρίνω",
+     "ἅγιος"
+    ]
+   },
+   {
+    "src": "1CO 6:2",
+    "rev": "6:10",
+    "shared_lemmas": 2,
+    "score": 19.0,
+    "lemmas": [
+     "κρίνω",
+     "ἅγιος"
+    ]
+   },
+   {
+    "src": "1CO 6:3",
+    "rev": "16:5",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "κρίνω",
+     "ἄγγελος"
+    ]
+   },
+   {
+    "src": "1CO 6:5",
+    "rev": "3:8",
+    "shared_lemmas": 2,
+    "score": 5.5,
+    "lemmas": [
+     "δύναμαι",
+     "οὐδείς"
+    ]
+   },
+   {
+    "src": "1CO 6:9",
+    "rev": "21:8",
+    "shared_lemmas": 2,
+    "score": 7.2,
+    "lemmas": [
+     "εἰδωλολάτρης",
+     "πόρνος"
+    ]
+   },
+   {
+    "src": "1CO 6:16",
+    "rev": "17:1",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "εἷς",
+     "πόρνη"
+    ]
+   },
+   {
+    "src": "1CO 6:18",
+    "rev": "18:3",
+    "shared_lemmas": 2,
+    "score": 23.5,
+    "lemmas": [
+     "πορνεία",
+     "πορνεύω"
+    ]
+   },
+   {
+    "src": "1CO 6:19",
+    "rev": "11:2",
+    "shared_lemmas": 2,
+    "score": 7.6,
+    "lemmas": [
+     "ναός",
+     "ἅγιος"
+    ]
+   },
+   {
+    "src": "1CO 7:2",
+    "rev": "17:4",
+    "shared_lemmas": 2,
+    "score": 20.4,
+    "lemmas": [
+     "γυνή",
+     "πορνεία"
+    ]
+   },
+   {
+    "src": "1CO 7:7",
+    "rev": "11:5",
+    "shared_lemmas": 2,
+    "score": 6.7,
+    "lemmas": [
+     "θέλω",
+     "οὕτω"
+    ]
+   },
+   {
+    "src": "1CO 7:11",
+    "rev": "2:20",
+    "shared_lemmas": 2,
+    "score": 6.7,
+    "lemmas": [
+     "γυνή",
+     "ἀφίημι"
+    ]
+   },
+   {
+    "src": "1CO 7:12",
+    "rev": "2:20",
+    "shared_lemmas": 2,
+    "score": 32.6,
+    "lemmas": [
+     "γυνή",
+     "ἀφίημι"
+    ]
+   },
+   {
+    "src": "1CO 7:13",
+    "rev": "2:20",
+    "shared_lemmas": 2,
+    "score": 18.7,
+    "lemmas": [
+     "γυνή",
+     "ἀφίημι"
+    ]
+   },
+   {
+    "src": "1CO 7:14",
+    "rev": "17:4",
+    "shared_lemmas": 2,
+    "score": 19.6,
+    "lemmas": [
+     "γυνή",
+     "ἀκάθαρτος"
+    ]
+   },
+   {
+    "src": "1CO 7:15",
+    "rev": "1:9",
+    "shared_lemmas": 2,
+    "score": 17.7,
+    "lemmas": [
+     "καλέω",
+     "ἀδελφός"
+    ]
+   },
+   {
+    "src": "1CO 7:17",
+    "rev": "2:23",
+    "shared_lemmas": 2,
+    "score": 20.6,
+    "lemmas": [
+     "ἐκκλησία",
+     "ἕκαστος"
+    ]
+   },
+   {
+    "src": "1CO 7:21",
+    "rev": "6:15",
+    "shared_lemmas": 2,
+    "score": 6.6,
+    "lemmas": [
+     "δοῦλος (II)",
+     "ἐλεύθερος"
+    ]
+   },
+   {
+    "src": "1CO 7:22",
+    "rev": "6:15",
+    "shared_lemmas": 2,
+    "score": 6.6,
+    "lemmas": [
+     "δοῦλος (II)",
+     "ἐλεύθερος"
+    ]
+   },
+   {
+    "src": "1CO 7:24",
+    "rev": "1:9",
+    "shared_lemmas": 2,
+    "score": 17.7,
+    "lemmas": [
+     "καλέω",
+     "ἀδελφός"
+    ]
+   },
+   {
+    "src": "1CO 7:27",
+    "rev": "9:14",
+    "shared_lemmas": 2,
+    "score": 6.7,
+    "lemmas": [
+     "δέω",
+     "λύω"
+    ]
+   },
+   {
+    "src": "1CO 7:29",
+    "rev": "12:17",
+    "shared_lemmas": 2,
+    "score": 19.9,
+    "lemmas": [
+     "γυνή",
+     "λοιπός"
+    ]
+   },
+   {
+    "src": "1CO 7:30",
+    "rev": "18:11",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "κλαίω",
+     "ἀγοράζω"
+    ]
+   },
+   {
+    "src": "1CO 7:34",
+    "rev": "14:4",
+    "shared_lemmas": 2,
+    "score": 20.3,
+    "lemmas": [
+     "γυνή",
+     "παρθένος"
+    ]
+   },
+   {
+    "src": "1CO 7:36",
+    "rev": "11:5",
+    "shared_lemmas": 2,
+    "score": 6.7,
+    "lemmas": [
+     "θέλω",
+     "οὕτω"
+    ]
+   },
+   {
+    "src": "1CO 7:37",
+    "rev": "2:26",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "τηρέω",
+     "ἐξουσία"
+    ]
+   },
+   {
+    "src": "1CO 7:39",
+    "rev": "10:6",
+    "shared_lemmas": 2,
+    "score": 19.7,
+    "lemmas": [
+     "ζάω",
+     "χρόνος"
+    ]
+   },
+   {
+    "src": "1CO 8:1",
+    "rev": "2:19",
+    "shared_lemmas": 2,
+    "score": 7.6,
+    "lemmas": [
+     "οἶδα",
+     "ἀγάπη"
+    ]
+   },
+   {
+    "src": "1CO 8:2",
+    "rev": "17:10",
+    "shared_lemmas": 2,
+    "score": 7.6,
+    "lemmas": [
+     "δεῖ",
+     "οὔπω"
+    ]
+   },
+   {
+    "src": "1CO 8:3",
+    "rev": "3:9",
+    "shared_lemmas": 2,
+    "score": 6.9,
+    "lemmas": [
+     "γινώσκω",
+     "ἀγαπάω"
+    ]
+   },
+   {
+    "src": "1CO 8:4",
+    "rev": "2:17",
+    "shared_lemmas": 2,
+    "score": 16.5,
+    "lemmas": [
+     "οἶδα",
+     "οὐδείς"
+    ]
+   },
+   {
+    "src": "1CO 8:5",
+    "rev": "14:7",
+    "shared_lemmas": 2,
+    "score": 29.7,
+    "lemmas": [
+     "γῆ",
+     "οὐρανός"
+    ]
+   },
+   {
+    "src": "1CO 8:7",
+    "rev": "2:14",
+    "shared_lemmas": 2,
+    "score": 7.6,
+    "lemmas": [
+     "εἰδωλόθυτος",
+     "ἐσθίω"
+    ]
+   },
+   {
+    "src": "1CO 8:10",
+    "rev": "2:14",
+    "shared_lemmas": 2,
+    "score": 21.4,
+    "lemmas": [
+     "εἰδωλόθυτος",
+     "ἐσθίω"
+    ]
+   },
+   {
+    "src": "1CO 9:1",
+    "rev": "2:2",
+    "shared_lemmas": 2,
+    "score": 19.4,
+    "lemmas": [
+     "ἀπόστολος",
+     "ἔργον"
+    ]
+   },
+   {
+    "src": "1CO 9:2",
+    "rev": "7:2",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "σφραγίς",
+     "ἄλλος"
+    ]
+   },
+   {
+    "src": "1CO 9:5",
+    "rev": "12:17",
+    "shared_lemmas": 2,
+    "score": 19.9,
+    "lemmas": [
+     "γυνή",
+     "λοιπός"
+    ]
+   },
+   {
+    "src": "1CO 9:11",
+    "rev": "14:15",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "θερίζω",
+     "μέγας"
+    ]
+   },
+   {
+    "src": "1CO 9:12",
+    "rev": "14:6",
+    "shared_lemmas": 2,
+    "score": 20.8,
+    "lemmas": [
+     "εὐαγγέλιον",
+     "ἄλλος"
+    ]
+   },
+   {
+    "src": "1CO 9:15",
+    "rev": "2:17",
+    "shared_lemmas": 2,
+    "score": 7.6,
+    "lemmas": [
+     "γράφω",
+     "οὐδείς"
+    ]
+   },
+   {
+    "src": "1CO 9:18",
+    "rev": "14:6",
+    "shared_lemmas": 2,
+    "score": 7.4,
+    "lemmas": [
+     "εὐαγγέλιον",
+     "εὐαγγελίζω"
+    ]
+   },
+   {
+    "src": "1CO 9:24",
+    "rev": "18:21",
+    "shared_lemmas": 2,
+    "score": 16.8,
+    "lemmas": [
+     "εἷς",
+     "οὕτω"
+    ]
+   },
+   {
+    "src": "1CO 9:25",
+    "rev": "3:11",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "λαμβάνω",
+     "στέφανος"
+    ]
+   },
+   {
+    "src": "1CO 10:8",
+    "rev": "11:13",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "πίπτω",
+     "χιλιάς"
+    ]
+   },
+   {
+    "src": "1CO 10:12",
+    "rev": "7:11",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "πίπτω",
+     "ἵστημι"
+    ]
+   },
+   {
+    "src": "1CO 10:13",
+    "rev": "2:10",
+    "shared_lemmas": 2,
+    "score": 22.7,
+    "lemmas": [
+     "πειράζω",
+     "πιστός"
+    ]
+   },
+   {
+    "src": "1CO 10:18",
+    "rev": "17:16",
+    "shared_lemmas": 2,
+    "score": 7.0,
+    "lemmas": [
+     "σάρξ",
+     "ἐσθίω"
+    ]
+   },
+   {
+    "src": "1CO 10:21",
+    "rev": "9:20",
+    "shared_lemmas": 2,
+    "score": 18.8,
+    "lemmas": [
+     "δαιμόνιον",
+     "δύναμαι"
+    ]
+   },
+   {
+    "src": "1CO 10:29",
+    "rev": "20:12",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "κρίνω",
+     "ἄλλος"
+    ]
+   },
+   {
+    "src": "1CO 11:3",
+    "rev": "17:9",
+    "shared_lemmas": 2,
+    "score": 17.6,
+    "lemmas": [
+     "γυνή",
+     "κεφαλή"
+    ]
+   },
+   {
+    "src": "1CO 11:5",
+    "rev": "18:19",
+    "shared_lemmas": 2,
+    "score": 18.9,
+    "lemmas": [
+     "εἷς",
+     "κεφαλή"
+    ]
+   },
+   {
+    "src": "1CO 11:7",
+    "rev": "17:9",
+    "shared_lemmas": 2,
+    "score": 17.6,
+    "lemmas": [
+     "γυνή",
+     "κεφαλή"
+    ]
+   },
+   {
+    "src": "1CO 11:10",
+    "rev": "17:7",
+    "shared_lemmas": 3,
+    "score": 38.5,
+    "lemmas": [
+     "γυνή",
+     "κεφαλή",
+     "ἄγγελος"
+    ]
+   },
+   {
+    "src": "1CO 11:15",
+    "rev": "19:7",
+    "shared_lemmas": 2,
+    "score": 21.1,
+    "lemmas": [
+     "γυνή",
+     "δόξα"
+    ]
+   },
+   {
+    "src": "1CO 11:18",
+    "rev": "2:8",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "πρῶτος",
+     "ἐκκλησία"
+    ]
+   },
+   {
+    "src": "1CO 11:22",
+    "rev": "2:7",
+    "shared_lemmas": 2,
+    "score": 55.6,
+    "lemmas": [
+     "ἐκκλησία",
+     "ἐσθίω"
+    ]
+   },
+   {
+    "src": "1CO 11:23",
+    "rev": "14:11",
+    "shared_lemmas": 2,
+    "score": 7.4,
+    "lemmas": [
+     "λαμβάνω",
+     "νύξ"
+    ]
+   },
+   {
+    "src": "1CO 11:25",
+    "rev": "5:9",
+    "shared_lemmas": 2,
+    "score": 35.3,
+    "lemmas": [
+     "αἷμα",
+     "καινός"
+    ]
+   },
+   {
+    "src": "1CO 11:26",
+    "rev": "14:10",
+    "shared_lemmas": 2,
+    "score": 6.4,
+    "lemmas": [
+     "πίνω",
+     "ποτήριον"
+    ]
+   },
+   {
+    "src": "1CO 11:27",
+    "rev": "16:6",
+    "shared_lemmas": 2,
+    "score": 19.3,
+    "lemmas": [
+     "αἷμα",
+     "πίνω"
+    ]
+   },
+   {
+    "src": "1CO 11:28",
+    "rev": "14:10",
+    "shared_lemmas": 2,
+    "score": 6.4,
+    "lemmas": [
+     "πίνω",
+     "ποτήριον"
+    ]
+   },
+   {
+    "src": "1CO 12:3",
+    "rev": "3:7",
+    "shared_lemmas": 2,
+    "score": 18.3,
+    "lemmas": [
+     "οὐδείς",
+     "ἅγιος"
+    ]
+   },
+   {
+    "src": "1CO 12:9",
+    "rev": "17:10",
+    "shared_lemmas": 2,
+    "score": 6.6,
+    "lemmas": [
+     "εἷς",
+     "ἄλλος"
+    ]
+   },
+   {
+    "src": "1CO 12:10",
+    "rev": "14:6",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "γλῶσσα",
+     "ἄλλος"
+    ]
+   },
+   {
+    "src": "1CO 12:11",
+    "rev": "21:21",
+    "shared_lemmas": 2,
+    "score": 5.9,
+    "lemmas": [
+     "εἷς",
+     "ἕκαστος"
+    ]
+   },
+   {
+    "src": "1CO 12:12",
+    "rev": "18:21",
+    "shared_lemmas": 2,
+    "score": 6.2,
+    "lemmas": [
+     "εἷς",
+     "οὕτω"
+    ]
+   },
+   {
+    "src": "1CO 12:13",
+    "rev": "6:15",
+    "shared_lemmas": 2,
+    "score": 19.4,
+    "lemmas": [
+     "δοῦλος (II)",
+     "ἐλεύθερος"
+    ]
+   },
+   {
+    "src": "1CO 12:15",
+    "rev": "10:2",
+    "shared_lemmas": 2,
+    "score": 6.4,
+    "lemmas": [
+     "πούς",
+     "χείρ"
+    ]
+   },
+   {
+    "src": "1CO 12:18",
+    "rev": "21:21",
+    "shared_lemmas": 2,
+    "score": 5.9,
+    "lemmas": [
+     "εἷς",
+     "ἕκαστος"
+    ]
+   },
+   {
+    "src": "1CO 12:21",
+    "rev": "2:18",
+    "shared_lemmas": 2,
+    "score": 36.7,
+    "lemmas": [
+     "πούς",
+     "ὀφθαλμός"
+    ]
+   },
+   {
+    "src": "1CO 12:28",
+    "rev": "4:7",
+    "shared_lemmas": 3,
+    "score": 21.2,
+    "lemmas": [
+     "δεύτερος",
+     "πρῶτος",
+     "τρίτος"
+    ]
+   },
+   {
+    "src": "1CO 12:29",
+    "rev": "18:20",
+    "shared_lemmas": 2,
+    "score": 6.9,
+    "lemmas": [
+     "προφήτης",
+     "ἀπόστολος"
+    ]
+   },
+   {
+    "src": "1CO 12:31",
+    "rev": "18:21",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "μέγας",
+     "ἔτι"
+    ]
+   },
+   {
+    "src": "1CO 13:1",
+    "rev": "14:6",
+    "shared_lemmas": 2,
+    "score": 21.7,
+    "lemmas": [
+     "γλῶσσα",
+     "ἄγγελος"
+    ]
+   },
+   {
+    "src": "1CO 13:2",
+    "rev": "2:17",
+    "shared_lemmas": 2,
+    "score": 32.4,
+    "lemmas": [
+     "οἶδα",
+     "οὐδείς"
+    ]
+   },
+   {
+    "src": "1CO 13:8",
+    "rev": "19:10",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "πίπτω",
+     "προφητεία"
+    ]
+   },
+   {
+    "src": "1CO 13:13",
+    "rev": "8:13",
+    "shared_lemmas": 2,
+    "score": 7.2,
+    "lemmas": [
+     "μέγας",
+     "τρεῖς"
+    ]
+   },
+   {
+    "src": "1CO 14:2",
+    "rev": "7:9",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "γλῶσσα",
+     "οὐδείς"
+    ]
+   },
+   {
+    "src": "1CO 14:4",
+    "rev": "10:11",
+    "shared_lemmas": 2,
+    "score": 7.4,
+    "lemmas": [
+     "γλῶσσα",
+     "προφητεύω"
+    ]
+   },
+   {
+    "src": "1CO 14:5",
+    "rev": "5:9",
+    "shared_lemmas": 2,
+    "score": 20.4,
+    "lemmas": [
+     "γλῶσσα",
+     "λαμβάνω"
+    ]
+   },
+   {
+    "src": "1CO 14:6",
+    "rev": "19:10",
+    "shared_lemmas": 2,
+    "score": 20.1,
+    "lemmas": [
+     "προφητεία",
+     "ἀδελφός"
+    ]
+   },
+   {
+    "src": "1CO 14:7",
+    "rev": "14:2",
+    "shared_lemmas": 3,
+    "score": 24.9,
+    "lemmas": [
+     "κιθάρα",
+     "κιθαρίζω",
+     "φωνή"
+    ]
+   },
+   {
+    "src": "1CO 14:8",
+    "rev": "9:9",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "πόλεμος",
+     "φωνή"
+    ]
+   },
+   {
+    "src": "1CO 14:9",
+    "rev": "3:3",
+    "shared_lemmas": 2,
+    "score": 19.1,
+    "lemmas": [
+     "γινώσκω",
+     "πῶς"
+    ]
+   },
+   {
+    "src": "1CO 14:10",
+    "rev": "11:15",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "κόσμος",
+     "φωνή"
+    ]
+   },
+   {
+    "src": "1CO 14:11",
+    "rev": "5:12",
+    "shared_lemmas": 2,
+    "score": 18.7,
+    "lemmas": [
+     "δύναμις",
+     "φωνή"
+    ]
+   },
+   {
+    "src": "1CO 14:16",
+    "rev": "7:14",
+    "shared_lemmas": 2,
+    "score": 16.7,
+    "lemmas": [
+     "εἶπον",
+     "οἶδα"
+    ]
+   },
+   {
+    "src": "1CO 14:19",
+    "rev": "14:6",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "γλῶσσα",
+     "ἄλλος"
+    ]
+   },
+   {
+    "src": "1CO 14:21",
+    "rev": "10:4",
+    "shared_lemmas": 2,
+    "score": 17.2,
+    "lemmas": [
+     "γράφω",
+     "λαλέω"
+    ]
+   },
+   {
+    "src": "1CO 14:25",
+    "rev": "7:11",
+    "shared_lemmas": 3,
+    "score": 41.0,
+    "lemmas": [
+     "πίπτω",
+     "προσκυνέω",
+     "πρόσωπον"
+    ]
+   },
+   {
+    "src": "1CO 14:26",
+    "rev": "6:11",
+    "shared_lemmas": 2,
+    "score": 7.0,
+    "lemmas": [
+     "ἀδελφός",
+     "ἕκαστος"
+    ]
+   },
+   {
+    "src": "1CO 14:27",
+    "rev": "17:1",
+    "shared_lemmas": 2,
+    "score": 18.9,
+    "lemmas": [
+     "εἷς",
+     "λαλέω"
+    ]
+   },
+   {
+    "src": "1CO 14:29",
+    "rev": "13:11",
+    "shared_lemmas": 2,
+    "score": 7.2,
+    "lemmas": [
+     "λαλέω",
+     "ἄλλος"
+    ]
+   },
+   {
+    "src": "1CO 14:30",
+    "rev": "6:4",
+    "shared_lemmas": 2,
+    "score": 7.4,
+    "lemmas": [
+     "κάθημαι",
+     "ἄλλος"
+    ]
+   },
+   {
+    "src": "1CO 14:31",
+    "rev": "14:3",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "δύναμαι",
+     "μανθάνω"
+    ]
+   },
+   {
+    "src": "1CO 14:33",
+    "rev": "1:4",
+    "shared_lemmas": 2,
+    "score": 19.0,
+    "lemmas": [
+     "εἰρήνη",
+     "ἐκκλησία"
+    ]
+   },
+   {
+    "src": "1CO 14:34",
+    "rev": "21:9",
+    "shared_lemmas": 2,
+    "score": 16.7,
+    "lemmas": [
+     "γυνή",
+     "λαλέω"
+    ]
+   },
+   {
+    "src": "1CO 14:35",
+    "rev": "21:9",
+    "shared_lemmas": 2,
+    "score": 7.0,
+    "lemmas": [
+     "γυνή",
+     "λαλέω"
+    ]
+   },
+   {
+    "src": "1CO 14:39",
+    "rev": "10:11",
+    "shared_lemmas": 2,
+    "score": 7.4,
+    "lemmas": [
+     "γλῶσσα",
+     "προφητεύω"
+    ]
+   },
+   {
+    "src": "1CO 15:1",
+    "rev": "14:6",
+    "shared_lemmas": 2,
+    "score": 7.4,
+    "lemmas": [
+     "εὐαγγέλιον",
+     "εὐαγγελίζω"
+    ]
+   },
+   {
+    "src": "1CO 15:6",
+    "rev": "12:10",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "ἀδελφός",
+     "ἄρτι"
+    ]
+   },
+   {
+    "src": "1CO 15:12",
+    "rev": "20:5",
+    "shared_lemmas": 2,
+    "score": 19.4,
+    "lemmas": [
+     "νεκρός",
+     "ἀνάστασις"
+    ]
+   },
+   {
+    "src": "1CO 15:13",
+    "rev": "20:5",
+    "shared_lemmas": 2,
+    "score": 19.4,
+    "lemmas": [
+     "νεκρός",
+     "ἀνάστασις"
+    ]
+   },
+   {
+    "src": "1CO 15:21",
+    "rev": "20:6",
+    "shared_lemmas": 2,
+    "score": 7.6,
+    "lemmas": [
+     "θάνατος",
+     "ἀνάστασις"
+    ]
+   },
+   {
+    "src": "1CO 15:24",
+    "rev": "12:10",
+    "shared_lemmas": 3,
+    "score": 38.4,
+    "lemmas": [
+     "βασιλεία",
+     "δύναμις",
+     "ἐξουσία"
+    ]
+   },
+   {
+    "src": "1CO 15:25",
+    "rev": "11:5",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "δεῖ",
+     "ἐχθρός"
+    ]
+   },
+   {
+    "src": "1CO 15:32",
+    "rev": "14:13",
+    "shared_lemmas": 2,
+    "score": 7.2,
+    "lemmas": [
+     "νεκρός",
+     "ἀποθνῄσκω"
+    ]
+   },
+   {
+    "src": "1CO 15:37",
+    "rev": "18:13",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "σῖτος",
+     "σῶμα"
+    ]
+   },
+   {
+    "src": "1CO 15:41",
+    "rev": "21:23",
+    "shared_lemmas": 3,
+    "score": 23.4,
+    "lemmas": [
+     "δόξα",
+     "σελήνη",
+     "ἥλιος"
+    ]
+   },
+   {
+    "src": "1CO 15:42",
+    "rev": "20:5",
+    "shared_lemmas": 2,
+    "score": 6.2,
+    "lemmas": [
+     "νεκρός",
+     "ἀνάστασις"
+    ]
+   },
+   {
+    "src": "1CO 15:43",
+    "rev": "4:11",
+    "shared_lemmas": 2,
+    "score": 6.4,
+    "lemmas": [
+     "δόξα",
+     "δύναμις"
+    ]
+   },
+   {
+    "src": "1CO 15:45",
+    "rev": "2:8",
+    "shared_lemmas": 4,
+    "score": 71.4,
+    "lemmas": [
+     "γράφω",
+     "ζάω",
+     "πρῶτος",
+     "ἔσχατος"
+    ]
+   },
+   {
+    "src": "1CO 15:47",
+    "rev": "4:7",
+    "shared_lemmas": 2,
+    "score": 20.7,
+    "lemmas": [
+     "δεύτερος",
+     "πρῶτος"
+    ]
+   },
+   {
+    "src": "1CO 15:50",
+    "rev": "1:9",
+    "shared_lemmas": 2,
+    "score": 17.0,
+    "lemmas": [
+     "βασιλεία",
+     "ἀδελφός"
+    ]
+   },
+   {
+    "src": "1CO 15:52",
+    "rev": "8:6",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "σάλπιγξ",
+     "σαλπίζω"
+    ]
+   },
+   {
+    "src": "1CO 15:58",
+    "rev": "2:2",
+    "shared_lemmas": 3,
+    "score": 59.0,
+    "lemmas": [
+     "κόπος",
+     "οἶδα",
+     "ἔργον"
+    ]
+   },
+   {
+    "src": "1CO 16:1",
+    "rev": "3:7",
+    "shared_lemmas": 2,
+    "score": 6.8,
+    "lemmas": [
+     "ἅγιος",
+     "ἐκκλησία"
+    ]
+   },
+   {
+    "src": "1CO 16:2",
+    "rev": "21:21",
+    "shared_lemmas": 2,
+    "score": 5.9,
+    "lemmas": [
+     "εἷς",
+     "ἕκαστος"
+    ]
+   },
+   {
+    "src": "1CO 16:7",
+    "rev": "2:21",
+    "shared_lemmas": 2,
+    "score": 18.4,
+    "lemmas": [
+     "θέλω",
+     "χρόνος"
+    ]
+   },
+   {
+    "src": "1CO 16:9",
+    "rev": "5:2",
+    "shared_lemmas": 2,
+    "score": 6.9,
+    "lemmas": [
+     "μέγας",
+     "ἀνοίγω"
+    ]
+   },
+   {
+    "src": "1CO 16:10",
+    "rev": "9:20",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "βλέπω",
+     "ἔργον"
+    ]
+   },
+   {
+    "src": "1CO 16:15",
+    "rev": "2:19",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "διακονία",
+     "οἶδα"
+    ]
+   },
+   {
+    "src": "2CO 1:1",
+    "rev": "18:20",
+    "shared_lemmas": 2,
+    "score": 18.1,
+    "lemmas": [
+     "ἀπόστολος",
+     "ἅγιος"
+    ]
+   },
+   {
+    "src": "2CO 1:2",
+    "rev": "1:4",
+    "shared_lemmas": 2,
+    "score": 6.1,
+    "lemmas": [
+     "εἰρήνη",
+     "χάρις"
+    ]
+   },
+   {
+    "src": "2CO 1:8",
+    "rev": "1:9",
+    "shared_lemmas": 2,
+    "score": 20.5,
+    "lemmas": [
+     "θλῖψις",
+     "ἀδελφός"
+    ]
+   },
+   {
+    "src": "2CO 1:9",
+    "rev": "1:18",
+    "shared_lemmas": 2,
+    "score": 36.0,
+    "lemmas": [
+     "θάνατος",
+     "νεκρός"
+    ]
+   },
+   {
+    "src": "2CO 1:10",
+    "rev": "21:4",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "θάνατος",
+     "ἔτι"
+    ]
+   },
+   {
+    "src": "2CO 1:13",
+    "rev": "1:3",
+    "shared_lemmas": 2,
+    "score": 7.6,
+    "lemmas": [
+     "γράφω",
+     "ἀναγινώσκω"
+    ]
+   },
+   {
+    "src": "2CO 1:23",
+    "rev": "18:14",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "οὐκέτι",
+     "ψυχή"
+    ]
+   },
+   {
+    "src": "2CO 2:4",
+    "rev": "2:23",
+    "shared_lemmas": 2,
+    "score": 6.6,
+    "lemmas": [
+     "γινώσκω",
+     "καρδία"
+    ]
+   },
+   {
+    "src": "2CO 2:12",
+    "rev": "3:8",
+    "shared_lemmas": 2,
+    "score": 6.5,
+    "lemmas": [
+     "θύρα",
+     "ἀνοίγω"
+    ]
+   },
+   {
+    "src": "2CO 2:16",
+    "rev": "2:10",
+    "shared_lemmas": 2,
+    "score": 6.0,
+    "lemmas": [
+     "ζωή",
+     "θάνατος"
+    ]
+   },
+   {
+    "src": "2CO 3:2",
+    "rev": "2:23",
+    "shared_lemmas": 2,
+    "score": 31.3,
+    "lemmas": [
+     "γινώσκω",
+     "καρδία"
+    ]
+   },
+   {
+    "src": "2CO 3:7",
+    "rev": "21:11",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "δόξα",
+     "λίθος"
+    ]
+   },
+   {
+    "src": "2CO 4:4",
+    "rev": "5:13",
+    "shared_lemmas": 2,
+    "score": 17.4,
+    "lemmas": [
+     "αἰών",
+     "δόξα"
+    ]
+   },
+   {
+    "src": "2CO 4:6",
+    "rev": "21:24",
+    "shared_lemmas": 2,
+    "score": 7.6,
+    "lemmas": [
+     "δόξα",
+     "φῶς"
+    ]
+   },
+   {
+    "src": "2CO 4:11",
+    "rev": "1:18",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "ζάω",
+     "θάνατος"
+    ]
+   },
+   {
+    "src": "2CO 4:12",
+    "rev": "2:10",
+    "shared_lemmas": 2,
+    "score": 6.0,
+    "lemmas": [
+     "ζωή",
+     "θάνατος"
+    ]
+   },
+   {
+    "src": "2CO 4:13",
+    "rev": "10:4",
+    "shared_lemmas": 2,
+    "score": 7.4,
+    "lemmas": [
+     "γράφω",
+     "λαλέω"
+    ]
+   },
+   {
+    "src": "2CO 4:15",
+    "rev": "7:12",
+    "shared_lemmas": 2,
+    "score": 19.8,
+    "lemmas": [
+     "δόξα",
+     "εὐχαριστία"
+    ]
+   },
+   {
+    "src": "2CO 5:1",
+    "rev": "12:12",
+    "shared_lemmas": 2,
+    "score": 18.2,
+    "lemmas": [
+     "οἶδα",
+     "οὐρανός"
+    ]
+   },
+   {
+    "src": "2CO 5:4",
+    "rev": "22:17",
+    "shared_lemmas": 2,
+    "score": 7.4,
+    "lemmas": [
+     "ζωή",
+     "θέλω"
+    ]
+   },
+   {
+    "src": "2CO 5:14",
+    "rev": "18:8",
+    "shared_lemmas": 2,
+    "score": 7.4,
+    "lemmas": [
+     "εἷς",
+     "κρίνω"
+    ]
+   },
+   {
+    "src": "2CO 5:16",
+    "rev": "18:11",
+    "shared_lemmas": 2,
+    "score": 6.7,
+    "lemmas": [
+     "οὐδείς",
+     "οὐκέτι"
+    ]
+   },
+   {
+    "src": "2CO 6:4",
+    "rev": "1:9",
+    "shared_lemmas": 2,
+    "score": 21.3,
+    "lemmas": [
+     "θλῖψις",
+     "ὑπομονή"
+    ]
+   },
+   {
+    "src": "2CO 6:7",
+    "rev": "1:16",
+    "shared_lemmas": 2,
+    "score": 7.0,
+    "lemmas": [
+     "δεξιός",
+     "δύναμις"
+    ]
+   },
+   {
+    "src": "2CO 6:11",
+    "rev": "12:16",
+    "shared_lemmas": 2,
+    "score": 6.6,
+    "lemmas": [
+     "στόμα",
+     "ἀνοίγω"
+    ]
+   },
+   {
+    "src": "2CO 8:1",
+    "rev": "1:4",
+    "shared_lemmas": 2,
+    "score": 7.6,
+    "lemmas": [
+     "χάρις",
+     "ἐκκλησία"
+    ]
+   },
+   {
+    "src": "2CO 8:2",
+    "rev": "2:9",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "θλῖψις",
+     "πτωχεία"
+    ]
+   },
+   {
+    "src": "2CO 8:7",
+    "rev": "2:19",
+    "shared_lemmas": 2,
+    "score": 5.8,
+    "lemmas": [
+     "πίστις",
+     "ἀγάπη"
+    ]
+   },
+   {
+    "src": "2CO 8:9",
+    "rev": "2:9",
+    "shared_lemmas": 2,
+    "score": 23.2,
+    "lemmas": [
+     "πλούσιος",
+     "πτωχεία"
+    ]
+   },
+   {
+    "src": "2CO 8:11",
+    "rev": "11:5",
+    "shared_lemmas": 2,
+    "score": 6.7,
+    "lemmas": [
+     "θέλω",
+     "οὕτω"
+    ]
+   },
+   {
+    "src": "2CO 8:19",
+    "rev": "1:4",
+    "shared_lemmas": 2,
+    "score": 7.6,
+    "lemmas": [
+     "χάρις",
+     "ἐκκλησία"
+    ]
+   },
+   {
+    "src": "2CO 9:1",
+    "rev": "3:7",
+    "shared_lemmas": 2,
+    "score": 7.2,
+    "lemmas": [
+     "γράφω",
+     "ἅγιος"
+    ]
+   },
+   {
+    "src": "2CO 9:2",
+    "rev": "3:1",
+    "shared_lemmas": 2,
+    "score": 6.5,
+    "lemmas": [
+     "οἶδα",
+     "ὅτι"
+    ]
+   },
+   {
+    "src": "2CO 9:7",
+    "rev": "2:23",
+    "shared_lemmas": 2,
+    "score": 7.6,
+    "lemmas": [
+     "καρδία",
+     "ἕκαστος"
+    ]
+   },
+   {
+    "src": "2CO 10:11",
+    "rev": "3:1",
+    "shared_lemmas": 2,
+    "score": 18.2,
+    "lemmas": [
+     "ἔργον",
+     "ὅτι"
+    ]
+   },
+   {
+    "src": "2CO 11:4",
+    "rev": "14:6",
+    "shared_lemmas": 2,
+    "score": 7.6,
+    "lemmas": [
+     "εὐαγγέλιον",
+     "ἄλλος"
+    ]
+   },
+   {
+    "src": "2CO 11:7",
+    "rev": "14:6",
+    "shared_lemmas": 2,
+    "score": 7.4,
+    "lemmas": [
+     "εὐαγγέλιον",
+     "εὐαγγελίζω"
+    ]
+   },
+   {
+    "src": "2CO 11:8",
+    "rev": "2:17",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "λαμβάνω",
+     "ἐκκλησία"
+    ]
+   },
+   {
+    "src": "2CO 11:9",
+    "rev": "3:8",
+    "shared_lemmas": 2,
+    "score": 19.2,
+    "lemmas": [
+     "οὐδείς",
+     "τηρέω"
+    ]
+   },
+   {
+    "src": "2CO 11:15",
+    "rev": "20:12",
+    "shared_lemmas": 2,
+    "score": 16.7,
+    "lemmas": [
+     "μέγας",
+     "ἔργον"
+    ]
+   },
+   {
+    "src": "2CO 11:20",
+    "rev": "10:9",
+    "shared_lemmas": 2,
+    "score": 7.4,
+    "lemmas": [
+     "κατεσθίω",
+     "λαμβάνω"
+    ]
+   },
+   {
+    "src": "2CO 11:23",
+    "rev": "21:9",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "λαλέω",
+     "πληγή"
+    ]
+   },
+   {
+    "src": "2CO 11:24",
+    "rev": "17:12",
+    "shared_lemmas": 2,
+    "score": 6.8,
+    "lemmas": [
+     "εἷς",
+     "λαμβάνω"
+    ]
+   },
+   {
+    "src": "2CO 11:26",
+    "rev": "22:2",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "ποταμός",
+     "ἔθνος"
+    ]
+   },
+   {
+    "src": "2CO 11:32",
+    "rev": "17:18",
+    "shared_lemmas": 2,
+    "score": 7.6,
+    "lemmas": [
+     "βασιλεύς",
+     "πόλις"
+    ]
+   },
+   {
+    "src": "2CO 12:1",
+    "rev": "1:1",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "δεῖ",
+     "ἀποκάλυψις"
+    ]
+   },
+   {
+    "src": "2CO 12:2",
+    "rev": "8:10",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "οὐρανός",
+     "τρίτος"
+    ]
+   },
+   {
+    "src": "2CO 12:7",
+    "rev": "1:1",
+    "shared_lemmas": 2,
+    "score": 22.4,
+    "lemmas": [
+     "ἀποκάλυψις",
+     "ἄγγελος"
+    ]
+   },
+   {
+    "src": "2CO 12:9",
+    "rev": "15:8",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "δύναμις",
+     "τελέω"
+    ]
+   },
+   {
+    "src": "2CO 12:12",
+    "rev": "2:2",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "ἀπόστολος",
+     "ὑπομονή"
+    ]
+   },
+   {
+    "src": "2CO 12:14",
+    "rev": "12:4",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "τέκνον",
+     "τρίτος"
+    ]
+   },
+   {
+    "src": "2CO 12:15",
+    "rev": "12:11",
+    "shared_lemmas": 2,
+    "score": 7.0,
+    "lemmas": [
+     "ψυχή",
+     "ἀγαπάω"
+    ]
+   },
+   {
+    "src": "2CO 12:21",
+    "rev": "2:21",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "μετανοέω",
+     "πορνεία"
+    ]
+   },
+   {
+    "src": "2CO 13:1",
+    "rev": "9:18",
+    "shared_lemmas": 3,
+    "score": 24.2,
+    "lemmas": [
+     "στόμα",
+     "τρίτος",
+     "τρεῖς"
+    ]
+   },
+   {
+    "src": "2CO 13:10",
+    "rev": "17:8",
+    "shared_lemmas": 2,
+    "score": 20.8,
+    "lemmas": [
+     "γράφω",
+     "πάρειμι"
+    ]
+   }
+  ]
+ },
+ "Ephesus": {
+  "links": 60,
+  "into_letters": {
+   "Thyatira": 4,
+   "Laodicea": 1,
+   "Pergamum": 2,
+   "Philadelphia": 2,
+   "Sardis": 1
+  },
+  "enrichment_in_church_maps": {
+   "Ephesus": 1.01,
+   "Smyrna": 1.18,
+   "Pergamum": 1.47,
+   "Thyatira": 1.33,
+   "Sardis": 0.81,
+   "Philadelphia": 1.11,
+   "Laodicea": 1.4
+  },
+  "section_counts": {
+   "17–19:10 Babylon": 7,
+   "1 prologue, vision": 6,
+   "12–14 woman, beasts, Lamb": 9,
+   "6–8:5 seals": 4,
+   "4–5 throne, scroll": 6,
+   "15–16 bowls": 2,
+   "2–3 letters": 10,
+   "8:6–11 trumpets": 5,
+   "19:11–20 rider, thousand years, judgment": 2,
+   "21–22:5 new Jerusalem": 9
+  },
+  "section_enrichment": {
+   "1 prologue, vision": 2.03,
+   "2–3 letters": 1.32,
+   "4–5 throne, scroll": 1.62,
+   "6–8:5 seals": 0.69,
+   "8:6–11 trumpets": 0.57,
+   "12–14 woman, beasts, Lamb": 1.08,
+   "15–16 bowls": 0.47,
+   "17–19:10 Babylon": 0.91,
+   "19:11–20 rider, thousand years, judgment": 0.52,
+   "21–22:5 new Jerusalem": 1.9,
+   "22:6–21 close": 0.0
+  },
+  "all_links": [
+   {
+    "src": "EPH 1:1",
+    "rev": "18:20",
+    "shared_lemmas": 2,
+    "score": 18.1,
+    "lemmas": [
+     "ἀπόστολος",
+     "ἅγιος"
+    ]
+   },
+   {
+    "src": "EPH 1:2",
+    "rev": "1:4",
+    "shared_lemmas": 2,
+    "score": 6.1,
+    "lemmas": [
+     "εἰρήνη",
+     "χάρις"
+    ]
+   },
+   {
+    "src": "EPH 1:4",
+    "rev": "17:8",
+    "shared_lemmas": 2,
+    "score": 19.4,
+    "lemmas": [
+     "καταβολή",
+     "κόσμος"
+    ]
+   },
+   {
+    "src": "EPH 1:10",
+    "rev": "12:12",
+    "shared_lemmas": 3,
+    "score": 19.5,
+    "lemmas": [
+     "γῆ",
+     "καιρός",
+     "οὐρανός"
+    ]
+   },
+   {
+    "src": "EPH 1:15",
+    "rev": "13:10",
+    "shared_lemmas": 2,
+    "score": 6.8,
+    "lemmas": [
+     "πίστις",
+     "ἅγιος"
+    ]
+   },
+   {
+    "src": "EPH 1:17",
+    "rev": "7:12",
+    "shared_lemmas": 2,
+    "score": 18.7,
+    "lemmas": [
+     "δόξα",
+     "σοφία"
+    ]
+   },
+   {
+    "src": "EPH 1:18",
+    "rev": "5:12",
+    "shared_lemmas": 2,
+    "score": 20.1,
+    "lemmas": [
+     "δόξα",
+     "πλοῦτος"
+    ]
+   },
+   {
+    "src": "EPH 1:19",
+    "rev": "5:12",
+    "shared_lemmas": 2,
+    "score": 7.6,
+    "lemmas": [
+     "δύναμις",
+     "ἰσχύς"
+    ]
+   },
+   {
+    "src": "EPH 1:20",
+    "rev": "1:17",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "δεξιός",
+     "νεκρός"
+    ]
+   },
+   {
+    "src": "EPH 1:21",
+    "rev": "15:4",
+    "shared_lemmas": 2,
+    "score": 33.3,
+    "lemmas": [
+     "μόνος",
+     "ὄνομα"
+    ]
+   },
+   {
+    "src": "EPH 1:22",
+    "rev": "2:18",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "πούς",
+     "ἐκκλησία"
+    ]
+   },
+   {
+    "src": "EPH 2:1",
+    "rev": "1:5",
+    "shared_lemmas": 2,
+    "score": 7.2,
+    "lemmas": [
+     "νεκρός",
+     "ἁμαρτία"
+    ]
+   },
+   {
+    "src": "EPH 2:2",
+    "rev": "11:15",
+    "shared_lemmas": 2,
+    "score": 7.2,
+    "lemmas": [
+     "αἰών",
+     "κόσμος"
+    ]
+   },
+   {
+    "src": "EPH 2:3",
+    "rev": "19:21",
+    "shared_lemmas": 2,
+    "score": 20.9,
+    "lemmas": [
+     "λοιπός",
+     "σάρξ"
+    ]
+   },
+   {
+    "src": "EPH 2:10",
+    "rev": "9:20",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "περιπατέω",
+     "ἔργον"
+    ]
+   },
+   {
+    "src": "EPH 2:20",
+    "rev": "21:14",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "θεμέλιος",
+     "ἀπόστολος"
+    ]
+   },
+   {
+    "src": "EPH 2:21",
+    "rev": "11:2",
+    "shared_lemmas": 2,
+    "score": 7.6,
+    "lemmas": [
+     "ναός",
+     "ἅγιος"
+    ]
+   },
+   {
+    "src": "EPH 3:5",
+    "rev": "18:20",
+    "shared_lemmas": 3,
+    "score": 20.5,
+    "lemmas": [
+     "προφήτης",
+     "ἀπόστολος",
+     "ἅγιος"
+    ]
+   },
+   {
+    "src": "EPH 3:6",
+    "rev": "14:6",
+    "shared_lemmas": 2,
+    "score": 6.9,
+    "lemmas": [
+     "εὐαγγέλιον",
+     "ἔθνος"
+    ]
+   },
+   {
+    "src": "EPH 3:8",
+    "rev": "13:7",
+    "shared_lemmas": 2,
+    "score": 34.7,
+    "lemmas": [
+     "ἅγιος",
+     "ἔθνος"
+    ]
+   },
+   {
+    "src": "EPH 3:9",
+    "rev": "22:5",
+    "shared_lemmas": 2,
+    "score": 21.7,
+    "lemmas": [
+     "αἰών",
+     "φωτίζω"
+    ]
+   },
+   {
+    "src": "EPH 3:10",
+    "rev": "3:14",
+    "shared_lemmas": 2,
+    "score": 19.6,
+    "lemmas": [
+     "ἀρχή",
+     "ἐκκλησία"
+    ]
+   },
+   {
+    "src": "EPH 3:15",
+    "rev": "5:13",
+    "shared_lemmas": 2,
+    "score": 15.6,
+    "lemmas": [
+     "γῆ",
+     "οὐρανός"
+    ]
+   },
+   {
+    "src": "EPH 3:16",
+    "rev": "5:12",
+    "shared_lemmas": 3,
+    "score": 21.9,
+    "lemmas": [
+     "δόξα",
+     "δύναμις",
+     "πλοῦτος"
+    ]
+   },
+   {
+    "src": "EPH 3:17",
+    "rev": "2:13",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "κατοικέω",
+     "πίστις"
+    ]
+   },
+   {
+    "src": "EPH 3:18",
+    "rev": "21:16",
+    "shared_lemmas": 3,
+    "score": 24.9,
+    "lemmas": [
+     "μῆκος",
+     "πλάτος",
+     "ὕψος"
+    ]
+   },
+   {
+    "src": "EPH 3:20",
+    "rev": "3:8",
+    "shared_lemmas": 2,
+    "score": 7.4,
+    "lemmas": [
+     "δύναμαι",
+     "δύναμις"
+    ]
+   },
+   {
+    "src": "EPH 3:21",
+    "rev": "5:13",
+    "shared_lemmas": 2,
+    "score": 17.9,
+    "lemmas": [
+     "αἰών",
+     "δόξα"
+    ]
+   },
+   {
+    "src": "EPH 4:7",
+    "rev": "21:21",
+    "shared_lemmas": 2,
+    "score": 5.9,
+    "lemmas": [
+     "εἷς",
+     "ἕκαστος"
+    ]
+   },
+   {
+    "src": "EPH 4:9",
+    "rev": "13:13",
+    "shared_lemmas": 2,
+    "score": 21.3,
+    "lemmas": [
+     "γῆ",
+     "καταβαίνω"
+    ]
+   },
+   {
+    "src": "EPH 4:10",
+    "rev": "13:13",
+    "shared_lemmas": 2,
+    "score": 19.1,
+    "lemmas": [
+     "καταβαίνω",
+     "οὐρανός"
+    ]
+   },
+   {
+    "src": "EPH 4:11",
+    "rev": "18:20",
+    "shared_lemmas": 2,
+    "score": 6.9,
+    "lemmas": [
+     "προφήτης",
+     "ἀπόστολος"
+    ]
+   },
+   {
+    "src": "EPH 4:12",
+    "rev": "2:19",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "διακονία",
+     "ἔργον"
+    ]
+   },
+   {
+    "src": "EPH 4:16",
+    "rev": "21:21",
+    "shared_lemmas": 2,
+    "score": 5.9,
+    "lemmas": [
+     "εἷς",
+     "ἕκαστος"
+    ]
+   },
+   {
+    "src": "EPH 4:17",
+    "rev": "21:24",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "περιπατέω",
+     "ἔθνος"
+    ]
+   },
+   {
+    "src": "EPH 4:29",
+    "rev": "1:16",
+    "shared_lemmas": 2,
+    "score": 6.7,
+    "lemmas": [
+     "στόμα",
+     "ἐκπορεύομαι"
+    ]
+   },
+   {
+    "src": "EPH 4:31",
+    "rev": "14:10",
+    "shared_lemmas": 2,
+    "score": 7.2,
+    "lemmas": [
+     "θυμός",
+     "ὀργή"
+    ]
+   },
+   {
+    "src": "EPH 5:5",
+    "rev": "3:1",
+    "shared_lemmas": 2,
+    "score": 52.8,
+    "lemmas": [
+     "οἶδα",
+     "ὅτι"
+    ]
+   },
+   {
+    "src": "EPH 5:8",
+    "rev": "21:24",
+    "shared_lemmas": 2,
+    "score": 7.0,
+    "lemmas": [
+     "περιπατέω",
+     "φῶς"
+    ]
+   },
+   {
+    "src": "EPH 5:15",
+    "rev": "9:20",
+    "shared_lemmas": 2,
+    "score": 19.1,
+    "lemmas": [
+     "βλέπω",
+     "περιπατέω"
+    ]
+   },
+   {
+    "src": "EPH 5:18",
+    "rev": "17:2",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "μεθύσκω",
+     "οἶνος"
+    ]
+   },
+   {
+    "src": "EPH 5:19",
+    "rev": "15:3",
+    "shared_lemmas": 2,
+    "score": 23.9,
+    "lemmas": [
+     "ᾄδω",
+     "ᾠδή"
+    ]
+   },
+   {
+    "src": "EPH 5:23",
+    "rev": "17:9",
+    "shared_lemmas": 2,
+    "score": 17.6,
+    "lemmas": [
+     "γυνή",
+     "κεφαλή"
+    ]
+   },
+   {
+    "src": "EPH 5:27",
+    "rev": "3:7",
+    "shared_lemmas": 2,
+    "score": 19.0,
+    "lemmas": [
+     "ἅγιος",
+     "ἐκκλησία"
+    ]
+   },
+   {
+    "src": "EPH 5:29",
+    "rev": "17:16",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "μισέω",
+     "σάρξ"
+    ]
+   },
+   {
+    "src": "EPH 5:31",
+    "rev": "21:9",
+    "shared_lemmas": 2,
+    "score": 6.6,
+    "lemmas": [
+     "γυνή",
+     "εἷς"
+    ]
+   },
+   {
+    "src": "EPH 5:32",
+    "rev": "1:20",
+    "shared_lemmas": 2,
+    "score": 20.9,
+    "lemmas": [
+     "μυστήριον",
+     "ἐκκλησία"
+    ]
+   },
+   {
+    "src": "EPH 5:33",
+    "rev": "21:9",
+    "shared_lemmas": 2,
+    "score": 6.6,
+    "lemmas": [
+     "γυνή",
+     "εἷς"
+    ]
+   },
+   {
+    "src": "EPH 6:5",
+    "rev": "19:18",
+    "shared_lemmas": 2,
+    "score": 7.4,
+    "lemmas": [
+     "δοῦλος (II)",
+     "σάρξ"
+    ]
+   },
+   {
+    "src": "EPH 6:8",
+    "rev": "13:16",
+    "shared_lemmas": 2,
+    "score": 21.1,
+    "lemmas": [
+     "δοῦλος (II)",
+     "ἐλεύθερος"
+    ]
+   },
+   {
+    "src": "EPH 6:9",
+    "rev": "12:12",
+    "shared_lemmas": 2,
+    "score": 6.6,
+    "lemmas": [
+     "οἶδα",
+     "οὐρανός"
+    ]
+   },
+   {
+    "src": "EPH 6:11",
+    "rev": "6:17",
+    "shared_lemmas": 2,
+    "score": 6.8,
+    "lemmas": [
+     "δύναμαι",
+     "ἵστημι"
+    ]
+   },
+   {
+    "src": "EPH 6:12",
+    "rev": "11:6",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "αἷμα",
+     "ἐξουσία"
+    ]
+   },
+   {
+    "src": "EPH 6:13",
+    "rev": "6:17",
+    "shared_lemmas": 2,
+    "score": 19.9,
+    "lemmas": [
+     "δύναμαι",
+     "ἵστημι"
+    ]
+   },
+   {
+    "src": "EPH 6:14",
+    "rev": "1:13",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "περιζώννυμι",
+     "ἐνδύω"
+    ]
+   },
+   {
+    "src": "EPH 6:18",
+    "rev": "8:3",
+    "shared_lemmas": 2,
+    "score": 19.4,
+    "lemmas": [
+     "προσευχή",
+     "ἅγιος"
+    ]
+   },
+   {
+    "src": "EPH 6:20",
+    "rev": "4:1",
+    "shared_lemmas": 2,
+    "score": 6.9,
+    "lemmas": [
+     "δεῖ",
+     "λαλέω"
+    ]
+   },
+   {
+    "src": "EPH 6:21",
+    "rev": "2:13",
+    "shared_lemmas": 2,
+    "score": 20.4,
+    "lemmas": [
+     "οἶδα",
+     "πιστός"
+    ]
+   },
+   {
+    "src": "EPH 6:22",
+    "rev": "2:23",
+    "shared_lemmas": 2,
+    "score": 6.6,
+    "lemmas": [
+     "γινώσκω",
+     "καρδία"
+    ]
+   },
+   {
+    "src": "EPH 6:23",
+    "rev": "2:19",
+    "shared_lemmas": 2,
+    "score": 5.8,
+    "lemmas": [
+     "πίστις",
+     "ἀγάπη"
+    ]
+   }
+  ]
+ },
+ "Philippi": {
+  "links": 17,
+  "into_letters": {
+   "Ephesus": 1,
+   "Thyatira": 4,
+   "Smyrna": 1,
+   "Sardis": 2,
+   "Pergamum": 2
+  },
+  "enrichment_in_church_maps": {
+   "Ephesus": 2.06,
+   "Smyrna": 0.0,
+   "Pergamum": 1.23,
+   "Thyatira": 1.3,
+   "Sardis": 0.64,
+   "Philadelphia": 2.11,
+   "Laodicea": 1.58
+  },
+  "section_counts": {
+   "8:6–11 trumpets": 2,
+   "1 prologue, vision": 2,
+   "2–3 letters": 10,
+   "17–19:10 Babylon": 1,
+   "15–16 bowls": 1,
+   "21–22:5 new Jerusalem": 1
+  },
+  "section_enrichment": {
+   "1 prologue, vision": 2.38,
+   "2–3 letters": 4.67,
+   "4–5 throne, scroll": 0.0,
+   "6–8:5 seals": 0.0,
+   "8:6–11 trumpets": 0.81,
+   "12–14 woman, beasts, Lamb": 0.0,
+   "15–16 bowls": 0.82,
+   "17–19:10 Babylon": 0.46,
+   "19:11–20 rider, thousand years, judgment": 0.0,
+   "21–22:5 new Jerusalem": 0.74,
+   "22:6–21 close": 0.0
+  },
+  "all_links": [
+   {
+    "src": "PHP 1:1",
+    "rev": "11:18",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "δοῦλος (II)",
+     "ἅγιος"
+    ]
+   },
+   {
+    "src": "PHP 1:2",
+    "rev": "1:4",
+    "shared_lemmas": 2,
+    "score": 6.1,
+    "lemmas": [
+     "εἰρήνη",
+     "χάρις"
+    ]
+   },
+   {
+    "src": "PHP 1:6",
+    "rev": "2:6",
+    "shared_lemmas": 2,
+    "score": 7.4,
+    "lemmas": [
+     "ἔργον",
+     "ὅτι"
+    ]
+   },
+   {
+    "src": "PHP 1:16",
+    "rev": "2:19",
+    "shared_lemmas": 2,
+    "score": 7.6,
+    "lemmas": [
+     "οἶδα",
+     "ἀγάπη"
+    ]
+   },
+   {
+    "src": "PHP 1:20",
+    "rev": "2:10",
+    "shared_lemmas": 2,
+    "score": 6.0,
+    "lemmas": [
+     "ζωή",
+     "θάνατος"
+    ]
+   },
+   {
+    "src": "PHP 1:22",
+    "rev": "3:1",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "ζάω",
+     "ἔργον"
+    ]
+   },
+   {
+    "src": "PHP 1:25",
+    "rev": "2:13",
+    "shared_lemmas": 2,
+    "score": 6.9,
+    "lemmas": [
+     "οἶδα",
+     "πίστις"
+    ]
+   },
+   {
+    "src": "PHP 2:22",
+    "rev": "2:23",
+    "shared_lemmas": 2,
+    "score": 7.2,
+    "lemmas": [
+     "γινώσκω",
+     "τέκνον"
+    ]
+   },
+   {
+    "src": "PHP 2:28",
+    "rev": "11:10",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "πέμπω",
+     "χαίρω"
+    ]
+   },
+   {
+    "src": "PHP 2:30",
+    "rev": "2:23",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "θάνατος",
+     "ἔργον"
+    ]
+   },
+   {
+    "src": "PHP 3:10",
+    "rev": "2:23",
+    "shared_lemmas": 2,
+    "score": 7.6,
+    "lemmas": [
+     "γινώσκω",
+     "θάνατος"
+    ]
+   },
+   {
+    "src": "PHP 3:13",
+    "rev": "17:10",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "εἷς",
+     "οὔπω"
+    ]
+   },
+   {
+    "src": "PHP 3:21",
+    "rev": "15:8",
+    "shared_lemmas": 2,
+    "score": 7.4,
+    "lemmas": [
+     "δόξα",
+     "δύναμαι"
+    ]
+   },
+   {
+    "src": "PHP 4:3",
+    "rev": "3:5",
+    "shared_lemmas": 3,
+    "score": 23.2,
+    "lemmas": [
+     "βίβλος",
+     "ζωή",
+     "ὄνομα"
+    ]
+   },
+   {
+    "src": "PHP 4:15",
+    "rev": "2:17",
+    "shared_lemmas": 3,
+    "score": 37.8,
+    "lemmas": [
+     "οἶδα",
+     "οὐδείς",
+     "ἐκκλησία"
+    ]
+   },
+   {
+    "src": "PHP 4:19",
+    "rev": "21:23",
+    "shared_lemmas": 2,
+    "score": 20.0,
+    "lemmas": [
+     "δόξα",
+     "χρεία"
+    ]
+   },
+   {
+    "src": "PHP 4:20",
+    "rev": "1:6",
+    "shared_lemmas": 2,
+    "score": 34.7,
+    "lemmas": [
+     "αἰών",
+     "δόξα"
+    ]
+   }
+  ]
+ },
+ "Colossae": {
+  "links": 32,
+  "into_letters": {
+   "Smyrna": 1,
+   "Philadelphia": 2,
+   "Thyatira": 1
+  },
+  "enrichment_in_church_maps": {
+   "Ephesus": 1.29,
+   "Smyrna": 2.11,
+   "Pergamum": 1.39,
+   "Thyatira": 1.19,
+   "Sardis": 1.44,
+   "Philadelphia": 1.05,
+   "Laodicea": 1.19
+  },
+  "section_counts": {
+   "1 prologue, vision": 1,
+   "12–14 woman, beasts, Lamb": 2,
+   "17–19:10 Babylon": 6,
+   "8:6–11 trumpets": 3,
+   "4–5 throne, scroll": 6,
+   "2–3 letters": 4,
+   "19:11–20 rider, thousand years, judgment": 3,
+   "6–8:5 seals": 4,
+   "15–16 bowls": 3
+  },
+  "section_enrichment": {
+   "1 prologue, vision": 0.63,
+   "2–3 letters": 0.99,
+   "4–5 throne, scroll": 3.04,
+   "6–8:5 seals": 1.3,
+   "8:6–11 trumpets": 0.64,
+   "12–14 woman, beasts, Lamb": 0.45,
+   "15–16 bowls": 1.31,
+   "17–19:10 Babylon": 1.46,
+   "19:11–20 rider, thousand years, judgment": 1.46,
+   "21–22:5 new Jerusalem": 0.0,
+   "22:6–21 close": 0.0
+  },
+  "all_links": [
+   {
+    "src": "COL 1:2",
+    "rev": "1:4",
+    "shared_lemmas": 2,
+    "score": 6.1,
+    "lemmas": [
+     "εἰρήνη",
+     "χάρις"
+    ]
+   },
+   {
+    "src": "COL 1:4",
+    "rev": "13:10",
+    "shared_lemmas": 2,
+    "score": 6.8,
+    "lemmas": [
+     "πίστις",
+     "ἅγιος"
+    ]
+   },
+   {
+    "src": "COL 1:6",
+    "rev": "17:8",
+    "shared_lemmas": 2,
+    "score": 19.9,
+    "lemmas": [
+     "κόσμος",
+     "πάρειμι"
+    ]
+   },
+   {
+    "src": "COL 1:10",
+    "rev": "9:20",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "περιπατέω",
+     "ἔργον"
+    ]
+   },
+   {
+    "src": "COL 1:11",
+    "rev": "5:13",
+    "shared_lemmas": 2,
+    "score": 20.5,
+    "lemmas": [
+     "δόξα",
+     "κράτος"
+    ]
+   },
+   {
+    "src": "COL 1:13",
+    "rev": "12:10",
+    "shared_lemmas": 2,
+    "score": 7.6,
+    "lemmas": [
+     "βασιλεία",
+     "ἐξουσία"
+    ]
+   },
+   {
+    "src": "COL 1:16",
+    "rev": "5:13",
+    "shared_lemmas": 3,
+    "score": 36.2,
+    "lemmas": [
+     "γῆ",
+     "θρόνος",
+     "οὐρανός"
+    ]
+   },
+   {
+    "src": "COL 1:18",
+    "rev": "2:8",
+    "shared_lemmas": 2,
+    "score": 21.1,
+    "lemmas": [
+     "νεκρός",
+     "ἐκκλησία"
+    ]
+   },
+   {
+    "src": "COL 1:20",
+    "rev": "11:6",
+    "shared_lemmas": 3,
+    "score": 36.0,
+    "lemmas": [
+     "αἷμα",
+     "γῆ",
+     "οὐρανός"
+    ]
+   },
+   {
+    "src": "COL 1:22",
+    "rev": "20:6",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "θάνατος",
+     "ἅγιος"
+    ]
+   },
+   {
+    "src": "COL 1:27",
+    "rev": "5:12",
+    "shared_lemmas": 2,
+    "score": 20.1,
+    "lemmas": [
+     "δόξα",
+     "πλοῦτος"
+    ]
+   },
+   {
+    "src": "COL 2:8",
+    "rev": "17:8",
+    "shared_lemmas": 2,
+    "score": 31.2,
+    "lemmas": [
+     "βλέπω",
+     "κόσμος"
+    ]
+   },
+   {
+    "src": "COL 2:10",
+    "rev": "9:19",
+    "shared_lemmas": 2,
+    "score": 19.7,
+    "lemmas": [
+     "κεφαλή",
+     "ἐξουσία"
+    ]
+   },
+   {
+    "src": "COL 2:14",
+    "rev": "7:17",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "μέσος",
+     "ἐξαλείφω"
+    ]
+   },
+   {
+    "src": "COL 2:23",
+    "rev": "5:12",
+    "shared_lemmas": 2,
+    "score": 20.9,
+    "lemmas": [
+     "σοφία",
+     "τιμή"
+    ]
+   },
+   {
+    "src": "COL 3:1",
+    "rev": "17:15",
+    "shared_lemmas": 2,
+    "score": 20.2,
+    "lemmas": [
+     "κάθημαι",
+     "οὗ"
+    ]
+   },
+   {
+    "src": "COL 3:3",
+    "rev": "16:3",
+    "shared_lemmas": 2,
+    "score": 7.6,
+    "lemmas": [
+     "ζωή",
+     "ἀποθνῄσκω"
+    ]
+   },
+   {
+    "src": "COL 3:5",
+    "rev": "16:2",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "γῆ",
+     "κακός"
+    ]
+   },
+   {
+    "src": "COL 3:8",
+    "rev": "19:15",
+    "shared_lemmas": 3,
+    "score": 23.8,
+    "lemmas": [
+     "θυμός",
+     "στόμα",
+     "ὀργή"
+    ]
+   },
+   {
+    "src": "COL 3:11",
+    "rev": "6:15",
+    "shared_lemmas": 2,
+    "score": 19.4,
+    "lemmas": [
+     "δοῦλος (II)",
+     "ἐλεύθερος"
+    ]
+   },
+   {
+    "src": "COL 3:12",
+    "rev": "20:9",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "ἀγαπάω",
+     "ἅγιος"
+    ]
+   },
+   {
+    "src": "COL 3:15",
+    "rev": "17:17",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "εἷς",
+     "καρδία"
+    ]
+   },
+   {
+    "src": "COL 3:16",
+    "rev": "5:9",
+    "shared_lemmas": 2,
+    "score": 43.4,
+    "lemmas": [
+     "ᾄδω",
+     "ᾠδή"
+    ]
+   },
+   {
+    "src": "COL 3:17",
+    "rev": "3:8",
+    "shared_lemmas": 2,
+    "score": 21.0,
+    "lemmas": [
+     "ἔργον",
+     "ὄνομα"
+    ]
+   },
+   {
+    "src": "COL 3:22",
+    "rev": "19:5",
+    "shared_lemmas": 2,
+    "score": 20.0,
+    "lemmas": [
+     "δοῦλος (II)",
+     "φοβέω"
+    ]
+   },
+   {
+    "src": "COL 4:1",
+    "rev": "15:3",
+    "shared_lemmas": 2,
+    "score": 20.0,
+    "lemmas": [
+     "δίκαιος",
+     "δοῦλος (II)"
+    ]
+   },
+   {
+    "src": "COL 4:3",
+    "rev": "3:8",
+    "shared_lemmas": 2,
+    "score": 22.0,
+    "lemmas": [
+     "θύρα",
+     "ἀνοίγω"
+    ]
+   },
+   {
+    "src": "COL 4:4",
+    "rev": "4:1",
+    "shared_lemmas": 2,
+    "score": 6.9,
+    "lemmas": [
+     "δεῖ",
+     "λαλέω"
+    ]
+   },
+   {
+    "src": "COL 4:6",
+    "rev": "17:10",
+    "shared_lemmas": 2,
+    "score": 7.6,
+    "lemmas": [
+     "δεῖ",
+     "εἷς"
+    ]
+   },
+   {
+    "src": "COL 4:7",
+    "rev": "6:11",
+    "shared_lemmas": 2,
+    "score": 7.6,
+    "lemmas": [
+     "σύνδουλος",
+     "ἀδελφός"
+    ]
+   },
+   {
+    "src": "COL 4:8",
+    "rev": "2:23",
+    "shared_lemmas": 2,
+    "score": 6.6,
+    "lemmas": [
+     "γινώσκω",
+     "καρδία"
+    ]
+   },
+   {
+    "src": "COL 4:12",
+    "rev": "8:3",
+    "shared_lemmas": 2,
+    "score": 20.8,
+    "lemmas": [
+     "προσευχή",
+     "ἵστημι"
+    ]
+   }
+  ]
+ },
+ "Galatia": {
+  "links": 34,
+  "into_letters": {
+   "Sardis": 2,
+   "Pergamum": 3,
+   "Philadelphia": 1,
+   "Thyatira": 3,
+   "Ephesus": 1
+  },
+  "enrichment_in_church_maps": {
+   "Ephesus": 1.05,
+   "Smyrna": 1.12,
+   "Pergamum": 2.16,
+   "Thyatira": 1.51,
+   "Sardis": 0.93,
+   "Philadelphia": 0.92,
+   "Laodicea": 0.61
+  },
+  "section_counts": {
+   "1 prologue, vision": 3,
+   "12–14 woman, beasts, Lamb": 7,
+   "8:6–11 trumpets": 5,
+   "21–22:5 new Jerusalem": 2,
+   "2–3 letters": 10,
+   "22:6–21 close": 2,
+   "4–5 throne, scroll": 1,
+   "6–8:5 seals": 3,
+   "19:11–20 rider, thousand years, judgment": 1
+  },
+  "section_enrichment": {
+   "1 prologue, vision": 1.79,
+   "2–3 letters": 2.34,
+   "4–5 throne, scroll": 0.48,
+   "6–8:5 seals": 0.92,
+   "8:6–11 trumpets": 1.01,
+   "12–14 woman, beasts, Lamb": 1.49,
+   "15–16 bowls": 0.0,
+   "17–19:10 Babylon": 0.0,
+   "19:11–20 rider, thousand years, judgment": 0.46,
+   "21–22:5 new Jerusalem": 0.74,
+   "22:6–21 close": 1.49
+  },
+  "all_links": [
+   {
+    "src": "GAL 1:3",
+    "rev": "1:4",
+    "shared_lemmas": 2,
+    "score": 6.1,
+    "lemmas": [
+     "εἰρήνη",
+     "χάρις"
+    ]
+   },
+   {
+    "src": "GAL 1:5",
+    "rev": "1:6",
+    "shared_lemmas": 2,
+    "score": 6.1,
+    "lemmas": [
+     "αἰών",
+     "δόξα"
+    ]
+   },
+   {
+    "src": "GAL 1:7",
+    "rev": "14:6",
+    "shared_lemmas": 2,
+    "score": 7.6,
+    "lemmas": [
+     "εὐαγγέλιον",
+     "ἄλλος"
+    ]
+   },
+   {
+    "src": "GAL 1:8",
+    "rev": "10:7",
+    "shared_lemmas": 2,
+    "score": 20.1,
+    "lemmas": [
+     "εὐαγγελίζω",
+     "ἄγγελος"
+    ]
+   },
+   {
+    "src": "GAL 1:10",
+    "rev": "22:3",
+    "shared_lemmas": 2,
+    "score": 53.0,
+    "lemmas": [
+     "δοῦλος (II)",
+     "ἔτι"
+    ]
+   },
+   {
+    "src": "GAL 1:11",
+    "rev": "14:6",
+    "shared_lemmas": 2,
+    "score": 7.4,
+    "lemmas": [
+     "εὐαγγέλιον",
+     "εὐαγγελίζω"
+    ]
+   },
+   {
+    "src": "GAL 1:13",
+    "rev": "3:1",
+    "shared_lemmas": 2,
+    "score": 20.3,
+    "lemmas": [
+     "ἐκκλησία",
+     "ὅτι"
+    ]
+   },
+   {
+    "src": "GAL 1:16",
+    "rev": "14:6",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "εὐαγγελίζω",
+     "ἔθνος"
+    ]
+   },
+   {
+    "src": "GAL 2:2",
+    "rev": "14:6",
+    "shared_lemmas": 2,
+    "score": 6.9,
+    "lemmas": [
+     "εὐαγγέλιον",
+     "ἔθνος"
+    ]
+   },
+   {
+    "src": "GAL 2:6",
+    "rev": "2:17",
+    "shared_lemmas": 2,
+    "score": 6.6,
+    "lemmas": [
+     "λαμβάνω",
+     "οὐδείς"
+    ]
+   },
+   {
+    "src": "GAL 2:12",
+    "rev": "11:18",
+    "shared_lemmas": 2,
+    "score": 21.6,
+    "lemmas": [
+     "φοβέω",
+     "ἔθνος"
+    ]
+   },
+   {
+    "src": "GAL 2:14",
+    "rev": "14:6",
+    "shared_lemmas": 2,
+    "score": 37.8,
+    "lemmas": [
+     "εὐαγγέλιον",
+     "ἔθνος"
+    ]
+   },
+   {
+    "src": "GAL 2:16",
+    "rev": "2:13",
+    "shared_lemmas": 2,
+    "score": 32.0,
+    "lemmas": [
+     "οἶδα",
+     "πίστις"
+    ]
+   },
+   {
+    "src": "GAL 2:17",
+    "rev": "9:6",
+    "shared_lemmas": 2,
+    "score": 18.3,
+    "lemmas": [
+     "εὑρίσκω",
+     "ζητέω"
+    ]
+   },
+   {
+    "src": "GAL 2:20",
+    "rev": "10:6",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "ζάω",
+     "οὐκέτι"
+    ]
+   },
+   {
+    "src": "GAL 3:2",
+    "rev": "22:17",
+    "shared_lemmas": 2,
+    "score": 20.3,
+    "lemmas": [
+     "θέλω",
+     "λαμβάνω"
+    ]
+   },
+   {
+    "src": "GAL 3:5",
+    "rev": "3:8",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "δύναμις",
+     "ἔργον"
+    ]
+   },
+   {
+    "src": "GAL 3:9",
+    "rev": "2:13",
+    "shared_lemmas": 2,
+    "score": 7.4,
+    "lemmas": [
+     "πίστις",
+     "πιστός"
+    ]
+   },
+   {
+    "src": "GAL 3:10",
+    "rev": "21:27",
+    "shared_lemmas": 2,
+    "score": 58.0,
+    "lemmas": [
+     "βιβλίον",
+     "γράφω"
+    ]
+   },
+   {
+    "src": "GAL 3:13",
+    "rev": "22:19",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "γράφω",
+     "ξύλον"
+    ]
+   },
+   {
+    "src": "GAL 3:14",
+    "rev": "5:12",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "εὐλογία",
+     "λαμβάνω"
+    ]
+   },
+   {
+    "src": "GAL 3:19",
+    "rev": "8:4",
+    "shared_lemmas": 2,
+    "score": 6.6,
+    "lemmas": [
+     "χείρ",
+     "ἄγγελος"
+    ]
+   },
+   {
+    "src": "GAL 3:28",
+    "rev": "6:15",
+    "shared_lemmas": 2,
+    "score": 19.4,
+    "lemmas": [
+     "δοῦλος (II)",
+     "ἐλεύθερος"
+    ]
+   },
+   {
+    "src": "GAL 4:9",
+    "rev": "3:3",
+    "shared_lemmas": 2,
+    "score": 6.9,
+    "lemmas": [
+     "γινώσκω",
+     "πῶς"
+    ]
+   },
+   {
+    "src": "GAL 4:10",
+    "rev": "9:15",
+    "shared_lemmas": 2,
+    "score": 23.5,
+    "lemmas": [
+     "μήν (II)",
+     "ἐνιαυτός"
+    ]
+   },
+   {
+    "src": "GAL 4:20",
+    "rev": "12:10",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "φωνή",
+     "ἄρτι"
+    ]
+   },
+   {
+    "src": "GAL 4:23",
+    "rev": "19:18",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "σάρξ",
+     "ἐλεύθερος"
+    ]
+   },
+   {
+    "src": "GAL 4:27",
+    "rev": "12:2",
+    "shared_lemmas": 2,
+    "score": 24.2,
+    "lemmas": [
+     "τίκτω",
+     "ὠδίνω"
+    ]
+   },
+   {
+    "src": "GAL 5:6",
+    "rev": "2:19",
+    "shared_lemmas": 2,
+    "score": 5.8,
+    "lemmas": [
+     "πίστις",
+     "ἀγάπη"
+    ]
+   },
+   {
+    "src": "GAL 5:11",
+    "rev": "6:11",
+    "shared_lemmas": 2,
+    "score": 7.4,
+    "lemmas": [
+     "ἀδελφός",
+     "ἔτι"
+    ]
+   },
+   {
+    "src": "GAL 5:13",
+    "rev": "1:9",
+    "shared_lemmas": 2,
+    "score": 6.7,
+    "lemmas": [
+     "καλέω",
+     "ἀδελφός"
+    ]
+   },
+   {
+    "src": "GAL 5:22",
+    "rev": "2:19",
+    "shared_lemmas": 2,
+    "score": 5.8,
+    "lemmas": [
+     "πίστις",
+     "ἀγάπη"
+    ]
+   },
+   {
+    "src": "GAL 6:4",
+    "rev": "2:23",
+    "shared_lemmas": 2,
+    "score": 6.9,
+    "lemmas": [
+     "ἔργον",
+     "ἕκαστος"
+    ]
+   },
+   {
+    "src": "GAL 6:17",
+    "rev": "2:2",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "βαστάζω",
+     "κόπος"
+    ]
+   }
+  ]
+ },
+ "Thessalonica": {
+  "links": 42,
+  "into_letters": {
+   "Thyatira": 8,
+   "Philadelphia": 1,
+   "Pergamum": 2,
+   "Ephesus": 2,
+   "Smyrna": 1,
+   "Sardis": 5
+  },
+  "enrichment_in_church_maps": {
+   "Ephesus": 1.26,
+   "Smyrna": 1.4,
+   "Pergamum": 1.88,
+   "Thyatira": 1.71,
+   "Sardis": 0.97,
+   "Philadelphia": 1.76,
+   "Laodicea": 2.08
+  },
+  "section_counts": {
+   "1 prologue, vision": 6,
+   "2–3 letters": 19,
+   "8:6–11 trumpets": 3,
+   "17–19:10 Babylon": 3,
+   "12–14 woman, beasts, Lamb": 4,
+   "4–5 throne, scroll": 2,
+   "21–22:5 new Jerusalem": 2,
+   "19:11–20 rider, thousand years, judgment": 2,
+   "15–16 bowls": 1
+  },
+  "section_enrichment": {
+   "1 prologue, vision": 2.89,
+   "2–3 letters": 3.59,
+   "4–5 throne, scroll": 0.77,
+   "6–8:5 seals": 0.0,
+   "8:6–11 trumpets": 0.49,
+   "12–14 woman, beasts, Lamb": 0.69,
+   "15–16 bowls": 0.33,
+   "17–19:10 Babylon": 0.56,
+   "19:11–20 rider, thousand years, judgment": 0.74,
+   "21–22:5 new Jerusalem": 0.6,
+   "22:6–21 close": 0.0
+  },
+  "all_links": [
+   {
+    "src": "1TH 1:1",
+    "rev": "1:4",
+    "shared_lemmas": 3,
+    "score": 21.3,
+    "lemmas": [
+     "εἰρήνη",
+     "χάρις",
+     "ἐκκλησία"
+    ]
+   },
+   {
+    "src": "1TH 1:3",
+    "rev": "2:19",
+    "shared_lemmas": 4,
+    "score": 40.7,
+    "lemmas": [
+     "πίστις",
+     "ἀγάπη",
+     "ἔργον",
+     "ὑπομονή"
+    ]
+   },
+   {
+    "src": "1TH 1:5",
+    "rev": "3:8",
+    "shared_lemmas": 2,
+    "score": 35.7,
+    "lemmas": [
+     "δύναμις",
+     "οἶδα"
+    ]
+   },
+   {
+    "src": "1TH 1:10",
+    "rev": "11:18",
+    "shared_lemmas": 2,
+    "score": 22.5,
+    "lemmas": [
+     "νεκρός",
+     "ὀργή"
+    ]
+   },
+   {
+    "src": "1TH 2:5",
+    "rev": "2:13",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "μάρτυς",
+     "οἶδα"
+    ]
+   },
+   {
+    "src": "1TH 2:6",
+    "rev": "18:1",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "δόξα",
+     "ἄλλος"
+    ]
+   },
+   {
+    "src": "1TH 2:7",
+    "rev": "2:2",
+    "shared_lemmas": 2,
+    "score": 19.2,
+    "lemmas": [
+     "δύναμαι",
+     "ἀπόστολος"
+    ]
+   },
+   {
+    "src": "1TH 2:9",
+    "rev": "12:10",
+    "shared_lemmas": 2,
+    "score": 36.7,
+    "lemmas": [
+     "νύξ",
+     "ἀδελφός"
+    ]
+   },
+   {
+    "src": "1TH 2:11",
+    "rev": "2:23",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "τέκνον",
+     "ἕκαστος"
+    ]
+   },
+   {
+    "src": "1TH 2:12",
+    "rev": "1:9",
+    "shared_lemmas": 2,
+    "score": 18.4,
+    "lemmas": [
+     "βασιλεία",
+     "καλέω"
+    ]
+   },
+   {
+    "src": "1TH 2:16",
+    "rev": "2:26",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "τέλος",
+     "ἔθνος"
+    ]
+   },
+   {
+    "src": "1TH 2:17",
+    "rev": "12:14",
+    "shared_lemmas": 2,
+    "score": 7.2,
+    "lemmas": [
+     "καιρός",
+     "πρόσωπον"
+    ]
+   },
+   {
+    "src": "1TH 3:3",
+    "rev": "2:9",
+    "shared_lemmas": 2,
+    "score": 7.6,
+    "lemmas": [
+     "θλῖψις",
+     "οἶδα"
+    ]
+   },
+   {
+    "src": "1TH 3:5",
+    "rev": "2:2",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "κόπος",
+     "πειράζω"
+    ]
+   },
+   {
+    "src": "1TH 3:6",
+    "rev": "2:19",
+    "shared_lemmas": 2,
+    "score": 5.8,
+    "lemmas": [
+     "πίστις",
+     "ἀγάπη"
+    ]
+   },
+   {
+    "src": "1TH 3:7",
+    "rev": "1:9",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "θλῖψις",
+     "ἀδελφός"
+    ]
+   },
+   {
+    "src": "1TH 4:1",
+    "rev": "9:20",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "λοιπός",
+     "περιπατέω"
+    ]
+   },
+   {
+    "src": "1TH 4:15",
+    "rev": "3:1",
+    "shared_lemmas": 2,
+    "score": 20.1,
+    "lemmas": [
+     "ζάω",
+     "ὅτι"
+    ]
+   },
+   {
+    "src": "1TH 4:16",
+    "rev": "4:1",
+    "shared_lemmas": 4,
+    "score": 45.2,
+    "lemmas": [
+     "οὐρανός",
+     "πρῶτος",
+     "σάλπιγξ",
+     "φωνή"
+    ]
+   },
+   {
+    "src": "1TH 5:1",
+    "rev": "1:3",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "γράφω",
+     "καιρός"
+    ]
+   },
+   {
+    "src": "1TH 5:5",
+    "rev": "22:5",
+    "shared_lemmas": 2,
+    "score": 34.9,
+    "lemmas": [
+     "νύξ",
+     "φῶς"
+    ]
+   },
+   {
+    "src": "1TH 5:6",
+    "rev": "3:2",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "γρηγορέω",
+     "λοιπός"
+    ]
+   },
+   {
+    "src": "1TH 5:8",
+    "rev": "2:19",
+    "shared_lemmas": 2,
+    "score": 5.8,
+    "lemmas": [
+     "πίστις",
+     "ἀγάπη"
+    ]
+   },
+   {
+    "src": "1TH 5:10",
+    "rev": "3:2",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "γρηγορέω",
+     "ἀποθνῄσκω"
+    ]
+   },
+   {
+    "src": "1TH 5:13",
+    "rev": "2:19",
+    "shared_lemmas": 2,
+    "score": 7.4,
+    "lemmas": [
+     "ἀγάπη",
+     "ἔργον"
+    ]
+   },
+   {
+    "src": "1TH 5:23",
+    "rev": "18:13",
+    "shared_lemmas": 2,
+    "score": 7.2,
+    "lemmas": [
+     "σῶμα",
+     "ψυχή"
+    ]
+   },
+   {
+    "src": "1TH 5:24",
+    "rev": "19:11",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "καλέω",
+     "πιστός"
+    ]
+   },
+   {
+    "src": "2TH 1:2",
+    "rev": "1:4",
+    "shared_lemmas": 2,
+    "score": 6.1,
+    "lemmas": [
+     "εἰρήνη",
+     "χάρις"
+    ]
+   },
+   {
+    "src": "2TH 1:3",
+    "rev": "21:21",
+    "shared_lemmas": 2,
+    "score": 16.6,
+    "lemmas": [
+     "εἷς",
+     "ἕκαστος"
+    ]
+   },
+   {
+    "src": "2TH 1:4",
+    "rev": "1:9",
+    "shared_lemmas": 2,
+    "score": 21.3,
+    "lemmas": [
+     "θλῖψις",
+     "ὑπομονή"
+    ]
+   },
+   {
+    "src": "2TH 1:5",
+    "rev": "16:7",
+    "shared_lemmas": 2,
+    "score": 20.9,
+    "lemmas": [
+     "δίκαιος",
+     "κρίσις"
+    ]
+   },
+   {
+    "src": "2TH 1:7",
+    "rev": "11:15",
+    "shared_lemmas": 2,
+    "score": 17.7,
+    "lemmas": [
+     "οὐρανός",
+     "ἄγγελος"
+    ]
+   },
+   {
+    "src": "2TH 1:8",
+    "rev": "19:12",
+    "shared_lemmas": 3,
+    "score": 44.4,
+    "lemmas": [
+     "οἶδα",
+     "πῦρ",
+     "φλόξ"
+    ]
+   },
+   {
+    "src": "2TH 1:9",
+    "rev": "5:12",
+    "shared_lemmas": 2,
+    "score": 7.6,
+    "lemmas": [
+     "δόξα",
+     "ἰσχύς"
+    ]
+   },
+   {
+    "src": "2TH 1:10",
+    "rev": "17:6",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "θαυμάζω",
+     "ἅγιος"
+    ]
+   },
+   {
+    "src": "2TH 1:11",
+    "rev": "3:2",
+    "shared_lemmas": 2,
+    "score": 19.7,
+    "lemmas": [
+     "πληρόω",
+     "ἔργον"
+    ]
+   },
+   {
+    "src": "2TH 2:6",
+    "rev": "12:12",
+    "shared_lemmas": 2,
+    "score": 7.4,
+    "lemmas": [
+     "καιρός",
+     "οἶδα"
+    ]
+   },
+   {
+    "src": "2TH 2:13",
+    "rev": "12:10",
+    "shared_lemmas": 2,
+    "score": 18.6,
+    "lemmas": [
+     "σωτηρία",
+     "ἀδελφός"
+    ]
+   },
+   {
+    "src": "2TH 2:15",
+    "rev": "2:14",
+    "shared_lemmas": 2,
+    "score": 7.6,
+    "lemmas": [
+     "διδάσκω",
+     "κρατέω"
+    ]
+   },
+   {
+    "src": "2TH 2:17",
+    "rev": "2:23",
+    "shared_lemmas": 2,
+    "score": 19.3,
+    "lemmas": [
+     "καρδία",
+     "ἔργον"
+    ]
+   },
+   {
+    "src": "2TH 3:5",
+    "rev": "2:19",
+    "shared_lemmas": 2,
+    "score": 7.2,
+    "lemmas": [
+     "ἀγάπη",
+     "ὑπομονή"
+    ]
+   },
+   {
+    "src": "2TH 3:6",
+    "rev": "3:4",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "περιπατέω",
+     "ὄνομα"
+    ]
+   }
+  ]
+ },
+ "Rome": {
+  "links": 123,
+  "into_letters": {
+   "Thyatira": 7,
+   "Sardis": 8,
+   "Philadelphia": 2,
+   "Pergamum": 4,
+   "Ephesus": 3,
+   "Smyrna": 7,
+   "Laodicea": 1
+  },
+  "enrichment_in_church_maps": {
+   "Ephesus": 1.31,
+   "Smyrna": 1.89,
+   "Pergamum": 1.04,
+   "Thyatira": 1.36,
+   "Sardis": 1.58,
+   "Philadelphia": 1.42,
+   "Laodicea": 1.3
+  },
+  "section_counts": {
+   "8:6–11 trumpets": 13,
+   "19:11–20 rider, thousand years, judgment": 11,
+   "4–5 throne, scroll": 10,
+   "1 prologue, vision": 7,
+   "2–3 letters": 32,
+   "21–22:5 new Jerusalem": 3,
+   "12–14 woman, beasts, Lamb": 13,
+   "17–19:10 Babylon": 9,
+   "15–16 bowls": 13,
+   "22:6–21 close": 5,
+   "6–8:5 seals": 7
+  },
+  "section_enrichment": {
+   "1 prologue, vision": 1.15,
+   "2–3 letters": 2.07,
+   "4–5 throne, scroll": 1.32,
+   "6–8:5 seals": 0.59,
+   "8:6–11 trumpets": 0.73,
+   "12–14 woman, beasts, Lamb": 0.76,
+   "15–16 bowls": 1.48,
+   "17–19:10 Babylon": 0.57,
+   "19:11–20 rider, thousand years, judgment": 1.39,
+   "21–22:5 new Jerusalem": 0.31,
+   "22:6–21 close": 1.03
+  },
+  "all_links": [
+   {
+    "src": "ROM 1:2",
+    "rev": "11:18",
+    "shared_lemmas": 2,
+    "score": 6.6,
+    "lemmas": [
+     "προφήτης",
+     "ἅγιος"
+    ]
+   },
+   {
+    "src": "ROM 1:4",
+    "rev": "20:5",
+    "shared_lemmas": 2,
+    "score": 6.2,
+    "lemmas": [
+     "νεκρός",
+     "ἀνάστασις"
+    ]
+   },
+   {
+    "src": "ROM 1:5",
+    "rev": "5:9",
+    "shared_lemmas": 2,
+    "score": 18.5,
+    "lemmas": [
+     "λαμβάνω",
+     "ἔθνος"
+    ]
+   },
+   {
+    "src": "ROM 1:7",
+    "rev": "1:4",
+    "shared_lemmas": 2,
+    "score": 17.9,
+    "lemmas": [
+     "εἰρήνη",
+     "χάρις"
+    ]
+   },
+   {
+    "src": "ROM 1:8",
+    "rev": "2:19",
+    "shared_lemmas": 2,
+    "score": 7.6,
+    "lemmas": [
+     "πίστις",
+     "πρῶτος"
+    ]
+   },
+   {
+    "src": "ROM 1:13",
+    "rev": "22:2",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "καρπός",
+     "ἔθνος"
+    ]
+   },
+   {
+    "src": "ROM 1:16",
+    "rev": "12:10",
+    "shared_lemmas": 2,
+    "score": 19.4,
+    "lemmas": [
+     "δύναμις",
+     "σωτηρία"
+    ]
+   },
+   {
+    "src": "ROM 1:17",
+    "rev": "3:1",
+    "shared_lemmas": 2,
+    "score": 17.5,
+    "lemmas": [
+     "γράφω",
+     "ζάω"
+    ]
+   },
+   {
+    "src": "ROM 1:21",
+    "rev": "18:7",
+    "shared_lemmas": 2,
+    "score": 21.0,
+    "lemmas": [
+     "δοξάζω",
+     "καρδία"
+    ]
+   },
+   {
+    "src": "ROM 1:25",
+    "rev": "10:6",
+    "shared_lemmas": 2,
+    "score": 21.0,
+    "lemmas": [
+     "αἰών",
+     "κτίζω"
+    ]
+   },
+   {
+    "src": "ROM 1:32",
+    "rev": "15:4",
+    "shared_lemmas": 2,
+    "score": 20.7,
+    "lemmas": [
+     "δικαίωμα",
+     "μόνος"
+    ]
+   },
+   {
+    "src": "ROM 2:3",
+    "rev": "18:20",
+    "shared_lemmas": 2,
+    "score": 20.4,
+    "lemmas": [
+     "κρίμα",
+     "κρίνω"
+    ]
+   },
+   {
+    "src": "ROM 2:6",
+    "rev": "22:12",
+    "shared_lemmas": 3,
+    "score": 22.1,
+    "lemmas": [
+     "ἀποδίδωμι",
+     "ἔργον",
+     "ἕκαστος"
+    ]
+   },
+   {
+    "src": "ROM 2:7",
+    "rev": "20:12",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "ζωή",
+     "ἔργον"
+    ]
+   },
+   {
+    "src": "ROM 2:8",
+    "rev": "14:10",
+    "shared_lemmas": 2,
+    "score": 7.2,
+    "lemmas": [
+     "θυμός",
+     "ὀργή"
+    ]
+   },
+   {
+    "src": "ROM 2:9",
+    "rev": "16:2",
+    "shared_lemmas": 2,
+    "score": 21.7,
+    "lemmas": [
+     "κακός",
+     "πρῶτος"
+    ]
+   },
+   {
+    "src": "ROM 2:10",
+    "rev": "4:11",
+    "shared_lemmas": 2,
+    "score": 18.8,
+    "lemmas": [
+     "δόξα",
+     "τιμή"
+    ]
+   },
+   {
+    "src": "ROM 2:15",
+    "rev": "2:23",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "καρδία",
+     "ἔργον"
+    ]
+   },
+   {
+    "src": "ROM 2:24",
+    "rev": "13:6",
+    "shared_lemmas": 2,
+    "score": 19.5,
+    "lemmas": [
+     "βλασφημέω",
+     "ὄνομα"
+    ]
+   },
+   {
+    "src": "ROM 3:4",
+    "rev": "3:12",
+    "shared_lemmas": 2,
+    "score": 36.5,
+    "lemmas": [
+     "γράφω",
+     "νικάω"
+    ]
+   },
+   {
+    "src": "ROM 3:13",
+    "rev": "5:9",
+    "shared_lemmas": 2,
+    "score": 7.6,
+    "lemmas": [
+     "γλῶσσα",
+     "ἀνοίγω"
+    ]
+   },
+   {
+    "src": "ROM 3:15",
+    "rev": "16:3",
+    "shared_lemmas": 2,
+    "score": 6.7,
+    "lemmas": [
+     "αἷμα",
+     "ἐκχέω"
+    ]
+   },
+   {
+    "src": "ROM 3:19",
+    "rev": "13:5",
+    "shared_lemmas": 2,
+    "score": 6.7,
+    "lemmas": [
+     "λαλέω",
+     "στόμα"
+    ]
+   },
+   {
+    "src": "ROM 3:26",
+    "rev": "22:11",
+    "shared_lemmas": 2,
+    "score": 7.2,
+    "lemmas": [
+     "δίκαιος",
+     "δικαιοσύνη"
+    ]
+   },
+   {
+    "src": "ROM 3:27",
+    "rev": "2:13",
+    "shared_lemmas": 2,
+    "score": 7.6,
+    "lemmas": [
+     "πίστις",
+     "ποῦ"
+    ]
+   },
+   {
+    "src": "ROM 3:28",
+    "rev": "2:19",
+    "shared_lemmas": 2,
+    "score": 6.1,
+    "lemmas": [
+     "πίστις",
+     "ἔργον"
+    ]
+   },
+   {
+    "src": "ROM 3:29",
+    "rev": "15:4",
+    "shared_lemmas": 2,
+    "score": 7.4,
+    "lemmas": [
+     "μόνος",
+     "ἔθνος"
+    ]
+   },
+   {
+    "src": "ROM 4:11",
+    "rev": "5:9",
+    "shared_lemmas": 2,
+    "score": 37.4,
+    "lemmas": [
+     "λαμβάνω",
+     "σφραγίς"
+    ]
+   },
+   {
+    "src": "ROM 4:17",
+    "rev": "1:17",
+    "shared_lemmas": 2,
+    "score": 36.6,
+    "lemmas": [
+     "νεκρός",
+     "τίθημι"
+    ]
+   },
+   {
+    "src": "ROM 5:3",
+    "rev": "2:2",
+    "shared_lemmas": 2,
+    "score": 19.6,
+    "lemmas": [
+     "οἶδα",
+     "ὑπομονή"
+    ]
+   },
+   {
+    "src": "ROM 5:5",
+    "rev": "16:6",
+    "shared_lemmas": 2,
+    "score": 21.5,
+    "lemmas": [
+     "ἅγιος",
+     "ἐκχέω"
+    ]
+   },
+   {
+    "src": "ROM 5:10",
+    "rev": "2:10",
+    "shared_lemmas": 2,
+    "score": 6.0,
+    "lemmas": [
+     "ζωή",
+     "θάνατος"
+    ]
+   },
+   {
+    "src": "ROM 5:12",
+    "rev": "13:3",
+    "shared_lemmas": 2,
+    "score": 7.6,
+    "lemmas": [
+     "εἷς",
+     "θάνατος"
+    ]
+   },
+   {
+    "src": "ROM 5:14",
+    "rev": "2:10",
+    "shared_lemmas": 2,
+    "score": 20.7,
+    "lemmas": [
+     "θάνατος",
+     "μέλλω"
+    ]
+   },
+   {
+    "src": "ROM 5:15",
+    "rev": "18:21",
+    "shared_lemmas": 2,
+    "score": 16.8,
+    "lemmas": [
+     "εἷς",
+     "οὕτω"
+    ]
+   },
+   {
+    "src": "ROM 5:16",
+    "rev": "17:1",
+    "shared_lemmas": 2,
+    "score": 22.4,
+    "lemmas": [
+     "εἷς",
+     "κρίμα"
+    ]
+   },
+   {
+    "src": "ROM 5:17",
+    "rev": "11:17",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "βασιλεύω",
+     "λαμβάνω"
+    ]
+   },
+   {
+    "src": "ROM 5:18",
+    "rev": "3:5",
+    "shared_lemmas": 2,
+    "score": 7.0,
+    "lemmas": [
+     "ζωή",
+     "οὕτω"
+    ]
+   },
+   {
+    "src": "ROM 5:19",
+    "rev": "18:21",
+    "shared_lemmas": 2,
+    "score": 6.2,
+    "lemmas": [
+     "εἷς",
+     "οὕτω"
+    ]
+   },
+   {
+    "src": "ROM 5:21",
+    "rev": "20:6",
+    "shared_lemmas": 2,
+    "score": 7.6,
+    "lemmas": [
+     "βασιλεύω",
+     "θάνατος"
+    ]
+   },
+   {
+    "src": "ROM 6:4",
+    "rev": "3:5",
+    "shared_lemmas": 2,
+    "score": 20.1,
+    "lemmas": [
+     "ζωή",
+     "οὕτω"
+    ]
+   },
+   {
+    "src": "ROM 6:5",
+    "rev": "20:6",
+    "shared_lemmas": 2,
+    "score": 19.2,
+    "lemmas": [
+     "θάνατος",
+     "ἀνάστασις"
+    ]
+   },
+   {
+    "src": "ROM 6:9",
+    "rev": "3:1",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "νεκρός",
+     "οἶδα"
+    ]
+   },
+   {
+    "src": "ROM 6:11",
+    "rev": "3:1",
+    "shared_lemmas": 2,
+    "score": 30.5,
+    "lemmas": [
+     "ζάω",
+     "νεκρός"
+    ]
+   },
+   {
+    "src": "ROM 6:13",
+    "rev": "3:1",
+    "shared_lemmas": 2,
+    "score": 16.6,
+    "lemmas": [
+     "ζάω",
+     "νεκρός"
+    ]
+   },
+   {
+    "src": "ROM 6:19",
+    "rev": "19:18",
+    "shared_lemmas": 2,
+    "score": 7.4,
+    "lemmas": [
+     "δοῦλος (II)",
+     "σάρξ"
+    ]
+   },
+   {
+    "src": "ROM 6:20",
+    "rev": "6:15",
+    "shared_lemmas": 2,
+    "score": 6.6,
+    "lemmas": [
+     "δοῦλος (II)",
+     "ἐλεύθερος"
+    ]
+   },
+   {
+    "src": "ROM 6:22",
+    "rev": "21:6",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "ζωή",
+     "τέλος"
+    ]
+   },
+   {
+    "src": "ROM 6:23",
+    "rev": "2:10",
+    "shared_lemmas": 2,
+    "score": 6.0,
+    "lemmas": [
+     "ζωή",
+     "θάνατος"
+    ]
+   },
+   {
+    "src": "ROM 7:1",
+    "rev": "10:6",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "ζάω",
+     "χρόνος"
+    ]
+   },
+   {
+    "src": "ROM 7:7",
+    "rev": "7:14",
+    "shared_lemmas": 2,
+    "score": 16.7,
+    "lemmas": [
+     "εἶπον",
+     "οἶδα"
+    ]
+   },
+   {
+    "src": "ROM 7:8",
+    "rev": "1:5",
+    "shared_lemmas": 2,
+    "score": 7.2,
+    "lemmas": [
+     "νεκρός",
+     "ἁμαρτία"
+    ]
+   },
+   {
+    "src": "ROM 7:10",
+    "rev": "9:6",
+    "shared_lemmas": 3,
+    "score": 22.1,
+    "lemmas": [
+     "εὑρίσκω",
+     "θάνατος",
+     "ἀποθνῄσκω"
+    ]
+   },
+   {
+    "src": "ROM 7:11",
+    "rev": "18:4",
+    "shared_lemmas": 2,
+    "score": 6.8,
+    "lemmas": [
+     "λαμβάνω",
+     "ἁμαρτία"
+    ]
+   },
+   {
+    "src": "ROM 7:12",
+    "rev": "14:12",
+    "shared_lemmas": 2,
+    "score": 7.6,
+    "lemmas": [
+     "ἅγιος",
+     "ἐντολή"
+    ]
+   },
+   {
+    "src": "ROM 7:21",
+    "rev": "2:2",
+    "shared_lemmas": 2,
+    "score": 7.6,
+    "lemmas": [
+     "εὑρίσκω",
+     "κακός"
+    ]
+   },
+   {
+    "src": "ROM 8:2",
+    "rev": "2:10",
+    "shared_lemmas": 2,
+    "score": 6.0,
+    "lemmas": [
+     "ζωή",
+     "θάνατος"
+    ]
+   },
+   {
+    "src": "ROM 8:6",
+    "rev": "2:10",
+    "shared_lemmas": 2,
+    "score": 6.0,
+    "lemmas": [
+     "ζωή",
+     "θάνατος"
+    ]
+   },
+   {
+    "src": "ROM 8:10",
+    "rev": "1:5",
+    "shared_lemmas": 2,
+    "score": 7.2,
+    "lemmas": [
+     "νεκρός",
+     "ἁμαρτία"
+    ]
+   },
+   {
+    "src": "ROM 8:13",
+    "rev": "3:2",
+    "shared_lemmas": 2,
+    "score": 7.2,
+    "lemmas": [
+     "μέλλω",
+     "ἀποθνῄσκω"
+    ]
+   },
+   {
+    "src": "ROM 8:15",
+    "rev": "10:8",
+    "shared_lemmas": 2,
+    "score": 7.4,
+    "lemmas": [
+     "λαμβάνω",
+     "πάλιν"
+    ]
+   },
+   {
+    "src": "ROM 8:18",
+    "rev": "4:11",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "δόξα",
+     "ἄξιος"
+    ]
+   },
+   {
+    "src": "ROM 8:27",
+    "rev": "2:23",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "καρδία",
+     "ἐραυνάω"
+    ]
+   },
+   {
+    "src": "ROM 8:38",
+    "rev": "2:10",
+    "shared_lemmas": 3,
+    "score": 20.3,
+    "lemmas": [
+     "ζωή",
+     "θάνατος",
+     "μέλλω"
+    ]
+   },
+   {
+    "src": "ROM 9:12",
+    "rev": "7:14",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "εἶπον",
+     "μέγας"
+    ]
+   },
+   {
+    "src": "ROM 9:17",
+    "rev": "18:3",
+    "shared_lemmas": 2,
+    "score": 18.5,
+    "lemmas": [
+     "γῆ",
+     "δύναμις"
+    ]
+   },
+   {
+    "src": "ROM 9:19",
+    "rev": "6:11",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "εἶπον",
+     "ἔτι"
+    ]
+   },
+   {
+    "src": "ROM 9:23",
+    "rev": "5:12",
+    "shared_lemmas": 2,
+    "score": 7.2,
+    "lemmas": [
+     "δόξα",
+     "πλοῦτος"
+    ]
+   },
+   {
+    "src": "ROM 9:24",
+    "rev": "15:4",
+    "shared_lemmas": 2,
+    "score": 18.4,
+    "lemmas": [
+     "μόνος",
+     "ἔθνος"
+    ]
+   },
+   {
+    "src": "ROM 9:26",
+    "rev": "12:6",
+    "shared_lemmas": 2,
+    "score": 21.8,
+    "lemmas": [
+     "τόπος",
+     "ἐκεῖ"
+    ]
+   },
+   {
+    "src": "ROM 9:27",
+    "rev": "20:8",
+    "shared_lemmas": 3,
+    "score": 23.8,
+    "lemmas": [
+     "θάλασσα",
+     "ἀριθμός",
+     "ἄμμος"
+    ]
+   },
+   {
+    "src": "ROM 9:32",
+    "rev": "2:19",
+    "shared_lemmas": 2,
+    "score": 6.1,
+    "lemmas": [
+     "πίστις",
+     "ἔργον"
+    ]
+   },
+   {
+    "src": "ROM 10:1",
+    "rev": "12:10",
+    "shared_lemmas": 2,
+    "score": 18.6,
+    "lemmas": [
+     "σωτηρία",
+     "ἀδελφός"
+    ]
+   },
+   {
+    "src": "ROM 10:5",
+    "rev": "2:8",
+    "shared_lemmas": 2,
+    "score": 6.9,
+    "lemmas": [
+     "γράφω",
+     "ζάω"
+    ]
+   },
+   {
+    "src": "ROM 10:6",
+    "rev": "4:1",
+    "shared_lemmas": 2,
+    "score": 17.5,
+    "lemmas": [
+     "οὐρανός",
+     "ἀναβαίνω"
+    ]
+   },
+   {
+    "src": "ROM 10:7",
+    "rev": "20:1",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "καταβαίνω",
+     "ἄβυσσος"
+    ]
+   },
+   {
+    "src": "ROM 10:15",
+    "rev": "2:18",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "γράφω",
+     "πούς"
+    ]
+   },
+   {
+    "src": "ROM 10:18",
+    "rev": "14:18",
+    "shared_lemmas": 2,
+    "score": 16.4,
+    "lemmas": [
+     "γῆ",
+     "ἐξέρχομαι"
+    ]
+   },
+   {
+    "src": "ROM 10:20",
+    "rev": "9:6",
+    "shared_lemmas": 2,
+    "score": 18.3,
+    "lemmas": [
+     "εὑρίσκω",
+     "ζητέω"
+    ]
+   },
+   {
+    "src": "ROM 10:21",
+    "rev": "7:9",
+    "shared_lemmas": 2,
+    "score": 7.0,
+    "lemmas": [
+     "λαός",
+     "χείρ"
+    ]
+   },
+   {
+    "src": "ROM 11:1",
+    "rev": "5:9",
+    "shared_lemmas": 2,
+    "score": 55.3,
+    "lemmas": [
+     "λαός",
+     "φυλή"
+    ]
+   },
+   {
+    "src": "ROM 11:3",
+    "rev": "6:9",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "θυσιαστήριον",
+     "ψυχή"
+    ]
+   },
+   {
+    "src": "ROM 11:8",
+    "rev": "2:17",
+    "shared_lemmas": 2,
+    "score": 96.5,
+    "lemmas": [
+     "γράφω",
+     "οὖς"
+    ]
+   },
+   {
+    "src": "ROM 11:10",
+    "rev": "3:18",
+    "shared_lemmas": 2,
+    "score": 19.0,
+    "lemmas": [
+     "βλέπω",
+     "ὀφθαλμός"
+    ]
+   },
+   {
+    "src": "ROM 11:11",
+    "rev": "16:19",
+    "shared_lemmas": 2,
+    "score": 20.9,
+    "lemmas": [
+     "πίπτω",
+     "ἔθνος"
+    ]
+   },
+   {
+    "src": "ROM 11:13",
+    "rev": "15:4",
+    "shared_lemmas": 2,
+    "score": 7.2,
+    "lemmas": [
+     "δοξάζω",
+     "ἔθνος"
+    ]
+   },
+   {
+    "src": "ROM 11:15",
+    "rev": "16:3",
+    "shared_lemmas": 2,
+    "score": 7.2,
+    "lemmas": [
+     "ζωή",
+     "νεκρός"
+    ]
+   },
+   {
+    "src": "ROM 11:25",
+    "rev": "16:19",
+    "shared_lemmas": 2,
+    "score": 22.6,
+    "lemmas": [
+     "μέρος",
+     "ἔθνος"
+    ]
+   },
+   {
+    "src": "ROM 11:33",
+    "rev": "5:12",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "πλοῦτος",
+     "σοφία"
+    ]
+   },
+   {
+    "src": "ROM 11:36",
+    "rev": "5:13",
+    "shared_lemmas": 2,
+    "score": 17.9,
+    "lemmas": [
+     "αἰών",
+     "δόξα"
+    ]
+   },
+   {
+    "src": "ROM 12:3",
+    "rev": "13:10",
+    "shared_lemmas": 2,
+    "score": 18.2,
+    "lemmas": [
+     "δεῖ",
+     "πίστις"
+    ]
+   },
+   {
+    "src": "ROM 12:5",
+    "rev": "18:21",
+    "shared_lemmas": 2,
+    "score": 6.2,
+    "lemmas": [
+     "εἷς",
+     "οὕτω"
+    ]
+   },
+   {
+    "src": "ROM 12:20",
+    "rev": "11:5",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "πῦρ",
+     "ἐχθρός"
+    ]
+   },
+   {
+    "src": "ROM 13:2",
+    "rev": "20:4",
+    "shared_lemmas": 2,
+    "score": 19.8,
+    "lemmas": [
+     "κρίμα",
+     "λαμβάνω"
+    ]
+   },
+   {
+    "src": "ROM 13:3",
+    "rev": "11:6",
+    "shared_lemmas": 2,
+    "score": 36.8,
+    "lemmas": [
+     "θέλω",
+     "ἐξουσία"
+    ]
+   },
+   {
+    "src": "ROM 13:4",
+    "rev": "11:18",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "φοβέω",
+     "ὀργή"
+    ]
+   },
+   {
+    "src": "ROM 13:11",
+    "rev": "1:3",
+    "shared_lemmas": 2,
+    "score": 7.6,
+    "lemmas": [
+     "καιρός",
+     "ἐγγύς"
+    ]
+   },
+   {
+    "src": "ROM 13:12",
+    "rev": "22:5",
+    "shared_lemmas": 2,
+    "score": 7.6,
+    "lemmas": [
+     "νύξ",
+     "φῶς"
+    ]
+   },
+   {
+    "src": "ROM 14:4",
+    "rev": "20:12",
+    "shared_lemmas": 2,
+    "score": 18.4,
+    "lemmas": [
+     "κρίνω",
+     "ἵστημι"
+    ]
+   },
+   {
+    "src": "ROM 14:5",
+    "rev": "20:13",
+    "shared_lemmas": 2,
+    "score": 7.6,
+    "lemmas": [
+     "κρίνω",
+     "ἕκαστος"
+    ]
+   },
+   {
+    "src": "ROM 14:9",
+    "rev": "14:13",
+    "shared_lemmas": 2,
+    "score": 7.2,
+    "lemmas": [
+     "νεκρός",
+     "ἀποθνῄσκω"
+    ]
+   },
+   {
+    "src": "ROM 14:11",
+    "rev": "3:1",
+    "shared_lemmas": 2,
+    "score": 31.8,
+    "lemmas": [
+     "γράφω",
+     "ζάω"
+    ]
+   },
+   {
+    "src": "ROM 14:14",
+    "rev": "2:17",
+    "shared_lemmas": 2,
+    "score": 16.5,
+    "lemmas": [
+     "οἶδα",
+     "οὐδείς"
+    ]
+   },
+   {
+    "src": "ROM 14:15",
+    "rev": "18:14",
+    "shared_lemmas": 2,
+    "score": 21.5,
+    "lemmas": [
+     "οὐκέτι",
+     "ἀπόλλυμι"
+    ]
+   },
+   {
+    "src": "ROM 14:17",
+    "rev": "22:11",
+    "shared_lemmas": 2,
+    "score": 7.6,
+    "lemmas": [
+     "δικαιοσύνη",
+     "ἅγιος"
+    ]
+   },
+   {
+    "src": "ROM 14:20",
+    "rev": "2:2",
+    "shared_lemmas": 2,
+    "score": 7.6,
+    "lemmas": [
+     "κακός",
+     "ἔργον"
+    ]
+   },
+   {
+    "src": "ROM 14:21",
+    "rev": "14:10",
+    "shared_lemmas": 2,
+    "score": 7.2,
+    "lemmas": [
+     "οἶνος",
+     "πίνω"
+    ]
+   },
+   {
+    "src": "ROM 15:9",
+    "rev": "15:4",
+    "shared_lemmas": 3,
+    "score": 21.0,
+    "lemmas": [
+     "δοξάζω",
+     "ἔθνος",
+     "ὄνομα"
+    ]
+   },
+   {
+    "src": "ROM 15:10",
+    "rev": "10:11",
+    "shared_lemmas": 3,
+    "score": 36.7,
+    "lemmas": [
+     "λαός",
+     "πάλιν",
+     "ἔθνος"
+    ]
+   },
+   {
+    "src": "ROM 15:11",
+    "rev": "10:11",
+    "shared_lemmas": 3,
+    "score": 21.1,
+    "lemmas": [
+     "λαός",
+     "πάλιν",
+     "ἔθνος"
+    ]
+   },
+   {
+    "src": "ROM 15:12",
+    "rev": "10:11",
+    "shared_lemmas": 2,
+    "score": 17.9,
+    "lemmas": [
+     "πάλιν",
+     "ἔθνος"
+    ]
+   },
+   {
+    "src": "ROM 15:14",
+    "rev": "6:11",
+    "shared_lemmas": 2,
+    "score": 20.0,
+    "lemmas": [
+     "πληρόω",
+     "ἀδελφός"
+    ]
+   },
+   {
+    "src": "ROM 15:15",
+    "rev": "22:19",
+    "shared_lemmas": 2,
+    "score": 21.3,
+    "lemmas": [
+     "γράφω",
+     "μέρος"
+    ]
+   },
+   {
+    "src": "ROM 15:16",
+    "rev": "22:11",
+    "shared_lemmas": 2,
+    "score": 7.6,
+    "lemmas": [
+     "ἁγιάζω",
+     "ἅγιος"
+    ]
+   },
+   {
+    "src": "ROM 15:18",
+    "rev": "2:26",
+    "shared_lemmas": 2,
+    "score": 7.4,
+    "lemmas": [
+     "ἔθνος",
+     "ἔργον"
+    ]
+   },
+   {
+    "src": "ROM 15:24",
+    "rev": "20:6",
+    "shared_lemmas": 2,
+    "score": 7.9,
+    "lemmas": [
+     "μέρος",
+     "πρῶτος"
+    ]
+   },
+   {
+    "src": "ROM 16:4",
+    "rev": "15:4",
+    "shared_lemmas": 2,
+    "score": 34.2,
+    "lemmas": [
+     "μόνος",
+     "ἔθνος"
+    ]
+   },
+   {
+    "src": "ROM 16:16",
+    "rev": "3:7",
+    "shared_lemmas": 2,
+    "score": 6.8,
+    "lemmas": [
+     "ἅγιος",
+     "ἐκκλησία"
+    ]
+   },
+   {
+    "src": "ROM 16:17",
+    "rev": "2:14",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "διδαχή",
+     "σκάνδαλον"
+    ]
+   },
+   {
+    "src": "ROM 16:20",
+    "rev": "1:4",
+    "shared_lemmas": 2,
+    "score": 6.1,
+    "lemmas": [
+     "εἰρήνη",
+     "χάρις"
+    ]
+   },
+   {
+    "src": "ROM 16:25",
+    "rev": "14:6",
+    "shared_lemmas": 2,
+    "score": 8.3,
+    "lemmas": [
+     "αἰώνιος",
+     "εὐαγγέλιον"
+    ]
+   },
+   {
+    "src": "ROM 16:26",
+    "rev": "15:4",
+    "shared_lemmas": 2,
+    "score": 20.3,
+    "lemmas": [
+     "φανερόω",
+     "ἔθνος"
+    ]
+   },
+   {
+    "src": "ROM 16:27",
+    "rev": "1:6",
+    "shared_lemmas": 2,
+    "score": 16.9,
+    "lemmas": [
+     "αἰών",
+     "δόξα"
+    ]
+   }
+  ]
+ }
+}
