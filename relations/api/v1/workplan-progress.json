@@ -1,6 +1,6 @@
 {
   "schema": "revelationfirst.workplan-progress.v1",
-  "release": "0.12.14",
+  "release": "0.12.15",
   "date": "2026-12-09",
   "plan": "/relations/RESEARCH-PLAN-v0.8.md",
   "planBlobAtCheckpoint": "040cacb52f799beaa5d255161b961a8fd030e6c8",
@@ -22,7 +22,8 @@
       "verifiedOrSeated": [
         "1593 candidate files in baseline inventory",
         "292 pinned methods files",
-        "September source mirrors and distinct code versions hash-checked"
+        "September source mirrors and distinct code versions hash-checked",
+        "28 pinned Greek/Coptic source files verified for architecture packets"
       ],
       "openAcceptance": [
         "Refresh inventories as new sources enter",
@@ -33,7 +34,7 @@
         "/relations/inventory/ingestion-v0.8.json",
         "/relations/api/v1/september-authorship.json"
       ],
-      "thisTranche": "Frozen raw-access/cohort inputs match their inventory blobs; overlap and existing DSS coverage checked"
+      "thisTranche": "Architecture corpus provenance and exact reader text bytes verified; design artifacts remain distinct from observations"
     },
     {
       "id": "WP2",
@@ -105,7 +106,8 @@
         "5084 December typed methods records / 37 dataset projections",
         "August register, notebook, original registrations and September technical report seated",
         "All four existing raw-access batches and both cohort versions projected with overlap",
-        "All 189 DSS event rank entries verified inside 63 existing comparisons"
+        "All 189 DSS event rank entries verified inside 63 existing comparisons",
+        "AD/FRAME v0.2 input, contract and four reader packets sealed; empty templates are not results"
       ],
       "openAcceptance": [
         "46 of 60 cohort-v0.2 families have no raw-access batch in the inspected inventory; source bodies and exposures still require review",
@@ -113,7 +115,7 @@
         "Recover 61 cross-author and 23 within-author null pairs and leak script",
         "Recover manifests/configurations needed to reproduce historical axis/battery figures",
         "Continue semantic ingestion of dependency and splice instruments",
-        "Complete architectural frame scoring/seals; designs are not execution"
+        "Independent FRAME family-map seal and two complete reader returns; prospective AD held-out/calibrated directional design remains unsealed"
       ],
       "evidence": [
         "/relations/api/v1/methods.json",
@@ -122,9 +124,10 @@
         "/relations/api/v1/methods-access-shard.json",
         "/relations/api/v1/methods-access-audit.json",
         "/relations/api/v1/dss-event-coverage.json",
-        "/relations/api/v1/september-authorship.json"
+        "/relations/api/v1/september-authorship.json",
+        "/relations/architecture-tests/v0.2/seal.json"
       ],
-      "thisTranche": "Closed existing frozen-batch/cohort intake and DSS ranking coverage; 186 typed metadata/derived rows added, six unknown pairs corrected in view, no new captures or duplicate DSS observations"
+      "thisTranche": "Legacy FRAME extraction failures distinguished from FRAME-PAIR; executable exploratory scoring prepared, with no independent reader results"
     },
     {
       "id": "WP6",
@@ -132,7 +135,8 @@
       "state": "field-and-coverage-tools-implemented; calibration-open",
       "verifiedOrSeated": [
         "Field, coverage and MACULA modules listed in catalog",
-        "Historical seams and competing explanations retained without forced arrows"
+        "Historical seams and competing explanations retained without forced arrows",
+        "56-cell FRAME contract, six balanced partitions and 16 unrestricted assignments sealed with scorer"
       ],
       "openAcceptance": [
         "Extend multi-anchor role/event transformations and ambiguity handling",
@@ -142,9 +146,10 @@
       "evidence": [
         "/relations/api/v1/field.mjs",
         "/relations/api/v1/coverage.mjs",
-        "/relations/api/v1/macula.mjs"
+        "/relations/api/v1/macula.mjs",
+        "/relations/AD-PRED-01-FRAME-PAIR-01-PROTOCOL-v0.2.md"
       ],
-      "thisTranche": "Unchanged; no new workspace behavior claimed"
+      "thisTranche": "Scoring gates and synthetic controls pass; no actual affinity returns. Lexical baseline not yet run; commit packet seal first."
     },
     {
       "id": "WP7",
@@ -165,7 +170,7 @@
         "/relations/api/v1/catalog.json",
         "/relations/WORKPLAN-PROGRESS.md"
       ],
-      "thisTranche": "Combined loader serves the access shard; integration checks pass. Work indexing and live/browser acceptance remain open"
+      "thisTranche": "Catalog and methods navigation expose packet seal and protocol; live/mobile acceptance remains open"
     }
   ],
   "counts": {
@@ -186,7 +191,12 @@
     "rawAccessDerivedPairs": 29,
     "cohortMetadataFamilyRows": 123,
     "dssRankEntriesCoverageVerified": 189,
-    "historicalExperimentsReproducedThisTranche": 0
+    "historicalExperimentsReproducedThisTranche": 0,
+    "architectureCorpusFiles": 28,
+    "architectureMatrixCells": 56,
+    "architectureReaderPackets": 4,
+    "independentArchitectureReaderReturns": 0,
+    "lexicalBaselineCells": 0
   },
   "completedTranches": [
     {
@@ -213,38 +223,48 @@
         "189 DSS ranking entries verified inside 63 existing records; no duplicate ingestion",
         "Actual combined loader integration passes at 5,084 typed records / 37 dataset projections"
       ]
+    },
+    {
+      "release": "0.12.15",
+      "completed": [
+        "28 exact corpus inputs and native reader-row mappings verified",
+        "56-cell FRAME contract and four reader packets sealed with scorer",
+        "Retrospective AD audit packet prepared; prospective direction test explicitly unsealed",
+        "Synthetic scoring/gate checks pass; no independent returns or new methods observations"
+      ]
     }
   ],
   "tranche": {
-    "release": "0.12.14",
+    "release": "0.12.15",
     "completed": [
-      "Existing frozen raw-access/cohort artifact intake closed",
-      "DSS event ranking coverage closed by verifying already seated payloads",
-      "Progress and loader updated; no new captures, readers or experimental reruns"
+      "28 exact corpus inputs and native reader-row mappings verified",
+      "56-cell FRAME contract and four reader packets sealed with scorer",
+      "Retrospective AD audit packet prepared; prospective direction test explicitly unsealed",
+      "Synthetic scoring/gate checks pass; no independent returns or new methods observations"
     ],
     "advanced": [
       "WP1",
       "WP5",
+      "WP6",
       "WP7"
     ],
     "unchanged": [
       "WP2",
       "WP3",
-      "WP4",
-      "WP6"
+      "WP4"
     ],
     "stillOpen": [
-      "46 cohort families without raw batch in inspected inventory",
-      "Source-exposure and blind outcome study acceptance",
+      "Independent FRAME source-family map and two complete reader returns",
+      "Prospective AD held-out targets and calibrated rival-history controls",
       "Full plan acceptance",
-      "Canonical book/edition alignment",
+      "Canonical book/edition alignment and Scrolls fragment-native addresses",
       "Historical experiment reproduction",
       "Live browser/mobile verification"
     ]
   },
   "nextQueue": [
     {
-      "task": "Finish AD/FRAME execution seals and scoring",
+      "task": "Run registered lexical baseline only after committing the input/contract seal",
       "areas": [
         "WP5",
         "WP6"
@@ -265,10 +285,21 @@
       ]
     },
     {
+      "task": "Independent FRAME family-map/reader execution and prospective AD calibration; await real inputs",
+      "areas": [
+        "WP5",
+        "WP6"
+      ]
+    },
+    {
       "task": "Further raw access/exposure recovery and blind source-fidelity study; remaining historical inputs",
       "areas": [
         "WP5"
       ]
     }
-  ]
+  ],
+  "architectureStatus": {
+    "FRAME-PAIR-01": "contract/input/packet seal complete; independent family-map seal and two reader returns pending",
+    "AD-PRED-01": "retrospective packet seal complete; prospective held-out/calibrated test unsealed"
+  }
 }

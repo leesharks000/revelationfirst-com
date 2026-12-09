@@ -53,7 +53,7 @@ def build():
        'evidence':['/relations/methods/','/relations/api/v1/catalog.json','/relations/WORKPLAN-PROGRESS.md'],
        'thisTranche':'Combined loader serves the access shard; integration checks pass. Work indexing and live/browser acceptance remain open'},
     ]
-    return {'schema':'revelationfirst.workplan-progress.v1','release':'0.12.14','date':'2026-12-09',
+    checkpoint={'schema':'revelationfirst.workplan-progress.v1','release':'0.12.14','date':'2026-12-09',
       'plan':'/relations/RESEARCH-PLAN-v0.8.md','planBlobAtCheckpoint':context['planBlob'],
       'baselineCommit':context['baselineCommit'],
       'rule':'Update this checkpoint at each completed tranche: what closed, what advanced, what remains, evidence and verification level. No overall completion percentage: the plan is expansible and file/row counts do not measure acceptance.',
@@ -63,6 +63,36 @@ def build():
       'completedTranches':[{'release':'0.12.12','completed':['September source/section/table intake and version history','Original code-version checks and four repair probes','Seven-area progress checkpoint']},{'release':'0.12.13','completed':['All 31 Philo files audited by pinned hash','All 7,901 rows parsed','38 full-segment, 38 first-section and 31 invalid-range native-selector controls passed']},{'release':'0.12.14','completed':['All four existing frozen raw-access batches and both cohort frames projected','Cumulative correction and duplicate-content controls pass','189 DSS ranking entries verified inside 63 existing records; no duplicate ingestion','Actual combined loader integration passes at 5,084 typed records / 37 dataset projections']}],
       'tranche':{'release':'0.12.14','completed':['Existing frozen raw-access/cohort artifact intake closed','DSS event ranking coverage closed by verifying already seated payloads','Progress and loader updated; no new captures, readers or experimental reruns'],'advanced':['WP1','WP5','WP7'],'unchanged':['WP2','WP3','WP4','WP6'],'stillOpen':['46 cohort families without raw batch in inspected inventory','Source-exposure and blind outcome study acceptance','Full plan acceptance','Canonical book/edition alignment','Historical experiment reproduction','Live browser/mobile verification']},
       'nextQueue':[{'task':'Finish AD/FRAME execution seals and scoring','areas':['WP5','WP6']},{'task':'Scrolls fragment-native addresses and noncommercial route; Philo canonical-book mapping','areas':['WP4','WP7']},{'task':'Work indexing, source traversal and live/mobile checks','areas':['WP3','WP7']},{'task':'Further raw access/exposure recovery and blind source-fidelity study; remaining historical inputs','areas':['WP5']} ]}
+    pack=ROOT/'relations/architecture-tests/v0.2'
+    seal=json.loads((pack/'seal.json').read_text())
+    baseline_path=pack/'lexical-baseline.json'
+    has_baseline=baseline_path.exists()
+    if has_baseline:
+      baseline=json.loads(baseline_path.read_text())
+      assert baseline['schema']=='RF-FRAME-LEXICAL-BASELINE/2' and len(baseline['cells'])==56
+    release='0.12.16' if has_baseline else '0.12.15'
+    checkpoint['release']=release
+    checkpoint['counts'].update(architectureCorpusFiles=28,architectureMatrixCells=56,architectureReaderPackets=4,independentArchitectureReaderReturns=0,lexicalBaselineCells=56 if has_baseline else 0)
+    rows[0]['verifiedOrSeated'].append('28 pinned Greek/Coptic source files verified for architecture packets')
+    rows[0]['thisTranche']='Architecture corpus provenance and exact reader text bytes verified; design artifacts remain distinct from observations'
+    rows[4]['verifiedOrSeated'].append('AD/FRAME v0.2 input, contract and four reader packets sealed; empty templates are not results')
+    rows[4]['openAcceptance'][-1]='Independent FRAME family-map seal and two complete reader returns; prospective AD held-out/calibrated directional design remains unsealed'
+    rows[4]['evidence'].append('/relations/architecture-tests/v0.2/seal.json')
+    rows[4]['thisTranche']='Legacy FRAME extraction failures distinguished from FRAME-PAIR; executable exploratory scoring prepared, with no independent reader results'
+    rows[5]['verifiedOrSeated'].append('56-cell FRAME contract, six balanced partitions and 16 unrestricted assignments sealed with scorer')
+    rows[5]['evidence'].append('/relations/AD-PRED-01-FRAME-PAIR-01-PROTOCOL-v0.2.md')
+    rows[5]['thisTranche']='Scoring gates and synthetic controls pass; no actual affinity returns. '+('Registered 56-cell lexical baseline executed separately; no historical direction verdict.' if has_baseline else 'Lexical baseline not yet run; commit packet seal first.')
+    rows[6]['thisTranche']='Catalog and methods navigation expose packet seal and protocol; live/mobile acceptance remains open'
+    preparation=['28 exact corpus inputs and native reader-row mappings verified','56-cell FRAME contract and four reader packets sealed with scorer','Retrospective AD audit packet prepared; prospective direction test explicitly unsealed','Synthetic scoring/gate checks pass; no independent returns or new methods observations']
+    checkpoint['completedTranches'].append({'release':'0.12.15','completed':preparation})
+    if has_baseline:
+      checkpoint['completedTranches'].append({'release':'0.12.16','completed':['Executed registered lexical baseline after packet-seal commit','All 56 baseline cells and six balanced comparisons retained; unrestricted signs reported without forcing balance']})
+    checkpoint['tranche']={'release':release,'completed':checkpoint['completedTranches'][-1]['completed'],'advanced':['WP1','WP5','WP6','WP7'],'unchanged':['WP2','WP3','WP4'],'stillOpen':['Independent FRAME source-family map and two complete reader returns','Prospective AD held-out targets and calibrated rival-history controls','Full plan acceptance','Canonical book/edition alignment and Scrolls fragment-native addresses','Historical experiment reproduction','Live browser/mobile verification']}
+    checkpoint['nextQueue']=[{'task':'Scrolls fragment-native addresses and noncommercial route; Philo canonical-book mapping','areas':['WP4','WP7']},{'task':'Work indexing, source traversal and live/mobile checks','areas':['WP3','WP7']},{'task':'Independent FRAME family-map/reader execution and prospective AD calibration; await real inputs','areas':['WP5','WP6']},{'task':'Further raw access/exposure recovery and blind source-fidelity study; remaining historical inputs','areas':['WP5']}]
+    if not has_baseline:checkpoint['nextQueue'].insert(0,{'task':'Run registered lexical baseline only after committing the input/contract seal','areas':['WP5','WP6']})
+    checkpoint['architectureStatus']=seal['status']
+    if has_baseline:checkpoint['architectureStatus']['FRAME-PAIR-01']+='; lexical baseline completed separately, no independent reader result'
+    return checkpoint
 
 
 def markdown(p):
