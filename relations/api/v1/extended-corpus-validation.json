@@ -1,0 +1,55 @@
+{
+  "schema": "RF-EXTENDED-CORPUS-VALIDATION/1",
+  "sourceCommit": "7908d9ac15019aa1bae91449492f8a2b38f78f59",
+  "standing": "Projection controls run against fetched pinned source JSON; no full native text collation, source experiment rerun, browser or deployment test.",
+  "counts": {
+    "added": 2048,
+    "lexical": {
+      "philoPairDiscovery": 876,
+      "josephusPairDiscovery": 1059
+    },
+    "scrolls": {
+      "dssMatthewCheck": 49,
+      "dssMatthewCheck2": 29,
+      "dssRevelationCheck": 28,
+      "dssRevelationCorrection": 7
+    },
+    "total": 11252,
+    "totalWorks": 177,
+    "unmappedOccurrences": 0,
+    "baseNative": {
+      "Philo": {
+        "addressed": 9,
+        "unresolved": 0
+      },
+      "Josephus": {
+        "addressed": 27,
+        "unresolved": 38
+      },
+      "Scroll": {
+        "addressed": 58,
+        "unresolved": 48
+      }
+    },
+    "emptyAnchorVerses": {
+      "philo": 660,
+      "josephus": 629
+    }
+  },
+  "checks": [
+    "source group counts",
+    "distinct extension IDs",
+    "known non-null participants",
+    "Philo section control",
+    "Josephus Niese section control",
+    "Scroll native column/line control",
+    "4Q171 secondary Psalm reference remains unresolved"
+  ],
+  "unknown": [],
+  "limitations": [
+    "Historical pair run inputs not independently pinned or rerun; repaired text catalog is not assigned retroactively.",
+    "Multi-book Philo section numbers not disambiguated.",
+    "DSS fragment addresses and correction prose not normalized; no restricted scroll corpus text copied.",
+    "Native query and browser changes have not been executed end-to-end."
+  ]
+}

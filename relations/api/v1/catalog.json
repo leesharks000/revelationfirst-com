@@ -1,8 +1,8 @@
 {
-  "version": "0.8.0",
+  "version": "0.9.0",
   "schema": "RF-RELATIONS-STATIC/1",
   "title": "The New Testament and Its Extended Literature — Total Relations Inventory",
-  "status": "static evidence/text/scholarship catalogs; expanded public derivation layers; comprehensive candidate inventory, incomplete semantic census",
+  "status": "Static evidence/text/scholarship catalogs; first-class Philo, Josephus and Scrolls source-reported address tranche; incomplete corpus census",
   "sourceCommit": "4f57b9b2f53619563759235db009862ed271a8b9",
   "repository": "leesharks000/revelationfirst-com",
   "corpusCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
@@ -36,7 +36,9 @@
     "passageIndexExtensions": [
       "/relations/api/v1/antioch-relations.json",
       "/relations/api/v1/walt-relations.json",
-      "/relations/api/v1/public-derivations.json"
+      "/relations/api/v1/public-derivations.json",
+      "/relations/api/v1/extended-lexical.json",
+      "/relations/api/v1/extended-scrolls.json"
     ],
     "waltSeatValidation": "/relations/api/v1/walt-seat-validation.json",
     "scholarship": "/relations/api/v1/scholarship.json",
@@ -44,7 +46,9 @@
     "scholarshipBrowser": "/relations/scholarship/",
     "ingestionInventory": "/relations/inventory/ingestion-v0.8.json",
     "researchPlan": "/relations/RESEARCH-PLAN-v0.8.md",
-    "ingestionValidation": "/relations/api/v1/ingestion-validation-v0.8.json"
+    "ingestionValidation": "/relations/api/v1/ingestion-validation-v0.8.json",
+    "extendedCorpusModule": "/relations/api/v1/extended-corpus.mjs",
+    "extendedCorpusValidation": "/relations/api/v1/extended-corpus-validation.json"
   },
   "sources": [
     {
@@ -268,6 +272,42 @@
       "kind": "published verse-generation reading",
       "count": 149,
       "extension": true
+    },
+    {
+      "id": "philoPairDiscovery",
+      "kind": "historical rare-stem pair discovery (not a literary assertion)",
+      "count": 876,
+      "extension": true
+    },
+    {
+      "id": "josephusPairDiscovery",
+      "kind": "historical rare-stem pair discovery (not a literary assertion)",
+      "count": 1059,
+      "extension": true
+    },
+    {
+      "id": "dssMatthewCheck",
+      "kind": "original recorded scroll check and separate corrections",
+      "count": 49,
+      "extension": true
+    },
+    {
+      "id": "dssMatthewCheck2",
+      "kind": "original recorded scroll check and separate corrections",
+      "count": 29,
+      "extension": true
+    },
+    {
+      "id": "dssRevelationCheck",
+      "kind": "original recorded scroll check and separate corrections",
+      "count": 28,
+      "extension": true
+    },
+    {
+      "id": "dssRevelationCorrection",
+      "kind": "post-seal correction and named-place reading",
+      "count": 7,
+      "extension": true
     }
   ],
   "external": [
@@ -296,9 +336,9 @@
     "passageIndexWorks": 147,
     "textCatalogFiles": 322,
     "browserTextWorks": 154,
-    "extensionRecords": 929,
-    "totalIndexedRecords": 9204,
-    "totalIndexedWorks": 150,
+    "extensionRecords": 2977,
+    "totalIndexedRecords": 11252,
+    "totalIndexedWorks": 177,
     "scholarshipRegistryEntries": 517,
     "scholarlyRecordTags": 2280,
     "scholarshipTopicTags": 159,
@@ -311,6 +351,7 @@
     "works": "Work aliases are deliberately conservative. Unmapped labels remain in rawWorkIndex. Hebrew Bible nodes are distinct from LXX nodes; UBS masks are not transferable between editions.",
     "query": "Range queries return confirmed overlap from parsed references and a separate unresolved set; they do not exclude unresolved records as unrelated.",
     "scholarship": "Attribution tags link a specific received record to the recorded scholar; topic tags and corpus directory candidates are discovery aids, not endorsements or bibliographic verification. Historical reception is not a literary-dependence edge.",
-    "extensions": "Public derivation views may overlap earlier ledgers; residue and limits are retained. Counts are source records, not unique relations."
+    "extensions": "Public derivation views may overlap earlier ledgers; residue and limits are retained. Counts are source records, not unique relations.",
+    "nativeAddress": "Philo reported section may be ambiguous by book; Josephus Niese section; Scroll reported column:line, not biblical verse. Complex and secondary-scripture locators unresolved; no native textual verification inferred."
   }
 }
