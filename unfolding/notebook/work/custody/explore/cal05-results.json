@@ -1,0 +1,25 @@
+{
+ "sha256_of_this_file": "22a30f83dd6527119a642ace63c3ffaa2b1c5b39efcc2aebfdaa079a51232b00",
+ "relations": 71,
+ "dropped_unparsed": 36,
+ "scores": {
+  "SENSE": {
+   "recall@20": 0.718,
+   "null_mean": 0.079,
+   "null_q95": 0.141,
+   "SEES": true
+  },
+  "LEM": {
+   "recall@20": 0.887,
+   "null_mean": 0.098,
+   "null_q95": 0.155,
+   "SEES": true
+  },
+  "SUB": {
+   "recall@20": 0.634,
+   "null_mean": 0.092,
+   "null_q95": 0.155,
+   "SEES": true
+  }
+ }
+}
