@@ -1,0 +1,205 @@
+{
+ "version": "links2 v0.3.1 (5.19bl)",
+ "open_close_vs_body": {
+  "ROM": {
+   "church frames": {
+    "ratio_open_close_over_body": 1.209,
+    "p": 0.145
+   },
+   "church bodies": {
+    "ratio_open_close_over_body": 0.8,
+    "p": 0.92
+   },
+   "book frame": {
+    "ratio_open_close_over_body": 1.6,
+    "p": 0.0
+   }
+  },
+  "1CO": {
+   "church frames": {
+    "ratio_open_close_over_body": 0.739,
+    "p": 0.92
+   },
+   "church bodies": {
+    "ratio_open_close_over_body": 0.526,
+    "p": 1.0
+   },
+   "book frame": {
+    "ratio_open_close_over_body": 1.369,
+    "p": 0.035
+   }
+  },
+  "2CO": {
+   "church frames": {
+    "ratio_open_close_over_body": 0.914,
+    "p": 0.64
+   },
+   "church bodies": {
+    "ratio_open_close_over_body": 0.915,
+    "p": 0.625
+   },
+   "book frame": {
+    "ratio_open_close_over_body": 1.346,
+    "p": 0.025
+   }
+  },
+  "GAL": {
+   "church frames": {
+    "ratio_open_close_over_body": 0.79,
+    "p": 0.85
+   },
+   "church bodies": {
+    "ratio_open_close_over_body": 0.626,
+    "p": 1.0
+   },
+   "book frame": {
+    "ratio_open_close_over_body": 1.053,
+    "p": 0.365
+   }
+  },
+  "EPH": {
+   "church frames": {
+    "ratio_open_close_over_body": 0.805,
+    "p": 0.875
+   },
+   "church bodies": {
+    "ratio_open_close_over_body": 0.803,
+    "p": 0.915
+   },
+   "book frame": {
+    "ratio_open_close_over_body": 1.283,
+    "p": 0.04
+   }
+  },
+  "PHP": {
+   "church frames": {
+    "ratio_open_close_over_body": 0.889,
+    "p": 0.645
+   },
+   "church bodies": {
+    "ratio_open_close_over_body": 0.84,
+    "p": 0.825
+   },
+   "book frame": {
+    "ratio_open_close_over_body": 1.412,
+    "p": 0.01
+   }
+  },
+  "COL": {
+   "church frames": {
+    "ratio_open_close_over_body": 1.634,
+    "p": 0.0
+   },
+   "church bodies": {
+    "ratio_open_close_over_body": 1.124,
+    "p": 0.235
+   },
+   "book frame": {
+    "ratio_open_close_over_body": 1.509,
+    "p": 0.005
+   }
+  },
+  "1TH": {
+   "church frames": {
+    "ratio_open_close_over_body": 1.028,
+    "p": 0.5
+   },
+   "church bodies": {
+    "ratio_open_close_over_body": 0.87,
+    "p": 0.73
+   },
+   "book frame": {
+    "ratio_open_close_over_body": 1.427,
+    "p": 0.03
+   }
+  },
+  "2TH": {
+   "church frames": {
+    "ratio_open_close_over_body": 0.833,
+    "p": 0.82
+   },
+   "church bodies": {
+    "ratio_open_close_over_body": 0.617,
+    "p": 1.0
+   },
+   "book frame": {
+    "ratio_open_close_over_body": 0.918,
+    "p": 0.7
+   }
+  }
+ },
+ "frames_only_assignment": {
+  "Corinth": "Ephesus",
+  "Ephesus": "Philadelphia",
+  "Philippi": "Sardis",
+  "Colossae": "Laodicea",
+  "Galatia": "Thyatira",
+  "Thessalonica": "Smyrna",
+  "Rome": "Pergamum"
+ },
+ "log_obs_over_exp": {
+  "Corinth": {
+   "Ephesus": 0.101,
+   "Smyrna": -0.068,
+   "Pergamum": 0.002,
+   "Thyatira": -0.03,
+   "Sardis": 0.07,
+   "Philadelphia": -0.024,
+   "Laodicea": -0.069
+  },
+  "Ephesus": {
+   "Ephesus": -0.005,
+   "Smyrna": -0.266,
+   "Pergamum": -0.006,
+   "Thyatira": 0.009,
+   "Sardis": -0.014,
+   "Philadelphia": 0.068,
+   "Laodicea": 0.072
+  },
+  "Philippi": {
+   "Ephesus": -0.03,
+   "Smyrna": -0.099,
+   "Pergamum": -0.069,
+   "Thyatira": 0.039,
+   "Sardis": 0.117,
+   "Philadelphia": -0.01,
+   "Laodicea": -0.067
+  },
+  "Colossae": {
+   "Ephesus": -0.153,
+   "Smyrna": -0.081,
+   "Pergamum": 0.011,
+   "Thyatira": -0.055,
+   "Sardis": -0.122,
+   "Philadelphia": 0.113,
+   "Laodicea": 0.205
+  },
+  "Galatia": {
+   "Ephesus": 0.059,
+   "Smyrna": 0.078,
+   "Pergamum": -0.052,
+   "Thyatira": 0.036,
+   "Sardis": 0.065,
+   "Philadelphia": -0.276,
+   "Laodicea": 0.088
+  },
+  "Thessalonica": {
+   "Ephesus": 0.001,
+   "Smyrna": 0.179,
+   "Pergamum": -0.019,
+   "Thyatira": -0.023,
+   "Sardis": -0.037,
+   "Philadelphia": -0.009,
+   "Laodicea": -0.021
+  },
+  "Rome": {
+   "Ephesus": 0.011,
+   "Smyrna": 0.028,
+   "Pergamum": 0.092,
+   "Thyatira": 0.082,
+   "Sardis": -0.014,
+   "Philadelphia": 0.021,
+   "Laodicea": -0.253
+  }
+ }
+}

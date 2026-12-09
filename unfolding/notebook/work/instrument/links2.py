@@ -35,7 +35,7 @@ import numpy as np, scipy.sparse as sp
 H = pathlib.Path(__file__).resolve().parent; sys.path.insert(0, str(H))
 import items, relations as R
 rel = items.rel
-VERSION = 'links2 v0.3 (5.19bk)'
+VERSION = 'links2 v0.3.1 (5.19bl)'
 key = lambda cv: tuple(map(int, cv.split(':')))
 ORDER = ['MAT', 'MRK', 'LUK', 'JHN', 'ACT', 'ROM', '1CO', '2CO', 'GAL', 'EPH', 'PHP', 'COL', '1TH', '2TH', '1TI', '2TI', 'TIT', 'PHM',
          'HEB', 'JAS', '1PE', '2PE', '1JN', '2JN', '3JN', 'JUD', 'REV']
@@ -132,7 +132,8 @@ B['RECIP'] = _mm([(i, {v for v, _ in RECIP.get(k, ())}) for i, k in enumerate(NT
 KINDS = list(LEVEL)
 for kind in KINDS:
     for k in RV: B[kind][ix[k], jx[k]] = 0   # no verse links to itself
-    B[kind] = B[kind] / B[kind].sum()          # equal mass to begin (comparability), raw rarities kept in witnesses
+    B[kind] = B[kind] / B[kind][B[kind] > 0].mean()   # a typical link of each kind = 1 (v0.3.1: v0.3 scaled each kind to equal TOTAL mass,
+                                                      # which made a single link of a sparse kind (F_NEGATE, F_EXCHANGE) worth thousands)
 # ---- context
 def band(keys, width=2):
     rows, cols = [], []

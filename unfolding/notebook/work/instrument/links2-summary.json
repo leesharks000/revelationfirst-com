@@ -1,5 +1,5 @@
 {
- "version": "links2 v0.3 (5.19bk)",
+ "version": "links2 v0.3.1 (5.19bl)",
  "global_lift": {
   "LEX": 1.0,
   "FRM": 1.0,
@@ -11,62 +11,62 @@
   "direct": {
    "ranks": {
     "JHN 3:29": 1,
-    "JHN 5:35": 1,
+    "JHN 5:35": 2,
     "JHN 11:41": 1,
-    "JHN 6:53": 1,
+    "JHN 6:53": 8,
     "JHN 7:34": 2,
-    "JHN 2:9": 3,
-    "JHN 11:43": 15,
-    "JHN 6:35": 8,
+    "JHN 2:9": 8,
+    "JHN 11:43": 17,
+    "JHN 6:35": 4,
     "LUK 13:16": 1,
     "LUK 8:31": 4,
-    "LUK 19:17": 95,
-    "LUK 22:69": 1,
+    "LUK 19:17": 58,
+    "LUK 22:69": 3,
     "LUK 22:36": 2,
-    "LUK 10:19": 1,
-    "MAT 28:2": 291,
-    "MAT 22:6": 1,
-    "1TH 1:8": 3,
-    "1TH 1:9": 49,
+    "LUK 10:19": 4,
+    "MAT 28:2": 281,
+    "MAT 22:6": 2,
+    "1TH 1:8": 22,
+    "1TH 1:9": 55,
     "1TH 4:3": 2,
     "1TH 4:12": 6,
     "1TH 5:2": 19,
-    "1TH 5:4": 4,
-    "1TH 5:15": 10
+    "1TH 5:4": 3,
+    "1TH 5:15": 17
    },
-   "top10": 18,
-   "top3": 13,
-   "median": 3
+   "top10": 16,
+   "top3": 10,
+   "median": 4
   },
   "S": {
    "ranks": {
     "JHN 3:29": 1,
-    "JHN 5:35": 1,
+    "JHN 5:35": 2,
     "JHN 11:41": 1,
-    "JHN 6:53": 1,
+    "JHN 6:53": 8,
     "JHN 7:34": 2,
-    "JHN 2:9": 3,
-    "JHN 11:43": 16,
-    "JHN 6:35": 8,
+    "JHN 2:9": 8,
+    "JHN 11:43": 17,
+    "JHN 6:35": 4,
     "LUK 13:16": 1,
     "LUK 8:31": 4,
-    "LUK 19:17": 93,
-    "LUK 22:69": 1,
+    "LUK 19:17": 57,
+    "LUK 22:69": 3,
     "LUK 22:36": 2,
-    "LUK 10:19": 1,
-    "MAT 28:2": 292,
-    "MAT 22:6": 1,
-    "1TH 1:8": 3,
-    "1TH 1:9": 50,
+    "LUK 10:19": 4,
+    "MAT 28:2": 279,
+    "MAT 22:6": 2,
+    "1TH 1:8": 22,
+    "1TH 1:9": 56,
     "1TH 4:3": 2,
     "1TH 4:12": 6,
     "1TH 5:2": 19,
-    "1TH 5:4": 4,
-    "1TH 5:15": 10
+    "1TH 5:4": 1,
+    "1TH 5:15": 17
    },
-   "top10": 18,
-   "top3": 13,
-   "median": 3
+   "top10": 16,
+   "top3": 10,
+   "median": 4
   }
  },
  "ancient_lists": {
@@ -108,172 +108,172 @@
  },
  "agreements": {
   "Muratorian (ordo, by position)": {
-   "letters": 1,
+   "letters": 0,
    "four sevens": 0
   },
   "Victorinus (seven, by position)": {
    "letters": 1,
-   "four sevens": 0
+   "four sevens": 1
   },
   "Tertullian Adv. Marc. 4.5 (six, by position)": {
    "letters": 0,
-   "four sevens": 1
+   "four sevens": 0
   },
   "working (5.19bf)": {
-   "letters": 1,
-   "four sevens": 1
+   "letters": 2,
+   "four sevens": 0
   }
  },
  "development_benchmark_not_acceptance": {
   "letters": {
    "assignment": {
-    "Corinth": "Pergamum",
-    "Ephesus": "Ephesus",
-    "Philippi": "Smyrna",
-    "Colossae": "Philadelphia",
-    "Galatia": "Thyatira",
-    "Thessalonica": "Sardis",
-    "Rome": "Laodicea"
+    "Corinth": "Thyatira",
+    "Ephesus": "Philadelphia",
+    "Philippi": "Sardis",
+    "Colossae": "Laodicea",
+    "Galatia": "Ephesus",
+    "Thessalonica": "Pergamum",
+    "Rome": "Smyrna"
    },
    "log_obs_over_exp": {
     "Corinth": {
-     "Ephesus": -0.194,
-     "Smyrna": -0.138,
-     "Pergamum": 0.395,
-     "Thyatira": -0.076,
-     "Sardis": -0.489,
-     "Philadelphia": -0.288,
-     "Laodicea": 0.198
+     "Ephesus": -0.001,
+     "Smyrna": 0.002,
+     "Pergamum": 0.023,
+     "Thyatira": 0.024,
+     "Sardis": -0.056,
+     "Philadelphia": -0.011,
+     "Laodicea": 0.014
     },
     "Ephesus": {
-     "Ephesus": 0.579,
-     "Smyrna": 0.163,
-     "Pergamum": -0.219,
-     "Thyatira": -0.878,
-     "Sardis": 0.197,
-     "Philadelphia": 0.476,
-     "Laodicea": -0.001
+     "Ephesus": 0.012,
+     "Smyrna": -0.116,
+     "Pergamum": -0.091,
+     "Thyatira": 0.023,
+     "Sardis": -0.01,
+     "Philadelphia": 0.067,
+     "Laodicea": 0.039
     },
     "Philippi": {
-     "Ephesus": 0.296,
-     "Smyrna": 0.186,
-     "Pergamum": -0.731,
-     "Thyatira": -0.253,
-     "Sardis": 0.167,
-     "Philadelphia": 0.675,
-     "Laodicea": -0.26
+     "Ephesus": 0.018,
+     "Smyrna": -0.04,
+     "Pergamum": 0.018,
+     "Thyatira": -0.011,
+     "Sardis": 0.096,
+     "Philadelphia": -0.035,
+     "Laodicea": -0.06
     },
     "Colossae": {
-     "Ephesus": -0.148,
-     "Smyrna": -0.299,
-     "Pergamum": -0.361,
-     "Thyatira": -0.505,
-     "Sardis": 0.456,
-     "Philadelphia": 0.709,
-     "Laodicea": -0.361
+     "Ephesus": -0.028,
+     "Smyrna": -0.078,
+     "Pergamum": -0.058,
+     "Thyatira": -0.005,
+     "Sardis": 0.014,
+     "Philadelphia": 0.051,
+     "Laodicea": 0.064
     },
     "Galatia": {
-     "Ephesus": -0.317,
-     "Smyrna": -0.365,
-     "Pergamum": -0.423,
-     "Thyatira": 0.616,
-     "Sardis": 0.204,
-     "Philadelphia": -0.642,
-     "Laodicea": -0.757
+     "Ephesus": 0.003,
+     "Smyrna": 0.017,
+     "Pergamum": -0.0,
+     "Thyatira": -0.034,
+     "Sardis": 0.054,
+     "Philadelphia": -0.023,
+     "Laodicea": 0.002
     },
     "Thessalonica": {
-     "Ephesus": 0.172,
-     "Smyrna": 0.039,
-     "Pergamum": -0.934,
-     "Thyatira": -0.076,
-     "Sardis": 0.751,
-     "Philadelphia": -0.227,
-     "Laodicea": -0.093
+     "Ephesus": -0.004,
+     "Smyrna": 0.048,
+     "Pergamum": 0.033,
+     "Thyatira": -0.024,
+     "Sardis": 0.024,
+     "Philadelphia": 0.021,
+     "Laodicea": -0.083
     },
     "Rome": {
      "Ephesus": -0.001,
-     "Smyrna": 0.28,
-     "Pergamum": -0.413,
-     "Thyatira": 0.203,
-     "Sardis": -0.004,
-     "Philadelphia": 0.042,
-     "Laodicea": -0.053
+     "Smyrna": 0.039,
+     "Pergamum": -0.009,
+     "Thyatira": -0.026,
+     "Sardis": 0.039,
+     "Philadelphia": -0.012,
+     "Laodicea": -0.012
     }
    }
   },
   "four sevens": {
    "assignment": {
-    "Corinth": "Pergamum",
-    "Ephesus": "Ephesus",
-    "Philippi": "Smyrna",
-    "Colossae": "Sardis",
-    "Galatia": "Thyatira",
-    "Thessalonica": "Laodicea",
-    "Rome": "Philadelphia"
+    "Corinth": "Thyatira",
+    "Ephesus": "Laodicea",
+    "Philippi": "Ephesus",
+    "Colossae": "Philadelphia",
+    "Galatia": "Pergamum",
+    "Thessalonica": "Smyrna",
+    "Rome": "Sardis"
    },
    "log_obs_over_exp": {
     "Corinth": {
-     "Ephesus": -0.179,
-     "Smyrna": 0.024,
-     "Pergamum": 0.211,
-     "Thyatira": -0.028,
-     "Sardis": -0.061,
-     "Philadelphia": -0.047,
-     "Laodicea": 0.06
+     "Ephesus": 0.012,
+     "Smyrna": 0.023,
+     "Pergamum": 0.009,
+     "Thyatira": 0.018,
+     "Sardis": -0.008,
+     "Philadelphia": -0.006,
+     "Laodicea": -0.01
     },
     "Ephesus": {
-     "Ephesus": 0.365,
-     "Smyrna": 0.065,
-     "Pergamum": -0.094,
-     "Thyatira": -0.698,
-     "Sardis": 0.01,
-     "Philadelphia": 0.126,
-     "Laodicea": -0.032
+     "Ephesus": -0.032,
+     "Smyrna": -0.118,
+     "Pergamum": -0.071,
+     "Thyatira": 0.007,
+     "Sardis": -0.03,
+     "Philadelphia": 0.028,
+     "Laodicea": 0.045
     },
     "Philippi": {
-     "Ephesus": -0.051,
-     "Smyrna": 0.266,
-     "Pergamum": -0.601,
-     "Thyatira": -0.427,
-     "Sardis": 0.204,
-     "Philadelphia": 0.189,
-     "Laodicea": -0.239
+     "Ephesus": 0.053,
+     "Smyrna": 0.018,
+     "Pergamum": -0.011,
+     "Thyatira": 0.007,
+     "Sardis": 0.051,
+     "Philadelphia": -0.008,
+     "Laodicea": -0.057
     },
     "Colossae": {
-     "Ephesus": 0.225,
-     "Smyrna": -0.075,
-     "Pergamum": -0.024,
-     "Thyatira": -0.427,
-     "Sardis": 0.183,
-     "Philadelphia": 0.049,
-     "Laodicea": -0.126
+     "Ephesus": -0.022,
+     "Smyrna": -0.076,
+     "Pergamum": -0.102,
+     "Thyatira": -0.046,
+     "Sardis": 0.008,
+     "Philadelphia": 0.04,
+     "Laodicea": 0.015
     },
     "Galatia": {
-     "Ephesus": -0.08,
-     "Smyrna": -0.623,
-     "Pergamum": -0.147,
-     "Thyatira": 0.478,
-     "Sardis": -0.223,
-     "Philadelphia": -0.064,
-     "Laodicea": 0.174
+     "Ephesus": -0.004,
+     "Smyrna": -0.01,
+     "Pergamum": 0.022,
+     "Thyatira": -0.012,
+     "Sardis": -0.006,
+     "Philadelphia": 0.012,
+     "Laodicea": -0.023
     },
     "Thessalonica": {
-     "Ephesus": -0.101,
-     "Smyrna": 0.191,
-     "Pergamum": -0.701,
-     "Thyatira": -0.251,
-     "Sardis": 0.189,
-     "Philadelphia": 0.072,
-     "Laodicea": 0.113
+     "Ephesus": -0.005,
+     "Smyrna": 0.018,
+     "Pergamum": -0.006,
+     "Thyatira": -0.004,
+     "Sardis": -0.006,
+     "Philadelphia": -0.004,
+     "Laodicea": 0.015
     },
     "Rome": {
-     "Ephesus": 0.151,
-     "Smyrna": -0.018,
-     "Pergamum": -0.083,
-     "Thyatira": 0.218,
-     "Sardis": 0.021,
-     "Philadelphia": -0.018,
-     "Laodicea": -0.181
+     "Ephesus": -0.012,
+     "Smyrna": 0.015,
+     "Pergamum": 0.032,
+     "Thyatira": -0.018,
+     "Sardis": 0.016,
+     "Philadelphia": -0.012,
+     "Laodicea": 0.009
     }
    }
   }
@@ -282,152 +282,152 @@
  "weights_by_round": [
   {
    "lift": {
-    "LEMMA": 1.116,
-    "ROOT": 1.101,
-    "OPP": 0.985,
-    "FIELD": 1.04,
-    "PAIR": 1.275,
-    "SPAN": 1.577,
-    "F_SAME": 1.067,
-    "F_NEGATE": 1.053,
-    "F_EXCHANGE": 1.088,
-    "F_VOICE": 1.011,
-    "F_OPPOSE": 1.164,
-    "RECIP": 0.977
+    "LEMMA": 1.122,
+    "ROOT": 1.107,
+    "OPP": 0.993,
+    "FIELD": 1.043,
+    "PAIR": 1.284,
+    "SPAN": 1.555,
+    "F_SAME": 1.066,
+    "F_NEGATE": 1.051,
+    "F_EXCHANGE": 1.087,
+    "F_VOICE": 1.038,
+    "F_OPPOSE": 1.128,
+    "RECIP": 0.98
    },
    "w": {
-    "LEMMA": 0.995,
-    "ROOT": 0.982,
-    "OPP": 0.879,
+    "LEMMA": 1.001,
+    "ROOT": 0.987,
+    "OPP": 0.885,
+    "FIELD": 0.93,
+    "PAIR": 1.145,
+    "SPAN": 1.387,
+    "RECIP": 0.874,
+    "F_SAME": 0.951,
+    "F_NEGATE": 0.938,
+    "F_EXCHANGE": 0.969,
+    "F_VOICE": 0.926,
+    "F_OPPOSE": 1.006
+   }
+  },
+  {
+   "lift": {
+    "LEMMA": 1.123,
+    "ROOT": 1.108,
+    "OPP": 0.993,
+    "FIELD": 1.043,
+    "PAIR": 1.285,
+    "SPAN": 1.556,
+    "F_SAME": 1.071,
+    "F_NEGATE": 1.058,
+    "F_EXCHANGE": 1.096,
+    "F_VOICE": 1.044,
+    "F_OPPOSE": 1.131,
+    "RECIP": 0.981
+   },
+   "w": {
+    "LEMMA": 0.999,
+    "ROOT": 0.985,
+    "OPP": 0.883,
     "FIELD": 0.928,
-    "PAIR": 1.137,
-    "SPAN": 1.407,
-    "RECIP": 0.872,
-    "F_SAME": 0.952,
-    "F_NEGATE": 0.939,
-    "F_EXCHANGE": 0.971,
-    "F_VOICE": 0.902,
-    "F_OPPOSE": 1.038
+    "PAIR": 1.143,
+    "SPAN": 1.384,
+    "RECIP": 0.873,
+    "F_SAME": 0.953,
+    "F_NEGATE": 0.941,
+    "F_EXCHANGE": 0.975,
+    "F_VOICE": 0.928,
+    "F_OPPOSE": 1.006
    }
   },
   {
    "lift": {
-    "LEMMA": 1.116,
-    "ROOT": 1.102,
-    "OPP": 0.985,
-    "FIELD": 1.04,
-    "PAIR": 1.276,
-    "SPAN": 1.58,
-    "F_SAME": 1.072,
-    "F_NEGATE": 1.059,
+    "LEMMA": 1.123,
+    "ROOT": 1.108,
+    "OPP": 0.993,
+    "FIELD": 1.043,
+    "PAIR": 1.285,
+    "SPAN": 1.556,
+    "F_SAME": 1.071,
+    "F_NEGATE": 1.058,
     "F_EXCHANGE": 1.096,
-    "F_VOICE": 1.018,
-    "F_OPPOSE": 1.16,
-    "RECIP": 0.977
+    "F_VOICE": 1.044,
+    "F_OPPOSE": 1.131,
+    "RECIP": 0.981
    },
    "w": {
-    "LEMMA": 0.994,
-    "ROOT": 0.981,
-    "OPP": 0.877,
-    "FIELD": 0.926,
-    "PAIR": 1.136,
-    "SPAN": 1.406,
-    "RECIP": 0.87,
-    "F_SAME": 0.954,
-    "F_NEGATE": 0.942,
-    "F_EXCHANGE": 0.976,
-    "F_VOICE": 0.906,
-    "F_OPPOSE": 1.032
+    "LEMMA": 0.999,
+    "ROOT": 0.985,
+    "OPP": 0.883,
+    "FIELD": 0.928,
+    "PAIR": 1.143,
+    "SPAN": 1.384,
+    "RECIP": 0.873,
+    "F_SAME": 0.953,
+    "F_NEGATE": 0.941,
+    "F_EXCHANGE": 0.975,
+    "F_VOICE": 0.928,
+    "F_OPPOSE": 1.006
    }
   },
   {
    "lift": {
-    "LEMMA": 1.116,
-    "ROOT": 1.102,
-    "OPP": 0.985,
-    "FIELD": 1.04,
-    "PAIR": 1.276,
-    "SPAN": 1.58,
-    "F_SAME": 1.072,
-    "F_NEGATE": 1.059,
+    "LEMMA": 1.123,
+    "ROOT": 1.108,
+    "OPP": 0.993,
+    "FIELD": 1.043,
+    "PAIR": 1.285,
+    "SPAN": 1.556,
+    "F_SAME": 1.071,
+    "F_NEGATE": 1.058,
     "F_EXCHANGE": 1.096,
-    "F_VOICE": 1.018,
-    "F_OPPOSE": 1.16,
-    "RECIP": 0.977
+    "F_VOICE": 1.044,
+    "F_OPPOSE": 1.131,
+    "RECIP": 0.981
    },
    "w": {
-    "LEMMA": 0.994,
-    "ROOT": 0.981,
-    "OPP": 0.877,
-    "FIELD": 0.926,
-    "PAIR": 1.136,
-    "SPAN": 1.407,
-    "RECIP": 0.87,
-    "F_SAME": 0.954,
-    "F_NEGATE": 0.942,
-    "F_EXCHANGE": 0.976,
-    "F_VOICE": 0.906,
-    "F_OPPOSE": 1.032
+    "LEMMA": 0.999,
+    "ROOT": 0.985,
+    "OPP": 0.883,
+    "FIELD": 0.928,
+    "PAIR": 1.143,
+    "SPAN": 1.384,
+    "RECIP": 0.873,
+    "F_SAME": 0.953,
+    "F_NEGATE": 0.941,
+    "F_EXCHANGE": 0.975,
+    "F_VOICE": 0.928,
+    "F_OPPOSE": 1.006
    }
   },
   {
    "lift": {
-    "LEMMA": 1.116,
-    "ROOT": 1.102,
-    "OPP": 0.985,
-    "FIELD": 1.04,
-    "PAIR": 1.276,
-    "SPAN": 1.58,
-    "F_SAME": 1.072,
-    "F_NEGATE": 1.059,
+    "LEMMA": 1.123,
+    "ROOT": 1.108,
+    "OPP": 0.993,
+    "FIELD": 1.043,
+    "PAIR": 1.285,
+    "SPAN": 1.556,
+    "F_SAME": 1.071,
+    "F_NEGATE": 1.058,
     "F_EXCHANGE": 1.096,
-    "F_VOICE": 1.018,
-    "F_OPPOSE": 1.16,
-    "RECIP": 0.977
+    "F_VOICE": 1.044,
+    "F_OPPOSE": 1.131,
+    "RECIP": 0.981
    },
    "w": {
-    "LEMMA": 0.994,
-    "ROOT": 0.981,
-    "OPP": 0.877,
-    "FIELD": 0.926,
-    "PAIR": 1.136,
-    "SPAN": 1.407,
-    "RECIP": 0.87,
-    "F_SAME": 0.954,
-    "F_NEGATE": 0.942,
-    "F_EXCHANGE": 0.976,
-    "F_VOICE": 0.906,
-    "F_OPPOSE": 1.032
-   }
-  },
-  {
-   "lift": {
-    "LEMMA": 1.116,
-    "ROOT": 1.102,
-    "OPP": 0.985,
-    "FIELD": 1.04,
-    "PAIR": 1.276,
-    "SPAN": 1.58,
-    "F_SAME": 1.072,
-    "F_NEGATE": 1.059,
-    "F_EXCHANGE": 1.096,
-    "F_VOICE": 1.018,
-    "F_OPPOSE": 1.16,
-    "RECIP": 0.977
-   },
-   "w": {
-    "LEMMA": 0.994,
-    "ROOT": 0.981,
-    "OPP": 0.877,
-    "FIELD": 0.926,
-    "PAIR": 1.136,
-    "SPAN": 1.407,
-    "RECIP": 0.87,
-    "F_SAME": 0.954,
-    "F_NEGATE": 0.942,
-    "F_EXCHANGE": 0.976,
-    "F_VOICE": 0.906,
-    "F_OPPOSE": 1.032
+    "LEMMA": 0.999,
+    "ROOT": 0.985,
+    "OPP": 0.883,
+    "FIELD": 0.928,
+    "PAIR": 1.143,
+    "SPAN": 1.384,
+    "RECIP": 0.873,
+    "F_SAME": 0.953,
+    "F_NEGATE": 0.941,
+    "F_EXCHANGE": 0.975,
+    "F_VOICE": 0.928,
+    "F_OPPOSE": 1.006
    }
   }
  ],
@@ -435,25 +435,25 @@
   "local": 0.5,
   "global": 0.0
  },
- "median_direct": 3.817763004228463e-07,
+ "median_direct": 0.958420816496696,
  "checks": {
   "Ephesus in Ephesus": {
    "pair": [
     "EPH 1:1",
     "REV 2:1"
    ],
-   "rank_direct": 83,
-   "rank_S": 84,
+   "rank_direct": 23,
+   "rank_S": 24,
    "contributions": {
     "direct": {
-     "LEMMA": 6.309,
-     "ROOT": 5.086,
-     "FIELD": 0.589,
-     "SPAN": 3.786
+     "LEMMA": 2.168,
+     "ROOT": 2.006,
+     "FIELD": 0.695,
+     "SPAN": 1.747
     },
-    "local_context": 0.023,
+    "local_context": 0.057,
     "global_context": 0.0,
-    "S_over_median_direct": 15.793
+    "S_over_median_direct": 6.671
    },
    "witness": {
     "LEMMA": [
@@ -553,18 +553,18 @@
     "EPH 1:1",
     "REV 1:11"
    ],
-   "rank_direct": 96,
-   "rank_S": 96,
+   "rank_direct": 38,
+   "rank_S": 39,
    "contributions": {
     "direct": {
-     "LEMMA": 6.309,
-     "ROOT": 5.086,
-     "FIELD": 0.325,
-     "SPAN": 1.724
+     "LEMMA": 2.168,
+     "ROOT": 2.006,
+     "FIELD": 0.383,
+     "SPAN": 0.796
     },
-    "local_context": 0.268,
+    "local_context": 0.23,
     "global_context": 0.0,
-    "S_over_median_direct": 13.713
+    "S_over_median_direct": 5.583
    },
    "witness": {
     "LEMMA": [
@@ -646,19 +646,19 @@
     "COL 4:16",
     "REV 3:14"
    ],
-   "rank_direct": 2,
-   "rank_S": 2,
+   "rank_direct": 3,
+   "rank_S": 3,
    "contributions": {
     "direct": {
-     "LEMMA": 11.647,
-     "ROOT": 9.739,
-     "FIELD": 0.806,
-     "PAIR": 16.416,
-     "SPAN": 3.404
+     "LEMMA": 4.001,
+     "ROOT": 3.841,
+     "FIELD": 0.95,
+     "PAIR": 1.276,
+     "SPAN": 1.57
     },
-    "local_context": 0.144,
+    "local_context": 0.164,
     "global_context": 0.0,
-    "S_over_median_direct": 42.155
+    "S_over_median_direct": 11.802
    },
    "witness": {
     "LEMMA": [
@@ -793,15 +793,15 @@
    "rank_S": 1,
    "contributions": {
     "direct": {
-     "LEMMA": 11.647,
-     "ROOT": 9.739,
-     "FIELD": 0.94,
-     "PAIR": 16.416,
-     "SPAN": 11.055
+     "LEMMA": 4.001,
+     "ROOT": 3.841,
+     "FIELD": 1.108,
+     "PAIR": 1.276,
+     "SPAN": 5.1
     },
-    "local_context": 0.169,
+    "local_context": 0.192,
     "global_context": 0.0,
-    "S_over_median_direct": 49.965
+    "S_over_median_direct": 15.519
    },
    "witness": {
     "LEMMA": [
@@ -954,20 +954,20 @@
     "LUK 13:16",
     "REV 20:3"
    ],
-   "rank_direct": 1,
-   "rank_S": 1,
+   "rank_direct": 2,
+   "rank_S": 2,
    "contributions": {
     "direct": {
-     "LEMMA": 15.033,
-     "ROOT": 12.571,
-     "FIELD": 3.181,
-     "PAIR": 51.989,
-     "SPAN": 21.078,
-     "F_NEGATE": 3375.117
+     "LEMMA": 5.164,
+     "ROOT": 4.958,
+     "FIELD": 3.752,
+     "PAIR": 4.041,
+     "SPAN": 9.725,
+     "F_NEGATE": 1.373
     },
-    "local_context": 0.268,
+    "local_context": 0.285,
     "global_context": 0.0,
-    "S_over_median_direct": 3479.236
+    "S_over_median_direct": 29.298
    },
    "witness": {
     "LEMMA": [
@@ -1312,20 +1312,20 @@
     "MAT 22:6",
     "REV 19:21"
    ],
-   "rank_direct": 1,
-   "rank_S": 1,
+   "rank_direct": 2,
+   "rank_S": 2,
    "contributions": {
     "direct": {
-     "LEMMA": 9.863,
-     "ROOT": 8.218,
-     "FIELD": 1.335,
-     "PAIR": 16.416,
-     "SPAN": 2.999,
-     "F_EXCHANGE": 3813.561
+     "LEMMA": 3.389,
+     "ROOT": 3.241,
+     "FIELD": 1.574,
+     "PAIR": 1.276,
+     "SPAN": 1.384,
+     "F_EXCHANGE": 1.278
     },
-    "local_context": 0.264,
+    "local_context": 0.259,
     "global_context": 0.0,
-    "S_over_median_direct": 3852.655
+    "S_over_median_direct": 12.4
    },
    "witness": {
     "LEMMA": [
@@ -1489,18 +1489,18 @@
     "JHN 5:35",
     "REV 18:23"
    ],
-   "rank_direct": 1,
-   "rank_S": 1,
+   "rank_direct": 2,
+   "rank_S": 2,
    "contributions": {
     "direct": {
-     "LEMMA": 18.403,
-     "ROOT": 15.016,
-     "FIELD": 2.952,
-     "PAIR": 89.645
+     "LEMMA": 6.322,
+     "ROOT": 5.922,
+     "FIELD": 3.482,
+     "PAIR": 6.967
     },
-    "local_context": 0.495,
+    "local_context": 0.314,
     "global_context": 0.0,
-    "S_over_median_direct": 126.511
+    "S_over_median_direct": 23.007
    },
    "witness": {
     "LEMMA": [
@@ -1842,14 +1842,14 @@
    "rank_S": 19,
    "contributions": {
     "direct": {
-     "LEMMA": 6.309,
-     "ROOT": 4.931,
-     "FIELD": 1.927,
-     "SPAN": 1.724
+     "LEMMA": 2.168,
+     "ROOT": 1.945,
+     "FIELD": 2.274,
+     "SPAN": 0.796
     },
-    "local_context": 0.305,
+    "local_context": 0.319,
     "global_context": 0.0,
-    "S_over_median_direct": 15.197
+    "S_over_median_direct": 7.5
    },
    "witness": {
     "LEMMA": [
@@ -2001,15 +2001,15 @@
    "rank_S": 2,
    "contributions": {
     "direct": {
-     "LEMMA": 5.897,
-     "ROOT": 7.23,
-     "FIELD": 1.105,
-     "PAIR": 17.037,
-     "SPAN": 2.822
+     "LEMMA": 2.026,
+     "ROOT": 2.851,
+     "FIELD": 1.303,
+     "PAIR": 1.324,
+     "SPAN": 1.302
     },
-    "local_context": 0.259,
+    "local_context": 0.282,
     "global_context": 0.0,
-    "S_over_median_direct": 34.35
+    "S_over_median_direct": 9.088
    },
    "witness": {
     "LEMMA": [
@@ -2135,19 +2135,19 @@
     "1TH 5:15",
     "REV 18:6"
    ],
-   "rank_direct": 10,
-   "rank_S": 10,
+   "rank_direct": 17,
+   "rank_S": 17,
    "contributions": {
     "direct": {
-     "LEMMA": 5.236,
-     "ROOT": 2.268,
-     "FIELD": 1.755,
-     "SPAN": 1.063,
-     "RECIP": 860.0
+     "LEMMA": 1.799,
+     "ROOT": 0.894,
+     "FIELD": 2.07,
+     "SPAN": 0.491,
+     "RECIP": 0.844
     },
-    "local_context": 0.162,
+    "local_context": 0.08,
     "global_context": 0.0,
-    "S_over_median_direct": 870.485
+    "S_over_median_direct": 6.178
    },
    "witness": {
     "LEMMA": [
