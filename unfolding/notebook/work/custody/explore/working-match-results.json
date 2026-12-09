@@ -1,0 +1,1083 @@
+{
+ "Paul (the Fragment, in its order)": {
+  "row": {
+   "best": {
+    "Corinth": "Philadelphia",
+    "Ephesus": "Thyatira",
+    "Philippi": "Pergamum",
+    "Colossae": "Smyrna",
+    "Galatia": "Ephesus",
+    "Thessalonica": "Laodicea",
+    "Rome": "Sardis"
+   },
+   "best_total_rank": 1,
+   "residuals": {
+    "Corinth": {
+     "Ephesus": -0.37,
+     "Smyrna": 4.3,
+     "Pergamum": 0.83,
+     "Thyatira": 1.87,
+     "Sardis": -4.12,
+     "Philadelphia": 0.98,
+     "Laodicea": -2.24
+    },
+    "Ephesus": {
+     "Ephesus": -0.51,
+     "Smyrna": -3.6,
+     "Pergamum": 1.83,
+     "Thyatira": 0.81,
+     "Sardis": -2.72,
+     "Philadelphia": 2.0,
+     "Laodicea": 0.78
+    },
+    "Philippi": {
+     "Ephesus": 1.68,
+     "Smyrna": 1.3,
+     "Pergamum": 2.74,
+     "Thyatira": -1.42,
+     "Sardis": 3.57,
+     "Philadelphia": -3.44,
+     "Laodicea": -2.01
+    },
+    "Colossae": {
+     "Ephesus": -1.9,
+     "Smyrna": -0.57,
+     "Pergamum": -3.96,
+     "Thyatira": -4.88,
+     "Sardis": 0.38,
+     "Philadelphia": 4.18,
+     "Laodicea": 2.75
+    },
+    "Galatia": {
+     "Ephesus": 0.54,
+     "Smyrna": -3.35,
+     "Pergamum": -1.12,
+     "Thyatira": 0.06,
+     "Sardis": 1.76,
+     "Philadelphia": 0.95,
+     "Laodicea": -0.42
+    },
+    "Thessalonica": {
+     "Ephesus": -1.01,
+     "Smyrna": -3.23,
+     "Pergamum": -1.66,
+     "Thyatira": 2.18,
+     "Sardis": 3.02,
+     "Philadelphia": -2.18,
+     "Laodicea": 2.71
+    },
+    "Rome": {
+     "Ephesus": 1.42,
+     "Smyrna": 1.65,
+     "Pergamum": 0.51,
+     "Thyatira": -0.84,
+     "Sardis": 1.35,
+     "Philadelphia": -2.22,
+     "Laodicea": -0.14
+    }
+   },
+   "fragment_order_rank": 3892,
+   "reversed_rank": 3124
+  },
+  "letter": {
+   "best": {
+    "Corinth": "Thyatira",
+    "Ephesus": "Pergamum",
+    "Philippi": "Smyrna",
+    "Colossae": "Laodicea",
+    "Galatia": "Philadelphia",
+    "Thessalonica": "Sardis",
+    "Rome": "Ephesus"
+   },
+   "best_total_rank": 1,
+   "residuals": {
+    "Corinth": {
+     "Ephesus": -1.62,
+     "Smyrna": 2.44,
+     "Pergamum": 1.01,
+     "Thyatira": 2.67,
+     "Sardis": -4.21,
+     "Philadelphia": 0.12,
+     "Laodicea": 0.33
+    },
+    "Ephesus": {
+     "Ephesus": 1.25,
+     "Smyrna": -1.96,
+     "Pergamum": 1.0,
+     "Thyatira": -0.19,
+     "Sardis": -1.38,
+     "Philadelphia": 0.82,
+     "Laodicea": 0.78
+    },
+    "Philippi": {
+     "Ephesus": -1.57,
+     "Smyrna": 1.2,
+     "Pergamum": 2.21,
+     "Thyatira": -1.63,
+     "Sardis": 2.41,
+     "Philadelphia": -2.42,
+     "Laodicea": -0.12
+    },
+    "Colossae": {
+     "Ephesus": -1.37,
+     "Smyrna": 0.62,
+     "Pergamum": -1.68,
+     "Thyatira": -3.04,
+     "Sardis": 0.52,
+     "Philadelphia": 3.44,
+     "Laodicea": 1.63
+    },
+    "Galatia": {
+     "Ephesus": 1.25,
+     "Smyrna": -2.74,
+     "Pergamum": -2.5,
+     "Thyatira": 1.35,
+     "Sardis": 1.94,
+     "Philadelphia": 0.69,
+     "Laodicea": -0.89
+    },
+    "Thessalonica": {
+     "Ephesus": -0.93,
+     "Smyrna": -2.98,
+     "Pergamum": -1.68,
+     "Thyatira": 1.0,
+     "Sardis": 2.82,
+     "Philadelphia": 0.95,
+     "Laodicea": 0.06
+    },
+    "Rome": {
+     "Ephesus": 2.59,
+     "Smyrna": 1.63,
+     "Pergamum": 0.75,
+     "Thyatira": -2.28,
+     "Sardis": 1.02,
+     "Philadelphia": -2.5,
+     "Laodicea": -1.23
+    }
+   },
+   "fragment_order_rank": 4291,
+   "reversed_rank": 4815
+  },
+  "seal": {
+   "best": {
+    "Corinth": "Philadelphia",
+    "Ephesus": "Thyatira",
+    "Philippi": "Ephesus",
+    "Colossae": "Laodicea",
+    "Galatia": "Pergamum",
+    "Thessalonica": "Smyrna",
+    "Rome": "Sardis"
+   },
+   "best_total_rank": 1,
+   "residuals": {
+    "Corinth": {
+     "Ephesus": 0.56,
+     "Smyrna": 4.59,
+     "Pergamum": 3.07,
+     "Thyatira": -0.47,
+     "Sardis": -1.24,
+     "Philadelphia": -0.7,
+     "Laodicea": -1.22
+    },
+    "Ephesus": {
+     "Ephesus": -4.13,
+     "Smyrna": -3.02,
+     "Pergamum": -2.08,
+     "Thyatira": 0.05,
+     "Sardis": 0.11,
+     "Philadelphia": 2.67,
+     "Laodicea": -0.89
+    },
+    "Philippi": {
+     "Ephesus": 7.45,
+     "Smyrna": -0.47,
+     "Pergamum": 0.98,
+     "Thyatira": 0.07,
+     "Sardis": -1.26,
+     "Philadelphia": -1.21,
+     "Laodicea": -0.6
+    },
+    "Colossae": {
+     "Ephesus": -2.38,
+     "Smyrna": -2.74,
+     "Pergamum": -1.77,
+     "Thyatira": 0.26,
+     "Sardis": 0.91,
+     "Philadelphia": -0.4,
+     "Laodicea": 3.14
+    },
+    "Galatia": {
+     "Ephesus": 0.03,
+     "Smyrna": -0.93,
+     "Pergamum": 0.61,
+     "Thyatira": -0.46,
+     "Sardis": -2.67,
+     "Philadelphia": 1.35,
+     "Laodicea": -0.04
+    },
+    "Thessalonica": {
+     "Ephesus": 1.1,
+     "Smyrna": -0.55,
+     "Pergamum": -1.22,
+     "Thyatira": -0.58,
+     "Sardis": 1.38,
+     "Philadelphia": -1.46,
+     "Laodicea": 2.18
+    },
+    "Rome": {
+     "Ephesus": -1.58,
+     "Smyrna": 0.0,
+     "Pergamum": -1.03,
+     "Thyatira": 1.09,
+     "Sardis": 2.35,
+     "Philadelphia": 0.1,
+     "Laodicea": -1.34
+    }
+   },
+   "fragment_order_rank": 3891,
+   "reversed_rank": 1750
+  },
+  "trumpet": {
+   "best": {
+    "Corinth": "Philadelphia",
+    "Ephesus": "Smyrna",
+    "Philippi": "Thyatira",
+    "Colossae": "Ephesus",
+    "Galatia": "Pergamum",
+    "Thessalonica": "Laodicea",
+    "Rome": "Sardis"
+   },
+   "best_total_rank": 1,
+   "residuals": {
+    "Corinth": {
+     "Ephesus": 1.61,
+     "Smyrna": 5.94,
+     "Pergamum": 0.51,
+     "Thyatira": 2.79,
+     "Sardis": -2.27,
+     "Philadelphia": 0.57,
+     "Laodicea": -1.85
+    },
+    "Ephesus": {
+     "Ephesus": 1.25,
+     "Smyrna": 0.91,
+     "Pergamum": -2.3,
+     "Thyatira": -1.7,
+     "Sardis": -2.97,
+     "Philadelphia": 1.72,
+     "Laodicea": 1.03
+    },
+    "Philippi": {
+     "Ephesus": -0.68,
+     "Smyrna": -1.49,
+     "Pergamum": 0.58,
+     "Thyatira": 1.52,
+     "Sardis": 6.12,
+     "Philadelphia": -3.09,
+     "Laodicea": -1.14
+    },
+    "Colossae": {
+     "Ephesus": 3.76,
+     "Smyrna": -1.93,
+     "Pergamum": -2.66,
+     "Thyatira": -3.34,
+     "Sardis": -1.44,
+     "Philadelphia": 1.98,
+     "Laodicea": -0.37
+    },
+    "Galatia": {
+     "Ephesus": -1.99,
+     "Smyrna": -2.0,
+     "Pergamum": 0.86,
+     "Thyatira": -2.1,
+     "Sardis": 1.25,
+     "Philadelphia": -0.51,
+     "Laodicea": 1.32
+    },
+    "Thessalonica": {
+     "Ephesus": -2.32,
+     "Smyrna": -2.14,
+     "Pergamum": -1.48,
+     "Thyatira": 0.03,
+     "Sardis": 1.09,
+     "Philadelphia": -1.6,
+     "Laodicea": 3.46
+    },
+    "Rome": {
+     "Ephesus": -1.95,
+     "Smyrna": -3.0,
+     "Pergamum": 2.96,
+     "Thyatira": 0.63,
+     "Sardis": 1.16,
+     "Philadelphia": -0.18,
+     "Laodicea": -1.05
+    }
+   },
+   "fragment_order_rank": 3021,
+   "reversed_rank": 1849
+  },
+  "bowl": {
+   "best": {
+    "Corinth": "Philadelphia",
+    "Ephesus": "Pergamum",
+    "Philippi": "Ephesus",
+    "Colossae": "Smyrna",
+    "Galatia": "Sardis",
+    "Thessalonica": "Thyatira",
+    "Rome": "Laodicea"
+   },
+   "best_total_rank": 1,
+   "residuals": {
+    "Corinth": {
+     "Ephesus": 3.59,
+     "Smyrna": 0.68,
+     "Pergamum": -1.33,
+     "Thyatira": -1.56,
+     "Sardis": 0.87,
+     "Philadelphia": 1.37,
+     "Laodicea": -1.14
+    },
+    "Ephesus": {
+     "Ephesus": -3.02,
+     "Smyrna": -3.68,
+     "Pergamum": 2.81,
+     "Thyatira": 2.27,
+     "Sardis": 0.31,
+     "Philadelphia": -0.55,
+     "Laodicea": -0.46
+    },
+    "Philippi": {
+     "Ephesus": 1.36,
+     "Smyrna": 0.25,
+     "Pergamum": 0.76,
+     "Thyatira": -0.29,
+     "Sardis": 0.69,
+     "Philadelphia": 0.24,
+     "Laodicea": -1.56
+    },
+    "Colossae": {
+     "Ephesus": -0.62,
+     "Smyrna": 4.91,
+     "Pergamum": -0.34,
+     "Thyatira": -1.07,
+     "Sardis": 1.83,
+     "Philadelphia": -2.24,
+     "Laodicea": -0.07
+    },
+    "Galatia": {
+     "Ephesus": -3.24,
+     "Smyrna": -2.49,
+     "Pergamum": 1.92,
+     "Thyatira": -2.23,
+     "Sardis": -0.35,
+     "Philadelphia": 1.87,
+     "Laodicea": 1.57
+    },
+    "Thessalonica": {
+     "Ephesus": -1.47,
+     "Smyrna": -2.65,
+     "Pergamum": -0.82,
+     "Thyatira": 2.59,
+     "Sardis": -0.99,
+     "Philadelphia": 1.51,
+     "Laodicea": -0.22
+    },
+    "Rome": {
+     "Ephesus": 1.13,
+     "Smyrna": 2.54,
+     "Pergamum": -1.3,
+     "Thyatira": -0.08,
+     "Sardis": -1.46,
+     "Philadelphia": -1.99,
+     "Laodicea": 1.53
+    }
+   },
+   "fragment_order_rank": 829,
+   "reversed_rank": 2116
+  }
+ },
+ "Catholic letters (received order)": {
+  "row": {
+   "best": {
+    "James": "Philadelphia",
+    "1 Peter": "Sardis",
+    "2 Peter": "Laodicea",
+    "1 John": "Pergamum",
+    "2 John": "Thyatira",
+    "3 John": "Ephesus",
+    "Jude": "Smyrna"
+   },
+   "best_total_rank": 1,
+   "residuals": {
+    "James": {
+     "Ephesus": 3.09,
+     "Smyrna": -1.67,
+     "Pergamum": -2.49,
+     "Thyatira": -3.19,
+     "Sardis": -1.49,
+     "Philadelphia": 2.44,
+     "Laodicea": 1.63
+    },
+    "1 Peter": {
+     "Ephesus": -5.0,
+     "Smyrna": 0.41,
+     "Pergamum": -3.25,
+     "Thyatira": -1.99,
+     "Sardis": 3.3,
+     "Philadelphia": 1.6,
+     "Laodicea": 1.94
+    },
+    "2 Peter": {
+     "Ephesus": -2.75,
+     "Smyrna": -2.97,
+     "Pergamum": -1.91,
+     "Thyatira": -0.42,
+     "Sardis": 0.57,
+     "Philadelphia": -0.36,
+     "Laodicea": 6.46
+    },
+    "1 John": {
+     "Ephesus": 1.97,
+     "Smyrna": 1.57,
+     "Pergamum": 4.45,
+     "Thyatira": 1.61,
+     "Sardis": -0.39,
+     "Philadelphia": -1.76,
+     "Laodicea": -4.8
+    },
+    "2 John": {
+     "Ephesus": -1.1,
+     "Smyrna": -1.69,
+     "Pergamum": 3.47,
+     "Thyatira": 2.07,
+     "Sardis": 2.01,
+     "Philadelphia": -1.87,
+     "Laodicea": -2.02
+    },
+    "3 John": {
+     "Ephesus": 4.63,
+     "Smyrna": 2.98,
+     "Pergamum": -0.79,
+     "Thyatira": 2.23,
+     "Sardis": -1.14,
+     "Philadelphia": -1.53,
+     "Laodicea": -3.55
+    },
+    "Jude": {
+     "Ephesus": -1.24,
+     "Smyrna": 2.5,
+     "Pergamum": 0.76,
+     "Thyatira": 2.19,
+     "Sardis": -3.02,
+     "Philadelphia": 0.29,
+     "Laodicea": -0.57
+    }
+   },
+   "fragment_order_rank": 4324,
+   "reversed_rank": 849
+  },
+  "letter": {
+   "best": {
+    "James": "Ephesus",
+    "1 Peter": "Sardis",
+    "2 Peter": "Laodicea",
+    "1 John": "Philadelphia",
+    "2 John": "Pergamum",
+    "3 John": "Thyatira",
+    "Jude": "Smyrna"
+   },
+   "best_total_rank": 1,
+   "residuals": {
+    "James": {
+     "Ephesus": 5.13,
+     "Smyrna": -2.69,
+     "Pergamum": -0.79,
+     "Thyatira": -1.32,
+     "Sardis": -0.49,
+     "Philadelphia": -1.45,
+     "Laodicea": 2.32
+    },
+    "1 Peter": {
+     "Ephesus": -3.22,
+     "Smyrna": 4.18,
+     "Pergamum": -1.79,
+     "Thyatira": -0.55,
+     "Sardis": 4.98,
+     "Philadelphia": -3.21,
+     "Laodicea": -0.69
+    },
+    "2 Peter": {
+     "Ephesus": -1.7,
+     "Smyrna": -0.9,
+     "Pergamum": -1.78,
+     "Thyatira": -0.31,
+     "Sardis": 1.15,
+     "Philadelphia": 0.66,
+     "Laodicea": 2.8
+    },
+    "1 John": {
+     "Ephesus": -1.46,
+     "Smyrna": -1.02,
+     "Pergamum": 1.46,
+     "Thyatira": -0.06,
+     "Sardis": -2.11,
+     "Philadelphia": 4.16,
+     "Laodicea": -1.91
+    },
+    "2 John": {
+     "Ephesus": -2.65,
+     "Smyrna": -2.3,
+     "Pergamum": 2.55,
+     "Thyatira": 3.26,
+     "Sardis": 1.31,
+     "Philadelphia": -1.49,
+     "Laodicea": -0.67
+    },
+    "3 John": {
+     "Ephesus": 3.65,
+     "Smyrna": 0.44,
+     "Pergamum": -0.93,
+     "Thyatira": 0.69,
+     "Sardis": -1.64,
+     "Philadelphia": -0.23,
+     "Laodicea": -1.89
+    },
+    "Jude": {
+     "Ephesus": -0.01,
+     "Smyrna": 4.92,
+     "Pergamum": 0.84,
+     "Thyatira": -0.92,
+     "Sardis": -2.58,
+     "Philadelphia": -1.66,
+     "Laodicea": 0.94
+    }
+   },
+   "fragment_order_rank": 1071,
+   "reversed_rank": 2568
+  },
+  "seal": {
+   "best": {
+    "James": "Philadelphia",
+    "1 Peter": "Laodicea",
+    "2 Peter": "Sardis",
+    "1 John": "Pergamum",
+    "2 John": "Thyatira",
+    "3 John": "Smyrna",
+    "Jude": "Ephesus"
+   },
+   "best_total_rank": 1,
+   "residuals": {
+    "James": {
+     "Ephesus": -1.99,
+     "Smyrna": 6.01,
+     "Pergamum": -0.63,
+     "Thyatira": -0.39,
+     "Sardis": -3.31,
+     "Philadelphia": 1.59,
+     "Laodicea": -1.58
+    },
+    "1 Peter": {
+     "Ephesus": -2.96,
+     "Smyrna": -3.38,
+     "Pergamum": -4.56,
+     "Thyatira": -3.1,
+     "Sardis": 2.05,
+     "Philadelphia": 1.54,
+     "Laodicea": 2.74
+    },
+    "2 Peter": {
+     "Ephesus": -0.95,
+     "Smyrna": -3.17,
+     "Pergamum": -3.09,
+     "Thyatira": -1.17,
+     "Sardis": 3.95,
+     "Philadelphia": 0.74,
+     "Laodicea": -0.69
+    },
+    "1 John": {
+     "Ephesus": 3.73,
+     "Smyrna": -0.86,
+     "Pergamum": 3.96,
+     "Thyatira": 4.97,
+     "Sardis": 1.25,
+     "Philadelphia": -3.41,
+     "Laodicea": -0.77
+    },
+    "2 John": {
+     "Ephesus": 0.34,
+     "Smyrna": -0.17,
+     "Pergamum": 2.88,
+     "Thyatira": 0.16,
+     "Sardis": -1.91,
+     "Philadelphia": -0.35,
+     "Laodicea": 0.48
+    },
+    "3 John": {
+     "Ephesus": -1.42,
+     "Smyrna": 2.43,
+     "Pergamum": 3.79,
+     "Thyatira": -1.49,
+     "Sardis": 0.17,
+     "Philadelphia": -1.53,
+     "Laodicea": 0.39
+    },
+    "Jude": {
+     "Ephesus": 3.12,
+     "Smyrna": -1.04,
+     "Pergamum": 0.07,
+     "Thyatira": -0.7,
+     "Sardis": -3.07,
+     "Philadelphia": 1.11,
+     "Laodicea": 0.24
+    }
+   },
+   "fragment_order_rank": 4999,
+   "reversed_rank": 418
+  },
+  "trumpet": {
+   "best": {
+    "James": "Philadelphia",
+    "1 Peter": "Ephesus",
+    "2 Peter": "Laodicea",
+    "1 John": "Sardis",
+    "2 John": "Pergamum",
+    "3 John": "Smyrna",
+    "Jude": "Thyatira"
+   },
+   "best_total_rank": 1,
+   "residuals": {
+    "James": {
+     "Ephesus": -1.72,
+     "Smyrna": 0.6,
+     "Pergamum": 1.16,
+     "Thyatira": -0.24,
+     "Sardis": 0.56,
+     "Philadelphia": 1.1,
+     "Laodicea": -2.47
+    },
+    "1 Peter": {
+     "Ephesus": 0.85,
+     "Smyrna": -2.48,
+     "Pergamum": -1.22,
+     "Thyatira": -2.07,
+     "Sardis": -0.93,
+     "Philadelphia": 0.97,
+     "Laodicea": 1.1
+    },
+    "2 Peter": {
+     "Ephesus": 3.45,
+     "Smyrna": 3.9,
+     "Pergamum": 0.37,
+     "Thyatira": 0.87,
+     "Sardis": -2.93,
+     "Philadelphia": -2.55,
+     "Laodicea": 4.88
+    },
+    "1 John": {
+     "Ephesus": -0.84,
+     "Smyrna": -2.37,
+     "Pergamum": -1.12,
+     "Thyatira": -0.94,
+     "Sardis": 0.2,
+     "Philadelphia": 1.4,
+     "Laodicea": -0.95
+    },
+    "2 John": {
+     "Ephesus": -1.63,
+     "Smyrna": -1.31,
+     "Pergamum": 1.65,
+     "Thyatira": -2.46,
+     "Sardis": 5.51,
+     "Philadelphia": -0.63,
+     "Laodicea": -2.9
+    },
+    "3 John": {
+     "Ephesus": -1.38,
+     "Smyrna": -1.11,
+     "Pergamum": -1.38,
+     "Thyatira": 0.93,
+     "Sardis": 0.9,
+     "Philadelphia": 0.98,
+     "Laodicea": -1.96
+    },
+    "Jude": {
+     "Ephesus": -0.09,
+     "Smyrna": 1.14,
+     "Pergamum": 0.11,
+     "Thyatira": 4.27,
+     "Sardis": -0.14,
+     "Philadelphia": -1.42,
+     "Laodicea": 0.19
+    }
+   },
+   "fragment_order_rank": 4936,
+   "reversed_rank": 1130
+  },
+  "bowl": {
+   "best": {
+    "James": "Laodicea",
+    "1 Peter": "Sardis",
+    "2 Peter": "Pergamum",
+    "1 John": "Philadelphia",
+    "2 John": "Ephesus",
+    "3 John": "Smyrna",
+    "Jude": "Thyatira"
+   },
+   "best_total_rank": 1,
+   "residuals": {
+    "James": {
+     "Ephesus": 3.85,
+     "Smyrna": 0.85,
+     "Pergamum": -2.38,
+     "Thyatira": -2.7,
+     "Sardis": -2.49,
+     "Philadelphia": -1.34,
+     "Laodicea": 5.24
+    },
+    "1 Peter": {
+     "Ephesus": -2.84,
+     "Smyrna": -1.67,
+     "Pergamum": 0.64,
+     "Thyatira": 0.32,
+     "Sardis": 1.69,
+     "Philadelphia": 0.78,
+     "Laodicea": -0.61
+    },
+    "2 Peter": {
+     "Ephesus": 2.37,
+     "Smyrna": -0.39,
+     "Pergamum": 1.95,
+     "Thyatira": 0.16,
+     "Sardis": 1.74,
+     "Philadelphia": -4.26,
+     "Laodicea": 0.82
+    },
+    "1 John": {
+     "Ephesus": -3.08,
+     "Smyrna": 0.23,
+     "Pergamum": 1.7,
+     "Thyatira": 0.16,
+     "Sardis": -0.3,
+     "Philadelphia": 2.73,
+     "Laodicea": -3.0
+    },
+    "2 John": {
+     "Ephesus": 2.76,
+     "Smyrna": -1.53,
+     "Pergamum": -1.39,
+     "Thyatira": 0.34,
+     "Sardis": 0.2,
+     "Philadelphia": 0.45,
+     "Laodicea": -0.15
+    },
+    "3 John": {
+     "Ephesus": -1.63,
+     "Smyrna": 1.8,
+     "Pergamum": -3.36,
+     "Thyatira": 1.05,
+     "Sardis": -0.39,
+     "Philadelphia": 3.75,
+     "Laodicea": -1.91
+    },
+    "Jude": {
+     "Ephesus": -2.13,
+     "Smyrna": 0.71,
+     "Pergamum": 1.19,
+     "Thyatira": 2.51,
+     "Sardis": -0.13,
+     "Philadelphia": 0.34,
+     "Laodicea": -3.1
+    }
+   },
+   "fragment_order_rank": 2069,
+   "reversed_rank": 224
+  }
+ },
+ "Catholic names + Hebrews (one name, one branch)": {
+  "row": {
+   "best": {
+    "James": "Laodicea",
+    "Peter": "Sardis",
+    "John": "Pergamum",
+    "Jude": "Thyatira",
+    "Hebrews": "Philadelphia"
+   },
+   "best_total_rank": 1,
+   "residuals": {
+    "James": {
+     "Ephesus": 3.29,
+     "Smyrna": -2.43,
+     "Pergamum": -2.31,
+     "Thyatira": -2.81,
+     "Sardis": -1.06,
+     "Philadelphia": 2.06,
+     "Laodicea": 1.67
+    },
+    "Peter": {
+     "Ephesus": -4.73,
+     "Smyrna": -2.66,
+     "Pergamum": -2.86,
+     "Thyatira": -0.74,
+     "Sardis": 3.04,
+     "Philadelphia": 0.66,
+     "Laodicea": 4.48
+    },
+    "John": {
+     "Ephesus": 2.83,
+     "Smyrna": 1.21,
+     "Pergamum": 4.95,
+     "Thyatira": 3.64,
+     "Sardis": -0.83,
+     "Philadelphia": -2.79,
+     "Laodicea": -5.26
+    },
+    "Jude": {
+     "Ephesus": -1.15,
+     "Smyrna": 1.97,
+     "Pergamum": 0.88,
+     "Thyatira": 2.46,
+     "Sardis": -2.8,
+     "Philadelphia": 0.08,
+     "Laodicea": -0.54
+    },
+    "Hebrews": {
+     "Ephesus": -0.62,
+     "Smyrna": 1.8,
+     "Pergamum": -0.6,
+     "Thyatira": -1.34,
+     "Sardis": 0.27,
+     "Philadelphia": 0.29,
+     "Laodicea": 0.01
+    }
+   }
+  },
+  "letter": {
+   "best": {
+    "James": "Ephesus",
+    "Peter": "Sardis",
+    "John": "Philadelphia",
+    "Jude": "Smyrna",
+    "Hebrews": "Thyatira"
+   },
+   "best_total_rank": 1,
+   "residuals": {
+    "James": {
+     "Ephesus": 5.05,
+     "Smyrna": -3.56,
+     "Pergamum": -1.37,
+     "Thyatira": -1.66,
+     "Sardis": 0.04,
+     "Philadelphia": -0.58,
+     "Laodicea": 2.63
+    },
+    "Peter": {
+     "Ephesus": -3.38,
+     "Smyrna": 0.96,
+     "Pergamum": -1.92,
+     "Thyatira": -0.42,
+     "Sardis": 4.68,
+     "Philadelphia": -1.67,
+     "Laodicea": 1.39
+    },
+    "John": {
+     "Ephesus": -1.13,
+     "Smyrna": -2.43,
+     "Pergamum": 1.15,
+     "Thyatira": 0.77,
+     "Sardis": -1.69,
+     "Philadelphia": 3.97,
+     "Laodicea": -1.48
+    },
+    "Jude": {
+     "Ephesus": -0.05,
+     "Smyrna": 4.2,
+     "Pergamum": 0.51,
+     "Thyatira": -1.08,
+     "Sardis": -2.36,
+     "Philadelphia": -1.25,
+     "Laodicea": 1.1
+    },
+    "Hebrews": {
+     "Ephesus": -0.04,
+     "Smyrna": 2.65,
+     "Pergamum": 0.92,
+     "Thyatira": 1.03,
+     "Sardis": -0.72,
+     "Philadelphia": -1.88,
+     "Laodicea": -1.64
+    }
+   }
+  },
+  "seal": {
+   "best": {
+    "James": "Smyrna",
+    "Peter": "Sardis",
+    "John": "Pergamum",
+    "Jude": "Laodicea",
+    "Hebrews": "Philadelphia"
+   },
+   "best_total_rank": 1,
+   "residuals": {
+    "James": {
+     "Ephesus": -2.32,
+     "Smyrna": 5.52,
+     "Pergamum": 0.09,
+     "Thyatira": -0.64,
+     "Sardis": -4.49,
+     "Philadelphia": 2.43,
+     "Laodicea": -1.52
+    },
+    "Peter": {
+     "Ephesus": -2.71,
+     "Smyrna": -4.4,
+     "Pergamum": -4.38,
+     "Thyatira": -2.79,
+     "Sardis": 2.19,
+     "Philadelphia": 2.21,
+     "Laodicea": 1.22
+    },
+    "John": {
+     "Ephesus": 3.21,
+     "Smyrna": 0.71,
+     "Pergamum": 6.13,
+     "Thyatira": 4.6,
+     "Sardis": -0.91,
+     "Philadelphia": -3.17,
+     "Laodicea": -1.02
+    },
+    "Jude": {
+     "Ephesus": 2.62,
+     "Smyrna": -1.18,
+     "Pergamum": 0.56,
+     "Thyatira": -0.84,
+     "Sardis": -3.72,
+     "Philadelphia": 1.64,
+     "Laodicea": 0.28
+    },
+    "Hebrews": {
+     "Ephesus": 0.08,
+     "Smyrna": -0.5,
+     "Pergamum": -1.4,
+     "Thyatira": -0.46,
+     "Sardis": 3.32,
+     "Philadelphia": -1.49,
+     "Laodicea": 0.68
+    }
+   }
+  },
+  "trumpet": {
+   "best": {
+    "James": "Sardis",
+    "Peter": "Laodicea",
+    "John": "Ephesus",
+    "Jude": "Thyatira",
+    "Hebrews": "Philadelphia"
+   },
+   "best_total_rank": 1,
+   "residuals": {
+    "James": {
+     "Ephesus": -2.48,
+     "Smyrna": -1.63,
+     "Pergamum": 0.5,
+     "Thyatira": -0.87,
+     "Sardis": 2.65,
+     "Philadelphia": 0.95,
+     "Laodicea": -2.41
+    },
+    "Peter": {
+     "Ephesus": 1.61,
+     "Smyrna": -0.84,
+     "Pergamum": -0.56,
+     "Thyatira": -1.29,
+     "Sardis": -0.86,
+     "Philadelphia": -0.98,
+     "Laodicea": 3.27
+    },
+    "John": {
+     "Ephesus": -1.95,
+     "Smyrna": -3.57,
+     "Pergamum": -1.94,
+     "Thyatira": -0.93,
+     "Sardis": 0.54,
+     "Philadelphia": 2.57,
+     "Laodicea": -1.93
+    },
+    "Jude": {
+     "Ephesus": -0.61,
+     "Smyrna": -0.34,
+     "Pergamum": -0.22,
+     "Thyatira": 3.69,
+     "Sardis": 1.01,
+     "Philadelphia": -1.5,
+     "Laodicea": 0.23
+    },
+    "Hebrews": {
+     "Ephesus": 1.83,
+     "Smyrna": 3.75,
+     "Pergamum": 1.19,
+     "Thyatira": 0.59,
+     "Sardis": -1.87,
+     "Philadelphia": -0.76,
+     "Laodicea": 0.26
+    }
+   }
+  },
+  "bowl": {
+   "best": {
+    "James": "Laodicea",
+    "Peter": "Thyatira",
+    "John": "Philadelphia",
+    "Jude": "Smyrna",
+    "Hebrews": "Pergamum"
+   },
+   "best_total_rank": 1,
+   "residuals": {
+    "James": {
+     "Ephesus": 2.44,
+     "Smyrna": -0.35,
+     "Pergamum": -2.64,
+     "Thyatira": -1.9,
+     "Sardis": -2.32,
+     "Philadelphia": -0.92,
+     "Laodicea": 4.99
+    },
+    "Peter": {
+     "Ephesus": -0.38,
+     "Smyrna": -2.64,
+     "Pergamum": 0.95,
+     "Thyatira": 2.18,
+     "Sardis": 2.37,
+     "Philadelphia": -2.09,
+     "Laodicea": -0.4
+    },
+    "John": {
+     "Ephesus": -2.39,
+     "Smyrna": 0.04,
+     "Pergamum": -0.01,
+     "Thyatira": 1.06,
+     "Sardis": -0.84,
+     "Philadelphia": 3.89,
+     "Laodicea": -3.2
+    },
+    "Jude": {
+     "Ephesus": -2.44,
+     "Smyrna": -0.04,
+     "Pergamum": 0.98,
+     "Thyatira": 3.24,
+     "Sardis": 0.02,
+     "Philadelphia": 0.63,
+     "Laodicea": -3.18
+    },
+    "Hebrews": {
+     "Ephesus": 1.27,
+     "Smyrna": 2.29,
+     "Pergamum": 0.72,
+     "Thyatira": -2.49,
+     "Sardis": 0.38,
+     "Philadelphia": -0.69,
+     "Laodicea": 0.36
+    }
+   }
+  }
+ }
+}
