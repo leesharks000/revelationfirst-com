@@ -1,0 +1,37 @@
+{
+  "schema": "RF-RECONSTRUCTION-OBJECT/1",
+  "standing": "Authorial research direction; not an established historical conclusion.",
+  "date": "2026-12-08",
+  "statement": "The object is recovery of the book, not merely a history of its surviving components. An organizing composition may be incomplete, dispersed, or never consolidated in a finished codex.",
+  "hypotheses": [
+    {
+      "id": "unfinished-composition",
+      "claim": "A larger compositional project was never finished as a book."
+    },
+    {
+      "id": "lost-finished-composition",
+      "claim": "A completed organizing composition once existed and was lost."
+    },
+    {
+      "id": "distributed-project",
+      "claim": "The organizing object was a distributed body of works without a required single codex."
+    },
+    {
+      "id": "retrospective-organization",
+      "claim": "Later readers or compilers produced apparent unity."
+    },
+    {
+      "id": "shared-tradition",
+      "claim": "Recurrence derives from inherited repertoire without a single organizing project."
+    }
+  ],
+  "constraints": [
+    "Distinguish generative architecture from physical document and date.",
+    "Distinguish recovered text, inferred structure, supplied lacuna and newly composed continuation.",
+    "Do not convert coherence into evidence of ancient completion or common authorship.",
+    "Record residue, alternate reconstructions, witness/custody constraints, and failed predictions.",
+    "Model incomplete positions without filling them by assumption."
+  ],
+  "architecture": "/relations/api/v1/corpus-architecture.json",
+  "methods": "/relations/api/v1/methods.json"
+}

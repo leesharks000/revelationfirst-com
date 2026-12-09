@@ -1,0 +1,43 @@
+{
+  "schema": "RF-METHODS-VALIDATION/1",
+  "sourceCommit": "2391ca6efa3c77c9d10d2f8eabf402f3ec392d6b",
+  "counts": {
+    "inventoryFiles": 292,
+    "instrumentRegisterRows": 52,
+    "distinctInstrumentLabels": 50,
+    "experiments": 10,
+    "observations": 777,
+    "byKind": {
+      "predicate-graph-development-case": 36,
+      "operation-census-entry": 149,
+      "event-graph-comparison": 63,
+      "multi-work-field-reading": 15,
+      "synthetic-history-admissibility": 90,
+      "held-out-operator-recovery": 270,
+      "innovation-control": 16,
+      "known-pair-recovery": 44,
+      "unadjudicated-candidate": 25,
+      "selection-model-comparison": 4,
+      "pair-field-probe": 22,
+      "absolute-fit-summary": 12,
+      "calibration-result": 8,
+      "reception-coding-return": 22,
+      "agreement-summary": 1
+    },
+    "worksLinked": 13
+  },
+  "checks": [
+    "untruncated source tree",
+    "52 source register rows retained, including repeated instrument labels",
+    "unique observation IDs",
+    "registered work IDs",
+    "36 graph cases, 63 event-pair groups, 15 fields, 90 path configurations, 44 recoveries",
+    "work and experiment selection controls",
+    "frozen provenance retrieval control"
+  ],
+  "limitations": [
+    "No independent experiment rerun or full file hash re-execution in this tranche.",
+    "Partial semantic ingestion: raw notebook inventory complete at source commit; unprojected files remain inventory only. Full rank matrices, all per-query rankings, recognition/lacuna/foreclosure packets, genre and multi-select still require further typed ingestion; original source files remain linked.",
+    "No browser or deployment test. No new historical inference."
+  ]
+}
