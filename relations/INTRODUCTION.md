@@ -51,6 +51,8 @@ Several records can concern the same passage or reuse the same historical materi
 
 The instrument retains unresolved citations, negative results, and contrary readings because they help determine what the current methods can recover. New findings do not silently supersede failed tests. Changes in the architectural model require their own versioned account.
 
+A calibration must recover the kind of relation being investigated. The Muratorian Fragment's explicit comparison of Paul's seven recipient churches with John's seven is an organizational anchor, with historical direction bracketed. For compositional recovery, the current development anchor is the mapped Galatians–Revelation relation across the whole of Revelation. A measure that recognizes affinities among the Pastorals can still fail to recognize that relation. The latest saved runs recover mapped partners at verse grain while the earlier pooled measure fails; this locates a useful detection scale without deciding the full scale of composition. The [calibration development brief](https://www.revelationfirst.com/relations/CALIBRATION-TARGET.md) records the results and the checks required before transfer to unmapped branches.
+
 ## An instrument in development
 
 The main infrastructure is operational: source-indexed passage traversal, a broad work registry, text comparison, corpus-native readers, scholarship links, methods browsing, and the interactive working-model graph. The next tasks concern source freshness, historical-collection indexing, exact edition loci, calibrated relational measurement, and further deployment and mobile checks.
