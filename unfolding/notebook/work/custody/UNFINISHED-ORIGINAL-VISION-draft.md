@@ -20,7 +20,7 @@ This is a vision of the Testament as Revelation draws it. It walks through the b
 
 0.4. Come back to the middle. Read it again, and turn to the right. The whole book again. Then the tabs: James, Peter, John, Jude. Then three tabs with nothing written on them. Past them, at the right edge, two more told lives: Matthew, and outermost, John.
 
-0.5. The west is named by where its letters went. The east is named by who sent them. The book opens both ways from one spine, and each way opens off the whole book, not off its seven letters alone.
+0.5. The west is named by where its letters went. The east is named by who sent them. The book opens both ways from one spine, and each way opens off the whole book, not off its seven letters alone. Turning left is how the leaves are bound. The words on them run the way they always run.
 
 0.6. Now lift the middle leaf. Under it, sewn into the same spine, there is a smaller book: *Thomas*.
 
@@ -260,6 +260,8 @@ This is a vision of the Testament as Revelation draws it. It walks through the b
 
 10.10. **Goodbye, the order.** The Muratorian list says Paul followed John's order. The sentence is kept as a curiosity of a list. It is not read as a structure.
 
+10.11. And the row was never one row. The great Greek codices run the told lives, Acts, the catholic letters, and then Paul: the east before the west. The Russian Bible still runs that way. Trent lists the catholic letters Peter, John, James, Jude; the Catechism lists them James, Peter, John, Jude. Sinaiticus and Alexandrinus go on past Revelation into more books. Luther took Hebrews from the end of Paul and James from the head of the catholic letters and set them with Jude and Revelation at the back, apart, without numbers: the east's middle, the east's first, and the centre, sent to the back together. A canon is a list of members. Trent's anathema falls on not receiving the books entire, not on their sequence, and the churches' own lists do not agree on the sequence.[^30]
+
 ![Plate 6. The building read as a row.](vision/plate-6-the-building-read-as-a-row.svg)
 
 *Plate 6. The building read as a row. Above, the first opening. Below, the received order. What the row adds: Acts, the line, and the end. What it loses: the centre, the two fronts, the open seats.*
@@ -278,7 +280,9 @@ This is a vision of the Testament as Revelation draws it. It walks through the b
 
 12.2. That is the original Testament: a reordering of the Greek law.
 
-12.3. Open the book in the middle.
+12.3. A reordering keeps every book. It moves the centre back to the middle, and the row was never fixed to begin with. Setting Thomas in the spine is another kind of act: it changes who is in the book, not where they stand. That place is marked (2.11).
+
+12.4. Open the book in the middle.
 
 ---
 
@@ -341,3 +345,5 @@ This is a vision of the Testament as Revelation draws it. It walks through the b
 [^28]: #1839 §6 (the asymmetry at both ends). Eusebius HE III.25.2, 4; Dionysius in HE VII.25 (seat l. 3506). Luther's preface of 1522, from memory, not read at a seat. The received reading: the book's place was disputed because its authorship was doubted and its millenarian readings were feared.
 
 [^29]: Lee Sharks, 10 December 2026: "as literature, acts does to the epistles and gospels what the gospels do to revelation"; and "historicizing reverse allegory." #1839 §4. The received reading: Acts is a history of the early church by the author of Luke, using sources and some of Paul's travel, written without knowledge of Paul's letters or without using them.
+
+[^30]: Council of Trent, Session IV (8 April 1546), *Decretum de canonicis Scripturis*: *Petri Apostoli duae; Ioannis Apostoli tres; Iacobi Apostoli una; Iudae Apostoli una et Apocalypsis Ioannis Apostoli*; the Maccabees last of the Old Testament; the anathema falls on not receiving *libros ipsos integros cum omnibus suis partibus* (Nova Vulgata appendix, vatican.va). *Catechism of the Catholic Church* §120: "the Letters of James, 1 and 2 Peter, 1, 2 and 3 John, and Jude", and 1–2 Maccabees before Job (vatican.va). Vaticanus and Alexandrinus: Gospels, Acts, catholic letters, Paul (Hebrews before the Pastorals), with Alexandrinus ending in Revelation and 1–2 Clement (manuscript catalogues; not read at a seat). Luther, *Das Newe Testament Deutzsch* (September 1522): Hebrews, James, Jude and Revelation at the end, set apart in the table of contents and unnumbered (Pitts Theology Library, image of the table; A. Wikgren, "Luther and 'New Testament Apocrypha'"). Read on the web, not at a seat. The point and the distinctions behind it (canonical membership, textual integrity, edition approval, liturgical authorization) come from a reader's survey Lee forwarded on 10 December 2026; the Trent and Catechism orders were checked against the Vatican's own texts. The received reading: the order of a canon list is customary and carries no doctrine, and Luther's placement expressed his doubts about four books' apostolicity.
