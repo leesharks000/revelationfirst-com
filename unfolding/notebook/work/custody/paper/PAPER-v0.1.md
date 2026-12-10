@@ -10,7 +10,7 @@ The letters are made by reading. Paul's prose is a tissue of rewritten Septuagin
 
 A seeded comparison measures the separation in one standard reader, Alford's *Greek Testament*. Where Paul's sentence marks a source, Alford's notes read a reader in 13 of 13. Where it says revelation, they read an experience in 11 of 14. The experience comes from Acts, which narrates the letters as the Gospels narrate Revelation. It is read back into Galatians, along with the chronology that fixes the order.
 
-The asymmetry has a second end. Revelation is granted its reading of the scriptures, at the densest rate in the New Testament, and denied any reading of the letters, whose shared items are put down to common idiom. A late Revelation that held the letters would be a synthesis that, for these sources alone, stopped compressing. The article then sets out the genre the standing account assumes. It reports what its instruments could and could not measure. With the possibility of a book admitted, the simplest account of what we have is Revelation first, as a book in largely its present form. Revelation as a later synthesis is the rival, and it owes an account of the same configurations.
+The asymmetry has a second end. Revelation is granted its reading of the scriptures, at the densest rate in the New Testament, and denied any reading of the letters, whose shared items are put down to common idiom. A late Revelation that held the letters would be a synthesis that, for these sources alone, stopped compressing. Remove the asymmetry at both ends and Revelation last no longer makes sense. By far the most plausible reading is that Revelation develops the forms from visible scriptural antecedents and the letters adapt them disparately, each taking a part. The article also sets out the genre the standing account assumes. It reports what its instruments could and could not measure. With the possibility of a book admitted, the simplest account of what we have is Revelation first, as a book in largely its present form. Revelation as a later synthesis is the rival, and it owes an account of the same configurations.
 
 ## 0. The standing account, stated first and in full
 
@@ -202,7 +202,7 @@ The account can hold both, but it has to hold them as coincidences. On Revelatio
 
 Common idiom does not produce items this exact and this rare, distributed one to a letter. An oral tradition that carried the crown of life to exactly two texts, and the incipit to exactly three, is a tradition posited to fill the gap the chronology makes. So the late-synthesis account has to grant what the standing account withholds: Revelation had the letters, as written texts.
 
-6.4. **What that grant costs.** Granted the letters, Revelation becomes a reader that treats one body of sources unlike all its others. It compresses and recombines Ezekiel, Daniel, Isaiah, Zechariah and Exodus. Each of those compressions leaves its source visible in the result. Compressions of Paul's letters constructed for this study leave a mapping an instrument recovers every time (21 of 21, RECOVER-01). That shows what constructed compression leaves, not what an ancient one must. In the real texts no mapping is found (§7.2). The late synthesis would therefore take from the letters only phrases, one from each, plus the greeting and the frame. It would leave their form, their argument and their order untouched, and build its seven from the Septuagint's τάδε λέγει documents instead. That is a reader of the scriptures who, for this one body of sources, stopped reading the way it reads everything else.
+6.4. **What that grant costs.** Granted the letters, Revelation becomes a reader that treats one body of sources unlike all its others. It compresses and recombines Ezekiel, Daniel, Isaiah, Zechariah and Exodus. Each of those compressions leaves its source visible in the result. Compressions of Paul's letters constructed for this study leave a mapping an instrument recovers every time (21 of 21, RECOVER-01). That shows what constructed compression leaves, not what an ancient one must. In the real texts no mapping is found (§8.2). The late synthesis would therefore take from the letters only phrases, one from each, plus the greeting and the frame. It would leave their form, their argument and their order untouched, and build its seven from the Septuagint's τάδε λέγει documents instead. That is a reader of the scriptures who, for this one body of sources, stopped reading the way it reads everything else.
 
 6.5. **The genetic picture.** Without Revelation first, a body of disparate letters, east and west, takes up on its own:
 - the epistolary frame with a coined greeting;
@@ -215,23 +215,48 @@ With Revelation first, one book gives the frame, the greeting, the commission an
 
 6.7. **What the asymmetry removes.** At both ends the work removes the same thing: the ability to see how the texts were visibly made, by recomposition. Read on their surface, the letters and Revelation are recompositions of the Greek scriptures and of each other, and their making can be traced. The maintained reading puts experience where that making was. Paul's gospel comes by a vision, and Revelation's shared items come from the church's common idiom. On that reading the texts are no longer recompositions of the books they rewrite. They are original deposits of Christian experience, and that is what makes them Christian property. This describes what the reading does, not why anyone adopted it. In Lee Sharks's words (10 December 2026): "at both ends, it is a removal of the ability to perceive how the texts were visibly made - by recomposition - that makes them christian property." 
 
-## 7. What was measured, and what could not be
+## 7. Without the asymmetry
 
-7.1. **Relations that hold.**
+7.1. **The rule, applied once.** Take away the asymmetry and apply one rule throughout: a text that rewrites another is read as reading it. Paul reads the Septuagint. Revelation reads the Septuagint. Where Revelation and a letter share what only they share, one read the other. Under that rule the question is no longer whether there was reading between them. It is which way it ran. The forms answer it.
+
+7.2. **Revelation develops its forms from the scriptures, visibly.** Each of its forms has an extant antecedent in the books it reads:
+- The frame is the king's vision sent as an encyclical: Nebuchadnezzar to all peoples, Darius who "wrote to all peoples" (Dan 3:98; 4:34c; 6:25 Theodotion).
+- The seven are the τάδε λέγει documents, the edict's opening and the oracle's body, with a part of their own that gathers what the Septuagint holds apart: the searcher of Jer 17:10 and Ps 7:10, the hearing formula of Ezek 3:27, the call to return of Zech 1:3–4, the conqueror of 4 Maccabees (§5.2).
+- The commission to write and send has its model in prophets who write and kings who dispatch.
+- The book sealed and unsealed answers Daniel's sealed book (Dan 12:4; Rev 22:10).
+- The figure in the midst has its organization in Philo's lampstand and its robe, office and name in Zechariah's vision of Ἰησοῦς the high priest (#1735, §VI.1).
+
+Its one coinage is the greeting, χάρις ὑμῖν καὶ εἰρήνη, which no Septuagint document carries. A book that builds everything else from visible parts coins the greeting for its frame.
+
+7.3. **The letters adapt those forms, disparately.**
+- **Paul** takes the frame, the coined greeting and the commission. He commands public reading (1 Th 5:27), passes a letter to Laodicea (Col 4:16), tests the sent (2 Cor 11:13; Rev 2:2), and is received "as a messenger of God" (Gal 4:14). Galatians runs Revelation's opening, doxology included, and names the book as the means of its gospel (§2.6). The letters draw on the whole book, closest of any to its overall spread (§8.1), and never take the form of the seven.
+- **1–2 Peter** take the coined greeting and join to it the verb of Daniel's encyclical: χάρις ὑμῖν καὶ εἰρήνη πληθυνθείη (1 Pet 1:2; 2 Pet 1:2). That is Revelation's greeting with the scripture behind Revelation's frame restored to it. **Jude** keeps the verb with other nouns: ἔλεος ὑμῖν καὶ εἰρήνη καὶ ἀγάπη πληθυνθείη. Peter carries ἐν ἀποκαλύψει Ἰησοῦ Χριστοῦ twice (1:7, 13), and Peter, Jude and Hebrews lean to Revelation 4, 15 and 20 (§8.1).
+- **James** takes the crown of life from Smyrna and the testing from Philadelphia, reports the promise Revelation performs (ὃν ἐπηγγείλατο), and lands a second promise-report on the verse before (Jas 2:5; Rev 2:9; #1735, §VII).
+- **The Johannine letters** hold to the seven and to the book's last chapters (§8.1).
+
+Each takes a different part. None takes the whole. Each returns to the scriptures Revelation compressed: Peter to Daniel's greeting, James to Job and the martyr contest, Paul to Abraham and the Psalms.
+
+7.4. **Read the same evidence the other way.** On Revelation last, under the same single rule, the epistolary forms arise in scattered letters with no common source. A Christian letter frame with a greeting no document had used, an authoritative Jesus speaking to communities, a commission of public reading and testing: each appears independently, east and west. Then a late book gathers one phrase from each letter, takes the greeting and leaves the letter form. It builds its seven from Septuagint edicts and oracles, and compresses every source it uses except the letters. That account is possible. It needs coincidence at the origin of each form and an exception at the synthesis.
+
+7.5. **What the comparison yields.** With the asymmetry removed, Revelation last loses what the asymmetry gave it. What remains is the chronology, which reaches the letters only through Acts (§4.4). Revelation first becomes by far the more sensible and plausible reading. One book develops the forms from extant antecedents, and the letters adapt them disparately, each taking a part and each returning to the scriptures behind it. The ancestry test of #1735 reads the same way. The forms that have visible ancestors stand first, and the forms whose ancestors must otherwise be reconstructed stand after them. The argument is at the level of the body of letters and the forms they share. At the level of the single letter, direction is not measured here (§8.4), and the relations stand as relations.
+
+## 8. What was measured, and what could not be
+
+8.1. **Relations that hold.**
 - The letters' openings and closings match Revelation's frame (FRAME-01).
 - James recombines Smyrna and Philadelphia around the crown and the testing.
 - The catholic letters divide. The Johannine letters hold to the seven. James draws on the seven evenly. Peter, Jude and Hebrews lean to Revelation 4, 15 and 20 (§5.19bn).
 - Paul's units sit closest to the book's whole spread.
 
-7.2. **The seven-to-seven assignment fails in every form tried** (§5.19bd–bw). Read through §5, that is a mismatch of genre: edicts and oracles set against letters.
+8.2. **The seven-to-seven assignment fails in every form tried** (§5.19bd–bw). Read through §5, that is a mismatch of genre: edicts and oracles set against letters.
 
-7.3. **Recoverability.** When modern writers compress Paul's letters into seven or expand the seven into letters, the instrument traces every product back to its source, 21 of 21 in each condition (RECOVER-01). This shows what constructed compression and expansion leave. It does not show what an ancient synthesis must leave. The real texts show no such trace at the level of letter to letter.
+8.3. **Recoverability.** When modern writers compress Paul's letters into seven or expand the seven into letters, the instrument traces every product back to its source, 21 of 21 in each condition (RECOVER-01). This shows what constructed compression and expansion leave. It does not show what an ancient synthesis must leave. The real texts show no such trace at the level of letter to letter.
 
-7.4. **Direction at the grain of the shared item is not measurable with these instruments.** Four directional instruments failed calibration on known directions (SHAPE-01, RA-CTL-01, HUB-01, CMP-01). The arrow argued here is at the level of the body of letters. At the level of the letter, the relations stand as relations.
+8.4. **Direction at the grain of the shared item is not measurable with these instruments.** Four directional instruments failed calibration on known directions (SHAPE-01, RA-CTL-01, HUB-01, CMP-01). The arrow argued here is at the level of the body of letters. At the level of the letter, the relations stand as relations.
 
-## 8. The accounting
+## 9. The accounting
 
-8.1. **The cost of the standing account.** To keep its order, the standing account does the following:
+9.1. **The cost of the standing account.** To keep its order, the standing account does the following:
 - reads Paul as a reader everywhere except where he says revelation;
 - holds revelation apart from the writing, scripture and reading in its own sentences (Rom 1:17; 1 Cor 2:9–10; Rom 16:25–26; Eph 3:3–5; 2 Th 2:2–8);
 - splits κατὰ ἀποκάλυψιν from κατὰ τὰς γραφάς;
@@ -245,11 +270,11 @@ With Revelation first, one book gives the frame, the greeting, the commission an
 
 Each piece is defensible alone. Together they are one decision, repeated at both ends of the relation: the possibility that the letters read a book called Ἀποκάλυψις Ἰησοῦ Χριστοῦ is excluded before the loci are read.
 
-8.2. **The cost of the citation reading.** At the loci it costs nothing. Paul reads Revelation as he reads Isaiah. Its first words name the means of his gospel at Gal 1:12, in an opening that runs its opening. The κατά norm is the norm of a written text. The ascent is a written genre. Revelation's price is paid elsewhere, in the chronology: the Gallio chain, joined to the letters only through Acts.
+9.2. **The cost of the citation reading.** At the loci it costs nothing. Paul reads Revelation as he reads Isaiah. Its first words name the means of his gospel at Gal 1:12, in an opening that runs its opening. The κατά norm is the norm of a written text. The ascent is a written genre. Revelation's price is paid elsewhere, in the chronology: the Gallio chain, joined to the letters only through Acts.
 
-8.3. **Answering the title.** Revelation last is not a finding about the texts. It is a reading, produced and maintained by this work. It needs maintaining because the texts, read on their surface, do not support it: the sentences put revelation beside writing, the opening of Galatians runs the opening of Revelation, and the incipit stands where a title stands. §3 shows the maintenance being done inside a single commentary. What the maintenance protects is a property claim. Texts made by recomposition, read as recomposition, belong to the line of the books they rewrite. Read as experience, they belong to the community that had the experience. The way we read the epistles makes sense only if the possibility of the book is excluded in advance. Without that exclusion its pieces do not hold together, and Alford shows the exclusion working inside a single note. With the possibility admitted, the simplest account of the texts we have is this. Revelation came first, as a book, in largely its present form. The letters developed from it, returned to the scriptures it had compressed, and argued among themselves. Other configurations are possible, some plausible, and each needs evidence to move from the simplest account of what is visible.
+9.3. **Answering the title.** Revelation last is not a finding about the texts. It is a reading, produced and maintained by this work. It needs maintaining because the texts, read on their surface, do not support it: the sentences put revelation beside writing, the opening of Galatians runs the opening of Revelation, and the incipit stands where a title stands. §3 shows the maintenance being done inside a single commentary. What the maintenance protects is a property claim. Texts made by recomposition, read as recomposition, belong to the line of the books they rewrite. Read as experience, they belong to the community that had the experience. The way we read the epistles makes sense only if the possibility of the book is excluded in advance. Without that exclusion its pieces do not hold together, and Alford shows the exclusion working inside a single note. With the possibility admitted, the simplest account of the texts we have is this. Revelation came first, as a book, in largely its present form. The letters developed from it, returned to the scriptures it had compressed, and argued among themselves. Other configurations are possible, some plausible, and each needs evidence to move from the simplest account of what is visible.
 
-8.4. **The rival.** Revelation as a later synthesis, drawing on the letters, is the substantive alternative. It owes an account of the same configurations:
+9.4. **The rival.** Revelation as a later synthesis, drawing on the letters, is the substantive alternative. It owes an account of the same configurations:
 - why the synthesis kept Paul's greeting and frame and none of his letter body;
 - why its exact items fall one to a letter;
 - why it compressed every source except these;
@@ -257,7 +282,7 @@ Each piece is defensible alone. Together they are one decision, repeated at both
 
 Conventional chronology gains it nothing, since the chronology is drawn from the same narrative that supplies the experience reading.
 
-8.5. **The missing ancestors.** *Revelation First* (#1735) found the received sequence anomalous. It begins with the literature whose Christian ancestry must be reconstructed, the "pre-Pauline" layer, and ends with the literature whose ancestry can be read. That reconstruction is the other face of the separation measured here. Read the ἀποκάλυψις loci as experience, and Paul's gospel has no written source, so one must be built behind the letters out of formulae and oral kerygma. Read them as reading, and Gal 1:12 names an extant source. Rom 16:26 says how the mystery was made manifest. And 1 Thess 4:15's ἐν λόγῳ κυρίου, the first missing ancestor on the received chronology, gets a candidate that can be read. The ancestors are missing because the reading that would find them is withheld at the one word where they are named.
+9.5. **The missing ancestors.** *Revelation First* (#1735) found the received sequence anomalous. It begins with the literature whose Christian ancestry must be reconstructed, the "pre-Pauline" layer, and ends with the literature whose ancestry can be read. That reconstruction is the other face of the separation measured here. Read the ἀποκάλυψις loci as experience, and Paul's gospel has no written source, so one must be built behind the letters out of formulae and oral kerygma. Read them as reading, and Gal 1:12 names an extant source. Rom 16:26 says how the mystery was made manifest. And 1 Thess 4:15's ἐν λόγῳ κυρίου, the first missing ancestor on the received chronology, gets a candidate that can be read. The ancestors are missing because the reading that would find them is withheld at the one word where they are named.
 
 ## Data and provenance
 
