@@ -1,0 +1,356 @@
+{
+ "design": "CENSUS-01 (custody 5.19ci) — every use of ἀποκαλύπτω / ἀποκάλυψις in the New Testament letters: construction, writing and",
+ "rows": [
+  {
+   "ref": "ROM 1:17",
+   "greek": "δικαιοσύνη γὰρ Θεοῦ ἐν αὐτῷ ἀποκαλύπτεται ἐκ πίστεως εἰς πίστιν,καθὼς γέγραπται Ὁ δὲ δίκαιος ἐκ πίστεως ζήσεται.",
+   "preposition": null,
+   "writing_near": [
+    "ROM 1:17"
+   ],
+   "work": [
+    "W6"
+   ],
+   "note": "revelation \"in it\" bound to καθὼς γέγραπται in the same verse"
+  },
+  {
+   "ref": "ROM 1:18",
+   "greek": "Ἀποκαλύπτεται γὰρ ὀργὴ Θεοῦ ἀπ’οὐρανοῦ ἐπὶ πᾶσαν ἀσέβειαν καὶ ἀδικίαν ἀνθρώπων τῶν τὴν ἀλήθειαν ἐν ἀδικίᾳ κατεχόντων,",
+   "preposition": null,
+   "writing_near": [
+    "ROM 1:17"
+   ],
+   "work": [
+    "W3"
+   ],
+   "note": "wrath revealed from heaven: the book's own matter (the day of wrath, the bowls)"
+  },
+  {
+   "ref": "ROM 2:5",
+   "greek": "κατὰ δὲ τὴν σκληρότητά σου καὶ ἀμετανόητον καρδίαν θησαυρίζεις σεαυτῷ ὀργὴν ἐν ἡμέρᾳ ὀργῆς καὶ ἀποκαλύψεως δικαιοκρισίας τοῦ Θεοῦ,",
+   "preposition": null,
+   "writing_near": [],
+   "work": [
+    "NONE"
+   ],
+   "note": "ἐν ἡμέρᾳ ὀργῆς: a day"
+  },
+  {
+   "ref": "ROM 8:18",
+   "greek": "Λογίζομαι γὰρ ὅτι οὐκ ἄξια τὰ παθήματα τοῦ νῦν καιροῦ πρὸς τὴν μέλλουσαν δόξαν ἀποκαλυφθῆναι εἰς ἡμᾶς.",
+   "preposition": null,
+   "writing_near": [],
+   "work": [
+    "NONE"
+   ],
+   "note": "future glory to be revealed"
+  },
+  {
+   "ref": "ROM 8:19",
+   "greek": "ἡ γὰρ ἀποκαραδοκία τῆς κτίσεως τὴν ἀποκάλυψιν τῶν υἱῶν τοῦ Θεοῦ ἀπεκδέχεται.",
+   "preposition": null,
+   "writing_near": [],
+   "work": [
+    "NONE"
+   ],
+   "note": "the revealing of the sons of God awaited"
+  },
+  {
+   "ref": "ROM 16:25",
+   "greek": "Τῷ δὲ δυναμένῳ ὑμᾶς στηρίξαι κατὰ τὸ εὐαγγέλιόν μου καὶ τὸ κήρυγμα Ἰησοῦ Χριστοῦ,κατὰ ἀποκάλυψιν μυστηρίου χρόνοις αἰωνίοις σεσιγημένου,",
+   "preposition": "κατα",
+   "writing_near": [
+    "ROM 16:22",
+    "ROM 16:26"
+   ],
+   "work": [
+    "W5",
+    "W6"
+   ],
+   "note": "κατὰ ἀποκάλυψιν, then made manifest διὰ γραφῶν προφητικῶν (16:26); Tertius ὁ γράψας τὴν ἐπιστολήν (16:22)"
+  },
+  {
+   "ref": "1CO 1:7",
+   "greek": "ὥστε ὑμᾶς μὴ ὑστερεῖσθαι ἐν μηδενὶ χαρίσματι,ἀπεκδεχομένους τὴν ἀποκάλυψιν τοῦ Κυρίου ἡμῶν Ἰησοῦ Χριστοῦ·",
+   "preposition": null,
+   "writing_near": [],
+   "work": [
+    "NONE"
+   ],
+   "note": "awaited, as 1 Pet 1:7, 13"
+  },
+  {
+   "ref": "1CO 2:10",
+   "greek": "ἡμῖν γὰρ ἀπεκάλυψεν ὁ Θεὸς διὰ τοῦ Πνεύματος·τὸ γὰρ Πνεῦμα πάντα ἐραυνᾷ,καὶ τὰ βάθη τοῦ Θεοῦ.",
+   "preposition": null,
+   "writing_near": [
+    "1CO 2:9"
+   ],
+   "work": [
+    "W6",
+    "W8"
+   ],
+   "note": "follows καθὼς γέγραπται (2:9) quoting a text the Septuagint does not hold; the standing account posits a lost apocryphon"
+  },
+  {
+   "ref": "1CO 3:13",
+   "greek": "ἑκάστου τὸ ἔργον φανερὸν γενήσεται·ἡ γὰρ ἡμέρα δηλώσει,ὅτι ἐν πυρὶ ἀποκαλύπτεται,καὶ ἑκάστου τὸ ἔργον ὁποῖόν ἐστιν τὸ πῦρ αὐτὸ δοκιμάσει.",
+   "preposition": null,
+   "writing_near": [],
+   "work": [
+    "NONE"
+   ],
+   "note": "the day revealed in fire"
+  },
+  {
+   "ref": "1CO 14:6",
+   "greek": "νῦν δέ,ἀδελφοί,ἐὰν ἔλθω πρὸς ὑμᾶς γλώσσαις λαλῶν,τί ὑμᾶς ὠφελήσω,ἐὰν μὴ ὑμῖν λαλήσω ἢ ἐν ἀποκαλύψει ἢ ἐν γνώσει ἢ ἐν προφητείᾳ ἢ διδαχῇ;",
+   "preposition": "εν",
+   "writing_near": [],
+   "work": [
+    "W2"
+   ],
+   "note": "speaking ἐν ἀποκαλύψει beside knowledge, prophecy, teaching"
+  },
+  {
+   "ref": "1CO 14:26",
+   "greek": "Τί οὖν ἐστιν,ἀδελφοί;ὅταν συνέρχησθε,ἕκαστος ψαλμὸν ἔχει,διδαχὴν ἔχει,ἀποκάλυψιν ἔχει,γλῶσσαν ἔχει,ἑρμηνείαν ἔχει·πάντα πρὸς οἰκοδομὴν γινέσθω.",
+   "preposition": null,
+   "writing_near": [],
+   "work": [
+    "W2"
+   ],
+   "note": "brought to the assembly beside a psalm and a teaching"
+  },
+  {
+   "ref": "1CO 14:30",
+   "greek": "ἐὰν δὲ ἄλλῳ ἀποκαλυφθῇ καθημένῳ,ὁ πρῶτος σιγάτω.",
+   "preposition": null,
+   "writing_near": [],
+   "work": [
+    "W2"
+   ],
+   "note": "revealed to one seated, in the order of the assembly"
+  },
+  {
+   "ref": "2CO 12:1",
+   "greek": "Καυχᾶσθαι δεῖ·οὐ συμφέρον μέν,ἐλεύσομαι δὲ εἰς ὀπτασίας καὶ ἀποκαλύψεις Κυρίου.",
+   "preposition": null,
+   "writing_near": [],
+   "work": [
+    "W2",
+    "W9"
+   ],
+   "note": "a dated ascent to the third heaven and Paradise, unspeakable words: the apocalypse form"
+  },
+  {
+   "ref": "2CO 12:7",
+   "greek": "καὶ τῇ ὑπερβολῇ τῶν ἀποκαλύψεων.διὸ ἵνα μὴ ὑπεραίρωμαι,ἐδόθη μοι σκόλοψ τῇ σαρκί,ἄγγελος Σατανᾶ,ἵνα με κολαφίζῃ,ἵνα μὴ ὑπεραίρωμαι.",
+   "preposition": null,
+   "writing_near": [],
+   "work": [
+    "W2",
+    "W9"
+   ],
+   "note": "the surpassing revelations of the same account"
+  },
+  {
+   "ref": "GAL 1:12",
+   "greek": "οὐδὲ γὰρ ἐγὼ παρὰ ἀνθρώπου παρέλαβον αὐτό οὔτε ἐδιδάχθην,ἀλλὰ δι’ἀποκαλύψεως Ἰησοῦ Χριστοῦ.",
+   "preposition": "δι",
+   "writing_near": [],
+   "work": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W7"
+   ],
+   "note": "δι' ἀποκαλύψεως Ἰησοῦ Χριστοῦ: Revelation's incipit in the case its preposition requires, against human reception and teaching"
+  },
+  {
+   "ref": "GAL 1:16",
+   "greek": "ἀποκαλύψαι τὸν Υἱὸν αὐτοῦ ἐν ἐμοὶ,ἵνα εὐαγγελίζωμαι αὐτὸν ἐν τοῖς ἔθνεσιν,εὐθέως οὐ προσανεθέμην σαρκὶ καὶ αἵματι,",
+   "preposition": null,
+   "writing_near": [],
+   "work": [
+    "W1",
+    "W2"
+   ],
+   "note": "to reveal the Son \"in me\", so that I might proclaim him: no vision narrated"
+  },
+  {
+   "ref": "GAL 2:2",
+   "greek": "ἀνέβην δὲ κατὰ ἀποκάλυψιν·καὶ ἀνεθέμην αὐτοῖς τὸ εὐαγγέλιον ὃ κηρύσσω ἐν τοῖς ἔθνεσιν,κατ’ἰδίαν δὲ τοῖς δοκοῦσιν,μή πως εἰς κενὸν τρέχω ἢ ἔδραμον.",
+   "preposition": "κατα",
+   "writing_near": [],
+   "work": [
+    "W1",
+    "W5"
+   ],
+   "note": "ἀνέβην κατὰ ἀποκάλυψιν: the construction of κατὰ τὰς γραφάς"
+  },
+  {
+   "ref": "GAL 3:23",
+   "greek": "Πρὸ τοῦ δὲ ἐλθεῖν τὴν πίστιν ὑπὸ νόμον ἐφρουρούμεθα συνκλειόμενοι εἰς τὴν μέλλουσαν πίστιν ἀποκαλυφθῆναι.",
+   "preposition": null,
+   "writing_near": [
+    "GAL 3:22"
+   ],
+   "work": [
+    "NONE"
+   ],
+   "note": "faith to be revealed, after ἡ γραφή shut all under sin (3:22); kept as an event reading"
+  },
+  {
+   "ref": "EPH 1:17",
+   "greek": "ἵνα ὁ Θεὸς τοῦ Κυρίου ἡμῶν Ἰησοῦ Χριστοῦ,ὁ Πατὴρ τῆς δόξης,δώῃ ὑμῖν πνεῦμα σοφίας καὶ ἀποκαλύψεως ἐν ἐπιγνώσει αὐτοῦ,",
+   "preposition": null,
+   "writing_near": [],
+   "work": [
+    "W2"
+   ],
+   "note": "a spirit of wisdom and revelation in knowledge of him"
+  },
+  {
+   "ref": "EPH 3:3",
+   "greek": "ὅτι κατὰ ἀποκάλυψιν ἐγνωρίσθη μοι τὸ μυστήριον,καθὼς προέγραψα ἐν ὀλίγῳ,",
+   "preposition": "κατα",
+   "writing_near": [
+    "EPH 3:3",
+    "EPH 3:4"
+   ],
+   "work": [
+    "W5",
+    "W6"
+   ],
+   "note": "κατὰ ἀποκάλυψιν the mystery made known, καθὼς προέγραψα, πρὸς ὃ … ἀναγινώσκοντες νοῆσαι (3:4)"
+  },
+  {
+   "ref": "EPH 3:5",
+   "greek": "ὃ ἑτέραις γενεαῖς οὐκ ἐγνωρίσθη τοῖς υἱοῖς τῶν ἀνθρώπων ὡς νῦν ἀπεκαλύφθη τοῖς ἁγίοις ἀποστόλοις αὐτοῦ καὶ προφήταις ἐν Πνεύματι,",
+   "preposition": null,
+   "writing_near": [
+    "EPH 3:3",
+    "EPH 3:4"
+   ],
+   "work": [
+    "W6"
+   ],
+   "note": "revealed now to apostles and prophets, in the sentence that began with writing and reading"
+  },
+  {
+   "ref": "PHP 3:15",
+   "greek": "Ὅσοι οὖν τέλειοι,τοῦτο φρονῶμεν·καὶ εἴ τι ἑτέρως φρονεῖτε,καὶ τοῦτο ὁ Θεὸς ὑμῖν ἀποκαλύψει·",
+   "preposition": null,
+   "writing_near": [],
+   "work": [
+    "NONE"
+   ],
+   "note": "God will reveal this too"
+  },
+  {
+   "ref": "2TH 1:7",
+   "greek": "καὶ ὑμῖν τοῖς θλιβομένοις ἄνεσιν μεθ’ἡμῶν,ἐν τῇ ἀποκαλύψει τοῦ Κυρίου Ἰησοῦ ἀπ’οὐρανοῦ μετ’ἀγγέλων δυνάμεως αὐτοῦ",
+   "preposition": null,
+   "writing_near": [],
+   "work": [
+    "W3"
+   ],
+   "note": "the Lord revealed from heaven with the angels of his power in flaming fire: the book's scene"
+  },
+  {
+   "ref": "2TH 2:3",
+   "greek": "μή τις ὑμᾶς ἐξαπατήσῃ κατὰ μηδένα τρόπον·ὅτι ἐὰν μὴ ἔλθῃ ἡ ἀποστασία πρῶτον καὶ ἀποκαλυφθῇ ὁ ἄνθρωπος τῆς ἀνομίας,ὁ υἱὸς τῆς ἀπωλείας,",
+   "preposition": null,
+   "writing_near": [
+    "2TH 2:2"
+   ],
+   "work": [
+    "W3",
+    "W6"
+   ],
+   "note": "the man of lawlessness revealed, after a letter \"as if from us\" (2:2)"
+  },
+  {
+   "ref": "2TH 2:6",
+   "greek": "καὶ νῦν τὸ κατέχον οἴδατε,εἰς τὸ ἀποκαλυφθῆναι αὐτὸν ἐν τῷ αὐτοῦ καιρῷ.",
+   "preposition": null,
+   "writing_near": [],
+   "work": [
+    "W3"
+   ],
+   "note": "revealed in his time"
+  },
+  {
+   "ref": "2TH 2:8",
+   "greek": "καὶ τότε ἀποκαλυφθήσεται ὁ ἄνομος,ὃν ὁ Κύριος Ἰησοῦς ἀνελεῖ τῷ πνεύματι τοῦ στόματος αὐτοῦ καὶ καταργήσει τῇ ἐπιφανείᾳ τῆς παρουσίας αὐτοῦ,",
+   "preposition": null,
+   "writing_near": [],
+   "work": [
+    "W3"
+   ],
+   "note": "the lawless one slain by the breath of the Lord's mouth: the rider's weapon"
+  },
+  {
+   "ref": "1PE 1:5",
+   "greek": "τοὺς ἐν δυνάμει Θεοῦ φρουρουμένους διὰ πίστεως εἰς σωτηρίαν ἑτοίμην ἀποκαλυφθῆναι ἐν καιρῷ ἐσχάτῳ.",
+   "preposition": null,
+   "writing_near": [],
+   "work": [
+    "NONE"
+   ],
+   "note": "salvation ready to be revealed in the last time"
+  },
+  {
+   "ref": "1PE 1:7",
+   "greek": "ἵνα τὸ δοκίμιον ὑμῶν τῆς πίστεως πολυτιμότερον χρυσίου τοῦ ἀπολλυμένου,διὰ πυρὸς δὲ δοκιμαζομένου,εὑρεθῇ εἰς ἔπαινον καὶ δόξαν καὶ τιμὴν ἐν ἀποκαλύψει Ἰησοῦ Χριστοῦ·",
+   "preposition": "εν",
+   "writing_near": [],
+   "work": [
+    "W4"
+   ],
+   "note": "ἐν ἀποκαλύψει Ἰησοῦ Χριστοῦ: the incipit, anarthrous"
+  },
+  {
+   "ref": "1PE 1:12",
+   "greek": "οἷς ἀπεκαλύφθη ὅτι οὐχ ἑαυτοῖς ὑμῖν δὲ διηκόνουν αὐτά,ἃ νῦν ἀνηγγέλη ὑμῖν διὰ τῶν εὐαγγελισαμένων ὑμᾶς ἐν Πνεύματι Ἁγίῳ ἀποσταλέντι ἀπ’οὐρανοῦ,εἰς ἃ ἐπιθυμοῦσιν ἄγγελοι παρακύψαι.",
+   "preposition": null,
+   "writing_near": [],
+   "work": [
+    "W6"
+   ],
+   "note": "revealed to the prophets who searched (1:10–11)"
+  },
+  {
+   "ref": "1PE 1:13",
+   "greek": "Διὸ ἀναζωσάμενοι τὰς ὀσφύας τῆς διανοίας ὑμῶν,νήφοντες,τελείως,ἐλπίσατε ἐπὶ τὴν φερομένην ὑμῖν χάριν ἐν ἀποκαλύψει Ἰησοῦ Χριστοῦ.",
+   "preposition": "εν",
+   "writing_near": [],
+   "work": [
+    "W4"
+   ],
+   "note": "grace brought to you ἐν ἀποκαλύψει Ἰησοῦ Χριστοῦ: the incipit, anarthrous"
+  },
+  {
+   "ref": "1PE 4:13",
+   "greek": "ἀλλὰ καθὸ κοινωνεῖτε τοῖς τοῦ Χριστοῦ παθήμασιν χαίρετε,ἵνα καὶ ἐν τῇ ἀποκαλύψει τῆς δόξης αὐτοῦ χαρῆτε ἀγαλλιώμενοι.",
+   "preposition": null,
+   "writing_near": [],
+   "work": [
+    "NONE"
+   ],
+   "note": "the revealing of his glory"
+  },
+  {
+   "ref": "1PE 5:1",
+   "greek": "Πρεσβυτέρους οὖν ἐν ὑμῖν παρακαλῶ ὁ συνπρεσβύτερος καὶ μάρτυς τῶν τοῦ Χριστοῦ παθημάτων,ὁ καὶ τῆς μελλούσης ἀποκαλύπτεσθαι δόξης κοινωνός,",
+   "preposition": null,
+   "writing_near": [],
+   "work": [
+    "NONE"
+   ],
+   "note": "the glory about to be revealed"
+  }
+ ]
+}
