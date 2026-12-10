@@ -1,0 +1,77 @@
+{
+ "sha256_of_this_file": "201b666c2254bc013950fcf57e996750531778a39602a6de7b200cf529bf16d4",
+ "scripture_lemmatization_coverage": 0.52,
+ "kept_verses": {
+  "A": 41,
+  "A'": 1059,
+  "B": 177,
+  "B'": 1059,
+  "C": 41,
+  "D": 177
+ },
+ "order_pairs": {
+  "A": 1,
+  "A'": 151,
+  "B": 11,
+  "B'": 41,
+  "C": 0,
+  "D": 18
+ },
+ "features": {
+  "A": {
+   "F1 regions": 2.756,
+   "F2 books": 2.317,
+   "F3 spread": 4.833,
+   "F4 order": 1.0
+  },
+  "A'": {
+   "F1 regions": 2.777,
+   "F2 books": 1.0,
+   "F3 spread": 5.482,
+   "F4 order": 0.55
+  },
+  "B": {
+   "F1 regions": 2.893,
+   "F2 books": 2.226,
+   "F3 spread": 9.167,
+   "F4 order": 0.727
+  },
+  "B'": {
+   "F1 regions": 2.814,
+   "F2 books": 2.348,
+   "F3 spread": 7.048,
+   "F4 order": 0.561
+  },
+  "C": {
+   "F1 regions": 2.854,
+   "F2 books": 2.244,
+   "F3 spread": 11.833,
+   "F4 order": 0.5
+  },
+  "D": {
+   "F1 regions": 2.757,
+   "F2 books": 1.0,
+   "F3 spread": 7.252,
+   "F4 order": 0.667
+  }
+ },
+ "distances": {
+  "A-A'": 0.908,
+  "B-B'": 0.507,
+  "A-B": 0.933,
+  "C-A": 1.512,
+  "D-A'": 0.369,
+  "D-B": 0.452,
+  "C-B'": 0.775
+ },
+ "noise95": {
+  "A": 0.633496196147657,
+  "B": 0.957547937026595
+ },
+ "V1_direction_visible": false,
+ "V2_writers_distinct": false,
+ "fit_rev_later_mean": 2.064,
+ "fit_paul_later_mean": 1.532,
+ "share_rev_later_fits_better": 0.077,
+ "verdict": "not concluded (V1 or V2 failed)"
+}
