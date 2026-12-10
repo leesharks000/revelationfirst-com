@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Maintain an evidence-linked workplan checkpoint; no overall completion percentage."""
-import argparse,json
+import argparse,json,importlib.util
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[3]
 
@@ -177,7 +177,7 @@ def build():
       rows[6]['thisTranche']='Actual-data index and source/provenance controls pass; new page syntax/element checks pass, browser/mobile/deployed acceptance remains open'
       rows[6]['evidence'].extend(['/relations/custody/','/relations/work-index/','/relations/api/v1/custody-scope-indexing-controls.json'])
       checkpoint['nextQueue']=[{'task':'Extend historical-collection work indexing and exact classical-source links; retain unresolved identities','areas':['WP3','WP5','WP7']},{'task':'Verify deployed readers, network/source hashes and mobile interactions','areas':['WP7']},{'task':'Develop and calibrate outcome-specific architecture measurement before a new execution seal; independent inputs remain required','areas':['WP5','WP6']},{'task':'Adjudicate Philo historical loci and new custody source claims; continue independent edition/image checks','areas':['WP3','WP4']},{'task':'Further raw access/exposure recovery, source-fidelity study and missing historical rerun inputs','areas':['WP5']}]
-    review_path=ROOT/'relations/api/v1/instrument-review.json'
+    review_path=ROOT/'relations/sources/research/instrument-review-2026-12-09.json'
     if review_path.exists():
       review=json.loads(review_path.read_text())
       assert review['counts']['uniquePassageRecords']==checkpoint['counts']['passageEvidenceRecords']
@@ -195,7 +195,8 @@ def build():
       rows[6]['verifiedOrSeated'].append('Standalone instrument introduction and dated source/data review implemented')
       rows[6]['evidence'].extend(['/relations/introduction/','/relations/INTRODUCTION.md','/relations/explorer/WORKING-MODEL.md','/relations/INSTRUMENT-REVIEW-2026-12-09.md'])
       rows[6]['thisTranche']='Latest review distinguishes indexed release, live desktop interface checks, newer source/tests awaiting intake and open native/mobile acceptance'
-    return checkpoint
+    spec=importlib.util.spec_from_file_location('workplan_current',ROOT/'relations/api/v1/workplan-current.py');module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
+    return module.apply_current_refresh(checkpoint,ROOT)
 
 
 def markdown(p):
@@ -222,9 +223,9 @@ def markdown(p):
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser();parser.add_argument('--check',action='store_true');args=parser.parse_args()
-    p=build();outputs={'relations/api/v1/workplan-progress.json':json.dumps(p,ensure_ascii=False,indent=2)+'\n','relations/WORKPLAN-PROGRESS.md':markdown(p)}
+    p=build();spec=importlib.util.spec_from_file_location('workplan_current',ROOT/'relations/api/v1/workplan-current.py');module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module);outputs={'relations/api/v1/workplan-progress.json':json.dumps(p,ensure_ascii=False,indent=2)+'\n','relations/WORKPLAN-PROGRESS.md':module.current_markdown(p)}
     assert [x['id'] for x in p['areas']]==[f'WP{i}' for i in range(1,8)]
-    assert p['counts']['decemberMethodsRecords']==5084 and p['counts']['passageEvidenceRecords']==11348
+    assert p['counts']['decemberMethodsRecords']==5410 and p['counts']['passageEvidenceRecords']==11348
     for path,text in outputs.items():
       if args.check:assert (ROOT/path).read_text()==text,path
       else:(ROOT/path).write_text(text)

@@ -1,423 +1,864 @@
 {
   "schema": "RF-INSTRUMENT-REVIEW/1",
-  "version": "0.2",
-  "date": "2026-12-09",
-  "sourceCommit": "a3a4711ecc8f6921cbabff938131e7fe0504ed59",
-  "dataRelease": "0.12.20",
+  "date": "2026-12-10",
+  "dataRelease": "0.13.0",
+  "sourceCutoff": "d9a9aa12430cc3c8ff20e662f71d5b6fccf8e9e6",
   "introduction": "/relations/introduction/",
-  "report": "/relations/INSTRUMENT-REVIEW-2026-12-09.md",
-  "standing": "Dated source/data and workplan review. No new literary records, experimental observations, seals or historical reruns.",
+  "report": "/relations/INSTRUMENT-REVIEW-2026-12-10.md",
+  "previousReview": "/relations/INSTRUMENT-REVIEW-2026-12-09.md",
   "counts": {
     "registeredWorkNodes": 1176,
-    "passageRecords": 11348,
     "uniquePassageRecords": 11348,
-    "indexedWorkNodes": 198,
-    "scholarshipEntries": 517,
-    "scholarlyRecordTags": 2280,
-    "textFiles": 322,
-    "workResourceIds": 65,
-    "combinedMethodsRecords": 5084,
-    "methodsDatasetProjections": 37
+    "passageIndexedWorks": 198,
+    "combinedMethodsRecords": 5410,
+    "combinedDatasetProjections": 70,
+    "newSourceComponents": 326,
+    "newDatasetProjections": 33,
+    "custodySourceRows": 225,
+    "custodyBrowseRecords": 242,
+    "historicalCollections": 9,
+    "historicalDiscoveryRecords": 2269,
+    "workResources": 67
   },
-  "countVerification": {
-    "passageUnion": "Object-key union across the base index and six catalogued extensions: 11348 unique records and 198 work keys.",
-    "methods": "Base plus three shards: 5084 observations with unique IDs and 37 experiment projections with unique IDs.",
-    "scholarship": "517 source keys and 2280 record-tag keys.",
-    "workRegistry": "1176 reported by current catalog; model membership controls previously passed.",
-    "resourceIndex": "65 work IDs with indexed custody/methods/architecture resources.",
-    "noIndependenceClaim": true
+  "verification": {
+    "sourceProjection": "passed; exact hashes, pointers, source-preserving corrections and deterministic rebuilds",
+    "browser": "/relations/api/v1/browser-acceptance-v0.13.0.json",
+    "physicalDevices": "not tested",
+    "historicalExecutionsAdded": 0,
+    "independentReadersAdded": 0,
+    "liveBrowserChecks": 26,
+    "initialDeploymentFilesHashMatched": 54,
+    "deploymentChecks": "/relations/api/v1/deployment-checks-v0.13.0.json",
+    "initialReleaseCommit": "306c478e77a508c911b4e9b302bcec4482018f5b"
   },
-  "sourceDrift": {
-    "projectedCustody": {
-      "relationRows": 112,
-      "browseRecords": 122,
-      "sourceBlob": "d5bbc659d0a617fd3eec414b4592e25a49e75f05"
-    },
-    "currentCustody": {
-      "relationRows": 149,
-      "sourceBlob": "8f1af47fe35c980f72030ca8c53760dae2f18add",
-      "sourceCommit": "a3a4711ecc8f6921cbabff938131e7fe0504ed59"
-    },
-    "standing": "Current notebook has advanced beyond the pinned projection; the difference is not counted as new passage evidence."
-  },
-  "architectureDrift": {
-    "display": "RF-SPATIAL-2026-12-09 revision 2: quadrants, four received east groups, three open positions and three unassigned candidate works.",
-    "newerWorkingFormulation": "/unfolding/notebook/work/custody/UNFINISHED-ORIGINAL-v0.2.md",
-    "standing": "E6, voice-based branch interpretation, Gospel poles and movement remain separate research proposals; not promoted to displayed or tested facts."
-  },
+  "calibration": "All six previously pending identities included, plus later transfer, genre, composition and James results. CAL01 saved-row discrepancy explicitly retained. Target-calibration failure and corrected church-test scope remain visible.",
   "newResearch": [
     {
       "id": "E6-CH-01",
-      "source": "/unfolding/notebook/work/custody/explore/t1-results.json",
-      "standing": "Saved vocabulary scores retained with original failed gates; set aside as tests of the frame after UNIT-CAL-03 target-calibration failure and correction of church-letter boundary.",
-      "S1": {
-        "rank": 1514,
-        "assignments": 2520,
-        "pass": false
-      },
-      "S2": {
-        "rank": 1317,
-        "assignments": 2520,
-        "pass": false
-      },
-      "gate": "Top 5 percent, rank <=126.",
-      "indexedInCombinedMethods": false,
-      "scope": "Shared-vocabulary measurements within church-letter boundaries; not a calibrated test of distributed compositional architecture."
+      "path": "unfolding/notebook/work/custody/explore/t1-results.json",
+      "standing": "Both original gates fail. Vocabulary-only result: set aside as a test of the frame after target-calibration failure and restricted Revelation scope.",
+      "scope": [
+        "Romans",
+        "1 Corinthians",
+        "2 Corinthians",
+        "Galatians",
+        "Ephesians",
+        "Philippians",
+        "Colossians",
+        "1 Thessalonians",
+        "2 Thessalonians",
+        "James",
+        "1 Peter",
+        "2 Peter",
+        "1 John",
+        "2 John",
+        "3 John",
+        "Jude",
+        "Hebrews",
+        "Revelation"
+      ],
+      "root": "/scores",
+      "report": "unfolding/notebook/work/custody/explore/RESULTS.md",
+      "kind": "saved-computational-result",
+      "gitBlob": "ab61ab35371745d6abbcb08f6d2e6f86ffe6ece1",
+      "sha256": "b431b036df66f836f4696fe26c59d797dce734490744e1715072328abb15cfd1",
+      "reportBlob": "bd64d34cd369eaff5c5e2ed42722ef144a5644e9"
     },
     {
       "id": "UNIT-CAL-01",
-      "source": "/unfolding/notebook/work/custody/explore/cal01-results.json",
-      "standing": "Arithmetic audit of saved JSON; not an experiment rerun",
-      "families": [
-        {
-          "id": "F1",
-          "windows": 3,
-          "declaredWindows": 3,
-          "A": 3,
-          "declaredA": 3,
-          "S1": 3,
-          "declaredS1": 3,
-          "pass": true
-        },
-        {
-          "id": "F2",
-          "windows": 2,
-          "declaredWindows": 2,
-          "A": 1,
-          "declaredA": 1,
-          "S1": 2,
-          "declaredS1": 2,
-          "pass": false
-        },
-        {
-          "id": "F3",
-          "windows": 3,
-          "declaredWindows": 3,
-          "A": 2,
-          "declaredA": 2,
-          "S1": 3,
-          "declaredS1": 3,
-          "pass": false
-        },
-        {
-          "id": "F4",
-          "windows": 3,
-          "declaredWindows": 3,
-          "A": 2,
-          "declaredA": 2,
-          "S1": 2,
-          "declaredS1": 2,
-          "pass": false
-        },
-        {
-          "id": "F5",
-          "windows": 10,
-          "declaredWindows": 10,
-          "A": 8,
-          "declaredA": 8,
-          "S1": 8,
-          "declaredS1": 8,
-          "pass": true
-        }
+      "path": "unfolding/notebook/work/custody/explore/cal01-results.json",
+      "standing": "Original calibration fails. Saved rows total 21 windows, 16 primary and 18 diagnostic hits; the differing notebook summary is retained as a reporting discrepancy.",
+      "scope": [
+        "2 Peter",
+        "Jude",
+        "Colossians",
+        "Ephesians",
+        "Mark",
+        "Matthew",
+        "Luke"
       ],
-      "totals": {
-        "windows": 21,
-        "A": 16,
-        "S1": 18
-      },
-      "calibrated": false,
-      "notebookReported": {
-        "A": 22,
-        "windows": 31,
-        "S1EpistolaryHits": 18,
-        "S1EpistolaryWindows": 21
-      },
-      "indexedInCombinedMethods": false,
-      "action": "Resolve human-summary versus JSON count discrepancy before typed ingestion; retain original source, source-reported numbers and corrected arithmetic as distinct records."
+      "root": "/families",
+      "report": "unfolding/notebook/work/custody/explore/RESULTS.md",
+      "kind": "saved-computational-result",
+      "gitBlob": "24c092248abb93627621645e117a53197edfe860",
+      "sha256": "2838eb4bbf3e86b8627bf30a8393fef30179e72ef834f2bbb655ffc6913d1e80",
+      "reportBlob": "bd64d34cd369eaff5c5e2ed42722ef144a5644e9"
     },
     {
       "id": "UNIT-CAL-02",
-      "source": "/unfolding/notebook/work/custody/explore/cal02-results.json",
-      "standing": "Source-reported sealed calibration on new declared families; saved rows recounted; experiment and seal chronology not rerun here.",
-      "statistic": "A2 = (obs - exp) / sqrt(exp + 1)",
-      "gate": "Pooled >=70% and at least 3 of 4 families each >=60%; a different prespecified rule from UNIT-CAL-01.",
-      "families": [
-        {
-          "id": "G1",
-          "windows": 4,
-          "hits": 2,
-          "pass": false
-        },
-        {
-          "id": "G2",
-          "windows": 5,
-          "hits": 5,
-          "pass": true
-        },
-        {
-          "id": "G3",
-          "windows": 12,
-          "hits": 8,
-          "pass": true
-        },
-        {
-          "id": "G4",
-          "windows": 9,
-          "hits": 9,
-          "pass": true
-        }
+      "path": "unfolding/notebook/work/custody/explore/cal02-results.json",
+      "standing": "Passes its revised gate, 24/30. Different affinity class from Galatians–Revelation; not retrospective calibration of CAL01.",
+      "scope": [
+        "2 Thessalonians",
+        "1 Thessalonians",
+        "Titus",
+        "1 Timothy",
+        "2 Timothy",
+        "Luke",
+        "Matthew"
       ],
-      "totals": {
-        "windows": 30,
-        "hits": 24
-      },
-      "calibrated": true,
-      "indexedInCombinedMethods": false,
-      "scope": "Passes declared Pastorals/Synoptic affinity controls; no transfer of calibration to distributed Revelation-Paul composition."
+      "root": "/part1",
+      "report": "unfolding/notebook/work/custody/explore/RESULTS.md",
+      "kind": "saved-computational-result",
+      "gitBlob": "0d51e0bc471ec1fdee95b3b4c3b83daaf3c89515",
+      "sha256": "ec8018f0412fa3b904652be5e80ebd71ce2a5b69443ba868487cba3d1c4b7966",
+      "reportBlob": "bd64d34cd369eaff5c5e2ed42722ef144a5644e9"
     },
     {
       "id": "E6-CH-02",
-      "source": "/unfolding/notebook/work/custody/explore/cal02-results.json",
-      "standing": "Saved vocabulary scores retained with original failed gates; set aside as tests of the frame after UNIT-CAL-03 target-calibration failure and correction of church-letter boundary.",
-      "rank": 1670,
-      "assignments": 2520,
-      "pass": false,
-      "gate": "Top 5 percent, rank <=126.",
-      "scope": "Shared-vocabulary measurements within church-letter boundaries; not a calibrated test of distributed compositional architecture.",
-      "indexedInCombinedMethods": false
+      "path": "unfolding/notebook/work/custody/explore/cal02-results.json",
+      "standing": "Fails rank gate, 1670/2520. Vocabulary-only scope; not an adjudication of the full architecture.",
+      "scope": [
+        "Romans",
+        "1 Corinthians",
+        "2 Corinthians",
+        "Galatians",
+        "Ephesians",
+        "Philippians",
+        "Colossians",
+        "1 Thessalonians",
+        "2 Thessalonians",
+        "James",
+        "1 Peter",
+        "2 Peter",
+        "1 John",
+        "2 John",
+        "3 John",
+        "Jude",
+        "Hebrews",
+        "Revelation"
+      ],
+      "root": "/part2",
+      "report": "unfolding/notebook/work/custody/explore/RESULTS.md",
+      "kind": "saved-computational-result",
+      "gitBlob": "0d51e0bc471ec1fdee95b3b4c3b83daaf3c89515",
+      "sha256": "ec8018f0412fa3b904652be5e80ebd71ce2a5b69443ba868487cba3d1c4b7966",
+      "reportBlob": "bd64d34cd369eaff5c5e2ed42722ef144a5644e9"
     },
     {
       "id": "UNIT-CAL-03",
-      "source": "/unfolding/notebook/work/custody/explore/cal03-results.json",
-      "standing": "Code-only seal commit and saved results inspected; script hash and rank arithmetic checked; corpus not rerun. Relevant positive control fails.",
-      "sealCommit": "93e26425f95636af507591b18f4c788b88237a7b",
-      "scriptSha256": "daf5efadb5328dd0703fa078b1c6d07fdc2e0b7f7dbe787c022298b4ee9e2d39",
-      "C1": {
-        "windows": 14,
-        "top3": 0,
-        "median_rank": 20.0,
-        "SEES": false
-      },
-      "C2": {
-        "windows": 25,
-        "top3": 0,
-        "median_rank": 20,
-        "SEES": false
-      },
-      "comparison1Thessalonians": {
-        "medianRank": 18,
-        "standing": "No supplied mapping; not an established unrelated negative control."
-      },
-      "indexedInCombinedMethods": false
+      "path": "unfolding/notebook/work/custody/explore/cal03-results.json",
+      "standing": "Fails the relevant positive control: median rank 20/26 both ways, no top-three windows. Retain failure independently of CAL02.",
+      "scope": [
+        "Galatians",
+        "Revelation",
+        "1 Thessalonians"
+      ],
+      "root": "",
+      "report": "unfolding/notebook/work/custody/explore/RESULTS.md",
+      "kind": "saved-computational-result",
+      "gitBlob": "3697dd863ed89e9392cc219089c26fcd743412ef",
+      "sha256": "ef01fffe66421220668ba39ed669e068b1f70fc61c868bd8cdeb9804b5c9362f",
+      "reportBlob": "bd64d34cd369eaff5c5e2ed42722ef144a5644e9"
     },
     {
       "id": "UNIT-CAL-04",
-      "source": "/unfolding/notebook/work/custody/explore/cal04-results.json",
-      "standing": "Code-only seal commit and saved results inspected; script hash and rank arithmetic checked; corpus not rerun. Supplied mapped-partner recovery passes at verse grain.",
-      "sealCommit": "58a114c1010b6347ace382bc37b92744aa8d78cd",
-      "scriptSha256": "072255019e5de6f411d1518ac99cdb6e759cf04783c3f9f303b20298ea8d0d67",
-      "sourcedVerses": 109,
-      "candidateRevelationVerses": 405,
-      "gate": "recall@20 >=0.30 and above 95th percentile of 200 mapping derangements",
-      "scores": {
-        "LEM": {
-          "recall@20": 0.55,
-          "MRR": 0.255,
-          "null_mean": 0.108,
-          "null_q95": 0.156,
-          "SEES": true,
-          "hits": 60
-        },
-        "SUB": {
-          "recall@20": 0.505,
-          "MRR": 0.165,
-          "null_mean": 0.124,
-          "null_q95": 0.174,
-          "SEES": true,
-          "hits": 55
-        },
-        "SENSE": {
-          "recall@20": 0.532,
-          "MRR": 0.238,
-          "null_mean": 0.087,
-          "null_q95": 0.128,
-          "SEES": true,
-          "hits": 58
-        }
-      },
-      "scope": "Recovery of known mappings; not yet prospective detection on unmapped branches, an operation classifier, absence of larger structures or historical direction.",
-      "indexedInCombinedMethods": false
-    }
-  ],
-  "verification": {
-    "previousLiveDesktop": "Recorded in explorer/WORKING-MODEL.md: home/nav, graph selection, search, zoom, dragging/reset, evidence layers, candidate links and fullscreen fallback.",
-    "thisReview": "Repository-pinned data unions, uniqueness, source-version comparison and saved-result arithmetic.",
-    "stillOpen": [
-      "Mobile behavior",
-      "Full native-reader remote CORS/hash/annotation interactions",
-      "All-route deployment acceptance",
-      "Independent reader execution and historical experiment reproduction"
-    ],
-    "introductionLiveDesktop": {
-      "date": "2026-12-09",
-      "url": "https://www.revelationfirst.com/relations/introduction/",
-      "checks": [
-        "Introduction headings, prose and table render",
-        "Graph entry link reaches explorer",
-        "Explorer guide link returns to introduction"
-      ],
-      "mobileVerified": false
-    },
-    "calibrationCorrection": "Saved CAL03/CAL04 script hashes and result-rank arithmetic checked; code-only Git seal commits inspected. No corpus rerun or independent observation of execution timing."
-  },
-  "nextQueue": [
-    {
-      "task": "Reconcile source summaries and ingest all six E6/calibration identities, including CAL03/CAL04 and the corrected vocabulary-only scope of the church tests; refresh custody with revision correspondence",
-      "areas": [
-        "WP1",
-        "WP5",
-        "WP6",
-        "WP7"
-      ]
-    },
-    {
-      "task": "Extend historical-collection work indexing and exact classical-source/edition links; retain unresolved identities",
-      "areas": [
-        "WP3",
-        "WP5",
-        "WP7"
-      ]
-    },
-    {
-      "task": "Complete native-reader remote source and mobile acceptance, then remaining structural browsing/export gaps",
-      "areas": [
-        "WP4",
-        "WP7"
-      ]
-    },
-    {
-      "task": "Queue 28: build units from local detections, define discovery hits/nulls, freeze and transfer to a second known relation, then survey every western address against the whole of Revelation",
-      "areas": [
-        "WP5",
-        "WP6"
-      ]
-    },
-    {
-      "task": "Continue Philo locus adjudication, independent collation, raw access/exposure recovery and missing historical rerun inputs",
-      "areas": [
-        "WP3",
-        "WP4",
-        "WP5"
-      ]
-    }
-  ],
-  "interfaceProgressMarkdown": "## Interface 0.12.21 — working model foregrounded (9 December 2026)\n\nThe home page now introduces the instrument before the expanded thesis discussion, and the primary masthead has a dedicated Relations tab. The instrument opens on a large spatial map, ahead of evidence filters and comparison tools. Pessoagraph was inspected as a reference for graph prominence, search, and node details.\n\nThe default model nests Thomas inside Revelation; places seven Pauline church-address groups west and four received Catholic author-name groups plus three empty positions east; gives the Gospels four quadrants; and surrounds the frame with expandable traditions. Barnabas, Philip, and Hebrews are separate, unassigned possibilities. North/south Gospel placement remains a display choice. The full 1,176-work registry is reachable through map groups or search.\n\nChecks completed before publication: model membership covers each registered work exactly once; seven west groups contain nine letters; four received east groups contain seven letters; three empty positions have no works; all three candidate works resolve; Thomas is enclosed by Revelation; all initial labels fit the map bounds; relation projection retains individual counts and lens names; no empty-position edges are fabricated. JavaScript syntax and unique HTML IDs pass. Graph precedes filters in document order. Live desktop verification passed after correcting an initial detail-panel reference: home entrance, source loading, Thomas selection, Philo search, empty positions, zoom, drag/reset, whole-work layer and relation visibility. A full-window fallback supplements native fullscreen. Details are in `explorer/WORKING-MODEL.md`.\n\nNo passage/methods observations were added; no frozen architecture packet or forecast was changed. The visual model and current research architecture scope are separately identified in the interface notes.\n",
-  "sourceFiles": [
-    {
-      "path": "relations/api/v1/catalog.json",
-      "gitBlob": "d4ff3f027d0b1cf84403f08a473e3b3c5ff3b599"
-    },
-    {
-      "path": "relations/api/v1/passage-index.json",
-      "gitBlob": "52db75610514ab5b428283111c4e2f621c30b9b6"
-    },
-    {
-      "path": "relations/api/v1/antioch-relations.json",
-      "gitBlob": "70b2721e23c8f4bd288e39dbc50f72ce34c3508b"
-    },
-    {
-      "path": "relations/api/v1/walt-relations.json",
-      "gitBlob": "1a829d57cdf8f819b3c9a7d2f74633cc44a38137"
-    },
-    {
-      "path": "relations/api/v1/public-derivations.json",
-      "gitBlob": "666e25c9fc292271d59d9b706a4359117c9d9f87"
-    },
-    {
-      "path": "relations/api/v1/extended-lexical.json",
-      "gitBlob": "d410cf8eaa710c463d249de9dc150f69a059282c"
-    },
-    {
-      "path": "relations/api/v1/extended-scrolls.json",
-      "gitBlob": "18cd82ee62f80574dde73bbf78cfddbe30dffd93"
-    },
-    {
-      "path": "relations/api/v1/body-custody-relations.json",
-      "gitBlob": "8f96d46383aa95e73c6372f1d625100bad9ad928"
-    },
-    {
-      "path": "relations/api/v1/methods.json",
-      "gitBlob": "3f00b7bb8b71747a53a83d70c706116992052329"
-    },
-    {
-      "path": "relations/api/v1/methods-foreclosure-shard.json",
-      "gitBlob": "cb700cca1543a2cf45c2f13c8591c9e5d86201e9"
-    },
-    {
-      "path": "relations/api/v1/methods-ranking-shard.json",
-      "gitBlob": "0ed792cb7a41b44313aa5c0f9116e3c8010735a9"
-    },
-    {
-      "path": "relations/api/v1/methods-access-shard.json",
-      "gitBlob": "b5efdf1ef5b5b0e12959890321333d38352bf7e5"
-    },
-    {
-      "path": "relations/api/v1/scholarship.json",
-      "gitBlob": "51f6b6c6415c7a9f2ffd8649deb708dc6568e0a1"
-    },
-    {
-      "path": "relations/api/v1/work-resource-index.json",
-      "gitBlob": "0b3997f8ce858f59df285f5aac9e68a0c28a259e"
-    },
-    {
-      "path": "relations/api/v1/custody-ledger.json",
-      "gitBlob": "eb04eb2fcb12ec9918192450b3f1354e8982ba4c"
-    },
-    {
-      "path": "unfolding/notebook/work/custody/CUSTODY-RELATIONS.md",
-      "gitBlob": "8f1af47fe35c980f72030ca8c53760dae2f18add"
-    },
-    {
-      "path": "unfolding/notebook/work/custody/explore/t1-results.json",
-      "gitBlob": "ab61ab35371745d6abbcb08f6d2e6f86ffe6ece1"
-    },
-    {
-      "path": "unfolding/notebook/work/custody/explore/cal01-results.json",
-      "gitBlob": "24c092248abb93627621645e117a53197edfe860"
-    },
-    {
-      "path": "unfolding/notebook/work/custody/explore/cal02-results.json",
-      "gitBlob": "0d51e0bc471ec1fdee95b3b4c3b83daaf3c89515"
-    },
-    {
-      "path": "unfolding/notebook/work/custody/explore/cal02.py",
-      "gitBlob": "a0517fc77e179805fcd82bf77b606c21d5d24938"
-    },
-    {
-      "path": "unfolding/notebook/work/custody/explore/cal03.py",
-      "gitBlob": "1f86fbb9223e5b8697a3f9cfe6973b86e3800a1d"
-    },
-    {
-      "path": "unfolding/notebook/work/custody/explore/cal03-results.json",
-      "gitBlob": "3697dd863ed89e9392cc219089c26fcd743412ef"
-    },
-    {
-      "path": "unfolding/notebook/work/custody/explore/cal04.py",
-      "gitBlob": "7ac3a26e5a0be299ac51f9557a3f6700d4c8c962"
-    },
-    {
       "path": "unfolding/notebook/work/custody/explore/cal04-results.json",
-      "gitBlob": "5ec71880495d4ad5965febde79bbec8df5df2c34"
+      "standing": "All three verse-level supplied-partner recovery gates pass on 109 verses across all 405 Revelation verses. Recovery, not independent mapping or historical direction.",
+      "scope": [
+        "Galatians",
+        "Revelation"
+      ],
+      "root": "/scores",
+      "report": "unfolding/notebook/work/custody/explore/RESULTS.md",
+      "kind": "saved-computational-result",
+      "gitBlob": "5ec71880495d4ad5965febde79bbec8df5df2c34",
+      "sha256": "aa218f12769d18a80394e92ea86a6de62d5a89213ec52cb827dc748995f8d783",
+      "reportBlob": "bd64d34cd369eaff5c5e2ed42722ef144a5644e9"
+    },
+    {
+      "id": "UNIT-CAL-05",
+      "path": "unfolding/notebook/work/custody/explore/cal05-results.json",
+      "standing": "Transfer to 71 parseable Matthew relations passes all three supplied-partner gates; 36 unparsed entries retained in source.",
+      "scope": [
+        "Matthew",
+        "Revelation"
+      ],
+      "root": "/scores",
+      "report": "unfolding/notebook/work/custody/explore/RESULTS.md",
+      "kind": "saved-computational-result",
+      "gitBlob": "3f6ea4b09e054fdb6aabb9d1b33d5998f820588b",
+      "sha256": "d661be06cd54f8aa7fe7217169054ddbbe2607d601ec3ecd5be005c63fc3557a",
+      "reportBlob": "bd64d34cd369eaff5c5e2ed42722ef144a5644e9"
+    },
+    {
+      "id": "MAP-CAL-01",
+      "path": "unfolding/notebook/work/custody/explore/map01-results.json",
+      "standing": "Church identity calibration fails; exploratory part-level coherence is separately retained.",
+      "scope": [
+        "Revelation"
+      ],
+      "root": "",
+      "report": "unfolding/notebook/work/custody/explore/RESULTS.md",
+      "kind": "saved-computational-result",
+      "gitBlob": "ef09912cdff3b947b6844130c8b038c5e3c52ec9",
+      "sha256": "41bfbe884d9d8631713ff1abb106f27e9bb2635f41ed44024febfe2fd6941b7f",
+      "reportBlob": "bd64d34cd369eaff5c5e2ed42722ef144a5644e9"
+    },
+    {
+      "id": "PART-CAL-01",
+      "path": "unfolding/notebook/work/custody/explore/part01-results.json",
+      "standing": "Mixed calibration: title-source region and promise recovery differ from identity discrimination. Do not collapse component gates.",
+      "scope": [
+        "Revelation"
+      ],
+      "root": "",
+      "report": "unfolding/notebook/work/custody/explore/RESULTS.md",
+      "kind": "saved-computational-result",
+      "gitBlob": "0207c3d275c1913d84717f196541693cafd59d9e",
+      "sha256": "a19117905b126147930e0322fdecdc6bebf668bd57e911391375a86b4194562b",
+      "reportBlob": "bd64d34cd369eaff5c5e2ed42722ef144a5644e9"
+    },
+    {
+      "id": "SLOT-02",
+      "path": "unfolding/notebook/work/custody/explore/slot02-results.json",
+      "standing": "Formula-masked part coherence fails, p .13; supersedes stronger interpretation of exploratory unmasked coherence.",
+      "scope": [
+        "Revelation"
+      ],
+      "root": "",
+      "report": "unfolding/notebook/work/custody/explore/RESULTS.md",
+      "kind": "saved-computational-result",
+      "gitBlob": "96e30d0fcd56983c22761e29f7b8756033233e29",
+      "sha256": "b81fd2c3a1c0a1441d2d81cf2b510fdd288fb3ac53766b947d4d7262b6dccc5e",
+      "reportBlob": "bd64d34cd369eaff5c5e2ed42722ef144a5644e9"
+    },
+    {
+      "id": "PHR-CAL-01",
+      "path": "unfolding/notebook/work/custody/explore/phr01-results.json",
+      "standing": "Phrase-level internal calibration; part1 and part2 preserve distinct populations and gates.",
+      "scope": [
+        "Revelation"
+      ],
+      "root": "",
+      "report": "unfolding/notebook/work/custody/explore/RESULTS.md",
+      "kind": "saved-computational-result",
+      "gitBlob": "b9903a4893fc4202c6ef877de7b06017422718d1",
+      "sha256": "2e7310518b6c613cf42ba9664be4b96e0b2e022ce30769f9bb50800ca8002552",
+      "reportBlob": "bd64d34cd369eaff5c5e2ed42722ef144a5644e9"
+    },
+    {
+      "id": "PHR-SEV-01",
+      "path": "unfolding/notebook/work/custody/explore/sev01-results.json",
+      "standing": "Internal Revelation ordinal result: combined p about .038, driven by trumpets. Not an epistle-to-church mapping.",
+      "scope": [
+        "Revelation"
+      ],
+      "root": "",
+      "report": "unfolding/notebook/work/custody/explore/RESULTS.md",
+      "kind": "saved-computational-result",
+      "gitBlob": "daadf2b00045aa32a62408c677dae4ecbd722080",
+      "sha256": "0a6aaddbb6c6989d0fee49bce0b4acbd76b5e6f2cecb3a9b381cf007e0458d32",
+      "reportBlob": "bd64d34cd369eaff5c5e2ed42722ef144a5644e9"
+    },
+    {
+      "id": "FOOT-01",
+      "path": "unfolding/notebook/work/custody/explore/foot01-results.json",
+      "standing": "Saved local foot/status calibration; read its own calibration and controls, not a general inversion finding.",
+      "scope": [
+        "James",
+        "Revelation"
+      ],
+      "root": "",
+      "report": "unfolding/notebook/work/custody/explore/RESULTS.md",
+      "kind": "saved-computational-result",
+      "gitBlob": "e4b1c1875f3d2b118ae150bd7cbe1d3dd525008a",
+      "sha256": "aedeef72919e7403b927b67edab2d12e5c2b16d58f811dbb92149cc05392e87e",
+      "reportBlob": "bd64d34cd369eaff5c5e2ed42722ef144a5644e9"
+    },
+    {
+      "id": "BLIND-01",
+      "path": "unfolding/notebook/work/custody/blind/blind-results.json",
+      "standing": "Modern model compositions with source familiarity; Paul/Ignatius contrasts and failed one-to-one recovery retained. No historical arrow.",
+      "scope": [
+        "Romans",
+        "1 Corinthians",
+        "2 Corinthians",
+        "Galatians",
+        "Ephesians",
+        "Philippians",
+        "Colossians",
+        "1 Thessalonians",
+        "2 Thessalonians",
+        "James",
+        "1 Peter",
+        "2 Peter",
+        "1 John",
+        "2 John",
+        "3 John",
+        "Jude",
+        "Hebrews",
+        "Revelation"
+      ],
+      "root": "",
+      "report": "unfolding/notebook/work/custody/blind/BLIND-01-RESULTS.md",
+      "kind": "saved-computational-result",
+      "gitBlob": "6bc14ad378fd07431309f0a35eef3c30c1e96c6c",
+      "sha256": "8b4d7a01020ffed6f64537506db5083069c225282c77230faf2a7ca22d150dfe",
+      "reportBlob": "0794b05210d31c4c878298a5c94555036499a4ee"
+    },
+    {
+      "id": "RECOVER-01",
+      "path": "unfolding/notebook/work/custody/blind/recover-results.json",
+      "standing": "Recovers modern generated source traces in both directions. These reuse BLIND compositions and are not independent ancient evidence.",
+      "scope": [
+        "Romans",
+        "1 Corinthians",
+        "2 Corinthians",
+        "Galatians",
+        "Ephesians",
+        "Philippians",
+        "Colossians",
+        "1 Thessalonians",
+        "2 Thessalonians",
+        "James",
+        "1 Peter",
+        "2 Peter",
+        "1 John",
+        "2 John",
+        "3 John",
+        "Jude",
+        "Hebrews",
+        "Revelation"
+      ],
+      "root": "",
+      "report": "unfolding/notebook/work/custody/blind/RECOVER-01-RESULTS.md",
+      "kind": "saved-computational-result",
+      "gitBlob": "fe10283ee9d2c3f10d1aa111c7832d2c7c1b6425",
+      "sha256": "405387a0910ac9926b629f77d80db50d8ce62d7b1a65d1a74e3d6d2979da6e7b",
+      "reportBlob": "e19175b35f56e48f469a033f72632ed93193556a"
+    },
+    {
+      "id": "PERG-01",
+      "path": "unfolding/notebook/work/custody/perg/perg-results.json",
+      "standing": "Target-given modern transformation; Paul exceeds Ignatius. Prior knowledge and source size constrain interpretation.",
+      "scope": [
+        "Romans",
+        "1 Corinthians",
+        "2 Corinthians",
+        "Galatians",
+        "Ephesians",
+        "Philippians",
+        "Colossians",
+        "1 Thessalonians",
+        "2 Thessalonians",
+        "James",
+        "1 Peter",
+        "2 Peter",
+        "1 John",
+        "2 John",
+        "3 John",
+        "Jude",
+        "Hebrews",
+        "Revelation"
+      ],
+      "root": "",
+      "report": "unfolding/notebook/work/custody/perg/PERG-01-RESULTS.md",
+      "kind": "saved-computational-result",
+      "gitBlob": "6ef6e8e7f52b1ab9ab4678ccea41d2ad1fcf8222",
+      "sha256": "4346034222a06e08aa29b0010142cdc8f47b56099bf98cc4beee3a39fb99481f",
+      "reportBlob": "4cc24330712db1406193dcbafe1babb57d442649"
+    },
+    {
+      "id": "SEVEN-01",
+      "path": "unfolding/notebook/work/custody/perg/seven-results.json",
+      "standing": "Best bijection fails (p about .98). Romans–Pergamum residual is exploratory; Pergamum column reuses PERG01 and source/import labeling is asymmetric.",
+      "scope": [
+        "Romans",
+        "1 Corinthians",
+        "2 Corinthians",
+        "Galatians",
+        "Ephesians",
+        "Philippians",
+        "Colossians",
+        "1 Thessalonians",
+        "2 Thessalonians",
+        "James",
+        "1 Peter",
+        "2 Peter",
+        "1 John",
+        "2 John",
+        "3 John",
+        "Jude",
+        "Hebrews",
+        "Revelation"
+      ],
+      "root": "",
+      "report": "unfolding/notebook/work/custody/perg/SEVEN-01-RESULTS.md",
+      "kind": "saved-computational-result",
+      "gitBlob": "e4f78571e83b42bf909e15e28b3fa82535ac47d4",
+      "sha256": "c219185542abb58ecd7a1f72b1cc2c484fd16b0a4d06e5f4b2bff990d059f043",
+      "reportBlob": "d4b1ead5eb85128a300072ed8ce336c265df0572"
+    },
+    {
+      "id": "LETTERS-02",
+      "path": "unfolding/notebook/work/custody/letters/letters2-results.json",
+      "standing": "Initial genre calibration below majority baseline; target classifications not confirmatory.",
+      "scope": [
+        "Romans",
+        "1 Corinthians",
+        "2 Corinthians",
+        "Galatians",
+        "Ephesians",
+        "Philippians",
+        "Colossians",
+        "1 Thessalonians",
+        "2 Thessalonians",
+        "James",
+        "1 Peter",
+        "2 Peter",
+        "1 John",
+        "2 John",
+        "3 John",
+        "Jude",
+        "Hebrews",
+        "Revelation"
+      ],
+      "root": "",
+      "report": "unfolding/notebook/work/custody/letters/LETTERS-02-RESULTS.md",
+      "kind": "saved-computational-result",
+      "gitBlob": "04491d8de3dbfbeb93b8a33fb1f9610561176c46",
+      "sha256": "f25075d64d5cbe6f29ef3fa968fd35e5c3df574bd0c762f960418a6301e4dabb",
+      "reportBlob": "4e0f4b53946afa06b77a71dfecf68583d7199e43"
+    },
+    {
+      "id": "LETTERS-03",
+      "path": "unfolding/notebook/work/custody/letters/letters3-results.json",
+      "standing": "Improved reference calibration; target contrasts fail their declared gates. Preserve descriptive edict/oracle findings separately.",
+      "scope": [
+        "Romans",
+        "1 Corinthians",
+        "2 Corinthians",
+        "Galatians",
+        "Ephesians",
+        "Philippians",
+        "Colossians",
+        "1 Thessalonians",
+        "2 Thessalonians",
+        "James",
+        "1 Peter",
+        "2 Peter",
+        "1 John",
+        "2 John",
+        "3 John",
+        "Jude",
+        "Hebrews",
+        "Revelation"
+      ],
+      "root": "",
+      "report": "unfolding/notebook/work/custody/letters/LETTERS-03-RESULTS.md",
+      "kind": "saved-computational-result",
+      "gitBlob": "8b04584bbbae9d94f252267c53152b40dbead1d8",
+      "sha256": "7334485709332948d458e55ecbc83f5e3e3e351eeed35b822c281a7ac97bafa2",
+      "reportBlob": "41d3789792267776db04f552796bb2ed253aed0f"
+    },
+    {
+      "id": "HUB-01",
+      "path": "unfolding/notebook/work/custody/letters/hub-results.json",
+      "standing": "Direction calibration fails; apparent target asymmetry cannot establish an historical arrow.",
+      "scope": [
+        "Romans",
+        "1 Corinthians",
+        "2 Corinthians",
+        "Galatians",
+        "Ephesians",
+        "Philippians",
+        "Colossians",
+        "1 Thessalonians",
+        "2 Thessalonians",
+        "James",
+        "1 Peter",
+        "2 Peter",
+        "1 John",
+        "2 John",
+        "3 John",
+        "Jude",
+        "Hebrews",
+        "Revelation"
+      ],
+      "root": "",
+      "report": null,
+      "kind": "saved-computational-result",
+      "gitBlob": "f396076ce06467bdca5d78113c4eb5edb6ab6616",
+      "sha256": "130801edb55d7c26168f99bf1eba27e7b1694ed1fcb894c852d2ecf8bb0da4a6"
+    },
+    {
+      "id": "CMP-01",
+      "path": "unfolding/notebook/work/custody/letters/cmp-results.json",
+      "standing": "Direction calibration fails; target comparison remains uninterpretable as historical direction.",
+      "scope": [
+        "Romans",
+        "1 Corinthians",
+        "2 Corinthians",
+        "Galatians",
+        "Ephesians",
+        "Philippians",
+        "Colossians",
+        "1 Thessalonians",
+        "2 Thessalonians",
+        "James",
+        "1 Peter",
+        "2 Peter",
+        "1 John",
+        "2 John",
+        "3 John",
+        "Jude",
+        "Hebrews",
+        "Revelation"
+      ],
+      "root": "",
+      "report": null,
+      "kind": "saved-computational-result",
+      "gitBlob": "69692576055dfd03cb3c4f4e9224460a11d6afaa",
+      "sha256": "c9909a85d404c45d28d18cce43bbcbec45ec4fa5fc49ad82581d3dc85b2df4ce"
+    },
+    {
+      "id": "FRAME-01",
+      "path": "unfolding/notebook/work/custody/sevens/frames-results.json",
+      "standing": "Exploratory frame versus body comparison: many Pauline edges favor Revelation outer frame. No historical direction.",
+      "scope": [
+        "Romans",
+        "1 Corinthians",
+        "2 Corinthians",
+        "Galatians",
+        "Ephesians",
+        "Philippians",
+        "Colossians",
+        "1 Thessalonians",
+        "2 Thessalonians",
+        "James",
+        "1 Peter",
+        "2 Peter",
+        "1 John",
+        "2 John",
+        "3 John",
+        "Jude",
+        "Hebrews",
+        "Revelation"
+      ],
+      "root": "",
+      "report": "unfolding/notebook/work/custody/sevens/SEVENS-READING.md",
+      "kind": "saved-computational-result",
+      "gitBlob": "052ff3b4e61a326bc180f81b5897301334bac987",
+      "sha256": "73b0da733dd3703207674978f9fcedd6c9ce7ab49bab83d4f23ff7166b951d47",
+      "reportBlob": "abc34cd888851802bd69920af24c297c823ad30d"
+    },
+    {
+      "id": "EAST-01",
+      "path": "unfolding/notebook/work/custody/sevens/east-results.json",
+      "standing": "Eastern configurations fail shift controls; Philip not runnable in Greek and Barnabas coverage incomplete.",
+      "scope": [
+        "Romans",
+        "1 Corinthians",
+        "2 Corinthians",
+        "Galatians",
+        "Ephesians",
+        "Philippians",
+        "Colossians",
+        "1 Thessalonians",
+        "2 Thessalonians",
+        "James",
+        "1 Peter",
+        "2 Peter",
+        "1 John",
+        "2 John",
+        "3 John",
+        "Jude",
+        "Hebrews",
+        "Revelation"
+      ],
+      "root": "",
+      "report": "unfolding/notebook/work/custody/sevens/SEVENS-READING.md",
+      "kind": "saved-computational-result",
+      "gitBlob": "d36af927b00640d0e059ebf70dbc9a4a8ecd6474",
+      "sha256": "1609499a36646f9cff8676fd9bd03ebffc6e3a8dcfd1f9887b91f4831d741283",
+      "reportBlob": "abc34cd888851802bd69920af24c297c823ad30d"
+    },
+    {
+      "id": "CONSTRAIN-01",
+      "path": "unfolding/notebook/work/custody/sevens/constrain-results.json",
+      "standing": "Catholic profiles heterogeneous; Johannine concentration and wider Peter/Jude/Hebrews spread retained. No uniform eastern assignment.",
+      "scope": [
+        "Romans",
+        "1 Corinthians",
+        "2 Corinthians",
+        "Galatians",
+        "Ephesians",
+        "Philippians",
+        "Colossians",
+        "1 Thessalonians",
+        "2 Thessalonians",
+        "James",
+        "1 Peter",
+        "2 Peter",
+        "1 John",
+        "2 John",
+        "3 John",
+        "Jude",
+        "Hebrews",
+        "Revelation"
+      ],
+      "root": "",
+      "report": "unfolding/notebook/work/custody/sevens/SEVENS-READING.md",
+      "kind": "saved-computational-result",
+      "gitBlob": "b4406d32908c8bc329611fac1eba51048eb5d22b",
+      "sha256": "60be4f14ead150ea0935df8731b7bf4b84e642b2e8c5f33a90f324cb9cde2ad0",
+      "reportBlob": "abc34cd888851802bd69920af24c297c823ad30d"
+    },
+    {
+      "id": "SHAPE-01",
+      "path": "unfolding/notebook/work/custody/sevens/shape-results.json",
+      "standing": "Both directional calibrations fail; relative fit is not a usable historical arrow.",
+      "scope": [
+        "Romans",
+        "1 Corinthians",
+        "2 Corinthians",
+        "Galatians",
+        "Ephesians",
+        "Philippians",
+        "Colossians",
+        "1 Thessalonians",
+        "2 Thessalonians",
+        "James",
+        "1 Peter",
+        "2 Peter",
+        "1 John",
+        "2 John",
+        "3 John",
+        "Jude",
+        "Hebrews",
+        "Revelation"
+      ],
+      "root": "",
+      "report": "unfolding/notebook/work/custody/sevens/SEVENS-READING.md",
+      "kind": "saved-computational-result",
+      "gitBlob": "0c2cc15e085fffe5ba5cc3e67a994353d94a019c",
+      "sha256": "908b157ce86adc42d642dbb95beddd896c1cf3f9601c9b71361bdb048869b815",
+      "reportBlob": "abc34cd888851802bd69920af24c297c823ad30d"
+    },
+    {
+      "id": "PHR-ROOT-01",
+      "path": "unfolding/notebook/work/custody/root/phr_root01-results.json",
+      "standing": "Root/phrase scoring result; source report retains limits and calibration standing.",
+      "scope": [
+        "Romans",
+        "1 Corinthians",
+        "2 Corinthians",
+        "Galatians",
+        "Ephesians",
+        "Philippians",
+        "Colossians",
+        "1 Thessalonians",
+        "2 Thessalonians",
+        "James",
+        "1 Peter",
+        "2 Peter",
+        "1 John",
+        "2 John",
+        "3 John",
+        "Jude",
+        "Hebrews",
+        "Revelation"
+      ],
+      "root": "",
+      "report": null,
+      "kind": "saved-computational-result",
+      "gitBlob": "e8a6677938396b7984187129a0931fe8557c0772",
+      "sha256": "fd8f1da96639ee77750d0d876b1175904be97bd3ce6be700c52077fd5b8bfce4"
+    },
+    {
+      "id": "JAMES-PAIR-02",
+      "path": "unfolding/notebook/work/custody/james/JAMES-PAIR-02.json",
+      "standing": "Retrospective textual/semantic audit; no uniform Smyrna/Philadelphia reversal. Reader coding and literal predicates remain distinct.",
+      "scope": [
+        "James",
+        "Revelation"
+      ],
+      "root": "",
+      "report": "unfolding/notebook/work/custody/james/JAMES-PAIR-02-RESULTS.md",
+      "kind": "retrospective-textual-audit",
+      "gitBlob": "f2821650159c87a6a0eb569e60751231270e6341",
+      "sha256": "90d42eca40c02a798d2230b2115c3be3d6863d097a728e5804407c11640c21e1",
+      "reportBlob": "e9c2c9f2810a13eb554d60f2c65c6da23b59538b"
+    },
+    {
+      "id": "JAMES-SEVEN-03",
+      "path": "unfolding/notebook/work/custody/james/seven03/analysis.json",
+      "standing": "Executed exploratory retrieval and order analysis. Philadelphia/Smyrna first/second; linear/circular canonical order not recovered. Replayed, not independently validated.",
+      "scope": [
+        "James",
+        "Revelation",
+        "1 Corinthians"
+      ],
+      "root": "",
+      "report": "unfolding/notebook/work/custody/james/JAMES-SEVEN-03-RESULTS.md",
+      "kind": "saved-computational-result",
+      "gitBlob": "40a8ff800a4cc944ffce614f57e4fb660c27ecbc",
+      "sha256": "16b2c9c14f123c253a75afd020812259eb00570176623a51ace718d2601ac21c",
+      "reportBlob": "bafd0f015f74e0d097b265f72776589832e6b021"
+    },
+    {
+      "id": "CENSUS-01",
+      "path": "unfolding/notebook/work/custody/paper/census.json",
+      "standing": "Mechanical revelation-lemma census plus disclosed reader annotations. An annotation is not a proved citation or quantified interpretive cost.",
+      "scope": [
+        "Romans",
+        "1 Corinthians",
+        "2 Corinthians",
+        "Galatians",
+        "Ephesians",
+        "Philippians",
+        "Colossians",
+        "1 Thessalonians",
+        "2 Thessalonians",
+        "James",
+        "1 Peter",
+        "2 Peter",
+        "1 John",
+        "2 John",
+        "3 John",
+        "Jude",
+        "Hebrews",
+        "Revelation"
+      ],
+      "root": "/rows",
+      "report": "unfolding/notebook/work/custody/paper/CENSUS.md",
+      "kind": "textual-census-with-reader-coding",
+      "gitBlob": "61888ef964ef1ee03dad482f30a04898856baf1f",
+      "sha256": "1eab4bd4c547e4ddc6bc588d7ce4cc445ae1e047c2229309087ffb650f2e0e2d",
+      "reportBlob": "3c5bf7259a3b3b85812606e1e00ec7ba705edb89"
+    },
+    {
+      "id": "CONTROL-01",
+      "path": "unfolding/notebook/work/custody/paper/control/control-results.json",
+      "standing": "Keyword-coded exploratory control; failed to detect the interpretive separation. Distinct from the later reader-coded CONTROL02 report.",
+      "scope": [
+        "Romans",
+        "1 Corinthians",
+        "2 Corinthians",
+        "Galatians",
+        "Ephesians",
+        "Philippians",
+        "Colossians",
+        "1 Thessalonians",
+        "2 Thessalonians",
+        "James",
+        "1 Peter",
+        "2 Peter",
+        "1 John",
+        "2 John",
+        "3 John",
+        "Jude",
+        "Hebrews",
+        "Revelation"
+      ],
+      "root": "",
+      "report": "unfolding/notebook/work/custody/paper/control/CONTROL-01-RESULTS.md",
+      "kind": "commentary-reading-control",
+      "gitBlob": "e251efeec4cbd8b70e9184ca030a740f97f87dfc",
+      "sha256": "3d19c4e878d5421d264751f0363d4f4a4b336a23c6ed4b24ce6b0da3ab89c4ff",
+      "reportBlob": "ae807b5dfaf113e1e773ec04d142cab84951f01a"
+    },
+    {
+      "id": "STRATUM-02",
+      "path": "unfolding/notebook/work/custody/paper/lxxstratum.json",
+      "standing": "Near-verbatim detection benchmark; cannot measure full recomposition coverage. Paper explicitly places no evidential weight on total-coverage interpretation.",
+      "scope": [
+        "Romans",
+        "1 Corinthians",
+        "2 Corinthians",
+        "Galatians",
+        "Ephesians",
+        "Philippians",
+        "Colossians",
+        "1 Thessalonians",
+        "2 Thessalonians",
+        "James",
+        "1 Peter",
+        "2 Peter",
+        "1 John",
+        "2 John",
+        "3 John",
+        "Jude",
+        "Hebrews",
+        "Revelation"
+      ],
+      "root": "",
+      "report": "unfolding/notebook/work/custody/paper/STRATUM.md",
+      "kind": "saved-computational-result",
+      "gitBlob": "082056afe95f133178b66017265685cd4be61fc0",
+      "sha256": "9fb8c6fbb6f3f69be86e205354f52a80abc5abd8219c02a74eb4760d6919a8c1",
+      "reportBlob": "c775ac33b64231f89393f693bd4507f0bef951a2"
+    },
+    {
+      "id": "HUB-CENSUS-01",
+      "path": "unfolding/notebook/work/custody/paper/hub_census.json",
+      "standing": "Restricted-distribution lexical/pair inventory. Exact phrases, roots and configurations have different standing; rarity does not determine direction.",
+      "scope": [
+        "Romans",
+        "1 Corinthians",
+        "2 Corinthians",
+        "Galatians",
+        "Ephesians",
+        "Philippians",
+        "Colossians",
+        "1 Thessalonians",
+        "2 Thessalonians",
+        "James",
+        "1 Peter",
+        "2 Peter",
+        "1 John",
+        "2 John",
+        "3 John",
+        "Jude",
+        "Hebrews",
+        "Revelation"
+      ],
+      "root": "",
+      "report": "unfolding/notebook/work/custody/paper/HUB-INVENTORY.md",
+      "kind": "lexical-distribution-census",
+      "gitBlob": "d4b77d129b63737e86cbb7f5e18924b7aeb54d34",
+      "sha256": "c8db6cbbba023c685f3b00839ab6057fc4440f49597e4d734e6b58775fb1206c",
+      "reportBlob": "676de98efde6266f29a22c49af4bbc68d6a77fa1"
+    },
+    {
+      "id": "CONTROL-02",
+      "path": "unfolding/notebook/work/custody/paper/control/CONTROL-02-RESULTS.md",
+      "report": "unfolding/notebook/work/custody/paper/control/CONTROL-02-RESULTS.md",
+      "root": "",
+      "scope": [
+        "Romans",
+        "1 Corinthians",
+        "2 Corinthians",
+        "Galatians",
+        "Ephesians",
+        "Philippians",
+        "Colossians",
+        "1 Thessalonians",
+        "2 Thessalonians",
+        "James",
+        "1 Peter",
+        "2 Peter",
+        "1 John",
+        "2 John",
+        "3 John",
+        "Jude",
+        "Hebrews",
+        "Revelation"
+      ],
+      "kind": "reader-coded-report",
+      "standing": "Seeded note selection, one reader, one commentator. Reported counts and notes, not CONTROL01 keyword results or independent historical direction.",
+      "gitBlob": "56e8eba4fe4e946685a95957d52e09763f980482",
+      "sha256": "e2a0d535b29082e550a1f51e821414da0825149105f326d78ad6c1c05ab6fcd4",
+      "reportBlob": "56e8eba4fe4e946685a95957d52e09763f980482"
     }
   ],
-  "calibrationUpdate": {
-    "date": "2026-12-09",
-    "sourceCommit": "7f9c36f97b2165b7eccccc3fbcf9bfbd1a8b00cb",
-    "custodyRow": "5.19ar",
-    "brief": "/relations/CALIBRATION-TARGET.md",
-    "standing": "Saved results and scripts inspected; ranks and script hashes checked; corpus not rerun. Original count checkpoint retained.",
-    "organizationalAnchor": "Muratorian seven recipient groups compared explicitly with John's seven churches; direction bracketed; not a supplied church-to-branch bijection.",
-    "correction": "UNIT-CAL-02 affinity calibration does not establish sensitivity to Revelation-Paul transformations. E6-CH-01 and E6-CH-02 retain failed numerical gates as vocabulary results and are set aside as tests of the frame.",
-    "next": "Queue 28: aggregate local detections; define discovery hits/nulls; freeze before second-relation transfer; survey all western addresses against whole Revelation."
-  }
+  "open": [
+    "425 ambiguous Philo citations",
+    "Exact classical-source and edition loci",
+    "Missing raw exposures, null pairs and historical rerun inputs",
+    "Independent readers and further calibrated role/event measurement",
+    "Physical-device and exhaustive edition testing",
+    "Versioned alternative architectural views"
+  ]
 }

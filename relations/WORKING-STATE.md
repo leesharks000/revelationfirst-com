@@ -160,3 +160,20 @@ The introduction, dated review and generated workplan now distinguish UNIT-CAL-0
 
 `relations/CALIBRATION-TARGET.md` develops queue 28: preserve local detections when aggregating, define a hit and null for unmapped branches, freeze before a second-relation transfer check, then survey western address groups against the whole of Revelation. This is a development brief, not a new seal. All six research identities await typed intake; indexed counts remain unchanged. Claude's sealed scripts and results are preserved without duplicate runs.
 
+
+
+## v0.13.0 — current research, historical discovery and reader realization / 2026-12-10
+
+Pinned research source cutoff d9a9aa12430cc3c8ff20e662f71d5b6fccf8e9e6. Current custody refresh retains 225 source rows, seven count summaries, seven comparative assignment rows, three dated session interpretations and 59 prose blocks (242 browse records). All 112 prior row bodies and 69 legacy passage links survive; source-author numbering changes preserve content IDs. Prior ledger and progress/review snapshots retained.
+
+Added 33 newer datasets / 326 exact source components: combined methods now 5410 records / 70 projections. Original source payloads, distinct gates and failures remain; no new historical executions, readers or literary edges. CAL01 projection uses saved 21 windows / 16 primary / 18 diagnostic hits; the differing notebook summary remains an explicit unresolved discrepancy. CONTROL01 keyword results and CONTROL02 reader report are distinct.
+
+New research browser exposes all 405 pinned custody source files and separately held historical discovery: nine collections / 2269 searchable records with exact original-payload expansion. Literal work-name mentions do not assert participant identity or verified loci. The 67-work resource index links custody, methods, historical discovery and provisional architecture. Unregistered named sources remain unresolved.
+
+Graph-session and selected methods/custody/research exports retain provenance. Current two-column custody rows now display their complete bodies, not empty bodies hidden by treating the prose as a final status cell. Introduction v0.2 and workplan synchronized with realized functions and remaining research. Core original passage evidence remains 11348 / 198 works; work registry remains 1176.
+
+Actual Chromium acceptance at desktop and emulated-phone sizes passes graph selection/search/zoom, data loading/filtering, current custody body display, historical expansion and exports. Native Philo and Scrolls sources are actually fetched remotely, hash verified and rendered; exact source units, original annotations, access revocation and gated cached access are checked. Reports distinguish local and deployed runs and do not claim a physical-device test or exhaustive verification of every edition.
+
+Remaining: 425 ambiguous Philo loci, exact edition/classical-source links, independent collation, missing raw exposures/null pairs/rerun inputs, independent readers, stronger calibrated role/event measurements, alternate architecture views, physical-device and exhaustive edition acceptance. No deposit made.
+
+Publication postflight: v0.13.0 at 306c478e77a508c911b4e9b302bcec4482018f5b is live; all 54 initial-release HTTP files match committed Git blobs, and 26 desktop/emulated-phone browser checks pass against the live site. Deletion Guardian passes. Local acceptance retained separately. No formal deposit.
