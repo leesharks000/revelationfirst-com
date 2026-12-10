@@ -1,0 +1,625 @@
+{
+ "design_sha256": "4e81c3734df88254b8887c2eaeef895b929115f0693d8fc2be772e5bd5a8d3bb",
+ "breaches": [],
+ "calibration": {
+  "LXX_to_REV": {
+   "n": 446,
+   "mean_rev_minus_lxx": 0.0099,
+   "p": 0.0008,
+   "sees_rev_compression": false
+  },
+  "LXX_to_LETTER": {
+   "n": 1446,
+   "mean_letter_minus_lxx": 0.0252,
+   "p": 0.0001
+  }
+ },
+ "A": {
+  "n": 58,
+  "mean_rev_minus_letter": 0.0054,
+  "p": 0.6561,
+  "reading": "no reading: the instrument does not see Revelation compressing its Septuagint sources"
+ },
+ "per_letter": {
+  "1CO": {
+   "n": 9,
+   "mean": 0.0123
+  },
+  "1PE": {
+   "n": 6,
+   "mean": 0.0256
+  },
+  "HEB": {
+   "n": 5,
+   "mean": 0.0238
+  },
+  "ROM": {
+   "n": 4,
+   "mean": 0.0416
+  },
+  "COL": {
+   "n": 4,
+   "mean": -0.0937
+  },
+  "EPH": {
+   "n": 4,
+   "mean": 0.0276
+  },
+  "2CO": {
+   "n": 4,
+   "mean": -0.0438
+  },
+  "JAS": {
+   "n": 3,
+   "mean": 0.0245
+  },
+  "1JN": {
+   "n": 3,
+   "mean": -0.0787
+  },
+  "1TH": {
+   "n": 3,
+   "mean": -0.0909
+  },
+  "GAL": {
+   "n": 2,
+   "mean": 0.1079
+  },
+  "PHP": {
+   "n": 2,
+   "mean": 0.0329
+  },
+  "1TI": {
+   "n": 2,
+   "mean": 0.1333
+  },
+  "3JN": {
+   "n": 2,
+   "mean": -0.026
+  },
+  "2TH": {
+   "n": 1,
+   "mean": 0.0917
+  },
+  "2TI": {
+   "n": 1,
+   "mean": 0.1114
+  },
+  "2PE": {
+   "n": 1,
+   "mean": -0.0672
+  },
+  "2JN": {
+   "n": 1,
+   "mean": -0.0413
+  },
+  "JUD": {
+   "n": 1,
+   "mean": 0.0482
+  }
+ },
+ "A_items": [
+  {
+   "pair": [
+    "εργον",
+    "υπομονη"
+   ],
+   "letter": "ROM",
+   "disp_rev": 0.2031,
+   "disp_letter": 0.2531
+  },
+  {
+   "pair": [
+    "εργον",
+    "υπομονη"
+   ],
+   "letter": "JAS",
+   "disp_rev": 0.1414,
+   "disp_letter": 0.2105
+  },
+  {
+   "pair": [
+    "γραφω",
+    "πατηρ"
+   ],
+   "letter": "ROM",
+   "disp_rev": 0.3175,
+   "disp_letter": 0.0625
+  },
+  {
+   "pair": [
+    "γραφω",
+    "πατηρ"
+   ],
+   "letter": "1JN",
+   "disp_rev": 0.1825,
+   "disp_letter": 0.2251
+  },
+  {
+   "pair": [
+    "θλιψισ",
+    "οιδα"
+   ],
+   "letter": "1TH",
+   "disp_rev": 0.1982,
+   "disp_letter": 0.2431
+  },
+  {
+   "pair": [
+    "θλιψισ",
+    "οιδα"
+   ],
+   "letter": "ROM",
+   "disp_rev": 0.1871,
+   "disp_letter": 0.2061
+  },
+  {
+   "pair": [
+    "πλουτοσ",
+    "σοφια"
+   ],
+   "letter": "ROM",
+   "disp_rev": 0.1974,
+   "disp_letter": 0.2169
+  },
+  {
+   "pair": [
+    "ξυλον",
+    "τιμιοσ"
+   ],
+   "letter": "1CO",
+   "disp_rev": 0.2789,
+   "disp_letter": 0.1837
+  },
+  {
+   "pair": [
+    "θεοσ",
+    "μυστηριον"
+   ],
+   "letter": "COL",
+   "disp_rev": 0.1952,
+   "disp_letter": 0.3241
+  },
+  {
+   "pair": [
+    "θεοσ",
+    "μυστηριον"
+   ],
+   "letter": "1CO",
+   "disp_rev": 0.1404,
+   "disp_letter": 0.2456
+  },
+  {
+   "pair": [
+    "ειδωλοθυτοσ",
+    "εσθιω"
+   ],
+   "letter": "1CO",
+   "disp_rev": 0.1925,
+   "disp_letter": 0.2219
+  },
+  {
+   "pair": [
+    "αποστολοσ",
+    "ου"
+   ],
+   "letter": "1CO",
+   "disp_rev": 0.2761,
+   "disp_letter": 0.093
+  },
+  {
+   "pair": [
+    "αποστολοσ",
+    "ου"
+   ],
+   "letter": "GAL",
+   "disp_rev": 0.3696,
+   "disp_letter": 0.2927
+  },
+  {
+   "pair": [
+    "βλεπω",
+    "πιπτω"
+   ],
+   "letter": "1CO",
+   "disp_rev": 0.2507,
+   "disp_letter": 0.0933
+  },
+  {
+   "pair": [
+    "ακουω",
+    "πνευμα"
+   ],
+   "letter": "1CO",
+   "disp_rev": 0.1265,
+   "disp_letter": 0.1168
+  },
+  {
+   "pair": [
+    "μεροσ",
+    "τρεισ"
+   ],
+   "letter": "1CO",
+   "disp_rev": 0.2445,
+   "disp_letter": 0.2608
+  },
+  {
+   "pair": [
+    "πνευμα",
+    "προφητησ"
+   ],
+   "letter": "EPH",
+   "disp_rev": 0.1696,
+   "disp_letter": 0.195
+  },
+  {
+   "pair": [
+    "πνευμα",
+    "προφητησ"
+   ],
+   "letter": "1CO",
+   "disp_rev": 0.1518,
+   "disp_letter": 0.2647
+  },
+  {
+   "pair": [
+    "ασια",
+    "εκκλησια"
+   ],
+   "letter": "1CO",
+   "disp_rev": 0.1925,
+   "disp_letter": 0.2632
+  },
+  {
+   "pair": [
+    "αναπαυω",
+    "πνευμα"
+   ],
+   "letter": "1PE",
+   "disp_rev": 0.1389,
+   "disp_letter": 0.1883
+  },
+  {
+   "pair": [
+    "αναπαυω",
+    "πνευμα"
+   ],
+   "letter": "2CO",
+   "disp_rev": 0.1483,
+   "disp_letter": 0.1944
+  },
+  {
+   "pair": [
+    "πλουσιοσ",
+    "πτωχεια"
+   ],
+   "letter": "2CO",
+   "disp_rev": 0.2061,
+   "disp_letter": 0.2253
+  },
+  {
+   "pair": [
+    "εργον",
+    "τελοσ"
+   ],
+   "letter": "2CO",
+   "disp_rev": 0.2825,
+   "disp_letter": 0.2599
+  },
+  {
+   "pair": [
+    "κατεσθιω",
+    "λαμβανω"
+   ],
+   "letter": "2CO",
+   "disp_rev": 0.194,
+   "disp_letter": 0.3264
+  },
+  {
+   "pair": [
+    "αποκαλυψισ",
+    "ιησουσ"
+   ],
+   "letter": "1PE",
+   "disp_rev": 0.4814,
+   "disp_letter": 0.2476
+  },
+  {
+   "pair": [
+    "αποκαλυψισ",
+    "ιησουσ"
+   ],
+   "letter": "GAL",
+   "disp_rev": 0.3333,
+   "disp_letter": 0.1944
+  },
+  {
+   "pair": [
+    "αγιοσ",
+    "αποστολοσ"
+   ],
+   "letter": "EPH",
+   "disp_rev": 0.2476,
+   "disp_letter": 0.1737
+  },
+  {
+   "pair": [
+    "εθνοσ",
+    "περιπατεω"
+   ],
+   "letter": "EPH",
+   "disp_rev": 0.1569,
+   "disp_letter": 0.1136
+  },
+  {
+   "pair": [
+    "μη",
+    "συγκοινωνεω"
+   ],
+   "letter": "EPH",
+   "disp_rev": 0.2749,
+   "disp_letter": 0.2562
+  },
+  {
+   "pair": [
+    "βιβλοσ",
+    "ζωη"
+   ],
+   "letter": "PHP",
+   "disp_rev": 0.1815,
+   "disp_letter": 0.1472
+  },
+  {
+   "pair": [
+    "βιβλοσ",
+    "ονομα"
+   ],
+   "letter": "PHP",
+   "disp_rev": 0.1788,
+   "disp_letter": 0.1472
+  },
+  {
+   "pair": [
+    "δοξα",
+    "κρατοσ"
+   ],
+   "letter": "1PE",
+   "disp_rev": 0.1757,
+   "disp_letter": 0.1829
+  },
+  {
+   "pair": [
+    "δοξα",
+    "κρατοσ"
+   ],
+   "letter": "COL",
+   "disp_rev": 0.1443,
+   "disp_letter": 0.2494
+  },
+  {
+   "pair": [
+    "νεκροσ",
+    "πρωτοτοκοσ"
+   ],
+   "letter": "COL",
+   "disp_rev": 0.0989,
+   "disp_letter": 0.2306
+  },
+  {
+   "pair": [
+    "αποθνησκω",
+    "ζωη"
+   ],
+   "letter": "COL",
+   "disp_rev": 0.2358,
+   "disp_letter": 0.2449
+  },
+  {
+   "pair": [
+    "αγαπη",
+    "εργον"
+   ],
+   "letter": "1TH",
+   "disp_rev": 0.1458,
+   "disp_letter": 0.2949
+  },
+  {
+   "pair": [
+    "αγαπη",
+    "εργον"
+   ],
+   "letter": "HEB",
+   "disp_rev": 0.2005,
+   "disp_letter": 0.1605
+  },
+  {
+   "pair": [
+    "καλεω",
+    "πιστοσ"
+   ],
+   "letter": "1TH",
+   "disp_rev": 0.1656,
+   "disp_letter": 0.2443
+  },
+  {
+   "pair": [
+    "πιστισ",
+    "υπομονη"
+   ],
+   "letter": "2TH",
+   "disp_rev": 0.3327,
+   "disp_letter": 0.241
+  },
+  {
+   "pair": [
+    "εξωθεν",
+    "μη"
+   ],
+   "letter": "1TI",
+   "disp_rev": 0.2292,
+   "disp_letter": 0.0728
+  },
+  {
+   "pair": [
+    "αρνεομαι",
+    "πιστισ"
+   ],
+   "letter": "1TI",
+   "disp_rev": 0.255,
+   "disp_letter": 0.1447
+  },
+  {
+   "pair": [
+    "αργυρουσ",
+    "χρυσουσ"
+   ],
+   "letter": "2TI",
+   "disp_rev": 0.1953,
+   "disp_letter": 0.0839
+  },
+  {
+   "pair": [
+    "μελλω",
+    "οικουμενη"
+   ],
+   "letter": "HEB",
+   "disp_rev": 0.1958,
+   "disp_letter": 0.1497
+  },
+  {
+   "pair": [
+    "ετι",
+    "πρωτοσ"
+   ],
+   "letter": "HEB",
+   "disp_rev": 0.2226,
+   "disp_letter": 0.1655
+  },
+  {
+   "pair": [
+    "αγιοσ",
+    "αιμα"
+   ],
+   "letter": "HEB",
+   "disp_rev": 0.2159,
+   "disp_letter": 0.2663
+  },
+  {
+   "pair": [
+    "ομολογεω",
+    "ονομα"
+   ],
+   "letter": "HEB",
+   "disp_rev": 0.2074,
+   "disp_letter": 0.1812
+  },
+  {
+   "pair": [
+    "κακοσ",
+    "πειραζω"
+   ],
+   "letter": "JAS",
+   "disp_rev": 0.2935,
+   "disp_letter": 0.1788
+  },
+  {
+   "pair": [
+    "ιπποσ",
+    "χαλινοσ"
+   ],
+   "letter": "JAS",
+   "disp_rev": 0.2182,
+   "disp_letter": 0.1903
+  },
+  {
+   "pair": [
+    "αγιοσ",
+    "γραφω"
+   ],
+   "letter": "1PE",
+   "disp_rev": 0.1612,
+   "disp_letter": 0.2132
+  },
+  {
+   "pair": [
+    "πνευμα",
+    "φυλακη"
+   ],
+   "letter": "1PE",
+   "disp_rev": 0.2604,
+   "disp_letter": 0.2301
+  },
+  {
+   "pair": [
+    "αιων",
+    "κρατοσ"
+   ],
+   "letter": "1PE",
+   "disp_rev": 0.1835,
+   "disp_letter": 0.1854
+  },
+  {
+   "pair": [
+    "καινοσ",
+    "ουρανοσ"
+   ],
+   "letter": "2PE",
+   "disp_rev": 0.0893,
+   "disp_letter": 0.1565
+  },
+  {
+   "pair": [
+    "γραφω",
+    "καινοσ"
+   ],
+   "letter": "2JN",
+   "disp_rev": 0.1349,
+   "disp_letter": 0.1762
+  },
+  {
+   "pair": [
+    "γραφω",
+    "καινοσ"
+   ],
+   "letter": "1JN",
+   "disp_rev": 0.1696,
+   "disp_letter": 0.2827
+  },
+  {
+   "pair": [
+    "αγαπαω",
+    "γινωσκω"
+   ],
+   "letter": "1JN",
+   "disp_rev": 0.1466,
+   "disp_letter": 0.227
+  },
+  {
+   "pair": [
+    "λαμβανω",
+    "μηδεισ"
+   ],
+   "letter": "3JN",
+   "disp_rev": 0.1756,
+   "disp_letter": 0.1776
+  },
+  {
+   "pair": [
+    "γραφω",
+    "εκκλησια"
+   ],
+   "letter": "3JN",
+   "disp_rev": 0.2,
+   "disp_letter": 0.25
+  },
+  {
+   "pair": [
+    "ομοιοσ",
+    "πολισ"
+   ],
+   "letter": "JUD",
+   "disp_rev": 0.246,
+   "disp_letter": 0.1978
+  }
+ ]
+}
