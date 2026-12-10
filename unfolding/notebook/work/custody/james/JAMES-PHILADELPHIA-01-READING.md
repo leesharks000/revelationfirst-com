@@ -6,6 +6,8 @@ JAMES-PHILADELPHIA-01 · begun 9 December 2026 · v0.2, clarified 10 December ·
 
 Lee Sharks’s question: might James take the opposite polarity of material from Philadelphia? The comparison below reads Rev 3:7–13 against James. It identifies some promising changes of position and agency, alongside substantial agreement. No uniform inversion is established. These are twelve reader comparison rows, including weak candidates, with 67 verse witnesses. They are not twelve accepted discoveries or independent observations, and no semantic instrument or sealed test was run.
 
+**Executed check, 10 December:** [JAMES-PAIR-02 results](JAMES-PAIR-02-RESULTS.md) distinguish an inverted depicted scene from preserved moral valuation, retain the extra footstool speaker, and compare the two-witness narrative. The check finds a local candidate, not a repeated letter-wide polarity rule.
+
 ## Clarification — 10 December: opposite treatments of the two source addresses
 
 Lee clarified: “i meant in terms of the smyrna material, if james took the opposite polarity of the material from philadelphia. two witnesses”.

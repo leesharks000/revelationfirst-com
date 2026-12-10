@@ -1,0 +1,1168 @@
+{
+  "id": "JAMES-PAIR-02",
+  "version": "0.1",
+  "date": "2026-12-10",
+  "genre": "Executed retrospective textual and reader-coded semantic audit",
+  "standing": "Not sealed, blinded, statistically independent, an instrument discovery run, or a source-direction result.",
+  "hypothesis": "James preserves Smyrna material while treating Philadelphia material with opposite polarity; the pair may represent the two witnesses.",
+  "design": {
+    "scope": "All seven church letters, James, Revelation 1:20 and 11:3-12; named controls elsewhere in Revelation and the NT.",
+    "retrospective": "The reader already knew the candidate passages and hypothesis before this audit. No confirmatory probability is assigned.",
+    "semantic_levels": [
+      "depicted configuration",
+      "endorsed moral valuation",
+      "agent and recipient",
+      "speech act",
+      "source specificity"
+    ],
+    "rule": "A condemned inverse scene can preserve the source’s moral valuation. Shared values do not rule out compositional scene reversal.",
+    "source_rule": "Keep same-field comparison separate from cross-field local fusion; record missing source counterparts and additional actors.",
+    "automatic_coverage": "Input hashes and explicit surface wording/order checks only; semantic operations are disclosed reader codings."
+  },
+  "provenance": {
+    "revelationfirst_commit": "1c2731731e6d26fb44166fab8b87bc17ebd6de4e",
+    "corpus_commit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+    "files": [
+      {
+        "file": "1Cor.txt",
+        "sha256": "4429f233e5eb600a7e6347534631c336992a31b3ede37053bf903844ca6a5ba6",
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/1Cor.txt"
+      },
+      {
+        "file": "1John.txt",
+        "sha256": "268f44abbc0244ae3acc117ac42b3810e0c0a9e3e1c4b213015fa3995dab88ad",
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/1John.txt"
+      },
+      {
+        "file": "1Pet.txt",
+        "sha256": "f1d88103d15130248883dc87ca4757bcde2ea6d593bc10415065b5a22f1b64c2",
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/1Pet.txt"
+      },
+      {
+        "file": "1Thess.txt",
+        "sha256": "cb98ca45294a71be1d7e7e4bdff9ec8f36bfe4908306818d53b60d612d4cfab2",
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/1Thess.txt"
+      },
+      {
+        "file": "1Tim.txt",
+        "sha256": "ff041fff90375088c91e1908a1534389ef8713f2c4618f54d27dd26c94156083",
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/1Tim.txt"
+      },
+      {
+        "file": "2Cor.txt",
+        "sha256": "ba64813f8e23987cefcbf5c145c4d3ce86687207d678926082cedd63ee7cde3f",
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/2Cor.txt"
+      },
+      {
+        "file": "2John.txt",
+        "sha256": "cc907455f38a94a031905edbcdf7c989989fe9a6f8056848e33579fbb9122c14",
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/2John.txt"
+      },
+      {
+        "file": "2Pet.txt",
+        "sha256": "c42134b284928d9ee25cdefaeeb082183b77efc75e9e2bc3beefae535008b517",
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/2Pet.txt"
+      },
+      {
+        "file": "2Thess.txt",
+        "sha256": "aa618af9e879fb247b04d98241dc3f79561da6edda347df1e9c3672debd999ec",
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/2Thess.txt"
+      },
+      {
+        "file": "2Tim.txt",
+        "sha256": "f3c6181dad41f288fb3151014ec490179fabd7300ab4e9a01ec95890fa157c92",
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/2Tim.txt"
+      },
+      {
+        "file": "3John.txt",
+        "sha256": "1eebcf3e2523b6e86b361213fc1b7966abd5f4f488c5d8c24481deeb7fe43c7c",
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/3John.txt"
+      },
+      {
+        "file": "Acts.txt",
+        "sha256": "9a5fd8531d96f958b100be80d3e62aa73396ea105cd4d28c861a4c9e2a28efac",
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/Acts.txt"
+      },
+      {
+        "file": "Col.txt",
+        "sha256": "2b3d31a7e35c628c7b227cead779dfa5896281e5b780c942791e01d440773ae3",
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/Col.txt"
+      },
+      {
+        "file": "Eph.txt",
+        "sha256": "e9065794051c14d1e1f3d057c6b47891f9210a09f6f673e892088906b5c1a8a4",
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/Eph.txt"
+      },
+      {
+        "file": "Gal.txt",
+        "sha256": "ac2900d6fcdd57c581d998fdd5988cc0f5d075ed38a9641a6fd8f2d82e564a48",
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/Gal.txt"
+      },
+      {
+        "file": "Heb.txt",
+        "sha256": "66f2be19e3e636bd8694db97f2515c94fd68d4634e9b6818b49b71279edaf4af",
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/Heb.txt"
+      },
+      {
+        "file": "Jas.txt",
+        "sha256": "1e6a87da8ae9b996923564a993014212a4e37b989872bd43039ccd6d752b0aa9",
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/Jas.txt"
+      },
+      {
+        "file": "John.txt",
+        "sha256": "391168bff8374b331bec286e6274520359c2ea00baee4216f7a4b6930912be7f",
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/John.txt"
+      },
+      {
+        "file": "Jude.txt",
+        "sha256": "d2775ab2857cca586d3f358552a5736ccae67e4dc992e7919a845dea4797b128",
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/Jude.txt"
+      },
+      {
+        "file": "Luke.txt",
+        "sha256": "4d2c1c9bc03d4ffc9f7711f000944cadb9284c8bd90e3b3fb674da36547296ff",
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/Luke.txt"
+      },
+      {
+        "file": "Mark.txt",
+        "sha256": "cd56a68d2040e9ac65c915ed5745a9cb1827b1d1bab7a91a56255574f50820a7",
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/Mark.txt"
+      },
+      {
+        "file": "Matt.txt",
+        "sha256": "b0ddd1d0130d66726669329a4d865323da3f36ba31b891199be6c0b9862fd53b",
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/Matt.txt"
+      },
+      {
+        "file": "Phil.txt",
+        "sha256": "18969b753b6b9d9c9cd562a66f439145d9d43f8154075e3e44fe701300ae6332",
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/Phil.txt"
+      },
+      {
+        "file": "Phlm.txt",
+        "sha256": "02d2fbe16bd8d0cfe339445fd0f14371290eed1abdc8e787c2537beca1a67848",
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/Phlm.txt"
+      },
+      {
+        "file": "Rev.txt",
+        "sha256": "ee4c8b2326e2e85876b95b0247b90e8add021c5b1dcbdf6d8d4640e5fa7f60d1",
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/Rev.txt"
+      },
+      {
+        "file": "Rom.txt",
+        "sha256": "dbc3d994cd07a8b1000ec62d567cc398350ea2235df5350e77ee6998d8180ae1",
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/Rom.txt"
+      },
+      {
+        "file": "Titus.txt",
+        "sha256": "95dbfd4efd66cb1ff14c728b816ba439cbff2c634c449418418e54169713f1cc",
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/Titus.txt"
+      }
+    ]
+  },
+  "cases": [
+    {
+      "id": "C01",
+      "field": "Crown",
+      "source_scope": "shared",
+      "refs": [
+        "Rev 2:10",
+        "Rev 3:11",
+        "Jas 1:12"
+      ],
+      "smyrna": "Future gift of the life-crown.",
+      "philadelphia": "Retain the crown against loss.",
+      "james": "Future receipt of the promised life-crown after enduring trial.",
+      "assessment": "Smyrna wording/promise preserved; no Philadelphia negation established.",
+      "scene": "positive reward in all three",
+      "norm": "preserved",
+      "agency": "giver/recipient and retention/receipt differ",
+      "supports_uniform_differential": false,
+      "limitation": "One source need not be used at all here: the exact phrase singles out Smyrna, not a negation of Philadelphia.",
+      "witnesses": [
+        {
+          "ref": "Rev 2:10",
+          "greek": "μὴ φοβοῦ ἃ μέλλεις πάσχειν. ἰδοὺ μέλλει βάλλειν ὁ διάβολος ἐξ ὑμῶν εἰς φυλακὴν ἵνα πειρασθῆτε, καὶ ἕξετε θλῖψιν ἡμερῶν δέκα. γίνου πιστὸς ἄχρι θανάτου, καὶ δώσω σοι τὸν στέφανον τῆς ζωῆς."
+        },
+        {
+          "ref": "Rev 3:11",
+          "greek": "ἔρχομαι ταχύ· κράτει ὃ ἔχεις, ἵνα μηδεὶς λάβῃ τὸν στέφανόν σου."
+        },
+        {
+          "ref": "Jas 1:12",
+          "greek": "Μακάριος ἀνὴρ ὃς ὑπομένει πειρασμόν, ὅτι δόκιμος γενόμενος λήμψεται τὸν στέφανον τῆς ζωῆς, ὃν ἐπηγγείλατο τοῖς ἀγαπῶσιν αὐτόν."
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "field": "Trial and endurance",
+      "source_scope": "shared",
+      "refs": [
+        "Rev 2:10",
+        "Rev 3:10",
+        "Jas 1:2-4",
+        "Jas 1:12-14"
+      ],
+      "smyrna": "The readers are to undergo testing and remain faithful.",
+      "philadelphia": "Having kept endurance, they receive a promise of keeping from the hour of testing.",
+      "james": "Trials are undergone and endurance is produced; God is denied as an agent of temptation.",
+      "assessment": "Smyrna exposure/endurance preserved; Philadelphia comparison remains ambiguous.",
+      "scene": "exposure versus protection is a candidate contrast, not an established negation",
+      "norm": "endurance and divine goodness preserved",
+      "agency": "devil/desire/testing and divine protection must remain distinct",
+      "supports_uniform_differential": null,
+      "limitation": "Keep from the hour does not settle avoidance of all suffering. Philadelphia does not say God tempts; Jas 1:13 does not negate its statement.",
+      "witnesses": [
+        {
+          "ref": "Rev 2:10",
+          "greek": "μὴ φοβοῦ ἃ μέλλεις πάσχειν. ἰδοὺ μέλλει βάλλειν ὁ διάβολος ἐξ ὑμῶν εἰς φυλακὴν ἵνα πειρασθῆτε, καὶ ἕξετε θλῖψιν ἡμερῶν δέκα. γίνου πιστὸς ἄχρι θανάτου, καὶ δώσω σοι τὸν στέφανον τῆς ζωῆς."
+        },
+        {
+          "ref": "Rev 3:10",
+          "greek": "ὅτι ἐτήρησας τὸν λόγον τῆς ὑπομονῆς μου, κἀγώ σε τηρήσω ἐκ τῆς ὥρας τοῦ πειρασμοῦ τῆς μελλούσης ἔρχεσθαι ἐπὶ τῆς οἰκουμένης ὅλης, πειράσαι τοὺς κατοικοῦντας ἐπὶ τῆς γῆς."
+        },
+        {
+          "ref": "Jas 1:2",
+          "greek": "Πᾶσαν χαρὰν ἡγήσασθε, ἀδελφοί μου, ὅταν πειρασμοῖς περιπέσητε ποικίλοις,"
+        },
+        {
+          "ref": "Jas 1:3",
+          "greek": "γινώσκοντες ὅτι τὸ δοκίμιον ὑμῶν τῆς πίστεως κατεργάζεται ὑπομονήν."
+        },
+        {
+          "ref": "Jas 1:4",
+          "greek": "ἡ δὲ ὑπομονὴ ἔργον τέλειον ἐχέτω, ἵνα ἦτε τέλειοι καὶ ὁλόκληροι, ἐν μηδενὶ λειπόμενοι."
+        },
+        {
+          "ref": "Jas 1:12",
+          "greek": "Μακάριος ἀνὴρ ὃς ὑπομένει πειρασμόν, ὅτι δόκιμος γενόμενος λήμψεται τὸν στέφανον τῆς ζωῆς, ὃν ἐπηγγείλατο τοῖς ἀγαπῶσιν αὐτόν."
+        },
+        {
+          "ref": "Jas 1:13",
+          "greek": "Μηδεὶς πειραζόμενος λεγέτω ὅτι Ἀπὸ Θεοῦ πειράζομαι· ὁ γὰρ Θεὸς ἀπείραστός ἐστιν κακῶν, πειράζει δὲ αὐτὸς οὐδένα."
+        },
+        {
+          "ref": "Jas 1:14",
+          "greek": "ἕκαστος δὲ πειράζεται ὑπὸ τῆς ἰδίας ἐπιθυμίας ἐξελκόμενος καὶ δελεαζόμενος·"
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "field": "Low status and divine favor",
+      "source_scope": "shared, different status types",
+      "refs": [
+        "Rev 2:9",
+        "Rev 3:8-9",
+        "Jas 2:5"
+      ],
+      "smyrna": "Materially poor, actually rich.",
+      "philadelphia": "Little strength, yet fidelity and promised vindication.",
+      "james": "The poor are chosen to be rich in faith and heirs.",
+      "assessment": "Smyrna inversion retained; Philadelphia valuation of the weak is compatible, not reversed.",
+      "scene": "low social power can coexist with divine favor",
+      "norm": "preserved",
+      "agency": "God chooses; Christ vindicates",
+      "supports_uniform_differential": false,
+      "limitation": "Material poverty and little strength are related but not identical predicates.",
+      "witnesses": [
+        {
+          "ref": "Rev 2:9",
+          "greek": "Οἶδά σου τὴν θλῖψιν καὶ τὴν πτωχείαν, ἀλλὰ πλούσιος εἶ, καὶ τὴν βλασφημίαν ἐκ τῶν λεγόντων Ἰουδαίους εἶναι ἑαυτούς, καὶ οὐκ εἰσίν ἀλλὰ συναγωγὴ τοῦ Σατανᾶ."
+        },
+        {
+          "ref": "Rev 3:8",
+          "greek": "Οἶδά σου τὰ ἔργα· ἰδοὺ δέδωκα ἐνώπιόν σου θύραν ἠνεῳγμένην, ἣν οὐδεὶς δύναται κλεῖσαι αὐτήν· ὅτι μικρὰν ἔχεις δύναμιν, καὶ ἐτήρησάς μου τὸν λόγον καὶ οὐκ ἠρνήσω τὸ ὄνομά μου."
+        },
+        {
+          "ref": "Rev 3:9",
+          "greek": "ἰδοὺ διδῶ ἐκ τῆς συναγωγῆς τοῦ Σατανᾶ, τῶν λεγόντων ἑαυτοὺς Ἰουδαίους εἶναι, καὶ οὐκ εἰσὶν ἀλλὰ ψεύδονται· ἰδοὺ ποιήσω αὐτοὺς ἵνα ἥξουσιν καὶ προσκυνήσουσιν ἐνώπιον τῶν ποδῶν σου, καὶ γνῶσιν ὅτι ἐγὼ ἠγάπησά σε."
+        },
+        {
+          "ref": "Jas 2:5",
+          "greek": "Ἀκούσατε, ἀδελφοί μου ἀγαπητοί. οὐχ ὁ Θεὸς ἐξελέξατο τοὺς πτωχοὺς τῷ κόσμῳ πλουσίους ἐν πίστει καὶ κληρονόμους τῆς βασιλείας ἧς ἐπηγγείλατο τοῖς ἀγαπῶσιν αὐτόν;"
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "field": "False identity and the assembly",
+      "source_scope": "shared",
+      "refs": [
+        "Rev 2:9",
+        "Rev 3:9",
+        "Jas 1:26",
+        "Jas 2:2-7",
+        "Jas 2:14"
+      ],
+      "smyrna": "Hostile assembly and false claimants.",
+      "philadelphia": "Same hostile-assembly designation and false claimants.",
+      "james": "Readers own assembly is examined; claimed religion and faith are tested against conduct.",
+      "assessment": "Shared material with inward reapplication; source discrimination and opposite treatments are unresolved.",
+      "scene": "opponents become the addressed community as the locus of examination",
+      "norm": "falsehood condemned throughout",
+      "agency": "accusation is reapplied, not simply negated",
+      "supports_uniform_differential": null,
+      "limitation": "The same formula is present in both sources, and a related claim formula occurs at Ephesus.",
+      "witnesses": [
+        {
+          "ref": "Rev 2:9",
+          "greek": "Οἶδά σου τὴν θλῖψιν καὶ τὴν πτωχείαν, ἀλλὰ πλούσιος εἶ, καὶ τὴν βλασφημίαν ἐκ τῶν λεγόντων Ἰουδαίους εἶναι ἑαυτούς, καὶ οὐκ εἰσίν ἀλλὰ συναγωγὴ τοῦ Σατανᾶ."
+        },
+        {
+          "ref": "Rev 3:9",
+          "greek": "ἰδοὺ διδῶ ἐκ τῆς συναγωγῆς τοῦ Σατανᾶ, τῶν λεγόντων ἑαυτοὺς Ἰουδαίους εἶναι, καὶ οὐκ εἰσὶν ἀλλὰ ψεύδονται· ἰδοὺ ποιήσω αὐτοὺς ἵνα ἥξουσιν καὶ προσκυνήσουσιν ἐνώπιον τῶν ποδῶν σου, καὶ γνῶσιν ὅτι ἐγὼ ἠγάπησά σε."
+        },
+        {
+          "ref": "Jas 1:26",
+          "greek": "Εἴ τις δοκεῖ θρησκὸς εἶναι, μὴ χαλιναγωγῶν γλῶσσαν ἑαυτοῦ ἀλλὰ ἀπατῶν καρδίαν ἑαυτοῦ, τούτου μάταιος ἡ θρησκεία."
+        },
+        {
+          "ref": "Jas 2:2",
+          "greek": "ἐὰν γὰρ εἰσέλθῃ εἰς συναγωγὴν ὑμῶν ἀνὴρ χρυσοδακτύλιος ἐν ἐσθῆτι λαμπρᾷ, εἰσέλθῃ δὲ καὶ πτωχὸς ἐν ῥυπαρᾷ ἐσθῆτι,"
+        },
+        {
+          "ref": "Jas 2:3",
+          "greek": "ἐπιβλέψητε δὲ ἐπὶ τὸν φοροῦντα τὴν ἐσθῆτα τὴν λαμπρὰν καὶ εἴπητε Σὺ κάθου ὧδε καλῶς, καὶ τῷ πτωχῷ εἴπητε Σὺ στῆθι ἐκεῖ ἢ κάθου ὑπὸ τὸ ὑποπόδιόν μου,"
+        },
+        {
+          "ref": "Jas 2:4",
+          "greek": "οὐ διεκρίθητε ἐν ἑαυτοῖς καὶ ἐγένεσθε κριταὶ διαλογισμῶν πονηρῶν;"
+        },
+        {
+          "ref": "Jas 2:5",
+          "greek": "Ἀκούσατε, ἀδελφοί μου ἀγαπητοί. οὐχ ὁ Θεὸς ἐξελέξατο τοὺς πτωχοὺς τῷ κόσμῳ πλουσίους ἐν πίστει καὶ κληρονόμους τῆς βασιλείας ἧς ἐπηγγείλατο τοῖς ἀγαπῶσιν αὐτόν;"
+        },
+        {
+          "ref": "Jas 2:6",
+          "greek": "ὑμεῖς δὲ ἠτιμάσατε τὸν πτωχόν. οὐχ οἱ πλούσιοι καταδυναστεύουσιν ὑμῶν, καὶ αὐτοὶ ἕλκουσιν ὑμᾶς εἰς κριτήρια;"
+        },
+        {
+          "ref": "Jas 2:7",
+          "greek": "οὐκ αὐτοὶ βλασφημοῦσιν τὸ καλὸν ὄνομα τὸ ἐπικληθὲν ἐφ’ ὑμᾶς;"
+        },
+        {
+          "ref": "Jas 2:14",
+          "greek": "Τί τὸ ὄφελος, ἀδελφοί μου, ἐὰν πίστιν λέγῃ τις ἔχειν ἔργα δὲ μὴ ἔχῃ; μὴ δύναται ἡ πίστις σῶσαι αὐτόν;"
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "field": "Feet and social honor",
+      "source_scope": "Philadelphia-specific feet relation; Smyrna poverty retained in the same James unit",
+      "refs": [
+        "Rev 2:9",
+        "Rev 3:8-9",
+        "Jas 2:2-7"
+      ],
+      "smyrna": "Poor yet rich; a positive reassessment of the lowly.",
+      "philadelphia": "Opponents will bow before weak but faithful readers feet.",
+      "james": "Rich visitor honored; poor person put below a footstool; that partiality condemned; poor affirmed as rich in faith.",
+      "assessment": "Local differential-treatment candidate: Smyrna valuation retained while an inverse honor arrangement is depicted and condemned.",
+      "scene": "possible rank reversal under divine-favor alignment",
+      "norm": "favoring the lowly remains positive",
+      "agency": "James adds a presiding speaker: the footstool is MY footstool, not explicitly the rich visitor’s",
+      "supports_uniform_differential": "local candidate only",
+      "limitation": "This is a social-rank projection, not a complete actor-for-actor inverse. Bowing and seating differ; the rich visitor and the false claimants are not named as the same people. Lev 19:15 already addresses partiality toward poor/powerful, and Jas 2:8 quotes the neighbor-love command of Lev 19:18. Competing Revelation feet scenes remain relevant.",
+      "witnesses": [
+        {
+          "ref": "Rev 2:9",
+          "greek": "Οἶδά σου τὴν θλῖψιν καὶ τὴν πτωχείαν, ἀλλὰ πλούσιος εἶ, καὶ τὴν βλασφημίαν ἐκ τῶν λεγόντων Ἰουδαίους εἶναι ἑαυτούς, καὶ οὐκ εἰσίν ἀλλὰ συναγωγὴ τοῦ Σατανᾶ."
+        },
+        {
+          "ref": "Rev 3:8",
+          "greek": "Οἶδά σου τὰ ἔργα· ἰδοὺ δέδωκα ἐνώπιόν σου θύραν ἠνεῳγμένην, ἣν οὐδεὶς δύναται κλεῖσαι αὐτήν· ὅτι μικρὰν ἔχεις δύναμιν, καὶ ἐτήρησάς μου τὸν λόγον καὶ οὐκ ἠρνήσω τὸ ὄνομά μου."
+        },
+        {
+          "ref": "Rev 3:9",
+          "greek": "ἰδοὺ διδῶ ἐκ τῆς συναγωγῆς τοῦ Σατανᾶ, τῶν λεγόντων ἑαυτοὺς Ἰουδαίους εἶναι, καὶ οὐκ εἰσὶν ἀλλὰ ψεύδονται· ἰδοὺ ποιήσω αὐτοὺς ἵνα ἥξουσιν καὶ προσκυνήσουσιν ἐνώπιον τῶν ποδῶν σου, καὶ γνῶσιν ὅτι ἐγὼ ἠγάπησά σε."
+        },
+        {
+          "ref": "Jas 2:2",
+          "greek": "ἐὰν γὰρ εἰσέλθῃ εἰς συναγωγὴν ὑμῶν ἀνὴρ χρυσοδακτύλιος ἐν ἐσθῆτι λαμπρᾷ, εἰσέλθῃ δὲ καὶ πτωχὸς ἐν ῥυπαρᾷ ἐσθῆτι,"
+        },
+        {
+          "ref": "Jas 2:3",
+          "greek": "ἐπιβλέψητε δὲ ἐπὶ τὸν φοροῦντα τὴν ἐσθῆτα τὴν λαμπρὰν καὶ εἴπητε Σὺ κάθου ὧδε καλῶς, καὶ τῷ πτωχῷ εἴπητε Σὺ στῆθι ἐκεῖ ἢ κάθου ὑπὸ τὸ ὑποπόδιόν μου,"
+        },
+        {
+          "ref": "Jas 2:4",
+          "greek": "οὐ διεκρίθητε ἐν ἑαυτοῖς καὶ ἐγένεσθε κριταὶ διαλογισμῶν πονηρῶν;"
+        },
+        {
+          "ref": "Jas 2:5",
+          "greek": "Ἀκούσατε, ἀδελφοί μου ἀγαπητοί. οὐχ ὁ Θεὸς ἐξελέξατο τοὺς πτωχοὺς τῷ κόσμῳ πλουσίους ἐν πίστει καὶ κληρονόμους τῆς βασιλείας ἧς ἐπηγγείλατο τοῖς ἀγαπῶσιν αὐτόν;"
+        },
+        {
+          "ref": "Jas 2:6",
+          "greek": "ὑμεῖς δὲ ἠτιμάσατε τὸν πτωχόν. οὐχ οἱ πλούσιοι καταδυναστεύουσιν ὑμῶν, καὶ αὐτοὶ ἕλκουσιν ὑμᾶς εἰς κριτήρια;"
+        },
+        {
+          "ref": "Jas 2:7",
+          "greek": "οὐκ αὐτοὶ βλασφημοῦσιν τὸ καλὸν ὄνομα τὸ ἐπικληθὲν ἐφ’ ὑμᾶς;"
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "field": "Keeping, word and world",
+      "source_scope": "Philadelphia-specific configuration, broader NT comparators",
+      "refs": [
+        "Rev 3:8",
+        "Rev 3:10",
+        "Jas 1:21-22",
+        "Jas 1:27",
+        "John 17:6",
+        "John 17:11-15",
+        "1Tim 5:22",
+        "Jude 1:21"
+      ],
+      "smyrna": "Exposure/endurance supplies adjacent trial material, but no matching keeping/world clause.",
+      "philadelphia": "You kept my word; I will keep you from the hour coming on the inhabited world.",
+      "james": "Do the word; keep oneself unstained from the world.",
+      "assessment": "Agency and threat changed; no second clear reversal of a depicted relation established.",
+      "scene": "cosmic ordeal becomes ethical defilement",
+      "norm": "protection and fidelity remain good",
+      "agency": "divine action becomes reflexive human obligation",
+      "supports_uniform_differential": null,
+      "limitation": "John 17 clusters word/name/keeping/world; 1 Tim 5:22 and Jude 21 already have reflexive keeping. James does not deny divine protection or the Philadelphia promise.",
+      "witnesses": [
+        {
+          "ref": "Rev 3:8",
+          "greek": "Οἶδά σου τὰ ἔργα· ἰδοὺ δέδωκα ἐνώπιόν σου θύραν ἠνεῳγμένην, ἣν οὐδεὶς δύναται κλεῖσαι αὐτήν· ὅτι μικρὰν ἔχεις δύναμιν, καὶ ἐτήρησάς μου τὸν λόγον καὶ οὐκ ἠρνήσω τὸ ὄνομά μου."
+        },
+        {
+          "ref": "Rev 3:10",
+          "greek": "ὅτι ἐτήρησας τὸν λόγον τῆς ὑπομονῆς μου, κἀγώ σε τηρήσω ἐκ τῆς ὥρας τοῦ πειρασμοῦ τῆς μελλούσης ἔρχεσθαι ἐπὶ τῆς οἰκουμένης ὅλης, πειράσαι τοὺς κατοικοῦντας ἐπὶ τῆς γῆς."
+        },
+        {
+          "ref": "Jas 1:21",
+          "greek": "διὸ ἀποθέμενοι πᾶσαν ῥυπαρίαν καὶ περισσείαν κακίας ἐν πραΰτητι δέξασθε τὸν ἔμφυτον λόγον τὸν δυνάμενον σῶσαι τὰς ψυχὰς ὑμῶν."
+        },
+        {
+          "ref": "Jas 1:22",
+          "greek": "γίνεσθε δὲ ποιηταὶ λόγου, καὶ μὴ ἀκροαταὶ μόνον παραλογιζόμενοι ἑαυτούς."
+        },
+        {
+          "ref": "Jas 1:27",
+          "greek": "θρησκεία καθαρὰ καὶ ἀμίαντος παρὰ τῷ Θεῷ καὶ Πατρὶ αὕτη ἐστίν, ἐπισκέπτεσθαι ὀρφανοὺς καὶ χήρας ἐν τῇ θλίψει αὐτῶν, ἄσπιλον ἑαυτὸν τηρεῖν ἀπὸ τοῦ κόσμου."
+        },
+        {
+          "ref": "John 17:6",
+          "greek": "Ἐφανέρωσά σου τὸ ὄνομα τοῖς ἀνθρώποις οὓς ἔδωκάς μοι ἐκ τοῦ κόσμου. σοὶ ἦσαν κἀμοὶ αὐτοὺς ἔδωκας, καὶ τὸν λόγον σου τετήρηκαν."
+        },
+        {
+          "ref": "John 17:11",
+          "greek": "καὶ οὐκέτι εἰμὶ ἐν τῷ κόσμῳ, καὶ αὐτοὶ ἐν τῷ κόσμῳ εἰσίν, κἀγὼ πρὸς σὲ ἔρχομαι. Πάτερ ἅγιε, τήρησον αὐτοὺς ἐν τῷ ὀνόματί σου ᾧ δέδωκάς μοι, ἵνα ὦσιν ἓν καθὼς ἡμεῖς."
+        },
+        {
+          "ref": "John 17:12",
+          "greek": "ὅτε ἤμην μετ’ αὐτῶν, ἐγὼ ἐτήρουν αὐτοὺς ἐν τῷ ὀνόματί σου ᾧ δέδωκάς μοι, καὶ ἐφύλαξα, καὶ οὐδεὶς ἐξ αὐτῶν ἀπώλετο εἰ μὴ ὁ υἱὸς τῆς ἀπωλείας, ἵνα ἡ γραφὴ πληρωθῇ."
+        },
+        {
+          "ref": "John 17:13",
+          "greek": "νῦν δὲ πρὸς σὲ ἔρχομαι, καὶ ταῦτα λαλῶ ἐν τῷ κόσμῳ ἵνα ἔχωσιν τὴν χαρὰν τὴν ἐμὴν πεπληρωμένην ἐν ἑαυτοῖς."
+        },
+        {
+          "ref": "John 17:14",
+          "greek": "ἐγὼ δέδωκα αὐτοῖς τὸν λόγον σου, καὶ ὁ κόσμος ἐμίσησεν αὐτούς, ὅτι οὐκ εἰσὶν ἐκ τοῦ κόσμου καθὼς ἐγὼ οὐκ εἰμὶ ἐκ τοῦ κόσμου."
+        },
+        {
+          "ref": "John 17:15",
+          "greek": "οὐκ ἐρωτῶ ἵνα ἄρῃς αὐτοὺς ἐκ τοῦ κόσμου, ἀλλ’ ἵνα τηρήσῃς αὐτοὺς ἐκ τοῦ πονηροῦ."
+        },
+        {
+          "ref": "1Tim 5:22",
+          "greek": "Χεῖρας ταχέως μηδενὶ ἐπιτίθει, μηδὲ κοινώνει ἁμαρτίαις ἀλλοτρίαις· σεαυτὸν ἁγνὸν τήρει."
+        },
+        {
+          "ref": "Jude 1:21",
+          "greek": "ἑαυτοὺς ἐν ἀγάπῃ Θεοῦ τηρήσατε, προσδεχόμενοι τὸ ἔλεος τοῦ Κυρίου ἡμῶν Ἰησοῦ Χριστοῦ εἰς ζωὴν αἰώνιον."
+        }
+      ]
+    },
+    {
+      "id": "C07",
+      "field": "Name fidelity and blasphemy",
+      "source_scope": "Philadelphia has explicit name; Smyrna has blasphemy",
+      "refs": [
+        "Rev 2:9",
+        "Rev 3:8",
+        "Rev 3:12",
+        "Jas 2:7"
+      ],
+      "smyrna": "Blasphemy from opponents.",
+      "philadelphia": "Readers do not deny the name and receive names written upon them.",
+      "james": "Rich oppressors blaspheme the good name invoked over the readers.",
+      "assessment": "Opposed actions belong to opposed groups; not a reversal of the faithful readers position.",
+      "scene": "faithful community versus hostile opponents retained",
+      "norm": "preserved",
+      "agency": "the readers do not become the blasphemers",
+      "supports_uniform_differential": false,
+      "limitation": "Smyrna has no explicit onoma here; Philadelphia’s inscription details are absent from James.",
+      "witnesses": [
+        {
+          "ref": "Rev 2:9",
+          "greek": "Οἶδά σου τὴν θλῖψιν καὶ τὴν πτωχείαν, ἀλλὰ πλούσιος εἶ, καὶ τὴν βλασφημίαν ἐκ τῶν λεγόντων Ἰουδαίους εἶναι ἑαυτούς, καὶ οὐκ εἰσίν ἀλλὰ συναγωγὴ τοῦ Σατανᾶ."
+        },
+        {
+          "ref": "Rev 3:8",
+          "greek": "Οἶδά σου τὰ ἔργα· ἰδοὺ δέδωκα ἐνώπιόν σου θύραν ἠνεῳγμένην, ἣν οὐδεὶς δύναται κλεῖσαι αὐτήν· ὅτι μικρὰν ἔχεις δύναμιν, καὶ ἐτήρησάς μου τὸν λόγον καὶ οὐκ ἠρνήσω τὸ ὄνομά μου."
+        },
+        {
+          "ref": "Rev 3:12",
+          "greek": "Ὁ νικῶν, ποιήσω αὐτὸν στῦλον ἐν τῷ ναῷ τοῦ Θεοῦ μου, καὶ ἔξω οὐ μὴ ἐξέλθῃ ἔτι, καὶ γράψω ἐπ’ αὐτὸν τὸ ὄνομα τοῦ Θεοῦ μου καὶ τὸ ὄνομα τῆς πόλεως τοῦ Θεοῦ μου, τῆς καινῆς Ἱερουσαλὴμ ἡ καταβαίνουσα ἐκ τοῦ οὐρανοῦ ἀπὸ τοῦ Θεοῦ μου, καὶ τὸ ὄνομά μου τὸ καινόν."
+        },
+        {
+          "ref": "Jas 2:7",
+          "greek": "οὐκ αὐτοὶ βλασφημοῦσιν τὸ καλὸν ὄνομα τὸ ἐπικληθὲν ἐφ’ ὑμᾶς;"
+        }
+      ]
+    },
+    {
+      "id": "C08",
+      "field": "Love",
+      "source_scope": "Philadelphia-specific explicit love",
+      "refs": [
+        "Rev 3:9",
+        "Jas 1:12",
+        "Jas 2:5",
+        "Jas 2:8"
+      ],
+      "smyrna": "No explicit love clause in the letter.",
+      "philadelphia": "Opponents will know the speaker loved the readers.",
+      "james": "Promise to those who love God; command to love neighbor.",
+      "assessment": "Reciprocal or extended love; no contrary valuation.",
+      "scene": "orientation of love changes",
+      "norm": "preserved",
+      "agency": "speaker loving readers versus readers loving God/neighbor",
+      "supports_uniform_differential": false,
+      "limitation": "No symmetric Smyrna counterpart. Speaker and God must not be silently conflated in the actor coding.",
+      "witnesses": [
+        {
+          "ref": "Rev 3:9",
+          "greek": "ἰδοὺ διδῶ ἐκ τῆς συναγωγῆς τοῦ Σατανᾶ, τῶν λεγόντων ἑαυτοὺς Ἰουδαίους εἶναι, καὶ οὐκ εἰσὶν ἀλλὰ ψεύδονται· ἰδοὺ ποιήσω αὐτοὺς ἵνα ἥξουσιν καὶ προσκυνήσουσιν ἐνώπιον τῶν ποδῶν σου, καὶ γνῶσιν ὅτι ἐγὼ ἠγάπησά σε."
+        },
+        {
+          "ref": "Jas 1:12",
+          "greek": "Μακάριος ἀνὴρ ὃς ὑπομένει πειρασμόν, ὅτι δόκιμος γενόμενος λήμψεται τὸν στέφανον τῆς ζωῆς, ὃν ἐπηγγείλατο τοῖς ἀγαπῶσιν αὐτόν."
+        },
+        {
+          "ref": "Jas 2:5",
+          "greek": "Ἀκούσατε, ἀδελφοί μου ἀγαπητοί. οὐχ ὁ Θεὸς ἐξελέξατο τοὺς πτωχοὺς τῷ κόσμῳ πλουσίους ἐν πίστει καὶ κληρονόμους τῆς βασιλείας ἧς ἐπηγγείλατο τοῖς ἀγαπῶσιν αὐτόν;"
+        },
+        {
+          "ref": "Jas 2:8",
+          "greek": "εἰ μέντοι νόμον τελεῖτε βασιλικὸν κατὰ τὴν γραφήν Ἀγαπήσεις τὸν πλησίον σου ὡς σεαυτόν, καλῶς ποιεῖτε·"
+        }
+      ]
+    },
+    {
+      "id": "C09",
+      "field": "Hearing",
+      "source_scope": "all seven letters",
+      "refs": [
+        "Rev 2:11",
+        "Rev 3:13",
+        "Jas 1:19-25",
+        "Jas 2:5"
+      ],
+      "smyrna": "Hear the Spirit.",
+      "philadelphia": "Hear the Spirit.",
+      "james": "Hear and do; hear the address to the poor.",
+      "assessment": "Shared reception frame; cannot discriminate Smyrna and Philadelphia.",
+      "scene": "hearing expanded into conduct",
+      "norm": "preserved",
+      "agency": "reader/hearer",
+      "supports_uniform_differential": null,
+      "limitation": "Identical hearing closure in every letter; do not count two independent source confirmations.",
+      "witnesses": [
+        {
+          "ref": "Rev 2:11",
+          "greek": "Ὁ ἔχων οὖς ἀκουσάτω τί τὸ Πνεῦμα λέγει ταῖς ἐκκλησίαις. Ὁ νικῶν οὐ μὴ ἀδικηθῇ ἐκ τοῦ θανάτου τοῦ δευτέρου."
+        },
+        {
+          "ref": "Rev 3:13",
+          "greek": "Ὁ ἔχων οὖς ἀκουσάτω τί τὸ Πνεῦμα λέγει ταῖς ἐκκλησίαις."
+        },
+        {
+          "ref": "Jas 1:19",
+          "greek": "Ἴστε, ἀδελφοί μου ἀγαπητοί. ἔστω δὲ πᾶς ἄνθρωπος ταχὺς εἰς τὸ ἀκοῦσαι, βραδὺς εἰς τὸ λαλῆσαι, βραδὺς εἰς ὀργήν·"
+        },
+        {
+          "ref": "Jas 1:20",
+          "greek": "ὀργὴ γὰρ ἀνδρὸς δικαιοσύνην Θεοῦ οὐκ ἐργάζεται."
+        },
+        {
+          "ref": "Jas 1:21",
+          "greek": "διὸ ἀποθέμενοι πᾶσαν ῥυπαρίαν καὶ περισσείαν κακίας ἐν πραΰτητι δέξασθε τὸν ἔμφυτον λόγον τὸν δυνάμενον σῶσαι τὰς ψυχὰς ὑμῶν."
+        },
+        {
+          "ref": "Jas 1:22",
+          "greek": "γίνεσθε δὲ ποιηταὶ λόγου, καὶ μὴ ἀκροαταὶ μόνον παραλογιζόμενοι ἑαυτούς."
+        },
+        {
+          "ref": "Jas 1:23",
+          "greek": "ὅτι εἴ τις ἀκροατὴς λόγου ἐστὶν καὶ οὐ ποιητής, οὗτος ἔοικεν ἀνδρὶ κατανοοῦντι τὸ πρόσωπον τῆς γενέσεως αὐτοῦ ἐν ἐσόπτρῳ·"
+        },
+        {
+          "ref": "Jas 1:24",
+          "greek": "κατενόησεν γὰρ ἑαυτὸν καὶ ἀπελήλυθεν, καὶ εὐθέως ἐπελάθετο ὁποῖος ἦν."
+        },
+        {
+          "ref": "Jas 1:25",
+          "greek": "ὁ δὲ παρακύψας εἰς νόμον τέλειον τὸν τῆς ἐλευθερίας καὶ παραμείνας, οὐκ ἀκροατὴς ἐπιλησμονῆς γενόμενος ἀλλὰ ποιητὴς ἔργου, οὗτος μακάριος ἐν τῇ ποιήσει αὐτοῦ ἔσται."
+        },
+        {
+          "ref": "Jas 2:5",
+          "greek": "Ἀκούσατε, ἀδελφοί μου ἀγαπητοί. οὐχ ὁ Θεὸς ἐξελέξατο τοὺς πτωχοὺς τῷ κόσμῳ πλουσίους ἐν πίστει καὶ κληρονόμους τῆς βασιλείας ἧς ἐπηγγείλατο τοῖς ἀγαπῶσιν αὐτόν;"
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "field": "Victory and promised outcome",
+      "source_scope": "all seven letters, different rewards",
+      "refs": [
+        "Rev 2:11",
+        "Rev 3:12",
+        "Jas 1:12",
+        "Jas 5:19-20"
+      ],
+      "smyrna": "Victor spared second death.",
+      "philadelphia": "Victor becomes permanent pillar and receives names.",
+      "james": "Approved person receives life-crown; a converted sinner’s soul is saved from death.",
+      "assessment": "General successful-outcome relation; literal source particulars remain open.",
+      "scene": "favorable outcome retained",
+      "norm": "preserved",
+      "agency": "different conditions and recipients",
+      "supports_uniform_differential": null,
+      "limitation": "James does not say second death, pillar, temple, New Jerusalem or writing three names. All seven have victory promises.",
+      "witnesses": [
+        {
+          "ref": "Rev 2:11",
+          "greek": "Ὁ ἔχων οὖς ἀκουσάτω τί τὸ Πνεῦμα λέγει ταῖς ἐκκλησίαις. Ὁ νικῶν οὐ μὴ ἀδικηθῇ ἐκ τοῦ θανάτου τοῦ δευτέρου."
+        },
+        {
+          "ref": "Rev 3:12",
+          "greek": "Ὁ νικῶν, ποιήσω αὐτὸν στῦλον ἐν τῷ ναῷ τοῦ Θεοῦ μου, καὶ ἔξω οὐ μὴ ἐξέλθῃ ἔτι, καὶ γράψω ἐπ’ αὐτὸν τὸ ὄνομα τοῦ Θεοῦ μου καὶ τὸ ὄνομα τῆς πόλεως τοῦ Θεοῦ μου, τῆς καινῆς Ἱερουσαλὴμ ἡ καταβαίνουσα ἐκ τοῦ οὐρανοῦ ἀπὸ τοῦ Θεοῦ μου, καὶ τὸ ὄνομά μου τὸ καινόν."
+        },
+        {
+          "ref": "Jas 1:12",
+          "greek": "Μακάριος ἀνὴρ ὃς ὑπομένει πειρασμόν, ὅτι δόκιμος γενόμενος λήμψεται τὸν στέφανον τῆς ζωῆς, ὃν ἐπηγγείλατο τοῖς ἀγαπῶσιν αὐτόν."
+        },
+        {
+          "ref": "Jas 5:19",
+          "greek": "Ἀδελφοί μου, ἐάν τις ἐν ὑμῖν πλανηθῇ ἀπὸ τῆς ἀληθείας καὶ ἐπιστρέψῃ τις αὐτόν,"
+        },
+        {
+          "ref": "Jas 5:20",
+          "greek": "γινώσκετε ὅτι ὁ ἐπιστρέψας ἁμαρτωλὸν ἐκ πλάνης ὁδοῦ αὐτοῦ σώσει ψυχὴν αὐτοῦ ἐκ θανάτου καὶ καλύψει πλῆθος ἁμαρτιῶν."
+        }
+      ]
+    }
+  ],
+  "local_composite": {
+    "refs": [
+      "Rev 2:9",
+      "Rev 3:8-9",
+      "Jas 2:2-7"
+    ],
+    "result": "A local candidate survives: Smyrna poor/rich preserved while a possible inverse of Philadelphia’s honor arrangement is depicted and condemned in the same James unit.",
+    "favored_group_alignment": "Philadelphia’s weak faithful readers are compared with James’s God-chosen poor: favored low-power group honored in one scene and dishonored in the other.",
+    "addressee_alignment": "If the addressees themselves are aligned, the high foot-position is retained while its use and the other party’s identity change.",
+    "no_literal_two_actor_swap": "Jas 2:3 says my footstool. Its speaker is a member of the assembly, not explicitly the rich visitor. This third actor prevents claiming a complete rich/poor exchange.",
+    "inference": "Scene and evaluation can reverse together without reversing the norm that God’s lowly deserve honor. The specific source and generative operation are not independently established."
+  },
+  "literal_checks": {
+    "crown_of_life_hits": [
+      "Jas 1:12",
+      "Rev 2:10"
+    ],
+    "hostile_assembly_hits": [
+      "Rev 2:9",
+      "Rev 3:9"
+    ],
+    "jas_2_3_footstool_possessor": "my; source wording verified",
+    "church_order_positions_verified": true
+  },
+  "seven_church_review": [
+    {
+      "position": 1,
+      "name": "Ephesus",
+      "span": "2:1-7",
+      "explicit_rebuke": true,
+      "rebuke_ref": "2:4-5",
+      "witnesses": [
+        {
+          "ref": "Rev 2:1",
+          "greek": "Τῷ ἀγγέλῳ τῆς ἐν Ἐφέσῳ ἐκκλησίας γράψον Τάδε λέγει ὁ κρατῶν τοὺς ἑπτὰ ἀστέρας ἐν τῇ δεξιᾷ αὐτοῦ, ὁ περιπατῶν ἐν μέσῳ τῶν ἑπτὰ λυχνιῶν τῶν χρυσῶν"
+        },
+        {
+          "ref": "Rev 2:2",
+          "greek": "Οἶδα τὰ ἔργα σου καὶ τὸν κόπον καὶ τὴν ὑπομονήν σου, καὶ ὅτι οὐ δύνῃ βαστάσαι κακούς, καὶ ἐπείρασας τοὺς λέγοντας ἑαυτοὺς ἀποστόλους καὶ οὐκ εἰσίν, καὶ εὗρες αὐτοὺς ψευδεῖς·"
+        },
+        {
+          "ref": "Rev 2:3",
+          "greek": "καὶ ὑπομονὴν ἔχεις, καὶ ἐβάστασας διὰ τὸ ὄνομά μου, καὶ οὐ κεκοπίακες."
+        },
+        {
+          "ref": "Rev 2:4",
+          "greek": "ἀλλὰ ἔχω κατὰ σοῦ ὅτι τὴν ἀγάπην σου τὴν πρώτην ἀφῆκες."
+        },
+        {
+          "ref": "Rev 2:5",
+          "greek": "μνημόνευε οὖν πόθεν πέπτωκες, καὶ μετανόησον καὶ τὰ πρῶτα ἔργα ποίησον· εἰ δὲ μή, ἔρχομαί σοι καὶ κινήσω τὴν λυχνίαν σου ἐκ τοῦ τόπου αὐτῆς, ἐὰν μὴ μετανοήσῃς."
+        },
+        {
+          "ref": "Rev 2:6",
+          "greek": "ἀλλὰ τοῦτο ἔχεις, ὅτι μισεῖς τὰ ἔργα τῶν Νικολαϊτῶν, ἃ κἀγὼ μισῶ."
+        },
+        {
+          "ref": "Rev 2:7",
+          "greek": "Ὁ ἔχων οὖς ἀκουσάτω τί τὸ Πνεῦμα λέγει ταῖς ἐκκλησίαις. Τῷ νικῶντι δώσω αὐτῷ φαγεῖν ἐκ τοῦ ξύλου τῆς ζωῆς, ὅ ἐστιν ἐν τῷ Παραδείσῳ τοῦ Θεοῦ."
+        }
+      ],
+      "coding": "Reader-coded from complete letter, not inferred by automated absence of a word"
+    },
+    {
+      "position": 2,
+      "name": "Smyrna",
+      "span": "2:8-11",
+      "explicit_rebuke": false,
+      "rebuke_ref": null,
+      "witnesses": [
+        {
+          "ref": "Rev 2:8",
+          "greek": "Καὶ τῷ ἀγγέλῳ τῆς ἐν Σμύρνῃ ἐκκλησίας γράψον Τάδε λέγει ὁ πρῶτος καὶ ὁ ἔσχατος, ὃς ἐγένετο νεκρὸς καὶ ἔζησεν"
+        },
+        {
+          "ref": "Rev 2:9",
+          "greek": "Οἶδά σου τὴν θλῖψιν καὶ τὴν πτωχείαν, ἀλλὰ πλούσιος εἶ, καὶ τὴν βλασφημίαν ἐκ τῶν λεγόντων Ἰουδαίους εἶναι ἑαυτούς, καὶ οὐκ εἰσίν ἀλλὰ συναγωγὴ τοῦ Σατανᾶ."
+        },
+        {
+          "ref": "Rev 2:10",
+          "greek": "μὴ φοβοῦ ἃ μέλλεις πάσχειν. ἰδοὺ μέλλει βάλλειν ὁ διάβολος ἐξ ὑμῶν εἰς φυλακὴν ἵνα πειρασθῆτε, καὶ ἕξετε θλῖψιν ἡμερῶν δέκα. γίνου πιστὸς ἄχρι θανάτου, καὶ δώσω σοι τὸν στέφανον τῆς ζωῆς."
+        },
+        {
+          "ref": "Rev 2:11",
+          "greek": "Ὁ ἔχων οὖς ἀκουσάτω τί τὸ Πνεῦμα λέγει ταῖς ἐκκλησίαις. Ὁ νικῶν οὐ μὴ ἀδικηθῇ ἐκ τοῦ θανάτου τοῦ δευτέρου."
+        }
+      ],
+      "coding": "Reader-coded from complete letter, not inferred by automated absence of a word"
+    },
+    {
+      "position": 3,
+      "name": "Pergamum",
+      "span": "2:12-17",
+      "explicit_rebuke": true,
+      "rebuke_ref": "2:14-16",
+      "witnesses": [
+        {
+          "ref": "Rev 2:12",
+          "greek": "Καὶ τῷ ἀγγέλῳ τῆς ἐν Περγάμῳ ἐκκλησίας γράψον Τάδε λέγει ὁ ἔχων τὴν ῥομφαίαν τὴν δίστομον τὴν ὀξεῖαν"
+        },
+        {
+          "ref": "Rev 2:13",
+          "greek": "Οἶδα ποῦ κατοικεῖς· ὅπου ὁ θρόνος τοῦ Σατανᾶ· καὶ κρατεῖς τὸ ὄνομά μου, καὶ οὐκ ἠρνήσω τὴν πίστιν μου καὶ ἐν ταῖς ἡμέραις Ἀντιπᾶς ὁ μάρτυς μου ὁ πιστός μου, ὃς ἀπεκτάνθη παρ’ ὑμῖν, ὅπου ὁ Σατανᾶς κατοικεῖ."
+        },
+        {
+          "ref": "Rev 2:14",
+          "greek": "ἀλλ’ ἔχω κατὰ σοῦ ὀλίγα, ὅτι ἔχεις ἐκεῖ κρατοῦντας τὴν διδαχὴν Βαλαάμ, ὃς ἐδίδασκεν τῷ Βαλὰκ βαλεῖν σκάνδαλον ἐνώπιον τῶν υἱῶν Ἰσραήλ, φαγεῖν εἰδωλόθυτα καὶ πορνεῦσαι."
+        },
+        {
+          "ref": "Rev 2:15",
+          "greek": "οὕτως ἔχεις καὶ σὺ κρατοῦντας τὴν διδαχὴν τῶν Νικολαϊτῶν ὁμοίως."
+        },
+        {
+          "ref": "Rev 2:16",
+          "greek": "μετανόησον οὖν· εἰ δὲ μή, ἔρχομαί σοι ταχύ καὶ πολεμήσω μετ’ αὐτῶν ἐν τῇ ῥομφαίᾳ τοῦ στόματός μου."
+        },
+        {
+          "ref": "Rev 2:17",
+          "greek": "Ὁ ἔχων οὖς ἀκουσάτω τί τὸ Πνεῦμα λέγει ταῖς ἐκκλησίαις. Τῷ νικῶντι δώσω αὐτῷ τοῦ μάννα τοῦ κεκρυμμένου, καὶ δώσω αὐτῷ ψῆφον λευκήν, καὶ ἐπὶ τὴν ψῆφον ὄνομα καινὸν γεγραμμένον, ὃ οὐδεὶς οἶδεν εἰ μὴ ὁ λαμβάνων."
+        }
+      ],
+      "coding": "Reader-coded from complete letter, not inferred by automated absence of a word"
+    },
+    {
+      "position": 4,
+      "name": "Thyatira",
+      "span": "2:18-29",
+      "explicit_rebuke": true,
+      "rebuke_ref": "2:20-23",
+      "witnesses": [
+        {
+          "ref": "Rev 2:18",
+          "greek": "Καὶ τῷ ἀγγέλῳ τῆς ἐν Θυατείροις ἐκκλησίας γράψον Τάδε λέγει ὁ Υἱὸς τοῦ Θεοῦ, ὁ ἔχων τοὺς ὀφθαλμοὺς αὐτοῦ ὡς φλόγα πυρός, καὶ οἱ πόδες αὐτοῦ ὅμοιοι χαλκολιβάνῳ"
+        },
+        {
+          "ref": "Rev 2:19",
+          "greek": "Οἶδά σου τὰ ἔργα καὶ τὴν ἀγάπην καὶ τὴν πίστιν καὶ τὴν διακονίαν καὶ τὴν ὑπομονήν σου, καὶ τὰ ἔργα σου τὰ ἔσχατα πλείονα τῶν πρώτων."
+        },
+        {
+          "ref": "Rev 2:20",
+          "greek": "ἀλλὰ ἔχω κατὰ σοῦ ὅτι ἀφεῖς τὴν γυναῖκα Ἰεζάβελ, ἡ λέγουσα ἑαυτὴν προφῆτιν, καὶ διδάσκει καὶ πλανᾷ τοὺς ἐμοὺς δούλους πορνεῦσαι καὶ φαγεῖν εἰδωλόθυτα·"
+        },
+        {
+          "ref": "Rev 2:21",
+          "greek": "καὶ ἔδωκα αὐτῇ χρόνον ἵνα μετανοήσῃ, καὶ οὐ θέλει μετανοῆσαι ἐκ τῆς πορνείας αὐτῆς."
+        },
+        {
+          "ref": "Rev 2:22",
+          "greek": "ἰδοὺ βάλλω αὐτὴν εἰς κλίνην, καὶ τοὺς μοιχεύοντας μετ’ αὐτῆς εἰς θλῖψιν μεγάλην, ἐὰν μὴ μετανοήσουσιν ἐκ τῶν ἔργων αὐτῆς·"
+        },
+        {
+          "ref": "Rev 2:23",
+          "greek": "καὶ τὰ τέκνα αὐτῆς ἀποκτενῶ ἐν θανάτῳ· καὶ γνώσονται πᾶσαι αἱ ἐκκλησίαι ὅτι ἐγώ εἰμι ὁ ἐραυνῶν νεφροὺς καὶ καρδίας, καὶ δώσω ὑμῖν ἑκάστῳ κατὰ τὰ ἔργα ὑμῶν."
+        },
+        {
+          "ref": "Rev 2:24",
+          "greek": "ὑμῖν δὲ λέγω τοῖς λοιποῖς τοῖς ἐν Θυατείροις, ὅσοι οὐκ ἔχουσιν τὴν διδαχὴν ταύτην, οἵτινες οὐκ ἔγνωσαν τὰ βαθέα τοῦ Σατανᾶ, ὡς λέγουσιν, οὐ βάλλω ἐφ’ ὑμᾶς ἄλλο βάρος·"
+        },
+        {
+          "ref": "Rev 2:25",
+          "greek": "πλὴν ὃ ἔχετε κρατήσατε ἄχρι οὗ ἂν ἥξω."
+        },
+        {
+          "ref": "Rev 2:26",
+          "greek": "Καὶ ὁ νικῶν καὶ ὁ τηρῶν ἄχρι τέλους τὰ ἔργα μου, δώσω αὐτῷ ἐξουσίαν ἐπὶ τῶν ἐθνῶν,"
+        },
+        {
+          "ref": "Rev 2:27",
+          "greek": "καὶ ποιμανεῖ αὐτοὺς ἐν ῥάβδῳ σιδηρᾷ, ὡς τὰ σκεύη τὰ κεραμικὰ συντρίβεται,"
+        },
+        {
+          "ref": "Rev 2:28",
+          "greek": "ὡς κἀγὼ εἴληφα παρὰ τοῦ Πατρός μου, καὶ δώσω αὐτῷ τὸν ἀστέρα τὸν πρωϊνόν."
+        },
+        {
+          "ref": "Rev 2:29",
+          "greek": "Ὁ ἔχων οὖς ἀκουσάτω τί τὸ Πνεῦμα λέγει ταῖς ἐκκλησίαις."
+        }
+      ],
+      "coding": "Reader-coded from complete letter, not inferred by automated absence of a word"
+    },
+    {
+      "position": 5,
+      "name": "Sardis",
+      "span": "3:1-6",
+      "explicit_rebuke": true,
+      "rebuke_ref": "3:1-3",
+      "witnesses": [
+        {
+          "ref": "Rev 3:1",
+          "greek": "Καὶ τῷ ἀγγέλῳ τῆς ἐν Σάρδεσιν ἐκκλησίας γράψον Τάδε λέγει ὁ ἔχων τὰ ἑπτὰ Πνεύματα τοῦ Θεοῦ καὶ τοὺς ἑπτὰ ἀστέρας Οἶδά σου τὰ ἔργα, ὅτι ὄνομα ἔχεις ὅτι ζῇς, καὶ νεκρὸς εἶ."
+        },
+        {
+          "ref": "Rev 3:2",
+          "greek": "γίνου γρηγορῶν, καὶ στήρισον τὰ λοιπὰ ἃ ἔμελλον ἀποθανεῖν· οὐ γὰρ εὕρηκά σου ἔργα πεπληρωμένα ἐνώπιον τοῦ Θεοῦ μου·"
+        },
+        {
+          "ref": "Rev 3:3",
+          "greek": "μνημόνευε οὖν πῶς εἴληφας καὶ ἤκουσας, καὶ τήρει καὶ μετανόησον. ἐὰν οὖν μὴ γρηγορήσῃς, ἥξω ὡς κλέπτης, καὶ οὐ μὴ γνῷς ποίαν ὥραν ἥξω ἐπὶ σέ."
+        },
+        {
+          "ref": "Rev 3:4",
+          "greek": "ἀλλὰ ἔχεις ὀλίγα ὀνόματα ἐν Σάρδεσιν ἃ οὐκ ἐμόλυναν τὰ ἱμάτια αὐτῶν, καὶ περιπατήσουσιν μετ’ ἐμοῦ ἐν λευκοῖς, ὅτι ἄξιοί εἰσιν."
+        },
+        {
+          "ref": "Rev 3:5",
+          "greek": "Ὁ νικῶν οὕτως περιβαλεῖται ἐν ἱματίοις λευκοῖς, καὶ οὐ μὴ ἐξαλείψω τὸ ὄνομα αὐτοῦ ἐκ τῆς βίβλου τῆς ζωῆς, καὶ ὁμολογήσω τὸ ὄνομα αὐτοῦ ἐνώπιον τοῦ Πατρός μου καὶ ἐνώπιον τῶν ἀγγέλων αὐτοῦ."
+        },
+        {
+          "ref": "Rev 3:6",
+          "greek": "Ὁ ἔχων οὖς ἀκουσάτω τί τὸ Πνεῦμα λέγει ταῖς ἐκκλησίαις."
+        }
+      ],
+      "coding": "Reader-coded from complete letter, not inferred by automated absence of a word"
+    },
+    {
+      "position": 6,
+      "name": "Philadelphia",
+      "span": "3:7-13",
+      "explicit_rebuke": false,
+      "rebuke_ref": null,
+      "witnesses": [
+        {
+          "ref": "Rev 3:7",
+          "greek": "Καὶ τῷ ἀγγέλῳ τῆς ἐν Φιλαδελφίᾳ ἐκκλησίας γράψον Τάδε λέγει ὁ ἅγιος, ὁ ἀληθινός, ὁ ἔχων τὴν κλεῖν Δαυείδ, ὁ ἀνοίγων καὶ οὐδεὶς κλείσει, καὶ κλείων καὶ οὐδεὶς ἀνοίγει"
+        },
+        {
+          "ref": "Rev 3:8",
+          "greek": "Οἶδά σου τὰ ἔργα· ἰδοὺ δέδωκα ἐνώπιόν σου θύραν ἠνεῳγμένην, ἣν οὐδεὶς δύναται κλεῖσαι αὐτήν· ὅτι μικρὰν ἔχεις δύναμιν, καὶ ἐτήρησάς μου τὸν λόγον καὶ οὐκ ἠρνήσω τὸ ὄνομά μου."
+        },
+        {
+          "ref": "Rev 3:9",
+          "greek": "ἰδοὺ διδῶ ἐκ τῆς συναγωγῆς τοῦ Σατανᾶ, τῶν λεγόντων ἑαυτοὺς Ἰουδαίους εἶναι, καὶ οὐκ εἰσὶν ἀλλὰ ψεύδονται· ἰδοὺ ποιήσω αὐτοὺς ἵνα ἥξουσιν καὶ προσκυνήσουσιν ἐνώπιον τῶν ποδῶν σου, καὶ γνῶσιν ὅτι ἐγὼ ἠγάπησά σε."
+        },
+        {
+          "ref": "Rev 3:10",
+          "greek": "ὅτι ἐτήρησας τὸν λόγον τῆς ὑπομονῆς μου, κἀγώ σε τηρήσω ἐκ τῆς ὥρας τοῦ πειρασμοῦ τῆς μελλούσης ἔρχεσθαι ἐπὶ τῆς οἰκουμένης ὅλης, πειράσαι τοὺς κατοικοῦντας ἐπὶ τῆς γῆς."
+        },
+        {
+          "ref": "Rev 3:11",
+          "greek": "ἔρχομαι ταχύ· κράτει ὃ ἔχεις, ἵνα μηδεὶς λάβῃ τὸν στέφανόν σου."
+        },
+        {
+          "ref": "Rev 3:12",
+          "greek": "Ὁ νικῶν, ποιήσω αὐτὸν στῦλον ἐν τῷ ναῷ τοῦ Θεοῦ μου, καὶ ἔξω οὐ μὴ ἐξέλθῃ ἔτι, καὶ γράψω ἐπ’ αὐτὸν τὸ ὄνομα τοῦ Θεοῦ μου καὶ τὸ ὄνομα τῆς πόλεως τοῦ Θεοῦ μου, τῆς καινῆς Ἱερουσαλὴμ ἡ καταβαίνουσα ἐκ τοῦ οὐρανοῦ ἀπὸ τοῦ Θεοῦ μου, καὶ τὸ ὄνομά μου τὸ καινόν."
+        },
+        {
+          "ref": "Rev 3:13",
+          "greek": "Ὁ ἔχων οὖς ἀκουσάτω τί τὸ Πνεῦμα λέγει ταῖς ἐκκλησίαις."
+        }
+      ],
+      "coding": "Reader-coded from complete letter, not inferred by automated absence of a word"
+    },
+    {
+      "position": 7,
+      "name": "Laodicea",
+      "span": "3:14-22",
+      "explicit_rebuke": true,
+      "rebuke_ref": "3:15-19",
+      "witnesses": [
+        {
+          "ref": "Rev 3:14",
+          "greek": "Καὶ τῷ ἀγγέλῳ τῆς ἐν Λαοδικίᾳ ἐκκλησίας γράψον Τάδε λέγει ὁ Ἀμήν, ὁ μάρτυς ὁ πιστὸς καὶ ἀληθινός, ἡ ἀρχὴ τῆς κτίσεως τοῦ Θεοῦ"
+        },
+        {
+          "ref": "Rev 3:15",
+          "greek": "Οἶδά σου τὰ ἔργα, ὅτι οὔτε ψυχρὸς εἶ οὔτε ζεστός. ὄφελον ψυχρὸς ἦς ἢ ζεστός."
+        },
+        {
+          "ref": "Rev 3:16",
+          "greek": "οὕτως, ὅτι χλιαρὸς εἶ, καὶ οὔτε ζεστὸς οὔτε ψυχρός, μέλλω σε ἐμέσαι ἐκ τοῦ στόματός μου."
+        },
+        {
+          "ref": "Rev 3:17",
+          "greek": "ὅτι λέγεις ὅτι Πλούσιός εἰμι καὶ πεπλούτηκα καὶ οὐδὲν χρείαν ἔχω, καὶ οὐκ οἶδας ὅτι σὺ εἶ ὁ ταλαίπωρος καὶ ἐλεεινὸς καὶ πτωχὸς καὶ τυφλὸς καὶ γυμνός,"
+        },
+        {
+          "ref": "Rev 3:18",
+          "greek": "συμβουλεύω σοι ἀγοράσαι παρ’ ἐμοῦ χρυσίον πεπυρωμένον ἐκ πυρὸς ἵνα πλουτήσῃς, καὶ ἱμάτια λευκὰ ἵνα περιβάλῃ καὶ μὴ φανερωθῇ ἡ αἰσχύνη τῆς γυμνότητός σου, καὶ κολλούριον ἐγχρῖσαι τοὺς ὀφθαλμούς σου ἵνα βλέπῃς."
+        },
+        {
+          "ref": "Rev 3:19",
+          "greek": "ἐγὼ ὅσους ἐὰν φιλῶ ἐλέγχω καὶ παιδεύω· ζήλευε οὖν καὶ μετανόησον."
+        },
+        {
+          "ref": "Rev 3:20",
+          "greek": "Ἰδοὺ ἕστηκα ἐπὶ τὴν θύραν καὶ κρούω· ἐάν τις ἀκούσῃ τῆς φωνῆς μου καὶ ἀνοίξῃ τὴν θύραν, εἰσελεύσομαι πρὸς αὐτὸν καὶ δειπνήσω μετ’ αὐτοῦ καὶ αὐτὸς μετ’ ἐμοῦ."
+        },
+        {
+          "ref": "Rev 3:21",
+          "greek": "Ὁ νικῶν δώσω αὐτῷ καθίσαι μετ’ ἐμοῦ ἐν τῷ θρόνῳ μου, ὡς κἀγὼ ἐνίκησα καὶ ἐκάθισα μετὰ τοῦ Πατρός μου ἐν τῷ θρόνῳ αὐτοῦ."
+        },
+        {
+          "ref": "Rev 3:22",
+          "greek": "Ὁ ἔχων οὖς ἀκουσάτω τί τὸ Πνεῦμα λέγει ταῖς ἐκκλησίαις."
+        }
+      ],
+      "coding": "Reader-coded from complete letter, not inferred by automated absence of a word"
+    }
+  ],
+  "symmetric_pairs": [
+    {
+      "positions": [
+        1,
+        7
+      ],
+      "names": [
+        "Ephesus",
+        "Laodicea"
+      ],
+      "both_without_explicit_rebuke": false
+    },
+    {
+      "positions": [
+        2,
+        6
+      ],
+      "names": [
+        "Smyrna",
+        "Philadelphia"
+      ],
+      "both_without_explicit_rebuke": true
+    },
+    {
+      "positions": [
+        3,
+        5
+      ],
+      "names": [
+        "Pergamum",
+        "Sardis"
+      ],
+      "both_without_explicit_rebuke": false
+    }
+  ],
+  "witness_review": {
+    "lampstands_churches": [
+      {
+        "ref": "Rev 1:20",
+        "greek": "τὸ μυστήριον τῶν ἑπτὰ ἀστέρων οὓς εἶδες ἐπὶ τῆς δεξιᾶς μου, καὶ τὰς ἑπτὰ λυχνίας τὰς χρυσᾶς· οἱ ἑπτὰ ἀστέρες ἄγγελοι τῶν ἑπτὰ ἐκκλησιῶν εἰσίν, καὶ αἱ λυχνίαι αἱ ἑπτὰ ἑπτὰ ἐκκλησίαι εἰσίν."
+      },
+      {
+        "ref": "Rev 2:5",
+        "greek": "μνημόνευε οὖν πόθεν πέπτωκες, καὶ μετανόησον καὶ τὰ πρῶτα ἔργα ποίησον· εἰ δὲ μή, ἔρχομαί σοι καὶ κινήσω τὴν λυχνίαν σου ἐκ τοῦ τόπου αὐτῆς, ἐὰν μὴ μετανοήσῃς."
+      },
+      {
+        "ref": "Rev 11:3",
+        "greek": "καὶ δώσω τοῖς δυσὶν μάρτυσίν μου, καὶ προφητεύσουσιν ἡμέρας χιλίας διακοσίας ἑξήκοντα περιβεβλημένοι σάκκους."
+      },
+      {
+        "ref": "Rev 11:4",
+        "greek": "Οὗτοί εἰσιν αἱ δύο ἐλαῖαι καὶ αἱ δύο λυχνίαι αἱ ἐνώπιον τοῦ Κυρίου τῆς γῆς ἑστῶτες."
+      }
+    ],
+    "common_fate": [
+      {
+        "ref": "Rev 11:5",
+        "greek": "καὶ εἴ τις αὐτοὺς θέλει ἀδικῆσαι, πῦρ ἐκπορεύεται ἐκ τοῦ στόματος αὐτῶν καὶ κατεσθίει τοὺς ἐχθροὺς αὐτῶν· καὶ εἴ τις θελήσῃ αὐτοὺς ἀδικῆσαι, οὕτως δεῖ αὐτὸν ἀποκτανθῆναι."
+      },
+      {
+        "ref": "Rev 11:7",
+        "greek": "καὶ ὅταν τελέσωσιν τὴν μαρτυρίαν αὐτῶν, τὸ θηρίον τὸ ἀναβαῖνον ἐκ τῆς ἀβύσσου ποιήσει μετ’ αὐτῶν πόλεμον καὶ νικήσει αὐτοὺς καὶ ἀποκτενεῖ αὐτούς."
+      },
+      {
+        "ref": "Rev 11:11",
+        "greek": "καὶ μετὰ τὰς τρεῖς ἡμέρας καὶ ἥμισυ πνεῦμα ζωῆς ἐκ τοῦ Θεοῦ εἰσῆλθεν ἐν αὐτοῖς, καὶ ἔστησαν ἐπὶ τοὺς πόδας αὐτῶν, καὶ φόβος μέγας ἐπέπεσεν ἐπὶ τοὺς θεωροῦντας αὐτούς."
+      },
+      {
+        "ref": "Rev 11:12",
+        "greek": "καὶ ἤκουσαν φωνῆς μεγάλης ἐκ τοῦ οὐρανοῦ λεγούσης αὐτοῖς Ἀνάβατε ὧδε· καὶ ἀνέβησαν εἰς τὸν οὐρανὸν ἐν τῇ νεφέλῃ, καὶ ἐθεώρησαν αὐτοὺς οἱ ἐχθροὶ αὐτῶν."
+      }
+    ],
+    "assessment": "The church/lampstand link makes a church-pair reading coherent, and Smyrna–Philadelphia is the sole symmetric pair with neither explicitly rebuked. Rev 11 does not name the churches or give the witnesses opposed individual fates: both have protective power, both are killed after completing testimony, both are raised and ascend. Different stages may combine protection and exposure; they do not assign one witness to each outcome.",
+    "upstream": "Zech 4 has one lampstand with seven lamps and two olive trees, explained as two anointed ones. Read in KJV English; no new LXX alignment. Revelation changes the lampstand count to two.",
+    "upstream_url": "https://www.biblegateway.com/passage/?search=Zechariah%204&version=KJV",
+    "limit": "Symmetry, lack of rebuke and the hostile-assembly formula were selected after seeing this pair. No random-pair p-value is justified. Two lamps do not by themselves identify those two churches or establish opposite treatments in James."
+  },
+  "rival_controls": [
+    {
+      "refs": [
+        "Rev 19:10",
+        "Rev 22:8-9"
+      ],
+      "witnesses": [
+        {
+          "ref": "Rev 19:10",
+          "greek": "καὶ ἔπεσα ἔμπροσθεν τῶν ποδῶν αὐτοῦ προσκυνῆσαι αὐτῷ. καὶ λέγει μοι Ὅρα μή· σύνδουλός σού εἰμι καὶ τῶν ἀδελφῶν σου τῶν ἐχόντων τὴν μαρτυρίαν Ἰησοῦ· τῷ Θεῷ προσκύνησον· ἡ γὰρ μαρτυρία Ἰησοῦ ἐστιν τὸ πνεῦμα τῆς προφητείας."
+        },
+        {
+          "ref": "Rev 22:8",
+          "greek": "Κἀγὼ Ἰωάνης ὁ ἀκούων καὶ βλέπων ταῦτα. καὶ ὅτε ἤκουσα καὶ ἔβλεψα, ἔπεσα προσκυνῆσαι ἔμπροσθεν τῶν ποδῶν τοῦ ἀγγέλου τοῦ δεικνύοντός μοι ταῦτα."
+        },
+        {
+          "ref": "Rev 22:9",
+          "greek": "καὶ λέγει μοι Ὅρα μή· σύνδουλός σού εἰμι καὶ τῶν ἀδελφῶν σου τῶν προφητῶν καὶ τῶν τηρούντων τοὺς λόγους τοῦ βιβλίου τούτου· τῷ Θεῷ προσκύνησον."
+        }
+      ],
+      "role": "Feet/prostration scenes are already negatively evaluated elsewhere in Revelation; Philadelphia cannot be the exclusive source from feet plus negative treatment alone."
+    },
+    {
+      "refs": [
+        "Rev 2:26-27",
+        "Rev 3:21"
+      ],
+      "witnesses": [
+        {
+          "ref": "Rev 2:26",
+          "greek": "Καὶ ὁ νικῶν καὶ ὁ τηρῶν ἄχρι τέλους τὰ ἔργα μου, δώσω αὐτῷ ἐξουσίαν ἐπὶ τῶν ἐθνῶν,"
+        },
+        {
+          "ref": "Rev 2:27",
+          "greek": "καὶ ποιμανεῖ αὐτοὺς ἐν ῥάβδῳ σιδηρᾷ, ὡς τὰ σκεύη τὰ κεραμικὰ συντρίβεται,"
+        },
+        {
+          "ref": "Rev 3:21",
+          "greek": "Ὁ νικῶν δώσω αὐτῷ καθίσαι μετ’ ἐμοῦ ἐν τῷ θρόνῳ μου, ὡς κἀγὼ ἐνίκησα καὶ ἐκάθισα μετὰ τοῦ Πατρός μου ἐν τῷ θρόνῳ αὐτοῦ."
+        }
+      ],
+      "role": "Authority and exalted seating are also promised at Thyatira and Laodicea; generic hierarchy does not isolate Philadelphia."
+    },
+    {
+      "refs": [
+        "John 17:6",
+        "John 17:11-15",
+        "1Tim 5:22",
+        "Jude 1:21"
+      ],
+      "witnesses": [
+        {
+          "ref": "John 17:6",
+          "greek": "Ἐφανέρωσά σου τὸ ὄνομα τοῖς ἀνθρώποις οὓς ἔδωκάς μοι ἐκ τοῦ κόσμου. σοὶ ἦσαν κἀμοὶ αὐτοὺς ἔδωκας, καὶ τὸν λόγον σου τετήρηκαν."
+        },
+        {
+          "ref": "John 17:11",
+          "greek": "καὶ οὐκέτι εἰμὶ ἐν τῷ κόσμῳ, καὶ αὐτοὶ ἐν τῷ κόσμῳ εἰσίν, κἀγὼ πρὸς σὲ ἔρχομαι. Πάτερ ἅγιε, τήρησον αὐτοὺς ἐν τῷ ὀνόματί σου ᾧ δέδωκάς μοι, ἵνα ὦσιν ἓν καθὼς ἡμεῖς."
+        },
+        {
+          "ref": "John 17:12",
+          "greek": "ὅτε ἤμην μετ’ αὐτῶν, ἐγὼ ἐτήρουν αὐτοὺς ἐν τῷ ὀνόματί σου ᾧ δέδωκάς μοι, καὶ ἐφύλαξα, καὶ οὐδεὶς ἐξ αὐτῶν ἀπώλετο εἰ μὴ ὁ υἱὸς τῆς ἀπωλείας, ἵνα ἡ γραφὴ πληρωθῇ."
+        },
+        {
+          "ref": "John 17:13",
+          "greek": "νῦν δὲ πρὸς σὲ ἔρχομαι, καὶ ταῦτα λαλῶ ἐν τῷ κόσμῳ ἵνα ἔχωσιν τὴν χαρὰν τὴν ἐμὴν πεπληρωμένην ἐν ἑαυτοῖς."
+        },
+        {
+          "ref": "John 17:14",
+          "greek": "ἐγὼ δέδωκα αὐτοῖς τὸν λόγον σου, καὶ ὁ κόσμος ἐμίσησεν αὐτούς, ὅτι οὐκ εἰσὶν ἐκ τοῦ κόσμου καθὼς ἐγὼ οὐκ εἰμὶ ἐκ τοῦ κόσμου."
+        },
+        {
+          "ref": "John 17:15",
+          "greek": "οὐκ ἐρωτῶ ἵνα ἄρῃς αὐτοὺς ἐκ τοῦ κόσμου, ἀλλ’ ἵνα τηρήσῃς αὐτοὺς ἐκ τοῦ πονηροῦ."
+        },
+        {
+          "ref": "1Tim 5:22",
+          "greek": "Χεῖρας ταχέως μηδενὶ ἐπιτίθει, μηδὲ κοινώνει ἁμαρτίαις ἀλλοτρίαις· σεαυτὸν ἁγνὸν τήρει."
+        },
+        {
+          "ref": "Jude 1:21",
+          "greek": "ἑαυτοὺς ἐν ἀγάπῃ Θεοῦ τηρήσατε, προσδεχόμενοι τὸ ἔλεος τοῦ Κυρίου ἡμῶν Ἰησοῦ Χριστοῦ εἰς ζωὴν αἰώνιον."
+        }
+      ],
+      "role": "Word/keeping/world and reflexive protection have other direct NT witnesses."
+    },
+    {
+      "refs": [
+        "Rev 11:6",
+        "Jas 5:17-18"
+      ],
+      "witnesses": [
+        {
+          "ref": "Rev 11:6",
+          "greek": "οὗτοι ἔχουσιν τὴν ἐξουσίαν κλεῖσαι τὸν οὐρανόν, ἵνα μὴ ὑετὸς βρέχῃ τὰς ἡμέρας τῆς προφητείας αὐτῶν, καὶ ἐξουσίαν ἔχουσιν ἐπὶ τῶν ὑδάτων στρέφειν αὐτὰ εἰς αἷμα καὶ πατάξαι τὴν γῆν ἐν πάσῃ πληγῇ ὁσάκις ἐὰν θελήσωσιν."
+        },
+        {
+          "ref": "Jas 5:17",
+          "greek": "Ἠλείας ἄνθρωπος ἦν ὁμοιοπαθὴς ἡμῖν, καὶ προσευχῇ προσηύξατο τοῦ μὴ βρέξαι, καὶ οὐκ ἔβρεξεν ἐπὶ τῆς γῆς ἐνιαυτοὺς τρεῖς καὶ μῆνας ἕξ·"
+        },
+        {
+          "ref": "Jas 5:18",
+          "greek": "καὶ πάλιν προσηύξατο, καὶ ὁ οὐρανὸς ὑετὸν ἔδωκεν καὶ ἡ γῆ ἐβλάστησεν τὸν καρπὸν αὐτῆς."
+        }
+      ],
+      "role": "James and the witness scene share prophetic drought material; this does not name Smyrna or Philadelphia as those witnesses."
+    }
+  ],
+  "external_scripture_controls": [
+    {
+      "ref": "Lev 19:15-18",
+      "url": "https://www.biblegateway.com/passage/?search=Leviticus%2019%3A15-18&version=KJV",
+      "consultation": "KJV English consulted; Jas 2:8 Greek read; no new LXX alignment",
+      "relevance": "Poor/powerful impartial judgment and neighbor-love occur together upstream. This can coexist with a proposed Philadelphia spatial contribution; it prevents treating the whole social scene as exclusively explained by Philadelphia."
+    }
+  ],
+  "outcome": {
+    "local_differential_scene": "plausible candidate in Jas 2:2-7, with actor-alignment limits",
+    "uniform_letter_polarity": "not established; crown, lowly favor, name and love do not supply a repeated opposite treatment",
+    "two_witness_identification": "coherent church-pair hypothesis, underdetermined by the checked text",
+    "historical_direction": "not tested",
+    "next_discriminating_work": "Find and independently evaluate another source-specific Philadelphia scene reversal beside retained Smyrna material; compare alternative Revelation scenes under the same semantic description."
+  },
+  "counts_note": "Ten disclosed audit cases, not ten independent observations or ten accepted mappings. No registry totals are incremented."
+}
