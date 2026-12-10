@@ -10,7 +10,7 @@ The letters are made by reading. Paul's prose is a tissue of rewritten Septuagin
 
 A seeded comparison measures the separation in one standard reader, Alford's *Greek Testament*. Where Paul's sentence marks a source, Alford's notes read a reader in 13 of 13. Where it says revelation, they read an experience in 11 of 14. That is one commentator, coded by one reader. The strongest recent rival makes the same split in one sentence: the phrase that names an experience in Paul names a text in John (Frankfurter 2024). The experience comes from Acts, which narrates the letters as the Gospels narrate Revelation. It is read back into Galatians, along with the chronology that fixes the order.
 
-The asymmetry has a second end. Revelation is granted its reading of the scriptures, at the densest rate in the New Testament, and denied any reading of the letters, whose shared items are put down to common idiom. A late Revelation that held the letters would be a synthesis that, for these sources alone, stopped compressing. Remove the asymmetry at both ends and Revelation last no longer makes sense. By far the most plausible reading is that Revelation develops the forms from visible scriptural antecedents and the letters adapt them disparately, each taking a part. The article also sets out the genre the standing account assumes. It reports what its instruments could and could not measure. With the possibility of a book admitted, the simplest account of what we have is Revelation first, as a book in largely its present form. Revelation as a later synthesis is the rival, and it owes an account of the same configurations.
+The asymmetry has a second end. Revelation is granted its reading of the scriptures and denied any reading of the letters, whose shared items are put down to common idiom. A late Revelation that held the letters would be a synthesis that, for these sources alone, stopped compressing. Remove the asymmetry at both ends and Revelation last no longer makes sense. By far the most plausible reading is that Revelation develops the forms from visible scriptural antecedents and the letters adapt them disparately, each taking a part. The article also sets out the genre the standing account assumes. It reports what its instruments could and could not measure. With the possibility of a book admitted, the simplest account of what we have is Revelation first, as a book in largely its present form. Revelation as a later synthesis is the rival, and it owes an account of the same configurations.
 
 ## 0. The standing account, stated first and in full
 
@@ -30,9 +30,15 @@ That is the account weighed here, in its best form and with its best evidence: G
 
 1.1. **Paul writes by rewriting.** Every reader grants this. When Paul argues from Abraham (Rom 4; Gal 3–4), from Moses' veil (2 Cor 3), from the wilderness (1 Cor 10), or from a chain of Psalms (Rom 3:10–18), he is reading books and transforming them. Nobody asks him to say "I am working from Genesis" before the reading is admitted. The Septuagint passage he rewrites is the ancestor of his sentence. Where he says nothing about it, the commentaries supply it.
 
-1.2. **How much of Paul that is.** The rewriting can be measured only from below. STRATUM-02 matches each verse of the letters against every verse of the Septuagint (Swete) by shared rare word pairs. Aeschines' speeches, cut into pieces of the same lengths, are the null; they match at 1.1%. At that rate the instrument flags 175 of Paul's 2,031 verses. Romans leads with 64, then Ephesians 22, 1 Corinthians 21, Galatians 14 and 2 Corinthians 12. Even among the verses where Paul announces a quotation, it finds only about two in five. Rewriting that transforms the wording, or follows the narrative without it, passes under it: Abraham, Adam, Hagar and Sarah, the veil, the wilderness. So the stratum is larger than 175 verses by a factor the instrument cannot state. Within two verses of a word for writing, reading or revelation lies a quarter of Paul's text. Counting the hidden-and-disclosed vocabulary (μυστήριον, φανερόω, ἀποκρύπτω, γνωρίζω), it is a third.
+1.2. **How much of Paul that is.** The letters are built from the writings whole cloth. The way to see that is to take a letter and track down its references, at two levels (`GALATIANS-TRACE.md`). One level is the episode a span recomposes, which gives the span its sequence, roles and setting. The other is the borrowing inside it. Galatians 1 is four units:
+- 1:1–5 recomposes Revelation's opening (a relation, §2.6) with the sent prophet.
+- 1:6–10 recomposes the apostasy at Sinai and the law of the prophet who leads astray (Exod 32; Deut 13).
+- 1:11–12 names Revelation's incipit.
+- 1:13–24 recomposes Elijah's zeal and journey (3 Kgdms 18:40–19:18) joined to the servant's and the prophet's call (Isa 49:1–6; Jer 1:5).
 
-1.3. **What the reading finds without being told.** Unannounced rewriting turns up wherever the instrument looks:
+Every verse of the chapter lies inside one of them. A chapter built on an episode is a recomposition for its whole length, including the verses that carry none of its words. String matching cannot see this. An instrument built on shared word pairs (STRATUM-02) found one borrowing in the chapter, the doxology, and none of the units. It finds only about two in five even of the verses where Paul announces a quotation. Its counts measure the near-verbatim edge of the writing, and this paper places no weight on them.
+
+1.3. **Unannounced rewriting, in other letters.** A few instances, each checked in the seated texts:
 - Rom 2:6 rewrites Ps 61:13.
 - Eph 2:17 rewrites Isa 57:19.
 - 2 Th 1:9 rewrites Isa 2:10.
@@ -54,6 +60,7 @@ That is the account weighed here, in its best form and with its best evidence: G
 - **2 Cor 3:14–16.** The veil lies ἐπὶ τῇ ἀναγνώσει τῆς παλαιᾶς διαθήκης, μὴ ἀνακαλυπτόμενον. Whenever Moses is read, a veil lies on the heart. Unveiling happens at the reading of a book or does not happen.
 - **2 Th 2:2–8.** The readers are not to be shaken μήτε διὰ πνεύματος μήτε διὰ λόγου μήτε δι' ἐπιστολῆς ὡς δι' ἡμῶν. Spirit, word and letter are named as parallel channels, and the letter can be forged. The lawless one is then ἀποκαλυφθῇ, and the Lord slays him τῷ πνεύματι τοῦ στόματος αὐτοῦ: Isa 11:4, and the weapon that comes from the mouth of Revelation's rider (Rev 19:15, 21).
 - **1 Pet 1:10–12.** The prophets searched and inquired (ἐξεζήτησαν καὶ ἐξηραύνησαν), and it was revealed to them (ἀπεκαλύφθη) that they served those now addressed.
+- **Rom 11:2–4.** ἐν Ἠλίᾳ τί λέγει ἡ γραφή … ἀλλὰ τί λέγει αὐτῷ ὁ χρηματισμός. God's answer to Elijah at Horeb is "the oracle", and Paul introduces it as what the scripture says. For Paul, a divine word given to a prophet is a written text.
 - **1 Cor 14:37.** ἃ γράφω ὑμῖν ὅτι κυρίου ἐστὶν ἐντολή: what is written is the Lord's command, addressed to anyone who counts as a prophet or a spiritual person.
 
 At each of these the standing account has to hold revelation apart from the writing in its own sentence. Nothing in the sentence does that work.
@@ -170,6 +177,14 @@ These are the operations of a narrative made from a text. They are visible becau
 
 4.3. **The conversion.** Gal 1:13–17 gives a sequence: persecution; ὅτε δὲ εὐδόκησεν … ἀποκαλύψαι τὸν υἱὸν αὐτοῦ ἐν ἐμοί; no consultation; not to Jerusalem; Arabia; back to Damascus. It has an event clause and no scene: no road, light, voice, fall, blindness, or Ananias. Acts tells the conversion three times (9, 22, 26), the tellings differing in who saw and who heard. It adds a trance in the Temple (22:17) and drops Arabia. Alford's note on Gal 1:16 supplies "the road to Damascus" and "the instrumentality of Ananias". Both come from Acts, and neither is in Galatians.
 
+What Galatians does have is a recomposition (`GALATIANS-TRACE.md`). Its template is Elijah's zeal and journey, 3 Kingdoms 18:40–19:18:
+- the zealot who kills for the law (18:40), with Phinehas and Mattathias behind him (Num 25:11; 1 Macc 2:26–27, 58);
+- the flight to the mountain of the law;
+- the command to return "to the wilderness of Damascus" (19:15, ἀνάστρεφε … ἐρήμου Δαμασκοῦ; Gal 1:17, πάλιν ὑπέστρεψα εἰς Δαμασκόν);
+- then Syria (19:15; Gal 1:21).
+
+Paul quotes the same chapter by name at Rom 11:2–4 (ἐν Ἠλίᾳ τί λέγει ἡ γραφή). Set apart ἐκ κοιλίας μητρός μου and called is Isa 49:1 and Jer 1:5. Sent so that he might proclaim among the nations is Isa 49:6 and Jer 1:5. The journey to Arabia is Elijah's to Horeb (3 Kgdms 19:8), and Paul himself says Sinai is in Arabia (Gal 4:25). "They glorified God in me" is Isa 49:3, ἐν σοὶ ἐνδοξασθήσομαι. The passage read as Paul's experience is built whole cloth from the writings and told in the first person. Damascus, which Acts makes the place of the vision, is in the template as the place of return. Alford's margin at 1:15 has "see Jer. i. 5" (vol. 3, line 7747). His note gives the verse to Damascus.
+
 4.4. **The chronology comes the same way.** The order that makes a book called Ἀποκάλυψις Ἰησοῦ Χριστοῦ unavailable to Paul rests on the Gallio chain. The stone dates the proconsul. Acts places Paul before him. An itinerary from Acts 17–18 joins the letter to that visit (*Revelation First: Literary Genealogy and the Missing Ancestors of the Epistles*, #1735, §II). So the experience reading of Gal 1:12 and the chronology that forbids the citation reading enter the letters through the same narrative.
 
 ## 5. The genre the standing account assumes
@@ -211,7 +226,7 @@ On Revelation first the same facts have one shape. A book that dispatches a visi
 
 ## 6. The other end: Revelation as a reader
 
-6.1. **Reading granted.** No reader denies Revelation its books. The commentaries trace its throne to Ezekiel 1 and Isaiah 6, its beasts to Daniel 7, its measured temple to Ezekiel 40–48, its plagues to Exodus, its fallen city to Ezekiel 26–28 and Jeremiah 50–51, and its new creation to Isaiah 65–66 (#1735, §I, with Bauckham and Beale). The same instrument that measured Paul's stratum measures Revelation's. At the 1% null, 80 of its 405 verses share two or more rare word pairs with a single Septuagint verse: 20%, against Paul's 9% and the catholic letters' and Hebrews' 17%. At three pairs Revelation falls to 7 verses (2%) and Paul stands at 56 (3%). Revelation carries Septuagint wording in a fifth of its verses and rarely carries it at length. It reads by compressing and recombining. Its seven are built wholly from Septuagint parts the Septuagint keeps apart (§5.2). By the standing account's own reading, Revelation is the most densely reading-mediated book in the New Testament.
+6.1. **Reading granted.** No reader denies Revelation its books. The commentaries trace its throne to Ezekiel 1 and Isaiah 6, its beasts to Daniel 7, its measured temple to Ezekiel 40–48, its plagues to Exodus, its fallen city to Ezekiel 26–28 and Jeremiah 50–51, and its new creation to Isaiah 65–66 (#1735, §I, with Bauckham and Beale). It reads by compressing and recombining. Its seven are built wholly from Septuagint parts the Septuagint keeps apart (§5.2). By the standing account's own reading, Revelation is a reader of the scriptures throughout.
 
 6.2. **Reading withheld.** In its common form the standing account allows reading in neither direction between Revelation and the letters. The letters may not read Revelation: their ἀποκάλυψις is experience (§§2–4). Revelation may not read the letters either. Where it shares their wording, the account says common idiom, liturgy, oral tradition (§0.4). Frankfurter's form admits a relation and gives it a direction, Paul to John. It still keeps both ends. The shared phrase is an experience in Paul and a text in John. And John need not have read Galatians, because the phrase could have travelled "apart from actual letters". The function of the phrase is assigned by side, and the reading between the two is withheld even where the relation is granted. The two corpora are each granted the Septuagint and kept from each other. This is the other end of the asymmetry. Reading mediation is withheld at the letters' end where they name revelation, and at Revelation's end where it meets the letters. That is the work that keeps the two apart.
 
@@ -288,7 +303,7 @@ Each takes a different part. None takes the whole. Each returns to the scripture
 - discounts an opening that runs Revelation's in order, doxology included;
 - imports its scenes and its chronology from Acts;
 - treats the frame, the greeting and the commission as Revelation's borrowings, and the seven's wholly different form as coincidence;
-- grants Revelation its reading of the scriptures at the densest rate in the New Testament, and withholds any reading between Revelation and the letters, putting exact and rare shared items down to idiom;
+- grants Revelation its reading of the scriptures, and withholds any reading between Revelation and the letters, putting exact and rare shared items down to idiom;
 - or, granting Revelation the letters, makes it a synthesis that, for these sources alone, stopped compressing.
 
 Each piece is defensible alone. Together they are one decision, repeated at both ends of the relation: the possibility that the letters read a book called Ἀποκάλυψις Ἰησοῦ Χριστοῦ is excluded before the loci are read.
@@ -311,7 +326,8 @@ Conventional chronology gains it nothing, since the chronology is drawn from the
 
 All files are in `unfolding/notebook/work/custody/` of revelationfirst-com. Notebook rows are §5.19bn–5.19cp of `CUSTODY-RELATIONS.md`.
 - `paper/CENSUS.md`, `census.py`: every revelation in the twenty-one letters (MACULA, Nestle 1904).
-- `paper/STRATUM.md`, `lxxstratum2.py`, `stratum.py`: the reading stratum (Swete Septuagint; Aeschines null).
+- `paper/GALATIANS-TRACE.md`: the letter's references tracked down by reading, verse by verse (chapter 1 done).
+- `paper/STRATUM.md`, `lxxstratum2.py`, `stratum.py`: string-matching instruments, kept as a record of what they cannot see; not used as evidence.
 - `paper/control/`: CONTROL-01 (keyword codes; could not see the separation) and CONTROL-02 (reading; sealed at f628e18).
 - `letters/`: the Septuagint's letters, LETTERS-01 to 03, OWN-PART-01, HUB-01, CMP-01.
 - `blind/`, `perg/`: BLIND-01, RECOVER-01, PERG-01, SEVEN-01.
