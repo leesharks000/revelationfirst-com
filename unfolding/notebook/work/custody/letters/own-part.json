@@ -1,0 +1,341 @@
+{
+ "design": "OWN-PART-01 (custody 5.19cc; queue 55) — where the Septuagint carries the seven's own part, outside its documents.",
+ "window": 7,
+ "windows": [
+  {
+   "book": "Ἀριθμοί",
+   "start": "14:22",
+   "end": "14:28",
+   "i": 525,
+   "own": 2,
+   "full": 4,
+   "slots": [
+    "TADE",
+    "REPENT",
+    "HEAR",
+    "PROMISE"
+   ]
+  },
+  {
+   "book": "Βασιλειῶν_Αʹ",
+   "start": "18:14",
+   "end": "18:23",
+   "i": 439,
+   "own": 2,
+   "full": 4,
+   "slots": [
+    "KNOW",
+    "HEAR",
+    "PROMISE",
+    "THREAT"
+   ]
+  },
+  {
+   "book": "Παραλειπομένων_Βʹ",
+   "start": "18:23",
+   "end": "18:29",
+   "i": 367,
+   "own": 2,
+   "full": 4,
+   "slots": [
+    "TADE",
+    "REPENT",
+    "HEAR",
+    "THREAT"
+   ]
+  },
+  {
+   "book": "Ἀμώς",
+   "start": "8:1",
+   "end": "8:7",
+   "i": 117,
+   "own": 2,
+   "full": 4,
+   "slots": [
+    "TADE",
+    "WORKS",
+    "HEAR",
+    "CONQUER"
+   ]
+  },
+  {
+   "book": "Ἱερεμίας",
+   "start": "6:4",
+   "end": "6:10",
+   "i": 143,
+   "own": 2,
+   "full": 4,
+   "slots": [
+    "TADE",
+    "REPENT",
+    "HEAR",
+    "THREAT"
+   ]
+  },
+  {
+   "book": "Ἱερεμίας",
+   "start": "8:4",
+   "end": "8:10",
+   "i": 205,
+   "own": 2,
+   "full": 4,
+   "slots": [
+    "TADE",
+    "REPENT",
+    "HEAR",
+    "PROMISE"
+   ]
+  },
+  {
+   "book": "Βαρούχ",
+   "start": "2:29",
+   "end": "2:35",
+   "i": 50,
+   "own": 2,
+   "full": 4,
+   "slots": [
+    "KNOW",
+    "HEAR",
+    "PROMISE",
+    "THREAT"
+   ]
+  },
+  {
+   "book": "Γένεσις",
+   "start": "20:5",
+   "end": "20:11",
+   "i": 494,
+   "own": 2,
+   "full": 3,
+   "slots": [
+    "KNOW",
+    "HEAR",
+    "THREAT"
+   ]
+  },
+  {
+   "book": "Δευτερονόμιον",
+   "start": "31:27",
+   "end": "32:4",
+   "i": 851,
+   "own": 2,
+   "full": 3,
+   "slots": [
+    "KNOW",
+    "WORKS",
+    "HEAR"
+   ]
+  },
+  {
+   "book": "Παραλειπομένων_Βʹ",
+   "start": "28:6",
+   "end": "28:12",
+   "i": 570,
+   "own": 2,
+   "full": 3,
+   "slots": [
+    "REPENT",
+    "HEAR",
+    "THREAT"
+   ]
+  },
+  {
+   "book": "Ἰώβ",
+   "start": "13:16",
+   "end": "13:22",
+   "i": 301,
+   "own": 2,
+   "full": 3,
+   "slots": [
+    "KNOW",
+    "HEAR",
+    "PROMISE"
+   ]
+  },
+  {
+   "book": "Ἀμώς",
+   "start": "2:12",
+   "end": "3:2",
+   "i": 26,
+   "own": 2,
+   "full": 3,
+   "slots": [
+    "TADE",
+    "KNOW",
+    "HEAR"
+   ]
+  },
+  {
+   "book": "Ἰωνᾶς",
+   "start": "3:6",
+   "end": "4:2",
+   "i": 32,
+   "own": 2,
+   "full": 3,
+   "slots": [
+    "KNOW",
+    "WORKS",
+    "REPENT"
+   ]
+  },
+  {
+   "book": "Ἠσαΐας",
+   "start": "48:5",
+   "end": "48:11",
+   "i": 954,
+   "own": 2,
+   "full": 3,
+   "slots": [
+    "KNOW",
+    "HEAR",
+    "PROMISE"
+   ]
+  },
+  {
+   "book": "Ἠσαΐας",
+   "start": "50:1",
+   "end": "50:7",
+   "i": 997,
+   "own": 2,
+   "full": 3,
+   "slots": [
+    "TADE",
+    "KNOW",
+    "HEAR"
+   ]
+  },
+  {
+   "book": "Ἱερεμίας",
+   "start": "10:22",
+   "end": "11:3",
+   "i": 266,
+   "own": 2,
+   "full": 3,
+   "slots": [
+    "TADE",
+    "KNOW",
+    "HEAR"
+   ]
+  },
+  {
+   "book": "Γένεσις",
+   "start": "48:18",
+   "end": "49:2",
+   "i": 1459,
+   "own": 2,
+   "full": 2,
+   "slots": [
+    "KNOW",
+    "HEAR"
+   ]
+  },
+  {
+   "book": "Παραλειπομένων_Αʹ",
+   "start": "29:11",
+   "end": "29:17",
+   "i": 902,
+   "own": 2,
+   "full": 2,
+   "slots": [
+    "KNOW",
+    "CONQUER"
+   ]
+  },
+  {
+   "book": "Ψαλμοί",
+   "start": "7:7",
+   "end": "7:13",
+   "i": 66,
+   "own": 2,
+   "full": 2,
+   "slots": [
+    "KNOW",
+    "REPENT"
+   ]
+  },
+  {
+   "book": "Ἰώβ",
+   "start": "12:25",
+   "end": "13:6",
+   "i": 285,
+   "own": 2,
+   "full": 2,
+   "slots": [
+    "KNOW",
+    "HEAR"
+   ]
+  },
+  {
+   "book": "Ἰώβ",
+   "start": "32:4",
+   "end": "32:10",
+   "i": 765,
+   "own": 2,
+   "full": 2,
+   "slots": [
+    "KNOW",
+    "HEAR"
+   ]
+  },
+  {
+   "book": "Ὡσηέ",
+   "start": "4:16",
+   "end": "5:3",
+   "i": 54,
+   "own": 2,
+   "full": 2,
+   "slots": [
+    "KNOW",
+    "HEAR"
+   ]
+  },
+  {
+   "book": "Ἠσαΐας",
+   "start": "34:15",
+   "end": "35:5",
+   "i": 659,
+   "own": 2,
+   "full": 2,
+   "slots": [
+    "HEAR",
+    "CONQUER"
+   ]
+  },
+  {
+   "book": "Ἠσαΐας",
+   "start": "46:6",
+   "end": "46:12",
+   "i": 928,
+   "own": 2,
+   "full": 2,
+   "slots": [
+    "REPENT",
+    "HEAR"
+   ]
+  },
+  {
+   "book": "Θρῆνοι",
+   "start": "1:12",
+   "end": "1:18",
+   "i": 11,
+   "own": 2,
+   "full": 2,
+   "slots": [
+    "REPENT",
+    "HEAR"
+   ]
+  },
+  {
+   "book": "Ἰεζεκιήλ",
+   "start": "18:24",
+   "end": "18:30",
+   "i": 402,
+   "own": 2,
+   "full": 2,
+   "slots": [
+    "REPENT",
+    "HEAR"
+   ]
+  }
+ ]
+}
