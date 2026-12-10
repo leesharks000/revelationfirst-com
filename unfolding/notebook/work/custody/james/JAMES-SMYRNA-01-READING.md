@@ -4,6 +4,8 @@ JAMES-SMYRNA-01 · 9 December 2026 · exploratory reading review · v0.1
 
 [James unfolding](/unfolding/james/) · [Witnessed readings and continuous inventory](JAMES-SMYRNA-01.json) · [Reproduction script](james_smyrna01.py)
 
+Follow-up: [James and Philadelphia — what changes polarity?](JAMES-PHILADELPHIA-01-READING.md), with separate treatment of feet/status, keeping/world, preserved values and unfilled material.
+
 **Provisional formulation: James has a concentrated Smyrna connection, organized around testing, the promise of life, and the poor who are rich. Its other relations range across Revelation.** This permits James–Smyrna as a working eastern branch without requiring every part of James to come from that address. It does not establish an exclusive assignment or chronological direction.
 
 This reviews the existing James unfolding, including its November expansion beyond Smyrna. It records 11 Smyrna readings, 11 wider readings, and two new candidates. These are reader judgments with printed Greek witnesses, retained relations, changed agents/functions, and limits. They are not 24 independent experimental observations. Existing readings are not newly discovered or independently replicated here.
