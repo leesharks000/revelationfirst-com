@@ -24,7 +24,7 @@ This is a vision of the Testament as Revelation draws it. It walks through the b
 
 Look again at the two pages in the middle. The right-hand page is Revelation's first page, and it reads left to right. The left-hand page is Revelation's first page too, and it reads right to left, every letter turned as in a mirror. Each leaf carries one page on both its faces, plain on one and mirrored on the other, as if the ink had gone through the leaf. Turn the left page over to the right, and its other face reads left to right. Turn the right page over to the left, and its other face reads right to left.
 
-So the west comes in mirror, from the middle out, read right to left with the leaves turned to the right. The east comes plain, read left to right with the leaves turned to the left. The words keep their order on every face. Only the way they run is turned.[^1]
+So Revelation is printed twice, once toward each front: a mirror image of itself, spreading out from the middle. Around it, further out, the west has Paul's seven, then Luke and Mark; the east has the letters by name and the open seats, then Matthew and John. The west comes in mirror, read right to left with the leaves turned to the right. The east comes plain, read left to right with the leaves turned to the left. The words keep their order on every face. Only the way they run is turned.[^1]
 
 0.6. Now lift the middle leaf. Under it, sewn into the same spine, there is a smaller book: *Thomas*.
 
@@ -38,7 +38,7 @@ So the west comes in mirror, from the middle out, read right to left with the le
 
 ![Plate 1b. The ink through the leaf.](vision/plate-1b-the-ink-through-the-leaf.svg)
 
-*Plate 1b. The ink through the leaf. The middle opening: Revelation's first page on the right, plain, and on the left the same page in mirror. Below, a leaf turned either way: in the west the mirrored faces run outward from the middle, in the east the plain. Text of Rev 1:1–3 after Nestle 1904.*
+*Plate 1b. The ink through the leaf. Revelation is printed twice, once toward each front. The middle opening: its first page on the right, plain, and on the left the same page in mirror. Below, a leaf turned either way: in the west the mirrored faces run outward from the middle, in the east the plain. Text of Rev 1:1–3 after Nestle 1904.*
 
 ---
 
