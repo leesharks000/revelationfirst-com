@@ -1,0 +1,1672 @@
+{
+  "id": "JAMES-SMYRNA-01",
+  "version": "0.1",
+  "date": "2026-12-09",
+  "genre": "exploratory witnessed reading and reproducible surface-text audit",
+  "origin": "Existing James derivation reviewed by ChatGPT at Lee Sharks’s request; N01/N02 are new candidate readings.",
+  "standing": "Not sealed; not an independent replication; no LINKS run, statistical mapping rank or chronological direction result.",
+  "evidence_contract": {
+    "reading": [
+      "lexical",
+      "paired concepts",
+      "agency",
+      "polarity",
+      "function",
+      "speech act",
+      "distribution across spans"
+    ],
+    "automatic_audit": [
+      "literal phrase",
+      "explicit surface-form substring predicates"
+    ],
+    "separation": "Automatic literal hits verify wording only. They neither discover nor validate the reader’s relational/transform judgments.",
+    "span": "Variable spans including discontinuous James addresses; pericope inventory is bookkeeping, not an admissibility boundary.",
+    "selection": "Retrospective inspection of existing supplied matches plus two new proposals; no controlled discovery estimate."
+  },
+  "provenance": {
+    "revelationfirst_commit": "20c28c08789d1e5a5791b21a27a7fbfd4da37fa1",
+    "corpus_commit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+    "derivation": {
+      "path": "unfolding/james/derivation.json",
+      "sha256": "f936fbcbe1efe3fb9ea927c66532f5c9de8d712392fc182bcceafd8e0b22fdb4"
+    },
+    "corpus_files": [
+      {
+        "file": "1Cor.txt",
+        "sha256": "4429f233e5eb600a7e6347534631c336992a31b3ede37053bf903844ca6a5ba6",
+        "bytes": 84567,
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/1Cor.txt"
+      },
+      {
+        "file": "1John.txt",
+        "sha256": "268f44abbc0244ae3acc117ac42b3810e0c0a9e3e1c4b213015fa3995dab88ad",
+        "bytes": 24803,
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/1John.txt"
+      },
+      {
+        "file": "1Pet.txt",
+        "sha256": "f1d88103d15130248883dc87ca4757bcde2ea6d593bc10415065b5a22f1b64c2",
+        "bytes": 22640,
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/1Pet.txt"
+      },
+      {
+        "file": "1Thess.txt",
+        "sha256": "cb98ca45294a71be1d7e7e4bdff9ec8f36bfe4908306818d53b60d612d4cfab2",
+        "bytes": 19055,
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/1Thess.txt"
+      },
+      {
+        "file": "1Tim.txt",
+        "sha256": "ff041fff90375088c91e1908a1534389ef8713f2c4618f54d27dd26c94156083",
+        "bytes": 22088,
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/1Tim.txt"
+      },
+      {
+        "file": "2Cor.txt",
+        "sha256": "ba64813f8e23987cefcbf5c145c4d3ce86687207d678926082cedd63ee7cde3f",
+        "bytes": 56774,
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/2Cor.txt"
+      },
+      {
+        "file": "2John.txt",
+        "sha256": "cc907455f38a94a031905edbcdf7c989989fe9a6f8056848e33579fbb9122c14",
+        "bytes": 2932,
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/2John.txt"
+      },
+      {
+        "file": "2Pet.txt",
+        "sha256": "c42134b284928d9ee25cdefaeeb082183b77efc75e9e2bc3beefae535008b517",
+        "bytes": 15035,
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/2Pet.txt"
+      },
+      {
+        "file": "2Thess.txt",
+        "sha256": "aa618af9e879fb247b04d98241dc3f79561da6edda347df1e9c3672debd999ec",
+        "bytes": 10421,
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/2Thess.txt"
+      },
+      {
+        "file": "2Tim.txt",
+        "sha256": "f3c6181dad41f288fb3151014ec490179fabd7300ab4e9a01ec95890fa157c92",
+        "bytes": 16438,
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/2Tim.txt"
+      },
+      {
+        "file": "3John.txt",
+        "sha256": "1eebcf3e2523b6e86b361213fc1b7966abd5f4f488c5d8c24481deeb7fe43c7c",
+        "bytes": 2851,
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/3John.txt"
+      },
+      {
+        "file": "Acts.txt",
+        "sha256": "9a5fd8531d96f958b100be80d3e62aa73396ea105cd4d28c861a4c9e2a28efac",
+        "bytes": 239637,
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/Acts.txt"
+      },
+      {
+        "file": "Col.txt",
+        "sha256": "2b3d31a7e35c628c7b227cead779dfa5896281e5b780c942791e01d440773ae3",
+        "bytes": 19910,
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/Col.txt"
+      },
+      {
+        "file": "Eph.txt",
+        "sha256": "e9065794051c14d1e1f3d057c6b47891f9210a09f6f673e892088906b5c1a8a4",
+        "bytes": 30421,
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/Eph.txt"
+      },
+      {
+        "file": "Gal.txt",
+        "sha256": "ac2900d6fcdd57c581d998fdd5988cc0f5d075ed38a9641a6fd8f2d82e564a48",
+        "bytes": 28240,
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/Gal.txt"
+      },
+      {
+        "file": "Heb.txt",
+        "sha256": "66f2be19e3e636bd8694db97f2515c94fd68d4634e9b6818b49b71279edaf4af",
+        "bytes": 65855,
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/Heb.txt"
+      },
+      {
+        "file": "Jas.txt",
+        "sha256": "1e6a87da8ae9b996923564a993014212a4e37b989872bd43039ccd6d752b0aa9",
+        "bytes": 22244,
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/Jas.txt"
+      },
+      {
+        "file": "John.txt",
+        "sha256": "391168bff8374b331bec286e6274520359c2ea00baee4216f7a4b6930912be7f",
+        "bytes": 185857,
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/John.txt"
+      },
+      {
+        "file": "Jude.txt",
+        "sha256": "d2775ab2857cca586d3f358552a5736ccae67e4dc992e7919a845dea4797b128",
+        "bytes": 6336,
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/Jude.txt"
+      },
+      {
+        "file": "Luke.txt",
+        "sha256": "4d2c1c9bc03d4ffc9f7711f000944cadb9284c8bd90e3b3fb674da36547296ff",
+        "bytes": 245175,
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/Luke.txt"
+      },
+      {
+        "file": "Mark.txt",
+        "sha256": "cd56a68d2040e9ac65c915ed5745a9cb1827b1d1bab7a91a56255574f50820a7",
+        "bytes": 143906,
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/Mark.txt"
+      },
+      {
+        "file": "Matt.txt",
+        "sha256": "b0ddd1d0130d66726669329a4d865323da3f36ba31b891199be6c0b9862fd53b",
+        "bytes": 229919,
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/Matt.txt"
+      },
+      {
+        "file": "Phil.txt",
+        "sha256": "18969b753b6b9d9c9cd562a66f439145d9d43f8154075e3e44fe701300ae6332",
+        "bytes": 20464,
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/Phil.txt"
+      },
+      {
+        "file": "Phlm.txt",
+        "sha256": "02d2fbe16bd8d0cfe339445fd0f14371290eed1abdc8e787c2537beca1a67848",
+        "bytes": 4077,
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/Phlm.txt"
+      },
+      {
+        "file": "Rev.txt",
+        "sha256": "ee4c8b2326e2e85876b95b0247b90e8add021c5b1dcbdf6d8d4640e5fa7f60d1",
+        "bytes": 115982,
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/Rev.txt"
+      },
+      {
+        "file": "Rom.txt",
+        "sha256": "dbc3d994cd07a8b1000ec62d567cc398350ea2235df5350e77ee6998d8180ae1",
+        "bytes": 87833,
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/Rom.txt"
+      },
+      {
+        "file": "Titus.txt",
+        "sha256": "95dbfd4efd66cb1ff14c728b816ba439cbff2c634c449418418e54169713f1cc",
+        "bytes": 9317,
+        "url": "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/Titus.txt"
+      }
+    ],
+    "historical_note": "UNFOLDING-MAP-current.md, second section numbered 4.20 (James, 29 November); not the earlier Matthew 4.20."
+  },
+  "counts": {
+    "reading_rows": 24,
+    "smyrna_rows": 11,
+    "wider_rows": 11,
+    "new_candidates": 2,
+    "james_verse_addresses": 108,
+    "inventory_sections": 23
+  },
+  "readings": [
+    {
+      "id": "S01",
+      "scope": "Smyrna",
+      "title": "Trial, fidelity and the life-crown",
+      "james": [
+        "1:12"
+      ],
+      "revelation": [
+        "2:10"
+      ],
+      "evidence_kinds": [
+        "same phrase",
+        "trial/reward relation",
+        "promise speech-act transform"
+      ],
+      "kept": "Trial endured, fidelity/approval, receipt of the crown of life.",
+      "changed": "I will give you becomes he will receive what he promised; faithful unto death becomes enduring trial and becoming approved.",
+      "limits": "The speech-act change fits the proposed unfolding. A future promise and retrospective promise do not alone establish historical direction.",
+      "standing": "existing reading, wording checked",
+      "james_witnesses": [
+        {
+          "ref": "Jas 1:12",
+          "greek": "Μακάριος ἀνὴρ ὃς ὑπομένει πειρασμόν, ὅτι δόκιμος γενόμενος λήμψεται τὸν στέφανον τῆς ζωῆς, ὃν ἐπηγγείλατο τοῖς ἀγαπῶσιν αὐτόν."
+        }
+      ],
+      "revelation_witnesses": [
+        {
+          "ref": "Rev 2:10",
+          "greek": "μὴ φοβοῦ ἃ μέλλεις πάσχειν. ἰδοὺ μέλλει βάλλειν ὁ διάβολος ἐξ ὑμῶν εἰς φυλακὴν ἵνα πειρασθῆτε, καὶ ἕξετε θλῖψιν ἡμερῶν δέκα. γίνου πιστὸς ἄχρι θανάτου, καὶ δώσω σοι τὸν στέφανον τῆς ζωῆς."
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "scope": "Smyrna",
+      "title": "Testing expanded into endurance",
+      "james": [
+        "1:2-4"
+      ],
+      "revelation": [
+        "2:9-10"
+      ],
+      "evidence_kinds": [
+        "same word family",
+        "trial/endurance relation"
+      ],
+      "kept": "Affliction/testing borne by the addressed community.",
+      "changed": "A predicted ordeal becomes instruction about testing faith, endurance and completion.",
+      "limits": "Endurance is explicit elsewhere in Revelation, notably Ephesus and Philadelphia; it is not the printed word in Smyrna.",
+      "standing": "existing reading, wording checked",
+      "james_witnesses": [
+        {
+          "ref": "Jas 1:2",
+          "greek": "Πᾶσαν χαρὰν ἡγήσασθε, ἀδελφοί μου, ὅταν πειρασμοῖς περιπέσητε ποικίλοις,"
+        },
+        {
+          "ref": "Jas 1:3",
+          "greek": "γινώσκοντες ὅτι τὸ δοκίμιον ὑμῶν τῆς πίστεως κατεργάζεται ὑπομονήν."
+        },
+        {
+          "ref": "Jas 1:4",
+          "greek": "ἡ δὲ ὑπομονὴ ἔργον τέλειον ἐχέτω, ἵνα ἦτε τέλειοι καὶ ὁλόκληροι, ἐν μηδενὶ λειπόμενοι."
+        }
+      ],
+      "revelation_witnesses": [
+        {
+          "ref": "Rev 2:9",
+          "greek": "Οἶδά σου τὴν θλῖψιν καὶ τὴν πτωχείαν, ἀλλὰ πλούσιος εἶ, καὶ τὴν βλασφημίαν ἐκ τῶν λεγόντων Ἰουδαίους εἶναι ἑαυτούς, καὶ οὐκ εἰσίν ἀλλὰ συναγωγὴ τοῦ Σατανᾶ."
+        },
+        {
+          "ref": "Rev 2:10",
+          "greek": "μὴ φοβοῦ ἃ μέλλεις πάσχειν. ἰδοὺ μέλλει βάλλειν ὁ διάβολος ἐξ ὑμῶν εἰς φυλακὴν ἵνα πειρασθῆτε, καὶ ἕξετε θλῖψιν ἡμερῶν δέκα. γίνου πιστὸς ἄχρι θανάτου, καὶ δώσω σοι τὸν στέφανον τῆς ζωῆς."
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "scope": "Smyrna",
+      "title": "The materially poor are rich",
+      "james": [
+        "1:9-11",
+        "2:5"
+      ],
+      "revelation": [
+        "2:9"
+      ],
+      "evidence_kinds": [
+        "same word family",
+        "economic inversion"
+      ],
+      "kept": "Poverty and riches are joined in a reversal of material valuation.",
+      "changed": "You are rich becomes God chose the poor to be rich in faith and heirs; the rich are also separately humbled.",
+      "limits": "James adds election, faith and kingdom inheritance. The relation is richer than a shared poor/rich pair, but not exclusive to these texts.",
+      "standing": "existing reading, wording checked",
+      "james_witnesses": [
+        {
+          "ref": "Jas 1:9",
+          "greek": "Καυχάσθω δὲ ὁ ἀδελφὸς ὁ ταπεινὸς ἐν τῷ ὕψει αὐτοῦ,"
+        },
+        {
+          "ref": "Jas 1:10",
+          "greek": "ὁ δὲ πλούσιος ἐν τῇ ταπεινώσει αὐτοῦ, ὅτι ὡς ἄνθος χόρτου παρελεύσεται."
+        },
+        {
+          "ref": "Jas 1:11",
+          "greek": "ἀνέτειλεν γὰρ ὁ ἥλιος σὺν τῷ καύσωνι καὶ ἐξήρανεν τὸν χόρτον, καὶ τὸ ἄνθος αὐτοῦ ἐξέπεσεν καὶ ἡ εὐπρέπεια τοῦ προσώπου αὐτοῦ ἀπώλετο· οὕτως καὶ ὁ πλούσιος ἐν ταῖς πορείαις αὐτοῦ μαρανθήσεται."
+        },
+        {
+          "ref": "Jas 2:5",
+          "greek": "Ἀκούσατε, ἀδελφοί μου ἀγαπητοί. οὐχ ὁ Θεὸς ἐξελέξατο τοὺς πτωχοὺς τῷ κόσμῳ πλουσίους ἐν πίστει καὶ κληρονόμους τῆς βασιλείας ἧς ἐπηγγείλατο τοῖς ἀγαπῶσιν αὐτόν;"
+        }
+      ],
+      "revelation_witnesses": [
+        {
+          "ref": "Rev 2:9",
+          "greek": "Οἶδά σου τὴν θλῖψιν καὶ τὴν πτωχείαν, ἀλλὰ πλούσιος εἶ, καὶ τὴν βλασφημίαν ἐκ τῶν λεγόντων Ἰουδαίους εἶναι ἑαυτούς, καὶ οὐκ εἰσίν ἀλλὰ συναγωγὴ τοῦ Σατανᾶ."
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "scope": "Smyrna",
+      "title": "The contested assembly becomes your assembly",
+      "james": [
+        "2:2"
+      ],
+      "revelation": [
+        "2:9"
+      ],
+      "evidence_kinds": [
+        "same word",
+        "assembly designation transform"
+      ],
+      "kept": "The gathering is designated synagoge.",
+      "changed": "A hostile assembly is contrasted with the readers own assembly, inside which status discrimination occurs.",
+      "limits": "Ownership and evaluation change; this is not identification of the two assemblies. Philadelphia repeats Smyrna’s hostile-assembly formula.",
+      "standing": "existing reading, wording checked",
+      "james_witnesses": [
+        {
+          "ref": "Jas 2:2",
+          "greek": "ἐὰν γὰρ εἰσέλθῃ εἰς συναγωγὴν ὑμῶν ἀνὴρ χρυσοδακτύλιος ἐν ἐσθῆτι λαμπρᾷ, εἰσέλθῃ δὲ καὶ πτωχὸς ἐν ῥυπαρᾷ ἐσθῆτι,"
+        }
+      ],
+      "revelation_witnesses": [
+        {
+          "ref": "Rev 2:9",
+          "greek": "Οἶδά σου τὴν θλῖψιν καὶ τὴν πτωχείαν, ἀλλὰ πλούσιος εἶ, καὶ τὴν βλασφημίαν ἐκ τῶν λεγόντων Ἰουδαίους εἶναι ἑαυτούς, καὶ οὐκ εἰσίν ἀλλὰ συναγωγὴ τοῦ Σατανᾶ."
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "scope": "Smyrna",
+      "title": "Crown promise joined to kingdom inheritance",
+      "james": [
+        "1:12",
+        "2:5"
+      ],
+      "revelation": [
+        "2:10"
+      ],
+      "evidence_kinds": [
+        "same phrase",
+        "internal repeated promise clause",
+        "distributed/fused relation"
+      ],
+      "kept": "James repeats epēngeilato tois agapōsin auton after both the crown and the kingdom.",
+      "changed": "The life-crown is articulated again as inheritance of the kingdom in the poor/rich passage.",
+      "limits": "The repeated clause is internal James evidence. Kingdom and those who love him are additions to Smyrna; this row is dependent on S01, not a second independent crown witness.",
+      "standing": "existing reading, wording checked",
+      "james_witnesses": [
+        {
+          "ref": "Jas 1:12",
+          "greek": "Μακάριος ἀνὴρ ὃς ὑπομένει πειρασμόν, ὅτι δόκιμος γενόμενος λήμψεται τὸν στέφανον τῆς ζωῆς, ὃν ἐπηγγείλατο τοῖς ἀγαπῶσιν αὐτόν."
+        },
+        {
+          "ref": "Jas 2:5",
+          "greek": "Ἀκούσατε, ἀδελφοί μου ἀγαπητοί. οὐχ ὁ Θεὸς ἐξελέξατο τοὺς πτωχοὺς τῷ κόσμῳ πλουσίους ἐν πίστει καὶ κληρονόμους τῆς βασιλείας ἧς ἐπηγγείλατο τοῖς ἀγαπῶσιν αὐτόν;"
+        }
+      ],
+      "revelation_witnesses": [
+        {
+          "ref": "Rev 2:10",
+          "greek": "μὴ φοβοῦ ἃ μέλλεις πάσχειν. ἰδοὺ μέλλει βάλλειν ὁ διάβολος ἐξ ὑμῶν εἰς φυλακὴν ἵνα πειρασθῆτε, καὶ ἕξετε θλῖψιν ἡμερῶν δέκα. γίνου πιστὸς ἄχρι θανάτου, καὶ δώσω σοι τὸν στέφανον τῆς ζωῆς."
+        }
+      ]
+    },
+    {
+      "id": "S06",
+      "scope": "Smyrna",
+      "title": "Custody and blasphemy reassigned to the rich",
+      "james": [
+        "2:6-7"
+      ],
+      "revelation": [
+        "2:9-10"
+      ],
+      "evidence_kinds": [
+        "same word family",
+        "coercion relation",
+        "agent/setting transform"
+      ],
+      "kept": "The addressed group suffers coercion and blasphemy of its religious identity.",
+      "changed": "The devil casts into prison; rich oppressors drag the readers into courts. Blasphemy becomes a verb whose agents are those oppressors.",
+      "limits": "Courts are not prison and the devil is not identified with the rich. The proposed relation preserves the persecutor/victim structure while changing its actors and setting.",
+      "standing": "existing reading, wording checked",
+      "james_witnesses": [
+        {
+          "ref": "Jas 2:6",
+          "greek": "ὑμεῖς δὲ ἠτιμάσατε τὸν πτωχόν. οὐχ οἱ πλούσιοι καταδυναστεύουσιν ὑμῶν, καὶ αὐτοὶ ἕλκουσιν ὑμᾶς εἰς κριτήρια;"
+        },
+        {
+          "ref": "Jas 2:7",
+          "greek": "οὐκ αὐτοὶ βλασφημοῦσιν τὸ καλὸν ὄνομα τὸ ἐπικληθὲν ἐφ’ ὑμᾶς;"
+        }
+      ],
+      "revelation_witnesses": [
+        {
+          "ref": "Rev 2:9",
+          "greek": "Οἶδά σου τὴν θλῖψιν καὶ τὴν πτωχείαν, ἀλλὰ πλούσιος εἶ, καὶ τὴν βλασφημίαν ἐκ τῶν λεγόντων Ἰουδαίους εἶναι ἑαυτούς, καὶ οὐκ εἰσίν ἀλλὰ συναγωγὴ τοῦ Σατανᾶ."
+        },
+        {
+          "ref": "Rev 2:10",
+          "greek": "μὴ φοβοῦ ἃ μέλλεις πάσχειν. ἰδοὺ μέλλει βάλλειν ὁ διάβολος ἐξ ὑμῶν εἰς φυλακὴν ἵνα πειρασθῆτε, καὶ ἕξετε θλῖψιν ἡμερῶν δέκα. γίνου πιστὸς ἄχρι θανάτου, καὶ δώσω σοι τὸν στέφανον τῆς ζωῆς."
+        }
+      ]
+    },
+    {
+      "id": "S07",
+      "scope": "Smyrna",
+      "title": "The agency of testing is argued over",
+      "james": [
+        "1:13-15",
+        "4:7"
+      ],
+      "revelation": [
+        "2:10"
+      ],
+      "evidence_kinds": [
+        "same word family",
+        "agency contrast"
+      ],
+      "kept": "Testing, the devil and the danger of death belong to the field.",
+      "changed": "James denies God tempts and gives desire an internal causal chain; elsewhere it commands resistance to the devil.",
+      "limits": "Do not replace devil with desire as if James has eliminated the devil. Rev 2:10 and Jas 1:14 assign different immediate agents; neither passage states the other’s causal explanation.",
+      "standing": "Existing trial reading reviewed; Jas 4:7 added as contextual check, not claimed as an old mapped emission",
+      "james_witnesses": [
+        {
+          "ref": "Jas 1:13",
+          "greek": "Μηδεὶς πειραζόμενος λεγέτω ὅτι Ἀπὸ Θεοῦ πειράζομαι· ὁ γὰρ Θεὸς ἀπείραστός ἐστιν κακῶν, πειράζει δὲ αὐτὸς οὐδένα."
+        },
+        {
+          "ref": "Jas 1:14",
+          "greek": "ἕκαστος δὲ πειράζεται ὑπὸ τῆς ἰδίας ἐπιθυμίας ἐξελκόμενος καὶ δελεαζόμενος·"
+        },
+        {
+          "ref": "Jas 1:15",
+          "greek": "εἶτα ἡ ἐπιθυμία συλλαβοῦσα τίκτει ἁμαρτίαν, ἡ δὲ ἁμαρτία ἀποτελεσθεῖσα ἀποκύει θάνατον."
+        },
+        {
+          "ref": "Jas 4:7",
+          "greek": "ὑποτάγητε οὖν τῷ Θεῷ· ἀντίστητε δὲ τῷ διαβόλῳ, καὶ φεύξεται ἀφ’ ὑμῶν·"
+        }
+      ],
+      "revelation_witnesses": [
+        {
+          "ref": "Rev 2:10",
+          "greek": "μὴ φοβοῦ ἃ μέλλεις πάσχειν. ἰδοὺ μέλλει βάλλειν ὁ διάβολος ἐξ ὑμῶν εἰς φυλακὴν ἵνα πειρασθῆτε, καὶ ἕξετε θλῖψιν ἡμερῶν δέκα. γίνου πιστὸς ἄχρι θανάτου, καὶ δώσω σοι τὸν στέφανον τῆς ζωῆς."
+        }
+      ]
+    },
+    {
+      "id": "S08",
+      "scope": "Smyrna",
+      "title": "Hearing becomes doing",
+      "james": [
+        "1:19-25"
+      ],
+      "revelation": [
+        "2:10-11"
+      ],
+      "evidence_kinds": [
+        "same word family",
+        "reception/conduct relation"
+      ],
+      "kept": "A hearing imperative is joined to required conduct.",
+      "changed": "Hear what the Spirit says and become faithful are read against hear/do and become doers.",
+      "limits": "Hearing closes all seven letters and become is common. The mirror, perfect law and liberty are not explained by this link.",
+      "standing": "existing reading, wording checked",
+      "james_witnesses": [
+        {
+          "ref": "Jas 1:19",
+          "greek": "Ἴστε, ἀδελφοί μου ἀγαπητοί. ἔστω δὲ πᾶς ἄνθρωπος ταχὺς εἰς τὸ ἀκοῦσαι, βραδὺς εἰς τὸ λαλῆσαι, βραδὺς εἰς ὀργήν·"
+        },
+        {
+          "ref": "Jas 1:20",
+          "greek": "ὀργὴ γὰρ ἀνδρὸς δικαιοσύνην Θεοῦ οὐκ ἐργάζεται."
+        },
+        {
+          "ref": "Jas 1:21",
+          "greek": "διὸ ἀποθέμενοι πᾶσαν ῥυπαρίαν καὶ περισσείαν κακίας ἐν πραΰτητι δέξασθε τὸν ἔμφυτον λόγον τὸν δυνάμενον σῶσαι τὰς ψυχὰς ὑμῶν."
+        },
+        {
+          "ref": "Jas 1:22",
+          "greek": "γίνεσθε δὲ ποιηταὶ λόγου, καὶ μὴ ἀκροαταὶ μόνον παραλογιζόμενοι ἑαυτούς."
+        },
+        {
+          "ref": "Jas 1:23",
+          "greek": "ὅτι εἴ τις ἀκροατὴς λόγου ἐστὶν καὶ οὐ ποιητής, οὗτος ἔοικεν ἀνδρὶ κατανοοῦντι τὸ πρόσωπον τῆς γενέσεως αὐτοῦ ἐν ἐσόπτρῳ·"
+        },
+        {
+          "ref": "Jas 1:24",
+          "greek": "κατενόησεν γὰρ ἑαυτὸν καὶ ἀπελήλυθεν, καὶ εὐθέως ἐπελάθετο ὁποῖος ἦν."
+        },
+        {
+          "ref": "Jas 1:25",
+          "greek": "ὁ δὲ παρακύψας εἰς νόμον τέλειον τὸν τῆς ἐλευθερίας καὶ παραμείνας, οὐκ ἀκροατὴς ἐπιλησμονῆς γενόμενος ἀλλὰ ποιητὴς ἔργου, οὗτος μακάριος ἐν τῇ ποιήσει αὐτοῦ ἔσται."
+        }
+      ],
+      "revelation_witnesses": [
+        {
+          "ref": "Rev 2:10",
+          "greek": "μὴ φοβοῦ ἃ μέλλεις πάσχειν. ἰδοὺ μέλλει βάλλειν ὁ διάβολος ἐξ ὑμῶν εἰς φυλακὴν ἵνα πειρασθῆτε, καὶ ἕξετε θλῖψιν ἡμερῶν δέκα. γίνου πιστὸς ἄχρι θανάτου, καὶ δώσω σοι τὸν στέφανον τῆς ζωῆς."
+        },
+        {
+          "ref": "Rev 2:11",
+          "greek": "Ὁ ἔχων οὖς ἀκουσάτω τί τὸ Πνεῦμα λέγει ταῖς ἐκκλησίαις. Ὁ νικῶν οὐ μὴ ἀδικηθῇ ἐκ τοῦ θανάτου τοῦ δευτέρου."
+        }
+      ]
+    },
+    {
+      "id": "S09",
+      "scope": "Smyrna",
+      "title": "A claimed identity tested against conduct",
+      "james": [
+        "1:26",
+        "2:14"
+      ],
+      "revelation": [
+        "2:9"
+      ],
+      "evidence_kinds": [
+        "claim/contradiction relation"
+      ],
+      "kept": "What someone says or seems to be is tested against what is actually the case.",
+      "changed": "The false identity claim becomes claimed religion without a controlled tongue or claimed faith without works.",
+      "limits": "No specifically Jewish claim transfers. Ephesus 2:2 and Philadelphia 3:9 also have claim/not-being formulas; weak discrimination on its own.",
+      "standing": "existing reading, wording checked",
+      "james_witnesses": [
+        {
+          "ref": "Jas 1:26",
+          "greek": "Εἴ τις δοκεῖ θρησκὸς εἶναι, μὴ χαλιναγωγῶν γλῶσσαν ἑαυτοῦ ἀλλὰ ἀπατῶν καρδίαν ἑαυτοῦ, τούτου μάταιος ἡ θρησκεία."
+        },
+        {
+          "ref": "Jas 2:14",
+          "greek": "Τί τὸ ὄφελος, ἀδελφοί μου, ἐὰν πίστιν λέγῃ τις ἔχειν ἔργα δὲ μὴ ἔχῃ; μὴ δύναται ἡ πίστις σῶσαι αὐτόν;"
+        }
+      ],
+      "revelation_witnesses": [
+        {
+          "ref": "Rev 2:9",
+          "greek": "Οἶδά σου τὴν θλῖψιν καὶ τὴν πτωχείαν, ἀλλὰ πλούσιος εἶ, καὶ τὴν βλασφημίαν ἐκ τῶν λεγόντων Ἰουδαίους εἶναι ἑαυτούς, καὶ οὐκ εἰσίν ἀλλὰ συναγωγὴ τοῦ Σατανᾶ."
+        }
+      ]
+    },
+    {
+      "id": "S10",
+      "scope": "Smyrna",
+      "title": "Endurance receives exempla",
+      "james": [
+        "5:7-11"
+      ],
+      "revelation": [
+        "2:10"
+      ],
+      "evidence_kinds": [
+        "endurance/reward relation",
+        "exemplification"
+      ],
+      "kept": "An ordeal is to be borne to its term.",
+      "changed": "Farmers, prophets and Job teach patience until the Lord’s coming.",
+      "limits": "The ten days are absent. Job and agricultural patience have their own materials; this is a broad proposed expansion, not recovery of those particulars.",
+      "standing": "existing reading, wording checked",
+      "james_witnesses": [
+        {
+          "ref": "Jas 5:7",
+          "greek": "Μακροθυμήσατε οὖν, ἀδελφοί, ἕως τῆς παρουσίας τοῦ Κυρίου. ἰδοὺ ὁ γεωργὸς ἐκδέχεται τὸν τίμιον καρπὸν τῆς γῆς, μακροθυμῶν ἐπ’ αὐτῷ ἕως λάβῃ πρόϊμον καὶ ὄψιμον."
+        },
+        {
+          "ref": "Jas 5:8",
+          "greek": "μακροθυμήσατε καὶ ὑμεῖς, στηρίξατε τὰς καρδίας ὑμῶν, ὅτι ἡ παρουσία τοῦ Κυρίου ἤγγικεν."
+        },
+        {
+          "ref": "Jas 5:9",
+          "greek": "μὴ στενάζετε, ἀδελφοί, κατ’ ἀλλήλων, ἵνα μὴ κριθῆτε· ἰδοὺ ὁ κριτὴς πρὸ τῶν θυρῶν ἕστηκεν."
+        },
+        {
+          "ref": "Jas 5:10",
+          "greek": "ὑπόδειγμα λάβετε, ἀδελφοί, τῆς κακοπαθείας καὶ τῆς μακροθυμίας τοὺς προφήτας, οἳ ἐλάλησαν ἐν τῷ ὀνόματι Κυρίου."
+        },
+        {
+          "ref": "Jas 5:11",
+          "greek": "ἰδοὺ μακαρίζομεν τοὺς ὑπομείναντας· τὴν ὑπομονὴν Ἰὼβ ἠκούσατε, καὶ τὸ τέλος Κυρίου εἴδετε, ὅτι πολύσπλαγχνός ἐστιν ὁ Κύριος καὶ οἰκτίρμων."
+        }
+      ],
+      "revelation_witnesses": [
+        {
+          "ref": "Rev 2:10",
+          "greek": "μὴ φοβοῦ ἃ μέλλεις πάσχειν. ἰδοὺ μέλλει βάλλειν ὁ διάβολος ἐξ ὑμῶν εἰς φυλακὴν ἵνα πειρασθῆτε, καὶ ἕξετε θλῖψιν ἡμερῶν δέκα. γίνου πιστὸς ἄχρι θανάτου, καὶ δώσω σοι τὸν στέφανον τῆς ζωῆς."
+        }
+      ]
+    },
+    {
+      "id": "S11",
+      "scope": "Smyrna",
+      "title": "The closing escape from death",
+      "james": [
+        "1:15",
+        "5:19-20"
+      ],
+      "revelation": [
+        "2:11"
+      ],
+      "evidence_kinds": [
+        "death/rescue relation"
+      ],
+      "kept": "Death is the adverse outcome from which someone can be spared.",
+      "changed": "Victory and immunity from second death become turning a sinner back and saving a soul from death.",
+      "limits": "James never calls this second death. Sin, conversion and covering sins are not supplied by Rev 2:11.",
+      "standing": "existing reading, wording checked",
+      "james_witnesses": [
+        {
+          "ref": "Jas 1:15",
+          "greek": "εἶτα ἡ ἐπιθυμία συλλαβοῦσα τίκτει ἁμαρτίαν, ἡ δὲ ἁμαρτία ἀποτελεσθεῖσα ἀποκύει θάνατον."
+        },
+        {
+          "ref": "Jas 5:19",
+          "greek": "Ἀδελφοί μου, ἐάν τις ἐν ὑμῖν πλανηθῇ ἀπὸ τῆς ἀληθείας καὶ ἐπιστρέψῃ τις αὐτόν,"
+        },
+        {
+          "ref": "Jas 5:20",
+          "greek": "γινώσκετε ὅτι ὁ ἐπιστρέψας ἁμαρτωλὸν ἐκ πλάνης ὁδοῦ αὐτοῦ σώσει ψυχὴν αὐτοῦ ἐκ θανάτου καὶ καλύψει πλῆθος ἁμαρτιῶν."
+        }
+      ],
+      "revelation_witnesses": [
+        {
+          "ref": "Rev 2:11",
+          "greek": "Ὁ ἔχων οὖς ἀκουσάτω τί τὸ Πνεῦμα λέγει ταῖς ἐκκλησίαις. Ὁ νικῶν οὐ μὴ ἀδικηθῇ ἐκ τοῦ θανάτου τοῦ δευτέρου."
+        }
+      ]
+    },
+    {
+      "id": "W01",
+      "scope": "whole Revelation",
+      "title": "The rich called wretched",
+      "james": [
+        "5:1"
+      ],
+      "revelation": [
+        "3:17"
+      ],
+      "evidence_kinds": [
+        "same word families",
+        "wealth/judgment relation"
+      ],
+      "kept": "Riches coexist with wretchedness.",
+      "changed": "Laodicea’s self-deception becomes an address announcing misery to the rich.",
+      "limits": "James supplies exploitation and social judgment. This is a nearer rich/wretched witness than Smyrna alone.",
+      "standing": "existing reading, wording checked",
+      "james_witnesses": [
+        {
+          "ref": "Jas 5:1",
+          "greek": "Ἄγε νῦν οἱ πλούσιοι, κλαύσατε ὀλολύζοντες ἐπὶ ταῖς ταλαιπωρίαις ὑμῶν ταῖς ἐπερχομέναις."
+        }
+      ],
+      "revelation_witnesses": [
+        {
+          "ref": "Rev 3:17",
+          "greek": "ὅτι λέγεις ὅτι Πλούσιός εἰμι καὶ πεπλούτηκα καὶ οὐδὲν χρείαν ἔχω, καὶ οὐκ οἶδας ὅτι σὺ εἶ ὁ ταλαίπωρος καὶ ἐλεεινὸς καὶ πτωχὸς καὶ τυφλὸς καὶ γυμνός,"
+        }
+      ]
+    },
+    {
+      "id": "W02",
+      "scope": "whole Revelation",
+      "title": "Gold and fire",
+      "james": [
+        "5:2-3"
+      ],
+      "revelation": [
+        "3:18"
+      ],
+      "evidence_kinds": [
+        "same word families",
+        "wealth/fire relation",
+        "function contrast"
+      ],
+      "kept": "Gold, clothing and fire occur in an evaluation of wealth.",
+      "changed": "Gold refined by fire, offered as remedy, becomes corroded wealth whose corrosion consumes flesh like fire.",
+      "limits": "Do not call both scenes purification: their functions differ. 1 Pet 1:7 is an explicit NT comparator; Matt 6:19-20 also matters for decaying treasure.",
+      "standing": "existing reading, wording checked",
+      "james_witnesses": [
+        {
+          "ref": "Jas 5:2",
+          "greek": "ὁ πλοῦτος ὑμῶν σέσηπεν, καὶ τὰ ἱμάτια ὑμῶν σητόβρωτα γέγονεν,"
+        },
+        {
+          "ref": "Jas 5:3",
+          "greek": "ὁ χρυσὸς ὑμῶν καὶ ὁ ἄργυρος κατίωται, καὶ ὁ ἰὸς αὐτῶν εἰς μαρτύριον ὑμῖν ἔσται καὶ φάγεται τὰς σάρκας ὑμῶν ὡς πῦρ. ἐθησαυρίσατε ἐν ἐσχάταις ἡμέραις."
+        }
+      ],
+      "revelation_witnesses": [
+        {
+          "ref": "Rev 3:18",
+          "greek": "συμβουλεύω σοι ἀγοράσαι παρ’ ἐμοῦ χρυσίον πεπυρωμένον ἐκ πυρὸς ἵνα πλουτήσῃς, καὶ ἱμάτια λευκὰ ἵνα περιβάλῃ καὶ μὴ φανερωθῇ ἡ αἰσχύνη τῆς γυμνότητός σου, καὶ κολλούριον ἐγχρῖσαι τοὺς ὀφθαλμούς σου ἵνα βλέπῃς."
+        }
+      ]
+    },
+    {
+      "id": "W03",
+      "scope": "whole Revelation",
+      "title": "One mouth and the sweet/bitter contrast",
+      "james": [
+        "3:9-12"
+      ],
+      "revelation": [
+        "10:9-10"
+      ],
+      "evidence_kinds": [
+        "same word families",
+        "paired opposites",
+        "container/function transform"
+      ],
+      "kept": "Mouth, sweetness and bitterness are coordinated.",
+      "changed": "An eaten book is sweet in the mouth and bitter in the belly; James prohibits blessing and cursing from one mouth and asks about opposed waters from one spring.",
+      "limits": "One object, two bodily sites and sequence are changed into one outlet and incompatible outputs. The argument in James is not identical to the seer’s experience. Ezekiel’s book-eating scene is a required upstream comparator, not searched here.",
+      "standing": "existing reading, wording checked",
+      "james_witnesses": [
+        {
+          "ref": "Jas 3:9",
+          "greek": "ἐν αὐτῇ εὐλογοῦμεν τὸν Κύριον καὶ Πατέρα, καὶ ἐν αὐτῇ καταρώμεθα τοὺς ἀνθρώπους τοὺς καθ’ ὁμοίωσιν Θεοῦ γεγονότας·"
+        },
+        {
+          "ref": "Jas 3:10",
+          "greek": "ἐκ τοῦ αὐτοῦ στόματος ἐξέρχεται εὐλογία καὶ κατάρα. οὐ χρή, ἀδελφοί μου, ταῦτα οὕτως γίνεσθαι."
+        },
+        {
+          "ref": "Jas 3:11",
+          "greek": "μήτι ἡ πηγὴ ἐκ τῆς αὐτῆς ὀπῆς βρύει τὸ γλυκὺ καὶ τὸ πικρόν;"
+        },
+        {
+          "ref": "Jas 3:12",
+          "greek": "μὴ δύναται, ἀδελφοί μου, συκῆ ἐλαίας ποιῆσαι ἢ ἄμπελος σῦκα; οὔτε ἁλυκὸν γλυκὺ ποιῆσαι ὕδωρ."
+        }
+      ],
+      "revelation_witnesses": [
+        {
+          "ref": "Rev 10:9",
+          "greek": "καὶ ἀπῆλθα πρὸς τὸν ἄγγελον, λέγων αὐτῷ δοῦναί μοι τὸ βιβλαρίδιον. καὶ λέγει μοι Λάβε καὶ κατάφαγε αὐτό, καὶ πικρανεῖ σου τὴν κοιλίαν, ἀλλ’ ἐν τῷ στόματί σου ἔσται γλυκὺ ὡς μέλι."
+        },
+        {
+          "ref": "Rev 10:10",
+          "greek": "καὶ ἔλαβον τὸ βιβλαρίδιον ἐκ τῆς χειρὸς τοῦ ἀγγέλου καὶ κατέφαγον αὐτό, καὶ ἦν ἐν τῷ στόματί μου ὡς μέλι γλυκύ· καὶ ὅτε ἔφαγον αὐτό, ἐπικράνθη ἡ κοιλία μου."
+        }
+      ]
+    },
+    {
+      "id": "W04",
+      "scope": "whole Revelation",
+      "title": "Horses and bridles",
+      "james": [
+        "3:2-3"
+      ],
+      "revelation": [
+        "14:20"
+      ],
+      "evidence_kinds": [
+        "same words",
+        "object relation",
+        "function transform"
+      ],
+      "kept": "Bridles are explicitly associated with horses.",
+      "changed": "A height marking blood’s reach becomes the device used to direct a horse, then a model for controlling tongue and body.",
+      "limits": "The bridle’s control function is not enacted in Rev 14:20. A rare object-pair is established; deriving James’s whole analogy needs more than that rarity.",
+      "standing": "existing reading, wording checked",
+      "james_witnesses": [
+        {
+          "ref": "Jas 3:2",
+          "greek": "πολλὰ γὰρ πταίομεν ἅπαντες· εἴ τις ἐν λόγῳ οὐ πταίει, οὗτος τέλειος ἀνήρ, δυνατὸς χαλιναγωγῆσαι καὶ ὅλον τὸ σῶμα."
+        },
+        {
+          "ref": "Jas 3:3",
+          "greek": "εἰ δὲ τῶν ἵππων τοὺς χαλινοὺς εἰς τὰ στόματα βάλλομεν εἰς τὸ πείθεσθαι αὐτοὺς ἡμῖν, καὶ ὅλον τὸ σῶμα αὐτῶν μετάγομεν."
+        }
+      ],
+      "revelation_witnesses": [
+        {
+          "ref": "Rev 14:20",
+          "greek": "καὶ ἐπατήθη ἡ ληνὸς ἔξωθεν τῆς πόλεως, καὶ ἐξῆλθεν αἷμα ἐκ τῆς ληνοῦ ἄχρι τῶν χαλινῶν τῶν ἵππων, ἀπὸ σταδίων χιλίων ἑξακοσίων."
+        }
+      ]
+    },
+    {
+      "id": "W05",
+      "scope": "whole Revelation",
+      "title": "Oath performed and oath prohibited",
+      "james": [
+        "5:12"
+      ],
+      "revelation": [
+        "10:6"
+      ],
+      "evidence_kinds": [
+        "same word families",
+        "oath relation",
+        "polarity and actor change"
+      ],
+      "kept": "Swearing is coordinated with heaven and earth.",
+      "changed": "The angel swears by their living creator; the community is told not to swear by heaven or earth and to speak yes/yes and no/no.",
+      "limits": "Actor and object of the oath differ. Matthew 5:33-37 is the closer extended verbal/instructional comparator. Putting all terms in one verse is an address artifact, not evidence of priority.",
+      "standing": "existing reading, wording checked",
+      "james_witnesses": [
+        {
+          "ref": "Jas 5:12",
+          "greek": "Πρὸ πάντων δέ, ἀδελφοί μου, μὴ ὀμνύετε, μήτε τὸν οὐρανὸν μήτε τὴν γῆν μήτε ἄλλον τινὰ ὅρκον· ἤτω δὲ ὑμῶν τὸ Ναὶ ναί, καὶ τὸ Οὒ οὔ, ἵνα μὴ ὑπὸ κρίσιν πέσητε."
+        }
+      ],
+      "revelation_witnesses": [
+        {
+          "ref": "Rev 10:6",
+          "greek": "καὶ ὤμοσεν ἐν τῷ ζῶντι εἰς τοὺς αἰῶνας τῶν αἰώνων, ὃς ἔκτισεν τὸν οὐρανὸν καὶ τὰ ἐν αὐτῷ καὶ τὴν γῆν καὶ τὰ ἐν αὐτῇ καὶ τὴν θάλασσαν καὶ τὰ ἐν αὐτῇ, ὅτι χρόνος οὐκέτι ἔσται,"
+        }
+      ]
+    },
+    {
+      "id": "W06",
+      "scope": "whole Revelation",
+      "title": "Rain withheld and a three-and-a-half-year term",
+      "james": [
+        "5:17-18"
+      ],
+      "revelation": [
+        "11:2-6"
+      ],
+      "evidence_kinds": [
+        "same word families",
+        "prophetic drought relation",
+        "duration equivalence"
+      ],
+      "kept": "Prophetic power/prayer withholds rain on earth; three and a half years corresponds numerically to forty-two months.",
+      "changed": "Two unnamed witnesses have authority; James names Elijah, stresses shared humanity and prayer, then tells of rain returning.",
+      "limits": "Rev 11:2’s forty-two months qualifies trampling; 11:3 gives the witnesses 1260 days. Do not silently attach 11:2’s number to 11:6. Luke 4:25 explicitly joins Elijah, shut heaven and three years/six months; 1 Kings 17-18 remains an upstream comparator.",
+      "standing": "existing reading, wording checked",
+      "james_witnesses": [
+        {
+          "ref": "Jas 5:17",
+          "greek": "Ἠλείας ἄνθρωπος ἦν ὁμοιοπαθὴς ἡμῖν, καὶ προσευχῇ προσηύξατο τοῦ μὴ βρέξαι, καὶ οὐκ ἔβρεξεν ἐπὶ τῆς γῆς ἐνιαυτοὺς τρεῖς καὶ μῆνας ἕξ·"
+        },
+        {
+          "ref": "Jas 5:18",
+          "greek": "καὶ πάλιν προσηύξατο, καὶ ὁ οὐρανὸς ὑετὸν ἔδωκεν καὶ ἡ γῆ ἐβλάστησεν τὸν καρπὸν αὐτῆς."
+        }
+      ],
+      "revelation_witnesses": [
+        {
+          "ref": "Rev 11:2",
+          "greek": "καὶ τὴν αὐλὴν τὴν ἔξωθεν τοῦ ναοῦ ἔκβαλε ἔξωθεν καὶ μὴ αὐτὴν μετρήσῃς, ὅτι ἐδόθη τοῖς ἔθνεσιν, καὶ τὴν πόλιν τὴν ἁγίαν πατήσουσιν μῆνας τεσσεράκοντα δύο."
+        },
+        {
+          "ref": "Rev 11:3",
+          "greek": "καὶ δώσω τοῖς δυσὶν μάρτυσίν μου, καὶ προφητεύσουσιν ἡμέρας χιλίας διακοσίας ἑξήκοντα περιβεβλημένοι σάκκους."
+        },
+        {
+          "ref": "Rev 11:4",
+          "greek": "Οὗτοί εἰσιν αἱ δύο ἐλαῖαι καὶ αἱ δύο λυχνίαι αἱ ἐνώπιον τοῦ Κυρίου τῆς γῆς ἑστῶτες."
+        },
+        {
+          "ref": "Rev 11:5",
+          "greek": "καὶ εἴ τις αὐτοὺς θέλει ἀδικῆσαι, πῦρ ἐκπορεύεται ἐκ τοῦ στόματος αὐτῶν καὶ κατεσθίει τοὺς ἐχθροὺς αὐτῶν· καὶ εἴ τις θελήσῃ αὐτοὺς ἀδικῆσαι, οὕτως δεῖ αὐτὸν ἀποκτανθῆναι."
+        },
+        {
+          "ref": "Rev 11:6",
+          "greek": "οὗτοι ἔχουσιν τὴν ἐξουσίαν κλεῖσαι τὸν οὐρανόν, ἵνα μὴ ὑετὸς βρέχῃ τὰς ἡμέρας τῆς προφητείας αὐτῶν, καὶ ἐξουσίαν ἔχουσιν ἐπὶ τῶν ὑδάτων στρέφειν αὐτὰ εἰς αἷμα καὶ πατάξαι τὴν γῆν ἐν πάσῃ πληγῇ ὁσάκις ἐὰν θελήσωσιν."
+        }
+      ]
+    },
+    {
+      "id": "W07",
+      "scope": "whole Revelation",
+      "title": "Persons as firstfruits",
+      "james": [
+        "1:18"
+      ],
+      "revelation": [
+        "14:4"
+      ],
+      "evidence_kinds": [
+        "same word",
+        "human/harvest metaphor",
+        "agency transform"
+      ],
+      "kept": "People are designated firstfruits in relation to God.",
+      "changed": "Redeemed followers of the Lamb become people born through the word of truth, firstfruits of God’s creatures.",
+      "limits": "Human firstfruits also occur outside Revelation, for example Rom 16:5 and 1 Cor 16:15. Birth, word of truth and creatures need their own account.",
+      "standing": "existing reading, wording checked",
+      "james_witnesses": [
+        {
+          "ref": "Jas 1:18",
+          "greek": "βουληθεὶς ἀπεκύησεν ἡμᾶς λόγῳ ἀληθείας, εἰς τὸ εἶναι ἡμᾶς ἀπαρχήν τινα τῶν αὐτοῦ κτισμάτων."
+        }
+      ],
+      "revelation_witnesses": [
+        {
+          "ref": "Rev 14:4",
+          "greek": "οὗτοί εἰσιν οἳ μετὰ γυναικῶν οὐκ ἐμολύνθησαν· παρθένοι γάρ εἰσιν. οὗτοι οἱ ἀκολουθοῦντες τῷ Ἀρνίῳ ὅπου ἂν ὑπάγῃ· οὗτοι ἠγοράσθησαν ἀπὸ τῶν ἀνθρώπων ἀπαρχὴ τῷ Θεῷ καὶ τῷ Ἀρνίῳ,"
+        }
+      ]
+    },
+    {
+      "id": "W08",
+      "scope": "whole Revelation",
+      "title": "The harvest cry becomes the harvesters’ grievance",
+      "james": [
+        "5:4"
+      ],
+      "revelation": [
+        "14:15"
+      ],
+      "evidence_kinds": [
+        "same word families",
+        "cry/harvest relation",
+        "agent/receiver/function transform"
+      ],
+      "kept": "A cry and reaping are joined.",
+      "changed": "An angel cries to the reaper to harvest; withheld wages cry and the reapers’ cries enter the Lord’s ears.",
+      "limits": "The commanded executor becomes the injured workers; commanding harvest becomes demanding redress. Torah’s wage/cry legislation is a required comparator, not searched here.",
+      "standing": "existing reading, wording checked",
+      "james_witnesses": [
+        {
+          "ref": "Jas 5:4",
+          "greek": "ἰδοὺ ὁ μισθὸς τῶν ἐργατῶν τῶν ἀμησάντων τὰς χώρας ὑμῶν ὁ ἀφυστερημένος ἀφ’ ὑμῶν κράζει, καὶ αἱ βοαὶ τῶν θερισάντων εἰς τὰ ὦτα Κυρίου Σαβαὼθ εἰσελήλυθαν."
+        }
+      ],
+      "revelation_witnesses": [
+        {
+          "ref": "Rev 14:15",
+          "greek": "Καὶ ἄλλος ἄγγελος ἐξῆλθεν ἐκ τοῦ ναοῦ, κράζων ἐν φωνῇ μεγάλῃ τῷ καθημένῳ ἐπὶ τῆς νεφέλης Πέμψον τὸ δρέπανόν σου καὶ θέρισον, ὅτι ἦλθεν ἡ ὥρα θερίσαι, ὅτι ἐξηράνθη ὁ θερισμὸς τῆς γῆς."
+        }
+      ]
+    },
+    {
+      "id": "W09",
+      "scope": "whole Revelation",
+      "title": "Trade, rich merchants and judgment",
+      "james": [
+        "4:13-17",
+        "5:1-3"
+      ],
+      "revelation": [
+        "18:3",
+        "18:11-19"
+      ],
+      "evidence_kinds": [
+        "same word family",
+        "commerce/wealth/judgment relation"
+      ],
+      "kept": "Trade, a city, profit/wealth and its collapse are related.",
+      "changed": "Merchants lament a fallen city; James addresses prospective traders and condemns presumptuous plans, then addresses the rich.",
+      "limits": "Do not silently fuse James’s traders and rich landowners as one explicit group. Vapor and if the Lord wills are not explained by the commerce parallel.",
+      "standing": "existing reading, wording checked",
+      "james_witnesses": [
+        {
+          "ref": "Jas 4:13",
+          "greek": "Ἄγε νῦν οἱ λέγοντες Σήμερον ἢ αὔριον πορευσόμεθα εἰς τήνδε τὴν πόλιν καὶ ποιήσομεν ἐκεῖ ἐνιαυτὸν καὶ ἐμπορευσόμεθα καὶ κερδήσομεν·"
+        },
+        {
+          "ref": "Jas 4:14",
+          "greek": "οἵτινες οὐκ ἐπίστασθε τῆς αὔριον ποία ἡ ζωὴ ὑμῶν· ἀτμὶς γάρ ἐστε ἡ πρὸς ὀλίγον φαινομένη, ἔπειτα καὶ ἀφανιζομένη·"
+        },
+        {
+          "ref": "Jas 4:15",
+          "greek": "ἀντὶ τοῦ λέγειν ὑμᾶς Ἐὰν ὁ Κύριος θελήσῃ, καὶ ζήσομεν καὶ ποιήσομεν τοῦτο ἢ ἐκεῖνο."
+        },
+        {
+          "ref": "Jas 4:16",
+          "greek": "νῦν δὲ καυχᾶσθε ἐν ταῖς ἀλαζονίαις ὑμῶν· πᾶσα καύχησις τοιαύτη πονηρά ἐστιν."
+        },
+        {
+          "ref": "Jas 4:17",
+          "greek": "εἰδότι οὖν καλὸν ποιεῖν καὶ μὴ ποιοῦντι, ἁμαρτία αὐτῷ ἐστιν."
+        },
+        {
+          "ref": "Jas 5:1",
+          "greek": "Ἄγε νῦν οἱ πλούσιοι, κλαύσατε ὀλολύζοντες ἐπὶ ταῖς ταλαιπωρίαις ὑμῶν ταῖς ἐπερχομέναις."
+        },
+        {
+          "ref": "Jas 5:2",
+          "greek": "ὁ πλοῦτος ὑμῶν σέσηπεν, καὶ τὰ ἱμάτια ὑμῶν σητόβρωτα γέγονεν,"
+        },
+        {
+          "ref": "Jas 5:3",
+          "greek": "ὁ χρυσὸς ὑμῶν καὶ ὁ ἄργυρος κατίωται, καὶ ὁ ἰὸς αὐτῶν εἰς μαρτύριον ὑμῖν ἔσται καὶ φάγεται τὰς σάρκας ὑμῶν ὡς πῦρ. ἐθησαυρίσατε ἐν ἐσχάταις ἡμέραις."
+        }
+      ],
+      "revelation_witnesses": [
+        {
+          "ref": "Rev 18:3",
+          "greek": "ὅτι ἐκ τοῦ οἴνου τοῦ θυμοῦ τῆς πορνείας αὐτῆς πέπωκαν πάντα τὰ ἔθνη, καὶ οἱ βασιλεῖς τῆς γῆς μετ’ αὐτῆς ἐπόρνευσαν, καὶ οἱ ἔμποροι τῆς γῆς ἐκ τῆς δυνάμεως τοῦ στρήνους αὐτῆς ἐπλούτησαν."
+        },
+        {
+          "ref": "Rev 18:11",
+          "greek": "καὶ οἱ ἔμποροι τῆς γῆς κλαίουσιν καὶ πενθοῦσιν ἐπ’ αὐτήν, ὅτι τὸν γόμον αὐτῶν οὐδεὶς ἀγοράζει οὐκέτι,"
+        },
+        {
+          "ref": "Rev 18:12",
+          "greek": "γόμον χρυσοῦ καὶ ἀργύρου καὶ λίθου τιμίου καὶ μαργαριτῶν καὶ βυσσίνου καὶ πορφύρας καὶ σιρικοῦ καὶ κοκκίνου, καὶ πᾶν ξύλον θύϊνον καὶ πᾶν σκεῦος ἐλεφάντινον καὶ πᾶν σκεῦος ἐκ ξύλου τιμιωτάτου καὶ χαλκοῦ καὶ σιδήρου καὶ μαρμάρου,"
+        },
+        {
+          "ref": "Rev 18:13",
+          "greek": "καὶ κιννάμωμον καὶ ἄμωμον καὶ θυμιάματα καὶ μύρον καὶ λίβανον καὶ οἶνον καὶ ἔλαιον καὶ σεμίδαλιν καὶ σῖτον καὶ κτήνη καὶ πρόβατα, καὶ ἵππων καὶ ῥεδῶν καὶ σωμάτων, καὶ ψυχὰς ἀνθρώπων."
+        },
+        {
+          "ref": "Rev 18:14",
+          "greek": "καὶ ἡ ὀπώρα σου τῆς ἐπιθυμίας τῆς ψυχῆς ἀπῆλθεν ἀπὸ σοῦ, καὶ πάντα τὰ λιπαρὰ καὶ τὰ λαμπρὰ ἀπώλετο ἀπὸ σοῦ, καὶ οὐκέτι οὐ μὴ αὐτὰ εὑρήσουσιν."
+        },
+        {
+          "ref": "Rev 18:15",
+          "greek": "οἱ ἔμποροι τούτων, οἱ πλουτήσαντες ἀπ’ αὐτῆς, ἀπὸ μακρόθεν στήσονται διὰ τὸν φόβον τοῦ βασανισμοῦ αὐτῆς κλαίοντες καὶ πενθοῦντες,"
+        },
+        {
+          "ref": "Rev 18:16",
+          "greek": "λέγοντες Οὐαὶ οὐαί, ἡ πόλις ἡ μεγάλη, ἡ περιβεβλημένη βύσσινον καὶ πορφυροῦν καὶ κόκκινον, καὶ κεχρυσωμένη ἐν χρυσίῳ καὶ λίθῳ τιμίῳ καὶ μαργαρίτῃ,"
+        },
+        {
+          "ref": "Rev 18:17",
+          "greek": "ὅτι μιᾷ ὥρᾳ ἠρημώθη ὁ τοσοῦτος πλοῦτος. καὶ πᾶς κυβερνήτης καὶ πᾶς ὁ ἐπὶ τόπον πλέων καὶ ναῦται καὶ ὅσοι τὴν θάλασσαν ἐργάζονται, ἀπὸ μακρόθεν ἔστησαν"
+        },
+        {
+          "ref": "Rev 18:18",
+          "greek": "καὶ ἔκραζον βλέποντες τὸν καπνὸν τῆς πυρώσεως αὐτῆς λέγοντες Τίς ὁμοία τῇ πόλει τῇ μεγάλῃ;"
+        },
+        {
+          "ref": "Rev 18:19",
+          "greek": "καὶ ἔβαλον χοῦν ἐπὶ τὰς κεφαλὰς αὐτῶν καὶ ἔκραζον κλαίοντες καὶ πενθοῦντες, λέγοντες Οὐαὶ οὐαί, ἡ πόλις ἡ μεγάλη, ἐν ᾗ ἐπλούτησαν πάντες οἱ ἔχοντες τὰ πλοῖα ἐν τῇ θαλάσσῃ ἐκ τῆς τιμιότητος αὐτῆς, ὅτι μιᾷ ὥρᾳ ἠρημώθη."
+        }
+      ]
+    },
+    {
+      "id": "W10",
+      "scope": "whole Revelation",
+      "title": "Lament made imperative",
+      "james": [
+        "4:8-9",
+        "5:1"
+      ],
+      "revelation": [
+        "18:11",
+        "18:15",
+        "18:19"
+      ],
+      "evidence_kinds": [
+        "same word families",
+        "lament relation",
+        "mood transform"
+      ],
+      "kept": "Weeping and mourning are held together.",
+      "changed": "Reported lament becomes an imperative to mourn/weep; merchants’ catastrophe is read against repentance and impending misery.",
+      "limits": "The imperative begins in 4:8 in this Nestle file, standard modern 4:9. Luke 6:25 and Mark 16:10 are explicit NT comparators.",
+      "standing": "existing reading, wording checked",
+      "james_witnesses": [
+        {
+          "ref": "Jas 4:8",
+          "greek": "ἐγγίσατε τῷ Θεῷ, καὶ ἐγγίσει ὑμῖν. καθαρίσατε χεῖρας, ἁμαρτωλοί, καὶ ἁγνίσατε καρδίας, δίψυχοι. ταλαιπωρήσατε καὶ πενθήσατε καὶ κλαύσατε·"
+        },
+        {
+          "ref": "Jas 4:9",
+          "greek": "ὁ γέλως ὑμῶν εἰς πένθος μετατραπήτω καὶ ἡ χαρὰ εἰς κατήφειαν."
+        },
+        {
+          "ref": "Jas 5:1",
+          "greek": "Ἄγε νῦν οἱ πλούσιοι, κλαύσατε ὀλολύζοντες ἐπὶ ταῖς ταλαιπωρίαις ὑμῶν ταῖς ἐπερχομέναις."
+        }
+      ],
+      "revelation_witnesses": [
+        {
+          "ref": "Rev 18:11",
+          "greek": "καὶ οἱ ἔμποροι τῆς γῆς κλαίουσιν καὶ πενθοῦσιν ἐπ’ αὐτήν, ὅτι τὸν γόμον αὐτῶν οὐδεὶς ἀγοράζει οὐκέτι,"
+        },
+        {
+          "ref": "Rev 18:15",
+          "greek": "οἱ ἔμποροι τούτων, οἱ πλουτήσαντες ἀπ’ αὐτῆς, ἀπὸ μακρόθεν στήσονται διὰ τὸν φόβον τοῦ βασανισμοῦ αὐτῆς κλαίοντες καὶ πενθοῦντες,"
+        },
+        {
+          "ref": "Rev 18:19",
+          "greek": "καὶ ἔβαλον χοῦν ἐπὶ τὰς κεφαλὰς αὐτῶν καὶ ἔκραζον κλαίοντες καὶ πενθοῦντες, λέγοντες Οὐαὶ οὐαί, ἡ πόλις ἡ μεγάλη, ἐν ᾗ ἐπλούτησαν πάντες οἱ ἔχοντες τὰ πλοῖα ἐν τῇ θαλάσσῃ ἐκ τῆς τιμιότητος αὐτῆς, ὅτι μιᾷ ὥρᾳ ἠρημώθη."
+        }
+      ]
+    },
+    {
+      "id": "W11",
+      "scope": "whole Revelation",
+      "title": "Faith and works",
+      "james": [
+        "2:14-26"
+      ],
+      "revelation": [
+        "2:19"
+      ],
+      "evidence_kinds": [
+        "same words",
+        "faith/conduct relation"
+      ],
+      "kept": "Faith and works are coordinated.",
+      "changed": "A commendation is read against the argument that works complete faith.",
+      "limits": "Low specificity. Abraham, Isaac and Rahab are not explained by this relation. Hebrews 11 and Romans 3-4 must be compared; the named exempla retain their scriptural sources.",
+      "standing": "existing reading, wording checked",
+      "james_witnesses": [
+        {
+          "ref": "Jas 2:14",
+          "greek": "Τί τὸ ὄφελος, ἀδελφοί μου, ἐὰν πίστιν λέγῃ τις ἔχειν ἔργα δὲ μὴ ἔχῃ; μὴ δύναται ἡ πίστις σῶσαι αὐτόν;"
+        },
+        {
+          "ref": "Jas 2:15",
+          "greek": "ἐὰν ἀδελφὸς ἢ ἀδελφὴ γυμνοὶ ὑπάρχωσιν καὶ λειπόμενοι τῆς ἐφημέρου τροφῆς,"
+        },
+        {
+          "ref": "Jas 2:16",
+          "greek": "εἴπῃ δέ τις αὐτοῖς ἐξ ὑμῶν Ὑπάγετε ἐν εἰρήνῃ, θερμαίνεσθε καὶ χορτάζεσθε, μὴ δῶτε δὲ αὐτοῖς τὰ ἐπιτήδεια τοῦ σώματος, τί τὸ ὄφελος;"
+        },
+        {
+          "ref": "Jas 2:17",
+          "greek": "οὕτως καὶ ἡ πίστις, ἐὰν μὴ ἔχῃ ἔργα, νεκρά ἐστιν καθ’ ἑαυτήν."
+        },
+        {
+          "ref": "Jas 2:18",
+          "greek": "ἀλλ’ ἐρεῖ τις Σὺ πίστιν ἔχεις, κἀγὼ ἔργα ἔχω· δεῖξόν μοι τὴν πίστιν σου χωρὶς τῶν ἔργων, κἀγώ σοι δείξω ἐκ τῶν ἔργων μου τὴν πίστιν."
+        },
+        {
+          "ref": "Jas 2:19",
+          "greek": "σὺ πιστεύεις ὅτι εἷς ἐστιν ὁ Θεός; καλῶς ποιεῖς· καὶ τὰ δαιμόνια πιστεύουσιν καὶ φρίσσουσιν."
+        },
+        {
+          "ref": "Jas 2:20",
+          "greek": "θέλεις δὲ γνῶναι, ὦ ἄνθρωπε κενέ, ὅτι ἡ πίστις χωρὶς τῶν ἔργων ἀργή ἐστιν;"
+        },
+        {
+          "ref": "Jas 2:21",
+          "greek": "Ἀβραὰμ ὁ πατὴρ ἡμῶν οὐκ ἐξ ἔργων ἐδικαιώθη, ἀνενέγκας Ἰσαὰκ τὸν υἱὸν αὐτοῦ ἐπὶ τὸ θυσιαστήριον;"
+        },
+        {
+          "ref": "Jas 2:22",
+          "greek": "βλέπεις ὅτι ἡ πίστις συνήργει τοῖς ἔργοις αὐτοῦ, καὶ ἐκ τῶν ἔργων ἡ πίστις ἐτελειώθη,"
+        },
+        {
+          "ref": "Jas 2:23",
+          "greek": "καὶ ἐπληρώθη ἡ γραφὴ ἡ λέγουσα Ἐπίστευσεν δὲ Ἀβραὰμ τῷ Θεῷ, καὶ ἐλογίσθη αὐτῷ εἰς δικαιοσύνην, καὶ φίλος Θεοῦ ἐκλήθη."
+        },
+        {
+          "ref": "Jas 2:24",
+          "greek": "ὁρᾶτε ὅτι ἐξ ἔργων δικαιοῦται ἄνθρωπος καὶ οὐκ ἐκ πίστεως μόνον."
+        },
+        {
+          "ref": "Jas 2:25",
+          "greek": "ὁμοίως δὲ καὶ Ῥαὰβ ἡ πόρνη οὐκ ἐξ ἔργων ἐδικαιώθη, ὑποδεξαμένη τοὺς ἀγγέλους καὶ ἑτέρᾳ ὁδῷ ἐκβαλοῦσα;"
+        },
+        {
+          "ref": "Jas 2:26",
+          "greek": "ὥσπερ γὰρ τὸ σῶμα χωρὶς πνεύματος νεκρόν ἐστιν, οὕτως καὶ ἡ πίστις χωρὶς ἔργων νεκρά ἐστιν."
+        }
+      ],
+      "revelation_witnesses": [
+        {
+          "ref": "Rev 2:19",
+          "greek": "Οἶδά σου τὰ ἔργα καὶ τὴν ἀγάπην καὶ τὴν πίστιν καὶ τὴν διακονίαν καὶ τὴν ὑπομονήν σου, καὶ τὰ ἔργα σου τὰ ἔσχατα πλείονα τῶν πρώτων."
+        }
+      ]
+    },
+    {
+      "id": "N01",
+      "scope": "new candidate",
+      "title": "The mouth as a small destructive power",
+      "james": [
+        "3:1-10"
+      ],
+      "revelation": [
+        "9:17-19",
+        "11:5",
+        "13:5-6"
+      ],
+      "evidence_kinds": [
+        "mouth/fire relation",
+        "boasting speech",
+        "scale/agent transform"
+      ],
+      "kept": "A mouth is an organ of power and destruction; great speech is associated with danger.",
+      "changed": "Horses’ mouths emit deadly fire, witnesses’ mouths consume enemies, and a beast’s mouth speaks great things/blasphemy; James makes the tongue boast greatly and set the body/life ablaze.",
+      "limits": "This gathers several distinct scenes and moral valuations; it does not recover one specific scene or the ship/rudder analogy. Rom 3:13-14 supplies a nearer tongue/poison/mouth-curse comparator. Keep residue open.",
+      "standing": "new exploratory comparison; not a sealed prediction or accepted residue closure",
+      "james_witnesses": [
+        {
+          "ref": "Jas 3:1",
+          "greek": "Μὴ πολλοὶ διδάσκαλοι γίνεσθε, ἀδελφοί μου, εἰδότες ὅτι μεῖζον κρίμα λημψόμεθα."
+        },
+        {
+          "ref": "Jas 3:2",
+          "greek": "πολλὰ γὰρ πταίομεν ἅπαντες· εἴ τις ἐν λόγῳ οὐ πταίει, οὗτος τέλειος ἀνήρ, δυνατὸς χαλιναγωγῆσαι καὶ ὅλον τὸ σῶμα."
+        },
+        {
+          "ref": "Jas 3:3",
+          "greek": "εἰ δὲ τῶν ἵππων τοὺς χαλινοὺς εἰς τὰ στόματα βάλλομεν εἰς τὸ πείθεσθαι αὐτοὺς ἡμῖν, καὶ ὅλον τὸ σῶμα αὐτῶν μετάγομεν."
+        },
+        {
+          "ref": "Jas 3:4",
+          "greek": "ἰδοὺ καὶ τὰ πλοῖα, τηλικαῦτα ὄντα καὶ ὑπὸ ἀνέμων σκληρῶν ἐλαυνόμενα, μετάγεται ὑπὸ ἐλαχίστου πηδαλίου ὅπου ἡ ὁρμὴ τοῦ εὐθύνοντος βούλεται·"
+        },
+        {
+          "ref": "Jas 3:5",
+          "greek": "οὕτως καὶ ἡ γλῶσσα μικρὸν μέλος ἐστὶν καὶ μεγάλα αὐχεῖ. ἰδοὺ ἡλίκον πῦρ ἡλίκην ὕλην ἀνάπτει·"
+        },
+        {
+          "ref": "Jas 3:6",
+          "greek": "καὶ ἡ γλῶσσα πῦρ, ὁ κόσμος τῆς ἀδικίας, ἡ γλῶσσα καθίσταται ἐν τοῖς μέλεσιν ἡμῶν, ἡ σπιλοῦσα ὅλον τὸ σῶμα καὶ φλογίζουσα τὸν τροχὸν τῆς γενέσεως καὶ φλογιζομένη ὑπὸ τῆς γεέννης."
+        },
+        {
+          "ref": "Jas 3:7",
+          "greek": "πᾶσα γὰρ φύσις θηρίων τε καὶ πετεινῶν ἑρπετῶν τε καὶ ἐναλίων δαμάζεται καὶ δεδάμασται τῇ φύσει τῇ ἀνθρωπίνῃ,"
+        },
+        {
+          "ref": "Jas 3:8",
+          "greek": "τὴν δὲ γλῶσσαν οὐδεὶς δαμάσαι δύναται ἀνθρώπων· ἀκατάστατον κακόν, μεστὴ ἰοῦ θανατηφόρου."
+        },
+        {
+          "ref": "Jas 3:9",
+          "greek": "ἐν αὐτῇ εὐλογοῦμεν τὸν Κύριον καὶ Πατέρα, καὶ ἐν αὐτῇ καταρώμεθα τοὺς ἀνθρώπους τοὺς καθ’ ὁμοίωσιν Θεοῦ γεγονότας·"
+        },
+        {
+          "ref": "Jas 3:10",
+          "greek": "ἐκ τοῦ αὐτοῦ στόματος ἐξέρχεται εὐλογία καὶ κατάρα. οὐ χρή, ἀδελφοί μου, ταῦτα οὕτως γίνεσθαι."
+        }
+      ],
+      "revelation_witnesses": [
+        {
+          "ref": "Rev 9:17",
+          "greek": "καὶ οὕτως εἶδον τοὺς ἵππους ἐν τῇ ὁράσει καὶ τοὺς καθημένους ἐπ’ αὐτῶν, ἔχοντας θώρακας πυρίνους καὶ ὑακινθίνους καὶ θειώδεις· καὶ αἱ κεφαλαὶ τῶν ἵππων ὡς κεφαλαὶ λεόντων, καὶ ἐκ τῶν στομάτων αὐτῶν ἐκπορεύεται πῦρ καὶ καπνὸς καὶ θεῖον."
+        },
+        {
+          "ref": "Rev 9:18",
+          "greek": "ἀπὸ τῶν τριῶν πληγῶν τούτων ἀπεκτάνθησαν τὸ τρίτον τῶν ἀνθρώπων, ἐκ τοῦ πυρὸς καὶ τοῦ καπνοῦ καὶ τοῦ θείου τοῦ ἐκπορευομένου ἐκ τῶν στομάτων αὐτῶν."
+        },
+        {
+          "ref": "Rev 9:19",
+          "greek": "ἡ γὰρ ἐξουσία τῶν ἵππων ἐν τῷ στόματι αὐτῶν ἐστιν καὶ ἐν ταῖς οὐραῖς αὐτῶν· αἱ γὰρ οὐραὶ αὐτῶν ὅμοιαι ὄφεσιν, ἔχουσαι κεφαλάς, καὶ ἐν αὐταῖς ἀδικοῦσιν."
+        },
+        {
+          "ref": "Rev 11:5",
+          "greek": "καὶ εἴ τις αὐτοὺς θέλει ἀδικῆσαι, πῦρ ἐκπορεύεται ἐκ τοῦ στόματος αὐτῶν καὶ κατεσθίει τοὺς ἐχθροὺς αὐτῶν· καὶ εἴ τις θελήσῃ αὐτοὺς ἀδικῆσαι, οὕτως δεῖ αὐτὸν ἀποκτανθῆναι."
+        },
+        {
+          "ref": "Rev 13:5",
+          "greek": "καὶ ἐδόθη αὐτῷ στόμα λαλοῦν μεγάλα καὶ βλασφημίας, καὶ ἐδόθη αὐτῷ ἐξουσία ποιῆσαι μῆνας τεσσεράκοντα δύο."
+        },
+        {
+          "ref": "Rev 13:6",
+          "greek": "καὶ ἤνοιξεν τὸ στόμα αὐτοῦ εἰς βλασφημίας πρὸς τὸν Θεόν, βλασφημῆσαι τὸ ὄνομα αὐτοῦ καὶ τὴν σκηνὴν αὐτοῦ, τοὺς ἐν τῷ οὐρανῷ σκηνοῦντας."
+        }
+      ]
+    },
+    {
+      "id": "N02",
+      "scope": "new candidate",
+      "title": "Standing at the door",
+      "james": [
+        "5:9"
+      ],
+      "revelation": [
+        "3:20"
+      ],
+      "evidence_kinds": [
+        "same word families",
+        "threshold/arrival relation",
+        "role transform"
+      ],
+      "kept": "Behold, standing and door(s) form an arrival image.",
+      "changed": "The visitor offering a shared meal is read against the judge standing before the doors.",
+      "limits": "Matt 24:33 and Mark 13:29 also have imminent arrival at doors. Singular/plural, posture and the role of the approaching figure differ.",
+      "standing": "new exploratory comparison; no source exclusivity or priority assigned",
+      "james_witnesses": [
+        {
+          "ref": "Jas 5:9",
+          "greek": "μὴ στενάζετε, ἀδελφοί, κατ’ ἀλλήλων, ἵνα μὴ κριθῆτε· ἰδοὺ ὁ κριτὴς πρὸ τῶν θυρῶν ἕστηκεν."
+        }
+      ],
+      "revelation_witnesses": [
+        {
+          "ref": "Rev 3:20",
+          "greek": "Ἰδοὺ ἕστηκα ἐπὶ τὴν θύραν καὶ κρούω· ἐάν τις ἀκούσῃ τῆς φωνῆς μου καὶ ἀνοίξῃ τὴν θύραν, εἰσελεύσομαι πρὸς αὐτὸν καὶ δειπνήσω μετ’ αὐτοῦ καὶ αὐτὸς μετ’ ἐμοῦ."
+        }
+      ]
+    }
+  ],
+  "continuous_james_inventory": [
+    {
+      "ref": "1:1",
+      "standing": "frame",
+      "note": "Prescript; no distinctive recovery of Smyrna’s first/last or dead/alive titles.",
+      "addresses": [
+        "1:1"
+      ]
+    },
+    {
+      "ref": "1:2-4",
+      "standing": "core",
+      "note": "Trial and endurance; S02.",
+      "addresses": [
+        "1:2",
+        "1:3",
+        "1:4"
+      ]
+    },
+    {
+      "ref": "1:5-8",
+      "standing": "open",
+      "note": "Asking wisdom, doubting, sea-wave and double-mindedness.",
+      "addresses": [
+        "1:5",
+        "1:6",
+        "1:7",
+        "1:8"
+      ]
+    },
+    {
+      "ref": "1:9-12",
+      "standing": "core",
+      "note": "Poverty inversion and life-crown; S01/S03. Flower/grass imagery still needs an account.",
+      "addresses": [
+        "1:9",
+        "1:10",
+        "1:11",
+        "1:12"
+      ]
+    },
+    {
+      "ref": "1:13-15",
+      "standing": "qualified",
+      "note": "Agency of temptation; S07. The desire/sin/death birth sequence is additional material.",
+      "addresses": [
+        "1:13",
+        "1:14",
+        "1:15"
+      ]
+    },
+    {
+      "ref": "1:16-18",
+      "standing": "partial",
+      "note": "Firstfruits W07; Father of lights and invariability remain open.",
+      "addresses": [
+        "1:16",
+        "1:17",
+        "1:18"
+      ]
+    },
+    {
+      "ref": "1:19-25",
+      "standing": "qualified",
+      "note": "Hearing/doing S08; mirror, perfect law and liberty remain open.",
+      "addresses": [
+        "1:19",
+        "1:20",
+        "1:21",
+        "1:22",
+        "1:23",
+        "1:24",
+        "1:25"
+      ]
+    },
+    {
+      "ref": "1:26-27",
+      "standing": "partial",
+      "note": "Claim/conduct S09 and bridling; orphans/widows and unspotted religion need an account.",
+      "addresses": [
+        "1:26",
+        "1:27"
+      ]
+    },
+    {
+      "ref": "2:1-7",
+      "standing": "core",
+      "note": "Dense local cluster S03-S06; not every detail of dress/seating is thereby derived.",
+      "addresses": [
+        "2:1",
+        "2:2",
+        "2:3",
+        "2:4",
+        "2:5",
+        "2:6",
+        "2:7"
+      ]
+    },
+    {
+      "ref": "2:8-13",
+      "standing": "open",
+      "note": "Royal law, love command, commandments and mercy/judgment.",
+      "addresses": [
+        "2:8",
+        "2:9",
+        "2:10",
+        "2:11",
+        "2:12",
+        "2:13"
+      ]
+    },
+    {
+      "ref": "2:14-26",
+      "standing": "partial",
+      "note": "Claim/conduct and faith/works; needy bodies, demons and named exempla remain to explain.",
+      "addresses": [
+        "2:14",
+        "2:15",
+        "2:16",
+        "2:17",
+        "2:18",
+        "2:19",
+        "2:20",
+        "2:21",
+        "2:22",
+        "2:23",
+        "2:24",
+        "2:25",
+        "2:26"
+      ]
+    },
+    {
+      "ref": "3:1-12",
+      "standing": "partial",
+      "note": "Bridle and sweet/bitter W03/W04; destructive mouth N01 is only a candidate; ships/rudder remain open.",
+      "addresses": [
+        "3:1",
+        "3:2",
+        "3:3",
+        "3:4",
+        "3:5",
+        "3:6",
+        "3:7",
+        "3:8",
+        "3:9",
+        "3:10",
+        "3:11",
+        "3:12"
+      ]
+    },
+    {
+      "ref": "3:13-18",
+      "standing": "open",
+      "note": "Wisdom from above/below and its qualities; do not manufacture a sevenfold match.",
+      "addresses": [
+        "3:13",
+        "3:14",
+        "3:15",
+        "3:16",
+        "3:17",
+        "3:18"
+      ]
+    },
+    {
+      "ref": "4:1-6",
+      "standing": "open",
+      "note": "Desire, internal war, adulteresses, world friendship, scripture and grace.",
+      "addresses": [
+        "4:1",
+        "4:2",
+        "4:3",
+        "4:4",
+        "4:5",
+        "4:6"
+      ]
+    },
+    {
+      "ref": "4:7-10",
+      "standing": "partial",
+      "note": "Devil S07 and lament W10; purification, double-mindedness and humiliation/exaltation need further reading.",
+      "addresses": [
+        "4:7",
+        "4:8",
+        "4:9",
+        "4:10"
+      ]
+    },
+    {
+      "ref": "4:11-12",
+      "standing": "open",
+      "note": "Slandering/judging, one lawgiver and judge.",
+      "addresses": [
+        "4:11",
+        "4:12"
+      ]
+    },
+    {
+      "ref": "4:13-17",
+      "standing": "partial",
+      "note": "Commerce W09; vapor, Lord willing, boasting and culpable omission remain open.",
+      "addresses": [
+        "4:13",
+        "4:14",
+        "4:15",
+        "4:16",
+        "4:17"
+      ]
+    },
+    {
+      "ref": "5:1-6",
+      "standing": "partial",
+      "note": "Wealth/judgment and harvest cry W01/W02/W08/W09; not a derivation of every accusation.",
+      "addresses": [
+        "5:1",
+        "5:2",
+        "5:3",
+        "5:4",
+        "5:5",
+        "5:6"
+      ]
+    },
+    {
+      "ref": "5:7-11",
+      "standing": "qualified",
+      "note": "Endurance S10; door N02 remains a candidate; farmer, prophets and Job need their own accounts.",
+      "addresses": [
+        "5:7",
+        "5:8",
+        "5:9",
+        "5:10",
+        "5:11"
+      ]
+    },
+    {
+      "ref": "5:12",
+      "standing": "whole-book relation",
+      "note": "Oath W05; Matthew comparator retained.",
+      "addresses": [
+        "5:12"
+      ]
+    },
+    {
+      "ref": "5:13-16",
+      "standing": "open",
+      "note": "Prayer, praise, elders, anointing, healing and confession.",
+      "addresses": [
+        "5:13",
+        "5:14",
+        "5:15",
+        "5:16"
+      ]
+    },
+    {
+      "ref": "5:17-18",
+      "standing": "whole-book relation",
+      "note": "Drought W06; Luke and scripture comparators retained.",
+      "addresses": [
+        "5:17",
+        "5:18"
+      ]
+    },
+    {
+      "ref": "5:19-20",
+      "standing": "qualified",
+      "note": "Rescue from death S11, without the second-death specification.",
+      "addresses": [
+        "5:19",
+        "5:20"
+      ]
+    }
+  ],
+  "literal_audit": {
+    "crown_of_life": {
+      "predicate": "Literal normalized phrase: ton stephanon tēs zōēs",
+      "hits": [
+        "Jas 1:12",
+        "Rev 2:10"
+      ]
+    },
+    "sweet_surface_stem": {
+      "predicate": "Surface substring γλυκ",
+      "hits": [
+        "Jas 3:11",
+        "Jas 3:12",
+        "Rev 10:9",
+        "Rev 10:10"
+      ]
+    },
+    "horse_bridle_surface_stems": {
+      "predicate": "Surface substrings χαλιν AND ιππ in the same verse",
+      "hits": [
+        "Jas 3:3",
+        "Rev 14:20"
+      ]
+    },
+    "oath_heaven_earth_surface_forms": {
+      "predicate": "Surface substrings ομν/ωμοσ/ομοσ AND ουραν AND token γην in the same verse",
+      "hits": [
+        "Jas 5:12",
+        "Rev 10:6"
+      ]
+    },
+    "weep_mourn_surface_stems": {
+      "predicate": "Surface substrings κλα AND πενθ in the same verse",
+      "hits": [
+        "Jas 4:8",
+        "Luke 6:25",
+        "Mark 16:10",
+        "Rev 18:11",
+        "Rev 18:15",
+        "Rev 18:19"
+      ]
+    },
+    "rich_wretched_surface_stems": {
+      "predicate": "Surface substrings πλουσι AND ταλαιπωρ in the same verse",
+      "hits": [
+        "Jas 5:1",
+        "Rev 3:17"
+      ]
+    },
+    "gold_fire_surface_stems": {
+      "predicate": "Surface substrings χρυσ AND πυρ in the same verse",
+      "hits": [
+        "1Pet 1:7",
+        "Jas 5:3",
+        "Rev 3:18"
+      ]
+    },
+    "reap_cry_surface_stems": {
+      "predicate": "Surface substrings θερι AND κρα in the same verse",
+      "hits": [
+        "Jas 5:4",
+        "Rev 14:15"
+      ]
+    }
+  },
+  "address_warning": "Nestle1904 puts be afflicted / mourn / weep at the end of Jas 4:8; the standard modern reference is Jas 4:9. Witnesses keep seated addresses.",
+  "manifest_bookkeeping": {
+    "source_pericope_entries": 21,
+    "distinct_addresses_listed": 51,
+    "match_addresses_missing_from_coverage_list": [
+      "2:22"
+    ],
+    "note": "Neither count is semantic coverage. Entries overlap; Jas 2:22 appears in emissions but not the pericope coverage list. Five residue topics are not a complete continuous inventory."
+  },
+  "untransferred_smyrna_particulars": [
+    "Smyrna place-name",
+    "first/last and dead/alive superscription as such",
+    "ten days",
+    "second death as such"
+  ],
+  "required_letter_comparator": {
+    "ref": "Rev 3:7-13",
+    "name": "Philadelphia",
+    "shared": [
+      "contested assembly",
+      "false identity claim",
+      "trial",
+      "endurance",
+      "crown"
+    ],
+    "distinction": "Smyrna alone in the seven letters joins the exact crown-of-life phrase to the explicit poor/rich reversal."
+  },
+  "next_test": "Freeze relation judgments and alternate-source witnesses before a fresh reader/instrument evaluation; compare equal-budget spans across all Revelation with the crown retained and masked. Report Smyrna versus Philadelphia separately from recovery of wider relations."
+}

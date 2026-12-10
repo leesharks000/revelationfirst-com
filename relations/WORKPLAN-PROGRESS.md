@@ -49,3 +49,11 @@ No passage/methods observations were added; no frozen architecture packet or for
 The indexed data release remains v0.12.20. The newer custody notebook and formulation are ahead of that projection. All six E6/calibration identities remain outside the combined methods records; source-summary arithmetic must be reconciled before intake. UNIT-CAL-02 passes its own revised gate, but UNIT-CAL-03 fails to recover the known Galatians–Revelation relation. E6-CH-01 and E6-CH-02 retain their failed numerical gates as vocabulary results and are set aside as tests of the frame. UNIT-CAL-04 recovers supplied partners at verse grain under all three scores. The [calibration development brief](/relations/CALIBRATION-TARGET.md) defines the target, transfer checks and queue 28.
 
 Live desktop checks for the graph are recorded separately from open native-reader, remote-source, mobile and all-route acceptance. The revised next queue above is the instrument development queue; the working formulation keeps its own research sequence.
+
+## James branch reading — 2026-12-09
+
+[JAMES-SMYRNA-01 reading](/unfolding/notebook/work/custody/james/JAMES-SMYRNA-01-READING.md) · [Witnesses and inventory](/unfolding/notebook/work/custody/james/JAMES-SMYRNA-01.json)
+
+Completed a bounded review of the existing James unfolding: 11 Smyrna readings, 11 wider Revelation readings and two separately marked new candidates, with Greek witnesses, retained/changed relations and alternative comparators. A continuous inventory accounts once for each of James’s 108 seated verse addresses; it does not claim that each is mapped. All 27 NT inputs were checksum-verified and eight explicit surface-text predicates executed. Those wording checks are not a semantic instrument run. The existing rare-hook distribution does not measure Smyrna’s organizing importance; Philadelphia is retained as the close letter comparator. The older five-topic residue list is not an exhaustive whole-James inventory.
+
+Still open: fresh recovery of the combined trial–promise–poverty relation, crown-masked comparison with Philadelphia, recovery of the wider transforms, wider scriptural/wisdom comparisons, and direction. No LINKS run or new sealed result is claimed; no passage/methods counts or frozen assignment changed. The James page now links the review.
