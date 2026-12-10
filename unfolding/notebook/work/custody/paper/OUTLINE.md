@@ -18,7 +18,9 @@ This is the account to be weighed. It is reconstructed in its strongest form, wi
 
 ## I. The census: every revelation in the letters
 
-*Data: `CENSUS.md`, `census.json`, `census.py`.*
+*Data: `CENSUS.md`, `census.json`, `census.py`; the stratum, `STRATUM.md`, `stratum.json`, `stratum.py`.*
+
+0. **The stratum.** Excluding the citation reading means excluding the reading- and writing-mediated stratum of Paul (Lee, 10:20); that is how the settlement is maintained, across the board (10:21). STRATUM-01: 127 of Paul's 2,031 verses carry a lemma of writing, reading or revelation; a quarter of his text lies within two verses of one, a third with the hidden-and-disclosed vocabulary; Rom, 1–2 Cor and Gal hold 99 of the 127. The census's moves are rules for reading the stratum, not local judgements.
 
 1. **32 loci in 8 letters.** Every ἀποκαλύπτω and ἀποκάλυψις in the 21 letters, with its construction and any writing or reading within two verses.
 2. **The method.** At each locus, name the work an exclusion of the citation reading requires, from a fixed list:
