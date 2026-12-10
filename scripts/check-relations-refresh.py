@@ -23,7 +23,7 @@ for row in historical['records']:
   raw=(ROOT/p).read_bytes();assert blob(raw)==historical['sources'][row['collection']]['gitBlob'];cache[p]=json.loads(raw)
  original=at(cache[p],row['pointer']);assert original.get('id')==row['sourceId']
 assert len(cache)==9 and len(historical['records'])==2269
-catalog=read('relations/api/v1/catalog.json');assert catalog['version']=='0.13.0';assert catalog['counts']['methodsObservations']==5410;assert catalog['counts']['methodsExperiments']==70
+catalog=read('relations/api/v1/catalog.json');assert catalog['version'] in {'0.13.0','0.14.0'};assert catalog['counts']['methodsObservations']==5410;assert catalog['counts']['methodsExperiments']==70
 for field in ['researchSources','researchShard','researchIntake','historicalDiscovery','calibrationReconciliation','releaseReview','researchBrowser','browserAcceptance']:
  p=ROOT/catalog['endpoints'][field].lstrip('/');assert p.exists(),field
 intro=(ROOT/'relations/INTRODUCTION.md').read_text();assert '5,410' in intro and '70 dataset projections' in intro and 'v0.13.0' in intro

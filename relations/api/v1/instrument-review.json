@@ -860,5 +860,14 @@
     "Independent readers and further calibrated role/event measurement",
     "Physical-device and exhaustive edition testing",
     "Versioned alternative architectural views"
-  ]
+  ],
+  "interfaceRelease": "0.14.0",
+  "measurement": {
+    "workspace": "/relations/measure/",
+    "manifest": "/relations/api/v1/links-browser.json",
+    "sourceFixtures": "/relations/api/v1/links-browser-fixtures.json",
+    "browserAcceptance": "/relations/api/v1/links-browser-acceptance.json",
+    "upstream": "links2 v0.3.1 (5.19bl)",
+    "standing": "Replay access, not a new scorer or calibration. Original Float64 ranks; all twelve channels and source witnesses. Data populations remain v0.13."
+  }
 }

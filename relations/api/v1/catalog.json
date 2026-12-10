@@ -1,8 +1,8 @@
 {
-  "version": "0.13.0",
+  "version": "0.14.0",
   "schema": "RF-RELATIONS-STATIC/1",
   "title": "The New Testament and Its Extended Literature — Total Relations Inventory",
-  "status": "Pinned research refresh: expanded custody, 33 newer typed source datasets, separate historical discovery and provenance exports; continuing semantic census.",
+  "status": "Public LINKS v0.3.1 measurement replay with Greek witnesses, all twelve feature channels, original ranks and provenance exports; v0.13 data populations retained.",
   "sourceCommit": "4f57b9b2f53619563759235db009862ed271a8b9",
   "repository": "leesharks000/revelationfirst-com",
   "corpusCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
@@ -155,7 +155,14 @@
     "browserAcceptance": "/relations/api/v1/browser-acceptance-v0.13.0.json",
     "deploymentChecks": "/relations/api/v1/deployment-checks-v0.13.0.json",
     "localBrowserAcceptance": "/relations/api/v1/browser-acceptance-local-v0.13.0.json",
-    "refreshControls": "/relations/api/v1/refresh-controls-v0.13.0.json"
+    "refreshControls": "/relations/api/v1/refresh-controls-v0.13.0.json",
+    "linksWorkspace": "/relations/measure/",
+    "linksModule": "/relations/api/v1/links.mjs",
+    "linksManifest": "/relations/api/v1/links-browser.json",
+    "linksSourceFixtures": "/relations/api/v1/links-browser-fixtures.json",
+    "linksPackagingControls": "/relations/api/v1/links-packaging-controls.json",
+    "linksBrowserAcceptance": "/relations/api/v1/links-browser-acceptance.json",
+    "linksBuilder": "/scripts/build-links-browser.py"
   },
   "sources": [
     {
@@ -580,5 +587,16 @@
     "custody": "Pinned source d9a9aa12430cc3c8ff20e662f71d5b6fccf8e9e6: 225 numbered/identified source rows, seven count summaries, seven comparative assignment rows and three dated session interpretations (242 browse records), with 59 prose blocks. All 112 prior row bodies and 69 legacy passage links retained. Source-author renumbering preserves content IDs. No new literary edges inferred.",
     "workResources": "67-work discovery index joins custody, combined methods and provisional architecture with nine separately held historical collections. Literal historical work-name mentions remain distinct from participants and verified loci."
   },
-  "researchSourceCommit": "d9a9aa12430cc3c8ff20e662f71d5b6fccf8e9e6"
+  "researchSourceCommit": "d9a9aa12430cc3c8ff20e662f71d5b6fccf8e9e6",
+  "measurement": {
+    "version": "0.1.0",
+    "upstreamVersion": "links2 v0.3.1 (5.19bl)",
+    "sourceCommit": "8d0386fcc41cfd0599a3bfc3bbdd6ed20ad0f891",
+    "featureVerses": 7943,
+    "revelationVerses": 405,
+    "books": 27,
+    "kinds": 12,
+    "dataPopulationRelease": "0.13.0",
+    "scope": "NT Greek against whole Revelation; verse retrieval and exact-pair witnesses; no new historical calibration or exclusive assignment"
+  }
 }

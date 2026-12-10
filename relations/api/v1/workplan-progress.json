@@ -1,6 +1,6 @@
 {
   "schema": "revelationfirst.workplan-progress.v1",
-  "release": "0.13.0",
+  "release": "0.14.0",
   "date": "2026-12-10",
   "plan": "/relations/RESEARCH-PLAN-v0.8.md",
   "planBlobAtCheckpoint": "040cacb52f799beaa5d255161b961a8fd030e6c8",
@@ -164,7 +164,8 @@
         "Historical seams and competing explanations retained without forced arrows",
         "56-cell FRAME contract, six balanced partitions and 16 unrestricted assignments sealed with scorer",
         "Native Philo/Scrolls loader and selectors verify hashes and preserve source-unit identity",
-        "Typed current architecture preserves four received eastern name groups, missing positions, work populations and distinct outcome channels"
+        "Typed current architecture preserves four received eastern name groups, missing positions, work populations and distinct outcome channels",
+        "Current LINKS v0.3.1 replay accessible in public reader: 7943 NT feature verses against 405 Revelation verses; original score and witness fixtures checked"
       ],
       "openAcceptance": [
         "Extend multi-anchor role/event transformations and ambiguity handling",
@@ -177,9 +178,12 @@
         "/relations/api/v1/macula.mjs",
         "/relations/AD-PRED-01-FRAME-PAIR-01-PROTOCOL-v0.2.md",
         "/relations/architecture-tests/v0.2/SCOPE-REVIEW.md",
-        "/relations/api/v1/architecture-scope.json"
+        "/relations/api/v1/architecture-scope.json",
+        "/relations/measure/",
+        "/relations/api/v1/links-browser.json",
+        "/relations/api/v1/links-browser-acceptance.json"
       ],
-      "thisTranche": "Entity/outcome scope closed as a revision; 44-cell partial and 56-cell sensitivity populations distinguished without a new run"
+      "thisTranche": "Current exploratory scorer exposed interactively with detection contract, source witnesses and provenance; calibration remains a distinct open task"
     },
     {
       "id": "WP7",
@@ -193,7 +197,8 @@
         "Graph-first interface and dedicated home/nav entrance; recorded live desktop checks for search/selection, zoom, drag/reset, source layers and fullscreen fallback",
         "Standalone instrument introduction and dated source/data review implemented",
         "Research browser exposes 405 pinned source files and nine historical collections / 2269 discovery records; 67-work resource index; selected-record and graph-session exports",
-        "Real Chromium desktop and emulated-phone acceptance passed for graph, introduction, methods, research, work discovery, custody and native reader; route smoke checks for atlas/field/scholarship"
+        "Real Chromium desktop and emulated-phone acceptance passed for graph, introduction, methods, research, work discovery, custody and native reader; route smoke checks for atlas/field/scholarship",
+        "Current LINKS v0.3.1 replay accessible in public reader: 7943 NT feature verses against 405 Revelation verses; original score and witness fixtures checked"
       ],
       "openAcceptance": [
         "Publish omissions and licensing limits",
@@ -215,9 +220,12 @@
         "/relations/INSTRUMENT-REVIEW-2026-12-09.md",
         "/relations/research/",
         "/relations/api/v1/historical-discovery.json",
-        "/relations/api/v1/browser-acceptance-v0.13.0.json"
+        "/relations/api/v1/browser-acceptance-v0.13.0.json",
+        "/relations/measure/",
+        "/relations/api/v1/links-browser.json",
+        "/relations/api/v1/links-browser-acceptance.json"
       ],
-      "thisTranche": "Current research discoverable, typed source components indexed, exports implemented and reader acceptance recorded separately from literary conclusions"
+      "thisTranche": "Current exploratory scorer exposed interactively with detection contract, source witnesses and provenance; calibration remains a distinct open task"
     }
   ],
   "counts": {
@@ -271,7 +279,10 @@
     "newTypedDatasets": 33,
     "researchDiscoverableFiles": 405,
     "historicalDiscoveryRecords": 2269,
-    "historicalDiscoveryCollections": 9
+    "historicalDiscoveryCollections": 9,
+    "measurementFeatureVerses": 7943,
+    "measurementRevelationVerses": 405,
+    "measurementKinds": 12
   },
   "completedTranches": [
     {
@@ -366,37 +377,42 @@
         "Graph sessions and selected methods/custody/research records export with provenance",
         "Introduction and current status synchronized with the realized release"
       ]
+    },
+    {
+      "release": "0.14.0",
+      "completed": [
+        "Current LINKS v0.3.1 replay accessible in public reader: 7943 NT feature verses against 405 Revelation verses",
+        "All twelve channels, direct/context totals and Greek feature witnesses exposed; original Float64 ranks retained",
+        "Verse-preserving unit retrieval, exact-pair reading, reading URLs and source-linked JSON export implemented",
+        "Eight upstream score/rank/witness fixtures reproduced; desktop and emulated-phone checks pass; corrupted sources rejected",
+        "Graph and wider-edition surface-token workspace link to current measurement; v0.13 data populations unchanged"
+      ]
     }
   ],
   "tranche": {
-    "release": "0.13.0",
+    "release": "0.14.0",
     "completed": [
-      "225 custody source rows / 242 browse records with prior identities retained",
-      "33 datasets / 326 source components added; combined 5410 / 70",
-      "All six previously pending E6/calibration identities included with original gates and later corrections",
-      "CAL01 intake arithmetic fixed to saved 21 windows / 16 primary / 18 diagnostic; source disagreement retained",
-      "Nine historical collections searchable separately with exact original-record expansion",
-      "Research and historical discovery connected to 67-work resources",
-      "Graph sessions and selected methods/custody/research records export with provenance",
-      "Introduction and current status synchronized with the realized release"
+      "Current LINKS v0.3.1 replay accessible in public reader: 7943 NT feature verses against 405 Revelation verses",
+      "All twelve channels, direct/context totals and Greek feature witnesses exposed; original Float64 ranks retained",
+      "Verse-preserving unit retrieval, exact-pair reading, reading URLs and source-linked JSON export implemented",
+      "Eight upstream score/rank/witness fixtures reproduced; desktop and emulated-phone checks pass; corrupted sources rejected",
+      "Graph and wider-edition surface-token workspace link to current measurement; v0.13 data populations unchanged"
     ],
     "advanced": [
-      "WP1",
-      "WP3",
-      "WP4",
-      "WP5",
       "WP6",
       "WP7"
     ],
     "unchanged": [
-      "WP2"
+      "WP1",
+      "WP2",
+      "WP3",
+      "WP4",
+      "WP5"
     ],
     "stillOpen": [
-      "Independent collation and 425 ambiguous Philo loci",
-      "Further calibrated semantic/role measurement and independent readers",
-      "Raw exposure/null recovery and historical reruns",
-      "Physical-device and exhaustive cross-edition acceptance",
-      "Ongoing intake after the pinned source cutoff"
+      "Independent calibration and held-out relations",
+      "Long-range discourse transformations and non-NT semantic adapters",
+      "Physical-device and exhaustive edition acceptance"
     ]
   },
   "nextQueue": [
@@ -537,6 +553,9 @@
     "browserAcceptance": "/relations/api/v1/browser-acceptance-v0.13.0.json",
     "newHistoricalExecutions": 0,
     "newIndependentReaders": 0,
-    "newPassageRecords": 0
-  }
+    "newPassageRecords": 0,
+    "interfaceRelease": "0.14.0",
+    "measurementAcceptance": "/relations/api/v1/links-browser-acceptance.json"
+  },
+  "dataPopulationRelease": "0.13.0"
 }

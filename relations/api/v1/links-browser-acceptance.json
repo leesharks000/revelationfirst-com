@@ -1,0 +1,106 @@
+{
+  "schema": "RF-LINKS-BROWSER-ACCEPTANCE/1",
+  "date": "2026-12-10",
+  "status": "passed",
+  "base": "http://127.0.0.1:8767",
+  "checks": [
+    {
+      "mode": "desktop",
+      "check": "loads all-kinds replay, ranks against all Revelation, fits viewport",
+      "status": "passed"
+    },
+    {
+      "mode": "desktop",
+      "check": "James crown preserves negated receive frame at Revelation 3:11",
+      "status": "passed"
+    },
+    {
+      "mode": "desktop",
+      "check": "measurement export carries all kinds, weights, witnesses, source hashes and limits",
+      "status": "passed"
+    },
+    {
+      "mode": "desktop",
+      "check": "exact named link retained beside semantic/relational channels",
+      "status": "passed"
+    },
+    {
+      "mode": "desktop",
+      "check": "unit selection preserves two verse retrievals with restricted target scope and full ranks",
+      "status": "passed"
+    },
+    {
+      "mode": "desktop",
+      "check": "reading URL restores unit, score mode, candidate scope and selected pair",
+      "status": "passed"
+    },
+    {
+      "mode": "desktop",
+      "check": "invalid range clears previous measurements and prevents stale export",
+      "status": "passed"
+    },
+    {
+      "mode": "desktop",
+      "check": "eight upstream score/rank/witness fixtures reproduced exactly; corrupted hash rejected",
+      "status": "passed"
+    },
+    {
+      "mode": "desktop",
+      "check": "graph passes selected NT work/address to explicitly edition-qualified measurement",
+      "status": "passed"
+    },
+    {
+      "mode": "desktop",
+      "check": "wider-edition comparative field links current engine and keeps surface-only scope visible",
+      "status": "passed"
+    },
+    {
+      "mode": "emulated-phone",
+      "check": "loads all-kinds replay, ranks against all Revelation, fits viewport",
+      "status": "passed"
+    },
+    {
+      "mode": "emulated-phone",
+      "check": "James crown preserves negated receive frame at Revelation 3:11",
+      "status": "passed"
+    },
+    {
+      "mode": "emulated-phone",
+      "check": "measurement export carries all kinds, weights, witnesses, source hashes and limits",
+      "status": "passed"
+    },
+    {
+      "mode": "emulated-phone",
+      "check": "exact named link retained beside semantic/relational channels",
+      "status": "passed"
+    },
+    {
+      "mode": "emulated-phone",
+      "check": "unit selection preserves two verse retrievals with restricted target scope and full ranks",
+      "status": "passed"
+    },
+    {
+      "mode": "emulated-phone",
+      "check": "reading URL restores unit, score mode, candidate scope and selected pair",
+      "status": "passed"
+    },
+    {
+      "mode": "emulated-phone",
+      "check": "invalid range clears previous measurements and prevents stale export",
+      "status": "passed"
+    },
+    {
+      "mode": "emulated-phone",
+      "check": "graph passes selected NT work/address to explicitly edition-qualified measurement",
+      "status": "passed"
+    },
+    {
+      "mode": "emulated-phone",
+      "check": "wider-edition comparative field links current engine and keeps surface-only scope visible",
+      "status": "passed"
+    }
+  ],
+  "checkCount": 19,
+  "pageErrors": [],
+  "standing": "Engineering acceptance only. Phone viewport emulation, not physical-device testing. No new historical experiment, independent reader or directional calibration."
+}

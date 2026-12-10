@@ -1,0 +1,31 @@
+{
+  "schema": "RF-LINKS-PACKAGING-CONTROLS/1",
+  "status": "passed",
+  "date": "2026-12-10",
+  "sourceCommit": "8d0386fcc41cfd0599a3bfc3bbdd6ed20ad0f891",
+  "sourceHashes": {
+    "unfolding/notebook/work/instrument/links2.py": "602e61abd4fd3441f87fe5e44658941d5f13970622518f810e3e2d4adca21fc1",
+    "unfolding/notebook/work/instrument/items.py": "29cbdccf19c48f5387487cdc3a33b9fa7b1ac5bd0c6e30544e7d2890f0821835",
+    "unfolding/notebook/work/instrument/relations.py": "23bf1b9bfe00d478a702343750a037d78566a8f03c8c42f1ea5e5b4bc7cfc490",
+    "unfolding/notebook/work/custody/root/root2.py": "694764f43bedca49e0af3e7339b8e54986007141b04b549c931582155d3501fa",
+    "unfolding/notebook/scripts/rel.py": "6e2f8f213533de2cd422a908df38c7b2f4c2d81dc37bf4ec56bf4cb3cec9b1a6",
+    "unfolding/notebook/work/paths.py": "6b73b3a9998f4484a6a6502d28f589e1711b2f4b8224270fcaf759dc0bfa40e7"
+  },
+  "maculaSha256": "c7cf33b8273c0f549e3582d1610603c86210c18e1f245bb80a69281622385fa5",
+  "books": 27,
+  "featureVerseCount": 7943,
+  "revelationVerses": 405,
+  "files": 102,
+  "packedBytes": 73965627,
+  "maxFloat32ContributionSumError": 7.30042691543531e-06,
+  "rankingPrecision": "Unscaled Float64 upstream D and S totals; no recalibrated score",
+  "newHistoricalExperiments": 0,
+  "newIndependentReaders": 0,
+  "payloadHashesVerified": 102,
+  "decodedHashesVerified": 102,
+  "featureRowsVerified": 7943,
+  "sourceDependencyHashesVerified": 6,
+  "sourceDependenciesUnchangedFromPinnedTree": true,
+  "witnessFeatureFrequenciesVerified": true,
+  "sourceFramesPreserved": 35549
+}
