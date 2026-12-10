@@ -508,9 +508,15 @@
       "custodyRow": "5.19ar",
       "brief": "/relations/CALIBRATION-TARGET.md",
       "standing": "Saved results and scripts inspected; ranks and script hashes checked; corpus not rerun. Original count checkpoint retained.",
-      "organizationalAnchor": "Muratorian seven recipient groups compared explicitly with John's seven churches; direction bracketed; not a supplied church-to-branch bijection.",
+      "organizationalAnchor": "Muratorian Fragment: Paul, following the order of his predecessor John, writes by name to seven churches; John, though he writes to seven, speaks to all. The witness states a relation and a direction. The instrument calibrates on the relation; its measurements decide direction in neither sense. Not a supplied church-to-branch bijection.",
       "correction": "UNIT-CAL-02 affinity calibration does not establish sensitivity to Revelation-Paul transformations. E6-CH-01 and E6-CH-02 retain failed numerical gates as vocabulary results and are set aside as tests of the frame.",
-      "next": "Queue 28: aggregate local detections; define discovery hits/nulls; freeze before second-relation transfer; survey all western addresses against whole Revelation."
+      "next": "Queue 28: aggregate local detections; define discovery hits/nulls; freeze before second-relation transfer; survey all western addresses against whole Revelation.",
+      "anchorCorrected": {
+        "date": "2026-12-10",
+        "custodyRow": "5.19dt",
+        "was": "Muratorian seven recipient groups compared explicitly with John's seven churches; direction bracketed; not a supplied church-to-branch bijection.",
+        "why": "The bracketing is the instrument's, not the witness's."
+      }
     },
     "machineReview": "/relations/api/v1/instrument-review.json",
     "researchIntake": [

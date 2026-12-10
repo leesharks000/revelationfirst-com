@@ -5,7 +5,9 @@ Saved-result inspection at repository commit `7f9c36f97b2165b7eccccc3fbcf9bfbd1a
 
 ## The anchors
 
-The Muratorian Fragment explicitly relates Paul's seven recipient churches to John's seven churches. We take that testimony as an organizational calibration anchor. The instrument should represent what the witness says before attempting to explain it. The calibration brackets historical direction: recognizing the correspondence does not require deciding which composition came first.
+The Muratorian Fragment says that Paul, *following the order of his predecessor John* (*sequens prodecessoris sui Iohannis ordinem*), writes by name to seven churches, and that John in the Apocalypse, though he writes to seven, speaks to all (Tregelles 1867, continuous text: *et Johannis enim in apocalebsy licet septem eccleseis scribat tamen omnibus dicit*). We take that testimony as the organizational calibration anchor and represent what it says: a relation between the two sevens, and a direction, John first and Paul following. The calibration requires an instrument to recover the relation. No measurement here is read as deciding direction, either way. The received reading, that "predecessor" names John's earlier apostleship and that the comparison defends Paul's letters to particular churches as universal, is recorded beside the witness, not in place of it.
+
+*Corrected 2026-12-10 (custody §5.19dt): the brief formerly said that the calibration "brackets historical direction". The bracketing was of the instrument's measurements; the witness itself states a direction.*
 
 The Fragment's Pauline sequence is Corinth, Ephesus, Philippi, Colossae, Galatia, Thessalonica, Rome. Corinth and Thessalonica each contain two letters while remaining one recipient branch. Individual addressees and Hebrews are outside this seven. This is an explicit relation between collections, not a supplied seven-pair correspondence between particular church letters. Its ordering, grouping and exclusions must remain inspectable. Source standing: custody §5.4, citing the Fragment seated for #1838; any subsequent transcription or edition change must retain that provenance.
 
