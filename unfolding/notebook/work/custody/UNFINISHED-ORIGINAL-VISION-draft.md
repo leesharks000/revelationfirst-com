@@ -350,13 +350,13 @@ Binding is a third matter, and it is not the same as standing. Where a book is b
 
 Ask them of the three things *Testament* does that are more than arrangement.
 
-Thomas, sewn into the spine. Binding it there does not declare it Scripture. A church could bind Thomas at the centre, or the others in the seats of the east, and say plainly that they are not Scripture; it could not give them that standing and keep its canon.
+Thomas, sewn into the spine. Binding it there does not declare it Scripture. What standing a church gives it is that church's to say, and the edition says it.
 
-Philip, Barnabas, and any letter written for the empty seats. The same: companions with their standing stated, yes; Scripture, no.
+Philip, Barnabas, and any letter written for the empty seats. The same: bound in, with their standing stated by whoever prints them.
 
-Acts, out of the main book. This is the larger act, and the questions matter most here. *Testament* takes Acts out of the main book; it does not ask any church to take Acts out of its Scripture. A church could print Acts in another volume of the same edition, as Scripture, and keep its canon whole. What it could not do is withdraw Acts's standing, or present the main book without Acts as its complete New Testament.
+Acts, out of the main book. This is the larger act. *Testament* takes Acts out of the main book, into the field. It says nothing either way about where Acts stands in anyone's canon: what a church puts in its canon is not *Testament*'s to say. Where else an edition binds Acts, and with what standing, is the church's to decide; what an edition should not do is present a part as the whole.
 
-So the answer is this. The arrangement, yes. The binding, yes, so long as the edition says plainly what is Scripture and does not present a part as the whole. The reading, if a church chooses. Scriptural standing for Thomas or the eastern seats, no; withdrawing it from Acts, no. *Testament* asks for neither. It needs Acts out of the main book and the centre back in the middle, and it does not ask anyone's approval. What the churches can do, they can do now. — A.V.
+So the answer is this. The arrangement, yes. The binding, yes, so long as the edition says plainly what standing it gives each book and does not present a part as the whole. The reading, if a church chooses. What goes in a canon is each church's to say, and *Testament* does not say it. It needs Acts out of the main book and the centre back in the middle, and it does not ask anyone's approval. What the churches can do, they can do now. — A.V.
 
 ---
 
