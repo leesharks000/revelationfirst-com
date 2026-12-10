@@ -1,0 +1,389 @@
+{
+  "schema": "RF-RELATIONS-DEPLOYMENT-CHECKS/1",
+  "release": "0.13.0",
+  "date": "2026-12-10",
+  "releaseCommit": "306c478e77a508c911b4e9b302bcec4482018f5b",
+  "status": "passed",
+  "files": [
+    {
+      "path": "index.html",
+      "status": 200,
+      "bytes": 77331,
+      "gitBlob": "590097cd1a2e19b66cc7a6bc6fb857b188b0bd8a",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/INSTRUMENT-REVIEW-2026-12-10.md",
+      "status": 200,
+      "bytes": 5561,
+      "gitBlob": "c6bba1ebae50baf408da9e65156541de2de34a7d",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/INTRODUCTION.md",
+      "status": 200,
+      "bytes": 11973,
+      "gitBlob": "f5a97390d98821bf0ed51d09dc5c11255ede5d3e",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/WORKING-STATE.md",
+      "status": 200,
+      "bytes": 50127,
+      "gitBlob": "b900b8946ddff66677fb827bae53545c5a1c374d",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/WORKPLAN-PROGRESS.md",
+      "status": 200,
+      "bytes": 8762,
+      "gitBlob": "c27403de20ef9bb0cc324b296ef9b9d197fbf05b",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/api/v1/README.md",
+      "status": 200,
+      "bytes": 52919,
+      "gitBlob": "cab43f923f53b587fa9dcef9646046c376c39f70",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/api/v1/browser-acceptance-local-v0.13.0.json",
+      "status": 200,
+      "bytes": 6841,
+      "gitBlob": "201885c2399d684b7173883aa6f07bcdc0a5563c",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/api/v1/browser-acceptance-v0.13.0.json",
+      "status": 200,
+      "bytes": 6841,
+      "gitBlob": "201885c2399d684b7173883aa6f07bcdc0a5563c",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/api/v1/build-custody-ledger.py",
+      "status": 200,
+      "bytes": 10529,
+      "gitBlob": "cec1d6ab518cdeee2692a0492c66485c906aeb12",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/api/v1/build-historical-discovery.py",
+      "status": 200,
+      "bytes": 3855,
+      "gitBlob": "1912d2b9e7ae0a90d18dee274635d748a63e1735",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/api/v1/build-methods-work-index.py",
+      "status": 200,
+      "bytes": 5565,
+      "gitBlob": "91b3b32b5dc34021ee7bcad0c346d09ad071f98e",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/api/v1/build-research-refresh.py",
+      "status": 200,
+      "bytes": 7561,
+      "gitBlob": "8b027338fc461a6e5b78dece5b75ed871c29874f",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/api/v1/build-work-resource-index.py",
+      "status": 200,
+      "bytes": 3972,
+      "gitBlob": "a2694351b8c1d6eb0d2e6082be1b032d77d3440a",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/api/v1/build-workplan-progress.py",
+      "status": 200,
+      "bytes": 36933,
+      "gitBlob": "fcf240a935f6c621cedf81d9259c266570a66e73",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/api/v1/calibration-reconciliation.json",
+      "status": 200,
+      "bytes": 1008,
+      "gitBlob": "87e11ea9d3b994f4486358df5d4b31917f2f7861",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/api/v1/catalog.json",
+      "status": 200,
+      "bytes": 31795,
+      "gitBlob": "2fa7e19c856314f2889c48250cf467c56ee87d9d",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/api/v1/check-custody-scope-indexing.mjs",
+      "status": 200,
+      "bytes": 7439,
+      "gitBlob": "411d58d93bc849e4f1ce7042f59ffb1b58beb9dc",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/api/v1/custody-ledger.json",
+      "status": 200,
+      "bytes": 1097773,
+      "gitBlob": "c74446542e6b4221fdb9f1b92c327dfcda649f2d",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/api/v1/custody-scope-indexing-controls.json",
+      "status": 200,
+      "bytes": 1315,
+      "gitBlob": "619ed99f986796b5afe76a7d8117f662c58ec448",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/api/v1/export.mjs",
+      "status": 200,
+      "bytes": 410,
+      "gitBlob": "49ea17523fd3493b02dad57c59c523a158ae16b0",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/api/v1/historical-discovery.json",
+      "status": 200,
+      "bytes": 940587,
+      "gitBlob": "c8051c8ac934ca73e7aa18345e6718568c0f83f7",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/api/v1/instrument-review.json",
+      "status": 200,
+      "bytes": 30324,
+      "gitBlob": "4d465a690b05ceb7910bacc774683e07782fd7c9",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/api/v1/methods-research-shard.json",
+      "status": 200,
+      "bytes": 1053043,
+      "gitBlob": "fd796bb0bc714b8679e4cc7a3432818448b23b52",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/api/v1/methods-work-index.json",
+      "status": 200,
+      "bytes": 435979,
+      "gitBlob": "4bb1b501f7be4a55148454b80e17adc2d479d08d",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/api/v1/methods.mjs",
+      "status": 200,
+      "bytes": 2768,
+      "gitBlob": "73fff66f67c4e411f01358ed4bf994a307f5e522",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/api/v1/refresh-controls-v0.13.0.json",
+      "status": 200,
+      "bytes": 632,
+      "gitBlob": "62a73bfd882442bbda4c48b13647c442c583dad8",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/api/v1/research-intake-controls.json",
+      "status": 200,
+      "bytes": 5882,
+      "gitBlob": "b7cf95bdd2b2ecbe53794d1bb1b6b9638ca087f2",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/api/v1/research-sources.json",
+      "status": 200,
+      "bytes": 191819,
+      "gitBlob": "8e7794d8e3b66428d4f83ed2cff681d996bd75ae",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/api/v1/work-resource-index.json",
+      "status": 200,
+      "bytes": 49235,
+      "gitBlob": "edaa723a2fee4da3fe60314f1a44d97a5510328b",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/api/v1/workplan-current.py",
+      "status": 200,
+      "bytes": 8446,
+      "gitBlob": "a4357f02ecafdd4017d4448466d7066587263829",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/api/v1/workplan-progress.json",
+      "status": 200,
+      "bytes": 29251,
+      "gitBlob": "27764f0bac4179a9a72c38a42fe433474197353d",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/build-introduction.py",
+      "status": 200,
+      "bytes": 4793,
+      "gitBlob": "1c00becb089ad477fe34e65783b25d2eb49bccb3",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/custody/custody-ui.mjs",
+      "status": 200,
+      "bytes": 2547,
+      "gitBlob": "1f10b7e852b7648596be599e73621da390506d34",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/custody/index.html",
+      "status": 200,
+      "bytes": 1947,
+      "gitBlob": "fb9fe6b99f9fce56e1be29ae13bca109c9417266",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/explorer/explorer.mjs",
+      "status": 200,
+      "bytes": 11333,
+      "gitBlob": "fe0cb74189616ead1b08bd9855dd260073debb23",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/explorer/index.html",
+      "status": 200,
+      "bytes": 11595,
+      "gitBlob": "06433e3c55b967f1662a1736ae56c4d2367f05ce",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/explorer/spatial.mjs",
+      "status": 200,
+      "bytes": 9561,
+      "gitBlob": "6bcfc277679c2fb7248f5543ba8026a7582c54f9",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/introduction/index.html",
+      "status": 200,
+      "bytes": 15441,
+      "gitBlob": "007f4040bfdc29d3e5586b5d51d68b8944116f63",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/methods/index.html",
+      "status": 200,
+      "bytes": 5067,
+      "gitBlob": "8ef6a1af0a4419b9189bb87115ab851425078f6e",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/methods/methods-ui.mjs",
+      "status": 200,
+      "bytes": 2355,
+      "gitBlob": "f9f746f417e71a74a1b346d21ec9876e527f203f",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/research/index.html",
+      "status": 200,
+      "bytes": 2249,
+      "gitBlob": "99ad63b396aab0d23336e45228a6ea9ed7548651",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/research/research-ui.mjs",
+      "status": 200,
+      "bytes": 3530,
+      "gitBlob": "25414f9d5d488c04b39fe3f44b03284ed09499e6",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/sources/custody/context.json",
+      "status": 200,
+      "bytes": 1351,
+      "gitBlob": "1dd3b809939b009c37514486ebcdd22fedb4de71",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/sources/custody/ledger-v0.12.20.json",
+      "status": 200,
+      "bytes": 320125,
+      "gitBlob": "eb04eb2fcb12ec9918192450b3f1354e8982ba4c",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/sources/custody/notebook-v0.13.0.md",
+      "status": 200,
+      "bytes": 305522,
+      "gitBlob": "7a1c53cdd0ac9d3ef9404ba0efc773fb05113435",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/sources/custody/row-work-tags.json",
+      "status": 200,
+      "bytes": 49265,
+      "gitBlob": "19b5aa8ca685a181ca7ddbb867446cee530c158a",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/sources/research/instrument-review-2026-12-09.json",
+      "status": 200,
+      "bytes": 17367,
+      "gitBlob": "32d6e768f3006acea26f6e20995c3c4d0155dc10",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/sources/research/intake-v0.13.0.json",
+      "status": 200,
+      "bytes": 29048,
+      "gitBlob": "b3d3d400415764b8e9bfe327efc3ae0d5be73e67",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/sources/research/source-tree-v0.13.0.json",
+      "status": 200,
+      "bytes": 138382,
+      "gitBlob": "71ce7343d03fb6c2b4010839b4a3ac929d48d013",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/sources/research/workplan-v0.12.20.md",
+      "status": 200,
+      "bytes": 15497,
+      "gitBlob": "df408d6881e16ef79dd08764fd0559b98d175c5c",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/work-index/index.html",
+      "status": 200,
+      "bytes": 1247,
+      "gitBlob": "7ad31d7ada1a8cc9d5fba7566bb0a158a51bd4b2",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "relations/work-index/work-index-ui.mjs",
+      "status": 200,
+      "bytes": 1211,
+      "gitBlob": "b744d00ced2e34154ea7a928f6de2f5b7d77b7b5",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "scripts/check-relations-browser.py",
+      "status": 200,
+      "bytes": 8467,
+      "gitBlob": "f41b4edf66751902f5ff5a79d8d54bbb183527e9",
+      "matchesCommittedBytes": true
+    },
+    {
+      "path": "scripts/check-relations-refresh.py",
+      "status": 200,
+      "bytes": 3626,
+      "gitBlob": "b800abef95a80e9f2c1cd29524df87fca2662d04",
+      "matchesCommittedBytes": true
+    }
+  ],
+  "count": 54,
+  "standing": "HTTP bytes of all 54 initial-release files match their committed Git blobs. Browser acceptance and source-to-record checks are separate."
+}

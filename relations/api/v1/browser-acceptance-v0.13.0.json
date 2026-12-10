@@ -1,7 +1,7 @@
 {
   "schema": "RF-RELATIONS-BROWSER-ACCEPTANCE/1",
   "date": "2026-12-10",
-  "base": "http://127.0.0.1:8765",
+  "base": "https://www.revelationfirst.com",
   "engine": "Chromium 151 / Playwright; environment HTTP proxy; HTTPS certificate checking disabled for environment transport",
   "standing": "Desktop and emulated mobile viewport checks, not a physical-device test or exhaustive acceptance of every edition. External native sources were actually fetched and verified by browser code.",
   "checks": [
@@ -160,5 +160,6 @@
   ],
   "status": "passed",
   "release": "0.13.0",
-  "phase": "prepublication local acceptance"
+  "phase": "postpublication live-site acceptance",
+  "releaseCommit": "306c478e77a508c911b4e9b302bcec4482018f5b"
 }

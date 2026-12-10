@@ -152,7 +152,10 @@
     "calibrationReconciliation": "/relations/api/v1/calibration-reconciliation.json",
     "researchIntakeControls": "/relations/api/v1/research-intake-controls.json",
     "releaseReview": "/relations/INSTRUMENT-REVIEW-2026-12-10.md",
-    "browserAcceptance": "/relations/api/v1/browser-acceptance-v0.13.0.json"
+    "browserAcceptance": "/relations/api/v1/browser-acceptance-v0.13.0.json",
+    "deploymentChecks": "/relations/api/v1/deployment-checks-v0.13.0.json",
+    "localBrowserAcceptance": "/relations/api/v1/browser-acceptance-local-v0.13.0.json",
+    "refreshControls": "/relations/api/v1/refresh-controls-v0.13.0.json"
   },
   "sources": [
     {

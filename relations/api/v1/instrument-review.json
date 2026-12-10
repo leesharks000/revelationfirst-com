@@ -25,7 +25,11 @@
     "browser": "/relations/api/v1/browser-acceptance-v0.13.0.json",
     "physicalDevices": "not tested",
     "historicalExecutionsAdded": 0,
-    "independentReadersAdded": 0
+    "independentReadersAdded": 0,
+    "liveBrowserChecks": 26,
+    "initialDeploymentFilesHashMatched": 54,
+    "deploymentChecks": "/relations/api/v1/deployment-checks-v0.13.0.json",
+    "initialReleaseCommit": "306c478e77a508c911b4e9b302bcec4482018f5b"
   },
   "calibration": "All six previously pending identities included, plus later transfer, genre, composition and James results. CAL01 saved-row discrepancy explicitly retained. Target-calibration failure and corrected church-test scope remain visible.",
   "newResearch": [

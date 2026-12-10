@@ -35,3 +35,7 @@ The graph keeps its explicitly labeled earlier working architecture. Later poles
 ## Continuing work
 
 The [workplan](/relations/WORKPLAN-PROGRESS.md) retains 425 ambiguous Philo loci, independent edition/manuscript collation, exact classical-source links, raw exposure/null recovery, historical rerun inputs, further calibrated semantic/role measurements and independent readers. These are ongoing research tasks, not claims fulfilled by adding a source file to an index. The present release realizes the public interfaces described in the introduction while publishing their scope and limits. It does not deposit the introduction or the current research paper.
+
+## Publication postflight
+
+Release commit `306c478e77a508c911b4e9b302bcec4482018f5b` is live. All 54 initial-release files were fetched from revelationfirst.com and matched their committed Git blobs. The 26 browser checks passed again against the live HTTPS site at desktop and emulated-phone sizes, including actual remote native sources and provenance exports. [Deployment checks](/relations/api/v1/deployment-checks-v0.13.0.json) and the current browser report preserve the observations; the prepublication local report is retained separately. Repository Deletion Guardian completed successfully. No formal deposit was made.
