@@ -322,13 +322,31 @@ Each piece is defensible alone. Together they are one decision, repeated at both
 
 9.4. **Answering the title.** The way we read the epistles makes sense, but only by maintenance at every locus, and the maintenance is not in the texts. Revelation last is not a finding about the texts. It is a reading, produced and maintained by this work. It needs maintaining because the texts, read on their surface, do not support it: the sentences put revelation beside writing, the opening of Galatians runs the opening of Revelation, and the incipit stands where a title stands. §3 shows the maintenance being done inside a single commentary. What the maintenance protects is a property claim. Texts made by recomposition, read as recomposition, belong to the line of the books they rewrite. Read as experience, they belong to the community that had the experience. The way we read the epistles makes sense only if the possibility of the book is excluded in advance. Without that exclusion its pieces do not hold together, and Alford shows the exclusion working inside a single note. With the possibility admitted, the simplest account of the texts we have is this. Revelation came first, as a book, in largely its present form. The letters developed from it, returned to the scriptures it had compressed, and argued among themselves. Other configurations are possible, some plausible, and each needs evidence to move from the simplest account of what is visible.
 
-9.5. **The rival.** Revelation as a later synthesis, drawing on the letters, is the substantive alternative. Its developed form is Frankfurter's: Revelation appropriates the authority of the Pauline collection, and its incipit appropriates Paul's phrase for a text. It owes an account of the same configurations:
-- why the synthesis kept Paul's greeting and frame and none of his letter body;
-- why its exact items fall one to a letter;
-- why it compressed every source except these;
-- why Galatians runs its opening.
+9.5. **The two accounts.** The generic asymmetry runs at both ends, and Revelation late makes both ends make substantially less sense. Set out with the evidence gathered here (`RECOMPOSITION.md`, `HUB-INVENTORY.md`, `GALATIANS-TRACE.md`), the two accounts are these.
 
-Conventional chronology gains it nothing, since the chronology is drawn from the same narrative that supplies the experience reading.
+**Revelation late.** One late book has the letters and the gospels in hand:
+- It departs substantially from their form. Its seven are τάδε λέγει documents built from Septuagint parts, with no trace of the Greek letter (§5.2).
+- It resynthesizes them through the Septuagint, which it reads throughout (§6.1).
+- It wholly transforms their Jesus Christ into the figure of its opening vision. That figure is one like a son of man (Dan 7:13; Rev 1:13), robed as Zechariah's high priest, standing in the midst of the lampstands as Philo's dividing Logos stands in the midst of the seven (#1735, §VI.1; #1758), the Word of God with the sword from the mouth (19:13, 15).
+- It treats their texts differently from every other source it compresses. It takes one or two exact items from each letter and leaves the form, argument and order of every letter untouched, while it visibly compresses Ezekiel, Daniel, Isaiah, Zechariah and Exodus (§6.4).
+
+On this account the letters and gospels need hypothetical ancestors to explain their primary innovations: the Christian letter, its greeting, an authoritative Jesus speaking to communities, the commission to read and test. Those ancestors cannot be inspected and cannot be falsified, the "pre-Pauline" layer of #1735. The account makes the end it places last less intelligible, because a synthesizer of uniform method breaks its method for one body of sources. It makes the end it places first less intelligible too, because the first texts arrive with their forms and no visible source for them.
+
+**Revelation first.** The first text is logically traceable from the Septuagint and Philo:
+- the frame is Daniel's encyclical;
+- the seven are the edict's and the oracle's forms with a part of their own gathered from Ezekiel, Jeremiah, the Psalms, Zechariah and 4 Maccabees (§5.2);
+- the figure in the midst comes from Zechariah's vision and Philo's lampstand (#1735).
+
+It performs a coherent synthesis around the developed figure of the son of man as Jesus. Its own letters, the seven, emerge within the same matrix of compressive operation as the rest of the book, from the edicts and the oracles. It commissions further writing: Ὃ βλέπεις γράψον εἰς βιβλίον καὶ πέμψον ταῖς ἑπτὰ ἐκκλησίαις (1:11), γράψον twelve times. A host of later literature then adapts its materials disparately:
+- the letters take its frame, its greeting and its commission (§5.3);
+- each letter takes its part of the book by a small set of operations, run, invert, turn, transfer, split, allegorize, interiorize (`RECOMPOSITION.md`);
+- one or two rare items fall to each letter (§6.3);
+- each letter returns to the Septuagint passages the book compressed, often taking another figure from the same passage (the field rule, #1823, §7.3);
+- the gospels stage and narrate the same book (#1812; #1833; #1821).
+
+The letters' generic innovations have a clear antecedent in one extant book, a source that commissions them.
+
+The first account needs a broken method at one end and unseen ancestors at the other. The second needs one book, and the book is extant. Its remaining price is chronological, and it is owed on Revelation's side as well as Paul's. The Nero cipher and the count of kings (Rev 13:18; 17:10) are the internal anchors that place the book's received form after 54. Revelation first, as a book in largely its present form, must read them otherwise or place the letters later. #1735 (§II) prices that claim and does not pay it. This paper does not pay it either.
 
 9.6. **The missing ancestors.** *Revelation First* (#1735) found the received sequence anomalous. It begins with the literature whose Christian ancestry must be reconstructed, the "pre-Pauline" layer, and ends with the literature whose ancestry can be read. That reconstruction is the other face of the separation measured here. Read the ἀποκάλυψις loci as experience, and Paul's gospel has no written source, so one must be built behind the letters out of formulae and oral kerygma. Read them as reading, and Gal 1:12 names an extant source. Rom 16:26 says how the mystery was made manifest. And 1 Thess 4:15's ἐν λόγῳ κυρίου, the first missing ancestor on the received chronology, gets a candidate that can be read. The ancestors are missing because the reading that would find them is withheld at the one word where they are named.
 

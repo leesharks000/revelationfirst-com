@@ -13,7 +13,7 @@ Lee, 11:14: "if paul takes an episode from the law and expands it to a chapter l
   - **close:** wording transformed, the source unmistakable;
   - **figure:** a sequence or role taken without much of the wording.
 
-Relations to Revelation are recorded as relations. The last column of the borrowing table says what STRATUM-02 (string matching, §5.19cl) saw at the verse, so the instrument's blindness is on record beside the reading.
+Relations to Revelation are recorded as relations. Priority within the archive: the Isaiah 49 frame, the Deuteronomy 13 curse, the labour field and the fusion of Deut 27:26 with 28:58 and 29:20 at 3:10 were read first in *Erasing the Reader* (#1823, §7.3 and line 644 of v1.2) and are found again here. The Elijah template behind 1:13–24 is new here. The last column of the borrowing table says what STRATUM-02 (string matching, §5.19cl) saw at the verse, so the instrument's blindness is on record beside the reading.
 
 ## Chapter 1
 
