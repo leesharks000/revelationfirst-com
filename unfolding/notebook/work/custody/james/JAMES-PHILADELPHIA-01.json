@@ -1,9 +1,9 @@
 {
   "id": "JAMES-PHILADELPHIA-01",
-  "version": "0.1",
+  "version": "0.2",
   "date": "2026-12-09",
   "standing": "Exploratory reader comparison prompted by Lee Sharks; not a sealed test, independent replication, LINKS run or source-direction result.",
-  "question": "Does James take opposite polarity from material in Philadelphia?",
+  "question": "Within James, is material associated with Smyrna treated with opposite polarity to corresponding material associated with Philadelphia?",
   "finding": "Some material permits argument-position exchange or contrasting treatment, especially feet/rank and who keeps whom. Endurance, the crown, truthfulness, the name and divine gifts also retain positive valuation. A uniform reversal is not supported by this reading.",
   "polarity_dimensions": [
     "affirmation or negation",
@@ -564,7 +564,7 @@
   ],
   "address_warning": "Nestle1904 puts be afflicted / mourn / weep at the end of Jas 4:8; the standard modern reference is Jas 4:9. Witnesses keep seated addresses.",
   "counts_are": "Twelve reader comparison rows, including weak candidates; not twelve accepted links or independent observations.",
-  "next_check": "Separate opposition in value from agent/recipient exchange; compare Smyrna and Philadelphia on the same motifs without requiring one exclusive home for James.",
+  "next_check": "Compare Smyrna and Philadelphia on the same motifs within James; retain preserved, reversed, agency-exchanged and unresolved outcomes. Do not assemble the polarity contrast from disjoint cherry-picked motifs.",
   "additional_nt_comparators": [
     {
       "book": "John",
@@ -609,5 +609,60 @@
         }
       ]
     }
-  ]
+  ],
+  "question_as_initially_understood": "Does James take opposite polarity from material in Philadelphia?",
+  "clarification_2026_12_10": {
+    "user_wording": "i meant in terms of the smyrna material, if james took the opposite polarity of the material from philadelphia. two witnesses",
+    "design": "Compare the same shared motif in Smyrna, Philadelphia and James; distinguish source-conditioned treatment from generic James–Philadelphia opposition.",
+    "standing": "Clarified exploratory hypothesis; no new scored instrument result, accepted link or observation count.",
+    "paired_fields": [
+      {
+        "field": "trial",
+        "smyrna": "Rev 2:10 — testing undergone",
+        "philadelphia": "Rev 3:10 — keeping from the hour",
+        "james": "Jas 1:2–4,12 — endurance and approval",
+        "assessment": "Qualified contrast; protection from/through not resolved"
+      },
+      {
+        "field": "status",
+        "smyrna": "Rev 2:9 — poor yet rich",
+        "philadelphia": "Rev 3:8–9 — little strength and opponents at feet",
+        "james": "Jas 2:3–6 — poor rich in faith; footstool hierarchy condemned",
+        "assessment": "Candidate changed treatment with different participants; both source addresses can vindicate lowliness"
+      },
+      {
+        "field": "crown",
+        "smyrna": "Rev 2:10 — future gift of life-crown",
+        "philadelphia": "Rev 3:11 — retention of crown",
+        "james": "Jas 1:12 — future receipt of promised life-crown",
+        "assessment": "Affirmative Smyrna anchor; no explicit negation of Philadelphia"
+      },
+      {
+        "field": "assembly",
+        "smyrna": "Rev 2:9 — hostile assembly formula",
+        "philadelphia": "Rev 3:9 — same formula",
+        "james": "Jas 2:2–7 — readers own assembly examined",
+        "assessment": "Shared material; source and opposite polarity not discriminated"
+      }
+    ],
+    "two_witness_hypothesis": {
+      "independent_textual_features": [
+        "Smyrna and Philadelphia stand second and sixth, symmetric about the fourth address",
+        "Both lack an explicit rebuke",
+        "Both have the synagogue-of-Satan designation"
+      ],
+      "witness_locus": "Rev 11:3–4 calls the two witnesses two lampstands",
+      "limit": "The passage does not name Smyrna and Philadelphia. Identification is proposed, not established.",
+      "primary_text_urls": [
+        "https://www.biblegateway.com/passage/?search=Revelation%202&version=KJV",
+        "https://www.biblegateway.com/passage/?search=Revelation%203&version=KJV",
+        "https://www.biblegateway.com/passage/?search=Revelation%2011%3A3-4&version=KJV"
+      ]
+    },
+    "separate_claims": [
+      "source attribution",
+      "differential treatment/polarity within James",
+      "identification of the two witnesses"
+    ]
+  }
 }

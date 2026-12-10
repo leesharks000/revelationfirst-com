@@ -1,10 +1,30 @@
 # James and Philadelphia: what changes polarity?
 
-JAMES-PHILADELPHIA-01 · 9 December 2026 · v0.1 · exploratory reading
+JAMES-PHILADELPHIA-01 · begun 9 December 2026 · v0.2, clarified 10 December · exploratory reading
 
 [Smyrna and whole-Revelation review](JAMES-SMYRNA-01-READING.md) · [Comparison rows and Greek witnesses](JAMES-PHILADELPHIA-01.json)
 
 Lee Sharks’s question: might James take the opposite polarity of material from Philadelphia? The comparison below reads Rev 3:7–13 against James. It identifies some promising changes of position and agency, alongside substantial agreement. No uniform inversion is established. These are twelve reader comparison rows, including weak candidates, with 67 verse witnesses. They are not twelve accepted discoveries or independent observations, and no semantic instrument or sealed test was run.
+
+## Clarification — 10 December: opposite treatments of the two source addresses
+
+Lee clarified: “i meant in terms of the smyrna material, if james took the opposite polarity of the material from philadelphia. two witnesses”.
+
+The primary question is therefore **differential treatment within James**: does James preserve or affirm material associated with Smyrna while reversing corresponding material associated with Philadelphia? The earlier review compared Philadelphia with James motif by motif. That evidence remains, but does not by itself answer the clarified, three-text question.
+
+| Shared field | Smyrna | Philadelphia | James and the proposed contrast |
+|---|---|---|---|
+| Trial | The readers are to undergo testing and be faithful through death (2:10). | The speaker promises keeping from the hour of testing (3:10). | Enduring trial produces approval and receipt of the life-crown (1:2–4, 12): closer to Smyrna’s exposed/enduring position. Protection from versus through the hour is not resolved here, so the Philadelphia contrast is qualified. |
+| Low status and vindication | Materially poor, yet rich (2:9). | Little strength; opponents will bow before the readers’ feet (3:8–9). | God’s poor are rich in faith (2:5), while subordinating the poor below a footstool is condemned (2:3–6). This permits preserved Smyrna material alongside a changed treatment of Philadelphia’s bodily hierarchy, but the actors change and both source scenes can vindicate the lowly. |
+| Crown | A life-crown will be given (2:10). | A crown must be retained against loss (3:11). | A promised life-crown will be received (1:12). Smyrna is the exact affirmative anchor; Philadelphia’s retention is not explicitly negated. This is a limit on a uniform opposite-polarity model. |
+| Contested assembly | The hostile assembly is called a synagogue of Satan (2:9). | The same designation recurs (3:9). | James’s own assembly is scrutinized (2:2–7). This shared wording does not discriminate the two source addresses or prove opposite treatments. |
+
+The test must ask whether a **consistent difference between source-conditioned operations** survives across these shared fields. It must not infer positive Smyrna from the crown alone and negative Philadelphia from a different, selectively chosen motif. A candidate reversal needs its actors, action, evaluation and position recorded together; preserved treatment and unresolved cases remain in the comparison.
+
+The proposed two-witness connection has a structural starting point independent of James: Smyrna and Philadelphia occupy positions **2 and 6**, symmetrically around position 4; both lack an explicit rebuke; both have the distinctive hostile-assembly formula. Rev 11:3–4 calls the two witnesses two lampstands. **It does not name Smyrna and Philadelphia.** Identifying those two churches with those witnesses is a hypothesis to test, not an established identification.
+
+The clarified working hypothesis is: **James may articulate the relation between two corresponding Revelation addresses, preserving one treatment and transforming the other.** Source attribution, differential polarity, and identification of the two witnesses remain three separate claims. No previous comparison row becomes a confirmed inversion because this framing has changed.
+
 
 ## The kinds of material
 
