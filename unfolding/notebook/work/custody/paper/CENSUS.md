@@ -1,5 +1,7 @@
 # CENSUS-01 — revelation in the letters
 
+> **Status (§5.19ck, Lee 2026-12-10 10:27).** The census investigates where literary referentiality is removed from revelation, not whether each locus is a citation. The WORK column's split between NONE (event) and W (citation needs work) was the coder's own separation of experiential from literary reference, and is withdrawn as a frame: future disclosures were coded NONE at 1 Cor 1:7 and 3:13 and W3 at 2 Th 1:7 on the same ground. Recoding is pending, against a control: the Abraham passages, where reading mediation is not excluded. At 1 Cor 2:10, W8 is withdrawn.
+
 Custody notebook §5.19ci. Built by `census.py` from MACULA (Nestle 1904). The WORK column is Claude's reading, for Lee's review: what an exclusion of the citation reading needs at each locus (codes in `census.py`).
 
 **32 loci** in 8 letters. Loci needing no work (an event reading the locus supports): 10. Loci needing work: 22, with 34 units of work.
@@ -15,7 +17,7 @@ Work by kind: NONE 10; W1 3; W2 8; W3 6; W4 3; W5 3; W6 7; W7 1; W8 1; W9 2.
 | ROM 8:19 | ἡ γὰρ ἀποκαραδοκία τῆς κτίσεως τὴν ἀποκάλυψιν τῶν υἱῶν τοῦ Θεοῦ ἀπεκδέχεται. |  |  | NONE | the revealing of the sons of God awaited |
 | ROM 16:25 | Τῷ δὲ δυναμένῳ ὑμᾶς στηρίξαι κατὰ τὸ εὐαγγέλιόν μου καὶ τὸ κήρυγμα Ἰησοῦ Χριστοῦ,κατὰ ἀποκάλυψιν μυστηρίου χρόνοις αἰωνίοις σεσιγημένου, | κατα | ROM 16:22, ROM 16:26 | W5 W6 | κατὰ ἀποκάλυψιν, then made manifest διὰ γραφῶν προφητικῶν (16:26); Tertius ὁ γράψας τὴν ἐπιστολήν (16:22) |
 | 1CO 1:7 | ὥστε ὑμᾶς μὴ ὑστερεῖσθαι ἐν μηδενὶ χαρίσματι,ἀπεκδεχομένους τὴν ἀποκάλυψιν τοῦ Κυρίου ἡμῶν Ἰησοῦ Χριστοῦ· |  |  | NONE | awaited, as 1 Pet 1:7, 13 |
-| 1CO 2:10 | ἡμῖν γὰρ ἀπεκάλυψεν ὁ Θεὸς διὰ τοῦ Πνεύματος·τὸ γὰρ Πνεῦμα πάντα ἐραυνᾷ,καὶ τὰ βάθη τοῦ Θεοῦ. |  | 1CO 2:9 | W6 W8 | follows καθὼς γέγραπται (2:9) quoting a text the Septuagint does not hold; the standing account posits a lost apocryphon |
+| 1CO 2:10 | ἡμῖν γὰρ ἀπεκάλυψεν ὁ Θεὸς διὰ τοῦ Πνεύματος·τὸ γὰρ Πνεῦμα πάντα ἐραυνᾷ,καὶ τὰ βάθη τοῦ Θεοῦ. |  | 1CO 2:9 | W6 | follows καθὼς γέγραπται (2:9): a transformed composite of Isa 64:4 and 65:16–17; revelation stated after a reading (W8 withdrawn, §5.19ck) |
 | 1CO 3:13 | ἑκάστου τὸ ἔργον φανερὸν γενήσεται·ἡ γὰρ ἡμέρα δηλώσει,ὅτι ἐν πυρὶ ἀποκαλύπτεται,καὶ ἑκάστου τὸ ἔργον ὁποῖόν ἐστιν τὸ πῦρ αὐτὸ δοκιμάσει. |  |  | NONE | the day revealed in fire |
 | 1CO 14:6 | νῦν δέ,ἀδελφοί,ἐὰν ἔλθω πρὸς ὑμᾶς γλώσσαις λαλῶν,τί ὑμᾶς ὠφελήσω,ἐὰν μὴ ὑμῖν λαλήσω ἢ ἐν ἀποκαλύψει ἢ ἐν γνώσει ἢ ἐν προφητείᾳ ἢ διδαχῇ; | εν |  | W2 | speaking ἐν ἀποκαλύψει beside knowledge, prophecy, teaching |
 | 1CO 14:26 | Τί οὖν ἐστιν,ἀδελφοί;ὅταν συνέρχησθε,ἕκαστος ψαλμὸν ἔχει,διδαχὴν ἔχει,ἀποκάλυψιν ἔχει,γλῶσσαν ἔχει,ἑρμηνείαν ἔχει·πάντα πρὸς οἰκοδομὴν γινέσθω. |  |  | W2 | brought to the assembly beside a psalm and a teaching |

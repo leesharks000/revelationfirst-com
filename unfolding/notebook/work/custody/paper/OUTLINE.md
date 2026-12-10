@@ -20,7 +20,9 @@ This is the account to be weighed. It is reconstructed in its strongest form, wi
 
 *Data: `CENSUS.md`, `census.json`, `census.py`; the stratum, `STRATUM.md`, `stratum.json`, `stratum.py`.*
 
-0. **The stratum.** Excluding the citation reading means excluding the reading- and writing-mediated stratum of Paul (Lee, 10:20); that is how the settlement is maintained, across the board (10:21). STRATUM-01: 127 of Paul's 2,031 verses carry a lemma of writing, reading or revelation; a quarter of his text lies within two verses of one, a third with the hidden-and-disclosed vocabulary; Rom, 1–2 Cor and Gal hold 99 of the 127. The census's moves are rules for reading the stratum, not local judgements.
+0. **What the census investigates** (Lee, 10:27). Not whether each locus is a citation, but where the standing interpretation removes literary referentiality from revelation, and on what warrant. The epistles are reading-mediated compositions at every level; no one excludes reading mediation where Paul treats Abraham. That work is not done there, and it is done at every reference to revelation. The census shows the separation of experiential from literary reference already in place for revelation, absent elsewhere, and unnatural in the letters' own procedure. The event/citation split in the first coding (NONE against W) was itself that separation, supplied by the coder: 1 Cor 1:7 and 3:13 were coded NONE while 2 Th 1:7 was coded W3 on the same ground. To be recoded against a control (Abraham).
+
+0a. **The stratum.** Excluding the citation reading means excluding the reading- and writing-mediated stratum of Paul (Lee, 10:20); that is how the settlement is maintained, across the board (10:21). STRATUM-01: 127 of Paul's 2,031 verses carry a lemma of writing, reading or revelation; a quarter of his text lies within two verses of one, a third with the hidden-and-disclosed vocabulary; Rom, 1–2 Cor and Gal hold 99 of the 127. The census's moves are rules for reading the stratum, not local judgements.
 
 1. **32 loci in 8 letters.** Every ἀποκαλύπτω and ἀποκάλυψις in the 21 letters, with its construction and any writing or reading within two verses.
 2. **The method.** At each locus, name the work an exclusion of the citation reading requires, from a fixed list:
@@ -31,7 +33,7 @@ This is the account to be weighed. It is reconstructed in its strongest form, wi
    - W5: κατὰ ἀποκάλυψιν split from κατὰ τὰς γραφάς;
    - W6: writing beside the revelation set aside;
    - W7: the opening configuration discounted;
-   - W8: a lost text preferred to a known one;
+   - W8: a lost text preferred to a known one (withdrawn at 1 Cor 2:9–10, §5.19ck);
    - W9: the apocalypse form discounted.
 
    Where the locus itself supports an event reading, mark it NONE and claim nothing. Honesty about the ten NONE loci is what gives the other twenty-two their force.
@@ -51,7 +53,7 @@ This is the account to be weighed. It is reconstructed in its strongest form, wi
    - 1 Pet 1:10–12: the prophets who searched.
 
    The standing account has to hold revelation apart from the writing in the same sentence (W6).
-6. **1 Cor 2:9–10.** καθὼς γέγραπται quotes a text the Septuagint does not hold, and "God revealed it to us" follows. Paul cites a written apocalyptic source by the scripture formula. The standing account supplies a lost apocryphon (W8) while refusing the known book. Here the burden is plainest: Paul demonstrably cites non-Septuagint revelation as written.
+6. **1 Cor 2:9–10.** καθὼς γέγραπται introduces a composite assembled from Isaiah and transformed: Isa 64:4 (ἀπὸ τοῦ αἰῶνος οὐκ ἠκούσαμεν οὐδὲ οἱ ὀφθαλμοὶ ἡμῶν εἶδον … τὰ ἔργα σου ἃ ποιήσεις τοῖς ὑπομένουσιν) and Isa 65:16–17 (οὐκ ἀναβήσεται αὐτῶν ἐπὶ τὴν καρδίαν; οὐδ᾿ οὐ μὴ ἐπέλθῃ αὐτῶν ἐπὶ τὴν καρδίαν), verified in the seated Septuagint. Then: ἡμῖν γὰρ ἀπεκάλυψεν ὁ θεός. Revelation follows a transformed reading, in sequence, in Paul's own words. Isa 65:17 is the verse Rev 21:1, 4 transforms (new heaven and new earth; the former things gone, τὰ πρῶτα ἀπῆλθαν), and ὅσα ἡτοίμασεν ὁ θεός stands with Rev 21:2 (ἀπὸ τοῦ θεοῦ ἡτοιμασμένην) and 12:6 (ἡτοιμασμένον ἀπὸ τοῦ θεοῦ): a relation through the shared Isaian source, not a citation. What the locus establishes is the conjunction: a reading-mediated revelation, stated as such. The earlier claim that the quotation is absent from the Septuagint, and the lost-apocryphon cost (W8), are withdrawn (§5.19ck).
 7. **The norm formula.** Gal 2:2, Rom 16:25 and Eph 3:3 all read κατὰ ἀποκάλυψιν. It is the construction of κατὰ τὰς γραφάς (1 Cor 15:3–4). Reading it otherwise is W5.
 8. **The assembly.** In 1 Cor 14:6, 26 and 30, a revelation is brought, delivered and ordered beside a psalm, a teaching and an interpretation, things read, sung and expounded (W2).
 9. **The ascent.** 2 Cor 12:1–7 is a dated ascent to the third heaven and to Paradise, with words not permitted to speak. That is the apocalypse's own form (compare Rev 4:1–2, 2:7, 10:4). The standing account reads it as a private trance (W2, W9).
@@ -66,7 +68,7 @@ This is the account to be weighed. It is reconstructed in its strongest form, wi
    - σαργάνη becomes σπυρίς;
    - Aretas' ethnarch becomes "the Jews": the enemy transferred;
    - διὰ τοῦ τείχους and χαλάω are kept.
-3. **The conversion.** Gal 1:12–17 narrates no event; it goes to Arabia and back to Damascus. Acts tells the conversion three times (9, 22, 26), the tellings disagreeing; it adds the Temple trance (22:17); it drops Arabia.
+3. **The conversion.** Gal 1:13–17 gives a sequence (persecution; ὅτε δὲ εὐδόκησεν … ἀποκαλύψαι τὸν υἱὸν αὐτοῦ ἐν ἐμοί; not to Jerusalem; Arabia; back to Damascus) with no scene: no road, light, voice, fall, blindness or Ananias. Acts tells the conversion three times (9, 22, 26), the tellings disagreeing; it adds the Temple trance (22:17); it drops Arabia.
 4. **The consequence.** The "experience" reading of Paul's ἀποκάλυψις is Acts' product, read back into Galatians. W1 is the standing account reading the letters through their own narrativization.
 
 ## III. The genre the standing account assumes
@@ -85,7 +87,7 @@ This is the account to be weighed. It is reconstructed in its strongest form, wi
 3. **The frame.** Revelation is a letter only in its frame. Its model is the king's vision dispatched as an encyclical (Dan 3:98; OG 4:34b–c). Daniel's greeting recurs only in 1–2 Pet and Jude. The Pauline χάρις–εἰρήνη greeting has no Septuagint document precedent; whoever has it first coined it.
 4. **The consequence for the standing account's genre history.** "Paul invents the Christian letter, and Revelation imitates" requires two things:
    - that Revelation borrowed only Paul's greeting and left his letter form untouched in its seven;
-   - that the seven-to-seven mapping, which compression would leave (§5.19bs: 21 of 21 recovered), is absent.
+   - that no seven-to-seven mapping is found, although compressions of the kind we could construct leave one that is recoverable (§5.19bs: 21 of 21). This shows what constructed compression leaves; it does not show that an ancient synthesis must leave the same.
 
 ## IV. The hub the standing account must explain
 
@@ -102,7 +104,7 @@ This is the account to be weighed. It is reconstructed in its strongest form, wi
    - Verse-level recovery of mapped partners.
    - Pauline openings and closings matching Revelation's frame (FRAME-01).
    - Recombination, as in James with Smyrna and Philadelphia.
-   - The eastern letters held to the seven (§5.19bn).
+   - The Johannine letters held to the seven; James drew on them evenly; Peter, Jude and Hebrews leaned to chapters 4, 15 and 20 (§5.19bn). The catholic letters as a set were not held to the seven.
 2. **The seven-to-seven assignment fails** in every form (§5.19bd–5.19bw). It is a mismatch of genre: edicts against letters, which is what the genre predicts.
 3. **The forward simulations** (RECOVER-01): compression and expansion both leave traces an instrument follows back, 21 of 21. The real texts show none at the level of letter to letter.
 
