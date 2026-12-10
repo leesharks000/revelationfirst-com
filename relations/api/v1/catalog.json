@@ -162,7 +162,9 @@
     "linksSourceFixtures": "/relations/api/v1/links-browser-fixtures.json",
     "linksPackagingControls": "/relations/api/v1/links-packaging-controls.json",
     "linksBrowserAcceptance": "/relations/api/v1/links-browser-acceptance.json",
-    "linksBuilder": "/scripts/build-links-browser.py"
+    "linksBuilder": "/scripts/build-links-browser.py",
+    "linksDeploymentChecks": "/relations/api/v1/links-deployment-checks.json",
+    "linksLocalAcceptance": "/relations/api/v1/links-browser-acceptance-local.json"
   },
   "sources": [
     {
@@ -597,6 +599,9 @@
     "books": 27,
     "kinds": 12,
     "dataPopulationRelease": "0.13.0",
-    "scope": "NT Greek against whole Revelation; verse retrieval and exact-pair witnesses; no new historical calibration or exclusive assignment"
+    "scope": "NT Greek against whole Revelation; verse retrieval and exact-pair witnesses; no new historical calibration or exclusive assignment",
+    "initialReleaseCommit": "d987436e5ca3ea32565478b16fd049dddb42672a",
+    "liveBrowserChecks": 19,
+    "initialReleaseFilesHashMatched": 127
   }
 }

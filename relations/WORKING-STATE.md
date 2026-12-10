@@ -181,3 +181,5 @@ Publication postflight: v0.13.0 at 306c478e77a508c911b4e9b302bcec4482018f5b is l
 ## v0.14.0 — 10 December 2026: current scorer made public
 
 The prior v0.13 release refreshed indexed records and interfaces but left the public comparative field on surface-token scoring. `/relations/measure/` now exposes the existing unmodified LINKS v0.3.1 replay: 7,943 feature verses × 405 Revelation verses, twelve channels, original Float64 totals/ranks, Greek witnesses, direct/context inspection, verse-preserving unit retrieval, fixed-pair reading, reading URLs and provenance JSON export. The graph and wider-edition field link to it. All v0.13 passage/methods/custody populations remain unchanged. No new historical experiment, independent reader or directional calibration is claimed. See `measure/README.md` and `api/v1/links-browser-acceptance.json`.
+
+V0.14 postflight: 19 live browser checks pass; all 127 initial release files Git-blob matched, including all payloads. Deletion Guardian passed. Live/local acceptance and full deployment checks are separate public artifacts. Physical devices, independent calibration and long-range/non-NT semantic adapters remain open.

@@ -1,0 +1,779 @@
+{
+  "schema": "RF-LINKS-DEPLOYMENT-CHECKS/1",
+  "date": "2026-12-10",
+  "status": "passed",
+  "base": "https://www.revelationfirst.com",
+  "releaseCommit": "d987436e5ca3ea32565478b16fd049dddb42672a",
+  "matchedFiles": 127,
+  "matchedBytes": 74613086,
+  "files": [
+    {
+      "path": "relations/INSTRUMENT-REVIEW-2026-12-10.md",
+      "bytes": 7908,
+      "gitBlob": "dc86cdffb823d83a2193359dc06bcfa4b3010c83",
+      "status": "matched"
+    },
+    {
+      "path": "relations/INTRODUCTION.md",
+      "bytes": 13966,
+      "gitBlob": "aa960d9036e07dd88ab0e4f460552721acd025c1",
+      "status": "matched"
+    },
+    {
+      "path": "relations/WORKING-STATE.md",
+      "bytes": 51199,
+      "gitBlob": "3adf050c59743f5964c1c9eb82aa90a0aad64fe8",
+      "status": "matched"
+    },
+    {
+      "path": "relations/WORKPLAN-PROGRESS.md",
+      "bytes": 9166,
+      "gitBlob": "f6822b085808422cd35908dd9175b779289a8bf9",
+      "status": "matched"
+    },
+    {
+      "path": "relations/api/v1/README.md",
+      "bytes": 54109,
+      "gitBlob": "4d63b743ded6e15d52da7339fb5581ae3a427e80",
+      "status": "matched"
+    },
+    {
+      "path": "relations/api/v1/catalog.json",
+      "bytes": 32924,
+      "gitBlob": "e790bf8bb03ca8847a1e56b139e5ec03a7d279af",
+      "status": "matched"
+    },
+    {
+      "path": "relations/api/v1/instrument-review.json",
+      "bytes": 31050,
+      "gitBlob": "097e8811b641080e2e98605283a9428e2ef0d067",
+      "status": "matched"
+    },
+    {
+      "path": "relations/api/v1/links-browser-acceptance.json",
+      "bytes": 3414,
+      "gitBlob": "0d971bbdc3419b4a94e04677acc405086abe56e6",
+      "status": "matched"
+    },
+    {
+      "path": "relations/api/v1/links-browser-fixtures.json",
+      "bytes": 17347,
+      "gitBlob": "4ddf204f225bc59aa2c19e7efca283a4545296d8",
+      "status": "matched"
+    },
+    {
+      "path": "relations/api/v1/links-browser.json",
+      "bytes": 282590,
+      "gitBlob": "10a662111b721892f2fecf9cd48e89400d37cd94",
+      "status": "matched"
+    },
+    {
+      "path": "relations/api/v1/links-packaging-controls.json",
+      "bytes": 1556,
+      "gitBlob": "ef499e50ce3366a540a083b9eaf8715aed663ffe",
+      "status": "matched"
+    },
+    {
+      "path": "relations/api/v1/links.mjs",
+      "bytes": 7722,
+      "gitBlob": "9e5f7231c0867f872139d03a08b4df875bead52b",
+      "status": "matched"
+    },
+    {
+      "path": "relations/api/v1/workplan-current.py",
+      "bytes": 10586,
+      "gitBlob": "770e29deeec5b6c5178c19fa63a0a9cc10a59d56",
+      "status": "matched"
+    },
+    {
+      "path": "relations/api/v1/workplan-progress.json",
+      "bytes": 30569,
+      "gitBlob": "d584d86aecab851566e5f4742c611068b38b4e8b",
+      "status": "matched"
+    },
+    {
+      "path": "relations/explorer/explorer.mjs",
+      "bytes": 12197,
+      "gitBlob": "c68eee54d4c943ec453af0127c12dbd83157c096",
+      "status": "matched"
+    },
+    {
+      "path": "relations/explorer/index.html",
+      "bytes": 11747,
+      "gitBlob": "08e4003490c92d5615e5d9137f8a41992dc2bbdb",
+      "status": "matched"
+    },
+    {
+      "path": "relations/field/index.html",
+      "bytes": 5385,
+      "gitBlob": "54c33345afde0f5b82ce89c664d479951f5102c7",
+      "status": "matched"
+    },
+    {
+      "path": "relations/introduction/index.html",
+      "bytes": 17507,
+      "gitBlob": "f76510f5f785cbd08130a2c81b2948943565072d",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/README.md",
+      "bytes": 5277,
+      "gitBlob": "14a98277519dd9f2dc69b94d412447fc920390b1",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/1CO-0.bin.gz",
+      "bytes": 1090072,
+      "gitBlob": "36dcb1cb7ef8d7cd9b3f92a32c9a42b944b2e57a",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/1CO-128.bin.gz",
+      "bytes": 1076071,
+      "gitBlob": "434b799f18109a89f3c9abd3a5d1e3088f2aa3c3",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/1CO-256.bin.gz",
+      "bytes": 1092689,
+      "gitBlob": "e4726fc8a5968e507dc8c1f6ee3761571c8eaae0",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/1CO-384.bin.gz",
+      "bytes": 425897,
+      "gitBlob": "9ae1e4c13dcfe296a81d8b826a1d0bd1f2807718",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/1CO-features.json.gz",
+      "bytes": 155245,
+      "gitBlob": "31bc7067c73a0c23e5a33b541a349554315a7c04",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/1JN-0.bin.gz",
+      "bytes": 970270,
+      "gitBlob": "4bd23556afdc748d103fe14b393322604134ade6",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/1JN-features.json.gz",
+      "bytes": 40737,
+      "gitBlob": "728d146ac1361b61a6ce38941f1424536eb83ead",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/1PE-0.bin.gz",
+      "bytes": 883518,
+      "gitBlob": "edacb6a0e6020f191beb6932472b30b6649235aa",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/1PE-features.json.gz",
+      "bytes": 44545,
+      "gitBlob": "16b28f7c94c2bf410810581a27ed9179d2c84b3b",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/1TH-0.bin.gz",
+      "bytes": 754760,
+      "gitBlob": "8cd42c2816921610a650bbcf1067fa1f8f20c48d",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/1TH-features.json.gz",
+      "bytes": 34604,
+      "gitBlob": "4e1613d8536ea14ebda53bba2d42a9e5a68764c0",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/1TI-0.bin.gz",
+      "bytes": 944299,
+      "gitBlob": "483de96e216e16a3266d764edc838db509bf39a4",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/1TI-features.json.gz",
+      "bytes": 46936,
+      "gitBlob": "f5bb58ef718c3e16922b209c7c2885466132fd9d",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/2CO-0.bin.gz",
+      "bytes": 1080925,
+      "gitBlob": "ae7d1555b5df6fb930c5533682368333a603a1ff",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/2CO-128.bin.gz",
+      "bytes": 1038097,
+      "gitBlob": "5bafca2609a9188b7ddcc665de0792972f83d491",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/2CO-features.json.gz",
+      "bytes": 99302,
+      "gitBlob": "dc381bbbd7663ae03a3a45633df510e351ebed24",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/2JN-0.bin.gz",
+      "bytes": 123669,
+      "gitBlob": "978c8472a7ced8927c032a540cdf27fa7f4dd008",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/2JN-features.json.gz",
+      "bytes": 6694,
+      "gitBlob": "c49ef4342718909ae840ffeee0cc27d7c15a853d",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/2PE-0.bin.gz",
+      "bytes": 541609,
+      "gitBlob": "25d1a3c86823908f2764f1c0e1c1083a2bb74a09",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/2PE-features.json.gz",
+      "bytes": 31304,
+      "gitBlob": "eec1e68a59a647ca4e8eb492b45b9f34e64353c6",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/2TH-0.bin.gz",
+      "bytes": 408706,
+      "gitBlob": "e0c981e5313c0937372d9c7db4aa68165d91d0f1",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/2TH-features.json.gz",
+      "bytes": 18635,
+      "gitBlob": "502b0b4960d6cde326f86bbe9b6c57b0f1e5ce43",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/2TI-0.bin.gz",
+      "bytes": 696140,
+      "gitBlob": "2e23addcb33d43605c0c03059c2dce3a45bd45ee",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/2TI-features.json.gz",
+      "bytes": 34632,
+      "gitBlob": "3f0fcb6af4f5d5ad6bd84d46c0112eccc13dcba0",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/3JN-0.bin.gz",
+      "bytes": 130261,
+      "gitBlob": "a32931426704728f9d66776058c1bbca8ea2e811",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/3JN-features.json.gz",
+      "bytes": 6432,
+      "gitBlob": "f6e385420aeca9a0611bf7025de847d509b20713",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/ACT-0.bin.gz",
+      "bytes": 1209487,
+      "gitBlob": "1577d8b503c87c97e20b7f7d3cf542eed2d0f8bb",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/ACT-128.bin.gz",
+      "bytes": 1203699,
+      "gitBlob": "e91fac33b17be79ada1a2e733b5229ed9fceb4bc",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/ACT-256.bin.gz",
+      "bytes": 1205199,
+      "gitBlob": "0637bb57d8b2ae8cc929ed2dbd72c42b2f1e408c",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/ACT-384.bin.gz",
+      "bytes": 1193789,
+      "gitBlob": "c868909f1635061990379937719477e59dd2629b",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/ACT-512.bin.gz",
+      "bytes": 1149116,
+      "gitBlob": "426a34e0a3495615f6a0259802e042efa1d813c1",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/ACT-640.bin.gz",
+      "bytes": 1154824,
+      "gitBlob": "4aa084e969608d48b937185d2694032c73d0f1ec",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/ACT-768.bin.gz",
+      "bytes": 1141520,
+      "gitBlob": "533809e8f91b6ccbce87426daca204226c4cd1e9",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/ACT-896.bin.gz",
+      "bytes": 929778,
+      "gitBlob": "6127e5375a669967c662520568f6002f8817b1b3",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/ACT-features.json.gz",
+      "bytes": 479377,
+      "gitBlob": "3c2a05d11b7e81bbcebfb4793fdf29efb22119d2",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/COL-0.bin.gz",
+      "bytes": 816478,
+      "gitBlob": "20a649d172193b8256f55436c3a9be92948056e2",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/COL-features.json.gz",
+      "bytes": 37844,
+      "gitBlob": "f460b203034df997fc135f2e646559d16ee6371c",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/EPH-0.bin.gz",
+      "bytes": 1098158,
+      "gitBlob": "d64db6cb17051f50f1ec480b9152b1fa5d2ecf9f",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/EPH-128.bin.gz",
+      "bytes": 239327,
+      "gitBlob": "6a4e01a14c8cf2d49ea2fdf40acf6e404e754dfd",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/EPH-features.json.gz",
+      "bytes": 56684,
+      "gitBlob": "87a144c8edd9511b8bf853bbbbb423027c093844",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/GAL-0.bin.gz",
+      "bytes": 1067030,
+      "gitBlob": "c5e3c72f660ee6845c2f04338d1ad5dfc2630997",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/GAL-128.bin.gz",
+      "bytes": 170494,
+      "gitBlob": "5e4564cd50d7d388027fd5a701d8b742994912de",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/GAL-features.json.gz",
+      "bytes": 54021,
+      "gitBlob": "61b2534fe0c1e809d42604e0f0f369de1e5848dc",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/HEB-0.bin.gz",
+      "bytes": 1149377,
+      "gitBlob": "5649178fb7fea781f1492394aa1db8be4c90854b",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/HEB-128.bin.gz",
+      "bytes": 1130701,
+      "gitBlob": "c9a179d2ef7b53e170abaaabfd3bd9038c543d51",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/HEB-256.bin.gz",
+      "bytes": 410262,
+      "gitBlob": "3684dd6c1a67ddb89ce8b310f24ba4b6f514f238",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/HEB-features.json.gz",
+      "bytes": 131822,
+      "gitBlob": "110b7cec60e1f26b14d62abbde04cd5ca20f0e70",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/JAS-0.bin.gz",
+      "bytes": 933242,
+      "gitBlob": "3040847808aed45ec8aea0d1ac543752768e4f0c",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/JAS-features.json.gz",
+      "bytes": 46301,
+      "gitBlob": "a7dd3c65a422cf6a433bb53237c88e9f33eb31c6",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/JHN-0.bin.gz",
+      "bytes": 1173641,
+      "gitBlob": "16ed401e7e6b2ddd966e297d973416b37b069f64",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/JHN-128.bin.gz",
+      "bytes": 1180645,
+      "gitBlob": "4ebabe1796fb36d731c0a84581eb481f15544ffc",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/JHN-256.bin.gz",
+      "bytes": 1128031,
+      "gitBlob": "3b804c5ac8271070d66416588bdd06e5c643f5f1",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/JHN-384.bin.gz",
+      "bytes": 1161618,
+      "gitBlob": "e6256e6a77a61699ed9d840ff42ae1320348e2f7",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/JHN-512.bin.gz",
+      "bytes": 1178708,
+      "gitBlob": "637e5659146da782f1684e406c8f864b3e1c861a",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/JHN-640.bin.gz",
+      "bytes": 1139853,
+      "gitBlob": "19330181fbdebcef04077aaf8687236ab721d7e7",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/JHN-768.bin.gz",
+      "bytes": 1031958,
+      "gitBlob": "6fda8b0d2c5c405d9c65ca48615630b7c1bad759",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/JHN-features.json.gz",
+      "bytes": 340724,
+      "gitBlob": "ebcb54693232db386ca04b8bbfabbb314eb58622",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/JUD-0.bin.gz",
+      "bytes": 227785,
+      "gitBlob": "2c2d96407e9d4db74b9a79e2630531f27c07a46c",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/JUD-features.json.gz",
+      "bytes": 13511,
+      "gitBlob": "20b0220f7e0e05d3f36c8aa5b107ee7d16c868da",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/LUK-0.bin.gz",
+      "bytes": 1143488,
+      "gitBlob": "46fea16d28c173cfa46e0131dfce3e0abb929b33",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/LUK-1024.bin.gz",
+      "bytes": 1075357,
+      "gitBlob": "5898981e8369cc21fe5db2078811dfcc5310e155",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/LUK-128.bin.gz",
+      "bytes": 1083952,
+      "gitBlob": "4fd986c045353612e92c1dcbcdce4a5ba860ce59",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/LUK-256.bin.gz",
+      "bytes": 1165341,
+      "gitBlob": "daf250740a1e67f28418533eb45e70560f659252",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/LUK-384.bin.gz",
+      "bytes": 1179623,
+      "gitBlob": "3668aee94d350d2a0d7ffafcdd2a865123d72303",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/LUK-512.bin.gz",
+      "bytes": 1170843,
+      "gitBlob": "4be1c59a3ba27d78dbc95147b840296918cd94f2",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/LUK-640.bin.gz",
+      "bytes": 1183377,
+      "gitBlob": "77aa96f7514b1ab8ea584ec9573357a2d999a3dc",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/LUK-768.bin.gz",
+      "bytes": 1165758,
+      "gitBlob": "3ce9e56e523adab7c9b8c77c1ae5b303ba975c08",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/LUK-896.bin.gz",
+      "bytes": 1138085,
+      "gitBlob": "ce1aaaee3515179e1e11f0178702abd861385e94",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/LUK-features.json.gz",
+      "bytes": 477423,
+      "gitBlob": "51c8cb682d8b99aabac7a1a773f4268dab73aea9",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/MAT-0.bin.gz",
+      "bytes": 1101581,
+      "gitBlob": "f0a70eefb4359e85319cb5403544eeb8a9d9d138",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/MAT-1024.bin.gz",
+      "bytes": 411651,
+      "gitBlob": "1a915cbe21cd687788e2a037c756aac414667453",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/MAT-128.bin.gz",
+      "bytes": 1137566,
+      "gitBlob": "5038237d3940b38b63d4eda77bfb1bbc9f5c8ce6",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/MAT-256.bin.gz",
+      "bytes": 1128333,
+      "gitBlob": "cf36d14fa44c8122f5e733c56daf5784214357db",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/MAT-384.bin.gz",
+      "bytes": 1152355,
+      "gitBlob": "2ffea573f3966ca595c8bb58624c44481dfed509",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/MAT-512.bin.gz",
+      "bytes": 1179595,
+      "gitBlob": "e35cb0fba79c4d4d76fb90d5017103451ef33a5c",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/MAT-640.bin.gz",
+      "bytes": 1151168,
+      "gitBlob": "dce4d001c55ba1dc58b6f48254a72c829c8f3e7d",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/MAT-768.bin.gz",
+      "bytes": 1114604,
+      "gitBlob": "b91dc98fe2ea40eeec6c7d48f4ccf95c2c1e3a95",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/MAT-896.bin.gz",
+      "bytes": 1127189,
+      "gitBlob": "c09ed48632ed996132affb708968c8ee57574e15",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/MAT-features.json.gz",
+      "bytes": 432572,
+      "gitBlob": "044dad1dbb2c26f17f7a97d5cba54c454d4e6035",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/MRK-0.bin.gz",
+      "bytes": 1164434,
+      "gitBlob": "6a443dc88c0f7f8de956d4e128be9823c96817a4",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/MRK-128.bin.gz",
+      "bytes": 1135225,
+      "gitBlob": "8b9551d724cfc9c358fd929b594b098535d98908",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/MRK-256.bin.gz",
+      "bytes": 1121069,
+      "gitBlob": "ecea48fbfd254f0b4ca528e8785f69d7642a76f0",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/MRK-384.bin.gz",
+      "bytes": 1183662,
+      "gitBlob": "4a0db1c6d3786130cade484b22d576d1343c77ad",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/MRK-512.bin.gz",
+      "bytes": 1112724,
+      "gitBlob": "9d4fabd83eda6d833588daefdbf619e0af974d5b",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/MRK-640.bin.gz",
+      "bytes": 294592,
+      "gitBlob": "046b38b883b5c906933cf7354cafe85b06031f4e",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/MRK-features.json.gz",
+      "bytes": 275446,
+      "gitBlob": "6a4ddc6d4eaa0daca63f3bd7323a46634638f39a",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/PHM-0.bin.gz",
+      "bytes": 193493,
+      "gitBlob": "ab7aba2543251a823969d3b6cda9f0ef673d2541",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/PHM-features.json.gz",
+      "bytes": 8281,
+      "gitBlob": "2b3bacffce0186704b94ad43bffdb99f6f770ebc",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/PHP-0.bin.gz",
+      "bytes": 866385,
+      "gitBlob": "a83e8061f0087b39e03f1964689b7634916f53c6",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/PHP-features.json.gz",
+      "bytes": 38968,
+      "gitBlob": "52ef252bb7fb49048b68799ef0b813921a364e3d",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/REV-0.bin.gz",
+      "bytes": 1281458,
+      "gitBlob": "187de7d22184b32785ce60ab59b8460560c05d4f",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/REV-128.bin.gz",
+      "bytes": 1319507,
+      "gitBlob": "5f383e8d1662a42b88e61aea7c17c3421d7724b0",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/REV-256.bin.gz",
+      "bytes": 1293013,
+      "gitBlob": "bf3223686ff2e45489bf67fb3692edbd4b28cb9e",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/REV-384.bin.gz",
+      "bytes": 211640,
+      "gitBlob": "fd83e58c6ba34770ae24f017dc1eec595bfdb544",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/REV-features.json.gz",
+      "bytes": 213136,
+      "gitBlob": "e87302d47739e3842cbf353231d7e894708b6075",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/ROM-0.bin.gz",
+      "bytes": 1083743,
+      "gitBlob": "063d9136db2f6bf415bfceac14c9fd2f2460c78c",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/ROM-128.bin.gz",
+      "bytes": 1082787,
+      "gitBlob": "6092bd9c259352b713a252c7a4c7709117eda961",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/ROM-256.bin.gz",
+      "bytes": 1051810,
+      "gitBlob": "ee6c0764697e54c423350833ead2737654ac60d4",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/ROM-384.bin.gz",
+      "bytes": 394657,
+      "gitBlob": "1358e59ef2edc00374ae53da51c577e6f67954aa",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/ROM-features.json.gz",
+      "bytes": 157405,
+      "gitBlob": "ddd346fe5e4fd11247842054ad9d026ae733959c",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/TIT-0.bin.gz",
+      "bytes": 381962,
+      "gitBlob": "50349878661df3fa11f3fbccabe1bfcbcc2b7f46",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/data/TIT-features.json.gz",
+      "bytes": 19316,
+      "gitBlob": "9ff432299d2ad40efd2455e59e069797378f1a71",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/index.html",
+      "bytes": 9027,
+      "gitBlob": "3d3c6be0c438a411573fe1c63b4b7f842085411e",
+      "status": "matched"
+    },
+    {
+      "path": "relations/measure/measure-ui.mjs",
+      "bytes": 10989,
+      "gitBlob": "be748642deadd1d9857d85f213ae09813059786f",
+      "status": "matched"
+    },
+    {
+      "path": "scripts/build-links-browser.py",
+      "bytes": 7557,
+      "gitBlob": "1662752af81c9c7f7d0e9502e6085a7273674b2b",
+      "status": "matched"
+    },
+    {
+      "path": "scripts/check-links-browser.py",
+      "bytes": 7836,
+      "gitBlob": "ff49dcb41a1f674cd3649874a60cffd6c500514d",
+      "status": "matched"
+    },
+    {
+      "path": "scripts/check-links-package.py",
+      "bytes": 2192,
+      "gitBlob": "63f74eb64a77197d07cef58ebc971c7d0445f1e0",
+      "status": "matched"
+    },
+    {
+      "path": "scripts/check-relations-refresh.py",
+      "bytes": 3639,
+      "gitBlob": "d358bdaf5477b1c11eb63dd4158e47d216788403",
+      "status": "matched"
+    }
+  ],
+  "standing": "Hash comparison against the initial release, prior to adding this postflight and live browser report. Not historical calibration.",
+  "deletionGuardian": {
+    "status": "success",
+    "headCommit": "d987436e5ca3ea32565478b16fd049dddb42672a",
+    "url": "https://github.com/leesharks000/revelationfirst-com/actions/runs/48636249423"
+  }
+}

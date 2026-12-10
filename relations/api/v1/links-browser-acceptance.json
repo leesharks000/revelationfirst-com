@@ -2,7 +2,7 @@
   "schema": "RF-LINKS-BROWSER-ACCEPTANCE/1",
   "date": "2026-12-10",
   "status": "passed",
-  "base": "http://127.0.0.1:8767",
+  "base": "https://www.revelationfirst.com",
   "checks": [
     {
       "mode": "desktop",
@@ -102,5 +102,7 @@
   ],
   "checkCount": 19,
   "pageErrors": [],
-  "standing": "Engineering acceptance only. Phone viewport emulation, not physical-device testing. No new historical experiment, independent reader or directional calibration."
+  "standing": "Engineering acceptance only. Phone viewport emulation, not physical-device testing. No new historical experiment, independent reader or directional calibration.",
+  "releaseCommit": "d987436e5ca3ea32565478b16fd049dddb42672a",
+  "localAcceptance": "/relations/api/v1/links-browser-acceptance-local.json"
 }
