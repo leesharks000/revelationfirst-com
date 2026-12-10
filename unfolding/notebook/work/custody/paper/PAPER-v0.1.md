@@ -10,7 +10,7 @@ The letters are made by reading. Paul's prose is a tissue of rewritten Septuagin
 
 A seeded comparison measures the separation in one standard reader, Alford's *Greek Testament*. Where Paul's sentence marks a source, Alford's notes read a reader in 13 of 13. Where it says revelation, they read an experience in 11 of 14. The experience comes from Acts, which narrates the letters as the Gospels narrate Revelation. It is read back into Galatians, along with the chronology that fixes the order.
 
-The article then sets out the genre the standing account assumes, and the rare items each letter shares with Revelation alone. It reports what its instruments could and could not measure. With the possibility of a book admitted, the simplest account of what we have is Revelation first, as a book in largely its present form. Revelation as a later synthesis is the rival, and it owes an account of the same configurations.
+The asymmetry has a second end. Revelation is granted its reading of the scriptures, at the densest rate in the New Testament, and denied any reading of the letters, whose shared items are put down to common idiom. A late Revelation that held the letters would be a synthesis that, for these sources alone, stopped compressing. The article then sets out the genre the standing account assumes. It reports what its instruments could and could not measure. With the possibility of a book admitted, the simplest account of what we have is Revelation first, as a book in largely its present form. Revelation as a later synthesis is the rival, and it owes an account of the same configurations.
 
 ## 0. The standing account, stated first and in full
 
@@ -188,19 +188,30 @@ Each of those four has its own home in the Septuagint, held apart. No seven-vers
 
 The account can hold both, but it has to hold them as coincidences. On Revelation first the same facts have one shape. A book that dispatches a vision as a king's encyclical coins a greeting for its frame. It builds its seven from the Septuagint's τάδε λέγει documents, and commissions writing and sending. The letters take up the frame, the greeting and the commission. They do not take up the seven's form, because the seven are not letters.
 
-## 6. The hub the standing account must explain
+## 6. The other end: Revelation as a reader
 
-6.1. **Rare items, each shared by Revelation with a different letter**, verified in MACULA:
-- στέφανος τῆς ζωῆς: only Jas 1:12 and Rev 2:10. The census of #1735 (§VII) finds it nowhere else in some seventy thousand units of the relevant Greek.
-- ἀποκάλυψις Ἰησοῦ Χριστοῦ: only Gal 1:12, 1 Pet 1:7, 1 Pet 1:13, Rev 1:1.
-- χάρις ὑμῖν καὶ εἰρήνη: ten Pauline letters, 1–2 Peter, and Rev 1:4.
-- The ordered triad work, toil, endurance: only Rev 2:2 and 1 Th 1:3 in some 69,400 units (#1735, §V).
+6.1. **Reading granted.** No reader denies Revelation its books. The commentaries trace its throne to Ezekiel 1 and Isaiah 6, its beasts to Daniel 7, its measured temple to Ezekiel 40–48, its plagues to Exodus, its fallen city to Ezekiel 26–28 and Jeremiah 50–51, and its new creation to Isaiah 65–66 (#1735, §I, with Bauckham and Beale). The same instrument that measured Paul's stratum measures Revelation's. At the 1% null, 80 of its 405 verses share two or more rare word pairs with a single Septuagint verse: 20%, against Paul's 9% and the catholic letters' and Hebrews' 17%. At three pairs Revelation falls to 7 verses (2%) and Paul stands at 56 (3%). Revelation carries Septuagint wording in a fifth of its verses and rarely carries it at length. It reads by compressing and recombining. Its seven are built wholly from Septuagint parts the Septuagint keeps apart (§5.2). By the standing account's own reading, Revelation is the most densely reading-mediated book in the New Testament.
 
-6.2. **On the standing account**, Revelation is a late synthesis, and these items are its borrowings from the letters. That requires two things:
-- Revelation held the letters as written texts, since oral idiom does not explain items this exact and this rare.
-- It treated them, alone among its sources, without the compression it applies to every other book it uses. It visibly compresses and recombines Ezekiel, Daniel, Isaiah, Zechariah and Exodus. The letters it would be quoting only in phrases, each from a different letter, and the seven-to-seven mapping that compression leaves is not found.
+6.2. **Reading withheld.** Between Revelation and the letters the standing account allows reading in neither direction. The letters may not read Revelation: their ἀποκάλυψις is experience (§§2–4). Revelation may not read the letters either. Where it shares their wording, the account says common idiom, liturgy, oral tradition (§0.4). The two corpora are each granted the Septuagint and kept from each other. This is the other end of the asymmetry. Reading mediation is withheld at the letters' end where they name revelation, and at Revelation's end where it meets the letters. That is the work that keeps the two apart.
 
-6.3. **On Revelation first**, one book stands at the centre and each letter takes from it. That is the shape the items show: rare, exact, and distributed one to a letter.
+6.3. **What the shared items require.** Rare items, each shared by Revelation with a different letter, verified in MACULA:
+- στέφανος τῆς ζωῆς: only Jas 1:12 and Rev 2:10, and nowhere else in some seventy thousand units of the relevant Greek (#1735, §VII);
+- ἀποκάλυψις Ἰησοῦ Χριστοῦ: only Gal 1:12, 1 Pet 1:7, 1 Pet 1:13 and Rev 1:1;
+- χάρις ὑμῖν καὶ εἰρήνη: ten Pauline letters, 1–2 Peter, and Rev 1:4, and in none of the Septuagint's 44 documents;
+- the ordered triad work, toil, endurance: only Rev 2:2 and 1 Th 1:3 in some 69,400 units (#1735, §V).
+
+Common idiom does not produce items this exact and this rare, distributed one to a letter. An oral tradition that carried the crown of life to exactly two texts, and the incipit to exactly three, is a tradition posited to fill the gap the chronology makes. So the late-synthesis account has to grant what the standing account withholds: Revelation had the letters, as written texts.
+
+6.4. **What that grant costs.** Granted the letters, Revelation becomes a reader that treats one body of sources unlike all its others. It compresses and recombines Ezekiel, Daniel, Isaiah, Zechariah and Exodus. Each of those compressions leaves its source visible in the result. Compressions of Paul's letters constructed for this study leave a mapping an instrument recovers every time (21 of 21, RECOVER-01). That shows what constructed compression leaves, not what an ancient one must. In the real texts no mapping is found (§7.2). The late synthesis would therefore take from the letters only phrases, one from each, plus the greeting and the frame. It would leave their form, their argument and their order untouched, and build its seven from the Septuagint's τάδε λέγει documents instead. That is a reader of the scriptures who, for this one body of sources, stopped reading the way it reads everything else.
+
+6.5. **The genetic picture.** Without Revelation first, a body of disparate letters, east and west, takes up on its own:
+- the epistolary frame with a coined greeting;
+- an authoritative Jesus who speaks from heaven to communities;
+- a scattered set of rare items, each drawn from a different part of one distant book.
+
+With Revelation first, one book gives the frame, the greeting, the commission and the items, and each letter transforms what it takes. The letters develop from it, return to the scriptures it compressed, and argue among themselves. The first picture needs coincidence at every item. The second needs one book, and we have the book. As Lee Sharks put it, ruling on the arrow (custody notebook §5.19cd): "to me, it is clear that is forced."
+
+6.6. **The asymmetry, both ends.** Read the texts on their surface and reading runs everywhere: Paul reads the Septuagint, Revelation reads the Septuagint, and Revelation and the letters share what readers share. The standing account keeps all of that, except between Revelation and the letters, and except at the one word that names the book. The asymmetry it needs is built at both ends and has to be maintained at both.
 
 ## 7. What was measured, and what could not be
 
@@ -227,9 +238,10 @@ The account can hold both, but it has to hold them as coincidences. On Revelatio
 - discounts an opening that runs Revelation's in order, doxology included;
 - imports its scenes and its chronology from Acts;
 - treats the frame, the greeting and the commission as Revelation's borrowings, and the seven's wholly different form as coincidence;
-- explains a hub of rare items as a synthesis that, for these sources alone, stopped compressing.
+- grants Revelation its reading of the scriptures at the densest rate in the New Testament, and withholds any reading between Revelation and the letters, putting exact and rare shared items down to idiom;
+- or, granting Revelation the letters, makes it a synthesis that, for these sources alone, stopped compressing.
 
-Each piece is defensible alone. Together they are one decision repeated: the possibility that the letters read a book called Ἀποκάλυψις Ἰησοῦ Χριστοῦ is excluded before the loci are read.
+Each piece is defensible alone. Together they are one decision, repeated at both ends of the relation: the possibility that the letters read a book called Ἀποκάλυψις Ἰησοῦ Χριστοῦ is excluded before the loci are read.
 
 8.2. **The cost of the citation reading.** At the loci it costs nothing. Paul reads Revelation as he reads Isaiah. Its first words name the means of his gospel at Gal 1:12, in an opening that runs its opening. The κατά norm is the norm of a written text. The ascent is a written genre. Revelation's price is paid elsewhere, in the chronology: the Gallio chain, joined to the letters only through Acts.
 
