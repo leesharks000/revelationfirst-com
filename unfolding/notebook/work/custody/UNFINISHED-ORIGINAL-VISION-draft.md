@@ -170,7 +170,7 @@ This is a vision of the Testament as Revelation draws it. It walks through the b
 
 6.7. **At the corners.** Turn the wheel and each front takes its own two. Luke stands above Mark on the west, Matthew above John on the east. Three branches open toward each corner, the way the city opens three gates to a side: Corinth, Ephesus, Philippi toward Luke; Galatia, Thessalonica, Rome toward Mark. That is the first opening.[^20]
 
-6.8. Turning changes who faces whom. At the corners Luke faces John across the centre: Martha and Mary stand in these two Gospels and in no other, and so do the feet wiped with a woman's hair. Matthew faces Mark, whose Gospel Matthew carries nearly whole.[^21]
+6.8. Turning changes who faces whom. At the corners Luke faces John across the centre: Martha and Mary stand in these two Gospels and in no other, and so do the feet wiped with hair. Matthew faces Mark, whose Gospel Matthew carries nearly whole.[^21]
 
 6.9. The poles map better. The corners turn better. The wheel stands either way, and each way shows a pairing that is in the books.
 
