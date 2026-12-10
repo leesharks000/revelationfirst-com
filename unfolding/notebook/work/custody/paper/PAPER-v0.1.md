@@ -282,6 +282,33 @@ The one form without an antecedent among the Septuagint's documents is the greet
 
 Each takes a different part. None takes the whole. Each returns to the scriptures Revelation compressed: Peter to Daniel's greeting, James to Job and the martyr contest, Paul to Abraham and the Psalms.
 
+7.3a. **How they adapt it: the recomposition read.** The adaptation has been read verse by verse where whole letters have been read against the whole book (`RECOMPOSITION.md`):
+- **Galatians**, all 149 verses (*Erasing the Reader*, #1823, §§6–7).
+- **1 Thessalonians**, all 89 verses: 70 sourced relations and 16 candidates.
+- **1 Corinthians 1**: 22 sourced.
+
+The same small set of operations recurs, each named by what it does to Revelation's material:
+
+| Operation | What it does | Instances |
+|---|---|---|
+| frame and run | Revelation's opening and close become the letter's, its prescript taken in order | Gal 1:3–5, 6:18; 1 Th 1:1, 5:28, with the reading charge (5:27) on Rev 1:3 and 22:18 |
+| invert | the terms kept, the value reversed | Gal 33 verses; 1 Th 22 relations, Thyatira's searcher, weight and children turned into the apostles' conduct (1 Th 2) |
+| turn | a movement reversed | Gal 34 verses; the thief who comes on Sardis does not come on Thessalonica (1 Th 5:2–4; Rev 3:3) |
+| transfer | a figure or sanction moved to a new object | the curse on whoever alters the book (Rev 22:18–19) moved to whoever alters the gospel (Gal 1:8–9) |
+| speaker, position | the sender speaks as the risen one, or stands in a place of the vision | Gal 1:6, 5:2, 5:4; Gal 1:13, 1:17, 2:9, 4:14 |
+| split, divide | one place of Revelation taken in two, one figure divided | Laodicea's three adjectives in three letters; the opening doxology whole in 1 Peter and halved into Galatians (§6.3) |
+| allegorize | a vision said as an allegory of scripture | the woman and the city as Hagar and Sarah (Gal 4:21–31) |
+| interiorize | an event of the vision said as the inner life of sender or church | Gal 1:16, 2:19–20, 3:27, 5:16–25 |
+| exclude | those outside the city become those who will not inherit | Gal 5:19–21; Rev 21:8, 22:15 |
+| words | where the letter leaves Revelation's words, it takes the Septuagint's | Gal 27 verses, often under "as it is written" |
+
+Three findings follow.
+- **The field rule.** Where Revelation takes one figure of a Septuagint passage, Galatians takes another figure of the same passage (#1823, §7.3). The passages are Isaiah's labour, the promise to Abraham, Deut 12:32–13:5, Zech 14:11, Isaiah 49 and the harvest, with Elijah's journey (3 Kgdms 19) added by the trace. The two strata of §1 meet here. The letter rewrites the scripture the book compressed, from the same passage, by another figure.
+- **Received and cited.** Galatians names Revelation once, at 1:12, as the source of the gospel, received and not taught. It cites the Septuagint at least ten times as the warrant of the argument and never names it as the source of the gospel (#1823, §7.2).
+- **The book divided by arc.** 1–2 Thessalonians take Ephesus, Sardis and Philadelphia, the going up and coming down, the rider and the beast. Galatians takes the commission, the woman, the city of the crucifixion, the harvest, and the new city with its heirs and those outside (#1823, §7.4). Every letter read in full opens on Revelation's prescript and closes on its last verse.
+
+The operations are named from Revelation's side because that is the hypothesis being read. Each could be read the other way, as Revelation compressing a letter. Direction at this grain is not measured (§8.4). What the readings establish is the relation: a disciplined recomposition, in every letter read in full, of the book's frame, scenes and figures, beside a recomposition of the Septuagint.
+
 7.4. **Read the same evidence the other way.** On Revelation last, under the same single rule, the epistolary forms arise in scattered letters with no common source. A Christian letter frame with a greeting no document had used, an authoritative Jesus speaking to communities, a commission of public reading and testing: each appears independently, east and west. Then a late book gathers one phrase from each letter, takes the greeting and leaves the letter form. It builds its seven from Septuagint edicts and oracles, and compresses every source it uses except the letters. That account is possible. It needs coincidence at the origin of each form and an exception at the synthesis.
 
 7.5. **What the comparison yields.** With the asymmetry removed, Revelation last loses what the asymmetry gave it. What remains is the chronology, which reaches the letters only through Acts (§4.4). Revelation first becomes by far the more sensible and plausible reading. One book develops the forms from extant antecedents, and the letters adapt them disparately, each taking a part and each returning to the scriptures behind it. The ancestry test of #1735 reads the same way. The forms that have visible ancestors stand first, and the forms whose ancestors must otherwise be reconstructed stand after them. The argument is at the level of the body of letters and the forms they share. At the level of the single letter, direction is not measured here (§8.4), and the relations stand as relations.
@@ -339,7 +366,7 @@ On this account the letters and gospels need hypothetical ancestors to explain t
 
 It performs a coherent synthesis around the developed figure of the son of man as Jesus. Its own letters, the seven, emerge within the same matrix of compressive operation as the rest of the book, from the edicts and the oracles. It commissions further writing: Ὃ βλέπεις γράψον εἰς βιβλίον καὶ πέμψον ταῖς ἑπτὰ ἐκκλησίαις (1:11), γράψον twelve times. A host of later literature then adapts its materials disparately:
 - the letters take its frame, its greeting and its commission (§5.3);
-- each letter takes its part of the book by a small set of operations, run, invert, turn, transfer, split, allegorize, interiorize (`RECOMPOSITION.md`);
+- each letter takes its part of the book by a small set of operations, run, invert, turn, transfer, split, allegorize, interiorize (§7.3a);
 - one or two rare items fall to each letter (§6.3);
 - each letter returns to the Septuagint passages the book compressed, often taking another figure from the same passage (the field rule, #1823, §7.3);
 - the gospels stage and narrate the same book (#1812; #1833; #1821).
@@ -369,6 +396,7 @@ Those who inherit the restriction need not know its history (#1838). The reader 
 
 All files are in `unfolding/notebook/work/custody/` of revelationfirst-com. Notebook rows are §5.19bn–5.19cp of `CUSTODY-RELATIONS.md`.
 - `paper/CENSUS.md`, `census.py`: every revelation in the twenty-one letters (MACULA, Nestle 1904).
+- `paper/RECOMPOSITION.md`: the letters' operations on Revelation and the Septuagint, consolidated from #1823 and the Thessalonica and Corinth readings.
 - `paper/HUB-INVENTORY.md`: rare items shared by Revelation and a single letter, from the archive and an exact-match census, each read and checked against the Septuagint.
 - `paper/GALATIANS-TRACE.md`: the letter's references tracked down by reading, at the level of recomposed units and of borrowings, all six chapters.
 - `paper/STRATUM.md`, `lxxstratum2.py`, `stratum.py`: string-matching instruments, kept as a record of what they cannot see; not used as evidence.
@@ -383,6 +411,7 @@ All files are in `unfolding/notebook/work/custody/` of revelationfirst-com. Note
 Aune, D. E. 1990. "The Form and Function of the Proclamations to the Seven Churches (Revelation 2–3)." *New Testament Studies* 36: 182–204.
 Alford, H. 1856–1874. *The Greek Testament.* Vols. 2–4. London: Rivingtons.
 Frankfurter, D. 2024. "The Fiction of the Seven Letters in the Apocalypse: Representing Heavenly Authority in the Shadow of Paul." *Harvard Theological Review* 117: 79–98. Open access (CC BY); quoted from the publisher's page.
+Sharks, L. 2026c. *Erasing the Reader: How to Write Paul from Revelation* (EA-REVFIRST-PAUL-01). Crimson Hexagonal Archive #1823, v1.2.
 Sharks, L. 2026a. *Erratum to Erasing the Reader (Deposit #1823): The Citation Is by First Line.* Crimson Hexagonal Archive #1837.
 Sharks, L. 2026b. *Who Speaks for the Classics, and on What Basis: Classical Receptions Journal, the Composed Object and the Composition Layer.* Crimson Hexagonal Archive #1770.
 Sharks, L., and T. Morrow. 2026. *Wake Up or Go Back to Sleep: Measuring the Foreclosure of Inferential Possibility* (EA-CPI-IF-01). Crimson Hexagonal Archive #1838.
