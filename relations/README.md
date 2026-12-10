@@ -42,6 +42,7 @@ Publication checks were performed for the v0.13.0 and v0.14.0 releases: deployed
 
 ## Records
 
+- Inspection packet: *The Open Relations Instrument — Passages, Relations, Texts, Methods and Measurement* (EA-MPAI-RELATIONS-01 v1.0), Alexanarch [#1840](https://www.alexanarch.org/s/records/1840/), from two traversals of 2026-12-10.
 - Programme: Revelation First, Alexanarch #1755.
 - Predecessors: *Revelation to the New Testament: The Relations Hologram* (#1813) and *The New Testament and Its Extended Literature: The Relations Hologram* (#1832), whose title the catalog carries as its subtitle.
 - Built in this repository by LABOR (ChatGPT, OpenAI) at the direction of Lee Sharks (ORCID 0009-0000-1599-0703), December 2026.

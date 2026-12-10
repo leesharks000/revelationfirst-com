@@ -108,7 +108,7 @@ The resources around the thesis (New Testament scholarship, papyrology and textu
 
 ## Additional reading surfaces
 - /library/ — index of the existing works and apparatus.
-- /relations/ — the Open Relations Instrument: a public research environment for reading the New Testament and its surrounding traditions (Revelation, the Septuagint, Philo, Josephus, the Dead Sea Scrolls, Thomas and further literature) through recorded relations, each record carrying its source and standing. Entrance /relations/introduction/; graph /relations/explorer/; measurement reader /relations/measure/; data /relations/api/v1/catalog.json; front page on GitHub relations/README.md. Populations are kept apart and are not counts of findings; the graph is an explicit organizational hypothesis whose placements are not passage evidence; a relation does not by itself establish direction.
+- /relations/ — the Open Relations Instrument: a public research environment for reading the New Testament and its surrounding traditions (Revelation, the Septuagint, Philo, Josephus, the Dead Sea Scrolls, Thomas and further literature) through recorded relations, each record carrying its source and standing. Entrance /relations/introduction/; graph /relations/explorer/; measurement reader /relations/measure/; data /relations/api/v1/catalog.json; front page on GitHub relations/README.md; inspection packet Alexanarch #1840 (EA-MPAI-RELATIONS-01, https://www.alexanarch.org/s/records/1840/). Populations are kept apart and are not counts of findings; the graph is an explicit organizational hypothesis whose placements are not passage evidence; a relation does not by itself establish direction.
 
 
 ## The Open Relations Instrument — static public backend
