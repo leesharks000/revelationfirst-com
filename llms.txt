@@ -108,11 +108,13 @@ The resources around the thesis (New Testament scholarship, papyrology and textu
 
 ## Additional reading surfaces
 - /library/ — index of the existing works and apparatus.
-- /relations/ — existing gospel relations dataset; derived and hand-assigned labels kept separate; reversed display is not a directional verdict.
+- /relations/ — the Open Relations Instrument: a public research environment for reading the New Testament and its surrounding traditions (Revelation, the Septuagint, Philo, Josephus, the Dead Sea Scrolls, Thomas and further literature) through recorded relations, each record carrying its source and standing. Entrance /relations/introduction/; graph /relations/explorer/; measurement reader /relations/measure/; data /relations/api/v1/catalog.json; front page on GitHub relations/README.md. Populations are kept apart and are not counts of findings; the graph is an explicit organizational hypothesis whose placements are not passage evidence; a relation does not by itself establish direction.
 
 
-## Open Relations Graph — static public backend
+## The Open Relations Instrument — static public backend
 
+- /relations/introduction/ — the instrument's entrance: what it is for, what each layer holds, and the limits of each (source relations/INTRODUCTION.md).
+- /relations/measure/ — the LINKS measurement reader (interface v0.14.0): a replay of the LINKS v0.3.1 engine over 7,943 New Testament feature verses against all 405 verses of Revelation, twelve feature channels, original Float64 scores and ranks, and the Greek witnesses for any selected pair. A rank is a measurement of correspondence, not of direction. Operating it requires JavaScript; its score payloads are gzip-packed binary chunks whose layout is in /relations/measure/README.md.
 - /relations/explorer/ — corpus/work and verse-range navigation; evidence-layer filtering, frozen source records, preliminary NT text comparison.
 - /relations/api/v1/catalog.json — machine entry point (static JSON, no client execution required). Follow works, areas, aliases, source URLs, original inventory and external datasets. Distinguish work-pair aggregates, granular observations and attributed claims; no historical orientation is inferred.
 - /relations/corpora/seats.json — edition-pinned executable corpus registry, licenses and gaps. /relations/corpora/search.py — local searchable index and comparison tool.
