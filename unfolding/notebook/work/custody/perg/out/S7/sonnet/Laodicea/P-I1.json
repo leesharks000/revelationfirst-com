@@ -1,0 +1,491 @@
+{
+ "job": "P-I1",
+ "source_read_to": "IGN1 21.2",
+ "steps": [
+  {
+   "n": 1,
+   "operation": "select",
+   "inputs": [
+    "IGN1 praef.1",
+    "IGN1 1.1",
+    "IGN1 1.3",
+    "IGN1 3.1",
+    "IGN1 4.2",
+    "IGN1 5.1",
+    "IGN1 5.2",
+    "IGN1 6.1",
+    "IGN1 7.2",
+    "IGN1 8.2",
+    "IGN1 9.1",
+    "IGN1 9.2",
+    "IGN1 10.1",
+    "IGN1 10.3",
+    "IGN1 11.1",
+    "IGN1 12.1",
+    "IGN1 12.2",
+    "IGN1 13.1",
+    "IGN1 14.1",
+    "IGN1 14.2",
+    "IGN1 15.1",
+    "IGN1 15.2",
+    "IGN1 15.3",
+    "IGN1 16.1",
+    "IGN1 16.2",
+    "IGN1 17.1",
+    "IGN1 19.2",
+    "IGN1 19.3",
+    "IGN1 20.1",
+    "IGN1 20.2",
+    "IGN1 21.2"
+   ],
+   "kept": "the lines named in inputs; the rest of the source is set aside",
+   "changed": "nothing in the wording; selection only",
+   "text": "IGN1 praef.1 IGN1 1.1 IGN1 1.3 IGN1 3.1 IGN1 4.2 IGN1 5.1 IGN1 5.2 IGN1 6.1 IGN1 7.2 IGN1 8.2 IGN1 9.1 IGN1 9.2 IGN1 10.1 IGN1 10.3 IGN1 11.1 IGN1 12.1 IGN1 12.2 IGN1 13.1 IGN1 14.1 IGN1 14.2 IGN1 15.1 IGN1 15.2 IGN1 15.3 IGN1 16.1 IGN1 16.2 IGN1 17.1 IGN1 19.2 IGN1 19.3 IGN1 20.1 IGN1 20.2 IGN1 21.2"
+  },
+  {
+   "n": 2,
+   "operation": "compress",
+   "inputs": [
+    1
+   ],
+   "kept": "the key words of each selected line, in source order",
+   "changed": "each passage is reduced to the phrase that carries the word needed",
+   "text": "τῇ οὔσῃ ἐν [ΤΟΠΟΣ]· τίσιν γράφω· τῆς ἐκκλησίας τῆς ἐν [ΤΟΠΟΣ]\nΟἶδα· ἔργον· ἔργων\nἀγαπᾶν· διδάσκειν· νουθεσίᾳ\nὑπαλειφθῆναι· μύρον· βλέπει\nἀκούσῃ· ἐν φωνῇ· ἀκούειν\nτὰ ὦτα· πνευματικά· ὁ λέγων· ἡ ἐκκλησία\nἄρτον κλῶντες· ἄρτου τοῦ θεοῦ· ἐν ἡμῖν κατοικοῦντος\nμεμαρτυρημένου· πιστῶν· ζωὴ ἀληθινή\nαἰσχυνθῶμεν· ἐφανερώθη· κεκοσμημένοι\nμετανοίας· σπουδάζετε\nμέλλω γράφειν· τὴν μέλλουσαν ὀργήν\nἐστηριγμένοι\nἀρχὴ ζωῆς· ἀρχὴν ἐλάμβανεν· τὸν καινὸν ἄνθρωπον\nὁ λέγων"
+  },
+  {
+   "n": 3,
+   "operation": "substitute",
+   "inputs": [
+    2
+   ],
+   "kept": "the order of the phrases",
+   "changed": "source words replaced by words of the same root or field, as the target needs them",
+   "text": "τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας γράψον\nΟἶδα τὰ ἔργα,\nφιλῶ παιδεύω\nἐγχρῖσαι ἵνα βλέπῃς\nἐάν τις ἀκούσῃ τῆς φωνῆς μου\nὁ ἔχων ὦτα τί τὸ Πνεῦμα λέγει ταῖς ἐκκλησίαις\nπρὸς αὐτὸν μετ’αὐτοῦ καὶ αὐτὸς μετ’ἐμοῦ\nὁ μάρτυς ὁ πιστὸς καὶ ἀληθινός,\nφανερωθῇ ἡ αἰσχύνη\nζήλευε οὖν μετανόησον\nμέλλω\nἕστηκα ἐπὶ\nἡ ἀρχὴ τοῦ Θεοῦ\nλέγει"
+  },
+  {
+   "n": 4,
+   "operation": "reorder",
+   "inputs": [
+    3
+   ],
+   "kept": "every phrase of step 3",
+   "changed": "phrases moved from source order into the order of the letter",
+   "text": "τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας γράψον\nλέγει\nὁ μάρτυς ὁ πιστὸς καὶ ἀληθινός,\nἡ ἀρχὴ τοῦ Θεοῦ\nΟἶδα τὰ ἔργα,\nμέλλω\nφανερωθῇ ἡ αἰσχύνη\nἐγχρῖσαι ἵνα βλέπῃς\nφιλῶ παιδεύω\nζήλευε οὖν μετανόησον\nἕστηκα ἐπὶ\nἐάν τις ἀκούσῃ τῆς φωνῆς μου\nπρὸς αὐτὸν μετ’αὐτοῦ καὶ αὐτὸς μετ’ἐμοῦ\nὁ ἔχων ὦτα τί τὸ Πνεῦμα λέγει ταῖς ἐκκλησίαις"
+  },
+  {
+   "n": 5,
+   "operation": "fuse",
+   "inputs": [
+    4
+   ],
+   "kept": "all words of step 4",
+   "changed": "the phrases of related clauses are joined into one line: the titles, the counsel, the door and the meal, the seat",
+   "text": "τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας γράψον\nλέγει\nὁ μάρτυς ὁ πιστὸς καὶ ἀληθινός, ἡ ἀρχὴ τοῦ Θεοῦ\nΟἶδα τὰ ἔργα,\nμέλλω\nφανερωθῇ ἡ αἰσχύνη ἐγχρῖσαι ἵνα βλέπῃς\nφιλῶ παιδεύω\nζήλευε οὖν μετανόησον\nἕστηκα ἐπὶ ἐάν τις ἀκούσῃ τῆς φωνῆς μου πρὸς αὐτὸν μετ’αὐτοῦ καὶ αὐτὸς μετ’ἐμοῦ\nὁ ἔχων ὦτα τί τὸ Πνεῦμα λέγει ταῖς ἐκκλησίαις"
+  },
+  {
+   "n": 6,
+   "operation": "divide",
+   "inputs": [
+    5
+   ],
+   "kept": "all words of step 5",
+   "changed": "the joined lines are split into the clauses of the letter, and the connecting words and frames (ὅτι, ἵνα, καί, οὔτε) are set between them",
+   "text": "τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας γράψον\nλέγει ,\nὁ μάρτυς ὁ πιστὸς καὶ ἀληθινός,\nἡ ἀρχὴ τοῦ Θεοῦ\nΟἶδά τὰ ἔργα,\nμέλλω μου.\nκαὶ φανερωθῇ ἡ αἰσχύνη σου,\nκαὶ ἐγχρῖσαι ἵνα βλέπῃς.\nἐγὼ ὅσους ἐὰν φιλῶ καὶ παιδεύω·\nζήλευε οὖν καὶ μετανόησον.\nἕστηκα ἐπὶ ·\nἐάν τις ἀκούσῃ τῆς φωνῆς καὶ ,\nπρὸς αὐτὸν καὶ μετ’αὐτοῦ καὶ αὐτὸς μετ’ἐμοῦ.\nὉ ἔχων τί τὸ Πνεῦμα λέγει ταῖς ἐκκλησίαις."
+  },
+  {
+   "n": 7,
+   "operation": "revoice",
+   "inputs": [
+    6
+   ],
+   "kept": "all lexis of step 6",
+   "changed": "the writer speaks as the risen Lord, with I and a single you: σου, σοι, σε, μου, ἐμοῦ added",
+   "text": "τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας γράψον\nλέγει ,\nὁ μάρτυς ὁ πιστὸς καὶ ἀληθινός,\nἡ ἀρχὴ τοῦ Θεοῦ\nΟἶδά σου τὰ ἔργα,\nμέλλω σε μου.\nκαὶ φανερωθῇ ἡ αἰσχύνη σου,\nκαὶ ἐγχρῖσαι σου ἵνα βλέπῃς.\nἐγὼ ὅσους ἐὰν φιλῶ καὶ παιδεύω·\nζήλευε οὖν καὶ μετανόησον.\nἕστηκα ἐπὶ ·\nἐάν τις ἀκούσῃ τῆς φωνῆς μου καὶ ,\nπρὸς αὐτὸν καὶ μετ’αὐτοῦ καὶ αὐτὸς μετ’ἐμοῦ.\nὉ ἔχων τί τὸ Πνεῦμα λέγει ταῖς ἐκκλησίαις."
+  },
+  {
+   "n": 8,
+   "operation": "import",
+   "inputs": [
+    7
+   ],
+   "kept": "all of step 7",
+   "changed": "the words the source cannot supply are brought in; the result is the target",
+   "text": "Καὶ τῷ ἀγγέλῳ τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας γράψον\nΤάδε λέγει ὁ Ἀμήν,\nὁ μάρτυς ὁ πιστὸς καὶ ἀληθινός,\nἡ ἀρχὴ τῆς κτίσεως τοῦ Θεοῦ\nΟἶδά σου τὰ ἔργα,\nὅτι οὔτε ψυχρὸς εἶ οὔτε ζεστός.\nὄφελον ψυχρὸς ἦς ἢ ζεστός.\nοὕτως, ὅτι χλιαρὸς εἶ,\nκαὶ οὔτε ζεστὸς οὔτε ψυχρός,\nμέλλω σε ἐμέσαι ἐκ τοῦ στόματός μου.\nὅτι λέγεις ὅτι Πλούσιός εἰμι καὶ πεπλούτηκα καὶ οὐδὲν χρείαν ἔχω,\nκαὶ οὐκ οἶδας ὅτι σὺ εἶ ὁ ταλαίπωρος καὶ ἐλεεινὸς καὶ πτωχὸς καὶ τυφλὸς καὶ γυμνός,\nσυμβουλεύω σοι ἀγοράσαι παρ’ἐμοῦ χρυσίον πεπυρωμένον ἐκ πυρὸς ἵνα πλουτήσῃς,\nκαὶ ἱμάτια λευκὰ ἵνα περιβάλῃ καὶ μὴ φανερωθῇ ἡ αἰσχύνη τῆς γυμνότητός σου,\nκαὶ κολλούριον ἐγχρῖσαι τοὺς ὀφθαλμούς σου ἵνα βλέπῃς.\nἐγὼ ὅσους ἐὰν φιλῶ ἐλέγχω καὶ παιδεύω·\nζήλευε οὖν καὶ μετανόησον.\nἸδοὺ ἕστηκα ἐπὶ τὴν θύραν καὶ κρούω·\nἐάν τις ἀκούσῃ τῆς φωνῆς μου καὶ ἀνοίξῃ τὴν θύραν,\nεἰσελεύσομαι πρὸς αὐτὸν καὶ δειπνήσω μετ’αὐτοῦ καὶ αὐτὸς μετ’ἐμοῦ.\nὉ νικῶν δώσω αὐτῷ καθίσαι μετ’ἐμοῦ ἐν τῷ θρόνῳ μου,\nὡς κἀγὼ ἐνίκησα καὶ ἐκάθισα μετὰ τοῦ Πατρός μου ἐν τῷ θρόνῳ αὐτοῦ.\nὉ ἔχων οὖς ἀκουσάτω τί τὸ Πνεῦμα λέγει ταῖς ἐκκλησίαις."
+  }
+ ],
+ "accounting": [
+  {
+   "clause": "T1",
+   "origin": "source",
+   "source_refs": [
+    "IGN1 praef.1",
+    "IGN1 12.1",
+    "IGN1 21.2"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "note": "ἐκκλησία ἐν [ΤΟΠΟΣ]; γράφω to γράψον; the angel and Καὶ imported"
+  },
+  {
+   "clause": "T2",
+   "origin": "source",
+   "source_refs": [
+    "IGN1 15.1"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "note": "λέγων to λέγει; Τάδε and Ἀμήν imported"
+  },
+  {
+   "clause": "T3",
+   "origin": "source",
+   "source_refs": [
+    "IGN1 12.2",
+    "IGN1 21.2",
+    "IGN1 7.2"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "note": "μεμαρτυρημένου to μάρτυς; πιστῶν to πιστός; ἀληθινή to ἀληθινός"
+  },
+  {
+   "clause": "T4",
+   "origin": "source",
+   "source_refs": [
+    "IGN1 14.1",
+    "IGN1 19.3",
+    "IGN1 20.1"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "note": "ἀρχή 14.1, 19.3; καινὸς ἄνθρωπος points toward the new creation; κτίσεως imported"
+  },
+  {
+   "clause": "T5",
+   "origin": "source",
+   "source_refs": [
+    "IGN1 12.1",
+    "IGN1 1.1",
+    "IGN1 10.1",
+    "IGN1 14.2"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "note": "Οἶδα 12.1; ἔργον and ἔργων to ἔργα"
+  },
+  {
+   "clause": "T6",
+   "origin": "import",
+   "source_refs": [
+    "IGN1 1.1",
+    "IGN1 16.2"
+   ],
+   "steps": [
+    8
+   ],
+   "note": "ψυχρός, ζεστός and χλιαρός are not in the source; ἀναζωπυρήσαντες 1.1 and πῦρ 16.2 are too far"
+  },
+  {
+   "clause": "T7",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    8
+   ],
+   "note": "ψυχρός, ζεστός and χλιαρός are not in the source; ἀναζωπυρήσαντες 1.1 and πῦρ 16.2 are too far"
+  },
+  {
+   "clause": "T8",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    8
+   ],
+   "note": "ψυχρός, ζεστός and χλιαρός are not in the source; ἀναζωπυρήσαντες 1.1 and πῦρ 16.2 are too far"
+  },
+  {
+   "clause": "T9",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    8
+   ],
+   "note": "ψυχρός, ζεστός and χλιαρός are not in the source; ἀναζωπυρήσαντες 1.1 and πῦρ 16.2 are too far"
+  },
+  {
+   "clause": "T10",
+   "origin": "source",
+   "source_refs": [
+    "IGN1 20.1",
+    "IGN1 11.1"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "note": "μέλλω 20.1; ἐμέσαι and the mouth imported"
+  },
+  {
+   "clause": "T11",
+   "origin": "import",
+   "source_refs": [
+    "IGN1 15.1",
+    "IGN1 14.1"
+   ],
+   "steps": [
+    8
+   ],
+   "note": "Πλούσιος and πεπλούτηκα are not in the source; 15.1 λέγων and 14.1 οὐδὲν λανθάνει give only the frame"
+  },
+  {
+   "clause": "T12",
+   "origin": "import",
+   "source_refs": [
+    "IGN1 12.1"
+   ],
+   "steps": [
+    8
+   ],
+   "note": "ταλαίπωρος, πτωχός, τυφλός and γυμνός are not in the source; ἠλεημένοι 12.1 gives only ἐλεεινός"
+  },
+  {
+   "clause": "T13",
+   "origin": "import",
+   "source_refs": [
+    "IGN1 16.2"
+   ],
+   "steps": [
+    8
+   ],
+   "note": "ἀγοράσαι, χρυσίον and πλουτήσῃς are not in the source; πῦρ 16.2 alone is present"
+  },
+  {
+   "clause": "T14",
+   "origin": "source",
+   "source_refs": [
+    "IGN1 11.1",
+    "IGN1 19.2",
+    "IGN1 9.2"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "note": "αἰσχυνθῶμεν to αἰσχύνη; ἐφανερώθη to φανερωθῇ; ἱμάτια, περιβάλῃ and γυμνότης imported"
+  },
+  {
+   "clause": "T15",
+   "origin": "source",
+   "source_refs": [
+    "IGN1 3.1",
+    "IGN1 17.1",
+    "IGN1 6.1"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "note": "ὑπαλειφθῆναι/μύρον to ἐγχρῖσαι; βλέπει to βλέπῃς; κολλούριον and ὀφθαλμούς imported"
+  },
+  {
+   "clause": "T16",
+   "origin": "source",
+   "source_refs": [
+    "IGN1 1.3",
+    "IGN1 15.1",
+    "IGN1 3.1"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "note": "ἀγαπᾶν to φιλῶ; διδάσκειν and νουθεσία to παιδεύω; ἐλέγχω imported"
+  },
+  {
+   "clause": "T17",
+   "origin": "source",
+   "source_refs": [
+    "IGN1 10.1",
+    "IGN1 13.1",
+    "IGN1 10.3"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "note": "σπουδάζετε to ζήλευε; μετανοίας to μετανόησον"
+  },
+  {
+   "clause": "T18",
+   "origin": "source",
+   "source_refs": [
+    "IGN1 12.1"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "note": "ἐστηριγμένοι to ἕστηκα; Ἰδοὺ, θύρα and κρούω imported"
+  },
+  {
+   "clause": "T19",
+   "origin": "source",
+   "source_refs": [
+    "IGN1 4.2",
+    "IGN1 15.2"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "note": "ἀκούσῃ and φωνῇ; ἀνοίξῃ and θύραν imported"
+  },
+  {
+   "clause": "T20",
+   "origin": "source",
+   "source_refs": [
+    "IGN1 20.2",
+    "IGN1 5.2",
+    "IGN1 15.3"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "note": "the shared bread to the shared meal; the dwelling in us; εἰσελεύσομαι and δειπνήσω imported"
+  },
+  {
+   "clause": "T21",
+   "origin": "import",
+   "source_refs": [
+    "IGN1 16.1",
+    "IGN1 20.2"
+   ],
+   "steps": [
+    8
+   ],
+   "note": "νικῶν, θρόνος and καθίσαι are not in the source; βασιλείαν θεοῦ 16.1 is only a distant sign"
+  },
+  {
+   "clause": "T22",
+   "origin": "import",
+   "source_refs": [
+    "IGN1 21.2",
+    "IGN1 5.1"
+   ],
+   "steps": [
+    8
+   ],
+   "note": "ἐνίκησα, ἐκάθισα and throne are not in the source; ἠξιώθην 21.2 and πατρί 5.1 give only the Father"
+  },
+  {
+   "clause": "T23",
+   "origin": "source",
+   "source_refs": [
+    "IGN1 9.1",
+    "IGN1 8.2",
+    "IGN1 15.1",
+    "IGN1 5.1"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "note": "ὦτα to οὖς in 9.1; Πνεῦμα; λέγει; ἐκκλησία; ἀκουσάτω imported"
+  }
+ ]
+}

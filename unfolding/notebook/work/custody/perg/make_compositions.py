@@ -3,6 +3,7 @@ then every step as the writer recorded it (operation, inputs, kept, changed, ful
 import json, sys
 from pathlib import Path
 H = Path(__file__).parent; arm = sys.argv[1] if len(sys.argv) > 1 else 'PA'
+if arm == 'S7': raise SystemExit('use make_seven_compositions.py')
 J = json.load(open(H / 'jobs.json')); W = ['haiku', 'sonnet', 'opus']
 TGT = dict(l.rstrip('\n').split('\t') for l in open(H / 'packets' / 'TARGET.txt', encoding='utf-8') if '\t' in l)
 md = [f'# PERG-01 — the transformations (arm {arm})', '',

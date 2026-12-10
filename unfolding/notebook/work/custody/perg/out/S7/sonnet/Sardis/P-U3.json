@@ -1,0 +1,478 @@
+{
+ "job": "P-U3",
+ "source_read_to": "PHP 4:23",
+ "steps": [
+  {
+   "n": 1,
+   "operation": "select",
+   "inputs": [
+    "PHP 1:1",
+    "PHP 1:3",
+    "PHP 1:7",
+    "PHP 1:8",
+    "PHP 1:11",
+    "PHP 1:19",
+    "PHP 1:21",
+    "PHP 1:22",
+    "PHP 1:23",
+    "PHP 1:25",
+    "PHP 1:27",
+    "PHP 1:28",
+    "PHP 2:9",
+    "PHP 2:10",
+    "PHP 2:11",
+    "PHP 2:15",
+    "PHP 2:16",
+    "PHP 2:24",
+    "PHP 2:30",
+    "PHP 3:1",
+    "PHP 3:3",
+    "PHP 3:4",
+    "PHP 3:6",
+    "PHP 3:9",
+    "PHP 3:10",
+    "PHP 3:11",
+    "PHP 3:13",
+    "PHP 3:15",
+    "PHP 3:17",
+    "PHP 3:18",
+    "PHP 3:19",
+    "PHP 4:1",
+    "PHP 4:3",
+    "PHP 4:5",
+    "PHP 4:7",
+    "PHP 4:8",
+    "PHP 4:9",
+    "PHP 4:10",
+    "PHP 4:19"
+   ],
+   "kept": "the 39 lines of Philippians named in inputs",
+   "changed": "the rest of Philippians is set aside",
+   "text": "PHP 1:1 PHP 1:3 PHP 1:7 PHP 1:8 PHP 1:11 PHP 1:19 PHP 1:21 PHP 1:22 PHP 1:23 PHP 1:25 PHP 1:27 PHP 1:28 PHP 2:9 PHP 2:10 PHP 2:11 PHP 2:15 PHP 2:16 PHP 2:24 PHP 2:30 PHP 3:1 PHP 3:3 PHP 3:4 PHP 3:6 PHP 3:9 PHP 3:10 PHP 3:11 PHP 3:13 PHP 3:15 PHP 3:17 PHP 3:18 PHP 3:19 PHP 4:1 PHP 4:3 PHP 4:5 PHP 4:7 PHP 4:8 PHP 4:9 PHP 4:10 PHP 4:19"
+  },
+  {
+   "n": 2,
+   "operation": "compress",
+   "inputs": [
+    1
+   ],
+   "kept": "from each kept line only the key words, verbatim and in source order",
+   "changed": "every line is cut to a word or short phrase; ‘…’ marks omitted words; the pool is one working text of fragments",
+   "text": "ἐν [ΤΟΠΟΣ] · μνείᾳ · ἐπὶ · μου · τὸ ἔχειν · ὡς · πεπληρωμένοι · τοῦ Πνεύματος · τὸ ζῆν · ἀποθανεῖν · τί · εἶναι · οἶδα · ἀξίως · μὴ · ἐστὶν · τὸ ὄνομα · ἐπουρανίων · ἐξομολογήσηται · Πατρός · φωστῆρες · οὐκ · ἐλεύσομαι · ἔργον · γράφειν · Πνεύματι Θεοῦ · ἔχων · τὴν ἐκκλησίαν · εὑρεθῶ · αὐτοῦ · ἐκ νεκρῶν · πως · ἐκ · κατειληφέναι · εἴ · γίνεσθε · λέγω · περιπατοῦσιν · αὐτῶν · στήκετε · σέ · τὰ ὀνόματα · μετὰ · βίβλῳ ζωῆς · γνωσθήτω · φρουρήσει · ταῦτα · Τὸ λοιπόν · ἃ · ἠκούσατε · ἐμοῦ · Θεός μου"
+  },
+  {
+   "n": 3,
+   "operation": "reorder",
+   "inputs": [
+    2
+   ],
+   "kept": "the fragments, in source form",
+   "changed": "fragments are moved out of source order into 18 groups, one per target clause T1 to T18 (groups separated by ‖; T15 has none); a fragment needed by more than one clause is drawn again from its line (οὐκ, μὴ, ἔχων, σέ, ἔργον, τὸ ὄνομα, αὐτοῦ, ἃ and others)",
+   "text": "γράφειν · τὴν ἐκκλησίαν · ἐν [ΤΟΠΟΣ] ‖ ταῦτα · λέγω · ἔχων · Πνεύματι Θεοῦ · φωστῆρες · οἶδα · σέ · ἔργον ‖ τὸ ὄνομα · τὸ ἔχειν · τὸ ζῆν ‖ ἐκ νεκρῶν · εἶναι ‖ γίνεσθε · στήκετε · Τὸ λοιπόν · ἃ · ἀποθανεῖν ‖ οὐκ · εὑρεθῶ · σέ · ἔργον · πεπληρωμένοι · Θεός μου ‖ μνείᾳ · πως · κατειληφέναι · ἠκούσατε ‖ φρουρήσει ‖ εἴ · μὴ ‖ ἐλεύσομαι · ὡς ‖ οὐκ · μὴ · γνωσθήτω · τί · ἐλεύσομαι · ἐπὶ · σέ ‖ ἔχων · τὰ ὀνόματα · ἐν [ΤΟΠΟΣ] · ἃ · οὐκ · αὐτῶν ‖ περιπατοῦσιν · μετὰ · ἐμοῦ ‖ ἀξίως · ἐστὶν ‖  ‖ οὐκ · μὴ · τὸ ὄνομα · αὐτοῦ · ἐκ · βίβλῳ ζωῆς ‖ ἐξομολογήσηται · τὸ ὄνομα · αὐτοῦ · Πατρός · μου · ἐπουρανίων ‖ ἔχων · ἠκούσατε · τί · τοῦ Πνεύματος · λέγω · τὴν ἐκκλησίαν"
+  },
+  {
+   "n": 4,
+   "operation": "fuse",
+   "inputs": [
+    3
+   ],
+   "kept": "the words of each group",
+   "changed": "the fragments of each group are joined into one line per clause; in T4 ‘out of the dead’ (3:11) is joined to εἶναι; in T16 ἐν βίβλῳ ζωῆς (4:3) is joined to the Name",
+   "text": "γράφειν τὴν ἐκκλησίαν ἐν [ΤΟΠΟΣ] ‖ ταῦτα λέγω ἔχων Πνεύματι Θεοῦ φωστῆρες οἶδα σέ ἔργον ‖ ὄνομα ἔχειν ζῆν ‖ ἐκ νεκρῶν εἶναι ‖ γίνεσθε στήκετε τὸ λοιπόν ἃ ἀποθανεῖν ‖ οὐκ εὑρεθῶ σέ ἔργον πεπληρωμένοι Θεός μου ‖ μνείᾳ πως κατειληφέναι ἠκούσατε ‖ φρουρήσει ‖ εἴ μὴ ‖ ἐλεύσομαι ὡς ‖ οὐκ μὴ γνωσθήτω τί ἐλεύσομαι ἐπὶ σέ ‖ ἔχων τὰ ὀνόματα ἐν [ΤΟΠΟΣ] ἃ οὐκ αὐτῶν ‖ περιπατοῦσιν μετὰ ἐμοῦ ‖ ἀξίως ἐστὶν ‖  ‖ οὐκ μὴ τὸ ὄνομα αὐτοῦ ἐκ βίβλῳ ζωῆς ‖ ἐξομολογήσηται τὸ ὄνομα αὐτοῦ Πατρός μου ἐπουρανίων αὐτοῦ ‖ ἔχων ἠκούσατε τί Πνεύματος λέγω τὴν ἐκκλησίαν"
+  },
+  {
+   "n": 5,
+   "operation": "revoice",
+   "inputs": [
+    4
+   ],
+   "kept": "the lexical words",
+   "changed": "speaker and addressee change: ‘to write’ becomes the Lord’s order γράψον (T1); the apostle’s λέγω becomes λέγει, the Lord’s, and ‘Spirit’s’ in T18 (T2, T18); ‘to have’ and ‘to live’ become the address ἔχεις, ζῇς (T3, T12); γίνεσθε becomes γίνου (T5); ἠκούσατε becomes ἤκουσας (T7); γνωσθήτω becomes γνῷς (T11); the confession of every tongue becomes the Lord’s own, ἐξομολογήσηται to ὁμολογήσω (T17)",
+   "text": "γράψον τὴν ἐκκλησίαν ἐν [ΤΟΠΟΣ] ‖ ταῦτα λέγει ὁ ἔχων Πνεύματι Θεοῦ φωστῆρες οἶδα σέ ἔργον ‖ ὄνομα ἔχεις ζῇς ‖ ἐκ νεκρῶν εἶ ‖ γίνου στήκετε τὸ λοιπόν ἃ ἀποθανεῖν ‖ οὐκ εὑρεθῶ σέ ἔργον πεπληρωμένοι Θεός μου ‖ μνείᾳ πως κατειληφέναι ἤκουσας ‖ φρουρήσει ‖ εἴ μὴ ‖ ἐλεύσομαι ὡς ‖ οὐκ μὴ γνῷς τί ἐλεύσομαι ἐπὶ σέ ‖ ἔχεις τὰ ὀνόματα ἐν [ΤΟΠΟΣ] ἃ οὐκ αὐτῶν ‖ περιπατοῦσιν μετὰ ἐμοῦ ‖ ἀξίως ἐστὶν ‖  ‖ οὐκ μὴ τὸ ὄνομα αὐτοῦ ἐκ βίβλῳ ζωῆς ‖ ὁμολογήσω τὸ ὄνομα αὐτοῦ Πατρός μου ἐπουρανίων αὐτοῦ ‖ ὁ ἔχων ἠκούσατε τί Πνεύματος λέγει τὴν ἐκκλησίαν"
+  },
+  {
+   "n": 6,
+   "operation": "invert",
+   "inputs": [
+    5
+   ],
+   "kept": "the words not named",
+   "changed": "the hope of rising ἐκ νεκρῶν (3:11) is inverted into the charge νεκρῶν εἶ: the one addressed is still among the dead (T4)",
+   "text": "γράψον τὴν ἐκκλησίαν ἐν [ΤΟΠΟΣ] ‖ ταῦτα λέγει ὁ ἔχων Πνεύματι Θεοῦ φωστῆρες οἶδα σέ ἔργον ‖ ὄνομα ἔχεις ζῇς ‖ νεκρῶν εἶ ‖ γίνου στήκετε τὸ λοιπόν ἃ ἀποθανεῖν ‖ οὐκ εὑρεθῶ σέ ἔργον πεπληρωμένοι Θεός μου ‖ μνείᾳ πως κατειληφέναι ἤκουσας ‖ φρουρήσει ‖ εἴ μὴ ‖ ἐλεύσομαι ὡς ‖ οὐκ μὴ γνῷς τί ἐλεύσομαι ἐπὶ σέ ‖ ἔχεις τὰ ὀνόματα ἐν [ΤΟΠΟΣ] ἃ οὐκ αὐτῶν ‖ περιπατοῦσιν μετὰ ἐμοῦ ‖ ἀξίως ἐστὶν ‖  ‖ οὐκ μὴ τὸ ὄνομα αὐτοῦ ἐκ βίβλῳ ζωῆς ‖ ὁμολογήσω τὸ ὄνομα αὐτοῦ Πατρός μου ἐπουρανίων αὐτοῦ ‖ ὁ ἔχων ἠκούσατε τί Πνεύματος λέγει τὴν ἐκκλησίαν"
+  },
+  {
+   "n": 7,
+   "operation": "substitute",
+   "inputs": [
+    6
+   ],
+   "kept": "the lines as they stand",
+   "changed": "words are replaced by related words, same root unless said: ταῦτα to τάδε, φωστῆρες to ἀστέρας (a figure), Πνεύματι Θεοῦ to τὰ Πνεύματα τοῦ Θεοῦ, σέ to σου, ἔργον to ἔργα (T2); νεκρῶν to νεκρὸς (T4); στήκετε to στήρισον, τὸ λοιπόν to τὰ λοιπά (T5); εὑρεθῶ to εὕρηκα, πεπληρωμένοι to πεπληρωμένα (T6); μνείᾳ to μνημόνευε, πως to πῶς, κατειληφέναι to εἴληφας (T7); φρουρήσει to τήρει (T8); εἴ to ἐάν (T9); ἐλεύσομαι to ἥξω (T10, T11); τί to ποίαν (T11); περιπατοῦσιν to περιπατήσουσιν (T13); ἀξίως to ἄξιοί, ἐστὶν to εἰσίν (T14); βίβλῳ ζωῆς to τῆς βίβλου τῆς ζωῆς (T16); ἐπουρανίων to τῶν ἀγγέλων (a figure) (T17); Πνεύματος to τὸ Πνεῦμα, ἐκκλησίαν to ἐκκλησίαις, ἠκούσατε to ἀκουσάτω (T18). Capitals, punctuation and the connectives καί, γάρ, οὖν, ὅτι, ἀλλά, which the source supplies throughout, are set to the target’s",
+   "text": "Καὶ γράψον τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας ‖ Τάδε λέγει ὁ ἔχων τὰ Πνεύματα τοῦ Θεοῦ καὶ τοὺς ἀστέρας Οἶδά σου τὰ ἔργα, ‖ ὅτι ὄνομα ἔχεις ὅτι ζῇς, ‖ καὶ νεκρὸς εἶ. ‖ γίνου καὶ στήρισον τὰ λοιπὰ ἃ ἀποθανεῖν· ‖ οὐ γὰρ εὕρηκά σου ἔργα πεπληρωμένα τοῦ Θεοῦ μου· ‖ μνημόνευε οὖν πῶς εἴληφας καὶ ἤκουσας, ‖ καὶ τήρει καὶ ‖ ἐὰν οὖν μὴ ‖ ἥξω ὡς, ‖ καὶ οὐ μὴ γνῷς ποίαν ἥξω ἐπὶ σέ. ‖ ἀλλὰ ἔχεις ὀνόματα ἐν [ΤΟΠΟΣ] ἃ οὐκ αὐτῶν, ‖ καὶ περιπατήσουσιν μετ’ἐμοῦ, ‖ ὅτι ἄξιοί εἰσιν. ‖  ‖ καὶ οὐ μὴ τὸ ὄνομα αὐτοῦ ἐκ τῆς βίβλου τῆς ζωῆς, ‖ καὶ ὁμολογήσω τὸ ὄνομα αὐτοῦ τοῦ Πατρός μου καὶ τῶν ἀγγέλων αὐτοῦ. ‖ Ὁ ἔχων ἀκουσάτω τί τὸ Πνεῦμα λέγει ταῖς ἐκκλησίαις."
+  },
+  {
+   "n": 8,
+   "operation": "reorder",
+   "inputs": [
+    7
+   ],
+   "kept": "all words",
+   "changed": "in T1 γράψον is moved to the end of the clause",
+   "text": "Καὶ τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας γράψον ‖ Τάδε λέγει ὁ ἔχων τὰ Πνεύματα τοῦ Θεοῦ καὶ τοὺς ἀστέρας Οἶδά σου τὰ ἔργα, ‖ ὅτι ὄνομα ἔχεις ὅτι ζῇς, ‖ καὶ νεκρὸς εἶ. ‖ γίνου καὶ στήρισον τὰ λοιπὰ ἃ ἀποθανεῖν· ‖ οὐ γὰρ εὕρηκά σου ἔργα πεπληρωμένα τοῦ Θεοῦ μου· ‖ μνημόνευε οὖν πῶς εἴληφας καὶ ἤκουσας, ‖ καὶ τήρει καὶ ‖ ἐὰν οὖν μὴ ‖ ἥξω ὡς, ‖ καὶ οὐ μὴ γνῷς ποίαν ἥξω ἐπὶ σέ. ‖ ἀλλὰ ἔχεις ὀνόματα ἐν [ΤΟΠΟΣ] ἃ οὐκ αὐτῶν, ‖ καὶ περιπατήσουσιν μετ’ἐμοῦ, ‖ ὅτι ἄξιοί εἰσιν. ‖  ‖ καὶ οὐ μὴ τὸ ὄνομα αὐτοῦ ἐκ τῆς βίβλου τῆς ζωῆς, ‖ καὶ ὁμολογήσω τὸ ὄνομα αὐτοῦ τοῦ Πατρός μου καὶ τῶν ἀγγέλων αὐτοῦ. ‖ Ὁ ἔχων ἀκουσάτω τί τὸ Πνεῦμα λέγει ταῖς ἐκκλησίαις."
+  },
+  {
+   "n": 9,
+   "operation": "import",
+   "inputs": [
+    8
+   ],
+   "kept": "everything derived so far",
+   "changed": "words that Philippians cannot supply are brought in from the target as they stand: τῷ ἀγγέλῳ (T1); ἑπτὰ twice (T2); γρηγορῶν and ἔμελλον (T5); ἐνώπιον (T6); μετανόησον (T8); γρηγορήσῃς (T9); κλέπτης (T10); ὥραν (T11); ὀλίγα, ἐμόλυναν and τὰ ἱμάτια (T12); ἐν λευκοῖς (T13); the whole of T15; ἐξαλείψω (T16); ἐνώπιον twice (T17); οὖς (T18)",
+   "text": "Καὶ τῷ ἀγγέλῳ τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας γράψον Τάδε λέγει ὁ ἔχων τὰ ἑπτὰ Πνεύματα τοῦ Θεοῦ καὶ τοὺς ἑπτὰ ἀστέρας Οἶδά σου τὰ ἔργα, ὅτι ὄνομα ἔχεις ὅτι ζῇς, καὶ νεκρὸς εἶ. γίνου γρηγορῶν, καὶ στήρισον τὰ λοιπὰ ἃ ἔμελλον ἀποθανεῖν· οὐ γὰρ εὕρηκά σου ἔργα πεπληρωμένα ἐνώπιον τοῦ Θεοῦ μου· μνημόνευε οὖν πῶς εἴληφας καὶ ἤκουσας, καὶ τήρει καὶ μετανόησον. ἐὰν οὖν μὴ γρηγορήσῃς, ἥξω ὡς κλέπτης, καὶ οὐ μὴ γνῷς ποίαν ὥραν ἥξω ἐπὶ σέ. ἀλλὰ ἔχεις ὀλίγα ὀνόματα ἐν [ΤΟΠΟΣ] ἃ οὐκ ἐμόλυναν τὰ ἱμάτια αὐτῶν, καὶ περιπατήσουσιν μετ’ἐμοῦ ἐν λευκοῖς, ὅτι ἄξιοί εἰσιν. Ὁ νικῶν οὕτως περιβαλεῖται ἐν ἱματίοις λευκοῖς, καὶ οὐ μὴ ἐξαλείψω τὸ ὄνομα αὐτοῦ ἐκ τῆς βίβλου τῆς ζωῆς, καὶ ὁμολογήσω τὸ ὄνομα αὐτοῦ ἐνώπιον τοῦ Πατρός μου καὶ ἐνώπιον τῶν ἀγγέλων αὐτοῦ. Ὁ ἔχων οὖς ἀκουσάτω τί τὸ Πνεῦμα λέγει ταῖς ἐκκλησίαις."
+  }
+ ],
+ "accounting": [
+  {
+   "clause": "T1",
+   "origin": "source",
+   "source_refs": [
+    "PHP 3:1",
+    "PHP 3:6",
+    "PHP 1:1"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9
+   ],
+   "note": "church (3:6) in place (1:1); the apostle’s ‘to write’ (3:1) becomes the command γράψον; Καὶ is the source’s connective; import: τῷ ἀγγέλῳ (Philippians has no ‘angel’)"
+  },
+  {
+   "clause": "T2",
+   "origin": "source",
+   "source_refs": [
+    "PHP 4:8",
+    "PHP 3:18",
+    "PHP 3:4",
+    "PHP 3:3",
+    "PHP 2:15",
+    "PHP 1:25",
+    "PHP 4:3",
+    "PHP 2:30"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    9
+   ],
+   "note": "ταῦτα to τάδε; λέγω (3:18) to the Lord’s λέγει; ἔχων exact in 3:4; Πνεύματι Θεοῦ (3:3) to the plural Πνεύματα τοῦ Θεοῦ; φωστῆρες (2:15, ‘lights in the world’) to ἀστέρας, a figure for the thing, a weak link; οἶδα exact in 1:25; σέ (4:3) to σου; ἔργον (2:30) to ἔργα; import: ἑπτά twice (no numeral seven)"
+  },
+  {
+   "clause": "T3",
+   "origin": "source",
+   "source_refs": [
+    "PHP 2:9",
+    "PHP 1:7",
+    "PHP 1:21"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+   ],
+   "note": "ὄνομα (2:9); ἔχειν (1:7) to ἔχεις; ζῆν (1:21) to ζῇς"
+  },
+  {
+   "clause": "T4",
+   "origin": "source",
+   "source_refs": [
+    "PHP 3:11",
+    "PHP 1:23"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "note": "the hope ‘out of the dead’ (3:11) is inverted: ἐκ drops and the one addressed stays in the dead, νεκρῶν to νεκρὸς; εἶναι (1:23) to εἶ"
+  },
+  {
+   "clause": "T5",
+   "origin": "source",
+   "source_refs": [
+    "PHP 3:17",
+    "PHP 4:1",
+    "PHP 4:8",
+    "PHP 4:9",
+    "PHP 1:21"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    9
+   ],
+   "note": "γίνεσθε (3:17) to γίνου; στήκετε (4:1) to στήρισον, same stem; Τὸ λοιπόν (4:8) to τὰ λοιπά; ἃ (4:9); ἀποθανεῖν exact in 1:21; import: γρηγορῶν and ἔμελλον (no ‘watch’, no ‘be about to’)"
+  },
+  {
+   "clause": "T6",
+   "origin": "source",
+   "source_refs": [
+    "PHP 2:16",
+    "PHP 3:9",
+    "PHP 4:3",
+    "PHP 2:30",
+    "PHP 1:11",
+    "PHP 4:19"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    9
+   ],
+   "note": "οὐκ (2:16); εὑρεθῶ (3:9) to εὕρηκα, same root; σέ (4:3) to σου; ἔργον (2:30) to ἔργα; πεπληρωμένοι (1:11) to πεπληρωμένα; Θεός μου (4:19) to τοῦ Θεοῦ μου; import: ἐνώπιον (no ‘before’ of this kind in Philippians)"
+  },
+  {
+   "clause": "T7",
+   "origin": "source",
+   "source_refs": [
+    "PHP 1:3",
+    "PHP 3:11",
+    "PHP 3:13",
+    "PHP 4:9"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+   ],
+   "note": "μνείᾳ (1:3, ‘remembrance’) to μνημόνευε, same root, a weak link; πως (3:11) to πῶς by accent; κατειληφέναι (3:13) to εἴληφας, same root; ἠκούσατε (4:9) to ἤκουσας"
+  },
+  {
+   "clause": "T8",
+   "origin": "source",
+   "source_refs": [
+    "PHP 4:7"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    7,
+    9
+   ],
+   "note": "φρουρήσει (4:7, ‘will guard’) to τήρει, a synonym; import: μετανόησον (no ‘repent’ in Philippians)"
+  },
+  {
+   "clause": "T9",
+   "origin": "source",
+   "source_refs": [
+    "PHP 3:15",
+    "PHP 1:28"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    9
+   ],
+   "note": "εἴ (3:15) to ἐάν, the same conditional; μὴ (1:28); οὖν is the source’s; import: γρηγορήσῃς (no ‘watch’)"
+  },
+  {
+   "clause": "T10",
+   "origin": "source",
+   "source_refs": [
+    "PHP 2:24",
+    "PHP 1:8"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    9
+   ],
+   "note": "ἐλεύσομαι (2:24) to ἥξω, a synonym; ὡς (1:8); import: κλέπτης (no ‘thief’)"
+  },
+  {
+   "clause": "T11",
+   "origin": "source",
+   "source_refs": [
+    "PHP 2:16",
+    "PHP 1:28",
+    "PHP 4:5",
+    "PHP 1:22",
+    "PHP 2:24",
+    "PHP 1:3",
+    "PHP 4:3"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    9
+   ],
+   "note": "οὐ μὴ; γνωσθήτω (4:5) to γνῷς, same root, now addressed; τί (1:22) to the interrogative ποίαν, a weak link; ἐλεύσομαι to ἥξω; ἐπί (1:3); σέ (4:3); import: ὥραν (no ‘hour’)"
+  },
+  {
+   "clause": "T12",
+   "origin": "source",
+   "source_refs": [
+    "PHP 3:4",
+    "PHP 4:3",
+    "PHP 1:1",
+    "PHP 4:9",
+    "PHP 2:16",
+    "PHP 3:19"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    9
+   ],
+   "note": "ἔχων (3:4) to ἔχεις; τὰ ὀνόματα exact in 4:3, ‘whose names are in the book of life’; ἐν [ΤΟΠΟΣ] (1:1); ἃ (4:9); οὐκ (2:16); αὐτῶν (3:19); import: ὀλίγα, ἐμόλυναν and τὰ ἱμάτια (no ‘few’, ‘defile’ or ‘garment’)"
+  },
+  {
+   "clause": "T13",
+   "origin": "source",
+   "source_refs": [
+    "PHP 3:18",
+    "PHP 4:3",
+    "PHP 4:10"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    9
+   ],
+   "note": "περιπατοῦσιν (3:18, said there of the enemies of the cross) to περιπατήσουσιν, said of the few; μετά (4:3) and ἐμοῦ (4:10) joined; import: ἐν λευκοῖς (no ‘white’)"
+  },
+  {
+   "clause": "T14",
+   "origin": "source",
+   "source_refs": [
+    "PHP 1:27",
+    "PHP 1:28"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    7
+   ],
+   "note": "ἀξίως (1:27) to ἄξιοί, same root; ἐστὶν (1:28) to εἰσίν"
+  },
+  {
+   "clause": "T15",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    9
+   ],
+   "note": "nothing of the clause is in Philippians but the particle οὕτως; import: Ὁ νικῶν οὕτως περιβαλεῖται ἐν ἱματίοις λευκοῖς (no ‘conquer’, ‘clothe oneself’, ‘garment’ or ‘white’)"
+  },
+  {
+   "clause": "T16",
+   "origin": "source",
+   "source_refs": [
+    "PHP 2:16",
+    "PHP 1:28",
+    "PHP 2:9",
+    "PHP 3:10",
+    "PHP 3:11",
+    "PHP 4:3"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    9
+   ],
+   "note": "οὐ μὴ; τὸ ὄνομα (2:9); αὐτοῦ (3:10); ἐκ (3:11); ἐν βίβλῳ ζωῆς (4:3) to ἐκ τῆς βίβλου τῆς ζωῆς, the book of life being in the source; import: ἐξαλείψω (no ‘blot out’)"
+  },
+  {
+   "clause": "T17",
+   "origin": "source",
+   "source_refs": [
+    "PHP 2:11",
+    "PHP 2:9",
+    "PHP 3:10",
+    "PHP 1:3",
+    "PHP 2:10"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    9
+   ],
+   "note": "ἐξομολογήσηται (2:11, every tongue confessing) to the Lord’s ὁμολογήσω, same root; τὸ ὄνομα (2:9); αὐτοῦ (3:10); Πατρός (2:11); μου (1:3); ἐπουρανίων (2:10, the heavenly ones) to τῶν ἀγγέλων, a figure for the thing, a weak link; import: ἐνώπιον twice (no such preposition in Philippians)"
+  },
+  {
+   "clause": "T18",
+   "origin": "source",
+   "source_refs": [
+    "PHP 3:4",
+    "PHP 4:9",
+    "PHP 1:22",
+    "PHP 1:19",
+    "PHP 3:18",
+    "PHP 3:6"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    9
+   ],
+   "note": "ἔχων (3:4) as ὁ ἔχων; ἠκούσατε (4:9) to ἀκουσάτω; τί (1:22); Πνεύματος (1:19) to τὸ Πνεῦμα; λέγω (3:18) to the Spirit’s λέγει; ἐκκλησίαν (3:6) to the plural dative; import: οὖς (no ‘ear’ in Philippians)"
+  }
+ ]
+}

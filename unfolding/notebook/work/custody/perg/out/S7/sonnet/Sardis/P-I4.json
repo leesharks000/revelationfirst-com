@@ -1,0 +1,435 @@
+{
+ "job": "P-I4",
+ "source_read_to": "IGN4 10.3",
+ "steps": [
+  {
+   "n": 1,
+   "operation": "select",
+   "inputs": [
+    "IGN4 praef.1",
+    "IGN4 1.1",
+    "IGN4 1.2",
+    "IGN4 2.1",
+    "IGN4 2.2",
+    "IGN4 3.2",
+    "IGN4 3.3",
+    "IGN4 4.1",
+    "IGN4 5.2",
+    "IGN4 5.3",
+    "IGN4 6.2",
+    "IGN4 6.3",
+    "IGN4 7.1",
+    "IGN4 7.2",
+    "IGN4 7.3",
+    "IGN4 8.1",
+    "IGN4 8.2",
+    "IGN4 8.3",
+    "IGN4 9.1",
+    "IGN4 9.2",
+    "IGN4 9.3",
+    "IGN4 10.1",
+    "IGN4 10.2"
+   ],
+   "kept": "the 23 lines of Ignatius to the Romans named in inputs",
+   "changed": "the rest of Ignatius to the Romans is set aside",
+   "text": "IGN4 praef.1 IGN4 1.1 IGN4 1.2 IGN4 2.1 IGN4 2.2 IGN4 3.2 IGN4 3.3 IGN4 4.1 IGN4 5.2 IGN4 5.3 IGN4 6.2 IGN4 6.3 IGN4 7.1 IGN4 7.2 IGN4 7.3 IGN4 8.1 IGN4 8.2 IGN4 8.3 IGN4 9.1 IGN4 9.2 IGN4 9.3 IGN4 10.1 IGN4 10.2"
+  },
+  {
+   "n": 2,
+   "operation": "compress",
+   "inputs": [
+    1
+   ],
+   "kept": "from each kept line only the key words, verbatim and in source order",
+   "changed": "every line is cut to a word or short phrase; the pool is one working text of fragments",
+   "text": "πεπληρωμένοις · ὀνόματι · πατρὸς · λαβεῖν · μὴ · μου · Οὐ γὰρ · ἐὰν · ἀλλὰ · ὡς · ὅτι · εὑρεθῶ · ἔργον · γράφω · ὅτι · εἰμι · ταῖς ἐκκλησίαις · ἃ · ἔχετε · ἐρχέσθωσαν · γινώσκω · τί · ἐπ’ ἐμὲ · τοῦ θεοῦ · ἔχει · εἰδὼς · τοῦ θεοῦ μου · γίνεσθε · οὖν · ἐμοῦ · ζῶν · ἀποθανεῖν · οὐκ · λέγον · αὐτοῦ · ἐκ · ζῆν · ταῦτα · λέγω · ὀλίγων · οὐ · τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας · ὑμῶν · Μνημονεύετε · ἐν [ΤΟΠΟΣ] · τῆς · αὐτῶν · πνεῦμα · ὄνομα · σὺν · τὸ · ὄνομα · ἄξιοι · εἰσιν"
+  },
+  {
+   "n": 3,
+   "operation": "reorder",
+   "inputs": [
+    2
+   ],
+   "kept": "the fragments, in source form",
+   "changed": "fragments are moved out of source order into 18 groups, one per target clause T1 to T18 (groups separated by ‖); a fragment needed by more than one clause is drawn again from its line (οὐ, μὴ, ἔργον, τὸ ὄνομα, αὐτοῦ, ἐρχέσθωσαν, ὑμῶν, τί and others)",
+   "text": "τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας · γράφω ‖ ταῦτα · λέγω · ἔχει · πνεῦμα · τοῦ θεοῦ · εἰδὼς · ὑμῶν · ἔργον ‖ ὄνομα · ἔχετε · ὅτι · ζῶν ‖ ζῶν · εἰμι ‖ γίνεσθε · ἃ · ἀποθανεῖν ‖ Οὐ γὰρ · εὑρεθῶ · ὑμῶν · ἔργον · πεπληρωμένοις · τοῦ θεοῦ μου ‖ Μνημονεύετε · οὖν · λαβεῖν ‖  ‖ ἐὰν · οὖν · μὴ ‖ ἐρχέσθωσαν · ὡς ‖ οὐ · μὴ · γινώσκω · τί · ἐρχέσθωσαν · ἐπ’ ἐμὲ ‖ ἀλλὰ · ἔχετε · ὀλίγων · ὀνόματι · ἐν [ΤΟΠΟΣ] · ἃ · οὐκ · αὐτῶν ‖ σὺν · ἐμοῦ ‖ ὅτι · ἄξιοι · εἰσιν ‖  ‖ οὐ · μὴ · τὸ · ὄνομα · αὐτοῦ · ἐκ · τῆς · ζῆν ‖ τὸ · ὄνομα · αὐτοῦ · πατρὸς · μου ‖ ἔχει · τί · πνεῦμα · λέγον · ταῖς ἐκκλησίαις"
+  },
+  {
+   "n": 4,
+   "operation": "fuse",
+   "inputs": [
+    3
+   ],
+   "kept": "the words of each group",
+   "changed": "the fragments of each group are joined into one line per clause, in the order the clause will need",
+   "text": "τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας γράφω ‖ ταῦτα λέγω ἔχει πνεῦμα τοῦ θεοῦ εἰδὼς ὑμῶν ἔργον ‖ ὄνομα ἔχετε ὅτι ζῶν ‖ ζῶν εἰμι ‖ γίνεσθε ἃ ἀποθανεῖν ‖ Οὐ γὰρ εὑρεθῶ ὑμῶν ἔργον πεπληρωμένοις τοῦ θεοῦ μου ‖ Μνημονεύετε οὖν λαβεῖν ‖  ‖ ἐὰν οὖν μὴ ‖ ἐρχέσθωσαν ὡς ‖ οὐ μὴ γινώσκω τί ἐρχέσθωσαν ἐπ’ ἐμὲ ‖ ἀλλὰ ἔχετε ὀλίγων ὀνόματι ἐν [ΤΟΠΟΣ] ἃ οὐκ αὐτῶν ‖ σὺν ἐμοῦ ‖ ὅτι ἄξιοι εἰσιν ‖  ‖ οὐ μὴ τὸ ὄνομα αὐτοῦ ἐκ τῆς τῆς ζῆν ‖ τὸ ὄνομα αὐτοῦ πατρὸς μου ‖ ἔχει τί πνεῦμα λέγον ταῖς ἐκκλησίαις"
+  },
+  {
+   "n": 5,
+   "operation": "revoice",
+   "inputs": [
+    4
+   ],
+   "kept": "the lexical words",
+   "changed": "speaker and addressee change: γράφω becomes the command γράψον (T1); λέγω and ἔχει become the Lord’s λέγει and ὁ ἔχων, εἰδὼς becomes Οἶδά, ὑμῶν becomes σου (T2, T6); ἔχετε becomes ἔχεις, ζῶν becomes ζῇς (T3); εἰμι becomes εἶ (T4); γίνεσθε becomes γίνου (T5); Μνημονεύετε becomes μνημόνευε (T7); ἐρχέσθωσαν becomes the Lord’s ἔρχομαι (T10, T11); γινώσκω becomes γνῷς, ἐπ’ ἐμὲ becomes ἐπὶ σέ (T11); ἔχετε becomes ἔχεις (T12); the church’s ἔχει and λέγον become Ὁ ἔχων and the Spirit’s λέγει (T18)",
+   "text": "τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας γράψον ‖ ταῦτα λέγει ὁ ἔχων πνεῦμα τοῦ θεοῦ οἶδα σου ἔργον ‖ ὄνομα ἔχεις ὅτι ζῇς ‖ ζῶν εἰμι ‖ γίνου ἃ ἀποθανεῖν ‖ οὐ γὰρ εὑρεθῶ σου ἔργον πεπληρωμένοις τοῦ θεοῦ μου ‖ μνημόνευε οὖν λαβεῖν ‖  ‖ ἐὰν οὖν μὴ ‖ ἔρχομαι ὡς ‖ οὐ μὴ γνῷς τί ἔρχομαι ἐπὶ σέ ‖ ἀλλὰ ἔχεις ὀλίγων ὀνόματι ἐν [ΤΟΠΟΣ] ἃ οὐκ αὐτῶν ‖ σὺν ἐμοῦ ‖ ὅτι ἄξιοι εἰσιν ‖  ‖ οὐ μὴ τὸ ὄνομα αὐτοῦ ἐκ τῆς τῆς ζῆν ‖ τὸ ὄνομα αὐτοῦ πατρὸς μου ‖ Ὁ ἔχων τί τὸ Πνεῦμα λέγει ταῖς ἐκκλησίαις"
+  },
+  {
+   "n": 6,
+   "operation": "invert",
+   "inputs": [
+    5
+   ],
+   "kept": "the words not named",
+   "changed": "ζῶν (‘living’) is inverted to its antonym νεκρός (T4)",
+   "text": "τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας γράψον ‖ ταῦτα λέγει ὁ ἔχων πνεῦμα τοῦ θεοῦ οἶδα σου ἔργον ‖ ὄνομα ἔχεις ὅτι ζῇς ‖ νεκρὸν εἰμι ‖ γίνου ἃ ἀποθανεῖν ‖ οὐ γὰρ εὑρεθῶ σου ἔργον πεπληρωμένοις τοῦ θεοῦ μου ‖ μνημόνευε οὖν λαβεῖν ‖  ‖ ἐὰν οὖν μὴ ‖ ἔρχομαι ὡς ‖ οὐ μὴ γνῷς τί ἔρχομαι ἐπὶ σέ ‖ ἀλλὰ ἔχεις ὀλίγων ὀνόματι ἐν [ΤΟΠΟΣ] ἃ οὐκ αὐτῶν ‖ σὺν ἐμοῦ ‖ ὅτι ἄξιοι εἰσιν ‖  ‖ οὐ μὴ τὸ ὄνομα αὐτοῦ ἐκ τῆς τῆς ζῆν ‖ τὸ ὄνομα αὐτοῦ πατρὸς μου ‖ Ὁ ἔχων τί τὸ Πνεῦμα λέγει ταῖς ἐκκλησίαις"
+  },
+  {
+   "n": 7,
+   "operation": "substitute",
+   "inputs": [
+    6
+   ],
+   "kept": "the lines as they stand",
+   "changed": "words are replaced by related words, same root unless said: ταῦτα to Τάδε, πνεῦμα to the plural, ἔργον to τὰ ἔργα (T2); εὑρεθῶ to εὕρηκά, πεπληρωμένοις to πεπληρωμένα (T6); λαβεῖν to εἴληφας (T7); ἐρχέσθωσαν to ἥξω, same field (T10, T11); τί to ποίαν, a weak link (T11); ὀλίγων to ὀλίγα, ὀνόματι to ὀνόματα (T12); σύν to μετά, a synonym (T13); ἄξιοι to ἄξιοί (T14); ζῆν to ζωῆς (T16); πατρὸς to τοῦ Πατρός (T17); πνεῦμα to τὸ Πνεῦμα, λέγον to λέγει (T18). Capitals, punctuation and the connectives καί, γάρ, οὖν, ἀλλά, which the source supplies throughout, are set to the target’s",
+   "text": "Καὶ τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας γράψον ‖ Τάδε λέγει ὁ ἔχων τὰ Πνεύματα τοῦ Θεοῦ Οἶδά σου τὰ ἔργα, ‖ ὅτι ὄνομα ἔχεις ὅτι ζῇς, ‖ καὶ νεκρὸς εἶ. ‖ γίνου ἃ ἀποθανεῖν ‖ οὐ γὰρ εὕρηκά σου ἔργα πεπληρωμένα τοῦ Θεοῦ μου· ‖ μνημόνευε οὖν εἴληφας ‖  ‖ ἐὰν οὖν μὴ ‖ ἥξω ὡς, ‖ καὶ οὐ μὴ γνῷς ποίαν ἥξω ἐπὶ σέ. ‖ ἀλλὰ ἔχεις ὀλίγα ὀνόματα ἐν [ΤΟΠΟΣ] ἃ οὐκ αὐτῶν, ‖ καὶ μετ’ἐμοῦ, ‖ ὅτι ἄξιοί εἰσιν. ‖  ‖ καὶ οὐ μὴ τὸ ὄνομα αὐτοῦ ἐκ τῆς τῆς ζωῆς, ‖ καὶ τὸ ὄνομα αὐτοῦ τοῦ Πατρός μου καὶ αὐτοῦ ‖ Ὁ ἔχων τί τὸ Πνεῦμα λέγει ταῖς ἐκκλησίαις."
+  },
+  {
+   "n": 8,
+   "operation": "import",
+   "inputs": [
+    7
+   ],
+   "kept": "everything derived so far",
+   "changed": "words that Ignatius to the Romans cannot supply are brought in from the target as they stand: τῷ ἀγγέλῳ (T1); ἑπτὰ twice and τοὺς ἀστέρας (T2); γρηγορῶν, στήρισον, τὰ λοιπά and ἔμελλον (T5); ἐνώπιον (T6); πῶς and ἤκουσας (T7); the whole of T8 and of T15; γρηγορήσῃς (T9); κλέπτης (T10); ὥραν (T11); ἐμόλυναν and τὰ ἱμάτια (T12); περιπατήσουσιν and ἐν λευκοῖς (T13); ἐξαλείψω and βίβλου (T16); ὁμολογήσω, ἐνώπιον twice and τῶν ἀγγέλων (T17); οὖς and ἀκουσάτω (T18)",
+   "text": "Καὶ τῷ ἀγγέλῳ τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας γράψον Τάδε λέγει ὁ ἔχων τὰ ἑπτὰ Πνεύματα τοῦ Θεοῦ καὶ τοὺς ἑπτὰ ἀστέρας Οἶδά σου τὰ ἔργα, ὅτι ὄνομα ἔχεις ὅτι ζῇς, καὶ νεκρὸς εἶ. γίνου γρηγορῶν, καὶ στήρισον τὰ λοιπὰ ἃ ἔμελλον ἀποθανεῖν· οὐ γὰρ εὕρηκά σου ἔργα πεπληρωμένα ἐνώπιον τοῦ Θεοῦ μου· μνημόνευε οὖν πῶς εἴληφας καὶ ἤκουσας, καὶ τήρει καὶ μετανόησον. ἐὰν οὖν μὴ γρηγορήσῃς, ἥξω ὡς κλέπτης, καὶ οὐ μὴ γνῷς ποίαν ὥραν ἥξω ἐπὶ σέ. ἀλλὰ ἔχεις ὀλίγα ὀνόματα ἐν [ΤΟΠΟΣ] ἃ οὐκ ἐμόλυναν τὰ ἱμάτια αὐτῶν, καὶ περιπατήσουσιν μετ’ἐμοῦ ἐν λευκοῖς, ὅτι ἄξιοί εἰσιν. Ὁ νικῶν οὕτως περιβαλεῖται ἐν ἱματίοις λευκοῖς, καὶ οὐ μὴ ἐξαλείψω τὸ ὄνομα αὐτοῦ ἐκ τῆς βίβλου τῆς ζωῆς, καὶ ὁμολογήσω τὸ ὄνομα αὐτοῦ ἐνώπιον τοῦ Πατρός μου καὶ ἐνώπιον τῶν ἀγγέλων αὐτοῦ. Ὁ ἔχων οὖς ἀκουσάτω τί τὸ Πνεῦμα λέγει ταῖς ἐκκλησίαις."
+  }
+ ],
+ "accounting": [
+  {
+   "clause": "T1",
+   "origin": "source",
+   "source_refs": [
+    "IGN4 9.1",
+    "IGN4 4.1"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8
+   ],
+   "note": "τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας exact in 9.1; γράφω (4.1) to the command γράψον; Καὶ is the source’s connective; import: τῷ ἀγγέλῳ (no ‘angel’)"
+  },
+  {
+   "clause": "T2",
+   "origin": "source",
+   "source_refs": [
+    "IGN4 8.2",
+    "IGN4 6.3",
+    "IGN4 9.3",
+    "IGN4 6.2",
+    "IGN4 9.1",
+    "IGN4 3.3"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8
+   ],
+   "note": "ταῦτα (8.2) to Τάδε; λέγω (8.2) to the Lord’s λέγει; ἔχει (6.3) to ὁ ἔχων; πνεῦμα (9.3) to the plural Πνεύματα; τοῦ θεοῦ (6.2); εἰδὼς (6.3) to Οἶδά, same root; ὑμῶν (9.1) to σου; ἔργον (3.3) to τὰ ἔργα; import: ἑπτά twice and ἀστέρας (no numeral, no ‘stars’)"
+  },
+  {
+   "clause": "T3",
+   "origin": "source",
+   "source_refs": [
+    "IGN4 9.3",
+    "IGN4 5.3",
+    "IGN4 4.1",
+    "IGN4 7.2"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+   ],
+   "note": "ὄνομα exact in 9.3; ἔχετε (5.3) to ἔχεις; ὅτι (4.1); ζῶν (7.2) to ζῇς"
+  },
+  {
+   "clause": "T4",
+   "origin": "source",
+   "source_refs": [
+    "IGN4 7.2",
+    "IGN4 4.1"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7
+   ],
+   "note": "ζῶν (7.2, ‘living I write’) is inverted to its antonym νεκρός; εἰμι (4.1) to εἶ"
+  },
+  {
+   "clause": "T5",
+   "origin": "source",
+   "source_refs": [
+    "IGN4 7.1",
+    "IGN4 5.2",
+    "IGN4 7.2"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    8
+   ],
+   "note": "γίνεσθε (7.1) to γίνου; ἃ (5.2); ἀποθανεῖν exact in 7.2; import: γρηγορῶν, στήρισον, τὰ λοιπά and ἔμελλον (no ‘watch’, ‘establish’, ‘rest’ or ‘be about to’)"
+  },
+  {
+   "clause": "T6",
+   "origin": "source",
+   "source_refs": [
+    "IGN4 2.1",
+    "IGN4 3.2",
+    "IGN4 9.1",
+    "IGN4 3.3",
+    "IGN4 praef.1",
+    "IGN4 6.3"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8
+   ],
+   "note": "Οὐ γὰρ (2.1); εὑρεθῶ (3.2) to εὕρηκά, same root; ὑμῶν (9.1) to σου; ἔργον (3.3) to ἔργα; πεπληρωμένοις (praef.1) to πεπληρωμένα; τοῦ θεοῦ μου exact in 6.3; import: ἐνώπιον (no ‘before’ of this kind)"
+  },
+  {
+   "clause": "T7",
+   "origin": "source",
+   "source_refs": [
+    "IGN4 9.1",
+    "IGN4 7.1",
+    "IGN4 1.1"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8
+   ],
+   "note": "Μνημονεύετε (9.1) to μνημόνευε; οὖν (7.1); λαβεῖν (1.1) to εἴληφας, same root; import: πῶς and ἤκουσας (no πῶς, no ἀκούω)"
+  },
+  {
+   "clause": "T8",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    8
+   ],
+   "note": "nothing of the clause is in Ignatius to the Romans: no τηρ- or μετανο- word; import: καὶ τήρει καὶ μετανόησον"
+  },
+  {
+   "clause": "T9",
+   "origin": "source",
+   "source_refs": [
+    "IGN4 2.1",
+    "IGN4 7.1",
+    "IGN4 1.2"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    8
+   ],
+   "note": "ἐὰν (2.1), οὖν (7.1), μὴ (1.2); import: γρηγορήσῃς (no ‘watch’)"
+  },
+  {
+   "clause": "T10",
+   "origin": "source",
+   "source_refs": [
+    "IGN4 5.3",
+    "IGN4 2.2"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8
+   ],
+   "note": "ἐρχέσθωσαν (5.3, ‘let them come’) to the Lord’s ἥξω, same field; ὡς (2.2); import: κλέπτης (no ‘thief’)"
+  },
+  {
+   "clause": "T11",
+   "origin": "source",
+   "source_refs": [
+    "IGN4 8.3",
+    "IGN4 1.2",
+    "IGN4 5.3"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8
+   ],
+   "note": "οὐ (8.3), μὴ (1.2); γινώσκω (5.3) to γνῷς, same root; τί (5.3) to ποίαν, a weak link; ἐρχέσθωσαν to ἥξω; ἐπ’ ἐμὲ (5.3) to ἐπὶ σέ; import: ὥραν (no ‘hour’)"
+  },
+  {
+   "clause": "T12",
+   "origin": "source",
+   "source_refs": [
+    "IGN4 2.1",
+    "IGN4 5.3",
+    "IGN4 8.2",
+    "IGN4 praef.1",
+    "IGN4 9.1",
+    "IGN4 5.2",
+    "IGN4 7.2",
+    "IGN4 9.2"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8
+   ],
+   "note": "ἀλλὰ (2.1); ἔχετε (5.3) to ἔχεις; ὀλίγων (8.2) to ὀλίγα, same root; ὀνόματι (praef.1) to ὀνόματα; ἐν [ΤΟΠΟΣ] exact in 9.1; ἃ (5.2); οὐκ (7.2); αὐτῶν (9.2); import: ἐμόλυναν and τὰ ἱμάτια (no ‘defile’ or ‘garment’)"
+  },
+  {
+   "clause": "T13",
+   "origin": "source",
+   "source_refs": [
+    "IGN4 10.1",
+    "IGN4 7.1"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    8
+   ],
+   "note": "σύν (10.1) to μετά, a synonym; ἐμοῦ exact in 7.1; import: περιπατήσουσιν and ἐν λευκοῖς (no ‘walk’ or ‘white’)"
+  },
+  {
+   "clause": "T14",
+   "origin": "source",
+   "source_refs": [
+    "IGN4 2.2",
+    "IGN4 10.2"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    7
+   ],
+   "note": "ὅτι (2.2); ἄξιοι and εἰσιν exact in 10.2"
+  },
+  {
+   "clause": "T15",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    8
+   ],
+   "note": "nothing of the clause is in Ignatius to the Romans: no νικ-, οὕτως, βαλ-, ἱματ- or λευκ- word; import: Ὁ νικῶν οὕτως περιβαλεῖται ἐν ἱματίοις λευκοῖς"
+  },
+  {
+   "clause": "T16",
+   "origin": "source",
+   "source_refs": [
+    "IGN4 8.3",
+    "IGN4 1.2",
+    "IGN4 10.1",
+    "IGN4 7.3",
+    "IGN4 9.1",
+    "IGN4 8.1"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    8
+   ],
+   "note": "οὐ (8.3), μὴ (1.2); τὸ ὄνομα (10.1); αὐτοῦ (7.3); ἐκ (7.3); τῆς (9.1), twice; ζῆν (8.1) to ζωῆς, same root; import: ἐξαλείψω and βίβλου (no ἐξαλείφ-, no βιβλ-)"
+  },
+  {
+   "clause": "T17",
+   "origin": "source",
+   "source_refs": [
+    "IGN4 10.1",
+    "IGN4 7.3",
+    "IGN4 praef.1",
+    "IGN4 1.2"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    8
+   ],
+   "note": "τὸ ὄνομα (10.1); αὐτοῦ (7.3); πατρὸς (praef.1) to τοῦ Πατρός; μου (1.2); import: ὁμολογήσω, ἐνώπιον twice and τῶν ἀγγέλων (no ‘confess’, no ‘before’, no ‘angel’)"
+  },
+  {
+   "clause": "T18",
+   "origin": "source",
+   "source_refs": [
+    "IGN4 6.3",
+    "IGN4 5.3",
+    "IGN4 9.3",
+    "IGN4 7.2",
+    "IGN4 4.1"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8
+   ],
+   "note": "ἔχει (6.3) to Ὁ ἔχων; τί (5.3); πνεῦμα (9.3) to τὸ Πνεῦμα; λέγον (7.2, ‘speaking within me’) to λέγει; ταῖς ἐκκλησίαις exact in 4.1; import: οὖς and ἀκουσάτω (no ‘ear’, no ἀκούω)"
+  }
+ ]
+}
