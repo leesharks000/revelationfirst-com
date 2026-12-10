@@ -1,0 +1,1531 @@
+{
+ "sets": {
+  "REV_paul": {
+   "loci": 26,
+   "with_note": 16,
+   "OT": [
+    10,
+    16
+   ],
+   "EXP": [
+    8,
+    16
+   ],
+   "EXPnoOT": [
+    1,
+    16
+   ],
+   "ACTS": [
+    4,
+    16
+   ],
+   "CHRON": [
+    1,
+    16
+   ]
+  },
+  "REV_rewriting": {
+   "loci": 5,
+   "with_note": 4,
+   "OT": [
+    4,
+    4
+   ],
+   "EXP": [
+    2,
+    4
+   ],
+   "EXPnoOT": [
+    0,
+    4
+   ],
+   "ACTS": [
+    1,
+    4
+   ],
+   "CHRON": [
+    0,
+    4
+   ]
+  },
+  "CTRL": {
+   "loci": 87,
+   "with_note": 59,
+   "OT": [
+    41,
+    59
+   ],
+   "EXP": [
+    16,
+    59
+   ],
+   "EXPnoOT": [
+    2,
+    59
+   ],
+   "ACTS": [
+    13,
+    59
+   ],
+   "CHRON": [
+    2,
+    59
+   ]
+  },
+  "REV_catholic": {
+   "loci": 6,
+   "with_note": 4,
+   "OT": [
+    4,
+    4
+   ],
+   "EXP": [
+    2,
+    4
+   ],
+   "EXPnoOT": [
+    0,
+    4
+   ],
+   "ACTS": [
+    3,
+    4
+   ],
+   "CHRON": [
+    2,
+    4
+   ]
+  }
+ },
+ "contrasts": {
+  "REV_paul vs CTRL OT": {
+   "a": [
+    10,
+    16
+   ],
+   "ctrl": [
+    41,
+    59
+   ],
+   "diff": -0.07,
+   "p": 0.7632
+  },
+  "REV_paul vs CTRL EXP": {
+   "a": [
+    8,
+    16
+   ],
+   "ctrl": [
+    16,
+    59
+   ],
+   "diff": 0.229,
+   "p": 0.1289
+  },
+  "REV_paul vs CTRL EXPnoOT": {
+   "a": [
+    1,
+    16
+   ],
+   "ctrl": [
+    2,
+    59
+   ],
+   "diff": 0.029,
+   "p": 0.5186
+  },
+  "REV_paul vs CTRL ACTS": {
+   "a": [
+    4,
+    16
+   ],
+   "ctrl": [
+    13,
+    59
+   ],
+   "diff": 0.03,
+   "p": 0.749
+  },
+  "REV_paul vs CTRL CHRON": {
+   "a": [
+    1,
+    16
+   ],
+   "ctrl": [
+    2,
+    59
+   ],
+   "diff": 0.029,
+   "p": 0.5186
+  },
+  "REV_rewriting vs CTRL OT": {
+   "a": [
+    4,
+    4
+   ],
+   "ctrl": [
+    41,
+    59
+   ],
+   "diff": 0.305,
+   "p": 0.3169
+  },
+  "REV_rewriting vs CTRL EXP": {
+   "a": [
+    2,
+    4
+   ],
+   "ctrl": [
+    16,
+    59
+   ],
+   "diff": 0.229,
+   "p": 0.5712
+  },
+  "REV_rewriting vs CTRL EXPnoOT": {
+   "a": [
+    0,
+    4
+   ],
+   "ctrl": [
+    2,
+    59
+   ],
+   "diff": -0.034,
+   "p": 1.0
+  },
+  "REV_rewriting vs CTRL ACTS": {
+   "a": [
+    1,
+    4
+   ],
+   "ctrl": [
+    13,
+    59
+   ],
+   "diff": 0.03,
+   "p": 1.0
+  },
+  "REV_rewriting vs CTRL CHRON": {
+   "a": [
+    0,
+    4
+   ],
+   "ctrl": [
+    2,
+    59
+   ],
+   "diff": -0.034,
+   "p": 1.0
+  }
+ },
+ "loci": {
+  "1Cor 14:26": {
+   "set": "REV",
+   "rewriting": false,
+   "stratum": 1,
+   "code": {
+    "OT": false,
+    "EXP": false,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi02alfo.ocr.txt:93108-93131"
+  },
+  "1Cor 14:30": {
+   "set": "REV",
+   "rewriting": false,
+   "stratum": 0,
+   "code": {
+    "OT": false,
+    "EXP": false,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi02alfo.ocr.txt:93262-93273"
+  },
+  "1Cor 14:6": {
+   "set": "REV",
+   "rewriting": false,
+   "stratum": 1,
+   "code": null,
+   "note": null
+  },
+  "1Cor 1:7": {
+   "set": "REV",
+   "rewriting": false,
+   "stratum": 1,
+   "code": {
+    "OT": false,
+    "EXP": true,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": true
+   },
+   "note": "greektestamentwi02alfo.ocr.txt:75172-75216"
+  },
+  "1Cor 2:10": {
+   "set": "REV",
+   "rewriting": true,
+   "stratum": 1,
+   "code": null,
+   "note": null
+  },
+  "1Cor 3:13": {
+   "set": "REV",
+   "rewriting": false,
+   "stratum": 1,
+   "code": {
+    "OT": true,
+    "EXP": true,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi02alfo.ocr.txt:77902-78017"
+  },
+  "1Pet 1:12": {
+   "set": "REV",
+   "rewriting": false,
+   "stratum": 1,
+   "code": {
+    "OT": true,
+    "EXP": true,
+    "ACTS": true,
+    "CHRON": true,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi04alfo.ocr.txt:73786-74228"
+  },
+  "1Pet 1:13": {
+   "set": "REV",
+   "rewriting": false,
+   "stratum": 1,
+   "code": null,
+   "note": null
+  },
+  "1Pet 1:5": {
+   "set": "REV",
+   "rewriting": false,
+   "stratum": 1,
+   "code": {
+    "OT": true,
+    "EXP": false,
+    "ACTS": true,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi04alfo.ocr.txt:73004-73324"
+  },
+  "1Pet 1:7": {
+   "set": "REV",
+   "rewriting": false,
+   "stratum": 1,
+   "code": null,
+   "note": null
+  },
+  "1Pet 4:13": {
+   "set": "REV",
+   "rewriting": false,
+   "stratum": 1,
+   "code": {
+    "OT": true,
+    "EXP": true,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi04alfo.ocr.txt:80649-80888"
+  },
+  "1Pet 5:1": {
+   "set": "REV",
+   "rewriting": false,
+   "stratum": 1,
+   "code": {
+    "OT": true,
+    "EXP": false,
+    "ACTS": true,
+    "CHRON": true,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi04alfo.ocr.txt:81228-82024"
+  },
+  "2Cor 12:1": {
+   "set": "REV",
+   "rewriting": false,
+   "stratum": 1,
+   "code": null,
+   "note": null
+  },
+  "2Cor 12:7": {
+   "set": "REV",
+   "rewriting": false,
+   "stratum": 0,
+   "code": null,
+   "note": null
+  },
+  "2Thess 1:7": {
+   "set": "REV",
+   "rewriting": false,
+   "stratum": 1,
+   "code": null,
+   "note": null
+  },
+  "2Thess 2:3": {
+   "set": "REV",
+   "rewriting": true,
+   "stratum": 2,
+   "code": {
+    "OT": true,
+    "EXP": false,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi03alfo.ocr.txt:45209-45368"
+  },
+  "2Thess 2:6": {
+   "set": "REV",
+   "rewriting": false,
+   "stratum": 1,
+   "code": {
+    "OT": false,
+    "EXP": false,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi03alfo.ocr.txt:45372-45396"
+  },
+  "2Thess 2:8": {
+   "set": "REV",
+   "rewriting": false,
+   "stratum": 1,
+   "code": {
+    "OT": true,
+    "EXP": true,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi03alfo.ocr.txt:45524-45657"
+  },
+  "Eph 1:17": {
+   "set": "REV",
+   "rewriting": false,
+   "stratum": 1,
+   "code": {
+    "OT": true,
+    "EXP": false,
+    "ACTS": true,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi03alfo.ocr.txt:17729-18043"
+  },
+  "Eph 3:3": {
+   "set": "REV",
+   "rewriting": false,
+   "stratum": 0,
+   "code": {
+    "OT": true,
+    "EXP": true,
+    "ACTS": true,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi03alfo.ocr.txt:20776-21025"
+  },
+  "Eph 3:5": {
+   "set": "REV",
+   "rewriting": false,
+   "stratum": 1,
+   "code": null,
+   "note": null
+  },
+  "Gal 1:12": {
+   "set": "REV",
+   "rewriting": false,
+   "stratum": 1,
+   "code": {
+    "OT": true,
+    "EXP": true,
+    "ACTS": true,
+    "CHRON": true,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi03alfo.ocr.txt:7562-7798"
+  },
+  "Gal 1:16": {
+   "set": "REV",
+   "rewriting": false,
+   "stratum": 1,
+   "code": null,
+   "note": null
+  },
+  "Gal 2:2": {
+   "set": "REV",
+   "rewriting": false,
+   "stratum": 1,
+   "code": null,
+   "note": null
+  },
+  "Gal 3:23": {
+   "set": "REV",
+   "rewriting": false,
+   "stratum": 0,
+   "code": {
+    "OT": false,
+    "EXP": false,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi03alfo.ocr.txt:11683-11735"
+  },
+  "Phil 3:15": {
+   "set": "REV",
+   "rewriting": false,
+   "stratum": 1,
+   "code": null,
+   "note": null
+  },
+  "Rom 16:25": {
+   "set": "REV",
+   "rewriting": false,
+   "stratum": 1,
+   "code": {
+    "OT": false,
+    "EXP": false,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi02alfo.ocr.txt:74689-74742"
+  },
+  "Rom 1:17": {
+   "set": "REV",
+   "rewriting": true,
+   "stratum": 2,
+   "code": {
+    "OT": true,
+    "EXP": false,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi02alfo.ocr.txt:51992-52171"
+  },
+  "Rom 1:18": {
+   "set": "REV",
+   "rewriting": true,
+   "stratum": 1,
+   "code": {
+    "OT": true,
+    "EXP": true,
+    "ACTS": true,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi02alfo.ocr.txt:52172-52329"
+  },
+  "Rom 2:5": {
+   "set": "REV",
+   "rewriting": true,
+   "stratum": 1,
+   "code": {
+    "OT": true,
+    "EXP": true,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi02alfo.ocr.txt:53417-53725"
+  },
+  "Rom 8:18": {
+   "set": "REV",
+   "rewriting": false,
+   "stratum": 0,
+   "code": {
+    "OT": true,
+    "EXP": true,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi02alfo.ocr.txt:63057-63207"
+  },
+  "Rom 8:19": {
+   "set": "REV",
+   "rewriting": false,
+   "stratum": 0,
+   "code": null,
+   "note": null
+  },
+  "1Cor 12:21": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 2,
+   "code": null,
+   "note": null
+  },
+  "1Cor 2:9": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 2,
+   "code": null,
+   "note": null
+  },
+  "1Cor 9:1": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 2,
+   "code": {
+    "OT": true,
+    "EXP": true,
+    "ACTS": true,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi02alfo.ocr.txt:84756-84835"
+  },
+  "2Cor 6:16": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 3,
+   "code": {
+    "OT": true,
+    "EXP": false,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi02alfo.ocr.txt:103954-103968"
+  },
+  "2Cor 6:17": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 2,
+   "code": {
+    "OT": true,
+    "EXP": false,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi02alfo.ocr.txt:103969-103978"
+  },
+  "2Cor 6:18": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 2,
+   "code": {
+    "OT": true,
+    "EXP": true,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi02alfo.ocr.txt:103979-104245"
+  },
+  "2Cor 6:2": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 5,
+   "code": null,
+   "note": null
+  },
+  "2Tim 1:9": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 2,
+   "code": null,
+   "note": null
+  },
+  "2Tim 4:17": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 2,
+   "code": null,
+   "note": null
+  },
+  "Col 1:26": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 2,
+   "code": {
+    "OT": false,
+    "EXP": true,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": true
+   },
+   "note": "greektestamentwi03alfo.ocr.txt:34958-34989"
+  },
+  "Col 1:9": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 2,
+   "code": null,
+   "note": null
+  },
+  "Col 3:15": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 2,
+   "code": null,
+   "note": null
+  },
+  "Eph 1:9": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 3,
+   "code": null,
+   "note": null
+  },
+  "Eph 4:29": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 2,
+   "code": {
+    "OT": false,
+    "EXP": false,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi03alfo.ocr.txt:23810-23831"
+  },
+  "Eph 4:8": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 3,
+   "code": {
+    "OT": true,
+    "EXP": false,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi03alfo.ocr.txt:22342-22560"
+  },
+  "Eph 6:2": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 2,
+   "code": {
+    "OT": true,
+    "EXP": true,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi03alfo.ocr.txt:25781-25834"
+  },
+  "Gal 3:10": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 1,
+   "code": {
+    "OT": true,
+    "EXP": false,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi03alfo.ocr.txt:10400-10409"
+  },
+  "Gal 3:11": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 2,
+   "code": null,
+   "note": null
+  },
+  "Gal 3:12": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 2,
+   "code": {
+    "OT": true,
+    "EXP": false,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi03alfo.ocr.txt:10410-10501"
+  },
+  "Gal 3:13": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 1,
+   "code": {
+    "OT": true,
+    "EXP": false,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi03alfo.ocr.txt:10502-10559"
+  },
+  "Gal 3:14": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 1,
+   "code": {
+    "OT": true,
+    "EXP": false,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi03alfo.ocr.txt:10560-10664"
+  },
+  "Gal 3:15": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 1,
+   "code": {
+    "OT": true,
+    "EXP": false,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi03alfo.ocr.txt:10665-10699"
+  },
+  "Gal 3:16": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 1,
+   "code": {
+    "OT": true,
+    "EXP": true,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi03alfo.ocr.txt:10700-10874"
+  },
+  "Gal 3:17": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 2,
+   "code": {
+    "OT": true,
+    "EXP": false,
+    "ACTS": true,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi03alfo.ocr.txt:10875-11244"
+  },
+  "Gal 3:18": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 0,
+   "code": null,
+   "note": null
+  },
+  "Gal 3:6": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 2,
+   "code": {
+    "OT": false,
+    "EXP": false,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi03alfo.ocr.txt:10236-10246"
+  },
+  "Gal 3:7": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 1,
+   "code": {
+    "OT": false,
+    "EXP": false,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi03alfo.ocr.txt:10247-10276"
+  },
+  "Gal 3:8": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 1,
+   "code": {
+    "OT": true,
+    "EXP": false,
+    "ACTS": true,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi03alfo.ocr.txt:10277-10388"
+  },
+  "Gal 3:9": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 0,
+   "code": {
+    "OT": false,
+    "EXP": false,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi03alfo.ocr.txt:10389-10399"
+  },
+  "Gal 4:21": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 0,
+   "code": null,
+   "note": null
+  },
+  "Gal 4:22": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 1,
+   "code": {
+    "OT": false,
+    "EXP": false,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi03alfo.ocr.txt:13230-13235"
+  },
+  "Gal 4:23": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 1,
+   "code": {
+    "OT": false,
+    "EXP": false,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi03alfo.ocr.txt:13236-13240"
+  },
+  "Gal 4:24": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 1,
+   "code": {
+    "OT": true,
+    "EXP": true,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi03alfo.ocr.txt:13241-13429"
+  },
+  "Gal 4:25": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 1,
+   "code": {
+    "OT": true,
+    "EXP": true,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi03alfo.ocr.txt:13430-13529"
+  },
+  "Gal 4:26": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 1,
+   "code": {
+    "OT": false,
+    "EXP": false,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi03alfo.ocr.txt:13530-13567"
+  },
+  "Gal 4:27": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 9,
+   "code": {
+    "OT": true,
+    "EXP": true,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi03alfo.ocr.txt:13568-13673"
+  },
+  "Gal 4:28": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 1,
+   "code": {
+    "OT": false,
+    "EXP": false,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi03alfo.ocr.txt:13674-13689"
+  },
+  "Gal 4:29": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 0,
+   "code": {
+    "OT": true,
+    "EXP": false,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi03alfo.ocr.txt:13690-13722"
+  },
+  "Gal 4:30": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 7,
+   "code": {
+    "OT": true,
+    "EXP": false,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi03alfo.ocr.txt:13723-13789"
+  },
+  "Gal 4:31": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 1,
+   "code": {
+    "OT": false,
+    "EXP": false,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi03alfo.ocr.txt:13790-13816"
+  },
+  "Rom 10:16": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 3,
+   "code": {
+    "OT": false,
+    "EXP": false,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi02alfo.ocr.txt:67362-67380"
+  },
+  "Rom 10:18": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 7,
+   "code": {
+    "OT": true,
+    "EXP": false,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi02alfo.ocr.txt:67393-67465"
+  },
+  "Rom 10:19": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 3,
+   "code": {
+    "OT": true,
+    "EXP": false,
+    "ACTS": true,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi02alfo.ocr.txt:67466-67587"
+  },
+  "Rom 10:20": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 3,
+   "code": {
+    "OT": true,
+    "EXP": false,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi02alfo.ocr.txt:67588-67638"
+  },
+  "Rom 10:21": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 4,
+   "code": null,
+   "note": null
+  },
+  "Rom 10:8": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 2,
+   "code": {
+    "OT": true,
+    "EXP": true,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi02alfo.ocr.txt:66788-67189"
+  },
+  "Rom 11:8": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 2,
+   "code": {
+    "OT": true,
+    "EXP": false,
+    "ACTS": true,
+    "CHRON": true,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi02alfo.ocr.txt:68143-68248"
+  },
+  "Rom 11:9": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 3,
+   "code": {
+    "OT": true,
+    "EXP": false,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi02alfo.ocr.txt:68249-68265"
+  },
+  "Rom 14:11": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 3,
+   "code": {
+    "OT": true,
+    "EXP": false,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi02alfo.ocr.txt:72195-72197"
+  },
+  "Rom 15:10": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 4,
+   "code": {
+    "OT": true,
+    "EXP": true,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi02alfo.ocr.txt:73008-73027"
+  },
+  "Rom 15:12": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 7,
+   "code": {
+    "OT": true,
+    "EXP": true,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi02alfo.ocr.txt:73028-73040"
+  },
+  "Rom 15:21": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 3,
+   "code": null,
+   "note": null
+  },
+  "Rom 1:19": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 2,
+   "code": {
+    "OT": false,
+    "EXP": false,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi02alfo.ocr.txt:52330-52378"
+  },
+  "Rom 4:1": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 1,
+   "code": null,
+   "note": null
+  },
+  "Rom 4:10": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 1,
+   "code": null,
+   "note": null
+  },
+  "Rom 4:11": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 1,
+   "code": null,
+   "note": null
+  },
+  "Rom 4:12": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 1,
+   "code": {
+    "OT": false,
+    "EXP": false,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi02alfo.ocr.txt:56477-56642"
+  },
+  "Rom 4:13": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 2,
+   "code": {
+    "OT": true,
+    "EXP": true,
+    "ACTS": true,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi02alfo.ocr.txt:56643-56760"
+  },
+  "Rom 4:14": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 0,
+   "code": {
+    "OT": false,
+    "EXP": true,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": true
+   },
+   "note": "greektestamentwi02alfo.ocr.txt:56761-56774"
+  },
+  "Rom 4:15": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 1,
+   "code": {
+    "OT": true,
+    "EXP": false,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi02alfo.ocr.txt:56775-56816"
+  },
+  "Rom 4:16": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 1,
+   "code": {
+    "OT": true,
+    "EXP": true,
+    "ACTS": true,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi02alfo.ocr.txt:56817-57068"
+  },
+  "Rom 4:17": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 3,
+   "code": null,
+   "note": null
+  },
+  "Rom 4:18": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 2,
+   "code": {
+    "OT": false,
+    "EXP": false,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi02alfo.ocr.txt:57069-57089"
+  },
+  "Rom 4:19": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 0,
+   "code": {
+    "OT": true,
+    "EXP": false,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi02alfo.ocr.txt:57090-57130"
+  },
+  "Rom 4:2": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 0,
+   "code": {
+    "OT": true,
+    "EXP": false,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi02alfo.ocr.txt:56032-56073"
+  },
+  "Rom 4:20": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 0,
+   "code": {
+    "OT": true,
+    "EXP": false,
+    "ACTS": true,
+    "CHRON": true,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi02alfo.ocr.txt:57131-57206"
+  },
+  "Rom 4:21": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 1,
+   "code": {
+    "OT": false,
+    "EXP": false,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi02alfo.ocr.txt:57207-57211"
+  },
+  "Rom 4:22": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 2,
+   "code": {
+    "OT": false,
+    "EXP": false,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi02alfo.ocr.txt:57212-57222"
+  },
+  "Rom 4:23": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 1,
+   "code": {
+    "OT": true,
+    "EXP": true,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi02alfo.ocr.txt:57223-57257"
+  },
+  "Rom 4:24": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 1,
+   "code": {
+    "OT": false,
+    "EXP": false,
+    "ACTS": true,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi02alfo.ocr.txt:57258-57393"
+  },
+  "Rom 4:25": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 1,
+   "code": null,
+   "note": null
+  },
+  "Rom 4:3": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 2,
+   "code": null,
+   "note": null
+  },
+  "Rom 4:4": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 1,
+   "code": null,
+   "note": null
+  },
+  "Rom 4:5": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 1,
+   "code": {
+    "OT": true,
+    "EXP": false,
+    "ACTS": true,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi02alfo.ocr.txt:56074-56353"
+  },
+  "Rom 4:6": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 1,
+   "code": null,
+   "note": null
+  },
+  "Rom 4:7": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 4,
+   "code": null,
+   "note": null
+  },
+  "Rom 4:8": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 4,
+   "code": {
+    "OT": true,
+    "EXP": false,
+    "ACTS": true,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi02alfo.ocr.txt:56354-56476"
+  },
+  "Rom 4:9": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 1,
+   "code": null,
+   "note": null
+  },
+  "Rom 7:3": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 2,
+   "code": null,
+   "note": null
+  },
+  "Rom 8:36": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 5,
+   "code": {
+    "OT": true,
+    "EXP": false,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi02alfo.ocr.txt:64313-64317"
+  },
+  "Rom 9:12": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 2,
+   "code": null,
+   "note": null
+  },
+  "Rom 9:15": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 2,
+   "code": {
+    "OT": true,
+    "EXP": false,
+    "ACTS": false,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi02alfo.ocr.txt:65367-65384"
+  },
+  "Rom 9:17": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 3,
+   "code": {
+    "OT": true,
+    "EXP": false,
+    "ACTS": true,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi02alfo.ocr.txt:65430-65557"
+  },
+  "Rom 9:20": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 2,
+   "code": null,
+   "note": null
+  },
+  "Rom 9:26": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 7,
+   "code": {
+    "OT": true,
+    "EXP": true,
+    "ACTS": true,
+    "CHRON": false,
+    "EXPnoOT": false
+   },
+   "note": "greektestamentwi02alfo.ocr.txt:65984-66137"
+  },
+  "Rom 9:7": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 2,
+   "code": null,
+   "note": null
+  },
+  "Rom 9:9": {
+   "set": "CTRL",
+   "rewriting": false,
+   "stratum": 3,
+   "code": null,
+   "note": null
+  }
+ }
+}

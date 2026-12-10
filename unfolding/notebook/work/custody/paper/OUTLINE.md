@@ -1,4 +1,6 @@
-# Does the Standing Account of the Development of the New Testament Epistles Make Any Sense at All?
+# Does the Way We Read the Epistles Make Sense?
+
+*Working title (Lee, 2026-12-10 10:37); earlier: "Does the Standing Account of the Development of the New Testament Epistles Make Any Sense at All?"*
 
 Outline. Working file, not a deposit. Custody notebook §5.19ci. Lee, 2026-12-10 10:14: "we start with a census of the citation, and every use and transform of writing and reading mediated revelation etc in the epistles, esp paul, on the question is it a citation or not - it takes a lot of work to not admit the citation reading, and the gosl is to show just how much work it takes. it makes no sense to exclude the citation reading. at all. unless were committed to not admitting that possibility ahead of time. and then the rest of the account".
 
