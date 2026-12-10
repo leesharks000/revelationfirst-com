@@ -230,11 +230,21 @@ On Revelation first the same facts have one shape. A book that dispatches a visi
 
 6.2. **Reading withheld.** In its common form the standing account allows reading in neither direction between Revelation and the letters. The letters may not read Revelation: their ἀποκάλυψις is experience (§§2–4). Revelation may not read the letters either. Where it shares their wording, the account says common idiom, liturgy, oral tradition (§0.4). Frankfurter's form admits a relation and gives it a direction, Paul to John. It still keeps both ends. The shared phrase is an experience in Paul and a text in John. And John need not have read Galatians, because the phrase could have travelled "apart from actual letters". The function of the phrase is assigned by side, and the reading between the two is withheld even where the relation is granted. The two corpora are each granted the Septuagint and kept from each other. This is the other end of the asymmetry. Reading mediation is withheld at the letters' end where they name revelation, and at Revelation's end where it meets the letters. That is the work that keeps the two apart.
 
-6.3. **What the shared items require.** Rare items, each shared by Revelation with a different letter, verified in MACULA:
-- στέφανος τῆς ζωῆς: only Jas 1:12 and Rev 2:10, and nowhere else in some seventy thousand units of the relevant Greek (#1735, §VII);
-- ἀποκάλυψις Ἰησοῦ Χριστοῦ: only Gal 1:12, 1 Pet 1:7, 1 Pet 1:13 and Rev 1:1;
-- χάρις ὑμῖν καὶ εἰρήνη: ten Pauline letters, 1–2 Peter, and Rev 1:4, and in none of the Septuagint's 44 documents;
-- the ordered triad work, toil, endurance: only Rev 2:2 and 1 Th 1:3 in some 69,400 units (#1735, §V).
+6.3. **What the shared items require.** Rare items, each shared by Revelation with a different letter, are gathered in `HUB-INVENTORY.md`. They come from the archive's earlier readings and an exact-match census of the New Testament, and every one was read in both verses and checked against the Septuagint. Ten are unique in the New Testament to Revelation and one letter and absent from the Septuagint as phrases:
+- στέφανος τῆς ζωῆς (Jas 1:12; Rev 2:10);
+- ἀποκάλυψις Ἰησοῦ Χριστοῦ (Gal 1:12; 1 Pet 1:7, 13; Rev 1:1);
+- the doxology in the opening (Gal 1:5; Rev 1:6);
+- ἡ δόξα καὶ τὸ κράτος εἰς τοὺς αἰῶνας τῶν αἰώνων· ἀμήν (1 Pet 4:11; Rev 1:6), nearly word for word;
+- πρωτότοκος (ἐκ) τῶν νεκρῶν (Col 1:18; Rev 1:5), with Colossians the one letter that names Laodicea;
+- κυριακός (1 Cor 11:20; Rev 1:10);
+- πνευματικῶς (1 Cor 2:14; Rev 11:8), the adverb of figurative reading;
+- αἱ ἐκκλησίαι τῆς Ἀσίας (1 Cor 16:19; Rev 1:4);
+- ἡ ὑπομονὴ καὶ ἡ πίστις (2 Th 1:4; Rev 13:10);
+- work, toil and endurance in order (1 Th 1:3; Rev 2:2).
+
+Fifteen more are unique in the New Testament with a Septuagint antecedent: Laodicea's ταλαίπωρος, ἐλεεινός and πτωχεία (Rev 3:17; 2:9), one to each of Romans, 1 Corinthians and 2 Corinthians; Michael against the devil (Jude 9; Rev 12:7); the filthy garment of Zechariah 3 (Jas 2:2; Rev 22:11); Elijah's closed heaven (Jas 5:17–18; Rev 11:6); the woman in labour (Gal 4:19, 27; Rev 12:2); the city's dimensions (Eph 3:18; Rev 21:16); Babylon's burning (1 Pet 4:12, 5:13; Rev 18:9, 18); the thousand years (2 Pet 3:8; Rev 20); King of kings and Lord of lords (1 Tim 6:15; Rev 17:14; 19:16); and others.
+
+They fall one or two to a letter, across nearly every letter. They cluster at Revelation's opening (1:1–10), at Smyrna and Laodicea, and at chapters 11–12 and 18–22. Where one verse of Revelation holds several, the letters hold them apart: Laodicea's three adjectives stand in three letters, and Revelation's opening doxology is taken whole by 1 Peter and halved into Galatians' opening.
 
 Rarity and exactness alone do not exclude oral or liturgical transmission. They open the question. What decides it is the company the items keep. The incipit stands where a title stands, in an opening that runs Revelation's opening in order (§2.6). The crown of life is reported in James as a promise already made, with a second promise-report landing on the adjacent verse of the same message (#1735, §VII). The greeting comes with the frame and the commission (§5.3). An oral tradition that carried these, each to exactly the text that also carries its configuration, is a tradition posited to fill the gap the chronology makes. So the late-synthesis account has to grant what the standing account withholds: Revelation had the letters, as written texts.
 
@@ -326,6 +336,7 @@ Conventional chronology gains it nothing, since the chronology is drawn from the
 
 All files are in `unfolding/notebook/work/custody/` of revelationfirst-com. Notebook rows are §5.19bn–5.19cp of `CUSTODY-RELATIONS.md`.
 - `paper/CENSUS.md`, `census.py`: every revelation in the twenty-one letters (MACULA, Nestle 1904).
+- `paper/HUB-INVENTORY.md`: rare items shared by Revelation and a single letter, from the archive and an exact-match census, each read and checked against the Septuagint.
 - `paper/GALATIANS-TRACE.md`: the letter's references tracked down by reading, at the level of recomposed units and of borrowings, all six chapters.
 - `paper/STRATUM.md`, `lxxstratum2.py`, `stratum.py`: string-matching instruments, kept as a record of what they cannot see; not used as evidence.
 - `paper/control/`: CONTROL-01 (keyword codes; could not see the separation) and CONTROL-02 (reading; sealed at f628e18).
