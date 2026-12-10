@@ -36,7 +36,7 @@ That is the account weighed here, in its best form and with its best evidence: G
 - 1:11–12 names Revelation's incipit.
 - 1:13–24 recomposes Elijah's zeal and journey (3 Kgdms 18:40–19:18) joined to the servant's and the prophet's call (Isa 49:1–6; Jer 1:5).
 
-Every verse of the chapter lies inside one of them. A chapter built on an episode is a recomposition for its whole length, including the verses that carry none of its words. String matching cannot see this. An instrument built on shared word pairs (STRATUM-02) found one borrowing in the chapter, the doxology, and none of the units. It finds only about two in five even of the verses where Paul announces a quotation. Its counts measure the near-verbatim edge of the writing, and this paper places no weight on them.
+Every verse of the chapter lies inside one of them. Across the whole letter, 145 of 149 verses lie inside recomposed units, and at least 76 carry a borrowing the reading can name; the four untraced verses are the Antioch narrative (2:11–14). A chapter built on an episode is a recomposition for its whole length, including the verses that carry none of its words. String matching cannot see this. An instrument built on shared word pairs (STRATUM-02) found one borrowing in the chapter, the doxology, and none of the units. Across the letter it found 9, and missed four verses that quote under γέγραπται or name the scripture (3:8, 3:10, 3:13, 3:16). It finds only about two in five even of the verses where Paul announces a quotation. Its counts measure the near-verbatim edge of the writing, and this paper places no weight on them.
 
 1.3. **Unannounced rewriting, in other letters.** A few instances, each checked in the seated texts:
 - Rom 2:6 rewrites Ps 61:13.
@@ -164,7 +164,7 @@ Alford never argues that Paul could not have had a book. He has no need to. The 
 
 ## 4. Where the experience comes from: Acts
 
-4.1. **The proposal.** As literature, Acts does to the letters what the Gospels do to Revelation. It turns a written source into narrated events, and the events are then read back into the source as its occasion. Two observable instances are given here, the basket and the conversion. The general relation is the programme's working account, not something these two establish alone.
+4.1. **The proposal.** As literature, Acts applies to the letters the method the Gospels apply to Revelation: historicizing reverse allegory. Allegory reads a narrative as a figure for something else. Reverse allegory takes a written figure and turns it into a narrative of events, which is then read back into the source as its occasion. Galatians recomposes Elijah and the servant into a first-person account (§4.3). Acts turns that account into history: a road, a light, a voice, a man named Ananias. Two observable instances are given here, the basket and the conversion. The general relation is the programme's working account, not something these two establish alone.
 
 4.2. **The basket**, 2 Cor 11:32–33 against Acts 9:23–25, in the seated text:
 - Paul's ἐν σαργάνῃ ἐχαλάσθην διὰ τοῦ τείχους, "I was let down", becomes "they let him down": the voice is turned.
@@ -326,7 +326,7 @@ Conventional chronology gains it nothing, since the chronology is drawn from the
 
 All files are in `unfolding/notebook/work/custody/` of revelationfirst-com. Notebook rows are §5.19bn–5.19cp of `CUSTODY-RELATIONS.md`.
 - `paper/CENSUS.md`, `census.py`: every revelation in the twenty-one letters (MACULA, Nestle 1904).
-- `paper/GALATIANS-TRACE.md`: the letter's references tracked down by reading, verse by verse (chapter 1 done).
+- `paper/GALATIANS-TRACE.md`: the letter's references tracked down by reading, at the level of recomposed units and of borrowings, all six chapters.
 - `paper/STRATUM.md`, `lxxstratum2.py`, `stratum.py`: string-matching instruments, kept as a record of what they cannot see; not used as evidence.
 - `paper/control/`: CONTROL-01 (keyword codes; could not see the separation) and CONTROL-02 (reading; sealed at f628e18).
 - `letters/`: the Septuagint's letters, LETTERS-01 to 03, OWN-PART-01, HUB-01, CMP-01.
