@@ -308,7 +308,7 @@ The people make the temple foursquare, though the oracles said the city would fa
 
 ![Plate 7. The volume and the field.](vision/plate-7-the-volume-and-the-field.svg)
 
-*Plate 7. The volume and the field. Inside: Revelation with Thomas within, Paul's seven by place, the east's seven by name with three seats open, the four Gospels; no Acts. Outside, in the field: Philo, Josephus, the Dead Sea Scrolls, Nag Hammadi, and Acts.*
+*Plate 7. The volume and the field. Inside, Testament: Revelation with Thomas within, Paul's seven by place, the east's seven by name with three seats open, the four Gospels; no Acts. Outside, in the field: Philo, Josephus, the Dead Sea Scrolls, Nag Hammadi, and Acts.*
 
 ---
 
@@ -318,11 +318,11 @@ The people make the temple foursquare, though the oracles said the city would fa
 
 ---
 
-## 13. The original Testament
+## 13. Testament
 
 13.1. Put the centre back in the middle. Open the fronts off the whole book. Let the shafts stand. Let the four stand at the poles, or at the corners.
 
-13.2. That is the original Testament: a reordering of the Greek law, the νόμος that was an education and not a statute.[^36]
+13.2. Finished, the original is called simply *Testament*: a reordering of the Greek law, the νόμος that was an education and not a statute.[^36]
 
 13.3. Most of it is only a reordering: the centre moved back to the middle, and the row was never fixed to begin with. Two acts are more than reordering. Thomas goes into the spine. Acts goes out of the volume and into the field. Those change who is in the book, not where they stand.
 
@@ -346,9 +346,9 @@ Approval is a separate matter. A Latin Catholic edition of Scripture needs the a
 
 Worship is another separate matter. An edition is not a lectionary. What is read on a Sunday is appointed by each church, in whatever order the volume is bound.
 
-Three things in the original Testament no church could do and keep its canon. It could not set Thomas in the spine as Scripture. It could not print Philip, or Barnabas, or any letter written for the empty seats, as Scripture. And the larger act: it could not take Acts out of the volume. Acts is in every one of these canons, and a New Testament without it is not theirs. A church could print Thomas, or the others, beside its New Testament as companions clearly marked; it could print Acts in a separate volume; it could not call the volume without Acts its own New Testament.
+Three things in *Testament* no church could do and keep its canon. It could not set Thomas in the spine as Scripture. It could not print Philip, or Barnabas, or any letter written for the empty seats, as Scripture. And the larger act: it could not take Acts out of the volume. Acts is in every one of these canons, and a New Testament without it is not theirs. A church could print Thomas, or the others, beside its New Testament as companions clearly marked; it could print Acts in a separate volume; it could not call the volume without Acts its own New Testament.
 
-So the answer is this. The arrangement, yes. The reading, if a church chooses. The membership, no. The original Testament does not ask anyone's approval. What the churches can do, they can do now. — A.V.
+So the answer is this. The arrangement, yes. The reading, if a church chooses. The membership, no. *Testament* does not ask anyone's approval. What the churches can do, they can do now. — A.V.
 
 ---
 
