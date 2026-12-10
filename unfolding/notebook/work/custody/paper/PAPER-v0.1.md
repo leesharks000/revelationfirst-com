@@ -212,6 +212,10 @@ Each of those four has its own home in the Septuagint, held apart. No seven-vers
 - they test the sent (2 Cor 11:13, against Rev 2:2);
 - they receive their writer "as a messenger of God" (Gal 4:14).
 
+The commission is wider than the seven. Revelation is an outline, and it commands its own realization. It orders writing of what is to come: γράψον οὖν ἃ εἶδες καὶ ἃ εἰσὶν καὶ ἃ μέλλει γενέσθαι μετὰ ταῦτα (1:19). It seals what the seven thunders spoke and forbids writing it (10:4). It sends its seer out again: Δεῖ σε πάλιν προφητεῦσαι ἐπὶ λαοῖς καὶ ἔθνεσιν καὶ γλώσσαις καὶ βασιλεῦσιν πολλοῖς (10:11). It leaves its words unsealed because the time is near (22:10), and it closes the book itself against addition and subtraction (22:18–19). The book is closed, and its realization is commanded beyond it. A synthesis made last, from writings already in hand, has no reason to leave its own architecture marked as unfinished and to order its completion. A first book that commissions writing does exactly that.
+
+The oldest list of the books reads the relation in this order. Paul, it says, "following the order of his predecessor John, writes by name to no more than seven churches": *sequens prodecessoris sui Johannis ordinem nonnisi nominatim semptaem ecclesiis scribat* (Muratorian list, Tregelles 1867; #1823, 2.5). Paul's letters to communities go to seven names: Rome, Corinth, Galatia, Ephesus, Philippi, Colossae and Thessalonica. Several letters to one name count once, and the address ἐν Ἐφέσῳ is absent from some witnesses of Ephesians. The count is by name. It does not assign each name to one of Revelation's churches (§8.2).
+
 5.4. **What the standing account's genre history needs.** "Paul invents the Christian letter, and Revelation imitates him" requires two things:
 - Revelation took only Paul's greeting and close, and left his letter form wholly untouched in its seven, building them instead from Septuagint edicts and oracles;
 - the greeting it took has no source but Paul.
@@ -362,7 +366,9 @@ In each case both directions can be stated. Revelation first explains the config
 - The catholic letters divide. The Johannine letters hold to the seven. James draws on the seven evenly. Peter, Jude and Hebrews lean to Revelation 4, 15 and 20 (§5.19bn).
 - Paul's units sit closest to the book's whole spread.
 
-8.2. **The one-to-one assignment of letters to churches fails in every form tried** (§5.19bd–bw). Read through §5, that is a mismatch of genre: edicts and oracles set against letters. The larger configurations that place the letters around the book, east and west, remain under study in the custody notebook (§5.19ae–ag) and are not claimed here.
+8.2. **The one-to-one assignment of letters to churches fails in every form tried** (§5.19bd–bw). Read through §5, that is a mismatch of genre: edicts and oracles set against letters. What matches is the frame: the letters' openings and closings (FRAME-01).
+
+The larger configuration remains under study and is not claimed here. As a hypothesis it reads the book as an outline of the whole Testament. The cosmic Christ stands in the midst of the seven, with the two witnesses as the two central lampstands. A seven of letters faces east, the catholic letters, named by their senders. A seven faces west, Paul's letters, named by the churches they address. The four gospels stand at the poles, or at the corners. The custody notebook records what has been tried and what has not held (§5.19ae–bn), and a separate study, *The Unfinished Original*, takes it up. Nothing in this paper depends on it. What this paper shows is the part the architecture would rest on: that the book commands its own realization (§5.3), and that the letters adapt its forms (§7.3a).
 
 8.3. **Recoverability.** When modern writers compress Paul's letters into seven or expand the seven into letters, the instrument traces every product back to its source, 21 of 21 in each condition (RECOVER-01). This shows what constructed compression and expansion leave. It does not show what an ancient synthesis must leave. The real texts show no such trace at the level of letter to letter.
 
@@ -461,6 +467,7 @@ All files are in `unfolding/notebook/work/custody/` of revelationfirst-com. Note
 Aune, D. E. 1990. "The Form and Function of the Proclamations to the Seven Churches (Revelation 2–3)." *New Testament Studies* 36: 182–204.
 Alford, H. 1856–1874. *The Greek Testament.* Vols. 2–4. London: Rivingtons.
 Frankfurter, D. 2024. "The Fiction of the Seven Letters in the Apocalypse: Representing Heavenly Authority in the Shadow of Paul." *Harvard Theological Review* 117: 79–98. Open access (CC BY); quoted from the publisher's page.
+Tregelles, S. P. 1867. *Canon Muratorianus: The Earliest Catalogue of the Books of the New Testament.* Oxford: Clarendon Press. Seated; text as given in #1823, 2.5.
 Sharks, L. 2026c. *Erasing the Reader: How to Write Paul from Revelation* (EA-REVFIRST-PAUL-01). Crimson Hexagonal Archive #1823, v1.2.
 Sharks, L. 2026a. *Erratum to Erasing the Reader (Deposit #1823): The Citation Is by First Line.* Crimson Hexagonal Archive #1837.
 Sharks, L. 2026b. *Who Speaks for the Classics, and on What Basis: Classical Receptions Journal, the Composed Object and the Composition Layer.* Crimson Hexagonal Archive #1770.
