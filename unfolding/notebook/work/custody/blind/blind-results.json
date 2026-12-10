@@ -1,0 +1,183 @@
+{
+ "compression": {
+  "S1_mapping": {
+   "modal": {
+    "Corinth": {
+     "church": "Thyatira",
+     "writers": 3
+    },
+    "Ephesus": {
+     "church": "Pergamum",
+     "writers": 2
+    },
+    "Philippi": {
+     "church": "Sardis",
+     "writers": 2
+    },
+    "Colossae": {
+     "church": "Pergamum",
+     "writers": 2
+    },
+    "Galatia": {
+     "church": "Ephesus",
+     "writers": 3
+    },
+    "Thessalonica": {
+     "church": "Thyatira",
+     "writers": 3
+    },
+    "Rome": {
+     "church": "Thyatira",
+     "writers": 3
+    }
+   },
+   "units_with_2plus_agreeing": 7,
+   "p_binomial": 0.0013
+  },
+  "S2_recovery_R_per_1000": {
+   "paul": 3.94,
+   "ignatius": 0.0,
+   "p": 0.0002
+  },
+  "S3_likeness": {
+   "paul": 0.125,
+   "ignatius": 0.128,
+   "p": 0.6676
+  },
+  "S4_leakage": {
+   "paul": {
+    "in_Rev2_3": 0.0054,
+    "in_rest_of_Rev": 0.0038
+   },
+   "ignatius": {
+    "in_Rev2_3": 0.0017,
+    "in_rest_of_Rev": 0.0008
+   }
+  },
+  "CW_letters_nearest_church": {
+   "haiku:0": "Ephesus",
+   "haiku:1": "Thyatira",
+   "haiku:2": "Thyatira",
+   "haiku:3": "Smyrna",
+   "haiku:4": "Smyrna",
+   "haiku:5": "Smyrna",
+   "haiku:6": "Smyrna",
+   "sonnet:0": "Ephesus",
+   "sonnet:1": "Sardis",
+   "sonnet:2": "Smyrna",
+   "sonnet:3": "Smyrna",
+   "sonnet:4": "Pergamum",
+   "sonnet:5": "Ephesus",
+   "sonnet:6": "Thyatira",
+   "opus:0": "Thyatira",
+   "opus:1": "Ephesus",
+   "opus:2": "Pergamum",
+   "opus:3": "Sardis",
+   "opus:4": "Pergamum",
+   "opus:5": "Sardis",
+   "opus:6": "Thyatira"
+  }
+ },
+ "expansion": {
+  "S1_mapping": {
+   "modal": {
+    "Ephesus": {
+     "unit": "Corinth",
+     "writers": 6
+    },
+    "Smyrna": {
+     "unit": "Corinth",
+     "writers": 6
+    },
+    "Pergamum": {
+     "unit": "Corinth",
+     "writers": 6
+    },
+    "Thyatira": {
+     "unit": "Corinth",
+     "writers": 6
+    },
+    "Sardis": {
+     "unit": "Corinth",
+     "writers": 6
+    },
+    "Philadelphia": {
+     "unit": "Corinth",
+     "writers": 6
+    },
+    "Laodicea": {
+     "unit": "Corinth",
+     "writers": 6
+    }
+   },
+   "churches_with_2plus_agreeing_of_6": 7,
+   "p_binomial_n6_per_church": "reported; six writers per church (EL and ER) make the binomial threshold differ: p computed at n=7 churches with p_agree for 6 writers",
+   "p": 0.736
+  },
+  "S2_recovery_P_per_1000": {
+   "expansions": 25.94,
+   "control": 29.18,
+   "p": 0.9308
+  },
+  "S3_likeness": {
+   "expansions": 0.395,
+   "control": 0.369,
+   "p": 0.001
+  },
+  "S4_leakage_in_Paul": {
+   "EL": 0.0094,
+   "ER": 0.0118,
+   "EC": 0.0083
+  }
+ },
+ "cross": {
+  "mutual_pairs": 1,
+  "p": 0.6917,
+  "compression_modal": {
+   "Corinth": "Thyatira",
+   "Ephesus": "Pergamum",
+   "Philippi": "Sardis",
+   "Colossae": "Pergamum",
+   "Galatia": "Ephesus",
+   "Thessalonica": "Thyatira",
+   "Rome": "Thyatira"
+  },
+  "expansion_modal": {
+   "Ephesus": "Corinth",
+   "Smyrna": "Corinth",
+   "Pergamum": "Corinth",
+   "Thyatira": "Corinth",
+   "Sardis": "Corinth",
+   "Philadelphia": "Corinth",
+   "Laodicea": "Corinth"
+  }
+ },
+ "lists": {
+  "Muratorian": {
+   "compression_agrees": 0,
+   "expansion_agrees": 1
+  },
+  "Victorinus": {
+   "compression_agrees": 0,
+   "expansion_agrees": 1
+  },
+  "Tertullian": {
+   "compression_agrees": 1,
+   "expansion_agrees": 1
+  },
+  "working": {
+   "compression_agrees": 2,
+   "expansion_agrees": 1
+  }
+ },
+ "breaches": [],
+ "counts": {
+  "CP": 21,
+  "CW": 21,
+  "CI": 21,
+  "EL": 21,
+  "ER": 21,
+  "EC": 21
+ },
+ "sha256_of_this_file": "ff7ec06ed48814eebf48e33e3738e401d0c1c2d5b7e87680f14c5e6f70766f6c"
+}

@@ -1,0 +1,97 @@
+{
+ "note": "Deepest source reference each writer cites in each Pauline packet (CP) and in the all-letters packet (CW). Recorded as data: the long packets were drawn on only in part by haiku and sonnet. Not a breach of the sealed design; score.py ran unchanged.",
+ "coverage": {
+  "CP/haiku/CP-U1.json": {
+   "1CO": "5:7"
+  },
+  "CP/haiku/CP-U2.json": {
+   "EPH": "6:13"
+  },
+  "CP/haiku/CP-U3.json": {
+   "PHP": "4:13"
+  },
+  "CP/haiku/CP-U4.json": {
+   "COL": "3:24"
+  },
+  "CP/haiku/CP-U5.json": {
+   "GAL": "6:16"
+  },
+  "CP/haiku/CP-U6.json": {
+   "1TH": "5:24",
+   "2TH": "3:13"
+  },
+  "CP/haiku/CP-U7.json": {
+   "ROM": "11:22"
+  },
+  "CP/opus/CP-U1.json": {
+   "1CO": "16:13",
+   "2CO": "13:2"
+  },
+  "CP/opus/CP-U2.json": {
+   "EPH": "6:17"
+  },
+  "CP/opus/CP-U3.json": {
+   "PHP": "4:18"
+  },
+  "CP/opus/CP-U4.json": {
+   "COL": "4:17"
+  },
+  "CP/opus/CP-U5.json": {
+   "GAL": "6:16"
+  },
+  "CP/opus/CP-U6.json": {
+   "1TH": "5:19",
+   "2TH": "3:11"
+  },
+  "CP/opus/CP-U7.json": {
+   "ROM": "16:20"
+  },
+  "CP/sonnet/CP-U1.json": {
+   "1CO": "8:1"
+  },
+  "CP/sonnet/CP-U2.json": {
+   "EPH": "6:13"
+  },
+  "CP/sonnet/CP-U3.json": {
+   "PHP": "4:16"
+  },
+  "CP/sonnet/CP-U4.json": {
+   "COL": "3:25"
+  },
+  "CP/sonnet/CP-U5.json": {
+   "GAL": "6:16"
+  },
+  "CP/sonnet/CP-U6.json": {
+   "1TH": "5:19",
+   "2TH": "3:12"
+  },
+  "CP/sonnet/CP-U7.json": {
+   "ROM": "6:17"
+  },
+  "CW/haiku/CW-all.json": {
+   "ROM": "8:14"
+  },
+  "CW/opus/CW-all.json": {
+   "1CO": "15:58",
+   "1TH": "5:6",
+   "2CO": "13:5",
+   "2TH": "3:11",
+   "COL": "3:6",
+   "EPH": "6:13",
+   "GAL": "6:9",
+   "PHP": "4:16",
+   "ROM": "16:20"
+  },
+  "CW/sonnet/CW-all.json": {
+   "1CO": "15:58",
+   "1TH": "5:9",
+   "2CO": "11:13",
+   "2TH": "3:13",
+   "COL": "3:14",
+   "EPH": "6:13",
+   "GAL": "6:9",
+   "PHP": "4:7",
+   "ROM": "13:12"
+  }
+ }
+}
