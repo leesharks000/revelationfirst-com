@@ -1,6 +1,6 @@
 # BLIND-01 — results
 
-Custody notebook §5.19bp (design) and §5.19bq (results). Scorer `score.py`, sealed at 8b3a913, sha256 `ff7ec06ed48814ee…`, run unchanged. Breaches: none. 126 letters, 21 per condition, written by three models (haiku, sonnet, opus). Data: `blind-results.json`, `coverage.json`, `out/`.
+Custody notebook §5.19bp (design) and §5.19bq (results). Scorer `score.py`, sealed at 8b3a913, sha256 `ff7ec06ed48814ee…`, run unchanged. Breaches: none. 126 letters, 21 per condition, written by three models (haiku, sonnet, opus). Data: `blind-results.json`, `coverage.json`, `out/`. The letters themselves: `BLIND-01-COMPOSITIONS.md`.
 
 ## 1. The conventional reading, first and in full
 
