@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-10",
+  "source_and_input_hashes_verified": true,
+  "replay_pythonhashseed": "0",
+  "original_pythonhashseed": "environment default",
+  "max_array_absolute_difference": 7.105427357601002e-15,
+  "all_derived_analysis_exactly_equal": true,
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "files": {
+    "post-run-reading.json": {
+      "bytes": 11248,
+      "sha256": "2b8476ced1a7c7e9e8570658350307ecc6877a8bca1f037694665a93aeb9aa61"
+    },
+    "run.json": {
+      "bytes": 849738,
+      "sha256": "49303b0a46624ab949b2738f8ed458f356f32e94f38d309f750646a51f77be1b"
+    },
+    "analysis.json": {
+      "bytes": 66832,
+      "sha256": "16b2c9c14f123c253a75afd020812259eb00570176623a51ace718d2601ac21c"
+    },
+    "james-seven-profile.png": {
+      "bytes": 303480,
+      "sha256": "a707efc29bbd86eca88fc673b8352713e46a941d2573e49ab20d0a6611f6691c"
+    },
+    "scores.npz": {
+      "bytes": 1153073,
+      "sha256": "7dcfbb497ad9308ddc696bd6ace5614437621658deded2334f9010246d2c45a8"
+    }
+  },
+  "scope": "Independent process replay of the same implementation/input; reproducibility check, not independent scholarly validation."
+}

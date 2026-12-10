@@ -8,6 +8,8 @@ JAMES-PAIR-02 · 10 December 2026 · executed retrospective textual audit
 
 This check read the complete seven church letters, James, and Revelation’s lampstand/witness passages. Ten disclosed comparison cases distinguish depicted arrangement, moral valuation, agency and source specificity. The Greek input hashes, exact crown phrase, hostile-assembly wording, church order and footstool possessive were checked by script. The semantic assessments are reader-coded and fully exposed; they are not automatic discoveries, a blinded replication, a sealed test or a statistical mapping result. No passage/methods registry counts are increased.
 
+**Later executed instrument run:** [JAMES-SEVEN-03](JAMES-SEVEN-03-RESULTS.md) places Philadelphia/Smyrna first/second in the declared all-seven comparison and finds a negated take/crown frame at Rev 3:11 against Jas 1:12. The crown assessment below is revised: it omitted Philadelphia’s negative take-clause. The new report preserves agent/possessor limits and the 1 Cor 9:25 control.
+
 ## The local candidate is more precise than the initial formulation
 
 Within one continuous James passage:
