@@ -13,6 +13,15 @@ Working file, not a deposit. Custody notebook §5.19cx. Lee, 2026-12-10 11:28: "
 2. **Census.** I ran an exact-match census over MACULA (Nestle 1904). It lists every lemma, and every adjacent pair of content lemmas, that occurs in Revelation and in exactly one other New Testament book, where that book is a letter. It returned 126 candidates. Every second-tier item (Revelation and two letters) was listed too. Most adjacent pairs are common words that happen to sit together, and the reading discarded them. This is an exact-match tool used for the one thing it can do, find identical rare items. It maps nothing.
 3. **Reading.** Every item kept below was read in both verses in MACULA. Each was checked against the seated Septuagint (`lxx-clean.json`; Swete where the seat has a gap) for whether the item, or its pair of words, stands there.
 
+Kinds of item. The inventory mixes kinds, and each kind's distinctiveness is its own:
+- a single word of restricted distribution (κυριακός, πνευματικῶς, ταλαίπωρος);
+- an exact phrase (στέφανος τῆς ζωῆς; ἡ δόξα καὶ τὸ κράτος …);
+- a phrase with morphological variation (πρωτότοκος ἐκ τῶν νεκρῶν / ὁ πρωτότοκος τῶν νεκρῶν);
+- an ordered series (work, toil, endurance);
+- a position in a structure (the doxology in an opening).
+
+A grade says how restricted the item is. The kind says what is restricted.
+
 Grades:
 - **A**: unique in the New Testament to Revelation and the letter, and absent from the Septuagint as a phrase. No common written source is visible.
 - **B**: unique in the New Testament to Revelation and the letter, with a Septuagint antecedent. That is a relation through a shared source, and possibly more.
@@ -28,7 +37,7 @@ Grades:
 | 1 Peter | ἡ δόξα καὶ τὸ κράτος εἰς τοὺς αἰῶνας τῶν αἰώνων· ἀμήν | 1 Pet 4:11 (and αὐτῷ τὸ κράτος, 5:11) | Rev 1:6, αὐτῷ ἡ δόξα καὶ τὸ κράτος εἰς τοὺς αἰῶνας τῶν αἰώνων· ἀμήν (also 5:13) | δόξα with κράτος nowhere in the Septuagint. Revelation's opening doxology is taken whole by 1 Peter; Galatians takes its first half into its own opening |
 | Colossians | πρωτότοκος (ἐκ) τῶν νεκρῶν | Col 1:18, ἀρχή, πρωτότοκος ἐκ τῶν νεκρῶν | Rev 1:5, ὁ πρωτότοκος τῶν νεκρῶν | Not in the Septuagint. Col 1:15 πρωτότοκος πάσης κτίσεως beside Rev 3:14, ἡ ἀρχὴ τῆς κτίσεως, in the message to Laodicea. Colossians is the only letter that names Laodicea (2:1; 4:13, 15, 16), and Λαοδίκεια is not in the Septuagint |
 | 1 Corinthians | κυριακός | 1 Cor 11:20, κυριακὸν δεῖπνον | Rev 1:10, ἐν τῇ κυριακῇ ἡμέρᾳ | the adjective twice in the New Testament, not in the Septuagint |
-| 1 Corinthians | πνευματικῶς | 1 Cor 2:14, "it is discerned spiritually" | Rev 11:8, the great city "which is called spiritually Sodom and Egypt" | Twice in the New Testament, not in the Septuagint. In Revelation the adverb names a reading: the city read as figure. In Corinthians it names the faculty that reads |
+| 1 Corinthians | πνευματικῶς | 1 Cor 2:14, "it is discerned spiritually" | Rev 11:8, the great city "which is called spiritually Sodom and Egypt" | Twice in the New Testament, not in the Septuagint. The functions differ. In Revelation the adverb marks the city's figurative designation; in 1 Corinthians it marks how the things of the Spirit are discerned. The relation is lexical, and it may be significant because the functions differ |
 | 1 Corinthians | αἱ ἐκκλησίαι τῆς Ἀσίας | 1 Cor 16:19, "the churches of Asia greet you" | Rev 1:4, ταῖς ἑπτὰ ἐκκλησίαις ταῖς ἐν τῇ Ἀσίᾳ | The churches of Asia as a body, twice. The letter's close greets from those whom the book's opening addresses |
 | 2 Thessalonians | ἡ ὑπομονὴ καὶ ἡ πίστις | 2 Th 1:4, ὑπὲρ τῆς ὑπομονῆς ὑμῶν καὶ πίστεως ἐν πᾶσιν τοῖς διωγμοῖς | Rev 13:10, ὧδέ ἐστιν ἡ ὑπομονὴ καὶ ἡ πίστις τῶν ἁγίων | the pair unique to these two, not in the Septuagint |
 | 1 Thessalonians | ἔργον, κόπος, ὑπομονή, in order | 1 Th 1:3 | Rev 2:2 (Ephesus) | in some 69,400 units, these two only (#1735, §V) |
@@ -37,7 +46,7 @@ Grades:
 
 | Letter | Item | Letter | Revelation | Septuagint | Note |
 |---|---|---|---|---|---|
-| Romans; 1 Corinthians; 2 Corinthians | Laodicea's self-assessment, distributed | Rom 7:24, Ταλαίπωρος ἐγὼ ἄνθρωπος; 1 Cor 15:19, ἐλεεινότεροι πάντων ἀνθρώπων; 2 Cor 8:9, ἐπτώχευσεν πλούσιος ὤν … τῇ ἐκείνου πτωχείᾳ πλουτήσητε; γυμνότης, Rom 8:35, 2 Cor 11:27 | Rev 3:17–18, ὁ ταλαίπωρος καὶ ἐλεεινὸς καὶ πτωχὸς … καὶ γυμνός; Rev 2:9 (Smyrna), τὴν πτωχείαν, ἀλλὰ πλούσιος εἶ | each word occurs in the Septuagint; the sequence does not | ταλαίπωρος is NT-unique to Romans and Revelation, ἐλεεινός to 1 Corinthians and Revelation, πτωχεία to 2 Corinthians and Revelation. The adjectives of one verse fall one to a letter, as the hub's items do. The poverty that is wealth is Smyrna's, and James's (Jas 2:5; #1735) |
+| Romans; 1 Corinthians; 2 Corinthians | Laodicea's adjectives and Smyrna's poverty, distributed | Rom 7:24, Ταλαίπωρος ἐγὼ ἄνθρωπος; 1 Cor 15:19, ἐλεεινότεροι πάντων ἀνθρώπων; 2 Cor 8:9, ἐπτώχευσεν πλούσιος ὤν … τῇ ἐκείνου πτωχείᾳ πλουτήσητε; γυμνότης, Rom 8:35, 2 Cor 11:27 | Rev 3:17–18, ὁ ταλαίπωρος καὶ ἐλεεινὸς καὶ πτωχὸς … καὶ γυμνός; Rev 2:9 (Smyrna), τὴν πτωχείαν, ἀλλὰ πλούσιος εἶ | each word occurs in the Septuagint; the sequence does not | ταλαίπωρος is NT-unique to Romans and Revelation, and ἐλεεινός to 1 Corinthians and Revelation; both are in Rev 3:17 (Laodicea). πτωχεία is NT-unique to 2 Corinthians and Revelation, at Rev 2:9 (Smyrna), not Laodicea. Two adjectives of one verse fall one to a letter, and the poverty of the neighbouring message to a third. The poverty that is wealth is Smyrna's, and James's (Jas 2:5; #1735) |
 | 1 Timothy | King of kings and Lord of lords | 1 Tim 6:15, ὁ Βασιλεὺς τῶν βασιλευόντων καὶ Κύριος τῶν κυριευόντων | Rev 17:14; 19:16 | Dan 4:34 OG; Deut 10:17 | with δείξει (1 Tim 6:15) beside Revelation's δεῖξαι (1:1) |
 | Jude | Μιχαήλ against the devil | Jude 9, Michael the archangel disputing with the devil | Rev 12:7, Michael and his angels at war with the dragon | Dan 10:13, 21; 12:1 | Michael in the New Testament only here; the adversary only in these two |
 | James | ῥυπαρός | Jas 2:2, the poor one ἐν ῥυπαρᾷ ἐσθῆτι | Rev 22:11, ὁ ῥυπαρὸς ῥυπανθήτω ἔτι | only Zech 3:3–4, Joshua the high priest in filthy garments | the Zechariah vision that #1735 finds behind the figure in the midst |
@@ -63,7 +72,7 @@ Grades:
 
 ## What the inventory shows
 
-1. **The hub is larger than four items.** Ten items in grade A are unique in the New Testament to Revelation and one letter and absent from the Septuagint. Two are counted by kind: the incipit, which two letters carry, and the Galatians doxology, unique by its place in an opening. Fifteen more in grade B are unique in the New Testament, with a Septuagint antecedent behind them.
+1. **The hub is larger than four items.** Ten items in grade A are absent from the Septuagint and unique in the New Testament to Revelation and one letter, with two counted otherwise: the incipit, which two letters carry, and the Galatians doxology, unique by its place in an opening. Fifteen more in grade B are unique in the New Testament, with a Septuagint antecedent behind them.
 2. **They fall one or two to a letter, across the whole body.** James, Galatians, 1 Peter, Colossians, 1 Corinthians and 2 Thessalonians hold grade A items. Romans, 2 Corinthians, Ephesians, Philippians, 1 Timothy, 2 Peter, Jude, Hebrews and 1 John hold grade B items. No letter holds Revelation's language at length, and few lack an item.
 3. **They cluster at Revelation's frame and at a few scenes.** The opening (1:1, 1:4, 1:5, 1:6, 1:10) gives:
    - Galatians its incipit and doxology;
@@ -73,7 +82,7 @@ Grades:
 
    Smyrna and Laodicea give:
    - James the crown;
-   - Romans, 1 Corinthians and 2 Corinthians the adjectives of Laodicea's self-assessment and Smyrna's poverty that is wealth;
+   - Romans and 1 Corinthians the two adjectives of Laodicea's self-assessment (3:17), and 2 Corinthians Smyrna's poverty that is wealth (2:9);
    - Colossians the beginning of creation and the name of the city.
 
    Chapters 11–12 and 18–22 give:
@@ -83,5 +92,5 @@ Grades:
    - Ephesians the city's measures and Babylon's dwelling;
    - 1 Peter Babylon's burning;
    - 2 Peter the thousand years.
-4. **Several are pairs a single reader would see together.** Laodicea's ταλαίπωρος, ἐλεεινός and πτωχός stand in one verse of Revelation (3:17). They stand in three verses of three letters. The 1 Peter doxology is Revelation 1:6 nearly word for word. Galatians takes the first half of the same doxology into its own opening.
+4. **Several are pairs a single reader would see together.** Laodicea's ταλαίπωρος and ἐλεεινός stand in one verse of Revelation (3:17). They stand in one verse each of two letters, Romans and 1 Corinthians. The 1 Peter doxology is Revelation 1:6 nearly word for word. Galatians takes the first half of the same doxology into its own opening.
 5. **Direction is not measured here.** These are relations. What they require of the late-synthesis account is set out in the paper (§6.3): Revelation would hold the letters as written texts and take one item from each. What they look like on Revelation first is one book with its frame, its messages and its last scenes drawn on by every letter, each taking its part.

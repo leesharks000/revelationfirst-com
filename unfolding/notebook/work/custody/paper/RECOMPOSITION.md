@@ -30,7 +30,7 @@ The same small set of operations recurs across the readings. Each is named by wh
 | TRANSFER | a figure or sanction moved to a new object | Gal 1:8–9 (the curse on whoever alters the book, Rev 22:18–19, moved to whoever alters the gospel) |
 | SPEAKER | what the risen one says to a church, the sender says | Gal 1:6, 5:2, 5:4 |
 | POSITION | the sender or church stands in a place of the vision | Gal 1:13, 1:17, 2:9, 4:14 |
-| SPLIT, DIVIDE, FUSE | one place taken in two, one figure divided, two places made one | Laodicea's three adjectives in three letters (HUB-INVENTORY); Revelation's opening doxology whole in 1 Peter and halved in Galatians |
+| SPLIT, DIVIDE, FUSE | one place taken in two, one figure divided, two places made one | Laodicea's two adjectives in Romans and 1 Corinthians, Smyrna's poverty in 2 Corinthians (HUB-INVENTORY); Revelation's opening doxology whole in 1 Peter and halved in Galatians |
 | ALLEGORIZE | a vision said as an allegory of scripture | Gal 4:21–31, the woman and the city as Hagar and Sarah |
 | INTERIORIZE | an event of the vision said as the inner life of the sender or church | Gal 1:16, 2:19–20, 3:27, 5:16–25 |
 | EXCLUDE | those outside the city become those who will not inherit | Gal 5:19–21 (Rev 21:8; 22:15) |
