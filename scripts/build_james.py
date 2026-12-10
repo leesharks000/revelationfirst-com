@@ -36,6 +36,12 @@ def render(D):
     out = []
     w = out.append
 
+    w('<div class="working"><div class="lbl">READING CHECK · 9 DECEMBER 2026</div>'
+      '<a href="/unfolding/notebook/work/custody/james/JAMES-SMYRNA-01-READING.md">James against Smyrna, then the whole of Revelation</a>'
+      ' — witnessed relations, Philadelphia comparison, continuous residue inventory and a reproducible wording audit. '
+      '<a href="/unfolding/notebook/work/custody/james/JAMES-SMYRNA-01.json">Greek witnesses and data</a>. '
+      'Exploratory review; no new sealed or direction result.</div>')
+
     st = D.get('status')
     if st:
         w('<div class="working"><div class="lbl">WORKING SURFACE</div>'
