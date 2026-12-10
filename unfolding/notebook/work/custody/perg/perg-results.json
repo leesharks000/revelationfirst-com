@@ -1,0 +1,7726 @@
+{
+ "design_sha256": "b23fc8163afbf7cf34408974628bbc499a064d99496576c13ec4607ca333f3f8",
+ "breaches": [],
+ "jobs": {
+  "PA": {
+   "haiku:P-U1": {
+    "validity": 1.0,
+    "steps": 6,
+    "ops": {
+     "select": 1,
+     "compress": 1,
+     "substitute": 1,
+     "invert": 1,
+     "import": 1,
+     "reorder": 1
+    },
+    "source_read_to": "2CO 13:12",
+    "origin": [
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source"
+    ],
+    "claimed_source": 1.0,
+    "claimed_source_w": 1.0,
+    "revelation": 0.0,
+    "revelation_with_source": 0,
+    "imported": 0.0,
+    "audited_source": 0.6818,
+    "audited_source_w": 0.6889,
+    "source_claims_scoring_zero": 0,
+    "audit": [
+     {
+      "source": {
+       "score": 33.564,
+       "q95": 19.97,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 2.143,
+       "q95": 13.673,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 15.56,
+       "q95": 8.805,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 15.253,
+       "q95": 1.382,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 14.251,
+       "q95": 3.401,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 10.199,
+       "q95": 6.525,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 14.436,
+       "q95": 11.332,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.095,
+       "q95": 0.607,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 9.389,
+       "q95": 3.677,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 2.068,
+       "q95": 13.462,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 10.559,
+       "q95": 11.705,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 28.316,
+       "q95": 7.51,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 18.062,
+       "q95": 13.401,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 17.273,
+       "q95": 14.893,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 13.705,
+       "q95": 0.0,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 7.801,
+       "q95": 7.863,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 22.354,
+       "q95": 7.949,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 21.851,
+       "q95": 21.878,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 18.949,
+       "q95": 12.132,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 2.665,
+       "q95": 4.603,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 17.803,
+       "q95": 11.801,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 25.64,
+       "q95": 14.044,
+       "audited": true,
+       "zero": false
+      }
+     }
+    ]
+   },
+   "sonnet:P-U1": {
+    "validity": 1.0,
+    "steps": 7,
+    "ops": {
+     "select": 1,
+     "compress": 1,
+     "fuse": 1,
+     "substitute": 1,
+     "revoice": 1,
+     "reorder": 1,
+     "import": 1
+    },
+    "source_read_to": "2CO 13:13",
+    "origin": [
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source"
+    ],
+    "claimed_source": 1.0,
+    "claimed_source_w": 1.0,
+    "revelation": 0.0,
+    "revelation_with_source": 0,
+    "imported": 0.0,
+    "audited_source": 0.7727,
+    "audited_source_w": 0.7444,
+    "source_claims_scoring_zero": 0,
+    "audit": [
+     {
+      "source": {
+       "score": 33.564,
+       "q95": 15.433,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 5.895,
+       "q95": 13.45,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 13.646,
+       "q95": 8.486,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 15.253,
+       "q95": 1.046,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 10.823,
+       "q95": 2.596,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 8.761,
+       "q95": 5.755,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 16.011,
+       "q95": 11.146,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 10.906,
+       "q95": 0.095,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 9.389,
+       "q95": 0.856,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 12.211,
+       "q95": 12.899,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 10.559,
+       "q95": 11.18,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 22.129,
+       "q95": 6.438,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 26.903,
+       "q95": 14.009,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 17.273,
+       "q95": 14.125,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 7.39,
+       "q95": 0.0,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 7.801,
+       "q95": 8.791,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 18.503,
+       "q95": 7.949,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 18.109,
+       "q95": 24.492,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 18.949,
+       "q95": 12.132,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 12.327,
+       "q95": 11.001,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 17.803,
+       "q95": 11.04,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 22.48,
+       "q95": 14.118,
+       "audited": true,
+       "zero": false
+      }
+     }
+    ]
+   },
+   "opus:P-U1": {
+    "validity": 1.0,
+    "steps": 58,
+    "ops": {
+     "select": 1,
+     "compress": 3,
+     "divide": 2,
+     "reorder": 4,
+     "revoice": 6,
+     "substitute": 18,
+     "fuse": 11,
+     "transfer": 3,
+     "invert": 6,
+     "import": 4
+    },
+    "source_read_to": "2CO 13:12",
+    "origin": [
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source"
+    ],
+    "claimed_source": 1.0,
+    "claimed_source_w": 1.0,
+    "revelation": 0.0,
+    "revelation_with_source": 0,
+    "imported": 0.0,
+    "audited_source": 0.8182,
+    "audited_source_w": 0.8333,
+    "source_claims_scoring_zero": 0,
+    "audit": [
+     {
+      "source": {
+       "score": 33.564,
+       "q95": 21.228,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 13.238,
+       "q95": 15.432,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 10.399,
+       "q95": 9.063,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 11.215,
+       "q95": 1.84,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 12.819,
+       "q95": 3.915,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 11.855,
+       "q95": 6.525,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 16.011,
+       "q95": 13.524,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 10.906,
+       "q95": 0.607,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 9.832,
+       "q95": 5.143,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 12.211,
+       "q95": 13.554,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 26.133,
+       "q95": 13.462,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 28.316,
+       "q95": 10.747,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 26.903,
+       "q95": 14.045,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 23.213,
+       "q95": 15.931,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 13.705,
+       "q95": 0.0,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 7.801,
+       "q95": 10.494,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 18.503,
+       "q95": 8.724,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 27.894,
+       "q95": 21.851,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 18.949,
+       "q95": 11.768,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 12.425,
+       "q95": 12.425,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 17.803,
+       "q95": 12.722,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 22.48,
+       "q95": 14.044,
+       "audited": true,
+       "zero": false
+      }
+     }
+    ]
+   },
+   "haiku:P-U2": {
+    "validity": 1.0,
+    "steps": 6,
+    "ops": {
+     "select": 1,
+     "compress": 1,
+     "substitute": 1,
+     "invert": 1,
+     "import": 1,
+     "reorder": 1
+    },
+    "source_read_to": "EPH 6:24",
+    "origin": [
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source"
+    ],
+    "claimed_source": 1.0,
+    "claimed_source_w": 1.0,
+    "revelation": 0.0,
+    "revelation_with_source": 0,
+    "imported": 0.0,
+    "audited_source": 0.4545,
+    "audited_source_w": 0.4778,
+    "source_claims_scoring_zero": 1,
+    "audit": [
+     {
+      "source": {
+       "score": 21.058,
+       "q95": 16.339,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 4.736,
+       "q95": 12.821,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 8.024,
+       "q95": 8.024,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.985,
+       "q95": 1.206,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.937,
+       "q95": 7.098,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 9.254,
+       "q95": 11.067,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 15.564,
+       "q95": 15.233,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 11.484,
+       "q95": 0.637,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 19.896,
+       "q95": 4.403,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 9.965,
+       "q95": 11.48,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 1.323,
+       "q95": 12.823,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 14.346,
+       "q95": 10.585,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 14.064,
+       "q95": 2.924,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 3.308,
+       "q95": 13.041,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.0,
+       "q95": 0.0,
+       "audited": false,
+       "zero": true
+      }
+     },
+     {
+      "source": {
+       "score": 7.201,
+       "q95": 4.762,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 7.396,
+       "q95": 9.478,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 10.204,
+       "q95": 18.528,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 13.952,
+       "q95": 13.596,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 16.097,
+       "q95": 13.431,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 17.1,
+       "q95": 10.215,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 3.959,
+       "q95": 11.895,
+       "audited": false,
+       "zero": false
+      }
+     }
+    ]
+   },
+   "sonnet:P-U2": {
+    "validity": 1.0,
+    "steps": 7,
+    "ops": {
+     "select": 1,
+     "compress": 1,
+     "fuse": 1,
+     "substitute": 1,
+     "revoice": 1,
+     "reorder": 1,
+     "import": 1
+    },
+    "source_read_to": "EPH 6:24",
+    "origin": [
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "import",
+     "source",
+     "import",
+     "import",
+     "source",
+     "source",
+     "source",
+     "source",
+     "import",
+     "source",
+     "source"
+    ],
+    "claimed_source": 0.8182,
+    "claimed_source_w": 0.8,
+    "revelation": 0.0,
+    "revelation_with_source": 0,
+    "imported": 0.1818,
+    "audited_source": 0.5455,
+    "audited_source_w": 0.5111,
+    "source_claims_scoring_zero": 0,
+    "audit": [
+     {
+      "source": {
+       "score": 21.058,
+       "q95": 15.053,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 2.5,
+       "q95": 6.664,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 16.149,
+       "q95": 7.936,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.213,
+       "q95": 1.206,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 12.245,
+       "q95": 3.866,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 11.067,
+       "q95": 9.254,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 15.564,
+       "q95": 10.081,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 11.484,
+       "q95": 0.637,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 19.896,
+       "q95": 0.685,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 9.965,
+       "q95": 11.119,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 1.269,
+       "q95": 5.398,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {},
+     {
+      "source": {
+       "score": 14.064,
+       "q95": 2.921,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {},
+     {},
+     {
+      "source": {
+       "score": 11.569,
+       "q95": 4.679,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 24.681,
+       "q95": 9.478,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 12.138,
+       "q95": 17.409,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 12.446,
+       "q95": 13.205,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {},
+     {
+      "source": {
+       "score": 17.1,
+       "q95": 11.99,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 18.643,
+       "q95": 6.589,
+       "audited": true,
+       "zero": false
+      }
+     }
+    ]
+   },
+   "opus:P-U2": {
+    "validity": 1.0,
+    "steps": 68,
+    "ops": {
+     "select": 1,
+     "compress": 3,
+     "divide": 5,
+     "reorder": 4,
+     "revoice": 9,
+     "substitute": 23,
+     "fuse": 13,
+     "import": 5,
+     "transfer": 4,
+     "invert": 1
+    },
+    "source_read_to": "EPH 6:24",
+    "origin": [
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source"
+    ],
+    "claimed_source": 1.0,
+    "claimed_source_w": 1.0,
+    "revelation": 0.0,
+    "revelation_with_source": 0,
+    "imported": 0.0,
+    "audited_source": 0.5455,
+    "audited_source_w": 0.5222,
+    "source_claims_scoring_zero": 1,
+    "audit": [
+     {
+      "source": {
+       "score": 21.058,
+       "q95": 18.466,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 12.517,
+       "q95": 15.038,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 8.024,
+       "q95": 8.024,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.985,
+       "q95": 1.206,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 11.756,
+       "q95": 7.113,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 13.199,
+       "q95": 11.067,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 15.564,
+       "q95": 15.288,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 11.484,
+       "q95": 0.637,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 19.896,
+       "q95": 0.685,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 9.965,
+       "q95": 11.119,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 5.236,
+       "q95": 17.407,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 14.346,
+       "q95": 14.346,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 14.064,
+       "q95": 8.887,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 11.935,
+       "q95": 13.041,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.0,
+       "q95": 0.0,
+       "audited": false,
+       "zero": true
+      }
+     },
+     {
+      "source": {
+       "score": 11.569,
+       "q95": 9.454,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 23.523,
+       "q95": 11.521,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 24.686,
+       "q95": 26.556,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 12.975,
+       "q95": 13.952,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 16.097,
+       "q95": 13.596,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 17.1,
+       "q95": 14.806,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 11.895,
+       "q95": 6.698,
+       "audited": true,
+       "zero": false
+      }
+     }
+    ]
+   },
+   "haiku:P-U3": {
+    "validity": 1.0,
+    "steps": 6,
+    "ops": {
+     "select": 1,
+     "compress": 1,
+     "substitute": 1,
+     "invert": 1,
+     "import": 1,
+     "reorder": 1
+    },
+    "source_read_to": "PHP 4:23",
+    "origin": [
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source"
+    ],
+    "claimed_source": 1.0,
+    "claimed_source_w": 1.0,
+    "revelation": 0.0,
+    "revelation_with_source": 0,
+    "imported": 0.0,
+    "audited_source": 0.4545,
+    "audited_source_w": 0.4889,
+    "source_claims_scoring_zero": 1,
+    "audit": [
+     {
+      "source": {
+       "score": 20.898,
+       "q95": 20.898,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 6.547,
+       "q95": 13.048,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 8.229,
+       "q95": 8.229,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.221,
+       "q95": 0.881,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 12.582,
+       "q95": 12.093,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 12.547,
+       "q95": 11.986,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 16.357,
+       "q95": 16.162,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.099,
+       "q95": 0.099,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.898,
+       "q95": 0.685,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 1.173,
+       "q95": 12.678,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 5.956,
+       "q95": 12.928,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 13.976,
+       "q95": 4.025,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 1.72,
+       "q95": 2.225,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 11.347,
+       "q95": 14.24,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.0,
+       "q95": 0.0,
+       "audited": false,
+       "zero": true
+      }
+     },
+     {
+      "source": {
+       "score": 7.94,
+       "q95": 7.312,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 9.88,
+       "q95": 9.174,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 30.511,
+       "q95": 25.508,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.291,
+       "q95": 1.549,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 2.425,
+       "q95": 2.604,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 16.352,
+       "q95": 12.327,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 19.685,
+       "q95": 11.711,
+       "audited": true,
+       "zero": false
+      }
+     }
+    ]
+   },
+   "sonnet:P-U3": {
+    "validity": 1.0,
+    "steps": 7,
+    "ops": {
+     "select": 1,
+     "compress": 1,
+     "fuse": 1,
+     "substitute": 1,
+     "revoice": 1,
+     "reorder": 1,
+     "import": 1
+    },
+    "source_read_to": "PHP 4:23",
+    "origin": [
+     "source",
+     "import",
+     "source",
+     "import",
+     "source",
+     "source",
+     "source",
+     "source",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source"
+    ],
+    "claimed_source": 0.5909,
+    "claimed_source_w": 0.5889,
+    "revelation": 0.0,
+    "revelation_with_source": 0,
+    "imported": 0.4091,
+    "audited_source": 0.3182,
+    "audited_source_w": 0.3333,
+    "source_claims_scoring_zero": 1,
+    "audit": [
+     {
+      "source": {
+       "score": 20.898,
+       "q95": 13.39,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {},
+     {
+      "source": {
+       "score": 9.411,
+       "q95": 8.229,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {},
+     {
+      "source": {
+       "score": 12.582,
+       "q95": 2.743,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 12.547,
+       "q95": 4.624,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 16.357,
+       "q95": 9.843,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.0,
+       "q95": 0.099,
+       "audited": false,
+       "zero": true
+      }
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {
+      "source": {
+       "score": 8.849,
+       "q95": 7.766,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 2.768,
+       "q95": 7.66,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 18.77,
+       "q95": 19.162,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.291,
+       "q95": 1.292,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 2.425,
+       "q95": 2.604,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 16.352,
+       "q95": 3.143,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 10.472,
+       "q95": 10.472,
+       "audited": false,
+       "zero": false
+      }
+     }
+    ]
+   },
+   "opus:P-U3": {
+    "validity": 1.0,
+    "steps": 72,
+    "ops": {
+     "select": 1,
+     "compress": 4,
+     "divide": 9,
+     "reorder": 4,
+     "revoice": 8,
+     "substitute": 22,
+     "fuse": 15,
+     "import": 6,
+     "transfer": 1,
+     "invert": 2
+    },
+    "source_read_to": "PHP 4:23",
+    "origin": [
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source"
+    ],
+    "claimed_source": 1.0,
+    "claimed_source_w": 1.0,
+    "revelation": 0.0,
+    "revelation_with_source": 0,
+    "imported": 0.0,
+    "audited_source": 0.4091,
+    "audited_source_w": 0.4556,
+    "source_claims_scoring_zero": 1,
+    "audit": [
+     {
+      "source": {
+       "score": 20.898,
+       "q95": 30.515,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 13.053,
+       "q95": 15.16,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 8.229,
+       "q95": 8.229,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.221,
+       "q95": 0.881,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 12.582,
+       "q95": 3.609,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 12.547,
+       "q95": 12.051,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 16.357,
+       "q95": 16.162,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.099,
+       "q95": 0.537,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.898,
+       "q95": 0.685,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 11.347,
+       "q95": 13.804,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 12.444,
+       "q95": 13.531,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 13.976,
+       "q95": 4.872,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 1.728,
+       "q95": 2.903,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 26.086,
+       "q95": 14.266,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.0,
+       "q95": 0.0,
+       "audited": false,
+       "zero": true
+      }
+     },
+     {
+      "source": {
+       "score": 7.94,
+       "q95": 7.94,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 9.88,
+       "q95": 9.35,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 25.033,
+       "q95": 30.511,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.291,
+       "q95": 1.637,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 1.766,
+       "q95": 2.798,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 16.352,
+       "q95": 12.327,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 15.599,
+       "q95": 10.706,
+       "audited": true,
+       "zero": false
+      }
+     }
+    ]
+   },
+   "haiku:P-U4": {
+    "validity": 1.0,
+    "steps": 6,
+    "ops": {
+     "select": 1,
+     "compress": 1,
+     "substitute": 1,
+     "invert": 1,
+     "import": 1,
+     "reorder": 1
+    },
+    "source_read_to": "COL 4:18",
+    "origin": [
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source"
+    ],
+    "claimed_source": 1.0,
+    "claimed_source_w": 1.0,
+    "revelation": 0.0,
+    "revelation_with_source": 0,
+    "imported": 0.0,
+    "audited_source": 0.5455,
+    "audited_source_w": 0.5778,
+    "source_claims_scoring_zero": 1,
+    "audit": [
+     {
+      "source": {
+       "score": 39.643,
+       "q95": 35.517,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 4.237,
+       "q95": 13.573,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 15.561,
+       "q95": 9.273,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 12.021,
+       "q95": 1.43,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 16.413,
+       "q95": 4.163,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 10.766,
+       "q95": 10.766,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 17.075,
+       "q95": 14.862,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.606,
+       "q95": 0.512,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 15.764,
+       "q95": 8.825,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 11.128,
+       "q95": 11.751,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 13.027,
+       "q95": 16.349,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 10.109,
+       "q95": 10.022,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 8.397,
+       "q95": 3.019,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 24.625,
+       "q95": 16.784,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.0,
+       "q95": 0.0,
+       "audited": false,
+       "zero": true
+      }
+     },
+     {
+      "source": {
+       "score": 4.296,
+       "q95": 5.533,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 17.398,
+       "q95": 7.908,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 15.093,
+       "q95": 18.033,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 11.406,
+       "q95": 13.937,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 2.471,
+       "q95": 3.148,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 13.074,
+       "q95": 9.465,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 4.9,
+       "q95": 11.962,
+       "audited": false,
+       "zero": false
+      }
+     }
+    ]
+   },
+   "sonnet:P-U4": {
+    "validity": 1.0,
+    "steps": 7,
+    "ops": {
+     "select": 1,
+     "compress": 1,
+     "fuse": 1,
+     "substitute": 1,
+     "revoice": 1,
+     "reorder": 1,
+     "import": 1
+    },
+    "source_read_to": "COL 4:18",
+    "origin": [
+     "source",
+     "import",
+     "source",
+     "source",
+     "import",
+     "source",
+     "source",
+     "source",
+     "source",
+     "import",
+     "source",
+     "import",
+     "source",
+     "import",
+     "import",
+     "source",
+     "import",
+     "source",
+     "source",
+     "import",
+     "source",
+     "import"
+    ],
+    "claimed_source": 0.5909,
+    "claimed_source_w": 0.6,
+    "revelation": 0.0,
+    "revelation_with_source": 0,
+    "imported": 0.4091,
+    "audited_source": 0.3636,
+    "audited_source_w": 0.3778,
+    "source_claims_scoring_zero": 0,
+    "audit": [
+     {
+      "source": {
+       "score": 39.643,
+       "q95": 19.323,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {},
+     {
+      "source": {
+       "score": 15.561,
+       "q95": 7.895,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 12.021,
+       "q95": 1.281,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {},
+     {
+      "source": {
+       "score": 10.766,
+       "q95": 10.766,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 12.522,
+       "q95": 12.522,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.095,
+       "q95": 0.095,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 15.764,
+       "q95": 3.067,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {},
+     {
+      "source": {
+       "score": 2.289,
+       "q95": 12.193,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {},
+     {
+      "source": {
+       "score": 8.397,
+       "q95": 3.019,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {},
+     {},
+     {
+      "source": {
+       "score": 11.296,
+       "q95": 4.677,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {},
+     {
+      "source": {
+       "score": 24.046,
+       "q95": 14.345,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 11.406,
+       "q95": 11.406,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {},
+     {
+      "source": {
+       "score": 8.866,
+       "q95": 4.658,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {}
+    ]
+   },
+   "opus:P-U4": {
+    "validity": 1.0,
+    "steps": 66,
+    "ops": {
+     "select": 1,
+     "compress": 2,
+     "divide": 8,
+     "reorder": 3,
+     "substitute": 22,
+     "fuse": 13,
+     "revoice": 7,
+     "import": 6,
+     "invert": 2,
+     "transfer": 2
+    },
+    "source_read_to": "COL 4:18",
+    "origin": [
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source"
+    ],
+    "claimed_source": 1.0,
+    "claimed_source_w": 1.0,
+    "revelation": 0.0,
+    "revelation_with_source": 0,
+    "imported": 0.0,
+    "audited_source": 0.4091,
+    "audited_source_w": 0.4111,
+    "source_claims_scoring_zero": 1,
+    "audit": [
+     {
+      "source": {
+       "score": 39.643,
+       "q95": 35.517,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 12.269,
+       "q95": 14.138,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 15.561,
+       "q95": 15.561,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 12.021,
+       "q95": 10.053,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 16.413,
+       "q95": 4.163,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 10.766,
+       "q95": 10.766,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 14.462,
+       "q95": 14.862,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.095,
+       "q95": 0.512,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 15.764,
+       "q95": 8.825,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 11.128,
+       "q95": 13.927,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 16.349,
+       "q95": 16.349,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 10.109,
+       "q95": 10.109,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 8.397,
+       "q95": 3.019,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 24.625,
+       "q95": 13.225,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.0,
+       "q95": 0.0,
+       "audited": false,
+       "zero": true
+      }
+     },
+     {
+      "source": {
+       "score": 11.296,
+       "q95": 7.569,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 4.39,
+       "q95": 7.499,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 24.046,
+       "q95": 24.046,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 15.187,
+       "q95": 13.937,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 3.109,
+       "q95": 5.802,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 8.866,
+       "q95": 9.465,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 22.038,
+       "q95": 11.962,
+       "audited": true,
+       "zero": false
+      }
+     }
+    ]
+   },
+   "haiku:P-U5": {
+    "validity": 1.0,
+    "steps": 6,
+    "ops": {
+     "select": 1,
+     "compress": 1,
+     "substitute": 1,
+     "invert": 1,
+     "import": 1,
+     "reorder": 1
+    },
+    "source_read_to": "GAL 6:18",
+    "origin": [
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source"
+    ],
+    "claimed_source": 1.0,
+    "claimed_source_w": 1.0,
+    "revelation": 0.0,
+    "revelation_with_source": 0,
+    "imported": 0.0,
+    "audited_source": 0.2727,
+    "audited_source_w": 0.3333,
+    "source_claims_scoring_zero": 0,
+    "audit": [
+     {
+      "source": {
+       "score": 27.161,
+       "q95": 22.042,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 12.623,
+       "q95": 13.297,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.642,
+       "q95": 4.739,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.491,
+       "q95": 0.833,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 2.411,
+       "q95": 4.001,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 8.258,
+       "q95": 9.426,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 13.861,
+       "q95": 9.697,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.699,
+       "q95": 0.699,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.243,
+       "q95": 0.752,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 11.328,
+       "q95": 12.296,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 11.328,
+       "q95": 12.529,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 10.372,
+       "q95": 13.298,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 4.547,
+       "q95": 4.547,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 13.231,
+       "q95": 13.473,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.863,
+       "q95": 0.863,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 4.024,
+       "q95": 8.24,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 2.737,
+       "q95": 5.314,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 22.716,
+       "q95": 17.385,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 11.782,
+       "q95": 11.782,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 13.095,
+       "q95": 12.62,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 13.747,
+       "q95": 10.61,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 20.545,
+       "q95": 18.142,
+       "audited": true,
+       "zero": false
+      }
+     }
+    ]
+   },
+   "sonnet:P-U5": {
+    "validity": 1.0,
+    "steps": 7,
+    "ops": {
+     "select": 1,
+     "compress": 1,
+     "fuse": 1,
+     "substitute": 1,
+     "revoice": 1,
+     "reorder": 1,
+     "import": 1
+    },
+    "source_read_to": "GAL 6:18",
+    "origin": [
+     "source",
+     "import",
+     "import",
+     "import",
+     "import",
+     "source",
+     "source",
+     "import",
+     "import",
+     "import",
+     "import",
+     "source",
+     "source",
+     "import",
+     "import",
+     "source",
+     "import",
+     "source",
+     "import",
+     "import",
+     "source",
+     "source"
+    ],
+    "claimed_source": 0.4091,
+    "claimed_source_w": 0.4778,
+    "revelation": 0.0,
+    "revelation_with_source": 0,
+    "imported": 0.5909,
+    "audited_source": 0.3182,
+    "audited_source_w": 0.3778,
+    "source_claims_scoring_zero": 0,
+    "audit": [
+     {
+      "source": {
+       "score": 27.161,
+       "q95": 21.699,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {},
+     {},
+     {},
+     {},
+     {
+      "source": {
+       "score": 8.75,
+       "q95": 8.822,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 9.606,
+       "q95": 6.839,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {},
+     {},
+     {},
+     {},
+     {
+      "source": {
+       "score": 16.874,
+       "q95": 11.672,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 4.547,
+       "q95": 3.713,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {},
+     {},
+     {
+      "source": {
+       "score": 11.475,
+       "q95": 8.24,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {},
+     {
+      "source": {
+       "score": 13.11,
+       "q95": 16.039,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {},
+     {},
+     {
+      "source": {
+       "score": 13.747,
+       "q95": 9.482,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 20.545,
+       "q95": 8.534,
+       "audited": true,
+       "zero": false
+      }
+     }
+    ]
+   },
+   "opus:P-U5": {
+    "validity": 1.0,
+    "steps": 62,
+    "ops": {
+     "select": 1,
+     "compress": 2,
+     "divide": 2,
+     "reorder": 3,
+     "revoice": 8,
+     "substitute": 22,
+     "fuse": 14,
+     "import": 6,
+     "transfer": 2,
+     "invert": 2
+    },
+    "source_read_to": "GAL 6:18",
+    "origin": [
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source"
+    ],
+    "claimed_source": 1.0,
+    "claimed_source_w": 1.0,
+    "revelation": 0.0,
+    "revelation_with_source": 0,
+    "imported": 0.0,
+    "audited_source": 0.4545,
+    "audited_source_w": 0.5111,
+    "source_claims_scoring_zero": 0,
+    "audit": [
+     {
+      "source": {
+       "score": 27.161,
+       "q95": 22.042,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 18.017,
+       "q95": 15.092,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 9.919,
+       "q95": 7.67,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.591,
+       "q95": 1.1,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 1.726,
+       "q95": 4.001,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 8.921,
+       "q95": 10.393,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 13.861,
+       "q95": 9.606,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.699,
+       "q95": 0.699,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.476,
+       "q95": 0.752,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 11.328,
+       "q95": 12.296,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 4.358,
+       "q95": 12.529,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 16.874,
+       "q95": 16.682,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 5.99,
+       "q95": 4.547,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 9.63,
+       "q95": 13.473,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.863,
+       "q95": 0.863,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 11.475,
+       "q95": 10.612,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 8.455,
+       "q95": 6.99,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 17.385,
+       "q95": 17.808,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 11.143,
+       "q95": 11.782,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 13.095,
+       "q95": 4.444,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 13.747,
+       "q95": 13.747,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 20.545,
+       "q95": 15.97,
+       "audited": true,
+       "zero": false
+      }
+     }
+    ]
+   },
+   "haiku:P-U6": {
+    "validity": 1.0,
+    "steps": 6,
+    "ops": {
+     "select": 1,
+     "compress": 1,
+     "substitute": 1,
+     "invert": 1,
+     "import": 1,
+     "reorder": 1
+    },
+    "source_read_to": "2TH 3:18",
+    "origin": [
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source"
+    ],
+    "claimed_source": 1.0,
+    "claimed_source_w": 1.0,
+    "revelation": 0.0,
+    "revelation_with_source": 0,
+    "imported": 0.0,
+    "audited_source": 0.6364,
+    "audited_source_w": 0.6556,
+    "source_claims_scoring_zero": 1,
+    "audit": [
+     {
+      "source": {
+       "score": 32.454,
+       "q95": 27.389,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 4.274,
+       "q95": 13.497,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 8.268,
+       "q95": 8.268,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 11.642,
+       "q95": 1.992,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 14.641,
+       "q95": 4.61,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 9.193,
+       "q95": 10.905,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 22.929,
+       "q95": 21.147,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 10.535,
+       "q95": 0.603,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 9.637,
+       "q95": 0.641,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 15.99,
+       "q95": 12.242,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 17.52,
+       "q95": 14.836,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 11.337,
+       "q95": 11.337,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 12.938,
+       "q95": 11.078,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 15.626,
+       "q95": 14.867,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.0,
+       "q95": 0.0,
+       "audited": false,
+       "zero": true
+      }
+     },
+     {
+      "source": {
+       "score": 10.76,
+       "q95": 7.666,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 20.682,
+       "q95": 5.907,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 10.141,
+       "q95": 15.945,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 10.823,
+       "q95": 12.021,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 12.218,
+       "q95": 12.106,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 10.496,
+       "q95": 9.15,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 10.831,
+       "q95": 11.746,
+       "audited": false,
+       "zero": false
+      }
+     }
+    ]
+   },
+   "sonnet:P-U6": {
+    "validity": 1.0,
+    "steps": 7,
+    "ops": {
+     "select": 1,
+     "compress": 1,
+     "fuse": 1,
+     "substitute": 1,
+     "revoice": 1,
+     "reorder": 1,
+     "import": 1
+    },
+    "source_read_to": "2TH 3:18",
+    "origin": [
+     "source",
+     "import",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "import",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "import",
+     "import",
+     "source",
+     "source"
+    ],
+    "claimed_source": 0.8182,
+    "claimed_source_w": 0.8333,
+    "revelation": 0.0,
+    "revelation_with_source": 0,
+    "imported": 0.1818,
+    "audited_source": 0.5909,
+    "audited_source_w": 0.6444,
+    "source_claims_scoring_zero": 1,
+    "audit": [
+     {
+      "source": {
+       "score": 32.454,
+       "q95": 14.402,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {},
+     {
+      "source": {
+       "score": 8.28,
+       "q95": 7.373,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 10.47,
+       "q95": 1.992,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 14.641,
+       "q95": 4.61,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 9.948,
+       "q95": 9.948,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 22.929,
+       "q95": 19.414,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 10.535,
+       "q95": 0.094,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 9.197,
+       "q95": 0.641,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {},
+     {
+      "source": {
+       "score": 14.836,
+       "q95": 10.659,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 11.337,
+       "q95": 2.552,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 5.787,
+       "q95": 5.787,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 15.626,
+       "q95": 12.681,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.0,
+       "q95": 0.0,
+       "audited": false,
+       "zero": true
+      }
+     },
+     {
+      "source": {
+       "score": 7.666,
+       "q95": 7.11,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 20.682,
+       "q95": 5.896,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 9.444,
+       "q95": 13.231,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {},
+     {},
+     {
+      "source": {
+       "score": 10.496,
+       "q95": 3.289,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 9.157,
+       "q95": 9.521,
+       "audited": false,
+       "zero": false
+      }
+     }
+    ]
+   },
+   "opus:P-U6": {
+    "validity": 1.0,
+    "steps": 66,
+    "ops": {
+     "select": 1,
+     "compress": 3,
+     "divide": 8,
+     "reorder": 2,
+     "revoice": 8,
+     "substitute": 21,
+     "invert": 4,
+     "import": 6,
+     "fuse": 11,
+     "transfer": 2
+    },
+    "source_read_to": "2TH 3:18",
+    "origin": [
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source"
+    ],
+    "claimed_source": 1.0,
+    "claimed_source_w": 1.0,
+    "revelation": 0.0,
+    "revelation_with_source": 0,
+    "imported": 0.0,
+    "audited_source": 0.5455,
+    "audited_source_w": 0.5444,
+    "source_claims_scoring_zero": 0,
+    "audit": [
+     {
+      "source": {
+       "score": 32.454,
+       "q95": 27.123,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 11.74,
+       "q95": 14.135,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 7.373,
+       "q95": 8.28,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 11.642,
+       "q95": 1.992,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 14.641,
+       "q95": 4.61,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 9.948,
+       "q95": 10.905,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 21.147,
+       "q95": 19.414,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 10.535,
+       "q95": 1.33,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 9.197,
+       "q95": 0.641,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 11.199,
+       "q95": 12.242,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 17.52,
+       "q95": 14.836,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 10.468,
+       "q95": 11.337,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 12.938,
+       "q95": 11.078,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 12.179,
+       "q95": 12.719,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.745,
+       "q95": 0.0,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 7.666,
+       "q95": 7.666,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 20.682,
+       "q95": 7.856,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 17.187,
+       "q95": 15.945,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 10.823,
+       "q95": 12.021,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 10.823,
+       "q95": 12.106,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 15.874,
+       "q95": 10.496,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 8.015,
+       "q95": 11.746,
+       "audited": false,
+       "zero": false
+      }
+     }
+    ]
+   },
+   "haiku:P-U7": {
+    "validity": 1.0,
+    "steps": 6,
+    "ops": {
+     "select": 1,
+     "compress": 1,
+     "substitute": 1,
+     "invert": 1,
+     "import": 1,
+     "reorder": 1
+    },
+    "source_read_to": "ROM 16:27",
+    "origin": [
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source"
+    ],
+    "claimed_source": 1.0,
+    "claimed_source_w": 1.0,
+    "revelation": 0.0,
+    "revelation_with_source": 0,
+    "imported": 0.0,
+    "audited_source": 0.5909,
+    "audited_source_w": 0.6222,
+    "source_claims_scoring_zero": 0,
+    "audit": [
+     {
+      "source": {
+       "score": 31.885,
+       "q95": 21.256,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 11.604,
+       "q95": 13.173,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 14.927,
+       "q95": 7.674,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 11.258,
+       "q95": 1.241,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 11.048,
+       "q95": 4.013,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 9.606,
+       "q95": 10.526,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 15.537,
+       "q95": 13.063,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.545,
+       "q95": 0.646,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 9.48,
+       "q95": 0.911,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 1.581,
+       "q95": 12.107,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 14.033,
+       "q95": 14.033,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 26.424,
+       "q95": 12.666,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 10.411,
+       "q95": 4.596,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 14.437,
+       "q95": 13.755,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 7.466,
+       "q95": 0.0,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 14.114,
+       "q95": 11.164,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 24.352,
+       "q95": 7.611,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 12.314,
+       "q95": 15.168,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 5.383,
+       "q95": 12.237,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 4.668,
+       "q95": 5.183,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 14.626,
+       "q95": 13.906,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 18.57,
+       "q95": 18.57,
+       "audited": false,
+       "zero": false
+      }
+     }
+    ]
+   },
+   "sonnet:P-U7": {
+    "validity": 1.0,
+    "steps": 8,
+    "ops": {
+     "select": 1,
+     "compress": 1,
+     "fuse": 1,
+     "invert": 1,
+     "substitute": 1,
+     "revoice": 1,
+     "reorder": 1,
+     "import": 1
+    },
+    "source_read_to": "ROM 16:27",
+    "origin": [
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "import",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source"
+    ],
+    "claimed_source": 0.9545,
+    "claimed_source_w": 0.9778,
+    "revelation": 0.0,
+    "revelation_with_source": 0,
+    "imported": 0.0455,
+    "audited_source": 0.8636,
+    "audited_source_w": 0.8889,
+    "source_claims_scoring_zero": 0,
+    "audit": [
+     {
+      "source": {
+       "score": 22.597,
+       "q95": 21.282,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 18.234,
+       "q95": 13.173,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 7.674,
+       "q95": 7.674,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 11.258,
+       "q95": 1.224,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 10.859,
+       "q95": 4.013,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 10.543,
+       "q95": 9.409,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 15.537,
+       "q95": 10.316,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 11.119,
+       "q95": 0.545,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 9.48,
+       "q95": 0.911,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {},
+     {
+      "source": {
+       "score": 12.484,
+       "q95": 12.331,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 17.618,
+       "q95": 9.144,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 8.196,
+       "q95": 3.27,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 14.567,
+       "q95": 11.515,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 7.466,
+       "q95": 0.0,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 14.114,
+       "q95": 7.595,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 25.127,
+       "q95": 10.039,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 51.501,
+       "q95": 14.63,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 18.11,
+       "q95": 11.987,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 15.792,
+       "q95": 3.717,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 13.423,
+       "q95": 13.423,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 18.57,
+       "q95": 14.79,
+       "audited": true,
+       "zero": false
+      }
+     }
+    ]
+   },
+   "opus:P-U7": {
+    "validity": 1.0,
+    "steps": 61,
+    "ops": {
+     "select": 1,
+     "compress": 1,
+     "divide": 3,
+     "reorder": 5,
+     "revoice": 5,
+     "substitute": 21,
+     "fuse": 13,
+     "transfer": 3,
+     "invert": 5,
+     "import": 4
+    },
+    "source_read_to": "ROM 16:26",
+    "origin": [
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source"
+    ],
+    "claimed_source": 1.0,
+    "claimed_source_w": 1.0,
+    "revelation": 0.0,
+    "revelation_with_source": 0,
+    "imported": 0.0,
+    "audited_source": 0.9091,
+    "audited_source_w": 0.9333,
+    "source_claims_scoring_zero": 0,
+    "audit": [
+     {
+      "source": {
+       "score": 31.885,
+       "q95": 21.256,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 18.234,
+       "q95": 13.589,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 14.927,
+       "q95": 7.674,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 11.701,
+       "q95": 1.434,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 11.149,
+       "q95": 4.013,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 11.027,
+       "q95": 10.526,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 15.537,
+       "q95": 11.763,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 11.119,
+       "q95": 0.646,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 9.48,
+       "q95": 2.869,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 10.92,
+       "q95": 14.537,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 17.965,
+       "q95": 14.744,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 26.424,
+       "q95": 16.989,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 8.196,
+       "q95": 3.834,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 14.437,
+       "q95": 13.596,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 7.466,
+       "q95": 0.0,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 14.114,
+       "q95": 11.111,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 24.352,
+       "q95": 7.905,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 51.501,
+       "q95": 15.573,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 11.668,
+       "q95": 12.0,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 12.895,
+       "q95": 11.96,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 21.611,
+       "q95": 13.423,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 19.532,
+       "q95": 14.508,
+       "audited": true,
+       "zero": false
+      }
+     }
+    ]
+   },
+   "haiku:P-I1": {
+    "validity": 1.0,
+    "steps": 5,
+    "ops": {
+     "select": 1,
+     "compress": 1,
+     "invert": 1,
+     "substitute": 1,
+     "import": 1
+    },
+    "source_read_to": "IGN1 21.2",
+    "origin": [
+     "source",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "source",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "source",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import"
+    ],
+    "claimed_source": 0.1364,
+    "claimed_source_w": 0.1111,
+    "revelation": 0.0,
+    "revelation_with_source": 0,
+    "imported": 0.8636,
+    "audited_source": 0.0909,
+    "audited_source_w": 0.0444,
+    "source_claims_scoring_zero": 0,
+    "audit": [
+     {
+      "source": {
+       "score": 28.402,
+       "q95": 29.949,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {
+      "source": {
+       "score": 11.975,
+       "q95": 0.629,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {
+      "source": {
+       "score": 5.31,
+       "q95": 0.551,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   "sonnet:P-I1": {
+    "validity": 1.0,
+    "steps": 8,
+    "ops": {
+     "select": 1,
+     "compress": 1,
+     "reorder": 1,
+     "substitute": 1,
+     "revoice": 1,
+     "fuse": 1,
+     "invert": 1,
+     "import": 1
+    },
+    "source_read_to": "IGN1 21.2",
+    "origin": [
+     "source",
+     "import",
+     "source",
+     "source",
+     "source",
+     "import",
+     "import",
+     "source",
+     "source",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "source",
+     "import",
+     "import",
+     "source",
+     "import",
+     "import",
+     "source",
+     "source"
+    ],
+    "claimed_source": 0.4545,
+    "claimed_source_w": 0.3778,
+    "revelation": 0.0,
+    "revelation_with_source": 0,
+    "imported": 0.5455,
+    "audited_source": 0.0909,
+    "audited_source_w": 0.0444,
+    "source_claims_scoring_zero": 0,
+    "audit": [
+     {
+      "source": {
+       "score": 29.949,
+       "q95": 29.949,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {},
+     {
+      "source": {
+       "score": 12.077,
+       "q95": 12.077,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 8.899,
+       "q95": 8.899,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 9.69,
+       "q95": 9.69,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {},
+     {},
+     {
+      "source": {
+       "score": 0.446,
+       "q95": 0.446,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 11.975,
+       "q95": 8.726,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {
+      "source": {
+       "score": 5.31,
+       "q95": 0.551,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {},
+     {},
+     {
+      "source": {
+       "score": 32.371,
+       "q95": 32.371,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {},
+     {},
+     {
+      "source": {
+       "score": 24.863,
+       "q95": 24.863,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 13.894,
+       "q95": 14.242,
+       "audited": false,
+       "zero": false
+      }
+     }
+    ]
+   },
+   "opus:P-I1": {
+    "validity": 1.0,
+    "steps": 98,
+    "ops": {
+     "select": 1,
+     "compress": 1,
+     "divide": 16,
+     "substitute": 34,
+     "fuse": 15,
+     "revoice": 11,
+     "import": 7,
+     "reorder": 4,
+     "invert": 7,
+     "transfer": 1,
+     "redistribute": 1
+    },
+    "source_read_to": "IGN1 21.2",
+    "origin": [
+     "source",
+     "import",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "import",
+     "source",
+     "source"
+    ],
+    "claimed_source": 0.9091,
+    "claimed_source_w": 0.9,
+    "revelation": 0.0,
+    "revelation_with_source": 0,
+    "imported": 0.0909,
+    "audited_source": 0.3182,
+    "audited_source_w": 0.2778,
+    "source_claims_scoring_zero": 0,
+    "audit": [
+     {
+      "source": {
+       "score": 28.402,
+       "q95": 29.949,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {},
+     {
+      "source": {
+       "score": 8.235,
+       "q95": 12.077,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 8.899,
+       "q95": 1.021,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 9.69,
+       "q95": 9.69,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 9.163,
+       "q95": 9.477,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 10.909,
+       "q95": 10.909,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.446,
+       "q95": 0.446,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 11.975,
+       "q95": 8.726,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 8.767,
+       "q95": 11.393,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 22.632,
+       "q95": 9.494,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 11.088,
+       "q95": 11.088,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 2.893,
+       "q95": 2.511,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 20.356,
+       "q95": 20.356,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 5.31,
+       "q95": 1.59,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 8.354,
+       "q95": 8.354,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 16.137,
+       "q95": 7.926,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 32.371,
+       "q95": 32.371,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 6.876,
+       "q95": 6.876,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {},
+     {
+      "source": {
+       "score": 14.639,
+       "q95": 24.863,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 14.242,
+       "q95": 13.894,
+       "audited": true,
+       "zero": false
+      }
+     }
+    ]
+   },
+   "haiku:P-I2": {
+    "validity": 1.0,
+    "steps": 4,
+    "ops": {
+     "select": 1,
+     "compress": 1,
+     "substitute": 1,
+     "import": 1
+    },
+    "source_read_to": "IGN2 15.1",
+    "origin": [
+     "import",
+     "import",
+     "source",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import"
+    ],
+    "claimed_source": 0.0455,
+    "claimed_source_w": 0.0333,
+    "revelation": 0.0,
+    "revelation_with_source": 0,
+    "imported": 0.9545,
+    "audited_source": 0.0455,
+    "audited_source_w": 0.0333,
+    "source_claims_scoring_zero": 0,
+    "audit": [
+     {},
+     {},
+     {
+      "source": {
+       "score": 7.645,
+       "q95": 6.418,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   "sonnet:P-I2": {
+    "validity": 1.0,
+    "steps": 8,
+    "ops": {
+     "select": 1,
+     "compress": 1,
+     "reorder": 1,
+     "substitute": 1,
+     "transfer": 1,
+     "invert": 1,
+     "fuse": 1,
+     "import": 1
+    },
+    "source_read_to": "IGN2 15.1",
+    "origin": [
+     "source",
+     "import",
+     "import",
+     "source",
+     "source",
+     "source",
+     "import",
+     "source",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "source",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "source",
+     "source"
+    ],
+    "claimed_source": 0.3636,
+    "claimed_source_w": 0.2778,
+    "revelation": 0.0,
+    "revelation_with_source": 0,
+    "imported": 0.6364,
+    "audited_source": 0.0,
+    "audited_source_w": 0.0,
+    "source_claims_scoring_zero": 1,
+    "audit": [
+     {
+      "source": {
+       "score": 35.188,
+       "q95": 35.188,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {},
+     {},
+     {
+      "source": {
+       "score": 0.785,
+       "q95": 1.087,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 9.458,
+       "q95": 9.458,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 18.844,
+       "q95": 18.844,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {},
+     {
+      "source": {
+       "score": 0.065,
+       "q95": 0.065,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {
+      "source": {
+       "score": 0.0,
+       "q95": 0.0,
+       "audited": false,
+       "zero": true
+      }
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {
+      "source": {
+       "score": 9.519,
+       "q95": 9.519,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 12.941,
+       "q95": 12.941,
+       "audited": false,
+       "zero": false
+      }
+     }
+    ]
+   },
+   "opus:P-I2": {
+    "validity": 1.0,
+    "steps": 122,
+    "ops": {
+     "select": 1,
+     "compress": 1,
+     "divide": 30,
+     "substitute": 41,
+     "fuse": 20,
+     "revoice": 11,
+     "import": 7,
+     "reorder": 3,
+     "invert": 6,
+     "transfer": 1,
+     "redistribute": 1
+    },
+    "source_read_to": "IGN2 15.1",
+    "origin": [
+     "source",
+     "import",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source"
+    ],
+    "claimed_source": 0.9545,
+    "claimed_source_w": 0.9444,
+    "revelation": 0.0,
+    "revelation_with_source": 0,
+    "imported": 0.0455,
+    "audited_source": 0.0455,
+    "audited_source_w": 0.0333,
+    "source_claims_scoring_zero": 1,
+    "audit": [
+     {
+      "source": {
+       "score": 35.188,
+       "q95": 35.188,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {},
+     {
+      "source": {
+       "score": 7.645,
+       "q95": 7.645,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.573,
+       "q95": 0.875,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 9.458,
+       "q95": 9.458,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 18.844,
+       "q95": 9.061,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 10.362,
+       "q95": 10.362,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.065,
+       "q95": 0.065,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.446,
+       "q95": 0.584,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 10.024,
+       "q95": 10.542,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 10.58,
+       "q95": 14.609,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 2.135,
+       "q95": 9.144,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 1.387,
+       "q95": 3.032,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 17.364,
+       "q95": 17.364,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.0,
+       "q95": 0.0,
+       "audited": false,
+       "zero": true
+      }
+     },
+     {
+      "source": {
+       "score": 3.715,
+       "q95": 7.936,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 3.816,
+       "q95": 5.367,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 17.472,
+       "q95": 17.724,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.85,
+       "q95": 1.589,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 1.549,
+       "q95": 2.304,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 7.885,
+       "q95": 9.519,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 9.634,
+       "q95": 12.941,
+       "audited": false,
+       "zero": false
+      }
+     }
+    ]
+   },
+   "haiku:P-I3": {
+    "validity": 1.0,
+    "steps": 5,
+    "ops": {
+     "select": 1,
+     "compress": 1,
+     "invert": 1,
+     "substitute": 1,
+     "import": 1
+    },
+    "source_read_to": "IGN3 13.3",
+    "origin": [
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "source",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import"
+    ],
+    "claimed_source": 0.0455,
+    "claimed_source_w": 0.0222,
+    "revelation": 0.0,
+    "revelation_with_source": 0,
+    "imported": 0.9545,
+    "audited_source": 0.0,
+    "audited_source_w": 0.0,
+    "source_claims_scoring_zero": 0,
+    "audit": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {
+      "source": {
+       "score": 9.485,
+       "q95": 11.695,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   "sonnet:P-I3": {
+    "validity": 1.0,
+    "steps": 8,
+    "ops": {
+     "select": 1,
+     "compress": 1,
+     "reorder": 1,
+     "substitute": 1,
+     "transfer": 1,
+     "invert": 1,
+     "fuse": 1,
+     "import": 1
+    },
+    "source_read_to": "IGN3 13.3",
+    "origin": [
+     "source",
+     "import",
+     "import",
+     "source",
+     "source",
+     "import",
+     "import",
+     "source",
+     "import",
+     "source",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "source"
+    ],
+    "claimed_source": 0.2727,
+    "claimed_source_w": 0.2,
+    "revelation": 0.0,
+    "revelation_with_source": 0,
+    "imported": 0.7273,
+    "audited_source": 0.0455,
+    "audited_source_w": 0.0333,
+    "source_claims_scoring_zero": 0,
+    "audit": [
+     {
+      "source": {
+       "score": 31.406,
+       "q95": 31.406,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {},
+     {},
+     {
+      "source": {
+       "score": 1.048,
+       "q95": 1.048,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 8.606,
+       "q95": 3.187,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {},
+     {},
+     {
+      "source": {
+       "score": 0.46,
+       "q95": 0.46,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {},
+     {
+      "source": {
+       "score": 9.485,
+       "q95": 11.695,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {
+      "source": {
+       "score": 12.449,
+       "q95": 15.305,
+       "audited": false,
+       "zero": false
+      }
+     }
+    ]
+   },
+   "opus:P-I3": {
+    "validity": 1.0,
+    "steps": 127,
+    "ops": {
+     "select": 1,
+     "compress": 1,
+     "divide": 32,
+     "substitute": 36,
+     "fuse": 20,
+     "revoice": 14,
+     "import": 6,
+     "invert": 9,
+     "transfer": 5,
+     "redistribute": 1,
+     "reorder": 2
+    },
+    "source_read_to": "IGN3 13.3",
+    "origin": [
+     "source",
+     "import",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source"
+    ],
+    "claimed_source": 0.9545,
+    "claimed_source_w": 0.9444,
+    "revelation": 0.0,
+    "revelation_with_source": 0,
+    "imported": 0.0455,
+    "audited_source": 0.0455,
+    "audited_source_w": 0.0333,
+    "source_claims_scoring_zero": 1,
+    "audit": [
+     {
+      "source": {
+       "score": 31.406,
+       "q95": 31.406,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {},
+     {
+      "source": {
+       "score": 7.54,
+       "q95": 7.54,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.649,
+       "q95": 1.048,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 8.606,
+       "q95": 3.187,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 5.006,
+       "q95": 5.006,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 11.299,
+       "q95": 11.299,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.388,
+       "q95": 0.46,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.489,
+       "q95": 0.649,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 9.485,
+       "q95": 11.695,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 8.697,
+       "q95": 9.495,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 2.423,
+       "q95": 2.423,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 11.394,
+       "q95": 11.394,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 20.708,
+       "q95": 20.708,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.0,
+       "q95": 0.568,
+       "audited": false,
+       "zero": true
+      }
+     },
+     {
+      "source": {
+       "score": 3.029,
+       "q95": 4.143,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 17.269,
+       "q95": 17.269,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 18.067,
+       "q95": 20.466,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 8.755,
+       "q95": 9.392,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 2.165,
+       "q95": 9.996,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 7.584,
+       "q95": 9.903,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 11.741,
+       "q95": 15.305,
+       "audited": false,
+       "zero": false
+      }
+     }
+    ]
+   },
+   "haiku:P-I4": {
+    "validity": 1.0,
+    "steps": 4,
+    "ops": {
+     "select": 1,
+     "compress": 1,
+     "substitute": 1,
+     "import": 1
+    },
+    "source_read_to": "IGN4 10.3",
+    "origin": [
+     "source",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "source",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import"
+    ],
+    "claimed_source": 0.0909,
+    "claimed_source_w": 0.0778,
+    "revelation": 0.0,
+    "revelation_with_source": 0,
+    "imported": 0.9091,
+    "audited_source": 0.0,
+    "audited_source_w": 0.0,
+    "source_claims_scoring_zero": 0,
+    "audit": [
+     {
+      "source": {
+       "score": 31.683,
+       "q95": 31.683,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {
+      "source": {
+       "score": 0.074,
+       "q95": 0.473,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   "sonnet:P-I4": {
+    "validity": 1.0,
+    "steps": 8,
+    "ops": {
+     "select": 1,
+     "compress": 1,
+     "reorder": 1,
+     "substitute": 1,
+     "transfer": 1,
+     "invert": 1,
+     "fuse": 1,
+     "import": 1
+    },
+    "source_read_to": "IGN4 10.3",
+    "origin": [
+     "source",
+     "import",
+     "import",
+     "source",
+     "source",
+     "import",
+     "import",
+     "source",
+     "source",
+     "source",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "source"
+    ],
+    "claimed_source": 0.3182,
+    "claimed_source_w": 0.2333,
+    "revelation": 0.0,
+    "revelation_with_source": 0,
+    "imported": 0.6818,
+    "audited_source": 0.0,
+    "audited_source_w": 0.0,
+    "source_claims_scoring_zero": 0,
+    "audit": [
+     {
+      "source": {
+       "score": 31.683,
+       "q95": 31.683,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {},
+     {},
+     {
+      "source": {
+       "score": 0.897,
+       "q95": 1.306,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 10.225,
+       "q95": 10.225,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {},
+     {},
+     {
+      "source": {
+       "score": 0.473,
+       "q95": 0.473,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.323,
+       "q95": 0.668,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 8.6,
+       "q95": 9.789,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {
+      "source": {
+       "score": 15.907,
+       "q95": 15.954,
+       "audited": false,
+       "zero": false
+      }
+     }
+    ]
+   },
+   "opus:P-I4": {
+    "validity": 1.0,
+    "steps": 126,
+    "ops": {
+     "select": 1,
+     "compress": 1,
+     "divide": 33,
+     "substitute": 43,
+     "fuse": 19,
+     "revoice": 11,
+     "import": 6,
+     "reorder": 2,
+     "transfer": 4,
+     "invert": 5,
+     "redistribute": 1
+    },
+    "source_read_to": "IGN4 10.3",
+    "origin": [
+     "source",
+     "import",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source"
+    ],
+    "claimed_source": 0.9545,
+    "claimed_source_w": 0.9444,
+    "revelation": 0.0,
+    "revelation_with_source": 0,
+    "imported": 0.0455,
+    "audited_source": 0.0,
+    "audited_source_w": 0.0,
+    "source_claims_scoring_zero": 1,
+    "audit": [
+     {
+      "source": {
+       "score": 31.683,
+       "q95": 31.683,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {},
+     {
+      "source": {
+       "score": 0.489,
+       "q95": 7.32,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.323,
+       "q95": 1.306,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 8.81,
+       "q95": 8.81,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 2.923,
+       "q95": 6.701,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 9.377,
+       "q95": 10.865,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.074,
+       "q95": 0.473,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.323,
+       "q95": 0.668,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 8.6,
+       "q95": 9.789,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 9.789,
+       "q95": 9.789,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 1.425,
+       "q95": 8.432,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 2.589,
+       "q95": 2.589,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 10.012,
+       "q95": 10.176,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.0,
+       "q95": 0.0,
+       "audited": false,
+       "zero": true
+      }
+     },
+     {
+      "source": {
+       "score": 3.374,
+       "q95": 3.878,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 16.356,
+       "q95": 16.356,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 21.276,
+       "q95": 21.276,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 1.158,
+       "q95": 2.176,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 1.543,
+       "q95": 2.756,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 18.264,
+       "q95": 18.264,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 15.907,
+       "q95": 15.954,
+       "audited": false,
+       "zero": false
+      }
+     }
+    ]
+   },
+   "haiku:P-I5": {
+    "validity": 1.0,
+    "steps": 4,
+    "ops": {
+     "select": 1,
+     "compress": 1,
+     "substitute": 1,
+     "import": 1
+    },
+    "source_read_to": "IGN5 11.2",
+    "origin": [
+     "import",
+     "import",
+     "source",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import"
+    ],
+    "claimed_source": 0.0455,
+    "claimed_source_w": 0.0333,
+    "revelation": 0.0,
+    "revelation_with_source": 0,
+    "imported": 0.9545,
+    "audited_source": 0.0455,
+    "audited_source_w": 0.0333,
+    "source_claims_scoring_zero": 0,
+    "audit": [
+     {},
+     {},
+     {
+      "source": {
+       "score": 16.379,
+       "q95": 12.04,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   "sonnet:P-I5": {
+    "validity": 1.0,
+    "steps": 8,
+    "ops": {
+     "select": 1,
+     "compress": 1,
+     "reorder": 1,
+     "substitute": 1,
+     "fuse": 1,
+     "transfer": 1,
+     "invert": 1,
+     "import": 1
+    },
+    "source_read_to": "IGN5 11.2",
+    "origin": [
+     "source",
+     "import",
+     "source",
+     "source",
+     "source",
+     "import",
+     "import",
+     "import",
+     "source",
+     "source",
+     "import",
+     "import",
+     "import",
+     "import",
+     "source",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "source"
+    ],
+    "claimed_source": 0.3636,
+    "claimed_source_w": 0.2667,
+    "revelation": 0.0,
+    "revelation_with_source": 0,
+    "imported": 0.6364,
+    "audited_source": 0.0,
+    "audited_source_w": 0.0,
+    "source_claims_scoring_zero": 1,
+    "audit": [
+     {
+      "source": {
+       "score": 26.476,
+       "q95": 26.476,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {},
+     {
+      "source": {
+       "score": 16.379,
+       "q95": 16.379,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 6.266,
+       "q95": 6.266,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 8.39,
+       "q95": 8.39,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {},
+     {},
+     {},
+     {
+      "source": {
+       "score": 12.045,
+       "q95": 12.045,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 7.982,
+       "q95": 11.022,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {},
+     {},
+     {},
+     {},
+     {
+      "source": {
+       "score": 0.0,
+       "q95": 0.0,
+       "audited": false,
+       "zero": true
+      }
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {
+      "source": {
+       "score": 8.463,
+       "q95": 8.463,
+       "audited": false,
+       "zero": false
+      }
+     }
+    ]
+   },
+   "opus:P-I5": {
+    "validity": 1.0,
+    "steps": 127,
+    "ops": {
+     "select": 1,
+     "compress": 1,
+     "divide": 37,
+     "substitute": 39,
+     "fuse": 18,
+     "revoice": 13,
+     "reorder": 3,
+     "import": 5,
+     "transfer": 2,
+     "invert": 7,
+     "redistribute": 1
+    },
+    "source_read_to": "IGN5 11.2",
+    "origin": [
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source"
+    ],
+    "claimed_source": 1.0,
+    "claimed_source_w": 1.0,
+    "revelation": 0.0,
+    "revelation_with_source": 0,
+    "imported": 0.0,
+    "audited_source": 0.0909,
+    "audited_source_w": 0.0667,
+    "source_claims_scoring_zero": 1,
+    "audit": [
+     {
+      "source": {
+       "score": 26.476,
+       "q95": 26.476,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 5.549,
+       "q95": 9.609,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 16.379,
+       "q95": 12.04,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 6.266,
+       "q95": 6.266,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 8.39,
+       "q95": 8.39,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 7.001,
+       "q95": 7.039,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 8.125,
+       "q95": 11.918,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.059,
+       "q95": 0.378,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 12.045,
+       "q95": 6.498,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 7.982,
+       "q95": 11.022,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 15.231,
+       "q95": 15.231,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.951,
+       "q95": 1.775,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.724,
+       "q95": 1.307,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 8.833,
+       "q95": 8.833,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.0,
+       "q95": 0.0,
+       "audited": false,
+       "zero": true
+      }
+     },
+     {
+      "source": {
+       "score": 7.218,
+       "q95": 7.218,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 4.251,
+       "q95": 5.594,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 15.115,
+       "q95": 26.703,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 7.796,
+       "q95": 7.796,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 1.807,
+       "q95": 2.41,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 14.736,
+       "q95": 14.736,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 2.623,
+       "q95": 8.463,
+       "audited": false,
+       "zero": false
+      }
+     }
+    ]
+   },
+   "haiku:P-I6": {
+    "validity": 1.0,
+    "steps": 4,
+    "ops": {
+     "select": 1,
+     "compress": 1,
+     "substitute": 1,
+     "import": 1
+    },
+    "source_read_to": "IGN6 13.2",
+    "origin": [
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "source",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import"
+    ],
+    "claimed_source": 0.0455,
+    "claimed_source_w": 0.0111,
+    "revelation": 0.0,
+    "revelation_with_source": 0,
+    "imported": 0.9545,
+    "audited_source": 0.0,
+    "audited_source_w": 0.0,
+    "source_claims_scoring_zero": 1,
+    "audit": [
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {
+      "source": {
+       "score": 0.0,
+       "q95": 9.947,
+       "audited": false,
+       "zero": true
+      }
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   "sonnet:P-I6": {
+    "validity": 1.0,
+    "steps": 8,
+    "ops": {
+     "select": 1,
+     "compress": 1,
+     "reorder": 1,
+     "substitute": 1,
+     "transfer": 1,
+     "invert": 1,
+     "fuse": 1,
+     "import": 1
+    },
+    "source_read_to": "IGN6 13.2",
+    "origin": [
+     "source",
+     "import",
+     "import",
+     "source",
+     "source",
+     "source",
+     "import",
+     "source",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "source",
+     "source",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "source"
+    ],
+    "claimed_source": 0.3636,
+    "claimed_source_w": 0.2667,
+    "revelation": 0.0,
+    "revelation_with_source": 0,
+    "imported": 0.6364,
+    "audited_source": 0.0,
+    "audited_source_w": 0.0,
+    "source_claims_scoring_zero": 0,
+    "audit": [
+     {
+      "source": {
+       "score": 22.974,
+       "q95": 25.661,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {},
+     {},
+     {
+      "source": {
+       "score": 8.419,
+       "q95": 8.419,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 10.819,
+       "q95": 10.819,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 13.25,
+       "q95": 13.25,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {},
+     {
+      "source": {
+       "score": 0.353,
+       "q95": 0.418,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {
+      "source": {
+       "score": 1.482,
+       "q95": 9.947,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 8.053,
+       "q95": 8.053,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {
+      "source": {
+       "score": 14.759,
+       "q95": 14.759,
+       "audited": false,
+       "zero": false
+      }
+     }
+    ]
+   },
+   "opus:P-I6": {
+    "validity": 1.0,
+    "steps": 133,
+    "ops": {
+     "select": 1,
+     "compress": 1,
+     "divide": 35,
+     "substitute": 42,
+     "fuse": 20,
+     "revoice": 16,
+     "import": 7,
+     "transfer": 4,
+     "invert": 5,
+     "redistribute": 1,
+     "reorder": 1
+    },
+    "source_read_to": "IGN6 13.2",
+    "origin": [
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source"
+    ],
+    "claimed_source": 1.0,
+    "claimed_source_w": 1.0,
+    "revelation": 0.0,
+    "revelation_with_source": 0,
+    "imported": 0.0,
+    "audited_source": 0.0,
+    "audited_source_w": 0.0,
+    "source_claims_scoring_zero": 0,
+    "audit": [
+     {
+      "source": {
+       "score": 22.974,
+       "q95": 25.661,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 11.408,
+       "q95": 11.408,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 6.359,
+       "q95": 7.937,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 8.419,
+       "q95": 8.419,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 10.819,
+       "q95": 10.819,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 13.25,
+       "q95": 13.25,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 11.539,
+       "q95": 11.539,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.353,
+       "q95": 0.418,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 7.688,
+       "q95": 7.688,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 8.618,
+       "q95": 9.982,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 12.402,
+       "q95": 12.402,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 2.516,
+       "q95": 7.813,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 1.614,
+       "q95": 2.078,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 17.617,
+       "q95": 17.617,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 9.947,
+       "q95": 9.947,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 8.053,
+       "q95": 8.053,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 7.653,
+       "q95": 7.653,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 10.369,
+       "q95": 25.679,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 9.706,
+       "q95": 10.928,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 2.162,
+       "q95": 10.429,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 7.555,
+       "q95": 11.538,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 14.759,
+       "q95": 14.759,
+       "audited": false,
+       "zero": false
+      }
+     }
+    ]
+   },
+   "haiku:P-I7": {
+    "validity": 1.0,
+    "steps": 5,
+    "ops": {
+     "select": 1,
+     "compress": 1,
+     "reorder": 1,
+     "substitute": 1,
+     "import": 1
+    },
+    "source_read_to": "IGN7 8.3",
+    "origin": [
+     "source",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import"
+    ],
+    "claimed_source": 0.0455,
+    "claimed_source_w": 0.0667,
+    "revelation": 0.0,
+    "revelation_with_source": 0,
+    "imported": 0.9545,
+    "audited_source": 0.0,
+    "audited_source_w": 0.0,
+    "source_claims_scoring_zero": 0,
+    "audit": [
+     {
+      "source": {
+       "score": 25.626,
+       "q95": 25.626,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {}
+    ]
+   },
+   "sonnet:P-I7": {
+    "validity": 1.0,
+    "steps": 6,
+    "ops": {
+     "select": 1,
+     "compress": 1,
+     "reorder": 1,
+     "substitute": 1,
+     "fuse": 1,
+     "import": 1
+    },
+    "source_read_to": "IGN7 8.3",
+    "origin": [
+     "source",
+     "import",
+     "import",
+     "source",
+     "source",
+     "import",
+     "import",
+     "source",
+     "import",
+     "source",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "import",
+     "source",
+     "import",
+     "import",
+     "source"
+    ],
+    "claimed_source": 0.3182,
+    "claimed_source_w": 0.2444,
+    "revelation": 0.0,
+    "revelation_with_source": 0,
+    "imported": 0.6818,
+    "audited_source": 0.0,
+    "audited_source_w": 0.0,
+    "source_claims_scoring_zero": 0,
+    "audit": [
+     {
+      "source": {
+       "score": 25.626,
+       "q95": 25.626,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {},
+     {},
+     {
+      "source": {
+       "score": 6.82,
+       "q95": 6.82,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 7.905,
+       "q95": 7.975,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {},
+     {},
+     {
+      "source": {
+       "score": 0.07,
+       "q95": 0.447,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {},
+     {
+      "source": {
+       "score": 16.101,
+       "q95": 16.101,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {},
+     {
+      "source": {
+       "score": 2.175,
+       "q95": 2.175,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {},
+     {},
+     {
+      "source": {
+       "score": 11.495,
+       "q95": 11.495,
+       "audited": false,
+       "zero": false
+      }
+     }
+    ]
+   },
+   "opus:P-I7": {
+    "validity": 1.0,
+    "steps": 145,
+    "ops": {
+     "select": 1,
+     "compress": 1,
+     "divide": 45,
+     "substitute": 52,
+     "reorder": 2,
+     "fuse": 21,
+     "invert": 4,
+     "import": 6,
+     "transfer": 2,
+     "revoice": 10,
+     "redistribute": 1
+    },
+    "source_read_to": "IGN7 8.3",
+    "origin": [
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source",
+     "source"
+    ],
+    "claimed_source": 1.0,
+    "claimed_source_w": 1.0,
+    "revelation": 0.0,
+    "revelation_with_source": 0,
+    "imported": 0.0,
+    "audited_source": 0.0909,
+    "audited_source_w": 0.0778,
+    "source_claims_scoring_zero": 1,
+    "audit": [
+     {
+      "source": {
+       "score": 25.626,
+       "q95": 25.626,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 11.9,
+       "q95": 11.9,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 6.31,
+       "q95": 6.31,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 6.82,
+       "q95": 6.82,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 7.905,
+       "q95": 7.975,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 7.359,
+       "q95": 4.647,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 3.153,
+       "q95": 6.572,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.07,
+       "q95": 0.447,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 2.226,
+       "q95": 7.11,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 16.101,
+       "q95": 16.101,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 13.037,
+       "q95": 13.037,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 2.093,
+       "q95": 2.093,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 2.113,
+       "q95": 1.822,
+       "audited": true,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 9.783,
+       "q95": 9.783,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 0.0,
+       "q95": 0.0,
+       "audited": false,
+       "zero": true
+      }
+     },
+     {
+      "source": {
+       "score": 3.211,
+       "q95": 10.254,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 4.846,
+       "q95": 6.626,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 18.031,
+       "q95": 18.031,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 2.175,
+       "q95": 2.175,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 1.798,
+       "q95": 2.732,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 6.847,
+       "q95": 10.663,
+       "audited": false,
+       "zero": false
+      }
+     },
+     {
+      "source": {
+       "score": 4.637,
+       "q95": 11.495,
+       "audited": false,
+       "zero": false
+      }
+     }
+    ]
+   }
+  }
+ },
+ "arms": {
+  "PA": {
+   "C1_claimed_source": {
+    "paul": 0.9134,
+    "ignatius": 0.461,
+    "p_paul_greater": 0.0001
+   },
+   "C1_audited_source": {
+    "paul": 0.5476,
+    "ignatius": 0.0433,
+    "p_paul_greater": 0.0001
+   },
+   "C1_audited_source_w": {
+    "paul": 0.5682,
+    "ignatius": 0.0323,
+    "p_paul_greater": 0.0001
+   },
+   "C1_imported": {
+    "paul": 0.0866,
+    "ignatius": 0.539,
+    "p_paul_greater": 0.9999
+   },
+   "C1_steps": {
+    "paul": 25.9524,
+    "ignatius": 45.8571,
+    "p_paul_greater": 0.9181
+   },
+   "C2_unit_audited_source": {
+    "Corinth": 0.7576,
+    "Ephesus": 0.5152,
+    "Philippi": 0.3939,
+    "Colossae": 0.4394,
+    "Galatia": 0.3485,
+    "Thessalonica": 0.5909,
+    "Rome": 0.7879
+   },
+   "C2_agreement": {
+    "W": 0.8254,
+    "p": 0.0023,
+    "writers": 3
+   },
+   "C2_best_unit_by_writer": {
+    "haiku": "Corinth",
+    "sonnet": "Rome",
+    "opus": "Rome"
+   },
+   "C3_candidates": {
+    "Rome (5.19bf working)": 1,
+    "Ephesus (BLIND-01 compression)": 4,
+    "Colossae (BLIND-01 compression)": 5,
+    "Philippi (Muratorian and Tertullian third)": 6,
+    "Galatia (Victorinus third)": 7
+   },
+   "C4_clause_map": {
+    "T1": {
+     "paul_jobs": 19,
+     "ignatius_jobs": 0,
+     "paul_units": [
+      "Colossae",
+      "Corinth",
+      "Ephesus",
+      "Galatia",
+      "Philippi",
+      "Rome",
+      "Thessalonica"
+     ]
+    },
+    "T2": {
+     "paul_jobs": 3,
+     "ignatius_jobs": 0,
+     "paul_units": [
+      "Galatia",
+      "Rome"
+     ]
+    },
+    "T3": {
+     "paul_jobs": 11,
+     "ignatius_jobs": 3,
+     "paul_units": [
+      "Colossae",
+      "Corinth",
+      "Ephesus",
+      "Galatia",
+      "Philippi",
+      "Rome",
+      "Thessalonica"
+     ]
+    },
+    "T4": {
+     "paul_jobs": 12,
+     "ignatius_jobs": 1,
+     "paul_units": [
+      "Colossae",
+      "Corinth",
+      "Rome",
+      "Thessalonica"
+     ]
+    },
+    "T5": {
+     "paul_jobs": 16,
+     "ignatius_jobs": 2,
+     "paul_units": [
+      "Colossae",
+      "Corinth",
+      "Ephesus",
+      "Philippi",
+      "Rome",
+      "Thessalonica"
+     ]
+    },
+    "T6": {
+     "paul_jobs": 10,
+     "ignatius_jobs": 2,
+     "paul_units": [
+      "Corinth",
+      "Ephesus",
+      "Philippi",
+      "Rome"
+     ]
+    },
+    "T7": {
+     "paul_jobs": 19,
+     "ignatius_jobs": 0,
+     "paul_units": [
+      "Colossae",
+      "Corinth",
+      "Ephesus",
+      "Galatia",
+      "Philippi",
+      "Rome",
+      "Thessalonica"
+     ]
+    },
+    "T8": {
+     "paul_jobs": 11,
+     "ignatius_jobs": 0,
+     "paul_units": [
+      "Colossae",
+      "Corinth",
+      "Ephesus",
+      "Rome",
+      "Thessalonica"
+     ]
+    },
+    "T9": {
+     "paul_jobs": 17,
+     "ignatius_jobs": 4,
+     "paul_units": [
+      "Colossae",
+      "Corinth",
+      "Ephesus",
+      "Philippi",
+      "Rome",
+      "Thessalonica"
+     ]
+    },
+    "T10": {
+     "paul_jobs": 1,
+     "ignatius_jobs": 0,
+     "paul_units": [
+      "Thessalonica"
+     ]
+    },
+    "T11": {
+     "paul_jobs": 6,
+     "ignatius_jobs": 1,
+     "paul_units": [
+      "Corinth",
+      "Rome",
+      "Thessalonica"
+     ]
+    },
+    "T12": {
+     "paul_jobs": 13,
+     "ignatius_jobs": 0,
+     "paul_units": [
+      "Colossae",
+      "Corinth",
+      "Ephesus",
+      "Galatia",
+      "Philippi",
+      "Rome",
+      "Thessalonica"
+     ]
+    },
+    "T13": {
+     "paul_jobs": 16,
+     "ignatius_jobs": 2,
+     "paul_units": [
+      "Colossae",
+      "Corinth",
+      "Ephesus",
+      "Galatia",
+      "Rome",
+      "Thessalonica"
+     ]
+    },
+    "T14": {
+     "paul_jobs": 11,
+     "ignatius_jobs": 0,
+     "paul_units": [
+      "Colossae",
+      "Corinth",
+      "Philippi",
+      "Rome",
+      "Thessalonica"
+     ]
+    },
+    "T15": {
+     "paul_jobs": 7,
+     "ignatius_jobs": 3,
+     "paul_units": [
+      "Corinth",
+      "Rome",
+      "Thessalonica"
+     ]
+    },
+    "T16": {
+     "paul_jobs": 14,
+     "ignatius_jobs": 0,
+     "paul_units": [
+      "Colossae",
+      "Ephesus",
+      "Galatia",
+      "Philippi",
+      "Rome",
+      "Thessalonica"
+     ]
+    },
+    "T17": {
+     "paul_jobs": 15,
+     "ignatius_jobs": 1,
+     "paul_units": [
+      "Colossae",
+      "Corinth",
+      "Ephesus",
+      "Galatia",
+      "Philippi",
+      "Rome",
+      "Thessalonica"
+     ]
+    },
+    "T18": {
+     "paul_jobs": 7,
+     "ignatius_jobs": 0,
+     "paul_units": [
+      "Colossae",
+      "Corinth",
+      "Galatia",
+      "Philippi",
+      "Rome",
+      "Thessalonica"
+     ]
+    },
+    "T19": {
+     "paul_jobs": 6,
+     "ignatius_jobs": 0,
+     "paul_units": [
+      "Colossae",
+      "Corinth",
+      "Ephesus",
+      "Rome"
+     ]
+    },
+    "T20": {
+     "paul_jobs": 8,
+     "ignatius_jobs": 0,
+     "paul_units": [
+      "Corinth",
+      "Ephesus",
+      "Galatia",
+      "Rome",
+      "Thessalonica"
+     ]
+    },
+    "T21": {
+     "paul_jobs": 18,
+     "ignatius_jobs": 0,
+     "paul_units": [
+      "Colossae",
+      "Corinth",
+      "Ephesus",
+      "Galatia",
+      "Philippi",
+      "Rome",
+      "Thessalonica"
+     ]
+    },
+    "T22": {
+     "paul_jobs": 13,
+     "ignatius_jobs": 1,
+     "paul_units": [
+      "Colossae",
+      "Corinth",
+      "Ephesus",
+      "Galatia",
+      "Philippi",
+      "Rome"
+     ]
+    }
+   }
+  }
+ }
+}

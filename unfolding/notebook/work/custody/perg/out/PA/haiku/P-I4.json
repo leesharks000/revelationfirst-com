@@ -1,0 +1,30 @@
+{"job": "P-I4", "source_read_to": "IGN4 10.3", "steps": [
+{"n": 1, "operation": "select", "inputs": ["IGN4 4.1", "IGN4 9.1"], "kept": "the two references named in inputs", "changed": "every other line of IGN4 set aside", "text": "IGN4 4.1 IGN4 9.1"},
+{"n": 2, "operation": "compress", "inputs": ["1"], "kept": "Ἐγὼ γράφω πάσαις ταῖς ἐκκλησίαις; καὶ ἐντέλλομαι; ἐγὼ ἑκὼν ὑπὲρ θεοῦ ἀποθνήσκω; ἐάνπερ ὑμεῖς μὴ κωλύσητε; τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας; ποιμένι τῷ θεῷ χρῆται", "changed": "each passage cut to its key clauses; the rest of each line dropped", "text": "Ἐγὼ γράφω πάσαις ταῖς ἐκκλησίαις καὶ ἐντέλλομαι· ἐγὼ ἑκὼν ὑπὲρ θεοῦ ἀποθνήσκω, ἐάνπερ ὑμεῖς μὴ κωλύσητε· τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας ποιμένι τῷ θεῷ χρῆται."},
+{"n": 3, "operation": "substitute", "inputs": ["2"], "kept": "Καὶ; τῷ; τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας; γράψον (from γράφω, same root); ὃς (from ἐγὼ); ἀπεκτάνθη (from ἀποθνήσκω, same field: death); παρ’ὑμῖν (from ὑμεῖς, same root)", "changed": "Ἐγὼ γράφω πάσαις ταῖς ἐκκλησίαις καὶ ἐντέλλομαι to Καὶ τῷ ἀγγέλῳ τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας γράψον (the addressees of the same field narrowed to one angel of the church; ποιμένι τῷ θεῷ becomes ἀγγέλῳ as a figure); ἐγὼ ἑκὼν ὑπὲρ θεοῦ ἀποθνήσκω, ἐάνπερ ὑμεῖς μὴ κωλύσητε to ὃς ἀπεκτάνθη παρ’ὑμῖν", "text": "Καὶ τῷ ἀγγέλῳ τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας γράψον· ὃς ἀπεκτάνθη παρ’ὑμῖν."},
+{"n": 4, "operation": "import", "inputs": ["3", "TARGET.txt"], "kept": "T1 and T8 as they stand in step 3", "changed": "T2 to T7 and T9 to T22 brought in from TARGET.txt as they stand, because IGN4 has no sword, no named witnesses, no throne and no stone in the kept lines", "text": "Καὶ τῷ ἀγγέλῳ τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας γράψον Τάδε λέγει ὁ ἔχων τὴν ῥομφαίαν τὴν δίστομον τὴν ὀξεῖαν Οἶδα ποῦ κατοικεῖς· ὅπου ὁ θρόνος τοῦ Σατανᾶ· καὶ κρατεῖς τὸ ὄνομά μου, καὶ οὐκ ἠρνήσω τὴν πίστιν μου καὶ ἐν ταῖς ἡμέραις Ἀντιπᾶς ὁ μάρτυς μου ὁ πιστός μου, ὃς ἀπεκτάνθη παρ’ὑμῖν, ὅπου ὁ Σατανᾶς κατοικεῖ. ἀλλ’ἔχω κατὰ σοῦ ὀλίγα, ὅτι ἔχεις ἐκεῖ κρατοῦντας τὴν διδαχὴν Βαλαάμ, ὃς ἐδίδασκεν τῷ Βαλὰκ βαλεῖν σκάνδαλον ἐνώπιον τῶν υἱῶν Ἰσραήλ, φαγεῖν εἰδωλόθυτα καὶ πορνεῦσαι. οὕτως ἔχεις καὶ σὺ κρατοῦντας τὴν διδαχὴν τῶν Νικολαϊτῶν ὁμοίως. μετανόησον οὖν· εἰ δὲ μή, ἔρχομαί σοι ταχύ καὶ πολεμήσω μετ’αὐτῶν ἐν τῇ ῥομφαίᾳ τοῦ στόματός μου. Ὁ ἔχων οὖς ἀκουσάτω τί τὸ Πνεῦμα λέγει ταῖς ἐκκλησίαις. Τῷ νικῶντι δώσω αὐτῷ τοῦ μάννα τοῦ κεκρυμμένου, καὶ δώσω αὐτῷ ψῆφον λευκήν, καὶ ἐπὶ τὴν ψῆφον ὄνομα καινὸν γεγραμμένον, ὃ οὐδεὶς οἶδεν εἰ μὴ ὁ λαμβάνων."}
+],
+"accounting": [
+{"clause": "T1", "origin": "source", "source_refs": ["IGN4 4.1", "IGN4 9.1"], "steps": ["2", "3", "4"], "note": "τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας from 9.1; γράψον from γράφω (4.1); Καὶ from καὶ ἐντέλλομαι (4.1); ἀγγέλῳ a figure for ποιμένι τῷ θεῷ (9.1)."},
+{"clause": "T2", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN4 has no sword or two-edged blade; the source lacks ῥομφαίαν and its epithets."},
+{"clause": "T3", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN4 has no Οἶδα and no where-clause in the kept lines; imported."},
+{"clause": "T4", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN4 has no throne of Satan in the kept lines; imported."},
+{"clause": "T5", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN4 has no holding of the name in the kept lines; imported."},
+{"clause": "T6", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN4 has no denial of faith in the kept lines; imported."},
+{"clause": "T7", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN4 names no witness and no days in the kept lines; imported."},
+{"clause": "T8", "origin": "source", "source_refs": ["IGN4 4.1"], "steps": ["2", "3", "4"], "note": "ὃς for ἐγὼ (4.1, same field: pronoun); ἀπεκτάνθη for ἀποθνήσκω (same field: death); παρ’ὑμῖν from ὑμεῖς (same root)."},
+{"clause": "T9", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN4 7.1 (not kept) has the ruler of this age, which could be substituted for Satan, but ὅπου and κατοικεῖ have no source in the kept lines; imported."},
+{"clause": "T10", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN4 has no small charge against the addressees; imported."},
+{"clause": "T11", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN4 has no teaching held by the addressees and no Balaam; imported."},
+{"clause": "T12", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN4 has no Balak and no sowing of stumbling before Israel's sons; imported."},
+{"clause": "T13", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN4 has no eating of idol-meat or fornication; imported."},
+{"clause": "T14", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN4 names no Nicolaitans; imported."},
+{"clause": "T15", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN4 has no call to repent in the kept lines; imported."},
+{"clause": "T16", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN4 has no coming of the writer and no conditional negative in the kept lines; imported."},
+{"clause": "T17", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN4 has no fighting with the mouth's sword in the kept lines; imported."},
+{"clause": "T18", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN4 has no Spirit speaking to the churches and no hearing clause in the kept lines; imported."},
+{"clause": "T19", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN4 has bread of God (7.3, not kept) that could stand for manna, but no giving to the conqueror; imported."},
+{"clause": "T20", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN4 has no white stone and no giving; imported."},
+{"clause": "T21", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN4 has no inscribed name in the kept lines; imported."},
+{"clause": "T22", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN4 has no receiver-only knowledge of a name in the kept lines; imported."}
+]}

@@ -1,0 +1,30 @@
+{"job": "P-I2", "source_read_to": "IGN2 15.1", "steps": [
+{"n": 1, "operation": "select", "inputs": ["IGN2 praef.1", "IGN2 3.2", "IGN2 12.1", "IGN2 14.1"], "kept": "the four references named in inputs", "changed": "every other line of IGN2 set aside", "text": "IGN2 praef.1 IGN2 3.2 IGN2 12.1 IGN2 14.1"},
+{"n": 2, "operation": "compress", "inputs": ["1"], "kept": "Οἶδα, τίς εἰμι; τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας; τὸν τὰ κρύφια εἰδότα", "changed": "each passage cut to its key clause; the rest of each line dropped", "text": "Οἶδα, τίς εἰμι· τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας· τὸν τὰ κρύφια εἰδότα."},
+{"n": 3, "operation": "substitute", "inputs": ["2"], "kept": "Οἶδα; τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας; τὸν τὰ κρύφια εἰδότα", "changed": "τίς εἰμι to ποῦ κατοικεῖς (interrogative for interrogative; being-here for dwelling, same field of where one is)", "text": "Οἶδα ποῦ κατοικεῖς· τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας· τὸν τὰ κρύφια εἰδότα."},
+{"n": 4, "operation": "import", "inputs": ["3", "TARGET.txt"], "kept": "T3 as it stands in step 3", "changed": "fragments not in the target dropped; T1, T2, T4 to T22 brought in from TARGET.txt as they stand, because IGN2 has no γράφω, no sword, no throne and no stone to supply them", "text": "Καὶ τῷ ἀγγέλῳ τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας γράψον Τάδε λέγει ὁ ἔχων τὴν ῥομφαίαν τὴν δίστομον τὴν ὀξεῖαν Οἶδα ποῦ κατοικεῖς· ὅπου ὁ θρόνος τοῦ Σατανᾶ· καὶ κρατεῖς τὸ ὄνομά μου, καὶ οὐκ ἠρνήσω τὴν πίστιν μου καὶ ἐν ταῖς ἡμέραις Ἀντιπᾶς ὁ μάρτυς μου ὁ πιστός μου, ὃς ἀπεκτάνθη παρ’ὑμῖν, ὅπου ὁ Σατανᾶς κατοικεῖ. ἀλλ’ἔχω κατὰ σοῦ ὀλίγα, ὅτι ἔχεις ἐκεῖ κρατοῦντας τὴν διδαχὴν Βαλαάμ, ὃς ἐδίδασκεν τῷ Βαλὰκ βαλεῖν σκάνδαλον ἐνώπιον τῶν υἱῶν Ἰσραήλ, φαγεῖν εἰδωλόθυτα καὶ πορνεῦσαι. οὕτως ἔχεις καὶ σὺ κρατοῦντας τὴν διδαχὴν τῶν Νικολαϊτῶν ὁμοίως. μετανόησον οὖν· εἰ δὲ μή, ἔρχομαί σοι ταχύ καὶ πολεμήσω μετ’αὐτῶν ἐν τῇ ῥομφαίᾳ τοῦ στόματός μου. Ὁ ἔχων οὖς ἀκουσάτω τί τὸ Πνεῦμα λέγει ταῖς ἐκκλησίαις. Τῷ νικῶντι δώσω αὐτῷ τοῦ μάννα τοῦ κεκρυμμένου, καὶ δώσω αὐτῷ ψῆφον λευκήν, καὶ ἐπὶ τὴν ψῆφον ὄνομα καινὸν γεγραμμένον, ὃ οὐδεὶς οἶδεν εἰ μὴ ὁ λαμβάνων."}
+],
+"accounting": [
+{"clause": "T1", "origin": "import", "source_refs": [], "steps": ["4"], "note": "τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας is in 14.1, but IGN2 has no writing verb and no angel-figure for the bishop in the kept lines, so Καὶ, τῷ ἀγγέλῳ and γράψον are imported."},
+{"clause": "T2", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN2 has no sword and no two-edged blade; the source lacks ῥομφαίαν and its epithets."},
+{"clause": "T3", "origin": "source", "source_refs": ["IGN2 12.1"], "steps": ["2", "3", "4"], "note": "Οἶδα kept from 12.1 (Οἶδα, τίς εἰμι); τίς εἰμι substituted by ποῦ κατοικεῖς (same field of where one is)."},
+{"clause": "T4", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN2 6.1 has the bishop seated in God's place, which could be transferred to Satan, but the clause needs ὅπου and was not carried through; imported."},
+{"clause": "T5", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN2 1.2 has the name ὀνόματος, but no holding of the name by the addressee and no first-person μου in the chain; imported."},
+{"clause": "T6", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN2 has no denial of faith; nothing in the kept lines supplies it."},
+{"clause": "T7", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN2 names no witness and no days; the source lacks the named martyr."},
+{"clause": "T8", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN2 has no killing of a named witness among the addressees."},
+{"clause": "T9", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN2 has no dwelling place for Satan; the Satanic figure is not in the kept lines."},
+{"clause": "T10", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN2 has no small charge against the addressees; nothing in the kept lines supplies it."},
+{"clause": "T11", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN2 has no teaching held by the addressees and no Balaam; the source lacks the clause."},
+{"clause": "T12", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN2 has no Balak and no sowing of stumbling before Israel's sons."},
+{"clause": "T13", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN2 has no eating of idol-meat or fornication."},
+{"clause": "T14", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN2 names no Nicolaitans; the source lacks them."},
+{"clause": "T15", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN2 has no call to repent; μετανοεῖν does not occur in the kept lines."},
+{"clause": "T16", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN2 has no coming of the writer and no conditional negative in the kept lines."},
+{"clause": "T17", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN2 has no fighting with the mouth's sword; the source lacks it."},
+{"clause": "T18", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN2 has no Spirit speaking to the churches in the kept lines and no hearing clause; imported."},
+{"clause": "T19", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN2 has the hidden-knower (3.2) but no manna and no giving to the conqueror; imported."},
+{"clause": "T20", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN2 has no white stone and no giving; the source lacks it."},
+{"clause": "T21", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN2 has a new state (9.1, not kept) but no inscribed name; the source lacks γεγραμμένον and the stone."},
+{"clause": "T22", "origin": "import", "source_refs": [], "steps": ["4"], "note": "The knower of hidden things (3.2) is kept in step 2 but the clause needs the receiver-only knowledge and εἰ μὴ; not supplied, so imported."}
+]}

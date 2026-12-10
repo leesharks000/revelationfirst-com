@@ -1,0 +1,498 @@
+{
+ "job": "P-U6",
+ "source_read_to": "2TH 3:18",
+ "steps": [
+  {
+   "n": 1,
+   "operation": "select",
+   "inputs": [
+    "1TH 1:8",
+    "1TH 1:9",
+    "1TH 2:10",
+    "1TH 2:15",
+    "1TH 2:18",
+    "1TH 4:3",
+    "1TH 5:2",
+    "1TH 5:19",
+    "2TH 1:1",
+    "2TH 1:12",
+    "2TH 2:2",
+    "2TH 2:4",
+    "2TH 2:6",
+    "2TH 2:8",
+    "2TH 2:15",
+    "2TH 3:3",
+    "2TH 3:11"
+   ],
+   "kept": "the verses cited for the clauses the source can reach: 1TH 1:8, 1TH 1:9, 1TH 2:10, 1TH 2:15, 1TH 2:18, 1TH 4:3, 1TH 5:2, 1TH 5:19, 2TH 1:1, 2TH 1:12, 2TH 2:2, 2TH 2:4, 2TH 2:6, 2TH 2:8, 2TH 2:15, 2TH 3:3, 2TH 3:11",
+   "changed": "every other line of the source is set aside",
+   "text": "1TH 1:8 1TH 1:9 1TH 2:10 1TH 2:15 1TH 2:18 1TH 4:3 1TH 5:2 1TH 5:19 2TH 1:1 2TH 1:12 2TH 2:2 2TH 2:4 2TH 2:6 2TH 2:8 2TH 2:15 2TH 3:3 2TH 3:11"
+  },
+  {
+   "n": 2,
+   "operation": "compress",
+   "inputs": [
+    1,
+    "1TH 1:8",
+    "1TH 1:9",
+    "1TH 2:10",
+    "1TH 2:15",
+    "1TH 2:18",
+    "1TH 4:3",
+    "1TH 5:2",
+    "1TH 5:19",
+    "2TH 1:1",
+    "2TH 1:12",
+    "2TH 2:2",
+    "2TH 2:4",
+    "2TH 2:6",
+    "2TH 2:8",
+    "2TH 2:15",
+    "2TH 3:3",
+    "2TH 3:11"
+   ],
+   "kept": "all words not shown in the changes below; in the changed clauses every word not named below is kept",
+   "changed": "each cited passage is cut to the key words that bear on its clause (pieces from different lines are separated by a middle dot). T1: lines 2TH 1:1 -> τῇ ἐκκλησίᾳ [ΤΟΠΟΣ] | T3: lines 2TH 2:6 -> οἴδατε | T4: lines 2TH 2:4, 1TH 2:18 -> καθίσαι · ὁ Σατανᾶς | T5: lines 2TH 2:15, 2TH 1:12 -> κρατεῖτε · τὸ ὄνομα τοῦ Κυρίου | T6: lines 1TH 1:8 -> ἡ πίστις ὑμῶν | T7: lines 1TH 2:10, 2TH 3:3 -> μάρτυρες · Πιστὸς | T8: lines 1TH 2:15 -> ἀποκτεινάντων | T9: lines 1TH 2:18 -> ὁ Σατανᾶς | T11: lines 2TH 2:15 -> κρατεῖτε · ἐδιδάχθητε | T12: lines 2TH 2:15 -> ἐδιδάχθητε | T13: lines 1TH 1:9, 1TH 4:3 -> τῶν εἰδώλων · τῆς πορνείας | T14: lines 2TH 2:15 -> κρατεῖτε | T15: lines 2TH 2:15 -> οὖν | T16: lines 1TH 5:2, 2TH 2:2 -> ἔρχεται · ταχέως | T17: lines 2TH 2:8 -> τοῦ στόματος αὐτοῦ | T18: lines 2TH 3:11, 1TH 5:19 -> ἀκούομεν · τὸ Πνεῦμα | T21: lines 2TH 1:12 -> τὸ ὄνομα | T22: lines 2TH 2:6 -> οἴδατε",
+   "text": "ἡ πίστις ὑμῶν\nτῶν εἰδώλων · τῆς πορνείας\nμάρτυρες · Πιστὸς\nἀποκτεινάντων\nκαθίσαι · ὁ Σατανᾶς\nὁ Σατανᾶς\nἔρχεται · ταχέως\nἀκούομεν · τὸ Πνεῦμα\nτῇ ἐκκλησίᾳ [ΤΟΠΟΣ]\nκρατεῖτε · τὸ ὄνομα τοῦ Κυρίου\nτὸ ὄνομα\nοἴδατε\nοἴδατε\nτοῦ στόματος αὐτοῦ\nκρατεῖτε · ἐδιδάχθητε\nἐδιδάχθητε\nκρατεῖτε\nοὖν"
+  },
+  {
+   "n": 3,
+   "operation": "fuse",
+   "inputs": [
+    2,
+    "1TH 1:9",
+    "1TH 2:10",
+    "1TH 2:18",
+    "1TH 4:3",
+    "1TH 5:2",
+    "1TH 5:19",
+    "2TH 1:12",
+    "2TH 2:2",
+    "2TH 2:4",
+    "2TH 2:15",
+    "2TH 3:3",
+    "2TH 3:11"
+   ],
+   "kept": "clauses carried over unchanged: T1, T3, T6, T8, T9, T12, T14, T15, T17, T21, T22; in the changed clauses every word not named below is kept",
+   "changed": "the pieces of one clause are joined into one sentence. T4: καθίσαι · ὁ Σατανᾶς -> ὁ Σατανᾶς καθίσαι | T5: κρατεῖτε · τὸ ὄνομα τοῦ Κυρίου -> κρατεῖτε τὸ ὄνομα τοῦ Κυρίου | T7: μάρτυρες · Πιστὸς -> Πιστὸς μάρτυρες | T11: κρατεῖτε · ἐδιδάχθητε -> κρατεῖτε ἐδιδάχθητε | T13: τῶν εἰδώλων · τῆς πορνείας -> τῶν εἰδώλων τῆς πορνείας | T16: ἔρχεται · ταχέως -> ἔρχεται ταχέως | T18: ἀκούομεν · τὸ Πνεῦμα -> ἀκούομεν τὸ Πνεῦμα",
+   "text": "ἡ πίστις ὑμῶν\nτῶν εἰδώλων τῆς πορνείας\nΠιστὸς μάρτυρες\nἀποκτεινάντων\nὁ Σατανᾶς καθίσαι\nὁ Σατανᾶς\nἔρχεται ταχέως\nἀκούομεν τὸ Πνεῦμα\nτῇ ἐκκλησίᾳ [ΤΟΠΟΣ]\nκρατεῖτε τὸ ὄνομα τοῦ Κυρίου\nτὸ ὄνομα\nοἴδατε\nοἴδατε\nτοῦ στόματος αὐτοῦ\nκρατεῖτε ἐδιδάχθητε\nἐδιδάχθητε\nκρατεῖτε\nοὖν"
+  },
+  {
+   "n": 4,
+   "operation": "substitute",
+   "inputs": [
+    3,
+    "1TH 1:9",
+    "1TH 2:10",
+    "1TH 2:15",
+    "1TH 2:18",
+    "1TH 4:3",
+    "1TH 5:2",
+    "1TH 5:19",
+    "2TH 1:1",
+    "2TH 2:2",
+    "2TH 2:4",
+    "2TH 2:6",
+    "2TH 2:15",
+    "2TH 3:3",
+    "2TH 3:11"
+   ],
+   "kept": "clauses carried over unchanged: T3, T5, T6, T9, T15, T17, T21; in the changed clauses every word not named below is kept",
+   "changed": "a word is replaced by a related one (same root, same field, opposite, or figure). T1: τῇ ἐκκλησίᾳ [ΤΟΠΟΣ] -> τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας | T4: ὁ Σατανᾶς καθίσαι -> ὁ θρόνος τοῦ Σατανᾶ | T7: Πιστὸς μάρτυρες -> ὁ μάρτυς ὁ πιστός | T8: ἀποκτεινάντων -> ἀπεκτάνθη | T11: κρατεῖτε ἐδιδάχθητε -> κρατοῦντας τὴν διδαχήν | T12: ἐδιδάχθητε -> ἐδίδασκεν | T13: τῶν εἰδώλων τῆς πορνείας -> εἰδωλόθυτα πορνεῦσαι | T14: κρατεῖτε -> κρατοῦντας | T16: ἔρχεται ταχέως -> ἔρχεται ταχύ | T18: ἀκούομεν τὸ Πνεῦμα -> ἀκουσάτω τὸ Πνεῦμα | T22: οἴδατε -> οἶδεν",
+   "text": "ἡ πίστις ὑμῶν\nεἰδωλόθυτα πορνεῦσαι\nὁ μάρτυς ὁ πιστός\nἀπεκτάνθη\nὁ θρόνος τοῦ Σατανᾶ\nὁ Σατανᾶς\nἔρχεται ταχύ\nἀκουσάτω τὸ Πνεῦμα\nτῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας\nκρατεῖτε τὸ ὄνομα τοῦ Κυρίου\nτὸ ὄνομα\nοἴδατε\nοἶδεν\nτοῦ στόματος αὐτοῦ\nκρατοῦντας τὴν διδαχήν\nἐδίδασκεν\nκρατοῦντας\nοὖν"
+  },
+  {
+   "n": 5,
+   "operation": "revoice",
+   "inputs": [
+    4,
+    "1TH 1:8",
+    "1TH 2:10",
+    "1TH 5:2",
+    "2TH 1:12",
+    "2TH 2:2",
+    "2TH 2:6",
+    "2TH 2:8",
+    "2TH 2:15",
+    "2TH 3:3"
+   ],
+   "kept": "clauses carried over unchanged: T1, T4, T8, T9, T11, T12, T13, T14, T15, T18, T21, T22; in the changed clauses every word not named below is kept",
+   "changed": "speaker or addressee changes (the letter-writer or a general voice becomes the voice of the Lord speaking to one hearer). T3: οἴδατε -> οἶδα | T5: κρατεῖτε τὸ ὄνομα τοῦ Κυρίου -> κρατεῖς τὸ ὄνομά μου | T6: ἡ πίστις ὑμῶν -> ἡ πίστις μου | T7: ὁ μάρτυς ὁ πιστός -> ὁ μάρτυς μου ὁ πιστός μου | T16: ἔρχεται ταχύ -> ἔρχομαί σοι ταχύ | T17: τοῦ στόματος αὐτοῦ -> τοῦ στόματός μου",
+   "text": "ἡ πίστις μου\nεἰδωλόθυτα πορνεῦσαι\nὁ μάρτυς μου ὁ πιστός μου\nἀπεκτάνθη\nὁ θρόνος τοῦ Σατανᾶ\nὁ Σατανᾶς\nἔρχομαί σοι ταχύ\nἀκουσάτω τὸ Πνεῦμα\nτῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας\nκρατεῖς τὸ ὄνομά μου\nτὸ ὄνομα\nοἶδα\nοἶδεν\nτοῦ στόματός μου\nκρατοῦντας τὴν διδαχήν\nἐδίδασκεν\nκρατοῦντας\nοὖν"
+  },
+  {
+   "n": 6,
+   "operation": "reorder",
+   "inputs": [
+    5,
+    "1TH 1:8",
+    "1TH 1:9",
+    "1TH 2:10",
+    "1TH 2:15",
+    "1TH 2:18",
+    "1TH 4:3",
+    "1TH 5:2",
+    "1TH 5:19",
+    "2TH 1:1",
+    "2TH 1:12",
+    "2TH 2:2",
+    "2TH 2:4",
+    "2TH 2:6",
+    "2TH 2:8",
+    "2TH 2:15",
+    "2TH 3:3",
+    "2TH 3:11"
+   ],
+   "kept": "all words not shown in the changes below; in the changed clauses every word not named below is kept",
+   "changed": "the clauses are moved into the order T1 to T22 and parts inside a clause are moved. T1: moved into place, text as before | T3: moved into place, text as before | T4: moved into place, text as before | T5: moved into place, text as before | T6: moved into place, text as before | T7: moved into place, text as before | T8: moved into place, text as before | T9: moved into place, text as before | T11: moved into place, text as before | T12: moved into place, text as before | T13: moved into place, text as before | T14: moved into place, text as before | T15: moved into place, text as before | T16: moved into place, text as before | T17: moved into place, text as before | T18: moved into place, text as before | T21: moved into place, text as before | T22: moved into place, text as before",
+   "text": "T1\tτῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας\nT3\tοἶδα\nT4\tὁ θρόνος τοῦ Σατανᾶ\nT5\tκρατεῖς τὸ ὄνομά μου\nT6\tἡ πίστις μου\nT7\tὁ μάρτυς μου ὁ πιστός μου\nT8\tἀπεκτάνθη\nT9\tὁ Σατανᾶς\nT11\tκρατοῦντας τὴν διδαχήν\nT12\tἐδίδασκεν\nT13\tεἰδωλόθυτα πορνεῦσαι\nT14\tκρατοῦντας\nT15\tοὖν\nT16\tἔρχομαί σοι ταχύ\nT17\tτοῦ στόματός μου\nT18\tἀκουσάτω τὸ Πνεῦμα\nT21\tτὸ ὄνομα\nT22\tοἶδεν"
+  },
+  {
+   "n": 7,
+   "operation": "import",
+   "inputs": [
+    6,
+    "1TH 1:8",
+    "1TH 1:9",
+    "1TH 2:10",
+    "1TH 2:15",
+    "1TH 2:18",
+    "1TH 4:3",
+    "1TH 5:2",
+    "1TH 5:19",
+    "2TH 1:1",
+    "2TH 1:12",
+    "2TH 2:2",
+    "2TH 2:4",
+    "2TH 2:6",
+    "2TH 2:8",
+    "2TH 2:15",
+    "2TH 3:3",
+    "2TH 3:11"
+   ],
+   "kept": "all words not shown in the changes below; in the changed clauses every word not named below is kept",
+   "changed": "words of the target that nothing in the current text can supply are brought in as they stand. T1: τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας -> Καὶ τῷ ἀγγέλῳ τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας γράψον | T2: new -> Τάδε λέγει ὁ ἔχων τὴν ῥομφαίαν τὴν δίστομον τὴν ὀξεῖαν | T3: οἶδα -> Οἶδα ποῦ κατοικεῖς· | T4: ὁ θρόνος τοῦ Σατανᾶ -> ὅπου ὁ θρόνος τοῦ Σατανᾶ· | T5: κρατεῖς τὸ ὄνομά μου -> καὶ κρατεῖς τὸ ὄνομά μου, | T6: ἡ πίστις μου -> καὶ οὐκ ἠρνήσω τὴν πίστιν μου | T7: ὁ μάρτυς μου ὁ πιστός μου -> καὶ ἐν ταῖς ἡμέραις Ἀντιπᾶς ὁ μάρτυς μου ὁ πιστός μου, | T8: ἀπεκτάνθη -> ὃς ἀπεκτάνθη παρ’ὑμῖν, | T9: ὁ Σατανᾶς -> ὅπου ὁ Σατανᾶς κατοικεῖ. | T10: new -> ἀλλ’ἔχω κατὰ σοῦ ὀλίγα, | T11: κρατοῦντας τὴν διδαχήν -> ὅτι ἔχεις ἐκεῖ κρατοῦντας τὴν διδαχὴν Βαλαάμ, | T12: ἐδίδασκεν -> ὃς ἐδίδασκεν τῷ Βαλὰκ βαλεῖν σκάνδαλον ἐνώπιον τῶν υἱῶν Ἰσραήλ, | T13: εἰδωλόθυτα πορνεῦσαι -> φαγεῖν εἰδωλόθυτα καὶ πορνεῦσαι. | T14: κρατοῦντας -> οὕτως ἔχεις καὶ σὺ κρατοῦντας τὴν διδαχὴν τῶν Νικολαϊτῶν ὁμοίως. | T15: οὖν -> μετανόησον οὖν· | T16: ἔρχομαί σοι ταχύ -> εἰ δὲ μή, ἔρχομαί σοι ταχύ | T17: τοῦ στόματός μου -> καὶ πολεμήσω μετ’αὐτῶν ἐν τῇ ῥομφαίᾳ τοῦ στόματός μου. | T18: ἀκουσάτω τὸ Πνεῦμα -> Ὁ ἔχων οὖς ἀκουσάτω τί τὸ Πνεῦμα λέγει ταῖς ἐκκλησίαις. | T19: new -> Τῷ νικῶντι δώσω αὐτῷ τοῦ μάννα τοῦ κεκρυμμένου, | T20: new -> καὶ δώσω αὐτῷ ψῆφον λευκήν, | T21: τὸ ὄνομα -> καὶ ἐπὶ τὴν ψῆφον ὄνομα καινὸν γεγραμμένον, | T22: οἶδεν -> ὃ οὐδεὶς οἶδεν εἰ μὴ ὁ λαμβάνων.",
+   "text": "T1\tΚαὶ τῷ ἀγγέλῳ τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας γράψον\nT2\tΤάδε λέγει ὁ ἔχων τὴν ῥομφαίαν τὴν δίστομον τὴν ὀξεῖαν\nT3\tΟἶδα ποῦ κατοικεῖς·\nT4\tὅπου ὁ θρόνος τοῦ Σατανᾶ·\nT5\tκαὶ κρατεῖς τὸ ὄνομά μου,\nT6\tκαὶ οὐκ ἠρνήσω τὴν πίστιν μου\nT7\tκαὶ ἐν ταῖς ἡμέραις Ἀντιπᾶς ὁ μάρτυς μου ὁ πιστός μου,\nT8\tὃς ἀπεκτάνθη παρ’ὑμῖν,\nT9\tὅπου ὁ Σατανᾶς κατοικεῖ.\nT10\tἀλλ’ἔχω κατὰ σοῦ ὀλίγα,\nT11\tὅτι ἔχεις ἐκεῖ κρατοῦντας τὴν διδαχὴν Βαλαάμ,\nT12\tὃς ἐδίδασκεν τῷ Βαλὰκ βαλεῖν σκάνδαλον ἐνώπιον τῶν υἱῶν Ἰσραήλ,\nT13\tφαγεῖν εἰδωλόθυτα καὶ πορνεῦσαι.\nT14\tοὕτως ἔχεις καὶ σὺ κρατοῦντας τὴν διδαχὴν τῶν Νικολαϊτῶν ὁμοίως.\nT15\tμετανόησον οὖν·\nT16\tεἰ δὲ μή, ἔρχομαί σοι ταχύ\nT17\tκαὶ πολεμήσω μετ’αὐτῶν ἐν τῇ ῥομφαίᾳ τοῦ στόματός μου.\nT18\tὉ ἔχων οὖς ἀκουσάτω τί τὸ Πνεῦμα λέγει ταῖς ἐκκλησίαις.\nT19\tΤῷ νικῶντι δώσω αὐτῷ τοῦ μάννα τοῦ κεκρυμμένου,\nT20\tκαὶ δώσω αὐτῷ ψῆφον λευκήν,\nT21\tκαὶ ἐπὶ τὴν ψῆφον ὄνομα καινὸν γεγραμμένον,\nT22\tὃ οὐδεὶς οἶδεν εἰ μὴ ὁ λαμβάνων."
+  }
+ ],
+ "accounting": [
+  {
+   "clause": "T1",
+   "origin": "source",
+   "source_refs": [
+    "2TH 1:1"
+   ],
+   "steps": [
+    1,
+    2,
+    4,
+    6,
+    7
+   ],
+   "note": "Reached from 2TH 1:1 by compress, substitute; words imported: Καὶ τῷ ἀγγέλῳ γράψον"
+  },
+  {
+   "clause": "T2",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    7
+   ],
+   "note": "No line of this source supplies it; the source lacks: Τάδε λέγει ὁ ἔχων τὴν ῥομφαίαν τὴν δίστομον τὴν ὀξεῖαν"
+  },
+  {
+   "clause": "T3",
+   "origin": "source",
+   "source_refs": [
+    "2TH 2:6"
+   ],
+   "steps": [
+    1,
+    2,
+    5,
+    6,
+    7
+   ],
+   "note": "Reached from 2TH 2:6 by compress, revoice; words imported: ποῦ κατοικεῖς·"
+  },
+  {
+   "clause": "T4",
+   "origin": "source",
+   "source_refs": [
+    "2TH 2:4",
+    "1TH 2:18"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7
+   ],
+   "note": "Reached from 2TH 2:4, 1TH 2:18 by compress, fuse, substitute; words imported: ὅπου. sitting to a throne is a same-field substitute"
+  },
+  {
+   "clause": "T5",
+   "origin": "source",
+   "source_refs": [
+    "2TH 2:15",
+    "2TH 1:12"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7
+   ],
+   "note": "Reached from 2TH 2:15, 2TH 1:12 by compress, fuse, revoice; words imported: καὶ"
+  },
+  {
+   "clause": "T6",
+   "origin": "source",
+   "source_refs": [
+    "1TH 1:8"
+   ],
+   "steps": [
+    1,
+    2,
+    5,
+    6,
+    7
+   ],
+   "note": "Reached from 1TH 1:8 by compress, revoice; words imported: καὶ οὐκ ἠρνήσω τὴν πίστιν"
+  },
+  {
+   "clause": "T7",
+   "origin": "source",
+   "source_refs": [
+    "1TH 2:10",
+    "2TH 3:3"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "note": "Reached from 1TH 2:10, 2TH 3:3 by compress, fuse, substitute, revoice; words imported: καὶ ἐν ταῖς ἡμέραις Ἀντιπᾶς"
+  },
+  {
+   "clause": "T8",
+   "origin": "source",
+   "source_refs": [
+    "1TH 2:15"
+   ],
+   "steps": [
+    1,
+    2,
+    4,
+    6,
+    7
+   ],
+   "note": "Reached from 1TH 2:15 by compress, substitute; words imported: ὃς παρ’ὑμῖν,"
+  },
+  {
+   "clause": "T9",
+   "origin": "source",
+   "source_refs": [
+    "1TH 2:18"
+   ],
+   "steps": [
+    1,
+    2,
+    6,
+    7
+   ],
+   "note": "Reached from 1TH 2:18 by compress; words imported: ὅπου κατοικεῖ."
+  },
+  {
+   "clause": "T10",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    7
+   ],
+   "note": "No line of this source supplies it; the source lacks: ἀλλ’ἔχω κατὰ σοῦ ὀλίγα,"
+  },
+  {
+   "clause": "T11",
+   "origin": "source",
+   "source_refs": [
+    "2TH 2:15"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7
+   ],
+   "note": "Reached from 2TH 2:15 by compress, fuse, substitute; words imported: ὅτι ἔχεις ἐκεῖ Βαλαάμ,"
+  },
+  {
+   "clause": "T12",
+   "origin": "source",
+   "source_refs": [
+    "2TH 2:15"
+   ],
+   "steps": [
+    1,
+    2,
+    4,
+    6,
+    7
+   ],
+   "note": "Reached from 2TH 2:15 by compress, substitute; words imported: ὃς τῷ Βαλὰκ βαλεῖν σκάνδαλον ἐνώπιον τῶν υἱῶν Ἰσραήλ,"
+  },
+  {
+   "clause": "T13",
+   "origin": "source",
+   "source_refs": [
+    "1TH 1:9",
+    "1TH 4:3"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7
+   ],
+   "note": "Reached from 1TH 1:9, 1TH 4:3 by compress, fuse, substitute; words imported: φαγεῖν καὶ"
+  },
+  {
+   "clause": "T14",
+   "origin": "source",
+   "source_refs": [
+    "2TH 2:15"
+   ],
+   "steps": [
+    1,
+    2,
+    4,
+    6,
+    7
+   ],
+   "note": "Reached from 2TH 2:15 by compress, substitute; words imported: οὕτως ἔχεις καὶ σὺ τὴν διδαχὴν τῶν Νικολαϊτῶν ὁμοίως."
+  },
+  {
+   "clause": "T15",
+   "origin": "source",
+   "source_refs": [
+    "2TH 2:15"
+   ],
+   "steps": [
+    1,
+    2,
+    6,
+    7
+   ],
+   "note": "Reached from 2TH 2:15 by compress; words imported: μετανόησον"
+  },
+  {
+   "clause": "T16",
+   "origin": "source",
+   "source_refs": [
+    "1TH 5:2",
+    "2TH 2:2"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "note": "Reached from 1TH 5:2, 2TH 2:2 by compress, fuse, substitute, revoice; words imported: εἰ δὲ μή,"
+  },
+  {
+   "clause": "T17",
+   "origin": "source",
+   "source_refs": [
+    "2TH 2:8"
+   ],
+   "steps": [
+    1,
+    2,
+    5,
+    6,
+    7
+   ],
+   "note": "Reached from 2TH 2:8 by compress, revoice; words imported: καὶ πολεμήσω μετ’αὐτῶν ἐν τῇ ῥομφαίᾳ"
+  },
+  {
+   "clause": "T18",
+   "origin": "source",
+   "source_refs": [
+    "2TH 3:11",
+    "1TH 5:19"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7
+   ],
+   "note": "Reached from 2TH 3:11, 1TH 5:19 by compress, fuse, substitute; words imported: Ὁ ἔχων οὖς τί λέγει ταῖς ἐκκλησίαις."
+  },
+  {
+   "clause": "T19",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    7
+   ],
+   "note": "No line of this source supplies it; the source lacks: Τῷ νικῶντι δώσω αὐτῷ τοῦ μάννα τοῦ κεκρυμμένου,"
+  },
+  {
+   "clause": "T20",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    7
+   ],
+   "note": "No line of this source supplies it; the source lacks: καὶ δώσω αὐτῷ ψῆφον λευκήν,"
+  },
+  {
+   "clause": "T21",
+   "origin": "source",
+   "source_refs": [
+    "2TH 1:12"
+   ],
+   "steps": [
+    1,
+    2,
+    6,
+    7
+   ],
+   "note": "Reached from 2TH 1:12 by compress; words imported: καὶ ἐπὶ τὴν ψῆφον καινὸν γεγραμμένον,"
+  },
+  {
+   "clause": "T22",
+   "origin": "source",
+   "source_refs": [
+    "2TH 2:6"
+   ],
+   "steps": [
+    1,
+    2,
+    4,
+    6,
+    7
+   ],
+   "note": "Reached from 2TH 2:6 by compress, substitute; words imported: ὃ οὐδεὶς εἰ μὴ ὁ λαμβάνων."
+  }
+ ]
+}

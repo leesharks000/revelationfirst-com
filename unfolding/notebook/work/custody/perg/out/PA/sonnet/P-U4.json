@@ -1,0 +1,422 @@
+{
+ "job": "P-U4",
+ "source_read_to": "COL 4:18",
+ "steps": [
+  {
+   "n": 1,
+   "operation": "select",
+   "inputs": [
+    "COL 1:4",
+    "COL 1:16",
+    "COL 1:26",
+    "COL 2:9",
+    "COL 2:16",
+    "COL 2:22",
+    "COL 3:3",
+    "COL 3:5",
+    "COL 3:6",
+    "COL 3:10",
+    "COL 4:9",
+    "COL 4:16"
+   ],
+   "kept": "the verses cited for the clauses the source can reach: COL 1:4, COL 1:16, COL 1:26, COL 2:9, COL 2:16, COL 2:22, COL 3:3, COL 3:5, COL 3:6, COL 3:10, COL 4:9, COL 4:16",
+   "changed": "every other line of the source is set aside",
+   "text": "COL 1:4 COL 1:16 COL 1:26 COL 2:9 COL 2:16 COL 2:22 COL 3:3 COL 3:5 COL 3:6 COL 3:10 COL 4:9 COL 4:16"
+  },
+  {
+   "n": 2,
+   "operation": "compress",
+   "inputs": [
+    1,
+    "COL 1:4",
+    "COL 1:16",
+    "COL 1:26",
+    "COL 2:9",
+    "COL 2:16",
+    "COL 2:22",
+    "COL 3:3",
+    "COL 3:5",
+    "COL 3:6",
+    "COL 3:10",
+    "COL 4:9",
+    "COL 4:16"
+   ],
+   "kept": "all words not shown in the changes below; in the changed clauses every word not named below is kept",
+   "changed": "each cited passage is cut to the key words that bear on its clause (pieces from different lines are separated by a middle dot). T1: lines COL 4:16 -> ἐν τῇ [ΤΟΠΟΣ] ἐκκλησίᾳ | T3: lines COL 2:9 -> κατοικεῖ | T4: lines COL 1:16 -> θρόνοι | T6: lines COL 1:4 -> τὴν πίστιν ὑμῶν | T7: lines COL 4:9 -> τῷ πιστῷ | T8: lines COL 3:3 -> ἀπεθάνετε | T9: lines COL 2:9 -> κατοικεῖ | T11: lines COL 2:22 -> διδασκαλίας | T13: lines COL 2:16, COL 3:5 -> ἐν βρώσει · πορνείαν · εἰδωλολατρεία | T16: lines COL 3:6 -> ἔρχεται | T18: lines COL 1:4 -> ἀκούσαντες | T19: lines COL 2:16, COL 1:26 -> ἐν βρώσει · τὸ ἀποκεκρυμμένον | T21: lines COL 3:10 -> τὸν νέον τὸν ἀνακαινούμενον",
+   "text": "τὴν πίστιν ὑμῶν\nἀκούσαντες\nθρόνοι\nἐν βρώσει · τὸ ἀποκεκρυμμένον\nκατοικεῖ\nκατοικεῖ\nἐν βρώσει · πορνείαν · εἰδωλολατρεία\nδιδασκαλίας\nἀπεθάνετε\nἔρχεται\nτὸν νέον τὸν ἀνακαινούμενον\nτῷ πιστῷ\nἐν τῇ [ΤΟΠΟΣ] ἐκκλησίᾳ"
+  },
+  {
+   "n": 3,
+   "operation": "fuse",
+   "inputs": [
+    2,
+    "COL 1:26",
+    "COL 2:16",
+    "COL 3:5"
+   ],
+   "kept": "clauses carried over unchanged: T1, T3, T4, T6, T7, T8, T9, T11, T16, T18, T21; in the changed clauses every word not named below is kept",
+   "changed": "the pieces of one clause are joined into one sentence. T13: ἐν βρώσει · πορνείαν · εἰδωλολατρεία -> βρώσει εἰδωλολατρεία πορνείαν | T19: ἐν βρώσει · τὸ ἀποκεκρυμμένον -> βρώσει ἀποκεκρυμμένον",
+   "text": "τὴν πίστιν ὑμῶν\nἀκούσαντες\nθρόνοι\nβρώσει ἀποκεκρυμμένον\nκατοικεῖ\nκατοικεῖ\nβρώσει εἰδωλολατρεία πορνείαν\nδιδασκαλίας\nἀπεθάνετε\nἔρχεται\nτὸν νέον τὸν ἀνακαινούμενον\nτῷ πιστῷ\nἐν τῇ [ΤΟΠΟΣ] ἐκκλησίᾳ"
+  },
+  {
+   "n": 4,
+   "operation": "substitute",
+   "inputs": [
+    3,
+    "COL 1:4",
+    "COL 1:16",
+    "COL 1:26",
+    "COL 2:16",
+    "COL 2:22",
+    "COL 3:3",
+    "COL 3:5",
+    "COL 3:10",
+    "COL 4:9",
+    "COL 4:16"
+   ],
+   "kept": "clauses carried over unchanged: T3, T6, T9, T16; in the changed clauses every word not named below is kept",
+   "changed": "a word is replaced by a related one (same root, same field, opposite, or figure). T1: ἐν τῇ [ΤΟΠΟΣ] ἐκκλησίᾳ -> τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας | T4: θρόνοι -> ὁ θρόνος | T7: τῷ πιστῷ -> ὁ πιστός | T8: ἀπεθάνετε -> ἀπεκτάνθη | T11: διδασκαλίας -> τὴν διδαχήν | T13: βρώσει εἰδωλολατρεία πορνείαν -> φαγεῖν εἰδωλόθυτα πορνεῦσαι | T18: ἀκούσαντες -> ἀκουσάτω | T19: βρώσει ἀποκεκρυμμένον -> μάννα τοῦ κεκρυμμένου | T21: τὸν νέον τὸν ἀνακαινούμενον -> καινόν",
+   "text": "τὴν πίστιν ὑμῶν\nἀκουσάτω\nὁ θρόνος\nμάννα τοῦ κεκρυμμένου\nκατοικεῖ\nκατοικεῖ\nφαγεῖν εἰδωλόθυτα πορνεῦσαι\nτὴν διδαχήν\nἀπεκτάνθη\nἔρχεται\nκαινόν\nὁ πιστός\nτῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας"
+  },
+  {
+   "n": 5,
+   "operation": "revoice",
+   "inputs": [
+    4,
+    "COL 1:4",
+    "COL 2:9",
+    "COL 3:6",
+    "COL 4:9"
+   ],
+   "kept": "clauses carried over unchanged: T1, T4, T8, T9, T11, T13, T18, T19, T21; in the changed clauses every word not named below is kept",
+   "changed": "speaker or addressee changes (the letter-writer or a general voice becomes the voice of the Lord speaking to one hearer). T3: κατοικεῖ -> κατοικεῖς | T6: τὴν πίστιν ὑμῶν -> τὴν πίστιν μου | T7: ὁ πιστός -> ὁ πιστός μου | T16: ἔρχεται -> ἔρχομαι",
+   "text": "τὴν πίστιν μου\nἀκουσάτω\nὁ θρόνος\nμάννα τοῦ κεκρυμμένου\nκατοικεῖς\nκατοικεῖ\nφαγεῖν εἰδωλόθυτα πορνεῦσαι\nτὴν διδαχήν\nἀπεκτάνθη\nἔρχομαι\nκαινόν\nὁ πιστός μου\nτῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας"
+  },
+  {
+   "n": 6,
+   "operation": "reorder",
+   "inputs": [
+    5,
+    "COL 1:4",
+    "COL 1:16",
+    "COL 1:26",
+    "COL 2:9",
+    "COL 2:16",
+    "COL 2:22",
+    "COL 3:3",
+    "COL 3:5",
+    "COL 3:6",
+    "COL 3:10",
+    "COL 4:9",
+    "COL 4:16"
+   ],
+   "kept": "all words not shown in the changes below; in the changed clauses every word not named below is kept",
+   "changed": "the clauses are moved into the order T1 to T22 and parts inside a clause are moved. T1: moved into place, text as before | T3: moved into place, text as before | T4: moved into place, text as before | T6: moved into place, text as before | T7: moved into place, text as before | T8: moved into place, text as before | T9: moved into place, text as before | T11: moved into place, text as before | T13: moved into place, text as before | T16: moved into place, text as before | T18: moved into place, text as before | T19: moved into place, text as before | T21: moved into place, text as before",
+   "text": "T1\tτῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας\nT3\tκατοικεῖς\nT4\tὁ θρόνος\nT6\tτὴν πίστιν μου\nT7\tὁ πιστός μου\nT8\tἀπεκτάνθη\nT9\tκατοικεῖ\nT11\tτὴν διδαχήν\nT13\tφαγεῖν εἰδωλόθυτα πορνεῦσαι\nT16\tἔρχομαι\nT18\tἀκουσάτω\nT19\tμάννα τοῦ κεκρυμμένου\nT21\tκαινόν"
+  },
+  {
+   "n": 7,
+   "operation": "import",
+   "inputs": [
+    6,
+    "COL 1:4",
+    "COL 1:16",
+    "COL 1:26",
+    "COL 2:9",
+    "COL 2:16",
+    "COL 2:22",
+    "COL 3:3",
+    "COL 3:5",
+    "COL 3:6",
+    "COL 3:10",
+    "COL 4:9",
+    "COL 4:16"
+   ],
+   "kept": "all words not shown in the changes below; in the changed clauses every word not named below is kept",
+   "changed": "words of the target that nothing in the current text can supply are brought in as they stand. T1: τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας -> Καὶ τῷ ἀγγέλῳ τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας γράψον | T2: new -> Τάδε λέγει ὁ ἔχων τὴν ῥομφαίαν τὴν δίστομον τὴν ὀξεῖαν | T3: κατοικεῖς -> Οἶδα ποῦ κατοικεῖς· | T4: ὁ θρόνος -> ὅπου ὁ θρόνος τοῦ Σατανᾶ· | T5: new -> καὶ κρατεῖς τὸ ὄνομά μου, | T6: τὴν πίστιν μου -> καὶ οὐκ ἠρνήσω τὴν πίστιν μου | T7: ὁ πιστός μου -> καὶ ἐν ταῖς ἡμέραις Ἀντιπᾶς ὁ μάρτυς μου ὁ πιστός μου, | T8: ἀπεκτάνθη -> ὃς ἀπεκτάνθη παρ’ὑμῖν, | T9: κατοικεῖ -> ὅπου ὁ Σατανᾶς κατοικεῖ. | T10: new -> ἀλλ’ἔχω κατὰ σοῦ ὀλίγα, | T11: τὴν διδαχήν -> ὅτι ἔχεις ἐκεῖ κρατοῦντας τὴν διδαχὴν Βαλαάμ, | T12: new -> ὃς ἐδίδασκεν τῷ Βαλὰκ βαλεῖν σκάνδαλον ἐνώπιον τῶν υἱῶν Ἰσραήλ, | T13: φαγεῖν εἰδωλόθυτα πορνεῦσαι -> φαγεῖν εἰδωλόθυτα καὶ πορνεῦσαι. | T14: new -> οὕτως ἔχεις καὶ σὺ κρατοῦντας τὴν διδαχὴν τῶν Νικολαϊτῶν ὁμοίως. | T15: new -> μετανόησον οὖν· | T16: ἔρχομαι -> εἰ δὲ μή, ἔρχομαί σοι ταχύ | T17: new -> καὶ πολεμήσω μετ’αὐτῶν ἐν τῇ ῥομφαίᾳ τοῦ στόματός μου. | T18: ἀκουσάτω -> Ὁ ἔχων οὖς ἀκουσάτω τί τὸ Πνεῦμα λέγει ταῖς ἐκκλησίαις. | T19: μάννα τοῦ κεκρυμμένου -> Τῷ νικῶντι δώσω αὐτῷ τοῦ μάννα τοῦ κεκρυμμένου, | T20: new -> καὶ δώσω αὐτῷ ψῆφον λευκήν, | T21: καινόν -> καὶ ἐπὶ τὴν ψῆφον ὄνομα καινὸν γεγραμμένον, | T22: new -> ὃ οὐδεὶς οἶδεν εἰ μὴ ὁ λαμβάνων.",
+   "text": "T1\tΚαὶ τῷ ἀγγέλῳ τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας γράψον\nT2\tΤάδε λέγει ὁ ἔχων τὴν ῥομφαίαν τὴν δίστομον τὴν ὀξεῖαν\nT3\tΟἶδα ποῦ κατοικεῖς·\nT4\tὅπου ὁ θρόνος τοῦ Σατανᾶ·\nT5\tκαὶ κρατεῖς τὸ ὄνομά μου,\nT6\tκαὶ οὐκ ἠρνήσω τὴν πίστιν μου\nT7\tκαὶ ἐν ταῖς ἡμέραις Ἀντιπᾶς ὁ μάρτυς μου ὁ πιστός μου,\nT8\tὃς ἀπεκτάνθη παρ’ὑμῖν,\nT9\tὅπου ὁ Σατανᾶς κατοικεῖ.\nT10\tἀλλ’ἔχω κατὰ σοῦ ὀλίγα,\nT11\tὅτι ἔχεις ἐκεῖ κρατοῦντας τὴν διδαχὴν Βαλαάμ,\nT12\tὃς ἐδίδασκεν τῷ Βαλὰκ βαλεῖν σκάνδαλον ἐνώπιον τῶν υἱῶν Ἰσραήλ,\nT13\tφαγεῖν εἰδωλόθυτα καὶ πορνεῦσαι.\nT14\tοὕτως ἔχεις καὶ σὺ κρατοῦντας τὴν διδαχὴν τῶν Νικολαϊτῶν ὁμοίως.\nT15\tμετανόησον οὖν·\nT16\tεἰ δὲ μή, ἔρχομαί σοι ταχύ\nT17\tκαὶ πολεμήσω μετ’αὐτῶν ἐν τῇ ῥομφαίᾳ τοῦ στόματός μου.\nT18\tὉ ἔχων οὖς ἀκουσάτω τί τὸ Πνεῦμα λέγει ταῖς ἐκκλησίαις.\nT19\tΤῷ νικῶντι δώσω αὐτῷ τοῦ μάννα τοῦ κεκρυμμένου,\nT20\tκαὶ δώσω αὐτῷ ψῆφον λευκήν,\nT21\tκαὶ ἐπὶ τὴν ψῆφον ὄνομα καινὸν γεγραμμένον,\nT22\tὃ οὐδεὶς οἶδεν εἰ μὴ ὁ λαμβάνων."
+  }
+ ],
+ "accounting": [
+  {
+   "clause": "T1",
+   "origin": "source",
+   "source_refs": [
+    "COL 4:16"
+   ],
+   "steps": [
+    1,
+    2,
+    4,
+    6,
+    7
+   ],
+   "note": "Reached from COL 4:16 by compress, substitute; words imported: Καὶ τῷ ἀγγέλῳ γράψον"
+  },
+  {
+   "clause": "T2",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    7
+   ],
+   "note": "No line of this source supplies it; the source lacks: Τάδε λέγει ὁ ἔχων τὴν ῥομφαίαν τὴν δίστομον τὴν ὀξεῖαν"
+  },
+  {
+   "clause": "T3",
+   "origin": "source",
+   "source_refs": [
+    "COL 2:9"
+   ],
+   "steps": [
+    1,
+    2,
+    5,
+    6,
+    7
+   ],
+   "note": "Reached from COL 2:9 by compress, revoice; words imported: Οἶδα ποῦ"
+  },
+  {
+   "clause": "T4",
+   "origin": "source",
+   "source_refs": [
+    "COL 1:16"
+   ],
+   "steps": [
+    1,
+    2,
+    4,
+    6,
+    7
+   ],
+   "note": "Reached from COL 1:16 by compress, substitute; words imported: ὅπου τοῦ Σατανᾶ·. Σατανᾶ is not in this source"
+  },
+  {
+   "clause": "T5",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    7
+   ],
+   "note": "No line of this source supplies it; the source lacks: καὶ κρατεῖς τὸ ὄνομά μου,"
+  },
+  {
+   "clause": "T6",
+   "origin": "source",
+   "source_refs": [
+    "COL 1:4"
+   ],
+   "steps": [
+    1,
+    2,
+    5,
+    6,
+    7
+   ],
+   "note": "Reached from COL 1:4 by compress, revoice; words imported: καὶ οὐκ ἠρνήσω"
+  },
+  {
+   "clause": "T7",
+   "origin": "source",
+   "source_refs": [
+    "COL 4:9"
+   ],
+   "steps": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7
+   ],
+   "note": "Reached from COL 4:9 by compress, substitute, revoice; words imported: καὶ ἐν ταῖς ἡμέραις Ἀντιπᾶς μάρτυς"
+  },
+  {
+   "clause": "T8",
+   "origin": "source",
+   "source_refs": [
+    "COL 3:3"
+   ],
+   "steps": [
+    1,
+    2,
+    4,
+    6,
+    7
+   ],
+   "note": "Reached from COL 3:3 by compress, substitute; words imported: ὃς παρ’ὑμῖν,. dying to being killed is a related word"
+  },
+  {
+   "clause": "T9",
+   "origin": "source",
+   "source_refs": [
+    "COL 2:9"
+   ],
+   "steps": [
+    1,
+    2,
+    6,
+    7
+   ],
+   "note": "Reached from COL 2:9 by compress; words imported: ὅπου ὁ Σατανᾶς"
+  },
+  {
+   "clause": "T10",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    7
+   ],
+   "note": "No line of this source supplies it; the source lacks: ἀλλ’ἔχω κατὰ σοῦ ὀλίγα,"
+  },
+  {
+   "clause": "T11",
+   "origin": "source",
+   "source_refs": [
+    "COL 2:22"
+   ],
+   "steps": [
+    1,
+    2,
+    4,
+    6,
+    7
+   ],
+   "note": "Reached from COL 2:22 by compress, substitute; words imported: ὅτι ἔχεις ἐκεῖ κρατοῦντας Βαλαάμ,"
+  },
+  {
+   "clause": "T12",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    7
+   ],
+   "note": "No line of this source supplies it; the source lacks: ὃς ἐδίδασκεν τῷ Βαλὰκ βαλεῖν σκάνδαλον ἐνώπιον τῶν υἱῶν Ἰσραήλ,"
+  },
+  {
+   "clause": "T13",
+   "origin": "source",
+   "source_refs": [
+    "COL 2:16",
+    "COL 3:5"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7
+   ],
+   "note": "Reached from COL 2:16, COL 3:5 by compress, fuse, substitute; words imported: καὶ. βρῶσις to φαγεῖν is a same-field substitute"
+  },
+  {
+   "clause": "T14",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    7
+   ],
+   "note": "No line of this source supplies it; the source lacks: οὕτως ἔχεις καὶ σὺ κρατοῦντας τὴν διδαχὴν τῶν Νικολαϊτῶν ὁμοίως."
+  },
+  {
+   "clause": "T15",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    7
+   ],
+   "note": "No line of this source supplies it; the source lacks: μετανόησον οὖν·"
+  },
+  {
+   "clause": "T16",
+   "origin": "source",
+   "source_refs": [
+    "COL 3:6"
+   ],
+   "steps": [
+    1,
+    2,
+    5,
+    6,
+    7
+   ],
+   "note": "Reached from COL 3:6 by compress, revoice; words imported: εἰ δὲ μή, σοι ταχύ"
+  },
+  {
+   "clause": "T17",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    7
+   ],
+   "note": "No line of this source supplies it; the source lacks: καὶ πολεμήσω μετ’αὐτῶν ἐν τῇ ῥομφαίᾳ τοῦ στόματός μου."
+  },
+  {
+   "clause": "T18",
+   "origin": "source",
+   "source_refs": [
+    "COL 1:4"
+   ],
+   "steps": [
+    1,
+    2,
+    4,
+    6,
+    7
+   ],
+   "note": "Reached from COL 1:4 by compress, substitute; words imported: Ὁ ἔχων οὖς τί τὸ Πνεῦμα λέγει ταῖς ἐκκλησίαις."
+  },
+  {
+   "clause": "T19",
+   "origin": "source",
+   "source_refs": [
+    "COL 2:16",
+    "COL 1:26"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7
+   ],
+   "note": "Reached from COL 2:16, COL 1:26 by compress, fuse, substitute; words imported: Τῷ νικῶντι δώσω αὐτῷ. βρῶσις to μάννα is a figure (food)"
+  },
+  {
+   "clause": "T20",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    7
+   ],
+   "note": "No line of this source supplies it; the source lacks: καὶ δώσω αὐτῷ ψῆφον λευκήν,"
+  },
+  {
+   "clause": "T21",
+   "origin": "source",
+   "source_refs": [
+    "COL 3:10"
+   ],
+   "steps": [
+    1,
+    2,
+    4,
+    6,
+    7
+   ],
+   "note": "Reached from COL 3:10 by compress, substitute; words imported: καὶ ἐπὶ τὴν ψῆφον ὄνομα γεγραμμένον,. νέος to καινός is a near word; ὄνομα is not in this source"
+  },
+  {
+   "clause": "T22",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    7
+   ],
+   "note": "No line of this source supplies it; the source lacks: ὃ οὐδεὶς οἶδεν εἰ μὴ ὁ λαμβάνων."
+  }
+ ]
+}

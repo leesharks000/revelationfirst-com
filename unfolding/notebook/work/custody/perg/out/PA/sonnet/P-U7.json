@@ -1,0 +1,651 @@
+{
+ "job": "P-U7",
+ "source_read_to": "ROM 16:27",
+ "steps": [
+  {
+   "n": 1,
+   "operation": "select",
+   "inputs": [
+    "ROM 1:7",
+    "ROM 1:8",
+    "ROM 1:9",
+    "ROM 2:4",
+    "ROM 2:22",
+    "ROM 3:10",
+    "ROM 3:15",
+    "ROM 5:15",
+    "ROM 5:17",
+    "ROM 6:13",
+    "ROM 7:6",
+    "ROM 8:9",
+    "ROM 8:16",
+    "ROM 8:38",
+    "ROM 9:33",
+    "ROM 10:9",
+    "ROM 10:11",
+    "ROM 10:13",
+    "ROM 11:3",
+    "ROM 11:8",
+    "ROM 12:2",
+    "ROM 12:21",
+    "ROM 13:4",
+    "ROM 14:2",
+    "ROM 14:11",
+    "ROM 14:13",
+    "ROM 14:15",
+    "ROM 15:29",
+    "ROM 16:17",
+    "ROM 16:20",
+    "ROM 16:22"
+   ],
+   "kept": "the verses cited for the clauses the source can reach: ROM 1:7, ROM 1:8, ROM 1:9, ROM 2:4, ROM 2:22, ROM 3:10, ROM 3:15, ROM 5:15, ROM 5:17, ROM 6:13, ROM 7:6, ROM 8:9, ROM 8:16, ROM 8:38, ROM 9:33, ROM 10:9, ROM 10:11, ROM 10:13, ROM 11:3, ROM 11:8, ROM 12:2, ROM 12:21, ROM 13:4, ROM 14:2, ROM 14:11, ROM 14:13, ROM 14:15, ROM 15:29, ROM 16:17, ROM 16:20, ROM 16:22",
+   "changed": "every other line of the source is set aside",
+   "text": "ROM 1:7 ROM 1:8 ROM 1:9 ROM 2:4 ROM 2:22 ROM 3:10 ROM 3:15 ROM 5:15 ROM 5:17 ROM 6:13 ROM 7:6 ROM 8:9 ROM 8:16 ROM 8:38 ROM 9:33 ROM 10:9 ROM 10:11 ROM 10:13 ROM 11:3 ROM 11:8 ROM 12:2 ROM 12:21 ROM 13:4 ROM 14:2 ROM 14:11 ROM 14:13 ROM 14:15 ROM 15:29 ROM 16:17 ROM 16:20 ROM 16:22"
+  },
+  {
+   "n": 2,
+   "operation": "compress",
+   "inputs": [
+    1,
+    "ROM 1:7",
+    "ROM 1:8",
+    "ROM 1:9",
+    "ROM 2:4",
+    "ROM 2:22",
+    "ROM 3:10",
+    "ROM 3:15",
+    "ROM 5:15",
+    "ROM 5:17",
+    "ROM 6:13",
+    "ROM 7:6",
+    "ROM 8:9",
+    "ROM 8:16",
+    "ROM 8:38",
+    "ROM 9:33",
+    "ROM 10:9",
+    "ROM 10:11",
+    "ROM 10:13",
+    "ROM 11:3",
+    "ROM 11:8",
+    "ROM 12:2",
+    "ROM 12:21",
+    "ROM 13:4",
+    "ROM 14:2",
+    "ROM 14:11",
+    "ROM 14:13",
+    "ROM 14:15",
+    "ROM 15:29",
+    "ROM 16:17",
+    "ROM 16:20",
+    "ROM 16:22"
+   ],
+   "kept": "all words not shown in the changes below; in the changed clauses every word not named below is kept",
+   "changed": "each cited passage is cut to the key words that bear on its clause (pieces from different lines are separated by a middle dot). T1: lines ROM 8:38, ROM 16:22, ROM 1:7 -> ἄγγελοι · ὁ γράψας · τοῖς οὖσιν ἐν [ΤΟΠΟΣ] | T2: lines ROM 14:11, ROM 13:4, ROM 3:15 -> λέγει Κύριος · τὴν μάχαιραν φορεῖ · ὀξεῖς | T3: lines ROM 15:29, ROM 8:9 -> οἶδα · οἰκεῖ | T4: lines ROM 5:17, ROM 16:20 -> ἐβασίλευσεν · τὸν Σατανᾶν | T5: lines ROM 7:6, ROM 10:13 -> κατειχόμεθα · τὸ ὄνομα Κυρίου | T6: lines ROM 1:8 -> ἡ πίστις ὑμῶν | T7: lines ROM 1:9, ROM 10:11 -> μάρτυς γάρ μού · ὁ πιστεύων | T8: lines ROM 11:3 -> ἀπέκτειναν | T9: lines ROM 16:20, ROM 8:9 -> τὸν Σατανᾶν · οἰκεῖ | T11: lines ROM 7:6, ROM 16:17 -> κατειχόμεθα · τὴν διδαχὴν | T12: lines ROM 14:13 -> τὸ μὴ τιθέναι πρόσκομμα τῷ ἀδελφῷ ἢ σκάνδαλον | T13: lines ROM 14:2, ROM 2:22 -> φαγεῖν · τὰ εἴδωλα · μοιχεύειν | T14: lines ROM 5:15 -> οὕτως καὶ | T15: lines ROM 2:4, ROM 14:13 -> μετάνοιάν · οὖν | T16: lines ROM 15:29, ROM 16:20 -> ἐλεύσομαι · ἐν τάχει | T17: lines ROM 6:13, ROM 13:4, ROM 10:9 -> ὅπλα · τὴν μάχαιραν · στόματί σου | T18: lines ROM 11:8, ROM 8:16 -> ὦτα τοῦ μὴ ἀκούειν · τὸ Πνεῦμα | T19: lines ROM 11:8, ROM 12:21, ROM 14:15 -> Ἔδωκεν · νίκα · βρῶμα | T20: lines ROM 11:8 -> Ἔδωκεν αὐτοῖς | T21: lines ROM 9:33, ROM 10:13, ROM 12:2 -> γέγραπται · τὸ ὄνομα · ἀνακαινώσει | T22: lines ROM 3:10, ROM 15:29, ROM 5:17 -> οὐδὲ εἷς · οἶδα · λαμβάνοντες",
+   "text": "ἄγγελοι · ὁ γράψας · τοῖς οὖσιν ἐν [ΤΟΠΟΣ]\nἡ πίστις ὑμῶν\nμάρτυς γάρ μού · ὁ πιστεύων\nμετάνοιάν · οὖν\nφαγεῖν · τὰ εἴδωλα · μοιχεύειν\nοὐδὲ εἷς · οἶδα · λαμβάνοντες\nλέγει Κύριος · τὴν μάχαιραν φορεῖ · ὀξεῖς\nοὕτως καὶ\nἐβασίλευσεν · τὸν Σατανᾶν\nὅπλα · τὴν μάχαιραν · στόματί σου\nκατειχόμεθα · τὸ ὄνομα Κυρίου\nκατειχόμεθα · τὴν διδαχὴν\nοἶδα · οἰκεῖ\nτὸν Σατανᾶν · οἰκεῖ\nὦτα τοῦ μὴ ἀκούειν · τὸ Πνεῦμα\nγέγραπται · τὸ ὄνομα · ἀνακαινώσει\nἀπέκτειναν\nἜδωκεν · νίκα · βρῶμα\nἜδωκεν αὐτοῖς\nτὸ μὴ τιθέναι πρόσκομμα τῷ ἀδελφῷ ἢ σκάνδαλον\nἐλεύσομαι · ἐν τάχει"
+  },
+  {
+   "n": 3,
+   "operation": "fuse",
+   "inputs": [
+    2,
+    "ROM 1:7",
+    "ROM 1:9",
+    "ROM 2:4",
+    "ROM 2:22",
+    "ROM 3:10",
+    "ROM 3:15",
+    "ROM 5:17",
+    "ROM 6:13",
+    "ROM 7:6",
+    "ROM 8:9",
+    "ROM 8:16",
+    "ROM 8:38",
+    "ROM 9:33",
+    "ROM 10:9",
+    "ROM 10:11",
+    "ROM 10:13",
+    "ROM 11:8",
+    "ROM 12:2",
+    "ROM 12:21",
+    "ROM 13:4",
+    "ROM 14:2",
+    "ROM 14:11",
+    "ROM 14:13",
+    "ROM 14:15",
+    "ROM 15:29",
+    "ROM 16:17",
+    "ROM 16:20",
+    "ROM 16:22"
+   ],
+   "kept": "clauses carried over unchanged: T6, T8, T12, T14, T20; in the changed clauses every word not named below is kept",
+   "changed": "the pieces of one clause are joined into one sentence. T1: ἄγγελοι · ὁ γράψας · τοῖς οὖσιν ἐν [ΤΟΠΟΣ] -> ὁ γράψας ἄγγελοι τοῖς οὖσιν ἐν [ΤΟΠΟΣ] | T2: λέγει Κύριος · τὴν μάχαιραν φορεῖ · ὀξεῖς -> λέγει Κύριος φορεῖ τὴν μάχαιραν ὀξεῖς | T3: οἶδα · οἰκεῖ -> οἶδα οἰκεῖ | T4: ἐβασίλευσεν · τὸν Σατανᾶν -> ἐβασίλευσεν τὸν Σατανᾶν | T5: κατειχόμεθα · τὸ ὄνομα Κυρίου -> κατειχόμεθα τὸ ὄνομα Κυρίου | T7: μάρτυς γάρ μού · ὁ πιστεύων -> ὁ μάρτυς μού ὁ πιστεύων | T9: τὸν Σατανᾶν · οἰκεῖ -> τὸν Σατανᾶν οἰκεῖ | T11: κατειχόμεθα · τὴν διδαχὴν -> κατειχόμεθα τὴν διδαχήν | T13: φαγεῖν · τὰ εἴδωλα · μοιχεύειν -> φαγεῖν τὰ εἴδωλα μοιχεύειν | T15: μετάνοιάν · οὖν -> μετάνοιάν οὖν | T16: ἐλεύσομαι · ἐν τάχει -> ἐλεύσομαι ἐν τάχει | T17: ὅπλα · τὴν μάχαιραν · στόματί σου -> ὅπλα τὴν μάχαιραν στόματί σου | T18: ὦτα τοῦ μὴ ἀκούειν · τὸ Πνεῦμα -> ὦτα τοῦ μὴ ἀκούειν τὸ Πνεῦμα | T19: Ἔδωκεν · νίκα · βρῶμα -> νίκα Ἔδωκεν βρῶμα | T21: γέγραπται · τὸ ὄνομα · ἀνακαινώσει -> τὸ ὄνομα ἀνακαινώσει γέγραπται | T22: οὐδὲ εἷς · οἶδα · λαμβάνοντες -> οὐδὲ εἷς οἶδα λαμβάνοντες",
+   "text": "ὁ γράψας ἄγγελοι τοῖς οὖσιν ἐν [ΤΟΠΟΣ]\nἡ πίστις ὑμῶν\nὁ μάρτυς μού ὁ πιστεύων\nμετάνοιάν οὖν\nφαγεῖν τὰ εἴδωλα μοιχεύειν\nοὐδὲ εἷς οἶδα λαμβάνοντες\nλέγει Κύριος φορεῖ τὴν μάχαιραν ὀξεῖς\nοὕτως καὶ\nἐβασίλευσεν τὸν Σατανᾶν\nὅπλα τὴν μάχαιραν στόματί σου\nκατειχόμεθα τὸ ὄνομα Κυρίου\nκατειχόμεθα τὴν διδαχήν\nοἶδα οἰκεῖ\nτὸν Σατανᾶν οἰκεῖ\nὦτα τοῦ μὴ ἀκούειν τὸ Πνεῦμα\nτὸ ὄνομα ἀνακαινώσει γέγραπται\nἀπέκτειναν\nνίκα Ἔδωκεν βρῶμα\nἜδωκεν αὐτοῖς\nτὸ μὴ τιθέναι πρόσκομμα τῷ ἀδελφῷ ἢ σκάνδαλον\nἐλεύσομαι ἐν τάχει"
+  },
+  {
+   "n": 4,
+   "operation": "invert",
+   "inputs": [
+    3,
+    "ROM 8:16",
+    "ROM 11:8",
+    "ROM 14:13"
+   ],
+   "kept": "clauses carried over unchanged: T1, T2, T3, T4, T5, T6, T7, T8, T9, T11, T13, T14, T15, T16, T17, T19, T20, T21, T22; in the changed clauses every word not named below is kept",
+   "changed": "a charge or prohibition is turned into its opposite while the words are kept. T12: τὸ μὴ τιθέναι πρόσκομμα τῷ ἀδελφῷ ἢ σκάνδαλον -> τιθέναι σκάνδαλον τῷ ἀδελφῷ | T18: ὦτα τοῦ μὴ ἀκούειν τὸ Πνεῦμα -> ὦτα τοῦ ἀκούειν τὸ Πνεῦμα",
+   "text": "ὁ γράψας ἄγγελοι τοῖς οὖσιν ἐν [ΤΟΠΟΣ]\nἡ πίστις ὑμῶν\nὁ μάρτυς μού ὁ πιστεύων\nμετάνοιάν οὖν\nφαγεῖν τὰ εἴδωλα μοιχεύειν\nοὐδὲ εἷς οἶδα λαμβάνοντες\nλέγει Κύριος φορεῖ τὴν μάχαιραν ὀξεῖς\nοὕτως καὶ\nἐβασίλευσεν τὸν Σατανᾶν\nὅπλα τὴν μάχαιραν στόματί σου\nκατειχόμεθα τὸ ὄνομα Κυρίου\nκατειχόμεθα τὴν διδαχήν\nοἶδα οἰκεῖ\nτὸν Σατανᾶν οἰκεῖ\nὦτα τοῦ ἀκούειν τὸ Πνεῦμα\nτὸ ὄνομα ἀνακαινώσει γέγραπται\nἀπέκτειναν\nνίκα Ἔδωκεν βρῶμα\nἜδωκεν αὐτοῖς\nτιθέναι σκάνδαλον τῷ ἀδελφῷ\nἐλεύσομαι ἐν τάχει"
+  },
+  {
+   "n": 5,
+   "operation": "substitute",
+   "inputs": [
+    4,
+    "ROM 1:7",
+    "ROM 1:9",
+    "ROM 2:4",
+    "ROM 2:22",
+    "ROM 3:10",
+    "ROM 3:15",
+    "ROM 5:17",
+    "ROM 6:13",
+    "ROM 7:6",
+    "ROM 8:9",
+    "ROM 8:16",
+    "ROM 8:38",
+    "ROM 9:33",
+    "ROM 10:9",
+    "ROM 10:11",
+    "ROM 10:13",
+    "ROM 11:8",
+    "ROM 12:2",
+    "ROM 12:21",
+    "ROM 13:4",
+    "ROM 14:2",
+    "ROM 14:11",
+    "ROM 14:13",
+    "ROM 14:15",
+    "ROM 15:29",
+    "ROM 16:17",
+    "ROM 16:20",
+    "ROM 16:22"
+   ],
+   "kept": "clauses carried over unchanged: T6, T8, T14; in the changed clauses every word not named below is kept",
+   "changed": "a word is replaced by a related one (same root, same field, opposite, or figure). T1: ὁ γράψας ἄγγελοι τοῖς οὖσιν ἐν [ΤΟΠΟΣ] -> τῷ ἀγγέλῳ τῆς ἐν [ΤΟΠΟΣ] γράψον | T2: λέγει Κύριος φορεῖ τὴν μάχαιραν ὀξεῖς -> λέγει ὁ ἔχων τὴν ῥομφαίαν τὴν ὀξεῖαν | T3: οἶδα οἰκεῖ -> οἶδα κατοικεῖ | T4: ἐβασίλευσεν τὸν Σατανᾶν -> ὁ θρόνος τοῦ Σατανᾶ | T5: κατειχόμεθα τὸ ὄνομα Κυρίου -> κρατεῖτε τὸ ὄνομα Κυρίου | T7: ὁ μάρτυς μού ὁ πιστεύων -> ὁ μάρτυς μου ὁ πιστός μου | T9: τὸν Σατανᾶν οἰκεῖ -> ὁ Σατανᾶς κατοικεῖ | T11: κατειχόμεθα τὴν διδαχήν -> κρατοῦντας τὴν διδαχήν | T12: τιθέναι σκάνδαλον τῷ ἀδελφῷ -> βαλεῖν σκάνδαλον τῷ ἀδελφῷ | T13: φαγεῖν τὰ εἴδωλα μοιχεύειν -> φαγεῖν εἰδωλόθυτα πορνεῦσαι | T15: μετάνοιάν οὖν -> μετανόησον οὖν | T16: ἐλεύσομαι ἐν τάχει -> ἔρχομαι ταχύ | T17: ὅπλα τὴν μάχαιραν στόματί σου -> πολεμήσω τῇ ῥομφαίᾳ στόματί σου | T18: ὦτα τοῦ ἀκούειν τὸ Πνεῦμα -> οὖς ἀκουσάτω τὸ Πνεῦμα | T19: νίκα Ἔδωκεν βρῶμα -> τῷ νικῶντι δώσω μάννα | T20: Ἔδωκεν αὐτοῖς -> δώσω αὐτῷ | T21: τὸ ὄνομα ἀνακαινώσει γέγραπται -> ὄνομα καινὸν γεγραμμένον | T22: οὐδὲ εἷς οἶδα λαμβάνοντες -> οὐδεὶς οἶδεν ὁ λαμβάνων",
+   "text": "τῷ ἀγγέλῳ τῆς ἐν [ΤΟΠΟΣ] γράψον\nἡ πίστις ὑμῶν\nὁ μάρτυς μου ὁ πιστός μου\nμετανόησον οὖν\nφαγεῖν εἰδωλόθυτα πορνεῦσαι\nοὐδεὶς οἶδεν ὁ λαμβάνων\nλέγει ὁ ἔχων τὴν ῥομφαίαν τὴν ὀξεῖαν\nοὕτως καὶ\nὁ θρόνος τοῦ Σατανᾶ\nπολεμήσω τῇ ῥομφαίᾳ στόματί σου\nκρατεῖτε τὸ ὄνομα Κυρίου\nκρατοῦντας τὴν διδαχήν\nοἶδα κατοικεῖ\nὁ Σατανᾶς κατοικεῖ\nοὖς ἀκουσάτω τὸ Πνεῦμα\nὄνομα καινὸν γεγραμμένον\nἀπέκτειναν\nτῷ νικῶντι δώσω μάννα\nδώσω αὐτῷ\nβαλεῖν σκάνδαλον τῷ ἀδελφῷ\nἔρχομαι ταχύ"
+  },
+  {
+   "n": 6,
+   "operation": "revoice",
+   "inputs": [
+    5,
+    "ROM 1:8",
+    "ROM 6:13",
+    "ROM 7:6",
+    "ROM 8:9",
+    "ROM 10:9",
+    "ROM 10:13",
+    "ROM 11:3",
+    "ROM 11:8",
+    "ROM 12:21",
+    "ROM 13:4",
+    "ROM 14:15",
+    "ROM 15:29",
+    "ROM 16:20"
+   ],
+   "kept": "clauses carried over unchanged: T1, T2, T4, T7, T9, T11, T12, T13, T14, T15, T18, T20, T21, T22; in the changed clauses every word not named below is kept",
+   "changed": "speaker or addressee changes (the letter-writer or a general voice becomes the voice of the Lord speaking to one hearer). T3: οἶδα κατοικεῖ -> οἶδα κατοικεῖς | T5: κρατεῖτε τὸ ὄνομα Κυρίου -> κρατεῖς τὸ ὄνομά μου | T6: ἡ πίστις ὑμῶν -> ἡ πίστις μου | T8: ἀπέκτειναν -> ἀπεκτάνθη | T16: ἔρχομαι ταχύ -> ἔρχομαί σοι ταχύ | T17: πολεμήσω τῇ ῥομφαίᾳ στόματί σου -> πολεμήσω τῇ ῥομφαίᾳ στόματί μου | T19: τῷ νικῶντι δώσω μάννα -> τῷ νικῶντι δώσω αὐτῷ μάννα",
+   "text": "τῷ ἀγγέλῳ τῆς ἐν [ΤΟΠΟΣ] γράψον\nἡ πίστις μου\nὁ μάρτυς μου ὁ πιστός μου\nμετανόησον οὖν\nφαγεῖν εἰδωλόθυτα πορνεῦσαι\nοὐδεὶς οἶδεν ὁ λαμβάνων\nλέγει ὁ ἔχων τὴν ῥομφαίαν τὴν ὀξεῖαν\nοὕτως καὶ\nὁ θρόνος τοῦ Σατανᾶ\nπολεμήσω τῇ ῥομφαίᾳ στόματί μου\nκρατεῖς τὸ ὄνομά μου\nκρατοῦντας τὴν διδαχήν\nοἶδα κατοικεῖς\nὁ Σατανᾶς κατοικεῖ\nοὖς ἀκουσάτω τὸ Πνεῦμα\nὄνομα καινὸν γεγραμμένον\nἀπεκτάνθη\nτῷ νικῶντι δώσω αὐτῷ μάννα\nδώσω αὐτῷ\nβαλεῖν σκάνδαλον τῷ ἀδελφῷ\nἔρχομαί σοι ταχύ"
+  },
+  {
+   "n": 7,
+   "operation": "reorder",
+   "inputs": [
+    6,
+    "ROM 1:7",
+    "ROM 1:8",
+    "ROM 1:9",
+    "ROM 2:4",
+    "ROM 2:22",
+    "ROM 3:10",
+    "ROM 3:15",
+    "ROM 5:15",
+    "ROM 5:17",
+    "ROM 6:13",
+    "ROM 7:6",
+    "ROM 8:9",
+    "ROM 8:16",
+    "ROM 8:38",
+    "ROM 9:33",
+    "ROM 10:9",
+    "ROM 10:11",
+    "ROM 10:13",
+    "ROM 11:3",
+    "ROM 11:8",
+    "ROM 12:2",
+    "ROM 12:21",
+    "ROM 13:4",
+    "ROM 14:2",
+    "ROM 14:11",
+    "ROM 14:13",
+    "ROM 14:15",
+    "ROM 15:29",
+    "ROM 16:17",
+    "ROM 16:20",
+    "ROM 16:22"
+   ],
+   "kept": "all words not shown in the changes below; in the changed clauses every word not named below is kept",
+   "changed": "the clauses are moved into the order T1 to T22 and parts inside a clause are moved. T1: moved into place, text as before | T2: moved into place, text as before | T3: moved into place, text as before | T4: moved into place, text as before | T5: moved into place, text as before | T6: moved into place, text as before | T7: moved into place, text as before | T8: moved into place, text as before | T9: moved into place, text as before | T11: moved into place, text as before | T12: moved into place, text as before | T13: moved into place, text as before | T14: moved into place, text as before | T15: moved into place, text as before | T16: moved into place, text as before | T17: moved into place, text as before | T18: moved into place, text as before | T19: moved into place, text as before | T20: moved into place, text as before | T21: moved into place, text as before | T22: moved into place, text as before",
+   "text": "T1\tτῷ ἀγγέλῳ τῆς ἐν [ΤΟΠΟΣ] γράψον\nT2\tλέγει ὁ ἔχων τὴν ῥομφαίαν τὴν ὀξεῖαν\nT3\tοἶδα κατοικεῖς\nT4\tὁ θρόνος τοῦ Σατανᾶ\nT5\tκρατεῖς τὸ ὄνομά μου\nT6\tἡ πίστις μου\nT7\tὁ μάρτυς μου ὁ πιστός μου\nT8\tἀπεκτάνθη\nT9\tὁ Σατανᾶς κατοικεῖ\nT11\tκρατοῦντας τὴν διδαχήν\nT12\tβαλεῖν σκάνδαλον τῷ ἀδελφῷ\nT13\tφαγεῖν εἰδωλόθυτα πορνεῦσαι\nT14\tοὕτως καὶ\nT15\tμετανόησον οὖν\nT16\tἔρχομαί σοι ταχύ\nT17\tπολεμήσω τῇ ῥομφαίᾳ στόματί μου\nT18\tοὖς ἀκουσάτω τὸ Πνεῦμα\nT19\tτῷ νικῶντι δώσω αὐτῷ μάννα\nT20\tδώσω αὐτῷ\nT21\tὄνομα καινὸν γεγραμμένον\nT22\tοὐδεὶς οἶδεν ὁ λαμβάνων"
+  },
+  {
+   "n": 8,
+   "operation": "import",
+   "inputs": [
+    7,
+    "ROM 1:7",
+    "ROM 1:8",
+    "ROM 1:9",
+    "ROM 2:4",
+    "ROM 2:22",
+    "ROM 3:10",
+    "ROM 3:15",
+    "ROM 5:15",
+    "ROM 5:17",
+    "ROM 6:13",
+    "ROM 7:6",
+    "ROM 8:9",
+    "ROM 8:16",
+    "ROM 8:38",
+    "ROM 9:33",
+    "ROM 10:9",
+    "ROM 10:11",
+    "ROM 10:13",
+    "ROM 11:3",
+    "ROM 11:8",
+    "ROM 12:2",
+    "ROM 12:21",
+    "ROM 13:4",
+    "ROM 14:2",
+    "ROM 14:11",
+    "ROM 14:13",
+    "ROM 14:15",
+    "ROM 15:29",
+    "ROM 16:17",
+    "ROM 16:20",
+    "ROM 16:22"
+   ],
+   "kept": "all words not shown in the changes below; in the changed clauses every word not named below is kept",
+   "changed": "words of the target that nothing in the current text can supply are brought in as they stand. T1: τῷ ἀγγέλῳ τῆς ἐν [ΤΟΠΟΣ] γράψον -> Καὶ τῷ ἀγγέλῳ τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας γράψον | T2: λέγει ὁ ἔχων τὴν ῥομφαίαν τὴν ὀξεῖαν -> Τάδε λέγει ὁ ἔχων τὴν ῥομφαίαν τὴν δίστομον τὴν ὀξεῖαν | T3: οἶδα κατοικεῖς -> Οἶδα ποῦ κατοικεῖς· | T4: ὁ θρόνος τοῦ Σατανᾶ -> ὅπου ὁ θρόνος τοῦ Σατανᾶ· | T5: κρατεῖς τὸ ὄνομά μου -> καὶ κρατεῖς τὸ ὄνομά μου, | T6: ἡ πίστις μου -> καὶ οὐκ ἠρνήσω τὴν πίστιν μου | T7: ὁ μάρτυς μου ὁ πιστός μου -> καὶ ἐν ταῖς ἡμέραις Ἀντιπᾶς ὁ μάρτυς μου ὁ πιστός μου, | T8: ἀπεκτάνθη -> ὃς ἀπεκτάνθη παρ’ὑμῖν, | T9: ὁ Σατανᾶς κατοικεῖ -> ὅπου ὁ Σατανᾶς κατοικεῖ. | T10: new -> ἀλλ’ἔχω κατὰ σοῦ ὀλίγα, | T11: κρατοῦντας τὴν διδαχήν -> ὅτι ἔχεις ἐκεῖ κρατοῦντας τὴν διδαχὴν Βαλαάμ, | T12: βαλεῖν σκάνδαλον τῷ ἀδελφῷ -> ὃς ἐδίδασκεν τῷ Βαλὰκ βαλεῖν σκάνδαλον ἐνώπιον τῶν υἱῶν Ἰσραήλ, | T13: φαγεῖν εἰδωλόθυτα πορνεῦσαι -> φαγεῖν εἰδωλόθυτα καὶ πορνεῦσαι. | T14: οὕτως καὶ -> οὕτως ἔχεις καὶ σὺ κρατοῦντας τὴν διδαχὴν τῶν Νικολαϊτῶν ὁμοίως. | T15: μετανόησον οὖν -> μετανόησον οὖν· | T16: ἔρχομαί σοι ταχύ -> εἰ δὲ μή, ἔρχομαί σοι ταχύ | T17: πολεμήσω τῇ ῥομφαίᾳ στόματί μου -> καὶ πολεμήσω μετ’αὐτῶν ἐν τῇ ῥομφαίᾳ τοῦ στόματός μου. | T18: οὖς ἀκουσάτω τὸ Πνεῦμα -> Ὁ ἔχων οὖς ἀκουσάτω τί τὸ Πνεῦμα λέγει ταῖς ἐκκλησίαις. | T19: τῷ νικῶντι δώσω αὐτῷ μάννα -> Τῷ νικῶντι δώσω αὐτῷ τοῦ μάννα τοῦ κεκρυμμένου, | T20: δώσω αὐτῷ -> καὶ δώσω αὐτῷ ψῆφον λευκήν, | T21: ὄνομα καινὸν γεγραμμένον -> καὶ ἐπὶ τὴν ψῆφον ὄνομα καινὸν γεγραμμένον, | T22: οὐδεὶς οἶδεν ὁ λαμβάνων -> ὃ οὐδεὶς οἶδεν εἰ μὴ ὁ λαμβάνων.",
+   "text": "T1\tΚαὶ τῷ ἀγγέλῳ τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας γράψον\nT2\tΤάδε λέγει ὁ ἔχων τὴν ῥομφαίαν τὴν δίστομον τὴν ὀξεῖαν\nT3\tΟἶδα ποῦ κατοικεῖς·\nT4\tὅπου ὁ θρόνος τοῦ Σατανᾶ·\nT5\tκαὶ κρατεῖς τὸ ὄνομά μου,\nT6\tκαὶ οὐκ ἠρνήσω τὴν πίστιν μου\nT7\tκαὶ ἐν ταῖς ἡμέραις Ἀντιπᾶς ὁ μάρτυς μου ὁ πιστός μου,\nT8\tὃς ἀπεκτάνθη παρ’ὑμῖν,\nT9\tὅπου ὁ Σατανᾶς κατοικεῖ.\nT10\tἀλλ’ἔχω κατὰ σοῦ ὀλίγα,\nT11\tὅτι ἔχεις ἐκεῖ κρατοῦντας τὴν διδαχὴν Βαλαάμ,\nT12\tὃς ἐδίδασκεν τῷ Βαλὰκ βαλεῖν σκάνδαλον ἐνώπιον τῶν υἱῶν Ἰσραήλ,\nT13\tφαγεῖν εἰδωλόθυτα καὶ πορνεῦσαι.\nT14\tοὕτως ἔχεις καὶ σὺ κρατοῦντας τὴν διδαχὴν τῶν Νικολαϊτῶν ὁμοίως.\nT15\tμετανόησον οὖν·\nT16\tεἰ δὲ μή, ἔρχομαί σοι ταχύ\nT17\tκαὶ πολεμήσω μετ’αὐτῶν ἐν τῇ ῥομφαίᾳ τοῦ στόματός μου.\nT18\tὉ ἔχων οὖς ἀκουσάτω τί τὸ Πνεῦμα λέγει ταῖς ἐκκλησίαις.\nT19\tΤῷ νικῶντι δώσω αὐτῷ τοῦ μάννα τοῦ κεκρυμμένου,\nT20\tκαὶ δώσω αὐτῷ ψῆφον λευκήν,\nT21\tκαὶ ἐπὶ τὴν ψῆφον ὄνομα καινὸν γεγραμμένον,\nT22\tὃ οὐδεὶς οἶδεν εἰ μὴ ὁ λαμβάνων."
+  }
+ ],
+ "accounting": [
+  {
+   "clause": "T1",
+   "origin": "source",
+   "source_refs": [
+    "ROM 8:38",
+    "ROM 16:22",
+    "ROM 1:7"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    5,
+    7,
+    8
+   ],
+   "note": "Reached from ROM 8:38, ROM 16:22, ROM 1:7 by compress, fuse, substitute; words imported: Καὶ ἐκκλησίας"
+  },
+  {
+   "clause": "T2",
+   "origin": "source",
+   "source_refs": [
+    "ROM 14:11",
+    "ROM 13:4",
+    "ROM 3:15"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    5,
+    7,
+    8
+   ],
+   "note": "Reached from ROM 14:11, ROM 13:4, ROM 3:15 by compress, fuse, substitute; words imported: Τάδε δίστομον. μάχαιρα to ῥομφαία and φορεῖ to ἔχων are same-field substitutes; δίστομον and Τάδε are imported"
+  },
+  {
+   "clause": "T3",
+   "origin": "source",
+   "source_refs": [
+    "ROM 15:29",
+    "ROM 8:9"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8
+   ],
+   "note": "Reached from ROM 15:29, ROM 8:9 by compress, fuse, substitute, revoice; words imported: ποῦ"
+  },
+  {
+   "clause": "T4",
+   "origin": "source",
+   "source_refs": [
+    "ROM 5:17",
+    "ROM 16:20"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    5,
+    7,
+    8
+   ],
+   "note": "Reached from ROM 5:17, ROM 16:20 by compress, fuse, substitute; words imported: ὅπου. reigning to throne is a same-field substitute"
+  },
+  {
+   "clause": "T5",
+   "origin": "source",
+   "source_refs": [
+    "ROM 7:6",
+    "ROM 10:13"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8
+   ],
+   "note": "Reached from ROM 7:6, ROM 10:13 by compress, fuse, substitute, revoice; words imported: καὶ"
+  },
+  {
+   "clause": "T6",
+   "origin": "source",
+   "source_refs": [
+    "ROM 1:8"
+   ],
+   "steps": [
+    1,
+    2,
+    6,
+    7,
+    8
+   ],
+   "note": "Reached from ROM 1:8 by compress, revoice; words imported: καὶ οὐκ ἠρνήσω τὴν πίστιν. the denial (ἠρνήσω) has no source"
+  },
+  {
+   "clause": "T7",
+   "origin": "source",
+   "source_refs": [
+    "ROM 1:9",
+    "ROM 10:11"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    5,
+    7,
+    8
+   ],
+   "note": "Reached from ROM 1:9, ROM 10:11 by compress, fuse, substitute; words imported: καὶ ἐν ταῖς ἡμέραις Ἀντιπᾶς. πιστεύων to πιστός shares the root; Ἀντιπᾶς is imported"
+  },
+  {
+   "clause": "T8",
+   "origin": "source",
+   "source_refs": [
+    "ROM 11:3"
+   ],
+   "steps": [
+    1,
+    2,
+    6,
+    7,
+    8
+   ],
+   "note": "Reached from ROM 11:3 by compress, revoice; words imported: ὃς παρ’ὑμῖν,"
+  },
+  {
+   "clause": "T9",
+   "origin": "source",
+   "source_refs": [
+    "ROM 16:20",
+    "ROM 8:9"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    5,
+    7,
+    8
+   ],
+   "note": "Reached from ROM 16:20, ROM 8:9 by compress, fuse, substitute; words imported: ὅπου"
+  },
+  {
+   "clause": "T10",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    8
+   ],
+   "note": "No line of this source supplies it; the source lacks: ἀλλ’ἔχω κατὰ σοῦ ὀλίγα,"
+  },
+  {
+   "clause": "T11",
+   "origin": "source",
+   "source_refs": [
+    "ROM 7:6",
+    "ROM 16:17"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    5,
+    7,
+    8
+   ],
+   "note": "Reached from ROM 7:6, ROM 16:17 by compress, fuse, substitute; words imported: ὅτι ἔχεις ἐκεῖ Βαλαάμ,"
+  },
+  {
+   "clause": "T12",
+   "origin": "source",
+   "source_refs": [
+    "ROM 14:13"
+   ],
+   "steps": [
+    1,
+    2,
+    4,
+    5,
+    7,
+    8
+   ],
+   "note": "Reached from ROM 14:13 by compress, invert, substitute; words imported: ὃς ἐδίδασκεν Βαλὰκ ἐνώπιον τῶν υἱῶν Ἰσραήλ,. the prohibition is turned into a charge; Βαλάκ, ἐνώπιον and the sons of Israel are imported"
+  },
+  {
+   "clause": "T13",
+   "origin": "source",
+   "source_refs": [
+    "ROM 14:2",
+    "ROM 2:22"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    5,
+    7,
+    8
+   ],
+   "note": "Reached from ROM 14:2, ROM 2:22 by compress, fuse, substitute; words imported: καὶ. μοιχεύειν to πορνεῦσαι is a same-field substitute"
+  },
+  {
+   "clause": "T14",
+   "origin": "source",
+   "source_refs": [
+    "ROM 5:15"
+   ],
+   "steps": [
+    1,
+    2,
+    7,
+    8
+   ],
+   "note": "Reached from ROM 5:15 by compress; words imported: ἔχεις σὺ κρατοῦντας τὴν διδαχὴν τῶν Νικολαϊτῶν ὁμοίως."
+  },
+  {
+   "clause": "T15",
+   "origin": "source",
+   "source_refs": [
+    "ROM 2:4",
+    "ROM 14:13"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    5,
+    7,
+    8
+   ],
+   "note": "Reached from ROM 2:4, ROM 14:13 by compress, fuse, substitute; no import needed"
+  },
+  {
+   "clause": "T16",
+   "origin": "source",
+   "source_refs": [
+    "ROM 15:29",
+    "ROM 16:20"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8
+   ],
+   "note": "Reached from ROM 15:29, ROM 16:20 by compress, fuse, substitute, revoice; words imported: εἰ δὲ μή,"
+  },
+  {
+   "clause": "T17",
+   "origin": "source",
+   "source_refs": [
+    "ROM 6:13",
+    "ROM 13:4",
+    "ROM 10:9"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8
+   ],
+   "note": "Reached from ROM 6:13, ROM 13:4, ROM 10:9 by compress, fuse, substitute, revoice; words imported: καὶ μετ’αὐτῶν ἐν τοῦ στόματός"
+  },
+  {
+   "clause": "T18",
+   "origin": "source",
+   "source_refs": [
+    "ROM 11:8",
+    "ROM 8:16"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8
+   ],
+   "note": "Reached from ROM 11:8, ROM 8:16 by compress, fuse, invert, substitute; words imported: Ὁ ἔχων τί λέγει ταῖς ἐκκλησίαις."
+  },
+  {
+   "clause": "T19",
+   "origin": "source",
+   "source_refs": [
+    "ROM 11:8",
+    "ROM 12:21",
+    "ROM 14:15"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8
+   ],
+   "note": "Reached from ROM 11:8, ROM 12:21, ROM 14:15 by compress, fuse, substitute, revoice; words imported: τοῦ τοῦ κεκρυμμένου,. βρῶμα to μάννα is a figure; κεκρυμμένου is imported"
+  },
+  {
+   "clause": "T20",
+   "origin": "source",
+   "source_refs": [
+    "ROM 11:8"
+   ],
+   "steps": [
+    1,
+    2,
+    5,
+    7,
+    8
+   ],
+   "note": "Reached from ROM 11:8 by compress, substitute; words imported: καὶ ψῆφον λευκήν,"
+  },
+  {
+   "clause": "T21",
+   "origin": "source",
+   "source_refs": [
+    "ROM 9:33",
+    "ROM 10:13",
+    "ROM 12:2"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    5,
+    7,
+    8
+   ],
+   "note": "Reached from ROM 9:33, ROM 10:13, ROM 12:2 by compress, fuse, substitute; words imported: καὶ ἐπὶ τὴν ψῆφον"
+  },
+  {
+   "clause": "T22",
+   "origin": "source",
+   "source_refs": [
+    "ROM 3:10",
+    "ROM 15:29",
+    "ROM 5:17"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    5,
+    7,
+    8
+   ],
+   "note": "Reached from ROM 3:10, ROM 15:29, ROM 5:17 by compress, fuse, substitute; words imported: εἰ μὴ"
+  }
+ ]
+}

@@ -1,0 +1,380 @@
+{
+ "job": "P-I2",
+ "source_read_to": "IGN2 15.1",
+ "steps": [
+  {
+   "n": 1,
+   "operation": "select",
+   "inputs": [
+    "IGN2 1.2",
+    "IGN2 5.2",
+    "IGN2 6.1",
+    "IGN2 6.2",
+    "IGN2 9.1",
+    "IGN2 10.1",
+    "IGN2 10.2",
+    "IGN2 11.1",
+    "IGN2 12.1",
+    "IGN2 14.1",
+    "IGN2 15.1"
+   ],
+   "kept": "lines IGN2 1.2, IGN2 5.2, IGN2 6.1, IGN2 6.2, IGN2 9.1, IGN2 10.1, IGN2 10.2, IGN2 11.1, IGN2 12.1, IGN2 14.1, IGN2 15.1",
+   "changed": "all other lines set aside",
+   "text": "IGN2 1.2 IGN2 5.2 IGN2 6.1 IGN2 6.2 IGN2 9.1 IGN2 10.1 IGN2 10.2 IGN2 11.1 IGN2 12.1 IGN2 14.1 IGN2 15.1"
+  },
+  {
+   "n": 2,
+   "operation": "compress",
+   "inputs": [
+    1
+   ],
+   "kept": "key words of the kept lines, in source order",
+   "changed": "each passage cut to the few words that survive in a target clause; nothing added",
+   "text": "κεκτημένοι· ὀνόματι\nὁ ἄρχων τοῦ αἰῶνος τούτου\nἐπακούειν· πνεῦμα· ἐκκλησίαι\nἀποθανεῖν· ἐν ὑμῖν\nνομίσματα δύο\nχαρακτῆρα ἐπικείμενον· καινότητα· γέγραπται\nπροκαθημένου τοῦ ἐπισκόπου εἰς τόπον θεοῦ καὶ τῶν πρεσβυτέρων εἰς τόπον συνεδρίου· ὁ ἄρχων τοῦ αἰῶνος τούτου\nὃν τινες ἀρνοῦνται· πίστει\nπαρὼν\nὑπέρθεσθε οὖν· μεταβάλεσθε\nμικρότερος\nτινὰς οὕτως ἔχοντας· διδαχήν\nοἶδα\nοἶδα· μηδεὶς· ἐὰν μή· λαβόντες\nτῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας· ἐπισκόπῳ· γράφω"
+  },
+  {
+   "n": 3,
+   "operation": "reorder",
+   "inputs": [
+    2
+   ],
+   "kept": "the same fragments",
+   "changed": "fragments moved from source order into the order of the target clauses",
+   "text": "τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας· ἐπισκόπῳ· γράφω\nοἶδα\nπροκαθημένου τοῦ ἐπισκόπου εἰς τόπον θεοῦ καὶ τῶν πρεσβυτέρων εἰς τόπον συνεδρίου· ὁ ἄρχων τοῦ αἰῶνος τούτου\nκεκτημένοι· ὀνόματι\nὃν τινες ἀρνοῦνται· πίστει\nἀποθανεῖν· ἐν ὑμῖν\nὁ ἄρχων τοῦ αἰῶνος τούτου\nμικρότερος\nτινὰς οὕτως ἔχοντας· διδαχήν\nὑπέρθεσθε οὖν· μεταβάλεσθε\nπαρὼν\nἐπακούειν· πνεῦμα· ἐκκλησίαι\nνομίσματα δύο\nχαρακτῆρα ἐπικείμενον· καινότητα· γέγραπται\nοἶδα· μηδεὶς· ἐὰν μή· λαβόντες"
+  },
+  {
+   "n": 4,
+   "operation": "substitute",
+   "inputs": [
+    "IGN2 14.1",
+    "IGN2 15.1",
+    "IGN2 1.2",
+    "IGN2 10.1",
+    "IGN2 5.2",
+    "IGN2 10.2",
+    3
+   ],
+   "kept": "ἐκκλησίας, [ΤΟΠΟΣ], ὀνόματι, ὑμῖν, οὖν",
+   "changed": "ἐπισκόπῳ→ἀγγέλῳ, γράφω→γράψον; κεκτημένοι→κρατεῖς in the Speaker's voice; ἀποθανεῖν→ἀπεκτάνθη; μεταβάλεσθε→μετανόησον",
+   "text": "Καὶ τῷ ἀγγέλῳ τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας γράψον\nοἶδα\nπροκαθημένου τοῦ ἐπισκόπου εἰς τόπον θεοῦ καὶ τῶν πρεσβυτέρων εἰς τόπον συνεδρίου· ὁ ἄρχων τοῦ αἰῶνος τούτου\nκαὶ κρατεῖς τὸ ὄνομά μου,\nὃν τινες ἀρνοῦνται· πίστει\nὃς ἀπεκτάνθη παρ’ὑμῖν,\nὁ ἄρχων τοῦ αἰῶνος τούτου\nμικρότερος\nτινὰς οὕτως ἔχοντας· διδαχήν\nμετανόησον οὖν·\nπαρὼν\nἐπακούειν· πνεῦμα· ἐκκλησίαι\nνομίσματα δύο\nχαρακτῆρα ἐπικείμενον· καινότητα· γέγραπται\nοἶδα· μηδεὶς· ἐὰν μή· λαβόντες"
+  },
+  {
+   "n": 5,
+   "operation": "transfer",
+   "inputs": [
+    "IGN2 6.1",
+    "IGN2 1.2",
+    4
+   ],
+   "kept": "the presiding seat and the ruler of this age",
+   "changed": "what is said of God's seat (the bishop presiding in God's place) is said of the ruler of this age, named Σατανᾶ; the seat is called θρόνος",
+   "text": "Καὶ τῷ ἀγγέλῳ τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας γράψον\nοἶδα\nὅπου ὁ θρόνος τοῦ Σατανᾶ·\nκαὶ κρατεῖς τὸ ὄνομά μου,\nὃν τινες ἀρνοῦνται· πίστει\nὃς ἀπεκτάνθη παρ’ὑμῖν,\nὁ ἄρχων τοῦ αἰῶνος τούτου\nμικρότερος\nτινὰς οὕτως ἔχοντας· διδαχήν\nμετανόησον οὖν·\nπαρὼν\nἐπακούειν· πνεῦμα· ἐκκλησίαι\nνομίσματα δύο\nχαρακτῆρα ἐπικείμενον· καινότητα· γέγραπται\nοἶδα· μηδεὶς· ἐὰν μή· λαβόντες"
+  },
+  {
+   "n": 6,
+   "operation": "invert",
+   "inputs": [
+    "IGN2 9.1",
+    "IGN2 1.1",
+    5
+   ],
+   "kept": "ἀρνοῦνται, πίστει",
+   "changed": "'some deny' becomes 'you did not deny' (οὐκ ἠρνήσω), second person, the Speaker's πίστιν μου",
+   "text": "Καὶ τῷ ἀγγέλῳ τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας γράψον\nοἶδα\nὅπου ὁ θρόνος τοῦ Σατανᾶ·\nκαὶ κρατεῖς τὸ ὄνομά μου,\nκαὶ οὐκ ἠρνήσω τὴν πίστιν μου\nὃς ἀπεκτάνθη παρ’ὑμῖν,\nὁ ἄρχων τοῦ αἰῶνος τούτου\nμικρότερος\nτινὰς οὕτως ἔχοντας· διδαχήν\nμετανόησον οὖν·\nπαρὼν\nἐπακούειν· πνεῦμα· ἐκκλησίαι\nνομίσματα δύο\nχαρακτῆρα ἐπικείμενον· καινότητα· γέγραπται\nοἶδα· μηδεὶς· ἐὰν μή· λαβόντες"
+  },
+  {
+   "n": 7,
+   "operation": "fuse",
+   "inputs": [
+    "IGN2 5.2",
+    "IGN2 9.1",
+    "IGN2 12.1",
+    "IGN2 6.2",
+    6
+   ],
+   "kept": "χαρακτῆρα ἐπικείμενον, καινότητα, γέγραπται; οἶδα, λαβόντες",
+   "changed": "stamp, newness and writing fused into 'a new name written on the stone'; οἶδα with a negated subject and an exception fused into one saying",
+   "text": "Καὶ τῷ ἀγγέλῳ τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας γράψον\nοἶδα\nὅπου ὁ θρόνος τοῦ Σατανᾶ·\nκαὶ κρατεῖς τὸ ὄνομά μου,\nκαὶ οὐκ ἠρνήσω τὴν πίστιν μου\nὃς ἀπεκτάνθη παρ’ὑμῖν,\nὁ ἄρχων τοῦ αἰῶνος τούτου\nμικρότερος\nτινὰς οὕτως ἔχοντας· διδαχήν\nμετανόησον οὖν·\nπαρὼν\nἐπακούειν· πνεῦμα· ἐκκλησίαι\nνομίσματα δύο\nκαὶ ἐπὶ τὴν ψῆφον ὄνομα καινὸν γεγραμμένον,\nὃ οὐδεὶς οἶδεν εἰ μὴ ὁ λαμβάνων."
+  },
+  {
+   "n": 8,
+   "operation": "import",
+   "inputs": [
+    7
+   ],
+   "kept": "the fragments already present (οἶδα, ὁ ἄρχων, μικρότερος, οὕτως ἔχοντας, διδαχήν, παρών, ἐπακούειν, νομίσματα)",
+   "changed": "target clauses the source cannot supply (the sword-speaker formula, κατοικεῖ, Ἀντιπᾶς, ὀλίγα, Βαλαάμ, Βαλάκ, εἰδωλόθυτα, Νικολαϊτῶν, ἔρχομαι ταχύ, πολεμήσω, οὖς, νικῶντι, μάννα, ψῆφον λευκήν) brought in as they stand",
+   "text": "Καὶ τῷ ἀγγέλῳ τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας γράψον\nΤάδε λέγει ὁ ἔχων τὴν ῥομφαίαν τὴν δίστομον τὴν ὀξεῖαν\nΟἶδα ποῦ κατοικεῖς·\nὅπου ὁ θρόνος τοῦ Σατανᾶ·\nκαὶ κρατεῖς τὸ ὄνομά μου,\nκαὶ οὐκ ἠρνήσω τὴν πίστιν μου\nκαὶ ἐν ταῖς ἡμέραις Ἀντιπᾶς ὁ μάρτυς μου ὁ πιστός μου,\nὃς ἀπεκτάνθη παρ’ὑμῖν,\nὅπου ὁ Σατανᾶς κατοικεῖ.\nἀλλ’ἔχω κατὰ σοῦ ὀλίγα,\nὅτι ἔχεις ἐκεῖ κρατοῦντας τὴν διδαχὴν Βαλαάμ,\nὃς ἐδίδασκεν τῷ Βαλὰκ βαλεῖν σκάνδαλον ἐνώπιον τῶν υἱῶν Ἰσραήλ,\nφαγεῖν εἰδωλόθυτα καὶ πορνεῦσαι.\nοὕτως ἔχεις καὶ σὺ κρατοῦντας τὴν διδαχὴν τῶν Νικολαϊτῶν ὁμοίως.\nμετανόησον οὖν·\nεἰ δὲ μή, ἔρχομαί σοι ταχύ\nκαὶ πολεμήσω μετ’αὐτῶν ἐν τῇ ῥομφαίᾳ τοῦ στόματός μου.\nὉ ἔχων οὖς ἀκουσάτω τί τὸ Πνεῦμα λέγει ταῖς ἐκκλησίαις.\nΤῷ νικῶντι δώσω αὐτῷ τοῦ μάννα τοῦ κεκρυμμένου,\nκαὶ δώσω αὐτῷ ψῆφον λευκήν,\nκαὶ ἐπὶ τὴν ψῆφον ὄνομα καινὸν γεγραμμένον,\nὃ οὐδεὶς οἶδεν εἰ μὴ ὁ λαμβάνων."
+  }
+ ],
+ "accounting": [
+  {
+   "clause": "T1",
+   "origin": "source",
+   "source_refs": [
+    "IGN2 14.1",
+    "IGN2 15.1"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "note": "τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας (14.1) and ἐπισκόπῳ, γράφω (15.1); ἐπισκόπῳ replaced by ἀγγέλῳ, γράφω put in the imperative"
+  },
+  {
+   "clause": "T2",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    8
+   ],
+   "note": "Τάδε λέγει ὁ ἔχων τὴν ῥομφαίαν τὴν δίστομον τὴν ὀξεῖαν: no sword or speaker-formula in the source"
+  },
+  {
+   "clause": "T3",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    1,
+    2,
+    3,
+    8
+   ],
+   "note": "κατοικεῖς and ποῦ are not in the source; only οἶδα (12.1) is present"
+  },
+  {
+   "clause": "T4",
+   "origin": "source",
+   "source_refs": [
+    "IGN2 6.1",
+    "IGN2 1.2"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    5
+   ],
+   "note": "the bishop presiding 'in the place of God' and the council seat (6.1) transferred to the ruler of this age (1.2), named Σατανᾶ: what is said of God's seat is said of Satan's; θρόνος is the figure for the presiding seat"
+  },
+  {
+   "clause": "T5",
+   "origin": "source",
+   "source_refs": [
+    "IGN2 1.2",
+    "IGN2 10.1",
+    "IGN2 15.1"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "note": "ὀνόματι (1.2, 10.1) and κεκτημένοι (15.1) put into the Speaker's voice: κρατεῖς τὸ ὄνομά μου"
+  },
+  {
+   "clause": "T6",
+   "origin": "source",
+   "source_refs": [
+    "IGN2 9.1",
+    "IGN2 1.1"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    6
+   ],
+   "note": "'some deny' (ἀρνοῦνται) inverted to 'you did not deny'; πίστει (9.1) to τὴν πίστιν μου"
+  },
+  {
+   "clause": "T7",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    8
+   ],
+   "note": "Ἀντιπᾶς, μάρτυς, ἡμέραις are not in the source"
+  },
+  {
+   "clause": "T8",
+   "origin": "source",
+   "source_refs": [
+    "IGN2 5.2"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "note": "ἀποθανεῖν (5.2) replaced by the passive ἀπεκτάνθη; ἐν ὑμῖν→παρ' ὑμῖν"
+  },
+  {
+   "clause": "T9",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    1,
+    2,
+    3,
+    8
+   ],
+   "note": "κατοικεῖ is not in the source; ὁ ἄρχων τοῦ αἰῶνος τούτου (1.2) is present as a figure for Satan"
+  },
+  {
+   "clause": "T10",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    1,
+    2,
+    3,
+    8
+   ],
+   "note": "ὀλίγα and the charge formula are not in the source; μικρότερος (11.1) is the nearest word"
+  },
+  {
+   "clause": "T11",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    8
+   ],
+   "note": "Βαλαάμ and κρατοῦντας are not in the source; 11.1 has ἔχοντας and 6.2 has διδαχήν"
+  },
+  {
+   "clause": "T12",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    8
+   ],
+   "note": "Βαλάκ, Ἰσραήλ, σκάνδαλον are not in the source"
+  },
+  {
+   "clause": "T13",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    8
+   ],
+   "note": "εἰδωλόθυτα and πορνεῦσαι are not in the source"
+  },
+  {
+   "clause": "T14",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    1,
+    2,
+    3,
+    8
+   ],
+   "note": "Νικολαϊτῶν is not in the source; 11.1 has οὕτως ἔχοντας and 6.2 διδαχήν"
+  },
+  {
+   "clause": "T15",
+   "origin": "source",
+   "source_refs": [
+    "IGN2 10.2"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "note": "ὑπέρθεσθε οὖν ... μεταβάλεσθε: the imperative with οὖν kept, μεταβάλεσθε replaced by μετανόησον (same prefix field)"
+  },
+  {
+   "clause": "T16",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    1,
+    2,
+    3,
+    8
+   ],
+   "note": "ἔρχομαι and ταχύ are not in the source; 9.2 παρών is the nearest word"
+  },
+  {
+   "clause": "T17",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    8
+   ],
+   "note": "πολεμήσω, ῥομφαία, στόματος are not in the source"
+  },
+  {
+   "clause": "T18",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    1,
+    2,
+    3,
+    8
+   ],
+   "note": "οὖς is not in the source; ἐπακούειν, πνεῦμα, ἐκκλησίαι are present but the formula is not"
+  },
+  {
+   "clause": "T19",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    8
+   ],
+   "note": "νικῶντι, δώσω, μάννα are not in the source"
+  },
+  {
+   "clause": "T20",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    1,
+    2,
+    3,
+    8
+   ],
+   "note": "ψῆφος, λευκήν, δώσω are not in the source; the two coins (5.2) are the nearest figure"
+  },
+  {
+   "clause": "T21",
+   "origin": "source",
+   "source_refs": [
+    "IGN2 5.2",
+    "IGN2 9.1",
+    "IGN2 12.1"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    7
+   ],
+   "note": "the stamp laid on the coin (χαρακτῆρα ἐπικείμενον, 5.2) becomes the name on the stone; καινότητα (9.1)→καινόν; γέγραπται (12.1)"
+  },
+  {
+   "clause": "T22",
+   "origin": "source",
+   "source_refs": [
+    "IGN2 12.1",
+    "IGN2 6.2",
+    "IGN2 5.2"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    7
+   ],
+   "note": "οἶδα (12.1), μηδείς→οὐδείς, ἐὰν μή→εἰ μή (5.2), λαβόντες→λαμβάνων (6.2) fused"
+  }
+ ]
+}

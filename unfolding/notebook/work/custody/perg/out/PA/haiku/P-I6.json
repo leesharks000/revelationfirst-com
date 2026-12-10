@@ -1,0 +1,30 @@
+{"job": "P-I6", "source_read_to": "IGN6 13.2", "steps": [
+{"n": 1, "operation": "select", "inputs": ["IGN6 7.1", "IGN6 8.1"], "kept": "the two references named in inputs", "changed": "every other line of IGN6 set aside", "text": "IGN6 7.1 IGN6 8.1"},
+{"n": 2, "operation": "compress", "inputs": ["1"], "kept": "ἐάν πως μετανοήσωσιν; οἱ οὖν ἀντιλέγοντες", "changed": "each passage cut to its key clauses; the rest of each line dropped", "text": "ἐάν πως μετανοήσωσιν· οἱ οὖν ἀντιλέγοντες."},
+{"n": 3, "operation": "substitute", "inputs": ["2"], "kept": "οὖν", "changed": "μετανοήσωσιν to μετανόησον (same root; the addressee changed from the third-person plural to the second-person singular); ἐάν πως and οἱ ἀντιλέγοντες dropped", "text": "μετανόησον οὖν·"},
+{"n": 4, "operation": "import", "inputs": ["3", "TARGET.txt"], "kept": "T15 as it stands in step 3", "changed": "the rest of the step-3 text dropped; T1 to T14 and T16 to T22 brought in from TARGET.txt as they stand, because IGN6 7.1 and 8.1 supply no church-address, sword, witnesses, manna or stone", "text": "Καὶ τῷ ἀγγέλῳ τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας γράψον Τάδε λέγει ὁ ἔχων τὴν ῥομφαίαν τὴν δίστομον τὴν ὀξεῖαν Οἶδα ποῦ κατοικεῖς· ὅπου ὁ θρόνος τοῦ Σατανᾶ· καὶ κρατεῖς τὸ ὄνομά μου, καὶ οὐκ ἠρνήσω τὴν πίστιν μου καὶ ἐν ταῖς ἡμέραις Ἀντιπᾶς ὁ μάρτυς μου ὁ πιστός μου, ὃς ἀπεκτάνθη παρ’ὑμῖν, ὅπου ὁ Σατανᾶς κατοικεῖ. ἀλλ’ἔχω κατὰ σοῦ ὀλίγα, ὅτι ἔχεις ἐκεῖ κρατοῦντας τὴν διδαχὴν Βαλαάμ, ὃς ἐδίδασκεν τῷ Βαλὰκ βαλεῖν σκάνδαλον ἐνώπιον τῶν υἱῶν Ἰσραήλ, φαγεῖν εἰδωλόθυτα καὶ πορνεῦσαι. οὕτως ἔχεις καὶ σὺ κρατοῦντας τὴν διδαχὴν τῶν Νικολαϊτῶν ὁμοίως. μετανόησον οὖν· εἰ δὲ μή, ἔρχομαί σοι ταχύ καὶ πολεμήσω μετ’αὐτῶν ἐν τῇ ῥομφαίᾳ τοῦ στόματός μου. Ὁ ἔχων οὖς ἀκουσάτω τί τὸ Πνεῦμα λέγει ταῖς ἐκκλησίαις. Τῷ νικῶντι δώσω αὐτῷ τοῦ μάννα τοῦ κεκρυμμένου, καὶ δώσω αὐτῷ ψῆφον λευκήν, καὶ ἐπὶ τὴν ψῆφον ὄνομα καινὸν γεγραμμένον, ὃ οὐδεὶς οἶδεν εἰ μὴ ὁ λαμβάνων."}
+],
+"accounting": [
+{"clause": "T1", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN6 has no church-address in the kept lines and no writing verb; imported."},
+{"clause": "T2", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN6 8.1 has the sword (μάχαιραν) but not kept, and no having-clause or Τάδε λέγει; the sword's epithets are absent; imported."},
+{"clause": "T3", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN6 has no Οἶδα and no where-clause in the kept lines; imported."},
+{"clause": "T4", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN6 has no throne of Satan in the kept lines; imported."},
+{"clause": "T5", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN6 has no holding of the name in the kept lines; imported."},
+{"clause": "T6", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN6 has no denial of faith in the kept lines; imported."},
+{"clause": "T7", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN6 names no witness and no days in the kept lines; imported."},
+{"clause": "T8", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN6 has no killing of a named witness among the addressees in the kept lines; imported."},
+{"clause": "T9", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN6 has no dwelling place of Satan in the kept lines; imported."},
+{"clause": "T10", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN6 has no small charge against the addressees; imported."},
+{"clause": "T11", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN6 has no teaching held by the addressees and no Balaam; imported."},
+{"clause": "T12", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN6 has no Balak and no sowing of stumbling before Israel's sons; imported."},
+{"clause": "T13", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN6 has no eating of idol-meat or fornication in the kept lines; imported."},
+{"clause": "T14", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN6 names no Nicolaitans; imported."},
+{"clause": "T15", "origin": "source", "source_refs": ["IGN6 8.1", "IGN6 7.1"], "steps": ["2", "3", "4"], "note": "μετανοήσωσιν (8.1) to μετανόησον (same root, addressee changed); οὖν carried from οἱ οὖν ἀντιλέγοντες (7.1)."},
+{"clause": "T16", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN6 has no coming of the writer and no conditional negative in the kept lines; imported."},
+{"clause": "T17", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN6 has no fighting with the mouth's sword in the kept lines; imported."},
+{"clause": "T18", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN6 has no Spirit speaking to the churches and no hearing clause in the kept lines; imported."},
+{"clause": "T19", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN6 has no manna and no giving to the conqueror in the kept lines; imported."},
+{"clause": "T20", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN6 has no white stone and no giving; imported."},
+{"clause": "T21", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN6 has no inscribed name in the kept lines; imported."},
+{"clause": "T22", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN6 has no receiver-only knowledge of a name in the kept lines; imported."}
+]}

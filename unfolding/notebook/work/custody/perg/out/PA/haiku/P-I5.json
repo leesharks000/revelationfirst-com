@@ -1,0 +1,30 @@
+{"job": "P-I5", "source_read_to": "IGN5 11.2", "steps": [
+{"n": 1, "operation": "select", "inputs": ["IGN5 7.1"], "kept": "the reference named in inputs", "changed": "every other line of IGN5 set aside", "text": "IGN5 7.1"},
+{"n": 2, "operation": "compress", "inputs": ["1"], "kept": "οἶδεν; ποῦ ὑπάγει", "changed": "γάρ, πόθεν ἔρχεται καὶ dropped, leaving the knowing and the where-clause", "text": "οἶδεν ποῦ ὑπάγει."},
+{"n": 3, "operation": "substitute", "inputs": ["2"], "kept": "ποῦ", "changed": "οἶδεν to Οἶδα (same root, first person); ὑπάγει to κατοικεῖς (same field: where one goes or dwells)", "text": "Οἶδα ποῦ κατοικεῖς."},
+{"n": 4, "operation": "import", "inputs": ["3", "TARGET.txt"], "kept": "T3 as it stands in step 3", "changed": "the rest of the step-3 text dropped; T1, T2 and T4 to T22 brought in from TARGET.txt as they stand, because IGN5 7.1 supplies no church-address, sword, throne, witness, manna or stone", "text": "Καὶ τῷ ἀγγέλῳ τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας γράψον Τάδε λέγει ὁ ἔχων τὴν ῥομφαίαν τὴν δίστομον τὴν ὀξεῖαν Οἶδα ποῦ κατοικεῖς· ὅπου ὁ θρόνος τοῦ Σατανᾶ· καὶ κρατεῖς τὸ ὄνομά μου, καὶ οὐκ ἠρνήσω τὴν πίστιν μου καὶ ἐν ταῖς ἡμέραις Ἀντιπᾶς ὁ μάρτυς μου ὁ πιστός μου, ὃς ἀπεκτάνθη παρ’ὑμῖν, ὅπου ὁ Σατανᾶς κατοικεῖ. ἀλλ’ἔχω κατὰ σοῦ ὀλίγα, ὅτι ἔχεις ἐκεῖ κρατοῦντας τὴν διδαχὴν Βαλαάμ, ὃς ἐδίδασκεν τῷ Βαλὰκ βαλεῖν σκάνδαλον ἐνώπιον τῶν υἱῶν Ἰσραήλ, φαγεῖν εἰδωλόθυτα καὶ πορνεῦσαι. οὕτως ἔχεις καὶ σὺ κρατοῦντας τὴν διδαχὴν τῶν Νικολαϊτῶν ὁμοίως. μετανόησον οὖν· εἰ δὲ μή, ἔρχομαί σοι ταχύ καὶ πολεμήσω μετ’αὐτῶν ἐν τῇ ῥομφαίᾳ τοῦ στόματός μου. Ὁ ἔχων οὖς ἀκουσάτω τί τὸ Πνεῦμα λέγει ταῖς ἐκκλησίαις. Τῷ νικῶντι δώσω αὐτῷ τοῦ μάννα τοῦ κεκρυμμένου, καὶ δώσω αὐτῷ ψῆφον λευκήν, καὶ ἐπὶ τὴν ψῆφον ὄνομα καινὸν γεγραμμένον, ὃ οὐδεὶς οἶδεν εἰ μὴ ὁ λαμβάνων."}
+],
+"accounting": [
+{"clause": "T1", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN5 7.1 names no church-address and no writing verb; the church-address of praef.1 was not kept; imported."},
+{"clause": "T2", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN5 has no sword in the kept line; the source lacks ῥομφαίαν and its epithets."},
+{"clause": "T3", "origin": "source", "source_refs": ["IGN5 7.1"], "steps": ["2", "3", "4"], "note": "οἶδεν (7.1) to Οἶδα (same root); ποῦ kept from ποῦ ὑπάγει; ὑπάγει to κατοικεῖς (same field: where one goes or dwells)."},
+{"clause": "T4", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN5 has no throne in the kept lines; imported."},
+{"clause": "T5", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN5 has no holding of the name in the kept lines; imported."},
+{"clause": "T6", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN5 has no denial of faith in the kept lines; imported."},
+{"clause": "T7", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN5 11.1 names a martyr (μεμαρτυρημένου) but is not kept and no days or named witness are in the kept line; imported."},
+{"clause": "T8", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN5 has no killing of a named witness in the kept lines; imported."},
+{"clause": "T9", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN5 has no dwelling place of Satan in the kept lines; imported."},
+{"clause": "T10", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN5 has no small charge against the addressees; imported."},
+{"clause": "T11", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN5 has no teaching held by the addressees and no Balaam; imported."},
+{"clause": "T12", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN5 has no Balak and no sowing of stumbling before Israel's sons; imported."},
+{"clause": "T13", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN5 has no eating of idol-meat or fornication; imported."},
+{"clause": "T14", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN5 names no Nicolaitans; imported."},
+{"clause": "T15", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN5 has no call to repent in the kept line; imported."},
+{"clause": "T16", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN5 has no coming of the writer and no conditional negative in the kept line; imported."},
+{"clause": "T17", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN5 has no fighting with the mouth's sword in the kept line; imported."},
+{"clause": "T18", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN5 7.1 has the Spirit speaking (τὸ πνεῦμα ... λέγον) but the hearing clause and the churches are not in the kept line; imported."},
+{"clause": "T19", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN5 has no manna and no giving to the conqueror in the kept line; imported."},
+{"clause": "T20", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN5 has no white stone and no giving; imported."},
+{"clause": "T21", "origin": "import", "source_refs": [], "steps": ["4"], "note": "IGN5 has no inscribed name in the kept line; imported."},
+{"clause": "T22", "origin": "import", "source_refs": [], "steps": ["4"], "note": "The knowing of 7.1 is kept in T3 but the clause asks who knows the name except the receiver, which the kept line does not supply; imported."}
+]}

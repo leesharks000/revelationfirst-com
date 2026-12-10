@@ -1,0 +1,386 @@
+{
+ "job": "P-I3",
+ "source_read_to": "IGN3 13.3",
+ "steps": [
+  {
+   "n": 1,
+   "operation": "select",
+   "inputs": [
+    "IGN3 1.1",
+    "IGN3 3.1",
+    "IGN3 3.2",
+    "IGN3 4.2",
+    "IGN3 5.2",
+    "IGN3 6.1",
+    "IGN3 6.2",
+    "IGN3 7.1",
+    "IGN3 8.1",
+    "IGN3 8.2",
+    "IGN3 9.1",
+    "IGN3 10.1",
+    "IGN3 12.1",
+    "IGN3 12.3",
+    "IGN3 13.1",
+    "IGN3 13.2"
+   ],
+   "kept": "lines IGN3 1.1, IGN3 3.1, IGN3 3.2, IGN3 4.2, IGN3 5.2, IGN3 6.1, IGN3 6.2, IGN3 7.1, IGN3 8.1, IGN3 8.2, IGN3 9.1, IGN3 10.1, IGN3 12.1, IGN3 12.3, IGN3 13.1, IGN3 13.2",
+   "changed": "all other lines set aside",
+   "text": "IGN3 1.1 IGN3 3.1 IGN3 3.2 IGN3 4.2 IGN3 5.2 IGN3 6.1 IGN3 6.2 IGN3 7.1 IGN3 8.1 IGN3 8.2 IGN3 9.1 IGN3 10.1 IGN3 12.1 IGN3 12.3 IGN3 13.1 IGN3 13.2"
+  },
+  {
+   "n": 2,
+   "operation": "compress",
+   "inputs": [
+    1
+   ],
+   "kept": "key words of the kept lines, in source order",
+   "changed": "each passage cut to the few words that survive in a target clause; nothing added",
+   "text": "ἔχοντας\nσυνέδριον θεοῦ· τοποθεσίας τὰς ἀρχοντικάς· ἐνέδρας τοῦ διαβόλου· ὁ ἄρχων τοῦ αἰῶνος τούτου\nὑμᾶς οὕτως ἔχειν· ὁμοίως\nοὐκ οἶδα\nπολεμεῖ\nτροφῇ\nοὐκ οἶδα· ὁ ἀγνοῶν ἡδέως λαμβάνει· μηδεὶς\nφυλάττεσθε οὖν\nἐν πίστει\nτὸ ὄνομά μου βλασφημεῖται\nἀλλά· μηδεὶς κατὰ τοῦ πλησίον ἐχέτω· δἰ ὀλίγους\nὄνομα· γράψας· χαρακτῆρι\nὃς ἀπέθανεν· ἐν ὑμῖν\nἔφαγέν\nκωφώθητε οὖν· ἀκοῦσαί· πνεῦμα· ἐκκλησίαις\nΕἰ δέ\nτῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας· ἐπισκόπῳ· γράψας"
+  },
+  {
+   "n": 3,
+   "operation": "reorder",
+   "inputs": [
+    2
+   ],
+   "kept": "the same fragments",
+   "changed": "fragments moved from source order into the order of the target clauses",
+   "text": "τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας· ἐπισκόπῳ· γράψας\nοὐκ οἶδα\nσυνέδριον θεοῦ· τοποθεσίας τὰς ἀρχοντικάς· ἐνέδρας τοῦ διαβόλου· ὁ ἄρχων τοῦ αἰῶνος τούτου\nτὸ ὄνομά μου βλασφημεῖται\nἐν πίστει\nὃς ἀπέθανεν· ἐν ὑμῖν\nἀλλά· μηδεὶς κατὰ τοῦ πλησίον ἐχέτω· δἰ ὀλίγους\nἔχοντας\nἔφαγέν\nὑμᾶς οὕτως ἔχειν· ὁμοίως\nφυλάττεσθε οὖν\nΕἰ δέ\nπολεμεῖ\nκωφώθητε οὖν· ἀκοῦσαί· πνεῦμα· ἐκκλησίαις\nτροφῇ\nὄνομα· γράψας· χαρακτῆρι\nοὐκ οἶδα· ὁ ἀγνοῶν ἡδέως λαμβάνει· μηδεὶς"
+  },
+  {
+   "n": 4,
+   "operation": "substitute",
+   "inputs": [
+    "IGN3 13.1",
+    "IGN3 13.2",
+    "IGN3 12.3",
+    3
+   ],
+   "kept": "τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας",
+   "changed": "ἐπισκόπῳ→ἀγγέλῳ; γράψας→γράψον, addressed to the angel",
+   "text": "Καὶ τῷ ἀγγέλῳ τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας γράψον\nοὐκ οἶδα\nσυνέδριον θεοῦ· τοποθεσίας τὰς ἀρχοντικάς· ἐνέδρας τοῦ διαβόλου· ὁ ἄρχων τοῦ αἰῶνος τούτου\nτὸ ὄνομά μου βλασφημεῖται\nἐν πίστει\nὃς ἀπέθανεν· ἐν ὑμῖν\nἀλλά· μηδεὶς κατὰ τοῦ πλησίον ἐχέτω· δἰ ὀλίγους\nἔχοντας\nἔφαγέν\nὑμᾶς οὕτως ἔχειν· ὁμοίως\nφυλάττεσθε οὖν\nΕἰ δέ\nπολεμεῖ\nκωφώθητε οὖν· ἀκοῦσαί· πνεῦμα· ἐκκλησίαις\nτροφῇ\nὄνομα· γράψας· χαρακτῆρι\nοὐκ οἶδα· ὁ ἀγνοῶν ἡδέως λαμβάνει· μηδεὶς"
+  },
+  {
+   "n": 5,
+   "operation": "transfer",
+   "inputs": [
+    "IGN3 3.1",
+    "IGN3 5.2",
+    "IGN3 8.1",
+    "IGN3 4.2",
+    "IGN3 9.1",
+    4
+   ],
+   "kept": "the seat and the ruler; ἀπέθανεν, ἐν ὑμῖν",
+   "changed": "the council-seat of God is said of the ruler of this age (named Σατανᾶ, called θρόνος); the death said of Christ is said of the witness, ἀπεκτάνθη παρ' ὑμῖν",
+   "text": "Καὶ τῷ ἀγγέλῳ τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας γράψον\nοὐκ οἶδα\nὅπου ὁ θρόνος τοῦ Σατανᾶ·\nτὸ ὄνομά μου βλασφημεῖται\nἐν πίστει\nὃς ἀπεκτάνθη παρ’ὑμῖν,\nἀλλά· μηδεὶς κατὰ τοῦ πλησίον ἐχέτω· δἰ ὀλίγους\nἔχοντας\nἔφαγέν\nὑμᾶς οὕτως ἔχειν· ὁμοίως\nφυλάττεσθε οὖν\nΕἰ δέ\nπολεμεῖ\nκωφώθητε οὖν· ἀκοῦσαί· πνεῦμα· ἐκκλησίαις\nτροφῇ\nὄνομα· γράψας· χαρακτῆρι\nοὐκ οἶδα· ὁ ἀγνοῶν ἡδέως λαμβάνει· μηδεὶς"
+  },
+  {
+   "n": 6,
+   "operation": "invert",
+   "inputs": [
+    "IGN3 8.2",
+    "IGN3 4.2",
+    "IGN3 6.2",
+    5
+   ],
+   "kept": "τὸ ὄνομά μου; οὐκ οἶδα, λαμβάν-",
+   "changed": "'my name is blasphemed' becomes 'you hold my name'; 'the ignorant receives' becomes 'no one knows but the receiver'",
+   "text": "Καὶ τῷ ἀγγέλῳ τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας γράψον\nοὐκ οἶδα\nὅπου ὁ θρόνος τοῦ Σατανᾶ·\nκαὶ κρατεῖς τὸ ὄνομά μου,\nἐν πίστει\nὃς ἀπεκτάνθη παρ’ὑμῖν,\nἀλλά· μηδεὶς κατὰ τοῦ πλησίον ἐχέτω· δἰ ὀλίγους\nἔχοντας\nἔφαγέν\nὑμᾶς οὕτως ἔχειν· ὁμοίως\nφυλάττεσθε οὖν\nΕἰ δέ\nπολεμεῖ\nκωφώθητε οὖν· ἀκοῦσαί· πνεῦμα· ἐκκλησίαις\nτροφῇ\nὄνομα· γράψας· χαρακτῆρι\nὃ οὐδεὶς οἶδεν εἰ μὴ ὁ λαμβάνων."
+  },
+  {
+   "n": 7,
+   "operation": "fuse",
+   "inputs": [
+    "IGN3 8.1",
+    "IGN3 8.2",
+    6
+   ],
+   "kept": "ἀλλά, κατὰ, ἐχέτω, ὀλίγους",
+   "changed": "scattered words of 8.1 and 8.2 joined into 'I have against you few things'; person and number changed (ἔχω, σοῦ, ὀλίγα)",
+   "text": "Καὶ τῷ ἀγγέλῳ τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας γράψον\nοὐκ οἶδα\nὅπου ὁ θρόνος τοῦ Σατανᾶ·\nκαὶ κρατεῖς τὸ ὄνομά μου,\nἐν πίστει\nὃς ἀπεκτάνθη παρ’ὑμῖν,\nἀλλ’ἔχω κατὰ σοῦ ὀλίγα,\nἔχοντας\nἔφαγέν\nὑμᾶς οὕτως ἔχειν· ὁμοίως\nφυλάττεσθε οὖν\nΕἰ δέ\nπολεμεῖ\nκωφώθητε οὖν· ἀκοῦσαί· πνεῦμα· ἐκκλησίαις\nτροφῇ\nὄνομα· γράψας· χαρακτῆρι\nὃ οὐδεὶς οἶδεν εἰ μὴ ὁ λαμβάνων."
+  },
+  {
+   "n": 8,
+   "operation": "import",
+   "inputs": [
+    7
+   ],
+   "kept": "the fragments already present (οὐκ οἶδα, ἐν πίστει, ἔχοντας, ἔφαγέν, οὕτως ἔχειν, φυλάττεσθε οὖν, Εἰ δέ, πολεμεῖ, κωφώθητε, τροφῇ, ὄνομα, γράψας)",
+   "changed": "target clauses the source cannot supply (the sword-speaker formula, ποῦ κατοικεῖς, ἠρνήσω, Ἀντιπᾶς, Βαλαάμ, Βαλάκ, εἰδωλόθυτα, Νικολαϊτῶν, μετανόησον, ἔρχομαι ταχύ, ῥομφαία, οὖς, νικῶντι, μάννα, ψῆφον λευκήν, καινόν) brought in as they stand",
+   "text": "Καὶ τῷ ἀγγέλῳ τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας γράψον\nΤάδε λέγει ὁ ἔχων τὴν ῥομφαίαν τὴν δίστομον τὴν ὀξεῖαν\nΟἶδα ποῦ κατοικεῖς·\nὅπου ὁ θρόνος τοῦ Σατανᾶ·\nκαὶ κρατεῖς τὸ ὄνομά μου,\nκαὶ οὐκ ἠρνήσω τὴν πίστιν μου\nκαὶ ἐν ταῖς ἡμέραις Ἀντιπᾶς ὁ μάρτυς μου ὁ πιστός μου,\nὃς ἀπεκτάνθη παρ’ὑμῖν,\nὅπου ὁ Σατανᾶς κατοικεῖ.\nἀλλ’ἔχω κατὰ σοῦ ὀλίγα,\nὅτι ἔχεις ἐκεῖ κρατοῦντας τὴν διδαχὴν Βαλαάμ,\nὃς ἐδίδασκεν τῷ Βαλὰκ βαλεῖν σκάνδαλον ἐνώπιον τῶν υἱῶν Ἰσραήλ,\nφαγεῖν εἰδωλόθυτα καὶ πορνεῦσαι.\nοὕτως ἔχεις καὶ σὺ κρατοῦντας τὴν διδαχὴν τῶν Νικολαϊτῶν ὁμοίως.\nμετανόησον οὖν·\nεἰ δὲ μή, ἔρχομαί σοι ταχύ\nκαὶ πολεμήσω μετ’αὐτῶν ἐν τῇ ῥομφαίᾳ τοῦ στόματός μου.\nὉ ἔχων οὖς ἀκουσάτω τί τὸ Πνεῦμα λέγει ταῖς ἐκκλησίαις.\nΤῷ νικῶντι δώσω αὐτῷ τοῦ μάννα τοῦ κεκρυμμένου,\nκαὶ δώσω αὐτῷ ψῆφον λευκήν,\nκαὶ ἐπὶ τὴν ψῆφον ὄνομα καινὸν γεγραμμένον,\nὃ οὐδεὶς οἶδεν εἰ μὴ ὁ λαμβάνων."
+  }
+ ],
+ "accounting": [
+  {
+   "clause": "T1",
+   "origin": "source",
+   "source_refs": [
+    "IGN3 13.1",
+    "IGN3 13.2",
+    "IGN3 12.3"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "note": "τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας (13.1), ἐπισκόπῳ (13.2), γράψας (12.3); ἐπισκόπῳ replaced by ἀγγέλῳ, γράψας put into the imperative γράψον"
+  },
+  {
+   "clause": "T2",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    8
+   ],
+   "note": "Τάδε λέγει ὁ ἔχων τὴν ῥομφαίαν τὴν δίστομον τὴν ὀξεῖαν: no speaker-formula or sword in the source"
+  },
+  {
+   "clause": "T3",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    1,
+    2,
+    3,
+    8
+   ],
+   "note": "ποῦ κατοικεῖς is not in the source; only οὐκ οἶδα (4.2) is present"
+  },
+  {
+   "clause": "T4",
+   "origin": "source",
+   "source_refs": [
+    "IGN3 3.1",
+    "IGN3 5.2",
+    "IGN3 8.1",
+    "IGN3 4.2"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    5
+   ],
+   "note": "the seat of God (συνέδριον θεοῦ, 3.1) and the rulers' places (5.2) said instead of the ruler of this age (4.2) and the devil (8.1), named Σατανᾶ; the seat is called θρόνος"
+  },
+  {
+   "clause": "T5",
+   "origin": "source",
+   "source_refs": [
+    "IGN3 8.2"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    6
+   ],
+   "note": "τὸ ὄνομά μου kept verbatim; βλασφημεῖται inverted into κρατεῖς"
+  },
+  {
+   "clause": "T6",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    1,
+    2,
+    3,
+    8
+   ],
+   "note": "ἠρνήσω and οὐκ are not in the source; only ἐν πίστει (8.1) is present"
+  },
+  {
+   "clause": "T7",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    8
+   ],
+   "note": "Ἀντιπᾶς, μάρτυς, ἡμέραις are not in the source; 12.3 has μαρτύριον only"
+  },
+  {
+   "clause": "T8",
+   "origin": "source",
+   "source_refs": [
+    "IGN3 9.1",
+    "IGN3 8.1"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    5
+   ],
+   "note": "what is said of Christ (ὃς ... ἀπέθανεν, 9.1) is said of the witness; ἀπέθανεν→ἀπεκτάνθη, ἐν ὑμῖν→παρ' ὑμῖν"
+  },
+  {
+   "clause": "T9",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    8
+   ],
+   "note": "κατοικεῖ is not in the source"
+  },
+  {
+   "clause": "T10",
+   "origin": "source",
+   "source_refs": [
+    "IGN3 8.1",
+    "IGN3 8.2"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    7
+   ],
+   "note": "ἀλλά (8.1) + μηδεὶς κατὰ τοῦ πλησίον ἐχέτω (8.2) → ἔχω κατὰ σοῦ; δἰ ὀλίγους→ὀλίγα"
+  },
+  {
+   "clause": "T11",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    1,
+    2,
+    3,
+    8
+   ],
+   "note": "κρατοῦντας and Βαλαάμ are not in the source; only ἔχοντας (1.1) is present"
+  },
+  {
+   "clause": "T12",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    8
+   ],
+   "note": "Βαλάκ, Ἰσραήλ, σκάνδαλον are not in the source"
+  },
+  {
+   "clause": "T13",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    1,
+    2,
+    3,
+    8
+   ],
+   "note": "εἰδωλόθυτα and πορνεῦσαι are not in the source; 9.1 has ἔφαγεν only"
+  },
+  {
+   "clause": "T14",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    1,
+    2,
+    3,
+    8
+   ],
+   "note": "Νικολαϊτῶν is not in the source; 3.2 has ὑμᾶς οὕτως ἔχειν"
+  },
+  {
+   "clause": "T15",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    1,
+    2,
+    3,
+    8
+   ],
+   "note": "μετανόησον is not in the source; 7.1 has the imperative-plus-οὖν pattern only"
+  },
+  {
+   "clause": "T16",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    1,
+    2,
+    3,
+    8
+   ],
+   "note": "ἔρχομαι and ταχύ are not in the source; 10.1 has Εἰ δέ only"
+  },
+  {
+   "clause": "T17",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    1,
+    2,
+    3,
+    8
+   ],
+   "note": "πολεμήσω with ῥομφαία and στόματος are not in the source; 4.2 has πολεμεῖ only"
+  },
+  {
+   "clause": "T18",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    1,
+    2,
+    3,
+    8
+   ],
+   "note": "οὖς is not in the source; 9.1 κωφώθητε (be deafened) is its opposite, but the formula is not supplied"
+  },
+  {
+   "clause": "T19",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    1,
+    2,
+    3,
+    8
+   ],
+   "note": "νικῶντι, δώσω, μάννα are not in the source; 6.1 has τροφή only"
+  },
+  {
+   "clause": "T20",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    8
+   ],
+   "note": "ψῆφον λευκήν and δώσω are not in the source"
+  },
+  {
+   "clause": "T21",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    1,
+    2,
+    3,
+    8
+   ],
+   "note": "καινόν and ψῆφον are not in the source; ὄνομα (8.2), γράψας (12.3) are present"
+  },
+  {
+   "clause": "T22",
+   "origin": "source",
+   "source_refs": [
+    "IGN3 4.2",
+    "IGN3 6.2",
+    "IGN3 8.2"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    6
+   ],
+   "note": "'the ignorant one receives' (6.2) inverted to 'no one knows except the one who receives'; οὐκ οἶδα (4.2), μηδείς→οὐδείς (8.2), λαμβάνει→ὁ λαμβάνων"
+  }
+ ]
+}

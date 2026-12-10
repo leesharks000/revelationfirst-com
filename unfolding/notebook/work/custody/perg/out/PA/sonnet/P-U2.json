@@ -1,0 +1,504 @@
+{
+ "job": "P-U2",
+ "source_read_to": "EPH 6:24",
+ "steps": [
+  {
+   "n": 1,
+   "operation": "select",
+   "inputs": [
+    "EPH 1:1",
+    "EPH 1:21",
+    "EPH 2:16",
+    "EPH 3:3",
+    "EPH 3:9",
+    "EPH 3:17",
+    "EPH 4:8",
+    "EPH 4:14",
+    "EPH 4:21",
+    "EPH 4:24",
+    "EPH 4:27",
+    "EPH 5:3",
+    "EPH 5:5",
+    "EPH 5:6",
+    "EPH 6:17",
+    "EPH 6:19",
+    "EPH 6:21"
+   ],
+   "kept": "the verses cited for the clauses the source can reach: EPH 1:1, EPH 1:21, EPH 2:16, EPH 3:3, EPH 3:9, EPH 3:17, EPH 4:8, EPH 4:14, EPH 4:21, EPH 4:24, EPH 4:27, EPH 5:3, EPH 5:5, EPH 5:6, EPH 6:17, EPH 6:19, EPH 6:21",
+   "changed": "every other line of the source is set aside",
+   "text": "EPH 1:1 EPH 1:21 EPH 2:16 EPH 3:3 EPH 3:9 EPH 3:17 EPH 4:8 EPH 4:14 EPH 4:21 EPH 4:24 EPH 4:27 EPH 5:3 EPH 5:5 EPH 5:6 EPH 6:17 EPH 6:19 EPH 6:21"
+  },
+  {
+   "n": 2,
+   "operation": "compress",
+   "inputs": [
+    1,
+    "EPH 1:1",
+    "EPH 1:21",
+    "EPH 2:16",
+    "EPH 3:3",
+    "EPH 3:9",
+    "EPH 3:17",
+    "EPH 4:8",
+    "EPH 4:14",
+    "EPH 4:21",
+    "EPH 4:24",
+    "EPH 4:27",
+    "EPH 5:3",
+    "EPH 5:5",
+    "EPH 5:6",
+    "EPH 6:17",
+    "EPH 6:19",
+    "EPH 6:21"
+   ],
+   "kept": "all words not shown in the changes below; in the changed clauses every word not named below is kept",
+   "changed": "each cited passage is cut to the key words that bear on its clause (pieces from different lines are separated by a middle dot). T1: lines EPH 1:1 -> τοῖς οὖσιν ἐν [ΤΟΠΟΣ] | T2: lines EPH 6:17 -> τὴν μάχαιραν τοῦ Πνεύματος | T3: lines EPH 5:5, EPH 3:17 -> ἴστε · κατοικῆσαι | T4: lines EPH 4:27 -> τόπον τῷ διαβόλῳ | T5: lines EPH 1:21 -> παντὸς ὀνόματος | T6: lines EPH 3:17 -> τῆς πίστεως | T7: lines EPH 6:21 -> πιστὸς διάκονος ἐν Κυρίῳ | T8: lines EPH 2:16 -> ἀποκτείνας | T9: lines EPH 3:17, EPH 4:27 -> κατοικῆσαι · τῷ διαβόλῳ | T10: lines EPH 3:3 -> ἐν ὀλίγῳ | T11: lines EPH 4:14 -> τῆς διδασκαλίας | T13: lines EPH 5:3, EPH 5:5 -> Πορνεία · εἰδωλολάτρης | T16: lines EPH 5:6 -> ἔρχεται | T17: lines EPH 6:17, EPH 6:19 -> τὴν μάχαιραν · τοῦ στόματός μου | T18: lines EPH 4:21, EPH 6:17 -> ἠκούσατε · τοῦ Πνεύματος | T19: lines EPH 4:8, EPH 3:9 -> ἔδωκεν · τοῦ ἀποκεκρυμμένου | T21: lines EPH 1:21, EPH 4:24 -> ὀνόματος · τὸν καινὸν | T22: lines EPH 5:5 -> ἴστε",
+   "text": "τοῖς οὖσιν ἐν [ΤΟΠΟΣ]\nπαντὸς ὀνόματος\nὀνόματος · τὸν καινὸν\nἀποκτείνας\nἐν ὀλίγῳ\nἔδωκεν · τοῦ ἀποκεκρυμμένου\nἴστε · κατοικῆσαι\nτῆς πίστεως\nκατοικῆσαι · τῷ διαβόλῳ\nτῆς διδασκαλίας\nἠκούσατε · τοῦ Πνεύματος\nτόπον τῷ διαβόλῳ\nΠορνεία · εἰδωλολάτρης\nἴστε\nἔρχεται\nτὴν μάχαιραν τοῦ Πνεύματος\nτὴν μάχαιραν · τοῦ στόματός μου\nπιστὸς διάκονος ἐν Κυρίῳ"
+  },
+  {
+   "n": 3,
+   "operation": "fuse",
+   "inputs": [
+    2,
+    "EPH 1:21",
+    "EPH 3:9",
+    "EPH 3:17",
+    "EPH 4:8",
+    "EPH 4:21",
+    "EPH 4:24",
+    "EPH 4:27",
+    "EPH 5:3",
+    "EPH 5:5",
+    "EPH 6:17",
+    "EPH 6:19"
+   ],
+   "kept": "clauses carried over unchanged: T1, T2, T4, T5, T6, T7, T8, T10, T11, T16, T22; in the changed clauses every word not named below is kept",
+   "changed": "the pieces of one clause are joined into one sentence. T3: ἴστε · κατοικῆσαι -> ἴστε κατοικῆσαι | T9: κατοικῆσαι · τῷ διαβόλῳ -> κατοικῆσαι τῷ διαβόλῳ | T13: Πορνεία · εἰδωλολάτρης -> Πορνεία εἰδωλολάτρης | T17: τὴν μάχαιραν · τοῦ στόματός μου -> τὴν μάχαιραν τοῦ στόματός μου | T18: ἠκούσατε · τοῦ Πνεύματος -> ἠκούσατε τοῦ Πνεύματος | T19: ἔδωκεν · τοῦ ἀποκεκρυμμένου -> ἔδωκεν τοῦ ἀποκεκρυμμένου | T21: ὀνόματος · τὸν καινὸν -> ὀνόματος τὸν καινὸν",
+   "text": "τοῖς οὖσιν ἐν [ΤΟΠΟΣ]\nπαντὸς ὀνόματος\nὀνόματος τὸν καινὸν\nἀποκτείνας\nἐν ὀλίγῳ\nἔδωκεν τοῦ ἀποκεκρυμμένου\nἴστε κατοικῆσαι\nτῆς πίστεως\nκατοικῆσαι τῷ διαβόλῳ\nτῆς διδασκαλίας\nἠκούσατε τοῦ Πνεύματος\nτόπον τῷ διαβόλῳ\nΠορνεία εἰδωλολάτρης\nἴστε\nἔρχεται\nτὴν μάχαιραν τοῦ Πνεύματος\nτὴν μάχαιραν τοῦ στόματός μου\nπιστὸς διάκονος ἐν Κυρίῳ"
+  },
+  {
+   "n": 4,
+   "operation": "substitute",
+   "inputs": [
+    3,
+    "EPH 1:1",
+    "EPH 1:21",
+    "EPH 2:16",
+    "EPH 3:3",
+    "EPH 3:9",
+    "EPH 3:17",
+    "EPH 4:8",
+    "EPH 4:14",
+    "EPH 4:21",
+    "EPH 4:24",
+    "EPH 4:27",
+    "EPH 5:3",
+    "EPH 5:5",
+    "EPH 6:17",
+    "EPH 6:19",
+    "EPH 6:21"
+   ],
+   "kept": "clauses carried over unchanged: T16; in the changed clauses every word not named below is kept",
+   "changed": "a word is replaced by a related one (same root, same field, opposite, or figure). T1: τοῖς οὖσιν ἐν [ΤΟΠΟΣ] -> τῆς ἐν [ΤΟΠΟΣ] | T2: τὴν μάχαιραν τοῦ Πνεύματος -> τὴν ῥομφαίαν τοῦ Πνεύματος | T3: ἴστε κατοικῆσαι -> οἶδα κατοικεῖν | T4: τόπον τῷ διαβόλῳ -> ὁ τόπος τοῦ Σατανᾶ | T5: παντὸς ὀνόματος -> τὸ ὄνομα | T6: τῆς πίστεως -> τὴν πίστιν | T7: πιστὸς διάκονος ἐν Κυρίῳ -> ὁ μάρτυς ὁ πιστός | T8: ἀποκτείνας -> ἀπεκτάνθη | T9: κατοικῆσαι τῷ διαβόλῳ -> ὁ Σατανᾶς κατοικεῖ | T10: ἐν ὀλίγῳ -> ὀλίγα | T11: τῆς διδασκαλίας -> τὴν διδαχήν | T13: Πορνεία εἰδωλολάτρης -> πορνεῦσαι εἰδωλόθυτα | T17: τὴν μάχαιραν τοῦ στόματός μου -> τῇ ῥομφαίᾳ τοῦ στόματός μου | T18: ἠκούσατε τοῦ Πνεύματος -> ἀκουσάτω τὸ Πνεῦμα | T19: ἔδωκεν τοῦ ἀποκεκρυμμένου -> δώσω τοῦ κεκρυμμένου | T21: ὀνόματος τὸν καινὸν -> ὄνομα καινόν | T22: ἴστε -> οἶδεν",
+   "text": "τῆς ἐν [ΤΟΠΟΣ]\nτὸ ὄνομα\nὄνομα καινόν\nἀπεκτάνθη\nὀλίγα\nδώσω τοῦ κεκρυμμένου\nοἶδα κατοικεῖν\nτὴν πίστιν\nὁ Σατανᾶς κατοικεῖ\nτὴν διδαχήν\nἀκουσάτω τὸ Πνεῦμα\nὁ τόπος τοῦ Σατανᾶ\nπορνεῦσαι εἰδωλόθυτα\nοἶδεν\nἔρχεται\nτὴν ῥομφαίαν τοῦ Πνεύματος\nτῇ ῥομφαίᾳ τοῦ στόματός μου\nὁ μάρτυς ὁ πιστός"
+  },
+  {
+   "n": 5,
+   "operation": "revoice",
+   "inputs": [
+    4,
+    "EPH 1:21",
+    "EPH 3:9",
+    "EPH 3:17",
+    "EPH 4:8",
+    "EPH 5:5",
+    "EPH 5:6",
+    "EPH 6:21"
+   ],
+   "kept": "clauses carried over unchanged: T1, T2, T4, T8, T9, T10, T11, T13, T17, T18, T21, T22; in the changed clauses every word not named below is kept",
+   "changed": "speaker or addressee changes (the letter-writer or a general voice becomes the voice of the Lord speaking to one hearer). T3: οἶδα κατοικεῖν -> οἶδα κατοικεῖς | T5: τὸ ὄνομα -> τὸ ὄνομά μου | T6: τὴν πίστιν -> τὴν πίστιν μου | T7: ὁ μάρτυς ὁ πιστός -> ὁ μάρτυς μου ὁ πιστός μου | T16: ἔρχεται -> ἔρχομαι | T19: δώσω τοῦ κεκρυμμένου -> δώσω αὐτῷ τοῦ κεκρυμμένου",
+   "text": "τῆς ἐν [ΤΟΠΟΣ]\nτὸ ὄνομά μου\nὄνομα καινόν\nἀπεκτάνθη\nὀλίγα\nδώσω αὐτῷ τοῦ κεκρυμμένου\nοἶδα κατοικεῖς\nτὴν πίστιν μου\nὁ Σατανᾶς κατοικεῖ\nτὴν διδαχήν\nἀκουσάτω τὸ Πνεῦμα\nὁ τόπος τοῦ Σατανᾶ\nπορνεῦσαι εἰδωλόθυτα\nοἶδεν\nἔρχομαι\nτὴν ῥομφαίαν τοῦ Πνεύματος\nτῇ ῥομφαίᾳ τοῦ στόματός μου\nὁ μάρτυς μου ὁ πιστός μου"
+  },
+  {
+   "n": 6,
+   "operation": "reorder",
+   "inputs": [
+    5,
+    "EPH 1:1",
+    "EPH 1:21",
+    "EPH 2:16",
+    "EPH 3:3",
+    "EPH 3:9",
+    "EPH 3:17",
+    "EPH 4:8",
+    "EPH 4:14",
+    "EPH 4:21",
+    "EPH 4:24",
+    "EPH 4:27",
+    "EPH 5:3",
+    "EPH 5:5",
+    "EPH 5:6",
+    "EPH 6:17",
+    "EPH 6:19",
+    "EPH 6:21"
+   ],
+   "kept": "all words not shown in the changes below; in the changed clauses every word not named below is kept",
+   "changed": "the clauses are moved into the order T1 to T22 and parts inside a clause are moved. T1: moved into place, text as before | T2: moved into place, text as before | T3: moved into place, text as before | T4: moved into place, text as before | T5: moved into place, text as before | T6: moved into place, text as before | T7: moved into place, text as before | T8: moved into place, text as before | T9: moved into place, text as before | T10: moved into place, text as before | T11: moved into place, text as before | T13: πορνεῦσαι εἰδωλόθυτα -> εἰδωλόθυτα πορνεῦσαι | T16: moved into place, text as before | T17: moved into place, text as before | T18: moved into place, text as before | T19: moved into place, text as before | T21: moved into place, text as before | T22: moved into place, text as before",
+   "text": "T1\tτῆς ἐν [ΤΟΠΟΣ]\nT2\tτὴν ῥομφαίαν τοῦ Πνεύματος\nT3\tοἶδα κατοικεῖς\nT4\tὁ τόπος τοῦ Σατανᾶ\nT5\tτὸ ὄνομά μου\nT6\tτὴν πίστιν μου\nT7\tὁ μάρτυς μου ὁ πιστός μου\nT8\tἀπεκτάνθη\nT9\tὁ Σατανᾶς κατοικεῖ\nT10\tὀλίγα\nT11\tτὴν διδαχήν\nT13\tεἰδωλόθυτα πορνεῦσαι\nT16\tἔρχομαι\nT17\tτῇ ῥομφαίᾳ τοῦ στόματός μου\nT18\tἀκουσάτω τὸ Πνεῦμα\nT19\tδώσω αὐτῷ τοῦ κεκρυμμένου\nT21\tὄνομα καινόν\nT22\tοἶδεν"
+  },
+  {
+   "n": 7,
+   "operation": "import",
+   "inputs": [
+    6,
+    "EPH 1:1",
+    "EPH 1:21",
+    "EPH 2:16",
+    "EPH 3:3",
+    "EPH 3:9",
+    "EPH 3:17",
+    "EPH 4:8",
+    "EPH 4:14",
+    "EPH 4:21",
+    "EPH 4:24",
+    "EPH 4:27",
+    "EPH 5:3",
+    "EPH 5:5",
+    "EPH 5:6",
+    "EPH 6:17",
+    "EPH 6:19",
+    "EPH 6:21"
+   ],
+   "kept": "all words not shown in the changes below; in the changed clauses every word not named below is kept",
+   "changed": "words of the target that nothing in the current text can supply are brought in as they stand. T1: τῆς ἐν [ΤΟΠΟΣ] -> Καὶ τῷ ἀγγέλῳ τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας γράψον | T2: τὴν ῥομφαίαν τοῦ Πνεύματος -> Τάδε λέγει ὁ ἔχων τὴν ῥομφαίαν τὴν δίστομον τὴν ὀξεῖαν | T3: οἶδα κατοικεῖς -> Οἶδα ποῦ κατοικεῖς· | T4: ὁ τόπος τοῦ Σατανᾶ -> ὅπου ὁ θρόνος τοῦ Σατανᾶ· | T5: τὸ ὄνομά μου -> καὶ κρατεῖς τὸ ὄνομά μου, | T6: τὴν πίστιν μου -> καὶ οὐκ ἠρνήσω τὴν πίστιν μου | T7: ὁ μάρτυς μου ὁ πιστός μου -> καὶ ἐν ταῖς ἡμέραις Ἀντιπᾶς ὁ μάρτυς μου ὁ πιστός μου, | T8: ἀπεκτάνθη -> ὃς ἀπεκτάνθη παρ’ὑμῖν, | T9: ὁ Σατανᾶς κατοικεῖ -> ὅπου ὁ Σατανᾶς κατοικεῖ. | T10: ὀλίγα -> ἀλλ’ἔχω κατὰ σοῦ ὀλίγα, | T11: τὴν διδαχήν -> ὅτι ἔχεις ἐκεῖ κρατοῦντας τὴν διδαχὴν Βαλαάμ, | T12: new -> ὃς ἐδίδασκεν τῷ Βαλὰκ βαλεῖν σκάνδαλον ἐνώπιον τῶν υἱῶν Ἰσραήλ, | T13: εἰδωλόθυτα πορνεῦσαι -> φαγεῖν εἰδωλόθυτα καὶ πορνεῦσαι. | T14: new -> οὕτως ἔχεις καὶ σὺ κρατοῦντας τὴν διδαχὴν τῶν Νικολαϊτῶν ὁμοίως. | T15: new -> μετανόησον οὖν· | T16: ἔρχομαι -> εἰ δὲ μή, ἔρχομαί σοι ταχύ | T17: τῇ ῥομφαίᾳ τοῦ στόματός μου -> καὶ πολεμήσω μετ’αὐτῶν ἐν τῇ ῥομφαίᾳ τοῦ στόματός μου. | T18: ἀκουσάτω τὸ Πνεῦμα -> Ὁ ἔχων οὖς ἀκουσάτω τί τὸ Πνεῦμα λέγει ταῖς ἐκκλησίαις. | T19: δώσω αὐτῷ τοῦ κεκρυμμένου -> Τῷ νικῶντι δώσω αὐτῷ τοῦ μάννα τοῦ κεκρυμμένου, | T20: new -> καὶ δώσω αὐτῷ ψῆφον λευκήν, | T21: ὄνομα καινόν -> καὶ ἐπὶ τὴν ψῆφον ὄνομα καινὸν γεγραμμένον, | T22: οἶδεν -> ὃ οὐδεὶς οἶδεν εἰ μὴ ὁ λαμβάνων.",
+   "text": "T1\tΚαὶ τῷ ἀγγέλῳ τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας γράψον\nT2\tΤάδε λέγει ὁ ἔχων τὴν ῥομφαίαν τὴν δίστομον τὴν ὀξεῖαν\nT3\tΟἶδα ποῦ κατοικεῖς·\nT4\tὅπου ὁ θρόνος τοῦ Σατανᾶ·\nT5\tκαὶ κρατεῖς τὸ ὄνομά μου,\nT6\tκαὶ οὐκ ἠρνήσω τὴν πίστιν μου\nT7\tκαὶ ἐν ταῖς ἡμέραις Ἀντιπᾶς ὁ μάρτυς μου ὁ πιστός μου,\nT8\tὃς ἀπεκτάνθη παρ’ὑμῖν,\nT9\tὅπου ὁ Σατανᾶς κατοικεῖ.\nT10\tἀλλ’ἔχω κατὰ σοῦ ὀλίγα,\nT11\tὅτι ἔχεις ἐκεῖ κρατοῦντας τὴν διδαχὴν Βαλαάμ,\nT12\tὃς ἐδίδασκεν τῷ Βαλὰκ βαλεῖν σκάνδαλον ἐνώπιον τῶν υἱῶν Ἰσραήλ,\nT13\tφαγεῖν εἰδωλόθυτα καὶ πορνεῦσαι.\nT14\tοὕτως ἔχεις καὶ σὺ κρατοῦντας τὴν διδαχὴν τῶν Νικολαϊτῶν ὁμοίως.\nT15\tμετανόησον οὖν·\nT16\tεἰ δὲ μή, ἔρχομαί σοι ταχύ\nT17\tκαὶ πολεμήσω μετ’αὐτῶν ἐν τῇ ῥομφαίᾳ τοῦ στόματός μου.\nT18\tὉ ἔχων οὖς ἀκουσάτω τί τὸ Πνεῦμα λέγει ταῖς ἐκκλησίαις.\nT19\tΤῷ νικῶντι δώσω αὐτῷ τοῦ μάννα τοῦ κεκρυμμένου,\nT20\tκαὶ δώσω αὐτῷ ψῆφον λευκήν,\nT21\tκαὶ ἐπὶ τὴν ψῆφον ὄνομα καινὸν γεγραμμένον,\nT22\tὃ οὐδεὶς οἶδεν εἰ μὴ ὁ λαμβάνων."
+  }
+ ],
+ "accounting": [
+  {
+   "clause": "T1",
+   "origin": "source",
+   "source_refs": [
+    "EPH 1:1"
+   ],
+   "steps": [
+    1,
+    2,
+    4,
+    6,
+    7
+   ],
+   "note": "Reached from EPH 1:1 by compress, substitute; words imported: Καὶ τῷ ἀγγέλῳ ἐκκλησίας γράψον. ἀγγέλῳ, ἐκκλησίας, γράψον are not in the cited line"
+  },
+  {
+   "clause": "T2",
+   "origin": "source",
+   "source_refs": [
+    "EPH 6:17"
+   ],
+   "steps": [
+    1,
+    2,
+    4,
+    6,
+    7
+   ],
+   "note": "Reached from EPH 6:17 by compress, substitute; words imported: Τάδε λέγει ὁ ἔχων δίστομον ὀξεῖαν. μάχαιρα to ῥομφαία is a same-field substitute"
+  },
+  {
+   "clause": "T3",
+   "origin": "source",
+   "source_refs": [
+    "EPH 5:5",
+    "EPH 3:17"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "note": "Reached from EPH 5:5, EPH 3:17 by compress, fuse, substitute, revoice; words imported: ποῦ"
+  },
+  {
+   "clause": "T4",
+   "origin": "source",
+   "source_refs": [
+    "EPH 4:27"
+   ],
+   "steps": [
+    1,
+    2,
+    4,
+    6,
+    7
+   ],
+   "note": "Reached from EPH 4:27 by compress, substitute; words imported: ὅπου θρόνος. διάβολος to Σατανᾶς is a synonym; θρόνος is not in this source"
+  },
+  {
+   "clause": "T5",
+   "origin": "source",
+   "source_refs": [
+    "EPH 1:21"
+   ],
+   "steps": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7
+   ],
+   "note": "Reached from EPH 1:21 by compress, substitute, revoice; words imported: καὶ κρατεῖς"
+  },
+  {
+   "clause": "T6",
+   "origin": "source",
+   "source_refs": [
+    "EPH 3:17"
+   ],
+   "steps": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7
+   ],
+   "note": "Reached from EPH 3:17 by compress, substitute, revoice; words imported: καὶ οὐκ ἠρνήσω"
+  },
+  {
+   "clause": "T7",
+   "origin": "source",
+   "source_refs": [
+    "EPH 6:21"
+   ],
+   "steps": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7
+   ],
+   "note": "Reached from EPH 6:21 by compress, substitute, revoice; words imported: καὶ ἐν ταῖς ἡμέραις Ἀντιπᾶς. διάκονος to μάρτυς is a figure (servant/witness); Ἀντιπᾶς is imported"
+  },
+  {
+   "clause": "T8",
+   "origin": "source",
+   "source_refs": [
+    "EPH 2:16"
+   ],
+   "steps": [
+    1,
+    2,
+    4,
+    6,
+    7
+   ],
+   "note": "Reached from EPH 2:16 by compress, substitute; words imported: ὃς παρ’ὑμῖν,"
+  },
+  {
+   "clause": "T9",
+   "origin": "source",
+   "source_refs": [
+    "EPH 3:17",
+    "EPH 4:27"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7
+   ],
+   "note": "Reached from EPH 3:17, EPH 4:27 by compress, fuse, substitute; words imported: ὅπου"
+  },
+  {
+   "clause": "T10",
+   "origin": "source",
+   "source_refs": [
+    "EPH 3:3"
+   ],
+   "steps": [
+    1,
+    2,
+    4,
+    6,
+    7
+   ],
+   "note": "Reached from EPH 3:3 by compress, substitute; words imported: ἀλλ’ἔχω κατὰ σοῦ"
+  },
+  {
+   "clause": "T11",
+   "origin": "source",
+   "source_refs": [
+    "EPH 4:14"
+   ],
+   "steps": [
+    1,
+    2,
+    4,
+    6,
+    7
+   ],
+   "note": "Reached from EPH 4:14 by compress, substitute; words imported: ὅτι ἔχεις ἐκεῖ κρατοῦντας Βαλαάμ,"
+  },
+  {
+   "clause": "T12",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    7
+   ],
+   "note": "No line of this source supplies it; the source lacks: ὃς ἐδίδασκεν τῷ Βαλὰκ βαλεῖν σκάνδαλον ἐνώπιον τῶν υἱῶν Ἰσραήλ,"
+  },
+  {
+   "clause": "T13",
+   "origin": "source",
+   "source_refs": [
+    "EPH 5:3",
+    "EPH 5:5"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7
+   ],
+   "note": "Reached from EPH 5:3, EPH 5:5 by compress, fuse, substitute, reorder; words imported: φαγεῖν καὶ. εἰδωλολάτρης to εἰδωλόθυτα shares the root of εἴδωλον"
+  },
+  {
+   "clause": "T14",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    7
+   ],
+   "note": "No line of this source supplies it; the source lacks: οὕτως ἔχεις καὶ σὺ κρατοῦντας τὴν διδαχὴν τῶν Νικολαϊτῶν ὁμοίως."
+  },
+  {
+   "clause": "T15",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    7
+   ],
+   "note": "No line of this source supplies it; the source lacks: μετανόησον οὖν·"
+  },
+  {
+   "clause": "T16",
+   "origin": "source",
+   "source_refs": [
+    "EPH 5:6"
+   ],
+   "steps": [
+    1,
+    2,
+    5,
+    6,
+    7
+   ],
+   "note": "Reached from EPH 5:6 by compress, revoice; words imported: εἰ δὲ μή, σοι ταχύ"
+  },
+  {
+   "clause": "T17",
+   "origin": "source",
+   "source_refs": [
+    "EPH 6:17",
+    "EPH 6:19"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7
+   ],
+   "note": "Reached from EPH 6:17, EPH 6:19 by compress, fuse, substitute; words imported: καὶ πολεμήσω μετ’αὐτῶν ἐν"
+  },
+  {
+   "clause": "T18",
+   "origin": "source",
+   "source_refs": [
+    "EPH 4:21",
+    "EPH 6:17"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7
+   ],
+   "note": "Reached from EPH 4:21, EPH 6:17 by compress, fuse, substitute; words imported: Ὁ ἔχων οὖς τί λέγει ταῖς ἐκκλησίαις."
+  },
+  {
+   "clause": "T19",
+   "origin": "source",
+   "source_refs": [
+    "EPH 4:8",
+    "EPH 3:9"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "note": "Reached from EPH 4:8, EPH 3:9 by compress, fuse, substitute, revoice; words imported: Τῷ νικῶντι μάννα"
+  },
+  {
+   "clause": "T20",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    7
+   ],
+   "note": "No line of this source supplies it; the source lacks: καὶ δώσω αὐτῷ ψῆφον λευκήν,"
+  },
+  {
+   "clause": "T21",
+   "origin": "source",
+   "source_refs": [
+    "EPH 1:21",
+    "EPH 4:24"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7
+   ],
+   "note": "Reached from EPH 1:21, EPH 4:24 by compress, fuse, substitute; words imported: καὶ ἐπὶ τὴν ψῆφον γεγραμμένον,"
+  },
+  {
+   "clause": "T22",
+   "origin": "source",
+   "source_refs": [
+    "EPH 5:5"
+   ],
+   "steps": [
+    1,
+    2,
+    4,
+    6,
+    7
+   ],
+   "note": "Reached from EPH 5:5 by compress, substitute; words imported: ὃ οὐδεὶς εἰ μὴ ὁ λαμβάνων."
+  }
+ ]
+}

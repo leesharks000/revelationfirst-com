@@ -1,0 +1,449 @@
+{
+ "job": "P-U3",
+ "source_read_to": "PHP 4:23",
+ "steps": [
+  {
+   "n": 1,
+   "operation": "select",
+   "inputs": [
+    "PHP 1:1",
+    "PHP 1:8",
+    "PHP 1:21",
+    "PHP 1:27",
+    "PHP 2:1",
+    "PHP 2:9",
+    "PHP 2:19",
+    "PHP 2:25",
+    "PHP 3:1",
+    "PHP 3:14",
+    "PHP 4:3",
+    "PHP 4:9",
+    "PHP 4:12",
+    "PHP 4:22"
+   ],
+   "kept": "the verses cited for the clauses the source can reach: PHP 1:1, PHP 1:8, PHP 1:21, PHP 1:27, PHP 2:1, PHP 2:9, PHP 2:19, PHP 2:25, PHP 3:1, PHP 3:14, PHP 4:3, PHP 4:9, PHP 4:12, PHP 4:22",
+   "changed": "every other line of the source is set aside",
+   "text": "PHP 1:1 PHP 1:8 PHP 1:21 PHP 1:27 PHP 2:1 PHP 2:9 PHP 2:19 PHP 2:25 PHP 3:1 PHP 3:14 PHP 4:3 PHP 4:9 PHP 4:12 PHP 4:22"
+  },
+  {
+   "n": 2,
+   "operation": "compress",
+   "inputs": [
+    1,
+    "PHP 1:1",
+    "PHP 1:8",
+    "PHP 1:21",
+    "PHP 1:27",
+    "PHP 2:1",
+    "PHP 2:9",
+    "PHP 2:19",
+    "PHP 2:25",
+    "PHP 3:1",
+    "PHP 3:14",
+    "PHP 4:3",
+    "PHP 4:9",
+    "PHP 4:12",
+    "PHP 4:22"
+   ],
+   "kept": "all words not shown in the changes below; in the changed clauses every word not named below is kept",
+   "changed": "each cited passage is cut to the key words that bear on its clause (pieces from different lines are separated by a middle dot). T1: lines PHP 1:1, PHP 3:1 -> τοῖς οὖσιν ἐν [ΤΟΠΟΣ] · γράφειν | T3: lines PHP 4:12, PHP 4:22 -> οἶδα · οἰκίας | T5: lines PHP 2:9 -> τὸ ὄνομα | T6: lines PHP 1:27 -> τῇ πίστει | T7: lines PHP 1:8 -> μάρτυς · μου | T8: lines PHP 1:21 -> ἀποθανεῖν | T16: lines PHP 1:27, PHP 2:19 -> ἐλθὼν · ταχέως | T17: lines PHP 2:25 -> συνστρατιώτην | T18: lines PHP 4:9, PHP 2:1 -> ἠκούσατε · Πνεύματος | T19: lines PHP 2:9 -> ἐχαρίσατο αὐτῷ | T20: lines PHP 2:9, PHP 3:14 -> ἐχαρίσατο αὐτῷ · τὸ βραβεῖον | T21: lines PHP 4:3 -> τὰ ὀνόματα ἐν βίβλῳ | T22: lines PHP 4:12 -> οἶδα",
+   "text": "τοῖς οὖσιν ἐν [ΤΟΠΟΣ] · γράφειν\nμάρτυς · μου\nἀποθανεῖν\nτῇ πίστει\nἐλθὼν · ταχέως\nἠκούσατε · Πνεύματος\nτὸ ὄνομα\nἐχαρίσατο αὐτῷ\nἐχαρίσατο αὐτῷ · τὸ βραβεῖον\nσυνστρατιώτην\nτὰ ὀνόματα ἐν βίβλῳ\nοἶδα · οἰκίας\nοἶδα"
+  },
+  {
+   "n": 3,
+   "operation": "fuse",
+   "inputs": [
+    2,
+    "PHP 1:1",
+    "PHP 1:8",
+    "PHP 1:27",
+    "PHP 2:1",
+    "PHP 2:9",
+    "PHP 2:19",
+    "PHP 3:1",
+    "PHP 3:14",
+    "PHP 4:9",
+    "PHP 4:12",
+    "PHP 4:22"
+   ],
+   "kept": "clauses carried over unchanged: T5, T6, T8, T17, T19, T21, T22; in the changed clauses every word not named below is kept",
+   "changed": "the pieces of one clause are joined into one sentence. T1: τοῖς οὖσιν ἐν [ΤΟΠΟΣ] · γράφειν -> γράφειν τοῖς οὖσιν ἐν [ΤΟΠΟΣ] | T3: οἶδα · οἰκίας -> οἶδα οἰκίας | T7: μάρτυς · μου -> μάρτυς μου | T16: ἐλθὼν · ταχέως -> ἐλθὼν ταχέως | T18: ἠκούσατε · Πνεύματος -> ἠκούσατε Πνεύματος | T20: ἐχαρίσατο αὐτῷ · τὸ βραβεῖον -> ἐχαρίσατο αὐτῷ τὸ βραβεῖον",
+   "text": "γράφειν τοῖς οὖσιν ἐν [ΤΟΠΟΣ]\nμάρτυς μου\nἀποθανεῖν\nτῇ πίστει\nἐλθὼν ταχέως\nἠκούσατε Πνεύματος\nτὸ ὄνομα\nἐχαρίσατο αὐτῷ\nἐχαρίσατο αὐτῷ τὸ βραβεῖον\nσυνστρατιώτην\nτὰ ὀνόματα ἐν βίβλῳ\nοἶδα οἰκίας\nοἶδα"
+  },
+  {
+   "n": 4,
+   "operation": "substitute",
+   "inputs": [
+    3,
+    "PHP 1:1",
+    "PHP 1:21",
+    "PHP 1:27",
+    "PHP 2:1",
+    "PHP 2:9",
+    "PHP 2:19",
+    "PHP 2:25",
+    "PHP 3:1",
+    "PHP 3:14",
+    "PHP 4:3",
+    "PHP 4:9",
+    "PHP 4:12",
+    "PHP 4:22"
+   ],
+   "kept": "clauses carried over unchanged: T5, T7, T22; in the changed clauses every word not named below is kept",
+   "changed": "a word is replaced by a related one (same root, same field, opposite, or figure). T1: γράφειν τοῖς οὖσιν ἐν [ΤΟΠΟΣ] -> γράψον τῆς ἐν [ΤΟΠΟΣ] | T3: οἶδα οἰκίας -> οἶδα κατοικεῖς | T6: τῇ πίστει -> τὴν πίστιν | T8: ἀποθανεῖν -> ἀπεκτάνθη | T16: ἐλθὼν ταχέως -> ἔρχομαι ταχύ | T17: συνστρατιώτην -> πολεμήσω | T18: ἠκούσατε Πνεύματος -> ἀκουσάτω τὸ Πνεῦμα | T19: ἐχαρίσατο αὐτῷ -> δώσω αὐτῷ | T20: ἐχαρίσατο αὐτῷ τὸ βραβεῖον -> δώσω αὐτῷ ψῆφον | T21: τὰ ὀνόματα ἐν βίβλῳ -> ὄνομα γεγραμμένον",
+   "text": "γράψον τῆς ἐν [ΤΟΠΟΣ]\nμάρτυς μου\nἀπεκτάνθη\nτὴν πίστιν\nἔρχομαι ταχύ\nἀκουσάτω τὸ Πνεῦμα\nτὸ ὄνομα\nδώσω αὐτῷ\nδώσω αὐτῷ ψῆφον\nπολεμήσω\nὄνομα γεγραμμένον\nοἶδα κατοικεῖς\nοἶδα"
+  },
+  {
+   "n": 5,
+   "operation": "revoice",
+   "inputs": [
+    4,
+    "PHP 1:27",
+    "PHP 2:9",
+    "PHP 2:19",
+    "PHP 4:12"
+   ],
+   "kept": "clauses carried over unchanged: T1, T3, T7, T8, T17, T18, T19, T20, T21; in the changed clauses every word not named below is kept",
+   "changed": "speaker or addressee changes (the letter-writer or a general voice becomes the voice of the Lord speaking to one hearer). T5: τὸ ὄνομα -> τὸ ὄνομά μου | T6: τὴν πίστιν -> τὴν πίστιν μου | T16: ἔρχομαι ταχύ -> ἔρχομαί σοι ταχύ | T22: οἶδα -> οἶδεν",
+   "text": "γράψον τῆς ἐν [ΤΟΠΟΣ]\nμάρτυς μου\nἀπεκτάνθη\nτὴν πίστιν μου\nἔρχομαί σοι ταχύ\nἀκουσάτω τὸ Πνεῦμα\nτὸ ὄνομά μου\nδώσω αὐτῷ\nδώσω αὐτῷ ψῆφον\nπολεμήσω\nὄνομα γεγραμμένον\nοἶδα κατοικεῖς\nοἶδεν"
+  },
+  {
+   "n": 6,
+   "operation": "reorder",
+   "inputs": [
+    5,
+    "PHP 1:1",
+    "PHP 1:8",
+    "PHP 1:21",
+    "PHP 1:27",
+    "PHP 2:1",
+    "PHP 2:9",
+    "PHP 2:19",
+    "PHP 2:25",
+    "PHP 3:1",
+    "PHP 3:14",
+    "PHP 4:3",
+    "PHP 4:9",
+    "PHP 4:12",
+    "PHP 4:22"
+   ],
+   "kept": "all words not shown in the changes below; in the changed clauses every word not named below is kept",
+   "changed": "the clauses are moved into the order T1 to T22 and parts inside a clause are moved. T1: moved into place, text as before | T3: moved into place, text as before | T5: moved into place, text as before | T6: moved into place, text as before | T7: moved into place, text as before | T8: moved into place, text as before | T16: moved into place, text as before | T17: moved into place, text as before | T18: moved into place, text as before | T19: moved into place, text as before | T20: moved into place, text as before | T21: moved into place, text as before | T22: moved into place, text as before",
+   "text": "T1\tγράψον τῆς ἐν [ΤΟΠΟΣ]\nT3\tοἶδα κατοικεῖς\nT5\tτὸ ὄνομά μου\nT6\tτὴν πίστιν μου\nT7\tμάρτυς μου\nT8\tἀπεκτάνθη\nT16\tἔρχομαί σοι ταχύ\nT17\tπολεμήσω\nT18\tἀκουσάτω τὸ Πνεῦμα\nT19\tδώσω αὐτῷ\nT20\tδώσω αὐτῷ ψῆφον\nT21\tὄνομα γεγραμμένον\nT22\tοἶδεν"
+  },
+  {
+   "n": 7,
+   "operation": "import",
+   "inputs": [
+    6,
+    "PHP 1:1",
+    "PHP 1:8",
+    "PHP 1:21",
+    "PHP 1:27",
+    "PHP 2:1",
+    "PHP 2:9",
+    "PHP 2:19",
+    "PHP 2:25",
+    "PHP 3:1",
+    "PHP 3:14",
+    "PHP 4:3",
+    "PHP 4:9",
+    "PHP 4:12",
+    "PHP 4:22"
+   ],
+   "kept": "all words not shown in the changes below; in the changed clauses every word not named below is kept",
+   "changed": "words of the target that nothing in the current text can supply are brought in as they stand. T1: γράψον τῆς ἐν [ΤΟΠΟΣ] -> Καὶ τῷ ἀγγέλῳ τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας γράψον | T2: new -> Τάδε λέγει ὁ ἔχων τὴν ῥομφαίαν τὴν δίστομον τὴν ὀξεῖαν | T3: οἶδα κατοικεῖς -> Οἶδα ποῦ κατοικεῖς· | T4: new -> ὅπου ὁ θρόνος τοῦ Σατανᾶ· | T5: τὸ ὄνομά μου -> καὶ κρατεῖς τὸ ὄνομά μου, | T6: τὴν πίστιν μου -> καὶ οὐκ ἠρνήσω τὴν πίστιν μου | T7: μάρτυς μου -> καὶ ἐν ταῖς ἡμέραις Ἀντιπᾶς ὁ μάρτυς μου ὁ πιστός μου, | T8: ἀπεκτάνθη -> ὃς ἀπεκτάνθη παρ’ὑμῖν, | T9: new -> ὅπου ὁ Σατανᾶς κατοικεῖ. | T10: new -> ἀλλ’ἔχω κατὰ σοῦ ὀλίγα, | T11: new -> ὅτι ἔχεις ἐκεῖ κρατοῦντας τὴν διδαχὴν Βαλαάμ, | T12: new -> ὃς ἐδίδασκεν τῷ Βαλὰκ βαλεῖν σκάνδαλον ἐνώπιον τῶν υἱῶν Ἰσραήλ, | T13: new -> φαγεῖν εἰδωλόθυτα καὶ πορνεῦσαι. | T14: new -> οὕτως ἔχεις καὶ σὺ κρατοῦντας τὴν διδαχὴν τῶν Νικολαϊτῶν ὁμοίως. | T15: new -> μετανόησον οὖν· | T16: ἔρχομαί σοι ταχύ -> εἰ δὲ μή, ἔρχομαί σοι ταχύ | T17: πολεμήσω -> καὶ πολεμήσω μετ’αὐτῶν ἐν τῇ ῥομφαίᾳ τοῦ στόματός μου. | T18: ἀκουσάτω τὸ Πνεῦμα -> Ὁ ἔχων οὖς ἀκουσάτω τί τὸ Πνεῦμα λέγει ταῖς ἐκκλησίαις. | T19: δώσω αὐτῷ -> Τῷ νικῶντι δώσω αὐτῷ τοῦ μάννα τοῦ κεκρυμμένου, | T20: δώσω αὐτῷ ψῆφον -> καὶ δώσω αὐτῷ ψῆφον λευκήν, | T21: ὄνομα γεγραμμένον -> καὶ ἐπὶ τὴν ψῆφον ὄνομα καινὸν γεγραμμένον, | T22: οἶδεν -> ὃ οὐδεὶς οἶδεν εἰ μὴ ὁ λαμβάνων.",
+   "text": "T1\tΚαὶ τῷ ἀγγέλῳ τῆς ἐν [ΤΟΠΟΣ] ἐκκλησίας γράψον\nT2\tΤάδε λέγει ὁ ἔχων τὴν ῥομφαίαν τὴν δίστομον τὴν ὀξεῖαν\nT3\tΟἶδα ποῦ κατοικεῖς·\nT4\tὅπου ὁ θρόνος τοῦ Σατανᾶ·\nT5\tκαὶ κρατεῖς τὸ ὄνομά μου,\nT6\tκαὶ οὐκ ἠρνήσω τὴν πίστιν μου\nT7\tκαὶ ἐν ταῖς ἡμέραις Ἀντιπᾶς ὁ μάρτυς μου ὁ πιστός μου,\nT8\tὃς ἀπεκτάνθη παρ’ὑμῖν,\nT9\tὅπου ὁ Σατανᾶς κατοικεῖ.\nT10\tἀλλ’ἔχω κατὰ σοῦ ὀλίγα,\nT11\tὅτι ἔχεις ἐκεῖ κρατοῦντας τὴν διδαχὴν Βαλαάμ,\nT12\tὃς ἐδίδασκεν τῷ Βαλὰκ βαλεῖν σκάνδαλον ἐνώπιον τῶν υἱῶν Ἰσραήλ,\nT13\tφαγεῖν εἰδωλόθυτα καὶ πορνεῦσαι.\nT14\tοὕτως ἔχεις καὶ σὺ κρατοῦντας τὴν διδαχὴν τῶν Νικολαϊτῶν ὁμοίως.\nT15\tμετανόησον οὖν·\nT16\tεἰ δὲ μή, ἔρχομαί σοι ταχύ\nT17\tκαὶ πολεμήσω μετ’αὐτῶν ἐν τῇ ῥομφαίᾳ τοῦ στόματός μου.\nT18\tὉ ἔχων οὖς ἀκουσάτω τί τὸ Πνεῦμα λέγει ταῖς ἐκκλησίαις.\nT19\tΤῷ νικῶντι δώσω αὐτῷ τοῦ μάννα τοῦ κεκρυμμένου,\nT20\tκαὶ δώσω αὐτῷ ψῆφον λευκήν,\nT21\tκαὶ ἐπὶ τὴν ψῆφον ὄνομα καινὸν γεγραμμένον,\nT22\tὃ οὐδεὶς οἶδεν εἰ μὴ ὁ λαμβάνων."
+  }
+ ],
+ "accounting": [
+  {
+   "clause": "T1",
+   "origin": "source",
+   "source_refs": [
+    "PHP 1:1",
+    "PHP 3:1"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7
+   ],
+   "note": "Reached from PHP 1:1, PHP 3:1 by compress, fuse, substitute; words imported: Καὶ τῷ ἀγγέλῳ ἐκκλησίας"
+  },
+  {
+   "clause": "T2",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    7
+   ],
+   "note": "No line of this source supplies it; the source lacks: Τάδε λέγει ὁ ἔχων τὴν ῥομφαίαν τὴν δίστομον τὴν ὀξεῖαν"
+  },
+  {
+   "clause": "T3",
+   "origin": "source",
+   "source_refs": [
+    "PHP 4:12",
+    "PHP 4:22"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7
+   ],
+   "note": "Reached from PHP 4:12, PHP 4:22 by compress, fuse, substitute; words imported: ποῦ. οἰκία to κατοικεῖς shares the root"
+  },
+  {
+   "clause": "T4",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    7
+   ],
+   "note": "No line of this source supplies it; the source lacks: ὅπου ὁ θρόνος τοῦ Σατανᾶ·"
+  },
+  {
+   "clause": "T5",
+   "origin": "source",
+   "source_refs": [
+    "PHP 2:9"
+   ],
+   "steps": [
+    1,
+    2,
+    5,
+    6,
+    7
+   ],
+   "note": "Reached from PHP 2:9 by compress, revoice; words imported: καὶ κρατεῖς"
+  },
+  {
+   "clause": "T6",
+   "origin": "source",
+   "source_refs": [
+    "PHP 1:27"
+   ],
+   "steps": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7
+   ],
+   "note": "Reached from PHP 1:27 by compress, substitute, revoice; words imported: καὶ οὐκ ἠρνήσω"
+  },
+  {
+   "clause": "T7",
+   "origin": "source",
+   "source_refs": [
+    "PHP 1:8"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    6,
+    7
+   ],
+   "note": "Reached from PHP 1:8 by compress, fuse; words imported: καὶ ἐν ταῖς ἡμέραις Ἀντιπᾶς ὁ ὁ πιστός. Ἀντιπᾶς and ὁ πιστός are imported"
+  },
+  {
+   "clause": "T8",
+   "origin": "source",
+   "source_refs": [
+    "PHP 1:21"
+   ],
+   "steps": [
+    1,
+    2,
+    4,
+    6,
+    7
+   ],
+   "note": "Reached from PHP 1:21 by compress, substitute; words imported: ὃς παρ’ὑμῖν,. dying to being killed is a related word"
+  },
+  {
+   "clause": "T9",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    7
+   ],
+   "note": "No line of this source supplies it; the source lacks: ὅπου ὁ Σατανᾶς κατοικεῖ."
+  },
+  {
+   "clause": "T10",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    7
+   ],
+   "note": "No line of this source supplies it; the source lacks: ἀλλ’ἔχω κατὰ σοῦ ὀλίγα,"
+  },
+  {
+   "clause": "T11",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    7
+   ],
+   "note": "No line of this source supplies it; the source lacks: ὅτι ἔχεις ἐκεῖ κρατοῦντας τὴν διδαχὴν Βαλαάμ,"
+  },
+  {
+   "clause": "T12",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    7
+   ],
+   "note": "No line of this source supplies it; the source lacks: ὃς ἐδίδασκεν τῷ Βαλὰκ βαλεῖν σκάνδαλον ἐνώπιον τῶν υἱῶν Ἰσραήλ,"
+  },
+  {
+   "clause": "T13",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    7
+   ],
+   "note": "No line of this source supplies it; the source lacks: φαγεῖν εἰδωλόθυτα καὶ πορνεῦσαι."
+  },
+  {
+   "clause": "T14",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    7
+   ],
+   "note": "No line of this source supplies it; the source lacks: οὕτως ἔχεις καὶ σὺ κρατοῦντας τὴν διδαχὴν τῶν Νικολαϊτῶν ὁμοίως."
+  },
+  {
+   "clause": "T15",
+   "origin": "import",
+   "source_refs": [],
+   "steps": [
+    7
+   ],
+   "note": "No line of this source supplies it; the source lacks: μετανόησον οὖν·"
+  },
+  {
+   "clause": "T16",
+   "origin": "source",
+   "source_refs": [
+    "PHP 1:27",
+    "PHP 2:19"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "note": "Reached from PHP 1:27, PHP 2:19 by compress, fuse, substitute, revoice; words imported: εἰ δὲ μή,"
+  },
+  {
+   "clause": "T17",
+   "origin": "source",
+   "source_refs": [
+    "PHP 2:25"
+   ],
+   "steps": [
+    1,
+    2,
+    4,
+    6,
+    7
+   ],
+   "note": "Reached from PHP 2:25 by compress, substitute; words imported: καὶ μετ’αὐτῶν ἐν τῇ ῥομφαίᾳ τοῦ στόματός μου.. fellow-soldier to I will war is a same-field substitute"
+  },
+  {
+   "clause": "T18",
+   "origin": "source",
+   "source_refs": [
+    "PHP 4:9",
+    "PHP 2:1"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7
+   ],
+   "note": "Reached from PHP 4:9, PHP 2:1 by compress, fuse, substitute; words imported: Ὁ ἔχων οὖς τί λέγει ταῖς ἐκκλησίαις."
+  },
+  {
+   "clause": "T19",
+   "origin": "source",
+   "source_refs": [
+    "PHP 2:9"
+   ],
+   "steps": [
+    1,
+    2,
+    4,
+    6,
+    7
+   ],
+   "note": "Reached from PHP 2:9 by compress, substitute; words imported: Τῷ νικῶντι τοῦ μάννα τοῦ κεκρυμμένου,. χαρίζομαι to δίδωμι is a same-field substitute"
+  },
+  {
+   "clause": "T20",
+   "origin": "source",
+   "source_refs": [
+    "PHP 2:9",
+    "PHP 3:14"
+   ],
+   "steps": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7
+   ],
+   "note": "Reached from PHP 2:9, PHP 3:14 by compress, fuse, substitute; words imported: καὶ λευκήν,. βραβεῖον to ψῆφον is a weak figure"
+  },
+  {
+   "clause": "T21",
+   "origin": "source",
+   "source_refs": [
+    "PHP 4:3"
+   ],
+   "steps": [
+    1,
+    2,
+    4,
+    6,
+    7
+   ],
+   "note": "Reached from PHP 4:3 by compress, substitute; words imported: καὶ ἐπὶ τὴν ψῆφον καινὸν. names in a book to a written name is a figure"
+  },
+  {
+   "clause": "T22",
+   "origin": "source",
+   "source_refs": [
+    "PHP 4:12"
+   ],
+   "steps": [
+    1,
+    2,
+    5,
+    6,
+    7
+   ],
+   "note": "Reached from PHP 4:12 by compress, revoice; words imported: ὃ οὐδεὶς εἰ μὴ ὁ λαμβάνων."
+  }
+ ]
+}
