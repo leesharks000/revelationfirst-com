@@ -1,0 +1,456 @@
+{
+  "id": "JAMES-SEVEN-03-post-run-reading",
+  "date": "2026-12-10",
+  "standing": "Post-run human adjudication and narrow feature audit; not a sealed confirmation.",
+  "crown_frame": {
+    "james": "1:12",
+    "revelation": "3:11",
+    "james_greek": "Μακάριος ἀνὴρ ὃς ὑπομένει πειρασμόν,ὅτι δόκιμος γενόμενος λήμψεται τὸν στέφανον τῆς ζωῆς,ὃν ἐπηγγείλατο τοῖς ἀγαπῶσιν αὐτόν.",
+    "revelation_greek": "ἔρχομαι ταχύ·κράτει ὃ ἔχεις,ἵνα μηδεὶς λάβῃ τὸν στέφανόν σου.",
+    "scores": {
+      "upstream_direct": 17.51677340401439,
+      "upstream_context": 17.803856804236666,
+      "balanced_direct_no_span": 0.8890319793426932
+    },
+    "evidence": {
+      "LEMMA": [
+        {
+          "item": "λαμβανω",
+          "x": [
+            "λήμψεται"
+          ],
+          "y": [
+            "λάβῃ"
+          ],
+          "rarity": 3.49
+        },
+        {
+          "item": "στεφανοσ",
+          "x": [
+            "στέφανον"
+          ],
+          "y": [
+            "στέφανόν"
+          ],
+          "rarity": 5.76
+        }
+      ],
+      "ROOT": [
+        {
+          "item": "λαμβαν",
+          "x": [
+            "λήμψεται"
+          ],
+          "y": [
+            "λάβῃ"
+          ],
+          "rarity": 3.01
+        },
+        {
+          "item": "στεφαν",
+          "x": [
+            "στέφανον"
+          ],
+          "y": [
+            "στέφανόν"
+          ],
+          "rarity": 5.55
+        }
+      ],
+      "FIELD": [
+        {
+          "item": "006018",
+          "x": [
+            "στέφανον"
+          ],
+          "y": [
+            "στέφανόν"
+          ],
+          "rarity": 3.69
+        },
+        {
+          "item": "013001",
+          "x": [
+            "γενόμενος"
+          ],
+          "y": [
+            "κράτει",
+            "ἔχεις"
+          ],
+          "rarity": 0.64
+        },
+        {
+          "item": "013002",
+          "x": [
+            "γενόμενος"
+          ],
+          "y": [
+            "ἔρχομαι"
+          ],
+          "rarity": 0.85
+        },
+        {
+          "item": "013004",
+          "x": [
+            "γενόμενος"
+          ],
+          "y": [
+            "ἔρχομαι"
+          ],
+          "rarity": 0.55
+        },
+        {
+          "item": "015001",
+          "x": [
+            "γενόμενος"
+          ],
+          "y": [
+            "ἔρχομαι"
+          ],
+          "rarity": 1.67
+        },
+        {
+          "item": "018001",
+          "x": [
+            "λήμψεται"
+          ],
+          "y": [
+            "κράτει",
+            "ἔχεις",
+            "λάβῃ"
+          ],
+          "rarity": 2.03
+        },
+        {
+          "item": "024006",
+          "x": [
+            "λήμψεται"
+          ],
+          "y": [
+            "λάβῃ"
+          ],
+          "rarity": 2.47
+        },
+        {
+          "item": "025014",
+          "x": [
+            "λήμψεται"
+          ],
+          "y": [
+            "λάβῃ"
+          ],
+          "rarity": 2.71
+        },
+        {
+          "item": "030006",
+          "x": [
+            "λήμψεται"
+          ],
+          "y": [
+            "λάβῃ"
+          ],
+          "rarity": 2.34
+        },
+        {
+          "item": "031007",
+          "x": [
+            "λήμψεται"
+          ],
+          "y": [
+            "λάβῃ"
+          ],
+          "rarity": 2.29
+        },
+        {
+          "item": "037004",
+          "x": [
+            "λήμψεται"
+          ],
+          "y": [
+            "λάβῃ"
+          ],
+          "rarity": 1.56
+        },
+        {
+          "item": "042002",
+          "x": [
+            "στέφανον"
+          ],
+          "y": [
+            "στέφανόν"
+          ],
+          "rarity": 2.13
+        },
+        {
+          "item": "049",
+          "x": [
+            "λήμψεται"
+          ],
+          "y": [
+            "ἔχεις",
+            "λάβῃ"
+          ],
+          "rarity": 1.99
+        },
+        {
+          "item": "057001",
+          "x": [
+            "γενόμενος"
+          ],
+          "y": [
+            "ἔχεις"
+          ],
+          "rarity": 1.29
+        },
+        {
+          "item": "057007",
+          "x": [
+            "λήμψεται"
+          ],
+          "y": [
+            "λάβῃ"
+          ],
+          "rarity": 2.72
+        },
+        {
+          "item": "057008",
+          "x": [
+            "στέφανον"
+          ],
+          "y": [
+            "ἔχεις",
+            "στέφανόν"
+          ],
+          "rarity": 1.39
+        },
+        {
+          "item": "057009",
+          "x": [
+            "λήμψεται"
+          ],
+          "y": [
+            "λάβῃ"
+          ],
+          "rarity": 3.05
+        },
+        {
+          "item": "068005",
+          "x": [
+            "λήμψεται"
+          ],
+          "y": [
+            "λάβῃ"
+          ],
+          "rarity": 2.37
+        },
+        {
+          "item": "088019",
+          "x": [
+            "λήμψεται"
+          ],
+          "y": [
+            "λάβῃ"
+          ],
+          "rarity": 3.39
+        },
+        {
+          "item": "088030",
+          "x": [
+            "λήμψεται"
+          ],
+          "y": [
+            "λάβῃ"
+          ],
+          "rarity": 3.22
+        },
+        {
+          "item": "090011",
+          "x": [
+            "λήμψεται"
+          ],
+          "y": [
+            "λάβῃ"
+          ],
+          "rarity": 2.11
+        },
+        {
+          "item": "090013",
+          "x": [
+            "λήμψεται"
+          ],
+          "y": [
+            "ἔχεις",
+            "λάβῃ"
+          ],
+          "rarity": 1.34
+        },
+        {
+          "item": "090014",
+          "x": [
+            "λήμψεται"
+          ],
+          "y": [
+            "λάβῃ"
+          ],
+          "rarity": 2.12
+        },
+        {
+          "item": "093001",
+          "x": [
+            "στέφανον"
+          ],
+          "y": [
+            "στέφανόν"
+          ],
+          "rarity": 1.18
+        }
+      ],
+      "PAIR": [
+        [
+          "λαμβαν",
+          "στεφαν"
+        ]
+      ],
+      "SPAN": {
+        "spread_in_x": [
+          [
+            "αθε",
+            "λαμβαν"
+          ],
+          [
+            "αθε",
+            "στεφαν"
+          ]
+        ],
+        "spread_in_y": [
+          [
+            "λαμβαν",
+            "πειρ"
+          ],
+          [
+            "λαμβαν",
+            "υπομεν"
+          ],
+          [
+            "πειρ",
+            "στεφαν"
+          ],
+          [
+            "στεφαν",
+            "υπομεν"
+          ]
+        ]
+      },
+      "FRAME": [
+        {
+          "transform": "F_NEGATE",
+          "x": [
+            "λαμβαν",
+            "A1",
+            "στεφαν",
+            false,
+            "A"
+          ],
+          "y": [
+            "λαμβαν",
+            "A1",
+            "στεφαν",
+            true,
+            "A"
+          ],
+          "kept": [
+            "verb",
+            "role",
+            "argument",
+            "voice"
+          ],
+          "changed": [
+            "polarity"
+          ]
+        }
+      ]
+    },
+    "contributions": {
+      "direct": {
+        "LEMMA": 3.229,
+        "ROOT": 2.868,
+        "FIELD": 4.849,
+        "PAIR": 1.324,
+        "SPAN": 4.7,
+        "F_NEGATE": 1.306
+      },
+      "local_context": 0.3,
+      "global_context": 0.0,
+      "S_over_median_direct": 18.576
+    }
+  },
+  "all_nt_same_verse_lambano_stephanos": [
+    {
+      "ref": "1CO 9:25",
+      "greek": "πᾶς δὲ ὁ ἀγωνιζόμενος πάντα ἐγκρατεύεται,ἐκεῖνοι μὲν οὖν ἵνα φθαρτὸν στέφανον λάβωσιν,ἡμεῖς δὲ ἄφθαρτον.",
+      "verbs": [
+        {
+          "form": "λάβωσιν",
+          "lemma": "λαμβάνω",
+          "voice": "active",
+          "mood": "subjunctive",
+          "frame": "A0:n46009025004 A1:n46009025012"
+        }
+      ]
+    },
+    {
+      "ref": "JAS 1:12",
+      "greek": "Μακάριος ἀνὴρ ὃς ὑπομένει πειρασμόν,ὅτι δόκιμος γενόμενος λήμψεται τὸν στέφανον τῆς ζωῆς,ὃν ἐπηγγείλατο τοῖς ἀγαπῶσιν αὐτόν.",
+      "verbs": [
+        {
+          "form": "λήμψεται",
+          "lemma": "λαμβάνω",
+          "voice": "middle",
+          "mood": "indicative",
+          "frame": "A0:n59001012002 A1:n59001012011"
+        }
+      ]
+    },
+    {
+      "ref": "REV 3:11",
+      "greek": "ἔρχομαι ταχύ·κράτει ὃ ἔχεις,ἵνα μηδεὶς λάβῃ τὸν στέφανόν σου.",
+      "verbs": [
+        {
+          "form": "λάβῃ",
+          "lemma": "λαμβάνω",
+          "voice": "active",
+          "mood": "subjunctive",
+          "frame": "A0:n66003011007 A1:n66003011010"
+        }
+      ]
+    }
+  ],
+  "reading": {
+    "smyrna": "Rev 2:10 gives the life-crown; Jas 1:12 receives the life-crown. The phrase is retained, giving is re-expressed from the recipient side.",
+    "philadelphia": "Rev 3:11 says that nobody take YOUR crown; Jas 1:12 says the approved person WILL RECEIVE the crown of life. Same verb/object with polarity reversed, different agent and possessor relations.",
+    "limit": "Instrument F_NEGATE holds only the verb-object frame. It does not establish complete actor identity, preserve the source possessor, or distinguish contextual take-away from receive as the whole semantic operation. James’s future-middle and Philadelphia’s aorist-active differ morphologically; the frame code groups non-passives as A.",
+    "control": "1 Cor 9:25 also has lambano + stephanos, positively. This is the third same-verse NT occurrence of the two lemmas, so the verb-object pair is not unique to James and Philadelphia.",
+    "revision": "Earlier prose summarized Philadelphia as retention and missed the negative take-clause. The no-crown-polarity-change assessment must be revised to a specific candidate negation/agent/possessor transform."
+  },
+  "root_ids": {
+    "πούς": [
+      "πουσ"
+    ],
+    "ὑποπόδιον": [
+      "υποποδι"
+    ],
+    "δίδωμι": [
+      "διδω"
+    ],
+    "λαμβάνω": [
+      "λαμβαν"
+    ]
+  },
+  "foot_root_shared": false,
+  "give_receive_marked_opposed": false,
+  "feature_limits": [
+    "The proposed foot/hypopodion connection is absent from the current root equivalence.",
+    "A0/A1 frames do not encode the full above/below/before spatial arrangement or distinguish depicted arrangement from moral endorsement.",
+    "The declared give/receive opposition is not triggered for these two root ids in this implementation."
+  ]
+}

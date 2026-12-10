@@ -1,0 +1,2465 @@
+{
+  "id": "JAMES-SEVEN-03",
+  "date": "2026-12-10",
+  "source_commit": "a63cc2468f772fd1a99a8b986f386449f06a5b46",
+  "instrument": "links2 v0.3.1 (5.19bl)",
+  "standing": "Exploratory computed retrieval/order diagnostics; no exclusive assignments or validated mapping coverage.",
+  "protocol": "../JAMES-SEVEN-03-PROTOCOL.md",
+  "primary_order_view": "balanced_direct_no_span",
+  "views": {
+    "upstream_direct": {
+      "whole_james": [
+        {
+          "church": "Philadelphia",
+          "source_verses": 7,
+          "james_verses_with_top5_candidate": 49,
+          "james_verse_retrieval_fraction": 0.4537037037037037,
+          "same_length_window_midrank_percentile": 0.9373433583959899,
+          "size_matched_window_count": 399
+        },
+        {
+          "church": "Smyrna",
+          "source_verses": 4,
+          "james_verses_with_top5_candidate": 34,
+          "james_verse_retrieval_fraction": 0.3148148148148148,
+          "same_length_window_midrank_percentile": 0.927860696517413,
+          "size_matched_window_count": 402
+        },
+        {
+          "church": "Sardis",
+          "source_verses": 6,
+          "james_verses_with_top5_candidate": 37,
+          "james_verse_retrieval_fraction": 0.3425925925925926,
+          "same_length_window_midrank_percentile": 0.84625,
+          "size_matched_window_count": 400
+        },
+        {
+          "church": "Ephesus",
+          "source_verses": 7,
+          "james_verses_with_top5_candidate": 35,
+          "james_verse_retrieval_fraction": 0.32407407407407407,
+          "same_length_window_midrank_percentile": 0.7055137844611529,
+          "size_matched_window_count": 399
+        },
+        {
+          "church": "Pergamum",
+          "source_verses": 6,
+          "james_verses_with_top5_candidate": 31,
+          "james_verse_retrieval_fraction": 0.28703703703703703,
+          "same_length_window_midrank_percentile": 0.68125,
+          "size_matched_window_count": 400
+        },
+        {
+          "church": "Thyatira",
+          "source_verses": 12,
+          "james_verses_with_top5_candidate": 40,
+          "james_verse_retrieval_fraction": 0.37037037037037035,
+          "same_length_window_midrank_percentile": 0.3819796954314721,
+          "size_matched_window_count": 394
+        },
+        {
+          "church": "Laodicea",
+          "source_verses": 9,
+          "james_verses_with_top5_candidate": 29,
+          "james_verse_retrieval_fraction": 0.26851851851851855,
+          "same_length_window_midrank_percentile": 0.28967254408060455,
+          "size_matched_window_count": 397
+        }
+      ],
+      "sections": [
+        {
+          "james": "1:1",
+          "church_window_percentiles": {
+            "Ephesus": 0.39599,
+            "Smyrna": 0.425373,
+            "Pergamum": 0.405,
+            "Thyatira": 0.351523,
+            "Sardis": 0.405,
+            "Philadelphia": 0.39599,
+            "Laodicea": 0.377834
+          },
+          "above_median_churches": [],
+          "original_inventory_standing": "frame"
+        },
+        {
+          "james": "1:2-4",
+          "church_window_percentiles": {
+            "Ephesus": 0.862155,
+            "Smyrna": 0.751244,
+            "Pergamum": 0.665,
+            "Thyatira": 0.770305,
+            "Sardis": 0.88625,
+            "Philadelphia": 0.97619,
+            "Laodicea": 0.560453
+          },
+          "above_median_churches": [
+            "Philadelphia",
+            "Sardis",
+            "Ephesus",
+            "Thyatira",
+            "Smyrna",
+            "Pergamum",
+            "Laodicea"
+          ],
+          "original_inventory_standing": "core"
+        },
+        {
+          "james": "1:5-8",
+          "church_window_percentiles": {
+            "Ephesus": 0.466165,
+            "Smyrna": 0.246269,
+            "Pergamum": 0.51875,
+            "Thyatira": 0.845178,
+            "Sardis": 0.51875,
+            "Philadelphia": 0.466165,
+            "Laodicea": 0.119647
+          },
+          "above_median_churches": [
+            "Thyatira",
+            "Pergamum",
+            "Sardis"
+          ],
+          "original_inventory_standing": "open"
+        },
+        {
+          "james": "1:9-12",
+          "church_window_percentiles": {
+            "Ephesus": 0.785714,
+            "Smyrna": 0.976368,
+            "Pergamum": 0.95375,
+            "Thyatira": 0.072335,
+            "Sardis": 0.17875,
+            "Philadelphia": 0.496241,
+            "Laodicea": 0.707809
+          },
+          "above_median_churches": [
+            "Smyrna",
+            "Pergamum",
+            "Ephesus",
+            "Laodicea"
+          ],
+          "original_inventory_standing": "core"
+        },
+        {
+          "james": "1:13-15",
+          "church_window_percentiles": {
+            "Ephesus": 0.853383,
+            "Smyrna": 0.995025,
+            "Pergamum": 0.255,
+            "Thyatira": 0.941624,
+            "Sardis": 0.6475,
+            "Philadelphia": 0.853383,
+            "Laodicea": 0.195214
+          },
+          "above_median_churches": [
+            "Smyrna",
+            "Thyatira",
+            "Ephesus",
+            "Philadelphia",
+            "Sardis"
+          ],
+          "original_inventory_standing": "qualified"
+        },
+        {
+          "james": "1:16-18",
+          "church_window_percentiles": {
+            "Ephesus": 0.637845,
+            "Smyrna": 0.329602,
+            "Pergamum": 0.28125,
+            "Thyatira": 0.747462,
+            "Sardis": 0.28125,
+            "Philadelphia": 0.85213,
+            "Laodicea": 0.217884
+          },
+          "above_median_churches": [
+            "Philadelphia",
+            "Thyatira",
+            "Ephesus"
+          ],
+          "original_inventory_standing": "partial"
+        },
+        {
+          "james": "1:19-25",
+          "church_window_percentiles": {
+            "Ephesus": 0.626566,
+            "Smyrna": 0.217662,
+            "Pergamum": 0.4275,
+            "Thyatira": 0.156091,
+            "Sardis": 0.67375,
+            "Philadelphia": 0.953634,
+            "Laodicea": 0.268262
+          },
+          "above_median_churches": [
+            "Philadelphia",
+            "Sardis",
+            "Ephesus"
+          ],
+          "original_inventory_standing": "qualified"
+        },
+        {
+          "james": "1:26-27",
+          "church_window_percentiles": {
+            "Ephesus": 0.724311,
+            "Smyrna": 0.828358,
+            "Pergamum": 0.3,
+            "Thyatira": 0.579949,
+            "Sardis": 0.9575,
+            "Philadelphia": 0.724311,
+            "Laodicea": 0.239295
+          },
+          "above_median_churches": [
+            "Sardis",
+            "Smyrna",
+            "Ephesus",
+            "Philadelphia",
+            "Thyatira"
+          ],
+          "original_inventory_standing": "partial"
+        },
+        {
+          "james": "2:1-7",
+          "church_window_percentiles": {
+            "Ephesus": 0.126566,
+            "Smyrna": 0.996269,
+            "Pergamum": 0.5925,
+            "Thyatira": 0.054569,
+            "Sardis": 0.80375,
+            "Philadelphia": 0.537594,
+            "Laodicea": 0.806045
+          },
+          "above_median_churches": [
+            "Smyrna",
+            "Laodicea",
+            "Sardis",
+            "Pergamum",
+            "Philadelphia"
+          ],
+          "original_inventory_standing": "core"
+        },
+        {
+          "james": "2:8-13",
+          "church_window_percentiles": {
+            "Ephesus": 0.596491,
+            "Smyrna": 0.772388,
+            "Pergamum": 0.4475,
+            "Thyatira": 0.224619,
+            "Sardis": 0.85125,
+            "Philadelphia": 0.810777,
+            "Laodicea": 0.715365
+          },
+          "above_median_churches": [
+            "Sardis",
+            "Philadelphia",
+            "Smyrna",
+            "Laodicea",
+            "Ephesus"
+          ],
+          "original_inventory_standing": "open"
+        },
+        {
+          "james": "2:14-26",
+          "church_window_percentiles": {
+            "Ephesus": 0.807018,
+            "Smyrna": 0.929104,
+            "Pergamum": 0.91625,
+            "Thyatira": 0.918782,
+            "Sardis": 0.945,
+            "Philadelphia": 0.928571,
+            "Laodicea": 0.86272
+          },
+          "above_median_churches": [
+            "Sardis",
+            "Smyrna",
+            "Philadelphia",
+            "Thyatira",
+            "Pergamum",
+            "Laodicea",
+            "Ephesus"
+          ],
+          "original_inventory_standing": "partial"
+        },
+        {
+          "james": "3:1-12",
+          "church_window_percentiles": {
+            "Ephesus": 0.204261,
+            "Smyrna": 0.133085,
+            "Pergamum": 0.42,
+            "Thyatira": 0.083756,
+            "Sardis": 0.08,
+            "Philadelphia": 0.508772,
+            "Laodicea": 0.143577
+          },
+          "above_median_churches": [
+            "Philadelphia"
+          ],
+          "original_inventory_standing": "partial"
+        },
+        {
+          "james": "3:13-18",
+          "church_window_percentiles": {
+            "Ephesus": 0.888471,
+            "Smyrna": 0.223881,
+            "Pergamum": 0.44125,
+            "Thyatira": 0.739848,
+            "Sardis": 0.44125,
+            "Philadelphia": 0.888471,
+            "Laodicea": 0.502519
+          },
+          "above_median_churches": [
+            "Ephesus",
+            "Philadelphia",
+            "Thyatira",
+            "Laodicea"
+          ],
+          "original_inventory_standing": "open"
+        },
+        {
+          "james": "4:1-6",
+          "church_window_percentiles": {
+            "Ephesus": 0.971178,
+            "Smyrna": 0.783582,
+            "Pergamum": 0.99375,
+            "Thyatira": 0.213198,
+            "Sardis": 0.84875,
+            "Philadelphia": 0.809524,
+            "Laodicea": 0.29471
+          },
+          "above_median_churches": [
+            "Pergamum",
+            "Ephesus",
+            "Sardis",
+            "Philadelphia",
+            "Smyrna"
+          ],
+          "original_inventory_standing": "open"
+        },
+        {
+          "james": "4:7-10",
+          "church_window_percentiles": {
+            "Ephesus": 0.16792,
+            "Smyrna": 0.690299,
+            "Pergamum": 0.19375,
+            "Thyatira": 0.356599,
+            "Sardis": 0.19375,
+            "Philadelphia": 0.16792,
+            "Laodicea": 0.134761
+          },
+          "above_median_churches": [
+            "Smyrna"
+          ],
+          "original_inventory_standing": "partial"
+        },
+        {
+          "james": "4:11-12",
+          "church_window_percentiles": {
+            "Ephesus": 0.714286,
+            "Smyrna": 0.371891,
+            "Pergamum": 0.31875,
+            "Thyatira": 0.189086,
+            "Sardis": 0.31875,
+            "Philadelphia": 0.714286,
+            "Laodicea": 0.243073
+          },
+          "above_median_churches": [
+            "Ephesus",
+            "Philadelphia"
+          ],
+          "original_inventory_standing": "open"
+        },
+        {
+          "james": "4:13-17",
+          "church_window_percentiles": {
+            "Ephesus": 0.73183,
+            "Smyrna": 0.936567,
+            "Pergamum": 0.77125,
+            "Thyatira": 0.322335,
+            "Sardis": 0.96,
+            "Philadelphia": 0.867168,
+            "Laodicea": 0.40932
+          },
+          "above_median_churches": [
+            "Sardis",
+            "Smyrna",
+            "Philadelphia",
+            "Pergamum",
+            "Ephesus"
+          ],
+          "original_inventory_standing": "partial"
+        },
+        {
+          "james": "5:1-6",
+          "church_window_percentiles": {
+            "Ephesus": 0.60401,
+            "Smyrna": 0.936567,
+            "Pergamum": 0.40875,
+            "Thyatira": 0.645939,
+            "Sardis": 0.40875,
+            "Philadelphia": 0.116541,
+            "Laodicea": 0.93073
+          },
+          "above_median_churches": [
+            "Smyrna",
+            "Laodicea",
+            "Thyatira",
+            "Ephesus"
+          ],
+          "original_inventory_standing": "partial"
+        },
+        {
+          "james": "5:7-11",
+          "church_window_percentiles": {
+            "Ephesus": 0.150376,
+            "Smyrna": 0.241294,
+            "Pergamum": 0.4775,
+            "Thyatira": 0.265228,
+            "Sardis": 0.895,
+            "Philadelphia": 0.428571,
+            "Laodicea": 0.351385
+          },
+          "above_median_churches": [
+            "Sardis"
+          ],
+          "original_inventory_standing": "qualified"
+        },
+        {
+          "james": "5:12",
+          "church_window_percentiles": {
+            "Ephesus": 0.369674,
+            "Smyrna": 0.420398,
+            "Pergamum": 0.38625,
+            "Thyatira": 0.30203,
+            "Sardis": 0.38625,
+            "Philadelphia": 0.369674,
+            "Laodicea": 0.338791
+          },
+          "above_median_churches": [],
+          "original_inventory_standing": "whole-book relation"
+        },
+        {
+          "james": "5:13-16",
+          "church_window_percentiles": {
+            "Ephesus": 0.513784,
+            "Smyrna": 0.266169,
+            "Pergamum": 0.56375,
+            "Thyatira": 0.614213,
+            "Sardis": 0.825,
+            "Philadelphia": 0.788221,
+            "Laodicea": 0.151134
+          },
+          "above_median_churches": [
+            "Sardis",
+            "Philadelphia",
+            "Thyatira",
+            "Pergamum",
+            "Ephesus"
+          ],
+          "original_inventory_standing": "open"
+        },
+        {
+          "james": "5:17-18",
+          "church_window_percentiles": {
+            "Ephesus": 0.31203,
+            "Smyrna": 0.369403,
+            "Pergamum": 0.3275,
+            "Thyatira": 0.252538,
+            "Sardis": 0.3275,
+            "Philadelphia": 0.31203,
+            "Laodicea": 0.287154
+          },
+          "above_median_churches": [],
+          "original_inventory_standing": "whole-book relation"
+        },
+        {
+          "james": "5:19-20",
+          "church_window_percentiles": {
+            "Ephesus": 0.290727,
+            "Smyrna": 0.825871,
+            "Pergamum": 0.31375,
+            "Thyatira": 0.861675,
+            "Sardis": 0.31375,
+            "Philadelphia": 0.928571,
+            "Laodicea": 0.248111
+          },
+          "above_median_churches": [
+            "Philadelphia",
+            "Thyatira",
+            "Smyrna"
+          ],
+          "original_inventory_standing": "qualified"
+        }
+      ],
+      "order": {
+        "section_count": 23,
+        "source_order_count": 5040,
+        "canonical_linear": 0.05269859383080961,
+        "canonical_forward_rank": 473,
+        "linear_two_direction_tail": 0.1876984126984127,
+        "canonical_ring_distance": 2.0303543224164833,
+        "ring_tail": 0.7305555555555555,
+        "best_linear_order": [
+          "Thyatira",
+          "Ephesus",
+          "Pergamum",
+          "Smyrna",
+          "Philadelphia",
+          "Laodicea",
+          "Sardis"
+        ],
+        "best_linear": 0.09012019124624425,
+        "best_ring_order": [
+          "Ephesus",
+          "Thyatira",
+          "Pergamum",
+          "Laodicea",
+          "Sardis",
+          "Smyrna",
+          "Philadelphia"
+        ],
+        "best_ring_distance": 1.868829777018881,
+        "warning": "Best orders are retrospective descriptions and are not adopted; tails are conditional on the retrieval matrix. Upstream views have order-trained weights and/or context; balanced_direct_no_span is primary for this diagnostic."
+      },
+      "retrieval_budget": {
+        "nominal_per_verse": 21,
+        "actual_min": 21,
+        "actual_max": 33,
+        "ties_included": true
+      },
+      "top5_pair_count_in_letters": 371,
+      "top5_pair_count_outside_letters": 1935,
+      "percentile_matrix": [
+        [
+          0.39598997493734334,
+          0.4253731343283582,
+          0.405,
+          0.35152284263959394,
+          0.405,
+          0.39598997493734334,
+          0.3778337531486146
+        ],
+        [
+          0.8621553884711779,
+          0.7512437810945274,
+          0.665,
+          0.7703045685279187,
+          0.88625,
+          0.9761904761904762,
+          0.5604534005037783
+        ],
+        [
+          0.46616541353383456,
+          0.2462686567164179,
+          0.51875,
+          0.8451776649746193,
+          0.51875,
+          0.46616541353383456,
+          0.11964735516372796
+        ],
+        [
+          0.7857142857142857,
+          0.9763681592039801,
+          0.95375,
+          0.07233502538071065,
+          0.17875,
+          0.49624060150375937,
+          0.707808564231738
+        ],
+        [
+          0.8533834586466166,
+          0.9950248756218906,
+          0.255,
+          0.9416243654822335,
+          0.6475,
+          0.8533834586466166,
+          0.1952141057934509
+        ],
+        [
+          0.6378446115288221,
+          0.32960199004975127,
+          0.28125,
+          0.7474619289340102,
+          0.28125,
+          0.8521303258145363,
+          0.21788413098236775
+        ],
+        [
+          0.6265664160401002,
+          0.21766169154228857,
+          0.4275,
+          0.15609137055837563,
+          0.67375,
+          0.9536340852130326,
+          0.2682619647355164
+        ],
+        [
+          0.7243107769423559,
+          0.8283582089552238,
+          0.3,
+          0.5799492385786802,
+          0.9575,
+          0.7243107769423559,
+          0.23929471032745592
+        ],
+        [
+          0.12656641604010024,
+          0.996268656716418,
+          0.5925,
+          0.05456852791878172,
+          0.80375,
+          0.5375939849624061,
+          0.8060453400503779
+        ],
+        [
+          0.5964912280701754,
+          0.7723880597014925,
+          0.4475,
+          0.22461928934010153,
+          0.85125,
+          0.8107769423558897,
+          0.7153652392947103
+        ],
+        [
+          0.8070175438596491,
+          0.9291044776119403,
+          0.91625,
+          0.9187817258883249,
+          0.945,
+          0.9285714285714286,
+          0.8627204030226701
+        ],
+        [
+          0.20426065162907267,
+          0.13308457711442787,
+          0.42,
+          0.08375634517766498,
+          0.08,
+          0.5087719298245614,
+          0.14357682619647355
+        ],
+        [
+          0.8884711779448622,
+          0.22388059701492538,
+          0.44125,
+          0.7398477157360406,
+          0.44125,
+          0.8884711779448622,
+          0.5025188916876574
+        ],
+        [
+          0.9711779448621554,
+          0.7835820895522388,
+          0.99375,
+          0.2131979695431472,
+          0.84875,
+          0.8095238095238095,
+          0.2947103274559194
+        ],
+        [
+          0.16791979949874686,
+          0.6902985074626866,
+          0.19375,
+          0.3565989847715736,
+          0.19375,
+          0.16791979949874686,
+          0.13476070528967254
+        ],
+        [
+          0.7142857142857143,
+          0.3718905472636816,
+          0.31875,
+          0.18908629441624367,
+          0.31875,
+          0.7142857142857143,
+          0.24307304785894207
+        ],
+        [
+          0.731829573934837,
+          0.9365671641791045,
+          0.77125,
+          0.3223350253807107,
+          0.96,
+          0.8671679197994987,
+          0.4093198992443325
+        ],
+        [
+          0.6040100250626567,
+          0.9365671641791045,
+          0.40875,
+          0.6459390862944162,
+          0.40875,
+          0.11654135338345864,
+          0.9307304785894207
+        ],
+        [
+          0.15037593984962405,
+          0.24129353233830847,
+          0.4775,
+          0.2652284263959391,
+          0.895,
+          0.42857142857142855,
+          0.3513853904282116
+        ],
+        [
+          0.36967418546365916,
+          0.42039800995024873,
+          0.38625,
+          0.3020304568527919,
+          0.38625,
+          0.36967418546365916,
+          0.33879093198992444
+        ],
+        [
+          0.5137844611528822,
+          0.26616915422885573,
+          0.56375,
+          0.6142131979695431,
+          0.825,
+          0.7882205513784462,
+          0.15113350125944586
+        ],
+        [
+          0.31203007518796994,
+          0.3694029850746269,
+          0.3275,
+          0.25253807106598986,
+          0.3275,
+          0.31203007518796994,
+          0.2871536523929471
+        ],
+        [
+          0.2907268170426065,
+          0.8258706467661692,
+          0.31375,
+          0.8616751269035533,
+          0.31375,
+          0.9285714285714286,
+          0.24811083123425692
+        ]
+      ]
+    },
+    "upstream_context": {
+      "whole_james": [
+        {
+          "church": "Philadelphia",
+          "source_verses": 7,
+          "james_verses_with_top5_candidate": 49,
+          "james_verse_retrieval_fraction": 0.4537037037037037,
+          "same_length_window_midrank_percentile": 0.9360902255639098,
+          "size_matched_window_count": 399
+        },
+        {
+          "church": "Smyrna",
+          "source_verses": 4,
+          "james_verses_with_top5_candidate": 34,
+          "james_verse_retrieval_fraction": 0.3148148148148148,
+          "same_length_window_midrank_percentile": 0.9291044776119403,
+          "size_matched_window_count": 402
+        },
+        {
+          "church": "Sardis",
+          "source_verses": 6,
+          "james_verses_with_top5_candidate": 37,
+          "james_verse_retrieval_fraction": 0.3425925925925926,
+          "same_length_window_midrank_percentile": 0.8425,
+          "size_matched_window_count": 400
+        },
+        {
+          "church": "Ephesus",
+          "source_verses": 7,
+          "james_verses_with_top5_candidate": 36,
+          "james_verse_retrieval_fraction": 0.3333333333333333,
+          "same_length_window_midrank_percentile": 0.7393483709273183,
+          "size_matched_window_count": 399
+        },
+        {
+          "church": "Pergamum",
+          "source_verses": 6,
+          "james_verses_with_top5_candidate": 30,
+          "james_verse_retrieval_fraction": 0.2777777777777778,
+          "same_length_window_midrank_percentile": 0.6675,
+          "size_matched_window_count": 400
+        },
+        {
+          "church": "Thyatira",
+          "source_verses": 12,
+          "james_verses_with_top5_candidate": 41,
+          "james_verse_retrieval_fraction": 0.37962962962962965,
+          "same_length_window_midrank_percentile": 0.4251269035532995,
+          "size_matched_window_count": 394
+        },
+        {
+          "church": "Laodicea",
+          "source_verses": 9,
+          "james_verses_with_top5_candidate": 28,
+          "james_verse_retrieval_fraction": 0.25925925925925924,
+          "same_length_window_midrank_percentile": 0.2858942065491184,
+          "size_matched_window_count": 397
+        }
+      ],
+      "sections": [
+        {
+          "james": "1:1",
+          "church_window_percentiles": {
+            "Ephesus": 0.398496,
+            "Smyrna": 0.427861,
+            "Pergamum": 0.4075,
+            "Thyatira": 0.354061,
+            "Sardis": 0.4075,
+            "Philadelphia": 0.398496,
+            "Laodicea": 0.380353
+          },
+          "above_median_churches": [],
+          "original_inventory_standing": "frame"
+        },
+        {
+          "james": "1:2-4",
+          "church_window_percentiles": {
+            "Ephesus": 0.862155,
+            "Smyrna": 0.751244,
+            "Pergamum": 0.665,
+            "Thyatira": 0.770305,
+            "Sardis": 0.88625,
+            "Philadelphia": 0.97619,
+            "Laodicea": 0.560453
+          },
+          "above_median_churches": [
+            "Philadelphia",
+            "Sardis",
+            "Ephesus",
+            "Thyatira",
+            "Smyrna",
+            "Pergamum",
+            "Laodicea"
+          ],
+          "original_inventory_standing": "core"
+        },
+        {
+          "james": "1:5-8",
+          "church_window_percentiles": {
+            "Ephesus": 0.464912,
+            "Smyrna": 0.241294,
+            "Pergamum": 0.51875,
+            "Thyatira": 0.84264,
+            "Sardis": 0.51875,
+            "Philadelphia": 0.464912,
+            "Laodicea": 0.118388
+          },
+          "above_median_churches": [
+            "Thyatira",
+            "Pergamum",
+            "Sardis"
+          ],
+          "original_inventory_standing": "open"
+        },
+        {
+          "james": "1:9-12",
+          "church_window_percentiles": {
+            "Ephesus": 0.795739,
+            "Smyrna": 0.971393,
+            "Pergamum": 0.94125,
+            "Thyatira": 0.074873,
+            "Sardis": 0.1925,
+            "Philadelphia": 0.527569,
+            "Laodicea": 0.435768
+          },
+          "above_median_churches": [
+            "Smyrna",
+            "Pergamum",
+            "Ephesus",
+            "Philadelphia"
+          ],
+          "original_inventory_standing": "core"
+        },
+        {
+          "james": "1:13-15",
+          "church_window_percentiles": {
+            "Ephesus": 0.857143,
+            "Smyrna": 0.995025,
+            "Pergamum": 0.26,
+            "Thyatira": 0.951777,
+            "Sardis": 0.6525,
+            "Philadelphia": 0.857143,
+            "Laodicea": 0.200252
+          },
+          "above_median_churches": [
+            "Smyrna",
+            "Thyatira",
+            "Ephesus",
+            "Philadelphia",
+            "Sardis"
+          ],
+          "original_inventory_standing": "qualified"
+        },
+        {
+          "james": "1:16-18",
+          "church_window_percentiles": {
+            "Ephesus": 0.646617,
+            "Smyrna": 0.335821,
+            "Pergamum": 0.2875,
+            "Thyatira": 0.743655,
+            "Sardis": 0.2875,
+            "Philadelphia": 0.848371,
+            "Laodicea": 0.224181
+          },
+          "above_median_churches": [
+            "Philadelphia",
+            "Thyatira",
+            "Ephesus"
+          ],
+          "original_inventory_standing": "partial"
+        },
+        {
+          "james": "1:19-25",
+          "church_window_percentiles": {
+            "Ephesus": 0.637845,
+            "Smyrna": 0.216418,
+            "Pergamum": 0.4325,
+            "Thyatira": 0.161168,
+            "Sardis": 0.685,
+            "Philadelphia": 0.953634,
+            "Laodicea": 0.2733
+          },
+          "above_median_churches": [
+            "Philadelphia",
+            "Sardis",
+            "Ephesus"
+          ],
+          "original_inventory_standing": "qualified"
+        },
+        {
+          "james": "1:26-27",
+          "church_window_percentiles": {
+            "Ephesus": 0.725564,
+            "Smyrna": 0.829602,
+            "Pergamum": 0.30125,
+            "Thyatira": 0.581218,
+            "Sardis": 0.9575,
+            "Philadelphia": 0.725564,
+            "Laodicea": 0.240554
+          },
+          "above_median_churches": [
+            "Sardis",
+            "Smyrna",
+            "Ephesus",
+            "Philadelphia",
+            "Thyatira"
+          ],
+          "original_inventory_standing": "partial"
+        },
+        {
+          "james": "2:1-7",
+          "church_window_percentiles": {
+            "Ephesus": 0.12782,
+            "Smyrna": 0.996269,
+            "Pergamum": 0.39375,
+            "Thyatira": 0.054569,
+            "Sardis": 0.80125,
+            "Philadelphia": 0.556391,
+            "Laodicea": 0.811083
+          },
+          "above_median_churches": [
+            "Smyrna",
+            "Laodicea",
+            "Sardis",
+            "Philadelphia"
+          ],
+          "original_inventory_standing": "core"
+        },
+        {
+          "james": "2:8-13",
+          "church_window_percentiles": {
+            "Ephesus": 0.620301,
+            "Smyrna": 0.783582,
+            "Pergamum": 0.18875,
+            "Thyatira": 0.233503,
+            "Sardis": 0.86125,
+            "Philadelphia": 0.825815,
+            "Laodicea": 0.739295
+          },
+          "above_median_churches": [
+            "Sardis",
+            "Philadelphia",
+            "Smyrna",
+            "Laodicea",
+            "Ephesus"
+          ],
+          "original_inventory_standing": "open"
+        },
+        {
+          "james": "2:14-26",
+          "church_window_percentiles": {
+            "Ephesus": 0.807018,
+            "Smyrna": 0.919154,
+            "Pergamum": 0.94,
+            "Thyatira": 0.917513,
+            "Sardis": 0.94,
+            "Philadelphia": 0.921053,
+            "Laodicea": 0.845088
+          },
+          "above_median_churches": [
+            "Pergamum",
+            "Sardis",
+            "Philadelphia",
+            "Smyrna",
+            "Thyatira",
+            "Laodicea",
+            "Ephesus"
+          ],
+          "original_inventory_standing": "partial"
+        },
+        {
+          "james": "3:1-12",
+          "church_window_percentiles": {
+            "Ephesus": 0.214286,
+            "Smyrna": 0.140547,
+            "Pergamum": 0.43625,
+            "Thyatira": 0.083756,
+            "Sardis": 0.0875,
+            "Philadelphia": 0.531328,
+            "Laodicea": 0.147355
+          },
+          "above_median_churches": [
+            "Philadelphia"
+          ],
+          "original_inventory_standing": "partial"
+        },
+        {
+          "james": "3:13-18",
+          "church_window_percentiles": {
+            "Ephesus": 0.885965,
+            "Smyrna": 0.226368,
+            "Pergamum": 0.4375,
+            "Thyatira": 0.732234,
+            "Sardis": 0.4375,
+            "Philadelphia": 0.885965,
+            "Laodicea": 0.515113
+          },
+          "above_median_churches": [
+            "Ephesus",
+            "Philadelphia",
+            "Thyatira",
+            "Laodicea"
+          ],
+          "original_inventory_standing": "open"
+        },
+        {
+          "james": "4:1-6",
+          "church_window_percentiles": {
+            "Ephesus": 0.989975,
+            "Smyrna": 0.783582,
+            "Pergamum": 0.9925,
+            "Thyatira": 0.43401,
+            "Sardis": 0.84125,
+            "Philadelphia": 0.805764,
+            "Laodicea": 0.302267
+          },
+          "above_median_churches": [
+            "Pergamum",
+            "Ephesus",
+            "Sardis",
+            "Philadelphia",
+            "Smyrna"
+          ],
+          "original_inventory_standing": "open"
+        },
+        {
+          "james": "4:7-10",
+          "church_window_percentiles": {
+            "Ephesus": 0.182957,
+            "Smyrna": 0.69403,
+            "Pergamum": 0.2075,
+            "Thyatira": 0.362944,
+            "Sardis": 0.2075,
+            "Philadelphia": 0.182957,
+            "Laodicea": 0.148615
+          },
+          "above_median_churches": [
+            "Smyrna"
+          ],
+          "original_inventory_standing": "partial"
+        },
+        {
+          "james": "4:11-12",
+          "church_window_percentiles": {
+            "Ephesus": 0.714286,
+            "Smyrna": 0.371891,
+            "Pergamum": 0.31875,
+            "Thyatira": 0.189086,
+            "Sardis": 0.31875,
+            "Philadelphia": 0.714286,
+            "Laodicea": 0.243073
+          },
+          "above_median_churches": [
+            "Ephesus",
+            "Philadelphia"
+          ],
+          "original_inventory_standing": "open"
+        },
+        {
+          "james": "4:13-17",
+          "church_window_percentiles": {
+            "Ephesus": 0.740602,
+            "Smyrna": 0.93408,
+            "Pergamum": 0.7775,
+            "Thyatira": 0.32868,
+            "Sardis": 0.95875,
+            "Philadelphia": 0.868421,
+            "Laodicea": 0.416877
+          },
+          "above_median_churches": [
+            "Sardis",
+            "Smyrna",
+            "Philadelphia",
+            "Pergamum",
+            "Ephesus"
+          ],
+          "original_inventory_standing": "partial"
+        },
+        {
+          "james": "5:1-6",
+          "church_window_percentiles": {
+            "Ephesus": 0.60401,
+            "Smyrna": 0.93408,
+            "Pergamum": 0.425,
+            "Thyatira": 0.642132,
+            "Sardis": 0.425,
+            "Philadelphia": 0.129073,
+            "Laodicea": 0.93073
+          },
+          "above_median_churches": [
+            "Smyrna",
+            "Laodicea",
+            "Thyatira",
+            "Ephesus"
+          ],
+          "original_inventory_standing": "partial"
+        },
+        {
+          "james": "5:7-11",
+          "church_window_percentiles": {
+            "Ephesus": 0.150376,
+            "Smyrna": 0.241294,
+            "Pergamum": 0.4775,
+            "Thyatira": 0.265228,
+            "Sardis": 0.895,
+            "Philadelphia": 0.428571,
+            "Laodicea": 0.351385
+          },
+          "above_median_churches": [
+            "Sardis"
+          ],
+          "original_inventory_standing": "qualified"
+        },
+        {
+          "james": "5:12",
+          "church_window_percentiles": {
+            "Ephesus": 0.369674,
+            "Smyrna": 0.420398,
+            "Pergamum": 0.38625,
+            "Thyatira": 0.30203,
+            "Sardis": 0.38625,
+            "Philadelphia": 0.369674,
+            "Laodicea": 0.338791
+          },
+          "above_median_churches": [],
+          "original_inventory_standing": "whole-book relation"
+        },
+        {
+          "james": "5:13-16",
+          "church_window_percentiles": {
+            "Ephesus": 0.52005,
+            "Smyrna": 0.264925,
+            "Pergamum": 0.57,
+            "Thyatira": 0.620558,
+            "Sardis": 0.8325,
+            "Philadelphia": 0.795739,
+            "Laodicea": 0.149874
+          },
+          "above_median_churches": [
+            "Sardis",
+            "Philadelphia",
+            "Thyatira",
+            "Pergamum",
+            "Ephesus"
+          ],
+          "original_inventory_standing": "open"
+        },
+        {
+          "james": "5:17-18",
+          "church_window_percentiles": {
+            "Ephesus": 0.315789,
+            "Smyrna": 0.373134,
+            "Pergamum": 0.3325,
+            "Thyatira": 0.251269,
+            "Sardis": 0.3325,
+            "Philadelphia": 0.315789,
+            "Laodicea": 0.288413
+          },
+          "above_median_churches": [],
+          "original_inventory_standing": "whole-book relation"
+        },
+        {
+          "james": "5:19-20",
+          "church_window_percentiles": {
+            "Ephesus": 0.299499,
+            "Smyrna": 0.830846,
+            "Pergamum": 0.32125,
+            "Thyatira": 0.861675,
+            "Sardis": 0.32125,
+            "Philadelphia": 0.928571,
+            "Laodicea": 0.259446
+          },
+          "above_median_churches": [
+            "Philadelphia",
+            "Thyatira",
+            "Smyrna"
+          ],
+          "original_inventory_standing": "qualified"
+        }
+      ],
+      "order": {
+        "section_count": 23,
+        "source_order_count": 5040,
+        "canonical_linear": 0.06706898470289964,
+        "canonical_forward_rank": 238,
+        "linear_two_direction_tail": 0.09444444444444444,
+        "canonical_ring_distance": 2.030541568503123,
+        "ring_tail": 0.7222222222222222,
+        "best_linear_order": [
+          "Thyatira",
+          "Ephesus",
+          "Pergamum",
+          "Smyrna",
+          "Philadelphia",
+          "Sardis",
+          "Laodicea"
+        ],
+        "best_linear": 0.1029760745915053,
+        "best_ring_order": [
+          "Ephesus",
+          "Thyatira",
+          "Pergamum",
+          "Laodicea",
+          "Sardis",
+          "Smyrna",
+          "Philadelphia"
+        ],
+        "best_ring_distance": 1.8510045061079152,
+        "warning": "Best orders are retrospective descriptions and are not adopted; tails are conditional on the retrieval matrix. Upstream views have order-trained weights and/or context; balanced_direct_no_span is primary for this diagnostic."
+      },
+      "retrieval_budget": {
+        "nominal_per_verse": 21,
+        "actual_min": 21,
+        "actual_max": 21,
+        "ties_included": true
+      },
+      "top5_pair_count_in_letters": 371,
+      "top5_pair_count_outside_letters": 1897,
+      "percentile_matrix": [
+        [
+          0.39849624060150374,
+          0.42786069651741293,
+          0.4075,
+          0.35406091370558374,
+          0.4075,
+          0.39849624060150374,
+          0.380352644836272
+        ],
+        [
+          0.8621553884711779,
+          0.7512437810945274,
+          0.665,
+          0.7703045685279187,
+          0.88625,
+          0.9761904761904762,
+          0.5604534005037783
+        ],
+        [
+          0.4649122807017544,
+          0.24129353233830847,
+          0.51875,
+          0.8426395939086294,
+          0.51875,
+          0.4649122807017544,
+          0.11838790931989925
+        ],
+        [
+          0.7957393483709273,
+          0.9713930348258707,
+          0.94125,
+          0.07487309644670051,
+          0.1925,
+          0.5275689223057645,
+          0.4357682619647355
+        ],
+        [
+          0.8571428571428571,
+          0.9950248756218906,
+          0.26,
+          0.9517766497461929,
+          0.6525,
+          0.8571428571428571,
+          0.20025188916876574
+        ],
+        [
+          0.6466165413533834,
+          0.3358208955223881,
+          0.2875,
+          0.7436548223350253,
+          0.2875,
+          0.8483709273182958,
+          0.22418136020151133
+        ],
+        [
+          0.6378446115288221,
+          0.21641791044776118,
+          0.4325,
+          0.16116751269035534,
+          0.685,
+          0.9536340852130326,
+          0.27329974811083124
+        ],
+        [
+          0.7255639097744361,
+          0.8296019900497512,
+          0.30125,
+          0.5812182741116751,
+          0.9575,
+          0.7255639097744361,
+          0.24055415617128464
+        ],
+        [
+          0.12781954887218044,
+          0.996268656716418,
+          0.39375,
+          0.05456852791878172,
+          0.80125,
+          0.556390977443609,
+          0.8110831234256927
+        ],
+        [
+          0.6203007518796992,
+          0.7835820895522388,
+          0.18875,
+          0.233502538071066,
+          0.86125,
+          0.8258145363408521,
+          0.739294710327456
+        ],
+        [
+          0.8070175438596491,
+          0.9191542288557214,
+          0.94,
+          0.9175126903553299,
+          0.94,
+          0.9210526315789473,
+          0.845088161209068
+        ],
+        [
+          0.21428571428571427,
+          0.14054726368159204,
+          0.43625,
+          0.08375634517766498,
+          0.0875,
+          0.531328320802005,
+          0.1473551637279597
+        ],
+        [
+          0.8859649122807017,
+          0.2263681592039801,
+          0.4375,
+          0.7322335025380711,
+          0.4375,
+          0.8859649122807017,
+          0.5151133501259446
+        ],
+        [
+          0.9899749373433584,
+          0.7835820895522388,
+          0.9925,
+          0.434010152284264,
+          0.84125,
+          0.8057644110275689,
+          0.3022670025188917
+        ],
+        [
+          0.18295739348370926,
+          0.6940298507462687,
+          0.2075,
+          0.3629441624365482,
+          0.2075,
+          0.18295739348370926,
+          0.1486146095717884
+        ],
+        [
+          0.7142857142857143,
+          0.3718905472636816,
+          0.31875,
+          0.18908629441624367,
+          0.31875,
+          0.7142857142857143,
+          0.24307304785894207
+        ],
+        [
+          0.7406015037593985,
+          0.9340796019900498,
+          0.7775,
+          0.3286802030456853,
+          0.95875,
+          0.868421052631579,
+          0.4168765743073048
+        ],
+        [
+          0.6040100250626567,
+          0.9340796019900498,
+          0.425,
+          0.6421319796954315,
+          0.425,
+          0.12907268170426064,
+          0.9307304785894207
+        ],
+        [
+          0.15037593984962405,
+          0.24129353233830847,
+          0.4775,
+          0.2652284263959391,
+          0.895,
+          0.42857142857142855,
+          0.3513853904282116
+        ],
+        [
+          0.36967418546365916,
+          0.42039800995024873,
+          0.38625,
+          0.3020304568527919,
+          0.38625,
+          0.36967418546365916,
+          0.33879093198992444
+        ],
+        [
+          0.5200501253132832,
+          0.26492537313432835,
+          0.57,
+          0.6205583756345178,
+          0.8325,
+          0.7957393483709273,
+          0.14987405541561713
+        ],
+        [
+          0.3157894736842105,
+          0.373134328358209,
+          0.3325,
+          0.2512690355329949,
+          0.3325,
+          0.3157894736842105,
+          0.2884130982367758
+        ],
+        [
+          0.29949874686716793,
+          0.8308457711442786,
+          0.32125,
+          0.8616751269035533,
+          0.32125,
+          0.9285714285714286,
+          0.2594458438287154
+        ]
+      ]
+    },
+    "balanced_direct_no_span": {
+      "whole_james": [
+        {
+          "church": "Philadelphia",
+          "source_verses": 7,
+          "james_verses_with_top5_candidate": 52,
+          "james_verse_retrieval_fraction": 0.48148148148148145,
+          "same_length_window_midrank_percentile": 0.9586466165413534,
+          "size_matched_window_count": 399
+        },
+        {
+          "church": "Smyrna",
+          "source_verses": 4,
+          "james_verses_with_top5_candidate": 35,
+          "james_verse_retrieval_fraction": 0.32407407407407407,
+          "same_length_window_midrank_percentile": 0.927860696517413,
+          "size_matched_window_count": 402
+        },
+        {
+          "church": "Pergamum",
+          "source_verses": 6,
+          "james_verses_with_top5_candidate": 36,
+          "james_verse_retrieval_fraction": 0.3333333333333333,
+          "same_length_window_midrank_percentile": 0.7625,
+          "size_matched_window_count": 400
+        },
+        {
+          "church": "Sardis",
+          "source_verses": 6,
+          "james_verses_with_top5_candidate": 34,
+          "james_verse_retrieval_fraction": 0.3148148148148148,
+          "same_length_window_midrank_percentile": 0.6975,
+          "size_matched_window_count": 400
+        },
+        {
+          "church": "Ephesus",
+          "source_verses": 7,
+          "james_verses_with_top5_candidate": 38,
+          "james_verse_retrieval_fraction": 0.35185185185185186,
+          "same_length_window_midrank_percentile": 0.6967418546365914,
+          "size_matched_window_count": 399
+        },
+        {
+          "church": "Laodicea",
+          "source_verses": 9,
+          "james_verses_with_top5_candidate": 35,
+          "james_verse_retrieval_fraction": 0.32407407407407407,
+          "same_length_window_midrank_percentile": 0.32997481108312343,
+          "size_matched_window_count": 397
+        },
+        {
+          "church": "Thyatira",
+          "source_verses": 12,
+          "james_verses_with_top5_candidate": 44,
+          "james_verse_retrieval_fraction": 0.4074074074074074,
+          "same_length_window_midrank_percentile": 0.30583756345177665,
+          "size_matched_window_count": 394
+        }
+      ],
+      "sections": [
+        {
+          "james": "1:1",
+          "church_window_percentiles": {
+            "Ephesus": 0.354637,
+            "Smyrna": 0.40796,
+            "Pergamum": 0.37125,
+            "Thyatira": 0.281726,
+            "Sardis": 0.37125,
+            "Philadelphia": 0.354637,
+            "Laodicea": 0.324937
+          },
+          "above_median_churches": [],
+          "original_inventory_standing": "frame"
+        },
+        {
+          "james": "1:2-4",
+          "church_window_percentiles": {
+            "Ephesus": 0.858396,
+            "Smyrna": 0.738806,
+            "Pergamum": 0.6475,
+            "Thyatira": 0.927665,
+            "Sardis": 0.885,
+            "Philadelphia": 0.972431,
+            "Laodicea": 0.807305
+          },
+          "above_median_churches": [
+            "Philadelphia",
+            "Thyatira",
+            "Sardis",
+            "Ephesus",
+            "Laodicea",
+            "Smyrna",
+            "Pergamum"
+          ],
+          "original_inventory_standing": "core"
+        },
+        {
+          "james": "1:5-8",
+          "church_window_percentiles": {
+            "Ephesus": 0.417293,
+            "Smyrna": 0.201493,
+            "Pergamum": 0.9625,
+            "Thyatira": 0.841371,
+            "Sardis": 0.47625,
+            "Philadelphia": 0.753133,
+            "Laodicea": 0.093199
+          },
+          "above_median_churches": [
+            "Pergamum",
+            "Thyatira",
+            "Philadelphia"
+          ],
+          "original_inventory_standing": "open"
+        },
+        {
+          "james": "1:9-12",
+          "church_window_percentiles": {
+            "Ephesus": 0.756892,
+            "Smyrna": 0.9801,
+            "Pergamum": 0.955,
+            "Thyatira": 0.036802,
+            "Sardis": 0.13875,
+            "Philadelphia": 0.422306,
+            "Laodicea": 0.656171
+          },
+          "above_median_churches": [
+            "Smyrna",
+            "Pergamum",
+            "Ephesus",
+            "Laodicea"
+          ],
+          "original_inventory_standing": "core"
+        },
+        {
+          "james": "1:13-15",
+          "church_window_percentiles": {
+            "Ephesus": 0.829574,
+            "Smyrna": 0.995025,
+            "Pergamum": 0.22,
+            "Thyatira": 0.676396,
+            "Sardis": 0.5925,
+            "Philadelphia": 0.829574,
+            "Laodicea": 0.146096
+          },
+          "above_median_churches": [
+            "Smyrna",
+            "Ephesus",
+            "Philadelphia",
+            "Thyatira",
+            "Sardis"
+          ],
+          "original_inventory_standing": "qualified"
+        },
+        {
+          "james": "1:16-18",
+          "church_window_percentiles": {
+            "Ephesus": 0.617794,
+            "Smyrna": 0.317164,
+            "Pergamum": 0.26875,
+            "Thyatira": 0.718274,
+            "Sardis": 0.26875,
+            "Philadelphia": 0.974937,
+            "Laodicea": 0.207809
+          },
+          "above_median_churches": [
+            "Philadelphia",
+            "Thyatira",
+            "Ephesus"
+          ],
+          "original_inventory_standing": "partial"
+        },
+        {
+          "james": "1:19-25",
+          "church_window_percentiles": {
+            "Ephesus": 0.763158,
+            "Smyrna": 0.498756,
+            "Pergamum": 0.34625,
+            "Thyatira": 0.114213,
+            "Sardis": 0.61625,
+            "Philadelphia": 0.763158,
+            "Laodicea": 0.440806
+          },
+          "above_median_churches": [
+            "Ephesus",
+            "Philadelphia",
+            "Sardis"
+          ],
+          "original_inventory_standing": "qualified"
+        },
+        {
+          "james": "1:26-27",
+          "church_window_percentiles": {
+            "Ephesus": 0.230576,
+            "Smyrna": 0.812189,
+            "Pergamum": 0.26,
+            "Thyatira": 0.52665,
+            "Sardis": 0.73125,
+            "Philadelphia": 0.230576,
+            "Laodicea": 0.620907
+          },
+          "above_median_churches": [
+            "Smyrna",
+            "Sardis",
+            "Laodicea",
+            "Thyatira"
+          ],
+          "original_inventory_standing": "partial"
+        },
+        {
+          "james": "2:1-7",
+          "church_window_percentiles": {
+            "Ephesus": 0.080201,
+            "Smyrna": 0.991294,
+            "Pergamum": 0.77,
+            "Thyatira": 0.013959,
+            "Sardis": 0.77,
+            "Philadelphia": 0.270677,
+            "Laodicea": 0.785894
+          },
+          "above_median_churches": [
+            "Smyrna",
+            "Laodicea",
+            "Pergamum",
+            "Sardis"
+          ],
+          "original_inventory_standing": "core"
+        },
+        {
+          "james": "2:8-13",
+          "church_window_percentiles": {
+            "Ephesus": 0.558897,
+            "Smyrna": 0.88806,
+            "Pergamum": 0.40875,
+            "Thyatira": 0.340102,
+            "Sardis": 0.40875,
+            "Philadelphia": 0.755639,
+            "Laodicea": 0.462217
+          },
+          "above_median_churches": [
+            "Smyrna",
+            "Philadelphia",
+            "Ephesus"
+          ],
+          "original_inventory_standing": "open"
+        },
+        {
+          "james": "2:14-26",
+          "church_window_percentiles": {
+            "Ephesus": 0.844612,
+            "Smyrna": 0.823383,
+            "Pergamum": 0.9525,
+            "Thyatira": 0.93401,
+            "Sardis": 0.97375,
+            "Philadelphia": 0.964912,
+            "Laodicea": 0.845088
+          },
+          "above_median_churches": [
+            "Sardis",
+            "Philadelphia",
+            "Pergamum",
+            "Thyatira",
+            "Laodicea",
+            "Ephesus",
+            "Smyrna"
+          ],
+          "original_inventory_standing": "partial"
+        },
+        {
+          "james": "3:1-12",
+          "church_window_percentiles": {
+            "Ephesus": 0.116541,
+            "Smyrna": 0.273632,
+            "Pergamum": 0.525,
+            "Thyatira": 0.036802,
+            "Sardis": 0.03875,
+            "Philadelphia": 0.629073,
+            "Laodicea": 0.15869
+          },
+          "above_median_churches": [
+            "Philadelphia",
+            "Pergamum"
+          ],
+          "original_inventory_standing": "partial"
+        },
+        {
+          "james": "3:13-18",
+          "church_window_percentiles": {
+            "Ephesus": 0.928571,
+            "Smyrna": 0.512438,
+            "Pergamum": 0.615,
+            "Thyatira": 0.786802,
+            "Sardis": 0.615,
+            "Philadelphia": 0.781955,
+            "Laodicea": 0.693955
+          },
+          "above_median_churches": [
+            "Ephesus",
+            "Thyatira",
+            "Philadelphia",
+            "Laodicea",
+            "Pergamum",
+            "Sardis",
+            "Smyrna"
+          ],
+          "original_inventory_standing": "open"
+        },
+        {
+          "james": "4:1-6",
+          "church_window_percentiles": {
+            "Ephesus": 0.934837,
+            "Smyrna": 0.772388,
+            "Pergamum": 0.9575,
+            "Thyatira": 0.572335,
+            "Sardis": 0.8375,
+            "Philadelphia": 0.988722,
+            "Laodicea": 0.458438
+          },
+          "above_median_churches": [
+            "Philadelphia",
+            "Pergamum",
+            "Ephesus",
+            "Sardis",
+            "Smyrna",
+            "Thyatira"
+          ],
+          "original_inventory_standing": "open"
+        },
+        {
+          "james": "4:7-10",
+          "church_window_percentiles": {
+            "Ephesus": 0.483709,
+            "Smyrna": 0.659204,
+            "Pergamum": 0.16,
+            "Thyatira": 0.285533,
+            "Sardis": 0.16,
+            "Philadelphia": 0.483709,
+            "Laodicea": 0.102015
+          },
+          "above_median_churches": [
+            "Smyrna"
+          ],
+          "original_inventory_standing": "partial"
+        },
+        {
+          "james": "4:11-12",
+          "church_window_percentiles": {
+            "Ephesus": 0.695489,
+            "Smyrna": 0.359453,
+            "Pergamum": 0.3025,
+            "Thyatira": 0.175127,
+            "Sardis": 0.3025,
+            "Philadelphia": 0.695489,
+            "Laodicea": 0.230479
+          },
+          "above_median_churches": [
+            "Ephesus",
+            "Philadelphia"
+          ],
+          "original_inventory_standing": "open"
+        },
+        {
+          "james": "4:13-17",
+          "church_window_percentiles": {
+            "Ephesus": 0.847118,
+            "Smyrna": 0.929104,
+            "Pergamum": 0.73375,
+            "Thyatira": 0.467005,
+            "Sardis": 0.87875,
+            "Philadelphia": 0.847118,
+            "Laodicea": 0.332494
+          },
+          "above_median_churches": [
+            "Smyrna",
+            "Sardis",
+            "Ephesus",
+            "Philadelphia",
+            "Pergamum"
+          ],
+          "original_inventory_standing": "partial"
+        },
+        {
+          "james": "5:1-6",
+          "church_window_percentiles": {
+            "Ephesus": 0.561404,
+            "Smyrna": 0.937811,
+            "Pergamum": 0.32375,
+            "Thyatira": 0.294416,
+            "Sardis": 0.6325,
+            "Philadelphia": 0.561404,
+            "Laodicea": 0.913098
+          },
+          "above_median_churches": [
+            "Smyrna",
+            "Laodicea",
+            "Sardis",
+            "Ephesus",
+            "Philadelphia"
+          ],
+          "original_inventory_standing": "partial"
+        },
+        {
+          "james": "5:7-11",
+          "church_window_percentiles": {
+            "Ephesus": 0.385965,
+            "Smyrna": 0.579602,
+            "Pergamum": 0.71375,
+            "Thyatira": 0.44797,
+            "Sardis": 0.71375,
+            "Philadelphia": 0.385965,
+            "Laodicea": 0.561713
+          },
+          "above_median_churches": [
+            "Pergamum",
+            "Sardis",
+            "Smyrna",
+            "Laodicea"
+          ],
+          "original_inventory_standing": "qualified"
+        },
+        {
+          "james": "5:12",
+          "church_window_percentiles": {
+            "Ephesus": 0.349624,
+            "Smyrna": 0.40796,
+            "Pergamum": 0.36875,
+            "Thyatira": 0.281726,
+            "Sardis": 0.36875,
+            "Philadelphia": 0.349624,
+            "Laodicea": 0.31738
+          },
+          "above_median_churches": [],
+          "original_inventory_standing": "whole-book relation"
+        },
+        {
+          "james": "5:13-16",
+          "church_window_percentiles": {
+            "Ephesus": 0.645363,
+            "Smyrna": 0.476368,
+            "Pergamum": 0.6975,
+            "Thyatira": 0.782995,
+            "Sardis": 0.6975,
+            "Philadelphia": 0.919799,
+            "Laodicea": 0.051637
+          },
+          "above_median_churches": [
+            "Philadelphia",
+            "Thyatira",
+            "Pergamum",
+            "Sardis",
+            "Ephesus"
+          ],
+          "original_inventory_standing": "open"
+        },
+        {
+          "james": "5:17-18",
+          "church_window_percentiles": {
+            "Ephesus": 0.281955,
+            "Smyrna": 0.348259,
+            "Pergamum": 0.3,
+            "Thyatira": 0.222081,
+            "Sardis": 0.3,
+            "Philadelphia": 0.281955,
+            "Laodicea": 0.255668
+          },
+          "above_median_churches": [],
+          "original_inventory_standing": "whole-book relation"
+        },
+        {
+          "james": "5:19-20",
+          "church_window_percentiles": {
+            "Ephesus": 0.26817,
+            "Smyrna": 0.818408,
+            "Pergamum": 0.29375,
+            "Thyatira": 0.876904,
+            "Sardis": 0.29375,
+            "Philadelphia": 0.93609,
+            "Laodicea": 0.633501
+          },
+          "above_median_churches": [
+            "Philadelphia",
+            "Thyatira",
+            "Smyrna",
+            "Laodicea"
+          ],
+          "original_inventory_standing": "qualified"
+        }
+      ],
+      "order": {
+        "section_count": 23,
+        "source_order_count": 5040,
+        "canonical_linear": 0.03350451929792564,
+        "canonical_forward_rank": 629,
+        "linear_two_direction_tail": 0.2496031746031746,
+        "canonical_ring_distance": 2.018579488613258,
+        "ring_tail": 0.7527777777777778,
+        "best_linear_order": [
+          "Thyatira",
+          "Pergamum",
+          "Ephesus",
+          "Smyrna",
+          "Laodicea",
+          "Philadelphia",
+          "Sardis"
+        ],
+        "best_linear": 0.06982923935061391,
+        "best_ring_order": [
+          "Ephesus",
+          "Thyatira",
+          "Pergamum",
+          "Laodicea",
+          "Sardis",
+          "Smyrna",
+          "Philadelphia"
+        ],
+        "best_ring_distance": 1.9216569657277094,
+        "warning": "Best orders are retrospective descriptions and are not adopted; tails are conditional on the retrieval matrix. Upstream views have order-trained weights and/or context; balanced_direct_no_span is primary for this diagnostic."
+      },
+      "retrieval_budget": {
+        "nominal_per_verse": 21,
+        "actual_min": 21,
+        "actual_max": 75,
+        "ties_included": true
+      },
+      "top5_pair_count_in_letters": 372,
+      "top5_pair_count_outside_letters": 2035,
+      "percentile_matrix": [
+        [
+          0.35463659147869675,
+          0.4079601990049751,
+          0.37125,
+          0.2817258883248731,
+          0.37125,
+          0.35463659147869675,
+          0.3249370277078086
+        ],
+        [
+          0.8583959899749374,
+          0.7388059701492538,
+          0.6475,
+          0.9276649746192893,
+          0.885,
+          0.9724310776942355,
+          0.8073047858942065
+        ],
+        [
+          0.41729323308270677,
+          0.20149253731343283,
+          0.9625,
+          0.8413705583756346,
+          0.47625,
+          0.7531328320802005,
+          0.09319899244332494
+        ],
+        [
+          0.7568922305764411,
+          0.9800995024875622,
+          0.955,
+          0.03680203045685279,
+          0.13875,
+          0.4223057644110276,
+          0.6561712846347607
+        ],
+        [
+          0.8295739348370927,
+          0.9950248756218906,
+          0.22,
+          0.6763959390862944,
+          0.5925,
+          0.8295739348370927,
+          0.14609571788413098
+        ],
+        [
+          0.6177944862155389,
+          0.31716417910447764,
+          0.26875,
+          0.7182741116751269,
+          0.26875,
+          0.974937343358396,
+          0.20780856423173805
+        ],
+        [
+          0.7631578947368421,
+          0.4987562189054726,
+          0.34625,
+          0.11421319796954314,
+          0.61625,
+          0.7631578947368421,
+          0.44080604534005036
+        ],
+        [
+          0.23057644110275688,
+          0.8121890547263682,
+          0.26,
+          0.5266497461928934,
+          0.73125,
+          0.23057644110275688,
+          0.6209068010075567
+        ],
+        [
+          0.08020050125313283,
+          0.9912935323383084,
+          0.77,
+          0.013959390862944163,
+          0.77,
+          0.2706766917293233,
+          0.7858942065491183
+        ],
+        [
+          0.5588972431077694,
+          0.8880597014925373,
+          0.40875,
+          0.3401015228426396,
+          0.40875,
+          0.7556390977443609,
+          0.4622166246851385
+        ],
+        [
+          0.8446115288220551,
+          0.8233830845771144,
+          0.9525,
+          0.934010152284264,
+          0.97375,
+          0.9649122807017544,
+          0.845088161209068
+        ],
+        [
+          0.11654135338345864,
+          0.2736318407960199,
+          0.525,
+          0.03680203045685279,
+          0.03875,
+          0.6290726817042607,
+          0.15869017632241814
+        ],
+        [
+          0.9285714285714286,
+          0.5124378109452736,
+          0.615,
+          0.7868020304568528,
+          0.615,
+          0.7819548872180451,
+          0.6939546599496221
+        ],
+        [
+          0.9348370927318296,
+          0.7723880597014925,
+          0.9575,
+          0.5723350253807107,
+          0.8375,
+          0.9887218045112782,
+          0.45843828715365237
+        ],
+        [
+          0.48370927318295737,
+          0.6592039800995025,
+          0.16,
+          0.28553299492385786,
+          0.16,
+          0.48370927318295737,
+          0.10201511335012595
+        ],
+        [
+          0.6954887218045113,
+          0.35945273631840796,
+          0.3025,
+          0.1751269035532995,
+          0.3025,
+          0.6954887218045113,
+          0.2304785894206549
+        ],
+        [
+          0.8471177944862155,
+          0.9291044776119403,
+          0.73375,
+          0.467005076142132,
+          0.87875,
+          0.8471177944862155,
+          0.33249370277078083
+        ],
+        [
+          0.5614035087719298,
+          0.9378109452736318,
+          0.32375,
+          0.29441624365482233,
+          0.6325,
+          0.5614035087719298,
+          0.9130982367758187
+        ],
+        [
+          0.38596491228070173,
+          0.5796019900497512,
+          0.71375,
+          0.4479695431472081,
+          0.71375,
+          0.38596491228070173,
+          0.5617128463476071
+        ],
+        [
+          0.34962406015037595,
+          0.4079601990049751,
+          0.36875,
+          0.2817258883248731,
+          0.36875,
+          0.34962406015037595,
+          0.31738035264483627
+        ],
+        [
+          0.6453634085213033,
+          0.4763681592039801,
+          0.6975,
+          0.7829949238578681,
+          0.6975,
+          0.9197994987468672,
+          0.05163727959697733
+        ],
+        [
+          0.2819548872180451,
+          0.3482587064676617,
+          0.3,
+          0.22208121827411167,
+          0.3,
+          0.2819548872180451,
+          0.25566750629722923
+        ],
+        [
+          0.2681704260651629,
+          0.818407960199005,
+          0.29375,
+          0.8769035532994924,
+          0.29375,
+          0.9360902255639098,
+          0.6335012594458438
+        ]
+      ]
+    }
+  },
+  "calibration_checks": [
+    {
+      "name": "crown",
+      "james": "1:12",
+      "revelation": "2:10",
+      "ranks": {
+        "upstream_direct": 1,
+        "upstream_context": 1,
+        "balanced_direct_no_span": 1
+      },
+      "nonzero_kinds": [
+        "LEMMA",
+        "ROOT",
+        "FIELD",
+        "PAIR",
+        "SPAN"
+      ]
+    },
+    {
+      "name": "poor/rich",
+      "james": "2:5",
+      "revelation": "2:9",
+      "ranks": {
+        "upstream_direct": 4,
+        "upstream_context": 4,
+        "balanced_direct_no_span": 6
+      },
+      "nonzero_kinds": [
+        "LEMMA",
+        "ROOT",
+        "OPP",
+        "FIELD",
+        "PAIR",
+        "SPAN"
+      ]
+    },
+    {
+      "name": "assembly",
+      "james": "2:2",
+      "revelation": "2:9",
+      "ranks": {
+        "upstream_direct": 5,
+        "upstream_context": 5,
+        "balanced_direct_no_span": 6
+      },
+      "nonzero_kinds": [
+        "LEMMA",
+        "ROOT",
+        "OPP",
+        "FIELD",
+        "PAIR",
+        "SPAN"
+      ]
+    },
+    {
+      "name": "feet",
+      "james": "2:3",
+      "revelation": "3:9",
+      "ranks": {
+        "upstream_direct": 87,
+        "upstream_context": 87,
+        "balanced_direct_no_span": 84
+      },
+      "nonzero_kinds": [
+        "LEMMA",
+        "ROOT",
+        "FIELD",
+        "SPAN"
+      ]
+    },
+    {
+      "name": "keeping/world",
+      "james": "1:27",
+      "revelation": "3:10",
+      "ranks": {
+        "upstream_direct": 41,
+        "upstream_context": 41,
+        "balanced_direct_no_span": 25
+      },
+      "nonzero_kinds": [
+        "LEMMA",
+        "ROOT",
+        "FIELD",
+        "SPAN"
+      ]
+    },
+    {
+      "name": "rich/wretched",
+      "james": "5:1",
+      "revelation": "3:17",
+      "ranks": {
+        "upstream_direct": 1,
+        "upstream_context": 1,
+        "balanced_direct_no_span": 1
+      },
+      "nonzero_kinds": [
+        "LEMMA",
+        "ROOT",
+        "OPP",
+        "FIELD",
+        "PAIR",
+        "SPAN"
+      ]
+    },
+    {
+      "name": "gold/fire",
+      "james": "5:3",
+      "revelation": "3:18",
+      "ranks": {
+        "upstream_direct": 2,
+        "upstream_context": 2,
+        "balanced_direct_no_span": 6
+      },
+      "nonzero_kinds": [
+        "LEMMA",
+        "ROOT",
+        "FIELD",
+        "PAIR",
+        "SPAN"
+      ]
+    },
+    {
+      "name": "dead faith / name alive",
+      "james": "2:17",
+      "revelation": "3:1",
+      "ranks": {
+        "upstream_direct": 1,
+        "upstream_context": 1,
+        "balanced_direct_no_span": 1
+      },
+      "nonzero_kinds": [
+        "LEMMA",
+        "ROOT",
+        "FIELD",
+        "PAIR",
+        "SPAN"
+      ]
+    },
+    {
+      "name": "faith/works",
+      "james": "2:22",
+      "revelation": "2:19",
+      "ranks": {
+        "upstream_direct": 1,
+        "upstream_context": 1,
+        "balanced_direct_no_span": 2
+      },
+      "nonzero_kinds": [
+        "LEMMA",
+        "ROOT",
+        "OPP",
+        "FIELD",
+        "PAIR",
+        "SPAN"
+      ]
+    },
+    {
+      "name": "complete work",
+      "james": "1:4",
+      "revelation": "3:2",
+      "ranks": {
+        "upstream_direct": 41,
+        "upstream_context": 41,
+        "balanced_direct_no_span": 103
+      },
+      "nonzero_kinds": [
+        "LEMMA",
+        "ROOT",
+        "FIELD",
+        "SPAN"
+      ]
+    },
+    {
+      "name": "claims",
+      "james": "2:14",
+      "revelation": "2:2",
+      "ranks": {
+        "upstream_direct": 4,
+        "upstream_context": 4,
+        "balanced_direct_no_span": 4
+      },
+      "nonzero_kinds": [
+        "LEMMA",
+        "ROOT",
+        "FIELD",
+        "PAIR",
+        "SPAN"
+      ]
+    },
+    {
+      "name": "mouth/tongue",
+      "james": "3:6",
+      "revelation": "2:16",
+      "ranks": {
+        "upstream_direct": 367,
+        "upstream_context": 368,
+        "balanced_direct_no_span": 363
+      },
+      "nonzero_kinds": [
+        "FIELD"
+      ]
+    },
+    {
+      "name": "rain, outside letters",
+      "james": "5:17",
+      "revelation": "11:6",
+      "ranks": {
+        "upstream_direct": 2,
+        "upstream_context": 2,
+        "balanced_direct_no_span": 2
+      },
+      "nonzero_kinds": [
+        "LEMMA",
+        "ROOT",
+        "FIELD",
+        "PAIR",
+        "SPAN"
+      ]
+    },
+    {
+      "name": "sweet/bitter, outside letters",
+      "james": "3:11",
+      "revelation": "10:9",
+      "ranks": {
+        "upstream_direct": 1,
+        "upstream_context": 2,
+        "balanced_direct_no_span": 1
+      },
+      "nonzero_kinds": [
+        "LEMMA",
+        "ROOT",
+        "FIELD",
+        "PAIR",
+        "SPAN"
+      ]
+    },
+    {
+      "name": "bridles, outside letters",
+      "james": "3:3",
+      "revelation": "14:20",
+      "ranks": {
+        "upstream_direct": 1,
+        "upstream_context": 1,
+        "balanced_direct_no_span": 3
+      },
+      "nonzero_kinds": [
+        "LEMMA",
+        "ROOT",
+        "FIELD",
+        "PAIR",
+        "SPAN"
+      ]
+    }
+  ],
+  "caveats": [
+    "Top-5% retrieval is a forced relative search budget, not proof of a relation.",
+    "Same-length-window percentiles rank target opportunities across Revelation; they are not p-values.",
+    "Source-label permutation tails test order conditional on an instrument-derived matrix, not historical architecture.",
+    "The manual James inventory supplies reporting sections; neighboring sections are not independent observations.",
+    "Known James relations were exposed before this run; they are development diagnostics, not held-out validation.",
+    "The unweighted group-balanced sensitivity view is newly specified, not independently calibrated."
+  ]
+}
