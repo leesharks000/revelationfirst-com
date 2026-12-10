@@ -350,6 +350,21 @@ The first account needs a broken method at one end and unseen ancestors at the o
 
 9.6. **The missing ancestors.** *Revelation First* (#1735) found the received sequence anomalous. It begins with the literature whose Christian ancestry must be reconstructed, the "pre-Pauline" layer, and ends with the literature whose ancestry can be read. That reconstruction is the other face of the separation measured here. Read the ἀποκάλυψις loci as experience, and Paul's gospel has no written source, so one must be built behind the letters out of formulae and oral kerygma. Read them as reading, and Gal 1:12 names an extant source. Rom 16:26 says how the mystery was made manifest. And 1 Thess 4:15's ἐν λόγῳ κυρίου, the first missing ancestor on the received chronology, gets a candidate that can be read. The ancestors are missing because the reading that would find them is withheld at the one word where they are named.
 
+9.7. **What the work owes the books.** The people who read the epistles professionally are the books' transmitters. Their task is to carry forward what the books are, where they came from, and how they were made. The maintained reading does the opposite. It carries the texts forward and removes their provenance:
+- the book named at Gal 1:12 becomes an experience;
+- the Elijah and the servant Galatians is built from become a road to Damascus supplied by Acts;
+- the rare items Revelation shares one by one with the letters become common idiom;
+- the recomposition by which all of them were visibly made becomes Christian experience, original and owned.
+
+What is transmitted is the property, and what is lost is the provenance.
+
+This section describes the function of the reading, not anyone's motive. Its incentives are visible without one:
+- A settlement organizes curricula, commentary series and citation (#1735, §III).
+- A chronology drawn from Acts holds the letters' dates and, with them, the order.
+- Texts read as original experience have authority, and texts read as recompositions of other books have provenance.
+
+Those who inherit the restriction need not know its history (#1838). The reader who comes to the books through this work inherits it too, and is kept from seeing what the texts are. That is the cost the paper has counted, locus by locus. The cost of admitting the book is that the letters, Revelation and the gospels become what they visibly are: writings made from writings, carrying the marks of their making.
+
 ## Data and provenance
 
 All files are in `unfolding/notebook/work/custody/` of revelationfirst-com. Notebook rows are §5.19bn–5.19cp of `CUSTODY-RELATIONS.md`.
