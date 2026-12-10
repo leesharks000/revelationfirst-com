@@ -1,0 +1,164 @@
+{
+  "schema": "RF-RELATIONS-BROWSER-ACCEPTANCE/1",
+  "date": "2026-12-10",
+  "base": "http://127.0.0.1:8765",
+  "engine": "Chromium 151 / Playwright; environment HTTP proxy; HTTPS certificate checking disabled for environment transport",
+  "standing": "Desktop and emulated mobile viewport checks, not a physical-device test or exhaustive acceptance of every edition. External native sources were actually fetched and verified by browser code.",
+  "checks": [
+    {
+      "mode": "desktop",
+      "check": "graph loads, fits viewport, zoom/reset, work search and session export operate",
+      "status": "passed"
+    },
+    {
+      "mode": "desktop",
+      "check": "introduction renders and fits viewport",
+      "status": "passed"
+    },
+    {
+      "mode": "desktop",
+      "check": "new typed calibration records, deep-link filter and provenance export load",
+      "status": "passed"
+    },
+    {
+      "mode": "desktop",
+      "check": "research search, original historical-record expansion and export operate",
+      "status": "passed"
+    },
+    {
+      "mode": "desktop",
+      "check": "work discovery returns updated resources",
+      "status": "passed"
+    },
+    {
+      "mode": "desktop",
+      "check": "current custody row body, source identity and export render within viewport",
+      "status": "passed"
+    },
+    {
+      "mode": "desktop",
+      "check": "Philo remote source hash verification, addressing and rendering succeed",
+      "status": "passed",
+      "statusText": "172 rows selected."
+    },
+    {
+      "mode": "desktop",
+      "check": "Scrolls opt-in gate prevents source selection/read before research access",
+      "status": "passed"
+    },
+    {
+      "mode": "desktop",
+      "check": "Scrolls remote source, exact native units and original annotations succeed",
+      "status": "passed",
+      "statusText": "3 rows selected."
+    },
+    {
+      "mode": "desktop",
+      "check": "Scrolls access revocation clears view and gated cache reuse succeeds",
+      "status": "passed"
+    },
+    {
+      "mode": "desktop",
+      "check": "route responds: /relations/",
+      "status": "passed"
+    },
+    {
+      "mode": "desktop",
+      "check": "route responds: /relations/field/",
+      "status": "passed"
+    },
+    {
+      "mode": "desktop",
+      "check": "route responds: /relations/scholarship/",
+      "status": "passed"
+    },
+    {
+      "mode": "mobile",
+      "check": "graph loads, fits viewport, zoom/reset, work search and session export operate",
+      "status": "passed"
+    },
+    {
+      "mode": "mobile",
+      "check": "introduction renders and fits viewport",
+      "status": "passed"
+    },
+    {
+      "mode": "mobile",
+      "check": "new typed calibration records, deep-link filter and provenance export load",
+      "status": "passed"
+    },
+    {
+      "mode": "mobile",
+      "check": "research search, original historical-record expansion and export operate",
+      "status": "passed"
+    },
+    {
+      "mode": "mobile",
+      "check": "work discovery returns updated resources",
+      "status": "passed"
+    },
+    {
+      "mode": "mobile",
+      "check": "current custody row body, source identity and export render within viewport",
+      "status": "passed"
+    },
+    {
+      "mode": "mobile",
+      "check": "Philo remote source hash verification, addressing and rendering succeed",
+      "status": "passed",
+      "statusText": "172 rows selected."
+    },
+    {
+      "mode": "mobile",
+      "check": "Scrolls opt-in gate prevents source selection/read before research access",
+      "status": "passed"
+    },
+    {
+      "mode": "mobile",
+      "check": "Scrolls remote source, exact native units and original annotations succeed",
+      "status": "passed",
+      "statusText": "3 rows selected."
+    },
+    {
+      "mode": "mobile",
+      "check": "Scrolls access revocation clears view and gated cache reuse succeeds",
+      "status": "passed"
+    },
+    {
+      "mode": "mobile",
+      "check": "route responds: /relations/",
+      "status": "passed"
+    },
+    {
+      "mode": "mobile",
+      "check": "route responds: /relations/field/",
+      "status": "passed"
+    },
+    {
+      "mode": "mobile",
+      "check": "route responds: /relations/scholarship/",
+      "status": "passed"
+    }
+  ],
+  "pageErrors": [],
+  "sourceRequests": [
+    "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/coptic-gnostic/text/thomas-gospel-cop.txt",
+    "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/dss/text/biblical.txt",
+    "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/gnt-nestle1904/text/Rev.txt",
+    "https://raw.githubusercontent.com/leesharks000/alexanarch/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/philo/text/tlg001-De_opificio_mundi.txt",
+    "https://raw.githubusercontent.com/leesharks000/revelationfirst-com/4f57b9b2f53619563759235db009862ed271a8b9/unfolding/notebook/work/holo/kernel/03-relations.jsonl",
+    "https://raw.githubusercontent.com/leesharks000/revelationfirst-com/4f57b9b2f53619563759235db009862ed271a8b9/unfolding/notebook/work/john/construction/units.md",
+    "https://raw.githubusercontent.com/leesharks000/revelationfirst-com/4f57b9b2f53619563759235db009862ed271a8b9/unfolding/notebook/work/ledger/map/map-Charles1920.json",
+    "https://raw.githubusercontent.com/leesharks000/revelationfirst-com/4f57b9b2f53619563759235db009862ed271a8b9/unfolding/notebook/work/ledger/map/map-Swete1906.json",
+    "https://raw.githubusercontent.com/leesharks000/revelationfirst-com/4f57b9b2f53619563759235db009862ed271a8b9/unfolding/notebook/work/ledger/map/map-WH.json",
+    "https://raw.githubusercontent.com/leesharks000/revelationfirst-com/4f57b9b2f53619563759235db009862ed271a8b9/unfolding/notebook/work/ledger/map/reading/audit.json",
+    "https://raw.githubusercontent.com/leesharks000/revelationfirst-com/4f57b9b2f53619563759235db009862ed271a8b9/unfolding/notebook/work/ledger/relations-prose.jsonl",
+    "https://raw.githubusercontent.com/leesharks000/revelationfirst-com/4f57b9b2f53619563759235db009862ed271a8b9/unfolding/notebook/work/ledger/relations.jsonl",
+    "https://raw.githubusercontent.com/leesharks000/revelationfirst-com/4f57b9b2f53619563759235db009862ed271a8b9/unfolding/notebook/work/map/rev-matthew-ledger.json",
+    "https://raw.githubusercontent.com/leesharks000/revelationfirst-com/4f57b9b2f53619563759235db009862ed271a8b9/unfolding/notebook/work/paul/ops_map.json",
+    "https://raw.githubusercontent.com/leesharks000/revelationfirst-com/4f57b9b2f53619563759235db009862ed271a8b9/unfolding/notebook/work/thomas/composition.json"
+  ],
+  "status": "passed",
+  "release": "0.13.0",
+  "phase": "prepublication local acceptance"
+}

@@ -1,0 +1,3244 @@
+{
+  "tree": [
+    {
+      "path": "unfolding/notebook/work/custody/CUSTODY-RELATIONS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7a1c53cdd0ac9d3ef9404ba0efc773fb05113435",
+      "size": 305522,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/7a1c53cdd0ac9d3ef9404ba0efc773fb05113435"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/UNFINISHED-ORIGINAL-v0.1.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5942b943cceda980be5561edee3378bb956dd8be",
+      "size": 22268,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/5942b943cceda980be5561edee3378bb956dd8be"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/UNFINISHED-ORIGINAL-v0.2.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4a7df6a6ced4a458801912aee1f6314d7818b97a",
+      "size": 26121,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/4a7df6a6ced4a458801912aee1f6314d7818b97a"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/BLIND-01-COMPOSITIONS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6b5798061a156a05ee2cb0e74acf2017f3fc9779",
+      "size": 1140764,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/6b5798061a156a05ee2cb0e74acf2017f3fc9779"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/BLIND-01-RESULTS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0794b05210d31c4c878298a5c94555036499a4ee",
+      "size": 9540,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/0794b05210d31c4c878298a5c94555036499a4ee"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/RECOVER-01-RESULTS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e19175b35f56e48f469a033f72632ed93193556a",
+      "size": 5640,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/e19175b35f56e48f469a033f72632ed93193556a"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/blind-results.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6bc14ad378fd07431309f0a35eef3c30c1e96c6c",
+      "size": 3505,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/6bc14ad378fd07431309f0a35eef3c30c1e96c6c"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/build_packets.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c6b205664f9b996de5e09dca341c67a0a3691ed4",
+      "size": 3672,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/c6b205664f9b996de5e09dca341c67a0a3691ed4"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/coverage.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6b03924bd7eb39ed568b5278afd64a47e6eba014",
+      "size": 1820,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/6b03924bd7eb39ed568b5278afd64a47e6eba014"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/jobs.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b257b6af7204556f71d617b8f9f3c124b331b76c",
+      "size": 909,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/b257b6af7204556f71d617b8f9f3c124b331b76c"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/make_compositions.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "31bc4094b66be5912de45d4ccfbc342110f8530c",
+      "size": 3681,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/31bc4094b66be5912de45d4ccfbc342110f8530c"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/CI/haiku/CI-I1.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ff7458f56a37af5e12dc046aaf655cf2df65bcdc",
+      "size": 2012,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/ff7458f56a37af5e12dc046aaf655cf2df65bcdc"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/CI/haiku/CI-I2.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f24be3388ec611d628ba6c609de36718f257cbda",
+      "size": 1807,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/f24be3388ec611d628ba6c609de36718f257cbda"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/CI/haiku/CI-I3.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2a60d26c22f9af17c978b0af134b54f8d441b68a",
+      "size": 2239,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/2a60d26c22f9af17c978b0af134b54f8d441b68a"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/CI/haiku/CI-I4.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "492e858347a63701c738b5744f8897416a3f52d6",
+      "size": 1875,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/492e858347a63701c738b5744f8897416a3f52d6"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/CI/haiku/CI-I5.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "447a304861f2e295348230d4717211a9d59ef197",
+      "size": 2289,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/447a304861f2e295348230d4717211a9d59ef197"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/CI/haiku/CI-I6.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c9ec8e2579956e0822813bc3e77a9149c48057f0",
+      "size": 2173,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/c9ec8e2579956e0822813bc3e77a9149c48057f0"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/CI/haiku/CI-I7.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "376e93bbe7afe084ca859ce010b5587cd590d0ab",
+      "size": 2184,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/376e93bbe7afe084ca859ce010b5587cd590d0ab"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/CI/opus/CI-I1.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d6b72f9c86b8ad65a5b9643dcdd97d8a2c08f7f3",
+      "size": 2590,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/d6b72f9c86b8ad65a5b9643dcdd97d8a2c08f7f3"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/CI/opus/CI-I2.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d22d9bc40725140eb70644703653373a426ca345",
+      "size": 2503,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/d22d9bc40725140eb70644703653373a426ca345"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/CI/opus/CI-I3.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1a2a3ee28b3c4112dcf9160705330c62f91ab387",
+      "size": 2436,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/1a2a3ee28b3c4112dcf9160705330c62f91ab387"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/CI/opus/CI-I4.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "670cc680dd33d8f21bf96ed44238c004ca33af50",
+      "size": 2617,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/670cc680dd33d8f21bf96ed44238c004ca33af50"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/CI/opus/CI-I5.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "07c47aaf44e7c1458793eac54d34739c002ff61d",
+      "size": 2577,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/07c47aaf44e7c1458793eac54d34739c002ff61d"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/CI/opus/CI-I6.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb2362b2d95211cd22636904088d440dd2e217e4",
+      "size": 2545,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/bb2362b2d95211cd22636904088d440dd2e217e4"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/CI/opus/CI-I7.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1c17498b8e8d490604459e2587dc9ed4d478219d",
+      "size": 2332,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/1c17498b8e8d490604459e2587dc9ed4d478219d"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/CI/sonnet/CI-I1.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "203798cc833e3c9cf922506ff6d251cd6a10f315",
+      "size": 2813,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/203798cc833e3c9cf922506ff6d251cd6a10f315"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/CI/sonnet/CI-I2.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7d684fd11c3d1bd299bca89223dfd27173b5b935",
+      "size": 2583,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/7d684fd11c3d1bd299bca89223dfd27173b5b935"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/CI/sonnet/CI-I3.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9fb90e9a2465fc239930ca9933b32ac214dab5ce",
+      "size": 2728,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/9fb90e9a2465fc239930ca9933b32ac214dab5ce"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/CI/sonnet/CI-I4.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "28a86aaf6e3e49b0bf0574b6642281628644caf3",
+      "size": 2391,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/28a86aaf6e3e49b0bf0574b6642281628644caf3"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/CI/sonnet/CI-I5.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "47fb910e2e07bf5701f017210b917dd85533bb99",
+      "size": 2641,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/47fb910e2e07bf5701f017210b917dd85533bb99"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/CI/sonnet/CI-I6.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ae99c35824f1b1706a8c9bddf0da0288983c0cc1",
+      "size": 2970,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/ae99c35824f1b1706a8c9bddf0da0288983c0cc1"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/CI/sonnet/CI-I7.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5df89ab0e823b8dd1f67abe7e0619694017d0189",
+      "size": 2466,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/5df89ab0e823b8dd1f67abe7e0619694017d0189"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/CP/haiku/CP-U1.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9ee7f821a380a7a5b05a12c16a2b677b13698aa1",
+      "size": 2262,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/9ee7f821a380a7a5b05a12c16a2b677b13698aa1"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/CP/haiku/CP-U2.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "368da5145afdbd1dd40d06ef62477c854ce96d42",
+      "size": 2705,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/368da5145afdbd1dd40d06ef62477c854ce96d42"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/CP/haiku/CP-U3.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ee7e3c6d6fde47f0b4232ce4d39008c523df696e",
+      "size": 2063,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/ee7e3c6d6fde47f0b4232ce4d39008c523df696e"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/CP/haiku/CP-U4.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7b545aae66587704e082b0f500788042d2185239",
+      "size": 2363,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/7b545aae66587704e082b0f500788042d2185239"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/CP/haiku/CP-U5.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aa8080b375559c8c1e53478e1780a74310eb2648",
+      "size": 2479,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/aa8080b375559c8c1e53478e1780a74310eb2648"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/CP/haiku/CP-U6.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "86310987f0187211e0523b18ca86774b070dd575",
+      "size": 2603,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/86310987f0187211e0523b18ca86774b070dd575"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/CP/haiku/CP-U7.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c9622d4dad9f5bffdcd70b7032d83f96000765be",
+      "size": 2346,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/c9622d4dad9f5bffdcd70b7032d83f96000765be"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/CP/opus/CP-U1.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac20d3f8359a890f9d5b8d235d657e8be89b5c1a",
+      "size": 3278,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/ac20d3f8359a890f9d5b8d235d657e8be89b5c1a"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/CP/opus/CP-U2.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b82addc27f75763a4ff556f579eaace4222204cb",
+      "size": 2887,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/b82addc27f75763a4ff556f579eaace4222204cb"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/CP/opus/CP-U3.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e8ac0f47ffb501d128ddd7ddae57295d6da39116",
+      "size": 2778,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/e8ac0f47ffb501d128ddd7ddae57295d6da39116"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/CP/opus/CP-U4.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9eeec23f2f0287031dbd4c3b07e450eea086717e",
+      "size": 2681,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/9eeec23f2f0287031dbd4c3b07e450eea086717e"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/CP/opus/CP-U5.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "61b4ed8b79f7210df80faecdc0ca8e68a95cef37",
+      "size": 2661,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/61b4ed8b79f7210df80faecdc0ca8e68a95cef37"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/CP/opus/CP-U6.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f69aae165a66360cc905e4cffe6af92ad1933083",
+      "size": 2761,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/f69aae165a66360cc905e4cffe6af92ad1933083"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/CP/opus/CP-U7.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "34e5441946b84e1f0289d3d7c6b658efd900b558",
+      "size": 3085,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/34e5441946b84e1f0289d3d7c6b658efd900b558"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/CP/sonnet/CP-U1.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4830831d10b2011e54af63a6b119f722313ae190",
+      "size": 2320,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/4830831d10b2011e54af63a6b119f722313ae190"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/CP/sonnet/CP-U2.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d15c242d7b64735c0cc55bf4cf5dbe752115a7f6",
+      "size": 2187,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/d15c242d7b64735c0cc55bf4cf5dbe752115a7f6"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/CP/sonnet/CP-U3.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "08d1b1707673bf894b671d134a68c53e6059f32b",
+      "size": 2571,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/08d1b1707673bf894b671d134a68c53e6059f32b"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/CP/sonnet/CP-U4.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b76b41077ccddb3674ff85c381a5d66eb0c3e3e9",
+      "size": 2316,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/b76b41077ccddb3674ff85c381a5d66eb0c3e3e9"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/CP/sonnet/CP-U5.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "43e8854819aa89721acd4ca8a19fbc5931625f00",
+      "size": 2260,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/43e8854819aa89721acd4ca8a19fbc5931625f00"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/CP/sonnet/CP-U6.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cc8031ada8afd2f28ade72d6ff283f5e2b367328",
+      "size": 2444,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/cc8031ada8afd2f28ade72d6ff283f5e2b367328"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/CP/sonnet/CP-U7.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "454eacb4959023417ff3df04c34916c263f8d521",
+      "size": 2598,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/454eacb4959023417ff3df04c34916c263f8d521"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/CW/haiku/CW-all.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2bfe27d09382a16e43703aea42ae98455e93b045",
+      "size": 13764,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/2bfe27d09382a16e43703aea42ae98455e93b045"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/CW/opus/CW-all.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dea09ffa760b5e48812d10e0840a0291db3810c8",
+      "size": 21065,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/dea09ffa760b5e48812d10e0840a0291db3810c8"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/CW/sonnet/CW-all.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3ee9f85a8cf38f8145b268605796827bec586288",
+      "size": 17204,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/3ee9f85a8cf38f8145b268605796827bec586288"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/EC/haiku/EC-K1.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "08b98ca6b0d446da42586cb3d0517cab6ee99fd5",
+      "size": 17383,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/08b98ca6b0d446da42586cb3d0517cab6ee99fd5"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/EC/haiku/EC-K2.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5fa669c6bbb2f3cfe79dda87600b462526b61675",
+      "size": 16723,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/5fa669c6bbb2f3cfe79dda87600b462526b61675"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/EC/haiku/EC-K3.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "89d3ee5294549d9da7a77ee83ed64e74d3123e72",
+      "size": 16334,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/89d3ee5294549d9da7a77ee83ed64e74d3123e72"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/EC/haiku/EC-K4.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "430f793f2f74f0123fb3bdbdc1878b655e4b165e",
+      "size": 16359,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/430f793f2f74f0123fb3bdbdc1878b655e4b165e"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/EC/haiku/EC-K5.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7e735c0bd57a50e975c7341e1ab58145d9a5f370",
+      "size": 16428,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/7e735c0bd57a50e975c7341e1ab58145d9a5f370"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/EC/haiku/EC-K6.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8701966704d88e794166311579e56df7a7a45cda",
+      "size": 16539,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/8701966704d88e794166311579e56df7a7a45cda"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/EC/haiku/EC-K7.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "032a18dda2bdbc4f86e7533a3504b3c919de93eb",
+      "size": 16441,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/032a18dda2bdbc4f86e7533a3504b3c919de93eb"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/EC/opus/EC-K1.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "54ba627842dc9a94b2414372ee24efabffd24483",
+      "size": 20770,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/54ba627842dc9a94b2414372ee24efabffd24483"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/EC/opus/EC-K2.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "28c50afd431002d49ab1262822f225cd9b0b1058",
+      "size": 17908,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/28c50afd431002d49ab1262822f225cd9b0b1058"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/EC/opus/EC-K3.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dc034a822164beb71bbce194a0ee90d08aa1f68b",
+      "size": 17705,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/dc034a822164beb71bbce194a0ee90d08aa1f68b"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/EC/opus/EC-K4.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "021d8303d7223b2b45bacf3eebdf7c7f484b21b6",
+      "size": 17580,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/021d8303d7223b2b45bacf3eebdf7c7f484b21b6"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/EC/opus/EC-K5.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "efbc81405ae54c4cf34a6e49738b12bae5ef8295",
+      "size": 17336,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/efbc81405ae54c4cf34a6e49738b12bae5ef8295"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/EC/opus/EC-K6.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e6415fc21d3dae0dcffc10b97228019173cd5783",
+      "size": 17314,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/e6415fc21d3dae0dcffc10b97228019173cd5783"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/EC/opus/EC-K7.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c5dcd6d1303ba832e610c51d1d5c3d205aef128d",
+      "size": 18041,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/c5dcd6d1303ba832e610c51d1d5c3d205aef128d"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/EC/sonnet/EC-K1.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b23881214f895054d2903bc40b603482f67a4272",
+      "size": 18568,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/b23881214f895054d2903bc40b603482f67a4272"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/EC/sonnet/EC-K2.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b96c4a44ad6dd8df0c7977815b2dc80b4b0310fb",
+      "size": 18436,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/b96c4a44ad6dd8df0c7977815b2dc80b4b0310fb"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/EC/sonnet/EC-K3.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b8da6214fff6cc9d4006b30e90a19abff2074125",
+      "size": 18424,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/b8da6214fff6cc9d4006b30e90a19abff2074125"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/EC/sonnet/EC-K4.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fb8c62df2200e862b2db2502b9fe1e2679a3ab12",
+      "size": 17954,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/fb8c62df2200e862b2db2502b9fe1e2679a3ab12"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/EC/sonnet/EC-K5.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6eccb293bd7865a4b88b2cfa0ebcd85d13d0db85",
+      "size": 18534,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/6eccb293bd7865a4b88b2cfa0ebcd85d13d0db85"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/EC/sonnet/EC-K6.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7c311338e7dbb437e5a3740b7419d2324609a68b",
+      "size": 18219,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/7c311338e7dbb437e5a3740b7419d2324609a68b"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/EC/sonnet/EC-K7.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "68553a7d93f2b9aa4f881c556f4118c63b20a03f",
+      "size": 18101,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/68553a7d93f2b9aa4f881c556f4118c63b20a03f"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/EL/haiku/E-L1.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5e9dcedebc6563330f60005eeeb0438e885c6f76",
+      "size": 15554,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/5e9dcedebc6563330f60005eeeb0438e885c6f76"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/EL/haiku/E-L2.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7c188e768836579e46faaf9f5bcf928b8635d9d4",
+      "size": 16115,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/7c188e768836579e46faaf9f5bcf928b8635d9d4"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/EL/haiku/E-L3.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5a3033df116b1b1d64b5b7ee85b5fdc41f2bcebd",
+      "size": 16168,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/5a3033df116b1b1d64b5b7ee85b5fdc41f2bcebd"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/EL/haiku/E-L4.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "82005565eaea893f23409dfbf599afb87acf735f",
+      "size": 15891,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/82005565eaea893f23409dfbf599afb87acf735f"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/EL/haiku/E-L5.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2c2c92892812b80ae4bbd936f31711de1a554b90",
+      "size": 15776,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/2c2c92892812b80ae4bbd936f31711de1a554b90"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/EL/haiku/E-L6.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4d733226a17116f914634fa7ac5870641de24729",
+      "size": 15719,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/4d733226a17116f914634fa7ac5870641de24729"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/EL/haiku/E-L7.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "573c36d8e215faf60aef4f3720089759d384c669",
+      "size": 16143,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/573c36d8e215faf60aef4f3720089759d384c669"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/EL/opus/E-L1.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1d06311dd87b74d46a8d3862ce17f6fabfdac733",
+      "size": 18548,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/1d06311dd87b74d46a8d3862ce17f6fabfdac733"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/EL/opus/E-L2.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d2b4d28c9ea498f32486c5f0e5b32489ff65a282",
+      "size": 17174,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/d2b4d28c9ea498f32486c5f0e5b32489ff65a282"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/EL/opus/E-L3.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "40090bc2b517d13b3a796954c17a6438907df491",
+      "size": 18217,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/40090bc2b517d13b3a796954c17a6438907df491"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/EL/opus/E-L4.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4b7528fa9b26a2d0ab16aca1116a20e35c644db9",
+      "size": 18513,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/4b7528fa9b26a2d0ab16aca1116a20e35c644db9"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/EL/opus/E-L5.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "40bf339cbf27d7c4521a7161b3977cf51a038225",
+      "size": 17414,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/40bf339cbf27d7c4521a7161b3977cf51a038225"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/EL/opus/E-L6.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "954a9669f3d5aee45aa167ad8f084452a0be4ee7",
+      "size": 17531,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/954a9669f3d5aee45aa167ad8f084452a0be4ee7"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/EL/opus/E-L7.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7d0d02a31958b17aefd4b80d7a58c5802099cdc7",
+      "size": 17409,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/7d0d02a31958b17aefd4b80d7a58c5802099cdc7"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/EL/sonnet/E-L1.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ada938c50eda26f3fcb2eaf33557b55671b0a275",
+      "size": 21577,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/ada938c50eda26f3fcb2eaf33557b55671b0a275"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/EL/sonnet/E-L2.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "da4f0406bdacff6da24de193f85d78a913c76db2",
+      "size": 20441,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/da4f0406bdacff6da24de193f85d78a913c76db2"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/EL/sonnet/E-L3.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2fc52bf5cd429d6abc2e1fef4c1599bdfba37ede",
+      "size": 19694,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/2fc52bf5cd429d6abc2e1fef4c1599bdfba37ede"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/EL/sonnet/E-L4.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4c4ae6c54728ee4882a7da44be4e2dc5990b07db",
+      "size": 20648,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/4c4ae6c54728ee4882a7da44be4e2dc5990b07db"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/EL/sonnet/E-L5.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "382c445564bf24425ea053e50dd38a721f4c7978",
+      "size": 20328,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/382c445564bf24425ea053e50dd38a721f4c7978"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/EL/sonnet/E-L6.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8c808a701e78e2c5bffe65fdb50fe99ccda4faa2",
+      "size": 20756,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/8c808a701e78e2c5bffe65fdb50fe99ccda4faa2"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/EL/sonnet/E-L7.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "acb692da46a4ebb163bb3ca55a8ccd8e193d98d3",
+      "size": 20109,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/acb692da46a4ebb163bb3ca55a8ccd8e193d98d3"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/ER/haiku/E-L1.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8ba02c7f4c8eec49c0900c34f4c277f5c6174b18",
+      "size": 15749,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/8ba02c7f4c8eec49c0900c34f4c277f5c6174b18"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/ER/haiku/E-L2.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1ad0649a323ecad4421a4eb2b2995e4020d6044d",
+      "size": 16568,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/1ad0649a323ecad4421a4eb2b2995e4020d6044d"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/ER/haiku/E-L3.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "53002593317b5c2f1360db1f6beb1e7b6715fbe1",
+      "size": 15819,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/53002593317b5c2f1360db1f6beb1e7b6715fbe1"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/ER/haiku/E-L4.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "47ba5861417d1972d577425d1f67a4659f79c665",
+      "size": 16114,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/47ba5861417d1972d577425d1f67a4659f79c665"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/ER/haiku/E-L5.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8cc842b2ebbfd47771f8a41d5fe325bc4ca30101",
+      "size": 16410,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/8cc842b2ebbfd47771f8a41d5fe325bc4ca30101"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/ER/haiku/E-L6.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9c4fdfc96a211deb9fc400728817ad159240aaa9",
+      "size": 16110,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/9c4fdfc96a211deb9fc400728817ad159240aaa9"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/ER/haiku/E-L7.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "26eb2c041402c15e4aaad13675a92fdd4ca60d22",
+      "size": 16304,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/26eb2c041402c15e4aaad13675a92fdd4ca60d22"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/ER/opus/E-L1.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e30b00a54af0af8e212a331a23a4582160ee9564",
+      "size": 23342,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/e30b00a54af0af8e212a331a23a4582160ee9564"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/ER/opus/E-L2.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c3d06a5ee9ef3421de8e3cb9829d73483d676a86",
+      "size": 18802,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/c3d06a5ee9ef3421de8e3cb9829d73483d676a86"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/ER/opus/E-L3.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "88cb0013ba54e3f23e35712d2fa5306ccecfa4cd",
+      "size": 19404,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/88cb0013ba54e3f23e35712d2fa5306ccecfa4cd"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/ER/opus/E-L4.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1888598289488356ee9978571d347e3fd3e1995a",
+      "size": 19752,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/1888598289488356ee9978571d347e3fd3e1995a"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/ER/opus/E-L5.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d4b2af9f05408b7f87c68e44098bc70ad131b13e",
+      "size": 18767,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/d4b2af9f05408b7f87c68e44098bc70ad131b13e"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/ER/opus/E-L6.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8520e976557de5342bc365ae7ca1d1ee253f9b3d",
+      "size": 17762,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/8520e976557de5342bc365ae7ca1d1ee253f9b3d"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/ER/opus/E-L7.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6cc6434ff648fc184cbfeb70b4b821a08a5331bc",
+      "size": 18970,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/6cc6434ff648fc184cbfeb70b4b821a08a5331bc"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/ER/sonnet/E-L1.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ca61da9c7df8e6598486c3d4976f861e21da72a",
+      "size": 20128,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/5ca61da9c7df8e6598486c3d4976f861e21da72a"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/ER/sonnet/E-L2.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "36c544e0af1f884fc0e349dc278dc20c2af7570d",
+      "size": 20999,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/36c544e0af1f884fc0e349dc278dc20c2af7570d"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/ER/sonnet/E-L3.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4c756d2de113a952682144126f2b8a7a041058f5",
+      "size": 19265,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/4c756d2de113a952682144126f2b8a7a041058f5"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/ER/sonnet/E-L4.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b6638e6573c03d563161ffd3783478f1e29f161f",
+      "size": 21885,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/b6638e6573c03d563161ffd3783478f1e29f161f"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/ER/sonnet/E-L5.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7fc5a74a46db31278685172753db2c988dc96ba9",
+      "size": 19690,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/7fc5a74a46db31278685172753db2c988dc96ba9"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/ER/sonnet/E-L6.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e9aa851d72d84f1505b4ead48750ba3d7a48db97",
+      "size": 18994,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/e9aa851d72d84f1505b4ead48750ba3d7a48db97"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/out/ER/sonnet/E-L7.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5b75381baa1e037ef8496d928eab80495f3cad69",
+      "size": 19044,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/5b75381baa1e037ef8496d928eab80495f3cad69"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/packets/CARD-COMPRESS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e7bf3e3757fd5f2e6888c7fa9a5a73607076dbf5",
+      "size": 2231,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/e7bf3e3757fd5f2e6888c7fa9a5a73607076dbf5"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/packets/CARD-EXPAND.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d9e67313325ef1b223182febfe3613136533cfe4",
+      "size": 2374,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/d9e67313325ef1b223182febfe3613136533cfe4"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/packets/CI-I1.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bd4f82303179effb90d2718ed787dea0d54c0a37",
+      "size": 22206,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/bd4f82303179effb90d2718ed787dea0d54c0a37"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/packets/CI-I2.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "940cd22415b4513d319dd853c8fed8f15bbdfea0",
+      "size": 13306,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/940cd22415b4513d319dd853c8fed8f15bbdfea0"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/packets/CI-I3.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e2bc05352ee669c9889392f423923f673e066afd",
+      "size": 11924,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/e2bc05352ee669c9889392f423923f673e066afd"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/packets/CI-I4.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "daccc167af8379dc835449fe05cb8df545b36d84",
+      "size": 12866,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/daccc167af8379dc835449fe05cb8df545b36d84"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/packets/CI-I5.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "814fd60fbcd9f08ad4ef1e56b722f4dd32855ff7",
+      "size": 12748,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/814fd60fbcd9f08ad4ef1e56b722f4dd32855ff7"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/packets/CI-I6.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "294a3c253d78305c42e69f2d038aaede8b1468c8",
+      "size": 14386,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/294a3c253d78305c42e69f2d038aaede8b1468c8"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/packets/CI-I7.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3120a60f90c36f7f750b3ef972dc62bb0bf7f872",
+      "size": 10049,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/3120a60f90c36f7f750b3ef972dc62bb0bf7f872"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/packets/CP-U1.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7f0b223d1ffe24415ac14127e0e6c05018bbf2e7",
+      "size": 139232,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/7f0b223d1ffe24415ac14127e0e6c05018bbf2e7"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/packets/CP-U2.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2b2eda22710e8c08e9171c579bf4547dfed32ba6",
+      "size": 30256,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/2b2eda22710e8c08e9171c579bf4547dfed32ba6"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/packets/CP-U3.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a33c79a2ff06afb60484b3f54392769f07efd76f",
+      "size": 20165,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/a33c79a2ff06afb60484b3f54392769f07efd76f"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/packets/CP-U4.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f6d4d7b150301256c9a18f0af909a9733aa4480a",
+      "size": 19719,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/f6d4d7b150301256c9a18f0af909a9733aa4480a"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/packets/CP-U5.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0d6955634872ce6ec2bba049420a716c4d9efb4b",
+      "size": 27980,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/0d6955634872ce6ec2bba049420a716c4d9efb4b"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/packets/CP-U6.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "47e92e3e6738aa12fbde265bcfd1918c7cd1b4a1",
+      "size": 28818,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/47e92e3e6738aa12fbde265bcfd1918c7cd1b4a1"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/packets/CP-U7.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8ef5afc8b8dd13c6bb6e153461e7f787e544c4d8",
+      "size": 87116,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/8ef5afc8b8dd13c6bb6e153461e7f787e544c4d8"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/packets/CW-all.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7a2bb3b1e38444d9f51b6b6951dce2b1b376594c",
+      "size": 353292,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/7a2bb3b1e38444d9f51b6b6951dce2b1b376594c"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/packets/E-L1.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "64c9a318653402747d76b0b4fddd6c6775fa5851",
+      "size": 1636,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/64c9a318653402747d76b0b4fddd6c6775fa5851"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/packets/E-L2.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f56eb0b93367d4878fd7550c4bec5c33495044d0",
+      "size": 1115,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/f56eb0b93367d4878fd7550c4bec5c33495044d0"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/packets/E-L3.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5e088377e204cacf18af22d1b1e51a7fcccd4bf3",
+      "size": 1696,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/5e088377e204cacf18af22d1b1e51a7fcccd4bf3"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/packets/E-L4.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6e156aa230625b4888839afe234ca77a5769b432",
+      "size": 2628,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/6e156aa230625b4888839afe234ca77a5769b432"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/packets/E-L5.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c0968f9a854b697c430b38962c7e62b860fadaa6",
+      "size": 1600,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/c0968f9a854b697c430b38962c7e62b860fadaa6"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/packets/E-L6.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8d3d1bfa95628641462f9d7b727493f5e69cf4ec",
+      "size": 2183,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/8d3d1bfa95628641462f9d7b727493f5e69cf4ec"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/packets/E-L7.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd1a4b1b6e4bf2b530f7e5d836d18bfbb63b73bb",
+      "size": 2114,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/dd1a4b1b6e4bf2b530f7e5d836d18bfbb63b73bb"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/packets/EC-K1.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d983565c80c2656a476d9e78025d07a3a43f3fee",
+      "size": 2534,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/d983565c80c2656a476d9e78025d07a3a43f3fee"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/packets/EC-K2.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aaf8859a08b612349e061a5a22b78404d4b06082",
+      "size": 1752,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/aaf8859a08b612349e061a5a22b78404d4b06082"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/packets/EC-K3.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9ce92b27b1af1ffd7e1155b660ed840c3dfe441c",
+      "size": 1920,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/9ce92b27b1af1ffd7e1155b660ed840c3dfe441c"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/packets/EC-K4.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b3f41c289cc73ad55589e02a1b494ff8cf93f431",
+      "size": 2076,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/b3f41c289cc73ad55589e02a1b494ff8cf93f431"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/packets/EC-K5.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "282ae8e603010e0284c68ad9cc99117bfe9957ac",
+      "size": 1699,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/282ae8e603010e0284c68ad9cc99117bfe9957ac"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/packets/EC-K6.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "876f5784fb9f157d2cef81fa3a54cd7be0b194ac",
+      "size": 2317,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/876f5784fb9f157d2cef81fa3a54cd7be0b194ac"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/packets/EC-K7.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0405e4429bf7b790efe37d758f7d1b0eb3de073b",
+      "size": 1615,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/0405e4429bf7b790efe37d758f7d1b0eb3de073b"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/packets/REV-store.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e995b11f7e8c1f218562233a9d9bdd037810838b",
+      "size": 115044,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/e995b11f7e8c1f218562233a9d9bdd037810838b"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/recover-results.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fe10283ee9d2c3f10d1aa111c7832d2c7c1b6425",
+      "size": 30693,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/fe10283ee9d2c3f10d1aa111c7832d2c7c1b6425"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/recover.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1340a1d5102b6639b39d7b8a847c339a054b30b8",
+      "size": 16902,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/1340a1d5102b6639b39d7b8a847c339a054b30b8"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/blind/score.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d2da3a0de41da9388a29e97b4ff1cc0677ed499b",
+      "size": 13846,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/d2da3a0de41da9388a29e97b4ff1cc0677ed499b"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/corinth/CORINTH-READING.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "032ba32918d40aa0a0cca9d79a596da5680baa89",
+      "size": 11556,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/032ba32918d40aa0a0cca9d79a596da5680baa89"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/corinth/candidates.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "189c42ca89f465c643afd1c38d7a3dcd654fcbe2",
+      "size": 515871,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/189c42ca89f465c643afd1c38d7a3dcd654fcbe2"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/corinth/candidates.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4d71c999688291fb3f1b9fa0b26cf02e0d89e621",
+      "size": 2160,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/4d71c999688291fb3f1b9fa0b26cf02e0d89e621"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/explore/RESULTS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bd64d34cd369eaff5c5e2ed42722ef144a5644e9",
+      "size": 9969,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/bd64d34cd369eaff5c5e2ed42722ef144a5644e9"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/explore/cal01-results.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "24c092248abb93627621645e117a53197edfe860",
+      "size": 9595,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/24c092248abb93627621645e117a53197edfe860"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/explore/cal01.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4aaf67d9497a4287f8ffe349aa81e4f82b25f41e",
+      "size": 6558,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/4aaf67d9497a4287f8ffe349aa81e4f82b25f41e"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/explore/cal02-results.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0d51e0bc471ec1fdee95b3b4c3b83daaf3c89515",
+      "size": 11820,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/0d51e0bc471ec1fdee95b3b4c3b83daaf3c89515"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/explore/cal02.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a0517fc77e179805fcd82bf77b606c21d5d24938",
+      "size": 8136,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/a0517fc77e179805fcd82bf77b606c21d5d24938"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/explore/cal03-results.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3697dd863ed89e9392cc219089c26fcd743412ef",
+      "size": 9616,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/3697dd863ed89e9392cc219089c26fcd743412ef"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/explore/cal03.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1f86fbb9223e5b8697a3f9cfe6973b86e3800a1d",
+      "size": 4905,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/1f86fbb9223e5b8697a3f9cfe6973b86e3800a1d"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/explore/cal04-results.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ec71880495d4ad5965febde79bbec8df5df2c34",
+      "size": 5647,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/5ec71880495d4ad5965febde79bbec8df5df2c34"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/explore/cal04.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7ac3a26e5a0be299ac51f9557a3f6700d4c8c962",
+      "size": 5645,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/7ac3a26e5a0be299ac51f9557a3f6700d4c8c962"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/explore/cal05-results.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3f6ea4b09e054fdb6aabb9d1b33d5998f820588b",
+      "size": 455,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/3f6ea4b09e054fdb6aabb9d1b33d5998f820588b"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/explore/cal05.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f15ccfb485efc408ce18d9756fab9b50111060c2",
+      "size": 5069,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/f15ccfb485efc408ce18d9756fab9b50111060c2"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/explore/corinth-map-results.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a785025a990d2f1ff222085fce720271ab9f6906",
+      "size": 90270,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/a785025a990d2f1ff222085fce720271ab9f6906"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/explore/corinth_map.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "77c67a2d956e27e9ee9a1680f1eb2d8ba13fe6b2",
+      "size": 5736,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/77c67a2d956e27e9ee9a1680f1eb2d8ba13fe6b2"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/explore/explore.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0ec7ba3b96678261034c2b3f861e260ae24459c7",
+      "size": 10254,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/0ec7ba3b96678261034c2b3f861e260ae24459c7"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/explore/foot01-results.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e4b1c1875f3d2b118ae150bd7cbe1d3dd525008a",
+      "size": 5870,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/e4b1c1875f3d2b118ae150bd7cbe1d3dd525008a"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/explore/foot01.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "84b65f0b3a70d75a66be3b43303bdb80520978c6",
+      "size": 5929,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/84b65f0b3a70d75a66be3b43303bdb80520978c6"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/explore/map01-results.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ef09912cdff3b947b6844130c8b038c5e3c52ec9",
+      "size": 384,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/ef09912cdff3b947b6844130c8b038c5e3c52ec9"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/explore/map01.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fa74cc902c8748a674fe7154cdb3999dd79f4223",
+      "size": 5804,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/fa74cc902c8748a674fe7154cdb3999dd79f4223"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/explore/ordo-explore-results.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a8cf763b5f81d478613eac517d59090d229e89b7",
+      "size": 4061,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/a8cf763b5f81d478613eac517d59090d229e89b7"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/explore/ordo_explore.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "66f73f19beee48a0aedd5cfa71627c7670cb4545",
+      "size": 2768,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/66f73f19beee48a0aedd5cfa71627c7670cb4545"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/explore/part01-results.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0207c3d275c1913d84717f196541693cafd59d9e",
+      "size": 3233,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/0207c3d275c1913d84717f196541693cafd59d9e"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/explore/part01.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f16817255ec0112218705382959fdd8b28d00b28",
+      "size": 6057,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/f16817255ec0112218705382959fdd8b28d00b28"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/explore/phr01-results.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b9903a4893fc4202c6ef877de7b06017422718d1",
+      "size": 8552,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/b9903a4893fc4202c6ef877de7b06017422718d1"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/explore/phr01.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "764c6ad812e88b592a5629580a5a816c8040ee9d",
+      "size": 7903,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/764c6ad812e88b592a5629580a5a816c8040ee9d"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/explore/recurring-results.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3b927283839dfb5cb785e7c0ee9a7f858e55240e",
+      "size": 1120240,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/3b927283839dfb5cb785e7c0ee9a7f858e55240e"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/explore/recurring.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "88858a5b11362c26279dd22380be4793b345f772",
+      "size": 4781,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/88858a5b11362c26279dd22380be4793b345f772"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/explore/recurring_robust.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4d21ece09cac57dc8dfa1fa59761044c43a3a805",
+      "size": 3157,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/4d21ece09cac57dc8dfa1fa59761044c43a3a805"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/explore/results.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "69c8bb0da12f5337c3e0a48b93719a662b7612ec",
+      "size": 97003,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/69c8bb0da12f5337c3e0a48b93719a662b7612ec"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/explore/sev01-results.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "daadf2b00045aa32a62408c677dae4ecbd722080",
+      "size": 2268,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/daadf2b00045aa32a62408c677dae4ecbd722080"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/explore/sev01.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7c82f043ce4488dcbb9c472bc5980198efd68286",
+      "size": 4317,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/7c82f043ce4488dcbb9c472bc5980198efd68286"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/explore/sevens_explore.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "38017749d0a5ed6f00b569b137ca20fcd03a7dfd",
+      "size": 2549,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/38017749d0a5ed6f00b569b137ca20fcd03a7dfd"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/explore/slot02-results.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "96e30d0fcd56983c22761e29f7b8756033233e29",
+      "size": 260,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/96e30d0fcd56983c22761e29f7b8756033233e29"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/explore/slot02.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "205471196eabae7bd45cee104a66f5e53a1f056d",
+      "size": 4497,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/205471196eabae7bd45cee104a66f5e53a1f056d"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/explore/t1-results.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ab61ab35371745d6abbcb08f6d2e6f86ffe6ece1",
+      "size": 16499,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/ab61ab35371745d6abbcb08f6d2e6f86ffe6ece1"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/explore/t1.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "42c3c88af9ab3a4af9e5e2b8d316a8f49e6ebe8e",
+      "size": 6752,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/42c3c88af9ab3a4af9e5e2b8d316a8f49e6ebe8e"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/explore/working-match-results.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5fee9a3399866facb0134c4604f35d0439256c64",
+      "size": 22051,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/5fee9a3399866facb0134c4604f35d0439256c64"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/explore/working_match.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "212f8d7ff74d761c4d80c2ea40d8faa56205375a",
+      "size": 4975,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/212f8d7ff74d761c4d80c2ea40d8faa56205375a"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/index.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "887551976bc4f2fbbf56306cffc3a8dc8ee9e73a",
+      "size": 337447,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/887551976bc4f2fbbf56306cffc3a8dc8ee9e73a"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/james/JAMES-PAIR-02-RESULTS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e9c2c9f2810a13eb554d60f2c65c6da23b59538b",
+      "size": 10323,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/e9c2c9f2810a13eb554d60f2c65c6da23b59538b"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/james/JAMES-PAIR-02.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f2821650159c87a6a0eb569e60751231270e6341",
+      "size": 73726,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/f2821650159c87a6a0eb569e60751231270e6341"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/james/JAMES-PHILADELPHIA-01-READING.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "441debb5faefd6d41230a49a38ef2b328aab0f7c",
+      "size": 13689,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/441debb5faefd6d41230a49a38ef2b328aab0f7c"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/james/JAMES-PHILADELPHIA-01.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0b8d0ad49d765b389344de811f4cdd09fa004ec6",
+      "size": 39039,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/0b8d0ad49d765b389344de811f4cdd09fa004ec6"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/james/JAMES-SEVEN-03-PROTOCOL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3b531169871ef0016dbcbcd446dbf34d34d1c4f0",
+      "size": 5633,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/3b531169871ef0016dbcbcd446dbf34d34d1c4f0"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/james/JAMES-SEVEN-03-RESULTS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bafd0f015f74e0d097b265f72776589832e6b021",
+      "size": 12611,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/bafd0f015f74e0d097b265f72776589832e6b021"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/james/JAMES-SMYRNA-01-READING.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ea4e3fd1d4dfb9ab6ec684c0019f9de07bdc2833",
+      "size": 11567,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/ea4e3fd1d4dfb9ab6ec684c0019f9de07bdc2833"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/james/JAMES-SMYRNA-01.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "41dbc044cb422e8a1dbcd220b552ee1088833585",
+      "size": 80469,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/41dbc044cb422e8a1dbcd220b552ee1088833585"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/james/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "25745dc043e83fe389095f5d6b34814e3c927358",
+      "size": 2196,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/25745dc043e83fe389095f5d6b34814e3c927358"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/james/analyze_james_seven03.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4c7d64fefb00b6e2a40f39e58226f1399bf917ff",
+      "size": 8326,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/4c7d64fefb00b6e2a40f39e58226f1399bf917ff"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/james/james_pair02.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "99dbdd3aaa7ca7eb2a45ba0527b606cdeb94deba",
+      "size": 18387,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/99dbdd3aaa7ca7eb2a45ba0527b606cdeb94deba"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/james/james_seven03.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fb7b6523537bb615f98d59e41c3d7d02c7925630",
+      "size": 7447,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/fb7b6523537bb615f98d59e41c3d7d02c7925630"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/james/james_smyrna01.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "663118139b7e5d1586a101c2f8c07ed7c76a30be",
+      "size": 24161,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/663118139b7e5d1586a101c2f8c07ed7c76a30be"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/james/seven03/analysis.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "40a8ff800a4cc944ffce614f57e4fb660c27ecbc",
+      "size": 66832,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/40a8ff800a4cc944ffce614f57e4fb660c27ecbc"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/james/seven03/james-seven-profile.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b40fe7a3f97ab1264d1c54c9b26efdfd1754bd39",
+      "size": 303480,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/b40fe7a3f97ab1264d1c54c9b26efdfd1754bd39"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/james/seven03/post-run-reading.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "59869977ff9836163162a13dccfa37f8b919dca7",
+      "size": 11248,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/59869977ff9836163162a13dccfa37f8b919dca7"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/james/seven03/run.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "238a9d215e902da19e19fa35f21375e3beeeaef8",
+      "size": 849738,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/238a9d215e902da19e19fa35f21375e3beeeaef8"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/james/seven03/scores.npz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bfe5b0657431b19eff4e6b3145b6b9128f915604",
+      "size": 1153073,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/bfe5b0657431b19eff4e6b3145b6b9128f915604"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/james/seven03/verification.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3c151c03abbd6c3136df437e6d60b69ade880221",
+      "size": 1191,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/3c151c03abbd6c3136df437e6d60b69ade880221"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/letters/LETTERS-02-RESULTS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4e0f4b53946afa06b77a71dfecf68583d7199e43",
+      "size": 3975,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/4e0f4b53946afa06b77a71dfecf68583d7199e43"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/letters/LETTERS-03-RESULTS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "41d3789792267776db04f552796bb2ed253aed0f",
+      "size": 4576,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/41d3789792267776db04f552796bb2ed253aed0f"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/letters/LXX-LETTERS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5db3ccd805f6ceb069a3b87780bbb5a50fe4010e",
+      "size": 11762,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/5db3ccd805f6ceb069a3b87780bbb5a50fe4010e"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/letters/OWN-PART.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cdb6f6caaca9b734234685fb697c7f736bf88619",
+      "size": 6172,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/cdb6f6caaca9b734234685fb697c7f736bf88619"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/letters/cmp-results.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "69692576055dfd03cb3c4f4e9224460a11d6afaa",
+      "size": 9225,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/69692576055dfd03cb3c4f4e9224460a11d6afaa"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/letters/cmp.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f481494c2a3a352ea6b36e8a96228832889d469e",
+      "size": 5656,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/f481494c2a3a352ea6b36e8a96228832889d469e"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/letters/hub-results.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f396076ce06467bdca5d78113c4eb5edb6ab6616",
+      "size": 9063,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/f396076ce06467bdca5d78113c4eb5edb6ab6616"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/letters/hub.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b434ba5ddc83f306ea8580f6b46b35b1f5761356",
+      "size": 7496,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/b434ba5ddc83f306ea8580f6b46b35b1f5761356"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/letters/letters.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "19e499f5fa8a5d01d5c035d32cbb25cb92978e6f",
+      "size": 38650,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/19e499f5fa8a5d01d5c035d32cbb25cb92978e6f"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/letters/letters.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c99ff67e9a031ee764ab5b0bc74a9ef896acc4c4",
+      "size": 9784,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/c99ff67e9a031ee764ab5b0bc74a9ef896acc4c4"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/letters/letters2-results.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "04491d8de3dbfbeb93b8a33fb1f9610561176c46",
+      "size": 45136,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/04491d8de3dbfbeb93b8a33fb1f9610561176c46"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/letters/letters2.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ab79386454a26425e82c53ade79f6140e7edc887",
+      "size": 9008,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/ab79386454a26425e82c53ade79f6140e7edc887"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/letters/letters3-results.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b04584bbbae9d94f252267c53152b40dbead1d8",
+      "size": 76052,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/8b04584bbbae9d94f252267c53152b40dbead1d8"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/letters/letters3.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f2beeaf02be9189f0a5aa2bef6af1c9a1f28070e",
+      "size": 12719,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/f2beeaf02be9189f0a5aa2bef6af1c9a1f28070e"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/letters/own-part.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6222f1e24d2e0a64b40050e5059ee2dbfaef9c3e",
+      "size": 4663,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/6222f1e24d2e0a64b40050e5059ee2dbfaef9c3e"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/letters/own_part.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e1aa818ed7ec67f584af90115fedf247168cd958",
+      "size": 3492,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/e1aa818ed7ec67f584af90115fedf247168cd958"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/paper/CENSUS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3c5bf7259a3b3b85812606e1e00ec7ba705edb89",
+      "size": 11955,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/3c5bf7259a3b3b85812606e1e00ec7ba705edb89"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/paper/GALATIANS-TRACE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2987ad56057690ff294c3e937774b99fa6b38e50",
+      "size": 26383,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/2987ad56057690ff294c3e937774b99fa6b38e50"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/paper/HUB-INVENTORY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "676de98efde6266f29a22c49af4bbc68d6a77fa1",
+      "size": 13376,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/676de98efde6266f29a22c49af4bbc68d6a77fa1"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/paper/OUTLINE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "854ec953d3588c091ff80e1656b5a2cb9adfcccc",
+      "size": 14248,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/854ec953d3588c091ff80e1656b5a2cb9adfcccc"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/paper/PAPER-v0.1.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1f2cbc40d002871a73bb8af3077aa26a8c482720",
+      "size": 83746,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/1f2cbc40d002871a73bb8af3077aa26a8c482720"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/paper/RECOMPOSITION.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "239668567479e9c57d75f91e7a563c5f5f5162d9",
+      "size": 7432,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/239668567479e9c57d75f91e7a563c5f5f5162d9"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/paper/STRATUM.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c775ac33b64231f89393f693bd4507f0bef951a2",
+      "size": 5488,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/c775ac33b64231f89393f693bd4507f0bef951a2"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/paper/census.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "61888ef964ef1ee03dad482f30a04898856baf1f",
+      "size": 14525,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/61888ef964ef1ee03dad482f30a04898856baf1f"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/paper/census.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8f83e916e9bfae4443e88312ca995a0f10a81484",
+      "size": 8794,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/8f83e916e9bfae4443e88312ca995a0f10a81484"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/paper/control/CONTROL-01-RESULTS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ae807b5dfaf113e1e773ec04d142cab84951f01a",
+      "size": 2023,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/ae807b5dfaf113e1e773ec04d142cab84951f01a"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/paper/control/CONTROL-02-DESIGN.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "058bff5a0a35d5b576e2177e6d484bad809b4bdb",
+      "size": 2312,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/058bff5a0a35d5b576e2177e6d484bad809b4bdb"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/paper/control/CONTROL-02-RESULTS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "56e8eba4fe4e946685a95957d52e09763f980482",
+      "size": 5840,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/56e8eba4fe4e946685a95957d52e09763f980482"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/paper/control/control-notes.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "74ff558f6c10ac9093e635e9ae1c4623510aa2a8",
+      "size": 153318,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/74ff558f6c10ac9093e635e9ae1c4623510aa2a8"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/paper/control/control-results.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e251efeec4cbd8b70e9184ca030a740f97f87dfc",
+      "size": 26269,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/e251efeec4cbd8b70e9184ca030a740f97f87dfc"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/paper/control/control.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "112efdc78a88b3af38c12062c272cff0533aa52c",
+      "size": 9578,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/112efdc78a88b3af38c12062c272cff0533aa52c"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/paper/hub_census.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d4b77d129b63737e86cbb7f5e18924b7aeb54d34",
+      "size": 14701,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/d4b77d129b63737e86cbb7f5e18924b7aeb54d34"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/paper/hub_census.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3d691c0cac7147259ba1da71c7c16025d55a6891",
+      "size": 1630,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/3d691c0cac7147259ba1da71c7c16025d55a6891"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/paper/lxxstratum.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "082056afe95f133178b66017265685cd4be61fc0",
+      "size": 375833,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/082056afe95f133178b66017265685cd4be61fc0"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/paper/lxxstratum2.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1027ba6a2b00598989d439899badfc7f7371219b",
+      "size": 3488,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/1027ba6a2b00598989d439899badfc7f7371219b"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/paper/stratum.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a9fd3b71497e15c25fcdb7f6542cbe94a2eaa729",
+      "size": 10332,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/a9fd3b71497e15c25fcdb7f6542cbe94a2eaa729"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/paper/stratum.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c3f146ea9e682cd8f6f042e75b6a029a4f90a510",
+      "size": 2006,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/c3f146ea9e682cd8f6f042e75b6a029a4f90a510"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/PERG-01-COMPOSITIONS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6ea6f71f52b318afa7b45adf2d45e37dd887cb14",
+      "size": 3079229,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/6ea6f71f52b318afa7b45adf2d45e37dd887cb14"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/PERG-01-RESULTS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4cc24330712db1406193dcbafe1babb57d442649",
+      "size": 8307,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/4cc24330712db1406193dcbafe1babb57d442649"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/SEVEN-01-COMPOSITIONS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "84ccc23c22d26112854a6ce8659b2919bc49f0b4",
+      "size": 1311615,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/84ccc23c22d26112854a6ce8659b2919bc49f0b4"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/SEVEN-01-RESULTS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d4b1ead5eb85128a300072ed8ce336c265df0572",
+      "size": 5798,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/d4b1ead5eb85128a300072ed8ce336c265df0572"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/jobs.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fa6f79843bd6a36a1e4e9c658009a08feed1845f",
+      "size": 466,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/fa6f79843bd6a36a1e4e9c658009a08feed1845f"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/make_compositions.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6d50c82640af70a49acb45042f09ce36234a9e45",
+      "size": 2394,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/6d50c82640af70a49acb45042f09ce36234a9e45"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/make_seven_compositions.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "57e6937d8bedc472e7092ee57ee296a659eb5787",
+      "size": 1939,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/57e6937d8bedc472e7092ee57ee296a659eb5787"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/make_targets.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1c0a5f6db16bca25100b457697a5206d00e62283",
+      "size": 1748,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/1c0a5f6db16bca25100b457697a5206d00e62283"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/PA/haiku/P-I1.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "53df85da1f360db639576a3ac1eead2c1ac15ecc",
+      "size": 9456,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/53df85da1f360db639576a3ac1eead2c1ac15ecc"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/PA/haiku/P-I2.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7292e88a4782c0c3d8d0acdc0d1bf0e5e9105668",
+      "size": 7108,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/7292e88a4782c0c3d8d0acdc0d1bf0e5e9105668"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/PA/haiku/P-I3.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6cb709f08d697a06e2765c1609e7366a616d83d4",
+      "size": 7770,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/6cb709f08d697a06e2765c1609e7366a616d83d4"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/PA/haiku/P-I4.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ff772e1b2879e7628a1dca1815fcf693cb2bf532",
+      "size": 7684,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/ff772e1b2879e7628a1dca1815fcf693cb2bf532"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/PA/haiku/P-I5.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2e44e4db2cef41b6206c6c96a9fec9006cff60c2",
+      "size": 6383,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/2e44e4db2cef41b6206c6c96a9fec9006cff60c2"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/PA/haiku/P-I6.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "197ffb08062265c415075050e65f4ac4ee716380",
+      "size": 6459,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/197ffb08062265c415075050e65f4ac4ee716380"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/PA/haiku/P-I7.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0500e682b8d8cf074cd94b1814f6e914e8db0eb7",
+      "size": 7543,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/0500e682b8d8cf074cd94b1814f6e914e8db0eb7"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/PA/haiku/P-U1.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e36f1915e4120d70b800e98ceeeddf15dac7875e",
+      "size": 18465,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/e36f1915e4120d70b800e98ceeeddf15dac7875e"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/PA/haiku/P-U2.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8efd7118d77b0a9814c028530e09fbb3c39eb493",
+      "size": 16916,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/8efd7118d77b0a9814c028530e09fbb3c39eb493"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/PA/haiku/P-U3.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a4259a953ff5cda854a2f98167c386044412b920",
+      "size": 16794,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/a4259a953ff5cda854a2f98167c386044412b920"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/PA/haiku/P-U4.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "53f6dd24369bcf689b1219d2d5df6c76702e0718",
+      "size": 18949,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/53f6dd24369bcf689b1219d2d5df6c76702e0718"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/PA/haiku/P-U5.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "299b175e483585106e174f0c1ee11e163b4d6e8e",
+      "size": 18991,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/299b175e483585106e174f0c1ee11e163b4d6e8e"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/PA/haiku/P-U6.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6e8a7427dd8bad9bca8f217cf91a0d54f76f9f3c",
+      "size": 19314,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/6e8a7427dd8bad9bca8f217cf91a0d54f76f9f3c"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/PA/haiku/P-U7.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e11bafc4602d57272153b13be116b592a3360f16",
+      "size": 18577,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/e11bafc4602d57272153b13be116b592a3360f16"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/PA/opus/P-I1.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "82be11c0ace5b59c4679727bc7752d74f80fc8ac",
+      "size": 192758,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/82be11c0ace5b59c4679727bc7752d74f80fc8ac"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/PA/opus/P-I2.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2e8757779788b97710fcb5cecbf1473c237b666c",
+      "size": 230144,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/2e8757779788b97710fcb5cecbf1473c237b666c"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/PA/opus/P-I3.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c869c034f73086080a462552e3a437a10255d08",
+      "size": 240783,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/0c869c034f73086080a462552e3a437a10255d08"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/PA/opus/P-I4.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1c9654c5c56d4790844974078d7b57a0a2a2da12",
+      "size": 247518,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/1c9654c5c56d4790844974078d7b57a0a2a2da12"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/PA/opus/P-I5.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "29d967d37d3a90af80e0ec6579a7155e9387ab8d",
+      "size": 239156,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/29d967d37d3a90af80e0ec6579a7155e9387ab8d"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/PA/opus/P-I6.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "46867010a1b797d21d441459ee68fc249a35f41a",
+      "size": 257491,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/46867010a1b797d21d441459ee68fc249a35f41a"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/PA/opus/P-I7.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "33008d7748fbe6a8ef522f72d6dc800af9d8dac8",
+      "size": 260800,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/33008d7748fbe6a8ef522f72d6dc800af9d8dac8"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/PA/opus/P-U1.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f66d3fe9b966c1f0a5196b32be1ae4cd36e00d8e",
+      "size": 156738,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/f66d3fe9b966c1f0a5196b32be1ae4cd36e00d8e"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/PA/opus/P-U2.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3cec93f2d41e156cb0054021d878914a607fdb4c",
+      "size": 192792,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/3cec93f2d41e156cb0054021d878914a607fdb4c"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/PA/opus/P-U3.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d8f1836c142fdc0b7d7154a4b83e1ba8ba2185c8",
+      "size": 173548,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/d8f1836c142fdc0b7d7154a4b83e1ba8ba2185c8"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/PA/opus/P-U4.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "12376642a1f2b87c32a813690970c551e354ccc1",
+      "size": 169196,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/12376642a1f2b87c32a813690970c551e354ccc1"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/PA/opus/P-U5.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "48a49505b8786ef2d465b62a5f613557a18bce7a",
+      "size": 142304,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/48a49505b8786ef2d465b62a5f613557a18bce7a"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/PA/opus/P-U6.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "43c223e522823df01bc8dac6a1699f2f696df91b",
+      "size": 156384,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/43c223e522823df01bc8dac6a1699f2f696df91b"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/PA/opus/P-U7.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2c090dc1161aff92f2bc198f4a89cb23746b6e5e",
+      "size": 140843,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/2c090dc1161aff92f2bc198f4a89cb23746b6e5e"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/PA/sonnet/P-I1.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2ff068edaa1e07876c22b0141a78def3fc58b70f",
+      "size": 16677,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/2ff068edaa1e07876c22b0141a78def3fc58b70f"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/PA/sonnet/P-I2.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1ae3355ff2bb9413a30d8bd283e6dbc4a547a653",
+      "size": 15451,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/1ae3355ff2bb9413a30d8bd283e6dbc4a547a653"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/PA/sonnet/P-I3.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4df02588acbc1f3b4429858f70dcec2f1823fd7a",
+      "size": 15436,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/4df02588acbc1f3b4429858f70dcec2f1823fd7a"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/PA/sonnet/P-I4.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "403144a477c97aa2748fff37171f343ea1e76fc0",
+      "size": 17156,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/403144a477c97aa2748fff37171f343ea1e76fc0"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/PA/sonnet/P-I5.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "335aa6e8f853948f1b018de0bcffa2e2e1ee8f78",
+      "size": 16568,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/335aa6e8f853948f1b018de0bcffa2e2e1ee8f78"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/PA/sonnet/P-I6.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6062b80b243f933a15470ab1a2cfda263d97ca3d",
+      "size": 17146,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/6062b80b243f933a15470ab1a2cfda263d97ca3d"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/PA/sonnet/P-I7.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "09d2baf12e07d8222e4cb4ce53e217c40b5f93ef",
+      "size": 14317,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/09d2baf12e07d8222e4cb4ce53e217c40b5f93ef"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/PA/sonnet/P-U1.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "52e7a35564c24e6f18af85c5b0d637a9109f5ed7",
+      "size": 30816,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/52e7a35564c24e6f18af85c5b0d637a9109f5ed7"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/PA/sonnet/P-U2.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f46c78fe45abc71ce3c8a90f9a5069dd8a921325",
+      "size": 22397,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/f46c78fe45abc71ce3c8a90f9a5069dd8a921325"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/PA/sonnet/P-U3.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9dbd436c29ee319ad2280e16c1713c92f48a478b",
+      "size": 18680,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/9dbd436c29ee319ad2280e16c1713c92f48a478b"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/PA/sonnet/P-U4.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d0ba4c21b821b03454a69aaa14540007b71e76b3",
+      "size": 17737,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/d0ba4c21b821b03454a69aaa14540007b71e76b3"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/PA/sonnet/P-U5.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b1b20d92e3f70634c73432d8b235f877caf8ee6",
+      "size": 18155,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/1b1b20d92e3f70634c73432d8b235f877caf8ee6"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/PA/sonnet/P-U6.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "30fc9f7ee952895c21e5715bdd42218b18c0bd26",
+      "size": 20821,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/30fc9f7ee952895c21e5715bdd42218b18c0bd26"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/PA/sonnet/P-U7.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "83bd1f072b6f84b20d8d9191f50d3d09c2aaf18b",
+      "size": 30892,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/83bd1f072b6f84b20d8d9191f50d3d09c2aaf18b"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Ephesus/P-I1.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4006fe5dc89e34773c596d2e2746ebbad85a3133",
+      "size": 15554,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/4006fe5dc89e34773c596d2e2746ebbad85a3133"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Ephesus/P-I4.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "43e8a8e4ef217ba6435c00e90a2004e8f62ed80e",
+      "size": 16005,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/43e8a8e4ef217ba6435c00e90a2004e8f62ed80e"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Ephesus/P-U1.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e86e5ac4b0f746ddc1619033108d05e25ff5171e",
+      "size": 19268,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/e86e5ac4b0f746ddc1619033108d05e25ff5171e"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Ephesus/P-U2.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c8b8d748abefb54823a5c449457b9e8a0f372cf",
+      "size": 18776,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/5c8b8d748abefb54823a5c449457b9e8a0f372cf"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Ephesus/P-U3.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fc6db5629bd46d22e1bc4e05fa949824e6c89c6d",
+      "size": 18179,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/fc6db5629bd46d22e1bc4e05fa949824e6c89c6d"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Ephesus/P-U4.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6585af1c73e3b2afd90b69de8e75b7ef11c82044",
+      "size": 18575,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/6585af1c73e3b2afd90b69de8e75b7ef11c82044"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Ephesus/P-U5.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f557083a17526dc8faa574286a67130d62400c0f",
+      "size": 18526,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/f557083a17526dc8faa574286a67130d62400c0f"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Ephesus/P-U6.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "610fbcf990cf98243f9cd500a0343cd579301be7",
+      "size": 19337,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/610fbcf990cf98243f9cd500a0343cd579301be7"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Ephesus/P-U7.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "27ba82701a903956f90f64a0b549214fdf7ba45d",
+      "size": 19711,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/27ba82701a903956f90f64a0b549214fdf7ba45d"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Laodicea/P-I1.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "504f4783706750bb840601835167dc3037624c57",
+      "size": 15732,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/504f4783706750bb840601835167dc3037624c57"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Laodicea/P-I4.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "72d8d32f3fadebcf611abafe0514a308c2f9630f",
+      "size": 16681,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/72d8d32f3fadebcf611abafe0514a308c2f9630f"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Laodicea/P-U1.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d435259ab1a305c92841f1971876d08addd558b5",
+      "size": 22700,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/d435259ab1a305c92841f1971876d08addd558b5"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Laodicea/P-U2.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7dba64fb3ac079334f5228a09a654f7c1876ed62",
+      "size": 18430,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/7dba64fb3ac079334f5228a09a654f7c1876ed62"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Laodicea/P-U3.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f9c14e61864d45954a3aba72403c3051ed786cc2",
+      "size": 20272,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/f9c14e61864d45954a3aba72403c3051ed786cc2"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Laodicea/P-U4.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2a71429d0c0be14da849b8574b824e534116c76c",
+      "size": 22975,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/2a71429d0c0be14da849b8574b824e534116c76c"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Laodicea/P-U5.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "84be7055716e490a9964d898652d5b9608e15189",
+      "size": 22359,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/84be7055716e490a9964d898652d5b9608e15189"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Laodicea/P-U6.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aba2958e4902bee06de1914a0d3ea7a5d3745234",
+      "size": 22629,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/aba2958e4902bee06de1914a0d3ea7a5d3745234"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Laodicea/P-U7.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f6416f8193ec7f23b1be17ac36bb78a2a1a6e058",
+      "size": 20626,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/f6416f8193ec7f23b1be17ac36bb78a2a1a6e058"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Philadelphia/P-I1.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bc3d60b5c8867592904d1c48f455789334643370",
+      "size": 29354,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/bc3d60b5c8867592904d1c48f455789334643370"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Philadelphia/P-I4.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f9b9a2c56d5e08111ab84917d4e8d390cf2febbe",
+      "size": 28948,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/f9b9a2c56d5e08111ab84917d4e8d390cf2febbe"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Philadelphia/P-U1.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3c2575835387766351be63fa7c3ca4b1d45bf5e",
+      "size": 31161,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/a3c2575835387766351be63fa7c3ca4b1d45bf5e"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Philadelphia/P-U2.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f0ad3edfb4b1a4626b1fe41035ab84b5fa786935",
+      "size": 31996,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/f0ad3edfb4b1a4626b1fe41035ab84b5fa786935"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Philadelphia/P-U3.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3bdf45ac9c787654ea8bdec150b3bed29cc57fd9",
+      "size": 25650,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/3bdf45ac9c787654ea8bdec150b3bed29cc57fd9"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Philadelphia/P-U4.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5638fa611d02046bb8a4b991f86f5b5554a26f8e",
+      "size": 28968,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/5638fa611d02046bb8a4b991f86f5b5554a26f8e"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Philadelphia/P-U5.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c38a097f231f4541b4c7ff91c1910fe6f798a023",
+      "size": 28682,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/c38a097f231f4541b4c7ff91c1910fe6f798a023"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Philadelphia/P-U6.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "530bb1da3305ef0df49188a56fe2c907a93878be",
+      "size": 26729,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/530bb1da3305ef0df49188a56fe2c907a93878be"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Philadelphia/P-U7.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "88b7d34727fece3bbd6c6c82a5fd18bbd4401643",
+      "size": 29166,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/88b7d34727fece3bbd6c6c82a5fd18bbd4401643"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Sardis/P-I1.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6d8b492e92caa08de8a2f29e3721d1dbbb6fc9dc",
+      "size": 23946,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/6d8b492e92caa08de8a2f29e3721d1dbbb6fc9dc"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Sardis/P-I4.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "40bd95942b4bb3ab0cbf4a10c3f11a92ec79a30c",
+      "size": 19174,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/40bd95942b4bb3ab0cbf4a10c3f11a92ec79a30c"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Sardis/P-U1.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aa116cac2370dcafdf77c8f971d7f0abfd06e977",
+      "size": 30934,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/aa116cac2370dcafdf77c8f971d7f0abfd06e977"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Sardis/P-U2.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4518b7d7241b67e846a21095e79ebcac2cc25797",
+      "size": 22264,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/4518b7d7241b67e846a21095e79ebcac2cc25797"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Sardis/P-U3.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "532ef9f1e8c970e63554b2a58a878f1adef36989",
+      "size": 22609,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/532ef9f1e8c970e63554b2a58a878f1adef36989"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Sardis/P-U4.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fe4f184c74ab158cadde2ea3febe16dd99aaa44f",
+      "size": 23782,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/fe4f184c74ab158cadde2ea3febe16dd99aaa44f"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Sardis/P-U5.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c0d55be9dba9b913d894d238ad446417902032a0",
+      "size": 23113,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/c0d55be9dba9b913d894d238ad446417902032a0"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Sardis/P-U6.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bd7336abf17cd1d66db0d144d87856e3c72f6f46",
+      "size": 23114,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/bd7336abf17cd1d66db0d144d87856e3c72f6f46"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Sardis/P-U7.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a051cbc8e2088a55ac20e467e3e9fbd5623b7fb9",
+      "size": 23481,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/a051cbc8e2088a55ac20e467e3e9fbd5623b7fb9"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Smyrna/P-I1.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ff65cedd87003d4646b7b90d1daf67fd90b77217",
+      "size": 19275,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/ff65cedd87003d4646b7b90d1daf67fd90b77217"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Smyrna/P-I4.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9611e36b13792ac94be4abdc02873678eab62e3e",
+      "size": 18985,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/9611e36b13792ac94be4abdc02873678eab62e3e"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Smyrna/P-U1.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "52e015d3baa16fe20986307a249f11316173d18a",
+      "size": 22466,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/52e015d3baa16fe20986307a249f11316173d18a"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Smyrna/P-U2.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9dcfe5f523be674d7477b3f35a144d57f814b3d7",
+      "size": 22220,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/9dcfe5f523be674d7477b3f35a144d57f814b3d7"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Smyrna/P-U3.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f467f4a4fb24b5f387540fe87fb0f399021b657",
+      "size": 22173,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/5f467f4a4fb24b5f387540fe87fb0f399021b657"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Smyrna/P-U4.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aac0563073875766574791fa835980ba65d0cdea",
+      "size": 21661,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/aac0563073875766574791fa835980ba65d0cdea"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Smyrna/P-U5.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "890ccc9fbd7356b6e2864287470e4a6d169c4188",
+      "size": 22272,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/890ccc9fbd7356b6e2864287470e4a6d169c4188"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Smyrna/P-U6.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "653056fd8d52caae2aaa6dd3514a65e40bccc528",
+      "size": 20483,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/653056fd8d52caae2aaa6dd3514a65e40bccc528"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Smyrna/P-U7.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8bf2a6c5ff6f5feb526ab78e7e5317ca6f810cc0",
+      "size": 20355,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/8bf2a6c5ff6f5feb526ab78e7e5317ca6f810cc0"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Thyatira/P-I1.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "26e4c282c0a16d712b3f9be3795aad6dc476a904",
+      "size": 20954,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/26e4c282c0a16d712b3f9be3795aad6dc476a904"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Thyatira/P-I4.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c46917bd97d491dbfa8afe5922ddd87c2f0f6fe8",
+      "size": 20439,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/c46917bd97d491dbfa8afe5922ddd87c2f0f6fe8"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Thyatira/P-U1.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f34b7c1c01a7d725fdf91358da8c6dce62beebc9",
+      "size": 37878,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/f34b7c1c01a7d725fdf91358da8c6dce62beebc9"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Thyatira/P-U2.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7e17a5caa5b7e6bdc7ff0bb12fd44a267864297f",
+      "size": 32657,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/7e17a5caa5b7e6bdc7ff0bb12fd44a267864297f"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Thyatira/P-U3.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "67df24aa5095107dd7ec67ff8280c2c936d0d9d9",
+      "size": 20702,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/67df24aa5095107dd7ec67ff8280c2c936d0d9d9"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Thyatira/P-U4.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f7bd339f5b8b4abb8c533abeef8a0358eef4b39d",
+      "size": 21484,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/f7bd339f5b8b4abb8c533abeef8a0358eef4b39d"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Thyatira/P-U5.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "809f6a8585e56ede1b5863a958264a5173a3b680",
+      "size": 22589,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/809f6a8585e56ede1b5863a958264a5173a3b680"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Thyatira/P-U6.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0cc533eb816f33f4ee61c159135030ea7c8190a2",
+      "size": 23957,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/0cc533eb816f33f4ee61c159135030ea7c8190a2"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/out/S7/sonnet/Thyatira/P-U7.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8446282d6a32353ccd95bd99daaedfd69b6b1b87",
+      "size": 25089,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/8446282d6a32353ccd95bd99daaedfd69b6b1b87"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/packets/CARD-TRANSFORM-BOOK.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a9105858d9e61437cb802b23e2262afb15696f09",
+      "size": 4026,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/a9105858d9e61437cb802b23e2262afb15696f09"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/packets/CARD-TRANSFORM-N.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7cd52b8f96a3f1ca2de9150009b2f6a5b61ace5d",
+      "size": 3319,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/7cd52b8f96a3f1ca2de9150009b2f6a5b61ace5d"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/packets/CARD-TRANSFORM.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fba332236e263e05b4b1d03f73194b2b104ae5b1",
+      "size": 3324,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/fba332236e263e05b4b1d03f73194b2b104ae5b1"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/packets/P-I1.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bd4f82303179effb90d2718ed787dea0d54c0a37",
+      "size": 22206,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/bd4f82303179effb90d2718ed787dea0d54c0a37"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/packets/P-I2.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "940cd22415b4513d319dd853c8fed8f15bbdfea0",
+      "size": 13306,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/940cd22415b4513d319dd853c8fed8f15bbdfea0"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/packets/P-I3.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e2bc05352ee669c9889392f423923f673e066afd",
+      "size": 11924,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/e2bc05352ee669c9889392f423923f673e066afd"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/packets/P-I4.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "daccc167af8379dc835449fe05cb8df545b36d84",
+      "size": 12866,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/daccc167af8379dc835449fe05cb8df545b36d84"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/packets/P-I5.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "814fd60fbcd9f08ad4ef1e56b722f4dd32855ff7",
+      "size": 12748,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/814fd60fbcd9f08ad4ef1e56b722f4dd32855ff7"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/packets/P-I6.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "294a3c253d78305c42e69f2d038aaede8b1468c8",
+      "size": 14386,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/294a3c253d78305c42e69f2d038aaede8b1468c8"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/packets/P-I7.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3120a60f90c36f7f750b3ef972dc62bb0bf7f872",
+      "size": 10049,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/3120a60f90c36f7f750b3ef972dc62bb0bf7f872"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/packets/P-U1.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7f0b223d1ffe24415ac14127e0e6c05018bbf2e7",
+      "size": 139232,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/7f0b223d1ffe24415ac14127e0e6c05018bbf2e7"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/packets/P-U2.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2b2eda22710e8c08e9171c579bf4547dfed32ba6",
+      "size": 30256,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/2b2eda22710e8c08e9171c579bf4547dfed32ba6"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/packets/P-U3.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a33c79a2ff06afb60484b3f54392769f07efd76f",
+      "size": 20165,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/a33c79a2ff06afb60484b3f54392769f07efd76f"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/packets/P-U4.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f6d4d7b150301256c9a18f0af909a9733aa4480a",
+      "size": 19719,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/f6d4d7b150301256c9a18f0af909a9733aa4480a"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/packets/P-U5.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0d6955634872ce6ec2bba049420a716c4d9efb4b",
+      "size": 27980,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/0d6955634872ce6ec2bba049420a716c4d9efb4b"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/packets/P-U6.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "47e92e3e6738aa12fbde265bcfd1918c7cd1b4a1",
+      "size": 28818,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/47e92e3e6738aa12fbde265bcfd1918c7cd1b4a1"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/packets/P-U7.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8ef5afc8b8dd13c6bb6e153461e7f787e544c4d8",
+      "size": 87116,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/8ef5afc8b8dd13c6bb6e153461e7f787e544c4d8"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/packets/REV-store.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e995b11f7e8c1f218562233a9d9bdd037810838b",
+      "size": 115044,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/e995b11f7e8c1f218562233a9d9bdd037810838b"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/packets/TARGET-Ephesus.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aa5d29fbea17448dd6ac7dcb55b3036ff20d70b0",
+      "size": 1674,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/aa5d29fbea17448dd6ac7dcb55b3036ff20d70b0"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/packets/TARGET-Laodicea.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb5e1e35495ce835e2c532e162dac2b4b1941bec",
+      "size": 2131,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/bb5e1e35495ce835e2c532e162dac2b4b1941bec"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/packets/TARGET-Philadelphia.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3a90b28656de9c5ffea4a780211dd708a4673899",
+      "size": 2240,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/3a90b28656de9c5ffea4a780211dd708a4673899"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/packets/TARGET-Sardis.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f08fabe7638f9126df665c5a2b08433822242fdf",
+      "size": 1628,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/f08fabe7638f9126df665c5a2b08433822242fdf"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/packets/TARGET-Smyrna.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fd3ae8faddfdf6be30fc4f8c3f61eae96704dcb1",
+      "size": 1138,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/fd3ae8faddfdf6be30fc4f8c3f61eae96704dcb1"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/packets/TARGET-Thyatira.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b632290f5340d1f4721ab4ea14bb364cb596f3f0",
+      "size": 2645,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/b632290f5340d1f4721ab4ea14bb364cb596f3f0"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/packets/TARGET.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d34c82749c853bea2f142afa8fad620f31ba3fd",
+      "size": 1736,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/9d34c82749c853bea2f142afa8fad620f31ba3fd"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/perg-results.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6ef6e8e7f52b1ab9ab4678ccea41d2ad1fcf8222",
+      "size": 127913,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/6ef6e8e7f52b1ab9ab4678ccea41d2ad1fcf8222"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/perg_score.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d4484cc7f13603c88e897d973561a915778ce6a6",
+      "size": 12684,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/d4484cc7f13603c88e897d973561a915778ce6a6"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/seven-results.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e4f78571e83b42bf909e15e28b3fa82535ac47d4",
+      "size": 17451,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/e4f78571e83b42bf909e15e28b3fa82535ac47d4"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/perg/seven_score.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c2812cd2a864e7595b77a30efc80188fd1124eb4",
+      "size": 11746,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/c2812cd2a864e7595b77a30efc80188fd1124eb4"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/root/paul7_root.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b8023a19cacf4cda6bd5a92526bd927544d3a091",
+      "size": 5316,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/b8023a19cacf4cda6bd5a92526bd927544d3a091"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/root/phr_root01-hits.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c38406b3f40c5526ed03da1cf1cb627177f62b50",
+      "size": 1276126,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/c38406b3f40c5526ed03da1cf1cb627177f62b50"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/root/phr_root01-results.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e8a6677938396b7984187129a0931fe8557c0772",
+      "size": 77501,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/e8a6677938396b7984187129a0931fe8557c0772"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/root/phr_root01.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2eaec54460f0c18b733c4b3b155669075b4247d6",
+      "size": 9367,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/2eaec54460f0c18b733c4b3b155669075b4247d6"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/root/root2.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac3c7cd709d4d7d263e63d8adef94244da41c964",
+      "size": 4079,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/ac3c7cd709d4d7d263e63d8adef94244da41c964"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/sevens/SEVENS-READING.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "abc34cd888851802bd69920af24c297c823ad30d",
+      "size": 19490,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/abc34cd888851802bd69920af24c297c823ad30d"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/sevens/constrain-results.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b4406d32908c8bc329611fac1eba51048eb5d22b",
+      "size": 7411,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/b4406d32908c8bc329611fac1eba51048eb5d22b"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/sevens/constrain.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9636519ab9879f8e12a68627dcb19632ec212fbc",
+      "size": 5320,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/9636519ab9879f8e12a68627dcb19632ec212fbc"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/sevens/east-results.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d36af927b00640d0e059ebf70dbc9a4a8ecd6474",
+      "size": 10070,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/d36af927b00640d0e059ebf70dbc9a4a8ecd6474"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/sevens/east.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b254df5f004ffca7a5035c0f0cba9d97b40b089",
+      "size": 10847,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/1b254df5f004ffca7a5035c0f0cba9d97b40b089"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/sevens/frames-results.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "052ff3b4e61a326bc180f81b5897301334bac987",
+      "size": 3880,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/052ff3b4e61a326bc180f81b5897301334bac987"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/sevens/frames.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e23331ff8335afc8ee9b68193e8851fa3f12358f",
+      "size": 3459,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/e23331ff8335afc8ee9b68193e8851fa3f12358f"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/sevens/grid.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a4aa826aca4b7bfa2c55432f6f0f19844cf3b1f6",
+      "size": 167924,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/a4aa826aca4b7bfa2c55432f6f0f19844cf3b1f6"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/sevens/grid.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "82e04024d98afe055cd3acfd8241be3d3fecfae6",
+      "size": 2392,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/82e04024d98afe055cd3acfd8241be3d3fecfae6"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/sevens/shape-results.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c2cc15e085fffe5ba5cc3e67a994353d94a019c",
+      "size": 1370,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/0c2cc15e085fffe5ba5cc3e67a994353d94a019c"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/sevens/shape.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7cdb29e4b8e47a25445edbe7daaf759d9cb85bd9",
+      "size": 11447,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/7cdb29e4b8e47a25445edbe7daaf759d9cb85bd9"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/sevens/signatures.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f2ed9bc9e56df4e7ca94427742f499daa9da41c7",
+      "size": 28934,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/f2ed9bc9e56df4e7ca94427742f499daa9da41c7"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/sevens/signatures.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ec94c588611dc58f8bd97201cac5ee5003e3db36",
+      "size": 2945,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/ec94c588611dc58f8bd97201cac5ee5003e3db36"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/thessalonica/THESSALONICA-READING.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c9bb1403a7c65df8b681e78448f390e687b1df8d",
+      "size": 39328,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/c9bb1403a7c65df8b681e78448f390e687b1df8d"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/thessalonica/candidates.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e7c32567669dd01d9757a2dc5f38af33898663ba",
+      "size": 198359,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/e7c32567669dd01d9757a2dc5f38af33898663ba"
+    },
+    {
+      "path": "unfolding/notebook/work/custody/thessalonica/candidates.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c6ecab76abf45f6d3973dd4f9612025fc51d007",
+      "size": 2214,
+      "url": "https://api.github.com/repos/leesharks000/revelationfirst-com/git/blobs/5c6ecab76abf45f6d3973dd4f9612025fc51d007"
+    }
+  ]
+}

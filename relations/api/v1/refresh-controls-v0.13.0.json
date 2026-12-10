@@ -1,0 +1,18 @@
+{
+  "schema": "RF-RELATIONS-REFRESH-CONTROLS/1",
+  "release": "0.13.0",
+  "status": "passed",
+  "checks": {
+    "exactSourceComponentsResolved": 326,
+    "historicalRecordsResolved": 2269,
+    "historicalCollectionsHashed": 9,
+    "priorCustodyBodiesPreserved": 112,
+    "legacyPassageCorrespondences": 69,
+    "newCustodyRows": 225,
+    "combinedMethodsRecords": 5410,
+    "datasetProjections": 70,
+    "entryPageIdsUnique": true,
+    "catalogAndIntroductionConsistent": true
+  },
+  "standing": "Source projection, UI markup and population engineering checks. No historical execution, independent reader or direction inference."
+}
