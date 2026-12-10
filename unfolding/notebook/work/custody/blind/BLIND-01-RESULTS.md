@@ -1,6 +1,8 @@
 # BLIND-01 — results
 
-Custody notebook §5.19bp (design) and §5.19bq (results). Scorer `score.py`, sealed at 8b3a913, sha256 `ff7ec06ed48814ee…`, run unchanged. Breaches: none. 126 letters, 21 per condition, written by three models (haiku, sonnet, opus). Data: `blind-results.json`, `coverage.json`, `out/`. The letters themselves: `BLIND-01-COMPOSITIONS.md`.
+Custody notebook §5.19bp (design) and §5.19bq (results). Scorer `score.py`, sealed at 8b3a913, sha256 `ff7ec06ed48814ee…`, run unchanged. Breaches: none. Corrected after review in §5.19br; see §9. 126 letters, 21 per condition, written by three models (haiku, sonnet, opus). Data: `blind-results.json`, `coverage.json`, `out/`. The letters themselves: `BLIND-01-COMPOSITIONS.md`.
+
+**What the scorer can see.** It compares idf-weighted LEMMA and ROOT vectors, rare lemmas and surface 4-grams. It carries no PAIR, SPAN, OPP, FIELD, RECIP or frame kinds. BLIND-01 measured vocabulary and surface likeness, not the operations the cards taught.
 
 ## 1. The conventional reading, first and in full
 
@@ -33,15 +35,15 @@ Only a difference against a control counts.
 | Thessalonica | Thyatira | 3 |
 | Rome | Thyatira | 3 |
 
-All seven units have two or more writers agreeing, p 0.0013. The agreement is a pull toward one church, not a mapping:
+All seven units have two or more writers agreeing, p 0.0013. The agreement is a pull toward a few churches, not a mapping:
 - three units land on Thyatira and two on Pergamum;
 - Smyrna, Philadelphia and Laodicea receive none;
-- Thyatira is the longest of the seven and the most varied in vocabulary, so a compression of any long source tends to land nearest it;
-- of the within-Paul assignment in §5.19bf, only Philippi→Sardis is repeated here.
+- Thyatira has the broadest vocabulary of the seven (82 distinct lemmas against 40–68). Breadth may be what pulls; length alone cannot be, since cosine normalizes magnitude. Untested;
+- of the within-Paul assignment in §5.19bf, two are repeated here: Philippi→Sardis and Thessalonica→Thyatira.
 
 **S2 recovery** of the church letters' rare lemmas (NT df ≤ 15):
 
-| | per 1,000 words |
+| | per 1,000 lemmatized content tokens |
 |---|---|
 | Paul compressed | 3.94 |
 | Ignatius compressed | 0.00 |
@@ -72,11 +74,11 @@ Haiku's CW draws on Romans only; see §6.
 
 ## 4. Expansion: the seven → Paul
 
-**S1 mapping.** All 42 expansions land nearest Corinth, 6 of 6 writers for every church, p 0.736. Corinthians is the largest unit, and the pull is size. There is no mapping.
+**S1 mapping.** All 42 expansions land nearest Corinth, 6 of 6 writers for every church. The sealed statistic (at least two of six agreeing, p 0.736) is too weak to test this: by chance that event has probability 0.957 per church. Unanimity on one unit for one church has probability 6×10⁻⁵ by chance, for all seven about 2×10⁻³⁵. It is not chance; one unit pulls every expansion. Corinthians has the broadest vocabulary of the units (1,250 distinct lemmas); whether breadth is the cause is untested. There is no mapping.
 
 **S2 recovery** of Paul's rare lemmas that are absent from Revelation:
 
-| | per 1,000 words |
+| | per 1,000 lemmatized content tokens |
 |---|---|
 | Church letters expanded (EL + ER) | 25.94 |
 | Control passages expanded (EC) | 29.18 |
@@ -132,9 +134,30 @@ The environment restarted during the expansion run. All files were recovered and
 3. Neither arm gives a mapping. Compressions are pulled toward Thyatira and Pergamum, expansions toward Corinth. This agrees with §5.19bd–5.19bn.
 4. Direction is not concluded.
 
-## 8. Next, if wanted (queue 48)
+## 8. Next (queue 48, 49)
 
 BLIND-02 would change three things:
 - give the long packets in parts, so that every writer covers the whole source;
-- score S1 against length-matched shuffles of the seven, so that the size of Thyatira and Corinthians cannot pull;
+- score with every kind links2 carries;
+- score S1 against breadth-matched shuffles of the seven, and test unanimity as unanimity;
 - add a third control to S2: Paul compressed under a card with no slots, to separate what Paul's material calls up from what the slots call up.
+
+Before BLIND-02, RECOVER-01 (queue 49): the same letters with citations hidden. Does the instrument recover each letter's packet and each sentence's cited verses?
+
+## 9. Corrections (§5.19br)
+
+All points below were checked against `score.py` and `out/` before any change.
+
+| Point | Finding |
+|---|---|
+| Coverage | The scorer has lexical kinds only (LEMMA, ROOT, rare lemmas, 4-grams). It sees no operations. |
+| S1 expansion | The statistic tests "at least two of six agree", which has probability 0.957 by chance. The observed unanimity is far rarer (see §4). |
+| S2 rates | Per 1,000 lemmatized content tokens. Per Greek word: compression Paul 2.64, Ignatius 0.00; expansion 14.87, control 16.85. |
+| Forms the NT attests | CP 0.970, CW 0.974, CI 0.840, EL 0.911, ER 0.930, EC 0.907 of output tokens. |
+| Names | The code does not remove names. R holds 11; none occurs in any compression. Names out: compression 3.94 against 0.00; expansion 25.94 against 29.11, p 0.92. |
+| R items scoring in compressions | φλόξ 4, βάρος 3, αἰσχύνη 2, ῥάβδος 2, βίβλος 2, μοιχεύω 2, συντρίβω 2, πλουτέω 1, ψεύδομαι 1. None in CI. |
+| Working assignment | Two matches (Philippi–Sardis, Thessalonica–Thyatira), not one. |
+| Grouped permutation | Keeping each writing job together: compression S2 p < 0.0002, S3 0.55; expansion S2 0.93, S3 0.0008. |
+| Length | Not the cause by itself (cosine normalizes magnitude). Breadth is a candidate, untested. |
+
+The standing in §7 is unchanged.
