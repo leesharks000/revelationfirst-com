@@ -320,7 +320,7 @@ The people make the temple foursquare, though the oracles said the city would fa
 
 ![Plate 7. The volume and the field.](vision/plate-7-the-volume-and-the-field.svg)
 
-*Plate 7. The volume and the field. Inside, Testament: Revelation with Thomas within, Paul's seven by place, the east's seven by name, five in hand and two seats open, the four Gospels; no Acts. Outside, in the field: Philo, Josephus, the Dead Sea Scrolls, Nag Hammadi, and Acts.*
+*Plate 7. The volume and the field. Inside, *Testament*. Revelation with Thomas within, Paul's seven by place, the east's seven by name, five in hand and two seats open, the four Gospels; no Acts. Outside, in the field: Philo, Josephus, the Dead Sea Scrolls, Nag Hammadi, and Acts.*
 
 ---
 
@@ -334,7 +334,7 @@ The people make the temple foursquare, though the oracles said the city would fa
 
 13.1. Put the centre back in the middle. Open the fronts off the whole book. Let the shafts stand. Let the four stand at the poles, or at the corners.
 
-13.2. Finished, the original is called simply *Testament*: a reordering of the Greek law, the νόμος that was an education and not a statute.[^39]
+13.2. Finished, the original is called simply *Testament*. It is a reordering of the Greek law, the νόμος that was an education and not a statute.[^39]
 
 13.3. Most of it is only a reordering: the centre moved back to the middle, and the row was never fixed to begin with. Two acts are more than reordering. Thomas goes into the spine. Acts goes out of the volume and into the field. Those change who is in the book, not where they stand.
 

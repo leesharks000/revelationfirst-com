@@ -1067,7 +1067,7 @@ The 17 weak units and the 12 with none located were read again against Revelatio
 - **Owed:**
   - a sealed ring test, with the doublet list fixed from the Coptic by a rule (a repeated clause of a set length) before positions are looked at;
   - the same test on the Synoptic doublets of Matthew and Luke, as a control for whether collections ring at all;
-  - Revelation's own ring (its sevens and its frame, 1:1–8 against 22:6–21), read, to see whether Thomas's hinge stands where Revelation's would on a fold.
+  - Revelation's own ring (its sevens and its frame, 1:1–8 against 22:6–21), read, to see whether Thomas's hinge stands where Revelation's would on a fold. Read at §D: Revelation folds on its middle (12:9), and Thomas's hinge holds the letter Revelation ties there (Thyatira, 2:27 with 12:5).
 
 ## The genre steps: Thomas between Revelation and the Gospels
 
@@ -1128,14 +1128,64 @@ Thomas's own frames are dialogue prompts without place or sequence: Mary asks (2
 - **One saying in Thomas, several moments in a life.** Thomas 79 holds the womb blessed, the word kept, and the barren blessed in one saying. Luke sets the first two at 11:27–28 and the third on the road to the cross (23:29). Thomas 16 holds fire, sword and war; Luke takes the fire (12:49), Matthew the sword (10:34).
 - **The Revelation link thins at the Gospel parallel.** Of the 100 references, the Gospel parallel carries the Thomas unit's Revelation verse at 33, another Revelation verse at 18, and none the trace records at 49. On the intermediary reading the link thins at the second step. On the received reading Thomas adds the verse itself at 67 of the 100 references, to sayings it takes from the Synoptics or from beside them, and the fifteen-unit surplus (point 4) is part of that addition. The trace's own limits stand beside both readings: its borrowings are one reader's, and its units cover 3,008 of the Gospels' 3,770 verses.
 
-**C.5 What this is and is not.**
+**C.5 What this is, and what it bears.**
 - **It is** a count of genre steps at the sayings where the three texts meet on one verse, with every setting and return read in the seated Greek.
-- **It is not** a test of direction. Steps can be read backwards: a told life stripped to sayings is one step too. What the count gives is the shape Lee's ruling names. At every shared verse Thomas stands one step from Revelation, the Gospel two or three, and the Gospel's third step returns toward Revelation's wording. A path Revelation → Thomas → Gospel takes each step once. A path Gospel → Thomas, with Revelation beside it, has Thomas strip the life, then add Revelation's wording where the Gospel had none, and interiorize it where the Gospel had it exterior.
-- **Bearing.** This replaces the comparative half of "most direct there is" (Morrow 2.8, TM-03). That half was set as closeness at verse grain against the letter traces; by Lee's ruling it is distance in genre steps.
+- **It was predicted, then confirmed.** The claim was stated before the count was run: "a clean one genre step transform from revelation" (Lee, 5 December 13:45); "thomas is the first and closest rev transform" (11 December 13:48); "one genre step … versus the multiple genre hops of the gospels. thomas is intermediary" (16:17). The count gives that shape at every one of the 33: one step to Thomas, further to the Gospels, patterned, with the Gospels' third step turning back toward Revelation's wording.
+- **It does not definitively confirm direction.** Steps can be read backwards: a told life stripped to sayings is one step too. It tells a compositional narrative, and a far more plausible one as direction than what source criticism offers for the same sayings. On the dependence account, Thomas strips the Gospel's life, then adds Revelation's verse where the Gospel had none (67 of the 100 references), and turns interior what the Gospel had exterior (103, 57): two further operations at each saying, with no account of where Revelation's wording came from. On the independence account the source is a sayings tradition with no extant witness (H). The path Revelation → Thomas → Gospels takes each step once, in order, and the Gospels' return toward Revelation's wording is the third step's own mark.
+- **Bearing.** It shows a very particular kind of relation, and it replaces the comparative half of "most direct there is" (Morrow 2.8, TM-03). That half was set as closeness at verse grain against the letter traces; by Lee's ruling it is distance in genre steps.
+- **The reader knew the prediction.** The step coding was done by a reader who held the claim; the blind second reader below is what makes the confirmation sealed.
 - **Owed:**
   - the Gospel rows that have no Thomas parallel, stepped the same way: the narrative events that take a vision directly (Mark 9:14–29 against Rev 12; Luke 1:8–11 against 8:3–4; the white robe at the tomb, Mark 16:5 against 7:9, 13);
   - the eighteen references where the Gospel takes a different Revelation verse, read;
   - a second reader for the step coding, blind to this table.
+
+
+## Revelation's own ring
+
+**Lee, 2026-12-11 16:32:** "lets proceed to revelations ring." The third owed check of A.7: Revelation's sevens and its frame, read, to see whether Thomas's hinge stands where Revelation's would on a fold.
+
+**D.1 The received account.** Revelation's structure is argued as a series of sevens: letters, seals, trumpets, bowls. On the recapitulation reading (Victorinus onward), the trumpets and bowls tell the same events again. A concentric plan has also been proposed (Schüssler Fiorenza, 1985): A 1:1–8; B 1:9–3:22; C 4:1–9:21 with 11:15–19; D 10:1–15:4; C′ 15:5–19:10; B′ 19:11–22:9; A′ 22:10–21. Its centre is the block 10:1–15:4. That plan is from the literature and is not read at a seat here.
+
+**D.2 The middle.** The seated Nestle 1904 has 405 verses. The arithmetic middle is verse 203, 12:9: ἐβλήθη ὁ δράκων ὁ μέγας, ὁ ὄφις ὁ ἀρχαῖος. 12:5, the son born who will shepherd the nations ἐν ῥάβδῳ σιδηρᾷ, is verse 199.
+
+**D.3 The pairs, read.** Each pair is a clause or figure the book says twice, read in the Greek. Each is given its verse positions (1–405). If a pair mirrors on an axis, the axis is half the sum.
+
+| First | pos. | Second | pos. | axis | what is said twice |
+|---|---|---|---|---|---|
+| 1:1 | 1 | 22:6 | 390 | 195.5 | ἃ δεῖ γενέσθαι ἐν τάχει |
+| 1:3 | 3 | 22:7 | 391 | 197.0 | μακάριος … τηρ- τοὺς λόγους τῆς προφητείας |
+| 1:8 | 8 | 22:13 | 397 | 202.5 | τὸ Ἄλφα καὶ τὸ Ὦ |
+| 1:9 | 9 | 22:8 | 392 | 200.5 | ἐγὼ Ἰωάνης |
+| 1:18 | 18 | 20:14 | 356 | 187.0 | ὁ θάνατος καὶ ὁ Ἅιδης |
+| 2:7 | 27 | 22:2 | 386 | 206.5 | the tree of life |
+| 2:11 | 31 | 20:14 | 356 | 193.5 | the second death |
+| 2:27 | 47 | 19:15 | 336 | 191.5 | ποιμαίνειν ἐν ῥάβδῳ σιδηρᾷ (and 12:5, at 199) |
+| 2:28 | 48 | 22:16 | 400 | 224.0 | the morning star |
+| 3:5 | 54 | 20:15 | 357 | 205.5 | ἡ βίβλος τῆς ζωῆς |
+| 3:12 | 61 | 21:2 | 359 | 210.0 | the new Jerusalem coming down from God |
+| 3:21 | 70 | 20:4 | 346 | 208.0 | thrones, and those who sit on them |
+| 4:1 | 72 | 19:11 | 332 | 202.0 | heaven opened (θύρα ἠνεῳγμένη; τὸν οὐρανὸν ἠνεῳγμένον) |
+| 6:10 | 106 | 19:2 | 323 | 214.5 | ἐκδικεῖς τὸ αἷμα; ἐξεδίκησεν τὸ αἷμα |
+| 7:4 | 117 | 21:12 | 369 | 243.0 | the twelve tribes of the sons of Israel |
+| 7:9 | 122 | 21:24 | 381 | 251.5 | the nations |
+| 7:17 | 130 | 21:6 | 363 | 246.5 | the springs of water; every tear wiped (7:17, 21:4) |
+| 11:7 | 182 | 13:7 | 219 | 200.5 | the beast makes war and conquers (ποιήσει … πόλεμον καὶ νικήσει; ποιῆσαι πόλεμον … καὶ νικῆσαι) |
+| 11:19 | 194 | 15:5 | 255 | 224.5 | ἠνοίγη ὁ ναὸς … ἐν τῷ οὐρανῷ |
+| 12:6 | 200 | 12:14 | 208 | 204.0 | the woman into the wilderness, to her place |
+
+**D.4 What the table shows.**
+- **Revelation folds on its own middle.** The frame and the innermost pairs turn within three verses of verse 203: the Alpha and Omega (202.5), "I John" (200.5), heaven opened (202.0), the war on the saints (200.5), the woman into the wilderness (204.0). The median axis of the twenty is 204.75 and the mean 210.4. The rank correlation of first against second members is −0.67; a perfect ring gives −1. At the fold stands 12:9, the dragon cast down.
+- **Thomas folds four units off its middle; Revelation folds on it.** Thomas's ring turns on 60–61 of 114 (middle 57.5).
+- **The middle letter carries the line to the middle.** Thyatira is the fourth of the seven letters, the middle one, and the only one spoken by ὁ Υἱὸς τοῦ Θεοῦ (2:18). Its promise, ποιμανεῖ αὐτοὺς ἐν ῥάβδῳ σιδηρᾷ (2:27), is fulfilled at the book's middle, where the woman ἔτεκεν υἱόν, ὃς μέλλει ποιμαίνειν πάντα τὰ ἔθνη ἐν ῥάβδῳ σιδηρᾷ (12:5, verse 199), and again by the rider (19:15). Revelation folds the middle of its seven onto the middle of its book.
+- **Thomas's hinge holds that letter.** At 60–61 Thomas holds the lamb made a corpse and the Thyatira letter whole (§A). So the third check comes back yes by content: Thomas's hinge holds the one letter Revelation ties to its own fold. By position, each turns near its middle, Revelation on it and Thomas four units off.
+- **The sevens run parallel across the fold.** The trumpets (8:7–11:15, verses 137–190) and the bowls (16:2–17, verses 260–275) strike in the same order: earth, sea, rivers, sun, darkness, Euphrates, the end. They run in parallel, not mirrored. Each pair straddles the middle, and the fourth trumpet and fourth bowl fold at 204. The frame is a ring; the sevens are laid through it in one direction.
+- **The law's pairs fold on the gathering.** The pairs of Lee's law (16:19), the tribes (7:4 / 21:12), the nations (7:9 / 21:24) and the springs and the tears (7:17 / 21:4–6), do not fold on verse 203. They fold between verses 243 and 251.5, at 14:13–15:2: the harvest of the earth by the one like a son of man (14:14–16) and the song in which πάντα τὰ ἔθνη ἥξουσιν (15:4) follows. The pairs of the gathering turn on the reaping.
+
+**D.5 What this is, and what it bears.**
+- **It is** a reading of Revelation's arrangement at verse grain, every pair read in the seated Greek and placed by count.
+- **It was asked before it was read.** Whether Thomas's hinge stands where Revelation's fold would was set as a check at A.7, after Lee's question of 13:48 and before Revelation was counted. The answer is the Thyatira letter, which §A had already found at Thomas's hinge.
+- **It is not sealed.** The pairs were chosen by a reader who knew Thomas's hinge and Lee's law. The sealed form is owed: pairs fixed from the Greek by rule (a repeated clause of a set length), before positions are looked at, the same rule as for Thomas.
+- **Bearing.** On Morrow 2.6 (TM-30) and 2.8 (TM-03): Thomas's centre and Revelation's centre are one letter. On 9.8 (TM-10): the law's pairs are a pair of their own, folding on the harvest, not on the dragon.
 
 
 ## Next
