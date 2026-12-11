@@ -53,7 +53,7 @@ The Coptic is printed from the seat's Unicode layer with the lines run together.
 
 ## 4. Stage
 
-Units composed: 52 of 97 (1–52).
+Units composed: 61 of 97 (1–61).
 Units not yet composed are not printed. The closing (frame §4.2) follows unit 97 when the body is complete.
 
 ## 5. The letter
@@ -406,14 +406,14 @@ Units not yet composed are not printed. The closing (frame §4.2) follows unit 9
 
 **Coptic.** ⲟⲩⲛ̅ ϩⲛ̅ⲑⲏⲣⲓⲟⲛ ϣⲟⲟⲡʼ ⲉⲩϩⲩⲡⲟⲧⲁⲥⲥⲉ ⲙ̅ⲡⲣⲱⲙⲉ ⲛ̅ⲑⲉ ⲙ̅ⲡⲙⲁⲥⲉ ⲙⲛ̅ ⲡⲉⲓⲱ ⲙⲛ̅ ϩⲛ̅ⲕⲟⲟⲩⲉ ⲛ̅ⲧⲉⲉⲓⲙⲓⲛⲉ · ⲟⲩⲛ̅ ϩⲛ̅ⲕⲟⲟⲩⲉ ϣⲟⲟⲡʼ ⲉⲩϩⲩⲡⲟⲧⲁⲥⲥⲉ ⲁⲛʼ ⲉⲩⲟⲩⲁⲧʼ ϩⲛ̅ ⲛⲉⲣⲏⲙⲓⲁʼ · ⲡⲣⲱⲙⲉ ⲥⲕⲁⲉⲓ ⲛ̅ⲧⲥⲱϣⲉ ϩⲓⲧⲛ̅ ⲛ̅ⲑⲏⲣⲓⲟⲛ ⲉⲧϩⲩⲡⲟⲧⲁⲥⲥⲉ ⲁⲩⲱ ⲉⲃⲟⲗ ϩⲙ̅ ⲡⲁⲉⲓ ϥⲥⲟⲉⲓϣʼ ⲛ̅ⲧⲟϥʼ ⲙⲛ̅ ⲛ̅ⲑⲏⲣⲓⲟⲛ ⲉⲓⲧⲉ ⲛⲉⲧʼϩⲩⲡⲟⲧⲁⲥⲥⲉ ⲉⲓⲧⲉ ⲛⲉⲧʼϩⲩⲡⲟⲧⲁⲥⲥⲉ ⲁⲛ · ⲧⲁⲉⲓ ⲧⲉ ⲑⲉ ⲙ̅ⲡⲧⲉⲗⲓⲟⲥ ⲣ̅ⲣⲱⲙⲉ · ϩⲓⲧⲛ̅ ϩⲛ̅ⲇⲩⲛⲁⲙⲓⲥ % ⲉⲧϩⲩⲡⲟⲧⲁⲥʼⲥⲉ ⲉϥⲥⲕⲁⲉⲓ ⲟⲩⲟⲛʼ ⲛⲓⲙʼ ⲉϥⲥⲟⲃⲧⲉ ⲉⲧⲣⲟⲩϣⲱⲡⲉ · ⲉⲧⲃⲉ ⲡⲁⲉⲓ ⲅⲁⲣʼ ⲉⲡⲙⲁ ⲧⲏⲣϥʼ ⲁϩⲉⲣⲁⲧϥʼ ⲉⲓⲧⲉ ⲛⲉⲧⲛⲁⲛⲟⲩⲟⲩʼ ⲉⲓⲧⲉ ⲛⲉⲑⲟⲟⲩ ⲁⲩⲱ ⲛⲟⲩⲛⲁⲙʼ ⲙⲛ̅ ⲛ̅ϭⲃⲟⲩⲣ · ⲡⲉ<ⲡⲛⲁ> ⲉⲧⲟⲩⲁⲁⲃ ϥⲙⲟⲟⲛⲉ ⲟ̣[ⲩⲟ]ⲛ ⲛⲓ̣ⲙʼ · ⲁⲩⲱ ϥⲣ̅ⲁⲣⲭⲉⲓ ⲛ̅ⲛ̅ⲇⲩⲛⲁⲙⲓⲥ ⲧ[ⲏⲣⲟ]ⲩ̣ [ⲛ]ⲉ̣ⲧʼϩⲩⲡⲟⲧⲁⲥⲥⲉ ⲁⲩⲱ ⲛⲉⲧʼϩⲩⲡ[ⲟⲧⲁⲥⲥⲉ ⲁ]ⲛ ⲙⲛ̅ ⲛⲉⲧʼⲟⲩⲁⲧʼ ⲕⲁⲓ ⲅⲁⲣ ϥϭⲱⲉ̣[....]ϣ̣ ⲱⲧⲡʼ ⲙ̅ⲙⲟⲟⲩ ⲉϩ̣ⲟⲩⲛʼ ϫⲉ[ⲕⲁⲁⲥ ..]ϣⲁⲛʼⲟⲩⲱϣ ⲛⲟⲩϣ[ⲃ]ⲱ̣ⲕ̣ [ⲉⲃⲟⲗ]
 
-**Greek.** εἰσὶ θηρία ὑποτασσόμενα τῷ ἀνθρώπῳ, ὡς ὁ μόσχος καὶ ὁ ὄνος καὶ ἄλλα τοιαῦτα· εἰσὶ δὲ ἄλλα οὐχ ὑποτασσόμενα, μόνα ὄντα ἐν ταῖς ἐρημίαις. ὁ ἄνθρωπος ἀροτριᾷ τὸν ἀγρὸν διὰ τῶν θηρίων τῶν ὑποτασσομένων, καὶ ἐκ τούτου βόσκεται αὐτὸς καὶ τὰ θηρία, εἴτε τὰ ὑποτασσόμενα εἴτε τὰ οὐχ ὑποτασσόμενα. οὕτως ὁ τέλειος ἄνθρωπος· διὰ δυνάμεων ὑποτασσομένων ἀροτριᾷ, ἑτοιμάζων πάντα ἵνα γένηται. διὰ τοῦτο γὰρ ὁ τόπος ὅλος ἕστηκεν, εἴτε τὰ ἀγαθὰ εἴτε τὰ πονηρά, καὶ τὰ δεξιὰ καὶ τὰ ἀριστερά. τὸ πνεῦμα τὸ ἅγιον ποιμαίνει πάντας, καὶ ἄρχει πασῶν τῶν δυνάμεων, τῶν ὑποτασσομένων καὶ τῶν οὐχ ὑποτασσομένων καὶ τῶν μόνων. καὶ γὰρ ⟦κρατεῖ αὐτὰς καὶ⟧ κλείει ἔσω, ἵνα, [ἐὰν] θέλωσιν, μὴ δύνωνται [ἐξελθεῖν].
+**Greek.** εἰσὶ θηρία ὑποτασσόμενα τῷ ἀνθρώπῳ, ὡς ὁ μόσχος καὶ ὁ ὄνος καὶ ἄλλα τοιαῦτα· εἰσὶ δὲ ἄλλα οὐχ ὑποτασσόμενα, μόνα ὄντα ἐν ταῖς ἐρημίαις. ὁ ἄνθρωπος ἀροτριᾷ τὸν ἀγρὸν διὰ τῶν θηρίων τῶν ὑποτασσομένων, καὶ ἐκ τούτου βόσκεται αὐτὸς καὶ τὰ θηρία, εἴτε τὰ ὑποτασσόμενα εἴτε τὰ οὐχ ὑποτασσόμενα. οὕτως ὁ τέλειος ἄνθρωπος· διὰ δυνάμεων ὑποτασσομένων ἀροτριᾷ, ἑτοιμάζων πάντα ἵνα γένηται. διὰ τοῦτο γὰρ ὁ τόπος ὅλος ἕστηκεν, εἴτε τὰ ἀγαθὰ εἴτε τὰ πονηρά, καὶ τὰ δεξιὰ καὶ τὰ ἀριστερά. τὸ πνεῦμα τὸ ἅγιον ποιμαίνει πάντας, καὶ ἄρχει πασῶν τῶν δυνάμεων, τῶν ὑποτασσομένων καὶ τῶν οὐχ ὑποτασσομένων καὶ τῶν μόνων. καὶ γὰρ ⟦κρατεῖ αὐτὰς καὶ⟧ κατακλείει, ἵνα, [ἐὰν] θέλωσιν, μὴ δύνωνται [ἐξελθεῖν].
 
 **English.** There are beasts subject to the human, like the calf and the ass and others of the kind; and there are others not subject, living alone in the wildernesses. The human ploughs the field through the beasts that are subject, and from this is fed, the human and the beasts, whether the subject or those not subject. So it is with the perfect human: through powers that are subject the perfect human ploughs, preparing all things to come to be. For because of this the whole place stands, whether the good or the evil, the right and the left. The Holy Spirit shepherds all, and rules all the powers, the subject and those not subject and the solitary. For indeed it ⟦holds them and⟧ shuts them in, so that, [if] they want to, they cannot [go out].
 
 - ⲙⲁⲥⲉ is μόσχος, the second creature's likeness (Rev 4:7), by rule R.
 - ⲥⲟⲃⲧⲉ "prepare" is ἑτοιμάζω; this is the F2 warrant for unit 17's fill (ⲥⲃ̄ⲧⲱⲧ, its qualitative).
 - ⲙⲟⲟⲛⲉ "shepherd" is ποιμαίνω, by rule R: ποιμανεῖ αὐτούς (Rev 2:27, Thyatira; 7:17; 19:15). Where ⲙⲟⲟⲛⲉ is intransitive, "graze" (unit 10's fill), it is νέμομαι. This is a stated exception, the verb's two senses.
-- ⲱⲧⲡ ⲉϩⲟⲩⲛ "shut in" is κλείω, by rule R, Philadelphia's verb: ὁ ἀνοίγων καὶ οὐδεὶς κλείσει, καὶ κλείων καὶ οὐδεὶς ἀνοίγει (Rev 3:7). The powers shut in so that they cannot go out: the dragon seized, bound and shut in the abyss (ἐκράτησεν … ἔκλεισεν, Rev 20:2–3). This is the inverse of the pillar that goes out no more (3:12).
+- ⲱⲧⲡ ⲉϩⲟⲩⲛ "shut in" is κατακλείω, the compound of Philadelphia's verb: ὁ ἀνοίγων καὶ οὐδεὶς κλείσει, καὶ κλείων καὶ οὐδεὶς ἀνοίγει (Rev 3:7). ϣⲧⲁⲙ, the shutting of a door, is κλείω itself (unit 54). The powers shut in so that they cannot go out: the dragon seized, bound and shut in the abyss (ἐκράτησεν … ἔκλεισεν, Rev 20:2–3). This is the inverse of the pillar that goes out no more (3:12).
 - ⟦κρατεῖ αὐτὰς καὶ⟧, F3: the gap after ϥϭⲱⲉ[…] before ⲱⲧⲡ, filled from ἐκράτησεν (Rev 20:2) and κράτει (3:11). The letters are unresolved.
 - ⲩⲡⲟⲧⲁⲥⲥⲉ, ⲉⲣⲏⲙⲓⲁ, ⲁⲣⲭⲉⲓ are the Coptic's own Greek words; ⲥⲕⲁⲓ is ἀροτριάω; ⲥⲱϣⲉ is ἀγρός, as at unit 4.
 
@@ -663,18 +663,18 @@ Units not yet composed are not printed. The closing (frame §4.2) follows unit 9
 
 **Coptic.** ⲟⲩⲁⲡⲟⲥⲧⲟⲗⲓⲕⲟ̣ⲥ [ϩ]ⲛ̣̅ ⲟ̣[ⲩ]ⲟ̣ⲡⲧ̣ⲁⲥⲓⲁ ⲁϥⲛⲁⲩ ⲁϩⲟⲉⲓⲛⲉ ⲉⲩⲟⲧⲡ̣ [ⲉϩⲟⲩ]ⲛ ⲉ̣ⲩⲏⲉⲓ ⲛ̅ⲕⲱϩⲧʼ ⲁⲩⲱ ⲉ̣[ⲩ]ⲙⲏⲣ ϩⲛ̅ [.....] ⲛ̅ⲕⲱϩⲧ ⲉⲩⲛⲏϫ [...]ⲛ̣̅ⲛ̅ⲕⲱϩⲧ [.....]ⲧ̣ⲟⲩ ⲙ̅ⲙⲟⲟⲩ ϩⲛ̅ [...ⲡⲓ]ⲥⲧⲓ[ⲥ]ʼ ⲛ̣̅[....] ⲁⲩⲱ ⲡⲉϫⲁⲩ ⲛⲁⲩ [ϫⲉ......... ϭ]ⲟⲙʼ ⲙ̅ⲙⲟⲟⲩ ⲁⲛⲟⲩ<ϩⲙ> [...........] ⲙ̣̅ⲡⲟⲩⲟⲩⲱϣʼ · ⲁⲩϫⲓ [........]ⲕⲟⲗⲁⲥⲓⲥ ⲡⲁⲉⲓ ⲉⲧⲟⲩⲙⲟⲩⲧⲉ ⲉⲣⲟϥ ϫⲉ ⲡⲕⲁⲕⲉ ⲉⲧ[......]ⲗ · ϫⲉ ϥ.[....]
 
-**Greek.** ἀποστολικός τις ἐν ὀπτασίᾳ εἶδέ τινας κεκλεισμένους εἰς οἶκον πυρὸς καὶ δεδεμένους ἐν ⟦δεσμοῖς⟧ πυρός, κειμένους ⟦ἐν φλογὶ⟧ πυρός, ⟦καὶ ἐβασάνιζον⟧ αὐτοὺς ἐν τῇ πίστει ⟦τοῦ ψεύδους⟧. καὶ εἶπον αὐτοῖς· ⟦ἐδύναντο⟧ σῶσαι ⟦ἑαυτούς, ἀλλ’⟧ οὐκ ἠθέλησαν. ἔλαβον ⟦τὸ μέρος αὐτῶν τῆς⟧ κολάσεως, ὃ καλοῦσι τὸ σκότος ⟦τὸ ἐξώτερον⟧, ὅτι ⟦ἔξω ἐστίν⟧.
+**Greek.** ἀποστολικός τις ἐν ὀπτασίᾳ εἶδέ τινας κατακεκλεισμένους εἰς οἶκον πυρὸς καὶ δεδεμένους ἐν ⟦δεσμοῖς⟧ πυρός, κειμένους ⟦ἐν φλογὶ⟧ πυρός, ⟦καὶ ἐβασάνιζον⟧ αὐτοὺς ἐν τῇ πίστει ⟦τοῦ ψεύδους⟧. καὶ εἶπον αὐτοῖς· ⟦ἐδύναντο⟧ σῶσαι ⟦ἑαυτούς, ἀλλ’⟧ οὐκ ἠθέλησαν. ἔλαβον ⟦τὸ μέρος αὐτῶν τῆς⟧ κολάσεως, ὃ καλοῦσι τὸ σκότος ⟦τὸ ἐξώτερον⟧, ὅτι ⟦ἔξω ἐστίν⟧.
 
 **English.** An apostolic one in a vision saw some shut into a house of fire, and bound with ⟦bonds⟧ of fire, lying ⟦in a flame⟧ of fire; ⟦and they were tormented⟧ in the faith ⟦of the lie⟧. And it was said to them: "⟦They were able⟧ to save ⟦themselves, but⟧ they did not will it." They received ⟦their part of the⟧ punishment, which is called the ⟦outer⟧ darkness, because ⟦it is outside⟧.
 
-- ⲟⲧⲡ ⲉϩⲟⲩⲛ "shut in" is κλείω, Philadelphia's verb (Rev 3:7), as at unit 29.
+- ⲟⲧⲡ ⲉϩⲟⲩⲛ "shut in" is κατακλείω, as at unit 29.
 - ⟦δεσμοῖς⟧, F1: the unit's own verb ⲙⲏⲣ "bound" gives its noun, ⲙⲣ̄ⲣⲉ "bonds". The dragon bound and shut in (Rev 20:1–3) is in relation.
 - ⟦ἐν φλογί⟧, F3: three letters before ⲛ̄ⲕⲱϩⲧ fill as ϣⲁϩ, "flame": φλὸξ πυρός (Rev 1:14; 2:18, Thyatira; 19:12). The letters fit.
 - ⟦τοῦ ψεύδους⟧, F3: the four letters after ⲡⲓⲥⲧⲓⲥ ⲛ̄ fill as ⲛⲟⲩϫ, "lie". Those who say they are Jews and are not, ἀλλὰ ψεύδονται (Rev 3:9). τοῖς ψευδέσιν τὸ μέρος αὐτῶν ἐν τῇ λίμνῃ τῇ καιομένῃ πυρί (21:8).
 - ⟦καὶ ἐβασάνιζον⟧, F3: the verb's last letters (]ⲧⲟⲩ) are not resolved. βασανισθήσεται ἐν πυρί (Rev 14:10; 20:10) gives the sense.
 - ⟦ἐδύναντο … ἑαυτούς, ἀλλ’⟧, F1 and F2: the unit's own ϭ]ⲟⲙ and the will of unit 49.
 - ⟦τὸ μέρος αὐτῶν τῆς⟧, F3: the eight letters before ]ⲕⲟⲗⲁⲥⲓⲥ fill as ⲡⲉⲩⲙⲉⲣⲟⲥ ⲛ̄. τὸ μέρος αὐτῶν (Rev 21:8; 20:6; 22:19).
-- ⟦τὸ ἐξώτερον⟧, F1: ⲉⲧ[…]ⲗ, read ⲉⲧϩⲓ ⲡⲃⲟ]ⲗ. τὸ σκότος τὸ ἐξώτερον (Matt 8:12) is a check. ⟦ἔξω ἐστίν⟧, F1: the name explained. ἔξω οἱ κύνες … καὶ πᾶς φιλῶν καὶ ποιῶν ψεῦδος (Rev 22:15), in relation; Philadelphia's pillar goes out no more (3:12).
+- ⟦τὸ ἐξώτερον⟧, F1 and F2: ⲉⲧ[…]ⲗ, read ⲉⲧϩⲓ ⲡⲃⲟ]ⲗ; the Lord called destruction ⲡⲕⲁⲕⲉ ⲉⲧϩⲓ ⲡⲥⲁ ⲛⲃⲟⲗ (unit 54). τὸ σκότος τὸ ἐξώτερον (Matt 8:12) is a check. ⟦ἔξω ἐστίν⟧, F1: the name explained. ἔξω οἱ κύνες … καὶ πᾶς φιλῶν καὶ ποιῶν ψεῦδος (Rev 22:15), in relation; Philadelphia's pillar goes out no more (3:12).
 - ⲟⲡⲧⲁⲥⲓⲁ and ⲕⲟⲗⲁⲥⲓⲥ are the Coptic's own Greek words.
 
 ### 51 · ll. 548–555
@@ -701,3 +701,117 @@ Units not yet composed are not printed. The closing (frame §4.2) follows unit 9
 - ⟦τοῦ μύρου⟧, F1: ⲙ̄ⲡⲥⲟ.[.] read as ⲥⲟϭ[ⲛ̄], "ointment", the anointing's own word; the letters fit.
 - ϣϣⲉ is πρέπει throughout (units 4, 48). ϥⲓ is αἴρω: ἀρθήσεται ἀπ’ αὐτοῦ (Matt 25:29) is a check. ⲧⲩⲡⲟⲥ, ⲁⲡⲟⲕⲁⲧⲁⲥⲧⲁⲥⲓⲥ, ⲭⲣⲓⲥⲙⲁ are the Coptic's own Greek words.
 - Relation: the name of my God and my new name written on the one who conquers (Rev 3:12); no longer a Christian but a Christ, as the one who conquers sits with him on his throne (3:21, Laodicea).
+
+### 53 · ll. 573–576
+
+**Coptic.** ⲁⲡϫⲟⲉⲓ̣[ⲥ ⲣ̅] ϩⲱⲃ̣ʼ ⲛⲓⲙʼ ϩⲛ̅ⲛⲟⲩⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲟⲩⲃⲁ[ⲡ]ⲧⲓⲥⲙⲁ ⲙⲛ̅ ⲟⲩⲭⲣⲓⲥⲙⲁ ⲙⲛ̅ⲛⲟⲩⲉⲩⲭⲁⲣ[ⲓⲥⲧ]ⲓ̣ⲁ̣ ⲙⲛ̣̅ⲛⲟⲩⲥⲱⲧⲉ ⲙⲛ̅ⲛⲟⲩⲛⲩⲙʼⲫⲱⲛ
+
+**Greek.** ὁ κύριος [εἰργάσατο] πάντα ἐν μυστηρίῳ· βάπτισμα καὶ χρῖσμα καὶ εὐχαριστίαν καὶ λύτρωσιν καὶ νυμφῶνα.
+
+**English.** The Lord [did] everything in a mystery: a baptism, and an anointing, and a thanksgiving, and a redemption, and a bridal chamber.
+
+- ⲣ̄ ϩⲱⲃ is ἐργάζομαι (unit 43). ⲥⲱⲧⲉ is λύτρωσις, as at units 5 and 33; the native word is kept, and not the ἀπολύτρωσις of the Valentinian reports.
+- ⲃⲁⲡⲧⲓⲥⲙⲁ, ⲭⲣⲓⲥⲙⲁ, ⲉⲩⲭⲁⲣⲓⲥⲧⲓⲁ, ⲛⲩⲙⲫⲱⲛ are the Coptic's own Greek words.
+
+### 54 · ll. 576–606
+
+**Coptic.** [.....]ⲉ̣ⲓ̣ ⲡ̣[ⲉϫ]ⲁ̣ϥʼ ϫⲉ ⲁⲉⲓ ⲉⲧⲣⲁⲉⲓⲣ̣ⲉ̣ [ⲛ̅ⲛⲁ ⲡⲥⲁ ⲙⲡⲓ]ⲧ̣ⲛ̅ ⲛ̅ⲑⲉ ⲛ̅ⲛⲁ ⲡⲥⲁ ⲛ̣[ⲧⲡⲉ ⲁⲩⲱ ⲛⲁ ⲡⲥⲁ ⲛ]ⲃ̣ⲟⲗ ⲛ̅ⲑⲉ ⲛ̅ⲛⲁ ⲡⲥ̣[ⲁ ⲛϩⲟⲩⲛ ⲁⲩⲱ ⲉⲧⲣⲁϩⲟⲧ]ⲣⲟⲩ ⲙ̅ⲡⲙⲁ ⲉⲧⲙ̣̅[............ ⲛⲉ]ⲉⲓⲙⲁ ϩⲓⲧⲛ̅ ϩⲛ̅ⲧⲩ[ⲡⲟⲥ ..........] ⲛⲉⲧϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ̣ [ⲟⲩⲛ̅ ⲟⲩⲣⲙ̅ⲙ̅ⲡⲉ ⲁⲩⲱ] ⲟⲩⲛ̅ ⲟⲩⲉⲓ ⲙ̅ⲡⲥⲁ ⲛⲧⲡⲉ̣ [ⲙ̅ⲙⲟϥ ⲥⲉⲣ̅ⲡⲗⲁ]ⲛⲁⲥⲑⲉ · ⲡⲉⲧⲟⲩⲟⲛⲉϩ ⲅ̣[ⲁⲣ ⲉⲃⲟⲗ ⲡⲣⲙ̅ⲙ̅]ⲡ̣ⲉ ⲉⲧⲙ̅ⲙⲁⲩ ⲡ[ⲉ]ⲧ̣ⲟ̣[ⲩ]ⲙⲟⲩⲧⲉ ⲉⲣⲟϥʼ ϫⲉ ⲡⲉⲧⲙ̅ⲡⲥⲁ ⲛⲡ̣ⲓ̣ⲧⲛ̅ · ⲁⲩⲱ ⲡⲉⲧⲉ ⲡⲉⲑⲏⲡʼ ϣⲟⲟⲡʼ ⲛⲁϥ ⲡⲉⲧⲙ̅ⲙⲁⲩ ⲡⲉ ⲉⲧⲛ̅ⲧⲡⲉ ⲙ̅ⲙⲟϥʼ · ⲛⲁⲛⲟⲩⲥ ⲅⲁⲣ ⲛ̅ⲥⲉϫⲟⲟⲥ ϫⲉ ⲡⲥⲁ ⲛϩⲟⲩⲛ ⲁⲩⲱ ⲡⲉⲧⲙ̅ⲡⲥⲁ ⲛⲃⲟⲗʼ ⲙⲛ̅ ⲡⲉⲧⲛ̅ⲡⲥⲁ ⲛⲃⲟⲗ ⲙ̅ⲡⲥⲁ ⲛⲃⲟⲗʼ · ⲉⲧⲃⲉ ⲡⲁⲓ̈ ⲁⲡϫⲟⲉⲓⲥ ⲙⲟⲩⲧⲉ ⲁⲡⲧⲁⲕⲟ ϫⲉ ⲡⲕⲁⲕⲉ ⲉⲧϩⲓ ⲡⲥⲁ ⲛⲃⲟⲗʼ · ⲙⲛ̅ ϭⲉ ϣⲟⲟⲡʼ ⲙ̅ⲡⲉϥⲃⲁⲗʼ · ⲡⲉϫⲁϥʼ ϫⲉ ⲡⲁⲉⲓⲱⲧʼ ⲉⲧϩⲙ̅ ⲡⲉⲑⲏⲡʼ · ⲡⲉϫⲁϥ ϫⲉ ⲃⲱⲕʼ ⲉϩⲟⲩⲛʼ ⲉⲡⲉⲕʼⲧⲁⲙⲉⲓⲟⲛ ⲛ̅ⲅϣⲧⲁⲙʼ ⲙ̅ⲡⲉⲕʼⲣⲟ ⲉⲣⲱⲕʼ ⲛ̅ⲅϣⲗⲏⲗʼ ⲁⲡⲉⲕʼⲉⲓⲱⲧʼ ⲉⲧϩⲙ̅ ⲡⲉⲑⲏⲡʼ ⲉⲧⲉ ⲡⲁⲉⲓ ⲡⲉ ⲡⲉⲧϩⲓ ⲥⲁ ⲛϩⲟⲩⲛʼ ⲙ̅ⲙⲟⲟⲩ ⲧⲏⲣⲟⲩ · ⲡⲉⲧϩⲓ ⲥⲁ ⲛϩⲟⲩⲛʼ ⲇⲉ ⲙ̅ⲙⲟⲟⲩ ⲧⲏⲣⲟⲩ ⲡⲉ ⲡⲡⲗⲏⲣⲱⲙⲁ · ⲙ̅ⲙⲛ̅ⲛ̅ⲥⲱϥʼ ⲙⲛ̅ ϭⲉ ⲙ̅ⲡⲉϥʼⲥⲁ ⲛϩⲟⲩⲛ · ⲡⲁⲉⲓ ⲡⲉ ⲉⲧⲟⲩϣⲁϫⲉ ⲉⲣⲟϥʼ ϫⲉ ⲡⲉⲧⲙ̅ⲡⲥⲁ ⲛⲧⲡⲉ ⲙ̅ⲙⲟⲟⲩ ϩⲁ ⲧⲉϩⲏ ⲙ̅ⲡⲉ<ⲭⲥ> ⲁϩⲟⲉⲓⲛⲉ ⲉⲓ ⲉⲃⲟⲗʼ ⲉⲃⲟⲗ ⲧⲱⲛʼ ⲟⲩⲕⲉⲧⲓ ⲙ̅ⲡⲟⲩϣʼⲃⲱⲕʼ ⲉϩⲟⲩⲛ · ⲁⲩⲱ ⲁⲩⲃⲱⲕʼ ⲉⲧⲱⲛ ⲟⲩⲕⲉⲧⲓ ⲙ̅ⲡⲟⲩϣⲓ ⲉⲃⲟⲗ · ⲁϥⲉⲓ ⲇⲉ ⲛ̅ϭⲓ ⲡⲉⲭⲥ̅ · ⲛⲉⲛⲧⲁϩⲃⲱⲕʼ ⲉϩⲟ̣ⲩⲛʼ ⲁϥⲛ̅ⲧⲟⲩ ⲉⲃⲟⲗ · ⲁⲩⲱ ⲛⲉⲛⲧⲁϩⲃⲱⲕʼ ⲉⲃⲟ̣ⲗ̣ʼ ⲁϥⲛ̅ⲧⲟⲩ ⲉϩⲟⲩⲛ
+
+**Greek.** ⟦ὁ κύριος⟧ εἶπεν· ἦλθον ποιῆσαι [τὰ κάτω] ὡς τὰ [ἄνω, καὶ τὰ] ἔξω ὡς τὰ [ἔσω, καὶ συζεῦξαι] αὐτὰ ἐν τῷ τόπῳ ἐκείνῳ· ⟦ἐφανερώθην⟧ ἐνταῦθα διὰ τύπων ⟦καὶ εἰκόνων⟧. οἱ λέγοντες ὅτι [ἔστιν ἐπουράνιος ἄνθρωπος καὶ] ἔστιν ὁ ἄνω [αὐτοῦ, πλανῶνται]. ὁ γὰρ [φανερός, ὁ ἐπουράνιος] ἐκεῖνος, αὐτός ἐστιν ὃν καλοῦσι τὸν κάτω· καὶ ᾧ τὸ κρυπτὸν ἔστιν, ἐκεῖνός ἐστιν ὁ ἄνω αὐτοῦ. καλὸν γάρ ἐστιν εἰπεῖν· τὸ ἔσω καὶ τὸ ἔξω καὶ τὸ ἔξω τοῦ ἔξω. διὰ τοῦτο ὁ κύριος ἐκάλεσε τὴν ἀπώλειαν τὸ σκότος τὸ ἐξώτερον· οὐκ ἔστιν ἄλλο ἔξω αὐτοῦ. εἶπεν· ὁ πατήρ μου ὁ ἐν τῷ κρυπτῷ. εἶπεν· εἴσελθε εἰς τὸ ταμεῖόν σου καὶ κλεῖσον τὴν θύραν σου ἐπὶ σέ, καὶ προσεύχου τῷ πατρί σου τῷ ἐν τῷ κρυπτῷ, ὅ ἐστιν ὁ ἔσω πάντων αὐτῶν. ὁ δὲ ἔσω πάντων αὐτῶν τὸ πλήρωμά ἐστιν· μετ’ αὐτὸ οὐκ ἔστιν ἄλλο ἔσω. τοῦτό ἐστιν περὶ οὗ λέγουσιν· ὁ ἄνω αὐτῶν. πρὸ τοῦ Χριστοῦ τινὲς ἐξῆλθον ὅθεν οὐκέτι ἠδύναντο εἰσελθεῖν, καὶ ἀπῆλθον ὅπου οὐκέτι ἠδύναντο ἐξελθεῖν. ἦλθε δὲ ὁ Χριστός· τοὺς εἰσελθόντας ἐξήνεγκεν, καὶ τοὺς ἐξελθόντας εἰσήνεγκεν.
+
+**English.** ⟦The Lord⟧ said: "I came to make [the things below] like the things [above, and the things] outside like those [inside, and to yoke] them in that place. ⟦I appeared⟧ here through types ⟦and images⟧." Those who say, "[There is a heavenly human, and] there is one above [that one]," [are in error]. For that [manifest, heavenly] one is the one they call "the one below"; and the one to whom the hidden belongs is the one above that one. For it is good that they say: the inside, and the outside, and the outside of the outside. For this reason the Lord called destruction "the outer darkness": there is nothing outside it. He said, "My Father who is in secret." He said, "Go into your inner room, shut your door upon you, and pray to your Father who is in secret": that is, the one who is within them all. And the one within them all is the fullness; beyond it there is nothing further within. This is the one of whom they say, "the one above them". Before the Christ, some came out from where they could no longer go in, and went where they could no longer come out. But the Christ came: those who had gone in he brought out, and those who had gone out he brought in.
+
+- ⟦ὁ κύριος⟧, F2: the subject of the unit before, in the gap before ]ⲉⲓ ⲡ[ⲉϫ]ⲁϥ.
+- ⟦ἐφανερώθην⟧, F2: the gap after ⲉⲧⲙ̄[…] before ]ⲉⲓⲙⲁ, read as ⲁⲉⲓⲟⲩⲱⲛϩ ⲉⲃⲟⲗ ϩⲙ̄ ⲛⲉ]ⲉⲓⲙⲁ; he appeared as they could see him (unit 19).
+- ⟦καὶ εἰκόνων⟧, F2: truth came "in types and images" (unit 52).
+- ϣⲧⲁⲙ "shut" is κλείω and ⲣⲟ "door" is θύρα, by rule R: θύραν ἠνεῳγμένην, ἣν οὐδεὶς δύναται κλεῖσαι (Rev 3:8). The text of Matt 6:6 (κλείσας τὴν θύραν σου) is a check; the Coptic's "upon you" governs.
+- ⲧⲁⲕⲟ "destruction" is ἀπώλεια, by rule R (εἰς ἀπώλειαν ὑπάγει, Rev 17:8, 11). ⲡⲕⲁⲕⲉ ⲉⲧϩⲓ ⲡⲥⲁ ⲛⲃⲟⲗ, "the outer darkness", is the F2 warrant for unit 50's fill.
+- Relation: Philadelphia's speaker, ὁ ἀνοίγων καὶ οὐδεὶς κλείσει, καὶ κλείων καὶ οὐδεὶς ἀνοίγει (Rev 3:7). The one who conquers, ἔξω οὐ μὴ ἐξέλθῃ ἔτι (3:12). The Christ who brings out and brings in is the keeper of the door.
+- ⲥⲁ ⲛϩⲟⲩⲛ and ⲥⲁ ⲛⲃⲟⲗ are ἔσω and ἔξω; ⲥⲁ ⲛ̄ⲧⲡⲉ and ⲥⲁ ⲙ̄ⲡⲓⲧⲛ̄ are ἄνω and κάτω (unit 23). Thomas 22 is a check. ⲧⲁⲙⲉⲓⲟⲛ and ⲡⲗⲏⲣⲱⲙⲁ are the Coptic's own Greek words.
+
+### 55 · ll. 606–610
+
+**Coptic.** ⲛ̅ϩⲟⲟⲩʼ ⲛⲉⲣⲉ ⲉⲩϩⲁ [ϩ]ⲛ̣̅ ⲁ[ⲇ]ⲁ̣ⲙʼ ⲛⲉ ⲙⲛ̅ ⲙⲟⲩ ϣⲟⲟⲡʼ ⲛ̅ⲧⲁⲣⲉⲥⲡⲱ̣ⲣϫ [ⲉⲣ]ⲟϥʼ ⲁⲡⲙⲟⲩ ϣⲱⲡⲉ · ⲡⲁⲗⲓⲛ ⲉϥϣⲁⲃ̣ⲱ̣[ⲕ ⲉϩ]ⲟ̣ⲩⲛ ⲛ̅ϥϫⲓⲧϥʼ ⲉⲣⲟϥ ⲙⲛ̅ ⲙⲟⲩ ⲛⲁϣⲱⲡⲉ̣
+
+**Greek.** ἐν ταῖς ἡμέραις ὅτε ἦν ἡ Εὕα ἐν τῷ Ἀδάμ, οὐκ ἦν θάνατος· ὅτε δὲ ἐχωρίσθη ἀπ’ αὐτοῦ, ἐγένετο ὁ θάνατος. πάλιν ἐὰν εἰσέλθῃ καὶ λάβῃ αὐτὸ εἰς ἑαυτόν, θάνατος οὐκ ἔσται.
+
+**English.** In the days when Eve was in Adam, there was no death. When she was parted from him, death came to be. If he goes in again and takes it to himself, there will be no death.
+
+- Relation: ὁ θάνατος οὐκ ἔσται ἔτι, "death shall be no more" (Rev 21:4).
+
+### 56 · ll. 610–613
+
+**Coptic.** [ⲡ]ⲁ̣ⲛⲟⲩ̣ⲧⲉ ⲡⲁⲛⲟⲩⲧⲉ ⲉⲧⲃ̣ⲉ ⲟⲩ ⲡϫⲟⲉⲓⲥ [ⲁ]ⲕʼⲕⲁⲁⲧʼ ⲛ̅ⲥⲱⲕʼ · ⲛ̅ⲧⲁϥϫⲉ ⲛⲁⲉⲓ ϩⲓ ⲡⲥxⲟⲥ · [ⲛⲉ] ⲁϥⲡⲱⲣϫʼ ⲅⲁⲣʼ ⲙ̅ⲡⲙⲁ ⲉⲧ[ⲙ-]ⲙ̣ⲁ̣ⲩ̣
+
+**Greek.** ὁ θεός μου, ὁ θεός μου, ἵνα τί, κύριε, ἐγκατέλιπές με; ταῦτα εἶπεν ἐπὶ τοῦ σταυροῦ· ἐχωρίσθη γὰρ ἐκ τοῦ τόπου ἐκείνου.
+
+**English.** "My God, my God, why, Lord, have you left me behind?" He said this on the cross; for he had parted from that place.
+
+- ⲕⲱ ⲛ̄ⲥⲁ "leave behind" is ἐγκαταλείπω. Ps 21:2 LXX and Mark 15:34 are checks; the Coptic's added "Lord" governs.
+
+### 57 · ll. 613–615
+
+**Coptic.** [.]..[..] ⲛ̅ⲧⲁ̣ⲩϫⲡⲟϥʼ ⲉⲃⲟⲗ ϩⲙ̅ ⲡⲉⲧⲧ̣[.......ⲉ]ⲃ̣ⲟ̣ⲗ ϩⲓⲧⲙ̅ ⲡⲛⲟⲩⲧⲉ
+
+**Greek.** ⟦ὁ υἱὸς⟧ ὃν ἐγέννησαν ἐκ τοῦ ⟦ἀνισταμένου, τοῦ γενομένου⟧ διὰ τοῦ θεοῦ.
+
+**English.** ⟦The son⟧ whom they begot out of ⟦the one who rises, who came to be⟧ through God.
+
+- The unit is almost all gap. ⟦ὁ υἱός⟧, F2: the sons begotten of the perfect (unit 21).
+- ⟦ἀνισταμένου⟧, F1 and F2: ⲡⲉⲧⲧ[…] wants a relative with a verb in ⲧ-, read as ⲡⲉⲧⲧ[ⲱⲟⲩⲛ], "the one who rises": the Lord rose first (unit 15) and rises from the dead in the next unit.
+- ⟦τοῦ γενομένου⟧, F2: ⲉ]ⲃⲟⲗ ϩⲓⲧⲙ̄ ⲡⲛⲟⲩⲧⲉ read with ϣⲱⲡⲉ ⲉⲃⲟⲗ ϩⲓⲧⲛ̄, "came to be through", as at unit 37.
+- Relation: ὁ πρωτότοκος τῶν νεκρῶν (Rev 1:5).
+
+### 58 · ll. 615–622
+
+**Coptic.** ⲁⲡ[..........ⲉⲃ]ⲟ̣ⲗ ϩⲛ̅ ⲛⲉⲧⲙⲟⲟⲩⲧʼ [..............ϣ]ⲟⲟⲡʼ ⲁⲗⲗⲁ ⲛⲉ[..............] ⲉϥⲟ ⲛ̅ⲧⲉⲗⲉⲓⲟⲛ [.............] ⲛ̅ⲥⲁⲣC ⲁⲗⲗⲁ ⲧⲉⲉⲓ [.........ⲟⲩⲥ]ⲁ̣ⲣC ⲧⲉ ⲛ̅ⲁⲗⲏⲑⲉⲓⲛⲏ [........]ⲉ̣ ⲟⲩⲁⲗⲏⲑⲉⲓⲛⲏ ⲁⲛ ⲧⲉ ⲁⲗ[ⲗⲁ.......] ⲛ̅ϩⲓⲕⲱⲛ ⲛ̅ⲧⲁⲗⲏⲑⲉⲓⲛⲏ
+
+**Greek.** ⟦ὁ κύριος ἀνέστη⟧ ἐκ τῶν νεκρῶν. ⟦οὐκ ἐγένετο ὡς⟧ ἦν, ἀλλ’ ⟦ἦν τὸ σῶμα αὐτοῦ⟧ τέλειον. ⟦εἶχε μὲν⟧ σάρκα, ἀλλ’ αὕτη ⟦ἡ σὰρξ⟧ σάρξ ἐστιν ἀληθινή. ⟦ἡ δὲ σὰρξ ἡμῶν⟧ οὐκ ἔστιν ἀληθινή, ἀλλ’ ⟦ἔχομεν⟧ εἰκόνα τῆς ἀληθινῆς.
+
+**English.** ⟦The Lord rose⟧ from the dead. ⟦He did not become as⟧ he was, but ⟦his body was⟧ perfect. ⟦He had⟧ flesh, but this ⟦flesh⟧ is true flesh. ⟦Our flesh⟧ is not true, but ⟦we have⟧ an image of the true.
+
+- No gap here is restored in the seat; every fill is F1, from the unit's own three contrasts (ⲁⲗⲗⲁ, ⲁⲗⲗⲁ, ⲁⲗⲗⲁ) and its surviving words. ⟦ὁ κύριος ἀνέστη⟧ also F2: he rose first (unit 15). The flesh of Jesus is the flesh that inherits (unit 17), also F2.
+- ⲁⲗⲏⲑⲉⲓⲛⲏ is the Coptic's own Greek word: ὁ ἀληθινός (Rev 3:7), in relation. ἐγενόμην νεκρὸς καὶ ἰδοὺ ζῶν εἰμι (1:18) is in relation too.
+
+### 59 · ll. 622–625
+
+**Coptic.** ⲙⲁⲣⲉ ⲡⲁⲥⲧⲟⲥ ϣⲱ̣ⲡ̣ⲉ ⲛ̣̅ⲛ̅ⲑⲏ̣ⲣⲓⲟⲛ · ⲟⲩ̣ⲧⲉ ⲙⲁϥϣⲱⲡⲉ ⲛ̅ⲛ̅ϩⲙ̅<ϩ̣ⲁ̣ⲗ̣> ⲟⲩⲧⲉ ⲛ̅ⲥϩⲓⲙⲉ ⲉϥϫⲟϩⲙ · ⲁⲗⲗⲁ ϣⲁϥϣⲱⲡⲉ̣ ⲛ̅ϩⲛ̅ⲣⲱⲙⲉ ⲛ̅ⲉⲗⲉⲩⲑⲉⲣⲟⲥ ⲙⲛ̅ ϩⲛ̅ⲡⲁⲣⲑⲉⲛⲟⲥ
+
+**Greek.** ὁ παστὸς οὐ γίνεται τοῖς θηρίοις, οὐδὲ γίνεται τοῖς δούλοις, οὐδὲ ταῖς γυναιξὶ ταῖς μεμιασμέναις· ἀλλὰ γίνεται ἀνθρώποις ἐλευθέροις καὶ παρθένοις.
+
+**English.** The bridal bed is not for the beasts, nor is it for slaves, nor for defiled women; it is for free humans and for virgins.
+
+- ⲡⲁⲥⲧⲟⲥ, ⲉⲗⲉⲩⲑⲉⲣⲟⲥ, ⲡⲁⲣⲑⲉⲛⲟⲥ are the Coptic's own Greek words: παρθένοι γάρ εἰσιν (Rev 14:4), in relation, with the free and the slaves of unit 2.
+
+### 60 · ll. 625–635
+
+**Coptic.** ⲉⲃⲟⲗ ϩⲓⲧⲙ̅ <ⲡⲛⲁ> ⲉⲧⲟⲩⲁⲁⲃ ⲥⲉϫⲡⲟ ⲙⲉⲛ ⲙ̅ⲙⲟⲛ ⲛ̅ⲕⲉⲥⲟⲡʼ · ⲥⲉϫⲡⲟ ⲇⲉ ⲙ̅ⲙⲟⲛ ϩⲓⲧⲛ̅ ⲡⲉⲭⲥ̅ ϩⲙ̅ ⲡⲥⲛⲁⲩ · ⲥⲉⲧⲱϩⲥ ⲙ̅ⲙⲟⲛ ϩⲓⲧⲙ̅ ⲡʼⲡ<ⲛⲁ> · ⲛ̅ⲧⲁⲣⲟⲩϫⲡⲟⲛ ⲁⲩϩⲟⲧⲣⲛ̅ · ⲙⲛ̅ ⲗⲁⲁⲩ ⲛⲁϣⲛⲁⲩ ⲉⲣⲟϥʼ ⲟⲩⲧⲉ ϩⲙ̅ ⲙⲟⲟⲩ ⲟⲩⲧⲉ ϩⲛ̅ ⲉⲓⲁⲗʼ ⲭⲱⲣⲓⲥ ⲟⲩⲟⲉⲓⲛ · ⲟⲩⲧⲉ ⲡⲁⲗⲓⲛ ⲕⲛⲁϣⲛⲁⲩ ⲁⲛ ϩⲛ̅ ⲟⲩⲟⲉⲓⲛ ⲭⲱⲣⲓⲥ ⲙⲟⲟⲩ ϩⲓⲁⲗ ⲇⲓⲁ ⲧⲟⲩⲧⲟ ϣϣⲉ ⲁⲣ̅ⲃⲁⲡⲧⲓⲍⲉ ϩⲙ̅ ⲡⲥⲛⲁⲩ ϩⲙ̅ ⲡⲟⲩⲟⲉⲓⲛʼ ⲙⲛ̅ ⲡⲙⲟⲟⲩ · ⲡⲟⲩⲟⲉⲓⲛ ⲇⲉ ⲡⲉ ⲡⲭⲣⲓⲥⲙⲁ
+
+**Greek.** διὰ τοῦ πνεύματος τοῦ ἁγίου ἀναγεννώμεθα μέν, γεννώμεθα δὲ διὰ τοῦ Χριστοῦ ἐν τοῖς δυσίν. χριόμεθα διὰ τοῦ πνεύματος· ὅτε ἐγεννήθημεν, συνεζεύχθημεν. οὐδεὶς δύναται ἰδεῖν ἑαυτὸν οὔτε ἐν ὕδατι οὔτε ἐν ἐσόπτρῳ χωρὶς φωτός· οὐδὲ πάλιν δύνασαι ἰδεῖν ἐν φωτὶ χωρὶς ὕδατος ἢ ἐσόπτρου. διὰ τοῦτο πρέπει βαπτίζειν ἐν τοῖς δυσίν, ἐν τῷ φωτὶ καὶ τῷ ὕδατι· τὸ δὲ φῶς τὸ χρῖσμά ἐστιν.
+
+**English.** Through the Holy Spirit we are born again; and we are begotten through the Christ, in the two. We are anointed through the spirit; when we were begotten, we were yoked together. No one can see oneself either in water or in a mirror without light; nor again can you see in light without water or mirror. For this reason it is fitting to baptize in the two, in the light and the water. And the light is the anointing.
+
+- ϫⲡⲟ ⲛ̄ⲕⲉⲥⲟⲡ is ἀναγεννάω (unit 52); ⲧⲱϩⲥ is χρίω; ϩⲱⲧⲣ̄ is συζεύγνυμι.
+- ⲉⲓⲁⲗ "mirror" is ἔσοπτρον, by rule R, the eastern word: one who looks at his face ἐν ἐσόπτρῳ and goes away and forgets (Jas 1:23–24). This is an eastern relation, and the vision's note on the mirror (*The Unfinished Original*, note 3). ⲭⲱⲣⲓⲥ is the Coptic's own Greek word.
+
+### 61 · ll. 635–663
+
+**Coptic.** ⲛⲉⲩⲛ̅ ϣⲟⲙⲧʼ ⲛ̅ⲏⲉⲓ ⲙ̅ⲙⲁ ⲛ̅ϯⲡⲣⲟⲥⲫⲟⲣⲁ ϩⲛ̅ ⲑⲓⲉⲣⲟⲥⲟⲗⲩⲙⲁ · ⲡⲟⲩⲁʼ ⲉϥⲟⲩⲉⲛ ⲉⲡⲁⲙⲛⲧⲉ ⲉⲩⲙⲟⲩⲧⲉ ⲉⲣⲟϥʼ ϫⲉ ⲡⲉⲧⲟⲩⲁⲁⲃ · ⲡⲕⲉⲟⲩⲁ ⲉϥⲟⲩⲏⲛʼ ⲉⲡⲥⲁⲣⲏⲥ ⲉⲩⲙⲟⲩⲧⲉ ⲉⲣⲟϥ ϫⲉ ⲡⲉⲧⲟⲩⲁⲁⲃ ⲙ̅ⲡⲉⲧⲟⲩⲁⲁⲃ · ⲡⲙⲁϩϣⲟⲙⲧʼ ⲉϥʼⲟⲩⲏⲛ ⲁⲡⲁⲉⲓⲃⲧⲉ ⲉⲩⲙⲟⲩⲧⲉ ⲉⲣⲟϥ ϫⲉ ⲡⲉⲧⲟⲩⲁⲁⲃ ⲛ̅ⲛⲉⲧⲟⲩⲁⲁⲃ ⲡⲙⲁ ⲉϣⲁ̣ⲣ̣ⲉ ⲡⲁⲣⲭⲓⲉⲣⲉⲩ[ⲥ] ⲃⲱⲕʼ ⲉϩⲟⲩⲛ ⲉⲙⲁⲩʼ ⲟⲩⲁ[ⲁ]ϥ̣ · ⲡⲃⲁⲡⲧⲓⲥⲙⲁ ⲡⲉ ⲡⲏⲉⲓ ⲉⲧⲟⲩⲁⲁⲃ · [ⲡ]ⲥ̣ⲱ̣[ⲧ]ⲉ ⲡⲉⲧⲟⲩⲁⲁⲃ ⲙ̅ⲡⲉⲧⲟⲩⲁⲁⲃ · ⲡⲉⲧ[ⲟⲩⲁ]ⲁⲃ̣ ⲛ̅ⲛⲉⲧⲟⲩⲁⲁⲃʼ ⲡⲉ ⲡⲛⲩⲙⲫⲱⲛ · ⲡ[ⲃⲁⲡⲧⲓ]ⲥ̣ⲙⲁ ⲟⲩⲛ̅ⲧⲁϥʼ ⲙ̅ⲙⲁⲩ ⲛ̅ⲧⲁⲛⲁⲥⲧⲁⲥ̣[ⲓⲥ · ⲙⲛ̅ ⲡ]ⲥⲱⲧⲉ · ⲉⲡⲥⲱ̣ⲧⲉ ϩⲙ̅ ⲡⲛⲩⲙʼⲫⲱⲛ · [ⲉⲡⲛ]ⲩ̣ⲙʼⲫⲱⲛ ⲇⲉ ϩⲙ̅ ⲡⲉⲧϫⲟⲥⲉ ⲉⲣⲟ[....]ⲛ̣̅[..]ⲟⲟ.. ⲕⲛⲁϩⲉ ⲁⲛʼ ⲉⲧⲉ̣ϥ[.....]ⲧ̣ⲱ̣ⲡ̣ [....] ⲛⲉ ⲛⲉⲧϣⲗⲏⲗ [..............] ⲑⲓⲉⲣⲟⲥⲟⲗⲩⲙⲁ̣ [..........ⲑⲓⲉⲣⲟ]ⲥⲟⲗⲩⲙⲁ ⲉⲩϣ[........ⲑⲓⲉⲣⲟⲥⲟ]ⲗⲩⲙⲁ ⲉⲩϭⲱϣ[ⲧ .............] ⲛⲁⲉⲓ ⲉⲧⲟⲩⲙⲟⲩ[ⲧⲉ ⲉⲣⲟⲟⲩ ϫⲉ ⲡⲉⲧⲟⲩ]ⲁⲁⲃ ⲛ̅ⲛⲉⲧⲟⲩⲁⲁⲃ [..........ⲡⲕⲁ]ⲧⲁⲡⲉⲧⲁⲥⲙⲁ ⲡⲱϩ ⲕⲉ̣[.........] ⲡⲁⲥⲧⲟⲥ ⲉⲓ ⲙⲏ ⲑⲓⲕⲱⲛ̣ [........ ⲉⲧ][ⲙ̅ⲡ]ⲥⲁ ⲛⲧⲡʼⲉ] · ⲉⲧ[ⲃ]ⲉ̣ [ⲡ]ⲁ̣ⲉⲓʼ ⲁⲡⲉϥⲕⲁⲧⲁⲡⲉⲧⲁⲥⲙⲁ ⲡⲱ̣[ϩ] ϫ̣ⲓⲙ ⲡⲥⲁ ⲛⲧⲡⲉ ϣⲁ ⲡⲥⲁ ⲙⲡⲓⲧⲛ̅ · ⲛⲉ ϣϣⲉ ⲅⲁⲣ ⲉϩⲟⲉⲓⲛⲉ ϫⲓⲙ ⲡⲥⲁ ⲙⲡⲓⲧⲛ̅ ⲛ̅ⲥⲉⲃⲱⲕʼ ⲉⲡⲥⲁ ⲛʼⲧⲡⲉ
+
+**Greek.** ἦσαν τρεῖς οἶκοι, τόποι προσφορᾶς, ἐν Ἱεροσολύμοις· ὁ μὲν εἷς ἠνεῳγμένος πρὸς δυσμάς, ὃν καλοῦσι τὸ ἅγιον· ὁ ἄλλος ἠνεῳγμένος πρὸς νότον, ὃν καλοῦσι τὸ ἅγιον τοῦ ἁγίου· ὁ τρίτος ἠνεῳγμένος πρὸς ἀνατολάς, ὃν καλοῦσι τὸ ἅγιον τῶν ἁγίων, ὁ τόπος εἰς ὃν ὁ ἀρχιερεὺς εἰσέρχεται μόνος. τὸ βάπτισμα ὁ οἶκός ἐστιν ὁ ἅγιος· ἡ λύτρωσις τὸ ἅγιον τοῦ ἁγίου· τὸ ἅγιον τῶν ἁγίων ὁ νυμφών ἐστιν. τὸ [βάπτισμα] ἔχει τὴν ἀνάστασιν [καὶ τὴν] λύτρωσιν· ἡ λύτρωσις ἐν τῷ νυμφῶνι· ὁ δὲ νυμφὼν ἐν τῷ ὑψηλοτέρῳ ⟦πάντων αὐτῶν⟧· ⟦οὐδὲν⟧ οὐχ εὑρήσεις ⟦ὅμοιον⟧ αὐτῷ. ⟦οὗτοί⟧ εἰσιν οἱ προσευχόμενοι ⟦ἐν⟧ Ἱεροσολύμοις, ⟦καὶ ἀγαπῶντες τὴν καινὴν⟧ Ἱερουσαλήμ, ⟦προσευχόμενοι περὶ⟧ ⟦τῆς⟧ Ἱερουσαλήμ, προσδοκῶντες ⟦τὴν καταβαίνουσαν ἐκ τοῦ οὐρανοῦ⟧, οὓς καλοῦσι τὸ ἅγιον τῶν ἁγίων. ⟦ὅτε ἐσχίσθη τὸ⟧ καταπέτασμα, ⟦ἠνεῴχθη ὁ⟧ παστός· ⟦οὐδεὶς εἰσέρχεται εἰς αὐτὸν⟧ εἰ μὴ ἡ εἰκὼν ⟦τοῦ νυμφῶνος τοῦ⟧ ἄνω. διὰ τοῦτο τὸ καταπέτασμα αὐτοῦ ἐσχίσθη ἀπὸ ἄνωθεν ἕως κάτω· ἔπρεπε γάρ τινας ἀπὸ τῶν κάτω ἀναβῆναι ἄνω.
+
+**English.** There were three houses, places of offering, in Jerusalem. One was open to the west, and was called the holy. Another was open to the south, and was called the holy of the holy. The third was open to the east, and was called the holy of the holies, the place the high priest enters alone. The baptism is the holy house; the redemption is the holy of the holy; the holy of the holies is the bridal chamber. The [baptism] has the resurrection [and the] redemption; the redemption is in the bridal chamber; and the bridal chamber is in what is higher than ⟦them all⟧. You will find ⟦nothing⟧ ⟦like⟧ it. ⟦These⟧ are the ones who pray ⟦in⟧ Jerusalem, ⟦and love the new⟧ Jerusalem, ⟦praying for⟧ ⟦the⟧ Jerusalem, waiting for ⟦the one coming down out of heaven⟧: those who are called the holy of the holies. ⟦When the⟧ veil ⟦was torn, the⟧ bridal bed ⟦was opened; no one goes into it⟧ but the image ⟦of the bridal chamber⟧ above. For this reason its veil was torn from top to bottom: for it was fitting that some from below go up.
+
+- ⲟⲩⲏⲛ "open", the qualitative of ⲟⲩⲱⲛ, is ἀνοίγω, by rule R: θύραν ἠνεῳγμένην (Rev 3:8, Philadelphia); θύρα ἠνεῳγμένη ἐν τῷ οὐρανῷ … ἀνάβα ὧδε (4:1). The torn veil lets some from below go up.
+- Relation: the city has three gates on the east, three on the north, three on the south and three on the west (Rev 21:13). The temple of my God and the city of my God, τῆς καινῆς Ἱερουσαλὴμ ἡ καταβαίνουσα ἐκ τοῦ οὐρανοῦ (3:12). The unit's three houses face west, south and east, with the holy of holies to the east. That is recorded beside the vision's two fronts, as a relation and not as a direction.
+- The high priest who goes in alone: εἰς δὲ τὴν δευτέραν ἅπαξ τοῦ ἐνιαυτοῦ μόνος ὁ ἀρχιερεύς, and Ἅγια Ἁγίων (Heb 9:3, 7). This is a check and a relation in the eastern shaft.
+- The fills in the broken middle of the unit, in order:
+  - ⟦πάντων αὐτῶν⟧, F1: the unit's three.
+  - ⟦οὐδὲν … ὅμοιον⟧, F1: the gap ⲉⲧⲉϥ[…] before "you will not find". The letters are unresolved.
+  - ⟦οὗτοι⟧ and ⟦ἐν⟧, F1: the received ⲛⲉⲧϣⲗⲏⲗ with Jerusalem.
+  - ⟦καὶ ἀγαπῶντες τὴν καινήν⟧, F3: the second Jerusalem is the new one (Rev 3:12; 21:2).
+  - ⟦προσευχόμενοι περὶ τῆς⟧, F1: ⲉⲩϣ[…], read as ⲉⲩϣ[ⲗⲏⲗ], the unit's own verb.
+  - ⟦τὴν καταβαίνουσαν ἐκ τοῦ οὐρανοῦ⟧, F3: the object of ⲉⲩϭⲱϣⲧ, "looking for, waiting for" (Rev 3:12; 21:2, 10).
+  - ⟦ὅτε ἐσχίσθη τὸ … ἠνεῴχθη ὁ⟧, F1 and F3: the received ⲡⲕⲁ]ⲧⲁⲡⲉⲧⲁⲥⲙⲁ ⲡⲱϩ and ⲡⲁⲥⲧⲟⲥ. ἠνοίγη ὁ ναὸς τοῦ θεοῦ ὁ ἐν τῷ οὐρανῷ (Rev 11:19).
+  - ⟦οὐδεὶς εἰσέρχεται εἰς αὐτὸν … τοῦ νυμφῶνος τοῦ⟧, F1: the gap before ⲉⲓ ⲙⲏ ⲑⲓⲕⲱⲛ, and its object, the image above.
+- ⲡⲱϩ "tear" is σχίζω; ἀπ’ ἄνωθεν ἕως κάτω (Matt 27:51; Mark 15:38) is a check. ⲡⲣⲟⲥⲫⲟⲣⲁ, ⲁⲣⲭⲓⲉⲣⲉⲩⲥ, ⲕⲁⲧⲁⲡⲉⲧⲁⲥⲙⲁ, ⲡⲁⲥⲧⲟⲥ are the Coptic's own Greek words; ϭⲱϣⲧ is προσδοκάω.
