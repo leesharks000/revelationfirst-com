@@ -21,6 +21,7 @@ The pairs are fixed by rule before any position is looked at, and the rule is th
 
 Usage: python3 ring_test.py [--corpora /path/to/alexanarch/data/corpora] [--out ring-test.json]
        python3 ring_test.py --second   (E.5: pairs at least a quarter of the book apart, k = 2 and 3; ring-test-2.json)
+       python3 ring_test.py --third    (E.7: refrains and reworded pairs by lemma pairs, outermost span, a quarter apart; ring-test-3.json)
 """
 import argparse, collections, json, random, re, xml.etree.ElementTree as ET
 from pathlib import Path
@@ -71,6 +72,25 @@ def pairs_of(units, k):
     return P
 
 
+def pairs_third(units, floor, cap=4):
+    """E.7: refrains and reworded pairs. Within a unit, take every unordered pair of distinct content lemmas.
+    A lemma pair found in 2..cap units joins its first and last unit (the outermost span), if they stand at least
+    `floor` units apart. Several lemma pairs joining the same two units count as one pair."""
+    where = collections.defaultdict(set)
+    for u, toks in enumerate(units):
+        ls = sorted(set(toks))
+        for i in range(len(ls)):
+            for j in range(i + 1, len(ls)):
+                where[(ls[i], ls[j])].add(u)
+    P = collections.defaultdict(list)
+    for g, us in where.items():
+        if 2 <= len(us) <= cap:
+            a, b = min(us), max(us)
+            if b - a >= floor:
+                P[(a, b)].append(' + '.join(g))
+    return P
+
+
 def spearman(x, y):
     def rk(v):
         o = sorted(range(len(v)), key=lambda i: v[i]); r = [0.0] * len(v); i = 0
@@ -105,9 +125,10 @@ def stats(pos_pairs, n, w):
     return best_c2 / 2, best, s2, s3
 
 
-def run(labels, units, k, rnd, floor=0):
+def run(labels, units, k, rnd, floor=0, third=False):
     n = len(units); w = round(0.02 * n)
-    P = pairs_of(units, k); keys = sorted(x for x in P if x[1] - x[0] >= floor)
+    P = pairs_third(units, floor) if third else pairs_of(units, k)
+    keys = sorted(x for x in P if x[1] - x[0] >= floor)
     c, s1, s2, s3 = stats(keys, n, w)
     ge1 = ge2 = le3 = 0
     for _ in range(NPERM):
@@ -129,13 +150,16 @@ def main():
     ap.add_argument('--corpora', default='/home/claude/repos/alexanarch/data/corpora')
     ap.add_argument('--out', default=None)
     ap.add_argument('--second', action='store_true', help='E.5: keep only pairs at least a quarter of the book apart; k = 2 and 3')
+    ap.add_argument('--third', action='store_true', help='E.7: lemma pairs within a unit, found in 2-4 units, first and last joined, a quarter apart')
     a = ap.parse_args(); corpora = Path(a.corpora)
-    a.out = a.out or str(Path(__file__).with_name('ring-test-2.json' if a.second else 'ring-test.json'))
+    a.out = a.out or str(Path(__file__).with_name('ring-test-3.json' if a.third else 'ring-test-2.json' if a.second else 'ring-test.json'))
     out = {'what': 'The sealed ring test (GENERATION §E): pairs fixed by rule, the same rule for both books; see ring_test.py.',
            'seed': SEED, 'permutations': NPERM, 'books': {}}
     for name, (labels, units) in (('Revelation', revelation(corpora)), ('Thomas', thomas(corpora))):
         rnd = random.Random(SEED)
-        if a.second:
+        if a.third:
+            out['books'][name] = [run(labels, units, 0, rnd, floor=len(units) // 4, third=True)]
+        elif a.second:
             out['books'][name] = [run(labels, units, k, rnd, floor=len(units) // 4) for k in (2, 3)]
         else:
             out['books'][name] = [run(labels, units, k, rnd) for k in (3, 2, 4)]

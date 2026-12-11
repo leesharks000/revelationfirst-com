@@ -1240,6 +1240,14 @@ By the criteria of E.1 nothing counts. Under this rule neither book shows a fold
 - **Revelation's far pairs nest more than a shuffled order allows** (p 0.043 and 0.030), but the correlation stays positive, so by E.1 it is not a ring. At k = 3 the best axis (206, 12:13) stands inside the window of 12:9; its count is ordinary (p 0.61).
 - **Standing.** Two sealed tests, declared before their runs, do not confirm a ring in either book at p < 0.05. The second leans toward both readings: Thomas's fold at its hinge, Revelation's pairs drawn inward. The reading of §§A and D stands as a reading. A rule that admits the refrains (said more than twice) and the reworded pairs is the next instrument; it is declared before it is run, at the author's word.
 
+**E.7 The third sealed test, declared before its run.** At Lee's word (16:59, "lets proceed through"). It answers the second and third items of E.4: refrains and reworded pairs. Units, tokens, statistics, window, null and criteria as E.1.
+- **Pairs.** Within each unit, every unordered pair of two different content lemmas, in any order and form: ἀνοίγω with οὐρανός, whether θύρα ἠνεῳγμένη ἐν τῷ οὐρανῷ or τὸν οὐρανὸν ἠνεῳγμένον.
+- **Refrains.** A lemma pair found in two to four units joins its first and its last unit: the outermost span, as a ring pairs its outermost members.
+- **Floor.** The two units stand at least a quarter of the book apart (Revelation 101 verses, Thomas 28 sayings), as E.5.
+- **One pair per span.** Several lemma pairs joining the same two units count once.
+
+**E.8 Results of the third test.** Pending the run.
+
 ## Next
 
 The generation becomes the body of the Thomas sayings-source paper (the author's object of 2026-12-05 13:51), or a v1.2 of #1821, at the author's ruling.
