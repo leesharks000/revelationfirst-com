@@ -1,5 +1,5 @@
 {
-  "source_hashes": 55,
+  "source_hashes": 57,
   "block_partition": "all nonblank lines in the declared body scope, exactly once",
   "gospel_matchings": [
     [
@@ -47,11 +47,17 @@
   },
   "paired_accounts_required_and_present": 95,
   "two_sided_cards": [
+    "TM-03",
     "TM-10",
     "TM-11",
     "TM-12",
     "TM-13",
     "TM-17",
+    "TM-30",
+    "TM-31",
+    "TM-32",
+    "TM-33",
+    "TM-34",
     "TM-78",
     "TM-79",
     "TM-80",
@@ -98,11 +104,6 @@
     "TM-27",
     "TM-28",
     "TM-29",
-    "TM-30",
-    "TM-31",
-    "TM-32",
-    "TM-33",
-    "TM-34",
     "TM-35",
     "TM-36",
     "TM-37",
@@ -120,7 +121,7 @@
   ],
   "open_steps_by_side": {
     "vision": 95,
-    "received": 23
+    "received": 29
   },
   "inferential_rule_checks": {
     "kind": "synthetic rule checks, not historical experiments",

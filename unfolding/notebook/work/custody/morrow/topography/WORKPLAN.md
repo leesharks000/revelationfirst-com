@@ -4,6 +4,8 @@
 
 The draft is the Morrow layer's machinery (custody notebook §5.19el). §§9–10 are on the two-sided grid: both accounts stated, each with its coded grounds and what it owes, the transition as X → Y. Next, section by section: §§5–8, §§1–4, §§11–13, the coda and the appendix. Each section's Morrow v0.2 entries fold into its cards as it moves. The 30 templated cards (TM-19–48, §§1.1–4.6) get real transitions when their sections move. The eastern letters are traced by reading against the whole of Revelation (EAST-TRACE, CR 5.19em–5.19es), and §9.8 now stands on the trace. The Pauline letters beyond Galatians are traced too (PAUL-TRACE, CR 5.19eu–5.19fe), and §9.8 stands on both traces. The contrast is now measured at the traces' grain (CR 5.19fg): the fronts do not differ, and §9.8 records the clause's owed correction.
 
+§2 (CR 5.19fn): the Thomas paragraphs 2.6–2.11 moved (TM-30, TM-31, TM-03, TM-32, TM-33, TM-34), standing on the generation re-pinned whole, with its second reading (§B) and the arrangement study (§A); Be Passersby (#1821 v1.1) and BODY-MAP are new sources. 2.8's "most direct there is" owes its comparative half against the traces; 2.11's step is a genre step, the order of Thomas and the Synoptics staying unassigned by Lee's ruling of 1 December. Next: §§5–8 and the Gospel mappings (John, Matthew; Mark and Luke to be made).
+
 §10 (CR 5.19et): twelve cards moved. Two of the vision's sentences are owed corrections the cards record plainly. At 10.6, Tacitus carries four of Josephus's signs and the oracle, not all of them. At 10.12, Vaticanus and Alexandrinus run the east before Paul, but Sinaiticus does not.
 
 ## v0.5 checkpoint

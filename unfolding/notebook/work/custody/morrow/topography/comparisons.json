@@ -16,12 +16,93 @@
     "comparison_needle": "## 5. The genre"
   },
   "TM-03": {
-    "question": "Which account explains the located Thomas/Revelation transformations and residue?",
-    "proposal": "The generation supplies a full-unit reading ledger, with checked, weak and unlocated units kept distinct; reading direction is separately argued.",
-    "received": "The Synoptic or common-tradition account owes a unit-level explanation of the registered surplus and configurations. Dating or classifying Thomas does not by itself answer those relations or exclude its use of Revelation.",
-    "unsupported_received_transition": "classification or assigned date → exclusion of a literary source",
-    "comparison_source": "thomas",
-    "comparison_needle": "4. **Where a Synoptic parallel exists"
+    "question": "Is Thomas the most direct transform of Revelation, and what does each account rest on?",
+    "proposal": "Read saying by saying against the whole book, Thomas resolves into five operations that run one way, scene to saying, future to now, above to within (2.8).",
+    "received": "Thomas is a second-century sayings collection, about 120, gnostic or encratite, made from the Synoptic Gospels or from a sayings tradition beside them, its order a chain of catchwords. Revelation, about 95, has no place in its making; Thomas is the Gospel without apocalyptic.",
+    "unsupported_received_transition": "a classification and an assigned date → which text is read against which",
+    "comparison_source": "passersby",
+    "comparison_needle": "## 1. The received account, in full",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "R",
+        "GENERATION (CR 5.19ea–5.19ek and after): all 115 units read in order against Revelation whole, each with its innocent reading, loci, operation and remainder"
+      ],
+      [
+        "R",
+        "GENERATION §B (CR 5.19fm): the twenty-nine read again; 88 with an operation, 22 weak, 5 none (36 on the garment axis, 45, 55, 66, 74)"
+      ],
+      [
+        "T",
+        "every first-class locus checked in Nestle 1904"
+      ],
+      [
+        "V",
+        "NHC II at the seat (Coptic SCRIPTORIUM), reopened at each unit read again"
+      ],
+      [
+        "R",
+        "the Synoptic surplus (point 4): where a parallel exists, Thomas's surplus over it is Revelation's, at fifteen units (16, 21, 30, 32, 40, 41, 47, 48, 61, 63, 68, 71, 78, 86, 107); τόξον once in the New Testament, at Rev 6:2 (47)"
+      ],
+      [
+        "R",
+        "whole units generated inside Thomas: the Laodicea letter set out across the book, all nine verses; the Thyatira letter held whole in 61"
+      ],
+      [
+        "R",
+        "GENERATION §A (CR 5.19fl): the outer five doublet pairs form a ring turning on 60–61, where the lamb and the Thyatira letter stand; Revelation ties its own verse-middle (12:5) to that letter by the rod-of-iron line"
+      ],
+      [
+        "I-x",
+        "order over the 86: rho 0.15 (first locus), 0.13 (median); the first sixth carries chapters 19–22 (28 loci) with 1–3 (18)"
+      ],
+      [
+        "L",
+        "Lee, 2026-12-05 13:45: \"a clean one genre step transform from revelation\"; 2026-12-11 13:48: \"thomas is the first and closest rev transform and co constitutive of it as a book\""
+      ]
+    ],
+    "vision_owes": "Four checks the file names: a blind second reader over the 88 and the 22; a sealed ring test, with the doublet list fixed from the Coptic by rule; the Synoptic surplus run as a sealed rule over every Synoptic-shared saying; the Greek papyri at the sayings they preserve. And the comparative half of \"most direct there is\": the traces read the letters at verse grain (east 660 of 735 verses, Paul 1,657 of 2,031 inside recomposed units); the same measure of closeness is owed for Thomas before it is set above them. \"Co-constitutive of it as a book\" (13:48) is Lee's claim; its ground is begun at the hinge (§A), and owed.",
+    "received_full": "Thomas survives whole in one Coptic copy (NHC II), with Greek fragments in three Oxyrhynchus papyri dated about 130–250. It is dated about 120 (Ehrman, DeConick), or in its core to the first century by the independence school. It was made from the Synoptics (Gathercole, Goodacre, who find Synoptic redaction in its forms), or from a sayings tradition beside them, or grew from an apocalyptic Kernel of 30–50 by accretion (DeConick). Its order is a chain of catchwords. Its interior is Middle Platonist. Revelation, about 95, has no place in its making; Thomas is the Gospel without apocalyptic.",
+    "received_stands_on": [
+      [
+        "M",
+        "the papyri and their dates, from the literature (#1821 §1.1)"
+      ],
+      [
+        "N",
+        "about 120, inferred from what Thomas is thought to know (#1821 §1.2)"
+      ],
+      [
+        "R",
+        "Synoptic redaction found in Thomas's forms (Gathercole, Goodacre), a reading with criteria"
+      ],
+      [
+        "H",
+        "a sayings tradition, or a Kernel of 30–50, with no extant witness"
+      ],
+      [
+        "R",
+        "catchwords for the order, not tested at the seat"
+      ],
+      [
+        "N",
+        "Revelation about 95 (R1) (coded V · N at its row)"
+      ],
+      [
+        "N",
+        "no relation to Revelation, stated by not being asked"
+      ]
+    ],
+    "received_rows": [
+      "R13",
+      "R1",
+      "R5"
+    ],
+    "received_owes": "A reading of Thomas against Revelation whole, at the grain at which it is read against the Synoptics; an account of the fifteen units whose surplus over the Synoptic parallel is Revelation's; an account of the Laodicea letter set out across the book and the Thyatira letter held whole; and an account of a ring of doublets across a hundred sayings, which catchwords, joining neighbours, do not give.",
+    "standing": {
+      "vision": "R · T · V · I-x · L",
+      "received": "M · N · R · H · V"
+    }
   },
   "TM-04": {
     "question": "What does the Philo parallel license about literary uptake?",
@@ -481,49 +562,324 @@
     "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
   },
   "TM-30": {
-    "question": "The centre-to-book identification — what does each account establish?",
-    "proposal": "The identification has several locatable grounds that can be assessed together.",
-    "received": "The usual theological naming of the figure does not alone establish its literary position or exclude the book as its garment.",
-    "unsupported_received_transition": "The usual theological naming of the figure does not alone establish its literary position or exclude the book as its garment.",
-    "comparison_source": "epistles",
-    "comparison_needle": "## 5. The genre",
-    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+    "question": "Which book stands at the centre the vision describes?",
+    "proposal": "Revelation fills the centre it describes: the figure in the midst is the book's subject, and the book is his garment (2.6).",
+    "received": "Revelation stands last, as the book of the end. Its figure in the midst is Christ, a Danielic son of man in priestly dress; where a second-century reader arranges the Gospels on the four creatures, the centre is the Word (Irenaeus).",
+    "unsupported_received_transition": "the order of a canon list → the place of a book in the making of the others",
+    "comparison_source": "irenaeus-harvey2",
+    "comparison_needle": "ἔδωκεν ἡμῖν τετράμορφον τὸ εὐαγγέλιον",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "T",
+        "1:13 ποδήρη, once in the New Testament, on the figure in the midst of the seven; 1:20, the seven read as the churches; 4:6 and 5:6, the four and the Lamb ἐν μέσῳ"
+      ],
+      [
+        "R",
+        "#1839 §5 (the genre): the book commissioned as writing, ὃ βλέπεις γράψον εἰς βιβλίον (1:11)"
+      ],
+      [
+        "R",
+        "#1758 §9: Philo's Logos in the midst, the high priest's robe as the cosmos worn"
+      ],
+      [
+        "R",
+        "GENERATION §A (CR 5.19fl): the sayings set under the book turn on 60–61, where the Thyatira letter, the one letter spoken by ὁ Υἱὸς τοῦ Θεοῦ (2:18), is held whole"
+      ],
+      [
+        "V",
+        "Irenaeus, Haer. III.11.8, at the seat: the Word ὁ καθήμενος ἐπὶ τῶν Χερουβίμ gave τετράμορφον τὸ εὐαγγέλιον; the four faces are images of the Son's dispensation. The four at the corners agree with the frame of custody §5.14; the centre differs"
+      ],
+      [
+        "L",
+        "Lee, 2026-12-08 21:51: \"keep the four gospels at the corners and keep thomas in the center with revelation. revelation is the garment. thomas is the son\""
+      ]
+    ],
+    "vision_owes": "The step from the figure to the book. Irenaeus, the nearest reader who arranges the books on Revelation's four, puts the Word at the centre and no book there. The vision's step is the garment (the book as the figure's robe, 2.6–2.7); it is argued through Philo's robe and the commission to write, and it is owed as a step, with Irenaeus's centre stated beside it.",
+    "received_full": "Revelation is the last book of the New Testament and the book of the end, written about 95 (R1). The one like a son of man is Daniel's (7:13), and his long robe is the priest's, a background image each writer draws for himself (R21). The order of a canon list carries no doctrine (R19). Where a second-century reader arranges the Gospels on Revelation's four creatures, he sets the Word at the centre: Irenaeus, Haer. III.11.8.",
+    "received_stands_on": [
+      [
+        "V",
+        "Dan 7:13 and the priestly ποδήρης (Exod 28:4; Zech 3:4–5; Ezek 9:2 LXX), the antecedents"
+      ],
+      [
+        "V",
+        "Irenaeus, Haer. III.11.8, read at the seat"
+      ],
+      [
+        "N",
+        "Revelation about 95, on one sentence of Irenaeus (R1) (coded V · N at its row)"
+      ],
+      [
+        "N",
+        "the canon's last place read as the book's nature, while the order of a canon list is held to carry no doctrine (R19)"
+      ]
+    ],
+    "received_rows": [
+      "R1",
+      "R19",
+      "R21"
+    ],
+    "received_owes": "A reason the book's last place in the canon should describe its role, when the order of a canon list is held to carry no doctrine (R19); and, granting Irenaeus's four Gospels at the four faces, an account of what sits between the Word and the four as the book that shows him in the midst.",
+    "standing": {
+      "vision": "T · R · V · L",
+      "received": "V · N"
+    }
   },
   "TM-31": {
-    "question": "Garment and son: where the metaphor is argued — what does each account establish?",
-    "proposal": "The relation rests on registered passages rather than the binding alone.",
-    "received": "A gnostic/encratite filing of Thomas supplies no refutation of the garment-axis reading or of a relation to Revelation.",
-    "unsupported_received_transition": "A gnostic/encratite filing of Thomas supplies no refutation of the garment-axis reading or of a relation to Revelation.",
-    "comparison_source": "thomas",
-    "comparison_needle": "## The whole",
-    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+    "question": "What stands under \"Revelation is the garment; Thomas is the son\"?",
+    "proposal": "Revelation clothes and Thomas strips, on one map facing opposite ways; and Thomas's own arrangement turns on the son revealed (2.7).",
+    "received": "Thomas's stripping is baptismal or encratite: the return to Adam and Eve, naked and not ashamed before the fall (Gen 2:25). Revelation's white garments are its own imagery of purity and victory. The two books share a stock of images and say nothing to each other.",
+    "unsupported_received_transition": "a Genesis background for one clause → no relation to the book that holds the rest of the coordinates",
+    "comparison_source": "body-map",
+    "comparison_needle": "## 3. The garment axis",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "L",
+        "Lee, 2026-12-08 21:51: \"revelation is the garment. thomas is the son\""
+      ],
+      [
+        "R",
+        "BODY-MAP §3 (by reading): garment, nakedness, shame, the thief, the watch, the feet, kings and μεγιστᾶνες, shared, with opposite valence; 21 ↔ 3:3–5 and 16:15; 37 ↔ 3:17–18 and 1:13–18; 78 ↔ 6:15, 17:4, 18:16, 23"
+      ],
+      [
+        "R",
+        "BODY-MAP §5.3: the generation builds Revelation's body without its vesture"
+      ],
+      [
+        "T",
+        "ποδήρη (1:13); white garments to the conqueror (3:5); robes to the slain (6:11); linen to the bride (19:8); nakedness as shame (3:18; 16:15)"
+      ],
+      [
+        "V",
+        "NHC II, 37 at the seat: strip without shame, garments under the feet, then see the son of the living one"
+      ],
+      [
+        "R",
+        "GENERATION §A (CR 5.19fl): the hinge at 61, \"who are you?\" answered \"I am the one who comes from the undivided; I was given some of the things of my Father\" (2:28, ὡς κἀγὼ εἴληφα παρὰ τοῦ Πατρός μου)"
+      ],
+      [
+        "F",
+        "the edition's binding (0.6), which realizes the figure"
+      ]
+    ],
+    "vision_owes": "A blind second reader over the garment loci and over the hinge; and Genesis read beside the axis, since \"naked and not ashamed\" is Gen 2:25's and the axis claims only the coordinates Genesis does not supply.",
+    "received_full": "Thomas 37 is read with Thomas 21 as a baptismal stripping or an encratite return to the first humans, who were naked and not ashamed (Gen 2:25) before they were clothed in skins (3:21). Thomas belongs to second-century ascetic Christianity (R13). Revelation's garments are its own imagery of purity and victory, drawn from priestly and prophetic dress (R21). No one sets the two books side by side.",
+    "received_stands_on": [
+      [
+        "V",
+        "Gen 2:25 and 3:7, 21: naked and not ashamed, then clothed"
+      ],
+      [
+        "M",
+        "the baptismal-rite reading of 37, from the literature, not read at a seat here"
+      ],
+      [
+        "N",
+        "Thomas second-century and encratite (R13)"
+      ],
+      [
+        "N",
+        "no relation to Revelation, stated by not being asked"
+      ]
+    ],
+    "received_rows": [
+      "R13",
+      "R21"
+    ],
+    "received_owes": "Genesis supplies nakedness without shame. It does not supply the thief and the watch with the garment (21; Rev 3:3, 16:15), the clothed kings and μεγιστᾶνες who cannot know (78; Rev 6:15, 18:23), or the son seen when the garments are trodden (37; Rev 1:13–18). The received account owes the source of those, and a reason for not reading the book that holds them all.",
+    "standing": {
+      "vision": "L · R · T · V · F",
+      "received": "V · M · N"
+    }
   },
   "TM-32": {
-    "question": "The garment axis and its residue — what does each account establish?",
-    "proposal": "The reading preserves an unlocated case inside the motif rather than converting every nearby saying into confirmation.",
-    "received": "Classifying nudity as an ascetic theme does not exhaust the relational configuration or establish independence from the clothed source.",
-    "unsupported_received_transition": "Classifying nudity as an ascetic theme does not exhaust the relational configuration or establish independence from the clothed source.",
-    "comparison_source": "thomas",
-    "comparison_needle": "## The whole",
-    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+    "question": "Do the garment sayings of Thomas stand on Revelation, and is the residue kept?",
+    "proposal": "The two are a pair of bodies: Revelation clothes and Thomas strips (2.9).",
+    "received": "The garment sayings are separate: 36 is the Synoptic saying on anxiety (Matt 6:25), 37 a baptismal or encratite stripping, 21 a parable of the thief from the Synoptic stock, 78 the Synoptic question about John in the wilderness. Their likeness to Revelation's garments is the common stock.",
+    "unsupported_received_transition": "each saying assigned a separate source → no axis across them",
+    "comparison_source": "body-map",
+    "comparison_needle": "**3.0 The finding.**",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "R",
+        "BODY-MAP §3.1–3.5, by reading: 21 ↔ 3:3–5, 16:15; 37 ↔ 3:17–18, 1:13–18; 78 ↔ 17:3–4, 18:16, 23, 6:15; 105 ↔ 17:5; 64, 75, 104 ↔ 18–19, 3:20, 21:27"
+      ],
+      [
+        "T",
+        "the Revelation loci, at the seat"
+      ],
+      [
+        "V",
+        "NHC II at the seat for each saying"
+      ],
+      [
+        "R",
+        "36 kept as none (GENERATION, The whole; §B.4): no lock of its own"
+      ]
+    ],
+    "vision_owes": "Independent coding of the axis by a second reader, with Genesis 2–3 and Matthew 6:25–30 set beside it as rival sources, saying by saying.",
+    "received_full": "Thomas 36 is the Synoptic saying against anxiety about clothing (Matt 6:25–30; P.Oxy. 655 is longer). 37 is a baptismal or encratite stripping, read with Genesis 2–3. 21 joins the parable of the thief (Matt 24:43) to an image of children in a field. 78 is the question about the reed and the soft garments (Matt 11:7–8). Each has its own source, and their garments are the common stock of the period (R21).",
+    "received_stands_on": [
+      [
+        "V",
+        "Matt 6:25–30, 11:7–8, 24:43, and Gen 2–3, as texts"
+      ],
+      [
+        "N",
+        "the common stock (R21), with no seat cited for it"
+      ],
+      [
+        "N",
+        "no relation to Revelation, stated by not being asked"
+      ]
+    ],
+    "received_rows": [
+      "R13",
+      "R21"
+    ],
+    "received_owes": "Each saying is given a source. Missing is an account of why the four sources, put together, give Revelation's coordinates (the thief and the watch with the garment, nakedness and shame, the clothed kings and μεγιστᾶνες) with the valence turned.",
+    "standing": {
+      "vision": "R · T · V",
+      "received": "V · N"
+    }
   },
   "TM-33": {
-    "question": "Withheld words: a proposed transform — what does each account establish?",
-    "proposal": "The proposed operation concerns an inspectable relation across unequal details.",
-    "received": "A difference in the numbers does not by itself disprove transformation; a shared motif does not by itself establish independent tradition.",
-    "unsupported_received_transition": "A difference in the numbers does not by itself disprove transformation; a shared motif does not by itself establish independent tradition.",
+    "question": "Are Thomas's three withheld words the sealed thunders, and what does each account rest on?",
+    "proposal": "They keep one locked room: the seven thunders sealed (10:4), given as three withheld words (Thomas 13) (2.10).",
+    "received": "Thomas 13 is Thomas's version of the confession at Caesarea Philippi, rewritten to set Thomas above Peter and Matthew; the three words are a secret name or formula, and the stones are the penalty for blasphemy.",
+    "unsupported_received_transition": "a Synoptic frame for the question → the answers have no other source",
     "comparison_source": "thomas",
-    "comparison_needle": "## Prologue and 1–20",
-    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+    "comparison_needle": "**13.** Compare me",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "R",
+        "GENERATION entry 13: INVERT and INWARD; Peter's answer is the seer's mistake (19:10, 22:8–9, Ὅρα μή), Thomas's answer is the thunders (10:4, μὴ αὐτὰ γράψῃς), the spring is the Lamb's (7:17, 21:6), the fire falls (20:9)"
+      ],
+      [
+        "T",
+        "10:4, 19:10, 22:8–9, 7:17, 21:6, 20:9, at the seat"
+      ],
+      [
+        "V",
+        "NHC II 13 at the seat: ⲁⲅⲅⲉⲗⲟⲥ ⲛ̄ⲇⲓⲕⲁⲓⲟⲥ; ⲡⲏⲅⲏ; three words; fire from the stones"
+      ],
+      [
+        "V",
+        "Matt 16:15–16 at the seat: Ὑμεῖς δὲ τίνα με λέγετε εἶναι; … Σὺ εἶ ὁ Χριστὸς ὁ Υἱὸς τοῦ Θεοῦ τοῦ ζῶντος"
+      ],
+      [
+        "R",
+        "GENERATION §A: 13 at the ring's front with 108 (hidden things revealed); the question answered at the hinge, 61, in the letter of ὁ Υἱὸς τοῦ Θεοῦ (2:18)"
+      ]
+    ],
+    "vision_owes": "The three words against their rivals at their seats: the Naassenes, who quote Thomas (Ref. V.7.20), keep three great words, Καυλακαῦ, Σαυλασαῦ, Ζεησάρ (Ref. V.8.4, from Isa 28:10), and the vision owes a reason the withholding answers 10:4 rather than a sect's three names. And the difference of number (three for seven) stated as part of the transform rather than passed over.",
+    "received_full": "Thomas 13 rewrites the confession at Caesarea Philippi (Mark 8:27–30; Matt 16:13–20). Peter and Matthew give inadequate answers; Thomas, who cannot say, is taken aside and given three words, a secret name or formula, the divine name of Exod 3:14 among the proposals. The stones are the penalty for blasphemy (Lev 24:16). The scene ranks the Thomas community above those of Peter and Matthew.",
+    "received_stands_on": [
+      [
+        "V",
+        "Mark 8:27–30 and Matt 16:13–16, as texts"
+      ],
+      [
+        "M",
+        "the three words as a secret name or formula, from the literature, not read at a seat here"
+      ],
+      [
+        "V",
+        "Hippolytus, Ref. V.8.4, at the seat: the Naassenes, the sect that quotes Thomas (V.7.20), keep οἱ τρεῖς ὑπέρογκοι λόγοι, Καυλακαῦ, Σαυλασαῦ, Ζεησάρ, from Isa 28:10; a rival for the three words, read at its seat"
+      ],
+      [
+        "V",
+        "Lev 24:16, the stoning, as a text"
+      ],
+      [
+        "N",
+        "the community rivalry, inferred from the ranking"
+      ]
+    ],
+    "received_rows": [
+      "R13",
+      "R20"
+    ],
+    "received_owes": "The Synoptic scene has Peter say \"the Christ, the Son of the living God\" (Matt 16:16). It has no angel and no answer withheld, so it does not supply Peter's \"righteous angel\" or the fire that comes out of the stones. Revelation has the seer who takes the speaker's messenger for the one to be worshipped (19:10, 22:8–9), words heard and sealed (10:4), and fire from heaven on those who surround the saints (20:9). The received account owes their source.",
+    "standing": {
+      "vision": "R · T · V",
+      "received": "V · M · N"
+    }
   },
   "TM-34": {
-    "question": "A literary intermediate and a canonical replacement — what does each account establish?",
-    "proposal": "The proposed intermediate has a body of mapped relations to inspect.",
-    "received": "Acts occupying the customary intervening position does not establish that its chronology is the independent occasion of the writings.",
-    "unsupported_received_transition": "Acts occupying the customary intervening position does not establish that its chronology is the independent occasion of the writings.",
-    "comparison_source": "thomas",
-    "comparison_needle": "## The whole",
-    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+    "question": "Do the sayings stand between the vision and the told lives?",
+    "proposal": "Thomas is the step between the book and the four told lives; the first opening gives that place to the sayings, and Acts goes out of the volume (2.11).",
+    "received": "Thomas comes after the Synoptics or beside them, not between anything; the Gospels come first, Acts follows Luke as its second volume (Acts 1:1), and Revelation closes the canon.",
+    "unsupported_received_transition": "Acts 1:1's \"first book\" → Acts's place in the first volume",
+    "comparison_source": "passersby",
+    "comparison_needle": "5.6. Order.",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "R",
+        "the openings argument (GENERATION, Lee 2026-12-08 23:21): 10:4, 10:11 and 1:19 mark what the book leaves unwritten; Thomas 13 withholds where 10:4 sealed"
+      ],
+      [
+        "R",
+        "the Synoptic sayings in Thomas without frames: 77 units, with no Synoptic order kept (#1821 §5.6: rho 0.05 Matthew, 0.13 Luke, 0.05 Mark)"
+      ],
+      [
+        "R",
+        "the Synoptic surplus (GENERATION point 4): fifteen units where Thomas's surplus over the parallel is Revelation's"
+      ],
+      [
+        "L",
+        "Lee, 2026-12-01 (T11): the order of Thomas and the Synoptics stays unassigned"
+      ],
+      [
+        "R",
+        "the Acts argument, vision A.3 and 13.3, argued separately"
+      ]
+    ],
+    "vision_owes": "The step is literary. Lee's ruling of 2026-12-01 leaves the order of Thomas and the Synoptics unassigned, and 2.11 does not assign it. Owed: the Gospel mappings read against Thomas at the same grain (Matthew from #1812; John; Mark and Luke, to be made), to see whether the told lives take the sayings with their surplus or without it.",
+    "received_full": "Thomas is later than the Synoptics and drew on them (Gathercole, Goodacre), or holds a sayings line beside them (R5, the sayings source; the independence school). The four Gospels come first; Acts is Luke's second volume, addressed to the same Theophilus and naming \"the first book\" (Acts 1:1), and so follows the Gospels (R10); Revelation closes the canon. A canon's order carries no doctrine (R19).",
+    "received_stands_on": [
+      [
+        "V",
+        "Acts 1:1, τὸν μὲν πρῶτον λόγον, as a text"
+      ],
+      [
+        "R",
+        "Synoptic redaction in Thomas (Gathercole, Goodacre)"
+      ],
+      [
+        "H",
+        "the sayings source behind Matthew and Luke (R5)"
+      ],
+      [
+        "H",
+        "Acts by Luke, using sources, without the letters (R10) (coded V · H at its row)"
+      ],
+      [
+        "N",
+        "the order of a canon list carries no doctrine (R19) (coded V · N at its row)"
+      ]
+    ],
+    "received_rows": [
+      "R5",
+      "R10",
+      "R13",
+      "R19"
+    ],
+    "received_owes": "A sayings collection is the genre the received account itself needs between the told lives and their sources (R5), and has no witness for. Thomas is the extant one. The received account owes a reason why the extant sayings collection is not read in the place the hypothetical one is given.",
+    "standing": {
+      "vision": "R · L",
+      "received": "V · R · H · N"
+    }
   },
   "TM-35": {
     "question": "The sevenfold object before the Testament model — what does each account establish?",

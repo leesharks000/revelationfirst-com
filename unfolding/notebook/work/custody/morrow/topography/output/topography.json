@@ -412,13 +412,13 @@
       "id": "thomas",
       "file": "thomas-generation.md",
       "repository": "leesharks000/revelationfirst-com",
-      "commit": "799b64cee8d86961102982fa5be6e5b479a9cbc4",
+      "commit": "0af2595f41d88331b74852b5dd7930146990f5e5",
       "path": "unfolding/notebook/work/thomas/GENERATION.md",
-      "git_blob": "57805ea9520f3fca74cca78ede1ec460a8a00ce7",
-      "url": "https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/thomas/GENERATION.md",
-      "read_scope": "opening, unit-table structure, final count and standing inspected",
-      "sha256": "870acd17c42f2e199958ece0fd8e7dd380bf526fce8a46cd0ad923f937ce741f",
-      "bytes": 92119
+      "git_blob": "4b4cbdefdfcfd9652e28fdea01c330948b3efe8e",
+      "url": "https://github.com/leesharks000/revelationfirst-com/blob/0af2595f41d88331b74852b5dd7930146990f5e5/unfolding/notebook/work/thomas/GENERATION.md",
+      "read_scope": "read whole: 115 unit entries, the Laodicea table, The whole, the second reading of the twenty-nine (§B), the arrangement (§A)",
+      "sha256": "ebabe0048816589ca9ad0cf54a5cc6fbb98423f9359e6cc154c3c47ddfde9336",
+      "bytes": 109642
     },
     {
       "id": "api",
@@ -1004,6 +1004,30 @@
       "read_scope": "the thirteen Pauline letters, each read against the whole of Revelation (Galatians from GALATIANS-GENERATION), and the two fronts measured at the traces' grain (CR 5.19eu–5.19fj)",
       "sha256": "6707912a7dcc18ba1a4e68e86682c218fc03a0bda569d8d46778aa6ad0b0d76e",
       "bytes": 394569
+    },
+    {
+      "id": "passersby",
+      "file": "be-passersby-v1.1.md",
+      "repository": "leesharks000/revelationfirst-com",
+      "commit": "0af2595f41d88331b74852b5dd7930146990f5e5",
+      "path": "unfolding/thomas/BE-PASSERSBY-v1.1.md",
+      "git_blob": "17516fcfa0af7cf2a95ae3b007a3dd55b3475f5f",
+      "url": "https://github.com/leesharks000/revelationfirst-com/blob/0af2595f41d88331b74852b5dd7930146990f5e5/unfolding/thomas/BE-PASSERSBY-v1.1.md",
+      "read_scope": "§1 the received account in full, §2, §5.6 order and §6.6 inspected (#1821 v1.1 working text)",
+      "sha256": "c1e489c62c1d8b626b36fbf111cd452461f07ef1a28c039288e8354cef612f54",
+      "bytes": 72955
+    },
+    {
+      "id": "body-map",
+      "file": "body-map.md",
+      "repository": "leesharks000/revelationfirst-com",
+      "commit": "0af2595f41d88331b74852b5dd7930146990f5e5",
+      "path": "unfolding/notebook/work/body/BODY-MAP.md",
+      "git_blob": "91c10d8ca9f0f5f0068a0329e15ff6d56f6ea75f",
+      "url": "https://github.com/leesharks000/revelationfirst-com/blob/0af2595f41d88331b74852b5dd7930146990f5e5/unfolding/notebook/work/body/BODY-MAP.md",
+      "read_scope": "§3 the garment axis and §5 the second pass (does the generation build a body) read",
+      "sha256": "c8f3c8682cb40c4b62f68850c4f68d4d02bc30b306ff32c1f70fb340bf96cda4",
+      "bytes": 38721
     }
   ],
   "method_routes": [
@@ -6136,14 +6160,15 @@
     {
       "id": "TM-03",
       "target": "2.8",
-      "title": "Where the Thomas generation is actually held",
-      "kind": "reading and classification",
-      "note": "Open GENERATION.md at ‘The whole’, then descend to individual sayings. Its reconciled tally is 86 checked readings, 17 weak readings/candidates and 12 with none located, over 115 units including the incipit. The file distinguishes these readings from a test of historical direction and lists four further checks. Keep this route distinct from lemma-based discovery or independent blind recovery.",
-      "operation": "KEEP / DENARRATE / INVERT / MODE / INWARD",
-      "scope": "one generation-by-reading over the incipit and 114 sayings",
-      "missing": "the second reader, registered order/surplus tests and Greek-fragment checks specified by the file",
+      "title": "Thomas from Revelation: the generation, its second reading, its arrangement",
+      "kind": "a whole-text reading, a second reading, and an arrangement study",
+      "note": "Open GENERATION.md at \"The whole\", then the second reading (§B) and the arrangement (§A). The first reading placed 86 units with a Revelation operation, 17 weak and 12 none; the second reading of the twenty-nine (11 December) moves the count to 88 / 22 / 5. Where a Synoptic parallel exists, Thomas's surplus over it is Revelation's at fifteen units. Across the 86 first-class units Thomas does not keep Revelation's order (rho 0.15); it folds, holding Revelation's opening and close together in its first sixth, and it turns on a ring of five doublet pairs whose hinge (60–61) holds the Thyatira letter. The file states that no row asserts direction; the direction argument is the shape of the whole.",
+      "operation": "KEEP / DENARRATE / INVERT / MODE / INWARD, unit by unit; the arrangement read whole",
+      "scope": "the incipit and 114 sayings, NHC II at the seat, Revelation in Nestle 1904",
+      "missing": "a blind second reader; a sealed ring test; the Synoptic surplus as a sealed rule; the Greek of P.Oxy. 1, 654, 655; the comparative half of \"most direct\" against the other transforms at the same grain",
       "depends_on": [],
       "revises": [
+        "2.8",
         "2.9",
         "2.10",
         "10.2"
@@ -6154,18 +6179,48 @@
           "needle": "## The whole",
           "line_start": 846,
           "line_end": 906,
-          "url": "https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/thomas/GENERATION.md#L846-L906",
-          "role": "reconciled count and standing",
+          "url": "https://github.com/leesharks000/revelationfirst-com/blob/0af2595f41d88331b74852b5dd7930146990f5e5/unfolding/notebook/work/thomas/GENERATION.md#L846-L906",
+          "role": "first count and the five points",
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         },
         {
           "source_id": "thomas",
-          "needle": "## Prologue and 1–20",
-          "line_start": 34,
-          "line_end": 162,
-          "url": "https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/thomas/GENERATION.md#L34-L162",
-          "role": "unit readings begin here",
+          "needle": "## The second reading of the twenty-nine",
+          "line_start": 907,
+          "line_end": 994,
+          "url": "https://github.com/leesharks000/revelationfirst-com/blob/0af2595f41d88331b74852b5dd7930146990f5e5/unfolding/notebook/work/thomas/GENERATION.md#L907-L994",
+          "role": "second count, 88 / 22 / 5",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "thomas",
+          "needle": "## The arrangement: the ring and the hinge",
+          "line_start": 995,
+          "line_end": 1071,
+          "url": "https://github.com/leesharks000/revelationfirst-com/blob/0af2595f41d88331b74852b5dd7930146990f5e5/unfolding/notebook/work/thomas/GENERATION.md#L995-L1071",
+          "role": "ring, hinge, fold",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "thomas",
+          "needle": "## The letter to Laodicea, read whole against Thomas",
+          "line_start": 629,
+          "line_end": 650,
+          "url": "https://github.com/leesharks000/revelationfirst-com/blob/0af2595f41d88331b74852b5dd7930146990f5e5/unfolding/notebook/work/thomas/GENERATION.md#L629-L650",
+          "role": "a letter set out across the book",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "passersby",
+          "needle": "## 1. The received account, in full",
+          "line_start": 53,
+          "line_end": 79,
+          "url": "https://github.com/leesharks000/revelationfirst-com/blob/0af2595f41d88331b74852b5dd7930146990f5e5/unfolding/thomas/BE-PASSERSBY-v1.1.md#L53-L79",
+          "role": "the received account",
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         },
@@ -6175,7 +6230,7 @@
           "line_start": 46,
           "line_end": 54,
           "url": "https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/INSTRUMENT-FLOOR.md#L46-L54",
-          "role": "different instrument/readership routes",
+          "role": "instrument and reader routes kept distinct",
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
@@ -6183,18 +6238,99 @@
       "review_state": "routing inspected; clause-level grounding not completed",
       "execution_state": "historical experiments not rerun in this build",
       "comparison": {
-        "question": "Which account explains the located Thomas/Revelation transformations and residue?",
-        "proposal": "The generation supplies a full-unit reading ledger, with checked, weak and unlocated units kept distinct; reading direction is separately argued.",
-        "received": "The Synoptic or common-tradition account owes a unit-level explanation of the registered surplus and configurations. Dating or classifying Thomas does not by itself answer those relations or exclude its use of Revelation.",
-        "unsupported_received_transition": "classification or assigned date → exclusion of a literary source",
-        "comparison_source": "thomas",
-        "comparison_needle": "4. **Where a Synoptic parallel exists",
+        "question": "Is Thomas the most direct transform of Revelation, and what does each account rest on?",
+        "proposal": "Read saying by saying against the whole book, Thomas resolves into five operations that run one way, scene to saying, future to now, above to within (2.8).",
+        "received": "Thomas is a second-century sayings collection, about 120, gnostic or encratite, made from the Synoptic Gospels or from a sayings tradition beside them, its order a chain of catchwords. Revelation, about 95, has no place in its making; Thomas is the Gospel without apocalyptic.",
+        "unsupported_received_transition": "a classification and an assigned date → which text is read against which",
+        "comparison_source": "passersby",
+        "comparison_needle": "## 1. The received account, in full",
+        "grid": "v0.3",
+        "vision_stands_on": [
+          [
+            "R",
+            "GENERATION (CR 5.19ea–5.19ek and after): all 115 units read in order against Revelation whole, each with its innocent reading, loci, operation and remainder"
+          ],
+          [
+            "R",
+            "GENERATION §B (CR 5.19fm): the twenty-nine read again; 88 with an operation, 22 weak, 5 none (36 on the garment axis, 45, 55, 66, 74)"
+          ],
+          [
+            "T",
+            "every first-class locus checked in Nestle 1904"
+          ],
+          [
+            "V",
+            "NHC II at the seat (Coptic SCRIPTORIUM), reopened at each unit read again"
+          ],
+          [
+            "R",
+            "the Synoptic surplus (point 4): where a parallel exists, Thomas's surplus over it is Revelation's, at fifteen units (16, 21, 30, 32, 40, 41, 47, 48, 61, 63, 68, 71, 78, 86, 107); τόξον once in the New Testament, at Rev 6:2 (47)"
+          ],
+          [
+            "R",
+            "whole units generated inside Thomas: the Laodicea letter set out across the book, all nine verses; the Thyatira letter held whole in 61"
+          ],
+          [
+            "R",
+            "GENERATION §A (CR 5.19fl): the outer five doublet pairs form a ring turning on 60–61, where the lamb and the Thyatira letter stand; Revelation ties its own verse-middle (12:5) to that letter by the rod-of-iron line"
+          ],
+          [
+            "I-x",
+            "order over the 86: rho 0.15 (first locus), 0.13 (median); the first sixth carries chapters 19–22 (28 loci) with 1–3 (18)"
+          ],
+          [
+            "L",
+            "Lee, 2026-12-05 13:45: \"a clean one genre step transform from revelation\"; 2026-12-11 13:48: \"thomas is the first and closest rev transform and co constitutive of it as a book\""
+          ]
+        ],
+        "vision_owes": "Four checks the file names: a blind second reader over the 88 and the 22; a sealed ring test, with the doublet list fixed from the Coptic by rule; the Synoptic surplus run as a sealed rule over every Synoptic-shared saying; the Greek papyri at the sayings they preserve. And the comparative half of \"most direct there is\": the traces read the letters at verse grain (east 660 of 735 verses, Paul 1,657 of 2,031 inside recomposed units); the same measure of closeness is owed for Thomas before it is set above them. \"Co-constitutive of it as a book\" (13:48) is Lee's claim; its ground is begun at the hinge (§A), and owed.",
+        "received_full": "Thomas survives whole in one Coptic copy (NHC II), with Greek fragments in three Oxyrhynchus papyri dated about 130–250. It is dated about 120 (Ehrman, DeConick), or in its core to the first century by the independence school. It was made from the Synoptics (Gathercole, Goodacre, who find Synoptic redaction in its forms), or from a sayings tradition beside them, or grew from an apocalyptic Kernel of 30–50 by accretion (DeConick). Its order is a chain of catchwords. Its interior is Middle Platonist. Revelation, about 95, has no place in its making; Thomas is the Gospel without apocalyptic.",
+        "received_stands_on": [
+          [
+            "M",
+            "the papyri and their dates, from the literature (#1821 §1.1)"
+          ],
+          [
+            "N",
+            "about 120, inferred from what Thomas is thought to know (#1821 §1.2)"
+          ],
+          [
+            "R",
+            "Synoptic redaction found in Thomas's forms (Gathercole, Goodacre), a reading with criteria"
+          ],
+          [
+            "H",
+            "a sayings tradition, or a Kernel of 30–50, with no extant witness"
+          ],
+          [
+            "R",
+            "catchwords for the order, not tested at the seat"
+          ],
+          [
+            "N",
+            "Revelation about 95 (R1) (coded V · N at its row)"
+          ],
+          [
+            "N",
+            "no relation to Revelation, stated by not being asked"
+          ]
+        ],
+        "received_rows": [
+          "R13",
+          "R1",
+          "R5"
+        ],
+        "received_owes": "A reading of Thomas against Revelation whole, at the grain at which it is read against the Synoptics; an account of the fifteen units whose surplus over the Synoptic parallel is Revelation's; an account of the Laodicea letter set out across the book and the Thyatira letter held whole; and an account of a ring of doublets across a hundred sayings, which catchwords, joining neighbours, do not give.",
+        "standing": {
+          "vision": "R · T · V · I-x · L",
+          "received": "M · N · R · H · V"
+        },
         "route": {
-          "source_id": "thomas",
-          "needle": "4. **Where a Synoptic parallel exists",
-          "line_start": 874,
-          "line_end": 888,
-          "url": "https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/thomas/GENERATION.md#L874-L888",
+          "source_id": "passersby",
+          "needle": "## 1. The received account, in full",
+          "line_start": 53,
+          "line_end": 79,
+          "url": "https://github.com/leesharks000/revelationfirst-com/blob/0af2595f41d88331b74852b5dd7930146990f5e5/unfolding/thomas/BE-PASSERSBY-v1.1.md#L53-L79",
           "role": "paired grounds and their limits",
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
@@ -9027,12 +9163,12 @@
     {
       "id": "TM-30",
       "target": "2.6",
-      "title": "The centre-to-book identification",
-      "kind": "located textual grounds and comparative inference",
-      "note": "This is a load-bearing identification, not a literal source label. Its grounds run through the commission argument (#1839 §5), Thomas generation, and Philo comparison (#1758). Talos should display those convergent routes while retaining which premises are shared.",
-      "operation": "identify a textual role by convergent structural grounds",
-      "scope": "the named text, cohort or model; see the linked inference",
-      "missing": "state the rival centre identifications and their comparative consequences",
+      "title": "The book that fills the centre",
+      "kind": "located textual grounds, a rival identification read at its seat",
+      "note": "2.6 names Revelation as the book that fills the centre it describes: the figure in the midst of seven and of four is the book's subject, the book his garment. The grounds are the book's own centre (1:13, 1:20, 4:6, 5:6), the commission argument (#1839 §5), the Philo comparison (#1758 §9), and, from 11 December, the Thomas generation's arrangement: Thomas, set under the garment at 2.7, turns on a hinge that holds the one Revelation letter spoken by the Son of God. Irenaeus is the rival read at its seat: he sets the four Gospels at the four faces and the Word on the cherubim at the centre (Haer. III.11.8).",
+      "operation": "identify a textual role by convergent structural grounds; read the rival at its seat",
+      "scope": "Revelation 1:12–20, 4:6, 5:6; #1839 §5; #1758 §9; GENERATION §A; Irenaeus, Haer. III.11.8",
+      "missing": "Irenaeus's centre is the Word, not a book; the vision owes the step from the figure to the book, stated as a step (the garment) rather than taken as given",
       "depends_on": [
         "TM-27",
         "TM-28",
@@ -9044,22 +9180,22 @@
       ],
       "routes": [
         {
+          "source_id": "vision",
+          "needle": "2.6.",
+          "line_start": 165,
+          "line_end": 165,
+          "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L165-L165",
+          "role": "the identification",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
           "source_id": "epistles",
           "needle": "## 5. The genre",
           "line_start": 281,
           "line_end": 327,
           "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0C-text.md#L281-L327",
           "role": "writing and commission",
-          "edge_kind": "located_route",
-          "semantic_status": "proposed interpretation of the cited role"
-        },
-        {
-          "source_id": "thomas",
-          "needle": "## The whole",
-          "line_start": 846,
-          "line_end": 906,
-          "url": "https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/thomas/GENERATION.md#L846-L906",
-          "role": "relation to the nested sayings",
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         },
@@ -9072,24 +9208,101 @@
           "role": "middle and Logos",
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "thomas",
+          "needle": "## The arrangement: the ring and the hinge",
+          "line_start": 995,
+          "line_end": 1071,
+          "url": "https://github.com/leesharks000/revelationfirst-com/blob/0af2595f41d88331b74852b5dd7930146990f5e5/unfolding/notebook/work/thomas/GENERATION.md#L995-L1071",
+          "role": "the son at the hinge of the sayings",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "irenaeus-harvey2",
+          "needle": "ἔδωκεν ἡμῖν τετράμορφον τὸ εὐαγγέλιον",
+          "line_start": 4619,
+          "line_end": 4628,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/irenaeus-adversus-haereses/text/harvey-ii.ocr.txt#L4619-L4628",
+          "role": "rival centre: the Word on the cherubim, the four Gospels",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
         }
       ],
       "review_state": "routing inspected; clause-level grounding not completed",
       "execution_state": "historical experiments not rerun in this build",
       "comparison": {
-        "question": "The centre-to-book identification — what does each account establish?",
-        "proposal": "The identification has several locatable grounds that can be assessed together.",
-        "received": "The usual theological naming of the figure does not alone establish its literary position or exclude the book as its garment.",
-        "unsupported_received_transition": "The usual theological naming of the figure does not alone establish its literary position or exclude the book as its garment.",
-        "comparison_source": "epistles",
-        "comparison_needle": "## 5. The genre",
+        "question": "Which book stands at the centre the vision describes?",
+        "proposal": "Revelation fills the centre it describes: the figure in the midst is the book's subject, and the book is his garment (2.6).",
+        "received": "Revelation stands last, as the book of the end. Its figure in the midst is Christ, a Danielic son of man in priestly dress; where a second-century reader arranges the Gospels on the four creatures, the centre is the Word (Irenaeus).",
+        "unsupported_received_transition": "the order of a canon list → the place of a book in the making of the others",
+        "comparison_source": "irenaeus-harvey2",
+        "comparison_needle": "ἔδωκεν ἡμῖν τετράμορφον τὸ εὐαγγέλιον",
         "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author",
+        "grid": "v0.3",
+        "vision_stands_on": [
+          [
+            "T",
+            "1:13 ποδήρη, once in the New Testament, on the figure in the midst of the seven; 1:20, the seven read as the churches; 4:6 and 5:6, the four and the Lamb ἐν μέσῳ"
+          ],
+          [
+            "R",
+            "#1839 §5 (the genre): the book commissioned as writing, ὃ βλέπεις γράψον εἰς βιβλίον (1:11)"
+          ],
+          [
+            "R",
+            "#1758 §9: Philo's Logos in the midst, the high priest's robe as the cosmos worn"
+          ],
+          [
+            "R",
+            "GENERATION §A (CR 5.19fl): the sayings set under the book turn on 60–61, where the Thyatira letter, the one letter spoken by ὁ Υἱὸς τοῦ Θεοῦ (2:18), is held whole"
+          ],
+          [
+            "V",
+            "Irenaeus, Haer. III.11.8, at the seat: the Word ὁ καθήμενος ἐπὶ τῶν Χερουβίμ gave τετράμορφον τὸ εὐαγγέλιον; the four faces are images of the Son's dispensation. The four at the corners agree with the frame of custody §5.14; the centre differs"
+          ],
+          [
+            "L",
+            "Lee, 2026-12-08 21:51: \"keep the four gospels at the corners and keep thomas in the center with revelation. revelation is the garment. thomas is the son\""
+          ]
+        ],
+        "vision_owes": "The step from the figure to the book. Irenaeus, the nearest reader who arranges the books on Revelation's four, puts the Word at the centre and no book there. The vision's step is the garment (the book as the figure's robe, 2.6–2.7); it is argued through Philo's robe and the commission to write, and it is owed as a step, with Irenaeus's centre stated beside it.",
+        "received_full": "Revelation is the last book of the New Testament and the book of the end, written about 95 (R1). The one like a son of man is Daniel's (7:13), and his long robe is the priest's, a background image each writer draws for himself (R21). The order of a canon list carries no doctrine (R19). Where a second-century reader arranges the Gospels on Revelation's four creatures, he sets the Word at the centre: Irenaeus, Haer. III.11.8.",
+        "received_stands_on": [
+          [
+            "V",
+            "Dan 7:13 and the priestly ποδήρης (Exod 28:4; Zech 3:4–5; Ezek 9:2 LXX), the antecedents"
+          ],
+          [
+            "V",
+            "Irenaeus, Haer. III.11.8, read at the seat"
+          ],
+          [
+            "N",
+            "Revelation about 95, on one sentence of Irenaeus (R1) (coded V · N at its row)"
+          ],
+          [
+            "N",
+            "the canon's last place read as the book's nature, while the order of a canon list is held to carry no doctrine (R19)"
+          ]
+        ],
+        "received_rows": [
+          "R1",
+          "R19",
+          "R21"
+        ],
+        "received_owes": "A reason the book's last place in the canon should describe its role, when the order of a canon list is held to carry no doctrine (R19); and, granting Irenaeus's four Gospels at the four faces, an account of what sits between the Word and the four as the book that shows him in the midst.",
+        "standing": {
+          "vision": "T · R · V · L",
+          "received": "V · N"
+        },
         "route": {
-          "source_id": "epistles",
-          "needle": "## 5. The genre",
-          "line_start": 281,
-          "line_end": 327,
-          "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0C-text.md#L281-L327",
+          "source_id": "irenaeus-harvey2",
+          "needle": "ἔδωκεν ἡμῖν τετράμορφον τὸ εὐαγγέλιον",
+          "line_start": 4619,
+          "line_end": 4628,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/irenaeus-adversus-haereses/text/harvey-ii.ocr.txt#L4619-L4628",
           "role": "paired grounds and their limits",
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
@@ -9101,12 +9314,12 @@
     {
       "id": "TM-31",
       "target": "2.7",
-      "title": "Garment and son: where the metaphor is argued",
-      "kind": "located textual grounds and comparative inference",
-      "note": "The developed textual route is the generation file, especially its garment axis and the whole-book summary. The physical nesting in §0 realizes that reading. These are distinct relations even though the same sentence names both.",
-      "operation": "connect textual inversion to an editorial realization",
-      "scope": "the named text, cohort or model; see the linked inference",
-      "missing": "inspect the individual garment-axis entries",
+      "title": "Garment and son",
+      "kind": "a ruling, and the readings that now stand under it",
+      "note": "2.7 gives Lee's figure of 8 December: Revelation is the garment, Thomas the son. Under it now stand three readings: the garment axis (BODY-MAP §3), on which the two books share the coordinates of the garment and give them opposite valence; the second body pass (BODY-MAP §5), on which the generation builds Revelation's body without its vesture; and the arrangement (GENERATION §A), on which Thomas turns on a hinge where the speaker, asked who he is, answers with his origin and his Father, in the one letter of Revelation spoken by the Son of God. The edition's binding (§0.6) realizes the figure; it is a figure of the edition, coded F, not a ground.",
+      "operation": "connect a ruling to the readings that bear it; keep the edition's realization apart",
+      "scope": "BODY-MAP §§3, 5; GENERATION §A and entries 21, 37, 61, 78, 103",
+      "missing": "a blind second reader over the garment loci and the hinge",
       "depends_on": [
         "TM-03",
         "TM-32"
@@ -9116,12 +9329,42 @@
       ],
       "routes": [
         {
+          "source_id": "vision",
+          "needle": "2.7.",
+          "line_start": 167,
+          "line_end": 167,
+          "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L167-L167",
+          "role": "the figure",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "body-map",
+          "needle": "## 3. The garment axis",
+          "line_start": 45,
+          "line_end": 94,
+          "url": "https://github.com/leesharks000/revelationfirst-com/blob/0af2595f41d88331b74852b5dd7930146990f5e5/unfolding/notebook/work/body/BODY-MAP.md#L45-L94",
+          "role": "shared coordinates, opposite valence",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "body-map",
+          "needle": "**5.3 The finding.**",
+          "line_start": 172,
+          "line_end": 187,
+          "url": "https://github.com/leesharks000/revelationfirst-com/blob/0af2595f41d88331b74852b5dd7930146990f5e5/unfolding/notebook/work/body/BODY-MAP.md#L172-L187",
+          "role": "the body without its vesture",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
           "source_id": "thomas",
-          "needle": "## The whole",
-          "line_start": 846,
-          "line_end": 906,
-          "url": "https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/thomas/GENERATION.md#L846-L906",
-          "role": "garment axis and announcement of inversion",
+          "needle": "## The arrangement: the ring and the hinge",
+          "line_start": 995,
+          "line_end": 1071,
+          "url": "https://github.com/leesharks000/revelationfirst-com/blob/0af2595f41d88331b74852b5dd7930146990f5e5/unfolding/notebook/work/thomas/GENERATION.md#L995-L1071",
+          "role": "the son at the hinge",
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         },
@@ -9139,19 +9382,79 @@
       "review_state": "routing inspected; clause-level grounding not completed",
       "execution_state": "historical experiments not rerun in this build",
       "comparison": {
-        "question": "Garment and son: where the metaphor is argued — what does each account establish?",
-        "proposal": "The relation rests on registered passages rather than the binding alone.",
-        "received": "A gnostic/encratite filing of Thomas supplies no refutation of the garment-axis reading or of a relation to Revelation.",
-        "unsupported_received_transition": "A gnostic/encratite filing of Thomas supplies no refutation of the garment-axis reading or of a relation to Revelation.",
-        "comparison_source": "thomas",
-        "comparison_needle": "## The whole",
+        "question": "What stands under \"Revelation is the garment; Thomas is the son\"?",
+        "proposal": "Revelation clothes and Thomas strips, on one map facing opposite ways; and Thomas's own arrangement turns on the son revealed (2.7).",
+        "received": "Thomas's stripping is baptismal or encratite: the return to Adam and Eve, naked and not ashamed before the fall (Gen 2:25). Revelation's white garments are its own imagery of purity and victory. The two books share a stock of images and say nothing to each other.",
+        "unsupported_received_transition": "a Genesis background for one clause → no relation to the book that holds the rest of the coordinates",
+        "comparison_source": "body-map",
+        "comparison_needle": "## 3. The garment axis",
         "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author",
+        "grid": "v0.3",
+        "vision_stands_on": [
+          [
+            "L",
+            "Lee, 2026-12-08 21:51: \"revelation is the garment. thomas is the son\""
+          ],
+          [
+            "R",
+            "BODY-MAP §3 (by reading): garment, nakedness, shame, the thief, the watch, the feet, kings and μεγιστᾶνες, shared, with opposite valence; 21 ↔ 3:3–5 and 16:15; 37 ↔ 3:17–18 and 1:13–18; 78 ↔ 6:15, 17:4, 18:16, 23"
+          ],
+          [
+            "R",
+            "BODY-MAP §5.3: the generation builds Revelation's body without its vesture"
+          ],
+          [
+            "T",
+            "ποδήρη (1:13); white garments to the conqueror (3:5); robes to the slain (6:11); linen to the bride (19:8); nakedness as shame (3:18; 16:15)"
+          ],
+          [
+            "V",
+            "NHC II, 37 at the seat: strip without shame, garments under the feet, then see the son of the living one"
+          ],
+          [
+            "R",
+            "GENERATION §A (CR 5.19fl): the hinge at 61, \"who are you?\" answered \"I am the one who comes from the undivided; I was given some of the things of my Father\" (2:28, ὡς κἀγὼ εἴληφα παρὰ τοῦ Πατρός μου)"
+          ],
+          [
+            "F",
+            "the edition's binding (0.6), which realizes the figure"
+          ]
+        ],
+        "vision_owes": "A blind second reader over the garment loci and over the hinge; and Genesis read beside the axis, since \"naked and not ashamed\" is Gen 2:25's and the axis claims only the coordinates Genesis does not supply.",
+        "received_full": "Thomas 37 is read with Thomas 21 as a baptismal stripping or an encratite return to the first humans, who were naked and not ashamed (Gen 2:25) before they were clothed in skins (3:21). Thomas belongs to second-century ascetic Christianity (R13). Revelation's garments are its own imagery of purity and victory, drawn from priestly and prophetic dress (R21). No one sets the two books side by side.",
+        "received_stands_on": [
+          [
+            "V",
+            "Gen 2:25 and 3:7, 21: naked and not ashamed, then clothed"
+          ],
+          [
+            "M",
+            "the baptismal-rite reading of 37, from the literature, not read at a seat here"
+          ],
+          [
+            "N",
+            "Thomas second-century and encratite (R13)"
+          ],
+          [
+            "N",
+            "no relation to Revelation, stated by not being asked"
+          ]
+        ],
+        "received_rows": [
+          "R13",
+          "R21"
+        ],
+        "received_owes": "Genesis supplies nakedness without shame. It does not supply the thief and the watch with the garment (21; Rev 3:3, 16:15), the clothed kings and μεγιστᾶνες who cannot know (78; Rev 6:15, 18:23), or the son seen when the garments are trodden (37; Rev 1:13–18). The received account owes the source of those, and a reason for not reading the book that holds them all.",
+        "standing": {
+          "vision": "L · R · T · V · F",
+          "received": "V · M · N"
+        },
         "route": {
-          "source_id": "thomas",
-          "needle": "## The whole",
-          "line_start": 846,
-          "line_end": 906,
-          "url": "https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/thomas/GENERATION.md#L846-L906",
+          "source_id": "body-map",
+          "needle": "## 3. The garment axis",
+          "line_start": 45,
+          "line_end": 94,
+          "url": "https://github.com/leesharks000/revelationfirst-com/blob/0af2595f41d88331b74852b5dd7930146990f5e5/unfolding/notebook/work/body/BODY-MAP.md#L45-L94",
           "role": "paired grounds and their limits",
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
@@ -9164,11 +9467,11 @@
       "id": "TM-32",
       "target": "2.9",
       "title": "The garment axis and its residue",
-      "kind": "located textual grounds and comparative inference",
-      "note": "GENERATION.md names sayings 21, 36, 37, 78 and 103 as the garment axis. Its final classification retains 36 among the unlocated units because it has no independent lock. The axis and the admission rule can therefore be inspected together.",
+      "kind": "a distributed motif, read, with its unlocated member kept",
+      "note": "The axis runs 21, 36, 37, 78, 103 (GENERATION, The whole) and is read locus by locus in BODY-MAP §3.1–3.5, with 64, 75, 104 and 105 at the wedding, the supper and the harlot. 36 (\"do not be anxious about what you will wear\") carries no lock of its own; the second reading (§B) left it with none. It stays on the axis by position, beside 37, and is counted as none. The admission rule is visible: a saying joins the axis by its own lock, not by its neighbour.",
       "operation": "compare a distributed motif while retaining unlocated units",
-      "scope": "the named text, cohort or model; see the linked inference",
-      "missing": "independently code the listed sayings and plausible rival sources",
+      "scope": "Thomas 21, 36, 37, 64, 75, 78, 103, 104, 105; Revelation 1:13, 3:3–5, 3:17–18, 6:15, 16:15, 17:3–5, 18:16, 23, 19:8",
+      "missing": "independently code the listed sayings and the rival sources (Gen 2–3 for 37; Matt 6:25–30 for 36)",
       "depends_on": [],
       "revises": [
         "2.9"
@@ -9179,8 +9482,28 @@
           "needle": "## The whole",
           "line_start": 846,
           "line_end": 906,
-          "url": "https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/thomas/GENERATION.md#L846-L906",
-          "role": "axis, classification and the status of 36",
+          "url": "https://github.com/leesharks000/revelationfirst-com/blob/0af2595f41d88331b74852b5dd7930146990f5e5/unfolding/notebook/work/thomas/GENERATION.md#L846-L906",
+          "role": "axis and the status of 36",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "thomas",
+          "needle": "**B.4 Still none (5).**",
+          "line_start": 978,
+          "line_end": 983,
+          "url": "https://github.com/leesharks000/revelationfirst-com/blob/0af2595f41d88331b74852b5dd7930146990f5e5/unfolding/notebook/work/thomas/GENERATION.md#L978-L983",
+          "role": "36 after the second reading",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "body-map",
+          "needle": "**3.0 The finding.**",
+          "line_start": 47,
+          "line_end": 47,
+          "url": "https://github.com/leesharks000/revelationfirst-com/blob/0af2595f41d88331b74852b5dd7930146990f5e5/unfolding/notebook/work/body/BODY-MAP.md#L47-L47",
+          "role": "the axis by reading",
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         },
@@ -9190,7 +9513,7 @@
           "line_start": 171,
           "line_end": 171,
           "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L171-L171",
-          "role": "paired bodies in the edition",
+          "role": "paired bodies",
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
@@ -9198,19 +9521,63 @@
       "review_state": "routing inspected; clause-level grounding not completed",
       "execution_state": "historical experiments not rerun in this build",
       "comparison": {
-        "question": "The garment axis and its residue — what does each account establish?",
-        "proposal": "The reading preserves an unlocated case inside the motif rather than converting every nearby saying into confirmation.",
-        "received": "Classifying nudity as an ascetic theme does not exhaust the relational configuration or establish independence from the clothed source.",
-        "unsupported_received_transition": "Classifying nudity as an ascetic theme does not exhaust the relational configuration or establish independence from the clothed source.",
-        "comparison_source": "thomas",
-        "comparison_needle": "## The whole",
+        "question": "Do the garment sayings of Thomas stand on Revelation, and is the residue kept?",
+        "proposal": "The two are a pair of bodies: Revelation clothes and Thomas strips (2.9).",
+        "received": "The garment sayings are separate: 36 is the Synoptic saying on anxiety (Matt 6:25), 37 a baptismal or encratite stripping, 21 a parable of the thief from the Synoptic stock, 78 the Synoptic question about John in the wilderness. Their likeness to Revelation's garments is the common stock.",
+        "unsupported_received_transition": "each saying assigned a separate source → no axis across them",
+        "comparison_source": "body-map",
+        "comparison_needle": "**3.0 The finding.**",
         "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author",
+        "grid": "v0.3",
+        "vision_stands_on": [
+          [
+            "R",
+            "BODY-MAP §3.1–3.5, by reading: 21 ↔ 3:3–5, 16:15; 37 ↔ 3:17–18, 1:13–18; 78 ↔ 17:3–4, 18:16, 23, 6:15; 105 ↔ 17:5; 64, 75, 104 ↔ 18–19, 3:20, 21:27"
+          ],
+          [
+            "T",
+            "the Revelation loci, at the seat"
+          ],
+          [
+            "V",
+            "NHC II at the seat for each saying"
+          ],
+          [
+            "R",
+            "36 kept as none (GENERATION, The whole; §B.4): no lock of its own"
+          ]
+        ],
+        "vision_owes": "Independent coding of the axis by a second reader, with Genesis 2–3 and Matthew 6:25–30 set beside it as rival sources, saying by saying.",
+        "received_full": "Thomas 36 is the Synoptic saying against anxiety about clothing (Matt 6:25–30; P.Oxy. 655 is longer). 37 is a baptismal or encratite stripping, read with Genesis 2–3. 21 joins the parable of the thief (Matt 24:43) to an image of children in a field. 78 is the question about the reed and the soft garments (Matt 11:7–8). Each has its own source, and their garments are the common stock of the period (R21).",
+        "received_stands_on": [
+          [
+            "V",
+            "Matt 6:25–30, 11:7–8, 24:43, and Gen 2–3, as texts"
+          ],
+          [
+            "N",
+            "the common stock (R21), with no seat cited for it"
+          ],
+          [
+            "N",
+            "no relation to Revelation, stated by not being asked"
+          ]
+        ],
+        "received_rows": [
+          "R13",
+          "R21"
+        ],
+        "received_owes": "Each saying is given a source. Missing is an account of why the four sources, put together, give Revelation's coordinates (the thief and the watch with the garment, nakedness and shame, the clothed kings and μεγιστᾶνες) with the valence turned.",
+        "standing": {
+          "vision": "R · T · V",
+          "received": "V · N"
+        },
         "route": {
-          "source_id": "thomas",
-          "needle": "## The whole",
-          "line_start": 846,
-          "line_end": 906,
-          "url": "https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/thomas/GENERATION.md#L846-L906",
+          "source_id": "body-map",
+          "needle": "**3.0 The finding.**",
+          "line_start": 47,
+          "line_end": 47,
+          "url": "https://github.com/leesharks000/revelationfirst-com/blob/0af2595f41d88331b74852b5dd7930146990f5e5/unfolding/notebook/work/body/BODY-MAP.md#L47-L47",
           "role": "paired grounds and their limits",
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
@@ -9222,24 +9589,26 @@
     {
       "id": "TM-33",
       "target": "2.10",
-      "title": "Withheld words: a proposed transform",
-      "kind": "located textual grounds and comparative inference",
-      "note": "The two acts of withholding have different numbers, agents and consequences. The generation entry for Thomas 13 is the place to inspect what is kept and changed. The claim does not require three to equal seven; it requires a warranted transformation of the withholding relation.",
-      "operation": "compare withholding across changed terms",
-      "scope": "the named text, cohort or model; see the linked inference",
-      "missing": "locate the exact Thomas 13 row and compare rival withholding narratives",
-      "depends_on": [],
+      "title": "Withheld words: Thomas 13 and the sealed thunders",
+      "kind": "a located row, read at both seats, with the received parallel stated",
+      "note": "GENERATION entry 13 is the row: Peter's \"righteous angel\" is the seer's mistake of 19:10 and 22:8–9; Thomas's silence is the thunders, heard and not to be written (10:4); the spring is 7:17 and 21:6; the fire is 20:9. The received parallel is the confession scene (Mark 8:27–30; Matt 16:13–16), where Peter answers \"the Christ, the Son of the living God\". The arrangement adds a position: 13 stands at the front of the ring, paired with 108, where the hidden things are revealed, and the question it withholds is answered at the hinge (61), in the one Revelation letter spoken by the Son of God.",
+      "operation": "compare withholding across changed terms; locate the withheld answer in the arrangement",
+      "scope": "Thomas 13, 61, 108; Revelation 10:4, 19:10, 22:8–9, 7:17, 21:6, 20:9; Mark 8:27–30; Matt 16:13–16",
+      "missing": "the three words against the rival identifications in the literature, read at their seats",
+      "depends_on": [
+        "TM-03"
+      ],
       "revises": [
         "2.10"
       ],
       "routes": [
         {
           "source_id": "thomas",
-          "needle": "## Prologue and 1–20",
-          "line_start": 34,
-          "line_end": 162,
-          "url": "https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/thomas/GENERATION.md#L34-L162",
-          "role": "Thomas 13 reading",
+          "needle": "**13.** Compare me",
+          "line_start": 113,
+          "line_end": 121,
+          "url": "https://github.com/leesharks000/revelationfirst-com/blob/0af2595f41d88331b74852b5dd7930146990f5e5/unfolding/notebook/work/thomas/GENERATION.md#L113-L121",
+          "role": "the row",
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         },
@@ -9252,24 +9621,100 @@
           "role": "sealed and unwritten speech",
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "thomas",
+          "needle": "## The arrangement: the ring and the hinge",
+          "line_start": 995,
+          "line_end": 1071,
+          "url": "https://github.com/leesharks000/revelationfirst-com/blob/0af2595f41d88331b74852b5dd7930146990f5e5/unfolding/notebook/work/thomas/GENERATION.md#L995-L1071",
+          "role": "13 at the ring's front; 61 at the hinge",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "vision",
+          "needle": "2.10.",
+          "line_start": 173,
+          "line_end": 173,
+          "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L173-L173",
+          "role": "the locked room",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
         }
       ],
       "review_state": "routing inspected; clause-level grounding not completed",
       "execution_state": "historical experiments not rerun in this build",
       "comparison": {
-        "question": "Withheld words: a proposed transform — what does each account establish?",
-        "proposal": "The proposed operation concerns an inspectable relation across unequal details.",
-        "received": "A difference in the numbers does not by itself disprove transformation; a shared motif does not by itself establish independent tradition.",
-        "unsupported_received_transition": "A difference in the numbers does not by itself disprove transformation; a shared motif does not by itself establish independent tradition.",
+        "question": "Are Thomas's three withheld words the sealed thunders, and what does each account rest on?",
+        "proposal": "They keep one locked room: the seven thunders sealed (10:4), given as three withheld words (Thomas 13) (2.10).",
+        "received": "Thomas 13 is Thomas's version of the confession at Caesarea Philippi, rewritten to set Thomas above Peter and Matthew; the three words are a secret name or formula, and the stones are the penalty for blasphemy.",
+        "unsupported_received_transition": "a Synoptic frame for the question → the answers have no other source",
         "comparison_source": "thomas",
-        "comparison_needle": "## Prologue and 1–20",
+        "comparison_needle": "**13.** Compare me",
         "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author",
+        "grid": "v0.3",
+        "vision_stands_on": [
+          [
+            "R",
+            "GENERATION entry 13: INVERT and INWARD; Peter's answer is the seer's mistake (19:10, 22:8–9, Ὅρα μή), Thomas's answer is the thunders (10:4, μὴ αὐτὰ γράψῃς), the spring is the Lamb's (7:17, 21:6), the fire falls (20:9)"
+          ],
+          [
+            "T",
+            "10:4, 19:10, 22:8–9, 7:17, 21:6, 20:9, at the seat"
+          ],
+          [
+            "V",
+            "NHC II 13 at the seat: ⲁⲅⲅⲉⲗⲟⲥ ⲛ̄ⲇⲓⲕⲁⲓⲟⲥ; ⲡⲏⲅⲏ; three words; fire from the stones"
+          ],
+          [
+            "V",
+            "Matt 16:15–16 at the seat: Ὑμεῖς δὲ τίνα με λέγετε εἶναι; … Σὺ εἶ ὁ Χριστὸς ὁ Υἱὸς τοῦ Θεοῦ τοῦ ζῶντος"
+          ],
+          [
+            "R",
+            "GENERATION §A: 13 at the ring's front with 108 (hidden things revealed); the question answered at the hinge, 61, in the letter of ὁ Υἱὸς τοῦ Θεοῦ (2:18)"
+          ]
+        ],
+        "vision_owes": "The three words against their rivals at their seats: the Naassenes, who quote Thomas (Ref. V.7.20), keep three great words, Καυλακαῦ, Σαυλασαῦ, Ζεησάρ (Ref. V.8.4, from Isa 28:10), and the vision owes a reason the withholding answers 10:4 rather than a sect's three names. And the difference of number (three for seven) stated as part of the transform rather than passed over.",
+        "received_full": "Thomas 13 rewrites the confession at Caesarea Philippi (Mark 8:27–30; Matt 16:13–20). Peter and Matthew give inadequate answers; Thomas, who cannot say, is taken aside and given three words, a secret name or formula, the divine name of Exod 3:14 among the proposals. The stones are the penalty for blasphemy (Lev 24:16). The scene ranks the Thomas community above those of Peter and Matthew.",
+        "received_stands_on": [
+          [
+            "V",
+            "Mark 8:27–30 and Matt 16:13–16, as texts"
+          ],
+          [
+            "M",
+            "the three words as a secret name or formula, from the literature, not read at a seat here"
+          ],
+          [
+            "V",
+            "Hippolytus, Ref. V.8.4, at the seat: the Naassenes, the sect that quotes Thomas (V.7.20), keep οἱ τρεῖς ὑπέρογκοι λόγοι, Καυλακαῦ, Σαυλασαῦ, Ζεησάρ, from Isa 28:10; a rival for the three words, read at its seat"
+          ],
+          [
+            "V",
+            "Lev 24:16, the stoning, as a text"
+          ],
+          [
+            "N",
+            "the community rivalry, inferred from the ranking"
+          ]
+        ],
+        "received_rows": [
+          "R13",
+          "R20"
+        ],
+        "received_owes": "The Synoptic scene has Peter say \"the Christ, the Son of the living God\" (Matt 16:16). It has no angel and no answer withheld, so it does not supply Peter's \"righteous angel\" or the fire that comes out of the stones. Revelation has the seer who takes the speaker's messenger for the one to be worshipped (19:10, 22:8–9), words heard and sealed (10:4), and fire from heaven on those who surround the saints (20:9). The received account owes their source.",
+        "standing": {
+          "vision": "R · T · V",
+          "received": "V · M · N"
+        },
         "route": {
           "source_id": "thomas",
-          "needle": "## Prologue and 1–20",
-          "line_start": 34,
-          "line_end": 162,
-          "url": "https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/thomas/GENERATION.md#L34-L162",
+          "needle": "**13.** Compare me",
+          "line_start": 113,
+          "line_end": 121,
+          "url": "https://github.com/leesharks000/revelationfirst-com/blob/0af2595f41d88331b74852b5dd7930146990f5e5/unfolding/notebook/work/thomas/GENERATION.md#L113-L121",
           "role": "paired grounds and their limits",
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
@@ -9282,23 +9727,45 @@
       "id": "TM-34",
       "target": "2.11",
       "title": "A literary intermediate and a canonical replacement",
-      "kind": "located textual grounds and comparative inference",
-      "note": "Thomas as a step from Revelation to narrative Gospels is a literary-development claim. Moving Acts is an editorial consequence with a separate custody case in the appendix. Either can be challenged without silently deciding the other.",
-      "operation": "separate literary mediation from editorial membership",
-      "scope": "the named text, cohort or model; see the linked inference",
-      "missing": "test the intermediate-stage account against the Gospel relations",
-      "depends_on": [],
+      "kind": "a genre step, with the order of composition left as Lee ruled it",
+      "note": "2.11 makes two claims that can be challenged apart. The first is literary: the sayings stand between the vision and the four told lives. Its ground is the openings argument (GENERATION, Lee 2026-12-08 23:21): Revelation marks its own unfinished parts, and the books downstream fill them, the sayings first, where 13 withholds what 10:4 sealed. The order of Thomas and the Synoptics stays unassigned by Lee's ruling of 2026-12-01 (T11), so the step stands as a genre step, not a dated one. The second claim is editorial: Acts goes out of the volume (§11, 13.3, A.3), argued separately.",
+      "operation": "separate literary mediation from editorial membership, and both from chronology",
+      "scope": "GENERATION openings and point 4; #1821 §5.6; vision §§11, 13.3, A.3",
+      "missing": "the Gospel mappings read against Thomas at the same grain (Matthew #1812, John, Mark and Luke owed)",
+      "depends_on": [
+        "TM-03"
+      ],
       "revises": [
         "2.11"
       ],
       "routes": [
         {
           "source_id": "thomas",
-          "needle": "## The whole",
-          "line_start": 846,
-          "line_end": 906,
-          "url": "https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/thomas/GENERATION.md#L846-L906",
-          "role": "sayings-stage argument",
+          "needle": "**Lee, 23:21:**",
+          "line_start": 12,
+          "line_end": 18,
+          "url": "https://github.com/leesharks000/revelationfirst-com/blob/0af2595f41d88331b74852b5dd7930146990f5e5/unfolding/notebook/work/thomas/GENERATION.md#L12-L18",
+          "role": "the openings argument",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "thomas",
+          "needle": "4. **Where a Synoptic parallel exists",
+          "line_start": 874,
+          "line_end": 888,
+          "url": "https://github.com/leesharks000/revelationfirst-com/blob/0af2595f41d88331b74852b5dd7930146990f5e5/unfolding/notebook/work/thomas/GENERATION.md#L874-L888",
+          "role": "the surplus; the order left unassigned (T11)",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "passersby",
+          "needle": "5.6. Order.",
+          "line_start": 293,
+          "line_end": 293,
+          "url": "https://github.com/leesharks000/revelationfirst-com/blob/0af2595f41d88331b74852b5dd7930146990f5e5/unfolding/thomas/BE-PASSERSBY-v1.1.md#L293-L293",
+          "role": "no Synoptic order kept",
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         },
@@ -9326,19 +9793,77 @@
       "review_state": "routing inspected; clause-level grounding not completed",
       "execution_state": "historical experiments not rerun in this build",
       "comparison": {
-        "question": "A literary intermediate and a canonical replacement — what does each account establish?",
-        "proposal": "The proposed intermediate has a body of mapped relations to inspect.",
-        "received": "Acts occupying the customary intervening position does not establish that its chronology is the independent occasion of the writings.",
-        "unsupported_received_transition": "Acts occupying the customary intervening position does not establish that its chronology is the independent occasion of the writings.",
-        "comparison_source": "thomas",
-        "comparison_needle": "## The whole",
+        "question": "Do the sayings stand between the vision and the told lives?",
+        "proposal": "Thomas is the step between the book and the four told lives; the first opening gives that place to the sayings, and Acts goes out of the volume (2.11).",
+        "received": "Thomas comes after the Synoptics or beside them, not between anything; the Gospels come first, Acts follows Luke as its second volume (Acts 1:1), and Revelation closes the canon.",
+        "unsupported_received_transition": "Acts 1:1's \"first book\" → Acts's place in the first volume",
+        "comparison_source": "passersby",
+        "comparison_needle": "5.6. Order.",
         "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author",
+        "grid": "v0.3",
+        "vision_stands_on": [
+          [
+            "R",
+            "the openings argument (GENERATION, Lee 2026-12-08 23:21): 10:4, 10:11 and 1:19 mark what the book leaves unwritten; Thomas 13 withholds where 10:4 sealed"
+          ],
+          [
+            "R",
+            "the Synoptic sayings in Thomas without frames: 77 units, with no Synoptic order kept (#1821 §5.6: rho 0.05 Matthew, 0.13 Luke, 0.05 Mark)"
+          ],
+          [
+            "R",
+            "the Synoptic surplus (GENERATION point 4): fifteen units where Thomas's surplus over the parallel is Revelation's"
+          ],
+          [
+            "L",
+            "Lee, 2026-12-01 (T11): the order of Thomas and the Synoptics stays unassigned"
+          ],
+          [
+            "R",
+            "the Acts argument, vision A.3 and 13.3, argued separately"
+          ]
+        ],
+        "vision_owes": "The step is literary. Lee's ruling of 2026-12-01 leaves the order of Thomas and the Synoptics unassigned, and 2.11 does not assign it. Owed: the Gospel mappings read against Thomas at the same grain (Matthew from #1812; John; Mark and Luke, to be made), to see whether the told lives take the sayings with their surplus or without it.",
+        "received_full": "Thomas is later than the Synoptics and drew on them (Gathercole, Goodacre), or holds a sayings line beside them (R5, the sayings source; the independence school). The four Gospels come first; Acts is Luke's second volume, addressed to the same Theophilus and naming \"the first book\" (Acts 1:1), and so follows the Gospels (R10); Revelation closes the canon. A canon's order carries no doctrine (R19).",
+        "received_stands_on": [
+          [
+            "V",
+            "Acts 1:1, τὸν μὲν πρῶτον λόγον, as a text"
+          ],
+          [
+            "R",
+            "Synoptic redaction in Thomas (Gathercole, Goodacre)"
+          ],
+          [
+            "H",
+            "the sayings source behind Matthew and Luke (R5)"
+          ],
+          [
+            "H",
+            "Acts by Luke, using sources, without the letters (R10) (coded V · H at its row)"
+          ],
+          [
+            "N",
+            "the order of a canon list carries no doctrine (R19) (coded V · N at its row)"
+          ]
+        ],
+        "received_rows": [
+          "R5",
+          "R10",
+          "R13",
+          "R19"
+        ],
+        "received_owes": "A sayings collection is the genre the received account itself needs between the told lives and their sources (R5), and has no witness for. Thomas is the extant one. The received account owes a reason why the extant sayings collection is not read in the place the hypothetical one is given.",
+        "standing": {
+          "vision": "R · L",
+          "received": "V · R · H · N"
+        },
         "route": {
-          "source_id": "thomas",
-          "needle": "## The whole",
-          "line_start": 846,
-          "line_end": 906,
-          "url": "https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/thomas/GENERATION.md#L846-L906",
+          "source_id": "passersby",
+          "needle": "5.6. Order.",
+          "line_start": 293,
+          "line_end": 293,
+          "url": "https://github.com/leesharks000/revelationfirst-com/blob/0af2595f41d88331b74852b5dd7930146990f5e5/unfolding/thomas/BE-PASSERSBY-v1.1.md#L293-L293",
           "role": "paired grounds and their limits",
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
@@ -12827,7 +13352,7 @@
           "needle": "## The whole",
           "line_start": 846,
           "line_end": 906,
-          "url": "https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/thomas/GENERATION.md#L846-L906",
+          "url": "https://github.com/leesharks000/revelationfirst-com/blob/0af2595f41d88331b74852b5dd7930146990f5e5/unfolding/notebook/work/thomas/GENERATION.md#L846-L906",
           "role": "worked whole-text reading",
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
@@ -14564,7 +15089,7 @@
           "needle": "## The whole",
           "line_start": 846,
           "line_end": 906,
-          "url": "https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/thomas/GENERATION.md#L846-L906",
+          "url": "https://github.com/leesharks000/revelationfirst-com/blob/0af2595f41d88331b74852b5dd7930146990f5e5/unfolding/notebook/work/thomas/GENERATION.md#L846-L906",
           "role": "whole-text relation and residue",
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
@@ -16221,7 +16746,7 @@
     }
   ],
   "checks": {
-    "source_hashes": 55,
+    "source_hashes": 57,
     "block_partition": "all nonblank lines in the declared body scope, exactly once",
     "gospel_matchings": [
       [
@@ -16269,11 +16794,17 @@
     },
     "paired_accounts_required_and_present": 95,
     "two_sided_cards": [
+      "TM-03",
       "TM-10",
       "TM-11",
       "TM-12",
       "TM-13",
       "TM-17",
+      "TM-30",
+      "TM-31",
+      "TM-32",
+      "TM-33",
+      "TM-34",
       "TM-78",
       "TM-79",
       "TM-80",
@@ -16320,11 +16851,6 @@
       "TM-27",
       "TM-28",
       "TM-29",
-      "TM-30",
-      "TM-31",
-      "TM-32",
-      "TM-33",
-      "TM-34",
       "TM-35",
       "TM-36",
       "TM-37",
@@ -16342,7 +16868,7 @@
     ],
     "open_steps_by_side": {
       "vision": 95,
-      "received": 23
+      "received": 29
     },
     "inferential_rule_checks": {
       "kind": "synthetic rule checks, not historical experiments",
@@ -18038,8 +18564,10 @@
         "TM-24",
         "TM-26",
         "TM-29",
+        "TM-30",
         "TM-31",
         "TM-32",
+        "TM-33",
         "TM-34",
         "TM-35",
         "TM-38",
@@ -18105,6 +18633,7 @@
         "TM-30",
         "TM-31",
         "TM-32",
+        "TM-33",
         "TM-34",
         "TM-35",
         "TM-36",
@@ -18239,6 +18768,8 @@
         "TM-12",
         "TM-30",
         "TM-31",
+        "TM-33",
+        "TM-34",
         "TM-75",
         "TM-85",
         "TM-86"
@@ -18735,10 +19266,12 @@
     },
     "irenaeus-harvey2": {
       "direct": [
+        "TM-30",
         "TM-60",
         "TM-67"
       ],
       "review_reaches": [
+        "TM-30",
         "TM-60",
         "TM-67",
         "TM-71"
@@ -18999,6 +19532,31 @@
     "paul-trace": {
       "direct": [],
       "review_reaches": []
+    },
+    "passersby": {
+      "direct": [
+        "TM-03",
+        "TM-34"
+      ],
+      "review_reaches": [
+        "TM-03",
+        "TM-30",
+        "TM-31",
+        "TM-33",
+        "TM-34",
+        "TM-85",
+        "TM-86"
+      ]
+    },
+    "body-map": {
+      "direct": [
+        "TM-31",
+        "TM-32"
+      ],
+      "review_reaches": [
+        "TM-31",
+        "TM-32"
+      ]
     }
   },
   "computation_change_review_index": {

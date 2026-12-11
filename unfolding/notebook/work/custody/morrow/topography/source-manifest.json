@@ -112,13 +112,13 @@
       "id": "thomas",
       "file": "thomas-generation.md",
       "repository": "leesharks000/revelationfirst-com",
-      "commit": "799b64cee8d86961102982fa5be6e5b479a9cbc4",
+      "commit": "0af2595f41d88331b74852b5dd7930146990f5e5",
       "path": "unfolding/notebook/work/thomas/GENERATION.md",
-      "git_blob": "57805ea9520f3fca74cca78ede1ec460a8a00ce7",
-      "url": "https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/thomas/GENERATION.md",
-      "read_scope": "opening, unit-table structure, final count and standing inspected",
-      "sha256": "870acd17c42f2e199958ece0fd8e7dd380bf526fce8a46cd0ad923f937ce741f",
-      "bytes": 92119
+      "git_blob": "4b4cbdefdfcfd9652e28fdea01c330948b3efe8e",
+      "url": "https://github.com/leesharks000/revelationfirst-com/blob/0af2595f41d88331b74852b5dd7930146990f5e5/unfolding/notebook/work/thomas/GENERATION.md",
+      "read_scope": "read whole: 115 unit entries, the Laodicea table, The whole, the second reading of the twenty-nine (§B), the arrangement (§A)",
+      "sha256": "ebabe0048816589ca9ad0cf54a5cc6fbb98423f9359e6cc154c3c47ddfde9336",
+      "bytes": 109642
     },
     {
       "id": "api",
@@ -704,6 +704,30 @@
       "read_scope": "the thirteen Pauline letters, each read against the whole of Revelation (Galatians from GALATIANS-GENERATION), and the two fronts measured at the traces' grain (CR 5.19eu–5.19fj)",
       "sha256": "6707912a7dcc18ba1a4e68e86682c218fc03a0bda569d8d46778aa6ad0b0d76e",
       "bytes": 394569
+    },
+    {
+      "id": "passersby",
+      "file": "be-passersby-v1.1.md",
+      "repository": "leesharks000/revelationfirst-com",
+      "commit": "0af2595f41d88331b74852b5dd7930146990f5e5",
+      "path": "unfolding/thomas/BE-PASSERSBY-v1.1.md",
+      "git_blob": "17516fcfa0af7cf2a95ae3b007a3dd55b3475f5f",
+      "url": "https://github.com/leesharks000/revelationfirst-com/blob/0af2595f41d88331b74852b5dd7930146990f5e5/unfolding/thomas/BE-PASSERSBY-v1.1.md",
+      "read_scope": "§1 the received account in full, §2, §5.6 order and §6.6 inspected (#1821 v1.1 working text)",
+      "sha256": "c1e489c62c1d8b626b36fbf111cd452461f07ef1a28c039288e8354cef612f54",
+      "bytes": 72955
+    },
+    {
+      "id": "body-map",
+      "file": "body-map.md",
+      "repository": "leesharks000/revelationfirst-com",
+      "commit": "0af2595f41d88331b74852b5dd7930146990f5e5",
+      "path": "unfolding/notebook/work/body/BODY-MAP.md",
+      "git_blob": "91c10d8ca9f0f5f0068a0329e15ff6d56f6ea75f",
+      "url": "https://github.com/leesharks000/revelationfirst-com/blob/0af2595f41d88331b74852b5dd7930146990f5e5/unfolding/notebook/work/body/BODY-MAP.md",
+      "read_scope": "§3 the garment axis and §5 the second pass (does the generation build a body) read",
+      "sha256": "c8f3c8682cb40c4b62f68850c4f68d4d02bc30b306ff32c1f70fb340bf96cda4",
+      "bytes": 38721
     }
   ]
 }

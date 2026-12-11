@@ -56,7 +56,7 @@
 |---|---|---|
 | TM-01 | 0.6 | editorial construction |
 | TM-02 | 1.3 | historical-literary argument |
-| TM-03 | 2.8 | reading and classification |
+| TM-03 | 2.8 | a whole-text reading, a second reading, and an arrangement study |
 | TM-04 | 3.3 | primary-text route |
 | TM-05 | 3.8 | architectural hypothesis |
 | TM-06 | 4.1 | testimony and structural inference |
@@ -83,11 +83,11 @@
 | TM-27 | 2.3 | located textual grounds and comparative inference |
 | TM-28 | 2.4 | located textual grounds and comparative inference |
 | TM-29 | 2.5 | located textual grounds and comparative inference |
-| TM-30 | 2.6 | located textual grounds and comparative inference |
-| TM-31 | 2.7 | located textual grounds and comparative inference |
-| TM-32 | 2.9 | located textual grounds and comparative inference |
-| TM-33 | 2.10 | located textual grounds and comparative inference |
-| TM-34 | 2.11 | located textual grounds and comparative inference |
+| TM-30 | 2.6 | located textual grounds, a rival identification read at its seat |
+| TM-31 | 2.7 | a ruling, and the readings that now stand under it |
+| TM-32 | 2.9 | a distributed motif, read, with its unlocated member kept |
+| TM-33 | 2.10 | a located row, read at both seats, with the received parallel stated |
+| TM-34 | 2.11 | a genre step, with the order of composition left as Lee ruled it |
 | TM-35 | 3.1 | located textual grounds and comparative inference |
 | TM-36 | 3.2 | located textual grounds and comparative inference |
 | TM-37 | 3.4 | located textual grounds and comparative inference |
@@ -154,7 +154,7 @@
 
 ```json
 {
-  "source_hashes": 55,
+  "source_hashes": 57,
   "block_partition": "all nonblank lines in the declared body scope, exactly once",
   "gospel_matchings": [
     [
@@ -202,11 +202,17 @@
   },
   "paired_accounts_required_and_present": 95,
   "two_sided_cards": [
+    "TM-03",
     "TM-10",
     "TM-11",
     "TM-12",
     "TM-13",
     "TM-17",
+    "TM-30",
+    "TM-31",
+    "TM-32",
+    "TM-33",
+    "TM-34",
     "TM-78",
     "TM-79",
     "TM-80",
@@ -253,11 +259,6 @@
     "TM-27",
     "TM-28",
     "TM-29",
-    "TM-30",
-    "TM-31",
-    "TM-32",
-    "TM-33",
-    "TM-34",
     "TM-35",
     "TM-36",
     "TM-37",
@@ -275,7 +276,7 @@
   ],
   "open_steps_by_side": {
     "vision": 95,
-    "received": 23
+    "received": 29
   },
   "inferential_rule_checks": {
     "kind": "synthetic rule checks, not historical experiments",
