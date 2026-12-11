@@ -904,6 +904,83 @@ Revelation 3:14–22 is nine verses. Each verse stands under one or more sayings
   - the Synoptic surplus (point 4) run as a sealed rule over every Synoptic-shared saying;
   - the Greek of P.Oxy. 1, 654 and 655 at the sayings they preserve.
 
+## The arrangement: the ring and the hinge
+
+**Lee, 2026-12-11 13:48:** "does thomas have a hinge or center around which it mirrors itself? for being woven into the center, it needs to stand on a more developed understanding of how thomas transforms the sequence and arrangement of rev. thats a strong claim. my claim, in not so many words, is that thomas is the first and closest rev transform and co constitutive of it as a book." **13:49:** "it is how jesus christ is revealed as a compositional method."
+
+**A.1 The received account of the arrangement.** Thomas has no plan beyond chains of catchwords: a saying is placed after another because it shares a word with it. Its doublets (a saying said twice, in two places) are explained as the collector drawing the same saying from two sources, or as a later layer restating an earlier one. On this account there is no centre and nothing mirrors, and a doublet's position says nothing.
+
+**A.2 The doublets, read.** These are the pairs where Thomas says one thing twice, read in the Coptic as given above. Each pair is listed with the sum of its two numbers. If a pair mirrors around an axis, the sum is twice the axis.
+
+| pair | what is said twice | sum | midpoint |
+|---|---|---|---|
+| 3 / 113 | the kingdom is not where the leaders point (sky, sea / "here, there"); it is within and without / spread over the earth | 116 | 58 |
+| 11 / 111 | the heavens pass away / are rolled up; the living will not die / will not see death | 122 | 61 |
+| 13 / 108 | drinking from the spring I measured / from my mouth; the hidden words withheld / the hidden things revealed | 121 | 60.5 |
+| 21 / 103 | the thief or robbers who come; gird the loins | 124 | 62 |
+| 22 / 106 | make the two one; enter / become sons of man | 128 | 64 |
+| 56 / 80 | whoever has known the world has found a corpse / the body | 136 | 68 |
+| 48 / 106 | two at peace say to the mountain "move" | 154 | 77 |
+| 55 / 101 | hate father and mother | 156 | 78 |
+| 81 / 110 | the rich: reign / renounce | 191 | 95.5 |
+| 87 / 112 | the body (flesh) that depends on a body (the soul): wretched / woe | 199 | 99.5 |
+| 2 / 92, 94 | seek and find | 94, 96 | 47, 48 |
+
+**A.3 What the table shows.**
+1. **The outer five pairs form a ring.** Each pair has one member in 3–22 and the other in 103–113. Their sums run 116 to 128, so they turn on an axis at 60–61, the mean of the five midpoints being 61.1.
+   - Going inward on the front (3, 11, 13, 21, 22), the back members also go inward (113, 111, 108, 106, 103). The only exception is that 103 and 106 change places.
+   - Exploratory count: the rank correlation of front position against the back member's distance from the end is 0.9. Five of the 120 orderings of the back members do as well or better. The pairs are this reader's, so this is a description, not a test.
+2. **The ring does not extend inward.**
+   - The doublets in the body of the book do not mirror. 56/80, 48/106, 55/101, 81/110 and 87/112 all fall in the second half or across it, with midpoints 68 to 99.5: the second half says again what the first half said.
+   - Seek and find (2 against 92 and 94) turns at 47–48, not 61.
+   - So Thomas is framed as a ring and filled as a repetition. It is not a full chiasm.
+3. **The axis is not the book's arithmetic middle.** The middle of 115 units is 57, which is the wheat and the tares, with no Revelation operation located. The ring turns three to four units later, at 60 and 61.
+
+**A.4 What stands at the hinge.**
+- **60.** A Samaritan carries a lamb into Judaea, to kill and eat it when it has become a corpse (ⲡⲧⲱⲙⲁ); seek rest, lest you become a corpse and be eaten. The Lamb is Revelation's figure for the one who speaks, slain and standing (5:6). The corpse is 56's and 11:8–9's. Rest is 14:13.
+- **61.** Two on one couch; one will die, one will live. Salome asks, "who are you, man?" He answers, "I am the one who comes from the undivided; I was given some of the things of my Father."
+  - This is the Thyatira letter held whole, in its own order (entry 61).
+  - Thyatira is the only letter whose speaker is ὁ Υἱὸς τοῦ Θεοῦ (2:18), the only place in Revelation where the phrase stands. **V**
+  - It closes with ὡς κἀγὼ εἴληφα παρὰ τοῦ Πατρός μου (2:28), which 61 gives as "I was given some of the things of my Father." **V**
+- **The hinge is where "who are you?" is answered.**
+  - At 43 the question is put ("who are you, that you say these things to us?") and turned back on the askers.
+  - At 13, at the ring's front, he asks to be compared, and the answer is withheld ("my mouth cannot say"; three words held back).
+  - 77 declares ("I am the light"), but no one has asked.
+  - At 61 the question is asked and answered with his origin. In Revelation, the one letter where the speaker is named Son of God is the letter Thomas puts at its hinge.
+
+**A.5 The two centres meet.**
+- Revelation's own middle, by verse count, is 12:9 (verse 203 of 405). **V**
+  - Around it: the woman bears υἱόν, ἄρσεν, "who is to shepherd all the nations with a rod of iron" (12:5).
+  - Then the dragon is cast down, and the voice says "now have come … the kingdom of our God and the authority of his Christ" (12:10), and they conquer "by the blood of the Lamb" (12:11). **V**
+- The shepherding with a rod of iron (ποιμαίνειν ἐν ῥάβδῳ σιδηρᾷ) is said three times in Revelation:
+  - in the Thyatira letter (2:27);
+  - of the son at the centre (12:5);
+  - of the rider (19:15). **V**
+- Revelation itself joins its centre to the Thyatira letter by that line.
+  - Thomas's hinge holds the Thyatira letter (61), beside the Lamb (60).
+  - Thomas ends on the woman and the male of chapter 12 (114).
+- The line is Ps 2:9 (LXX ποιμανεῖς αὐτοὺς ἐν ῥάβδῳ σιδηρᾷ), an older text both could take. This is a shared operation, and no direction is claimed from it.
+
+**A.6 Sequence, by exploratory count** (all 86 class-A units; Revelation loci as entered above, placed by verse).
+- **Order.** Over all 86, Thomas's order against Revelation's is close to flat:
+  - rho 0.15 on each unit's first locus;
+  - 0.13 on its median locus.
+  - T3.6's 0.31 was on 34 rows. On the whole generation, Thomas does not run in Revelation's order.
+- **The frame is a fold.** Thomas's first sixth (0–19) carries Revelation's opening (chapters 1–3: 18 loci) and also its close (chapters 19–22: 28 loci, 10 of them in 22). The last sixth (96–114) carries Babylon (18: 8 loci) and the woman (12: 5). Thomas begins by holding Revelation's beginning and end together, as 1:8 and 22:13 do (the first and the last), and ends on Revelation's middle.
+- **The throne and seals are gathered.** In the third sixth (39–57) the median chapter cited falls to 6: the throne (50, 52), the rider's bow and the taken peace (47, 48). In every other sixth the median is 10 to 13.5.
+
+**A.7 What this is and is not.**
+- **It is** a reading of the arrangement. It finds a ring of five doublet pairs turning on 60–61. At that hinge Thomas puts the Lamb made a corpse and the one Revelation letter spoken by the Son of God, the letter Revelation itself ties to its own centre (12:5).
+- **It is not** a test. The pairs were chosen by this reader; the ring is described, not sealed. The axis is off the arithmetic middle by four units. The inner doublets do not mirror.
+- **What it bears on.** It bears on 13:48's claim, that Thomas transforms Revelation's arrangement and does not merely take its furniture, at one point: the centre.
+  - The received account gives Thomas no centre.
+  - The ring gives it one, and the centre is the son revealed: "who are you?" answered by "I am the one who comes from the undivided."
+  - On 13:49's reading, ἀποκάλυψις Ἰησοῦ Χριστοῦ (1:1) names the method. Thomas inverts the title at its first line (entry 0), withholds the speaker's words at the ring's front (13), and reveals the speaker at its hinge (61).
+- **Owed:**
+  - a sealed ring test, with the doublet list fixed from the Coptic by a rule (a repeated clause of a set length) before positions are looked at;
+  - the same test on the Synoptic doublets of Matthew and Luke, as a control for whether collections ring at all;
+  - Revelation's own ring (its sevens and its frame, 1:1–8 against 22:6–21), read, to see whether Thomas's hinge stands where Revelation's would on a fold.
+
 ## Next
 
 The generation becomes the body of the Thomas sayings-source paper (the author's object of 2026-12-05 13:51), or a v1.2 of #1821, at the author's ruling.
