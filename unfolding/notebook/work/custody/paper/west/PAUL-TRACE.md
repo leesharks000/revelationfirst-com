@@ -1160,6 +1160,52 @@ The Fragment's seven churches (Corinth, Ephesus, Philippi, Colossae, Galatia, Th
 
    That is 54 in twelve letters, against none in Philemon.
 
+## The two fronts, measured at the traces' grain
+
+Lee, 2026-12-11 13:10: "yes, lets" (to measuring the contrast that Morrow TM-10, §9.8, owes).
+
+The clause is: "the catholic letters keep close to the seven; Paul draws on the whole book" (n. 26). Its ground is CONSTRAIN-01 (CR 5.19bn). That is a link-mass measure, and it found the east held more tightly than Paul (p 0.013; 0.029 with Hebrews). Here the same question is put to the two traces.
+
+**Method** (`front_share.py`, in this folder; it reads the two trace files and nothing else):
+- **Rows counted.** Every graded row of the Borrowings tables (verbatim, close or figure): the eight eastern letters in EAST-TRACE and the twelve letters here. Rows graded *reading* are left out.
+- **Where a row goes.** The Revelation column is read and each row is placed:
+  - **the seven:** the church letters, Rev 2:1–3:22;
+  - **the close:** Rev 22:6–21;
+  - **the rest:** everything else.
+- **Touching.** A row "touches" a region if any of its Revelation references falls there. Citations are also counted one by one; a range counts once.
+- **Tests.** Fisher's exact test on the rows. A letter-level permutation test that shuffles the front labels over all splits of the twenty letters, so that rows from one letter are not treated as independent.
+- **Galatians is not counted.** GALATIANS-TRACE reads the letter against all the writings, with Revelation as one source among them, so its rows are not at this grain.
+- **Parse check.** Every graded row parsed; no Revelation column holds a book name outside its parentheses.
+
+| | Graded rows | Touch the seven | Seven only | Touch the close | Citations to the seven |
+|---|---|---|---|---|---|
+| East (8 letters) | 280 | 110 (0.393) | 30 (0.107) | 40 (0.143) | 183 of 791 (0.231) |
+| East without Hebrews | 187 | 77 (0.412) | 21 (0.112) | 27 (0.144) | 132 of 536 (0.246) |
+| Paul (12 letters) | 476 | 190 (0.399) | 56 (0.118) | 67 (0.141) | 270 of 1,250 (0.216) |
+
+- **East against Paul, rows touching the seven.** Fisher p 0.88; without Hebrews 0.79.
+- **Letter-level permutation.** 125,970 splits; the east's share is 0.006 below Paul's; p 0.91. Without Hebrews: 50,388 splits, 0.013 above, p 0.84.
+- **Close and verbatim rows only.** East 33 of 79 (0.418), Paul 80 of 186 (0.430), p 0.89.
+- **Chapters reached.** Both fronts cite all 22 of Revelation's chapters.
+- **The book's own share.** Chapters 2–3 are 51 of Revelation's 405 verses (0.126). Both fronts send about three times that share of their rows to the seven.
+
+By letter, the share of graded rows touching the seven:
+- 2 John 0.875 and 3 John 0.778, from 8 and 9 rows;
+- 1 John 0.561;
+- 2 Corinthians 0.500, 1 Timothy 0.489, 1 Corinthians 0.464, 2 Timothy 0.452, Philippians 0.448;
+- Titus 0.412, Colossians 0.410, 1 Thessalonians 0.406;
+- 2 Peter 0.378, Hebrews 0.355, Romans 0.340, Jude 0.333, James 0.333;
+- 2 Thessalonians 0.280, Ephesians 0.241, 1 Peter 0.211;
+- Philemon 2 of 2.
+
+**What the measurement shows.**
+1. **At the traces' grain, the clause's contrast is not found.** Both fronts keep close to the seven: about 40% of their graded borrowings touch Rev 2–3, three times the chapters' share of the book. Both draw on the whole book, reaching every chapter. The difference between them is a hundredth, in either direction, depending on whether Hebrews is counted.
+2. **CONSTRAIN-01's result is not reproduced by reading.** It is a link-mass instrument, and by the standing rule (CR 5.19cv) such an instrument is not weight-bearing against a reading. The east's tighter hold was a property of what the instrument could see.
+3. **What the link measure did see is real at the level of letters.** The Johannine letters stand highest, 2 and 3 John above three in four rows to the seven, which is CONSTRAIN-01's "1–3 John to the seven". But the Pauline letters set at or sent to the churches stand among the east, not below it: 1 Timothy at Ephesus, Colossians at Laodicea, the Corinthian letters. The low end is mixed too: 1 Peter and Jude in the east; Ephesians, 2 Thessalonians and Romans in Paul.
+4. **So the clause owes a correction, not a measurement.** What holds at this grain: both fronts are held to the seven, and both draw on the whole book.
+
+---
+
 ## The letters so far, counted
 
 | Letter | Verses | Inside units recomposing Revelation | Verses with a close borrowing | Verses with a figure | *Reading* only |
@@ -1177,4 +1223,4 @@ The Fragment's seven churches (Corinth, Ephesus, Philippi, Colossae, Galatia, Th
 | Titus | 46 | 27 | 4 | 15 | 2:1–10, 3:1–2, 3:9–15 |
 | 1 Timothy | 113 | 87 | 29 | 27 | 1:1–2, 3:1–13, 4:6–10, 5:1–2, 6:1–2, 6:20–21 |
 
-The Pauline letters are traced. Next: TM-10 (§9.8) in Morrow is updated to stand on PAUL-TRACE.
+The Pauline letters are traced, and the two fronts are measured at this grain (above). TM-10 (§9.8) records the result.
