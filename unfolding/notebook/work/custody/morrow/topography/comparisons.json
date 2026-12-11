@@ -565,7 +565,7 @@
     "question": "Which book stands at the centre the vision describes?",
     "proposal": "Revelation fills the centre it describes: the figure in the midst is the book's subject, and the book is his garment (2.6).",
     "received": "Revelation stands last, as the book of the end. Its figure in the midst is Christ, a Danielic son of man in priestly dress; where a second-century reader arranges the Gospels on the four creatures, the centre is the Word (Irenaeus).",
-    "unsupported_received_transition": "the order of a canon list → the place of a book in the making of the others",
+    "unsupported_received_transition": "the order of a canon list, or a date of composition → the place a book holds in the arrangement of the others",
     "comparison_source": "irenaeus-harvey2",
     "comparison_needle": "ἔδωκεν ἡμῖν τετράμορφον τὸ εὐαγγέλιον",
     "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author",
@@ -594,6 +594,10 @@
       [
         "L",
         "Lee, 2026-12-08 21:51: \"keep the four gospels at the corners and keep thomas in the center with revelation. revelation is the garment. thomas is the son\""
+      ],
+      [
+        "L",
+        "Lee, 2026-12-11 14:10: \"even if revelation was written three thousand years after the letters, it stands: the new testament is organized around revelation. the current arrangement understands a different book than the book it is.\" The paragraph's claim is one of arrangement, and it does not wait on the order of composition"
       ]
     ],
     "vision_owes": "The step from the figure to the book. Irenaeus, the nearest reader who arranges the books on Revelation's four, puts the Word at the centre and no book there. The vision's step is the garment (the book as the figure's robe, 2.6–2.7); it is argued through Philo's robe and the commission to write, and it is owed as a step, with Irenaeus's centre stated beside it.",

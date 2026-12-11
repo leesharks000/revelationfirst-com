@@ -767,6 +767,7 @@ This paragraph condenses §§2.1–2.4. The seven around the figure, four around
 - **R**: GENERATION §A (CR 5.19fl): the sayings set under the book turn on 60–61, where the Thyatira letter, the one letter spoken by ὁ Υἱὸς τοῦ Θεοῦ (2:18), is held whole
 - **V**: Irenaeus, Haer. III.11.8, at the seat: the Word ὁ καθήμενος ἐπὶ τῶν Χερουβίμ gave τετράμορφον τὸ εὐαγγέλιον; the four faces are images of the Son's dispensation. The four at the corners agree with the frame of custody §5.14; the centre differs
 - **L**: Lee, 2026-12-08 21:51: "keep the four gospels at the corners and keep thomas in the center with revelation. revelation is the garment. thomas is the son"
+- **L**: Lee, 2026-12-11 14:10: "even if revelation was written three thousand years after the letters, it stands: the new testament is organized around revelation. the current arrangement understands a different book than the book it is." The paragraph's claim is one of arrangement, and it does not wait on the order of composition
 - *Owed:* The step from the figure to the book. Irenaeus, the nearest reader who arranges the books on Revelation's four, puts the Word at the centre and no book there. The vision's step is the garment (the book as the figure's robe, 2.6–2.7); it is argued through Philo's robe and the commission to write, and it is owed as a step, with Irenaeus's centre stated beside it.
 
 **The received reading.** Revelation is the last book of the New Testament and the book of the end, written about 95 (R1). The one like a son of man is Daniel's (7:13), and his long robe is the priest's, a background image each writer draws for himself (R21). The order of a canon list carries no doctrine (R19). Where a second-century reader arranges the Gospels on Revelation's four creatures, he sets the Word at the centre: Irenaeus, Haer. III.11.8. Revelation stands last, as the book of the end. Its figure in the midst is Christ, a Danielic son of man in priestly dress; where a second-century reader arranges the Gospels on the four creatures, the centre is the Word (Irenaeus).
@@ -778,7 +779,7 @@ This paragraph condenses §§2.1–2.4. The seven around the figure, four around
 - §R: R1, R19, R21
 - *Owed:* A reason the book's last place in the canon should describe its role, when the order of a canon list is held to carry no doctrine (R19); and, granting Irenaeus's four Gospels at the four faces, an account of what sits between the Word and the four as the book that shows him in the midst.
 
-**The received transition, needing a warrant:** the order of a canon list → the place of a book in the making of the others.
+**The received transition, needing a warrant:** the order of a canon list, or a date of composition → the place a book holds in the arrangement of the others.
 
 **Standing.** The vision: T · R · V · L. The received reading: V · N.
 
