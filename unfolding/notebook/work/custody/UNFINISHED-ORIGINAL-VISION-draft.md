@@ -222,6 +222,8 @@ Close the book and the rule shows from outside. Its name is on both covers. On t
 
 8.5. Generation with no natural stopping point: the closing of the canon answers it. The canon was meant to be open and closed at once. Philo had already said it of the lampstand: the table and the altar have measures; the lampstand has none.
 
+8.6. It is unfinished a second way as well. History and erasure truncated its unfolding (§10), and the arrangement that came down leaves it unfinished. The first way is the grammar's: it keeps going. The second is the record's: it was stopped. This book attempts to finish it (§13).
+
 ---
 
 ## 9. Interlude: the argument, gathered
