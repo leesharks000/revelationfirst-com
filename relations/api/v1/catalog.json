@@ -666,5 +666,29 @@
     "initialReleaseCommit": "d987436e5ca3ea32565478b16fd049dddb42672a",
     "liveBrowserChecks": 19,
     "initialReleaseFilesHashMatched": 127
+  },
+  "frozenSnapshots": {
+    "note": "Deposited descriptions of the instrument, each frozen as it stood on its date; the instrument and this catalog are where the data accumulates.",
+    "index": "https://www.alexanarch.org/api/snapshots.json",
+    "records": [
+      {
+        "deposit": 1813,
+        "date": "2026-11-27",
+        "url": "https://www.alexanarch.org/s/records/1813/",
+        "describes": "the relations hologram at v1.0 and v1.1"
+      },
+      {
+        "deposit": 1832,
+        "date": "2026-12-06",
+        "url": "https://www.alexanarch.org/s/records/1832/",
+        "describes": "the relations hologram at v2.0"
+      },
+      {
+        "deposit": 1840,
+        "date": "2026-12-10",
+        "url": "https://www.alexanarch.org/s/records/1840/",
+        "describes": "the inspection packet, interface v0.14.0"
+      }
+    ]
   }
 }
