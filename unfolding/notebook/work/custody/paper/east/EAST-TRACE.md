@@ -12,7 +12,7 @@ Relations are recorded as relations. Direction is argued at the level of the bod
 
 The aid was adjusted after the eight letters were read (v2, below, "The finding aid, adjusted"). The Aid column cites v1 throughout, as it stood when each letter was read.
 
-Order of reading: the short letters first (Jude, 2 John, 3 John), then James, 1 Peter, 2 Peter, 1 John and Hebrews.
+Order of reading: the short letters first (Jude, 2 John, 3 John), then James, 1 Peter, 2 Peter, 1 John and Hebrews; then Barnabas (Lake 1912) and Philip (from its Coptic), the configuration's Laodicea and Philadelphia (§5.19u).
 
 ---
 
@@ -692,6 +692,221 @@ Of Hebrews's 303 verses, 269 lie inside units that recompose a scene or form of 
 
 ---
 
+## Barnabas
+
+Read in the seated Lake 1912 (`barnabas`, EA-CORPORA-46/08), cited by chapter and section. Lake's apparatus is set aside except where it bears on a reading (3.4). In the configuration of the custody notebook (§5.19u) Barnabas holds Laodicea. The finding aid cannot read this text (no lemma layer), so the table has no Aid column.
+
+### Units
+
+| Span | Recomposes | How |
+|---|---|---|
+| 1.1–8 | the address (Rev 1:4–5), the beginning and the end (21:6; 22:13), the three times of what is shown (1:19), the prophets (10:7) and the firstfruits (14:4) | greeting in the name of the Lord who loved us, in peace (to the one who loves us, 1:5; grace and peace, 1:4); the rich spring of the Lord poured out (the spring of the water of life, 21:6; 7:17); three teachings of the Lord, each with its beginning and end (ἀρχὴ καὶ τέλος, twice: ἡ ἀρχὴ καὶ τὸ τέλος, 21:6; 22:13); the Master (δεσπότης, 6:10) has made known through the prophets the past, the present and the things to come (τὰ παρεληλυθότα καὶ τὰ ἐνεστῶτα, καὶ τῶν μελλόντων: write what you saw, what is, and what is about to happen after these things, 1:19; as he announced to his slaves the prophets, 10:7), giving us firstfruits (ἀπαρχάς, 14:4); "not as a teacher" (Jezebel teaches, 2:20) |
+| 2.1–3 | the beast's authority and the endurance and faith of the saints (Rev 13:5–10; 14:12) | the days are evil and the active one himself holds the authority (τοῦ ἐνεργοῦντος ἔχοντος τὴν ἐξουσίαν: authority was given to it to act for forty-two months, 13:5; to make war on the saints and conquer them, 13:7); the helpers of our faith are fear and endurance (here is the endurance and the faith of the saints, 13:10; 14:12) |
+| 3.3–6 | Laodicea's nakedness and garments (Rev 3:17–18) | Isaiah 58: if you see one naked, clothe him (γυμνὸν … περίβαλε: white garments, that you may clothe yourself, ἵνα περιβάλῃ, and the shame of your nakedness not be shown, 3:18; you are naked, 3:17); then your garments (τὰ ἱμάτιά σου) will rise quickly. The Septuagint has τὰ ἰάματά σου, "your healings". Lake prints ἱμάτια with the manuscripts; Lightfoot corrects to the Septuagint. The people prepared (ἡτοίμασεν) in his beloved (prepared as a bride, 21:2; the beloved city, 20:9) |
+| 4.1–14 | the end-time of Rev 12–13 and 17: the beast from the sea with ten horns, the ten kings, the time cut short, the wage of each, the called and chosen, the seal | the error of the present time (12:9; 13:14); the final stumbling-block has drawn near (σκάνδαλον, in Revelation only before Balaam's teaching, 2:14; the time is near, 1:3; 22:10); the Master has cut short the times and the days, so that his beloved may hasten and come (ταχύνῃ … ἥξῃ: I come quickly, 22:7, 12, 20; until I come, ἥξω, 2:25; the devil's short time, 12:12) to his inheritance (21:7). Ten kingdoms will reign on the earth, and after them a little king; "and I saw (καὶ εἶδον) the fourth beast, evil and strong and more grievous than all the beasts of the sea (τὰ θηρία τῆς θαλάσσης), and ten horns rose from it" (and I saw a beast rising out of the sea, having ten horns, 13:1; the ten horns are ten kings, 17:12). The covenant broken at Sinai, so that the beloved Jesus's might be sealed in our heart (ἐγκατασφραγισθῇ: sealed on their foreheads, 7:3–4); become a perfect temple to God (3:12; 21:22); the Lord will judge the world, each receiving as he has done, the wage of evil before him (22:12; 20:12–13); lest, resting as the called, we fall asleep in our sins and the evil ruler take authority against us (wake up, Sardis, 3:2–3; the accuser, 12:10; 13:7); many called, few chosen (called and chosen and faithful, 17:14) |
+| 5.1–14 | the slain Lamb and the one who was dead and lives (Rev 1:5, 18; 5:6–12), the three times (1:19), the foundation of the world (13:8), the blood of the prophets (16:6; 18:24) | his flesh given to corruption so we are made pure by the blood of his sprinkling (1:5; 7:14); led as a sheep to slaughter, as a lamb (5:6, 9, 12); the past made known, the present made wise, the future not hidden (1:19); the Lord of all the world, to whom God said from the foundation of the world (ἀπὸ καταβολῆς κόσμου, 13:8; 17:8); to abolish death and show the resurrection from the dead, preparing the new people, he will judge (I was dead, and I hold the keys of death, 1:18; the first resurrection, 20:5–6; the dead judged, 20:12); the sun whose rays no one can face (his face as the sun shining, 1:16); the full sum of the sins of those who persecuted his prophets to death (they poured out the blood of saints and prophets, 16:6; 18:24); "assemblies of evildoers rose against me" (Ps 21:17; the synagogue of Satan, 2:9; 3:9) |
+| 6.1–19 | the precious foundations (Rev 21:14, 19) and Zion (14:1), the great and wonderful (15:1, 3), the last made as the first (21:5; 22:13), the dwelling and the temple (21:3, 22), the song (14:3; 15:3) and the reign (20:4–6; 22:5) | the stone set into the foundations of Zion, precious and chosen (the city's foundations adorned with every precious stone, 21:14, 19; Mount Zion, 14:1); "this is the great and wonderful day (ἡ ἡμέρα ἡ μεγάλη καὶ θαυμαστή) which the Lord made" (Ps 117:24 has "this is the day"; θαυμαστή is in the verse before; μεγάλη is added: a great and wonderful sign, 15:1; great and wonderful are your works, 15:3; the great day, 6:17; 16:14); the land of milk and honey as the new creation, "a second creation at the last: behold, I make the last things as the first" (Ἰδού, ποιῶ τὰ ἔσχατα ὡς τὰ πρῶτα: behold, I make all things new, 21:5; the first and the last, 22:13); hearts of stone removed, so that he would dwell in us; a holy temple (he will dwell with them, 21:3; its temple is the Lord God and the Lamb, 21:22); "I will sing to you in the assembly of saints" (the new song, 14:3; the song of Moses and of the Lamb, 15:3); ruling over the earth when we are made complete, heirs of the covenant (they reigned with Christ, 20:4–6; they will reign forever, 22:5; 21:7) |
+| 7.1–11 | the one coming with the clouds, seen by those who pierced him, mourned by the tribes (Rev 1:7), in the long robe (1:13), the scarlet (17:3–4), and the kingdom through affliction (1:9) | the Day of Atonement: the goats, the people fasting and mourning (κοπτομένου); the cursed goat crowned, scarlet wool on its head; "they will see him then, on that day, having the long robe, the scarlet, about his flesh, and they will say: is this not the one we once crucified, despising, piercing (κατακεντήσαντες) and spitting on him?" and "when they see him then coming (ἐρχόμενον)" (behold, he comes with the clouds, and every eye will see him, and those who pierced him, ἐξεκέντησαν, and all the tribes of the earth will mourn, κόψονται, over him, 1:7; one like a son of man clothed in a long robe, ἐνδεδυμένον ποδήρη, 1:13). The scarlet the book gives the harlot (κόκκινον, 17:3–4; 18:16) is here the goat's, which is Jesus, turned. Those who wish to see me and touch my kingdom must take me through affliction and suffering (θλιβέντες: your sharer in the affliction and the kingdom, 1:9) |
+| 8.1–7 | the twelve tribes and the twelve (Rev 7:4–8; 21:12–14), the tree (22:2), the filthy (22:11) and the hearing (2:7) | the red heifer: the boys who sprinkle are the twelve, for a testimony of the twelve tribes of Israel (the twelve tribes sealed, 7:4–8; the gates of the twelve tribes and the foundations of the twelve apostles, 21:12–14); the kingdom of Jesus on the tree (the tree of life, 22:2); in his kingdom there will be evil and foul days (ῥυπαραί: let the filthy be filthy still, 22:11); dark to those who did not hear the voice of the Lord (2:7) |
+| 9.1–9 | the refrain of the seven letters (Rev 2:7–3:22; 13:9), the deceiving angel (12:9; 20:3), the seal (7:3; 9:4) and the number of a name (13:18) | the circumcision of the ears: "with the hearing of the ear they obeyed me"; "the Spirit of the Lord prophesies: who is it who wants to live forever? let him hear with hearing (ἀκοῇ ἀκουσάτω) the voice of my servant": Isaiah 50:10 has ὑπακουσάτω; ἀκουσάτω is the form of the book's refrain, let the one who has an ear hear (ἀκουσάτω) what the Spirit says to the churches (2:7–3:22, seven times; 13:9), where the gospels have ἀκουέτω; to the conqueror, the tree of life and the crown of life (2:7, 10); an evil angel deceived them (12:9; 20:3, 8); circumcised for a seal (σφραγῖδα: 7:3; 9:4); the 318 read by its letters, ΙΗ for Jesus and Τ for the cross (let the one with understanding count the number of the beast, for it is the number of a man, 13:18) |
+| 10.1–12 | *reading*: the unclean birds of Babylon (Rev 18:2) and the unclean outside (21:27; 22:15) | the food laws read as manners of life: do not be like the swine, the eagle, the hawk, the raven, the adulterer, the corrupter |
+| 11.1–11 | the river and the tree of life (Rev 22:1–2), the eating that gives life (2:7), the blessing on those who wash (22:14), the wage repaid (22:12) and the spring of life (21:6) | water and the cross. They forsook me, the spring of life (21:6; 22:1); you will see a king with glory (22:4; 19:16); the tree planted by the streams of water, giving its fruit in its season, its leaf not falling (Ps 1:3: the tree of life on either side of the river, bearing its fruit each month, 22:2). "Blessed are those who, having hoped on the cross, went down into the water" (blessed are those who wash their robes, so that they may have the right to the tree of life, 22:14); the wage in its season, "then I will repay" (my wage is with me, to repay each, 22:12); the leaves that do not fall are every word from your mouth in faith and love, for the conversion and hope of many (the leaves of the tree for the healing of the nations, 22:2); "there was a river flowing on the right, and beautiful trees rose from it, and whoever eats of them will live forever" (Ezek 47; the river of the water of life from the throne, and the tree of life, 22:1–2; I will give him to eat of the tree of life, 2:7); we go down into the water full of sins and filth (ῥύπου, 22:11) and come up bearing fruit |
+| 12.1–11 | the ancient serpent (Rev 12:9; 20:2), the conquering (12:11), "take the book … write" (10:8–9; 1:11, 19), the Son of God who speaks (2:18) and the right hand (3:21) | the cross in figures: blood dripping from a tree; Moses' arms stretched out while Israel conquers (ἐνίκα: they conquered him, 12:11); the bronze serpent on the tree, the transgression through the serpent in Eve (the ancient serpent, called the devil, 12:9; 20:2). "Take a book into your hands and write what the Lord says, that the Son of God will cut off by the roots the whole house of Amalek in the last days" (Λάβε βιβλίον εἰς τὰς χεῖράς σου καὶ γράψον, ἃ λέγει κύριος): Exodus 17:14 has "write this for a memorial in a book". The added words are the book's: take the book open in the angel's hand (λάβε τὸ βιβλίον, 10:8–9); write in a book what you see (γράψον εἰς βιβλίον, 1:11); write: thus says the Son of God (τάδε λέγει ὁ Υἱὸς τοῦ Θεοῦ, 2:18); then "sit at my right hand" (3:21) and "I will shatter the strength of kings" (19:18–19) |
+| 13.1–7 | *reading*: those who say they are Jews and are not (Rev 3:9) | which people inherits: the elder serves the younger (Rebecca; Ephraim and Manasseh); Abraham, father of the nations who believe in uncircumcision |
+| 14.1–9 | the redeemed people (Rev 5:9; 14:3–4), the blind and the prison (3:17–18; 2:10), the nations walking by the light (21:24) and the recompense (22:12) | the covenant given at Sinai; the people unworthy; the Lord himself gave it to us as a people of inheritance; redeemed from darkness to prepare a holy people (bought for God, 5:9; 14:3–4); a light of the nations, to open the eyes of the blind and bring the prisoners out of prison (the nations will walk by its light, 21:24; you are blind, eyesalve to anoint your eyes, 3:17–18; the devil will throw some of you into prison, 2:10); the day of recompense (22:12) |
+| 15.1–9 | the thousand years (Rev 20:2–7), the end of the lawless and the judgment (19:20; 20:10–12), the sun, moon and stars (6:12–13; 8:12; 21:23), the rest (14:13), all things made new (21:4–5) and the new world (21:1) | the sabbath: six days are six thousand years, "for a day with him signifies a thousand years" (Ps 89:4; 20:2–7); "and he rested on the seventh day: when his Son comes and abolishes the time of the lawless one, and judges the ungodly, and changes the sun and the moon and the stars, then he will rest well on the seventh day" (the beast and the false prophet seized, 19:20; the devil thrown into the lake, 20:10; the dead judged, 20:12; the sun black, the moon blood, the stars fallen, 6:12–13; the city needs no sun or moon, 21:23; that they may rest, 14:13); we will keep it holy when lawlessness is no more and all things have become new (καινῶν δὲ γεγονότων πάντων: death will be no more, 21:4; behold, I make all things new, 21:5); the beginning of an eighth day, which is the beginning of another world (the new heaven and the new earth, 21:1). In 15.4–8 Barnabas runs the book's order: the thousand years, the end of the lawless one and the judgment, the lights changed, all things new, another world |
+| 16.1–10 | Babylon become a dwelling of demons (Rev 18:2), the temple and the city given over (11:1–2), the name written on the pillar in the temple (3:12), the open door (3:8, 20; 4:1) and the temple of the new city (21:22) | not the building: "heaven is my throne" (4:2); the city, the temple and the people handed over in the last days (the court outside the temple given to the nations, who will trample the holy city, 11:2); when the week is complete a temple of God will be built gloriously on the name of the Lord (I will write on him the name of my God and the name of the city of my God, a pillar in the temple, 3:12). Before we believed, our heart's dwelling (κατοικητήριον) was full of idolatry and was a house of demons (οἶκος δαιμονίων: Babylon has become a dwelling of demons, κατοικητήριον δαιμονίων, 18:2); now God truly dwells in our dwelling, and we are created again from the beginning (21:3, 5; the beginning of God's creation, 3:14); he opens to us the door of the temple, which is the mouth, and leads us into the incorruptible temple (I have set before you an open door, Philadelphia, 3:8; I stand at the door and knock, Laodicea, 3:20; a door opened in heaven, 4:1; its temple is the Lord God and the Lamb, 21:22), prophesying in us (19:10) |
+| 17.1–2 | the three times (Rev 1:19) and the mystery (1:20) | if I write about things present or to come, you will not understand, because they lie in parables |
+| 18.1–20.2 | the dragon and his angels against Michael's (Rev 12:7–9), the Lord who was and is (1:8; 4:8), the city's light (21:24; 22:5), the day of judgment (20:12), the words not added to or taken from (22:18–19), and the vice list of those outside (21:8; 22:15; 9:21) | two ways, of light and of darkness: over one are set the light-bearing angels of God, over the other the angels of Satan (the dragon and his angels … called the devil and Satan, 12:7–9); one is Lord from ages to ages, the other ruler of the present time of lawlessness (12:12; 13:5). The way of light: commandments (19.1–12), with "remember the day of judgment night and day" (20:10, 12), "know the good paymaster of the reward" (22:12), "keep what you received, neither adding nor taking away" (μήτε προστιθεὶς μήτε ἀφαιρῶν: if anyone adds … if anyone takes away, 22:18–19, with Deut 4:2), "hate evil to the end" (you hate the works of the Nicolaitans, which I also hate, 2:6). The way of the black one is crooked and full of curse (no more curse, 22:3), the way of eternal death: idolatry, adultery, murder, robbery, sorcery (φαρμακεία), magic … loving the lie (ἀγαπῶντες ψεῦδος: outside are the sorcerers and the fornicators and the murderers and the idolaters and everyone who loves and makes a lie, πᾶς φιλῶν καὶ ποιῶν ψεῦδος, 22:15; 21:8; their murders and sorceries, 9:21) |
+| 21.1–9 | the works and the wage (Rev 20:12–13; 22:12), the time near (22:10) and the closing grace (22:21) | the one who does these will be glorified in the kingdom of God; the one who chooses those will perish with his works (their works follow them, 14:13); therefore resurrection, therefore recompense; "near is the day when all will perish with the evil one; near is the Lord and his wage" (ἐγγὺς ὁ κύριος καὶ ὁ μισθὸς αὐτοῦ: the time is near, 22:10; behold, I come quickly, and my wage is with me, 22:12); be found on the day of judgment; the Lord of glory and of all grace be with your spirit (22:21) |
+
+Of Barnabas's 194 sections, 166 lie inside units that recompose a scene or form of Revelation. 10.1–12 and 13.1–7 carry a reading only. 2.4–10 and 3.1–2 (Isaiah and Jeremiah against the sacrifices and the fast) do not reach the book.
+
+### Borrowings
+
+| Section | Revelation | What is taken | Grade | Older text shared or used |
+|---|---|---|---|---|
+| 1.1 | 1:5 (Τῷ ἀγαπῶντι ἡμᾶς); 1:4 | the Lord who loved us; peace | figure | |
+| 1.3 | 21:6; 7:17 (πηγή) | the spring of the Lord | figure | |
+| 1.6 | 21:6; 22:13 (ἡ ἀρχὴ καὶ τὸ τέλος) | beginning and end, twice | close | |
+| 1.7 | 1:19 (ἃ εἶδες καὶ ἃ εἰσὶν καὶ ἃ μέλλει γενέσθαι μετὰ ταῦτα); 10:7; 6:10 (δεσπότης); 14:4 (ἀπαρχή) | the three times, made known through the prophets; firstfruits | close | |
+| 1.8 | 2:20 | not as a teacher | *reading* | |
+| 2.1–2 | 13:5–7 (ἐδόθη αὐτῷ ἐξουσία ποιῆσαι); 13:10; 14:12 (ἡ ὑπομονὴ καὶ ἡ πίστις τῶν ἁγίων) | the active one holding the authority; endurance as faith's helper | close | |
+| 3.3–4 | 3:17–18 (ἱμάτια λευκὰ ἵνα περιβάλῃ … ἡ αἰσχύνη τῆς γυμνότητός σου) | the naked clothed; "your garments" for the Septuagint's "your healings", as the manuscripts read | figure | Isa 58:7–8 (ἐὰν ἴδῃς γυμνόν, περίβαλε; τὰ ἰάματά σου) |
+| 3.6 | 21:2; 20:9 (τὴν πόλιν τὴν ἠγαπημένην) | prepared in the beloved | *reading* | |
+| 4.1 | 12:9; 13:14 | the error of the present time | figure | |
+| 4.3 | 2:14 (σκάνδαλον); 1:3; 22:10; 22:7, 12, 20; 2:25 (ἥξω); 12:12 | the stumbling-block near; the times cut short so the beloved hastens and comes | figure | 1 Enoch (cited as γέγραπται) |
+| 4.4–5 | 13:1 (Καὶ εἶδον ἐκ τῆς θαλάσσης θηρίον ἀναβαῖνον, ἔχον κέρατα δέκα); 17:3, 7, 12 (τὰ δέκα κέρατα … δέκα βασιλεῖς εἰσιν) | "and I saw" the fourth beast, worse than "the beasts of the sea", with ten horns; ten kings | close | Dan 7:3, 7, 24: both Greek versions have ἐθεώρουν and "all the beasts before it"; Barnabas has καὶ εἶδον, the book's word, and "the beasts of the sea" |
+| 4.8 | 7:2–4 (σφραγίζω) | the covenant sealed in the heart | figure | Exod 32:19 |
+| 4.11 | 3:12; 21:22 (ναός) | a perfect temple to God | figure | |
+| 4.12 | 22:12 (ἀποδοῦναι ἑκάστῳ ὡς τὸ ἔργον ἐστὶν αὐτοῦ); 20:12–13; 2:23 | each receives as he has done; the wage before him | close | Isa 40:10; 62:11 (ὁ μισθὸς αὐτοῦ μετ’ αὐτοῦ, καὶ τὸ ἔργον ἐναντίον αὐτοῦ) |
+| 4.13 | 3:2–3; 12:10; 13:7 | sleeping in sins; the evil ruler's authority | figure | |
+| 4.14 | 17:14 (κλητοὶ καὶ ἐκλεκτοί) | many called, few chosen | figure | Matt 22:14 (verbatim) |
+| 5.1 | 1:5; 7:14 | the blood of his sprinkling | figure | Isa 52:15 |
+| 5.2 | 5:6, 9, 12 (ἐσφαγμένον) | the lamb led to slaughter | figure | Isa 53:5–7 |
+| 5.3 | 1:19 | past, present, future | close | |
+| 5.5 | 13:8; 17:8 (ἀπὸ καταβολῆς κόσμου) | from the foundation of the world | figure | Gen 1:26 |
+| 5.6–7 | 1:18; 20:5–6, 12–14; 21:3–5 | death abolished, the resurrection shown, the new people prepared, the judgment | figure | |
+| 5.10 | 1:16 (ἡ ὄψις αὐτοῦ ὡς ὁ ἥλιος φαίνει) | the sun no one can face | *reading* | |
+| 5.11 | 16:6; 18:24 (αἷμα προφητῶν) | those who persecuted his prophets to death | figure | |
+| 5.13 | 2:9; 3:9 (συναγωγὴ τοῦ Σατανᾶ) | assemblies of evildoers | *reading* | Ps 21:17 |
+| 6.2 | 21:14, 19 (οἱ θεμέλιοι … παντὶ λίθῳ τιμίῳ κεκοσμημένοι); 14:1 | the precious stone in Zion's foundations | figure | Isa 28:16 |
+| 6.4 | 15:1 (σημεῖον … μέγα καὶ θαυμαστόν); 15:3 (Μεγάλα καὶ θαυμαστὰ τὰ ἔργα σου); 6:17; 16:14 | "the great and wonderful day". μέγας with θαυμαστός in one verse in the New Testament: Rev 15:1, 3 only | close | Ps 117:23–24 (θαυμαστή in 117:23; "this is the day" without μεγάλη) |
+| 6.13 | 21:5 (Ἰδοὺ καινὰ ποιῶ πάντα); 22:13 (ὁ πρῶτος καὶ ὁ ἔσχατος); 21:1 | "behold, I make the last as the first": a second creation at the end | close | Isa 43:19 (ἰδοὺ ποιῶ καινά) |
+| 6.14–15 | 21:3 (σκηνώσει μετ’ αὐτῶν); 21:22 | he dwells in us; a holy temple | figure | Ezek 11:19; 36:26 |
+| 6.16 | 14:3; 15:3 | singing in the assembly of saints | figure | Ps 21:23 |
+| 6.17–19 | 20:4, 6; 22:5 (βασιλεύσουσιν); 21:7 | ruling when made complete; heirs of the covenant | figure | Gen 1:26–28 |
+| 7.5 | 1:7 (κόψονται ἐπ’ αὐτὸν πᾶσαι αἱ φυλαὶ τῆς γῆς) | the people mourning | close | Lev 16:29; Zech 12:10 |
+| 7.9–10 | 1:7 (ὄψεται αὐτὸν πᾶς ὀφθαλμὸς καὶ οἵτινες αὐτὸν ἐξεκέντησαν); 1:13 (ἐνδεδυμένον ποδήρη); 17:3–4 (κόκκινον) | "they will see him then on that day, having the long robe, the scarlet, … whom we pierced"; "when they see him coming". ποδήρης in the New Testament: Rev 1:13 alone. κόπτω with ἐκκεντέω in one verse: Rev 1:7 alone | close | Zech 12:10; Lev 16 |
+| 7.11 | 1:9 (συγκοινωνὸς ἐν τῇ θλίψει καὶ βασιλείᾳ καὶ ὑπομονῇ) | touching the kingdom through affliction. θλῖψις with βασιλεία: Acts 14:22 and Rev 1:9 | figure | |
+| 8.3 | 7:4–8; 21:12, 14 | the twelve, for the twelve tribes | figure | Num 19 |
+| 8.5–6 | 22:2 (ξύλον ζωῆς); 22:11 (ὁ ῥυπαρὸς ῥυπανθήτω ἔτι) | the kingdom on the tree; foul days | figure | |
+| 9.1, 3 | 2:7–3:22; 13:9 | hearing | figure | Ps 17:45; Isa 33:13; Jer 4:4 |
+| 9.2 | 2:7, 11, 17, 29; 3:6, 13, 22; 13:9 (ἀκουσάτω) | "the Spirit of the Lord prophesies … ἀκοῇ ἀκουσάτω": ἀκουσάτω is the refrain's form, eight times in Revelation (the gospels' refrain has ἀκουέτω) | close | Isa 50:10 (ὑπακουσάτω τῆς φωνῆς τοῦ παιδὸς αὐτοῦ); Ps 33:13 |
+| 9.4 | 12:9; 20:3, 8, 10 | an evil angel deceived | figure | |
+| 9.6 | 7:2–4; 9:4 (σφραγίς) | circumcised for a seal | figure | |
+| 9.8 | 13:18 (ἀριθμὸς γὰρ ἀνθρώπου ἐστίν) | a name read by the number of its letters | figure | Gen 14:14; 17:23 |
+| 10.4–5 | 18:2 (ὀρνέου ἀκαθάρτου); 21:27; 22:15 | unclean birds; the unclean | *reading* | Lev 11; Deut 14 |
+| 11.2 | 21:6 (ἐκ τῆς πηγῆς τοῦ ὕδατος τῆς ζωῆς); 7:17 | the spring of life | figure | Jer 2:13 (πηγὴν ὕδατος ζωῆς) |
+| 11.5 | 22:4; 19:16 | seeing the king with glory | figure | Isa 33:16–17 |
+| 11.6–8 | 22:2 (ξύλον ζωῆς ποιοῦν καρποὺς … καὶ τὰ φύλλα τοῦ ξύλου εἰς θεραπείαν τῶν ἐθνῶν); 22:14 (μακάριοι οἱ πλύνοντες τὰς στολὰς αὐτῶν); 22:12 | the tree by the water in its season; its leaves for the many; blessed are those who went down into the water; "I will repay" | close | Ps 1:3 |
+| 11.10 | 22:1–2 (ποταμὸν ὕδατος ζωῆς … ξύλον ζωῆς); 2:7 (φαγεῖν ἐκ τοῦ ξύλου τῆς ζωῆς) | the river, the trees, whoever eats lives forever | close | Ezek 47:1–12; Gen 3:22 |
+| 11.11 | 22:11, 14; 7:14 | down into the water full of sins and filth | figure | |
+| 12.2 | 12:11 (ἐνίκησαν) | Israel conquering | figure | Exod 17:11 |
+| 12.5–7 | 12:9; 20:2 (ὁ ὄφις ὁ ἀρχαῖος) | the serpent and Eve | figure | Num 21:6–9; Gen 3 |
+| 12.9 | 10:8–9 (λάβε τὸ βιβλίον τὸ ἠνεῳγμένον ἐν τῇ χειρὶ τοῦ ἀγγέλου); 1:11 (ὃ βλέπεις γράψον εἰς βιβλίον); 2:18 (τάδε λέγει ὁ Υἱὸς τοῦ Θεοῦ) | "take a book into your hands and write what the Lord says"; the Son of God. λαμβάνω with βιβλίον: Heb 9:19 and Rev 5:8, 9; 10:8 | close | Exod 17:14 (κατάγραψον τοῦτο εἰς μνημόσυνον εἰς βιβλίον) |
+| 12.10–11 | 3:21; 19:15–19 | the right hand; the kings | figure | Ps 109:1; Isa 45:1 |
+| 13.2–5 | 3:9 | the elder serving the younger | *reading* | Gen 25:23; 48:13–19 |
+| 14.4–6 | 5:9; 14:3–4 | a people of inheritance, redeemed | figure | |
+| 14.7–8 | 3:17–18; 2:10; 21:24 | light of the nations; blind eyes; prison | figure | Isa 42:6–7; 49:6 |
+| 14.9 | 22:12; 18:6 | the day of recompense | figure | Isa 61:1–2 |
+| 15.4 | 20:2–7 (χίλια ἔτη) | a day as a thousand years | figure | Ps 89:4 |
+| 15.5 | 19:20; 20:10–12; 6:12–13; 21:23; 14:13 | the lawless one's time ended, the ungodly judged, the lights changed, the rest | close | |
+| 15.7–8 | 21:4–5 (οὐκ ἔσται ἔτι … καινὰ ποιῶ πάντα); 21:1 | lawlessness no more, all made new; another world | close | |
+| 16.2 | 4:2; 21:22 | heaven the throne; no house | figure | Isa 66:1 |
+| 16.5 | 11:1–2 (ἐδόθη τοῖς ἔθνεσιν) | the city, temple and people handed over | figure | 1 Enoch 89:56 (cited as γραφή) |
+| 16.6 | 3:12; 21:22 | the temple built on the name | figure | 1 Enoch 91:13; Dan 9:24–27 |
+| 16.7–8 | 18:2 (ἐγένετο κατοικητήριον δαιμονίων) | the heart's dwelling a house of demons, full of idolatry, become God's dwelling. κατοικητήριον in the New Testament: Eph 2:22 and Rev 18:2 | close | |
+| 16.9 | 3:8 (θύραν ἠνεῳγμένην); 3:20; 4:1; 3:12; 19:10 | the door of the temple opened; prophesying in us | figure | |
+| 17.2 | 1:19–20 | present and to come, in parables | figure | |
+| 18.1 | 12:7–9 (ὁ δράκων … καὶ οἱ ἄγγελοι αὐτοῦ) | the angels of Satan over the way of darkness | figure | |
+| 18.2 | 1:8; 4:8; 12:12; 13:5 | Lord from ages to ages; ruler of the present time | figure | |
+| 19.10 | 20:10, 12; 4:8 (ἡμέρας καὶ νυκτός) | the day of judgment, night and day | figure | |
+| 19.11 | 22:18–19 (ἐάν τις ἐπιθῇ … ἐάν τις ἀφέλῃ); 22:12; 2:6 | neither adding nor taking away; the paymaster; hating evil | figure | Deut 4:2 (οὐ προσθήσεσθε … οὐκ ἀφελεῖτε) |
+| 20.1–2 | 22:15 (οἱ φάρμακοι καὶ οἱ πόρνοι καὶ οἱ φονεῖς καὶ οἱ εἰδωλολάτραι καὶ πᾶς φιλῶν καὶ ποιῶν ψεῦδος); 21:8; 9:21; 22:3 | the way of death: idolatry, adultery, murder, sorcery, loving the lie; the curse. ψεῦδος with φιλέω: Rev 22:15 alone in the New Testament | close | |
+| 21.1 | 20:12–13; 14:13; 22:12 | perishing with one's works; resurrection and recompense | figure | |
+| 21.3 | 22:10 (ὁ καιρὸς γὰρ ἐγγύς ἐστιν); 22:12 (ὁ μισθός μου μετ’ ἐμοῦ) | "near is the Lord and his wage" | close | Isa 40:10; 62:11 |
+| 21.6 | 20:12 | found on the day of judgment | figure | |
+| 21.9 | 22:21 | the closing grace | figure | |
+
+### What Barnabas shows
+
+1. **Barnabas reads the law and the prophets as figures of the book's scenes.** The scapegoat is the one in the long robe whom "they will see then, on that day", "whom we pierced" (7.9; Rev 1:7, 13). The book's closing chapters are its sabbath (15; Rev 20–21) and its baptism (11; Rev 22:1–2, 14). Its temple is Babylon's house of demons become God's dwelling (16.7–8; Rev 18:2). Its two ways are the angels of God and of Satan (18; Rev 12:7–9), with the book's list of those outside (20; Rev 22:15).
+2. **Where it changes a scripture it quotes, the change is the book's wording:**
+   - "and I saw (καὶ εἶδον) … the beasts of the sea", against Daniel's ἐθεώρουν (4.5; Rev 13:1);
+   - "take a book into your hands and write what the Lord says … the Son of God", against Exodus 17:14 (12.9; Rev 10:8; 1:11; 2:18);
+   - ἀκουσάτω, the refrain's form, for Isaiah's ὑπακουσάτω (9.2);
+   - "the great and wonderful day" for the psalm's "this is the day" (6.4; Rev 15:1, 3; 6:17);
+   - "your garments" for Isaiah's "your healings", as the manuscripts read (3.4; Rev 3:18).
+
+   These join Hebrews and 1 Peter.
+3. **Barnabas 15 runs Rev 20–21 in order**, as 2 Peter 3 does: the thousand years, the end of the lawless one and the judgment, the lights changed, all things new, another world.
+4. **Laodicea is present without being the spine:**
+   - the naked clothed and the garments (3.3–4; Rev 3:17–18);
+   - the blind eyes opened (14.7; 3:17–18);
+   - the door (16.9; 3:20, with Philadelphia's 3:8);
+   - the right hand (12.10; 3:21);
+   - the beginning of creation and of all things new (16.8; 3:14);
+   - riches that are of the spirit: "rich in spirit" (19.2), the rich spring (1.3), "learn richly" (9.7), against "I am rich" (3:17).
+
+   The spine is the book's opening vision (Rev 1:7, 13, 19) and its close (Rev 20–22).
+5. **Items Barnabas shares with Revelation and with no other New Testament book**, read in both texts:
+   - ποδήρης (7.9; Rev 1:13);
+   - the mourning with the piercing (7.5, 9; Rev 1:7);
+   - μέγας with θαυμαστός (6.4; Rev 15:1, 3);
+   - loving the lie in the list of the excluded (20.2; Rev 22:15);
+   - the dwelling of demons (16.7; Rev 18:2; κατοικητήριον otherwise only Eph 2:22).
+
+---
+
+## Philip
+
+The body survives only in the Coptic of NHC II,3, seated as `nag-hammadi` (Konvicka/Marcion, GPL-2.0). It is read here unit by unit, in the 97 units of the working Greek edition (`philip/`, PHILIP-GREEK v0.1). In the configuration of the custody notebook (§5.19u) Philip holds Philadelphia.
+
+**What counts.** The working Greek cannot be the text traced. Where a Coptic word admits more than one Greek word, its rule R takes the transform source's word, Revelation's among them. Its tier F3 fills gaps from Revelation. Both were done by design, and both are marked in the edition (PHILIP-GREEK §1). Here a relation counts only when it rests on what the Coptic itself says: its sense, its sequence, and the Greek words the Coptic keeps as loans (named in the last column). A relation that rests on a rule-R choice or on a fill ⟦…⟧ is not counted. The finding aid cannot read this text, so there is no Aid column.
+
+### Units
+
+Philip is a collection of sayings and short arguments. No run of units recomposes a scene of Revelation for its length, as the letters' units do. So the units are classed one by one.
+
+- **Reaching the book, at figure or closer (43):** 2–5, 7–9, 11, 14–15, 17, 20, 24, 30, 33, 35, 37–38, 40, 42, 44–46, 48, 50, 52, 54–55, 59–62, 68, 72–74, 79, 83, 87, 93, 95–97.
+- ***Reading* only (28):** 1, 10, 13, 18, 19, 21, 26, 29, 31, 34, 36, 41, 47, 51, 63–64, 66, 70, 75–76, 78, 80, 84–86, 88–89, 91.
+- **Not reaching it (26):** 6, 12, 16, 22–23, 25, 27–28, 32, 39, 43, 49, 53, 56–58, 65, 67, 69, 71, 77, 81–82, 90, 92, 94.
+
+### Borrowings
+
+| Unit | Revelation | What the Coptic carries | Grade | The Coptic's own Greek; older text |
+|---|---|---|---|---|
+| 1 | 2:9; 3:9 (τῶν λεγόντων ἑαυτοὺς Ἰουδαίους εἶναι) | who is a Hebrew, who a proselyte, and who makes whom | *reading* | προσήλυτος |
+| 2 | 21:7 (ὁ νικῶν κληρονομήσει ταῦτα … αὐτὸς ἔσται μοι υἱός); 3:12 (γράψω ἐπ’ αὐτόν) | the son, not the slave, inherits; the inheritance written over to himself; those who inherit the living live | figure | κληρονομέω, κληρονομία, ἐλεύθερος |
+| 3 | 21:1–2 (τὴν πόλιν … κεκοσμημένην), 21:5; 20:13 | since the day the Christ came, the world is created, the cities are adorned, the dead one is carried out | figure | κοσμέω, κόσμος |
+| 4 | 14:14–19 (ὁ θερισμὸς τῆς γῆς) | sowing in the world, reaping in the other aeon | figure | αἰών (the fill "withered" not counted) |
+| 5 | 5:9; 14:3–4 (ἠγόρασας; ἠγοράσθησαν); 13:10 | the Christ came to buy, to save, to redeem; the soul taken captive and saved | figure | αἰχμάλωτος, λῃστής |
+| 7–8 | 2:17 (ὄνομα καινὸν γεγραμμένον ὃ οὐδεὶς οἶδεν εἰ μὴ ὁ λαμβάνων); 19:12 (ὄνομα γεγραμμένον ὃ οὐδεὶς οἶδεν εἰ μὴ αὐτός); 3:12 (τὸ ὄνομα τοῦ Θεοῦ μου) | one name is not uttered in the world, the name the Father gave the Son; those who have it perceive it and do not speak it, those who do not have it do not perceive it | close (8) | |
+| 9 | 12:9; 13:14 | the archons deceive through names | figure | ἄρχων |
+| 11 | 2:17 (τοῦ μάννα τοῦ κεκρυμμένου); 2:7 (ἐν τῷ παραδείσῳ τοῦ Θεοῦ); 14:15 | paradise had no bread; the Christ brought bread from heaven; the truth sown, few see it reaped | figure | παράδεισος |
+| 14 | 19:12, 16; 9:11 | the hidden name and the manifest; the name in two tongues | figure | |
+| 15 | 2:8 (ὃς ἐγένετο νεκρὸς καὶ ἔζησεν); 1:18 | he rose first, then died: Smyrna's order turned | figure | ἀνάστασις |
+| 17 | 3:4–5, 18 (ἱμάτια λευκὰ … ἡ αἰσχύνη τῆς γυμνότητός σου); 16:15; 19:8 | fearing to rise naked; in the kingdom the garments are better than those who wear them | figure | κληρονομέω; 1 Cor 15:50 |
+| 19 | 3:3 (ἥξω ὡς κλέπτης); 1:13–16 | Jesus took them by theft; seen in glory on the mountain | *reading* | |
+| 20 | 22:1–4 (ὁ θρόνος τοῦ Θεοῦ καὶ τοῦ Ἀρνίου … ὄψονται τὸ πρόσωπον αὐτοῦ); 3:18 | without the lamb no one sees the king; no one goes in to the king naked (the Greek's ἀρνίον is rule R; the Coptic has "lamb") | figure | |
+| 24 | 3:9 (ποιήσω αὐτοὺς ἵνα ἥξουσιν καὶ προσκυνήσουσιν ἐνώπιον τῶν ποδῶν σου) | the powers of the evil one serve the saints | figure | |
+| 30 | 12:9 (ὁ ὄφις ὁ ἀρχαῖος); 2:20–23 | adultery, then murder; the son of the serpent | figure | |
+| 33 | 1:13 (ἐν μέσῳ τῶν λυχνιῶν); 1:17; 22:13 (ὁ πρῶτος καὶ ὁ ἔσχατος); 11:1; 21:15–17 | the first name, the last name and the one in the middle; "the measured" | figure | |
+| 35 | 2:9; 3:9; 3:10 (τὸν λόγον τῆς ὑπομονῆς μου) | "if you say, I am a Jew … I am a Christian": only the last disturbs; a name they cannot bear to hear | figure | ὑπομένω |
+| 37 | 2:27 (ὡς τὰ σκεύη τὰ κεραμικὰ συντρίβεται); 4:6; 15:2; 21:18 | earthen vessels, once broken, perish; glass vessels are made again | figure | σκεῦος |
+| 38 | 3:17 (σὺ εἶ ὁ ταλαίπωρος) | "in vain the wretched toiled". ταλαίπωρος in the New Testament: Rom 7:24 and Rev 3:17 | close | ταλαίπωρος |
+| 40 | 7:14 (ἐλεύκαναν αὐτὰς ἐν τῷ αἵματι τοῦ Ἀρνίου); 3:4–5 | seventy-two colours cast in, brought up all white | figure | |
+| 42 | 1:4, 8; 4:8 (ὁ ὢν καὶ ὁ ἦν καὶ ὁ ἐρχόμενος); 1:3; 22:7 | "blessed is the one who is before coming to be: the one who is, came to be, and will be" | figure | μακάριος |
+| 44, 52 | 3:11 (κράτει ὃ ἔχεις, ἵνα μηδεὶς λάβῃ τὸν στέφανόν σου); 3:12; 3:21 | the name taken from the one who has it at interest, or who does not acquire it; no longer a Christian but a Christ | figure | |
+| 45–46 | 19:7–9 (ὁ γάμος τοῦ Ἀρνίου); 18:23 (φωνὴ νυμφίου καὶ νύμφης); 21:2, 9; 22:17 | the mystery of marriage; the bridegroom and the bride, the bridal chamber | figure | νυμφίος, νύμφη, νυμφών |
+| 48 | 14:13 (ἵνα ἀναπαήσονται); 2:11; 20:6, 14 | found in rest; not walking in the Middle, which is death | figure | ἀνάστασις |
+| 50 | 20:1–3, 10, 14–15 | in a vision, some shut in a house of fire, bound with fire, under punishment | figure | |
+| 54 | 3:7–8 (ὁ ἀνοίγων καὶ οὐδεὶς κλείσει … θύραν ἠνεῳγμένην); 3:12 (ἔξω οὐ μὴ ἐξέλθῃ ἔτι) | the door shut; the Christ brings out those who went in and brings in those who went out | figure | Matt 6:6 |
+| 55 | 21:4 (ὁ θάνατος οὐκ ἔσται ἔτι) | no death | figure | |
+| 59 | 14:4 (παρθένοι γάρ εἰσιν); 19:7–9 | the bridal bed for the free and the virgins, not for the defiled | figure | παρθένος |
+| 60 | 3:18 (κολλούριον ἐγχρῖσαι τοὺς ὀφθαλμούς σου ἵνα βλέπῃς) | no one sees without light; the light is the anointing | figure | χρῖσμα |
+| 61 | 11:19; 15:5; 4:1; 21:13 | three houses open to the west, the south and the east; the holy of holies; the veil torn so that some from below go up | figure | (the fills on the new Jerusalem not counted) |
+| 62, 83 | 3:4–5, 18; 12:1 | putting on the perfect light, unseen and unseized by the powers | figure | |
+| 68, 73 | 2:7 (ἐκ τοῦ ξύλου τῆς ζωῆς, ὅ ἐστιν ἐν τῷ παραδείσῳ τοῦ Θεοῦ); 22:2; 11:4; 13:4, 8, 12; 3:9 | two trees in paradise; the tree of life in the midst of the garden, and the olive of the anointing; humans worship beasts, and the gods should worship humans | figure | παράδεισος; Gen 2:9 |
+| 72 | 20:5–6 (ἡ ἀνάστασις ἡ πρώτη … ὁ δεύτερος θάνατος οὐκ ἔχει ἐξουσίαν) | the resurrection received first, while living | figure | ἀνάστασις |
+| 74 | 2:7; 2:17 | food brought from there, so they might not die | figure | |
+| 79 | 17:4 (ποτήριον … γέμον); 5:8 | the cup of prayer, full | figure | |
+| 87 | 2:20–23 | the children bear the likeness of the adulterer | figure | |
+| 93 | 17:1–5; 19:7–8; 21:2, 9; 22:15 | the bride who fornicates if she goes out and is seen; the dogs with the crumbs | figure | νυμφίος, νύμφη |
+| 95 | 17:8, 11 (ἦν καὶ οὐκ ἔστιν καὶ μέλλει ἀναβαίνειν) | those of ignorance "neither were, nor are, nor will be" | figure | |
+| 96 | 12:14 (ἐδόθησαν τῇ γυναικὶ αἱ δύο πτέρυγες … ἵνα πέτηται εἰς τὴν ἔρημον … ἀπὸ προσώπου τοῦ ὄφεως); 12:15 (ὕδωρ ὡς ποταμόν); 11:19 (ἡ κιβωτὸς τῆς διαθήκης αὐτοῦ); 20:11 (ἔφυγεν); 1:6 | the godhead will flee, under the wings of the cross; this ark their salvation when the flood of water prevails; the veil torn; the priests go in within the veil | close | κιβωτός, καταπέτασμα, ἀρχιερεύς, φυλή; Matt 27:51 |
+| 97 | 22:5 (νὺξ οὐκ ἔσται ἔτι); 21:23–25; 22:1; 13:10 | the perfect light flows out on everyone; the captives redeemed; the day that does not set, nor its light | figure | αἰχμάλωτος |
+
+### What Philip shows
+
+1. **The received reading, first and in full.** The Gospel according to Philip is a third-century collection of excerpts from a Valentinian circle, built around five mysteries: baptism, anointing, thanksgiving, redemption and the bridal chamber. Its marriage, anointing and light belong to that sacramental speech, and it has no special relation to Revelation.
+2. **What the Coptic shows, read against Revelation whole.** Its relation to the book is unlike that of the letters. No run of units recomposes a scene. The sayings take single figures: 43 of 97 units reach the book, 28 more by reading only, and 26 not at all. Three relations are close:
+   - the name no one knows except the one who has it (8; Rev 2:17; 19:12);
+   - ταλαίπωρος, a Greek word the Coptic keeps (38; Rev 3:17);
+   - the godhead fleeing on wings as the flood of water prevails, with the ark (96; Rev 12:14–15; 11:19).
+3. **The figures it takes are the seven letters' and the end's.** Philadelphia is the letter it reaches most, in eleven units (counting those by reading). Its items reached are the door (54, 61), those who say they are Jews (1, 35), the worship at the feet (24, 68), "I have loved you" (41), the crown that no one is to take, here the name (44, 52), and the name and the temple (8, 13). Laodicea comes next, in seven units: ταλαίπωρος, the naked, the garments, the anointing to see, the throne (17, 20, 38, 52, 60, 62, 83). Every other church is reached once or more:
+   - Pergamum: the hidden name, the bread from heaven (8, 11);
+   - Thyatira: the earthen vessels, the adulterer's children (37, 30, 87);
+   - Sardis: the thief, the white (19, 40);
+   - Smyrna: dead and alive, turned (15);
+   - Ephesus: the tree of life in paradise (68, 73).
+
+   The end it reaches is the marriage and the bride, the first resurrection, death no more, and light without night.
+4. **The working Greek carries more of Revelation's words than the Coptic warrants, by design.** Rule R and tier F3 put them there. This trace does not count them. The critical edition owed for deposit, "with the reasoning for each reconstruction", should keep that line visible on every page.
+
+---
+
 ## The letters so far, counted
 
 | Letter | Verses | Inside units recomposing Revelation | Verses with a close borrowing | Verses with a figure | *Reading* only | Elsewhere |
@@ -705,6 +920,11 @@ Of Hebrews's 303 verses, 269 lie inside units that recompose a scene or form of 
 | 1 John | 105 | 95 | 17 (1:6, 1:8, 1:10, 2:4, 2:6, 2:9, 2:12–14, 2:29, 3:7, 3:12, 4:1, 4:4, 4:20, 5:4–5) | 53 | 1:3–4, 3:13, 4:12, 4:14, 5:13; 4:7–16 | |
 | Hebrews | 303 | 269 | 29 (1:5, 3:6–7, 3:14–15, 4:7, 4:9–10, 4:12, 6:10–11, 9:4, 10:33–34, 10:37, 11:10, 11:16, 11:38–40, 12:2, 12:5–6, 12:17, 12:22, 13:11–13, 13:21) | 83 | 2:17, 7:3, 7:25, 9:19, 11:7, 11:26, 12:15, 13:1; 7:1–28 | 13:17–19, 13:22–24 |
 | **All eight** | **735** | **660** | **108** | | | |
+
+| Configuration's two | Measure | Inside units recomposing Revelation | Close | Figure | *Reading* only | Not reaching |
+|---|---|---|---|---|---|---|
+| Barnabas | 194 sections | 166 | 27 sections | 60 | 10 (and 10.1–12, 13.1–7) | 2.4–10, 3.1–2 |
+| Philip | 97 units | none as runs; 43 units reach the book | 3 units (8, 38, 96) | 40 | 28 | 26 |
 
 On "close to the seven" (§9.8): in Jude, 2–3 John and James the seven church letters are the form, or the spine; in 1 Peter they are present, and the spine is the Lamb, the dragon and Babylon; in 2 Peter Pergamum and Thyatira carry the middle chapter, and the end of the book (Rev 20–21) carries the last; in 1 John the letters' speech forms (the self-called who lie, "write … I know … the one who conquers") become the letter's own; in Hebrews all seven are worked into the exhortations, and the spine is the heavenly sanctuary and the book's last scenes. Jude is a church letter about the insiders of 2:14–24; 2 John is Thyatira turned; 3 John is the church letter refused. Each also reaches the rest of the book: Jude across fifteen chapters; 2 John to Babylon's call (18), the end (20, 22) and the unwritten (10); 3 John to the accuser (12), the face (22) and the unwritten (10).
 
@@ -739,7 +959,11 @@ The received reading takes the catholic letters and Hebrews as separate witnesse
 
    Where its top five holds nothing, that is not evidence of no relation (CR 5.19cv).
 
-This is a reading of the eight letters and is not deposited.
+**Barnabas and Philip** (the configuration's Laodicea and Philadelphia, §5.19u), read the same way:
+- **Barnabas behaves like the eight.** 166 of its 194 sections lie inside units that recompose Revelation. Chapter 15 runs Rev 20–21 in order. Where it changes a scripture it quotes, the change is Revelation's wording five times: καὶ εἶδον and "the beasts of the sea" against Daniel; "take a book … write" against Exodus 17:14; ἀκουσάτω against Isaiah 50:10; "great and wonderful" against Psalm 117; "garments" against Isaiah 58:8.
+- **Philip, read from its Coptic, does not.** It takes single figures from the seven letters and the end, Philadelphia most, and recomposes no scene. What the Coptic of NHC II,3 bears is a different kind of relation from the letters'.
+
+This is a reading of the eight letters, with Barnabas and Philip, and is not deposited.
 
 ### The finding aid, adjusted
 
