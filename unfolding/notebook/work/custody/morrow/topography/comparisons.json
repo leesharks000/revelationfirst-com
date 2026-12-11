@@ -57,11 +57,19 @@
         "order over the 86: rho 0.15 (first locus), 0.13 (median); the first sixth carries chapters 19–22 (28 loci) with 1–3 (18)"
       ],
       [
+        "R",
+        "GENERATION §C (CR 5.19ft): the genre steps at the 33 places where a Gospel parallel takes the Thomas unit's Revelation verse. Thomas stands one step from Revelation at all 33 (interior saying, no place or sequence); the Gospels two at all 33 (the saying set in a told life) and three at nine (returned to the end or fulfilled in the life). The third step brings the Gospel's wording back toward Revelation's (Matt 13:40–42, 49–50; Luke 12:39–40; Mark 13:31; Luke 23:29–30)"
+      ],
+      [
         "L",
         "Lee, 2026-12-05 13:45: \"a clean one genre step transform from revelation\"; 2026-12-11 13:48: \"thomas is the first and closest rev transform and co constitutive of it as a book\""
+      ],
+      [
+        "L",
+        "Lee, 2026-12-11 16:17: \"the Thomas claim depends on more than number of mappings. the claim is: most direct. one genre step: take the exteriorized apocalypse and translate it into interirorized sayings. one genre hop. versus the multiple genre hops of the gospels. thomas is intermediary betwren them, compositionally.\" The comparison is of distance in genre steps; the place is compositional, and the order of Thomas and the Synoptics in time stays unassigned (1 December)"
       ]
     ],
-    "vision_owes": "Four checks the file names: a blind second reader over the 88 and the 22; a sealed ring test, with the doublet list fixed from the Coptic by rule; the Synoptic surplus run as a sealed rule over every Synoptic-shared saying; the Greek papyri at the sayings they preserve. And the comparative half of \"most direct there is\": the traces read the letters at verse grain (east 660 of 735 verses, Paul 1,657 of 2,031 inside recomposed units); the same measure of closeness is owed for Thomas before it is set above them. \"Co-constitutive of it as a book\" (13:48) is Lee's claim; its ground is begun at the hinge (§A), and owed.",
+    "vision_owes": "Four checks the file names: a blind second reader over the 88 and the 22; a sealed ring test, with the doublet list fixed from the Coptic by rule; the Synoptic surplus run as a sealed rule over every Synoptic-shared saying; the Greek papyri at the sayings they preserve. And the comparative half of \"most direct there is\", which by Lee's ruling of 16:17 is distance in genre steps, not closeness at verse grain: begun at §C on the 33 shared verses; owed at the Gospel rows that have no Thomas parallel (the narrative events that take a vision directly), at the eighteen references where the Gospel takes another Revelation verse, and from a second reader of the step coding, blind to §C. \"Co-constitutive of it as a book\" (13:48) is Lee's claim; its ground is begun at the hinge (§A), and owed.",
     "received_full": "Thomas survives whole in one Coptic copy (NHC II), with Greek fragments in three Oxyrhynchus papyri dated about 130–250. It is dated about 120 (Ehrman, DeConick), or in its core to the first century by the independence school. It was made from the Synoptics (Gathercole, Goodacre, who find Synoptic redaction in its forms), or from a sayings tradition beside them, or grew from an apocalyptic Kernel of 30–50 by accretion (DeConick). Its order is a chain of catchwords. Its interior is Middle Platonist. Revelation, about 95, has no place in its making; Thomas is the Gospel without apocalyptic.",
     "received_stands_on": [
       [
@@ -98,7 +106,7 @@
       "R1",
       "R5"
     ],
-    "received_owes": "A reading of Thomas against Revelation whole, at the grain at which it is read against the Synoptics; an account of the fifteen units whose surplus over the Synoptic parallel is Revelation's; an account of the Laodicea letter set out across the book and the Thyatira letter held whole; and an account of a ring of doublets across a hundred sayings, which catchwords, joining neighbours, do not give.",
+    "received_owes": "A reading of Thomas against Revelation whole, at the grain at which it is read against the Synoptics; an account of the fifteen units whose surplus over the Synoptic parallel is Revelation's; an account of the Laodicea letter set out across the book and the Thyatira letter held whole; and an account of a ring of doublets across a hundred sayings, which catchwords, joining neighbours, do not give. And an account of why, at the 33 sayings where all three texts meet on one Revelation verse, Thomas stands one genre step from Revelation and the Gospel two or three, with the Gospel's third step returning to Revelation's wording.",
     "standing": {
       "vision": "R · T · V · I-x · L",
       "received": "M · N · R · H · V"
@@ -188,9 +196,21 @@
       [
         "C",
         "FRONT-SHARE (CR 5.19fg, measured again with Galatians at 5.19fj), front_share.py on the graded Borrowings rows of both traces: rows touching Rev 2–3, east 110 of 280 (0.393; without Hebrews 0.412), Paul 231 of 576 (0.401); Fisher p 0.82; letter-level permutation over 203,490 splits p 0.86; both fronts reach all 22 chapters"
+      ],
+      [
+        "T",
+        "the law in the book's own figures: 7:2–9, an angel ἀπὸ ἀνατολῆς ἡλίου with the seal, the tribes sealed ἐκ πάσης φυλῆς υἱῶν Ἰσραήλ (7:4–8), then the multitude ἐκ παντὸς ἔθνους (7:9); 21:12–13, the names of the twelve tribes on the gates, ἀπὸ ἀνατολῆς first and ἀπὸ δυσμῶν last; 21:24, περιπατήσουσιν τὰ ἔθνη διὰ τοῦ φωτὸς αὐτῆς"
+      ],
+      [
+        "T",
+        "the fronts' addresses: Jas 1:1 ταῖς δώδεκα φυλαῖς ταῖς ἐν τῇ Διασπορᾷ; 1 Pet 1:1 παρεπιδήμοις Διασπορᾶς; Paul ἐθνῶν ἀπόστολος (Rom 11:13), ἵνα ἡμεῖς εἰς τὰ ἔθνη, αὐτοὶ δὲ εἰς τὴν περιτομήν (Gal 2:9), εἰς τὴν Σπανίαν (Rom 15:24); φῶς ἐθνῶν (Acts 13:47, from Isa 49:6), φῶς εἰς ἀποκάλυψιν ἐθνῶν (Luke 2:32); Ἰουδαίῳ τε πρῶτον καὶ Ἕλληνι (Rom 1:16)"
+      ],
+      [
+        "L",
+        "Lee, 2026-12-11 16:19: \"the structure of the book is also a claum about a univeralizing law. this is the law. in greek. heading east to gather in the tribes and west with light for the nations\""
       ]
     ],
-    "vision_owes": "Owed correction. At the traces' grain the clause's contrast is not found (CR 5.19fg, measured again with Galatians at 5.19fj). Both fronts keep close to the seven: rows touching Rev 2–3 are east 0.393 and Paul 0.401 (thirteen letters, Galatians read against Revelation from GALATIANS-GENERATION), about three times the chapters' 0.126 share of the book; Fisher p 0.82, letter-level permutation p 0.86. Both draw on the whole book, all 22 chapters. The sentence should read that both fronts are held to the seven and both draw on the whole book. CONSTRAIN-01's tighter east (p 0.013) is a link-mass result that reading does not reproduce. What it saw holds at the level of letters: 1–3 John stand highest. But 1 Timothy, Colossians, Galatians and the Corinthian letters stand among the east.",
+    "vision_owes": "Owed correction. At the traces' grain the clause's contrast is not found (CR 5.19fg, measured again with Galatians at 5.19fj). Both fronts keep close to the seven: rows touching Rev 2–3 are east 0.393 and Paul 0.401 (thirteen letters, Galatians read against Revelation from GALATIANS-GENERATION), about three times the chapters' 0.126 share of the book; Fisher p 0.82, letter-level permutation p 0.86. Both draw on the whole book, all 22 chapters. The sentence should read that both fronts are held to the seven and both draw on the whole book. CONSTRAIN-01's tighter east (p 0.013) is a link-mass result that reading does not reproduce. What it saw holds at the level of letters: 1–3 John stand highest. But 1 Timothy, Colossians, Galatians and the Corinthian letters stand among the east. Lee's law (16:19) bears on what the clause reaches for: the fronts are not held differently in closeness, which the traces find equal; they run in two directions to two addressees, east to the tribes and west with light to the nations, and the book states the law in its own figures (7:2–9; 21:12–13, 24). The sentence's correction and this ground wait on the vision's next version, at the author's word.",
     "received_full": "The order of the seven churches is the circuit of a messenger on the road from Ephesus (Ramsay); the seals, trumpets and bowls are the book's own device and say nothing about the letters. The catholic letters are late, general and independent of Revelation; what they share with it is common apocalyptic stock, and 2 Peter's thousand years is Psalm 90:4.",
     "received_stands_on": [
       [
@@ -215,9 +235,9 @@
       "R4",
       "R8"
     ],
-    "received_owes": "For each rare item Revelation shares with one letter and the Septuagint lacks (HUB-INVENTORY, grade A: ten), a text other than Revelation that holds it; and why a messenger's circuit is also the order the trumpets take up.",
+    "received_owes": "For each rare item Revelation shares with one letter and the Septuagint lacks (HUB-INVENTORY, grade A: ten), a text other than Revelation that holds it; and why a messenger's circuit is also the order the trumpets take up. And an account of the fronts' addresses, the twelve tribes and the diaspora in the east and the nations in Paul, that does not read them as figures of one general church; and of why Revelation sends its seal from the east to the tribes before the nations (7:2–9).",
     "standing": {
-      "vision": "I-s · I-x · R · C",
+      "vision": "I-s · I-x · R · C · T · L",
       "received": "M · V · H · N"
     }
   },
@@ -1451,6 +1471,14 @@
       [
         "R",
         "read at the seat, CR 5.19ao"
+      ],
+      [
+        "T",
+        "Gal 2:9: Ἰάκωβος καὶ Κηφᾶς καὶ Ἰωάνης, οἱ δοκοῦντες στῦλοι εἶναι … ἵνα ἡμεῖς εἰς τὰ ἔθνη, αὐτοὶ δὲ εἰς τὴν περιτομήν. The east's named senders are the three named there for the circumcision (with Jude); Paul is named for the nations"
+      ],
+      [
+        "L",
+        "Lee, 2026-12-11 16:19: \"the structure of the book is also a claum about a univeralizing law. this is the law. in greek. heading east to gather in the tribes and west with light for the nations\". The front named by person is the front sent to the tribes; the front named by place is the one sent to the nations"
       ]
     ],
     "vision_owes": "The ledger of speaker and addressee, letter by letter across both fronts, with its counter-cases.",
@@ -1469,7 +1497,7 @@
       "R9",
       "R10"
     ],
-    "received_owes": "An account of the role-taking at Rom 7:24, 1 Cor 4:8 and Rom 2:17 that does not take its occasions from Acts.",
+    "received_owes": "An account of the role-taking at Rom 7:24, 1 Cor 4:8 and Rom 2:17 that does not take its occasions from Acts. And an account of why the senders the east is named by are the three Gal 2:9 names for the circumcision.",
     "standing": {
       "vision": "L · T · R",
       "received": "R · N"
@@ -2045,6 +2073,10 @@
       [
         "M",
         "Luther 1522: the four at the back, unnumbered (Pitts)"
+      ],
+      [
+        "L",
+        "Lee, 2026-12-11 16:19: \"the structure of the book is also a claum about a univeralizing law. this is the law. in greek. heading east to gather in the tribes and west with light for the nations\". Vaticanus and Alexandrinus set the east before Paul: the tribes first, then the nations, the order of Rom 1:16 (Ἰουδαίῳ τε πρῶτον καὶ Ἕλληνι) and of Rev 7:4–9"
       ]
     ],
     "vision_owes": "'The great Greek codices run the told lives, Acts, the catholic letters, and then Paul': Vaticanus and Alexandrinus do; Sinaiticus runs Paul before Acts. The sentence wants 'Vaticanus and Alexandrinus', or 'two of the three'. Luther's preface is unread at a seat.",
@@ -2064,7 +2096,7 @@
     ],
     "received_owes": "If nothing follows from the order, a reason the dating and the reading of the collection follow it: Revelation read as last because it stands last, Acts read between the told lives and the letters because it stands there.",
     "standing": {
-      "vision": "V · M",
+      "vision": "V · M · L",
       "received": "V · N"
     }
   }

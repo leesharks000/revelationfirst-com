@@ -1069,6 +1069,75 @@ The 17 weak units and the 12 with none located were read again against Revelatio
   - the same test on the Synoptic doublets of Matthew and Luke, as a control for whether collections ring at all;
   - Revelation's own ring (its sevens and its frame, 1:1–8 against 22:6–21), read, to see whether Thomas's hinge stands where Revelation's would on a fold.
 
+## The genre steps: Thomas between Revelation and the Gospels
+
+**Lee, 2026-12-11 16:17:** "note that the Thomas claim depends on more than number of mappings. the claim is: most direct. one genre step: take the exteriorized apocalypse and translate it into interirorized sayings. one genre hop. versus the multiple genre hops of the gospels. thomas is intermediary betwren them, compositionally."
+
+**C.1 The received account.** A sayings collection and a narrative Gospel are two forms of one material, the sayings of Jesus. On the dependence account (Gathercole, Goodacre) Thomas takes its sayings out of the Synoptic narratives and strips their settings. On the independence account it draws on a sayings tradition like the one the Synoptics drew on (Q), and the narrative Gospels set such sayings into a life. Either way the genre path runs between sayings and narrative. Revelation is not on it.
+
+**C.2 What is counted, and the steps.** The test bed is every place where a Gospel parallel to a Thomas saying, as GOSPEL-TRACE reads it, takes the same Revelation verse that Thomas takes. The parallels are the *Innocent* references of the units above: 100 references at 70 units. At 51 the Gospel trace has a row; at 33 that row shares a Revelation verse with the Thomas unit. At each of the 33 the three forms are set side by side, and the steps between them are named:
+
+- **Step 1, interiorize.** An exterior vision, scene or future becomes a saying (the operations of this file: scene to saying, future to now, above to within).
+- **Step 2, set in a told life.** The saying is given a place, an audience, an occasion, and a position in a sequence of a life.
+- **Step 3, re-exteriorize.** The saying is returned to the end (the Son of Man coming, the angels, the end of the age) or fulfilled as an event in the told life.
+
+Thomas's own frames are dialogue prompts without place or sequence: Mary asks (21), a woman in the crowd (79), they showed Jesus a gold coin (100). These are not step 2.
+
+**C.3 The thirty-three.** Settings and returns read in the seated Nestle 1904.
+
+| Th | Revelation | Gospel | Step 2: the told life | Step 3 |
+|---|---|---|---|---|
+| 4 | 1:17; 22:13, the first and the last | Mark 10:31 | after the man who ran up on the road (10:17) and Peter's "we have left everything" (10:28) | — ("the age to come", 10:30, stated, not staged) |
+| 5 | 1:1; 20:12, the unveiling; the books opened | Mark 4:22 | by the sea (4:1); alone with the twelve (4:10) | — |
+| 8 | 20:13, the sea gives up its dead | Matt 13:47–48 | by the sea (13:1); in the house (13:36) | 13:49–50: so at the end of the age; the angels separate; the furnace of fire |
+| 10 | 8:5, fire cast on the earth | Luke 12:49 | the crowds of myriads (12:1); to the disciples (12:22); Peter's question (12:41) | — (12:50, the baptism to be completed, points ahead in the life) |
+| 11 | 21:1, the first heaven and earth passed away | Mark 13:31 | on the Mount of Olives, opposite the temple (13:3) | the discourse of the end itself |
+| 16 | 6:4, peace taken from the earth; the great sword | Matt 10:34 | the twelve sent out (10:5) | — |
+| 20 | 18:2, a haunt of every bird | Mark 4:30–32 | by the sea (4:1) | — |
+| 21 | 16:15; 3:3, the thief | Matt 24:43 | on the Mount of Olives (24:3) | 24:44: the Son of Man comes at an hour you do not expect |
+| 21 | 14:14–16, the sickle; the harvest ripe | Mark 4:29 | by the sea (4:1) | — |
+| 32 | 21:10, the city on a great and high mountain | Matt 5:14 | on the mountain (5:1) | — |
+| 33 | 1:12, 20; 2:5, the lampstands | Mark 4:21 | by the sea (4:1) | — |
+| 35 | 20:2, the dragon bound | Mark 3:27 | the scribes come down from Jerusalem (3:22) | — |
+| 39 | 1:18; 3:7; 20:1, the keys | Luke 11:52 | at a Pharisee's meal (11:37); the lawyer (11:45) | — |
+| 39 | 3:7, who shuts | Matt 23:13 | to the crowds and the disciples (23:1), in Jerusalem | — |
+| 44 | 13:6; 16:9, 11, blasphemy | Mark 3:28–29 | the scribes from Jerusalem (3:22) | — |
+| 44 | 13:6 | Matt 12:31–32 | the healing and the Pharisees (12:22–24) | — ("the age to come", 12:32, stated) |
+| 48 | 8:8, a great mountain cast into the sea | Matt 21:21 | returning to the city at dawn, hungry; the fig tree (21:18–20) | — |
+| 57 | 14:15, the harvest | Matt 13:24–30 | by the sea (13:1); explained in the house (13:36) | 13:40–42: the end of the age; the Son of Man sends his angels; the furnace of fire |
+| 62 | 10:7; 1:20, the mystery | Mark 4:11 | alone with the twelve (4:10) | — |
+| 63 | 3:17; 18:7–8, "I am rich"; in one day | Luke 12:16–21 | one from the crowd asks for his inheritance (12:13) | — |
+| 65 | 11:7; 14:19–20, the witnesses killed; the winepress | Mark 12:1–9 | in the temple at Jerusalem (11:27) | 12:9: the lord will come and destroy; the son killed, as the passion then narrates |
+| 69 | 7:16, they will hunger no more | Luke 6:21 | on a level place (6:17), eyes on the disciples (6:20) | — |
+| 71 | 11:1–2, the temple measured; the court given over | John 2:19 | Passover, Jerusalem (2:13) | 2:21–22: said of his body; remembered when he was raised |
+| 73 | 14:15, the harvest | Matt 9:37–38 | going round the cities and villages (9:35) | — |
+| 77 | 21:23, the lamp is the lamb | John 8:12 | in the treasury, teaching in the temple (8:20) | — |
+| 79 | 1:3; 22:7, blessed who keeps | Luke 11:27–28 | "as he said these things" (11:27) | — |
+| 79 | 12:2, the woman in labour | Luke 23:29 | on the road to the cross, to the daughters of Jerusalem (23:26–28) | 23:29–30: days are coming; mountains, fall on us (6:16) |
+| 90 | 2:24, no other burden | Matt 11:28–30 | "at that time" (11:25) | — |
+| 93 | 21:21; 22:15, the pearls; the dogs outside | Matt 7:6 | on the mountain (5:1) | — |
+| 94 | 3:20, the knock and the door | Matt 7:7–8 | on the mountain (5:1) | — |
+| 100 | 13:16–17, the mark, the image, buying and selling | Mark 12:13–17 | Pharisees and Herodians sent to trap him (12:13), in the temple | — |
+| 103 | 16:15; 3:3, the thief | Luke 12:39 | to the disciples (12:22); Peter's question (12:41) | 12:40: the Son of Man comes at an hour you do not expect |
+| 103 | 16:15; 3:3 | Matt 24:43 | on the Mount of Olives (24:3) | 24:44, as at 21 |
+
+**C.4 What the table shows.**
+- **Thomas takes one step at all thirty-three.** Each is a saying, without a place or a position in a life.
+- **The Gospels take at least two at all thirty-three.** Every parallel stands in a told life: a place, an audience, an occasion, a sequence. At nine of them (8, 11, 21 Matthew, 57, 65, 71, 79 at Luke 23, 103 in both) the Gospel takes a third step and returns the saying to the end or fulfils it in the life.
+- **The third step is where the Gospel's wording comes back toward Revelation's surface.** The harvest's angels, the Son of Man and the furnace of fire (Matt 13:40–42, 49–50, against Rev 14:14–19 and 9:2); the hour of the thief (Luke 12:39–40, Rev 3:3); heaven and earth passing (Mark 13:31, Rev 21:1); the mountains called to fall (Luke 23:30, Rev 6:16). At the same sayings Thomas keeps the interior form: *where* the robbers come, not *when* (103); the harvest with no interpretation (57); the passing heaven turned at once to the dead and the living and to eating what is dead (11).
+- **One saying in Thomas, several moments in a life.** Thomas 79 holds the womb blessed, the word kept, and the barren blessed in one saying. Luke sets the first two at 11:27–28 and the third on the road to the cross (23:29). Thomas 16 holds fire, sword and war; Luke takes the fire (12:49), Matthew the sword (10:34).
+- **The Revelation link thins at the Gospel parallel.** Of the 100 references, the Gospel parallel carries the Thomas unit's Revelation verse at 33, another Revelation verse at 18, and none the trace records at 49. On the intermediary reading the link thins at the second step. On the received reading Thomas adds the verse itself at 67 of the 100 references, to sayings it takes from the Synoptics or from beside them, and the fifteen-unit surplus (point 4) is part of that addition. The trace's own limits stand beside both readings: its borrowings are one reader's, and its units cover 3,008 of the Gospels' 3,770 verses.
+
+**C.5 What this is and is not.**
+- **It is** a count of genre steps at the sayings where the three texts meet on one verse, with every setting and return read in the seated Greek.
+- **It is not** a test of direction. Steps can be read backwards: a told life stripped to sayings is one step too. What the count gives is the shape Lee's ruling names. At every shared verse Thomas stands one step from Revelation, the Gospel two or three, and the Gospel's third step returns toward Revelation's wording. A path Revelation → Thomas → Gospel takes each step once. A path Gospel → Thomas, with Revelation beside it, has Thomas strip the life, then add Revelation's wording where the Gospel had none, and interiorize it where the Gospel had it exterior.
+- **Bearing.** This replaces the comparative half of "most direct there is" (Morrow 2.8, TM-03). That half was set as closeness at verse grain against the letter traces; by Lee's ruling it is distance in genre steps.
+- **Owed:**
+  - the Gospel rows that have no Thomas parallel, stepped the same way: the narrative events that take a vision directly (Mark 9:14–29 against Rev 12; Luke 1:8–11 against 8:3–4; the white robe at the tomb, Mark 16:5 against 7:9, 13);
+  - the eighteen references where the Gospel takes a different Revelation verse, read;
+  - a second reader for the step coding, blind to this table.
+
+
 ## Next
 
 The generation becomes the body of the Thomas sayings-source paper (the author's object of 2026-12-05 13:51), or a v1.2 of #1821, at the author's ruling.
