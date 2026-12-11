@@ -903,7 +903,8 @@ Philip is a collection of sayings and short arguments. No run of units recompose
    - Ephesus: the tree of life in paradise (68, 73).
 
    The end it reaches is the marriage and the bride, the first resurrection, death no more, and light without night.
-4. **The working Greek carries more of Revelation's words than the Coptic warrants, by design.** Rule R and tier F3 put them there. This trace does not count them. The critical edition owed for deposit, "with the reasoning for each reconstruction", should keep that line visible on every page.
+4. **Unit 61 has three quarters, not four.** Its houses open to the west, the south and the east. The north is absent from the text itself; this is not a lacuna. In the New Testament the four quarters stand together only at Luke 13:29 and Rev 21:13 (βορρᾶς occurs nowhere else). Matthew names the east (2:1–9; 8:11; 24:27), the west (8:11; 24:27) and the south (12:42), and never the north (counted at the seat). Philip's three quarters are Matthew's three.
+5. **The working Greek carries more of Revelation's words than the Coptic warrants, by design.** Rule R and tier F3 put them there. This trace does not count them. The critical edition owed for deposit, "with the reasoning for each reconstruction", should keep that line visible on every page.
 
 ---
 
