@@ -752,6 +752,62 @@
       "read_scope": "the author's rulings and the reading rows cited by §§5–8 (5.19t, 5.19ao, 5.19dl, 5.19dy, 5.19fu and others), at 11 December",
       "sha256": "61b2c6be176ded92192e2b0e48fdb65e48d167cc98dc856096ea165775b25e6a",
       "bytes": 406895
+    },
+    {
+      "id": "josephus-aj",
+      "file": "josephus-AJ.txt",
+      "path": "data/corpora/josephus/text/AJ.txt",
+      "repository": "leesharks000/alexanarch",
+      "commit": "cd064bbc0b38179d403a1d3cc69828da3c4ee9f9",
+      "git_blob": "eb5c1cdbd58180797d8304cf38fa185c61f601b0",
+      "license": "CC BY-SA (Perseus Digital Library); underlying edition public domain",
+      "edition": "B. Niese, Flavii Iosephi Opera (Weidmann, 1885-1895), via Perseus grc2",
+      "read_scope": "AJ 20.97–102 (Theudas, the sons of Judas), 20.169–172 (the Egyptian), 20.186 (the sicarii), 20.267 (completion date)",
+      "sha256": "d4d74184e6894c1842d7e884a6691f17759828c8ffae980eedf3c7e46bcb8574",
+      "bytes": 3986429,
+      "url": "https://github.com/leesharks000/alexanarch/blob/cd064bbc0b38179d403a1d3cc69828da3c4ee9f9/data/corpora/josephus/text/AJ.txt"
+    },
+    {
+      "id": "lxx-zechariah",
+      "file": "lxx-zechariah.txt",
+      "path": "data/corpora/lxx-swete/text/tlg046-Ζαχαρίας.txt",
+      "repository": "leesharks000/alexanarch",
+      "commit": "c5bee907fefa6b694088fc951737f3d953baa781",
+      "git_blob": "b9d61302e5e04c39212f593e6fa09b7d8ebb534c",
+      "license": "CC BY-SA 4.0 (First1KGreek); underlying edition public domain",
+      "edition": "H.B. Swete, The Old Testament in Greek (Cambridge, 1887–1894), via First1KGreek tlg0527",
+      "read_scope": "Zech 4:1–14, the lampstand, the two olive trees and the two sons of the oil",
+      "sha256": "7971e6a9e533302d37cfe5345f143d7eeda63b93a88aaaa83cd8b0a56315eccb",
+      "bytes": 64429,
+      "url": "https://github.com/leesharks000/alexanarch/blob/c5bee907fefa6b694088fc951737f3d953baa781/data/corpora/lxx-swete/text/tlg046-Ζαχαρίας.txt"
+    },
+    {
+      "id": "augustine-ep",
+      "file": "augustine-epistulae-csel.xml",
+      "path": "data/stoa0040/stoa011/stoa0040.stoa011.opp-lat2.xml",
+      "repository": "OpenGreekAndLatin/csel-dev",
+      "commit": "2813e3a52b4206df0324299e5110e5bd0d95cee4",
+      "git_blob": "c6505214136816b7bce1e53022a17ed72cc2d342",
+      "license": "CC BY-SA 4.0 (Open Greek and Latin); underlying edition public domain",
+      "edition": "A. Goldbacher, S. Aureli Augustini Epistulae (CSEL 34.1–2, 44, 57; Vienna, 1895–1911)",
+      "read_scope": "Ep. 93.5 (CSEL p. 449): Saul compelled by Christ, beside Luke 14:23",
+      "sha256": "f7a90e7ab73fa60b100ae414064915b5d97d92483c305848461bce43936a9a84",
+      "bytes": 8370028,
+      "url": "https://github.com/OpenGreekAndLatin/csel-dev/blob/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0040/stoa011/stoa0040.stoa011.opp-lat2.xml"
+    },
+    {
+      "id": "seat-readings",
+      "file": "seat-readings-1211.md",
+      "path": "unfolding/notebook/work/custody/SEAT-READINGS-1211.md",
+      "repository": "leesharks000/revelationfirst-com",
+      "commit": "2b8af1e7076190dd08162788cf04f0a0036d53e0",
+      "git_blob": "3fc99d65d36d7745b8665f98735d5bf114a99eea",
+      "license": "CC BY 4.0 (the readings); the transcribed passages are public domain",
+      "edition": "Seat readings of 11 December 2026: the A.7 uses (Augustine, Bellarmine, the 1758 Index, Calvin 1564, Riedemann) read at public copies with checksums",
+      "read_scope": "the A.7 uses and the Antiquities, read at their copies; transcriptions checked against page images",
+      "sha256": "769e637f30640d967749d915fcdaea49a1dbd01a35602694df9aa6239c18d773",
+      "bytes": 11896,
+      "url": "https://github.com/leesharks000/revelationfirst-com/blob/2b8af1e7076190dd08162788cf04f0a0036d53e0/unfolding/notebook/work/custody/SEAT-READINGS-1211.md"
     }
   ]
 }

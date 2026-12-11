@@ -560,6 +560,11 @@ A.3: Gamaliel names Theudas and then, after him, Judas the Galilean (Acts 5:36�
 - [vision, lines 549–549](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L549-L549): the paragraph.
 - [eusebius, lines 491–491](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/eusebius-historia-ecclesiastica/text/historia-ecclesiastica.txt#L491-L491): Eusebius sets Theudas beside Josephus.
 - [josephus-bj, lines 927–927](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/josephus/text/BJ.txt#L927-L927): the sicarii.
+- [josephus-aj, lines 7205–7205](https://github.com/leesharks000/alexanarch/blob/cd064bbc0b38179d403a1d3cc69828da3c4ee9f9/data/corpora/josephus/text/AJ.txt#L7205-L7205): Theudas under Fadus.
+- [josephus-aj, lines 7210–7210](https://github.com/leesharks000/alexanarch/blob/cd064bbc0b38179d403a1d3cc69828da3c4ee9f9/data/corpora/josephus/text/AJ.txt#L7210-L7210): Judas's sons, a few sections later.
+- [josephus-aj, lines 7279–7279](https://github.com/leesharks000/alexanarch/blob/cd064bbc0b38179d403a1d3cc69828da3c4ee9f9/data/corpora/josephus/text/AJ.txt#L7279-L7279): the Egyptian: four hundred killed.
+- [josephus-aj, lines 7375–7375](https://github.com/leesharks000/alexanarch/blob/cd064bbc0b38179d403a1d3cc69828da3c4ee9f9/data/corpora/josephus/text/AJ.txt#L7375-L7375): finished in Domitian's thirteenth year.
+- [seat-readings, lines 7–17](https://github.com/leesharks000/revelationfirst-com/blob/2b8af1e7076190dd08162788cf04f0a0036d53e0/unfolding/notebook/work/custody/SEAT-READINGS-1211.md#L7-L17): the seat reading.
 - [josephus-bj, lines 934–934](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/josephus/text/BJ.txt#L934-L934): the Egyptian.
 - [macula, lines 78843–78843](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L78843-L78843): the Egyptian of the sicarii.
 - [macula, lines 100799–100799](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L100799-L100799): the basket.
@@ -571,10 +576,10 @@ A.3: Gamaliel names Theudas and then, after him, Judas the Galilean (Acts 5:36�
 
 - **T**: Acts 5:36–37; 21:38; 9:25; 2 Cor 11:33; Gal 1:12, 16 against Acts 9:3; 26:19
 - **V**: BJ 2.254–263 (Niese); HE II.11 (Eusebius sets Theudas beside AJ 20.97–98)
-- **M**: AJ 20.97–102, 169–172, 267, from the dossier
+- **V**: AJ 20.97–102, 169–172, 267 (Niese), read at the seat (SEAT-READINGS-1211 §1): Theudas under Fadus and Judas's sons five sections apart; the sicarii named only later, at 20.186; the Egyptian's numbers differ in all three, about thirty thousand (BJ), four hundred killed (AJ), four thousand (Acts)
 - **C**: COUNTS A.3: σικάριος once in the New Testament (Acts 21:38)
 - **R**: CR 5.19ds; the dependence argued from the passages (CR 5.19dw)
-- *Owed:* The Antiquities read at a seat (it is from the dossier here); the dependence is argued, as the ledger says.
+- *Owed:* The dependence is argued from the passages, as the ledger says (CR 5.19dw).
 
 **The received reading.** Acts is by Luke, Paul's companion, who used sources (a travel diary in the "we" passages) and wrote, on most datings, in the 80s, without the letters. Its agreements with Josephus reflect common knowledge of the period. Gamaliel's Theudas, out of order with Josephus's, is either another Theudas or Luke's error; the Egyptian is a figure both report independently. Acts was written by Luke from his own and others' memory and a travel source; its agreements with Josephus are common historical knowledge, and the Theudas problem is Luke's error or a second Theudas.
 
@@ -586,7 +591,7 @@ A.3: Gamaliel names Theudas and then, after him, Judas the Galilean (Acts 5:36�
 
 **The received transition, needing a warrant:** agreements with Josephus explained by common knowledge or error → no dependence.
 
-**Standing.** The vision: T · V · M · C · R. The received reading: V · H.
+**Standing.** The vision: T · V · C · R. The received reading: V · H.
 
 [Where the received reading is examined](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/josephus/text/BJ.txt#L934-L934). **Operation:** read each source at its seat beside its place in Acts. **Scope:** §A.3.
 
@@ -629,15 +634,26 @@ A.5: Irenaeus, AH III.14.1: Luke was inseparable from Paul and his fellow worker
 A.7: the narrative was later made a warrant: in 408 Augustine, defending coercion, cites Saul struck blind and brought in (Ep. 93); Bellarmine, defending the burning of heretical books, cites Ephesus, where owners burned their own books (Acts 19:19); the 1758 Index sets the Ephesian burning on its frontispiece. Each time the agent changes as the passage is carried over: a divine act becomes a policy; owners burning their own books become authorities burning others'. The common purse is read as generosity by one commentator and as the rule of goods in common by a community.
 
 - [vision, lines 565–565](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L565-L565): the paragraph.
+- [augustine-ep, lines 25690–25690](https://github.com/OpenGreekAndLatin/csel-dev/blob/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0040/stoa011/stoa0040.stoa011.opp-lat2.xml#L25690-L25690): Augustine, Ep. 93.5.
+- [seat-readings, lines 28–35](https://github.com/leesharks000/revelationfirst-com/blob/2b8af1e7076190dd08162788cf04f0a0036d53e0/unfolding/notebook/work/custody/SEAT-READINGS-1211.md#L28-L35): Augustine at the seat.
+- [seat-readings, lines 36–43](https://github.com/leesharks000/revelationfirst-com/blob/2b8af1e7076190dd08162788cf04f0a0036d53e0/unfolding/notebook/work/custody/SEAT-READINGS-1211.md#L36-L43): Bellarmine, De laicis 20.
+- [seat-readings, lines 44–53](https://github.com/leesharks000/revelationfirst-com/blob/2b8af1e7076190dd08162788cf04f0a0036d53e0/unfolding/notebook/work/custody/SEAT-READINGS-1211.md#L44-L53): the 1758 frontispiece.
+- [seat-readings, lines 54–67](https://github.com/leesharks000/revelationfirst-com/blob/2b8af1e7076190dd08162788cf04f0a0036d53e0/unfolding/notebook/work/custody/SEAT-READINGS-1211.md#L54-L67): Calvin on Acts 2 and 4.
+- [seat-readings, lines 68–75](https://github.com/leesharks000/revelationfirst-com/blob/2b8af1e7076190dd08162788cf04f0a0036d53e0/unfolding/notebook/work/custody/SEAT-READINGS-1211.md#L68-L75): the Hutterite confession.
 - [macula, lines 77018–77018](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L77018-L77018): the books burned at Ephesus.
 
 **What was the narrative used to do?**
 
-**The vision.** The narrative was made a warrant: Augustine for coercion, Bellarmine and the 1758 Index for burning books; at each use the agent changes, and someone decides whether the narrative binds (A.7).
+**The vision.** The narrative was made a warrant: Augustine for coercion, Bellarmine and the 1758 Index for burning books, with the agent changed at each use; on the common purse Calvin rules it an exception that prescribes no law, and the Hutterite confession rules it binding (A.7).
 
-- **D**: Augustine, Ep. 93; Bellarmine; the 1758 Index; Calvin; the Hutterites, from the dossier (n. 49)
+- **V**: Augustine, Ep. 93.5 (CSEL 34, p. 449): primo Saulum postea Paulum … magna uiolentia Christi cogentis esse compulsum, beside cogite intrare (Luke 14:23)
+- **V**: Bellarmine, De laicis 20 (Fèvre III, p. 37): the penalties Principes politici infligere possunt ac debent; Acts 19 the first Christian precedent, after Valerius Maximus and Cicero
+- **V**: the 1758 Index frontispiece (Rome; Florence and Wellcome copies): Act. Cap. XIX. V. 19 under the plate, an apostle with a sword standing over the owners' fire
+- **V**: Calvin, In Acta (Geneva 1564), pp. 42, 70: non tollit oeconomiam; neque hic universis legem praescribit Lucas
+- **V**: Riedemann, Rechenschaft, Von der Gemeinschaft der Güter (1902, p. 87): Ob es gleich sonst nirgends denn zu Jerusalem gewesen ist, folget nicht, daß es darum jetzt auch nicht sein solle
 - **T**: Acts 19:19
-- *Owed:* Each use read at a seat; the paragraph marks them as from the dossier.
+- **R**: SEAT-READINGS-1211 §§3–7
+- *Owed:* Bellarmine's other claims, not checked; which Hutterite text the dossier meant, not established. The uses do not measure Acts's share in the policies or its author's purpose (the dossier's warning, kept).
 
 **The received reading.** The uses of Acts by Augustine, Bellarmine, the Index, Calvin and the Hutterites belong to its reception history; Acts narrates the early church and was later applied to new questions, as every scripture is. Later uses of Acts are its reception history; they say nothing about what Acts is.
 
@@ -648,7 +664,7 @@ A.7: the narrative was later made a warrant: in 408 Augustine, defending coercio
 
 **The received transition, needing a warrant:** uses read as reception only → nothing about the book's function.
 
-**Standing.** The vision: D · T. The received reading: R · N.
+**Standing.** The vision: V · T · R. The received reading: R · N.
 
 [Where the received reading is examined](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L565-L565). **Operation:** read the change of agent at each use. **Scope:** §A.7.
 
@@ -1371,6 +1387,9 @@ GENERATION entry 13 is the row: Peter's "righteous angel" is the seer's mistake 
 3.5: Zechariah's lampstand of gold, with a bowl and seven lamps, and two olive trees beside it; the prophet asks twice, the second time about the two branches beside the golden spouts that pour. The oil comes off the trees, along the branches, through the spouts, into the bowl, to the lamps; the lampstand burns because the trees feed it. These are the two sons of the oil who stand beside the lord of all the earth (Zech 4:2–3, 11–14, Swete).
 
 - [vision, lines 195–195](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L195-L195): the paragraph.
+- [lxx-zechariah, lines 47–47](https://github.com/leesharks000/alexanarch/blob/c5bee907fefa6b694088fc951737f3d953baa781/data/corpora/lxx-swete/text/tlg046-Ζαχαρίας.txt#L47-L47): the two olive trees.
+- [lxx-zechariah, lines 56–56](https://github.com/leesharks000/alexanarch/blob/c5bee907fefa6b694088fc951737f3d953baa781/data/corpora/lxx-swete/text/tlg046-Ζαχαρίας.txt#L56-L56): the branches and the spouts.
+- [lxx-zechariah, lines 58–58](https://github.com/leesharks000/alexanarch/blob/c5bee907fefa6b694088fc951737f3d953baa781/data/corpora/lxx-swete/text/tlg046-Ζαχαρίας.txt#L58-L58): the two sons of the oil.
 - [custody-1211, lines 279–279](https://github.com/leesharks000/revelationfirst-com/blob/bea026febff5251fb379e1f07e5d7c48585a5c2c/unfolding/notebook/work/custody/CUSTODY-RELATIONS.md#L279-L279): the olive trees.
 - [custody-1211, lines 236–236](https://github.com/leesharks000/revelationfirst-com/blob/bea026febff5251fb379e1f07e5d7c48585a5c2c/unfolding/notebook/work/custody/CUSTODY-RELATIONS.md#L236-L236): the reader's addition verified.
 
@@ -1378,7 +1397,7 @@ GENERATION entry 13 is the row: Peter's "righteous angel" is the seer's mistake 
 
 **The vision.** The two olive trees feed the lampstand through their branches and the golden spouts; they are the two sons of the oil beside the lord of all the earth (3.5).
 
-- **V**: Zech 4:2–3, 11–14 (Swete, n. 9): οἱ δύο υἱοὶ τῆς πιότητος παρεστήκασιν τῷ κυρίῳ πάσης τῆς γῆς
+- **V**: Zech 4:2–3, 11–14 (Swete, at the seat; n. 9): Οὗτοι οἱ δύο υἱοὶ τῆς πιότητος παρεστήκασιν κυρίῳ πάσης τῆς γῆς
 - **R**: CR 5.16, 5.19ad
 - *Owed:* Nothing beyond the text.
 
@@ -1403,12 +1422,13 @@ GENERATION entry 13 is the row: Peter's "righteous angel" is the seer's mistake 
 
 - [vision, lines 197–197](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L197-L197): the paragraph.
 - [macula, lines 132180–132180](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L132180-L132180): the trees and the lampstands.
+- [lxx-zechariah, lines 58–58](https://github.com/leesharks000/alexanarch/blob/c5bee907fefa6b694088fc951737f3d953baa781/data/corpora/lxx-swete/text/tlg046-Ζαχαρίας.txt#L58-L58): Zechariah's last line.
 
 **Does Revelation turn Zechariah's trees into lampstands?**
 
 **The vision.** Revelation carries Zechariah's last line over nearly word for word and changes one thing: the trees are lampstands now (3.6).
 
-- **T**: Rev 11:3–4: αἱ δύο ἐλαῖαι καὶ αἱ δύο λυχνίαι αἱ ἐνώπιον τοῦ κυρίου τῆς γῆς ἑστῶτες, against Zech 4:14 (n. 9, at the seat)
+- **T**: Rev 11:3–4: αἱ δύο ἐλαῖαι καὶ αἱ δύο λυχνίαι αἱ ἐνώπιον τοῦ κυρίου τῆς γῆς ἑστῶτες, against Zech 4:14 (Swete, at the seat): παρεστήκασιν κυρίῳ πάσης τῆς γῆς; the standing kept, πάσης dropped, the lampstands added (n. 9)
 - *Owed:* Nothing beyond the comparison.
 
 **The received reading.** The two witnesses of Rev 11 are two prophets, given the powers of Elijah (shutting the sky) and Moses (turning water to blood); Zechariah's olive trees and lampstand describe their anointing and witness, often read as the church's prophetic testimony. Revelation's two witnesses are prophetic figures modelled on Moses and Elijah, described with Zechariah's imagery.

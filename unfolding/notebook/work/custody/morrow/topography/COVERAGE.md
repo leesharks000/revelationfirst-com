@@ -69,7 +69,7 @@
 | TM-13 | 10.3 | a citation by first line, counted and traced, with the reading that declines it |
 | TM-14 | A.3 | sources read at their seats |
 | TM-15 | A.5 | a witness at its seat |
-| TM-16 | A.7 | readings from the dossier |
+| TM-16 | A.7 | uses read at their seats |
 | TM-17 | 9.10 | the collection, taken apart part by part |
 | TM-18 | 13.3 | the author's rulings, with the cards they stand on |
 | TM-19 | 1.1 | the received reading, as the vision states it |
@@ -154,7 +154,7 @@
 
 ```json
 {
-  "source_hashes": 59,
+  "source_hashes": 63,
   "block_partition": "all nonblank lines in the declared body scope, exactly once",
   "gospel_matchings": [
     [

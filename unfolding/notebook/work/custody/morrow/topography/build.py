@@ -34,7 +34,7 @@ def locate(sid, needle, role):
     all_lines = text.splitlines()
     # A precise entry point, not a claim that this window is the whole argument.
     end = start
-    if sid in {'macula','philo-heres','philo-moses','eusebius','barnabas','polycarp','tertullian-pud','lxx-numbers','lxx-ezekiel','josephus-bj','tacitus-hist','hippolytus','lxx-exodus','lxx-psalms','counts'}:
+    if sid in {'macula','philo-heres','philo-moses','eusebius','barnabas','polycarp','tertullian-pud','lxx-numbers','lxx-ezekiel','josephus-bj','tacitus-hist','hippolytus','lxx-exodus','lxx-psalms','counts','josephus-aj','lxx-zechariah','augustine-ep'}:
         end=start
     elif needle.startswith('|') or needle.startswith('"'):
         # a table row or a JSON key is one line; v0.3 stops a row's route from running to the table's end

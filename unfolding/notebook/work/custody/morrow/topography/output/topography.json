@@ -1052,6 +1052,62 @@
       "read_scope": "the author's rulings and the reading rows cited by §§5–8 (5.19t, 5.19ao, 5.19dl, 5.19dy, 5.19fu and others), at 11 December",
       "sha256": "61b2c6be176ded92192e2b0e48fdb65e48d167cc98dc856096ea165775b25e6a",
       "bytes": 406895
+    },
+    {
+      "id": "josephus-aj",
+      "file": "josephus-AJ.txt",
+      "path": "data/corpora/josephus/text/AJ.txt",
+      "repository": "leesharks000/alexanarch",
+      "commit": "cd064bbc0b38179d403a1d3cc69828da3c4ee9f9",
+      "git_blob": "eb5c1cdbd58180797d8304cf38fa185c61f601b0",
+      "license": "CC BY-SA (Perseus Digital Library); underlying edition public domain",
+      "edition": "B. Niese, Flavii Iosephi Opera (Weidmann, 1885-1895), via Perseus grc2",
+      "read_scope": "AJ 20.97–102 (Theudas, the sons of Judas), 20.169–172 (the Egyptian), 20.186 (the sicarii), 20.267 (completion date)",
+      "sha256": "d4d74184e6894c1842d7e884a6691f17759828c8ffae980eedf3c7e46bcb8574",
+      "bytes": 3986429,
+      "url": "https://github.com/leesharks000/alexanarch/blob/cd064bbc0b38179d403a1d3cc69828da3c4ee9f9/data/corpora/josephus/text/AJ.txt"
+    },
+    {
+      "id": "lxx-zechariah",
+      "file": "lxx-zechariah.txt",
+      "path": "data/corpora/lxx-swete/text/tlg046-Ζαχαρίας.txt",
+      "repository": "leesharks000/alexanarch",
+      "commit": "c5bee907fefa6b694088fc951737f3d953baa781",
+      "git_blob": "b9d61302e5e04c39212f593e6fa09b7d8ebb534c",
+      "license": "CC BY-SA 4.0 (First1KGreek); underlying edition public domain",
+      "edition": "H.B. Swete, The Old Testament in Greek (Cambridge, 1887–1894), via First1KGreek tlg0527",
+      "read_scope": "Zech 4:1–14, the lampstand, the two olive trees and the two sons of the oil",
+      "sha256": "7971e6a9e533302d37cfe5345f143d7eeda63b93a88aaaa83cd8b0a56315eccb",
+      "bytes": 64429,
+      "url": "https://github.com/leesharks000/alexanarch/blob/c5bee907fefa6b694088fc951737f3d953baa781/data/corpora/lxx-swete/text/tlg046-Ζαχαρίας.txt"
+    },
+    {
+      "id": "augustine-ep",
+      "file": "augustine-epistulae-csel.xml",
+      "path": "data/stoa0040/stoa011/stoa0040.stoa011.opp-lat2.xml",
+      "repository": "OpenGreekAndLatin/csel-dev",
+      "commit": "2813e3a52b4206df0324299e5110e5bd0d95cee4",
+      "git_blob": "c6505214136816b7bce1e53022a17ed72cc2d342",
+      "license": "CC BY-SA 4.0 (Open Greek and Latin); underlying edition public domain",
+      "edition": "A. Goldbacher, S. Aureli Augustini Epistulae (CSEL 34.1–2, 44, 57; Vienna, 1895–1911)",
+      "read_scope": "Ep. 93.5 (CSEL p. 449): Saul compelled by Christ, beside Luke 14:23",
+      "sha256": "f7a90e7ab73fa60b100ae414064915b5d97d92483c305848461bce43936a9a84",
+      "bytes": 8370028,
+      "url": "https://github.com/OpenGreekAndLatin/csel-dev/blob/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0040/stoa011/stoa0040.stoa011.opp-lat2.xml"
+    },
+    {
+      "id": "seat-readings",
+      "file": "seat-readings-1211.md",
+      "path": "unfolding/notebook/work/custody/SEAT-READINGS-1211.md",
+      "repository": "leesharks000/revelationfirst-com",
+      "commit": "2b8af1e7076190dd08162788cf04f0a0036d53e0",
+      "git_blob": "3fc99d65d36d7745b8665f98735d5bf114a99eea",
+      "license": "CC BY 4.0 (the readings); the transcribed passages are public domain",
+      "edition": "Seat readings of 11 December 2026: the A.7 uses (Augustine, Bellarmine, the 1758 Index, Calvin 1564, Riedemann) read at public copies with checksums",
+      "read_scope": "the A.7 uses and the Antiquities, read at their copies; transcriptions checked against page images",
+      "sha256": "769e637f30640d967749d915fcdaea49a1dbd01a35602694df9aa6239c18d773",
+      "bytes": 11896,
+      "url": "https://github.com/leesharks000/revelationfirst-com/blob/2b8af1e7076190dd08162788cf04f0a0036d53e0/unfolding/notebook/work/custody/SEAT-READINGS-1211.md"
     }
   ],
   "method_routes": [
@@ -8207,7 +8263,7 @@
       "note": "A.3: Gamaliel names Theudas and then, after him, Judas the Galilean (Acts 5:36–37), in the order of AJ 20.97–102, where Theudas rises under Fadus a decade after the scene and Judas's sons are crucified a few sentences later; Eusebius already set the passages side by side (HE II.11). The tribune's 'Egyptian who led the four thousand men of the sicarii' (21:38) joins the sicarii and the Egyptian, seven sections apart in BJ 2.254–263; σικάριος once in the New Testament. The Antiquities was finished in 93/94 (AJ 20.267). Paul's basket at Damascus (2 Cor 11:33) is told again at Acts 9:25.",
       "operation": "read each source at its seat beside its place in Acts",
       "scope": "§A.3",
-      "missing": "The dependence is argued from the passages, as the ledger's Sources row says (CR 5.19dw).",
+      "missing": "The dependence is argued, not shown by a shared source; the ledger says so (CR 5.19dw).",
       "depends_on": [],
       "revises": [
         "A.3"
@@ -8240,6 +8296,56 @@
           "line_end": 927,
           "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/josephus/text/BJ.txt#L927-L927",
           "role": "the sicarii",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "josephus-aj",
+          "needle": "AJ 20.97\t",
+          "line_start": 7205,
+          "line_end": 7205,
+          "url": "https://github.com/leesharks000/alexanarch/blob/cd064bbc0b38179d403a1d3cc69828da3c4ee9f9/data/corpora/josephus/text/AJ.txt#L7205-L7205",
+          "role": "Theudas under Fadus",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "josephus-aj",
+          "needle": "AJ 20.102\t",
+          "line_start": 7210,
+          "line_end": 7210,
+          "url": "https://github.com/leesharks000/alexanarch/blob/cd064bbc0b38179d403a1d3cc69828da3c4ee9f9/data/corpora/josephus/text/AJ.txt#L7210-L7210",
+          "role": "Judas's sons, a few sections later",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "josephus-aj",
+          "needle": "AJ 20.171\t",
+          "line_start": 7279,
+          "line_end": 7279,
+          "url": "https://github.com/leesharks000/alexanarch/blob/cd064bbc0b38179d403a1d3cc69828da3c4ee9f9/data/corpora/josephus/text/AJ.txt#L7279-L7279",
+          "role": "the Egyptian: four hundred killed",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "josephus-aj",
+          "needle": "AJ 20.267\t",
+          "line_start": 7375,
+          "line_end": 7375,
+          "url": "https://github.com/leesharks000/alexanarch/blob/cd064bbc0b38179d403a1d3cc69828da3c4ee9f9/data/corpora/josephus/text/AJ.txt#L7375-L7375",
+          "role": "finished in Domitian's thirteenth year",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "seat-readings",
+          "needle": "## 1. Josephus",
+          "line_start": 7,
+          "line_end": 17,
+          "url": "https://github.com/leesharks000/revelationfirst-com/blob/2b8af1e7076190dd08162788cf04f0a0036d53e0/unfolding/notebook/work/custody/SEAT-READINGS-1211.md#L7-L17",
+          "role": "the seat reading",
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         },
@@ -8304,8 +8410,8 @@
             "BJ 2.254–263 (Niese); HE II.11 (Eusebius sets Theudas beside AJ 20.97–98)"
           ],
           [
-            "M",
-            "AJ 20.97–102, 169–172, 267, from the dossier"
+            "V",
+            "AJ 20.97–102, 169–172, 267 (Niese), read at the seat (SEAT-READINGS-1211 §1): Theudas under Fadus and Judas's sons five sections apart; the sicarii named only later, at 20.186; the Egyptian's numbers differ in all three, about thirty thousand (BJ), four hundred killed (AJ), four thousand (Acts)"
           ],
           [
             "C",
@@ -8316,7 +8422,7 @@
             "CR 5.19ds; the dependence argued from the passages (CR 5.19dw)"
           ]
         ],
-        "vision_owes": "The Antiquities read at a seat (it is from the dossier here); the dependence is argued, as the ledger says.",
+        "vision_owes": "The dependence is argued from the passages, as the ledger says (CR 5.19dw).",
         "received_full": "Acts is by Luke, Paul's companion, who used sources (a travel diary in the \"we\" passages) and wrote, on most datings, in the 80s, without the letters. Its agreements with Josephus reflect common knowledge of the period. Gamaliel's Theudas, out of order with Josephus's, is either another Theudas or Luke's error; the Egyptian is a figure both report independently.",
         "received_stands_on": [
           [
@@ -8338,7 +8444,7 @@
         ],
         "received_owes": "An account of why Acts has the two rebels in the order of the Antiquities' page and not of their years, and joins in one man two episodes the War sets seven sections apart.",
         "standing": {
-          "vision": "T · V · M · C · R",
+          "vision": "T · V · C · R",
           "received": "V · H"
         },
         "route": {
@@ -8468,11 +8574,11 @@
       "id": "TM-16",
       "target": "A.7",
       "title": "What the narrative was used to do: the agent changes",
-      "kind": "readings from the dossier",
+      "kind": "uses read at their seats",
       "note": "A.7: the narrative was later made a warrant: in 408 Augustine, defending coercion, cites Saul struck blind and brought in (Ep. 93); Bellarmine, defending the burning of heretical books, cites Ephesus, where owners burned their own books (Acts 19:19); the 1758 Index sets the Ephesian burning on its frontispiece. Each time the agent changes as the passage is carried over: a divine act becomes a policy; owners burning their own books become authorities burning others'. The common purse is read as generosity by one commentator and as the rule of goods in common by a community.",
       "operation": "read the change of agent at each use",
       "scope": "§A.7",
-      "missing": "All but Acts 19:19 are from the dossier, none read at a seat (n. 49 says so).",
+      "missing": "Bellarmine's other claims, about councils and laws, not checked; whether Riedemann's chapter is the Hutterite text the dossier meant, not established.",
       "depends_on": [],
       "revises": [
         "A.7"
@@ -8485,6 +8591,66 @@
           "line_end": 565,
           "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L565-L565",
           "role": "the paragraph",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "augustine-ep",
+          "needle": "primo Saulum postea",
+          "line_start": 25690,
+          "line_end": 25690,
+          "url": "https://github.com/OpenGreekAndLatin/csel-dev/blob/2813e3a52b4206df0324299e5110e5bd0d95cee4/data/stoa0040/stoa011/stoa0040.stoa011.opp-lat2.xml#L25690-L25690",
+          "role": "Augustine, Ep. 93.5",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "seat-readings",
+          "needle": "## 3. Augustine",
+          "line_start": 28,
+          "line_end": 35,
+          "url": "https://github.com/leesharks000/revelationfirst-com/blob/2b8af1e7076190dd08162788cf04f0a0036d53e0/unfolding/notebook/work/custody/SEAT-READINGS-1211.md#L28-L35",
+          "role": "Augustine at the seat",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "seat-readings",
+          "needle": "## 4. Bellarmine",
+          "line_start": 36,
+          "line_end": 43,
+          "url": "https://github.com/leesharks000/revelationfirst-com/blob/2b8af1e7076190dd08162788cf04f0a0036d53e0/unfolding/notebook/work/custody/SEAT-READINGS-1211.md#L36-L43",
+          "role": "Bellarmine, De laicis 20",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "seat-readings",
+          "needle": "## 5. The 1758",
+          "line_start": 44,
+          "line_end": 53,
+          "url": "https://github.com/leesharks000/revelationfirst-com/blob/2b8af1e7076190dd08162788cf04f0a0036d53e0/unfolding/notebook/work/custody/SEAT-READINGS-1211.md#L44-L53",
+          "role": "the 1758 frontispiece",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "seat-readings",
+          "needle": "## 6. Calvin",
+          "line_start": 54,
+          "line_end": 67,
+          "url": "https://github.com/leesharks000/revelationfirst-com/blob/2b8af1e7076190dd08162788cf04f0a0036d53e0/unfolding/notebook/work/custody/SEAT-READINGS-1211.md#L54-L67",
+          "role": "Calvin on Acts 2 and 4",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "seat-readings",
+          "needle": "## 7. The Hutterite",
+          "line_start": 68,
+          "line_end": 75,
+          "url": "https://github.com/leesharks000/revelationfirst-com/blob/2b8af1e7076190dd08162788cf04f0a0036d53e0/unfolding/notebook/work/custody/SEAT-READINGS-1211.md#L68-L75",
+          "role": "the Hutterite confession",
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         },
@@ -8503,7 +8669,7 @@
       "execution_state": "historical experiments not rerun in this build",
       "comparison": {
         "question": "What was the narrative used to do?",
-        "proposal": "The narrative was made a warrant: Augustine for coercion, Bellarmine and the 1758 Index for burning books; at each use the agent changes, and someone decides whether the narrative binds (A.7).",
+        "proposal": "The narrative was made a warrant: Augustine for coercion, Bellarmine and the 1758 Index for burning books, with the agent changed at each use; on the common purse Calvin rules it an exception that prescribes no law, and the Hutterite confession rules it binding (A.7).",
         "received": "Later uses of Acts are its reception history; they say nothing about what Acts is.",
         "unsupported_received_transition": "uses read as reception only → nothing about the book's function",
         "comparison_source": "vision",
@@ -8511,15 +8677,35 @@
         "grid": "v0.3",
         "vision_stands_on": [
           [
-            "D",
-            "Augustine, Ep. 93; Bellarmine; the 1758 Index; Calvin; the Hutterites, from the dossier (n. 49)"
+            "V",
+            "Augustine, Ep. 93.5 (CSEL 34, p. 449): primo Saulum postea Paulum … magna uiolentia Christi cogentis esse compulsum, beside cogite intrare (Luke 14:23)"
+          ],
+          [
+            "V",
+            "Bellarmine, De laicis 20 (Fèvre III, p. 37): the penalties Principes politici infligere possunt ac debent; Acts 19 the first Christian precedent, after Valerius Maximus and Cicero"
+          ],
+          [
+            "V",
+            "the 1758 Index frontispiece (Rome; Florence and Wellcome copies): Act. Cap. XIX. V. 19 under the plate, an apostle with a sword standing over the owners' fire"
+          ],
+          [
+            "V",
+            "Calvin, In Acta (Geneva 1564), pp. 42, 70: non tollit oeconomiam; neque hic universis legem praescribit Lucas"
+          ],
+          [
+            "V",
+            "Riedemann, Rechenschaft, Von der Gemeinschaft der Güter (1902, p. 87): Ob es gleich sonst nirgends denn zu Jerusalem gewesen ist, folget nicht, daß es darum jetzt auch nicht sein solle"
           ],
           [
             "T",
             "Acts 19:19"
+          ],
+          [
+            "R",
+            "SEAT-READINGS-1211 §§3–7"
           ]
         ],
-        "vision_owes": "Each use read at a seat; the paragraph marks them as from the dossier.",
+        "vision_owes": "Bellarmine's other claims, not checked; which Hutterite text the dossier meant, not established. The uses do not measure Acts's share in the policies or its author's purpose (the dossier's warning, kept).",
         "received_full": "The uses of Acts by Augustine, Bellarmine, the Index, Calvin and the Hutterites belong to its reception history; Acts narrates the early church and was later applied to new questions, as every scripture is.",
         "received_stands_on": [
           [
@@ -8536,7 +8722,7 @@
         ],
         "received_owes": "Why the book that narrates the church's acts is the one cited as precedent for compulsion and for burning books, with the agent changed at each citation.",
         "standing": {
-          "vision": "D · T",
+          "vision": "V · T · R",
           "received": "R · N"
         },
         "route": {
@@ -11073,6 +11259,36 @@
           "semantic_status": "proposed interpretation of the cited role"
         },
         {
+          "source_id": "lxx-zechariah",
+          "needle": "Ζαχαρίας 4:3\t",
+          "line_start": 47,
+          "line_end": 47,
+          "url": "https://github.com/leesharks000/alexanarch/blob/c5bee907fefa6b694088fc951737f3d953baa781/data/corpora/lxx-swete/text/tlg046-Ζαχαρίας.txt#L47-L47",
+          "role": "the two olive trees",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "lxx-zechariah",
+          "needle": "Ζαχαρίας 4:12\t",
+          "line_start": 56,
+          "line_end": 56,
+          "url": "https://github.com/leesharks000/alexanarch/blob/c5bee907fefa6b694088fc951737f3d953baa781/data/corpora/lxx-swete/text/tlg046-Ζαχαρίας.txt#L56-L56",
+          "role": "the branches and the spouts",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "lxx-zechariah",
+          "needle": "Ζαχαρίας 4:14\t",
+          "line_start": 58,
+          "line_end": 58,
+          "url": "https://github.com/leesharks000/alexanarch/blob/c5bee907fefa6b694088fc951737f3d953baa781/data/corpora/lxx-swete/text/tlg046-Ζαχαρίας.txt#L58-L58",
+          "role": "the two sons of the oil",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
           "source_id": "custody-1211",
           "needle": "| 5.19ad |",
           "line_start": 279,
@@ -11106,7 +11322,7 @@
         "vision_stands_on": [
           [
             "V",
-            "Zech 4:2–3, 11–14 (Swete, n. 9): οἱ δύο υἱοὶ τῆς πιότητος παρεστήκασιν τῷ κυρίῳ πάσης τῆς γῆς"
+            "Zech 4:2–3, 11–14 (Swete, at the seat; n. 9): Οὗτοι οἱ δύο υἱοὶ τῆς πιότητος παρεστήκασιν κυρίῳ πάσης τῆς γῆς"
           ],
           [
             "R",
@@ -11180,6 +11396,16 @@
           "role": "the trees and the lampstands",
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "lxx-zechariah",
+          "needle": "Ζαχαρίας 4:14\t",
+          "line_start": 58,
+          "line_end": 58,
+          "url": "https://github.com/leesharks000/alexanarch/blob/c5bee907fefa6b694088fc951737f3d953baa781/data/corpora/lxx-swete/text/tlg046-Ζαχαρίας.txt#L58-L58",
+          "role": "Zechariah's last line",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
         }
       ],
       "review_state": "routing inspected; clause-level grounding not completed",
@@ -11195,7 +11421,7 @@
         "vision_stands_on": [
           [
             "T",
-            "Rev 11:3–4: αἱ δύο ἐλαῖαι καὶ αἱ δύο λυχνίαι αἱ ἐνώπιον τοῦ κυρίου τῆς γῆς ἑστῶτες, against Zech 4:14 (n. 9, at the seat)"
+            "Rev 11:3–4: αἱ δύο ἐλαῖαι καὶ αἱ δύο λυχνίαι αἱ ἐνώπιον τοῦ κυρίου τῆς γῆς ἑστῶτες, against Zech 4:14 (Swete, at the seat): παρεστήκασιν κυρίῳ πάσης τῆς γῆς; the standing kept, πάσης dropped, the lampstands added (n. 9)"
           ]
         ],
         "vision_owes": "Nothing beyond the comparison.",
@@ -18948,7 +19174,7 @@
     }
   ],
   "checks": {
-    "source_hashes": 59,
+    "source_hashes": 63,
     "block_partition": "all nonblank lines in the declared body scope, exactly once",
     "gospel_matchings": [
       [
@@ -21854,6 +22080,60 @@
         "TM-82",
         "TM-91",
         "TM-92"
+      ]
+    },
+    "josephus-aj": {
+      "direct": [
+        "TM-14"
+      ],
+      "review_reaches": [
+        "TM-14"
+      ]
+    },
+    "lxx-zechariah": {
+      "direct": [
+        "TM-38",
+        "TM-39"
+      ],
+      "review_reaches": [
+        "TM-05",
+        "TM-07",
+        "TM-17",
+        "TM-38",
+        "TM-39",
+        "TM-41",
+        "TM-52",
+        "TM-54",
+        "TM-55",
+        "TM-56",
+        "TM-58",
+        "TM-68",
+        "TM-70",
+        "TM-71",
+        "TM-74",
+        "TM-76",
+        "TM-77",
+        "TM-78",
+        "TM-81",
+        "TM-92"
+      ]
+    },
+    "augustine-ep": {
+      "direct": [
+        "TM-16"
+      ],
+      "review_reaches": [
+        "TM-16"
+      ]
+    },
+    "seat-readings": {
+      "direct": [
+        "TM-14",
+        "TM-16"
+      ],
+      "review_reaches": [
+        "TM-14",
+        "TM-16"
       ]
     }
   },

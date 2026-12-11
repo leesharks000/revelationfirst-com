@@ -622,6 +622,31 @@
         "the sicarii"
       ],
       [
+        "josephus-aj",
+        "AJ 20.97\t",
+        "Theudas under Fadus"
+      ],
+      [
+        "josephus-aj",
+        "AJ 20.102\t",
+        "Judas's sons, a few sections later"
+      ],
+      [
+        "josephus-aj",
+        "AJ 20.171\t",
+        "the Egyptian: four hundred killed"
+      ],
+      [
+        "josephus-aj",
+        "AJ 20.267\t",
+        "finished in Domitian's thirteenth year"
+      ],
+      [
+        "seat-readings",
+        "## 1. Josephus",
+        "the seat reading"
+      ],
+      [
         "josephus-bj",
         "BJ 2.261\t",
         "the Egyptian"
@@ -644,7 +669,7 @@
     ],
     "operation": "read each source at its seat beside its place in Acts",
     "scope": "§A.3",
-    "missing": "The dependence is argued from the passages, as the ledger's Sources row says (CR 5.19dw).",
+    "missing": "The dependence is argued, not shown by a shared source; the ledger says so (CR 5.19dw).",
     "depends_on": [],
     "revises": [
       "A.3"
@@ -690,13 +715,43 @@
     "id": "TM-16",
     "target": "A.7",
     "title": "What the narrative was used to do: the agent changes",
-    "kind": "readings from the dossier",
+    "kind": "uses read at their seats",
     "note": "A.7: the narrative was later made a warrant: in 408 Augustine, defending coercion, cites Saul struck blind and brought in (Ep. 93); Bellarmine, defending the burning of heretical books, cites Ephesus, where owners burned their own books (Acts 19:19); the 1758 Index sets the Ephesian burning on its frontispiece. Each time the agent changes as the passage is carried over: a divine act becomes a policy; owners burning their own books become authorities burning others'. The common purse is read as generosity by one commentator and as the rule of goods in common by a community.",
     "sources": [
       [
         "vision",
         "A.7. **What it was used to do.**",
         "the paragraph"
+      ],
+      [
+        "augustine-ep",
+        "primo Saulum postea",
+        "Augustine, Ep. 93.5"
+      ],
+      [
+        "seat-readings",
+        "## 3. Augustine",
+        "Augustine at the seat"
+      ],
+      [
+        "seat-readings",
+        "## 4. Bellarmine",
+        "Bellarmine, De laicis 20"
+      ],
+      [
+        "seat-readings",
+        "## 5. The 1758",
+        "the 1758 frontispiece"
+      ],
+      [
+        "seat-readings",
+        "## 6. Calvin",
+        "Calvin on Acts 2 and 4"
+      ],
+      [
+        "seat-readings",
+        "## 7. The Hutterite",
+        "the Hutterite confession"
       ],
       [
         "macula",
@@ -706,7 +761,7 @@
     ],
     "operation": "read the change of agent at each use",
     "scope": "§A.7",
-    "missing": "All but Acts 19:19 are from the dossier, none read at a seat (n. 49 says so).",
+    "missing": "Bellarmine's other claims, about councils and laws, not checked; whether Riedemann's chapter is the Hutterite text the dossier meant, not established.",
     "depends_on": [],
     "revises": [
       "A.7"
@@ -1478,6 +1533,21 @@
         "the paragraph"
       ],
       [
+        "lxx-zechariah",
+        "Ζαχαρίας 4:3\t",
+        "the two olive trees"
+      ],
+      [
+        "lxx-zechariah",
+        "Ζαχαρίας 4:12\t",
+        "the branches and the spouts"
+      ],
+      [
+        "lxx-zechariah",
+        "Ζαχαρίας 4:14\t",
+        "the two sons of the oil"
+      ],
+      [
         "custody-1211",
         "| 5.19ad |",
         "the olive trees"
@@ -1512,6 +1582,11 @@
         "macula",
         "REV 11:4!",
         "the trees and the lampstands"
+      ],
+      [
+        "lxx-zechariah",
+        "Ζαχαρίας 4:14\t",
+        "Zechariah's last line"
       ]
     ],
     "operation": "compare Rev 11:4 with Zech 4:14",

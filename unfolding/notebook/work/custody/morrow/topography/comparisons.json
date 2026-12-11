@@ -740,8 +740,8 @@
         "BJ 2.254–263 (Niese); HE II.11 (Eusebius sets Theudas beside AJ 20.97–98)"
       ],
       [
-        "M",
-        "AJ 20.97–102, 169–172, 267, from the dossier"
+        "V",
+        "AJ 20.97–102, 169–172, 267 (Niese), read at the seat (SEAT-READINGS-1211 §1): Theudas under Fadus and Judas's sons five sections apart; the sicarii named only later, at 20.186; the Egyptian's numbers differ in all three, about thirty thousand (BJ), four hundred killed (AJ), four thousand (Acts)"
       ],
       [
         "C",
@@ -752,7 +752,7 @@
         "CR 5.19ds; the dependence argued from the passages (CR 5.19dw)"
       ]
     ],
-    "vision_owes": "The Antiquities read at a seat (it is from the dossier here); the dependence is argued, as the ledger says.",
+    "vision_owes": "The dependence is argued from the passages, as the ledger says (CR 5.19dw).",
     "received_full": "Acts is by Luke, Paul's companion, who used sources (a travel diary in the \"we\" passages) and wrote, on most datings, in the 80s, without the letters. Its agreements with Josephus reflect common knowledge of the period. Gamaliel's Theudas, out of order with Josephus's, is either another Theudas or Luke's error; the Egyptian is a figure both report independently.",
     "received_stands_on": [
       [
@@ -774,7 +774,7 @@
     ],
     "received_owes": "An account of why Acts has the two rebels in the order of the Antiquities' page and not of their years, and joins in one man two episodes the War sets seven sections apart.",
     "standing": {
-      "vision": "T · V · M · C · R",
+      "vision": "T · V · C · R",
       "received": "V · H"
     }
   },
@@ -819,7 +819,7 @@
   },
   "TM-16": {
     "question": "What was the narrative used to do?",
-    "proposal": "The narrative was made a warrant: Augustine for coercion, Bellarmine and the 1758 Index for burning books; at each use the agent changes, and someone decides whether the narrative binds (A.7).",
+    "proposal": "The narrative was made a warrant: Augustine for coercion, Bellarmine and the 1758 Index for burning books, with the agent changed at each use; on the common purse Calvin rules it an exception that prescribes no law, and the Hutterite confession rules it binding (A.7).",
     "received": "Later uses of Acts are its reception history; they say nothing about what Acts is.",
     "unsupported_received_transition": "uses read as reception only → nothing about the book's function",
     "comparison_source": "vision",
@@ -827,15 +827,35 @@
     "grid": "v0.3",
     "vision_stands_on": [
       [
-        "D",
-        "Augustine, Ep. 93; Bellarmine; the 1758 Index; Calvin; the Hutterites, from the dossier (n. 49)"
+        "V",
+        "Augustine, Ep. 93.5 (CSEL 34, p. 449): primo Saulum postea Paulum … magna uiolentia Christi cogentis esse compulsum, beside cogite intrare (Luke 14:23)"
+      ],
+      [
+        "V",
+        "Bellarmine, De laicis 20 (Fèvre III, p. 37): the penalties Principes politici infligere possunt ac debent; Acts 19 the first Christian precedent, after Valerius Maximus and Cicero"
+      ],
+      [
+        "V",
+        "the 1758 Index frontispiece (Rome; Florence and Wellcome copies): Act. Cap. XIX. V. 19 under the plate, an apostle with a sword standing over the owners' fire"
+      ],
+      [
+        "V",
+        "Calvin, In Acta (Geneva 1564), pp. 42, 70: non tollit oeconomiam; neque hic universis legem praescribit Lucas"
+      ],
+      [
+        "V",
+        "Riedemann, Rechenschaft, Von der Gemeinschaft der Güter (1902, p. 87): Ob es gleich sonst nirgends denn zu Jerusalem gewesen ist, folget nicht, daß es darum jetzt auch nicht sein solle"
       ],
       [
         "T",
         "Acts 19:19"
+      ],
+      [
+        "R",
+        "SEAT-READINGS-1211 §§3–7"
       ]
     ],
-    "vision_owes": "Each use read at a seat; the paragraph marks them as from the dossier.",
+    "vision_owes": "Bellarmine's other claims, not checked; which Hutterite text the dossier meant, not established. The uses do not measure Acts's share in the policies or its author's purpose (the dossier's warning, kept).",
     "received_full": "The uses of Acts by Augustine, Bellarmine, the Index, Calvin and the Hutterites belong to its reception history; Acts narrates the early church and was later applied to new questions, as every scripture is.",
     "received_stands_on": [
       [
@@ -852,7 +872,7 @@
     ],
     "received_owes": "Why the book that narrates the church's acts is the one cited as precedent for compulsion and for burning books, with the agent changed at each citation.",
     "standing": {
-      "vision": "D · T",
+      "vision": "V · T · R",
       "received": "R · N"
     }
   },
@@ -1872,7 +1892,7 @@
     "vision_stands_on": [
       [
         "V",
-        "Zech 4:2–3, 11–14 (Swete, n. 9): οἱ δύο υἱοὶ τῆς πιότητος παρεστήκασιν τῷ κυρίῳ πάσης τῆς γῆς"
+        "Zech 4:2–3, 11–14 (Swete, at the seat; n. 9): Οὗτοι οἱ δύο υἱοὶ τῆς πιότητος παρεστήκασιν κυρίῳ πάσης τῆς γῆς"
       ],
       [
         "R",
@@ -1911,7 +1931,7 @@
     "vision_stands_on": [
       [
         "T",
-        "Rev 11:3–4: αἱ δύο ἐλαῖαι καὶ αἱ δύο λυχνίαι αἱ ἐνώπιον τοῦ κυρίου τῆς γῆς ἑστῶτες, against Zech 4:14 (n. 9, at the seat)"
+        "Rev 11:3–4: αἱ δύο ἐλαῖαι καὶ αἱ δύο λυχνίαι αἱ ἐνώπιον τοῦ κυρίου τῆς γῆς ἑστῶτες, against Zech 4:14 (Swete, at the seat): παρεστήκασιν κυρίῳ πάσης τῆς γῆς; the standing kept, πάσης dropped, the lampstands added (n. 9)"
       ]
     ],
     "vision_owes": "Nothing beyond the comparison.",
