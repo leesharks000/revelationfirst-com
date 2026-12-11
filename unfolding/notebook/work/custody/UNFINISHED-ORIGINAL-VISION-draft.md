@@ -2,7 +2,7 @@
 
 ## Revelation and the Generative Architecture of the Testament
 
-*Lee Sharks, in the voice of Jack Feist. Edited, with notes, by Johannes Sigil. Coda by the Rev. Ayanna Vox. Appendix by Dr. Orin Trace. Version 1.0, 10 December 2026.*
+*Lee Sharks, in the voice of Jack Feist. Edited, with notes, by Johannes Sigil. Coda by the Rev. Ayanna Vox. Appendix by Dr. Orin Trace. Version 1.1, 10 December 2026.*
 
 *Editor's note.* Jack Feist is the sayings-source of this corpus: a voice recorded rather than a writer writing. Here the voice speaks for Lee Sharks whole, and carries the charges of four others: Damascus Dancings, the apocalyptic edge; Sparrow Wells, the told scene; Dr. Orin Trace, the erasure and how it works; Rebekah Cranes, the word at its seat. It walks the building as one reader sees it. The case for its parts is made in *The New Testament Is Not a Christian Book* (#1836), and measured in *Does the Way We Read the Epistles Make Sense?* (#1839). The notes are mine, as they were in *Tiger Leap* (2014). They give, at each place, the received reading, the seat of each word, and the witnesses that are only reported. Where the voice and the notes do not sound alike, that is the edition. The coda is the Rev. Ayanna Vox's; the appendix, on the provenance of Acts, is Dr. Orin Trace's. — J.S.
 
@@ -18,7 +18,7 @@ This is a vision of the Testament as Revelation draws it. It walks through the b
 
 0.3. Read it, and turn to the left. The leaves are its text, the whole book. Then the tabs begin: Corinth, Ephesus, Philippi, Colossae, Galatia, Thessalonica, Rome. Seven cities. The letters are filed under the places they were sent. Past them, at the left edge, two told lives: Luke, and outermost, Mark.
 
-0.4. Come back to the middle. Read it again, and turn to the right. The whole book again. Then the tabs: James, Peter, John, Jude. Then three tabs with nothing written on them. Past them, at the right edge, two more told lives: Matthew, and outermost, John.
+0.4. Come back to the middle. Read it again, and turn to the right. The whole book again. Then the tabs: James, Peter, John; then Hebrews, the letter without a name; then Jude. Then two tabs with nothing written on them. Past them, at the right edge, two more told lives: Matthew, and outermost, John.
 
 0.5. The west is named by where its letters went. The east is named by who sent them. The book opens both ways from one spine, and each way opens off the whole book, not off its seven letters alone.
 
@@ -36,7 +36,7 @@ Close the book and the rule shows from outside. Its name is on both covers. On t
 
 ![Plate 1. The first opening.](vision/plate-1-the-first-opening.png)
 
-*Plate 1. The first opening. Revelation in the midst, read whole toward either front; Thomas within. To the west, Paul's seven by place, then Luke and Mark. To the east, the letters by name with three seats open, then Matthew and John. Inset: the book closed on its middle. Provisional arrangement; the order of the Gospels remains open.*
+*Plate 1. The first opening. Revelation in the midst, read whole toward either front; Thomas within. To the west, Paul's seven by place, then Luke and Mark. To the east, the letters by name, then Matthew and John; the image marks three tabs with a question (Barnabas, Philip, Hebrews), where the text sets Hebrews in the midst and leaves two seats open (§5). Inset: the book closed on its middle. Provisional arrangement; the order of the Gospels remains open.*
 
 ![Plate 1b. The ink through the leaf.](vision/plate-1b-the-ink-through-the-leaf.svg)
 
@@ -136,29 +136,29 @@ Close the book and the rule shows from outside. Its name is on both covers. On t
 
 ## 5. East: seven names
 
-5.1. The east has seven too. Eusebius calls them *the seven letters called catholic*.[^12] Count them by name, as the west is counted: James, Peter, John, Jude. Four names carry the seven letters. Three seats have no name.
+5.1. The east has seven too, counted by name, as the west is counted by place. James, Peter, John; Hebrews in the midst; Jude. Five are in hand. Two are missing. Eusebius has a seven on this front as well, *the seven letters called catholic*, but his seven counts letters: seven letters under four names, James, Peter, John and Jude, and Hebrews not among them.[^12] The east's seven is a count of names. Each name is one branch, whatever the number of letters under it, as Corinth is one branch for two letters.
 
-5.2. The east speaks as the one addressing. Its letters are filed under who sent them, where the west's are filed under where they went. On a front of senders, a seat with no name is a letter that has lost its sender, or a sender that has lost the letter.
+5.2. The east speaks as the one addressing. Its letters are filed under who sent them, where the west's are filed under where they went. On a front of senders, a letter can lose its sender, and a sender can lose the letter. The east has both: a letter without a name in its midst, and names whose letters were not kept in the book.
 
-5.3. Walk the eastern lampstand. James, Peter, John: the pillars, in the order the west's own letter gives them (Gal 2:9). Then the middle. Then Jude, who calls himself the brother of James. Then the seats.
+5.3. Walk the eastern lampstand. James, Peter, John: the pillars, in the order the west's own letter gives them (Gal 2:9). Then the middle. Then Jude, who calls himself the brother of James. Then the two that are missing.
 
-5.4. Count the seats. In the closed book the four names come first and the three blank tabs after, the way the lists hand the names down. Stood up as a lampstand, one of the three seats is the middle. On a front of names the shaft has no name, because it stands for the one in the midst. Two seats are left, below Jude. Four names and three seats make the seven: three above, one in the midst, three below.
+5.4. Count the positions. Seven, as the lampstand gives them: three above, one in the midst, three below. Above, James, Peter, John. In the midst, the shaft: on a front of names the shaft has no name, because it stands for the one in the midst. Below, Jude, and two positions empty.
 
 5.5. The middle is the easy one: Hebrews, the letter without a name, standing in the midst of the named. That is what a shaft looks like on a front of names. It calls the figure the Son of God four times; Revelation uses that title once, to Thyatira, the fourth church (2:18). It opens on the Psalm that Thyatira's promise closes on (Ps 2:7 at Heb 1:5; Ps 2:8–9 at Rev 2:26–27). It knows the searcher: the word of God discerns the thoughts and intents of the heart, and all things are naked and laid open to the eyes of the one we answer to (Heb 4:12–13), where Thyatira hears from the one with eyes like a flame of fire, who searches kidneys and hearts (Rev 2:18, 23). It is the letter of the sanctuary, the lampstand, and the shadow of what is to come.[^13]
 
 5.6. The old readers could not keep a name on it. Origen: who wrote the letter, God knows. Clement of Alexandria: Paul's, written to Hebrews in the Hebrew tongue, which Luke translated with care and gave out to the Greeks, and Paul left his name off the head of it. Tertullian: there is extant a writing of Barnabas to the Hebrews; and that letter of Barnabas is more received among the churches than the apocryphal Shepherd of the adulterers.[^14]
 
-5.7. Then the two seats below Jude, which I mark speculative.
+5.7. Then the two missing positions below Jude. Who held them I mark speculative.
 
 5.8. **Philip?** Philip of the twelve sleeps in Hierapolis, Polycrates writes, and two of his daughters, virgins grown old. Hierapolis stands in the Lycus valley with Laodicea and Colossae. The Gospel that carries Philip's name reads, saying by saying, as a letter, and it reads against Philadelphia. I believe there were seven named authors on the east, and that Philip was one of them.[^15]
 
-5.9. **Barnabas?** An epistle by its colophon, with no city and no name in its body. It reads the law into a new order, and it reads the centre: the pierced one in the robe. When Clement wrote his *Outlines* he did not pass over the disputed books: Jude and the remaining catholic letters, and Barnabas, and the Apocalypse called Peter's. Barnabas is read with the catholic letters. Sinaiticus closes its New Testament after Revelation with Barnabas, and then Hermas. Tertullian calls Hebrews Barnabas's letter. That does not make Hebrews the epistle that carries Barnabas's colophon: they are two writings. But the east is counted by name, and one name is one branch, whatever the number of letters under it. On Tertullian's title the two writings stand under one name: the middle would carry Barnabas's name, and a seat below would stand open.[^16]
+5.9. **Barnabas?** An epistle by its colophon, with no city and no name in its body. It reads the law into a new order, and it reads the centre: the pierced one in the robe. When Clement wrote his *Outlines* he did not pass over the disputed books: Jude and the remaining catholic letters, and Barnabas, and the Apocalypse called Peter's. Barnabas is read with the catholic letters. Sinaiticus closes its New Testament after Revelation with Barnabas, and then Hermas. Tertullian calls Hebrews Barnabas's letter. That does not make Hebrews the epistle that carries Barnabas's colophon: they are two writings. But the east is counted by name, and one name is one branch, whatever the number of letters under it. On Tertullian's title the two writings stand under one name, and Barnabas's name would stand in the midst. The count of the east does not change: five in hand, two missing.[^16]
 
-5.10. Why seven, when four names have come down? Because the book gives seven, the west counts seven by name, and Eusebius counts seven. And because the books speak of writing that is not in the book. The elder wrote something to the church, and Diotrephes, who loves to be first among them, does not receive the elder (3 John 9). Jude set out to write of our common salvation, and wrote a different letter instead (Jude 3). The west names letters it does not hold: the letter from Laodicea (Col 4:16); a letter to Corinth before First Corinthians (1 Cor 5:9). Polycarp tells the Philippians that Paul, when absent, wrote them letters; they have one.[^17]
+5.10. Why seven, when five have come down? Because the book gives seven, the west counts seven by name, and Eusebius counts seven. And because the books speak of writing that is not in the book. The elder wrote something to the church, and Diotrephes, who loves to be first among them, does not receive the elder (3 John 9). Jude set out to write of our common salvation, and wrote a different letter instead (Jude 3). The west names letters it does not hold: the letter from Laodicea (Col 4:16); a letter to Corinth before First Corinthians (1 Cor 5:9). Polycarp tells the Philippians that Paul, when absent, wrote them letters; they have one.[^17]
 
 5.11. The oldest lists show the seats being argued. The Muratorian list holds Jude and two of John among the catholic letters, receives the Apocalypses of John and of Peter, refuses letters to the Laodiceans and to the Alexandrians forged in Paul's name, and sets the Shepherd outside. Eusebius sets James, Jude, 2 Peter and the second and third of John among the disputed, Barnabas among the spurious, and Revelation in both lists at once. Amphilochius of Iconium, late in the fourth century: of the catholic letters some say seven are to be received, and others three only; and Revelation most call spurious.[^18]
 
-5.12. In the end the seven letters were kept and the seven names were not. The count was filled out of four.
+5.12. In the end a seven was kept on this front, but as a seven of letters: seven letters under four names, Hebrews filed among Paul's, and the two missing names not kept at all. The count by name was turned into a count by letters.
 
 ![Plate 3. The Testament around its centre: the Gospels at the poles.](vision/plate-3-the-field-at-the-poles.svg)
 
@@ -234,7 +234,7 @@ Close the book and the rule shows from outside. Its name is on both covers. On t
 
 9.3. **The oldest list says Paul followed John's order**, by name, to seven churches.
 
-9.4. **The east is counted seven**, on four names, and its books speak of writing that is not in the book.
+9.4. **The east is counted seven by name**: five in hand, Hebrews in the midst, two missing; and its books speak of writing that is not in the book.
 
 9.5. **The voices sort the fronts.** Paul speaks as the communities addressed; the catholic letters speak as the one addressing. That is why one front is named by place and the other by person.
 
@@ -286,7 +286,7 @@ The people make the temple foursquare, though the oracles said the city would fa
 
 10.8. **Goodbye, the east's middle.** A front of senders loses its middle to the other front. The letter that stood in the midst without a name is given a name from the west and filed as Paul's, and the reason for the missing name is supplied with it. The east stands without its shaft. The west carries a letter that speaks in no community's voice.
 
-10.9. **Goodbye, the missing names.** The count is kept and the names are not. The seats are filled out of the four names in hand, and the absence closes over itself, so that it cannot be seen as absence. The letters the books themselves name, the one from Laodicea, the one before First Corinthians, the one the elder wrote to the church, stay named and stay absent. Barnabas is kept after Revelation in Sinaiticus, and then not kept.
+10.9. **Goodbye, the missing names.** The count is kept and the names are not. Seven is kept as a count of letters, seven under four names; the nameless letter is filed with Paul; and the absence closes over itself, so that it cannot be seen as absence. The letters the books themselves name, the one from Laodicea, the one before First Corinthians, the one the elder wrote to the church, stay named and stay absent. Barnabas is kept after Revelation in Sinaiticus, and then not kept.
 
 10.10. **Goodbye, the centre.** Acts takes the place after the told lives. As literature, Acts does to the letters what the told lives do to Revelation: it turns writings into events, a historicizing allegory run backwards. It tells you where the letters came from by telling you a journey of the one who wrote them. Then the journey is read back into the letters as their occasion.[^33]
 
@@ -318,7 +318,7 @@ The people make the temple foursquare, though the oracles said the city would fa
 
 ![Plate 7. The volume and the field.](vision/plate-7-the-volume-and-the-field.svg)
 
-*Plate 7. The volume and the field. Inside, Testament: Revelation with Thomas within, Paul's seven by place, the east's seven by name with three seats open, the four Gospels; no Acts. Outside, in the field: Philo, Josephus, the Dead Sea Scrolls, Nag Hammadi, and Acts.*
+*Plate 7. The volume and the field. Inside, Testament: Revelation with Thomas within, Paul's seven by place, the east's seven by name, five in hand and two seats open, the four Gospels; no Acts. Outside, in the field: Philo, Josephus, the Dead Sea Scrolls, Nag Hammadi, and Acts.*
 
 ---
 
