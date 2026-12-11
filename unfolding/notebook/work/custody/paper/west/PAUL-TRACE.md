@@ -1034,6 +1034,132 @@ Of 1 Timothy's 113 verses, 87 lie inside units that recompose a scene or form of
 
 ---
 
+## 2 Timothy
+
+The conventional reading, first and in full. A Pastoral Letter, written as Paul's last, from prison in Rome to Timothy (1:8, 17; 4:6–8). Its authorship is widely disputed. It urges Timothy not to be ashamed of the testimony, to suffer and endure (1:3–2:13). It warns against those who say the resurrection has already happened (2:17–18) and against the godless of the last days (3:1–9). It charges him to preach the word before the judge of the living and the dead (4:1–5), and closes with Paul's farewell: the good fight fought, the crown laid up (4:6–8), and the personal notes (4:9–22).
+
+### Units
+
+| Span | Recomposes | How |
+|---|---|---|
+| 1:3–18 | the seer held for the word of God and the testimony of Jesus (Rev 1:9), those who serve God day and night in his temple (7:15), the tears wiped away and death no more (7:17; 21:4; 20:14), the cowardly who head the list of those outside (21:8), the churches in Asia (1:4, 11) and the first love left (2:4–5) | I thank God, whom I serve (λατρεύω) … as I remember you constantly in my prayers night and day (νυκτὸς καὶ ἡμέρας) (they serve, λατρεύουσιν, him day and night, ἡμέρας καὶ νυκτός, in his temple, 7:15); as I remember your tears (δακρύων) (God will wipe away every tear, δάκρυον, 7:17; 21:4); God gave us a spirit not of cowardice (δειλίας) but of power and love and self-control (for the cowardly, τοῖς δειλοῖς, … their part is in the lake, 21:8); do not be ashamed of the testimony (τὸ μαρτύριον) about our Lord, nor of me his prisoner, but share in suffering for the gospel by the power of God (I John … was on the island called Patmos because of the word of God and the testimony of Jesus, 1:9; they conquered him by the word of their testimony, 12:11); our Saviour Christ Jesus, who abolished death (καταργήσαντος μὲν τὸν θάνατον) and brought life and incorruption to light (death and Hades were thrown into the lake of fire, 20:14; death will be no more, 21:4); for which I was appointed a herald and apostle and teacher (5:2; 2:2); he is able to guard until that day (εἰς ἐκείνην τὴν ἡμέραν) what has been entrusted to me (the great day, 6:17; 16:14); you are aware that all who are in Asia (ἐν τῇ Ἀσίᾳ) turned away from me (to the seven churches that are in Asia, ἐν τῇ Ἀσίᾳ, 1:4; send it to the seven churches, 1:11; you have left your first love; remember from where you have fallen, 2:4–5); may the Lord grant him to find mercy from the Lord on that day (6:17) |
+| 2:8–13 | the first resurrection, in which those beheaded for the testimony of Jesus and the word of God lived and reigned with Christ (Rev 20:4–6), the endurance of the saints (13:10; 14:12), Pergamum's and Philadelphia's "you did not deny" with the name confessed (2:13; 3:5, 8), the faithful one (19:11; 1:5), the root and offspring of David (22:16), and Satan bound while the word is not (20:2) | remember (μνημόνευε) Jesus Christ, raised from the dead, the offspring (σπέρματος) of David (remember, μνημόνευε, therefore, 2:5; 3:3; I am the root and the offspring of David, 22:16; the rest of her seed, σπέρματος, who … hold the testimony of Jesus, 12:17), for which I am suffering, bound with chains as a criminal; but the word of God is not bound (ὁ λόγος τοῦ Θεοῦ οὐ δέδεται) (he seized the dragon … and bound, ἔδησεν, him a thousand years, 20:2; because of the word of God, 1:9; 6:9; 20:4); therefore I endure (ὑπομένω) everything for the sake of the chosen (ἐκλεκτούς), that they also may obtain the salvation that is in Christ Jesus with eternal glory (here is the endurance of the saints, 13:10; 14:12; called and chosen, ἐκλεκτοί, and faithful, 17:14; the salvation and the glory, ἡ σωτηρία καὶ ἡ δόξα, … belong to our God, 19:1); the saying is faithful (Πιστὸς ὁ λόγος) (these words are faithful and true, 21:5; 22:6): if we have died with him, we will also live with him (συζήσομεν); if we endure, we will also reign with him (συνβασιλεύσομεν) (they lived, ἔζησαν, and reigned, ἐβασίλευσαν, with Christ a thousand years … blessed and holy is the one who has a part in the first resurrection; over these the second death has no authority, but they will be priests … and they will reign, βασιλεύσουσιν, with him a thousand years, 20:4–6; I will give him to sit with me on my throne, 3:21); if we deny (ἀρνησόμεθα) him, he also will deny us (you did not deny, οὐκ ἠρνήσω, my faith, 2:13; you have kept my word and have not denied, οὐκ ἠρνήσω, my name, 3:8; I will confess his name before my Father and before his angels, 3:5); if we are faithless, he remains faithful (πιστός), for he cannot deny himself (called Faithful and True, 19:11; the faithful witness, 1:5) |
+| 2:14–26 | the first resurrection claimed as past against the foundation of God that stands, sealed and bearing names (Rev 20:5; 21:14; 7:2–4; 9:4; 14:1), the idols of gold and silver and wood (9:20) and Babylon's cargo of vessels (18:12), the potter's vessels (2:27), the bride prepared (19:7; 21:2), the holy and true Master (6:10), the repentance not given (2:21; 9:20–21; 16:9, 11), the call to come out of her (18:4), and the devil who deceives and is bound (12:9; 20:2–3, 7–8) | Hymenaeus and Philetus, who have swerved from the truth, saying that the resurrection has already happened (ἀνάστασιν ἤδη γεγονέναι) (this is the first resurrection, ἡ ἀνάστασις ἡ πρώτη; blessed … is the one who has a part in it, 20:5–6); but God's firm foundation (θεμέλιος) stands, bearing this seal (τὴν σφραγῖδα ταύτην): The Lord knows those who are his, and, Let everyone who names the name (ὄνομα) of the Lord depart (ἀποστήτω) from unrighteousness (ἀδικίας) (the wall of the city had twelve foundations, θεμελίους, and on them twelve names, ὀνόματα, 21:14; having the seal, σφραγῖδα, of the living God, 7:2–4; those who do not have the seal, σφραγῖδα, of God on their foreheads, 9:4; having his name and the name of his Father written on their foreheads, 14:1; come out of her, my people, 18:4; let the one who does wrong, ὁ ἀδικῶν, still do wrong, 22:11; Num 16:5; Isa 52:11); in a great house there are not only vessels (σκεύη) of gold and silver but also of wood and clay (χρυσᾶ καὶ ἀργυρᾶ … ξύλινα καὶ ὀστράκινα) (the idols of gold, χρυσᾶ, and silver, ἀργυρᾶ, and bronze and stone and wood, ξύλινα, 9:20; ξύλινος in the New Testament here and there only; cargo of gold and silver … and every vessel, σκεῦος, of ivory, and every vessel of most precious wood, 18:12; as the potter's vessels are broken, 2:27), some for honour and some for dishonour; if anyone cleanses himself from these, he will be a vessel for honour, sanctified, useful to the Master (τῷ δεσπότῃ), prepared (ἡτοιμασμένον) for every good work (O Master, ὁ Δεσπότης, holy and true, 6:10; his wife has prepared, ἡτοίμασεν, herself, 19:7; prepared, ἡτοιμασμένην, as a bride, 21:2); God may perhaps grant them repentance (μετάνοιαν) (I gave her time to repent, 2:21; they did not repent, 9:20–21; 16:9, 11), and they may come to their senses and escape from the snare of the devil (τοῦ διαβόλου), having been captured by him to do his will (the ancient serpent, who is called the Devil … who deceives the whole world, 12:9; Satan will be released from his prison and will come out to deceive the nations, 20:7–8) |
+| 3:1–13 | the last days: the beast's blasphemies (Rev 13:1, 5–6), Babylon's luxury (18:3, 7, 9), Philadelphia's little power and the name not denied (3:8), Jezebel and those who commit adultery with her, cast into great affliction (2:20–22), the captivity (13:10), the two witnesses with Moses' power over the waters and the false prophet's signs (11:6; 13:13–15), the mind (13:18; 17:9), and the sorcery by which all nations were deceived (18:23; 9:21; 21:8) | in the last days (ἐν ἐσχάταις ἡμέραις) there will come times of difficulty; people will be lovers of self, lovers of money, proud, arrogant, blasphemers (βλάσφημοι) (a mouth uttering great things and blasphemies, 13:5–6), disobedient to their parents, ungrateful, unholy, heartless, unappeasable, slanderous (διάβολοι), without self-control, brutal, not loving good, treacherous, reckless, swollen with conceit, lovers of pleasure (φιλήδονοι) rather than lovers of God (her luxury, στρήνους, 18:3; she lived luxuriously, 18:7, 9), having the appearance of godliness but denying its power (τὴν δὲ δύναμιν αὐτῆς ἠρνημένοι) (you have little power, μικρὰν ἔχεις δύναμιν, and you have kept my word and have not denied, οὐκ ἠρνήσω, my name, 3:8; ἀρνέομαι with δύναμις in one verse in the New Testament here and there only); among them are those who creep into households and capture (αἰχμαλωτίζοντες) weak women, burdened with sins (ἁμαρτίαις) and led astray by various passions (the woman Jezebel … I will throw her into a bed of sickness, and those who commit adultery with her into great affliction, 2:20–22; that you not share in her sins, 18:4; if anyone is for captivity, 13:10); just as Jannes and Jambres opposed Moses, so these also oppose the truth, men corrupted in mind (κατεφθαρμένοι τὸν νοῦν) and disqualified regarding the faith (they have authority over the waters to turn them into blood, 11:6; it does great signs, even making fire come down from heaven, 13:13; the song of Moses, 15:3; here is the mind, ὁ νοῦς, 13:18; 17:9; Exod 7:11, 22); you have followed my teaching, my conduct, my aim in life, my faith, my patience, my love, my endurance (ὑπομονῇ), my persecutions and sufferings (I know your works and the love and the faith and the service and your endurance, 2:19; your brother and sharer in the affliction, 1:9); all who desire to live a godly life in Christ Jesus will be persecuted (the dragon … went off to make war, 12:13, 17; 2:10), while evil people and impostors (γόητες) will go on from bad to worse, deceiving and being deceived (πλανῶντες καὶ πλανώμενοι) (by your sorcery, φαρμακείᾳ, all nations were deceived, ἐπλανήθησαν, 18:23; their sorceries, 9:21; the sorcerers, 21:8; 22:15; the false prophet … by which he deceived, ἐπλάνησεν, 19:20; the devil who deceived them, 20:10) |
+| 4:1–8 | the dead, great and small, judged before the throne (Rev 20:12–13; 11:18), the kingdom of our Lord and his Christ come (11:15; 12:10), the souls under the altar (6:9), Smyrna's "be faithful until death, and I will give you the crown of life" (2:10), the endurance of those who keep the faith of Jesus (14:12; 2:13), the reward repaid to each (22:12), and the judge who is just (16:5, 7; 19:2, 11) | I charge you in the presence of God and of Christ Jesus, who is to judge the living and the dead (τοῦ μέλλοντος κρίνειν ζῶντας καὶ νεκρούς), and by his appearing and his kingdom (βασιλείαν) (I saw the dead … standing before the throne … and the dead were judged, ἐκρίθησαν, 20:12–13; the time of the dead to be judged, κριθῆναι, 11:18; the kingdom of the world has become our Lord's and his Christ's, 11:15; now has come … the kingdom of our God, 12:10); preach the word; be ready in season and out of season (εὐκαίρως ἀκαίρως); reprove (ἔλεγξον), rebuke and exhort (those I love I reprove, ἐλέγχω, 3:19; the time, καιρός, is near, 1:3); for the time (καιρός) is coming when people will not endure sound teaching, but … will accumulate for themselves teachers, and will turn away from listening to the truth and wander off into myths (the teaching of Balaam … of the Nicolaitans, 2:14–15; she teaches and deceives, 2:20); do the work of an evangelist (εὐαγγελιστοῦ, 14:6; 10:7), fulfil your ministry (διακονίαν, 2:19); for I am already being poured out as a drink offering (σπένδομαι) (I saw under the altar the souls of those who had been slain for the word of God, 6:9), and the time of my departure has come; I have fought the good fight, I have finished the race, I have kept the faith (τὴν πίστιν τετήρηκα) (here is the endurance of the saints, those who keep, οἱ τηροῦντες, the commandments of God and the faith, τὴν πίστιν, of Jesus, 14:12; τηρέω with πίστις in one verse in the New Testament here and there only; you did not deny my faith, 2:13); henceforth there is laid up for me the crown (στέφανος) of righteousness, which the Lord, the righteous judge (ὁ δίκαιος κριτής), will award (ἀποδώσει) to me on that day (ἐν ἐκείνῃ τῇ ἡμέρᾳ), and not only to me but also to all who have loved his appearing (be faithful until death, and I will give you the crown, τὸν στέφανον, of life … you will have affliction ten days, ἡμερῶν, 2:10; στέφανος with ἡμέρα in one verse in the New Testament here and there only; hold fast what you have, that no one take your crown, 3:11; my reward is with me, to repay, ἀποδοῦναι, each, 22:12; just are you, δίκαιος εἶ, … because you have judged, ἔκρινας, these things, 16:5; in righteousness he judges, 19:11) |
+| 4:14–18 | the repayment of each by works (Rev 22:12; 2:23; 18:6), the beast whose mouth is like a lion's mouth (13:2), the eternal gospel to every nation (14:6; 15:4), and the doxology to the one who made us a kingdom (1:6; 11:15) | Alexander the coppersmith did me great harm; the Lord will repay him according to his works (ἀποδώσει αὐτῷ ὁ Κύριος κατὰ τὰ ἔργα αὐτοῦ) (to repay each as his work is, 22:12; I will give to each of you according to your works, 2:23; pay her back as she herself has paid back, 18:6; Ps 61:13); at my first defence no one came to stand by me … but the Lord stood by me and strengthened me, so that through me the proclamation might be fully proclaimed and all the nations might hear it (πάντα τὰ ἔθνη) (an eternal gospel to proclaim … to every nation, 14:6; all the nations, πάντα τὰ ἔθνη, will come and worship before you, 15:4), and I was rescued from the lion's mouth (ἐκ στόματος λέοντος) (its mouth was like a lion's mouth, ὡς στόμα λέοντος, 13:2; Ps 21:22); the Lord will rescue me from every evil deed and bring me safely into his heavenly kingdom (βασιλείαν); to him be the glory to the ages of the ages, amen (ᾧ ἡ δόξα εἰς τοὺς αἰῶνας τῶν αἰώνων· ἀμήν) (he made us a kingdom, βασιλείαν, … to him be the glory and the might to the ages of the ages, amen, αὐτῷ ἡ δόξα … εἰς τοὺς αἰῶνας τῶν αἰώνων· ἀμήν, 1:6; αἰών, δόξα and βασιλεία in one verse in the New Testament here and there only) |
+
+Of 2 Timothy's 83 verses, 61 lie inside units that recompose a scene or form of Revelation. The rest are read by reading alone: the greeting (1:1–2), 2:1–7 (the soldier, the athlete, the farmer), 3:14–17 (the sacred writings), 4:9–13 and 4:19–22 (the personal notes).
+
+### Borrowings
+
+| Verse | Revelation | What is taken | Grade | Older text shared or used | Aid |
+|---|---|---|---|---|---|
+| 1:3 | 7:15 (λατρεύουσιν αὐτῷ ἡμέρας καὶ νυκτός) | serving God night and day | figure | | 7:15; 4:8 |
+| 1:4 | 7:17; 21:4 (πᾶν δάκρυον) | tears | *reading* | | no |
+| 1:7 | 21:8 (τοῖς δὲ δειλοῖς) | not a spirit of cowardice | figure | | 3:8 |
+| 1:8 | 1:9 (διὰ τὸν λόγον τοῦ Θεοῦ καὶ τὴν μαρτυρίαν Ἰησοῦ); 12:11 | not ashamed of the testimony, or of the prisoner | close | | 11:17 |
+| 1:10 | 20:14; 21:4 (ὁ θάνατος οὐκ ἔσται ἔτι) | death abolished; life and incorruption | figure | | no |
+| 1:12, 18 | 6:17; 16:14 (ἡ ἡμέρα ἡ μεγάλη) | that day | *reading* | | 2:13 |
+| 1:15 | 1:4, 11 (ταῖς ἑπτὰ ἐκκλησίαις ταῖς ἐν τῇ Ἀσίᾳ); 2:4–5 | all who are in Asia turned away | figure | | no |
+| 2:5 | 2:10; 3:11 (στέφανος) | the athlete crowned | *reading* | | no |
+| 2:8 | 22:16 (τὸ γένος Δαυείδ); 12:17 (τοῦ σπέρματος αὐτῆς); 2:5; 3:3 (μνημόνευε) | remember Jesus Christ, raised, of the seed of David | figure | | 12:17 |
+| 2:9 | 20:2 (ἔδησεν αὐτόν); 1:9; 6:9; 20:4 (διὰ τὸν λόγον τοῦ Θεοῦ) | the word of God not bound | figure | | no |
+| 2:10 | 13:10; 14:12 (ὑπομονή); 17:14 (ἐκλεκτοί); 19:1 (ἡ σωτηρία καὶ ἡ δόξα) | enduring for the chosen; salvation with glory | figure | | 19:1; 12:10 |
+| 2:11–12 | 20:4–6 (ἔζησαν καὶ ἐβασίλευσαν μετὰ τοῦ Χριστοῦ … βασιλεύσουσιν μετ’ αὐτοῦ); 3:21; 21:5; 22:6 | if we died with him we will live with him; if we endure we will reign with him | close | | no |
+| 2:12–13 | 2:13; 3:8 (οὐκ ἠρνήσω); 3:5 (ὁμολογήσω); 19:11; 1:5 (πιστός) | if we deny him he will deny us; he remains faithful | close | | 2:13 |
+| 2:18 | 20:5–6 (ἡ ἀνάστασις ἡ πρώτη) | the resurrection said to be past | close | | no |
+| 2:19 | 21:14 (θεμελίους … ὀνόματα); 7:2–4; 9:4 (τὴν σφραγῖδα τοῦ Θεοῦ); 14:1; 18:4; 22:11 | God's foundation stands, with this seal; depart from unrighteousness | close | Num 16:5 (ἔγνω ὁ θεὸς τοὺς ὄντας αὐτοῦ); Isa 52:11 | 9:4; 5:9 |
+| 2:20 | 9:20 (τὰ εἴδωλα τὰ χρυσᾶ καὶ τὰ ἀργυρᾶ … καὶ τὰ ξύλινα); 18:12 (πᾶν σκεῦος); 2:27 | vessels of gold, silver, wood and clay. ξύλινος in the New Testament: 2 Tim 2:20 and Rev 9:20 only | close | | 9:20 |
+| 2:21 | 6:10 (ὁ Δεσπότης); 19:7; 21:2 (ἡτοιμασμένην) | a vessel for honour, useful to the Master, prepared | figure | | 18:12 |
+| 2:25–26 | 2:21; 9:20–21; 16:9, 11 (μετανοέω); 12:9; 20:2–3, 7–8 | repentance granted; the devil's snare and captivity | figure | | no |
+| 3:1–4 | 13:5–6 (βλασφημίας); 18:3, 7, 9 | the last days: blasphemers, lovers of pleasure | figure | | no |
+| 3:5 | 3:8 (μικρὰν ἔχεις δύναμιν … οὐκ ἠρνήσω τὸ ὄνομά μου) | the form of godliness with its power denied. ἀρνέομαι with δύναμις in one verse: 2 Tim 3:5 and Rev 3:8 only | close | | 3:8 |
+| 3:6 | 2:20–22; 18:4; 13:10 | capturing women burdened with sins | figure | | no |
+| 3:8 | 11:6; 13:13–15; 15:3; 13:18; 17:9 (ὁ νοῦς) | Jannes and Jambres against Moses; corrupted in mind | figure | Exod 7:11, 22 | 13:18 |
+| 3:10–12 | 2:19 (τὴν ἀγάπην καὶ τὴν πίστιν … καὶ τὴν ὑπομονήν σου); 1:9; 12:13, 17 | faith, love, endurance; persecution | figure | | 2:19 |
+| 3:13 | 18:23 (ἐν τῇ φαρμακείᾳ σου ἐπλανήθησαν πάντα τὰ ἔθνη); 19:20; 20:10; 9:21; 21:8 | impostors, deceiving and being deceived | close | | no |
+| 3:16 | 3:19 (ἐγὼ ὅσους ἐὰν φιλῶ ἐλέγχω καὶ παιδεύω) | for reproof and for training | *reading* | Prov 3:11–12 | no |
+| 4:1 | 20:12–13; 11:18 (τῶν νεκρῶν κριθῆναι); 11:15; 12:10 (ἡ βασιλεία) | the judge of the living and the dead; his appearing and kingdom | close | | 12:10 |
+| 4:2–4 | 3:19 (ἐλέγχω); 1:3; 2:14–15, 20 | reprove; the time; teachers for itching ears, myths | figure | | no |
+| 4:5 | 14:6; 10:7; 2:19 (διακονίαν) | the work of an evangelist; the ministry | figure | | 2:19 |
+| 4:6 | 6:9 (ὑποκάτω τοῦ θυσιαστηρίου τὰς ψυχὰς τῶν ἐσφαγμένων) | being poured out as a drink offering | figure | | no |
+| 4:7 | 14:12 (οἱ τηροῦντες … τὴν πίστιν Ἰησοῦ); 2:13 | I have kept the faith. τηρέω with πίστις in one verse: 2 Tim 4:7 and Rev 14:12 only | close | | 14:12 |
+| 4:8 | 2:10 (Γίνου πιστὸς ἄχρι θανάτου, καὶ δώσω σοι τὸν στέφανον τῆς ζωῆς); 3:11; 22:12 (ἀποδοῦναι); 16:5; 19:11 | the crown laid up, awarded by the just judge on that day. στέφανος with ἡμέρα in one verse: 2 Tim 4:8 and Rev 2:10 only | close | | 2:10; 15:4 |
+| 4:13 | 22:7, 18–19 (τοῦ βιβλίου τούτου); 5:1; 10:2 | the books and the parchments | *reading* | | 22:7 |
+| 4:14 | 22:12; 2:23; 18:6 | the Lord will repay him according to his works | close | Ps 61:13 (σὺ ἀποδώσεις ἑκάστῳ κατὰ τὰ ἔργα αὐτοῦ); Ps 27:4 | 2:19; 2:2 |
+| 4:17 | 13:2 (τὸ στόμα αὐτοῦ ὡς στόμα λέοντος); 14:6; 15:4 (πάντα τὰ ἔθνη) | all the nations hear; rescued from the lion's mouth | figure | Ps 21:22 (σῶσόν με ἐκ στόματος λέοντος); Dan 6 | 15:4 |
+| 4:18 | 1:6 (ἐποίησεν ἡμᾶς βασιλείαν … αὐτῷ ἡ δόξα … εἰς τοὺς αἰῶνας τῶν αἰώνων· ἀμήν); 11:15 | into his heavenly kingdom; to him the glory to the ages of the ages, amen. αἰών, δόξα and βασιλεία in one verse: 2 Tim 4:18 and Rev 1:6 only | close | | 1:6; 11:15 |
+| 4:22 | 22:21 | the closing grace | figure | | no |
+
+### What 2 Timothy shows
+
+1. **Its last testament is Smyrna's promise kept.** "I have kept the faith; henceforth there is laid up for me the crown … which the Lord, the righteous judge, will award me on that day" (4:7–8).
+   - This is "be faithful until death, and I will give you the crown of life" (Rev 2:10). στέφανος with ἡμέρα stands only in these two verses.
+   - "I have kept the faith" is the saints' endurance, "those who keep … the faith of Jesus" (14:12). τηρέω with πίστις stands only in these two verses.
+   - "Poured out as a drink offering" (4:6) is the souls under the altar (6:9).
+2. **Its "faithful saying" is the first resurrection.**
+   - "If we died with him, we will also live with him; if we endure, we will also reign with him" (2:11–12) is "they lived and reigned with Christ" (Rev 20:4–6).
+   - "If we deny him, he will also deny us" (2:12) is the church letters' "you did not deny" with the name confessed before the Father (2:13; 3:5, 8).
+   - Against it stand those who say "the resurrection has already happened" (2:18).
+3. **Its foundation is the city's.**
+   - God's foundation stands bearing a seal and names (2:19). Rev 21:14 has foundations with names, 7:2–4 and 9:4 have the seal, and 14:1 has the names on the forehead.
+   - The vessels of gold, silver, wood and clay (2:20) are the idols of Rev 9:20 and Babylon's cargo (18:12). ξύλινος stands only in 2 Tim 2:20 and Rev 9:20.
+4. **Its last days are the beast's days.** Blasphemers and lovers of pleasure (3:2–4). The form of godliness "with its power denied" (3:5) turns Philadelphia's "you have little power and have not denied my name" (Rev 3:8) around; the pair stands only there. Magicians against Moses (3:8), the false prophet's signs against the witnesses' plagues (Rev 11:6; 13:13). Impostors, "deceiving and being deceived" (3:13), the sorcery by which all nations were deceived (18:23).
+5. **Its rescue is from the beast's mouth.** "Rescued from the lion's mouth" (4:17) is Ps 21:22, recorded. The beast's mouth is "like a lion's mouth" (Rev 13:2).
+   - The doxology that follows, "his heavenly kingdom; to him be the glory to the ages of the ages, amen" (4:18), pairs kingdom and glory as Rev 1:6 does, and only there.
+6. **One quotation is changed, not toward Revelation.** At 2:19 Num 16:5's "God knows" becomes "the Lord knows". The null is stated.
+
+---
+
+## The Pauline letters, read whole
+
+The Fragment's seven churches (Corinth, Ephesus, Philippi, Colossae, Galatia, Thessalonica, Rome), then the four letters to persons: twelve letters here, with Galatians in GALATIANS-TRACE and counted there.
+
+| | Verses | Inside units | Close | Figure | Units |
+|---|---|---|---|---|---|
+| 1 Corinthians | 437 | 349 | 63 | 51 | 31 |
+| 2 Corinthians | 256 | 256 | 44 | 42 | 18 |
+| Ephesians | 155 | 140 | 28 | 45 | 11 |
+| Philippians | 104 | 84 | 15 | 26 | 9 |
+| Colossians | 95 | 86 | 20 | 30 | 9 |
+| 1 Thessalonians | 89 | 65 | 15 | 19 | 7 |
+| 2 Thessalonians | 47 | 35 | 13 | 13 | 5 |
+| Romans | 432 | 325 | 59 | 87 | 26 |
+| Philemon | 25 | 0 | 0 | 3 | 0 |
+| Titus | 46 | 27 | 4 | 15 | 4 |
+| 1 Timothy | 113 | 87 | 29 | 27 | 12 |
+| 2 Timothy | 83 | 61 | 14 | 26 | 1:1–2, 2:1–7, 3:14–17, 4:9–13, 4:19–22 |
+| 2 Timothy | 83 | 61 | 14 | 26 | 6 |
+| **Twelve letters** | **1,882** | **1,515** | **304** | **384** | **138** |
+
+1. **Every letter to a church recomposes the book; the one letter about a slave does not.** Philemon alone has no unit, and the null is the finding. Every other letter has most of its verses inside units. What is left over is household code, travel, greetings and argument without a scene.
+2. **The church letters run through all of them, with Ephesus and Laodicea marked.**
+   - Ephesians carries both names in its address.
+   - Colossians names Laodicea four times and sends itself there.
+   - 1 Timothy is set at Ephesus and carries Ephesus's letter.
+   - 1 Thessalonians opens on Ephesus's "works, toil, endurance".
+3. **The last chapters of Revelation supply the hope.** The first resurrection (Phil 3:11; 1 Thess 4:16; Rom 5–6; 2 Tim 2:11–12, 18). The city and its foundations (Eph 2:20–22; 3:18; 2 Tim 2:19). The bride (2 Cor 11:2; Eph 5:25–32; Rom 7:1–6). Satan bound and crushed (Rom 16:20; 2 Tim 2:9). The crown (2 Tim 4:8).
+4. **The middle chapters supply the danger.** The beast and the false prophet (2 Thess 2; 2 Tim 3; Rom 13, with the opposite stance). Babylon and her women (1 Tim 2; 5; Eph 5:11, 18; 1 Thess 5:3). The accuser (Col 2:14–15; Rom 8:33).
+5. **Changed quotations.** In the eleven letters traced here after 1 Corinthians, one change moves toward Revelation's wording with no older text to explain it: Phil 2:10 adds Revelation 5's three tiers to Isa 45:23.
+   - Phil 2:15's change of Deut 32:5 takes Revelation's word ἄμωμος and is recorded as close, not proof.
+   - The others are explained by an older text or move away: Eph 4:8; Rom 9:27, 11:4, 11:26, 12:19; 2 Tim 2:19.
+   - The rest quote nothing with a formula, or quote without change.
+6. **Shared-alone items.** Read in both verses and held to the older texts, these number:
+   - 1 Corinthians 6;
+   - 2 Corinthians 7;
+   - Ephesians 8;
+   - Philippians 5;
+   - Colossians 6;
+   - 1 Thessalonians 1 (ἔργον, κόπος, ὑπομονή);
+   - 2 Thessalonians 1;
+   - Romans 8;
+   - Titus 1 (ὅσιος with δίκαιος);
+   - 1 Timothy 6;
+   - 2 Timothy 5.
+
+   That is 54 in twelve letters, against none in Philemon.
+
 ## The letters so far, counted
 
 | Letter | Verses | Inside units recomposing Revelation | Verses with a close borrowing | Verses with a figure | *Reading* only |
@@ -1051,4 +1177,4 @@ Of 1 Timothy's 113 verses, 87 lie inside units that recompose a scene or form of
 | Titus | 46 | 27 | 4 | 15 | 2:1–10, 3:1–2, 3:9–15 |
 | 1 Timothy | 113 | 87 | 29 | 27 | 1:1–2, 3:1–13, 4:6–10, 5:1–2, 6:1–2, 6:20–21 |
 
-Next: 2 Timothy.
+The Pauline letters are traced. Next: TM-10 (§9.8) in Morrow is updated to stand on PAUL-TRACE.
