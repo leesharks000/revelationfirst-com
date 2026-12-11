@@ -1,0 +1,96 @@
+#!/usr/bin/env python3
+"""Two deposited works on their own pages, full text rendered from the text kept beside the page, in the form of make_epistles.py:
+/the-unfinished-original/ (The Unfinished Original v1.2, EA-REVFIRST-VISION-01, Alexanarch #1842) and /the-greek-thomas/ (The Greek Thomas
+v1.0, EA-REVFIRST-GTH-01, Alexanarch #1835). 2026-12-10, at the author's word, 20:53: "the greek thomas should have a page in revfirst, as well
+as unfinished original". The vision's plates are served from the custody notebook's vision folder; the footnotes render as notes.
+The Greek Thomas page renders the deposited text only; its combined lexicon is withheld from every public copy, and nothing here reads it.
+    python3 scripts/make_standalone_pages.py unfinished <text .md>
+    python3 scripts/make_standalone_pages.py greekthomas <text .md>"""
+import html, json, pathlib, re, sys
+import markdown
+R = pathlib.Path(__file__).resolve().parents[1]
+which, src = sys.argv[1], pathlib.Path(sys.argv[2])
+PLATES = "/unfolding/notebook/work/custody/vision/"
+P = {
+ "unfinished": dict(
+   path="the-unfinished-original", name="THE-UNFINISHED-ORIGINAL-v1.2.md", num=1842, axn="AXN:0E0F.GENERATIVE.💫🏰🌪️🧊🔓🔥", ver="v1.2",
+   code="EA-REVFIRST-VISION-01", date="2026-12-10", date_human="10 December 2026",
+   title="The Unfinished Original: Revelation and the Generative Architecture of the Testament",
+   byline="Lee Sharks, in the voice of Jack Feist · edited, with notes, by Johannes Sigil · coda by the Rev. Ayanna Vox · appendix by Dr. Orin Trace",
+   authors=[{"@type": "Person", "name": "Lee Sharks", "identifier": "https://orcid.org/0009-0000-1599-0703"}],
+   typ="CreativeWork",
+   desc=("A vision of the Testament as Revelation draws it, by Lee Sharks in the voice of Jack Feist, with notes by Johannes Sigil, a coda by the Rev. Ayanna Vox and an appendix by Dr. Orin Trace. "
+         "Revelation in the midst, printed twice from the middle, every left-hand page in mirror; Thomas in the fold; Paul's seven by place to the west; to the east seven by name, five in hand and two seats open; "
+         "the four Gospels at the edges; Acts in the field. The original is unfinished by its grammar and by history and erasure; the work attempts to finish it. Its books are the literature of the Greek law."),
+   note=('Version 1.2, deposited as <a href="https://www.alexanarch.org/s/records/1842/">#1842</a>; it supersedes version 1.0, <a href="https://www.alexanarch.org/s/records/1841/">#1841</a>. '
+         'The working file and every ruling on it: <a href="/unfolding/notebook/work/custody/">the custody notebook</a> (rows 5.19dk onward). '
+         'Where the parts are argued: <a href="/and-the-last-shall-be-first/">And the Last Shall Be First</a>, <a href="/the-new-testament-is-not-a-christian-book/">The New Testament Is Not a Christian Book</a>, '
+         '<a href="/does-the-way-we-read-the-epistles-make-sense/">Does the Way We Read the Epistles Make Sense?</a>, <a href="/unfolding/thomas/">Be Passersby</a>.'),
+   nav=[("/the-new-testament-is-not-a-christian-book/", "Not a Christian Book"), ("/unfolding/notebook/work/custody/", "Custody notebook"), ("/originals/", "The originals")]),
+ "greekthomas": dict(
+   path="the-greek-thomas", name="THE-GREEK-THOMAS-v1.0.md", num=1835, axn="AXN:0DF5.GENERATIVE.⊗🚪🕓💎🌗🪨", ver="v1.0",
+   code="EA-REVFIRST-GTH-01", date="2026-12-07", date_human="7 December 2026",
+   title="The Greek Thomas: A Reconstruction of the Greek Version of the Gospel of Thomas, with Facing English",
+   byline="TACHYON (Claude, Anthropic), with a method note by Lee Sharks",
+   authors=[{"@type": "Organization", "name": "TACHYON (Claude, Anthropic)"}],
+   typ="CreativeWork",
+   desc=("A reconstruction of the Greek version of the Gospel of Thomas, logion by logion, with facing English: the Oxyrhynchus papyri (P.Oxy. 1, 654, 655) where they survive, "
+         "the Coptic of Nag Hammadi Codex II,2 retroverted where they do not, each saying marked for its witness, with the apparatus and the method."),
+   note=('Deposited as <a href="https://www.alexanarch.org/s/records/1835/">#1835</a>. Its companion is <a href="/unfolding/thomas/">Be Passersby</a> (#1821), the Gospel of Thomas from extant sources, '
+         'and <a href="/the-unfinished-original/">The Unfinished Original</a> sets Thomas in the fold of the Testament. The reconstruction notes and the working files are linked logion by logion from the text.'),
+   nav=[("/unfolding/thomas/", "Be Passersby"), ("/the-unfinished-original/", "The Unfinished Original"), ("/originals/", "The originals")]),
+}[which]
+out = R / P["path"]; out.mkdir(exist_ok=True)
+t = src.read_text(encoding="utf-8")
+if which == "unfinished":
+    t = re.sub(r"^# [^\n]*\n+## [^\n]*\n+", "", t, count=1)
+    t = t.replace("](vision/", "](" + PLATES)
+else:
+    t = re.sub(r"^# [^\n]*\n+", "", t, count=1)
+(out / P["name"]).write_text(t, encoding="utf-8")
+sys.path.insert(0, str(R / "scripts")); from md_lists import prepare
+body = markdown.markdown(prepare(t), extensions=["fenced_code", "tables", "sane_lists", "footnotes"])
+body = re.sub(r"<(/?)h3>", r"<\1h4>", body); body = re.sub(r"<(/?)h2>", r"<\1h3>", body); body = re.sub(r"<(/?)h1>", r"<\1h2>", body)
+body = body.replace("<table>", '<div class="tw"><table>').replace("</table>", "</table></div>")
+body = re.sub(r'<img alt="([^"]*)" src="([^"]+)"\s*/?>', r'<img alt="\1" src="\2" loading="lazy" class="plate">', body)
+URL = f"https://www.revelationfirst.com/{P['path']}/"; REC = f"https://www.alexanarch.org/s/records/{P['num']}/"
+up = (R / "upstream/index.html").read_text(encoding="utf-8"); style = up[up.index("<style>"):up.index("</style>") + 8]
+ld = {"@context": "https://schema.org", "@type": P["typ"], "headline": P["title"], "name": P["title"], "author": P["authors"],
+      "datePublished": P["date"], "version": P["ver"], "license": "https://creativecommons.org/licenses/by/4.0/",
+      "identifier": [P["code"], P["axn"]], "url": URL, "isBasedOn": REC, "sameAs": [REC]}
+if which == "greekthomas":
+    ld["contributor"] = {"@type": "Person", "name": "Lee Sharks", "identifier": "https://orcid.org/0009-0000-1599-0703"}
+nav = "".join(f'<a href="{h}">{html.escape(l)}</a>' for h, l in P["nav"])
+page = f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="canonical" href="{URL}">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{html.escape(P['title'])} | Revelation First</title>
+<meta name="description" content="{html.escape(P['desc'])}">
+<meta name="citation_title" content="{html.escape(P['title'])}">
+<meta name="citation_publication_date" content="{P['date'].replace('-', '/')}">
+<link rel="stylesheet" href="/assets/msp-tokens.css">
+<link rel="stylesheet" href="/assets/type.css">
+{style}
+<style>.art h2{{margin-top:2.2em}} .art h3{{margin-top:1.8em}} .art h4{{margin-top:1.4em}} .art blockquote{{border-left:3px solid var(--gold);margin:1em 0;padding:.2em 1em}} .art p,.art li{{max-width:76ch;overflow-wrap:anywhere}} .art pre{{overflow-x:auto}} .tw{{overflow-x:auto;margin:12px 0}} .art table{{border-collapse:collapse;font-size:.92em;min-width:60%}} .art th{{font-family:var(--msp-mono);font-size:10.5px;text-align:left;color:#5c5e53;border-bottom:1px solid var(--rule);padding:4px 8px;letter-spacing:.05em}} .art td{{border-bottom:1px solid var(--rule);padding:6px 8px;vertical-align:top}} .art img.plate{{max-width:100%;height:auto;display:block;margin:1.2em 0 .3em;border:1px solid var(--rule)}} .art .footnote{{font-size:.9em}} .byline{{font-family:var(--msp-mono);font-size:12px;color:#5c5e53;margin:6px 0 2px}} .correction{{border:1px solid var(--rule);background:var(--panel);border-radius:6px;padding:12px 16px;margin:18px 0}}</style>
+<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
+</head>
+<body>
+<div class="wrap">
+<div class="nav"><a href="/">Revelation First</a>{nav}<a href="{REC}">#{P['num']} · the deposit</a></div>
+<h1>{html.escape(P['title'])}</h1>
+<p class="byline">{html.escape(P['byline'])} · {P['code']} {P['ver']} · {P['date_human']} · <a class="axn-chip" href="{REC}">#{P['num']} · {html.escape(P['axn'])}</a> · CC BY 4.0</p>
+<div class="correction"><b>What this is.</b> {P['note']} The text of this page as Markdown: <a href="/{P['path']}/{P['name']}">{P['name']}</a>.</div>
+<div class="art">
+{body}
+</div>
+<p style="margin-top:3em"><a href="{REC}">The record at Alexanarch, #{P['num']}</a> · {nav.replace('</a><a', '</a> · <a')} · <a href="/library/">Library</a> · <a href="/">Revelation First</a></p>
+</div>
+</body>
+</html>
+"""
+(out / "index.html").write_text(page, encoding="utf-8")
+print("wrote", out, len(page))
