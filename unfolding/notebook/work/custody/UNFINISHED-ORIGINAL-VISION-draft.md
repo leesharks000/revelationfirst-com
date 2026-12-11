@@ -338,7 +338,11 @@ The people make the temple foursquare, though the oracles said the city would fa
 
 13.3. Most of it is only a reordering: the centre moved back to the middle, and the row was never fixed to begin with. Two acts are more than reordering. Thomas goes into the spine. Acts goes out of the volume and into the field. Those change who is in the book, not where they stand.
 
-13.4. Open the book in the middle.
+13.4. Set the order of composition aside and ask the other question: which is the better book? The received book has its own answer. It tells a story in order: the told lives, the acts of the church, the letters, and the end. Promise runs to fulfilment, and the last book closes the story. It is old, and it has been read.
+
+13.5. The answer is this one, by several orders of magnitude. The received book keeps its centre at the back and reads it as an appendix. Its row was never one row (10.12). Its parts sit side by side, and what joins them is a sequence of dates someone supplied. In *Testament* the book reads as one book. It folds on its own middle, the dragon cast down (Rev 12:9, verse 203 of 405), and the middle of its seven letters is the letter Thomas holds at its hinge. Its two fronts carry one law, in Greek: east to gather the tribes, west with light for the nations. Thomas stands one step from the centre and the Gospels further, in order. Nothing has to be moved for any of this to show.
+
+13.6. Open the book in the middle.
 
 ---
 
