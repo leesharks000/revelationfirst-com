@@ -1,0 +1,25 @@
+{
+  "kind": "local Chromium desktop and emulated-phone checks; not live-site acceptance",
+  "results": [
+    {
+      "width": 1366,
+      "height": 900,
+      "cards": 18,
+      "paired_accounts": 18,
+      "search": "passed",
+      "internal_navigation": "passed",
+      "horizontal_overflow": false,
+      "page_errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "cards": 18,
+      "paired_accounts": 18,
+      "search": "passed",
+      "internal_navigation": "passed",
+      "horizontal_overflow": false,
+      "page_errors": []
+    }
+  ]
+}

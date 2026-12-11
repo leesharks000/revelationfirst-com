@@ -1,0 +1,583 @@
+[
+  {
+    "id": "TM-01",
+    "target": "0.6",
+    "title": "The smaller book and the rule of printing",
+    "kind": "editorial construction",
+    "note": "The physical rule is specified in §0; note 3 supplies Thomas 22 and its reported comparanda. Follow the design separately from the historical argument about Thomas. The binding is a realization of this reading, with no claim of a recovered ancient binding.",
+    "sources": [
+      [
+        "vision",
+        "0.6.",
+        "construction specification"
+      ],
+      [
+        "vision",
+        "[^3]:",
+        "declared textual grounds"
+      ]
+    ],
+    "operation": "apply the same two-front printing rule recursively",
+    "scope": "the proposed edition",
+    "missing": "a numbered physical dummy and plate-to-text production check",
+    "depends_on": [],
+    "revises": [
+      "0.5",
+      "0.7"
+    ]
+  },
+  {
+    "id": "TM-02",
+    "target": "1.3",
+    "title": "From commands to a generative outline",
+    "kind": "historical-literary argument",
+    "note": "§1.2 supplies the command sequence. The developed argument is routed to #1839 §§5 and 7, rather than supplied by counting imperatives. The proposed middle is: those commissions and marked openings organize subsequent literary realization. Assess that bridge against rival explanations of the commands.",
+    "sources": [
+      [
+        "vision",
+        "1.2.",
+        "textual premises as assembled in the edition"
+      ],
+      [
+        "epistles",
+        "## 5. The genre",
+        "developed argument"
+      ],
+      [
+        "epistles",
+        "## 7. Without",
+        "comparative consequence"
+      ]
+    ],
+    "operation": "read writing commands as a commission of literary realization",
+    "scope": "the body of the Testament; not a date calculated from a verb",
+    "missing": "a comparative account of which constraints distinguish outline from retrospective synthesis",
+    "depends_on": [],
+    "revises": [
+      "1.5",
+      "8.1",
+      "9.9"
+    ]
+  },
+  {
+    "id": "TM-03",
+    "target": "2.8",
+    "title": "Where the Thomas generation is actually held",
+    "kind": "reading and classification",
+    "note": "Open GENERATION.md at ‘The whole’, then descend to individual sayings. Its reconciled tally is 86 checked readings, 17 weak readings/candidates and 12 with none located, over 115 units including the incipit. The file distinguishes these readings from a test of historical direction and lists four further checks. Keep this route distinct from lemma-based discovery or independent blind recovery.",
+    "sources": [
+      [
+        "thomas",
+        "## The whole",
+        "reconciled count and standing"
+      ],
+      [
+        "thomas",
+        "## Prologue and 1–20",
+        "unit readings begin here"
+      ],
+      [
+        "floor",
+        "## Above the floor",
+        "different instrument/readership routes"
+      ]
+    ],
+    "operation": "KEEP / DENARRATE / INVERT / MODE / INWARD",
+    "scope": "one generation-by-reading over the incipit and 114 sayings",
+    "missing": "the second reader, registered order/surplus tests and Greek-fragment checks specified by the file",
+    "depends_on": [],
+    "revises": [
+      "2.9",
+      "2.10",
+      "10.2"
+    ]
+  },
+  {
+    "id": "TM-04",
+    "target": "3.3",
+    "title": "Philo's middle: quotation, reading, architecture",
+    "kind": "primary-text route",
+    "note": "Note 8 locates the Greek in Heres 216–227 and Moses II.103. Those locations support the account of Philo's lampstand. The next steps—taking that reading into Revelation and assigning Testament books to its positions—are separate edges, argued in #1758 and the present architecture. This build registers the edition's primary-text pointers; it does not claim a fresh collation of Philo.",
+    "sources": [
+      [
+        "vision",
+        "[^8]:",
+        "edition's exact primary loci"
+      ],
+      [
+        "vision",
+        "3.4.",
+        "architectural use"
+      ]
+    ],
+    "operation": "carry a located textual interpretation into a structural model",
+    "scope": "Philo's interpretation and its proposed literary uptake",
+    "missing": "edition-qualified primary-seat links and the exact #1758 argumentative span",
+    "depends_on": [],
+    "revises": [
+      "3.4",
+      "9.2",
+      "10.4"
+    ]
+  },
+  {
+    "id": "TM-05",
+    "target": "3.8",
+    "title": "The inference that produces two fronts",
+    "kind": "architectural hypothesis",
+    "note": "The route joins three distinct objects: the Exodus/Philo sevenfold tree, Zechariah's tree-fed lampstand, and Revelation's two witnesses identified as two lampstands. The conclusion ‘two sevenfold fronts’ requires this composition of images. It is not an arithmetic result of merely observing two and seven. The source-defined model then yields twelve side branches and two shafts.",
+    "sources": [
+      [
+        "vision",
+        "3.1.",
+        "sevenfold form"
+      ],
+      [
+        "vision",
+        "3.5.",
+        "oil-bearing relation"
+      ],
+      [
+        "vision",
+        "3.6.",
+        "Revelation transformation"
+      ],
+      [
+        "vision",
+        "3.9.",
+        "conditional count"
+      ]
+    ],
+    "operation": "compose three iconographic relations into one architectural constraint",
+    "scope": "the proposed model",
+    "missing": "a discriminating comparison with alternative ways to compose the images",
+    "depends_on": [
+      "TM-04"
+    ],
+    "revises": [
+      "3.9",
+      "7.1",
+      "9.1"
+    ]
+  },
+  {
+    "id": "TM-06",
+    "target": "4.1",
+    "title": "An attested ordering statement and its use",
+    "kind": "testimony and structural inference",
+    "note": "Note 11 holds the Latin, its edition and the seven-address order. The statement about following John's order is the textual witness; its bearing on the original organization of the corpus is the historical argument. Neither counting Paul's nine letters as seven addresses nor retaining the Muratorian order supplies a church-by-church alignment automatically.",
+    "sources": [
+      [
+        "vision",
+        "[^11]:",
+        "Latin witness and reported rival construal"
+      ],
+      [
+        "vision",
+        "4.2.",
+        "grouping rule"
+      ],
+      [
+        "seven",
+        "## 3. Findings",
+        "separate assignment test"
+      ]
+    ],
+    "operation": "group letters by destination; interpret a reported precedent",
+    "scope": "seven address groups in the cited list",
+    "missing": "exact primary-seat link and comparison of the architectural and universality readings",
+    "depends_on": [],
+    "revises": [
+      "4.3",
+      "9.3"
+    ]
+  },
+  {
+    "id": "TM-07",
+    "target": "5.1",
+    "title": "The change of counting unit on the east",
+    "kind": "architectural inference",
+    "note": "The witness says seven letters. The architecture counts named author groups. These need separate nodes. Under the proposed seven-position frame, four received names leave three unrecovered name positions; placing anonymous Hebrews occupies a position without recovering its name, leaving two unoccupied positions. Attributing Hebrews to Barnabas changes occupancy again under the one-name rule (§5.9). The model must expose both counts.",
+    "sources": [
+      [
+        "vision",
+        "[^13]:",
+        "Eusebius's count"
+      ],
+      [
+        "vision",
+        "5.4.",
+        "occupancy rule"
+      ],
+      [
+        "vision",
+        "5.9.",
+        "Barnabas/Hebrews sensitivity"
+      ]
+    ],
+    "operation": "change from letter membership to author-group occupancy",
+    "scope": "provisional eastern model; no historical seven-author roster recovered",
+    "missing": "independent warrant for the seven-author constraint",
+    "depends_on": [
+      "TM-05"
+    ],
+    "revises": [
+      "5.4",
+      "5.12",
+      "9.4"
+    ]
+  },
+  {
+    "id": "TM-08",
+    "target": "5.5",
+    "title": "Hebrews as a proposed shaft",
+    "kind": "placement argument",
+    "note": "Note 14 supplies the title loci and manuscript-placement reports. The architecture combines anonymity, sanctuary imagery and the Thyatira relations; none alone computes an original location. §12 preserves 1 John as an alternative eastern middle. A comparison should state what changes under each placement while preserving the same evidence.",
+    "sources": [
+      [
+        "vision",
+        "[^14]:",
+        "title loci and placement reports"
+      ],
+      [
+        "vision",
+        "12.1.",
+        "retained alternatives"
+      ]
+    ],
+    "operation": "infer a position from combined formal and textual constraints",
+    "scope": "candidate placement",
+    "missing": "a scored or argued comparison of Hebrews and 1 John under declared criteria",
+    "depends_on": [
+      "TM-07"
+    ],
+    "revises": [
+      "3.10",
+      "5.6",
+      "10.8"
+    ]
+  },
+  {
+    "id": "TM-09",
+    "target": "6.8",
+    "title": "What the three pairings prove",
+    "kind": "finite combinatorial fact plus literary interpretation",
+    "note": "Four distinct objects admit three perfect matchings. The builder enumerates them independently and checks the edition's list. That exhaustiveness is mathematical. The usefulness of birth/beginning, affiliation and cross-centre pairings rests on the cited literary relations in notes 21–24. Enumeration cannot add independent historical corroboration to those relations.",
+    "sources": [
+      [
+        "vision",
+        "6.8.",
+        "pairing specification"
+      ],
+      [
+        "vision",
+        "[^24]:",
+        "mathematical scope and literary loci"
+      ]
+    ],
+    "operation": "enumerate perfect matchings of four labelled works",
+    "scope": "four objects; not intention, authorship or chronology",
+    "missing": "comparative literary tests of the particular pairings",
+    "depends_on": [],
+    "revises": [
+      "6.9",
+      "7.3"
+    ]
+  },
+  {
+    "id": "TM-10",
+    "target": "9.8",
+    "title": "Route the eastern distribution at its actual grain",
+    "kind": "reported measurements and interpretation",
+    "note": "The vision's note 26 points to PHR-SEV-01 and CONSTRAIN-01. #1839 §8.1 differentiates the east: Johannine letters hold to the seven; James draws evenly; Peter, Jude and Hebrews lean to Revelation 4, 15 and 20. Keep those distributions visible beside the shorthand. The present build inspected this report, not the underlying CONSTRAIN or PHR raw results.",
+    "sources": [
+      [
+        "vision",
+        "[^26]:",
+        "experiment identifiers and reported count"
+      ],
+      [
+        "epistles",
+        "8.1.",
+        "differentiated source report"
+      ]
+    ],
+    "operation": "aggregate and compare distributions under source-defined units",
+    "scope": "source-reported populations and boundaries",
+    "missing": "pin the two designs, raw outputs and scoring code; inspect the basis of the reported combined p value",
+    "depends_on": [],
+    "revises": [
+      "9.8"
+    ]
+  },
+  {
+    "id": "TM-11",
+    "target": "9.9",
+    "title": "Locate the body-level arrow",
+    "kind": "comparative historical argument",
+    "note": "Follow #1839 §§5–7 for the positive argument and §8.4 for the unsuccessful item-level directional instruments. The latter does not supply the former's warrant. The proposed arrow is carried by a comparative account of genre, reading mediation and realization. Talos's method supplies a distinction among identified direction, calibrated discrimination, underdetermination and specified misleading conditions.",
+    "sources": [
+      [
+        "epistles",
+        "## 5. The genre",
+        "genre argument"
+      ],
+      [
+        "epistles",
+        "## 7. Without",
+        "positive comparative account"
+      ],
+      [
+        "epistles",
+        "8.4.",
+        "measurement boundary"
+      ],
+      [
+        "arrow",
+        "### 16.1 Four standings",
+        "formal distinctions"
+      ]
+    ],
+    "operation": "compare whole-body production histories with explicit restrictions",
+    "scope": "argument at body level; not a verse-pair classifier result",
+    "missing": "make each rival history's constraints and discriminating consequences explicit",
+    "depends_on": [
+      "TM-02",
+      "TM-06"
+    ],
+    "revises": [
+      "9.9"
+    ]
+  },
+  {
+    "id": "TM-12",
+    "target": "9.11",
+    "title": "Failure has an address, an instrument and a domain",
+    "kind": "negative experimental result and calibration history",
+    "note": "SEVEN-01 reports a 7×7 assignment test after unit/church reach adjustment: the best one-to-one organization does not exceed its row-shuffled null (reported p=.98). It also reports a Romans–Pergamum residual and reused PERG-01 data. Its raw JSON and scorer are linked separately. Earlier lemma-only and frame failures have different records in the floor and register. Do not merge them into one universal failure or infer a developmental ‘retreat’ without a dated chain.",
+    "sources": [
+      [
+        "seven",
+        "## 3. Findings",
+        "reported assignment result and residual"
+      ],
+      [
+        "seven-data",
+        "\"A3\"",
+        "raw test payload"
+      ],
+      [
+        "seven-code",
+        "",
+        "scorer and its conditions"
+      ],
+      [
+        "floor",
+        "## Exact matches only",
+        "different detection boundary"
+      ],
+      [
+        "register",
+        "\"id\": \"FRAME-01\"",
+        "versioned registry occurrence"
+      ]
+    ],
+    "operation": "score target-clause derivations; compare assignments under the declared null",
+    "scope": "one writer, supplied targets, named corpus and reused column",
+    "missing": "independent reader/run and transfer calibration; historical direction not concluded",
+    "depends_on": [],
+    "revises": [
+      "9.11"
+    ]
+  },
+  {
+    "id": "TM-13",
+    "target": "10.3",
+    "title": "A citation claim and a measured reception asymmetry",
+    "kind": "philological argument and bounded reception study",
+    "note": "#1839 §2 locates the revelation census; §3 routes the Alford comparison. CONTROL-02's design and report are now separately pinned. The report concerns one commentator and one coding reader. Its asymmetry bears on how reading mediation is granted; it does not itself establish that Galatians cites a book. That identification has its own textual argument in the census/opening comparison.",
+    "sources": [
+      [
+        "epistles",
+        "## 2. Where",
+        "philological census and comparisons"
+      ],
+      [
+        "epistles",
+        "## 3. The separation",
+        "reception measurement"
+      ],
+      [
+        "control-design",
+        "",
+        "sealed design report"
+      ],
+      [
+        "control-results",
+        "",
+        "coding/result report"
+      ]
+    ],
+    "operation": "compare declared reading/experience codes over defined passages",
+    "scope": "one commentator and one coder; exact source limitations retained",
+    "missing": "independent coding and original-note inspection for replication",
+    "depends_on": [],
+    "revises": [
+      "10.3",
+      "A.6"
+    ]
+  },
+  {
+    "id": "TM-14",
+    "target": "A.3",
+    "title": "Two compositional dependency hypotheses",
+    "kind": "source-critical argument",
+    "note": "Notes 43–45 locate Theudas/Judas, the Egyptian/sicarii, and the Damascus escape in the proposed sources and receiving narrative. Register the witness comparisons first; put the claimed literary dependencies on explicit inferential edges. The date of Antiquities constrains Acts only on the dependency path. A.8 already states that condition.",
+    "sources": [
+      [
+        "vision",
+        "[^43]:",
+        "Theudas/Judas comparison"
+      ],
+      [
+        "vision",
+        "[^44]:",
+        "Egyptian/sicarii comparison"
+      ],
+      [
+        "vision",
+        "[^45]:",
+        "Pauline comparisons"
+      ],
+      [
+        "vision",
+        "A.8.",
+        "conditional chronology"
+      ]
+    ],
+    "operation": "infer literary uptake from sequence, conjunction and transformed narrative detail",
+    "scope": "the named comparisons",
+    "missing": "primary-seat identities and explicit comparisons against shared-source or independent-tradition accounts",
+    "depends_on": [],
+    "revises": [
+      "A.8",
+      "A.9"
+    ]
+  },
+  {
+    "id": "TM-15",
+    "target": "A.5",
+    "title": "The attribution argument and its subsequent jurisdiction",
+    "kind": "reception and provenance argument",
+    "note": "Note 47 supplies the Irenaean passage used to identify the travelling narrator with Luke; note 48 supplies Tertullian's credential demand. The receiving uses establish a route of interpretation. Whether the attribution also preserves older independent testimony remains a separate question. The composition of Acts from letters is another edge, routed to A.3.",
+    "sources": [
+      [
+        "vision",
+        "[^47]:",
+        "Irenaeus passage pointer"
+      ],
+      [
+        "vision",
+        "[^48]:",
+        "Tertullian and reported Cerdo evidence"
+      ],
+      [
+        "epistles",
+        "## 4. Where",
+        "developed reception/composition argument"
+      ]
+    ],
+    "operation": "derive attribution, then use attribution to license an interpretive framework",
+    "scope": "the located arguments; not every stage of the attribution's prehistory",
+    "missing": "pin exact primary text spans and separately audit their interpretation",
+    "depends_on": [],
+    "revises": [
+      "A.6"
+    ]
+  },
+  {
+    "id": "TM-16",
+    "target": "A.7",
+    "title": "The agent changes at the reception edge",
+    "kind": "documented reception use",
+    "note": "Note 49 identifies the forwarded dossier's Augustine, Bellarmine, Index, Calvin and Hutterite sources, and declares that the present edition did not inspect them at its seats. The agent transfer is the operation to examine. Keep documented invocation, policy adoption, material execution and measured consequence as separate outcomes.",
+    "sources": [
+      [
+        "vision",
+        "[^49]:",
+        "declared indirect provenance and source list"
+      ],
+      [
+        "benefits",
+        "## 21. An audit",
+        "authority/allocation/beneficiary/control fields"
+      ]
+    ],
+    "operation": "transfer a narrated action into a warrant for a receiving practice",
+    "scope": "named reception examples; no quantified share of historical harm",
+    "missing": "seat exact receiving passages/artifact and trace policy/action where claimed",
+    "depends_on": [],
+    "revises": [
+      "A.7"
+    ]
+  },
+  {
+    "id": "TM-17",
+    "target": "9.10",
+    "title": "A removal test inside a declared model",
+    "kind": "structural counterfactual",
+    "note": "Removing the centre collapses a model defined by relations to that centre. To make the result discriminate historical architectures, define independently what must remain recoverable and compare removals under rival models. Otherwise the test demonstrates the construction's dependency rather than the history of its production.",
+    "sources": [
+      [
+        "vision",
+        "9.10.",
+        "counterfactual statement"
+      ],
+      [
+        "arrow",
+        "### 7.1 Selection",
+        "feature selection and adequacy problem"
+      ]
+    ],
+    "operation": "ablate a model node and inspect specified consequences",
+    "scope": "the declared architecture",
+    "missing": "independent preservation criteria and rival-model ablations",
+    "depends_on": [
+      "TM-05"
+    ],
+    "revises": [
+      "9.10"
+    ]
+  },
+  {
+    "id": "TM-18",
+    "target": "13.3",
+    "title": "Membership, position and ecclesiastical standing",
+    "kind": "editorial specification and institutional claims",
+    "note": "The coda distinguishes physical location, canonical standing, edition approval and liturgical use. Notes 40–41 route the traditions and rules surveyed, with their reading limits. Treat a permissible arrangement, an approved edition and an authorized liturgical use as different outcomes. Thomas/Acts are explicit editorial decisions even where a church retains its own canon.",
+    "sources": [
+      [
+        "vision",
+        "## Coda:",
+        "four separate decisions"
+      ],
+      [
+        "vision",
+        "[^40]:",
+        "tradition-specific pointers"
+      ],
+      [
+        "vision",
+        "[^41]:",
+        "approval provisions and unexamined traditions"
+      ]
+    ],
+    "operation": "change physical arrangement while declaring membership/standing separately",
+    "scope": "proposed edition and the specified institutional rules",
+    "missing": "exact official-source links and review of the unsurveyed traditions",
+    "depends_on": [],
+    "revises": [
+      "13.3"
+    ]
+  }
+]

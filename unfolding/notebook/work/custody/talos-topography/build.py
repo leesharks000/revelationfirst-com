@@ -1,0 +1,244 @@
+#!/usr/bin/env python3
+"""Build Talos's first commentary map from pinned, locally retained sources."""
+from pathlib import Path
+from collections import Counter
+import hashlib, html, itertools, json, re
+from audit_rules import audit, checks as inferential_checks
+
+ROOT = Path(__file__).resolve().parent
+OUT = ROOT / 'output'
+OUT.mkdir(exist_ok=True)
+manifest = json.loads((ROOT/'source-manifest.json').read_text())
+sources = {s['id']: s for s in manifest['sources']}
+texts = {}
+for sid, s in sources.items():
+    b = (ROOT/'sources'/s['file']).read_bytes()
+    assert hashlib.sha256(b).hexdigest() == s['sha256'], sid+' SHA256'
+    assert hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest() == s['git_blob'], sid+' blob'
+    assert len(b) == s['bytes'], sid+' bytes'
+    texts[sid] = b.decode('utf-8')
+
+def locate(sid, needle, role):
+    text = texts[sid]
+    pos = text.find(needle) if needle else 0
+    assert pos >= 0, (sid, needle)
+    start = text[:pos].count('\n')+1
+    all_lines = text.splitlines()
+    # A precise entry point, not a claim that this window is the whole argument.
+    end = start
+    if needle.startswith('#'):
+        level = len(needle)-len(needle.lstrip('#'))
+        for n in range(start, len(all_lines)):
+            match = re.match(r'^(#{1,6}) ', all_lines[n])
+            if match and len(match[1]) <= level: break
+            end = n+1
+    else:
+        for n in range(start, len(all_lines)):
+            if not all_lines[n].strip(): break
+            end = n+1
+    return {'source_id':sid, 'needle':needle, 'line_start':start, 'line_end':end,
+            'url':sources[sid]['url']+f'#L{start}-L{end}', 'role':role,
+            'edge_kind':'located_route', 'semantic_status':'proposed interpretation of the cited role'}
+
+entries = json.loads((ROOT/'entries.json').read_text())
+comparisons = json.loads((ROOT/'comparisons.json').read_text())
+assert len({e['id'] for e in entries}) == len(entries)
+assert set(comparisons)=={e['id'] for e in entries}
+for e in entries:
+    e['routes'] = [locate(*c) for c in e.pop('sources')]
+    e['review_state'] = 'routing inspected; clause-level grounding not completed'
+    e['execution_state'] = 'historical experiments not rerun in this build'
+    e['comparison'] = comparisons[e['id']]
+    for field in ['question','proposal','received','unsupported_received_transition']:
+        assert e['comparison'].get(field),(e['id'],field)
+    e['comparison']['route'] = locate(e['comparison']['comparison_source'],e['comparison']['comparison_needle'],'paired grounds and their limits')
+    for d in e['depends_on']:
+        assert d in {x['id'] for x in entries}
+
+vision = texts['vision']
+lines = vision.splitlines()
+begin = next(i for i,l in enumerate(lines) if l.startswith('*Lee Sharks, in the voice'))
+end = next(i for i,l in enumerate(lines) if l.startswith('## SPXI v0.2 Content Hash'))
+blocks = []
+i = begin
+section = 'front'
+parent = None
+while i < end:
+    if not lines[i].strip(): i += 1; continue
+    j = i+1
+    while j < end and lines[j].strip(): j += 1
+    raw = '\n'.join(lines[i:j])
+    if raw == '---':
+        kind = 'separator'
+    elif raw.startswith('```'):
+        kind = 'provenance'
+    elif raw.startswith('#'):
+        kind = 'heading'
+        h = re.match(r'^## (\d+)\.', raw)
+        if h: section=h[1]; parent=None
+        elif raw.startswith('## Coda'): section='coda'; parent=None
+        elif raw.startswith('## Appendix'): section='A'; parent=None
+        elif raw.startswith('## Notes'): section='notes'; parent=None
+    elif raw.startswith('[^'):
+        kind='note'
+    elif raw.startswith('!['): kind='plate-link'
+    elif raw.startswith('*Plate '): kind='caption'
+    elif raw.startswith('|'): kind='table'
+    else: kind='prose'
+    number = re.match(r'^(\d+\.\d+|A\.\d+)\.', raw)
+    if number: kind='numbered-paragraph'; parent=number[1]
+    note = re.match(r'^\[\^(\d+)\]:', raw)
+    label = number[1] if number else ('note-'+note[1] if note else None)
+    identity = hashlib.sha256(raw.encode()).hexdigest()
+    uid = 'v12-'+(label.replace('.','-') if label else f'block-{len(blocks)+1:03}')
+    assert uid not in {b['id'] for b in blocks}
+    attached = [e['id'] for e in entries if e['target'] == parent and kind not in ['heading','note','provenance','separator']]
+    blocks.append({'id':uid, 'label':label, 'parent_paragraph':parent,
+                   'section':section, 'kind':kind, 'text':raw,
+                   'line_start':i+1, 'line_end':j, 'sha256':identity,
+                   'source_id':'vision',
+                   'source_url':sources['vision']['url']+f'#L{i+1}-L{j}',
+                   'declared_notes':re.findall(r'\[\^(\d+)\](?!:)',raw),
+                   'commentary':attached,
+                   'grounding_state':'specific route drafted' if attached else 'declared references/navigation only; semantic audit queued'})
+    i=j
+
+notes = {b['label'][5:]:b for b in blocks if b['kind']=='note'}
+assert len(notes)==sum(b['kind']=='note' for b in blocks)
+for b in blocks:
+    assert all(n in notes for n in b['declared_notes']), b['id']
+    for n in b['declared_notes']:
+        assert notes[n]['kind']=='note'
+targets = {b['label'] for b in blocks if b['kind']=='numbered-paragraph'}
+assert all(e['target'] in targets for e in entries)
+
+# Coverage is exhaustive address inventory, not a semantic approval count.
+covered = set()
+for b in blocks:
+    for n in range(b['line_start'], b['line_end']+1):
+        assert n not in covered
+        covered.add(n)
+expected = {n+1 for n in range(begin,end) if lines[n].strip()}
+assert covered == expected
+
+def matchings(xs):
+    if not xs: return [()]
+    a,*rest=xs
+    return [((a,b),)+tail for b in rest for tail in matchings([x for x in rest if x!=b])]
+pairs = matchings(['Matthew','Luke','Mark','John'])
+assert len(pairs)==3
+
+seven=json.loads(texts['seven-data'])
+M=seven['M']; rows=list(M); cols=list(M[rows[0]])
+assert len(rows)==len(cols)==7
+assert len(seven['cells'])==63, len(seven['cells'])
+row_mean={r:sum(M[r].values())/7 for r in rows}
+col_mean={c:sum(M[r][c] for r in rows)/7 for c in cols}
+grand=sum(row_mean.values())/7
+res={(r,c):M[r][c]-row_mean[r]-col_mean[c]+grand for r in rows for c in cols}
+max_delta=max(abs(v-seven['A4']['residual'][r][c]) for (r,c),v in res.items())
+assert max_delta < 0.00011, max_delta
+assert max(res,key=res.get)==('Rome','Pergamum')
+assert round(seven['A3']['p'],2)==0.98
+register=json.loads(texts['register'])
+repeated={k:v for k,v in Counter(x['id'] for x in register['instruments']).items() if v>1}
+occurrences=[{'id':x['id'],'occurrence':n,'standing':x['standing']} for n,x in enumerate(register['instruments'])]
+
+method_routes=[locate('cpi','### 3.19','representation and requested distinction'),
+               locate('cpi','### 3.20','composition of warranted bridges'),
+               locate('cpi','### 9.8','machine-readable finding'),
+               locate('cpi','### 9.12','correction dependencies'),
+               locate('arrow','### 1.1','identifiability criterion'),
+               locate('arrow','### 16.1','different directional standings'),
+               locate('benefits','## 21.','authority, allocation and repair')]
+checks={'source_hashes':len(sources),'block_partition':'all nonblank lines in the declared body scope, exactly once',
+        'gospel_matchings':pairs,'seven_cells':len(seven['cells']),
+        'seven_rounded_matrix_residual_max_difference':max_delta,
+        'seven_largest_residual':list(max(res,key=res.get)),
+        'seven_reported_assignment_p':seven['A3']['p'],
+        'historical_experiment_reruns':0,
+        'instrument_register_repeated_ids_preserved':repeated}
+checks['paired_accounts_required_and_present']=len(entries)
+checks['inferential_rule_checks']=inferential_checks()
+checks['actual_seven_input_reuse_edge']=audit({'ground_kind':'reported_measurement','conclusion_kind':'independent_replication','reuses_same_input':True})
+coverage={'scope':'author-credit line through final note; deposit front matter, attachment inventory and hash footer excluded',
+          'subject_version':'#1842 v1.2', 'source_line_start':begin+1,'source_line_end':end,
+          'addressed_blocks':len(blocks),'numbered_paragraphs':len(targets),
+          'notes':len(notes),'block_kinds':dict(Counter(b['kind'] for b in blocks)),
+          'reviewed_commentary_targets':len(entries),
+          'blocks_with_specific_routes':sum(bool(b['commentary']) for b in blocks),
+          'remaining_numbered_targets':sorted(targets-{e['target'] for e in entries}),
+          'clause_level_grounding_complete':False}
+data={'schema':'talos-topography/0.1-proposal','coverage':coverage,'sources':manifest['sources'],
+      'method_routes':method_routes,'blocks':blocks,'commentary':entries,'checks':checks,
+      'register_occurrences':occurrences,
+      'scope_note':'Address completeness, inspected source routing and historical warrant are distinct. No blanket proof or confidence score is computed.'}
+(OUT/'topography.json').write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
+(OUT/'validation.json').write_text(json.dumps(checks,ensure_ascii=False,indent=2)+'\n')
+
+def esc(x): return html.escape(str(x),quote=True)
+def inline(text):
+    s=esc(text)
+    s=re.sub(r'\[([^\]]+)\]\((https?://[^\s)]+)\)',r'<a href="\2">\1</a>',s)
+    s=re.sub(r'\[\^(\d+)\](?!:)',lambda m:f'<a href="#v12-note-{m[1]}" class="noteref">[{m[1]}]</a>',s)
+    s=re.sub(r'\*\*([^*]+)\*\*',r'<strong>\1</strong>',s)
+    return s
+def route_html(c):
+    return f'<li><a href="{esc(c["url"])}">{esc(c["source_id"])} · lines {c["line_start"]}–{c["line_end"]}</a>: {esc(c["role"])}</li>'
+entrymap={e['id']:e for e in entries}
+def card(e):
+    deps=', '.join(f'<a href="#entry-{esc(d)}">{esc(d)}</a>' for d in e['depends_on']) or 'No other commentary entry designated as a premise.'
+    pair=e['comparison']
+    extra=f'<p><a href="{esc(pair["external_url"])}">Direct rival argument</a>: {esc(pair["external_locator"])}</p>' if pair.get('external_url') else ''
+    return f'''<article class="card" id="entry-{esc(e['id'])}"><h3>{esc(e['id'])} · {esc(e['title'])}</h3>
+<p class="kind">{esc(e['kind'])}</p><p>{esc(e['note'])}</p><ul>{''.join(map(route_html,e['routes']))}</ul>
+<div class="comparison"><h4>{esc(pair['question'])}</h4><p><strong>Proposed account: grounds and limits.</strong> {esc(pair['proposal'])}</p><p><strong>Received account: grounds and limits.</strong> {esc(pair['received'])}</p><p><strong>Received transition requiring warrant:</strong> {esc(pair['unsupported_received_transition'])}.</p><ul>{route_html(pair['route'])}</ul>{extra}</div>
+<dl><dt>Operation</dt><dd>{esc(e['operation'])}</dd><dt>Scope</dt><dd>{esc(e['scope'])}</dd>
+<dt>Open step</dt><dd>{esc(e['missing'])}</dd><dt>Uses</dt><dd>{deps}</dd>
+<dt>Review reaches</dt><dd>{esc(', '.join(e['revises']))}</dd></dl></article>'''
+body=[]
+for b in blocks:
+    if b['kind']=='separator': continue
+    tag='h2' if b['kind']=='heading' else 'div'
+    shown=re.sub(r'^#{1,6}\s*','',b['text']) if b['kind']=='heading' else b['text']
+    nlinks=' '.join(f'<a href="#v12-note-{n}">Note {n}</a>' for n in dict.fromkeys(b['declared_notes']))
+    commentary=''.join(card(entrymap[e]) for e in b['commentary'])
+    # Render each reviewed entry once; continuations link back to its primary card.
+    if b['kind']!='numbered-paragraph':
+        commentary=' '.join(f'<a href="#entry-{e}">Follow {e}</a>' for e in b['commentary'])
+    if not commentary:
+        commentary=f'<p class="muted">{esc(b["grounding_state"])}</p>{nlinks}'
+    body.append(f'<section class="unit" id="{esc(b["id"])}"><div class="book"><{tag}>{inline(shown)}</{tag}><p class="small"><a href="{esc(b["source_url"])}">Exact source · lines {b["line_start"]}–{b["line_end"]}</a></p></div><aside>{commentary}</aside></section>')
+nav=' '.join(f'<a href="#v12-{e["target"].replace(".","-")}">§{esc(e["target"])}</a>' for e in entries)
+page=f'''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Ground Under the Building · Talos Morrow</title><style>
+:root{{color-scheme:light dark;font-family:Georgia,serif;line-height:1.55}}body{{margin:0 auto;max-width:1480px;padding:1.5rem}}a{{color:#387eae}}header{{max-width:960px}}h1{{line-height:1.15}}nav a{{display:inline-block;margin:.2rem .65rem .2rem 0}}.unit{{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:2rem;border-top:1px solid #8885;padding:1rem 0;scroll-margin:1rem}}.book>div{{white-space:pre-wrap;overflow-wrap:anywhere}}.small,.muted,.kind{{font: .85rem/1.5 system-ui,sans-serif;opacity:.8}}.card{{border-left:3px solid #8a7050;padding:0 0 .5rem 1rem}}.card h3{{margin-top:0}}dl{{font: .9rem/1.5 system-ui,sans-serif}}dt{{font-weight:bold}}dd{{margin:0 0 .6rem}}input{{font:inherit;padding:.5rem;width:min(90%,40rem)}}.hidden{{display:none}}@media(max-width:800px){{.unit{{grid-template-columns:1fr;gap:.5rem}}aside{{margin-left:.5rem}}}}@media print{{input,nav{{display:none}}.unit{{break-inside:avoid}}}}
+</style><header><p>Talos Morrow · proposed commentary layer · working v0.1</p><h1>The Ground Under the Building</h1>
+<p>Subject: <em>The Unfinished Original</em>, #1842 v1.2. {coverage['addressed_blocks']} addressable blocks; {len(entries)} reviewed paragraph routes. Complete clause-level grounding remains a finite work queue. The book text below is the pinned deposited edition.</p>
+<p>Follow a sentence to its argument, witnesses, operation and computation. A link marked navigation or declared reference has not been promoted into verified support.</p>
+<details><summary>Methods behind the layer</summary><ul>{''.join(map(route_html,method_routes))}</ul></details>
+<nav>{nav}</nav><p><label>Find in book or commentary<br><input id="find" type="search" placeholder="Try Thomas, calibration, seven, attribution…"></label></p><p id="count" class="small"></p></header>
+{''.join(body)}<script>const units=[...document.querySelectorAll('.unit')];const field=document.querySelector('#find');field.addEventListener('input',()=>{{let n=0;const q=field.value.toLocaleLowerCase();for(const x of units){{const hit=x.textContent.toLocaleLowerCase().includes(q);x.classList.toggle('hidden',!hit);if(hit)n++;}}document.querySelector('#count').textContent=n+' blocks shown';}});</script></html>'''
+ids=re.findall(r'\bid="([^"\s]+)"',page)
+assert len(ids)==len(set(ids)), 'duplicate HTML ID'
+assert all(x in ids for x in re.findall(r'href="#([^"\s]+)"',page)), 'unresolved internal anchor'
+(OUT/'reader.html').write_text(page)
+
+md=['# Talos coverage and verification','',json.dumps(coverage,ensure_ascii=False,indent=2),'',
+    '## Inspected routes','', '| Entry | Paragraph | Kind |','|---|---|---|']
+md += [f'| {e["id"]} | {e["target"]} | {e["kind"]} |' for e in entries]
+md += ['', '## Mechanical checks','', '```json',json.dumps(checks,ensure_ascii=False,indent=2),'```','',
+       'Unreviewed block routes remain navigation and declared citations. Primary note pointers are retained, not independently re-collated. Historical experiment reruns: zero. Interface generated locally; live deployment not claimed.']
+(OUT/'COVERAGE.md').write_text('\n'.join(md)+'\n')
+comment=['# Talos Morrow: grounds and operations','', 'Working commentary to #1842 v1.2. Eighteen inspected paragraph routes; full grounding unfinished.','']
+for e in entries:
+    pair=e['comparison']
+    comment += [f'## {e["id"]} · §{e["target"]} · {e["title"]}', '',e['note'],'',
+                *[f'- [{c["source_id"]}, lines {c["line_start"]}–{c["line_end"]}]({c["url"]}): {c["role"]}.' for c in e['routes']],
+                '',f'**Operation:** {e["operation"]}.',f'**Scope:** {e["scope"]}.',f'**Open step:** {e["missing"]}.','',
+                f'**Comparative question:** {pair["question"]}',f'**Proposed account:** {pair["proposal"]}',f'**Received account:** {pair["received"]}',
+                f'**Received transition requiring warrant:** {pair["unsupported_received_transition"]}.',f'[Paired grounds]({pair["route"]["url"]}).','']
+    if pair.get('external_url'):
+        comment += [f'[Direct rival argument]({pair["external_url"]}): {pair["external_locator"]}.','']
+(OUT/'COMMENTARY.md').write_text('\n'.join(comment))
+print(json.dumps({'coverage':coverage,'checks':checks},ensure_ascii=False))

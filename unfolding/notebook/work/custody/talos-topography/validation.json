@@ -1,0 +1,267 @@
+{
+  "source_hashes": 15,
+  "block_partition": "all nonblank lines in the declared body scope, exactly once",
+  "gospel_matchings": [
+    [
+      [
+        "Matthew",
+        "Luke"
+      ],
+      [
+        "Mark",
+        "John"
+      ]
+    ],
+    [
+      [
+        "Matthew",
+        "Mark"
+      ],
+      [
+        "Luke",
+        "John"
+      ]
+    ],
+    [
+      [
+        "Matthew",
+        "John"
+      ],
+      [
+        "Luke",
+        "Mark"
+      ]
+    ]
+  ],
+  "seven_cells": 63,
+  "seven_rounded_matrix_residual_max_difference": 8.97959183673025e-05,
+  "seven_largest_residual": [
+    "Rome",
+    "Pergamum"
+  ],
+  "seven_reported_assignment_p": 0.9783,
+  "historical_experiment_reruns": 0,
+  "instrument_register_repeated_ids_preserved": {
+    "RA-CAL-01": 2,
+    "RA-CTL-01": 2
+  },
+  "paired_accounts_required_and_present": 18,
+  "inferential_rule_checks": {
+    "kind": "synthetic rule checks, not historical experiments",
+    "fixtures": [
+      {
+        "fixture": "textual_relation_historical_direction",
+        "input": {
+          "ground_kind": "textual_relation",
+          "conclusion_kind": "historical_direction"
+        },
+        "output": {
+          "result": "unlicensed_transition",
+          "reasons": [
+            "direction_not_supplied_by_this_ground"
+          ],
+          "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+        },
+        "label_exchange_checks": 4
+      },
+      {
+        "fixture": "negative_assignment_historical_direction",
+        "input": {
+          "ground_kind": "negative_assignment",
+          "conclusion_kind": "historical_direction"
+        },
+        "output": {
+          "result": "unlicensed_transition",
+          "reasons": [
+            "direction_not_supplied_by_this_ground"
+          ],
+          "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+        },
+        "label_exchange_checks": 4
+      },
+      {
+        "fixture": "canonical_position_historical_direction",
+        "input": {
+          "ground_kind": "canonical_position",
+          "conclusion_kind": "historical_direction"
+        },
+        "output": {
+          "result": "unlicensed_transition",
+          "reasons": [
+            "direction_not_supplied_by_this_ground"
+          ],
+          "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+        },
+        "label_exchange_checks": 4
+      },
+      {
+        "fixture": "genre_classification_historical_direction",
+        "input": {
+          "ground_kind": "genre_classification",
+          "conclusion_kind": "historical_direction"
+        },
+        "output": {
+          "result": "unlicensed_transition",
+          "reasons": [
+            "direction_not_supplied_by_this_ground"
+          ],
+          "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+        },
+        "label_exchange_checks": 4
+      },
+      {
+        "fixture": "dated_vision_composition_date",
+        "input": {
+          "ground_kind": "dated_vision",
+          "conclusion_kind": "composition_date"
+        },
+        "output": {
+          "result": "unlicensed_transition",
+          "reasons": [
+            "event_to_composition_bridge_missing"
+          ],
+          "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+        },
+        "label_exchange_checks": 4
+      },
+      {
+        "fixture": "conventional_standing_historical_truth",
+        "input": {
+          "ground_kind": "conventional_standing",
+          "conclusion_kind": "historical_truth"
+        },
+        "output": {
+          "result": "unlicensed_transition",
+          "reasons": [
+            "standing_is_not_the_missing_warrant"
+          ],
+          "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+        },
+        "label_exchange_checks": 4
+      },
+      {
+        "fixture": "textual_differentiation_separate_production",
+        "input": {
+          "ground_kind": "textual_differentiation",
+          "conclusion_kind": "separate_production"
+        },
+        "output": {
+          "result": "unlicensed_transition",
+          "reasons": [
+            "differentiation_to_production_bridge_missing"
+          ],
+          "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+        },
+        "label_exchange_checks": 4
+      },
+      {
+        "fixture": "experience_reading_no_textual_mediation",
+        "input": {
+          "ground_kind": "experience_reading",
+          "conclusion_kind": "no_textual_mediation"
+        },
+        "output": {
+          "result": "unlicensed_transition",
+          "reasons": [
+            "experience_does_not_exclude_reading"
+          ],
+          "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+        },
+        "label_exchange_checks": 4
+      },
+      {
+        "fixture": "source_reports_claim_claim_true",
+        "input": {
+          "ground_kind": "source_reports_claim",
+          "conclusion_kind": "claim_true"
+        },
+        "output": {
+          "result": "unlicensed_transition",
+          "reasons": [
+            "report_to_truth_bridge_missing"
+          ],
+          "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+        },
+        "label_exchange_checks": 4
+      },
+      {
+        "fixture": "replication",
+        "input": {
+          "ground_kind": "reported_measurement",
+          "conclusion_kind": "independent_replication",
+          "reuses_same_input": true
+        },
+        "output": {
+          "result": "unlicensed_transition",
+          "reasons": [
+            "reused_input_is_not_independent_replication"
+          ],
+          "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+        },
+        "label_exchange_checks": 4
+      },
+      {
+        "fixture": "bounded_relation",
+        "input": {
+          "ground_kind": "textual_relation",
+          "conclusion_kind": "textual_relation"
+        },
+        "output": {
+          "result": "no_rule_finding",
+          "reasons": [],
+          "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+        },
+        "label_exchange_checks": 4
+      },
+      {
+        "fixture": "bounded_assignment",
+        "input": {
+          "ground_kind": "negative_assignment",
+          "conclusion_kind": "negative_assignment"
+        },
+        "output": {
+          "result": "no_rule_finding",
+          "reasons": [],
+          "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+        },
+        "label_exchange_checks": 4
+      },
+      {
+        "fixture": "bounded_testimony",
+        "input": {
+          "ground_kind": "source_reports_claim",
+          "conclusion_kind": "source_reports_claim"
+        },
+        "output": {
+          "result": "no_rule_finding",
+          "reasons": [],
+          "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+        },
+        "label_exchange_checks": 4
+      },
+      {
+        "fixture": "supplied_bridge",
+        "input": {
+          "ground_kind": "textual_relation",
+          "conclusion_kind": "historical_direction",
+          "warranted_bridge": true
+        },
+        "output": {
+          "result": "no_rule_finding",
+          "reasons": [],
+          "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+        },
+        "label_exchange_checks": 4
+      }
+    ],
+    "label_exchange_checks": 56,
+    "no_rule_finding_means": "no listed error found; not historical truth or complete warrant"
+  },
+  "actual_seven_input_reuse_edge": {
+    "result": "unlicensed_transition",
+    "reasons": [
+      "reused_input_is_not_independent_replication"
+    ],
+    "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+  }
+}

@@ -1,0 +1,41 @@
+"""Checks on declared inferential inputs; no natural-language truth oracle."""
+def audit(edge):
+    reasons=[]
+    ground=edge['ground_kind']; conclusion=edge['conclusion_kind']
+    bridged=bool(edge.get('warranted_bridge'))
+    if conclusion=='historical_direction' and ground in {'textual_relation','negative_assignment','canonical_position','genre_classification'} and not bridged:
+        reasons.append('direction_not_supplied_by_this_ground')
+    for g,c,r in [
+        ('dated_vision','composition_date','event_to_composition_bridge_missing'),
+        ('conventional_standing','historical_truth','standing_is_not_the_missing_warrant'),
+        ('textual_differentiation','separate_production','differentiation_to_production_bridge_missing'),
+        ('experience_reading','no_textual_mediation','experience_does_not_exclude_reading'),
+        ('source_reports_claim','claim_true','report_to_truth_bridge_missing')]:
+        if ground==g and conclusion==c and not bridged: reasons.append(r)
+    if conclusion=='independent_replication' and edge.get('reuses_same_input'):
+        reasons.append('reused_input_is_not_independent_replication')
+    return {'result':'unlicensed_transition' if reasons else 'no_rule_finding','reasons':reasons,
+            'scope':'declared edge; adequacy of grounds/bridge remains an inspectable judgment'}
+
+def checks():
+    pairs=[('textual_relation','historical_direction'),('negative_assignment','historical_direction'),
+           ('canonical_position','historical_direction'),('genre_classification','historical_direction'),
+           ('dated_vision','composition_date'),('conventional_standing','historical_truth'),
+           ('textual_differentiation','separate_production'),('experience_reading','no_textual_mediation'),
+           ('source_reports_claim','claim_true')]
+    fixtures=[(g+'_'+c,dict(ground_kind=g,conclusion_kind=c),True) for g,c in pairs]
+    fixtures += [('replication',dict(ground_kind='reported_measurement',conclusion_kind='independent_replication',reuses_same_input=True),True),
+                 ('bounded_relation',dict(ground_kind='textual_relation',conclusion_kind='textual_relation'),False),
+                 ('bounded_assignment',dict(ground_kind='negative_assignment',conclusion_kind='negative_assignment'),False),
+                 ('bounded_testimony',dict(ground_kind='source_reports_claim',conclusion_kind='source_reports_claim'),False),
+                 ('supplied_bridge',dict(ground_kind='textual_relation',conclusion_kind='historical_direction',warranted_bridge=True),False)]
+    rows=[]
+    for name,e,fails in fixtures:
+        a=audit(e)
+        assert (a['result']=='unlicensed_transition')==fails,name
+        for label in ['received','revelation-first','unpopular','institutional']:
+            assert audit(dict(e,account_label=label))==a,(name,label)
+        rows.append({'fixture':name,'input':e,'output':a,'label_exchange_checks':4})
+    return {'kind':'synthetic rule checks, not historical experiments','fixtures':rows,
+            'label_exchange_checks':len(rows)*4,
+            'no_rule_finding_means':'no listed error found; not historical truth or complete warrant'}
