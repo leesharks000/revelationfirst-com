@@ -294,6 +294,110 @@ Of 1 Peter's 105 verses, 98 lie inside units that recompose a scene or form of R
 
 ---
 
+## 2 Peter
+
+### Units
+
+| Span | Recomposes | How |
+|---|---|---|
+| 1:1–2 | the address (Rev 1:1, 4) | Simeon Peter, slave and apostle (his slave John, 1:1); grace and peace (1:4) |
+| 1:3–11 | the church letters' praise and charge (Rev 2:2, 4–5, 19; 3:17), the promises to the conqueror (2:7–3:21), and entering the city (22:14) | his divine power gives what is needed for life; precious and very great promises, so that you become sharers of the divine nature (the conqueror's promises close on sharing the throne, 3:21, and sonship, 21:7); the chain of virtues with faith, endurance (ὑπομονή) and love in it, as Thyatira's works are love, faith, service and endurance (2:19); whoever lacks them is blind (τυφλός: Laodicea, 3:17), having forgotten (remember, 2:5; 3:3); make your calling and election sure (κλῆσις καὶ ἐκλογή: κλητοὶ καὶ ἐκλεκτοὶ καὶ πιστοί, 17:14), and you will never fall (πέπτωκας, 2:5); so the entrance into the eternal kingdom will be supplied (blessed those who wash their robes, to enter by the gates into the city, 22:14; he will reign forever, 11:15) |
+| 1:12–15 | *reading*: the incipit (Rev 1:1) | I will always remind you; the putting off of my tent is soon (ταχινή), as our Lord Jesus Christ showed me (ἐδήλωσεν): to show his slaves what must happen soon (δεῖξαι … ἐν τάχει … ἐσήμανεν, 1:1). Peter's death, foretold in John 21:18–19 |
+| 1:16–21 | the throne room's honour and glory (Rev 4:11; 5:12), the son's receiving from the Father and the morning star (2:27–28; 22:16), the lamp (21:23; 22:5), the prophecy of the book (1:3; 22:18–19) and the seer carried in the spirit to the mountain (17:3; 21:10), through the transfiguration (Matt 17:1–8) | not myths: we were eyewitnesses (ἐπόπται) of his majesty; he received from God the Father (λαβὼν παρὰ Θεοῦ Πατρός: ὡς κἀγὼ εἴληφα παρὰ τοῦ Πατρός μου, 2:27) honour and glory (worthy is the Lamb to receive … honour and glory, 5:12; 4:11), a voice borne from the majestic glory, "my son, my beloved"; we heard the voice borne from heaven (10:4, 8; 14:13; 18:4), with him on the holy mountain (the great and high mountain, 21:10; Mount Zion, 14:1). The prophetic word, a lamp shining in a dark place, until day dawns and the morning star rises (καὶ δώσω αὐτῷ τὸν ἀστέρα τὸν πρωϊνόν, 2:28, the verse after "I have received from my Father"; the bright morning star, 22:16; the city needs no lamp, the Lamb its lamp, there is no night, 21:23; 22:5); no prophecy of scripture is of one's own loosing (ἐπιλύσεως: who is worthy to open the book and loose, λῦσαι, its seals, 5:2); people spoke from God carried by the Holy Spirit (φερόμενοι: he carried me away in the spirit, ἀπήνεγκέν με ἐν πνεύματι, 17:3; 21:10; I was in the spirit, 1:10; 4:2) |
+| 2:1–3 | the false prophet (Rev 16:13; 19:20; 20:10), Jezebel (2:20), the blasphemy (13:6) and Babylon's merchants (18:3, 11–13), with Jude 4 | false prophets among the people, false teachers among you; denying the δεσπότης who bought them (the book's one δεσπότης, 6:10; you bought, ἠγόρασας, with your blood, 5:9; 14:3–4); many follow their licence (ἀσέλγεια; Jezebel's fornication, 2:20–21); the way of truth blasphemed (13:6); in greed they will trade in you (ἐμπορεύσονται: the merchants of the earth, 18:3, 11, whose cargo ends in bodies and souls of human beings, 18:13); their κρίμα not idle, their ἀπώλεια not asleep (the harlot's κρίμα, 17:1; the beast going to ἀπώλεια, 17:8, 11; in one hour your judgment came, 18:10) |
+| 2:4–10a | the angels thrown down and bound (Rev 12:9; 20:1–3), Sodom (11:8–10) and the hour of trial (3:10), with Jude 6–7 | angels who sinned, not spared, held in chains of gloom, kept for judgment (the dragon and his angels thrown down, 12:9; bound for a thousand years in the abyss, 20:1–3); the flood on the ancient world, Noah kept; Sodom and Gomorrah reduced to ashes, an example (the great city that spiritually is called Sodom, 11:8; her burning, 18:8–9). Righteous Lot, dwelling (ἐνκατοικῶν) among them, his righteous soul tormented (ἐβασάνιζεν) day after day: in the book the two witnesses lie in the street of the city called Sodom, who had tormented (ἐβασάνισαν) those who dwell (κατοικοῦντας) on the earth (11:8–10), turned. The Lord knows how to rescue the godly ἐκ πειρασμοῦ and to keep (τηρεῖν) the unrighteous for the day of judgment (I will keep you, τηρήσω, from the hour of trial, πειρασμοῦ, 3:10) |
+| 2:10b–22 | the insiders of Pergamum and Thyatira (Rev 2:14–16, 19–23), the springs of the water of life (7:17; 21:6) and the dogs outside (22:14–15), with Jude 8–16 | they blaspheme glories, where angels greater in strength and power (ἰσχύϊ καὶ δυνάμει, the words of the doxologies, 5:12; 7:12) do not (Jude's Michael is gone); like unreasoning animals, they will be destroyed in their own destroying (φθορᾷ … φθαρήσονται: to destroy those who destroy the earth, 11:18; the harlot who corrupted, ἔφθειρεν, the earth, 19:2); wronged as the wage of wrong (let the wrongdoer still do wrong, 22:11; my wage with me, 22:12); spots and blemishes (σπίλοι καὶ μῶμοι; the Lamb's followers ἄμωμοι, 14:5); eyes full of an adulteress, enticing unsteady souls, children of a curse (Jezebel, those who commit adultery with her, her children, 2:20–23; no more curse, 22:3); they left the straight way and went astray (ἐπλανήθησαν; she leads astray, πλανᾷ, 2:20), following the way of Balaam son of Beor (the teaching of Balaam, Pergamum, 2:14): Pergamum's Balaam and Thyatira's Jezebel, neighbours in the book, here in the other order. Springs without water (the Lamb leads them to springs of the waters of life, 7:17; 21:6); they speak ὑπέρογκα (the mouth speaking great things, 13:5); the last things worse than the first (τὰ ἔσχατα χείρονα τῶν πρώτων: Thyatira's last works more than the first, τὰ ἔσχατα πλείονα τῶν πρώτων, 2:19); the dog to its vomit, the washed sow to the mire (outside are the dogs, 22:15, after the blessing on those who wash their robes, 22:14) |
+| 3:1–4 | the prophets and apostles (Rev 18:20; 21:14), the cry "how long" (6:10) and the promise of coming (22:7, 12, 20), with Jude 17–18 | remember the words spoken beforehand by the holy prophets and the command of your apostles (rejoice, saints and apostles and prophets, 18:20); scoffers in the last days: "where is the promise of his coming? since the fathers fell asleep, all remains as from the beginning of creation" (ἀπ' ἀρχῆς κτίσεως: the Amen is ἡ ἀρχὴ τῆς κτίσεως τοῦ Θεοῦ, 3:14; "I come quickly", 22:7, 12, 20; "how long", 6:10) |
+| 3:5–7 | the end of the first heaven and earth (Rev 20:9–15; 20:11; 21:1) | earth from water and through water, the world of that time flooded and lost; the present heavens and earth stored up for fire, kept for the day of judgment and destruction of the ungodly (fire from heaven, 20:9; earth and heaven fled from the face of the one on the throne, 20:11; the lake of fire, 20:14–15; the first heaven and the first earth went away, and the sea is no more, 21:1) |
+| 3:8–9 | the thousand years (Rev 20:2–7), the delay (10:6; 6:11) and the time to repent (2:21), through Psalm 89:4 | one day with the Lord as a thousand years and a thousand years as one day (χίλια ἔτη, six times in 20:2–7); the Lord is not slow about his promise (there will be no more delay, χρόνος οὐκέτι ἔσται, 10:6; rest a little time yet, 6:11), but patient, wanting all to come to repentance (I gave her time to repent, 2:21; they did not repent, 9:20–21; 16:9, 11) |
+| 3:10–13 | the thief (Rev 3:3; 16:15), the day of God (16:14), heaven and earth fled (20:11; 6:13–14; 16:20), the judgment by works (20:12–13) and the new heaven and new earth (21:1), through Isaiah 34:4 and 65:17 | the day of the Lord will come (ἥξει) as a thief (ἥξω ὡς κλέπτης, Sardis, 3:3; I come as a thief, 16:15); the heavens pass away (21:1), the elements dissolved by burning, and the earth and the works in it will be found (no place was found for them, 20:11; the mountains were not found, 16:20; the dead judged by their works, 20:12–13); waiting for and hastening the coming of τῆς τοῦ Θεοῦ ἡμέρας (the battle of the great day of God the Almighty, 16:14, the verse before "I come as a thief"); the heavens set on fire dissolved and the elements melting (τήκεται: Isaiah 34:4, τακήσονται πᾶσαι αἱ δυνάμεις τῶν οὐρανῶν, whose next clause, the heaven rolled up like a scroll, is the book's 6:14); new heavens and a new earth, in which righteousness dwells (I saw a new heaven and a new earth, 21:1; he will dwell with them, 21:3; nothing unclean enters, 21:27). In 3:8–13 the letter runs the book's order: the thousand years (20:2–7), heaven and earth fled and not found (20:11), the works judged (20:12–13), the new heaven and earth (21:1) |
+| 3:14–16 | the blameless found (Rev 14:5), salvation (12:10), wisdom (13:18; 17:9) and the words of the book's prophecy (22:18–19) | be found (εὑρεθῆναι) spotless and blameless (ἀμώμητοι: no lie was found, οὐχ εὑρέθη, in their mouth; they are ἄμωμοι, 14:5); count our Lord's patience as salvation (now has come the salvation, 12:10); our beloved brother Paul wrote with the wisdom given him (here is wisdom, 13:18; 17:9), in all his letters, things hard to understand, which the unlearned and unsteady twist, as the other scriptures, to their own ἀπώλεια (whoever adds or takes away from the words of the prophecy of this book, 22:18–19) |
+| 3:17–18 | the error (Rev 2:20; 12:9; 13:14; 20:3, 8, 10), the fall (2:5) and the doxology (1:6) | guard yourselves, lest carried away by the error (πλάνῃ) of the lawless you fall from your own steadiness (remember whence you have fallen, 2:5; strengthen, στήρισον, 3:2); grow in grace; αὐτῷ ἡ δόξα καὶ νῦν καὶ εἰς ἡμέραν αἰῶνος· ἀμήν (αὐτῷ ἡ δόξα … εἰς τοὺς αἰῶνας τῶν αἰώνων· ἀμήν, 1:6) |
+
+Of 2 Peter's 61 verses, 57 lie inside units that recompose a scene or form of Revelation. 1:12–15 carries a reading only.
+
+### Borrowings
+
+| Verse | Revelation | What is taken | Grade | Older text shared or used | Aid |
+|---|---|---|---|---|---|
+| 1:1 | 1:1 (τῷ δούλῳ αὐτοῦ Ἰωάννῃ) | the slave who writes | figure | | 7:7 (Συμεών; a false match) |
+| 1:2 | 1:4 (χάρις ὑμῖν καὶ εἰρήνη) | grace and peace | figure | | no |
+| 1:3–4 | 3:21; 21:7; 2:7–3:21 | the very great promises, and sharing the divine nature | figure | | 18:16 (τίμιος; a false match) |
+| 1:7 | 1:11; 3:7 (Φιλαδέλφεια) | φιλαδελφία, the name of the city | *reading* | | no |
+| 1:9 | 3:17 (τυφλός); 2:5; 3:3 (μνημόνευε) | blind, and forgetting | figure | | no |
+| 1:10 | 17:14 (κλητοὶ καὶ ἐκλεκτοὶ καὶ πιστοί); 2:5 | calling and election; not falling. κλητός with ἐκλεκτός: Matt 22:14 and Rev 17:14 | figure | | no |
+| 1:11 | 22:14 (εἰσέλθωσιν εἰς τὴν πόλιν); 11:15 | the entrance into the eternal kingdom | figure | | no |
+| 1:14 | 1:1 (δεῖξαι … ἐν τάχει); 22:6 | soon, and shown | *reading* | John 21:18–19 | no |
+| 1:17 | 5:12 (Ἄξιόν ἐστιν τὸ Ἀρνίον … λαβεῖν … τιμὴν καὶ δόξαν); 4:11 | receiving honour and glory. λαμβάνω with τιμή and δόξα in one verse in the New Testament: 2 Pet 1:17, Rev 4:11 and 5:12 only | close | Matt 17:5; Ps 2:7 | 5:12; 4:11 |
+| 1:17, 19 | 2:27–28 (ὡς κἀγὼ εἴληφα παρὰ τοῦ Πατρός μου, καὶ δώσω αὐτῷ τὸν ἀστέρα τὸν πρωϊνόν) | the receiving from the Father, and then the morning star | close | | no |
+| 1:18 | 10:4, 8; 14:13 (φωνῆς ἐκ τοῦ οὐρανοῦ); 21:10; 14:1 | the voice from heaven; the mountain | figure | Matt 17:5 | no |
+| 1:19 | 21:23 (ὁ λύχνος αὐτῆς τὸ Ἀρνίον); 22:5; 22:16 (ὁ ἀστὴρ ὁ λαμπρὸς ὁ πρωϊνός) | the lamp until day and the morning star. λύχνος with φαίνω: John 5:35, 2 Pet 1:19, Rev 18:23 and 21:23 | close | | 21:23; 18:23 |
+| 1:20 | 5:2, 5 (λῦσαι τὰς σφραγῖδας); 22:18 (τοὺς λόγους τῆς προφητείας) | the prophecy's loosing | *reading* | | 22:18 |
+| 1:21 | 17:3; 21:10 (ἀπήνεγκέν με ἐν πνεύματι); 1:10; 19:10; 22:6 | carried by the Spirit | figure | | 22:19; 19:10 |
+| 2:1 | 16:13; 19:20; 20:10 (ψευδοπροφήτης); 6:10 (δεσπότης); 5:9 (ἠγόρασας) | the false prophet; the Master who bought them. δεσπότης with ἀγοράζω: 2 Pet 2:1 alone, joining Rev 6:10 and 5:9 | figure | Jude 4 (δεσπότην, without the buying) | 20:10; 5:9; 6:10 |
+| 2:2 | 2:20–21; 13:6 | licence; the blasphemy | figure | Jude 4 | no |
+| 2:3 | 18:3, 11–13 (οἱ ἔμποροι; ψυχὰς ἀνθρώπων) | trading in you | figure | | 17:8, 11 (ἀπώλεια) |
+| 2:4 | 12:9; 20:1–3 | the angels thrown down and bound, kept for judgment | figure | Jude 6; 1 Enoch 10:4–6 | 14:7, 16:7 (a false match) |
+| 2:5 | | Noah | none | Gen 6–8 | 17:11 (ὄγδοος; a false match) |
+| 2:6–8 | 11:8–10 (πνευματικῶς Σόδομα … ἐβασάνισαν τοὺς κατοικοῦντας ἐπὶ τῆς γῆς); 18:8–9 | Sodom; the righteous dwelling there tormented, where the book's witnesses in the city called Sodom torment those who dwell on the earth | figure | Gen 19; Jude 7 | 11:8 (at 2:6); 20:10, 11:10 (at 2:8) |
+| 2:9 | 3:10 (τηρήσω ἐκ τῆς ὥρας τοῦ πειρασμοῦ) | rescue from the trial; keeping. τηρέω with πειρασμός in one verse in the New Testament: 2 Pet 2:9 and Rev 3:10 only | close | | 3:10 |
+| 2:10–11 | 13:6; 5:12; 7:12 (ἰσχὺς … δύναμις) | the blasphemy of glories; angels greater in strength and power | figure | Jude 8–9 (with Michael; dropped here) | 16:9; 5:12; 7:12 |
+| 2:12 | 11:18 (διαφθεῖραι τοὺς διαφθείροντας τὴν γῆν); 19:2 | destroyed in their destroying | figure | Jude 10 | 19:2 |
+| 2:13 | 22:11–12; 14:5 (ἄμωμοι) | wrong for wrong; spots and blemishes | figure | Jude 12 | no |
+| 2:14 | 2:20–23 (τοὺς μοιχεύοντας μετ' αὐτῆς … τὰ τέκνα αὐτῆς); 22:3 | the adulteress; her children; the curse | figure | | no |
+| 2:15 | 2:14 (τὴν διδαχὴν Βαλαάμ) | Balaam: in the New Testament only at 2 Pet 2:15, Jude 11 and Rev 2:14 | close | Num 22–24; 31:16; Jude 11 | 2:14 |
+| 2:17 | 7:17 (ζωῆς πηγὰς ὑδάτων); 21:6 | springs without water | figure | Jude 12–13 | 7:17; 21:6; 8:10 |
+| 2:18 | 13:5 (στόμα λαλοῦν μεγάλα); 2:20 (πλανᾷ) | the swollen words; the error | figure | Jude 16 | no |
+| 2:19 | 13:16; 19:18 | free and slave | *reading* | | no |
+| 2:20 | 2:19 (τὰ ἔργα σου τὰ ἔσχατα πλείονα τῶν πρώτων) | the last against the first, inverted. The words are Matthew's, verbatim | close | Matt 12:45 (γίνεται τὰ ἔσχατα … χείρονα τῶν πρώτων); Luke 11:26 | 2:8, 2:19, 22:13, 1:17 |
+| 2:21 | 12:17; 14:12 (τηροῦντες τὰς ἐντολάς) | the holy commandment | *reading* | | no |
+| 2:22 | 22:15 (ἔξω οἱ κύνες); 22:14 (οἱ πλύνοντες τὰς στολάς) | the dog; the washed | figure | Prov 26:11 (ὥσπερ κύων ὅταν ἐπέλθῃ ἐπὶ τὸν ἑαυτοῦ ἔμετον) | 22:15 |
+| 3:1–2 | 18:20 (οἱ ἅγιοι καὶ οἱ ἀπόστολοι καὶ οἱ προφῆται); 21:14; 22:6, 9 | prophets and apostles | figure | | no |
+| 3:3 | | the scoffers in the last days | *reading* | Jude 18 | 2:8; 22:13 (a false match) |
+| 3:4 | 22:7, 12, 20 (ἔρχομαι ταχύ); 6:10; 3:14 (ἡ ἀρχὴ τῆς κτίσεως) | the promise of coming; the beginning of creation | figure | Mark 10:6; 13:19 (ἀπ' ἀρχῆς κτίσεως) | 3:14 |
+| 3:5–7 | 20:9, 11, 14–15; 21:1 | heaven and earth kept for fire and judgment | figure | Gen 1; 7 | 14:7 (at 3:7) |
+| 3:8 | 20:2–7 (χίλια ἔτη) | the thousand years. χίλια ἔτη in the New Testament: 2 Pet 3:8 and Rev 20:2–7 only | close | Ps 89:4 (χίλια ἔτη ἐν ὀφθαλμοῖς σου ὡς ἡ ἡμέρα ἡ ἐχθές), quoted | 20:3–7 |
+| 3:9 | 10:6 (χρόνος οὐκέτι ἔσται); 6:11; 2:21; 9:20–21 | the delay; the time to repent | figure | | no |
+| 3:10 | 3:3 (ἥξω ὡς κλέπτης); 16:15; 21:1; 20:11 (τόπος οὐχ εὑρέθη αὐτοῖς); 16:20; 20:12–13 | the thief; the passing; found, and the works. ἥκω with κλέπτης in one verse in the New Testament: 2 Pet 3:10 and Rev 3:3 only | close | 1 Thess 5:2 (ἡμέρα Κυρίου ὡς κλέπτης, with ἔρχεται) | 3:3; 18:8 |
+| 3:12 | 16:14 (τῆς ἡμέρας τῆς μεγάλης τοῦ Θεοῦ); 6:13–14 | the day of God, said of it only here and at Rev 16:14; the melting | close | Isa 34:4 (τακήσονται … καὶ ἑλιγήσεται ὡς βιβλίον ὁ οὐρανός): the letter takes the melting, the book the scroll | 3:18, 1:15 (πυρόω; a false match) |
+| 3:13 | 21:1 (Καὶ εἶδον οὐρανὸν καινὸν καὶ γῆν καινήν); 21:3, 27 | new heavens and a new earth. καινός with οὐρανός and γῆ in one verse in the New Testament: 2 Pet 3:13 and Rev 21:1 only | close | Isa 65:17; 66:22 | 21:1 |
+| 3:14 | 14:5 (οὐχ εὑρέθη ψεῦδος, ἄμωμοί εἰσιν) | found blameless | close | | no |
+| 3:15–16 | 13:18; 17:9 (ὧδε ἡ σοφία); 22:18–19; 17:8, 11 (ἀπώλεια) | the wisdom; the letters; the twisting of scripture to destruction | *reading* | | 12:10 (at 3:15) |
+| 3:17 | 2:20; 12:9; 13:14; 20:3, 8, 10 (πλανάω); 2:5; 3:2 | the error; the fall; steadiness | figure | | no |
+| 3:18 | 1:6 (αὐτῷ ἡ δόξα καὶ τὸ κράτος εἰς τοὺς αἰῶνας τῶν αἰώνων· ἀμήν) | the doxology | close | | no |
+
+### What 2 Peter shows
+
+1. **The letter's third chapter runs the book's last chapters in their order.** The thousand years (3:8; Rev 20:2–7), the thief and the day of God (3:10, 12; Rev 16:14–15, a pair of neighbouring verses in the book), heaven and earth fled and not found (3:10; Rev 20:11), the works (3:10; Rev 20:12–13), the new heavens and new earth (3:13; Rev 21:1), found blameless (3:14; Rev 14:5), the doxology (3:18; Rev 1:6).
+2. **Its first chapter is the throne room and the morning star.** The transfiguration is told as receiving honour and glory from the Father (1:17), the words the book gives the Lamb's receiving (5:12; 4:11). Then comes the morning star (1:19). Rev 2:27–28 has the same two steps in two verses: "as I have received from my Father, and I will give him the morning star."
+3. **Its second chapter is Pergamum and Thyatira.** It has the false prophet, Balaam (Rev 2:14) and the adulteress with her children (Rev 2:20–23), in the other order from the book. It also has "the last worse than the first," which inverts Thyatira's "your last works more than the first" (2:19) in words that are Matthew's verbatim (12:45).
+4. **Seven items are Revelation's and the letter's alone in the New Testament**, read in both verses:
+   - the thousand years (3:8);
+   - new heavens and a new earth (3:13);
+   - ἥκω with κλέπτης (3:10);
+   - τηρέω with πειρασμός (2:9);
+   - the day of God (3:12);
+   - receiving honour and glory (1:17);
+   - Balaam, with Jude.
+5. **The letter turns what it takes.**
+   - Lot is tormented in Sodom, where the book's witnesses in the city called Sodom torment those who dwell on the earth (2:7–8; Rev 11:8–10).
+   - The springs of the water of life become springs without water (2:17).
+   - The Lamb's blameless followers have their opposite in "spots and blemishes" (2:13).
+   - "I come quickly" is answered by the scoffers' "where is the promise of his coming?" (3:4).
+6. **2 Peter and Jude.** The received reading holds that 2 Peter 2:1–3:3 rewrites Jude 4–18: Jude is the shorter, and 2 Peter smooths it and drops its citation of Enoch. The trace has a different reading (§Jude): Jude 17–18 presents its words as the apostles' foretold words, and 2 Pet 3:2–3 is those words. Whichever way the chapter ran, each letter reaches Revelation by figures the other lacks:
+   - Jude alone has Michael, Egypt with Sodom, the trumpets' order of targets, Enoch's coming with myriads, the woe and the swallowing earth.
+   - 2 Peter alone has Lot in the city called Sodom, the keeping from the hour of trial, the adulteress beside Balaam, the dogs and the washed.
+
+   So the shared chapter does not supply either letter's relation to the book.
+7. **The aid saw the rare words, not the sequences.** It ranked the right verse in its top five for the thousand years, the new heavens and earth, the thief, the trial, Balaam, Sodom, the lamp, the honour and glory, and the dogs. It did not see:
+   - the receiving and the morning star of 2:27–28;
+   - Lot turned against the witnesses;
+   - the adulteress;
+   - the carrying in the spirit;
+   - the order of Rev 20–21 in chapter 3.
+
+---
+
 ## The letters so far, counted
 
 | Letter | Verses | Inside units recomposing Revelation | Verses with a close borrowing | Verses with a figure | *Reading* only | Elsewhere |
@@ -303,11 +407,14 @@ Of 1 Peter's 105 verses, 98 lie inside units that recompose a scene or form of R
 | 3 John | 15 | 8 | 2 (7, 10) | 7 (3–4, 6, 9, 11–13) | 9 also (φιλοπρωτεύων) | |
 | James | 108 | 102 | 19 (1:1, 1:12, 1:18, 1:21, 2:2–3, 2:5, 2:17, 2:26, 3:3, 3:11–12, 4:8–9, 5:1, 5:9, 5:12, 5:17–18) | 36 | 1:15, 4:2, 4:14; 3:13–18 | |
 | 1 Peter | 105 | 98 | 20 (1:7, 1:11, 1:13, 1:18–19, 1:20, 2:9, 2:17, 2:21, 2:22, 3:3–5, 3:19, 4:11, 4:12, 5:1, 5:8, 5:11, 5:13) | 22 | 3:20, 4:17 | 1:22–2:3 to Isaiah and the Psalm |
+| 2 Peter | 61 | 57 | 11 (1:17, 1:19, 2:9, 2:15, 2:20, 3:8, 3:10, 3:12, 3:13, 3:14, 3:18) | 32 | 1:7, 1:14, 1:20, 2:19, 2:21, 3:3, 3:15–16 | 2:1–3:3 shared with Jude 4–18 |
 
-On "close to the seven" (§9.8): in Jude, 2–3 John and James the seven church letters are the form, or the spine; in 1 Peter they are present, and the spine is the Lamb, the dragon and Babylon. Jude is a church letter about the insiders of 2:14–24; 2 John is Thyatira turned; 3 John is the church letter refused. Each also reaches the rest of the book: Jude across fifteen chapters; 2 John to Babylon's call (18), the end (20, 22) and the unwritten (10); 3 John to the accuser (12), the face (22) and the unwritten (10).
+On "close to the seven" (§9.8): in Jude, 2–3 John and James the seven church letters are the form, or the spine; in 1 Peter they are present, and the spine is the Lamb, the dragon and Babylon; in 2 Peter Pergamum and Thyatira carry the middle chapter, and the end of the book (Rev 20–21) carries the last. Jude is a church letter about the insiders of 2:14–24; 2 John is Thyatira turned; 3 John is the church letter refused. Each also reaches the rest of the book: Jude across fifteen chapters; 2 John to Babylon's call (18), the end (20, 22) and the unwritten (10); 3 John to the accuser (12), the face (22) and the unwritten (10).
 
 James adds five churches as units and Babylon's fall as its longest recomposition: close to the seven and drawing on the whole book at once.
 
 1 Peter reworks the book as fully, with fewer of the seven: Babylon, the Lamb and the dragon carry it.
 
-Next: 2 Peter, 1 John, Hebrews, read the same way.
+2 Peter reworks the book from the throne room to the new heaven and earth, and runs Rev 20–21 in their order.
+
+Next: 1 John, Hebrews, read the same way.
