@@ -76,3 +76,109 @@ What the reading shows: the community reads the same chapters as binding, and an
 ## Together
 
 The five uses fall where A.7 says the decision falls. Augustine and Bellarmine carry the passage over with a changed agent: Christ's compulsion becomes the church's, and converts burning their own books become princes burning heretics' books. The 1758 plate shows the change in the picture itself, with an apostle standing over the owners' fire. On the common purse, Calvin rules the narrative an exception that prescribes no law; the Hutterite confession rules it binding and denies that its being only at Jerusalem is an exception. These are documented uses. They do not measure Acts's share in the policies, and they do not establish its author's purpose (the dossier's warning, kept).
+
+# Second round: the lists, Gaius, the Peshitta and Luther
+
+Under Lee Sharks's "lets hold... i want to see the full morrow draft before versioning... lets continue building it" (11 December, 18:42). These are the grounds Morrow's face still marked as from memory or from catalogues at 5.11, 9.10, 10.7, 10.9 and 10.12.
+
+The lists are read in B.F. Westcott, *A General Survey of the History of the Canon of the New Testament* (7th ed., 1896), Appendix D, "The chief catalogues of the books of the Bible during the first eight centuries". Seat: alexanarch `data/corpora/westcott-canon-1896/text/general-survey.ocr.txt` (EA-CORPORA-34/06), blob 37f8b0d0b3076cba48b7ca926fd15a5b32d8a286, sha256 3fd5a4a3458b5175411c505f4eccda34482ff0ede1328f3d762ad20c119b06cc. The OCR garbles the Greek in places, so each list was read from the page images of the same Internet Archive item, `cu31924029301582`, at the leaves named (each image's sha256 is given). Westcott prints each list from the editions he names; the lists are read here as Westcott gives them, not from manuscripts.
+
+## 8. Laodicea, canon 59–60 (Westcott I, pp. 549–550; leaves n618–n619)
+
+Page images: 924b4d15a83f56e7dd777bf9542abe997d98345c9011fd31e2fada1d0d925be4; 4391186303a788a3f2f2a0e1400fd0157f58d675c5a936085e538154c78fe968.
+
+> Ὅτι οὐ δεῖ ἰδιωτικοὺς ψαλμοὺς λέγεσθαι ἐν τῇ ἐκκλησίᾳ, οὐδὲ ἀκανόνιστα βιβλία, ἀλλὰ μόνα τὰ κανονικὰ τῆς καινῆς καὶ παλαιᾶς διαθήκης. … τὰ δὲ τῆς καινῆς διαθήκης· εὐαγγέλια δ´ … πράξεις ἀποστόλων. ἐπιστολαὶ καθολικαὶ ἑπτά· οὕτως· Ἰακώβου α´. Πέτρου α´. β´. Ἰωάννου α´. β´. γ´. Ἰούδα α´. ἐπιστολαὶ Παύλου ιδ´. πρὸς Ῥωμαίους α´ … πρὸς Θεσσαλονικεῖς α´. β´· πρὸς Ἑβραίους α´· πρὸς Τιμόθεον α´. β´· πρὸς Τίτον α´· πρὸς Φιλήμονα α´.
+
+What the reading shows: the synod named for Laodicea, the city of Revelation's seventh church, lists the New Testament without Revelation. Its order is the Gospels, Acts, the seven catholic letters, then Paul's fourteen, Hebrews after 2 Thessalonians. Westcott dates it 363 and heads the text *Can.* LIX; the list is the one commonly called canon 60.
+
+## 9. Cyril of Jerusalem, *Catecheses* IV.33 (Westcott X, p. 559; leaf n628)
+
+Page image: e8e09dd0d6f2e08a09f48f528b3bf88345b07155ae5cb5df23000135d9c916b4.
+
+> τῆς δὲ καινῆς διαθήκης τὰ τέσσαρα μόνα εὐαγγέλια· τὰ δὲ λοιπὰ ψευδεπίγραφα καὶ βλαβερὰ τυγχάνει· ἔγραψαν καὶ Μανιχαῖοι κατὰ Θωμᾶν εὐαγγέλιον, ὅπερ εὐωδίᾳ τῆς εὐαγγελικῆς προσωνυμίας ἐπικεχρωσμένον διαφθείρει τὰς ψυχὰς τῶν ἁπλουστέρων. δέχου δὲ καὶ τὰς πράξεις τῶν δώδεκα ἀποστόλων· πρὸς τούτοις δὲ καὶ τὰς ἑπτὰ Ἰακώβου καὶ Πέτρου, Ἰωάννου καὶ Ἰούδα, καθολικὰς ἐπιστολάς· ἐπισφράγισμα δὲ τῶν πάντων καὶ μαθητῶν τὸ τελευταῖον, τὰς Παύλου δεκατέσσαρας ἐπιστολάς· τὰ δὲ λοιπὰ πάντα κείσθω ἐν δευτέρῳ.
+
+What the reading shows: no Revelation. The catholic letters stand before Paul, and Paul's fourteen are the seal of all, the last. The one writing Cyril names among the rest is a Gospel according to Thomas, assigned to the Manichaeans.
+
+## 10. Athanasius, *Festal Letter* 39 (Westcott XIV, pp. 563–564; leaves n632–n633)
+
+Page image (p. 564): 41f7bdc1221f1269ed31427e3d8c7cefdea03feff9e700ce8616517a7b239f10.
+
+> Εἶτα μετὰ ταῦτα Πράξεις Ἀποστόλων, καὶ ἐπιστολαὶ καθολικαὶ καλούμεναι τῶν ἀποστόλων ἑπτὰ οὕτως· Ἰακώβου μὲν α´, Πέτρου δὲ β´, εἶτα Ἰωάννου γ´, καὶ μετὰ ταύτας Ἰούδα α´. Πρὸς τούτοις Παύλου ἀποστόλου εἰσὶν ἐπιστολαὶ δεκατέσσαρες … καὶ πάλιν Ἰωάννου ἀποκάλυψις. ταῦτα πηγαὶ τοῦ σωτηρίου … Μηδεὶς τούτοις ἐπιβαλλέτω, μηδὲ τούτων ἀφαιρείσθω τι … Σοφία Σολομῶντος καὶ Σοφία Σιρὰχ καὶ Ἐσθὴρ καὶ Ἰουδὶθ καὶ Τωβίας καὶ Διδαχὴ καλουμένη τῶν ἀποστόλων καὶ ὁ Ποιμήν.
+
+What the reading shows: the catholic letters before Paul; Revelation last; then the formula of Rev 22:18–19 and Deut 4:2, add nothing, take nothing away, laid over the whole list. Among the books read to catechumens Athanasius names the Didache and the Shepherd. Barnabas is in neither group.
+
+## 11. Gregory of Nazianzus and Amphilochius of Iconium (Westcott XV–XVI, pp. 565–566; leaves n634–n635)
+
+Page images: 0f51d9fcd3ed165f2682e68b084244c35fd2f633322fe1ef0522d8a284e660c7; 475ea511b2e37a5e16172abbb6bd03a17653e7c704693bf3659e3dcdddc4f999.
+
+Gregory, *Carm.* I.xii:
+
+> Ἔπειτα Πράξεις τῶν σοφῶν ἀποστόλων. Δέκα δὲ Παύλου τέσσαρές τ’ ἐπιστολαί· Ἑπτὰ δὲ καθολίχ’, ὧν Ἰακώβου μία, Δύο δὲ Πέτρου, τρεῖς δ’ Ἰωάννου πάλιν. Ἰούδα δ’ ἐστὶν ἑβδόμη. Πάσας ἔχεις. Εἴ τις δὲ τούτων ἐκτὸς οὐκ ἐν γνησίοις.
+
+Amphilochius, *Iambi ad Seleucum*:
+
+> Τὸ σκεῦος ἑξῆς προστίθει τῆς ἐκλογῆς, Τὸν τῶν ἐθνῶν κήρυκα, τὸν ἀπόστολον Παῦλον, σοφῶς γράψαντα ταῖς ἐκκλησίαις Ἐπιστολὰς δὶς ἑπτά … Τινὲς δέ φασι τὴν πρὸς Ἑβραίους νόθον, Οὐκ εὖ λέγοντες· γνησία γὰρ ἡ χάρις. Εἶεν· τί λοιπόν; καθολικῶν ἐπιστολῶν Τινὲς μὲν ἑπτά φασιν, οἱ δὲ τρεῖς μόνας Χρῆναι δέχεσθαι, τὴν Ἰακώβου μίαν, Μίαν δὲ Πέτρου, τήν τ’ Ἰωάννου μίαν, Τινὲς δὲ τὰς τρεῖς, καὶ πρὸς αὐταῖς τὰς δύο Πέτρου δέχονται, τὴν Ἰούδα δ’ ἑβδόμην· Τὴν δ’ Ἀποκάλυψιν τὴν Ἰωάννου πάλιν Τινὲς μὲν ἐγκρίνουσιν, οἱ πλείους δέ γε Νόθον λέγουσιν.
+
+What the reading shows: Gregory closes the list at the seventh catholic letter and puts all else outside; Revelation is not named. Amphilochius gives Paul as τὸν τῶν ἐθνῶν κήρυκα, the herald of the nations; records Hebrews disputed and defends it; records the east counted seven by some and three by others; and records that most call Revelation spurious.
+
+## 12. The Stichometry of Nicephorus (Westcott XIX, pp. 570–571; leaves n639–n640)
+
+Page image (p. 571): 66abfdcb7a9e3e898efbef781984a7122006cac6c1fad7055b477442f11ed592.
+
+> Καὶ ὅσαι τῆς νέας ἀντιλέγονται. α´. Ἀποκάλυψις Ἰωάννου· στίχοι ͵αυ´. β´. Ἀποκάλυψις Πέτρου· στίχοι τ´. γ´. Βαρνάβα ἐπιστολή· στίχοι ͵ατξ´. δ´. Εὐαγγέλιον κατὰ Ἑβραίους … Καὶ ὅσα τῆς νέας ἀπόκρυφα … δ´. Εὐαγγέλιον κατὰ Θωμᾶν· στίχοι ͵ατ´.
+
+What the reading shows: Revelation and Barnabas filed together among the disputed books of the new; the Gospel according to Thomas among its apocrypha, measured at 1,300 lines.
+
+## 13. The Cheltenham list and the list in Codex Claromontanus (Westcott XIX*, XX, pp. 572–576; leaves n641–n645)
+
+Page images: b441df831175f21e617bd17f6cfad0d7d9baa43261c14d08be66e624ec991bd3 (p. 573); 6cf8a4159b4869bc5217c462b7d4d04b324eeed5263c9ff8669a63f1b13858d6 (p. 576).
+
+The Cheltenham list (fourth century, African, Westcott after Sanday), between the old and the new:
+
+> Sed ut in apocalypsis Iohannis dictum est: vidi XXIIII seniores mittentes coronas suas ante thronum, maiores nostri probant hos libros esse canonicos et hoc dixisse seniores.
+
+Its new testament: four Gospels; *eplae Pauli n XIII*; Acts; *apocalipsis*; three of John (*una sola*); two of Peter (*una sola*).
+
+The list in Claromontanus, its catholic letters and after:
+
+> ad Petrum prima … ad Petrum .II. … Jacobi … Pr. Iohanni Epist. … Iohanni Epistula .II. … Iohanni Epistula .III. … Iudae Epistula ver. LX · Barnabae Epist. ver. DCCCL · Iohannis Revelatio · Actus Apostolorum · Pastoris · Actus Pauli · Revelatio Petri
+
+Westcott's note on "Barnabae Epist.": *Hoc nomine, ut videtur, Ep. ad Hebraeos designatur, cui idem versuum numerus in uno Graeco codice tribuitur … Contra Apocryphae Barnabae Epistolae in Nicephori Stichometria MCCCLX (MCCCVI) versus tribuuntur*; and on the four lines it marks (Barnabas, the Shepherd, the Acts of Paul, the Revelation of Peter), *His quatuor versibus … manu satis recenti praepositi sunt obeli*: obeli set before them by a recent hand.
+
+What the reading shows: the Cheltenham list counts the books by a figure of Revelation, the twenty-four elders casting their crowns before the throne (Rev 4:4, 10), and says the elders of the church approved the count by it. The Claromontanus list has no Hebrews among Paul's letters and sets a letter under Barnabas's name after Jude and before Revelation, at 850 lines, a length Westcott takes to be Hebrews', not the 1,360 lines Nicephorus gives the Epistle of Barnabas; a later hand marked it, with three others, with an obelus. On Westcott's reading this is Tertullian's title in a list: the letter without a name, named Barnabas's, standing with the eastern letters next to Revelation.
+
+## 14. Gaius in Eusebius, *HE* III.28.2
+
+Seat `eusebius` (historia-ecclesiastica.txt, l. 1101):
+
+> ἀλλὰ καὶ Κήρινθος ὁ δι’ ἀποκαλύψεων ὡς ὑπὸ ἀποστόλου μεγάλου γεγραμμένων τερατολογίας ἡμῖν ὡς δι’ ἀγγέλων αὐτῷ δεδειγμένας ψευδόμενος ἐπεισάγει.
+
+What the reading shows: Gaius gives revelations written as by a great apostle to Cerinthus; this is the attribution read by most as aimed at Revelation.
+
+## 15. The Peshitta (Westcott, the Peshito, Part II)
+
+Same seat as §8, l. 25087–25091:
+
+> Both omit the second and third Epistles of St John, the second Epistle of St Peter, the Epistle of St Jude, and the Apocalypse, but include all the other books as commonly received without any addition.
+
+What the reading shows: Westcott's statement of the Syriac canon, from the manuscripts he examined; the manuscripts are not read here.
+
+## 16. Luther, *Vorrhede auff die offinbarung Sanct Johannis* (1522)
+
+Seat: alexanarch `data/corpora/september-testament-1522` (EA-CORPORA-34/08), the 1883 facsimile of *Das Newe Testament Deutzsch* (Wittenberg, September 1522); text layer blob 648235527e859c2f42dc1d7f03d9302507e118fe, too damaged to quote. Read from the page image of the same item, `DasNeweTestamentDeutzsch1522`, leaf n401 (sha256 72d4bec630a5fef6e698d89891e12f4db8a5bfdf0aa422884d78ce2154fcc130).
+
+> Myr mangellt an disem buch nit eynerley, das ichs wider Apostolisch noch prophetisch hallte. Auffs erst vnnd aller meyst, das die Apostell nicht mit gesichten vmbgehen, sondern mit klaren vnd durren wortten weyssagen … Datzu dunckt mich das alltzu viel seyn, das er so hartt solch seyn eygen buch, mehr denn keyn ander heylige bucher thun … befilht vnnd drewet, wer etwas dauon thue, von dem werde Gott auch thun … Endlich, hallt dauon yderman, was yhm seyn geyst gibt, meyn geyst kan sich yn das buch nicht schicken … das Christus drynnen widder geleret noch erkandt wirt … Darumb bleyb ich bey den buchern, die myr Christum hell vñ reyn dar geben.
+
+What the reading shows: Luther's first ground against the book is its form, visions and images where an apostle speaks in clear words; his second is the book's own closing, the command of Rev 22:18–19 laid on itself; his last is that Christ is neither taught nor known in it.
+
+## 17. The Articles of Religion, 1562 and 1571 (Westcott, Part III, pp. 506–507)
+
+Same seat as §8, ll. 45829–45875 (OCR clean here; not checked against the page image):
+
+> In the Elizabethan Articles of 1562 and 1571 a definition was added: 'In the name of Holy Scripture we do understand those Canonical books of the Old and New Testament of whose authority was never any doubt in the Church.' … and at the end it is said: 'all the books of the New Testament, as they are commonly received, we do receive and account them for Canonical;' but no list is given.
+
+What the reading shows: Article VI receives the New Testament as commonly received and gives no list, and so no order. Westcott's wording is "account them for Canonical"; the vision's n. 40, quoting from memory, has "account them Canonical". The same Article defines Scripture as the books "of whose authority was never any doubt in the Church", which Westcott notes cannot be read strictly of the New Testament.
+
+## Together
+
+At the seats, Revelation's standing in the lists is what 9.10 and 10.7 said from memory, and more exactly. Laodicea, Cyril and Gregory leave it out; Amphilochius reports most call it spurious; Nicephorus files it among the disputed, beside Barnabas; Athanasius sets it last and closes the whole list with its own formula; the Syriac canon omits it; Luther sets it apart for its form and for its closing. Two lists use it otherwise. The Cheltenham list counts the books by its twenty-four elders. The Claromontanus list sets beside it, after Jude, a letter under Barnabas's name of Hebrews' length.
