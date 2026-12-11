@@ -845,7 +845,7 @@ Revelation 3:14–22 is nine verses. Each verse stands under one or more sayings
 
 ## The whole
 
-**The count.** Every unit was read and placed in one of three classes. This count supersedes the running tallies above, which were kept by hand and drifted by one or two at each step.
+**The count.** Every unit was read and placed in one of three classes. This count supersedes the running tallies above, which were kept by hand and drifted by one or two at each step. *The second reading (2026-12-11, below) moves it to 88 / 22 / 5 (B.5); the table here is the first reading's.*
 
 | class | units | n |
 |---|---|---|
@@ -903,6 +903,94 @@ Revelation 3:14–22 is nine verses. Each verse stands under one or more sayings
   - a sealed order test, in which Thomas's opening and close against Revelation's are registered in advance;
   - the Synoptic surplus (point 4) run as a sealed rule over every Synoptic-shared saying;
   - the Greek of P.Oxy. 1, 654 and 655 at the sayings they preserve.
+
+## The second reading of the twenty-nine
+
+**Lee, 2026-12-11 13:57:** "whats do one more read of those verses currently unpaired with revelation of thomas … simply by reading - the whole book transforms rev, im sure there are many pairings weve missed."
+
+The 17 weak units and the 12 with none located were read again against Revelation whole, the Coptic reopened at each (Coptic SCRIPTORIUM, NHC II,2), and every new Revelation locus checked in Nestle 1904. **V** unless marked. Rule held from point 4 of *The whole*: where an older or Synoptic text carries the saying, a unit moves to the first class only if Thomas's surplus over that text is Revelation's.
+
+**B.1 Moved to the first class (2).**
+- **42. Become passersby (ⲣ̄ⲡⲁⲣⲁⲅⲉ).** The verb is 11's, said twice there of the heavens: ⲧⲉⲉⲓⲡⲉ ⲛⲁⲣ̄ⲡⲁⲣⲁⲅⲉ, "this heaven will pass away", and the one above it. **V** (Coptic). 11 stands on 21:1, ὁ γὰρ πρῶτος οὐρανὸς καὶ ἡ πρώτη γῆ ἀπῆλθαν, and 20:11, from whose face the earth and the heaven fled. *Operation:* INWARD. What Revelation says of the first heaven, Thomas says first of the heaven (11) and then asks of the hearer (42): be what passes. The title saying of #1821 stands on Revelation through its own book's verb.
+- **30. Where there are two or one, I am with that one (ⲁⲛⲟⲕ ϯϣⲟⲟⲡ ⲛⲙ̄ⲙⲁϥ).** Matthew 18:20 has two or three gathered and "I am in their midst". Thomas's surplus is the one, and "with him". 3:20: ἐάν τις ἀκούσῃ … εἰσελεύσομαι πρὸς αὐτὸν καὶ δειπνήσω μετ’ αὐτοῦ καὶ αὐτὸς μετ’ ἐμοῦ: anyone, one, and with him. **V**. *Operation:* KEEP. The Laodicea table above gains a row: 3:20, "with him", 30.
+
+**B.2 Lifted from none to a reading (7).**
+- **9. The sower.** Thomas's surplus over Mark 4:3–8 is three things:
+  - the birds came and gathered them (ⲁⲩⲕⲁⲧϥⲟⲩ), where Mark's birds devoured (κατέφαγεν);
+  - the rock "sent no ear up to heaven", and the good earth "gave fruit up to heaven";
+  - sixty and a hundred and twenty per measure.
+
+  Against Revelation:
+  - 19:17, the birds called Δεῦτε συνάχθητε to the supper;
+  - 14:4, the hundred and forty-four thousand bought ἀπαρχὴ τῷ Θεῷ καὶ τῷ Ἀρνίῳ, the first fruit offered up, before the harvest of 14:14–16;
+  - 6:6, grain priced per measure (χοῖνιξ σίτου δηναρίου), where Thomas counts yield per measure.
+
+  Reading. The gathering would join point 4 if the Coptic verb is taken as συνάγειν. **M**
+- **34. Blind leading blind: the two (ⲡⲉⲥⲛⲁⲩ) fall into a pit.**
+  - Revelation's blind is Laodicea's (3:17).
+  - The leader who leads astray falls with the led: 19:20, the beast and the false prophet ὁ … ἐπλάνησεν, ζῶντες ἐβλήθησαν οἱ δύο εἰς τὴν λίμνην. **V**
+  - The pit is τὸ φρέαρ τῆς ἀβύσσου (9:1–2).
+  - Reading. Matthew 15:14 carries the saying whole (ἀμφότεροι), so there is no surplus.
+- **53. Circumcision in spirit.** 2:9 and 3:9: τῶν λεγόντων Ἰουδαίους εἶναι ἑαυτούς, καὶ οὐκ εἰσίν. Both texts move who belongs from the outward mark to the true. Reading; Romans 2:28–29 carries it whole.
+- **57. The weeds.**
+  - 12:17: the dragon makes war on τῶν λοιπῶν τοῦ σπέρματος αὐτῆς, an enemy against the seed.
+  - 7:3: Μὴ ἀδικήσητε τὴν γῆν … ἄχρι σφραγίσωμεν. Harm is held back until the marking, as the householder holds back the pulling until the harvest.
+  - The burning is 18:8, and the harvest 14:15.
+  - Reading; Matthew 13:24–30 carries it.
+- **72. Who made me a divider?** The brothers ask to divide the father's possessions.
+  - 21:7: ὁ νικῶν κληρονομήσει ταῦτα, καὶ … αὐτὸς ἔσται μοι υἱός. Inheritance goes to the son.
+  - 2:28 (at 61): ὡς κἀγὼ εἴληφα παρὰ τοῦ Πατρός μου.
+  - Thomas refuses to divide; at 61 he is the one from the undivided, given of the Father's things. INVERT, reading; Luke 12:13–14 carries the frame.
+- **73. The harvest is great; beg the Lord to send workers.** 14:15: the cry to the one on the cloud, Πέμψον τὸ δρέπανόν σου καὶ θέρισον, ὅτι … ἐξηράνθη ὁ θερισμὸς τῆς γῆς. In both, a plea goes to the lord of the harvest to send, because the harvest is ready. Reading; Matthew 9:37–38 carries it whole.
+- **102. The dog in the manger, neither eating nor letting the cattle eat.**
+  - 13:17: ἵνα μή τις δύνηται ἀγοράσαι ἢ πωλῆσαι, the one who keeps others from their food.
+  - 22:15: ἔξω οἱ κύνες. The woe form is 8:13.
+  - Reading, weak. The fable is Aesop's.
+
+**B.3 Weak, strengthened (6; 31 and 44 unchanged).**
+- **7.** The lion eats and is eaten. Add:
+  - 12:4, the dragon standing ἵνα … τὸ τέκνον αὐτῆς καταφάγῃ;
+  - 13:2, the beast's mouth as a lion's;
+  - 10:9–10, the seer eats the scroll.
+
+  Revelation has both halves: the lion-mouthed beast that devours, and the eaten word that becomes the seer's own.
+- **12. James the Just, for whose sake heaven and earth came into being.**
+  - Δίκαιος is the title of the one on the throne (16:5, Δίκαιος εἶ, ὁ ὢν καὶ ὁ ἦν).
+  - Creation's cause is the throne's (4:11).
+  - The righteous one is the last of the four "still"s at the close (22:11).
+  - Thomas gives the throne's title and its cause to a successor. INVERT, reading. James's epithet is also received (Hegesippus), so no surplus is claimed.
+- **25. Love your brother as your soul (ⲛ̄ⲑⲉ ⲛ̄ⲧⲉⲕⲯⲩⲭⲏ); guard (ⲧⲏⲣⲉⲓ) him as the pupil of your eye.**
+  - Lev 19:18 has ὡς σεαυτόν. Deut 32:10 has διεφύλαξεν … ὡς κόρην ὀφθαλμοῦ. **V** (Swete)
+  - "Soul" is carried by the Two Ways: Barnabas 19:5, ἀγαπήσεις τὸν πλησίον σου ὑπὲρ τὴν ψυχήν σου, and Didache 2:7. **V**
+  - Over these, Thomas has "brother" and τηρεῖν. Revelation has brothers, love and soul in one place, inverted: 12:10–11, the accuser of τῶν ἀδελφῶν ἡμῶν, and οὐκ ἠγάπησαν τὴν ψυχὴν αὐτῶν ἄχρι θανάτου. Its verb of keeping is τηρεῖν (1:3; 3:10; 22:7).
+  - Reading. The Two Ways stand closer than Revelation does.
+- **27.**
+  - Sabbath is rest. Revelation's ἀνάπαυσις is denied day and night twice: to the four creatures (4:8) and to the beast's worshippers (14:11). It is given to the dead in the Lord (14:13).
+  - "Keep the sabbath as sabbath" sets rest where Revelation withholds it. Reading.
+- **90.** The yoke and the rest. 2:24 (Thyatira) is οὐ βάλλω ἐφ’ ὑμᾶς ἄλλο βάρος, a burden not laid. Matthew carries the saying, so it stays weak.
+- **97. The woman, the jar of meal, the road, the empty house.**
+  - Babylon's cargo holds σεμίδαλιν καὶ σῖτον (18:13).
+  - Her goods are lost and will not be found (18:14: ἀπώλετο ἀπὸ σοῦ, καὶ οὐκέτι οὐ μὴ αὐτὰ εὑρήσουσιν).
+  - She does not see it coming: 18:7, κάθημαι βασίλισσα … καὶ πένθος οὐ μὴ ἴδω. Thomas's woman did not know and "had noticed no trouble" (ⲙ̄ⲡⲉⲥⲉⲓⲙⲉ ⲉϩⲓⲥⲉ).
+  - The parable stands between 96 (the woman and the leaven) and 98 (the assassin), in the run of parables the generation reads as Babylon's.
+  - Reading. Of #1821's four unsourced units, 70 was read in the first pass; 97 and 102 now stand at a reading; 74 stays with none.
+
+**B.4 Still none (5).**
+- **36** (on the garment axis, no lock of its own);
+- **45** (only the fruits named);
+- **55** (Matthew carries the worthiness);
+- **66** (only stones);
+- **74** (the springs and the pit are near, but not the saying).
+
+**B.5 Count after the second reading.**
+
+| class | n | change |
+|---|---|---|
+| A Revelation operation | **88** | + 30, 42 |
+| weak reading or candidate | **22** | − 30, 42; + 9, 34, 53, 57, 72, 73, 102 |
+| none located | **5** | 36, 45, 55, 66, 74 |
+
+**B.6 What the second reading found.** Lee's 13:57 expectation holds for presence. Only five units stand with nothing under them, and one of those is on the garment axis. It holds less well for the first class. Most of the newly read units are sayings a Synoptic text carries whole (34, 57, 73, 90), and the rule bars them from the first class unless Thomas has a surplus. What the reading adds is mostly the second horn: a Revelation scene standing under a Synoptic saying, with no word of surplus to decide which way it ran.
 
 ## The arrangement: the ring and the hinge
 
