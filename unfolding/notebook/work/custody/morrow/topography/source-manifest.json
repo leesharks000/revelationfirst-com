@@ -808,6 +808,20 @@
       "sha256": "769e637f30640d967749d915fcdaea49a1dbd01a35602694df9aa6239c18d773",
       "bytes": 11896,
       "url": "https://github.com/leesharks000/revelationfirst-com/blob/2b8af1e7076190dd08162788cf04f0a0036d53e0/unfolding/notebook/work/custody/SEAT-READINGS-1211.md"
+    },
+    {
+      "id": "seat-readings-2",
+      "file": "seat-readings-1211b.md",
+      "path": "unfolding/notebook/work/custody/SEAT-READINGS-1211.md",
+      "repository": "leesharks000/revelationfirst-com",
+      "commit": "eae7739db2dede527f778f20f5b020ae64a44ad2",
+      "git_blob": "c3ae938511b3cca49a4c0d98ec7c880b7b8c1cf2",
+      "license": "CC BY 4.0 (the readings); the transcribed passages are public domain",
+      "edition": "Seat readings of 11 December 2026, second round: the canon lists in Westcott (1896), Appendix D, from page images; Gaius; the Peshitta; Luther's 1522 preface; Article VI",
+      "read_scope": "§§8–17",
+      "sha256": "a42c42f6d81fc9af719afad5a906cb676ac945c3ac4de6ff4ebd7dc6fe80bddd",
+      "bytes": 26226,
+      "url": "https://github.com/leesharks000/revelationfirst-com/blob/eae7739db2dede527f778f20f5b020ae64a44ad2/unfolding/notebook/work/custody/SEAT-READINGS-1211.md"
     }
   ]
 }

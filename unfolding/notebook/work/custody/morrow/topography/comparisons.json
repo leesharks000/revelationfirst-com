@@ -347,11 +347,11 @@
         "HE III.25.2–4: the disputed and the spurious, Revelation in both"
       ],
       [
-        "M",
-        "Amphilochius, Iambi ad Seleucum, from the web, not read at a seat"
+        "V",
+        "Amphilochius, Iambi ad Seleucum, in Westcott App. D XVI from the page image: καθολικῶν ἐπιστολῶν Τινὲς μὲν ἑπτά φασιν, οἱ δὲ τρεῖς μόνας … Τὴν δ’ Ἀποκάλυψιν … οἱ πλείους δέ γε Νόθον λέγουσιν"
       ]
     ],
-    "vision_owes": "Amphilochius at a seat; and the Fragment's date, which the vision does not argue (late second-century Rome, or fourth-century East).",
+    "vision_owes": "The Fragment's date, which the vision does not argue (late second-century Rome, or fourth-century East).",
     "received_full": "The Muratorian Fragment, dated by most to the late second century (by some to the fourth), lists the books read in its church; Eusebius, early in the fourth, sorts the books into the acknowledged, the disputed and the spurious; Amphilochius, late in the fourth, reports that some receive seven catholic letters and others three, and that most reject Revelation. The lists show the canon forming over two centuries by usage and consensus.",
     "received_stands_on": [
       [
@@ -373,7 +373,7 @@
     ],
     "received_owes": "What the lists argue over: the same seats (the eastern letters, Barnabas, the Apocalypses, letters in Paul's name to Laodicea and Alexandria), at the places the vision finds empty or doubled.",
     "standing": {
-      "vision": "V · M",
+      "vision": "V",
       "received": "V · M · R"
     }
   },
@@ -898,15 +898,15 @@
         "Eusebius HE III.25.2, 4; VII.25, at the seat (CR 5.18a)"
       ],
       [
-        "M",
-        "Gaius, Cyril, Laodicea, Gregory, Luther, the Peshitta, from memory (CR 5.18b–c)"
+        "V",
+        "at the seats (SEAT-READINGS-1211 §§8–16): Gaius in HE III.28.2; Laodicea and Cyril (Catech. IV.33) without Revelation; Gregory closing at the seventh catholic letter; Amphilochius, οἱ πλείους … Νόθον λέγουσιν; Nicephorus, among the disputed; the Peshitta without it (Westcott); Luther 1522, set apart. The lists as Westcott prints them"
       ],
       [
         "R",
         "CR 5.18d"
       ]
     ],
-    "vision_owes": "The lists and the Peshitta remembered at CR 5.18b–c, read at their seats.",
+    "vision_owes": "The lists are read in Westcott's printing, not in their manuscripts; the Peshitta in Westcott's statement, not in a manuscript.",
     "received_full": "Revelation was disputed because its authorship was doubted and its millenarian readings were feared. The dispute shows a late and marginal book that some churches received and some did not; the Syriac church did without it for centuries, and the collection stands complete without it.",
     "received_stands_on": [
       [
@@ -925,7 +925,7 @@
     "received_rows": [],
     "received_owes": "What holds the collection's figures (the seven churches, the four, the twelve) and its end once Revelation is taken out, under the received arrangement.",
     "standing": {
-      "vision": "L · T · V · M · R",
+      "vision": "L · T · V · R",
       "received": "V · M · N"
     }
   },
@@ -4192,9 +4192,13 @@
       [
         "R",
         "#1839 §6: the asymmetry at both ends"
+      ],
+      [
+        "V",
+        "Luther, Vorrhede auff die offinbarung Sanct Johannis (1522), page image at the seat: the book neither apostolic nor prophetic to him, its visions against the apostles' klaren vnd durren wortten, its command over itself (22:18–19), Christus drynnen widder geleret noch erkandt"
       ]
     ],
-    "vision_owes": "Luther's preface, read at a seat, for what it says of Revelation; the contents page is from a catalogue.",
+    "vision_owes": "The contents page is from a catalogue (Pitts).",
     "received_full": "Revelation was written late in the first century, about 95, under Domitian (Irenaeus, AH V.30.3). It read the Hebrew scriptures, as its allusions show; it could not have been a source for letters written decades before it. Its place at the end is the natural place for an apocalypse of the last things.",
     "received_stands_on": [
       [
@@ -4286,9 +4290,13 @@
       [
         "R",
         "EAST-TRACE (CR 5.19es): Barnabas read against Revelation whole; §5.12"
+      ],
+      [
+        "V",
+        "the drop, at the seats: Athanasius, Festal Letter 39, reads the Didache and the Shepherd and names no Barnabas; Nicephorus files Βαρνάβα ἐπιστολή among the disputed, beside Revelation; the Claromontanus list has Barnabae Epist. after Jude and before Revelation, obelized by a later hand (Westcott App. D XIV, XIX, XX)"
       ]
     ],
-    "vision_owes": "'And then not kept' wants its witness: the later list or codex that drops Barnabas, named.",
+    "vision_owes": "Sinaiticus's order is from the catalogue; the lists are read in Westcott's printing.",
     "received_full": "The letter from Laodicea is lost, or is Ephesians; the letter before 1 Corinthians is lost; Barnabas is Alexandrian, late first or early second century, read for a time and rightly left out.",
     "received_stands_on": [
       [

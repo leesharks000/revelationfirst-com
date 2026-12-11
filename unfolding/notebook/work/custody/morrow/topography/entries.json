@@ -241,6 +241,11 @@
         "eusebius",
         "ἐν τοῖς νόθοις κατατετάχθω",
         "the spurious"
+      ],
+      [
+        "seat-readings-2",
+        "## 11. Gregory of Nazianzus",
+        "Amphilochius at the seat"
       ]
     ],
     "operation": "read each list at its seat and set its seats beside the model's",
@@ -813,6 +818,41 @@
         "macula",
         "REV 22:18!",
         "the seal"
+      ],
+      [
+        "seat-readings-2",
+        "## 8. Laodicea",
+        "Laodicea"
+      ],
+      [
+        "seat-readings-2",
+        "## 9. Cyril",
+        "Cyril"
+      ],
+      [
+        "seat-readings-2",
+        "## 11. Gregory of Nazianzus",
+        "Gregory and Amphilochius"
+      ],
+      [
+        "seat-readings-2",
+        "## 12. The Stichometry",
+        "Nicephorus"
+      ],
+      [
+        "seat-readings-2",
+        "## 14. Gaius",
+        "Gaius"
+      ],
+      [
+        "seat-readings-2",
+        "## 15. The Peshitta",
+        "the Peshitta"
+      ],
+      [
+        "seat-readings-2",
+        "## 16. Luther",
+        "Luther"
       ]
     ],
     "operation": "take each part out and read what the collection loses",
@@ -3600,6 +3640,11 @@
         "vision",
         "[^33]:",
         "Luther preface remains reported"
+      ],
+      [
+        "seat-readings-2",
+        "## 16. Luther",
+        "Luther's preface at the seat"
       ]
     ],
     "operation": "read each placement at its seat or catalogue",
@@ -3683,6 +3728,21 @@
         "east-trace",
         "## Barnabas",
         "Barnabas read against Revelation whole"
+      ],
+      [
+        "seat-readings-2",
+        "## 10. Athanasius",
+        "Athanasius"
+      ],
+      [
+        "seat-readings-2",
+        "## 12. The Stichometry",
+        "Nicephorus"
+      ],
+      [
+        "seat-readings-2",
+        "## 13. The Cheltenham",
+        "Claromontanus"
       ]
     ],
     "operation": "keep each absence with the witness that names it",

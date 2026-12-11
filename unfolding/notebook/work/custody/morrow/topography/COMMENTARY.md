@@ -272,6 +272,7 @@ Open GENERATION.md at "The whole", then the second reading (§B) and the arrange
 - [muratorian, lines 1866–1867](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/muratorian-fragment-tregelles/text/tregelles-1867.ocr.txt#L1866-L1867): the Fragment.
 - [eusebius, lines 1066–1066](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/eusebius-historia-ecclesiastica/text/historia-ecclesiastica.txt#L1066-L1066): the disputed.
 - [eusebius, lines 1068–1068](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/eusebius-historia-ecclesiastica/text/historia-ecclesiastica.txt#L1068-L1068): the spurious.
+- [seat-readings-2, lines 110–123](https://github.com/leesharks000/revelationfirst-com/blob/eae7739db2dede527f778f20f5b020ae64a44ad2/unfolding/notebook/work/custody/SEAT-READINGS-1211.md#L110-L123): Amphilochius at the seat.
 
 **Do the oldest lists argue the east's seats?**
 
@@ -279,8 +280,8 @@ Open GENERATION.md at "The whole", then the second reading (§B) and the arrange
 
 - **V**: the Muratorian Fragment, ll. 1860–1880: Laodiceans and Alexandrians refused; Jude and two of John held; the Apocalypses of John and Peter received; the Shepherd outside
 - **V**: HE III.25.2–4: the disputed and the spurious, Revelation in both
-- **M**: Amphilochius, Iambi ad Seleucum, from the web, not read at a seat
-- *Owed:* Amphilochius at a seat; and the Fragment's date, which the vision does not argue (late second-century Rome, or fourth-century East).
+- **V**: Amphilochius, Iambi ad Seleucum, in Westcott App. D XVI from the page image: καθολικῶν ἐπιστολῶν Τινὲς μὲν ἑπτά φασιν, οἱ δὲ τρεῖς μόνας … Τὴν δ’ Ἀποκάλυψιν … οἱ πλείους δέ γε Νόθον λέγουσιν
+- *Owed:* The Fragment's date, which the vision does not argue (late second-century Rome, or fourth-century East).
 
 **The received reading.** The Muratorian Fragment, dated by most to the late second century (by some to the fourth), lists the books read in its church; Eusebius, early in the fourth, sorts the books into the acknowledged, the disputed and the spurious; Amphilochius, late in the fourth, reports that some receive seven catholic letters and others three, and that most reject Revelation. The lists show the canon forming over two centuries by usage and consensus. The lists record the canon forming by usage and consensus over two centuries; their disagreement is the ordinary course of reception.
 
@@ -292,7 +293,7 @@ Open GENERATION.md at "The whole", then the second reading (§B) and the arrange
 
 **The received transition, needing a warrant:** lists disagreeing over membership → a process of reception, with no seats argued.
 
-**Standing.** The vision: V · M. The received reading: V · M · R.
+**Standing.** The vision: V. The received reading: V · M · R.
 
 [Where the received reading is examined](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/muratorian-fragment-tregelles/text/tregelles-1867.ocr.txt#L1866-L1867). **Operation:** read each list at its seat and set its seats beside the model's. **Scope:** §5.11.
 
@@ -682,6 +683,13 @@ Take out Paul, James or Mark and the collection is thinner and still stands. Tak
 - [eusebius, lines 1066–1066](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/eusebius-historia-ecclesiastica/text/historia-ecclesiastica.txt#L1066-L1066): the acknowledged, with Revelation conditional.
 - [eusebius, lines 1068–1068](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/eusebius-historia-ecclesiastica/text/historia-ecclesiastica.txt#L1068-L1068): the spurious, with Revelation conditional.
 - [macula, lines 137698–137698](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L137698-L137698): the seal.
+- [seat-readings-2, lines 86–93](https://github.com/leesharks000/revelationfirst-com/blob/eae7739db2dede527f778f20f5b020ae64a44ad2/unfolding/notebook/work/custody/SEAT-READINGS-1211.md#L86-L93): Laodicea.
+- [seat-readings-2, lines 94–101](https://github.com/leesharks000/revelationfirst-com/blob/eae7739db2dede527f778f20f5b020ae64a44ad2/unfolding/notebook/work/custody/SEAT-READINGS-1211.md#L94-L101): Cyril.
+- [seat-readings-2, lines 110–123](https://github.com/leesharks000/revelationfirst-com/blob/eae7739db2dede527f778f20f5b020ae64a44ad2/unfolding/notebook/work/custody/SEAT-READINGS-1211.md#L110-L123): Gregory and Amphilochius.
+- [seat-readings-2, lines 124–131](https://github.com/leesharks000/revelationfirst-com/blob/eae7739db2dede527f778f20f5b020ae64a44ad2/unfolding/notebook/work/custody/SEAT-READINGS-1211.md#L124-L131): Nicephorus.
+- [seat-readings-2, lines 150–157](https://github.com/leesharks000/revelationfirst-com/blob/eae7739db2dede527f778f20f5b020ae64a44ad2/unfolding/notebook/work/custody/SEAT-READINGS-1211.md#L150-L157): Gaius.
+- [seat-readings-2, lines 158–165](https://github.com/leesharks000/revelationfirst-com/blob/eae7739db2dede527f778f20f5b020ae64a44ad2/unfolding/notebook/work/custody/SEAT-READINGS-1211.md#L158-L165): the Peshitta.
+- [seat-readings-2, lines 166–173](https://github.com/leesharks000/revelationfirst-com/blob/eae7739db2dede527f778f20f5b020ae64a44ad2/unfolding/notebook/work/custody/SEAT-READINGS-1211.md#L166-L173): Luther.
 
 **What does the collection lose with each part?**
 
@@ -690,9 +698,9 @@ Take out Paul, James or Mark and the collection is thinner and still stands. Tak
 - **L**: Lee, 9 Dec 03:52 (CR 5.18)
 - **T**: Rev 22:2, 13, 18–19
 - **V**: Eusebius HE III.25.2, 4; VII.25, at the seat (CR 5.18a)
-- **M**: Gaius, Cyril, Laodicea, Gregory, Luther, the Peshitta, from memory (CR 5.18b–c)
+- **V**: at the seats (SEAT-READINGS-1211 §§8–16): Gaius in HE III.28.2; Laodicea and Cyril (Catech. IV.33) without Revelation; Gregory closing at the seventh catholic letter; Amphilochius, οἱ πλείους … Νόθον λέγουσιν; Nicephorus, among the disputed; the Peshitta without it (Westcott); Luther 1522, set apart. The lists as Westcott prints them
 - **R**: CR 5.18d
-- *Owed:* The lists and the Peshitta remembered at CR 5.18b–c, read at their seats.
+- *Owed:* The lists are read in Westcott's printing, not in their manuscripts; the Peshitta in Westcott's statement, not in a manuscript.
 
 **The received reading.** Revelation was disputed because its authorship was doubted and its millenarian readings were feared. The dispute shows a late and marginal book that some churches received and some did not; the Syriac church did without it for centuries, and the collection stands complete without it. The dispute is witnessed. That the collection stands complete without Revelation is the Peshitta's canon, which was received as a different canon and did not hold (CR 5.18c).
 
@@ -704,7 +712,7 @@ Take out Paul, James or Mark and the collection is thinner and still stands. Tak
 
 **The received transition, needing a warrant:** a contested place in the canon, or a canon that once lacked it → Revelation dispensable to the collection's organization.
 
-**Standing.** The vision: L · T · V · M · R. The received reading: V · M · N.
+**Standing.** The vision: L · T · V · R. The received reading: V · M · N.
 
 [Where the received reading is examined](https://github.com/leesharks000/revelationfirst-com/blob/c37ff154db73d62d3909e098b9d07ce494443b53/unfolding/notebook/work/custody/CUSTODY-RELATIONS.md#L244-L244). **Operation:** take each part out and read what the collection loses. **Scope:** the collection as it stands.
 
@@ -3168,6 +3176,7 @@ Eusebius places the Revelation of John among the acknowledged books 'if it seems
 - [eusebius, lines 3057–3057](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/eusebius-historia-ecclesiastica/text/historia-ecclesiastica.txt#L3057-L3057): style contrast.
 - [epistles, lines 328–403](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0C-text.md#L328-L403): source eligibility asymmetry.
 - [vision, lines 656–656](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L656-L656): Luther preface remains reported.
+- [seat-readings-2, lines 166–173](https://github.com/leesharks000/revelationfirst-com/blob/eae7739db2dede527f778f20f5b020ae64a44ad2/unfolding/notebook/work/custody/SEAT-READINGS-1211.md#L166-L173): Luther's preface at the seat.
 
 **What stands under the setting last?**
 
@@ -3177,7 +3186,8 @@ Eusebius places the Revelation of John among the acknowledged books 'if it seems
 - **V**: HE VII.25: Dionysius moves the author by style, keeping the book
 - **M**: Luther 1522: the four at the end, unnumbered (Pitts, catalogue)
 - **R**: #1839 §6: the asymmetry at both ends
-- *Owed:* Luther's preface, read at a seat, for what it says of Revelation; the contents page is from a catalogue.
+- **V**: Luther, Vorrhede auff die offinbarung Sanct Johannis (1522), page image at the seat: the book neither apostolic nor prophetic to him, its visions against the apostles' klaren vnd durren wortten, its command over itself (22:18–19), Christus drynnen widder geleret noch erkandt
+- *Owed:* The contents page is from a catalogue (Pitts).
 
 **The received reading.** Revelation was written late in the first century, about 95, under Domitian (Irenaeus, AH V.30.3). It read the Hebrew scriptures, as its allusions show; it could not have been a source for letters written decades before it. Its place at the end is the natural place for an apocalypse of the last things. Revelation was written late in the first century, about 95, under Domitian (Irenaeus, AH V.30.3).
 
@@ -3239,6 +3249,9 @@ Seven is kept as a count of letters under four names (the catholic seven). The l
 - [barnabas, lines 410–410](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/barnabas/text/barnabas.txt#L410-L410): distinct surviving work.
 - [eusebius, lines 1068–1068](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/eusebius-historia-ecclesiastica/text/historia-ecclesiastica.txt#L1068-L1068): Barnabas in a different receiving category.
 - [east-trace, lines 695–831](https://github.com/leesharks000/revelationfirst-com/blob/8775872a8effb30c908325aec0a1bc7704c59d02/unfolding/notebook/work/custody/paper/east/EAST-TRACE.md#L695-L831): Barnabas read against Revelation whole.
+- [seat-readings-2, lines 102–109](https://github.com/leesharks000/revelationfirst-com/blob/eae7739db2dede527f778f20f5b020ae64a44ad2/unfolding/notebook/work/custody/SEAT-READINGS-1211.md#L102-L109): Athanasius.
+- [seat-readings-2, lines 124–131](https://github.com/leesharks000/revelationfirst-com/blob/eae7739db2dede527f778f20f5b020ae64a44ad2/unfolding/notebook/work/custody/SEAT-READINGS-1211.md#L124-L131): Nicephorus.
+- [seat-readings-2, lines 132–149](https://github.com/leesharks000/revelationfirst-com/blob/eae7739db2dede527f778f20f5b020ae64a44ad2/unfolding/notebook/work/custody/SEAT-READINGS-1211.md#L132-L149): Claromontanus.
 
 **What stands under the missing names?**
 
@@ -3248,7 +3261,8 @@ Seven is kept as a count of letters under four names (the catholic seven). The l
 - **V**: Barnabas, Ἐπιστολὴ Βαρνάβα, at the seat; HE III.25.4
 - **M**: Sinaiticus, Barnabas after Revelation (catalogue)
 - **R**: EAST-TRACE (CR 5.19es): Barnabas read against Revelation whole; §5.12
-- *Owed:* 'And then not kept' wants its witness: the later list or codex that drops Barnabas, named.
+- **V**: the drop, at the seats: Athanasius, Festal Letter 39, reads the Didache and the Shepherd and names no Barnabas; Nicephorus files Βαρνάβα ἐπιστολή among the disputed, beside Revelation; the Claromontanus list has Barnabae Epist. after Jude and before Revelation, obelized by a later hand (Westcott App. D XIV, XIX, XX)
+- *Owed:* Sinaiticus's order is from the catalogue; the lists are read in Westcott's printing.
 
 **The received reading.** The letter from Laodicea is lost, or is Ephesians; the letter before 1 Corinthians is lost; Barnabas is Alexandrian, late first or early second century, read for a time and rightly left out. The letter from Laodicea is lost, or is Ephesians; the letter before 1 Corinthians is lost; Barnabas is Alexandrian, late first or early second century, read for a time and rightly left out..
 
