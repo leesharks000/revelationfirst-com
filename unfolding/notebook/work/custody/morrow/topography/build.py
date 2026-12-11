@@ -445,7 +445,7 @@ received_rows_html = ''.join(f'<tr id="{esc(r["id"])}"><td>{esc(r["id"])}</td><t
 received_html = ('<section class="received" id="R"><h2>§R. The received account on the same grid</h2>'
   f'<p class="small">{RS["rows"]} rows. Codes: '+' · '.join(f'{k} {v}' for k,v in sorted(RS['codes'].items()))+'. Each two-sided card points to the rows it meets.</p>'
   '<div class="evidence-table"><table><thead><tr><th></th><th>Received reading</th><th>Stated at</th><th>Stands on</th><th>Code</th><th>Examined at</th></tr></thead><tbody>'+received_rows_html+'</tbody></table></div></section>')
-status_html = (f'<p class="small">Cards on the two-sided grid (v0.3): {len(two_sided)} — ' + ', '.join(f'<a href="#entry-{e["id"]}">§{esc(e["target"])}</a>' for e in sorted(two_sided,key=lambda e:[int(x) for x in e["target"].split(".")])) +
+status_html = (f'<p class="small">Cards on the two-sided grid (v0.3): {len(two_sided)} — ' + ', '.join(f'<a href="#entry-{e["id"]}">§{esc(e["target"])}</a>' for e in sorted(two_sided,key=lambda e:[(0,int(x),"") if x.isdigit() else (1,0,x) for x in e["target"].split(".")])) +
   '. The other cards are the Codex draft of 10 December, drafted from the Morrow layer v0.1; they move onto the grid section by section, and the Morrow v0.2 entries stand beside them until then '
   f'(<a href="{esc(sources["morrow-v02"]["url"])}">COMMENTARY-v0.2</a>).</p>')
 page=f'''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">

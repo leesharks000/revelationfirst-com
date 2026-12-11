@@ -2,63 +2,70 @@
   {
     "id": "TM-01",
     "target": "0.6",
-    "title": "The smaller book and the rule of printing",
-    "kind": "editorial construction",
-    "note": "The physical rule is specified in §0; note 3 supplies Thomas 22 and its reported comparanda. Follow the design separately from the historical argument about Thomas. The binding is a realization of this reading, with no claim of a recovered ancient binding.",
+    "title": "Thomas closed in the fold, printed by the same rule",
+    "kind": "a figure of printing, with the author's rulings",
+    "note": "0.6–0.7: in the fold between Revelation's two first pages lies a smaller book, closed and sewn into the same spine: Thomas, printed by the same rule, its first page twice, in mirror and plain; Revelation printed twice is wrapped around Thomas printed twice. The figure has been wearing the book. The printing is a figure and makes no claim of evidence; the claim it carries (Revelation the garment, Thomas the son) stands at 2.6–2.7 (TM-30, TM-31).",
     "sources": [
       [
         "vision",
-        "0.6.",
-        "construction specification"
+        "0.6. Now look into the fold",
+        "the paragraph"
       ],
       [
-        "vision",
-        "[^3]:",
-        "declared textual grounds"
+        "custody-1211",
+        "| 5.14 |",
+        "the garment and the son"
+      ],
+      [
+        "custody-1211",
+        "| 5.19dv |",
+        "the covers and the printing"
+      ],
+      [
+        "body-map",
+        "## 3. The garment axis",
+        "the garment axis"
       ]
     ],
-    "operation": "apply the same two-front printing rule recursively",
-    "scope": "the proposed edition",
-    "missing": "a numbered physical dummy and plate-to-text production check",
+    "operation": "keep the figure of printing apart from the claims it carries",
+    "scope": "§0.6",
+    "missing": "Nothing at this paragraph: the claims it figures are at 2.6–2.11.",
     "depends_on": [],
     "revises": [
-      "0.5",
-      "0.7"
+      "0.6"
     ]
   },
   {
     "id": "TM-02",
     "target": "1.3",
-    "title": "From commands to a generative outline",
-    "kind": "historical-literary argument",
-    "note": "§1.2 supplies the command sequence. The developed argument is routed to #1839 §§5 and 7, rather than supplied by counting imperatives. The proposed middle is: those commissions and marked openings organize subsequent literary realization. Assess that bridge against rival explanations of the commands.",
+    "title": "An outline, not a summary: it commands its own realization",
+    "kind": "the author's ruling, with its argument",
+    "note": "1.3: a summary cannot hold what is not there yet; an outline can. Revelation is an outline: it closes the book and commands what comes after the book; it commands its own realization (Lee, 9 December 12:59). The innocent reading is stated in full at CR 5.19ak.",
     "sources": [
       [
         "vision",
-        "1.2.",
-        "textual premises as assembled in the edition"
+        "1.3. A summary cannot hold",
+        "the paragraph"
       ],
       [
-        "epistles",
-        "## 5. The genre",
-        "developed argument"
+        "custody-1211",
+        "| 5.19ak |",
+        "an outline, not a summary"
       ],
       [
-        "epistles",
-        "## 7. Without",
-        "comparative consequence"
+        "custody-1211",
+        "| 5.19dg |",
+        "the outline commands its realization"
       ]
     ],
-    "operation": "read writing commands as a commission of literary realization",
-    "scope": "the body of the Testament; not a date calculated from a verb",
-    "missing": "a comparative account of which constraints distinguish outline from retrospective synthesis",
+    "operation": "set the outline reading against the summary reading",
+    "scope": "§1.3",
+    "missing": "The outline is shown position by position at §§2–8; the paragraph names the reading.",
     "depends_on": [
       "TM-20"
     ],
     "revises": [
-      "1.5",
-      "8.1",
-      "9.9"
+      "1.3"
     ]
   },
   {
@@ -113,82 +120,60 @@
   {
     "id": "TM-04",
     "target": "3.3",
-    "title": "Philo's middle: quotation, reading, architecture",
-    "kind": "primary-text route",
-    "note": "Note 8 locates the Greek in Heres 216–227 and Moses II.103. Those locations support the account of Philo's lampstand. The next steps—taking that reading into Revelation and assigning Testament books to its positions—are separate edges, argued in #1758 and the present architecture. The present tranche checks the exact primary lines against the pinned native seat; printed-edition collation remains distinct.",
+    "title": "Philo walked it first: the seventh in the midst, the λόγος",
+    "kind": "a witness at its seat",
+    "note": "3.3: Philo, Her. 216–227: the holy lampstand has six branches, three on either side, and is itself the seventh in the middle, dividing and separating the threes; the seventh is the divine λόγος; it copies the seven planets with the sun in the fourth place, giving light to the three above and the three below; and Moses gave measures for the table and the altar of incense and none for the lampstand (227).",
     "sources": [
       [
         "vision",
-        "[^8]:",
-        "edition's exact primary loci"
-      ],
-      [
-        "vision",
-        "3.4.",
-        "architectural use"
+        "3.3. Philo walked it first",
+        "the paragraph"
       ],
       [
         "philo-heres",
         "Quis_rerum_divinarum_heres_sit 216\t",
-        "primary six-and-one arrangement"
+        "the seventh in the middle"
       ],
       [
         "philo-heres",
-        "Quis_rerum_divinarum_heres_sit 219\t",
-        "primary dividing Logos"
+        "τῶν ἑπτὰ πλανήτων χορείας",
+        "the planets"
       ],
       [
-        "midst",
-        "## 9. Philo:",
-        "developed comparison"
-      ],
-      [
-        "midst",
-        "16.7. The dependence, argued.",
-        "full source-dependence comparison and its residual"
+        "philo-heres",
+        "Quis_rerum_divinarum_heres_sit 227\t",
+        "no measure for the lampstand"
       ]
     ],
-    "operation": "carry a located textual interpretation into a structural model",
-    "scope": "Philo's interpretation and its proposed literary uptake",
-    "missing": "edition-qualified primary-seat links and the exact #1758 argumentative span",
+    "operation": "read Philo at the seat",
+    "scope": "§3.3",
+    "missing": "Nothing: the paragraph reports the witness.",
     "depends_on": [],
     "revises": [
-      "3.4",
-      "9.2",
-      "10.4"
+      "3.3"
     ]
   },
   {
     "id": "TM-05",
     "target": "3.8",
-    "title": "The inference that produces two fronts",
-    "kind": "architectural hypothesis",
-    "note": "The route joins three distinct objects: the Exodus/Philo sevenfold tree, Zechariah's tree-fed lampstand, and Revelation's two witnesses identified as two lampstands. The conclusion ‘two sevenfold fronts’ requires this composition of images. It is not an arithmetic result of merely observing two and seven. The source-defined model then yields twelve side branches and two shafts.",
+    "title": "Two fronts, two shafts: the two witnesses",
+    "kind": "the author's ruling with its reading",
+    "note": "3.8: the building has two fronts, each a lampstand of seven, three-one-three; the two shafts, each in the midst of its own six, are the two witnesses: the two olive trees become lampstands, standing beside the figure and feeding the lights from either side. The book gives the building two middles and names them (Lee, 9 December 12:25).",
     "sources": [
       [
         "vision",
-        "3.1.",
-        "sevenfold form"
+        "3.8. So the building has two fronts",
+        "the paragraph"
       ],
       [
-        "vision",
-        "3.5.",
-        "oil-bearing relation"
-      ],
-      [
-        "vision",
-        "3.6.",
-        "Revelation transformation"
-      ],
-      [
-        "vision",
-        "3.9.",
-        "conditional count"
+        "custody-1211",
+        "| 5.19ad |",
+        "the two shafts are the two witnesses"
       ]
     ],
-    "operation": "compose three iconographic relations into one architectural constraint",
-    "scope": "the proposed model",
-    "missing": "a discriminating comparison with alternative ways to compose the images",
+    "operation": "join the two lampstands of 11:4 to the two fronts",
+    "scope": "§3.8",
+    "missing": "Each shaft by its own card (3.10; 4.4; 5.5).",
     "depends_on": [
       "TM-35",
       "TM-04",
@@ -196,51 +181,38 @@
       "TM-39"
     ],
     "revises": [
-      "3.9",
-      "7.1",
-      "9.1"
+      "3.8"
     ]
   },
   {
     "id": "TM-06",
     "target": "4.1",
-    "title": "An attested ordering statement and its use",
-    "kind": "testimony and structural inference",
-    "note": "Note 11 holds the Latin, its edition and the seven-address order. The statement about following John's order is the textual witness; its bearing on the original organization of the corpus is the historical argument. Neither counting Paul's nine letters as seven addresses nor retaining the Muratorian order supplies a church-by-church alignment automatically.",
+    "title": "The oldest list: Paul follows John's order",
+    "kind": "a witness at its seat",
+    "note": "4.1: the Muratorian Fragment: the blessed apostle Paul, following the order of his predecessor John (sequens prodecessoris sui Iohannis ordine), writes by name to seven churches only, in this order: Corinthians, Ephesians, Philippians, Colossians, Galatians, Thessalonians, Romans; and John in the Apocalypse, though he writes to seven churches, speaks to all. ταῖς ἑπτὰ ἐκκλησίαις at Rev 1:4, 11.",
     "sources": [
       [
         "vision",
-        "[^11]:",
-        "Latin witness and reported rival construal"
+        "4.1. The oldest list of the books",
+        "the paragraph"
       ],
       [
-        "vision",
-        "4.2.",
-        "grouping rule"
+        "muratorian",
+        "apostolus paulus sequens prodecessoris sui",
+        "Paul follows John's order"
       ],
       [
-        "seven",
-        "## 3. Findings",
-        "separate assignment test"
-      ],
-      [
-        "ancestors",
-        "## IV.2",
-        "component/collection/corpus distinction"
-      ],
-      [
-        "ancestors",
-        "## IV.3",
-        "full ancient reception argument"
+        "macula",
+        "REV 1:4!",
+        "to the seven churches"
       ]
     ],
-    "operation": "group letters by destination; interpret a reported precedent",
-    "scope": "seven address groups in the cited list",
-    "missing": "exact primary-seat link and comparison of the architectural and universality readings",
+    "operation": "read the Fragment at its seat",
+    "scope": "§4.1",
+    "missing": "The OCR is damaged at nominatim; the continuous text is at ll. 3208–3214.",
     "depends_on": [],
     "revises": [
-      "4.3",
-      "9.3"
+      "4.1"
     ]
   },
   {
@@ -630,92 +602,111 @@
   {
     "id": "TM-14",
     "target": "A.3",
-    "title": "Two compositional dependency hypotheses",
-    "kind": "source-critical argument",
-    "note": "Notes 43–45 locate Theudas/Judas, the Egyptian/sicarii, and the Damascus escape in the proposed sources and receiving narrative. Register the witness comparisons first; put the claimed literary dependencies on explicit inferential edges. The date of Antiquities constrains Acts only on the dependency path. A.8 already states that condition.",
+    "title": "What Acts is made from: the Antiquities, the letters, Luke",
+    "kind": "sources read at their seats",
+    "note": "A.3: Gamaliel names Theudas and then, after him, Judas the Galilean (Acts 5:36–37), in the order of AJ 20.97–102, where Theudas rises under Fadus a decade after the scene and Judas's sons are crucified a few sentences later; Eusebius already set the passages side by side (HE II.11). The tribune's 'Egyptian who led the four thousand men of the sicarii' (21:38) joins the sicarii and the Egyptian, seven sections apart in BJ 2.254–263; σικάριος once in the New Testament. The Antiquities was finished in 93/94 (AJ 20.267). Paul's basket at Damascus (2 Cor 11:33) is told again at Acts 9:25.",
     "sources": [
       [
         "vision",
-        "[^43]:",
-        "Theudas/Judas comparison"
+        "A.3. **What the book is made from.**",
+        "the paragraph"
       ],
       [
-        "vision",
-        "[^44]:",
-        "Egyptian/sicarii comparison"
+        "eusebius",
+        "Ἐπεὶ δὲ πάλιν ὁ Λουκᾶς ἐν ταῖς Πράξεσιν",
+        "Eusebius sets Theudas beside Josephus"
       ],
       [
-        "vision",
-        "[^45]:",
-        "Pauline comparisons"
+        "josephus-bj",
+        "BJ 2.254\t",
+        "the sicarii"
       ],
       [
-        "vision",
-        "A.8.",
-        "conditional chronology"
+        "josephus-bj",
+        "BJ 2.261\t",
+        "the Egyptian"
+      ],
+      [
+        "macula",
+        "ACT 21:38!",
+        "the Egyptian of the sicarii"
+      ],
+      [
+        "macula",
+        "2CO 11:33!",
+        "the basket"
+      ],
+      [
+        "custody-1211",
+        "| 5.19ds |",
+        "the sources read"
       ]
     ],
-    "operation": "infer literary uptake from sequence, conjunction and transformed narrative detail",
-    "scope": "the named comparisons",
-    "missing": "primary-seat identities and explicit comparisons against shared-source or independent-tradition accounts",
+    "operation": "read each source at its seat beside its place in Acts",
+    "scope": "§A.3",
+    "missing": "The dependence is argued from the passages, as the ledger's Sources row says (CR 5.19dw).",
     "depends_on": [],
     "revises": [
-      "A.8",
-      "A.9"
+      "A.3"
     ]
   },
   {
     "id": "TM-15",
     "target": "A.5",
-    "title": "The attribution argument and its subsequent jurisdiction",
-    "kind": "reception and provenance argument",
-    "note": "Note 47 supplies the Irenaean passage used to identify the travelling narrator with Luke; note 48 supplies Tertullian's credential demand. The receiving uses establish a route of interpretation. Whether the attribution also preserves older independent testimony remains a separate question. The composition of Acts from letters is another edge, routed to A.3.",
+    "title": "How the maker's name was made: Irenaeus's reading",
+    "kind": "a witness at its seat",
+    "note": "A.5: Irenaeus, AH III.14.1: Luke was inseparable from Paul and his fellow worker, and shows it himself in the 'we' of Acts; then the letter, 'Luke alone is with me' (2 Tim 4:11); whence he shows that he was always joined to him and inseparable. The name is produced by reading Acts beside the letters; its premises are the letters it will then govern.",
     "sources": [
       [
         "vision",
-        "[^47]:",
-        "Irenaeus passage pointer"
+        "A.5. **How its maker",
+        "the paragraph"
       ],
       [
-        "vision",
-        "[^48]:",
-        "Tertullian and reported Cerdo evidence"
+        "irenaeus-harvey2",
+        "Lucas inseparabilis fuit a Paulo",
+        "AH III.14.1"
       ],
       [
-        "epistles",
-        "## 4. Where",
-        "developed reception/composition argument"
+        "irenaeus-harvey2",
+        "Lucas est mecum solus",
+        "2 Tim 4:11 quoted"
+      ],
+      [
+        "custody-1211",
+        "| 5.19dw |",
+        "scoped to the record"
       ]
     ],
-    "operation": "derive attribution, then use attribution to license an interpretive framework",
-    "scope": "the located arguments; not every stage of the attribution's prehistory",
-    "missing": "pin exact primary text spans and separately audit their interpretation",
+    "operation": "read the attribution at its seat",
+    "scope": "§A.5",
+    "missing": "Whether an older tradition stood behind the match, the record cannot say.",
     "depends_on": [],
     "revises": [
-      "A.6"
+      "A.5"
     ]
   },
   {
     "id": "TM-16",
     "target": "A.7",
-    "title": "The agent changes at the reception edge",
-    "kind": "documented reception use",
-    "note": "Note 49 identifies the forwarded dossier's Augustine, Bellarmine, Index, Calvin and Hutterite sources, and declares that the present edition did not inspect them at its seats. The agent transfer is the operation to examine. Keep documented invocation, policy adoption, material execution and measured consequence as separate outcomes.",
+    "title": "What the narrative was used to do: the agent changes",
+    "kind": "readings from the dossier",
+    "note": "A.7: the narrative was later made a warrant: in 408 Augustine, defending coercion, cites Saul struck blind and brought in (Ep. 93); Bellarmine, defending the burning of heretical books, cites Ephesus, where owners burned their own books (Acts 19:19); the 1758 Index sets the Ephesian burning on its frontispiece. Each time the agent changes as the passage is carried over: a divine act becomes a policy; owners burning their own books become authorities burning others'. The common purse is read as generosity by one commentator and as the rule of goods in common by a community.",
     "sources": [
       [
         "vision",
-        "[^49]:",
-        "declared indirect provenance and source list"
+        "A.7. **What it was used to do.**",
+        "the paragraph"
       ],
       [
-        "benefits",
-        "## 21. An audit",
-        "authority/allocation/beneficiary/control fields"
+        "macula",
+        "ACT 19:19!",
+        "the books burned at Ephesus"
       ]
     ],
-    "operation": "transfer a narrated action into a warrant for a receiving practice",
-    "scope": "named reception examples; no quantified share of historical harm",
-    "missing": "seat exact receiving passages/artifact and trace policy/action where claimed",
+    "operation": "read the change of agent at each use",
+    "scope": "§A.7",
+    "missing": "All but Acts 19:19 are from the dossier, none read at a seat (n. 49 says so).",
     "depends_on": [],
     "revises": [
       "A.7"
@@ -782,29 +773,39 @@
   {
     "id": "TM-18",
     "target": "13.3",
-    "title": "Membership, position and ecclesiastical standing",
-    "kind": "editorial specification and institutional claims",
-    "note": "The coda distinguishes physical location, canonical standing, edition approval and liturgical use. Notes 40–41 route the traditions and rules surveyed, with their reading limits. Treat a permissible arrangement, an approved edition and an authorized liturgical use as different outcomes. Thomas/Acts are explicit editorial decisions even where a church retains its own canon.",
+    "title": "Two acts more than reordering: Thomas in, Acts out",
+    "kind": "the author's rulings, with the cards they stand on",
+    "note": "13.3: most of Testament is only a reordering: the centre moved back to the middle, and the row was never fixed to begin with. Two acts are more than reordering: Thomas goes into the spine; Acts goes out of the volume into the field. Those change who is in the book, not where they stand.",
     "sources": [
       [
         "vision",
-        "## Coda:",
-        "four separate decisions"
+        "13.3. Most of it is only a reordering",
+        "the paragraph"
       ],
       [
-        "vision",
-        "[^40]:",
-        "tradition-specific pointers"
+        "custody-1211",
+        "| 5.8 |",
+        "Thomas"
       ],
       [
-        "vision",
-        "[^41]:",
-        "approval provisions and unexamined traditions"
+        "custody-1211",
+        "| 5.14 |",
+        "the garment and the son"
+      ],
+      [
+        "custody-1211",
+        "| 5.19do |",
+        "Acts to the field"
+      ],
+      [
+        "custody-1211",
+        "| 5.19dr |",
+        "membership"
       ]
     ],
-    "operation": "change physical arrangement while declaring membership/standing separately",
-    "scope": "proposed edition and the specified institutional rules",
-    "missing": "exact official-source links and review of the unsurveyed traditions",
+    "operation": "keep reordering and membership apart",
+    "scope": "§13.3",
+    "missing": "The two acts stand on 2.6–2.11 (Thomas) and the Appendix (Acts).",
     "depends_on": [],
     "revises": [
       "13.3"
@@ -813,24 +814,29 @@
   {
     "id": "TM-19",
     "target": "1.1",
-    "title": "The received account has several distinct claims",
-    "kind": "located textual grounds and comparative inference",
-    "note": "Separate final canonical position, late composition, historicity of addressees and direction of borrowing. #1735 II and IV locate different grounds for these. Frankfurter, discussed at IV.2, rejects a literal seven-message circulation account while retaining Pauline priority; the paragraph is a reconstruction of a received account, not an inventory of unanimous beliefs.",
+    "title": "The received account, stated first and in full",
+    "kind": "the received reading, as the vision states it",
+    "note": "1.1 states the received reading in full: Revelation the last book and among the last written; a prophet on Patmos late in the first century gathering the prophets' images and the churches' faith into one vision of the end; seven letters to real congregations; lampstands, creatures, elders and city as symbols; its place at the end matching its subject; whatever it shares with the letters and Gospels taken from them or from a tradition they drew on; a summary comes last. The account in full is #1839 §0.",
     "sources": [
       [
-        "ancestors",
-        "## II.1",
-        "chronological grounds"
+        "vision",
+        "1.1. Received, Revelation is the last book",
+        "the paragraph"
       ],
       [
         "ancestors",
-        "## IV.2",
-        "a distinct late-Revelation account"
+        "## II.1 Revelation: Early Is Not Yet First",
+        "the date and its grounds"
+      ],
+      [
+        "epistles",
+        "## 0. The standing account, stated first and in full",
+        "the account in full"
       ]
     ],
-    "operation": "separate claims and evidentiary clocks",
-    "scope": "the named text, cohort or model; see the linked inference",
-    "missing": "compare the named received reconstructions individually",
+    "operation": "state the received account in full before the vision",
+    "scope": "§1.1",
+    "missing": "Nothing: the paragraph is the received account; its grounds are coded in §R.",
     "depends_on": [],
     "revises": [
       "1.1"
@@ -839,24 +845,44 @@
   {
     "id": "TM-20",
     "target": "1.2",
-    "title": "The writing commands, in their Greek addresses",
-    "kind": "located textual grounds and comparative inference",
-    "note": "The primary-check file extracts the seven cited verses from the complete MACULA seat. This establishes what the edition contains and where the commands occur. The shift from these commands to a commission of further books is made at §1.3 and in #1839 §5.3.",
+    "title": "The book's instructions for its own writing",
+    "kind": "the book's commands, read in its Greek",
+    "note": "1.2: the book orders its own writing: write in a book and send to the seven (1:11); write what you saw, what is, and what is about to come after these (1:19); seal what the seven thunders said, do not write it (10:4); you must prophesy again over many peoples, nations, tongues and kings (10:11); do not seal the words of this book (22:10); add nothing, take nothing away (22:18–19).",
     "sources": [
+      [
+        "vision",
+        "1.2. Now read the book's own instructions",
+        "the paragraph"
+      ],
       [
         "macula",
         "REV 1:11!",
-        "primary verse entry"
+        "write and send"
       ],
       [
-        "epistles",
-        "## 5. The genre",
-        "commission argument"
+        "macula",
+        "REV 1:19!",
+        "what is about to come"
+      ],
+      [
+        "macula",
+        "REV 10:4!",
+        "the thunders sealed"
+      ],
+      [
+        "macula",
+        "REV 10:11!",
+        "prophesy again"
+      ],
+      [
+        "macula",
+        "REV 22:10!",
+        "do not seal"
       ]
     ],
-    "operation": "locate commands before interpreting their object",
-    "scope": "the named text, cohort or model; see the linked inference",
-    "missing": "evaluate the generative and retrospective readings of the command sequence",
+    "operation": "read each command at its verse",
+    "scope": "§1.2",
+    "missing": "Nothing beyond the verses.",
     "depends_on": [],
     "revises": [
       "1.2"
@@ -865,29 +891,39 @@
   {
     "id": "TM-21",
     "target": "1.4",
-    "title": "Numbers, relations and candidate occupants",
-    "kind": "located textual grounds and comparative inference",
-    "note": "The quoted furniture comes from several scenes, not one floor plan. Primary extraction includes Revelation 4:6 and 5:6; the remaining addresses are explicit in the paragraph. Each proposed identification must preserve its scene before the figures are composed into a library model.",
+    "title": "The positions the book draws",
+    "kind": "the book's figures, read as positions",
+    "note": "1.4: read as an outline, the book draws a building: the figure in the midst of seven lampstands; seven stars in a right hand; four creatures in the midst of the throne and around it; a Lamb in the midst with seven horns and seven eyes, sent out; two witnesses who are two olive trees and two lampstands; a city foursquare, three gates to a side, on twelve foundations. These are positions; positions want occupants.",
     "sources": [
       [
+        "vision",
+        "1.4. Read as an outline",
+        "the paragraph"
+      ],
+      [
         "macula",
-        "REV 4:6!",
-        "throne scene"
+        "REV 1:12!",
+        "the lampstands"
       ],
       [
         "macula",
         "REV 5:6!",
-        "Lamb and seven eyes"
+        "the Lamb in the midst"
       ],
       [
-        "vision",
-        "3.8.",
-        "composition into fronts"
+        "macula",
+        "REV 11:4!",
+        "the olive trees and lampstands"
+      ],
+      [
+        "macula",
+        "REV 21:16!",
+        "the city foursquare"
       ]
     ],
-    "operation": "join scene-qualified relations",
-    "scope": "the named text, cohort or model; see the linked inference",
-    "missing": "specify which relations stay invariant across scenes",
+    "operation": "read the book's figures as positions",
+    "scope": "§1.4",
+    "missing": "Occupants are argued position by position (§§2–8).",
     "depends_on": [],
     "revises": [
       "1.4"
@@ -896,34 +932,24 @@
   {
     "id": "TM-22",
     "target": "1.5",
-    "title": "Book occupancy is a model assignment",
-    "kind": "located textual grounds and comparative inference",
-    "note": "Follow each occupant to its own case: Thomas (§2.8), western addresses (§4), eastern names (§5), Gospels (§6). The statement about every position reports the coverage of this reading; an exhaustive historical occupancy claim would need the position inventory and competing assignments.",
+    "title": "Every position read is filled by a book",
+    "kind": "the author's ruling, standing on the frame rows",
+    "note": "1.5: every position read so far is filled by a book: a letter, a sayings collection, a told life. The book commissions its own completion, and its completion is a library (Lee, 9 December 12:47).",
     "sources": [
       [
         "vision",
-        "2.8.",
-        "Thomas route"
+        "1.5. Every position I have read",
+        "the paragraph"
       ],
       [
-        "vision",
-        "4.1.",
-        "western route"
-      ],
-      [
-        "vision",
-        "5.1.",
-        "eastern route"
-      ],
-      [
-        "vision",
-        "6.1.",
-        "Gospel route"
+        "custody-1211",
+        "| 5.19aj |",
+        "positions turn out books"
       ]
     ],
-    "operation": "assign books to declared positions",
-    "scope": "the named text, cohort or model; see the linked inference",
-    "missing": "maintain a position-to-candidate ledger including unfilled positions",
+    "operation": "list the positions read and their occupants",
+    "scope": "§1.5",
+    "missing": "The foundations' names are open (7.4).",
     "depends_on": [],
     "revises": [
       "1.5"
@@ -932,29 +958,24 @@
   {
     "id": "TM-23",
     "target": "1.6",
-    "title": "Open grammar and historical interruption",
-    "kind": "located textual grounds and comparative inference",
-    "note": "Three propositions need separate routes: generative continuation, historical loss, and deliberate exclusion. §§5.10–5.11 and their notes supply different kinds of absence and canonical testimony. §8 extends the grammar. None should be used as a substitute for the others.",
+    "title": "Open and closed at once",
+    "kind": "the author's ruling",
+    "note": "1.6: the library was meant to be open and closed at once: bounded in its architecture, open in what the architecture could still generate; some branches grew further, some diverged, some were lost, some were cut (Lee, 9 December 12:22–12:25).",
     "sources": [
       [
         "vision",
-        "5.10.",
-        "absence types"
+        "1.6. The library was meant",
+        "the paragraph"
       ],
       [
-        "vision",
-        "5.11.",
-        "canonical testimony"
-      ],
-      [
-        "vision",
-        "8.2.",
-        "extended generation"
+        "custody-1211",
+        "| 5.19ac |",
+        "the open-closed canon"
       ]
     ],
-    "operation": "separate generativity, loss and exclusion",
-    "scope": "the named text, cohort or model; see the linked inference",
-    "missing": "trace each claimed cutting or loss to a witness and date",
+    "operation": "state the condition",
+    "scope": "§1.6",
+    "missing": "Nothing beyond 8.5 (Philo's lampstand) and §10 (the cuts).",
     "depends_on": [],
     "revises": [
       "1.6"
@@ -963,24 +984,24 @@
   {
     "id": "TM-24",
     "target": "1.7",
-    "title": "A placement history and a reading effect",
-    "kind": "located textual grounds and comparative inference",
-    "note": "§10.12 and note 35 locate nonuniform manuscript/list arrangements. The further claim that final placement prevented recognition is a reception claim: it needs receiving interpretations and their dependencies. Canonical position and composition date remain separate objects.",
+    "title": "The order turned: the building read as a row",
+    "kind": "a reading whose evidence is at 10.12",
+    "note": "1.7: then the order was turned: the lists set the book that draws the building at the end, and their readers read the building as a row. The evidence is at 10.12: the lists and codices, which do not agree on the order.",
     "sources": [
       [
         "vision",
-        "10.12.",
-        "arrangement witnesses"
+        "1.7. Then the order was turned",
+        "the paragraph"
       ],
       [
-        "cpi",
-        "11.1.11",
-        "construal and chronological entitlement"
+        "muratorian",
+        "Laudecenses alia ad alexandrinos Pauli no",
+        "a list"
       ]
     ],
-    "operation": "trace placement and subsequent explanatory use",
-    "scope": "the named text, cohort or model; see the linked inference",
-    "missing": "locate named readers whose inferences depend on final placement",
+    "operation": "point to the lists and codices",
+    "scope": "§1.7",
+    "missing": "The evidence is at 10.12 (TM-95).",
     "depends_on": [],
     "revises": [
       "1.7"
@@ -989,24 +1010,29 @@
   {
     "id": "TM-25",
     "target": "2.1",
-    "title": "Hearing, turning, seeing",
-    "kind": "located textual grounds and comparative inference",
-    "note": "The Greek sequence at Revelation 1:12–13 is directly locatable. It warrants the narrated act and relation of the figure to lampstands. Identifying the figure with a book is a further reading at §2.6, not something introduced by the source transcription.",
+    "title": "A voice seen; the lampstands; one in the midst",
+    "kind": "the book's scene, read in its Greek",
+    "note": "2.1: the seer hears a voice behind, loud as a trumpet, and turns to see it: a voice, seen. What is seen is seven golden lampstands and, in their midst, one like a son of man, clothed to the feet (1:12–13).",
     "sources": [
+      [
+        "vision",
+        "2.1. The seer hears a voice",
+        "the paragraph"
+      ],
       [
         "macula",
         "REV 1:12!",
-        "turn to see the voice"
+        "turned to see the voice"
       ],
       [
         "macula",
         "REV 1:13!",
-        "figure in the midst"
+        "in the midst of the lampstands"
       ]
     ],
-    "operation": "preserve the narrative sequence and spatial relation",
-    "scope": "the named text, cohort or model; see the linked inference",
-    "missing": "compare the proposed book identification with other identifications",
+    "operation": "read the scene at its verses",
+    "scope": "§2.1",
+    "missing": "Nothing beyond the verses.",
     "depends_on": [],
     "revises": [
       "2.1"
@@ -1015,29 +1041,34 @@
   {
     "id": "TM-26",
     "target": "2.2",
-    "title": "The robe: counted word, located antecedents",
-    "kind": "located textual grounds and comparative inference",
-    "note": "The complete-NT lemma census returns one ποδήρης token, Revelation 1:13. Note 5 locates the Septuagint and Barnabas comparisons; #1758 17.1o–p gathers their argumentative role. This new check verifies the NT count, not every comparative citation or its direction.",
+    "title": "The robe: ποδήρη once in the New Testament",
+    "kind": "a counted word with its antecedents and a reader",
+    "note": "2.2: ποδήρη stands once in the New Testament (Rev 1:13), in the midst of the lampstands. It is the priest's long robe (Exod 28:4; Zech 3:4; Ezek 9:2). Barnabas sees the pierced one 'on that day' wearing the scarlet ποδήρη (7.9). The robe is how the centre is recognized.",
     "sources": [
+      [
+        "vision",
+        "2.2. Hold the word for the robe",
+        "the paragraph"
+      ],
       [
         "macula",
         "REV 1:13!",
-        "NT occurrence"
+        "the robe"
       ],
       [
-        "vision",
-        "[^5]:",
-        "LXX and Barnabas loci"
+        "lxx-exodus",
+        "Ἔξοδος 28:4\t",
+        "the priest's robe"
       ],
       [
-        "midst",
-        "## 17.",
-        "assembled relations and limits"
+        "barnabas",
+        "τὸν ποδήρη ἔχοντα τὸν κόκκινον",
+        "Barnabas 7.9"
       ]
     ],
-    "operation": "count a lemma and compare the located configuration",
-    "scope": "the named text, cohort or model; see the linked inference",
-    "missing": "independently inspect the LXX/Barnabas witnesses and the combined configuration",
+    "operation": "count the word and read its antecedents and its reader",
+    "scope": "§2.2",
+    "missing": "Barnabas's date is §R15's.",
     "depends_on": [],
     "revises": [
       "2.2"
@@ -1046,24 +1077,24 @@
   {
     "id": "TM-27",
     "target": "2.3",
-    "title": "The book gives an identification",
-    "kind": "located textual grounds and comparative inference",
-    "note": "Revelation 1:20 explicitly identifies lampstands and churches; 2:1 places the figure walking among them. Preserve that stated identification before adding any correspondence to letters or collections.",
+    "title": "The book gives the identification: the lampstands are the churches",
+    "kind": "the book reading its own furniture",
+    "note": "2.3: the book reads its own furniture: the seven lampstands are the seven churches (1:20); the figure walks among them (2:1).",
     "sources": [
       [
-        "macula",
-        "REV 1:20!",
-        "explicit identification"
+        "vision",
+        "2.3. The book reads its own furniture",
+        "the paragraph"
       ],
       [
         "macula",
-        "REV 2:1!",
-        "walking relation"
+        "REV 1:20!",
+        "the lampstands are the churches"
       ]
     ],
-    "operation": "distinguish explicit source interpretation from its extension",
-    "scope": "the named text, cohort or model; see the linked inference",
-    "missing": "locate the bridge from churches to book/letter positions",
+    "operation": "read the identification at its verse",
+    "scope": "§2.3",
+    "missing": "Nothing beyond the verses.",
     "depends_on": [],
     "revises": [
       "2.3"
@@ -1072,24 +1103,29 @@
   {
     "id": "TM-28",
     "target": "2.4",
-    "title": "Sent eyes, spirits and the apostolic reading",
-    "kind": "located textual grounds and comparative inference",
-    "note": "The extracted Revelation 5:6 retains eyes, spirits and ἀπεσταλμένοι in one verse. Its relation to apostolic sending is a reading of that configuration; the further connection to letters needs the commission argument in #1758 §15. A shared root alone would not establish epistolary production.",
+    "title": "The Lamb's seven, sent: ἀπεσταλμένοι",
+    "kind": "a reading with a count",
+    "note": "2.4: four living creatures in the midst of the throne and around it (4:6); then both at once on one figure: a Lamb in the midst, with seven horns and seven eyes, the seven spirits of God, sent out into all the earth (5:6). ἀπεσταλμένοι: the seven go out the way apostles go out; what apostles carry into the earth is letters (the vision's reading).",
     "sources": [
+      [
+        "vision",
+        "2.4. Go up through the open door",
+        "the paragraph"
+      ],
+      [
+        "macula",
+        "REV 4:6!",
+        "the four in the midst and around"
+      ],
       [
         "macula",
         "REV 5:6!",
-        "word and immediate syntax"
-      ],
-      [
-        "midst",
-        "## 15. The commission",
-        "developed sending/writing argument"
+        "the Lamb, the seven, sent"
       ]
     ],
-    "operation": "interpret a sending relation in its full configuration",
-    "scope": "the named text, cohort or model; see the linked inference",
-    "missing": "inspect the commission argument and the role of letters in it",
+    "operation": "read the participle and count it",
+    "scope": "§2.4",
+    "missing": "\"What apostles carry into the earth is letters\" is the vision's reading.",
     "depends_on": [],
     "revises": [
       "2.4"
@@ -1098,29 +1134,24 @@
   {
     "id": "TM-29",
     "target": "2.5",
-    "title": "The synopsis keeps three relations apart",
-    "kind": "located textual grounds and comparative inference",
-    "note": "This paragraph condenses §§2.1–2.4. The seven around the figure, four around the throne and seven sent are not three independent historical witnesses. They are three relationships in one composition, and their joint bearing needs an explicit model.",
+    "title": "The centre: seven around, four around, the seven sent",
+    "kind": "a synopsis of the centre",
+    "note": "2.5: the centre is a figure with seven around it, a figure with four around it, and the seven sent. The synopsis keeps three relations apart: the seven around (1:13), the four around (4:6), the seven sent (5:6).",
     "sources": [
       [
         "vision",
-        "2.1.",
-        "figure and seven"
+        "2.5. That is the centre",
+        "the paragraph"
       ],
       [
-        "macula",
-        "REV 4:6!",
-        "throne and four"
-      ],
-      [
-        "macula",
-        "REV 5:6!",
-        "seven sent"
+        "custody-1211",
+        "| 5.12 |",
+        "both at once, on one figure"
       ]
     ],
-    "operation": "summarize relations without inflating independent origins",
-    "scope": "the named text, cohort or model; see the linked inference",
-    "missing": "state the joint constraint that the three relations impose",
+    "operation": "keep the three relations of the centre apart",
+    "scope": "§2.5",
+    "missing": "Nothing beyond 2.1–2.4.",
     "depends_on": [
       "TM-25",
       "TM-27",
@@ -1340,24 +1371,34 @@
   {
     "id": "TM-35",
     "target": "3.1",
-    "title": "The sevenfold object before the Testament model",
-    "kind": "located textual grounds and comparative inference",
-    "note": "Note 7 locates the Exodus description and its versification. Heres 216 explicitly describes six branches, three each side, and the seventh in the middle. Those are primary grounds for the shape; which Testament books occupy it is another step.",
+    "title": "Moses' pattern: one shaft, six branches",
+    "kind": "the figure read in its text",
+    "note": "3.1: Moses is shown the lampstand on the mountain and told to make it by the pattern: one shaft (καυλός) of beaten gold from the base; six branches from its sides, three from one side and three from the other; a cup and a lamp on each; the shaft carries a lamp of its own (Exod 25:31–32; Swete 25:30–31).",
     "sources": [
       [
         "vision",
-        "[^7]:",
-        "Exodus locus and edition"
+        "3.1. Moses is shown the lampstand",
+        "the paragraph"
       ],
       [
-        "philo-heres",
-        "Quis_rerum_divinarum_heres_sit 216\t",
-        "explicit Greek arrangement"
+        "lxx-exodus",
+        "Ἔξοδος 25:30\t",
+        "the shaft"
+      ],
+      [
+        "lxx-exodus",
+        "Ἔξοδος 25:31\t",
+        "the six branches"
+      ],
+      [
+        "custody-1211",
+        "| 5.19a |",
+        "the καυλός"
       ]
     ],
-    "operation": "recover a specified object before mapping it",
-    "scope": "the named text, cohort or model; see the linked inference",
-    "missing": "inspect the Exodus witness independently of its quotation in Philo",
+    "operation": "read the pattern at its verses",
+    "scope": "§3.1",
+    "missing": "Nothing beyond the verses.",
     "depends_on": [],
     "revises": [
       "3.1"
@@ -1366,24 +1407,24 @@
   {
     "id": "TM-36",
     "target": "3.2",
-    "title": "Seven includes its middle",
-    "kind": "located textual grounds and comparative inference",
-    "note": "Heres 216, 219–221 distinguishes the six lateral parts from their seventh dividing middle. The count of seven is conditional on that object definition, which the proposed corpus mapping adopts. It is not seven side branches plus an eighth centre.",
+    "title": "Seven lamps, the middle one of them",
+    "kind": "a count from the figure",
+    "note": "3.2: count the lamps: seven. Not seven in a row: a tree, and the middle lamp is one of the seven, standing in the midst of its own branches.",
     "sources": [
       [
-        "philo-heres",
-        "Quis_rerum_divinarum_heres_sit 219\t",
-        "six divided by seventh"
+        "vision",
+        "3.2. Count the lamps",
+        "the paragraph"
       ],
       [
-        "philo-heres",
-        "Quis_rerum_divinarum_heres_sit 220\t",
-        "lamps, buds and branches distinguished"
+        "lxx-exodus",
+        "Ἔξοδος 25:31\t",
+        "the branches"
       ]
     ],
-    "operation": "keep membership and position consistent",
-    "scope": "the named text, cohort or model; see the linked inference",
-    "missing": "verify each architectural depiction uses the same seven-part definition",
+    "operation": "count the lamps with the shaft among them",
+    "scope": "§3.2",
+    "missing": "Nothing beyond the count.",
     "depends_on": [
       "TM-35"
     ],
@@ -1394,24 +1435,29 @@
   {
     "id": "TM-37",
     "target": "3.4",
-    "title": "The first model constraint has a source",
-    "kind": "located textual grounds and comparative inference",
-    "note": "Heres 219 and 225 supply the dividing seventh Logos; #1758 §9 separates the lampstand, planetary and soul correspondences. The architecture adopts that reading as a constraint on its fronts. Adoption is explicit and open to comparative testing.",
+    "title": "The first law: each front is three, one, three",
+    "kind": "a model law with its source",
+    "note": "3.4: the first law of the building: each front is three, one, three, a shaft in the midst of its own branches, the λόγος dividing the threes. A branch is one of the six; a shaft is the seventh, in the middle (Lee, 9 December 11:22, the καυλός).",
     "sources": [
       [
-        "philo-heres",
-        "Quis_rerum_divinarum_heres_sit 225\t",
-        "dividing Logos"
+        "vision",
+        "3.4. That is the first law",
+        "the paragraph"
       ],
       [
-        "midst",
-        "## 9. Philo:",
-        "three related sevens"
+        "custody-1211",
+        "| 5.19a |",
+        "the καυλός"
+      ],
+      [
+        "philo-heres",
+        "Quis_rerum_divinarum_heres_sit 216\t",
+        "Philo's three, one, three"
       ]
     ],
-    "operation": "declare an inherited structural constraint",
-    "scope": "the named text, cohort or model; see the linked inference",
-    "missing": "test front assignments under the same constraint and rival constraints",
+    "operation": "apply the figure, read through Philo, as the model's law",
+    "scope": "§3.4",
+    "missing": "The law stands by what it explains on each front (§§4–5).",
     "depends_on": [
       "TM-04"
     ],
@@ -1422,24 +1468,29 @@
   {
     "id": "TM-38",
     "target": "3.5",
-    "title": "Oil follows a specified relation",
-    "kind": "located textual grounds and comparative inference",
-    "note": "Note 9 gives Zechariah 4 and the Greek branches/spouts passage. The reader follows trees, branches, spouts, bowl and lamps; Talos must retain these distinct roles when the image becomes two fronts. This build retains the note route; it has not re-collated Zechariah.",
+    "title": "Zechariah: the two olive trees and the oil",
+    "kind": "a text read at its seat",
+    "note": "3.5: Zechariah's lampstand of gold, with a bowl and seven lamps, and two olive trees beside it; the prophet asks twice, the second time about the two branches beside the golden spouts that pour. The oil comes off the trees, along the branches, through the spouts, into the bowl, to the lamps; the lampstand burns because the trees feed it. These are the two sons of the oil who stand beside the lord of all the earth (Zech 4:2–3, 11–14, Swete).",
     "sources": [
       [
         "vision",
-        "[^9]:",
-        "Zechariah witness and verse mapping"
+        "3.5. Now Zechariah",
+        "the paragraph"
       ],
       [
-        "vision",
-        "3.6.",
-        "receiving transformation"
+        "custody-1211",
+        "| 5.19ad |",
+        "the olive trees"
+      ],
+      [
+        "custody-1211",
+        "| 5.16 |",
+        "the reader's addition verified"
       ]
     ],
-    "operation": "preserve the supply relation and its role holders",
-    "scope": "the named text, cohort or model; see the linked inference",
-    "missing": "pin and inspect the primary Zechariah edition",
+    "operation": "follow the oil through Zechariah's figure",
+    "scope": "§3.5",
+    "missing": "Nothing beyond the text.",
     "depends_on": [],
     "revises": [
       "3.5"
@@ -1448,29 +1499,24 @@
   {
     "id": "TM-39",
     "target": "3.6",
-    "title": "Trees become lampstands",
-    "kind": "located textual grounds and comparative inference",
-    "note": "The MACULA census locates Revelation 11:4, and note 9 locates its Zechariah counterpart. #1758 17.1k separately records the one-stand/seven-lamps to seven-stands change discussed by earlier scholars. These transformations must remain distinct rather than being merged as one count.",
+    "title": "Revelation makes the trees lampstands",
+    "kind": "a comparison at the seat",
+    "note": "3.6: Revelation takes the trees and makes them lamps: my two witnesses will prophesy; these are the two olive trees and the two lampstands that stand before the lord of the earth (11:3–4). It carries Zechariah's last line over nearly word for word (Zech 4:14) and changes one thing: the trees are lampstands now.",
     "sources": [
+      [
+        "vision",
+        "3.6. Revelation takes the trees",
+        "the paragraph"
+      ],
       [
         "macula",
         "REV 11:4!",
-        "receiving identification"
-      ],
-      [
-        "vision",
-        "[^9]:",
-        "Zechariah counterpart"
-      ],
-      [
-        "midst",
-        "## 17.",
-        "recorded change and interpretive boundaries"
+        "the trees and the lampstands"
       ]
     ],
-    "operation": "identify what the receiving text changes",
-    "scope": "the named text, cohort or model; see the linked inference",
-    "missing": "inspect each side of the two transformations at its own native address",
+    "operation": "compare Rev 11:4 with Zech 4:14",
+    "scope": "§3.6",
+    "missing": "Nothing beyond the comparison.",
     "depends_on": [],
     "revises": [
       "3.6"
@@ -1479,24 +1525,24 @@
   {
     "id": "TM-40",
     "target": "3.7",
-    "title": "The lexical inventory is bounded and reproducible",
-    "kind": "located textual grounds and comparative inference",
-    "note": "The complete Revelation lemma query returns seven λυχνία tokens across six verse addresses, including two tokens in 1:20. The three λύχνος tokens are separately returned. This supports the word inventory in note 10; it does not count every possible lamp-related image or decide which books the stands figure.",
+    "title": "Seven lampstands, then two, and no third kind",
+    "kind": "a bounded count",
+    "note": "3.7: λυχνία seven times in Revelation: 1:12, 13, 20 (twice); 2:1, 5 for the seven, and 11:4 for the two. Elsewhere in the New Testament five times: the lamp sayings (Matt 5:15; Mark 4:21; Luke 8:16; 11:33) and the sanctuary (Heb 9:2). λύχνος, the lamp, is another word (Rev 18:23; 21:23; 22:5).",
     "sources": [
       [
-        "macula",
-        "REV 1:12!",
-        "first lampstand occurrence"
+        "vision",
+        "3.7. Revelation has seven lampstands",
+        "the paragraph"
       ],
       [
-        "vision",
-        "[^10]:",
-        "edition inventory"
+        "macula",
+        "REV 11:4!",
+        "the two"
       ]
     ],
-    "operation": "count source annotations with distinct lemmas",
-    "scope": "the named text, cohort or model; see the linked inference",
-    "missing": "compare figurative uses without promoting a lemma count into a semantic total",
+    "operation": "count λυχνία in Nestle 1904",
+    "scope": "§3.7",
+    "missing": "Nothing beyond the count.",
     "depends_on": [],
     "revises": [
       "3.7"
@@ -1505,29 +1551,24 @@
   {
     "id": "TM-41",
     "target": "3.9",
-    "title": "Twelve branches is a conditional derivation",
-    "kind": "located textual grounds and comparative inference",
-    "note": "Given two fronts, each with six lateral branches and one shaft, the model yields twelve lateral branches and two shafts. The arithmetic is exact. Its historical bearing depends on the independently argued two-front and sevenfold-object premises.",
+    "title": "Two fronts: twelve branches and two shafts",
+    "kind": "a count",
+    "note": "3.9: each front is 3 + 1 + 3; two fronts are twelve branches and two shafts; the twelve comes back at §7.",
     "sources": [
       [
         "vision",
-        "3.4.",
-        "object definition"
+        "3.9. Count it.",
+        "the paragraph"
       ],
       [
-        "vision",
-        "3.8.",
-        "two-front premise"
-      ],
-      [
-        "vision",
-        "7.1.",
-        "later use of the count"
+        "custody-1211",
+        "| 5.19aj |",
+        "the twelve"
       ]
     ],
-    "operation": "derive a count from explicit premises",
-    "scope": "the named text, cohort or model; see the linked inference",
-    "missing": "compare whether rival models explain the same numerical relations with fewer unsupported constraints",
+    "operation": "count",
+    "scope": "§3.9",
+    "missing": "Nothing beyond the count.",
     "depends_on": [
       "TM-37",
       "TM-05"
@@ -1539,29 +1580,34 @@
   {
     "id": "TM-42",
     "target": "3.10",
-    "title": "Two placements, two arguments",
-    "kind": "located textual grounds and comparative inference",
-    "note": "The western shaft follows the fourth address in the Muratorian order (§4.3) and the Colossians relations (§4.4). The eastern shaft follows a different argument (§5.5), with alternatives kept in §12. The two placements must not be treated as identically grounded.",
+    "title": "The western shaft Colossae, the eastern Hebrews",
+    "kind": "two placements, two arguments",
+    "note": "3.10: the western shaft is Colossae (§4), the eastern Hebrews (§5). FRAME-01 (200 permutations): of nine Pauline letters, Colossians alone has its frame drawn to the church letters' frames (1.63, p < 0.005); assignment from frames alone gives Colossae–Laodicea. The east's shaft is open between Hebrews and 1 John (CR 5.19f).",
     "sources": [
       [
         "vision",
-        "4.3.",
-        "ordinal western placement"
+        "3.10. The western shaft is Colossae",
+        "the paragraph"
       ],
       [
-        "vision",
-        "4.4.",
-        "Colossians relations"
+        "custody-1211",
+        "| 5.19b |",
+        "Colossae"
       ],
       [
-        "vision",
-        "5.5.",
-        "Hebrews placement"
+        "custody-1211",
+        "| 5.19ae |",
+        "Hebrews"
+      ],
+      [
+        "paul-trace",
+        "### What Colossians shows",
+        "Colossians read against Revelation whole"
       ]
     ],
-    "operation": "keep ordinal and inferred placements distinct",
-    "scope": "the named text, cohort or model; see the linked inference",
-    "missing": "run the declared alternative eastern placements",
+    "operation": "keep the two placements and their two arguments apart",
+    "scope": "§3.10",
+    "missing": "The east's shaft is open (Hebrews, or 1 John).",
     "depends_on": [
       "TM-45",
       "TM-46",
@@ -1574,29 +1620,24 @@
   {
     "id": "TM-43",
     "target": "3.11",
-    "title": "Narrated death and a proposed custody reading",
-    "kind": "located textual grounds and comparative inference",
-    "note": "The witnesses narrative is at Revelation 11:7–11; the reading of displaced middles depends on the Hebrews and Laodicea cases. Talos should distinguish the event narrated inside Revelation from the later custody events offered as its realization.",
+    "title": "The witnesses killed and left in the street: the middles of both fronts",
+    "kind": "a reading of the narrated death",
+    "note": "3.11: the witnesses are killed, lie three and a half days in the street of the great city, and stand up again (11:7–11). The two shafts are the books that carry no name of their own or point past their own: Hebrews, with no sender; Colossae, which sends its readers to a letter no one has. Killed and left in the street is a fair account of what happened to the middles of both fronts.",
     "sources": [
+      [
+        "vision",
+        "3.11. The witnesses are killed",
+        "the paragraph"
+      ],
       [
         "macula",
         "REV 11:7!",
-        "narrative entry"
-      ],
-      [
-        "vision",
-        "5.6.",
-        "Hebrews attribution history"
-      ],
-      [
-        "vision",
-        "4.4.",
-        "Laodicea relation"
+        "the beast makes war on them"
       ]
     ],
-    "operation": "interpret narrated action through a separately documented custody history",
-    "scope": "the named text, cohort or model; see the linked inference",
-    "missing": "locate dates and receiving acts for the claimed deaths/displacements",
+    "operation": "read the narrated death beside the custody of the two middles",
+    "scope": "§3.11",
+    "missing": "The reading is the vision's own, on 11:7–11 and 3.10.",
     "depends_on": [],
     "revises": [
       "3.11"
@@ -1605,24 +1646,34 @@
   {
     "id": "TM-44",
     "target": "4.2",
-    "title": "Seven addresses, nine letters, private letters outside",
-    "kind": "located textual grounds and comparative inference",
-    "note": "The declared western cohort contains nine letter books grouped into seven destinations. The name check uses that cohort, not all Pauline titles. #1735 IV.2–IV.3 separates component letters, collection, stabilized order and seven-church corpus.",
+    "title": "Counted by name: two letters to one place are one branch",
+    "kind": "a witness at its seat, with the branch rule",
+    "note": "4.2: Paul follows John's order; seven names, seven places. Where a church has two letters (Corinth, Thessalonica) the Fragment counts one name: the second is a repetition for correction (pro correbtione iteretur). Timothy, Titus and Philemon stand outside the seven, written out of affection and love (pro affecto et dilectione).",
     "sources": [
       [
-        "ancestors",
-        "## IV.2",
-        "four dates and the grouping operation"
+        "vision",
+        "4.2. Paul follows John's order",
+        "the paragraph"
       ],
       [
-        "ancestors",
-        "## IV.3",
-        "Muratorian interpretation"
+        "muratorian",
+        "sibus licet pro correbtione Iteretur una",
+        "repetition for correction"
+      ],
+      [
+        "muratorian",
+        "tamen omnibus dicit ueru ad filemonem una",
+        "the letters to persons outside"
+      ],
+      [
+        "custody-1211",
+        "| 5.19t |",
+        "the branch rule"
       ]
     ],
-    "operation": "group by destination under an explicit inclusion rule",
-    "scope": "the named text, cohort or model; see the linked inference",
-    "missing": "inspect the primary list and competing histories of its grouping",
+    "operation": "read the Fragment's count",
+    "scope": "§4.2",
+    "missing": "Nothing beyond the reading.",
     "depends_on": [],
     "revises": [
       "4.2"
@@ -1631,24 +1682,39 @@
   {
     "id": "TM-45",
     "target": "4.3",
-    "title": "The middle follows the registered order",
-    "kind": "located textual grounds and comparative inference",
-    "note": "This is a deterministic placement under the Muratorian order preserved at §4.1: three addresses, Colossae fourth, three addresses. It does not require moving a collection to make Colossae central. The model later tests the significance of that position with other relations.",
+    "title": "The western lampstand: Colossae in the middle",
+    "kind": "the model applied to the registered order",
+    "note": "4.3: walk the western lampstand from the top: Corinth, Ephesus, Philippi; Colossae, the shaft; Galatia, Thessalonica, Rome. The middle follows the Fragment's registered order: Colossae is fourth of seven.",
     "sources": [
       [
         "vision",
-        "4.1.",
-        "ordering witness"
+        "4.3. Walk the western lampstand",
+        "the paragraph"
       ],
       [
-        "ancestors",
-        "## IV.3",
-        "corpus-order argument"
+        "muratorian",
+        "apostolus paulus sequens prodecessoris sui",
+        "the order"
+      ],
+      [
+        "custody-1211",
+        "| 5.19b |",
+        "Colossae"
+      ],
+      [
+        "custody-1211",
+        "| 5.19c |",
+        "the upper three"
+      ],
+      [
+        "custody-1211",
+        "| 5.19d |",
+        "the lower three"
       ]
     ],
-    "operation": "select the fourth of seven declared addresses",
-    "scope": "the named text, cohort or model; see the linked inference",
-    "missing": "compare the order and its function with other attested orderings",
+    "operation": "set the Fragment's order on the lampstand",
+    "scope": "§4.3",
+    "missing": "The threes' leanings toward Luke and Mark are given, not tested (6.7).",
     "depends_on": [
       "TM-06"
     ],
@@ -1659,34 +1725,39 @@
   {
     "id": "TM-46",
     "target": "4.4",
-    "title": "Colossae names both western companions within the cohort",
-    "kind": "located textual grounds and comparative inference",
-    "note": "The complete-NT name query finds Mark and Luke together in Colossians, 2 Timothy and Philemon; only Colossians belongs to the declared nine-letter/seven-address cohort. The primary verses also locate firstborn, beginning and the Laodicea instruction. These are positive textual findings with a bounded uniqueness claim.",
+    "title": "Colossae: both western Gospels, the missing letter, Laodicea's title",
+    "kind": "counts and a trace",
+    "note": "4.4: Colossae is the one letter of the seven that names both western Gospels' names, Mark (4:10) and Luke (4:14); it orders another letter read, the one from Laodicea (4:16), Revelation's seventh church, and no one has it; it calls the Son the firstborn of all creation, the beginning, the firstborn from the dead (1:15, 18), where Laodicea's speaker is the beginning of God's creation (Rev 3:14) and the book's greeting names the firstborn of the dead (1:5).",
     "sources": [
       [
-        "macula",
-        "COL 4:10!",
-        "Mark"
-      ],
-      [
-        "macula",
-        "COL 4:14!",
-        "Luke"
+        "vision",
+        "4.4. Stand at the shaft",
+        "the paragraph"
       ],
       [
         "macula",
         "COL 4:16!",
-        "Laodicea instruction"
+        "the letter from Laodicea"
       ],
       [
-        "ancestors",
-        "## IV.4",
-        "positive configurational case"
+        "macula",
+        "COL 1:18!",
+        "the firstborn from the dead"
+      ],
+      [
+        "macula",
+        "REV 3:14!",
+        "the beginning of the creation of God"
+      ],
+      [
+        "paul-trace",
+        "### What Colossians shows",
+        "Colossians read against Revelation whole"
       ]
     ],
-    "operation": "combine cohort-qualified naming and located textual relations",
-    "scope": "the named text, cohort or model; see the linked inference",
-    "missing": "compare rival explanations of the conjunction and its position",
+    "operation": "count the names and titles, and read the letter whole against the book",
+    "scope": "§4.4",
+    "missing": "The letter from Laodicea, lost or identified, is §R17's.",
     "depends_on": [
       "TM-45"
     ],
@@ -1697,34 +1768,49 @@
   {
     "id": "TM-47",
     "target": "4.5",
-    "title": "One lexical family in different voices",
-    "kind": "located textual grounds and comparative inference",
-    "note": "The primary checks retain Romans 7:24, Revelation 3:17, James 4:9 and 5:1 separately. The forms are not identical: James supplies a verbal command/family relation, not a token of the same adjective. #1839 locates the broader voice and recomposition argument.",
+    "title": "The west in its addressees' voices: ταλαίπωρος three ways",
+    "kind": "a reading with counts",
+    "note": "4.5: Paul hands a community's claim back to it (already you are filled, already rich, without us you reign, 1 Cor 4:8), says the addressee's name aloud (if you call yourself a Jew, Rom 2:17), and takes over the first person (wretched man that I am, Rom 7:24). ταλαίπωρος the book gave Laodicea (Rev 3:17); James makes it a command and the rich man's lot (Jas 4:9; 5:1).",
     "sources": [
+      [
+        "vision",
+        "4.5. The west speaks in the voices",
+        "the paragraph"
+      ],
+      [
+        "macula",
+        "1CO 4:8!",
+        "already rich"
+      ],
+      [
+        "macula",
+        "ROM 2:17!",
+        "if you call yourself a Jew"
+      ],
       [
         "macula",
         "ROM 7:24!",
-        "Pauline adjective"
+        "wretched man"
       ],
       [
         "macula",
         "REV 3:17!",
-        "Laodicean adjective"
+        "the wretched one"
       ],
       [
-        "macula",
-        "JAS 4:9!",
-        "James verbal command"
+        "custody-1211",
+        "| 5.19ao |",
+        "voice"
       ],
       [
-        "epistles",
-        "## 7. Without",
-        "broader recomposition argument"
+        "custody-1211",
+        "| 5.19ab |",
+        "the Laodicea–Corinth operation"
       ]
     ],
-    "operation": "compare lexical family with speaker, addressee and modality",
-    "scope": "the named text, cohort or model; see the linked inference",
-    "missing": "independently annotate who speaks and who receives each predicate",
+    "operation": "read the voices and count the word",
+    "scope": "§4.5",
+    "missing": "Nothing beyond the reading and the counts.",
     "depends_on": [],
     "revises": [
       "4.5"
@@ -1733,29 +1819,29 @@
   {
     "id": "TM-48",
     "target": "4.6",
-    "title": "An inversion of organizing kinds",
-    "kind": "located textual grounds and comparative inference",
-    "note": "The destination/author contrast is visible in the collection headings. The proposed uncanny doubling concerns a transformation of organizing kind, not a demand that each letter mirror one church. Keep that claim apart from the failed assignment test at §9.11.",
+    "title": "The doubles do not mirror; they invert kind",
+    "kind": "the author's ruling",
+    "note": "4.6: the west is the uncanny double of the east: Paul's front is named by place, the east's by person; the doubles do not mirror, they invert kind (Lee, 9 December 12:41: \"doppelganger does not mean mirror\"). By Lee's law of 11 December the two fronts also run two ways: east to the tribes, west to the nations.",
     "sources": [
       [
         "vision",
-        "4.2.",
-        "destination grouping"
+        "4.6. That is the west",
+        "the paragraph"
       ],
       [
-        "vision",
-        "5.1.",
-        "author grouping"
+        "custody-1211",
+        "| 5.19ag |",
+        "doppelganger is not mirror"
       ],
       [
-        "seven",
-        "## 3. Findings",
-        "different assignment question"
+        "custody-1211",
+        "| 5.19fu |",
+        "the law"
       ]
     ],
-    "operation": "compare organizing rules at corpus level",
-    "scope": "the named text, cohort or model; see the linked inference",
-    "missing": "define what a successful cross-front transformation would preserve",
+    "operation": "set the two fronts' kinds against each other",
+    "scope": "§4.6",
+    "missing": "The ledger of sender and address (9.5) bears on it.",
     "depends_on": [],
     "revises": [
       "4.6"

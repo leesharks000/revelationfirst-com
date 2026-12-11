@@ -1,19 +1,94 @@
 {
   "TM-01": {
-    "question": "What does the printed construction establish?",
-    "proposal": "The recursive binding realizes the inside/outside reading; no ancient binding is recovered by manufacturing it.",
-    "received": "An inherited binding supplies a reception artifact, not proof that its sequence is the original literary architecture.",
-    "unsupported_received_transition": "received order → original or uniquely legitimate compositional order",
+    "question": "Is Thomas the book in Revelation's fold?",
+    "proposal": "In the fold between Revelation's two first pages lies Thomas, printed by the same rule; Revelation printed twice is wrapped around Thomas printed twice. The figure has been wearing the book (0.6–0.7).",
+    "received": "Thomas is a separate second-century collection, found at Nag Hammadi, outside the New Testament; no rule of printing joins it to Revelation.",
+    "unsupported_received_transition": "a book outside the canon → no place in the book's middle",
     "comparison_source": "vision",
-    "comparison_needle": "0.6."
+    "comparison_needle": "0.6. Now look into the fold",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "F",
+        "the printing, a figure: no claim of evidence"
+      ],
+      [
+        "L",
+        "CR 5.14 (8 Dec 21:51): \"revelation is the garment. thomas is the son\"; CR 5.19dv, the covers"
+      ],
+      [
+        "R",
+        "BODY §3, the garment axis; GENERATION §§A–D (CR 5.19fl, 5.19fw): Thyatira, the middle letter, held whole at Thomas's hinge"
+      ]
+    ],
+    "vision_owes": "Nothing at the figure; the claims it carries are owed at their cards (2.6–2.11).",
+    "received_full": "The Gospel of Thomas is a sayings collection known whole from one fourth-century Coptic codex (NHC II) and in Greek fragments; it is dated about 120 and studied against the Synoptics; it stands outside the New Testament and has no relation to Revelation.",
+    "received_stands_on": [
+      [
+        "V",
+        "NHC II and the Oxyrhynchus fragments"
+      ],
+      [
+        "N",
+        "its date and its distance from Revelation (R13)"
+      ]
+    ],
+    "received_rows": [
+      "R13"
+    ],
+    "received_owes": "None beyond 2.6–2.11, where Thomas's relation to Revelation is argued.",
+    "standing": {
+      "vision": "F · L · R",
+      "received": "V · N"
+    }
   },
   "TM-02": {
-    "question": "Do writing commands and marked openings discriminate an outline from a retrospective synthesis?",
-    "proposal": "The command sequence is located; its generative interpretation requires the downstream realization argument in #1839.",
-    "received": "Calling the commands apocalyptic conventions classifies their form. Classification alone neither dates the book after the letters nor establishes retrospective synthesis.",
-    "unsupported_received_transition": "genre convention → literary posteriority",
-    "comparison_source": "epistles",
-    "comparison_needle": "## 5. The genre"
+    "question": "Is Revelation an outline or a summary?",
+    "proposal": "A summary cannot hold what is not there yet; an outline can. Revelation is an outline: it closes the book and commands what comes after it, its own realization (1.3).",
+    "received": "Revelation sums up the prophetic tradition and the church's hope; it is the closing book, not an outline of others.",
+    "unsupported_received_transition": "a closing position → a summary of what came before",
+    "comparison_source": "vision",
+    "comparison_needle": "1.3. A summary cannot hold",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "L",
+        "CR 5.19ak (9 Dec 12:59): \"revelation is an outline not a summary\""
+      ],
+      [
+        "R",
+        "CR 5.19dg; #1755 §7; #1747"
+      ],
+      [
+        "R",
+        "the traces: every book of the Greek Testament read against Revelation whole recomposes it at verse grain (EAST-TRACE, PAUL-TRACE, GOSPEL-TRACE)"
+      ]
+    ],
+    "vision_owes": "The outline stands by its positions (§§2–8), each at its card.",
+    "received_full": "Revelation comes late and gathers what the Gospels and letters already hold (the lampstands, the twelve, the Lamb, the city) into a closing vision. It summarizes the prophets and the church's faith and points to the end; the books it shares with came first.",
+    "received_stands_on": [
+      [
+        "V",
+        "the late date (R1)"
+      ],
+      [
+        "H",
+        "the shared tradition (R3)"
+      ],
+      [
+        "N",
+        "that the shared material flows into Revelation"
+      ]
+    ],
+    "received_rows": [
+      "R1",
+      "R3"
+    ],
+    "received_owes": "An account of the commands of 1.2 on the summary reading: a summary that seals a vision unwritten and sends its seer out again.",
+    "standing": {
+      "vision": "L · R",
+      "received": "V · H · N"
+    }
   },
   "TM-03": {
     "question": "Is Thomas the most direct transform of Revelation, and what does each account rest on?",
@@ -117,28 +192,142 @@
     }
   },
   "TM-04": {
-    "question": "What does the Philo parallel license about literary uptake?",
-    "proposal": "The located formulation supplies a textual relation; direct uptake and the larger architecture require their own comparison.",
-    "received": "The comparison in #1758 §16.7 credits Wisdom, Isaiah and Judges with explaining the cosmic robe, mouth-sword and solar face. It then argues that the arrangement of the seven, dividing Logos and clustered Philonic organization remains unexplained by those alternatives. An adequate common-background account must address that residual organization; a list of shared motifs does not establish independence.",
-    "unsupported_received_transition": "possible common background → established absence of textual uptake",
-    "comparison_source": "midst",
-    "comparison_needle": "16.7. The dependence, argued."
+    "question": "Did Philo read the lampstand as three, one, three with the λόγος in the midst?",
+    "proposal": "The lampstand has six branches and is itself the seventh in the middle, dividing the threes; the seventh is the divine λόγος; it copies the planets with the sun fourth; it has no measure (3.3).",
+    "received": "Philo's allegory of the lampstand as the heavens belongs to Hellenistic Jewish exegesis; Revelation's lampstands draw on Zechariah, not on Philo.",
+    "unsupported_received_transition": "Philo read as Alexandrian allegory → no bearing on Revelation's figure",
+    "comparison_source": "philo-heres",
+    "comparison_needle": "Quis_rerum_divinarum_heres_sit 216\t",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "V",
+        "Her. 216: ἓξ καλαμίσκους ἔχουσα, τρεῖς ἑκατέρωθεν, ἑβδόμη δὲ αὐτὴ μέση, διαιροῦσα καὶ διακρίνουσα τὰς τριάδας"
+      ],
+      [
+        "V",
+        "Her. 221: τῆς κατ’ οὐρανὸν τῶν ἑπτὰ πλανήτων χορείας μίμημα"
+      ],
+      [
+        "V",
+        "Her. 227: τῆς λυχνίας οὐδὲν ἀνέγραψε"
+      ],
+      [
+        "R",
+        "#1758 §9; #1735 VI.1; #1839 §7.2"
+      ]
+    ],
+    "vision_owes": "Nothing: the paragraph reports Philo, read at the seat.",
+    "received_full": "Philo of Alexandria, in the early first century, allegorizes the tabernacle lampstand as the heavens: the six branches and central stem as the seven planets, the sun in the middle; the central lamp as the Logos. This is Hellenistic Jewish cosmology; Revelation's lampstands come from Zechariah 4 and Exodus, and no relation to Philo is needed.",
+    "received_stands_on": [
+      [
+        "V",
+        "Her. 216–227"
+      ],
+      [
+        "H",
+        "background images each writer draws independently (R21)"
+      ]
+    ],
+    "received_rows": [
+      "R21"
+    ],
+    "received_owes": "Why the lampstand read as three, one, three with the λόγος in the midst is the figure Revelation puts at its centre, one in the midst of seven.",
+    "standing": {
+      "vision": "V · R",
+      "received": "V · H"
+    }
   },
   "TM-05": {
-    "question": "Which relations does the witness imagery establish or exclude?",
-    "proposal": "Two sevenfold fronts are a composition of images with an explicit bridge, not an arithmetic entailment.",
-    "received": "The prophetic-person readings have grounds in the witnesses' narrated actions. Identifying those echoes does not establish that the figures have no textual or architectural function.",
-    "unsupported_received_transition": "supported prophetic echo → exhaustive interpretation excluding book structure",
+    "question": "Are the two shafts the two witnesses?",
+    "proposal": "Two fronts, each a lampstand of seven; the two shafts are the two witnesses, the olive trees become lampstands, feeding the lights from either side (3.8).",
+    "received": "The two witnesses are prophets or the church's witness; nothing makes them two middles of two collections of letters.",
+    "unsupported_received_transition": "the witnesses read as prophets → no middles of fronts",
     "comparison_source": "vision",
-    "comparison_needle": "[^9]:"
+    "comparison_needle": "3.8. So the building has two fronts",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "L",
+        "CR 5.19ad (9 Dec 12:25)"
+      ],
+      [
+        "R",
+        "CR 5.19ad; the shafts read at 4.4 (Colossae) and 5.5 (Hebrews)"
+      ],
+      [
+        "R",
+        "PAUL-TRACE and EAST-TRACE: Colossians and Hebrews each read against Revelation whole (Colossians 86 of 95 verses inside units; Hebrews 269 of 303)"
+      ]
+    ],
+    "vision_owes": "Each shaft is argued at its own card (4.4; 5.5).",
+    "received_full": "The two witnesses of Rev 11 are two prophetic figures, after Moses and Elijah, or a figure of the church bearing witness; they have no relation to collections of letters.",
+    "received_stands_on": [
+      [
+        "R",
+        "Moses and Elijah, or the church"
+      ],
+      [
+        "N",
+        "no relation to the letters"
+      ]
+    ],
+    "received_rows": [
+      "R21"
+    ],
+    "received_owes": "Why the two letters the model sets in the middles, Colossians and Hebrews, carry the middles' marks (4.4; 5.5).",
+    "standing": {
+      "vision": "L · R",
+      "received": "R · N"
+    }
   },
   "TM-06": {
-    "question": "What does the Muratorian following-of-order statement support?",
-    "proposal": "The witness directly attests an ancient construal in which the seven-church Paul follows John. This supports corpus priority as a reception claim; absolute priority over each component letter is a further claim.",
-    "received": "Earlier occasional letters and earlier non-sevenfold collections do not establish that a seven-church Pauline architecture preceded Revelation. A rhetorical universality reading still owes the explicit choice of John as predecessor and template.",
-    "unsupported_received_transition": "rhetorical function → no structural or historical bearing",
-    "comparison_source": "vision",
-    "comparison_needle": "[^11]:"
+    "question": "Does the oldest list say Paul followed John's order?",
+    "proposal": "Paul, following the order of his predecessor John, writes by name to seven churches only, in this order; John writes to seven and speaks to all (4.1).",
+    "received": "Prodecessoris means John's seniority as an apostle, not the priority of his book; the seven are the Fragment's rhetorical match for Revelation's seven, a number of completeness.",
+    "unsupported_received_transition": "a word of order read as seniority → no priority of John's book",
+    "comparison_source": "muratorian",
+    "comparison_needle": "apostolus paulus sequens prodecessoris sui",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "V",
+        "the Fragment (Tregelles 1867, ll. 1824–1844; continuous text ll. 3208–3214)"
+      ],
+      [
+        "C",
+        "COUNTS 4.1: ταῖς ἑπτὰ ἐκκλησίαις at Rev 1:4 and 1:11"
+      ],
+      [
+        "R",
+        "#1735 IV.3; CR 5.4, 5.16; #1840 (calibrated on the Fragment's relation, CR 5.19as)"
+      ]
+    ],
+    "vision_owes": "The OCR at nominatim; the Fragment's date, which the vision does not argue.",
+    "received_full": "The Fragment, late second century on most datings, says Paul, following the order of his predecessor John, wrote to seven churches; \"predecessor\" is read as John's seniority among the apostles, and the seven as a number of completeness matched to Revelation's seven, John writing to seven and speaking to all.",
+    "received_stands_on": [
+      [
+        "V",
+        "the Fragment at its seat"
+      ],
+      [
+        "N",
+        "prodecessoris as seniority (R12)"
+      ],
+      [
+        "N",
+        "seven as completeness (R23)"
+      ]
+    ],
+    "received_rows": [
+      "R12",
+      "R23"
+    ],
+    "received_owes": "Why sequens … ordine, \"following the order\", is read as following a person's rank, when the sentence goes on to give an order.",
+    "standing": {
+      "vision": "V · C · R",
+      "received": "V · N"
+    }
   },
   "TM-07": {
     "question": "Do the oldest lists argue the east's seats?",
@@ -534,28 +723,138 @@
     }
   },
   "TM-14": {
-    "question": "Are Acts and the letters independent witnesses to the events used to explain them?",
-    "proposal": "The proposed sequence and narrative transformations ground a dependence argument; the post-Antiquities date remains conditional on that dependence.",
-    "received": "Parallel narration and local plausibility do not establish independent access to events. Independence must be argued before Acts's story is used as independent confirmation of the letters' occasions and dates.",
-    "unsupported_received_transition": "matching narrative detail → independent historical corroboration",
-    "comparison_source": "epistles",
-    "comparison_needle": "## 4. Where"
+    "question": "Is Acts made from the Antiquities, the letters and Luke?",
+    "proposal": "Acts has Theudas and Judas in the order of the Antiquities' page, joins the sicarii and the Egyptian as the War sets them side by side, and retells the letters' episodes; the Antiquities was finished in 93/94 (A.3).",
+    "received": "Acts was written by Luke from his own and others' memory and a travel source; its agreements with Josephus are common historical knowledge, and the Theudas problem is Luke's error or a second Theudas.",
+    "unsupported_received_transition": "agreements with Josephus explained by common knowledge or error → no dependence",
+    "comparison_source": "josephus-bj",
+    "comparison_needle": "BJ 2.261\t",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "T",
+        "Acts 5:36–37; 21:38; 9:25; 2 Cor 11:33; Gal 1:12, 16 against Acts 9:3; 26:19"
+      ],
+      [
+        "V",
+        "BJ 2.254–263 (Niese); HE II.11 (Eusebius sets Theudas beside AJ 20.97–98)"
+      ],
+      [
+        "M",
+        "AJ 20.97–102, 169–172, 267, from the dossier"
+      ],
+      [
+        "C",
+        "COUNTS A.3: σικάριος once in the New Testament (Acts 21:38)"
+      ],
+      [
+        "R",
+        "CR 5.19ds; the dependence argued from the passages (CR 5.19dw)"
+      ]
+    ],
+    "vision_owes": "The Antiquities read at a seat (it is from the dossier here); the dependence is argued, as the ledger says.",
+    "received_full": "Acts is by Luke, Paul's companion, who used sources (a travel diary in the \"we\" passages) and wrote, on most datings, in the 80s, without the letters. Its agreements with Josephus reflect common knowledge of the period. Gamaliel's Theudas, out of order with Josephus's, is either another Theudas or Luke's error; the Egyptian is a figure both report independently.",
+    "received_stands_on": [
+      [
+        "V",
+        "Irenaeus's match of the \"we\" to 2 Tim 4:11 (R10)"
+      ],
+      [
+        "H",
+        "a travel source with no witness (R10)"
+      ],
+      [
+        "H",
+        "a second Theudas, or a common source with no text (R11)"
+      ]
+    ],
+    "received_rows": [
+      "R10",
+      "R11"
+    ],
+    "received_owes": "An account of why Acts has the two rebels in the order of the Antiquities' page and not of their years, and joins in one man two episodes the War sets seven sections apart.",
+    "standing": {
+      "vision": "T · V · M · C · R",
+      "received": "V · H"
+    }
   },
   "TM-15": {
-    "question": "Does Irenaeus's narrator identification provide independent eyewitness credentials?",
-    "proposal": "The argument from the books is visible; absence of surviving earlier grounds does not prove no earlier tradition existed.",
-    "received": "Matching an unnamed narrative 'we' to a named epistolary companion supplies an attribution argument. It does not supply an independent witness to the identification simply by being early, nor independently authenticate every narrated event.",
-    "unsupported_received_transition": "early attribution argument → independent eyewitness identification",
-    "comparison_source": "vision",
-    "comparison_needle": "A.5."
+    "question": "Was Luke's name for Acts made by reading Acts beside the letters?",
+    "proposal": "Irenaeus produces the name by matching the \"we\" of Acts to the companion named in the letters; the attribution is a reading whose premises are the letters it then governs (A.5).",
+    "received": "Irenaeus records a tradition of Lukan authorship already held in the churches; the \"we\" passages are the author's own presence.",
+    "unsupported_received_transition": "an attribution read as a received tradition → no reading behind it",
+    "comparison_source": "irenaeus-harvey2",
+    "comparison_needle": "Lucas inseparabilis fuit a Paulo",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "V",
+        "AH III.14.1 (Harvey): Lucas inseparabilis fuit a Paulo … Lucas est mecum solus. Unde ostendit quod semper junctus ei et inseparabilis fuerit ab eo"
+      ],
+      [
+        "R",
+        "scoped to the record at CR 5.19dw"
+      ]
+    ],
+    "vision_owes": "Whether an older tradition stood behind the match, the record cannot say; the paragraph says so.",
+    "received_full": "Irenaeus, about 180, reports what the churches held: that Luke, Paul's companion, wrote the Gospel and Acts; the \"we\" passages show the author present; 2 Tim 4:11 confirms the companionship. Lukan authorship is the consensus of early tradition (the Muratorian Fragment, the anti-Marcionite prologue).",
+    "received_stands_on": [
+      [
+        "V",
+        "AH III.14.1"
+      ],
+      [
+        "H",
+        "a tradition older than Irenaeus, with no witness before him (R10)"
+      ]
+    ],
+    "received_rows": [
+      "R10"
+    ],
+    "received_owes": "A witness to Lukan authorship of Acts before Irenaeus's match, or an account of the match that does not rest on the letters.",
+    "standing": {
+      "vision": "V · R",
+      "received": "V · H"
+    }
   },
   "TM-16": {
-    "question": "What does a received institutional warrant establish about its own legitimacy?",
-    "proposal": "The named uses locate an agent transfer; policy, action and quantified harm remain separate claims.",
-    "received": "A narrated divine action does not by itself license human coercion; voluntary destruction of one's books does not by itself license authorities destroying others' books. The receiving authority owes the transfer rule. The fact that the rule became accepted cannot supply that rule's justification.",
-    "unsupported_received_transition": "scriptural precedent or institutional acceptance → authority for the changed agent/action",
+    "question": "What was the narrative used to do?",
+    "proposal": "The narrative was made a warrant: Augustine for coercion, Bellarmine and the 1758 Index for burning books; at each use the agent changes, and someone decides whether the narrative binds (A.7).",
+    "received": "Later uses of Acts are its reception history; they say nothing about what Acts is.",
+    "unsupported_received_transition": "uses read as reception only → nothing about the book's function",
     "comparison_source": "vision",
-    "comparison_needle": "A.7."
+    "comparison_needle": "A.7. **What it was used to do.**",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "D",
+        "Augustine, Ep. 93; Bellarmine; the 1758 Index; Calvin; the Hutterites, from the dossier (n. 49)"
+      ],
+      [
+        "T",
+        "Acts 19:19"
+      ]
+    ],
+    "vision_owes": "Each use read at a seat; the paragraph marks them as from the dossier.",
+    "received_full": "The uses of Acts by Augustine, Bellarmine, the Index, Calvin and the Hutterites belong to its reception history; Acts narrates the early church and was later applied to new questions, as every scripture is.",
+    "received_stands_on": [
+      [
+        "R",
+        "reception history as distinct from the text"
+      ],
+      [
+        "N",
+        "that the uses show nothing about the book"
+      ]
+    ],
+    "received_rows": [
+      "R22"
+    ],
+    "received_owes": "Why the book that narrates the church's acts is the one cited as precedent for compulsion and for burning books, with the agent changed at each citation.",
+    "standing": {
+      "vision": "D · T",
+      "received": "R · N"
+    }
   },
   "TM-17": {
     "question": "What does the collection lose with each part?",
@@ -611,111 +910,515 @@
     }
   },
   "TM-18": {
-    "question": "Does changing sequence automatically change canonical membership or require rejection under every church's rules?",
-    "proposal": "The editorial choices must declare membership and standing, and approval claims must keep their institutional scope.",
-    "received": "A customary printed order does not establish a universally prescribed sequence. The differing orders registered by the coda defeat that simple inference; church-specific approval and liturgical rules still require their actual provisions.",
-    "unsupported_received_transition": "customary order → universal canonical prohibition of rearrangement",
+    "question": "Which acts of Testament are more than reordering?",
+    "proposal": "Most is reordering; two acts change membership: Thomas into the spine, Acts out of the volume into the field (13.3).",
+    "received": "The canon's membership is fixed: Thomas is not Scripture and Acts is; changing either is a new canon, not a reordering.",
+    "unsupported_received_transition": "membership fixed by the churches → no edition that changes it",
     "comparison_source": "vision",
-    "comparison_needle": "## Coda:"
+    "comparison_needle": "13.3. Most of it is only a reordering",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "L",
+        "CR 5.8; 5.14 (8 Dec 21:51): \"revelation is the garment. thomas is the son\"; 5.19do; 5.19dr"
+      ],
+      [
+        "R",
+        "Thomas at 2.6–2.11 (TM-30–TM-34, TM-03): the generation, the genre steps, the ring and the hinge (GENERATION §§A–D)"
+      ],
+      [
+        "R",
+        "Acts at the Appendix (TM-14–TM-16): its sources read at the seats"
+      ]
+    ],
+    "vision_owes": "The two acts stand on their cards: Thomas at 2.6–2.11, Acts at A.3–A.7. What standing an edition gives each book is the coda's question.",
+    "received_full": "The canon's membership was settled in the fourth century and confirmed by the churches: Acts is Scripture, Thomas is not. An edition may reorder books, but to add Thomas or remove Acts is to make a different canon, which no church would receive.",
+    "received_stands_on": [
+      [
+        "M",
+        "the fourth-century lists"
+      ],
+      [
+        "V",
+        "Trent, Session IV"
+      ],
+      [
+        "N",
+        "that membership cannot be argued from the books"
+      ]
+    ],
+    "received_rows": [
+      "R19",
+      "R13",
+      "R10"
+    ],
+    "received_owes": "An account of Thomas's relation to Revelation (2.6–2.11) and of Acts's sources (A.3) that keeps the membership as it stands.",
+    "standing": {
+      "vision": "L · R",
+      "received": "M · V · N"
+    }
   },
   "TM-19": {
-    "question": "The received account has several distinct claims — what does each account establish?",
-    "proposal": "The architectural alternative has a located rival; it must compare its parts separately.",
-    "received": "Canonical sequence, narrated setting and assumed textual priority cannot authenticate one another merely by forming a coherent story.",
-    "unsupported_received_transition": "Canonical sequence, narrated setting and assumed textual priority cannot authenticate one another merely by forming a coherent story.",
+    "question": "What does the received account claim, claim by claim?",
+    "proposal": "Received, Revelation is the last book and among the last written, a late summary of images and faith already formed; whatever it shares with the letters and Gospels it took from them or from their tradition. A summary comes last (1.1).",
+    "received": "Revelation was written about 95 on Patmos; it gathers the prophets' images and the churches' faith; it stands last because it is late and speaks of the end.",
+    "unsupported_received_transition": "the book's place at the end and a late date → a summary of what came before",
     "comparison_source": "ancestors",
-    "comparison_needle": "## II.1",
-    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+    "comparison_needle": "## II.1 Revelation: Early Is Not Yet First",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "R",
+        "the vision states the received account first and in full, as its rule requires; the account at #1839 §0 and how the book came to be received as derivative at #1741"
+      ]
+    ],
+    "vision_owes": "Nothing: the paragraph states the other side.",
+    "received_full": "Revelation was written late in the first century, about 95, under Domitian (Irenaeus, AH 5.30.3), by a prophet named John on Patmos. Paul's letters are earlier, in the 40s and 50s; the Gospels follow; Revelation gathers the images of the Hebrew prophets and the faith of churches already formed into a vision of the end. Its letters address seven real congregations; its figures are symbols. What it shares with the letters it took from them, or from a tradition they also drew on. It stands last because it is late and because its subject is the end.",
+    "received_stands_on": [
+      [
+        "V",
+        "Irenaeus, AH 5.30.3, ἑωράθη (R1)"
+      ],
+      [
+        "V",
+        "the Gallio inscription dates a proconsul (R2)"
+      ],
+      [
+        "H",
+        "the tradition the letters and Revelation drew on (R3)"
+      ],
+      [
+        "N",
+        "the account as a whole, fixed on assertion and agreement (R22)"
+      ]
+    ],
+    "received_rows": [
+      "R1",
+      "R2",
+      "R3",
+      "R22"
+    ],
+    "received_owes": "Each row's own owing, at §R: the date beyond Irenaeus's verb, the tradition with a text, and the account as a whole with witnesses.",
+    "standing": {
+      "vision": "R",
+      "received": "V · H · N"
+    }
   },
   "TM-20": {
-    "question": "The writing commands, in their Greek addresses — what does each account establish?",
-    "proposal": "The command sequence is directly inspectable and belongs among the positive grounds.",
-    "received": "Describing the forms as conventional does not establish that their function is exhausted by that description or that the letters preceded them.",
-    "unsupported_received_transition": "Describing the forms as conventional does not establish that their function is exhausted by that description or that the letters preceded them.",
+    "question": "What does the book command about its own writing?",
+    "proposal": "The book orders its own writing: write and send; write what is about to come; seal the thunders and do not write them; prophesy again over peoples and nations; do not seal; add nothing (1.2).",
+    "received": "The commands to write and to seal are conventions of the apocalyptic genre, after Daniel; the closing formula protects the text, after Deuteronomy.",
+    "unsupported_received_transition": "commands read as conventions of a genre → no instructions for what comes after the book",
     "comparison_source": "macula",
-    "comparison_needle": "REV 1:11!",
-    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+    "comparison_needle": "REV 10:4!",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "T",
+        "Rev 1:11; 1:19; 10:4; 10:11; 22:10; 22:18–19 (Nestle 1904)"
+      ],
+      [
+        "V",
+        "Dan 12:4 (Theodotion) and Deut 4:2 in Swete"
+      ],
+      [
+        "R",
+        "#1839 §5.3, the openings as evidence; CR 5.19ak"
+      ]
+    ],
+    "vision_owes": "Nothing beyond the verses: the paragraph reads the commands.",
+    "received_full": "Commands to write and to seal are conventions of apocalyptic writing: Daniel is told to seal the book until the end (12:4), and Revelation inverts it at its close; the warning not to add or take away is the canon formula of Deut 4:2, protecting the text from alteration. \"Prophesy again\" renews the seer's commission for the second half of the book.",
+    "received_stands_on": [
+      [
+        "V",
+        "Daniel's seal (Dan 12:4)"
+      ],
+      [
+        "V",
+        "Deut 4:2"
+      ],
+      [
+        "R",
+        "the genre convention, read (R20)"
+      ]
+    ],
+    "received_rows": [
+      "R20"
+    ],
+    "received_owes": "Why a book that seals a whole vision unwritten (10:4) and sends its seer to prophesy again over the nations (10:11) is read as complete in itself.",
+    "standing": {
+      "vision": "T · V · R",
+      "received": "V · R"
+    }
   },
   "TM-21": {
-    "question": "Numbers, relations and candidate occupants — what does each account establish?",
-    "proposal": "These are explicit relational figures available to a structural reading.",
-    "received": "A symbolic interpretation of a figure does not establish that it has no literary-organizational function.",
-    "unsupported_received_transition": "A symbolic interpretation of a figure does not establish that it has no literary-organizational function.",
-    "comparison_source": "macula",
-    "comparison_needle": "REV 4:6!",
-    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
-  },
-  "TM-22": {
-    "question": "Book occupancy is a model assignment — what does each account establish?",
-    "proposal": "The occupant assignments can be inspected independently rather than accepted as one undivided picture.",
-    "received": "Naming the figures churches, persons or cosmic symbols does not itself exclude books as another level of their organization.",
-    "unsupported_received_transition": "Naming the figures churches, persons or cosmic symbols does not itself exclude books as another level of their organization.",
-    "comparison_source": "vision",
-    "comparison_needle": "2.8.",
-    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
-  },
-  "TM-23": {
-    "question": "Open grammar and historical interruption — what does each account establish?",
-    "proposal": "Uneven survival is compatible with an unfinished generative architecture; its specific causal history needs its own routes.",
-    "received": "The present boundary of the collection does not establish that everything outside it was extraneous to its production or that its earlier development was complete.",
-    "unsupported_received_transition": "The present boundary of the collection does not establish that everything outside it was extraneous to its production or that its earlier development was complete.",
-    "comparison_source": "vision",
-    "comparison_needle": "5.10.",
-    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
-  },
-  "TM-24": {
-    "question": "A placement history and a reading effect — what does each account establish?",
-    "proposal": "The placement thesis is testable as a reception mechanism.",
-    "received": "A final place in a received list supplies no independent date of writing and no disproof of generative priority.",
-    "unsupported_received_transition": "A final place in a received list supplies no independent date of writing and no disproof of generative priority.",
-    "comparison_source": "vision",
-    "comparison_needle": "10.12.",
-    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
-  },
-  "TM-25": {
-    "question": "Hearing, turning, seeing — what does each account establish?",
-    "proposal": "The vision supplies a narrated relation rather than an unlocated visual analogy.",
-    "received": "Reading the figure as Christ does not settle whether the composition also gives it a textual function.",
-    "unsupported_received_transition": "Reading the figure as Christ does not settle whether the composition also gives it a textual function.",
-    "comparison_source": "macula",
-    "comparison_needle": "REV 1:12!",
-    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
-  },
-  "TM-26": {
-    "question": "The robe: counted word, located antecedents — what does each account establish?",
-    "proposal": "The uncommon word and its scene are positive textual constraints on the reading.",
-    "received": "Common scriptural ancestry is a possible account of the relation; naming that possibility does not show that no later writer read another located text.",
-    "unsupported_received_transition": "Common scriptural ancestry is a possible account of the relation; naming that possibility does not show that no later writer read another located text.",
-    "comparison_source": "macula",
-    "comparison_needle": "REV 1:13!",
-    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
-  },
-  "TM-27": {
-    "question": "The book gives an identification — what does each account establish?",
-    "proposal": "The church relation is given by the text itself.",
-    "received": "An explicit church identification does not establish that the churches cannot also organize an epistolary body.",
-    "unsupported_received_transition": "An explicit church identification does not establish that the churches cannot also organize an epistolary body.",
-    "comparison_source": "macula",
-    "comparison_needle": "REV 1:20!",
-    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
-  },
-  "TM-28": {
-    "question": "Sent eyes, spirits and the apostolic reading — what does each account establish?",
-    "proposal": "The sending vocabulary belongs to a scene with declared correspondences and a larger writing commission.",
-    "received": "A cosmic or angelic interpretation does not independently rule out a commission realized through writing.",
-    "unsupported_received_transition": "A cosmic or angelic interpretation does not independently rule out a commission realized through writing.",
+    "question": "Does the book draw positions?",
+    "proposal": "Read as an outline, the book draws a building: the figure among seven, seven stars, four creatures, the Lamb with seven sent out, two witnesses, the city foursquare on twelve foundations. Positions want occupants (1.4).",
+    "received": "The figures are symbols drawn from the prophets: the church, creation, the Spirit, the kingdom; they are not positions.",
+    "unsupported_received_transition": "figures read as symbols → no positions to occupy",
     "comparison_source": "macula",
     "comparison_needle": "REV 5:6!",
-    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "T",
+        "Rev 1:12–13, 16, 20; 4:6; 5:6; 11:3–4; 21:12–16"
+      ],
+      [
+        "R",
+        "CR 5.1, 5.12, 5.19ad, 5.19aj"
+      ]
+    ],
+    "vision_owes": "Nothing beyond the verses; the occupants are argued at their cards.",
+    "received_full": "The lampstands are the churches (1:20); the stars their angels; the creatures Ezekiel's cherubim, creation praising; the Lamb with seven horns and eyes the risen Christ with the fullness of power and the Spirit (Zech 4:10); the witnesses the church's prophetic testimony, or Moses and Elijah; the city the bride, the people of God. They are symbols, each from its older text.",
+    "received_stands_on": [
+      [
+        "T",
+        "Rev 1:20"
+      ],
+      [
+        "R",
+        "each figure read from the prophets"
+      ],
+      [
+        "H",
+        "background images each writer draws independently (R21)"
+      ]
+    ],
+    "received_rows": [
+      "R21"
+    ],
+    "received_owes": "Why the figures stand in the midst and around, in sevens, fours, twos and twelves, as a plan, if each is a symbol taken from its own source.",
+    "standing": {
+      "vision": "T · R",
+      "received": "T · R · H"
+    }
+  },
+  "TM-22": {
+    "question": "Is every position filled by a book?",
+    "proposal": "Every position read so far is filled by a book; the book commissions its own completion, and its completion is a library (1.5).",
+    "received": "The figures stand for persons, communities and heavenly beings, not for books.",
+    "unsupported_received_transition": "figures read as persons and communities → no library",
+    "comparison_source": "vision",
+    "comparison_needle": "1.5. Every position I have read",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "L",
+        "CR 5.19aj (9 Dec 12:47): \"every other position turns out to be about books rather than people\""
+      ],
+      [
+        "R",
+        "the frame rows CR 5.1–5.19ak, position by position; §§3–6 at their cards"
+      ]
+    ],
+    "vision_owes": "It stands on the readings of §§3–6; the foundations' names are open (7.4).",
+    "received_full": "The lampstands are churches, the creatures heavenly beings, the witnesses prophets: persons and communities. A book that \"commissions a library\" is a modern figure.",
+    "received_stands_on": [
+      [
+        "T",
+        "Rev 1:20"
+      ],
+      [
+        "N",
+        "that no figure stands for a book"
+      ]
+    ],
+    "received_rows": [
+      "R21"
+    ],
+    "received_owes": "None beyond §§3–6, each at its card.",
+    "standing": {
+      "vision": "L · R",
+      "received": "T · N"
+    }
+  },
+  "TM-23": {
+    "question": "Was the library meant to be open and closed at once?",
+    "proposal": "The library was meant to be open and closed at once: bounded in its architecture, open in what it could still generate; some branches grew, some diverged, some were lost, some were cut (1.6).",
+    "received": "The canon was closed in the fourth century; it was never meant to stay open.",
+    "unsupported_received_transition": "a closed list → no openness meant",
+    "comparison_source": "vision",
+    "comparison_needle": "1.6. The library was meant",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "L",
+        "CR 5.19ac (9 Dec 12:22–12:25): \"it was meant to be an open-closed canon\""
+      ],
+      [
+        "V",
+        "Philo, Her. 227, the lampstand without measure (8.5)"
+      ]
+    ],
+    "vision_owes": "Nothing beyond 8.5 and §10, each at its card.",
+    "received_full": "The canon formed over the second to fourth centuries and was closed to fix the church's authoritative books against heretical and spurious writings; openness was not its aim.",
+    "received_stands_on": [
+      [
+        "M",
+        "the lists and councils"
+      ],
+      [
+        "N",
+        "that no openness was meant"
+      ]
+    ],
+    "received_rows": [
+      "R19"
+    ],
+    "received_owes": "None beyond 8.5.",
+    "standing": {
+      "vision": "L · V",
+      "received": "M · N"
+    }
+  },
+  "TM-24": {
+    "question": "Was the order turned?",
+    "proposal": "The lists set the book that draws the building at the end of it, and their readers read the building as a row (1.7).",
+    "received": "Revelation stands last because it is late and speaks of the end; the order carries no doctrine.",
+    "unsupported_received_transition": "a position at the end → a late book read last",
+    "comparison_source": "vision",
+    "comparison_needle": "1.7. Then the order was turned",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "R",
+        "the lists and codices at 10.12 (n. 35); #1839 §6; #1741"
+      ]
+    ],
+    "vision_owes": "The evidence stands at 10.12 (TM-95).",
+    "received_full": "Revelation stands last in the lists and codices because it was written last and concerns the end; its acceptance was disputed in the East into the fourth century. The order of a canon list is a matter of usage and carries no doctrine.",
+    "received_stands_on": [
+      [
+        "V",
+        "the lists disagree on order"
+      ],
+      [
+        "N",
+        "\"no doctrine\" asserted (R19)"
+      ]
+    ],
+    "received_rows": [
+      "R19",
+      "R1"
+    ],
+    "received_owes": "Why a book disputed in the East, and set in both of Eusebius's lists, stands at the end of every list that receives it.",
+    "standing": {
+      "vision": "R",
+      "received": "V · N"
+    }
+  },
+  "TM-25": {
+    "question": "What does the seer turn to see?",
+    "proposal": "A voice, seen: seven golden lampstands and, in their midst, one like a son of man, clothed to the feet (2.1).",
+    "received": "The inaugural vision is a call scene on the model of Daniel 7 and 10 and Ezekiel 1, with the lampstands from Zechariah 4.",
+    "unsupported_received_transition": "a call scene traced to its models → no centre the book sets",
+    "comparison_source": "macula",
+    "comparison_needle": "REV 1:12!",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "T",
+        "Rev 1:12–13: ἐπέστρεψα βλέπειν τὴν φωνὴν … ἐν μέσῳ τῶν λυχνιῶν"
+      ]
+    ],
+    "vision_owes": "Nothing beyond the verses.",
+    "received_full": "The vision of 1:12–20 is the seer's commissioning, modelled on Daniel's son of man (7:13) and his angel (10:5–6), Ezekiel's throne vision, and Zechariah's lampstand (4:2). Its details describe the risen Christ among the churches.",
+    "received_stands_on": [
+      [
+        "T",
+        "Dan 7:13; 10:5–6; Zech 4:2"
+      ],
+      [
+        "R",
+        "the commissioning scene as a form"
+      ]
+    ],
+    "received_rows": [
+      "R21"
+    ],
+    "received_owes": "Why the scene that opens the book sets one figure in the midst of seven, the arrangement the book repeats at 4:6 and 5:6.",
+    "standing": {
+      "vision": "T",
+      "received": "T · R"
+    }
+  },
+  "TM-26": {
+    "question": "Is the robe how the centre is recognized?",
+    "proposal": "ποδήρη stands once in the New Testament, in the midst of the lampstands; it is the priest's robe; Barnabas sees the pierced one wearing it \"on that day\". The robe is how the centre is recognized (2.2).",
+    "received": "The long robe is a priestly or angelic garment from Exodus, Zechariah, Ezekiel and Daniel, a background image; Barnabas draws on the scapegoat ritual independently.",
+    "unsupported_received_transition": "a word traced to its older texts → no reader who recognizes the centre by it",
+    "comparison_source": "barnabas",
+    "comparison_needle": "τὸν ποδήρη ἔχοντα τὸν κόκκινον",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "T",
+        "Rev 1:13"
+      ],
+      [
+        "C",
+        "COUNTS 2.2: ποδήρης once in the New Testament"
+      ],
+      [
+        "V",
+        "Exod 28:4 (Swete), τὸν ποδήρη χιτῶνα; Zech 3:4; Ezek 9:2"
+      ],
+      [
+        "V",
+        "Barn. 7.9 (Lake 1912): ὄψονται αὐτὸν τότε τῇ ἡμέρᾳ τὸν ποδήρη ἔχοντα τὸν κόκκινον"
+      ],
+      [
+        "R",
+        "EAST-TRACE (CR 5.19es): ποδήρης with Rev 1:13 alone, and the mourning with the piercing (Rev 1:7)"
+      ]
+    ],
+    "vision_owes": "Barnabas's date (§R15) is the received side's; the reading needs only that a reader joins the robe to \"they will see him\".",
+    "received_full": "The ποδήρης is the high priest's robe in the Septuagint and an angel's garment in Daniel and Ezekiel; in Rev 1:13 it marks Christ as priest or heavenly figure. Barnabas 7.9, reading the scapegoat ritual (Lev 16) typologically, draws on the same priestly vocabulary independently.",
+    "received_stands_on": [
+      [
+        "V",
+        "the Septuagint loci"
+      ],
+      [
+        "H",
+        "a background image each writer draws (R21)"
+      ],
+      [
+        "N",
+        "Barnabas's date (R15)"
+      ]
+    ],
+    "received_rows": [
+      "R21",
+      "R15"
+    ],
+    "received_owes": "Why Barnabas joins the robe to \"they will see him\" and \"whom we pierced\", the two clauses Rev 1:7 and 1:13 set six verses apart.",
+    "standing": {
+      "vision": "T · C · V · R",
+      "received": "V · H · N"
+    }
+  },
+  "TM-27": {
+    "question": "What does the book say its lampstands are?",
+    "proposal": "The seven lampstands are the seven churches; the figure walks among them (2.3).",
+    "received": "The lampstands are the seven congregations of Asia; the identification is the book's, and it settles the symbol.",
+    "unsupported_received_transition": "the churches named as congregations → the churches not as letters",
+    "comparison_source": "macula",
+    "comparison_needle": "REV 1:20!",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "T",
+        "Rev 1:20; 2:1"
+      ]
+    ],
+    "vision_owes": "Nothing: the book gives it.",
+    "received_full": "Rev 1:20 identifies the lampstands as the seven churches and the stars as their angels; the churches are seven real congregations in the province of Asia, and the letters of chapters 2–3 address their situations.",
+    "received_stands_on": [
+      [
+        "T",
+        "Rev 1:20"
+      ],
+      [
+        "N",
+        "that the churches are only congregations"
+      ]
+    ],
+    "received_rows": [
+      "R22"
+    ],
+    "received_owes": "None: both sides take the book's identification; they differ on what a church is in the book (a congregation, or the letter sent to it, 2.4).",
+    "standing": {
+      "vision": "T",
+      "received": "T · N"
+    }
+  },
+  "TM-28": {
+    "question": "Are the Lamb's seven sent as apostles are sent?",
+    "proposal": "A Lamb in the midst with seven horns and seven eyes, the seven spirits, sent out into all the earth: ἀπεσταλμένοι, the way apostles go out; what apostles carry is letters (2.4).",
+    "received": "The seven eyes are the Spirit's omniscience (Zech 4:10), sent through the earth; the participle describes the Spirit's presence, not apostles or letters.",
+    "unsupported_received_transition": "the seven eyes read from Zechariah → no sending of letters",
+    "comparison_source": "macula",
+    "comparison_needle": "REV 5:6!",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "T",
+        "Rev 4:6; 5:6, ἀπεσταλμένοι εἰς πᾶσαν τὴν γῆν"
+      ],
+      [
+        "C",
+        "COUNTS 2.4: the participle ten times in the New Testament, once in Revelation (5:6)"
+      ],
+      [
+        "R",
+        "\"what apostles carry into the earth is letters\", the vision's reading"
+      ],
+      [
+        "R",
+        "PAUL-TRACE and EAST-TRACE: the letters read against Revelation whole, every one working the seven church letters"
+      ]
+    ],
+    "vision_owes": "That the sent seven are letters is the vision's reading, borne by the traces, not by the participle alone.",
+    "received_full": "The Lamb's seven horns and seven eyes signify full power and knowledge; the seven eyes \"sent into all the earth\" echo Zech 4:10, the eyes of the Lord ranging through the earth, and are the seven spirits, the Holy Spirit in its fullness.",
+    "received_stands_on": [
+      [
+        "T",
+        "Zech 4:10"
+      ],
+      [
+        "R",
+        "the Spirit's fullness, read"
+      ]
+    ],
+    "received_rows": [
+      "R21"
+    ],
+    "received_owes": "Why the book uses ἀποστέλλω, the apostles' verb, for the seven, and why the seven it sends are the seven it then writes to.",
+    "standing": {
+      "vision": "T · C · R",
+      "received": "T · R"
+    }
   },
   "TM-29": {
-    "question": "The synopsis keeps three relations apart — what does each account establish?",
-    "proposal": "Joint structure can matter without counting every recurrence as another independent witness.",
-    "received": "Treating the images separately as familiar symbols does not answer an argument about their combined configuration.",
-    "unsupported_received_transition": "Treating the images separately as familiar symbols does not answer an argument about their combined configuration.",
+    "question": "What is the centre?",
+    "proposal": "A figure with seven around it; a figure with four around it; the seven sent (2.5).",
+    "received": "Three scenes with their own sources: the commissioning, the throne room, the Lamb; they need not be one centre.",
+    "unsupported_received_transition": "scenes traced to their own sources → no single centre",
     "comparison_source": "vision",
-    "comparison_needle": "2.1.",
-    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+    "comparison_needle": "2.5. That is the centre",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "T",
+        "Rev 1:13; 4:6; 5:6"
+      ],
+      [
+        "R",
+        "CR 5.12: \"both at once, on one figure\""
+      ]
+    ],
+    "vision_owes": "Nothing beyond 2.1–2.4.",
+    "received_full": "The commissioning vision, the throne room and the Lamb are three scenes, each with its own models (Daniel, Ezekiel, Zechariah); they are linked by the figure of Christ, not by a plan of positions.",
+    "received_stands_on": [
+      [
+        "T",
+        "the three scenes"
+      ],
+      [
+        "R",
+        "each from its own models"
+      ]
+    ],
+    "received_rows": [
+      "R21"
+    ],
+    "received_owes": "Why the book puts one figure \"in the midst\" with seven, with four, and with the seven sent, three times in five chapters.",
+    "standing": {
+      "vision": "T · R",
+      "received": "T · R"
+    }
   },
   "TM-30": {
     "question": "Which book stands at the centre the vision describes?",
@@ -1046,130 +1749,569 @@
     }
   },
   "TM-35": {
-    "question": "The sevenfold object before the Testament model — what does each account establish?",
-    "proposal": "The three-one-three form has an antecedent with exact textual locations.",
-    "received": "Treating seven as a generic sacred number does not account for this specified arrangement of the seven.",
-    "unsupported_received_transition": "Treating seven as a generic sacred number does not account for this specified arrangement of the seven.",
-    "comparison_source": "vision",
-    "comparison_needle": "[^7]:",
-    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+    "question": "What is the lampstand Moses is shown?",
+    "proposal": "One shaft of beaten gold; six branches, three to a side, each with its lamp; the shaft carrying a lamp of its own (3.1).",
+    "received": "The menorah is the tabernacle's lampstand, described for its making; its form is cultic furniture with no further plan.",
+    "unsupported_received_transition": "a piece of furniture described for its making → no figure of a building",
+    "comparison_source": "lxx-exodus",
+    "comparison_needle": "Ἔξοδος 25:31\t",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "T",
+        "Exod 25:31–32 (Swete 25:30–31): ὁ καυλὸς … ἓξ δὲ καλαμίσκοι … τρεῖς καλαμίσκοι … ἐκ τοῦ κλίτους"
+      ]
+    ],
+    "vision_owes": "Nothing beyond the verses.",
+    "received_full": "Exodus 25 gives the making of the tabernacle's lampstand: a central stem with six branches, three on each side, and seven lamps. It is cultic furniture; its symbolism (a tree of light, the seven days, the planets) is the interpreters'.",
+    "received_stands_on": [
+      [
+        "T",
+        "Exod 25:31–40"
+      ],
+      [
+        "R",
+        "its symbolism as the interpreters'"
+      ]
+    ],
+    "received_rows": [
+      "R21"
+    ],
+    "received_owes": "None: both sides read the same verses.",
+    "standing": {
+      "vision": "T",
+      "received": "T · R"
+    }
   },
   "TM-36": {
-    "question": "Seven includes its middle — what does each account establish?",
-    "proposal": "The model retains a primary distinction between central and lateral membership.",
-    "received": "A list of seven objects does not establish their spatial organization or show that a non-linear organization was absent.",
-    "unsupported_received_transition": "A list of seven objects does not establish their spatial organization or show that a non-linear organization was absent.",
-    "comparison_source": "philo-heres",
-    "comparison_needle": "Quis_rerum_divinarum_heres_sit 219\t",
-    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+    "question": "Is the middle lamp one of the seven?",
+    "proposal": "Seven lamps, not in a row: a tree, the middle lamp one of the seven, in the midst of its own branches (3.2).",
+    "received": "Seven lamps on one stand; the count is not disputed.",
+    "unsupported_received_transition": "seven lamps counted → no middle that is also one of them",
+    "comparison_source": "vision",
+    "comparison_needle": "3.2. Count the lamps",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "C",
+        "6 + 1 = 7, the shaft's lamp among the seven (Exod 25:31–37)"
+      ]
+    ],
+    "vision_owes": "Nothing beyond the count.",
+    "received_full": "The lampstand has seven lamps, six on the branches and one on the stem (Exod 25:37); the count is common ground.",
+    "received_stands_on": [
+      [
+        "T",
+        "Exod 25:37"
+      ]
+    ],
+    "received_rows": [
+      "R21"
+    ],
+    "received_owes": "None.",
+    "standing": {
+      "vision": "C",
+      "received": "T"
+    }
   },
   "TM-37": {
-    "question": "The first model constraint has a source — what does each account establish?",
-    "proposal": "Three-one-three is an argued model rule with primary grounds.",
-    "received": "Calling the rule background does not explain away its possible organizing force or establish a different original architecture.",
-    "unsupported_received_transition": "Calling the rule background does not explain away its possible organizing force or establish a different original architecture.",
-    "comparison_source": "philo-heres",
-    "comparison_needle": "Quis_rerum_divinarum_heres_sit 225\t",
-    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+    "question": "Is each front three, one, three?",
+    "proposal": "Each front is three, one, three: a shaft in the midst of its own branches, the λόγος dividing the threes (3.4).",
+    "received": "The lampstand is furniture and an allegory; it is not a law for arranging books.",
+    "unsupported_received_transition": "the lampstand read as furniture or allegory → no law of arrangement",
+    "comparison_source": "vision",
+    "comparison_needle": "3.4. That is the first law",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "T",
+        "the figure (3.1)"
+      ],
+      [
+        "V",
+        "read through Philo (3.3)"
+      ],
+      [
+        "L",
+        "CR 5.19a (9 Dec 11:22): the καυλός"
+      ],
+      [
+        "R",
+        "CR 5.19a–h"
+      ]
+    ],
+    "vision_owes": "The law stands by what it explains on each front (Colossae, §4; Hebrews, §5).",
+    "received_full": "The lampstand's form does not govern the arrangement of writings; collections of letters were ordered by length, author or usage.",
+    "received_stands_on": [
+      [
+        "M",
+        "the orders of the collections"
+      ],
+      [
+        "N",
+        "no law of arrangement"
+      ]
+    ],
+    "received_rows": [
+      "R19"
+    ],
+    "received_owes": "Why the Muratorian list puts Colossae fourth of seven, in the middle (4.1).",
+    "standing": {
+      "vision": "T · V · L · R",
+      "received": "M · N"
+    }
   },
   "TM-38": {
-    "question": "Oil follows a specified relation — what does each account establish?",
-    "proposal": "The architectural reading specifies the relation it carries forward.",
-    "received": "Naming the earlier image does not establish that Revelation merely repeats it without a consequential change.",
-    "unsupported_received_transition": "Naming the earlier image does not establish that Revelation merely repeats it without a consequential change.",
+    "question": "What feeds Zechariah's lampstand?",
+    "proposal": "The two olive trees feed the lampstand through their branches and the golden spouts; they are the two sons of the oil beside the lord of all the earth (3.5).",
+    "received": "Zechariah's two olive trees are Zerubbabel and Joshua, the governor and the high priest of the restoration.",
+    "unsupported_received_transition": "the trees identified as two persons of Zechariah's day → no figure for later books",
     "comparison_source": "vision",
-    "comparison_needle": "[^9]:",
-    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+    "comparison_needle": "3.5. Now Zechariah",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "V",
+        "Zech 4:2–3, 11–14 (Swete, n. 9): οἱ δύο υἱοὶ τῆς πιότητος παρεστήκασιν τῷ κυρίῳ πάσης τῆς γῆς"
+      ],
+      [
+        "R",
+        "CR 5.16, 5.19ad"
+      ]
+    ],
+    "vision_owes": "Nothing beyond the text.",
+    "received_full": "In Zechariah 4 the two olive trees are the two anointed ones, Zerubbabel the governor and Joshua the high priest, who serve the Lord of the whole earth at the rebuilding of the temple; the oil is the Spirit (4:6).",
+    "received_stands_on": [
+      [
+        "T",
+        "Zech 4:6, 14"
+      ],
+      [
+        "R",
+        "the identification with Zerubbabel and Joshua"
+      ]
+    ],
+    "received_rows": [
+      "R21"
+    ],
+    "received_owes": "None at Zechariah; the question is what Revelation does with the trees (3.6).",
+    "standing": {
+      "vision": "V · R",
+      "received": "T · R"
+    }
   },
   "TM-39": {
-    "question": "Trees become lampstands — what does each account establish?",
-    "proposal": "The changed furniture is itself evidence demanding explanation.",
-    "received": "Shared scriptural imagery does not establish unchanged function, nor does prior recognition of the change establish its complete interpretation.",
-    "unsupported_received_transition": "Shared scriptural imagery does not establish unchanged function, nor does prior recognition of the change establish its complete interpretation.",
+    "question": "Does Revelation turn Zechariah's trees into lampstands?",
+    "proposal": "Revelation carries Zechariah's last line over nearly word for word and changes one thing: the trees are lampstands now (3.6).",
+    "received": "Revelation's two witnesses are prophetic figures modelled on Moses and Elijah, described with Zechariah's imagery.",
+    "unsupported_received_transition": "the witnesses read as two prophets → the change to lampstands not read",
     "comparison_source": "macula",
     "comparison_needle": "REV 11:4!",
-    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "T",
+        "Rev 11:3–4: αἱ δύο ἐλαῖαι καὶ αἱ δύο λυχνίαι αἱ ἐνώπιον τοῦ κυρίου τῆς γῆς ἑστῶτες, against Zech 4:14 (n. 9, at the seat)"
+      ]
+    ],
+    "vision_owes": "Nothing beyond the comparison.",
+    "received_full": "The two witnesses of Rev 11 are two prophets, given the powers of Elijah (shutting the sky) and Moses (turning water to blood); Zechariah's olive trees and lampstand describe their anointing and witness, often read as the church's prophetic testimony.",
+    "received_stands_on": [
+      [
+        "T",
+        "Rev 11:5–6"
+      ],
+      [
+        "R",
+        "Moses and Elijah, or the church's witness"
+      ]
+    ],
+    "received_rows": [
+      "R21"
+    ],
+    "received_owes": "Why the book adds \"the two lampstands\" to Zechariah's line, making a second kind of lampstand beside the seven.",
+    "standing": {
+      "vision": "T",
+      "received": "T · R"
+    }
   },
   "TM-40": {
-    "question": "The lexical inventory is bounded and reproducible — what does each account establish?",
-    "proposal": "The distinction between stand and lamp is grounded in an exhaustive declared lexical query.",
-    "received": "A generic appeal to sacred sevens leaves the different objects and the second twofold identification unexplained.",
-    "unsupported_received_transition": "A generic appeal to sacred sevens leaves the different objects and the second twofold identification unexplained.",
-    "comparison_source": "macula",
-    "comparison_needle": "REV 1:12!",
-    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+    "question": "How many kinds of lampstand does the book have?",
+    "proposal": "Revelation has seven lampstands, and then two, and no third kind (3.7).",
+    "received": "The count is not disputed.",
+    "unsupported_received_transition": "the count granted → no inference from it",
+    "comparison_source": "vision",
+    "comparison_needle": "3.7. Revelation has seven lampstands",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "C",
+        "COUNTS n. 10: λυχνία at Rev 1:12, 13, 20 (twice); 2:1, 5; 11:4; elsewhere Matt 5:15; Mark 4:21; Luke 8:16; 11:33; Heb 9:2"
+      ]
+    ],
+    "vision_owes": "Nothing beyond the count.",
+    "received_full": "The count is common ground; the received reading draws nothing from it.",
+    "received_stands_on": [
+      [
+        "T",
+        "the same verses"
+      ]
+    ],
+    "received_rows": [
+      "R21"
+    ],
+    "received_owes": "None.",
+    "standing": {
+      "vision": "C",
+      "received": "T"
+    }
   },
   "TM-41": {
-    "question": "Twelve branches is a conditional derivation — what does each account establish?",
-    "proposal": "The twelve is derived before individual apostolic names are assigned.",
-    "received": "The ordinary association of twelve with apostles does not establish that persons exhaust its structural role.",
-    "unsupported_received_transition": "The ordinary association of twelve with apostles does not establish that persons exhaust its structural role.",
+    "question": "How many branches do two fronts make?",
+    "proposal": "Each front is 3 + 1 + 3; two fronts are twelve branches and two shafts (3.9).",
+    "received": "The count follows from the model; the received reading has no fronts to count.",
+    "unsupported_received_transition": "no fronts → nothing to count",
     "comparison_source": "vision",
-    "comparison_needle": "3.4.",
-    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+    "comparison_needle": "3.9. Count it.",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "C",
+        "2 × (3 + 1 + 3) = 14 = 12 + 2"
+      ],
+      [
+        "R",
+        "CR 5.19aj"
+      ]
+    ],
+    "vision_owes": "Nothing beyond the count; it is conditional on 3.4.",
+    "received_full": "There are no fronts on the received reading, so nothing is counted.",
+    "received_stands_on": [
+      [
+        "N",
+        "no fronts"
+      ]
+    ],
+    "received_rows": [
+      "R22"
+    ],
+    "received_owes": "None beyond 3.4.",
+    "standing": {
+      "vision": "C · R",
+      "received": "N"
+    }
   },
   "TM-42": {
-    "question": "Two placements, two arguments — what does each account establish?",
-    "proposal": "The western fourth position is constrained by an external ordering witness.",
-    "received": "Received Pauline filing of Hebrews does not supply a parallel original-position argument or exclude an eastern role.",
-    "unsupported_received_transition": "Received Pauline filing of Hebrews does not supply a parallel original-position argument or exclude an eastern role.",
-    "comparison_source": "vision",
-    "comparison_needle": "4.3.",
-    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+    "question": "Which letters stand at the shafts?",
+    "proposal": "The western shaft is Colossae; the eastern shaft is Hebrews (3.10).",
+    "received": "Colossians is a letter to a small church, of disputed authorship; Hebrews is an anonymous homily; neither stands in a middle.",
+    "unsupported_received_transition": "each letter placed by author and date → no middle",
+    "comparison_source": "paul-trace",
+    "comparison_needle": "### What Colossians shows",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "R",
+        "CR 5.19b (Colossae); CR 5.19ae (Hebrews)"
+      ],
+      [
+        "L",
+        "CR 5.19dl (\"the easy hebrews\"); CR 5.19dy"
+      ],
+      [
+        "I-x",
+        "FRAME-01 (CR 5.19bl, 200 permutations): Colossians alone of nine Pauline letters has its frame drawn to the church letters' frames (1.63, p < 0.005); frames alone assign Colossae–Laodicea"
+      ],
+      [
+        "R",
+        "PAUL-TRACE (Colossians): addressed into Revelation's seventh church, Laodicea named four times and the letter sent there; the hymn gives Christ the speaker's titles (πρωτότοκος with νεκρός only at Col 1:18 and Rev 1:5)"
+      ]
+    ],
+    "vision_owes": "The east's shaft is open between Hebrews and 1 John (O; CR 5.19f).",
+    "received_full": "Colossians is a letter to the church at Colossae, by Paul or (as many hold) a disciple after him, against a local \"philosophy\"; its Christ-hymn draws on Jewish Wisdom (Prov 8; Wis 7). Hebrews is an anonymous homily. Neither is placed in a middle by any ancient list except the Muratorian's order for Colossae (fourth of seven).",
+    "received_stands_on": [
+      [
+        "R",
+        "authorship and occasion, argued"
+      ],
+      [
+        "T",
+        "Prov 8:22; Wis 7:26"
+      ],
+      [
+        "V",
+        "the Fragment's order (4.1)"
+      ]
+    ],
+    "received_rows": [
+      "R14",
+      "R17"
+    ],
+    "received_owes": "Why the one letter of nine whose frame is drawn to the church letters' frames is the one the oldest list puts fourth of seven, and why it is addressed into Revelation's seventh church.",
+    "standing": {
+      "vision": "R · L · I-x",
+      "received": "R · T · V"
+    }
   },
   "TM-43": {
-    "question": "Narrated death and a proposed custody reading — what does each account establish?",
-    "proposal": "The custody reading has defined objects and a route to their records.",
-    "received": "Reading the witnesses as persons supplies an interpretation of the narrative; it does not establish that a textual realization is impossible.",
-    "unsupported_received_transition": "Reading the witnesses as persons supplies an interpretation of the narrative; it does not establish that a textual realization is impossible.",
+    "question": "Is the witnesses' death the custody of the two middles?",
+    "proposal": "The witnesses are killed, lie in the street, and stand up again; the two shafts, Hebrews with no sender and Colossae pointing to a letter no one has, met that fate (3.11).",
+    "received": "The death and rising of the two witnesses is the church's martyrdom and vindication, after Christ's own.",
+    "unsupported_received_transition": "the narrative read as martyrdom → no custody of books",
     "comparison_source": "macula",
     "comparison_needle": "REV 11:7!",
-    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "T",
+        "Rev 11:7–11"
+      ],
+      [
+        "R",
+        "the vision's reading, on 3.10; Hebrews filed with Paul (5.12) and the letter from Laodicea not kept (4.4)"
+      ]
+    ],
+    "vision_owes": "The reading is the vision's; the custody of each middle is at 4.4 and 5.6–5.12.",
+    "received_full": "The two witnesses' death in the great city \"where their Lord was crucified\", their exposure for three and a half days and their rising tell the church's faithful witness, martyrdom and vindication in the pattern of Christ.",
+    "received_stands_on": [
+      [
+        "T",
+        "Rev 11:8"
+      ],
+      [
+        "R",
+        "martyrdom and vindication"
+      ]
+    ],
+    "received_rows": [
+      "R21"
+    ],
+    "received_owes": "None beyond the readings of 4.4 and 5.6–5.12.",
+    "standing": {
+      "vision": "T · R",
+      "received": "T · R"
+    }
   },
   "TM-44": {
-    "question": "Seven addresses, nine letters, private letters outside — what does each account establish?",
-    "proposal": "The grouping is a substantive corpus operation, not the trivial number of documents.",
-    "received": "Earlier component letters do not establish an earlier seven-church corpus; their occasional circulation does not by itself supply the later configuration.",
-    "unsupported_received_transition": "Earlier component letters do not establish an earlier seven-church corpus; their occasional circulation does not by itself supply the later configuration.",
-    "comparison_source": "ancestors",
-    "comparison_needle": "## IV.2",
-    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+    "question": "Is the west counted by name, not by sheet?",
+    "proposal": "Seven names, seven places; two letters to one church count one name; the letters to persons stand outside the seven (4.2).",
+    "received": "The Fragment's seven churches are a rhetorical device to match Revelation; it lists thirteen letters of Paul.",
+    "unsupported_received_transition": "a list of thirteen letters → no count by name",
+    "comparison_source": "muratorian",
+    "comparison_needle": "sibus licet pro correbtione Iteretur una",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "V",
+        "the Fragment: pro correbtione iteretur (l. 1838); ad filemonem una et at titu una et ad tymotheu duas pro affecto et dilectione (ll. 1844–1846)"
+      ],
+      [
+        "L",
+        "CR 5.19t (9 Dec 11:37): \"in paul one place name across any number of letters represents one branch\""
+      ]
+    ],
+    "vision_owes": "Nothing beyond the reading.",
+    "received_full": "The Fragment lists Paul's thirteen letters: nine to seven churches and four to persons. Its count of seven churches serves a rhetorical match with Revelation's seven, and the letters to persons are accepted for their use in church order.",
+    "received_stands_on": [
+      [
+        "V",
+        "the Fragment"
+      ],
+      [
+        "N",
+        "the seven as rhetoric (R23)"
+      ]
+    ],
+    "received_rows": [
+      "R23"
+    ],
+    "received_owes": "Why the list counts the second letter to a church as a repetition, not a new member, if the seven is only rhetoric.",
+    "standing": {
+      "vision": "V · L",
+      "received": "V · N"
+    }
   },
   "TM-45": {
-    "question": "The middle follows the registered order — what does each account establish?",
-    "proposal": "Colossae is fourth under the declared ancient order before the additional pairings are considered.",
-    "received": "The availability of other orders does not show this particular attested order to be random or historically meaningless.",
-    "unsupported_received_transition": "The availability of other orders does not show this particular attested order to be random or historically meaningless.",
-    "comparison_source": "vision",
-    "comparison_needle": "4.1.",
-    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+    "question": "Does the western lampstand put Colossae in the middle?",
+    "proposal": "Corinth, Ephesus, Philippi; Colossae the shaft; Galatia, Thessalonica, Rome (4.3).",
+    "received": "The Fragment's order is an arbitrary or traditional list order with no middle.",
+    "unsupported_received_transition": "a list order → no middle",
+    "comparison_source": "muratorian",
+    "comparison_needle": "apostolus paulus sequens prodecessoris sui",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "V",
+        "the Fragment's order (4.1)"
+      ],
+      [
+        "R",
+        "CR 5.19b–d; Thessalonica's one rare word, αἰφνίδιος (1 Thess 5:3; Luke 21:34)"
+      ]
+    ],
+    "vision_owes": "The threes' relation to the Gospels is given, not tested (6.7; CR 5.19w).",
+    "received_full": "The Fragment's order of the Pauline churches is its own and differs from the manuscripts' order by length (Romans first); it has no middle.",
+    "received_stands_on": [
+      [
+        "M",
+        "the manuscript orders"
+      ],
+      [
+        "N",
+        "no middle"
+      ]
+    ],
+    "received_rows": [
+      "R19"
+    ],
+    "received_owes": "Why the letter in the fourth place of the Fragment's seven is the one FRAME-01 alone draws to the church letters' frames (3.10).",
+    "standing": {
+      "vision": "V · R",
+      "received": "M · N"
+    }
   },
   "TM-46": {
-    "question": "Colossae names both western companions within the cohort — what does each account establish?",
-    "proposal": "The specific conjunction and ordinal placement form an inspectable case; the name count is not asserted over all Pauline titles.",
-    "received": "Hymnic background or Pauline chronology alone does not explain the conjunction, its fourth position or its Laodicean link.",
-    "unsupported_received_transition": "Hymnic background or Pauline chronology alone does not explain the conjunction, its fourth position or its Laodicean link.",
-    "comparison_source": "macula",
-    "comparison_needle": "COL 4:10!",
-    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+    "question": "Does Colossae stand on the line to the centre?",
+    "proposal": "Colossae names both western Gospels' names, orders the missing letter from Laodicea read, and speaks of the Son in Laodicea's title (4.4).",
+    "received": "Colossians names Paul's companions as greeters, refers to a lost letter to Laodicea (or Ephesians), and draws its hymn from Jewish Wisdom.",
+    "unsupported_received_transition": "names, a lost letter and a Wisdom hymn, each explained by its occasion → no line to the centre",
+    "comparison_source": "paul-trace",
+    "comparison_needle": "### What Colossians shows",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "C",
+        "COUNTS 4.4: Μᾶρκος and Λουκᾶς together at Col 4:10, 14; Phlm 24; 2 Tim 4:11; Λαοδίκεια four times in Colossians and at Rev 1:11; 3:14; πρωτότοκος πάσης κτίσεως at Col 1:15 only; πρωτότοκος (ἐκ) τῶν νεκρῶν at Col 1:18 and Rev 1:5 only; ἡ ἀρχὴ τῆς κτίσεως as a title at Rev 3:14 only"
+      ],
+      [
+        "R",
+        "PAUL-TRACE (CR 5.19ey): 86 of 95 verses inside units recomposing Revelation; the hymn's order is Rev 1:5–6 turned; Laodicea's riches through the letter; the angel-worship warning is the seer's error seen from outside (Col 2:18; Rev 19:10; 22:8–9); σύνδουλος shared with Revelation alone outside Matthew's parables"
+      ],
+      [
+        "I-x",
+        "FRAME-01 (3.10)"
+      ]
+    ],
+    "vision_owes": "The letter from Laodicea is not in hand; the received side's \"lost\" has no witness either (§R17).",
+    "received_full": "Colossians, by Paul or a disciple, sends greetings from his companions Mark and Luke; it asks that the Laodiceans' letter be read, a letter now lost or identified with Ephesians (Marcion); its hymn (1:15–20) adapts Jewish Wisdom speculation (Prov 8:22; Wis 7:26), and Rev 3:14 draws on the same tradition independently.",
+    "received_stands_on": [
+      [
+        "T",
+        "Col 4:10, 14, 16"
+      ],
+      [
+        "H",
+        "\"lost\", or Ephesians (R17)"
+      ],
+      [
+        "T",
+        "Prov 8:22; Wis 7:26"
+      ],
+      [
+        "H",
+        "a shared tradition (R3)"
+      ]
+    ],
+    "received_rows": [
+      "R17",
+      "R3"
+    ],
+    "received_owes": "Why the one pair πρωτότοκος with νεκρός stands only in Col 1:18 and Rev 1:5, which Wisdom does not have, and why the letter sends itself to Laodicea.",
+    "standing": {
+      "vision": "C · R · I-x",
+      "received": "T · H"
+    }
   },
   "TM-47": {
-    "question": "One lexical family in different voices — what does each account establish?",
-    "proposal": "The argument concerns transformed predication rather than a bare shared-word tally.",
-    "received": "A Pauline autobiography assigned through Acts does not independently decide the speaker-position or exclude literary role-taking in the letter.",
-    "unsupported_received_transition": "A Pauline autobiography assigned through Acts does not independently decide the speaker-position or exclude literary role-taking in the letter.",
+    "question": "Does the west speak in its addressees' voices?",
+    "proposal": "Paul hands a community's claim back, names the addressee aloud, and takes over the first person; ταλαίπωρος, Laodicea's word, in three voices (4.5).",
+    "received": "Paul's first person is autobiography or diatribe style; 1 Cor 4:8 is irony; ταλαίπωρος is a common word.",
+    "unsupported_received_transition": "first person read as autobiography or diatribe → no voices of the addressed",
     "comparison_source": "macula",
     "comparison_needle": "ROM 7:24!",
-    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "T",
+        "1 Cor 4:8; Rom 2:17; 7:24"
+      ],
+      [
+        "C",
+        "COUNTS 4.5: ταλαίπωρος at Rom 7:24 and Rev 3:17 only; ταλαιπωρέω at Jas 4:8 (Nestle 1904; 4:9 common); ταλαιπωρία at Jas 5:1 and Rom 3:16 (a quotation of Isa 59:7, not counted)"
+      ],
+      [
+        "R",
+        "CR 5.19ao; 5.19ab"
+      ],
+      [
+        "L",
+        "CR 5.19ao (9 Dec 13:39): the branch rule is voice"
+      ]
+    ],
+    "vision_owes": "Nothing beyond the reading and the counts.",
+    "received_full": "Paul's rhetoric uses irony (1 Cor 4:8), the diatribe's imagined interlocutor (Rom 2:17), and a first person that is autobiography or a representative \"I\" (Rom 7:24); ταλαίπωρος is an ordinary word for misery.",
+    "received_stands_on": [
+      [
+        "R",
+        "the diatribe and the representative \"I\""
+      ],
+      [
+        "N",
+        "that the shared word is ordinary"
+      ]
+    ],
+    "received_rows": [
+      "R9",
+      "R22"
+    ],
+    "received_owes": "Why the ordinary word stands in the New Testament only at Rom 7:24 and Rev 3:17, the Laodicean's self-ignorance and the \"I\" that knows itself wretched.",
+    "standing": {
+      "vision": "T · C · R · L",
+      "received": "R · N"
+    }
   },
   "TM-48": {
-    "question": "An inversion of organizing kinds — what does each account establish?",
-    "proposal": "The hypothesis names the level of relation it asks a model to detect.",
-    "received": "Failure of a one-to-one pairing does not refute this different organizing relation or authenticate a received direction of borrowing.",
-    "unsupported_received_transition": "Failure of a one-to-one pairing does not refute this different organizing relation or authenticate a received direction of borrowing.",
+    "question": "Are the fronts doubles that invert kind?",
+    "proposal": "Paul's front is named by place, the east's by person; the doubles do not mirror, they invert kind (4.6).",
+    "received": "The Pauline letters and the catholic letters are two collections named by convention, by recipient and by author respectively.",
+    "unsupported_received_transition": "two naming conventions → no doubles",
     "comparison_source": "vision",
-    "comparison_needle": "4.2.",
-    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+    "comparison_needle": "4.6. That is the west",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "L",
+        "CR 5.19ag (9 Dec 12:41): \"doppelganger does not mean mirror. pauls named places to the easts named people\""
+      ],
+      [
+        "R",
+        "CR 5.19ao; 5.19i–j"
+      ],
+      [
+        "L",
+        "CR 5.19fu: east to gather the tribes, west with light for the nations; Gal 2:9 names the east's senders as sent to the circumcision"
+      ]
+    ],
+    "vision_owes": "The ledger of sender and address, letter by letter (9.5).",
+    "received_full": "Paul's letters are named by their recipients because they were sent to particular churches; the catholic letters by their authors because they were general. The difference is one of occasion and convention.",
+    "received_stands_on": [
+      [
+        "R",
+        "naming by recipient and by author, explained by occasion"
+      ],
+      [
+        "N",
+        "no relation between the collections"
+      ]
+    ],
+    "received_rows": [
+      "R22"
+    ],
+    "received_owes": "Why the two conventions fall on the two sides Gal 2:9 divides, the nations and the circumcision.",
+    "standing": {
+      "vision": "L · R",
+      "received": "R · N"
+    }
   },
   "TM-49": {
     "question": "Is the east a seven counted by name, five in hand and two missing?",

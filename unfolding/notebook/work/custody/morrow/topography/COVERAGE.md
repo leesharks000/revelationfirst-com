@@ -54,12 +54,12 @@
 
 | Entry | Paragraph | Kind |
 |---|---|---|
-| TM-01 | 0.6 | editorial construction |
-| TM-02 | 1.3 | historical-literary argument |
+| TM-01 | 0.6 | a figure of printing, with the author's rulings |
+| TM-02 | 1.3 | the author's ruling, with its argument |
 | TM-03 | 2.8 | a whole-text reading, a second reading, and an arrangement study |
-| TM-04 | 3.3 | primary-text route |
-| TM-05 | 3.8 | architectural hypothesis |
-| TM-06 | 4.1 | testimony and structural inference |
+| TM-04 | 3.3 | a witness at its seat |
+| TM-05 | 3.8 | the author's ruling with its reading |
+| TM-06 | 4.1 | a witness at its seat |
 | TM-07 | 5.11 | lists read at their seats |
 | TM-08 | 5.5 | a reading at the seat, with counts and a trace |
 | TM-09 | 6.8 | arithmetic, with counts |
@@ -67,41 +67,41 @@
 | TM-11 | 9.9 | direction argued at the body; relation at the letter |
 | TM-12 | 9.11 | failed and held results, each at its address |
 | TM-13 | 10.3 | a citation by first line, counted and traced, with the reading that declines it |
-| TM-14 | A.3 | source-critical argument |
-| TM-15 | A.5 | reception and provenance argument |
-| TM-16 | A.7 | documented reception use |
+| TM-14 | A.3 | sources read at their seats |
+| TM-15 | A.5 | a witness at its seat |
+| TM-16 | A.7 | readings from the dossier |
 | TM-17 | 9.10 | the collection, taken apart part by part |
-| TM-18 | 13.3 | editorial specification and institutional claims |
-| TM-19 | 1.1 | located textual grounds and comparative inference |
-| TM-20 | 1.2 | located textual grounds and comparative inference |
-| TM-21 | 1.4 | located textual grounds and comparative inference |
-| TM-22 | 1.5 | located textual grounds and comparative inference |
-| TM-23 | 1.6 | located textual grounds and comparative inference |
-| TM-24 | 1.7 | located textual grounds and comparative inference |
-| TM-25 | 2.1 | located textual grounds and comparative inference |
-| TM-26 | 2.2 | located textual grounds and comparative inference |
-| TM-27 | 2.3 | located textual grounds and comparative inference |
-| TM-28 | 2.4 | located textual grounds and comparative inference |
-| TM-29 | 2.5 | located textual grounds and comparative inference |
+| TM-18 | 13.3 | the author's rulings, with the cards they stand on |
+| TM-19 | 1.1 | the received reading, as the vision states it |
+| TM-20 | 1.2 | the book's commands, read in its Greek |
+| TM-21 | 1.4 | the book's figures, read as positions |
+| TM-22 | 1.5 | the author's ruling, standing on the frame rows |
+| TM-23 | 1.6 | the author's ruling |
+| TM-24 | 1.7 | a reading whose evidence is at 10.12 |
+| TM-25 | 2.1 | the book's scene, read in its Greek |
+| TM-26 | 2.2 | a counted word with its antecedents and a reader |
+| TM-27 | 2.3 | the book reading its own furniture |
+| TM-28 | 2.4 | a reading with a count |
+| TM-29 | 2.5 | a synopsis of the centre |
 | TM-30 | 2.6 | located textual grounds, a rival identification read at its seat |
 | TM-31 | 2.7 | a ruling, and the readings that now stand under it |
 | TM-32 | 2.9 | a distributed motif, read, with its unlocated member kept |
 | TM-33 | 2.10 | a located row, read at both seats, with the received parallel stated |
 | TM-34 | 2.11 | a genre step, with the order of composition left as Lee ruled it |
-| TM-35 | 3.1 | located textual grounds and comparative inference |
-| TM-36 | 3.2 | located textual grounds and comparative inference |
-| TM-37 | 3.4 | located textual grounds and comparative inference |
-| TM-38 | 3.5 | located textual grounds and comparative inference |
-| TM-39 | 3.6 | located textual grounds and comparative inference |
-| TM-40 | 3.7 | located textual grounds and comparative inference |
-| TM-41 | 3.9 | located textual grounds and comparative inference |
-| TM-42 | 3.10 | located textual grounds and comparative inference |
-| TM-43 | 3.11 | located textual grounds and comparative inference |
-| TM-44 | 4.2 | located textual grounds and comparative inference |
-| TM-45 | 4.3 | located textual grounds and comparative inference |
-| TM-46 | 4.4 | located textual grounds and comparative inference |
-| TM-47 | 4.5 | located textual grounds and comparative inference |
-| TM-48 | 4.6 | located textual grounds and comparative inference |
+| TM-35 | 3.1 | the figure read in its text |
+| TM-36 | 3.2 | a count from the figure |
+| TM-37 | 3.4 | a model law with its source |
+| TM-38 | 3.5 | a text read at its seat |
+| TM-39 | 3.6 | a comparison at the seat |
+| TM-40 | 3.7 | a bounded count |
+| TM-41 | 3.9 | a count |
+| TM-42 | 3.10 | two placements, two arguments |
+| TM-43 | 3.11 | a reading of the narrated death |
+| TM-44 | 4.2 | a witness at its seat, with the branch rule |
+| TM-45 | 4.3 | the model applied to the registered order |
+| TM-46 | 4.4 | counts and a trace |
+| TM-47 | 4.5 | a reading with counts |
+| TM-48 | 4.6 | the author's ruling |
 | TM-49 | 5.1 | a count read at its witness, beside the model |
 | TM-50 | 5.2 | a form read in the letters' openings |
 | TM-51 | 5.3 | an order read at its text |
@@ -202,7 +202,12 @@
   },
   "paired_accounts_required_and_present": 95,
   "two_sided_cards": [
+    "TM-01",
+    "TM-02",
     "TM-03",
+    "TM-04",
+    "TM-05",
+    "TM-06",
     "TM-07",
     "TM-08",
     "TM-09",
@@ -210,12 +215,41 @@
     "TM-11",
     "TM-12",
     "TM-13",
+    "TM-14",
+    "TM-15",
+    "TM-16",
     "TM-17",
+    "TM-18",
+    "TM-19",
+    "TM-20",
+    "TM-21",
+    "TM-22",
+    "TM-23",
+    "TM-24",
+    "TM-25",
+    "TM-26",
+    "TM-27",
+    "TM-28",
+    "TM-29",
     "TM-30",
     "TM-31",
     "TM-32",
     "TM-33",
     "TM-34",
+    "TM-35",
+    "TM-36",
+    "TM-37",
+    "TM-38",
+    "TM-39",
+    "TM-40",
+    "TM-41",
+    "TM-42",
+    "TM-43",
+    "TM-44",
+    "TM-45",
+    "TM-46",
+    "TM-47",
+    "TM-48",
     "TM-49",
     "TM-50",
     "TM-51",
@@ -279,36 +313,10 @@
     "rows_on_H_or_N_alone": 14,
     "rows_with_V": 7
   },
-  "transition_field_not_a_transition": [
-    "TM-19",
-    "TM-20",
-    "TM-21",
-    "TM-22",
-    "TM-23",
-    "TM-24",
-    "TM-25",
-    "TM-26",
-    "TM-27",
-    "TM-28",
-    "TM-29",
-    "TM-35",
-    "TM-36",
-    "TM-37",
-    "TM-38",
-    "TM-39",
-    "TM-40",
-    "TM-41",
-    "TM-42",
-    "TM-43",
-    "TM-44",
-    "TM-45",
-    "TM-46",
-    "TM-47",
-    "TM-48"
-  ],
+  "transition_field_not_a_transition": [],
   "open_steps_by_side": {
     "vision": 95,
-    "received": 61
+    "received": 95
   },
   "inferential_rule_checks": {
     "kind": "synthetic rule checks, not historical experiments",
