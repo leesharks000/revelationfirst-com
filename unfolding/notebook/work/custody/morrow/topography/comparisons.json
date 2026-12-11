@@ -2458,12 +2458,12 @@
         "Jude 1, ἀδελφὸς δὲ Ἰακώβου"
       ],
       [
-        "M",
-        "Vaticanus and Alexandrinus: James, Peter, John, Jude, from the catalogues"
-      ],
-      [
         "L",
         "CR 5.19fu: the east the front sent to the tribes; the three of Gal 2:9 are those sent to the circumcision"
+      ],
+      [
+        "V",
+        "the catholic order James, Peter, John, Jude: Laodicea's list, which Gregory gives as Alexandrinus's order, and Athanasius's (SEAT-READINGS-1211 §§8, 10, 18); for Vaticanus, from the catalogues"
       ]
     ],
     "vision_owes": "The persons' order is Gal 2:9's and the letters' order the codices'; that the lampstand's three above are the pillars is the vision's step. A witness reading Gal 2:9 as the letters' order is not in hand.",
@@ -2487,7 +2487,7 @@
     ],
     "received_owes": "Why the Greek codices order the eastern letters as Gal 2:9 orders the pillars, and why the pillars there are named as the ones sent to the circumcision.",
     "standing": {
-      "vision": "T · M · L",
+      "vision": "T · L · V",
       "received": "T · M · N"
     }
   },
@@ -2694,16 +2694,20 @@
         "Tertullian, De pud. 20"
       ],
       [
-        "M",
-        "Sinaiticus: Revelation, then Barnabas, then Hermas, from the catalogues"
-      ],
-      [
         "R",
         "EAST-TRACE (CR 5.19es): 166 of 194 sections inside units recomposing Revelation; chapter 15 runs Rev 20–21 in order; five quotations changed into Revelation's wording; ποδήρης with Rev 1:13 alone"
       ],
       [
         "L",
         "CR 5.19t and 5.19dq: two writings under one name, one branch"
+      ],
+      [
+        "V",
+        "Sinaiticus: Evv Paul (2 Th He) Apg Kath Apk Barn Herm (Gregory, Textkritik I)"
+      ],
+      [
+        "V",
+        "the Claromontanus list: Barnabae Epist. ver. DCCCL after Jude and before Revelation, which Westcott takes by its length to be Hebrews (App. D XX)"
       ]
     ],
     "vision_owes": "Whose name stands in the midst, Hebrews' own blank or Barnabas on Tertullian's title, is left as the paragraph leaves it: the count does not change.",
@@ -2731,7 +2735,7 @@
     ],
     "received_owes": "An account of the five quotations Barnabas changes into Revelation's wording, and of chapter 15 running Rev 20–21 in order, which the allegorical method and the common stock do not give.",
     "standing": {
-      "vision": "V · M · R · L",
+      "vision": "V · R · L",
       "received": "R · N · V · M"
     }
   },
@@ -2808,8 +2812,8 @@
         "HE II.23.25: the seven as letters"
       ],
       [
-        "M",
-        "Hebrews among Paul's letters in the codices (after Romans in P46; after 2 Thessalonians in Vaticanus and Sinaiticus), from the catalogues"
+        "V",
+        "Hebrews' place at the seats (Scrivener 1894): after 2 Thessalonians in B, א, A, C; between Galatians and Ephesians in the exemplar of B's sections; before Galatians in the Thebaic; after Philemon in Claromontanus's text. P46 not read"
       ]
     ],
     "vision_owes": "The conversion is argued from the end state and the lists; a witness to the earlier count by name is not in hand (as at 5.1).",
@@ -2829,7 +2833,7 @@
     ],
     "received_owes": "Why the received seven falls on the book's number while counting letters under four names, and why the anonymous letter was moved to the other front.",
     "standing": {
-      "vision": "L · R · V · M",
+      "vision": "L · R · V",
       "received": "M · N"
     }
   },
@@ -4237,15 +4241,15 @@
         "5.6: Origen and Tertullian, at their seats"
       ],
       [
-        "M",
-        "the codices that file Hebrews with Paul, from the catalogues"
-      ],
-      [
         "R",
         "§5.5–5.6; CR 5.19ae, 5.19n: the shaft"
+      ],
+      [
+        "V",
+        "the codices file Hebrews with Paul, at different places (Scrivener 1894); the list Claromontanus carries does not file it with Paul and sets a letter of its length under Barnabas's name after Jude, before Revelation (Westcott App. D XX, ut videtur)"
       ]
     ],
-    "vision_owes": "A dated configuration that sets Hebrews in the east before any surviving filing: the vision's east is a structure argued at §5, not a shelf read in a manuscript, and the paragraph's 'stood' is the structure's.",
+    "vision_owes": "A dated configuration that sets Hebrews in the east before any surviving filing. The Claromontanus list comes nearest, on Westcott's reading of its line count; its date is not read here.",
     "received_full": "Hebrews is an anonymous homily of the late first century, by an unknown author of the Pauline circle; its filing with Paul in the east and its exclusion in the west until the fourth century are the history of its attribution, nothing more.",
     "received_stands_on": [
       [
@@ -4262,7 +4266,7 @@
     ],
     "received_owes": "An author, a place and a circle for the homily from a text; and a reason the filing needed a reason supplied for the absent name, if it was never in a place where names were expected.",
     "standing": {
-      "vision": "V · M · R",
+      "vision": "V · R",
       "received": "V · N"
     }
   },
@@ -4284,19 +4288,19 @@
         "Barnabas, Ἐπιστολὴ Βαρνάβα, at the seat; HE III.25.4"
       ],
       [
-        "M",
-        "Sinaiticus, Barnabas after Revelation (catalogue)"
-      ],
-      [
         "R",
         "EAST-TRACE (CR 5.19es): Barnabas read against Revelation whole; §5.12"
       ],
       [
         "V",
         "the drop, at the seats: Athanasius, Festal Letter 39, reads the Didache and the Shepherd and names no Barnabas; Nicephorus files Βαρνάβα ἐπιστολή among the disputed, beside Revelation; the Claromontanus list has Barnabae Epist. after Jude and before Revelation, obelized by a later hand (Westcott App. D XIV, XIX, XX)"
+      ],
+      [
+        "V",
+        "Sinaiticus: … Apk Barn Herm (Gregory, Textkritik I)"
       ]
     ],
-    "vision_owes": "Sinaiticus's order is from the catalogue; the lists are read in Westcott's printing.",
+    "vision_owes": "The lists are read in Westcott's printing, not in their manuscripts.",
     "received_full": "The letter from Laodicea is lost, or is Ephesians; the letter before 1 Corinthians is lost; Barnabas is Alexandrian, late first or early second century, read for a time and rightly left out.",
     "received_stands_on": [
       [
@@ -4318,7 +4322,7 @@
     ],
     "received_owes": "For Barnabas, a reading against Revelation whole at the grain of EAST-TRACE, or a reason the one done does not bear; for the named letters, why 'lost' is the reading when a count of seven is kept without them.",
     "standing": {
-      "vision": "T · V · M · R",
+      "vision": "T · V · R",
       "received": "H · M · N"
     }
   },
@@ -4424,18 +4428,18 @@
       ],
       [
         "M",
-        "Vaticanus, Alexandrinus, Sinaiticus: the orders, from the catalogues"
-      ],
-      [
-        "M",
         "Luther 1522: the four at the back, unnumbered (Pitts)"
       ],
       [
         "L",
         "Lee, 2026-12-11 16:19: \"the structure of the book is also a claum about a univeralizing law. this is the law. in greek. heading east to gather in the tribes and west with light for the nations\". Vaticanus and Alexandrinus set the east before Paul: the tribes first, then the nations, the order of Rom 1:16 (Ἰουδαίῳ τε πρῶτον καὶ Ἕλληνι) and of Rev 7:4–9"
+      ],
+      [
+        "V",
+        "Alexandrinus: Evv Apg Kath Paul (He Tim) Apk, then 1–2 Clement; Sinaiticus: Evv Paul (2 Th He) Apg Kath Apk Barn Herm (Gregory, Textkritik I); Vaticanus: the catholic letters after Acts (Scrivener 1894)"
       ]
     ],
-    "vision_owes": "'The great Greek codices run the told lives, Acts, the catholic letters, and then Paul': Vaticanus and Alexandrinus do; Sinaiticus runs Paul before Acts. The sentence wants 'Vaticanus and Alexandrinus', or 'two of the three'. Luther's preface is unread at a seat.",
+    "vision_owes": "Luther's contents page is from a catalogue (Pitts). The sentence's owed correction ('Vaticanus and Alexandrinus', with Sinaiticus running Paul before Acts) is made in the v1.3 and v1.4 drafts.",
     "received_full": "The order of a canon list carries no doctrine; the printed order, Gospels, Acts, Paul, the catholic letters, Revelation, is a convention that settled late, and nothing follows from it.",
     "received_stands_on": [
       [

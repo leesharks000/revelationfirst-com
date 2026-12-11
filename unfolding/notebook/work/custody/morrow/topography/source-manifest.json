@@ -822,6 +822,20 @@
       "sha256": "a42c42f6d81fc9af719afad5a906cb676ac945c3ac4de6ff4ebd7dc6fe80bddd",
       "bytes": 26226,
       "url": "https://github.com/leesharks000/revelationfirst-com/blob/eae7739db2dede527f778f20f5b020ae64a44ad2/unfolding/notebook/work/custody/SEAT-READINGS-1211.md"
+    },
+    {
+      "id": "seat-readings-3",
+      "file": "seat-readings-1211c.md",
+      "path": "unfolding/notebook/work/custody/SEAT-READINGS-1211.md",
+      "repository": "leesharks000/revelationfirst-com",
+      "commit": "8264ee28ab79e0102d1ef98075191689ad9a0df0",
+      "git_blob": "34b1ef4e919ca2b027bfdd16580f648106f0fb19",
+      "license": "CC BY 4.0 (the readings); the transcribed passages are public domain",
+      "edition": "Seat readings of 11 December 2026, §18: the codices' orders in Gregory, Textkritik I (1900) and Scrivener, Plain Introduction I (1894)",
+      "read_scope": "§18",
+      "sha256": "a1d1a13f0ff250bbd397841bd027ec71ffe9419b2ad5788134d63850a1d62004",
+      "bytes": 29866,
+      "url": "https://github.com/leesharks000/revelationfirst-com/blob/8264ee28ab79e0102d1ef98075191689ad9a0df0/unfolding/notebook/work/custody/SEAT-READINGS-1211.md"
     }
   ]
 }

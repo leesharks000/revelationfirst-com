@@ -1831,6 +1831,7 @@ GENERATION entry 13 is the row: Peter's "righteous angel" is the seer's mistake 
 - [macula, lines 101955–101955](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L101955-L101955): the pillars and the division.
 - [macula, lines 127492–127492](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L127492-L127492): the brother of James.
 - [custody-1211, lines 426–426](https://github.com/leesharks000/revelationfirst-com/blob/bea026febff5251fb379e1f07e5d7c48585a5c2c/unfolding/notebook/work/custody/CUSTODY-RELATIONS.md#L426-L426): the law.
+- [seat-readings-3, lines 182–203](https://github.com/leesharks000/revelationfirst-com/blob/8264ee28ab79e0102d1ef98075191689ad9a0df0/unfolding/notebook/work/custody/SEAT-READINGS-1211.md#L182-L203): the codices at the seat.
 
 **Does the east run in the pillars' order, and why those three?**
 
@@ -1838,8 +1839,8 @@ GENERATION entry 13 is the row: Peter's "righteous angel" is the seer's mistake 
 
 - **T**: Gal 2:9: Ἰάκωβος καὶ Κηφᾶς καὶ Ἰωάνης, οἱ δοκοῦντες στῦλοι εἶναι … ἵνα ἡμεῖς εἰς τὰ ἔθνη, αὐτοὶ δὲ εἰς τὴν περιτομήν
 - **T**: Jude 1, ἀδελφὸς δὲ Ἰακώβου
-- **M**: Vaticanus and Alexandrinus: James, Peter, John, Jude, from the catalogues
 - **L**: CR 5.19fu: the east the front sent to the tribes; the three of Gal 2:9 are those sent to the circumcision
+- **V**: the catholic order James, Peter, John, Jude: Laodicea's list, which Gregory gives as Alexandrinus's order, and Athanasius's (SEAT-READINGS-1211 §§8, 10, 18); for Vaticanus, from the catalogues
 - *Owed:* The persons' order is Gal 2:9's and the letters' order the codices'; that the lampstand's three above are the pillars is the vision's step. A witness reading Gal 2:9 as the letters' order is not in hand.
 
 **The received reading.** Gal 2:9 names James, Cephas and John as the 'pillars' of the Jerusalem church, in Paul's account of the conference at which the mission was divided between them and him. The Greek manuscripts order the catholic letters James, Peter, John, Jude, explained as the precedence of the Jerusalem leadership or as an accident of the collection; the Latin order put Peter first. Gal 2:9 names the leaders of the Jerusalem church in Paul's account of the conference; the order of the catholic letters is an order of precedence or of collection.
@@ -1852,7 +1853,7 @@ GENERATION entry 13 is the row: Peter's "righteous angel" is the seer's mistake 
 
 **The received transition, needing a warrant:** the pillars named as persons in Jerusalem → no order for the letters filed under their names.
 
-**Standing.** The vision: T · M · L. The received reading: T · M · N.
+**Standing.** The vision: T · L · V. The received reading: T · M · N.
 
 [Where the received reading is examined](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L101955-L101955). **Operation:** read the order of names at Gal 2:9 beside the order of the letters in the codices. **Scope:** §5.3.
 
@@ -2002,6 +2003,7 @@ GENERATION entry 13 is the row: Peter's "righteous angel" is the seer's mistake 
 - [tertullian-pud, lines 41–41](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/tertullian-csel/text/tertullian-de-pudicitia.txt#L41-L41): Tertullian.
 - [east-trace, lines 802–831](https://github.com/leesharks000/revelationfirst-com/blob/8775872a8effb30c908325aec0a1bc7704c59d02/unfolding/notebook/work/custody/paper/east/EAST-TRACE.md#L802-L831): Barnabas read against Revelation whole.
 - [custody-1211, lines 370–370](https://github.com/leesharks000/revelationfirst-com/blob/bea026febff5251fb379e1f07e5d7c48585a5c2c/unfolding/notebook/work/custody/CUSTODY-RELATIONS.md#L370-L370): two writings, one name.
+- [seat-readings-3, lines 182–203](https://github.com/leesharks000/revelationfirst-com/blob/8264ee28ab79e0102d1ef98075191689ad9a0df0/unfolding/notebook/work/custody/SEAT-READINGS-1211.md#L182-L203): the codices at the seat.
 
 **Does Barnabas hold an eastern seat, and under whose name?**
 
@@ -2010,9 +2012,10 @@ GENERATION entry 13 is the row: Peter's "righteous angel" is the seer's mistake 
 - **V**: Barnabas read whole (Lake 1912, the seat)
 - **V**: HE VI.14.1: Clement's Outlines take Jude, the remaining catholic letters, Barnabas and the Apocalypse called Peter's
 - **V**: Tertullian, De pud. 20
-- **M**: Sinaiticus: Revelation, then Barnabas, then Hermas, from the catalogues
 - **R**: EAST-TRACE (CR 5.19es): 166 of 194 sections inside units recomposing Revelation; chapter 15 runs Rev 20–21 in order; five quotations changed into Revelation's wording; ποδήρης with Rev 1:13 alone
 - **L**: CR 5.19t and 5.19dq: two writings under one name, one branch
+- **V**: Sinaiticus: Evv Paul (2 Th He) Apg Kath Apk Barn Herm (Gregory, Textkritik I)
+- **V**: the Claromontanus list: Barnabae Epist. ver. DCCCL after Jude and before Revelation, which Westcott takes by its length to be Hebrews (App. D XX)
 - *Owed:* Whose name stands in the midst, Hebrews' own blank or Barnabas on Tertullian's title, is left as the paragraph leaves it: the count does not change.
 
 **The received reading.** The Epistle of Barnabas is an anonymous Christian treatise, usually placed in Alexandria and dated between 70 and 135 (after the temple's fall, before the revolt of Bar Kokhba, from 16.3–4); it reads the law allegorically against its Jewish observance. Clement of Alexandria quotes it as the apostle Barnabas's; Eusebius files it among the spurious; Sinaiticus includes it after Revelation. Tertullian's 'Barnabas to the Hebrews' is taken to mean Hebrews, a Western ascription of that letter, not this epistle. The Epistle of Barnabas is an Alexandrian treatise of the late first or early second century; Tertullian's "Barnabas to the Hebrews" means Hebrews.
@@ -2026,7 +2029,7 @@ GENERATION entry 13 is the row: Peter's "righteous angel" is the seer's mistake 
 
 **The received transition, needing a warrant:** a place and date assigned without witness → no relation to the eastern front.
 
-**Standing.** The vision: V · M · R · L. The received reading: R · N · V · M.
+**Standing.** The vision: V · R · L. The received reading: R · N · V · M.
 
 [Where the received reading is examined](https://github.com/leesharks000/revelationfirst-com/blob/8775872a8effb30c908325aec0a1bc7704c59d02/unfolding/notebook/work/custody/paper/east/EAST-TRACE.md#L802-L831). **Operation:** keep the two writings apart and the one name over them. **Scope:** §5.9; the Epistle of Barnabas.
 
@@ -2076,6 +2079,7 @@ GENERATION entry 13 is the row: Peter's "righteous angel" is the seer's mistake 
 - [vision, lines 267–267](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L267-L267): the paragraph.
 - [eusebius, lines 703–703](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/eusebius-historia-ecclesiastica/text/historia-ecclesiastica.txt#L703-L703): the seven as letters.
 - [custody-1211, lines 378–378](https://github.com/leesharks000/revelationfirst-com/blob/bea026febff5251fb379e1f07e5d7c48585a5c2c/unfolding/notebook/work/custody/CUSTODY-RELATIONS.md#L378-L378): the count by name.
+- [seat-readings-3, lines 182–203](https://github.com/leesharks000/revelationfirst-com/blob/8264ee28ab79e0102d1ef98075191689ad9a0df0/unfolding/notebook/work/custody/SEAT-READINGS-1211.md#L182-L203): the codices at the seat.
 
 **Was the east's count by name turned into a count by letters?**
 
@@ -2084,7 +2088,7 @@ GENERATION entry 13 is the row: Peter's "righteous angel" is the seer's mistake 
 - **L**: CR 5.19dy
 - **R**: the reading of 5.1 and 5.11
 - **V**: HE II.23.25: the seven as letters
-- **M**: Hebrews among Paul's letters in the codices (after Romans in P46; after 2 Thessalonians in Vaticanus and Sinaiticus), from the catalogues
+- **V**: Hebrews' place at the seats (Scrivener 1894): after 2 Thessalonians in B, א, A, C; between Galatians and Ephesians in the exemplar of B's sections; before Galatians in the Thebaic; after Philemon in Claromontanus's text. P46 not read
 - *Owed:* The conversion is argued from the end state and the lists; a witness to the earlier count by name is not in hand (as at 5.1).
 
 **The received reading.** By the late fourth century the East received seven catholic letters and fourteen of Paul, Hebrews among them (Athanasius, Festal Letter 39, 367); the West followed at Hippo (393) and Carthage (397). Seven is the number of the letters that won acceptance. The seven catholic letters were received; Hebrews joined Paul's letters as the fourteenth; nothing was turned.
@@ -2096,7 +2100,7 @@ GENERATION entry 13 is the row: Peter's "righteous angel" is the seer's mistake 
 
 **The received transition, needing a warrant:** the received end state → no conversion from an earlier count.
 
-**Standing.** The vision: L · R · V · M. The received reading: M · N.
+**Standing.** The vision: L · R · V. The received reading: M · N.
 
 [Where the received reading is examined](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/eusebius-historia-ecclesiastica/text/historia-ecclesiastica.txt#L703-L703). **Operation:** set the end state beside the count by name. **Scope:** §5.12.
 
@@ -3214,6 +3218,7 @@ Hebrews is filed with Paul in the codices (P46, א, A, B, from the catalogues, M
 - [vision, lines 255–255](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L255-L255): native attribution routes.
 - [vision, lines 618–618](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L618-L618): reported manuscript positions.
 - [eusebius, lines 2392–2392](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/eusebius-historia-ecclesiastica/text/historia-ecclesiastica.txt#L2392-L2392): Clement’s explanatory account.
+- [seat-readings-3, lines 182–203](https://github.com/leesharks000/revelationfirst-com/blob/8264ee28ab79e0102d1ef98075191689ad9a0df0/unfolding/notebook/work/custody/SEAT-READINGS-1211.md#L182-L203): the codices at the seat.
 
 **What stands under the east's middle?**
 
@@ -3221,9 +3226,9 @@ Hebrews is filed with Paul in the codices (P46, א, A, B, from the catalogues, M
 
 - **V**: HE VI.14.3–4: Clement's reason for the missing name, at the seat
 - **V**: 5.6: Origen and Tertullian, at their seats
-- **M**: the codices that file Hebrews with Paul, from the catalogues
 - **R**: §5.5–5.6; CR 5.19ae, 5.19n: the shaft
-- *Owed:* A dated configuration that sets Hebrews in the east before any surviving filing: the vision's east is a structure argued at §5, not a shelf read in a manuscript, and the paragraph's 'stood' is the structure's.
+- **V**: the codices file Hebrews with Paul, at different places (Scrivener 1894); the list Claromontanus carries does not file it with Paul and sets a letter of its length under Barnabas's name after Jude, before Revelation (Westcott App. D XX, ut videtur)
+- *Owed:* A dated configuration that sets Hebrews in the east before any surviving filing. The Claromontanus list comes nearest, on Westcott's reading of its line count; its date is not read here.
 
 **The received reading.** Hebrews is an anonymous homily of the late first century, by an unknown author of the Pauline circle; its filing with Paul in the east and its exclusion in the west until the fourth century are the history of its attribution, nothing more. Hebrews is an anonymous homily of the late first century, by an unknown author of the Pauline circle; its filing with Paul in the east and its exclusion in the west until the fourth century are the history of its attribution, nothing more..
 
@@ -3234,7 +3239,7 @@ Hebrews is filed with Paul in the codices (P46, א, A, B, from the catalogues, M
 
 **The received transition, needing a warrant:** Pauline filing with a supplied reason → the letter's only place.
 
-**Standing.** The vision: V · M · R. The received reading: V · N.
+**Standing.** The vision: V · R. The received reading: V · N.
 
 [Where the received reading is examined](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/eusebius-historia-ecclesiastica/text/historia-ecclesiastica.txt#L2392-L2392). **Operation:** read the filing and its reason at the seat; route the structure to §5. **Scope:** Hebrews; Clement and Origen in HE VI.14, VI.25; the codices.
 
@@ -3252,6 +3257,7 @@ Seven is kept as a count of letters under four names (the catholic seven). The l
 - [seat-readings-2, lines 102–109](https://github.com/leesharks000/revelationfirst-com/blob/eae7739db2dede527f778f20f5b020ae64a44ad2/unfolding/notebook/work/custody/SEAT-READINGS-1211.md#L102-L109): Athanasius.
 - [seat-readings-2, lines 124–131](https://github.com/leesharks000/revelationfirst-com/blob/eae7739db2dede527f778f20f5b020ae64a44ad2/unfolding/notebook/work/custody/SEAT-READINGS-1211.md#L124-L131): Nicephorus.
 - [seat-readings-2, lines 132–149](https://github.com/leesharks000/revelationfirst-com/blob/eae7739db2dede527f778f20f5b020ae64a44ad2/unfolding/notebook/work/custody/SEAT-READINGS-1211.md#L132-L149): Claromontanus.
+- [seat-readings-3, lines 182–203](https://github.com/leesharks000/revelationfirst-com/blob/8264ee28ab79e0102d1ef98075191689ad9a0df0/unfolding/notebook/work/custody/SEAT-READINGS-1211.md#L182-L203): the codices at the seat.
 
 **What stands under the missing names?**
 
@@ -3259,10 +3265,10 @@ Seven is kept as a count of letters under four names (the catholic seven). The l
 
 - **T**: Col 4:16; 1 Cor 5:9; 3 John 9: the letters named and absent
 - **V**: Barnabas, Ἐπιστολὴ Βαρνάβα, at the seat; HE III.25.4
-- **M**: Sinaiticus, Barnabas after Revelation (catalogue)
 - **R**: EAST-TRACE (CR 5.19es): Barnabas read against Revelation whole; §5.12
 - **V**: the drop, at the seats: Athanasius, Festal Letter 39, reads the Didache and the Shepherd and names no Barnabas; Nicephorus files Βαρνάβα ἐπιστολή among the disputed, beside Revelation; the Claromontanus list has Barnabae Epist. after Jude and before Revelation, obelized by a later hand (Westcott App. D XIV, XIX, XX)
-- *Owed:* Sinaiticus's order is from the catalogue; the lists are read in Westcott's printing.
+- **V**: Sinaiticus: … Apk Barn Herm (Gregory, Textkritik I)
+- *Owed:* The lists are read in Westcott's printing, not in their manuscripts.
 
 **The received reading.** The letter from Laodicea is lost, or is Ephesians; the letter before 1 Corinthians is lost; Barnabas is Alexandrian, late first or early second century, read for a time and rightly left out. The letter from Laodicea is lost, or is Ephesians; the letter before 1 Corinthians is lost; Barnabas is Alexandrian, late first or early second century, read for a time and rightly left out..
 
@@ -3274,7 +3280,7 @@ Seven is kept as a count of letters under four names (the catholic seven). The l
 
 **The received transition, needing a warrant:** a later list's silence → the named letters and Barnabas without a place.
 
-**Standing.** The vision: T · V · M · R. The received reading: H · M · N.
+**Standing.** The vision: T · V · R. The received reading: H · M · N.
 
 [Where the received reading is examined](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/barnabas/text/barnabas.txt#L410-L410). **Operation:** keep each absence with the witness that names it. **Scope:** §5.10; §5.12; Sinaiticus; HE III.25.4.
 
@@ -3356,16 +3362,17 @@ Trent, Session IV, lists the catholic letters Peter, John, James, Jude; the Cate
 - [vision, lines 660–660](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L660-L660): edition’s witness inventory.
 - [vision, lines 495–495](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L495-L495): publication approval distinguished from membership.
 - [eusebius, lines 1064–1064](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/eusebius-historia-ecclesiastica/text/historia-ecclesiastica.txt#L1064-L1064): another ancient receiving order.
+- [seat-readings-3, lines 182–203](https://github.com/leesharks000/revelationfirst-com/blob/8264ee28ab79e0102d1ef98075191689ad9a0df0/unfolding/notebook/work/custody/SEAT-READINGS-1211.md#L182-L203): the codices at the seat.
 
 **What stands under the row?**
 
 **The vision.** A canon is a list of members; the churches' own lists do not agree on the sequence (10.12).
 
 - **V**: Trent, Session IV; CCC 120, at the source
-- **M**: Vaticanus, Alexandrinus, Sinaiticus: the orders, from the catalogues
 - **M**: Luther 1522: the four at the back, unnumbered (Pitts)
 - **L**: Lee, 2026-12-11 16:19: "the structure of the book is also a claum about a univeralizing law. this is the law. in greek. heading east to gather in the tribes and west with light for the nations". Vaticanus and Alexandrinus set the east before Paul: the tribes first, then the nations, the order of Rom 1:16 (Ἰουδαίῳ τε πρῶτον καὶ Ἕλληνι) and of Rev 7:4–9
-- *Owed:* 'The great Greek codices run the told lives, Acts, the catholic letters, and then Paul': Vaticanus and Alexandrinus do; Sinaiticus runs Paul before Acts. The sentence wants 'Vaticanus and Alexandrinus', or 'two of the three'. Luther's preface is unread at a seat.
+- **V**: Alexandrinus: Evv Apg Kath Paul (He Tim) Apk, then 1–2 Clement; Sinaiticus: Evv Paul (2 Th He) Apg Kath Apk Barn Herm (Gregory, Textkritik I); Vaticanus: the catholic letters after Acts (Scrivener 1894)
+- *Owed:* Luther's contents page is from a catalogue (Pitts). The sentence's owed correction ('Vaticanus and Alexandrinus', with Sinaiticus running Paul before Acts) is made in the v1.3 and v1.4 drafts.
 
 **The received reading.** The order of a canon list carries no doctrine; the printed order, Gospels, Acts, Paul, the catholic letters, Revelation, is a convention that settled late, and nothing follows from it. The order of a canon list carries no doctrine; the printed order, Gospels, Acts, Paul, the catholic letters, Revelation, is a convention that settled late, and nothing follows from it..
 
