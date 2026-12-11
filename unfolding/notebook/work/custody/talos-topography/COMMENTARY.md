@@ -1,6 +1,6 @@
 # Talos Morrow: grounds and operations
 
-Working commentary to #1842 v1.2. Eighteen inspected paragraph routes; full grounding unfinished.
+Working commentary to #1842 v1.2. 48 inspected paragraph routes; full grounding unfinished.
 
 ## TM-01 · §0.6 · The smaller book and the rule of printing
 
@@ -57,10 +57,14 @@ Open GENERATION.md at ‘The whole’, then descend to individual sayings. Its r
 
 ## TM-04 · §3.3 · Philo's middle: quotation, reading, architecture
 
-Note 8 locates the Greek in Heres 216–227 and Moses II.103. Those locations support the account of Philo's lampstand. The next steps—taking that reading into Revelation and assigning Testament books to its positions—are separate edges, argued in #1758 and the present architecture. This build registers the edition's primary-text pointers; it does not claim a fresh collation of Philo.
+Note 8 locates the Greek in Heres 216–227 and Moses II.103. Those locations support the account of Philo's lampstand. The next steps—taking that reading into Revelation and assigning Testament books to its positions—are separate edges, argued in #1758 and the present architecture. The present tranche checks the exact primary lines against the pinned native seat; printed-edition collation remains distinct.
 
 - [vision, lines 606–606](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L606-L606): edition's exact primary loci.
 - [vision, lines 193–193](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L193-L193): architectural use.
+- [philo-heres, lines 216–216](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/philo/text/tlg015-Quis_rerum_divinarum_heres_sit.txt#L216-L216): primary six-and-one arrangement.
+- [philo-heres, lines 219–219](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/philo/text/tlg015-Quis_rerum_divinarum_heres_sit.txt#L219-L219): primary dividing Logos.
+- [midst, lines 392–403](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0C67-text.md#L392-L403): developed comparison.
+- [midst, lines 524–524](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0C67-text.md#L524-L524): full source-dependence comparison and its residual.
 
 **Operation:** carry a located textual interpretation into a structural model.
 **Scope:** Philo's interpretation and its proposed literary uptake.
@@ -68,9 +72,9 @@ Note 8 locates the Greek in Heres 216–227 and Moses II.103. Those locations su
 
 **Comparative question:** What does the Philo parallel license about literary uptake?
 **Proposed account:** The located formulation supplies a textual relation; direct uptake and the larger architecture require their own comparison.
-**Received account:** A shared cosmological background makes common inheritance possible. It does not establish that Revelation did not read or transform Philo; the rare configuration must still be compared.
+**Received account:** The comparison in #1758 §16.7 credits Wisdom, Isaiah and Judges with explaining the cosmic robe, mouth-sword and solar face. It then argues that the arrangement of the seven, dividing Logos and clustered Philonic organization remains unexplained by those alternatives. An adequate common-background account must address that residual organization; a list of shared motifs does not establish independence.
 **Received transition requiring warrant:** possible common background → established absence of textual uptake.
-[Paired grounds](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L606-L606).
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0C67-text.md#L524-L524).
 
 ## TM-05 · §3.8 · The inference that produces two fronts
 
@@ -98,14 +102,16 @@ Note 11 holds the Latin, its edition and the seven-address order. The statement 
 - [vision, lines 612–612](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L612-L612): Latin witness and reported rival construal.
 - [vision, lines 225–225](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L225-L225): grouping rule.
 - [seven, lines 29–52](https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/custody/perg/SEVEN-01-RESULTS.md#L29-L52): separate assignment test.
+- [ancestors, lines 250–263](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0BE9-text.md#L250-L263): component/collection/corpus distinction.
+- [ancestors, lines 264–271](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0BE9-text.md#L264-L271): full ancient reception argument.
 
 **Operation:** group letters by destination; interpret a reported precedent.
 **Scope:** seven address groups in the cited list.
 **Open step:** exact primary-seat link and comparison of the architectural and universality readings.
 
 **Comparative question:** What does the Muratorian following-of-order statement support?
-**Proposed account:** It attests a named relationship and a seven-address order; an exact historical church assignment is a further claim.
-**Received account:** A rhetorical defense of universality may explain the statement's use. That function does not erase its explicit predecessor/order assertion or establish that the sevenfold organization is historically uninformative.
+**Proposed account:** The witness directly attests an ancient construal in which the seven-church Paul follows John. This supports corpus priority as a reception claim; absolute priority over each component letter is a further claim.
+**Received account:** Earlier occasional letters and earlier non-sevenfold collections do not establish that a seven-church Pauline architecture preceded Revelation. A rhetorical universality reading still owes the explicit choice of John as predecessor and template.
 **Received transition requiring warrant:** rhetorical function → no structural or historical bearing.
 [Paired grounds](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L612-L612).
 
@@ -326,3 +332,530 @@ The coda distinguishes physical location, canonical standing, edition approval a
 **Received account:** A customary printed order does not establish a universally prescribed sequence. The differing orders registered by the coda defeat that simple inference; church-specific approval and liturgical rules still require their actual provisions.
 **Received transition requiring warrant:** customary order → universal canonical prohibition of rearrangement.
 [Paired grounds](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L503-L538).
+
+## TM-19 · §1.1 · The received account has several distinct claims
+
+Separate final canonical position, late composition, historicity of addressees and direction of borrowing. #1735 II and IV locate different grounds for these. Frankfurter, discussed at IV.2, rejects a literal seven-message circulation account while retaining Pauline priority; the paragraph is a reconstruction of a received account, not an inventory of unanimous beliefs.
+
+- [ancestors, lines 188–205](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0BE9-text.md#L188-L205): chronological grounds.
+- [ancestors, lines 250–263](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0BE9-text.md#L250-L263): a distinct late-Revelation account.
+
+**Operation:** separate claims and evidentiary clocks.
+**Scope:** the named text, cohort or model; see the linked inference.
+**Open step:** compare the named received reconstructions individually.
+
+**Comparative question:** The received account has several distinct claims — what does each account establish?
+**Proposed account:** The architectural alternative has a located rival; it must compare its parts separately.
+**Received account:** Canonical sequence, narrated setting and assumed textual priority cannot authenticate one another merely by forming a coherent story.
+**Received transition requiring warrant:** Canonical sequence, narrated setting and assumed textual priority cannot authenticate one another merely by forming a coherent story..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0BE9-text.md#L188-L205).
+
+## TM-20 · §1.2 · The writing commands, in their Greek addresses
+
+The primary-check file extracts the seven cited verses from the complete MACULA seat. This establishes what the edition contains and where the commands occur. The shift from these commands to a commission of further books is made at §1.3 and in #1839 §5.3.
+
+- [macula, lines 128189–128189](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L128189-L128189): primary verse entry.
+- [epistles, lines 281–327](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0C-text.md#L281-L327): commission argument.
+
+**Operation:** locate commands before interpreting their object.
+**Scope:** the named text, cohort or model; see the linked inference.
+**Open step:** evaluate the generative and retrospective readings of the command sequence.
+
+**Comparative question:** The writing commands, in their Greek addresses — what does each account establish?
+**Proposed account:** The command sequence is directly inspectable and belongs among the positive grounds.
+**Received account:** Describing the forms as conventional does not establish that their function is exhausted by that description or that the letters preceded them.
+**Received transition requiring warrant:** Describing the forms as conventional does not establish that their function is exhausted by that description or that the letters preceded them..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L128189-L128189).
+
+## TM-21 · §1.4 · Numbers, relations and candidate occupants
+
+The quoted furniture comes from several scenes, not one floor plan. Primary extraction includes Revelation 4:6 and 5:6; the remaining addresses are explicit in the paragraph. Each proposed identification must preserve its scene before the figures are composed into a library model.
+
+- [macula, lines 129680–129680](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L129680-L129680): throne scene.
+- [macula, lines 129954–129954](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L129954-L129954): Lamb and seven eyes.
+- [vision, lines 201–201](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L201-L201): composition into fronts.
+
+**Operation:** join scene-qualified relations.
+**Scope:** the named text, cohort or model; see the linked inference.
+**Open step:** specify which relations stay invariant across scenes.
+
+**Comparative question:** Numbers, relations and candidate occupants — what does each account establish?
+**Proposed account:** These are explicit relational figures available to a structural reading.
+**Received account:** A symbolic interpretation of a figure does not establish that it has no literary-organizational function.
+**Received transition requiring warrant:** A symbolic interpretation of a figure does not establish that it has no literary-organizational function..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L129680-L129680).
+
+## TM-22 · §1.5 · Book occupancy is a model assignment
+
+Follow each occupant to its own case: Thomas (§2.8), western addresses (§4), eastern names (§5), Gospels (§6). The statement about every position reports the coverage of this reading; an exhaustive historical occupancy claim would need the position inventory and competing assignments.
+
+- [vision, lines 169–169](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L169-L169): Thomas route.
+- [vision, lines 223–223](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L223-L223): western route.
+- [vision, lines 245–245](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L245-L245): eastern route.
+- [vision, lines 283–283](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L283-L283): Gospel route.
+
+**Operation:** assign books to declared positions.
+**Scope:** the named text, cohort or model; see the linked inference.
+**Open step:** maintain a position-to-candidate ledger including unfilled positions.
+
+**Comparative question:** Book occupancy is a model assignment — what does each account establish?
+**Proposed account:** The occupant assignments can be inspected independently rather than accepted as one undivided picture.
+**Received account:** Naming the figures churches, persons or cosmic symbols does not itself exclude books as another level of their organization.
+**Received transition requiring warrant:** Naming the figures churches, persons or cosmic symbols does not itself exclude books as another level of their organization..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L169-L169).
+
+## TM-23 · §1.6 · Open grammar and historical interruption
+
+Three propositions need separate routes: generative continuation, historical loss, and deliberate exclusion. §§5.10–5.11 and their notes supply different kinds of absence and canonical testimony. §8 extends the grammar. None should be used as a substitute for the others.
+
+- [vision, lines 263–263](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L263-L263): absence types.
+- [vision, lines 265–265](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L265-L265): canonical testimony.
+- [vision, lines 341–341](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L341-L341): extended generation.
+
+**Operation:** separate generativity, loss and exclusion.
+**Scope:** the named text, cohort or model; see the linked inference.
+**Open step:** trace each claimed cutting or loss to a witness and date.
+
+**Comparative question:** Open grammar and historical interruption — what does each account establish?
+**Proposed account:** Uneven survival is compatible with an unfinished generative architecture; its specific causal history needs its own routes.
+**Received account:** The present boundary of the collection does not establish that everything outside it was extraneous to its production or that its earlier development was complete.
+**Received transition requiring warrant:** The present boundary of the collection does not establish that everything outside it was extraneous to its production or that its earlier development was complete..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L263-L263).
+
+## TM-24 · §1.7 · A placement history and a reading effect
+
+§10.12 and note 35 locate nonuniform manuscript/list arrangements. The further claim that final placement prevented recognition is a reception claim: it needs receiving interpretations and their dependencies. Canonical position and composition date remain separate objects.
+
+- [vision, lines 433–433](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L433-L433): arrangement witnesses.
+- [cpi, lines 845–845](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0C8B-text.md#L845-L845): construal and chronological entitlement.
+
+**Operation:** trace placement and subsequent explanatory use.
+**Scope:** the named text, cohort or model; see the linked inference.
+**Open step:** locate named readers whose inferences depend on final placement.
+
+**Comparative question:** A placement history and a reading effect — what does each account establish?
+**Proposed account:** The placement thesis is testable as a reception mechanism.
+**Received account:** A final place in a received list supplies no independent date of writing and no disproof of generative priority.
+**Received transition requiring warrant:** A final place in a received list supplies no independent date of writing and no disproof of generative priority..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L433-L433).
+
+## TM-25 · §2.1 · Hearing, turning, seeing
+
+The Greek sequence at Revelation 1:12–13 is directly locatable. It warrants the narrated act and relation of the figure to lampstands. Identifying the figure with a book is a further reading at §2.6, not something introduced by the source transcription.
+
+- [macula, lines 128220–128220](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L128220-L128220): turn to see the voice.
+- [macula, lines 128235–128235](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L128235-L128235): figure in the midst.
+
+**Operation:** preserve the narrative sequence and spatial relation.
+**Scope:** the named text, cohort or model; see the linked inference.
+**Open step:** compare the proposed book identification with other identifications.
+
+**Comparative question:** Hearing, turning, seeing — what does each account establish?
+**Proposed account:** The vision supplies a narrated relation rather than an unlocated visual analogy.
+**Received account:** Reading the figure as Christ does not settle whether the composition also gives it a textual function.
+**Received transition requiring warrant:** Reading the figure as Christ does not settle whether the composition also gives it a textual function..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L128220-L128220).
+
+## TM-26 · §2.2 · The robe: counted word, located antecedents
+
+The complete-NT lemma census returns one ποδήρης token, Revelation 1:13. Note 5 locates the Septuagint and Barnabas comparisons; #1758 17.1o–p gathers their argumentative role. This new check verifies the NT count, not every comparative citation or its direction.
+
+- [macula, lines 128235–128235](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L128235-L128235): NT occurrence.
+- [vision, lines 600–600](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L600-L600): LXX and Barnabas loci.
+- [midst, lines 528–537](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0C67-text.md#L528-L537): assembled relations and limits.
+
+**Operation:** count a lemma and compare the located configuration.
+**Scope:** the named text, cohort or model; see the linked inference.
+**Open step:** independently inspect the LXX/Barnabas witnesses and the combined configuration.
+
+**Comparative question:** The robe: counted word, located antecedents — what does each account establish?
+**Proposed account:** The uncommon word and its scene are positive textual constraints on the reading.
+**Received account:** Common scriptural ancestry is a possible account of the relation; naming that possibility does not show that no later writer read another located text.
+**Received transition requiring warrant:** Common scriptural ancestry is a possible account of the relation; naming that possibility does not show that no later writer read another located text..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L128235-L128235).
+
+## TM-27 · §2.3 · The book gives an identification
+
+Revelation 1:20 explicitly identifies lampstands and churches; 2:1 places the figure walking among them. Preserve that stated identification before adding any correspondence to letters or collections.
+
+- [macula, lines 128385–128385](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L128385-L128385): explicit identification.
+- [macula, lines 128418–128418](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L128418-L128418): walking relation.
+
+**Operation:** distinguish explicit source interpretation from its extension.
+**Scope:** the named text, cohort or model; see the linked inference.
+**Open step:** locate the bridge from churches to book/letter positions.
+
+**Comparative question:** The book gives an identification — what does each account establish?
+**Proposed account:** The church relation is given by the text itself.
+**Received account:** An explicit church identification does not establish that the churches cannot also organize an epistolary body.
+**Received transition requiring warrant:** An explicit church identification does not establish that the churches cannot also organize an epistolary body..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L128385-L128385).
+
+## TM-28 · §2.4 · Sent eyes, spirits and the apostolic reading
+
+The extracted Revelation 5:6 retains eyes, spirits and ἀπεσταλμένοι in one verse. Its relation to apostolic sending is a reading of that configuration; the further connection to letters needs the commission argument in #1758 §15. A shared root alone would not establish epistolary production.
+
+- [macula, lines 129954–129954](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L129954-L129954): word and immediate syntax.
+- [midst, lines 496–508](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0C67-text.md#L496-L508): developed sending/writing argument.
+
+**Operation:** interpret a sending relation in its full configuration.
+**Scope:** the named text, cohort or model; see the linked inference.
+**Open step:** inspect the commission argument and the role of letters in it.
+
+**Comparative question:** Sent eyes, spirits and the apostolic reading — what does each account establish?
+**Proposed account:** The sending vocabulary belongs to a scene with declared correspondences and a larger writing commission.
+**Received account:** A cosmic or angelic interpretation does not independently rule out a commission realized through writing.
+**Received transition requiring warrant:** A cosmic or angelic interpretation does not independently rule out a commission realized through writing..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L129954-L129954).
+
+## TM-29 · §2.5 · The synopsis keeps three relations apart
+
+This paragraph condenses §§2.1–2.4. The seven around the figure, four around the throne and seven sent are not three independent historical witnesses. They are three relationships in one composition, and their joint bearing needs an explicit model.
+
+- [vision, lines 155–155](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L155-L155): figure and seven.
+- [macula, lines 129680–129680](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L129680-L129680): throne and four.
+- [macula, lines 129954–129954](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L129954-L129954): seven sent.
+
+**Operation:** summarize relations without inflating independent origins.
+**Scope:** the named text, cohort or model; see the linked inference.
+**Open step:** state the joint constraint that the three relations impose.
+
+**Comparative question:** The synopsis keeps three relations apart — what does each account establish?
+**Proposed account:** Joint structure can matter without counting every recurrence as another independent witness.
+**Received account:** Treating the images separately as familiar symbols does not answer an argument about their combined configuration.
+**Received transition requiring warrant:** Treating the images separately as familiar symbols does not answer an argument about their combined configuration..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L155-L155).
+
+## TM-30 · §2.6 · The centre-to-book identification
+
+This is a load-bearing identification, not a literal source label. Its grounds run through the commission argument (#1839 §5), Thomas generation, and Philo comparison (#1758). Talos should display those convergent routes while retaining which premises are shared.
+
+- [epistles, lines 281–327](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0C-text.md#L281-L327): writing and commission.
+- [thomas, lines 846–906](https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/thomas/GENERATION.md#L846-L906): relation to the nested sayings.
+- [midst, lines 392–403](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0C67-text.md#L392-L403): middle and Logos.
+
+**Operation:** identify a textual role by convergent structural grounds.
+**Scope:** the named text, cohort or model; see the linked inference.
+**Open step:** state the rival centre identifications and their comparative consequences.
+
+**Comparative question:** The centre-to-book identification — what does each account establish?
+**Proposed account:** The identification has several locatable grounds that can be assessed together.
+**Received account:** The usual theological naming of the figure does not alone establish its literary position or exclude the book as its garment.
+**Received transition requiring warrant:** The usual theological naming of the figure does not alone establish its literary position or exclude the book as its garment..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0C-text.md#L281-L327).
+
+## TM-31 · §2.7 · Garment and son: where the metaphor is argued
+
+The developed textual route is the generation file, especially its garment axis and the whole-book summary. The physical nesting in §0 realizes that reading. These are distinct relations even though the same sentence names both.
+
+- [thomas, lines 846–906](https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/thomas/GENERATION.md#L846-L906): garment axis and announcement of inversion.
+- [vision, lines 107–107](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L107-L107): physical realization.
+
+**Operation:** connect textual inversion to an editorial realization.
+**Scope:** the named text, cohort or model; see the linked inference.
+**Open step:** inspect the individual garment-axis entries.
+
+**Comparative question:** Garment and son: where the metaphor is argued — what does each account establish?
+**Proposed account:** The relation rests on registered passages rather than the binding alone.
+**Received account:** A gnostic/encratite filing of Thomas supplies no refutation of the garment-axis reading or of a relation to Revelation.
+**Received transition requiring warrant:** A gnostic/encratite filing of Thomas supplies no refutation of the garment-axis reading or of a relation to Revelation..
+[Paired grounds](https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/thomas/GENERATION.md#L846-L906).
+
+## TM-32 · §2.9 · The garment axis and its residue
+
+GENERATION.md names sayings 21, 36, 37, 78 and 103 as the garment axis. Its final classification retains 36 among the unlocated units because it has no independent lock. The axis and the admission rule can therefore be inspected together.
+
+- [thomas, lines 846–906](https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/thomas/GENERATION.md#L846-L906): axis, classification and the status of 36.
+- [vision, lines 171–171](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L171-L171): paired bodies in the edition.
+
+**Operation:** compare a distributed motif while retaining unlocated units.
+**Scope:** the named text, cohort or model; see the linked inference.
+**Open step:** independently code the listed sayings and plausible rival sources.
+
+**Comparative question:** The garment axis and its residue — what does each account establish?
+**Proposed account:** The reading preserves an unlocated case inside the motif rather than converting every nearby saying into confirmation.
+**Received account:** Classifying nudity as an ascetic theme does not exhaust the relational configuration or establish independence from the clothed source.
+**Received transition requiring warrant:** Classifying nudity as an ascetic theme does not exhaust the relational configuration or establish independence from the clothed source..
+[Paired grounds](https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/thomas/GENERATION.md#L846-L906).
+
+## TM-33 · §2.10 · Withheld words: a proposed transform
+
+The two acts of withholding have different numbers, agents and consequences. The generation entry for Thomas 13 is the place to inspect what is kept and changed. The claim does not require three to equal seven; it requires a warranted transformation of the withholding relation.
+
+- [thomas, lines 34–162](https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/thomas/GENERATION.md#L34-L162): Thomas 13 reading.
+- [macula, lines 131899–131899](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L131899-L131899): sealed and unwritten speech.
+
+**Operation:** compare withholding across changed terms.
+**Scope:** the named text, cohort or model; see the linked inference.
+**Open step:** locate the exact Thomas 13 row and compare rival withholding narratives.
+
+**Comparative question:** Withheld words: a proposed transform — what does each account establish?
+**Proposed account:** The proposed operation concerns an inspectable relation across unequal details.
+**Received account:** A difference in the numbers does not by itself disprove transformation; a shared motif does not by itself establish independent tradition.
+**Received transition requiring warrant:** A difference in the numbers does not by itself disprove transformation; a shared motif does not by itself establish independent tradition..
+[Paired grounds](https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/thomas/GENERATION.md#L34-L162).
+
+## TM-34 · §2.11 · A literary intermediate and a canonical replacement
+
+Thomas as a step from Revelation to narrative Gospels is a literary-development claim. Moving Acts is an editorial consequence with a separate custody case in the appendix. Either can be challenged without silently deciding the other.
+
+- [thomas, lines 846–906](https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/thomas/GENERATION.md#L846-L906): sayings-stage argument.
+- [vision, lines 549–549](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L549-L549): Acts composition argument.
+- [vision, lines 493–493](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L493-L493): editorial consequence.
+
+**Operation:** separate literary mediation from editorial membership.
+**Scope:** the named text, cohort or model; see the linked inference.
+**Open step:** test the intermediate-stage account against the Gospel relations.
+
+**Comparative question:** A literary intermediate and a canonical replacement — what does each account establish?
+**Proposed account:** The proposed intermediate has a body of mapped relations to inspect.
+**Received account:** Acts occupying the customary intervening position does not establish that its chronology is the independent occasion of the writings.
+**Received transition requiring warrant:** Acts occupying the customary intervening position does not establish that its chronology is the independent occasion of the writings..
+[Paired grounds](https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/thomas/GENERATION.md#L846-L906).
+
+## TM-35 · §3.1 · The sevenfold object before the Testament model
+
+Note 7 locates the Exodus description and its versification. Heres 216 explicitly describes six branches, three each side, and the seventh in the middle. Those are primary grounds for the shape; which Testament books occupy it is another step.
+
+- [vision, lines 604–604](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L604-L604): Exodus locus and edition.
+- [philo-heres, lines 216–216](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/philo/text/tlg015-Quis_rerum_divinarum_heres_sit.txt#L216-L216): explicit Greek arrangement.
+
+**Operation:** recover a specified object before mapping it.
+**Scope:** the named text, cohort or model; see the linked inference.
+**Open step:** inspect the Exodus witness independently of its quotation in Philo.
+
+**Comparative question:** The sevenfold object before the Testament model — what does each account establish?
+**Proposed account:** The three-one-three form has an antecedent with exact textual locations.
+**Received account:** Treating seven as a generic sacred number does not account for this specified arrangement of the seven.
+**Received transition requiring warrant:** Treating seven as a generic sacred number does not account for this specified arrangement of the seven..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L604-L604).
+
+## TM-36 · §3.2 · Seven includes its middle
+
+Heres 216, 219–221 distinguishes the six lateral parts from their seventh dividing middle. The count of seven is conditional on that object definition, which the proposed corpus mapping adopts. It is not seven side branches plus an eighth centre.
+
+- [philo-heres, lines 219–219](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/philo/text/tlg015-Quis_rerum_divinarum_heres_sit.txt#L219-L219): six divided by seventh.
+- [philo-heres, lines 220–220](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/philo/text/tlg015-Quis_rerum_divinarum_heres_sit.txt#L220-L220): lamps, buds and branches distinguished.
+
+**Operation:** keep membership and position consistent.
+**Scope:** the named text, cohort or model; see the linked inference.
+**Open step:** verify each architectural depiction uses the same seven-part definition.
+
+**Comparative question:** Seven includes its middle — what does each account establish?
+**Proposed account:** The model retains a primary distinction between central and lateral membership.
+**Received account:** A list of seven objects does not establish their spatial organization or show that a non-linear organization was absent.
+**Received transition requiring warrant:** A list of seven objects does not establish their spatial organization or show that a non-linear organization was absent..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/philo/text/tlg015-Quis_rerum_divinarum_heres_sit.txt#L219-L219).
+
+## TM-37 · §3.4 · The first model constraint has a source
+
+Heres 219 and 225 supply the dividing seventh Logos; #1758 §9 separates the lampstand, planetary and soul correspondences. The architecture adopts that reading as a constraint on its fronts. Adoption is explicit and open to comparative testing.
+
+- [philo-heres, lines 225–225](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/philo/text/tlg015-Quis_rerum_divinarum_heres_sit.txt#L225-L225): dividing Logos.
+- [midst, lines 392–403](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0C67-text.md#L392-L403): three related sevens.
+
+**Operation:** declare an inherited structural constraint.
+**Scope:** the named text, cohort or model; see the linked inference.
+**Open step:** test front assignments under the same constraint and rival constraints.
+
+**Comparative question:** The first model constraint has a source — what does each account establish?
+**Proposed account:** Three-one-three is an argued model rule with primary grounds.
+**Received account:** Calling the rule background does not explain away its possible organizing force or establish a different original architecture.
+**Received transition requiring warrant:** Calling the rule background does not explain away its possible organizing force or establish a different original architecture..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/philo/text/tlg015-Quis_rerum_divinarum_heres_sit.txt#L225-L225).
+
+## TM-38 · §3.5 · Oil follows a specified relation
+
+Note 9 gives Zechariah 4 and the Greek branches/spouts passage. The reader follows trees, branches, spouts, bowl and lamps; Talos must retain these distinct roles when the image becomes two fronts. This build retains the note route; it has not re-collated Zechariah.
+
+- [vision, lines 608–608](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L608-L608): Zechariah witness and verse mapping.
+- [vision, lines 197–197](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L197-L197): receiving transformation.
+
+**Operation:** preserve the supply relation and its role holders.
+**Scope:** the named text, cohort or model; see the linked inference.
+**Open step:** pin and inspect the primary Zechariah edition.
+
+**Comparative question:** Oil follows a specified relation — what does each account establish?
+**Proposed account:** The architectural reading specifies the relation it carries forward.
+**Received account:** Naming the earlier image does not establish that Revelation merely repeats it without a consequential change.
+**Received transition requiring warrant:** Naming the earlier image does not establish that Revelation merely repeats it without a consequential change..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L608-L608).
+
+## TM-39 · §3.6 · Trees become lampstands
+
+The MACULA census locates Revelation 11:4, and note 9 locates its Zechariah counterpart. #1758 17.1k separately records the one-stand/seven-lamps to seven-stands change discussed by earlier scholars. These transformations must remain distinct rather than being merged as one count.
+
+- [macula, lines 132180–132180](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L132180-L132180): receiving identification.
+- [vision, lines 608–608](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L608-L608): Zechariah counterpart.
+- [midst, lines 528–537](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0C67-text.md#L528-L537): recorded change and interpretive boundaries.
+
+**Operation:** identify what the receiving text changes.
+**Scope:** the named text, cohort or model; see the linked inference.
+**Open step:** inspect each side of the two transformations at its own native address.
+
+**Comparative question:** Trees become lampstands — what does each account establish?
+**Proposed account:** The changed furniture is itself evidence demanding explanation.
+**Received account:** Shared scriptural imagery does not establish unchanged function, nor does prior recognition of the change establish its complete interpretation.
+**Received transition requiring warrant:** Shared scriptural imagery does not establish unchanged function, nor does prior recognition of the change establish its complete interpretation..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L132180-L132180).
+
+## TM-40 · §3.7 · The lexical inventory is bounded and reproducible
+
+The complete Revelation lemma query returns seven λυχνία tokens across six verse addresses, including two tokens in 1:20. The three λύχνος tokens are separately returned. This supports the word inventory in note 10; it does not count every possible lamp-related image or decide which books the stands figure.
+
+- [macula, lines 128220–128220](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L128220-L128220): first lampstand occurrence.
+- [vision, lines 610–610](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L610-L610): edition inventory.
+
+**Operation:** count source annotations with distinct lemmas.
+**Scope:** the named text, cohort or model; see the linked inference.
+**Open step:** compare figurative uses without promoting a lemma count into a semantic total.
+
+**Comparative question:** The lexical inventory is bounded and reproducible — what does each account establish?
+**Proposed account:** The distinction between stand and lamp is grounded in an exhaustive declared lexical query.
+**Received account:** A generic appeal to sacred sevens leaves the different objects and the second twofold identification unexplained.
+**Received transition requiring warrant:** A generic appeal to sacred sevens leaves the different objects and the second twofold identification unexplained..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L128220-L128220).
+
+## TM-41 · §3.9 · Twelve branches is a conditional derivation
+
+Given two fronts, each with six lateral branches and one shaft, the model yields twelve lateral branches and two shafts. The arithmetic is exact. Its historical bearing depends on the independently argued two-front and sevenfold-object premises.
+
+- [vision, lines 193–193](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L193-L193): object definition.
+- [vision, lines 201–201](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L201-L201): two-front premise.
+- [vision, lines 317–317](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L317-L317): later use of the count.
+
+**Operation:** derive a count from explicit premises.
+**Scope:** the named text, cohort or model; see the linked inference.
+**Open step:** compare whether rival models explain the same numerical relations with fewer unsupported constraints.
+
+**Comparative question:** Twelve branches is a conditional derivation — what does each account establish?
+**Proposed account:** The twelve is derived before individual apostolic names are assigned.
+**Received account:** The ordinary association of twelve with apostles does not establish that persons exhaust its structural role.
+**Received transition requiring warrant:** The ordinary association of twelve with apostles does not establish that persons exhaust its structural role..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L193-L193).
+
+## TM-42 · §3.10 · Two placements, two arguments
+
+The western shaft follows the fourth address in the Muratorian order (§4.3) and the Colossians relations (§4.4). The eastern shaft follows a different argument (§5.5), with alternatives kept in §12. The two placements must not be treated as identically grounded.
+
+- [vision, lines 227–227](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L227-L227): ordinal western placement.
+- [vision, lines 229–229](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L229-L229): Colossians relations.
+- [vision, lines 253–253](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L253-L253): Hebrews placement.
+
+**Operation:** keep ordinal and inferred placements distinct.
+**Scope:** the named text, cohort or model; see the linked inference.
+**Open step:** run the declared alternative eastern placements.
+
+**Comparative question:** Two placements, two arguments — what does each account establish?
+**Proposed account:** The western fourth position is constrained by an external ordering witness.
+**Received account:** Received Pauline filing of Hebrews does not supply a parallel original-position argument or exclude an eastern role.
+**Received transition requiring warrant:** Received Pauline filing of Hebrews does not supply a parallel original-position argument or exclude an eastern role..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L227-L227).
+
+## TM-43 · §3.11 · Narrated death and a proposed custody reading
+
+The witnesses narrative is at Revelation 11:7–11; the reading of displaced middles depends on the Hebrews and Laodicea cases. Talos should distinguish the event narrated inside Revelation from the later custody events offered as its realization.
+
+- [macula, lines 132259–132259](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L132259-L132259): narrative entry.
+- [vision, lines 255–255](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L255-L255): Hebrews attribution history.
+- [vision, lines 229–229](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L229-L229): Laodicea relation.
+
+**Operation:** interpret narrated action through a separately documented custody history.
+**Scope:** the named text, cohort or model; see the linked inference.
+**Open step:** locate dates and receiving acts for the claimed deaths/displacements.
+
+**Comparative question:** Narrated death and a proposed custody reading — what does each account establish?
+**Proposed account:** The custody reading has defined objects and a route to their records.
+**Received account:** Reading the witnesses as persons supplies an interpretation of the narrative; it does not establish that a textual realization is impossible.
+**Received transition requiring warrant:** Reading the witnesses as persons supplies an interpretation of the narrative; it does not establish that a textual realization is impossible..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L132259-L132259).
+
+## TM-44 · §4.2 · Seven addresses, nine letters, private letters outside
+
+The declared western cohort contains nine letter books grouped into seven destinations. The name check uses that cohort, not all Pauline titles. #1735 IV.2–IV.3 separates component letters, collection, stabilized order and seven-church corpus.
+
+- [ancestors, lines 250–263](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0BE9-text.md#L250-L263): four dates and the grouping operation.
+- [ancestors, lines 264–271](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0BE9-text.md#L264-L271): Muratorian interpretation.
+
+**Operation:** group by destination under an explicit inclusion rule.
+**Scope:** the named text, cohort or model; see the linked inference.
+**Open step:** inspect the primary list and competing histories of its grouping.
+
+**Comparative question:** Seven addresses, nine letters, private letters outside — what does each account establish?
+**Proposed account:** The grouping is a substantive corpus operation, not the trivial number of documents.
+**Received account:** Earlier component letters do not establish an earlier seven-church corpus; their occasional circulation does not by itself supply the later configuration.
+**Received transition requiring warrant:** Earlier component letters do not establish an earlier seven-church corpus; their occasional circulation does not by itself supply the later configuration..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0BE9-text.md#L250-L263).
+
+## TM-45 · §4.3 · The middle follows the registered order
+
+This is a deterministic placement under the Muratorian order preserved at §4.1: three addresses, Colossae fourth, three addresses. It does not require moving a collection to make Colossae central. The model later tests the significance of that position with other relations.
+
+- [vision, lines 223–223](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L223-L223): ordering witness.
+- [ancestors, lines 264–271](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0BE9-text.md#L264-L271): corpus-order argument.
+
+**Operation:** select the fourth of seven declared addresses.
+**Scope:** the named text, cohort or model; see the linked inference.
+**Open step:** compare the order and its function with other attested orderings.
+
+**Comparative question:** The middle follows the registered order — what does each account establish?
+**Proposed account:** Colossae is fourth under the declared ancient order before the additional pairings are considered.
+**Received account:** The availability of other orders does not show this particular attested order to be random or historically meaningless.
+**Received transition requiring warrant:** The availability of other orders does not show this particular attested order to be random or historically meaningless..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L223-L223).
+
+## TM-46 · §4.4 · Colossae names both western companions within the cohort
+
+The complete-NT name query finds Mark and Luke together in Colossians, 2 Timothy and Philemon; only Colossians belongs to the declared nine-letter/seven-address cohort. The primary verses also locate firstborn, beginning and the Laodicea instruction. These are positive textual findings with a bounded uniqueness claim.
+
+- [macula, lines 109154–109154](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L109154-L109154): Mark.
+- [macula, lines 109239–109239](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L109239-L109239): Luke.
+- [macula, lines 109261–109261](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L109261-L109261): Laodicea instruction.
+- [ancestors, lines 272–279](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0BE9-text.md#L272-L279): positive configurational case.
+
+**Operation:** combine cohort-qualified naming and located textual relations.
+**Scope:** the named text, cohort or model; see the linked inference.
+**Open step:** compare rival explanations of the conjunction and its position.
+
+**Comparative question:** Colossae names both western companions within the cohort — what does each account establish?
+**Proposed account:** The specific conjunction and ordinal placement form an inspectable case; the name count is not asserted over all Pauline titles.
+**Received account:** Hymnic background or Pauline chronology alone does not explain the conjunction, its fourth position or its Laodicean link.
+**Received transition requiring warrant:** Hymnic background or Pauline chronology alone does not explain the conjunction, its fourth position or its Laodicean link..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L109154-L109154).
+
+## TM-47 · §4.5 · One lexical family in different voices
+
+The primary checks retain Romans 7:24, Revelation 3:17, James 4:9 and 5:1 separately. The forms are not identical: James supplies a verbal command/family relation, not a token of the same adjective. #1839 locates the broader voice and recomposition argument.
+
+- [macula, lines 86122–86122](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L86122-L86122): Pauline adjective.
+- [macula, lines 129431–129431](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L129431-L129431): Laodicean adjective.
+- [macula, lines 121633–121633](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L121633-L121633): James verbal command.
+- [epistles, lines 404–475](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0C-text.md#L404-L475): broader recomposition argument.
+
+**Operation:** compare lexical family with speaker, addressee and modality.
+**Scope:** the named text, cohort or model; see the linked inference.
+**Open step:** independently annotate who speaks and who receives each predicate.
+
+**Comparative question:** One lexical family in different voices — what does each account establish?
+**Proposed account:** The argument concerns transformed predication rather than a bare shared-word tally.
+**Received account:** A Pauline autobiography assigned through Acts does not independently decide the speaker-position or exclude literary role-taking in the letter.
+**Received transition requiring warrant:** A Pauline autobiography assigned through Acts does not independently decide the speaker-position or exclude literary role-taking in the letter..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L86122-L86122).
+
+## TM-48 · §4.6 · An inversion of organizing kinds
+
+The destination/author contrast is visible in the collection headings. The proposed uncanny doubling concerns a transformation of organizing kind, not a demand that each letter mirror one church. Keep that claim apart from the failed assignment test at §9.11.
+
+- [vision, lines 225–225](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L225-L225): destination grouping.
+- [vision, lines 245–245](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L245-L245): author grouping.
+- [seven, lines 29–52](https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/custody/perg/SEVEN-01-RESULTS.md#L29-L52): different assignment question.
+
+**Operation:** compare organizing rules at corpus level.
+**Scope:** the named text, cohort or model; see the linked inference.
+**Open step:** define what a successful cross-front transformation would preserve.
+
+**Comparative question:** An inversion of organizing kinds — what does each account establish?
+**Proposed account:** The hypothesis names the level of relation it asks a model to detect.
+**Received account:** Failure of a one-to-one pairing does not refute this different organizing relation or authenticate a received direction of borrowing.
+**Received transition requiring warrant:** Failure of a one-to-one pairing does not refute this different organizing relation or authenticate a received direction of borrowing..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L225-L225).

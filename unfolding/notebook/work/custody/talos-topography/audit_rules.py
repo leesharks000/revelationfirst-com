@@ -2,7 +2,11 @@
 def audit(edge):
     reasons=[]
     ground=edge['ground_kind']; conclusion=edge['conclusion_kind']
-    bridged=bool(edge.get('warranted_bridge'))
+    bridge=edge.get('bridge',edge.get('warranted_bridge'))
+    required={'premises','rule','assumptions','domain','conclusion_kind','warrant_locations'}
+    bridged=isinstance(bridge,dict) and required.issubset(bridge) and all(bridge.get(k) for k in ['premises','rule','domain','warrant_locations']) and isinstance(bridge.get('assumptions'),list) and bridge.get('conclusion_kind')==conclusion
+    if bridge and not bridged:
+        reasons.append('bridge_not_inspectable_or_wrong_conclusion')
     if conclusion=='historical_direction' and ground in {'textual_relation','negative_assignment','canonical_position','genre_classification'} and not bridged:
         reasons.append('direction_not_supplied_by_this_ground')
     for g,c,r in [
@@ -14,7 +18,7 @@ def audit(edge):
         if ground==g and conclusion==c and not bridged: reasons.append(r)
     if conclusion=='independent_replication' and edge.get('reuses_same_input'):
         reasons.append('reused_input_is_not_independent_replication')
-    return {'result':'unlicensed_transition' if reasons else 'no_rule_finding','reasons':reasons,
+    return {'result':'unlicensed_transition' if reasons else ('bridge_registered_for_review' if bridged else 'no_rule_finding'),'reasons':reasons,
             'scope':'declared edge; adequacy of grounds/bridge remains an inspectable judgment'}
 
 def checks():
@@ -28,7 +32,8 @@ def checks():
                  ('bounded_relation',dict(ground_kind='textual_relation',conclusion_kind='textual_relation'),False),
                  ('bounded_assignment',dict(ground_kind='negative_assignment',conclusion_kind='negative_assignment'),False),
                  ('bounded_testimony',dict(ground_kind='source_reports_claim',conclusion_kind='source_reports_claim'),False),
-                 ('supplied_bridge',dict(ground_kind='textual_relation',conclusion_kind='historical_direction',warranted_bridge=True),False)]
+                 ('bare_boolean_cannot_license_bridge',dict(ground_kind='textual_relation',conclusion_kind='historical_direction',warranted_bridge=True),True),
+                 ('registered_bridge_is_not_certified',dict(ground_kind='textual_relation',conclusion_kind='historical_direction',bridge={'premises':['located-case-1'],'rule':'compare the specified admissible histories','assumptions':['specified class C'],'domain':'declared histories','conclusion_kind':'historical_direction','warrant_locations':['retained argument span']}),False)]
     rows=[]
     for name,e,fails in fixtures:
         a=audit(e)

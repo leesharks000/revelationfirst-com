@@ -4,8 +4,9 @@
     {
       "width": 1366,
       "height": 900,
-      "cards": 18,
-      "paired_accounts": 18,
+      "cards": 48,
+      "paired_accounts": 48,
+      "primary_details": "passed",
       "search": "passed",
       "internal_navigation": "passed",
       "horizontal_overflow": false,
@@ -14,8 +15,9 @@
     {
       "width": 390,
       "height": 844,
-      "cards": 18,
-      "paired_accounts": 18,
+      "cards": 48,
+      "paired_accounts": 48,
+      "primary_details": "passed",
       "search": "passed",
       "internal_navigation": "passed",
       "horizontal_overflow": false,

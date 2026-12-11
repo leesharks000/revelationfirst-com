@@ -2,7 +2,7 @@
 
 ## Talos Morrow: grounds and operations for *The Unfinished Original*
 
-Working commentary and implementation proposal, v0.1. Prepared under Lee Sharks's direction. This is a proposed additional voice in the edition, not an independent historical witness or a deposited work. The subject edition is Alexanarch #1842, v1.2, pinned in `source-manifest.json`.
+Working commentary and implementation proposal, v0.2. Prepared under Lee Sharks's direction. This is a proposed additional voice in the edition, not an independent historical witness or a deposited work. The subject edition is Alexanarch #1842, v1.2, pinned in `source-manifest.json`.
 
 ### The commentary's task
 
@@ -95,11 +95,11 @@ For the custody claims, extend the record using #1802's audit: authority, alloca
 
 ### Realization in this first build
 
-`reader.html` is a self-contained local reading surface. The full subject text has addressable blocks, original note links, and a route at each block. Eighteen selected paragraphs have specifically reviewed commentary routes. All remaining blocks retain their declared notes and section navigation, explicitly labelled as not yet semantically audited. No block is silently counted as grounded merely because it has a link.
+`reader.html` is a self-contained local reading surface. The full subject text has addressable blocks, original note links, and a route at each block. Forty-eight paragraphs have specifically reviewed paired commentary routes, including every numbered paragraph in §§1–4. All remaining blocks retain their declared notes and section navigation, explicitly labelled as not yet semantically audited. No block is silently counted as grounded merely because it has a link.
 
-`topography.json` carries the same edition blocks, precise source locators, typed routes, dependency links and scoped validation checks. `COVERAGE.md` reports address coverage separately from reviewed paragraph routes and clause-level grounding. `source-manifest.json` carries fifteen pinned source files with Git blob identities, SHA-256 and reading scopes. `build.py` reproduces the outputs from those exact files. `fetch_sources.py` can retrieve those public pinned files before the build; the repository corpus texts are not republished as a new corpus bundle.
+`topography.json` carries the same edition blocks, precise source locators, typed routes, dependency links and scoped validation checks. `COVERAGE.md` reports address coverage separately from reviewed paragraph routes and clause-level grounding. `source-manifest.json` carries twenty pinned source files with Git blob identities, SHA-256 and reading scopes. `build.py` reproduces the outputs from those exact files. `fetch_sources.py` can retrieve those public pinned files before the build; the repository corpus texts are not republished as a new corpus bundle.
 
-The tests verify source identities; internal addresses and references; enumeration of the three Gospel pairings; consistency of the reported SEVEN-01 residual with its rounded matrix; preservation of repeated register IDs; required paired accounts; and label-invariance of declared inference rules. They do not rerun the historical experiments, re-collate ancient manuscripts or certify the architecture. The eighteen cards are the first reviewed routes, not a declaration that eighteen whole paragraphs have been proved.
+The tests verify source identities; internal addresses and references; enumeration of the three Gospel pairings; consistency of the reported SEVEN-01 residual with its rounded matrix; preservation of repeated register IDs; required paired accounts; and label-invariance of declared inference rules. They do not rerun the historical experiments, re-collate ancient manuscripts or certify the architecture. The forty-eight cards are inspected routes, not a declaration that forty-eight whole paragraphs have been proved.
 
 ### Completion of the full commentary
 
@@ -125,3 +125,13 @@ python3 check_reader.py --browser /path/to/chromium
 ```
 
 The recorded check used local Chromium at desktop and emulated-phone dimensions. The editable source files, generated commentary, coverage report and checks are preserved on a draft project branch. This does not change the deposited book or the public site.
+
+### v0.2: the foundational tranche
+
+All numbered paragraphs in §§1–4 now have paired routes. Primary checks reproduce the robe-word count, distinguish lampstand from lamp, retain the writing-command verses, and check the Mark/Luke conjunction within the declared nine-letter cohort. The complete NT also contains the conjunction in 2 Timothy and Philemon, outside that cohort. Philo's native lines locate the six-and-one arrangement, dividing Logos and unmeasured lampstand, with original licensing retained. The textual checks strengthen the grounds they actually inspect.
+
+The expanded Muratorian route distinguishes component-letter priority, collection history and seven-church corpus priority. The received account must establish the configuration it invokes; earlier components do not supply that configuration automatically.
+
+A bare Boolean cannot now certify a bridge. The checker requires inspectable premises, rule, domain, assumptions, conclusion kind and warrant locations, and returns a registered bridge for review. This keeps the checker from laundering a declaration of warrant into warrant. Source-change review reaches are computed through the explicit dependency graph; unaffected routes remain available.
+
+Reproduce all textual checks with `python3 verify_primary.py` or the complete build. No historical experiment has been rerun.

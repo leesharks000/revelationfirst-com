@@ -179,6 +179,72 @@
       "read_scope": "retrieved original; report and code/source structure inspected; experiment not rerun",
       "sha256": "e2a0d535b29082e550a1f51e821414da0825149105f326d78ad6c1c05ab6fcd4",
       "bytes": 5840
+    },
+    {
+      "id": "midst",
+      "file": "midst.md",
+      "path": "data/texts/AXN-0C67-text.md",
+      "repository": "leesharks000/alexanarch",
+      "commit": "14707fdabc175d4d310b2e51319dabb4695506a7",
+      "git_blob": "98a9714dc2e1c11ea455f933ab194f86f5722e87",
+      "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0C67-text.md",
+      "read_scope": "§§9, 16.7 and 17; lampstand grounds and boundaries",
+      "sha256": "50333254d80dcdff1cf96c9e406d8849704c56f567d9bb5674b838e6f820b7fd",
+      "bytes": 162160
+    },
+    {
+      "id": "ancestors",
+      "file": "ancestors.md",
+      "path": "data/texts/AXN-0BE9-text.md",
+      "repository": "leesharks000/alexanarch",
+      "commit": "14707fdabc175d4d310b2e51319dabb4695506a7",
+      "git_blob": "aaa7bb4b95935fe38398c779b79ffbd4d08e6192",
+      "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0BE9-text.md",
+      "read_scope": "§§IV.2–IV.4; component/collection/corpus priority",
+      "sha256": "c6b0dfc214f8ca93ff8d2b4cf38f1d8082594ec35a0477502f89aa1f941ed39e",
+      "bytes": 97365
+    },
+    {
+      "id": "philo-heres",
+      "file": "tlg015-Quis_rerum_divinarum_heres_sit.txt",
+      "repository": "leesharks000/alexanarch",
+      "commit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+      "path": "data/corpora/philo/text/tlg015-Quis_rerum_divinarum_heres_sit.txt",
+      "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/philo/text/tlg015-Quis_rerum_divinarum_heres_sit.txt",
+      "git_blob": "abd864d943dd71e654b828e51332545e982bb04d",
+      "sha256": "9d61cc8512d53cce71ced383b2abad1ba5283ec0a7f2b09f251409ef3a7a4cfa",
+      "bytes": 209455,
+      "license": "CC BY-SA 4.0 (First1KGreek); underlying edition public domain",
+      "edition": "Cohn–Wendland, Philonis Alexandrini Opera (Berlin, 1896–1915), via First1KGreek tlg0018",
+      "read_scope": "Heres 215–227 / Moses second segment §103; file identity verified; no new printed-edition collation"
+    },
+    {
+      "id": "philo-moses",
+      "file": "tlg022-De_vita_Mosis_lib_i_ii_.txt",
+      "repository": "leesharks000/alexanarch",
+      "commit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+      "path": "data/corpora/philo/text/tlg022-De_vita_Mosis_lib_i_ii_.txt",
+      "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/philo/text/tlg022-De_vita_Mosis_lib_i_ii_.txt",
+      "git_blob": "3f963c58868e85d4c0693adb94ede811c09f1795",
+      "sha256": "6d8a4f851acd73f534c853e862a8375fb9dc7a94fa86d6904b5016a7afd5540f",
+      "bytes": 426369,
+      "license": "CC BY-SA 4.0 (First1KGreek); underlying edition public domain",
+      "edition": "Cohn–Wendland, Philonis Alexandrini Opera (Berlin, 1896–1915), via First1KGreek tlg0018",
+      "read_scope": "Heres 215–227 / Moses second segment §103; file identity verified; no new printed-edition collation"
+    },
+    {
+      "id": "macula",
+      "file": "macula-greek-Nestle1904.tsv",
+      "repository": "leesharks000/alexanarch",
+      "commit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+      "path": "data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv",
+      "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv",
+      "git_blob": "aff66b2bd0f1bf04786893a95824ffe56c9dd00e",
+      "sha256": "c7cf33b8273c0f549e3582d1610603c86210c18e1f245bb80a69281622385fa5",
+      "bytes": 19566178,
+      "license": "CC BY 4.0; Clear Bible / Biblica MACULA Greek",
+      "edition": "Nestle 1904 via MACULA",
+      "read_scope": "Selected lemma, name and verse checks over the complete annotation file; morphology is a source annotation"
     }
   ]
 }

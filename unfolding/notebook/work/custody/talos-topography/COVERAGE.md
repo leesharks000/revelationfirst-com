@@ -19,8 +19,8 @@
     "table": 1,
     "note": 49
   },
-  "reviewed_commentary_targets": 18,
-  "blocks_with_specific_routes": 21,
+  "reviewed_commentary_targets": 48,
+  "blocks_with_specific_routes": 53,
   "remaining_numbered_targets": [
     "0.1",
     "0.2",
@@ -29,12 +29,6 @@
     "0.5",
     "0.7",
     "0.8",
-    "1.1",
-    "1.2",
-    "1.4",
-    "1.5",
-    "1.6",
-    "1.7",
     "10.1",
     "10.10",
     "10.11",
@@ -57,30 +51,6 @@
     "13.1",
     "13.2",
     "13.4",
-    "2.1",
-    "2.10",
-    "2.11",
-    "2.2",
-    "2.3",
-    "2.4",
-    "2.5",
-    "2.6",
-    "2.7",
-    "2.9",
-    "3.1",
-    "3.10",
-    "3.11",
-    "3.2",
-    "3.4",
-    "3.5",
-    "3.6",
-    "3.7",
-    "3.9",
-    "4.2",
-    "4.3",
-    "4.4",
-    "4.5",
-    "4.6",
     "5.10",
     "5.11",
     "5.12",
@@ -149,12 +119,42 @@
 | TM-16 | A.7 | documented reception use |
 | TM-17 | 9.10 | structural counterfactual |
 | TM-18 | 13.3 | editorial specification and institutional claims |
+| TM-19 | 1.1 | located textual grounds and comparative inference |
+| TM-20 | 1.2 | located textual grounds and comparative inference |
+| TM-21 | 1.4 | located textual grounds and comparative inference |
+| TM-22 | 1.5 | located textual grounds and comparative inference |
+| TM-23 | 1.6 | located textual grounds and comparative inference |
+| TM-24 | 1.7 | located textual grounds and comparative inference |
+| TM-25 | 2.1 | located textual grounds and comparative inference |
+| TM-26 | 2.2 | located textual grounds and comparative inference |
+| TM-27 | 2.3 | located textual grounds and comparative inference |
+| TM-28 | 2.4 | located textual grounds and comparative inference |
+| TM-29 | 2.5 | located textual grounds and comparative inference |
+| TM-30 | 2.6 | located textual grounds and comparative inference |
+| TM-31 | 2.7 | located textual grounds and comparative inference |
+| TM-32 | 2.9 | located textual grounds and comparative inference |
+| TM-33 | 2.10 | located textual grounds and comparative inference |
+| TM-34 | 2.11 | located textual grounds and comparative inference |
+| TM-35 | 3.1 | located textual grounds and comparative inference |
+| TM-36 | 3.2 | located textual grounds and comparative inference |
+| TM-37 | 3.4 | located textual grounds and comparative inference |
+| TM-38 | 3.5 | located textual grounds and comparative inference |
+| TM-39 | 3.6 | located textual grounds and comparative inference |
+| TM-40 | 3.7 | located textual grounds and comparative inference |
+| TM-41 | 3.9 | located textual grounds and comparative inference |
+| TM-42 | 3.10 | located textual grounds and comparative inference |
+| TM-43 | 3.11 | located textual grounds and comparative inference |
+| TM-44 | 4.2 | located textual grounds and comparative inference |
+| TM-45 | 4.3 | located textual grounds and comparative inference |
+| TM-46 | 4.4 | located textual grounds and comparative inference |
+| TM-47 | 4.5 | located textual grounds and comparative inference |
+| TM-48 | 4.6 | located textual grounds and comparative inference |
 
 ## Mechanical checks
 
 ```json
 {
-  "source_hashes": 15,
+  "source_hashes": 20,
   "block_partition": "all nonblank lines in the declared body scope, exactly once",
   "gospel_matchings": [
     [
@@ -200,7 +200,7 @@
     "RA-CAL-01": 2,
     "RA-CTL-01": 2
   },
-  "paired_accounts_required_and_present": 18,
+  "paired_accounts_required_and_present": 48,
   "inferential_rule_checks": {
     "kind": "synthetic rule checks, not historical experiments",
     "fixtures": [
@@ -395,21 +395,51 @@
         "label_exchange_checks": 4
       },
       {
-        "fixture": "supplied_bridge",
+        "fixture": "bare_boolean_cannot_license_bridge",
         "input": {
           "ground_kind": "textual_relation",
           "conclusion_kind": "historical_direction",
           "warranted_bridge": true
         },
         "output": {
-          "result": "no_rule_finding",
+          "result": "unlicensed_transition",
+          "reasons": [
+            "bridge_not_inspectable_or_wrong_conclusion",
+            "direction_not_supplied_by_this_ground"
+          ],
+          "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+        },
+        "label_exchange_checks": 4
+      },
+      {
+        "fixture": "registered_bridge_is_not_certified",
+        "input": {
+          "ground_kind": "textual_relation",
+          "conclusion_kind": "historical_direction",
+          "bridge": {
+            "premises": [
+              "located-case-1"
+            ],
+            "rule": "compare the specified admissible histories",
+            "assumptions": [
+              "specified class C"
+            ],
+            "domain": "declared histories",
+            "conclusion_kind": "historical_direction",
+            "warrant_locations": [
+              "retained argument span"
+            ]
+          }
+        },
+        "output": {
+          "result": "bridge_registered_for_review",
           "reasons": [],
           "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
         },
         "label_exchange_checks": 4
       }
     ],
-    "label_exchange_checks": 56,
+    "label_exchange_checks": 60,
     "no_rule_finding_means": "no listed error found; not historical truth or complete warrant"
   },
   "actual_seven_input_reuse_edge": {
@@ -418,7 +448,23 @@
       "reused_input_is_not_independent_replication"
     ],
     "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
-  }
+  },
+  "primary_text_verification": {
+    "robe_occurrences": 1,
+    "revelation_lampstand_tokens": 7,
+    "revelation_lamp_tokens": 3,
+    "western_cohort_letters": 9,
+    "western_both_names": [
+      "COL"
+    ],
+    "all_nt_both_names": [
+      "2TI",
+      "COL",
+      "PHM"
+    ]
+  },
+  "dependency_graph": "acyclic; source-change review reach computed without automatic historical retraction",
+  "foundational_sections_complete_as_routes": true
 }
 ```
 

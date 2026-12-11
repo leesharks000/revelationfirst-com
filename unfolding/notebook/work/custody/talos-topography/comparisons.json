@@ -26,10 +26,10 @@
   "TM-04": {
     "question": "What does the Philo parallel license about literary uptake?",
     "proposal": "The located formulation supplies a textual relation; direct uptake and the larger architecture require their own comparison.",
-    "received": "A shared cosmological background makes common inheritance possible. It does not establish that Revelation did not read or transform Philo; the rare configuration must still be compared.",
+    "received": "The comparison in #1758 §16.7 credits Wisdom, Isaiah and Judges with explaining the cosmic robe, mouth-sword and solar face. It then argues that the arrangement of the seven, dividing Logos and clustered Philonic organization remains unexplained by those alternatives. An adequate common-background account must address that residual organization; a list of shared motifs does not establish independence.",
     "unsupported_received_transition": "possible common background → established absence of textual uptake",
-    "comparison_source": "vision",
-    "comparison_needle": "[^8]:"
+    "comparison_source": "midst",
+    "comparison_needle": "16.7. The dependence, argued."
   },
   "TM-05": {
     "question": "Which relations does the witness imagery establish or exclude?",
@@ -41,8 +41,8 @@
   },
   "TM-06": {
     "question": "What does the Muratorian following-of-order statement support?",
-    "proposal": "It attests a named relationship and a seven-address order; an exact historical church assignment is a further claim.",
-    "received": "A rhetorical defense of universality may explain the statement's use. That function does not erase its explicit predecessor/order assertion or establish that the sevenfold organization is historically uninformative.",
+    "proposal": "The witness directly attests an ancient construal in which the seven-church Paul follows John. This supports corpus priority as a reception claim; absolute priority over each component letter is a further claim.",
+    "received": "Earlier occasional letters and earlier non-sevenfold collections do not establish that a seven-church Pauline architecture preceded Revelation. A rhetorical universality reading still owes the explicit choice of John as predecessor and template.",
     "unsupported_received_transition": "rhetorical function → no structural or historical bearing",
     "comparison_source": "vision",
     "comparison_needle": "[^11]:"
@@ -144,5 +144,275 @@
     "unsupported_received_transition": "customary order → universal canonical prohibition of rearrangement",
     "comparison_source": "vision",
     "comparison_needle": "## Coda:"
+  },
+  "TM-19": {
+    "question": "The received account has several distinct claims — what does each account establish?",
+    "proposal": "The architectural alternative has a located rival; it must compare its parts separately.",
+    "received": "Canonical sequence, narrated setting and assumed textual priority cannot authenticate one another merely by forming a coherent story.",
+    "unsupported_received_transition": "Canonical sequence, narrated setting and assumed textual priority cannot authenticate one another merely by forming a coherent story.",
+    "comparison_source": "ancestors",
+    "comparison_needle": "## II.1",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-20": {
+    "question": "The writing commands, in their Greek addresses — what does each account establish?",
+    "proposal": "The command sequence is directly inspectable and belongs among the positive grounds.",
+    "received": "Describing the forms as conventional does not establish that their function is exhausted by that description or that the letters preceded them.",
+    "unsupported_received_transition": "Describing the forms as conventional does not establish that their function is exhausted by that description or that the letters preceded them.",
+    "comparison_source": "macula",
+    "comparison_needle": "REV 1:11!",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-21": {
+    "question": "Numbers, relations and candidate occupants — what does each account establish?",
+    "proposal": "These are explicit relational figures available to a structural reading.",
+    "received": "A symbolic interpretation of a figure does not establish that it has no literary-organizational function.",
+    "unsupported_received_transition": "A symbolic interpretation of a figure does not establish that it has no literary-organizational function.",
+    "comparison_source": "macula",
+    "comparison_needle": "REV 4:6!",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-22": {
+    "question": "Book occupancy is a model assignment — what does each account establish?",
+    "proposal": "The occupant assignments can be inspected independently rather than accepted as one undivided picture.",
+    "received": "Naming the figures churches, persons or cosmic symbols does not itself exclude books as another level of their organization.",
+    "unsupported_received_transition": "Naming the figures churches, persons or cosmic symbols does not itself exclude books as another level of their organization.",
+    "comparison_source": "vision",
+    "comparison_needle": "2.8.",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-23": {
+    "question": "Open grammar and historical interruption — what does each account establish?",
+    "proposal": "Uneven survival is compatible with an unfinished generative architecture; its specific causal history needs its own routes.",
+    "received": "The present boundary of the collection does not establish that everything outside it was extraneous to its production or that its earlier development was complete.",
+    "unsupported_received_transition": "The present boundary of the collection does not establish that everything outside it was extraneous to its production or that its earlier development was complete.",
+    "comparison_source": "vision",
+    "comparison_needle": "5.10.",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-24": {
+    "question": "A placement history and a reading effect — what does each account establish?",
+    "proposal": "The placement thesis is testable as a reception mechanism.",
+    "received": "A final place in a received list supplies no independent date of writing and no disproof of generative priority.",
+    "unsupported_received_transition": "A final place in a received list supplies no independent date of writing and no disproof of generative priority.",
+    "comparison_source": "vision",
+    "comparison_needle": "10.12.",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-25": {
+    "question": "Hearing, turning, seeing — what does each account establish?",
+    "proposal": "The vision supplies a narrated relation rather than an unlocated visual analogy.",
+    "received": "Reading the figure as Christ does not settle whether the composition also gives it a textual function.",
+    "unsupported_received_transition": "Reading the figure as Christ does not settle whether the composition also gives it a textual function.",
+    "comparison_source": "macula",
+    "comparison_needle": "REV 1:12!",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-26": {
+    "question": "The robe: counted word, located antecedents — what does each account establish?",
+    "proposal": "The uncommon word and its scene are positive textual constraints on the reading.",
+    "received": "Common scriptural ancestry is a possible account of the relation; naming that possibility does not show that no later writer read another located text.",
+    "unsupported_received_transition": "Common scriptural ancestry is a possible account of the relation; naming that possibility does not show that no later writer read another located text.",
+    "comparison_source": "macula",
+    "comparison_needle": "REV 1:13!",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-27": {
+    "question": "The book gives an identification — what does each account establish?",
+    "proposal": "The church relation is given by the text itself.",
+    "received": "An explicit church identification does not establish that the churches cannot also organize an epistolary body.",
+    "unsupported_received_transition": "An explicit church identification does not establish that the churches cannot also organize an epistolary body.",
+    "comparison_source": "macula",
+    "comparison_needle": "REV 1:20!",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-28": {
+    "question": "Sent eyes, spirits and the apostolic reading — what does each account establish?",
+    "proposal": "The sending vocabulary belongs to a scene with declared correspondences and a larger writing commission.",
+    "received": "A cosmic or angelic interpretation does not independently rule out a commission realized through writing.",
+    "unsupported_received_transition": "A cosmic or angelic interpretation does not independently rule out a commission realized through writing.",
+    "comparison_source": "macula",
+    "comparison_needle": "REV 5:6!",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-29": {
+    "question": "The synopsis keeps three relations apart — what does each account establish?",
+    "proposal": "Joint structure can matter without counting every recurrence as another independent witness.",
+    "received": "Treating the images separately as familiar symbols does not answer an argument about their combined configuration.",
+    "unsupported_received_transition": "Treating the images separately as familiar symbols does not answer an argument about their combined configuration.",
+    "comparison_source": "vision",
+    "comparison_needle": "2.1.",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-30": {
+    "question": "The centre-to-book identification — what does each account establish?",
+    "proposal": "The identification has several locatable grounds that can be assessed together.",
+    "received": "The usual theological naming of the figure does not alone establish its literary position or exclude the book as its garment.",
+    "unsupported_received_transition": "The usual theological naming of the figure does not alone establish its literary position or exclude the book as its garment.",
+    "comparison_source": "epistles",
+    "comparison_needle": "## 5. The genre",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-31": {
+    "question": "Garment and son: where the metaphor is argued — what does each account establish?",
+    "proposal": "The relation rests on registered passages rather than the binding alone.",
+    "received": "A gnostic/encratite filing of Thomas supplies no refutation of the garment-axis reading or of a relation to Revelation.",
+    "unsupported_received_transition": "A gnostic/encratite filing of Thomas supplies no refutation of the garment-axis reading or of a relation to Revelation.",
+    "comparison_source": "thomas",
+    "comparison_needle": "## The whole",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-32": {
+    "question": "The garment axis and its residue — what does each account establish?",
+    "proposal": "The reading preserves an unlocated case inside the motif rather than converting every nearby saying into confirmation.",
+    "received": "Classifying nudity as an ascetic theme does not exhaust the relational configuration or establish independence from the clothed source.",
+    "unsupported_received_transition": "Classifying nudity as an ascetic theme does not exhaust the relational configuration or establish independence from the clothed source.",
+    "comparison_source": "thomas",
+    "comparison_needle": "## The whole",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-33": {
+    "question": "Withheld words: a proposed transform — what does each account establish?",
+    "proposal": "The proposed operation concerns an inspectable relation across unequal details.",
+    "received": "A difference in the numbers does not by itself disprove transformation; a shared motif does not by itself establish independent tradition.",
+    "unsupported_received_transition": "A difference in the numbers does not by itself disprove transformation; a shared motif does not by itself establish independent tradition.",
+    "comparison_source": "thomas",
+    "comparison_needle": "## Prologue and 1–20",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-34": {
+    "question": "A literary intermediate and a canonical replacement — what does each account establish?",
+    "proposal": "The proposed intermediate has a body of mapped relations to inspect.",
+    "received": "Acts occupying the customary intervening position does not establish that its chronology is the independent occasion of the writings.",
+    "unsupported_received_transition": "Acts occupying the customary intervening position does not establish that its chronology is the independent occasion of the writings.",
+    "comparison_source": "thomas",
+    "comparison_needle": "## The whole",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-35": {
+    "question": "The sevenfold object before the Testament model — what does each account establish?",
+    "proposal": "The three-one-three form has an antecedent with exact textual locations.",
+    "received": "Treating seven as a generic sacred number does not account for this specified arrangement of the seven.",
+    "unsupported_received_transition": "Treating seven as a generic sacred number does not account for this specified arrangement of the seven.",
+    "comparison_source": "vision",
+    "comparison_needle": "[^7]:",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-36": {
+    "question": "Seven includes its middle — what does each account establish?",
+    "proposal": "The model retains a primary distinction between central and lateral membership.",
+    "received": "A list of seven objects does not establish their spatial organization or show that a non-linear organization was absent.",
+    "unsupported_received_transition": "A list of seven objects does not establish their spatial organization or show that a non-linear organization was absent.",
+    "comparison_source": "philo-heres",
+    "comparison_needle": "Quis_rerum_divinarum_heres_sit 219\t",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-37": {
+    "question": "The first model constraint has a source — what does each account establish?",
+    "proposal": "Three-one-three is an argued model rule with primary grounds.",
+    "received": "Calling the rule background does not explain away its possible organizing force or establish a different original architecture.",
+    "unsupported_received_transition": "Calling the rule background does not explain away its possible organizing force or establish a different original architecture.",
+    "comparison_source": "philo-heres",
+    "comparison_needle": "Quis_rerum_divinarum_heres_sit 225\t",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-38": {
+    "question": "Oil follows a specified relation — what does each account establish?",
+    "proposal": "The architectural reading specifies the relation it carries forward.",
+    "received": "Naming the earlier image does not establish that Revelation merely repeats it without a consequential change.",
+    "unsupported_received_transition": "Naming the earlier image does not establish that Revelation merely repeats it without a consequential change.",
+    "comparison_source": "vision",
+    "comparison_needle": "[^9]:",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-39": {
+    "question": "Trees become lampstands — what does each account establish?",
+    "proposal": "The changed furniture is itself evidence demanding explanation.",
+    "received": "Shared scriptural imagery does not establish unchanged function, nor does prior recognition of the change establish its complete interpretation.",
+    "unsupported_received_transition": "Shared scriptural imagery does not establish unchanged function, nor does prior recognition of the change establish its complete interpretation.",
+    "comparison_source": "macula",
+    "comparison_needle": "REV 11:4!",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-40": {
+    "question": "The lexical inventory is bounded and reproducible — what does each account establish?",
+    "proposal": "The distinction between stand and lamp is grounded in an exhaustive declared lexical query.",
+    "received": "A generic appeal to sacred sevens leaves the different objects and the second twofold identification unexplained.",
+    "unsupported_received_transition": "A generic appeal to sacred sevens leaves the different objects and the second twofold identification unexplained.",
+    "comparison_source": "macula",
+    "comparison_needle": "REV 1:12!",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-41": {
+    "question": "Twelve branches is a conditional derivation — what does each account establish?",
+    "proposal": "The twelve is derived before individual apostolic names are assigned.",
+    "received": "The ordinary association of twelve with apostles does not establish that persons exhaust its structural role.",
+    "unsupported_received_transition": "The ordinary association of twelve with apostles does not establish that persons exhaust its structural role.",
+    "comparison_source": "vision",
+    "comparison_needle": "3.4.",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-42": {
+    "question": "Two placements, two arguments — what does each account establish?",
+    "proposal": "The western fourth position is constrained by an external ordering witness.",
+    "received": "Received Pauline filing of Hebrews does not supply a parallel original-position argument or exclude an eastern role.",
+    "unsupported_received_transition": "Received Pauline filing of Hebrews does not supply a parallel original-position argument or exclude an eastern role.",
+    "comparison_source": "vision",
+    "comparison_needle": "4.3.",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-43": {
+    "question": "Narrated death and a proposed custody reading — what does each account establish?",
+    "proposal": "The custody reading has defined objects and a route to their records.",
+    "received": "Reading the witnesses as persons supplies an interpretation of the narrative; it does not establish that a textual realization is impossible.",
+    "unsupported_received_transition": "Reading the witnesses as persons supplies an interpretation of the narrative; it does not establish that a textual realization is impossible.",
+    "comparison_source": "macula",
+    "comparison_needle": "REV 11:7!",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-44": {
+    "question": "Seven addresses, nine letters, private letters outside — what does each account establish?",
+    "proposal": "The grouping is a substantive corpus operation, not the trivial number of documents.",
+    "received": "Earlier component letters do not establish an earlier seven-church corpus; their occasional circulation does not by itself supply the later configuration.",
+    "unsupported_received_transition": "Earlier component letters do not establish an earlier seven-church corpus; their occasional circulation does not by itself supply the later configuration.",
+    "comparison_source": "ancestors",
+    "comparison_needle": "## IV.2",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-45": {
+    "question": "The middle follows the registered order — what does each account establish?",
+    "proposal": "Colossae is fourth under the declared ancient order before the additional pairings are considered.",
+    "received": "The availability of other orders does not show this particular attested order to be random or historically meaningless.",
+    "unsupported_received_transition": "The availability of other orders does not show this particular attested order to be random or historically meaningless.",
+    "comparison_source": "vision",
+    "comparison_needle": "4.1.",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-46": {
+    "question": "Colossae names both western companions within the cohort — what does each account establish?",
+    "proposal": "The specific conjunction and ordinal placement form an inspectable case; the name count is not asserted over all Pauline titles.",
+    "received": "Hymnic background or Pauline chronology alone does not explain the conjunction, its fourth position or its Laodicean link.",
+    "unsupported_received_transition": "Hymnic background or Pauline chronology alone does not explain the conjunction, its fourth position or its Laodicean link.",
+    "comparison_source": "macula",
+    "comparison_needle": "COL 4:10!",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-47": {
+    "question": "One lexical family in different voices — what does each account establish?",
+    "proposal": "The argument concerns transformed predication rather than a bare shared-word tally.",
+    "received": "A Pauline autobiography assigned through Acts does not independently decide the speaker-position or exclude literary role-taking in the letter.",
+    "unsupported_received_transition": "A Pauline autobiography assigned through Acts does not independently decide the speaker-position or exclude literary role-taking in the letter.",
+    "comparison_source": "macula",
+    "comparison_needle": "ROM 7:24!",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-48": {
+    "question": "An inversion of organizing kinds — what does each account establish?",
+    "proposal": "The hypothesis names the level of relation it asks a model to detect.",
+    "received": "Failure of a one-to-one pairing does not refute this different organizing relation or authenticate a received direction of borrowing.",
+    "unsupported_received_transition": "Failure of a one-to-one pairing does not refute this different organizing relation or authenticate a received direction of borrowing.",
+    "comparison_source": "vision",
+    "comparison_needle": "4.2.",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
   }
 }

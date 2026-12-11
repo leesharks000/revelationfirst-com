@@ -52,7 +52,9 @@
     "operation": "read writing commands as a commission of literary realization",
     "scope": "the body of the Testament; not a date calculated from a verb",
     "missing": "a comparative account of which constraints distinguish outline from retrospective synthesis",
-    "depends_on": [],
+    "depends_on": [
+      "TM-20"
+    ],
     "revises": [
       "1.5",
       "8.1",
@@ -97,7 +99,7 @@
     "target": "3.3",
     "title": "Philo's middle: quotation, reading, architecture",
     "kind": "primary-text route",
-    "note": "Note 8 locates the Greek in Heres 216–227 and Moses II.103. Those locations support the account of Philo's lampstand. The next steps—taking that reading into Revelation and assigning Testament books to its positions—are separate edges, argued in #1758 and the present architecture. This build registers the edition's primary-text pointers; it does not claim a fresh collation of Philo.",
+    "note": "Note 8 locates the Greek in Heres 216–227 and Moses II.103. Those locations support the account of Philo's lampstand. The next steps—taking that reading into Revelation and assigning Testament books to its positions—are separate edges, argued in #1758 and the present architecture. The present tranche checks the exact primary lines against the pinned native seat; printed-edition collation remains distinct.",
     "sources": [
       [
         "vision",
@@ -108,6 +110,26 @@
         "vision",
         "3.4.",
         "architectural use"
+      ],
+      [
+        "philo-heres",
+        "Quis_rerum_divinarum_heres_sit 216\t",
+        "primary six-and-one arrangement"
+      ],
+      [
+        "philo-heres",
+        "Quis_rerum_divinarum_heres_sit 219\t",
+        "primary dividing Logos"
+      ],
+      [
+        "midst",
+        "## 9. Philo:",
+        "developed comparison"
+      ],
+      [
+        "midst",
+        "16.7. The dependence, argued.",
+        "full source-dependence comparison and its residual"
       ]
     ],
     "operation": "carry a located textual interpretation into a structural model",
@@ -152,7 +174,10 @@
     "scope": "the proposed model",
     "missing": "a discriminating comparison with alternative ways to compose the images",
     "depends_on": [
-      "TM-04"
+      "TM-35",
+      "TM-04",
+      "TM-38",
+      "TM-39"
     ],
     "revises": [
       "3.9",
@@ -181,6 +206,16 @@
         "seven",
         "## 3. Findings",
         "separate assignment test"
+      ],
+      [
+        "ancestors",
+        "## IV.2",
+        "component/collection/corpus distinction"
+      ],
+      [
+        "ancestors",
+        "## IV.3",
+        "full ancient reception argument"
       ]
     ],
     "operation": "group letters by destination; interpret a reported precedent",
@@ -578,6 +613,898 @@
     "depends_on": [],
     "revises": [
       "13.3"
+    ]
+  },
+  {
+    "id": "TM-19",
+    "target": "1.1",
+    "title": "The received account has several distinct claims",
+    "kind": "located textual grounds and comparative inference",
+    "note": "Separate final canonical position, late composition, historicity of addressees and direction of borrowing. #1735 II and IV locate different grounds for these. Frankfurter, discussed at IV.2, rejects a literal seven-message circulation account while retaining Pauline priority; the paragraph is a reconstruction of a received account, not an inventory of unanimous beliefs.",
+    "sources": [
+      [
+        "ancestors",
+        "## II.1",
+        "chronological grounds"
+      ],
+      [
+        "ancestors",
+        "## IV.2",
+        "a distinct late-Revelation account"
+      ]
+    ],
+    "operation": "separate claims and evidentiary clocks",
+    "scope": "the named text, cohort or model; see the linked inference",
+    "missing": "compare the named received reconstructions individually",
+    "depends_on": [],
+    "revises": [
+      "1.1"
+    ]
+  },
+  {
+    "id": "TM-20",
+    "target": "1.2",
+    "title": "The writing commands, in their Greek addresses",
+    "kind": "located textual grounds and comparative inference",
+    "note": "The primary-check file extracts the seven cited verses from the complete MACULA seat. This establishes what the edition contains and where the commands occur. The shift from these commands to a commission of further books is made at §1.3 and in #1839 §5.3.",
+    "sources": [
+      [
+        "macula",
+        "REV 1:11!",
+        "primary verse entry"
+      ],
+      [
+        "epistles",
+        "## 5. The genre",
+        "commission argument"
+      ]
+    ],
+    "operation": "locate commands before interpreting their object",
+    "scope": "the named text, cohort or model; see the linked inference",
+    "missing": "evaluate the generative and retrospective readings of the command sequence",
+    "depends_on": [],
+    "revises": [
+      "1.2"
+    ]
+  },
+  {
+    "id": "TM-21",
+    "target": "1.4",
+    "title": "Numbers, relations and candidate occupants",
+    "kind": "located textual grounds and comparative inference",
+    "note": "The quoted furniture comes from several scenes, not one floor plan. Primary extraction includes Revelation 4:6 and 5:6; the remaining addresses are explicit in the paragraph. Each proposed identification must preserve its scene before the figures are composed into a library model.",
+    "sources": [
+      [
+        "macula",
+        "REV 4:6!",
+        "throne scene"
+      ],
+      [
+        "macula",
+        "REV 5:6!",
+        "Lamb and seven eyes"
+      ],
+      [
+        "vision",
+        "3.8.",
+        "composition into fronts"
+      ]
+    ],
+    "operation": "join scene-qualified relations",
+    "scope": "the named text, cohort or model; see the linked inference",
+    "missing": "specify which relations stay invariant across scenes",
+    "depends_on": [],
+    "revises": [
+      "1.4"
+    ]
+  },
+  {
+    "id": "TM-22",
+    "target": "1.5",
+    "title": "Book occupancy is a model assignment",
+    "kind": "located textual grounds and comparative inference",
+    "note": "Follow each occupant to its own case: Thomas (§2.8), western addresses (§4), eastern names (§5), Gospels (§6). The statement about every position reports the coverage of this reading; an exhaustive historical occupancy claim would need the position inventory and competing assignments.",
+    "sources": [
+      [
+        "vision",
+        "2.8.",
+        "Thomas route"
+      ],
+      [
+        "vision",
+        "4.1.",
+        "western route"
+      ],
+      [
+        "vision",
+        "5.1.",
+        "eastern route"
+      ],
+      [
+        "vision",
+        "6.1.",
+        "Gospel route"
+      ]
+    ],
+    "operation": "assign books to declared positions",
+    "scope": "the named text, cohort or model; see the linked inference",
+    "missing": "maintain a position-to-candidate ledger including unfilled positions",
+    "depends_on": [],
+    "revises": [
+      "1.5"
+    ]
+  },
+  {
+    "id": "TM-23",
+    "target": "1.6",
+    "title": "Open grammar and historical interruption",
+    "kind": "located textual grounds and comparative inference",
+    "note": "Three propositions need separate routes: generative continuation, historical loss, and deliberate exclusion. §§5.10–5.11 and their notes supply different kinds of absence and canonical testimony. §8 extends the grammar. None should be used as a substitute for the others.",
+    "sources": [
+      [
+        "vision",
+        "5.10.",
+        "absence types"
+      ],
+      [
+        "vision",
+        "5.11.",
+        "canonical testimony"
+      ],
+      [
+        "vision",
+        "8.2.",
+        "extended generation"
+      ]
+    ],
+    "operation": "separate generativity, loss and exclusion",
+    "scope": "the named text, cohort or model; see the linked inference",
+    "missing": "trace each claimed cutting or loss to a witness and date",
+    "depends_on": [],
+    "revises": [
+      "1.6"
+    ]
+  },
+  {
+    "id": "TM-24",
+    "target": "1.7",
+    "title": "A placement history and a reading effect",
+    "kind": "located textual grounds and comparative inference",
+    "note": "§10.12 and note 35 locate nonuniform manuscript/list arrangements. The further claim that final placement prevented recognition is a reception claim: it needs receiving interpretations and their dependencies. Canonical position and composition date remain separate objects.",
+    "sources": [
+      [
+        "vision",
+        "10.12.",
+        "arrangement witnesses"
+      ],
+      [
+        "cpi",
+        "11.1.11",
+        "construal and chronological entitlement"
+      ]
+    ],
+    "operation": "trace placement and subsequent explanatory use",
+    "scope": "the named text, cohort or model; see the linked inference",
+    "missing": "locate named readers whose inferences depend on final placement",
+    "depends_on": [],
+    "revises": [
+      "1.7"
+    ]
+  },
+  {
+    "id": "TM-25",
+    "target": "2.1",
+    "title": "Hearing, turning, seeing",
+    "kind": "located textual grounds and comparative inference",
+    "note": "The Greek sequence at Revelation 1:12–13 is directly locatable. It warrants the narrated act and relation of the figure to lampstands. Identifying the figure with a book is a further reading at §2.6, not something introduced by the source transcription.",
+    "sources": [
+      [
+        "macula",
+        "REV 1:12!",
+        "turn to see the voice"
+      ],
+      [
+        "macula",
+        "REV 1:13!",
+        "figure in the midst"
+      ]
+    ],
+    "operation": "preserve the narrative sequence and spatial relation",
+    "scope": "the named text, cohort or model; see the linked inference",
+    "missing": "compare the proposed book identification with other identifications",
+    "depends_on": [],
+    "revises": [
+      "2.1"
+    ]
+  },
+  {
+    "id": "TM-26",
+    "target": "2.2",
+    "title": "The robe: counted word, located antecedents",
+    "kind": "located textual grounds and comparative inference",
+    "note": "The complete-NT lemma census returns one ποδήρης token, Revelation 1:13. Note 5 locates the Septuagint and Barnabas comparisons; #1758 17.1o–p gathers their argumentative role. This new check verifies the NT count, not every comparative citation or its direction.",
+    "sources": [
+      [
+        "macula",
+        "REV 1:13!",
+        "NT occurrence"
+      ],
+      [
+        "vision",
+        "[^5]:",
+        "LXX and Barnabas loci"
+      ],
+      [
+        "midst",
+        "## 17.",
+        "assembled relations and limits"
+      ]
+    ],
+    "operation": "count a lemma and compare the located configuration",
+    "scope": "the named text, cohort or model; see the linked inference",
+    "missing": "independently inspect the LXX/Barnabas witnesses and the combined configuration",
+    "depends_on": [],
+    "revises": [
+      "2.2"
+    ]
+  },
+  {
+    "id": "TM-27",
+    "target": "2.3",
+    "title": "The book gives an identification",
+    "kind": "located textual grounds and comparative inference",
+    "note": "Revelation 1:20 explicitly identifies lampstands and churches; 2:1 places the figure walking among them. Preserve that stated identification before adding any correspondence to letters or collections.",
+    "sources": [
+      [
+        "macula",
+        "REV 1:20!",
+        "explicit identification"
+      ],
+      [
+        "macula",
+        "REV 2:1!",
+        "walking relation"
+      ]
+    ],
+    "operation": "distinguish explicit source interpretation from its extension",
+    "scope": "the named text, cohort or model; see the linked inference",
+    "missing": "locate the bridge from churches to book/letter positions",
+    "depends_on": [],
+    "revises": [
+      "2.3"
+    ]
+  },
+  {
+    "id": "TM-28",
+    "target": "2.4",
+    "title": "Sent eyes, spirits and the apostolic reading",
+    "kind": "located textual grounds and comparative inference",
+    "note": "The extracted Revelation 5:6 retains eyes, spirits and ἀπεσταλμένοι in one verse. Its relation to apostolic sending is a reading of that configuration; the further connection to letters needs the commission argument in #1758 §15. A shared root alone would not establish epistolary production.",
+    "sources": [
+      [
+        "macula",
+        "REV 5:6!",
+        "word and immediate syntax"
+      ],
+      [
+        "midst",
+        "## 15. The commission",
+        "developed sending/writing argument"
+      ]
+    ],
+    "operation": "interpret a sending relation in its full configuration",
+    "scope": "the named text, cohort or model; see the linked inference",
+    "missing": "inspect the commission argument and the role of letters in it",
+    "depends_on": [],
+    "revises": [
+      "2.4"
+    ]
+  },
+  {
+    "id": "TM-29",
+    "target": "2.5",
+    "title": "The synopsis keeps three relations apart",
+    "kind": "located textual grounds and comparative inference",
+    "note": "This paragraph condenses §§2.1–2.4. The seven around the figure, four around the throne and seven sent are not three independent historical witnesses. They are three relationships in one composition, and their joint bearing needs an explicit model.",
+    "sources": [
+      [
+        "vision",
+        "2.1.",
+        "figure and seven"
+      ],
+      [
+        "macula",
+        "REV 4:6!",
+        "throne and four"
+      ],
+      [
+        "macula",
+        "REV 5:6!",
+        "seven sent"
+      ]
+    ],
+    "operation": "summarize relations without inflating independent origins",
+    "scope": "the named text, cohort or model; see the linked inference",
+    "missing": "state the joint constraint that the three relations impose",
+    "depends_on": [
+      "TM-25",
+      "TM-27",
+      "TM-28"
+    ],
+    "revises": [
+      "2.5"
+    ]
+  },
+  {
+    "id": "TM-30",
+    "target": "2.6",
+    "title": "The centre-to-book identification",
+    "kind": "located textual grounds and comparative inference",
+    "note": "This is a load-bearing identification, not a literal source label. Its grounds run through the commission argument (#1839 §5), Thomas generation, and Philo comparison (#1758). Talos should display those convergent routes while retaining which premises are shared.",
+    "sources": [
+      [
+        "epistles",
+        "## 5. The genre",
+        "writing and commission"
+      ],
+      [
+        "thomas",
+        "## The whole",
+        "relation to the nested sayings"
+      ],
+      [
+        "midst",
+        "## 9. Philo:",
+        "middle and Logos"
+      ]
+    ],
+    "operation": "identify a textual role by convergent structural grounds",
+    "scope": "the named text, cohort or model; see the linked inference",
+    "missing": "state the rival centre identifications and their comparative consequences",
+    "depends_on": [
+      "TM-27",
+      "TM-28",
+      "TM-03",
+      "TM-04"
+    ],
+    "revises": [
+      "2.6"
+    ]
+  },
+  {
+    "id": "TM-31",
+    "target": "2.7",
+    "title": "Garment and son: where the metaphor is argued",
+    "kind": "located textual grounds and comparative inference",
+    "note": "The developed textual route is the generation file, especially its garment axis and the whole-book summary. The physical nesting in §0 realizes that reading. These are distinct relations even though the same sentence names both.",
+    "sources": [
+      [
+        "thomas",
+        "## The whole",
+        "garment axis and announcement of inversion"
+      ],
+      [
+        "vision",
+        "0.6.",
+        "physical realization"
+      ]
+    ],
+    "operation": "connect textual inversion to an editorial realization",
+    "scope": "the named text, cohort or model; see the linked inference",
+    "missing": "inspect the individual garment-axis entries",
+    "depends_on": [
+      "TM-03",
+      "TM-32"
+    ],
+    "revises": [
+      "2.7"
+    ]
+  },
+  {
+    "id": "TM-32",
+    "target": "2.9",
+    "title": "The garment axis and its residue",
+    "kind": "located textual grounds and comparative inference",
+    "note": "GENERATION.md names sayings 21, 36, 37, 78 and 103 as the garment axis. Its final classification retains 36 among the unlocated units because it has no independent lock. The axis and the admission rule can therefore be inspected together.",
+    "sources": [
+      [
+        "thomas",
+        "## The whole",
+        "axis, classification and the status of 36"
+      ],
+      [
+        "vision",
+        "2.9.",
+        "paired bodies in the edition"
+      ]
+    ],
+    "operation": "compare a distributed motif while retaining unlocated units",
+    "scope": "the named text, cohort or model; see the linked inference",
+    "missing": "independently code the listed sayings and plausible rival sources",
+    "depends_on": [],
+    "revises": [
+      "2.9"
+    ]
+  },
+  {
+    "id": "TM-33",
+    "target": "2.10",
+    "title": "Withheld words: a proposed transform",
+    "kind": "located textual grounds and comparative inference",
+    "note": "The two acts of withholding have different numbers, agents and consequences. The generation entry for Thomas 13 is the place to inspect what is kept and changed. The claim does not require three to equal seven; it requires a warranted transformation of the withholding relation.",
+    "sources": [
+      [
+        "thomas",
+        "## Prologue and 1–20",
+        "Thomas 13 reading"
+      ],
+      [
+        "macula",
+        "REV 10:4!",
+        "sealed and unwritten speech"
+      ]
+    ],
+    "operation": "compare withholding across changed terms",
+    "scope": "the named text, cohort or model; see the linked inference",
+    "missing": "locate the exact Thomas 13 row and compare rival withholding narratives",
+    "depends_on": [],
+    "revises": [
+      "2.10"
+    ]
+  },
+  {
+    "id": "TM-34",
+    "target": "2.11",
+    "title": "A literary intermediate and a canonical replacement",
+    "kind": "located textual grounds and comparative inference",
+    "note": "Thomas as a step from Revelation to narrative Gospels is a literary-development claim. Moving Acts is an editorial consequence with a separate custody case in the appendix. Either can be challenged without silently deciding the other.",
+    "sources": [
+      [
+        "thomas",
+        "## The whole",
+        "sayings-stage argument"
+      ],
+      [
+        "vision",
+        "A.3.",
+        "Acts composition argument"
+      ],
+      [
+        "vision",
+        "13.3.",
+        "editorial consequence"
+      ]
+    ],
+    "operation": "separate literary mediation from editorial membership",
+    "scope": "the named text, cohort or model; see the linked inference",
+    "missing": "test the intermediate-stage account against the Gospel relations",
+    "depends_on": [],
+    "revises": [
+      "2.11"
+    ]
+  },
+  {
+    "id": "TM-35",
+    "target": "3.1",
+    "title": "The sevenfold object before the Testament model",
+    "kind": "located textual grounds and comparative inference",
+    "note": "Note 7 locates the Exodus description and its versification. Heres 216 explicitly describes six branches, three each side, and the seventh in the middle. Those are primary grounds for the shape; which Testament books occupy it is another step.",
+    "sources": [
+      [
+        "vision",
+        "[^7]:",
+        "Exodus locus and edition"
+      ],
+      [
+        "philo-heres",
+        "Quis_rerum_divinarum_heres_sit 216\t",
+        "explicit Greek arrangement"
+      ]
+    ],
+    "operation": "recover a specified object before mapping it",
+    "scope": "the named text, cohort or model; see the linked inference",
+    "missing": "inspect the Exodus witness independently of its quotation in Philo",
+    "depends_on": [],
+    "revises": [
+      "3.1"
+    ]
+  },
+  {
+    "id": "TM-36",
+    "target": "3.2",
+    "title": "Seven includes its middle",
+    "kind": "located textual grounds and comparative inference",
+    "note": "Heres 216, 219–221 distinguishes the six lateral parts from their seventh dividing middle. The count of seven is conditional on that object definition, which the proposed corpus mapping adopts. It is not seven side branches plus an eighth centre.",
+    "sources": [
+      [
+        "philo-heres",
+        "Quis_rerum_divinarum_heres_sit 219\t",
+        "six divided by seventh"
+      ],
+      [
+        "philo-heres",
+        "Quis_rerum_divinarum_heres_sit 220\t",
+        "lamps, buds and branches distinguished"
+      ]
+    ],
+    "operation": "keep membership and position consistent",
+    "scope": "the named text, cohort or model; see the linked inference",
+    "missing": "verify each architectural depiction uses the same seven-part definition",
+    "depends_on": [
+      "TM-35"
+    ],
+    "revises": [
+      "3.2"
+    ]
+  },
+  {
+    "id": "TM-37",
+    "target": "3.4",
+    "title": "The first model constraint has a source",
+    "kind": "located textual grounds and comparative inference",
+    "note": "Heres 219 and 225 supply the dividing seventh Logos; #1758 §9 separates the lampstand, planetary and soul correspondences. The architecture adopts that reading as a constraint on its fronts. Adoption is explicit and open to comparative testing.",
+    "sources": [
+      [
+        "philo-heres",
+        "Quis_rerum_divinarum_heres_sit 225\t",
+        "dividing Logos"
+      ],
+      [
+        "midst",
+        "## 9. Philo:",
+        "three related sevens"
+      ]
+    ],
+    "operation": "declare an inherited structural constraint",
+    "scope": "the named text, cohort or model; see the linked inference",
+    "missing": "test front assignments under the same constraint and rival constraints",
+    "depends_on": [
+      "TM-04"
+    ],
+    "revises": [
+      "3.4"
+    ]
+  },
+  {
+    "id": "TM-38",
+    "target": "3.5",
+    "title": "Oil follows a specified relation",
+    "kind": "located textual grounds and comparative inference",
+    "note": "Note 9 gives Zechariah 4 and the Greek branches/spouts passage. The reader follows trees, branches, spouts, bowl and lamps; Talos must retain these distinct roles when the image becomes two fronts. This build retains the note route; it has not re-collated Zechariah.",
+    "sources": [
+      [
+        "vision",
+        "[^9]:",
+        "Zechariah witness and verse mapping"
+      ],
+      [
+        "vision",
+        "3.6.",
+        "receiving transformation"
+      ]
+    ],
+    "operation": "preserve the supply relation and its role holders",
+    "scope": "the named text, cohort or model; see the linked inference",
+    "missing": "pin and inspect the primary Zechariah edition",
+    "depends_on": [],
+    "revises": [
+      "3.5"
+    ]
+  },
+  {
+    "id": "TM-39",
+    "target": "3.6",
+    "title": "Trees become lampstands",
+    "kind": "located textual grounds and comparative inference",
+    "note": "The MACULA census locates Revelation 11:4, and note 9 locates its Zechariah counterpart. #1758 17.1k separately records the one-stand/seven-lamps to seven-stands change discussed by earlier scholars. These transformations must remain distinct rather than being merged as one count.",
+    "sources": [
+      [
+        "macula",
+        "REV 11:4!",
+        "receiving identification"
+      ],
+      [
+        "vision",
+        "[^9]:",
+        "Zechariah counterpart"
+      ],
+      [
+        "midst",
+        "## 17.",
+        "recorded change and interpretive boundaries"
+      ]
+    ],
+    "operation": "identify what the receiving text changes",
+    "scope": "the named text, cohort or model; see the linked inference",
+    "missing": "inspect each side of the two transformations at its own native address",
+    "depends_on": [],
+    "revises": [
+      "3.6"
+    ]
+  },
+  {
+    "id": "TM-40",
+    "target": "3.7",
+    "title": "The lexical inventory is bounded and reproducible",
+    "kind": "located textual grounds and comparative inference",
+    "note": "The complete Revelation lemma query returns seven λυχνία tokens across six verse addresses, including two tokens in 1:20. The three λύχνος tokens are separately returned. This supports the word inventory in note 10; it does not count every possible lamp-related image or decide which books the stands figure.",
+    "sources": [
+      [
+        "macula",
+        "REV 1:12!",
+        "first lampstand occurrence"
+      ],
+      [
+        "vision",
+        "[^10]:",
+        "edition inventory"
+      ]
+    ],
+    "operation": "count source annotations with distinct lemmas",
+    "scope": "the named text, cohort or model; see the linked inference",
+    "missing": "compare figurative uses without promoting a lemma count into a semantic total",
+    "depends_on": [],
+    "revises": [
+      "3.7"
+    ]
+  },
+  {
+    "id": "TM-41",
+    "target": "3.9",
+    "title": "Twelve branches is a conditional derivation",
+    "kind": "located textual grounds and comparative inference",
+    "note": "Given two fronts, each with six lateral branches and one shaft, the model yields twelve lateral branches and two shafts. The arithmetic is exact. Its historical bearing depends on the independently argued two-front and sevenfold-object premises.",
+    "sources": [
+      [
+        "vision",
+        "3.4.",
+        "object definition"
+      ],
+      [
+        "vision",
+        "3.8.",
+        "two-front premise"
+      ],
+      [
+        "vision",
+        "7.1.",
+        "later use of the count"
+      ]
+    ],
+    "operation": "derive a count from explicit premises",
+    "scope": "the named text, cohort or model; see the linked inference",
+    "missing": "compare whether rival models explain the same numerical relations with fewer unsupported constraints",
+    "depends_on": [
+      "TM-37",
+      "TM-05"
+    ],
+    "revises": [
+      "3.9"
+    ]
+  },
+  {
+    "id": "TM-42",
+    "target": "3.10",
+    "title": "Two placements, two arguments",
+    "kind": "located textual grounds and comparative inference",
+    "note": "The western shaft follows the fourth address in the Muratorian order (§4.3) and the Colossians relations (§4.4). The eastern shaft follows a different argument (§5.5), with alternatives kept in §12. The two placements must not be treated as identically grounded.",
+    "sources": [
+      [
+        "vision",
+        "4.3.",
+        "ordinal western placement"
+      ],
+      [
+        "vision",
+        "4.4.",
+        "Colossians relations"
+      ],
+      [
+        "vision",
+        "5.5.",
+        "Hebrews placement"
+      ]
+    ],
+    "operation": "keep ordinal and inferred placements distinct",
+    "scope": "the named text, cohort or model; see the linked inference",
+    "missing": "run the declared alternative eastern placements",
+    "depends_on": [
+      "TM-45",
+      "TM-46",
+      "TM-08"
+    ],
+    "revises": [
+      "3.10"
+    ]
+  },
+  {
+    "id": "TM-43",
+    "target": "3.11",
+    "title": "Narrated death and a proposed custody reading",
+    "kind": "located textual grounds and comparative inference",
+    "note": "The witnesses narrative is at Revelation 11:7–11; the reading of displaced middles depends on the Hebrews and Laodicea cases. Talos should distinguish the event narrated inside Revelation from the later custody events offered as its realization.",
+    "sources": [
+      [
+        "macula",
+        "REV 11:7!",
+        "narrative entry"
+      ],
+      [
+        "vision",
+        "5.6.",
+        "Hebrews attribution history"
+      ],
+      [
+        "vision",
+        "4.4.",
+        "Laodicea relation"
+      ]
+    ],
+    "operation": "interpret narrated action through a separately documented custody history",
+    "scope": "the named text, cohort or model; see the linked inference",
+    "missing": "locate dates and receiving acts for the claimed deaths/displacements",
+    "depends_on": [],
+    "revises": [
+      "3.11"
+    ]
+  },
+  {
+    "id": "TM-44",
+    "target": "4.2",
+    "title": "Seven addresses, nine letters, private letters outside",
+    "kind": "located textual grounds and comparative inference",
+    "note": "The declared western cohort contains nine letter books grouped into seven destinations. The name check uses that cohort, not all Pauline titles. #1735 IV.2–IV.3 separates component letters, collection, stabilized order and seven-church corpus.",
+    "sources": [
+      [
+        "ancestors",
+        "## IV.2",
+        "four dates and the grouping operation"
+      ],
+      [
+        "ancestors",
+        "## IV.3",
+        "Muratorian interpretation"
+      ]
+    ],
+    "operation": "group by destination under an explicit inclusion rule",
+    "scope": "the named text, cohort or model; see the linked inference",
+    "missing": "inspect the primary list and competing histories of its grouping",
+    "depends_on": [],
+    "revises": [
+      "4.2"
+    ]
+  },
+  {
+    "id": "TM-45",
+    "target": "4.3",
+    "title": "The middle follows the registered order",
+    "kind": "located textual grounds and comparative inference",
+    "note": "This is a deterministic placement under the Muratorian order preserved at §4.1: three addresses, Colossae fourth, three addresses. It does not require moving a collection to make Colossae central. The model later tests the significance of that position with other relations.",
+    "sources": [
+      [
+        "vision",
+        "4.1.",
+        "ordering witness"
+      ],
+      [
+        "ancestors",
+        "## IV.3",
+        "corpus-order argument"
+      ]
+    ],
+    "operation": "select the fourth of seven declared addresses",
+    "scope": "the named text, cohort or model; see the linked inference",
+    "missing": "compare the order and its function with other attested orderings",
+    "depends_on": [
+      "TM-06"
+    ],
+    "revises": [
+      "4.3"
+    ]
+  },
+  {
+    "id": "TM-46",
+    "target": "4.4",
+    "title": "Colossae names both western companions within the cohort",
+    "kind": "located textual grounds and comparative inference",
+    "note": "The complete-NT name query finds Mark and Luke together in Colossians, 2 Timothy and Philemon; only Colossians belongs to the declared nine-letter/seven-address cohort. The primary verses also locate firstborn, beginning and the Laodicea instruction. These are positive textual findings with a bounded uniqueness claim.",
+    "sources": [
+      [
+        "macula",
+        "COL 4:10!",
+        "Mark"
+      ],
+      [
+        "macula",
+        "COL 4:14!",
+        "Luke"
+      ],
+      [
+        "macula",
+        "COL 4:16!",
+        "Laodicea instruction"
+      ],
+      [
+        "ancestors",
+        "## IV.4",
+        "positive configurational case"
+      ]
+    ],
+    "operation": "combine cohort-qualified naming and located textual relations",
+    "scope": "the named text, cohort or model; see the linked inference",
+    "missing": "compare rival explanations of the conjunction and its position",
+    "depends_on": [
+      "TM-45"
+    ],
+    "revises": [
+      "4.4"
+    ]
+  },
+  {
+    "id": "TM-47",
+    "target": "4.5",
+    "title": "One lexical family in different voices",
+    "kind": "located textual grounds and comparative inference",
+    "note": "The primary checks retain Romans 7:24, Revelation 3:17, James 4:9 and 5:1 separately. The forms are not identical: James supplies a verbal command/family relation, not a token of the same adjective. #1839 locates the broader voice and recomposition argument.",
+    "sources": [
+      [
+        "macula",
+        "ROM 7:24!",
+        "Pauline adjective"
+      ],
+      [
+        "macula",
+        "REV 3:17!",
+        "Laodicean adjective"
+      ],
+      [
+        "macula",
+        "JAS 4:9!",
+        "James verbal command"
+      ],
+      [
+        "epistles",
+        "## 7. Without",
+        "broader recomposition argument"
+      ]
+    ],
+    "operation": "compare lexical family with speaker, addressee and modality",
+    "scope": "the named text, cohort or model; see the linked inference",
+    "missing": "independently annotate who speaks and who receives each predicate",
+    "depends_on": [],
+    "revises": [
+      "4.5"
+    ]
+  },
+  {
+    "id": "TM-48",
+    "target": "4.6",
+    "title": "An inversion of organizing kinds",
+    "kind": "located textual grounds and comparative inference",
+    "note": "The destination/author contrast is visible in the collection headings. The proposed uncanny doubling concerns a transformation of organizing kind, not a demand that each letter mirror one church. Keep that claim apart from the failed assignment test at §9.11.",
+    "sources": [
+      [
+        "vision",
+        "4.2.",
+        "destination grouping"
+      ],
+      [
+        "vision",
+        "5.1.",
+        "author grouping"
+      ],
+      [
+        "seven",
+        "## 3. Findings",
+        "different assignment question"
+      ]
+    ],
+    "operation": "compare organizing rules at corpus level",
+    "scope": "the named text, cohort or model; see the linked inference",
+    "missing": "define what a successful cross-front transformation would preserve",
+    "depends_on": [],
+    "revises": [
+      "4.6"
     ]
   }
 ]
