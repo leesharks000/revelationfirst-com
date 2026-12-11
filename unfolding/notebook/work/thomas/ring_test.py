@@ -20,6 +20,7 @@ The pairs are fixed by rule before any position is looked at, and the rule is th
             (S1, S2: count at least as large; S3: correlation at least as negative).
 
 Usage: python3 ring_test.py [--corpora /path/to/alexanarch/data/corpora] [--out ring-test.json]
+       python3 ring_test.py --second   (E.5: pairs at least a quarter of the book apart, k = 2 and 3; ring-test-2.json)
 """
 import argparse, collections, json, random, re, xml.etree.ElementTree as ET
 from pathlib import Path
@@ -104,9 +105,9 @@ def stats(pos_pairs, n, w):
     return best_c2 / 2, best, s2, s3
 
 
-def run(labels, units, k, rnd):
+def run(labels, units, k, rnd, floor=0):
     n = len(units); w = round(0.02 * n)
-    P = pairs_of(units, k); keys = sorted(P)
+    P = pairs_of(units, k); keys = sorted(x for x in P if x[1] - x[0] >= floor)
     c, s1, s2, s3 = stats(keys, n, w)
     ge1 = ge2 = le3 = 0
     for _ in range(NPERM):
@@ -114,7 +115,7 @@ def run(labels, units, k, rnd):
         pp = [(perm[a], perm[b]) for a, b in keys]
         _, t1, t2, t3 = stats(pp, n, w)
         ge1 += t1 >= s1; ge2 += t2 >= s2; le3 += t3 <= s3
-    return {'k': k, 'units': n, 'window': w, 'middle': (n - 1) / 2, 'middle_label': labels[(n - 1) // 2],
+    return {'k': k, 'floor': floor, 'units': n, 'window': w, 'middle': (n - 1) / 2, 'middle_label': labels[(n - 1) // 2],
             'pairs': len(keys),
             'S1_best_axis': c, 'S1_best_axis_label': labels[int(c)] + ('' if c == int(c) else '/' + labels[int(c) + 1]),
             'S1_count': s1, 'S1_p': (ge1 + 1) / (NPERM + 1),
@@ -126,13 +127,18 @@ def run(labels, units, k, rnd):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--corpora', default='/home/claude/repos/alexanarch/data/corpora')
-    ap.add_argument('--out', default=str(Path(__file__).with_name('ring-test.json')))
+    ap.add_argument('--out', default=None)
+    ap.add_argument('--second', action='store_true', help='E.5: keep only pairs at least a quarter of the book apart; k = 2 and 3')
     a = ap.parse_args(); corpora = Path(a.corpora)
+    a.out = a.out or str(Path(__file__).with_name('ring-test-2.json' if a.second else 'ring-test.json'))
     out = {'what': 'The sealed ring test (GENERATION §E): pairs fixed by rule, the same rule for both books; see ring_test.py.',
            'seed': SEED, 'permutations': NPERM, 'books': {}}
     for name, (labels, units) in (('Revelation', revelation(corpora)), ('Thomas', thomas(corpora))):
         rnd = random.Random(SEED)
-        out['books'][name] = [run(labels, units, k, rnd) for k in (3, 2, 4)]
+        if a.second:
+            out['books'][name] = [run(labels, units, k, rnd, floor=len(units) // 4) for k in (2, 3)]
+        else:
+            out['books'][name] = [run(labels, units, k, rnd) for k in (3, 2, 4)]
     Path(a.out).write_text(json.dumps(out, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     for name, rs in out['books'].items():
         for r in rs:

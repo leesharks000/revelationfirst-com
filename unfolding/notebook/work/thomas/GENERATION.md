@@ -1205,7 +1205,29 @@ Thomas's own frames are dialogue prompts without place or sequence: Mary asks (2
 
 **E.2 The blind reader.** Lee's ruling stands beside the protocol: a reader blind to the prediction is not blind to the conventional chronology, and no reader can be. The rule above is the substitute: it chooses the pairs without a reader.
 
-**E.3 Results.** Pending the run.
+**E.3 Results (run at a448e17; ring-test.json).** Negative for both books, at every k.
+
+| Book | k | pairs | S1 best axis | S1 count, p | S2 at the middle, p | S3 ρ, p |
+|---|---|---|---|---|---|---|
+| Revelation | 3 | 97 | 164.5 (10:1–2) | 11, 0.90 | 6, 0.79 | +0.59, 0.94 |
+| Revelation | 2 | 302 | 161.5 (9:19–20) | 30, 0.72 | 18, 0.92 | +0.56, 0.98 |
+| Revelation | 4 | 35 | 314 (18:18) | 5, 0.95 | 4, 0.30 | +0.53, 0.69 |
+| Thomas | 3 | 29 | 42 | 4, 0.98 | 1, 0.91 | +0.51, 0.62 |
+| Thomas | 2 | 88 | 62.5 (62–63) | 11, 0.62 | 6, 0.68 | +0.53, 0.79 |
+| Thomas | 4 | 9 | 66 | 2, 0.99 | 0, 1.00 | +0.71, 0.81 |
+
+By the criteria of E.1 nothing counts. Under this rule neither book shows a fold at its middle or a nesting of its pairs beyond what a shuffled order gives. Thomas at k = 2 puts its best axis at 62.5, inside the window of 60–61, at p 0.62: the place is right and the count is not unusual. The result stands as the test's result.
+
+**E.4 Why the rule does not see it (exploratory, after the run).**
+- **The rule's pairs are mostly local.** In Revelation half of them join verses within 40 of each other (k = 3: 49 of 97; k = 2: 144 of 302): a phrase said twice in one passage. Local pairs fold wherever they stand, and they carry the correlation positive.
+- **"Exactly two" drops the book's own refrains.** The figures the reading paired are mostly said more than twice: the Alpha and Omega (1:8, 21:6, 22:13), the tree of life (2:7, 22:2, 14, 19), the second death (2:11, 20:6, 14, 21:8). The rule keeps none of them.
+- **The read pairs are said in different words.** Heaven opened (θύρα ἠνεῳγμένη; τὸν οὐρανὸν ἠνεῳγμένον); the war on the saints (ποιήσει … πόλεμον; ποιῆσαι πόλεμον). Lemma runs miss them.
+- **What it catches.** Of the twenty read pairs in Revelation the rule finds 3 at k = 3 (1:1/22:6, 2:27/19:15, 7:4/21:12) and 6 at k = 2. Of Thomas's five ring doublets it finds 2 at k = 3 (11/111, 22/106) and 3 at k = 2 (with 21/103).
+- **So.** The instrument, as sealed, cannot see the thing. The negative is a negative for this rule, and it is kept. A rule that can see it is declared below, before it is run.
+
+**E.5 The second sealed test, declared before its run.** The same units, tokens, statistics, window, null and criteria as E.1, with one change: only pairs whose two units stand at least a quarter of the book apart (Revelation 101 verses, Thomas 28 sayings) are kept. Runs of two and of three are both primary; both are reported. The change answers the first item of E.4 only; it does not admit the refrains or the reworded pairs.
+
+**E.6 Results of the second test.** Pending the run.
 
 ## Next
 
