@@ -1140,6 +1140,13 @@ Thomas's own frames are dialogue prompts without place or sequence: Mary asks (2
   - the steps coded by rule from the text (place and audience markers for step 2; the end-of-age, coming and fulfilment markers for step 3), in place of a blind reader, who cannot be blind to the conventional chronology (Lee, 16:48).
 
 
+**C.6 The steps coded by rule, declared before the run.** At Lee's rulings of 16:48 (no reader can be blind to the conventional chronology) and 16:59 ("lets proceed through"). Script: `genre_steps.py` beside this file. The triangles are the 33 of C.3, rebuilt from the instrument's trace readings and the *Innocent* references. Both sides start at step 1.
+- **Step 2, a setting in a told life.** Gospel: a verse from twelve before the parallel through its last verse in which a verb of motion or position (coming, going up, sitting, standing, gathering and the like) in a narrative tense (indicative aorist, imperfect or pluperfect, third person) stands with a place (sea, mountain, house, temple, city, road, synagogue, boat, field, the named places). Thomas: the saying holds a verb of motion or position and a place, in any form. The Thomas rule is looser than the Greek; it can only count against the prediction.
+- **Step 3, a return to the end or a fulfilment.** All the lemmas of one marker set in one verse, from the parallel through six verses after it (Gospel), or in the saying (Thomas). Greek sets: the end of the age (συντέλεια with αἰών); the Son of Man coming (υἱός, ἄνθρωπος, ἔρχομαι); angels; the furnace; raised from the dead; παρουσία; days coming; the day of judgement. Coptic sets: the same where Thomas has the words.
+- **Prediction, declared.** The Gospel side takes more steps than the Thomas side at more triangles than the reverse; a one-sided sign test over the triangles that differ, at p < 0.05.
+
+**C.7 Results by rule.** Pending the run.
+
 ## Revelation's own ring
 
 **Lee, 2026-12-11 16:32:** "lets proceed to revelations ring." The third owed check of A.7: Revelation's sevens and its frame, read, to see whether Thomas's hinge stands where Revelation's would on a fold.
