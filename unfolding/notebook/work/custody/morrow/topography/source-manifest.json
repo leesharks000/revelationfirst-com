@@ -680,6 +680,18 @@
       "read_scope": "the Morrow layer v0.2: headnote H.1–H.10, §R, entries for every paragraph",
       "sha256": "8875b51d1d53514f17be08cd5c552b9afe13300fa3d65e700a9e8c46c3b4ed41",
       "bytes": 54285
+    },
+    {
+      "id": "east-trace",
+      "file": "east-trace.md",
+      "repository": "leesharks000/revelationfirst-com",
+      "commit": "8775872a8effb30c908325aec0a1bc7704c59d02",
+      "path": "unfolding/notebook/work/custody/paper/east/EAST-TRACE.md",
+      "git_blob": "a732ba622046646793743cf5a730995f184ae1ab",
+      "url": "https://github.com/leesharks000/revelationfirst-com/blob/8775872a8effb30c908325aec0a1bc7704c59d02/unfolding/notebook/work/custody/paper/east/EAST-TRACE.md",
+      "read_scope": "the eastern letters, Barnabas and Philip, each read against the whole of Revelation (CR 5.19em–5.19es)",
+      "sha256": "add3202dd9fdc7dd0bdd9ceb4aadb869049d6f12e1b4c97639dc6800aab21314",
+      "bytes": 203234
     }
   ]
 }

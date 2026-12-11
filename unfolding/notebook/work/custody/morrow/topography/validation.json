@@ -1,5 +1,5 @@
 {
-  "source_hashes": 53,
+  "source_hashes": 54,
   "block_partition": "all nonblank lines in the declared body scope, exactly once",
   "gospel_matchings": [
     [
@@ -50,6 +50,7 @@
     "TM-10",
     "TM-11",
     "TM-12",
+    "TM-13",
     "TM-17",
     "TM-78",
     "TM-79",
@@ -57,7 +58,18 @@
     "TM-81",
     "TM-82",
     "TM-83",
-    "TM-84"
+    "TM-84",
+    "TM-85",
+    "TM-86",
+    "TM-87",
+    "TM-88",
+    "TM-89",
+    "TM-90",
+    "TM-91",
+    "TM-92",
+    "TM-93",
+    "TM-94",
+    "TM-95"
   ],
   "two_sided_rule": "both accounts stated, each with what it stands on (coded), what it owes, and the received transition as X → Y",
   "received_registry": {
@@ -108,7 +120,7 @@
   ],
   "open_steps_by_side": {
     "vision": 95,
-    "received": 11
+    "received": 23
   },
   "inferential_rule_checks": {
     "kind": "synthetic rule checks, not historical experiments",

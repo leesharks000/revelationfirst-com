@@ -470,11 +470,16 @@
         "lxx-psalms",
         "Ψαλμοί 89:4\t",
         "the received reading's antecedent for 2 Pet 3:8"
+      ],
+      [
+        "east-trace",
+        "### The eastern letters, read whole",
+        "the eight read whole"
       ]
     ],
     "operation": "record what each instrument saw, at its grain and standing",
     "scope": "Revelation's sevens; both fronts",
-    "missing": "The degree to which each eastern letter reworks the book as a whole, at the letter's grain: each letter traced by reading against the whole of Revelation, as Galatians was traced against its sources (145 of 149 verses inside recomposed units; CR 5.19cw). That trace, not a share of link mass, is what weighs 'close to the seven'.",
+    "missing": "Discharged in part: the eight eastern letters are traced (EAST-TRACE). 'The catholic letters keep close to the seven' holds; the trace finds they also draw on the whole book, as the clause says of Paul. Owed: the clause's contrast, 'Paul draws on the whole book', at the same grain: the Pauline letters beyond Galatians traced against Revelation whole.",
     "depends_on": [],
     "revises": [
       "9.8"
@@ -613,9 +618,9 @@
   {
     "id": "TM-13",
     "target": "10.3",
-    "title": "A citation claim and a measured reception asymmetry",
-    "kind": "philological argument and bounded reception study",
-    "note": "#1839 §2 locates the revelation census; §3 routes the Alford comparison. CONTROL-02's design and report are now separately pinned. The report concerns one commentator and one coding reader. Its asymmetry bears on how reading mediation is granted; it does not itself establish that Galatians cites a book. That identification has its own textual argument in the census/opening comparison.",
+    "title": "Goodbye, Paul as citations: the book cited by its first words",
+    "kind": "a citation by first line, counted and traced, with the reading that declines it",
+    "note": "Gal 1:12 has δι' ἀποκαλύψεως Ἰησοῦ Χριστοῦ; Rev 1:1 opens Ἀποκάλυψις Ἰησοῦ Χριστοῦ. The phrase stands in the New Testament at Gal 1:12, Rev 1:1 and 1 Pet 1:7, 13 (COUNTS 10.3); EAST-TRACE grades 1 Pet 1:13 verbatim. Books are cited by their first line (#1837; #1839 §2.6). The stratum of Paul made by reading is traced, not estimated: Galatians, 145 of 149 verses inside recomposed units (GALATIANS-TRACE, CR 5.19cw). The commentary's reading is measured in one named commentator: CONTROL-02 codes Alford's notes (CR 5.19cp), which give the verse an experience and a chronology from Acts. The string instruments that once counted the stratum are withdrawn as evidence (CR 5.19cv).",
     "sources": [
       [
         "epistles",
@@ -646,15 +651,24 @@
         "macula",
         "REV 1:1!",
         "incipit"
+      ],
+      [
+        "east-trace",
+        "| 1:13 | 1:1 |",
+        "1 Pet 1:13, the incipit, graded verbatim"
+      ],
+      [
+        "galatians-trace",
+        "| **Galatians** |",
+        "Galatians, 145 of 149 verses recomposed"
       ]
     ],
-    "operation": "compare declared reading/experience codes over defined passages",
-    "scope": "one commentator and one coder; exact source limitations retained",
-    "missing": "independent coding and original-note inspection for replication",
+    "operation": "count the phrase at the seat; trace the letter against its sources; read the commentary that assigns the experience",
+    "scope": "Gal 1:12; Rev 1:1; 1 Pet 1:7, 13; Galatians whole; Alford",
+    "missing": "Nothing at this paragraph. Further commentators coded as Alford was would widen the reception measure; they are not owed for the citation.",
     "depends_on": [],
     "revises": [
-      "10.3",
-      "A.6"
+      "10.3"
     ]
   },
   {
@@ -3264,9 +3278,9 @@
   {
     "id": "TM-85",
     "target": "10.1",
-    "title": "A receiving history is an indexed series of actions",
-    "kind": "paired generative, measured and receiving-history route",
-    "note": "The cases below involve different acts: heresiological attribution, interpretive assignment, author differentiation, manuscript inclusion, inventory closure and editorial sequence. The source/operation/effect ledger keeps them separate. The universal claim every place has been closed is an argument over that series, not a count already established by listing cases. Each can constrain recognition without proving the same intention or institutional agent behind all of them.",
+    "title": "Every closing, one after another, each at its address",
+    "kind": "a series of located acts, read together",
+    "note": "The paragraph names a series: Thomas filed, Paul's citation read as experience, Philo set to background, Josephus taken as an outside witness, Revelation set last, the east's middle filed with Paul, the missing names closed over, Acts set after the told lives, the Muratorian order kept as a curiosity, the row taken as one row. Each act is located at its own paragraph (§§10.2–10.12), with its witness and its received account. What the paragraph adds is that the acts are one series: each closes a place from which the building could be seen. That is a reading of the series, made by the vision's author (L, 10 Dec 15:46, CR 5.19dk). It claims no single agent and no plan; it describes what the acts do together.",
     "sources": [
       [
         "vision",
@@ -3289,22 +3303,24 @@
         "operator, beneficiary, effect and repair distinctions"
       ]
     ],
-    "operation": "index actor, act, target, effect and evidence state per receiving case",
-    "scope": "§§8–10; specific literary object, experiment version and receiving action",
-    "missing": "locate missing intermediate readers and test the proposed recognition effects",
+    "operation": "list each closing with what was done and what it does, and hold each at its own paragraph",
+    "scope": "§§10.2–10.12",
+    "missing": "Nothing beyond the eleven paragraphs: the series stands or falls with them, each at its own card.",
     "depends_on": [
       "TM-86",
       "TM-90",
       "TM-95"
     ],
-    "revises": []
+    "revises": [
+      "10.1"
+    ]
   },
   {
     "id": "TM-86",
     "target": "10.2",
-    "title": "Thomas’s ancient filing and its surviving text are not one witness",
-    "kind": "paired generative, measured and receiving-history route",
-    "note": "Hippolytus directly reports a saying in a Gospel titled according to Thomas and then explains it through Hippocrates in his polemic. Eusebius III.25.6 directly places Thomas-titled gospels among apostolic-name productions of heretics. Neither occurrence alone identifies the precise extent of the later Coptic collection or establishes why its codex was buried. The whole-text generation ledger supplies the separate positive relation to Revelation, with checked, weak and unlocated sayings retained.",
+    "title": "Goodbye, Thomas: the filing that tells the reader what Thomas is",
+    "kind": "located receiving acts, with the relation they leave unasked",
+    "note": "Hippolytus, Ref. V.7.20 (seat l. 914), finds in a sect's hands a saying from the Gospel entitled according to Thomas, the kingdom within. Eusebius, HE III.25.6 (seat l. 1236), lists a Gospel of Thomas among the books the heretics put forward under apostles' names. The Coptic Thomas came from Nag Hammadi Codex II, with books filed the same way. The relation to Revelation is argued separately: the whole-text generation ledger (thomas-generation) and #1821, #1836, with the paragraph's own ground at 2.8. The paragraph's claim is about the filing: the category is given before the text is opened, and the question of Revelation is not asked.",
     "sources": [
       [
         "hippolytus",
@@ -3327,20 +3343,22 @@
         "reception and discovery report"
       ]
     ],
-    "operation": "separate a title witness, collection identity, literary relation and burial explanation",
-    "scope": "§§8–10; specific literary object, experiment version and receiving action",
-    "missing": "collate the quoted saying against surviving versions and inspect particular modern classifications and their effects",
+    "operation": "read each filing at its seat; read the relation to Revelation where it is argued",
+    "scope": "Hippolytus, Ref. V.7.20; Eusebius, HE III.25.6; NHC II; the Thomas generation ledger",
+    "missing": "The relation itself is owed at 2.8 and its ledger, not here. This paragraph owes only the filings, and they are read.",
     "depends_on": [
       "TM-03"
     ],
-    "revises": []
+    "revises": [
+      "10.2"
+    ]
   },
   {
     "id": "TM-87",
     "target": "10.4",
-    "title": "The Philo case compares residual organization, not a generic Logos theme",
-    "kind": "paired generative, measured and receiving-history route",
-    "note": "The native Philo route gives six divided by a seventh Logos and the central sun attending three on either side. #1758 §16.7 credits Wisdom, Isaiah and Judges where they explain robe, sword and solar imagery, then argues the residual Philonic organization and clustered bearer. Direct text use and carried interpretation remain distinct possibilities. A reception claim about commentary’s omission needs named readings; it cannot be supplied simply by noting that Philo is commonly called background.",
+    "title": "Goodbye, Philo as a source: the lampstand set to background",
+    "kind": "the source's own figure at its seat, with the reading that sets it aside",
+    "note": "Philo, Quis rerum divinarum heres 219–225, reads the lampstand as the seven, the seventh in the midst of the six dividing the threes, and the sun in the fourth place with three above and three below; De vita Mosis II.102–103 gives the lampstand as the heaven and the sun as its lamp. Rev 1:13 sets the figure in the midst of the seven lampstands. #1758 credits Wisdom, Isaiah and Judges where they explain the robe, the sword and the face, and argues the residual Philonic organization (§16.7, §17). Commentary's reading is the received row itself (R21): background images each writer draws independently.",
     "sources": [
       [
         "philo-heres",
@@ -3363,20 +3381,22 @@
         "established, argued and open distinctions"
       ]
     ],
-    "operation": "credit rival explanations and compare what each leaves unexplained",
-    "scope": "§§8–10; specific literary object, experiment version and receiving action",
-    "missing": "trace named commentators’ treatment of the full configuration and the route of transmission",
+    "operation": "read the lampstand at its seat in Philo; read what is established at #1758",
+    "scope": "Philo, Heres 219–225; Mos. II.102–103; #1758 §§9, 16.7, 17",
+    "missing": "Whether Revelation read Philo's text or a carried reading of it: both routes are open at #1758, and the paragraph's claim, that the line runs from Philo to the book, holds on either.",
     "depends_on": [
       "TM-04"
     ],
-    "revises": []
+    "revises": [
+      "10.4"
+    ]
   },
   {
     "id": "TM-88",
     "target": "10.5",
-    "title": "The portents are located in Josephus’s own narrated order",
-    "kind": "paired generative, measured and receiving-history route",
-    "note": "The native panel retains BJ VI.288–315, including the sword-star, half-hour light, lamb birth, opened gate, sky armies, departure voice, Jesus son of Ananus and the square sanctuary/oracle. These are Josephus’s reported scenes and his argument about warnings and misreading. A narration of dated events is an object for literary analysis; its presence in a historian does not independently authenticate each portent as an occurrence.",
+    "title": "Goodbye, Josephus: the signs before the war, in his own order",
+    "kind": "a narrated sequence read at its seat",
+    "note": "The paragraph retells BJ 6.288–315 in its order: the sword-like star and the comet; the light round the altar at the ninth hour for half an hour; the cow's lamb in the temple; the eastern gate open at the sixth hour; the armies in the clouds; the voice at Pentecost, 'we are departing hence'; Jesus son of Ananus and his woes; the foursquare temple and the ambiguous oracle (seat ll. 3392–3417). It is a narration, and it is read as one. Its relation to the book is the next paragraph's (10.6).",
     "sources": [
       [
         "josephus-bj",
@@ -3409,18 +3429,20 @@
         "distinct dating grounds"
       ]
     ],
-    "operation": "preserve narrator, narrated date, sequence and claimed witness separately",
-    "scope": "§§8–10; specific literary object, experiment version and receiving action",
-    "missing": "compare the dated notices with independent testimony and textual construction at each scene",
+    "operation": "read the signs in Josephus's order",
+    "scope": "BJ 6.288–315 (Niese)",
+    "missing": "Nothing at this paragraph: it retells what the text narrates, in its order.",
     "depends_on": [],
-    "revises": []
+    "revises": [
+      "10.5"
+    ]
   },
   {
     "id": "TM-89",
     "target": "10.6",
-    "title": "Portent relation, direction, book identity and maker identity are distinct edges",
-    "kind": "paired generative, measured and receiving-history route",
-    "note": "The native comparison retains sword/star, duration with changed light/silence, lamb with different word and predicate, opened earthly/heavenly thresholds, armies and square sanctuary/city. Tacitus V.13 supplies a related Latin cluster and applies the oracle to Vespasian and Titus. #1737 §7 explicitly separates event date, written account, identification with Revelation and composition date; #1759 argues the larger single-maker/capture conjunction. Josephus’s sacred-book reading credential at BJ III.351–353 is direct; identifying him as the seer requires the larger case. Neither divergent genre nor resemblance alone counts makers.",
+    "title": "The book beside the histories; the historian is the seer",
+    "kind": "counted correspondences, a second history, and an identity argued",
+    "note": "Each image is counted at the seat (COUNTS 10.6): θύρα ἠνεῳγμένη only at Rev 4:1; the half hour only at 8:1; οὐαὶ οὐαὶ οὐαί only at 8:13; φωνὴ νυμφίου καὶ νύμφης only at 18:23; τετράγωνος only at 21:16; ἀρνίον Revelation's word. Tacitus, Hist. 5.13, at the seat, carries four of the signs, the armies in the sky, the temple lit by fire, the doors opened of themselves, the voice of the gods departing, and the oracle, applied to Vespasian and Titus; he does not carry the star, the cow's lamb, Jesus son of Ananus or the foursquare temple. Josephus gives the oracle to Vespasian (BJ 6.313). His credential is the sacred books: τῶν γε μὴν ἱερῶν βίβλων οὐκ ἠγνόει τὰς προφητείας (BJ 3.352). The direction, from the book to the histories, is CR 7.3 (L, 9 Dec 03:14); the seer as Josephus is #1759.",
     "sources": [
       [
         "josephus-bj",
@@ -3451,22 +3473,29 @@
         "josephus-thesis",
         "### Four witnesses, one author",
         "larger maker hypothesis"
+      ],
+      [
+        "josephus-bj",
+        "BJ 3.352\t",
+        "the credential: the prophecies of the sacred books"
       ]
     ],
-    "operation": "compare each retained relation and changed bearer, then register the additional historical bridges",
-    "scope": "§§8–10; specific literary object, experiment version and receiving action",
-    "missing": "test the whole conjunction against multiple makers, common sources and differently directed uptake",
+    "operation": "count each image at the seat; read Tacitus and the credential; route the identity to its deposits",
+    "scope": "Rev 1:16; 4:1; 5:6; 7:1; 8:1, 13; 11:7–8; 18:23; 19:14; 21:16; BJ 3.351–353; 6.313; Tacitus, Hist. 5.13",
+    "missing": "'Tacitus carries the same signs and the same oracle': he carries four of the signs and the oracle, not all of them. The sentence wants 'four of the same signs'. The identity of the historian and the seer is argued at #1759 and is marked as the vision's reading in the sentence itself.",
     "depends_on": [
       "TM-88"
     ],
-    "revises": []
+    "revises": [
+      "10.6"
+    ]
   },
   {
     "id": "TM-90",
     "target": "10.7",
-    "title": "Dionysius differentiates the author while declining to reject the book",
-    "kind": "paired generative, measured and receiving-history route",
-    "note": "Eusebius III.25 conditionally places Revelation in two receiving categories. At VII.25.4–7 Dionysius declines to reject a book he cannot understand fully and affirms an inspired John, while resisting identification with the apostle; §§22,25–26 give his style/language argument. That is a specific attribution argument with preserved reverence, not simple expulsion of the text. Pitts separately catalogues the unnumbered terminal group in Luther’s 1522 contents; the preface wording remains uninspected here. Final placement does not establish source ineligibility.",
+    "title": "Goodbye, Revelation as a source: set last",
+    "kind": "located receiving acts at both ends of the collection",
+    "note": "Eusebius places the Revelation of John among the acknowledged books 'if it seems so' (HE III.25.2) and among the spurious 'if it seems so' (III.25.4): the one book he places twice. Dionysius of Alexandria (HE VII.25, seat l. 3506) declines to reject the book, grants it a holy and inspired John, and moves its author away from the apostle by style. Luther's 1522 New Testament sets Hebrews, James, Jude and Revelation at the end without numbers (the contents page by Pitts's catalogue, M; the preface not read at a seat). The paragraph's claim is what the placements do together: the book granted the Hebrew scriptures and denied the letters, set last, stops being anything's source (#1839 §6).",
     "sources": [
       [
         "eusebius",
@@ -3494,11 +3523,13 @@
         "Luther preface remains reported"
       ]
     ],
-    "operation": "distinguish attribution judgment, acceptance, placement and subsequent source restriction",
-    "scope": "§§8–10; specific literary object, experiment version and receiving action",
-    "missing": "inspect the preface directly and trace specific readers’ use of author and date to exclude textual mediation",
+    "operation": "read each placement at its seat or catalogue",
+    "scope": "HE III.25.2, 4; VII.25; Luther 1522",
+    "missing": "Luther's preface, read at a seat, for what it says of Revelation; the contents page is from a catalogue.",
     "depends_on": [],
-    "revises": [],
+    "revises": [
+      "10.7"
+    ],
     "web_routes": [
       "luther-1522-catalogue"
     ]
@@ -3506,9 +3537,9 @@
   {
     "id": "TM-91",
     "target": "10.8",
-    "title": "Hebrews’s reassignment needs a route between the two inventories",
-    "kind": "paired generative, measured and receiving-history route",
-    "note": "Clement’s Paul/Luke explanation, Origen’s nuanced stylistic argument and Tertullian’s Barnabas attribution are directly routed at §5.6. They document attribution variability. The earlier eastern-shaft position is the proposed architectural identification, not an attested prior shelf from which a recorded editor removed the letter. Its receiving relocation and its model function should therefore be compared through distinct edges.",
+    "title": "Goodbye, the east's middle: the nameless letter filed with Paul",
+    "kind": "a receiving act with its supplied reason, read against the structure",
+    "note": "Hebrews is filed with Paul in the codices (P46, א, A, B, from the catalogues, M) and given a reason for its missing name: Clement, in Eusebius HE VI.14.3–4, says Paul wrote it for Hebrews in Hebrew and left off his name, the Hebrews being suspicious of him (the needle at the seat). Origen keeps the thoughts as Paul's and the phrasing as another's (HE VI.25.11–14). Tertullian names Barnabas (De pudicitia 20; CR 5.19n). The vision's claim is the structure: in the east, the letter that stood in the midst without a name; the shaft (§5.5–5.6; CR 5.19ae).",
     "sources": [
       [
         "vision",
@@ -3531,21 +3562,23 @@
         "Clement’s explanatory account"
       ]
     ],
-    "operation": "trace witnessed attribution separately from a proposed earlier structural role",
-    "scope": "§§8–10; specific literary object, experiment version and receiving action",
-    "missing": "locate dated configurations or intermediate acts connecting the proposed east to witnessed Pauline filing",
+    "operation": "read the filing and its reason at the seat; route the structure to §5",
+    "scope": "Hebrews; Clement and Origen in HE VI.14, VI.25; the codices",
+    "missing": "A dated configuration that sets Hebrews in the east before any surviving filing: the vision's east is a structure argued at §5, not a shelf read in a manuscript, and the paragraph's 'stood' is the structure's.",
     "depends_on": [
       "TM-08",
       "TM-53"
     ],
-    "revises": []
+    "revises": [
+      "10.8"
+    ]
   },
   {
     "id": "TM-92",
     "target": "10.9",
-    "title": "Missing names, referred writing and later exclusion keep separate records",
-    "kind": "paired generative, measured and receiving-history route",
-    "note": "The typed absence ledger distinguishes referred writings, unidentified holders and writing intentions. The separate/grouped Hebrews–Barnabas cases change occupancy differently. The British Library catalogue locates Barnabas after Revelation and before Hermas in Sinaiticus. That is direct institutional evidence of inclusion there; its absence from a later list needs that list as its own witness. The larger historical conversion from seven names to seven documents is still the transition argued at §5.12.",
+    "title": "Goodbye, the missing names: the count kept, the names not",
+    "kind": "typed absences, each with its witness",
+    "note": "Seven is kept as a count of letters under four names (the catholic seven). The letters the books themselves name stay named and absent: the one from Laodicea (Col 4:16), the one before First Corinthians (1 Cor 5:9), the one the elder wrote to the church (3 John 9) (§5.10). Barnabas stands after Revelation in Sinaiticus, ending in its colophon Ἐπιστολὴ Βαρνάβα (seat), and Eusebius lists it among the spurious (HE III.25.4). EAST-TRACE reads it against the whole of Revelation: 166 of 194 sections inside recomposed units, with its changed quotations in the book's words (CR 5.19es).",
     "sources": [
       [
         "vision",
@@ -3566,17 +3599,24 @@
         "eusebius",
         "ἐν τοῖς νόθοις κατατετάχθω καὶ τῶν Παύλου πράξεων ἡ γραφὴ, ὅ τε λεγόμενος Ποιμὴν, καὶ ἡ Ἀπ",
         "Barnabas in a different receiving category"
+      ],
+      [
+        "east-trace",
+        "## Barnabas",
+        "Barnabas read against Revelation whole"
       ]
     ],
-    "operation": "track name, text identity, survival, manuscript inclusion and later boundary separately",
-    "scope": "§§8–10; specific literary object, experiment version and receiving action",
-    "missing": "connect each omission to a specific receiving witness rather than count all absences as one act",
+    "operation": "keep each absence with the witness that names it",
+    "scope": "§5.10; §5.12; Sinaiticus; HE III.25.4",
+    "missing": "'And then not kept' wants its witness: the later list or codex that drops Barnabas, named.",
     "depends_on": [
       "TM-56",
       "TM-57",
       "TM-58"
     ],
-    "revises": [],
+    "revises": [
+      "10.9"
+    ],
     "web_routes": [
       "sinaiticus-catalogue"
     ]
@@ -3584,9 +3624,9 @@
   {
     "id": "TM-93",
     "target": "10.10",
-    "title": "Acts’s reverse allegory is a textual-operation claim before a date claim",
-    "kind": "paired generative, measured and receiving-history route",
-    "note": "The basket escape is located in 2 Corinthians 11:32–33 and Acts 9:23–25, retaining lowering through a wall while changing ethnarch/Jewish plot and basket vocabulary. Galatians’ revelation/source language and Acts’s light scenes supply another comparison. #1839 §4 argues the transformation and the later use of Acts to provide the letters’ occasions; the appendix separates production and reception clocks. A narrated parallel cannot count as independent corroboration until its relation to the letters is adjudicated.",
+    "title": "Goodbye, the centre: Acts as historicizing allegory run backwards",
+    "kind": "a literary operation located in the texts, with the reading that takes it as history",
+    "note": "The basket: Paul let down through a window in the wall from the ethnarch of Aretas (2 Cor 11:32–33); in Acts the plot is the Jews', the gates watched, the basket another word (Acts 9:23–25). Acts turns a letter's scene into an event of a journey; its readers then read the journey back into the letters as their occasions (#1839 §4.1–4.4). The vision's description of Acts as reverse historicizing allegory is the author's (L, 10 Dec 10:09, 11:19).",
     "sources": [
       [
         "macula",
@@ -3619,18 +3659,20 @@
         "distinct clocks"
       ]
     ],
-    "operation": "trace a writing-to-event transformation and its later explanatory reuse",
-    "scope": "§§8–10; specific literary object, experiment version and receiving action",
-    "missing": "compare candidate direction and receiving uses while keeping independent dating grounds separate",
+    "operation": "set the letter's scene beside Acts's at the seat",
+    "scope": "2 Cor 11:32–33; Acts 9:23–25; #1839 §4; Appendix",
+    "missing": "Nothing beyond its deposits at this paragraph.",
     "depends_on": [],
-    "revises": []
+    "revises": [
+      "10.10"
+    ]
   },
   {
     "id": "TM-94",
     "target": "10.11",
-    "title": "The predecessor statement’s reception is a separate trace",
-    "kind": "paired generative, measured and receiving-history route",
-    "note": "The Fragment’s Latin and the corpus-level construal are located at §4.1 and #1735 IV.3. The present paragraph adds a claim about what subsequent commentary does with that witness. #1839 §6 supplies one developed comparison, including a late-Revelation reconstruction that takes epistolary form seriously. A general field-wide neglect claim needs a defined reader sample, not a projection from one silence.",
+    "title": "Goodbye, the order: the sentence kept as a curiosity",
+    "kind": "an ancient sentence at its seat, with its received gloss",
+    "note": "The Fragment: the blessed apostle Paul, following the order of his predecessor John, writes by name to only seven churches (§4.1, at the seat). The received gloss is R12: prodecessoris marks John's seniority, not his priority; the seven is a figure of universality. The bracketing of the corpus-level construal was the instrument's own and was corrected (CR 5.19dt; #1840 carries the remediation note).",
     "sources": [
       [
         "vision",
@@ -3648,20 +3690,22 @@
         "named receiving reconstruction"
       ]
     ],
-    "operation": "distinguish witness meaning from its subsequent interpretation and distribution",
-    "scope": "§§8–10; specific literary object, experiment version and receiving action",
-    "missing": "assemble named commentaries and code their treatment of predecessor/order against a declared sample",
+    "operation": "read the sentence; read the gloss",
+    "scope": "the Muratorian Fragment; §4.1; #1735 IV.3",
+    "missing": "Nothing at this paragraph: the sentence is read and the gloss is the received row.",
     "depends_on": [
       "TM-06"
     ],
-    "revises": []
+    "revises": [
+      "10.11"
+    ]
   },
   {
     "id": "TM-95",
     "target": "10.12",
-    "title": "Membership, manuscript order and publication rules are different objects",
-    "kind": "paired generative, measured and receiving-history route",
-    "note": "The official Trent list orders the catholic author groups Peter, John, James, Jude; Catechism 120 orders James, Peter, John, Jude, with identical document counts. The institutional Sinaiticus catalogue has Paul before Acts and the catholic letters, and Barnabas/Hermas after Revelation: a concrete limit on a blanket east-before-west statement about great Greek codices. Pitts describes Hebrews, James, Jude and Revelation as the unnumbered terminal group in 1522. Those are inspected institutional pages, with catalogue versus image reading stated. The membership comparison alone does not settle printing or approval rules; Vaticanus/Alexandrinus and the preface still require their own direct witnesses.",
+    "title": "The row was never one row",
+    "kind": "the lists and the codices, each at its witness",
+    "note": "Trent, Session IV, lists the catholic letters Peter, John, James, Jude; the Catechism, §120, James, Peter, John, Jude (vatican.va, V). Vaticanus and Alexandrinus run the Gospels, Acts, the catholic letters and Paul (catalogues, M). Sinaiticus runs Paul before Acts and the catholic letters, and goes on past Revelation into Barnabas and Hermas (the British Library catalogue, M). Luther's 1522 contents set Hebrews, James, Jude and Revelation at the back, unnumbered (Pitts, M). Trent's anathema falls on not receiving the books entire, not on their sequence.",
     "sources": [
       [
         "vision",
@@ -3679,11 +3723,13 @@
         "another ancient receiving order"
       ]
     ],
-    "operation": "compare lists as ordered inventories while retaining each legal or manuscript scope",
-    "scope": "§§8–10; specific literary object, experiment version and receiving action",
-    "missing": "inspect remaining codices and prefaces; evaluate publication rules under their own provisions",
+    "operation": "read each list or order at its witness, and keep membership apart from sequence",
+    "scope": "the codices; Trent, Session IV; CCC 120; Luther 1522",
+    "missing": "'The great Greek codices run the told lives, Acts, the catholic letters, and then Paul': Vaticanus and Alexandrinus do; Sinaiticus runs Paul before Acts. The sentence wants 'Vaticanus and Alexandrinus', or 'two of the three'. Luther's preface is unread at a seat.",
     "depends_on": [],
-    "revises": [],
+    "revises": [
+      "10.12"
+    ],
     "web_routes": [
       "trent-order",
       "catechism-order",

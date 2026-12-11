@@ -66,7 +66,7 @@
 | TM-10 | 9.8 | sealed and exploratory measurements, with the reading they await |
 | TM-11 | 9.9 | direction argued at the body; relation at the letter |
 | TM-12 | 9.11 | failed and held results, each at its address |
-| TM-13 | 10.3 | philological argument and bounded reception study |
+| TM-13 | 10.3 | a citation by first line, counted and traced, with the reading that declines it |
 | TM-14 | A.3 | source-critical argument |
 | TM-15 | A.5 | reception and provenance argument |
 | TM-16 | A.7 | documented reception use |
@@ -138,23 +138,23 @@
 | TM-82 | 9.5 | speaker and addressee, read at the locus |
 | TM-83 | 9.6 | citation and answer, counted at the seat |
 | TM-84 | 9.7 | paired wording, read for its bearer |
-| TM-85 | 10.1 | paired generative, measured and receiving-history route |
-| TM-86 | 10.2 | paired generative, measured and receiving-history route |
-| TM-87 | 10.4 | paired generative, measured and receiving-history route |
-| TM-88 | 10.5 | paired generative, measured and receiving-history route |
-| TM-89 | 10.6 | paired generative, measured and receiving-history route |
-| TM-90 | 10.7 | paired generative, measured and receiving-history route |
-| TM-91 | 10.8 | paired generative, measured and receiving-history route |
-| TM-92 | 10.9 | paired generative, measured and receiving-history route |
-| TM-93 | 10.10 | paired generative, measured and receiving-history route |
-| TM-94 | 10.11 | paired generative, measured and receiving-history route |
-| TM-95 | 10.12 | paired generative, measured and receiving-history route |
+| TM-85 | 10.1 | a series of located acts, read together |
+| TM-86 | 10.2 | located receiving acts, with the relation they leave unasked |
+| TM-87 | 10.4 | the source's own figure at its seat, with the reading that sets it aside |
+| TM-88 | 10.5 | a narrated sequence read at its seat |
+| TM-89 | 10.6 | counted correspondences, a second history, and an identity argued |
+| TM-90 | 10.7 | located receiving acts at both ends of the collection |
+| TM-91 | 10.8 | a receiving act with its supplied reason, read against the structure |
+| TM-92 | 10.9 | typed absences, each with its witness |
+| TM-93 | 10.10 | a literary operation located in the texts, with the reading that takes it as history |
+| TM-94 | 10.11 | an ancient sentence at its seat, with its received gloss |
+| TM-95 | 10.12 | the lists and the codices, each at its witness |
 
 ## Mechanical checks
 
 ```json
 {
-  "source_hashes": 53,
+  "source_hashes": 54,
   "block_partition": "all nonblank lines in the declared body scope, exactly once",
   "gospel_matchings": [
     [
@@ -205,6 +205,7 @@
     "TM-10",
     "TM-11",
     "TM-12",
+    "TM-13",
     "TM-17",
     "TM-78",
     "TM-79",
@@ -212,7 +213,18 @@
     "TM-81",
     "TM-82",
     "TM-83",
-    "TM-84"
+    "TM-84",
+    "TM-85",
+    "TM-86",
+    "TM-87",
+    "TM-88",
+    "TM-89",
+    "TM-90",
+    "TM-91",
+    "TM-92",
+    "TM-93",
+    "TM-94",
+    "TM-95"
   ],
   "two_sided_rule": "both accounts stated, each with what it stands on (coded), what it owes, and the received transition as X → Y",
   "received_registry": {
@@ -263,7 +275,7 @@
   ],
   "open_steps_by_side": {
     "vision": 95,
-    "received": 11
+    "received": 23
   },
   "inferential_rule_checks": {
     "kind": "synthetic rule checks, not historical experiments",

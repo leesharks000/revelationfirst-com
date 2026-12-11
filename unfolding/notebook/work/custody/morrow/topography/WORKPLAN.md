@@ -2,7 +2,9 @@
 
 ## Morrow v0.3 checkpoint (11 December)
 
-The draft is the Morrow layer's machinery (custody notebook §5.19el). §9 is on the two-sided grid: both accounts stated, each with its coded grounds and what it owes, the transition as X → Y. Next, section by section: §10, then §§5–8, §§1–4, §§11–13, the coda and the appendix. Each section's Morrow v0.2 entries fold into its cards as it moves. The 30 templated cards (TM-19–48, §§1.1–4.6) get real transitions when their sections move. The eastern letters traced by reading against the whole of Revelation, as Galatians was (CR 5.19cw), are owed to §9.8.
+The draft is the Morrow layer's machinery (custody notebook §5.19el). §§9–10 are on the two-sided grid: both accounts stated, each with its coded grounds and what it owes, the transition as X → Y. Next, section by section: §§5–8, §§1–4, §§11–13, the coda and the appendix. Each section's Morrow v0.2 entries fold into its cards as it moves. The 30 templated cards (TM-19–48, §§1.1–4.6) get real transitions when their sections move. The eastern letters are traced by reading against the whole of Revelation (EAST-TRACE, CR 5.19em–5.19es), and §9.8 now stands on the trace. What §9.8 still owes is the clause's contrast: the Pauline letters beyond Galatians traced at the same grain.
+
+§10 (CR 5.19et): twelve cards moved. Two of the vision's sentences are owed corrections the cards record plainly. At 10.6, Tacitus carries four of Josephus's signs and the oracle, not all of them. At 10.12, Vaticanus and Alexandrinus run the east before Paul, but Sinaiticus does not.
 
 ## v0.5 checkpoint
 
