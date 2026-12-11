@@ -246,111 +246,77 @@
   {
     "id": "TM-07",
     "target": "5.11",
-    "title": "Canonical boundary judgments at their native witnesses",
-    "kind": "architectural inference",
-    "note": "The retained Muratorian transcription names Jude and two of John, receives the Apocalypses of John and Peter with a church-reading restriction, and distinguishes reading Hermas from public reception among prophets/apostles. Its damaged Latin/OCR must remain visible. Eusebius III.25.2–4 directly differentiates acknowledged, disputed and spurious categories, placing Revelation conditionally on both sides. These are plural receiving judgments, not an unqualified two-category decree. Amphilochius remains a source reported by note 19; it is not reclassified as a newly inspected primary witness. Boundary judgments are evidenced; their motive and their transformation of an earlier seven-name architecture need distinct routes.",
+    "title": "The seats argued in the oldest lists",
+    "kind": "lists read at their seats",
+    "note": "5.11: the Muratorian list holds Jude and two of John among the catholic letters, receives the Apocalypses of John and of Peter, refuses letters to the Laodiceans and the Alexandrians forged in Paul's name, and sets the Shepherd outside (ll. 1860–1880). Eusebius sets James, Jude, 2 Peter and 2–3 John among the disputed, Barnabas among the spurious, Revelation in both (HE III.25.2–4). Amphilochius (Iambi ad Seleucum) is from the web and not read at a seat.",
     "sources": [
       [
-        "muratorian",
-        "cruit epistola sane lude et superscrictio",
-        "native transcription entry"
-      ],
-      [
-        "muratorian",
-        "tris legi In eclesia nolunt Pastorem uero",
-        "church-reading restriction and Hermas"
-      ],
-      [
-        "eusebius",
-        "μετὰ δὲ ταύτην τὰς Παύλου καταλεκτέον ἐπιστολὰς, αἷς ἐξῆς τὴν φερομένην Ἰωάννου προτέραν κ",
-        "acknowledged list and conditional Revelation"
-      ],
-      [
-        "eusebius",
-        "καὶ ταῦτα μὲν ἐν ὁμολογουμένοις. τῶν δ᾿ ἀντιλεγομένων, γνωρίμων δ᾿ οὖν ὅμως τοῖς πολλοῖς,",
-        "disputed letters"
-      ],
-      [
-        "eusebius",
-        "ἐν τοῖς νόθοις κατατετάχθω καὶ τῶν Παύλου πράξεων ἡ γραφὴ, ὅ τε λεγόμενος Ποιμὴν, καὶ ἡ Ἀπ",
-        "spurious list and second conditional Revelation"
-      ],
-      [
         "vision",
-        "[^19]:",
-        "Amphilochius still indirectly reported"
+        "5.11. The oldest lists",
+        "the paragraph"
+      ],
+      [
+        "muratorian",
+        "Laudecenses alia ad alexandrinos Pauli no",
+        "the Fragment"
+      ],
+      [
+        "eusebius",
+        "καὶ ταῦτα μὲν ἐν ὁμολογουμένοις",
+        "the disputed"
+      ],
+      [
+        "eusebius",
+        "ἐν τοῖς νόθοις κατατετάχθω",
+        "the spurious"
       ]
     ],
-    "operation": "locate category, receiving community, reading rule and conditional inclusion separately",
-    "scope": "provisional eastern model; no historical seven-author roster recovered",
-    "missing": "inspect Amphilochius and codex sequences directly, retaining the difference between classification, physical ordering and proven removal",
+    "operation": "read each list at its seat and set its seats beside the model's",
+    "scope": "§5.11",
+    "missing": "Amphilochius at a seat; the Fragment's date, which the vision does not argue.",
     "depends_on": [
       "TM-05"
     ],
     "revises": [
-      "5.4",
-      "5.12",
-      "9.4"
+      "5.11"
     ]
   },
   {
     "id": "TM-08",
     "target": "5.5",
-    "title": "Hebrews as a proposed shaft",
-    "kind": "placement argument",
-    "note": "Hebrews 4:14, 6:6, 7:3 and 10:29 contain the title Son of God; the complete Revelation query returns 2:18 only. Hebrews 1:5 and Revelation 2:26–27 take adjacent portions of Psalm 2; Hebrews 4:12–13 and Revelation 2:18,23 configure the searching figure and exposed interior. The primary-check panel retains these passages; the relation is richer than the title count. Anonymity alone cannot select Hebrews over 1 John, whose opening is also unsigned and which occupies fourth place in the received document order. The western fourth position is externally listed; the eastern position is selected by this reading. Placement, relation and direction have separate grounds.",
+    "title": "Hebrews in the midst: the letter without a name",
+    "kind": "a reading at the seat, with counts and a trace",
+    "note": "5.5: Hebrews is the shaft. It calls the figure Son of God four times; Revelation uses the title once, to Thyatira, the fourth and middle church (2:18). It opens on Ps 2:7 (Heb 1:5), the psalm whose next verses close Thyatira's promise (Rev 2:26–27). It knows the searcher (Heb 4:12–13; Rev 2:18, 23). EAST-TRACE: 269 of 303 verses inside units recomposing the book; the heavenly furniture item by item; three quotations changed into Revelation's wording (Prov 3:12 at 12:5–6; Hab 2:3 at 10:37; Hag 2:6 at 12:26); Thyatira's order at 6:10–11.",
     "sources": [
       [
-        "macula",
-        "HEB 4:14!",
-        "title occurrence"
-      ],
-      [
-        "macula",
-        "REV 2:18!",
-        "Thyatira title and eyes"
+        "vision",
+        "5.5. The middle is the easy one",
+        "the paragraph"
       ],
       [
         "macula",
         "HEB 1:5!",
-        "Psalm 2:7"
+        "Ps 2:7 at the opening"
       ],
       [
-        "macula",
-        "REV 2:27!",
-        "Psalm 2:8–9"
+        "east-trace",
+        "### What Hebrews shows",
+        "Hebrews read against Revelation whole"
       ],
       [
-        "macula",
-        "HEB 4:12!",
-        "searching word and heart"
-      ],
-      [
-        "macula",
-        "1JN 1:1!",
-        "competing unsigned opening"
-      ],
-      [
-        "custody",
-        "| 5.19ae |",
-        "multi-feature relation and repentance double"
-      ],
-      [
-        "vision",
-        "12.1.",
-        "alternative shaft explicitly retained"
+        "custody-1211",
+        "| 5.19fw |",
+        "Thyatira the middle letter"
       ]
     ],
-    "operation": "infer a position from combined formal and textual constraints",
-    "scope": "candidate placement",
-    "missing": "compare Hebrews, 1 John and Hermas against the same declared configuration and alternative primary antecedents; inspect manuscript-order witnesses directly",
+    "operation": "read Hebrews whole against Revelation, and the Son-of-God title at both",
+    "scope": "§5.5; Hebrews",
+    "missing": "The changed quotations tested by a rule; the sealed E6 runs were blind at the unit grain (CR 5.19ar).",
     "depends_on": [
       "TM-37"
     ],
     "revises": [
-      "3.10",
-      "5.6",
-      "10.8"
+      "5.5"
     ]
   },
   {
@@ -1824,377 +1790,382 @@
   {
     "id": "TM-49",
     "target": "5.1",
-    "title": "Seven documents and five occupied branches are different inventories",
-    "kind": "paired textual and architectural route",
-    "note": "Eusebius HE II.23.24–25 identifies James as first of the catholic letters and calls Jude one of the seven. The retained Greek has the seven-document testimony; it does not supply seven author names. The declared received grouping is James(1), Peter(2), John(3), Jude(1). Adding Hebrews as an unnamed shaft yields eight documents in five occupied branches. The unnamed branch is an explicit exception to personal-name counting, not a fifth recovered personal name.",
+    "title": "Seven by name: five in hand, two missing; Eusebius counts letters",
+    "kind": "a count read at its witness, beside the model",
+    "note": "5.1 counts the east by name, as the west is counted by place. Eusebius's seven (HE II.23.25) counts letters: seven under four names, James, Peter, John, Jude, and Hebrews not among them. The branch rule (one name, one branch, as Corinth is one branch for two letters) makes the east's seven a count of names: five in hand (James, Peter, John, Hebrews, Jude), two missing. EAST-TRACE reads all eight eastern letters against Revelation whole and finds them one front: 660 of 735 verses inside units recomposing the book.",
     "sources": [
       [
-        "eusebius",
-        "ἰστέον δὲ ὡς νοθεύεται μὲν , οὐ πολλοὶ γοῦν τῶν παλαιῶν αὐτῆς ἐμνημόνουσαν , ὡς οὐδὲ τῆς λ",
-        "primary seven-letter testimony"
-      ],
-      [
-        "custody",
-        "| 5.19r |",
-        "alternative eastern configurations"
-      ],
-      [
         "vision",
-        "[^13]:",
-        "edition citation and proposed extension"
+        "5.1. The east has seven",
+        "the paragraph"
+      ],
+      [
+        "eusebius",
+        "ἰστέον δὲ ὡς νοθεύεται μὲν",
+        "the seven called catholic"
+      ],
+      [
+        "custody-1211",
+        "| 5.19dy |",
+        "the count by name"
+      ],
+      [
+        "custody-1211",
+        "| 5.19t |",
+        "the branch rule"
+      ],
+      [
+        "east-trace",
+        "### The eastern letters, read whole",
+        "the eight read whole"
       ]
     ],
-    "operation": "keep document count, author grouping and position occupancy as separate fields",
-    "scope": "§5 eastern inventory; native text, attributed reception and declared model kept distinct",
-    "missing": "compare whether a seven-position model independently predicts the missing author branches",
+    "operation": "keep the count of letters and the count of names apart, each at its witness",
+    "scope": "§5.1; the eastern front",
+    "missing": "A witness that counted the east by name; the two missing names as names.",
     "depends_on": [
       "TM-44"
     ],
-    "revises": []
+    "revises": [
+      "5.1"
+    ]
   },
   {
     "id": "TM-50",
     "target": "5.2",
-    "title": "A named corpus is not a signed opening",
-    "kind": "paired textual and architectural route",
-    "note": "James and Jude name themselves in their openings; Hebrews and 1 John do not. Second and Third John open with the elder, without the name John, although they are filed under John. Distinguish a transmitted title, an internal sender designation, a historical identity and a model branch key. Sender-based grouping does not require every sheet to sign a personal name, just as address-based grouping is not a recovered travel itinerary.",
+    "title": "A front of senders: the east speaks as the one addressing",
+    "kind": "a form read in the letters' openings",
+    "note": "5.2: the east's letters are filed under who sent them, the west's under where they went. A front of senders can lose a sender (a letter without a name in its midst) and a sender can lose the letter (names whose letters were not kept). The east's addresses are to the twelve tribes in the dispersion (Jas 1:1) and to the elect exiles of the dispersion (1 Pet 1:1): the front of the tribes, by Lee's law of 11 December.",
     "sources": [
+      [
+        "vision",
+        "5.2. The east speaks",
+        "the paragraph"
+      ],
+      [
+        "custody-1211",
+        "| 5.19ao |",
+        "the east speaks as the one addressing"
+      ],
       [
         "macula",
         "JAS 1:1!",
-        "named opening"
+        "to the twelve tribes in the dispersion"
       ],
       [
         "macula",
-        "JUD 1:1!",
-        "named opening and brother relation"
+        "1PE 1:1!",
+        "the exiles of the dispersion"
       ],
       [
-        "macula",
-        "2JN 1:1!",
-        "the elder and addressee"
-      ],
-      [
-        "macula",
-        "3JN 1:1!",
-        "the elder and Gaius"
-      ],
-      [
-        "macula",
-        "HEB 1:1!",
-        "opening without a sender formula"
+        "custody-1211",
+        "| 5.19fu |",
+        "the law: east to the tribes"
       ]
     ],
-    "operation": "type the source of each name or address before grouping",
-    "scope": "§5 eastern inventory; native text, attributed reception and declared model kept distinct",
-    "missing": "register the title witnesses and identity arguments without conflating them",
+    "operation": "read the letters' first words for sender and address",
+    "scope": "§5.2; the openings of the eastern letters",
+    "missing": "The ledger of sender and address, letter by letter across both fronts (owed at 9.5).",
     "depends_on": [],
-    "revises": []
+    "revises": [
+      "5.2"
+    ]
   },
   {
     "id": "TM-51",
     "target": "5.3",
-    "title": "The pillars constrain a candidate order, not an attested eastern list",
-    "kind": "paired textual and architectural route",
-    "note": "Galatians 2:9 lists James, Cephas and John as reputed pillars. The proposed upper three retains that order while taking Cephas as Peter; Jude 1 names the brother of James. These are inspectable cross-front name relations. Neither verse gives an eastern seven-book catalogue or assigns Jude to position five. Earlier E6 in the custody notebook orders John, James, Peter above; the vision chooses the Galatians order. Both remain visible as distinct configurations.",
+    "title": "The pillars in Gal 2:9's order; Jude the brother of James",
+    "kind": "an order read at its text",
+    "note": "5.3 walks the eastern lampstand: James, Peter, John, the pillars, in the order Gal 2:9 gives them; then the middle; then Jude, ἀδελφὸς δὲ Ἰακώβου (Jude 1); then the two missing. Gal 2:9 names the same three as those sent εἰς τὴν περιτομήν, and Paul εἰς τὰ ἔθνη. Vaticanus and Alexandrinus order the letters James, Peter, John, Jude.",
     "sources": [
+      [
+        "vision",
+        "5.3. Walk the eastern",
+        "the paragraph"
+      ],
       [
         "macula",
         "GAL 2:9!",
-        "ordered pillar names"
+        "the pillars and the division"
       ],
       [
         "macula",
         "JUD 1:1!",
-        "Jude and James"
+        "the brother of James"
       ],
       [
-        "custody",
-        "| 5.19ae |",
-        "earlier candidate ordering"
-      ],
-      [
-        "vision",
-        "5.3.",
-        "current model ordering"
+        "custody-1211",
+        "| 5.19fu |",
+        "the law"
       ]
     ],
-    "operation": "import an explicitly ordered triad with an identified name-equivalence premise",
-    "scope": "§5 eastern inventory; native text, attributed reception and declared model kept distinct",
-    "missing": "test whether relations discriminate the two upper-triad orders without selecting after scoring",
+    "operation": "read the order of names at Gal 2:9 beside the order of the letters in the codices",
+    "scope": "§5.3",
+    "missing": "A witness that reads Gal 2:9 as the order of the letters.",
     "depends_on": [
       "TM-49"
     ],
-    "revises": []
+    "revises": [
+      "5.3"
+    ]
   },
   {
     "id": "TM-52",
     "target": "5.4",
-    "title": "A seven-position object and its candidate occupants",
-    "kind": "paired textual and architectural route",
-    "note": "Philo supplies the six lateral parts and their seventh dividing middle; §3.8 supplies the two-front reading. Given those premises, seven positions is exact, with four named branches plus an unnamed shaft occupied in this version. The count says two positions lack admitted occupants. It does not determine whether texts were lost, excluded, never composed or survive under other names. Those are different production and custody claims.",
+    "title": "Seven positions: three, the shaft without a name, three",
+    "kind": "a model position, with its rule",
+    "note": "5.4 sets the lampstand on the east as on the west (3.4, 3.8): three above (James, Peter, John), the shaft in the midst, three below (Jude and two empty). On a front of names the shaft has no name, because it stands for the one in the midst.",
     "sources": [
       [
-        "philo-heres",
-        "Quis_rerum_divinarum_heres_sit 216\t",
-        "six-and-one object"
+        "vision",
+        "5.4. Count the positions",
+        "the paragraph"
       ],
       [
         "vision",
-        "3.8.",
-        "two fronts"
+        "3.8. So the building has two fronts",
+        "the two fronts as lampstands"
       ],
       [
-        "vision",
-        "5.4.",
-        "declared occupants"
+        "custody-1211",
+        "| 5.19dy |",
+        "the count by name"
+      ],
+      [
+        "custody-1211",
+        "| 5.19t |",
+        "the branch rule"
       ]
     ],
-    "operation": "derive vacancies under declared object and admission rules",
-    "scope": "§5 eastern inventory; native text, attributed reception and declared model kept distinct",
-    "missing": "supply occupant evidence independently of the number of available positions",
+    "operation": "apply the lampstand's three, one, three to the count by name",
+    "scope": "§5.4",
+    "missing": "The model's positions are the model's; they stand by what they explain (5.5).",
     "depends_on": [
       "TM-37",
       "TM-05",
       "TM-49"
     ],
-    "revises": []
+    "revises": [
+      "5.4"
+    ]
   },
   {
     "id": "TM-53",
     "target": "5.6",
-    "title": "Three attribution routes, with their actual mediation",
-    "kind": "paired textual and architectural route",
-    "note": "Eusebius reports Clement’s Paul/Hebrew/Luke account at VI.14.2–4. He quotes Origen’s argument from Greek style, apostolic thoughts and an unnamed recorder at VI.25.11–14; the final agnostic sentence does not cancel that preceding argument. Tertullian names Barnabas and quotes Hebrews 6 against renewed repentance in De pudicitia 20. These are different attribution explanations, not three independent witnesses to an identical production event. Two reach us through Eusebius; Tertullian’s is inspected directly in Latin.",
+    "title": "No name kept on it: Origen, Clement, Tertullian",
+    "kind": "three readings, each at its seat",
+    "note": "5.6: Origen, 'who wrote the letter, God knows' (HE VI.25.14); Clement of Alexandria, Paul's, written in Hebrew and translated by Luke, Paul's name left off (HE VI.14.2–4); Tertullian, 'there is extant a writing of Barnabas to the Hebrews', more received among the churches than the Shepherd (De pud. 20).",
     "sources": [
       [
-        "eusebius",
-        "καὶ τὴν πρὸς Ἑβραίους δὲ ἐπιστολὴν Παύλου μὲν εἶναί φησι, γεγράφθαι δὲ Ἑβραίοις Ἑβραικῇ φω",
-        "Clement reported"
+        "vision",
+        "5.6. The old readers",
+        "the paragraph"
       ],
       [
         "eusebius",
-        "ἔτι πρὸς τούτοις περὶ τῆς πρὸς Ἑβραίους ἐπιστολῆς ἐν ταῖς εἰς αὐτὴν ὁμιλίαις ταῦτα διαλαμβ",
-        "Origen argument begins"
+        "τίς δὲ ὁ γράψας",
+        "Origen"
       ],
       [
         "eusebius",
-        "τίς δὲ ὁ γράψας “ἐπιστολὴν, τὸ μὲν ἀληθὲς θεὸς οἶδεν, ἡ δὲ εἰς ἡμᾶς “φθάσασα ἱστορία ὑπό τ",
-        "Origen conclusion and reported alternatives"
+        "καὶ τὴν πρὸς Ἑβραίους δὲ ἐπιστολὴν",
+        "Clement"
       ],
       [
         "tertullian-pud",
         "extat enim et Barnabae titulus ad Hebraeos",
-        "Barnabas attribution in polemical setting"
+        "Tertullian"
       ]
     ],
-    "operation": "separate testimony, argument, attribution and shared transmitter",
-    "scope": "§5 eastern inventory; native text, attributed reception and declared model kept distinct",
-    "missing": "compare the routes to manuscripts and earlier attributions without treating a reported name as verified authorship",
+    "operation": "read each attribution at its seat",
+    "scope": "§5.6",
+    "missing": "Nothing beyond the three readings.",
     "depends_on": [],
-    "revises": []
+    "revises": [
+      "5.6"
+    ]
   },
   {
     "id": "TM-54",
     "target": "5.7",
-    "title": "An open position is not yet a recovered lost work",
-    "kind": "paired textual and architectural route",
-    "note": "The sentence explicitly marks occupant proposals speculative. In the commentary graph these remain candidate edges with question marks. Philip and Barnabas enter through separate textual and reception routes at §§5.8–5.9. The source of the seven-position requirement is §§3.1–3.8; the fact of a vacancy is conditional on that requirement and the current admission list.",
+    "title": "Two seats below Jude, marked speculative",
+    "kind": "a model position, marked open",
+    "note": "5.7: the two positions below Jude are empty; who held them is marked speculative (Lee, 8 December 15:57).",
     "sources": [
       [
         "vision",
-        "5.7.",
-        "explicit standing"
+        "5.7. Then the two missing",
+        "the paragraph"
       ],
       [
-        "vision",
-        "5.8.",
-        "Philip candidate"
-      ],
-      [
-        "vision",
-        "5.9.",
-        "Barnabas candidate"
+        "custody-1211",
+        "| 5.19dl |",
+        "marked speculative"
       ]
     ],
-    "operation": "retain unassigned positions without manufacturing occupant evidence",
-    "scope": "§5 eastern inventory; native text, attributed reception and declared model kept distinct",
-    "missing": "define tests that can reject an occupant and leave the vacancy open",
+    "operation": "keep the empty positions and their occupants apart",
+    "scope": "§5.7",
+    "missing": "The occupants (O).",
     "depends_on": [
       "TM-52"
     ],
-    "revises": []
+    "revises": [
+      "5.7"
+    ]
   },
   {
     "id": "TM-55",
     "target": "5.8",
-    "title": "Philip: title, local testimony and a multi-church reading",
-    "kind": "paired textual and architectural route",
-    "note": "Polycrates’ Philip/daughters testimony is directly located in the retained Eusebius at III.31.2, continuing at III.31.3; the note’s section citation differs. III.31.4 gives Proclus’s four prophet daughters, while Acts 21:8–9 names Philip the evangelist and four daughters. These witnesses require an identity comparison, not automatic merger. Custody §1 is an explicitly translation-mediated reading: Philadelphia’s name/door/temple/Jew cluster is located alongside promises across all seven, with Pergamum and Sardis retained as rivals. It is not a native Coptic verification or an exclusive assignment.",
+    "title": "Philip? Hierapolis, and a Gospel that reads as a letter",
+    "kind": "a belief marked speculative, with its readings",
+    "note": "5.8: Philip of the twelve sleeps in Hierapolis (Polycrates, HE III.31.3), in the Lycus valley with Laodicea and Colossae (Ἱεράπολις once in the New Testament, Col 4:13, with Laodicea). The Gospel of Philip reads saying by saying as a letter, against Philadelphia. EAST-TRACE, from the Coptic: 43 of 97 units reach the book, 28 more by reading, Philadelphia most; no scene recomposed: a relation of a different kind from the letters'. Lee believes there were seven named authors and Philip one (8 December 16:05).",
     "sources": [
       [
+        "vision",
+        "5.8. **Philip?**",
+        "the paragraph"
+      ],
+      [
         "eusebius",
-        "τοῦ δὲ Ἰωάννου τὰ μὲν τοῦ χρόνου ἤδη πως εἴρηται, τὸ δέ γε τοῦ σκηνώματος αὐτοῦ χωρίον ἐξ ",
-        "Polycrates quotation and native section marker"
+        "τοῦ δὲ Ἰωάννου τὰ μὲν τοῦ χρόνου",
+        "Polycrates on Philip at Hierapolis"
       ],
       [
         "macula",
-        "ACT 21:8!",
-        "Philip the evangelist"
+        "COL 4:13!",
+        "Hierapolis with Laodicea"
       ],
       [
-        "macula",
-        "ACT 21:9!",
-        "four prophesying daughters"
-      ],
-      [
-        "custody",
-        "### 1.2 Philadelphia",
-        "located relation ledger"
-      ],
-      [
-        "custody",
-        "### 1.3 The seven promises",
-        "counterparts beyond Philadelphia"
+        "east-trace",
+        "### What Philip shows",
+        "Philip read from the Coptic"
       ]
     ],
-    "operation": "join distinct testimony and literary routes while preserving identity and language boundaries",
-    "scope": "§5 eastern inventory; native text, attributed reception and declared model kept distinct",
-    "missing": "check each Philip row against the Coptic and test Philadelphia against its registered rival churches",
+    "operation": "keep the belief, the witness and the trace apart",
+    "scope": "§5.8; the Gospel of Philip (NHC II,3)",
+    "missing": "Philip's Greek reconstruction carries Revelation's words by design and is no test; the Coptic's different kind of relation stands beside the belief.",
     "depends_on": [
       "TM-54"
     ],
-    "revises": []
+    "revises": [
+      "5.8"
+    ]
   },
   {
     "id": "TM-56",
     "target": "5.9",
-    "title": "Barnabas and Hebrews: two works, alternative grouping keys",
-    "kind": "paired textual and architectural route",
-    "note": "The retained Barnabas has the new-law formulation at 2.6, the robe/pierced scene at 7.9 and the colophon Epistle of Barnabas. Its plain-text export also retains printed cross-references and apparatus: the inserted Rev. 1, 7. 13 is editorial, not an ancient citation formula. Eusebius VI.14.1 reports Clement’s treatment of Barnabas alongside disputed catholic writings and the Apocalypse of Peter; this is not a seven-name list. Tertullian attributes the other work, Hebrews, to Barnabas. Distinct texts remain distinct even when a model groups them under one name. With that grouping Barnabas occupies the shaft and cannot fill a second lower branch under the same one-name rule; Philip then leaves one of seven positions open. Sinaiticus’s terminal sequence is still reported through the vision note, not directly inspected here.",
+    "title": "Barnabas? Two writings under one name",
+    "kind": "a reading at the seat, with the lists and a trace",
+    "note": "5.9: Barnabas is an epistle by its colophon, with no city and no name in its body; it reads the law into a new order and the centre, the pierced one in the robe. Clement's Outlines read it with the catholic letters (HE VI.14.1); Sinaiticus closes with it; Tertullian calls Hebrews Barnabas's. Two writings; on Tertullian's title they stand under one name, and Barnabas's would stand in the midst. EAST-TRACE: 166 of 194 sections inside units recomposing Revelation; chapter 15 runs Rev 20–21 in order; five quotations changed into Revelation's wording; ποδήρης with Rev 1:13 alone in the New Testament.",
     "sources": [
       [
-        "barnabas",
-        "ὁ καινὸς νόμος",
-        "law formulation"
-      ],
-      [
-        "barnabas",
-        "τὸν ποδήρη ἔχοντα",
-        "robe scene, with editorial matter visible"
-      ],
-      [
-        "barnabas",
-        "Ἐπιστολὴ Βαρνάβα",
-        "native colophon"
+        "vision",
+        "5.9. **Barnabas?**",
+        "the paragraph"
       ],
       [
         "eusebius",
-        "Ἐν δὲ ταῖς Ὑποτυπώσεσι, ξυνελόντα εἰπεῖν, πάσης τῆς ἐνδιαθήκου γραφῆς ἐπιτετμημένας πεποίη",
-        "Clement’s disputed-book treatment"
+        "Ἐν δὲ ταῖς Ὑποτυπώσεσι",
+        "Clement's Outlines"
       ],
       [
         "tertullian-pud",
         "extat enim et Barnabae titulus ad Hebraeos",
-        "Hebrews attribution"
+        "Tertullian"
       ],
       [
-        "custody",
-        "| 5.19r |",
-        "separate and grouped configurations"
+        "east-trace",
+        "### What Barnabas shows",
+        "Barnabas read against Revelation whole"
+      ],
+      [
+        "custody-1211",
+        "| 5.19dq |",
+        "two writings, one name"
       ]
     ],
-    "operation": "compare assignments under distinct and shared author keys without double occupancy",
-    "scope": "§5 eastern inventory; native text, attributed reception and declared model kept distinct",
-    "missing": "inspect Sinaiticus directly and adjudicate the Barnabas/Revelation configuration against the primary antecedents",
+    "operation": "keep the two writings apart and the one name over them",
+    "scope": "§5.9; the Epistle of Barnabas",
+    "missing": "Whose name stands in the midst is left as the paragraph leaves it; the count does not change.",
     "depends_on": [
       "TM-53",
       "TM-52"
     ],
-    "revises": []
+    "revises": [
+      "5.9"
+    ]
   },
   {
     "id": "TM-57",
     "target": "5.10",
-    "title": "Missing writing is a typed question, not a single total",
-    "kind": "paired textual and architectural route",
-    "note": "The primary verses are retained beside a separate absence ledger. Colossians refers to a writing from Laodicea whose surviving identity is unresolved. First Corinthians refers to an earlier writing on the ordinary retrospective reading; a current-letter/epistolary-aorist alternative must be assessed rather than ruled out by labeling it missing. Third John refers to a church writing without identifying it. Jude’s changed occasion establishes no completed lost book. Polycarp Phil 3.2 uses the plural letters; its document count needs interpretation. Second Peter 3:1 supplies a numbered-letter reference with a conventional surviving candidate. None alone identifies either eastern vacant author branch.",
+    "title": "Why seven: the book, the west, Eusebius, and writing not in the book",
+    "kind": "an argument with its texts",
+    "note": "5.10: seven because the book gives seven, the west counts seven by name, and Eusebius counts seven; and because the books speak of writing not in the book: the elder's letter Diotrephes does not receive (3 John 9); the letter Jude set out to write (Jude 3); the letter from Laodicea (Col 4:16); a letter to Corinth before First Corinthians (1 Cor 5:9); Polycarp's 'letters' to Philippi (Phil. 3.2). Note 18 sorts the absences into kinds.",
     "sources": [
       [
-        "macula",
-        "COL 4:16!",
-        "Laodicea reference"
-      ],
-      [
-        "macula",
-        "1CO 5:9!",
-        "writing reference"
-      ],
-      [
-        "macula",
-        "3JN 1:9!",
-        "unidentified church writing"
-      ],
-      [
-        "macula",
-        "JUD 1:3!",
-        "writing intention and occasion"
+        "vision",
+        "5.10. Why seven",
+        "the paragraph"
       ],
       [
         "polycarp",
         "ὃς καὶ ἀπὼν ὑμῖν ἔγραψεν ἐπιστολάς",
-        "plural in Greek"
+        "Polycarp, Phil. 3.2"
       ],
       [
         "macula",
-        "2PE 3:1!",
-        "second-letter reference"
+        "COL 4:13!",
+        "the Lycus valley letters"
+      ],
+      [
+        "custody-1211",
+        "| 5.19dk |",
+        "the absences checked"
       ]
     ],
-    "operation": "type reference, identity, survival and completion before counting a missing work",
-    "scope": "§5 eastern inventory; native text, attributed reception and declared model kept distinct",
-    "missing": "compare candidate identifications and demonstrate how any absence supplies a particular branch rather than general uneven survival",
+    "operation": "list the named absences and keep their kinds apart",
+    "scope": "§5.10",
+    "missing": "The absences show writing lost, not that two eastern names were lost; note 18 keeps that line.",
     "depends_on": [],
-    "revises": []
+    "revises": [
+      "5.10"
+    ]
   },
   {
     "id": "TM-58",
     "target": "5.12",
-    "title": "A witnessed final inventory and an argued historical conversion",
-    "kind": "paired textual and architectural route",
-    "note": "The seven-letter/four-name result is reproducible inventory arithmetic. §§5.6 and 5.11 directly locate variable attribution and boundary judgments. The further historical claim that an earlier seven-name structure was turned into this inventory is a transition claim: it requires dated configurations and actions connecting its endpoints. Its grounds are the architectural and reception arguments together, not Eusebius’s count alone. Losing that particular transition would leave the native textual relations, variants and alternative grouping cases available for review.",
+    "title": "A seven kept as letters: the count by name turned",
+    "kind": "an end state read against the lists",
+    "note": "5.12: in the end a seven was kept on the east, as a seven of letters: seven letters under four names, Hebrews filed among Paul's, the two missing names not kept. The count by name was turned into a count by letters.",
     "sources": [
       [
         "vision",
-        "5.12.",
-        "historical transition claim"
+        "5.12. In the end a seven",
+        "the paragraph"
       ],
       [
         "eusebius",
-        "ἰστέον δὲ ὡς νοθεύεται μὲν , οὐ πολλοὶ γοῦν τῶν παλαιῶν αὐτῆς ἐμνημόνουσαν , ὡς οὐδὲ τῆς λ",
-        "attested seven documents"
+        "ἰστέον δὲ ὡς νοθεύεται μὲν",
+        "the seven as letters"
       ],
       [
-        "eusebius",
-        "καὶ ταῦτα μὲν ἐν ὁμολογουμένοις. τῶν δ᾿ ἀντιλεγομένων, γνωρίμων δ᾿ οὖν ὅμως τοῖς πολλοῖς,",
-        "disputed items within collection history"
-      ],
-      [
-        "custody",
-        "| 5.19ae |",
-        "proposed seven-position alternative"
+        "custody-1211",
+        "| 5.19dy |",
+        "the count by name"
       ]
     ],
-    "operation": "separate endpoint inventories from a historical transformation between them",
-    "scope": "§5 eastern inventory; native text, attributed reception and declared model kept distinct",
-    "missing": "locate witnesses for an earlier seven-name configuration and each alleged regrouping or removal",
+    "operation": "set the end state beside the count by name",
+    "scope": "§5.12",
+    "missing": "A witness to the earlier count by name (as at 5.1).",
     "depends_on": [
       "TM-49",
       "TM-52",
       "TM-56",
       "TM-07"
     ],
-    "revises": []
+    "revises": [
+      "5.12"
+    ]
   },
   {
     "id": "TM-59",

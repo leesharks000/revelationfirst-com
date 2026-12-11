@@ -60,8 +60,8 @@
 | TM-04 | 3.3 | primary-text route |
 | TM-05 | 3.8 | architectural hypothesis |
 | TM-06 | 4.1 | testimony and structural inference |
-| TM-07 | 5.11 | architectural inference |
-| TM-08 | 5.5 | placement argument |
+| TM-07 | 5.11 | lists read at their seats |
+| TM-08 | 5.5 | a reading at the seat, with counts and a trace |
 | TM-09 | 6.8 | finite combinatorial fact plus literary interpretation |
 | TM-10 | 9.8 | sealed and exploratory measurements, with the reading they await |
 | TM-11 | 9.9 | direction argued at the body; relation at the letter |
@@ -102,16 +102,16 @@
 | TM-46 | 4.4 | located textual grounds and comparative inference |
 | TM-47 | 4.5 | located textual grounds and comparative inference |
 | TM-48 | 4.6 | located textual grounds and comparative inference |
-| TM-49 | 5.1 | paired textual and architectural route |
-| TM-50 | 5.2 | paired textual and architectural route |
-| TM-51 | 5.3 | paired textual and architectural route |
-| TM-52 | 5.4 | paired textual and architectural route |
-| TM-53 | 5.6 | paired textual and architectural route |
-| TM-54 | 5.7 | paired textual and architectural route |
-| TM-55 | 5.8 | paired textual and architectural route |
-| TM-56 | 5.9 | paired textual and architectural route |
-| TM-57 | 5.10 | paired textual and architectural route |
-| TM-58 | 5.12 | paired textual and architectural route |
+| TM-49 | 5.1 | a count read at its witness, beside the model |
+| TM-50 | 5.2 | a form read in the letters' openings |
+| TM-51 | 5.3 | an order read at its text |
+| TM-52 | 5.4 | a model position, with its rule |
+| TM-53 | 5.6 | three readings, each at its seat |
+| TM-54 | 5.7 | a model position, marked open |
+| TM-55 | 5.8 | a belief marked speculative, with its readings |
+| TM-56 | 5.9 | a reading at the seat, with the lists and a trace |
+| TM-57 | 5.10 | an argument with its texts |
+| TM-58 | 5.12 | an end state read against the lists |
 | TM-59 | 6.1 | paired primary, literary and formal route |
 | TM-60 | 6.2 | paired primary, literary and formal route |
 | TM-61 | 6.3 | paired primary, literary and formal route |
@@ -154,7 +154,7 @@
 
 ```json
 {
-  "source_hashes": 57,
+  "source_hashes": 59,
   "block_partition": "all nonblank lines in the declared body scope, exactly once",
   "gospel_matchings": [
     [
@@ -203,6 +203,8 @@
   "paired_accounts_required_and_present": 95,
   "two_sided_cards": [
     "TM-03",
+    "TM-07",
+    "TM-08",
     "TM-10",
     "TM-11",
     "TM-12",
@@ -213,6 +215,16 @@
     "TM-32",
     "TM-33",
     "TM-34",
+    "TM-49",
+    "TM-50",
+    "TM-51",
+    "TM-52",
+    "TM-53",
+    "TM-54",
+    "TM-55",
+    "TM-56",
+    "TM-57",
+    "TM-58",
     "TM-78",
     "TM-79",
     "TM-80",
@@ -276,7 +288,7 @@
   ],
   "open_steps_by_side": {
     "vision": 95,
-    "received": 29
+    "received": 41
   },
   "inferential_rule_checks": {
     "kind": "synthetic rule checks, not historical experiments",

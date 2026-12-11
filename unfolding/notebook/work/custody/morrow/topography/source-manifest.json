@@ -728,6 +728,30 @@
       "read_scope": "§3 the garment axis and §5 the second pass (does the generation build a body) read",
       "sha256": "c8f3c8682cb40c4b62f68850c4f68d4d02bc30b306ff32c1f70fb340bf96cda4",
       "bytes": 38721
+    },
+    {
+      "id": "gospel-trace",
+      "file": "gospel-trace.md",
+      "repository": "leesharks000/revelationfirst-com",
+      "commit": "02a169c2c17c10f2623b6e20d92646efca817f5d",
+      "path": "unfolding/notebook/work/custody/paper/gospels/GOSPEL-TRACE.md",
+      "git_blob": "8deda33bb8ca48ee1f8a612eed43c949e04dfa2a",
+      "url": "https://github.com/leesharks000/revelationfirst-com/blob/02a169c2c17c10f2623b6e20d92646efca817f5d/unfolding/notebook/work/custody/paper/gospels/GOSPEL-TRACE.md",
+      "read_scope": "the four Gospels, each read against the whole of Revelation, and the middles (CR 5.19fo–5.19fr)",
+      "sha256": "b21d2c6c1163710b25697ffd8b5df67d85013529e1949b2ab2efd4da554b4b99",
+      "bytes": 215773
+    },
+    {
+      "id": "custody-1211",
+      "file": "custody-relations-1211.md",
+      "repository": "leesharks000/revelationfirst-com",
+      "commit": "bea026febff5251fb379e1f07e5d7c48585a5c2c",
+      "path": "unfolding/notebook/work/custody/CUSTODY-RELATIONS.md",
+      "git_blob": "37a604eab010997836a9192b02ee2dcaafd5aaa0",
+      "url": "https://github.com/leesharks000/revelationfirst-com/blob/bea026febff5251fb379e1f07e5d7c48585a5c2c/unfolding/notebook/work/custody/CUSTODY-RELATIONS.md",
+      "read_scope": "the author's rulings and the reading rows cited by §§5–8 (5.19t, 5.19ao, 5.19dl, 5.19dy, 5.19fu and others), at 11 December",
+      "sha256": "61b2c6be176ded92192e2b0e48fdb65e48d167cc98dc856096ea165775b25e6a",
+      "bytes": 406895
     }
   ]
 }

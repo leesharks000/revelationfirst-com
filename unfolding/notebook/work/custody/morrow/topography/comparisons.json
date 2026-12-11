@@ -141,20 +141,112 @@
     "comparison_needle": "[^11]:"
   },
   "TM-07": {
-    "question": "What do the located boundary judgments establish?",
-    "proposal": "Native witnesses establish nonuniform acceptance and reading restrictions; specific original occupancy and mechanisms of removal remain distinct historical questions.",
-    "received": "Received acceptance and exclusion are historical judgments that require their own warrants. Eusebius’s conditional double listing resists any portrayal of the boundary as uniform or automatic; his labels are evidence about his classification, not independent proof of a work’s original production or irrelevance.",
-    "unsupported_received_transition": "receiving classification → established original production history or exhaustive literary relevance",
-    "comparison_source": "eusebius",
-    "comparison_needle": "ἐν τοῖς νόθοις κατατετάχθω καὶ τῶν Παύλου πράξεων ἡ γραφὴ, ὅ τε λεγόμενος Ποιμὴν, καὶ ἡ Ἀπ"
+    "question": "Do the oldest lists argue the east's seats?",
+    "proposal": "The oldest lists show the seats being argued: the Muratorian list, Eusebius's disputed and spurious, Amphilochius's seven or three, and Revelation called spurious by most (5.11).",
+    "received": "The lists record the canon forming by usage and consensus over two centuries; their disagreement is the ordinary course of reception.",
+    "unsupported_received_transition": "lists disagreeing over membership → a process of reception, with no seats argued",
+    "comparison_source": "muratorian",
+    "comparison_needle": "Laudecenses alia ad alexandrinos Pauli no",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "V",
+        "the Muratorian Fragment, ll. 1860–1880: Laodiceans and Alexandrians refused; Jude and two of John held; the Apocalypses of John and Peter received; the Shepherd outside"
+      ],
+      [
+        "V",
+        "HE III.25.2–4: the disputed and the spurious, Revelation in both"
+      ],
+      [
+        "M",
+        "Amphilochius, Iambi ad Seleucum, from the web, not read at a seat"
+      ]
+    ],
+    "vision_owes": "Amphilochius at a seat; and the Fragment's date, which the vision does not argue (late second-century Rome, or fourth-century East).",
+    "received_full": "The Muratorian Fragment, dated by most to the late second century (by some to the fourth), lists the books read in its church; Eusebius, early in the fourth, sorts the books into the acknowledged, the disputed and the spurious; Amphilochius, late in the fourth, reports that some receive seven catholic letters and others three, and that most reject Revelation. The lists show the canon forming over two centuries by usage and consensus.",
+    "received_stands_on": [
+      [
+        "V",
+        "the Fragment and Eusebius at their seats"
+      ],
+      [
+        "M",
+        "Amphilochius"
+      ],
+      [
+        "R",
+        "the canon formed by usage"
+      ]
+    ],
+    "received_rows": [
+      "R19",
+      "R22"
+    ],
+    "received_owes": "What the lists argue over: the same seats (the eastern letters, Barnabas, the Apocalypses, letters in Paul's name to Laodicea and Alexandria), at the places the vision finds empty or doubled.",
+    "standing": {
+      "vision": "V · M",
+      "received": "V · M · R"
+    }
   },
   "TM-08": {
-    "question": "Does transmitted placement decide Hebrews' original function?",
-    "proposal": "Anonymity and the registered textual relations motivate a shaft candidate, with 1 John retained as a rival.",
-    "received": "Pauline attribution and manuscript placement are reception evidence. Their variability, registered in notes 14–15, prevents customary placement alone from establishing Pauline production or excluding another structural role.",
-    "unsupported_received_transition": "received attribution/filing → recovered production or unique original role",
-    "comparison_source": "vision",
-    "comparison_needle": "[^14]:"
+    "question": "Is Hebrews the shaft of the east?",
+    "proposal": "Hebrews, the letter without a name, stands in the midst of the named. It calls the figure Son of God four times, a title Revelation gives once, to Thyatira; it opens on the psalm Thyatira's promise closes on; it knows the searcher; it is the letter of the sanctuary, the lampstand and the shadow of what is to come (5.5).",
+    "received": "Hebrews is an anonymous homily of the late first century, built on the Septuagint and Alexandrian learning, with no relation to Revelation.",
+    "unsupported_received_transition": "a homily's sources in the Septuagint and Alexandria → no relation to Revelation",
+    "comparison_source": "east-trace",
+    "comparison_needle": "### What Hebrews shows",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "T",
+        "Ps 2:7 at Heb 1:5; Ps 2:8–9 at Rev 2:26–27; Heb 4:12–13 against Rev 2:18, 23"
+      ],
+      [
+        "C",
+        "COUNTS 5.5: Son of God at Heb 4:14; 6:6; 7:3; 10:29, and at Rev 2:18 only; λυχνία at Heb 9:2; σκηνή ten times in Hebrews"
+      ],
+      [
+        "R",
+        "EAST-TRACE (CR 5.19eq): 269 of 303 verses inside units recomposing Revelation; the furniture of the book's heaven item by item; Prov 3:12, Hab 2:3 and Hag 2:6 changed into Revelation's wording; Thyatira's works, love and service \"until the end\" in the order of 2:19 and 2:26 (6:10–11)"
+      ],
+      [
+        "R",
+        "GENERATION §D (CR 5.19fw): Thyatira is the fourth of the seven, the middle one; the letter in the midst of the east carries the title of the letter in the midst of the seven"
+      ],
+      [
+        "I-x",
+        "CONSTRAIN-01 (CR 5.19bn): Hebrews leans to Rev 15 (×1.19) and 8 (×1.14)"
+      ]
+    ],
+    "vision_owes": "The sealed E6 runs were blind at the unit grain (CR 5.19an, 5.19aq, 5.19ar). The relation stands on the reading and on the changed quotations; a rule over every quotation Hebrews changes is owed.",
+    "received_full": "Hebrews is an anonymous sermon, 'a word of exhortation' (13:22), of the late first century, perhaps before 70, since it speaks of the cult as present. Its learning is Alexandrian, with affinities to Philo; its Christology of the Son rests on Ps 2 and Ps 110. The East received it as Paul's; the West held it anonymous until the fourth century. What it shares with Revelation is the common stock of the Septuagint's sanctuary and Jewish apocalyptic.",
+    "received_stands_on": [
+      [
+        "T",
+        "13:22, λόγος τῆς παρακλήσεως"
+      ],
+      [
+        "N",
+        "date and place, with no witness (R14)"
+      ],
+      [
+        "R",
+        "the Septuagint and Philo as its sources"
+      ],
+      [
+        "H",
+        "the common stock"
+      ]
+    ],
+    "received_rows": [
+      "R14",
+      "R4"
+    ],
+    "received_owes": "An account of the three quotations Hebrews changes into Revelation's wording, and of Thyatira's order at 6:10–11, which the Septuagint and the common stock do not give.",
+    "standing": {
+      "vision": "T · C · R · I-x",
+      "received": "T · N · R · H"
+    }
   },
   "TM-09": {
     "question": "What can pairings and textual differentiation establish about four Gospel production histories?",
@@ -1044,84 +1136,504 @@
     "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
   },
   "TM-49": {
-    "question": "Seven documents and five occupied branches are different inventories?",
-    "proposal": "The west supplies a real precedent for grouping several documents under one address; the east applies an analogous rule explicitly.",
-    "received": "Seven received documents cannot establish that four author names exhausted an earlier architecture; neither does Eusebius attest a seven-name east.",
-    "unsupported_received_transition": "seven received documents → complete original author-branch inventory",
+    "question": "Is the east a seven counted by name, five in hand and two missing?",
+    "proposal": "The east has seven, counted by name as the west is counted by place: James, Peter, John; Hebrews in the midst; Jude; two missing. Eusebius's seven counts letters, seven under four names, Hebrews not among them (5.1).",
+    "received": "The catholic letters are seven letters under four names; Hebrews is Paul's or anonymous; nothing counts the east by name.",
+    "unsupported_received_transition": "seven letters counted as documents → no count by name, and no seats for names missing",
     "comparison_source": "eusebius",
-    "comparison_needle": "ἰστέον δὲ ὡς νοθεύεται μὲν , οὐ πολλοὶ γοῦν τῶν παλαιῶν αὐτῆς ἐμνημόνουσαν , ὡς οὐδὲ τῆς λ"
+    "comparison_needle": "ἰστέον δὲ ὡς νοθεύεται μὲν",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "V",
+        "HE II.23.25: τῶν ἑπτὰ λεγομένων καθολικῶν, a count of letters"
+      ],
+      [
+        "L",
+        "CR 5.19dy: the count by name"
+      ],
+      [
+        "L",
+        "CR 5.19t: one name, one branch, whatever the letters under it"
+      ],
+      [
+        "C",
+        "7 − 5 = 2"
+      ],
+      [
+        "R",
+        "EAST-TRACE (CR 5.19em–5.19es): the eight eastern letters, Hebrews among them, read against Revelation whole; 660 of 735 verses inside units recomposing the book, and every one of the eight works the seven church letters"
+      ]
+    ],
+    "vision_owes": "The two missing names, as names. The seven rests on the book's seven, the west's and Eusebius's (5.10); a witness that counted the east by name is not in hand.",
+    "received_full": "Eusebius knows 'the seven letters called catholic': James, 1–2 Peter, 1–3 John and Jude. They are general letters by, or in the name of, apostolic figures, gathered into a corpus in the third and fourth centuries. Hebrews travels with Paul's letters in the East and is anonymous or disputed in the West. Seven is the number of the letters as received, and nothing was lost from it.",
+    "received_stands_on": [
+      [
+        "V",
+        "HE II.23.25, the seven letters"
+      ],
+      [
+        "M",
+        "the catholic corpus formed in the third and fourth centuries, from the literature"
+      ],
+      [
+        "N",
+        "that the east was never counted by name"
+      ]
+    ],
+    "received_rows": [
+      "R14",
+      "R22"
+    ],
+    "received_owes": "Why Eusebius's seven, counted by letters, falls on four names and leaves the anonymous letter outside; and why the eight eastern letters, read whole against Revelation, behave as one front if they are separate witnesses.",
+    "standing": {
+      "vision": "V · L · C · R",
+      "received": "V · M · N"
+    }
   },
   "TM-50": {
-    "question": "A named corpus is not a signed opening?",
-    "proposal": "The place/person inversion is a literary organization that can be described before historical authorship is settled.",
-    "received": "Received titles and attributions record acts of filing. They do not independently certify the production identities or show that filing exhausts literary function.",
-    "unsupported_received_transition": "filed personal name → independently established producer identity",
-    "comparison_source": "macula",
-    "comparison_needle": "JAS 1:1!"
+    "question": "Is the east a front of senders, and what can such a front lose?",
+    "proposal": "The east speaks as the one addressing; its letters are filed by sender, the west's by place. A front of senders can lose a sender and a sender can lose the letter, and the east has both (5.2).",
+    "received": "The catholic letters are called general because they have no single church address; their senders' names are, for most of them, attributions.",
+    "unsupported_received_transition": "a letter called general for want of one address → no front of senders",
+    "comparison_source": "vision",
+    "comparison_needle": "5.2. The east speaks",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "L",
+        "CR 5.19ao (13:39): \"the catholic epistles speak as the one addressing\""
+      ],
+      [
+        "T",
+        "Jas 1:1 ταῖς δώδεκα φυλαῖς ταῖς ἐν τῇ Διασπορᾷ; 1 Pet 1:1 παρεπιδήμοις Διασπορᾶς"
+      ],
+      [
+        "L",
+        "CR 5.19fu (16:19): east to gather in the tribes, west with light for the nations"
+      ],
+      [
+        "R",
+        "the consequence, a letter losing its sender and a sender the letter, is the vision's reading"
+      ]
+    ],
+    "vision_owes": "The ledger of sender and address, letter by letter across both fronts, with its counter-cases (as at 9.5).",
+    "received_full": "The catholic letters are named for their senders because they lack a single church's address: James to the twelve tribes in the dispersion, 1 Peter to the elect exiles of the dispersion, 1 John with no address, Jude to the called. Most scholars take James, 1–2 Peter and Jude as written in the names of apostolic figures, and the dispersion as a figure of the church scattered through the world.",
+    "received_stands_on": [
+      [
+        "T",
+        "the addresses, Jas 1:1; 1 Pet 1:1"
+      ],
+      [
+        "N",
+        "the twelve tribes and the dispersion as figures of the whole church"
+      ],
+      [
+        "R",
+        "pseudonymity argued from style and date"
+      ]
+    ],
+    "received_rows": [
+      "R22"
+    ],
+    "received_owes": "Why the letters filed by sender are those addressed to the tribes and the dispersion, and the letters filed by place are Paul's to the nations (Gal 2:9; Rom 11:13).",
+    "standing": {
+      "vision": "L · T · R",
+      "received": "T · N · R"
+    }
   },
   "TM-51": {
-    "question": "The pillars constrain a candidate order, not an attested eastern list?",
-    "proposal": "The upper triad has a primary textual ordering constraint rather than being an unconstrained permutation.",
-    "received": "The received document order does not prove that this cross-front triad has no compositional role; the triad itself does not recover a complete original sequence.",
-    "unsupported_received_transition": "received order → exclusion of another textually constrained organization",
+    "question": "Does the east run in the pillars' order, and why those three?",
+    "proposal": "James, Peter, John, the pillars, in the order the west's own letter gives them (Gal 2:9); then the middle; then Jude, the brother of James; then the two missing (5.3).",
+    "received": "Gal 2:9 names the leaders of the Jerusalem church in Paul's account of the conference; the order of the catholic letters is an order of precedence or of collection.",
+    "unsupported_received_transition": "the pillars named as persons in Jerusalem → no order for the letters filed under their names",
     "comparison_source": "macula",
-    "comparison_needle": "GAL 2:9!"
+    "comparison_needle": "GAL 2:9!",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "T",
+        "Gal 2:9: Ἰάκωβος καὶ Κηφᾶς καὶ Ἰωάνης, οἱ δοκοῦντες στῦλοι εἶναι … ἵνα ἡμεῖς εἰς τὰ ἔθνη, αὐτοὶ δὲ εἰς τὴν περιτομήν"
+      ],
+      [
+        "T",
+        "Jude 1, ἀδελφὸς δὲ Ἰακώβου"
+      ],
+      [
+        "M",
+        "Vaticanus and Alexandrinus: James, Peter, John, Jude, from the catalogues"
+      ],
+      [
+        "L",
+        "CR 5.19fu: the east the front sent to the tribes; the three of Gal 2:9 are those sent to the circumcision"
+      ]
+    ],
+    "vision_owes": "The persons' order is Gal 2:9's and the letters' order the codices'; that the lampstand's three above are the pillars is the vision's step. A witness reading Gal 2:9 as the letters' order is not in hand.",
+    "received_full": "Gal 2:9 names James, Cephas and John as the 'pillars' of the Jerusalem church, in Paul's account of the conference at which the mission was divided between them and him. The Greek manuscripts order the catholic letters James, Peter, John, Jude, explained as the precedence of the Jerusalem leadership or as an accident of the collection; the Latin order put Peter first.",
+    "received_stands_on": [
+      [
+        "T",
+        "Gal 2:9"
+      ],
+      [
+        "M",
+        "the manuscript orders, from the catalogues"
+      ],
+      [
+        "N",
+        "that the letters' order follows the persons' rank and no plan"
+      ]
+    ],
+    "received_rows": [
+      "R19"
+    ],
+    "received_owes": "Why the Greek codices order the eastern letters as Gal 2:9 orders the pillars, and why the pillars there are named as the ones sent to the circumcision.",
+    "standing": {
+      "vision": "T · M · L",
+      "received": "T · M · N"
+    }
   },
   "TM-52": {
-    "question": "A seven-position object and its candidate occupants?",
-    "proposal": "The seven and its middle come from a located antecedent; the arrangement has explicit constraints.",
-    "received": "A complete received collection by its own admission rule cannot establish that another historically argued architecture had no unfilled or excluded positions.",
-    "unsupported_received_transition": "received completeness → completeness of every earlier architecture",
-    "comparison_source": "philo-heres",
-    "comparison_needle": "Quis_rerum_divinarum_heres_sit 216\t"
+    "question": "Does the east have seven positions, with a nameless shaft?",
+    "proposal": "Seven positions, as the lampstand gives them: three above, one in the midst, three below. Above, James, Peter, John; in the midst a shaft without a name; below, Jude and two empty (5.4).",
+    "received": "There is no lampstand on the east; the catholic letters and Hebrews are separate writings, as many as survived.",
+    "unsupported_received_transition": "five author names received → no positions beyond them",
+    "comparison_source": "vision",
+    "comparison_needle": "5.4. Count the positions",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "R",
+        "the lampstand three, one, three (3.4; 3.8), applied to the east"
+      ],
+      [
+        "L",
+        "CR 5.19dy; CR 5.19t"
+      ],
+      [
+        "C",
+        "3 + 1 + 3"
+      ]
+    ],
+    "vision_owes": "The positions are the model's; no witness set the east's letters on a lampstand. The model stands by what it explains: Hebrews in the midst (5.5) and the empty seats argued in the lists (5.11).",
+    "received_full": "The catholic letters and Hebrews are distinct writings from different circles and dates, collected separately; their number is the number that survived and were received. Nothing in them points to a seven-branched arrangement.",
+    "received_stands_on": [
+      [
+        "R",
+        "separate origins argued from content"
+      ],
+      [
+        "N",
+        "no arrangement"
+      ]
+    ],
+    "received_rows": [
+      "R14",
+      "R22"
+    ],
+    "received_owes": "An account of what the letters share with Revelation read whole (EAST-TRACE: every one of the eight works the seven church letters) if they are separate witnesses with no common plan.",
+    "standing": {
+      "vision": "R · L · C",
+      "received": "R · N"
+    }
   },
   "TM-53": {
-    "question": "Three attribution routes, with their actual mediation?",
-    "proposal": "Variable attribution supplies a real custody history for the unsigned text and permits the Barnabas grouping as a declared alternative.",
-    "received": "Manuscript filing and Clement’s explanatory narrative do not independently establish Paul’s production; Origen’s stylistic argument also cannot simply be omitted to make the received position appear groundless.",
-    "unsupported_received_transition": "reported attribution or manuscript filing → certified production",
+    "question": "Could the old readers keep a name on Hebrews?",
+    "proposal": "The old readers could not keep a name on it: Origen leaves it to God; Clement makes it Paul's, in Hebrew, translated by Luke, with Paul's name left off; Tertullian calls it Barnabas's, more received than the Shepherd (5.6).",
+    "received": "The early disagreement shows the author was unknown; the Pauline attribution prevailed in the East and, by the fourth century, in the West.",
+    "unsupported_received_transition": "an authorship disputed among the old readers → an author to be chosen among them",
     "comparison_source": "eusebius",
-    "comparison_needle": "καὶ τὴν πρὸς Ἑβραίους δὲ ἐπιστολὴν Παύλου μὲν εἶναί φησι, γεγράφθαι δὲ Ἑβραίοις Ἑβραικῇ φω"
+    "comparison_needle": "τίς δὲ ὁ γράψας",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "V",
+        "HE VI.25.14: τὸ μὲν ἀληθὲς θεὸς οἶδεν"
+      ],
+      [
+        "V",
+        "HE VI.14.2–4: Παύλου … Ἑβραϊκῇ φωνῇ, Λουκᾶν … μεθερμηνεύσαντα"
+      ],
+      [
+        "V",
+        "Tertullian, De pud. 20: extat enim et Barnabae titulus ad Hebraeos … receptior apud ecclesias"
+      ]
+    ],
+    "vision_owes": "Nothing beyond the three readings: the paragraph reports what each wrote, and each is read at its seat.",
+    "received_full": "Origen judged the thought Paul's and the style another's, and left the writer to God; Clement of Alexandria held it Paul's, written in Hebrew and translated by Luke; Tertullian named Barnabas; others proposed Clement of Rome or Luke, and Luther Apollos. Modern scholarship holds it anonymous.",
+    "received_stands_on": [
+      [
+        "V",
+        "the three readings at their seats"
+      ],
+      [
+        "R",
+        "anonymity argued from style"
+      ]
+    ],
+    "received_rows": [
+      "R14"
+    ],
+    "received_owes": "What the three readings do together: none leaves the letter nameless, each supplies a name. The vision reads the lost name as the mark of the shaft on a front of names (5.5).",
+    "standing": {
+      "vision": "V",
+      "received": "V · R"
+    }
   },
   "TM-54": {
-    "question": "An open position is not yet a recovered lost work?",
-    "proposal": "The provisional model is usable with unresolved occupants and supplies specific work to do.",
-    "received": "An excluded text’s later canonical standing does not independently decide its earlier compositional relation or make it ineligible for testing.",
-    "unsupported_received_transition": "later canonical exclusion → absence of earlier compositional relation",
+    "question": "Are there two empty seats below Jude?",
+    "proposal": "Two positions below Jude are empty; who held them is marked speculative (5.7).",
+    "received": "There are no seats; the lost letters are lost, and no list names them as a set.",
+    "unsupported_received_transition": "five names received → nothing missing to mark",
     "comparison_source": "vision",
-    "comparison_needle": "5.7."
+    "comparison_needle": "5.7. Then the two missing",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "L",
+        "CR 5.19dl (15:57): \"philip and barnabas marked speculative\""
+      ],
+      [
+        "O",
+        "the occupants"
+      ]
+    ],
+    "vision_owes": "The occupants are open. The paragraph claims only that two positions are empty and that who held them is speculative.",
+    "received_full": "The New Testament names writings it does not keep (5.10), and the early church read others (Barnabas, Hermas, the Apocalypse of Peter); but no ancient list counts an eastern seven by name with two seats empty.",
+    "received_stands_on": [
+      [
+        "V",
+        "the lists (5.11)"
+      ],
+      [
+        "N",
+        "no seats"
+      ]
+    ],
+    "received_rows": [
+      "R19"
+    ],
+    "received_owes": "None beyond 5.1's: if the east is counted by name, the empty positions follow.",
+    "standing": {
+      "vision": "L · O",
+      "received": "V · N"
+    }
   },
   "TM-55": {
-    "question": "Philip: title, local testimony and a multi-church reading?",
-    "proposal": "The candidate has a specific relational cluster to inspect; geography and a similar name are supplementary grounds, not the entire case.",
-    "received": "A Valentinian or third-century classification does not by itself refute literary use of Revelation. Conversely a title and local apostolic testimony do not authenticate the titled text’s author or date.",
-    "unsupported_received_transition": "classification or assigned date → exclusion of a specific literary relation",
-    "comparison_source": "eusebius",
-    "comparison_needle": "τοῦ δὲ Ἰωάννου τὰ μὲν τοῦ χρόνου ἤδη πως εἴρηται, τὸ δέ γε τοῦ σκηνώματος αὐτοῦ χωρίον ἐξ "
+    "question": "Was Philip one of the east's seven names?",
+    "proposal": "Philip of the twelve sleeps in Hierapolis, in the Lycus valley with Laodicea and Colossae. The Gospel that carries his name reads, saying by saying, as a letter, against Philadelphia. Seven named authors on the east, and Philip one of them (5.8).",
+    "received": "The Gospel of Philip is a Valentinian florilegium of the third century, titled later, with no relation to Revelation.",
+    "unsupported_received_transition": "a classification by school and a date by doctrine → no relation to Revelation's letters",
+    "comparison_source": "east-trace",
+    "comparison_needle": "### What Philip shows",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "V",
+        "Polycrates in HE III.31.3: Φίλιππον τὸν τῶν δώδεκα ἀποστόλων, ὃς κεκοίμηται ἐν Ἱεραπόλει"
+      ],
+      [
+        "C",
+        "Ἱεράπολις once in the New Testament, Col 4:13, with Laodicea in the same verse"
+      ],
+      [
+        "R",
+        "EAST-TRACE (CR 5.19es): read from the Coptic, 43 of 97 units reach Revelation and 28 more by reading; Philadelphia reached most, in eleven units; no scene recomposed"
+      ],
+      [
+        "L",
+        "Lee, 8 December 16:05: seven named authors, Philip one"
+      ],
+      [
+        "O",
+        "the reconstruction (PHILIP), speculative and not deposited"
+      ]
+    ],
+    "vision_owes": "EAST-TRACE's finding stands beside the belief: Philip takes single figures and recomposes no scene, unlike the eight letters and Barnabas. Its Greek reconstruction carries more of Revelation's words than the Coptic warrants, by design (rule R, tier F3), and is no test.",
+    "received_full": "The Gospel of Philip survives only in Coptic, in NHC II,3 of the fourth century. It is a third-century anthology of Valentinian teaching on the sacraments (baptism, chrism, eucharist, redemption, the bridal chamber), and its title is a later attribution. Philip's tomb at Hierapolis is a separate tradition (Polycrates; Proclus, with the daughters).",
+    "received_stands_on": [
+      [
+        "V",
+        "NHC II,3 at the seat"
+      ],
+      [
+        "N",
+        "third century and Valentinian, from its doctrine (R16)"
+      ],
+      [
+        "V",
+        "Polycrates on Hierapolis"
+      ]
+    ],
+    "received_rows": [
+      "R16"
+    ],
+    "received_owes": "An account of why a Valentinian anthology reaches Revelation's seven letters in 43 of its 97 units, Philadelphia most.",
+    "standing": {
+      "vision": "V · C · R · L · O",
+      "received": "V · N"
+    }
   },
   "TM-56": {
-    "question": "Barnabas and Hebrews: two works, alternative grouping keys?",
-    "proposal": "Both writings and the ancient attribution exist; the scenario count can preserve those grounds without deciding author identity.",
-    "received": "Later exclusion does not establish absence of an earlier compositional role. Clement’s treatment does not by itself certify a seven-branch canon; Tertullian’s attribution does not turn the two writings into one document.",
-    "unsupported_received_transition": "later exclusion → original nonparticipation",
-    "comparison_source": "barnabas",
-    "comparison_needle": "ὁ καινὸς νόμος"
+    "question": "Does Barnabas hold an eastern seat, and under whose name?",
+    "proposal": "Barnabas: an epistle by its colophon, no city and no name in its body, reading the law into a new order and the centre. Clement reads it with the catholic letters; Sinaiticus closes with it; Tertullian calls Hebrews Barnabas's. Two writings, one name; the count stays five in hand, two missing (5.9).",
+    "received": "The Epistle of Barnabas is an Alexandrian treatise of the late first or early second century; Tertullian's \"Barnabas to the Hebrews\" means Hebrews.",
+    "unsupported_received_transition": "a place and date assigned without witness → no relation to the eastern front",
+    "comparison_source": "east-trace",
+    "comparison_needle": "### What Barnabas shows",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "V",
+        "Barnabas read whole (Lake 1912, the seat)"
+      ],
+      [
+        "V",
+        "HE VI.14.1: Clement's Outlines take Jude, the remaining catholic letters, Barnabas and the Apocalypse called Peter's"
+      ],
+      [
+        "V",
+        "Tertullian, De pud. 20"
+      ],
+      [
+        "M",
+        "Sinaiticus: Revelation, then Barnabas, then Hermas, from the catalogues"
+      ],
+      [
+        "R",
+        "EAST-TRACE (CR 5.19es): 166 of 194 sections inside units recomposing Revelation; chapter 15 runs Rev 20–21 in order; five quotations changed into Revelation's wording; ποδήρης with Rev 1:13 alone"
+      ],
+      [
+        "L",
+        "CR 5.19t and 5.19dq: two writings under one name, one branch"
+      ]
+    ],
+    "vision_owes": "Whose name stands in the midst, Hebrews' own blank or Barnabas on Tertullian's title, is left as the paragraph leaves it: the count does not change.",
+    "received_full": "The Epistle of Barnabas is an anonymous Christian treatise, usually placed in Alexandria and dated between 70 and 135 (after the temple's fall, before the revolt of Bar Kokhba, from 16.3–4); it reads the law allegorically against its Jewish observance. Clement of Alexandria quotes it as the apostle Barnabas's; Eusebius files it among the spurious; Sinaiticus includes it after Revelation. Tertullian's 'Barnabas to the Hebrews' is taken to mean Hebrews, a Western ascription of that letter, not this epistle.",
+    "received_stands_on": [
+      [
+        "R",
+        "the date from 16.3–4"
+      ],
+      [
+        "N",
+        "Alexandria, with no witness (R15)"
+      ],
+      [
+        "V",
+        "Clement and Eusebius at their seats"
+      ],
+      [
+        "M",
+        "Sinaiticus, from the catalogues"
+      ]
+    ],
+    "received_rows": [
+      "R15"
+    ],
+    "received_owes": "An account of the five quotations Barnabas changes into Revelation's wording, and of chapter 15 running Rev 20–21 in order, which the allegorical method and the common stock do not give.",
+    "standing": {
+      "vision": "V · M · R · L",
+      "received": "R · N · V · M"
+    }
   },
   "TM-57": {
-    "question": "Missing writing is a typed question, not a single total?",
-    "proposal": "The writings themselves supply evidence that the received inventory is not automatically the inventory of all writing acts.",
-    "received": "A closed received list does not settle the identity or survival of every referenced writing. Nor may ordinary identifications be treated as proven solely because they avoid a gap.",
-    "unsupported_received_transition": "canonical inventory → identification and survival of all referenced writing",
-    "comparison_source": "macula",
-    "comparison_needle": "COL 4:16!"
+    "question": "Why seven, when five have come down?",
+    "proposal": "Because the book gives seven, the west counts seven by name, and Eusebius counts seven; and because the books speak of writing that is not in the book (5.10).",
+    "received": "The New Testament is the remnant of a larger correspondence; the letters it names and does not keep are lost, or are letters we have under another name, and the losses have no pattern.",
+    "unsupported_received_transition": "writing named and not kept → losses at random, with no count",
+    "comparison_source": "polycarp",
+    "comparison_needle": "ὃς καὶ ἀπὼν ὑμῖν ἔγραψεν ἐπιστολάς",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "T",
+        "3 John 9; Jude 3; Col 4:16; 1 Cor 5:9; 2 Pet 3:1"
+      ],
+      [
+        "V",
+        "Polycarp, Phil. 3.2: ὃς καὶ ἀπὼν ὑμῖν ἔγραψεν ἐπιστολάς"
+      ],
+      [
+        "C",
+        "the seven: the book's, the west's by place, Eusebius's by letters"
+      ],
+      [
+        "R",
+        "n. 18 sorts the absences into three kinds and names one non-absence"
+      ]
+    ],
+    "vision_owes": "The seven is argued by analogy (the book, the west, Eusebius) and by the named absences; the absences show writing lost, not that two eastern names were lost. Note 18 keeps the line.",
+    "received_full": "The previous letter to Corinth (1 Cor 5:9) and the letter from Laodicea (Col 4:16) are lost letters of Paul, or the latter is Ephesians (Marcion); 3 John 9 refers to a lost letter or to 2 John; Jude 3 to an intention; 2 Pet 3:1 counts 1 Peter as the first. Polycarp's plural ἐπιστολάς is a plural for one letter, or takes in letters to other churches. The New Testament is the remnant of a larger correspondence, and its losses follow no pattern.",
+    "received_stands_on": [
+      [
+        "T",
+        "the loci"
+      ],
+      [
+        "H",
+        "\"lost\", with no witness (R17)"
+      ],
+      [
+        "R",
+        "Polycarp's plural read as one letter"
+      ]
+    ],
+    "received_rows": [
+      "R17"
+    ],
+    "received_owes": "Why the named absences fall on both fronts in the places the count is short: the west names letters it does not hold, and the east's senders write letters not kept (3 John 9; Jude 3).",
+    "standing": {
+      "vision": "T · V · C · R",
+      "received": "T · H · R"
+    }
   },
   "TM-58": {
-    "question": "A witnessed final inventory and an argued historical conversion?",
-    "proposal": "The architecture offers an explanation of the received configuration and preserves specific tests for its historical realization.",
-    "received": "The received configuration documents an outcome. It does not independently establish original completeness, the absence of regrouping, or the original irrelevance of excluded texts.",
-    "unsupported_received_transition": "surviving endpoint → original configuration and absence of reorganization",
-    "comparison_source": "vision",
-    "comparison_needle": "5.12."
+    "question": "Was the east's count by name turned into a count by letters?",
+    "proposal": "In the end a seven was kept on this front as a seven of letters: seven under four names, Hebrews filed among Paul's, the two missing names not kept. The count by name was turned into a count by letters (5.12).",
+    "received": "The seven catholic letters were received; Hebrews joined Paul's letters as the fourteenth; nothing was turned.",
+    "unsupported_received_transition": "the received end state → no conversion from an earlier count",
+    "comparison_source": "eusebius",
+    "comparison_needle": "ἰστέον δὲ ὡς νοθεύεται μὲν",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "L",
+        "CR 5.19dy"
+      ],
+      [
+        "R",
+        "the reading of 5.1 and 5.11"
+      ],
+      [
+        "V",
+        "HE II.23.25: the seven as letters"
+      ],
+      [
+        "M",
+        "Hebrews among Paul's letters in the codices (after Romans in P46; after 2 Thessalonians in Vaticanus and Sinaiticus), from the catalogues"
+      ]
+    ],
+    "vision_owes": "The conversion is argued from the end state and the lists; a witness to the earlier count by name is not in hand (as at 5.1).",
+    "received_full": "By the late fourth century the East received seven catholic letters and fourteen of Paul, Hebrews among them (Athanasius, Festal Letter 39, 367); the West followed at Hippo (393) and Carthage (397). Seven is the number of the letters that won acceptance.",
+    "received_stands_on": [
+      [
+        "M",
+        "the festal letter and the councils, from the literature"
+      ],
+      [
+        "N",
+        "that the seven had no earlier form"
+      ]
+    ],
+    "received_rows": [
+      "R19"
+    ],
+    "received_owes": "Why the received seven falls on the book's number while counting letters under four names, and why the anonymous letter was moved to the other front.",
+    "standing": {
+      "vision": "L · R · V · M",
+      "received": "M · N"
+    }
   },
   "TM-59": {
     "question": "Four creatures, four winds, four-sided city: three scenes?",
