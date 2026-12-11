@@ -53,7 +53,7 @@ The Coptic is printed from the seat's Unicode layer with the lines run together.
 
 ## 4. Stage
 
-Units composed: 61 of 97 (1–61).
+Units composed: 70 of 97 (1–70).
 Units not yet composed are not printed. The closing (frame §4.2) follows unit 97 when the body is complete.
 
 ## 5. The letter
@@ -71,7 +71,7 @@ Units not yet composed are not printed. The closing (frame §4.2) follows unit 9
 
 **English.** A Hebrew makes a Hebrew, and such a one is called a proselyte. But a proselyte does not make a proselyte. ⟦Some⟧ are as ⟦they were from the beginning⟧, and they make others; for ⟦others⟧ [it is] enough only that they come to be.
 
-- ⲧⲁⲙⲓⲟ is ποιέω throughout, the verb of Gen 1:27 LXX, where the Sahidic has ⲧⲁⲙⲓⲟ; the same verb carries God's making and the human's (unit 68, to be checked when it is reached).
+- ⲧⲁⲙⲓⲟ is ποιέω throughout, the verb of Gen 1:27 LXX, where the Sahidic has ⲧⲁⲙⲓⲟ; the same verb carries God's making and the human's (unit 68).
 - ⟦οἱ μέν … ἄλλοις δέ⟧, F1: the unit's own ⲙⲉⲛ and [ⲇⲉ] want two subjects; the second fits the seven-letter gap closing the line (ϩⲛ̄ⲕⲟⲟⲩⲉ), as at unit 5 (ϩⲟⲉⲓⲛⲉ ⲙⲉⲛ … ϩⲛ̄ⲕⲟⲟⲩⲉ ⲇⲉ).
 - ⟦ἦσαν ἀπ’ ἀρχῆς⟧, F2: ⲉⲧⲟⲩϣ[…], read ϣ[ⲟⲟⲡ] with Philip's ϫⲓⲛ ϣⲟⲣⲡ (units 6, 11). Those who are from the beginning make; the rest only come to be.
 - Relation: those who say they are Jews and are not (Rev 3:9); the Coptic's first words stand where the eastern letters set their first charge (frame §4.1).
@@ -191,12 +191,12 @@ Units not yet composed are not printed. The closing (frame §4.2) follows unit 9
 
 **Coptic.** ϩⲁ ⲧⲉϩⲏ ⲉⲙʼⲡⲁⲧⲉ ⲡⲉ<ⲭⲥ> ⲉⲓ ⲛⲉ ⲙⲛ̅ ⲟⲉⲓⲕʼ ϩⲙ̅ ⲡⲕⲟⲥⲙⲟⲥ ⲛ̅ⲑⲉ ⲙ̅ⲡⲡⲁⲣⲁⲇⲓⲥⲟⲥ ⲡⲙⲁ ⲛⲉⲣⲉ ⲁⲇⲁⲙ ⲙ̅ⲙⲁⲩ ⲛⲉⲩⲛ̅ⲧⲁϥ ϩⲁϩ ⲛ̅ϣⲏⲛ ⲛ̅ⲛ̅ⲧⲣⲟⲫⲏ ⲛ̅ⲛ̅ⲑⲏⲣⲓⲟⲛ ⲛⲉ ⲙⲛ̅ⲧⲁϥ ⲥⲟⲩⲟ ⲛ̅ⲧⲧⲣⲟⲫⲏ ⲙ̅ⲡⲣⲱⲙⲉ · ⲛⲉⲣⲉ ⲡⲣⲱⲙⲉ ⲥⲟⲉⲓϣ ⲛ̅ⲑⲉ ⲛ̅ⲛ̅ⲑⲏⲣⲓⲟⲛʼ · ⲁⲗⲗⲁ ⲛ̅ⲧⲁⲣⲉ ⲡⲉⲭⲥ̅ ⲉⲓʼ ⲡⲧⲉⲗⲓⲟⲥ ⲣ̅ⲣⲱⲙⲉ ⲁϥⲉⲓⲛⲉ ⲛ̅ⲟⲩⲟⲉⲓⲕʼ ⲉⲃⲟⲗ ϩⲛ̅ ⲧⲡⲉ ϣⲓⲛⲁ ⲉⲣⲉ ⲡⲣⲱⲙⲉ ⲛⲁⲣ̅ⲧⲣⲉⲫⲉⲥⲑⲁⲓ ϩⲛ̅ ⲧⲧⲣⲟⲫⲏ ⲙ̅ⲡⲣⲱⲙⲉ · ⲛⲉⲣⲉ ⲛ̅ⲁⲣⲭⲱⲛʼ ⲙⲉⲉⲩⲉ ϫⲉ ϩⲛ̅ ⲧⲟⲩϭⲟⲙʼ ⲙⲛ̅ ⲡⲟⲩⲱϣ ⲉⲩⲉⲓⲣⲉ ⲛ̅ⲛⲉⲧⲟⲩⲉⲓⲣⲉ ⲙ̅ⲙⲟⲟⲩ · ⲛⲉⲣⲉ ⲡⲡ<ⲛⲁ> ⲇⲉ ⲉⲧⲟⲩⲁⲁⲃ ϩⲛ̅ ⲟⲩⲡⲉⲑⲏⲡʼ ⲛⲉϥʼⲉⲛⲉⲣⲅⲉⲓ ⲙ̅ⲡⲧⲏⲣϥ ⲉⲃⲟⲗ ϩⲓⲧⲟⲟⲧⲟⲩ ⲛ̅ⲑⲉ ⲉⲧϥʼⲟⲩⲱϣʼ · ⲧⲁⲗⲏⲑⲉⲓⲁ ⲥⲉⲥⲓⲧⲉ ⲙ̅ⲙⲟⲥ ⲙ̅ⲙⲁ ⲛⲓⲙ ⲧⲉⲧϣⲟⲟⲡʼ ϫⲓⲛ ⲛ̅ϣⲟⲣⲡ · ⲁⲩⲱ ⲟⲩⲛ ϩⲁϩ ⲛⲁⲩ ⲉⲣⲟⲥ ⲉⲩⲥⲓⲧⲉ ⲙ̅ⲙⲟⲥ ϩⲛ̅ⲕⲟⲩⲉⲓ ⲇⲉ % ⲉⲧⲟⲩⲛⲁⲩ ⲉⲣⲟⲥ ⲉⲩⲱⲥϩ ⲙ̅ⲙⲟⲥ
 
-**Greek.** πρὶν ἐλθεῖν τὸν Χριστὸν οὐκ ἦν ἄρτος ἐν τῷ κόσμῳ, ὡς ἐν τῷ παραδείσῳ, τῷ τόπῳ ὅπου ἦν Ἀδάμ· εἶχε πολλὰ δένδρα, τροφὴν τῶν θηρίων· οὐκ εἶχε σῖτον, τὴν τροφὴν τοῦ ἀνθρώπου. ὁ ἄνθρωπος ἐβόσκετο ὡς τὰ θηρία. ὅτε δὲ ἦλθεν ὁ Χριστός, ὁ τέλειος ἄνθρωπος, ἤνεγκεν ἄρτον ἐκ τοῦ οὐρανοῦ, ἵνα ὁ ἄνθρωπος τρέφηται τῇ τροφῇ τοῦ ἀνθρώπου. οἱ ἄρχοντες ἐνόμιζον ὅτι τῇ δυνάμει καὶ τῷ θελήματι αὐτῶν ἐποίουν ἃ ἐποίουν· τὸ δὲ πνεῦμα τὸ ἅγιον ἐν κρυπτῷ ἐνήργει τὸ πᾶν δι’ αὐτῶν ὡς ἤθελεν. ἡ ἀλήθεια, ἡ οὖσα ἀπ’ ἀρχῆς, σπείρεται πανταχοῦ· καὶ πολλοὶ ὁρῶσιν αὐτὴν σπειρομένην, ὀλίγοι δὲ ὁρῶσιν αὐτὴν θεριζομένην.
+**Greek.** πρὶν ἐλθεῖν τὸν Χριστὸν οὐκ ἦν ἄρτος ἐν τῷ κόσμῳ, ὡς ἐν τῷ παραδείσῳ, τῷ τόπῳ ὅπου ἦν Ἀδάμ· εἶχε πολλὰ ξύλα, τροφὴν τῶν θηρίων· οὐκ εἶχε σῖτον, τὴν τροφὴν τοῦ ἀνθρώπου. ὁ ἄνθρωπος ἐβόσκετο ὡς τὰ θηρία. ὅτε δὲ ἦλθεν ὁ Χριστός, ὁ τέλειος ἄνθρωπος, ἤνεγκεν ἄρτον ἐκ τοῦ οὐρανοῦ, ἵνα ὁ ἄνθρωπος τρέφηται τῇ τροφῇ τοῦ ἀνθρώπου. οἱ ἄρχοντες ἐνόμιζον ὅτι τῇ δυνάμει καὶ τῷ θελήματι αὐτῶν ἐποίουν ἃ ἐποίουν· τὸ δὲ πνεῦμα τὸ ἅγιον ἐν κρυπτῷ ἐνήργει τὸ πᾶν δι’ αὐτῶν ὡς ἤθελεν. ἡ ἀλήθεια, ἡ οὖσα ἀπ’ ἀρχῆς, σπείρεται πανταχοῦ· καὶ πολλοὶ ὁρῶσιν αὐτὴν σπειρομένην, ὀλίγοι δὲ ὁρῶσιν αὐτὴν θεριζομένην.
 
 **English.** Before the Christ came there was no bread in the world. So it was in paradise, the place where Adam was: it had many trees, food for the beasts; it had no wheat, the food of the human. The human grazed like the beasts. But when the Christ came, the perfect human, he brought bread from heaven, so that the human might be fed with the food of the human. The archons thought it was by their own power and will that they did what they did; but the Holy Spirit in secret was working the whole through them, as it willed. The truth, which is from the beginning, is sown everywhere; and many see it sown, but few see it reaped.
 
 - ⲥⲟⲉⲓϣ, of the human feeding like the beasts, is βόσκω; ⲧⲣⲉⲫⲉⲥⲑⲁⲓ and ⲧⲣⲟⲫⲏ are the Coptic's own Greek words, so τρέφω stays the loan's.
-- ἄρτον ἐκ τοῦ οὐρανοῦ (John 6:31–32), a check. The sowing and reaping return from unit 4.
+- ϣⲏⲛ "tree" is ξύλον throughout (unit 68). ἄρτον ἐκ τοῦ οὐρανοῦ (John 6:31–32), a check. The sowing and reaping return from unit 4.
 
 ### 12 · ll. 140–154
 
@@ -360,7 +360,7 @@ Units not yet composed are not printed. The closing (frame §4.2) follows unit 9
 
 **Coptic.** ⲡⲉϫⲉ ⲛⲁⲡⲟⲥⲧⲟⲗⲟⲥ ⲛ̅ⲛ̅ⲙⲙⲁⲑⲏⲧⲏⲥ ϫⲉ ⲧⲙ̅ⲡⲣⲟⲥⲫⲟⲣⲁ ⲧⲏⲣⲥ̅ ⲙⲁⲣⲉⲥϫⲡⲟ̣ [ⲛ]ⲁ̣ⲥ ⲛ̅ⲟⲩϩⲙⲟⲩʼ ⲛⲉⲩⲙⲟⲩⲧⲉ [ⲉⲧⲥⲟⲫⲓ]ⲁ ϫⲉ ϩⲙⲟⲩ · ⲁϫⲛ<ⲧⲥ> ⲙⲁⲣⲉ ⲡⲣⲟⲥⲫ[ⲟⲣⲁ ϣⲱ]ⲡⲉ ⲉϥϣⲏⲡʼ · ⲧⲥⲟⲫⲓⲁ ⲇⲉ ⲟⲩⲥⲧⲉⲓⲣ[ⲁ ⲧⲉ ⲁϫⲛ̅] ϣⲏⲣⲉ · ⲇⲓⲁ ⲧⲟⲩⲧⲟ ⲉⲩⲙⲟⲩⲧⲉ ⲉⲣⲟ[ⲥ ϫⲉ ⲡⲕⲉ]ⲥⲉⲡⲉⲓ ⲛ̅ϩⲙⲟⲩ ⲡⲙⲁ ⲉⲧⲟⲩⲛⲁϣ̣[....]ⲛ̣̅ϣ̣ ⲛ̅ⲧⲟⲩϩⲉ ⲡⲡ<ⲛⲁ> ⲉⲧⲟⲩⲁⲁⲃ̣ [......] [ⲁⲩ]ⲱ̣ ⲛⲁϣ[ⲉ] ⲛⲉⲥϣⲏ̣ⲣⲉ
 
-**Greek.** εἶπον οἱ ἀπόστολοι τοῖς μαθηταῖς· πᾶσα ἡ προσφορὰ ἡμῶν κτησάσθω ἑαυτῇ ἅλα. ἐκάλουν [τὴν σοφίαν] ἅλα· ἄνευ αὐτῆς οὐ γίνεται προσφορὰ δεκτή. ἡ δὲ σοφία στεῖρά [ἐστιν, ἄτεκνος]. διὰ τοῦτο καλοῦσιν αὐτὴν τὸ λοιπὸν τοῦ ἁλός. ὅπου ⟦τρέφουσι⟧ κατὰ τὸν τρόπον αὐτῶν, τὸ πνεῦμα τὸ ἅγιον ⟦ἐκεῖ ἐστιν⟧, [καὶ] πολλὰ τὰ τέκνα αὐτῆς.
+**Greek.** εἶπον οἱ ἀπόστολοι τοῖς μαθηταῖς· πᾶσα ἡ προσφορὰ ἡμῶν κτησάσθω ἑαυτῇ ἅλα. ἐκάλουν [τὴν σοφίαν] ἅλα· ἄνευ αὐτῆς οὐ γίνεται προσφορὰ δεκτή. ἡ δὲ σοφία στεῖρά [ἐστιν, ἄτεκνος]. διὰ τοῦτο καλοῦσιν αὐτὴν τὸ λοιπὸν τοῦ ἁλός. ὅπου ⟦τρέφουσι⟧ κατὰ τὸν τρόπον αὐτῶν, τὸ πνεῦμα τὸ ἅγιον ⟦ἐκεῖ ἐστιν⟧, [καὶ] πολλοὶ οἱ υἱοὶ αὐτῆς.
 
 **English.** The apostles said to the disciples: "Let our whole offering acquire salt for itself." They called [Wisdom] salt: without it no offering becomes acceptable. But Wisdom is barren, [without] child. For this reason they call her the remnant of the salt. Where they ⟦nourish⟧ in their own way, the Holy Spirit ⟦is there⟧, [and] her children are many.
 
@@ -815,3 +815,115 @@ Units not yet composed are not printed. The closing (frame §4.2) follows unit 9
   - ⟦ὅτε ἐσχίσθη τὸ … ἠνεῴχθη ὁ⟧, F1 and F3: the received ⲡⲕⲁ]ⲧⲁⲡⲉⲧⲁⲥⲙⲁ ⲡⲱϩ and ⲡⲁⲥⲧⲟⲥ. ἠνοίγη ὁ ναὸς τοῦ θεοῦ ὁ ἐν τῷ οὐρανῷ (Rev 11:19).
   - ⟦οὐδεὶς εἰσέρχεται εἰς αὐτὸν … τοῦ νυμφῶνος τοῦ⟧, F1: the gap before ⲉⲓ ⲙⲏ ⲑⲓⲕⲱⲛ, and its object, the image above.
 - ⲡⲱϩ "tear" is σχίζω; ἀπ’ ἄνωθεν ἕως κάτω (Matt 27:51; Mark 15:38) is a check. ⲡⲣⲟⲥⲫⲟⲣⲁ, ⲁⲣⲭⲓⲉⲣⲉⲩⲥ, ⲕⲁⲧⲁⲡⲉⲧⲁⲥⲙⲁ, ⲡⲁⲥⲧⲟⲥ are the Coptic's own Greek words; ϭⲱϣⲧ is προσδοκάω.
+
+### 62 · ll. 663–667
+
+**Coptic.** ⲛⲉⲛⲧⲁϩϯ ϩⲓⲱⲟⲩ ⲙ̅ⲡⲧⲉⲗⲉⲓⲟⲛ ⲛ̅ⲟⲩⲟⲉⲓⲛ ⲙⲁⲣⲟⲩⲛⲁⲩ ⲉⲣⲟⲟⲩ ⲛ̅ϭⲓ ⲛ̅ⲇⲩⲛⲁⲙⲓⲥ · ⲁⲩⲱ ⲙⲁⲩϣⲉⲙⲁϩⲧⲉ ⲙ̅ⲙⲟⲟⲩ · ⲟⲩⲁ ⲇⲉ ⲛⲁϯ ϩⲓⲱⲱϥʼ ⲙ̅ⲡⲓⲟⲩⲟⲉⲓⲛ ϩⲙ̅ ⲡⲙⲩⲥⲧⲏⲣⲓⲟⲛ ϩⲙ̅ ⲡϩⲱⲧⲣ̅
+
+**Greek.** οἱ ἐνδυσάμενοι τὸ τέλειον φῶς, οὐχ ὁρῶσιν αὐτοὺς αἱ δυνάμεις, καὶ οὐ δύνανται κρατῆσαι αὐτούς· ἐνδύσεται δέ τις τοῦτο τὸ φῶς ἐν τῷ μυστηρίῳ, ἐν τῇ συζυγίᾳ.
+
+**English.** Those who have put on the perfect light, the powers do not see them and cannot seize them. One will put on this light in the mystery, in the yoking.
+
+- ϩⲱⲧⲣ̄ as a noun, "yoking", is συζυγία, with the verb συζεύγνυμι (unit 20). ⲁⲙⲁϩⲧⲉ is κρατέω (unit 46).
+- A woman clothed with the sun (Rev 12:1) is in relation.
+
+### 63 · ll. 667–680
+
+**Coptic.** ⲛⲉ ⲙʼⲡⲉⲧʼⲥϩⲓⲙⲉ ⲡⲱⲣϫ ⲉⲫⲟⲟⲩⲧ ⲛⲉⲥⲛⲁⲙⲟⲩ ⲁⲛ ⲡⲉ ⲙⲛ̅ ⲫⲟⲟⲩⲧʼ · ⲡⲉϥⲡⲱⲣϫ ⲛ̅ⲧⲁϥʼϣⲱⲡⲉ ⲛ̅ⲁⲣⲭⲏ ⲙ̅ⲡⲙⲟⲩ · ⲇⲓⲁ ⲧⲟⲩⲧⲟ ⲁⲡⲉⲭ<ⲣⲥ> ⲉⲓ ϫⲉⲕⲁⲁⲥ ⲡⲡⲱⲣϫ ⲛ̅ⲧⲁϩϣⲱⲡⲉ ϫⲓⲛʼ ϣⲟⲣⲡʼ ⲉϥⲛⲁⲥⲉϩⲱϥ ⲉⲣⲁⲧϥʼ ⲡⲁⲗⲓⲛʼ ⲛ̅ϥϩⲟⲧⲣⲟⲩ ⲙ̅ⲡⲥⲛⲁⲩ ⲁⲩⲱ ⲛⲉⲛⲧⲁϩⲙⲟⲩ ϩⲙ̅ ⲡⲡⲱⲣϫʼ ⲉϥⲛⲁϯ ⲛⲁⲩ ⲛ̅ⲛⲟⲩⲱⲛϩ ⲛ̅ϥϩⲟⲧⲣⲟⲩ · ϣⲁⲣⲉ ⲧⲥϩⲓⲙⲉ ⲇⲉ ϩⲱⲧⲣ̅ ⲁⲡⲉⲥϩⲁⲉⲓ ϩⲣⲁⲓ̈ ϩⲙ ⲡⲡⲁⲥⲧⲟⲥ ⲛⲉⲛⲧⲁϩⲱⲧⲣ̅ ⲇⲉ ϩⲙ̅ ⲡⲡⲁⲥⲧⲟⲥ ⲟⲩⲕⲉⲧⲓ ⲥⲉⲛⲁⲡⲱⲣϫʼ · ⲇⲓⲁ ⲧⲟⲩⲧⲟ ⲁⲉⲩϩⲁ ⲡⲱⲣϫʼ ⲁⲁⲇⲁⲙ ϫⲉ ⲛ̅ⲧⲁⲥϩⲱⲧⲣ̅ ⲉⲣⲟϥʼ ⲁⲛ ϩⲙ̅ ⲡⲡⲁⲥ̣[ⲧⲟ]ⲥ
+
+**Greek.** εἰ μὴ ἐχωρίσθη ἡ γυνὴ ἀπὸ τοῦ ἄρσενος, οὐκ ἂν ἀπέθνῃσκε μετὰ τοῦ ἄρσενος. ὁ χωρισμὸς αὐτοῦ ἐγένετο ἀρχὴ τοῦ θανάτου. διὰ τοῦτο ἦλθεν ὁ Χριστός, ἵνα τὸν χωρισμὸν τὸν γενόμενον ἀπ’ ἀρχῆς ἀνορθώσῃ, καὶ πάλιν συζεύξῃ τοὺς δύο, καὶ τοῖς ἀποθανοῦσιν ἐν τῷ χωρισμῷ δῷ ζωὴν καὶ συζεύξῃ αὐτούς. ἡ δὲ γυνὴ συζεύγνυται τῷ ἀνδρὶ αὐτῆς ἐν τῷ παστῷ· οἱ δὲ συζευχθέντες ἐν τῷ παστῷ οὐκέτι χωρισθήσονται. διὰ τοῦτο ἡ Εὕα ἐχωρίσθη ἀπὸ τοῦ Ἀδάμ, ὅτι οὐ συνεζεύχθη αὐτῷ ἐν τῷ παστῷ.
+
+**English.** If the woman had not parted from the male, she would not die with the male. His parting became the beginning of death. For this reason the Christ came: to set right the parting that was from the beginning, and again to yoke the two; and to give life to those who died in the parting, and yoke them. And the woman is yoked to her husband in the bridal bed; and those yoked in the bridal bed will no longer be parted. For this reason Eve parted from Adam: it was not in the bridal bed that she was yoked to him.
+
+- ⲥⲉϩ- ⲉⲣⲁⲧ⸗ "set right, set upright" is ἀνορθόω, by rule R, the eastern word (ἀνορθώσατε, Heb 12:12); as at unit 67.
+- ϩⲁⲓ "husband" is ἀνήρ, by rule R: the city prepared ὡς νύμφην κεκοσμημένην τῷ ἀνδρὶ αὐτῆς (Rev 21:2). ⲡⲱⲣϫ is χωρίζω, and its noun χωρισμός.
+- Those yoked will no longer be parted, as the pillar goes out no more (Rev 3:12): in relation.
+
+### 64 · ll. 680–692
+
+**Coptic.** ⲧⲯⲩⲭⲏ ⲛ̅ⲁⲇⲁⲙʼ ⲛ̅ⲧⲁⲥϣⲱⲡⲉ ⲉ̣[ⲃ]ⲟⲗ ϩⲛ̅ⲛⲟⲩⲛⲓϥⲉ · ⲡⲉⲥϩⲱⲧⲣ̅ ⲡⲉ ⲡⲡ̣[ⲛ̅]ⲁ̣̅ · ⲡ̣[ⲉ]ⲛʼⲧⲁⲩⲧⲁⲁϥ ⲛⲁϥʼ ⲧⲉ ⲧⲉϥⲙⲁⲁⲩ̣ · ⲁⲩ[ϥⲓ] ⲛ̣̅ⲧⲉϥⲯⲩⲭⲏ ⲁⲩϯ ⲛⲁϥʼ ⲛ̅ⲛⲟⲩ[ⲡ<ⲛⲁ> ⲉ]ⲡⲉⲥⲙⲁ · ⲉⲡⲉⲓ ⲛ̅ⲧ̣ⲁⲣⲉϥʼⲡϩⲱⲧⲣ̣̅ [ⲁϥϫ]ⲱ̣ ⲛ̅ϩⲛ̅ϣⲁϫⲉ ⲉⲩϫⲟⲥⲉʼ ⲁⲛⲇⲩⲛⲁ[ⲙⲓⲥ] · ⲁ̣ⲩⲣ̅ⲃⲁⲥⲕⲁⲛⲉ ⲉⲣⲟϥ [....]ⲣϫ [....ϩ]ⲱⲧⲣ̅ ⲙ̅ⲡⲛⲉⲩⲙⲁ[ⲧⲓⲕ..]ⲩ̣[.]ⲁ[.....]ⲕⲏ ⲧⲉⲑⲏⲡʼ ⲁⲩ[...........]ⲁ̣ⲉⲓϭⲉ ⲛ̅ϭⲓ ⲡⲉ[............]ⲟ̣ ⲛⲁⲩ ⲟⲩⲁⲁⲩ [........... ⲡ]ⲁ̣ⲥⲧⲟⲥ ϣⲓⲛⲁ [...........].ⲟⲩ
+
+**Greek.** ἡ ψυχὴ τοῦ Ἀδὰμ ἐγένετο ἐκ πνοῆς· ἡ σύζυγος αὐτῆς τὸ πνεῦμά ἐστιν· τὸ δοθὲν αὐτῷ ἡ μήτηρ αὐτοῦ ἐστιν. [ἦραν] τὴν ψυχὴν αὐτοῦ καὶ ἔδωκαν αὐτῷ [πνεῦμα] ἀντ’ αὐτῆς. ἐπεὶ ὅτε συνεζεύχθη, [ἐλάλησε] λόγους ὑψηλοτέρους τῶν δυνάμεων, ἐβάσκαναν αὐτῷ· ⟦ἐχώρισαν αὐτὸν ἀπὸ⟧ [τῆς συζυγίας] τῆς πνευματικῆς ⟦καὶ τῆς κοινωνίας⟧ τῆς κρυπτῆς. ⟦ὠργίσθησαν αἱ δυνάμεις, καὶ ἐζήτησαν καιρὸν ἵνα ποιήσωσιν⟧ ἑαυταῖς μόναις παστόν, ἵνα ⟦μιάνωσιν αὐτόν⟧.
+
+**English.** Adam's soul came to be from a breath. Its consort is the spirit; what was given him is his mother. [They took away] his soul, and gave him [a spirit] in its place. Since, when he was yoked, [he spoke] words higher than the powers, they envied him. ⟦They parted him from⟧ the spiritual [consort], ⟦and from⟧ the hidden ⟦union⟧. ⟦The powers were enraged, and sought a time to make⟧ a bridal bed for themselves alone, so that ⟦they might defile him⟧.
+
+- ⲛⲓϥⲉ "breath" is πνοή (unit 37); πνοὴν ζωῆς (Gen 2:7 LXX) is a check. ⲃⲁⲥⲕⲁⲛⲉ is the Coptic's own Greek word.
+- The second half of the unit is a run of gaps with scattered letters: ]ⲣϫ, ]ⲱⲧⲣ̄ ⲙ̄ⲡⲛⲉⲩⲙⲁ[ⲧⲓⲕ…], ]ⲕⲏ ⲧⲉⲑⲏⲡ, ]ⲁⲉⲓϭⲉ ⲛ̄ϭⲓ ⲡⲉ[…], ⲛⲁⲩ ⲟⲩⲁⲁⲩ, ⲡ]ⲁⲥⲧⲟⲥ ϣⲓⲛⲁ. The fills restore the sense those words carry; they do not match letters.
+  - ⟦ἐχώρισαν αὐτὸν ἀπό⟧, F1 and F2: ]ⲣϫ as the end of ⲡⲱⲣϫ, "part", the parting of unit 63.
+  - ⟦καὶ τῆς κοινωνίας⟧, F2: the union of unit 45. The letters ]ⲕⲏ are unresolved.
+  - ⟦ὠργίσθησαν … καιρόν⟧, F3: the dragon's great wrath, knowing he has a short time, ὀλίγον καιρόν (Rev 12:12, 17).
+  - ⟦ἵνα ποιήσωσιν … μιάνωσιν αὐτόν⟧, F2: the bridal bed kept from beasts and slaves (unit 59), and the defilers of the one alone (unit 46).
+- Relation: it was given him to give breath to the image of the beast, that the image should speak (Rev 13:15). Adam's soul from a breath, and his words higher than the powers.
+
+### 65 · ll. 692–698
+
+**Coptic.** ⲁⲓⲥ̅ ϭⲱⲗⲡʼ [ⲉⲃⲟⲗ.....ⲡⲉⲓⲟ]ⲣⲇⲁⲛⲏⲥ ⲡⲡⲗⲏ[ⲣⲱⲙⲁ ⲛ̅ⲧ<ⲙⲛⲧ>ⲉ]ⲣ̣ⲟ ⲛⲙ̅ⲡⲏⲩⲉ · ⲡⲉⲛ[ⲧⲁⲩϫⲡⲟϥ ϩ]ⲁ ⲧⲉϩⲏ ⲙ̅ⲡⲧⲏⲣϥ ⲡⲁʼⲗⲓⲛ ⲁⲩϫⲡⲟϥʼ · ⲡ[ⲉⲛⲧⲁ]ⲩ̣ⲧ̣[ⲟ]ϩ̣ⲥϥ̅ ⲛ̅ϣⲟⲣ̣[ⲡ] ⲡⲁⲗⲓⲛ ⲁⲩⲧⲟϩⲥϥ̅ · ⲡ[ⲉⲛ]ʼⲧⲁⲩⲥⲟⲧϥ̅ ⲡⲁⲗⲓⲛ ⲁϥⲥⲱⲧⲉ
+
+**Greek.** Ἰησοῦς ἀπεκάλυψεν ⟦ἐπὶ τοῦ⟧ Ἰορδάνου τὸ πλήρωμα [τῆς βασιλείας] τῶν οὐρανῶν. ὁ [γεννηθεὶς] πρὸ τοῦ παντὸς πάλιν ἐγεννήθη· ὁ χρισθεὶς τὸ πρῶτον πάλιν ἐχρίσθη· ὁ λυτρωθεὶς πάλιν ἐλυτρώσατο.
+
+**English.** Jesus revealed ⟦at the⟧ Jordan the fullness [of the kingdom] of the heavens. The one [begotten] before the all was begotten again; the one anointed first was anointed again; the one redeemed redeemed in turn.
+
+- ϭⲱⲗⲡ ⲉⲃⲟⲗ "uncover, reveal" is ἀποκαλύπτω, by rule R: Ἀποκάλυψις Ἰησοῦ Χριστοῦ (Rev 1:1), the book's first word. As at unit 66.
+- ⟦ἐπὶ τοῦ⟧, F1: the five letters before ⲡⲓⲟ]ⲣⲇⲁⲛⲏⲥ, read as ϩⲓϫⲛ̄.
+- ϩⲁ ⲧⲉϩⲏ with a noun is πρό, with a verb πρίν (unit 42). πρὸ πάντων (Col 1:17) is a check.
+
+### 66 · ll. 698–711
+
+**Coptic.** ⲉϣϫⲉ ϣϣⲉ ⲉϫⲱ ⲛ̅ⲟⲩⲙⲩⲥⲧⲏⲣⲓⲟⲛ · ⲁⲡⲉⲓⲱⲧʼ ⲙ̅ⲡⲧⲏⲣϥʼ ϩⲱⲧⲣ̅ ⲁⲧʼⲡⲁⲣⲑⲉⲛⲟⲥ ⲛ̅ⲧⲁϩⲉⲓ ⲁⲡⲓⲧⲛ̅ · ⲁⲩⲱ ⲁⲩⲕⲱⲧʼ ⲣ̅ ⲟⲩⲟⲉⲓⲛʼ · ⲉⲣⲟϥʼ ⲙ̅ⲫⲟⲟⲩ ⲉⲧⲙ̅ⲙⲁⲩ · ⲁϥϭⲱⲗⲡʼ ⲉⲃⲟⲗ ⲙ̅ⲡⲛⲟϭ ⲙ̅ⲡⲁⲥⲧⲟⲥ ⲉⲧⲃⲉ ⲡⲁⲉⲓ ⲡⲉϥⲥⲱⲙⲁ ⲛ̅ⲧⲁϥϣⲱⲡⲉ ⲙ̅ⲫⲟⲟⲩ ⲉⲧⲙ̅ⲙⲁⲩ · ⲁϥⲉⲓ ⲉⲃⲟⲗ ϩⲙ ⲡⲡⲁⲥⲧⲟⲥ ⲛ̅ⲑⲉ ⲙ̅ⲡⲉⲛʼⲧⲁϩϣⲱⲡⲉ ⲉⲃⲟⲗ ϩⲙ̅ ⲡⲛⲩⲙⲫⲓⲟⲥ ⲙⲛ̅ ⲧⲛⲩⲙⲫⲏ · ⲧⲁʼⲉⲓ ⲧⲉ ⲑⲉ ⲁ<ⲓⲥ> ⲧⲉϩⲟ ⲙ̅ⲡⲧⲏⲣϥʼ ⲉⲣⲁⲧϥʼ ϩⲣⲁⲓ̈ ⲛ̅ϩⲏⲧϥʼ ⲉⲃⲟⲗ ϩⲓⲧⲛ̅ ⲛⲁⲉⲓ · ⲁⲩⲱʼ ϣϣⲉ ⲉⲧⲣⲉ ⲡⲟⲩⲁ ⲡⲟⲩⲁ ⲛⲙ̅ⲙⲁⲑⲏⲧⲏⲥ ⲙⲟⲟϣⲉ ⲉϩⲟⲩⲛʼ ⲉⲧⲉϥʼⲁⲛⲁⲡⲁⲩⲥⲓⲥ
+
+**Greek.** εἰ πρέπει εἰπεῖν μυστήριον· ὁ πατὴρ τοῦ παντὸς συνεζεύχθη τῇ παρθένῳ τῇ καταβάσῃ, καὶ πῦρ ἔλαμψεν αὐτῷ ἐν ἐκείνῃ τῇ ἡμέρᾳ. ἀπεκάλυψε τὸν μέγαν παστόν· διὰ τοῦτο τὸ σῶμα αὐτοῦ, τὸ γενόμενον ἐν ἐκείνῃ τῇ ἡμέρᾳ, ἐξῆλθεν ἐκ τοῦ παστοῦ ὡς ὁ γενόμενος ἐκ τοῦ νυμφίου καὶ τῆς νύμφης. οὕτως Ἰησοῦς ἔστησε τὸ πᾶν ἐν αὐτῷ διὰ τούτων· καὶ πρέπει ἕκαστον τῶν μαθητῶν περιπατεῖν εἰς τὴν ἀνάπαυσιν αὐτοῦ.
+
+**English.** If it is fitting to tell a mystery: the Father of the all was yoked to the virgin who came down, and a fire shone for him on that day. He revealed the great bridal bed; for this reason his body, which came to be on that day, came out of the bridal bed as one who came to be from the bridegroom and the bride. So Jesus set up the all in it, through these; and it is fitting for each of the disciples to walk into his rest.
+
+- The virgin who came down: the holy city καταβαίνουσαν ἐκ τοῦ οὐρανοῦ … ἡτοιμασμένην ὡς νύμφην (Rev 21:2), in relation. ὡς νυμφίος ἐκπορευόμενος ἐκ παστοῦ αὐτοῦ (Ps 18:6 LXX) is a check.
+- Into his rest: εἰσελθεῖν εἰς τὴν κατάπαυσιν αὐτοῦ (Heb 4:1–11), an eastern relation. The Coptic's own word is ἀνάπαυσις, kept.
+- ⲧⲁϩⲟ ⲉⲣⲁⲧ⸗ "set up" is ἵστημι, the causative of ⲁϩⲉⲣⲁⲧ⸗ (unit 29).
+
+### 67 · ll. 711–717
+
+**Coptic.** ⲁⲁⲇⲁⲙʼ ϣⲱⲡⲉ ⲉⲃⲟⲗ ϩⲛ̅ ⲡⲁⲣⲑⲉⲛⲟⲥ ⲥⲛ̅ⲧⲉ ⲉⲃⲟⲗ ϩⲙ̅ ⲡ<ⲡⲛⲁ> ⲁⲩⲱ ⲉⲃⲟⲗʼ ϩⲙ̅ ⲡⲕⲁϩ ⲙ̅ⲡⲁⲣⲑⲉⲛⲟⲥ · ⲉⲧⲃⲉ ⲡⲁⲉⲓ ⲁⲩϫⲡⲉ ⲡⲉ<ⲭⲥ> ⲉⲃⲟⲗ ϩⲛ̅ ⲟⲩⲡⲁⲣⲑⲉⲛⲟⲥ ϫⲉⲕⲁⲁⲥ ⲡⲉⲥⲗⲟⲟⲧⲉ ⲛ̅ⲧⲁϩϣⲱⲡⲉ ϩⲛ̅ ⲧⲉϩⲟⲩⲉⲓⲧⲉ ⲉϥⲛⲁ̣[ⲥ]ⲉ̣ϩⲱϥ ⲉⲣⲁⲧϥʼ
+
+**Greek.** ὁ Ἀδὰμ ἐγένετο ἐκ δύο παρθένων, ἐκ τοῦ πνεύματος καὶ ἐκ τῆς γῆς τῆς παρθένου. διὰ τοῦτο ἐγεννήθη ὁ Χριστὸς ἐκ παρθένου, ἵνα τὸ σκάνδαλον τὸ γενόμενον ἐν ἀρχῇ ἀνορθώσῃ.
+
+**English.** Adam came to be from two virgins: from the spirit, and from the virgin earth. For this reason the Christ was begotten of a virgin, to set right the stumbling that came to be in the beginning.
+
+- ⲥⲗⲟⲟⲧⲉ "stumbling" is σκάνδαλον, by rule R (βαλεῖν σκάνδαλον, Rev 2:14, Pergamum). ϩⲛ̄ ⲧⲉϩⲟⲩⲉⲓⲧⲉ is ἐν ἀρχῇ, the Sahidic of Gen 1:1, a check.
+
+### 68 · ll. 717–734
+
+**Coptic.** ⲟⲩⲛ̅ ϣⲏⲛʼ ⲥⲛⲁⲩ̣ ⲣ̣ⲏ̣ⲧ [ϩ]ⲙ̣̅ ⲡⲡⲁⲣⲁⲇⲓⲥⲟⲥ · ⲡⲟⲩⲁ ϫⲡⲉ ⲑ̣[ⲏⲣⲓⲟⲛ] · ⲡⲟⲩⲁ ϫⲡⲉ ⲣⲱⲙⲉ · ⲁⲁⲇⲁⲙʼ ⲟ[ⲩⲱⲙ] ⲉ̣ⲃⲟⲗ ϩⲙ̅ ⲡϣⲏⲛ ⲛ̅ⲧⲁϩϫⲡⲉ ⲑⲏⲣʼⲓ[ⲟⲛ · ⲁϥϣ]ⲱⲡⲉ ⲛ̅ⲑⲏⲣⲓⲟⲛ ⲁϥϫⲡⲉ ⲑⲏ[ⲣⲓⲟⲛ · ⲉ]ⲧⲃⲉ ⲡⲁⲓ̈ ⲥⲉⲣ̅ⲥⲉⲃⲉⲥⲑⲉ ⲁⲛⲑ̣[ⲏⲣⲓⲟⲛ ⲛ̅ϭ]ⲓ̣ ⲛ̅ϣ̣ⲏ̣ⲣ̣ⲉ̣ ⲛ̅ⲁⲇⲁⲙ · ⲡϣⲏ[ⲛ ...........] ⲕⲁⲣⲡⲟⲥ ⲡⲉ ⲡ̣[............] ⲡⲁⲉⲓ ⲁⲩⲁϣ̣[ⲁⲉⲓ............] ⲟⲩⲱⲙʼ ⲙ̅ⲡ[..............] ⲕⲁⲣⲡⲟⲥ ⲙ̅ⲡ̣[..............] ϫⲡⲟ ⲛ̅ⲣ̅ⲣⲱⲙⲉ̣ [............] ⲱⲧʼ ⲙ̅ⲡⲣⲱⲙⲉ ⲛ̣̅[...........] ⲡⲛⲟⲩⲧⲉ ⲧⲁⲙⲉⲓⲉ ⲡⲣⲱ̣[ⲙⲉ...ⲣ̅ⲣⲱ] ⲙⲉ ⲧⲁⲙⲉⲓ̣ⲉ̣ ⲡ[ⲛ]ⲟⲩ[ⲧ]ⲉ · ⲧⲁⲉⲓ ⲧⲉ ⲑⲉ ϩⲙ̅ ⲡⲕⲟⲥⲙⲟⲥ ⲉⲛⲣⲱ̣[ⲙ]ⲉ̣ ⲧⲁⲙⲓⲉ ⲛⲟⲩⲧⲉ ⲁⲩⲱ ⲥⲉⲟⲩⲱϣⲧʼ ⲛ̅ⲛⲟ̣ⲩⲧⲁⲙⲓⲟ · ⲛⲉ ϣϣⲉ ⲉⲧⲣⲉ ⲛ̅ⲛⲟⲩⲧⲉ ⲟⲩⲱϣⲧʼ ⲛ̅ⲣ̅ⲣⲱⲙⲉ
+
+**Greek.** δύο ξύλα φύεται ἐν τῷ παραδείσῳ· τὸ ἓν γεννᾷ [θηρία], τὸ ἓν γεννᾷ ἀνθρώπους. ὁ Ἀδὰμ [ἔφαγεν] ἐκ τοῦ ξύλου τοῦ γεννήσαντος θηρία· [ἐγένετο] θηρίον καὶ ἐγέννησε θηρία. διὰ τοῦτο σέβονται τὰ [θηρία] οἱ υἱοὶ τοῦ Ἀδάμ. τὸ ξύλον ⟦οὗ ὁ⟧ καρπὸς ⟦τὰ θηρία⟧ ἐστίν, ⟦ἐκ⟧ τούτου ἐπληθύνθησαν ⟦οἱ σεβόμενοι αὐτά⟧. ⟦εἰ δὲ ἔφαγεν ὁ Ἀδὰμ⟧ ⟦τὸν καρπὸν τοῦ ἄλλου ξύλου, τὸν⟧ καρπὸν ⟦τοῦ ξύλου τῆς ζωῆς, τοῦ⟧ γεννῶντος ἀνθρώπους, ⟦οἱ θεοὶ ἂν προσεκύνουν⟧ τὸν ἄνθρωπον. ⟦ἐν ἀρχῇ⟧ ὁ θεὸς ἐποίησε τὸν ἄνθρωπον· ⟦νῦν δὲ οἱ⟧ ἄνθρωποι ποιοῦσι τὸν θεόν. οὕτως ἐστὶν ἐν τῷ κόσμῳ· οἱ ἄνθρωποι ποιοῦσι θεοὺς καὶ προσκυνοῦσι τὰ ποιήματα αὐτῶν. ἔπρεπε τοὺς θεοὺς προσκυνεῖν τοὺς ἀνθρώπους.
+
+**English.** Two trees grow in paradise. One bears [beasts]; the other bears humans. Adam [ate] from the tree that bore beasts: [he became] a beast and begot beasts. For this reason the children of Adam worship the [beasts]. The tree ⟦whose⟧ fruit is ⟦the beasts⟧: ⟦from⟧ it ⟦those who worship them⟧ multiplied. ⟦But if Adam had eaten⟧ ⟦the fruit of the other tree, the⟧ fruit ⟦of the tree of life, which⟧ bears humans, ⟦the gods would worship⟧ the human. ⟦In the beginning⟧ God made the human; ⟦but now⟧ humans make God. So it is in the world: humans make gods and worship what they have made. It would be fitting for the gods to worship humans.
+
+- ⲧⲁⲙⲓⲟ is ποιέω, God's making and the human's, as unit 1's note said; its noun is ποίημα. ἐποίησεν ὁ θεὸς τὸν ἄνθρωπον (Gen 1:27 LXX) is a check.
+- ϣⲏⲛ "tree" is ξύλον throughout, by rule R and as in the Greek Thomas 19 (πέντε ξύλα ἐν τῷ παραδείσῳ): ἐκ τοῦ ξύλου τῆς ζωῆς, ὅ ἐστιν ἐν τῷ παραδείσῳ τοῦ θεοῦ (Rev 2:7, Ephesus); the tree of life and its fruit (22:2). That is the F3 warrant for the fill ⟦τοῦ ξύλου τῆς ζωῆς⟧.
+- ⲟⲩⲱϣⲧ "worship" is προσκυνέω, by rule R, Philadelphia's promise: ἥξουσιν καὶ προσκυνήσουσιν ἐνώπιον τῶν ποδῶν σου (Rev 3:9). The unit ends there: the gods should worship the human. And the children of Adam worship beasts, as the earth worships the beast and its image (προσεκύνησαν τῷ θηρίῳ, 13:4, 8, 12, 15). ⲣ̄ⲥⲉⲃⲉⲥⲑⲉ is the Coptic's own σέβομαι, kept apart.
+- The fills in the middle of the unit follow its own two trees (F1). ⟦οἱ θεοὶ ἂν προσεκύνουν⟧ reads ]ⲱⲧ ⲙ̄ⲡⲣⲱⲙⲉ as the end of ⲟⲩⲱϣ]ⲧ, "worship the human", the unit's own last sentence. The letters of the run before it are not matched.
+- ⲣⲏⲧ "grow" is φύω.
+
+### 69 · ll. 734–747
+
+**Coptic.** ⲛ̅ⲑⲉ ⲉⲥϣⲟⲟⲡʼ ⲙ̅ⲙⲟⲥ ⲛ̅ϭⲓ ⲧⲁⲗⲏⲑⲉⲓⲁ ⲛ̅ⲛ̅ϩⲃⲏⲩⲉ ⲙ̅ⲡⲣⲱⲙⲉ ϣⲁⲩϣⲱⲡⲉ ⲉⲃⲟⲗ ϩⲛ̅ ⲧⲉϥʼⲇⲩⲛⲁⲙⲓⲥ ⲉⲧⲃⲉ ⲡⲁⲉⲓ ⲥⲉⲙⲟⲩⲧⲉ ⲉⲣⲟⲟⲩ ϫⲉ ⲛ̅ⲇⲩⲛⲁⲙⲓⲥ · ⲛⲉϥϩⲃⲏⲩⲉ ⲛⲉ ⲛⲉϥʼϣⲏⲣⲉ · ⲛ̅ⲧⲁⲩϣⲱⲡⲉ ⲉⲃⲟⲗ ϩⲛ̅ ⲟⲩⲁⲛⲁⲡⲁⲩⲥⲓⲥ · ⲉⲧⲃⲉ ⲡⲁⲉⲓ ⲧⲉϥⲇⲩⲛⲁⲙⲓⲥ ⲣ̅ⲡⲟⲗⲓⲧⲉⲩⲉⲥⲑⲉ ϩⲣⲁⲓ̈ ϩⲛ̅ ⲛⲉϥϩⲃⲏⲩⲉ · ⲉⲧⲁⲛⲁⲡⲁⲩⲥⲓⲥ ⲇⲉ ⲟⲩⲟⲛϩ ⲉⲃⲟⲗ ϩⲣⲁⲓ̈ ϩⲛ̅ ⲛ̅ϣⲏⲣⲉ · ⲁⲩⲱʼ ⲕⲛⲁϩⲉ ⲉⲡⲁⲉⲓʼ ⲉϥϫⲱⲧⲉ ϣⲁ ϩⲁⲓ̈ ⲉⲑⲓⲕⲱⲛ ⲁⲩⲱ ⲡⲁⲉⲓ ⲡⲉ ⲡⲣⲱⲙⲉ ⲛ̅ϩⲓⲕⲟⲛⲓⲕⲟⲥ ⲉϥⲉⲓⲣⲉ ⲛ̅ⲛⲉϥϩⲃⲏⲩⲉ ⲉⲃⲟⲗ ϩⲛ̅ ⲧⲉϥϭⲟⲙʼ ⲉⲃⲟⲗ ⲇⲉ ϩⲛ̅ ⲁⲛⲁⲡⲁⲩⲥⲓⲥ ⲉϥϫⲡⲟ ⲛ̅ⲛⲉϥʼϣⲏⲣⲉ
+
+**Greek.** ὡς ἔχει ἡ ἀλήθεια, τὰ ἔργα τοῦ ἀνθρώπου ἐκ τῆς δυνάμεως αὐτοῦ γίνονται· διὰ τοῦτο καλοῦσιν αὐτὰ δυνάμεις. τὰ ἔργα αὐτοῦ οἱ υἱοὶ αὐτοῦ εἰσιν, οἱ γενόμενοι ἐξ ἀναπαύσεως. διὰ τοῦτο ἡ δύναμις αὐτοῦ πολιτεύεται ἐν τοῖς ἔργοις αὐτοῦ, ἡ δὲ ἀνάπαυσις φανερά ἐστιν ἐν τοῖς υἱοῖς. καὶ εὑρήσεις τοῦτο διῆκον ἕως τῆς εἰκόνος· καὶ οὗτός ἐστιν ὁ ἄνθρωπος ὁ εἰκονικός, ποιῶν τὰ ἔργα αὐτοῦ ἐκ τῆς δυνάμεως αὐτοῦ, ἐκ δὲ ἀναπαύσεως γεννῶν τοὺς υἱοὺς αὐτοῦ.
+
+**English.** As the truth is, the works of the human come from the human's power; for this reason they are called powers. The works are the human's children, who came to be from a rest. For this reason the human's power dwells in the works, and the rest is manifest in the children. And you will find this reaching through to the image: this is the human of the image, doing the works from power, and begetting the children from rest.
+
+- ϣⲏⲣⲉ is υἱός throughout (units 2, 21, 25, 70); the English gives "children" where the Greek plural is general. ϭⲟⲙ and the Coptic's loan ⲇⲩⲛⲁⲙⲓⲥ are both δύναμις, as the unit sets them side by side.
+- ϫⲱⲧⲉ "pass through" is διήκω. ⲡⲟⲗⲓⲧⲉⲩⲉⲥⲑⲁⲓ, ⲁⲛⲁⲡⲁⲩⲥⲓⲥ, ϩⲓⲕⲟⲛⲓⲕⲟⲥ are the Coptic's own Greek words.
+
+### 70 · ll. 747–759
+
+**Coptic.** ϩⲙ̅ ⲡⲉⲉⲓⲕⲟⲥⲙⲟⲥ ⲛ̅ϩⲙ<ϩⲁⲗ> ⲣ̅ϩⲩⲡⲏⲣⲉⲧⲉⲓ ⲛ̅ⲉⲗⲉⲩⲑⲉⲣⲟⲥ · ϩⲛ̅ ⲧⲙⲛ̅ⲧⲉⲣⲟ ⲛⲙ̅ⲡ̣ⲏⲩⲉ ⲛⲉⲗⲉⲩⲑⲉⲣⲟⲥ ⲛⲁⲣ̅ⲇⲓⲁⲕⲟⲛ[ⲉⲓ] ⲛ̅ⲛ̅ϩⲙ̅<ϩⲁⲗ> · ⲛ̅ⲛ̅ϣⲏⲣⲉ ⲙ̅ⲡⲛⲩⲙⲫ[ⲱ]ⲛ̣ ⲛ̣[ⲁ]ⲣ̅ⲇⲓⲁⲕⲟⲛⲉⲓ ⲛ̅ⲛ̅ϣⲏⲣⲉ ⲙ̅ⲡⲅⲁ[ⲙⲟⲥ · ⲛ̅]ϣⲏⲣⲉ ⲙ̅ⲡⲛⲩⲙʼⲫⲱⲛ ⲟⲩⲣⲁⲛ ⲟⲩ̣[ⲱⲧ ⲡⲉ]ⲧⲉ ⲟⲩⲛⲧⲁⲩϥʼ ⲧⲁⲛⲁⲡⲁⲩⲥⲓⲥʼ · ⲉ[ⲩϩⲓ ⲛ]ⲟⲩⲉⲣⲏⲩ ⲥⲉⲣ̅ⲭⲣⲉⲓⲁ ⲁⲛ ⲛ̣̅ϫ̣ⲓ̣ ϩ̣ⲣ̅ⲃ̣[ʼ ⲉⲩⲛ̅ⲧⲁⲩ] ⲧⲉⲑⲉⲱⲣⲉⲓⲁ ⲙ̅ⲙⲁⲩ [....]ⲫ̣[.....]ⲑ̣ⲏⲥⲓⲥ · ϩⲛ̅ϩⲟⲩⲟ ⲛⲉ [............]ⲥⲓⲁ ϩⲛ̅ ⲛⲉⲧϩⲛ̅ ⲡʼ[...........]ⲛ̅ ⲛⲉⲟⲟⲩ ⲛ̅ⲛⲉ[...........]ⲉ̣ ⲙ̅ⲙⲟⲟⲩ ⲁⲛ
+
+**Greek.** ἐν τούτῳ τῷ κόσμῳ οἱ δοῦλοι ὑπηρετοῦσι τοῖς ἐλευθέροις· ἐν τῇ βασιλείᾳ τῶν οὐρανῶν οἱ ἐλεύθεροι διακονήσουσι τοῖς δούλοις· οἱ υἱοὶ τοῦ νυμφῶνος διακονήσουσι τοῖς υἱοῖς τοῦ γάμου. τῶν υἱῶν τοῦ νυμφῶνος ὄνομα ἕν [ἐστιν], ἡ ἀνάπαυσις. [ὁμοῦ] ὄντες οὐ χρείαν ἔχουσι λαβεῖν ὁμοίωμα, [ἔχοντες] τὴν θεωρίαν ⟦τοῦ προσώπου αὐτοῦ ὑπὲρ τὴν⟧ αἴσθησιν. ὑπερέχουσιν, ⟦καὶ ἔχουσιν ἐξουσίαν⟧ ἐν τοῖς ἐν ⟦τῷ κόσμῳ· ὑπὲρ⟧ τὰς δόξας τῶν ⟦ἐθνῶν εἰσιν, καὶ οὐ χρείαν ἔχουσιν⟧ αὐτῶν.
+
+**English.** In this world the slaves serve the free. In the kingdom of the heavens the free will minister to the slaves: the sons of the bridal chamber will minister to the sons of the marriage. The sons of the bridal chamber have one name, the rest. Being [together], they have no need to take a likeness, [since they have] the contemplation ⟦of his face, above⟧ perception. They are greater, ⟦and have authority⟧ over those in ⟦the world; they are above⟧ the glories of the ⟦nations, and have no need⟧ of them.
+
+- ⲭⲣⲉⲓⲁ is the Coptic's own Greek word: οὐκ ἔχουσιν χρείαν φωτὸς λύχνου, and the city has no need of the sun (Rev 22:5; 21:23). This is the F3 warrant for the last fill.
+- ⟦τοῦ προσώπου αὐτοῦ ὑπὲρ τὴν⟧, F3: the trace ϥ before ]ⲑⲏⲥⲓⲥ (αἴσθησις), read as "his face": ὄψονται τὸ πρόσωπον αὐτοῦ (Rev 22:4).
+- ⟦καὶ ἔχουσιν ἐξουσίαν⟧, F3: the letters ]ⲥⲓⲁ read as ⲉⲝⲟⲩ]ⲥⲓⲁ; δώσω αὐτῷ ἐξουσίαν ἐπὶ τῶν ἐθνῶν (Rev 2:26, Thyatira).
+- ⟦ἐθνῶν⟧, F3: ⲛ̄ⲛⲉ[…] after ⲛⲉⲟⲟⲩ, "the glories of the nations": τὴν δόξαν καὶ τὴν τιμὴν τῶν ἐθνῶν (Rev 21:24, 26). The letters before ⲙ̄ⲙⲟⲟⲩ ⲁⲛ are unresolved.
+- ϩⲣ̄ⲃ "likeness" is ὁμοίωμα, apart from the Coptic's loan ⲙⲟⲣⲫⲏ (unit 51). ⲣ̄ϩⲩⲡⲏⲣⲉⲧⲉⲓ and ⲣ̄ⲇⲓⲁⲕⲟⲛⲉⲓ are the Coptic's own Greek verbs, kept apart; ⲑⲉⲱⲣⲉⲓⲁ is its own word too. The slave and the free of unit 2 return. His servants will serve him (Rev 22:3): in relation.
