@@ -15,7 +15,7 @@ shutil.copyfile(src, out / src.name)
 t = src.read_text(encoding="utf-8")
 t = re.sub(r"^# [^\n]*\n+", "", t, count=1)
 sys.path.insert(0, str(R / "scripts")); from md_lists import prepare
-body = markdown.markdown(prepare(t), extensions=["fenced_code", "tables", "sane_lists"])
+body = markdown.markdown(prepare(re.sub(r"(^[ \t]*(?:[-*+][ \t]+|\d+\.[ \t]+)?|\]:[ \t]+)#(?=\d)", r"\1\\#", t, flags=re.M)), extensions=["fenced_code", "tables", "sane_lists"])
 body = re.sub(r"<(/?)h3>", r"<\1h4>", body); body = re.sub(r"<(/?)h2>", r"<\1h3>", body); body = re.sub(r"<(/?)h1>", r"<\1h2>", body)
 body = body.replace("<table>", '<div class="tw"><table>').replace("</table>", "</table></div>")
 TITLE = "The New Testament Is Not a Christian Book: Fragmenting a Tradition"

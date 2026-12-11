@@ -50,7 +50,7 @@ else:
 (out / P["name"]).write_text(t, encoding="utf-8")
 sys.path.insert(0, str(R / "scripts")); from md_lists import prepare
 # A deposit number at the head of a line or a note ("#1839, …") is text, not a heading: escape the sign (2026-12-11).
-body = markdown.markdown(prepare(re.sub(r"(^|\]:[ \t]+)#(?=\d)", r"\1\\#", t, flags=re.M)), extensions=["fenced_code", "tables", "sane_lists", "footnotes"])
+body = markdown.markdown(prepare(re.sub(r"(^[ \t]*(?:[-*+][ \t]+|\d+\.[ \t]+)?|\]:[ \t]+)#(?=\d)", r"\1\\#", t, flags=re.M)), extensions=["fenced_code", "tables", "sane_lists", "footnotes"])
 body = re.sub(r"<(/?)h3>", r"<\1h4>", body); body = re.sub(r"<(/?)h2>", r"<\1h3>", body); body = re.sub(r"<(/?)h1>", r"<\1h2>", body)
 body = body.replace("<table>", '<div class="tw"><table>').replace("</table>", "</table></div>")
 body = re.sub(r'<img alt="([^"]*)" src="([^"]+)"\s*/?>', r'<img alt="\1" src="\2" loading="lazy" class="plate">', body)

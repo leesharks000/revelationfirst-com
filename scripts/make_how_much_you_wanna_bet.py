@@ -14,7 +14,7 @@ if t.startswith("---"):
     t = t.split("---", 2)[2].lstrip("\n")
 t = re.sub(r"^(# [^\n]*\n+)+", "", t, count=1)                 # the mint's title line and the body's own; the page sets its own h1
 t = re.sub(r"^\*\*SEVP-VAL-003 v1\.\d+ · [^\n]*\n+\*\*Rex Fraction · [^\n]*\n+", "", t, count=1)   # the version line and byline; the page sets its own
-body = markdown.markdown(t, extensions=["fenced_code", "tables", "sane_lists"])
+body = markdown.markdown(re.sub(r"(^[ \t]*(?:[-*+][ \t]+|\d+\.[ \t]+)?|\]:[ \t]+)#(?=\d)", r"\1\\#", t, flags=re.M), extensions=["fenced_code", "tables", "sane_lists"])
 body = body.replace('src="/data/attachments/', 'src="https://www.alexanarch.org/data/attachments/')   # the record's illustration, served from the archive (v1.1)
 body = re.sub(r"<(/?)h3>", r"<\1h4>", body); body = re.sub(r"<(/?)h2>", r"<\1h3>", body); body = re.sub(r"<(/?)h1>", r"<\1h2>", body)   # the page owns h1
 TITLE = "How Much You Wanna Bet? The Value of a Recovery, from Both Ends: Revelation First under the Valuation Protocol"

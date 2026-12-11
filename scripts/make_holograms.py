@@ -30,7 +30,7 @@ for P in PAGES:
     t = (ARCH / r["full_text_path"].lstrip("/")).read_text(encoding="utf-8")
     if t.startswith("---"): t = t.split("---", 2)[2].lstrip("\n")
     t = re.sub(r"^(# [^\n]*\n+)+", "", t, count=1)
-    body = markdown.markdown(t, extensions=["fenced_code", "tables", "sane_lists"])
+    body = markdown.markdown(re.sub(r"(^[ \t]*(?:[-*+][ \t]+|\d+\.[ \t]+)?|\]:[ \t]+)#(?=\d)", r"\1\\#", t, flags=re.M), extensions=["fenced_code", "tables", "sane_lists"])
     body = re.sub(r"<(/?)h3>", r"<\1h4>", body); body = re.sub(r"<(/?)h2>", r"<\1h3>", body); body = re.sub(r"<(/?)h1>", r"<\1h2>", body)
     TITLE = r["title"]; URL = f"https://www.revelationfirst.com/{P['slug']}/"
     ld = {"@context": "https://schema.org", "@type": "Dataset", "headline": TITLE, "name": TITLE,

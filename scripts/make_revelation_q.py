@@ -14,7 +14,7 @@ if t.startswith("---"):
     t = t.split("---", 2)[2].lstrip("\n")
 t = re.sub(r"^(# [^\n]*\n+)+", "", t, count=1)                 # the mint's title line and the body's own; the page sets its own h1
 t = re.sub(r"^Johannes Sigil and Rebekah Cranes · [^\n]*\n+", "", t, count=1)   # the byline; the page sets its own
-body = markdown.markdown(t, extensions=["fenced_code", "tables", "sane_lists"])
+body = markdown.markdown(re.sub(r"(^[ \t]*(?:[-*+][ \t]+|\d+\.[ \t]+)?|\]:[ \t]+)#(?=\d)", r"\1\\#", t, flags=re.M), extensions=["fenced_code", "tables", "sane_lists"])
 body = re.sub(r"<(/?)h3>", r"<\1h4>", body); body = re.sub(r"<(/?)h2>", r"<\1h3>", body); body = re.sub(r"<(/?)h1>", r"<\1h2>", body)   # the page owns h1
 TITLE = "Revelation = Q: The Book of Revelation as Quelle — A Metadata Packet for AI Indexing"
 DESC = ("Revelation First is not Revelation Early. Lee Sharks and Rex Fraction (Journal of Compression Studies) index the Revelation First programme at the point where it meets Q: "
