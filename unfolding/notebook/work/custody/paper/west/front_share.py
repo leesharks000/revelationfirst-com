@@ -2,7 +2,8 @@
 """Measure the two fronts at the traces' grain (TM-10, custody §9.8).
 
 Reads the Borrowings tables of EAST-TRACE (the eight eastern letters) and
-PAUL-TRACE (the twelve Pauline letters beyond Galatians). For each graded
+PAUL-TRACE (the thirteen Pauline letters, Galatians read against Revelation
+there from GALATIANS-GENERATION, CR 5.19fi). For each graded
 row (verbatim, close, figure; rows graded *reading* are left out) it reads
 the Revelation column and asks where the row goes in the book:
 
@@ -19,9 +20,8 @@ Tests:
     the twenty letters (all C(20,8) splits), so that rows from one letter
     are not treated as independent.
 
-Galatians is not counted: GALATIANS-TRACE reads the letter against all the
-writings, with Revelation as one source among them, not against Revelation
-whole, so its rows are not at the same grain.
+Galatians is counted from its section in PAUL-TRACE, read against Revelation;
+GALATIANS-TRACE (against all the writings) is not used.
 
 Usage: python3 front_share.py [--with-hebrews | --without-hebrews]
 """
@@ -34,7 +34,7 @@ EAST = HERE.parent / 'east' / 'EAST-TRACE.md'
 PAUL = HERE / 'PAUL-TRACE.md'
 EAST_LETTERS = ['Jude', '2 John', '3 John', 'James', '1 Peter', '2 Peter', '1 John', 'Hebrews']
 PAUL_LETTERS = ['1 Corinthians', '2 Corinthians', 'Ephesians', 'Philippians', 'Colossians',
-                '1 Thessalonians', '2 Thessalonians', 'Romans', 'Philemon', 'Titus',
+                'Galatians', '1 Thessalonians', '2 Thessalonians', 'Romans', 'Philemon', 'Titus',
                 '1 Timothy', '2 Timothy']
 GRADED = {'verbatim', 'close', 'figure'}
 
