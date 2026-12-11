@@ -1227,7 +1227,18 @@ By the criteria of E.1 nothing counts. Under this rule neither book shows a fold
 
 **E.5 The second sealed test, declared before its run.** The same units, tokens, statistics, window, null and criteria as E.1, with one change: only pairs whose two units stand at least a quarter of the book apart (Revelation 101 verses, Thomas 28 sayings) are kept. Runs of two and of three are both primary; both are reported. The change answers the first item of E.4 only; it does not admit the refrains or the reworded pairs.
 
-**E.6 Results of the second test.** Pending the run.
+**E.6 Results of the second test (run at 424fba7; ring-test-2.json).** By the criteria of E.1, nothing counts. Both books lean the way the reading found.
+
+| Book | k | pairs | S1 best axis | S1 count, p | S2 at the middle, p | S3 ρ, p |
+|---|---|---|---|---|---|---|
+| Revelation | 2 | 96 | 219 (13:8) | 14, 0.25 | 8, 0.50 | +0.31, 0.043 |
+| Revelation | 3 | 26 | 206 (12:13) | 5, 0.61 | 3, 0.35 | +0.10, 0.030 |
+| Thomas | 2 | 45 | 62.5 (62–63) | 9, 0.087 | 5, 0.26 | +0.39, 0.27 |
+| Thomas | 3 | 15 | 62 | 3, 0.90 | 1, 0.70 | +0.31, 0.27 |
+
+- **Thomas folds where the reading put the hinge.** At both k the best axis falls inside the window of 60–61 (62.5 and 62). At k = 2 its count is beyond 91% of shuffled orders (p 0.087), short of the line set in E.1.
+- **Revelation's far pairs nest more than a shuffled order allows** (p 0.043 and 0.030), but the correlation stays positive, so by E.1 it is not a ring. At k = 3 the best axis (206, 12:13) stands inside the window of 12:9; its count is ordinary (p 0.61).
+- **Standing.** Two sealed tests, declared before their runs, do not confirm a ring in either book at p < 0.05. The second leans toward both readings: Thomas's fold at its hinge, Revelation's pairs drawn inward. The reading of §§A and D stands as a reading. A rule that admits the refrains (said more than twice) and the reworded pairs is the next instrument; it is declared before it is run, at the author's word.
 
 ## Next
 
