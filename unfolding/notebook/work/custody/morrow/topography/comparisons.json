@@ -249,12 +249,48 @@
     }
   },
   "TM-09": {
-    "question": "What can pairings and textual differentiation establish about four Gospel production histories?",
-    "proposal": "The finite matchings and the located Martha/hair relations are directly inspectable; maker history and direction require their own grounds.",
-    "received": "Long shared wording and ordered material are real strengths of literary-dependence accounts. They do not alone certify separately finished books or independent witnessing. Calling the Lucan/Johannine scenes a common tradition also needs a configuration-level explanation rather than serving as a default exclusion of textual relation.",
-    "unsupported_received_transition": "textual differentiation → independently separated production",
-    "comparison_source": "synoptic",
-    "comparison_needle": "## 6. The arguments for separate books"
+    "question": "Do the corners show every pairing the four can make?",
+    "proposal": "Four books pair three ways and only three. At the corners all three stand at once: the fronts, the births and beginnings, and across the centre Luke with John and Matthew with Mark (6.8).",
+    "received": "The pairings are literary relations: Matthew and Luke use Mark, John shares traditions with Luke; they are not positions.",
+    "unsupported_received_transition": "literary dependence between pairs → no figure of pairings",
+    "comparison_source": "vision",
+    "comparison_needle": "6.8. Now count the pairings",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "C",
+        "four objects have exactly three perfect matchings (n. 24)"
+      ],
+      [
+        "C",
+        "COUNTS 6.8: Μάρθα in Luke 10:38–41 and John 11:1–12:2 only; ἐκμάσσω at Luke 7:38, 44; John 11:2; 12:3; 13:5"
+      ],
+      [
+        "C",
+        "Matthew carries nearly the whole of Mark, an overlap that can be counted"
+      ]
+    ],
+    "vision_owes": "The direction the received account reads in Matthew's overlap with Mark (R5) is not counted; the paragraph counts the overlap.",
+    "received_full": "Matthew and Luke each use Mark; Luke and John share traditions (Martha and Mary, the anointing, a second miraculous catch), explained by common oral tradition or John's knowledge of Luke. These are relations of sources and dependence, not positions in a figure.",
+    "received_stands_on": [
+      [
+        "R",
+        "Markan priority (R5)"
+      ],
+      [
+        "H",
+        "common oral tradition between Luke and John"
+      ]
+    ],
+    "received_rows": [
+      "R5",
+      "R6"
+    ],
+    "received_owes": "Why the words that pair Luke and John alone, and Mark and John alone (6.6), fall on the pairs across the centre.",
+    "standing": {
+      "vision": "C",
+      "received": "R · H"
+    }
   },
   "TM-10": {
     "question": "What stands under the order, and under the difference of the fronts?",
@@ -1636,156 +1672,782 @@
     }
   },
   "TM-59": {
-    "question": "Four creatures, four winds, four-sided city: three scenes?",
-    "proposal": "The frame uses explicit arrangements, not only an isolated recurrence of four.",
-    "received": "Calling these conventional cosmic or scriptural images locates antecedents; it does not establish that their literary organization has no corpus-level function.",
-    "unsupported_received_transition": "recognized conventional imagery → exhaustive explanation excluding literary organization",
-    "comparison_source": "macula",
-    "comparison_needle": "REV 4:6!"
+    "question": "What fours does the book itself draw?",
+    "proposal": "Four creatures in the midst of the throne and around it; four angels at the four corners holding the four winds; the city foursquare, three gates on each side (6.1).",
+    "received": "The creatures are Ezekiel's cherubim, the corners and winds a cosmological commonplace, the city's plan from Ezekiel 48; three scenes with no common figure.",
+    "unsupported_received_transition": "each four traced to its own older text → no figure the book draws across them",
+    "comparison_source": "vision",
+    "comparison_needle": "6.1. Go back into the throne room",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "T",
+        "Rev 4:6–7; 7:1; 21:13, 16"
+      ]
+    ],
+    "vision_owes": "Nothing beyond the verses: the paragraph gives the book's own figures.",
+    "received_full": "The four creatures are Ezekiel's cherubim (Ezek 1; 10) joined to Isaiah's seraphim; the four corners and four winds are the common cosmology of Jewish apocalyptic (1 Enoch 76; Zech 6); the foursquare city with three gates a side is Ezekiel's (48:30–35). Each scene has its source, and the three fours are not one figure.",
+    "received_stands_on": [
+      [
+        "T",
+        "Ezek 1; 10; 48:30–35"
+      ],
+      [
+        "R",
+        "each scene traced to its source"
+      ]
+    ],
+    "received_rows": [
+      "R21"
+    ],
+    "received_owes": "Why the book sets a four in the midst, a four at the edges and a four on the city's sides, at its opening of heaven, its sealing and its close.",
+    "standing": {
+      "vision": "T",
+      "received": "T · R"
+    }
   },
   "TM-60": {
-    "question": "Irenaeus is a direct witness to a fourfold textual reading?",
-    "proposal": "The Gospel/creature connection is not a wholly modern invention: a located ancient reader makes it.",
-    "received": "Irenaeus’s reception testimony establishes his fourfold argument and named attributions. Cosmological necessity does not independently establish an original four-book boundary, their separated production or their dates.",
-    "unsupported_received_transition": "fourfold norm and attribution → certified original production and closed boundary",
+    "question": "Did an early reader see the four as the Gospels at the edges?",
+    "proposal": "Irenaeus saw it: four zones, four principal winds, four pillars; the Word who sits upon the cherubim gave the gospel in four forms (6.2).",
+    "received": "Irenaeus defends a fourfold gospel already in use with an argument from fitness; the four were fixed by usage, not by a figure.",
+    "unsupported_received_transition": "an apologist's argument from fitness → no figure behind the four",
     "comparison_source": "irenaeus-harvey2",
-    "comparison_needle": "11. Neque autem plura numero"
+    "comparison_needle": "τέσσαρα καθολικὰ πνεύματα",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "V",
+        "AH 3.11.8 (Harvey II): τέσσαρα κλίματα … τέσσαρα καθολικὰ πνεύματα … ὁ καθήμενος ἐπὶ τῶν Χερουβίμ; quadriforme Evangelium"
+      ]
+    ],
+    "vision_owes": "Nothing beyond the witness: the paragraph reports what Irenaeus wrote.",
+    "received_full": "About 180 Irenaeus argues against those who use one Gospel (Ebionites, Marcion) or more (Valentinians) that there must be four, no more and no fewer, as there are four zones and four winds; the argument defends a collection already in use in his churches and rationalizes it from the cherubim. His assignment of creatures to Gospels differs from the later one (Jerome's).",
+    "received_stands_on": [
+      [
+        "V",
+        "AH 3.11.8"
+      ],
+      [
+        "R",
+        "the four already fixed by usage before him"
+      ]
+    ],
+    "received_rows": [
+      "R22"
+    ],
+    "received_owes": "Why the figure Irenaeus reaches for is the book's own throne room, the creatures in the midst and the winds at the corners.",
+    "standing": {
+      "vision": "V",
+      "received": "V · R"
+    }
   },
   "TM-61": {
-    "question": "Two apostolic names and two companion names: affiliation before authorship?",
-    "proposal": "The apostle/associate doubling has multiple explicit role relations and need not wait on a settled maker history.",
-    "received": "Received titles and patristic biographies do not authenticate themselves; literary differentiation and dependence also do not by themselves establish separately completed and circulating productions.",
-    "unsupported_received_transition": "name/title and textual differentiation → independently separated producer histories",
+    "question": "Do two Gospels go west and two east, by the line Gal 2:7–9 draws?",
+    "proposal": "The west's own letter draws the line: we to the nations, they to the circumcision. Mark and Luke, Paul's fellow workers, go west; Matthew and John, names among the twelve, go east. The front of apostles is doubled by a front of associates (6.3).",
+    "received": "The Gospels are anonymous; their names were attached in the second century; Mark and Luke are traditional companions of Peter and Paul, and the names sort nothing.",
+    "unsupported_received_transition": "names attached in the second century → no sort by the letters' division",
     "comparison_source": "macula",
-    "comparison_needle": "GAL 2:7!"
+    "comparison_needle": "GAL 2:9!",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "T",
+        "Gal 2:7–9"
+      ],
+      [
+        "C",
+        "COUNTS 6.3: Μᾶρκος at Col 4:10; Phlm 24; 2 Tim 4:11; 1 Pet 5:13; Λουκᾶς at Col 4:14; Phlm 24; 2 Tim 4:11"
+      ],
+      [
+        "L",
+        "CR 5.15: forecast before testing (8 Dec 21:57)"
+      ],
+      [
+        "R",
+        "CR 5.17b–d read; 5.17e: content does not follow the sides"
+      ],
+      [
+        "L",
+        "CR 5.19fu: east to the tribes, west to the nations"
+      ],
+      [
+        "T",
+        "Luke 2:32, φῶς εἰς ἀποκάλυψιν ἐθνῶν (Luke alone); Matt 10:5–6 and 15:24, to the lost sheep of the house of Israel (Matthew alone); against them Matt 28:19 (all the nations) and Luke 22:30 (the twelve tribes)"
+      ]
+    ],
+    "vision_owes": "The sort is by names; content does not follow the sides (CR 5.17e), and the law's loci have counter-cases in both Gospels (Matt 28:19; Luke 22:30).",
+    "received_full": "The four Gospels circulated anonymously and received their titles in the second century. Papias makes Mark Peter's interpreter; Irenaeus makes Luke Paul's companion. Matthew and John are names of the twelve attached by tradition. Mark is the first Gospel, used by Matthew and Luke with a sayings source; John is independent and late. The names reflect claims of apostolic authority, and they do not sort the Gospels into fronts.",
+    "received_stands_on": [
+      [
+        "M",
+        "the titles in the second century, from the literature"
+      ],
+      [
+        "R",
+        "Papias and Irenaeus on Mark and Luke"
+      ],
+      [
+        "H",
+        "the sayings source (R5)"
+      ],
+      [
+        "N",
+        "that the names sort nothing"
+      ]
+    ],
+    "received_rows": [
+      "R5"
+    ],
+    "received_owes": "Why the names Paul's letters give his fellow workers fall on two Gospels and the names of the twelve on the other two, and why Luke alone has the light to the nations and Matthew alone the mission kept to Israel.",
+    "standing": {
+      "vision": "T · C · L · R",
+      "received": "M · R · H · N"
+    }
   },
   "TM-62": {
-    "question": "The complete compass is located; west is a further assignment?",
-    "proposal": "Luke’s complete compass and Matthew’s eastern scene are real textual anchors; the assignment explains how they participate in the field.",
-    "received": "A thematic or source-critical description of these passages does not show they lack architectural function. Conversely an eastern scene alone cannot exclude every other spatial reading.",
-    "unsupported_received_transition": "thematic classification → exclusion of a particular structural use",
+    "question": "Does Matthew face east and Luke west?",
+    "proposal": "Matthew faces east: the magi come from the east; the lion is of Judah; Judah's standard stands east of the camp. Luke faces west, and is the one book besides Revelation that names the whole compass (6.4).",
+    "received": "The magi are a legend of eastern astrologers; Luke 13:29 and Matt 8:11 are one sayings-source logion, Luke adding north and south; the Gospels have no compass.",
+    "unsupported_received_transition": "each compass word traced to legend or to a shared source → no orientation",
     "comparison_source": "macula",
-    "comparison_needle": "LUK 13:29!"
+    "comparison_needle": "LUK 13:29!",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "T",
+        "Matt 2:1 (μάγοι ἀπὸ ἀνατολῶν); Rev 5:5 (ὁ λέων ὁ ἐκ τῆς φυλῆς Ἰούδα)"
+      ],
+      [
+        "V",
+        "Num 2:3 (Swete): κατ’ ἀνατολὰς τάγμα παρεμβολῆς Ἰούδα"
+      ],
+      [
+        "C",
+        "COUNTS 6.4: βορρᾶς twice in the New Testament, Luke 13:29 and Rev 21:13, each with νότος in the verse; Matt 8:11 has east and west only"
+      ],
+      [
+        "R",
+        "CR 5.17f; 5.19ah"
+      ]
+    ],
+    "vision_owes": "That the magi mark Matthew's face is a reading; and the law's counter-cases (Matt 28:19; Luke 22:30) stand beside it.",
+    "received_full": "Matthew's magi are a legend of astrologers from Persia or Babylonia, told to show the nations honouring the Messiah; the lion of Judah is from Gen 49:9. Luke 13:29 and Matt 8:11 are one saying from the common sayings source, Luke adding north and south. The Gospels are not oriented to a compass.",
+    "received_stands_on": [
+      [
+        "R",
+        "the magi as legend"
+      ],
+      [
+        "H",
+        "the sayings source behind Matt 8:11 and Luke 13:29"
+      ],
+      [
+        "N",
+        "no orientation"
+      ]
+    ],
+    "received_rows": [
+      "R5"
+    ],
+    "received_owes": "Why the two words that complete the compass, north and south, stand together only in Luke and in Revelation's gates.",
+    "standing": {
+      "vision": "T · V · C · R",
+      "received": "R · H · N"
+    }
   },
   "TM-63": {
-    "question": "Two realizations can preserve the books and change their relations?",
-    "proposal": "The model can retain alternative placements without concealing what each changes.",
-    "received": "A familiar printed order does not exhaust the valid literary arrangements of a corpus; the mere existence of two diagrams does not establish either as an ancient artifact.",
-    "unsupported_received_transition": "customary sequence → uniquely warranted literary arrangement",
+    "question": "Can the four stand two ways at once?",
+    "proposal": "The four can stand two ways, and each way is true (6.5).",
+    "received": "The Gospels have one order, Matthew, Mark, Luke, John, and no standing.",
+    "unsupported_received_transition": "the canonical order of the four → no figure they stand in",
     "comparison_source": "vision",
-    "comparison_needle": "6.6."
+    "comparison_needle": "6.5. The four can stand two ways",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "L",
+        "CR 5.19ah (9 Dec 12:50): \"ive been characterizing gospels as corners but have not yet considered compass poles\""
+      ]
+    ],
+    "vision_owes": "Each standing by its own paragraph (6.6; 6.7).",
+    "received_full": "The four stand in the canonical order, Matthew, Mark, Luke, John, an order of supposed date and apostolic weight; the Western order (Matthew, John, Luke, Mark) put the apostles first. No figure is drawn from them.",
+    "received_stands_on": [
+      [
+        "M",
+        "the orders in the manuscripts"
+      ],
+      [
+        "N",
+        "no figure"
+      ]
+    ],
+    "received_rows": [
+      "R19"
+    ],
+    "received_owes": "None beyond 6.6 and 6.7.",
+    "standing": {
+      "vision": "L",
+      "received": "M · N"
+    }
   },
   "TM-64": {
-    "question": "The pole pairing has scene-level grounds and internal differences?",
-    "proposal": "The pairing rests on a rare and narratively articulated cluster, with difference preserved as evidence to analyze.",
-    "received": "Naming a shared passion or anointing tradition does not yet explain the precise configuration or establish independent composition. Recognizing Synoptic material also does not determine completed-book priority or exclude coordinated production.",
-    "unsupported_received_transition": "shared-tradition label → adequate explanation and independently established book sequence",
+    "question": "At the poles, do Mark and John hinge the fronts and each Gospel face its double?",
+    "proposal": "Matthew due east, Luke due west, Mark and John north and south as a hinge. Mark faces John, two beginnings; Matthew faces Luke, two births turned against each other (6.6).",
+    "received": "Mark and John share a passion and anointing tradition; Matthew and Luke add infancy narratives from independent material.",
+    "unsupported_received_transition": "shared tradition and independent infancies → no pairing across a centre",
     "comparison_source": "macula",
-    "comparison_needle": "MRK 14:3!"
+    "comparison_needle": "MRK 14:3!",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "L",
+        "CR 5.19dl (15:57): \"poles is more pleasing for the asymmetry of mark and john at north and south\""
+      ],
+      [
+        "C",
+        "COUNTS 6.6: Mark at Col 4:10 and 1 Pet 5:13; Κηφᾶς at John 1:42 alone in the Gospels; διασπορά at John 7:35, Jas 1:1, 1 Pet 1:1 only; πιστικός at Mark 14:3 and John 12:3 only; three hundred denarii at Mark 14:5 and John 12:5 only"
+      ],
+      [
+        "T",
+        "the genealogies, Matt 1:1 down from Abraham and Luke 3:38 up to Adam"
+      ],
+      [
+        "R",
+        "CR 5.19ah; 5.19ai"
+      ]
+    ],
+    "vision_owes": "Which of Mark and John takes the north is open (O; CR 5.19ah; §12).",
+    "received_full": "Mark and John share a passion tradition and the anointing at Bethany, either because John knew Mark or because both drew on the same oral or written tradition. Matthew and Luke each add an infancy narrative and a genealogy from independent material, Matthew's tracing a Jewish messiah from Abraham, Luke's a universal saviour back to Adam.",
+    "received_stands_on": [
+      [
+        "H",
+        "a shared passion tradition (R6)"
+      ],
+      [
+        "N",
+        "independent infancy material"
+      ],
+      [
+        "R",
+        "the genealogies' purposes, read"
+      ]
+    ],
+    "received_rows": [
+      "R6"
+    ],
+    "received_owes": "Why the two words that join Mark to John alone (πιστικός, the three hundred denarii) and the two that carry both fronts (Cephas, the dispersion) fall where the poles put them.",
+    "standing": {
+      "vision": "L · T · C · R",
+      "received": "H · N · R"
+    }
   },
   "TM-65": {
-    "question": "Frontages belong to a specified order and must keep its counter-cases?",
-    "proposal": "The frontage rule has primary numerical and spatial motivation, with counter-cases exposed rather than erased.",
-    "received": "Failure of this specific allocation does not establish that the corpus has no ordered relations or confirm a received chronology. It does withhold support for reporting the present three-to-a-Gospel allocation as recovered.",
-    "unsupported_received_transition": "failure of one arrangement → absence of ordered relations or confirmation of chronology",
-    "comparison_source": "macula",
-    "comparison_needle": "REV 21:13!"
+    "question": "At the corners, do three branches open toward each Gospel?",
+    "proposal": "Luke above Mark on the west, Matthew above John on the east; three branches open toward each corner, as three gates to a side (6.7).",
+    "received": "The letters have no relation to particular Gospels; each was written for its own occasion.",
+    "unsupported_received_transition": "each letter's own occasion → no relation to a Gospel",
+    "comparison_source": "vision",
+    "comparison_needle": "6.7. **At the corners.**",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "R",
+        "CR 5.19aj: the frontages"
+      ],
+      [
+        "O",
+        "n. 23: \"on the order drawn here they are given, not tested\""
+      ]
+    ],
+    "vision_owes": "A test of the threes against the Gospels. On E5's reordered east they do not follow the Gospels (CR 5.19w).",
+    "received_full": "Each letter answers its own occasion, and none was written toward a Gospel; Paul's letters are earlier than the Gospels on the received dating, and the catholic letters are independent of them.",
+    "received_stands_on": [
+      [
+        "R",
+        "each letter's occasion"
+      ],
+      [
+        "V",
+        "Paul before the Gospels (R2)"
+      ]
+    ],
+    "received_rows": [
+      "R2"
+    ],
+    "received_owes": "None beyond 6.3, until the threes are tested.",
+    "standing": {
+      "vision": "R · O",
+      "received": "R · V"
+    }
   },
   "TM-66": {
-    "question": "The opposition matching changes: relocation, not rigid rotation?",
-    "proposal": "The stated pole/corner change is substantive as a labelled relational construction; a generic rotation objection does not describe it.",
-    "received": "That all diagrams are reader constructions does not make every specified transformation geometrically equivalent. Showing a placement is modern does not decide whether its literary relations are explanatory.",
-    "unsupported_received_transition": "modern diagram status → geometrical equivalence or literary irrelevance",
+    "question": "Is the move from poles to corners a rotation?",
+    "proposal": "The move is not a turn: it sets the doubles side by side, and the fronts and the third pair appear between them. The cross opens into a square (6.9).",
+    "received": "There are no standings, so no move between them.",
+    "unsupported_received_transition": "no figure → nothing to move",
     "comparison_source": "vision",
-    "comparison_needle": "6.6."
+    "comparison_needle": "6.9. So the move from the poles",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "C",
+        "n. 24's geometry: a rotation keeps the matching across the centre, and this move does not"
+      ],
+      [
+        "R",
+        "the standings of 6.6 and 6.7"
+      ]
+    ],
+    "vision_owes": "Nothing beyond the geometry.",
+    "received_full": "The Gospels stand in a list, not a figure; there is nothing to turn or open.",
+    "received_stands_on": [
+      [
+        "N",
+        "no figure"
+      ]
+    ],
+    "received_rows": [
+      "R22"
+    ],
+    "received_owes": "None beyond 6.5.",
+    "standing": {
+      "vision": "C · R",
+      "received": "N"
+    }
   },
   "TM-67": {
-    "question": "The creature assignment remains an open variable?",
-    "proposal": "The model permits a genuinely open assignment without converting a received iconographic convention into evidence for it.",
-    "received": "A familiar later iconographic assignment does not establish that the original composition encoded that unique allocation or that another literary organization is impossible.",
-    "unsupported_received_transition": "received iconography → unique original creature/Gospel assignment",
-    "comparison_source": "vision",
-    "comparison_needle": "6.10."
+    "question": "Which creature is which Gospel?",
+    "proposal": "Which creature is which Gospel is left open (6.10).",
+    "received": "The tradition assigns them, though not in one way: Irenaeus has John the lion, Luke the calf, Matthew the man, Mark the eagle; Jerome, Matthew the man, Mark the lion, Luke the calf, John the eagle.",
+    "unsupported_received_transition": "assignments that disagree → one of them taken as settled",
+    "comparison_source": "irenaeus-harvey2",
+    "comparison_needle": "τέσσαρα καθολικὰ πνεύματα",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "O",
+        "the assignment"
+      ],
+      [
+        "R",
+        "CR 5.7: the early test by word association, its null not a verdict"
+      ]
+    ],
+    "vision_owes": "The assignment read against the Gospel traces (GOSPEL-TRACE, CR 5.19fo–5.19fr), now that they exist.",
+    "received_full": "The assignment of the four creatures to the Gospels varies: Irenaeus gives John the lion, Luke the calf, Matthew the man and Mark the eagle; Jerome gives Matthew the man, Mark the lion, Luke the calf and John the eagle, the scheme that became standard in the West, each assigned by a Gospel's opening.",
+    "received_stands_on": [
+      [
+        "V",
+        "AH 3.11.8"
+      ],
+      [
+        "M",
+        "Jerome's scheme, from the literature"
+      ]
+    ],
+    "received_rows": [
+      "R22"
+    ],
+    "received_owes": "None: the received account disagrees with itself, and the vision leaves the question open.",
+    "standing": {
+      "vision": "O · R",
+      "received": "V · M"
+    }
   },
   "TM-68": {
-    "question": "Twelve is derived from two six-plus-one fronts?",
-    "proposal": "The twelve is a consequence of specified structure before twelve individual book identities have been supplied.",
-    "received": "The usual apostolic association of twelve does not establish that personal identity exhausts its role. A conventional identification cannot supply the alternative model’s missing placement evidence either.",
-    "unsupported_received_transition": "familiar numerical association → exhaustive original function",
-    "comparison_source": "philo-heres",
-    "comparison_needle": "Quis_rerum_divinarum_heres_sit 216\t"
+    "question": "Are the twelve already in the frame?",
+    "proposal": "Count again: twelve branches, two shafts. The twelve were in the frame before they were looked for (7.1).",
+    "received": "Twelve is the number of the tribes and the apostles, a symbol of Israel restored; it is not a count of books.",
+    "unsupported_received_transition": "twelve as a symbol of Israel → no count of branches",
+    "comparison_source": "vision",
+    "comparison_needle": "7.1. Count again",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "L",
+        "CR 5.19aj (9 Dec 12:57): \"the twelve are already there. this is the wheels within wheels\""
+      ],
+      [
+        "C",
+        "(3 + 3) × 2 = 12 branches; 2 shafts (3.9)"
+      ]
+    ],
+    "vision_owes": "Nothing beyond the count: the twelve follow from the two fronts.",
+    "received_full": "Twelve is the number of the tribes of Israel and of the apostles; in Revelation it marks the people of God restored (the 144,000, the city's gates and foundations). It is a symbol of Israel and the church, not a count of writings.",
+    "received_stands_on": [
+      [
+        "T",
+        "Rev 7:4–8; 21:12–14"
+      ],
+      [
+        "N",
+        "that the twelve count no books"
+      ]
+    ],
+    "received_rows": [
+      "R22"
+    ],
+    "received_owes": "None beyond 7.2 and 7.4.",
+    "standing": {
+      "vision": "L · C",
+      "received": "T · N"
+    }
   },
   "TM-69": {
-    "question": "Written names, unlisted names and different lists?",
-    "proposal": "The contrast between written-but-unenumerated names and named realizations is a located compositional question.",
-    "received": "A personal-apostle reading of foundations does not exclude textual realization. Harmonizing differing lists does not independently recover the original list or settle the direction of their relation to Revelation.",
-    "unsupported_received_transition": "identity harmonization or symbolic label → recovered original inventory and direction",
+    "question": "Are the apostles' names written in the city and not given?",
+    "proposal": "The city has two twelves: the tribes on the gates, named in the book (7:5–8), and the apostles on the foundations, written and not given. The lists of the twelve elsewhere disagree. A heading with its text not yet written is what an outline has (7.2).",
+    "received": "The apostles' names were known to the first readers from tradition; the lists differ because the minor apostles were remembered imperfectly.",
+    "unsupported_received_transition": "names known from tradition → nothing left unwritten",
     "comparison_source": "macula",
-    "comparison_needle": "REV 21:12!"
+    "comparison_needle": "REV 21:12!",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "T",
+        "Rev 21:12–14; 7:5–8"
+      ],
+      [
+        "C",
+        "COUNTS 7.2: Θαδδαῖος at Matt 10:3 and Mark 3:18; Judas of James at Luke 6:16 and Acts 1:13"
+      ],
+      [
+        "R",
+        "CR 5.19ak: headings without their text"
+      ]
+    ],
+    "vision_owes": "Nothing beyond the reading. Which names stand on the foundations is the open case of 7.4.",
+    "received_full": "Revelation assumes its readers know the twelve; the foundations' names need no listing. The Synoptic lists and Acts differ in one name (Thaddaeus, or Judas of James), usually harmonized as one person with two names, or explained as imperfect memory of the lesser apostles.",
+    "received_stands_on": [
+      [
+        "N",
+        "that the readers knew the names"
+      ],
+      [
+        "R",
+        "the harmonization of Thaddaeus and Judas of James"
+      ]
+    ],
+    "received_rows": [
+      "R22"
+    ],
+    "received_owes": "Why the book names the twelve tribes one by one and leaves the twelve apostles unnamed on the same city.",
+    "standing": {
+      "vision": "T · C · R",
+      "received": "N · R"
+    }
   },
   "TM-70": {
-    "question": "Ezekiel’s wheel relation and the model’s nested operations?",
-    "proposal": "The wheel image has a primary source and one precise relational realization in this draft.",
-    "received": "Recognizing Ezekiel as an antecedent locates material; it does not establish unchanged function or exclude a subsequent literary grammar. Conversely resemblance does not select a historical production order.",
-    "unsupported_received_transition": "known antecedent → exhaustive function of the receiving composition",
+    "question": "Does the model nest as Ezekiel's wheels do?",
+    "proposal": "Here are the wheels: one in the midst, two witnesses, twelve branches, four at the edges; the sevens turn inside the twelve, and the twelve inside the four (7.3).",
+    "received": "Ezekiel's wheels describe the throne-chariot's motion; their use as a figure for a collection of books is the model's own.",
+    "unsupported_received_transition": "the wheels as the chariot's motion → no figure of nesting for books",
     "comparison_source": "lxx-ezekiel",
-    "comparison_needle": "Ἰεζεκιήλ 1:16\t"
+    "comparison_needle": "Ἰεζεκιήλ 1:16\t",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "T",
+        "Ezek 1:16 (Swete): καθὸς ἂν εἴη τροχὸς ἐν τροχῷ; 10:10: ὅταν ᾖ τροχὸς ἐν μέσῳ τροχοῦ"
+      ],
+      [
+        "R",
+        "the model's nesting, CR 5.19aj"
+      ]
+    ],
+    "vision_owes": "The nesting is the model's; Ezekiel gives the figure, and the paragraph does not claim more.",
+    "received_full": "Ezekiel's wheels within wheels describe the throne-chariot (merkabah) that moves in every direction without turning; Revelation takes Ezekiel's creatures and not his wheels. Reading the wheels as a nesting of books is the model's figure.",
+    "received_stands_on": [
+      [
+        "T",
+        "Ezek 1; 10"
+      ],
+      [
+        "R",
+        "the chariot reading"
+      ]
+    ],
+    "received_rows": [
+      "R18"
+    ],
+    "received_owes": "None beyond the figure.",
+    "standing": {
+      "vision": "T · R",
+      "received": "T · R"
+    }
   },
   "TM-71": {
-    "question": "The book reading is a dependency graph, not an additional independent witness?",
-    "proposal": "The book-organizing reading can be assessed through its constituent assignments rather than accepted or rejected as one undivided image.",
-    "received": "Explicit personal, church or cosmic labels do not entail that those roles exhaust the composition’s literary work. A received label alone cannot dismiss the independently argued book relations.",
-    "unsupported_received_transition": "explicit symbolic identification → exclusion of every additional literary function",
-    "comparison_source": "macula",
-    "comparison_needle": "REV 1:20!"
+    "question": "Is every position a book?",
+    "proposal": "Every position read so far has turned out a book, not a person. The foundations' names are the open case (7.4).",
+    "received": "The lampstands are churches, the creatures heavenly beings, the witnesses two prophets or Moses and Elijah: persons and communities, not books.",
+    "unsupported_received_transition": "figures read as persons and communities → no positions for books",
+    "comparison_source": "vision",
+    "comparison_needle": "7.4. Every position read so far",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "L",
+        "CR 5.19aj (9 Dec 12:47): \"every other position turns out to be about books rather than people\""
+      ],
+      [
+        "R",
+        "the readings of §§3–6, on which this paragraph depends"
+      ],
+      [
+        "O",
+        "the foundations' names"
+      ]
+    ],
+    "vision_owes": "It stands on the readings of §§3–6 and adds no witness of its own; the foundations' names are open.",
+    "received_full": "The lampstands are the seven churches (1:20); the two witnesses are two prophets, read as Moses and Elijah, or the church's witness; the creatures are heavenly beings from Ezekiel and Isaiah. They are persons and communities, not books.",
+    "received_stands_on": [
+      [
+        "T",
+        "Rev 1:20"
+      ],
+      [
+        "R",
+        "the witnesses as Moses and Elijah"
+      ],
+      [
+        "N",
+        "that no figure stands for a book"
+      ]
+    ],
+    "received_rows": [
+      "R21"
+    ],
+    "received_owes": "None beyond the readings of §§3–6, each at its card.",
+    "standing": {
+      "vision": "L · R · O",
+      "received": "T · R · N"
+    }
   },
   "TM-72": {
-    "question": "Unfinished as a compositional condition?",
-    "proposal": "The claim has specific commission and realization grounds; it is not merely a metaphor for missing research.",
-    "received": "A completed canonical binding does not establish that the body’s generative operation was complete or that its received sequence realizes that operation.",
-    "unsupported_received_transition": "completed received binding → completed original generative organization",
-    "comparison_source": "epistles",
-    "comparison_needle": "## 5. The genre"
+    "question": "How can a book structure everything and not yet exist as a book?",
+    "proposal": "It was never finished (8.1).",
+    "received": "The New Testament is finished: a closed canon of twenty-seven books.",
+    "unsupported_received_transition": "a closed canon → a finished book",
+    "comparison_source": "vision",
+    "comparison_needle": "8.1. How can a book structure everything",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "L",
+        "Lee, 8 December 23:15 (GEN header)"
+      ]
+    ],
+    "vision_owes": "Nothing: the paragraph states the vision's condition, and §§8.2–8.6 give its two senses.",
+    "received_full": "The New Testament is a closed canon of twenty-seven books, fixed in the fourth century and confirmed at Trent; it is finished as a collection.",
+    "received_stands_on": [
+      [
+        "M",
+        "the fourth-century lists and councils"
+      ],
+      [
+        "V",
+        "Trent, Session IV"
+      ]
+    ],
+    "received_rows": [
+      "R19"
+    ],
+    "received_owes": "Why a closed list of members is a finished book, when the lists do not agree on its order (10.12).",
+    "standing": {
+      "vision": "L",
+      "received": "M · V"
+    }
   },
   "TM-73": {
-    "question": "An extended-field programme requires text-specific admission?",
-    "proposal": "The extended programme follows explicit operations already used on located cases.",
-    "received": "Later apocryphal classification or exclusion does not establish original literary irrelevance. Membership outside a received list cannot substitute for inspecting a text’s relations.",
-    "unsupported_received_transition": "later boundary category → original nonparticipation",
+    "question": "Were the many gospels, letters, acts and apocalypses generated from positions in Revelation's structure?",
+    "proposal": "Fill the headings and the grammar keeps going: Gospels, letters, acts, apocalypses in every direction. On this reading most of them were generated from a position within Revelation's structure (8.2).",
+    "received": "The apocrypha are later imitations of the canonical genres by various groups, many of them gnostic, from the second century on.",
+    "unsupported_received_transition": "later imitation by various groups → no common grammar",
     "comparison_source": "vision",
-    "comparison_needle": "8.2."
+    "comparison_needle": "8.2. An outline gives headings",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "L",
+        "CR 5.19ac (9 Dec 12:24)"
+      ],
+      [
+        "V",
+        "the proliferation of the four kinds witnessed in the Nag Hammadi seat (n. 37) and in the lists (5.11)"
+      ],
+      [
+        "R",
+        "the hypothesis, stated \"on this reading\", not computed"
+      ]
+    ],
+    "vision_owes": "The hypothesis is not computed. It is owed text by text, after the Greek Testament is mapped (8.4).",
+    "received_full": "The apocryphal gospels, acts, letters and apocalypses are later compositions, from the second century on, imitating the canonical genres to carry the views of particular groups (encratite, gnostic, popular piety). Their kinds follow the canonical models; they were not generated from Revelation.",
+    "received_stands_on": [
+      [
+        "N",
+        "dates assigned from doctrine"
+      ],
+      [
+        "R",
+        "imitation of the canonical genres"
+      ]
+    ],
+    "received_rows": [
+      "R13",
+      "R16"
+    ],
+    "received_owes": "Why the four kinds proliferate in the same directions the outline opens, and why the lists argue over the same seats (5.11).",
+    "standing": {
+      "vision": "L · V · R",
+      "received": "N · R"
+    }
   },
   "TM-74": {
-    "question": "Generation of a never-written text has its own provenance?",
-    "proposal": "The proposal can be realized and evaluated as constrained writing without inventing an ancient original.",
-    "received": "Restricting historical recovery to surviving artifacts does not adjudicate the distinct task of operative generation. It also cannot establish that every presently unfilled position was historically empty.",
-    "unsupported_received_transition": "no surviving artifact → impossible generative operation or proven original vacancy",
+    "question": "Is an empty slot a gap or a seat?",
+    "proposal": "A slot with no text is not a gap; it is a seat, and the grammar can fill it (8.3).",
+    "received": "A missing writing is a loss; to fill it is to write a new text, which belongs to no canon.",
+    "unsupported_received_transition": "a writing lost → nothing to be filled",
     "comparison_source": "vision",
-    "comparison_needle": "[^25]:"
+    "comparison_needle": "8.3. So the development was uneven",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "L",
+        "Lee, 9 December (n. 25); CR 5.19ac"
+      ]
+    ],
+    "vision_owes": "Nothing: the ruling defines the term; a seat filled has its own provenance, kept apart from the received writings.",
+    "received_full": "Writings named and not kept are losses of the historical record; a modern text written for such a place is a new composition with no claim on the canon or on the lost writing.",
+    "received_stands_on": [
+      [
+        "N",
+        "that a seat cannot be filled"
+      ]
+    ],
+    "received_rows": [
+      "R17"
+    ],
+    "received_owes": "None: the received account and the vision use different terms, and the vision keeps a filled seat's provenance apart.",
+    "standing": {
+      "vision": "L",
+      "received": "N"
+    }
   },
   "TM-75": {
-    "question": "A staged research boundary is an operative constraint?",
-    "proposal": "The initial boundary makes the programme executable and its dependencies inspectable.",
-    "received": "A practical first corpus need not coincide with an original compositional boundary; neither the received list nor the present work order proves the other.",
-    "unsupported_received_transition": "research or received boundary → original production boundary",
-    "comparison_source": "epistles",
-    "comparison_needle": "## 8. What was measured"
+    "question": "What is mapped first?",
+    "proposal": "The Greek Testament, Revelation through the letters and the Gospels, is mapped first and firmly, because it supplies the grammar for the rest (8.4).",
+    "received": "The New Testament is studied book by book, each in its own historical setting; there is no grammar to map.",
+    "unsupported_received_transition": "each book in its own setting → no grammar across them",
+    "comparison_source": "vision",
+    "comparison_needle": "8.4. That is too much to do at once",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "L",
+        "CR 5.19ac: \"has to be mapped very strongly, very firmly\""
+      ],
+      [
+        "R",
+        "the mapping since: EAST-TRACE (CR 5.19em–5.19es), PAUL-TRACE (5.19eu–5.19fe), GOSPEL-TRACE (5.19fo–5.19fr), the Thomas generation (5.19ea–5.19fm): 3,008 of the Gospels' 3,770 verses, 660 of the eastern 735, 1,657 of Paul's 2,031 inside units recomposing Revelation"
+      ]
+    ],
+    "vision_owes": "Each trace owes its second reading; the field (§11) comes after.",
+    "received_full": "Critical scholarship reads each book in its own historical setting, with its own author, date and community; relations between books are sources and dependence, not a grammar.",
+    "received_stands_on": [
+      [
+        "R",
+        "book-by-book historical criticism"
+      ],
+      [
+        "N",
+        "no grammar across the books"
+      ]
+    ],
+    "received_rows": [
+      "R22"
+    ],
+    "received_owes": "An account of what the traces find, every book of the Greek Testament reworking Revelation at verse grain, on the book-by-book method.",
+    "standing": {
+      "vision": "L · R",
+      "received": "R · N"
+    }
   },
   "TM-76": {
-    "question": "Unmeasured generativity and historical canon closure are separate edges?",
-    "proposal": "The continuing grammar and its constraint by boundaries are intelligible, separable claims.",
-    "received": "A later doctrinal boundary does not establish the original book’s natural endpoint or that excluded continuations lacked compositional relation.",
-    "unsupported_received_transition": "normative boundary → natural original endpoint",
+    "question": "Was the canon meant to be open and closed at once?",
+    "proposal": "Generation with no natural stopping point: the closing of the canon answers it. The canon was meant to be open and closed at once; Philo had said it of the lampstand: the table and the altar have measures, the lampstand none (8.5).",
+    "received": "The canon was closed to exclude heretical writings; Philo's lampstand is an allegory of the heavens with no bearing on a canon.",
+    "unsupported_received_transition": "a closure against heresy → no openness meant",
     "comparison_source": "philo-heres",
-    "comparison_needle": "Quis_rerum_divinarum_heres_sit 227\t"
+    "comparison_needle": "Quis_rerum_divinarum_heres_sit 227\t",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "V",
+        "Her. 227: τῆς τραπέζης καὶ τοῦ θυμιατηρίου τὰ μέτρα δηλώσας τῆς λυχνίας οὐδὲν ἀνέγραψε"
+      ],
+      [
+        "L",
+        "the canon open and closed at once, the vision's reading"
+      ]
+    ],
+    "vision_owes": "That the canon was meant to be open and closed at once is the vision's reading of Philo's figure; Philo speaks of the lampstand.",
+    "received_full": "The canon was closed in the fourth century to secure the church's reading against heretical and spurious writings. Philo's remark that Moses gave no measure for the lampstand belongs to his allegory of the lampstand as the heavens and the seven planets; it has no bearing on a canon.",
+    "received_stands_on": [
+      [
+        "M",
+        "the closing of the canon"
+      ],
+      [
+        "V",
+        "Her. 221–227, the allegory of the heavens"
+      ]
+    ],
+    "received_rows": [
+      "R19"
+    ],
+    "received_owes": "Why the lampstand, the one furnishing without measure, is the figure the book sets in its midst.",
+    "standing": {
+      "vision": "V · L",
+      "received": "M · V"
+    }
   },
   "TM-77": {
-    "question": "Two unfinished conditions must keep two histories?",
-    "proposal": "The two conditions can be investigated together without treating them as synonyms.",
-    "received": "Survival of a complete received canon does not establish uninterrupted transmission of its operative relations or exhaust the ways reception can truncate a book.",
-    "unsupported_received_transition": "surviving inventory → uninterrupted operative transmission",
+    "question": "Is the book unfinished a second way, by history and erasure?",
+    "proposal": "It is unfinished a second way: history and erasure truncated its unfolding, and the arrangement that came down leaves it unfinished. This book attempts to finish it (8.6).",
+    "received": "The New Testament came down whole; its arrangement is the churches' and nothing was erased.",
+    "unsupported_received_transition": "a canon received whole → nothing truncated",
     "comparison_source": "vision",
-    "comparison_needle": "8.3."
+    "comparison_needle": "8.6. It is unfinished a second way",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "L",
+        "CR 5.19ec (10 Dec 20:25): \"history and erasure truncated its unfolding. the arrangement leaves it unfinished\""
+      ],
+      [
+        "R",
+        "the closings evidenced at §10, each at its card (TM-85 and after)"
+      ]
+    ],
+    "vision_owes": "Nothing beyond §10's cards: the second sense stands on them.",
+    "received_full": "The New Testament came down whole as the churches received it; differences of order are matters of usage, and the books' relations are those of their authors and dates. Nothing was erased from it.",
+    "received_stands_on": [
+      [
+        "M",
+        "the manuscripts and lists"
+      ],
+      [
+        "N",
+        "that nothing was erased"
+      ]
+    ],
+    "received_rows": [
+      "R22"
+    ],
+    "received_owes": "An account of the series §10 lays out, act by act, as effects (TM-85).",
+    "standing": {
+      "vision": "L · R",
+      "received": "M · N"
+    }
   },
   "TM-78": {
     "question": "What do the book's figures do together?",

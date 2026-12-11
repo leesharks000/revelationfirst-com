@@ -62,7 +62,7 @@
 | TM-06 | 4.1 | testimony and structural inference |
 | TM-07 | 5.11 | lists read at their seats |
 | TM-08 | 5.5 | a reading at the seat, with counts and a trace |
-| TM-09 | 6.8 | finite combinatorial fact plus literary interpretation |
+| TM-09 | 6.8 | arithmetic, with counts |
 | TM-10 | 9.8 | sealed and exploratory measurements, with the reading they await |
 | TM-11 | 9.9 | direction argued at the body; relation at the letter |
 | TM-12 | 9.11 | failed and held results, each at its address |
@@ -112,25 +112,25 @@
 | TM-56 | 5.9 | a reading at the seat, with the lists and a trace |
 | TM-57 | 5.10 | an argument with its texts |
 | TM-58 | 5.12 | an end state read against the lists |
-| TM-59 | 6.1 | paired primary, literary and formal route |
-| TM-60 | 6.2 | paired primary, literary and formal route |
-| TM-61 | 6.3 | paired primary, literary and formal route |
-| TM-62 | 6.4 | paired primary, literary and formal route |
-| TM-63 | 6.5 | paired primary, literary and formal route |
-| TM-64 | 6.6 | paired primary, literary and formal route |
-| TM-65 | 6.7 | paired primary, literary and formal route |
-| TM-66 | 6.9 | paired primary, literary and formal route |
-| TM-67 | 6.10 | paired primary, literary and formal route |
-| TM-68 | 7.1 | paired primary, literary and formal route |
-| TM-69 | 7.2 | paired primary, literary and formal route |
-| TM-70 | 7.3 | paired primary, literary and formal route |
-| TM-71 | 7.4 | paired primary, literary and formal route |
-| TM-72 | 8.1 | paired generative, measured and receiving-history route |
-| TM-73 | 8.2 | paired generative, measured and receiving-history route |
-| TM-74 | 8.3 | paired generative, measured and receiving-history route |
-| TM-75 | 8.4 | paired generative, measured and receiving-history route |
-| TM-76 | 8.5 | paired generative, measured and receiving-history route |
-| TM-77 | 8.6 | paired generative, measured and receiving-history route |
+| TM-59 | 6.1 | the book's own figures, read in its words |
+| TM-60 | 6.2 | a witness at its seat |
+| TM-61 | 6.3 | a sort by names, forecast before testing, with what does not sort |
+| TM-62 | 6.4 | a reading with counts, and the law |
+| TM-63 | 6.5 | a model statement |
+| TM-64 | 6.6 | a model position with counts |
+| TM-65 | 6.7 | a model position, given and not tested |
+| TM-66 | 6.9 | geometry |
+| TM-67 | 6.10 | an open variable |
+| TM-68 | 7.1 | a count from the model |
+| TM-69 | 7.2 | a reading with counts |
+| TM-70 | 7.3 | a text and the model's nesting |
+| TM-71 | 7.4 | a reading that depends on the others |
+| TM-72 | 8.1 | the author's statement |
+| TM-73 | 8.2 | a hypothesis stated as such |
+| TM-74 | 8.3 | the author's ruling |
+| TM-75 | 8.4 | the author's ruling on order of work |
+| TM-76 | 8.5 | a witness at its seat |
+| TM-77 | 8.6 | the author's ruling, evidenced at §10 |
 | TM-78 | 9.1 | the book's own figures, gathered |
 | TM-79 | 9.2 | a shape and its reading, at their seats |
 | TM-80 | 9.3 | an ancient witness, read word by word |
@@ -205,6 +205,7 @@
     "TM-03",
     "TM-07",
     "TM-08",
+    "TM-09",
     "TM-10",
     "TM-11",
     "TM-12",
@@ -225,6 +226,25 @@
     "TM-56",
     "TM-57",
     "TM-58",
+    "TM-59",
+    "TM-60",
+    "TM-61",
+    "TM-62",
+    "TM-63",
+    "TM-64",
+    "TM-65",
+    "TM-66",
+    "TM-67",
+    "TM-68",
+    "TM-69",
+    "TM-70",
+    "TM-71",
+    "TM-72",
+    "TM-73",
+    "TM-74",
+    "TM-75",
+    "TM-76",
+    "TM-77",
     "TM-78",
     "TM-79",
     "TM-80",
@@ -288,7 +308,7 @@
   ],
   "open_steps_by_side": {
     "vision": 95,
-    "received": 41
+    "received": 61
   },
   "inferential_rule_checks": {
     "kind": "synthetic rule checks, not historical experiments",
