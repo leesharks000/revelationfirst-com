@@ -26,12 +26,12 @@ This file sets the body in Greek, unit by unit, from the Coptic. It fills the ga
 
 There are 97 units, at the transcription's paragraph sign (%14). "ll." are lines of the seat file. Line 5, the first line of text, is NHC II 51,29; the closing title is at the end of the file. Each manuscript line is one line of the file, but page breaks are not marked in the seat.
 
-The Coptic is printed from the seat's Unicode layer with the lines run together. Word breaks at line ends are joined. The escape before the supralinear stroke is dropped. The seat's / after a consonant is printed ʼ, its + is printed as the trema, and a double space in the seat is printed ·. The seat file itself is unchanged.
+The Coptic is printed from the seat's Unicode layer with the lines run together. Word breaks at line ends are joined. The escape before the supralinear stroke is dropped. The seat's / after a consonant is printed ʼ, its + is printed as the trema, and a double space in the seat is printed ·. The seat file itself is unchanged. The seat's own marks are kept: [4 … ]4 sets letters apart as superfluous, as at ⲁⲩ[4ⲙ̄]4ⲙⲁⲑⲏⲧⲏⲥ (24), and the Greek omits them; [2 … ]2 and [3 … ]3 mark letters the scribe corrected or added, and the Greek reads them by sense, at the unit.
 
 ## 3. The rules
 
 1. **Composed text is read off the Coptic.** Content words are given by their sense in the unit. The Coptic's own Greek words are printed as the Greek words they are. Particles, prepositions and syntax are set by Greek grammar (Greek Thomas, rule 3).
-2. **One Coptic word, one Greek word,** held throughout. Each exception is stated at its unit: ϫⲡⲟ is γεννάω for "beget" and κτάομαι for "acquire" (15); ⲧⲁⲙⲓⲟ and ⲉⲓⲣⲉ both take ποιέω (1, 24); ϩⲱⲃ, the most general noun, is rendered by sense (16).
+2. **One Coptic word, one Greek word,** held throughout. Each exception is stated at its unit: ϫⲡⲟ is γεννάω for "beget" and κτάομαι for "acquire" (15); ⲧⲁⲙⲓⲟ and ⲉⲓⲣⲉ both take ποιέω (1, 24); ϩⲱⲃ, the most general noun, is rendered by sense (16); ⲙⲟⲟⲛⲉ is ποιμαίνω where it is transitive, "shepherd", and νέμομαι where it is intransitive, "graze" (10, 29).
 3. **The Coptic's wording governs over parallels.** A parallel is named as a check, never used as a source (Greek Thomas, rule 6).
 4. **A Coptic asyndetic chain of narrative verbs takes καί** (Greek Thomas, rule 7).
 5. **Rule R, the transform source's word.** Where a Coptic word admits more than one Greek word, the Greek takes the word of the transform source, and the note says so. The order is Philadelphia first, then the eastern letters, then Revelation. Examples: ἀγοράζω for ⲧⲟⲟⲩⲥⲉ (5); ἱμάτιον for ϩⲃ̄ⲥⲱ (17); ἀρνίον for ϩⲓⲉⲓⲃ (20); λατρεύω for ϣⲙ̄ϣⲉ (24). This is a choice among the Greek words the Coptic admits, and it changes no Coptic.

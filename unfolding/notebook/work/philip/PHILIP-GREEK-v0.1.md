@@ -26,12 +26,12 @@ This file sets the body in Greek, unit by unit, from the Coptic. It fills the ga
 
 There are 97 units, at the transcription's paragraph sign (%14). "ll." are lines of the seat file. Line 5, the first line of text, is NHC II 51,29; the closing title is at the end of the file. Each manuscript line is one line of the file, but page breaks are not marked in the seat.
 
-The Coptic is printed from the seat's Unicode layer with the lines run together. Word breaks at line ends are joined. The escape before the supralinear stroke is dropped. The seat's / after a consonant is printed ʼ, its + is printed as the trema, and a double space in the seat is printed ·. The seat file itself is unchanged.
+The Coptic is printed from the seat's Unicode layer with the lines run together. Word breaks at line ends are joined. The escape before the supralinear stroke is dropped. The seat's / after a consonant is printed ʼ, its + is printed as the trema, and a double space in the seat is printed ·. The seat file itself is unchanged. The seat's own marks are kept: [4 … ]4 sets letters apart as superfluous, as at ⲁⲩ[4ⲙ̄]4ⲙⲁⲑⲏⲧⲏⲥ (24), and the Greek omits them; [2 … ]2 and [3 … ]3 mark letters the scribe corrected or added, and the Greek reads them by sense, at the unit.
 
 ## 3. The rules
 
 1. **Composed text is read off the Coptic.** Content words are given by their sense in the unit. The Coptic's own Greek words are printed as the Greek words they are. Particles, prepositions and syntax are set by Greek grammar (Greek Thomas, rule 3).
-2. **One Coptic word, one Greek word,** held throughout. Each exception is stated at its unit: ϫⲡⲟ is γεννάω for "beget" and κτάομαι for "acquire" (15); ⲧⲁⲙⲓⲟ and ⲉⲓⲣⲉ both take ποιέω (1, 24); ϩⲱⲃ, the most general noun, is rendered by sense (16).
+2. **One Coptic word, one Greek word,** held throughout. Each exception is stated at its unit: ϫⲡⲟ is γεννάω for "beget" and κτάομαι for "acquire" (15); ⲧⲁⲙⲓⲟ and ⲉⲓⲣⲉ both take ποιέω (1, 24); ϩⲱⲃ, the most general noun, is rendered by sense (16); ⲙⲟⲟⲛⲉ is ποιμαίνω where it is transitive, "shepherd", and νέμομαι where it is intransitive, "graze" (10, 29).
 3. **The Coptic's wording governs over parallels.** A parallel is named as a check, never used as a source (Greek Thomas, rule 6).
 4. **A Coptic asyndetic chain of narrative verbs takes καί** (Greek Thomas, rule 7).
 5. **Rule R, the transform source's word.** Where a Coptic word admits more than one Greek word, the Greek takes the word of the transform source, and the note says so. The order is Philadelphia first, then the eastern letters, then Revelation. Examples: ἀγοράζω for ⲧⲟⲟⲩⲥⲉ (5); ἱμάτιον for ϩⲃ̄ⲥⲱ (17); ἀρνίον for ϩⲓⲉⲓⲃ (20); λατρεύω for ϣⲙ̄ϣⲉ (24). This is a choice among the Greek words the Coptic admits, and it changes no Coptic.
@@ -53,7 +53,7 @@ The Coptic is printed from the seat's Unicode layer with the lines run together.
 
 ## 4. Stage
 
-Units composed: 26 of 97 (1–26).
+Units composed: 40 of 97 (1–40).
 Units not yet composed are not printed. The closing (frame §4.2) follows unit 97 when the body is complete.
 
 ## 5. The letter
@@ -178,12 +178,12 @@ Units not yet composed are not printed. The closing (frame §4.2) follows unit 9
 
 **Coptic.** ⲟⲩⲛ ϩⲛ̅ⲇⲩⲛⲁⲙⲓⲥ ϣⲟⲟⲡʼ ⲉⲩϯϩ̣[...] ⲡⲣⲱⲙⲉ ⲉⲥⲉⲟⲩⲱϣ ⲁⲛʼ ⲁⲧⲣⲉϥʼⲟ̣ⲩ̣[ϫⲁⲉⲓ] ϫⲉⲕⲁⲁⲥ ⲉⲩⲛⲁϣⲱⲡⲉ ⲉⲩ̣ⲙ[.....]ⲗ̣ · ⲉⲣϣⲁ ⲡⲣⲱⲙⲉ ⲅⲁⲣ ⲟⲩϫ̣[ⲁⲉⲓ ⲛ̅ⲛⲟⲩ]ϣⲱⲡⲉ ⲛ̅ϭⲓ ϩⲛ̅ⲑⲩⲥⲓⲁ [........]ⲁⲩⲱ ⲛⲉⲩⲧⲁⲗⲉ ⲑⲏⲣⲓⲟⲛʼ ⲉϩⲣⲁⲓ̈ ⲛ̅ⲛ̅ⲇⲩⲛⲁⲙⲓⲥ ⲛⲉ · [ϩ]ⲛ̣̅[ⲑ]ⲏ̣ⲣ̣ⲓ̣ⲟⲛ ⲅ̣ⲁ̣ⲣ̣ ⲛⲉ ⲛⲉⲧⲟⲩⲧⲉⲗⲟ ⲉϩⲣⲁⲓ̈ ⲛⲁ[ⲩ] · ⲛⲉⲩⲧⲉⲗⲟ ⲙⲉⲛ ⲙ̅ⲙⲟⲟⲩ ⲉϩⲣⲁⲓ̈ ⲉⲩⲟⲛϩ̣ · ⲛ̅ⲧⲁⲣⲟⲩⲧⲉⲗⲟⲟⲩ ⲇⲉ ⲉϩⲣⲁⲓ̈ ⲁⲩⲙⲟⲩ · ⲡⲣⲱⲙⲉ ⲁⲩⲧⲉⲗⲟϥ ⲉϩⲣⲁⲓ̈ ⲙ̅ⲡⲛⲟⲩⲧⲉ ⲉϥⲙⲟⲟⲩⲧʼ · ⲁⲩⲱ ⲁϥⲱⲛϩ
 
-**Greek.** εἰσὶ δυνάμεις αἳ ⟦θλίβουσι⟧ τὸν ἄνθρωπον, μὴ θέλουσαι αὐτὸν [σωθῆναι], ἵνα ⟦ὦσι τρεφόμεναι ἐξ αὐτοῦ⟧. ἐὰν γὰρ ὁ ἄνθρωπος σωθῇ, [οὐ] γενήσονται θυσίαι ⟦ἐν τῷ ναῷ⟧· καὶ ἀνέφερον θηρία ταῖς δυνάμεσιν. θηρία γὰρ ἦσαν ἃ ἀνέφερον αὐταῖς· ἀνέφερον μὲν αὐτὰ ζῶντα, ὅτε δὲ ἀνήνεγκαν αὐτά, ἀπέθανον. ὁ ἄνθρωπος ἀνηνέχθη τῷ θεῷ νεκρός, καὶ ἔζησεν.
+**Greek.** εἰσὶ δυνάμεις αἳ ⟦θλίβουσι⟧ τὸν ἄνθρωπον, μὴ θέλουσαι αὐτὸν [σωθῆναι], ἵνα ⟦νέμωνται ἐξ αὐτοῦ⟧. ἐὰν γὰρ ὁ ἄνθρωπος σωθῇ, [οὐ] γενήσονται θυσίαι ⟦ἐν τῷ ναῷ⟧· καὶ ἀνέφερον θηρία ταῖς δυνάμεσιν. θηρία γὰρ ἦσαν ἃ ἀνέφερον αὐταῖς· ἀνέφερον μὲν αὐτὰ ζῶντα, ὅτε δὲ ἀνήνεγκαν αὐτά, ἀπέθανον. ὁ ἄνθρωπος ἀνηνέχθη τῷ θεῷ νεκρός, καὶ ἔζησεν.
 
-**English.** There are powers that ⟦afflict⟧ the human, not wanting the human [saved], so that they may ⟦be fed from the human⟧. For if the human is saved, there will [not] be sacrifices ⟦in the temple⟧; and they used to offer up beasts to the powers. For what they offered up to them were beasts: they offered them up alive, and when they had offered them up, they died. The human was offered up to God dead, and lived.
+**English.** There are powers that ⟦afflict⟧ the human, not wanting the human [saved], so that they may ⟦graze on the human⟧. For if the human is saved, there will [not] be sacrifices ⟦in the temple⟧; and they used to offer up beasts to the powers. For what they offered up to them were beasts: they offered them up alive, and when they had offered them up, they died. The human was offered up to God dead, and lived.
 
 - ⟦θλίβουσι⟧, F3: ⲉⲩϯ ϩ[…] admits ϯ ϩⲓⲥⲉ, "afflict"; the hour of trial that comes on the whole world (Rev 3:10) and the eastern θλῖψις (Smyrna, 2:9–10) give the sense.
-- ⟦ὦσι τρεφόμεναι ἐξ αὐτοῦ⟧, F1: ⲉⲩⲙ[…]ⲗ, read ⲉⲩⲙ[ⲟⲟⲛⲉ ⲉⲃⲟ]ⲗ; the unit's own reason, the powers living on what is offered to them.
+- ⟦νέμωνται ἐξ αὐτοῦ⟧, F1: ⲉⲩⲙ[…]ⲗ, read ⲉⲩⲙ[ⲟⲟⲛⲉ ⲉⲃⲟ]ⲗ, "graze from"; the unit's own reason, the powers living on what is offered to them. ⲙⲟⲟⲛⲉ intransitive is νέμομαι, transitive ποιμαίνω (unit 29).
 - ⟦ἐν τῷ ναῷ⟧, F3: the eight letters fill as ϩⲙ̄ ⲡⲣ̄ⲡⲉ, "in the temple"; the pillar in the temple of my God (Rev 3:12); the temple at Jerusalem in Philip's own sequence (F2, below).
 - ⲧⲁⲗⲉ ⲉϩⲣⲁⲓ "offer up" is ἀναφέρω, the eastern verb of offering (Heb 7:27; Jas 2:21; 1 Pet 2:5), a check. ⲑⲏⲣⲓⲟⲛ is the Coptic's own Greek word: the beasts are θηρία.
 
@@ -268,7 +268,7 @@ Units not yet composed are not printed. The closing (frame §4.2) follows unit 9
 
 **English.** There are some who fear that they may rise naked. For this reason they want to rise in the flesh, and they do not know that those who wear the flesh [are] the naked. Those who ⟦prepare⟧ themselves to strip off [are] not naked. Flesh [and blood] will not inherit the kingdom [of God]. Which is this that will not inherit? The one that is on us. And which is this that will inherit? That of Jesus, and his blood. For this reason he said: "Whoever does not eat my flesh and drink my blood has no life within." What is it? His flesh is the word, and his blood is the Holy Spirit. Whoever has received these has food, and has drink and clothing. I find fault with the others, who say that it will not rise. Then both are in want. You say the flesh will not rise; but tell me what will rise, so that we may honour you. You say: the spirit in the flesh, and this light too is in the flesh. This too is a word, being in the flesh; for whatever you say, you say nothing outside the flesh. It is necessary to rise in this flesh, since everything is in it. In this world, those who put on garments are better than the garments. In the kingdom of the heavens, the garments are better than those who have put them on.
 
-- ⟦ἑτοιμάζουσιν⟧, F3: ⲉⲧⲉ[…] ⲙ̄ⲙⲟⲟⲩ ⲉ- wants a verb taking the reflexive and an infinitive, read as ⲥⲃ̄ⲧⲱⲧ, "prepare". The bride has made herself ready (ἡτοίμασεν ἑαυτήν) and is given fine linen to wear (Rev 19:7–8).
+- ⟦ἑτοιμάζουσιν⟧, F3: ⲉⲧⲉ[…] ⲙ̄ⲙⲟⲟⲩ ⲉ- wants a verb taking the reflexive and an infinitive, read as ⲥⲃ̄ⲧⲱⲧ, "prepare". The bride has made herself ready (ἡτοίμασεν ἑαυτήν) and is given fine linen to wear (Rev 19:7–8). F2 supports it: ⲥⲟⲃⲧⲉ "prepare" is ἑτοιμάζω at unit 29.
 - ⲕⲁⲕⲁϩⲏⲩ is γυμνός and ⲕⲁⲕ ⲉϩⲏⲩ is ἐκδύομαι: the naked of Laodicea (Rev 3:17–18) and of 16:15, in relation.
 - ϩⲃ̄ⲥⲱ is ἱμάτιον throughout, the word for the garments of Sardis and Laodicea (Rev 3:4–5, 18), by rule R.
 - Flesh and blood: 1 Cor 15:50 is a check. The Coptic's future ⲛⲁ- governs over the parallel's οὐ δύναται (rule 6). John 6:53 is a check.
@@ -300,7 +300,7 @@ Units not yet composed are not printed. The closing (frame §4.2) follows unit 9
 
 **Coptic.** ⲡⲉϫⲁϥʼ ⲙ̅ⲫⲟⲟⲩ ⲉⲧⲙ̅ⲙⲁⲩ ϩⲛ̅ ⲧⲉⲩⲭⲁⲣⲓⲥⲧⲉⲓⲁ ϫⲉ ⲡⲉⲛⲧⲁϩϩⲱ<ⲧⲣ> ⲙ̅ⲡⲧⲉⲗⲉⲓⲟⲥ % ⲡⲟⲩⲟⲉⲓⲛʼ ⲉⲡⲡ<ⲛⲁ> ⲉⲧⲟⲩⲁⲁⲃʼ ϩⲟⲧⲣ̅ ⲛ̅ⲁⲅʼⲅⲉⲗⲟⲥ ⲉⲣⲟⲛʼ ϩⲱⲱⲛ ⲁ ⲛϩⲓⲕⲱⲛ · ⲙ̅ⲡⲣ̅ⲕⲁⲧⲁⲫⲣⲟⲛⲉⲓʼ ⲙ̅ⲡϩⲓⲉⲓⲃ%82 · ⲁϫⲛ̅ⲧϥʼ ⲅⲁⲣʼ ⲙⲛ̅ ϣϭⲟⲙʼ ⲉⲛⲁⲩ ⲉⲡ[2ⲣ̅]2ⲣⲟʼ · ⲙⲛ̅ ⲗⲁⲁⲩ ⲛⲁϣϯ ⲡⲉϥʼⲟⲩⲟⲉⲓ ⲉϩⲟⲩⲛʼ ⲉⲡⲣ̅ⲣⲟ ⲉϥʼⲕⲏⲕⲁϩⲏⲩʼ
 
-**Greek.** εἶπεν ἐν ἐκείνῃ τῇ ἡμέρᾳ ἐν τῇ εὐχαριστίᾳ· ὁ συζεύξας τὸ φῶς τὸ τέλειον τῷ πνεύματι τῷ ἁγίῳ, σύζευξον καὶ τοὺς ἀγγέλους ἡμῖν, ταῖς εἰκόσιν. μὴ καταφρονήσῃς τοῦ ἀρνίου· χωρὶς γὰρ αὐτοῦ οὐ δυνατὸν ἰδεῖν τὸν βασιλέα. οὐδεὶς δυνήσεται εἰσελθεῖν πρὸς τὸν βασιλέα γυμνὸς ὤν.
+**Greek.** εἶπεν ἐν ἐκείνῃ τῇ ἡμέρᾳ ἐν τῇ εὐχαριστίᾳ· ὁ συζεύξας τὸ φῶς τὸ τέλειον τῷ πνεύματι τῷ ἁγίῳ, σύζευξον καὶ τοὺς ἀγγέλους ἡμῖν, ταῖς εἰκόσιν. μὴ καταφρονήσῃς τοῦ ἀρνίου· ἄνευ γὰρ αὐτοῦ οὐ δυνατὸν ἰδεῖν τὸν βασιλέα. οὐδεὶς δυνήσεται εἰσελθεῖν πρὸς τὸν βασιλέα γυμνὸς ὤν.
 
 **English.** He said on that day, in the thanksgiving: "You who have yoked the perfect light to the Holy Spirit, yoke the angels to us also, to us the images." Do not despise the Lamb: without it no one can see the king. No one will be able to go in to the king naked.
 
@@ -360,7 +360,7 @@ Units not yet composed are not printed. The closing (frame §4.2) follows unit 9
 
 **Coptic.** ⲡⲉϫⲉ ⲛⲁⲡⲟⲥⲧⲟⲗⲟⲥ ⲛ̅ⲛ̅ⲙⲙⲁⲑⲏⲧⲏⲥ ϫⲉ ⲧⲙ̅ⲡⲣⲟⲥⲫⲟⲣⲁ ⲧⲏⲣⲥ̅ ⲙⲁⲣⲉⲥϫⲡⲟ̣ [ⲛ]ⲁ̣ⲥ ⲛ̅ⲟⲩϩⲙⲟⲩʼ ⲛⲉⲩⲙⲟⲩⲧⲉ [ⲉⲧⲥⲟⲫⲓ]ⲁ ϫⲉ ϩⲙⲟⲩ · ⲁϫⲛ<ⲧⲥ> ⲙⲁⲣⲉ ⲡⲣⲟⲥⲫ[ⲟⲣⲁ ϣⲱ]ⲡⲉ ⲉϥϣⲏⲡʼ · ⲧⲥⲟⲫⲓⲁ ⲇⲉ ⲟⲩⲥⲧⲉⲓⲣ[ⲁ ⲧⲉ ⲁϫⲛ̅] ϣⲏⲣⲉ · ⲇⲓⲁ ⲧⲟⲩⲧⲟ ⲉⲩⲙⲟⲩⲧⲉ ⲉⲣⲟ[ⲥ ϫⲉ ⲡⲕⲉ]ⲥⲉⲡⲉⲓ ⲛ̅ϩⲙⲟⲩ ⲡⲙⲁ ⲉⲧⲟⲩⲛⲁϣ̣[....]ⲛ̣̅ϣ̣ ⲛ̅ⲧⲟⲩϩⲉ ⲡⲡ<ⲛⲁ> ⲉⲧⲟⲩⲁⲁⲃ̣ [......] [ⲁⲩ]ⲱ̣ ⲛⲁϣ[ⲉ] ⲛⲉⲥϣⲏ̣ⲣⲉ
 
-**Greek.** εἶπον οἱ ἀπόστολοι τοῖς μαθηταῖς· πᾶσα ἡ προσφορὰ ἡμῶν κτησάσθω ἑαυτῇ ἅλα. ἐκάλουν [τὴν σοφίαν] ἅλα· χωρὶς αὐτῆς οὐ γίνεται προσφορὰ δεκτή. ἡ δὲ σοφία στεῖρά [ἐστιν, ἄτεκνος]. διὰ τοῦτο καλοῦσιν αὐτὴν τὸ λοιπὸν τοῦ ἁλός. ὅπου ⟦τρέφουσι⟧ κατὰ τὸν τρόπον αὐτῶν, τὸ πνεῦμα τὸ ἅγιον ⟦ἐκεῖ ἐστιν⟧, [καὶ] πολλὰ τὰ τέκνα αὐτῆς.
+**Greek.** εἶπον οἱ ἀπόστολοι τοῖς μαθηταῖς· πᾶσα ἡ προσφορὰ ἡμῶν κτησάσθω ἑαυτῇ ἅλα. ἐκάλουν [τὴν σοφίαν] ἅλα· ἄνευ αὐτῆς οὐ γίνεται προσφορὰ δεκτή. ἡ δὲ σοφία στεῖρά [ἐστιν, ἄτεκνος]. διὰ τοῦτο καλοῦσιν αὐτὴν τὸ λοιπὸν τοῦ ἁλός. ὅπου ⟦τρέφουσι⟧ κατὰ τὸν τρόπον αὐτῶν, τὸ πνεῦμα τὸ ἅγιον ⟦ἐκεῖ ἐστιν⟧, [καὶ] πολλὰ τὰ τέκνα αὐτῆς.
 
 **English.** The apostles said to the disciples: "Let our whole offering acquire salt for itself." They called [Wisdom] salt: without it no offering becomes acceptable. But Wisdom is barren, [without] child. For this reason they call her the remnant of the salt. Where they ⟦nourish⟧ in their own way, the Holy Spirit ⟦is there⟧, [and] her children are many.
 
@@ -379,3 +379,171 @@ Units not yet composed are not printed. The closing (frame §4.2) follows unit 9
 
 - ⲣ̄ⲣⲱⲙⲉ is ἄνθρωπος throughout, here "grown".
 - The heir who is a child is no different from a slave (Gal 4:1–2), a check; the slave and the son of unit 2.
+
+### 27 · ll. 298–302
+
+**Coptic.** ⲛⲉⲧⲥⲟⲣⲙʼ ⲛⲉⲧⲉ ⲡʼⲡ<ⲛⲁ> ϫⲡⲟ ⲙ̅ⲙⲟⲟⲩ ϣⲁⲩⲥⲱⲣⲙʼ ⲟⲛʼ ⲉⲃⲟⲗ ϩⲓⲧⲟⲟⲧϥʼ · ⲇⲓⲁ ⲧⲟⲩⲧⲟ ⲉⲃⲟⲗʼ ϩⲓⲧⲙ̅ ⲡⲓⲡ<ⲛⲁ> ⲟⲩⲱⲧʼ ϥϫⲉⲣⲟ ⲛ̅ϭⲓ ⲡⲕⲱϩⲧʼ ⲁⲩⲱ ϥⲱϣⲙ̅
+
+**Greek.** οἱ πλανώμενοι, οὓς τὸ πνεῦμα γεννᾷ, πλανῶνται πάλιν δι’ αὐτοῦ. διὰ τοῦτο διὰ τοῦ ἑνὸς πνεύματος ἐκείνου τὸ πῦρ καίεται καὶ σβέννυται.
+
+**English.** Those who go astray, whom the spirit begets, go astray again through it. For this reason, through that one spirit the fire burns and is quenched.
+
+- ⲥⲱⲣⲙ "go astray" is πλανάω, as is the Coptic's own loan ⲣ̄ⲡⲗⲁⲛⲁⲥⲑⲉ (unit 12). The deceiver of Rev 2:20 and 12:9 is ὁ πλανῶν.
+- ϫⲉⲣⲟ "burn" is καίω (λαμπάδες πυρὸς καιόμεναι, Rev 4:5); ⲱϣⲙ̄ is σβέννυμι.
+
+### 28 · ll. 302–307
+
+**Coptic.** ⲕⲉⲟⲩⲁ · ⲡⲉ ⲉ<ⲭⲁⲙⲱⲑ> ⲁⲩⲱ ⲕⲉⲟⲩⲁ ⲡⲉʼ ⲉ<ⲭⲙⲱⲑ> · ⲉ<ⲭⲁⲙⲱⲑ> ⲧⲉ ⲧⲥⲟⲫⲓⲁ ϩⲁⲡⲗⲱⲥ ⲉⲭⲙⲱⲑ ⲇⲉ ⲧⲉ ⲧⲥⲟⲫⲓⲁ ⲙ̅ⲡⲙⲟⲩ ⲉⲧⲉ ⲧⲁⲉⲓ ⲧⲉ [3ⲧⲥⲟⲫⲓⲁ ⲙ̅ⲡⲙⲟⲩ ⲉⲧⲉ ⲧⲁⲉⲓ ⲧⲉ]3 ⲉⲧⲥⲟⲟⲩⲛ ⲙ̅ⲡⲙⲟⲩ ⲧⲁⲉⲓ ⲉⲧⲟⲩⲙⲟⲩⲧⲉ ⲉⲣⲟⲥ ϫⲉ ⲧⲕⲟⲩⲉⲓ ⲛ̅ⲥⲟⲫⲓⲁ
+
+**Greek.** ἄλλο ἐστὶν Ἐχαμὼθ καὶ ἄλλο Ἐχμώθ. Ἐχαμὼθ ἡ σοφία ἐστὶν ἁπλῶς, Ἐχμὼθ δὲ ἡ σοφία τοῦ θανάτου, ἥ ἐστιν ἡ γινώσκουσα τὸν θάνατον, ἣν καλοῦσι τὴν μικρὰν σοφίαν.
+
+**English.** Echamoth is one thing and Echmoth another. Echamoth is Wisdom simply; but Echmoth is the Wisdom of death, the one that knows death, which is called the little Wisdom.
+
+- The seat's [3 … ]3 repeats the phrase before it ("the Wisdom of death, which is"); the Greek has it once.
+- Ἀχαμώθ in Irenaeus's account of the Valentinians (Adv. haer. 1.4.1) is a check; the Hebrew ḥokhmah "wisdom".
+
+### 29 · ll. 307–326
+
+**Coptic.** ⲟⲩⲛ̅ ϩⲛ̅ⲑⲏⲣⲓⲟⲛ ϣⲟⲟⲡʼ ⲉⲩϩⲩⲡⲟⲧⲁⲥⲥⲉ ⲙ̅ⲡⲣⲱⲙⲉ ⲛ̅ⲑⲉ ⲙ̅ⲡⲙⲁⲥⲉ ⲙⲛ̅ ⲡⲉⲓⲱ ⲙⲛ̅ ϩⲛ̅ⲕⲟⲟⲩⲉ ⲛ̅ⲧⲉⲉⲓⲙⲓⲛⲉ · ⲟⲩⲛ̅ ϩⲛ̅ⲕⲟⲟⲩⲉ ϣⲟⲟⲡʼ ⲉⲩϩⲩⲡⲟⲧⲁⲥⲥⲉ ⲁⲛʼ ⲉⲩⲟⲩⲁⲧʼ ϩⲛ̅ ⲛⲉⲣⲏⲙⲓⲁʼ · ⲡⲣⲱⲙⲉ ⲥⲕⲁⲉⲓ ⲛ̅ⲧⲥⲱϣⲉ ϩⲓⲧⲛ̅ ⲛ̅ⲑⲏⲣⲓⲟⲛ ⲉⲧϩⲩⲡⲟⲧⲁⲥⲥⲉ ⲁⲩⲱ ⲉⲃⲟⲗ ϩⲙ̅ ⲡⲁⲉⲓ ϥⲥⲟⲉⲓϣʼ ⲛ̅ⲧⲟϥʼ ⲙⲛ̅ ⲛ̅ⲑⲏⲣⲓⲟⲛ ⲉⲓⲧⲉ ⲛⲉⲧʼϩⲩⲡⲟⲧⲁⲥⲥⲉ ⲉⲓⲧⲉ ⲛⲉⲧʼϩⲩⲡⲟⲧⲁⲥⲥⲉ ⲁⲛ · ⲧⲁⲉⲓ ⲧⲉ ⲑⲉ ⲙ̅ⲡⲧⲉⲗⲓⲟⲥ ⲣ̅ⲣⲱⲙⲉ · ϩⲓⲧⲛ̅ ϩⲛ̅ⲇⲩⲛⲁⲙⲓⲥ % ⲉⲧϩⲩⲡⲟⲧⲁⲥʼⲥⲉ ⲉϥⲥⲕⲁⲉⲓ ⲟⲩⲟⲛʼ ⲛⲓⲙʼ ⲉϥⲥⲟⲃⲧⲉ ⲉⲧⲣⲟⲩϣⲱⲡⲉ · ⲉⲧⲃⲉ ⲡⲁⲉⲓ ⲅⲁⲣʼ ⲉⲡⲙⲁ ⲧⲏⲣϥʼ ⲁϩⲉⲣⲁⲧϥʼ ⲉⲓⲧⲉ ⲛⲉⲧⲛⲁⲛⲟⲩⲟⲩʼ ⲉⲓⲧⲉ ⲛⲉⲑⲟⲟⲩ ⲁⲩⲱ ⲛⲟⲩⲛⲁⲙʼ ⲙⲛ̅ ⲛ̅ϭⲃⲟⲩⲣ · ⲡⲉ<ⲡⲛⲁ> ⲉⲧⲟⲩⲁⲁⲃ ϥⲙⲟⲟⲛⲉ ⲟ̣[ⲩⲟ]ⲛ ⲛⲓ̣ⲙʼ · ⲁⲩⲱ ϥⲣ̅ⲁⲣⲭⲉⲓ ⲛ̅ⲛ̅ⲇⲩⲛⲁⲙⲓⲥ ⲧ[ⲏⲣⲟ]ⲩ̣ [ⲛ]ⲉ̣ⲧʼϩⲩⲡⲟⲧⲁⲥⲥⲉ ⲁⲩⲱ ⲛⲉⲧʼϩⲩⲡ[ⲟⲧⲁⲥⲥⲉ ⲁ]ⲛ ⲙⲛ̅ ⲛⲉⲧʼⲟⲩⲁⲧʼ ⲕⲁⲓ ⲅⲁⲣ ϥϭⲱⲉ̣[....]ϣ̣ ⲱⲧⲡʼ ⲙ̅ⲙⲟⲟⲩ ⲉϩ̣ⲟⲩⲛʼ ϫⲉ[ⲕⲁⲁⲥ ..]ϣⲁⲛʼⲟⲩⲱϣ ⲛⲟⲩϣ[ⲃ]ⲱ̣ⲕ̣ [ⲉⲃⲟⲗ]
+
+**Greek.** εἰσὶ θηρία ὑποτασσόμενα τῷ ἀνθρώπῳ, ὡς ὁ μόσχος καὶ ὁ ὄνος καὶ ἄλλα τοιαῦτα· εἰσὶ δὲ ἄλλα οὐχ ὑποτασσόμενα, μόνα ὄντα ἐν ταῖς ἐρημίαις. ὁ ἄνθρωπος ἀροτριᾷ τὸν ἀγρὸν διὰ τῶν θηρίων τῶν ὑποτασσομένων, καὶ ἐκ τούτου βόσκεται αὐτὸς καὶ τὰ θηρία, εἴτε τὰ ὑποτασσόμενα εἴτε τὰ οὐχ ὑποτασσόμενα. οὕτως ὁ τέλειος ἄνθρωπος· διὰ δυνάμεων ὑποτασσομένων ἀροτριᾷ, ἑτοιμάζων πάντα ἵνα γένηται. διὰ τοῦτο γὰρ ὁ τόπος ὅλος ἕστηκεν, εἴτε τὰ ἀγαθὰ εἴτε τὰ πονηρά, καὶ τὰ δεξιὰ καὶ τὰ ἀριστερά. τὸ πνεῦμα τὸ ἅγιον ποιμαίνει πάντας, καὶ ἄρχει πασῶν τῶν δυνάμεων, τῶν ὑποτασσομένων καὶ τῶν οὐχ ὑποτασσομένων καὶ τῶν μόνων. καὶ γὰρ ⟦κρατεῖ αὐτὰς καὶ⟧ κλείει ἔσω, ἵνα, [ἐὰν] θέλωσιν, μὴ δύνωνται [ἐξελθεῖν].
+
+**English.** There are beasts subject to the human, like the calf and the ass and others of the kind; and there are others not subject, living alone in the wildernesses. The human ploughs the field through the beasts that are subject, and from this is fed, the human and the beasts, whether the subject or those not subject. So it is with the perfect human: through powers that are subject the perfect human ploughs, preparing all things to come to be. For because of this the whole place stands, whether the good or the evil, the right and the left. The Holy Spirit shepherds all, and rules all the powers, the subject and those not subject and the solitary. For indeed it ⟦holds them and⟧ shuts them in, so that, [if] they want to, they cannot [go out].
+
+- ⲙⲁⲥⲉ is μόσχος, the second creature's likeness (Rev 4:7), by rule R.
+- ⲥⲟⲃⲧⲉ "prepare" is ἑτοιμάζω; this is the F2 warrant for unit 17's fill (ⲥⲃ̄ⲧⲱⲧ, its qualitative).
+- ⲙⲟⲟⲛⲉ "shepherd" is ποιμαίνω, by rule R: ποιμανεῖ αὐτούς (Rev 2:27, Thyatira; 7:17; 19:15). Where ⲙⲟⲟⲛⲉ is intransitive, "graze" (unit 10's fill), it is νέμομαι. This is a stated exception, the verb's two senses.
+- ⲱⲧⲡ ⲉϩⲟⲩⲛ "shut in" is κλείω, by rule R, Philadelphia's verb: ὁ ἀνοίγων καὶ οὐδεὶς κλείσει, καὶ κλείων καὶ οὐδεὶς ἀνοίγει (Rev 3:7). The powers shut in so that they cannot go out: the dragon seized, bound and shut in the abyss (ἐκράτησεν … ἔκλεισεν, Rev 20:2–3). This is the inverse of the pillar that goes out no more (3:12).
+- ⟦κρατεῖ αὐτὰς καὶ⟧, F3: the gap after ϥϭⲱⲉ[…] before ⲱⲧⲡ, filled from ἐκράτησεν (Rev 20:2) and κράτει (3:11). The letters are unresolved.
+- ⲩⲡⲟⲧⲁⲥⲥⲉ, ⲉⲣⲏⲙⲓⲁ, ⲁⲣⲭⲉⲓ are the Coptic's own Greek words; ⲥⲕⲁⲓ is ἀροτριάω; ⲥⲱϣⲉ is ἀγρός, as at unit 4.
+
+### 30 · ll. 326–339
+
+**Coptic.** [ⲡⲉⲛⲧ]ⲁ̣ⲩⲡⲗⲁⲥⲥⲉ ⲙ̅ⲙⲟϥ ⲛⲉ[ⲥⲱϥ · ⲁⲩⲱ ⲛ]ⲉⲕⲛⲁϩⲉ ⲁⲛⲉϥϣⲏⲣⲉ ⲉⲩⲟʼ ⲙ̅ⲡⲗⲁⲥⲙⲁ ⲛ̅ⲉⲩⲅⲉⲛⲏ̣ⲥ · ⲉϣϫⲉ ⲙ̅ⲡⲟⲩⲣ̣̅ⲡⲗⲁⲥⲥⲉ ⲙ̅ⲙⲟϥʼ ⲁⲗⲗⲁ ⲁⲩϫⲡⲟϥʼ ⲛⲉⲕʼⲛⲁϩⲉ ⲁⲡⲉϥʼⲥⲡⲉⲣⲙⲁ ⲉϥⲟ ⲛ̅ⲉⲩⲅⲉⲛⲏⲥ · ⲧⲉⲛⲟⲩ ⲇⲉ ⲁⲩⲡⲗⲁⲥⲥⲉ ⲙ̅ⲙⲟϥʼ ⲁϥʼϫⲡⲟ · ⲁϣ ⲛ̅ⲉⲩⲅⲉⲛⲉⲓⲁ ⲡⲉ ⲡⲁⲉⲓʼ · ϣⲟⲣⲡʼ ⲁⲧ<ⲙⲛⲧ>ⲛⲟⲉⲓⲕʼ ϣⲱⲡⲉ ⲙ̅ⲙⲛ̅ⲛ̅ⲥⲱⲥ ⲫⲱⲧⲃⲉ · ⲁⲩⲱ ⲁⲩϫⲡⲟϥʼ ⲉⲃⲟⲗʼ ϩⲛ̅ ⲧ<ⲙⲛⲧ>ⲛⲟⲉⲓⲕʼ · ⲛⲉ ⲡϣⲏⲣⲉ ⲅⲁⲣʼ ⲙ̅ⲫⲟϥʼ ⲡⲉ · ⲇⲓⲁ ⲧⲟⲩⲧⲟ ⲁϥϣⲱⲡⲉ ⲛ̅ϩⲁⲧⲃ̅ⲣⲱⲙⲉ ⲛ̅ⲑⲉ ⲙ̅ⲡⲉϥⲕⲉⲉⲓⲱⲧʼ · ⲁⲩⲱ ⲁϥⲙⲟⲩⲟⲩⲧʼ ⲙ̅ⲡⲉϥʼⲥⲟⲛ · ⲕⲟⲓⲛⲱⲛⲓⲁ ⲇⲉ ⲛⲓⲙʼ ⲛ̅ⲧⲁϩϣⲱⲡⲉ ⲉⲃⲟⲗ ϩⲛ̅ ⲛⲉϯⲛⲉ ⲁⲛʼ ⲛ̅ⲛⲟⲩⲉⲣⲏⲩ ⲟⲩ<ⲙⲛⲧ>ⲛⲟⲉⲓⲕʼ ⲧⲉʼ
+
+**Greek.** [ὃν] ἔπλασαν [καλὸς ἦν, καὶ] εὕροις ἂν τοὺς υἱοὺς αὐτοῦ πλάσματα εὐγενῆ. εἰ μὴ ἐπλάσθη ἀλλ’ ἐγεννήθη, εὕροις ἂν τὸ σπέρμα αὐτοῦ εὐγενὲς ὄν. νῦν δὲ ἐπλάσθη καὶ ἐγέννησεν· ποία εὐγένεια αὕτη; πρῶτον ἐγένετο μοιχεία, μετὰ ταῦτα φόνος. καὶ ἐγεννήθη ἐκ μοιχείας· υἱὸς γὰρ ἦν τοῦ ὄφεως. διὰ τοῦτο ἐγένετο ἀνθρωποκτόνος, ὡς καὶ ὁ πατὴρ αὐτοῦ, καὶ ἀπέκτεινε τὸν ἀδελφὸν αὐτοῦ. πᾶσα δὲ κοινωνία ἡ γενομένη ἐν τοῖς μὴ ὁμοίοις ἀλλήλοις μοιχεία ἐστίν.
+
+**English.** [The one] they formed [was beautiful, and] you would find his sons noble formations. Had he not been formed but begotten, you would find his seed noble. But now he was formed, and he begot. What nobility is this? First adultery came to be, after it murder. And he was begotten of adultery, for he was the son of the serpent. For this reason he became a murderer, like his father too, and he killed his brother. Every union that has come to be between those unlike one another is adultery.
+
+- ⲡⲗⲁⲥⲥⲉ, ⲡⲗⲁⲥⲙⲁ, ⲉⲩⲅⲉⲛⲏⲥ, ⲉⲩⲅⲉⲛⲉⲓⲁ, ⲕⲟⲓⲛⲱⲛⲓⲁ, ⲥⲡⲉⲣⲙⲁ are the Coptic's own Greek words. ἔπλασεν is the verb of Gen 2:7 LXX, a check.
+- ϩⲟϥ "serpent" is ὄφις, by rule R: ὁ ὄφις ὁ ἀρχαῖος (Rev 12:9). ⲙⲛ̄ⲧⲛⲟⲉⲓⲕ is μοιχεία (Thyatira's μοιχεύοντας, Rev 2:22).
+- ϩⲁⲧⲃ̄ⲣⲱⲙⲉ is ἀνθρωποκτόνος, a calque. The eastern letter that says it is John's: Cain, who was of the evil one and slew his brother; whoever hates a brother is ἀνθρωποκτόνος (1 John 3:12–15). This is a check and a relation on the eastern front; ἀνθρωποκτόνος ἦν ἀπ’ ἀρχῆς (John 8:44) is a check.
+- The unit does not name Cain; the Greek does not either.
+
+### 31 · ll. 339–363
+
+**Coptic.** ⲡⲛⲟⲩⲧⲉ ⲟⲩϫϭⲓⲧ ⲡⲉ · ⲛ̅ⲑⲉ ⲛ̅ⲛ̅ϫⲱϭⲉ ⲉⲧⲛⲁⲛⲟⲩⲟⲩ ϣⲁⲩⲙⲟⲩⲧⲉ ⲉⲣⲟⲟⲩʼ ϫⲉ ⲛⲁⲗⲏⲑⲓⲛⲟⲛ ϣⲁⲩⲙⲟⲩ ⲙⲛ̅ ⲛⲉⲛʼⲧⲁⲩϫⲱϭⲉ ϩⲣⲁⲓ̈ ⲛ̅ϩⲏⲧⲟⲩ ⲧⲁʼⲉⲓ ⲧⲉ ⲑⲉ ⲛ̅ⲛⲉⲛʼⲧⲁ ⲡⲛⲟⲩⲧⲉ ϫⲟϭⲟⲩʼ · ⲉⲡⲉⲓⲇⲏ ϩⲛ̅ⲛⲁⲧʼⲙⲟⲩ ⲛⲉ ⲛⲉϥϫⲱϭⲉ ϣⲁⲩⲣ̅ ⲁⲧⲙⲟⲩ ⲉⲃⲟⲗʼ % ϩⲓⲧⲟⲟⲧϥʼ ⲛ̅ⲛⲉϥʼⲡⲁϩⲣⲉʼ ⲡⲛⲟⲩⲧⲉ ⲇⲉ ⲣ̅ⲃⲁⲡⲧⲓⲍⲉ ⲛ̅ⲛⲉⲧϥⲣ̅ⲃⲁⲡⲧⲓⲍⲉ ⲙ̅ⲙⲟⲟⲩ ϩⲛ̅ ⲟⲩⲙⲟⲟⲩ ⲙⲛ̅ [4ⲟⲩ]4 ϭⲟⲙʼ ⲛ̅ⲧⲉ ⲗⲁⲁⲩ ⲛⲁⲩʼ ⲁⲗⲁⲁⲩ ϩⲛ̅ ⲛⲉⲧʼⲥⲙⲟⲛⲧʼ ⲉⲓ ⲙⲏⲧⲓ ⲛ̅ⲧⲉ ⲡⲉⲧⲙ̅ⲙⲁⲩ ϣⲱⲡⲉ ⲛ̅ⲑⲉ ⲛ̅ⲛⲉⲧⲙ̅ⲙⲁⲩ · ⲛ̅ⲑⲉ ⲙ̅ⲡⲣⲱⲙⲉ ⲁⲛ ⲉϥϩⲙ̅ ⲡⲕⲟⲥⲙⲟⲥ ϥⲛⲁⲩ ⲉⲡⲣⲏ ⲉϥⲟ ⲣ̅ⲣⲏ ⲁⲛ · ⲁⲩⲱ ϥⲛⲁⲩ ⲉⲧⲡⲉ ⲙⲛ̅ ⲡⲕⲁϩ <ⲙⲛ> ⲛ̅ⲕⲉϩⲃⲏⲩⲉ ⲧⲏⲣⲟⲩ ⲉⲛʼⲧⲟϥʼ ⲁⲛ ⲡⲉ ⲛⲉⲧⲙ̅ⲙⲁⲩ · ⲧⲁⲉⲓ ⲧⲉ ⲑⲉ ϩⲣⲁⲓ̈ ϩⲛ̅ ⲧⲙⲉ · ⲁⲗⲗⲁ ⲁⲕʼⲛⲁⲩ ⲉⲗⲁⲁⲩʼ ⲛ̅ⲧⲉ ⲡⲙⲁ ⲉⲧⲙ̅ⲙⲁⲩ ⲉⲕʼϣⲱⲡⲉ ⲛ̅ⲛⲉⲧⲙ̅ⲙⲁⲩʼ · ⲁⲕⲛⲁⲩ ⲁⲡ<ⲡⲛⲁ> ⲁⲕʼϣⲱⲡⲉ ⲙ̅ⲡ<ⲛⲁ> · ⲁⲕ̣ⲛⲁ̣[ⲩ ⲁ]ⲡ<ⲭⲥ> ⲁⲕϣⲱⲡⲉ ⲛ̅ⲭⲥ̅ · ⲁⲕⲛⲁⲩ ⲁⲡ̣[ⲉⲓⲱⲧ ⲕ]ⲛⲁϣⲱⲡⲉ ⲛ̅ⲉⲓⲱⲧʼ · ⲇⲓⲁ ⲧⲟⲩⲧⲟ [ⲛ̅ⲛⲉⲉⲓⲙⲁ] ⲙⲉⲛ ⲕⲛⲁⲩ ⲁϩⲱⲃ ⲛⲓⲙʼ ⲁⲩⲱ ⲕ̣[ⲛⲁⲩ ⲉⲣⲟ]ⲕʼ ⲁⲛ ⲟⲩⲁⲁⲕʼ ⲕⲛⲁⲩ ⲇⲉ ⲉⲣⲟⲕʼ ⲙ̅ⲡ̣[ⲙⲁ ⲉⲧⲙ̅]ⲙⲁⲩ · ⲡⲉⲧⲕⲛⲁⲩ ⲅⲁⲣʼ ⲉⲣⲟϥʼ ⲉⲕⲛⲁϣ[ⲱⲡⲉ ⲙ̅ⲙ]ⲟϥ̣
+
+**Greek.** ὁ θεὸς βαφεύς ἐστιν. ὡς τὰ βάμματα τὰ ἀγαθά, ἃ καλοῦσιν ἀληθινά, ἀποθνῄσκουσι μετὰ τῶν βαφέντων ἐν αὐτοῖς, οὕτως καὶ οὓς ὁ θεὸς ἔβαψεν· ἐπειδὴ ἀθάνατά ἐστι τὰ βάμματα αὐτοῦ, γίνονται ἀθάνατοι διὰ τῶν φαρμάκων αὐτοῦ. ὁ δὲ θεὸς βαπτίζει οὓς βαπτίζει ἐν ὕδατι. οὐ δυνατόν τινα ἰδεῖν τι τῶν ὀρθῶν, εἰ μὴ ἐκεῖνος γένηται ὡς ἐκεῖνα. οὐχ ὡς ὁ ἄνθρωπος ὁ ἐν τῷ κόσμῳ· ὁρᾷ τὸν ἥλιον οὐκ ὢν ἥλιος, καὶ ὁρᾷ τὸν οὐρανὸν καὶ τὴν γῆν καὶ τὰ ἄλλα πάντα, οὐκ ὢν ἐκεῖνα. οὕτως ἐστὶν ἐν τῇ ἀληθείᾳ· ἀλλ’ εἶδές τι τοῦ τόπου ἐκείνου, καὶ ἐγένου ἐκεῖνα. εἶδες τὸ πνεῦμα, ἐγένου πνεῦμα· εἶδες τὸν Χριστόν, ἐγένου Χριστός· εἶδες [τὸν πατέρα], γενήσῃ πατήρ. διὰ τοῦτο [ἐνταῦθα] μὲν ὁρᾷς πάντα, καὶ [σεαυτὸν] οὐχ ὁρᾷς μόνον· ὁρᾷς δὲ σεαυτὸν ἐν [τῷ τόπῳ ἐκείνῳ]· ὃ γὰρ ὁρᾷς, [γενήσῃ].
+
+**English.** God is a dyer. As the good dyes, which are called true, die with the things dyed in them, so it is with those whom God has dyed: since his dyes are deathless, they become deathless through his dyes. And God dips those he dips in water. No one can see anything of what is correct unless that one becomes like it. Not as the human in the world: the human sees the sun without being a sun, and sees heaven and earth and all other things without being them. So it is in the truth: you saw something of that place, and you became those things. You saw the spirit, you became spirit; you saw the Christ, you became Christ; you saw [the Father], you will become Father. For this reason [here] you see everything and do not see [yourself] alone, but you see yourself in [that place]; for what you see, [you will become].
+
+- ϫϭⲓⲧ "dyer" is βαφεύς and ϫⲱϭⲉ "dye" is βάπτω; ⲡⲁϩⲣⲉ, the dyer's drug, is φάρμακον, the Greek word for both. The Coptic's loan ⲃⲁⲡⲧⲓⲍⲉ stands beside them, so the Greek sets βαπτίζω beside βάπτω. The Coptic has no such pair. This is recorded, not argued.
+- ⲁⲗⲏⲑⲓⲛⲟⲛ is the Coptic's own Greek word: ὁ ἀληθινός, the title of Philadelphia's speaker (Rev 3:7), in relation.
+- ⲥⲙⲟⲛⲧ is ὀρθός, as at unit 7. The seat's [4 … ]4 before ϭⲟⲙ sets apart letters as superfluous; the Greek omits them.
+
+### 32 · ll. 363–369
+
+**Coptic.** ⲧⲡⲓⲥⲧⲓⲥ ϫⲓ · ⲧⲁⲅⲁⲡⲏʼ ⲥϯ · ⲙ[ⲛ̅ ⲗⲁⲁⲩ ⲛⲁϣ][ϫⲓ] ⲁ̣ϫⲛ̅ ⲧⲡⲓ̣ⲥⲧⲓⲥ · [ⲙ]ⲛ̅ ⲗⲁⲁⲩ ⲛⲁϣϯ ⲁϫⲛ̅ ⲁⲅⲁⲡⲏ · ⲉⲧⲃⲉ ⲡⲁⲉⲓʼ ϫⲉⲕⲁⲁⲥ ⲙⲉⲛʼ ⲉⲛⲁϫⲓ ⲧⲛ̅ⲣ̅ⲡⲓⲥⲧⲉⲩⲉ ϣⲓⲛⲁ · ⲇ[2ⲉ]2 ⲉⲛⲁⲙⲉ ⲛ̅ⲧⲛ̅ϯ · ⲉⲡⲉⲓ ⲉⲣϣⲁ ⲟⲩⲁ ϯ ϩⲛ̅ ⲟⲩⲁⲅⲁⲡⲏ ⲁⲛ ⲙⲛ̅ⲧⲉϥ ⲱⲫⲉⲗⲉⲓⲁ ϩⲙ̅ ⲡⲉⲛⲧⲁϥⲧⲁⲁϥʼ · ⲡⲉⲛⲧⲁϩϫⲓ ⲡϫⲟⲉⲓⲥ ⲁⲛ ⲟ ⲛⲛ̅ϩⲉⲃⲣⲁⲓⲟⲥ ⲉⲧⲓ
+
+**Greek.** ἡ πίστις λαμβάνει, ἡ ἀγάπη δίδωσιν. [οὐδεὶς δυνήσεται λαβεῖν] ἄνευ τῆς πίστεως· οὐδεὶς δυνήσεται δοῦναι ἄνευ ἀγάπης. διὰ τοῦτο, ἵνα μὲν λάβωμεν, πιστεύομεν· ἵνα δὲ ἀγαπήσωμεν, δίδομεν. ἐπεὶ ἐάν τις δῷ μὴ ἐν ἀγάπῃ, οὐκ ἔχει ὠφέλειαν ἐξ οὗ ἔδωκεν. ὁ μὴ λαβὼν τὸν κύριον ἔτι Ἑβραῖός ἐστιν.
+
+**English.** Faith receives; love gives. [No one will be able to receive] without faith; no one will be able to give without love. For this reason, that we may receive, we believe; and that we may love, we give. For if anyone gives not in love, there is no profit in what was given. Whoever has not received the Lord is still a Hebrew.
+
+- ⲁϫⲛ̄ "without" is ἄνευ throughout, and the Coptic's own loan ⲭⲱⲣⲓⲥ is χωρίς (unit 9), so the Greek keeps them apart.
+- ⲙⲉ "love" is ἀγαπάω, as in the Greek Thomas; ⲱⲫⲉⲗⲉⲓⲁ is the Coptic's own Greek word. 1 Cor 13:3 is a check.
+- Still a Hebrew: the unit closes where unit 1 opened.
+
+### 33 · ll. 369–380
+
+**Coptic.** ⲛ̅ⲁⲡⲟⲥⲧⲟⲗⲟⲥ ⲉⲧϩⲓ ⲧⲛ̅ⲛⲉϩⲏ ⲧⲉⲉⲓϩⲉ ⲛⲉⲩⲙⲟⲩⲧⲧⲉ ϫⲉ ⲓ<ⲏⲥ> ⲡⲛⲁⲍⲱⲣⲁⲓⲟⲥ ⲙⲉⲥⲥⲓⲁⲥ ⲉⲧⲉ ⲡⲁⲉⲓ ⲡⲉ <ⲓⲏⲥ> ⲡⲛⲁⲍⲱⲣⲁⲓⲟⲥ ⲡⲉ<ⲭⲥ>ʼ · ⲡϩⲁⲉ ⲣ̅ⲣⲁⲛʼ ⲡⲉ ⲡⲉⲭⲥ̅ · ⲡϣⲟⲣⲡʼ ⲡⲉ <ⲓⲥ> · ⲡⲉⲧϩⲛ̅ ⲧⲙⲏⲧⲉ ⲡⲉ ⲡⲛⲁⲍⲁⲣⲏⲛⲟⲥ · ⲙⲉⲥⲥⲓⲁⲥʼ ⲟⲩⲛ̅ⲧⲁϥʼ ⲥⲏⲙⲁⲥⲓⲁ ⲥⲛ̅ⲧⲉ ⲁⲩⲱ ⲡⲉⲭ<ⲣⲥ> ⲁⲩⲱ ⲡⲉⲧϣⲏⲩ · <ⲓⲥ> ⲙ̅<ⲙⲛⲧ>ϩⲉⲃⲣⲁⲓⲟⲥ ⲡⲉ ⲡⲥⲱⲧⲉ · ⲛⲁⲍⲁⲣⲁ ⲧⲉ ⲧⲁⲗⲏⲑⲉⲓⲁ · ⲡⲛⲁⲍⲁⲣⲏⲛⲟⲥ [4ⲛⲉ]4 ϭⲉ ⲧⲉ ⲧⲁⲗⲏⲑⲉⲓⲁ · % ⲡⲉ ⲡ<ⲭⲥ> % ⲛ̅ⲧⲁⲩϣⲓⲧϥʼ · ⲡⲛⲁⲍⲁⲣⲏⲛⲟⲥ ⲙⲛ̅ <ⲓⲥ> ⲛⲉⲛⲧⲁⲩϣⲓⲧⲟⲩ
+
+**Greek.** οἱ ἀπόστολοι οἱ πρὸ ἡμῶν οὕτως ἐκάλουν αὐτόν· Ἰησοῦς ὁ Ναζωραῖος Μεσσίας, ὅ ἐστιν Ἰησοῦς ὁ Ναζωραῖος ὁ Χριστός. τὸ ἔσχατον ὄνομα ὁ Χριστός ἐστιν, τὸ πρῶτον Ἰησοῦς, τὸ ἐν μέσῳ ὁ Ναζαρηνός. Μεσσίας δύο ἔχει σημασίας, καὶ ὁ Χριστὸς καὶ ὁ μεμετρημένος. Ἰησοῦς Ἑβραϊστὶ ἡ λύτρωσίς ἐστιν. Ναζαρὰ ἡ ἀλήθειά ἐστιν· ὁ Ναζαρηνὸς οὖν ἡ ἀλήθεια. ὁ Χριστὸς ὃν ἐμέτρησαν· ὁ Ναζαρηνὸς καὶ Ἰησοῦς οὓς ἐμέτρησαν.
+
+**English.** The apostles before us called him this: Jesus the Nazorean Messias, that is, Jesus the Nazorean the Christ. The last name is Christ, the first is Jesus, the one in the middle is the Nazarene. Messias has two meanings: both "the Christ" and "the measured". Jesus in Hebrew is "the redemption". Nazara is "the truth": so the Nazarene is the truth. The Christ is the one they measured; the Nazarene and Jesus are the ones they measured.
+
+- ⲡϣⲟⲣⲡ, ⲡϩⲁⲉ, ⲧⲙⲏⲧⲉ are ὁ πρῶτος, ὁ ἔσχατος, ἐν μέσῳ, by rule R. Relation: ὁ πρῶτος καὶ ὁ ἔσχατος (Rev 1:17; 2:8, Smyrna; 22:13), and the one ἐν μέσῳ τῶν λυχνιῶν (1:13; 2:1). The middle name stands where the book stands in the frame.
+- ϣⲓ "measure" is μετρέω, by rule R: μέτρησον τὸν ναόν (Rev 11:1); the city measured with the golden reed (21:15–17).
+- ⲥⲱⲧⲉ is λύτρωσις, as ⲥⲱⲧⲉ is λυτρόω at unit 5. ⲥⲏⲙⲁⲥⲓⲁ is the Coptic's own Greek word; ⲁⲗⲏⲑⲉⲓⲁ here is the Coptic's loan, beside its native ⲙⲉ (both ἀλήθεια).
+- The seat's [4 … ]4 sets ⲛⲉ apart; the signs (%) around ⲡⲭⲥ̄ are passed through.
+
+### 34 · ll. 380–389
+
+**Coptic.** ⲡⲙⲁⲣⲅⲁⲣⲓⲧⲏⲥ ⲉⲩϣⲁⲛⲛⲟϫϥʼ ⲉⲡⲓⲧⲛ̅ ⲉⲡⲃⲟⲣⲃⲟⲣⲟⲛ ϣⲁϥϣⲱⲡⲉ [3ϣⲁϥϣⲱⲡⲉ ⲁⲛʼ]3 ⲉϥϣⲏⲥ ⲛ̅ϩⲟⲩⲟ ⲟⲩⲧⲉ ⲉⲩϣⲁⲧⲁϩⲥϥʼ ⲛ̅ⲛⲁⲡⲟⲃⲁⲣⲥⲓⲙⲟⲛ ⲉϥⲛⲁϣⲱⲡⲉ [2ⲁⲛ]2 ⲉϥⲧⲁⲉⲓⲏⲩʼ · ⲁⲗⲗⲁ ⲟⲩⲛ̅ⲧⲁϥʼ ⲙ̅ⲙⲁⲩ ⲙ̅ⲡⲧⲁⲉⲓⲟ ϩⲁϩⲧⲛ̅ ⲡⲉϥʼϫⲟⲉⲓⲥʼ ⲟⲩⲟⲉⲓϣ ⲛⲓⲙʼ · ⲧⲁⲉⲓ ⲧⲉ ⲑⲉ ⲛ̅ⲛ̅ϣⲏⲣⲉ ⲙ̅ⲡⲛⲟⲩⲧⲉ ϩⲛ̅ ⲛⲉⲧⲟⲩⲛⲁϣⲱⲡⲉ ⲛ̅ϩⲏⲧⲟⲩ ⲉⲧⲓ ⲟⲩⲛ̅ⲧⲁⲩ ⲙ̅ⲙⲁⲩ ⲙ̅ⲡⲧⲁⲉⲓⲟ ϩⲁϩⲧⲙ̅ ⲡⲟⲩⲉⲓⲱⲧʼ
+
+**Greek.** ὁ μαργαρίτης, ἐὰν βληθῇ κάτω εἰς τὸν βόρβορον, οὐ γίνεται ἀτιμότερος· οὐδὲ ἐὰν χρισθῇ ὀποβαλσάμῳ, γενήσεται τιμιώτερος· ἀλλ’ ἔχει τὴν τιμὴν παρὰ τῷ κυρίῳ αὐτοῦ πάντοτε. οὕτως οἱ υἱοὶ τοῦ θεοῦ· ὅπου ἂν ὦσιν, ἔτι ἔχουσι τὴν τιμὴν παρὰ τῷ πατρὶ αὐτῶν.
+
+**English.** The pearl, if cast down into the mud, does not become the less honoured; nor, if anointed with balsam, will it become the more precious; but it has its worth with its owner at all times. So with the sons of God: wherever they may be, they still have their worth with their Father.
+
+- The negative in the first clause stands in the seat's [3 … ]3, the second in its [2 … ]2. The sense wants both, and the Greek reads both.
+- ⲧⲁⲉⲓⲟ "worth" is τιμή, with ⲧⲁⲉⲓⲏⲩ τίμιος and ϣⲏϣ ἄτιμος (unit 16). ⲧⲱϩⲥ "anoint" is χρίω throughout. ⲙⲁⲣⲅⲁⲣⲓⲧⲏⲥ, ⲃⲟⲣⲃⲟⲣⲟⲛ, ⲁⲡⲟⲃⲁⲣⲥⲓⲙⲟⲛ (ὀποβάλσαμον) are the Coptic's own Greek words.
+- The twelve gates are twelve pearls (Rev 21:21), in relation; Matt 7:6 and 13:45–46 are checks.
+
+### 35 · ll. 389–398
+
+**Coptic.** ⲉⲕʼϣⲁϫⲟⲟⲥ ϫⲉ ⲁⲛⲟⲕʼ ⲟⲩⲓ̈ⲟⲩⲇⲁⲓ̈ ⲙⲛ̅ ⲗⲁⲁⲩ ⲛⲁⲕⲓⲙʼ · ⲉⲕϣⲁϫⲟⲟⲥʼ ϫⲉ ⲁⲛⲟⲕʼ ⲟⲩϩⲣⲱⲙⲁⲓⲟⲥ ⲙⲛ̅ ⲗⲁⲁⲩ ⲛⲁⲣ̅ⲧⲁⲣⲁⲥⲥⲉ · ⲉⲕϣⲁϫⲟⲟⲥ ϫⲉ ⲁⲛⲟ[ⲕ ⲟ]ⲩϩⲉ̣ⲗ̣ⲗⲏⲛ ⲟⲩⲃⲁⲣⲃⲁⲣ̣ⲟⲥ ⲟⲩϩⲙ<ϩⲁⲗ> [ⲟⲩⲉⲗⲉⲩ]ⲑⲉⲣⲟⲥ ⲙⲛ̅ ⲗⲁⲁⲩ ⲛⲁϣⲧⲟⲣⲧⲣ̅ · ⲉⲕ[ϣⲁϫⲟⲟⲥ] ϫⲉ ⲁⲛⲟⲕʼ ⲟⲩⲭⲣⲏⲥ̣ⲧⲓⲁⲛⲟⲥ ⲡ[.....] ⲛⲁⲛⲟⲉⲓⲛ · ⲛ̅ⲅⲉⲛⲟⲓⲧⲟ̣ ⲛ̅ⲧⲁϣ̣[... ⲛ̅ⲧ]ⲉⲉⲓⲙⲉⲓⲛⲉ ⲡⲁⲉⲓʼ ⲉ[ⲧ]ⲉ̣ .[.....] ⲛⲁϣϩⲩⲡⲟⲙⲉⲓⲛⲉ ⲁⲛʼ ⲉ[ⲥⲱⲧⲙ̅ ⲉⲡ]ⲉ̣ϥⲣⲁⲛʼ
+
+**Greek.** ἐὰν εἴπῃς· ἐγὼ Ἰουδαῖός εἰμι, οὐδεὶς κινηθήσεται. ἐὰν εἴπῃς· ἐγὼ Ῥωμαῖός εἰμι, οὐδεὶς ταραχθήσεται. ἐὰν εἴπῃς· ἐγὼ Ἕλλην, βάρβαρος, δοῦλος, [ἐλεύθερος], οὐδεὶς θορυβηθήσεται. ἐὰν [εἴπῃς]· ἐγὼ Χριστιανός εἰμι, ὁ ⟦Σατανᾶς⟧ σεισθήσεται. γένοιτό μοι ⟦γενέσθαι⟧ τοιούτῳ, οὗ ⟦οἱ ἄρχοντες⟧ οὐ δυνήσονται ὑπομεῖναι [ἀκοῦσαι] τὸ ὄνομα.
+
+**English.** If you say, "I am a Jew," no one will be moved. If you say, "I am a Roman," no one will be troubled. If you say, "I am a Greek, a barbarian, a slave, [a free one]," no one will be disturbed. [If you say], "I am a Christian," ⟦Satan⟧ will shake. Would that I might ⟦become⟧ such a one, whose name ⟦the archons⟧ will not be able to bear [to hear].
+
+- ⟦Σατανᾶς⟧, F3: ⲡ[…] wants a masculine singular before ⲛⲁⲛⲟⲉⲓⲛ. Philip's archons (F2) are plural and do not fit the article. The unit opens on "if you say, I am a Jew", the transform of τῶν λεγόντων ἑαυτοὺς Ἰουδαίους εἶναι in the synagogue τοῦ Σατανᾶ (Rev 3:9). The demons believe and shudder (Jas 2:19), an eastern check.
+- ⟦γενέσθαι⟧, F1: ⲛ̄ⲧⲁϣ[…] before the received ⲛ̄ⲧ]ⲉⲉⲓⲙⲉⲓⲛⲉ wants "become" (ϣ[ⲱⲡⲉ]).
+- ⟦οἱ ἄρχοντες⟧, F2: the subject of ⲛⲁϣϩⲩⲡⲟⲙⲉⲓⲛⲉ, Philip's archons (units 9, 11).
+- ⲩⲡⲟⲙⲉⲓⲛⲉ is the Coptic's own Greek word: τὸν λόγον τῆς ὑπομονῆς μου (Rev 3:10), in relation. ⲕⲓⲙ "move" is κινέω, by rule R (κινήσω τὴν λυχνίαν σου, 2:5; 6:14); ⲛⲟⲉⲓⲛ "shake" is σείω (6:13); ϣⲧⲟⲣⲧⲣ̄ is θορυβέω; ⲧⲁⲣⲁⲥⲥⲉ and ⲅⲉⲛⲟⲓⲧⲟ are the Coptic's own.
+
+### 36 · ll. 398–403
+
+**Coptic.** ⲡⲛⲟⲩⲧⲉ ⲟⲩⲁⲙⲣⲱʼ ⲙⲉ ⲡⲉ · ⲇⲓⲁ ⲧⲟⲩⲧⲟ ⲥⲉ̣[ϣⲱ]ⲱⲧ̣ ⲙ̣̅ⲡⲣⲱⲙ̣[ⲉ] ⲛⲁϥ · ϩⲁ ⲧⲉϩⲏ ⲉⲙⲡⲁⲧⲟⲩϣⲱⲱⲧʼ ⲙ̅ⲡⲣⲱⲙⲉ ⲛⲉⲩϣⲱⲱⲧʼ ⲛ̅ϩⲛ̅ⲑⲏⲣⲓⲟⲛ · ⲛⲉ ϩⲛ̅ⲛⲟⲩⲧⲉ ⲅⲁⲣ ⲁⲛ ⲛⲉ ⲛⲁⲉⲓ ⲉⲧⲟⲩϣⲱⲱⲧʼ ⲛⲁⲩ
+
+**Greek.** ὁ θεὸς ἀνθρωποφάγος ἐστίν· διὰ τοῦτο σφάζουσι τὸν ἄνθρωπον αὐτῷ. πρὸ τοῦ σφάζειν τὸν ἄνθρωπον ἔσφαζον θηρία· οὐ γὰρ θεοὶ ἦσαν οἷς ἔσφαζον.
+
+**English.** God is an eater of humans; for this reason they slaughter the human to him. Before they slaughtered the human, they slaughtered beasts; for those to whom they slaughtered were not gods.
+
+- ⲁⲙⲣⲱⲙⲉ is ἀνθρωποφάγος, a calque. ϣⲱⲱⲧ "slaughter" is σφάζω, by rule R: the Lamb ὡς ἐσφαγμένον (Rev 5:6, 9, 12; 13:8). Unit 10's beasts and its human offered to God return.
+
+### 37 · ll. 403–409
+
+**Coptic.** ⲛ̅ⲥⲕⲉⲩⲟⲥ ⲛ̅ⲛⲁⲃⲁϭⲏⲉⲓⲛ ⲙⲛ̅ ⲛ̅ⲥⲕⲉⲩⲟⲥ ⲃ̅ⲃⲗϫⲉ ϣⲁⲩϣⲱⲡⲉ ⲉⲃⲟⲗ ϩⲓⲧⲙ̅ ⲡⲕⲱϩⲧ ⲁⲗⲗⲁ ⲛ̅ⲥⲕⲉⲩⲟⲥ ⲛ̅ⲛⲁⲃⲁϭⲏⲉⲓⲛ ⲉⲩϣⲁⲟⲩⲱϭⲡʼ ⲡⲁⲗⲓⲛʼ ϣⲁⲩⲧⲁⲙⲓⲟⲟⲩ · ⲛ̅ⲧⲁⲩϣⲱⲡⲉ ⲅⲁⲣ ⲉⲃⲟⲗ ϩⲛ̅ ⲟⲩ<ⲡⲛⲁ> · ⲛ̅ⲥⲕⲉⲩⲟⲥ ⲇⲉ ⲃ̅ⲃⲗ̅ϫⲉ ⲉⲩϣⲁⲟⲩⲱϭⲡʼ ϣⲁⲩⲧⲁⲕⲟ ⲛ̅ⲧⲁⲩϣⲱⲡⲉ ⲅⲁⲣ ⲭⲱⲣⲓⲥ ⲛⲓϥⲉ
+
+**Greek.** τὰ σκεύη τὰ ὑάλινα καὶ τὰ σκεύη τὰ κεραμικὰ διὰ τοῦ πυρὸς γίνονται. ἀλλὰ τὰ σκεύη τὰ ὑάλινα, ἐὰν συντριβῶσι, πάλιν ποιοῦνται· διὰ πνεύματος γὰρ ἐγένοντο. τὰ δὲ σκεύη τὰ κεραμικά, ἐὰν συντριβῶσιν, ἀπόλλυνται· χωρὶς γὰρ πνοῆς ἐγένοντο.
+
+**English.** Glass vessels and earthen vessels both come to be through fire. But glass vessels, if they break, are made again, for they came to be through spirit. Earthen vessels, if they break, perish, for they came to be without breath.
+
+- ⲟⲩⲱϭⲡ "break" is συντρίβω and ⲥⲕⲉⲩⲟⲥ ⲃ̄ⲃⲗ̄ϫⲉ is σκεῦος κεραμικόν, by rule R: ὡς τὰ σκεύη τὰ κεραμικὰ συντρίβεται (Rev 2:27, Thyatira). The unit's shattered earthenware is the shepherd's rod's.
+- ⲃⲁϭⲏⲉⲓⲛ "glass" is ὑάλινος, by rule R (θάλασσα ὑαλίνη, Rev 4:6; 15:2; the city like clear glass, 21:18).
+- ⲡⲛⲉⲩⲙⲁ is the Coptic's own Greek word, the glassblower's breath; ⲛⲓϥⲉ "breath" is πνοή, and the Greek keeps them apart. ⲧⲁⲕⲟ is ἀπόλλυμι.
+
+### 38 · ll. 409–419
+
+**Coptic.** ⲟⲩⲉⲓⲱ ⲉϥⲕⲱⲧⲉ ϩⲁ ⲟⲩⲱⲛⲉ ⲛ̅ⲛⲟⲩⲧ ⲁϥⲛ̅ ϣⲉ ⲙ̅ⲙⲓⲗⲟⲥ ⲉⲃⲟⲗ ⲉϥʼⲙⲟⲟϣⲉ · ⲛ̅ⲧⲁⲣⲟⲩⲕⲁⲁϥʼ ⲉⲃⲟⲗ ⲁϥϩⲉ ⲉⲣⲟϥ ⲟⲛ ⲉϥϩⲙ̅ ⲡⲓⲙⲁ ⲡⲓⲙⲁ ⲟⲩⲛ ϩⲣ̅ⲣⲱⲙⲉ ϣⲟⲟⲡʼ ϣⲁⲩⲛ̅ ϩⲁϩ ⲙ̅ⲙⲟⲟϣⲉʼ ⲉⲃⲟⲗʼ ⲁⲩⲱ ⲙⲁⲩⲡⲣⲟⲕⲟⲡⲧⲉ ⲉⲗⲁⲁⲩ ⲙ̅ⲙⲁ · ⲛ̅ⲧⲁⲣⲉ ⲣⲟⲩϩⲉ ϣⲱⲡⲉ ⲉⲣⲟⲟⲩ ⲟⲩⲧⲉ ⲙ̅ⲡⲟⲩⲛⲁⲩ ⲉⲡⲟⲗⲓⲥ ⲟⲩⲧⲉ ⲕⲱⲙⲏ ⲟⲩⲧⲉ ⲕⲧⲓⲥⲓⲥ ⲟⲩⲧⲉ ⲫⲩⲥⲓⲥ ⲙⲛ̅ ⲇⲩⲛⲁⲙⲓⲥʼ ⲙⲛ̅ ⲁⲅʼⲅⲉⲗⲟⲥ · ⲉⲓⲕⲏ ⲁⲛⲧⲁⲗⲁⲓⲡⲱⲣⲟⲥ ϩⲓⲥⲉ
+
+**Greek.** ὄνος περιάγων μύλον ἐποίησεν ἑκατὸν μίλια περιπατῶν· ὅτε δὲ ἀφῆκαν αὐτόν, εὗρεν ἑαυτὸν ἔτι ἐν τῷ αὐτῷ τόπῳ. εἰσὶν ἄνθρωποι πολλὰ περιπατοῦντες, καὶ οὐ προκόπτουσιν εἰς οὐδένα τόπον. ὅτε δὲ ἐγένετο ὀψία αὐτοῖς, οὔτε εἶδον πόλιν οὔτε κώμην, οὔτε κτίσιν οὔτε φύσιν, οὔτε δύναμιν οὔτε ἄγγελον. εἰκῇ οἱ ταλαίπωροι ἐκοπίασαν.
+
+**English.** An ass turning a millstone did a hundred miles walking; and when it was let go, it found itself still in the same place. There are humans who walk a great deal and make progress toward no place. When evening came on them, they saw neither city nor village, neither creation nor nature, neither power nor angel. In vain the wretched toiled.
+
+- ⲧⲁⲗⲁⲓⲡⲱⲣⲟⲥ is the Coptic's own Greek word: σὺ εἶ ὁ ταλαίπωρος (Rev 3:17, Laodicea), in relation. ϩⲓⲥⲉ "toil" is κοπιάω, by rule R (τὸν κόπον σου … οὐ κεκοπίακες, Rev 2:2–3, Ephesus). Its compound ϯ ϩⲓⲥⲉ, unit 10's fill, is θλίβω.
+- ⲱⲛⲉ ⲛ̄ⲛⲟⲩⲧ "millstone" is μύλος: the great millstone cast into the sea, and the sound of the mill heard no more (Rev 18:21–22), in relation.
+- ⲙⲓⲗⲟⲥ, ⲡⲣⲟⲕⲟⲡⲧⲉ, ⲕⲱⲙⲏ, ⲕⲧⲓⲥⲓⲥ, ⲫⲩⲥⲓⲥ, ⲉⲓⲕⲏ are the Coptic's own Greek words; ⲕⲱ ⲉⲃⲟⲗ "let go" is ἀφίημι; ⲣⲟⲩϩⲉ is ὀψία.
+
+### 39 · ll. 419–423
+
+**Coptic.** ⲧⲉⲩⲭⲁⲣⲓⲥⲧⲉⲓⲁ ⲡⲉ <ⲓⲥ> · ⲉⲩⲙⲟⲩⲧⲉ ⲅⲁⲣʼ ⲉⲣⲟϥʼ ⲙ̅ⲙⲛⲧⲥⲩⲣⲟⲥ ϫⲉ ⲫⲁⲣⲓⲥⲁⲑⲁ ⲉⲧⲉ ⲡⲁⲉⲓ ⲡⲉ ⲡⲉⲧⲡⲟⲣϣʼ ⲉⲃⲟⲗ ⲁⲓⲥ̅ ⲅⲁⲣ ⲉⲓ ⲉϥʼⲥⲧⲁⲩⲣⲟⲩ ⲙ̅ⲡⲕⲟⲥⲙⲟⲥ
+
+**Greek.** ἡ εὐχαριστία Ἰησοῦς ἐστιν· καλοῦσι γὰρ αὐτὸν συριστὶ φαρισαθά, ὅ ἐστιν τὸ ἐκπεπετασμένον· Ἰησοῦς γὰρ ἦλθε σταυρῶν τὸν κόσμον.
+
+**English.** The thanksgiving is Jesus. For in Syriac it is called pharisatha, that is, "what is spread out"; for Jesus came crucifying the world.
+
+- ⲡⲟⲣϣ̄ ⲉⲃⲟⲗ "spread out" is ἐκπετάννυμι (ἐξεπέτασα τὰς χεῖράς μου, Isa 65:2 LXX, a check). ⲥⲧⲁⲩⲣⲟⲩ is the Coptic's own Greek word; the one crucifixion in Revelation is at 11:8, ὅπου καὶ ὁ κύριος αὐτῶν ἐσταυρώθη.
+
+### 40 · ll. 423–428
+
+**Coptic.** ⲁⲡϫⲟⲉⲓⲥ ⲃⲱⲕʼ ⲉϩⲟⲩ[ⲛ] ⲉⲡⲙⲁ ⲛ̅ϫⲱϭⲉ ⲛ̅ⲗⲉⲩⲉⲓ · ⲁϥϥⲓ ϣⲃⲉⲥⲛⲟⲟⲩⲥ ⲛ̅ⲭⲣⲱⲙⲁ ⲁϥⲛⲟϫⲟⲩ ⲁⲧⲣⲟϩⲧⲉ · ⲁϥⲛ̅ⲧⲟⲩ ⲉϩⲣⲁⲓ̈ ⲉⲩⲟⲃϣ ⲧⲏⲣⲟⲩ · ⲁⲩⲱ ⲡⲉϫⲁϥ ϫⲉ ⲧⲁⲉⲓ ⲧⲉ ⲑⲉ ⲛ̅ⲧⲁϥⲉⲓ ⲙ̅ⲙⲟⲥ̣ ⲛ̅ϭⲓ ⲡϣⲏⲣ[4ⲉ ⲙ̅ⲡϣⲏⲣ]4ⲉ ⲙ̅ⲡⲣⲱ̣ⲙ[ⲉ ⲉ]ϥ̣[ⲟ] ⲛ̅ϫϭ̣ⲓⲧʼ
+
+**Greek.** ὁ κύριος εἰσῆλθεν εἰς τὸ βαφεῖον τοῦ Λευί· ἔλαβεν ἑβδομήκοντα δύο χρώματα, ἔβαλεν αὐτὰ εἰς τὸν λέβητα, ἤνεγκεν αὐτὰ ἄνω λευκὰ πάντα. καὶ εἶπεν· οὕτως ἦλθεν ὁ υἱὸς τοῦ ἀνθρώπου, βαφεὺς ὤν.
+
+**English.** The Lord went into the dye-works of Levi. He took seventy-two colours and cast them into the vat; he brought them up all white. And he said: "This is how the Son of Man has come: as a dyer."
+
+- ⲟⲩⲟⲃϣ "white" is λευκός: robes washed and made white (ἐλεύκαναν) in the blood of the Lamb (Rev 7:14), the dyer's work in Revelation; the white garments of Sardis and Laodicea (3:4–5, 18). In relation.
+- The seat's [4 … ]4 sets apart ⲉ ⲙ̄ⲡϣⲏⲣ, a repetition in "the son of the son of man"; the Greek omits it, and reads "the Son of Man".
+- ⲉⲓⲛⲉ "bring" is φέρω throughout (units 11, 13). ⲭⲣⲱⲙⲁ is the Coptic's own Greek word. The seventy-two (Luke 10:1; the nations of Gen 10 LXX) is a check.
