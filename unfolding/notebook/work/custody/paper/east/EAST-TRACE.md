@@ -398,6 +398,111 @@ Of 2 Peter's 61 verses, 57 lie inside units that recompose a scene or form of Re
 
 ---
 
+## 1 John
+
+### Units
+
+| Span | Recomposes | How |
+|---|---|---|
+| 1:1–4 | the seer's testimony (Rev 1:1–2, 9; 22:8), the Word (19:13) and the command to write (1:11, 19) | what was from the beginning (the beginning and the end, 21:6; 22:13), what we heard, what we saw with our eyes, about the word of life; we testify and announce (who testified to the word of God and the testimony of Jesus Christ, as much as he saw, 1:2; I John, who heard and saw, 22:8; his name is called the Word of God, 19:13); fellowship (your brother and sharer, συγκοινωνός, 1:9); these things we write (write what you see, 1:11, 19) |
+| 1:5–2:2 | the city's light (Rev 21:23–25; 22:5), the blood that frees from sins (1:5; 7:14), the self-called who lie (2:2, 9; 3:9) and the accuser thrown down (12:10), turned | God is light and there is no darkness in him (there will be no night there, 21:25; 22:5); if we walk in the light (the nations will walk by its light, περιπατήσουσιν … διὰ τοῦ φωτὸς αὐτῆς, 21:24), the blood of Jesus cleanses us from all sin (who freed us from our sins by his blood, 1:5; washed white in the blood of the Lamb, 7:14); if we say … we lie (ψευδόμεθα), three times (1:6, 8, 10); faithful and righteous (faithful and true, 19:11; righteous are you, 16:5); we have an advocate with the Father (where the book's accuser of our brothers accuses them before our God day and night, and is thrown down, 12:10) |
+| 2:3–11 | the church letters' praise, charge and self-called (Rev 2:2, 4–5, 9; 3:9, 17), the keeping of the commandments (12:17; 14:12), all things new (21:5) | the one who says "I know him" and does not keep his commandments is a liar (those who call themselves apostles and are not, and you found them false, 2:2; who say they are Jews and are not, but lie, ψεύδονται, 3:9); walk as he walked (they follow the Lamb wherever he goes, 14:4); no new commandment but the old one you had from the beginning, yet a new one (you have left your first love; do the first works, 2:4–5; I make all things new, 21:5); the darkness is passing and the true light already shines (21:23); the one who hates his brother walks in darkness, his eyes blinded (you are blind, Laodicea, 3:17) |
+| 2:12–14 | the seven letters' form (Rev 2:1–3:22) and the conquering (12:11) | six addresses, "I write to you", each with what they know and the last with "you have conquered the evil one": to the angel of each church write; I know your works; to the one who conquers (2:7–3:21). The conquering is twice "you have conquered the evil one" (νενικήκατε τὸν πονηρόν): they conquered him by the blood of the Lamb (12:11) |
+| 2:15–17 | Babylon's desire (Rev 18:3, 14) and the first heaven and earth passing (21:1) | do not love the world; the desire of the flesh, the desire of the eyes, the pride of life (the fruit of your soul's desire has gone from you, 18:14; the merchants grew rich from her luxury, 18:3); the world is passing away with its desire (the first heaven and earth went away, 21:1); the one who does God's will remains forever (he will reign forever and ever, 11:15) |
+| 2:18–27 | the beast and the false prophet (Rev 13; 16:13; 19:20), the hour (3:10; 18:10, 17, 19), Philadelphia's Holy One (3:7), Laodicea's salve (3:18), Jezebel's teaching (2:20, 24), denial and confession (2:13; 3:5, 8), and the deceivers (12:9; 13:14) | it is the last hour; as you heard that antichrist is coming, now many antichrists have come (the beast; another beast, 13:11; the false prophet, 16:13; in one hour, 18:10, 17, 19); you have an anointing from the Holy One and you all know (thus says ὁ ἅγιος, ὁ ἀληθινός, 3:7; salve to anoint your eyes, ἐγχρῖσαι, that you may see, 3:18); you need no one to teach you (Jezebel teaches and leads astray, 2:20; those who do not hold this teaching, 2:24); the liar is the one who denies (you did not deny my name, 3:8; my faith, 2:13); the one who confesses the Son (I will confess his name before my Father, 3:5); about those who lead you astray (πλανώντων: 2:20; 12:9; 13:14; 20:3, 8, 10) |
+| 2:28–3:10 | the coming and the shame (Rev 1:7; 3:18; 16:15), seeing his face (22:4), the four of 22:11, and the devil from the beginning, loosed (12:9; 20:2–3, 7, 10) | abide, so that when he appears we may have boldness and not be ashamed before him at his coming (the shame of your nakedness, 3:18; lest they see his shame, 16:15; every eye will see him, 1:7); we will be like him, because we will see him as he is (they will see his face, 22:4); the one who does righteousness is righteous (ὁ ποιῶν τὴν δικαιοσύνην δίκαιός ἐστιν: ὁ δίκαιος δικαιοσύνην ποιησάτω ἔτι, 22:11), with the rest of that verse around it: the one who hopes purifies himself as he is pure (ὁ ἅγιος ἁγιασθήτω ἔτι), the one who does sin does lawlessness (ὁ ἀδικῶν ἀδικησάτω ἔτι), the children of God and the children of the devil made plain (3:10). The devil sins from the beginning (the ancient serpent, called the devil, 12:9; 20:2); the Son of God appeared to loose (λύσῃ) the works of the devil: in the book the devil is bound, then loosed (λυθῆναι, 20:3; λυθήσεται, 20:7), then thrown into the lake (20:10), turned |
+| 3:11–18 | the slaughtered (Rev 5:6, 9, 12; 6:9; 13:8; 18:24), the murderers (21:8; 22:15), the life not loved (12:11) and Laodicea's need (3:17) | Cain, of the evil one, slaughtered (ἔσφαξεν) his brother, because his works were evil and his brother's righteous (the Lamb as slaughtered, ὡς ἐσφαγμένον, 5:6; the souls of those slaughtered for the word of God and the testimony, 6:9; the blood of all those slaughtered on the earth, 18:24); we have passed from death into life (I was dead and see, I am alive, 1:18; the second death will not harm, 2:11; 20:6); every one who hates his brother is a murderer, and no murderer has eternal life (the murderers' part is in the lake, 21:8; outside, 22:15); he laid down his life for us, and we ought to lay down ours (they did not love their life unto death, 12:11); whoever has the world's goods and sees his brother having need (χρείαν ἔχοντα) and shuts his heart: Laodicea's "I am rich … and have need of nothing" (οὐδὲν χρείαν ἔχω, 3:17), seen from the brother's side; love in deed (works and love, 2:19) |
+| 3:19–24 | the searcher of hearts (Rev 2:23) and the keeping of the commandments (12:17; 14:12) | if our heart condemns us, God is greater than our heart and knows everything (I am the one who searches minds and hearts, 2:23); we keep his commandments and do what pleases him; by the Spirit he gave us |
+| 4:1–6 | the spirits from the false prophet's mouth that go out to the whole world (Rev 16:13–14), Ephesus's testing (2:2), the conquering (12:11; 17:14) and the world that follows the beast (13:3, 8, 14) | test the spirits (you tested those who call themselves apostles, 2:2), because many false prophets have gone out into the world: in the book three unclean spirits come out of the mouth of the dragon, the beast and the false prophet, spirits of demons that go out to the kings of the whole inhabited world (16:13–14); the spirit of the antichrist is already in the world; you have conquered them (νενικήκατε αὐτούς: they conquered him, 12:11; the Lamb will conquer them, 17:14); they are from the world and the world hears them (the whole earth wondered after the beast, 13:3); the spirit of truth and the spirit of error (πλάνης: it leads astray those who dwell on the earth, 13:14; 19:20) |
+| 4:7–16 | *reading*: the face (Rev 22:4) and the dwelling (21:3) | God is love; no one has ever seen God (they will see his face, 22:4, still to come); God abides in us (he will dwell with them, 21:3) |
+| 4:17–21 | the hour of judgment (Rev 14:7), the fearful (21:8; 2:10), the first love (2:4) and the self-called (2:2, 9; 3:9) | boldness on the day of judgment (the hour of his judgment has come, 14:7); there is no fear in love; perfect love casts fear out (ἔξω βάλλει: do not fear, 2:10; the cowardly, δειλοῖς, first of those whose part is the lake, 21:8; outside, ἔξω, 22:15); we love because he first loved us (you have left your first love, 2:4; to the one who loves us, 1:5); if anyone says "I love God" and hates his brother, he is a liar: the seventh of the letter's sayings (1:6, 8, 10; 2:4, 6, 9; 4:20), as the book's self-called say they are and are not (2:2, 9; 3:9; 2:20; 3:17) |
+| 5:1–5 | the conqueror of the seven letters (Rev 2:7, 11, 17, 26; 3:5, 12, 21; 21:7) and the Son of God who speaks to Thyatira (2:18) | everything born of God conquers the world; this is the victory that conquered the world, our faith (faith and endurance, 13:10; 14:12); who is ὁ νικῶν τὸν κόσμον but the one who believes that Jesus is the Son of God? ὁ νικῶν is the book's word for the one each letter promises (2:7–3:21), and it closes with the conqueror as son (ὁ νικῶν … αὐτὸς ἔσται μοι υἱός, 21:7). In the book "the Son of God" is named once, as the speaker of the letter to Thyatira (2:18), whose promise is to ὁ νικῶν (2:26). His commandments are not heavy (βαρεῖαι: I lay on you no other burden, βάρος, Thyatira, 2:24) |
+| 5:6–12 | the Spirit, the water and the testimony of the book's close (Rev 22:16–17), the blood (1:5; 7:14; 12:11) and the testimony of Jesus (1:2; 12:17; 19:10; 20:4) | the one who came through water and blood; the Spirit is the one who testifies; three testify, the Spirit, the water and the blood (I Jesus sent my angel to testify, 22:16; the Spirit and the bride say "come"; let the one who wishes take the water of life freely, 22:17; they conquered by the blood of the Lamb and the word of their testimony, 12:11); the testimony of God, about his Son; who has the Son has life (the testimony of Jesus, 1:2; 12:17; 19:10; 20:4) |
+| 5:13–21 | the second death (Rev 2:11; 20:6, 14; 21:8), the keeping (3:10; 7:3; 9:4), the deceiver of the whole world (12:9), the true one (3:7, 14; 19:11) and the idols (2:14, 20; 9:20; 22:15) | I wrote so that you may know you have eternal life (1:3; 22:7); there is sin toward death, and sin not toward death (the second death, 2:11; 20:6, 14; 21:8); the one born of God keeps him, and the evil one does not touch him (I will keep you, 3:10; do not harm until we have sealed, 7:3; only those who lack the seal, 9:4); the whole world lies in the evil one (the deceiver of the whole inhabited world, 12:9; the whole earth, 13:3); the Son of God has come and given us understanding to know the true one (ὁ ἀληθινός: 3:7, 14; 6:10; 19:11; here is the mind, 13:18; 17:9); little children, guard yourselves from idols: the letter's last word (to eat food offered to idols, Pergamum and Thyatira, 2:14, 20; they did not repent of worshipping the idols, 9:20; the idolaters, 21:8; 22:15) |
+
+Of 1 John's 105 verses, 95 lie inside units that recompose a scene or form of Revelation. 4:7–16 carries a reading only.
+
+### Borrowings
+
+| Verse | Revelation | What is taken | Grade | Older text shared or used | Aid |
+|---|---|---|---|---|---|
+| 1:1–2 | 1:2 (ἐμαρτύρησεν … ὅσα εἶδεν); 22:8 (ὁ ἀκούων καὶ βλέπων ταῦτα); 19:13 (Ὁ Λόγος τοῦ Θεοῦ); 21:6; 22:13 | heard, seen, testified; the word; the beginning | figure | John 1:1–14 | 21:6 (at 1:1) |
+| 1:3–4 | 1:9 (συγκοινωνός); 1:11, 19 (γράψον) | fellowship; writing | *reading* | | no |
+| 1:5 | 21:23, 25; 22:5 (νὺξ οὐκ ἔσται ἔτι) | light, no darkness | figure | | no |
+| 1:6, 8, 10; 2:4, 6, 9; 4:20 | 2:2 (τοὺς λέγοντας ἑαυτοὺς ἀποστόλους καὶ οὐκ εἰσίν, καὶ εὗρες αὐτοὺς ψευδεῖς); 2:9; 3:9 (τῶν λεγόντων ἑαυτοὺς Ἰουδαίους εἶναι, καὶ οὐκ εἰσὶν ἀλλὰ ψεύδονται); 2:20; 3:17 | the one who says, and lies: seven sayings in the letter, of what the speaker is or does; five self-callings in the book's letters | close | | 3:9 (at 1:6) |
+| 1:7 | 21:24 (περιπατήσουσιν τὰ ἔθνη διὰ τοῦ φωτὸς αὐτῆς); 1:5; 7:14 | walking in the light; the blood | figure | John 8:12; 12:35 | no |
+| 1:9 | 3:14 (ὁ μάρτυς ὁ πιστὸς καὶ ἀληθινός); 19:11; 16:5; 3:5 | faithful and righteous; confessing | figure | | no |
+| 2:1–2 | 12:10 (ὁ κατήγωρ τῶν ἀδελφῶν ἡμῶν, ὁ κατηγορῶν αὐτοὺς ἐνώπιον τοῦ Θεοῦ ἡμῶν) | the advocate with the Father, against the accuser before God | figure | John 14:16, 26 (παράκλητος) | no |
+| 2:3–5 | 12:17; 14:12 (οἱ τηροῦντες τὰς ἐντολὰς τοῦ Θεοῦ) | keeping the commandments | figure | | no |
+| 2:7–8 | 2:4–5 (τὴν ἀγάπην σου τὴν πρώτην … τὰ πρῶτα ἔργα); 21:5 (καινὰ ποιῶ πάντα); 21:23 | old and new; the light already shining | figure | John 13:34 | 21:5, 2:17, 3:12; 21:5, 18:23, 3:7 |
+| 2:11 | 3:17 (τυφλός) | blinded | figure | | no |
+| 2:12–14 | 2:1–3:22 (τῷ ἀγγέλῳ … γράψον … Οἶδα … τῷ νικῶντι); 12:11 (ἐνίκησαν αὐτόν) | writing to each, with what they know and that they have conquered. γράφω with νικάω in one verse: 1 John 2:13, 14 and Rev 2:17, 3:12 (and Rom 3:4, γέγραπται, in a citation) | close | | 3:12, 2:17, 3:5 |
+| 2:15–17 | 18:14 (ἡ ὀπώρα σου τῆς ἐπιθυμίας τῆς ψυχῆς ἀπῆλθεν ἀπὸ σοῦ); 18:3; 21:1; 11:15 | the world's desire passing; the one who remains forever | figure | 1 Cor 7:31 (παράγει … τὸ σχῆμα τοῦ κόσμου τούτου) | 18:14 |
+| 2:18 | 13:1–18; 16:13; 19:20; 18:10, 17, 19 (μιᾷ ὥρᾳ); 3:10 | the last hour; the one coming and the many. ἀντίχριστος: 1 John and 2 John only | figure | | 2:19, 21:9 (ἔσχατος; a false match) |
+| 2:20, 27 | 3:7 (ὁ ἅγιος, ὁ ἀληθινός); 3:18 (κολλούριον ἐγχρῖσαι τοὺς ὀφθαλμούς σου ἵνα βλέπῃς); 2:20, 24 (διδάσκει … τὴν διδαχὴν ταύτην) | the anointing from the Holy One; knowing without a teacher. χρῖσμα: 1 John only; ἐγχρίω: Rev 3:18 only | figure | | 21:27, 22:15, 14:5 (at 2:27) |
+| 2:21–23 | 2:13; 3:8 (οὐκ ἠρνήσω τὸ ὄνομά μου); 3:5 (ὁμολογήσω τὸ ὄνομα αὐτοῦ); 14:5; 21:27; 22:15 (ψεῦδος) | denying and confessing; no lie of the truth | figure | | 3:8, 2:13; 3:5; 21:27, 22:15, 14:5 |
+| 2:26 | 2:20; 12:9; 13:14; 20:3, 8, 10 (πλανάω) | those who lead astray | figure | | no |
+| 2:28 | 3:18 (ἡ αἰσχύνη τῆς γυμνότητός σου); 16:15; 1:7 | not ashamed at his coming | figure | | 3:18, 15:4 |
+| 2:29; 3:7 | 22:11 (ὁ δίκαιος δικαιοσύνην ποιησάτω ἔτι) | doing righteousness, righteous. δίκαιος with ποιέω and δικαιοσύνη in one verse in the New Testament: 1 John 2:29, 3:7 and Rev 22:11 only | close | | no |
+| 3:3–4, 10 | 22:11 (ὁ ἀδικῶν ἀδικησάτω ἔτι … ὁ ἅγιος ἁγιασθήτω ἔτι) | purity and lawlessness, around the righteousness: the rest of 22:11 | figure | | no |
+| 3:2 | 22:4 (ὄψονται τὸ πρόσωπον αὐτοῦ); 1:7 (ὄψεται αὐτὸν πᾶς ὀφθαλμὸς); 21:7 | when he appears we will see him; children | figure | | 14:14, 13:2 (ὅμοιος; a false match) |
+| 3:8 | 12:9; 20:2 (ὁ ὄφις ὁ ἀρχαῖος … Διάβολος); 20:3, 7 (λυθῆναι; λυθήσεται); 20:10 | the devil from the beginning; loosing his works, where the book looses the devil | figure | | 1:5 (λύω; a false match), 3:14 |
+| 3:12 | 5:6, 9, 12; 6:9 (τὰς ψυχὰς τῶν ἐσφαγμένων); 13:8; 18:24 | slaughtering. σφάζω in the New Testament: 1 John 3:12 and Revelation only (eight times) | close | Gen 4:8 | 13:8, 6:9, 6:4 |
+| 3:13 | 13:3; 17:6–8 (ἐθαύμασα) | do not wonder | *reading* | | 17:8 |
+| 3:14 | 1:18; 2:10–11; 20:6 | from death into life | figure | John 5:24 | no |
+| 3:15 | 21:8; 22:15 (οἱ φονεῖς) | the murderer without life | figure | | 18:2 (μισέω; a false match) |
+| 3:16 | 12:11 (οὐκ ἠγάπησαν τὴν ψυχὴν αὐτῶν ἄχρι θανάτου) | the life given | figure | John 10:11; 15:13 | no |
+| 3:17 | 3:17 (Πλούσιός εἰμι … καὶ οὐδὲν χρείαν ἔχω) | having, and the brother in need | figure | | 22:5, 21:23 (χρεία; a false match) |
+| 3:20 | 2:23 (ἐγώ εἰμι ὁ ἐραυνῶν νεφροὺς καὶ καρδίας) | God who knows the heart | figure | Jer 17:10 | no |
+| 4:1 | 16:13–14 (ἐκ τοῦ στόματος τοῦ ψευδοπροφήτου πνεύματα … ἃ ἐκπορεύεται ἐπὶ τοὺς βασιλεῖς τῆς οἰκουμένης ὅλης); 2:2 (ἐπείρασας) | spirits, false prophets, gone out into the world. ψευδοπροφήτης with πνεῦμα in one verse in the New Testament: 1 John 4:1 and Rev 16:13 only | close | | 16:13, 20:10, 19:20 |
+| 4:3 | 3:5; 13:1–18 | the spirit that does not confess | figure | | 3:5 |
+| 4:4 | 12:11 (ἐνίκησαν αὐτόν); 17:14 (τὸ Ἀρνίον νικήσει αὐτούς) | you have conquered them. νικάω: Revelation fifteen verses, 1 John five, elsewhere in the New Testament four | close | | 3:12, 2:7, 21:7 |
+| 4:5–6 | 13:3, 8, 14 (πλανᾷ τοὺς κατοικοῦντας ἐπὶ τῆς γῆς); 19:20 | the world hears them; the spirit of error | figure | | no |
+| 4:12, 14 | 22:4; 21:3; 1:2; 12:10 | no one has seen God; we have seen and testify | *reading* | John 1:18 | no |
+| 4:17–18 | 14:7 (ἡ ὥρα τῆς κρίσεως αὐτοῦ); 2:10 (μηδὲν φοβοῦ); 21:8 (τοῖς δὲ δειλοῖς); 22:15 (ἔξω) | boldness at the judgment; fear cast out; the fearful | figure | | 3:12 (ἔξω; a false match) |
+| 4:19 | 2:4 (τὴν ἀγάπην σου τὴν πρώτην); 1:5 | the first love | figure | | no |
+| 5:3 | 2:24 (οὐ βάλλω ἐφ’ ὑμᾶς ἄλλο βάρος); 12:17; 14:12 | commandments not heavy | figure | | no |
+| 5:4–5 | 2:7, 11, 17, 26; 3:5, 12, 21; 21:7 (ὁ νικῶν … αὐτὸς ἔσται μοι υἱός); 2:18, 26 | ὁ νικῶν; the Son of God. νικάω with υἱός in one verse in the New Testament: 1 John 5:5 and Rev 21:7 only | close | | 13:7, 3:12, 2:7; 21:7, 3:12, 5:5 |
+| 5:6–8 | 22:16–17 (μαρτυρῆσαι … τὸ Πνεῦμα … ὕδωρ ζωῆς δωρεάν); 1:5; 7:14; 12:11 | the Spirit, the water and the blood, testifying | figure | John 19:34–35 (blood and water, and the one who saw testified) | no |
+| 5:9–12 | 1:2; 12:17; 19:10; 20:4 (τὴν μαρτυρίαν Ἰησοῦ) | the testimony | figure | | 1:2, 20:4, 19:10, 6:9, 1:9 |
+| 5:13 | 1:3; 22:7 | writing so that you may know | *reading* | John 20:31 | no |
+| 5:16–17 | 2:11; 20:6, 14; 21:8 (ὁ θάνατος ὁ δεύτερος) | sin toward death | figure | | no |
+| 5:18 | 3:10 (κἀγώ σε τηρήσω); 7:3; 9:4 | kept; not touched | figure | | no |
+| 5:19 | 12:9 (ὁ πλανῶν τὴν οἰκουμένην ὅλην); 13:3 | the whole world in the evil one | figure | | no |
+| 5:20 | 3:7, 14; 6:10; 19:11 (ὁ ἀληθινός); 13:18; 17:9 | the true one; understanding | figure | | 3:9, 3:3 (ἥκω; a false match) |
+| 5:21 | 2:14, 20 (φαγεῖν εἰδωλόθυτα); 9:20 (τὰ εἴδωλα); 21:8; 22:15 | idols | figure | | 9:20 |
+
+### What 1 John shows
+
+1. **The letter takes the seven letters' speech forms and turns them inward.**
+   - The book's letters expose those who "say they are" apostles, Jews or a prophetess "and are not, but lie" (2:2, 9; 3:9; 2:20; 3:17). The letter has seven sayings of its own of that shape (1:6, 8, 10; 2:4, 6, 9; 4:20), each tested against its deeds.
+   - The book's "write … I know … to the one who conquers" becomes six addresses, "I write to you … because you know … you have conquered the evil one" (2:12–14).
+   - The book's ὁ νικῶν becomes the believer who conquers the world (5:4–5).
+2. **It reads the book as one in Christ.**
+   - The conqueror is the son in Rev 21:7. In the book, "the Son of God" is named once, as the speaker to Thyatira, whose promise is to ὁ νικῶν (2:18, 26). The letter joins the two: the one who conquers is the one who believes Jesus is the Son of God (5:5).
+   - The devil the book looses (20:3, 7) becomes the devil whose works the Son appeared to loose (3:8).
+   - The accuser before God (12:10) has its answer in an advocate with the Father (2:1).
+3. **Five items are Revelation's and the letter's alone in the New Testament**, read in both verses:
+   - σφάζω (3:12);
+   - the false prophet with the spirits (4:1; Rev 16:13);
+   - the righteous doing righteousness (2:29; 3:7; Rev 22:11);
+   - νικάω with υἱός (5:5; Rev 21:7);
+   - γράφω with νικάω (2:13–14; Rev 2:17; 3:12), outside a citation in Romans.
+
+   νικάω itself is the two writings' word: Revelation has it in fifteen verses and 1 John in five, against four elsewhere in the New Testament.
+4. **Rev 22:11 is read whole across 3:3–10.** The letter has purity (ὁ ἅγιος ἁγιασθήτω), lawlessness (ὁ ἀδικῶν ἀδικησάτω) and "the one who does righteousness is righteous" (ὁ δίκαιος δικαιοσύνην ποιησάτω), and it closes the passage on the children of God and of the devil "made plain".
+5. **The seven churches are the letter's ground, and the book's end is its horizon.** The letter draws on:
+   - Ephesus's testing and first love (4:1; 2:7; 4:19);
+   - Thyatira's searcher of hearts, burden, teacher and Son of God (3:20; 5:3; 2:27; 5:5);
+   - Philadelphia's Holy One (2:20);
+   - Laodicea's blindness, salve, shame and "need of nothing" (2:11, 20; 2:28; 3:17);
+   - Pergamum's and Thyatira's idols, which are its last word (5:21).
+
+   Its light, its seeing his face, its Spirit-water-testimony and its liars outside come from Rev 21–22.
+6. **The aid saw least here.** Its vocabulary filter passes 1 John's words (light, love, know, abide, commandment, sin) as too common. It found σφάζω, the false prophet, νικάω, the self-called liars once (1:6) and the idols. It did not see the seven sayings as a form, the six addresses, 22:11, Laodicea's need, the advocate and the accuser, or the Spirit and the water.
+
+---
+
 ## The letters so far, counted
 
 | Letter | Verses | Inside units recomposing Revelation | Verses with a close borrowing | Verses with a figure | *Reading* only | Elsewhere |
@@ -408,8 +513,9 @@ Of 2 Peter's 61 verses, 57 lie inside units that recompose a scene or form of Re
 | James | 108 | 102 | 19 (1:1, 1:12, 1:18, 1:21, 2:2–3, 2:5, 2:17, 2:26, 3:3, 3:11–12, 4:8–9, 5:1, 5:9, 5:12, 5:17–18) | 36 | 1:15, 4:2, 4:14; 3:13–18 | |
 | 1 Peter | 105 | 98 | 20 (1:7, 1:11, 1:13, 1:18–19, 1:20, 2:9, 2:17, 2:21, 2:22, 3:3–5, 3:19, 4:11, 4:12, 5:1, 5:8, 5:11, 5:13) | 22 | 3:20, 4:17 | 1:22–2:3 to Isaiah and the Psalm |
 | 2 Peter | 61 | 57 | 11 (1:17, 1:19, 2:9, 2:15, 2:20, 3:8, 3:10, 3:12, 3:13, 3:14, 3:18) | 32 | 1:7, 1:14, 1:20, 2:19, 2:21, 3:3, 3:15–16 | 2:1–3:3 shared with Jude 4–18 |
+| 1 John | 105 | 95 | 17 (1:6, 1:8, 1:10, 2:4, 2:6, 2:9, 2:12–14, 2:29, 3:7, 3:12, 4:1, 4:4, 4:20, 5:4–5) | 53 | 1:3–4, 3:13, 4:12, 4:14, 5:13; 4:7–16 | |
 
-On "close to the seven" (§9.8): in Jude, 2–3 John and James the seven church letters are the form, or the spine; in 1 Peter they are present, and the spine is the Lamb, the dragon and Babylon; in 2 Peter Pergamum and Thyatira carry the middle chapter, and the end of the book (Rev 20–21) carries the last. Jude is a church letter about the insiders of 2:14–24; 2 John is Thyatira turned; 3 John is the church letter refused. Each also reaches the rest of the book: Jude across fifteen chapters; 2 John to Babylon's call (18), the end (20, 22) and the unwritten (10); 3 John to the accuser (12), the face (22) and the unwritten (10).
+On "close to the seven" (§9.8): in Jude, 2–3 John and James the seven church letters are the form, or the spine; in 1 Peter they are present, and the spine is the Lamb, the dragon and Babylon; in 2 Peter Pergamum and Thyatira carry the middle chapter, and the end of the book (Rev 20–21) carries the last; in 1 John the letters' speech forms (the self-called who lie, "write … I know … the one who conquers") become the letter's own. Jude is a church letter about the insiders of 2:14–24; 2 John is Thyatira turned; 3 John is the church letter refused. Each also reaches the rest of the book: Jude across fifteen chapters; 2 John to Babylon's call (18), the end (20, 22) and the unwritten (10); 3 John to the accuser (12), the face (22) and the unwritten (10).
 
 James adds five churches as units and Babylon's fall as its longest recomposition: close to the seven and drawing on the whole book at once.
 
@@ -417,4 +523,6 @@ James adds five churches as units and Babylon's fall as its longest recompositio
 
 2 Peter reworks the book from the throne room to the new heaven and earth, and runs Rev 20–21 in their order.
 
-Next: 1 John, Hebrews, read the same way.
+1 John turns the seven letters' forms inward and reads the conqueror as the one who believes the Son of God.
+
+Next: Hebrews, read the same way.
