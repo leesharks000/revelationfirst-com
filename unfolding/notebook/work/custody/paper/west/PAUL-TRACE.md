@@ -853,6 +853,84 @@ Of Romans' 432 verses in the seated text (16:24 is wanting), 325 lie inside unit
 
 ---
 
+## Philemon
+
+The conventional reading, first and in full. A short letter from prison to Philemon, with Apphia, Archippus and the church in his house, asking him to receive back Onesimus, his slave, who has become a believer with Paul, "no longer as a slave but more than a slave, a beloved brother" (16).
+
+### Units
+
+None. No span of Philemon recomposes a scene or form of Revelation. All 25 verses are read by reading alone.
+
+### Borrowings
+
+| Verse | Revelation | What is taken | Grade | Older text shared or used | Aid |
+|---|---|---|---|---|---|
+| 5 | 2:19 (τὴν ἀγάπην καὶ τὴν πίστιν) | your love and faith | figure | | 14:12 |
+| 7, 20 | 14:13 (ἵνα ἀναπαήσονται ἐκ τῶν κόπων αὐτῶν); 6:11 (ἀναπαύσωνται) | the hearts of the saints refreshed (ἀναπέπαυται); refresh my heart | *reading* | | 14:13; 6:11 |
+| 15–16 | 19:10; 22:9 (σύνδουλός σού εἰμι καὶ τῶν ἀδελφῶν σου); 3:10 (τῆς ὥρας) | parted for an hour that you might have him forever, no longer as a slave but as a brother | figure | | 19:18 |
+| 19 | 1:9; 22:8 (Κἀγὼ Ἰωάνης) | I Paul write with my own hand | *reading* | | no |
+| 23 | 13:10 (αἰχμαλωσία) | my fellow captive | *reading* | | no |
+
+### What Philemon shows
+
+1. **Nothing is recomposed.** The letter to a person about a slave has no scene of the book. Its only figure is the turn from slave to brother (15–16). That is the turn the angel makes when the seer falls before him: "I am your fellow slave and of your brothers" (Rev 19:10; 22:9). The null is the finding.
+
+---
+
+## Titus
+
+The conventional reading, first and in full. One of the three Pastoral Letters, addressed to Titus, left in Crete to appoint elders in every town (1:5). Their authorship is widely disputed. It gives qualifications for elders and overseers (1:5–9), warns against insubordinate teachers "of the circumcision" (1:10–16), sets out household duties (2:1–10), and grounds them in the appearing of God's grace and the hope of Christ's appearing (2:11–14; 3:4–7). Its formula "the saying is faithful" (3:8) is shared with 1–2 Timothy.
+
+### Units
+
+| Span | Recomposes | How |
+|---|---|---|
+| 1:1–9 | the book's opening — the revelation God gave to show his slaves, the word, the time near (Rev 1:1–3) — with the elders about the throne (4:4), the angel of the waters' "just are you … the holy one" (16:5), and "these words are faithful and true" (21:5; 22:6) | Paul, a slave of God (δοῦλος Θεοῦ) and an apostle of Jesus Christ, for the faith of God's chosen (ἐκλεκτῶν) (to show to his slaves, τοῖς δούλοις αὐτοῦ, 1:1; Moses the slave of God, τοῦ δούλου τοῦ Θεοῦ, 15:3; called and chosen, 17:14); in hope of eternal life, which God, who does not lie (ἀψευδής), promised before eternal times (no lie was found in their mouth, 14:5; the faithful and true witness, 3:14), and manifested at its own times (καιροῖς ἰδίοις) his word (τὸν λόγον αὐτοῦ) in the proclamation with which I was entrusted by the command of God our Saviour (the word of God and the testimony of Jesus … for the time, ὁ καιρός, is near, 1:2–3; 22:10); appoint elders (πρεσβυτέρους) in every town (twenty-four elders, πρεσβυτέρους, seated on thrones, 4:4); the overseer must be … just (δίκαιον), holy (ὅσιον), self-controlled (just are you, δίκαιος εἶ, … the holy one, ὁ ὅσιος, 16:5; ὅσιος with δίκαιος in one verse in the New Testament here and there only); holding fast the faithful word (πιστοῦ λόγου) according to the teaching (διδαχήν) (these words are faithful and true, οὗτοι οἱ λόγοι πιστοὶ καὶ ἀληθινοί, 21:5; 22:6; the teaching, 2:14–15, 24) |
+| 1:10–16 | the church letters' false teachers — those who call themselves apostles and are found false (Rev 2:2), the self-called Jews (2:9; 3:9), Balaam's teaching (2:14) — and those outside the city: the liars, the beasts, the abominable, the unclean (21:8, 27; 22:15; 16:2), with Philadelphia's works and its name not denied (3:8) | many are insubordinate, empty talkers and deceivers (φρεναπάται), especially those of the circumcision (those who say they are Jews and are not, 2:9; 3:9); they must be silenced, since they upset whole households by teaching (διδάσκοντες) what they ought not, for shameful gain (Balaam, who taught, ἐδίδασκεν, Balak to cast a stumbling-block, 2:14); one of them, a prophet (προφήτης) of their own, said, Cretans are always liars (ψεῦσται), evil beasts (κακὰ θηρία), lazy bellies (Jezebel, who calls herself a prophetess, 2:20; you tested those who call themselves apostles and found them liars, ψευδεῖς, 2:2; all liars, τοῖς ψευδέσιν, 21:8; an evil, κακόν, and painful sore on those who had the mark of the beast, τοῦ θηρίου, 16:2; Epimenides); rebuke (ἔλεγχε) them sharply (those I love I rebuke, ἐλέγχω, 3:19); to the defiled (μεμιαμμένοις) and unbelieving (ἀπίστοις) nothing is pure (καθαρόν) (the unbelieving, ἀπίστοις, and the abominable, 21:8; nothing unclean will enter it, 21:27; fine linen, clean, καθαρόν, 19:8, 14; let the filthy still be filthy, 22:11); they profess to know God, but by their works (τοῖς ἔργοις) they deny (ἀρνοῦνται) him (I know your works, τὰ ἔργα … you did not deny, οὐκ ἠρνήσω, my name, Philadelphia, 3:8; you did not deny my faith, 2:13), being abominable (βδελυκτοί) and disobedient (the abominable, ἐβδελυγμένοις, 21:8; whoever does an abomination, βδέλυγμα, … will not enter, 21:27; the cup full of abominations, 17:4) |
+| 2:11–15 | the doxology to the one who loves us and loosed us from our sins in his blood and made us a kingdom, and his coming in glory (Rev 1:5–7), the people purchased from every nation (5:9–10), the bride's fine linen, clean (19:7–8), the holy city having the glory of God (21:11), the salvation to our God (7:10), and Laodicea's zeal (3:19) | the grace of God has appeared (ἐπεφάνη), bringing salvation (σωτήριος) to all people, training (παιδεύουσα) us to renounce ungodliness (whom I love I discipline, παιδεύω, 3:19; salvation to our God, 7:10; 12:10); waiting for the blessed hope (μακαρίαν ἐλπίδα) and the appearing (ἐπιφάνειαν) of the glory (δόξης) of our great God and Saviour Jesus Christ (behold, he comes with the clouds, and every eye will see him, 1:7; having the glory of God, ἔχουσαν τὴν δόξαν τοῦ Θεοῦ, 21:11; blessed, μακάριος, 20:6; 22:7, 14); who gave himself for us to redeem (λυτρώσηται) us from all lawlessness and to purify (καθαρίσῃ) for himself a people (λαόν) for his own possession (to the one who loves us and loosed us from our sins in his blood, and made us a kingdom, priests to his God, 1:5–6; you purchased for God by your blood from every tribe … and made them a kingdom and priests, 5:9–10; fine linen, bright and clean, καθαρόν, 19:8; they will be his peoples, λαοί, 21:3; Ps 129:8; Ezek 37:23; Exod 19:5), zealous (ζηλωτήν) for good works (be zealous, ζήλευε, 3:19) |
+| 3:3–8 | those deceived (Rev 12:9; 20:3, 8, 10) made new (21:5), washed (7:14; 22:14), given the water of life freely (21:6; 22:17), inheriting (21:7), with "these words are faithful and true" (21:5; 22:6) and Laodicea's riches (3:17–18) | we ourselves were once foolish, disobedient, deceived (πλανώμενοι), enslaved to various desires and pleasures (the one who deceives, ὁ πλανῶν, the whole world, 12:9; that he deceive the nations no more, 20:3; the fruit your soul desired, 18:14; her luxury, 18:3, 7, 9); but when the goodness and loving kindness of God our Saviour appeared, he saved us … through the washing (λουτροῦ) of regeneration (παλινγενεσίας) and renewal (ἀνακαινώσεως) of the Holy Spirit (they washed their robes, 7:14; blessed are those who wash their robes, 22:14; behold I make all things new, καινά, 21:5), whom he poured out (ἐξέχεεν) on us richly (πλουσίως) (I will give to the thirsty from the spring of the water of life freely, 21:6; I am rich, πλούσιος, 3:17); so that, justified by his grace, we might become heirs (κληρονόμοι) according to the hope of eternal life (the one who conquers will inherit, κληρονομήσει, these things, 21:7); the saying is faithful (Πιστὸς ὁ λόγος) (these words are faithful and true, οὗτοι οἱ λόγοι πιστοὶ καὶ ἀληθινοί, 21:5; 22:6) |
+
+Of Titus's 46 verses, 27 lie inside units that recompose a scene or form of Revelation. The rest are read by reading alone: 2:1–10 (the household), 3:1–2 (submission to rulers) and 3:9–15 (genealogies, the divisive person, greetings).
+
+### Borrowings
+
+| Verse | Revelation | What is taken | Grade | Older text shared or used | Aid |
+|---|---|---|---|---|---|
+| 1:1 | 1:1 (τοῖς δούλοις αὐτοῦ); 15:3 (τοῦ δούλου τοῦ Θεοῦ); 17:14 | slave of God; God's chosen | figure | | 1:1 |
+| 1:2 | 14:5; 3:14 | God who does not lie | figure | | no |
+| 1:3 | 1:2–3; 22:10 (ὁ καιρὸς ἐγγύς) | the word manifested at its own times | figure | | 1:3; 22:10 |
+| 1:5 | 4:4 (εἴκοσι τέσσαρας πρεσβυτέρους) | elders | *reading* | | no |
+| 1:8 | 16:5 (Δίκαιος εἶ … ὁ Ὅσιος) | just, holy. ὅσιος with δίκαιος in one verse: Tit 1:8 and Rev 16:5 only | figure | | 16:5 |
+| 1:9 | 21:5; 22:6 (οὗτοι οἱ λόγοι πιστοί); 2:14, 24 (διδαχή) | the faithful word according to the teaching | close | | 21:5; 22:6 |
+| 1:10–11 | 2:2, 9, 14; 3:9 | deceivers of the circumcision; teaching for gain | figure | | no |
+| 1:12 | 2:20 (ἡ λέγουσα ἑαυτὴν προφῆτιν); 2:2; 21:8 (ψευδέσιν); 16:2 (ἕλκος κακὸν … τοῦ θηρίου) | a prophet of their own: liars, evil beasts. ψεύστης with θηρίον in one verse: Tit 1:12 only | figure | Epimenides | 16:2 |
+| 1:13 | 3:19 (ἐλέγχω) | rebuke them | figure | | no |
+| 1:15 | 21:8 (ἀπίστοις); 21:27; 19:8; 22:11 | to the defiled and unbelieving nothing is pure | figure | | 21:8 |
+| 1:16 | 3:8 (οἶδά σου τὰ ἔργα … οὐκ ἠρνήσω τὸ ὄνομά μου); 21:8, 27 (βδέλυγμα); 17:4 | denying by works; abominable | close | | 3:8 |
+| 2:2 | 2:19; 14:12 (ὑπομονή) | sound in faith, love, endurance | *reading* | | 14:12 |
+| 2:5 | 13:6; 16:9 | that the word of God be not blasphemed | *reading* | | 16:9 |
+| 2:13 | 1:7; 21:11 (ἔχουσαν τὴν δόξαν τοῦ Θεοῦ); 20:6; 7:10 | the blessed hope and the appearing of the glory | figure | | 20:6; 12:10 |
+| 2:14 | 1:5–6 (λύσαντι ἡμᾶς ἐκ τῶν ἁμαρτιῶν … ἐποίησεν ἡμᾶς βασιλείαν); 5:9–10; 19:8 (καθαρόν); 21:3; 3:19 | gave himself to redeem and purify a people of his own | close | Ps 129:8 (λυτρώσεται τὸν Ἰσραὴλ ἐκ πασῶν τῶν ἀνομιῶν αὐτοῦ); Ezek 37:23; Exod 19:5 | 13:7 |
+| 3:3 | 12:9; 20:3, 8, 10 (πλανάω); 18:3, 7, 14 | deceived, enslaved to desires and pleasures | figure | | 20:10 |
+| 3:5–6 | 7:14; 22:14; 21:5, 6 | the washing of regeneration, renewal; poured out richly | figure | | 22:11 |
+| 3:7 | 21:7 (κληρονομήσει) | heirs of eternal life | figure | | 21:6 |
+| 3:8 | 21:5; 22:6 (οὗτοι οἱ λόγοι πιστοὶ καὶ ἀληθινοί) | the saying is faithful | close | | 22:6; 21:5 |
+| 3:15 | 22:21 (μετὰ πάντων) | the grace with you all | figure | | no |
+
+### What Titus shows
+
+1. **Its formula is the book's closing certification.**
+   - "The saying is faithful" (3:8; 1:9) is the Pastorals' signature, used five times across Titus and 1–2 Timothy.
+   - Revelation twice certifies its own words with the same pair, word and faithful: "these words are faithful and true" (21:5; 22:6). In the New Testament, πιστός with λόγος stands in the Pastorals, at 2 Cor 1:18, and in those two verses.
+2. **Its false teachers are the church letters'.**
+   - Deceivers of the circumcision (1:10) are the self-called Jews (Rev 2:9; 3:9). Teaching for gain is Balaam's (2:14).
+   - Their own prophet calls them "liars, evil beasts" (1:12). That joins the word Ephesus found its false apostles to be (ψευδεῖς, 2:2) with the beast. In Rev 16:2 the beast also stands with an "evil" sore.
+   - Professing God but "denying him by works", and "abominable" (1:16), turn Philadelphia's commendation around. Philadelphia is told "I know your works … you did not deny my name" (3:8), and the abominable stand outside the city (21:8, 27).
+3. **Its creed is the book's doxology.** "Gave himself … to redeem us … and purify for himself a people" (2:14) is "loosed us from our sins in his blood and made us a kingdom" (Rev 1:5–6). It is also "purchased … and made them a kingdom" (5:9–10). The older texts (Ps 129:8; Ezek 37:23; Exod 19:5) supply the redemption from lawlessness and the people of his own.
+4. **No quotation is changed.** The one quotation is a Greek poet's line (1:12), and the null is stated.
+
+---
+
 ## The letters so far, counted
 
 | Letter | Verses | Inside units recomposing Revelation | Verses with a close borrowing | Verses with a figure | *Reading* only |
@@ -866,5 +944,7 @@ Of Romans' 432 verses in the seated text (16:24 is wanting), 325 lie inside unit
 | 1 Thessalonians | 89 | 65 | 15 | 19 | 2:1–13, 4:9–12, 5:12–18 |
 | 2 Thessalonians | 47 | 35 | 13 | 13 | 1:1–2, 3:6–15 |
 | Romans | 432 | 325 | 59 | 87 | 3:1–8, 3:27–31, 4:1–8, 10:1–13, 12:1–8, 14:1–9, 14:13–23, 15:1–6, 15:14–33, 16:1–16, 16:21–23 |
+| Philemon | 25 | 0 | 0 | 3 | all (1–25) |
+| Titus | 46 | 27 | 4 | 15 | 2:1–10, 3:1–2, 3:9–15 |
 
-Next: Philemon, Titus, 1–2 Timothy (the letters to persons).
+Next: 1–2 Timothy.
