@@ -1,5 +1,5 @@
 {
-  "source_hashes": 44,
+  "source_hashes": 53,
   "block_partition": "all nonblank lines in the declared body scope, exactly once",
   "gospel_matchings": [
     [
@@ -45,7 +45,7 @@
     "RA-CAL-01": 2,
     "RA-CTL-01": 2
   },
-  "paired_accounts_required_and_present": 95,
+  "paired_accounts_required_and_present": 119,
   "inferential_rule_checks": {
     "kind": "synthetic rule checks, not historical experiments",
     "fixtures": [
@@ -908,7 +908,7 @@
         "finding": "Generation of a new text from a declared grammar is an operative production, not evidence that its output once existed. Canon boundaries can constrain that operation without each boundary judgment independently proving a coordinated intention to stop it."
       }
     ],
-    "web_inspection_records": 4,
+    "web_inspection_records": 9,
     "web_scope": "Authored inspection records of primary institutional pages; these are not full-page snapshots or manuscript collations"
   },
   "declared_custody_inferential_boundaries": [
@@ -1452,6 +1452,6 @@
   "eastern_section_complete_as_routes": true,
   "gospel_and_twelve_sections_complete_as_routes": true,
   "generation_argument_custody_sections_complete_as_routes": true,
-  "exact_computation_routes": 55,
+  "exact_computation_routes": 72,
   "computation_pointer_validation": "all declared JSON pointers resolve; producer, output and frozen input identities retained"
 }

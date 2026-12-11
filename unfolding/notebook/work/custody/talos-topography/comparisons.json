@@ -790,5 +790,221 @@
     "unsupported_received_transition": "listed membership/order → original sequence or complete publication permission",
     "comparison_source": "vision",
     "comparison_needle": "[^35]:"
+  },
+  "TM-96": {
+    "question": "An opening instruction realizes a reading?",
+    "proposal": "The centre is motivated by the book’s commission and connected figures.",
+    "received": "The inspected church lists and transmitted editions provide real grounds for familiar membership and linear reading customs. A customary first page cannot establish the original generative centre or exclude an alternative realized reading.",
+    "unsupported_received_transition": "A customary first page cannot establish the original generative centre or exclude an alternative realized reading.",
+    "comparison_source": "vision",
+    "comparison_needle": "13.1.",
+    "received_ground_scope": "grounds identified at the linked primary witnesses or explicitly reported rival; not independently rerun historical adjudication"
+  },
+  "TM-97": {
+    "question": "The word at the centre is a present editorial act?",
+    "proposal": "The proposed centre has an actual textual heading and a commission.",
+    "received": "Revelation calls itself prophecy and a revelation; the conventional apocalyptic reading has grounds in its visions, commands and scriptural forms. Last position in a later binding does not establish either late production or inability to organize other books.",
+    "unsupported_received_transition": "Last position in a later binding does not establish either late production or inability to organize other books.",
+    "comparison_source": "macula",
+    "comparison_needle": "REV 1:1!",
+    "received_ground_scope": "grounds identified at the linked primary witnesses or explicitly reported rival; not independently rerun historical adjudication"
+  },
+  "TM-98": {
+    "question": "A western route with a witnessed seven-city order?",
+    "proposal": "The seven-place sequence has a located ancient witness.",
+    "received": "The Muratorian paragraph explicitly argues that writing to particular churches speaks to all; universality is an actual concern of the witness. Earlier component-letter dates do not independently settle when that seven-city body was organized.",
+    "unsupported_received_transition": "Earlier component-letter dates do not independently settle when that seven-city body was organized.",
+    "comparison_source": "vision",
+    "comparison_needle": "[^11]:",
+    "received_ground_scope": "grounds identified at the linked primary witnesses or explicitly reported rival; not independently rerun historical adjudication"
+  },
+  "TM-99": {
+    "question": "The eastern tabs declare their grouping premises?",
+    "proposal": "The model explains why seven documents under four names is not seven author branches.",
+    "received": "Eusebius explicitly attests seven catholic documents, giving the received documentary inventory a direct ancient ground. The received document total supplies no independent proof of an original seven-name inventory or its completeness.",
+    "unsupported_received_transition": "The received document total supplies no independent proof of an original seven-name inventory or its completeness.",
+    "comparison_source": "vision",
+    "comparison_needle": "5.1.",
+    "received_ground_scope": "grounds identified at the linked primary witnesses or explicitly reported rival; not independently rerun historical adjudication"
+  },
+  "TM-100": {
+    "question": "Place/person inversion and printing reflection are distinct?",
+    "proposal": "The two fronts and mirror passages give the proposed material realization specific textual motives.",
+    "received": "The roll witnesses actually say inside and back, supporting ordinary two-sided writing without requiring mirrored script. An ordinary binding or a metaphor classification does not adjudicate the book-organizing relation.",
+    "unsupported_received_transition": "An ordinary binding or a metaphor classification does not adjudicate the book-organizing relation.",
+    "comparison_source": "macula",
+    "comparison_needle": "REV 5:1!",
+    "received_ground_scope": "grounds identified at the linked primary witnesses or explicitly reported rival; not independently rerun historical adjudication"
+  },
+  "TM-101": {
+    "question": "Opening the garment realizes a located image?",
+    "proposal": "The image has located robe, midst and inside/outside routes.",
+    "received": "The LXX priestly-robe passages identified in note 5 ground the received priestly reading of the garment. A priestly-source account does not by itself exhaust what the combined garment and book figure can do.",
+    "unsupported_received_transition": "A priestly-source account does not by itself exhaust what the combined garment and book figure can do.",
+    "comparison_source": "vision",
+    "comparison_needle": "2.2.",
+    "received_ground_scope": "grounds identified at the linked primary witnesses or explicitly reported rival; not independently rerun historical adjudication"
+  },
+  "TM-102": {
+    "question": "The itinerary is an index of claims?",
+    "proposal": "The itinerary makes the architecture inspectable in parts.",
+    "received": "Received book sequences are real navigation practices. This itinerary itself is not an independent historical observation. No receiving sequence establishes that this different itinerary is illegitimate as a reading.",
+    "unsupported_received_transition": "No receiving sequence establishes that this different itinerary is illegitimate as a reading.",
+    "comparison_source": "vision",
+    "comparison_needle": "## 1.",
+    "received_ground_scope": "grounds identified at the linked primary witnesses or explicitly reported rival; not independently rerun historical adjudication"
+  },
+  "TM-103": {
+    "question": "A bounded volume and an extended field have different admission rules?",
+    "proposal": "The programme has worked core cases and an explicit staged boundary.",
+    "received": "Later canon lists and receiving classifications are actual historical boundaries with consequences for transmission. Later canonical membership cannot by itself determine the earlier literary field.",
+    "unsupported_received_transition": "Later canonical membership cannot by itself determine the earlier literary field.",
+    "comparison_source": "vision",
+    "comparison_needle": "8.2.",
+    "received_ground_scope": "grounds identified at the linked primary witnesses or explicitly reported rival; not independently rerun historical adjudication"
+  },
+  "TM-104": {
+    "question": "Philo’s place rests on a particular organization?",
+    "proposal": "The source candidate supplies the specific combination under discussion.",
+    "received": "Philo and Josephus both attest planetary lampstand interpretation, giving the shared-cosmology account a substantive antecedent. A cosmological commonplace label cannot establish absence of literary uptake of that combination.",
+    "unsupported_received_transition": "A cosmological commonplace label cannot establish absence of literary uptake of that combination.",
+    "comparison_source": "philo-heres",
+    "comparison_needle": "Quis_rerum_divinarum_heres_sit 219\t",
+    "received_ground_scope": "grounds identified at the linked primary witnesses or explicitly reported rival; not independently rerun historical adjudication"
+  },
+  "TM-105": {
+    "question": "A writer’s access, Roman support and future custody?",
+    "proposal": "The motive reading is anchored to reported conditions that directly support a writer’s ability to keep working.",
+    "received": "Vita reports imperial benefits and therefore grounds an ordinary patronage explanation of Josephus’s ability to write in Rome. Ordinary patronage or a historian’s genre does not independently establish autonomous production, the truth of narrated portents, or a distinct maker from the book under investigation.",
+    "unsupported_received_transition": "Ordinary patronage or a historian’s genre does not independently establish autonomous production, the truth of narrated portents, or a distinct maker from the book under investigation.",
+    "comparison_source": "josephus-vita",
+    "comparison_needle": "Vita 423\t",
+    "received_ground_scope": "grounds identified at the linked primary witnesses or explicitly reported rival; not independently rerun historical adjudication"
+  },
+  "TM-106": {
+    "question": "Measured gates and Melchizedek need their own comparisons?",
+    "proposal": "The field contains actual named gates and an eschatological Melchizedek, not merely matching modern titles.",
+    "received": "Note 36 reports the substantive rival: New Jerusalem and Revelation draw on Ezekiel’s measured city, while 11Q13 interprets named scriptural passages. That common-source comparison is an argument to inspect, not an independent finding of this check. Independent-use or common-source proposals must explain the retained conjunctions; canonical separation cannot settle dependence.",
+    "unsupported_received_transition": "Independent-use or common-source proposals must explain the retained conjunctions; canonical separation cannot settle dependence.",
+    "comparison_source": "dss-nonbib",
+    "comparison_needle": "4Q554 f1i:13\t",
+    "received_ground_scope": "grounds identified at the linked primary witnesses or explicitly reported rival; not independently rerun historical adjudication"
+  },
+  "TM-107": {
+    "question": "A genre inventory is a research field, not a tractate mapping?",
+    "proposal": "The inventory makes a substantial extended programme concrete, while Thomas supplies a worked admission case.",
+    "received": "The codex and tractate inventory grounds distinctions of genre and collection; the full derivation question remains tractate-specific. Later genre or heresiological classification cannot substitute for reading the relations of those works.",
+    "unsupported_received_transition": "Later genre or heresiological classification cannot substitute for reading the relations of those works.",
+    "comparison_source": "nag-manifest",
+    "comparison_needle": "{",
+    "received_ground_scope": "grounds identified at the linked primary witnesses or explicitly reported rival; not independently rerun historical adjudication"
+  },
+  "TM-108": {
+    "question": "Moving Acts is an editorial consequence with stated premises?",
+    "proposal": "The choice has a stated compositional rationale and its evidence remains in the record.",
+    "received": "Acts presents a former account and narrated journeys, and ancient receivers explicitly identify it with Luke. Those are real grounds for the received narrative/attribution account. A canonical standing or familiar narrative sequence cannot independently authenticate Acts as the letters’ historical occasion.",
+    "unsupported_received_transition": "A canonical standing or familiar narrative sequence cannot independently authenticate Acts as the letters’ historical occasion.",
+    "comparison_source": "epistles",
+    "comparison_needle": "## 4. Where",
+    "received_ground_scope": "grounds identified at the linked primary witnesses or explicitly reported rival; not independently rerun historical adjudication"
+  },
+  "TM-109": {
+    "question": "A field before later boundaries is a historical argument?",
+    "proposal": "The argument begins with linked texts and their genealogy, not a later membership label.",
+    "received": "Later Christian reception and canonical use are documented features of the books’ history. The label early Christian cannot independently establish the originating institution or erase earlier literary relations.",
+    "unsupported_received_transition": "The label early Christian cannot independently establish the originating institution or erase earlier literary relations.",
+    "comparison_source": "ntnc",
+    "comparison_needle": "## 2.",
+    "received_ground_scope": "grounds identified at the linked primary witnesses or explicitly reported rival; not independently rerun historical adjudication"
+  },
+  "TM-110": {
+    "question": "Provisional assignments require declared invariants?",
+    "proposal": "The architecture supplies explicit relational questions and configurations that can be compared.",
+    "received": "SEVEN-01’s failed global assignment is positive grounds for setting aside that tested exclusive organization with that scorer and input. Failure of one instrument or one configuration cannot prove absence of all textual organization; conventional sequence also requires grounds.",
+    "unsupported_received_transition": "Failure of one instrument or one configuration cannot prove absence of all textual organization; conventional sequence also requires grounds.",
+    "comparison_source": "vision",
+    "comparison_needle": "12.1.",
+    "received_ground_scope": "grounds identified at the linked primary witnesses or explicitly reported rival; not independently rerun historical adjudication"
+  },
+  "TM-111": {
+    "question": "A realized edition keeps the argument visible?",
+    "proposal": "The realization gives the claims a concrete object a reader can inspect.",
+    "received": "Transmitted bindings and inventories supply grounds for continuity of received arrangements. Familiar arrangement is not its own evidence of original organization.",
+    "unsupported_received_transition": "Familiar arrangement is not its own evidence of original organization.",
+    "comparison_source": "vision",
+    "comparison_needle": "6.9.",
+    "received_ground_scope": "grounds identified at the linked primary witnesses or explicitly reported rival; not independently rerun historical adjudication"
+  },
+  "TM-112": {
+    "question": "Education is part of nomos, not an erasure of its juridical content?",
+    "proposal": "The proposed field name has a direct ancient educational sense to draw on.",
+    "received": "Josephus describes authoritative laws and a community learning them; normative content is part of the same native passage that grounds education. A modern law category cannot exhaust nomos or independently assign the books to opposed religious ownerships.",
+    "unsupported_received_transition": "A modern law category cannot exhaust nomos or independently assign the books to opposed religious ownerships.",
+    "comparison_source": "josephus-ca",
+    "comparison_needle": "CA 2.175\t",
+    "received_ground_scope": "grounds identified at the linked primary witnesses or explicitly reported rival; not independently rerun historical adjudication"
+  },
+  "TM-113": {
+    "question": "The return is an operative invitation?",
+    "proposal": "The reader can now perform the instruction with its evidence accessible.",
+    "received": "Received practices and inventories provide actual contexts for readers’ familiar openings. An inherited position does not determine the only possible authorized reading of a retained text.",
+    "unsupported_received_transition": "An inherited position does not determine the only possible authorized reading of a retained text.",
+    "comparison_source": "vision",
+    "comparison_needle": "0.1.",
+    "received_ground_scope": "grounds identified at the linked primary witnesses or explicitly reported rival; not independently rerun historical adjudication"
+  },
+  "TM-114": {
+    "question": "Six clocks constrain both provenance accounts?",
+    "proposal": "The separation prevents a reported event date from silently becoming a production date.",
+    "received": "Acts supplies a narrated chronology, the ancient tradition supplies an attribution, and manuscript witnesses constrain copied text states. Each is genuine evidence of its own kind. The narrated itinerary, attribution tradition and oldest copy cannot each independently certify the same composition date without their own bridges.",
+    "unsupported_received_transition": "The narrated itinerary, attribution tradition and oldest copy cannot each independently certify the same composition date without their own bridges.",
+    "comparison_source": "vision",
+    "comparison_needle": "A.8.",
+    "received_ground_scope": "grounds identified at the linked primary witnesses or explicitly reported rival; not independently rerun historical adjudication"
+  },
+  "TM-115": {
+    "question": "The former account and the we do not name the maker?",
+    "proposal": "The unnamed maker and former-volume reference are directly inspectable textual facts.",
+    "received": "The travelling we is prima facie narratorial participation, and the opening explicitly links a former account. These ground author-presence and two-volume proposals without completing producer identification. A first plural does not independently establish eyewitness authorship or the companion’s identity.",
+    "unsupported_received_transition": "A first plural does not independently establish eyewitness authorship or the companion’s identity.",
+    "comparison_source": "macula",
+    "comparison_needle": "ACT 1:1!",
+    "received_ground_scope": "grounds identified at the linked primary witnesses or explicitly reported rival; not independently rerun historical adjudication"
+  },
+  "TM-116": {
+    "question": "First secure use is a reception question with its own witnesses?",
+    "proposal": "The later explicit reception and attribution are located rather than inferred from narrative date.",
+    "received": "Irenaeus’s explicit use and the Muratorian attribution are substantive evidence for later circulation and a Luke tradition. A tradition’s later attestation does not independently prove its eyewitness basis or fix the work’s first composition.",
+    "unsupported_received_transition": "A tradition’s later attestation does not independently prove its eyewitness basis or fix the work’s first composition.",
+    "comparison_source": "muratorian",
+    "comparison_needle": "Acta autem",
+    "received_ground_scope": "grounds identified at the linked primary witnesses or explicitly reported rival; not independently rerun historical adjudication"
+  },
+  "TM-117": {
+    "question": "Acts becomes a credential for reading Paul?",
+    "proposal": "The receiving demand that Paul be credentialed through Acts is directly expressed.",
+    "received": "Acts narrates persons and places also found in the letters; Irenaeus and Tertullian expressly use it to credential Paul. That receiving operation is directly grounded. Using Acts to credential Paul does not establish that Acts independently knew the events or that letters cannot be reading-mediated compositions.",
+    "unsupported_received_transition": "Using Acts to credential Paul does not establish that Acts independently knew the events or that letters cannot be reading-mediated compositions.",
+    "comparison_source": "irenaeus-harvey2",
+    "comparison_needle": "QuowiaM autem is Lucas",
+    "received_ground_scope": "grounds identified at the linked primary witnesses or explicitly reported rival; not independently rerun historical adjudication"
+  },
+  "TM-118": {
+    "question": "The clock table retains conditional dates?",
+    "proposal": "The source date and inferential condition are both explicit.",
+    "received": "The Antiquities date formula and dates assigned to manuscript witnesses concern real source and copy objects, with differing inspection standings retained here. A manuscript date or narrated endpoint does not independently supply the original composition date.",
+    "unsupported_received_transition": "A manuscript date or narrated endpoint does not independently supply the original composition date.",
+    "comparison_source": "josephus-aj",
+    "comparison_needle": "AJ 20.267\t",
+    "received_ground_scope": "grounds identified at the linked primary witnesses or explicitly reported rival; not independently rerun historical adjudication"
+  },
+  "TM-119": {
+    "question": "An editorial placement does not settle canonical standing?",
+    "proposal": "The disposition follows a declared account rather than silently dropping a text.",
+    "received": "Eusebius’s acknowledged-books list and later received canons provide positive evidence for Acts’ canonical standing in those receptions. Canonical membership cannot itself authenticate the narrative’s literary independence, and changed binding alone cannot settle membership.",
+    "unsupported_received_transition": "Canonical membership cannot itself authenticate the narrative’s literary independence, and changed binding alone cannot settle membership.",
+    "comparison_source": "vision",
+    "comparison_needle": "A.3.",
+    "received_ground_scope": "grounds identified at the linked primary witnesses or explicitly reported rival; not independently rerun historical adjudication"
   }
 }

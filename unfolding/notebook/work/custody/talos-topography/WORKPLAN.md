@@ -1,5 +1,22 @@
 # Talos commentary workplan
 
+## v1.0 assembled edition · completed 11 December 2026
+
+The whole is assembled in two files under `assembled/`: self-contained HTML reader and complete JSON evidence record. All 119 numbered paragraphs, 49 notes, eight captions, fourteen coda passages and three front-matter passages have inspected routes or explicit open steps; all 287 blocks have typed dispositions. Seventy-two exact result pointers resolve. Fifty-three source-file identities and all eight original plate identities pass checks.
+
+Added native AJ/CA/Vita, DSS, Tertullian, Exodus/Zechariah and the Acts attribution/credential passages; inspected the specific Latin/Eastern Catholic publication provisions, Westminster membership clauses and official Anglican Article VI. Nine institutional inspection records preserve their separate scopes. The Josephus motive steering is retained verbatim and explicitly attributed.
+
+Desktop and emulated-phone checks of the actual assembled HTML passed all embedded links, controls, images, search and navigation without overflow or automatic network requests. The JSON’s embedded components passed unpack-and-hash verification. Forty-six full source files are embedded; seven large full corpora remain immutable external reproduction inputs.
+
+### Work remaining after this completed edition
+
+1. Primary witness tasks already identified: Thomas 22 comparison witnesses; Amphilochius/Jerome; Hebrews manuscript placements and remaining codices; Chrysostom and pre-Irenaean Acts reception; papyrus catalogues/Western variants; primary Augustine/Bellarmine/Index/Calvin/Hutterite passages.
+2. Claim-level work: comparative historical bridges, specific reception effects/intentions, joint-null calibration and independent literary tests at the appropriate grain. Existing failed or partial results continue to constrain them.
+3. Institutional cases not yet surveyed: remaining Orthodox/Oriental Orthodox/Protestant procedures, Biblica’s actual preface, tradition-specific worship rules. No universal printing permission is inferred.
+4. Reconcile with `custody/morrow/` and the live relations schema before integration. A source route is not counted as a proved paragraph; retaining a received conclusion also requires an adequate bridge.
+
+The v0.5 checkpoint below is retained as the prior workplan state, not the current completion count.
+
 ## v0.5 checkpoint
 
 Subject retained: *The Unfinished Original*, #1842 v1.2, at its manifest-pinned text identity. The deposited work and site are unchanged.

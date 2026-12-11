@@ -19,34 +19,9 @@
     "table": 1,
     "note": 49
   },
-  "reviewed_commentary_targets": 95,
-  "blocks_with_specific_routes": 116,
-  "remaining_numbered_targets": [
-    "0.1",
-    "0.2",
-    "0.3",
-    "0.4",
-    "0.5",
-    "0.7",
-    "0.8",
-    "11.1",
-    "11.2",
-    "11.3",
-    "11.4",
-    "11.5",
-    "11.6",
-    "11.7",
-    "12.1",
-    "13.1",
-    "13.2",
-    "13.4",
-    "A.1",
-    "A.2",
-    "A.4",
-    "A.6",
-    "A.8",
-    "A.9"
-  ],
+  "reviewed_commentary_targets": 119,
+  "blocks_with_specific_routes": 151,
+  "remaining_numbered_targets": [],
   "clause_level_grounding_complete": false
 }
 
@@ -149,12 +124,36 @@
 | TM-93 | 10.10 | paired generative, measured and receiving-history route |
 | TM-94 | 10.11 | paired generative, measured and receiving-history route |
 | TM-95 | 10.12 | paired generative, measured and receiving-history route |
+| TM-96 | 0.1 | paired textual, editorial and provenance route |
+| TM-97 | 0.2 | paired textual, editorial and provenance route |
+| TM-98 | 0.3 | paired textual, editorial and provenance route |
+| TM-99 | 0.4 | paired textual, editorial and provenance route |
+| TM-100 | 0.5 | paired textual, editorial and provenance route |
+| TM-101 | 0.7 | paired textual, editorial and provenance route |
+| TM-102 | 0.8 | paired textual, editorial and provenance route |
+| TM-103 | 11.1 | paired textual, editorial and provenance route |
+| TM-104 | 11.2 | paired textual, editorial and provenance route |
+| TM-105 | 11.3 | paired textual, editorial and provenance route |
+| TM-106 | 11.4 | paired textual, editorial and provenance route |
+| TM-107 | 11.5 | paired textual, editorial and provenance route |
+| TM-108 | 11.6 | paired textual, editorial and provenance route |
+| TM-109 | 11.7 | paired textual, editorial and provenance route |
+| TM-110 | 12.1 | paired textual, editorial and provenance route |
+| TM-111 | 13.1 | paired textual, editorial and provenance route |
+| TM-112 | 13.2 | paired textual, editorial and provenance route |
+| TM-113 | 13.4 | paired textual, editorial and provenance route |
+| TM-114 | A.1 | paired textual, editorial and provenance route |
+| TM-115 | A.2 | paired textual, editorial and provenance route |
+| TM-116 | A.4 | paired textual, editorial and provenance route |
+| TM-117 | A.6 | paired textual, editorial and provenance route |
+| TM-118 | A.8 | paired textual, editorial and provenance route |
+| TM-119 | A.9 | paired textual, editorial and provenance route |
 
 ## Mechanical checks
 
 ```json
 {
-  "source_hashes": 44,
+  "source_hashes": 53,
   "block_partition": "all nonblank lines in the declared body scope, exactly once",
   "gospel_matchings": [
     [
@@ -200,7 +199,7 @@
     "RA-CAL-01": 2,
     "RA-CTL-01": 2
   },
-  "paired_accounts_required_and_present": 95,
+  "paired_accounts_required_and_present": 119,
   "inferential_rule_checks": {
     "kind": "synthetic rule checks, not historical experiments",
     "fixtures": [
@@ -1063,7 +1062,7 @@
         "finding": "Generation of a new text from a declared grammar is an operative production, not evidence that its output once existed. Canon boundaries can constrain that operation without each boundary judgment independently proving a coordinated intention to stop it."
       }
     ],
-    "web_inspection_records": 4,
+    "web_inspection_records": 9,
     "web_scope": "Authored inspection records of primary institutional pages; these are not full-page snapshots or manuscript collations"
   },
   "declared_custody_inferential_boundaries": [
@@ -1607,7 +1606,7 @@
   "eastern_section_complete_as_routes": true,
   "gospel_and_twelve_sections_complete_as_routes": true,
   "generation_argument_custody_sections_complete_as_routes": true,
-  "exact_computation_routes": 55,
+  "exact_computation_routes": 72,
   "computation_pointer_validation": "all declared JSON pointers resolve; producer, output and frozen input identities retained"
 }
 ```

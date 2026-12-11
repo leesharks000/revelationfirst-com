@@ -1,6 +1,6 @@
 # Talos Morrow: grounds and operations
 
-Working commentary to #1842 v1.2. 95 inspected paragraph routes; full grounding unfinished.
+Working commentary to #1842 v1.2. 119 inspected paragraph routes; full grounding unfinished.
 
 ## TM-01 · §0.6 · The smaller book and the rule of printing
 
@@ -289,10 +289,14 @@ Notes 43–45 locate Theudas/Judas, the Egyptian/sicarii, and the Damascus escap
 - [vision, lines 678–678](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L678-L678): Egyptian/sicarii comparison.
 - [vision, lines 680–680](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L680-L680): Pauline comparisons.
 - [vision, lines 567–567](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L567-L567): conditional chronology.
+- [josephus-aj, lines 7205–7205](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/josephus/text/AJ.txt#L7205-L7205): Theudas under Fadus.
+- [josephus-aj, lines 7210–7210](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/josephus/text/AJ.txt#L7210-L7210): Judas sons and earlier revolt.
+- [josephus-bj, lines 934–934](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/josephus/text/BJ.txt#L934-L934): Egyptian.
+- [macula, lines 78843–78843](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L78843-L78843): Egyptian and sicarii.
 
 **Operation:** infer literary uptake from sequence, conjunction and transformed narrative detail.
 **Scope:** the named comparisons.
-**Open step:** primary-seat identities and explicit comparisons against shared-source or independent-tradition accounts.
+**Open step:** compare the native conjunctions against independent-tradition, same-name and common-source alternatives; chronology remains conditional on the dependency.
 
 **Comparative question:** Are Acts and the letters independent witnesses to the events used to explain them?
 **Proposed account:** The proposed sequence and narrative transformations ground a dependence argument; the post-Antiquities date remains conditional on that dependence.
@@ -300,17 +304,23 @@ Notes 43–45 locate Theudas/Judas, the Egyptian/sicarii, and the Damascus escap
 **Received transition requiring warrant:** matching narrative detail → independent historical corroboration.
 [Paired grounds](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0C-text.md#L250-L280).
 
+- [Computed/retained result /native/antiquities](output/completion-checks.json#/native/antiquities): native source comparisons; producer `completion_checks.py`.
+- [Computed/retained result /native/war_egyptian](output/completion-checks.json#/native/war_egyptian): native Egyptian and sicarii; producer `completion_checks.py`.
+- [Computed/retained result /sicarii](output/completion-checks.json#/sicarii): declared lexical census; producer `completion_checks.py`.
 ## TM-15 · §A.5 · The attribution argument and its subsequent jurisdiction
 
-Note 47 supplies the Irenaean passage used to identify the travelling narrator with Luke; note 48 supplies Tertullian's credential demand. The receiving uses establish a route of interpretation. Whether the attribution also preserves older independent testimony remains a separate question. The composition of Acts from letters is another edge, routed to A.3.
+Note 47 supplies the Irenaean passage used to identify the travelling narrator with Luke; note 48 supplies Tertullian's credential demand. The receiving uses establish a route of interpretation. Whether the attribution also preserves older independent testimony remains a separate question. The composition of Acts from letters is another edge, routed to A.3. The native Harvey text now retains the attribution argument and its doctrinal continuation; the Tertullian demand is directly seated too. Paul’s “Luke alone” is testimony inside a letter, not independent certification of Acts’ travelling narrator.
 
 - [vision, lines 684–684](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L684-L684): Irenaeus passage pointer.
 - [vision, lines 686–686](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L686-L686): Tertullian and reported Cerdo evidence.
 - [epistles, lines 250–280](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0C-text.md#L250-L280): developed reception/composition argument.
+- [irenaeus-harvey2, lines 6835–6839](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/irenaeus-adversus-haereses/text/harvey-ii.ocr.txt#L6835-L6839): companion argument.
+- [irenaeus-harvey2, lines 6952–6952](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/irenaeus-adversus-haereses/text/harvey-ii.ocr.txt#L6952-L6952): Luke alone.
+- [tertullian-praesc, lines 3115–3118](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/tertullian-de-praescriptione-1893/text/depraescription00tertgoog.ocr.txt#L3115-L3118): later credential use.
 
 **Operation:** derive attribution, then use attribution to license an interpretive framework.
 **Scope:** the located arguments; not every stage of the attribution's prehistory.
-**Open step:** pin exact primary text spans and separately audit their interpretation.
+**Open step:** compare the attribution’s reasoning with any independently located earlier testimony and trace the further doctrinal use.
 
 **Comparative question:** Does Irenaeus's narrator identification provide independent eyewitness credentials?
 **Proposed account:** The argument from the books is visible; absence of surviving earlier grounds does not prove no earlier tradition existed.
@@ -318,6 +328,7 @@ Note 47 supplies the Irenaean passage used to identify the travelling narrator w
 **Received transition requiring warrant:** early attribution argument → independent eyewitness identification.
 [Paired grounds](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L559-L559).
 
+- [Computed/retained result /native/irenaeus_attribution](output/completion-checks.json#/native/irenaeus_attribution): edition attribution and doctrinal argument; producer `completion_checks.py`.
 ## TM-16 · §A.7 · The agent changes at the reception edge
 
 Note 49 identifies the forwarded dossier's Augustine, Bellarmine, Index, Calvin and Hutterite sources, and declares that the present edition did not inspect them at its seats. The agent transfer is the operation to examine. Keep documented invocation, policy adoption, material execution and measured consequence as separate outcomes.
@@ -354,7 +365,7 @@ Removing the centre collapses a model defined by relations to that centre. To ma
 
 ## TM-18 · §13.3 · Membership, position and ecclesiastical standing
 
-The coda distinguishes physical location, canonical standing, edition approval and liturgical use. Notes 40–41 route the traditions and rules surveyed, with their reading limits. Treat a permissible arrangement, an approved edition and an authorized liturgical use as different outcomes. Thomas/Acts are explicit editorial decisions even where a church retains its own canon.
+The coda distinguishes physical location, canonical standing, edition approval and liturgical use. Notes 40–41 route the traditions and rules surveyed, with their reading limits. Treat a permissible arrangement, an approved edition and an authorized liturgical use as different outcomes. Thomas/Acts are explicit editorial decisions even where a church retains its own canon. CIC 825/829, CCEO 655/663, Westminster I.2–3 and Anglican Article VI are now inspected at the linked provisions. Their scopes differ; silence about printing order in a membership clause is not blanket publication authorization.
 
 - [vision, lines 503–538](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L503-L538): four separate decisions.
 - [vision, lines 670–670](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L670-L670): tradition-specific pointers.
@@ -362,7 +373,7 @@ The coda distinguishes physical location, canonical standing, edition approval a
 
 **Operation:** change physical arrangement while declaring membership/standing separately.
 **Scope:** proposed edition and the specified institutional rules.
-**Open step:** exact official-source links and review of the unsurveyed traditions.
+**Open step:** inspect the remaining Orthodox/Oriental Orthodox and Protestant review procedures, Biblica’s actual preface, and tradition-specific worship rules.
 
 **Comparative question:** Does changing sequence automatically change canonical membership or require rejection under every church's rules?
 **Proposed account:** The editorial choices must declare membership and standing, and approval claims must keep their institutional scope.
@@ -370,6 +381,11 @@ The coda distinguishes physical location, canonical standing, edition approval a
 **Received transition requiring warrant:** customary order → universal canonical prohibition of rearrangement.
 [Paired grounds](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L503-L538).
 
+- [Primary institutional page: CIC 825 §§1–2; 829; 826 for liturgical distinction](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib3-cann822-833_en.html): Scripture publication requires approval by the Apostolic See or bishops’ conference; vernacular translations require annotations. Approval does not automatically extend to new editions or translations. Scope: This concerns ecclesiastical approval, not the historical truth of the architecture or an automatically fixed printing sequence.
+- [Primary institutional page: CCEO 655 §3, hosted English transcription](https://www.intratext.com/IXT/ENG1199/_PI7.HTM): Liturgical/catechetical editions require ecclesiastical approval; other editions require at least ecclesiastical permission. Scope: The hosted legal text is inspected; other churches’ distinct rules are not inferred from it.
+- [Primary institutional page: CCEO 663 §§1–2, hosted English transcription](https://www.intratext.com/IXT/ENG1199/_PIF.HTM): Approval applies to the original text; another eparchy’s use requires its hierarch’s explicit consent where the canon applies. Scope: A placement or membership comparison does not discharge this separate process.
+- [Primary institutional page: Westminster Confession I.2–3, OPC edition](https://www.opc.org/WCF-WIP.html): The specified books are listed as Scripture and the Apocrypha excluded from that standing. These clauses supply membership criteria rather than a stated printing-order rule. Scope: This is an inspected provision of one tradition, not a complete Protestant publishing procedure.
+- [Primary institutional page: Article VI, New Testament reception clause](https://www.churchofengland.org/liturgy/book-of-common-prayer/articles-religion): The Article receives the commonly received New Testament books as canonical. Scope: The clause does not by itself decide notes, binding, lectionary use, approval or every application to an expanded edition.
 ## TM-19 · §1.1 · The received account has several distinct claims
 
 Separate final canonical position, late composition, historicity of addressees and direction of borrowing. #1735 II and IV locate different grounds for these. Frankfurter, discussed at IV.2, rejects a literal seven-message circulation account while retaining Pauline priority; the paragraph is a reconstruction of a received account, not an inventory of unanimous beliefs.
@@ -1866,3 +1882,450 @@ The official Trent list orders the catholic author groups Peter, John, James, Ju
 - [Primary institutional page: Catechism 120, New Testament list](https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/article_3/iv_the_canon_of_scripture.index.html): The official list places James before the Petrine and Johannine letters; Hebrews remains in the preceding Pauline grouping. Scope: A different list order with the same members. No conclusion about original composition follows merely from the difference.
 - [Primary institutional page: Add MS 43725, ff 200r–347v; Scope & Content and component folios](https://searcharchives.bl.uk/catalog/040-002169730): The holding institution's catalogue directly supports this manuscript order and the survival of Barnabas and part of Hermas. Paul precedes Acts and the catholic letters here. Scope: Catalogue inspection, not autopsy or folio-image collation. Inclusion is not proof that every occupant had the same standing. This codex prevents a universal claim that all great Greek codices put the east before Paul.
 - [Primary institutional page: Pitts Digital Image Archive 6587, table of contents of the September Testament](https://dia.pitts.emory.edu/image_details.cfm?ID=6587): Pitts identifies these four books as the unnumbered terminal group of the 1522 contents page. Scope: Institutional catalogue description inspected. Its linked PDF did not fetch and the facsimile was not independently read here. The record supports placement, not the precise wording of Luther's preface or a motive inferred from the present model.
+## TM-96 · §0.1 · An opening instruction realizes a reading
+
+The opening asks the reader to operate an edition. Its warrant is the architecture argued in §§1–9, not a recovered ancient opening leaf. The arrangement makes that claim available to perception and inspection.
+
+- [vision, lines 489–489](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L489-L489): realization instruction.
+- [vision, lines 135–135](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L135-L135): book and commission.
+
+**Operation:** construct a reading order from declared structural relations.
+**Scope:** declared edition, exact cited witnesses and typed historical edges.
+**Open step:** compare realized organizations against their literary constraints.
+
+**Comparative question:** An opening instruction realizes a reading?
+**Proposed account:** The centre is motivated by the book’s commission and connected figures.
+**Received account:** The inspected church lists and transmitted editions provide real grounds for familiar membership and linear reading customs. A customary first page cannot establish the original generative centre or exclude an alternative realized reading.
+**Received transition requiring warrant:** A customary first page cannot establish the original generative centre or exclude an alternative realized reading..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L489-L489).
+
+## TM-97 · §0.2 · The word at the centre is a present editorial act
+
+Revelation at the physical centre is this edition’s specification. Revelation 1:1 supplies its title phrase and 1:11 its singular book sent sevenfold. Neither verse alone supplies binding instructions for a collected Testament. The centre claim draws on the conjunction examined below.
+
+- [macula, lines 127949–127949](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L127949-L127949): incipit.
+- [macula, lines 128189–128189](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L128189-L128189): book and sevenfold sending.
+
+**Operation:** distinguish title, structural centre and bound position.
+**Scope:** declared edition, exact cited witnesses and typed historical edges.
+**Open step:** evaluate the conjunction rather than count the title as independent architectural proof.
+
+**Comparative question:** The word at the centre is a present editorial act?
+**Proposed account:** The proposed centre has an actual textual heading and a commission.
+**Received account:** Revelation calls itself prophecy and a revelation; the conventional apocalyptic reading has grounds in its visions, commands and scriptural forms. Last position in a later binding does not establish either late production or inability to organize other books.
+**Received transition requiring warrant:** Last position in a later binding does not establish either late production or inability to organize other books..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L127949-L127949).
+
+## TM-98 · §0.3 · A western route with a witnessed seven-city order
+
+The seven tabs retain the Muratorian order without rearranging Paul’s city groups. Mark and Luke at the outer edge are a separate architectural identification, developed at §6 from named co-workers and literary relations. The proposed route opens off all Revelation; it does not force links into the seven church messages.
+
+- [vision, lines 612–612](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L612-L612): Muratorian text and disputed date.
+- [vision, lines 287–287](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L287-L287): Gospel front.
+- [epistles, lines 476–497](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0C-text.md#L476-L497): instrument standing.
+
+**Operation:** realize a witnessed corpus order and separately test its Gospel frontage.
+**Scope:** declared edition, exact cited witnesses and typed historical edges.
+**Open step:** test the Gospel identification without treating preservation of city order as its proof.
+
+**Comparative question:** A western route with a witnessed seven-city order?
+**Proposed account:** The seven-place sequence has a located ancient witness.
+**Received account:** The Muratorian paragraph explicitly argues that writing to particular churches speaks to all; universality is an actual concern of the witness. Earlier component-letter dates do not independently settle when that seven-city body was organized.
+**Received transition requiring warrant:** Earlier component-letter dates do not independently settle when that seven-city body was organized..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L612-L612).
+
+## TM-99 · §0.4 · The eastern tabs declare their grouping premises
+
+This edition groups multiple letters under one named author. Hebrews is an occupied unnamed position and two positions remain open; Philip and Barnabas are candidates, not recovered labels. The six inventory alternatives in §5 show why putting Hebrews under Barnabas changes the vacancy count. Matthew and John at the edge are an additional relation to inspect.
+
+- [vision, lines 245–245](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L245-L245): name grouping.
+- [vision, lines 261–261](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L261-L261): Barnabas and Hebrews.
+- [vision, lines 287–287](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L287-L287): Gospel fronts.
+
+**Operation:** count names, documents and positions separately.
+**Scope:** declared edition, exact cited witnesses and typed historical edges.
+**Open step:** keep each configuration’s inventory with every result.
+
+**Comparative question:** The eastern tabs declare their grouping premises?
+**Proposed account:** The model explains why seven documents under four names is not seven author branches.
+**Received account:** Eusebius explicitly attests seven catholic documents, giving the received documentary inventory a direct ancient ground. The received document total supplies no independent proof of an original seven-name inventory or its completeness.
+**Received transition requiring warrant:** The received document total supplies no independent proof of an original seven-name inventory or its completeness..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L245-L245).
+
+## TM-100 · §0.5 · Place/person inversion and printing reflection are distinct
+
+The opening’s place/person inversion is a relational rule. Its continuation specifies duplicated fronts and reflected printing. Revelation 5:1 and Ezekiel 2:10 attest two-sided writing; neither says mirrored script. Corinth and James supply actual mirror passages. The printer’s four/two impression counts follow conditionally from the chosen edition rule, not from a discovered ancient codex.
+
+- [macula, lines 129856–129856](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L129856-L129856): inside and back.
+- [lxx-ezekiel, lines 37–37](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/lxx-swete/text/tlg053-Ἰεζεκιήλ.txt#L37-L37): two-sided roll.
+- [macula, lines 95181–95181](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L95181-L95181): mirror.
+- [macula, lines 120688–120688](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L120688-L120688): mirror and face.
+- [vision, lines 594–594](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L594-L594): printing rule.
+
+**Operation:** apply a declared physical rule while retaining the independent literary inversion.
+**Scope:** declared edition, exact cited witnesses and typed historical edges.
+**Open step:** manufacture a physical dummy before asserting usability or exact binding feasibility.
+
+**Comparative question:** Place/person inversion and printing reflection are distinct?
+**Proposed account:** The two fronts and mirror passages give the proposed material realization specific textual motives.
+**Received account:** The roll witnesses actually say inside and back, supporting ordinary two-sided writing without requiring mirrored script. An ordinary binding or a metaphor classification does not adjudicate the book-organizing relation.
+**Received transition requiring warrant:** An ordinary binding or a metaphor classification does not adjudicate the book-organizing relation..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L129856-L129856).
+
+- [Computed/retained result /printing](output/completion-checks.json#/printing): conditional edition arithmetic; producer `completion_checks.py`.
+- [Computed/retained result /native/two_sided_roll](output/completion-checks.json#/native/two_sided_roll): native roll description; producer `completion_checks.py`.
+## TM-101 · §0.7 · Opening the garment realizes a located image
+
+The garment’s relation to the book is argued through the figure in the midst, the robe and the Thomas reading in §§1–3. This sentence performs that reading. The robe’s New Testament uniqueness is checked; uniqueness alone does not prove the whole identification. Thomas 22 and its comparison witnesses remain a precisely named collation task.
+
+- [vision, lines 157–157](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L157-L157): robe.
+- [vision, lines 169–169](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L169-L169): Thomas.
+- [vision, lines 596–596](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L596-L596): inside/outside saying and witness limits.
+
+**Operation:** join a visual figure to a textual operation.
+**Scope:** declared edition, exact cited witnesses and typed historical edges.
+**Open step:** collate the Coptic saying and Greek comparison witnesses without reconstructing an unattested Greek Thomas 22.
+
+**Comparative question:** Opening the garment realizes a located image?
+**Proposed account:** The image has located robe, midst and inside/outside routes.
+**Received account:** The LXX priestly-robe passages identified in note 5 ground the received priestly reading of the garment. A priestly-source account does not by itself exhaust what the combined garment and book figure can do.
+**Received transition requiring warrant:** A priestly-source account does not by itself exhaust what the combined garment and book figure can do..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L157-L157).
+
+## TM-102 · §0.8 · The itinerary is an index of claims
+
+This paragraph announces the sections that follow. It adds no independent observation. Each announced object is routed at its substantive paragraph, with the fixed source text preserved beside the commentary.
+
+- [vision, lines 127–150](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L127-L150): centre.
+- [vision, lines 445–472](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L445-L472): extended field.
+
+**Operation:** provide navigation without duplicating evidential support.
+**Scope:** declared edition, exact cited witnesses and typed historical edges.
+**Open step:** follow each object to its own route.
+
+**Comparative question:** The itinerary is an index of claims?
+**Proposed account:** The itinerary makes the architecture inspectable in parts.
+**Received account:** Received book sequences are real navigation practices. This itinerary itself is not an independent historical observation. No receiving sequence establishes that this different itinerary is illegitimate as a reading.
+**Received transition requiring warrant:** No receiving sequence establishes that this different itinerary is illegitimate as a reading..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L127-L150).
+
+## TM-103 · §11.1 · A bounded volume and an extended field have different admission rules
+
+The volume is an editorial research boundary; the claim that the surrounding field generated and continued its grammar is historical and text-specific. The core cases supply operations to try in the field. A title or a possible vacancy is not admission evidence by itself, and a later apocryphal category is not evidence of original nonparticipation.
+
+- [vision, lines 341–341](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L341-L341): extended programme.
+- [ntnc, lines 191–220](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0DF6-text.md#L191-L220): literature before the boundary.
+
+**Operation:** separate editorial boundary from historical production field.
+**Scope:** declared edition, exact cited witnesses and typed historical edges.
+**Open step:** admit additional works through located operations and retained residue.
+
+**Comparative question:** A bounded volume and an extended field have different admission rules?
+**Proposed account:** The programme has worked core cases and an explicit staged boundary.
+**Received account:** Later canon lists and receiving classifications are actual historical boundaries with consequences for transmission. Later canonical membership cannot by itself determine the earlier literary field.
+**Received transition requiring warrant:** Later canonical membership cannot by itself determine the earlier literary field..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L341-L341).
+
+## TM-104 · §11.2 · Philo’s place rests on a particular organization
+
+The native Philo passages give the divided two threes, seventh Logos, fourth-place sun and unmeasured heaven. #1758 §16.7 compares alternatives before arguing uptake. Calling Philo a source here states that literary case; the commentary retains direct use and mediated interpretation as distinct transmission routes.
+
+- [philo-heres, lines 219–219](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/philo/text/tlg015-Quis_rerum_divinarum_heres_sit.txt#L219-L219): dividing Logos.
+- [philo-heres, lines 227–227](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/philo/text/tlg015-Quis_rerum_divinarum_heres_sit.txt#L227-L227): unmeasured heaven.
+- [philo-moses, lines 437–437](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/philo/text/tlg022-De_vita_Mosis_lib_i_ii_.txt#L437-L437): fourth-place sun.
+- [midst, lines 524–524](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0C67-text.md#L524-L524): credited alternatives and residual case.
+
+**Operation:** compare the residual organization after rival antecedents are credited.
+**Scope:** declared edition, exact cited witnesses and typed historical edges.
+**Open step:** discriminate direct text use and a carried interpretation where evidence permits.
+
+**Comparative question:** Philo’s place rests on a particular organization?
+**Proposed account:** The source candidate supplies the specific combination under discussion.
+**Received account:** Philo and Josephus both attest planetary lampstand interpretation, giving the shared-cosmology account a substantive antecedent. A cosmological commonplace label cannot establish absence of literary uptake of that combination.
+**Received transition requiring warrant:** A cosmological commonplace label cannot establish absence of literary uptake of that combination..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/philo/text/tlg015-Quis_rerum_divinarum_heres_sit.txt#L219-L219).
+
+## TM-105 · §11.3 · A writer’s access, Roman support and future custody
+
+Josephus reports in Vita 423 that Vespasian gave him quarters in the house previously occupied by the emperor, citizenship and a pension; 428–429 report later imperial benefits. Those are Josephus’s accounts of material terms. The wording “histories ... written ... in the house” extends that evidence to a production location not established for every work. #1759 develops the larger maker/capture argument. Lee Sharks now proposes the motive: a writer wants sustained access to write, circulate the work and shape what future readers can retrieve. That mechanism links desire to patronage; the grant is direct testimony, while the explanation of the writer’s bargain is the author’s historical reading. It does not depend on equating a modern retrieval system with an ancient institution. Lee Sharks, 11 December 2026: “a writer wants to write. most of all. more than anything. a writer finally wants unrestricted access to write, and for it to shape the retrieval layer. that is why josephus did it.”
+
+- [josephus-vita, lines 423–423](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/josephus/text/Vita.txt#L423-L423): quarters, citizenship and pension.
+- [josephus-vita, lines 428–428](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/josephus/text/Vita.txt#L428-L428): continued imperial support.
+- [josephus-vita, lines 429–429](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/josephus/text/Vita.txt#L429-L429): later benefits.
+- [josephus-thesis, lines 183–193](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0C71-text.md#L183-L193): larger author/capture case.
+- [benefits, lines 681–705](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0D45-text.md#L681-L705): operator, beneficiary, authority and repair.
+
+**Operation:** connect access to production and circulation through a declared motive model.
+**Scope:** declared edition, exact cited witnesses and typed historical edges.
+**Open step:** trace specific works, circulation privileges and receiving effects; compare motive accounts against the larger conjunction.
+
+**Comparative question:** A writer’s access, Roman support and future custody?
+**Proposed account:** The motive reading is anchored to reported conditions that directly support a writer’s ability to keep working.
+**Received account:** Vita reports imperial benefits and therefore grounds an ordinary patronage explanation of Josephus’s ability to write in Rome. Ordinary patronage or a historian’s genre does not independently establish autonomous production, the truth of narrated portents, or a distinct maker from the book under investigation.
+**Received transition requiring warrant:** Ordinary patronage or a historian’s genre does not independently establish autonomous production, the truth of narrated portents, or a distinct maker from the book under investigation..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/josephus/text/Vita.txt#L423-L423).
+
+- [Computed/retained result /native/roman_conditions](output/completion-checks.json#/native/roman_conditions): native material terms; producer `completion_checks.py`.
+- [Computed/retained result /author_steering](output/completion-checks.json#/author_steering): author-proposed motive, explicitly attributed; producer `completion_checks.py`.
+## TM-106 · §11.4 · Measured gates and Melchizedek need their own comparisons
+
+The retained Aramaic transcription of 4Q554 names gates and measures a square plan, with brackets and restorations preserved. 11Q13 gives release, Melchizedek’s year of favour and judgment. “Without father, mother or genealogy” belongs to Hebrews 7:3, not to a quotation from 11Q13. The city and priest comparisons are therefore two argued relations, not an exact composite quotation from a Scroll. Ezekiel is a substantial candidate antecedent for both city traditions and must be credited in comparing the residual.
+
+- [dss-nonbib, lines 30582–30582](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/dss/text/nonbiblical.txt#L30582-L30582): named gate.
+- [dss-nonbib, lines 30603–30603](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/dss/text/nonbiblical.txt#L30603-L30603): square blocks.
+- [dss-nonbib, lines 33485–33485](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/dss/text/nonbiblical.txt#L33485-L33485): year of favour.
+- [dss-nonbib, lines 33489–33489](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/dss/text/nonbiblical.txt#L33489-L33489): judgment.
+- [macula, lines 117147–117147](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L117147-L117147): genealogical predicates.
+- [macula, lines 136998–136998](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L136998-L136998): named gates.
+
+**Operation:** align named objects, predicates and transformations while preserving transcription restorations.
+**Scope:** declared edition, exact cited witnesses and typed historical edges.
+**Open step:** collate the relevant Scroll witnesses and compare what Ezekiel and the pesher’s quoted sources explain.
+
+**Comparative question:** Measured gates and Melchizedek need their own comparisons?
+**Proposed account:** The field contains actual named gates and an eschatological Melchizedek, not merely matching modern titles.
+**Received account:** Note 36 reports the substantive rival: New Jerusalem and Revelation draw on Ezekiel’s measured city, while 11Q13 interprets named scriptural passages. That common-source comparison is an argument to inspect, not an independent finding of this check. Independent-use or common-source proposals must explain the retained conjunctions; canonical separation cannot settle dependence.
+**Received transition requiring warrant:** Independent-use or common-source proposals must explain the retained conjunctions; canonical separation cannot settle dependence..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/dss/text/nonbiblical.txt#L30582-L30582).
+
+- [Computed/retained result /native/gates](output/completion-checks.json#/native/gates): native Aramaic gate witnesses with restorations; producer `completion_checks.py`.
+- [Computed/retained result /native/melchizedek](output/completion-checks.json#/native/melchizedek): native pesher witnesses; producer `completion_checks.py`.
+- [Computed/retained result /verses](output/completion-checks.json#/verses): Hebrews predicates and Revelation gates; producer `completion_checks.py`.
+## TM-107 · §11.5 · A genre inventory is a research field, not a tractate mapping
+
+The seated Nag Hammadi metadata identifies the transcription resource. The edition inventories gospels, letters, acts and apocalypses across named codices. Full tractate text and tractate-level derivations are not included in this check. A shared discovery does not itself show shared production or one grammar, and the jar narrative and burial circumstances require their own discovery-history witnesses. The Coptic Apocalypse of Peter is kept distinct from the work known to Clement and the Muratorian list.
+
+- [nag-manifest, lines 1–44](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/nag-hammadi/source.json#L1-L44): resource identity and licensing.
+- [vision, lines 664–664](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L664-L664): tractate and codex inventory.
+- [thomas, lines 846–906](https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/thomas/GENERATION.md#L846-L906): separately worked Thomas case.
+
+**Operation:** keep inventory, discovery account and literary derivation as distinct objects.
+**Scope:** declared edition, exact cited witnesses and typed historical edges.
+**Open step:** inspect each named tractate and its witness before claiming derivation.
+
+**Comparative question:** A genre inventory is a research field, not a tractate mapping?
+**Proposed account:** The inventory makes a substantial extended programme concrete, while Thomas supplies a worked admission case.
+**Received account:** The codex and tractate inventory grounds distinctions of genre and collection; the full derivation question remains tractate-specific. Later genre or heresiological classification cannot substitute for reading the relations of those works.
+**Received transition requiring warrant:** Later genre or heresiological classification cannot substitute for reading the relations of those works..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/nag-hammadi/source.json#L1-L44).
+
+## TM-108 · §11.6 · Moving Acts is an editorial consequence with stated premises
+
+The proposed field placement follows the reverse-allegory and source-use argument in #1839 and the six-clock appendix. It does not claim a recovered ancient shelf, and it does not change another edition’s canonical declarations. The underlying literary direction and chronology remain explicit dependency edges.
+
+- [epistles, lines 250–280](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0C-text.md#L250-L280): historicizing literary operation.
+- [vision, lines 545–545](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L545-L545): six clocks.
+- [vision, lines 578–578](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L578-L578): editorial decision.
+
+**Operation:** realize an argued literary relation as declared editorial placement.
+**Scope:** declared edition, exact cited witnesses and typed historical edges.
+**Open step:** test the direction and reception edges rather than use the new placement as evidence for them.
+
+**Comparative question:** Moving Acts is an editorial consequence with stated premises?
+**Proposed account:** The choice has a stated compositional rationale and its evidence remains in the record.
+**Received account:** Acts presents a former account and narrated journeys, and ancient receivers explicitly identify it with Luke. Those are real grounds for the received narrative/attribution account. A canonical standing or familiar narrative sequence cannot independently authenticate Acts as the letters’ historical occasion.
+**Received transition requiring warrant:** A canonical standing or familiar narrative sequence cannot independently authenticate Acts as the letters’ historical occasion..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0C-text.md#L250-L280).
+
+## TM-109 · §11.7 · A field before later boundaries is a historical argument
+
+#1836 §2 develops the Jewish genealogy and interconnected field of Philo, Josephus, Scrolls and Testament writings. The present sentence adopts that scope. Neither the later Christian classification nor its refusal can decide every work’s original social identity by itself; the literary and institutional transitions are the objects to explain.
+
+- [ntnc, lines 191–220](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0DF6-text.md#L191-L220): field and genealogy.
+- [ntnc, lines 659–690](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0DF6-text.md#L659-L690): discovery and method.
+
+**Operation:** distinguish a historical production field from later ownership categories.
+**Scope:** declared edition, exact cited witnesses and typed historical edges.
+**Open step:** locate particular acts by which the field acquired its later divisions.
+
+**Comparative question:** A field before later boundaries is a historical argument?
+**Proposed account:** The argument begins with linked texts and their genealogy, not a later membership label.
+**Received account:** Later Christian reception and canonical use are documented features of the books’ history. The label early Christian cannot independently establish the originating institution or erase earlier literary relations.
+**Received transition requiring warrant:** The label early Christian cannot independently establish the originating institution or erase earlier literary relations..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0DF6-text.md#L191-L220).
+
+## TM-110 · §12.1 · Provisional assignments require declared invariants
+
+The paragraph names the model’s variables: creature assignment, poles/corners, shafts, eastern order and occupants. A useful provisional version freezes an inventory and relation rules for a test, while keeping alternative configurations explicit. Counts that follow from chosen placements do not validate those placements. The failed global western assignment and the inventory dependence of eastern results remain constraints; opening another configuration does not erase them.
+
+- [vision, lines 477–477](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L477-L477): declared variables.
+- [seven-data, lines 705–899](https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/custody/perg/seven-results.json#L705-L899): global assignment result.
+- [floor, lines 46–54](https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/INSTRUMENT-FLOOR.md#L46-L54): mapping breadth.
+
+**Operation:** separate invariants from versioned choices and report sensitivity.
+**Scope:** declared edition, exact cited witnesses and typed historical edges.
+**Open step:** register the next finite comparison before using a fit to choose its own configuration.
+
+**Comparative question:** Provisional assignments require declared invariants?
+**Proposed account:** The architecture supplies explicit relational questions and configurations that can be compared.
+**Received account:** SEVEN-01’s failed global assignment is positive grounds for setting aside that tested exclusive organization with that scorer and input. Failure of one instrument or one configuration cannot prove absence of all textual organization; conventional sequence also requires grounds.
+**Received transition requiring warrant:** Failure of one instrument or one configuration cannot prove absence of all textual organization; conventional sequence also requires grounds..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L477-L477).
+
+## TM-111 · §13.1 · A realized edition keeps the argument visible
+
+The instruction realizes the present architecture. The inspector can switch Gospel arrangements and examine the changed opposition; it is not a recovery of an ancient mechanism. A complete edition can state an operative choice while preserving the alternatives and the failed or partial results that bear on it.
+
+- [vision, lines 299–299](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L299-L299): geometry.
+- [vision, lines 477–477](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L477-L477): open assignments.
+
+**Operation:** publish a declared version with reviewable alternatives.
+**Scope:** declared edition, exact cited witnesses and typed historical edges.
+**Open step:** test the chosen whole against the same constraints used to assess alternatives.
+
+**Comparative question:** A realized edition keeps the argument visible?
+**Proposed account:** The realization gives the claims a concrete object a reader can inspect.
+**Received account:** Transmitted bindings and inventories supply grounds for continuity of received arrangements. Familiar arrangement is not its own evidence of original organization.
+**Received transition requiring warrant:** Familiar arrangement is not its own evidence of original organization..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L299-L299).
+
+## TM-112 · §13.2 · Education is part of nomos, not an erasure of its juridical content
+
+Contra Apionem 2.175 directly frames learning the law as education through regular assembly; 1.37–43 describes authoritative books as creation/history, prophecy, hymns and instruction. #1836 §3 argues against reducing this to the modern category Jewish law, while acknowledging juridical content. Thus “an education and not a statute” sharpens the prose beyond what the native passage alone establishes: the education is real, and it does not imply an absence of laws.
+
+- [josephus-ca, lines 495–495](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/josephus/text/CA.txt#L495-L495): learning in assembly.
+- [josephus-ca, lines 37–37](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/josephus/text/CA.txt#L37-L37): authoritative books.
+- [ntnc, lines 221–242](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0DF6-text.md#L221-L242): law/gospel distinction and production.
+
+**Operation:** compare semantic and institutional range without replacing one reduction by another.
+**Scope:** declared edition, exact cited witnesses and typed historical edges.
+**Open step:** trace how a receiving law/gospel division excludes the literary and educational content.
+
+**Comparative question:** Education is part of nomos, not an erasure of its juridical content?
+**Proposed account:** The proposed field name has a direct ancient educational sense to draw on.
+**Received account:** Josephus describes authoritative laws and a community learning them; normative content is part of the same native passage that grounds education. A modern law category cannot exhaust nomos or independently assign the books to opposed religious ownerships.
+**Received transition requiring warrant:** A modern law category cannot exhaust nomos or independently assign the books to opposed religious ownerships..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/josephus/text/CA.txt#L495-L495).
+
+- [Computed/retained result /native/law_as_education](output/completion-checks.json#/native/law_as_education): native law/education and book inventory; producer `completion_checks.py`.
+## TM-113 · §13.4 · The return is an operative invitation
+
+The closing repeats the opening after the reader has encountered the grounds and constraints. It is an instruction, not another independent historical witness. The coda’s distinct questions of membership, binding, publication approval and worship remain in force for any church edition.
+
+- [vision, lines 91–91](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L91-L91): opening.
+- [vision, lines 503–538](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L503-L538): institutional distinctions.
+
+**Operation:** return from argument to an inspectable reading act.
+**Scope:** declared edition, exact cited witnesses and typed historical edges.
+**Open step:** evaluate the realized reading and its subsequent uses.
+
+**Comparative question:** The return is an operative invitation?
+**Proposed account:** The reader can now perform the instruction with its evidence accessible.
+**Received account:** Received practices and inventories provide actual contexts for readers’ familiar openings. An inherited position does not determine the only possible authorized reading of a retained text.
+**Received transition requiring warrant:** An inherited position does not determine the only possible authorized reading of a retained text..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L91-L91).
+
+## TM-114 · §A.1 · Six clocks constrain both provenance accounts
+
+The appendix distinguishes narrated events, sources used, composition, revision, attribution and earliest copy. These are six kinds of evidence, with conditional bridges between them. Its claim that the familiar account reads all six off one is a general critique, not a measured census of scholarship here. The precise circularity to inspect is Acts-derived chronology used to establish the independence or source exclusions needed to authenticate Acts.
+
+- [vision, lines 567–567](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L567-L567): clock ledger.
+- [epistles, lines 250–280](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0C-text.md#L250-L280): chronology and mediation.
+- [arrow, lines 50–57](https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/methods-notebook/THE-UNWARRANTED-ARROW-v1.0.md#L50-L57): identifiability.
+
+**Operation:** type each dating premise and the bridge to a different clock.
+**Scope:** declared edition, exact cited witnesses and typed historical edges.
+**Open step:** code actual arguments before quantifying a field-wide collapse of the clocks.
+
+**Comparative question:** Six clocks constrain both provenance accounts?
+**Proposed account:** The separation prevents a reported event date from silently becoming a production date.
+**Received account:** Acts supplies a narrated chronology, the ancient tradition supplies an attribution, and manuscript witnesses constrain copied text states. Each is genuine evidence of its own kind. The narrated itinerary, attribution tradition and oldest copy cannot each independently certify the same composition date without their own bridges.
+**Received transition requiring warrant:** The narrated itinerary, attribution tradition and oldest copy cannot each independently certify the same composition date without their own bridges..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L567-L567).
+
+- [Computed/retained result /clocks](output/completion-checks.json#/clocks): authored provenance distinctions; producer `completion_checks.py`.
+## TM-115 · §A.2 · The former account and the we do not name the maker
+
+Acts 1:1 names Theophilus and a former account; 16:10 supplies the travelling first plural. Neither says “Luke wrote this.” Linking that account to the Gospel called Luke, identifying the we with its maker, and identifying that maker with Paul’s companion are separate steps. A.3’s wording “Gospel of Luke, named by the first sentence” therefore uses a later identification, not a name literally present in that sentence.
+
+- [macula, lines 64677–64677](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L64677-L64677): former account.
+- [macula, lines 74943–74943](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L74943-L74943): travelling we.
+- [macula, lines 114260–114260](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L114260-L114260): Luke in a letter.
+- [vision, lines 674–674](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L674-L674): traditional inference.
+
+**Operation:** distinguish first-person rhetoric, intervolume reference and producer attribution.
+**Scope:** declared edition, exact cited witnesses and typed historical edges.
+**Open step:** compare travel-source, author-presence and literary-persona explanations against the whole pattern.
+
+**Comparative question:** The former account and the we do not name the maker?
+**Proposed account:** The unnamed maker and former-volume reference are directly inspectable textual facts.
+**Received account:** The travelling we is prima facie narratorial participation, and the opening explicitly links a former account. These ground author-presence and two-volume proposals without completing producer identification. A first plural does not independently establish eyewitness authorship or the companion’s identity.
+**Received transition requiring warrant:** A first plural does not independently establish eyewitness authorship or the companion’s identity..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L64677-L64677).
+
+- [Computed/retained result /verses](output/completion-checks.json#/verses): native first person and letter witnesses; producer `completion_checks.py`.
+## TM-116 · §A.4 · First secure use is a reception question with its own witnesses
+
+The Muratorian text explicitly attributes Acts to Luke; Eusebius III.25.1 puts it after the four Gospels; the Irenaean argument is directly retained at A.5. The approximate c.180 date and the strength of earlier allusions are reported reception chronology, not a new exhaustive survey here. Chrysostom’s opening complaint remains a dossier report pending a legible primary witness. Secure later use supplies a latest bound for circulation, not a precise first composition date.
+
+- [muratorian, lines 2886–2890](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/muratorian-fragment-tregelles/text/tregelles-1867.ocr.txt#L2886-L2890): Acts and Luke attribution.
+- [eusebius, lines 1062–1062](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/eusebius-historia-ecclesiastica/text/historia-ecclesiastica.txt#L1062-L1062): acknowledged book.
+- [vision, lines 682–682](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L682-L682): reception survey and uninspected Chrysostom.
+
+**Operation:** separate witnessed reception, inferred first appearance and composition.
+**Scope:** declared edition, exact cited witnesses and typed historical edges.
+**Open step:** collate disputed earlier allusions and the Chrysostom passage before claiming exhaustive reception history.
+
+**Comparative question:** First secure use is a reception question with its own witnesses?
+**Proposed account:** The later explicit reception and attribution are located rather than inferred from narrative date.
+**Received account:** Irenaeus’s explicit use and the Muratorian attribution are substantive evidence for later circulation and a Luke tradition. A tradition’s later attestation does not independently prove its eyewitness basis or fix the work’s first composition.
+**Received transition requiring warrant:** A tradition’s later attestation does not independently prove its eyewitness basis or fix the work’s first composition..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/muratorian-fragment-tregelles/text/tregelles-1867.ocr.txt#L2886-L2890).
+
+## TM-117 · §A.6 · Acts becomes a credential for reading Paul
+
+Irenaeus III.14 argues from Luke’s companionship to comprehensive public apostolic teaching; Tertullian De praescriptione 23.3 explicitly challenges rejecters of Acts to establish who Paul was and how he became an apostle. These locate the credential operation. The compiler’s Cerdo notice and its editorial warning remain distinct testimony. The additional claim that this reception removes a reader’s capacity to recognize writing is an argued effect, to trace in readings; it is not ancient testimony to a secret intention. The changed basket narrative and incipit reading are the separate compositional comparisons.
+
+- [irenaeus-harvey2, lines 6835–6839](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/irenaeus-adversus-haereses/text/harvey-ii.ocr.txt#L6835-L6839): companion argument.
+- [tertullian-praesc, lines 3115–3118](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/tertullian-de-praescriptione-1893/text/depraescription00tertgoog.ocr.txt#L3115-L3118): credential demand.
+- [tertullian-praesc, lines 7890–7891](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/tertullian-de-praescriptione-1893/text/depraescription00tertgoog.ocr.txt#L7890-L7891): compiler notice.
+- [epistles, lines 250–280](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0C-text.md#L250-L280): historicizing reverse allegory.
+
+**Operation:** follow narrative attribution into a rule of admissible reading.
+**Scope:** declared edition, exact cited witnesses and typed historical edges.
+**Open step:** trace concrete reading exclusions and distinguish their effect from an author’s purpose.
+
+**Comparative question:** Acts becomes a credential for reading Paul?
+**Proposed account:** The receiving demand that Paul be credentialed through Acts is directly expressed.
+**Received account:** Acts narrates persons and places also found in the letters; Irenaeus and Tertullian expressly use it to credential Paul. That receiving operation is directly grounded. Using Acts to credential Paul does not establish that Acts independently knew the events or that letters cannot be reading-mediated compositions.
+**Received transition requiring warrant:** Using Acts to credential Paul does not establish that Acts independently knew the events or that letters cannot be reading-mediated compositions..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/irenaeus-adversus-haereses/text/harvey-ii.ocr.txt#L6835-L6839).
+
+- [Computed/retained result /native/tertullian](output/completion-checks.json#/native/tertullian): edition credential demand and compiler warning; producer `completion_checks.py`.
+- [Computed/retained result /native/irenaeus_attribution](output/completion-checks.json#/native/irenaeus_attribution): edition doctrinal use; producer `completion_checks.py`.
+## TM-118 · §A.8 · The clock table retains conditional dates
+
+The table is a set of distinct provenance claims. Antiquities 20.267 directly gives Domitian’s thirteenth year; converting that to Acts’ earliest date requires the literary-use edge. The oldest-copy dates and Western-text revision claims remain reported until manuscript catalogues and variants are collated. A later copy constrains its copied text state; it cannot reveal an exact first composition or the whole revision history.
+
+- [josephus-aj, lines 7375–7375](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/josephus/text/AJ.txt#L7375-L7375): explicit date formula.
+- [vision, lines 549–549](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L549-L549): source-use argument.
+- [vision, lines 567–567](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L567-L567): table and witness standings.
+
+**Operation:** keep each date on its own clock with an explicit conditional bridge.
+**Scope:** declared edition, exact cited witnesses and typed historical edges.
+**Open step:** seat the manuscript catalogues and collate variant states.
+
+**Comparative question:** The clock table retains conditional dates?
+**Proposed account:** The source date and inferential condition are both explicit.
+**Received account:** The Antiquities date formula and dates assigned to manuscript witnesses concern real source and copy objects, with differing inspection standings retained here. A manuscript date or narrated endpoint does not independently supply the original composition date.
+**Received transition requiring warrant:** A manuscript date or narrated endpoint does not independently supply the original composition date..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/josephus/text/AJ.txt#L7375-L7375).
+
+- [Computed/retained result /clocks](output/completion-checks.json#/clocks): typed conditional chronology; producer `completion_checks.py`.
+## TM-119 · §A.9 · An editorial placement does not settle canonical standing
+
+The conclusion adopts the Acts-reads-Antiquities-and-letters argument and gives Acts a field position. Its source-use edges are inspectable at A.3 and its receiving use at A.5–7. This is the editor’s justified choice under that reading; it does not establish a recovered ancient binding, and the book remains present in the record. Publication status in a church edition is separately governed by that body’s rules.
+
+- [vision, lines 549–549](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L549-L549): source-use premises.
+- [vision, lines 559–559](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L559-L559): attribution.
+- [vision, lines 503–538](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L503-L538): standing and publication.
+
+**Operation:** realize an argued position with provenance and standing declared.
+**Scope:** declared edition, exact cited witnesses and typed historical edges.
+**Open step:** carry revisions of the dependency claims into the editorial rationale.
+
+**Comparative question:** An editorial placement does not settle canonical standing?
+**Proposed account:** The disposition follows a declared account rather than silently dropping a text.
+**Received account:** Eusebius’s acknowledged-books list and later received canons provide positive evidence for Acts’ canonical standing in those receptions. Canonical membership cannot itself authenticate the narrative’s literary independence, and changed binding alone cannot settle membership.
+**Received transition requiring warrant:** Canonical membership cannot itself authenticate the narrative’s literary independence, and changed binding alone cannot settle membership..
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L549-L549).

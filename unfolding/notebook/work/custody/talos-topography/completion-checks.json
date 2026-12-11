@@ -1,0 +1,561 @@
+{
+  "local_input_files": [
+    {
+      "path": "author-steering.json",
+      "sha256": "e2b67a541aca1f9804aae6569da806acf92435cd8cadc0c7691130c7697f1c75"
+    }
+  ],
+  "kind": "native witness/location and conditional edition checks, not a historical experiment",
+  "native": {
+    "antiquities": [
+      {
+        "source_id": "josephus-aj",
+        "native_label": "AJ 20.97",
+        "line": 7205,
+        "text": "Φάδου δὲ τῆς Ἰουδαίας ἐπιτροπεύοντος γόης τις ἀνὴρ Θευδᾶς ὀνόματι πείθει τὸν πλεῖστον ὄχλον ἀναλαβόντα τὰς κτήσεις ἕπεσθαι πρὸς τὸν Ἰορδάνην ποταμὸν αὐτῷ· προφήτης γὰρ ἔλεγεν εἶναι, καὶ προστάγματι τὸν ποταμὸν σχίσας δίοδον ἔχειν ἔφη παρέξειν αὐτοῖς ῥᾳδίαν."
+      },
+      {
+        "source_id": "josephus-aj",
+        "native_label": "AJ 20.98",
+        "line": 7206,
+        "text": "καὶ ταῦτα λέγων πολλοὺς ἠπάτησεν. οὐ μὴν εἴασεν αὐτοὺς τῆς ἀφροσύνης ὄνασθαι Φᾶδος, ἀλλʼ ἐξέπεμψεν ἴλην ἱππέων ἐπʼ αὐτούς, ἥτις ἀπροσδόκητος ἐπιπεσοῦσα πολλοὺς μὲν ἀνεῖλεν, πολλοὺς δὲ ζῶντας ἔλαβεν, αὐτὸν δὲ τὸν Θευδᾶν ζωγρήσαντες ἀποτέμνουσι τὴν κεφαλὴν καὶ κομίζουσιν εἰς Ἱεροσόλυμα."
+      },
+      {
+        "source_id": "josephus-aj",
+        "native_label": "AJ 20.99",
+        "line": 7207,
+        "text": "τὰ μὲν οὖν συμβάντα τοῖς Ἰουδαίοις κατὰ τοὺς Κουσπίου Φάδου τῆς ἐπιτροπῆς χρόνους ταῦτʼ ἐγένετο."
+      },
+      {
+        "source_id": "josephus-aj",
+        "native_label": "AJ 20.100",
+        "line": 7208,
+        "text": "Ἦλθε δὲ Φάδῳ διάδοχος Τιβέριος Ἀλέξανδρος Ἀλεξάνδρου παῖς τοῦ καὶ ἀλαβαρχήσαντος ἐν Ἀλεξανδρείᾳ γένει τε καὶ πλούτῳ πρωτεύσαντος τῶν ἐκεῖ καθʼ αὑτόν. διήνεγκε καὶ τῇ πρὸς τὸν θεὸν εὐσεβείᾳ τοῦ παιδὸς Ἀλεξάνδρου· τοῖς γὰρ πατρίοις οὐκ ἐνέμεινεν οὗτος ἔθεσιν."
+      },
+      {
+        "source_id": "josephus-aj",
+        "native_label": "AJ 20.101",
+        "line": 7209,
+        "text": "ἐπὶ τούτου δὲ καὶ τὸν μέγαν λιμὸν κατὰ τὴν Ἰουδαίαν συνέβη γενέσθαι, καθʼ ὃν καὶ ἡ βασίλισσα Ἑλένη πολλῶν χρημάτων ὠνησαμένη σῖτον ἀπὸ τῆς Αἰγύπτου διένειμεν τοῖς ἀπορουμένοις, ὡς προεῖπον."
+      },
+      {
+        "source_id": "josephus-aj",
+        "native_label": "AJ 20.102",
+        "line": 7210,
+        "text": "πρὸς τούτοις δὲ καὶ οἱ παῖδες Ἰούδα τοῦ Γαλιλαίου ἀνήχθησαν τοῦ τὸν λαὸν ἀπὸ Ῥωμαίων ἀποστήσαντος Κυρινίου τῆς Ἰουδαίας τιμητεύοντος, ὡς ἐν τοῖς πρὸ τούτων δεδηλώκαμεν, Ἰάκωβος καὶ Σίμων, οὓς ἀνασταυρῶσαι προσέταξεν Ἀλέξανδρος."
+      },
+      {
+        "source_id": "josephus-aj",
+        "native_label": "AJ 20.169",
+        "line": 7277,
+        "text": "ἀφικνεῖται δέ τις ἐξ Αἰγύπτου κατὰ τοῦτον τὸν καιρὸν εἰς Ἱεροσόλυμα προφήτης εἶναι λέγων καὶ συμβουλεύων τῷ δημοτικῷ πλήθει σὺν αὐτῷ πρὸς ὄρος τὸ προσαγορευόμενον ἐλαιῶν, ὃ τῆς πόλεως ἄντικρυς κείμενον ἀπέχει στάδια πέντε·"
+      },
+      {
+        "source_id": "josephus-aj",
+        "native_label": "AJ 20.170",
+        "line": 7278,
+        "text": "θέλειν γὰρ ἔφασκεν αὐτοῖς ἐκεῖθεν ἐπιδεῖξαι, ὡς κελεύσαντος αὐτοῦ πίπτοι τὰ τῶν Ἱεροσολυμιτῶν τείχη, διʼ ὧν καὶ τὴν εἴσοδον αὐτοῖς παρέξειν ἐπηγγέλλετο."
+      },
+      {
+        "source_id": "josephus-aj",
+        "native_label": "AJ 20.171",
+        "line": 7279,
+        "text": "Φῆλιξ δʼ ὡς ἐπύθετο ταῦτα, κελεύει τοὺς στρατιώτας ἀναλαβεῖν τὰ ὅπλα καὶ μετὰ πολλῶν ἱππέων τε καὶ πεζῶν ὁρμήσας ἀπὸ τῶν Ἱεροσολύμων προσβάλλει τοῖς περὶ τὸν Αἰγύπτιον, καὶ τετρακοσίους μὲν αὐτῶν ἀνεῖλεν, διακοσίους δὲ ζῶντας ἔλαβεν."
+      },
+      {
+        "source_id": "josephus-aj",
+        "native_label": "AJ 20.172",
+        "line": 7280,
+        "text": "ὁ δʼ Αἰγύπτιος αὐτὸς διαδρὰς ἐκ τῆς μάχης ἀφανὴς ἐγένετο. πάλιν δʼ οἱ λῃσταὶ τὸν δῆμον εἰς τὸν πρὸς Ῥωμαίους πόλεμον ἠρέθιζον μηδὲν ὑπακούειν αὐτοῖς λέγοντες, καὶ τὰς τῶν ἀπειθούντων κώμας ἐμπιπράντες διήρπαζον."
+      },
+      {
+        "source_id": "josephus-aj",
+        "native_label": "AJ 20.267",
+        "line": 7375,
+        "text": "Ἐπὶ τούτοις δὲ καταπαύσω τὴν ἀρχαιολογίαν βιβλίοις μὲν εἴκοσι περιειλημμένην, ἓξ δὲ μυριάσι στίχων, κἂν τὸ θεῖον ἐπιτρέπῃ κατὰ περιδρομὴν ὑπομνήσω πάλιν τοῦ τε πολέμου καὶ τῶν συμβεβηκότων ἡμῖν μέχρι τῆς νῦν ἐνεστώσης ἡμέρας, ἥτις ἐστὶν τρισκαιδεκάτου μὲν ἔτους τῆς Δομετιανοῦ Καίσαρος ἀρχῆς, ἐμοὶ δʼ ἀπὸ γενέσεως πεντηκοστοῦ τε καὶ ἕκτου."
+      }
+    ],
+    "war_egyptian": [
+      {
+        "source_id": "josephus-bj",
+        "native_label": "BJ 2.254",
+        "line": 927,
+        "text": "Καθαρθείσης δὲ τῆς χώρας ἕτερον εἶδος λῃστῶν ἐν Ἱεροσολύμοις ἐπεφύετο, οἱ καλούμενοι σικάριοι, μεθʼ ἡμέραν καὶ ἐν μέσῃ τῇ πόλει φονεύοντες ἀνθρώπους,"
+      },
+      {
+        "source_id": "josephus-bj",
+        "native_label": "BJ 2.255",
+        "line": 928,
+        "text": "μάλιστα [δὲ] ἐν ταῖς ἑορταῖς μισγόμενοι τῷ πλήθει καὶ ταῖς ἐσθῆσιν ὑποκρύπτοντες μικρὰ ξιφίδια, τούτοις ἔνυττον τοὺς διαφόρους, ἔπειτα πεσόντων μέρος ἐγίνοντο τῶν ἐπαγανακτούντων οἱ πεφονευκότες, διὸ καὶ παντάπασιν ὑπὸ ἀξιοπιστίας ἦσαν ἀνεύρετοι."
+      },
+      {
+        "source_id": "josephus-bj",
+        "native_label": "BJ 2.261",
+        "line": 934,
+        "text": "Μείζονι δὲ τούτου πληγῇ Ἰουδαίους ἐκάκωσεν ὁ Αἰγύπτιος ψευδοπροφήτης· παραγενόμενος γὰρ εἰς τὴν χώραν ἄνθρωπος γόης καὶ προφήτου πίστιν ἐπιθεὶς ἑαυτῷ περὶ τρισμυρίους μὲν ἀθροίζει τῶν ἠπατημένων,"
+      },
+      {
+        "source_id": "josephus-bj",
+        "native_label": "BJ 2.262",
+        "line": 935,
+        "text": "περιαγαγὼν δὲ αὐτοὺς ἐκ τῆς ἐρημίας εἰς τὸ ἐλαιῶν καλούμενον ὄρος ἐκεῖθεν οἷός τε ἦν εἰς Ἱεροσόλυμα παρελθεῖν βιάζεσθαι καὶ κρατήσας τῆς τε Ῥωμαϊκῆς φρουρᾶς καὶ τοῦ δήμου τυραννεῖν χρώμενος τοῖς συνεισπεσοῦσιν δορυφόροις."
+      },
+      {
+        "source_id": "josephus-bj",
+        "native_label": "BJ 2.263",
+        "line": 936,
+        "text": "φθάνει δʼ αὐτοῦ τὴν ὁρμὴν Φῆλιξ ὑπαντήσας μετὰ τῶν Ῥωμαϊκῶν ὁπλιτῶν, καὶ πᾶς ὁ δῆμος συνεφήψατο τῆς ἀμύνης, ὥστε συμβολῆς γενομένης τὸν μὲν Αἰγύπτιον φυγεῖν μετʼ ὀλίγων, διαφθαρῆναι δὲ καὶ ζωγρηθῆναι πλείστους τῶν σὺν αὐτῷ, τὸ δὲ λοιπὸν πλῆθος σκεδασθὲν ἐπὶ τὴν ἑαυτῶν ἕκαστον διαλαθεῖν."
+      }
+    ],
+    "law_as_education": [
+      {
+        "source_id": "josephus-ca",
+        "native_label": "CA 2.175",
+        "line": 495,
+        "text": "οὐδὲ γὰρ τὴν ἀπὸ τῆς ἀγνοίας ὑποτίμησιν κατέλιπεν, ἀλλὰ καὶ κάλλιστον καὶ ἀναγκαιότατον ἀπέδειξε παίδευμα τὸν νόμον, οὐκ εἰσάπαξ ἀκροασομένοις οὐδὲ δὶς ἢ πολλάκις, ἀλλʼ ἑκάστης ἑβδομάδος τῶν ἄλλων ἔργων ἀφεμένους ἐπὶ τὴν ἀκρόασιν ἐκέλευσε τοῦ νόμου συλλέγεσθαι καὶ τοῦτον ἀκριβῶς ἐκμανθάνειν· ὃ δὴ πάντες ἐοίκασιν οἱ νομοθέται παραλιπεῖν."
+      },
+      {
+        "source_id": "josephus-ca",
+        "native_label": "CA 1.37",
+        "line": 37,
+        "text": "εἰκότως οὖν, μᾶλλον δὲ ἀναγκαίως, ἅτε μήτε τὸ ὑπογράφειν αὐτεξουσίου πᾶσιν ὄντος μήτε τινὸς ἐν τοῖς γραφομένοις ἐνούσης διαφωνίας, ἀλλὰ μόνον τῶν προφητῶν τὰ μὲν ἀνωτάτω καὶ παλαιότατα κατὰ τὴν ἐπίπνοιαν τὴν ἀπὸ τοῦ θεοῦ μαθόντων, τὰ δὲ καθʼ αὑτοὺς ὡς ἐγένετο σαφῶς συγγραφόντων,"
+      },
+      {
+        "source_id": "josephus-ca",
+        "native_label": "CA 1.38",
+        "line": 38,
+        "text": "οὐ μυριάδες βιβλίων εἰσὶ παρʼ ἡμῖν ἀσυμφώνων καὶ μαχομένων, δύο δὲ μόνα πρὸς τοῖς εἴκοσι βιβλία τοῦ παντὸς ἔχοντα χρόνου τὴν ἀναγραφήν, τὰ δικαίως πεπιστευμένα."
+      },
+      {
+        "source_id": "josephus-ca",
+        "native_label": "CA 1.39",
+        "line": 39,
+        "text": "καὶ τούτων πέντε μέν ἐστι Μωυσέως, ἃ τούς τε νόμους περιέχει καὶ τὴν ἀπʼ ἀνθρωπογονίας παράδοσιν μέχρι τῆς αὐτοῦ τελευτῆς· οὗτος ὁ χρόνος ἀπολείπει τρισχιλίων ὀλίγῳ ἐτῶν."
+      },
+      {
+        "source_id": "josephus-ca",
+        "native_label": "CA 1.40",
+        "line": 40,
+        "text": "ἀπὸ δὲ τῆς Μωυσέως τελευτῆς μέχρι τῆς Ἀρταξέρξου τοῦ μετὰ Ξέρξην Περσῶν βασιλέως οἱ μετὰ Μωυσῆν προφῆται τὰ κατʼ αὐτοὺς πραχθέντα συνέγραψαν ἐν τρισὶ καὶ δέκα βιβλίοις· αἱ δὲ λοιπαὶ τέσσαρες ὕμνους εἰς τὸν θεὸν καὶ τοῖς ἀνθρώποις ὑποθήκας τοῦ βίου περιέχουσιν."
+      },
+      {
+        "source_id": "josephus-ca",
+        "native_label": "CA 1.41",
+        "line": 41,
+        "text": "ἀπὸ δὲ Ἀρταξέρξου μέχρι τοῦ καθʼ ἡμᾶς χρόνου γέγραπται μὲν ἕκαστα, πίστεως δʼ οὐχ ὁμοίας ἠξίωται τοῖς πρὸ αὐτῶν διὰ τὸ μὴ γενέσθαι τὴν τῶν προφητῶν ἀκριβῆ διαδοχήν."
+      },
+      {
+        "source_id": "josephus-ca",
+        "native_label": "CA 1.42",
+        "line": 42,
+        "text": "δῆλον δʼ ἐστὶν ἔργῳ, πῶς ἡμεῖς πρόσιμεν τοῖς ἰδίοις γράμμασι· τοσούτου γὰρ αἰῶνος ἤδη παρῳχηκότος οὔτε προσθεῖναί τις οὐδὲν οὔτε ἀφελεῖν αὐτῶν οὔτε μεταθεῖναι τετόλμηκεν, πᾶσι δὲ σύμφυτόν ἐστιν εὐθὺς ἐκ πρώτης γενέσεως Ἰουδαίοις τὸ νομίζειν αὐτὰ θεοῦ δόγματα καὶ τούτοις ἐμμένειν καὶ ὑπὲρ αὐτῶν, εἰ δέοι, θνήσκειν ἡδέως."
+      },
+      {
+        "source_id": "josephus-ca",
+        "native_label": "CA 1.43",
+        "line": 43,
+        "text": "ἤδη οὖν πολλοὶ πολλάκις ἑώρανται τῶν αἰχμαλώτων στρέβλας καὶ παντοίων θανάτων τρόπους ἐν θεάτροις ὑπομένοντες ἐπὶ τῷ μηδὲν ῥῆμα προέσθαι παρὰ τοὺς νόμους καὶ τὰς μετὰ τούτων ἀναγραφάς."
+      }
+    ],
+    "roman_conditions": [
+      {
+        "source_id": "josephus-vita",
+        "native_label": "Vita 423",
+        "line": 423,
+        "text": "ἐπεὶ δʼ εἰς τὴν Ῥώμην ἥκομεν, πολλῆς ἔτυχον παρὰ Οὐεσπασιανοῦ προνοίας· καὶ γὰρ καὶ κατάλυσιν ἔδωκεν ἐν τῇ οἰκίᾳ τῇ πρὸ τῆς ἡγεμονίας αὐτῷ γενομένῃ πολιτείᾳ τε Ῥωμαίων ἐτίμησεν καὶ σύνταξιν χρημάτων ἔδωκεν καὶ τιμῶν διετέλει μέχρι τῆς ἐκ τοῦ βίου μεταστάσεως οὐδὲν τῆς πρὸς ἐμὲ χρηστότητος ὑφελών, [ὅ μοι] διὰ τὸν φθόνον ἤνεγκε κίνδυνον·"
+      },
+      {
+        "source_id": "josephus-vita",
+        "native_label": "Vita 424",
+        "line": 424,
+        "text": "Ἰουδαῖος γάρ τις Ἰωνάθης τοὔνομα στάσιν ἐξεγείρας ἐν Κυρήνῃ καὶ δισχιλίους τῶν ἐγχωρίων συναναπείσας, ἐκείνοις μὲν αἴτιος ἀπωλείας ἐγένετο, αὐτὸς δὲ ὑπὸ τοῦ τῆς χώρας ἡγεμονεύοντος δεθεὶς καὶ ἐπὶ τὸν αὐτοκράτορα πεμφθεὶς ἔφασκεν ἐμὲ αὐτῷ ὅπλα πεπομφέναι καὶ χρήματα."
+      },
+      {
+        "source_id": "josephus-vita",
+        "native_label": "Vita 425",
+        "line": 425,
+        "text": "οὐ μὴν Οὐεσπασιανὸν ψευδόμενος ἔλαθεν, ἀλλὰ κατέγνω θάνατον αὐτοῦ, καὶ παραδοθεὶς ἀπέθανεν. πολλάκις δὲ καὶ μετὰ ταῦτα τῶν βασκαινόντων μοι τῆς εὐτυχίας κατηγορίας ἐπί με συνθέντων θεοῦ προνοίᾳ πάσας διέφυγον. ἔλαβον δὲ παρὰ Οὐεσπασιανοῦ δωρεὰν γῆν οὐκ ὀλίγην ἐν τῇ Ἰουδαίᾳ."
+      },
+      {
+        "source_id": "josephus-vita",
+        "native_label": "Vita 428",
+        "line": 428,
+        "text": "ταῦτα μέν μοι τὰ κατὰ τὸν οἶκον. διέμεινεν δὲ ὅμοια καὶ τὰ παρὰ τῶν αὐτοκρατόρων· Οὐεσπασιανοῦ γὰρ τελευτήσαντος Τίτος τὴν ἀρχὴν διαδεξάμενος ὁμοίαν τῷ πατρὶ τὴν τιμήν μοι διεφύλαξεν πολλάκις τε κατηγορηθέντος οὐκ ἐπίστευσεν."
+      },
+      {
+        "source_id": "josephus-vita",
+        "native_label": "Vita 429",
+        "line": 429,
+        "text": "διαδεξάμενος δὲ Τίτον Δομετιανὸς καὶ προσηύξησεν τὰς εἰς ἐμὲ τιμάς· τούς τε γὰρ κατηγορήσαντάς μου Ἰουδαίους ἐκόλασεν καὶ δοῦλον εὐνοῦχον παιδαγωγὸν τοῦ παιδός μου κατηγορήσαντα κολασθῆναι προσέταξεν, ἐμοὶ δὲ τῆς ἐν Ἰουδαίᾳ χώρας ἀτέλειαν ἔδωκεν, ἥπερ ἐστὶ μεγίστη τιμὴ τῷ λαβόντι. καὶ πολλὰ δʼ ἡ τοῦ Καίσαρος γυνὴ Δομετία διετέλεσεν εὐεργετοῦσά με."
+      }
+    ],
+    "gates": [
+      {
+        "source_id": "dss-nonbib",
+        "native_label": "4Q554 f1i:9",
+        "line": 30578,
+        "text": "[ε ואחזי׳ני שוריא ]שתת עשר ליד [דרו]מא"
+      },
+      {
+        "source_id": "dss-nonbib",
+        "native_label": "4Q554 f1i:10",
+        "line": 30579,
+        "text": "[מן זויתא די בצפונא ותרעיא תרי עשר די בניא]נ׳ה וכל׳הון מכונין דן"
+      },
+      {
+        "source_id": "dss-nonbib",
+        "native_label": "4Q554 f1i:12",
+        "line": 30581,
+        "text": "[ומן זויתא דא משח עד תרעא די בצפונא ]ראסין תלתין וחמשה ושם"
+      },
+      {
+        "source_id": "dss-nonbib",
+        "native_label": "4Q554 f1i:13",
+        "line": 30582,
+        "text": "[תרעא דן די קרין ל׳ה תרע ]שמעון ׃ ומן תרעא דן ע[ד ]תרעא מציעא"
+      },
+      {
+        "source_id": "dss-nonbib",
+        "native_label": "4Q554 f1i:18",
+        "line": 30587,
+        "text": "[משח עד תרעא רסין ך֜א֜א֜א֜אׅאׅ ושם תרעא דן ]קרין ל׳ה תרע יוסף ׃"
+      },
+      {
+        "source_id": "dss-nonbib",
+        "native_label": "4Q554 f1i:21",
+        "line": 30590,
+        "text": "[די מערבא רסין ך֜א֜א֜א֜אׅאׅ ושם תרעא דן קרין ל׳ה ]תרע ראובן ׃ ו[מן תר]עא דן"
+      },
+      {
+        "source_id": "dss-nonbib",
+        "native_label": "4Q554 f1ii:7",
+        "line": 30598,
+        "text": "מציעיא רסין [ך֜א֜א֜א֜אׅאׅ ושם תרעא ]דן ק[רי]ן ל׳ה תרע נפתלי ׃ ומן דן"
+      },
+      {
+        "source_id": "dss-nonbib",
+        "native_label": "4Q554 f1ii:9",
+        "line": 30600,
+        "text": "ל׳ה תרע אשר ׃ ומש[ח מן תר]עא דן עד זויתא די מדנחא רסין"
+      },
+      {
+        "source_id": "dss-nonbib",
+        "native_label": "4Q554 f1ii:12",
+        "line": 30603,
+        "text": "ך֜ך֜י֜אׅ בך֜ך֜י֜אׅ מרבעה ס[חר ס]ח[ר ]אמין א֜א֜א֜ק֜ך֜ך֜י֜"
+      }
+    ],
+    "melchizedek": [
+      {
+        "source_id": "dss-nonbib",
+        "native_label": "11Q13 2:2",
+        "line": 33478,
+        "text": "[ε ]ל ואשר אמר בשנת היובל [הזואת תשובו איש אל אחוזת׳ו ועלי׳ו אמר וז]ה"
+      },
+      {
+        "source_id": "dss-nonbib",
+        "native_label": "11Q13 2:3",
+        "line": 33479,
+        "text": "[דבר השמטה ]שמוט כול בעל משה יד אשר ישה [ברע׳הו לוא יגוש את רע׳הו ואת אחי׳ו כיא קרא ]שמטה"
+      },
+      {
+        "source_id": "dss-nonbib",
+        "native_label": "11Q13 2:4",
+        "line": 33480,
+        "text": "לא[ל ׃ פשר׳ו ]לאחרית הימים על השבויים אשר [ε ]ואשר"
+      },
+      {
+        "source_id": "dss-nonbib",
+        "native_label": "11Q13 2:5",
+        "line": 33481,
+        "text": "מורי׳המה החבאו וסתר[ו ]ומנחלת מלכי צדק כי[א ε ] # # # # והמה נחל[ת מלכי צ]דק אשר"
+      },
+      {
+        "source_id": "dss-nonbib",
+        "native_label": "11Q13 2:6",
+        "line": 33482,
+        "text": "ישיב׳מה אלי׳המה ׃ וקרא ל׳המה דרור לעזוב ל׳המה [משא ]כול עוונותי׳המה ׃ ו[כן יהי]ה הדבר הזה"
+      },
+      {
+        "source_id": "dss-nonbib",
+        "native_label": "11Q13 2:9",
+        "line": 33485,
+        "text": "הואה הקץ לשנת הרצון למלכי צדק ולצב[אי׳ו ע]ם קדושי אל לממשלת משפט כאשר כתוב"
+      },
+      {
+        "source_id": "dss-nonbib",
+        "native_label": "11Q13 2:13",
+        "line": 33489,
+        "text": "ומלכי צדק יקום נקם משפטי א[ל ׃ וביום ההואה יצי]ל׳[מה מיד ]בליעל ומיד כול ר[וחי גורל׳ו ]׃"
+      }
+    ],
+    "lampstand": [
+      {
+        "source_id": "lxx-exodus",
+        "native_label": "Ἔξοδος 25:30",
+        "line": 682,
+        "text": "Καὶ ποιήσεις λυχνίαν ἐκ χρυσίου καθαροῦ, τορευτὴν ποιήσεις τὴν λυχνίαν· ὁ καυλὸς αὐτῆς καὶ οἱ καλαμίσκοι καὶ οἱ κρατῆρες κοὶ οἱ σφαιρωτῆρες καὶ τὰ κρίνα ἐξ αὐτῆς ἔσται."
+      },
+      {
+        "source_id": "lxx-exodus",
+        "native_label": "Ἔξοδος 25:31",
+        "line": 683,
+        "text": "ἕξ δὲ καλαμίσκοι ἐκπορευόμενοι ἐκ πλαγίων, τρεῖς καλαμίσκοι τῆς λυχνίας ἐκ τοῦ κλίτους αὐτῆς τοῦ ἑνός, καὶ τρεῖς καλαμίσκοι τῆς λυχνίας ἐκ τοῦ κλίτους τοῦ δευτέρου."
+      },
+      {
+        "source_id": "lxx-exodus",
+        "native_label": "Ἔξοδος 25:37",
+        "line": 689,
+        "text": "καὶ ποιήσεις τοὺς λύχνους αὐτῆς ἑπτά· καὶ ἐπιθήσεις τοὺς λύχνους, καὶ φανοῦσιν ἐκ τοῦ ἑνὸς προσώπου."
+      }
+    ],
+    "olive_trees": [
+      {
+        "source_id": "lxx-zechariah",
+        "native_label": "Ζαχαρίας 4:2",
+        "line": 46,
+        "text": "καὶ εἶπεν πρὸς μέ Τί σὺ βλέπεις; καὶ εἶπα Ἑόρακα, καὶ ἰδοὺ λυχνία χρυσῆ ὅλη, καὶ τὸ λαμπάδιον ἐπάνω αὐτῆς, καὶ ἑπτὰ λύχνοι ἐπάνω αὐτῆς, καὶ ἑπτὰ ἐπαρυστρίδες τοῖς λύχνοις τοῖς ἐπάνω αὐτῆς,"
+      },
+      {
+        "source_id": "lxx-zechariah",
+        "native_label": "Ζαχαρίας 4:3",
+        "line": 47,
+        "text": "καὶ δύο ἐλαῖαι ἐπάνω αὐτῆς, μία ἐκ δεξιῶν τοῦ λαμπαδίου αὐτῆς καὶ μία ἐξ εὐωνύμων."
+      },
+      {
+        "source_id": "lxx-zechariah",
+        "native_label": "Ζαχαρίας 4:11",
+        "line": 55,
+        "text": "καὶ ἀπεκρίθην καὶ εἶπα πρὸς αὐτόν Τί αἱ δύο ἐλαῖαι αὗται αἱ ἐκ δεξιῶν τῆς λυχνίας καὶ ἐξ εὐωνύμων;"
+      },
+      {
+        "source_id": "lxx-zechariah",
+        "native_label": "Ζαχαρίας 4:12",
+        "line": 56,
+        "text": "καὶ ἐπηρώτησα ἐκ δευτέρου καὶ εἶπα πρὸς αὐτόν Τί οἱ δύο κλάδοι τῶν λαιῶν οἱ ἐν ταῖς χερσὶν τῶν δύο μυξωτήρων τῶν χρυσῶν τῶν ἐπιχεόντων καὶ ἐπαναγόντων τὰς ἐπαρυστρίδας τὰς χρυσᾶς;"
+      },
+      {
+        "source_id": "lxx-zechariah",
+        "native_label": "Ζαχαρίας 4:14",
+        "line": 58,
+        "text": "καὶ εἶπεν Οὗτοι οἱ δύο υἱοὶ τῆς πιότητος παρεστήκασιν κυρίῳ πάσης τῆς γῆς."
+      }
+    ],
+    "two_sided_roll": [
+      {
+        "source_id": "lxx-ezekiel",
+        "native_label": "Ἰεζεκιήλ 2:10",
+        "line": 37,
+        "text": "καὶ ἀνείλησεν αὐτὴν ἐνώπιον ἐμοῦ, καὶ ἐν αὐτῇ γεγραμμένα ἦν τὰ ἔμπροσθεν καὶ τὰ ὀπίσω, καὶ ἐγέγραπτο θρῆνος καὶ μέλος καὶ οὐαί."
+      }
+    ],
+    "tertullian": [
+      {
+        "source_id": "tertullian-praesc",
+        "line_start": 3115,
+        "line_end": 3117,
+        "text": "Possum et hic Acta apostolorum repudiantibus dicere: Prius \nest ut ostendatis quis iste Paulus, et quid ante apostolum, \net quomodo apostolus: quatenus et alias ad quaestiones ",
+        "standing": "edition transcription/OCR; original apparatus and noise retained"
+      },
+      {
+        "source_id": "tertullian-praesc",
+        "line_start": 7884,
+        "line_end": 7893,
+        "text": "\n\nr \n\nCap. VI.] Adversus Omnes Haereses. 163 \n\nepistulas sumit. Acta Apostolorum et Apocalypsin quasi \nfalsa reicit. \n\nFost hunc discipulus ipsius emersit Marcion quidam ",
+        "standing": "edition transcription/OCR; original apparatus and noise retained"
+      }
+    ],
+    "irenaeus_attribution": [
+      {
+        "source_id": "irenaeus-harvey2",
+        "line_start": 6835,
+        "line_end": 6842,
+        "text": "1. QuowiaM autem is Lucas inseparabilis fuit a Paulo, et \ncooperarius ejus in Evangelio, ipse facit manifestum, non glorians, \nsed ab ipsa *productus veritate. Separatis enim, inquit, a Paulo, \net Barnaba et Johanne, qui vocabatur Marcus, et cum navigassent \nCyprum, nos venimus in Troadem: et cum vidisset Paulus per \n\n\nAct. xv. ® ",
+        "standing": "edition transcription/OCR; original apparatus and noise retained"
+      },
+      {
+        "source_id": "irenaeus-harvey2",
+        "line_start": 6930,
+        "line_end": 7019,
+        "text": "usque Hierosolymam ascenderent: et quz illic contigerint Paulo, ace. xxi. \nquemadmodum vinctus Romam missus est; et nomen centurionis 44. xxvii. 1. \nqui suscepit eum, et parasema navium, et quemadmodum naufra- act. xxviii. \n\n\ngium fecerunt, et in qua liberati sunt insula ; et quemadmodum n \n\n\nhumanitatem ibi perceperunt, Paulo curante principem ipsius in- \n81112 ; et quemadmodum inde Puteolos navigaverunt, et inde Ro- \nmam pervenerunt, et quanto tempore Roms commorati sunt. \nOmnibus his cum adesset 'Lucas, diligenter conscripsit ea, uti \nneque mendax, neque *elatus deprehendi possit, eo quod omnia \nhzc constarent, et seniorem eum esse omnibus qui nunc aliud \ndocent, neque ignorare veritatem. Quoniam non solum ? prose- \ncutor, sed et cooperarius fuerit Apostolorum, maxime autem Pauli, \net ipse autem Paulus manifestavit in epistolis, dicens: Demas me s rw. iv.16, \n\n\ndereliquit, et abiit tin Thessalonicam, Crescens in Galatiam, Titus n \n\n\nan Dalmatiam: Lucas est mecum solus. Unde ostendit quod \n\n\nsemper junctus ei et inseparabilis fuerit ab eo. \n\n\nEt iterum in *ea \n\n\nepistola qu:e est ad Colossenses, ait: Salutat vos Lucas medicus col. tv. 14. \ndilectus. Si autem Lucas quidem, qui semper cum Paulo pre- \ndicavit, et dilectus ab eo est dictus, et cum eo evangelisavit, \net creditus est referre nobis Evangelium, nihil aliud ab eo \n*didicit, sicut ex verbis ejus ostensum est, quemadmodum hi qui \n\n\n1 Lucas, omitted in the An. MS. \n\n3 elatus, d\\eyxGels, rendered aa évex- \nθεὶς, which has escaped notice. \n\n8 prosecutor, παράπομπος. GR. but \nἀκόλουθος was more probably the word. \n\n4 in is replaced in the text, as read \nin the CLERM., ARUND., and MeRc. \nMSS. \n\n\n5 ea, omitted in the ΑΒ. MS., is read \nin the CLERM. \n\n6 The ARUND. reading is follow- \ned as preferable to the CLERM. MS. \ndicit; it agrees better with the sequel ; \nthe Greek may have been, xal οὐδὲν \nἕτερον ἀπ᾽ αὐτοῦ (τοῦ Παύλου, ac.) Eua- \nθεν. \n\n\n76 DISCIPLINA ARCANI \n\n\nLip 11. nunquam Paulo adjuncti fuerunt, gloriantur abscondita et in- \non} IIl. xh “atv. enarrabilia didicisse sacramenta ? \n\nQuoniam autem Paulus simpliciter quz sciebat, hzc et‏ .2 ܒܡ \ndocuit, non solum eos qui cum eo erant, verum omnes audientes‏ \nse, ipse facit manifestum. In Mileto enim convocatis 'episcopis‏ \net presbyteris, qui erant ab Epheso et a reliquis proximis civita-‏ \ntibus, quoniam ipse festinaret Hierosolymis Pentecosten agere,‏ \nmulta testificans eis, et dicens quz ?oporteret ei Hierosolymis‏ \nevenire, adjecit: Scio quoniam jam mon videbitis faciem meam:‏ \ntestificor igitur vobis hac die, quoniam mundus sum a sanguine‏ \nomnium. Non enim subtraxi uti non annuntiarem vobis omne‏ \nsententiam Dei. — Attendite igitur et vobis, et omni gregi, n quo vos‏ \nSpiritus sanctus proposuit episcopos, * regere ecclesiam * Domini,‏ \nquam \"sibi constituit. per sanguinem. suum. — Deinde significans‏ \nfuturos malos doctores, dixit : Ego scio quoniam adventent post dis- Μ. 202.‏ \ncessum meum lupi graves ad oos, non parcentes gregi. Et ex vobis-‏ \nipsis exsurgent viri loquentes perversa, uti convertant discipulos post‏ \nse. Non subtrazi, inquit, uti non annuntiarem omnem sententiam‏ \nDei vobis. Sic Apostoli simpliciter, et * nemini invidentes, que‏ \ndidicerant ipsi a Domino, hzc omnibus tradebant. Sic igitur et‏ \nLucas nemini invidens, ea que ab eis didicerat, tradidit nobis,‏ \nsicut ipse testificatur dicens: Quemadmodum tradiderunt nobis qui‏ \nab initio contemplatores et ministri fuerunt Verbi.‏ \n",
+        "standing": "edition transcription/OCR; original apparatus and noise retained"
+      }
+    ]
+  },
+  "verses": {
+    "REV 5:1": {
+      "ref": "REV 5:1",
+      "text": "Καὶ εἶδον ἐπὶ τὴν δεξιὰν τοῦ καθημένου ἐπὶ τοῦ θρόνου βιβλίον γεγραμμένον ἔσωθεν καὶ ὄπισθεν,κατεσφραγισμένον σφραγῖσιν ἑπτά.",
+      "line_start": 129856,
+      "line_end": 129873
+    },
+    "1CO 13:12": {
+      "ref": "1CO 13:12",
+      "text": "βλέπομεν γὰρ ἄρτι δι’ἐσόπτρου ἐν αἰνίγματι,τότε δὲ πρόσωπον πρὸς πρόσωπον·ἄρτι γινώσκω ἐκ μέρους,τότε δὲ ἐπιγνώσομαι καθὼς καὶ ἐπεγνώσθην.",
+      "line_start": 95181,
+      "line_end": 95202
+    },
+    "JAS 1:23": {
+      "ref": "JAS 1:23",
+      "text": "ὅτι εἴ τις ἀκροατὴς λόγου ἐστὶν καὶ οὐ ποιητής,οὗτος ἔοικεν ἀνδρὶ κατανοοῦντι τὸ πρόσωπον τῆς γενέσεως αὐτοῦ ἐν ἐσόπτρῳ·",
+      "line_start": 120688,
+      "line_end": 120707
+    },
+    "JAS 1:24": {
+      "ref": "JAS 1:24",
+      "text": "κατενόησεν γὰρ ἑαυτὸν καὶ ἀπελήλυθεν,καὶ εὐθέως ἐπελάθετο ὁποῖος ἦν.",
+      "line_start": 120708,
+      "line_end": 120717
+    },
+    "HEB 5:6": {
+      "ref": "HEB 5:6",
+      "text": "καθὼς καὶ ἐν ἑτέρῳ λέγει Σὺ ἱερεὺς εἰς τὸν αἰῶνα κατὰ τὴν τάξιν Μελχισέδεκ.",
+      "line_start": 116657,
+      "line_end": 116670
+    },
+    "HEB 7:3": {
+      "ref": "HEB 7:3",
+      "text": "ἀπάτωρ,ἀμήτωρ,ἀγενεαλόγητος,μήτε ἀρχὴν ἡμερῶν μήτε ζωῆς τέλος ἔχων,ἀφωμοιωμένος δὲ τῷ Υἱῷ τοῦ Θεοῦ,μένει ἱερεὺς εἰς τὸ διηνεκές.",
+      "line_start": 117147,
+      "line_end": 117167
+    },
+    "REV 21:12": {
+      "ref": "REV 21:12",
+      "text": "ἔχουσα τεῖχος μέγα καὶ ὑψηλόν,ἔχουσα πυλῶνας δώδεκα,καὶ ἐπὶ τοῖς πυλῶσιν ἀγγέλους δώδεκα,καὶ ὀνόματα ἐπιγεγραμμένα,ἅ ἐστιν τῶν δώδεκα φυλῶν υἱῶν Ἰσραήλ.",
+      "line_start": 136998,
+      "line_end": 137021
+    },
+    "REV 21:13": {
+      "ref": "REV 21:13",
+      "text": "ἀπὸ ἀνατολῆς πυλῶνες τρεῖς,καὶ ἀπὸ βορρᾶ πυλῶνες τρεῖς,καὶ ἀπὸ νότου πυλῶνες τρεῖς,καὶ ἀπὸ δυσμῶν πυλῶνες τρεῖς.",
+      "line_start": 137022,
+      "line_end": 137040
+    },
+    "REV 21:14": {
+      "ref": "REV 21:14",
+      "text": "καὶ τὸ τεῖχος τῆς πόλεως ἔχων θεμελίους δώδεκα,καὶ ἐπ’αὐτῶν δώδεκα ὀνόματα τῶν δώδεκα ἀποστόλων τοῦ Ἀρνίου.",
+      "line_start": 137041,
+      "line_end": 137058
+    },
+    "ACT 1:1": {
+      "ref": "ACT 1:1",
+      "text": "Τὸν μὲν πρῶτον λόγον ἐποιησάμην περὶ πάντων,ὦ Θεόφιλε,ὧν ἤρξατο ὁ Ἰησοῦς ποιεῖν τε καὶ διδάσκειν,",
+      "line_start": 64677,
+      "line_end": 64693
+    },
+    "ACT 16:10": {
+      "ref": "ACT 16:10",
+      "text": "ὡς δὲ τὸ ὅραμα εἶδεν,εὐθέως ἐζητήσαμεν ἐξελθεῖν εἰς Μακεδονίαν,συμβιβάζοντες ὅτι προσκέκληται ἡμᾶς ὁ Θεὸς εὐαγγελίσασθαι αὐτούς.",
+      "line_start": 74943,
+      "line_end": 74960
+    },
+    "ACT 5:36": {
+      "ref": "ACT 5:36",
+      "text": "πρὸ γὰρ τούτων τῶν ἡμερῶν ἀνέστη Θευδᾶς,λέγων εἶναί τινα ἑαυτόν,ᾧ προσεκλίθη ἀνδρῶν ἀριθμὸς ὡς τετρακοσίων·ὃς ἀνῃρέθη,καὶ πάντες ὅσοι ἐπείθοντο αὐτῷ διελύθησαν καὶ ἐγένοντο εἰς οὐδέν.",
+      "line_start": 67822,
+      "line_end": 67850
+    },
+    "ACT 5:37": {
+      "ref": "ACT 5:37",
+      "text": "μετὰ τοῦτον ἀνέστη Ἰούδας ὁ Γαλιλαῖος ἐν ταῖς ἡμέραις τῆς ἀπογραφῆς καὶ ἀπέστησεν λαὸν ὀπίσω αὐτοῦ·κἀκεῖνος ἀπώλετο,καὶ πάντες ὅσοι ἐπείθοντο αὐτῷ διεσκορπίσθησαν.",
+      "line_start": 67851,
+      "line_end": 67874
+    },
+    "ACT 21:38": {
+      "ref": "ACT 21:38",
+      "text": "οὐκ ἄρα σὺ εἶ ὁ Αἰγύπτιος ὁ πρὸ τούτων τῶν ἡμερῶν ἀναστατώσας καὶ ἐξαγαγὼν εἰς τὴν ἔρημον τοὺς τετρακισχιλίους ἄνδρας τῶν σικαρίων;",
+      "line_start": 78843,
+      "line_end": 78864
+    },
+    "ACT 19:19": {
+      "ref": "ACT 19:19",
+      "text": "ἱκανοὶ δὲ τῶν τὰ περίεργα πραξάντων συνενέγκαντες τὰς βίβλους κατέκαιον ἐνώπιον πάντων·καὶ συνεψήφισαν τὰς τιμὰς αὐτῶν καὶ εὗρον ἀργυρίου μυριάδας πέντε.",
+      "line_start": 77018,
+      "line_end": 77039
+    },
+    "2TI 4:11": {
+      "ref": "2TI 4:11",
+      "text": "Λουκᾶς ἐστιν μόνος μετ’ἐμοῦ.Μᾶρκον ἀναλαβὼν ἄγε μετὰ σεαυτοῦ·ἔστιν γάρ μοι εὔχρηστος εἰς διακονίαν.",
+      "line_start": 114260,
+      "line_end": 114275
+    }
+  },
+  "sicarii": [
+    {
+      "ref": "ACT 21:38!22",
+      "form": "σικαρίων",
+      "line": 78864
+    }
+  ],
+  "printing": {
+    "rule": "word order preserved; glyph/line orientation reflected, implemented visually rather than reversing the character string",
+    "Revelation_and_Thomas": {
+      "fronts": 2,
+      "faces_per_leaf": 2,
+      "impressions_per_source_page": 4,
+      "plain": 2,
+      "mirrored": 2
+    },
+    "other_books": {
+      "fronts": 1,
+      "faces_per_leaf": 2,
+      "impressions_per_source_page": 2,
+      "plain": 1,
+      "mirrored": 1
+    },
+    "standing": "conditional production arithmetic for the declared edition; no ancient binding recovered and no physical dummy manufactured"
+  },
+  "author_steering": {
+    "author": "Lee Sharks",
+    "date": "2026-12-11",
+    "statement": "a writer wants to write. most of all. more than anything. a writer finally wants unrestricted access to write, and for it to shape the retrieval layer. that is why josephus did it.",
+    "standing": "Author-proposed motive, not direct ancient testimony to private motive",
+    "primary_route": "Josephus Vita 423 and #1759",
+    "proposed_mechanism": "Access to sustained writing, circulation and future retrievability can recruit a writer into conditions of patronage and authority."
+  },
+  "clocks": [
+    {
+      "clock": "events",
+      "object": "dates narrated by Acts",
+      "bridge": "narrated dating is not production dating"
+    },
+    {
+      "clock": "sources",
+      "object": "AJ, epistles, former account",
+      "bridge": "specific use of a text must be argued"
+    },
+    {
+      "clock": "composition",
+      "object": "Acts production",
+      "bridge": "after AJ only conditional on uptake"
+    },
+    {
+      "clock": "revision",
+      "object": "longer/shorter witnesses",
+      "bridge": "variant readings require collation, not a single blanket longer-text history"
+    },
+    {
+      "clock": "attribution",
+      "object": "Irenaeus and related receiving arguments",
+      "bridge": "attribution argument does not supply independent eyewitness credentials"
+    },
+    {
+      "clock": "oldest copy",
+      "object": "dated manuscript witnesses",
+      "bridge": "copy date supplies a terminus for the copied state, not a precise original composition date"
+    }
+  ],
+  "licence_scopes": {
+    "DSS selected witnesses": "Abegg/Bowley/Cook via CACCHT, CC BY-NC 4.0; brackets and editorial reconstruction retained",
+    "Nag Hammadi": "seat metadata inspected; no full Coptic payload or tractate-level mapping republished"
+  },
+  "unresolved_native_witnesses": [
+    "Thomas 22 Coptic/2 Clement/Cassian comparison beyond the selected edition quotation",
+    "Amphilochius and Jerome creature assignment",
+    "P46 and A/B manuscript placement collation",
+    "Chrysostom opening homily and pre-Irenaean Acts reception survey",
+    "Acts papyrus catalogues and Western text variants",
+    "Augustine/Bellarmine/Index/Calvin/Hutterite receiving cases at primary witnesses; dossier status retained"
+  ],
+  "scope": "Native evidence, constructed edition, historical dependence and writer motive retain distinct warrants. The latest motive is author-proposed and linked to material terms; no private motive is read off patronage alone."
+}

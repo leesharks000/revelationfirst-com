@@ -6,8 +6,18 @@
       "id": "trent-order",
       "url": "https://www.vatican.va/archive/bible/nova_vulgata/documents/nova-vulgata_appendix_decretum-can-script_lt.html",
       "locator": "Testamenti Novi list and final anathema paragraph",
-      "catholic_author_sequence": ["Peter", "John", "James", "Jude"],
-      "document_counts": {"Peter": 2, "John": 3, "James": 1, "Jude": 1},
+      "catholic_author_sequence": [
+        "Peter",
+        "John",
+        "James",
+        "Jude"
+      ],
+      "document_counts": {
+        "Peter": 2,
+        "John": 3,
+        "James": 1,
+        "Jude": 1
+      },
       "observed": "The official Latin transcription lists this author order. Its final sanction concerns receiving whole books with their parts, and the traditions named in the decree.",
       "scope": "This inventory comparison does not determine the full rules for approval, printing, translation or liturgical use. The listed order is not silently promoted into a sequence mandate."
     },
@@ -15,8 +25,18 @@
       "id": "catechism-order",
       "url": "https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/article_3/iv_the_canon_of_scripture.index.html",
       "locator": "Catechism 120, New Testament list",
-      "catholic_author_sequence": ["James", "Peter", "John", "Jude"],
-      "document_counts": {"James": 1, "Peter": 2, "John": 3, "Jude": 1},
+      "catholic_author_sequence": [
+        "James",
+        "Peter",
+        "John",
+        "Jude"
+      ],
+      "document_counts": {
+        "James": 1,
+        "Peter": 2,
+        "John": 3,
+        "Jude": 1
+      },
       "observed": "The official list places James before the Petrine and Johannine letters; Hebrews remains in the preceding Pauline grouping.",
       "scope": "A different list order with the same members. No conclusion about original composition follows merely from the difference."
     },
@@ -24,9 +44,23 @@
       "id": "sinaiticus-catalogue",
       "url": "https://searcharchives.bl.uk/catalog/040-002169730",
       "locator": "Add MS 43725, ff 200r–347v; Scope & Content and component folios",
-      "block_sequence": ["Gospels", "Pauline letters including Hebrews", "Acts", "Catholic letters", "Revelation", "Barnabas", "Hermas"],
+      "block_sequence": [
+        "Gospels",
+        "Pauline letters including Hebrews",
+        "Acts",
+        "Catholic letters",
+        "Revelation",
+        "Barnabas",
+        "Hermas"
+      ],
       "hebrews_placement": "after 2 Thessalonians and before the Pastorals",
-      "folio_sections": {"Hebrews": "288v–293v", "Acts": "299r–317r", "James through Revelation": "317v–334r", "Barnabas": "334r–340v", "Hermas": "341r–347v, imperfect"},
+      "folio_sections": {
+        "Hebrews": "288v–293v",
+        "Acts": "299r–317r",
+        "James through Revelation": "317v–334r",
+        "Barnabas": "334r–340v",
+        "Hermas": "341r–347v, imperfect"
+      },
       "observed": "The holding institution's catalogue directly supports this manuscript order and the survival of Barnabas and part of Hermas. Paul precedes Acts and the catholic letters here.",
       "scope": "Catalogue inspection, not autopsy or folio-image collation. Inclusion is not proof that every occupant had the same standing. This codex prevents a universal claim that all great Greek codices put the east before Paul."
     },
@@ -34,9 +68,49 @@
       "id": "luther-1522-catalogue",
       "url": "https://dia.pitts.emory.edu/image_details.cfm?ID=6587",
       "locator": "Pitts Digital Image Archive 6587, table of contents of the September Testament",
-      "unnumbered_terminal_books": ["Hebrews", "James", "Jude", "Revelation"],
+      "unnumbered_terminal_books": [
+        "Hebrews",
+        "James",
+        "Jude",
+        "Revelation"
+      ],
       "observed": "Pitts identifies these four books as the unnumbered terminal group of the 1522 contents page.",
       "scope": "Institutional catalogue description inspected. Its linked PDF did not fetch and the facsimile was not independently read here. The record supports placement, not the precise wording of Luther's preface or a motive inferred from the present model."
+    },
+    {
+      "id": "latin-publication",
+      "url": "https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib3-cann822-833_en.html",
+      "locator": "CIC 825 §§1–2; 829; 826 for liturgical distinction",
+      "observed": "Scripture publication requires approval by the Apostolic See or bishops’ conference; vernacular translations require annotations. Approval does not automatically extend to new editions or translations.",
+      "scope": "This concerns ecclesiastical approval, not the historical truth of the architecture or an automatically fixed printing sequence."
+    },
+    {
+      "id": "eastern-publication",
+      "url": "https://www.intratext.com/IXT/ENG1199/_PI7.HTM",
+      "locator": "CCEO 655 §3, hosted English transcription",
+      "observed": "Liturgical/catechetical editions require ecclesiastical approval; other editions require at least ecclesiastical permission.",
+      "scope": "The hosted legal text is inspected; other churches’ distinct rules are not inferred from it."
+    },
+    {
+      "id": "eastern-edition-scope",
+      "url": "https://www.intratext.com/IXT/ENG1199/_PIF.HTM",
+      "locator": "CCEO 663 §§1–2, hosted English transcription",
+      "observed": "Approval applies to the original text; another eparchy’s use requires its hierarch’s explicit consent where the canon applies.",
+      "scope": "A placement or membership comparison does not discharge this separate process."
+    },
+    {
+      "id": "westminster-membership",
+      "url": "https://www.opc.org/WCF-WIP.html",
+      "locator": "Westminster Confession I.2–3, OPC edition",
+      "observed": "The specified books are listed as Scripture and the Apocrypha excluded from that standing. These clauses supply membership criteria rather than a stated printing-order rule.",
+      "scope": "This is an inspected provision of one tradition, not a complete Protestant publishing procedure."
+    },
+    {
+      "id": "anglican-membership",
+      "url": "https://www.churchofengland.org/liturgy/book-of-common-prayer/articles-religion",
+      "locator": "Article VI, New Testament reception clause",
+      "observed": "The Article receives the commonly received New Testament books as canonical.",
+      "scope": "The clause does not by itself decide notes, binding, lectionary use, approval or every application to an expanded edition."
     }
   ]
 }

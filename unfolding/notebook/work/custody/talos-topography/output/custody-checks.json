@@ -1146,13 +1146,48 @@
         ],
         "observed": "Pitts identifies these four books as the unnumbered terminal group of the 1522 contents page.",
         "scope": "Institutional catalogue description inspected. Its linked PDF did not fetch and the facsimile was not independently read here. The record supports placement, not the precise wording of Luther's preface or a motive inferred from the present model."
+      },
+      {
+        "id": "latin-publication",
+        "url": "https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib3-cann822-833_en.html",
+        "locator": "CIC 825 §§1–2; 829; 826 for liturgical distinction",
+        "observed": "Scripture publication requires approval by the Apostolic See or bishops’ conference; vernacular translations require annotations. Approval does not automatically extend to new editions or translations.",
+        "scope": "This concerns ecclesiastical approval, not the historical truth of the architecture or an automatically fixed printing sequence."
+      },
+      {
+        "id": "eastern-publication",
+        "url": "https://www.intratext.com/IXT/ENG1199/_PI7.HTM",
+        "locator": "CCEO 655 §3, hosted English transcription",
+        "observed": "Liturgical/catechetical editions require ecclesiastical approval; other editions require at least ecclesiastical permission.",
+        "scope": "The hosted legal text is inspected; other churches’ distinct rules are not inferred from it."
+      },
+      {
+        "id": "eastern-edition-scope",
+        "url": "https://www.intratext.com/IXT/ENG1199/_PIF.HTM",
+        "locator": "CCEO 663 §§1–2, hosted English transcription",
+        "observed": "Approval applies to the original text; another eparchy’s use requires its hierarch’s explicit consent where the canon applies.",
+        "scope": "A placement or membership comparison does not discharge this separate process."
+      },
+      {
+        "id": "westminster-membership",
+        "url": "https://www.opc.org/WCF-WIP.html",
+        "locator": "Westminster Confession I.2–3, OPC edition",
+        "observed": "The specified books are listed as Scripture and the Apocrypha excluded from that standing. These clauses supply membership criteria rather than a stated printing-order rule.",
+        "scope": "This is an inspected provision of one tradition, not a complete Protestant publishing procedure."
+      },
+      {
+        "id": "anglican-membership",
+        "url": "https://www.churchofengland.org/liturgy/book-of-common-prayer/articles-religion",
+        "locator": "Article VI, New Testament reception clause",
+        "observed": "The Article receives the commonly received New Testament books as canonical.",
+        "scope": "The clause does not by itself decide notes, binding, lectionary use, approval or every application to an expanded edition."
       }
     ]
   },
   "local_input_files": [
     {
       "file": "web-observations.json",
-      "sha256": "354d5eded2e5c3ee56de851ab90873b53c7785f4fa99810844c17fc4bcf597b7"
+      "sha256": "b0f97ecec8813ee3079b310cbc958c177c59bafa5c3e64498a9935b18cccfc1b"
     }
   ],
   "review_findings": [
