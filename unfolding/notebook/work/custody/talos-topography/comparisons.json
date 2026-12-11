@@ -1,0 +1,794 @@
+{
+  "TM-01": {
+    "question": "What does the printed construction establish?",
+    "proposal": "The recursive binding realizes the inside/outside reading; no ancient binding is recovered by manufacturing it.",
+    "received": "An inherited binding supplies a reception artifact, not proof that its sequence is the original literary architecture.",
+    "unsupported_received_transition": "received order → original or uniquely legitimate compositional order",
+    "comparison_source": "vision",
+    "comparison_needle": "0.6."
+  },
+  "TM-02": {
+    "question": "Do writing commands and marked openings discriminate an outline from a retrospective synthesis?",
+    "proposal": "The command sequence is located; its generative interpretation requires the downstream realization argument in #1839.",
+    "received": "Calling the commands apocalyptic conventions classifies their form. Classification alone neither dates the book after the letters nor establishes retrospective synthesis.",
+    "unsupported_received_transition": "genre convention → literary posteriority",
+    "comparison_source": "epistles",
+    "comparison_needle": "## 5. The genre"
+  },
+  "TM-03": {
+    "question": "Which account explains the located Thomas/Revelation transformations and residue?",
+    "proposal": "The generation supplies a full-unit reading ledger, with checked, weak and unlocated units kept distinct; reading direction is separately argued.",
+    "received": "The Synoptic or common-tradition account owes a unit-level explanation of the registered surplus and configurations. Dating or classifying Thomas does not by itself answer those relations or exclude its use of Revelation.",
+    "unsupported_received_transition": "classification or assigned date → exclusion of a literary source",
+    "comparison_source": "thomas",
+    "comparison_needle": "4. **Where a Synoptic parallel exists"
+  },
+  "TM-04": {
+    "question": "What does the Philo parallel license about literary uptake?",
+    "proposal": "The located formulation supplies a textual relation; direct uptake and the larger architecture require their own comparison.",
+    "received": "The comparison in #1758 §16.7 credits Wisdom, Isaiah and Judges with explaining the cosmic robe, mouth-sword and solar face. It then argues that the arrangement of the seven, dividing Logos and clustered Philonic organization remains unexplained by those alternatives. An adequate common-background account must address that residual organization; a list of shared motifs does not establish independence.",
+    "unsupported_received_transition": "possible common background → established absence of textual uptake",
+    "comparison_source": "midst",
+    "comparison_needle": "16.7. The dependence, argued."
+  },
+  "TM-05": {
+    "question": "Which relations does the witness imagery establish or exclude?",
+    "proposal": "Two sevenfold fronts are a composition of images with an explicit bridge, not an arithmetic entailment.",
+    "received": "The prophetic-person readings have grounds in the witnesses' narrated actions. Identifying those echoes does not establish that the figures have no textual or architectural function.",
+    "unsupported_received_transition": "supported prophetic echo → exhaustive interpretation excluding book structure",
+    "comparison_source": "vision",
+    "comparison_needle": "[^9]:"
+  },
+  "TM-06": {
+    "question": "What does the Muratorian following-of-order statement support?",
+    "proposal": "The witness directly attests an ancient construal in which the seven-church Paul follows John. This supports corpus priority as a reception claim; absolute priority over each component letter is a further claim.",
+    "received": "Earlier occasional letters and earlier non-sevenfold collections do not establish that a seven-church Pauline architecture preceded Revelation. A rhetorical universality reading still owes the explicit choice of John as predecessor and template.",
+    "unsupported_received_transition": "rhetorical function → no structural or historical bearing",
+    "comparison_source": "vision",
+    "comparison_needle": "[^11]:"
+  },
+  "TM-07": {
+    "question": "What do the located boundary judgments establish?",
+    "proposal": "Native witnesses establish nonuniform acceptance and reading restrictions; specific original occupancy and mechanisms of removal remain distinct historical questions.",
+    "received": "Received acceptance and exclusion are historical judgments that require their own warrants. Eusebius’s conditional double listing resists any portrayal of the boundary as uniform or automatic; his labels are evidence about his classification, not independent proof of a work’s original production or irrelevance.",
+    "unsupported_received_transition": "receiving classification → established original production history or exhaustive literary relevance",
+    "comparison_source": "eusebius",
+    "comparison_needle": "ἐν τοῖς νόθοις κατατετάχθω καὶ τῶν Παύλου πράξεων ἡ γραφὴ, ὅ τε λεγόμενος Ποιμὴν, καὶ ἡ Ἀπ"
+  },
+  "TM-08": {
+    "question": "Does transmitted placement decide Hebrews' original function?",
+    "proposal": "Anonymity and the registered textual relations motivate a shaft candidate, with 1 John retained as a rival.",
+    "received": "Pauline attribution and manuscript placement are reception evidence. Their variability, registered in notes 14–15, prevents customary placement alone from establishing Pauline production or excluding another structural role.",
+    "unsupported_received_transition": "received attribution/filing → recovered production or unique original role",
+    "comparison_source": "vision",
+    "comparison_needle": "[^14]:"
+  },
+  "TM-09": {
+    "question": "What can pairings and textual differentiation establish about four Gospel production histories?",
+    "proposal": "The finite matchings and the located Martha/hair relations are directly inspectable; maker history and direction require their own grounds.",
+    "received": "Long shared wording and ordered material are real strengths of literary-dependence accounts. They do not alone certify separately finished books or independent witnessing. Calling the Lucan/Johannine scenes a common tradition also needs a configuration-level explanation rather than serving as a default exclusion of textual relation.",
+    "unsupported_received_transition": "textual differentiation → independently separated production",
+    "comparison_source": "synoptic",
+    "comparison_needle": "## 6. The arguments for separate books"
+  },
+  "TM-10": {
+    "question": "Do the reported distribution tests decide compositional direction?",
+    "proposal": "The report differentiates the east; the vision's shorthand cannot replace the specific distributions.",
+    "received": "Failure of an exclusive church assignment, or a whole-book lexical preference, does not identify Pauline priority or establish that a relation absent at that grain does not exist at another.",
+    "unsupported_received_transition": "bounded assignment/retrieval result → historical direction or universal absence of relation",
+    "comparison_source": "epistles",
+    "comparison_needle": "## 8. What was measured"
+  },
+  "TM-11": {
+    "question": "What independently orients the relation between Revelation and Pauline forms?",
+    "proposal": "The positive route is #1839's body-level account of genre and realization, not the failed item-level directional instruments.",
+    "received": "Frankfurter locates shared phrasing and proposes a Pauline collection as Revelation's authority model. The cited resemblance does not itself orient borrowing. He expressly allows transmission without John reading the letters, and does not infer an attested first-century sevenfold Pauline corpus. Any chronological inference needs the availability and uptake bridges.",
+    "unsupported_received_transition": "shared epistolary form → independently established Pauline priority",
+    "comparison_source": "epistles",
+    "comparison_needle": "## 6. The other end",
+    "external_url": "https://www.cambridge.org/core/journals/harvard-theological-review/article/fiction-of-the-seven-letters-in-the-apocalypse-representing-heavenly-authority-in-the-shadow-of-paul/117C56C4D442A58412548AD2847E0A65",
+    "external_locator": "Use of Epistolary Forms in the Beginning of Revelation; paragraphs on Gal 1:12 and on the sevenfold sequence; online full-text passages inspected 10 December 2026 Eastern time"
+  },
+  "TM-12": {
+    "question": "What does SEVEN-01's null result bear on?",
+    "proposal": "It gives no seven-to-seven organization beyond unit reach in this task; it is retained as a negative result.",
+    "received": "The result does not support Revelation's derivation from Paul. That direction was not concluded by the run; the same shared idiom is expected in either direction, as the report explicitly states.",
+    "unsupported_received_transition": "failure of one proposed organization → confirmation of the received chronology",
+    "comparison_source": "seven",
+    "comparison_needle": "## 1. The conventional reading"
+  },
+  "TM-13": {
+    "question": "Does an experiential construal exclude reading mediation at Galatians 1:12?",
+    "proposal": "The incipit/source claim has a textual route; the Alford coding measures a bounded reception asymmetry, not the ancient act of citation.",
+    "received": "Alford supplies experiential scenes and chronology, including Acts. Those assignments are documented interpretations; they are not an independent demonstration that a book was unavailable or reading mediation absent. A compatible experience does not exclude a textual source.",
+    "unsupported_received_transition": "experience assigned through Acts → literary mediation independently excluded",
+    "comparison_source": "epistles",
+    "comparison_needle": "3.3. **What the notes say"
+  },
+  "TM-14": {
+    "question": "Are Acts and the letters independent witnesses to the events used to explain them?",
+    "proposal": "The proposed sequence and narrative transformations ground a dependence argument; the post-Antiquities date remains conditional on that dependence.",
+    "received": "Parallel narration and local plausibility do not establish independent access to events. Independence must be argued before Acts's story is used as independent confirmation of the letters' occasions and dates.",
+    "unsupported_received_transition": "matching narrative detail → independent historical corroboration",
+    "comparison_source": "epistles",
+    "comparison_needle": "## 4. Where"
+  },
+  "TM-15": {
+    "question": "Does Irenaeus's narrator identification provide independent eyewitness credentials?",
+    "proposal": "The argument from the books is visible; absence of surviving earlier grounds does not prove no earlier tradition existed.",
+    "received": "Matching an unnamed narrative 'we' to a named epistolary companion supplies an attribution argument. It does not supply an independent witness to the identification simply by being early, nor independently authenticate every narrated event.",
+    "unsupported_received_transition": "early attribution argument → independent eyewitness identification",
+    "comparison_source": "vision",
+    "comparison_needle": "A.5."
+  },
+  "TM-16": {
+    "question": "What does a received institutional warrant establish about its own legitimacy?",
+    "proposal": "The named uses locate an agent transfer; policy, action and quantified harm remain separate claims.",
+    "received": "A narrated divine action does not by itself license human coercion; voluntary destruction of one's books does not by itself license authorities destroying others' books. The receiving authority owes the transfer rule. The fact that the rule became accepted cannot supply that rule's justification.",
+    "unsupported_received_transition": "scriptural precedent or institutional acceptance → authority for the changed agent/action",
+    "comparison_source": "vision",
+    "comparison_needle": "A.7."
+  },
+  "TM-17": {
+    "question": "Does canonical position or a model's removal test recover chronological priority?",
+    "proposal": "Ablation inside the proposed architecture establishes its dependencies; historical discrimination requires criteria not supplied by defining the model around Revelation.",
+    "received": "Revelation's final canonical position and final-judgment subject do not establish its compositional posteriority. A received model also owes an independently discriminating production history.",
+    "unsupported_received_transition": "canonical finality or eschatological subject → compositional posteriority",
+    "comparison_source": "vision",
+    "comparison_needle": "1.1."
+  },
+  "TM-18": {
+    "question": "Does changing sequence automatically change canonical membership or require rejection under every church's rules?",
+    "proposal": "The editorial choices must declare membership and standing, and approval claims must keep their institutional scope.",
+    "received": "A customary printed order does not establish a universally prescribed sequence. The differing orders registered by the coda defeat that simple inference; church-specific approval and liturgical rules still require their actual provisions.",
+    "unsupported_received_transition": "customary order → universal canonical prohibition of rearrangement",
+    "comparison_source": "vision",
+    "comparison_needle": "## Coda:"
+  },
+  "TM-19": {
+    "question": "The received account has several distinct claims — what does each account establish?",
+    "proposal": "The architectural alternative has a located rival; it must compare its parts separately.",
+    "received": "Canonical sequence, narrated setting and assumed textual priority cannot authenticate one another merely by forming a coherent story.",
+    "unsupported_received_transition": "Canonical sequence, narrated setting and assumed textual priority cannot authenticate one another merely by forming a coherent story.",
+    "comparison_source": "ancestors",
+    "comparison_needle": "## II.1",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-20": {
+    "question": "The writing commands, in their Greek addresses — what does each account establish?",
+    "proposal": "The command sequence is directly inspectable and belongs among the positive grounds.",
+    "received": "Describing the forms as conventional does not establish that their function is exhausted by that description or that the letters preceded them.",
+    "unsupported_received_transition": "Describing the forms as conventional does not establish that their function is exhausted by that description or that the letters preceded them.",
+    "comparison_source": "macula",
+    "comparison_needle": "REV 1:11!",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-21": {
+    "question": "Numbers, relations and candidate occupants — what does each account establish?",
+    "proposal": "These are explicit relational figures available to a structural reading.",
+    "received": "A symbolic interpretation of a figure does not establish that it has no literary-organizational function.",
+    "unsupported_received_transition": "A symbolic interpretation of a figure does not establish that it has no literary-organizational function.",
+    "comparison_source": "macula",
+    "comparison_needle": "REV 4:6!",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-22": {
+    "question": "Book occupancy is a model assignment — what does each account establish?",
+    "proposal": "The occupant assignments can be inspected independently rather than accepted as one undivided picture.",
+    "received": "Naming the figures churches, persons or cosmic symbols does not itself exclude books as another level of their organization.",
+    "unsupported_received_transition": "Naming the figures churches, persons or cosmic symbols does not itself exclude books as another level of their organization.",
+    "comparison_source": "vision",
+    "comparison_needle": "2.8.",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-23": {
+    "question": "Open grammar and historical interruption — what does each account establish?",
+    "proposal": "Uneven survival is compatible with an unfinished generative architecture; its specific causal history needs its own routes.",
+    "received": "The present boundary of the collection does not establish that everything outside it was extraneous to its production or that its earlier development was complete.",
+    "unsupported_received_transition": "The present boundary of the collection does not establish that everything outside it was extraneous to its production or that its earlier development was complete.",
+    "comparison_source": "vision",
+    "comparison_needle": "5.10.",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-24": {
+    "question": "A placement history and a reading effect — what does each account establish?",
+    "proposal": "The placement thesis is testable as a reception mechanism.",
+    "received": "A final place in a received list supplies no independent date of writing and no disproof of generative priority.",
+    "unsupported_received_transition": "A final place in a received list supplies no independent date of writing and no disproof of generative priority.",
+    "comparison_source": "vision",
+    "comparison_needle": "10.12.",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-25": {
+    "question": "Hearing, turning, seeing — what does each account establish?",
+    "proposal": "The vision supplies a narrated relation rather than an unlocated visual analogy.",
+    "received": "Reading the figure as Christ does not settle whether the composition also gives it a textual function.",
+    "unsupported_received_transition": "Reading the figure as Christ does not settle whether the composition also gives it a textual function.",
+    "comparison_source": "macula",
+    "comparison_needle": "REV 1:12!",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-26": {
+    "question": "The robe: counted word, located antecedents — what does each account establish?",
+    "proposal": "The uncommon word and its scene are positive textual constraints on the reading.",
+    "received": "Common scriptural ancestry is a possible account of the relation; naming that possibility does not show that no later writer read another located text.",
+    "unsupported_received_transition": "Common scriptural ancestry is a possible account of the relation; naming that possibility does not show that no later writer read another located text.",
+    "comparison_source": "macula",
+    "comparison_needle": "REV 1:13!",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-27": {
+    "question": "The book gives an identification — what does each account establish?",
+    "proposal": "The church relation is given by the text itself.",
+    "received": "An explicit church identification does not establish that the churches cannot also organize an epistolary body.",
+    "unsupported_received_transition": "An explicit church identification does not establish that the churches cannot also organize an epistolary body.",
+    "comparison_source": "macula",
+    "comparison_needle": "REV 1:20!",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-28": {
+    "question": "Sent eyes, spirits and the apostolic reading — what does each account establish?",
+    "proposal": "The sending vocabulary belongs to a scene with declared correspondences and a larger writing commission.",
+    "received": "A cosmic or angelic interpretation does not independently rule out a commission realized through writing.",
+    "unsupported_received_transition": "A cosmic or angelic interpretation does not independently rule out a commission realized through writing.",
+    "comparison_source": "macula",
+    "comparison_needle": "REV 5:6!",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-29": {
+    "question": "The synopsis keeps three relations apart — what does each account establish?",
+    "proposal": "Joint structure can matter without counting every recurrence as another independent witness.",
+    "received": "Treating the images separately as familiar symbols does not answer an argument about their combined configuration.",
+    "unsupported_received_transition": "Treating the images separately as familiar symbols does not answer an argument about their combined configuration.",
+    "comparison_source": "vision",
+    "comparison_needle": "2.1.",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-30": {
+    "question": "The centre-to-book identification — what does each account establish?",
+    "proposal": "The identification has several locatable grounds that can be assessed together.",
+    "received": "The usual theological naming of the figure does not alone establish its literary position or exclude the book as its garment.",
+    "unsupported_received_transition": "The usual theological naming of the figure does not alone establish its literary position or exclude the book as its garment.",
+    "comparison_source": "epistles",
+    "comparison_needle": "## 5. The genre",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-31": {
+    "question": "Garment and son: where the metaphor is argued — what does each account establish?",
+    "proposal": "The relation rests on registered passages rather than the binding alone.",
+    "received": "A gnostic/encratite filing of Thomas supplies no refutation of the garment-axis reading or of a relation to Revelation.",
+    "unsupported_received_transition": "A gnostic/encratite filing of Thomas supplies no refutation of the garment-axis reading or of a relation to Revelation.",
+    "comparison_source": "thomas",
+    "comparison_needle": "## The whole",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-32": {
+    "question": "The garment axis and its residue — what does each account establish?",
+    "proposal": "The reading preserves an unlocated case inside the motif rather than converting every nearby saying into confirmation.",
+    "received": "Classifying nudity as an ascetic theme does not exhaust the relational configuration or establish independence from the clothed source.",
+    "unsupported_received_transition": "Classifying nudity as an ascetic theme does not exhaust the relational configuration or establish independence from the clothed source.",
+    "comparison_source": "thomas",
+    "comparison_needle": "## The whole",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-33": {
+    "question": "Withheld words: a proposed transform — what does each account establish?",
+    "proposal": "The proposed operation concerns an inspectable relation across unequal details.",
+    "received": "A difference in the numbers does not by itself disprove transformation; a shared motif does not by itself establish independent tradition.",
+    "unsupported_received_transition": "A difference in the numbers does not by itself disprove transformation; a shared motif does not by itself establish independent tradition.",
+    "comparison_source": "thomas",
+    "comparison_needle": "## Prologue and 1–20",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-34": {
+    "question": "A literary intermediate and a canonical replacement — what does each account establish?",
+    "proposal": "The proposed intermediate has a body of mapped relations to inspect.",
+    "received": "Acts occupying the customary intervening position does not establish that its chronology is the independent occasion of the writings.",
+    "unsupported_received_transition": "Acts occupying the customary intervening position does not establish that its chronology is the independent occasion of the writings.",
+    "comparison_source": "thomas",
+    "comparison_needle": "## The whole",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-35": {
+    "question": "The sevenfold object before the Testament model — what does each account establish?",
+    "proposal": "The three-one-three form has an antecedent with exact textual locations.",
+    "received": "Treating seven as a generic sacred number does not account for this specified arrangement of the seven.",
+    "unsupported_received_transition": "Treating seven as a generic sacred number does not account for this specified arrangement of the seven.",
+    "comparison_source": "vision",
+    "comparison_needle": "[^7]:",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-36": {
+    "question": "Seven includes its middle — what does each account establish?",
+    "proposal": "The model retains a primary distinction between central and lateral membership.",
+    "received": "A list of seven objects does not establish their spatial organization or show that a non-linear organization was absent.",
+    "unsupported_received_transition": "A list of seven objects does not establish their spatial organization or show that a non-linear organization was absent.",
+    "comparison_source": "philo-heres",
+    "comparison_needle": "Quis_rerum_divinarum_heres_sit 219\t",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-37": {
+    "question": "The first model constraint has a source — what does each account establish?",
+    "proposal": "Three-one-three is an argued model rule with primary grounds.",
+    "received": "Calling the rule background does not explain away its possible organizing force or establish a different original architecture.",
+    "unsupported_received_transition": "Calling the rule background does not explain away its possible organizing force or establish a different original architecture.",
+    "comparison_source": "philo-heres",
+    "comparison_needle": "Quis_rerum_divinarum_heres_sit 225\t",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-38": {
+    "question": "Oil follows a specified relation — what does each account establish?",
+    "proposal": "The architectural reading specifies the relation it carries forward.",
+    "received": "Naming the earlier image does not establish that Revelation merely repeats it without a consequential change.",
+    "unsupported_received_transition": "Naming the earlier image does not establish that Revelation merely repeats it without a consequential change.",
+    "comparison_source": "vision",
+    "comparison_needle": "[^9]:",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-39": {
+    "question": "Trees become lampstands — what does each account establish?",
+    "proposal": "The changed furniture is itself evidence demanding explanation.",
+    "received": "Shared scriptural imagery does not establish unchanged function, nor does prior recognition of the change establish its complete interpretation.",
+    "unsupported_received_transition": "Shared scriptural imagery does not establish unchanged function, nor does prior recognition of the change establish its complete interpretation.",
+    "comparison_source": "macula",
+    "comparison_needle": "REV 11:4!",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-40": {
+    "question": "The lexical inventory is bounded and reproducible — what does each account establish?",
+    "proposal": "The distinction between stand and lamp is grounded in an exhaustive declared lexical query.",
+    "received": "A generic appeal to sacred sevens leaves the different objects and the second twofold identification unexplained.",
+    "unsupported_received_transition": "A generic appeal to sacred sevens leaves the different objects and the second twofold identification unexplained.",
+    "comparison_source": "macula",
+    "comparison_needle": "REV 1:12!",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-41": {
+    "question": "Twelve branches is a conditional derivation — what does each account establish?",
+    "proposal": "The twelve is derived before individual apostolic names are assigned.",
+    "received": "The ordinary association of twelve with apostles does not establish that persons exhaust its structural role.",
+    "unsupported_received_transition": "The ordinary association of twelve with apostles does not establish that persons exhaust its structural role.",
+    "comparison_source": "vision",
+    "comparison_needle": "3.4.",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-42": {
+    "question": "Two placements, two arguments — what does each account establish?",
+    "proposal": "The western fourth position is constrained by an external ordering witness.",
+    "received": "Received Pauline filing of Hebrews does not supply a parallel original-position argument or exclude an eastern role.",
+    "unsupported_received_transition": "Received Pauline filing of Hebrews does not supply a parallel original-position argument or exclude an eastern role.",
+    "comparison_source": "vision",
+    "comparison_needle": "4.3.",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-43": {
+    "question": "Narrated death and a proposed custody reading — what does each account establish?",
+    "proposal": "The custody reading has defined objects and a route to their records.",
+    "received": "Reading the witnesses as persons supplies an interpretation of the narrative; it does not establish that a textual realization is impossible.",
+    "unsupported_received_transition": "Reading the witnesses as persons supplies an interpretation of the narrative; it does not establish that a textual realization is impossible.",
+    "comparison_source": "macula",
+    "comparison_needle": "REV 11:7!",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-44": {
+    "question": "Seven addresses, nine letters, private letters outside — what does each account establish?",
+    "proposal": "The grouping is a substantive corpus operation, not the trivial number of documents.",
+    "received": "Earlier component letters do not establish an earlier seven-church corpus; their occasional circulation does not by itself supply the later configuration.",
+    "unsupported_received_transition": "Earlier component letters do not establish an earlier seven-church corpus; their occasional circulation does not by itself supply the later configuration.",
+    "comparison_source": "ancestors",
+    "comparison_needle": "## IV.2",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-45": {
+    "question": "The middle follows the registered order — what does each account establish?",
+    "proposal": "Colossae is fourth under the declared ancient order before the additional pairings are considered.",
+    "received": "The availability of other orders does not show this particular attested order to be random or historically meaningless.",
+    "unsupported_received_transition": "The availability of other orders does not show this particular attested order to be random or historically meaningless.",
+    "comparison_source": "vision",
+    "comparison_needle": "4.1.",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-46": {
+    "question": "Colossae names both western companions within the cohort — what does each account establish?",
+    "proposal": "The specific conjunction and ordinal placement form an inspectable case; the name count is not asserted over all Pauline titles.",
+    "received": "Hymnic background or Pauline chronology alone does not explain the conjunction, its fourth position or its Laodicean link.",
+    "unsupported_received_transition": "Hymnic background or Pauline chronology alone does not explain the conjunction, its fourth position or its Laodicean link.",
+    "comparison_source": "macula",
+    "comparison_needle": "COL 4:10!",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-47": {
+    "question": "One lexical family in different voices — what does each account establish?",
+    "proposal": "The argument concerns transformed predication rather than a bare shared-word tally.",
+    "received": "A Pauline autobiography assigned through Acts does not independently decide the speaker-position or exclude literary role-taking in the letter.",
+    "unsupported_received_transition": "A Pauline autobiography assigned through Acts does not independently decide the speaker-position or exclude literary role-taking in the letter.",
+    "comparison_source": "macula",
+    "comparison_needle": "ROM 7:24!",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-48": {
+    "question": "An inversion of organizing kinds — what does each account establish?",
+    "proposal": "The hypothesis names the level of relation it asks a model to detect.",
+    "received": "Failure of a one-to-one pairing does not refute this different organizing relation or authenticate a received direction of borrowing.",
+    "unsupported_received_transition": "Failure of a one-to-one pairing does not refute this different organizing relation or authenticate a received direction of borrowing.",
+    "comparison_source": "vision",
+    "comparison_needle": "4.2.",
+    "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-49": {
+    "question": "Seven documents and five occupied branches are different inventories?",
+    "proposal": "The west supplies a real precedent for grouping several documents under one address; the east applies an analogous rule explicitly.",
+    "received": "Seven received documents cannot establish that four author names exhausted an earlier architecture; neither does Eusebius attest a seven-name east.",
+    "unsupported_received_transition": "seven received documents → complete original author-branch inventory",
+    "comparison_source": "eusebius",
+    "comparison_needle": "ἰστέον δὲ ὡς νοθεύεται μὲν , οὐ πολλοὶ γοῦν τῶν παλαιῶν αὐτῆς ἐμνημόνουσαν , ὡς οὐδὲ τῆς λ"
+  },
+  "TM-50": {
+    "question": "A named corpus is not a signed opening?",
+    "proposal": "The place/person inversion is a literary organization that can be described before historical authorship is settled.",
+    "received": "Received titles and attributions record acts of filing. They do not independently certify the production identities or show that filing exhausts literary function.",
+    "unsupported_received_transition": "filed personal name → independently established producer identity",
+    "comparison_source": "macula",
+    "comparison_needle": "JAS 1:1!"
+  },
+  "TM-51": {
+    "question": "The pillars constrain a candidate order, not an attested eastern list?",
+    "proposal": "The upper triad has a primary textual ordering constraint rather than being an unconstrained permutation.",
+    "received": "The received document order does not prove that this cross-front triad has no compositional role; the triad itself does not recover a complete original sequence.",
+    "unsupported_received_transition": "received order → exclusion of another textually constrained organization",
+    "comparison_source": "macula",
+    "comparison_needle": "GAL 2:9!"
+  },
+  "TM-52": {
+    "question": "A seven-position object and its candidate occupants?",
+    "proposal": "The seven and its middle come from a located antecedent; the arrangement has explicit constraints.",
+    "received": "A complete received collection by its own admission rule cannot establish that another historically argued architecture had no unfilled or excluded positions.",
+    "unsupported_received_transition": "received completeness → completeness of every earlier architecture",
+    "comparison_source": "philo-heres",
+    "comparison_needle": "Quis_rerum_divinarum_heres_sit 216\t"
+  },
+  "TM-53": {
+    "question": "Three attribution routes, with their actual mediation?",
+    "proposal": "Variable attribution supplies a real custody history for the unsigned text and permits the Barnabas grouping as a declared alternative.",
+    "received": "Manuscript filing and Clement’s explanatory narrative do not independently establish Paul’s production; Origen’s stylistic argument also cannot simply be omitted to make the received position appear groundless.",
+    "unsupported_received_transition": "reported attribution or manuscript filing → certified production",
+    "comparison_source": "eusebius",
+    "comparison_needle": "καὶ τὴν πρὸς Ἑβραίους δὲ ἐπιστολὴν Παύλου μὲν εἶναί φησι, γεγράφθαι δὲ Ἑβραίοις Ἑβραικῇ φω"
+  },
+  "TM-54": {
+    "question": "An open position is not yet a recovered lost work?",
+    "proposal": "The provisional model is usable with unresolved occupants and supplies specific work to do.",
+    "received": "An excluded text’s later canonical standing does not independently decide its earlier compositional relation or make it ineligible for testing.",
+    "unsupported_received_transition": "later canonical exclusion → absence of earlier compositional relation",
+    "comparison_source": "vision",
+    "comparison_needle": "5.7."
+  },
+  "TM-55": {
+    "question": "Philip: title, local testimony and a multi-church reading?",
+    "proposal": "The candidate has a specific relational cluster to inspect; geography and a similar name are supplementary grounds, not the entire case.",
+    "received": "A Valentinian or third-century classification does not by itself refute literary use of Revelation. Conversely a title and local apostolic testimony do not authenticate the titled text’s author or date.",
+    "unsupported_received_transition": "classification or assigned date → exclusion of a specific literary relation",
+    "comparison_source": "eusebius",
+    "comparison_needle": "τοῦ δὲ Ἰωάννου τὰ μὲν τοῦ χρόνου ἤδη πως εἴρηται, τὸ δέ γε τοῦ σκηνώματος αὐτοῦ χωρίον ἐξ "
+  },
+  "TM-56": {
+    "question": "Barnabas and Hebrews: two works, alternative grouping keys?",
+    "proposal": "Both writings and the ancient attribution exist; the scenario count can preserve those grounds without deciding author identity.",
+    "received": "Later exclusion does not establish absence of an earlier compositional role. Clement’s treatment does not by itself certify a seven-branch canon; Tertullian’s attribution does not turn the two writings into one document.",
+    "unsupported_received_transition": "later exclusion → original nonparticipation",
+    "comparison_source": "barnabas",
+    "comparison_needle": "ὁ καινὸς νόμος"
+  },
+  "TM-57": {
+    "question": "Missing writing is a typed question, not a single total?",
+    "proposal": "The writings themselves supply evidence that the received inventory is not automatically the inventory of all writing acts.",
+    "received": "A closed received list does not settle the identity or survival of every referenced writing. Nor may ordinary identifications be treated as proven solely because they avoid a gap.",
+    "unsupported_received_transition": "canonical inventory → identification and survival of all referenced writing",
+    "comparison_source": "macula",
+    "comparison_needle": "COL 4:16!"
+  },
+  "TM-58": {
+    "question": "A witnessed final inventory and an argued historical conversion?",
+    "proposal": "The architecture offers an explanation of the received configuration and preserves specific tests for its historical realization.",
+    "received": "The received configuration documents an outcome. It does not independently establish original completeness, the absence of regrouping, or the original irrelevance of excluded texts.",
+    "unsupported_received_transition": "surviving endpoint → original configuration and absence of reorganization",
+    "comparison_source": "vision",
+    "comparison_needle": "5.12."
+  },
+  "TM-59": {
+    "question": "Four creatures, four winds, four-sided city: three scenes?",
+    "proposal": "The frame uses explicit arrangements, not only an isolated recurrence of four.",
+    "received": "Calling these conventional cosmic or scriptural images locates antecedents; it does not establish that their literary organization has no corpus-level function.",
+    "unsupported_received_transition": "recognized conventional imagery → exhaustive explanation excluding literary organization",
+    "comparison_source": "macula",
+    "comparison_needle": "REV 4:6!"
+  },
+  "TM-60": {
+    "question": "Irenaeus is a direct witness to a fourfold textual reading?",
+    "proposal": "The Gospel/creature connection is not a wholly modern invention: a located ancient reader makes it.",
+    "received": "Irenaeus’s reception testimony establishes his fourfold argument and named attributions. Cosmological necessity does not independently establish an original four-book boundary, their separated production or their dates.",
+    "unsupported_received_transition": "fourfold norm and attribution → certified original production and closed boundary",
+    "comparison_source": "irenaeus-harvey2",
+    "comparison_needle": "11. Neque autem plura numero"
+  },
+  "TM-61": {
+    "question": "Two apostolic names and two companion names: affiliation before authorship?",
+    "proposal": "The apostle/associate doubling has multiple explicit role relations and need not wait on a settled maker history.",
+    "received": "Received titles and patristic biographies do not authenticate themselves; literary differentiation and dependence also do not by themselves establish separately completed and circulating productions.",
+    "unsupported_received_transition": "name/title and textual differentiation → independently separated producer histories",
+    "comparison_source": "macula",
+    "comparison_needle": "GAL 2:7!"
+  },
+  "TM-62": {
+    "question": "The complete compass is located; west is a further assignment?",
+    "proposal": "Luke’s complete compass and Matthew’s eastern scene are real textual anchors; the assignment explains how they participate in the field.",
+    "received": "A thematic or source-critical description of these passages does not show they lack architectural function. Conversely an eastern scene alone cannot exclude every other spatial reading.",
+    "unsupported_received_transition": "thematic classification → exclusion of a particular structural use",
+    "comparison_source": "macula",
+    "comparison_needle": "LUK 13:29!"
+  },
+  "TM-63": {
+    "question": "Two realizations can preserve the books and change their relations?",
+    "proposal": "The model can retain alternative placements without concealing what each changes.",
+    "received": "A familiar printed order does not exhaust the valid literary arrangements of a corpus; the mere existence of two diagrams does not establish either as an ancient artifact.",
+    "unsupported_received_transition": "customary sequence → uniquely warranted literary arrangement",
+    "comparison_source": "vision",
+    "comparison_needle": "6.6."
+  },
+  "TM-64": {
+    "question": "The pole pairing has scene-level grounds and internal differences?",
+    "proposal": "The pairing rests on a rare and narratively articulated cluster, with difference preserved as evidence to analyze.",
+    "received": "Naming a shared passion or anointing tradition does not yet explain the precise configuration or establish independent composition. Recognizing Synoptic material also does not determine completed-book priority or exclude coordinated production.",
+    "unsupported_received_transition": "shared-tradition label → adequate explanation and independently established book sequence",
+    "comparison_source": "macula",
+    "comparison_needle": "MRK 14:3!"
+  },
+  "TM-65": {
+    "question": "Frontages belong to a specified order and must keep its counter-cases?",
+    "proposal": "The frontage rule has primary numerical and spatial motivation, with counter-cases exposed rather than erased.",
+    "received": "Failure of this specific allocation does not establish that the corpus has no ordered relations or confirm a received chronology. It does withhold support for reporting the present three-to-a-Gospel allocation as recovered.",
+    "unsupported_received_transition": "failure of one arrangement → absence of ordered relations or confirmation of chronology",
+    "comparison_source": "macula",
+    "comparison_needle": "REV 21:13!"
+  },
+  "TM-66": {
+    "question": "The opposition matching changes: relocation, not rigid rotation?",
+    "proposal": "The stated pole/corner change is substantive as a labelled relational construction; a generic rotation objection does not describe it.",
+    "received": "That all diagrams are reader constructions does not make every specified transformation geometrically equivalent. Showing a placement is modern does not decide whether its literary relations are explanatory.",
+    "unsupported_received_transition": "modern diagram status → geometrical equivalence or literary irrelevance",
+    "comparison_source": "vision",
+    "comparison_needle": "6.6."
+  },
+  "TM-67": {
+    "question": "The creature assignment remains an open variable?",
+    "proposal": "The model permits a genuinely open assignment without converting a received iconographic convention into evidence for it.",
+    "received": "A familiar later iconographic assignment does not establish that the original composition encoded that unique allocation or that another literary organization is impossible.",
+    "unsupported_received_transition": "received iconography → unique original creature/Gospel assignment",
+    "comparison_source": "vision",
+    "comparison_needle": "6.10."
+  },
+  "TM-68": {
+    "question": "Twelve is derived from two six-plus-one fronts?",
+    "proposal": "The twelve is a consequence of specified structure before twelve individual book identities have been supplied.",
+    "received": "The usual apostolic association of twelve does not establish that personal identity exhausts its role. A conventional identification cannot supply the alternative model’s missing placement evidence either.",
+    "unsupported_received_transition": "familiar numerical association → exhaustive original function",
+    "comparison_source": "philo-heres",
+    "comparison_needle": "Quis_rerum_divinarum_heres_sit 216\t"
+  },
+  "TM-69": {
+    "question": "Written names, unlisted names and different lists?",
+    "proposal": "The contrast between written-but-unenumerated names and named realizations is a located compositional question.",
+    "received": "A personal-apostle reading of foundations does not exclude textual realization. Harmonizing differing lists does not independently recover the original list or settle the direction of their relation to Revelation.",
+    "unsupported_received_transition": "identity harmonization or symbolic label → recovered original inventory and direction",
+    "comparison_source": "macula",
+    "comparison_needle": "REV 21:12!"
+  },
+  "TM-70": {
+    "question": "Ezekiel’s wheel relation and the model’s nested operations?",
+    "proposal": "The wheel image has a primary source and one precise relational realization in this draft.",
+    "received": "Recognizing Ezekiel as an antecedent locates material; it does not establish unchanged function or exclude a subsequent literary grammar. Conversely resemblance does not select a historical production order.",
+    "unsupported_received_transition": "known antecedent → exhaustive function of the receiving composition",
+    "comparison_source": "lxx-ezekiel",
+    "comparison_needle": "Ἰεζεκιήλ 1:16\t"
+  },
+  "TM-71": {
+    "question": "The book reading is a dependency graph, not an additional independent witness?",
+    "proposal": "The book-organizing reading can be assessed through its constituent assignments rather than accepted or rejected as one undivided image.",
+    "received": "Explicit personal, church or cosmic labels do not entail that those roles exhaust the composition’s literary work. A received label alone cannot dismiss the independently argued book relations.",
+    "unsupported_received_transition": "explicit symbolic identification → exclusion of every additional literary function",
+    "comparison_source": "macula",
+    "comparison_needle": "REV 1:20!"
+  },
+  "TM-72": {
+    "question": "Unfinished as a compositional condition?",
+    "proposal": "The claim has specific commission and realization grounds; it is not merely a metaphor for missing research.",
+    "received": "A completed canonical binding does not establish that the body’s generative operation was complete or that its received sequence realizes that operation.",
+    "unsupported_received_transition": "completed received binding → completed original generative organization",
+    "comparison_source": "epistles",
+    "comparison_needle": "## 5. The genre"
+  },
+  "TM-73": {
+    "question": "An extended-field programme requires text-specific admission?",
+    "proposal": "The extended programme follows explicit operations already used on located cases.",
+    "received": "Later apocryphal classification or exclusion does not establish original literary irrelevance. Membership outside a received list cannot substitute for inspecting a text’s relations.",
+    "unsupported_received_transition": "later boundary category → original nonparticipation",
+    "comparison_source": "vision",
+    "comparison_needle": "8.2."
+  },
+  "TM-74": {
+    "question": "Generation of a never-written text has its own provenance?",
+    "proposal": "The proposal can be realized and evaluated as constrained writing without inventing an ancient original.",
+    "received": "Restricting historical recovery to surviving artifacts does not adjudicate the distinct task of operative generation. It also cannot establish that every presently unfilled position was historically empty.",
+    "unsupported_received_transition": "no surviving artifact → impossible generative operation or proven original vacancy",
+    "comparison_source": "vision",
+    "comparison_needle": "[^25]:"
+  },
+  "TM-75": {
+    "question": "A staged research boundary is an operative constraint?",
+    "proposal": "The initial boundary makes the programme executable and its dependencies inspectable.",
+    "received": "A practical first corpus need not coincide with an original compositional boundary; neither the received list nor the present work order proves the other.",
+    "unsupported_received_transition": "research or received boundary → original production boundary",
+    "comparison_source": "epistles",
+    "comparison_needle": "## 8. What was measured"
+  },
+  "TM-76": {
+    "question": "Unmeasured generativity and historical canon closure are separate edges?",
+    "proposal": "The continuing grammar and its constraint by boundaries are intelligible, separable claims.",
+    "received": "A later doctrinal boundary does not establish the original book’s natural endpoint or that excluded continuations lacked compositional relation.",
+    "unsupported_received_transition": "normative boundary → natural original endpoint",
+    "comparison_source": "philo-heres",
+    "comparison_needle": "Quis_rerum_divinarum_heres_sit 227\t"
+  },
+  "TM-77": {
+    "question": "Two unfinished conditions must keep two histories?",
+    "proposal": "The two conditions can be investigated together without treating them as synonyms.",
+    "received": "Survival of a complete received canon does not establish uninterrupted transmission of its operative relations or exhaust the ways reception can truncate a book.",
+    "unsupported_received_transition": "surviving inventory → uninterrupted operative transmission",
+    "comparison_source": "vision",
+    "comparison_needle": "8.3."
+  },
+  "TM-78": {
+    "question": "A synopsis routes back to the scenes it gathers?",
+    "proposal": "The book’s figures supply actual structural constraints available for literary organization.",
+    "received": "Identifying familiar symbols does not answer the argument from their joint configuration or establish absence of a book-organizing role.",
+    "unsupported_received_transition": "separate symbol labels → exhaustive account of joint organization",
+    "comparison_source": "macula",
+    "comparison_needle": "REV 1:13!"
+  },
+  "TM-79": {
+    "question": "Shape and its Philonic interpretation have different source routes?",
+    "proposal": "The dividing Logos has a direct primary formulation rather than a conjectured missing source.",
+    "received": "Calling Philo background or a cosmological commonplace does not establish absence of uptake of his particular organization.",
+    "unsupported_received_transition": "common-background classification → absence of literary uptake",
+    "comparison_source": "philo-heres",
+    "comparison_needle": "Quis_rerum_divinarum_heres_sit 216\t"
+  },
+  "TM-80": {
+    "question": "The Muratorian statement concerns an order and a corpus?",
+    "proposal": "The order relation is stated by an ancient witness and requires explanation.",
+    "received": "Earlier individual Pauline letters do not independently establish an earlier seven-church corpus. A rhetorical universality function does not erase the explicit John-as-template relation.",
+    "unsupported_received_transition": "earlier components or rhetorical function → no corpus-priority bearing",
+    "comparison_source": "vision",
+    "comparison_needle": "[^11]:"
+  },
+  "TM-81": {
+    "question": "The eastern seven is a model count with admitted candidates?",
+    "proposal": "The count can be computed without conflating documents, names and positions.",
+    "received": "A surviving seven-document list does not prove original completeness by name; its authority cannot fill that evidentiary gap.",
+    "unsupported_received_transition": "received document total → original author-branch completeness",
+    "comparison_source": "vision",
+    "comparison_needle": "5.1."
+  },
+  "TM-82": {
+    "question": "Rhetorical voice is read at a locus, not inferred from a heading?",
+    "proposal": "The proposed inversion has inspectable rhetorical instances beyond the names on the books.",
+    "received": "Treating every first person as transparent autobiography or every address as an independent historical occasion leaves those composed role changes unexplained.",
+    "unsupported_received_transition": "grammatical first person or address → transparent production biography",
+    "comparison_source": "macula",
+    "comparison_needle": "1CO 4:8!"
+  },
+  "TM-83": {
+    "question": "Scripture status, textual relation and completed-book identity?",
+    "proposal": "The fronts contain explicit recognition of writing and precise argumentative responses worth explaining together.",
+    "received": "A common-tradition account must explain the wording and formula rather than use an assumed chronology to exclude written mediation. Scripture status also does not independently certify the later collection’s boundary.",
+    "unsupported_received_transition": "assumed chronology or scripture status → exclusion of mediation or completed canonical boundary",
+    "comparison_source": "macula",
+    "comparison_needle": "1TI 5:18!"
+  },
+  "TM-84": {
+    "question": "A double can transform a bearer without sharing an exact lemma?",
+    "proposal": "The doubles are articulated transformations with text-level witnesses, not failed mirror images.",
+    "received": "Calling the language shared religious idiom does not explain the opposed bearers or exact promise configuration. Failure of an exact-lemma detector cannot establish absence of those relations.",
+    "unsupported_received_transition": "idiom label or lexical miss → absence of relational composition",
+    "comparison_source": "macula",
+    "comparison_needle": "1CO 2:10!"
+  },
+  "TM-85": {
+    "question": "A receiving history is an indexed series of actions?",
+    "proposal": "Custody can be investigated as concrete operations on access and interpretation rather than an undifferentiated accusation.",
+    "received": "Institutional preservation of words does not establish preservation of their operative relations; accepting an inventory is not the same as recovering its organization.",
+    "unsupported_received_transition": "preserved inventory → preserved operative custody",
+    "comparison_source": "vision",
+    "comparison_needle": "10.2."
+  },
+  "TM-86": {
+    "question": "Thomas’s ancient filing and its surviving text are not one witness?",
+    "proposal": "The filing is a witnessed receiving act; its literary inadequacy can be assessed beside the full-text relation.",
+    "received": "A heresiological category does not independently authenticate the history it implies or rule out an underlying relation to Revelation. Conversely an ancient title does not automatically identify an entire later surviving collection.",
+    "unsupported_received_transition": "receiving category → original textual identity and literary irrelevance",
+    "comparison_source": "hippolytus",
+    "comparison_needle": "Οὐ μόνον <δ’> αὑτῶν ἐπιμαρτυρεῖν φασι τῷ λόγῳ τὰ Ἀσσυρίων μυστήρια καὶ Φρυγῶν >ἀλλὰ καὶ τὰ"
+  },
+  "TM-87": {
+    "question": "The Philo case compares residual organization, not a generic Logos theme?",
+    "proposal": "The positive source case rests on a specifically located organization and a comparative residual.",
+    "received": "Possible common background does not establish absence of reading; assigning Philo to Hebrews or John does not independently exclude his participation in Revelation.",
+    "unsupported_received_transition": "background classification or other uptake → source exclusion here",
+    "comparison_source": "philo-heres",
+    "comparison_needle": "Quis_rerum_divinarum_heres_sit 219\t"
+  },
+  "TM-88": {
+    "question": "The portents are located in Josephus’s own narrated order?",
+    "proposal": "The constellation has native words and explicit narrative locations rather than a retrospectively assembled resemblance alone.",
+    "received": "A historian’s narration does not independently verify the events narrated. Literary form and Flavian use remain explanatory features even on an account accepting a historical core.",
+    "unsupported_received_transition": "historical narration → independent authentication of narrated event",
+    "comparison_source": "josephus-bj",
+    "comparison_needle": "BJ 6.289\t"
+  },
+  "TM-89": {
+    "question": "Portent relation, direction, book identity and maker identity are distinct edges?",
+    "proposal": "The histories/book relation has a precise multi-feature constellation and a larger argued account of its distribution.",
+    "received": "Shared scriptural stock or Flavian interests do not automatically explain the particular conjunction or certify independent event reporting. Different genres and voices do not by themselves establish different makers.",
+    "unsupported_received_transition": "common-stock label, genre or voice → independent events and separated makers",
+    "comparison_source": "josephus-bj",
+    "comparison_needle": "BJ 3.351\t"
+  },
+  "TM-90": {
+    "question": "Dionysius differentiates the author while declining to reject the book?",
+    "proposal": "The receiving history includes explicit acknowledgment of uncomprehended depth and later restrictions on source eligibility.",
+    "received": "Style differences do not independently date the books or establish separate historical makers, and final canonical position does not make a text unavailable as a literary source.",
+    "unsupported_received_transition": "style or final position → producer/date determination and source ineligibility",
+    "comparison_source": "eusebius",
+    "comparison_needle": "ἐγὼ “δὲ ἀθετῆσαι μὲν οὐκ ἂν τολμήσαιμι τὸ βιβλίον, “πολλῶν αὐτὸ διὰ σπουδῆς ἐχόντων ἀδελφῶ"
+  },
+  "TM-91": {
+    "question": "Hebrews’s reassignment needs a route between the two inventories?",
+    "proposal": "Variable attribution and structural fit give a concrete reassignment hypothesis to investigate.",
+    "received": "Pauline filing does not independently establish Pauline production or show that the letter had no other earlier role. A conjectured earlier role also does not itself document its removal.",
+    "unsupported_received_transition": "received filing → original production and exclusive original placement",
+    "comparison_source": "vision",
+    "comparison_needle": "5.5."
+  },
+  "TM-92": {
+    "question": "Missing names, referred writing and later exclusion keep separate records?",
+    "proposal": "The records demonstrate a wider and differently bounded transmitted field than the later catholic seven alone.",
+    "received": "A later closed inventory cannot identify every referred writing or establish original irrelevance of texts that a major manuscript preserves.",
+    "unsupported_received_transition": "later inventory absence → original nonexistence or irrelevance",
+    "comparison_source": "vision",
+    "comparison_needle": "5.10."
+  },
+  "TM-93": {
+    "question": "Acts’s reverse allegory is a textual-operation claim before a date claim?",
+    "proposal": "The historicizing proposal has precise retained actions and changed role holders to inspect.",
+    "received": "Local plausibility and parallel details do not independently establish that Acts and the letters report from separate knowledge; a chronology imported from Acts cannot then authenticate the source exclusion it presupposes.",
+    "unsupported_received_transition": "parallel narrative → independent corroboration and chronology",
+    "comparison_source": "macula",
+    "comparison_needle": "2CO 11:32!"
+  },
+  "TM-94": {
+    "question": "The predecessor statement’s reception is a separate trace?",
+    "proposal": "The explicit ancient order relation deserves an interpretation that preserves its corpus-level object.",
+    "received": "Received component dates and a rhetoric-of-universality gloss do not independently cancel the structural claim in the sentence.",
+    "unsupported_received_transition": "received chronology or rhetorical gloss → no structural bearing",
+    "comparison_source": "vision",
+    "comparison_needle": "[^11]:"
+  },
+  "TM-95": {
+    "question": "Membership, manuscript order and publication rules are different objects?",
+    "proposal": "Nonuniform receiving order is directly witnessed and cannot be treated as one immutable original sequence.",
+    "received": "A canon’s membership rule is not automatically an order-of-printing mandate. Conversely keeping members does not automatically supply every publication approval; neither inference is licensed by a list alone.",
+    "unsupported_received_transition": "listed membership/order → original sequence or complete publication permission",
+    "comparison_source": "vision",
+    "comparison_needle": "[^35]:"
+  }
+}

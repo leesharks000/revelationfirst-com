@@ -1,0 +1,1180 @@
+{
+  "kind": "native witness extraction and arithmetic on saved outputs; no historical experiment rerun",
+  "collected_kinds": [
+    "literal witnesses",
+    "declared co-presence and source order",
+    "authored relation/transform descriptions",
+    "reported statistical evidence with scope",
+    "institutional catalogue inspection"
+  ],
+  "not_computed": [
+    "all-links remapping",
+    "historical direction",
+    "single-maker identity",
+    "intent behind each receiving action",
+    "global probability of architecture"
+  ],
+  "native_josephus_portents": [
+    {
+      "source_id": "josephus-bj",
+      "native_label": "BJ 6.288",
+      "line": 3392,
+      "text": "Τὸν γοῦν ἄθλιον δῆμον οἱ μὲν ἀπατεῶνες καὶ καταψευδόμενοι τοῦ θεοῦ τηνικαῦτα παρέπειθον, τοῖς δʼ ἐναργέσι καὶ προσημαίνουσι τὴν μέλλουσαν ἐρημίαν τέρασιν οὔτε προσεῖχον οὔτʼ ἐπίστευον, ἀλλʼ ὡς ἐμβεβροντημένοι καὶ μήτε ὄμματα μήτε ψυχὴν ἔχοντες τῶν τοῦ θεοῦ κηρυγμάτων παρήκουσαν,"
+    },
+    {
+      "source_id": "josephus-bj",
+      "native_label": "BJ 6.289",
+      "line": 3393,
+      "text": "τοῦτο μὲν ὅτε ὑπὲρ τὴν πόλιν ἄστρον ἔστη ῥομφαίᾳ παραπλήσιον καὶ παρατείνας ἐπʼ ἐνιαυτὸν κομήτης,"
+    },
+    {
+      "source_id": "josephus-bj",
+      "native_label": "BJ 6.290",
+      "line": 3394,
+      "text": "τοῦτο δʼ ἡνίκα πρὸ τῆς ἀποστάσεως καὶ τοῦ πρὸς τὸν πόλεμον κινήματος ἀθροιζομένου τοῦ λαοῦ πρὸς τὴν τῶν ἀζύμων ἑορτήν, ὀγδόη δʼ ἦν Ξανθικοῦ μηνός, κατὰ νυκτὸς ἐνάτην ὥραν τοσοῦτο φῶς περιέλαμψε τὸν βωμὸν καὶ τὸν ναόν, ὡς δοκεῖν ἡμέραν εἶναι λαμπράν, καὶ τοῦτο παρέτεινεν ἐφʼ ἡμίσειαν ὥραν·"
+    },
+    {
+      "source_id": "josephus-bj",
+      "native_label": "BJ 6.291",
+      "line": 3395,
+      "text": "ὃ τοῖς μὲν ἀπείροις ἀγαθὸν ἐδόκει, τοῖς δὲ ἱερογραμματεῦσι πρὸς τῶν ἀποβεβηκότων εὐθέως ἐκρίθη."
+    },
+    {
+      "source_id": "josephus-bj",
+      "native_label": "BJ 6.292",
+      "line": 3396,
+      "text": "καὶ κατὰ τὴν αὐτὴν ἑορτὴν βοῦς μὲν ἀχθεῖσα ὑπό του πρὸς τὴν θυσίαν ἔτεκεν ἄρνα ἐν τῷ ἱερῷ μέσῳ,"
+    },
+    {
+      "source_id": "josephus-bj",
+      "native_label": "BJ 6.293",
+      "line": 3397,
+      "text": "ἡ δʼ ἀνατολικὴ πύλη τοῦ ἐνδοτέρω ναοῦ χαλκῆ μὲν οὖσα καὶ στιβαρωτάτη, κλειομένη δὲ περὶ δείλην μόλις ὑπʼ ἀνθρώπων εἴκοσι, καὶ μοχλοῖς μὲν ἐπερειδομένη σιδηροδέτοις, κατάπηγας δὲ ἔχουσα βαθυτάτους εἰς τὸν οὐδὸν ὄντα διηνεκοῦς λίθου καθιεμένους, ὤφθη κατὰ νυκτὸς ὥραν ἕκτην αὐτομάτως ἠνοιγμένη."
+    },
+    {
+      "source_id": "josephus-bj",
+      "native_label": "BJ 6.294",
+      "line": 3398,
+      "text": "δραμόντες δὲ οἱ τοῦ ἱεροῦ φύλακες ἤγγειλαν τῷ στρατηγῷ, κἀκεῖνος ἀναβὰς μόλις αὐτὴν ἴσχυσεν κλεῖσαι."
+    },
+    {
+      "source_id": "josephus-bj",
+      "native_label": "BJ 6.295",
+      "line": 3399,
+      "text": "πάλιν τοῦτο τοῖς μὲν ἰδιώταις κάλλιστον ἐδόκει τέρας· ἀνοῖξαι γὰρ τὸν θεὸν αὐτοῖς τὴν τῶν ἀγαθῶν πύλην· οἱ λόγιοι δὲ λυομένην αὐτομάτως τοῦ ναοῦ τὴν ἀσφάλειαν ἐνενόουν, καὶ πολεμίοις δῶρον ἀνοίγεσθαι τὴν πύλην, δηλωτικόν τε ἐρημίας ἀπέφαινον ἐν αὑτοῖς τὸ σημεῖον."
+    },
+    {
+      "source_id": "josephus-bj",
+      "native_label": "BJ 6.296",
+      "line": 3400,
+      "text": "μετὰ δὲ τὴν ἑορτὴν οὐ πολλαῖς ἡμέραις ὕστερον, μιᾷ καὶ εἰκάδι Ἀρτεμισίου μηνός, φάσμα τι δαιμόνιον ὤφθη μεῖζον πίστεως·"
+    },
+    {
+      "source_id": "josephus-bj",
+      "native_label": "BJ 6.297",
+      "line": 3401,
+      "text": "τερατεία δὲ ἂν ἔδοξεν οἶμαι τὸ ῥηθησόμενον, εἰ μὴ καὶ παρὰ τοῖς θεασαμένοις ἱστόρητο καὶ τὰ ἐπακολουθήσαντα πάθη τῶν σημείων ἦν ἄξια·"
+    },
+    {
+      "source_id": "josephus-bj",
+      "native_label": "BJ 6.298",
+      "line": 3402,
+      "text": "πρὸ γὰρ ἡλίου δύσεως ὤφθη μετέωρα περὶ πᾶσαν τὴν χώραν ἅρματα καὶ φάλαγγες ἔνοπλοι διᾴττουσαι τῶν νεφῶν καὶ κυκλούμεναι τὰς πόλεις."
+    },
+    {
+      "source_id": "josephus-bj",
+      "native_label": "BJ 6.299",
+      "line": 3403,
+      "text": "κατὰ δὲ τὴν ἑορτήν, ἣ πεντηκοστὴ καλεῖται, νύκτωρ οἱ ἱερεῖς παρελθόντες εἰς τὸ ἔνδον ἱερόν, ὥσπερ αὐτοῖς ἔθος πρὸς τὰς λειτουργίας, πρῶτον μὲν κινήσεως ἔφασαν ἀντιλαβέσθαι καὶ κτύπου, μετὰ δὲ ταῦτα φωνῆς ἀθρόας μεταβαίνομεν ἐντεῦθεν."
+    },
+    {
+      "source_id": "josephus-bj",
+      "native_label": "BJ 6.300",
+      "line": 3404,
+      "text": "τὸ δὲ τούτων φοβερώτερον, Ἰησοῦς γάρ τις υἱὸς Ἀνανίου τῶν ἰδιωτῶν ἄγροικος πρὸ τεσσάρων ἐτῶν τοῦ πολέμου τὰ μάλιστα τῆς πόλεως εἰρηνευομένης καὶ εὐθηνούσης, ἐλθὼν εἰς τὴν ἑορτήν, ἐν ᾗ σκηνοποιεῖσθαι πάντας ἔθος τῷ θεῷ, κατὰ τὸ ἱερὸν ἐξαπίνης ἀναβοᾶν ἤρξατο"
+    },
+    {
+      "source_id": "josephus-bj",
+      "native_label": "BJ 6.301",
+      "line": 3405,
+      "text": "φωνὴ ἀπὸ ἀνατολῆς, φωνὴ ἀπὸ δύσεως, φωνὴ ἀπὸ τῶν τεσσάρων ἀνέμων, φωνὴ ἐπὶ Ἱεροσόλυμα καὶ τὸν ναόν, φωνὴ ἐπὶ νυμφίους καὶ νύμφας, φωνὴ ἐπὶ τὸν λαὸν πάντα. τοῦτο μεθʼ ἡμέραν καὶ νύκτωρ κατὰ πάντας τοὺς στενωποὺς περιῄει κεκραγώς."
+    },
+    {
+      "source_id": "josephus-bj",
+      "native_label": "BJ 6.302",
+      "line": 3406,
+      "text": "τῶν δὲ ἐπισήμων τινὲς δημοτῶν ἀγανακτήσαντες πρὸς τὸ κακόφημον συλλαμβάνουσι τὸν ἄνθρωπον καὶ πολλαῖς αἰκίζονται πληγαῖς. ὁ δὲ οὔθʼ ὑπὲρ αὑτοῦ φθεγξάμενος οὔτε ἰδίᾳ πρὸς τοὺς παίοντας, ἃς καὶ πρότερον φωνὰς βοῶν διετέλει."
+    },
+    {
+      "source_id": "josephus-bj",
+      "native_label": "BJ 6.303",
+      "line": 3407,
+      "text": "νομίσαντες δὲ οἱ ἄρχοντες, ὅπερ ἦν, δαιμονιώτερον τὸ κίνημα τἀνδρὸς ἀνάγουσιν αὐτὸν ἐπὶ τὸν παρὰ Ῥωμαίοις ἔπαρχον."
+    },
+    {
+      "source_id": "josephus-bj",
+      "native_label": "BJ 6.304",
+      "line": 3408,
+      "text": "ἔνθα μάστιξι μέχρι ὀστέων ξαινόμενος οὔθʼ ἱκέτευσεν οὔτʼ ἐδάκρυσεν, ἀλλʼ ὡς ἐνῆν μάλιστα τὴν φωνὴν ὀλοφυρτικῶς παρεγκλίνων πρὸς ἑκάστην"
+    },
+    {
+      "source_id": "josephus-bj",
+      "native_label": "BJ 6.305",
+      "line": 3409,
+      "text": "ἀπεκρίνατο πληγήν αἰαὶ Ἱεροσολύμοις. τοῦ δʼ Ἀλβίνου διερωτῶντος, οὗτος γὰρ ἔπαρχος ἦν, τίς εἴη καὶ πόθεν, καὶ διὰ τί ταῦτα φθέγγοιτο, πρὸς ταῦτα μὲν οὐδʼ ὁτιοῦν ἀπεκρίνατο, τὸν δὲ ἐπὶ τῇ πόλει θρῆνον εἴρων οὐ διέλειπεν, μέχρι καταγνοὺς μανίαν ὁ Ἀλβῖνος ἀπέλυσεν αὐτόν."
+    },
+    {
+      "source_id": "josephus-bj",
+      "native_label": "BJ 6.306",
+      "line": 3410,
+      "text": "ὁ δὲ τὸν μέχρι τοῦ πολέμου χρόνον οὔτε προσῄει τινὶ τῶν πολιτῶν οὔτε ὤφθη λαλῶν, ἀλλὰ καθʼ ἡμέραν ὥσπερ εὐχὴν μεμελετηκώς αἰαὶ Ἱεροσολύμοις ἐθρήνει."
+    },
+    {
+      "source_id": "josephus-bj",
+      "native_label": "BJ 6.307",
+      "line": 3411,
+      "text": "οὔτε δέ τινι τῶν τυπτόντων αὐτὸν ὁσημέραι κατηρᾶτο οὔτε τοὺς τροφῆς μεταδιδόντας εὐλόγει, μία δὲ πρὸς πάντας ἦν ἡ σκυθρωπὴ κλῃδὼν ἀπόκρισις."
+    },
+    {
+      "source_id": "josephus-bj",
+      "native_label": "BJ 6.308",
+      "line": 3412,
+      "text": "μάλιστα δʼ ἐν ταῖς ἑορταῖς ἐκεκράγει· καὶ τοῦτʼ ἐφʼ ἑπτὰ ἔτη καὶ μῆνας πέντε εἴρων οὔτʼ ἤμβλυνεν τὴν φωνὴν οὔτʼ ἔκαμεν, μέχρις οὗ κατὰ τὴν πολιορκίαν ἔργα τῆς κλῃδόνος ἰδὼν ἀνεπαύσατο."
+    },
+    {
+      "source_id": "josephus-bj",
+      "native_label": "BJ 6.309",
+      "line": 3413,
+      "text": "περιιὼν γὰρ ἀπὸ τοῦ τείχους αἰαὶ πάλιν τῇ πόλει καὶ τῷ λαῷ καὶ τῷ ναῷ διαπρύσιον ἐβόα, ὡς δὲ τελευταῖον προσέθηκεν αἰαὶ δὲ κἀμοί , λίθος ἐκ τοῦ πετροβόλου σχασθεὶς καὶ πλήξας αὐτὸν παραχρῆμα κτείνει, φθεγγομένην δʼ ἔτι τὰς κλῃδόνας ἐκείνας τὴν ψυχὴν ἀφῆκε."
+    },
+    {
+      "source_id": "josephus-bj",
+      "native_label": "BJ 6.310",
+      "line": 3414,
+      "text": "Ταῦτά τις ἐννοῶν εὑρήσει τὸν μὲν θεὸν ἀνθρώπων κηδόμενον καὶ παντοίως προσημαίνοντα τῷ σφετέρῳ γένει τὰ σωτήρια, τοὺς δʼ ὑπʼ ἀνοίας καὶ κακῶν αὐθαιρέτων ἀπολλυμένους,"
+    },
+    {
+      "source_id": "josephus-bj",
+      "native_label": "BJ 6.311",
+      "line": 3415,
+      "text": "ὅπου γε Ἰουδαῖοι καὶ τὸ ἱερὸν μετὰ τὴν καθαίρεσιν τῆς Ἀντωνίας τετράγωνον ἐποίησαν, ἀναγεγραμμένον ἐν τοῖς λογίοις ἔχοντες ἁλώσεσθαι τὴν πόλιν καὶ τὸν ναόν, ἐπειδὰν τὸ ἱερὸν γένηται τετράγωνον."
+    },
+    {
+      "source_id": "josephus-bj",
+      "native_label": "BJ 6.312",
+      "line": 3416,
+      "text": "τὸ δʼ ἐπᾶραν αὐτοὺς μάλιστα πρὸς τὸν πόλεμον ἦν χρησμὸς ἀμφίβολος ὁμοίως ἐν τοῖς ἱεροῖς εὑρημένος γράμμασιν, ὡς κατὰ τὸν καιρὸν ἐκεῖνον ἀπὸ τῆς χώρας αὐτῶν τις ἄρξει τῆς οἰκουμένης."
+    },
+    {
+      "source_id": "josephus-bj",
+      "native_label": "BJ 6.313",
+      "line": 3417,
+      "text": "τοῦθʼ οἱ μὲν ὡς οἰκεῖον ἐξέλαβον καὶ πολλοὶ τῶν σοφῶν ἐπλανήθησαν περὶ τὴν κρίσιν, ἐδήλου δʼ ἄρα τὴν Οὐεσπασιανοῦ τὸ λόγιον ἡγεμονίαν ἀποδειχθέντος ἐπὶ Ἰουδαίας αὐτοκράτορος."
+    },
+    {
+      "source_id": "josephus-bj",
+      "native_label": "BJ 6.314",
+      "line": 3418,
+      "text": "ἀλλὰ γὰρ οὐ δυνατὸν ἀνθρώποις τὸ χρεὼν διαφυγεῖν οὐδὲ προορωμένοις."
+    },
+    {
+      "source_id": "josephus-bj",
+      "native_label": "BJ 6.315",
+      "line": 3419,
+      "text": "οἱ δὲ καὶ τῶν σημείων ἃ μὲν ἔκριναν πρὸς ἡδονὴν ἃ δὲ ἐξουθένησαν, μέχρις οὗ τῇ τε ἁλώσει τῆς πατρίδος καὶ τῷ σφῶν αὐτῶν ὀλέθρῳ διηλέγχθησαν τὴν ἄνοιαν."
+    }
+  ],
+  "native_josephus_credential": [
+    {
+      "source_id": "josephus-bj",
+      "native_label": "BJ 3.351",
+      "line": 1678,
+      "text": "ὡς δʼ ὅ τε Νικάνωρ προσέκειτο λιπαρῶν καὶ τὰς ἀπειλὰς τοῦ πολεμίου πλήθους ὁ Ἰώσηπος ἔμαθεν, ἀνάμνησις αὐτὸν τῶν διὰ νυκτὸς ὀνείρων εἰσέρχεται, διʼ ὧν ὁ θεὸς τάς τε μελλούσας αὐτῷ συμφορὰς προεσήμαινεν Ἰουδαίων καὶ τὰ περὶ τοὺς Ῥωμαίων βασιλεῖς ἐσόμενα."
+    },
+    {
+      "source_id": "josephus-bj",
+      "native_label": "BJ 3.352",
+      "line": 1679,
+      "text": "ἦν δὲ καὶ περὶ κρίσεις ὀνείρων ἱκανὸς συμβαλεῖν τὰ ἀμφιβόλως ὑπὸ τοῦ θείου λεγόμενα, τῶν γε μὴν ἱερῶν βίβλων οὐκ ἠγνόει τὰς προφητείας ὡς ἂν αὐτός τε ὢν ἱερεὺς καὶ ἱερέων ἔγγονος·"
+    },
+    {
+      "source_id": "josephus-bj",
+      "native_label": "BJ 3.353",
+      "line": 1680,
+      "text": "ὧν ἐπὶ τῆς τότε ὥρας ἔνθους γενόμενος καὶ τὰ φρικώδη τῶν προσφάτων ὀνείρων σπάσας φαντάσματα προσφέρει τῷ θεῷ λεληθυῖαν εὐχήν,"
+    }
+  ],
+  "native_tacitus": {
+    "Hist 5.13": [
+      {
+        "line": 775,
+        "text": "Evenerant prodigia, quae neque hostiis neque votis piare fas habet gens superstitioni obnoxia, religionibus adversa. visae per caelum concurrere acies, rutilantia arma et subito nubium igne conlucere templum. apertae repente delubri fores et audita maior humana vox excedere deos; simul ingens motus excedentium. quae pauci in metum trahebant: pluribus persuasio inerat antiquis sacerdotum litteris contineri eo ipso tempore fore ut valesceret Oriens profectique Iudaea rerum potirentur. quae ambages Vespasianum ac Titum praedixerat, sed vulgus more humanae cupidinis sibi tantam fatorum magnitudinem interpretati ne adversis quidem ad vera mutabantur. multitudinem obsessorum omnis aetatis, virile ac muliebre secus, sexcenta milia fuisse accepimus: arma cunctis, qui ferre possent, et plures quam pro numero audebant. obstinatio viris feminisque par; ac si transferre sedis cogerentur, maior vitae metus quam mortis. hanc adversus urbem gentemque Caesar Titus, quando impetus et subita belli locus abnueret, aggeribus vineisque certare statuit: dividuntur legionibus munia et quies proeliorum fuit, donec cuncta expugnandis urbibus reperta apud veteres aut novis ingeniis struerentur."
+      }
+    ]
+  },
+  "native_hippolytus": [
+    {
+      "line": 914,
+      "text": "Οὐ μόνον <δ’> αὑτῶν ἐπιμαρτυρεῖν φασι τῷ λόγῳ τὰ Ἀσσυρίων μυστήρια καὶ Φρυγῶν >ἀλλὰ καὶ τὰ Αἰγυπτίων> περὶ τὴν καὶ γινομένων καὶ ἐσομένων ἔτι μακαρίαν κρυβομένην ὁμοῦ καὶ φανερουμένην φύσιν, ἥνπερ φησὶ <τὴν> ἐντὸς ἀνθρώπου οὐρανῶν ζητουμένην, περὶ ἡς διαρρήδην ἐν τῷ κατὰ Θωμᾶν ἐπιγραφομένῳ εὐαγγελίῳ παραδιδόασι λέγοντες οὕτως· »ἐμὲ ὁ ζητῶν εὑρήσει ἐν παιδίοις ἀπὸ ἐτῶν ἑπτά· ἐκεῖ γὰρ ἐν τῷ τεσσαρεσκαιδεκάτῳ αἰῶνι κρυβόμενος φανεροῦμαι«."
+    },
+    {
+      "line": 916,
+      "text": "τοῦτο δὲ οὐκ ἔστιν Χριστοῦ, ἀλλὰ Ἱπποκράτους λέγοντος· »ἑπτὰ ἐτῶν παῖς πατρὸς ἥμισυ«· ὅθεν οὗτοι τὴν ἀρχέγονον φύσιν τῶν ὅλων ἐν ἀρχεγόνῳ τιθέμενοι σπέρματι, τὸ Ιπποκράτειον ἀκηκοότες, ὅτι ἔστιν ἥμισυ πατρὸς παιδίον ἑπτὰ ἐτῶν, ἐν τοῖς τέσσαρσι <καὶ δέκα> φασὶν ἔτεσι, κατὰ τὸν Θωμᾶν, εἶναι φανερούμενον."
+    }
+  ],
+  "native_eusebius": {
+    "HE 3.25.2": [
+      {
+        "line": 1064,
+        "text": "μετὰ δὲ ταύτην τὰς Παύλου καταλεκτέον ἐπιστολὰς, αἷς ἐξῆς τὴν φερομένην Ἰωάννου προτέραν καὶ ὁμοίως τὴν Πέτρου κυρωτέον ἐπιστολήν. ἐπὶ τούτοις τακτέον, εἴ γε φανείη, τὴν Ἀποκάλυψιν Ἰωάννου, περὶ ἧς τὰ δόξαντα κατὰ καιρὸν ἐκθησόμεθα."
+      }
+    ],
+    "HE 3.25.4": [
+      {
+        "line": 1068,
+        "text": "ἐν τοῖς νόθοις κατατετάχθω καὶ τῶν Παύλου πράξεων ἡ γραφὴ, ὅ τε λεγόμενος Ποιμὴν, καὶ ἡ Ἀποκάλυψις Πέτρου, καὶ πρὸς τούτοις ἡ φερομένη Βαρνάβα ἐπιστολὴ, καὶ τῶν ἀποστόλων αἱ λεγόμεναι διδαχαί· ἔτι τε, ὡς ἔφην, ἡ Ἰωάννου Ἀποκάλυψις, εἰ φανείη, ἥν τινες, ὡς ἔφην, ἀθετοῦσιν, ἕτεροι δὲ ἐγκρίνουσι τοῖς ὁμολογουμένοις."
+      }
+    ],
+    "HE 3.25.6": [
+      {
+        "line": 1072,
+        "text": "ἀναγκαίως δὲ καὶ τούτων ὅμως τὸν κατάλογον πεποιήμεθα, διακρίναντες τάς τε κατὰ τὴν ἐκκλησιαστικὴν παράδοσιν ἀληθεῖς καὶ ἀπλάστους καὶ ἀνωμολογημένας γραφὰς, καὶ τὰς ἄλλας παρὰ ταύτας, οὐκ ἐνδιαθήκους μὲν, ἀλλὰ καὶ ἀντιλεγομένας, ὅμως δὲ παρὰ πλείστοις τῶν ἐκκλησιαστικῶν γινωσκομένας, ἵν᾿ εἰδέναι ἔχοιμεν αὐτάς τε ταύτας καὶ τὰς ὀνόματι τῶν ἀποστόλων πρὸς τῶν αἱρετικῶν προφερομένας, ἤτοι ὡς Πέτρου καὶ Θωμᾶ καὶ Ματθία ἢ καί τινων παρὰ τούτους ἄλλων εὐαγγέλια περιεχούσας, ἢ ὡς Ἀνδρέου καὶ Ἰω- άννου καὶ τῶν ἄλλων ἀποστόλων πράξεις, ὧν οὐδὲν οὐδαμῶς ἐν συγγράμματι τῶν κατὰ τὰς διαδοχὰς ἐκκλησιαστικῶν τις ἀνὴρ εἰς μνήμην ἀγαγεῖν ἠξίωσεν."
+      }
+    ],
+    "HE 7.25.4": [
+      {
+        "line": 3021,
+        "text": "ἐγὼ “δὲ ἀθετῆσαι μὲν οὐκ ἂν τολμήσαιμι τὸ βιβλίον, “πολλῶν αὐτὸ διὰ σπουδῆς ἐχόντων ἀδελφῶν, μεί- “ζονα δὲ τῆς ἐμαυτοῦ φρονήσεως τὴν ὑπόληψιν τὴν “περὶ αὐτοῦ λαμβάνων, κεκρυμμένην εἶναί τινα καὶ “θαυμασιωτέραν τὴν καθ’ ἕκαστον ἐκδοχὴν ὑπολαμ- “βάνω. καὶ γὰρ εἰ μὴ συνίημι, ἀλλ’ ὑπονοῶ γε νοῦν “τινὰ βαθύτερον ἐγκεῖσθαι τοῖς ῥήμασιν."
+      }
+    ],
+    "HE 7.25.5": [
+      {
+        "line": 3023,
+        "text": "οὐκ “ἰδίῳ ταῦτα μετρῶν καὶ κρίνων λογισμῷ, πίστει δὲ “τὸ πλέον νέμων, ὑψηλότερα ἢ ὑπ’ ἐμοῦ καταληφθῆ- “ναι νενόμικα, καὶ οὐκ ἀποδοκιμάζω ταῦτα, ἃ μὴ “συνεώρακα, θαυμάζω δὲ μᾶλλον ὅτι μὴ καὶ εἶδον.’’"
+      }
+    ],
+    "HE 7.25.6": [
+      {
+        "line": 3025,
+        "text": "ἐπὶ τούτοις τὴν ὅλην τῆς Ἀποκαλύψεως βασανίσας γραφὴν, ἀδύνατον δὲ αὐτὴν κατὰ τὴν πρόχειρον ἀποδείξας νοεῖσθαι διάνοιαν, ἐπιφέρει λέγων “συν- “τελέσας δὴ πᾶσαν ὡς εἰπεῖν τὴν προφητείαν, μα- “καρίζει ὁ προφήτης τούς τε φυλάσσοντας αὐτὴν “καὶ δὴ καὶ ἑαυτόν. μακάριος γὰρ, φησὶν, ὁ τηρῶν “τοὺς λόγους τῆς προφητείας τοῦ βιβλίου τούτου, “κἀγὼ Ἰωάννης ὁ βλέπων καὶ ἀκούων ταῦτα."
+      }
+    ],
+    "HE 7.25.7": [
+      {
+        "line": 3027,
+        "text": "κα- ῾λεῖσθαι μὲν οὖν αὐτὸν Ἰωάννην, καὶ εἶναι τὴν γρα- “φὴν Ἰωάννου ταύτην, οὐκ ἀντερῶ. ἁγίου μὲν γὰρ “εἶναί τινος καὶ θεοπνεύστου συναινῶ, οὐ μὴν ῥᾳ- “δίως ἂν συνθείμην τοῦτον εἶναι τὸν ἀπόστολον, τὸν “υἱὸν Ζεβεδαίου, τὸν ἀδελφὸν Ἰακώβου, οὗ τὸ εὐ- “αγγέλιον τὸ κατὰ Ἰωάννην ἐπιγεγραμμένον καὶ ἡ “ἐπιστολὴ ἡ καθολική."
+      }
+    ],
+    "HE 7.25.22": [
+      {
+        "line": 3057,
+        "text": "ἀλ- “λοιοτάτη δὲ καὶ ξένη παρὰ ταῦτα ἡ Ἀποκάλυψις, “μήτε ἐφαπτομένη μήτε γειτνιῶσα τούτων μηδενὶ, “σχεδὸν ὡς εἰπεῖν μηδὲ συλλαβὴν πρὸς αὐτὰ κοινὴν “ἔχουσα."
+      }
+    ],
+    "HE 7.25.25": [
+      {
+        "line": 3063,
+        "text": "τὰ μὲν γὰρ “οὐ μόνον ἀπταίστως κατὰ τὴν τῶν Ἑλλήνων φωνὴν, “ἀλλὰ καὶ λογιώτατα ταῖς λέξεσι, τοῖς συλλογισμοῖς, “ταῖς συντάξεσι τῆς ἑρμηνείας γέγραπται. πολλοῦ “γε δεῖ βάρβαρόν τινα φθόγγον ἢ σολοικισμὸν ἢ “ὅλως ἰδιωτισμὸν ἐν αὐτοῖς εὑρεθῆναι. ἑκάτερον ‘γὰρ εἶχεν, ὡς ἔοικε, τὸν λόγον, ἀμφοτέρους αὐτῷ “χαρισαμένου τοῦ κυρίου, τόν τε τῆς γνώσεως, τόν “τε τῆς φράσεως."
+      }
+    ],
+    "HE 7.25.26": [
+      {
+        "line": 3065,
+        "text": "τοῦτον δὲ ἀποκάλυψιν μὲν “ἑωρακέναι, καὶ γνῶσιν εἰληφέναι καὶ προφητείαν, οὐκ ἀντερῶ, διάλεκτον μέντοι καὶ γλῶτταν οὐκ ἀκριβῶς ἑλληνίζουσαν αὐτοῦ βλέπω, ἀλλ’ ἰδιώ- ῾μασί τε βαρβαρικοῖς χρώμενον, καί που καὶ σολοι- “κίζοντα."
+      }
+    ]
+  },
+  "verses": {
+    "1TI 5:18": {
+      "ref": "1TI 5:18",
+      "text": "λέγει γὰρ ἡ γραφή Βοῦν ἀλοῶντα οὐ φιμώσεις,καί Ἄξιος ὁ ἐργάτης τοῦ μισθοῦ αὐτοῦ.",
+      "line_start": 112741,
+      "line_end": 112755
+    },
+    "LUK 10:7": {
+      "ref": "LUK 10:7",
+      "text": "ἐν αὐτῇ δὲ τῇ οἰκίᾳ μένετε,ἔσθοντες καὶ πίνοντες τὰ παρ’αὐτῶν·ἄξιος γὰρ ὁ ἐργάτης τοῦ μισθοῦ αὐτοῦ.μὴ μεταβαίνετε ἐξ οἰκίας εἰς οἰκίαν.",
+      "line_start": 37862,
+      "line_end": 37886
+    },
+    "2PE 3:15": {
+      "ref": "2PE 3:15",
+      "text": "καὶ τὴν τοῦ Κυρίου ἡμῶν μακροθυμίαν σωτηρίαν ἡγεῖσθε,καθὼς καὶ ὁ ἀγαπητὸς ἡμῶν ἀδελφὸς Παῦλος κατὰ τὴν δοθεῖσαν αὐτῷ σοφίαν ἔγραψεν ὑμῖν,",
+      "line_start": 124801,
+      "line_end": 124822
+    },
+    "2PE 3:16": {
+      "ref": "2PE 3:16",
+      "text": "ὡς καὶ ἐν πάσαις ἐπιστολαῖς λαλῶν ἐν αὐταῖς περὶ τούτων,ἐν αἷς ἐστιν δυσνόητά τινα,ἃ οἱ ἀμαθεῖς καὶ ἀστήρικτοι στρεβλοῦσιν ὡς καὶ τὰς λοιπὰς γραφὰς πρὸς τὴν ἰδίαν αὐτῶν ἀπώλειαν.",
+      "line_start": 124823,
+      "line_end": 124853
+    },
+    "ROM 3:28": {
+      "ref": "ROM 3:28",
+      "text": "λογιζόμεθα γὰρ δικαιοῦσθαι πίστει ἄνθρωπον χωρὶς ἔργων νόμου.",
+      "line_start": 84447,
+      "line_end": 84454
+    },
+    "JAS 2:24": {
+      "ref": "JAS 2:24",
+      "text": "ὁρᾶτε ὅτι ἐξ ἔργων δικαιοῦται ἄνθρωπος καὶ οὐκ ἐκ πίστεως μόνον.",
+      "line_start": 121157,
+      "line_end": 121167
+    },
+    "1CO 2:10": {
+      "ref": "1CO 2:10",
+      "text": "ἡμῖν γὰρ ἀπεκάλυψεν ὁ Θεὸς διὰ τοῦ Πνεύματος·τὸ γὰρ Πνεῦμα πάντα ἐραυνᾷ,καὶ τὰ βάθη τοῦ Θεοῦ.",
+      "line_start": 90823,
+      "line_end": 90840
+    },
+    "REV 2:24": {
+      "ref": "REV 2:24",
+      "text": "ὑμῖν δὲ λέγω τοῖς λοιποῖς τοῖς ἐν Θυατείροις,ὅσοι οὐκ ἔχουσιν τὴν διδαχὴν ταύτην,οἵτινες οὐκ ἔγνωσαν τὰ βαθέα τοῦ Σατανᾶ,ὡς λέγουσιν,οὐ βάλλω ἐφ’ὑμᾶς ἄλλο βάρος·",
+      "line_start": 128950,
+      "line_end": 128978
+    },
+    "REV 2:2": {
+      "ref": "REV 2:2",
+      "text": "Οἶδα τὰ ἔργα σου καὶ τὸν κόπον καὶ τὴν ὑπομονήν σου,καὶ ὅτι οὐ δύνῃ βαστάσαι κακούς,καὶ ἐπείρασας τοὺς λέγοντας ἑαυτοὺς ἀποστόλους καὶ οὐκ εἰσίν,καὶ εὗρες αὐτοὺς ψευδεῖς·",
+      "line_start": 128445,
+      "line_end": 128474
+    },
+    "ROM 2:28": {
+      "ref": "ROM 2:28",
+      "text": "οὐ γὰρ ὁ ἐν τῷ φανερῷ Ἰουδαῖός ἐστιν,οὐδὲ ἡ ἐν τῷ φανερῷ ἐν σαρκὶ περιτομή·",
+      "line_start": 84023,
+      "line_end": 84038
+    },
+    "ROM 2:29": {
+      "ref": "ROM 2:29",
+      "text": "ἀλλ’ὁ ἐν τῷ κρυπτῷ Ἰουδαῖος,καὶ περιτομὴ καρδίας ἐν πνεύματι οὐ γράμματι,οὗ ὁ ἔπαινος οὐκ ἐξ ἀνθρώπων ἀλλ’ἐκ τοῦ Θεοῦ.",
+      "line_start": 84039,
+      "line_end": 84061
+    },
+    "REV 2:10": {
+      "ref": "REV 2:10",
+      "text": "μὴ φοβοῦ ἃ μέλλεις πάσχειν.ἰδοὺ μέλλει βάλλειν ὁ διάβολος ἐξ ὑμῶν εἰς φυλακὴν ἵνα πειρασθῆτε,καὶ ἕξετε θλῖψιν ἡμερῶν δέκα.γίνου πιστὸς ἄχρι θανάτου,καὶ δώσω σοι τὸν στέφανον τῆς ζωῆς.",
+      "line_start": 128611,
+      "line_end": 128642
+    },
+    "REV 3:11": {
+      "ref": "REV 3:11",
+      "text": "ἔρχομαι ταχύ·κράτει ὃ ἔχεις,ἵνα μηδεὶς λάβῃ τὸν στέφανόν σου.",
+      "line_start": 129303,
+      "line_end": 129313
+    },
+    "JAS 1:12": {
+      "ref": "JAS 1:12",
+      "text": "Μακάριος ἀνὴρ ὃς ὑπομένει πειρασμόν,ὅτι δόκιμος γενόμενος λήμψεται τὸν στέφανον τῆς ζωῆς,ὃν ἐπηγγείλατο τοῖς ἀγαπῶσιν αὐτόν.",
+      "line_start": 120534,
+      "line_end": 120551
+    },
+    "1CO 4:8": {
+      "ref": "1CO 4:8",
+      "text": "ἤδη κεκορεσμένοι ἐστέ·ἤδη ἐπλουτήσατε·χωρὶς ἡμῶν ἐβασιλεύσατε·καὶ ὄφελόν γε ἐβασιλεύσατε,ἵνα καὶ ἡμεῖς ὑμῖν συνβασιλεύσωμεν.",
+      "line_start": 91428,
+      "line_end": 91444
+    },
+    "ROM 2:17": {
+      "ref": "ROM 2:17",
+      "text": "Εἰ δὲ σὺ Ἰουδαῖος ἐπονομάζῃ καὶ ἐπαναπαύῃ νόμῳ καὶ καυχᾶσαι ἐν Θεῷ",
+      "line_start": 83877,
+      "line_end": 83888
+    },
+    "ROM 7:24": {
+      "ref": "ROM 7:24",
+      "text": "Ταλαίπωρος ἐγὼ ἄνθρωπος·τίς με ῥύσεται ἐκ τοῦ σώματος τοῦ θανάτου τούτου;",
+      "line_start": 86122,
+      "line_end": 86133
+    },
+    "JAS 4:9": {
+      "ref": "JAS 4:9",
+      "text": "ὁ γέλως ὑμῶν εἰς πένθος μετατραπήτω καὶ ἡ χαρὰ εἰς κατήφειαν.",
+      "line_start": 121633,
+      "line_end": 121643
+    },
+    "REV 1:1": {
+      "ref": "REV 1:1",
+      "text": "Ἀποκάλυψις Ἰησοῦ Χριστοῦ,ἣν ἔδωκεν αὐτῷ ὁ Θεός,δεῖξαι τοῖς δούλοις αὐτοῦ ἃ δεῖ γενέσθαι ἐν τάχει,καὶ ἐσήμανεν ἀποστείλας διὰ τοῦ ἀγγέλου αὐτοῦ,τῷ δούλῳ αὐτοῦ Ἰωάνῃ,",
+      "line_start": 127949,
+      "line_end": 127976
+    },
+    "GAL 1:12": {
+      "ref": "GAL 1:12",
+      "text": "οὐδὲ γὰρ ἐγὼ παρὰ ἀνθρώπου παρέλαβον αὐτό οὔτε ἐδιδάχθην,ἀλλὰ δι’ἀποκαλύψεως Ἰησοῦ Χριστοῦ.",
+      "line_start": 101633,
+      "line_end": 101646
+    },
+    "REV 1:16": {
+      "ref": "REV 1:16",
+      "text": "καὶ ἔχων ἐν τῇ δεξιᾷ χειρὶ αὐτοῦ ἀστέρας ἑπτά,καὶ ἐκ τοῦ στόματος αὐτοῦ ῥομφαία δίστομος ὀξεῖα ἐκπορευομένη,καὶ ἡ ὄψις αὐτοῦ ὡς ὁ ἥλιος φαίνει ἐν τῇ δυνάμει αὐτοῦ.",
+      "line_start": 128290,
+      "line_end": 128319
+    },
+    "REV 4:1": {
+      "ref": "REV 4:1",
+      "text": "Μετὰ ταῦτα εἶδον,καὶ ἰδοὺ θύρα ἠνεῳγμένη ἐν τῷ οὐρανῷ,καὶ ἡ φωνὴ ἡ πρώτη ἣν ἤκουσα ὡς σάλπιγγος λαλούσης μετ’ἐμοῦ,λέγων Ἀνάβα ὧδε,καὶ δείξω σοι ἃ δεῖ γενέσθαι μετὰ ταῦτα.",
+      "line_start": 129563,
+      "line_end": 129595
+    },
+    "REV 5:6": {
+      "ref": "REV 5:6",
+      "text": "Καὶ εἶδον ἐν μέσῳ τοῦ θρόνου καὶ τῶν τεσσάρων ζῴων καὶ ἐν μέσῳ τῶν πρεσβυτέρων Ἀρνίον ἑστηκὸς ὡς ἐσφαγμένον,ἔχων κέρατα ἑπτὰ καὶ ὀφθαλμοὺς ἑπτά,οἵ εἰσιν τὰ ἑπτὰ Πνεύματα τοῦ Θεοῦ ἀπεσταλμένοι εἰς πᾶσαν τὴν γῆν.",
+      "line_start": 129954,
+      "line_end": 129990
+    },
+    "REV 7:1": {
+      "ref": "REV 7:1",
+      "text": "Μετὰ τοῦτο εἶδον τέσσαρας ἀγγέλους ἑστῶτας ἐπὶ τὰς τέσσαρας γωνίας τῆς γῆς,κρατοῦντας τοὺς τέσσαρας ἀνέμους τῆς γῆς,ἵνα μὴ πνέῃ ἄνεμος ἐπὶ τῆς γῆς μήτε ἐπὶ τῆς θαλάσσης μήτε ἐπὶ πᾶν δένδρον.",
+      "line_start": 130612,
+      "line_end": 130644
+    },
+    "REV 8:1": {
+      "ref": "REV 8:1",
+      "text": "Καὶ ὅταν ἤνοιξεν τὴν σφραγῖδα τὴν ἑβδόμην,ἐγένετο σιγὴ ἐν τῷ οὐρανῷ ὡς ἡμιώριον.",
+      "line_start": 131010,
+      "line_end": 131023
+    },
+    "REV 8:13": {
+      "ref": "REV 8:13",
+      "text": "Καὶ εἶδον,καὶ ἤκουσα ἑνὸς ἀετοῦ πετομένου ἐν μεσουρανήματι λέγοντος φωνῇ μεγάλῃ Οὐαὶ οὐαὶ οὐαὶ τοὺς κατοικοῦντας ἐπὶ τῆς γῆς ἐκ τῶν λοιπῶν φωνῶν τῆς σάλπιγγος τῶν τριῶν ἀγγέλων τῶν μελλόντων σαλπίζειν.",
+      "line_start": 131297,
+      "line_end": 131328
+    },
+    "REV 11:7": {
+      "ref": "REV 11:7",
+      "text": "καὶ ὅταν τελέσωσιν τὴν μαρτυρίαν αὐτῶν,τὸ θηρίον τὸ ἀναβαῖνον ἐκ τῆς ἀβύσσου ποιήσει μετ’αὐτῶν πόλεμον καὶ νικήσει αὐτοὺς καὶ ἀποκτενεῖ αὐτούς.",
+      "line_start": 132259,
+      "line_end": 132281
+    },
+    "REV 11:8": {
+      "ref": "REV 11:8",
+      "text": "καὶ τὸ πτῶμα αὐτῶν ἐπὶ τῆς πλατείας τῆς πόλεως τῆς μεγάλης,ἥτις καλεῖται πνευματικῶς Σόδομα καὶ Αἴγυπτος,ὅπου καὶ ὁ Κύριος αὐτῶν ἐσταυρώθη.",
+      "line_start": 132282,
+      "line_end": 132304
+    },
+    "REV 18:23": {
+      "ref": "REV 18:23",
+      "text": "καὶ φῶς λύχνου οὐ μὴ φάνῃ ἐν σοὶ ἔτι,καὶ φωνὴ νυμφίου καὶ νύμφης οὐ μὴ ἀκουσθῇ ἐν σοὶ ἔτι·ὅτι οἱ ἔμποροί σου ἦσαν οἱ μεγιστᾶνες τῆς γῆς,ὅτι ἐν τῇ φαρμακίᾳ σου ἐπλανήθησαν πάντα τὰ ἔθνη,",
+      "line_start": 135740,
+      "line_end": 135777
+    },
+    "REV 19:14": {
+      "ref": "REV 19:14",
+      "text": "καὶ τὰ στρατεύματα τὰ ἐν τῷ οὐρανῷ ἠκολούθει αὐτῷ ἐφ’ἵπποις λευκοῖς,ἐνδεδυμένοι βύσσινον λευκὸν καθαρόν.",
+      "line_start": 136091,
+      "line_end": 136106
+    },
+    "REV 21:16": {
+      "ref": "REV 21:16",
+      "text": "καὶ ἡ πόλις τετράγωνος κεῖται,καὶ τὸ μῆκος αὐτῆς ὅσον τὸ πλάτος.καὶ ἐμέτρησεν τὴν πόλιν τῷ καλάμῳ ἐπὶ σταδίων δώδεκα χιλιάδων·τὸ μῆκος καὶ τὸ πλάτος καὶ τὸ ὕψος αὐτῆς ἴσα ἐστίν.",
+      "line_start": 137080,
+      "line_end": 137112
+    },
+    "GAL 1:16": {
+      "ref": "GAL 1:16",
+      "text": "ἀποκαλύψαι τὸν Υἱὸν αὐτοῦ ἐν ἐμοὶ,ἵνα εὐαγγελίζωμαι αὐτὸν ἐν τοῖς ἔθνεσιν,εὐθέως οὐ προσανεθέμην σαρκὶ καὶ αἵματι,",
+      "line_start": 101702,
+      "line_end": 101719
+    },
+    "2CO 11:32": {
+      "ref": "2CO 11:32",
+      "text": "ἐν Δαμασκῷ ὁ ἐθνάρχης Ἀρέτα τοῦ βασιλέως ἐφρούρει τὴν πόλιν Δαμασκηνῶν πιάσαι με,",
+      "line_start": 100786,
+      "line_end": 100798
+    },
+    "2CO 11:33": {
+      "ref": "2CO 11:33",
+      "text": "καὶ διὰ θυρίδος ἐν σαργάνῃ ἐχαλάσθην διὰ τοῦ τείχους καὶ ἐξέφυγον τὰς χεῖρας αὐτοῦ.",
+      "line_start": 100799,
+      "line_end": 100812
+    },
+    "ACT 9:3": {
+      "ref": "ACT 9:3",
+      "text": "Ἐν δὲ τῷ πορεύεσθαι ἐγένετο αὐτὸν ἐγγίζειν τῇ Δαμασκῷ,ἐξαίφνης τε αὐτὸν περιήστραψεν φῶς ἐκ τοῦ οὐρανοῦ,",
+      "line_start": 70093,
+      "line_end": 70109
+    },
+    "ACT 9:23": {
+      "ref": "ACT 9:23",
+      "text": "Ὡς δὲ ἐπληροῦντο ἡμέραι ἱκαναί,συνεβουλεύσαντο οἱ Ἰουδαῖοι ἀνελεῖν αὐτόν·",
+      "line_start": 70453,
+      "line_end": 70462
+    },
+    "ACT 9:24": {
+      "ref": "ACT 9:24",
+      "text": "ἐγνώσθη δὲ τῷ Σαύλῳ ἡ ἐπιβουλὴ αὐτῶν.παρετηροῦντο δὲ καὶ τὰς πύλας ἡμέρας τε καὶ νυκτὸς ὅπως αὐτὸν ἀνέλωσιν·",
+      "line_start": 70463,
+      "line_end": 70481
+    },
+    "ACT 9:25": {
+      "ref": "ACT 9:25",
+      "text": "λαβόντες δὲ οἱ μαθηταὶ αὐτοῦ νυκτὸς διὰ τοῦ τείχους καθῆκαν αὐτὸν χαλάσαντες ἐν σπυρίδι.",
+      "line_start": 70482,
+      "line_end": 70495
+    }
+  },
+  "square_word": [
+    {
+      "ref": "REV 21:16!4",
+      "form": "τετράγωνος",
+      "physical_line": 137083
+    }
+  ],
+  "authored_transformations": [
+    {
+      "name": "sword",
+      "Josephus": [
+        "BJ 6.289"
+      ],
+      "Revelation": [
+        "REV 1:16"
+      ],
+      "retained": "sword image",
+      "changed": "star compared to sword / sword proceeding from mouth",
+      "kinds": [
+        "same word",
+        "changed bearer"
+      ]
+    },
+    {
+      "name": "half hour",
+      "Josephus": [
+        "BJ 6.290"
+      ],
+      "Revelation": [
+        "REV 8:1"
+      ],
+      "retained": "specified duration",
+      "changed": "light around altar / silence in heaven",
+      "kinds": [
+        "same duration",
+        "changed event and location"
+      ]
+    },
+    {
+      "name": "lamb in midst",
+      "Josephus": [
+        "BJ 6.292"
+      ],
+      "Revelation": [
+        "REV 5:6"
+      ],
+      "retained": "lamb in central sanctuary scene",
+      "changed": "cow gives birth / slain-standing Lamb; ἀρήν / ἀρνίον",
+      "kinds": [
+        "cognate/meaning",
+        "spatial relation",
+        "changed predicate"
+      ]
+    },
+    {
+      "name": "opened threshold",
+      "Josephus": [
+        "BJ 6.293"
+      ],
+      "Revelation": [
+        "REV 4:1"
+      ],
+      "retained": "an opened threshold",
+      "changed": "eastern sanctuary gate / heavenly door",
+      "kinds": [
+        "meaning",
+        "changed location"
+      ]
+    },
+    {
+      "name": "foursquare",
+      "Josephus": [
+        "BJ 6.311"
+      ],
+      "Revelation": [
+        "REV 21:16"
+      ],
+      "retained": "square form",
+      "changed": "sanctuary as capture sign / city of fulfillment",
+      "kinds": [
+        "same word",
+        "changed bearer and outcome"
+      ]
+    },
+    {
+      "name": "depths",
+      "Paul": [
+        "1CO 2:10"
+      ],
+      "Revelation": [
+        "REV 2:24"
+      ],
+      "retained": "deep things known/searched",
+      "changed": "God / Satan; noun βάθη / substantival adjective βαθέα",
+      "kinds": [
+        "same root",
+        "opposed possessors",
+        "predicate relation"
+      ]
+    },
+    {
+      "name": "crown of life",
+      "James": [
+        "JAS 1:12"
+      ],
+      "Revelation": [
+        "REV 2:10",
+        "REV 3:11"
+      ],
+      "retained": "crown and testing/endurance promise",
+      "changed": "full life-title at Smyrna; crown retained at Philadelphia without the life modifier",
+      "kinds": [
+        "same words",
+        "promise/receiver relation",
+        "distributed comparison"
+      ]
+    }
+  ],
+  "distribution": [
+    {
+      "unit": "James",
+      "value": 1.057,
+      "ci90": [
+        0.992,
+        1.121
+      ],
+      "standing_from_saved_interval": "interval includes baseline",
+      "book_spread_KL": {
+        "value": 0.002,
+        "ci90": [
+          0.001,
+          0.004
+        ]
+      },
+      "size_control": {
+        "seven_share_pct_vs_paul_samples": 0.84,
+        "focus_pct_vs_paul_samples": 0.02,
+        "spread_pct_vs_paul_samples": 0.29
+      }
+    },
+    {
+      "unit": "1 Peter",
+      "value": 0.886,
+      "ci90": [
+        0.841,
+        0.93
+      ],
+      "standing_from_saved_interval": "below baseline",
+      "book_spread_KL": {
+        "value": 0.007,
+        "ci90": [
+          0.006,
+          0.009
+        ]
+      },
+      "size_control": {
+        "seven_share_pct_vs_paul_samples": 0.0,
+        "focus_pct_vs_paul_samples": 0.3,
+        "spread_pct_vs_paul_samples": 1.0
+      }
+    },
+    {
+      "unit": "2 Peter",
+      "value": 0.9,
+      "ci90": [
+        0.824,
+        0.968
+      ],
+      "standing_from_saved_interval": "below baseline",
+      "book_spread_KL": {
+        "value": 0.004,
+        "ci90": [
+          0.002,
+          0.008
+        ]
+      },
+      "size_control": {
+        "seven_share_pct_vs_paul_samples": 0.0,
+        "focus_pct_vs_paul_samples": 0.0,
+        "spread_pct_vs_paul_samples": 0.88
+      }
+    },
+    {
+      "unit": "1 John",
+      "value": 1.255,
+      "ci90": [
+        1.21,
+        1.309
+      ],
+      "standing_from_saved_interval": "above baseline",
+      "book_spread_KL": {
+        "value": 0.012,
+        "ci90": [
+          0.01,
+          0.015
+        ]
+      },
+      "size_control": {
+        "seven_share_pct_vs_paul_samples": 1.0,
+        "focus_pct_vs_paul_samples": 0.8,
+        "spread_pct_vs_paul_samples": 1.0
+      }
+    },
+    {
+      "unit": "2 John",
+      "value": 1.288,
+      "ci90": [
+        1.109,
+        1.434
+      ],
+      "standing_from_saved_interval": "above baseline",
+      "book_spread_KL": {
+        "value": 0.011,
+        "ci90": [
+          0.008,
+          0.021
+        ]
+      },
+      "size_control": {
+        "seven_share_pct_vs_paul_samples": 0.99,
+        "focus_pct_vs_paul_samples": 0.94,
+        "spread_pct_vs_paul_samples": 0.9
+      }
+    },
+    {
+      "unit": "3 John",
+      "value": 1.32,
+      "ci90": [
+        1.171,
+        1.507
+      ],
+      "standing_from_saved_interval": "above baseline",
+      "book_spread_KL": {
+        "value": 0.021,
+        "ci90": [
+          0.014,
+          0.039
+        ]
+      },
+      "size_control": {
+        "seven_share_pct_vs_paul_samples": 1.0,
+        "focus_pct_vs_paul_samples": 0.83,
+        "spread_pct_vs_paul_samples": 1.0
+      }
+    },
+    {
+      "unit": "Jude",
+      "value": 0.932,
+      "ci90": [
+        0.816,
+        1.029
+      ],
+      "standing_from_saved_interval": "interval includes baseline",
+      "book_spread_KL": {
+        "value": 0.005,
+        "ci90": [
+          0.004,
+          0.011
+        ]
+      },
+      "size_control": {
+        "seven_share_pct_vs_paul_samples": 0.07,
+        "focus_pct_vs_paul_samples": 0.07,
+        "spread_pct_vs_paul_samples": 0.71
+      }
+    },
+    {
+      "unit": "Hebrews",
+      "value": 0.965,
+      "ci90": [
+        0.939,
+        0.994
+      ],
+      "standing_from_saved_interval": "below baseline",
+      "book_spread_KL": {
+        "value": 0.002,
+        "ci90": [
+          0.001,
+          0.002
+        ]
+      },
+      "size_control": {
+        "seven_share_pct_vs_paul_samples": 0.0,
+        "focus_pct_vs_paul_samples": 0.01,
+        "spread_pct_vs_paul_samples": 0.17
+      }
+    }
+  ],
+  "group_reaggregation": [
+    {
+      "group": "catholic seven",
+      "measure": "seven_share_ratio",
+      "difference_from_rounded_unit_values": 0.07000000000000006,
+      "saved": {
+        "east_minus_paul": 0.07,
+        "p_one_sided": 0.1688
+      }
+    },
+    {
+      "group": "catholic seven",
+      "measure": "focus_KL",
+      "difference_from_rounded_unit_values": 0.001142857142857143,
+      "saved": {
+        "east_minus_paul": 0.001,
+        "p_one_sided": 0.2606
+      }
+    },
+    {
+      "group": "catholic seven",
+      "measure": "book_spread_KL",
+      "difference_from_rounded_unit_values": 0.005714285714285714,
+      "saved": {
+        "east_minus_paul": 0.006,
+        "p_one_sided": 0.0134
+      }
+    },
+    {
+      "group": "catholic seven + Hebrews",
+      "measure": "seven_share_ratio",
+      "difference_from_rounded_unit_values": 0.05423214285714284,
+      "saved": {
+        "east_minus_paul": 0.054,
+        "p_one_sided": 0.2164
+      }
+    },
+    {
+      "group": "catholic seven + Hebrews",
+      "measure": "focus_KL",
+      "difference_from_rounded_unit_values": 0.0006964285714285714,
+      "saved": {
+        "east_minus_paul": 0.001,
+        "p_one_sided": 0.3268
+      }
+    },
+    {
+      "group": "catholic seven + Hebrews",
+      "measure": "book_spread_KL",
+      "difference_from_rounded_unit_values": 0.004857142857142858,
+      "saved": {
+        "east_minus_paul": 0.005,
+        "p_one_sided": 0.0288
+      }
+    }
+  ],
+  "phrase_order": {
+    "calibration": {
+      "PT": {
+        "ranks": {
+          "Ephesus": 1,
+          "Smyrna": 1,
+          "Pergamum": 1,
+          "Thyatira": 5,
+          "Sardis": 4,
+          "Philadelphia": 20,
+          "Laodicea": 9
+        },
+        "hits": 7,
+        "PASS": true
+      },
+      "PP": {
+        "ranks": {
+          "Ephesus": 6,
+          "Smyrna": 1,
+          "Pergamum": 1,
+          "Thyatira": 1,
+          "Sardis": 3,
+          "Philadelphia": 1,
+          "Laodicea": 1
+        },
+        "hits": 7,
+        "PASS": true
+      },
+      "PD": {
+        "own_first": {
+          "Ephesus": true,
+          "Smyrna": true,
+          "Pergamum": true,
+          "Thyatira": true,
+          "Sardis": true,
+          "Philadelphia": true,
+          "Laodicea": false
+        },
+        "hits": 6,
+        "PASS": true,
+        "matrix": {
+          "Ephesus": {
+            "Ephesus": 6,
+            "Smyrna": 31,
+            "Pergamum": 354,
+            "Thyatira": 54,
+            "Sardis": 58,
+            "Philadelphia": 69,
+            "Laodicea": 49
+          },
+          "Smyrna": {
+            "Ephesus": 354,
+            "Smyrna": 1,
+            "Pergamum": 43,
+            "Thyatira": 55,
+            "Sardis": 31,
+            "Philadelphia": 86,
+            "Laodicea": 55
+          },
+          "Pergamum": {
+            "Ephesus": 354,
+            "Smyrna": 354,
+            "Pergamum": 1,
+            "Thyatira": 52,
+            "Sardis": 28,
+            "Philadelphia": 16,
+            "Laodicea": 52
+          },
+          "Thyatira": {
+            "Ephesus": 354,
+            "Smyrna": 354,
+            "Pergamum": 354,
+            "Thyatira": 1,
+            "Sardis": 354,
+            "Philadelphia": 354,
+            "Laodicea": 5
+          },
+          "Sardis": {
+            "Ephesus": 354,
+            "Smyrna": 354,
+            "Pergamum": 27,
+            "Thyatira": 354,
+            "Sardis": 3,
+            "Philadelphia": 25,
+            "Laodicea": 354
+          },
+          "Philadelphia": {
+            "Ephesus": 14,
+            "Smyrna": 92,
+            "Pergamum": 19,
+            "Thyatira": 92,
+            "Sardis": 6,
+            "Philadelphia": 1,
+            "Laodicea": 27
+          },
+          "Laodicea": {
+            "Ephesus": 354,
+            "Smyrna": 354,
+            "Pergamum": 354,
+            "Thyatira": 1,
+            "Sardis": 354,
+            "Philadelphia": 354,
+            "Laodicea": 1
+          }
+        }
+      },
+      "PS": {
+        "best_rank_sardis_or_laodicea": 1,
+        "top5": [
+          "3:3",
+          "22:7",
+          "3:18",
+          "9:20",
+          "22:9"
+        ],
+        "PASS": true
+      }
+    },
+    "outside_letter_candidates": 354,
+    "candidate_count_note": "The producer docstring says 365; its implemented corpus/filter yields 354. This checks the candidate count without replaying the scoring experiment.",
+    "rank_probabilities": {
+      "seals": 0.4767857142857143,
+      "trumpets": 0.01904761904761905,
+      "bowls": 0.14206349206349206
+    },
+    "fisher_from_saved_ranks": {
+      "chi2": 13.305964978062585,
+      "p": 0.03842646800742109
+    },
+    "saved_combined_p": 0.0384,
+    "scope": "Unordered co-occurring content lemmas, pair-rarity weighted, inside Revelation. Internal order evidence, not an epistle-to-church assignment or direction test. Fisher arithmetic is reproduced; an appropriate joint-null calibration under the shared inputs is not independently supplied by this reaggregation."
+  },
+  "frame_enrichment": {
+    "letters": [
+      {
+        "letter": "ROM",
+        "target": "Revelation own frame",
+        "ratio_open_close_over_body": 1.6,
+        "p": 0.0,
+        "empirical_p_display": "0/200 exceedances; not zero probability"
+      },
+      {
+        "letter": "1CO",
+        "target": "Revelation own frame",
+        "ratio_open_close_over_body": 1.369,
+        "p": 0.035,
+        "empirical_p_display": "0.035"
+      },
+      {
+        "letter": "2CO",
+        "target": "Revelation own frame",
+        "ratio_open_close_over_body": 1.346,
+        "p": 0.025,
+        "empirical_p_display": "0.025"
+      },
+      {
+        "letter": "GAL",
+        "target": "Revelation own frame",
+        "ratio_open_close_over_body": 1.053,
+        "p": 0.365,
+        "empirical_p_display": "0.365"
+      },
+      {
+        "letter": "EPH",
+        "target": "Revelation own frame",
+        "ratio_open_close_over_body": 1.283,
+        "p": 0.04,
+        "empirical_p_display": "0.04"
+      },
+      {
+        "letter": "PHP",
+        "target": "Revelation own frame",
+        "ratio_open_close_over_body": 1.412,
+        "p": 0.01,
+        "empirical_p_display": "0.01"
+      },
+      {
+        "letter": "COL",
+        "target": "Revelation own frame",
+        "ratio_open_close_over_body": 1.509,
+        "p": 0.005,
+        "empirical_p_display": "0.005"
+      },
+      {
+        "letter": "1TH",
+        "target": "Revelation own frame",
+        "ratio_open_close_over_body": 1.427,
+        "p": 0.03,
+        "empirical_p_display": "0.03"
+      },
+      {
+        "letter": "2TH",
+        "target": "Revelation own frame",
+        "ratio_open_close_over_body": 0.918,
+        "p": 0.7,
+        "empirical_p_display": "0.7"
+      }
+    ],
+    "above_baseline_p_below_05": [
+      "ROM",
+      "1CO",
+      "2CO",
+      "EPH",
+      "PHP",
+      "COL",
+      "1TH"
+    ],
+    "scope": "Exploratory first/last-seven versus body query using links2 v0.3.1. Seven nominal per-letter results; no family-level significance, raw matrix replay or direction inferred. Saved zero means zero exceedances in 200 shuffles."
+  },
+  "link_instrument": "links2 v0.3.1 declares lemma, root, opposition, field, pair, frames and labelled transforms, span and reciprocity. PHR-SEV-01 is the narrower pair-only test. These are not interchangeable collection kinds.",
+  "web_observations": {
+    "kind": "Authored inspection records of primary institutional pages; these are not full-page snapshots or manuscript collations",
+    "inspected_date": "2026-12-11",
+    "records": [
+      {
+        "id": "trent-order",
+        "url": "https://www.vatican.va/archive/bible/nova_vulgata/documents/nova-vulgata_appendix_decretum-can-script_lt.html",
+        "locator": "Testamenti Novi list and final anathema paragraph",
+        "catholic_author_sequence": [
+          "Peter",
+          "John",
+          "James",
+          "Jude"
+        ],
+        "document_counts": {
+          "Peter": 2,
+          "John": 3,
+          "James": 1,
+          "Jude": 1
+        },
+        "observed": "The official Latin transcription lists this author order. Its final sanction concerns receiving whole books with their parts, and the traditions named in the decree.",
+        "scope": "This inventory comparison does not determine the full rules for approval, printing, translation or liturgical use. The listed order is not silently promoted into a sequence mandate."
+      },
+      {
+        "id": "catechism-order",
+        "url": "https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/article_3/iv_the_canon_of_scripture.index.html",
+        "locator": "Catechism 120, New Testament list",
+        "catholic_author_sequence": [
+          "James",
+          "Peter",
+          "John",
+          "Jude"
+        ],
+        "document_counts": {
+          "James": 1,
+          "Peter": 2,
+          "John": 3,
+          "Jude": 1
+        },
+        "observed": "The official list places James before the Petrine and Johannine letters; Hebrews remains in the preceding Pauline grouping.",
+        "scope": "A different list order with the same members. No conclusion about original composition follows merely from the difference."
+      },
+      {
+        "id": "sinaiticus-catalogue",
+        "url": "https://searcharchives.bl.uk/catalog/040-002169730",
+        "locator": "Add MS 43725, ff 200r–347v; Scope & Content and component folios",
+        "block_sequence": [
+          "Gospels",
+          "Pauline letters including Hebrews",
+          "Acts",
+          "Catholic letters",
+          "Revelation",
+          "Barnabas",
+          "Hermas"
+        ],
+        "hebrews_placement": "after 2 Thessalonians and before the Pastorals",
+        "folio_sections": {
+          "Hebrews": "288v–293v",
+          "Acts": "299r–317r",
+          "James through Revelation": "317v–334r",
+          "Barnabas": "334r–340v",
+          "Hermas": "341r–347v, imperfect"
+        },
+        "observed": "The holding institution's catalogue directly supports this manuscript order and the survival of Barnabas and part of Hermas. Paul precedes Acts and the catholic letters here.",
+        "scope": "Catalogue inspection, not autopsy or folio-image collation. Inclusion is not proof that every occupant had the same standing. This codex prevents a universal claim that all great Greek codices put the east before Paul."
+      },
+      {
+        "id": "luther-1522-catalogue",
+        "url": "https://dia.pitts.emory.edu/image_details.cfm?ID=6587",
+        "locator": "Pitts Digital Image Archive 6587, table of contents of the September Testament",
+        "unnumbered_terminal_books": [
+          "Hebrews",
+          "James",
+          "Jude",
+          "Revelation"
+        ],
+        "observed": "Pitts identifies these four books as the unnumbered terminal group of the 1522 contents page.",
+        "scope": "Institutional catalogue description inspected. Its linked PDF did not fetch and the facsimile was not independently read here. The record supports placement, not the precise wording of Luther's preface or a motive inferred from the present model."
+      }
+    ]
+  },
+  "local_input_files": [
+    {
+      "file": "web-observations.json",
+      "sha256": "354d5eded2e5c3ee56de851ab90873b53c7785f4fa99810844c17fc4bcf597b7"
+    }
+  ],
+  "review_findings": [
+    {
+      "target": "9.8",
+      "finding": "The saved seven-share result differentiates the east: only 1–3 John have intervals wholly above baseline. This corrects a universal enrichment report without negating their positive relations or the distinct whole-book spread comparison."
+    },
+    {
+      "target": "10.6",
+      "finding": "The portent constellation, identification of the oracle with Revelation, textual direction, date of composition and identity of Josephus with the seer are separate inferential edges. Portents §7 explicitly defers the latter bridges; Josephus Thesis argues a larger conjunction."
+    },
+    {
+      "target": "10.7",
+      "finding": "Dionysius at HE 7.25.4–7 declines to reject what he does not understand and affirms an inspired John, while disputing identification with the apostle. Author differentiation is not itself book rejection."
+    },
+    {
+      "target": "10.12",
+      "finding": "Sinaiticus places Paul before Acts and the catholic letters. It supplies further variation, not support for an unqualified assertion that every great Greek codex puts the east before Paul."
+    },
+    {
+      "target": "8.3 / 8.5",
+      "finding": "Generation of a new text from a declared grammar is an operative production, not evidence that its output once existed. Canon boundaries can constrain that operation without each boundary judgment independently proving a coordinated intention to stop it."
+    }
+  ]
+}

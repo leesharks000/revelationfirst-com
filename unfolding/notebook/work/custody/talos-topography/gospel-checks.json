@@ -1,0 +1,1219 @@
+{
+  "kind": "primary witness census plus authored relational descriptions and finite construction; not an all-links mapping test",
+  "query_scope": "Complete pinned MACULA/Nestle 1904 annotation file, including any separately numbered alternate-ending units. Verses are units only for the expressly stated occurrence/co-occurrence queries; no mapping unit boundary is imposed.",
+  "collected_link_kinds": [
+    "same annotated lemma",
+    "specified lemma co-occurrence",
+    "retained source word order",
+    "manually located narrative roles and transforms",
+    "declared geometric relation"
+  ],
+  "not_computed": [
+    "semantic-domain search",
+    "root/opposition discovery",
+    "exhaustive relational mapping",
+    "dependence direction",
+    "independent recovery of Gospel assignments"
+  ],
+  "lemma_occurrences": {
+    "πιστικός": [
+      {
+        "ref": "MRK 14:3!20",
+        "form": "πιστικῆς",
+        "lemma": "πιστικός",
+        "physical_line": 27433
+      },
+      {
+        "ref": "JHN 12:3!8",
+        "form": "πιστικῆς",
+        "lemma": "πιστικός",
+        "physical_line": 58256
+      }
+    ],
+    "Μάρθα": [
+      {
+        "ref": "LUK 10:38!15",
+        "form": "Μάρθα",
+        "lemma": "Μάρθα",
+        "physical_line": 38465
+      },
+      {
+        "ref": "LUK 10:40!3",
+        "form": "Μάρθα",
+        "lemma": "Μάρθα",
+        "physical_line": 38491
+      },
+      {
+        "ref": "LUK 10:41!7",
+        "form": "Μάρθα",
+        "lemma": "Μάρθα",
+        "physical_line": 38523
+      },
+      {
+        "ref": "LUK 10:41!8",
+        "form": "Μάρθα",
+        "lemma": "Μάρθα",
+        "physical_line": 38524
+      },
+      {
+        "ref": "JHN 11:1!13",
+        "form": "Μάρθας",
+        "lemma": "Μάρθα",
+        "physical_line": 57281
+      },
+      {
+        "ref": "JHN 11:5!6",
+        "form": "Μάρθαν",
+        "lemma": "Μάρθα",
+        "physical_line": 57349
+      },
+      {
+        "ref": "JHN 11:19!9",
+        "form": "Μάρθαν",
+        "lemma": "Μάρθα",
+        "physical_line": 57548
+      },
+      {
+        "ref": "JHN 11:20!3",
+        "form": "Μάρθα",
+        "lemma": "Μάρθα",
+        "physical_line": 57559
+      },
+      {
+        "ref": "JHN 11:21!4",
+        "form": "Μάρθα",
+        "lemma": "Μάρθα",
+        "physical_line": 57576
+      },
+      {
+        "ref": "JHN 11:24!4",
+        "form": "Μάρθα",
+        "lemma": "Μάρθα",
+        "physical_line": 57613
+      },
+      {
+        "ref": "JHN 11:30!19",
+        "form": "Μάρθα",
+        "lemma": "Μάρθα",
+        "physical_line": 57724
+      },
+      {
+        "ref": "JHN 11:39!13",
+        "form": "Μάρθα",
+        "lemma": "Μάρθα",
+        "physical_line": 57874
+      },
+      {
+        "ref": "JHN 12:2!8",
+        "form": "Μάρθα",
+        "lemma": "Μάρθα",
+        "physical_line": 58237
+      }
+    ],
+    "ἐκμάσσω": [
+      {
+        "ref": "LUK 7:38!22",
+        "form": "ἐξέμασσεν",
+        "lemma": "ἐκμάσσω",
+        "physical_line": 35320
+      },
+      {
+        "ref": "LUK 7:44!36",
+        "form": "ἐξέμαξεν",
+        "lemma": "ἐκμάσσω",
+        "physical_line": 35451
+      },
+      {
+        "ref": "JHN 11:2!10",
+        "form": "ἐκμάξασα",
+        "lemma": "ἐκμάσσω",
+        "physical_line": 57294
+      },
+      {
+        "ref": "JHN 12:3!16",
+        "form": "ἐξέμαξεν",
+        "lemma": "ἐκμάσσω",
+        "physical_line": 58264
+      },
+      {
+        "ref": "JHN 13:5!15",
+        "form": "ἐκμάσσειν",
+        "lemma": "ἐκμάσσω",
+        "physical_line": 59198
+      }
+    ],
+    "θρίξ": [
+      {
+        "ref": "MAT 3:4!10",
+        "form": "τριχῶν",
+        "lemma": "θρίξ",
+        "physical_line": 951
+      },
+      {
+        "ref": "MAT 5:36!11",
+        "form": "τρίχα",
+        "lemma": "θρίξ",
+        "physical_line": 2288
+      },
+      {
+        "ref": "MAT 10:30!5",
+        "form": "τρίχες",
+        "lemma": "θρίξ",
+        "physical_line": 5383
+      },
+      {
+        "ref": "MRK 1:6!6",
+        "form": "τρίχας",
+        "lemma": "θρίξ",
+        "physical_line": 18384
+      },
+      {
+        "ref": "LUK 7:38!18",
+        "form": "θριξὶν",
+        "lemma": "θρίξ",
+        "physical_line": 35316
+      },
+      {
+        "ref": "LUK 7:44!34",
+        "form": "θριξὶν",
+        "lemma": "θρίξ",
+        "physical_line": 35449
+      },
+      {
+        "ref": "LUK 12:7!4",
+        "form": "τρίχες",
+        "lemma": "θρίξ",
+        "physical_line": 39651
+      },
+      {
+        "ref": "LUK 21:18!2",
+        "form": "θρὶξ",
+        "lemma": "θρίξ",
+        "physical_line": 45957
+      },
+      {
+        "ref": "JHN 11:2!15",
+        "form": "θριξὶν",
+        "lemma": "θρίξ",
+        "physical_line": 57299
+      },
+      {
+        "ref": "JHN 12:3!18",
+        "form": "θριξὶν",
+        "lemma": "θρίξ",
+        "physical_line": 58266
+      },
+      {
+        "ref": "ACT 27:34!16",
+        "form": "θρὶξ",
+        "lemma": "θρίξ",
+        "physical_line": 82295
+      },
+      {
+        "ref": "1PE 3:3!7",
+        "form": "τριχῶν",
+        "lemma": "θρίξ",
+        "physical_line": 122948
+      },
+      {
+        "ref": "REV 1:14!7",
+        "form": "τρίχες",
+        "lemma": "θρίξ",
+        "physical_line": 128258
+      },
+      {
+        "ref": "REV 9:8!3",
+        "form": "τρίχας",
+        "lemma": "θρίξ",
+        "physical_line": 131505
+      },
+      {
+        "ref": "REV 9:8!5",
+        "form": "τρίχας",
+        "lemma": "θρίξ",
+        "physical_line": 131507
+      }
+    ],
+    "βορρᾶς": [
+      {
+        "ref": "LUK 13:29!9",
+        "form": "βορρᾶ",
+        "lemma": "βορρᾶς",
+        "physical_line": 41099
+      },
+      {
+        "ref": "REV 21:13!7",
+        "form": "βορρᾶ",
+        "lemma": "βορρᾶς",
+        "physical_line": 137028
+      }
+    ],
+    "νότος": [
+      {
+        "ref": "MAT 12:42!2",
+        "form": "νότου",
+        "lemma": "νότος",
+        "physical_line": 6799
+      },
+      {
+        "ref": "LUK 11:31!2",
+        "form": "νότου",
+        "lemma": "νότος",
+        "physical_line": 39084
+      },
+      {
+        "ref": "LUK 12:55!3",
+        "form": "νότον",
+        "lemma": "νότος",
+        "physical_line": 40484
+      },
+      {
+        "ref": "LUK 13:29!11",
+        "form": "νότου",
+        "lemma": "νότος",
+        "physical_line": 41101
+      },
+      {
+        "ref": "ACT 27:13!3",
+        "form": "νότου",
+        "lemma": "νότος",
+        "physical_line": 81950
+      },
+      {
+        "ref": "ACT 28:13!11",
+        "form": "νότου",
+        "lemma": "νότος",
+        "physical_line": 82701
+      },
+      {
+        "ref": "REV 21:13!12",
+        "form": "νότου",
+        "lemma": "νότος",
+        "physical_line": 137033
+      }
+    ],
+    "ἀνατολή": [
+      {
+        "ref": "MAT 2:1!17",
+        "form": "ἀνατολῶν",
+        "lemma": "ἀνατολή",
+        "physical_line": 454
+      },
+      {
+        "ref": "MAT 2:2!16",
+        "form": "ἀνατολῇ",
+        "lemma": "ἀνατολή",
+        "physical_line": 473
+      },
+      {
+        "ref": "MAT 2:9!15",
+        "form": "ἀνατολῇ",
+        "lemma": "ἀνατολή",
+        "physical_line": 593
+      },
+      {
+        "ref": "MAT 8:11!7",
+        "form": "ἀνατολῶν",
+        "lemma": "ἀνατολή",
+        "physical_line": 3811
+      },
+      {
+        "ref": "MAT 24:27!7",
+        "form": "ἀνατολῶν",
+        "lemma": "ἀνατολή",
+        "physical_line": 14541
+      },
+      {
+        "ref": "MRK 16:99!19",
+        "form": "ἀνατολῆς",
+        "lemma": "ἀνατολή",
+        "physical_line": 29563
+      },
+      {
+        "ref": "LUK 1:78!10",
+        "form": "ἀνατολὴ",
+        "lemma": "ἀνατολή",
+        "physical_line": 30725
+      },
+      {
+        "ref": "LUK 13:29!4",
+        "form": "ἀνατολῶν",
+        "lemma": "ἀνατολή",
+        "physical_line": 41094
+      },
+      {
+        "ref": "REV 7:2!7",
+        "form": "ἀνατολῆς",
+        "lemma": "ἀνατολή",
+        "physical_line": 130651
+      },
+      {
+        "ref": "REV 16:12!27",
+        "form": "ἀνατολῆς",
+        "lemma": "ἀνατολή",
+        "physical_line": 134527
+      },
+      {
+        "ref": "REV 21:13!2",
+        "form": "ἀνατολῆς",
+        "lemma": "ἀνατολή",
+        "physical_line": 137023
+      }
+    ],
+    "δυσμή": [
+      {
+        "ref": "MAT 8:11!9",
+        "form": "δυσμῶν",
+        "lemma": "δυσμή",
+        "physical_line": 3813
+      },
+      {
+        "ref": "MAT 24:27!11",
+        "form": "δυσμῶν",
+        "lemma": "δυσμή",
+        "physical_line": 14545
+      },
+      {
+        "ref": "LUK 12:54!11",
+        "form": "δυσμῶν",
+        "lemma": "δυσμή",
+        "physical_line": 40473
+      },
+      {
+        "ref": "LUK 13:29!6",
+        "form": "δυσμῶν",
+        "lemma": "δυσμή",
+        "physical_line": 41096
+      },
+      {
+        "ref": "REV 21:13!17",
+        "form": "δυσμῶν",
+        "lemma": "δυσμή",
+        "physical_line": 137038
+      }
+    ],
+    "Κηφᾶς": [
+      {
+        "ref": "JHN 1:42!19",
+        "form": "Κηφᾶς",
+        "lemma": "Κηφᾶς",
+        "physical_line": 49690
+      },
+      {
+        "ref": "1CO 1:12!17",
+        "form": "Κηφᾶ",
+        "lemma": "Κηφᾶς",
+        "physical_line": 90374
+      },
+      {
+        "ref": "1CO 3:22!6",
+        "form": "Κηφᾶς",
+        "lemma": "Κηφᾶς",
+        "physical_line": 91275
+      },
+      {
+        "ref": "1CO 9:5!19",
+        "form": "Κηφᾶς",
+        "lemma": "Κηφᾶς",
+        "physical_line": 93178
+      },
+      {
+        "ref": "1CO 15:5!4",
+        "form": "Κηφᾷ",
+        "lemma": "Κηφᾶς",
+        "physical_line": 95888
+      },
+      {
+        "ref": "GAL 1:18!9",
+        "form": "Κηφᾶν",
+        "lemma": "Κηφᾶς",
+        "physical_line": 101746
+      },
+      {
+        "ref": "GAL 2:9!10",
+        "form": "Κηφᾶς",
+        "lemma": "Κηφᾶς",
+        "physical_line": 101964
+      },
+      {
+        "ref": "GAL 2:11!4",
+        "form": "Κηφᾶς",
+        "lemma": "Κηφᾶς",
+        "physical_line": 102001
+      },
+      {
+        "ref": "GAL 2:14!14",
+        "form": "Κηφᾷ",
+        "lemma": "Κηφᾶς",
+        "physical_line": 102060
+      }
+    ],
+    "διασπορά": [
+      {
+        "ref": "JHN 7:35!19",
+        "form": "Διασπορὰν",
+        "lemma": "διασπορά",
+        "physical_line": 54514
+      },
+      {
+        "ref": "JAS 1:1!14",
+        "form": "Διασπορᾷ",
+        "lemma": "διασπορά",
+        "physical_line": 120392
+      },
+      {
+        "ref": "1PE 1:1!7",
+        "form": "Διασπορᾶς",
+        "lemma": "διασπορά",
+        "physical_line": 122124
+      }
+    ]
+  },
+  "all_four_compass_verses": [
+    {
+      "ref": "LUK 13:29",
+      "text": "καὶ ἥξουσιν ἀπὸ ἀνατολῶν καὶ δυσμῶν καὶ ἀπὸ βορρᾶ καὶ νότου,καὶ ἀνακλιθήσονται ἐν τῇ βασιλείᾳ τοῦ Θεοῦ.",
+      "line_start": 41091,
+      "line_end": 41108
+    },
+    {
+      "ref": "REV 21:13",
+      "text": "ἀπὸ ἀνατολῆς πυλῶνες τρεῖς,καὶ ἀπὸ βορρᾶ πυλῶνες τρεῖς,καὶ ἀπὸ νότου πυλῶνες τρεῖς,καὶ ἀπὸ δυσμῶν πυλῶνες τρεῖς.",
+      "line_start": 137022,
+      "line_end": 137040
+    }
+  ],
+  "three_hundred_denarii": [
+    {
+      "ref": "MRK 14:5",
+      "text": "ἠδύνατο γὰρ τοῦτο τὸ μύρον πραθῆναι ἐπάνω δηναρίων τριακοσίων καὶ δοθῆναι τοῖς πτωχοῖς·καὶ ἐνεβριμῶντο αὐτῇ.",
+      "line_start": 27456,
+      "line_end": 27471
+    },
+    {
+      "ref": "JHN 12:5",
+      "text": "Διὰ τί τοῦτο τὸ μύρον οὐκ ἐπράθη τριακοσίων δηναρίων καὶ ἐδόθη πτωχοῖς;",
+      "line_start": 58293,
+      "line_end": 58304
+    }
+  ],
+  "price_word_order": {
+    "MRK 14:5": [
+      "δηναριον",
+      "τριακοσιοι"
+    ],
+    "JHN 12:5": [
+      "τριακοσιοι",
+      "δηναριον"
+    ]
+  },
+  "wipe_with_hair": [
+    {
+      "ref": "LUK 7:38",
+      "text": "καὶ στᾶσα ὀπίσω παρὰ τοὺς πόδας αὐτοῦ κλαίουσα,τοῖς δάκρυσιν ἤρξατο βρέχειν τοὺς πόδας αὐτοῦ,καὶ ταῖς θριξὶν τῆς κεφαλῆς αὐτῆς ἐξέμασσεν,καὶ κατεφίλει τοὺς πόδας αὐτοῦ καὶ ἤλειφεν τῷ μύρῳ.",
+      "line_start": 35299,
+      "line_end": 35329
+    },
+    {
+      "ref": "LUK 7:44",
+      "text": "καὶ στραφεὶς πρὸς τὴν γυναῖκα τῷ Σίμωνι ἔφη Βλέπεις ταύτην τὴν γυναῖκα;εἰσῆλθόν σου εἰς τὴν οἰκίαν,ὕδωρ μοι ἐπὶ πόδας οὐκ ἔδωκας·αὕτη δὲ τοῖς δάκρυσιν ἔβρεξέν μου τοὺς πόδας καὶ ταῖς θριξὶν αὐτῆς ἐξέμαξεν.",
+      "line_start": 35416,
+      "line_end": 35451
+    },
+    {
+      "ref": "JHN 11:2",
+      "text": "ἦν δὲ Μαριὰμ ἡ ἀλείψασα τὸν Κύριον μύρῳ καὶ ἐκμάξασα τοὺς πόδας αὐτοῦ ταῖς θριξὶν αὐτῆς,ἧς ὁ ἀδελφὸς Λάζαρος ἠσθένει.",
+      "line_start": 57285,
+      "line_end": 57305
+    },
+    {
+      "ref": "JHN 12:3",
+      "text": "ἡ οὖν Μαριὰμ λαβοῦσα λίτραν μύρου νάρδου πιστικῆς πολυτίμου ἤλειψεν τοὺς πόδας τοῦ Ἰησοῦ καὶ ἐξέμαξεν ταῖς θριξὶν αὐτῆς τοὺς πόδας αὐτοῦ·ἡ δὲ οἰκία ἐπληρώθη ἐκ τῆς ὀσμῆς τοῦ μύρου.",
+      "line_start": 58249,
+      "line_end": 58279
+    }
+  ],
+  "verses": {
+    "REV 4:6": {
+      "ref": "REV 4:6",
+      "text": "καὶ ἐνώπιον τοῦ θρόνου ὡς θάλασσα ὑαλίνη ὁμοία κρυστάλλῳ·καὶ ἐν μέσῳ τοῦ θρόνου καὶ κύκλῳ τοῦ θρόνου τέσσερα ζῷα γέμοντα ὀφθαλμῶν ἔμπροσθεν καὶ ὄπισθεν.",
+      "line_start": 129680,
+      "line_end": 129704
+    },
+    "REV 4:7": {
+      "ref": "REV 4:7",
+      "text": "καὶ τὸ ζῷον τὸ πρῶτον ὅμοιον λέοντι,καὶ τὸ δεύτερον ζῷον ὅμοιον μόσχῳ,καὶ τὸ τρίτον ζῷον ἔχων τὸ πρόσωπον ὡς ἀνθρώπου,καὶ τὸ τέταρτον ζῷον ὅμοιον ἀετῷ πετομένῳ.",
+      "line_start": 129705,
+      "line_end": 129733
+    },
+    "REV 5:5": {
+      "ref": "REV 5:5",
+      "text": "καὶ εἷς ἐκ τῶν πρεσβυτέρων λέγει μοι Μὴ κλαῖε·ἰδοὺ ἐνίκησεν ὁ Λέων ὁ ἐκ τῆς φυλῆς Ἰούδα,ἡ Ῥίζα Δαυείδ,ἀνοῖξαι τὸ βιβλίον καὶ τὰς ἑπτὰ σφραγῖδας αὐτοῦ.",
+      "line_start": 129925,
+      "line_end": 129953
+    },
+    "REV 7:1": {
+      "ref": "REV 7:1",
+      "text": "Μετὰ τοῦτο εἶδον τέσσαρας ἀγγέλους ἑστῶτας ἐπὶ τὰς τέσσαρας γωνίας τῆς γῆς,κρατοῦντας τοὺς τέσσαρας ἀνέμους τῆς γῆς,ἵνα μὴ πνέῃ ἄνεμος ἐπὶ τῆς γῆς μήτε ἐπὶ τῆς θαλάσσης μήτε ἐπὶ πᾶν δένδρον.",
+      "line_start": 130612,
+      "line_end": 130644
+    },
+    "REV 7:5": {
+      "ref": "REV 7:5",
+      "text": "ἐκ φυλῆς Ἰούδα δώδεκα χιλιάδες ἐσφραγισμένοι,ἐκ φυλῆς Ῥουβὴν δώδεκα χιλιάδες,ἐκ φυλῆς Γὰδ δώδεκα χιλιάδες,",
+      "line_start": 130711,
+      "line_end": 130726
+    },
+    "REV 7:6": {
+      "ref": "REV 7:6",
+      "text": "ἐκ φυλῆς Ἀσὴρ δώδεκα χιλιάδες,ἐκ φυλῆς Νεφθαλεὶμ δώδεκα χιλιάδες,ἐκ φυλῆς Μανασσῆ δώδεκα χιλιάδες,",
+      "line_start": 130727,
+      "line_end": 130741
+    },
+    "REV 7:7": {
+      "ref": "REV 7:7",
+      "text": "ἐκ φυλῆς Συμεὼν δώδεκα χιλιάδες,ἐκ φυλῆς Λευεὶ δώδεκα χιλιάδες,ἐκ φυλῆς Ἰσσαχὰρ δώδεκα χιλιάδες,",
+      "line_start": 130742,
+      "line_end": 130756
+    },
+    "REV 7:8": {
+      "ref": "REV 7:8",
+      "text": "ἐκ φυλῆς Ζαβουλὼν δώδεκα χιλιάδες,ἐκ φυλῆς Ἰωσὴφ δώδεκα χιλιάδες,ἐκ φυλῆς Βενιαμεὶν δώδεκα χιλιάδες ἐσφραγισμένοι.",
+      "line_start": 130757,
+      "line_end": 130772
+    },
+    "REV 21:12": {
+      "ref": "REV 21:12",
+      "text": "ἔχουσα τεῖχος μέγα καὶ ὑψηλόν,ἔχουσα πυλῶνας δώδεκα,καὶ ἐπὶ τοῖς πυλῶσιν ἀγγέλους δώδεκα,καὶ ὀνόματα ἐπιγεγραμμένα,ἅ ἐστιν τῶν δώδεκα φυλῶν υἱῶν Ἰσραήλ.",
+      "line_start": 136998,
+      "line_end": 137021
+    },
+    "REV 21:13": {
+      "ref": "REV 21:13",
+      "text": "ἀπὸ ἀνατολῆς πυλῶνες τρεῖς,καὶ ἀπὸ βορρᾶ πυλῶνες τρεῖς,καὶ ἀπὸ νότου πυλῶνες τρεῖς,καὶ ἀπὸ δυσμῶν πυλῶνες τρεῖς.",
+      "line_start": 137022,
+      "line_end": 137040
+    },
+    "REV 21:14": {
+      "ref": "REV 21:14",
+      "text": "καὶ τὸ τεῖχος τῆς πόλεως ἔχων θεμελίους δώδεκα,καὶ ἐπ’αὐτῶν δώδεκα ὀνόματα τῶν δώδεκα ἀποστόλων τοῦ Ἀρνίου.",
+      "line_start": 137041,
+      "line_end": 137058
+    },
+    "REV 21:16": {
+      "ref": "REV 21:16",
+      "text": "καὶ ἡ πόλις τετράγωνος κεῖται,καὶ τὸ μῆκος αὐτῆς ὅσον τὸ πλάτος.καὶ ἐμέτρησεν τὴν πόλιν τῷ καλάμῳ ἐπὶ σταδίων δώδεκα χιλιάδων·τὸ μῆκος καὶ τὸ πλάτος καὶ τὸ ὕψος αὐτῆς ἴσα ἐστίν.",
+      "line_start": 137080,
+      "line_end": 137112
+    },
+    "GAL 2:7": {
+      "ref": "GAL 2:7",
+      "text": "ἀλλὰ τοὐναντίον ἰδόντες ὅτι πεπίστευμαι τὸ εὐαγγέλιον τῆς ἀκροβυστίας καθὼς Πέτρος τῆς περιτομῆς,",
+      "line_start": 101928,
+      "line_end": 101940
+    },
+    "GAL 2:8": {
+      "ref": "GAL 2:8",
+      "text": "ὁ γὰρ ἐνεργήσας Πέτρῳ εἰς ἀποστολὴν τῆς περιτομῆς ἐνήργησεν καὶ ἐμοὶ εἰς τὰ ἔθνη,",
+      "line_start": 101941,
+      "line_end": 101954
+    },
+    "GAL 2:9": {
+      "ref": "GAL 2:9",
+      "text": "καὶ γνόντες τὴν χάριν τὴν δοθεῖσάν μοι,Ἰάκωβος καὶ Κηφᾶς καὶ Ἰωάνης,οἱ δοκοῦντες στῦλοι εἶναι,δεξιὰς ἔδωκαν ἐμοὶ καὶ Βαρνάβα κοινωνίας,ἵνα ἡμεῖς εἰς τὰ ἔθνη,αὐτοὶ δὲ εἰς τὴν περιτομήν·",
+      "line_start": 101955,
+      "line_end": 101986
+    },
+    "PHM 1:24": {
+      "ref": "PHM 1:24",
+      "text": "Μᾶρκος,Ἀρίσταρχος,Δημᾶς,Λουκᾶς,οἱ συνεργοί μου.",
+      "line_start": 115407,
+      "line_end": 115413
+    },
+    "2TI 4:11": {
+      "ref": "2TI 4:11",
+      "text": "Λουκᾶς ἐστιν μόνος μετ’ἐμοῦ.Μᾶρκον ἀναλαβὼν ἄγε μετὰ σεαυτοῦ·ἔστιν γάρ μοι εὔχρηστος εἰς διακονίαν.",
+      "line_start": 114260,
+      "line_end": 114275
+    },
+    "COL 4:10": {
+      "ref": "COL 4:10",
+      "text": "Ἀσπάζεται ὑμᾶς Ἀρίσταρχος ὁ συναιχμάλωτός μου,καὶ Μᾶρκος ὁ ἀνεψιὸς Βαρνάβα,περὶ οὗ ἐλάβετε ἐντολάς,ἐὰν ἔλθῃ πρὸς ὑμᾶς,δέξασθε αὐτόν,",
+      "line_start": 109154,
+      "line_end": 109174
+    },
+    "1PE 5:13": {
+      "ref": "1PE 5:13",
+      "text": "Ἀσπάζεται ὑμᾶς ἡ ἐν Βαβυλῶνι συνεκλεκτὴ καὶ Μάρκος ὁ υἱός μου.",
+      "line_start": 123772,
+      "line_end": 123782
+    },
+    "MAT 2:1": {
+      "ref": "MAT 2:1",
+      "text": "Τοῦ δὲ Ἰησοῦ γεννηθέντος ἐν Βηθλέεμ τῆς Ἰουδαίας ἐν ἡμέραις Ἠρῴδου τοῦ βασιλέως,ἰδοὺ μάγοι ἀπὸ ἀνατολῶν παρεγένοντο εἰς Ἱεροσόλυμα",
+      "line_start": 438,
+      "line_end": 457
+    },
+    "MAT 12:42": {
+      "ref": "MAT 12:42",
+      "text": "βασίλισσα νότου ἐγερθήσεται ἐν τῇ κρίσει μετὰ τῆς γενεᾶς ταύτης καὶ κατακρινεῖ αὐτήν·ὅτι ἦλθεν ἐκ τῶν περάτων τῆς γῆς ἀκοῦσαι τὴν σοφίαν Σολομῶνος,καὶ ἰδοὺ πλεῖον Σολομῶνος ὧδε.",
+      "line_start": 6798,
+      "line_end": 6826
+    },
+    "LUK 13:29": {
+      "ref": "LUK 13:29",
+      "text": "καὶ ἥξουσιν ἀπὸ ἀνατολῶν καὶ δυσμῶν καὶ ἀπὸ βορρᾶ καὶ νότου,καὶ ἀνακλιθήσονται ἐν τῇ βασιλείᾳ τοῦ Θεοῦ.",
+      "line_start": 41091,
+      "line_end": 41108
+    },
+    "JHN 1:42": {
+      "ref": "JHN 1:42",
+      "text": "ἤγαγεν αὐτὸν πρὸς τὸν Ἰησοῦν.ἐμβλέψας αὐτῷ ὁ Ἰησοῦς εἶπεν Σὺ εἶ Σίμων ὁ υἱὸς Ἰωάνου,σὺ κληθήσῃ Κηφᾶς ὃ ἑρμηνεύεται Πέτρος.",
+      "line_start": 49672,
+      "line_end": 49693
+    },
+    "JHN 7:35": {
+      "ref": "JHN 7:35",
+      "text": "εἶπον οὖν οἱ Ἰουδαῖοι πρὸς ἑαυτούς Ποῦ οὗτος μέλλει πορεύεσθαι,ὅτι ἡμεῖς οὐχ εὑρήσομεν αὐτόν;μὴ εἰς τὴν Διασπορὰν τῶν Ἑλλήνων μέλλει πορεύεσθαι καὶ διδάσκειν τοὺς Ἕλληνας;",
+      "line_start": 54496,
+      "line_end": 54522
+    },
+    "MRK 1:1": {
+      "ref": "MRK 1:1",
+      "text": "Ἀρχὴ τοῦ εὐαγγελίου Ἰησοῦ Χριστοῦ Υἱοῦ Θεοῦ.",
+      "line_start": 18301,
+      "line_end": 18307
+    },
+    "JHN 1:1": {
+      "ref": "JHN 1:1",
+      "text": "Ἐν ἀρχῇ ἦν ὁ Λόγος,καὶ ὁ Λόγος ἦν πρὸς τὸν Θεόν,καὶ Θεὸς ἦν ὁ Λόγος.",
+      "line_start": 49034,
+      "line_end": 49050
+    },
+    "MAT 1:1": {
+      "ref": "MAT 1:1",
+      "text": "Βίβλος γενέσεως Ἰησοῦ Χριστοῦ υἱοῦ Δαυεὶδ υἱοῦ Ἀβραάμ.",
+      "line_start": 2,
+      "line_end": 9
+    },
+    "MAT 1:2": {
+      "ref": "MAT 1:2",
+      "text": "Ἀβραὰμ ἐγέννησεν τὸν Ἰσαάκ,Ἰσαὰκ δὲ ἐγέννησεν τὸν Ἰακώβ,Ἰακὼβ δὲ ἐγέννησεν τὸν Ἰούδαν καὶ τοὺς ἀδελφοὺς αὐτοῦ,",
+      "line_start": 10,
+      "line_end": 27
+    },
+    "MAT 1:6": {
+      "ref": "MAT 1:6",
+      "text": "Ἰεσσαὶ δὲ ἐγέννησεν τὸν Δαυεὶδ τὸν βασιλέα.Δαυεὶδ δὲ ἐγέννησεν τὸν Σολομῶνα ἐκ τῆς τοῦ Οὐρίου,",
+      "line_start": 85,
+      "line_end": 100
+    },
+    "LUK 3:23": {
+      "ref": "LUK 3:23",
+      "text": "Καὶ αὐτὸς ἦν Ἰησοῦς ἀρχόμενος ὡσεὶ ἐτῶν τριάκοντα,ὢν υἱός,ὡς ἐνομίζετο,Ἰωσὴφ,τοῦ Ἠλεὶ",
+      "line_start": 32034,
+      "line_end": 32048
+    },
+    "LUK 3:31": {
+      "ref": "LUK 3:31",
+      "text": "τοῦ Μελεὰ τοῦ Μεννὰ τοῦ Ματταθὰ τοῦ Ναθὰμ τοῦ Δαυεὶδ",
+      "line_start": 32119,
+      "line_end": 32128
+    },
+    "LUK 3:38": {
+      "ref": "LUK 3:38",
+      "text": "τοῦ Ἐνὼς τοῦ Σὴθ τοῦ Ἀδὰμ τοῦ Θεοῦ.",
+      "line_start": 32191,
+      "line_end": 32198
+    },
+    "MRK 14:3": {
+      "ref": "MRK 14:3",
+      "text": "Καὶ ὄντος αὐτοῦ ἐν Βηθανίᾳ ἐν τῇ οἰκίᾳ Σίμωνος τοῦ λεπροῦ,κατακειμένου αὐτοῦ ἦλθεν γυνὴ ἔχουσα ἀλάβαστρον μύρου νάρδου πιστικῆς πολυτελοῦς·συντρίψασα τὴν ἀλάβαστρον κατέχεεν αὐτοῦ τῆς κεφαλῆς.",
+      "line_start": 27414,
+      "line_end": 27441
+    },
+    "MRK 14:5": {
+      "ref": "MRK 14:5",
+      "text": "ἠδύνατο γὰρ τοῦτο τὸ μύρον πραθῆναι ἐπάνω δηναρίων τριακοσίων καὶ δοθῆναι τοῖς πτωχοῖς·καὶ ἐνεβριμῶντο αὐτῇ.",
+      "line_start": 27456,
+      "line_end": 27471
+    },
+    "MRK 14:8": {
+      "ref": "MRK 14:8",
+      "text": "ὃ ἔσχεν ἐποίησεν·προέλαβεν μυρίσαι τὸ σῶμά μου εἰς τὸν ἐνταφιασμόν.",
+      "line_start": 27506,
+      "line_end": 27516
+    },
+    "JHN 12:1": {
+      "ref": "JHN 12:1",
+      "text": "Ὁ οὖν Ἰησοῦς πρὸ ἓξ ἡμερῶν τοῦ πάσχα ἦλθεν εἰς Βηθανίαν,ὅπου ἦν Λάζαρος,ὃν ἤγειρεν ἐκ νεκρῶν Ἰησοῦς.",
+      "line_start": 58211,
+      "line_end": 58229
+    },
+    "JHN 12:2": {
+      "ref": "JHN 12:2",
+      "text": "ἐποίησαν οὖν αὐτῷ δεῖπνον ἐκεῖ,καὶ ἡ Μάρθα διηκόνει,ὁ δὲ Λάζαρος εἷς ἦν ἐκ τῶν ἀνακειμένων σὺν αὐτῷ·",
+      "line_start": 58230,
+      "line_end": 58248
+    },
+    "JHN 12:3": {
+      "ref": "JHN 12:3",
+      "text": "ἡ οὖν Μαριὰμ λαβοῦσα λίτραν μύρου νάρδου πιστικῆς πολυτίμου ἤλειψεν τοὺς πόδας τοῦ Ἰησοῦ καὶ ἐξέμαξεν ταῖς θριξὶν αὐτῆς τοὺς πόδας αὐτοῦ·ἡ δὲ οἰκία ἐπληρώθη ἐκ τῆς ὀσμῆς τοῦ μύρου.",
+      "line_start": 58249,
+      "line_end": 58279
+    },
+    "JHN 12:5": {
+      "ref": "JHN 12:5",
+      "text": "Διὰ τί τοῦτο τὸ μύρον οὐκ ἐπράθη τριακοσίων δηναρίων καὶ ἐδόθη πτωχοῖς;",
+      "line_start": 58293,
+      "line_end": 58304
+    },
+    "JHN 12:7": {
+      "ref": "JHN 12:7",
+      "text": "εἶπεν οὖν ὁ Ἰησοῦς Ἄφες αὐτήν,ἵνα εἰς τὴν ἡμέραν τοῦ ἐνταφιασμοῦ μου τηρήσῃ αὐτό·",
+      "line_start": 58326,
+      "line_end": 58340
+    },
+    "LUK 7:37": {
+      "ref": "LUK 7:37",
+      "text": "καὶ ἰδοὺ γυνὴ ἥτις ἦν ἐν τῇ πόλει ἁμαρτωλός,καὶ ἐπιγνοῦσα ὅτι κατάκειται ἐν τῇ οἰκίᾳ τοῦ Φαρισαίου,κομίσασα ἀλάβαστρον μύρου",
+      "line_start": 35278,
+      "line_end": 35298
+    },
+    "LUK 7:38": {
+      "ref": "LUK 7:38",
+      "text": "καὶ στᾶσα ὀπίσω παρὰ τοὺς πόδας αὐτοῦ κλαίουσα,τοῖς δάκρυσιν ἤρξατο βρέχειν τοὺς πόδας αὐτοῦ,καὶ ταῖς θριξὶν τῆς κεφαλῆς αὐτῆς ἐξέμασσεν,καὶ κατεφίλει τοὺς πόδας αὐτοῦ καὶ ἤλειφεν τῷ μύρῳ.",
+      "line_start": 35299,
+      "line_end": 35329
+    },
+    "LUK 7:44": {
+      "ref": "LUK 7:44",
+      "text": "καὶ στραφεὶς πρὸς τὴν γυναῖκα τῷ Σίμωνι ἔφη Βλέπεις ταύτην τὴν γυναῖκα;εἰσῆλθόν σου εἰς τὴν οἰκίαν,ὕδωρ μοι ἐπὶ πόδας οὐκ ἔδωκας·αὕτη δὲ τοῖς δάκρυσιν ἔβρεξέν μου τοὺς πόδας καὶ ταῖς θριξὶν αὐτῆς ἐξέμαξεν.",
+      "line_start": 35416,
+      "line_end": 35451
+    },
+    "LUK 10:38": {
+      "ref": "LUK 10:38",
+      "text": "Ἐν δὲ τῷ πορεύεσθαι αὐτοὺς αὐτὸς εἰσῆλθεν εἰς κώμην τινά·γυνὴ δέ τις ὀνόματι Μάρθα ὑπεδέξατο αὐτὸν εἰς τὴν οἰκίαν.",
+      "line_start": 38451,
+      "line_end": 38470
+    },
+    "LUK 10:39": {
+      "ref": "LUK 10:39",
+      "text": "καὶ τῇδε ἦν ἀδελφὴ καλουμένη Μαριάμ,ἣ καὶ παρακαθεσθεῖσα πρὸς τοὺς πόδας τοῦ Κυρίου ἤκουεν τὸν λόγον αὐτοῦ.",
+      "line_start": 38471,
+      "line_end": 38488
+    },
+    "JHN 11:1": {
+      "ref": "JHN 11:1",
+      "text": "Ἦν δέ τις ἀσθενῶν,Λάζαρος ἀπὸ Βηθανίας,ἐκ τῆς κώμης Μαρίας καὶ Μάρθας τῆς ἀδελφῆς αὐτῆς.",
+      "line_start": 57269,
+      "line_end": 57284
+    },
+    "JHN 11:2": {
+      "ref": "JHN 11:2",
+      "text": "ἦν δὲ Μαριὰμ ἡ ἀλείψασα τὸν Κύριον μύρῳ καὶ ἐκμάξασα τοὺς πόδας αὐτοῦ ταῖς θριξὶν αὐτῆς,ἧς ὁ ἀδελφὸς Λάζαρος ἠσθένει.",
+      "line_start": 57285,
+      "line_end": 57305
+    },
+    "JHN 13:5": {
+      "ref": "JHN 13:5",
+      "text": "εἶτα βάλλει ὕδωρ εἰς τὸν νιπτῆρα,καὶ ἤρξατο νίπτειν τοὺς πόδας τῶν μαθητῶν καὶ ἐκμάσσειν τῷ λεντίῳ ᾧ ἦν διεζωσμένος.",
+      "line_start": 59184,
+      "line_end": 59203
+    },
+    "MAT 10:2": {
+      "ref": "MAT 10:2",
+      "text": "Τῶν δὲ δώδεκα ἀποστόλων τὰ ὀνόματά ἐστιν ταῦτα·πρῶτος Σίμων ὁ λεγόμενος Πέτρος καὶ Ἀνδρέας ὁ ἀδελφὸς αὐτοῦ,καὶ Ἰάκωβος ὁ τοῦ Ζεβεδαίου καὶ Ἰωάνης ὁ ἀδελφὸς αὐτοῦ,",
+      "line_start": 4887,
+      "line_end": 4914
+    },
+    "MAT 10:3": {
+      "ref": "MAT 10:3",
+      "text": "Φίλιππος καὶ Βαρθολομαῖος,Θωμᾶς καὶ Μαθθαῖος ὁ τελώνης,Ἰάκωβος ὁ τοῦ Ἁλφαίου καὶ Θαδδαῖος,",
+      "line_start": 4915,
+      "line_end": 4928
+    },
+    "MRK 3:18": {
+      "ref": "MRK 3:18",
+      "text": "καὶ Ἀνδρέαν καὶ Φίλιππον καὶ Βαρθολομαῖον καὶ Μαθθαῖον καὶ Θωμᾶν καὶ Ἰάκωβον τὸν τοῦ Ἁλφαίου καὶ Θαδδαῖον καὶ Σίμωνα τὸν Καναναῖον",
+      "line_start": 19802,
+      "line_end": 19822
+    },
+    "LUK 6:16": {
+      "ref": "LUK 6:16",
+      "text": "καὶ Ἰούδαν Ἰακώβου,καὶ Ἰούδαν Ἰσκαριὼθ,ὃς ἐγένετο προδότης,",
+      "line_start": 33993,
+      "line_end": 34001
+    },
+    "ACT 1:13": {
+      "ref": "ACT 1:13",
+      "text": "καὶ ὅτε εἰσῆλθον,εἰς τὸ ὑπερῷον ἀνέβησαν οὗ ἦσαν καταμένοντες,ὅ τε Πέτρος καὶ Ἰωάνης καὶ Ἰάκωβος καὶ Ἀνδρέας,Φίλιππος καὶ Θωμᾶς,Βαρθολομαῖος καὶ Μαθθαῖος,Ἰάκωβος Ἀλφαίου καὶ Σίμων ὁ Ζηλωτὴς καὶ Ἰούδας Ἰακώβου.",
+      "line_start": 64907,
+      "line_end": 64940
+    },
+    "MAT 17:5": {
+      "ref": "MAT 17:5",
+      "text": "ἔτι αὐτοῦ λαλοῦντος,ἰδοὺ νεφέλη φωτεινὴ ἐπεσκίασεν αὐτούς,καὶ ἰδοὺ φωνὴ ἐκ τῆς νεφέλης λέγουσα Οὗτός ἐστιν ὁ Υἱός μου ὁ ἀγαπητός,ἐν ᾧ εὐδόκησα·ἀκούετε αὐτοῦ.",
+      "line_start": 9837,
+      "line_end": 9863
+    },
+    "MRK 9:7": {
+      "ref": "MRK 9:7",
+      "text": "καὶ ἐγένετο νεφέλη ἐπισκιάζουσα αὐτοῖς,καὶ ἐγένετο φωνὴ ἐκ τῆς νεφέλης Οὗτός ἐστιν ὁ Υἱός μου ὁ ἀγαπητός,ἀκούετε αὐτοῦ.",
+      "line_start": 23798,
+      "line_end": 23817
+    },
+    "LUK 9:35": {
+      "ref": "LUK 9:35",
+      "text": "καὶ φωνὴ ἐγένετο ἐκ τῆς νεφέλης λέγουσα Οὗτός ἐστιν ὁ Υἱός μου ὁ ἐκλελεγμένος,αὐτοῦ ἀκούετε.",
+      "line_start": 37256,
+      "line_end": 37271
+    },
+    "2PE 1:17": {
+      "ref": "2PE 1:17",
+      "text": "λαβὼν γὰρ παρὰ Θεοῦ Πατρὸς τιμὴν καὶ δόξαν φωνῆς ἐνεχθείσης αὐτῷ τοιᾶσδε ὑπὸ τῆς μεγαλοπρεποῦς δόξης Ὁ Υἱός μου ὁ ἀγαπητός μου οὗτός ἐστιν,εἰς ὃν ἐγὼ εὐδόκησα,—",
+      "line_start": 124081,
+      "line_end": 124108
+    },
+    "JAS 5:12": {
+      "ref": "JAS 5:12",
+      "text": "Πρὸ πάντων δέ,ἀδελφοί μου,μὴ ὀμνύετε,μήτε τὸν οὐρανὸν μήτε τὴν γῆν μήτε ἄλλον τινὰ ὅρκον·ἤτω δὲ ὑμῶν τὸ Ναὶ ναί,καὶ τὸ Οὒ οὔ,ἵνα μὴ ὑπὸ κρίσιν πέσητε.",
+      "line_start": 121954,
+      "line_end": 121985
+    },
+    "MAT 5:37": {
+      "ref": "MAT 5:37",
+      "text": "ἔστω δὲ ὁ λόγος ὑμῶν ναὶ ναί,οὒ οὔ·τὸ δὲ περισσὸν τούτων ἐκ τοῦ πονηροῦ ἐστιν.",
+      "line_start": 2293,
+      "line_end": 2309
+    },
+    "JHN 13:34": {
+      "ref": "JHN 13:34",
+      "text": "ἐντολὴν καινὴν δίδωμι ὑμῖν,ἵνα ἀγαπᾶτε ἀλλήλους,καθὼς ἠγάπησα ὑμᾶς ἵνα καὶ ὑμεῖς ἀγαπᾶτε ἀλλήλους.",
+      "line_start": 59676,
+      "line_end": 59690
+    },
+    "2JN 1:5": {
+      "ref": "2JN 1:5",
+      "text": "καὶ νῦν ἐρωτῶ σε,κυρία,οὐχ ὡς ἐντολὴν γράφων σοι καινὴν,ἀλλὰ ἣν εἴχαμεν ἀπ’ἀρχῆς,ἵνα ἀγαπῶμεν ἀλλήλους.",
+      "line_start": 127104,
+      "line_end": 127122
+    }
+  },
+  "lxx_native": [
+    {
+      "source_id": "lxx-numbers",
+      "native_label": "Ἀριθμοί 2:3",
+      "line": 57,
+      "text": "Καὶ οἱ παρεμβα- λόντες κατὰ νότον κατ’ ἀνατολὰς τάγμα παρεμβολῆς Ἰούδα σὺν δυνάμει αὐτῶν, καὶ ὁ ἄρχων τῶν υἱῶν Ἰούδα Ναασσὼν υἱὸς Ἀμειναδάβ·"
+    },
+    {
+      "source_id": "lxx-numbers",
+      "native_label": "Ἀριθμοί 2:10",
+      "line": 64,
+      "text": "Τάγμα παρεμβολῆς Ῥουβήν, πρὸς λίβα δύναμις αὐτῶν, καὶ ὁ ἄρχων τῶν υἱῶν Ῥουβὴν Ἐλισοὺρ υἱὸς Σεδιούρ·"
+    },
+    {
+      "source_id": "lxx-numbers",
+      "native_label": "Ἀριθμοί 2:18",
+      "line": 72,
+      "text": "Τάγμα παρεμβολῆς Ἐφράιμ παρὰ θάλασσαν σὺν δυνάμει αὐτῶν, καὶ ὁ τῶν υἱῶν Ἐφράιμ ’Eλεισαμὰ υἱὸς Ἐμιούδ·"
+    },
+    {
+      "source_id": "lxx-numbers",
+      "native_label": "Ἀριθμοί 2:25",
+      "line": 79,
+      "text": "Τάγμα παρεμβολῆς Δὰν πρὸς βορρᾶν σὺν δυνάμει αὐτῶν, κοὶ ὁ ὄρχων τῶν υἱῶν Δὰν Ἀχιέζερ υἱὸς Ἀμεισαδαί·"
+    },
+    {
+      "source_id": "lxx-ezekiel",
+      "native_label": "Ἰεζεκιήλ 1:16",
+      "line": 15,
+      "text": "καὶ τὸ εἶδος τῶν τροχῶν ὡς εἶδος θαρσείς, καὶ ὁμοίωμα ἕν τοῖς τέσσαρσιν· καὶ τὸ ἔργον αὐτῶν ἦν καθὸς ἂν εἴη τροχὸς ἐν τροχῷ·"
+    },
+    {
+      "source_id": "lxx-ezekiel",
+      "native_label": "Ἰεζεκιήλ 10:10",
+      "line": 176,
+      "text": "καὶ ἡ ὄψις αὐτῶν ὁμοίωμα ἳν τοῖς τέσσαρσιν, ὃν τρόπον ὅταν ἦ τροχὸς ἐν μέσῳ τροχοῦ·"
+    }
+  ],
+  "irenaeus_native": [
+    {
+      "source_id": "irenaeus-harvey2",
+      "line_start": 4512,
+      "line_end": 4513,
+      "text": "11. Neque autem plura numero quam h:ec sunt, neque rursus \npauciora capit esse Evangelia. Quoniam enim quatuor regiones ",
+      "state": "printed edition OCR; interleaved fragment, Latin and apparatus are not conflated"
+    },
+    {
+      "source_id": "irenaeus-harvey2",
+      "line_start": 4597,
+      "line_end": 4628,
+      "text": "9. .ܗ‎ 4 Ἐπειδὴ τέσσαρα κλίματα τοῦ κόσμου ἐν ᾧ ἐσμὲν εἰσὶ, LIB. TIL xL \n\n\nkai τέσσαρα καθολικὰ πνεύματα, κατέσπαρται δὲ ἡ ἐκκλη- 9n. Hir \n\n\nxi. 8. \ncia ἐπὶ πάσης τῆς 776 στύλος δὲ καὶ στήριγμα ἐκκλη- \n\nAnastas. \nσίας τὸ εὐαγγέλιον, καὶ “πνεῦμα ζωῆς\" εἰκότως τέσσαρας Quest. οἱ Re- \n\n\nspons. cxliv. \n\n\nἔχειν αὐτὴν στύλους, πανταχόθεν πνέοντας τὴν ἀφθαρσίαν, gehe \n\n\nKai ἀναζωπυροῦντας τοὺς ἀνθρώπους. “HE dv Φανερὸν, $ ὅτι ὁ ܘܗܐ‎ \nτῶν ἁπάντων τεχνίτης Λόγος, ὁ καθήμενος ἐπὶ τῶν Kepov-c.c. κριτής. \nβὶμ καὶ συνέχων τὰ πάντα, φανερωθεὶς τοῖς ἀνθρώποις, ¢ C. deest \nἔδωκεν ἡμῖν τετράμορφον τὸ εὐαγγέλιον, ἑνὶ δὲ πνεύματι \n, ܢ‎ e 1 3 , \nσυνεχόμενον. Καθὼς ὁ Δαβὶδ αἰτούμενος αὐτοῦ τὴν Tap- \nουσίαν, φησίν: Ἐὸ καθήμενος ἐπὶ τῶν Χερουβὶμ, ἐμφάνηθι. nec. abest \nܢ‎ . \nΚαὶ γὰρ τὰ Χερουβὶμ * τετραπρόσωπα\" καὶ τὰ πρόσωπα Kiso” \nαὐτῶν εἰκόνες τῆς πραγματείας τοῦ Yiov τοῦ Θεοῦ. To vec τοῦ vios. \nμὲν γὰρ πρῶτον ζῶον, φησὶν, ὅμοιον λέοντι: τὸ ἔμπρακτον \nαὐτοῦ καὶ ἡγεμονικὸν καὶ βασιλικὸν χαρακτηρίζον: τὸ δὲ \nδεύτερον ὅμοιον μόσχῳ, τὴν ἱερουργικὴν καὶ ἱερατικὴν τάξιν ",
+      "state": "printed edition OCR; interleaved fragment, Latin and apparatus are not conflated"
+    },
+    {
+      "source_id": "irenaeus-harvey2",
+      "line_start": 4631,
+      "line_end": 4643,
+      "text": "mundi sunt in quo sumus, et quatuor principales spiritus, et \ndeseminata est Ecclesia super omnem terram, columna autem et \nfirmamentum Ecclesiz est Evangelium, et spiritus vite ; consequens \nest, quatuor habere eam columnas, undique flantes incorruptibili- \ntatem, et vivificantes homines. Ex quibus manifestum est, quo- \nniam ?qui est omnium artifex Verbum, qui sedet super Cherubim, \net continet omnia, ?declaratus hominibus, dedit nobis quadriforme \nEvangelium, quod uno spiritu continetur. Quemadmodum et \nDavid postulans ejus adventum, ait: Qut sedes super Cherubim, Ps. wxix. 2. \nappare. Et enim Cherubim quadriformia ; et forme ipsorum \nimagines sunt dispositionis Fili Dei. Primum enim animal, \ninquit, simile leoni, efficabile ejus et principale et regale signi- 8. Job. Joh. Apo- \nficans: Secundum vero simile vitulo, sacrificalem et sacerdotalem ^\" ",
+      "state": "printed edition OCR; interleaved fragment, Latin and apparatus are not conflated"
+    },
+    {
+      "source_id": "irenaeus-harvey2",
+      "line_start": 4662,
+      "line_end": 4722,
+      "text": "LIB. HL xi ἐμφαϊνον' τὸ δὲ τρίτον ἔχον πρόσωπον *avOpwrou, τὴν 9. 399. \n\n\nOR. Ili. αι In. κατὰ ἄνθρωπον αὐτοῦ παρουσίαν φανερώτατα διαγραφον' \n\n\nxi. 8. 4 δὲ , e ܟ‎ ^ , 4 ^ , \nTO 0€ “τέταρτον ὅμοιον ἀετῷ πετωμένῳ, τὴν τοῦ πνευμα- \nܪ‎ δό Καὶ \npovras τος ἐπὶ τὴν ἐκκλησίαν ἐφιπταμένου ὁσιν σαφηνίζον. αἱ \nSew, τὰ εὐαγγέλια οὖν τούτοις σύμφωνα, ἐν οἷς ἐγκαθέζεται \nΧ , Ἶ ^ To 4 4 ܢ‎ '1 , 4 Μ 12] \nρίστος | Int. 1ησοῦς |. ὁ μὲν yap kara Ιωαννην, τῆν Μ. m. \n^ 4 ܕ‎ A ܠ‎ e 4 9 A M <= ܢ‎ M \nC. C. ix τοῦ ἀπὸ τοῦ Πατρὸς ἡγεμονικὴν GUTOU,..... Kat ἔνδοξον γενεᾶν \n\n\nCod. Cant. ܝ‎ , . 9 9 ^ 4 e [4 4 4 ܝ‎ \n\nlies nts διηγεῖται, λέγον Ey apxn ἣν o Novos. .... “Kal ravra \nnas h. l. nul- $ , \nlas. t \n\n\nαὐτοῦ ἐγένετο\" καὶ χωρὶς αὐτοῦ ἐγένετο οὐδὲ &v..... \n\nTo δὲ κατὰ Λουκᾶν, ἅτε ἱερατικοῦ χαρακτῆρος ὑπάρχον, \nC. C. τοῦ bis ἀπὸ TOU Ζαχαρίου τοῦ ἱερέως θυμιῶντος τῷ Θεῷ ἤρξατο. \nܒ‎ Ἤδη γὰρ ὁ σιτευτὸς ἡτοιμάζετο μόσχος, ὑπὲρ # τῆς avev- \n\n\nτὸ δὲ ^ - \nܡܐ‎ ρέσεως τοῦ νεωτέρου ® παιδὸς μέλλων θύεσθαι. Ματθαῖος \n\n\nC. C. IIé \n\nἐξικηρύττει. δὲ τὴν κατὰ ἄνθρωπον αὐτοῦ γέννησιν κηρύττει, λέγων\" \n\nΒίβλος γενέσεως ᾿Ιησοῦ Χριστοῦ, υἱοῦ Δαβὶδ, υἱοῦ ᾿Αβραάμ.‏ ܐܬܐ \nδ Kat, τοῦ δὲ Ἰησοῦ Χριστοῦ ἡ γέννησις οὕτως ἦν\" ἀνθρω-‏ \n\n\n1 .3 ܕ ܕ ܕ ܕ ܕ ܕ ܕ ܕ ܕ ܕ ܕ ܕ ܀ ܀ ܀ ܀ 0070 πόμορφον οὖν τὸ εὐαγγέλιον‏ \n\n\nordinationem significans: Tertium vero animal habens faciem quasi \nhumanam, qui est secundum hominem adventum ejus manifeste \ndescribens: Quartum vero simile aquile volantis, Spiritus in \nEcclesiam advolantis gratiam manifestans. Et Evangelia igitur \nhis consonantia, in quibus insidet Christus Jesus. Aliud enim \nillam qux est a Patre principalem, et efficabilem, et gloriosam \nJoh.L1se. generationem ejus enarrat, dicens sic: Jn principio erat Verbum, \net Verbum erat apud Deum, et Deus erat Verbum. Et, Omnia \nper ipsum facta sunt, et sine ipso factum est nihil. Propter hoc \net omni fiducia plenum est Evangelium istud; talis est enim \npersona ejus. Id vero quod est secundum Lucam, quoniam quidem \nsacerdotalis characteris est, 38 Zacharia sacerdote sacrificante Deo \ninchoavit. Jam enim saginatus parabatur vitulus, qui pro in- \nventione minoris fihi inciperet mactari. Matthzeus vero eam que \nMatt. 1. ܘ ܐ‎ est secundum hominem, generationem ejus enarrat: Lider, 4 dicens, ",
+      "state": "printed edition OCR; interleaved fragment, Latin and apparatus are not conflated"
+    },
+    {
+      "source_id": "irenaeus-harvey2",
+      "line_start": 4747,
+      "line_end": 4769,
+      "text": "Μάρκος δὲ ἀπὸ τοῦ προφητικοῦ πνεύματος, τοῦ εξ τ jt \n\n\ne , , ^ 4 , a 9 4 φ , ܇‎ GRAIL xt. \nὕψους €7'tovTOS ΤΟις ἀνθρωτοις, THY αβχῆν ETOLNT ATO, λε- MASS II. \n\n\nyov ᾿Αρχὴ τοῦ Εὐαγγελίου ᾿Ιησοῦ Χριστοῦ, ὡς γέγραπται — \nἐν *'Heata τῷ προφήτη\" \n\n\n—Ü \n\n\n\n\n\n3% ܪܢ‎ 4 3 7 ^ Ev τὸ δὲ \nτὴν πτερωτικὴν euova TOU ܙܐ‎ κατά Μάρκον. \n, , M ^ 4 ܕ , ܕ‎ C. C. ἐξαίφ- \nαγγελίου δεικνύων: διὰ τοῦτο δὲ kai σύντομον kai ταρα- vis λέγον. \n, ܕ‎ . καὶ \nτρέχουσαν τὴν καταγγελίαν πεποίηται' προφητικὸς yap ὁ ܘܐ ܐ‎ ",
+      "state": "printed edition OCR; interleaved fragment, Latin and apparatus are not conflated"
+    }
+  ],
+  "geometry": {
+    "kind": "finite construction on declared book-labelled coordinates",
+    "coordinates": {
+      "poles": {
+        "Matthew": [
+          1,
+          0
+        ],
+        "Luke": [
+          -1,
+          0
+        ],
+        "Mark": [
+          0,
+          1
+        ],
+        "John": [
+          0,
+          -1
+        ]
+      },
+      "corners": {
+        "Matthew": [
+          1,
+          1
+        ],
+        "Luke": [
+          -1,
+          1
+        ],
+        "Mark": [
+          -1,
+          -1
+        ],
+        "John": [
+          1,
+          -1
+        ]
+      }
+    },
+    "pairings": {
+      "births-beginnings": {
+        "label": "Births and beginnings",
+        "pairs": [
+          [
+            "Matthew",
+            "Luke"
+          ],
+          [
+            "Mark",
+            "John"
+          ]
+        ]
+      },
+      "affiliations": {
+        "label": "Affiliations",
+        "pairs": [
+          [
+            "Luke",
+            "Mark"
+          ],
+          [
+            "Matthew",
+            "John"
+          ]
+        ]
+      },
+      "third": {
+        "label": "Third pairing",
+        "pairs": [
+          [
+            "Luke",
+            "John"
+          ],
+          [
+            "Matthew",
+            "Mark"
+          ]
+        ]
+      }
+    },
+    "perfect_matchings": 3,
+    "opposite_pairs": {
+      "poles": [
+        [
+          "Matthew",
+          "Luke"
+        ],
+        [
+          "Mark",
+          "John"
+        ]
+      ],
+      "corners": [
+        [
+          "Matthew",
+          "Mark"
+        ],
+        [
+          "Luke",
+          "John"
+        ]
+      ]
+    },
+    "pair_relation_changes": [
+      {
+        "pairing": "births-beginnings",
+        "books": [
+          "Matthew",
+          "Luke"
+        ],
+        "poles": "opposite",
+        "corners": "neighbour"
+      },
+      {
+        "pairing": "births-beginnings",
+        "books": [
+          "Mark",
+          "John"
+        ],
+        "poles": "opposite",
+        "corners": "neighbour"
+      },
+      {
+        "pairing": "affiliations",
+        "books": [
+          "Luke",
+          "Mark"
+        ],
+        "poles": "neighbour",
+        "corners": "neighbour"
+      },
+      {
+        "pairing": "affiliations",
+        "books": [
+          "Matthew",
+          "John"
+        ],
+        "poles": "neighbour",
+        "corners": "neighbour"
+      },
+      {
+        "pairing": "third",
+        "books": [
+          "Luke",
+          "John"
+        ],
+        "poles": "neighbour",
+        "corners": "opposite"
+      },
+      {
+        "pairing": "third",
+        "books": [
+          "Matthew",
+          "Mark"
+        ],
+        "poles": "neighbour",
+        "corners": "opposite"
+      }
+    ],
+    "rigid_rotation_possible_with_book_identities_fixed": false,
+    "proof": "A rigid rotation preserves antipodal pairs. These labelled layouts have different antipodal pairs. Reflections and uniform rescaling cannot remove that mismatch either.",
+    "orientation_assumption": "Mark north and John south is one displayed choice. Swapping them does not change the poles opposition matching; no unique ancient north/south assignment is recovered.",
+    "two_front_count": {
+      "fronts": 2,
+      "lateral_per_front": 6,
+      "shafts_per_front": 1,
+      "lateral_total": 12,
+      "shaft_total": 2,
+      "positions_total": 14
+    },
+    "count_scope": "Twelve lateral positions follow conditionally from two six-plus-one fronts; an occupied-name inventory and apostolic identities are different questions.",
+    "historical_bearing": "The construction verifies the specified relocation and count, not original design, Gospel dependence, maker number or historical direction."
+  },
+  "authored_relational_cases": [
+    {
+      "case": "Mark/John at Bethany",
+      "source_loci": [
+        "MRK 14:3–9",
+        "JHN 12:1–8"
+      ],
+      "retained": "anointing with costly nard, objection in terms of three hundred denarii and the poor, burial interpretation",
+      "changed": "unnamed woman/identified Mary; head/feet; objectors/Judas; price word order",
+      "standing": "located comparative reading; neither shared source nor literary dependence is selected merely by the census"
+    },
+    {
+      "case": "Luke/John wiping feet with hair",
+      "source_loci": [
+        "LUK 7:37–50",
+        "JHN 11:2",
+        "JHN 12:1–8"
+      ],
+      "retained": "anointing and wiping feet with hair",
+      "changed": "unnamed woman called a sinner/Mary of Bethany; narrative setting and function",
+      "standing": "relational comparison; Luke’s unnamed anointer is not silently identified with Mary in Luke 10"
+    },
+    {
+      "case": "Martha and Mary",
+      "source_loci": [
+        "LUK 10:38–42",
+        "JHN 11:1–12:3"
+      ],
+      "retained": "named sisters and household/service relations",
+      "changed": "teaching/service scene; death/raising and subsequent supper",
+      "standing": "the sister identification is read in those scenes, not inferred by treating every NT Mary as the same person"
+    },
+    {
+      "case": "births and genealogies",
+      "source_loci": [
+        "MAT 1–2",
+        "LUK 1–3"
+      ],
+      "retained": "narrated infancy and genealogy",
+      "changed": "descending begetting chain from Abraham/ascending son-of chain to Adam and God; Solomon/Nathan",
+      "standing": "locatable textual form; placement as opposite poles and relative production history are additional claims"
+    }
+  ],
+  "review_findings": [
+    {
+      "target": "custody §5.17f, used by §6.4",
+      "finding": "The earlier notebook says Matthew never names north or south. Matthew 12:42 names the queen of the south. The narrower complete-compass claim in the deposited vision survives; the earlier negative statement does not."
+    },
+    {
+      "target": "note 22",
+      "finding": "The two verses share the price and its lemmas, but the word order is reversed: Mark has denarii/three hundred, John three hundred/denarii. An exact contiguous-string claim would have different coverage."
+    },
+    {
+      "target": "Numbers 2:3 source layer",
+      "finding": "The retained Swete transcription has both κατὰ νότον and κατ’ ἀνατολὰς, plus a split word. The east phrase is present, but a clean edition reading requires collation; the transcription is not silently emended."
+    },
+    {
+      "target": "§6.7 frontages",
+      "finding": "Received-letter threes and the current name-grouped eastern threes have different members. Earlier notebook rows retain failures to sort; these memberships cannot be transferred as a successful test of the current arrangement."
+    },
+    {
+      "target": "§7.1 twelve",
+      "finding": "The twelve counts lateral positions, including open positions. It is not a census of twelve recovered named books, nor independent evidence for the premises used to derive it."
+    }
+  ],
+  "scope_entitlement": "Located words, scenes, testified interpretation and exact model relations can be inspected together. Their respective warrants are not interchangeable."
+}
