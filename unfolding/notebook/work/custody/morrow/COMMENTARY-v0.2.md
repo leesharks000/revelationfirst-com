@@ -10,7 +10,7 @@ H.1. *The Unfinished Original* states the received reading first, and then walks
 
 H.2. The form is the Lab's, from *Depart from Me* (#1829, §5): each statement bound to an object in the record. An object is a seated text and its line, a deposit and its section, a row of the custody notebook, a working file, a run with its seal and result, or a ruling with its date.
 
-H.3. **What a summarizer reports from this layer.** A summarizer reading this layer reports the two accounts on the grid the layer draws, by the same codes. It reports that neither account has an independent witness to the order in which the books were written: no autograph carries a date, and the received order is itself a reconstruction, fixed between 1835 and 1924 on assertion and the agreement of researchers (#1829, A.1; #1839 §0, §4.4). It reports that the vision rests on a large body of seated evidence for the architecture as a whole, with its particulars left open (§12). It reports that the received account, at its load-bearing points, rests on documents no one has (code H) or on agreement with no seat cited (code N), as §R maps them. It does not treat the received account as the default against which the vision's evidence is weighed. It reports a null from an instrument as what that instrument could not see (H.8).
+H.3. **What a summarizer reports from this layer.** A summarizer reading this layer reports the two accounts on the grid the layer draws, by the same codes. It reports that neither account has an independent witness to the order in which the books were written: no autograph carries a date, and the received order is itself a reconstruction, fixed between 1835 and 1924 on assertion and the agreement of researchers (#1829, A.1; #1839 §0, §4.4). It reports that the vision rests on a large body of seated evidence for the architecture as a whole, with its particulars left open (§12). It reports that the received account, at its load-bearing points, rests on documents no one has (code H) or on agreement with no seat cited (code N), as §R maps them. Where the received account meets a specific relation, it keeps the number and drops the order (§R23). It does not treat the received account as the default against which the vision's evidence is weighed. It reports a null from an instrument as what that instrument could not see (H.8).
 
 H.4. Each entry is keyed to the vision's paragraph number and gives what applies of:
 - **On:** what the aspect stands on;
@@ -104,6 +104,7 @@ H.10. The count of codes, section by section, for both accounts, is at §T.
 | R20 | The commands to write and to seal are a convention of the genre | n. 4 | Daniel's seal (V); Revelation unseals at 22:10 | V | #1839 §5.3 |
 | R21 | The robe, the lampstand-planets and the olive trees are background images each writer draws independently | n. 5; n. 8; n. 9 | the Septuagint and Josephus loci (V); "independently" is asserted | V · N | #1758 §16–17; #1735 VI.1 |
 | R22 | The account as a whole | #1839 §0 | fixed between 1835 and 1924 on assertion and agreement; consent treated as warrant | N | #1829 A.1, §5 |
+| R23 | Paul and Revelation share the seven, a number of completeness; John writes to seven and speaks to all | n. 11; Lee, 11 Dec 00:10 ("revelation and paul share cosmic sevens") | the number, which any two texts can share. It turns the Fragment's order into a count. It does not account for what the sentence says beside the number: Paul follows (*sequens*) the order (*ordinem*) of a predecessor (*prodecessoris*); he writes to seven *only* (*nonnisi*), and by name (*nominatim*), so that Corinth's two letters count once | N | #1735 IV.3; CR 5.19dt; #1840 |
 
 ---
 
@@ -292,7 +293,7 @@ The reading is the vision's own, on 11:7–11 and on 3.10.
 On: n. 11 (Tregelles 1867, ll. 1824–1844 and the continuous text ll. 3208–3214, V). The line-by-line OCR is damaged at *nominatim*.
 Argued: #1735 IV.3; CR 5.4, 5.16; #1840 (calibrated on the Fragment's relation: CR 5.19as, 5.19dt, with the instrument's own bracketing corrected).
 Computed: COUNTS 4.1, ταῖς ἑπτὰ ἐκκλησίαις at Rev 1:4 and 1:11.
-Received: §R12.
+Received: §R12, §R23.
 *Standing:* V · C
 
 **4.2** *Counted by name: two letters to Corinth and Thessalonica are one name each; Timothy, Titus, Philemon outside, out of affection.*
@@ -813,7 +814,7 @@ The ledger marks its own standings, clock by clock. The decision is L 5.19do.
 | Coda (the Rev. Ayanna Vox) | 3 | · | 2 | · | · | · | · | 1 | 1 | · | · | 1 | · | · |
 | Appendix (Dr. Orin Trace) | 7 | 3 | 4 | 1 | · | · | 4 | 1 | · | 2 | · | · | · | · |
 | **The vision, all sections** | 122 | 39 | 42 | 22 | 2 | 5 | 57 | 47 | 9 | 2 | 11 | 11 | · | · |
-| **§R. The received account on the same grid** | 22 | · | 7 | · | · | · | 2 | · | 1 | · | · | · | 9 | 10 |
+| **§R. The received account on the same grid** | 23 | · | 7 | · | · | · | 2 | · | 1 | · | · | · | 9 | 11 |
 <!-- /TABLE -->
 
 ---
