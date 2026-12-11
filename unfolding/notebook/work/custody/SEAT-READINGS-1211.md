@@ -179,6 +179,28 @@ Same seat as §8, ll. 45829–45875 (OCR clean here; not checked against the pag
 
 What the reading shows: Article VI receives the New Testament as commonly received and gives no list, and so no order. Westcott's wording is "account them for Canonical"; the vision's n. 40, quoting from memory, has "account them Canonical". The same Article defines Scripture as the books "of whose authority was never any doubt in the Church", which Westcott notes cannot be read strictly of the New Testament.
 
+## 18. The codices' orders: Gregory (1900) and Scrivener (1894)
+
+Seats: alexanarch `data/corpora/gregory-textkritik-1900/text/textkritik-i.ocr.txt` (C.R. Gregory, *Textkritik des Neuen Testamentes* I, Leipzig 1900; EA-CORPORA-34/11), blob 937567c353948a19a784a18694854eea3d5bb645, sha256 376e651608198b57557c5c42eaa5094cbd33ade399ca963d30607676ce2211ad; and `data/corpora/scrivener-plain-introduction-1894/text/plain-introduction-i.ocr.txt` (F.H.A. Scrivener, *A Plain Introduction to the Criticism of the New Testament*, 4th ed., ed. E. Miller, I, 1894; EA-CORPORA-34/12), blob 5376140f56bdc827e9c6b9791a624616e8902edb, sha256 3e93ebbc8fdb4f3802b50f4a23a02f3689b4e6a81e0c95c6aa6abc7eceed80d5. Both OCR layers are clean at these lines and were not checked against page images.
+
+Sinaiticus, Gregory l. 1269, the contents in their order:
+
+> … Evv Paul (2 Th He) Apg Kath Apk Barn Herm.
+
+Alexandrinus, Gregory ll. 1835–1851, 1874–1875, and the note at ll. 1862–1865:
+
+> Die Anordnung des N. T. ist Evv Apg Kath Paul (He Tim) Apk. … Das Inhaltsverzeichnis am Anfange vom 1. Bd. fährt nach αποκαλυψις ιωαννου fort: κλημεντος επιστολη α´ · κλημεντος επιστολη β´ · ομου βιβλια … ψαλμοι σολομωντος. … der Pseudo-Kanon 60 [of Laodicea] bietet für das N. T. dieselbe Anordnung der Bücher wie der Codex Alexandrinus.
+
+Vaticanus, Gregory ll. 2096–2101: *Es fehlt jetzt … He 9, 14 … 13, 25; 1. 2 Tim Tit Phm Apk*, the end of Hebrews and Revelation supplied in the fifteenth century. Scrivener ll. 7230–7233: *the rest of the Epistle to the Hebrews (the Catholic Epistles had followed the Acts …)*.
+
+Hebrews' place, Scrivener ll. 4827–4840 and 3938–3954:
+
+> In the Pauline Epistles that to the Hebrews immediately follows the second to the Thessalonians in the four great Codices Vaticanus, Sinaiticus, Alexandrinus, and Ephraemi: in the copy from which the Cod. Vatican. was taken the Hebrews followed the Galatians. … though in the Cod. Vatican. itself the Epistle to the Hebrews stands next after the second to the Thessalonians, and on the same leaf with it, the sections are arranged as if it stood between the Epistles to the Galatians and Ephesians. For whereas that to the Galatians ends with § 58, that to the Ephesians begins with § 70 … The Epistle to the Hebrews which then follows opens with § 59 … the sections of the Codex Vaticanus must have been copied from some yet older document, in which the Epistle to the Hebrews preceded that to the Ephesians. … in the Thebaic version the Epistle to the Hebrews preceded that to the Galatians.
+
+And Claromontanus, the codex itself (as against the list it carries, §13): *postpones that to the Hebrews to Philemon, as in our present Bibles*.
+
+What the reading shows: the orders 10.12 and the coda give from catalogues stand at these seats. Alexandrinus runs the Gospels, Acts, the catholic letters, Paul, Revelation, and its table goes on to 1–2 Clement; Gregory notes that Laodicea's list has Alexandrinus's order. Sinaiticus runs Paul before Acts and goes on past Revelation to Barnabas and Hermas. In Vaticanus the catholic letters follow Acts. Where Hebrews stands moves from witness to witness: after 2 Thessalonians in the four great codices; between Galatians and Ephesians in the exemplar of Vaticanus's sections; before Galatians in the Thebaic; after Philemon in Claromontanus's text; absent from the list Claromontanus carries, where a letter of its length stands under Barnabas's name with the eastern letters. P46 (Hebrews after Romans) is not read here.
+
 ## Together
 
 At the seats, Revelation's standing in the lists is what 9.10 and 10.7 said from memory, and more exactly. Laodicea, Cyril and Gregory leave it out; Amphilochius reports most call it spurious; Nicephorus files it among the disputed, beside Barnabas; Athanasius sets it last and closes the whole list with its own formula; the Syriac canon omits it; Luther sets it apart for its form and for its closing. Two lists use it otherwise. The Cheltenham list counts the books by its twenty-four elders. The Claromontanus list sets beside it, after Jude, a letter under Barnabas's name of Hebrews' length.
