@@ -6,7 +6,7 @@ The Open Relations Instrument is an expanding research environment for reading t
 
 The project is developed by Lee Sharks within the Revelation First programme. Its larger object is the recovery of an organizing book: the possibility that Revelation supplies a generative architecture through which epistles, Gospels, and further compositions unfold. The instrument makes the materials for investigating that proposition available. It also supports inquiries that do not adopt the proposition.
 
-Its scope extends beyond parallels selected to support a New Testament thesis. Philo, Josephus, the Dead Sea Scrolls, the Septuagint, the Hebrew Bible, Thomas, and further early Christian and classical literature are corpus domains in their own right. Inclusion does not require a relation to Revelation. Coverage remains uneven and the inventory is still growing.
+Its scope extends beyond parallels selected to support a New Testament thesis. Philo, Josephus, the Dead Sea Scrolls, the Septuagint, the Hebrew Bible, Thomas, the further literature of the Greek law, and classical literature are corpus domains in their own right. Inclusion does not require a relation to Revelation. Coverage remains uneven and the inventory is still growing.
 
 ## The map and the records
 
