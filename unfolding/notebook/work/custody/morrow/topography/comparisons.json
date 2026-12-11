@@ -72,30 +72,160 @@
     "comparison_needle": "## 6. The arguments for separate books"
   },
   "TM-10": {
-    "question": "Do the reported distribution tests decide compositional direction?",
-    "proposal": "The report differentiates the east; the vision's shorthand cannot replace the specific distributions.",
-    "received": "Failure of an exclusive church assignment, or a whole-book lexical preference, does not identify Pauline priority or establish that a relation absent at that grain does not exist at another.",
-    "unsupported_received_transition": "bounded assignment/retrieval result → historical direction or universal absence of relation",
-    "comparison_source": "epistles",
-    "comparison_needle": "## 8. What was measured"
+    "question": "What stands under the order, and under the difference of the fronts?",
+    "proposal": "Revelation's sevens keep their order, and the fronts are held to them differently: the catholic letters keep close to the seven; Paul draws on the whole book (n. 26).",
+    "received": "The road and the cities are real; that seven letters were carried round them has no witness. Psalm 89:4 in the Septuagint holds the thousand years as a day, and 2 Pet 3:8 takes it up; Revelation 20's thousand years of reign are not in the psalm. The stock has no text.",
+    "unsupported_received_transition": "a share of link mass at or below baseline, or a bounded null → a letter's independence from the book",
+    "comparison_source": "hub-inventory",
+    "comparison_needle": "## What the inventory shows",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "I-s",
+        "PHR-SEV-01 (CR 5.19ba): calibrated 7 of 7, 7 of 7, 6 of 7 and the thief; the order kept, Fisher p 0.038; trumpets 0.019, seals 0.48, bowls 0.14"
+      ],
+      [
+        "I-x",
+        "CONSTRAIN-01 (CR 5.19bn), the ground note 26 gives: the east held more tightly than Paul, p 0.013 (with Hebrews 0.029); 1–3 John to the seven and the close, 1.26–1.32 times the New Testament's share"
+      ],
+      [
+        "R",
+        "HUB-INVENTORY (CR 5.19cx): the eastern rare items, read in both verses"
+      ],
+      [
+        "C",
+        "COUNTS: χίλια ἔτη at 2 Pet 3:8 and Rev 20:2–7, nowhere else in the New Testament"
+      ]
+    ],
+    "vision_owes": "The degree to which each eastern letter reworks the book as a whole, at the letter's grain: each letter traced by reading against the whole of Revelation, as Galatians was traced against its sources (145 of 149 verses inside recomposed units; CR 5.19cw). That trace, not a share of link mass, is what weighs 'close to the seven'.",
+    "received_full": "The order of the seven churches is the circuit of a messenger on the road from Ephesus (Ramsay); the seals, trumpets and bowls are the book's own device and say nothing about the letters. The catholic letters are late, general and independent of Revelation; what they share with it is common apocalyptic stock, and 2 Peter's thousand years is Psalm 90:4.",
+    "received_stands_on": [
+      [
+        "M",
+        "the cities on the road as a messenger's circuit (Ramsay), not read at a seat"
+      ],
+      [
+        "V",
+        "Ps 89:4 LXX, χίλια ἔτη … ὡς ἡ ἡμέρα ἡ ἐχθές, at the seat: the antecedent of 2 Pet 3:8"
+      ],
+      [
+        "H",
+        "the common apocalyptic stock, with no text (R4, R8)"
+      ],
+      [
+        "N",
+        "the catholic letters independent of Revelation"
+      ]
+    ],
+    "received_rows": [
+      "R3",
+      "R4",
+      "R8"
+    ],
+    "received_owes": "For each rare item Revelation shares with one letter and the Septuagint lacks (HUB-INVENTORY, grade A: ten), a text other than Revelation that holds it; and why a messenger's circuit is also the order the trumpets take up.",
+    "standing": {
+      "vision": "I-s · I-x · R · C",
+      "received": "M · V · H · N"
+    }
   },
   "TM-11": {
-    "question": "What independently orients the relation between Revelation and Pauline forms?",
-    "proposal": "The positive route is #1839's body-level account of genre and realization, not the failed item-level directional instruments.",
-    "received": "Frankfurter locates shared phrasing and proposes a Pauline collection as Revelation's authority model. The cited resemblance does not itself orient borrowing. He expressly allows transmission without John reading the letters, and does not infer an attested first-century sevenfold Pauline corpus. Any chronological inference needs the availability and uptake bridges.",
-    "unsupported_received_transition": "shared epistolary form → independently established Pauline priority",
+    "question": "What orients the relation between Revelation and the letters?",
+    "proposal": "The arrow is at the level of the body. With Revelation first, one transforming source anchors disparate borrowings; with Revelation last, it has to hold the letters and treat them unlike everything else it compresses (#1839 §6.4).",
+    "received": "Frankfurter's argument is read in its published text (the rival link below). A Pauline collection that John held has no witness, nor has a form that reached him without the letters. The dating that puts Revelation after Paul is the dating at issue (R1, R2).",
+    "unsupported_received_transition": "shared epistolary form → Pauline priority",
     "comparison_source": "epistles",
     "comparison_needle": "## 6. The other end",
     "external_url": "https://www.cambridge.org/core/journals/harvard-theological-review/article/fiction-of-the-seven-letters-in-the-apocalypse-representing-heavenly-authority-in-the-shadow-of-paul/117C56C4D442A58412548AD2847E0A65",
-    "external_locator": "Use of Epistolary Forms in the Beginning of Revelation; paragraphs on Gal 1:12 and on the sevenfold sequence; online full-text passages inspected 10 December 2026 Eastern time"
+    "external_locator": "Use of Epistolary Forms in the Beginning of Revelation; paragraphs on Gal 1:12 and on the sevenfold sequence; online full-text passages inspected 10 December 2026 Eastern time",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "L",
+        "CR 5.19cd"
+      ],
+      [
+        "R",
+        "#1839 §§5–7, §9.5"
+      ],
+      [
+        "I-s",
+        "LETTERS-03, calibrated (leave-one-out 0.81 against 0.53, p 0.0001); its two sealed tests not significant (p 0.26, 0.85)"
+      ],
+      [
+        "R",
+        "#1834: why no lexical instrument identifies direction"
+      ]
+    ],
+    "vision_owes": "Direction is argued, and computed on neither account (#1834; #1839 §8.4).",
+    "received_full": "Revelation was written after Paul's letters and modelled its seven letters on a collection of Paul's, borrowing that collection's authority; the prescript and grace-greeting of Rev 1:4–5 are Pauline. Frankfurter allows that the form could have reached John without John reading the letters.",
+    "received_stands_on": [
+      [
+        "R",
+        "Frankfurter, HTR: the epistolary forms and the sevenfold sequence"
+      ],
+      [
+        "H",
+        "a Pauline collection John held, or a form that reached him without the letters, with no witness (R7)"
+      ],
+      [
+        "N",
+        "Revelation after Paul (R1)"
+      ]
+    ],
+    "received_rows": [
+      "R1",
+      "R2",
+      "R3",
+      "R7"
+    ],
+    "received_owes": "A witness for the collection John is said to have modelled on; and why the one book that would have held the letters treats them unlike everything else it compresses (#1839 §6.4).",
+    "standing": {
+      "vision": "L · R · I-s",
+      "received": "R · H · N"
+    }
   },
   "TM-12": {
-    "question": "What does SEVEN-01's null result bear on?",
-    "proposal": "It gives no seven-to-seven organization beyond unit reach in this task; it is retained as a negative result.",
-    "received": "The result does not support Revelation's derivation from Paul. That direction was not concluded by the run; the same shared idiom is expected in either direction, as the report explicitly states.",
+    "question": "What do the failures bear on, and what held?",
+    "proposal": "No one-to-one assignment holds, for Paul or for the east. The sealed church tests were blind or wrongly bounded and are set aside. The relation holds at the frame.",
+    "received": "The nulls are of assignment and link instruments, which record what they could not see (Morrow H.8; CR 5.19cv); they weigh nothing for either account. 'Nothing else' is asserted against what held at the frame.",
     "unsupported_received_transition": "failure of one proposed organization → confirmation of the received chronology",
     "comparison_source": "seven",
-    "comparison_needle": "## 1. The conventional reading"
+    "comparison_needle": "## 1. The conventional reading",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "I-s",
+        "SEVEN-01; the sealed church tests (E6-CH-01, -02; SLOT-02; SEV-01), kept as failed or blind"
+      ],
+      [
+        "I-x",
+        "FRAME-01, seven of nine letters to the frame"
+      ],
+      [
+        "I-s",
+        "PHR-SEV-01 (9.8); PERG-01 arm PA, 0.548 against 0.043; RECOVER-01, 21 of 21"
+      ]
+    ],
+    "vision_owes": "Nothing about the failures: each is kept with its instrument and its domain. FRAME-01 is exploratory, as marked.",
+    "received_full": "No assignment of letters to churches holds; the letters and the seven share a number and nothing else; the received chronology stands.",
+    "received_stands_on": [
+      [
+        "I",
+        "the same nulls, read as absence"
+      ],
+      [
+        "N",
+        "that the letters and the seven share only the number (R23)"
+      ]
+    ],
+    "received_rows": [
+      "R23"
+    ],
+    "received_owes": "An account of what held at the frame: seven of nine Pauline letters drawn to Revelation's own opening and close; Paul supplying Pergamum where Ignatius does not.",
+    "standing": {
+      "vision": "I-s · I-x",
+      "received": "I · N"
+    }
   },
   "TM-13": {
     "question": "Does an experiential construal exclude reading mediation at Galatians 1:12?",
@@ -130,12 +260,57 @@
     "comparison_needle": "A.7."
   },
   "TM-17": {
-    "question": "Does canonical position or a model's removal test recover chronological priority?",
-    "proposal": "Ablation inside the proposed architecture establishes its dependencies; historical discrimination requires criteria not supplied by defining the model around Revelation.",
-    "received": "Revelation's final canonical position and final-judgment subject do not establish its compositional posteriority. A received model also owes an independently discriminating production history.",
-    "unsupported_received_transition": "canonical finality or eschatological subject → compositional posteriority",
-    "comparison_source": "vision",
-    "comparison_needle": "1.1."
+    "question": "What does the collection lose with each part?",
+    "proposal": "Without Paul, James or Mark the book is damaged and still the book; without Revelation nothing is left to be set around.",
+    "received": "The dispute is witnessed. That the collection stands complete without Revelation is the Peshitta's canon, which was received as a different canon and did not hold (CR 5.18c).",
+    "unsupported_received_transition": "a contested place in the canon, or a canon that once lacked it → Revelation dispensable to the collection's organization",
+    "comparison_source": "custody-now",
+    "comparison_needle": "| 5.18 |",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "L",
+        "Lee, 9 Dec 03:52 (CR 5.18)"
+      ],
+      [
+        "T",
+        "Rev 22:2, 13, 18–19"
+      ],
+      [
+        "V",
+        "Eusebius HE III.25.2, 4; VII.25, at the seat (CR 5.18a)"
+      ],
+      [
+        "M",
+        "Gaius, Cyril, Laodicea, Gregory, Luther, the Peshitta, from memory (CR 5.18b–c)"
+      ],
+      [
+        "R",
+        "CR 5.18d"
+      ]
+    ],
+    "vision_owes": "The lists and the Peshitta remembered at CR 5.18b–c, read at their seats.",
+    "received_full": "Revelation was disputed because its authorship was doubted and its millenarian readings were feared. The dispute shows a late and marginal book that some churches received and some did not; the Syriac church did without it for centuries, and the collection stands complete without it.",
+    "received_stands_on": [
+      [
+        "V",
+        "Eusebius's double filing; Dionysius's argument from style"
+      ],
+      [
+        "M",
+        "the Peshitta's canon without Revelation"
+      ],
+      [
+        "N",
+        "that the collection stands complete without it"
+      ]
+    ],
+    "received_rows": [],
+    "received_owes": "What holds the collection's figures (the seven churches, the four, the twelve) and its end once Revelation is taken out, under the received arrangement.",
+    "standing": {
+      "vision": "L · T · V · M · R",
+      "received": "V · M · N"
+    }
   },
   "TM-18": {
     "question": "Does changing sequence automatically change canonical membership or require rejection under every church's rules?",
@@ -648,60 +823,332 @@
     "comparison_needle": "8.3."
   },
   "TM-78": {
-    "question": "A synopsis routes back to the scenes it gathers?",
-    "proposal": "The book’s figures supply actual structural constraints available for literary organization.",
-    "received": "Identifying familiar symbols does not answer the argument from their joint configuration or establish absence of a book-organizing role.",
-    "unsupported_received_transition": "separate symbol labels → exhaustive account of joint organization",
-    "comparison_source": "macula",
-    "comparison_needle": "REV 1:13!"
+    "question": "What do the book's figures do together?",
+    "proposal": "The four figures are the book's own, at their verses. That they set the books around a centre is read at §§2–7, each assignment at its own paragraph.",
+    "received": "It reads the same verses. That the figures organize nothing outside the vision is stated, with no seat.",
+    "unsupported_received_transition": "a symbolic reading of each figure → no organizing work for the four figures together",
+    "comparison_source": "vision",
+    "comparison_needle": "1.1.",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "T",
+        "Rev 1:13; 2:1; 4:6; 11:4; 21:12–14, at the seat"
+      ]
+    ],
+    "vision_owes": "Nothing at this paragraph: it states what the verses state. Each assignment of books is owed at its own paragraph (§§2–7).",
+    "received_full": "The figures are symbols: Christ among the churches; the heavenly court; the witnessing church, or two prophets; the new Jerusalem. Their numbers are numbers of completeness. They organize nothing outside the vision.",
+    "received_stands_on": [
+      [
+        "T",
+        "the same verses"
+      ],
+      [
+        "N",
+        "that the figures organize nothing outside the vision"
+      ]
+    ],
+    "received_rows": [
+      "R21",
+      "R23"
+    ],
+    "received_owes": "A reading of the four figures together: why one book sets a centre with seven, a centre with four, two lampstands that are witnesses and a city of twelves, and what the arrangement does.",
+    "standing": {
+      "vision": "T",
+      "received": "T · N"
+    }
   },
   "TM-79": {
-    "question": "Shape and its Philonic interpretation have different source routes?",
-    "proposal": "The dividing Logos has a direct primary formulation rather than a conjectured missing source.",
-    "received": "Calling Philo background or a cosmological commonplace does not establish absence of uptake of his particular organization.",
-    "unsupported_received_transition": "common-background classification → absence of literary uptake",
-    "comparison_source": "philo-heres",
-    "comparison_needle": "Quis_rerum_divinarum_heres_sit 216\t"
+    "question": "Where does the reading of the lampstand's middle come from?",
+    "proposal": "The shape is in Exodus and the reading of its middle as the Logos is in Philo, both at their seats. That the book takes up that reading is argued at #1758 §16.7, against the rival antecedents credited there.",
+    "received": "Zechariah and Exodus are seated. The stock of images has no text, and 'independently' is asserted.",
+    "unsupported_received_transition": "the Logos reading classed as common background → no uptake by Revelation of Philo's specific organization (six divided by a seventh, the seventh the Logos)",
+    "comparison_source": "midst",
+    "comparison_needle": "16.7. The dependence, argued.",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "V",
+        "Exod 25:31, 37 (Swete), read at the seat for this layer"
+      ],
+      [
+        "V",
+        "Philo, Her. 216, 219, 225; Mos. II.103, at the seat"
+      ],
+      [
+        "R",
+        "#1758 §16.7: the dependence argued, the rivals credited"
+      ]
+    ],
+    "vision_owes": "The route by which the reading reached the book, beyond the configuration: #1758 §16.7 argues it from the Philonic parallels.",
+    "received_full": "Revelation's lampstands come from Zechariah 4 and the tabernacle; its seven is the number of completeness; the Logos reading of the lampstand belongs to Hellenistic Jewish exegesis at large. If a New Testament writer read Philo it was the author of Hebrews, or John for the Logos. Revelation shares a stock of images, not a source.",
+    "received_stands_on": [
+      [
+        "V",
+        "Zech 4; Exod 25"
+      ],
+      [
+        "H",
+        "a shared stock of images, with no text"
+      ],
+      [
+        "N",
+        "that each writer draws on it independently"
+      ]
+    ],
+    "received_rows": [
+      "R21"
+    ],
+    "received_owes": "A text for the shared stock that holds six divided by a seventh with the seventh as the Logos, or an account of why that organization stands at the book's centre if it does not come from Philo.",
+    "standing": {
+      "vision": "V · R",
+      "received": "V · H · N"
+    }
   },
   "TM-80": {
-    "question": "The Muratorian statement concerns an order and a corpus?",
-    "proposal": "The order relation is stated by an ancient witness and requires explanation.",
-    "received": "Earlier individual Pauline letters do not independently establish an earlier seven-church corpus. A rhetorical universality function does not erase the explicit John-as-template relation.",
-    "unsupported_received_transition": "earlier components or rhetorical function → no corpus-priority bearing",
-    "comparison_source": "vision",
-    "comparison_needle": "[^11]:"
+    "question": "What does the sentence say, word by word?",
+    "proposal": "Paul, following the order of his predecessor John, writes to seven churches only, and by name. The object is the corpus; the relation is order (#1735 IV.3).",
+    "received": "The sentence is seated. Seniority is read into prodecessoris because the received dating already puts Revelation after Paul. The universality gloss keeps the number and drops the order.",
+    "unsupported_received_transition": "the received dating of Revelation after Paul → prodecessoris read as seniority, not order",
+    "comparison_source": "ancestors",
+    "comparison_needle": "## IV.3",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "V",
+        "the Fragment at the seat, Tregelles 1867"
+      ],
+      [
+        "R",
+        "#1735 IV.3"
+      ],
+      [
+        "L",
+        "Lee, 11 Dec 00:10: the shared-sevens gloss named as the move that waves the Fragment away (Morrow §R23)"
+      ]
+    ],
+    "vision_owes": "'The oldest list' stands on the Roman dating near 200. On the fourth-century dating the list is not the oldest, and the sentence still says what it says.",
+    "received_full": "The Fragment is Roman, about 200, or on some datings fourth-century and eastern. Its sentence makes John the senior apostle, and the seven churches stand for the whole church: Paul, like John, writes to seven, and so to all. It says nothing about the order of writing; Paul's letters precede Revelation by some forty years.",
+    "received_stands_on": [
+      [
+        "V",
+        "the sentence"
+      ],
+      [
+        "N",
+        "prodecessoris as seniority, read from the received dating (R12)"
+      ],
+      [
+        "N",
+        "seven as completeness: the number without the order (R23)"
+      ]
+    ],
+    "received_rows": [
+      "R1",
+      "R12",
+      "R23"
+    ],
+    "received_owes": "A reading that accounts for sequens, ordine, prodecessoris, nonnisi and nominatim, not for the number alone; and a date for Revelation that does not presuppose the reading it is used to support.",
+    "standing": {
+      "vision": "V · R · L",
+      "received": "V · N"
+    }
   },
   "TM-81": {
-    "question": "The eastern seven is a model count with admitted candidates?",
-    "proposal": "The count can be computed without conflating documents, names and positions.",
-    "received": "A surviving seven-document list does not prove original completeness by name; its authority cannot fill that evidentiary gap.",
-    "unsupported_received_transition": "received document total → original author-branch completeness",
+    "question": "What does the east's count stand on, on each account?",
+    "proposal": "Counted by name, as the west is counted by place, the east has seven: five in hand (James, Peter, John, Jude, and the unsigned Hebrews in the midst) and two missing. Its books speak of writing that is not in the book. Candidates for the missing two are marked as candidates (5.7–5.9).",
+    "received": "Eusebius's seven documents are seated. That seven documents were the east from the start reads the endpoint as the origin. Hebrews' date and author have no witness; 'lost' has none.",
+    "unsupported_received_transition": "a seven-document endpoint → an original inventory complete by author",
     "comparison_source": "vision",
-    "comparison_needle": "5.1."
+    "comparison_needle": "5.1.",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "L",
+        "CR 5.19t: the east by names, as the west by places"
+      ],
+      [
+        "V",
+        "Eusebius HE II.23.25, at the seat"
+      ],
+      [
+        "T",
+        "3 John 9; Jude 3; 2 Pet 3:1"
+      ],
+      [
+        "C",
+        "the count under six declared groupings"
+      ]
+    ],
+    "vision_owes": "The two missing names. The occupants are candidates, Philip and Barnabas, and their reconstructions are marked speculative (5.7–5.9; the Letter of Philip).",
+    "received_full": "The catholic letters are seven documents gathered late under four apostolic names; there was never a seven-name east. Hebrews is Paul's, or an anonymous homily filed with Paul's letters. A writing a letter mentions and we lack was lost, or is a letter we have.",
+    "received_stands_on": [
+      [
+        "V",
+        "Eusebius's seven documents"
+      ],
+      [
+        "N",
+        "the endpoint read as the original inventory"
+      ],
+      [
+        "N",
+        "Hebrews late in the first century (R14)"
+      ],
+      [
+        "H",
+        "the lost letter, with no witness (R17)"
+      ]
+    ],
+    "received_rows": [
+      "R14",
+      "R17"
+    ],
+    "received_owes": "A witness that the east was four names and seven documents before Eusebius; for each referred writing, a text, or an argument for its identity.",
+    "standing": {
+      "vision": "L · V · T · C",
+      "received": "V · N · H"
+    }
   },
   "TM-82": {
-    "question": "Rhetorical voice is read at a locus, not inferred from a heading?",
-    "proposal": "The proposed inversion has inspectable rhetorical instances beyond the names on the books.",
-    "received": "Treating every first person as transparent autobiography or every address as an independent historical occasion leaves those composed role changes unexplained.",
-    "unsupported_received_transition": "grammatical first person or address → transparent production biography",
-    "comparison_source": "macula",
-    "comparison_needle": "1CO 4:8!"
+    "question": "Whose voice is the letter's first person?",
+    "proposal": "The fronts are sorted by voice: Paul speaks as the communities addressed, the catholic letters as the one addressing. That is why one front is named by place and the other by person.",
+    "received": "Its occasions come from Acts, which itself reads the letters. That the first person is autobiography is asserted.",
+    "unsupported_received_transition": "grammatical first person and address → transparent autobiography and historical occasion",
+    "comparison_source": "epistles",
+    "comparison_needle": "## 4. Where the experience comes from: Acts",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "L",
+        "CR 5.19ao"
+      ],
+      [
+        "T",
+        "1 Cor 4:8; Rom 2:17; 7:24; Jas 1:1; 3 John 1; Jude 1"
+      ],
+      [
+        "R",
+        "read at the seat, CR 5.19ao"
+      ]
+    ],
+    "vision_owes": "The ledger of speaker and addressee, letter by letter across both fronts, with its counter-cases.",
+    "received_full": "Paul writes as himself to real congregations about their circumstances, and his first person is autobiography, read with Acts. The catholic letters are general letters by, or in the name of, apostolic figures. The difference is one of occasion and authorship.",
+    "received_stands_on": [
+      [
+        "R",
+        "the narrative of Acts (R9, R10)"
+      ],
+      [
+        "N",
+        "the first person as autobiography"
+      ]
+    ],
+    "received_rows": [
+      "R9",
+      "R10"
+    ],
+    "received_owes": "An account of the role-taking at Rom 7:24, 1 Cor 4:8 and Rom 2:17 that does not take its occasions from Acts.",
+    "standing": {
+      "vision": "L · T · R",
+      "received": "R · N"
+    }
   },
   "TM-83": {
-    "question": "Scripture status, textual relation and completed-book identity?",
-    "proposal": "The fronts contain explicit recognition of writing and precise argumentative responses worth explaining together.",
-    "received": "A common-tradition account must explain the wording and formula rather than use an assumed chronology to exclude written mediation. Scripture status also does not independently certify the later collection’s boundary.",
-    "unsupported_received_transition": "assumed chronology or scripture status → exclusion of mediation or completed canonical boundary",
-    "comparison_source": "macula",
-    "comparison_needle": "1TI 5:18!"
+    "question": "Do the fronts cite and answer each other as writing?",
+    "proposal": "One letter cites the wage sentence in Luke's words under the formula of scripture; another sets Paul's letters among the scriptures; two sentences on justification answer each other term for term.",
+    "received": "Deuteronomy's words are in the verse itself. The oral saying and the sayings collection have no text. The independence of the two justification sentences is asserted.",
+    "unsupported_received_transition": "an assumed chronology of the letters → Luke's written sentence excluded as the source at 1 Tim 5:18",
+    "comparison_source": "custody-now",
+    "comparison_needle": "| 6.1a |",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "T",
+        "1 Tim 5:18; Luke 10:7; Matt 10:10; 2 Pet 3:15–16; Rom 3:28; Jas 2:24"
+      ],
+      [
+        "C",
+        "COUNTS: the wage sentence in these words at 1 Tim 5:18 and Luke 10:7 only; the two justification sentences in these words at Rom 3:28 and Jas 2:24 only"
+      ],
+      [
+        "R",
+        "CR 6.1a, 6.1d, 6.1e"
+      ]
+    ],
+    "vision_owes": "Which justification sentence answers which is argued (CR 6.1d), not counted.",
+    "received_full": "In 1 Tim 5:18 the formula of scripture governs Deuteronomy 25:4; the wage sentence is added as a saying of Jesus from oral tradition or a sayings collection, not from Luke's Gospel, and the letter is a pseudepigraph of the second century. 2 Peter is the latest book of the New Testament and knows a Pauline collection. James answers a misreading of Paul, or both draw independently on Jewish discussion of Abraham's faith.",
+    "received_stands_on": [
+      [
+        "T",
+        "Deut 25:4's words, in 1 Tim 5:18"
+      ],
+      [
+        "H",
+        "the saying in oral tradition or a sayings collection, with no text (R4, R5)"
+      ],
+      [
+        "N",
+        "the two justification sentences independent"
+      ]
+    ],
+    "received_rows": [
+      "R4",
+      "R5"
+    ],
+    "received_owes": "A text for the oral or sayings form that has Luke's τοῦ μισθοῦ against Matthew's τῆς τροφῆς; a witness for the independence of two sentences that answer each other term for term.",
+    "standing": {
+      "vision": "T · C · R",
+      "received": "T · H · N"
+    }
   },
   "TM-84": {
-    "question": "A double can transform a bearer without sharing an exact lemma?",
-    "proposal": "The doubles are articulated transformations with text-level witnesses, not failed mirror images.",
-    "received": "Calling the language shared religious idiom does not explain the opposed bearers or exact promise configuration. Failure of an exact-lemma detector cannot establish absence of those relations.",
-    "unsupported_received_transition": "idiom label or lexical miss → absence of relational composition",
-    "comparison_source": "macula",
-    "comparison_needle": "1CO 2:10!"
+    "question": "What does each double keep, and what does it turn?",
+    "proposal": "The doubles invert kind, across the fronts and against the book: the same words, the bearer turned.",
+    "received": "The idiom has no witness outside these places. The Thyatiran slogan is known only from the verse said to parody it.",
+    "unsupported_received_transition": "an idiom label, or an exact-lemma miss → no relation composed between the places",
+    "comparison_source": "custody-now",
+    "comparison_needle": "| 5.19j |",
+    "grid": "v0.3",
+    "vision_stands_on": [
+      [
+        "T",
+        "1 Cor 2:10; Rev 2:23–24; Rev 2:2; 2 Cor 11:13; Rev 2:9; 3:9; Rom 2:17; Jas 1:12; Rev 2:10"
+      ],
+      [
+        "C",
+        "COUNTS: the depths, two places; the crown of life, two; the self-called apostles, two; the self-called Jews, three"
+      ],
+      [
+        "R",
+        "CR 5.19j, 5.19u, 5.19ab"
+      ]
+    ],
+    "vision_owes": "The direction of each double is argued at the level of the body (9.9), not at the double.",
+    "received_full": "This is shared early Christian idiom. 'The depths of Satan' parodies a slogan of a group at Thyatira; 'the crown of life' is a common image of the reward to come; false apostles and false Jews are the polemic of any community in conflict. Revelation, written after the letters, may echo the vocabulary of churches that knew Paul, or no relation is in view.",
+    "received_stands_on": [
+      [
+        "H",
+        "a shared idiom, with no text (R4)"
+      ],
+      [
+        "H",
+        "a Thyatiran slogan, known only from Rev 2:24"
+      ],
+      [
+        "N",
+        "that no relation is in view"
+      ]
+    ],
+    "received_rows": [
+      "R3",
+      "R4"
+    ],
+    "received_owes": "A witness for each phrase outside its two places, and an account of why each pair turns its bearer: God to Satan, the apostle to the self-called, the crown promised to the crown given.",
+    "standing": {
+      "vision": "T · C · R",
+      "received": "H · N"
+    }
   },
   "TM-85": {
     "question": "A receiving history is an indexed series of actions?",

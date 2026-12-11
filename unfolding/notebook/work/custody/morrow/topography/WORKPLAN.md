@@ -1,5 +1,9 @@
 # Talos commentary workplan
 
+## Morrow v0.3 checkpoint (11 December)
+
+The draft is the Morrow layer's machinery (custody notebook §5.19el). §9 is on the two-sided grid: both accounts stated, each with its coded grounds and what it owes, the transition as X → Y. Next, section by section: §10, then §§5–8, §§1–4, §§11–13, the coda and the appendix. Each section's Morrow v0.2 entries fold into its cards as it moves. The 30 templated cards (TM-19–48, §§1.1–4.6) get real transitions when their sections move. The eastern letters traced by reading against the whole of Revelation, as Galatians was (CR 5.19cw), are owed to §9.8.
+
 ## v0.5 checkpoint
 
 Subject retained: *The Unfinished Original*, #1842 v1.2, at its manifest-pinned text identity. The deposited work and site are unchanged.

@@ -1,6 +1,6 @@
 # The Unfinished Original: the evidentiary topography
 
-*A commentary layer by Talos Morrow (University Moon Base Media Lab), on* The Unfinished Original *v1.2 (Lee Sharks, in the voice of Jack Feist; #1842). Working file v0.2, 10 December 2026, transformed in place from v0.1. Not deposited.*
+*A commentary layer by Talos Morrow (University Moon Base Media Lab), on* The Unfinished Original *v1.2 (Lee Sharks, in the voice of Jack Feist; #1842). Working file v0.2, 10 December 2026, transformed in place from v0.1. Not deposited. From v0.3 (11 December, CR 5.19el) the layer is built in `topography/`, section by section on the two-sided grid; this file stands for the sections not yet moved.*
 
 ---
 
@@ -519,6 +519,8 @@ The erasures are evidenced at §10, entry by entry.
 *Standing:* L
 
 ## 9. Interlude: the argument, gathered
+
+*§9 is now on the two-sided grid in `topography/` (v0.3, CR 5.19el), which supersedes the entries below; there 9.6 is corrected: Rom 3:28 and Jas 2:24 are the only two in these words, not the only sentences on justification.*
 
 **9.1** On 1.4 and 2.1–2.5.
 *Standing:* T

@@ -4,3 +4,5 @@ output/COMMENTARY.md
 output/COVERAGE.md
 output/GOSPEL-GEOMETRY.svg
 output/validation.json
+output/*.png
+output/reader-checks.json

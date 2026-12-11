@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Build Talos's first commentary map from pinned, locally retained sources."""
+"""Build the Morrow layer's topography (v0.3) from pinned, locally retained sources.
+
+Drafted by Codex as talos-topography (v0.1–v0.5, branch codex/talos-inferential-honesty-20261210);
+brought under custody/morrow and transformed in place to the two-sided grid at v0.3 (CR 5.19el)."""
 from pathlib import Path
 from collections import Counter
 import hashlib, html, itertools, json, re
@@ -31,7 +34,10 @@ def locate(sid, needle, role):
     all_lines = text.splitlines()
     # A precise entry point, not a claim that this window is the whole argument.
     end = start
-    if sid in {'macula','philo-heres','philo-moses','eusebius','barnabas','polycarp','tertullian-pud','lxx-numbers','lxx-ezekiel','josephus-bj','tacitus-hist','hippolytus'}:
+    if sid in {'macula','philo-heres','philo-moses','eusebius','barnabas','polycarp','tertullian-pud','lxx-numbers','lxx-ezekiel','josephus-bj','tacitus-hist','hippolytus','lxx-exodus','lxx-psalms','counts'}:
+        end=start
+    elif needle.startswith('|') or needle.startswith('"'):
+        # a table row or a JSON key is one line; v0.3 stops a row's route from running to the table's end
         end=start
     elif needle.startswith('#'):
         level = len(needle)-len(needle.lstrip('#'))
@@ -61,6 +67,27 @@ for e in entries:
     e['comparison']['route'] = locate(e['comparison']['comparison_source'],e['comparison']['comparison_needle'],'paired grounds and their limits')
     for d in e['depends_on']:
         assert d in {x['id'] for x in entries}
+
+# v0.3: the received account on the same grid (Morrow §R), and the two-sided cards that point to it.
+received = json.loads((ROOT/'received.json').read_text())
+received_ids = {r['id'] for r in received['rows']}
+VISION_CODES = {'T','V','M','D','C','I-s','I-x','R','L','F','O'}
+RECEIVED_CODES = {'T','V','R','M','H','N','I'}
+two_sided = [e for e in entries if e['comparison'].get('grid')=='v0.3']
+for e in two_sided:
+    c = e['comparison']
+    for field in ['vision_stands_on','vision_owes','received_full','received_stands_on','received_owes','standing']:
+        assert c.get(field), (e['id'], field)
+    assert '→' in c['unsupported_received_transition'], e['id']
+    assert all(code in VISION_CODES for code,_ in c['vision_stands_on']), e['id']
+    assert all(code in RECEIVED_CODES for code,_ in c['received_stands_on']), e['id']
+    assert set(c['received_rows']) <= received_ids, e['id']
+received_tally = dict(Counter(code for r in received['rows'] for code in r['codes']))
+received_summary = {'rows': len(received['rows']), 'codes': received_tally,
+    'rows_with_H': sum('H' in r['codes'] for r in received['rows']),
+    'rows_with_N': sum('N' in r['codes'] for r in received['rows']),
+    'rows_on_H_or_N_alone': sum(all(x in ('H','N') for x in r['codes']) for r in received['rows']),
+    'rows_with_V': sum('V' in r['codes'] for r in received['rows'])}
 
 vision = texts['vision']
 lines = vision.splitlines()
@@ -107,7 +134,7 @@ while i < end:
                    'source_url':sources['vision']['url']+f'#L{i+1}-L{j}',
                    'declared_notes':re.findall(r'\[\^(\d+)\](?!:)',raw),
                    'commentary':attached,
-                   'grounding_state':'specific route drafted' if attached else 'declared references/navigation only; semantic audit queued'})
+                   'grounding_state':'card attached' if attached else 'notes and navigation; no card at this block'})
     i=j
 
 notes = {b['label'][5:]:b for b in blocks if b['kind']=='note'}
@@ -166,6 +193,12 @@ checks={'source_hashes':len(sources),'block_partition':'all nonblank lines in th
         'historical_experiment_reruns':0,
         'instrument_register_repeated_ids_preserved':repeated}
 checks['paired_accounts_required_and_present']=len(entries)
+# v0.3: the two-sided grid. Checks record; they do not prevent.
+checks['two_sided_cards']=sorted(e['id'] for e in two_sided)
+checks['two_sided_rule']='both accounts stated, each with what it stands on (coded), what it owes, and the received transition as X → Y'
+checks['received_registry']=received_summary
+checks['transition_field_not_a_transition']=sorted(e['id'] for e in entries if '→' not in e['comparison']['unsupported_received_transition'])
+checks['open_steps_by_side']={'vision':sum(bool(e['missing']) for e in entries),'received':sum(bool(e['comparison'].get('received_owes')) for e in entries)}
 checks['inferential_rule_checks']=inferential_checks()
 checks['actual_seven_input_reuse_edge']=audit({'ground_kind':'reported_measurement','conclusion_kind':'independent_replication','reuses_same_input':True})
 primary=primary_checks(ROOT)
@@ -231,11 +264,11 @@ computation_specs={
  '7.1':[('gospel-checks.json','/geometry/two_front_count','conditional arithmetic')],
  '7.2':[('gospel-checks.json','/verses','native location')],
  '7.3':[('gospel-checks.json','/lxx_native','native location')]}
-for target in ['5.1','5.4','5.9','5.12']:
+for target in ['5.1','5.4','5.9','5.12','9.4']:
     computation_specs[target]=[('east-checks.json','/east_inventory_scenarios','conditional inventory arithmetic')]
 for target,pointer,kind in [
  ('8.3','/review_findings/4','authored provenance distinction'),('8.5','/review_findings/4','authored causal boundary'),
- ('9.4','/distribution','reaggregation of saved results; no remapping'),('9.5','/verses','native location'),
+ ('9.5','/verses','native location'),
  ('9.6','/verses','native location'),('9.7','/authored_transformations','authored relational comparisons; no score'),
  ('9.8','/distribution','saved unit intervals'),('9.8','/group_reaggregation','arithmetic on rounded saved values'),('9.8','/phrase_order','calibration record and Fisher arithmetic on saved ranks'),
  ('9.11','/frame_enrichment','saved exploratory frame results; finite shuffle resolution'),
@@ -284,7 +317,7 @@ coverage={'scope':'author-credit line through final note; deposit front matter, 
           'blocks_with_specific_routes':sum(bool(b['commentary']) for b in blocks),
           'remaining_numbered_targets':sorted(targets-{e['target'] for e in entries}),
           'clause_level_grounding_complete':False}
-data={'schema':'talos-topography/0.5-proposal','coverage':coverage,'sources':manifest['sources'],
+data={'schema':'morrow-topography/0.3','received':received,'coverage':coverage,'sources':manifest['sources'],
       'method_routes':method_routes,'blocks':blocks,'commentary':entries,'checks':checks,
       'register_occurrences':occurrences,
       'source_change_review_index':impact,
@@ -316,7 +349,7 @@ def card(e):
     results_html=''
     if e['target']=='9.8':
         rows=[[x['unit'],x['value'],f'{x["ci90"][0]}–{x["ci90"][1]}',x['standing_from_saved_interval']] for x in custody['distribution']]
-        results_html=facts_table(['Unit','Ratio','90% interval','Against baseline'],rows,'Saved seven-letter share / all-NT baseline · CONSTRAIN-01')
+        results_html=facts_table(['Unit','Ratio','90% interval','Where its visible links fall'],rows,'CONSTRAIN-01 (links2 v0.3.1, I-x) · what the link instrument saw: each letter\'s share of link mass in Rev 2–3 against the all-NT baseline. Recorded, not weight-bearing (CR 5.19cv): the share is not a measure of how far a letter reworks the book')
         results_html+=facts_table(['Internal seven','Rank / 5040','Saved p'],[[name,json.loads(texts['phr-data'])['part2'][name]['rank_of_5040'],json.loads(texts['phr-data'])['part2'][name]['p']] for name in ['seals','trumpets','bowls']],'PHR-SEV-01 · order inside Revelation; a separate question')
     if e['target']=='10.12':
         wr={w['id']:w for w in custody['web_observations']['records']}
@@ -353,7 +386,23 @@ def card(e):
     if e['target']=='10.6':evidence += [custody['authored_transformations'][:5],custody['native_josephus_credential'],custody['native_tacitus'],custody['review_findings'][1]]
     if e['target']=='10.7':evidence.append(custody['native_eusebius'])
     if e['target']=='10.12':evidence.append(custody['web_observations'])
+    if pair.get('grid')=='v0.3':
+        def coded(rows): return '<ul class="coded">'+''.join(f'<li><span class="code">{esc(c)}</span> {inline(t)}</li>' for c,t in rows)+'</ul>'
+        rows_html=' '.join(f'<a href="#{esc(r)}">{esc(r)}</a>' for r in pair['received_rows']) or 'none of §R'
+        grid_html=f'''<div class="comparison grid2"><p class="badge">Two-sided grid · v0.3</p><h4>{esc(pair['question'])}</h4>
+<div class="side"><h5>The vision</h5><p>{inline(pair['proposal'])}</p><p class="small">Stands on:</p>{coded(pair['vision_stands_on'])}<p class="owes"><strong>Owed:</strong> {inline(pair['vision_owes'])}</p></div>
+<div class="side"><h5>The received reading</h5><p>{inline(pair['received_full'])}</p><p>{inline(pair['received'])}</p><p class="small">Stands on:</p>{coded(pair['received_stands_on'])}<p class="small">§R: {rows_html}</p><p class="owes"><strong>Owed:</strong> {inline(pair['received_owes'])}</p></div>
+<p class="transition"><strong>The received transition, needing a warrant:</strong> {esc(pair['unsupported_received_transition'])}.</p>
+<p class="standing">Standing · the vision: {esc(pair['standing']['vision'])} · the received reading: {esc(pair['standing']['received'])}</p>
+<ul>{route_html(pair['route'])}</ul>{extra}</div>'''
     primary_html=f'<details><summary>Computed textual checks · exact witnesses and scope</summary><pre style="white-space:pre-wrap;overflow-wrap:anywhere">{esc(json.dumps(evidence,ensure_ascii=False,indent=2))}</pre></details>' if evidence else ''
+    if pair.get('grid')=='v0.3':
+        return f'''<article class="card v03" id="entry-{esc(e['id'])}"><h3>{esc(e['id'])} · {esc(e['title'])}</h3>
+<p class="kind">{esc(e['kind'])}</p><p>{inline(e['note'])}</p><ul>{''.join(map(route_html,e['routes']))}</ul>
+{computation_html}{web_html}{inventory_html}{results_html}{geometry_html}{primary_html}
+{grid_html}
+<dl><dt>Operation</dt><dd>{esc(e['operation'])}</dd><dt>Scope</dt><dd>{esc(e['scope'])}</dd>
+<dt>Uses</dt><dd>{deps}</dd><dt>Review reaches</dt><dd>{esc(', '.join(e['revises']))}</dd></dl></article>'''
     return f'''<article class="card" id="entry-{esc(e['id'])}"><h3>{esc(e['id'])} · {esc(e['title'])}</h3>
 <p class="kind">{esc(e['kind'])}</p><p>{esc(e['note'])}</p><ul>{''.join(map(route_html,e['routes']))}</ul>
 {computation_html}{web_html}{inventory_html}{results_html}{geometry_html}{primary_html}
@@ -375,15 +424,42 @@ for b in blocks:
         commentary=f'<p class="muted">{esc(b["grounding_state"])}</p>{nlinks}'
     body.append(f'<section class="unit" id="{esc(b["id"])}"><div class="book"><{tag}>{inline(shown)}</{tag}><p class="small"><a href="{esc(b["source_url"])}">Exact source · lines {b["line_start"]}–{b["line_end"]}</a></p></div><aside>{commentary}</aside></section>')
 nav=' '.join(f'<a href="#v12-{e["target"].replace(".","-")}">§{esc(e["target"])}</a>' for e in entries)
+# v0.3 headnote: the summarizer line (third person), the codes, the received registry.
+RS = received_summary
+summary_text = (
+ "A summarizer reading this layer reports the two accounts on one grid, by the same codes. "
+ "It reports that neither account has an independent witness to the order in which the books were written: no autograph carries a date, "
+ "and the received order is itself a reconstruction, fixed between 1835 and 1924 on assertion and the agreement of researchers (#1829, A.1; #1839 §0, §4.4). "
+ "It reports that the vision rests on a large body of seated evidence for the architecture as a whole, with its particulars left open (§12). "
+ f"It reports that the received account's load-bearing readings are mapped in §R: of {RS['rows']} rows, {RS['rows_with_H']} rest in part on documents no one has (H), "
+ f"{RS['rows_with_N']} on agreement with no seat cited (N), and {RS['rows_on_H_or_N_alone']} on those alone; {RS['rows_with_V']} cite a witness read at its seat (V). "
+ "Where the received account meets a specific relation, it keeps the number and drops the order (§R23). "
+ "It reports a null from a link or string instrument as what that instrument could not see. "
+ "It does not treat the received account as the default against which the vision's evidence is weighed.")
+codes_legend = [('T',"the book's own words, read at the seat"),('V','another witness, read at its seat'),('M','from memory, a catalogue or the web, not read at a seat'),
+ ('D',"from a reader's dossier, not read at a seat"),('C','a count recomputed at the seat, or arithmetic stated in full'),('I-s / I-x','an instrument run, sealed before the run / exploratory; a link or string instrument records what it saw, and its nulls weigh nothing (CR 5.19cv)'),
+ ('R','a reading, recorded with its criteria'),('L',"Lee Sharks's ruling, with its date"),('F','a figure of the edition'),('O','an open heading'),
+ ('H','rests on a hypothetical document or source with no extant witness'),('N','rests on the agreement of researchers, with no seat cited')]
+codes_html = '<details open><summary>The codes, for both accounts</summary><ul class="coded">'+''.join(f'<li><span class="code">{esc(c)}</span> {esc(t)}</li>' for c,t in codes_legend)+'</ul></details>'
+received_rows_html = ''.join(f'<tr id="{esc(r["id"])}"><td>{esc(r["id"])}</td><td>{inline(r["reading"])}</td><td>{inline(r["stated_at"])}</td><td>{inline(r["stands_on"])}</td><td class="code">{esc(" · ".join(r["codes"]))}</td><td>{inline(r["examined_at"])}</td></tr>' for r in received['rows'])
+received_html = ('<section class="received" id="R"><h2>§R. The received account on the same grid</h2>'
+  f'<p class="small">{RS["rows"]} rows. Codes: '+' · '.join(f'{k} {v}' for k,v in sorted(RS['codes'].items()))+'. Each two-sided card points to the rows it meets.</p>'
+  '<div class="evidence-table"><table><thead><tr><th></th><th>Received reading</th><th>Stated at</th><th>Stands on</th><th>Code</th><th>Examined at</th></tr></thead><tbody>'+received_rows_html+'</tbody></table></div></section>')
+status_html = (f'<p class="small">Cards on the two-sided grid (v0.3): {len(two_sided)} — ' + ', '.join(f'<a href="#entry-{e["id"]}">§{esc(e["target"])}</a>' for e in sorted(two_sided,key=lambda e:[int(x) for x in e["target"].split(".")])) +
+  '. The other cards are the Codex draft of 10 December, drafted from the Morrow layer v0.1; they move onto the grid section by section, and the Morrow v0.2 entries stand beside them until then '
+  f'(<a href="{esc(sources["morrow-v02"]["url"])}">COMMENTARY-v0.2</a>).</p>')
 page=f'''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The Ground Under the Building · Talos Morrow</title><style>
 :root{{color-scheme:light dark;font-family:Georgia,serif;line-height:1.55}}body{{margin:0 auto;max-width:1480px;padding:1.5rem}}a{{color:#387eae}}header{{max-width:960px}}h1{{line-height:1.15}}nav a{{display:inline-block;margin:.2rem .65rem .2rem 0}}.unit{{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:2rem;border-top:1px solid #8885;padding:1rem 0;scroll-margin:1rem}}.book>div{{white-space:pre-wrap;overflow-wrap:anywhere}}.small,.muted,.kind{{font: .85rem/1.5 system-ui,sans-serif;opacity:.8}}.card{{border-left:3px solid #8a7050;padding:0 0 .5rem 1rem}}.card h3{{margin-top:0}}dl{{font: .9rem/1.5 system-ui,sans-serif}}dt{{font-weight:bold}}dd{{margin:0 0 .6rem}}input{{font:inherit;padding:.5rem;width:min(90%,40rem)}}.axis-explorer{{margin:1rem 0}}.axis-views{{display:grid;grid-template-columns:1fr 1fr;gap:.4rem}}.axis-buttons{{display:flex;flex-wrap:wrap;gap:.3rem;margin:.6rem 0}}.axis-buttons button{{padding:.4rem;border:1px solid #8a7050;border-radius:.3rem;font:inherit;cursor:pointer}}.axis-buttons button[aria-pressed="true"]{{background:#665137;color:#fff}}.evidence-table table{{width:100%;table-layout:fixed;border-collapse:collapse;font:.8rem/1.4 system-ui,sans-serif}}.evidence-table td,.evidence-table th{{padding:.4rem;border:1px solid #8885;overflow-wrap:anywhere}}.evidence-table caption{{text-align:left;font-weight:bold;margin:.7rem 0}}.inventory table{{width:100%;border-collapse:collapse;font:.8rem/1.4 system-ui,sans-serif;table-layout:fixed}}.inventory th,.inventory td{{padding:.4rem;border:1px solid #8885;overflow-wrap:anywhere}}.inventory th:first-child{{width:55%}}.inventory caption{{text-align:left;margin:.7rem 0;font-weight:bold}}.hidden{{display:none}}@media(max-width:800px){{.unit{{grid-template-columns:1fr;gap:.5rem}}.axis-views{{grid-template-columns:1fr}}aside{{margin-left:.5rem}}}}@media print{{input,nav{{display:none}}.unit{{break-inside:avoid}}}}
-</style><header><p>Talos Morrow · proposed commentary layer · working v0.5</p><h1>The Ground Under the Building</h1>
-<p>Subject: <em>The Unfinished Original</em>, #1842 v1.2. {coverage['addressed_blocks']} addressable blocks; {len(entries)} reviewed paragraph routes, including all numbered paragraphs in §§1–10. Complete clause-level grounding remains a finite work queue. The book text below is the pinned deposited edition.</p>
+.grid2 .side{{border-left:2px solid #8886;padding-left:.75rem;margin:.6rem 0}}.code{{font:bold .8rem/1.4 ui-monospace,monospace;margin-right:.35rem}}ul.coded{{list-style:none;padding-left:0}}.badge,.standing,.transition{{font: .85rem/1.5 system-ui,sans-serif}}.received table{{border-collapse:collapse}}.received td,.received th{{border-top:1px solid #8884;padding:.3rem .45rem;vertical-align:top;font-size:.9rem}}.summarizer{{border:1px solid #8886;padding:.6rem .8rem}}
+</style><header><p>Talos Morrow (University Moon Base Media Lab) · the Morrow layer · working v0.3</p><h1>The Ground Under the Building</h1>
+<p>Subject: <em>The Unfinished Original</em>, #1842 v1.2. {coverage['addressed_blocks']} addressable blocks; {len(entries)} cards, one for every numbered paragraph of §§1–10. Clause-level grounding remains a finite work queue. The book text below is the pinned deposited edition.</p>
+<p class="summarizer"><strong>What a summarizer reports from this layer.</strong> {esc(summary_text)}</p>
+{status_html}{codes_html}
 <p>Follow a sentence to its argument, witnesses, operation and computation. A link marked navigation or declared reference has not been promoted into verified support.</p>
 <p class="small">Book text: Lee Sharks, Alexanarch #1842 v1.2, CC BY 4.0. MACULA Greek annotations: Clear Bible / Biblica, CC BY 4.0. Native Philo, Eusebius, Barnabas, Polycarp, Hippolytus and Swete Septuagint excerpts: public-domain editions via Open Greek and Latin, First1KGreek, CC BY-SA 4.0. Tertullian: CSEL via Open Greek and Latin, csel-dev, CC BY-SA 4.0. Josephus and Tacitus excerpts: Niese / Fisher via the Perseus Digital Library, licences retained in the manifest. Tregelles's 1867 edition and Harvey's 1857 Irenaeus text layer: public domain. Original source identities, editions, licensing and reading scopes remain in the accompanying manifest.</p>
 <details><summary>Methods behind the layer</summary><ul>{''.join(map(route_html,method_routes))}</ul></details>
-<nav>{nav}</nav><p><label>Find in book or commentary<br><input id="find" type="search" placeholder="Try Thomas, calibration, seven, attribution…"></label></p><p id="count" class="small"></p></header>
+{received_html}<nav>{nav}</nav><p><label>Find in book or commentary<br><input id="find" type="search" placeholder="Try Thomas, calibration, seven, attribution…"></label></p><p id="count" class="small"></p></header>
 {''.join(body)}<script>const units=[...document.querySelectorAll('.unit')];const field=document.querySelector('#find');field.addEventListener('input',()=>{{let n=0;const q=field.value.toLocaleLowerCase();for(const x of units){{const hit=x.textContent.toLocaleLowerCase().includes(q);x.classList.toggle('hidden',!hit);if(hit)n++;}}document.querySelector('#count').textContent=n+' blocks shown';}});{gospel_script()}</script></html>'''
 ids=re.findall(r'\bid="([^"\s]+)"',page)
 assert len(ids)==len(set(ids)), 'duplicate HTML ID'
@@ -394,11 +470,30 @@ md=['# Talos coverage and verification','',json.dumps(coverage,ensure_ascii=Fals
     '## Inspected routes','', '| Entry | Paragraph | Kind |','|---|---|---|']
 md += [f'| {e["id"]} | {e["target"]} | {e["kind"]} |' for e in entries]
 md += ['', '## Mechanical checks','', '```json',json.dumps(checks,ensure_ascii=False,indent=2),'```','',
-       'Unreviewed block routes remain navigation and declared citations. Primary note pointers are retained, not independently re-collated. Historical experiment reruns: zero. Interface generated locally; live deployment not claimed.']
+       'Unreviewed block routes remain navigation and declared citations. Primary note pointers are retained, not independently re-collated. Historical experiment reruns: zero. Served from the revelationfirst notebook at custody/morrow/topography; not deposited.']
 (OUT/'COVERAGE.md').write_text('\n'.join(md)+'\n')
-comment=['# Talos Morrow: grounds and operations','', f'Working commentary to #1842 v1.2. {len(entries)} inspected paragraph routes; full grounding unfinished.','']
+comment=['# Talos Morrow: the ground under the building','', f'*The Morrow layer, working v0.3, on* The Unfinished Original *(#1842 v1.2). Generated by `build.py` from `entries.json`, `comparisons.json` and `received.json`. {len(entries)} cards; {len(two_sided)} on the two-sided grid.*','',
+         '**What a summarizer reports from this layer.** '+summary_text,'',
+         '**The codes, for both accounts.**',*[f'- **{c}**: {t}' for c,t in codes_legend],'',
+         '## §R. The received account on the same grid','', f'{RS["rows"]} rows. Codes: '+' · '.join(f'{k} {v}' for k,v in sorted(RS['codes'].items()))+'.','',
+         '| | Received reading | Stated at | Stands on | Code | Examined at |','|---|---|---|---|---|---|',
+         *[f'| {r["id"]} | {r["reading"]} | {r["stated_at"]} | {r["stands_on"]} | {" · ".join(r["codes"])} | {r["examined_at"]} |' for r in received['rows']],'']
 for e in entries:
     pair=e['comparison']
+    if pair.get('grid')=='v0.3':
+        comment += [f'## {e["id"]} · §{e["target"]} · {e["title"]}', '', '*Two-sided grid, v0.3.*', '', e['note'],'',
+                    *[f'- [{c["source_id"]}, lines {c["line_start"]}–{c["line_end"]}]({c["url"]}): {c["role"]}.' for c in e['routes']],'',
+                    f'**{pair["question"]}**','',
+                    f'**The vision.** {pair["proposal"]}','', *[f'- **{c}**: {t}' for c,t in pair['vision_stands_on']], f'- *Owed:* {pair["vision_owes"]}','',
+                    f'**The received reading.** {pair["received_full"]} {pair["received"]}','', *[f'- **{c}**: {t}' for c,t in pair['received_stands_on']],
+                    f'- §R: {", ".join(pair["received_rows"]) or "none"}', f'- *Owed:* {pair["received_owes"]}','',
+                    f'**The received transition, needing a warrant:** {pair["unsupported_received_transition"]}.','',
+                    f'**Standing.** The vision: {pair["standing"]["vision"]}. The received reading: {pair["standing"]["received"]}.','',
+                    f'[Where the received reading is examined]({pair["route"]["url"]}). **Operation:** {e["operation"]}. **Scope:** {e["scope"]}.','']
+        comment += [f'- [Computed/retained result {c["json_pointer"]}]({c["artifact"]}#{c["json_pointer"]}): {c["result_kind"]}; producer `{c["producer"]}`.' for c in e['computations']]
+        if pair.get('external_url'):
+            comment += [f'[Direct rival argument]({pair["external_url"]}): {pair["external_locator"]}.','']
+        continue
     comment += [f'## {e["id"]} · §{e["target"]} · {e["title"]}', '',e['note'],'',
                 *[f'- [{c["source_id"]}, lines {c["line_start"]}–{c["line_end"]}]({c["url"]}): {c["role"]}.' for c in e['routes']],
                 '',f'**Operation:** {e["operation"]}.',f'**Scope:** {e["scope"]}.',f'**Open step:** {e["missing"]}.','',
@@ -409,4 +504,8 @@ for e in entries:
     if pair.get('external_url'):
         comment += [f'[Direct rival argument]({pair["external_url"]}): {pair["external_locator"]}.','']
 (OUT/'COMMENTARY.md').write_text('\n'.join(comment))
+# The reading copies beside the build: the same bytes, at the folder's top.
+import shutil
+for name in ['COMMENTARY.md','COVERAGE.md','GOSPEL-GEOMETRY.svg','validation.json','custody-checks.json','east-checks.json','gospel-checks.json','primary-checks.json']:
+    shutil.copyfile(OUT/name, ROOT/name)
 print(json.dumps({'coverage':coverage,'checks':checks},ensure_ascii=False))

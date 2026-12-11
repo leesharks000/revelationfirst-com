@@ -31,6 +31,8 @@ Reaggregation from the saved integer ranks reproduces the nominal Fisher result:
 
 The whole-book spread comparison is a separate measure, with its size controls retained. Thus the vision's universal catholic-seven wording exceeds the enrichment result; the positive Johannine concentration and the other located relations remain. #1839 §8.1 already states this differentiation. The reader now presents the saved intervals directly beside §9.8.
 
+*Withdrawn at Morrow v0.3 (custody notebook §5.19el, 11 December): the sentence above that the vision's catholic-seven wording exceeds the enrichment result reads a link instrument's intervals as weight against the vision. CONSTRAIN-01 is of the class withdrawn as evidence at §5.19cv. The intervals stay, recorded as what the instrument saw; the §9.8 card now carries both accounts on one grid.*
+
 **FRAME-01** retains seven of nine nominal opening/closing enrichments toward Revelation's own prescript/epilogue; Galatians and 2 Thessalonians are outside that subset. The target differs from the church-letter frames. The saved zero p entries are zero exceedances in 200 shuffles, not zero probability. The exploratory frame assignment does not overturn SEVEN-01's failed global organization test. No original experiment or link matrix was replayed in this build.
 
 The broader links2 v0.3.1 producer is also pinned. It declares lemma, root, opposition, meaning field, pairs, frames and labelled transforms, spans and reciprocity. PHR's narrower pair-only result is not advertised as an all-links mapping. The new authored relational records preserve opposed bearers, changed predicates, cognates and distributed configurations where an exact-lemma census alone would miss the operation.

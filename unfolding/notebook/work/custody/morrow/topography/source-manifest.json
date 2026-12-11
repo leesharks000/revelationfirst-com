@@ -572,6 +572,114 @@
       "sha256": "602e61abd4fd3441f87fe5e44658941d5f13970622518f810e3e2d4adca21fc1",
       "bytes": 21595,
       "url": "https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/instrument/links2.py"
+    },
+    {
+      "id": "lxx-exodus",
+      "file": "lxx-exodus.txt",
+      "repository": "leesharks000/alexanarch",
+      "commit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+      "path": "data/corpora/lxx-swete/text/tlg002-Ἔξοδος.txt",
+      "git_blob": "b99c22969efbad8fb8e71e104181223b2eb31ecd",
+      "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/lxx-swete/text/tlg002-Ἔξοδος.txt",
+      "read_scope": "Swete LXX Exodus; 25:31 (six branches, three each side) and 25:37 (seven lamps), Swete numbering",
+      "sha256": "62212e7ee06bcad75be966c7fa0d7dd37da90ffc4193ae6fb1f4401b12b73245",
+      "bytes": 315929
+    },
+    {
+      "id": "lxx-psalms",
+      "file": "lxx-psalms.txt",
+      "repository": "leesharks000/alexanarch",
+      "commit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+      "path": "data/corpora/lxx-swete/text/tlg027-Ψαλμοί.txt",
+      "git_blob": "32b5111d93b2804674317596e800b431d94bf0a6",
+      "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/lxx-swete/text/tlg027-Ψαλμοί.txt",
+      "read_scope": "Swete LXX Psalms; 89:4 (a thousand years as a day)",
+      "sha256": "db2de05c20f682327c6d7f53292518797b40164944aa0cf281ff78246e6fa2e4",
+      "bytes": 456462
+    },
+    {
+      "id": "depart",
+      "file": "talos-depart-pinned.md",
+      "repository": "leesharks000/alexanarch",
+      "commit": "14707fdabc175d4d310b2e51319dabb4695506a7",
+      "path": "data/texts/AXN-0DDC-text.md",
+      "git_blob": "a54f55dda7222664cdb4316b3e4dbac0efe5063f",
+      "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0DDC-text.md",
+      "read_scope": "1829 Depart from Me; how the received account was fixed (A.1, §5)",
+      "sha256": "1d3062e0333a74fceb5a0aa9b28ff9f0a27553b55ebd836f9983fdf598583c82",
+      "bytes": 156809
+    },
+    {
+      "id": "iknow",
+      "file": "talos-iknow-pinned.md",
+      "repository": "leesharks000/alexanarch",
+      "commit": "14707fdabc175d4d310b2e51319dabb4695506a7",
+      "path": "data/texts/AXN-0C29-text.md",
+      "git_blob": "3f66334e43aa91b45ef3728f55d828ebb722a4c4",
+      "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0C29-text.md",
+      "read_scope": "1746 I Know You Are, But What Am I?; the hypothetical sayings source given evidentiary standing",
+      "sha256": "2b27242c2bebc2d25036c044a37664420205c0ec0a40fbc7aa69d1da50ca098a",
+      "bytes": 67949
+    },
+    {
+      "id": "custody-now",
+      "file": "custody-relations-c37ff15.md",
+      "repository": "leesharks000/revelationfirst-com",
+      "commit": "c37ff154db73d62d3909e098b9d07ce494443b53",
+      "path": "unfolding/notebook/work/custody/CUSTODY-RELATIONS.md",
+      "git_blob": "ef4015cbbb1d99defd380885a89938f55ec83ea8",
+      "url": "https://github.com/leesharks000/revelationfirst-com/blob/c37ff154db73d62d3909e098b9d07ce494443b53/unfolding/notebook/work/custody/CUSTODY-RELATIONS.md",
+      "read_scope": "custody notebook at 11 Dec 01:1x; rows 5.18–5.19ek, including 5.19cv (string instruments withdrawn as evidence) and 5.19ei (the Morrow layer, its withdrawals)",
+      "sha256": "79512402a2c05b4d6317c1176a7ed0342933f869e77c22590c86b5b35606a98e",
+      "bytes": 354920
+    },
+    {
+      "id": "hub-inventory",
+      "file": "hub-inventory.md",
+      "repository": "leesharks000/revelationfirst-com",
+      "commit": "c37ff154db73d62d3909e098b9d07ce494443b53",
+      "path": "unfolding/notebook/work/custody/paper/HUB-INVENTORY.md",
+      "git_blob": "676de98efde6266f29a22c49af4bbc68d6a77fa1",
+      "url": "https://github.com/leesharks000/revelationfirst-com/blob/c37ff154db73d62d3909e098b9d07ce494443b53/unfolding/notebook/work/custody/paper/HUB-INVENTORY.md",
+      "read_scope": "rare items Revelation shares with a single letter; grades A–C",
+      "sha256": "16a47da439c181ef7a47c31fb4bc53ec5a6074d37865a266a3961d30568ae09d",
+      "bytes": 13376
+    },
+    {
+      "id": "galatians-trace",
+      "file": "galatians-trace.md",
+      "repository": "leesharks000/revelationfirst-com",
+      "commit": "c37ff154db73d62d3909e098b9d07ce494443b53",
+      "path": "unfolding/notebook/work/custody/paper/GALATIANS-TRACE.md",
+      "git_blob": "2987ad56057690ff294c3e937774b99fa6b38e50",
+      "url": "https://github.com/leesharks000/revelationfirst-com/blob/c37ff154db73d62d3909e098b9d07ce494443b53/unfolding/notebook/work/custody/paper/GALATIANS-TRACE.md",
+      "read_scope": "Galatians traced by reading against its sources; the totals table",
+      "sha256": "9097331f20c9365c80213d9ad0ee482ff06f60c6a879c47f8dfad88ec7233901",
+      "bytes": 26383
+    },
+    {
+      "id": "counts",
+      "file": "morrow-counts.json",
+      "repository": "leesharks000/revelationfirst-com",
+      "commit": "c37ff154db73d62d3909e098b9d07ce494443b53",
+      "path": "unfolding/notebook/work/custody/morrow/counts.json",
+      "git_blob": "4108d2ccf19f0f6926ae5a1dc2c6b88479d0a53f",
+      "url": "https://github.com/leesharks000/revelationfirst-com/blob/c37ff154db73d62d3909e098b9d07ce494443b53/unfolding/notebook/work/custody/morrow/counts.json",
+      "read_scope": "the Morrow layer counts at the seat",
+      "sha256": "d4609573e73f47a64508705fafef019ae376c2ab38f0e7f416ddc971e3a58387",
+      "bytes": 8477
+    },
+    {
+      "id": "morrow-v02",
+      "file": "morrow-commentary-v0.2.md",
+      "repository": "leesharks000/revelationfirst-com",
+      "commit": "c37ff154db73d62d3909e098b9d07ce494443b53",
+      "path": "unfolding/notebook/work/custody/morrow/COMMENTARY-v0.2.md",
+      "git_blob": "e6044f23a382034c6b573c8db60cfc2bc0b9a8c3",
+      "url": "https://github.com/leesharks000/revelationfirst-com/blob/c37ff154db73d62d3909e098b9d07ce494443b53/unfolding/notebook/work/custody/morrow/COMMENTARY-v0.2.md",
+      "read_scope": "the Morrow layer v0.2: headnote H.1–H.10, §R, entries for every paragraph",
+      "sha256": "8875b51d1d53514f17be08cd5c552b9afe13300fa3d65e700a9e8c46c3b4ed41",
+      "bytes": 54285
     }
   ]
 }

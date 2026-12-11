@@ -63,14 +63,14 @@
 | TM-07 | 5.11 | architectural inference |
 | TM-08 | 5.5 | placement argument |
 | TM-09 | 6.8 | finite combinatorial fact plus literary interpretation |
-| TM-10 | 9.8 | reported measurements and interpretation |
-| TM-11 | 9.9 | comparative historical argument |
-| TM-12 | 9.11 | negative experimental result and calibration history |
+| TM-10 | 9.8 | sealed and exploratory measurements, with the reading they await |
+| TM-11 | 9.9 | direction argued at the body; relation at the letter |
+| TM-12 | 9.11 | failed and held results, each at its address |
 | TM-13 | 10.3 | philological argument and bounded reception study |
 | TM-14 | A.3 | source-critical argument |
 | TM-15 | A.5 | reception and provenance argument |
 | TM-16 | A.7 | documented reception use |
-| TM-17 | 9.10 | structural counterfactual |
+| TM-17 | 9.10 | the collection, taken apart part by part |
 | TM-18 | 13.3 | editorial specification and institutional claims |
 | TM-19 | 1.1 | located textual grounds and comparative inference |
 | TM-20 | 1.2 | located textual grounds and comparative inference |
@@ -131,13 +131,13 @@
 | TM-75 | 8.4 | paired generative, measured and receiving-history route |
 | TM-76 | 8.5 | paired generative, measured and receiving-history route |
 | TM-77 | 8.6 | paired generative, measured and receiving-history route |
-| TM-78 | 9.1 | paired generative, measured and receiving-history route |
-| TM-79 | 9.2 | paired generative, measured and receiving-history route |
-| TM-80 | 9.3 | paired generative, measured and receiving-history route |
-| TM-81 | 9.4 | paired generative, measured and receiving-history route |
-| TM-82 | 9.5 | paired generative, measured and receiving-history route |
-| TM-83 | 9.6 | paired generative, measured and receiving-history route |
-| TM-84 | 9.7 | paired generative, measured and receiving-history route |
+| TM-78 | 9.1 | the book's own figures, gathered |
+| TM-79 | 9.2 | a shape and its reading, at their seats |
+| TM-80 | 9.3 | an ancient witness, read word by word |
+| TM-81 | 9.4 | a count under a declared grouping rule |
+| TM-82 | 9.5 | speaker and addressee, read at the locus |
+| TM-83 | 9.6 | citation and answer, counted at the seat |
+| TM-84 | 9.7 | paired wording, read for its bearer |
 | TM-85 | 10.1 | paired generative, measured and receiving-history route |
 | TM-86 | 10.2 | paired generative, measured and receiving-history route |
 | TM-87 | 10.4 | paired generative, measured and receiving-history route |
@@ -154,7 +154,7 @@
 
 ```json
 {
-  "source_hashes": 44,
+  "source_hashes": 53,
   "block_partition": "all nonblank lines in the declared body scope, exactly once",
   "gospel_matchings": [
     [
@@ -201,6 +201,70 @@
     "RA-CTL-01": 2
   },
   "paired_accounts_required_and_present": 95,
+  "two_sided_cards": [
+    "TM-10",
+    "TM-11",
+    "TM-12",
+    "TM-17",
+    "TM-78",
+    "TM-79",
+    "TM-80",
+    "TM-81",
+    "TM-82",
+    "TM-83",
+    "TM-84"
+  ],
+  "two_sided_rule": "both accounts stated, each with what it stands on (coded), what it owes, and the received transition as X → Y",
+  "received_registry": {
+    "rows": 23,
+    "codes": {
+      "V": 7,
+      "N": 11,
+      "R": 2,
+      "H": 9,
+      "M": 1
+    },
+    "rows_with_H": 9,
+    "rows_with_N": 11,
+    "rows_on_H_or_N_alone": 14,
+    "rows_with_V": 7
+  },
+  "transition_field_not_a_transition": [
+    "TM-19",
+    "TM-20",
+    "TM-21",
+    "TM-22",
+    "TM-23",
+    "TM-24",
+    "TM-25",
+    "TM-26",
+    "TM-27",
+    "TM-28",
+    "TM-29",
+    "TM-30",
+    "TM-31",
+    "TM-32",
+    "TM-33",
+    "TM-34",
+    "TM-35",
+    "TM-36",
+    "TM-37",
+    "TM-38",
+    "TM-39",
+    "TM-40",
+    "TM-41",
+    "TM-42",
+    "TM-43",
+    "TM-44",
+    "TM-45",
+    "TM-46",
+    "TM-47",
+    "TM-48"
+  ],
+  "open_steps_by_side": {
+    "vision": 95,
+    "received": 11
+  },
   "inferential_rule_checks": {
     "kind": "synthetic rule checks, not historical experiments",
     "fixtures": [
@@ -1044,7 +1108,7 @@
     "review_findings": [
       {
         "target": "9.8",
-        "finding": "The saved seven-share result differentiates the east: only 1–3 John have intervals wholly above baseline. This corrects a universal enrichment report without negating their positive relations or the distinct whole-book spread comparison."
+        "finding": "CONSTRAIN-01 is a links2 instrument, of the class that sees a fraction of the rewriting (CR 5.19cv). Its saved seven-share intervals record where its visible links fall: 1–3 John above baseline, James and Jude at it, 1–2 Peter and Hebrews below. What it found, it found: the east held more tightly than Paul, Paul closest to the whole book. The intervals are not a measure of how far a letter reworks the book, and they do not correct the vision. The v0.5 finding that they did is withdrawn (CR 5.19el); the degree of the reworking is owed to each eastern letter traced by reading."
       },
       {
         "target": "10.6",
@@ -1612,4 +1676,4 @@
 }
 ```
 
-Unreviewed block routes remain navigation and declared citations. Primary note pointers are retained, not independently re-collated. Historical experiment reruns: zero. Interface generated locally; live deployment not claimed.
+Unreviewed block routes remain navigation and declared citations. Primary note pointers are retained, not independently re-collated. Historical experiment reruns: zero. Served from the revelationfirst notebook at custody/morrow/topography; not deposited.

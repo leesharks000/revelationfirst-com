@@ -397,9 +397,9 @@
   {
     "id": "TM-10",
     "target": "9.8",
-    "title": "Route the eastern distribution at its actual grain",
-    "kind": "reported measurements and interpretation",
-    "note": "PHR-SEV-01’s saved calibration passes all four declared bars. Its internal Revelation ordering gives rank probabilities 0.4768 (seals), 0.0190 (trumpets), 0.1421 (bowls), with nominal Fisher p 0.0384; the build reproduces that arithmetic from integer ranks. This is a pair-only, unordered-lemma instrument and no cross-book assignment follows. CONSTRAIN-01 gives intervals wholly above baseline for 1–3 John, around baseline for James/Jude and below for Peter/Hebrews. Its whole-book spread comparison is a different measure, with size checks retained. Thus the paragraph’s universal catholic-seven enrichment wording exceeds that result; the eastern differentiation is the result to carry.",
+    "title": "The order kept; the fronts held differently",
+    "kind": "sealed and exploratory measurements, with the reading they await",
+    "note": "Note 26 gives two grounds. The order: PHR-SEV-01 was sealed before its run (CR 5.19ba) and calibrated inside the book on its own given links (each title to its chapter-1 source, 7 of 7; each promise to its fulfilment, 7 of 7; the promises told apart, 6 of 7; the thief and the garments). It finds the churches' order kept against the seals, trumpets and bowls together: Fisher p 0.038, the trumpets alone 0.019. The fronts: CONSTRAIN-01 (CR 5.19bn) finds the eastern letters held more tightly than Paul's, which sit closest to the book's whole spread (p 0.013; with Hebrews 0.029); within the east, 1–3 John are held to the seven and the close, and 1 Peter, 2 Peter, Jude and Hebrews to other places of the book. CONSTRAIN-01 is an exploratory link instrument, of the class that sees a fraction of the rewriting (CR 5.19cv; Morrow H.8). What it found is recorded as found, at that standing; where its visible links fall is not a measure of where a letter's reworking falls; and where it did not separate the fronts (the share in Rev 2–3, p 0.17) it records what it could not see. Read in both verses, the rare items Revelation shares with one eastern letter come from the book's frame and a few scenes: the crown of life (Jas 1:12; Rev 2:10), Elijah's closed heaven (Jas 5:17–18; Rev 11:6), the incipit (1 Pet 1:7, 13; Rev 1:1), the doxology (1 Pet 4:11; Rev 1:6), Babylon's burning (1 Pet 4:12; Rev 18:9, 18), the thousand years (2 Pet 3:8; Rev 20:2–7), Michael (Jude 9; Rev 12:7) (HUB-INVENTORY).",
     "sources": [
       [
         "vision",
@@ -435,11 +435,46 @@
         "links2-code",
         "COVERAGE (what this instrument can see",
         "declared broader link kinds"
+      ],
+      [
+        "custody-now",
+        "| 5.19ba |",
+        "PHR-SEV-01, sealed"
+      ],
+      [
+        "custody-now",
+        "| 5.19bn |",
+        "CONSTRAIN-01, the fronts held differently"
+      ],
+      [
+        "custody-now",
+        "| 5.19cv |",
+        "the string instruments withdrawn as evidence"
+      ],
+      [
+        "hub-inventory",
+        "## A. No Septuagint antecedent",
+        "the rare items, grade A"
+      ],
+      [
+        "galatians-trace",
+        "| **Galatians** |",
+        "Galatians, 145 of 149 verses recomposed"
+      ],
+      [
+        "counts",
+        "\"9.8 the thousand years\"",
+        "the thousand years counted"
+      ],
+      [
+        "lxx-psalms",
+        "Ψαλμοί 89:4\t",
+        "the received reading's antecedent for 2 Pet 3:8"
       ]
     ],
-    "operation": "aggregate and compare distributions under source-defined units",
-    "scope": "source-reported populations and boundaries",
-    "missing": "independently calibrate the combined joint null and compare distributions at the same declared grain; no original experiment was rerun here",
+    "operation": "record what each instrument saw, at its grain and standing",
+    "scope": "Revelation's sevens; both fronts",
+    "missing": "The degree to which each eastern letter reworks the book as a whole, at the letter's grain: each letter traced by reading against the whole of Revelation, as Galatians was traced against its sources (145 of 149 verses inside recomposed units; CR 5.19cw). That trace, not a share of link mass, is what weighs 'close to the seven'.",
     "depends_on": [],
     "revises": [
       "9.8"
@@ -448,9 +483,9 @@
   {
     "id": "TM-11",
     "target": "9.9",
-    "title": "Locate the body-level arrow",
-    "kind": "comparative historical argument",
-    "note": "Follow #1839 §§5–7 for the positive argument and §8.4 for the unsuccessful item-level directional instruments. The latter does not supply the former's warrant. The proposed arrow is carried by a comparative account of genre, reading mediation and realization. Talos's method supplies a distinction among identified direction, calibrated discrimination, underdetermination and specified misleading conditions.",
+    "title": "Direction, at the level of the body",
+    "kind": "direction argued at the body; relation at the letter",
+    "note": "Direction is argued at the level of the body and relation at the level of the letter (Lee, 10 Dec 09:37, 09:46; CR 5.19cd). The argument: the genre the standing account assumes (#1839 §5; LETTERS-03 places the seven far from the Greek letter, between edict and oracle); Revelation as a reader of the letters, the other end (§6: ten rare items with no Septuagint antecedent, fifteen more unique in the New Testament with one); the account without the asymmetry (§7); the two accounts set side by side (§9.5). No lexical instrument identifies direction, in either direction: four directional instruments failed calibration (§8.4), and #1834 shows why none can. The received rival argued at length is Frankfurter's: shared epistolary phrasing, and a Pauline collection as the authority Revelation models itself on.",
     "sources": [
       [
         "epistles",
@@ -471,11 +506,26 @@
         "arrow",
         "### 16.1 Four standings",
         "formal distinctions"
+      ],
+      [
+        "custody-now",
+        "| 5.19cd |",
+        "direction at the body, relation at the letter"
+      ],
+      [
+        "epistles",
+        "6.4. **What that grant costs.**",
+        "what the late-Revelation account must grant"
+      ],
+      [
+        "epistles",
+        "9.5. **The two accounts.**",
+        "the two accounts, side by side"
       ]
     ],
-    "operation": "compare whole-body production histories with explicit restrictions",
-    "scope": "argument at body level; not a verse-pair classifier result",
-    "missing": "make each rival history's constraints and discriminating consequences explicit",
+    "operation": "argue direction from the body; compute relation at the letter",
+    "scope": "Revelation and the letters as bodies",
+    "missing": "Direction is argued, and computed on neither account (#1834; #1839 §8.4).",
     "depends_on": [
       "TM-02",
       "TM-06"
@@ -487,9 +537,9 @@
   {
     "id": "TM-12",
     "target": "9.11",
-    "title": "Failure has an address, an instrument and a domain",
-    "kind": "negative experimental result and calibration history",
-    "note": "SEVEN-01 reports a 7×7 assignment test after unit/church reach adjustment: the best one-to-one organization does not exceed its row-shuffled null (reported p=.98). It also reports a Romans–Pergamum residual and reused PERG-01 data. Its raw JSON and scorer are linked separately. Earlier lemma-only and frame failures have different records in the floor and register. Do not merge them into one universal failure or infer a developmental ‘retreat’ without a dated chain. FRAME-01’s positive result is scoped: seven of nine letters are nominally enriched toward Revelation’s own frame, with Galatians and 2 Thessalonians outside that subset. The stored zero p entries mean 0/200 shuffle exceedances, not zero probability. The church-frame target differs, and the exploratory frame assignment does not reverse SEVEN-01’s failed global organization result.",
+    "title": "What did not hold stays in, with its instrument",
+    "kind": "failed and held results, each at its address",
+    "note": "The failures are kept at their address. One-to-one assignment of letters to churches: SEVEN-01, sealed (CR 5.19bw: the best assignment does not beat its row-shuffled null, p 0.98; size governs the rows); EAST-01 (CR 5.19bm: no configuration beats the shifts); MAP-CAL-01 (CR 5.19aw: fails by church, coheres by part); Paul against the seven, read (CR 5.19bl). The sealed tests of the churches were blind at the unit grain to the relation the book gives (CR 5.19ar). What held is at the frame: FRAME-01, seven of nine Pauline letters drawn to Revelation's own opening and close (exploratory; Romans 0 exceedances in 200 shuffles); PHR-SEV-01, the order (9.8); PERG-01 arm PA, sealed, Paul supplies Pergamum and Ignatius does not, 0.548 against 0.043 (CR 5.19bu); RECOVER-01, sealed, 21 of 21 (CR 5.19bs).",
     "sources": [
       [
         "seven",
@@ -530,11 +580,31 @@
         "constrain-data",
         "\"comparison\"",
         "separate unit-group questions"
+      ],
+      [
+        "custody-now",
+        "| 5.19bw |",
+        "SEVEN-01"
+      ],
+      [
+        "custody-now",
+        "| 5.19ar |",
+        "the unit grain blind to the given relation"
+      ],
+      [
+        "custody-now",
+        "| 5.19bu |",
+        "PERG-01 arm PA"
+      ],
+      [
+        "custody-now",
+        "| 5.19bs |",
+        "RECOVER-01"
       ]
     ],
-    "operation": "score target-clause derivations; compare assignments under the declared null",
-    "scope": "one writer, supplied targets, named corpus and reused column",
-    "missing": "independent reader/run and transfer calibration; historical direction not concluded",
+    "operation": "keep each failure with its instrument and domain; record what held",
+    "scope": "the assignment, church and frame tests",
+    "missing": "Nothing about the failures: each is kept with its instrument and its domain. FRAME-01 is exploratory, as marked.",
     "depends_on": [],
     "revises": [
       "9.11"
@@ -684,9 +754,9 @@
   {
     "id": "TM-17",
     "target": "9.10",
-    "title": "A removal test inside a declared model",
-    "kind": "structural counterfactual",
-    "note": "Removing the centre collapses a model defined by relations to that centre. To make the result discriminate historical architectures, define independently what must remain recoverable and compare removals under rival models. Otherwise the test demonstrates the construction's dependency rather than the history of its production.",
+    "title": "Removal is collapse: the collection without each part",
+    "kind": "the collection, taken apart part by part",
+    "note": "Take out Paul, James or Mark and the collection is thinner and still stands. Take out Revelation and it loses its end (the tree of life returns at Rev 22:2; the Alpha and the Omega at 22:13), its centre (the frame of 5.1, 5.12 and 5.14, set round what stands ἐν μέσῳ) and its seal (22:18–19, the one text of the New Testament that legislates the integrity of the book it closes) (CR 5.18d). The attempts to remove it are on record. At the seat, Eusebius files it twice, among the acknowledged and among the spurious, εἴ γε φανείη (HE III.25.2, 4), and Dionysius moves its author out by style (VII.25) (CR 5.18a). From memory: Gaius, Cyril, Laodicea, Gregory, Luther (CR 5.18b). The one removal that held for a time, the Peshitta's, made a different canon of twenty-two books, and Revelation came back in the Philoxenian and Harklean revisions (CR 5.18c).",
     "sources": [
       [
         "vision",
@@ -694,14 +764,44 @@
         "counterfactual statement"
       ],
       [
-        "arrow",
-        "### 7.1 Selection",
-        "feature selection and adequacy problem"
+        "custody-now",
+        "| 5.18 |",
+        "Lee's ruling, and the received reading stated in full"
+      ],
+      [
+        "custody-now",
+        "| 5.18a |",
+        "the attempts, at the seat"
+      ],
+      [
+        "custody-now",
+        "| 5.18c |",
+        "the Peshitta"
+      ],
+      [
+        "custody-now",
+        "| 5.18d |",
+        "why removal is collapse"
+      ],
+      [
+        "eusebius",
+        "καὶ ταῦτα μὲν ἐν ὁμολογουμένοις. τῶν δ᾿ ἀντιλεγομένων, γνωρίμων δ᾿ οὖν ὅμως τοῖς πολλοῖς,",
+        "the acknowledged, with Revelation conditional"
+      ],
+      [
+        "eusebius",
+        "ἐν τοῖς νόθοις κατατετάχθω καὶ τῶν Παύλου πράξεων ἡ γραφὴ, ὅ τε λεγόμενος Ποιμὴν, καὶ ἡ Ἀπ",
+        "the spurious, with Revelation conditional"
+      ],
+      [
+        "macula",
+        "REV 22:18!",
+        "the seal"
       ]
     ],
-    "operation": "ablate a model node and inspect specified consequences",
-    "scope": "the declared architecture",
-    "missing": "independent preservation criteria and rival-model ablations",
+    "operation": "take each part out and read what the collection loses",
+    "scope": "the collection as it stands",
+    "missing": "The lists and the Peshitta remembered at CR 5.18b–c, read at their seats.",
     "depends_on": [
       "TM-05"
     ],
@@ -2775,9 +2875,9 @@
   {
     "id": "TM-78",
     "target": "9.1",
-    "title": "A synopsis routes back to the scenes it gathers",
-    "kind": "paired generative, measured and receiving-history route",
-    "note": "The centre/seven, centre/four, two witnesses and city twelves are located in the source scenes routed through §§1–3 and §7. The synopsis gathers one composition’s figures. Assigning Testament books to those figures remains the model’s interpretive edge; retelling the figures does not create further independent witnesses.",
+    "title": "The four figures, in the book's own words",
+    "kind": "the book's own figures, gathered",
+    "note": "Each figure stands at its verse: one like a son of man in the midst of the seven lampstands (Rev 1:13), walking among them (2:1); the throne, with the four living creatures in its midst and around it (4:6); the two witnesses, who are the two lampstands (11:4); the city of twelve gates and twelve foundations (21:12–14). The paragraph gathers one composition's figures. It adds no witness beyond the verses, and claims none.",
     "sources": [
       [
         "macula",
@@ -2798,11 +2898,16 @@
         "macula",
         "REV 21:14!",
         "twelve foundations"
+      ],
+      [
+        "macula",
+        "REV 2:1!",
+        "walking among the seven"
       ]
     ],
-    "operation": "summarize without duplicating evidential independence",
-    "scope": "§§8–10; specific literary object, experiment version and receiving action",
-    "missing": "compare the joint configuration with rival organizations at the scene-qualified level",
+    "operation": "gather the book's figures at their verses",
+    "scope": "Revelation, Nestle 1904 (MACULA)",
+    "missing": "Nothing at this paragraph: it states what the verses state. Each assignment of books is owed at its own paragraph (§§2–7).",
     "depends_on": [
       "TM-21",
       "TM-05",
@@ -2813,9 +2918,9 @@
   {
     "id": "TM-79",
     "target": "9.2",
-    "title": "Shape and its Philonic interpretation have different source routes",
-    "kind": "paired generative, measured and receiving-history route",
-    "note": "Philo Heres 216,219,225 directly locates the six-and-one arrangement and the dividing Logos. The Exodus shape is retained through note 7 and still owes its own native collation. The synopsis must distinguish the physical pattern, Philo’s interpretation and Revelation’s uptake. Their conjunction is argued at #1758 §16.7, which also inspects the main alternative scriptural antecedents.",
+    "title": "Three, one, three: Moses' pattern and Philo's reading",
+    "kind": "a shape and its reading, at their seats",
+    "note": "The shape is Moses': six branches out of the sides, three from one side and three from the other (Exod 25:31 in Swete's numbering), and seven lamps (25:37). The reading is Philo's: six divided by a seventh in the middle (Her. 216, 219), and the divider is the Logos (225); the middle of the seven is the sun, with three on either side (Mos. II.103). Both are read at their seats; the Exodus verses were read for this layer. The book's uptake of the reading is argued at #1758 §16.7, which credits Wisdom, Isaiah and Judges with what they explain and keeps what they leave: the arrangement of the seven, the dividing Logos, the clustered bearer.",
     "sources": [
       [
         "philo-heres",
@@ -2836,11 +2941,26 @@
         "midst",
         "16.7. The dependence, argued.",
         "comparative dependence case"
+      ],
+      [
+        "lxx-exodus",
+        "Ἔξοδος 25:31\t",
+        "six branches, three each side (Swete 25:31)"
+      ],
+      [
+        "lxx-exodus",
+        "Ἔξοδος 25:37\t",
+        "seven lamps"
+      ],
+      [
+        "philo-moses",
+        "ὁ γὰρ ἥλιος, ὥσπερ ἡ λυχνία",
+        "the sun in the middle, three on either side"
       ]
     ],
-    "operation": "retain object, interpretation and uptake as three related objects",
-    "scope": "§§8–10; specific literary object, experiment version and receiving action",
-    "missing": "finish Exodus collation and compare the residual organization after rival antecedents are credited",
+    "operation": "read the shape and its reading at their seats; carry the reading into the book's lampstand",
+    "scope": "Exodus (Swete), Philo, Revelation",
+    "missing": "The route by which the reading reached the book, beyond the configuration: #1758 §16.7 argues it from the Philonic parallels.",
     "depends_on": [
       "TM-35",
       "TM-04"
@@ -2850,9 +2970,9 @@
   {
     "id": "TM-80",
     "target": "9.3",
-    "title": "The Muratorian statement concerns an order and a corpus",
-    "kind": "paired generative, measured and receiving-history route",
-    "note": "The direct statement is routed through §4.1 and #1735 IV.3: Paul writes to seven named churches following John’s order. The Fragment’s disputed date and the difference between component letters, collected letters and a seven-church corpus remain attached. This synopsis does not upgrade ancient corpus construal into an absolute composition date for every component.",
+    "title": "The Fragment's sentence, word by word",
+    "kind": "an ancient witness, read word by word",
+    "note": "The sentence is at the seat (Tregelles 1867, from l. 1826; the OCR as retained): apostolus paulus sequens prodecessoris sui Iohannis ordine nonnisi … semptae eccleses scribat, which the usual normalization gives as nonnisi nominatim septem ecclesiis. Each word carries: sequens, following; ordine, the order; prodecessoris, of a predecessor; nonnisi, only; nominatim, by name. The object is the corpus and the relation is order (#1735 IV.3). Corinth's two letters count once (4.2).",
     "sources": [
       [
         "vision",
@@ -2868,11 +2988,21 @@
         "vision",
         "4.2.",
         "names rather than sheets"
+      ],
+      [
+        "muratorian",
+        "apostolus paulus sequens prodecessoris sui",
+        "the sentence at the seat"
+      ],
+      [
+        "custody-now",
+        "| 5.19dt |",
+        "the sentence read against its received gloss"
       ]
     ],
-    "operation": "preserve the corpus-level object of the testimony",
-    "scope": "§§8–10; specific literary object, experiment version and receiving action",
-    "missing": "collate the Fragment’s reading and compare the historical implications of predecessor/order on the same corpus object",
+    "operation": "read each word of the sentence before reading its number",
+    "scope": "the Muratorian Fragment, Tregelles 1867",
+    "missing": "'The oldest list' stands on the Roman dating near 200. On the fourth-century dating the list is not the oldest, and the sentence still says what it says.",
     "depends_on": [
       "TM-06"
     ],
@@ -2881,9 +3011,9 @@
   {
     "id": "TM-81",
     "target": "9.4",
-    "title": "The eastern seven is a model count with admitted candidates",
-    "kind": "paired generative, measured and receiving-history route",
-    "note": "Five occupied branches means James, Peter, John, Jude and the unnamed Hebrews in the current version. Eusebius attests seven documents under four names instead. The six computed inventory scenarios at §5 preserve that distinction and the Hebrews/Barnabas sensitivity. The referred writings have their typed absence records; they do not automatically identify the two vacant branch names.",
+    "title": "The east, counted by name",
+    "kind": "a count under a declared grouping rule",
+    "note": "The east is grouped by name as the west is grouped by place (Lee, 9 Dec 11:37; CR 5.19t). By name: James, Peter, John and Jude, with the unsigned Hebrews at the middle: five of seven in hand, two missing (5.1–5.4). Eusebius attests the received endpoint, seven documents under four names (HE II.23.25, at the seat). The count under each grouping is arithmetic on a declared rule (six scenarios, east-checks). The writing the eastern books speak of and do not contain: 3 John 9, a letter to the church; Jude 3, the letter Jude meant to write; 2 Pet 3:1, a first letter (with the western references, 5.10).",
     "sources": [
       [
         "vision",
@@ -2904,11 +3034,31 @@
         "eusebius",
         "ἰστέον δὲ ὡς νοθεύεται μὲν , οὐ πολλοὶ γοῦν τῶν παλαιῶν αὐτῆς ἐμνημόνουσαν , ὡς οὐδὲ τῆς λ",
         "seven-document testimony"
+      ],
+      [
+        "custody-now",
+        "| 5.19t |",
+        "the east by names, as the west by places"
+      ],
+      [
+        "macula",
+        "3JN 1:9!",
+        "a letter written to the church"
+      ],
+      [
+        "macula",
+        "JUD 1:3!",
+        "the letter intended"
+      ],
+      [
+        "macula",
+        "2PE 3:1!",
+        "the second letter"
       ]
     ],
-    "operation": "state the branch count with its grouping premises and typed absences",
-    "scope": "§§8–10; specific literary object, experiment version and receiving action",
-    "missing": "identify occupants independently of vacancies and distinguish earlier inventories from the proposed arrangement",
+    "operation": "count by a declared grouping rule; type each referred writing",
+    "scope": "the catholic letters, Hebrews and the eastern candidates",
+    "missing": "The two missing names. The occupants are candidates, Philip and Barnabas, and their reconstructions are marked speculative (5.7–5.9; the Letter of Philip).",
     "depends_on": [
       "TM-49",
       "TM-56",
@@ -2919,9 +3069,9 @@
   {
     "id": "TM-82",
     "target": "9.5",
-    "title": "Rhetorical voice is read at a locus, not inferred from a heading",
-    "kind": "paired generative, measured and receiving-history route",
-    "note": "The western cases include Corinth’s boast returned ironically (1 Cor 4:8), the Jew addressed at Romans 2:17 and the first-person wretched speaker of Romans 7:24. James and Jude name their addressing figures; 2–3 John use the elder. These supply concrete voice relations. A whole-front assertion requires distribution across each corpus, preserving dialogue, irony and changes of speaker; it is not measured merely by counting titles.",
+    "title": "Who speaks, and to whom",
+    "kind": "speaker and addressee, read at the locus",
+    "note": "Paul takes the addressed community's voice: Corinth's boast returned to it (1 Cor 4:8); the interlocutor who bears the name Jew (Rom 2:17); the wretched I (Rom 7:24). The catholic letters speak as the one addressing: James names the sender (Jas 1:1); the elder writes to Gaius (3 John 1); Jude names the sender as the brother of James (Jude 1). The sorting is Lee Sharks's, read at the seat at CR 5.19ao.",
     "sources": [
       [
         "macula",
@@ -2952,11 +3102,16 @@
         "vision",
         "4.5.",
         "three-voice reading"
+      ],
+      [
+        "custody-now",
+        "| 5.19ao |",
+        "the voices, read at the seat"
       ]
     ],
-    "operation": "code who speaks, who is addressed and which role is adopted at each passage",
-    "scope": "§§8–10; specific literary object, experiment version and receiving action",
-    "missing": "extend the rhetorical-role ledger and test counterexamples to a front-wide voice rule",
+    "operation": "read speaker and addressee at each locus",
+    "scope": "both fronts",
+    "missing": "The ledger of speaker and addressee, letter by letter across both fronts, with its counter-cases.",
     "depends_on": [
       "TM-47",
       "TM-50"
@@ -2966,9 +3121,9 @@
   {
     "id": "TM-83",
     "target": "9.6",
-    "title": "Scripture status, textual relation and completed-book identity",
-    "kind": "paired generative, measured and receiving-history route",
-    "note": "First Timothy 5:18 joins its ox and wage sayings under a scripture formula; the wage sentence matches Luke 10:7. The verse does not name Luke, so identifying its exact written holder needs comparison with oral or other written formulations. Second Peter explicitly names Paul’s letters and the other scriptures. Romans 3:28 and James 2:24 retain faith, works and justification with a reversed exclusion. These are different strengths and kinds of relation, not one interchangeable proof of a completed bound canon.",
+    "title": "Scripture, cited and answered",
+    "kind": "citation and answer, counted at the seat",
+    "note": "ἄξιος ὁ ἐργάτης τοῦ μισθοῦ αὐτοῦ stands at 1 Tim 5:18, under λέγει γὰρ ἡ γραφή, and at Luke 10:7, and nowhere else in these words; Matt 10:10 has τῆς τροφῆς αὐτοῦ (COUNTS). 2 Pet 3:15–16 sets Paul's letters beside τὰς λοιπὰς γραφάς. Rom 3:28 and Jas 2:24 answer each other term for term: δικαιοῦσθαι πίστει ἄνθρωπον χωρὶς ἔργων νόμου; ἐξ ἔργων δικαιοῦται ἄνθρωπος καὶ οὐκ ἐκ πίστεως μόνον. In these words they stand at those two places only (COUNTS). Justification by faith and not works is said elsewhere, in other words and order: Gal 2:16, 3:11; Acts 13:39.",
     "sources": [
       [
         "macula",
@@ -2999,20 +3154,50 @@
         "macula",
         "JAS 2:24!",
         "works and not faith alone"
+      ],
+      [
+        "macula",
+        "MAT 10:10!",
+        "Matthew's wording"
+      ],
+      [
+        "macula",
+        "GAL 2:16!",
+        "Romans' claim in Galatians' order"
+      ],
+      [
+        "counts",
+        "\"9.6 the labourer worthy of his wage\"",
+        "the wage sentence counted"
+      ],
+      [
+        "counts",
+        "\"9.6 justified by faith / works\"",
+        "the two sentences counted"
+      ],
+      [
+        "custody-now",
+        "| 6.1a |",
+        "the citation of Luke"
+      ],
+      [
+        "custody-now",
+        "| 6.1d |",
+        "faith and works, answered"
       ]
     ],
-    "operation": "distinguish explicit attribution, matched formulation and rhetorical reversal",
-    "scope": "§§8–10; specific literary object, experiment version and receiving action",
-    "missing": "compare exact holders and contexts before inferring book identity or direction",
+    "operation": "count the wording at the seat; read the formula and the answer",
+    "scope": "1 Timothy, Luke, 2 Peter, Romans, James",
+    "missing": "Which justification sentence answers which is argued (CR 6.1d), not counted.",
     "depends_on": [],
     "revises": []
   },
   {
     "id": "TM-84",
     "target": "9.7",
-    "title": "A double can transform a bearer without sharing an exact lemma",
-    "kind": "paired generative, measured and receiving-history route",
-    "note": "Corinth’s depths of God and Revelation’s deep things of Satan preserve a root and knowledge relation while opposing the possessor; noun and substantival adjective differ. The crown of life at James 1:12 and Smyrna 2:10 keeps a promise/receiver configuration; Philadelphia 3:11 contributes crown material without the life modifier. The authored transformation records retain those distinctions. An exact-match search can locate a cue; it does not by itself recover the relation or its direction.",
+    "title": "The doubles turn the bearer",
+    "kind": "paired wording, read for its bearer",
+    "note": "Each double keeps the words and turns the bearer. τὰ βάθη τοῦ θεοῦ, searched by the Spirit (1 Cor 2:10); τὰ βαθέα τοῦ Σατανᾶ, as some say (Rev 2:24), with the one who searches reins and hearts beside it (2:23). Those who say they are apostles and are not (Rev 2:2), and the false apostles (2 Cor 11:13); those who say they are Jews and are not (Rev 2:9; 3:9), and the interlocutor who bears the name Jew (Rom 2:17). The crown of life: promised to the one who endures (Jas 1:12), given to the one faithful unto death (Rev 2:10). In these words the depths and the crown of life each stand in two places only, one in Revelation and one in a letter (COUNTS).",
     "sources": [
       [
         "macula",
@@ -3043,11 +3228,36 @@
         "custody",
         "| 5.19j |",
         "cross-front relational cases"
+      ],
+      [
+        "macula",
+        "REV 2:23!",
+        "the searcher beside the depths"
+      ],
+      [
+        "counts",
+        "\"9.7 the crown of life\"",
+        "the crown counted"
+      ],
+      [
+        "counts",
+        "\"9.7 the depths (τὰ βάθη, τὰ βαθέα) of God, of Satan\"",
+        "the depths counted"
+      ],
+      [
+        "custody-now",
+        "| 5.19u |",
+        "the crown, read"
+      ],
+      [
+        "custody-now",
+        "| 5.19ab |",
+        "the self-called, read"
       ]
     ],
-    "operation": "retain root, bearer, polarity and promise/receiver links across changed forms",
-    "scope": "§§8–10; specific literary object, experiment version and receiving action",
-    "missing": "test the comparative operations against rival holders without imposing an exclusive church assignment",
+    "operation": "keep the words; read which bearer each place gives them",
+    "scope": "Revelation 2–3 and the letters",
+    "missing": "The direction of each double is argued at the level of the body (9.9), not at the double.",
     "depends_on": [],
     "revises": []
   },

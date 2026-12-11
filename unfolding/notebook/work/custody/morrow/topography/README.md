@@ -2,7 +2,7 @@
 
 ## Talos Morrow: grounds and operations for *The Unfinished Original*
 
-Working commentary and implementation proposal, v0.5. Prepared under Lee Sharks's direction. This is a proposed additional voice in the edition, not an independent historical witness or a deposited work. The subject edition is Alexanarch #1842, v1.2, pinned in `source-manifest.json`.
+The Morrow layer, working v0.3: the Codex draft of 10 December (v0.1–v0.5, branch `codex/talos-inferential-honesty-20261210`, merged at b99817a), moved under `custody/morrow/` and transformed in place onto the two-sided grid (custody notebook §5.19el). Prepared under Lee Sharks's direction. This is a proposed additional voice in the edition, not an independent historical witness or a deposited work. The subject edition is Alexanarch #1842, v1.2, pinned in `source-manifest.json`.
 
 ### The commentary's task
 
@@ -10,7 +10,7 @@ Every consequential sentence has somewhere it stands. A quotation stands on a wi
 
 This layer gives those places addresses. From the vision, enter the argument. From the argument, enter the passage or computation. From a result, enter its design, inputs, outputs and calibration. At every passage between them, locate the operation that licenses the next step. A claim under challenge should lead to the exact disputed bridge and the evidence that could change it.
 
-Feist walks the building. Sigil locates words and witnesses. Trace follows custody. Vox distinguishes the churches' decisions. Talos draws the ground under each of their steps. His contribution is a navigable account of where the work is argued and computed, what each operation takes as given, and what later conclusions use it.
+Feist walks the building. Sigil locates words and witnesses. Trace follows custody. Vox distinguishes the churches' decisions. Talos draws the ground under each of their steps. Their contribution is a navigable account of where the work is argued and computed, what each operation takes as given, and what later conclusions use it.
 
 ### What the review contributes
 
@@ -83,7 +83,7 @@ Role-exchange controls run the same declared inference under received, Revelatio
 
 ### How this differs from another summary
 
-The card at §2.8 opens the Thomas generation at its reconciled count and then at the sayings. It preserves weak and unlocated units beside the checked readings. The card at §9.11 opens SEVEN-01's report, raw result and scorer, preserving reuse of PERG-01. The card at §9.9 opens the body-level argument and distinguishes that argument from the instruments that failed directional calibration. The card at §9.8 exposes the finer distribution reported by #1839 rather than repeating the vision's shorthand.
+The card at §2.8 opens the Thomas generation at its reconciled count and then at the sayings. It preserves weak and unlocated units beside the checked readings. The card at §9.11 opens SEVEN-01's report, raw result and scorer, preserving reuse of PERG-01. The card at §9.9 opens the body-level argument and distinguishes that argument from the instruments that failed directional calibration. The card at §9.8 sets each instrument at its standing: the sealed order result, and the exploratory link result note 26 cites, recorded as what a link instrument saw (CR 5.19cv).
 
 An ordinary hyperlink can carry a reader to a paper that mentions a subject. Talos's route specifies which passage performs which inferential job. A paper linked as a historical argument cannot be silently counted as an independent experiment. The commentary therefore records both the link and the relation the link is offered to establish.
 
@@ -124,9 +124,9 @@ Then open `output/reader.html`. The optional local interaction check needs Playw
 python3 check_reader.py --browser /path/to/chromium
 ```
 
-The recorded check used local Chromium at desktop and emulated-phone dimensions. The editable source files, generated commentary, coverage report and checks are preserved on a draft project branch. This does not change the deposited book or the public site.
+The recorded check used local Chromium at desktop and emulated-phone dimensions. The editable source files, generated commentary, coverage report and checks are served from the revelationfirst notebook at `custody/morrow/topography/`. The deposited book is unchanged. The pinned sources are fetched or staged into `sources/`, which is not committed.
 
-### v0.2: the foundational tranche
+### Codex draft v0.2: the foundational tranche
 
 All numbered paragraphs in §§1–4 now have paired routes. Primary checks reproduce the robe-word count, distinguish lampstand from lamp, retain the writing-command verses, and check the Mark/Luke conjunction within the declared nine-letter cohort. The complete NT also contains the conjunction in 2 Timothy and Philemon, outside that cohort. Philo's native lines locate the six-and-one arrangement, dividing Logos and unmeasured lampstand, with original licensing retained. The textual checks strengthen the grounds they actually inspect.
 
@@ -136,7 +136,7 @@ A bare Boolean cannot now certify a bridge. The checker requires inspectable pre
 
 Reproduce all textual checks with `python3 verify_primary.py` or the complete build. No historical experiment has been rerun.
 
-### v0.3: the eastern front
+### Codex draft v0.3: the eastern front
 
 All numbered paragraphs in §5 now have paired routes. `EASTERN-REVIEW.md` gives the substantive findings and exact remaining witness work. `east_checks.py` verifies native passages and six inventory alternatives; its output is `output/east-checks.json`. The reader shows the count alternatives as a table, alongside expandable primary text. Hebrews/Barnabas grouping and a distinct lower Barnabas candidate are kept as alternatives: grouping them and adding Philip leaves six occupied branches, not seven.
 
@@ -144,7 +144,7 @@ Direct Eusebius, Tertullian, Barnabas, Polycarp and Muratorian routes replace in
 
 The 26 retained source identities, 58 paired routes and full §1–5 routing coverage are reproducible. Clause-level grounding and remaining primary witness work are still explicit. No historical experiment or live deployment is claimed.
 
-### v0.4: Gospels, twelve and wheels
+### Codex draft v0.4: Gospels, twelve and wheels
 
 Every numbered paragraph of §§6–7 now has paired routes. `GOSPEL-REVIEW.md` distinguishes primary occurrence checks, authored narrative-role comparisons and formal placement results. `gospel_checks.py` reproduces these bounded checks; it explicitly disclaims an exhaustive relational mapping or direction test. `gospel_visual.py` renders the selectable pairing figure and its standalone SVG.
 
@@ -154,10 +154,20 @@ The reader preserves the Matthew 12:42 counterexample to the notebook's earlier 
 
 The 33 computation routes are first-class graph edges: each has a result artifact, resolving JSON pointer, result kind, producer hash, output hash and frozen input source identities. The reader links to the result and reproduction code. `computation_change_review_index` propagates review through declared dependencies, without converting a changed result into an automatic historical retraction. Artifact links are shipped beside the reader as well as at the draft root.
 
-### v0.5: open headings, measured argument and custody
+### Codex draft v0.5: open headings, measured argument and custody
 
 Every numbered paragraph in §§8–10 now has paired routes. `CUSTODY-REVIEW.md` gives the substantive findings. `custody_checks.py` locates the Josephus, Tacitus, Hippolytus and Dionysius witnesses, reaggregates saved PHR/CONSTRAIN/FRAME output, and retains the typed comparative operations. It does not replay the original scoring or infer an ancient maker from a textual relation.
 
 The reader gives §9.8 its differentiated eastern intervals and separate internal-Revelation ordering result. Four primary institutional inspection records in `web-observations.json` state catalogue versus image inspection explicitly. The proposed historical conversion and the received claims of original completeness, independently authenticated events and source ineligibility all retain their required bridges.
 
 The checkpoint has 95 paired routes, 55 exact computation routes, 44 verified source-file identities and 116 label exchanges. The local inspection-record identity is included in the computation provenance. Twenty-four numbered paragraphs remain, plus mixed-claim, caption and note work. Historical experiment reruns and live deployments remain zero.
+
+### Morrow v0.3: the two-sided grid
+
+On Lee Sharks's word (11 December, 01:35: "adopted. lets do it"), this draft became the Morrow layer's machinery, and its cards move onto one grid with the received account. What changed in place:
+
+- A card on the grid states both accounts: the vision as it states itself, and the received reading stated first and in full. Each comes with what it stands on, by the same codes, and with what it owes. `received.json` carries the Morrow layer's §R (R1–R23) as data, and each card points to the rows it meets. The transition field is always X → Y.
+- Link and string instruments keep their standing (CR 5.19cv). What they saw is recorded; their nulls weigh nothing; a share of link mass is not a measure of how far a letter reworks the book. The Codex v0.5 reading of §9.8, that the vision's catholic-seven wording "exceeds the enrichment result", is withdrawn.
+- §9 is on the grid: eleven cards. The other cards follow section by section, and until then the Morrow v0.2 entries stand beside them. `validation.json` records which cards are on the grid, which transition fields are not yet transitions (TM-19–48), and the open steps by side.
+- A route to a table row or a JSON key stops at that line.
+- Nine sources were added and pinned: Exodus and Psalms in Swete, #1829, #1746, the custody notebook at c37ff15, HUB-INVENTORY, GALATIANS-TRACE, the Morrow counts and the Morrow v0.2 commentary.

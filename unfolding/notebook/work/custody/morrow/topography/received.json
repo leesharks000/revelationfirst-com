@@ -1,0 +1,250 @@
+{
+ "schema": "morrow-received/0.3",
+ "note": "The received account at its load-bearing points, on the same grid and by the same codes as the vision. Carried over from COMMENTARY-v0.2 §R (CR 5.19ei, 5.19ei R23), transformed into data so that each card can point to the rows it meets.",
+ "codes": {
+  "V": "another witness, read at its seat",
+  "R": "a reading, recorded with its criteria",
+  "M": "given from memory, a catalogue or the web, not read at a seat",
+  "H": "rests on a hypothetical document or source with no extant witness",
+  "N": "rests on the agreement of researchers, with no seat cited"
+ },
+ "rows": [
+  {
+   "id": "R1",
+   "reading": "Revelation written late in the first century, about 95",
+   "stated_at": "1.1; n. 33",
+   "stands_on": "Irenaeus, *AH* 5.30.3: ἑωράθη, \"was seen\", with no expressed subject. The sentence supports the person seen; even read as the vision, it dates a seeing, not a writing. The date of the book is produced from it by two inferences it does not state",
+   "codes": [
+    "V",
+    "N"
+   ],
+   "examined_at": "#1820; #1735 II.1"
+  },
+  {
+   "id": "R2",
+   "reading": "Paul's letters first, in the late 40s and 50s",
+   "stated_at": "#1839 §0.1–0.2",
+   "stands_on": "the Gallio inscription dates a proconsul; Acts places Paul before him; the letters carry no date",
+   "codes": [
+    "V",
+    "R"
+   ],
+   "examined_at": "#1839 §4.4; #1735 II.2; the Appendix"
+  },
+  {
+   "id": "R3",
+   "reading": "What Revelation shares with the letters it took from them, or from the tradition they also drew on",
+   "stated_at": "1.1",
+   "stands_on": "the tradition has no text. \"From them\" needs Revelation to hold the letters, which the same account withholds from it",
+   "codes": [
+    "H"
+   ],
+   "examined_at": "#1839 §6.2, §6.6"
+  },
+  {
+   "id": "R4",
+   "reading": "Shared wording is common church idiom, the Septuagint, or oral tradition",
+   "stated_at": "#1839 §0.4",
+   "stands_on": "the Septuagint is seated; the idiom and the oral tradition have no witness",
+   "codes": [
+    "H",
+    "V"
+   ],
+   "examined_at": "#1839 §6.3 (HUB-INVENTORY: 10 shared items with no Septuagint antecedent)"
+  },
+  {
+   "id": "R5",
+   "reading": "Mark first; a shared sayings source behind Matthew and Luke",
+   "stated_at": "n. 21; n. 24",
+   "stands_on": "the sayings source is named \"hypothetical\" by its makers (Wernle 1899) and no manuscript carries it. The overlap of Matthew and Mark can be counted; its direction is inferred",
+   "codes": [
+    "H"
+   ],
+   "examined_at": "#1746 §2.3; #1834 §3–4 (RUN-F01); #1830"
+  },
+  {
+   "id": "R6",
+   "reading": "Mark and John share a passion and anointing tradition; Matthew and Luke add infancies from independent material",
+   "stated_at": "n. 22",
+   "stands_on": "the tradition and the material have no witness",
+   "codes": [
+    "H"
+   ],
+   "examined_at": "CR 5.19ai"
+  },
+  {
+   "id": "R7",
+   "reading": "Paul invents the Christian letter; Revelation imitates it",
+   "stated_at": "#1839 §5.4",
+   "stands_on": "the letter's primary innovations need ancestors that are not extant",
+   "codes": [
+    "H"
+   ],
+   "examined_at": "#1735 VI.1; #1839 §5, §9.5"
+  },
+  {
+   "id": "R8",
+   "reading": "The portents come from common or Flavian sources and a shared stock of apocalyptic images",
+   "stated_at": "n. 32",
+   "stands_on": "the sources and the stock have no text",
+   "codes": [
+    "H"
+   ],
+   "examined_at": "#1737 §6–8; CR 7.3"
+  },
+  {
+   "id": "R9",
+   "reading": "Paul's ἀποκάλυψις is an experience, the Damascus christophany",
+   "stated_at": "n. 29; #1839 §0.3",
+   "stands_on": "the narrative of Acts (9; 22; 26), which itself reads the letters",
+   "codes": [
+    "R"
+   ],
+   "examined_at": "#1839 §2–4; the Appendix A.3, A.6"
+  },
+  {
+   "id": "R10",
+   "reading": "Acts is by Luke, Paul's companion, using sources, without the letters",
+   "stated_at": "n. 34; n. 42; n. 47",
+   "stands_on": "Irenaeus's match of the \"we\" to 2 Tim 4:11; a travel source with no witness; no tradition attested before Irenaeus",
+   "codes": [
+    "V",
+    "H"
+   ],
+   "examined_at": "the Appendix A.3, A.5"
+  },
+  {
+   "id": "R11",
+   "reading": "Theudas: a second Theudas, Luke's error, or a common source",
+   "stated_at": "n. 43",
+   "stands_on": "a second Theudas is unattested; the common source has no text",
+   "codes": [
+    "H"
+   ],
+   "examined_at": "the Appendix A.3"
+  },
+  {
+   "id": "R12",
+   "reading": "*prodecessoris*: John's seniority, not his priority",
+   "stated_at": "n. 11",
+   "stands_on": "the received dating of Revelation after Paul, the order the sentence is read against",
+   "codes": [
+    "N"
+   ],
+   "examined_at": "#1735 IV.3; CR 5.19dt"
+  },
+  {
+   "id": "R13",
+   "reading": "Thomas: a second-century sayings collection, gnostic or encratite, studied against the Synoptics",
+   "stated_at": "n. 6; n. 28",
+   "stands_on": "its classification follows its users (n. 28); the field studies it against the Synoptics, not against Revelation (n. 6)",
+   "codes": [
+    "N"
+   ],
+   "examined_at": "GEN; #1821"
+  },
+  {
+   "id": "R14",
+   "reading": "Hebrews: an anonymous homily of the late first century",
+   "stated_at": "n. 14",
+   "stands_on": "no witness to the date",
+   "codes": [
+    "N"
+   ],
+   "examined_at": "CR 5.19ae"
+  },
+  {
+   "id": "R15",
+   "reading": "Barnabas: Alexandrian, late first or early second century",
+   "stated_at": "n. 17",
+   "stands_on": "no witness to the date or the place",
+   "codes": [
+    "N"
+   ],
+   "examined_at": "CR 5.10"
+  },
+  {
+   "id": "R16",
+   "reading": "The Gospel of Philip: a Valentinian florilegium of the third century",
+   "stated_at": "n. 16",
+   "stands_on": "the classification; the text survives only in Coptic",
+   "codes": [
+    "N"
+   ],
+   "examined_at": "CR §1.1–1.2; PHILIP"
+  },
+  {
+   "id": "R17",
+   "reading": "The letter from Laodicea is lost, or is Ephesians",
+   "stated_at": "n. 12",
+   "stands_on": "\"lost\" has no witness; the identification is Marcion's title as Tertullian reports it",
+   "codes": [
+    "H",
+    "M"
+   ],
+   "examined_at": "CR 5.19b"
+  },
+  {
+   "id": "R18",
+   "reading": "The Scrolls and Revelation draw on Ezekiel independently",
+   "stated_at": "n. 36",
+   "stands_on": "the independence is asserted",
+   "codes": [
+    "N"
+   ],
+   "examined_at": "#1819 §5 (twenty-six of twenty-six relations hold)"
+  },
+  {
+   "id": "R19",
+   "reading": "The order of a canon list carries no doctrine",
+   "stated_at": "n. 35",
+   "stands_on": "the lists' disagreement (V); \"no doctrine\" is asserted",
+   "codes": [
+    "V",
+    "N"
+   ],
+   "examined_at": "CR 5.19dn"
+  },
+  {
+   "id": "R20",
+   "reading": "The commands to write and to seal are a convention of the genre",
+   "stated_at": "n. 4",
+   "stands_on": "Daniel's seal (V); Revelation unseals at 22:10",
+   "codes": [
+    "V"
+   ],
+   "examined_at": "#1839 §5.3"
+  },
+  {
+   "id": "R21",
+   "reading": "The robe, the lampstand-planets and the olive trees are background images each writer draws independently",
+   "stated_at": "n. 5; n. 8; n. 9",
+   "stands_on": "the Septuagint and Josephus loci (V); \"independently\" is asserted",
+   "codes": [
+    "V",
+    "N"
+   ],
+   "examined_at": "#1758 §16–17; #1735 VI.1"
+  },
+  {
+   "id": "R22",
+   "reading": "The account as a whole",
+   "stated_at": "#1839 §0",
+   "stands_on": "fixed between 1835 and 1924 on assertion and agreement; consent treated as warrant",
+   "codes": [
+    "N"
+   ],
+   "examined_at": "#1829 A.1, §5"
+  },
+  {
+   "id": "R23",
+   "reading": "Paul and Revelation share the seven, a number of completeness; John writes to seven and speaks to all",
+   "stated_at": "n. 11; Lee, 11 Dec 00:10 (\"revelation and paul share cosmic sevens\")",
+   "stands_on": "the number, which any two texts can share. It turns the Fragment's order into a count. It does not account for what the sentence says beside the number: Paul follows (*sequens*) the order (*ordinem*) of a predecessor (*prodecessoris*); he writes to seven *only* (*nonnisi*), and by name (*nominatim*), so that Corinth's two letters count once",
+   "codes": [
+    "N"
+   ],
+   "examined_at": "#1735 IV.3; CR 5.19dt; #1840"
+  }
+ ]
+}

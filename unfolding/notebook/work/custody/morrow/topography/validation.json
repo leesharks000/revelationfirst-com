@@ -1,5 +1,5 @@
 {
-  "source_hashes": 44,
+  "source_hashes": 53,
   "block_partition": "all nonblank lines in the declared body scope, exactly once",
   "gospel_matchings": [
     [
@@ -46,6 +46,70 @@
     "RA-CTL-01": 2
   },
   "paired_accounts_required_and_present": 95,
+  "two_sided_cards": [
+    "TM-10",
+    "TM-11",
+    "TM-12",
+    "TM-17",
+    "TM-78",
+    "TM-79",
+    "TM-80",
+    "TM-81",
+    "TM-82",
+    "TM-83",
+    "TM-84"
+  ],
+  "two_sided_rule": "both accounts stated, each with what it stands on (coded), what it owes, and the received transition as X → Y",
+  "received_registry": {
+    "rows": 23,
+    "codes": {
+      "V": 7,
+      "N": 11,
+      "R": 2,
+      "H": 9,
+      "M": 1
+    },
+    "rows_with_H": 9,
+    "rows_with_N": 11,
+    "rows_on_H_or_N_alone": 14,
+    "rows_with_V": 7
+  },
+  "transition_field_not_a_transition": [
+    "TM-19",
+    "TM-20",
+    "TM-21",
+    "TM-22",
+    "TM-23",
+    "TM-24",
+    "TM-25",
+    "TM-26",
+    "TM-27",
+    "TM-28",
+    "TM-29",
+    "TM-30",
+    "TM-31",
+    "TM-32",
+    "TM-33",
+    "TM-34",
+    "TM-35",
+    "TM-36",
+    "TM-37",
+    "TM-38",
+    "TM-39",
+    "TM-40",
+    "TM-41",
+    "TM-42",
+    "TM-43",
+    "TM-44",
+    "TM-45",
+    "TM-46",
+    "TM-47",
+    "TM-48"
+  ],
+  "open_steps_by_side": {
+    "vision": 95,
+    "received": 11
+  },
   "inferential_rule_checks": {
     "kind": "synthetic rule checks, not historical experiments",
     "fixtures": [
@@ -889,7 +953,7 @@
     "review_findings": [
       {
         "target": "9.8",
-        "finding": "The saved seven-share result differentiates the east: only 1–3 John have intervals wholly above baseline. This corrects a universal enrichment report without negating their positive relations or the distinct whole-book spread comparison."
+        "finding": "CONSTRAIN-01 is a links2 instrument, of the class that sees a fraction of the rewriting (CR 5.19cv). Its saved seven-share intervals record where its visible links fall: 1–3 John above baseline, James and Jude at it, 1–2 Peter and Hebrews below. What it found, it found: the east held more tightly than Paul, Paul closest to the whole book. The intervals are not a measure of how far a letter reworks the book, and they do not correct the vision. The v0.5 finding that they did is withdrawn (CR 5.19el); the degree of the reworking is owed to each eastern letter traced by reading."
       },
       {
         "target": "10.6",
