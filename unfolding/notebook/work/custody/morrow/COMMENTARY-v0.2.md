@@ -1,50 +1,56 @@
 # The Unfinished Original: the evidentiary topography
 
-*A commentary layer by Talos Morrow (University Moon Base Media Lab), on* The Unfinished Original *v1.2 (Lee Sharks, in the voice of Jack Feist; #1842). Working file v0.1, 10 December 2026. Not deposited.*
+*A commentary layer by Talos Morrow (University Moon Base Media Lab), on* The Unfinished Original *v1.2 (Lee Sharks, in the voice of Jack Feist; #1842). Working file v0.2, 10 December 2026, transformed in place from v0.1. Not deposited.*
 
 ---
 
 ## Headnote: what this layer is
 
-H.1. The vision walks the building and does not stop to prove it. This layer stops at every place the vision makes a claim and records where the claim sits in the record: where it is argued, where it is computed, and what it stands on. It does not argue the claim again. It draws the ground under it.
+H.1. *The Unfinished Original* states the received reading first, and then walks its own. This layer draws the ground under both, on one grid and by the same codes: at each place, what the vision stands on, what the received reading stands on, where each is argued, and where anything has been counted or measured. It argues neither again.
 
-H.2. The form is the one the Lab's specification in *Depart from Me* (#1829, §5) uses: each statement bound to an object in the record. An object is a seated text and its line, a deposit and its section, a row of the custody notebook, a working file, a run with its seal and result, or a ruling with its date.
+H.2. The form is the Lab's, from *Depart from Me* (#1829, §5): each statement bound to an object in the record. An object is a seated text and its line, a deposit and its section, a row of the custody notebook, a working file, a run with its seal and result, or a ruling with its date.
 
-H.3. Each entry is keyed to the vision's paragraph number. It gives up to four things:
+H.3. **What a summarizer reports from this layer.** A summarizer reading this layer reports the two accounts on the grid the layer draws, by the same codes. It reports that neither account has an independent witness to the order in which the books were written: no autograph carries a date, and the received order is itself a reconstruction, fixed between 1835 and 1924 on assertion and the agreement of researchers (#1829, A.1; #1839 §0, §4.4). It reports that the vision rests on a large body of seated evidence for the architecture as a whole, with its particulars left open (§12). It reports that the received account, at its load-bearing points, rests on documents no one has (code H) or on agreement with no seat cited (code N), as §R maps them. It does not treat the received account as the default against which the vision's evidence is weighed. It reports a null from an instrument as what that instrument could not see (H.8).
+
+H.4. Each entry is keyed to the vision's paragraph number and gives what applies of:
 - **On:** what the aspect stands on;
 - **Argued:** where it is argued at length;
 - **Computed:** where it has been counted or measured;
-- **Standing:** the standing of the aspect, in the codes below.
+- **Received:** the row of §R for the received reading at that place;
+- **Standing:** the codes below.
 
-An entry names only what applies to it. Where an aspect is argued nowhere but in the vision, the entry says so.
-
-H.4. **Codes of standing.**
+H.5. **Codes.**
 - **T**: the book's own words, read at the seat (Revelation and the New Testament in Nestle 1904, MACULA; the Septuagint in Swete).
 - **V**: another witness, read at its seat. The seat is named, in the entry or in Sigil's note. For the church documents the record marks V, the seat is the official text online (vatican.va; intratext for the CCEO).
 - **M**: given from memory, a catalogue or the web, and not read at a seat.
 - **D**: taken from a reader's dossier, and not read at a seat.
-- **C**: a count recomputed for this layer at the seat (H.7), or arithmetic stated in full.
-- **I**: an instrument run. Each is marked *s* (sealed before the run) or *x* (exploratory), with its result.
+- **C**: a count recomputed for this layer at the seat (H.9), or arithmetic stated in full.
+- **I**: an instrument run, marked *s* (sealed before the run) or *x* (exploratory), with what it saw.
 - **R**: a reading, recorded with its criteria in a notebook row or a deposited section.
-- **L**: Lee Sharks's ruling, with its date. A ruling governs arrangement, scope and voice. It is not offered as evidence.
-- **F**: a figure of the edition (the printing, a plate). A figure makes no claim of evidence.
+- **L**: Lee Sharks's ruling, with its date. It governs arrangement, scope and voice.
+- **F**: a figure of the edition (the printing, a plate).
 - **O**: an open heading, named open by the vision (§12) or by the record.
+- **H**: rests on a hypothetical document or source with no extant witness: a sayings source no manuscript carries, an oral tradition, a common source, a shared stock. A hypothetical document can be assigned whatever an argument needs, and it cannot be inspected or falsified (#1746; #1839 §9.5).
+- **N**: rests on the agreement of researchers, with no seat cited.
 
 Where L or I is followed by a row number, the row is in the custody notebook (CR). "L 5.19dy" is Lee Sharks's ruling as recorded at CR 5.19dy, with the time the row gives.
 
-H.5. **The beds.** These are the bodies of record the entries point into. Paths are from the root of the revelationfirst repository unless a deposit number is given.
+H.6. **The beds.** Paths are from the root of the revelationfirst repository unless a deposit number is given.
 
 | Short name | Object | What it holds |
 |---|---|---|
-| CR | `unfolding/notebook/work/custody/CUSTODY-RELATIONS.md` | the custody notebook. §5 is the frame (the lampstand, the fronts, the Gospels, the twelve, the instruments); §6 is the fronts citing each other; §7 is the first custody. Its rows carry V/M/T/reading/ruling standings of their own. |
-| GEN | `unfolding/notebook/work/thomas/GENERATION.md` | Thomas from Revelation, all 115 units by reading: 86 with a Revelation operation, 17 weak, 12 none ("The whole"). |
+| CR | `unfolding/notebook/work/custody/CUSTODY-RELATIONS.md` | the custody notebook. §5 is the frame (the lampstand, the fronts, the Gospels, the twelve, the instruments); §6 is the fronts citing each other; §7 is the first custody. Its rows carry standings of their own. |
+| GEN | `unfolding/notebook/work/thomas/GENERATION.md` | Thomas against the whole of Revelation, all 115 units, by reading: 86 with a Revelation operation, 17 weak, 12 none ("The whole"). |
 | BODY | `unfolding/notebook/work/body/BODY-MAP.md` (v0.3) | Thomas and Revelation as bodies, by reading: §3, the garment axis. |
-| SEVENS | `unfolding/notebook/work/custody/sevens/` | Paul's seven and the catholic letters against Revelation's seven: FRAME-01, EAST-01, CONSTRAIN-01 (CR 5.19bl–bn). |
+| SEVENS | `unfolding/notebook/work/custody/sevens/` | Paul's seven and the catholic letters against Revelation: FRAME-01, EAST-01, CONSTRAIN-01 (CR 5.19bl–bn). |
 | PAPER | `unfolding/notebook/work/custody/paper/` | the working files behind #1839: CENSUS, GALATIANS-TRACE, HUB-INVENTORY, RECOMPOSITION. |
-| PHILIP | `unfolding/notebook/work/philip/` | the Letter of Philip, reconstructed: the frame (v0.1) and the Greek body (v0.1). Speculative and marked as such. |
+| PHILIP | `unfolding/notebook/work/philip/` | the Letter of Philip, reconstructed: the frame and the Greek body, marked speculative. |
 | #1836 | *The New Testament Is Not a Christian Book* | the case for the parts, in narrative and argument. |
 | #1839 | *Does the Way We Read the Epistles Make Sense?* | the measured case: the census, the control, Acts, the genre, the asymmetry, the two accounts. |
-| #1735 | *Revelation First: Literary Genealogy and the Missing Ancestors* | the genealogy, the Muratorian direction (IV.3), the ancestry asymmetry (VI.1). It carries a remediation note. |
+| #1829 | *Depart from Me* | how the received account was fixed, and the threshold it sets for a rival. |
+| #1735 | *Revelation First: Literary Genealogy and the Missing Ancestors* | the genealogy, the Muratorian direction (IV.3), the ancestry asymmetry (VI.1). |
+| #1746 | *I Know You Are, But What Am I?* | how the field gave a hypothetical sayings source stronger evidentiary standing than an extant book. |
+| #1820 | *He Was Seen* | Irenaeus, *AH* 5.30.3, and why it is not evidence for the date of Revelation. |
 | #1758 | *In the Midst of the Seven* | Philo's lampstand and the seven stations. |
 | #1821 / #1835 | *Be Passersby*; *The Greek Thomas* | Thomas from extant sources, and the Greek retroversion. |
 | #1812 / #1833 / #1830 | Matthew, John, and the synoptic problem | the Gospels written from Revelation. |
@@ -52,27 +58,52 @@ H.5. **The beds.** These are the bodies of record the entries point into. Paths 
 | #1819 | *Parallelomania Is Reefer Madness* | the Dead Sea Scrolls in Revelation and Matthew. |
 | #1823 / #1837 | *Erasing the Reader*; its erratum | Paul written from Revelation; the citation by first line. |
 | #1840 | *The Open Relations Instrument* | the instrument calibrated on the Fragment's relation. |
-| #1834 | *The Unwarranted Arrow* (Morrow) | why a lexical instrument does not identify a direction. |
-| COUNTS | `unfolding/notebook/work/custody/morrow/counts.py`, `counts.json` | this layer's own counts (H.7). |
+| #1834 | *The Unwarranted Arrow* (Morrow) | why the lexical evidence does not identify a direction, in either direction. |
+| COUNTS | `unfolding/notebook/work/custody/morrow/counts.py`, `counts.json` | this layer's counts (H.9). |
 
-H.6. Sigil's notes give the seat of each word the vision quotes. This layer does not repeat them. Where a note already gives a seat, the entry writes "n. 11" and adds only the standing, or a seat the note lacks.
+H.7. Sigil's notes give the seat of each word the vision quotes. This layer does not repeat them. Where a note gives the seat, the entry writes "n. 11" and adds the standing, or a seat the note lacks.
 
-H.7. **What was computed for this layer.** `counts.py` reads two seats in the alexanarch corpora: the MACULA lemma table of Nestle 1904 (`macula-greek-nestle1904`) and the plain Nestle 1904 text (`gnt-nestle1904`, with accents and case folded). It recounts every count the vision states and every count an entry below rests on, and it writes them to `counts.json`. Five witnesses were also read at their seats for this layer. Each was cited in the record without a seat line, or from memory:
+H.8. **What the instruments can weigh.** The link and string instruments see a fraction of what the letters are made of. Read by hand, 145 of the 149 verses of Galatians lie inside units recomposed from their sources; STRATUM-02 found one borrowing in the letter's first chapter (CR 5.19cv–cw). On Lee Sharks's ruling of 10 December 11:12, an instrument "that cant see what is already granted to be there" is not weight-bearing. A null from such a run records what it could not see, and weighs nothing against either account. What such a run finds, it found. No lexical instrument in the record measured direction (#1839 §8.4), and #1834 shows why none can, in either direction. The instrument that sees the operations is the trace by reading: GEN for Thomas, GALATIANS-TRACE for Galatians, the Gospel maps for Matthew and John (#1812, #1833).
+
+H.9. **What was computed for this layer.** `counts.py` reads two seats in the alexanarch corpora: the MACULA lemma table of Nestle 1904 (`macula-greek-nestle1904`) and the plain Nestle 1904 text (`gnt-nestle1904`, accents and case folded). It recounts every count the vision states and every count an entry rests on, and writes them to `counts.json`. Five witnesses were read at their seats for this layer, each cited in the record without a seat line or from memory:
 - Philo, *Her.* 227: the measures of the table and the censer given, none for the lampstand (`philo`, tlg015, l. 227);
-- Josephus, *BJ* 3.352: τῶν γε μὴν ἱερῶν βίβλων οὐκ ἠγνόει τὰς προφητείας (`josephus`, BJ.txt l. 1679). CR 4.2 carries this as M; it is now V;
+- Josephus, *BJ* 3.352: τῶν γε μὴν ἱερῶν βίβλων οὐκ ἠγνόει τὰς προφητείας (`josephus`, BJ.txt l. 1679; CR 4.2, now V);
 - the Muratorian Fragment on the letters outside the seven: *ueru ad filemonem una et at titu una et ad tymotheu duas pro affec|to et dilectione* (Tregelles 1867, ll. 1844–1846);
 - Josephus, *Vita* 423: κατάλυσιν ἔδωκεν ἐν τῇ οἰκίᾳ τῇ πρὸ τῆς ἡγεμονίας αὐτῷ γενομένῃ, lodging in the house Vespasian had lived in before he ruled (Vita.txt l. 423);
 - Josephus, *Contra Apionem* II.175 (παίδευμα) and I.37–43 (CA.txt ll. 495, 37–43).
 
-H.8. **Where the sentence and the record part.** These are set down first, because a topography that hides its faults is not one.
+H.10. The count of codes, section by section, for both accounts, is at §T.
 
-1. **9.8 against CONSTRAIN-01.** The vision says the catholic letters keep close to the seven and Paul draws on the whole book. The computation (CR 5.19bn, exploratory) holds the first clause for the Johannine letters only: 1–3 John stand at 1.26–1.32 times the New Testament's share in Rev 2–3. 1–2 Peter, Jude and Hebrews lean away from the seven, toward Rev 4, 15 and 20. As a set, the catholic letters are not more drawn to the seven than Paul's are (seven-share +0.07, p 0.17). The second clause holds: Paul's units sit closest to the book's whole spread. Sigil's n. 26 cites the run for the whole sentence. The record supports it for John and for Paul.
-2. **5.5, Hebrews in the midst at Thyatira.** This is a reading at the seat (CR 5.19ae). CONSTRAIN-01 places Hebrews away from the seven as a whole: its seven-share percentile is 0.00, and it leans to Rev 15 and 8. The two do not contradict each other, because a reading at one church is not a share over the book. Both belong on the map.
-3. **4.5, "Jas 4:9".** At the seat the verse is Jas 4:8 (ταλαιπωρήσατε; Nestle 1904 divides the verse there), as CR 5.19ao already notes.
-4. **CR 5.17b** says Revelation names Babylon "five times". At the seat it is six: 14:8; 16:19; 17:5; 18:2, 10, 21. This is the notebook's slip, not the vision's.
-5. **n. 6** gives #1821's count (counterparts for 111 of 115 units, forty in Revelation). GEN's count by reading is 86 with a Revelation operation. These are two instruments, not one count revised. #1821 counts counterparts in extant sources of every kind; GEN reads each unit against Revelation whole. The forty all hold in GEN.
+---
 
-H.9. The count of standings, section by section, is at §T, the end of this layer.
+## §R. The received account on the same grid
+
+*Each received reading the vision or Sigil's notes state, with what it stands on. "Examined at" is where the record reads that ground.*
+
+| | Received reading | Stated at | Stands on | Code | Examined at |
+|---|---|---|---|---|---|
+| R1 | Revelation written late in the first century, about 95 | 1.1; n. 33 | Irenaeus, *AH* 5.30.3: ἑωράθη, "was seen", with no expressed subject. The sentence supports the person seen; even read as the vision, it dates a seeing, not a writing. The date of the book is produced from it by two inferences it does not state | V · N | #1820; #1735 II.1 |
+| R2 | Paul's letters first, in the late 40s and 50s | #1839 §0.1–0.2 | the Gallio inscription dates a proconsul; Acts places Paul before him; the letters carry no date | V · R | #1839 §4.4; #1735 II.2; the Appendix |
+| R3 | What Revelation shares with the letters it took from them, or from the tradition they also drew on | 1.1 | the tradition has no text. "From them" needs Revelation to hold the letters, which the same account withholds from it | H | #1839 §6.2, §6.6 |
+| R4 | Shared wording is common church idiom, the Septuagint, or oral tradition | #1839 §0.4 | the Septuagint is seated; the idiom and the oral tradition have no witness | H · V | #1839 §6.3 (HUB-INVENTORY: 10 shared items with no Septuagint antecedent) |
+| R5 | Mark first; a shared sayings source behind Matthew and Luke | n. 21; n. 24 | the sayings source is named "hypothetical" by its makers (Wernle 1899) and no manuscript carries it. The overlap of Matthew and Mark can be counted; its direction is inferred | H | #1746 §2.3; #1834 §3–4 (RUN-F01); #1830 |
+| R6 | Mark and John share a passion and anointing tradition; Matthew and Luke add infancies from independent material | n. 22 | the tradition and the material have no witness | H | CR 5.19ai |
+| R7 | Paul invents the Christian letter; Revelation imitates it | #1839 §5.4 | the letter's primary innovations need ancestors that are not extant | H | #1735 VI.1; #1839 §5, §9.5 |
+| R8 | The portents come from common or Flavian sources and a shared stock of apocalyptic images | n. 32 | the sources and the stock have no text | H | #1737 §6–8; CR 7.3 |
+| R9 | Paul's ἀποκάλυψις is an experience, the Damascus christophany | n. 29; #1839 §0.3 | the narrative of Acts (9; 22; 26), which itself reads the letters | R | #1839 §2–4; the Appendix A.3, A.6 |
+| R10 | Acts is by Luke, Paul's companion, using sources, without the letters | n. 34; n. 42; n. 47 | Irenaeus's match of the "we" to 2 Tim 4:11; a travel source with no witness; no tradition attested before Irenaeus | V · H | the Appendix A.3, A.5 |
+| R11 | Theudas: a second Theudas, Luke's error, or a common source | n. 43 | a second Theudas is unattested; the common source has no text | H | the Appendix A.3 |
+| R12 | *prodecessoris*: John's seniority, not his priority | n. 11 | the received dating of Revelation after Paul, the order the sentence is read against | N | #1735 IV.3; CR 5.19dt |
+| R13 | Thomas: a second-century sayings collection, gnostic or encratite, studied against the Synoptics | n. 6; n. 28 | its classification follows its users (n. 28); the field studies it against the Synoptics, not against Revelation (n. 6) | N | GEN; #1821 |
+| R14 | Hebrews: an anonymous homily of the late first century | n. 14 | no witness to the date | N | CR 5.19ae |
+| R15 | Barnabas: Alexandrian, late first or early second century | n. 17 | no witness to the date or the place | N | CR 5.10 |
+| R16 | The Gospel of Philip: a Valentinian florilegium of the third century | n. 16 | the classification; the text survives only in Coptic | N | CR §1.1–1.2; PHILIP |
+| R17 | The letter from Laodicea is lost, or is Ephesians | n. 12 | "lost" has no witness; the identification is Marcion's title as Tertullian reports it | H · M | CR 5.19b |
+| R18 | The Scrolls and Revelation draw on Ezekiel independently | n. 36 | the independence is asserted | N | #1819 §5 (twenty-six of twenty-six relations hold) |
+| R19 | The order of a canon list carries no doctrine | n. 35 | the lists' disagreement (V); "no doctrine" is asserted | V · N | CR 5.19dn |
+| R20 | The commands to write and to seal are a convention of the genre | n. 4 | Daniel's seal (V); Revelation unseals at 22:10 | V | #1839 §5.3 |
+| R21 | The robe, the lampstand-planets and the olive trees are background images each writer draws independently | n. 5; n. 8; n. 9 | the Septuagint and Josephus loci (V); "independently" is asserted | V · N | #1758 §16–17; #1735 VI.1 |
+| R22 | The account as a whole | #1839 §0 | fixed between 1835 and 1924 on assertion and agreement; consent treated as warrant | N | #1829 A.1, §5 |
 
 ---
 
@@ -110,12 +141,13 @@ Argued: BODY §3. Thomas 22 is n. 3 (Coptic seat, V); it is not cited by the voi
 
 ## 1. An outline
 
-**1.1** *The received reading, stated first.*
-On: the standing rule that the conventional reading is stated first and in full. The standing account in full is #1839 §0. How the book came to be received as derivative is #1741.
-*Standing:* this is the received reading, stated; it is not the vision's claim.
+**1.1** *The received reading, stated first and in full.*
+Received: §R1 (the date), §R2 (Paul first), §R3 (taken from the letters or from a tradition), §R22 (the account as a whole). The standing account in full is #1839 §0; how the book came to be received as derivative is #1741.
+*Standing:* the received account; its codes are counted in its own table, below the headnote.
 
 **1.2** *The book's instructions about its own writing: 1:11, 1:19, 10:4, 10:11, 22:10, 22:18–19.*
 On: T (n. 4, Nestle 1904). Dan 12:4 Theodotion and Deut 4:2 are in Swete (V).
+Received: §R20.
 Argued: #1839 §5.3 (the openings as evidence of priority); GEN, header (Lee 8 Dec 23:15, 23:21: "its archotecture is only partislly realized"); CR 5.19ak.
 *Standing:* T · R
 
@@ -132,7 +164,7 @@ Argued: CR 5.1, 5.12, 5.19ad, 5.19aj.
 **1.5** *Every position read so far is filled by a book.*
 On: L 5.19aj (9 Dec 12:47: "every other position turns out to be about books rather than people").
 Argued: the frame rows CR 5.1–5.19ak, position by position.
-*Standing:* L · R. "So far" is the record's own limit: §7.4 leaves the foundations' names open.
+*Standing:* L · R
 
 **1.6** *Open and closed at once.*
 On: L 5.19ac (9 Dec 12:22–12:25: "it was meant to be an open-closed canon").
@@ -153,7 +185,8 @@ On: T 1:12–13 (CR 5.1, V).
 On: T 1:13. LXX in Swete (n. 5, V). Barn. 7.9 in Lake 1912 (CR 5.10, V).
 Computed: COUNTS 2.2, ποδήρης 1 in the New Testament, Rev 1:13.
 Argued: CR 5.10, 5.14; BODY §3.2.
-*Standing:* T · C · V. "A reader of the second century" rests on Barnabas's date, which is the received one (n. 17).
+Received: §R21; Barnabas's date, §R15.
+*Standing:* T · C · V
 
 **2.3** *The lampstands are the churches; the figure walks among them.*
 On: T 1:20; 2:1.
@@ -162,8 +195,8 @@ On: T 1:20; 2:1.
 **2.4** *The four in the midst and around; the Lamb in the midst with seven; ἀπεσταλμένοι; apostles carry letters.*
 On: T 4:6; 5:6 (CR 5.1, 5.12, V).
 Computed: COUNTS 2.4, the participle ten times in the New Testament, once in Revelation (5:6).
-"What apostles carry into the earth is letters" is argued nowhere else in the record.
-*Standing:* T · C · R (the last sentence is the vision's own reading)
+"What apostles carry into the earth is letters" is the vision's own reading.
+*Standing:* T · C · R
 
 **2.5** *The centre: seven around, four around, the seven sent.*
 On: CR 5.12 ("both at once, on one figure").
@@ -182,7 +215,8 @@ On: L 5.14 (provisional).
 On: the Coptic of NHC II (seat `coptic-gnostic`, Coptic SCRIPTORIUM) and P.Oxy. 1, 654, 655 (n. 6).
 Argued: GEN (the five operations are its T3: KEEP, DENARRATE, INVERT, MODE, INWARD); #1821 §4–5; #1835 (the Greek); #1836 §6, "The living one: the testimony of Thomas". "A clean one genre step transform" is Lee, 5 Dec 13:45 (GEN header; `unfolding/notebook/work/john/JOHN-WORKING.md` J0).
 Computed: GEN, "The whole": 86 of 115 units with a Revelation operation, 17 weak, 12 none, read and checked. The forty of #1821's Revelation class all hold. #1821 §0 (the account of its §5): 109 of 115 with an extant counterpart under a rule sealed before the check, 111 by hand.
-*Standing:* V · R. GEN's count is a count of readings, not an instrument. GEN asserts no direction from any single row.
+Received: §R13.
+*Standing:* V · R. GEN is the instrument that sees the operations (H.8): every unit read against the whole book. It asserts no direction from a single row; the direction is the shape of the whole.
 
 **2.9** *A pair of bodies: Revelation clothes, Thomas strips.*
 On: Thomas 37 (Coptic seat, V) against Rev 3:17–18 and 1:13–18 (T).
@@ -196,8 +230,8 @@ Argued: GEN, entry 13 and header.
 
 **2.11** *Thomas is the step between the book and the told lives; Acts goes to the field.*
 On: Lee, 5 Dec 13:45 (`unfolding/notebook/work/john/JOHN-WORKING.md` J0, "the intermediary step between revelation and the gospels"); L 5.8 (provisional); L 5.19do (16:53).
-GEN states the test (downstream books read against Revelation's openings) and runs it for Thomas. The Gospel maps (#1812, #1833) run from Revelation directly, not through Thomas.
-*Standing:* L · R. The step through Thomas to the Gospels is not yet mapped.
+GEN states the test (downstream books read against Revelation's openings) and runs it for Thomas; the Gospel maps run from Revelation (#1812, #1833).
+*Standing:* L · R
 
 ## 3. The lampstand and the olive trees
 
@@ -208,16 +242,18 @@ On: Exod 25:31–32 (Swete 25:30–31) (CR 5.19a, V; n. 7).
 **3.3** *Philo walked it first: the seventh in the midst dividing the threes, the λόγος; the sun fourth; no measures for the lampstand.*
 On: n. 8 (Cohn–Wendland, V). *Her.* 227 was read at the seat for this layer: τῆς τραπέζης καὶ τοῦ θυμιατηρίου τὰ μέτρα δηλώσας τῆς λυχνίας οὐδὲν ἀνέγραψε.
 Argued: #1758 §9 (the planets, the lampstand, the middle as sun and seventh); #1735 VI.1; #1839 §7.2.
+Received: §R21.
 *Standing:* V
 
 **3.4** *First law: each front is three, one, three.*
 On: the figure (3.1, T) read through Philo (3.3, V). L 5.19a (Lee 9 Dec 11:22, the καυλός).
 Argued: CR 5.19a–h.
-*Standing:* R · L. The law is the vision's reading of the figure; it is not computed.
+*Standing:* R · L
 
 **3.5** *Zechariah: the lampstand, the two olive trees, their branches, the oil, the two sons of the oil.*
 On: Zech 4:2–3, 11–14, Swete (n. 9, V).
 Argued: CR 5.16 (the reader's addition, verified there), 5.19ad.
+Received: §R21.
 *Standing:* T
 
 **3.6** *Revelation makes the trees lamps, carrying Zechariah's last line over nearly word for word.*
@@ -244,7 +280,7 @@ Computed: FRAME-01 (CR 5.19bl, I-x, 200 permutations). Of nine Pauline letters, 
 
 **3.11** *The witnesses killed and left in the street: the fate of both middles.*
 On: T 11:7–11.
-Argued nowhere else in the record; the reading is the vision's. It rests on 3.10.
+The reading is the vision's own, on 11:7–11 and on 3.10.
 *Standing:* T · R
 
 **Plate 2.** Drawn from Exod 25 and Zech 4 (3.1, 3.5).
@@ -256,7 +292,8 @@ Argued nowhere else in the record; the reading is the vision's. It rests on 3.10
 On: n. 11 (Tregelles 1867, ll. 1824–1844 and the continuous text ll. 3208–3214, V). The line-by-line OCR is damaged at *nominatim*.
 Argued: #1735 IV.3; CR 5.4, 5.16; #1840 (calibrated on the Fragment's relation: CR 5.19as, 5.19dt, with the instrument's own bracketing corrected).
 Computed: COUNTS 4.1, ταῖς ἑπτὰ ἐκκλησίαις at Rev 1:4 and 1:11.
-*Standing:* V · C. The received gloss of *prodecessoris* is stated in n. 11.
+Received: §R12.
+*Standing:* V · C
 
 **4.2** *Counted by name: two letters to Corinth and Thessalonica are one name each; Timothy, Titus, Philemon outside, out of affection.*
 On: the Fragment, *pro correbtione iteretur* (l. 1838) and *ueru ad filemonem una et at titu una et ad tymotheu duas pro affecto et dilectione* (ll. 1844–1846). Both were read at the seat for this layer.
@@ -275,14 +312,15 @@ Computed (COUNTS 4.4, 6.3):
 - πρωτότοκος (ἐκ) τῶν νεκρῶν: Col 1:18 and Rev 1:5 only.
 - ἡ ἀρχὴ τῆς κτίσεως, as a title: Rev 3:14 only. ἀπ’ ἀρχῆς κτίσεως, the phrase of time, is at Mark 13:19 and 2 Pet 3:4.
 Argued: CR 5.19b; FRAME-01 (3.10).
-*Standing:* T · C · I-x. In n. 12, the received reading that Ephesians was "to the Laodiceans" cites Tertullian, *Adv. Marc.* 5.11, 17, without a seat (M).
+Received: §R17.
+*Standing:* T · C · I-x
 
 **4.5** *The west speaks in its addressees' voices; ταλαίπωρος in three voices.*
 On: 1 Cor 4:8; Rom 2:17; 7:24 (T).
 Argued: CR 5.19ao (L 9 Dec 13:39, the branch rule is voice); CR 5.19ab (the Laodicea–Corinth operation, L 12:11).
 Computed (COUNTS 4.5):
 - ταλαίπωρος: Rom 7:24 and Rev 3:17 only.
-- ταλαιπωρέω: Jas 4:8 at the seat (the vision has 4:9).
+- ταλαιπωρέω: Jas 4:8 at the Nestle 1904 seat (4:9 in the common division).
 - ταλαιπωρία: Jas 5:1, and Rom 3:16. Rom 3:16 is a quotation of Isa 59:7 and is not counted by the vision.
 *Standing:* T · C · R · L
 
@@ -317,13 +355,12 @@ On: the Psalm at Heb 1:5 (Ps 2:7) and at Rev 2:26–27 (Ps 2:8–9); Heb 4:12–
 Computed:
 - COUNTS 5.5: Son of God in Hebrews at 4:14; 6:6; 7:3; 10:29, and in Revelation at 2:18 only.
 - COUNTS n.10: Heb 9:2 is the New Testament's one λυχνία outside Revelation and the lamp sayings.
-Argued: CR 5.19ae (E6, V and reading); n. 14 (the manuscript orders, M).
-The instruments, which do not reach this reading:
-- E6-CH-01 (CR 5.19an, I-s): FAIL on both scores. The grain does not discriminate the names.
-- E6-CH-02 (CR 5.19aq, I-s): FAIL, run on a calibrated instrument.
-- CR 5.19ar found the unit grain blind to the given relation.
-- CONSTRAIN-01 places Hebrews away from the seven as a whole (H.8, item 2).
-*Standing:* T · C · R. The sealed tests failed and are set aside as blind at that grain (9.11).
+- COUNTS 9.8: σκηνή, the tent, ten times in Hebrews (8:2, 5; 9:2, 3, 6, 8, 11, 21; 11:9; 13:10) and three in Revelation (13:6; 15:5; 21:3).
+- CONSTRAIN-01 (CR 5.19bn, I-x): against the New Testament as a whole, Hebrews leans to Revelation 15 (×1.19) and 8 (×1.14): the tent of witness opened (15:5), and the golden altar with the censer (8:3–5).
+- HUB-INVENTORY (CR 5.19cx): δίστομος, the two-edged word of Heb 4:12 and the two-edged sword of Rev 1:16; 2:12.
+Argued: CR 5.19ae (E6, V and reading); n. 14 (the manuscript orders, M). The sealed E6 runs (CR 5.19an, 5.19aq) were blind at the unit grain to the given relation (CR 5.19ar; H.8).
+Received: §R14.
+*Standing:* T · C · R · I-x
 
 **5.6** *No name kept on it: Origen, Clement, Tertullian.*
 On: n. 15. Origen in *HE* VI.25.14 (l. 2908) and Clement in VI.14.2–3, both V. Tertullian, *De pud.* 20, CSEL l. 41 (CR 5.19n, V).
@@ -336,6 +373,7 @@ On: L 5.19dl (15:57: "philip and barnabas marked speculative").
 **5.8** *Philip?*
 On: Polycrates in *HE* III.31.3 (n. 16, l. 1298, V).
 Computed: COUNTS 5.8, Ἱεράπολις once in the New Testament, at Col 4:13, beside Laodicea in the same verse. The three towns of the Lycus valley are named together in the west's shaft letter.
+Received: §R16.
 Argued: the Gospel of Philip as a letter, against Philadelphia, is CR §1.1–1.2 (reading) and CR 5.19o (Coptic seat, V). The reconstruction is PHILIP (the frame, and the Greek body of all 97 units), speculative and marked as such, and not deposited.
 Computed: EAST-01 (CR 5.19bm): Philip could not be run, because there is no Greek text.
 The belief is L, 8 Dec 16:05.
@@ -344,8 +382,9 @@ The belief is L, 8 Dec 16:05.
 **5.9** *Barnabas?*
 On: Barnabas read whole in Lake 1912 (CR 5.10, V); Clement in *HE* VI.14.1 (l. 2749, V); Tertullian (V). Sinaiticus's order is from the catalogues (M; n. 17).
 On the branch rule, Hebrews and Barnabas stand as two writings under one name: L 5.19t; CR 5.19dq(1).
-Computed: EAST-01 (I-x). With Barnabas the configuration G5B gives p 0.92; no configuration beats Revelation's own verse order shifted.
-*Standing:* V · M · L · I-x (null) · O
+Computed: EAST-01 (CR 5.19bm, I-x) set each configuration, with and without Barnabas, against Revelation's verse order shifted, and separated none. It is a links2 run; under H.8 that records what it could not see.
+Received: §R15.
+*Standing:* V · M · L · O
 
 **5.10** *Why seven: the book, the west, Eusebius; the books name writing not in the book.*
 On: 3 John 9; Jude 3; Col 4:16; 1 Cor 5:9; 2 Pet 3:1 (T, checked at CR 5.19dk). Polycarp, *Phil.* 3.2, Funk 1901 (CR 5.19dl, V). n. 18 sorts the absences into three kinds and names one non-absence.
@@ -382,7 +421,8 @@ Argued:
 - read at CR 5.17b–d. The agreement with the reader's pairing (5.16) is noted and not counted as independent;
 - what does not sort at CR 5.17e: content does not follow the sides, and Luke's own material has no map (#1812 M.6);
 - the Gospels from Revelation in #1812 and #1833; the synoptic problem in #1830.
-*Standing:* T · C · R. The forecast is sealed, but no test has been designed for it yet (CR 5.15).
+Received: §R5.
+*Standing:* T · C · R
 
 **6.4** *Matthew faces east (magi, the lion of Judah, Judah's standard); Luke faces west and names the whole compass.*
 On: Matt 2:1, 6 and Rev 5:5 (T); Num 2:3, Swete (CR 5.19ah, V; CR 5.17f carried it as M).
@@ -400,6 +440,7 @@ Computed (COUNTS 6.6):
 - πιστικός: Mark 14:3 and John 12:3 only.
 - Three hundred denarii: Mark 14:5 and John 12:5 only. John has the words in the other order.
 - The genealogies, Matt 1:1 down and Luke 3:38 up (T).
+Received: §R6.
 *Standing:* L · T · C · R. Which of Mark and John takes the north is O (CR 5.19ah; §12).
 
 **6.7** *At the corners: Luke over Mark west, Matthew over John east; three branches to each corner, as three gates to a side.*
@@ -411,8 +452,8 @@ Computed:
 - Four objects admit exactly three perfect matchings (n. 24; arithmetic).
 - COUNTS 6.8: Μάρθα occurs in Luke 10:38–41 and John 11:1–12:2 only (13 tokens).
 - ἐκμάσσω: Luke 7:38, 44; John 11:2; 12:3; and John 13:5, where it is the washing of the feet.
-"Matthew carries nearly the whole of Mark" is the received finding of source criticism, reported as received and not computed here.
-*Standing:* C · M (the received finding)
+That Matthew carries nearly the whole of Mark is an overlap, and can be counted. The direction the received account reads in it is §R5.
+*Standing:* C
 
 **6.9** *The move from poles to corners is not a turn; the cross opens into a square.*
 On: n. 24's geometry. A rotation keeps the matching across the centre, and this move does not.
@@ -506,11 +547,14 @@ On: τὰ βάθη τοῦ Θεοῦ (1 Cor 2:10) and τὰ βαθέα τοῦ �
 Computed: COUNTS 9.7. In these words, the depths and the crown of life each stand in two places only, one in Revelation and one in a letter.
 *Standing:* T · R
 
-**9.8** *Revelation's sevens keep their order; the catholic letters are held to the seven, Paul draws on the whole.*
+**9.8** *Revelation's sevens keep their order; the fronts are held to them differently, the catholic letters close to the seven, Paul over the whole book.*
 Computed:
 - PHR-SEV-01 (CR 5.19ba, I-s): PASS. Sealed at 3811401 before the run; combined p 0.038. Trumpets p 0.019; seals p 0.48 and bowls p 0.14 alone.
-- CONSTRAIN-01 (CR 5.19bn, I-x): see H.8, item 1. It holds for the Johannine letters and for Paul. As a set, the catholic letters are not shown to be held to the seven.
-*Standing:* I-s (pass) · I-x (partial)
+- CONSTRAIN-01 (CR 5.19bn, I-x). The fronts are held differently. The eastern letters stand farther from the book's whole spread than Paul's (p 0.013; with Hebrews p 0.029), and Paul's units sit closest to the whole book. Within the east, 1–3 John are held to the seven and to the book's close (Rev 2–3 and 21–22; 1.26–1.32 times the New Testament's share, at the top of Paul's size-matched samples). 1 Peter, 2 Peter, Jude and Hebrews are held to other places of the book: 1 Peter to chapter 15 (×1.35), 2 Peter to 20 (×1.20), Jude to 15 and 14 (×1.17), Hebrews to 15 and 8 (5.5).
+- At the seat (COUNTS 9.8): the thousand years, χίλια ἔτη, stand at 2 Pet 3:8 and Rev 20:2–7, and nowhere else in the New Testament.
+- HUB-INVENTORY (CR 5.19cx), the rare items Revelation shares with one eastern letter, read in both verses: the crown of life (Jas 1:12; Rev 2:10); the closed heaven of Elijah (Jas 5:17–18; Rev 11:6); the incipit (1 Pet 1:7, 13; Rev 1:1); Babylon and its burning, πύρωσις (1 Pet 4:12; 5:13; Rev 18:9, 18); the thousand years (2 Pet 3:8; Rev 20:2–7); δίστομος (Heb 4:12; Rev 1:16; 2:12); Balaam (2 Pet 2:15; Jude 11; Rev 2:14). They fall in chapters 1, 2, 11, 18 and 20: the eastern letters draw across the whole book.
+- CONSTRAIN-01's share in Rev 2–3 does not separate the catholic set from Paul's (p 0.17). It is a links2 run, of the class that sees a fraction of the rewriting (H.8), and the null records what it could not see. The instrument that sees the degree of the reworking is each eastern letter traced by reading against the whole of Revelation, as Galatians was traced against its sources (CR 5.19cw).
+*Standing:* I-s · I-x · C
 
 **9.9** *The arrow at the level of the body.*
 On: L 5.19cd (10 Dec 09:37, 09:46): direction at the level of the body, relation at the level of the letter.
@@ -524,7 +568,8 @@ Computed:
 - OWN-PART-01 (CR 5.19cc): the seven's own part is held apart in the Septuagint. No seven-verse window carries more than two of the four slots.
 - Four directional instruments failed calibration: HUB-01 (CR 5.19cf) and CMP-01 (CR 5.19ch) among them (#1839 §8.4).
 - Why a lexical instrument cannot identify the arrow: #1834.
-*Standing:* L · R. The arrow is argued, not computed. Where the record computed direction, it failed to calibrate, and it says so.
+Received: §R3, §R4, §R7.
+*Standing:* L · R. Direction is argued on both accounts and computed on neither: no lexical instrument identifies it, in either direction (#1834; #1839 §8.4).
 
 **9.10** *Removal is collapse.*
 On: L 5.18 (9 Dec 03:52).
@@ -547,6 +592,7 @@ On: L, 10 Dec 15:46 (CR 5.19dk). Each closing is evidenced at 10.2–10.12.
 **10.2** *Goodbye, Thomas.*
 On: Hippolytus, *Ref.* V.7.20, l. 914 (V); *HE* III.25.6, l. 1236 (V); Nag Hammadi Codex II (seat).
 Argued: #1821 §1–2; #1836 §6. The relation to Revelation is 2.8.
+Received: §R13.
 *Standing:* V · R
 
 **10.3** *Goodbye, Paul as citations.*
@@ -556,16 +602,19 @@ Computed: the stratum made by reading.
 - GALATIANS-TRACE (CR 5.19cw): 145 of 149 verses lie inside recomposed units.
 - STRATUM-01 (CR 5.19cj): 127 of 2,031 Pauline verses carry a lemma of writing, reading or revelation.
 - Its definition was replaced (CR 5.19cl, L 10 Dec 10:20–10:33), and the string instruments were withdrawn as evidence (CR 5.19cv, L 11:12).
+Received: §R9, §R2.
 *Standing:* T · C · R · L
 
 **10.4** *Goodbye, Philo as a source.*
 On: 3.3 (V).
 Argued: #1758 §9 and §17 (what is established and what is not); #1735 VI.1, with its remediation note; #1839 §7.2; #1821 §4.
+Received: §R21.
 *Standing:* V · R
 
 **10.5** *Goodbye, Josephus: the signs before the war.*
 On: *BJ* 6.288–313, Niese, BJ.txt ll. 3392–3417 (n. 31, V).
 Argued: #1737 §2–6; #1836, "The signs before the fall" (Wells). Both carry a remediation note on the direction of the omens (CR header; CR 7.3).
+Received: §R8.
 *Standing:* V · R
 
 **10.6** *The book beside the histories; the historian is the seer.*
@@ -579,11 +628,13 @@ Computed (COUNTS 10.6):
 - ἀρνίον is Revelation's word (29 times, and John 21:15); ἀρήν is at Luke 10:3 only.
 On: Tacitus, *Hist.* 5.13 (seat `tacitus`, V). Josephus's credential, *BJ* 3.352, was read at the seat for this layer (V).
 Argued: #1737 §4 (the correspondences) and §5 (Rev 8:1–5, the half hour); the direction of translation is CR 7.3 (L 9 Dec 03:14); "the seer" is #1759 ("The oracle"; "Four witnesses, one author"; "The custody of the name"); CR §3–4.
-*Standing:* T · C · V · R · L. "The seer" is a thesis (#1759), stated "on my reading".
+Received: §R8.
+*Standing:* T · C · V · R · L
 
 **10.7** *Goodbye, Revelation as a source.*
 On: *HE* III.25.2, 4 (V: the one book placed twice); Dionysius in *HE* VII.25, l. 3506 (V). Luther 1522 is from memory (M; n. 33).
 Argued: #1839 §6 (the asymmetry at both ends); #1741.
+Received: §R1.
 *Standing:* V · M · R
 
 **10.8** *Goodbye, the east's middle: the nameless letter filed with Paul.*
@@ -599,6 +650,7 @@ Argued: L 5.19dy.
 **10.10** *Goodbye, the centre: Acts in the place after the told lives; historicizing reverse allegory.*
 On: L, 10 Dec 10:09 and 11:19.
 Argued: #1839 §4 (4.1–4.4: the basket, the conversion, the chronology); the Appendix.
+Received: §R9, §R10.
 *Standing:* L · R
 
 **10.11** *Goodbye, the order: the sentence kept as a curiosity.*
@@ -608,6 +660,7 @@ Argued: CR 5.19dt (the bracketing was the instrument's own, and was corrected; #
 
 **10.12** *The row was never one row.*
 On: Trent, Session IV, and CCC §120 (vatican.va, V). Vaticanus and Alexandrinus are from the catalogues (M). Luther 1522 is from the Pitts image and Wikgren (M, web; CR 5.19dn).
+Received: §R19.
 *Standing:* V · M
 
 **Plate 6.**
@@ -624,12 +677,13 @@ On: 3.3.
 *Standing:* V
 
 **11.3** *Josephus: the histories, written in Rome in the house the emperor gave; the custody.*
-Argued: #1759; #1836 §8 and §10; #1827 (*The Second Custody*); CR §7. The house is *Vita* 423, read at the seat for this layer (H.7, V).
+Argued: #1759; #1836 §8 and §10; #1827 (*The Second Custody*); CR §7. The house is *Vita* 423, read at the seat for this layer (H.9, V).
 *Standing:* R · V
 
 **11.4** *The Dead Sea Scrolls: the city's gates by tribe; Melchizedek.*
 On: 4Q554 and 11Q13 at the `dss` seat (n. 36, V).
 Argued: #1819 §4.5 (Melchizedek) and §5 (the scrolls in Revelation: twenty-six of twenty-six hold after four corrections, 4Q554 among them).
+Received: §R18.
 *Standing:* V · R
 
 **11.5** *Nag Hammadi: the jar that gave Thomas back; the four kinds still made.*
@@ -668,7 +722,7 @@ On: §2–§7.
 *Standing:* L
 
 **13.2** *Testament: a reordering of the Greek law, the νόμος an education.*
-On: L 5.9 ("the original testament: a reordering of the greek law"); L 5.19dp (the name). *Contra Apionem* II.175 (παίδευμα) and I.37–43 were read at the seat for this layer (H.7, V).
+On: L 5.9 ("the original testament: a reordering of the greek law"); L 5.19dp (the name). *Contra Apionem* II.175 (παίδευμα) and I.37–43 were read at the seat for this layer (H.9, V).
 Argued: #1836 §3.
 *Standing:* L · V · R
 
@@ -709,6 +763,7 @@ On: CR 5.19ds, read at the seats:
 - Gal 1:12, 16 against Acts 9:3 and 26:19.
 Computed: COUNTS A.3, σικάριος once in the New Testament (Acts 21:38).
 The dependence is argued from these passages, as the ledger's Sources row says (CR 5.19dw).
+Received: §R10, §R11.
 *Standing:* T · V · C · R
 
 **A.4** *When Acts is first seen.*
@@ -717,6 +772,7 @@ On: the Fragment (V) and *HE* III.25.1 (V). Gregory 2002 and Chrysostom are from
 
 **A.5** *How its maker's name was made.*
 On: Irenaeus, *AH* III.14.1, Harvey (V). Scoped to the record at CR 5.19dw.
+Received: §R10.
 *Standing:* V · R
 
 **A.6** *What it does to the letters.*
@@ -735,28 +791,29 @@ The ledger marks its own standings, clock by clock. The decision is L 5.19do.
 
 ## §T. The topography by section
 
-*Generated from the Standing lines above by `tabulate.py`; each code counted once per entry in which it appears.*
+*Generated by `tabulate.py`: for the vision, from the Standing lines of its entries; for the received account, from the Code column of §R. Each code is counted once per entry or row.*
 
 <!-- TABLE -->
-| Section | entries | T | V | C | I-s | I-x | R | L | M | D | F | O |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 0. The first opening | 6 | 2 | 1 | · | · | · | 3 | 4 | · | · | 4 | 1 |
-| 1. An outline | 7 | 2 | · | · | · | · | 4 | 3 | · | · | · | · |
-| 2. The figure in the midst | 11 | 7 | 4 | 2 | · | · | 6 | 3 | · | · | · | · |
-| 3. The lampstand and the olive trees | 11 | 4 | 1 | 2 | · | 1 | 4 | 3 | · | · | 1 | 1 |
-| 4. West: seven by address | 6 | 2 | 2 | 3 | · | 1 | 3 | 3 | · | · | · | · |
-| 5. East: seven names | 13 | 4 | 6 | 3 | · | 1 | 5 | 7 | 2 | · | 1 | 3 |
-| 6. The four at the edges | 10 | 4 | 2 | 5 | · | · | 5 | 1 | 1 | · | 1 | 3 |
-| 7. The twelve and the wheels | 5 | 2 | · | 2 | · | · | 1 | 2 | · | · | 1 | 1 |
-| 8. The open headings | 6 | · | 2 | · | · | · | 1 | 6 | · | · | · | · |
-| 9. Interlude: the argument, gathered | 11 | 6 | 4 | 1 | 2 | 2 | 6 | 4 | 1 | · | · | · |
-| 10. Goodbye | 13 | 3 | 9 | 2 | · | · | 10 | 4 | 4 | · | 1 | · |
-| 11. The extended field | 8 | · | 4 | · | · | · | 4 | 2 | 1 | · | 1 | · |
-| 12. What will differ | 1 | · | · | · | · | · | · | · | · | · | · | 1 |
-| 13. Testament | 4 | · | 1 | · | · | · | 1 | 3 | · | · | 1 | · |
-| Coda (the Rev. Ayanna Vox) | 3 | · | 2 | · | · | · | · | 1 | 1 | · | · | 1 |
-| Appendix (Dr. Orin Trace) | 7 | 3 | 4 | 1 | · | · | 4 | 1 | · | 2 | · | · |
-| **All** | 122 | 39 | 42 | 21 | 2 | 5 | 57 | 47 | 10 | 2 | 11 | 11 |
+| Section | entries | T | V | C | I-s | I-x | R | L | M | D | F | O | H | N |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 0. The first opening | 6 | 2 | 1 | · | · | · | 3 | 4 | · | · | 4 | 1 | · | · |
+| 1. An outline | 7 | 2 | · | · | · | · | 4 | 3 | · | · | · | · | · | · |
+| 2. The figure in the midst | 11 | 7 | 4 | 2 | · | · | 6 | 3 | · | · | · | · | · | · |
+| 3. The lampstand and the olive trees | 11 | 4 | 1 | 2 | · | 1 | 4 | 3 | · | · | 1 | 1 | · | · |
+| 4. West: seven by address | 6 | 2 | 2 | 3 | · | 1 | 3 | 3 | · | · | · | · | · | · |
+| 5. East: seven names | 13 | 4 | 6 | 3 | · | 1 | 5 | 7 | 2 | · | 1 | 3 | · | · |
+| 6. The four at the edges | 10 | 4 | 2 | 5 | · | · | 5 | 1 | · | · | 1 | 3 | · | · |
+| 7. The twelve and the wheels | 5 | 2 | · | 2 | · | · | 1 | 2 | · | · | 1 | 1 | · | · |
+| 8. The open headings | 6 | · | 2 | · | · | · | 1 | 6 | · | · | · | · | · | · |
+| 9. Interlude: the argument, gathered | 11 | 6 | 4 | 2 | 2 | 2 | 6 | 4 | 1 | · | · | · | · | · |
+| 10. Goodbye | 13 | 3 | 9 | 2 | · | · | 10 | 4 | 4 | · | 1 | · | · | · |
+| 11. The extended field | 8 | · | 4 | · | · | · | 4 | 2 | 1 | · | 1 | · | · | · |
+| 12. What will differ | 1 | · | · | · | · | · | · | · | · | · | · | 1 | · | · |
+| 13. Testament | 4 | · | 1 | · | · | · | 1 | 3 | · | · | 1 | · | · | · |
+| Coda (the Rev. Ayanna Vox) | 3 | · | 2 | · | · | · | · | 1 | 1 | · | · | 1 | · | · |
+| Appendix (Dr. Orin Trace) | 7 | 3 | 4 | 1 | · | · | 4 | 1 | · | 2 | · | · | · | · |
+| **The vision, all sections** | 122 | 39 | 42 | 22 | 2 | 5 | 57 | 47 | 9 | 2 | 11 | 11 | · | · |
+| **§R. The received account on the same grid** | 22 | · | 7 | · | · | · | 2 | · | 1 | · | · | · | 9 | 10 |
 <!-- /TABLE -->
 
 ---
