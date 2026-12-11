@@ -34,7 +34,7 @@ Close the book and the rule shows from outside. Its name is on both covers. On t
 
 *Plate 1. The first opening. Revelation in the midst, read whole toward either front; Thomas within. To the west, Paul's seven by place, then Luke and Mark. To the east, the letters by name, then Matthew and John; the image marks three tabs with a question (Barnabas, Philip, Hebrews), where the text sets Hebrews in the midst and leaves two seats open (§5). Inset: the book closed on its middle. Provisional arrangement; the order of the Gospels remains open.*
 
-![Plate 1b. The ink through the leaf.](vision/plate-1b-the-ink-through-the-leaf.svg)
+![Plate 1b. The ink through the leaf.](vision/plate-1b-the-ink-through-the-leaf-v1.4.svg)
 
 *Plate 1b. The ink through the leaf. Revelation is printed twice, once toward each front. The middle opening of Revelation: its first page on the right, plain, and on the left the same page in mirror, with Thomas closed in the fold. Below, a leaf turned either way: every left-hand page is in mirror and every right-hand page plain; going west the mirror meets you first, going east the plain. Then Thomas opened in the fold, its first page twice by the same rule, and in section from the head: a smaller gathering sewn in the middle of Revelation's middle one, one thread through both folds. Last, the covers, the outer faces of the outermost leaves: the west plain, the east in mirror. Text of Rev 1:1–3 after Nestle 1904.*
 
