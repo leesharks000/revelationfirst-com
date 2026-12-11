@@ -1133,11 +1133,11 @@ Thomas's own frames are dialogue prompts without place or sequence: Mary asks (2
 - **It was predicted, then confirmed.** The claim was stated before the count was run: "a clean one genre step transform from revelation" (Lee, 5 December 13:45); "thomas is the first and closest rev transform" (11 December 13:48); "one genre step … versus the multiple genre hops of the gospels. thomas is intermediary" (16:17). The count gives that shape at every one of the 33: one step to Thomas, further to the Gospels, patterned, with the Gospels' third step turning back toward Revelation's wording.
 - **It does not definitively confirm direction.** Steps can be read backwards: a told life stripped to sayings is one step too. It tells a compositional narrative, and a far more plausible one as direction than what source criticism offers for the same sayings. On the dependence account, Thomas strips the Gospel's life, then adds Revelation's verse where the Gospel had none (67 of the 100 references), and turns interior what the Gospel had exterior (103, 57): two further operations at each saying, with no account of where Revelation's wording came from. On the independence account the source is a sayings tradition with no extant witness (H). The path Revelation → Thomas → Gospels takes each step once, in order, and the Gospels' return toward Revelation's wording is the third step's own mark.
 - **Bearing.** It shows a very particular kind of relation, and it replaces the comparative half of "most direct there is" (Morrow 2.8, TM-03). That half was set as closeness at verse grain against the letter traces; by Lee's ruling it is distance in genre steps.
-- **The reader knew the prediction.** The step coding was done by a reader who held the claim; the blind second reader below is what makes the confirmation sealed.
+- **The reader knew the prediction.** The step coding was done by a reader who held the claim. No second reader can be blind to the conventional chronology (Lee, 16:48), so a blind reader does not seal it; what seals it is a rule that codes the steps from the text (§E.2).
 - **Owed:**
   - the Gospel rows that have no Thomas parallel, stepped the same way: the narrative events that take a vision directly (Mark 9:14–29 against Rev 12; Luke 1:8–11 against 8:3–4; the white robe at the tomb, Mark 16:5 against 7:9, 13);
   - the eighteen references where the Gospel takes a different Revelation verse, read;
-  - a second reader for the step coding, blind to this table.
+  - the steps coded by rule from the text (place and audience markers for step 2; the end-of-age, coming and fulfilment markers for step 3), in place of a blind reader, who cannot be blind to the conventional chronology (Lee, 16:48).
 
 
 ## Revelation's own ring
@@ -1187,6 +1187,25 @@ Thomas's own frames are dialogue prompts without place or sequence: Mary asks (2
 - **It is not sealed.** The pairs were chosen by a reader who knew Thomas's hinge and Lee's law. The sealed form is owed: pairs fixed from the Greek by rule (a repeated clause of a set length), before positions are looked at, the same rule as for Thomas.
 - **Bearing.** On Morrow 2.6 (TM-30) and 2.8 (TM-03): Thomas's centre and Revelation's centre are one letter. On 9.8 (TM-10): the law's pairs are a pair of their own, folding on the harvest, not on the dragon.
 
+
+## The sealed ring test
+
+**Lee, 2026-12-11 16:48:** "lets do the sealed ring test. and for the blind reader: it needs to be blind to the conventional chronology, too, and thats not actually possible."
+
+**E.1 The protocol, fixed before any position is looked at.** Committed and pushed before the run; the script is `ring_test.py` beside this file. The rule is the same for both books.
+- **Units.** Revelation: the verse, 405, from the MACULA Greek Nestle 1904 seat. Thomas: the saying, 115 (0–114), from the Coptic SCRIPTORIUM NHC II seat; the closing subtitle is excluded. Seats at alexanarch 6dea3dd9e2.
+- **Tokens.** Content lemmas, in order within the unit. Greek: noun, verb, adjective, adverb, numeral. Coptic: N, NPROP, V, VSTAT, VIMP, VBD, ADV, NUM.
+- **Pairs.** A contiguous run of three content lemmas that occurs in exactly two distinct units. Several runs joining the same two units count as one pair. Runs of two and of four are reported beside the primary.
+- **Statistics.** The axis of a pair is the mean of its two positions. The window is 2% of the units: 8 verses, 2 sayings.
+  - S1, the best fold: the axis that the most pairs fall within the window of, and its count.
+  - S2, the middle: the count of pairs within the window of the arithmetic middle (Revelation 12:9; Thomas 57).
+  - S3, nesting: the rank correlation of first against second positions; a ring gives a negative value.
+- **Null.** The order of the units is permuted 10,000 times (seed 20261211), the pairs keeping their units; p is the share of permutations at least as extreme.
+- **What would count.** For Revelation: S1's axis within the window of 12:9 with S1 or S2 at p < 0.05. For Thomas: S1's axis within the window of 60–61 with S1 or S2 at p < 0.05. S3 negative at p < 0.05 for either book counts as nesting.
+
+**E.2 The blind reader.** Lee's ruling stands beside the protocol: a reader blind to the prediction is not blind to the conventional chronology, and no reader can be. The rule above is the substitute: it chooses the pairs without a reader.
+
+**E.3 Results.** Pending the run.
 
 ## Next
 
