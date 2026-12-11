@@ -100,4 +100,6 @@ Attested: the Coptic body (NHC II,3, seat `nag-hammadi`, Konvicka's transcriptio
 
 ## 6. Next
 
-The body: a Greek retroversion of the Coptic, unit by unit, with the Greek words the Coptic already carries (πνεῦμα, χρίσμα, νυμφών, ἀπολύτρωσις, εἰκών and the rest) as anchors and the Sahidic New Testament's renderings of Greek as the lexicon, in the manner of the Greek Thomas (#1835); the lacunae of the Coptic restored by the same eastern logic, in [ ]; a facing English. Licensing as ruled for the Greek Thomas: the Coptic transcription quoted stays under its GPL-2.0; reconstructed Greek roots are not anyone's property.
+The body: a Greek retroversion of the Coptic, unit by unit, with the Greek words the Coptic already carries (πνεῦμα, χρίσμα, νυμφών, ἀπολύτρωσις, εἰκών and the rest) as anchors, in the manner of the Greek Thomas (#1835); the lacunae of the Coptic restored by the same eastern logic, in [ ]; a facing English. Licensing as ruled for the Greek Thomas: the Coptic transcription quoted stays under its GPL-2.0; reconstructed Greek roots are not anyone's property.
+
+*Corrected 2026-12-10, 21:50: this section first named the Sahidic New Testament as the lexicon. By the Greek Thomas's own record no root rests on it; the body is composed by reading (PHILIP-GREEK-v0.1 §1).*
