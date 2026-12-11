@@ -1252,7 +1252,21 @@ These p-values cannot be taken. The declared null (E.1) permutes the order of th
 
 **E.9 The corrected null, declared before its run.** For each of 10,000 permutations (seed 20261211) the units are put in the shuffled order and the rule is applied again from the start: the floor, the first and last, the one pair per span. The statistics and criteria are those of E.1. E.5 and E.7 are both run again under it. This is the test of record for both.
 
-**E.10 Results under the corrected null.** Pending the run.
+**E.10 Results under the corrected null (run at bf5f6da; ring-test-corrected.json).** These are the results of record for E.5 and E.7; the p-values of E.6 and E.8 are superseded.
+
+| Book | rule | pairs | S1 best axis | S1 count, p | S2 at the middle, p | S3 ρ, p |
+|---|---|---|---|---|---|---|
+| Revelation | E.5, k = 2 | 96 | 219 (13:8) | 14, 1.00 | 8, 1.00 | +0.31, 0.011 |
+| Revelation | E.5, k = 3 | 26 | 206 (12:13) | 5, 1.00 | 3, 0.94 | +0.10, 0.0014 |
+| Revelation | E.7 | 983 | 198 (12:5) | 141, 0.98 | 139, 0.83 | +0.29, 0.0002 |
+| Thomas | E.5, k = 2 | 45 | 62.5 | 9, 0.53 | 5, 0.58 | +0.40, 0.25 |
+| Thomas | E.5, k = 3 | 15 | 62 | 3, 0.97 | 1, 0.83 | +0.32, 0.24 |
+| Thomas | E.7 | 394 | 59 | 48, 0.64 | 43, 0.55 | +0.40, 0.39 |
+
+- **The fold's place is not told apart from chance in either book.** Every count at the best axis and at the middle is ordinary against a shuffled book under the same rule. The best axes fall near the middles (Revelation 198, 206; Thomas 59, 62, 62.5), as they do in any book under a rule that keeps long spans.
+- **Revelation's long pairs are drawn inward beyond chance.** Under every rule its pairs nest more than in any but a few of 10,000 shuffled books (p 0.0002 to 0.011). The correlation stays positive, so by the criterion of E.1 (negative ρ) it is not a ring; it is a measured pull toward one.
+- **Thomas shows nothing beyond chance** under these rules.
+- **Standing.** The sealed tests find in Revelation a nesting tendency of its long-range repetitions and no distinguished fold. They find nothing in Thomas. The readings of §§A and D stand as readings: the fold at 12:9, Thyatira at both centres, the law's pairs on the harvest. They are not confirmed by rule.
 
 ## Next
 

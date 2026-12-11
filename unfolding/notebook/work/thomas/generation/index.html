@@ -1749,6 +1749,90 @@ ul.notclaim b{color:var(--fg)}
 <li><strong>Revelation's far pairs nest more than a shuffled order allows</strong> (p 0.043 and 0.030), but the correlation stays positive, so by E.1 it is not a ring. At k = 3 the best axis (206, 12:13) stands inside the window of 12:9; its count is ordinary (p 0.61).</li>
 <li><strong>Standing.</strong> Two sealed tests, declared before their runs, do not confirm a ring in either book at p &lt; 0.05. The second leans toward both readings: Thomas's fold at its hinge, Revelation's pairs drawn inward. The reading of §§A and D stands as a reading. A rule that admits the refrains (said more than twice) and the reworded pairs is the next instrument; it is declared before it is run, at the author's word.</li>
 </ul>
+<p><strong>E.7 The third sealed test, declared before its run.</strong> At Lee's word (16:59, "lets proceed through"). It answers the second and third items of E.4: refrains and reworded pairs. Units, tokens, statistics, window, null and criteria as E.1.
+- <strong>Pairs.</strong> Within each unit, every unordered pair of two different content lemmas, in any order and form: ἀνοίγω with οὐρανός, whether θύρα ἠνεῳγμένη ἐν τῷ οὐρανῷ or τὸν οὐρανὸν ἠνεῳγμένον.
+- <strong>Refrains.</strong> A lemma pair found in two to four units joins its first and its last unit: the outermost span, as a ring pairs its outermost members.
+- <strong>Floor.</strong> The two units stand at least a quarter of the book apart (Revelation 101 verses, Thomas 28 sayings), as E.5.
+- <strong>One pair per span.</strong> Several lemma pairs joining the same two units count once.</p>
+<p><strong>E.8 The third test under the declared null, and an error in that null.</strong> Run at 613e32c (ring-test-3.json): Revelation 983 pairs, best fold 198.0 (12:5), count 141, p 0.0001; at the middle 139, p 0.0001; ρ +0.29. Thomas 394 pairs, best fold 59, count 48, p 0.0045; at the middle 43, p 0.009; ρ +0.38.</p>
+<p>These p-values cannot be taken. The declared null (E.1) permutes the order of the units while each pair keeps its units. That is right for E.1, whose pairs do not depend on where the units stand. In E.5 and E.7 they do: the floor keeps only pairs a quarter of the book apart, and E.7 joins the first and last of a refrain. Both select by position, and both favour long spans, whose axes fall near the middle in any book. The permuted pairs keep the selection without its constraint, so the null spreads where the real pairs cannot, and the test is biased toward finding the middle. The same error touches E.5's p-values.</p>
+<p><strong>E.9 The corrected null, declared before its run.</strong> For each of 10,000 permutations (seed 20261211) the units are put in the shuffled order and the rule is applied again from the start: the floor, the first and last, the one pair per span. The statistics and criteria are those of E.1. E.5 and E.7 are both run again under it. This is the test of record for both.</p>
+<p><strong>E.10 Results under the corrected null (run at bf5f6da; ring-test-corrected.json).</strong> These are the results of record for E.5 and E.7; the p-values of E.6 and E.8 are superseded.</p>
+<table>
+<thead>
+<tr>
+<th>Book</th>
+<th>rule</th>
+<th>pairs</th>
+<th>S1 best axis</th>
+<th>S1 count, p</th>
+<th>S2 at the middle, p</th>
+<th>S3 ρ, p</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Revelation</td>
+<td>E.5, k = 2</td>
+<td>96</td>
+<td>219 (13:8)</td>
+<td>14, 1.00</td>
+<td>8, 1.00</td>
+<td>+0.31, 0.011</td>
+</tr>
+<tr>
+<td>Revelation</td>
+<td>E.5, k = 3</td>
+<td>26</td>
+<td>206 (12:13)</td>
+<td>5, 1.00</td>
+<td>3, 0.94</td>
+<td>+0.10, 0.0014</td>
+</tr>
+<tr>
+<td>Revelation</td>
+<td>E.7</td>
+<td>983</td>
+<td>198 (12:5)</td>
+<td>141, 0.98</td>
+<td>139, 0.83</td>
+<td>+0.29, 0.0002</td>
+</tr>
+<tr>
+<td>Thomas</td>
+<td>E.5, k = 2</td>
+<td>45</td>
+<td>62.5</td>
+<td>9, 0.53</td>
+<td>5, 0.58</td>
+<td>+0.40, 0.25</td>
+</tr>
+<tr>
+<td>Thomas</td>
+<td>E.5, k = 3</td>
+<td>15</td>
+<td>62</td>
+<td>3, 0.97</td>
+<td>1, 0.83</td>
+<td>+0.32, 0.24</td>
+</tr>
+<tr>
+<td>Thomas</td>
+<td>E.7</td>
+<td>394</td>
+<td>59</td>
+<td>48, 0.64</td>
+<td>43, 0.55</td>
+<td>+0.40, 0.39</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>The fold's place is not told apart from chance in either book.</strong> Every count at the best axis and at the middle is ordinary against a shuffled book under the same rule. The best axes fall near the middles (Revelation 198, 206; Thomas 59, 62, 62.5), as they do in any book under a rule that keeps long spans.</li>
+<li><strong>Revelation's long pairs are drawn inward beyond chance.</strong> Under every rule its pairs nest more than in any but a few of 10,000 shuffled books (p 0.0002 to 0.011). The correlation stays positive, so by the criterion of E.1 (negative ρ) it is not a ring; it is a measured pull toward one.</li>
+<li><strong>Thomas shows nothing beyond chance</strong> under these rules.</li>
+<li><strong>Standing.</strong> The sealed tests find in Revelation a nesting tendency of its long-range repetitions and no distinguished fold. They find nothing in Thomas. The readings of §§A and D stand as readings: the fold at 12:9, Thyatira at both centres, the law's pairs on the harvest. They are not confirmed by rule.</li>
+</ul>
 <h2 id="rf-section-next">Next</h2>
 <p>The generation becomes the body of the Thomas sayings-source paper (the author's object of 2026-12-05 13:51), or a v1.2 of #1821, at the author's ruling.</p>
 </div>

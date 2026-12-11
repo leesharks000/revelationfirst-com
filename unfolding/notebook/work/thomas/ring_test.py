@@ -151,7 +151,10 @@ def main():
     ap.add_argument('--out', default=None)
     ap.add_argument('--second', action='store_true', help='E.5: keep only pairs at least a quarter of the book apart; k = 2 and 3')
     ap.add_argument('--third', action='store_true', help='E.7: lemma pairs within a unit, found in 2-4 units, first and last joined, a quarter apart')
+    ap.add_argument('--corrected', action='store_true', help='E.9: E.5 and E.7 under the corrected null; ring-test-corrected.json')
     a = ap.parse_args(); corpora = Path(a.corpora)
+    if a.corrected:
+        return main_corrected(corpora, a.out or str(Path(__file__).with_name('ring-test-corrected.json')))
     a.out = a.out or str(Path(__file__).with_name('ring-test-3.json' if a.third else 'ring-test-2.json' if a.second else 'ring-test.json'))
     out = {'what': 'The sealed ring test (GENERATION §E): pairs fixed by rule, the same rule for both books; see ring_test.py.',
            'seed': SEED, 'permutations': NPERM, 'books': {}}
@@ -169,6 +172,83 @@ def main():
             print(f"{name:10} k={r['k']} units={r['units']} pairs={r['pairs']:4} | S1 best axis {r['S1_best_axis']} ({r['S1_best_axis_label']}) "
                   f"count {r['S1_count']} p={r['S1_p']:.4f} | S2 middle {r['middle_label']} count {r['S2_middle_count']} p={r['S2_p']:.4f} "
                   f"| S3 rho {r['S3_spearman']} p={r['S3_p']:.4f}")
+
+
+
+
+# ---- E.9: the corrected null. The rule is applied again to each shuffled book. ----
+
+def candidates(units, mode, k=0, cap=4):
+    """Position-free candidates: a list of unit sets. mode 'kgram': k-grams in exactly two units (E.5);
+    mode 'lemmapair': lemma pairs within a unit found in 2..cap units (E.7)."""
+    where = collections.defaultdict(set)
+    for u, toks in enumerate(units):
+        if mode == 'kgram':
+            for i in range(len(toks) - k + 1):
+                where[tuple(toks[i:i + k])].add(u)
+        else:
+            ls = sorted(set(toks))
+            for i in range(len(ls)):
+                for j in range(i + 1, len(ls)):
+                    where[(ls[i], ls[j])].add(u)
+    lo, hi = (2, 2) if mode == 'kgram' else (2, cap)
+    return [sorted(us) for us in where.values() if lo <= len(us) <= hi]
+
+
+def corrected(labels, units, mode, k, floor, seed=SEED, nperm=NPERM):
+    import numpy as np
+    n = len(units); w = round(0.02 * n)
+    C = candidates(units, mode, k)
+    M = np.full((len(C), 4), -1, dtype=np.int64)
+    for i, us in enumerate(C): M[i, :len(us)] = us
+    valid = M >= 0
+
+    def spans(pos):
+        P = np.where(valid, pos[np.where(valid, M, 0)], -1)
+        a = np.where(valid, P, n + 1).min(1); b = P.max(1)
+        keep = (b - a) >= floor
+        key = np.unique(a[keep] * (n + 2) + b[keep])
+        return key // (n + 2), key % (n + 2)
+
+    def st(a, b):
+        cnt = np.bincount(a + b, minlength=2 * n - 1)
+        pre = np.concatenate([[0], np.cumsum(cnt)])
+        c2 = np.arange(2 * n - 1)
+        lo = np.clip(c2 - 2 * w, 0, 2 * n - 2); hi = np.clip(c2 + 2 * w, 0, 2 * n - 2)
+        win = pre[hi + 1] - pre[lo]
+        best = int(win.max()); bc = int(win.argmax())
+        s2 = int(win[n - 1])
+        ra = np.argsort(np.argsort(a)); rb = np.argsort(np.argsort(b))
+        s3 = float(np.corrcoef(ra, rb)[0, 1]) if len(a) > 2 else float('nan')
+        return bc / 2, best, s2, s3
+
+    a, b = spans(np.arange(n))
+    c, s1, s2, s3 = st(a, b)
+    rnd = np.random.default_rng(seed); ge1 = ge2 = le3 = 0
+    for _ in range(nperm):
+        pos = rnd.permutation(n)
+        pa, pb = spans(pos)
+        _, t1, t2, t3 = st(pa, pb)
+        ge1 += t1 >= s1; ge2 += t2 >= s2; le3 += t3 <= s3
+    return {'test': mode, 'k': k, 'floor': floor, 'units': n, 'window': w, 'pairs': int(len(a)),
+            'S1_best_axis': c, 'S1_best_axis_label': labels[int(c)] + ('' if c == int(c) else '/' + labels[int(c) + 1]),
+            'S1_count': s1, 'S1_p': (ge1 + 1) / (nperm + 1), 'S2_middle_label': labels[(n - 1) // 2],
+            'S2_middle_count': s2, 'S2_p': (ge2 + 1) / (nperm + 1), 'S3_spearman': round(s3, 4), 'S3_p': (le3 + 1) / (nperm + 1),
+            'pair_list': [{'first': labels[x], 'second': labels[y], 'axis_pos': (x + y) / 2} for x, y in zip(a.tolist(), b.tolist())]}
+
+
+def main_corrected(corpora, out):
+    res = {'what': 'E.9/E.10: E.5 and E.7 under the corrected null (the rule re-applied to each shuffled book).',
+           'seed': SEED, 'permutations': NPERM, 'books': {}}
+    for name, (labels, units) in (('Revelation', revelation(corpora)), ('Thomas', thomas(corpora))):
+        n = len(units)
+        res['books'][name] = [corrected(labels, units, 'kgram', 2, n // 4), corrected(labels, units, 'kgram', 3, n // 4),
+                              corrected(labels, units, 'lemmapair', 0, n // 4)]
+    Path(out).write_text(json.dumps(res, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+    for name, rs in res['books'].items():
+        for r in rs:
+            print(f"{name:10} {r['test']:9} k={r['k']} pairs={r['pairs']:4} | S1 {r['S1_best_axis']} ({r['S1_best_axis_label']}) count {r['S1_count']} p={r['S1_p']:.4f} "
+                  f"| S2 {r['S2_middle_label']} count {r['S2_middle_count']} p={r['S2_p']:.4f} | S3 rho {r['S3_spearman']} p={r['S3_p']:.4f}")
 
 
 if __name__ == '__main__':
