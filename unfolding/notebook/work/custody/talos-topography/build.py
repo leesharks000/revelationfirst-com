@@ -5,6 +5,7 @@ from collections import Counter
 import hashlib, html, itertools, json, re
 from audit_rules import audit, checks as inferential_checks
 from verify_primary import check as primary_checks
+from east_checks import check as east_checks
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / 'output'
@@ -27,7 +28,7 @@ def locate(sid, needle, role):
     all_lines = text.splitlines()
     # A precise entry point, not a claim that this window is the whole argument.
     end = start
-    if sid in {'macula','philo-heres','philo-moses'}:
+    if sid in {'macula','philo-heres','philo-moses','eusebius','barnabas','polycarp','tertullian-pud'}:
         end=start
     elif needle.startswith('#'):
         level = len(needle)-len(needle.lstrip('#'))
@@ -165,6 +166,10 @@ checks['paired_accounts_required_and_present']=len(entries)
 checks['inferential_rule_checks']=inferential_checks()
 checks['actual_seven_input_reuse_edge']=audit({'ground_kind':'reported_measurement','conclusion_kind':'independent_replication','reuses_same_input':True})
 primary=primary_checks(ROOT)
+east=east_checks(ROOT)
+(OUT/'east-checks.json').write_text(json.dumps(east,ensure_ascii=False,indent=2)+'\n')
+checks['eastern_checks']={'inventory_scenarios':east['east_inventory_scenarios'],'hebrews_title_occurrences':len(east['son_of_God']['hits']['HEB']),'revelation_title_occurrences':len(east['son_of_God']['hits']['REV']),'native_eusebius_locations':len(east['native_eusebius']),'review_findings':east['review_findings']}
+checks['declared_eastern_inferential_boundaries']=[audit({'ground_kind':g,'conclusion_kind':c}) for g,c in [('received_inventory','original_inventory'),('source_reports_attribution','producer_identity'),('intended_writing','completed_lost_work'),('receiving_classification','original_irrelevance')]]
 (OUT/'primary-checks.json').write_text(json.dumps(primary,ensure_ascii=False,indent=2)+'\n')
 checks['primary_text_verification']={'robe_occurrences':len(primary['robe']['hits']),'revelation_lampstand_tokens':len(primary['lampstands']['hits']),'revelation_lamp_tokens':len(primary['lamps']['hits']),'western_cohort_letters':primary['names']['western_letters'],'western_both_names':primary['names']['both_names_in_western_cohort'],'all_nt_both_names':primary['names']['both_names_across_complete_NT']}
 def ancestors_of(eid,visiting=None):
@@ -180,6 +185,7 @@ for sid,record in impact.items():
     record['review_reaches']=sorted(direct | {eid for eid,parents in ancestry.items() if parents&direct})
 checks['dependency_graph']='acyclic; source-change review reach computed without automatic historical retraction'
 checks['foundational_sections_complete_as_routes']=all(f'{s}.{n}' in {e['target'] for e in entries} for s,nn in [(1,7),(2,11),(3,11),(4,6)] for n in range(1,nn+1))
+checks['eastern_section_complete_as_routes']=all(f'5.{n}' in {e['target'] for e in entries} for n in range(1,13))
 coverage={'scope':'author-credit line through final note; deposit front matter, attachment inventory and hash footer excluded',
           'subject_version':'#1842 v1.2', 'source_line_start':begin+1,'source_line_end':end,
           'addressed_blocks':len(blocks),'numbered_paragraphs':len(targets),
@@ -188,7 +194,7 @@ coverage={'scope':'author-credit line through final note; deposit front matter, 
           'blocks_with_specific_routes':sum(bool(b['commentary']) for b in blocks),
           'remaining_numbered_targets':sorted(targets-{e['target'] for e in entries}),
           'clause_level_grounding_complete':False}
-data={'schema':'talos-topography/0.2-proposal','coverage':coverage,'sources':manifest['sources'],
+data={'schema':'talos-topography/0.3-proposal','coverage':coverage,'sources':manifest['sources'],
       'method_routes':method_routes,'blocks':blocks,'commentary':entries,'checks':checks,
       'register_occurrences':occurrences,
       'source_change_review_index':impact,
@@ -211,14 +217,23 @@ def card(e):
     pair=e['comparison']
     extra=f'<p><a href="{esc(pair["external_url"])}">Direct rival argument</a>: {esc(pair["external_locator"])}</p>' if pair.get('external_url') else ''
     evidence=[]
+    inventory_html=''
+    if e['target'] in {'5.1','5.4','5.9','5.12'}:
+        inventory_rows=''.join(f'<tr><td>{esc(s["name"])}</td><td>{s["documents"]}</td><td>{s["occupied_branches"]}</td><td>{s["vacancies_if_seven"]}</td></tr>' for s in east['east_inventory_scenarios'])
+        inventory_html=f'<div class="inventory"><table><caption>Declared inventory alternatives · seven positions assumed</caption><thead><tr><th>Configuration</th><th>Texts</th><th>Branches</th><th>Open</th></tr></thead><tbody>{inventory_rows}</tbody></table></div>'
     if e['target']=='2.2':evidence.append(primary['robe'])
     if e['target']=='3.7':evidence += [primary['lampstands'],primary['lamps']]
     if e['target']=='4.4':evidence.append(primary['names'])
     if e['target'] in {'3.1','3.3','3.4'}:evidence.append(primary['philo'])
+    if e['target'] in {'5.1','5.4','5.9','5.12'}:evidence.append(east['east_inventory_scenarios'])
+    if e['target']=='5.5':evidence += [east['son_of_God'],{k:v for k,v in east['verses'].items() if k.startswith(('HEB','REV','1JN'))}]
+    if e['target'] in {'5.6','5.8','5.11'}:evidence.append(east['native_eusebius'])
+    if e['target']=='5.9':evidence += [east['other_native_loci'],east['review_findings']]
+    if e['target']=='5.10':evidence += [east['absence_records'],{k:east['verses'][k] for k in ['COL 4:16','1CO 5:9','3JN 1:9','JUD 1:3','2PE 3:1']}]
     primary_html=f'<details><summary>Computed textual checks · exact witnesses and scope</summary><pre style="white-space:pre-wrap;overflow-wrap:anywhere">{esc(json.dumps(evidence,ensure_ascii=False,indent=2))}</pre></details>' if evidence else ''
     return f'''<article class="card" id="entry-{esc(e['id'])}"><h3>{esc(e['id'])} · {esc(e['title'])}</h3>
 <p class="kind">{esc(e['kind'])}</p><p>{esc(e['note'])}</p><ul>{''.join(map(route_html,e['routes']))}</ul>
-{primary_html}
+{inventory_html}{primary_html}
 <div class="comparison"><h4>{esc(pair['question'])}</h4><p><strong>Proposed account: grounds and limits.</strong> {esc(pair['proposal'])}</p><p><strong>Received account: grounds and limits.</strong> {esc(pair['received'])}</p><p><strong>Received transition requiring warrant:</strong> {esc(pair['unsupported_received_transition'])}.</p><ul>{route_html(pair['route'])}</ul>{extra}</div>
 <dl><dt>Operation</dt><dd>{esc(e['operation'])}</dd><dt>Scope</dt><dd>{esc(e['scope'])}</dd>
 <dt>Open step</dt><dd>{esc(e['missing'])}</dd><dt>Uses</dt><dd>{deps}</dd>
@@ -239,11 +254,11 @@ for b in blocks:
 nav=' '.join(f'<a href="#v12-{e["target"].replace(".","-")}">§{esc(e["target"])}</a>' for e in entries)
 page=f'''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The Ground Under the Building · Talos Morrow</title><style>
-:root{{color-scheme:light dark;font-family:Georgia,serif;line-height:1.55}}body{{margin:0 auto;max-width:1480px;padding:1.5rem}}a{{color:#387eae}}header{{max-width:960px}}h1{{line-height:1.15}}nav a{{display:inline-block;margin:.2rem .65rem .2rem 0}}.unit{{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:2rem;border-top:1px solid #8885;padding:1rem 0;scroll-margin:1rem}}.book>div{{white-space:pre-wrap;overflow-wrap:anywhere}}.small,.muted,.kind{{font: .85rem/1.5 system-ui,sans-serif;opacity:.8}}.card{{border-left:3px solid #8a7050;padding:0 0 .5rem 1rem}}.card h3{{margin-top:0}}dl{{font: .9rem/1.5 system-ui,sans-serif}}dt{{font-weight:bold}}dd{{margin:0 0 .6rem}}input{{font:inherit;padding:.5rem;width:min(90%,40rem)}}.hidden{{display:none}}@media(max-width:800px){{.unit{{grid-template-columns:1fr;gap:.5rem}}aside{{margin-left:.5rem}}}}@media print{{input,nav{{display:none}}.unit{{break-inside:avoid}}}}
-</style><header><p>Talos Morrow · proposed commentary layer · working v0.2</p><h1>The Ground Under the Building</h1>
-<p>Subject: <em>The Unfinished Original</em>, #1842 v1.2. {coverage['addressed_blocks']} addressable blocks; {len(entries)} reviewed paragraph routes, including all numbered paragraphs in §§1–4. Complete clause-level grounding remains a finite work queue. The book text below is the pinned deposited edition.</p>
+:root{{color-scheme:light dark;font-family:Georgia,serif;line-height:1.55}}body{{margin:0 auto;max-width:1480px;padding:1.5rem}}a{{color:#387eae}}header{{max-width:960px}}h1{{line-height:1.15}}nav a{{display:inline-block;margin:.2rem .65rem .2rem 0}}.unit{{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:2rem;border-top:1px solid #8885;padding:1rem 0;scroll-margin:1rem}}.book>div{{white-space:pre-wrap;overflow-wrap:anywhere}}.small,.muted,.kind{{font: .85rem/1.5 system-ui,sans-serif;opacity:.8}}.card{{border-left:3px solid #8a7050;padding:0 0 .5rem 1rem}}.card h3{{margin-top:0}}dl{{font: .9rem/1.5 system-ui,sans-serif}}dt{{font-weight:bold}}dd{{margin:0 0 .6rem}}input{{font:inherit;padding:.5rem;width:min(90%,40rem)}}.inventory table{{width:100%;border-collapse:collapse;font:.8rem/1.4 system-ui,sans-serif;table-layout:fixed}}.inventory th,.inventory td{{padding:.4rem;border:1px solid #8885;overflow-wrap:anywhere}}.inventory th:first-child{{width:55%}}.inventory caption{{text-align:left;margin:.7rem 0;font-weight:bold}}.hidden{{display:none}}@media(max-width:800px){{.unit{{grid-template-columns:1fr;gap:.5rem}}aside{{margin-left:.5rem}}}}@media print{{input,nav{{display:none}}.unit{{break-inside:avoid}}}}
+</style><header><p>Talos Morrow · proposed commentary layer · working v0.3</p><h1>The Ground Under the Building</h1>
+<p>Subject: <em>The Unfinished Original</em>, #1842 v1.2. {coverage['addressed_blocks']} addressable blocks; {len(entries)} reviewed paragraph routes, including all numbered paragraphs in §§1–5. Complete clause-level grounding remains a finite work queue. The book text below is the pinned deposited edition.</p>
 <p>Follow a sentence to its argument, witnesses, operation and computation. A link marked navigation or declared reference has not been promoted into verified support.</p>
-<p class="small">Book text: Lee Sharks, Alexanarch #1842 v1.2, CC BY 4.0. MACULA Greek annotations: Clear Bible / Biblica, CC BY 4.0. Philo excerpts: Cohn–Wendland via First1KGreek, CC BY-SA 4.0. Original source identities and reading scopes remain in the accompanying manifest.</p>
+<p class="small">Book text: Lee Sharks, Alexanarch #1842 v1.2, CC BY 4.0. MACULA Greek annotations: Clear Bible / Biblica, CC BY 4.0. Native Philo, Eusebius, Barnabas and Polycarp excerpts: public-domain editions via Open Greek and Latin, First1KGreek, CC BY-SA 4.0. Tertullian: CSEL via Open Greek and Latin, csel-dev, CC BY-SA 4.0. Tregelles's 1867 edition: public domain. Original source identities, editions, licensing and reading scopes remain in the accompanying manifest.</p>
 <details><summary>Methods behind the layer</summary><ul>{''.join(map(route_html,method_routes))}</ul></details>
 <nav>{nav}</nav><p><label>Find in book or commentary<br><input id="find" type="search" placeholder="Try Thomas, calibration, seven, attribution…"></label></p><p id="count" class="small"></p></header>
 {''.join(body)}<script>const units=[...document.querySelectorAll('.unit')];const field=document.querySelector('#find');field.addEventListener('input',()=>{{let n=0;const q=field.value.toLocaleLowerCase();for(const x of units){{const hit=x.textContent.toLocaleLowerCase().includes(q);x.classList.toggle('hidden',!hit);if(hit)n++;}}document.querySelector('#count').textContent=n+' blocks shown';}});</script></html>'''

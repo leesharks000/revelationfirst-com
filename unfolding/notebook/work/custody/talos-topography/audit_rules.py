@@ -14,7 +14,11 @@ def audit(edge):
         ('conventional_standing','historical_truth','standing_is_not_the_missing_warrant'),
         ('textual_differentiation','separate_production','differentiation_to_production_bridge_missing'),
         ('experience_reading','no_textual_mediation','experience_does_not_exclude_reading'),
-        ('source_reports_claim','claim_true','report_to_truth_bridge_missing')]:
+        ('source_reports_claim','claim_true','report_to_truth_bridge_missing'),
+        ('received_inventory','original_inventory','endpoint_does_not_supply_original_inventory'),
+        ('source_reports_attribution','producer_identity','attribution_to_production_bridge_missing'),
+        ('intended_writing','completed_lost_work','intention_does_not_establish_completion'),
+        ('receiving_classification','original_irrelevance','receiving_category_does_not_settle_original_relation')]:
         if ground==g and conclusion==c and not bridged: reasons.append(r)
     if conclusion=='independent_replication' and edge.get('reuses_same_input'):
         reasons.append('reused_input_is_not_independent_replication')
@@ -26,7 +30,9 @@ def checks():
            ('canonical_position','historical_direction'),('genre_classification','historical_direction'),
            ('dated_vision','composition_date'),('conventional_standing','historical_truth'),
            ('textual_differentiation','separate_production'),('experience_reading','no_textual_mediation'),
-           ('source_reports_claim','claim_true')]
+           ('source_reports_claim','claim_true'),('received_inventory','original_inventory'),
+           ('source_reports_attribution','producer_identity'),('intended_writing','completed_lost_work'),
+           ('receiving_classification','original_irrelevance')]
     fixtures=[(g+'_'+c,dict(ground_kind=g,conclusion_kind=c),True) for g,c in pairs]
     fixtures += [('replication',dict(ground_kind='reported_measurement',conclusion_kind='independent_replication',reuses_same_input=True),True),
                  ('bounded_relation',dict(ground_kind='textual_relation',conclusion_kind='textual_relation'),False),

@@ -2,7 +2,7 @@
 
 ## Talos Morrow: grounds and operations for *The Unfinished Original*
 
-Working commentary and implementation proposal, v0.2. Prepared under Lee Sharks's direction. This is a proposed additional voice in the edition, not an independent historical witness or a deposited work. The subject edition is Alexanarch #1842, v1.2, pinned in `source-manifest.json`.
+Working commentary and implementation proposal, v0.3. Prepared under Lee Sharks's direction. This is a proposed additional voice in the edition, not an independent historical witness or a deposited work. The subject edition is Alexanarch #1842, v1.2, pinned in `source-manifest.json`.
 
 ### The commentary's task
 
@@ -97,7 +97,7 @@ For the custody claims, extend the record using #1802's audit: authority, alloca
 
 `reader.html` is a self-contained local reading surface. The full subject text has addressable blocks, original note links, and a route at each block. Forty-eight paragraphs have specifically reviewed paired commentary routes, including every numbered paragraph in §§1–4. All remaining blocks retain their declared notes and section navigation, explicitly labelled as not yet semantically audited. No block is silently counted as grounded merely because it has a link.
 
-`topography.json` carries the same edition blocks, precise source locators, typed routes, dependency links and scoped validation checks. `COVERAGE.md` reports address coverage separately from reviewed paragraph routes and clause-level grounding. `source-manifest.json` carries twenty pinned source files with Git blob identities, SHA-256 and reading scopes. `build.py` reproduces the outputs from those exact files. `fetch_sources.py` can retrieve those public pinned files before the build; the repository corpus texts are not republished as a new corpus bundle.
+`topography.json` carries the same edition blocks, precise source locators, typed routes, dependency links and scoped validation checks. `COVERAGE.md` reports address coverage separately from reviewed paragraph routes and clause-level grounding. `source-manifest.json` carries twenty-six pinned source files with Git blob identities, SHA-256 and reading scopes. `build.py` reproduces the outputs from those exact files. `fetch_sources.py` can retrieve those public pinned files before the build; the repository corpus texts are not republished as a new corpus bundle.
 
 The tests verify source identities; internal addresses and references; enumeration of the three Gospel pairings; consistency of the reported SEVEN-01 residual with its rounded matrix; preservation of repeated register IDs; required paired accounts; and label-invariance of declared inference rules. They do not rerun the historical experiments, re-collate ancient manuscripts or certify the architecture. The forty-eight cards are inspected routes, not a declaration that forty-eight whole paragraphs have been proved.
 
@@ -135,3 +135,11 @@ The expanded Muratorian route distinguishes component-letter priority, collectio
 A bare Boolean cannot now certify a bridge. The checker requires inspectable premises, rule, domain, assumptions, conclusion kind and warrant locations, and returns a registered bridge for review. This keeps the checker from laundering a declaration of warrant into warrant. Source-change review reaches are computed through the explicit dependency graph; unaffected routes remain available.
 
 Reproduce all textual checks with `python3 verify_primary.py` or the complete build. No historical experiment has been rerun.
+
+### v0.3: the eastern front
+
+All numbered paragraphs in §5 now have paired routes. `EASTERN-REVIEW.md` gives the substantive findings and exact remaining witness work. `east_checks.py` verifies native passages and six inventory alternatives; its output is `output/east-checks.json`. The reader shows the count alternatives as a table, alongside expandable primary text. Hebrews/Barnabas grouping and a distinct lower Barnabas candidate are kept as alternatives: grouping them and adding Philip leaves six occupied branches, not seven.
+
+Direct Eusebius, Tertullian, Barnabas, Polycarp and Muratorian routes replace indirect pointers where inspected. Printed editorial cross-references are distinguished from ancient citation, and native sectioning is retained. The historical conversion claim and the received claim of original completeness are separately exposed to their required warrants. Four additional inferential boundaries bring label-exchange checks to 76 over 19 fixtures.
+
+The 26 retained source identities, 58 paired routes and full §1–5 routing coverage are reproducible. Clause-level grounding and remaining primary witness work are still explicit. No historical experiment or live deployment is claimed.

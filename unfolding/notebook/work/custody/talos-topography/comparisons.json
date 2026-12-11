@@ -48,12 +48,12 @@
     "comparison_needle": "[^11]:"
   },
   "TM-07": {
-    "question": "What follows from seven extant catholic letters under four names?",
-    "proposal": "The seven-author structure is a model requiring a separate constraint; lost writings alone do not recover seven author positions.",
-    "received": "The received seven-letter inventory establishes membership in that collection. It does not establish completeness of the earlier authorial structure or prove that the original count was always by documents.",
-    "unsupported_received_transition": "surviving collection count → complete original compositional structure",
-    "comparison_source": "vision",
-    "comparison_needle": "5.11."
+    "question": "What do the located boundary judgments establish?",
+    "proposal": "Native witnesses establish nonuniform acceptance and reading restrictions; specific original occupancy and mechanisms of removal remain distinct historical questions.",
+    "received": "Received acceptance and exclusion are historical judgments that require their own warrants. Eusebius’s conditional double listing resists any portrayal of the boundary as uniform or automatic; his labels are evidence about his classification, not independent proof of a work’s original production or irrelevance.",
+    "unsupported_received_transition": "receiving classification → established original production history or exhaustive literary relevance",
+    "comparison_source": "eusebius",
+    "comparison_needle": "ἐν τοῖς νόθοις κατατετάχθω καὶ τῶν Παύλου πράξεων ἡ γραφὴ, ὅ τε λεγόμενος Ποιμὴν, καὶ ἡ Ἀπ"
   },
   "TM-08": {
     "question": "Does transmitted placement decide Hebrews' original function?",
@@ -414,5 +414,85 @@
     "comparison_source": "vision",
     "comparison_needle": "4.2.",
     "evidence_state": "proposed comparative assessment with located grounds; received formulations vary by author"
+  },
+  "TM-49": {
+    "question": "Seven documents and five occupied branches are different inventories?",
+    "proposal": "The west supplies a real precedent for grouping several documents under one address; the east applies an analogous rule explicitly.",
+    "received": "Seven received documents cannot establish that four author names exhausted an earlier architecture; neither does Eusebius attest a seven-name east.",
+    "unsupported_received_transition": "seven received documents → complete original author-branch inventory",
+    "comparison_source": "eusebius",
+    "comparison_needle": "ἰστέον δὲ ὡς νοθεύεται μὲν , οὐ πολλοὶ γοῦν τῶν παλαιῶν αὐτῆς ἐμνημόνουσαν , ὡς οὐδὲ τῆς λ"
+  },
+  "TM-50": {
+    "question": "A named corpus is not a signed opening?",
+    "proposal": "The place/person inversion is a literary organization that can be described before historical authorship is settled.",
+    "received": "Received titles and attributions record acts of filing. They do not independently certify the production identities or show that filing exhausts literary function.",
+    "unsupported_received_transition": "filed personal name → independently established producer identity",
+    "comparison_source": "macula",
+    "comparison_needle": "JAS 1:1!"
+  },
+  "TM-51": {
+    "question": "The pillars constrain a candidate order, not an attested eastern list?",
+    "proposal": "The upper triad has a primary textual ordering constraint rather than being an unconstrained permutation.",
+    "received": "The received document order does not prove that this cross-front triad has no compositional role; the triad itself does not recover a complete original sequence.",
+    "unsupported_received_transition": "received order → exclusion of another textually constrained organization",
+    "comparison_source": "macula",
+    "comparison_needle": "GAL 2:9!"
+  },
+  "TM-52": {
+    "question": "A seven-position object and its candidate occupants?",
+    "proposal": "The seven and its middle come from a located antecedent; the arrangement has explicit constraints.",
+    "received": "A complete received collection by its own admission rule cannot establish that another historically argued architecture had no unfilled or excluded positions.",
+    "unsupported_received_transition": "received completeness → completeness of every earlier architecture",
+    "comparison_source": "philo-heres",
+    "comparison_needle": "Quis_rerum_divinarum_heres_sit 216\t"
+  },
+  "TM-53": {
+    "question": "Three attribution routes, with their actual mediation?",
+    "proposal": "Variable attribution supplies a real custody history for the unsigned text and permits the Barnabas grouping as a declared alternative.",
+    "received": "Manuscript filing and Clement’s explanatory narrative do not independently establish Paul’s production; Origen’s stylistic argument also cannot simply be omitted to make the received position appear groundless.",
+    "unsupported_received_transition": "reported attribution or manuscript filing → certified production",
+    "comparison_source": "eusebius",
+    "comparison_needle": "καὶ τὴν πρὸς Ἑβραίους δὲ ἐπιστολὴν Παύλου μὲν εἶναί φησι, γεγράφθαι δὲ Ἑβραίοις Ἑβραικῇ φω"
+  },
+  "TM-54": {
+    "question": "An open position is not yet a recovered lost work?",
+    "proposal": "The provisional model is usable with unresolved occupants and supplies specific work to do.",
+    "received": "An excluded text’s later canonical standing does not independently decide its earlier compositional relation or make it ineligible for testing.",
+    "unsupported_received_transition": "later canonical exclusion → absence of earlier compositional relation",
+    "comparison_source": "vision",
+    "comparison_needle": "5.7."
+  },
+  "TM-55": {
+    "question": "Philip: title, local testimony and a multi-church reading?",
+    "proposal": "The candidate has a specific relational cluster to inspect; geography and a similar name are supplementary grounds, not the entire case.",
+    "received": "A Valentinian or third-century classification does not by itself refute literary use of Revelation. Conversely a title and local apostolic testimony do not authenticate the titled text’s author or date.",
+    "unsupported_received_transition": "classification or assigned date → exclusion of a specific literary relation",
+    "comparison_source": "eusebius",
+    "comparison_needle": "τοῦ δὲ Ἰωάννου τὰ μὲν τοῦ χρόνου ἤδη πως εἴρηται, τὸ δέ γε τοῦ σκηνώματος αὐτοῦ χωρίον ἐξ "
+  },
+  "TM-56": {
+    "question": "Barnabas and Hebrews: two works, alternative grouping keys?",
+    "proposal": "Both writings and the ancient attribution exist; the scenario count can preserve those grounds without deciding author identity.",
+    "received": "Later exclusion does not establish absence of an earlier compositional role. Clement’s treatment does not by itself certify a seven-branch canon; Tertullian’s attribution does not turn the two writings into one document.",
+    "unsupported_received_transition": "later exclusion → original nonparticipation",
+    "comparison_source": "barnabas",
+    "comparison_needle": "ὁ καινὸς νόμος"
+  },
+  "TM-57": {
+    "question": "Missing writing is a typed question, not a single total?",
+    "proposal": "The writings themselves supply evidence that the received inventory is not automatically the inventory of all writing acts.",
+    "received": "A closed received list does not settle the identity or survival of every referenced writing. Nor may ordinary identifications be treated as proven solely because they avoid a gap.",
+    "unsupported_received_transition": "canonical inventory → identification and survival of all referenced writing",
+    "comparison_source": "macula",
+    "comparison_needle": "COL 4:16!"
+  },
+  "TM-58": {
+    "question": "A witnessed final inventory and an argued historical conversion?",
+    "proposal": "The architecture offers an explanation of the received configuration and preserves specific tests for its historical realization.",
+    "received": "The received configuration documents an outcome. It does not independently establish original completeness, the absence of regrouping, or the original irrelevance of excluded texts.",
+    "unsupported_received_transition": "surviving endpoint → original configuration and absence of reorganization",
+    "comparison_source": "vision",
+    "comparison_needle": "5.12."
   }
 }

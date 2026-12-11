@@ -1,6 +1,6 @@
 # Talos Morrow: grounds and operations
 
-Working commentary to #1842 v1.2. 48 inspected paragraph routes; full grounding unfinished.
+Working commentary to #1842 v1.2. 58 inspected paragraph routes; full grounding unfinished.
 
 ## TM-01 · §0.6 · The smaller book and the rule of printing
 
@@ -115,34 +115,43 @@ Note 11 holds the Latin, its edition and the seven-address order. The statement 
 **Received transition requiring warrant:** rhetorical function → no structural or historical bearing.
 [Paired grounds](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L612-L612).
 
-## TM-07 · §5.1 · The change of counting unit on the east
+## TM-07 · §5.11 · Canonical boundary judgments at their native witnesses
 
-The witness says seven letters. The architecture counts named author groups. These need separate nodes. Under the proposed seven-position frame, four received names leave three unrecovered name positions; placing anonymous Hebrews occupies a position without recovering its name, leaving two unoccupied positions. Attributing Hebrews to Barnabas changes occupancy again under the one-name rule (§5.9). The model must expose both counts.
+The retained Muratorian transcription names Jude and two of John, receives the Apocalypses of John and Peter with a church-reading restriction, and distinguishes reading Hermas from public reception among prophets/apostles. Its damaged Latin/OCR must remain visible. Eusebius III.25.2–4 directly differentiates acknowledged, disputed and spurious categories, placing Revelation conditionally on both sides. These are plural receiving judgments, not an unqualified two-category decree. Amphilochius remains a source reported by note 19; it is not reclassified as a newly inspected primary witness. Boundary judgments are evidenced; their motive and their transformation of an earlier seven-name architecture need distinct routes.
 
-- [vision, lines 616–616](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L616-L616): Eusebius's count.
-- [vision, lines 251–251](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L251-L251): occupancy rule.
-- [vision, lines 261–261](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L261-L261): Barnabas/Hebrews sensitivity.
+- [muratorian, lines 1877–1877](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/muratorian-fragment-tregelles/text/tregelles-1867.ocr.txt#L1877-L1877): native transcription entry.
+- [muratorian, lines 1884–1886](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/muratorian-fragment-tregelles/text/tregelles-1867.ocr.txt#L1884-L1886): church-reading restriction and Hermas.
+- [eusebius, lines 1064–1064](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/eusebius-historia-ecclesiastica/text/historia-ecclesiastica.txt#L1064-L1064): acknowledged list and conditional Revelation.
+- [eusebius, lines 1066–1066](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/eusebius-historia-ecclesiastica/text/historia-ecclesiastica.txt#L1066-L1066): disputed letters.
+- [eusebius, lines 1068–1068](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/eusebius-historia-ecclesiastica/text/historia-ecclesiastica.txt#L1068-L1068): spurious list and second conditional Revelation.
+- [vision, lines 628–628](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L628-L628): Amphilochius still indirectly reported.
 
-**Operation:** change from letter membership to author-group occupancy.
+**Operation:** locate category, receiving community, reading rule and conditional inclusion separately.
 **Scope:** provisional eastern model; no historical seven-author roster recovered.
-**Open step:** independent warrant for the seven-author constraint.
+**Open step:** inspect Amphilochius and codex sequences directly, retaining the difference between classification, physical ordering and proven removal.
 
-**Comparative question:** What follows from seven extant catholic letters under four names?
-**Proposed account:** The seven-author structure is a model requiring a separate constraint; lost writings alone do not recover seven author positions.
-**Received account:** The received seven-letter inventory establishes membership in that collection. It does not establish completeness of the earlier authorial structure or prove that the original count was always by documents.
-**Received transition requiring warrant:** surviving collection count → complete original compositional structure.
-[Paired grounds](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L265-L265).
+**Comparative question:** What do the located boundary judgments establish?
+**Proposed account:** Native witnesses establish nonuniform acceptance and reading restrictions; specific original occupancy and mechanisms of removal remain distinct historical questions.
+**Received account:** Received acceptance and exclusion are historical judgments that require their own warrants. Eusebius’s conditional double listing resists any portrayal of the boundary as uniform or automatic; his labels are evidence about his classification, not independent proof of a work’s original production or irrelevance.
+**Received transition requiring warrant:** receiving classification → established original production history or exhaustive literary relevance.
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/eusebius-historia-ecclesiastica/text/historia-ecclesiastica.txt#L1068-L1068).
 
 ## TM-08 · §5.5 · Hebrews as a proposed shaft
 
-Note 14 supplies the title loci and manuscript-placement reports. The architecture combines anonymity, sanctuary imagery and the Thyatira relations; none alone computes an original location. §12 preserves 1 John as an alternative eastern middle. A comparison should state what changes under each placement while preserving the same evidence.
+Hebrews 4:14, 6:6, 7:3 and 10:29 contain the title Son of God; the complete Revelation query returns 2:18 only. Hebrews 1:5 and Revelation 2:26–27 take adjacent portions of Psalm 2; Hebrews 4:12–13 and Revelation 2:18,23 configure the searching figure and exposed interior. The primary-check panel retains these passages; the relation is richer than the title count. Anonymity alone cannot select Hebrews over 1 John, whose opening is also unsigned and which occupies fourth place in the received document order. The western fourth position is externally listed; the eastern position is selected by this reading. Placement, relation and direction have separate grounds.
 
-- [vision, lines 618–618](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L618-L618): title loci and placement reports.
-- [vision, lines 477–477](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L477-L477): retained alternatives.
+- [macula, lines 116523–116523](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L116523-L116523): title occurrence.
+- [macula, lines 128810–128810](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L128810-L128810): Thyatira title and eyes.
+- [macula, lines 115496–115496](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L115496-L115496): Psalm 2:7.
+- [macula, lines 129004–129004](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L129004-L129004): Psalm 2:8–9.
+- [macula, lines 116472–116472](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L116472-L116472): searching word and heart.
+- [macula, lines 124892–124892](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L124892-L124892): competing unsigned opening.
+- [custody, lines 280–388](https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/custody/CUSTODY-RELATIONS.md#L280-L388): multi-feature relation and repentance double.
+- [vision, lines 477–477](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L477-L477): alternative shaft explicitly retained.
 
 **Operation:** infer a position from combined formal and textual constraints.
 **Scope:** candidate placement.
-**Open step:** a scored or argued comparison of Hebrews and 1 John under declared criteria.
+**Open step:** compare Hebrews, 1 John and Hermas against the same declared configuration and alternative primary antecedents; inspect manuscript-order witnesses directly.
 
 **Comparative question:** Does transmitted placement decide Hebrews' original function?
 **Proposed account:** Anonymity and the registered textual relations motivate a shaft candidate, with 1 John retained as a rival.
@@ -859,3 +868,196 @@ The destination/author contrast is visible in the collection headings. The propo
 **Received account:** Failure of a one-to-one pairing does not refute this different organizing relation or authenticate a received direction of borrowing.
 **Received transition requiring warrant:** Failure of a one-to-one pairing does not refute this different organizing relation or authenticate a received direction of borrowing..
 [Paired grounds](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L225-L225).
+
+## TM-49 · §5.1 · Seven documents and five occupied branches are different inventories
+
+Eusebius HE II.23.24–25 identifies James as first of the catholic letters and calls Jude one of the seven. The retained Greek has the seven-document testimony; it does not supply seven author names. The declared received grouping is James(1), Peter(2), John(3), Jude(1). Adding Hebrews as an unnamed shaft yields eight documents in five occupied branches. The unnamed branch is an explicit exception to personal-name counting, not a fifth recovered personal name.
+
+- [eusebius, lines 703–703](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/eusebius-historia-ecclesiastica/text/historia-ecclesiastica.txt#L703-L703): primary seven-letter testimony.
+- [custody, lines 267–388](https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/custody/CUSTODY-RELATIONS.md#L267-L388): alternative eastern configurations.
+- [vision, lines 616–616](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L616-L616): edition citation and proposed extension.
+
+**Operation:** keep document count, author grouping and position occupancy as separate fields.
+**Scope:** §5 eastern inventory; native text, attributed reception and declared model kept distinct.
+**Open step:** compare whether a seven-position model independently predicts the missing author branches.
+
+**Comparative question:** Seven documents and five occupied branches are different inventories?
+**Proposed account:** The west supplies a real precedent for grouping several documents under one address; the east applies an analogous rule explicitly.
+**Received account:** Seven received documents cannot establish that four author names exhausted an earlier architecture; neither does Eusebius attest a seven-name east.
+**Received transition requiring warrant:** seven received documents → complete original author-branch inventory.
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/eusebius-historia-ecclesiastica/text/historia-ecclesiastica.txt#L703-L703).
+
+## TM-50 · §5.2 · A named corpus is not a signed opening
+
+James and Jude name themselves in their openings; Hebrews and 1 John do not. Second and Third John open with the elder, without the name John, although they are filed under John. Distinguish a transmitted title, an internal sender designation, a historical identity and a model branch key. Sender-based grouping does not require every sheet to sign a personal name, just as address-based grouping is not a recovered travel itinerary.
+
+- [macula, lines 120379–120379](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L120379-L120379): named opening.
+- [macula, lines 127492–127492](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L127492-L127492): named opening and brother relation.
+- [macula, lines 127028–127028](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L127028-L127028): the elder and addressee.
+- [macula, lines 127273–127273](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L127273-L127273): the elder and Gaius.
+- [macula, lines 115424–115424](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L115424-L115424): opening without a sender formula.
+
+**Operation:** type the source of each name or address before grouping.
+**Scope:** §5 eastern inventory; native text, attributed reception and declared model kept distinct.
+**Open step:** register the title witnesses and identity arguments without conflating them.
+
+**Comparative question:** A named corpus is not a signed opening?
+**Proposed account:** The place/person inversion is a literary organization that can be described before historical authorship is settled.
+**Received account:** Received titles and attributions record acts of filing. They do not independently certify the production identities or show that filing exhausts literary function.
+**Received transition requiring warrant:** filed personal name → independently established producer identity.
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L120379-L120379).
+
+## TM-51 · §5.3 · The pillars constrain a candidate order, not an attested eastern list
+
+Galatians 2:9 lists James, Cephas and John as reputed pillars. The proposed upper three retains that order while taking Cephas as Peter; Jude 1 names the brother of James. These are inspectable cross-front name relations. Neither verse gives an eastern seven-book catalogue or assigns Jude to position five. Earlier E6 in the custody notebook orders John, James, Peter above; the vision chooses the Galatians order. Both remain visible as distinct configurations.
+
+- [macula, lines 101955–101955](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L101955-L101955): ordered pillar names.
+- [macula, lines 127492–127492](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L127492-L127492): Jude and James.
+- [custody, lines 280–388](https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/custody/CUSTODY-RELATIONS.md#L280-L388): earlier candidate ordering.
+- [vision, lines 249–249](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L249-L249): current model ordering.
+
+**Operation:** import an explicitly ordered triad with an identified name-equivalence premise.
+**Scope:** §5 eastern inventory; native text, attributed reception and declared model kept distinct.
+**Open step:** test whether relations discriminate the two upper-triad orders without selecting after scoring.
+
+**Comparative question:** The pillars constrain a candidate order, not an attested eastern list?
+**Proposed account:** The upper triad has a primary textual ordering constraint rather than being an unconstrained permutation.
+**Received account:** The received document order does not prove that this cross-front triad has no compositional role; the triad itself does not recover a complete original sequence.
+**Received transition requiring warrant:** received order → exclusion of another textually constrained organization.
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L101955-L101955).
+
+## TM-52 · §5.4 · A seven-position object and its candidate occupants
+
+Philo supplies the six lateral parts and their seventh dividing middle; §3.8 supplies the two-front reading. Given those premises, seven positions is exact, with four named branches plus an unnamed shaft occupied in this version. The count says two positions lack admitted occupants. It does not determine whether texts were lost, excluded, never composed or survive under other names. Those are different production and custody claims.
+
+- [philo-heres, lines 216–216](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/philo/text/tlg015-Quis_rerum_divinarum_heres_sit.txt#L216-L216): six-and-one object.
+- [vision, lines 201–201](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L201-L201): two fronts.
+- [vision, lines 251–251](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L251-L251): declared occupants.
+
+**Operation:** derive vacancies under declared object and admission rules.
+**Scope:** §5 eastern inventory; native text, attributed reception and declared model kept distinct.
+**Open step:** supply occupant evidence independently of the number of available positions.
+
+**Comparative question:** A seven-position object and its candidate occupants?
+**Proposed account:** The seven and its middle come from a located antecedent; the arrangement has explicit constraints.
+**Received account:** A complete received collection by its own admission rule cannot establish that another historically argued architecture had no unfilled or excluded positions.
+**Received transition requiring warrant:** received completeness → completeness of every earlier architecture.
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/philo/text/tlg015-Quis_rerum_divinarum_heres_sit.txt#L216-L216).
+
+## TM-53 · §5.6 · Three attribution routes, with their actual mediation
+
+Eusebius reports Clement’s Paul/Hebrew/Luke account at VI.14.2–4. He quotes Origen’s argument from Greek style, apostolic thoughts and an unnamed recorder at VI.25.11–14; the final agnostic sentence does not cancel that preceding argument. Tertullian names Barnabas and quotes Hebrews 6 against renewed repentance in De pudicitia 20. These are different attribution explanations, not three independent witnesses to an identical production event. Two reach us through Eusebius; Tertullian’s is inspected directly in Latin.
+
+- [eusebius, lines 2392–2392](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/eusebius-historia-ecclesiastica/text/historia-ecclesiastica.txt#L2392-L2392): Clement reported.
+- [eusebius, lines 2531–2531](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/eusebius-historia-ecclesiastica/text/historia-ecclesiastica.txt#L2531-L2531): Origen argument begins.
+- [eusebius, lines 2537–2537](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/eusebius-historia-ecclesiastica/text/historia-ecclesiastica.txt#L2537-L2537): Origen conclusion and reported alternatives.
+- [tertullian-pud, lines 41–41](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/tertullian-csel/text/tertullian-de-pudicitia.txt#L41-L41): Barnabas attribution in polemical setting.
+
+**Operation:** separate testimony, argument, attribution and shared transmitter.
+**Scope:** §5 eastern inventory; native text, attributed reception and declared model kept distinct.
+**Open step:** compare the routes to manuscripts and earlier attributions without treating a reported name as verified authorship.
+
+**Comparative question:** Three attribution routes, with their actual mediation?
+**Proposed account:** Variable attribution supplies a real custody history for the unsigned text and permits the Barnabas grouping as a declared alternative.
+**Received account:** Manuscript filing and Clement’s explanatory narrative do not independently establish Paul’s production; Origen’s stylistic argument also cannot simply be omitted to make the received position appear groundless.
+**Received transition requiring warrant:** reported attribution or manuscript filing → certified production.
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/eusebius-historia-ecclesiastica/text/historia-ecclesiastica.txt#L2392-L2392).
+
+## TM-54 · §5.7 · An open position is not yet a recovered lost work
+
+The sentence explicitly marks occupant proposals speculative. In the commentary graph these remain candidate edges with question marks. Philip and Barnabas enter through separate textual and reception routes at §§5.8–5.9. The source of the seven-position requirement is §§3.1–3.8; the fact of a vacancy is conditional on that requirement and the current admission list.
+
+- [vision, lines 257–257](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L257-L257): explicit standing.
+- [vision, lines 259–259](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L259-L259): Philip candidate.
+- [vision, lines 261–261](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L261-L261): Barnabas candidate.
+
+**Operation:** retain unassigned positions without manufacturing occupant evidence.
+**Scope:** §5 eastern inventory; native text, attributed reception and declared model kept distinct.
+**Open step:** define tests that can reject an occupant and leave the vacancy open.
+
+**Comparative question:** An open position is not yet a recovered lost work?
+**Proposed account:** The provisional model is usable with unresolved occupants and supplies specific work to do.
+**Received account:** An excluded text’s later canonical standing does not independently decide its earlier compositional relation or make it ineligible for testing.
+**Received transition requiring warrant:** later canonical exclusion → absence of earlier compositional relation.
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L257-L257).
+
+## TM-55 · §5.8 · Philip: title, local testimony and a multi-church reading
+
+Polycrates’ Philip/daughters testimony is directly located in the retained Eusebius at III.31.2, continuing at III.31.3; the note’s section citation differs. III.31.4 gives Proclus’s four prophet daughters, while Acts 21:8–9 names Philip the evangelist and four daughters. These witnesses require an identity comparison, not automatic merger. Custody §1 is an explicitly translation-mediated reading: Philadelphia’s name/door/temple/Jew cluster is located alongside promises across all seven, with Pergamum and Sardis retained as rivals. It is not a native Coptic verification or an exclusive assignment.
+
+- [eusebius, lines 1128–1128](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/eusebius-historia-ecclesiastica/text/historia-ecclesiastica.txt#L1128-L1128): Polycrates quotation and native section marker.
+- [macula, lines 78247–78247](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L78247-L78247): Philip the evangelist.
+- [macula, lines 78269–78269](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L78269-L78269): four prophesying daughters.
+- [custody, lines 46–59](https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/custody/CUSTODY-RELATIONS.md#L46-L59): located relation ledger.
+- [custody, lines 60–77](https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/custody/CUSTODY-RELATIONS.md#L60-L77): counterparts beyond Philadelphia.
+
+**Operation:** join distinct testimony and literary routes while preserving identity and language boundaries.
+**Scope:** §5 eastern inventory; native text, attributed reception and declared model kept distinct.
+**Open step:** check each Philip row against the Coptic and test Philadelphia against its registered rival churches.
+
+**Comparative question:** Philip: title, local testimony and a multi-church reading?
+**Proposed account:** The candidate has a specific relational cluster to inspect; geography and a similar name are supplementary grounds, not the entire case.
+**Received account:** A Valentinian or third-century classification does not by itself refute literary use of Revelation. Conversely a title and local apostolic testimony do not authenticate the titled text’s author or date.
+**Received transition requiring warrant:** classification or assigned date → exclusion of a specific literary relation.
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/eusebius-historia-ecclesiastica/text/historia-ecclesiastica.txt#L1128-L1128).
+
+## TM-56 · §5.9 · Barnabas and Hebrews: two works, alternative grouping keys
+
+The retained Barnabas has the new-law formulation at 2.6, the robe/pierced scene at 7.9 and the colophon Epistle of Barnabas. Its plain-text export also retains printed cross-references and apparatus: the inserted Rev. 1, 7. 13 is editorial, not an ancient citation formula. Eusebius VI.14.1 reports Clement’s treatment of Barnabas alongside disputed catholic writings and the Apocalypse of Peter; this is not a seven-name list. Tertullian attributes the other work, Hebrews, to Barnabas. Distinct texts remain distinct even when a model groups them under one name. With that grouping Barnabas occupies the shaft and cannot fill a second lower branch under the same one-name rule; Philip then leaves one of seven positions open. Sinaiticus’s terminal sequence is still reported through the vision note, not directly inspected here.
+
+- [barnabas, lines 31–31](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/barnabas/text/barnabas.txt#L31-L31): law formulation.
+- [barnabas, lines 168–168](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/barnabas/text/barnabas.txt#L168-L168): robe scene, with editorial matter visible.
+- [barnabas, lines 410–410](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/barnabas/text/barnabas.txt#L410-L410): native colophon.
+- [eusebius, lines 2390–2390](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/eusebius-historia-ecclesiastica/text/historia-ecclesiastica.txt#L2390-L2390): Clement’s disputed-book treatment.
+- [tertullian-pud, lines 41–41](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/tertullian-csel/text/tertullian-de-pudicitia.txt#L41-L41): Hebrews attribution.
+- [custody, lines 267–388](https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/custody/CUSTODY-RELATIONS.md#L267-L388): separate and grouped configurations.
+
+**Operation:** compare assignments under distinct and shared author keys without double occupancy.
+**Scope:** §5 eastern inventory; native text, attributed reception and declared model kept distinct.
+**Open step:** inspect Sinaiticus directly and adjudicate the Barnabas/Revelation configuration against the primary antecedents.
+
+**Comparative question:** Barnabas and Hebrews: two works, alternative grouping keys?
+**Proposed account:** Both writings and the ancient attribution exist; the scenario count can preserve those grounds without deciding author identity.
+**Received account:** Later exclusion does not establish absence of an earlier compositional role. Clement’s treatment does not by itself certify a seven-branch canon; Tertullian’s attribution does not turn the two writings into one document.
+**Received transition requiring warrant:** later exclusion → original nonparticipation.
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/barnabas/text/barnabas.txt#L31-L31).
+
+## TM-57 · §5.10 · Missing writing is a typed question, not a single total
+
+The primary verses are retained beside a separate absence ledger. Colossians refers to a writing from Laodicea whose surviving identity is unresolved. First Corinthians refers to an earlier writing on the ordinary retrospective reading; a current-letter/epistolary-aorist alternative must be assessed rather than ruled out by labeling it missing. Third John refers to a church writing without identifying it. Jude’s changed occasion establishes no completed lost book. Polycarp Phil 3.2 uses the plural letters; its document count needs interpretation. Second Peter 3:1 supplies a numbered-letter reference with a conventional surviving candidate. None alone identifies either eastern vacant author branch.
+
+- [macula, lines 109261–109261](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L109261-L109261): Laodicea reference.
+- [macula, lines 91782–91782](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L91782-L91782): writing reference.
+- [macula, lines 127372–127372](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L127372-L127372): unidentified church writing.
+- [macula, lines 127516–127516](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L127516-L127516): writing intention and occasion.
+- [polycarp, lines 23–23](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/polycarp-and-martyrium/text/polycarp-philippians.txt#L23-L23): plural in Greek.
+- [macula, lines 124552–124552](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L124552-L124552): second-letter reference.
+
+**Operation:** type reference, identity, survival and completion before counting a missing work.
+**Scope:** §5 eastern inventory; native text, attributed reception and declared model kept distinct.
+**Open step:** compare candidate identifications and demonstrate how any absence supplies a particular branch rather than general uneven survival.
+
+**Comparative question:** Missing writing is a typed question, not a single total?
+**Proposed account:** The writings themselves supply evidence that the received inventory is not automatically the inventory of all writing acts.
+**Received account:** A closed received list does not settle the identity or survival of every referenced writing. Nor may ordinary identifications be treated as proven solely because they avoid a gap.
+**Received transition requiring warrant:** canonical inventory → identification and survival of all referenced writing.
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L109261-L109261).
+
+## TM-58 · §5.12 · A witnessed final inventory and an argued historical conversion
+
+The seven-letter/four-name result is reproducible inventory arithmetic. §§5.6 and 5.11 directly locate variable attribution and boundary judgments. The further historical claim that an earlier seven-name structure was turned into this inventory is a transition claim: it requires dated configurations and actions connecting its endpoints. Its grounds are the architectural and reception arguments together, not Eusebius’s count alone. Losing that particular transition would leave the native textual relations, variants and alternative grouping cases available for review.
+
+- [vision, lines 267–267](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L267-L267): historical transition claim.
+- [eusebius, lines 703–703](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/eusebius-historia-ecclesiastica/text/historia-ecclesiastica.txt#L703-L703): attested seven documents.
+- [eusebius, lines 1066–1066](https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/eusebius-historia-ecclesiastica/text/historia-ecclesiastica.txt#L1066-L1066): disputed items within collection history.
+- [custody, lines 280–388](https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/custody/CUSTODY-RELATIONS.md#L280-L388): proposed seven-position alternative.
+
+**Operation:** separate endpoint inventories from a historical transformation between them.
+**Scope:** §5 eastern inventory; native text, attributed reception and declared model kept distinct.
+**Open step:** locate witnesses for an earlier seven-name configuration and each alleged regrouping or removal.
+
+**Comparative question:** A witnessed final inventory and an argued historical conversion?
+**Proposed account:** The architecture offers an explanation of the received configuration and preserves specific tests for its historical realization.
+**Received account:** The received configuration documents an outcome. It does not independently establish original completeness, the absence of regrouping, or the original irrelevance of excluded texts.
+**Received transition requiring warrant:** surviving endpoint → original configuration and absence of reorganization.
+[Paired grounds](https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L267-L267).

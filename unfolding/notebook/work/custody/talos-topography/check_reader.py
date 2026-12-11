@@ -40,7 +40,18 @@ with sync_playwright() as p:
         assert 'ποδήρης' in primary.inner_text()
         page.locator('nav a[href="#v12-4-4"]').click()
         assert page.locator('#v12-4-4 details').count()==1
-        results.append({'width':width,'height':height,'cards':expected_cards,'paired_accounts':expected_cards,'primary_details':'passed','search':'passed','internal_navigation':'passed','horizontal_overflow':False,'page_errors':errors})
+        page.locator('nav a[href="#v12-5-9"]').click()
+        assert page.locator('#v12-5-9 .inventory tbody tr').count()==6
+        assert 'grouped Hebrews/Barnabas plus Philip' in page.locator('#v12-5-9 .inventory').inner_text()
+        assert page.locator('#v12-5-9 .inventory tbody tr').last.locator('td').last.inner_text()=='1'
+        assert page.locator('#v12-5-9').evaluate('(el) => el.scrollWidth <= el.clientWidth')
+        page.locator('#v12-5-9 details summary').click()
+        assert 'editorial matter' in page.locator('#v12-5-9 details').inner_text()
+        page.locator('nav a[href="#v12-5-5"]').click()
+        page.locator('#v12-5-5 details summary').click()
+        assert 'HEB 10:29' in page.locator('#v12-5-5 details').inner_text()
+        assert not errors,errors
+        results.append({'width':width,'height':height,'cards':expected_cards,'paired_accounts':expected_cards,'primary_details':'passed','east_inventory_table':'six scenarios; grouped Barnabas plus Philip leaves one open','east_primary_and_editorial_boundaries':'passed','search':'passed','internal_navigation':'passed','horizontal_overflow':False,'page_errors':errors})
         page.close()
     browser.close()
 (r/'output/reader-checks.json').write_text(json.dumps({'kind':'local Chromium desktop and emulated-phone checks; not live-site acceptance','results':results},indent=2)+'\n')

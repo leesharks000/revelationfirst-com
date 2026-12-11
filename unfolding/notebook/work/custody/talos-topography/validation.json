@@ -1,5 +1,5 @@
 {
-  "source_hashes": 20,
+  "source_hashes": 26,
   "block_partition": "all nonblank lines in the declared body scope, exactly once",
   "gospel_matchings": [
     [
@@ -45,7 +45,7 @@
     "RA-CAL-01": 2,
     "RA-CTL-01": 2
   },
-  "paired_accounts_required_and_present": 48,
+  "paired_accounts_required_and_present": 58,
   "inferential_rule_checks": {
     "kind": "synthetic rule checks, not historical experiments",
     "fixtures": [
@@ -185,6 +185,66 @@
         "label_exchange_checks": 4
       },
       {
+        "fixture": "received_inventory_original_inventory",
+        "input": {
+          "ground_kind": "received_inventory",
+          "conclusion_kind": "original_inventory"
+        },
+        "output": {
+          "result": "unlicensed_transition",
+          "reasons": [
+            "endpoint_does_not_supply_original_inventory"
+          ],
+          "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+        },
+        "label_exchange_checks": 4
+      },
+      {
+        "fixture": "source_reports_attribution_producer_identity",
+        "input": {
+          "ground_kind": "source_reports_attribution",
+          "conclusion_kind": "producer_identity"
+        },
+        "output": {
+          "result": "unlicensed_transition",
+          "reasons": [
+            "attribution_to_production_bridge_missing"
+          ],
+          "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+        },
+        "label_exchange_checks": 4
+      },
+      {
+        "fixture": "intended_writing_completed_lost_work",
+        "input": {
+          "ground_kind": "intended_writing",
+          "conclusion_kind": "completed_lost_work"
+        },
+        "output": {
+          "result": "unlicensed_transition",
+          "reasons": [
+            "intention_does_not_establish_completion"
+          ],
+          "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+        },
+        "label_exchange_checks": 4
+      },
+      {
+        "fixture": "receiving_classification_original_irrelevance",
+        "input": {
+          "ground_kind": "receiving_classification",
+          "conclusion_kind": "original_irrelevance"
+        },
+        "output": {
+          "result": "unlicensed_transition",
+          "reasons": [
+            "receiving_category_does_not_settle_original_relation"
+          ],
+          "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+        },
+        "label_exchange_checks": 4
+      },
+      {
         "fixture": "replication",
         "input": {
           "ground_kind": "reported_measurement",
@@ -284,7 +344,7 @@
         "label_exchange_checks": 4
       }
     ],
-    "label_exchange_checks": 60,
+    "label_exchange_checks": 76,
     "no_rule_finding_means": "no listed error found; not historical truth or complete warrant"
   },
   "actual_seven_input_reuse_edge": {
@@ -294,6 +354,234 @@
     ],
     "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
   },
+  "eastern_checks": {
+    "inventory_scenarios": [
+      {
+        "name": "received seven documents",
+        "documents": 7,
+        "occupied_branches": 4,
+        "vacancies_if_seven": 3,
+        "groups": {
+          "James": [
+            "James"
+          ],
+          "Peter": [
+            "1 Peter",
+            "2 Peter"
+          ],
+          "John": [
+            "1 John",
+            "2 John",
+            "3 John"
+          ],
+          "Jude": [
+            "Jude"
+          ]
+        },
+        "premise": "Seven branch positions are stipulated from the architecture, not inferred by this count."
+      },
+      {
+        "name": "four names plus unnamed Hebrews",
+        "documents": 8,
+        "occupied_branches": 5,
+        "vacancies_if_seven": 2,
+        "groups": {
+          "James": [
+            "James"
+          ],
+          "Peter": [
+            "1 Peter",
+            "2 Peter"
+          ],
+          "John": [
+            "1 John",
+            "2 John",
+            "3 John"
+          ],
+          "Jude": [
+            "Jude"
+          ],
+          "unnamed shaft": [
+            "Hebrews"
+          ]
+        },
+        "premise": "Seven branch positions are stipulated from the architecture, not inferred by this count."
+      },
+      {
+        "name": "add Epistle of Barnabas, distinct from Hebrews",
+        "documents": 9,
+        "occupied_branches": 6,
+        "vacancies_if_seven": 1,
+        "groups": {
+          "James": [
+            "James"
+          ],
+          "Peter": [
+            "1 Peter",
+            "2 Peter"
+          ],
+          "John": [
+            "1 John",
+            "2 John",
+            "3 John"
+          ],
+          "Jude": [
+            "Jude"
+          ],
+          "unnamed shaft": [
+            "Hebrews"
+          ],
+          "Barnabas": [
+            "Epistle of Barnabas"
+          ]
+        },
+        "premise": "Seven branch positions are stipulated from the architecture, not inferred by this count."
+      },
+      {
+        "name": "add Philip and distinct Barnabas",
+        "documents": 10,
+        "occupied_branches": 7,
+        "vacancies_if_seven": 0,
+        "groups": {
+          "James": [
+            "James"
+          ],
+          "Peter": [
+            "1 Peter",
+            "2 Peter"
+          ],
+          "John": [
+            "1 John",
+            "2 John",
+            "3 John"
+          ],
+          "Jude": [
+            "Jude"
+          ],
+          "unnamed shaft": [
+            "Hebrews"
+          ],
+          "Philip": [
+            "Gospel of Philip"
+          ],
+          "Barnabas": [
+            "Epistle of Barnabas"
+          ]
+        },
+        "premise": "Seven branch positions are stipulated from the architecture, not inferred by this count."
+      },
+      {
+        "name": "Hebrews/Barnabas grouped by Tertullian attribution",
+        "documents": 9,
+        "occupied_branches": 5,
+        "vacancies_if_seven": 2,
+        "groups": {
+          "James": [
+            "James"
+          ],
+          "Peter": [
+            "1 Peter",
+            "2 Peter"
+          ],
+          "John": [
+            "1 John",
+            "2 John",
+            "3 John"
+          ],
+          "Jude": [
+            "Jude"
+          ],
+          "Barnabas": [
+            "Hebrews",
+            "Epistle of Barnabas"
+          ]
+        },
+        "premise": "Seven branch positions are stipulated from the architecture, not inferred by this count."
+      },
+      {
+        "name": "grouped Hebrews/Barnabas plus Philip",
+        "documents": 10,
+        "occupied_branches": 6,
+        "vacancies_if_seven": 1,
+        "groups": {
+          "James": [
+            "James"
+          ],
+          "Peter": [
+            "1 Peter",
+            "2 Peter"
+          ],
+          "John": [
+            "1 John",
+            "2 John",
+            "3 John"
+          ],
+          "Jude": [
+            "Jude"
+          ],
+          "Barnabas": [
+            "Hebrews",
+            "Epistle of Barnabas"
+          ],
+          "Philip": [
+            "Gospel of Philip"
+          ]
+        },
+        "premise": "Seven branch positions are stipulated from the architecture, not inferred by this count."
+      }
+    ],
+    "hebrews_title_occurrences": 4,
+    "revelation_title_occurrences": 1,
+    "native_eusebius_locations": 15,
+    "review_findings": [
+      {
+        "target": "5.8 / note 16",
+        "finding": "The Polycrates quotation is at HE 3.31.2 in retained Dindorf sectioning, continuing at 3.31.3; note 16 cites 3.31.3. Native marker and physical line are retained instead of silently substituting a line number from another extraction."
+      },
+      {
+        "target": "5.9",
+        "finding": "The retained Barnabas text has a printed Rev. 1, 7. 13 cross-reference inside 7.9, plus variant apparatus. It is editorial matter, not an explicit ancient citation of Revelation."
+      },
+      {
+        "target": "5.9 / Plate 3",
+        "finding": "The separate-Barnabas candidate shown below Jude cannot be counted again as a second author branch when Hebrews is grouped under Barnabas at the shaft. These are alternative assignments, not simultaneous seats for one name."
+      },
+      {
+        "target": "5.12",
+        "finding": "Witnesses document variable inclusion and attribution. The historical transition from a seven-name architecture to seven documents still needs its own time-indexed evidence; the received seven-document boundary supplies no contrary original-completeness proof."
+      }
+    ]
+  },
+  "declared_eastern_inferential_boundaries": [
+    {
+      "result": "unlicensed_transition",
+      "reasons": [
+        "endpoint_does_not_supply_original_inventory"
+      ],
+      "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+    },
+    {
+      "result": "unlicensed_transition",
+      "reasons": [
+        "attribution_to_production_bridge_missing"
+      ],
+      "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+    },
+    {
+      "result": "unlicensed_transition",
+      "reasons": [
+        "intention_does_not_establish_completion"
+      ],
+      "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+    },
+    {
+      "result": "unlicensed_transition",
+      "reasons": [
+        "receiving_category_does_not_settle_original_relation"
+      ],
+      "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+    }
+  ],
   "primary_text_verification": {
     "robe_occurrences": 1,
     "revelation_lampstand_tokens": 7,
@@ -309,5 +597,6 @@
     ]
   },
   "dependency_graph": "acyclic; source-change review reach computed without automatic historical retraction",
-  "foundational_sections_complete_as_routes": true
+  "foundational_sections_complete_as_routes": true,
+  "eastern_section_complete_as_routes": true
 }
