@@ -103,9 +103,13 @@
       [
         "R",
         "PAUL-TRACE (CR 5.19eu–5.19fe): the twelve Pauline letters beyond Galatians read against Revelation whole, 1,515 of 1,882 verses inside 138 recomposed units; every letter to a church draws on the whole book with the church letters running through it; Philemon alone recomposes nothing; one changed quotation toward Revelation that no older text explains (Phil 2:10, the three tiers of Rev 5:3, 13 added to Isa 45:23)"
+      ],
+      [
+        "C",
+        "FRONT-SHARE (CR 5.19fg), front_share.py on the graded Borrowings rows of both traces: rows touching Rev 2–3, east 110 of 280 (0.393; without Hebrews 0.412), Paul 190 of 476 (0.399); Fisher p 0.88; letter-level permutation over 125,970 splits p 0.91; both fronts reach all 22 chapters"
       ]
     ],
-    "vision_owes": "Discharged: both fronts are traced at the same grain (EAST-TRACE; PAUL-TRACE). The clause's two descriptions hold, and each front also does what the clause gives the other. The eastern letters draw on the whole book. Paul's letters carry the seven church letters, with Ephesus and Laodicea marked: Ephesians' two addresses, Colossians sent to Laodicea, and 1 Timothy set at Ephesus. Owed: the contrast measured at this grain. That means the share of each front's graded borrowings that go to Rev 2–3 against the rest, in place of link mass (CONSTRAIN-01).",
+    "vision_owes": "Owed correction. At the traces' grain the clause's contrast is not found (CR 5.19fg). Both fronts keep close to the seven: rows touching Rev 2–3 are east 0.393 and Paul 0.399, about three times the chapters' 0.126 share of the book; Fisher p 0.88, letter-level permutation p 0.91. Both draw on the whole book, all 22 chapters. The sentence should read that both fronts are held to the seven and both draw on the whole book. CONSTRAIN-01's tighter east (p 0.013) is a link-mass result that reading does not reproduce. What it saw holds at the level of letters: 1–3 John stand highest. But 1 Timothy, Colossians and the Corinthian letters stand among the east.",
     "received_full": "The order of the seven churches is the circuit of a messenger on the road from Ephesus (Ramsay); the seals, trumpets and bowls are the book's own device and say nothing about the letters. The catholic letters are late, general and independent of Revelation; what they share with it is common apocalyptic stock, and 2 Peter's thousand years is Psalm 90:4.",
     "received_stands_on": [
       [
