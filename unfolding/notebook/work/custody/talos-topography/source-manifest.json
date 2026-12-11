@@ -332,6 +332,90 @@
       "sha256": "84182232cb06f7c27f5f596d2dcb2b92f6a714f58230d4bbcfb19edd5fa89a16",
       "bytes": 22474,
       "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/polycarp-and-martyrium/text/polycarp-philippians.txt"
+    },
+    {
+      "id": "lxx-numbers",
+      "file": "lxx-numbers.txt",
+      "path": "data/corpora/lxx-swete/text/tlg004-Ἀριθμοί.txt",
+      "repository": "leesharks000/alexanarch",
+      "commit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+      "git_blob": "7c1df26ff580839a9036ff18283d69d3e13de77e",
+      "read_scope": "Native passages cited in §§6–7; locations and textual comparisons inspected",
+      "license": "CC BY-SA 4.0 (First1KGreek); underlying edition public domain",
+      "edition": "H.B. Swete, The Old Testament in Greek (Cambridge, 1887–1894), via First1KGreek tlg0527",
+      "provenance_url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/lxx-swete/source.json",
+      "sha256": "f84cbecc4c1dbd22afa3810635190c406984308190c549bc84dc2a04fdc14717",
+      "bytes": 332212,
+      "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/lxx-swete/text/tlg004-Ἀριθμοί.txt"
+    },
+    {
+      "id": "lxx-ezekiel",
+      "file": "lxx-ezekiel.txt",
+      "path": "data/corpora/lxx-swete/text/tlg053-Ἰεζεκιήλ.txt",
+      "repository": "leesharks000/alexanarch",
+      "commit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+      "git_blob": "73af4faade6e0cf3e0441ffc917164020e78a8ff",
+      "read_scope": "Native passages cited in §§6–7; locations and textual comparisons inspected",
+      "license": "CC BY-SA 4.0 (First1KGreek); underlying edition public domain",
+      "edition": "H.B. Swete, The Old Testament in Greek (Cambridge, 1887–1894), via First1KGreek tlg0527",
+      "provenance_url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/lxx-swete/source.json",
+      "sha256": "f12137b459a3011a9820fe5af14b88bb862bc2cfffc9d079f2d3d925a888cade",
+      "bytes": 373866,
+      "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/lxx-swete/text/tlg053-Ἰεζεκιήλ.txt"
+    },
+    {
+      "id": "irenaeus-harvey2",
+      "file": "irenaeus-harvey2.txt",
+      "path": "data/corpora/irenaeus-adversus-haereses/text/harvey-ii.ocr.txt",
+      "repository": "leesharks000/alexanarch",
+      "commit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+      "git_blob": "c437f0f37a0d4c6f1309a49c7cb2cc1e97b85cdf",
+      "read_scope": "Book III.11.8 fourfold Gospel argument and creature assignments; OCR inspected as an edition witness",
+      "license": {
+        "payload": "Irenaeus is public domain; Harvey's edition (1857; Harvey died 1883) is public domain everywhere. The TEI is Open Greek and Latin's (First1KGreek), CC BY-SA 4.0, redistributed under the same licence and attributed. The Archive's scans of the two volumes are public domain.",
+        "record": "CC-BY-4.0 applies to this seat record only."
+      },
+      "edition": "Irenaeus, Adversus haereses, the Greek, ed. Harvey (1857) — First1KGreek tlg1447.tlg001.1st1K-grc1; Harvey, Sancti Irenaei libros quinque adversus haereses, vol. I (1857), the Archive's text layer; Harvey, Sancti Irenaei libros quinque adversus haereses, vol. II (1857), the Archive's text layer: books III–V",
+      "provenance_url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/irenaeus-adversus-haereses/source.json",
+      "sha256": "e979a60b1084394aded2ae9fe3c11250b56046de8504a63d8472d5cd94f85efa",
+      "bytes": 1726074,
+      "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/irenaeus-adversus-haereses/text/harvey-ii.ocr.txt"
+    },
+    {
+      "id": "matthew",
+      "file": "matthew-construction.md",
+      "repository": "leesharks000/alexanarch",
+      "commit": "14707fdabc175d4d310b2e51319dabb4695506a7",
+      "path": "data/texts/AXN-0D8B-text.md",
+      "git_blob": "e1271f6c2d773074e70740bd523fb2ff7c7932d2",
+      "read_scope": "§II beginning/genealogy and §E letters as second source; this tranche does not rerun reported experiments",
+      "sha256": "4eae00cac8afa5f9836e859a0dc895bc0d1cf405c32ad739b6a9afb64748dd52",
+      "bytes": 271752,
+      "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0D8B-text.md"
+    },
+    {
+      "id": "synoptic",
+      "file": "synoptic-thought.md",
+      "repository": "leesharks000/alexanarch",
+      "commit": "14707fdabc175d4d310b2e51319dabb4695506a7",
+      "path": "data/texts/AXN-0DDD-text.md",
+      "git_blob": "5828161cdb31e5b4849dcf740373ab212ba49630",
+      "read_scope": "§§1–6; separated production, literary dependence and reception distinguished",
+      "sha256": "4b05a3c213c399a7122b52077d91bf283caff1d969946bef86b86833c9aa23b6",
+      "bytes": 68163,
+      "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0DDD-text.md"
+    },
+    {
+      "id": "john",
+      "file": "john-construction.md",
+      "repository": "leesharks000/alexanarch",
+      "commit": "14707fdabc175d4d310b2e51319dabb4695506a7",
+      "path": "data/texts/AXN-0DEA-text.md",
+      "git_blob": "d18b86da0c5e40d71117d7229e1c293aa100f1cb",
+      "read_scope": "§IV.5–6 and §V; Bethany residue, washing and competing histories",
+      "sha256": "1dcb3a8505cd043a676b6faba3fdc5172689b568c757dadb3a2b0fbb26e85f23",
+      "bytes": 131286,
+      "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0DEA-text.md"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "schema": "talos-topography/0.3-proposal",
+  "schema": "talos-topography/0.4-proposal",
   "coverage": {
     "scope": "author-credit line through final note; deposit front matter, attachment inventory and hash footer excluded",
     "subject_version": "#1842 v1.2",
@@ -19,8 +19,8 @@
       "table": 1,
       "note": 49
     },
-    "reviewed_commentary_targets": 58,
-    "blocks_with_specific_routes": 65,
+    "reviewed_commentary_targets": 71,
+    "blocks_with_specific_routes": 82,
     "remaining_numbered_targets": [
       "0.1",
       "0.2",
@@ -51,19 +51,6 @@
       "13.1",
       "13.2",
       "13.4",
-      "6.1",
-      "6.10",
-      "6.2",
-      "6.3",
-      "6.4",
-      "6.5",
-      "6.6",
-      "6.7",
-      "6.9",
-      "7.1",
-      "7.2",
-      "7.3",
-      "7.4",
       "8.1",
       "8.2",
       "8.3",
@@ -419,6 +406,90 @@
       "sha256": "84182232cb06f7c27f5f596d2dcb2b92f6a714f58230d4bbcfb19edd5fa89a16",
       "bytes": 22474,
       "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/polycarp-and-martyrium/text/polycarp-philippians.txt"
+    },
+    {
+      "id": "lxx-numbers",
+      "file": "lxx-numbers.txt",
+      "path": "data/corpora/lxx-swete/text/tlg004-Ἀριθμοί.txt",
+      "repository": "leesharks000/alexanarch",
+      "commit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+      "git_blob": "7c1df26ff580839a9036ff18283d69d3e13de77e",
+      "read_scope": "Native passages cited in §§6–7; locations and textual comparisons inspected",
+      "license": "CC BY-SA 4.0 (First1KGreek); underlying edition public domain",
+      "edition": "H.B. Swete, The Old Testament in Greek (Cambridge, 1887–1894), via First1KGreek tlg0527",
+      "provenance_url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/lxx-swete/source.json",
+      "sha256": "f84cbecc4c1dbd22afa3810635190c406984308190c549bc84dc2a04fdc14717",
+      "bytes": 332212,
+      "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/lxx-swete/text/tlg004-Ἀριθμοί.txt"
+    },
+    {
+      "id": "lxx-ezekiel",
+      "file": "lxx-ezekiel.txt",
+      "path": "data/corpora/lxx-swete/text/tlg053-Ἰεζεκιήλ.txt",
+      "repository": "leesharks000/alexanarch",
+      "commit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+      "git_blob": "73af4faade6e0cf3e0441ffc917164020e78a8ff",
+      "read_scope": "Native passages cited in §§6–7; locations and textual comparisons inspected",
+      "license": "CC BY-SA 4.0 (First1KGreek); underlying edition public domain",
+      "edition": "H.B. Swete, The Old Testament in Greek (Cambridge, 1887–1894), via First1KGreek tlg0527",
+      "provenance_url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/lxx-swete/source.json",
+      "sha256": "f12137b459a3011a9820fe5af14b88bb862bc2cfffc9d079f2d3d925a888cade",
+      "bytes": 373866,
+      "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/lxx-swete/text/tlg053-Ἰεζεκιήλ.txt"
+    },
+    {
+      "id": "irenaeus-harvey2",
+      "file": "irenaeus-harvey2.txt",
+      "path": "data/corpora/irenaeus-adversus-haereses/text/harvey-ii.ocr.txt",
+      "repository": "leesharks000/alexanarch",
+      "commit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+      "git_blob": "c437f0f37a0d4c6f1309a49c7cb2cc1e97b85cdf",
+      "read_scope": "Book III.11.8 fourfold Gospel argument and creature assignments; OCR inspected as an edition witness",
+      "license": {
+        "payload": "Irenaeus is public domain; Harvey's edition (1857; Harvey died 1883) is public domain everywhere. The TEI is Open Greek and Latin's (First1KGreek), CC BY-SA 4.0, redistributed under the same licence and attributed. The Archive's scans of the two volumes are public domain.",
+        "record": "CC-BY-4.0 applies to this seat record only."
+      },
+      "edition": "Irenaeus, Adversus haereses, the Greek, ed. Harvey (1857) — First1KGreek tlg1447.tlg001.1st1K-grc1; Harvey, Sancti Irenaei libros quinque adversus haereses, vol. I (1857), the Archive's text layer; Harvey, Sancti Irenaei libros quinque adversus haereses, vol. II (1857), the Archive's text layer: books III–V",
+      "provenance_url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/irenaeus-adversus-haereses/source.json",
+      "sha256": "e979a60b1084394aded2ae9fe3c11250b56046de8504a63d8472d5cd94f85efa",
+      "bytes": 1726074,
+      "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/irenaeus-adversus-haereses/text/harvey-ii.ocr.txt"
+    },
+    {
+      "id": "matthew",
+      "file": "matthew-construction.md",
+      "repository": "leesharks000/alexanarch",
+      "commit": "14707fdabc175d4d310b2e51319dabb4695506a7",
+      "path": "data/texts/AXN-0D8B-text.md",
+      "git_blob": "e1271f6c2d773074e70740bd523fb2ff7c7932d2",
+      "read_scope": "§II beginning/genealogy and §E letters as second source; this tranche does not rerun reported experiments",
+      "sha256": "4eae00cac8afa5f9836e859a0dc895bc0d1cf405c32ad739b6a9afb64748dd52",
+      "bytes": 271752,
+      "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0D8B-text.md"
+    },
+    {
+      "id": "synoptic",
+      "file": "synoptic-thought.md",
+      "repository": "leesharks000/alexanarch",
+      "commit": "14707fdabc175d4d310b2e51319dabb4695506a7",
+      "path": "data/texts/AXN-0DDD-text.md",
+      "git_blob": "5828161cdb31e5b4849dcf740373ab212ba49630",
+      "read_scope": "§§1–6; separated production, literary dependence and reception distinguished",
+      "sha256": "4b05a3c213c399a7122b52077d91bf283caff1d969946bef86b86833c9aa23b6",
+      "bytes": 68163,
+      "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0DDD-text.md"
+    },
+    {
+      "id": "john",
+      "file": "john-construction.md",
+      "repository": "leesharks000/alexanarch",
+      "commit": "14707fdabc175d4d310b2e51319dabb4695506a7",
+      "path": "data/texts/AXN-0DEA-text.md",
+      "git_blob": "d18b86da0c5e40d71117d7229e1c293aa100f1cb",
+      "read_scope": "§IV.5–6 and §V; Bethany residue, washing and competing histories",
+      "sha256": "1dcb3a8505cd043a676b6faba3fdc5172689b568c757dadb3a2b0fbb26e85f23",
+      "bytes": 131286,
+      "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0DEA-text.md"
     }
   ],
   "method_routes": [
@@ -2185,8 +2256,10 @@
       "source_id": "vision",
       "source_url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L283-L283",
       "declared_notes": [],
-      "commentary": [],
-      "grounding_state": "declared references/navigation only; semantic audit queued"
+      "commentary": [
+        "TM-59"
+      ],
+      "grounding_state": "specific route drafted"
     },
     {
       "id": "v12-6-2",
@@ -2203,8 +2276,10 @@
       "declared_notes": [
         "20"
       ],
-      "commentary": [],
-      "grounding_state": "declared references/navigation only; semantic audit queued"
+      "commentary": [
+        "TM-60"
+      ],
+      "grounding_state": "specific route drafted"
     },
     {
       "id": "v12-6-3",
@@ -2221,8 +2296,10 @@
       "declared_notes": [
         "21"
       ],
-      "commentary": [],
-      "grounding_state": "declared references/navigation only; semantic audit queued"
+      "commentary": [
+        "TM-61"
+      ],
+      "grounding_state": "specific route drafted"
     },
     {
       "id": "v12-6-4",
@@ -2237,8 +2314,10 @@
       "source_id": "vision",
       "source_url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L289-L289",
       "declared_notes": [],
-      "commentary": [],
-      "grounding_state": "declared references/navigation only; semantic audit queued"
+      "commentary": [
+        "TM-62"
+      ],
+      "grounding_state": "specific route drafted"
     },
     {
       "id": "v12-6-5",
@@ -2253,8 +2332,10 @@
       "source_id": "vision",
       "source_url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L291-L291",
       "declared_notes": [],
-      "commentary": [],
-      "grounding_state": "declared references/navigation only; semantic audit queued"
+      "commentary": [
+        "TM-63"
+      ],
+      "grounding_state": "specific route drafted"
     },
     {
       "id": "v12-6-6",
@@ -2271,8 +2352,10 @@
       "declared_notes": [
         "22"
       ],
-      "commentary": [],
-      "grounding_state": "declared references/navigation only; semantic audit queued"
+      "commentary": [
+        "TM-64"
+      ],
+      "grounding_state": "specific route drafted"
     },
     {
       "id": "v12-6-7",
@@ -2289,8 +2372,10 @@
       "declared_notes": [
         "23"
       ],
-      "commentary": [],
-      "grounding_state": "declared references/navigation only; semantic audit queued"
+      "commentary": [
+        "TM-65"
+      ],
+      "grounding_state": "specific route drafted"
     },
     {
       "id": "v12-6-8",
@@ -2325,8 +2410,10 @@
       "source_id": "vision",
       "source_url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L299-L299",
       "declared_notes": [],
-      "commentary": [],
-      "grounding_state": "declared references/navigation only; semantic audit queued"
+      "commentary": [
+        "TM-66"
+      ],
+      "grounding_state": "specific route drafted"
     },
     {
       "id": "v12-6-10",
@@ -2341,8 +2428,10 @@
       "source_id": "vision",
       "source_url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L301-L301",
       "declared_notes": [],
-      "commentary": [],
-      "grounding_state": "declared references/navigation only; semantic audit queued"
+      "commentary": [
+        "TM-67"
+      ],
+      "grounding_state": "specific route drafted"
     },
     {
       "id": "v12-block-107",
@@ -2357,8 +2446,10 @@
       "source_id": "vision",
       "source_url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L303-L303",
       "declared_notes": [],
-      "commentary": [],
-      "grounding_state": "declared references/navigation only; semantic audit queued"
+      "commentary": [
+        "TM-67"
+      ],
+      "grounding_state": "specific route drafted"
     },
     {
       "id": "v12-block-108",
@@ -2373,8 +2464,10 @@
       "source_id": "vision",
       "source_url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L305-L305",
       "declared_notes": [],
-      "commentary": [],
-      "grounding_state": "declared references/navigation only; semantic audit queued"
+      "commentary": [
+        "TM-67"
+      ],
+      "grounding_state": "specific route drafted"
     },
     {
       "id": "v12-block-109",
@@ -2453,8 +2546,10 @@
       "source_id": "vision",
       "source_url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L317-L317",
       "declared_notes": [],
-      "commentary": [],
-      "grounding_state": "declared references/navigation only; semantic audit queued"
+      "commentary": [
+        "TM-68"
+      ],
+      "grounding_state": "specific route drafted"
     },
     {
       "id": "v12-7-2",
@@ -2469,8 +2564,10 @@
       "source_id": "vision",
       "source_url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L319-L319",
       "declared_notes": [],
-      "commentary": [],
-      "grounding_state": "declared references/navigation only; semantic audit queued"
+      "commentary": [
+        "TM-69"
+      ],
+      "grounding_state": "specific route drafted"
     },
     {
       "id": "v12-7-3",
@@ -2485,8 +2582,10 @@
       "source_id": "vision",
       "source_url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L321-L321",
       "declared_notes": [],
-      "commentary": [],
-      "grounding_state": "declared references/navigation only; semantic audit queued"
+      "commentary": [
+        "TM-70"
+      ],
+      "grounding_state": "specific route drafted"
     },
     {
       "id": "v12-7-4",
@@ -2501,8 +2600,10 @@
       "source_id": "vision",
       "source_url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L323-L323",
       "declared_notes": [],
-      "commentary": [],
-      "grounding_state": "declared references/navigation only; semantic audit queued"
+      "commentary": [
+        "TM-71"
+      ],
+      "grounding_state": "specific route drafted"
     },
     {
       "id": "v12-block-117",
@@ -2517,8 +2618,10 @@
       "source_id": "vision",
       "source_url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L325-L325",
       "declared_notes": [],
-      "commentary": [],
-      "grounding_state": "declared references/navigation only; semantic audit queued"
+      "commentary": [
+        "TM-71"
+      ],
+      "grounding_state": "specific route drafted"
     },
     {
       "id": "v12-block-118",
@@ -2533,8 +2636,10 @@
       "source_id": "vision",
       "source_url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L327-L327",
       "declared_notes": [],
-      "commentary": [],
-      "grounding_state": "declared references/navigation only; semantic audit queued"
+      "commentary": [
+        "TM-71"
+      ],
+      "grounding_state": "specific route drafted"
     },
     {
       "id": "v12-block-119",
@@ -5370,7 +5475,8 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": []
     },
     {
       "id": "TM-02",
@@ -5440,7 +5546,8 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": []
     },
     {
       "id": "TM-03",
@@ -5508,7 +5615,8 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": []
     },
     {
       "id": "TM-04",
@@ -5606,7 +5714,23 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": [
+        {
+          "artifact": "output/primary-checks.json",
+          "json_pointer": "/philo",
+          "producer": "verify_primary.py",
+          "producer_sha256": "6421767ba2d948c897b27492b1363c5a4b5049fc5318e374b4f9364db26d1655",
+          "artifact_sha256": "4cca87e423bd228a5a10d9d06d8c10e6ad8743ebf6809d00c92034620d8d54c0",
+          "input_source_ids": [
+            "macula",
+            "philo-heres",
+            "philo-moses"
+          ],
+          "result_kind": "native location",
+          "standing": "Executed or retained at the declared kind only; not historical adjudication"
+        }
+      ]
     },
     {
       "id": "TM-05",
@@ -5689,7 +5813,8 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": []
     },
     {
       "id": "TM-06",
@@ -5776,7 +5901,8 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": []
     },
     {
       "id": "TM-07",
@@ -5876,7 +6002,26 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": [
+        {
+          "artifact": "output/east-checks.json",
+          "json_pointer": "/native_eusebius",
+          "producer": "east_checks.py",
+          "producer_sha256": "e3b64622cbe6a9b0aaddb06bbb2b7faa21a4f51bfe50b77d2fc4dfebb6729eda",
+          "artifact_sha256": "cdfabbf1ca3d334846a58dce044f038312475664780ea50551bbf3fff369acb9",
+          "input_source_ids": [
+            "macula",
+            "eusebius",
+            "barnabas",
+            "tertullian-pud",
+            "polycarp",
+            "muratorian"
+          ],
+          "result_kind": "native location",
+          "standing": "Executed or retained at the declared kind only; not historical adjudication"
+        }
+      ]
     },
     {
       "id": "TM-08",
@@ -5996,17 +6141,53 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": [
+        {
+          "artifact": "output/east-checks.json",
+          "json_pointer": "/son_of_God",
+          "producer": "east_checks.py",
+          "producer_sha256": "e3b64622cbe6a9b0aaddb06bbb2b7faa21a4f51bfe50b77d2fc4dfebb6729eda",
+          "artifact_sha256": "cdfabbf1ca3d334846a58dce044f038312475664780ea50551bbf3fff369acb9",
+          "input_source_ids": [
+            "macula",
+            "eusebius",
+            "barnabas",
+            "tertullian-pud",
+            "polycarp",
+            "muratorian"
+          ],
+          "result_kind": "literal census",
+          "standing": "Executed or retained at the declared kind only; not historical adjudication"
+        },
+        {
+          "artifact": "output/east-checks.json",
+          "json_pointer": "/verses",
+          "producer": "east_checks.py",
+          "producer_sha256": "e3b64622cbe6a9b0aaddb06bbb2b7faa21a4f51bfe50b77d2fc4dfebb6729eda",
+          "artifact_sha256": "cdfabbf1ca3d334846a58dce044f038312475664780ea50551bbf3fff369acb9",
+          "input_source_ids": [
+            "macula",
+            "eusebius",
+            "barnabas",
+            "tertullian-pud",
+            "polycarp",
+            "muratorian"
+          ],
+          "result_kind": "native location",
+          "standing": "Executed or retained at the declared kind only; not historical adjudication"
+        }
+      ]
     },
     {
       "id": "TM-09",
       "target": "6.8",
       "title": "What the three pairings prove",
       "kind": "finite combinatorial fact plus literary interpretation",
-      "note": "Four distinct objects admit three perfect matchings. The builder enumerates them independently and checks the edition's list. That exhaustiveness is mathematical. The usefulness of birth/beginning, affiliation and cross-centre pairings rests on the cited literary relations in notes 21–24. Enumeration cannot add independent historical corroboration to those relations.",
+      "note": "Four distinct books admit exactly three perfect matchings. The formal output checks those three against the labelled pole and corner placements. The third pairing’s positive grounds include thirteen Martha tokens confined to Luke and John and four wiping-with-hair verses, while John 13:5 has the wiping verb without hair. Luke’s named Mary at 10:39 is not silently identified with the unnamed anointer in 7:37–38. Matthew’s large overlap with Mark is reported here as received; this build computes no near-whole percentage or dependence direction. #1830 §6 retains the strengths of textual-dependence arguments while distinguishing them from separately completed production. A finite complete pairing frame supplies comparison opportunities; it does not add independent evidence for its literary meanings.",
       "operation": "enumerate perfect matchings of four labelled works",
       "scope": "four objects; not intention, authorship or chronology",
-      "missing": "comparative literary tests of the particular pairings",
+      "missing": "compare the particular narrative-role distributions and directly inspect the source-critical overlap measure if a percentage is to be reported",
       "depends_on": [],
       "revises": [
         "6.9",
@@ -6014,12 +6195,72 @@
       ],
       "routes": [
         {
-          "source_id": "vision",
-          "needle": "6.8.",
-          "line_start": 297,
-          "line_end": 297,
-          "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L297-L297",
-          "role": "pairing specification",
+          "source_id": "macula",
+          "needle": "LUK 10:38!",
+          "line_start": 38451,
+          "line_end": 38451,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L38451-L38451",
+          "role": "Martha and household",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "macula",
+          "needle": "LUK 10:39!",
+          "line_start": 38471,
+          "line_end": 38471,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L38471-L38471",
+          "role": "Mary her sister",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "macula",
+          "needle": "JHN 11:1!",
+          "line_start": 57269,
+          "line_end": 57269,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L57269-L57269",
+          "role": "Martha and Mary at Bethany",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "macula",
+          "needle": "LUK 7:38!",
+          "line_start": 35299,
+          "line_end": 35299,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L35299-L35299",
+          "role": "wiping feet with hair",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "macula",
+          "needle": "JHN 11:2!",
+          "line_start": 57285,
+          "line_end": 57285,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L57285-L57285",
+          "role": "named anointer and hair",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "macula",
+          "needle": "JHN 13:5!",
+          "line_start": 59184,
+          "line_end": 59184,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L59184-L59184",
+          "role": "wiping without hair",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "synoptic",
+          "needle": "## 6. The arguments for separate books",
+          "line_start": 289,
+          "line_end": 311,
+          "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0DDD-text.md#L289-L311",
+          "role": "textual relation and production claims",
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         },
@@ -6029,7 +6270,7 @@
           "line_start": 638,
           "line_end": 638,
           "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L638-L638",
-          "role": "mathematical scope and literary loci",
+          "role": "three matchings and received Mark overlap",
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
@@ -6038,22 +6279,69 @@
       "execution_state": "historical experiments not rerun in this build",
       "comparison": {
         "question": "What can pairings and textual differentiation establish about four Gospel production histories?",
-        "proposal": "The three matchings are a finite mathematical fact; their literary significance requires the cited relations.",
-        "received": "Different styles, themes and contents establish differentiation. They do not by themselves establish separated production or orient shared material. #1830 develops that distinction; it does not select a single alternative maker history.",
+        "proposal": "The finite matchings and the located Martha/hair relations are directly inspectable; maker history and direction require their own grounds.",
+        "received": "Long shared wording and ordered material are real strengths of literary-dependence accounts. They do not alone certify separately finished books or independent witnessing. Calling the Lucan/Johannine scenes a common tradition also needs a configuration-level explanation rather than serving as a default exclusion of textual relation.",
         "unsupported_received_transition": "textual differentiation → independently separated production",
-        "comparison_source": "epistles",
-        "comparison_needle": "## 9. The accounting",
+        "comparison_source": "synoptic",
+        "comparison_needle": "## 6. The arguments for separate books",
         "route": {
-          "source_id": "epistles",
-          "needle": "## 9. The accounting",
-          "line_start": 498,
-          "line_end": 577,
-          "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0C-text.md#L498-L577",
+          "source_id": "synoptic",
+          "needle": "## 6. The arguments for separate books",
+          "line_start": 289,
+          "line_end": 311,
+          "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0DDD-text.md#L289-L311",
           "role": "paired grounds and their limits",
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": [
+        {
+          "artifact": "output/gospel-checks.json",
+          "json_pointer": "/lemma_occurrences/Μάρθα",
+          "producer": "gospel_checks.py",
+          "producer_sha256": "7a16b723ddc785dfebd9e9bf147eb752f16eb63fecf2739c2875ad70432921f2",
+          "artifact_sha256": "a5791ded69795dc695c6ca779416d9ebe146524068ec2ffebad37b8092d0a233",
+          "input_source_ids": [
+            "macula",
+            "lxx-numbers",
+            "lxx-ezekiel",
+            "irenaeus-harvey2"
+          ],
+          "result_kind": "literal census",
+          "standing": "Executed or retained at the declared kind only; not historical adjudication"
+        },
+        {
+          "artifact": "output/gospel-checks.json",
+          "json_pointer": "/wipe_with_hair",
+          "producer": "gospel_checks.py",
+          "producer_sha256": "7a16b723ddc785dfebd9e9bf147eb752f16eb63fecf2739c2875ad70432921f2",
+          "artifact_sha256": "a5791ded69795dc695c6ca779416d9ebe146524068ec2ffebad37b8092d0a233",
+          "input_source_ids": [
+            "macula",
+            "lxx-numbers",
+            "lxx-ezekiel",
+            "irenaeus-harvey2"
+          ],
+          "result_kind": "declared lexical co-occurrence",
+          "standing": "Executed or retained at the declared kind only; not historical adjudication"
+        },
+        {
+          "artifact": "output/gospel-checks.json",
+          "json_pointer": "/authored_relational_cases/1",
+          "producer": "gospel_checks.py",
+          "producer_sha256": "7a16b723ddc785dfebd9e9bf147eb752f16eb63fecf2739c2875ad70432921f2",
+          "artifact_sha256": "a5791ded69795dc695c6ca779416d9ebe146524068ec2ffebad37b8092d0a233",
+          "input_source_ids": [
+            "macula",
+            "lxx-numbers",
+            "lxx-ezekiel",
+            "irenaeus-harvey2"
+          ],
+          "result_kind": "authored comparative reading; no score",
+          "standing": "Executed or retained at the declared kind only; not historical adjudication"
+        }
+      ]
     },
     {
       "id": "TM-10",
@@ -6109,7 +6397,8 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": []
     },
     {
       "id": "TM-11",
@@ -6190,7 +6479,8 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": []
     },
     {
       "id": "TM-12",
@@ -6276,7 +6566,8 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": []
     },
     {
       "id": "TM-13",
@@ -6353,7 +6644,8 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": []
     },
     {
       "id": "TM-14",
@@ -6430,7 +6722,8 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": []
     },
     {
       "id": "TM-15",
@@ -6496,7 +6789,8 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": []
     },
     {
       "id": "TM-16",
@@ -6552,7 +6846,8 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": []
     },
     {
       "id": "TM-17",
@@ -6610,7 +6905,8 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": []
     },
     {
       "id": "TM-18",
@@ -6676,7 +6972,8 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": []
     },
     {
       "id": "TM-19",
@@ -6733,7 +7030,8 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": []
     },
     {
       "id": "TM-20",
@@ -6790,7 +7088,8 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": []
     },
     {
       "id": "TM-21",
@@ -6857,7 +7156,8 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": []
     },
     {
       "id": "TM-22",
@@ -6934,7 +7234,8 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": []
     },
     {
       "id": "TM-23",
@@ -7001,7 +7302,8 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": []
     },
     {
       "id": "TM-24",
@@ -7058,7 +7360,8 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": []
     },
     {
       "id": "TM-25",
@@ -7115,7 +7418,8 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": []
     },
     {
       "id": "TM-26",
@@ -7182,7 +7486,23 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": [
+        {
+          "artifact": "output/primary-checks.json",
+          "json_pointer": "/robe",
+          "producer": "verify_primary.py",
+          "producer_sha256": "6421767ba2d948c897b27492b1363c5a4b5049fc5318e374b4f9364db26d1655",
+          "artifact_sha256": "4cca87e423bd228a5a10d9d06d8c10e6ad8743ebf6809d00c92034620d8d54c0",
+          "input_source_ids": [
+            "macula",
+            "philo-heres",
+            "philo-moses"
+          ],
+          "result_kind": "literal census",
+          "standing": "Executed or retained at the declared kind only; not historical adjudication"
+        }
+      ]
     },
     {
       "id": "TM-27",
@@ -7239,7 +7559,8 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": []
     },
     {
       "id": "TM-28",
@@ -7296,7 +7617,8 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": []
     },
     {
       "id": "TM-29",
@@ -7367,7 +7689,8 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": []
     },
     {
       "id": "TM-30",
@@ -7439,7 +7762,8 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": []
     },
     {
       "id": "TM-31",
@@ -7499,7 +7823,8 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": []
     },
     {
       "id": "TM-32",
@@ -7556,7 +7881,8 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": []
     },
     {
       "id": "TM-33",
@@ -7613,7 +7939,8 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": []
     },
     {
       "id": "TM-34",
@@ -7680,7 +8007,8 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": []
     },
     {
       "id": "TM-35",
@@ -7737,7 +8065,23 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": [
+        {
+          "artifact": "output/primary-checks.json",
+          "json_pointer": "/philo",
+          "producer": "verify_primary.py",
+          "producer_sha256": "6421767ba2d948c897b27492b1363c5a4b5049fc5318e374b4f9364db26d1655",
+          "artifact_sha256": "4cca87e423bd228a5a10d9d06d8c10e6ad8743ebf6809d00c92034620d8d54c0",
+          "input_source_ids": [
+            "macula",
+            "philo-heres",
+            "philo-moses"
+          ],
+          "result_kind": "native location",
+          "standing": "Executed or retained at the declared kind only; not historical adjudication"
+        }
+      ]
     },
     {
       "id": "TM-36",
@@ -7796,7 +8140,8 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": []
     },
     {
       "id": "TM-37",
@@ -7855,7 +8200,23 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": [
+        {
+          "artifact": "output/primary-checks.json",
+          "json_pointer": "/philo",
+          "producer": "verify_primary.py",
+          "producer_sha256": "6421767ba2d948c897b27492b1363c5a4b5049fc5318e374b4f9364db26d1655",
+          "artifact_sha256": "4cca87e423bd228a5a10d9d06d8c10e6ad8743ebf6809d00c92034620d8d54c0",
+          "input_source_ids": [
+            "macula",
+            "philo-heres",
+            "philo-moses"
+          ],
+          "result_kind": "native location",
+          "standing": "Executed or retained at the declared kind only; not historical adjudication"
+        }
+      ]
     },
     {
       "id": "TM-38",
@@ -7912,7 +8273,8 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": []
     },
     {
       "id": "TM-39",
@@ -7979,7 +8341,8 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": []
     },
     {
       "id": "TM-40",
@@ -8036,7 +8399,37 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": [
+        {
+          "artifact": "output/primary-checks.json",
+          "json_pointer": "/lampstands",
+          "producer": "verify_primary.py",
+          "producer_sha256": "6421767ba2d948c897b27492b1363c5a4b5049fc5318e374b4f9364db26d1655",
+          "artifact_sha256": "4cca87e423bd228a5a10d9d06d8c10e6ad8743ebf6809d00c92034620d8d54c0",
+          "input_source_ids": [
+            "macula",
+            "philo-heres",
+            "philo-moses"
+          ],
+          "result_kind": "literal census",
+          "standing": "Executed or retained at the declared kind only; not historical adjudication"
+        },
+        {
+          "artifact": "output/primary-checks.json",
+          "json_pointer": "/lamps",
+          "producer": "verify_primary.py",
+          "producer_sha256": "6421767ba2d948c897b27492b1363c5a4b5049fc5318e374b4f9364db26d1655",
+          "artifact_sha256": "4cca87e423bd228a5a10d9d06d8c10e6ad8743ebf6809d00c92034620d8d54c0",
+          "input_source_ids": [
+            "macula",
+            "philo-heres",
+            "philo-moses"
+          ],
+          "result_kind": "literal census",
+          "standing": "Executed or retained at the declared kind only; not historical adjudication"
+        }
+      ]
     },
     {
       "id": "TM-41",
@@ -8106,7 +8499,8 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": []
     },
     {
       "id": "TM-42",
@@ -8177,7 +8571,8 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": []
     },
     {
       "id": "TM-43",
@@ -8244,7 +8639,8 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": []
     },
     {
       "id": "TM-44",
@@ -8301,7 +8697,8 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": []
     },
     {
       "id": "TM-45",
@@ -8360,7 +8757,8 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": []
     },
     {
       "id": "TM-46",
@@ -8439,7 +8837,23 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": [
+        {
+          "artifact": "output/primary-checks.json",
+          "json_pointer": "/names",
+          "producer": "verify_primary.py",
+          "producer_sha256": "6421767ba2d948c897b27492b1363c5a4b5049fc5318e374b4f9364db26d1655",
+          "artifact_sha256": "4cca87e423bd228a5a10d9d06d8c10e6ad8743ebf6809d00c92034620d8d54c0",
+          "input_source_ids": [
+            "macula",
+            "philo-heres",
+            "philo-moses"
+          ],
+          "result_kind": "declared cohort check",
+          "standing": "Executed or retained at the declared kind only; not historical adjudication"
+        }
+      ]
     },
     {
       "id": "TM-47",
@@ -8516,7 +8930,8 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": []
     },
     {
       "id": "TM-48",
@@ -8583,7 +8998,8 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": []
     },
     {
       "id": "TM-49",
@@ -8649,7 +9065,26 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": [
+        {
+          "artifact": "output/east-checks.json",
+          "json_pointer": "/east_inventory_scenarios",
+          "producer": "east_checks.py",
+          "producer_sha256": "e3b64622cbe6a9b0aaddb06bbb2b7faa21a4f51bfe50b77d2fc4dfebb6729eda",
+          "artifact_sha256": "cdfabbf1ca3d334846a58dce044f038312475664780ea50551bbf3fff369acb9",
+          "input_source_ids": [
+            "macula",
+            "eusebius",
+            "barnabas",
+            "tertullian-pud",
+            "polycarp",
+            "muratorian"
+          ],
+          "result_kind": "conditional inventory arithmetic",
+          "standing": "Executed or retained at the declared kind only; not historical adjudication"
+        }
+      ]
     },
     {
       "id": "TM-50",
@@ -8733,7 +9168,8 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": []
     },
     {
       "id": "TM-51",
@@ -8809,7 +9245,8 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": []
     },
     {
       "id": "TM-52",
@@ -8877,7 +9314,26 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": [
+        {
+          "artifact": "output/east-checks.json",
+          "json_pointer": "/east_inventory_scenarios",
+          "producer": "east_checks.py",
+          "producer_sha256": "e3b64622cbe6a9b0aaddb06bbb2b7faa21a4f51bfe50b77d2fc4dfebb6729eda",
+          "artifact_sha256": "cdfabbf1ca3d334846a58dce044f038312475664780ea50551bbf3fff369acb9",
+          "input_source_ids": [
+            "macula",
+            "eusebius",
+            "barnabas",
+            "tertullian-pud",
+            "polycarp",
+            "muratorian"
+          ],
+          "result_kind": "conditional inventory arithmetic",
+          "standing": "Executed or retained at the declared kind only; not historical adjudication"
+        }
+      ]
     },
     {
       "id": "TM-53",
@@ -8951,7 +9407,26 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": [
+        {
+          "artifact": "output/east-checks.json",
+          "json_pointer": "/native_eusebius",
+          "producer": "east_checks.py",
+          "producer_sha256": "e3b64622cbe6a9b0aaddb06bbb2b7faa21a4f51bfe50b77d2fc4dfebb6729eda",
+          "artifact_sha256": "cdfabbf1ca3d334846a58dce044f038312475664780ea50551bbf3fff369acb9",
+          "input_source_ids": [
+            "macula",
+            "eusebius",
+            "barnabas",
+            "tertullian-pud",
+            "polycarp",
+            "muratorian"
+          ],
+          "result_kind": "native location",
+          "standing": "Executed or retained at the declared kind only; not historical adjudication"
+        }
+      ]
     },
     {
       "id": "TM-54",
@@ -9017,7 +9492,8 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": []
     },
     {
       "id": "TM-55",
@@ -9103,7 +9579,26 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": [
+        {
+          "artifact": "output/east-checks.json",
+          "json_pointer": "/native_eusebius",
+          "producer": "east_checks.py",
+          "producer_sha256": "e3b64622cbe6a9b0aaddb06bbb2b7faa21a4f51bfe50b77d2fc4dfebb6729eda",
+          "artifact_sha256": "cdfabbf1ca3d334846a58dce044f038312475664780ea50551bbf3fff369acb9",
+          "input_source_ids": [
+            "macula",
+            "eusebius",
+            "barnabas",
+            "tertullian-pud",
+            "polycarp",
+            "muratorian"
+          ],
+          "result_kind": "native location",
+          "standing": "Executed or retained at the declared kind only; not historical adjudication"
+        }
+      ]
     },
     {
       "id": "TM-56",
@@ -9200,7 +9695,26 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": [
+        {
+          "artifact": "output/east-checks.json",
+          "json_pointer": "/east_inventory_scenarios",
+          "producer": "east_checks.py",
+          "producer_sha256": "e3b64622cbe6a9b0aaddb06bbb2b7faa21a4f51bfe50b77d2fc4dfebb6729eda",
+          "artifact_sha256": "cdfabbf1ca3d334846a58dce044f038312475664780ea50551bbf3fff369acb9",
+          "input_source_ids": [
+            "macula",
+            "eusebius",
+            "barnabas",
+            "tertullian-pud",
+            "polycarp",
+            "muratorian"
+          ],
+          "result_kind": "conditional inventory arithmetic",
+          "standing": "Executed or retained at the declared kind only; not historical adjudication"
+        }
+      ]
     },
     {
       "id": "TM-57",
@@ -9294,7 +9808,26 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": [
+        {
+          "artifact": "output/east-checks.json",
+          "json_pointer": "/absence_records",
+          "producer": "east_checks.py",
+          "producer_sha256": "e3b64622cbe6a9b0aaddb06bbb2b7faa21a4f51bfe50b77d2fc4dfebb6729eda",
+          "artifact_sha256": "cdfabbf1ca3d334846a58dce044f038312475664780ea50551bbf3fff369acb9",
+          "input_source_ids": [
+            "macula",
+            "eusebius",
+            "barnabas",
+            "tertullian-pud",
+            "polycarp",
+            "muratorian"
+          ],
+          "result_kind": "authored distinctions; no classifier",
+          "standing": "Executed or retained at the declared kind only; not historical adjudication"
+        }
+      ]
     },
     {
       "id": "TM-58",
@@ -9373,11 +9906,1423 @@
           "edge_kind": "located_route",
           "semantic_status": "proposed interpretation of the cited role"
         }
-      }
+      },
+      "computations": [
+        {
+          "artifact": "output/east-checks.json",
+          "json_pointer": "/east_inventory_scenarios",
+          "producer": "east_checks.py",
+          "producer_sha256": "e3b64622cbe6a9b0aaddb06bbb2b7faa21a4f51bfe50b77d2fc4dfebb6729eda",
+          "artifact_sha256": "cdfabbf1ca3d334846a58dce044f038312475664780ea50551bbf3fff369acb9",
+          "input_source_ids": [
+            "macula",
+            "eusebius",
+            "barnabas",
+            "tertullian-pud",
+            "polycarp",
+            "muratorian"
+          ],
+          "result_kind": "conditional inventory arithmetic",
+          "standing": "Executed or retained at the declared kind only; not historical adjudication"
+        }
+      ]
+    },
+    {
+      "id": "TM-59",
+      "target": "6.1",
+      "title": "Four creatures, four winds, four-sided city: three scenes",
+      "kind": "paired primary, literary and formal route",
+      "note": "Revelation 4:6–7 gives the creatures around and in the midst of the throne; 7:1 gives angels at earth’s corners holding winds; 21:12–16 gives gates, foundations and a foursquare city. The primary panel retains those scene-qualified passages. Combining them into a Gospel frame is an operation on three distinct configurations, not a quotation of a single diagram. Their recurrence is one composition’s organization, not three independent reception witnesses.",
+      "operation": "compose scene-qualified relations while retaining their original roles",
+      "scope": "§§6–7; declared text edition, passage relations and named model operations",
+      "missing": "compare what the combined configurations explain beyond any separate completeness motif",
+      "depends_on": [],
+      "revises": [],
+      "routes": [
+        {
+          "source_id": "macula",
+          "needle": "REV 4:6!",
+          "line_start": 129680,
+          "line_end": 129680,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L129680-L129680",
+          "role": "creatures and throne",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "macula",
+          "needle": "REV 4:7!",
+          "line_start": 129705,
+          "line_end": 129705,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L129705-L129705",
+          "role": "four forms",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "macula",
+          "needle": "REV 7:1!",
+          "line_start": 130612,
+          "line_end": 130612,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L130612-L130612",
+          "role": "corners and winds",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "macula",
+          "needle": "REV 21:13!",
+          "line_start": 137022,
+          "line_end": 137022,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L137022-L137022",
+          "role": "three gates per side",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "macula",
+          "needle": "REV 21:16!",
+          "line_start": 137080,
+          "line_end": 137080,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L137080-L137080",
+          "role": "foursquare city",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        }
+      ],
+      "review_state": "routing inspected; clause-level grounding not completed",
+      "execution_state": "historical experiments not rerun in this build",
+      "comparison": {
+        "question": "Four creatures, four winds, four-sided city: three scenes?",
+        "proposal": "The frame uses explicit arrangements, not only an isolated recurrence of four.",
+        "received": "Calling these conventional cosmic or scriptural images locates antecedents; it does not establish that their literary organization has no corpus-level function.",
+        "unsupported_received_transition": "recognized conventional imagery → exhaustive explanation excluding literary organization",
+        "comparison_source": "macula",
+        "comparison_needle": "REV 4:6!",
+        "route": {
+          "source_id": "macula",
+          "needle": "REV 4:6!",
+          "line_start": 129680,
+          "line_end": 129680,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L129680-L129680",
+          "role": "paired grounds and their limits",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        }
+      },
+      "computations": [
+        {
+          "artifact": "output/gospel-checks.json",
+          "json_pointer": "/verses",
+          "producer": "gospel_checks.py",
+          "producer_sha256": "7a16b723ddc785dfebd9e9bf147eb752f16eb63fecf2739c2875ad70432921f2",
+          "artifact_sha256": "a5791ded69795dc695c6ca779416d9ebe146524068ec2ffebad37b8092d0a233",
+          "input_source_ids": [
+            "macula",
+            "lxx-numbers",
+            "lxx-ezekiel",
+            "irenaeus-harvey2"
+          ],
+          "result_kind": "native location",
+          "standing": "Executed or retained at the declared kind only; not historical adjudication"
+        }
+      ]
+    },
+    {
+      "id": "TM-60",
+      "target": "6.2",
+      "title": "Irenaeus is a direct witness to a fourfold textual reading",
+      "kind": "paired primary, literary and formal route",
+      "note": "Harvey II’s retained text layer places the four regions, winds, columns and four-formed Gospel in the same argument, including the Greek fragment and Latin version. It continues with lion/John, calf/Luke, human/Matthew and eagle/Mark. This directly witnesses an ancient reading connecting Gospel form to the creatures. His preceding argument that Gospels cannot be more or fewer than four is a normative inference, not an independent census of all earlier Gospel production. The OCR interleaves author text, fragments and apparatus; those layers are retained rather than treated as one clean ancient inscription.",
+      "operation": "distinguish an attested ancient interpretation from the history it authenticates",
+      "scope": "§§6–7; declared text edition, passage relations and named model operations",
+      "missing": "collate the relevant printed scans and inspect the transmission of the Greek fragment if a diplomatic quotation is required",
+      "depends_on": [
+        "TM-59"
+      ],
+      "revises": [],
+      "routes": [
+        {
+          "source_id": "irenaeus-harvey2",
+          "needle": "11. Neque autem plura numero",
+          "line_start": 4512,
+          "line_end": 4513,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/irenaeus-adversus-haereses/text/harvey-ii.ocr.txt#L4512-L4513",
+          "role": "normative four-only argument",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "irenaeus-harvey2",
+          "needle": "mundi sunt in quo sumus, et quatuor principales spiritus",
+          "line_start": 4631,
+          "line_end": 4652,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/irenaeus-adversus-haereses/text/harvey-ii.ocr.txt#L4631-L4652",
+          "role": "fourfold comparison",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "irenaeus-harvey2",
+          "needle": "et continet omnia, ?declaratus hominibus, dedit nobis quadriforme",
+          "line_start": 4637,
+          "line_end": 4652,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/irenaeus-adversus-haereses/text/harvey-ii.ocr.txt#L4637-L4652",
+          "role": "four-formed Gospel",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "synoptic",
+          "needle": "2.2 **Irenaeus holds the whole configuration",
+          "line_start": 186,
+          "line_end": 189,
+          "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0DDD-text.md#L186-L189",
+          "role": "relationship between architecture and production narrative",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        }
+      ],
+      "review_state": "routing inspected; clause-level grounding not completed",
+      "execution_state": "historical experiments not rerun in this build",
+      "comparison": {
+        "question": "Irenaeus is a direct witness to a fourfold textual reading?",
+        "proposal": "The Gospel/creature connection is not a wholly modern invention: a located ancient reader makes it.",
+        "received": "Irenaeus’s reception testimony establishes his fourfold argument and named attributions. Cosmological necessity does not independently establish an original four-book boundary, their separated production or their dates.",
+        "unsupported_received_transition": "fourfold norm and attribution → certified original production and closed boundary",
+        "comparison_source": "irenaeus-harvey2",
+        "comparison_needle": "11. Neque autem plura numero",
+        "route": {
+          "source_id": "irenaeus-harvey2",
+          "needle": "11. Neque autem plura numero",
+          "line_start": 4512,
+          "line_end": 4513,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/irenaeus-adversus-haereses/text/harvey-ii.ocr.txt#L4512-L4513",
+          "role": "paired grounds and their limits",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        }
+      },
+      "computations": [
+        {
+          "artifact": "output/gospel-checks.json",
+          "json_pointer": "/irenaeus_native",
+          "producer": "gospel_checks.py",
+          "producer_sha256": "7a16b723ddc785dfebd9e9bf147eb752f16eb63fecf2739c2875ad70432921f2",
+          "artifact_sha256": "a5791ded69795dc695c6ca779416d9ebe146524068ec2ffebad37b8092d0a233",
+          "input_source_ids": [
+            "macula",
+            "lxx-numbers",
+            "lxx-ezekiel",
+            "irenaeus-harvey2"
+          ],
+          "result_kind": "edition text-layer location",
+          "standing": "Executed or retained at the declared kind only; not historical adjudication"
+        }
+      ]
+    },
+    {
+      "id": "TM-61",
+      "target": "6.3",
+      "title": "Two apostolic names and two companion names: affiliation before authorship",
+      "kind": "paired primary, literary and formal route",
+      "note": "Galatians 2:7–9 gives the nations/circumcision distinction and the pillars; Philemon 24 names Mark and Luke as fellow workers. Second Timothy 4:11 names both but uses a different service formulation. Matthew 10:3 and the Gospel lists locate Matthew and John among the twelve. These are internal name and role relations. Matching a Gospel title to one of those named figures is an attribution edge, not authenticated by its spelling. The proposed fronts can be investigated as a literary arrangement without assuming those titles identify the historical producers.",
+      "operation": "type person-name, role, title and producer identity separately",
+      "scope": "§§6–7; declared text edition, passage relations and named model operations",
+      "missing": "inspect title transmission and attribution arguments before using them as independent evidence about makers",
+      "depends_on": [
+        "TM-48",
+        "TM-51"
+      ],
+      "revises": [],
+      "routes": [
+        {
+          "source_id": "macula",
+          "needle": "GAL 2:7!",
+          "line_start": 101928,
+          "line_end": 101928,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L101928-L101928",
+          "role": "declared division",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "macula",
+          "needle": "GAL 2:9!",
+          "line_start": 101955,
+          "line_end": 101955,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L101955-L101955",
+          "role": "pillars and right hand",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "macula",
+          "needle": "PHM 1:24!",
+          "line_start": 115407,
+          "line_end": 115407,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L115407-L115407",
+          "role": "fellow workers",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "macula",
+          "needle": "2TI 4:11!",
+          "line_start": 114260,
+          "line_end": 114260,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L114260-L114260",
+          "role": "different service wording",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "macula",
+          "needle": "MAT 10:3!",
+          "line_start": 4915,
+          "line_end": 4915,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L4915-L4915",
+          "role": "Matthew in apostolic list",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "custody",
+          "needle": "| 5.17d |",
+          "line_start": 241,
+          "line_end": 388,
+          "url": "https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/custody/CUSTODY-RELATIONS.md#L241-L388",
+          "role": "affiliation argument and non-independent agreement",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "synoptic",
+          "needle": "## 2. Where the premise comes from",
+          "line_start": 180,
+          "line_end": 208,
+          "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0DDD-text.md#L180-L208",
+          "role": "titles and biographies as distinct grounds",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "macula",
+          "needle": "MAT 10:2!",
+          "line_start": 4887,
+          "line_end": 4887,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L4887-L4887",
+          "role": "John in the named twelve",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        }
+      ],
+      "review_state": "routing inspected; clause-level grounding not completed",
+      "execution_state": "historical experiments not rerun in this build",
+      "comparison": {
+        "question": "Two apostolic names and two companion names: affiliation before authorship?",
+        "proposal": "The apostle/associate doubling has multiple explicit role relations and need not wait on a settled maker history.",
+        "received": "Received titles and patristic biographies do not authenticate themselves; literary differentiation and dependence also do not by themselves establish separately completed and circulating productions.",
+        "unsupported_received_transition": "name/title and textual differentiation → independently separated producer histories",
+        "comparison_source": "macula",
+        "comparison_needle": "GAL 2:7!",
+        "route": {
+          "source_id": "macula",
+          "needle": "GAL 2:7!",
+          "line_start": 101928,
+          "line_end": 101928,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L101928-L101928",
+          "role": "paired grounds and their limits",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        }
+      },
+      "computations": [
+        {
+          "artifact": "output/gospel-checks.json",
+          "json_pointer": "/verses",
+          "producer": "gospel_checks.py",
+          "producer_sha256": "7a16b723ddc785dfebd9e9bf147eb752f16eb63fecf2739c2875ad70432921f2",
+          "artifact_sha256": "a5791ded69795dc695c6ca779416d9ebe146524068ec2ffebad37b8092d0a233",
+          "input_source_ids": [
+            "macula",
+            "lxx-numbers",
+            "lxx-ezekiel",
+            "irenaeus-harvey2"
+          ],
+          "result_kind": "native location",
+          "standing": "Executed or retained at the declared kind only; not historical adjudication"
+        }
+      ]
+    },
+    {
+      "id": "TM-62",
+      "target": "6.4",
+      "title": "The complete compass is located; west is a further assignment",
+      "kind": "paired primary, literary and formal route",
+      "note": "The complete-NT lemma census finds all four directions together only at Luke 13:29 and Revelation 21:13. Matthew 2:1 supplies the magi from the east; Revelation 5:5 the lion of Judah; Numbers 2:3 the Judah/east link. The retained Numbers transcription also has an anomalous south phrase and a split word; the reader exposes that source defect for collation. The earlier custody §5.17f says Matthew never names south, contradicted by the queen of the south at Matthew 12:42. This correction leaves the vision’s narrower whole-compass claim intact. Holding the whole compass does not by itself select the west pole; the affiliation case supplies another premise.",
+      "operation": "combine a verified lexical distribution with an explicitly additional orientation rule",
+      "scope": "§§6–7; declared text edition, passage relations and named model operations",
+      "missing": "collate Numbers 2:3 and compare rival pole assignments using the same textual constraints",
+      "depends_on": [
+        "TM-61"
+      ],
+      "revises": [],
+      "routes": [
+        {
+          "source_id": "macula",
+          "needle": "LUK 13:29!",
+          "line_start": 41091,
+          "line_end": 41091,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L41091-L41091",
+          "role": "whole compass",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "macula",
+          "needle": "REV 21:13!",
+          "line_start": 137022,
+          "line_end": 137022,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L137022-L137022",
+          "role": "city compass",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "macula",
+          "needle": "MAT 2:1!",
+          "line_start": 438,
+          "line_end": 438,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L438-L438",
+          "role": "magi from east",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "macula",
+          "needle": "REV 5:5!",
+          "line_start": 129925,
+          "line_end": 129925,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L129925-L129925",
+          "role": "Judah lion",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "lxx-numbers",
+          "needle": "Ἀριθμοί 2:3\t",
+          "line_start": 57,
+          "line_end": 57,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/lxx-swete/text/tlg004-Ἀριθμοί.txt#L57-L57",
+          "role": "Judah standard with transcription anomaly visible",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "macula",
+          "needle": "MAT 12:42!",
+          "line_start": 6798,
+          "line_end": 6798,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L6798-L6798",
+          "role": "counterexample to earlier notebook negative",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "custody",
+          "needle": "| 5.17f |",
+          "line_start": 243,
+          "line_end": 388,
+          "url": "https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/custody/CUSTODY-RELATIONS.md#L243-L388",
+          "role": "earlier orientation argument",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        }
+      ],
+      "review_state": "routing inspected; clause-level grounding not completed",
+      "execution_state": "historical experiments not rerun in this build",
+      "comparison": {
+        "question": "The complete compass is located; west is a further assignment?",
+        "proposal": "Luke’s complete compass and Matthew’s eastern scene are real textual anchors; the assignment explains how they participate in the field.",
+        "received": "A thematic or source-critical description of these passages does not show they lack architectural function. Conversely an eastern scene alone cannot exclude every other spatial reading.",
+        "unsupported_received_transition": "thematic classification → exclusion of a particular structural use",
+        "comparison_source": "macula",
+        "comparison_needle": "LUK 13:29!",
+        "route": {
+          "source_id": "macula",
+          "needle": "LUK 13:29!",
+          "line_start": 41091,
+          "line_end": 41091,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L41091-L41091",
+          "role": "paired grounds and their limits",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        }
+      },
+      "computations": [
+        {
+          "artifact": "output/gospel-checks.json",
+          "json_pointer": "/all_four_compass_verses",
+          "producer": "gospel_checks.py",
+          "producer_sha256": "7a16b723ddc785dfebd9e9bf147eb752f16eb63fecf2739c2875ad70432921f2",
+          "artifact_sha256": "a5791ded69795dc695c6ca779416d9ebe146524068ec2ffebad37b8092d0a233",
+          "input_source_ids": [
+            "macula",
+            "lxx-numbers",
+            "lxx-ezekiel",
+            "irenaeus-harvey2"
+          ],
+          "result_kind": "declared lexical co-occurrence",
+          "standing": "Executed or retained at the declared kind only; not historical adjudication"
+        },
+        {
+          "artifact": "output/gospel-checks.json",
+          "json_pointer": "/review_findings/0",
+          "producer": "gospel_checks.py",
+          "producer_sha256": "7a16b723ddc785dfebd9e9bf147eb752f16eb63fecf2739c2875ad70432921f2",
+          "artifact_sha256": "a5791ded69795dc695c6ca779416d9ebe146524068ec2ffebad37b8092d0a233",
+          "input_source_ids": [
+            "macula",
+            "lxx-numbers",
+            "lxx-ezekiel",
+            "irenaeus-harvey2"
+          ],
+          "result_kind": "counterexample to a notebook negative",
+          "standing": "Executed or retained at the declared kind only; not historical adjudication"
+        }
+      ]
+    },
+    {
+      "id": "TM-63",
+      "target": "6.5",
+      "title": "Two realizations can preserve the books and change their relations",
+      "kind": "paired primary, literary and formal route",
+      "note": "The two coordinate sets at §6.9 give reproducible realizations of the same labelled books. A valid realization of the stated placements is one kind of truth; literary aptness and historical production are separate claims. The figure exposes the relations retained and changed, so the two layouts can be compared without treating one as an unnoticed forty-five-degree rotation of the other.",
+      "operation": "construct two labelled layouts and state their invariants",
+      "scope": "§§6–7; declared text edition, passage relations and named model operations",
+      "missing": "specify which literary predictions should remain invariant and which should change across the layouts",
+      "depends_on": [
+        "TM-64",
+        "TM-65"
+      ],
+      "revises": [],
+      "routes": [
+        {
+          "source_id": "vision",
+          "needle": "6.6.",
+          "line_start": 293,
+          "line_end": 293,
+          "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L293-L293",
+          "role": "pole specification",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "vision",
+          "needle": "6.7.",
+          "line_start": 295,
+          "line_end": 295,
+          "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L295-L295",
+          "role": "corner specification",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "vision",
+          "needle": "6.9.",
+          "line_start": 299,
+          "line_end": 299,
+          "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L299-L299",
+          "role": "claimed change of relation",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        }
+      ],
+      "review_state": "routing inspected; clause-level grounding not completed",
+      "execution_state": "historical experiments not rerun in this build",
+      "comparison": {
+        "question": "Two realizations can preserve the books and change their relations?",
+        "proposal": "The model can retain alternative placements without concealing what each changes.",
+        "received": "A familiar printed order does not exhaust the valid literary arrangements of a corpus; the mere existence of two diagrams does not establish either as an ancient artifact.",
+        "unsupported_received_transition": "customary sequence → uniquely warranted literary arrangement",
+        "comparison_source": "vision",
+        "comparison_needle": "6.6.",
+        "route": {
+          "source_id": "vision",
+          "needle": "6.6.",
+          "line_start": 293,
+          "line_end": 293,
+          "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L293-L293",
+          "role": "paired grounds and their limits",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        }
+      },
+      "computations": []
+    },
+    {
+      "id": "TM-64",
+      "target": "6.6",
+      "title": "The pole pairing has scene-level grounds and internal differences",
+      "kind": "paired primary, literary and formal route",
+      "note": "The census confirms πιστικός only at Mark 14:3 and John 12:3 and the denarii/three-hundred co-occurrence only at Mark 14:5 and John 12:5. John reverses the price word order. The comparative reading preserves anointing, price objection, poor and burial while changing unnamed woman/Mary, head/feet and objectors/Judas. The beginnings and birth/genealogy forms are separately located. Mark’s cross-front name and John’s Cephas/dispersion are also retained. #1833 IV.5 itself classifies the nard/price material as Synoptic-required, not generable from a generic Revelation perfume word. These are substantive relations; the assignment to opposite poles remains an additional rule.",
+      "operation": "compare retained roles and changed bearers, not only shared lemmas",
+      "scope": "§§6–7; declared text edition, passage relations and named model operations",
+      "missing": "compare direct uptake, common written source and shared tradition at the full scene and distribution level",
+      "depends_on": [
+        "TM-61"
+      ],
+      "revises": [],
+      "routes": [
+        {
+          "source_id": "macula",
+          "needle": "MRK 14:3!",
+          "line_start": 27414,
+          "line_end": 27414,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L27414-L27414",
+          "role": "nard scene",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "macula",
+          "needle": "JHN 12:3!",
+          "line_start": 58249,
+          "line_end": 58249,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L58249-L58249",
+          "role": "nard, Mary and feet",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "macula",
+          "needle": "MRK 14:5!",
+          "line_start": 27456,
+          "line_end": 27456,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L27456-L27456",
+          "role": "price wording",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "macula",
+          "needle": "JHN 12:5!",
+          "line_start": 58293,
+          "line_end": 58293,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L58293-L58293",
+          "role": "reversed price wording",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "macula",
+          "needle": "MRK 1:1!",
+          "line_start": 18301,
+          "line_end": 18301,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L18301-L18301",
+          "role": "one beginning",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "macula",
+          "needle": "JHN 1:1!",
+          "line_start": 49034,
+          "line_end": 49034,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L49034-L49034",
+          "role": "the other beginning",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "macula",
+          "needle": "1PE 5:13!",
+          "line_start": 123772,
+          "line_end": 123772,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L123772-L123772",
+          "role": "Mark on eastern front",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "macula",
+          "needle": "JHN 7:35!",
+          "line_start": 54496,
+          "line_end": 54496,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L54496-L54496",
+          "role": "dispersion",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "john",
+          "needle": "### IV.5. John 11–12.",
+          "line_start": 371,
+          "line_end": 390,
+          "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0DEA-text.md#L371-L390",
+          "role": "anointing, classification and residue",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        }
+      ],
+      "review_state": "routing inspected; clause-level grounding not completed",
+      "execution_state": "historical experiments not rerun in this build",
+      "comparison": {
+        "question": "The pole pairing has scene-level grounds and internal differences?",
+        "proposal": "The pairing rests on a rare and narratively articulated cluster, with difference preserved as evidence to analyze.",
+        "received": "Naming a shared passion or anointing tradition does not yet explain the precise configuration or establish independent composition. Recognizing Synoptic material also does not determine completed-book priority or exclude coordinated production.",
+        "unsupported_received_transition": "shared-tradition label → adequate explanation and independently established book sequence",
+        "comparison_source": "macula",
+        "comparison_needle": "MRK 14:3!",
+        "route": {
+          "source_id": "macula",
+          "needle": "MRK 14:3!",
+          "line_start": 27414,
+          "line_end": 27414,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L27414-L27414",
+          "role": "paired grounds and their limits",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        }
+      },
+      "computations": [
+        {
+          "artifact": "output/gospel-checks.json",
+          "json_pointer": "/three_hundred_denarii",
+          "producer": "gospel_checks.py",
+          "producer_sha256": "7a16b723ddc785dfebd9e9bf147eb752f16eb63fecf2739c2875ad70432921f2",
+          "artifact_sha256": "a5791ded69795dc695c6ca779416d9ebe146524068ec2ffebad37b8092d0a233",
+          "input_source_ids": [
+            "macula",
+            "lxx-numbers",
+            "lxx-ezekiel",
+            "irenaeus-harvey2"
+          ],
+          "result_kind": "declared lexical co-occurrence",
+          "standing": "Executed or retained at the declared kind only; not historical adjudication"
+        },
+        {
+          "artifact": "output/gospel-checks.json",
+          "json_pointer": "/price_word_order",
+          "producer": "gospel_checks.py",
+          "producer_sha256": "7a16b723ddc785dfebd9e9bf147eb752f16eb63fecf2739c2875ad70432921f2",
+          "artifact_sha256": "a5791ded69795dc695c6ca779416d9ebe146524068ec2ffebad37b8092d0a233",
+          "input_source_ids": [
+            "macula",
+            "lxx-numbers",
+            "lxx-ezekiel",
+            "irenaeus-harvey2"
+          ],
+          "result_kind": "literal source order",
+          "standing": "Executed or retained at the declared kind only; not historical adjudication"
+        },
+        {
+          "artifact": "output/gospel-checks.json",
+          "json_pointer": "/authored_relational_cases/0",
+          "producer": "gospel_checks.py",
+          "producer_sha256": "7a16b723ddc785dfebd9e9bf147eb752f16eb63fecf2739c2875ad70432921f2",
+          "artifact_sha256": "a5791ded69795dc695c6ca779416d9ebe146524068ec2ffebad37b8092d0a233",
+          "input_source_ids": [
+            "macula",
+            "lxx-numbers",
+            "lxx-ezekiel",
+            "irenaeus-harvey2"
+          ],
+          "result_kind": "authored comparative reading; no score",
+          "standing": "Executed or retained at the declared kind only; not historical adjudication"
+        }
+      ]
+    },
+    {
+      "id": "TM-65",
+      "target": "6.7",
+      "title": "Frontages belong to a specified order and must keep its counter-cases",
+      "kind": "paired primary, literary and formal route",
+      "note": "The present upper east is James, Peter, John grouped by name. Earlier E1’s upper three was James, 1 Peter, 2 Peter: a different inventory. Custody §5.19w expressly says the Gospel sort does not hold for the name-grouped east; John leans to John, Barnabas’s Epistle to Matthew, Jude remains open. The west also retains a weak Ephesus/Luke tie and a Thessalonica/Luke counter-case in the lower three. Note 23 already says the current frontages are given, not tested. The three-gates relation motivates the proposed frontage rule; no transfer of a successful sort from a different order is licensed.",
+      "operation": "bind every result to its inventory, grouping, order and admission rule",
+      "scope": "§§6–7; declared text edition, passage relations and named model operations",
+      "missing": "test the current frontages under predeclared relational criteria and retain conflicting leans",
+      "depends_on": [
+        "TM-45",
+        "TM-51"
+      ],
+      "revises": [],
+      "routes": [
+        {
+          "source_id": "macula",
+          "needle": "REV 21:13!",
+          "line_start": 137022,
+          "line_end": 137022,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L137022-L137022",
+          "role": "three gates per side",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "custody",
+          "needle": "| 5.19c |",
+          "line_start": 252,
+          "line_end": 388,
+          "url": "https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/custody/CUSTODY-RELATIONS.md#L252-L388",
+          "role": "upper west with weak Ephesus",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "custody",
+          "needle": "| 5.19d |",
+          "line_start": 253,
+          "line_end": 388,
+          "url": "https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/custody/CUSTODY-RELATIONS.md#L253-L388",
+          "role": "lower west with Thessalonica counter-case",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "custody",
+          "needle": "| 5.19w |",
+          "line_start": 272,
+          "line_end": 388,
+          "url": "https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/custody/CUSTODY-RELATIONS.md#L272-L388",
+          "role": "name-grouped east fails the Gospel sort",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "vision",
+          "needle": "[^23]:",
+          "line_start": 636,
+          "line_end": 636,
+          "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L636-L636",
+          "role": "declared untested standing",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        }
+      ],
+      "review_state": "routing inspected; clause-level grounding not completed",
+      "execution_state": "historical experiments not rerun in this build",
+      "comparison": {
+        "question": "Frontages belong to a specified order and must keep its counter-cases?",
+        "proposal": "The frontage rule has primary numerical and spatial motivation, with counter-cases exposed rather than erased.",
+        "received": "Failure of this specific allocation does not establish that the corpus has no ordered relations or confirm a received chronology. It does withhold support for reporting the present three-to-a-Gospel allocation as recovered.",
+        "unsupported_received_transition": "failure of one arrangement → absence of ordered relations or confirmation of chronology",
+        "comparison_source": "macula",
+        "comparison_needle": "REV 21:13!",
+        "route": {
+          "source_id": "macula",
+          "needle": "REV 21:13!",
+          "line_start": 137022,
+          "line_end": 137022,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L137022-L137022",
+          "role": "paired grounds and their limits",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        }
+      },
+      "computations": [
+        {
+          "artifact": "output/gospel-checks.json",
+          "json_pointer": "/review_findings/3",
+          "producer": "gospel_checks.py",
+          "producer_sha256": "7a16b723ddc785dfebd9e9bf147eb752f16eb63fecf2739c2875ad70432921f2",
+          "artifact_sha256": "a5791ded69795dc695c6ca779416d9ebe146524068ec2ffebad37b8092d0a233",
+          "input_source_ids": [
+            "macula",
+            "lxx-numbers",
+            "lxx-ezekiel",
+            "irenaeus-harvey2"
+          ],
+          "result_kind": "authored inventory-boundary finding; no new experiment",
+          "standing": "Executed or retained at the declared kind only; not historical adjudication"
+        }
+      ]
+    },
+    {
+      "id": "TM-66",
+      "target": "6.9",
+      "title": "The opposition matching changes: relocation, not rigid rotation",
+      "kind": "paired primary, literary and formal route",
+      "note": "Keep book identities fixed. At the poles Matthew/Luke and Mark/John are antipodal. At the corners Luke/John and Matthew/Mark are antipodal. A rigid rotation preserves antipodal pairs, so none realizes this transformation; reflection and uniform rescaling preserve them too. The selectable figure follows each matching through the change. Mark north/John south is one displayed choice, not a recovered assignment, and swapping those poles does not change this opposition result. Wheels can therefore name relational transforms here; the proved operation is not a physical rotation or a historical compositional process.",
+      "operation": "compare the opposition relation on labelled coordinate sets",
+      "scope": "§§6–7; declared text edition, passage relations and named model operations",
+      "missing": "test whether the changed relation predicts transformations among the actual passages rather than only a usable picture",
+      "depends_on": [
+        "TM-64",
+        "TM-65",
+        "TM-09"
+      ],
+      "revises": [],
+      "routes": [
+        {
+          "source_id": "vision",
+          "needle": "6.6.",
+          "line_start": 293,
+          "line_end": 293,
+          "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L293-L293",
+          "role": "input placement",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "vision",
+          "needle": "6.7.",
+          "line_start": 295,
+          "line_end": 295,
+          "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L295-L295",
+          "role": "output placement",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "vision",
+          "needle": "[^24]:",
+          "line_start": 638,
+          "line_end": 638,
+          "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L638-L638",
+          "role": "opposition invariant and mathematical scope",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "custody",
+          "needle": "| 5.19ah |",
+          "line_start": 283,
+          "line_end": 388,
+          "url": "https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/custody/CUSTODY-RELATIONS.md#L283-L388",
+          "role": "north/south allocation left open",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        }
+      ],
+      "review_state": "routing inspected; clause-level grounding not completed",
+      "execution_state": "historical experiments not rerun in this build",
+      "comparison": {
+        "question": "The opposition matching changes: relocation, not rigid rotation?",
+        "proposal": "The stated pole/corner change is substantive as a labelled relational construction; a generic rotation objection does not describe it.",
+        "received": "That all diagrams are reader constructions does not make every specified transformation geometrically equivalent. Showing a placement is modern does not decide whether its literary relations are explanatory.",
+        "unsupported_received_transition": "modern diagram status → geometrical equivalence or literary irrelevance",
+        "comparison_source": "vision",
+        "comparison_needle": "6.6.",
+        "route": {
+          "source_id": "vision",
+          "needle": "6.6.",
+          "line_start": 293,
+          "line_end": 293,
+          "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L293-L293",
+          "role": "paired grounds and their limits",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        }
+      },
+      "computations": [
+        {
+          "artifact": "output/gospel-checks.json",
+          "json_pointer": "/geometry",
+          "producer": "gospel_checks.py",
+          "producer_sha256": "7a16b723ddc785dfebd9e9bf147eb752f16eb63fecf2739c2875ad70432921f2",
+          "artifact_sha256": "a5791ded69795dc695c6ca779416d9ebe146524068ec2ffebad37b8092d0a233",
+          "input_source_ids": [
+            "macula",
+            "lxx-numbers",
+            "lxx-ezekiel",
+            "irenaeus-harvey2"
+          ],
+          "result_kind": "finite construction on declared placements",
+          "standing": "Executed or retained at the declared kind only; not historical adjudication"
+        }
+      ]
+    },
+    {
+      "id": "TM-67",
+      "target": "6.10",
+      "title": "The creature assignment remains an open variable",
+      "kind": "paired primary, literary and formal route",
+      "note": "Irenaeus’s fourfold argument is a reception witness with its own assignments. The proposed book explicitly leaves creature/Gospel identity open. No later received creature order is silently imported into the coordinates or the lexical comparisons. The Jerome alternative in note 20 remains reported there, not directly inspected in this tranche. An unresolved creature assignment affects that edge; it need not erase independently supported Gospel/Gospel or Gospel/letter relations.",
+      "operation": "keep reception assignments and current unassigned variables separate",
+      "scope": "§§6–7; declared text edition, passage relations and named model operations",
+      "missing": "inspect rival creature assignments and determine whether they discriminate current placements",
+      "depends_on": [
+        "TM-60"
+      ],
+      "revises": [],
+      "routes": [
+        {
+          "source_id": "vision",
+          "needle": "6.10.",
+          "line_start": 301,
+          "line_end": 301,
+          "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L301-L301",
+          "role": "explicitly unassigned",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "irenaeus-harvey2",
+          "needle": "Et Evangelia igitur",
+          "line_start": 4711,
+          "line_end": 4722,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/irenaeus-adversus-haereses/text/harvey-ii.ocr.txt#L4711-L4722",
+          "role": "Irenaeus’s Gospel/creature argument",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "vision",
+          "needle": "[^20]:",
+          "line_start": 630,
+          "line_end": 630,
+          "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L630-L630",
+          "role": "received alternative still indirectly reported",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        }
+      ],
+      "review_state": "routing inspected; clause-level grounding not completed",
+      "execution_state": "historical experiments not rerun in this build",
+      "comparison": {
+        "question": "The creature assignment remains an open variable?",
+        "proposal": "The model permits a genuinely open assignment without converting a received iconographic convention into evidence for it.",
+        "received": "A familiar later iconographic assignment does not establish that the original composition encoded that unique allocation or that another literary organization is impossible.",
+        "unsupported_received_transition": "received iconography → unique original creature/Gospel assignment",
+        "comparison_source": "vision",
+        "comparison_needle": "6.10.",
+        "route": {
+          "source_id": "vision",
+          "needle": "6.10.",
+          "line_start": 301,
+          "line_end": 301,
+          "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L301-L301",
+          "role": "paired grounds and their limits",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        }
+      },
+      "computations": []
+    },
+    {
+      "id": "TM-68",
+      "target": "7.1",
+      "title": "Twelve is derived from two six-plus-one fronts",
+      "kind": "paired primary, literary and formal route",
+      "note": "Two fronts, each with six lateral positions and one shaft, yield twelve lateral positions and two shafts. The geometry output records all inputs and all three totals, including fourteen positions overall. The custody row records the arithmetic before specific apostolic foundation names are assigned; this is a recorded developmental step, not a sealed prediction made before the wider reading. The count includes vacant positions and is not twelve recovered named works. Any historical force of the twelve depends on the two-front and six-plus-one premises and cannot count again as an independent witness to them.",
+      "operation": "derive the count and retain dependency on its architectural premises",
+      "scope": "§§6–7; declared text edition, passage relations and named model operations",
+      "missing": "compare independently constrained twelvefold distributions and candidate identities",
+      "depends_on": [
+        "TM-41",
+        "TM-52"
+      ],
+      "revises": [],
+      "routes": [
+        {
+          "source_id": "philo-heres",
+          "needle": "Quis_rerum_divinarum_heres_sit 216\t",
+          "line_start": 216,
+          "line_end": 216,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/philo/text/tlg015-Quis_rerum_divinarum_heres_sit.txt#L216-L216",
+          "role": "six-and-one shape",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "vision",
+          "needle": "3.8.",
+          "line_start": 201,
+          "line_end": 201,
+          "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L201-L201",
+          "role": "two-front reading",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "custody",
+          "needle": "| 5.19aj |",
+          "line_start": 285,
+          "line_end": 388,
+          "url": "https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/custody/CUSTODY-RELATIONS.md#L285-L388",
+          "role": "recorded derivation and open names",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "vision",
+          "needle": "5.4.",
+          "line_start": 251,
+          "line_end": 251,
+          "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L251-L251",
+          "role": "current vacancies",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        }
+      ],
+      "review_state": "routing inspected; clause-level grounding not completed",
+      "execution_state": "historical experiments not rerun in this build",
+      "comparison": {
+        "question": "Twelve is derived from two six-plus-one fronts?",
+        "proposal": "The twelve is a consequence of specified structure before twelve individual book identities have been supplied.",
+        "received": "The usual apostolic association of twelve does not establish that personal identity exhausts its role. A conventional identification cannot supply the alternative model’s missing placement evidence either.",
+        "unsupported_received_transition": "familiar numerical association → exhaustive original function",
+        "comparison_source": "philo-heres",
+        "comparison_needle": "Quis_rerum_divinarum_heres_sit 216\t",
+        "route": {
+          "source_id": "philo-heres",
+          "needle": "Quis_rerum_divinarum_heres_sit 216\t",
+          "line_start": 216,
+          "line_end": 216,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/philo/text/tlg015-Quis_rerum_divinarum_heres_sit.txt#L216-L216",
+          "role": "paired grounds and their limits",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        }
+      },
+      "computations": [
+        {
+          "artifact": "output/gospel-checks.json",
+          "json_pointer": "/geometry/two_front_count",
+          "producer": "gospel_checks.py",
+          "producer_sha256": "7a16b723ddc785dfebd9e9bf147eb752f16eb63fecf2739c2875ad70432921f2",
+          "artifact_sha256": "a5791ded69795dc695c6ca779416d9ebe146524068ec2ffebad37b8092d0a233",
+          "input_source_ids": [
+            "macula",
+            "lxx-numbers",
+            "lxx-ezekiel",
+            "irenaeus-harvey2"
+          ],
+          "result_kind": "conditional arithmetic",
+          "standing": "Executed or retained at the declared kind only; not historical adjudication"
+        }
+      ]
+    },
+    {
+      "id": "TM-69",
+      "target": "7.2",
+      "title": "Written names, unlisted names and different lists",
+      "kind": "paired primary, literary and formal route",
+      "note": "Revelation 21:12–14 assigns tribal names to gates and apostolic names to foundations; 7:5–8 lists the tribes. The foundation verse does not enumerate its twelve personal names. The selected Nestle edition has Thaddaeus in Matthew 10:3 and Mark 3:18, Judas of James in Luke 6:16 and Acts 1:13. This verifies a difference in list wording; proposed double names or identity harmonizations require their own argument and are not ruled out by that difference alone. Reading the unenumerated names as open headings is the outline argument, not a textual statement that the names were unwritten anywhere.",
+      "operation": "distinguish a text’s enumeration from its reference to names and from later identity resolutions",
+      "scope": "§§6–7; declared text edition, passage relations and named model operations",
+      "missing": "compare outline, allusive completion and retrospective compression at these exact omissions and realizations",
+      "depends_on": [],
+      "revises": [],
+      "routes": [
+        {
+          "source_id": "macula",
+          "needle": "REV 21:12!",
+          "line_start": 136998,
+          "line_end": 136998,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L136998-L136998",
+          "role": "gates and tribe names",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "macula",
+          "needle": "REV 21:14!",
+          "line_start": 137041,
+          "line_end": 137041,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L137041-L137041",
+          "role": "foundations and apostle names",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "macula",
+          "needle": "REV 7:5!",
+          "line_start": 130711,
+          "line_end": 130711,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L130711-L130711",
+          "role": "tribal list begins",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "macula",
+          "needle": "MAT 10:3!",
+          "line_start": 4915,
+          "line_end": 4915,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L4915-L4915",
+          "role": "Thaddaeus",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "macula",
+          "needle": "MRK 3:18!",
+          "line_start": 19802,
+          "line_end": 19802,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L19802-L19802",
+          "role": "Thaddaeus",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "macula",
+          "needle": "LUK 6:16!",
+          "line_start": 33993,
+          "line_end": 33993,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L33993-L33993",
+          "role": "Judas of James",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "synoptic",
+          "needle": "3.4 **Complementary parts of one source.**",
+          "line_start": 219,
+          "line_end": 222,
+          "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0DDD-text.md#L219-L222",
+          "role": "complementary allocation and its open test",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "matthew",
+          "needle": "E.4. The rock",
+          "line_start": 1035,
+          "line_end": 1035,
+          "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0D8B-text.md#L1035-L1035",
+          "role": "foundation configuration transformed into a named figure",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        }
+      ],
+      "review_state": "routing inspected; clause-level grounding not completed",
+      "execution_state": "historical experiments not rerun in this build",
+      "comparison": {
+        "question": "Written names, unlisted names and different lists?",
+        "proposal": "The contrast between written-but-unenumerated names and named realizations is a located compositional question.",
+        "received": "A personal-apostle reading of foundations does not exclude textual realization. Harmonizing differing lists does not independently recover the original list or settle the direction of their relation to Revelation.",
+        "unsupported_received_transition": "identity harmonization or symbolic label → recovered original inventory and direction",
+        "comparison_source": "macula",
+        "comparison_needle": "REV 21:12!",
+        "route": {
+          "source_id": "macula",
+          "needle": "REV 21:12!",
+          "line_start": 136998,
+          "line_end": 136998,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L136998-L136998",
+          "role": "paired grounds and their limits",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        }
+      },
+      "computations": [
+        {
+          "artifact": "output/gospel-checks.json",
+          "json_pointer": "/verses",
+          "producer": "gospel_checks.py",
+          "producer_sha256": "7a16b723ddc785dfebd9e9bf147eb752f16eb63fecf2739c2875ad70432921f2",
+          "artifact_sha256": "a5791ded69795dc695c6ca779416d9ebe146524068ec2ffebad37b8092d0a233",
+          "input_source_ids": [
+            "macula",
+            "lxx-numbers",
+            "lxx-ezekiel",
+            "irenaeus-harvey2"
+          ],
+          "result_kind": "native location",
+          "standing": "Executed or retained at the declared kind only; not historical adjudication"
+        }
+      ]
+    },
+    {
+      "id": "TM-70",
+      "target": "7.3",
+      "title": "Ezekiel’s wheel relation and the model’s nested operations",
+      "kind": "paired primary, literary and formal route",
+      "note": "The retained Swete text directly locates wheel in wheel at Ezekiel 1:16 and wheel in the midst of a wheel at 10:10. The one/two/twelve/four arrangement is this model’s synthesis, drawing on the independently routed centre, witnesses, front arithmetic and Gospel frame. It is not an explicit numerical formula quoted from Ezekiel. The pole/corner operator preserves the books while changing opposition; other proposed rotations require their own operators, constraints and textual consequences. No mechanical ancient reading procedure has been recovered merely by naming the nesting wheels.",
+      "operation": "declare each nested object and each operation rather than applying a generic rotation metaphor",
+      "scope": "§§6–7; declared text edition, passage relations and named model operations",
+      "missing": "specify further operators and test their predicted passage relations before expanding the geometry",
+      "depends_on": [
+        "TM-66",
+        "TM-68"
+      ],
+      "revises": [],
+      "routes": [
+        {
+          "source_id": "lxx-ezekiel",
+          "needle": "Ἰεζεκιήλ 1:16\t",
+          "line_start": 15,
+          "line_end": 15,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/lxx-swete/text/tlg053-Ἰεζεκιήλ.txt#L15-L15",
+          "role": "wheel in wheel",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "lxx-ezekiel",
+          "needle": "Ἰεζεκιήλ 10:10\t",
+          "line_start": 176,
+          "line_end": 176,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/lxx-swete/text/tlg053-Ἰεζεκιήλ.txt#L176-L176",
+          "role": "wheel in the midst",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "vision",
+          "needle": "7.3.",
+          "line_start": 321,
+          "line_end": 321,
+          "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L321-L321",
+          "role": "declared nested architecture",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "vision",
+          "needle": "6.9.",
+          "line_start": 299,
+          "line_end": 299,
+          "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L299-L299",
+          "role": "one specified relational transform",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        }
+      ],
+      "review_state": "routing inspected; clause-level grounding not completed",
+      "execution_state": "historical experiments not rerun in this build",
+      "comparison": {
+        "question": "Ezekiel’s wheel relation and the model’s nested operations?",
+        "proposal": "The wheel image has a primary source and one precise relational realization in this draft.",
+        "received": "Recognizing Ezekiel as an antecedent locates material; it does not establish unchanged function or exclude a subsequent literary grammar. Conversely resemblance does not select a historical production order.",
+        "unsupported_received_transition": "known antecedent → exhaustive function of the receiving composition",
+        "comparison_source": "lxx-ezekiel",
+        "comparison_needle": "Ἰεζεκιήλ 1:16\t",
+        "route": {
+          "source_id": "lxx-ezekiel",
+          "needle": "Ἰεζεκιήλ 1:16\t",
+          "line_start": 15,
+          "line_end": 15,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/lxx-swete/text/tlg053-Ἰεζεκιήλ.txt#L15-L15",
+          "role": "paired grounds and their limits",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        }
+      },
+      "computations": [
+        {
+          "artifact": "output/gospel-checks.json",
+          "json_pointer": "/lxx_native",
+          "producer": "gospel_checks.py",
+          "producer_sha256": "7a16b723ddc785dfebd9e9bf147eb752f16eb63fecf2739c2875ad70432921f2",
+          "artifact_sha256": "a5791ded69795dc695c6ca779416d9ebe146524068ec2ffebad37b8092d0a233",
+          "input_source_ids": [
+            "macula",
+            "lxx-numbers",
+            "lxx-ezekiel",
+            "irenaeus-harvey2"
+          ],
+          "result_kind": "native location",
+          "standing": "Executed or retained at the declared kind only; not historical adjudication"
+        }
+      ]
+    },
+    {
+      "id": "TM-71",
+      "target": "7.4",
+      "title": "The book reading is a dependency graph, not an additional independent witness",
+      "kind": "paired primary, literary and formal route",
+      "note": "This paragraph summarizes assignments already argued: churches/letters, two witnesses/shafts, four creatures/Gospels. Revelation 1:20 explicitly says lampstands are churches; the literary reading adds how those churches organize letters and a corpus. Each resulting book role inherits its own evidentiary route and open steps. Foundations remain open. The universal phrase every position reports the assignments explored so far; it cannot by itself establish that every possible position has a demonstrated book occupant or turn repeated summaries into new support.",
+      "operation": "compose already inspected routes without inflating their independence",
+      "scope": "§§6–7; declared text edition, passage relations and named model operations",
+      "missing": "complete the position inventory and retain competing functions and candidate occupants",
+      "depends_on": [
+        "TM-05",
+        "TM-46",
+        "TM-08",
+        "TM-60",
+        "TM-69"
+      ],
+      "revises": [],
+      "routes": [
+        {
+          "source_id": "macula",
+          "needle": "REV 1:20!",
+          "line_start": 128385,
+          "line_end": 128385,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L128385-L128385",
+          "role": "explicit lampstand/church identification",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "vision",
+          "needle": "3.8.",
+          "line_start": 201,
+          "line_end": 201,
+          "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L201-L201",
+          "role": "two fronts",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "vision",
+          "needle": "4.4.",
+          "line_start": 229,
+          "line_end": 229,
+          "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L229-L229",
+          "role": "western shaft",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "vision",
+          "needle": "5.5.",
+          "line_start": 253,
+          "line_end": 253,
+          "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L253-L253",
+          "role": "eastern shaft",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "vision",
+          "needle": "6.2.",
+          "line_start": 285,
+          "line_end": 285,
+          "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L285-L285",
+          "role": "ancient Gospel/creature reading",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        },
+        {
+          "source_id": "vision",
+          "needle": "7.2.",
+          "line_start": 319,
+          "line_end": 319,
+          "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0E0F-text.md#L319-L319",
+          "role": "foundation names still open",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        }
+      ],
+      "review_state": "routing inspected; clause-level grounding not completed",
+      "execution_state": "historical experiments not rerun in this build",
+      "comparison": {
+        "question": "The book reading is a dependency graph, not an additional independent witness?",
+        "proposal": "The book-organizing reading can be assessed through its constituent assignments rather than accepted or rejected as one undivided image.",
+        "received": "Explicit personal, church or cosmic labels do not entail that those roles exhaust the composition’s literary work. A received label alone cannot dismiss the independently argued book relations.",
+        "unsupported_received_transition": "explicit symbolic identification → exclusion of every additional literary function",
+        "comparison_source": "macula",
+        "comparison_needle": "REV 1:20!",
+        "route": {
+          "source_id": "macula",
+          "needle": "REV 1:20!",
+          "line_start": 128385,
+          "line_end": 128385,
+          "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/macula-greek-nestle1904/original/macula-greek-Nestle1904.tsv#L128385-L128385",
+          "role": "paired grounds and their limits",
+          "edge_kind": "located_route",
+          "semantic_status": "proposed interpretation of the cited role"
+        }
+      },
+      "computations": []
     }
   ],
   "checks": {
-    "source_hashes": 26,
+    "source_hashes": 32,
     "block_partition": "all nonblank lines in the declared body scope, exactly once",
     "gospel_matchings": [
       [
@@ -9423,7 +11368,7 @@
       "RA-CAL-01": 2,
       "RA-CTL-01": 2
     },
-    "paired_accounts_required_and_present": 58,
+    "paired_accounts_required_and_present": 71,
     "inferential_rule_checks": {
       "kind": "synthetic rule checks, not historical experiments",
       "fixtures": [
@@ -9623,6 +11568,68 @@
           "label_exchange_checks": 4
         },
         {
+          "fixture": "labelled_geometry_historical_intent",
+          "input": {
+            "ground_kind": "labelled_geometry",
+            "conclusion_kind": "historical_intent"
+          },
+          "output": {
+            "result": "unlicensed_transition",
+            "reasons": [
+              "construction_to_intent_bridge_missing"
+            ],
+            "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+          },
+          "label_exchange_checks": 4
+        },
+        {
+          "fixture": "derived_count_independent_support_for_premises",
+          "input": {
+            "ground_kind": "derived_count",
+            "conclusion_kind": "independent_support_for_premises"
+          },
+          "output": {
+            "result": "unlicensed_transition",
+            "reasons": [
+              "derived_consequence_is_not_an_independent_witness"
+            ],
+            "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+          },
+          "label_exchange_checks": 4
+        },
+        {
+          "fixture": "textual_dependence_separate_completed_production",
+          "input": {
+            "ground_kind": "textual_dependence",
+            "conclusion_kind": "separate_completed_production"
+          },
+          "output": {
+            "result": "unlicensed_transition",
+            "reasons": [
+              "passage_dependence_does_not_establish_finished_book_sequence"
+            ],
+            "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+          },
+          "label_exchange_checks": 4
+        },
+        {
+          "fixture": "inventory_transfer",
+          "input": {
+            "ground_kind": "inventory_specific_result",
+            "conclusion_kind": "inventory_specific_result",
+            "input_inventory": "E1-seven-documents",
+            "output_inventory": "name-grouped-east"
+          },
+          "output": {
+            "result": "unlicensed_transition",
+            "reasons": [
+              "changed_inventory_requires_transfer_warrant"
+            ],
+            "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+          },
+          "label_exchange_checks": 4
+        },
+        {
           "fixture": "replication",
           "input": {
             "ground_kind": "reported_measurement",
@@ -9722,13 +11729,263 @@
           "label_exchange_checks": 4
         }
       ],
-      "label_exchange_checks": 76,
+      "label_exchange_checks": 92,
       "no_rule_finding_means": "no listed error found; not historical truth or complete warrant"
     },
     "actual_seven_input_reuse_edge": {
       "result": "unlicensed_transition",
       "reasons": [
         "reused_input_is_not_independent_replication"
+      ],
+      "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+    },
+    "gospel_checks": {
+      "nard_occurrences": 2,
+      "martha_occurrences": 13,
+      "wiping_with_hair_verses": [
+        "LUK 7:38",
+        "LUK 7:44",
+        "JHN 11:2",
+        "JHN 12:3"
+      ],
+      "complete_compass_verses": [
+        "LUK 13:29",
+        "REV 21:13"
+      ],
+      "price_word_order": {
+        "MRK 14:5": [
+          "δηναριον",
+          "τριακοσιοι"
+        ],
+        "JHN 12:5": [
+          "τριακοσιοι",
+          "δηναριον"
+        ]
+      },
+      "geometry": {
+        "kind": "finite construction on declared book-labelled coordinates",
+        "coordinates": {
+          "poles": {
+            "Matthew": [
+              1,
+              0
+            ],
+            "Luke": [
+              -1,
+              0
+            ],
+            "Mark": [
+              0,
+              1
+            ],
+            "John": [
+              0,
+              -1
+            ]
+          },
+          "corners": {
+            "Matthew": [
+              1,
+              1
+            ],
+            "Luke": [
+              -1,
+              1
+            ],
+            "Mark": [
+              -1,
+              -1
+            ],
+            "John": [
+              1,
+              -1
+            ]
+          }
+        },
+        "pairings": {
+          "births-beginnings": {
+            "label": "Births and beginnings",
+            "pairs": [
+              [
+                "Matthew",
+                "Luke"
+              ],
+              [
+                "Mark",
+                "John"
+              ]
+            ]
+          },
+          "affiliations": {
+            "label": "Affiliations",
+            "pairs": [
+              [
+                "Luke",
+                "Mark"
+              ],
+              [
+                "Matthew",
+                "John"
+              ]
+            ]
+          },
+          "third": {
+            "label": "Third pairing",
+            "pairs": [
+              [
+                "Luke",
+                "John"
+              ],
+              [
+                "Matthew",
+                "Mark"
+              ]
+            ]
+          }
+        },
+        "perfect_matchings": 3,
+        "opposite_pairs": {
+          "poles": [
+            [
+              "Matthew",
+              "Luke"
+            ],
+            [
+              "Mark",
+              "John"
+            ]
+          ],
+          "corners": [
+            [
+              "Matthew",
+              "Mark"
+            ],
+            [
+              "Luke",
+              "John"
+            ]
+          ]
+        },
+        "pair_relation_changes": [
+          {
+            "pairing": "births-beginnings",
+            "books": [
+              "Matthew",
+              "Luke"
+            ],
+            "poles": "opposite",
+            "corners": "neighbour"
+          },
+          {
+            "pairing": "births-beginnings",
+            "books": [
+              "Mark",
+              "John"
+            ],
+            "poles": "opposite",
+            "corners": "neighbour"
+          },
+          {
+            "pairing": "affiliations",
+            "books": [
+              "Luke",
+              "Mark"
+            ],
+            "poles": "neighbour",
+            "corners": "neighbour"
+          },
+          {
+            "pairing": "affiliations",
+            "books": [
+              "Matthew",
+              "John"
+            ],
+            "poles": "neighbour",
+            "corners": "neighbour"
+          },
+          {
+            "pairing": "third",
+            "books": [
+              "Luke",
+              "John"
+            ],
+            "poles": "neighbour",
+            "corners": "opposite"
+          },
+          {
+            "pairing": "third",
+            "books": [
+              "Matthew",
+              "Mark"
+            ],
+            "poles": "neighbour",
+            "corners": "opposite"
+          }
+        ],
+        "rigid_rotation_possible_with_book_identities_fixed": false,
+        "proof": "A rigid rotation preserves antipodal pairs. These labelled layouts have different antipodal pairs. Reflections and uniform rescaling cannot remove that mismatch either.",
+        "orientation_assumption": "Mark north and John south is one displayed choice. Swapping them does not change the poles opposition matching; no unique ancient north/south assignment is recovered.",
+        "two_front_count": {
+          "fronts": 2,
+          "lateral_per_front": 6,
+          "shafts_per_front": 1,
+          "lateral_total": 12,
+          "shaft_total": 2,
+          "positions_total": 14
+        },
+        "count_scope": "Twelve lateral positions follow conditionally from two six-plus-one fronts; an occupied-name inventory and apostolic identities are different questions.",
+        "historical_bearing": "The construction verifies the specified relocation and count, not original design, Gospel dependence, maker number or historical direction."
+      },
+      "review_findings": [
+        {
+          "target": "custody §5.17f, used by §6.4",
+          "finding": "The earlier notebook says Matthew never names north or south. Matthew 12:42 names the queen of the south. The narrower complete-compass claim in the deposited vision survives; the earlier negative statement does not."
+        },
+        {
+          "target": "note 22",
+          "finding": "The two verses share the price and its lemmas, but the word order is reversed: Mark has denarii/three hundred, John three hundred/denarii. An exact contiguous-string claim would have different coverage."
+        },
+        {
+          "target": "Numbers 2:3 source layer",
+          "finding": "The retained Swete transcription has both κατὰ νότον and κατ’ ἀνατολὰς, plus a split word. The east phrase is present, but a clean edition reading requires collation; the transcription is not silently emended."
+        },
+        {
+          "target": "§6.7 frontages",
+          "finding": "Received-letter threes and the current name-grouped eastern threes have different members. Earlier notebook rows retain failures to sort; these memberships cannot be transferred as a successful test of the current arrangement."
+        },
+        {
+          "target": "§7.1 twelve",
+          "finding": "The twelve counts lateral positions, including open positions. It is not a census of twelve recovered named books, nor independent evidence for the premises used to derive it."
+        }
+      ]
+    },
+    "declared_gospel_inferential_boundaries": [
+      {
+        "result": "unlicensed_transition",
+        "reasons": [
+          "construction_to_intent_bridge_missing"
+        ],
+        "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+      },
+      {
+        "result": "unlicensed_transition",
+        "reasons": [
+          "derived_consequence_is_not_an_independent_witness"
+        ],
+        "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+      },
+      {
+        "result": "unlicensed_transition",
+        "reasons": [
+          "passage_dependence_does_not_establish_finished_book_sequence"
+        ],
+        "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+      }
+    ],
+    "actual_frontage_inventory_transfer": {
+      "result": "unlicensed_transition",
+      "reasons": [
+        "changed_inventory_requires_transfer_warrant"
       ],
       "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
     },
@@ -9976,7 +12233,10 @@
     },
     "dependency_graph": "acyclic; source-change review reach computed without automatic historical retraction",
     "foundational_sections_complete_as_routes": true,
-    "eastern_section_complete_as_routes": true
+    "eastern_section_complete_as_routes": true,
+    "gospel_and_twelve_sections_complete_as_routes": true,
+    "exact_computation_routes": 33,
+    "computation_pointer_validation": "all declared JSON pointers resolve; producer, output and frozen input identities retained"
   },
   "register_occurrences": [
     {
@@ -10279,7 +12539,14 @@
         "TM-51",
         "TM-52",
         "TM-54",
-        "TM-58"
+        "TM-58",
+        "TM-63",
+        "TM-65",
+        "TM-66",
+        "TM-67",
+        "TM-68",
+        "TM-70",
+        "TM-71"
       ],
       "review_reaches": [
         "TM-01",
@@ -10325,7 +12592,17 @@
         "TM-54",
         "TM-55",
         "TM-56",
-        "TM-58"
+        "TM-58",
+        "TM-61",
+        "TM-62",
+        "TM-63",
+        "TM-64",
+        "TM-65",
+        "TM-66",
+        "TM-67",
+        "TM-68",
+        "TM-70",
+        "TM-71"
       ]
     },
     "cpi": {
@@ -10409,7 +12686,15 @@
         "TM-42",
         "TM-45",
         "TM-46",
-        "TM-48"
+        "TM-48",
+        "TM-61",
+        "TM-62",
+        "TM-63",
+        "TM-64",
+        "TM-65",
+        "TM-66",
+        "TM-70",
+        "TM-71"
       ]
     },
     "notebook": {
@@ -10497,7 +12782,10 @@
         "TM-54",
         "TM-55",
         "TM-56",
-        "TM-58"
+        "TM-58",
+        "TM-68",
+        "TM-70",
+        "TM-71"
       ]
     },
     "ancestors": {
@@ -10522,7 +12810,16 @@
         "TM-54",
         "TM-55",
         "TM-56",
-        "TM-58"
+        "TM-58",
+        "TM-61",
+        "TM-62",
+        "TM-63",
+        "TM-64",
+        "TM-65",
+        "TM-66",
+        "TM-68",
+        "TM-70",
+        "TM-71"
       ]
     },
     "philo-heres": {
@@ -10531,7 +12828,8 @@
         "TM-35",
         "TM-36",
         "TM-37",
-        "TM-52"
+        "TM-52",
+        "TM-68"
       ],
       "review_reaches": [
         "TM-04",
@@ -10549,7 +12847,10 @@
         "TM-54",
         "TM-55",
         "TM-56",
-        "TM-58"
+        "TM-58",
+        "TM-68",
+        "TM-70",
+        "TM-71"
       ]
     },
     "philo-moses": {
@@ -10559,6 +12860,7 @@
     "macula": {
       "direct": [
         "TM-08",
+        "TM-09",
         "TM-20",
         "TM-21",
         "TM-25",
@@ -10575,13 +12877,21 @@
         "TM-50",
         "TM-51",
         "TM-55",
-        "TM-57"
+        "TM-57",
+        "TM-59",
+        "TM-61",
+        "TM-62",
+        "TM-64",
+        "TM-65",
+        "TM-69",
+        "TM-71"
       ],
       "review_reaches": [
         "TM-02",
         "TM-05",
         "TM-07",
         "TM-08",
+        "TM-09",
         "TM-11",
         "TM-17",
         "TM-20",
@@ -10607,7 +12917,20 @@
         "TM-55",
         "TM-56",
         "TM-57",
-        "TM-58"
+        "TM-58",
+        "TM-59",
+        "TM-60",
+        "TM-61",
+        "TM-62",
+        "TM-63",
+        "TM-64",
+        "TM-65",
+        "TM-66",
+        "TM-67",
+        "TM-68",
+        "TM-69",
+        "TM-70",
+        "TM-71"
       ]
     },
     "custody": {
@@ -10617,7 +12940,12 @@
         "TM-51",
         "TM-55",
         "TM-56",
-        "TM-58"
+        "TM-58",
+        "TM-61",
+        "TM-62",
+        "TM-65",
+        "TM-66",
+        "TM-68"
       ],
       "review_reaches": [
         "TM-08",
@@ -10628,7 +12956,16 @@
         "TM-54",
         "TM-55",
         "TM-56",
-        "TM-58"
+        "TM-58",
+        "TM-61",
+        "TM-62",
+        "TM-63",
+        "TM-64",
+        "TM-65",
+        "TM-66",
+        "TM-68",
+        "TM-70",
+        "TM-71"
       ]
     },
     "eusebius": {
@@ -10649,7 +12986,15 @@
         "TM-54",
         "TM-55",
         "TM-56",
-        "TM-58"
+        "TM-58",
+        "TM-61",
+        "TM-62",
+        "TM-63",
+        "TM-64",
+        "TM-65",
+        "TM-66",
+        "TM-68",
+        "TM-70"
       ]
     },
     "barnabas": {
@@ -10687,6 +13032,177 @@
       ],
       "review_reaches": [
         "TM-57"
+      ]
+    },
+    "lxx-numbers": {
+      "direct": [
+        "TM-62"
+      ],
+      "review_reaches": [
+        "TM-62"
+      ]
+    },
+    "lxx-ezekiel": {
+      "direct": [
+        "TM-70"
+      ],
+      "review_reaches": [
+        "TM-70"
+      ]
+    },
+    "irenaeus-harvey2": {
+      "direct": [
+        "TM-60",
+        "TM-67"
+      ],
+      "review_reaches": [
+        "TM-60",
+        "TM-67",
+        "TM-71"
+      ]
+    },
+    "matthew": {
+      "direct": [
+        "TM-69"
+      ],
+      "review_reaches": [
+        "TM-69",
+        "TM-71"
+      ]
+    },
+    "synoptic": {
+      "direct": [
+        "TM-09",
+        "TM-60",
+        "TM-61",
+        "TM-69"
+      ],
+      "review_reaches": [
+        "TM-09",
+        "TM-60",
+        "TM-61",
+        "TM-62",
+        "TM-63",
+        "TM-64",
+        "TM-66",
+        "TM-67",
+        "TM-69",
+        "TM-70",
+        "TM-71"
+      ]
+    },
+    "john": {
+      "direct": [
+        "TM-64"
+      ],
+      "review_reaches": [
+        "TM-63",
+        "TM-64",
+        "TM-66",
+        "TM-70"
+      ]
+    }
+  },
+  "computation_change_review_index": {
+    "primary-checks.json": {
+      "direct": [
+        "TM-04",
+        "TM-26",
+        "TM-35",
+        "TM-37",
+        "TM-40",
+        "TM-46"
+      ],
+      "review_reaches": [
+        "TM-04",
+        "TM-05",
+        "TM-07",
+        "TM-08",
+        "TM-17",
+        "TM-26",
+        "TM-30",
+        "TM-35",
+        "TM-36",
+        "TM-37",
+        "TM-40",
+        "TM-41",
+        "TM-42",
+        "TM-46",
+        "TM-52",
+        "TM-54",
+        "TM-55",
+        "TM-56",
+        "TM-58",
+        "TM-68",
+        "TM-70",
+        "TM-71"
+      ]
+    },
+    "east-checks.json": {
+      "direct": [
+        "TM-07",
+        "TM-08",
+        "TM-49",
+        "TM-52",
+        "TM-53",
+        "TM-55",
+        "TM-56",
+        "TM-57",
+        "TM-58"
+      ],
+      "review_reaches": [
+        "TM-07",
+        "TM-08",
+        "TM-42",
+        "TM-49",
+        "TM-51",
+        "TM-52",
+        "TM-53",
+        "TM-54",
+        "TM-55",
+        "TM-56",
+        "TM-57",
+        "TM-58",
+        "TM-61",
+        "TM-62",
+        "TM-63",
+        "TM-64",
+        "TM-65",
+        "TM-66",
+        "TM-68",
+        "TM-70",
+        "TM-71"
+      ]
+    },
+    "gospel-checks.json": {
+      "direct": [
+        "TM-09",
+        "TM-59",
+        "TM-60",
+        "TM-61",
+        "TM-62",
+        "TM-64",
+        "TM-65",
+        "TM-66",
+        "TM-68",
+        "TM-69",
+        "TM-70"
+      ],
+      "review_reaches": [
+        "TM-09",
+        "TM-59",
+        "TM-60",
+        "TM-61",
+        "TM-62",
+        "TM-63",
+        "TM-64",
+        "TM-65",
+        "TM-66",
+        "TM-67",
+        "TM-68",
+        "TM-69",
+        "TM-70",
+        "TM-71"
       ]
     }
   },

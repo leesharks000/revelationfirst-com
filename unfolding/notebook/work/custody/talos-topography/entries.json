@@ -342,22 +342,52 @@
     "target": "6.8",
     "title": "What the three pairings prove",
     "kind": "finite combinatorial fact plus literary interpretation",
-    "note": "Four distinct objects admit three perfect matchings. The builder enumerates them independently and checks the edition's list. That exhaustiveness is mathematical. The usefulness of birth/beginning, affiliation and cross-centre pairings rests on the cited literary relations in notes 21–24. Enumeration cannot add independent historical corroboration to those relations.",
+    "note": "Four distinct books admit exactly three perfect matchings. The formal output checks those three against the labelled pole and corner placements. The third pairing’s positive grounds include thirteen Martha tokens confined to Luke and John and four wiping-with-hair verses, while John 13:5 has the wiping verb without hair. Luke’s named Mary at 10:39 is not silently identified with the unnamed anointer in 7:37–38. Matthew’s large overlap with Mark is reported here as received; this build computes no near-whole percentage or dependence direction. #1830 §6 retains the strengths of textual-dependence arguments while distinguishing them from separately completed production. A finite complete pairing frame supplies comparison opportunities; it does not add independent evidence for its literary meanings.",
     "sources": [
       [
-        "vision",
-        "6.8.",
-        "pairing specification"
+        "macula",
+        "LUK 10:38!",
+        "Martha and household"
+      ],
+      [
+        "macula",
+        "LUK 10:39!",
+        "Mary her sister"
+      ],
+      [
+        "macula",
+        "JHN 11:1!",
+        "Martha and Mary at Bethany"
+      ],
+      [
+        "macula",
+        "LUK 7:38!",
+        "wiping feet with hair"
+      ],
+      [
+        "macula",
+        "JHN 11:2!",
+        "named anointer and hair"
+      ],
+      [
+        "macula",
+        "JHN 13:5!",
+        "wiping without hair"
+      ],
+      [
+        "synoptic",
+        "## 6. The arguments for separate books",
+        "textual relation and production claims"
       ],
       [
         "vision",
         "[^24]:",
-        "mathematical scope and literary loci"
+        "three matchings and received Mark overlap"
       ]
     ],
     "operation": "enumerate perfect matchings of four labelled works",
     "scope": "four objects; not intention, authorship or chronology",
-    "missing": "comparative literary tests of the particular pairings",
+    "missing": "compare the particular narrative-role distributions and directly inspect the source-critical overlap measure if a percentage is to be reported",
     "depends_on": [],
     "revises": [
       "6.9",
@@ -1924,6 +1954,571 @@
       "TM-52",
       "TM-56",
       "TM-07"
+    ],
+    "revises": []
+  },
+  {
+    "id": "TM-59",
+    "target": "6.1",
+    "title": "Four creatures, four winds, four-sided city: three scenes",
+    "kind": "paired primary, literary and formal route",
+    "note": "Revelation 4:6–7 gives the creatures around and in the midst of the throne; 7:1 gives angels at earth’s corners holding winds; 21:12–16 gives gates, foundations and a foursquare city. The primary panel retains those scene-qualified passages. Combining them into a Gospel frame is an operation on three distinct configurations, not a quotation of a single diagram. Their recurrence is one composition’s organization, not three independent reception witnesses.",
+    "sources": [
+      [
+        "macula",
+        "REV 4:6!",
+        "creatures and throne"
+      ],
+      [
+        "macula",
+        "REV 4:7!",
+        "four forms"
+      ],
+      [
+        "macula",
+        "REV 7:1!",
+        "corners and winds"
+      ],
+      [
+        "macula",
+        "REV 21:13!",
+        "three gates per side"
+      ],
+      [
+        "macula",
+        "REV 21:16!",
+        "foursquare city"
+      ]
+    ],
+    "operation": "compose scene-qualified relations while retaining their original roles",
+    "scope": "§§6–7; declared text edition, passage relations and named model operations",
+    "missing": "compare what the combined configurations explain beyond any separate completeness motif",
+    "depends_on": [],
+    "revises": []
+  },
+  {
+    "id": "TM-60",
+    "target": "6.2",
+    "title": "Irenaeus is a direct witness to a fourfold textual reading",
+    "kind": "paired primary, literary and formal route",
+    "note": "Harvey II’s retained text layer places the four regions, winds, columns and four-formed Gospel in the same argument, including the Greek fragment and Latin version. It continues with lion/John, calf/Luke, human/Matthew and eagle/Mark. This directly witnesses an ancient reading connecting Gospel form to the creatures. His preceding argument that Gospels cannot be more or fewer than four is a normative inference, not an independent census of all earlier Gospel production. The OCR interleaves author text, fragments and apparatus; those layers are retained rather than treated as one clean ancient inscription.",
+    "sources": [
+      [
+        "irenaeus-harvey2",
+        "11. Neque autem plura numero",
+        "normative four-only argument"
+      ],
+      [
+        "irenaeus-harvey2",
+        "mundi sunt in quo sumus, et quatuor principales spiritus",
+        "fourfold comparison"
+      ],
+      [
+        "irenaeus-harvey2",
+        "et continet omnia, ?declaratus hominibus, dedit nobis quadriforme",
+        "four-formed Gospel"
+      ],
+      [
+        "synoptic",
+        "2.2 **Irenaeus holds the whole configuration",
+        "relationship between architecture and production narrative"
+      ]
+    ],
+    "operation": "distinguish an attested ancient interpretation from the history it authenticates",
+    "scope": "§§6–7; declared text edition, passage relations and named model operations",
+    "missing": "collate the relevant printed scans and inspect the transmission of the Greek fragment if a diplomatic quotation is required",
+    "depends_on": [
+      "TM-59"
+    ],
+    "revises": []
+  },
+  {
+    "id": "TM-61",
+    "target": "6.3",
+    "title": "Two apostolic names and two companion names: affiliation before authorship",
+    "kind": "paired primary, literary and formal route",
+    "note": "Galatians 2:7–9 gives the nations/circumcision distinction and the pillars; Philemon 24 names Mark and Luke as fellow workers. Second Timothy 4:11 names both but uses a different service formulation. Matthew 10:3 and the Gospel lists locate Matthew and John among the twelve. These are internal name and role relations. Matching a Gospel title to one of those named figures is an attribution edge, not authenticated by its spelling. The proposed fronts can be investigated as a literary arrangement without assuming those titles identify the historical producers.",
+    "sources": [
+      [
+        "macula",
+        "GAL 2:7!",
+        "declared division"
+      ],
+      [
+        "macula",
+        "GAL 2:9!",
+        "pillars and right hand"
+      ],
+      [
+        "macula",
+        "PHM 1:24!",
+        "fellow workers"
+      ],
+      [
+        "macula",
+        "2TI 4:11!",
+        "different service wording"
+      ],
+      [
+        "macula",
+        "MAT 10:3!",
+        "Matthew in apostolic list"
+      ],
+      [
+        "custody",
+        "| 5.17d |",
+        "affiliation argument and non-independent agreement"
+      ],
+      [
+        "synoptic",
+        "## 2. Where the premise comes from",
+        "titles and biographies as distinct grounds"
+      ],
+      [
+        "macula",
+        "MAT 10:2!",
+        "John in the named twelve"
+      ]
+    ],
+    "operation": "type person-name, role, title and producer identity separately",
+    "scope": "§§6–7; declared text edition, passage relations and named model operations",
+    "missing": "inspect title transmission and attribution arguments before using them as independent evidence about makers",
+    "depends_on": [
+      "TM-48",
+      "TM-51"
+    ],
+    "revises": []
+  },
+  {
+    "id": "TM-62",
+    "target": "6.4",
+    "title": "The complete compass is located; west is a further assignment",
+    "kind": "paired primary, literary and formal route",
+    "note": "The complete-NT lemma census finds all four directions together only at Luke 13:29 and Revelation 21:13. Matthew 2:1 supplies the magi from the east; Revelation 5:5 the lion of Judah; Numbers 2:3 the Judah/east link. The retained Numbers transcription also has an anomalous south phrase and a split word; the reader exposes that source defect for collation. The earlier custody §5.17f says Matthew never names south, contradicted by the queen of the south at Matthew 12:42. This correction leaves the vision’s narrower whole-compass claim intact. Holding the whole compass does not by itself select the west pole; the affiliation case supplies another premise.",
+    "sources": [
+      [
+        "macula",
+        "LUK 13:29!",
+        "whole compass"
+      ],
+      [
+        "macula",
+        "REV 21:13!",
+        "city compass"
+      ],
+      [
+        "macula",
+        "MAT 2:1!",
+        "magi from east"
+      ],
+      [
+        "macula",
+        "REV 5:5!",
+        "Judah lion"
+      ],
+      [
+        "lxx-numbers",
+        "Ἀριθμοί 2:3\t",
+        "Judah standard with transcription anomaly visible"
+      ],
+      [
+        "macula",
+        "MAT 12:42!",
+        "counterexample to earlier notebook negative"
+      ],
+      [
+        "custody",
+        "| 5.17f |",
+        "earlier orientation argument"
+      ]
+    ],
+    "operation": "combine a verified lexical distribution with an explicitly additional orientation rule",
+    "scope": "§§6–7; declared text edition, passage relations and named model operations",
+    "missing": "collate Numbers 2:3 and compare rival pole assignments using the same textual constraints",
+    "depends_on": [
+      "TM-61"
+    ],
+    "revises": []
+  },
+  {
+    "id": "TM-63",
+    "target": "6.5",
+    "title": "Two realizations can preserve the books and change their relations",
+    "kind": "paired primary, literary and formal route",
+    "note": "The two coordinate sets at §6.9 give reproducible realizations of the same labelled books. A valid realization of the stated placements is one kind of truth; literary aptness and historical production are separate claims. The figure exposes the relations retained and changed, so the two layouts can be compared without treating one as an unnoticed forty-five-degree rotation of the other.",
+    "sources": [
+      [
+        "vision",
+        "6.6.",
+        "pole specification"
+      ],
+      [
+        "vision",
+        "6.7.",
+        "corner specification"
+      ],
+      [
+        "vision",
+        "6.9.",
+        "claimed change of relation"
+      ]
+    ],
+    "operation": "construct two labelled layouts and state their invariants",
+    "scope": "§§6–7; declared text edition, passage relations and named model operations",
+    "missing": "specify which literary predictions should remain invariant and which should change across the layouts",
+    "depends_on": [
+      "TM-64",
+      "TM-65"
+    ],
+    "revises": []
+  },
+  {
+    "id": "TM-64",
+    "target": "6.6",
+    "title": "The pole pairing has scene-level grounds and internal differences",
+    "kind": "paired primary, literary and formal route",
+    "note": "The census confirms πιστικός only at Mark 14:3 and John 12:3 and the denarii/three-hundred co-occurrence only at Mark 14:5 and John 12:5. John reverses the price word order. The comparative reading preserves anointing, price objection, poor and burial while changing unnamed woman/Mary, head/feet and objectors/Judas. The beginnings and birth/genealogy forms are separately located. Mark’s cross-front name and John’s Cephas/dispersion are also retained. #1833 IV.5 itself classifies the nard/price material as Synoptic-required, not generable from a generic Revelation perfume word. These are substantive relations; the assignment to opposite poles remains an additional rule.",
+    "sources": [
+      [
+        "macula",
+        "MRK 14:3!",
+        "nard scene"
+      ],
+      [
+        "macula",
+        "JHN 12:3!",
+        "nard, Mary and feet"
+      ],
+      [
+        "macula",
+        "MRK 14:5!",
+        "price wording"
+      ],
+      [
+        "macula",
+        "JHN 12:5!",
+        "reversed price wording"
+      ],
+      [
+        "macula",
+        "MRK 1:1!",
+        "one beginning"
+      ],
+      [
+        "macula",
+        "JHN 1:1!",
+        "the other beginning"
+      ],
+      [
+        "macula",
+        "1PE 5:13!",
+        "Mark on eastern front"
+      ],
+      [
+        "macula",
+        "JHN 7:35!",
+        "dispersion"
+      ],
+      [
+        "john",
+        "### IV.5. John 11–12.",
+        "anointing, classification and residue"
+      ]
+    ],
+    "operation": "compare retained roles and changed bearers, not only shared lemmas",
+    "scope": "§§6–7; declared text edition, passage relations and named model operations",
+    "missing": "compare direct uptake, common written source and shared tradition at the full scene and distribution level",
+    "depends_on": [
+      "TM-61"
+    ],
+    "revises": []
+  },
+  {
+    "id": "TM-65",
+    "target": "6.7",
+    "title": "Frontages belong to a specified order and must keep its counter-cases",
+    "kind": "paired primary, literary and formal route",
+    "note": "The present upper east is James, Peter, John grouped by name. Earlier E1’s upper three was James, 1 Peter, 2 Peter: a different inventory. Custody §5.19w expressly says the Gospel sort does not hold for the name-grouped east; John leans to John, Barnabas’s Epistle to Matthew, Jude remains open. The west also retains a weak Ephesus/Luke tie and a Thessalonica/Luke counter-case in the lower three. Note 23 already says the current frontages are given, not tested. The three-gates relation motivates the proposed frontage rule; no transfer of a successful sort from a different order is licensed.",
+    "sources": [
+      [
+        "macula",
+        "REV 21:13!",
+        "three gates per side"
+      ],
+      [
+        "custody",
+        "| 5.19c |",
+        "upper west with weak Ephesus"
+      ],
+      [
+        "custody",
+        "| 5.19d |",
+        "lower west with Thessalonica counter-case"
+      ],
+      [
+        "custody",
+        "| 5.19w |",
+        "name-grouped east fails the Gospel sort"
+      ],
+      [
+        "vision",
+        "[^23]:",
+        "declared untested standing"
+      ]
+    ],
+    "operation": "bind every result to its inventory, grouping, order and admission rule",
+    "scope": "§§6–7; declared text edition, passage relations and named model operations",
+    "missing": "test the current frontages under predeclared relational criteria and retain conflicting leans",
+    "depends_on": [
+      "TM-45",
+      "TM-51"
+    ],
+    "revises": []
+  },
+  {
+    "id": "TM-66",
+    "target": "6.9",
+    "title": "The opposition matching changes: relocation, not rigid rotation",
+    "kind": "paired primary, literary and formal route",
+    "note": "Keep book identities fixed. At the poles Matthew/Luke and Mark/John are antipodal. At the corners Luke/John and Matthew/Mark are antipodal. A rigid rotation preserves antipodal pairs, so none realizes this transformation; reflection and uniform rescaling preserve them too. The selectable figure follows each matching through the change. Mark north/John south is one displayed choice, not a recovered assignment, and swapping those poles does not change this opposition result. Wheels can therefore name relational transforms here; the proved operation is not a physical rotation or a historical compositional process.",
+    "sources": [
+      [
+        "vision",
+        "6.6.",
+        "input placement"
+      ],
+      [
+        "vision",
+        "6.7.",
+        "output placement"
+      ],
+      [
+        "vision",
+        "[^24]:",
+        "opposition invariant and mathematical scope"
+      ],
+      [
+        "custody",
+        "| 5.19ah |",
+        "north/south allocation left open"
+      ]
+    ],
+    "operation": "compare the opposition relation on labelled coordinate sets",
+    "scope": "§§6–7; declared text edition, passage relations and named model operations",
+    "missing": "test whether the changed relation predicts transformations among the actual passages rather than only a usable picture",
+    "depends_on": [
+      "TM-64",
+      "TM-65",
+      "TM-09"
+    ],
+    "revises": []
+  },
+  {
+    "id": "TM-67",
+    "target": "6.10",
+    "title": "The creature assignment remains an open variable",
+    "kind": "paired primary, literary and formal route",
+    "note": "Irenaeus’s fourfold argument is a reception witness with its own assignments. The proposed book explicitly leaves creature/Gospel identity open. No later received creature order is silently imported into the coordinates or the lexical comparisons. The Jerome alternative in note 20 remains reported there, not directly inspected in this tranche. An unresolved creature assignment affects that edge; it need not erase independently supported Gospel/Gospel or Gospel/letter relations.",
+    "sources": [
+      [
+        "vision",
+        "6.10.",
+        "explicitly unassigned"
+      ],
+      [
+        "irenaeus-harvey2",
+        "Et Evangelia igitur",
+        "Irenaeus’s Gospel/creature argument"
+      ],
+      [
+        "vision",
+        "[^20]:",
+        "received alternative still indirectly reported"
+      ]
+    ],
+    "operation": "keep reception assignments and current unassigned variables separate",
+    "scope": "§§6–7; declared text edition, passage relations and named model operations",
+    "missing": "inspect rival creature assignments and determine whether they discriminate current placements",
+    "depends_on": [
+      "TM-60"
+    ],
+    "revises": []
+  },
+  {
+    "id": "TM-68",
+    "target": "7.1",
+    "title": "Twelve is derived from two six-plus-one fronts",
+    "kind": "paired primary, literary and formal route",
+    "note": "Two fronts, each with six lateral positions and one shaft, yield twelve lateral positions and two shafts. The geometry output records all inputs and all three totals, including fourteen positions overall. The custody row records the arithmetic before specific apostolic foundation names are assigned; this is a recorded developmental step, not a sealed prediction made before the wider reading. The count includes vacant positions and is not twelve recovered named works. Any historical force of the twelve depends on the two-front and six-plus-one premises and cannot count again as an independent witness to them.",
+    "sources": [
+      [
+        "philo-heres",
+        "Quis_rerum_divinarum_heres_sit 216\t",
+        "six-and-one shape"
+      ],
+      [
+        "vision",
+        "3.8.",
+        "two-front reading"
+      ],
+      [
+        "custody",
+        "| 5.19aj |",
+        "recorded derivation and open names"
+      ],
+      [
+        "vision",
+        "5.4.",
+        "current vacancies"
+      ]
+    ],
+    "operation": "derive the count and retain dependency on its architectural premises",
+    "scope": "§§6–7; declared text edition, passage relations and named model operations",
+    "missing": "compare independently constrained twelvefold distributions and candidate identities",
+    "depends_on": [
+      "TM-41",
+      "TM-52"
+    ],
+    "revises": []
+  },
+  {
+    "id": "TM-69",
+    "target": "7.2",
+    "title": "Written names, unlisted names and different lists",
+    "kind": "paired primary, literary and formal route",
+    "note": "Revelation 21:12–14 assigns tribal names to gates and apostolic names to foundations; 7:5–8 lists the tribes. The foundation verse does not enumerate its twelve personal names. The selected Nestle edition has Thaddaeus in Matthew 10:3 and Mark 3:18, Judas of James in Luke 6:16 and Acts 1:13. This verifies a difference in list wording; proposed double names or identity harmonizations require their own argument and are not ruled out by that difference alone. Reading the unenumerated names as open headings is the outline argument, not a textual statement that the names were unwritten anywhere.",
+    "sources": [
+      [
+        "macula",
+        "REV 21:12!",
+        "gates and tribe names"
+      ],
+      [
+        "macula",
+        "REV 21:14!",
+        "foundations and apostle names"
+      ],
+      [
+        "macula",
+        "REV 7:5!",
+        "tribal list begins"
+      ],
+      [
+        "macula",
+        "MAT 10:3!",
+        "Thaddaeus"
+      ],
+      [
+        "macula",
+        "MRK 3:18!",
+        "Thaddaeus"
+      ],
+      [
+        "macula",
+        "LUK 6:16!",
+        "Judas of James"
+      ],
+      [
+        "synoptic",
+        "3.4 **Complementary parts of one source.**",
+        "complementary allocation and its open test"
+      ],
+      [
+        "matthew",
+        "E.4. The rock",
+        "foundation configuration transformed into a named figure"
+      ]
+    ],
+    "operation": "distinguish a text’s enumeration from its reference to names and from later identity resolutions",
+    "scope": "§§6–7; declared text edition, passage relations and named model operations",
+    "missing": "compare outline, allusive completion and retrospective compression at these exact omissions and realizations",
+    "depends_on": [],
+    "revises": []
+  },
+  {
+    "id": "TM-70",
+    "target": "7.3",
+    "title": "Ezekiel’s wheel relation and the model’s nested operations",
+    "kind": "paired primary, literary and formal route",
+    "note": "The retained Swete text directly locates wheel in wheel at Ezekiel 1:16 and wheel in the midst of a wheel at 10:10. The one/two/twelve/four arrangement is this model’s synthesis, drawing on the independently routed centre, witnesses, front arithmetic and Gospel frame. It is not an explicit numerical formula quoted from Ezekiel. The pole/corner operator preserves the books while changing opposition; other proposed rotations require their own operators, constraints and textual consequences. No mechanical ancient reading procedure has been recovered merely by naming the nesting wheels.",
+    "sources": [
+      [
+        "lxx-ezekiel",
+        "Ἰεζεκιήλ 1:16\t",
+        "wheel in wheel"
+      ],
+      [
+        "lxx-ezekiel",
+        "Ἰεζεκιήλ 10:10\t",
+        "wheel in the midst"
+      ],
+      [
+        "vision",
+        "7.3.",
+        "declared nested architecture"
+      ],
+      [
+        "vision",
+        "6.9.",
+        "one specified relational transform"
+      ]
+    ],
+    "operation": "declare each nested object and each operation rather than applying a generic rotation metaphor",
+    "scope": "§§6–7; declared text edition, passage relations and named model operations",
+    "missing": "specify further operators and test their predicted passage relations before expanding the geometry",
+    "depends_on": [
+      "TM-66",
+      "TM-68"
+    ],
+    "revises": []
+  },
+  {
+    "id": "TM-71",
+    "target": "7.4",
+    "title": "The book reading is a dependency graph, not an additional independent witness",
+    "kind": "paired primary, literary and formal route",
+    "note": "This paragraph summarizes assignments already argued: churches/letters, two witnesses/shafts, four creatures/Gospels. Revelation 1:20 explicitly says lampstands are churches; the literary reading adds how those churches organize letters and a corpus. Each resulting book role inherits its own evidentiary route and open steps. Foundations remain open. The universal phrase every position reports the assignments explored so far; it cannot by itself establish that every possible position has a demonstrated book occupant or turn repeated summaries into new support.",
+    "sources": [
+      [
+        "macula",
+        "REV 1:20!",
+        "explicit lampstand/church identification"
+      ],
+      [
+        "vision",
+        "3.8.",
+        "two fronts"
+      ],
+      [
+        "vision",
+        "4.4.",
+        "western shaft"
+      ],
+      [
+        "vision",
+        "5.5.",
+        "eastern shaft"
+      ],
+      [
+        "vision",
+        "6.2.",
+        "ancient Gospel/creature reading"
+      ],
+      [
+        "vision",
+        "7.2.",
+        "foundation names still open"
+      ]
+    ],
+    "operation": "compose already inspected routes without inflating their independence",
+    "scope": "§§6–7; declared text edition, passage relations and named model operations",
+    "missing": "complete the position inventory and retain competing functions and candidate occupants",
+    "depends_on": [
+      "TM-05",
+      "TM-46",
+      "TM-08",
+      "TM-60",
+      "TM-69"
     ],
     "revises": []
   }

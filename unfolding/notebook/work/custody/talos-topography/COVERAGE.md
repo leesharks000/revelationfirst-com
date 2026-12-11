@@ -19,8 +19,8 @@
     "table": 1,
     "note": 49
   },
-  "reviewed_commentary_targets": 58,
-  "blocks_with_specific_routes": 65,
+  "reviewed_commentary_targets": 71,
+  "blocks_with_specific_routes": 82,
   "remaining_numbered_targets": [
     "0.1",
     "0.2",
@@ -51,19 +51,6 @@
     "13.1",
     "13.2",
     "13.4",
-    "6.1",
-    "6.10",
-    "6.2",
-    "6.3",
-    "6.4",
-    "6.5",
-    "6.6",
-    "6.7",
-    "6.9",
-    "7.1",
-    "7.2",
-    "7.3",
-    "7.4",
     "8.1",
     "8.2",
     "8.3",
@@ -149,12 +136,25 @@
 | TM-56 | 5.9 | paired textual and architectural route |
 | TM-57 | 5.10 | paired textual and architectural route |
 | TM-58 | 5.12 | paired textual and architectural route |
+| TM-59 | 6.1 | paired primary, literary and formal route |
+| TM-60 | 6.2 | paired primary, literary and formal route |
+| TM-61 | 6.3 | paired primary, literary and formal route |
+| TM-62 | 6.4 | paired primary, literary and formal route |
+| TM-63 | 6.5 | paired primary, literary and formal route |
+| TM-64 | 6.6 | paired primary, literary and formal route |
+| TM-65 | 6.7 | paired primary, literary and formal route |
+| TM-66 | 6.9 | paired primary, literary and formal route |
+| TM-67 | 6.10 | paired primary, literary and formal route |
+| TM-68 | 7.1 | paired primary, literary and formal route |
+| TM-69 | 7.2 | paired primary, literary and formal route |
+| TM-70 | 7.3 | paired primary, literary and formal route |
+| TM-71 | 7.4 | paired primary, literary and formal route |
 
 ## Mechanical checks
 
 ```json
 {
-  "source_hashes": 26,
+  "source_hashes": 32,
   "block_partition": "all nonblank lines in the declared body scope, exactly once",
   "gospel_matchings": [
     [
@@ -200,7 +200,7 @@
     "RA-CAL-01": 2,
     "RA-CTL-01": 2
   },
-  "paired_accounts_required_and_present": 58,
+  "paired_accounts_required_and_present": 71,
   "inferential_rule_checks": {
     "kind": "synthetic rule checks, not historical experiments",
     "fixtures": [
@@ -400,6 +400,68 @@
         "label_exchange_checks": 4
       },
       {
+        "fixture": "labelled_geometry_historical_intent",
+        "input": {
+          "ground_kind": "labelled_geometry",
+          "conclusion_kind": "historical_intent"
+        },
+        "output": {
+          "result": "unlicensed_transition",
+          "reasons": [
+            "construction_to_intent_bridge_missing"
+          ],
+          "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+        },
+        "label_exchange_checks": 4
+      },
+      {
+        "fixture": "derived_count_independent_support_for_premises",
+        "input": {
+          "ground_kind": "derived_count",
+          "conclusion_kind": "independent_support_for_premises"
+        },
+        "output": {
+          "result": "unlicensed_transition",
+          "reasons": [
+            "derived_consequence_is_not_an_independent_witness"
+          ],
+          "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+        },
+        "label_exchange_checks": 4
+      },
+      {
+        "fixture": "textual_dependence_separate_completed_production",
+        "input": {
+          "ground_kind": "textual_dependence",
+          "conclusion_kind": "separate_completed_production"
+        },
+        "output": {
+          "result": "unlicensed_transition",
+          "reasons": [
+            "passage_dependence_does_not_establish_finished_book_sequence"
+          ],
+          "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+        },
+        "label_exchange_checks": 4
+      },
+      {
+        "fixture": "inventory_transfer",
+        "input": {
+          "ground_kind": "inventory_specific_result",
+          "conclusion_kind": "inventory_specific_result",
+          "input_inventory": "E1-seven-documents",
+          "output_inventory": "name-grouped-east"
+        },
+        "output": {
+          "result": "unlicensed_transition",
+          "reasons": [
+            "changed_inventory_requires_transfer_warrant"
+          ],
+          "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+        },
+        "label_exchange_checks": 4
+      },
+      {
         "fixture": "replication",
         "input": {
           "ground_kind": "reported_measurement",
@@ -499,13 +561,263 @@
         "label_exchange_checks": 4
       }
     ],
-    "label_exchange_checks": 76,
+    "label_exchange_checks": 92,
     "no_rule_finding_means": "no listed error found; not historical truth or complete warrant"
   },
   "actual_seven_input_reuse_edge": {
     "result": "unlicensed_transition",
     "reasons": [
       "reused_input_is_not_independent_replication"
+    ],
+    "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+  },
+  "gospel_checks": {
+    "nard_occurrences": 2,
+    "martha_occurrences": 13,
+    "wiping_with_hair_verses": [
+      "LUK 7:38",
+      "LUK 7:44",
+      "JHN 11:2",
+      "JHN 12:3"
+    ],
+    "complete_compass_verses": [
+      "LUK 13:29",
+      "REV 21:13"
+    ],
+    "price_word_order": {
+      "MRK 14:5": [
+        "δηναριον",
+        "τριακοσιοι"
+      ],
+      "JHN 12:5": [
+        "τριακοσιοι",
+        "δηναριον"
+      ]
+    },
+    "geometry": {
+      "kind": "finite construction on declared book-labelled coordinates",
+      "coordinates": {
+        "poles": {
+          "Matthew": [
+            1,
+            0
+          ],
+          "Luke": [
+            -1,
+            0
+          ],
+          "Mark": [
+            0,
+            1
+          ],
+          "John": [
+            0,
+            -1
+          ]
+        },
+        "corners": {
+          "Matthew": [
+            1,
+            1
+          ],
+          "Luke": [
+            -1,
+            1
+          ],
+          "Mark": [
+            -1,
+            -1
+          ],
+          "John": [
+            1,
+            -1
+          ]
+        }
+      },
+      "pairings": {
+        "births-beginnings": {
+          "label": "Births and beginnings",
+          "pairs": [
+            [
+              "Matthew",
+              "Luke"
+            ],
+            [
+              "Mark",
+              "John"
+            ]
+          ]
+        },
+        "affiliations": {
+          "label": "Affiliations",
+          "pairs": [
+            [
+              "Luke",
+              "Mark"
+            ],
+            [
+              "Matthew",
+              "John"
+            ]
+          ]
+        },
+        "third": {
+          "label": "Third pairing",
+          "pairs": [
+            [
+              "Luke",
+              "John"
+            ],
+            [
+              "Matthew",
+              "Mark"
+            ]
+          ]
+        }
+      },
+      "perfect_matchings": 3,
+      "opposite_pairs": {
+        "poles": [
+          [
+            "Matthew",
+            "Luke"
+          ],
+          [
+            "Mark",
+            "John"
+          ]
+        ],
+        "corners": [
+          [
+            "Matthew",
+            "Mark"
+          ],
+          [
+            "Luke",
+            "John"
+          ]
+        ]
+      },
+      "pair_relation_changes": [
+        {
+          "pairing": "births-beginnings",
+          "books": [
+            "Matthew",
+            "Luke"
+          ],
+          "poles": "opposite",
+          "corners": "neighbour"
+        },
+        {
+          "pairing": "births-beginnings",
+          "books": [
+            "Mark",
+            "John"
+          ],
+          "poles": "opposite",
+          "corners": "neighbour"
+        },
+        {
+          "pairing": "affiliations",
+          "books": [
+            "Luke",
+            "Mark"
+          ],
+          "poles": "neighbour",
+          "corners": "neighbour"
+        },
+        {
+          "pairing": "affiliations",
+          "books": [
+            "Matthew",
+            "John"
+          ],
+          "poles": "neighbour",
+          "corners": "neighbour"
+        },
+        {
+          "pairing": "third",
+          "books": [
+            "Luke",
+            "John"
+          ],
+          "poles": "neighbour",
+          "corners": "opposite"
+        },
+        {
+          "pairing": "third",
+          "books": [
+            "Matthew",
+            "Mark"
+          ],
+          "poles": "neighbour",
+          "corners": "opposite"
+        }
+      ],
+      "rigid_rotation_possible_with_book_identities_fixed": false,
+      "proof": "A rigid rotation preserves antipodal pairs. These labelled layouts have different antipodal pairs. Reflections and uniform rescaling cannot remove that mismatch either.",
+      "orientation_assumption": "Mark north and John south is one displayed choice. Swapping them does not change the poles opposition matching; no unique ancient north/south assignment is recovered.",
+      "two_front_count": {
+        "fronts": 2,
+        "lateral_per_front": 6,
+        "shafts_per_front": 1,
+        "lateral_total": 12,
+        "shaft_total": 2,
+        "positions_total": 14
+      },
+      "count_scope": "Twelve lateral positions follow conditionally from two six-plus-one fronts; an occupied-name inventory and apostolic identities are different questions.",
+      "historical_bearing": "The construction verifies the specified relocation and count, not original design, Gospel dependence, maker number or historical direction."
+    },
+    "review_findings": [
+      {
+        "target": "custody §5.17f, used by §6.4",
+        "finding": "The earlier notebook says Matthew never names north or south. Matthew 12:42 names the queen of the south. The narrower complete-compass claim in the deposited vision survives; the earlier negative statement does not."
+      },
+      {
+        "target": "note 22",
+        "finding": "The two verses share the price and its lemmas, but the word order is reversed: Mark has denarii/three hundred, John three hundred/denarii. An exact contiguous-string claim would have different coverage."
+      },
+      {
+        "target": "Numbers 2:3 source layer",
+        "finding": "The retained Swete transcription has both κατὰ νότον and κατ’ ἀνατολὰς, plus a split word. The east phrase is present, but a clean edition reading requires collation; the transcription is not silently emended."
+      },
+      {
+        "target": "§6.7 frontages",
+        "finding": "Received-letter threes and the current name-grouped eastern threes have different members. Earlier notebook rows retain failures to sort; these memberships cannot be transferred as a successful test of the current arrangement."
+      },
+      {
+        "target": "§7.1 twelve",
+        "finding": "The twelve counts lateral positions, including open positions. It is not a census of twelve recovered named books, nor independent evidence for the premises used to derive it."
+      }
+    ]
+  },
+  "declared_gospel_inferential_boundaries": [
+    {
+      "result": "unlicensed_transition",
+      "reasons": [
+        "construction_to_intent_bridge_missing"
+      ],
+      "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+    },
+    {
+      "result": "unlicensed_transition",
+      "reasons": [
+        "derived_consequence_is_not_an_independent_witness"
+      ],
+      "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+    },
+    {
+      "result": "unlicensed_transition",
+      "reasons": [
+        "passage_dependence_does_not_establish_finished_book_sequence"
+      ],
+      "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+    }
+  ],
+  "actual_frontage_inventory_transfer": {
+    "result": "unlicensed_transition",
+    "reasons": [
+      "changed_inventory_requires_transfer_warrant"
     ],
     "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
   },
@@ -753,7 +1065,10 @@
   },
   "dependency_graph": "acyclic; source-change review reach computed without automatic historical retraction",
   "foundational_sections_complete_as_routes": true,
-  "eastern_section_complete_as_routes": true
+  "eastern_section_complete_as_routes": true,
+  "gospel_and_twelve_sections_complete_as_routes": true,
+  "exact_computation_routes": 33,
+  "computation_pointer_validation": "all declared JSON pointers resolve; producer, output and frozen input identities retained"
 }
 ```
 

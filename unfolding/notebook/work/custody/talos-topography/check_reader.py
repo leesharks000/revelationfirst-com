@@ -1,6 +1,7 @@
 from pathlib import Path
 import json
 import argparse
+from urllib.parse import urlparse,unquote
 from playwright.sync_api import sync_playwright
 r=Path(__file__).resolve().parent
 args=argparse.ArgumentParser()
@@ -20,6 +21,9 @@ with sync_playwright() as p:
         page.goto((r/'output/reader.html').as_uri())
         assert page.locator('.card').count()==expected_cards
         assert page.locator('.comparison').count()==expected_cards
+        computation_links=page.locator('.computations a').evaluate_all('(xs)=>xs.map(x=>x.href)')
+        for href in computation_links:
+            assert Path(unquote(urlparse(href).path)).is_file(),href
         assert page.locator('.unit').count()==270
         assert page.evaluate('document.documentElement.scrollWidth')<=width
         page.locator('#find').fill('TM-12')
@@ -50,8 +54,23 @@ with sync_playwright() as p:
         page.locator('nav a[href="#v12-5-5"]').click()
         page.locator('#v12-5-5 details summary').click()
         assert 'HEB 10:29' in page.locator('#v12-5-5 details').inner_text()
+        page.locator('nav a[href="#v12-6-9"]').click()
+        figure=page.locator('#v12-6-9 .axis-explorer')
+        assert figure.locator('svg').count()==2
+        assert page.locator('#v12-6-9 .computations a[href="gospel-checks.json#/geometry"]').count()==1
+        assert figure.locator('.axis-pair:not(.hidden)').count()==2
+        for key in ['third','affiliations','births-beginnings']:
+            figure.locator(f'button[data-axis="{key}"]').click()
+            assert figure.locator(f'.axis-pair[data-pairing="{key}"]:not(.hidden)').count()==2
+            assert figure.locator('button[aria-pressed="true"]').count()==1
+        assert 'opposite at the poles; neighbours at the corners' in figure.locator('#axis-readout').inner_text()
+        assert page.evaluate('document.documentElement.scrollWidth')<=width
+        figure.screenshot(path=str(r/'output'/f'gospel-geometry-{width}.png'))
+        page.locator('nav a[href="#v12-7-1"]').click()
+        page.locator('#v12-7-1 details summary').click()
+        assert 'positions_total' in page.locator('#v12-7-1 details').inner_text()
         assert not errors,errors
-        results.append({'width':width,'height':height,'cards':expected_cards,'paired_accounts':expected_cards,'primary_details':'passed','east_inventory_table':'six scenarios; grouped Barnabas plus Philip leaves one open','east_primary_and_editorial_boundaries':'passed','search':'passed','internal_navigation':'passed','horizontal_overflow':False,'page_errors':errors})
+        results.append({'width':width,'height':height,'cards':expected_cards,'paired_accounts':expected_cards,'primary_details':'passed','east_inventory_table':'six scenarios; grouped Barnabas plus Philip leaves one open','east_primary_and_editorial_boundaries':'passed','gospel_geometry':'three selectable matchings in two layouts; active states and twelve-position details passed','computation_and_producer_links':len(computation_links),'search':'passed','internal_navigation':'passed','horizontal_overflow':False,'page_errors':errors})
         page.close()
     browser.close()
 (r/'output/reader-checks.json').write_text(json.dumps({'kind':'local Chromium desktop and emulated-phone checks; not live-site acceptance','results':results},indent=2)+'\n')

@@ -2,7 +2,7 @@
 
 ## Talos Morrow: grounds and operations for *The Unfinished Original*
 
-Working commentary and implementation proposal, v0.3. Prepared under Lee Sharks's direction. This is a proposed additional voice in the edition, not an independent historical witness or a deposited work. The subject edition is Alexanarch #1842, v1.2, pinned in `source-manifest.json`.
+Working commentary and implementation proposal, v0.4. Prepared under Lee Sharks's direction. This is a proposed additional voice in the edition, not an independent historical witness or a deposited work. The subject edition is Alexanarch #1842, v1.2, pinned in `source-manifest.json`.
 
 ### The commentary's task
 
@@ -97,7 +97,7 @@ For the custody claims, extend the record using #1802's audit: authority, alloca
 
 `reader.html` is a self-contained local reading surface. The full subject text has addressable blocks, original note links, and a route at each block. Forty-eight paragraphs have specifically reviewed paired commentary routes, including every numbered paragraph in §§1–4. All remaining blocks retain their declared notes and section navigation, explicitly labelled as not yet semantically audited. No block is silently counted as grounded merely because it has a link.
 
-`topography.json` carries the same edition blocks, precise source locators, typed routes, dependency links and scoped validation checks. `COVERAGE.md` reports address coverage separately from reviewed paragraph routes and clause-level grounding. `source-manifest.json` carries twenty-six pinned source files with Git blob identities, SHA-256 and reading scopes. `build.py` reproduces the outputs from those exact files. `fetch_sources.py` can retrieve those public pinned files before the build; the repository corpus texts are not republished as a new corpus bundle.
+`topography.json` carries the same edition blocks, precise source locators, typed routes, dependency links and scoped validation checks. `COVERAGE.md` reports address coverage separately from reviewed paragraph routes and clause-level grounding. `source-manifest.json` carries thirty-two pinned source files with Git blob identities, SHA-256 and reading scopes. `build.py` reproduces the outputs from those exact files. `fetch_sources.py` can retrieve those public pinned files before the build; the repository corpus texts are not republished as a new corpus bundle.
 
 The tests verify source identities; internal addresses and references; enumeration of the three Gospel pairings; consistency of the reported SEVEN-01 residual with its rounded matrix; preservation of repeated register IDs; required paired accounts; and label-invariance of declared inference rules. They do not rerun the historical experiments, re-collate ancient manuscripts or certify the architecture. The forty-eight cards are inspected routes, not a declaration that forty-eight whole paragraphs have been proved.
 
@@ -143,3 +143,13 @@ All numbered paragraphs in §5 now have paired routes. `EASTERN-REVIEW.md` gives
 Direct Eusebius, Tertullian, Barnabas, Polycarp and Muratorian routes replace indirect pointers where inspected. Printed editorial cross-references are distinguished from ancient citation, and native sectioning is retained. The historical conversion claim and the received claim of original completeness are separately exposed to their required warrants. Four additional inferential boundaries bring label-exchange checks to 76 over 19 fixtures.
 
 The 26 retained source identities, 58 paired routes and full §1–5 routing coverage are reproducible. Clause-level grounding and remaining primary witness work are still explicit. No historical experiment or live deployment is claimed.
+
+### v0.4: Gospels, twelve and wheels
+
+Every numbered paragraph of §§6–7 now has paired routes. `GOSPEL-REVIEW.md` distinguishes primary occurrence checks, authored narrative-role comparisons and formal placement results. `gospel_checks.py` reproduces these bounded checks; it explicitly disclaims an exhaustive relational mapping or direction test. `gospel_visual.py` renders the selectable pairing figure and its standalone SVG.
+
+With book identities held fixed, the pole-to-corner relocation changes the opposition matching. It therefore cannot be a rigid rotation. The twelve counts lateral positions under two six-plus-one premises, alongside two shafts, not twelve recovered book identities. A frontage result stays attached to the document/name grouping that produced it. Irenaeus supplies direct ancient fourfold interpretation without independently certifying each received production claim.
+
+The reader preserves the Matthew 12:42 counterexample to the notebook's earlier south-absence claim and the transcription anomaly at Numbers 2:3. The source book is unchanged. Thirty-two retained source identities and 71 paired routes are checked, with 92 rule-label exchanges. No historical experiment has been rerun.
+
+The 33 computation routes are first-class graph edges: each has a result artifact, resolving JSON pointer, result kind, producer hash, output hash and frozen input source identities. The reader links to the result and reproduction code. `computation_change_review_index` propagates review through declared dependencies, without converting a changed result into an automatic historical retraction. Artifact links are shipped beside the reader as well as at the draft root.

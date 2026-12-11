@@ -1,0 +1,654 @@
+{
+  "kind": "native-location checks and explicitly assumed grouping arithmetic; no historical mapping scored",
+  "son_of_God": {
+    "query": "three adjacent normalized lemmas: υἱός, ὁ, θεός; full Hebrews and Revelation",
+    "hits": {
+      "HEB": [
+        {
+          "ref": "HEB 4:14",
+          "text": "Ἔχοντες οὖν ἀρχιερέα μέγαν διεληλυθότα τοὺς οὐρανούς,Ἰησοῦν τὸν Υἱὸν τοῦ Θεοῦ,κρατῶμεν τῆς ὁμολογίας.",
+          "physical_line_start": 116523,
+          "physical_line_end": 116537
+        },
+        {
+          "ref": "HEB 6:6",
+          "text": "καὶ παραπεσόντας,πάλιν ἀνακαινίζειν εἰς μετάνοιαν,ἀνασταυροῦντας ἑαυτοῖς τὸν Υἱὸν τοῦ Θεοῦ καὶ παραδειγματίζοντας.",
+          "physical_line_start": 116870,
+          "physical_line_end": 116883
+        },
+        {
+          "ref": "HEB 7:3",
+          "text": "ἀπάτωρ,ἀμήτωρ,ἀγενεαλόγητος,μήτε ἀρχὴν ἡμερῶν μήτε ζωῆς τέλος ἔχων,ἀφωμοιωμένος δὲ τῷ Υἱῷ τοῦ Θεοῦ,μένει ἱερεὺς εἰς τὸ διηνεκές.",
+          "physical_line_start": 117147,
+          "physical_line_end": 117167
+        },
+        {
+          "ref": "HEB 10:29",
+          "text": "πόσῳ δοκεῖτε χείρονος ἀξιωθήσεται τιμωρίας ὁ τὸν Υἱὸν τοῦ Θεοῦ καταπατήσας καὶ τὸ αἷμα τῆς διαθήκης κοινὸν ἡγησάμενος ἐν ᾧ ἡγιάσθη,καὶ τὸ Πνεῦμα τῆς χάριτος ἐνυβρίσας.",
+          "physical_line_start": 118736,
+          "physical_line_end": 118762
+        }
+      ],
+      "REV": [
+        {
+          "ref": "REV 2:18",
+          "text": "Καὶ τῷ ἀγγέλῳ τῆς ἐν Θυατείροις ἐκκλησίας γράψον Τάδε λέγει ὁ Υἱὸς τοῦ Θεοῦ,ὁ ἔχων τοὺς ὀφθαλμοὺς αὐτοῦ ὡς φλόγα πυρός,καὶ οἱ πόδες αὐτοῦ ὅμοιοι χαλκολιβάνῳ",
+          "physical_line_start": 128810,
+          "physical_line_end": 128837
+        }
+      ]
+    }
+  },
+  "verses": {
+    "GAL 2:9": {
+      "ref": "GAL 2:9",
+      "text": "καὶ γνόντες τὴν χάριν τὴν δοθεῖσάν μοι,Ἰάκωβος καὶ Κηφᾶς καὶ Ἰωάνης,οἱ δοκοῦντες στῦλοι εἶναι,δεξιὰς ἔδωκαν ἐμοὶ καὶ Βαρνάβα κοινωνίας,ἵνα ἡμεῖς εἰς τὰ ἔθνη,αὐτοὶ δὲ εἰς τὴν περιτομήν·",
+      "physical_line_start": 101955,
+      "physical_line_end": 101986
+    },
+    "JUD 1:1": {
+      "ref": "JUD 1:1",
+      "text": "Ἰούδας Ἰησοῦ Χριστοῦ δοῦλος,ἀδελφὸς δὲ Ἰακώβου,τοῖς ἐν Θεῷ Πατρὶ ἠγαπημένοις καὶ Ἰησοῦ Χριστῷ τετηρημένοις κλητοῖς.",
+      "physical_line_start": 127492,
+      "physical_line_end": 127508
+    },
+    "HEB 1:1": {
+      "ref": "HEB 1:1",
+      "text": "Πολυμερῶς καὶ πολυτρόπως πάλαι ὁ Θεὸς λαλήσας τοῖς πατράσιν ἐν τοῖς προφήταις",
+      "physical_line_start": 115424,
+      "physical_line_end": 115435
+    },
+    "HEB 1:2": {
+      "ref": "HEB 1:2",
+      "text": "ἐπ’ἐσχάτου τῶν ἡμερῶν τούτων ἐλάλησεν ἡμῖν ἐν Υἱῷ,ὃν ἔθηκεν κληρονόμον πάντων,δι’οὗ καὶ ἐποίησεν τοὺς αἰῶνας·",
+      "physical_line_start": 115436,
+      "physical_line_end": 115454
+    },
+    "HEB 1:3": {
+      "ref": "HEB 1:3",
+      "text": "ὃς ὢν ἀπαύγασμα τῆς δόξης καὶ χαρακτὴρ τῆς ὑποστάσεως αὐτοῦ,φέρων τε τὰ πάντα τῷ ῥήματι τῆς δυνάμεως αὐτοῦ,καθαρισμὸν τῶν ἁμαρτιῶν ποιησάμενος ἐκάθισεν ἐν δεξιᾷ τῆς Μεγαλωσύνης ἐν ὑψηλοῖς,",
+      "physical_line_start": 115455,
+      "physical_line_end": 115484
+    },
+    "HEB 1:5": {
+      "ref": "HEB 1:5",
+      "text": "Τίνι γὰρ εἶπέν ποτε τῶν ἀγγέλων Υἱός μου εἶ σύ,ἐγὼ σήμερον γεγέννηκά σε;καὶ πάλιν Ἐγὼ ἔσομαι αὐτῷ εἰς Πατέρα,καὶ αὐτὸς ἔσται μοι εἰς Υἱόν;",
+      "physical_line_start": 115496,
+      "physical_line_end": 115522
+    },
+    "HEB 2:12": {
+      "ref": "HEB 2:12",
+      "text": "λέγων Ἀπαγγελῶ τὸ ὄνομά σου τοῖς ἀδελφοῖς μου,ἐν μέσῳ ἐκκλησίας ὑμνήσω σε·",
+      "physical_line_start": 115877,
+      "physical_line_end": 115889
+    },
+    "HEB 4:12": {
+      "ref": "HEB 4:12",
+      "text": "Ζῶν γὰρ ὁ λόγος τοῦ Θεοῦ καὶ ἐνεργὴς καὶ τομώτερος ὑπὲρ πᾶσαν μάχαιραν δίστομον καὶ διϊκνούμενος ἄχρι μερισμοῦ ψυχῆς καὶ πνεύματος,ἁρμῶν τε καὶ μυελῶν,καὶ κριτικὸς ἐνθυμήσεων καὶ ἐννοιῶν καρδίας·",
+      "physical_line_start": 116472,
+      "physical_line_end": 116502
+    },
+    "HEB 4:13": {
+      "ref": "HEB 4:13",
+      "text": "καὶ οὐκ ἔστιν κτίσις ἀφανὴς ἐνώπιον αὐτοῦ,πάντα δὲ γυμνὰ καὶ τετραχηλισμένα τοῖς ὀφθαλμοῖς αὐτοῦ,πρὸς ὃν ἡμῖν ὁ λόγος.",
+      "physical_line_start": 116503,
+      "physical_line_end": 116522
+    },
+    "HEB 6:4": {
+      "ref": "HEB 6:4",
+      "text": "Ἀδύνατον γὰρ τοὺς ἅπαξ φωτισθέντας γευσαμένους τε τῆς δωρεᾶς τῆς ἐπουρανίου καὶ μετόχους γενηθέντας Πνεύματος Ἁγίου",
+      "physical_line_start": 116845,
+      "physical_line_end": 116860
+    },
+    "HEB 6:5": {
+      "ref": "HEB 6:5",
+      "text": "καὶ καλὸν γευσαμένους Θεοῦ ῥῆμα δυνάμεις τε μέλλοντος αἰῶνος,",
+      "physical_line_start": 116861,
+      "physical_line_end": 116869
+    },
+    "HEB 6:6": {
+      "ref": "HEB 6:6",
+      "text": "καὶ παραπεσόντας,πάλιν ἀνακαινίζειν εἰς μετάνοιαν,ἀνασταυροῦντας ἑαυτοῖς τὸν Υἱὸν τοῦ Θεοῦ καὶ παραδειγματίζοντας.",
+      "physical_line_start": 116870,
+      "physical_line_end": 116883
+    },
+    "HEB 9:2": {
+      "ref": "HEB 9:2",
+      "text": "σκηνὴ γὰρ κατεσκευάσθη ἡ πρώτη,ἐν ᾗ ἥ τε λυχνία καὶ ἡ τράπεζα καὶ ἡ πρόθεσις τῶν ἄρτων,ἥτις λέγεται Ἅγια·",
+      "physical_line_start": 117844,
+      "physical_line_end": 117864
+    },
+    "HEB 10:1": {
+      "ref": "HEB 10:1",
+      "text": "Σκιὰν γὰρ ἔχων ὁ νόμος τῶν μελλόντων ἀγαθῶν,οὐκ αὐτὴν τὴν εἰκόνα τῶν πραγμάτων,κατ’ἐνιαυτὸν ταῖς αὐταῖς θυσίαις ἃς προσφέρουσιν εἰς τὸ διηνεκὲς οὐδέποτε δύναται τοὺς προσερχομένους τελειῶσαι·",
+      "physical_line_start": 118345,
+      "physical_line_end": 118373
+    },
+    "HEB 12:17": {
+      "ref": "HEB 12:17",
+      "text": "ἴστε γὰρ ὅτι καὶ μετέπειτα θέλων κληρονομῆσαι τὴν εὐλογίαν ἀπεδοκιμάσθη,μετανοίας γὰρ τόπον οὐχ εὗρεν,καίπερ μετὰ δακρύων ἐκζητήσας αὐτήν.",
+      "physical_line_start": 119806,
+      "physical_line_end": 119825
+    },
+    "HEB 13:22": {
+      "ref": "HEB 13:22",
+      "text": "Παρακαλῶ δὲ ὑμᾶς,ἀδελφοί,ἀνέχεσθε τοῦ λόγου τῆς παρακλήσεως·καὶ γὰρ διὰ βραχέων ἐπέστειλα ὑμῖν.",
+      "physical_line_start": 120331,
+      "physical_line_end": 120345
+    },
+    "HEB 13:23": {
+      "ref": "HEB 13:23",
+      "text": "Γινώσκετε τὸν ἀδελφὸν ἡμῶν Τιμόθεον ἀπολελυμένον,μεθ’οὗ ἐὰν τάχειον ἔρχηται ὄψομαι ὑμᾶς.",
+      "physical_line_start": 120346,
+      "physical_line_end": 120358
+    },
+    "HEB 13:24": {
+      "ref": "HEB 13:24",
+      "text": "Ἀσπάσασθε πάντας τοὺς ἡγουμένους ὑμῶν καὶ πάντας τοὺς ἁγίους.Ἀσπάζονται ὑμᾶς οἱ ἀπὸ τῆς Ἰταλίας.",
+      "physical_line_start": 120359,
+      "physical_line_end": 120373
+    },
+    "HEB 13:25": {
+      "ref": "HEB 13:25",
+      "text": "Ἠ χάρις μετὰ πάντων ὑμῶν.",
+      "physical_line_start": 120374,
+      "physical_line_end": 120378
+    },
+    "REV 2:18": {
+      "ref": "REV 2:18",
+      "text": "Καὶ τῷ ἀγγέλῳ τῆς ἐν Θυατείροις ἐκκλησίας γράψον Τάδε λέγει ὁ Υἱὸς τοῦ Θεοῦ,ὁ ἔχων τοὺς ὀφθαλμοὺς αὐτοῦ ὡς φλόγα πυρός,καὶ οἱ πόδες αὐτοῦ ὅμοιοι χαλκολιβάνῳ",
+      "physical_line_start": 128810,
+      "physical_line_end": 128837
+    },
+    "REV 2:21": {
+      "ref": "REV 2:21",
+      "text": "καὶ ἔδωκα αὐτῇ χρόνον ἵνα μετανοήσῃ,καὶ οὐ θέλει μετανοῆσαι ἐκ τῆς πορνείας αὐτῆς.",
+      "physical_line_start": 128888,
+      "physical_line_end": 128901
+    },
+    "REV 2:22": {
+      "ref": "REV 2:22",
+      "text": "ἰδοὺ βάλλω αὐτὴν εἰς κλίνην,καὶ τοὺς μοιχεύοντας μετ’αὐτῆς εἰς θλῖψιν μεγάλην,ἐὰν μὴ μετανοήσουσιν ἐκ τῶν ἔργων αὐτῆς·",
+      "physical_line_start": 128902,
+      "physical_line_end": 128921
+    },
+    "REV 2:23": {
+      "ref": "REV 2:23",
+      "text": "καὶ τὰ τέκνα αὐτῆς ἀποκτενῶ ἐν θανάτῳ·καὶ γνώσονται πᾶσαι αἱ ἐκκλησίαι ὅτι ἐγώ εἰμι ὁ ἐραυνῶν νεφροὺς καὶ καρδίας,καὶ δώσω ὑμῖν ἑκάστῳ κατὰ τὰ ἔργα ὑμῶν.",
+      "physical_line_start": 128922,
+      "physical_line_end": 128949
+    },
+    "REV 2:26": {
+      "ref": "REV 2:26",
+      "text": "Καὶ ὁ νικῶν καὶ ὁ τηρῶν ἄχρι τέλους τὰ ἔργα μου,δώσω αὐτῷ ἐξουσίαν ἐπὶ τῶν ἐθνῶν,",
+      "physical_line_start": 128987,
+      "physical_line_end": 129003
+    },
+    "REV 2:27": {
+      "ref": "REV 2:27",
+      "text": "καὶ ποιμανεῖ αὐτοὺς ἐν ῥάβδῳ σιδηρᾷ,ὡς τὰ σκεύη τὰ κεραμικὰ συντρίβεται,",
+      "physical_line_start": 129004,
+      "physical_line_end": 129015
+    },
+    "1JN 1:1": {
+      "ref": "1JN 1:1",
+      "text": "Ὃ ἦν ἀπ’ἀρχῆς,ὃ ἀκηκόαμεν,ὃ ἑωράκαμεν τοῖς ὀφθαλμοῖς ἡμῶν,ὃ ἐθεασάμεθα καὶ αἱ χεῖρες ἡμῶν ἐψηλάφησαν,περὶ τοῦ Λόγου τῆς ζωῆς,—",
+      "physical_line_start": 124892,
+      "physical_line_end": 124914
+    },
+    "2JN 1:1": {
+      "ref": "2JN 1:1",
+      "text": "Ὁ πρεσβύτερος ἐκλεκτῇ κυρίᾳ καὶ τοῖς τέκνοις αὐτῆς,οὓς ἐγὼ ἀγαπῶ ἐν ἀληθείᾳ,καὶ οὐκ ἐγὼ μόνος ἀλλὰ καὶ πάντες οἱ ἐγνωκότες τὴν ἀλήθειαν,",
+      "physical_line_start": 127028,
+      "physical_line_end": 127051
+    },
+    "3JN 1:1": {
+      "ref": "3JN 1:1",
+      "text": "Ὁ πρεσβύτερος Γαΐῳ τῷ ἀγαπητῷ,ὃν ἐγὼ ἀγαπῶ ἐν ἀληθείᾳ.",
+      "physical_line_start": 127273,
+      "physical_line_end": 127282
+    },
+    "3JN 1:9": {
+      "ref": "3JN 1:9",
+      "text": "Ἔγραψά τι τῇ ἐκκλησίᾳ·ἀλλ’ὁ φιλοπρωτεύων αὐτῶν Διοτρεφὴς οὐκ ἐπιδέχεται ἡμᾶς.",
+      "physical_line_start": 127372,
+      "physical_line_end": 127383
+    },
+    "JUD 1:3": {
+      "ref": "JUD 1:3",
+      "text": "Ἀγαπητοί,πᾶσαν σπουδὴν ποιούμενος γράφειν ὑμῖν περὶ τῆς κοινῆς ἡμῶν σωτηρίας,ἀνάγκην ἔσχον γράψαι ὑμῖν παρακαλῶν ἐπαγωνίζεσθαι τῇ ἅπαξ παραδοθείσῃ τοῖς ἁγίοις πίστει.",
+      "physical_line_start": 127516,
+      "physical_line_end": 127538
+    },
+    "1CO 5:9": {
+      "ref": "1CO 5:9",
+      "text": "Ἔγραψα ὑμῖν ἐν τῇ ἐπιστολῇ μὴ συναναμίγνυσθαι πόρνοις,",
+      "physical_line_start": 91782,
+      "physical_line_end": 91789
+    },
+    "COL 4:16": {
+      "ref": "COL 4:16",
+      "text": "καὶ ὅταν ἀναγνωσθῇ παρ’ὑμῖν ἡ ἐπιστολή,ποιήσατε ἵνα καὶ ἐν τῇ Λαοδικέων ἐκκλησίᾳ ἀναγνωσθῇ,καὶ τὴν ἐκ Λαοδικίας ἵνα καὶ ὑμεῖς ἀναγνῶτε.",
+      "physical_line_start": 109261,
+      "physical_line_end": 109283
+    },
+    "2PE 3:1": {
+      "ref": "2PE 3:1",
+      "text": "Ταύτην ἤδη,ἀγαπητοί,δευτέραν ὑμῖν γράφω ἐπιστολήν,ἐν αἷς διεγείρω ὑμῶν ἐν ὑπομνήσει τὴν εἰλικρινῆ διάνοιαν,",
+      "physical_line_start": 124552,
+      "physical_line_end": 124567
+    },
+    "ACT 21:8": {
+      "ref": "ACT 21:8",
+      "text": "τῇ δὲ ἐπαύριον ἐξελθόντες ἤλθομεν εἰς Καισαρίαν,καὶ εἰσελθόντες εἰς τὸν οἶκον Φιλίππου τοῦ εὐαγγελιστοῦ ὄντος ἐκ τῶν ἑπτὰ ἐμείναμεν παρ’αὐτῷ.",
+      "physical_line_start": 78247,
+      "physical_line_end": 78268
+    },
+    "ACT 21:9": {
+      "ref": "ACT 21:9",
+      "text": "τούτῳ δὲ ἦσαν θυγατέρες τέσσαρες παρθένοι προφητεύουσαι.",
+      "physical_line_start": 78269,
+      "physical_line_end": 78275
+    }
+  },
+  "east_inventory_scenarios": [
+    {
+      "name": "received seven documents",
+      "documents": 7,
+      "occupied_branches": 4,
+      "vacancies_if_seven": 3,
+      "groups": {
+        "James": [
+          "James"
+        ],
+        "Peter": [
+          "1 Peter",
+          "2 Peter"
+        ],
+        "John": [
+          "1 John",
+          "2 John",
+          "3 John"
+        ],
+        "Jude": [
+          "Jude"
+        ]
+      },
+      "premise": "Seven branch positions are stipulated from the architecture, not inferred by this count."
+    },
+    {
+      "name": "four names plus unnamed Hebrews",
+      "documents": 8,
+      "occupied_branches": 5,
+      "vacancies_if_seven": 2,
+      "groups": {
+        "James": [
+          "James"
+        ],
+        "Peter": [
+          "1 Peter",
+          "2 Peter"
+        ],
+        "John": [
+          "1 John",
+          "2 John",
+          "3 John"
+        ],
+        "Jude": [
+          "Jude"
+        ],
+        "unnamed shaft": [
+          "Hebrews"
+        ]
+      },
+      "premise": "Seven branch positions are stipulated from the architecture, not inferred by this count."
+    },
+    {
+      "name": "add Epistle of Barnabas, distinct from Hebrews",
+      "documents": 9,
+      "occupied_branches": 6,
+      "vacancies_if_seven": 1,
+      "groups": {
+        "James": [
+          "James"
+        ],
+        "Peter": [
+          "1 Peter",
+          "2 Peter"
+        ],
+        "John": [
+          "1 John",
+          "2 John",
+          "3 John"
+        ],
+        "Jude": [
+          "Jude"
+        ],
+        "unnamed shaft": [
+          "Hebrews"
+        ],
+        "Barnabas": [
+          "Epistle of Barnabas"
+        ]
+      },
+      "premise": "Seven branch positions are stipulated from the architecture, not inferred by this count."
+    },
+    {
+      "name": "add Philip and distinct Barnabas",
+      "documents": 10,
+      "occupied_branches": 7,
+      "vacancies_if_seven": 0,
+      "groups": {
+        "James": [
+          "James"
+        ],
+        "Peter": [
+          "1 Peter",
+          "2 Peter"
+        ],
+        "John": [
+          "1 John",
+          "2 John",
+          "3 John"
+        ],
+        "Jude": [
+          "Jude"
+        ],
+        "unnamed shaft": [
+          "Hebrews"
+        ],
+        "Philip": [
+          "Gospel of Philip"
+        ],
+        "Barnabas": [
+          "Epistle of Barnabas"
+        ]
+      },
+      "premise": "Seven branch positions are stipulated from the architecture, not inferred by this count."
+    },
+    {
+      "name": "Hebrews/Barnabas grouped by Tertullian attribution",
+      "documents": 9,
+      "occupied_branches": 5,
+      "vacancies_if_seven": 2,
+      "groups": {
+        "James": [
+          "James"
+        ],
+        "Peter": [
+          "1 Peter",
+          "2 Peter"
+        ],
+        "John": [
+          "1 John",
+          "2 John",
+          "3 John"
+        ],
+        "Jude": [
+          "Jude"
+        ],
+        "Barnabas": [
+          "Hebrews",
+          "Epistle of Barnabas"
+        ]
+      },
+      "premise": "Seven branch positions are stipulated from the architecture, not inferred by this count."
+    },
+    {
+      "name": "grouped Hebrews/Barnabas plus Philip",
+      "documents": 10,
+      "occupied_branches": 6,
+      "vacancies_if_seven": 1,
+      "groups": {
+        "James": [
+          "James"
+        ],
+        "Peter": [
+          "1 Peter",
+          "2 Peter"
+        ],
+        "John": [
+          "1 John",
+          "2 John",
+          "3 John"
+        ],
+        "Jude": [
+          "Jude"
+        ],
+        "Barnabas": [
+          "Hebrews",
+          "Epistle of Barnabas"
+        ],
+        "Philip": [
+          "Gospel of Philip"
+        ]
+      },
+      "premise": "Seven branch positions are stipulated from the architecture, not inferred by this count."
+    }
+  ],
+  "native_eusebius": {
+    "HE 2.23.24": [
+      {
+        "line": 701,
+        "text": "τινὲς δὲ αὐτόν καὶ “τὸν Ἀλβῖνον ὑπαντιάζουσιν ἀπὸ τῆς Ἀλεξανδρείας “ ὁδοιποροῦντα, καὶ διδάσκουσιν ὡς οὐκ ἐξὸν ἢν Ἀνάνῳ “χωρὶς τῆς αὐτοῦ γνώμης καθίσαι συνέδριον. “ Ἀλβῖνος δὲ πεισθεὶς τοῖς λεγομένοις γράφει με “ ὀργῆς τῷ Ἀνάνῳ, λήψεσθαι παρ’ αὐτοῦ δίκας ἄπει “λῶν. λῶν. καὶ ὁ βασιλεὺς δὲ Ἀγρίππας διὰ τοῦτο τ’ “ ἀρχιερωσύνην ἀφελόμενος αὐτοῦ ἄρξαντος μῆνα ‘τρεῖς , Ἰησοῦν τὸν τοῦ Δαμμαίου κατἐστησεν.’’ τὸ αὐτὰ καὶ τὰ κατὰ Ἰάκωβον, οὗ ἡ πρώτη τῶν ὀνομαζομένων καθολικῶν ἐπιστολῶν εἶναι λέγεται."
+      }
+    ],
+    "HE 2.23.25": [
+      {
+        "line": 703,
+        "text": "ἰστέον δὲ ὡς νοθεύεται μὲν , οὐ πολλοὶ γοῦν τῶν παλαιῶν αὐτῆς ἐμνημόνουσαν , ὡς οὐδὲ τῆς λεγομένης Ἰούδα μιᾶς καὶ αὐτῆς οὔσης τῶν ἑπτὰ λεγομένων καθολικῷ ὅμως δ’ ἴσμεν καὶ ταύτας μετὰ τῶν λοιπῶν ἐν πλείσταις δεδημοσιευμένας ἐκκλησίαις."
+      }
+    ],
+    "HE 3.25.2": [
+      {
+        "line": 1064,
+        "text": "μετὰ δὲ ταύτην τὰς Παύλου καταλεκτέον ἐπιστολὰς, αἷς ἐξῆς τὴν φερομένην Ἰωάννου προτέραν καὶ ὁμοίως τὴν Πέτρου κυρωτέον ἐπιστολήν. ἐπὶ τούτοις τακτέον, εἴ γε φανείη, τὴν Ἀποκάλυψιν Ἰωάννου, περὶ ἧς τὰ δόξαντα κατὰ καιρὸν ἐκθησόμεθα."
+      }
+    ],
+    "HE 3.25.3": [
+      {
+        "line": 1066,
+        "text": "καὶ ταῦτα μὲν ἐν ὁμολογουμένοις. τῶν δ᾿ ἀντιλεγομένων, γνωρίμων δ᾿ οὖν ὅμως τοῖς πολλοῖς, ἡ λεγομένη Ἰακώβου φέρεται καὶ ἡ Ἰούδα, ἥ τε Πέτρου δευτέρα ἐπιστολὴ, καὶ ἡ ὀνομαζομένη δευτέρα καὶ τρίτη Ἰωάννου, εἴτε τοῦ εὐαγγελιστοῦ τυγχάνουσαι, εἴτε καὶ ἑτέρου ὁμωνύμου ἐκείνῳ."
+      }
+    ],
+    "HE 3.25.4": [
+      {
+        "line": 1068,
+        "text": "ἐν τοῖς νόθοις κατατετάχθω καὶ τῶν Παύλου πράξεων ἡ γραφὴ, ὅ τε λεγόμενος Ποιμὴν, καὶ ἡ Ἀποκάλυψις Πέτρου, καὶ πρὸς τούτοις ἡ φερομένη Βαρνάβα ἐπιστολὴ, καὶ τῶν ἀποστόλων αἱ λεγόμεναι διδαχαί· ἔτι τε, ὡς ἔφην, ἡ Ἰωάννου Ἀποκάλυψις, εἰ φανείη, ἥν τινες, ὡς ἔφην, ἀθετοῦσιν, ἕτεροι δὲ ἐγκρίνουσι τοῖς ὁμολογουμένοις."
+      }
+    ],
+    "HE 3.31.2": [
+      {
+        "line": 1128,
+        "text": "τοῦ δὲ Ἰωάννου τὰ μὲν τοῦ χρόνου ἤδη πως εἴρηται, τὸ δέ γε τοῦ σκηνώματος αὐτοῦ χωρίον ἐξ ἐπιστολῆς Πολυκράτους (τῆς δ’ ἐν Ἐφέσῳ παροικίας ἐπίσκοπος οὗτος ἦν) ἐπιδείκνυται, ἣν Οὐίκτορι ‘Ρωμαίων ἐπισκόπῳ γράφων ὁμοῦ τε αὐτοῦ καὶ Φιλίππου μνημονεύει τοῦ ἀποστόλου τῶν τε 2 Clemens Strom. 3, 6. p. 535. 11 Ibid. 7, 11, p. 869. 24 δεδήλωται] 2, 25. 26 Πολυκράτους] Conf. 5, 24. τούτου θυγατέρων ὧδέ πως “καὶ γὰρ καὶ κατὰ τὴν “Ἀσίαν μεγάλα στοιχεῖα κεκοίμηται, ἅτινα ἀναστή- “σεται τῇ ἐσχάτῃ ἡμέρᾳ τῆς παρουσίας τοῦ κυρίου, “ἐν ᾖ ἔρχεται μετὰ δόξης ἐξ οὐρανοῦ, καὶ ἀναζητήσει “πάντας τοὺς ἁγίους, Φίλιππον τὸν τῶν δώδεκα ἀποστόλων, ὃς κεκοίμηται ἐν Ἱεραπόλει, καὶ δύο θυγατέρες αὐτοῦ γεγηρακυῖαι παρθένοι, καὶ ἡ ἑτέρα ‘αὐτοῦ θυγάτηρ ἐν ἁγίῳ πνεύματι πολιτευσαμένη, ἣ ἐν Ἐφέσω ἀναπαύεται,"
+      }
+    ],
+    "HE 3.31.3": [
+      {
+        "line": 1130,
+        "text": "ἔτι δὲ καὶ Ἰωάννης ὁ ἐπὶ τὸ ‘στῆθος τοῦ κυρίου ἀναπεσὼν, ὃς ἐγενήθη ἱερεὺς τὸ πέταλον πεφορηκὼς καὶ μάρτυς καὶ διδάσκαλος· οὑ- “τος ἐν Ἐφέσω κεκοίμηται.” ταῦτα καὶ περὶ τῆς τῶνδε τελευτῆς."
+      }
+    ],
+    "HE 3.31.4": [
+      {
+        "line": 1132,
+        "text": "καὶ ἐν τῷ Γαΐου δὲ, οὑ μικρῷ πρόσθεν ἐμνήσθημεν, διαλόγῳ Πρόκλος, πρὸς ὃν ἐποιεῖτο τὴν ζήτησιν, περὶ τῆς Φιλίππου καὶ τῶν θυγατέρων αὐτοῦ τελευτῆς συνᾴδων τοῖς ἐκτεθεῖσιν οὕτω φησίν μετὰ τοῦτον δὲ προφήτιδες τέσσαρες αἱ Φιλίππου γεγένηνται ἐν Ἱεραπόλει τῇ κατὰ τὴν Ἀσέαν· ὁ τά- “φος αὐτῶν έστιν ἐκεῖ καὶ ὁ τοῦ πατρὸς αὐτῶν. ”"
+      }
+    ],
+    "HE 6.14.1": [
+      {
+        "line": 2390,
+        "text": "Ἐν δὲ ταῖς Ὑποτυπώσεσι, ξυνελόντα εἰπεῖν, πάσης τῆς ἐνδιαθήκου γραφῆς ἐπιτετμημένας πεποίηται διηγήσεις, μηδὲ τὰς ἀντιλεγομένας παρελθὼν, τὴν Ἰούδα λέγω καὶ τὰς λοιπὰς καθολικὰς ἐπιστολὰς, τήν τε Βαρνάβα καὶ τὴν Πέτρου λεγομένην ἀποκάλυψιν."
+      }
+    ],
+    "HE 6.14.2": [
+      {
+        "line": 2392,
+        "text": "καὶ τὴν πρὸς Ἑβραίους δὲ ἐπιστολὴν Παύλου μὲν εἶναί φησι, γεγράφθαι δὲ Ἑβραίοις Ἑβραικῇ φωνῇ, Λουκᾶν δὲ φιλοτίμως αὐτὴν μεθερμηνεύσαντα ἐκδοῦναι τοῖς Ἕλλησιν, ὅθεν τὸν αὐτὸν χρῶτα εὑρίσκεσθαι κατὰ τὴν ἑρμηνείαν ταύτης τε τῆς ἐπιστολῆς καὶ τῶν Πραξέων·"
+      }
+    ],
+    "HE 6.14.3": [
+      {
+        "line": 2394,
+        "text": "μὴ προγεγράφθαι δὲ τὸ “Παῦλος ἀπόστολος”, εἰκότως· Ἑβραίοις γὰρ, φησὶν, ἐπιστέλλων, πρόληψιν εἰληφόσι κατ’ αὐτοῦ καὶ ὑποπτεύουσιν αὐτὸν, συνετῶς πάνυ οὐκ ἐν ἀρχῇ ἀπέτρεψεν αὐτοὺς τὸ ὄνομα θείς"
+      }
+    ],
+    "HE 6.25.11": [
+      {
+        "line": 2531,
+        "text": "ἔτι πρὸς τούτοις περὶ τῆς πρὸς Ἑβραίους ἐπιστολῆς ἐν ταῖς εἰς αὐτὴν ὁμιλίαις ταῦτα διαλαμβάνει “ὅτι ὁ χαρακτὴρ τῆς λέξεως τῆς πρὸς Ἑβραίους ἐπι- “γεγραμμένης ἐπιστολῆς οὐκ ἔχει τὸ ἐν λόγῳ ἰδιω- “τικὸν τοῦ ἀποστόλου, ὁμολογήσαντος ἑαυτὸν ἰδιώτην ‘εἶναι τό λόγῳ, τουτέστι τῇ φράσει, ἀλλά ἐστιν ἡ “ἐπιστολὴ συνθέσει τῆς λέξεως Ἑλληνικωτέρα, πᾶς ὁ “ἐπιστάμενος κρίνειν φράσεων διαφορὰς ὁμολογήσαι “ ἄν."
+      }
+    ],
+    "HE 6.25.12": [
+      {
+        "line": 2533,
+        "text": "πάλιν τε αὖ ὅτι τὰ νοήματα τῆς ἐπιστολῆς “θαυμάσιά ἐστι, καὶ οὐ δεύτερα τῶν ἀποστολικῶν ὁμολογουμένων γραμμάτων, καὶ τοῦτο ἂν συμφήσαι “εἶναι ἀληθὲς πᾶς ὁ προσέχων τῇ ἀναγνώσει τῇ ἀπο- “ στολικῇ.”"
+      }
+    ],
+    "HE 6.25.13": [
+      {
+        "line": 2535,
+        "text": "τούτοις μεθ’ ἕτερα ἐπιφέρει λέγων ἐγὼ δὲ ἀποφαινόμενος εἴποιμ’ ἂν ὅτι τὰ μὲν νοήματα τοὐ ἀποστόλου ἐστὶν, ἡ δὲ φράσις καὶ ἡ σύν- 3 Matth. 16, 18. 8 loann. 21, 25. 10 Apoc. 10, 4. Origenes Comm. ed. Huet. vol. II p. 4.80 (V p. 301 Lomm.). 19 2 Cor, 11, 6. “θεσις ἀπομνημονεύσαντός τινος τὰ ἀποστολικὰ, “ὡσπερεὶ σχολιογραφήσαντός τινος τὰ εἰρημένα ὑπὸ “τοῦ διδασκάλου. εἴ τις οὖν ἐκκλησία ἔχει τὴν ἐπιστολὴν ὡς Παύλου, αὕτη εὐδοκιμείτω καὶ “ἐπὶ τούτῳ οὐ γὰρ εἰκῆ οἱ ἀρχαῖοι ἄνδρες ὡς Παύ- “λου αὐτὴν παραδεδώκασι."
+      }
+    ],
+    "HE 6.25.14": [
+      {
+        "line": 2537,
+        "text": "τίς δὲ ὁ γράψας “ἐπιστολὴν, τὸ μὲν ἀληθὲς θεὸς οἶδεν, ἡ δὲ εἰς ἡμᾶς “φθάσασα ἱστορία ὑπό τινων μὲν λεγόντων ὅτι Κλή- “μὴς ὁ γενόμενος ἐπίσκοπος Ῥωμαίων ἔγραψε τὴν ἐπι- “στολὴν, ὑπό τινων δὲ ὅτι Λουκᾶς ὁ γράψας τὸ εὐαγ- “γέλιον καὶ τὰς πράξεις.” ἀλλὰ ταῦτα μὲν ὧδε ἐχέτω."
+      }
+    ]
+  },
+  "other_native_loci": [
+    {
+      "source_id": "barnabas",
+      "needle": "ὁ καινὸς νόμος",
+      "matches": [
+        {
+          "line": 31,
+          "text": "ταῦτα οὖν κατήργησεν, ἵνα ὁ καινὸς νόμος τοῦ κυρίου ἡμῶν Ἰησοῦ Χριστοῦ, ἄνευ ζυγοῦ ἀνάγκης ὤν, μὴ ἀνθρωποποίητον ἔχῃ τὴν προσφοράν."
+        }
+      ]
+    },
+    {
+      "source_id": "barnabas",
+      "needle": "τὸν ποδήρη ἔχοντα",
+      "matches": [
+        {
+          "line": 168,
+          "text": "τί οὖν τοῦτό ἐστιν; Lev. 18, 8 προσέχετε: Τὸν μὲν ἕνα ἐπὶ τὸ θυσιαστήριον, τὸν δὲ ἕνα ἐπικατάρατον, καὶ ὅτι τὸν ἐπικατάρατον ἐστεφανωμένον; ἐπειδὴ ὄψονται αὐτὸν τότε τῇ Rev. 1, 7. 13 ἠμέρᾳ τὸν ποδήρη ἔχοντα τὸν κόκκινον περὶ τὴν σάρκα καὶ ἐροῦσιν: Οὐχ οὗτός ἐστιν, ὅν ποτε ἡμεῖς ἐσταυρώσαμεν ἐξουθενήσαντες καὶ κατακεντήσαντες καὶ ἐμπτύσαντες; e)couqenh/samen e)mptu/santes(??) ἀληθῶς οὗτος ἦν, ὁ τότε λέγων ἑαυτὸν υἱὸν θεοῦ εἶναι."
+        }
+      ]
+    },
+    {
+      "source_id": "barnabas",
+      "needle": "Ἐπιστολὴ Βαρνάβα",
+      "matches": [
+        {
+          "line": 410,
+          "text": "διὸ μᾶλλον ἐσπούδασα γράψαι ἀφ̓ ὧν ἠδυνήθην. εἰς τὸ εὐφρᾶναι ὑμᾶς. σώζεσθε, ἀγάπης τέκνα καὶ εἰρήνης. ὁ κύριος τῆς δόξης καὶ πάσης χάριτος μετὰ τοῦ πνεύματος ὑμῶν. Ἐπιστολὴ Βαρνάβα"
+        }
+      ]
+    },
+    {
+      "source_id": "tertullian-pud",
+      "needle": "extat enim et Barnabae titulus ad Hebraeos",
+      "matches": [
+        {
+          "line": 41,
+          "text": "Disciplina igitur apostolorum proprie quidem instruit ac determinat principaliter sanctitatis omnis erga templum dei antistitem et ubique de ecclesia eradicantem omne sacrilegium inpudicitiae sine ulla restitutionis mentione. uolo tamen ex redundantia alicuius etiam comitis apostolorum testimonium superducere, idoneum confirmandi de proximo iure disciplinam magistrorum. extat enim et Barnabae titulus ad Hebraeos, a deo satis auctorati uiri, ut quem Paulus iuxta se constituerit in abstinentiae tenore: aut ego solus et Barnabas non habemus operandi potestatem? et utique receptior apud ecclesias epistola Barnabae illo apocrypho Pastore moechorum. monens itaque discipulos omissis omnibus initiis ad perfectionem magis tendere nec rursus fundamenta paenitentiae iacere ab operibus mortuorum, impossibile est enim, inquit, eos qui semel inluminati sunt et donum caeleste gustauerunt et participauerunt spiritum sanctum et uerbum dei dulce gustauerunt, occidente iam aeuo cum exciderint, rursus reuocari in paenitentiam, refigentes cruci in semetipsos filium dei et dedecorantes. terra enim quae bibit saepius deuenientem in se humorem 4] 1 Ioh. 5, 17 sq. 19] 1 Cor. 9, 6. 24] Hebr. 6, 4 sqq. 9 orari Urs 11 instruit ac determinat Gel: instrumenta determinant B 12 circa quidam 13 antistitem Gel: sanctitatem et B, anxietatem et Hartelius et] ut Iun, ad Oehlerus eradicandum Oehlerus 14 impudicitiae Lat: pudicitiae B 15 redundanti Lat 17 a deo Seal: adeo B 18 auctorati Scal: auctoritati B, auctoritatis Urs 20 hoc operandi Pam 26 et participauerunt — 27 gustauerunt C, om. B 28 renouari Lat et peperit herbam aptam his propter quos et colitur, benedictionem dei consequitur; proferens autem spinas reproba et maledictioni proxima, cuius finis in exustionem. hoc qui ab apostolis didicit et cum apostolis docuit, numquam moecho et fornicatori secundam paenitentiam promissam ab apostolis norat. optime enim legem interpretabatur et figuras eius iam in ipsa ueritate seruabat. ad hanc denique speciem disciplinae de leproso cautum fuit: si autem uarietas effloruerit in cutem et totam cutem texerit a capite usque ad pedes per omnem conspectum, et sacerdos cum uiderit, emundabit eum, quoniam conuertit in album, mundus est. qua uero die uisus fuerit in eiusmodi color uiuus, inquinatus est. conuersum enim hominem de pristino carnis habitu in candorem fidei, quae uitium et macula aestimatur in saeculo, et totum nouatum mundum uoluit intellegi, qui iam non sit uarius, non sit de pristino et nouo aspersus. si uero post abolitionem in uetustatem aliquid ex illa reuixerit, rursum in carne eius quod emortuum delicto habebatur immundum iudicari nec expiari iam a sacerdote. ita moechia de pristino recidiua et unitatem noui coloris, a quo fuerat exclusa, commaculans immundabile est uitium. item de domo: si quae maculae et cauositates adnuntiatae in parietibus sacerdoti fuissent, priusquam introiret ad inspiciendam eam, iubet auferri de domo omnia, ita immunda non futura quae domus essent. dehinc introgressus sacerdos si inuenisset cauositates uiridicantes uel rubescentes, et aspectum earum humiliorem citra parietinam formam, exiret ad ianuam et secerneret domum illam septem diebus. dehinc die septima regressus si animaduertisset diffusum in parietibus tactum illum, imperaret 8] Leu. 13, 12 sqq. 22] ibid. 14, 36 sqq. 7 eius Gel: ei B seruabat Pam: seruabant B 11 quoniam Pam: quod B 16 uoluit C, om. B 17 abolitiem C . 19 emortuum Gel: emortuo B habebitur fort. 20 moechia Gel: moechiam B recidiua Gel: recidiuam B 28 parietinam Gel: parietem non B 31 exterminari C, extrahi B exterminari eos lapides, in quibus tactus leprae fuisset, et abici extra ciuitatem in locum immundum, et sumi alios lapides politos et solidos et reponi loco pristinorum et puluere alio inliniri domum. oportet enim, cum peruenitur ad summum sacerdotem patris Christum, de domo hominis nostri in tempore hebdomadis auferri omnia impedimenta prius, ut munda sit quae remanet domus, caro et anima, et ubi introierit eam sermo dei et inuenerit maculas ruboris et uiroris, extrahi statim et abici foras sensus mortiferos et cruentos (nam et Apocalypsis uiridi equo mortem, russeo autem proeliatorem imposuit), proque illis politos et in compaginem aptos et firmos substrui lapides, quales in Abrahae filios fiunt, ut ita homo habilis deo sit. quod si post recuperationem et reformationem rursus sacerdos animaduerterit in eadem domo de pristinis cauis aliquid et maculis, immundam eam pronuntiauit, et iussit deponi materias et lapides et omnem structuram eius et abici in locum immundum. hic erit homo caro atque anima, qui post baptisma et introitum sacerdotum reformatus denuo resumit scabra et maculas carnis, et abicitur extra ciuitatem in locum immundum, deditus scilicet satanae in carnis interitum, nec amplius reaedificatur in ecclesia post ruinam. sic et de famulae concubitu, quae homini esset reseruata, necdum redempta, necdum liberata. prospicietur, inquit illi, et non morietur, quia nondum est manumissa, cui seruabatur. nondum enim caro a Christo manumissa, cui seruabatur, impune contaminabatur, ita iam manumissa non habet ueniam."
+        }
+      ]
+    },
+    {
+      "source_id": "polycarp",
+      "needle": "ὃς καὶ ἀπὼν ὑμῖν ἔγραψεν ἐπιστολάς",
+      "matches": [
+        {
+          "line": 23,
+          "text": "οὔτε γὰρ ἐγὼ οὔτε ἄλλος ὅμοιος ἐμοὶ δύναται κατακολουθῆσαι τῇ σοφίᾳ τοῦ μακαρίου καὶ ἐνδόξου Παύλου, ὃς γενόμενος ἐν ὑμῖν κατὰ πρόσωπον τῶν τότε ἀνθρώπων ἐδίδαξεν ἀκριβῶς καὶ βεβαίως τὸν περὶ ἀληθείας λόγον, ὃς καὶ ἀπὼν ὑμῖν ἔγραψεν ἐπιστολάς, εἰς ἃς ἐὰν ἐγκύπτητε, δυνηθήσεσθε οἰκοδομεῖσθαι εἰς τὴν δοθεῖσαν ὑμῖν πίστιν: Gal 4, 26"
+        }
+      ]
+    },
+    {
+      "source_id": "muratorian",
+      "needle": "cruit epistola sane lude et superscrictio",
+      "matches": [
+        {
+          "line": 1877,
+          "text": "cruit epistola sane lude et superscrictio "
+        }
+      ]
+    },
+    {
+      "source_id": "muratorian",
+      "needle": "Iohannis duas In catholica habentur",
+      "matches": [
+        {
+          "line": 1880,
+          "text": "Iohannis duas In catholica habentur Et sapi "
+        }
+      ]
+    },
+    {
+      "source_id": "muratorian",
+      "needle": "tris legi In eclesia nolunt Pastorem uero",
+      "matches": [
+        {
+          "line": 1884,
+          "text": "tris legi In eclesia nolunt Pastorem uero "
+        }
+      ]
+    }
+  ],
+  "absence_records": [
+    {
+      "ref": "COL 4:16",
+      "type": "referred writing; identity unresolved",
+      "limit": "A letter from Laodicea is named; loss is not proved if it survives under a different title."
+    },
+    {
+      "ref": "1CO 5:9",
+      "type": "referred writing",
+      "limit": "An earlier writing on the ordinary retrospective reading; an epistolary aorist/current-letter reading is a separately testable alternative."
+    },
+    {
+      "ref": "3JN 1:9",
+      "type": "unidentified referred writing",
+      "limit": "It is not identified here with a surviving letter or with an excavated missing branch."
+    },
+    {
+      "ref": "JUD 1:3",
+      "type": "writing intention/changed occasion",
+      "limit": "The clause does not establish that the intended different work was completed."
+    },
+    {
+      "ref": "Polycarp Phil 3.2",
+      "type": "plural epistolary reference",
+      "limit": "The plural is literal; the number of distinct lost documents needs a separate argument."
+    },
+    {
+      "ref": "2PE 3:1",
+      "type": "numbered-letter reference",
+      "limit": "The conventional identification with 1 Peter is available; this does not independently certify a shared writer."
+    }
+  ],
+  "review_findings": [
+    {
+      "target": "5.8 / note 16",
+      "finding": "The Polycrates quotation is at HE 3.31.2 in retained Dindorf sectioning, continuing at 3.31.3; note 16 cites 3.31.3. Native marker and physical line are retained instead of silently substituting a line number from another extraction."
+    },
+    {
+      "target": "5.9",
+      "finding": "The retained Barnabas text has a printed Rev. 1, 7. 13 cross-reference inside 7.9, plus variant apparatus. It is editorial matter, not an explicit ancient citation of Revelation."
+    },
+    {
+      "target": "5.9 / Plate 3",
+      "finding": "The separate-Barnabas candidate shown below Jude cannot be counted again as a second author branch when Hebrews is grouped under Barnabas at the shaft. These are alternative assignments, not simultaneous seats for one name."
+    },
+    {
+      "target": "5.12",
+      "finding": "Witnesses document variable inclusion and attribution. The historical transition from a seven-name architecture to seven documents still needs its own time-indexed evidence; the received seven-document boundary supplies no contrary original-completeness proof."
+    }
+  ],
+  "scope": "Text, testimony, attribution, model assignments and historical transformations are distinct. No original seven-name inventory or mechanism of suppression is generated by arithmetic."
+}

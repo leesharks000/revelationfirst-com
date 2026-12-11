@@ -18,8 +18,13 @@ def audit(edge):
         ('received_inventory','original_inventory','endpoint_does_not_supply_original_inventory'),
         ('source_reports_attribution','producer_identity','attribution_to_production_bridge_missing'),
         ('intended_writing','completed_lost_work','intention_does_not_establish_completion'),
-        ('receiving_classification','original_irrelevance','receiving_category_does_not_settle_original_relation')]:
+        ('receiving_classification','original_irrelevance','receiving_category_does_not_settle_original_relation'),
+        ('labelled_geometry','historical_intent','construction_to_intent_bridge_missing'),
+        ('derived_count','independent_support_for_premises','derived_consequence_is_not_an_independent_witness'),
+        ('textual_dependence','separate_completed_production','passage_dependence_does_not_establish_finished_book_sequence')]:
         if ground==g and conclusion==c and not bridged: reasons.append(r)
+    if edge.get('input_inventory') is not None and edge.get('output_inventory') is not None and edge['input_inventory']!=edge['output_inventory'] and not bridged:
+        reasons.append('changed_inventory_requires_transfer_warrant')
     if conclusion=='independent_replication' and edge.get('reuses_same_input'):
         reasons.append('reused_input_is_not_independent_replication')
     return {'result':'unlicensed_transition' if reasons else ('bridge_registered_for_review' if bridged else 'no_rule_finding'),'reasons':reasons,
@@ -32,9 +37,11 @@ def checks():
            ('textual_differentiation','separate_production'),('experience_reading','no_textual_mediation'),
            ('source_reports_claim','claim_true'),('received_inventory','original_inventory'),
            ('source_reports_attribution','producer_identity'),('intended_writing','completed_lost_work'),
-           ('receiving_classification','original_irrelevance')]
+           ('receiving_classification','original_irrelevance'),('labelled_geometry','historical_intent'),
+           ('derived_count','independent_support_for_premises'),('textual_dependence','separate_completed_production')]
     fixtures=[(g+'_'+c,dict(ground_kind=g,conclusion_kind=c),True) for g,c in pairs]
-    fixtures += [('replication',dict(ground_kind='reported_measurement',conclusion_kind='independent_replication',reuses_same_input=True),True),
+    fixtures += [('inventory_transfer',dict(ground_kind='inventory_specific_result',conclusion_kind='inventory_specific_result',input_inventory='E1-seven-documents',output_inventory='name-grouped-east'),True),
+                 ('replication',dict(ground_kind='reported_measurement',conclusion_kind='independent_replication',reuses_same_input=True),True),
                  ('bounded_relation',dict(ground_kind='textual_relation',conclusion_kind='textual_relation'),False),
                  ('bounded_assignment',dict(ground_kind='negative_assignment',conclusion_kind='negative_assignment'),False),
                  ('bounded_testimony',dict(ground_kind='source_reports_claim',conclusion_kind='source_reports_claim'),False),

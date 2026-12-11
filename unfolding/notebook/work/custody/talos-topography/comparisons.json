@@ -65,11 +65,11 @@
   },
   "TM-09": {
     "question": "What can pairings and textual differentiation establish about four Gospel production histories?",
-    "proposal": "The three matchings are a finite mathematical fact; their literary significance requires the cited relations.",
-    "received": "Different styles, themes and contents establish differentiation. They do not by themselves establish separated production or orient shared material. #1830 develops that distinction; it does not select a single alternative maker history.",
+    "proposal": "The finite matchings and the located Martha/hair relations are directly inspectable; maker history and direction require their own grounds.",
+    "received": "Long shared wording and ordered material are real strengths of literary-dependence accounts. They do not alone certify separately finished books or independent witnessing. Calling the Lucan/Johannine scenes a common tradition also needs a configuration-level explanation rather than serving as a default exclusion of textual relation.",
     "unsupported_received_transition": "textual differentiation → independently separated production",
-    "comparison_source": "epistles",
-    "comparison_needle": "## 9. The accounting"
+    "comparison_source": "synoptic",
+    "comparison_needle": "## 6. The arguments for separate books"
   },
   "TM-10": {
     "question": "Do the reported distribution tests decide compositional direction?",
@@ -494,5 +494,109 @@
     "unsupported_received_transition": "surviving endpoint → original configuration and absence of reorganization",
     "comparison_source": "vision",
     "comparison_needle": "5.12."
+  },
+  "TM-59": {
+    "question": "Four creatures, four winds, four-sided city: three scenes?",
+    "proposal": "The frame uses explicit arrangements, not only an isolated recurrence of four.",
+    "received": "Calling these conventional cosmic or scriptural images locates antecedents; it does not establish that their literary organization has no corpus-level function.",
+    "unsupported_received_transition": "recognized conventional imagery → exhaustive explanation excluding literary organization",
+    "comparison_source": "macula",
+    "comparison_needle": "REV 4:6!"
+  },
+  "TM-60": {
+    "question": "Irenaeus is a direct witness to a fourfold textual reading?",
+    "proposal": "The Gospel/creature connection is not a wholly modern invention: a located ancient reader makes it.",
+    "received": "Irenaeus’s reception testimony establishes his fourfold argument and named attributions. Cosmological necessity does not independently establish an original four-book boundary, their separated production or their dates.",
+    "unsupported_received_transition": "fourfold norm and attribution → certified original production and closed boundary",
+    "comparison_source": "irenaeus-harvey2",
+    "comparison_needle": "11. Neque autem plura numero"
+  },
+  "TM-61": {
+    "question": "Two apostolic names and two companion names: affiliation before authorship?",
+    "proposal": "The apostle/associate doubling has multiple explicit role relations and need not wait on a settled maker history.",
+    "received": "Received titles and patristic biographies do not authenticate themselves; literary differentiation and dependence also do not by themselves establish separately completed and circulating productions.",
+    "unsupported_received_transition": "name/title and textual differentiation → independently separated producer histories",
+    "comparison_source": "macula",
+    "comparison_needle": "GAL 2:7!"
+  },
+  "TM-62": {
+    "question": "The complete compass is located; west is a further assignment?",
+    "proposal": "Luke’s complete compass and Matthew’s eastern scene are real textual anchors; the assignment explains how they participate in the field.",
+    "received": "A thematic or source-critical description of these passages does not show they lack architectural function. Conversely an eastern scene alone cannot exclude every other spatial reading.",
+    "unsupported_received_transition": "thematic classification → exclusion of a particular structural use",
+    "comparison_source": "macula",
+    "comparison_needle": "LUK 13:29!"
+  },
+  "TM-63": {
+    "question": "Two realizations can preserve the books and change their relations?",
+    "proposal": "The model can retain alternative placements without concealing what each changes.",
+    "received": "A familiar printed order does not exhaust the valid literary arrangements of a corpus; the mere existence of two diagrams does not establish either as an ancient artifact.",
+    "unsupported_received_transition": "customary sequence → uniquely warranted literary arrangement",
+    "comparison_source": "vision",
+    "comparison_needle": "6.6."
+  },
+  "TM-64": {
+    "question": "The pole pairing has scene-level grounds and internal differences?",
+    "proposal": "The pairing rests on a rare and narratively articulated cluster, with difference preserved as evidence to analyze.",
+    "received": "Naming a shared passion or anointing tradition does not yet explain the precise configuration or establish independent composition. Recognizing Synoptic material also does not determine completed-book priority or exclude coordinated production.",
+    "unsupported_received_transition": "shared-tradition label → adequate explanation and independently established book sequence",
+    "comparison_source": "macula",
+    "comparison_needle": "MRK 14:3!"
+  },
+  "TM-65": {
+    "question": "Frontages belong to a specified order and must keep its counter-cases?",
+    "proposal": "The frontage rule has primary numerical and spatial motivation, with counter-cases exposed rather than erased.",
+    "received": "Failure of this specific allocation does not establish that the corpus has no ordered relations or confirm a received chronology. It does withhold support for reporting the present three-to-a-Gospel allocation as recovered.",
+    "unsupported_received_transition": "failure of one arrangement → absence of ordered relations or confirmation of chronology",
+    "comparison_source": "macula",
+    "comparison_needle": "REV 21:13!"
+  },
+  "TM-66": {
+    "question": "The opposition matching changes: relocation, not rigid rotation?",
+    "proposal": "The stated pole/corner change is substantive as a labelled relational construction; a generic rotation objection does not describe it.",
+    "received": "That all diagrams are reader constructions does not make every specified transformation geometrically equivalent. Showing a placement is modern does not decide whether its literary relations are explanatory.",
+    "unsupported_received_transition": "modern diagram status → geometrical equivalence or literary irrelevance",
+    "comparison_source": "vision",
+    "comparison_needle": "6.6."
+  },
+  "TM-67": {
+    "question": "The creature assignment remains an open variable?",
+    "proposal": "The model permits a genuinely open assignment without converting a received iconographic convention into evidence for it.",
+    "received": "A familiar later iconographic assignment does not establish that the original composition encoded that unique allocation or that another literary organization is impossible.",
+    "unsupported_received_transition": "received iconography → unique original creature/Gospel assignment",
+    "comparison_source": "vision",
+    "comparison_needle": "6.10."
+  },
+  "TM-68": {
+    "question": "Twelve is derived from two six-plus-one fronts?",
+    "proposal": "The twelve is a consequence of specified structure before twelve individual book identities have been supplied.",
+    "received": "The usual apostolic association of twelve does not establish that personal identity exhausts its role. A conventional identification cannot supply the alternative model’s missing placement evidence either.",
+    "unsupported_received_transition": "familiar numerical association → exhaustive original function",
+    "comparison_source": "philo-heres",
+    "comparison_needle": "Quis_rerum_divinarum_heres_sit 216\t"
+  },
+  "TM-69": {
+    "question": "Written names, unlisted names and different lists?",
+    "proposal": "The contrast between written-but-unenumerated names and named realizations is a located compositional question.",
+    "received": "A personal-apostle reading of foundations does not exclude textual realization. Harmonizing differing lists does not independently recover the original list or settle the direction of their relation to Revelation.",
+    "unsupported_received_transition": "identity harmonization or symbolic label → recovered original inventory and direction",
+    "comparison_source": "macula",
+    "comparison_needle": "REV 21:12!"
+  },
+  "TM-70": {
+    "question": "Ezekiel’s wheel relation and the model’s nested operations?",
+    "proposal": "The wheel image has a primary source and one precise relational realization in this draft.",
+    "received": "Recognizing Ezekiel as an antecedent locates material; it does not establish unchanged function or exclude a subsequent literary grammar. Conversely resemblance does not select a historical production order.",
+    "unsupported_received_transition": "known antecedent → exhaustive function of the receiving composition",
+    "comparison_source": "lxx-ezekiel",
+    "comparison_needle": "Ἰεζεκιήλ 1:16\t"
+  },
+  "TM-71": {
+    "question": "The book reading is a dependency graph, not an additional independent witness?",
+    "proposal": "The book-organizing reading can be assessed through its constituent assignments rather than accepted or rejected as one undivided image.",
+    "received": "Explicit personal, church or cosmic labels do not entail that those roles exhaust the composition’s literary work. A received label alone cannot dismiss the independently argued book relations.",
+    "unsupported_received_transition": "explicit symbolic identification → exclusion of every additional literary function",
+    "comparison_source": "macula",
+    "comparison_needle": "REV 1:20!"
   }
 }
