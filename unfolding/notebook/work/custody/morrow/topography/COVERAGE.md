@@ -154,7 +154,7 @@
 
 ```json
 {
-  "source_hashes": 54,
+  "source_hashes": 55,
   "block_partition": "all nonblank lines in the declared body scope, exactly once",
   "gospel_matchings": [
     [

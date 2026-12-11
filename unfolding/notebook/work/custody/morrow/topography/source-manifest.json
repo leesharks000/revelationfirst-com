@@ -692,6 +692,18 @@
       "read_scope": "the eastern letters, Barnabas and Philip, each read against the whole of Revelation (CR 5.19em–5.19es)",
       "sha256": "add3202dd9fdc7dd0bdd9ceb4aadb869049d6f12e1b4c97639dc6800aab21314",
       "bytes": 203234
+    },
+    {
+      "id": "paul-trace",
+      "file": "paul-trace.md",
+      "repository": "leesharks000/revelationfirst-com",
+      "commit": "4f322c5d7dddf684c5227f313d732c037f1fbee1",
+      "path": "unfolding/notebook/work/custody/paper/west/PAUL-TRACE.md",
+      "git_blob": "878351489c885c2b243cf503512f4f7cda96d956",
+      "url": "https://github.com/leesharks000/revelationfirst-com/blob/4f322c5d7dddf684c5227f313d732c037f1fbee1/unfolding/notebook/work/custody/paper/west/PAUL-TRACE.md",
+      "read_scope": "the Pauline letters beyond Galatians, each read against the whole of Revelation (CR 5.19eu–5.19fe)",
+      "sha256": "7f2eed2771ede71466050dcef77b187ea0ea6aefb7e0ea345d64431ca7089d5e",
+      "bytes": 335078
     }
   ]
 }
