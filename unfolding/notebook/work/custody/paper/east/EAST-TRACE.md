@@ -10,6 +10,8 @@ Lee, 2026-12-11 02:13: "lets run the eastern against rev". What is owed at §9.8
 
 Relations are recorded as relations. Direction is argued at the level of the body (#1839; CR 5.19cd), not here. Where Revelation and the letter share an older text, the older text is named in its own column, so the common-source reading is on record beside the relation; where the older text is the source of the letter's wording, the column says so. The last column says whether the finding aid (`east_aid.py`: Revelation verses sharing content lemmas, weighted by rarity) put that Revelation verse among its first five for the verse. The aid is of the class that sees a fraction (§5.19cv). It proposed where to look and weighs nothing, and its blindness is on record beside the reading.
 
+The aid was adjusted after the eight letters were read (v2, below, "The finding aid, adjusted"). The Aid column cites v1 throughout, as it stood when each letter was read.
+
 Order of reading: the short letters first (Jude, 2 John, 3 John), then James, 1 Peter, 2 Peter, 1 John and Hebrews.
 
 ---
@@ -738,3 +740,26 @@ The received reading takes the catholic letters and Hebrews as separate witnesse
    Where its top five holds nothing, that is not evidence of no relation (CR 5.19cv).
 
 This is a reading of the eight letters and is not deposited.
+
+### The finding aid, adjusted
+
+Lee, 2026-12-11 03:40: "score rare combinations".
+
+**v1** (`east_aid.py --single`, the Aid column above) scored each shared lemma by its rarity in the New Testament. Single rare words it found well. It dropped six common verbs and pronouns outright (εἰμί, λέγω, γίνομαι, ἔχω, ποιέω, αὐτός). It also passed over a verse whose shared words were each common, however rarely they meet.
+
+**v2** (`east_aid.py`, outputs `aid2-*.txt`) scores the pair of verses by the rarest combination of one, two or three content lemmas they share. The measure is the information −log₂(N/V), where N is the number of New Testament verses that hold the whole combination and V is all verses. A Revelation verse is listed only if its rarest shared combination stands in at most 30 verses. Every content lemma is kept. Each listing names the combination and its count, for example `δίκαιος + δικαιοσύνη + ποιέω [3]` at 1 John 2:29 and 3:7 against Rev 22:11, a verse v1 did not list.
+
+**Measured against the trace** (`eval_aid.py`). A borrowing counts as found when any Revelation verse its row names is in the aid's first five for any verse of the row.
+
+| Rows | v1 | v2 |
+|---|---|---|
+| graded verbatim or close (79) | 49 (62%) | 60 (76%) |
+| graded verbatim, close or figure (280) | 115 (41%) | 165 (59%) |
+
+By letter, on the close rows (v1 → v2): Jude 3 → 3 of 4; 2 John 1 → 2 of 4; 3 John 0 → 1 of 2; James 11 → 12 of 14; 1 Peter 11 → 12 of 17; 2 Peter 8 → 8 of 12; 1 John 5 → 7 of 7; Hebrews 10 → 15 of 19.
+
+**What the measure is worth.** The gold is this trace. Many of its "alone with Revelation in the New Testament" checks were made by hand in exactly the form v2 now computes, so v2 is partly scored on work of its own kind. One setting, the cap of 30, was chosen on this same gold; caps of 12 and 20 gave 57 and 59. The gain on the figure rows, which were not found by co-occurrence checks, is the fairer sign.
+
+**What v2 still does not see** is the same as before: forms (1 John's seven sayings, the refrain of the seven letters), sequences (2 Peter 3 through Rev 20–21; Thyatira's 2:19 and 2:26 at Heb 6:10–11), turns (the kings' caves as the faithful's) and changed quotations. Its listings also carry noise: combinations of common words can be rare by chance, as with γινώσκω + δίδωμι + ὁράω [2]. Like v1, v2 proposes where to look and weighs nothing (CR 5.19cv).
+
+**Philip and Barnabas.** The aid reads MACULA lemmas, so it cannot read Barnabas (Lake's text has no lemma layer) or Philip. Philip's Greek is in any case no test: it was set from the Coptic by rule R, which takes the transform source's word, and filled by tier F3, which fills from Revelation (PHILIP-GREEK §1). Both are traced by reading.
