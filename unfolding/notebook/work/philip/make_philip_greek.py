@@ -59,7 +59,9 @@ def main():
     out = [(HERE / "body" / "HEAD.md").read_text(encoding="utf-8").rstrip(), ""]
     out += ["## 4. Stage", "",
             f"Units composed: {len(done)} of {TOTAL} ({done[0]}–{done[-1]})." if done else "None yet.",
-            "Units not yet composed are not printed. The closing (frame §4.2) follows unit 97 when the body is complete.", ""]
+            ("The body is complete: the closing (frame §4.2) and the colophon follow unit 97."
+             if len(done) == TOTAL else
+             "Units not yet composed are not printed. The closing (frame §4.2) follows unit 97 when the body is complete."), ""]
     out += ["## 5. The letter", "", "### The prescript (frame §4.1)", ""] + frame_quotes("4.1") + [""]
     for n in done:
         _, a, b, raw = cop[n - 1]
