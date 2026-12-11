@@ -1246,7 +1246,13 @@ By the criteria of E.1 nothing counts. Under this rule neither book shows a fold
 - **Floor.** The two units stand at least a quarter of the book apart (Revelation 101 verses, Thomas 28 sayings), as E.5.
 - **One pair per span.** Several lemma pairs joining the same two units count once.
 
-**E.8 Results of the third test.** Pending the run.
+**E.8 The third test under the declared null, and an error in that null.** Run at 613e32c (ring-test-3.json): Revelation 983 pairs, best fold 198.0 (12:5), count 141, p 0.0001; at the middle 139, p 0.0001; ρ +0.29. Thomas 394 pairs, best fold 59, count 48, p 0.0045; at the middle 43, p 0.009; ρ +0.38.
+
+These p-values cannot be taken. The declared null (E.1) permutes the order of the units while each pair keeps its units. That is right for E.1, whose pairs do not depend on where the units stand. In E.5 and E.7 they do: the floor keeps only pairs a quarter of the book apart, and E.7 joins the first and last of a refrain. Both select by position, and both favour long spans, whose axes fall near the middle in any book. The permuted pairs keep the selection without its constraint, so the null spreads where the real pairs cannot, and the test is biased toward finding the middle. The same error touches E.5's p-values.
+
+**E.9 The corrected null, declared before its run.** For each of 10,000 permutations (seed 20261211) the units are put in the shuffled order and the rule is applied again from the start: the floor, the first and last, the one pair per span. The statistics and criteria are those of E.1. E.5 and E.7 are both run again under it. This is the test of record for both.
+
+**E.10 Results under the corrected null.** Pending the run.
 
 ## Next
 
