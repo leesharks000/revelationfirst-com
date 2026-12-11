@@ -31,7 +31,7 @@ The Coptic is printed from the seat's Unicode layer with the lines run together.
 ## 3. The rules
 
 1. **Composed text is read off the Coptic.** Content words are given by their sense in the unit. The Coptic's own Greek words are printed as the Greek words they are. Particles, prepositions and syntax are set by Greek grammar (Greek Thomas, rule 3).
-2. **One Coptic word, one Greek word,** held throughout. Each exception is stated at its unit: ϫⲡⲟ is γεννάω, "beget", and with the reflexive dative (ϫⲡⲟ ⲛⲁ⸗) κτάομαι, "acquire" (21, 52); ⲥϩⲓⲙⲉ is θῆλυς of a form and γυνή of a woman (46); ⲧⲁⲙⲓⲟ and ⲉⲓⲣⲉ both take ποιέω (1, 24); ϩⲱⲃ, the most general noun, is rendered by sense (16); ⲙⲟⲟⲛⲉ is ποιμαίνω where it is transitive, "shepherd", and νέμομαι where it is intransitive, "graze" (10, 29).
+2. **One Coptic word, one Greek word,** held throughout. Each exception is stated at its unit: ϫⲡⲟ is γεννάω, "beget", and κτάομαι, "acquire", with the reflexive dative (ϫⲡⲟ ⲛⲁ⸗) or with goods for its object (21, 52, 92); ⲥϩⲓⲙⲉ is θῆλυς of a form and γυνή of a woman (46); ⲧⲁⲙⲓⲟ and ⲉⲓⲣⲉ both take ποιέω (1, 24); ϩⲱⲃ, the most general noun, is rendered by sense (16); ⲙⲟⲟⲛⲉ is ποιμαίνω where it is transitive, "shepherd", and νέμομαι where it is intransitive, "graze" (10, 29).
 3. **The Coptic's wording governs over parallels.** A parallel is named as a check, never used as a source (Greek Thomas, rule 6).
 4. **A Coptic asyndetic chain of narrative verbs takes καί** (Greek Thomas, rule 7).
 5. **Rule R, the transform source's word.** Where a Coptic word admits more than one Greek word, the Greek takes the word of the transform source, and the note says so. The order is Philadelphia first, then the eastern letters, then Revelation. Examples: ἀγοράζω for ⲧⲟⲟⲩⲥⲉ (5); ἱμάτιον for ϩⲃ̄ⲥⲱ (17); ἀρνίον for ϩⲓⲉⲓⲃ (20); λατρεύω for ϣⲙ̄ϣⲉ (24). This is a choice among the Greek words the Coptic admits, and it changes no Coptic.
@@ -53,7 +53,7 @@ The Coptic is printed from the seat's Unicode layer with the lines run together.
 
 ## 4. Stage
 
-Units composed: 87 of 97 (1–87).
+Units composed: 92 of 97 (1–92).
 Units not yet composed are not printed. The closing (frame §4.2) follows unit 97 when the body is complete.
 
 ## 5. The letter
@@ -178,11 +178,11 @@ Units not yet composed are not printed. The closing (frame §4.2) follows unit 9
 
 **Coptic.** ⲟⲩⲛ ϩⲛ̅ⲇⲩⲛⲁⲙⲓⲥ ϣⲟⲟⲡʼ ⲉⲩϯϩ̣[...] ⲡⲣⲱⲙⲉ ⲉⲥⲉⲟⲩⲱϣ ⲁⲛʼ ⲁⲧⲣⲉϥʼⲟ̣ⲩ̣[ϫⲁⲉⲓ] ϫⲉⲕⲁⲁⲥ ⲉⲩⲛⲁϣⲱⲡⲉ ⲉⲩ̣ⲙ[.....]ⲗ̣ · ⲉⲣϣⲁ ⲡⲣⲱⲙⲉ ⲅⲁⲣ ⲟⲩϫ̣[ⲁⲉⲓ ⲛ̅ⲛⲟⲩ]ϣⲱⲡⲉ ⲛ̅ϭⲓ ϩⲛ̅ⲑⲩⲥⲓⲁ [........]ⲁⲩⲱ ⲛⲉⲩⲧⲁⲗⲉ ⲑⲏⲣⲓⲟⲛʼ ⲉϩⲣⲁⲓ̈ ⲛ̅ⲛ̅ⲇⲩⲛⲁⲙⲓⲥ ⲛⲉ · [ϩ]ⲛ̣̅[ⲑ]ⲏ̣ⲣ̣ⲓ̣ⲟⲛ ⲅ̣ⲁ̣ⲣ̣ ⲛⲉ ⲛⲉⲧⲟⲩⲧⲉⲗⲟ ⲉϩⲣⲁⲓ̈ ⲛⲁ[ⲩ] · ⲛⲉⲩⲧⲉⲗⲟ ⲙⲉⲛ ⲙ̅ⲙⲟⲟⲩ ⲉϩⲣⲁⲓ̈ ⲉⲩⲟⲛϩ̣ · ⲛ̅ⲧⲁⲣⲟⲩⲧⲉⲗⲟⲟⲩ ⲇⲉ ⲉϩⲣⲁⲓ̈ ⲁⲩⲙⲟⲩ · ⲡⲣⲱⲙⲉ ⲁⲩⲧⲉⲗⲟϥ ⲉϩⲣⲁⲓ̈ ⲙ̅ⲡⲛⲟⲩⲧⲉ ⲉϥⲙⲟⲟⲩⲧʼ · ⲁⲩⲱ ⲁϥⲱⲛϩ
 
-**Greek.** εἰσὶ δυνάμεις αἳ ⟦θλίβουσι⟧ τὸν ἄνθρωπον, μὴ θέλουσαι αὐτὸν [σωθῆναι], ἵνα ⟦νέμωνται ἐξ αὐτοῦ⟧. ἐὰν γὰρ ὁ ἄνθρωπος σωθῇ, [οὐ] γενήσονται θυσίαι ⟦ἐν τῷ ναῷ⟧· καὶ ἀνέφερον θηρία ταῖς δυνάμεσιν. θηρία γὰρ ἦσαν ἃ ἀνέφερον αὐταῖς· ἀνέφερον μὲν αὐτὰ ζῶντα, ὅτε δὲ ἀνήνεγκαν αὐτά, ἀπέθανον. ὁ ἄνθρωπος ἀνηνέχθη τῷ θεῷ νεκρός, καὶ ἔζησεν.
+**Greek.** εἰσὶ δυνάμεις αἳ ⟦κόπους παρέχουσι⟧ τῷ ἀνθρώπῳ, μὴ θέλουσαι αὐτὸν [σωθῆναι], ἵνα ⟦νέμωνται ἐξ αὐτοῦ⟧. ἐὰν γὰρ ὁ ἄνθρωπος σωθῇ, [οὐ] γενήσονται θυσίαι ⟦ἐν τῷ ναῷ⟧· καὶ ἀνέφερον θηρία ταῖς δυνάμεσιν. θηρία γὰρ ἦσαν ἃ ἀνέφερον αὐταῖς· ἀνέφερον μὲν αὐτὰ ζῶντα, ὅτε δὲ ἀνήνεγκαν αὐτά, ἀπέθανον. ὁ ἄνθρωπος ἀνηνέχθη τῷ θεῷ νεκρός, καὶ ἔζησεν.
 
-**English.** There are powers that ⟦afflict⟧ the human, not wanting the human [saved], so that they may ⟦graze on the human⟧. For if the human is saved, there will [not] be sacrifices ⟦in the temple⟧; and they used to offer up beasts to the powers. For what they offered up to them were beasts: they offered them up alive, and when they had offered them up, they died. The human was offered up to God dead, and lived.
+**English.** There are powers that ⟦give toil to⟧ the human, not wanting the human [saved], so that they may ⟦graze on the human⟧. For if the human is saved, there will [not] be sacrifices ⟦in the temple⟧; and they used to offer up beasts to the powers. For what they offered up to them were beasts: they offered them up alive, and when they had offered them up, they died. The human was offered up to God dead, and lived.
 
-- ⟦θλίβουσι⟧, F3: ⲉⲩϯ ϩ[…] admits ϯ ϩⲓⲥⲉ, "afflict"; the hour of trial that comes on the whole world (Rev 3:10) and the eastern θλῖψις (Smyrna, 2:9–10) give the sense.
+- ⟦κόπους παρέχουσι⟧, F3: ⲉⲩϯ ϩ[…] admits ϯ ϩⲓⲥⲉ, "give toil", the compound of ϩⲓⲥⲉ κοπιάω (unit 38). The toil of Ephesus (τὸν κόπον σου, Rev 2:2) and the hour of trial on the whole world (3:10) give the sense. The Coptic's own loan ⲑⲗⲓⲃⲉ is θλίβω (unit 91), so the fill is not θλίβω.
 - ⟦νέμωνται ἐξ αὐτοῦ⟧, F1: ⲉⲩⲙ[…]ⲗ, read ⲉⲩⲙ[ⲟⲟⲛⲉ ⲉⲃⲟ]ⲗ, "graze from"; the unit's own reason, the powers living on what is offered to them. ⲙⲟⲟⲛⲉ intransitive is νέμομαι, transitive ποιμαίνω (unit 29).
 - ⟦ἐν τῷ ναῷ⟧, F3: the eight letters fill as ϩⲙ̄ ⲡⲣ̄ⲡⲉ, "in the temple"; the pillar in the temple of my God (Rev 3:12); the temple at Jerusalem in Philip's own sequence (F2, below).
 - ⲧⲁⲗⲉ ⲉϩⲣⲁⲓ "offer up" is ἀναφέρω, the eastern verb of offering (Heb 7:27; Jas 2:21; 1 Pet 2:5), a check. ⲑⲏⲣⲓⲟⲛ is the Coptic's own Greek word: the beasts are θηρία.
@@ -522,7 +522,7 @@ Units not yet composed are not printed. The closing (frame §4.2) follows unit 9
 
 **English.** An ass turning a millstone did a hundred miles walking; and when it was let go, it found itself still in the same place. There are humans who walk a great deal and make progress toward no place. When evening came on them, they saw neither city nor village, neither creation nor nature, neither power nor angel. In vain the wretched toiled.
 
-- ⲧⲁⲗⲁⲓⲡⲱⲣⲟⲥ is the Coptic's own Greek word: σὺ εἶ ὁ ταλαίπωρος (Rev 3:17, Laodicea), in relation. ϩⲓⲥⲉ "toil" is κοπιάω, by rule R (τὸν κόπον σου … οὐ κεκοπίακες, Rev 2:2–3, Ephesus). Its compound ϯ ϩⲓⲥⲉ, unit 10's fill, is θλίβω.
+- ⲧⲁⲗⲁⲓⲡⲱⲣⲟⲥ is the Coptic's own Greek word: σὺ εἶ ὁ ταλαίπωρος (Rev 3:17, Laodicea), in relation. ϩⲓⲥⲉ "toil" is κοπιάω, by rule R (τὸν κόπον σου … οὐ κεκοπίακες, Rev 2:2–3, Ephesus). Its compound ϯ ϩⲓⲥⲉ, unit 10's fill, is κόπους παρέχω.
 - ⲱⲛⲉ ⲛ̄ⲛⲟⲩⲧ "millstone" is μύλος: the great millstone cast into the sea, and the sound of the mill heard no more (Rev 18:21–22), in relation.
 - ⲙⲓⲗⲟⲥ, ⲡⲣⲟⲕⲟⲡⲧⲉ, ⲕⲱⲙⲏ, ⲕⲧⲓⲥⲓⲥ, ⲫⲩⲥⲓⲥ, ⲉⲓⲕⲏ are the Coptic's own Greek words; ⲕⲱ ⲉⲃⲟⲗ "let go" is ἀφίημι; ⲣⲟⲩϩⲉ is ὀψία.
 
@@ -798,9 +798,9 @@ Units not yet composed are not printed. The closing (frame §4.2) follows unit 9
 
 **Coptic.** ⲛⲉⲩⲛ̅ ϣⲟⲙⲧʼ ⲛ̅ⲏⲉⲓ ⲙ̅ⲙⲁ ⲛ̅ϯⲡⲣⲟⲥⲫⲟⲣⲁ ϩⲛ̅ ⲑⲓⲉⲣⲟⲥⲟⲗⲩⲙⲁ · ⲡⲟⲩⲁʼ ⲉϥⲟⲩⲉⲛ ⲉⲡⲁⲙⲛⲧⲉ ⲉⲩⲙⲟⲩⲧⲉ ⲉⲣⲟϥʼ ϫⲉ ⲡⲉⲧⲟⲩⲁⲁⲃ · ⲡⲕⲉⲟⲩⲁ ⲉϥⲟⲩⲏⲛʼ ⲉⲡⲥⲁⲣⲏⲥ ⲉⲩⲙⲟⲩⲧⲉ ⲉⲣⲟϥ ϫⲉ ⲡⲉⲧⲟⲩⲁⲁⲃ ⲙ̅ⲡⲉⲧⲟⲩⲁⲁⲃ · ⲡⲙⲁϩϣⲟⲙⲧʼ ⲉϥʼⲟⲩⲏⲛ ⲁⲡⲁⲉⲓⲃⲧⲉ ⲉⲩⲙⲟⲩⲧⲉ ⲉⲣⲟϥ ϫⲉ ⲡⲉⲧⲟⲩⲁⲁⲃ ⲛ̅ⲛⲉⲧⲟⲩⲁⲁⲃ ⲡⲙⲁ ⲉϣⲁ̣ⲣ̣ⲉ ⲡⲁⲣⲭⲓⲉⲣⲉⲩ[ⲥ] ⲃⲱⲕʼ ⲉϩⲟⲩⲛ ⲉⲙⲁⲩʼ ⲟⲩⲁ[ⲁ]ϥ̣ · ⲡⲃⲁⲡⲧⲓⲥⲙⲁ ⲡⲉ ⲡⲏⲉⲓ ⲉⲧⲟⲩⲁⲁⲃ · [ⲡ]ⲥ̣ⲱ̣[ⲧ]ⲉ ⲡⲉⲧⲟⲩⲁⲁⲃ ⲙ̅ⲡⲉⲧⲟⲩⲁⲁⲃ · ⲡⲉⲧ[ⲟⲩⲁ]ⲁⲃ̣ ⲛ̅ⲛⲉⲧⲟⲩⲁⲁⲃʼ ⲡⲉ ⲡⲛⲩⲙⲫⲱⲛ · ⲡ[ⲃⲁⲡⲧⲓ]ⲥ̣ⲙⲁ ⲟⲩⲛ̅ⲧⲁϥʼ ⲙ̅ⲙⲁⲩ ⲛ̅ⲧⲁⲛⲁⲥⲧⲁⲥ̣[ⲓⲥ · ⲙⲛ̅ ⲡ]ⲥⲱⲧⲉ · ⲉⲡⲥⲱ̣ⲧⲉ ϩⲙ̅ ⲡⲛⲩⲙʼⲫⲱⲛ · [ⲉⲡⲛ]ⲩ̣ⲙʼⲫⲱⲛ ⲇⲉ ϩⲙ̅ ⲡⲉⲧϫⲟⲥⲉ ⲉⲣⲟ[....]ⲛ̣̅[..]ⲟⲟ.. ⲕⲛⲁϩⲉ ⲁⲛʼ ⲉⲧⲉ̣ϥ[.....]ⲧ̣ⲱ̣ⲡ̣ [....] ⲛⲉ ⲛⲉⲧϣⲗⲏⲗ [..............] ⲑⲓⲉⲣⲟⲥⲟⲗⲩⲙⲁ̣ [..........ⲑⲓⲉⲣⲟ]ⲥⲟⲗⲩⲙⲁ ⲉⲩϣ[........ⲑⲓⲉⲣⲟⲥⲟ]ⲗⲩⲙⲁ ⲉⲩϭⲱϣ[ⲧ .............] ⲛⲁⲉⲓ ⲉⲧⲟⲩⲙⲟⲩ[ⲧⲉ ⲉⲣⲟⲟⲩ ϫⲉ ⲡⲉⲧⲟⲩ]ⲁⲁⲃ ⲛ̅ⲛⲉⲧⲟⲩⲁⲁⲃ [..........ⲡⲕⲁ]ⲧⲁⲡⲉⲧⲁⲥⲙⲁ ⲡⲱϩ ⲕⲉ̣[.........] ⲡⲁⲥⲧⲟⲥ ⲉⲓ ⲙⲏ ⲑⲓⲕⲱⲛ̣ [........ ⲉⲧ][ⲙ̅ⲡ]ⲥⲁ ⲛⲧⲡʼⲉ] · ⲉⲧ[ⲃ]ⲉ̣ [ⲡ]ⲁ̣ⲉⲓʼ ⲁⲡⲉϥⲕⲁⲧⲁⲡⲉⲧⲁⲥⲙⲁ ⲡⲱ̣[ϩ] ϫ̣ⲓⲙ ⲡⲥⲁ ⲛⲧⲡⲉ ϣⲁ ⲡⲥⲁ ⲙⲡⲓⲧⲛ̅ · ⲛⲉ ϣϣⲉ ⲅⲁⲣ ⲉϩⲟⲉⲓⲛⲉ ϫⲓⲙ ⲡⲥⲁ ⲙⲡⲓⲧⲛ̅ ⲛ̅ⲥⲉⲃⲱⲕʼ ⲉⲡⲥⲁ ⲛʼⲧⲡⲉ
 
-**Greek.** ἦσαν τρεῖς οἶκοι, τόποι προσφορᾶς, ἐν Ἱεροσολύμοις· ὁ μὲν εἷς ἠνεῳγμένος πρὸς δυσμάς, ὃν καλοῦσι τὸ ἅγιον· ὁ ἄλλος ἠνεῳγμένος πρὸς νότον, ὃν καλοῦσι τὸ ἅγιον τοῦ ἁγίου· ὁ τρίτος ἠνεῳγμένος πρὸς ἀνατολάς, ὃν καλοῦσι τὸ ἅγιον τῶν ἁγίων, ὁ τόπος εἰς ὃν ὁ ἀρχιερεὺς εἰσέρχεται μόνος. τὸ βάπτισμα ὁ οἶκός ἐστιν ὁ ἅγιος· ἡ λύτρωσις τὸ ἅγιον τοῦ ἁγίου· τὸ ἅγιον τῶν ἁγίων ὁ νυμφών ἐστιν. τὸ [βάπτισμα] ἔχει τὴν ἀνάστασιν [καὶ τὴν] λύτρωσιν· ἡ λύτρωσις ἐν τῷ νυμφῶνι· ὁ δὲ νυμφὼν ἐν τῷ ὑψηλοτέρῳ ⟦πάντων αὐτῶν⟧· ⟦οὐδὲν⟧ οὐχ εὑρήσεις ⟦ὅμοιον⟧ αὐτῷ. ⟦οὗτοί⟧ εἰσιν οἱ προσευχόμενοι ⟦ἐν⟧ Ἱεροσολύμοις, ⟦καὶ ἀγαπῶντες τὴν καινὴν⟧ Ἱερουσαλήμ, ⟦προσευχόμενοι περὶ⟧ ⟦τῆς⟧ Ἱερουσαλήμ, προσδοκῶντες ⟦τὴν καταβαίνουσαν ἐκ τοῦ οὐρανοῦ⟧, οὓς καλοῦσι τὸ ἅγιον τῶν ἁγίων. ⟦ὅτε ἐσχίσθη τὸ⟧ καταπέτασμα, ⟦ἠνεῴχθη ὁ⟧ παστός· ⟦οὐδεὶς εἰσέρχεται εἰς αὐτὸν⟧ εἰ μὴ ἡ εἰκὼν ⟦τοῦ νυμφῶνος τοῦ⟧ ἄνω. διὰ τοῦτο τὸ καταπέτασμα αὐτοῦ ἐσχίσθη ἀπὸ ἄνωθεν ἕως κάτω· ἔπρεπε γάρ τινας ἀπὸ τῶν κάτω ἀναβῆναι ἄνω.
+**Greek.** ἦσαν τρεῖς οἶκοι, τόποι προσφορᾶς, ἐν Ἱεροσολύμοις· ὁ μὲν εἷς ἠνεῳγμένος πρὸς δυσμάς, ὃν καλοῦσι τὸ ἅγιον· ὁ ἄλλος ἠνεῳγμένος πρὸς νότον, ὃν καλοῦσι τὸ ἅγιον τοῦ ἁγίου· ὁ τρίτος ἠνεῳγμένος πρὸς ἀνατολάς, ὃν καλοῦσι τὸ ἅγιον τῶν ἁγίων, ὁ τόπος εἰς ὃν ὁ ἀρχιερεὺς εἰσέρχεται μόνος. τὸ βάπτισμα ὁ οἶκός ἐστιν ὁ ἅγιος· ἡ λύτρωσις τὸ ἅγιον τοῦ ἁγίου· τὸ ἅγιον τῶν ἁγίων ὁ νυμφών ἐστιν. τὸ [βάπτισμα] ἔχει τὴν ἀνάστασιν [καὶ τὴν] λύτρωσιν· ἡ λύτρωσις ἐν τῷ νυμφῶνι· ὁ δὲ νυμφὼν ἐν τῷ ὑψηλοτέρῳ ⟦πάντων αὐτῶν⟧· ⟦οὐδὲν⟧ οὐχ εὑρήσεις ⟦ὅμοιον⟧ αὐτῷ. ⟦οὗτοί⟧ εἰσιν οἱ προσευχόμενοι ⟦ἐν⟧ Ἱεροσολύμοις, ⟦καὶ ἀγαπῶντες τὴν καινὴν⟧ Ἱερουσαλήμ, ⟦προσευχόμενοι περὶ⟧ ⟦τῆς⟧ Ἱερουσαλήμ, βλέποντες εἰς ⟦τὴν καταβαίνουσαν ἐκ τοῦ οὐρανοῦ⟧, οὓς καλοῦσι τὸ ἅγιον τῶν ἁγίων. ⟦ὅτε ἐσχίσθη τὸ⟧ καταπέτασμα, ⟦ἠνεῴχθη ὁ⟧ παστός· ⟦οὐδεὶς εἰσέρχεται εἰς αὐτὸν⟧ εἰ μὴ ἡ εἰκὼν ⟦τοῦ νυμφῶνος τοῦ⟧ ἄνω. διὰ τοῦτο τὸ καταπέτασμα αὐτοῦ ἐσχίσθη ἀπὸ ἄνωθεν ἕως κάτω· ἔπρεπε γάρ τινας ἀπὸ τῶν κάτω ἀναβῆναι ἄνω.
 
-**English.** There were three houses, places of offering, in Jerusalem. One was open to the west, and was called the holy. Another was open to the south, and was called the holy of the holy. The third was open to the east, and was called the holy of the holies, the place the high priest enters alone. The baptism is the holy house; the redemption is the holy of the holy; the holy of the holies is the bridal chamber. The [baptism] has the resurrection [and the] redemption; the redemption is in the bridal chamber; and the bridal chamber is in what is higher than ⟦them all⟧. You will find ⟦nothing⟧ ⟦like⟧ it. ⟦These⟧ are the ones who pray ⟦in⟧ Jerusalem, ⟦and love the new⟧ Jerusalem, ⟦praying for⟧ ⟦the⟧ Jerusalem, waiting for ⟦the one coming down out of heaven⟧: those who are called the holy of the holies. ⟦When the⟧ veil ⟦was torn, the⟧ bridal bed ⟦was opened; no one goes into it⟧ but the image ⟦of the bridal chamber⟧ above. For this reason its veil was torn from top to bottom: for it was fitting that some from below go up.
+**English.** There were three houses, places of offering, in Jerusalem. One was open to the west, and was called the holy. Another was open to the south, and was called the holy of the holy. The third was open to the east, and was called the holy of the holies, the place the high priest enters alone. The baptism is the holy house; the redemption is the holy of the holy; the holy of the holies is the bridal chamber. The [baptism] has the resurrection [and the] redemption; the redemption is in the bridal chamber; and the bridal chamber is in what is higher than ⟦them all⟧. You will find ⟦nothing⟧ ⟦like⟧ it. ⟦These⟧ are the ones who pray ⟦in⟧ Jerusalem, ⟦and love the new⟧ Jerusalem, ⟦praying for⟧ ⟦the⟧ Jerusalem, looking to ⟦the one coming down out of heaven⟧: those who are called the holy of the holies. ⟦When the⟧ veil ⟦was torn, the⟧ bridal bed ⟦was opened; no one goes into it⟧ but the image ⟦of the bridal chamber⟧ above. For this reason its veil was torn from top to bottom: for it was fitting that some from below go up.
 
 - ⲟⲩⲏⲛ "open", the qualitative of ⲟⲩⲱⲛ, is ἀνοίγω, by rule R: θύραν ἠνεῳγμένην (Rev 3:8, Philadelphia); θύρα ἠνεῳγμένη ἐν τῷ οὐρανῷ … ἀνάβα ὧδε (4:1). The torn veil lets some from below go up.
 - Relation: the city has three gates on the east, three on the north, three on the south and three on the west (Rev 21:13). The temple of my God and the city of my God, τῆς καινῆς Ἱερουσαλὴμ ἡ καταβαίνουσα ἐκ τοῦ οὐρανοῦ (3:12). The unit's three houses face west, south and east, with the holy of holies to the east. That is recorded beside the vision's two fronts, as a relation and not as a direction.
@@ -811,10 +811,10 @@ Units not yet composed are not printed. The closing (frame §4.2) follows unit 9
   - ⟦οὗτοι⟧ and ⟦ἐν⟧, F1: the received ⲛⲉⲧϣⲗⲏⲗ with Jerusalem.
   - ⟦καὶ ἀγαπῶντες τὴν καινήν⟧, F3: the second Jerusalem is the new one (Rev 3:12; 21:2).
   - ⟦προσευχόμενοι περὶ τῆς⟧, F1: ⲉⲩϣ[…], read as ⲉⲩϣ[ⲗⲏⲗ], the unit's own verb.
-  - ⟦τὴν καταβαίνουσαν ἐκ τοῦ οὐρανοῦ⟧, F3: the object of ⲉⲩϭⲱϣⲧ, "looking for, waiting for" (Rev 3:12; 21:2, 10).
+  - ⟦τὴν καταβαίνουσαν ἐκ τοῦ οὐρανοῦ⟧, F3: the object of ⲉⲩϭⲱϣⲧ, "looking to" (Rev 3:12; 21:2, 10).
   - ⟦ὅτε ἐσχίσθη τὸ … ἠνεῴχθη ὁ⟧, F1 and F3: the received ⲡⲕⲁ]ⲧⲁⲡⲉⲧⲁⲥⲙⲁ ⲡⲱϩ and ⲡⲁⲥⲧⲟⲥ. ἠνοίγη ὁ ναὸς τοῦ θεοῦ ὁ ἐν τῷ οὐρανῷ (Rev 11:19).
   - ⟦οὐδεὶς εἰσέρχεται εἰς αὐτὸν … τοῦ νυμφῶνος τοῦ⟧, F1: the gap before ⲉⲓ ⲙⲏ ⲑⲓⲕⲱⲛ, and its object, the image above.
-- ⲡⲱϩ "tear" is σχίζω; ἀπ’ ἄνωθεν ἕως κάτω (Matt 27:51; Mark 15:38) is a check. ⲡⲣⲟⲥⲫⲟⲣⲁ, ⲁⲣⲭⲓⲉⲣⲉⲩⲥ, ⲕⲁⲧⲁⲡⲉⲧⲁⲥⲙⲁ, ⲡⲁⲥⲧⲟⲥ are the Coptic's own Greek words; ϭⲱϣⲧ is προσδοκάω.
+- ⲡⲱϩ "tear" is σχίζω; ἀπ’ ἄνωθεν ἕως κάτω (Matt 27:51; Mark 15:38) is a check. ⲡⲣⲟⲥⲫⲟⲣⲁ, ⲁⲣⲭⲓⲉⲣⲉⲩⲥ, ⲕⲁⲧⲁⲡⲉⲧⲁⲥⲙⲁ, ⲡⲁⲥⲧⲟⲥ are the Coptic's own Greek words; ϭⲱϣⲧ "look" is βλέπω (unit 92).
 
 ### 62 · ll. 663–667
 
@@ -1062,11 +1062,11 @@ Units not yet composed are not printed. The closing (frame §4.2) follows unit 9
 
 **Coptic.** ⲉⲡϩⲱⲧⲣ̅ ϣⲟⲟⲡʼ ϩⲙ̅ ⲡⲉⲉⲓⲕⲟⲥⲙⲟⲥ ϩⲟⲟⲩⲧ ϩⲓ ⲥϩⲓⲙⲉ % ⲡⲙⲁ ⲉⲧϭⲟⲙ ⲙⲛ̅ ⲧⲙⲛⲧʼϭⲱⲃ % ϩⲙ̅ ⲡⲁⲓⲱⲛ ⲕⲉⲟⲩⲁ ⲡⲉ ⲡⲉⲓⲛⲉ ⲙ̅ⲡϩⲱⲧⲣ̅ ⲉⲙʼⲙⲟⲩⲧⲉ ⲇⲉ ⲉⲣⲟⲟⲩ ⲛ̅ⲛⲉⲉⲓⲣⲁⲛ · ⲟⲩⲛ ϩⲛ̅ⲕⲟⲟⲩⲉ ⲇⲉ ϣⲟⲟⲡʼ · ⲥⲉϫⲟⲥⲉ ⲡⲁⲣⲁ ⲣⲁⲛʼ ⲛⲓⲙ ⲉⲧⲟⲩⲣ̅ⲟⲛⲟⲙⲁⲍⲉ ⲙ̅ⲙⲟⲟⲩ · ⲁⲩⲱ ⲥⲉϫⲟⲟⲥⲉ ⲉⲡϫⲱⲱⲣⲉ · ⲡⲙⲁ ⲅⲁⲣ ⲉⲧⲉ ⲟⲩⲛ̅ ⲃⲓⲁ ⲙ̅ⲙⲁⲩ ⲉⲩϣⲟⲟⲡʼ ⲙ̅ⲙⲁⲩ ⲛ̅ϭⲓ ⲛⲉⲧʼⲥⲟⲧⲡʼ ⲉⲧϭⲟⲙ · ⲛⲉⲧⲙ̅ⲙⲁⲩ ⲕⲉⲟⲩⲁ ⲁⲛ ⲡⲉ ⲁⲩⲱ ⲕⲉⲟⲩⲁ ⲡⲉ ⲁⲗⲗⲁ ⲛ̅ⲧⲟⲟⲩ ⲙ̅ⲡⲉⲥⲛⲁⲩ ⲡⲓⲟⲩⲁ ⲟⲩⲱⲧʼ ⲡⲉ · ⲡⲁⲉⲓ ⲡⲉ ⲉⲧϥⲛⲁϣⲓ ⲁⲛ ⲉϩⲣⲁⲓ̈ ⲉϫⲛ̅ ⲫⲏⲧʼ ⲛ̅ⲥⲁⲣC
 
-**Greek.** ἡ συζυγία ἐστὶν ἐν τούτῳ τῷ κόσμῳ ἄρσην καὶ γυνή, ὁ τόπος τῆς δυνάμεως καὶ τῆς ἀσθενείας· ἐν τῷ αἰῶνι ἄλλο ἐστὶ τὸ εἶδος τῆς συζυγίας, καλοῦμεν δὲ αὐτὰ τοῖς ὀνόμασι τούτοις. εἰσὶ δὲ ἄλλα ὑψηλότερα παρὰ πᾶν ὄνομα ὀνομαζόμενον, καὶ ὑψηλότερα τῶν ἰσχυρῶν. ὅπου γάρ ἐστι βία, ἐκεῖ εἰσιν οἱ κρείσσονες τῆς δυνάμεως. ἐκεῖνα οὐκ ἔστιν ἓν καὶ ἄλλο, ἀλλ’ ἀμφότερα τὸ ἓν τοῦτο μόνον ἐστίν. τοῦτό ἐστιν ὃ οὐ δυνήσεται ἀναβῆναι ἐπὶ καρδίαν σαρκίνην.
+**Greek.** ἡ συζυγία ἐστὶν ἐν τούτῳ τῷ κόσμῳ ἄρσην καὶ γυνή, ὁ τόπος τῆς δυνάμεως καὶ τῆς ἀσθενείας· ἐν τῷ αἰῶνι ἄλλη ἐστὶν ἡ ὁμοιότης τῆς συζυγίας, καλοῦμεν δὲ αὐτὰ τοῖς ὀνόμασι τούτοις. εἰσὶ δὲ ἄλλα ὑψηλότερα παρὰ πᾶν ὄνομα ὀνομαζόμενον, καὶ ὑψηλότερα τῶν ἰσχυρῶν. ὅπου γάρ ἐστι βία, ἐκεῖ εἰσιν οἱ κρείσσονες τῆς δυνάμεως. ἐκεῖνα οὐκ ἔστιν ἓν καὶ ἄλλο, ἀλλ’ ἀμφότερα τὸ ἓν τοῦτο μόνον ἐστίν. τοῦτό ἐστιν ὃ οὐ δυνήσεται ἀναβῆναι ἐπὶ καρδίαν σαρκίνην.
 
-**English.** The yoking in this world is male and woman, the place of power and of weakness; in the aeon the form of the yoking is another, though we call them by these names. But there are others, higher than every name that is named, and higher than the strong. For where there is force, there are those better than power. Those are not one and another: both are this one alone. This is what will not be able to come up upon a heart of flesh.
+**English.** The yoking in this world is male and woman, the place of power and of weakness; in the aeon the likeness of the yoking is another, though we call them by these names. But there are others, higher than every name that is named, and higher than the strong. For where there is force, there are those better than power. Those are not one and another: both are this one alone. This is what will not be able to come up upon a heart of flesh.
 
-- ⲉⲓⲛⲉ "form" is εἶδος. ϫⲱⲱⲣⲉ "strong" is ἰσχυρός (ἄγγελον ἰσχυρόν, Rev 5:2; ἰσχυρὸς κύριος ὁ θεός, 18:8, in relation). ⲃⲓⲁ and ⲟⲛⲟⲙⲁⲍⲉ are the Coptic's own Greek words.
+- ⲉⲓⲛⲉ "likeness" is ὁμοιότης, with ὅμοιος (unit 87), apart from the Coptic's loan ⲉⲓⲇⲟⲥ (unit 90). ϫⲱⲱⲣⲉ "strong" is ἰσχυρός (ἄγγελον ἰσχυρόν, Rev 5:2; ἰσχυρὸς κύριος ὁ θεός, 18:8, in relation). ⲃⲓⲁ and ⲟⲛⲟⲙⲁⲍⲉ are the Coptic's own Greek words.
 - ⲉⲓ ⲉϩⲣⲁⲓ ⲉϫⲛ̄ ⲫⲏⲧ "come up upon the heart" is ἀναβαίνειν ἐπὶ καρδίαν (1 Cor 2:9; Isa 65:16–17 LXX, checks); ϩⲏⲧ ⲛ̄ⲥⲁⲣⲝ, καρδία σαρκίνη (Ezek 36:26 LXX, a check). ὑπεράνω … παντὸς ὀνόματος ὀνομαζομένου (Eph 1:21) is a check.
 
 ### 82 · ll. 888–893
@@ -1143,3 +1143,67 @@ Units not yet composed are not printed. The closing (frame §4.2) follows unit 9
 - The body turns here to its addressees, in the second person plural: ὑμεῖς δὲ … μὴ ἀγαπᾶτε τὸν κόσμον. The eastern letter says the same words: μὴ ἀγαπᾶτε τὸν κόσμον (1 John 2:15). This is an eastern relation, and the letter's voice in the body.
 - ⲙⲓⲥⲉ "bear" is τίκτω, by rule R: the woman in travail, ἵνα ὅταν τέκῃ (Rev 12:2, 4, 5). ϫⲡⲟ stays γεννάω. ⲉⲓⲛⲉ "resemble" is ὅμοιος (ὅμοιον υἱὸν ἀνθρώπου, Rev 1:13). ⲛⲟⲉⲓⲕ is μοιχός, with μοιχεία (unit 30).
 - ϩⲧⲟⲣ "necessity" is ἀνάγκη, as ϩⲁⲡⲥ̄ is at unit 17. ⲡⲟⲗⲗⲁⲕⲓⲥ and ⲕⲟⲓⲛⲱⲛⲉⲓ are the Coptic's own Greek words.
+
+### 88 · ll. 968–991
+
+**Coptic.** ϣⲁⲣⲉ ⲡⲣⲱⲙⲉ ⲧⲱϩ ⲙⲛ̅ ⲡⲣⲱⲙⲉ ϣ̣ⲁⲣⲉ ⲡϩⲧⲟ ⲧⲱϩ ⲙⲛ̅ ⲡϩⲧⲟ · ϣⲁⲣⲉ ⲡⲉⲓ[ⲱ ⲧ]ⲱϩ ⲙⲛ̅ ⲡⲉⲓⲱ · ⲛ̅ⲅⲉⲛⲟⲥ ⲛⲉϣⲁⲩⲧⲱϩ [ⲙⲛ̅] ⲛⲟⲩϣⲃⲣ̅ⲅⲉⲛⲟⲥ · ⲧⲁⲉⲓ ⲧⲉ ⲑⲉ ⲉϣⲁʼ[ⲣⲉ] ⲡ̣ⲡ<ⲛⲁ> ⲧⲱϩ ⲙⲛ̅ ⲡ<ⲡⲛⲁ> ⲁⲩⲱ ⲡⲗⲟ[ⲅⲟⲥ] ϣⲁϥⲣ̅ⲕ̣[ⲟ]ⲓ̣ⲛⲱ̣[ⲛ]ⲉⲓ ⲙⲛ̅ ⲡⲗⲟⲅⲟⲥ [ⲁⲩⲱ ⲡⲟ]ⲩⲟ̣[ⲉⲓⲛ ϣⲁ]ϥ̣ⲣ̅ⲕⲟⲓⲛⲱⲛⲉⲓ [ⲙⲛ̅ ⲡⲟⲩⲟⲉⲓⲛʼ · ⲉⲕ]ϣ̣ⲁϣⲱⲡⲉ ⲣ̅ⲣⲱⲙⲉ [ⲡⲣⲱⲙ]ⲉ̣ ⲡ̣ⲉ̣[ⲧⲛⲁ]ⲙ̣ⲉⲣⲓⲧⲕʼ · ⲉⲕϣⲁϣⲱⲡⲉ [ⲙ̅<ⲡⲛⲁ>] ⲡ<ⲡⲛⲁ> ⲡⲉⲧⲛⲁϩⲱⲧⲣ̅ ⲉⲣⲟⲕʼ · ⲉⲕʼ[ϣⲁⲛϣ]ⲱⲡⲉ ⲛ̅ⲗⲟⲅⲟⲥ ⲡⲗⲟⲅⲟⲥ ⲡⲉⲧʼⲛⲁⲧⲱϩ ⲛⲙ̅ⲙⲁⲕʼ · ⲉ[ⲕ]ϣⲁⲛϣⲱⲡⲉ ⲛ̅ⲟⲩⲟⲉⲓⲛ ⲡⲟⲩⲟⲉⲓⲛ ⲡⲉⲧⲛⲁⲣ̅ⲕⲟⲓⲛⲱⲛⲉⲓ ⲛⲙ̅ⲙⲁⲕʼ · ⲉⲕʼϣⲁⲛϣⲱⲡⲉ ⲛ̅ⲛⲁ ⲡⲥⲁ ⲛϩⲣⲉ ⲛⲁ ⲡⲥⲁ ⲛϩⲣⲉ ⲛⲁⲙ̅ⲧⲟⲛʼ ⲙ̅ⲙⲟⲟⲩʼ ⲉϩⲣⲁⲓ̈ ⲉϫⲱⲕʼ · ⲉⲕϣⲁⲛϣⲱⲡⲉ ⲛ̅ϩⲧⲟ ⲏ ⲛ̅ⲉⲓⲱ ⲏ ⲙ̅ⲙⲁⲥⲉ ⲏ ⲛ̅ⲟⲩϩⲟⲟⲣʼ ⲏ ⲛⲉⲥⲟⲟⲩ ⲏ ϭⲉ ϩⲛ̅ ⲛⲉⲑⲏⲣⲓⲟⲛ ⲉⲧⲛ̅ⲡⲥⲁ ⲛⲃⲟⲗ ⲙⲛ̅ ⲛⲉⲧⲙ̅ⲡⲥⲁ ⲙⲡⲓⲧⲛ̅ ϥⲛⲁϣⲙⲉⲣⲓⲧⲕʼ ⲁⲛ ⲟⲩⲧⲉ ⲡⲣⲱⲙⲉ ⲟⲩⲧⲉ ⲡⲡ<ⲛⲁ> ⲟⲩⲧⲉ ⲡⲗⲟⲅⲟⲥ ⲟⲩⲧⲉ ⲡⲟⲩⲟⲉⲓⲛ · ⲟⲩⲧⲉ ⲛⲁⲡⲥⲁ ⲛⲧⲡⲉ ⲟⲩⲧⲉ ⲛⲁ ⲡⲥⲁ ⲛϩⲟⲩⲛ ⲥⲉⲛⲁϣⲙ̅ⲧⲟⲛʼ ⲙ̅ⲙⲟⲟⲩ ⲁⲛʼ ϩⲣⲁⲓ̈ ⲛ̅ϩⲏⲧⲕʼ ⲁⲩⲱ ⲙⲛ̅ⲧⲁⲕʼ ⲙⲉⲣⲟⲥ ϩⲣⲁⲓ̈ ⲛ̅ϩⲏⲧⲟⲩ
+
+**Greek.** ὁ ἄνθρωπος μίγνυται τῷ ἀνθρώπῳ, ὁ ἵππος μίγνυται τῷ ἵππῳ, ὁ ὄνος μίγνυται τῷ ὄνῳ· τὰ γένη μίγνυται τοῖς συγγενέσιν αὐτῶν. οὕτως τὸ πνεῦμα μίγνυται τῷ πνεύματι, καὶ ὁ λόγος κοινωνεῖ τῷ λόγῳ, [καὶ τὸ] φῶς [κοινωνεῖ τῷ φωτί]. ἐὰν γένῃ ἄνθρωπος, [ὁ ἄνθρωπος] ἀγαπήσει σε· ἐὰν γένῃ [πνεῦμα], τὸ πνεῦμα συζευχθήσεταί σοι· ἐὰν γένῃ λόγος, ὁ λόγος μιγήσεταί σοι· ἐὰν γένῃ φῶς, τὸ φῶς κοινωνήσει σοι· ἐὰν γένῃ τῶν ἄνω, οἱ ἄνω ἀναπαύσονται ἐπὶ σέ. ἐὰν γένῃ ἵππος ἢ ὄνος ἢ μόσχος ἢ κύων ἢ πρόβατον ἢ ἄλλο τι τῶν θηρίων τῶν ἔξω καὶ τῶν κάτω, οὐ δυνήσεταί σε ἀγαπῆσαι οὔτε ὁ ἄνθρωπος οὔτε τὸ πνεῦμα οὔτε ὁ λόγος οὔτε τὸ φῶς· οὔτε οἱ ἄνω οὔτε οἱ ἔσω δυνήσονται ἀναπαύσασθαι ἐν σοί, καὶ οὐκ ἔχεις μέρος ἐν αὐτοῖς.
+
+**English.** Human mixes with human, horse mixes with horse, ass mixes with ass: kinds mix with their own kin. So spirit mixes with spirit, and word has union with word, [and] light [has union with light]. If you become human, [the human] will love you; if you become [spirit], the spirit will be yoked to you; if you become word, the word will mix with you; if you become light, the light will have union with you; if you become one of those above, those above will rest upon you. If you become a horse, or an ass, or a calf, or a dog, or a sheep, or any other of the beasts that are outside and below, neither human nor spirit nor word nor light will be able to love you; neither those above nor those within will be able to rest in you; and you have no part in them.
+
+- ϩⲟⲟⲣ "dog" is κύων: ἔξω οἱ κύνες (Rev 22:15). The beasts "outside" are the city's outside. In relation.
+- ⲙⲉⲣⲟⲥ is the Coptic's own Greek word: οὐκ ἔχεις μέρος. This is the F2 warrant for unit 50's ⟦τὸ μέρος αὐτῶν⟧, with Rev 20:6 and 22:19.
+- ⲧⲱϩ ⲙⲛ̄ "mix with" is μίγνυμι; ϣⲃ̄ⲣⲅⲉⲛⲟⲥ is συγγενής; ⲙ̄ⲧⲟⲛ "rest" is ἀναπαύομαι, with the Coptic's own ἀνάπαυσις. ⲗⲟⲅⲟⲥ is the Coptic's own λόγος.
+- ⲛⲁ ⲡⲥⲁ ⲛϩⲣⲉ, twice, and ⲛⲁ ⲡⲥⲁ ⲛ̄ⲧⲡⲉ, once, are both οἱ ἄνω. The variant spelling is recorded.
+
+### 89 · ll. 991–996
+
+**Coptic.** ⲡⲉⲧⲟ ⲛ̅ϩⲙ<ϩⲁⲗ> ⲉϩⲛⲁϥʼ ⲁⲛ ϥⲛⲁϣⲣ̅ⲉⲗⲉⲩⲑⲉⲣⲟⲥ · ⲡⲉⲛⲧⲁϩⲣ̅ⲉⲗⲉⲩⲑⲉⲣⲟⲥ ⲙ̅ⲡⲉϩⲙⲟⲧʼ ⲙ̅ⲡⲉϥϫⲟⲉⲓⲥ ⲁⲩⲱ ⲁϥⲧⲁϥϥʼ ⲉⲃⲟⲗ ⲟⲩⲁⲁϥʼ ⲁⲩⲙⲛ̅ⲧϩ<ⲙϩⲁⲗ> ⲟⲩⲕⲉⲧⲓ ϥⲛⲁϣⲣ̅ⲉⲗⲉⲩⲑⲉⲣⲟⲥ
+
+**Greek.** ὁ δοῦλος ὢν ἄκων δυνήσεται γενέσθαι ἐλεύθερος· ὁ γενόμενος ἐλεύθερος τῇ χάριτι τοῦ κυρίου αὐτοῦ καὶ πωλήσας ἑαυτὸν εἰς δουλείαν οὐκέτι δυνήσεται γενέσθαι ἐλεύθερος.
+
+**English.** One who is a slave unwillingly will be able to become free. One who has become free by the favour of the master, and has sold oneself into slavery, will no longer be able to become free.
+
+- ϯ ⲉⲃⲟⲗ "sell" is πωλέω: no one can buy or sell (ἀγοράσαι ἢ πωλῆσαι) but the one with the mark (Rev 13:17). The cargo of Babylon, σωμάτων, καὶ ψυχὰς ἀνθρώπων (18:13), is in relation. The buying of unit 5 is the other side of this.
+
+### 90 · ll. 996–1011
+
+**Coptic.** ⲧ<ⲙⲛ>ⲧⲟⲩⲟⲉⲓⲉ ⲙ̅ⲡⲕⲟⲥⲙⲟⲥ ϩⲓⲧⲛ̅ ϥⲧⲟⲟⲩ ⲛ̅ⲉⲓⲇⲟⲥ · ϣⲁⲩⲟⲗⲟⲩ ⲉϩⲟⲩⲛ ⲁⲧⲁⲡⲟⲑⲏⲕⲏ ϩⲓⲧⲛ̅ ⲟⲩⲙⲟⲟⲩ ⲙⲛ̅ⲛⲟⲩⲕⲁϩ ⲙⲛ̅ⲛⲟⲩⲡ<ⲛⲁ> ⲙⲛ̅ⲛⲟⲩⲟⲉⲓⲛ ⲁⲩⲱ ⲧ<ⲙⲛⲧ>ⲟⲩⲉⲓⲉ ⲙ̅ⲡⲛⲟⲩⲧⲉ ⲧⲉⲉⲓϩⲉ ⲟⲛ ϩⲓⲧⲛ̅ ϥⲧⲟⲟⲩ ϩⲓⲧⲛ̅ ⲟⲩⲡⲓⲥⲧⲓⲥ ⲙⲛ̅ⲛⲟⲩϩⲉⲗⲡⲓⲥ ⲙⲛ̅ⲛⲟⲩⲁⲅⲁⲡⲏ ⲙⲛ̅ ⲟⲩⲅⲛⲱⲥⲓⲥ · ⲡⲛ̅ⲕⲁϩ ⲧⲉ ⲧʼⲡⲓⲥⲧⲓⲥ ⲧⲁⲓ̈ ⲉⲛʼϫⲉ ⲛⲟⲩⲛⲉ ϩⲣⲁⲓ̈ ⲛ̅ϩⲏⲧⲥ̅ · ⲡⲙⲟ[ⲟ]ⲩ̣ [ⲇⲉ] ⲧⲉ ⲑⲉⲗⲡⲓⲥ ⲉⲃⲟⲗ ϩⲓⲧⲟⲟⲧⲥ̅ ⲉ[ⲛⲥⲟ]ⲉⲓϣ · ⲡⲡ<ⲛⲁ> ⲧⲉ ⲧⲁⲅⲁⲡⲏ ⲉⲃⲟⲗ [ϩⲓⲧⲟ]ⲧⲟϥʼ ⲉⲛⲁⲩCⲁⲛⲉ · ⲡⲟⲩⲟⲉⲓⲛ ⲇ[ⲉ ⲧⲉ] ⲧⲅⲛⲱⲥⲓⲥ ⲉⲃⲟ[ⲗ ϩ]ⲓ̣ⲧ̣[ⲟⲟ]ⲧⲥ̅ ⲧⲛ̣̅ⲡ[ⲱϩʼ] ⲧⲭⲁⲣⲓⲥ ⲥⲟ ⲛ̅ϥ[ⲧⲟⲟⲩ ⲙ̅]ⲙ[ⲉⲓⲛⲉ · ⲥⲟ ⲣ̅]ⲣⲙⲛ̅ⲕⲁϩ · ⲥⲟ ⲣ̅ⲣ[ⲙ̅ⲙ̅ⲡⲉ ......] ⲧⲡⲉ ⲛ̅ⲧⲉ ⲧⲡⲉ ⲁⲩ[..]ϩⲛ̣̅ [..]
+
+**Greek.** ἡ γεωργία τοῦ κόσμου διὰ τεσσάρων εἰδῶν συνάγεται εἰς τὴν ἀποθήκην, δι’ ὕδατος καὶ γῆς καὶ πνεύματος καὶ φωτός· καὶ ἡ γεωργία τοῦ θεοῦ ὡσαύτως διὰ τεσσάρων, διὰ πίστεως καὶ ἐλπίδος καὶ ἀγάπης καὶ γνώσεως. ἡ γῆ ἡμῶν ἡ πίστις ἐστίν, ἐν ᾗ ῥιζούμεθα· τὸ [δὲ] ὕδωρ ἡ ἐλπίς, δι’ ἧς [βοσκόμεθα]· τὸ πνεῦμα ἡ ἀγάπη, δι’ ἧς αὐξάνομεν· τὸ [δὲ] φῶς ἡ γνῶσις, δι’ ἧς [ἀκμάζομεν]. ἡ χάρις [τετραπλῆ ἐστιν]· ἔστι χοϊκή, ἔστιν [ἐπουράνιος], ⟦ἔστιν ἐκ τοῦ οὐρανοῦ τοῦ καινοῦ, ἔστιν ἐκ⟧ τοῦ οὐρανοῦ τοῦ οὐρανοῦ, ⟦καὶ ἐν αὐτῷ⟧.
+
+**English.** The farming of the world is gathered into the storehouse through four kinds, through water and earth and wind and light; and God's farming likewise is through four, through faith and hope and love and knowledge. Our earth is faith, in which we take root; [and] the water is hope, through which we [are fed]; the wind is love, through which we grow; [and] the light is knowledge, through which we [ripen]. Grace is [fourfold]: it is earthly, it is [heavenly], ⟦it is from the new heaven, it is from⟧ the heaven of heaven, ⟦and in it⟧.
+
+- ⲉⲓⲇⲟⲥ, ⲁⲡⲟⲑⲏⲕⲏ, ⲁⲩⲝⲁⲛⲉ, ⲭⲁⲣⲓⲥ are the Coptic's own Greek words. ⲡⲛⲉⲩⲙⲁ is here the wind, and the Greek keeps the Coptic's one word.
+- [ἀκμάζομεν], the received ⲡ[ⲱϩ] "ripen", by rule R: ἤκμασαν αἱ σταφυλαὶ αὐτῆς (Rev 14:18), the vintage of the earth. ⲥⲟⲉⲓϣ is βόσκω, as at units 11 and 21. ⲛⲟⲩⲛⲉ "root" gives ῥιζόω.
+- ⟦ἔστιν ἐκ τοῦ οὐρανοῦ τοῦ καινοῦ, ἔστιν ἐκ⟧, F1 and F3: the unit counts four kinds and names three, earthly, heavenly, and "the heaven of heaven" (ⲧⲡⲉ ⲛ̄ⲧⲉ ⲧⲡⲉ, ὁ οὐρανὸς τοῦ οὐρανοῦ, Deut 10:14 LXX, a check). The fourth is filled from οὐρανὸν καινὸν καὶ γῆν καινήν (Rev 21:1). ⟦καὶ ἐν αὐτῷ⟧, F1: the last letters, ]ϩⲛ̄, "in". θεοῦ γεώργιον (1 Cor 3:9) is a check.
+
+### 91 · ll. 1011–1035
+
+**Coptic.** [ⲟⲩⲙⲁⲕⲁ]ⲣⲓⲟⲥ ⲡⲉ ⲡⲁⲉⲓ ⲉⲙʼⲡⲉϥⲗ̅ⲗ[.... ⲛ̅] ⲛⲟⲩⲯⲩⲭⲏ · ⲡⲁⲉⲓ ⲡⲉ ⲓⲥ̅ ⲡ<ⲭⲥ> ⲁϥⲣ̅ⲁⲡⲁⲛⲧⲁ ⲙ̅ⲡⲙⲁ ⲧⲏⲣϥʼ · ⲁⲩⲱ ⲙ̅ⲡⲉϥⲣ̅ⲃⲁⲣⲉⲓ ⲗ̅ⲗⲁⲁⲩ ⲉⲧⲃⲉ ⲡⲁⲉⲓʼ ⲟⲩⲙⲁⲕⲁⲣⲓⲟⲥ ⲡⲉ ⲡⲁⲉⲓ ⲛ̅ⲧⲉⲉⲓⲙⲓⲛⲉ · ϫⲉ ⲟⲩⲧⲉⲗⲉⲓⲟⲥ ⲣ̅ⲣⲱⲙⲉ ⲡⲉ · ⲡⲁⲉⲓ ⲅⲁⲣʼ ⲡⲗⲟⲅⲟⲥ ϫⲛⲟⲩⲛʼ ⲙ̅ⲙⲟⲛ ⲉⲣⲟϥʼ ϩⲱⲥ [2ⲥ]2ⲙⲟⲕϩ ⲁⲥⲉϩⲉ ⲡⲁⲉⲓ ⲉⲣⲁⲧϥʼ · ⲡⲱⲥ ⲧⲛ̅ⲛⲁϣⲣ̅ⲕⲁⲧⲟⲣⲑⲟⲩ ⲙ̅ⲡⲉⲉⲓⲛⲟϭ · ⲡⲱⲥ ⲉϥⲛⲁϯ ⲁⲛⲁⲡⲁⲩⲥⲓⲥ ⲛ̅ⲟⲩⲟⲛʼ ⲛⲓⲙ · ϩⲁ ⲧⲉϩⲏ ⲛ̅ϩⲱⲃ ⲛⲓⲙʼ ϣϣⲉ ⲁⲛ ⲉⲗ̅ⲗⲩⲡⲉⲓ ⲗ̅ⲗⲁⲁⲩ ⲉⲓⲧⲉ ⲛⲟϭ ⲉⲓⲧⲉ ⲕⲟⲩⲉⲓ ⲏ ⲁⲡⲓⲥⲧⲟⲥ ⲏ ⲡⲓⲥⲧⲟⲥ ⲉⲓⲧⲁ ⲁϯ ⲁⲛⲁⲡⲁⲩⲥⲓⲥ ⲛ̅ⲛⲉⲧⲙ̅ⲧⲟⲛʼ ⲙ̅ⲙⲟⲟⲩ ϩⲛ̅ ⲛⲉⲧⲛⲁⲛⲟⲩⲟⲩ ⲟⲩⲛ̅ ϩⲟⲉⲓⲛⲉ ⲉⲧⲟⲩⲛⲟϥⲣⲉ ⲧⲉ ⲉϯ ⲁⲛⲁⲡⲁⲩⲥⲓⲥ ⲙ̅ⲡⲉⲧʼϣⲟⲟⲡʼ ⲕⲁⲗⲱⲥ · ⲡⲉϯⲣⲉ ⲙ̅ⲡⲉⲧⲛⲁⲛⲟⲩϥʼ ⲙⲛ̅ ϭⲟⲙʼ ⲙ̅ⲙⲟϥ ⲛ̅ϥϯ ⲁⲛⲁⲡⲁⲩⲥⲓⲥ ⲛ̅ⲛⲁⲉⲓ · [2ϥ]2ϥⲓ ⲅⲁⲣ ⲁⲛʼ ⲙ̅ⲡⲉⲧⲉϩⲛⲁϥʼ · ⲙⲛ̅ ϭⲟⲙ ⲇⲉ ⲙ̅ⲙⲟϥ ⲁⲗⲗⲩⲡⲉⲓʼ ⲉϥʼⲧⲙ̅ⲧⲣⲟⲩⲣ̅ⲑⲗⲓⲃⲉ ⲙ̅ⲙⲟⲟⲩ · ⲁⲗⲗⲁ ⲡⲉⲧϣⲱⲡⲉ ⲕⲁⲗⲱⲥ ϩⲛ̅ⲥⲟⲡʼ ϣⲁϥʼⲗ̅ⲗⲩⲡⲉⲓ ⲙ̅ⲙⲟⲟⲩ · ϥϣⲟⲟⲡʼ ⲁⲛʼ ⲛ̅ⲧⲉⲉⲓϩⲉ · ⲁⲗⲗⲁ ⲧⲟⲩⲕⲁⲕⲓⲁ ⲧⲉ ⲉⲧⲣ̅ⲗⲩⲡⲉⲓ ⲙ̅ⲙⲟⲟⲩ · ⲡⲉⲧⲉⲩⲛ̅ⲧⲁϥʼ ⲙ̅ⲙⲁⲩ ⲛ̅ⲧⲫⲩⲥⲓⲥ ϥϯ ⲟⲩⲛⲟϥ ⲙ̅ⲡⲉⲧⲛⲁⲛⲟⲩϥʼ · ϩⲟⲉⲓⲛⲉ ⲇⲉ ⲉⲃⲟⲗ ϩⲛ̅ ⲡⲁⲉⲓ ⲥⲉⲗ̅ⲗⲩⲡⲉⲓ ⲕⲁⲕⲱⲥ
+
+**Greek.** [μακάριός] ἐστιν ὁ μὴ [λυπήσας] ψυχήν. οὗτός ἐστιν Ἰησοῦς ὁ Χριστός· ἀπήντησε τῷ τόπῳ ὅλῳ, καὶ οὐκ ἐβάρησεν οὐδένα. διὰ τοῦτο μακάριός ἐστιν ὁ τοιοῦτος, ὅτι τέλειος ἄνθρωπός ἐστιν. τοῦτον γὰρ ὁ λόγος ἐπερωτᾷ ἡμᾶς, ὡς δύσκολον ἀνορθῶσαι τοῦτον. πῶς δυνησόμεθα κατορθῶσαι τὸ μέγα τοῦτο; πῶς δώσει ἀνάπαυσιν πᾶσιν; πρὸ πάντων οὐ πρέπει λυπῆσαί τινα, εἴτε μέγαν εἴτε μικρόν, ἢ ἄπιστον ἢ πιστόν, εἶτα δοῦναι ἀνάπαυσιν τοῖς ἀναπαυομένοις ἐν τοῖς ἀγαθοῖς. εἰσί τινες οἷς συμφέρει δοῦναι ἀνάπαυσιν τῷ καλῶς ἔχοντι. ὁ ποιῶν τὸ ἀγαθὸν οὐ δύναται δοῦναι ἀνάπαυσιν τούτοις, οὐ γὰρ αἴρει ὃ θέλει· οὐ δύναται δὲ λυπῆσαι, μὴ ποιῶν αὐτοὺς θλίβεσθαι. ἀλλ’ ὁ καλῶς ἔχων ἐνίοτε λυπεῖ αὐτούς· οὐκ ἔστιν οὕτως, ἀλλ’ ἡ κακία αὐτῶν ἐστιν ἡ λυποῦσα αὐτούς. ὁ ἔχων τὴν φύσιν δίδωσι χαρὰν τῷ ἀγαθῷ· τινὲς δὲ ἐκ τούτου λυποῦνται κακῶς.
+
+**English.** [Blessed] is the one who has not [grieved] a soul. This is Jesus the Christ: he met the whole place, and burdened no one. For this reason blessed is the one of this kind, for this is a perfect human. For of this one the word asks us, since it is hard to set such a one upright. How shall we be able to achieve this great thing? How will such a one give rest to all? Before everything, it is not fitting to grieve anyone, whether great or small, unbeliever or believer, and then to give rest to those who rest in good things. There are some whom it profits to give rest to the one who is well. The one who does good cannot give rest to these, for that one does not take whatever that one wants; but neither can that one grieve them, not causing them affliction. But the one who is well sometimes grieves them: it is not so, but it is their own wickedness that grieves them. The one who has the nature gives joy to the good; but some, by this, are grieved badly.
+
+- [λυπήσας], F1 as received: the unit's own ⲗⲩⲡⲉⲓ. ⲗⲩⲡⲉⲓ, ⲁⲡⲁⲛⲧⲁ, ⲃⲁⲣⲉⲓ, ⲕⲁⲧⲟⲣⲑⲟⲩ, ⲑⲗⲓⲃⲉ, ⲕⲁⲕⲓⲁ, ⲕⲁⲗⲱⲥ, ⲡⲓⲥⲧⲟⲥ, ⲁⲡⲓⲥⲧⲟⲥ are the Coptic's own Greek words. The loan ⲑⲗⲓⲃⲉ is θλίβω, so unit 10's fill is not θλίβω (see unit 10).
+- He burdened no one: οὐ βάλλω ἐφ’ ὑμᾶς ἄλλο βάρος (Rev 2:24, Thyatira), in relation; τοὺς μικροὺς καὶ τοὺς μεγάλους (Rev 11:18; 19:5; 20:12) as well.
+- ⲥⲉϩⲉ ⲉⲣⲁⲧ⸗ is ἀνορθόω (units 63, 67), beside the Coptic's own κατορθόω; ϩⲁ ⲧⲉϩⲏ with a noun is πρό (unit 65); ϥⲓ is αἴρω.
+
+### 92 · ll. 1035–1060
+
+**Coptic.** ⲟⲩϫⲉⲥϩⲛ̅ⲛⲏⲉⲓʼ ⲁϥϫⲡⲉ ⲛ̅ⲕⲁ ⲛⲓⲙ ⲉⲓⲧⲉ ϣⲏⲣⲉ ⲉⲓⲧⲉ ϩⲙ<ϩⲁⲗ> ⲉⲓⲧⲉ ⲧⲃⲛⲏ ⲉⲓⲧⲉ ⲟⲩϩⲟⲣʼ ⲉⲓⲧⲉ ⲣⲓⲣʼ ⲉⲓⲧⲉ ⲥⲟⲩⲟʼ [ⲉⲓⲧⲉ] ⲉ̣ⲓⲱⲧʼ ⲉⲓⲧⲉ ⲧⲱϩ ⲉⲓⲧⲉ ⲭⲟⲣⲧⲟⲥ ⲉⲓⲧⲉ [...]. ⲉⲓⲧⲉ ⲁϥ ⲁⲩⲱ ⲃⲁⲗⲁⲛⲟⲥ · ⲟⲩⲥⲁⲃⲉ [ⲇⲉ ⲡ]ⲉ · ⲁⲩⲱ ⲁϥⲉⲓⲙⲉ ⲛ̅ⲧʼⲧⲣⲟⲫⲏ ⲙ̅ⲡⲟⲩⲁ [ⲡⲟⲩⲁ] · ⲛ̅ϣⲏⲣ̣[ⲉ] ⲙ̣ⲉⲛ̣ʼ ⲁ̣ϥⲕⲉ ⲁⲣⲧⲟⲥ ϩⲁⲣⲱ[ⲟⲩ ....]ⲁ̣ⲁ[.... · ⲛ̅]ϩ̣ⲙ<ϩⲁⲗ> ⲇⲉ ⲁϥⲕⲉ ⲕⲓ[.....ϩⲁⲣⲱⲟⲩ ϩⲓ ⲉ]ⲃⲣⲉ · ⲁⲩⲱ ⲛ̅ⲧⲃⲛⲟⲟⲩ [ⲁϥʼⲛⲉϫʼ ⲉⲓ]ⲱ̣[ⲧ ϩ]ⲁ̣ⲣⲱⲟⲩ ϩⲓ ⲧⲱϩ ϩⲓ ⲭⲟⲣʼ[ⲧⲟⲥʼ · ⲛ̅ⲟⲩ]ϩⲟⲟⲣ̅ ⲁϥⲛⲉϫ ⲕⲉⲉⲥ ϩⲁⲣⲱⲟⲩ [ⲁⲩⲱ ⲣ̅ⲣⲓⲣ ⲁ]ϥ̣ⲛⲉϫʼ ⲃⲁⲗⲁⲛⲟⲥ ϩⲁⲣⲱⲟⲩʼ ϩⲓ̈ ⲙⲁⲙⲟⲩ ⲛ̅ⲟⲉⲓⲕʼ · ⲧⲁⲉⲓ ⲧⲉ ⲑⲉ ⲙ̅ⲡⲙⲁⲑⲏʼⲧⲏⲥ ⲙ̅ⲡⲛⲟⲩⲧⲉ · ⲉϣⲱⲡⲉ ⲟⲩⲥⲁⲃⲉ ⲡⲉ ⲉϥʼⲁⲓⲥⲑⲁⲛⲉ ⲛ̅ⲧ<ⲙⲛⲧ>ⲙⲁⲑⲏⲧⲏⲥ · ⲙ̅ⲙⲟⲣʼⲫⲏ ⲛ̅ⲥⲱⲙⲁⲧⲓⲕⲏ ⲥⲉⲛⲁⲣ̅ⲁⲡⲁⲧⲁ ⲁⲛʼ ⲙ̅ⲙⲟϥʼ · ⲁⲗⲗⲁʼ ⲉϥⲛⲁϭⲱϣⲧʼ ⲛ̅ⲥⲁ ⲧⲇⲓⲁⲑⲉⲥⲓⲥ ⲛ̅ⲧⲉϥʼⲯⲩⲭⲏ ⲙ̅ⲡⲟⲩⲁ ⲡⲟⲩⲁ ⲛ̅ϥϣⲁϫⲉ ⲛⲙ̅ⲙⲁϥʼ · ⲟⲩⲛ̅ ϩⲁϩ ⲛ̅ⲑⲏⲣⲓⲟⲛ ϩⲙ̅ ⲡⲕⲟⲥⲙⲟⲥ ⲉⲩⲟ ⲙ̅ⲙⲟⲣⲫⲏ ⲣ̅ⲣⲱⲙⲉ · ⲛⲁⲉⲓ ⲉϥʼϣⲁⲥⲟⲩⲱⲛⲟⲩ ⲣ̅ⲣⲓⲣ ⲙⲉⲛʼ ϥⲛⲁⲛⲉϫʼ ⲃⲁⲗⲁⲛⲟⲥ ⲉⲣⲟⲟⲩ ⲛ̅ⲧⲃⲛⲟⲟⲩ ⲇⲉ ϥⲛⲁⲛⲉϫʼ ⲉⲓⲱⲧʼ ⲉⲣⲟⲟⲩ ϩⲓ ⲧⲱϩ ϩⲓ ⲭⲟⲣⲧⲟⲥ ⲛ̅ⲟⲩϩⲟⲟⲣʼ ϥⲛⲁⲛⲉϫ ⲕⲁⲁⲥ ⲉⲣⲟⲟⲩ ⲛ̅ϩ<ⲙϩⲁⲗ> ϥⲛⲁϯ ⲛⲁⲩ ⲛ̅ϣⲟⲣⲡʼ ⲛ̅ϣⲏⲣⲉ ϥⲛⲁϯ ⲛⲁⲩ ⲛ̅ⲧⲉⲗⲉⲓⲟⲛ
+
+**Greek.** οἰκοδεσπότης ἐκτήσατο πάντα, εἴτε υἱὸν εἴτε δοῦλον εἴτε κτήνη εἴτε κύνα εἴτε χοῖρον εἴτε σῖτον [εἴτε] κριθὴν εἴτε ἄχυρον εἴτε χόρτον εἴτε ⟦ὀστᾶ⟧ εἴτε κρέας καὶ βαλάνους. σοφὸς [δὲ ἦν], καὶ ἐπέγνω τὴν τροφὴν ἑκάστου. τοῖς μὲν υἱοῖς παρέθηκεν ἄρτον ⟦καὶ κρέας⟧· τοῖς δὲ δούλοις παρέθηκε ⟦κίκι⟧ [καὶ σπόρον]· καὶ τοῖς κτήνεσιν [ἔβαλε κριθὴν] καὶ ἄχυρον καὶ χόρτον· [τοῖς] κυσὶν ἔβαλεν ὀστᾶ· [καὶ τοῖς χοίροις] ἔβαλε βαλάνους καὶ ψιχία ἄρτου. οὕτως ὁ μαθητὴς τοῦ θεοῦ· ἐὰν σοφὸς ᾖ, αἰσθάνεται τῆς μαθητείας. αἱ μορφαὶ αἱ σωματικαὶ οὐκ ἀπατήσουσιν αὐτόν, ἀλλὰ βλέψει εἰς τὴν διάθεσιν τῆς ψυχῆς ἑκάστου, καὶ λαλήσει μετ’ αὐτοῦ. εἰσὶ πολλὰ θηρία ἐν τῷ κόσμῳ ἐν μορφῇ ἀνθρώπου ὄντα· ὅταν γνῷ αὐτά, τοῖς μὲν χοίροις βαλεῖ βαλάνους, τοῖς δὲ κτήνεσι βαλεῖ κριθὴν καὶ ἄχυρον καὶ χόρτον, τοῖς κυσὶ βαλεῖ ὀστᾶ· τοῖς δούλοις δώσει τὰ πρῶτα, τοῖς υἱοῖς δώσει τὸ τέλειον.
+
+**English.** A householder acquired everything: son or slave, cattle or dog, pig or wheat, [or] barley or chaff, or grass or ⟦bones⟧, or meat and acorns. [And he was] wise, and knew the food of each. Before the sons he set bread ⟦and meat⟧; before the slaves he set ⟦castor oil⟧ [and grain]; and to the cattle [he threw barley] and chaff and grass; [to the] dogs he threw bones; [and to the pigs] he threw acorns and crumbs of bread. So it is with the disciple of God: if wise, the disciple perceives what discipleship is. The bodily forms will not deceive the disciple, who will look at the disposition of the soul of each, and speak with each. There are many beasts in the world in human form. When the disciple knows them, to the pigs the disciple will throw acorns, to the cattle barley and chaff and grass, to the dogs bones; to the slaves the disciple will give the first things, to the sons the perfect.
+
+- ϫⲡⲟ with goods for its object is κτάομαι (rule 2).
+- To the slaves the first things, to the sons the perfect: the eastern shaft's own image. Hebrews has τὰ στοιχεῖα τῆς ἀρχῆς, and milk; τελείων δέ ἐστιν ἡ στερεὰ τροφή; ἐπὶ τὴν τελειότητα φερώμεθα (Heb 5:12–6:1). This is an eastern relation; 1 Cor 3:1–2 is a check. Many beasts in human form: the number of the beast is ἀριθμὸς ἀνθρώπου (Rev 13:18), in relation.
+- The fills, in order:
+  - ⟦ὀστᾶ⟧, F1: the gap in the first list takes the bones he throws to the dogs.
+  - ⟦καὶ κρέας⟧, F1: the meat of the first list, set before the sons.
+  - ⟦κίκι⟧, F1: ⲕⲓ[…], read ⲕⲓ[ⲕⲓ], "castor oil", the letters.
+- ⲭⲟⲣⲧⲟⲥ, ⲃⲁⲗⲁⲛⲟⲥ, ⲁⲣⲧⲟⲥ, ⲁⲓⲥⲑⲁⲛⲉ, ⲙⲁⲑⲏⲧⲏⲥ, ⲙⲟⲣⲫⲏ, ⲥⲱⲙⲁⲧⲓⲕⲏ, ⲇⲓⲁⲑⲉⲥⲓⲥ are the Coptic's own Greek words. ⲉⲓⲱⲧ "barley" is κριθή (Rev 6:6) and ⲧⲃⲛⲏ κτῆνος.
+- ⲕⲉ, the prenominal of ⲕⲱ, is τίθημι, here παρατίθημι, "set before". ⲛⲉϫ is βάλλω; ϭⲱϣⲧ is βλέπω, as at unit 61; ⲉⲓⲙⲉ is ἐπιγινώσκω; ⲥⲟⲩⲱⲛ⸗ γινώσκω.
