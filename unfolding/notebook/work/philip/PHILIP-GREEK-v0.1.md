@@ -53,7 +53,7 @@ The Coptic is printed from the seat's Unicode layer with the lines run together.
 
 ## 4. Stage
 
-Units composed: 70 of 97 (1–70).
+Units composed: 79 of 97 (1–79).
 Units not yet composed are not printed. The closing (frame §4.2) follows unit 97 when the body is complete.
 
 ## 5. The letter
@@ -927,3 +927,115 @@ Units not yet composed are not printed. The closing (frame §4.2) follows unit 9
 - ⟦καὶ ἔχουσιν ἐξουσίαν⟧, F3: the letters ]ⲥⲓⲁ read as ⲉⲝⲟⲩ]ⲥⲓⲁ; δώσω αὐτῷ ἐξουσίαν ἐπὶ τῶν ἐθνῶν (Rev 2:26, Thyatira).
 - ⟦ἐθνῶν⟧, F3: ⲛ̄ⲛⲉ[…] after ⲛⲉⲟⲟⲩ, "the glories of the nations": τὴν δόξαν καὶ τὴν τιμὴν τῶν ἐθνῶν (Rev 21:24, 26). The letters before ⲙ̄ⲙⲟⲟⲩ ⲁⲛ are unresolved.
 - ϩⲣ̄ⲃ "likeness" is ὁμοίωμα, apart from the Coptic's loan ⲙⲟⲣⲫⲏ (unit 51). ⲣ̄ϩⲩⲡⲏⲣⲉⲧⲉⲓ and ⲣ̄ⲇⲓⲁⲕⲟⲛⲉⲓ are the Coptic's own Greek verbs, kept apart; ⲑⲉⲱⲣⲉⲓⲁ is its own word too. The slave and the free of unit 2 return. His servants will serve him (Rev 22:3): in relation.
+
+### 71 · ll. 759–765
+
+**Coptic.** ⲛⲉ[..........ⲃ]ⲱⲕʼ ⲉⲡⲓⲧⲛ̅ ⲉⲡⲙⲟ[ⲟⲩ ........] ⲉⲃⲟⲗʼ ⲉϥⲛⲁⲥⲟⲧϥʼ [.........]ⲕʼ ⲉⲃⲟⲗ ⲛ̅ϭⲓ ⲛⲉⲛʼⲧⲁϩ[......] ϩⲙ̅ ⲡⲉϥⲣⲁⲛ · ⲡⲉϫⲁϥ ⲅⲁⲣ [ϫⲉ ⲧⲁⲉⲓ ⲧⲉ ⲑ]ⲉ ⲉⲛⲁϫⲱⲕʼ ⲉⲃⲟⲗ ⲛ̅ⲇⲓⲕ[1ⲁⲓ]1ⲟⲥⲩⲛⲏ ⲛⲓⲙʼ
+
+**Greek.** ⟦ὅτε Ἰησοῦς⟧ κατέβη κάτω εἰς τὸ ὕδωρ, ⟦ἀνέβη⟧ ἐξ ⟦αὐτοῦ, ἵνα⟧ λυτρώσηται αὐτό· ⟦καὶ οὕτως πάντα⟧ πληροῦνται ὑπὸ τῶν ⟦καταβάντων⟧ ἐν τῷ ὀνόματι αὐτοῦ. εἶπε γάρ· [οὕτως] πληρώσομεν πᾶσαν δικαιοσύνην.
+
+**English.** ⟦When Jesus⟧ went down into the water, ⟦he came up⟧ out ⟦of it, so that⟧ he might redeem it; ⟦and so all things⟧ are fulfilled by those ⟦who have gone down⟧ in his name. For he said: "[So] we shall fulfil all righteousness."
+
+- ϫⲱⲕ ⲉⲃⲟⲗ "fulfil" is πληρόω, by rule R (οὐ γὰρ εὕρηκά σου ἔργα πεπληρωμένα, Rev 3:2, Sardis). The trace ]ⲕ ⲉⲃⲟⲗ before ⲛ̄ϭⲓ ⲛⲉⲛⲧⲁϩ[…] reads as the end of the same verb (F1). πρέπον ἐστὶν ἡμῖν πληρῶσαι πᾶσαν δικαιοσύνην (Matt 3:15) is a check; the Coptic's future governs.
+- ⟦ὅτε Ἰησοῦς … ἀνέβη … ἵνα⟧, F2: the baptism at the Jordan (unit 65). ⟦καταβάντων⟧, F1: the unit's own "go down into the water", in the six letters after ⲛⲉⲛⲧⲁϩ[.
+
+### 72 · ll. 765–772
+
+**Coptic.** ⲛⲉⲧϫ̣ⲱ ⲙ̣̅ⲙⲟⲥ ϫⲉ ⲥⲉⲛⲁⲙⲟⲩ ⲛ̅ϣⲟⲣⲡʼ ⲁⲩⲱ ⲥⲉⲛ̣ⲁ̣ⲧ̣ⲱⲟⲩⲛ [4ⲛ̅]4 ⲥⲉⲣ̅ⲡⲗⲁⲛⲁⲥⲑⲉ · ⲉⲩⲧⲙ̅ϫⲓ ⲛ̅ϣⲟⲣⲡʼ ⲛ̅ⲧⲁⲛⲁⲥⲧⲁⲥⲓⲥ ⲉⲩⲟⲛϩ ⲉⲩϣⲁⲙⲟⲩ ⲥⲉⲛⲁϫⲓ ⲗⲁⲁⲩ ⲁⲛ · ⲧⲁⲉⲓ ⲧⲉ ⲑⲉ ⲟⲛ ⲉⲩϫⲱ ⲙ̅ⲙⲟⲥ ⲉⲡⲃⲁⲡⲧⲓⲥⲙⲁ ⲉⲩϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ ⲟⲩⲛⲟϭ ⲡⲉ ⲡⲃⲁⲡⲧⲓⲥⲙⲁ · ϫⲉ ⲉⲩϣⲁϫⲓⲧϥʼ ⲥⲉⲛⲁⲱⲛϩ
+
+**Greek.** οἱ λέγοντες ὅτι ἀποθανοῦνται πρῶτον καὶ ἀναστήσονται πλανῶνται. ἐὰν μὴ λάβωσι πρῶτον τὴν ἀνάστασιν ζῶντες, ὅταν ἀποθάνωσιν οὐδὲν λήμψονται. οὕτως καὶ περὶ τοῦ βαπτίσματος λέγουσιν, λέγοντες ὅτι μέγα ἐστὶ τὸ βάπτισμα· ὅτι ἐὰν λάβωσιν αὐτό, ζήσονται.
+
+**English.** Those who say they will die first and then rise are in error. If they do not first receive the resurrection while they live, when they die they will receive nothing. So too they speak of baptism, saying, "Baptism is a great thing," because if they receive it they will live.
+
+- Relation: μακάριος καὶ ἅγιος ὁ ἔχων μέρος ἐν τῇ ἀναστάσει τῇ πρώτῃ· ἐπὶ τούτων ὁ δεύτερος θάνατος οὐκ ἔχει ἐξουσίαν (Rev 20:5–6). The resurrection received first; the second death of unit 48. Unit 15 returns.
+- The seat's [4 … ]4 before ⲥⲉⲣ̄ⲡⲗⲁⲛⲁⲥⲑⲉ is omitted.
+
+### 73 · ll. 772–783
+
+**Coptic.** ⲫⲓⲗⲓⲡⲡⲟⲥ ⲡⲁⲡⲟⲥⲧⲟⲗⲟⲥ ⲡⲉϫⲁϥ ϫⲉ ⲓ̈ⲱⲥⲏⲫʼ ⲡϩⲁⲙʼϣⲉʼ ⲁϥⲧⲱϭⲉ ⲛ̅ⲛⲟⲩⲡⲁⲣⲁⲇⲉⲓⲥⲟⲥ · ϫⲉ ⲛⲉϥⲣ̅ⲭⲣⲉⲓⲁ ⲛ̅ϩⲛ̅ϣⲉ ⲉϩⲟⲩⲛʼ ⲉⲧⲉϥʼⲧⲉⲭⲛⲏ · ⲛ̅ⲧⲟϥ ⲡⲉⲛⲧⲁϩⲧⲁⲙⲓⲟ ⲙ̅ⲡⲥⲧⲁⲩⲣⲟⲥ ⲉⲃⲟⲗ ϩⲛ̅ ⲛ̅ϣⲏⲛ ⲛ̅ⲧⲁϥʼⲧⲟϭⲟⲩ · ⲁⲩⲱ ⲡⲉϥϭⲣⲟϭ ⲛⲉϥʼⲟϣⲉ ⲁⲡⲉⲛⲧⲁϥⲧⲟϭϥʼ · ⲛⲉ ⲡⲉϥϭⲣⲟϭ ⲡⲉ ⲓ<ⲏⲥ> · ⲡⲧⲱϭⲉ ⲇⲉ ⲡⲉ ⲡⲉⲥxⲟⲥ · ⲁⲗⲗⲁ ⲡϣⲏⲛ ⲙ̅ⲡⲱⲛϩ ϩⲛ̅ ⲧⲙⲏⲧⲉ ⲙ̅ⲡⲡⲁⲣⲁⲇⲉⲓⲥⲟⲥ ⲁⲩⲱ ⲧⲃⲉⲛ̅ϫⲟⲉⲓⲧʼ ⲛ̅ⲧⲁ ⲡⲉⲭⲣⲉⲓⲥⲙⲁ ϣⲱⲡⲉ ⲉⲃⲟⲗʼ ⲛ̅ϩⲏⲧⲥ̅ ⲉⲃⲟⲗ ϩⲓⲧⲟⲟⲧϥʼ ⲁⲧⲁⲛⲁⲥⲧⲁⲥⲓⲥ
+
+**Greek.** Φίλιππος ὁ ἀπόστολος εἶπεν· Ἰωσὴφ ὁ τέκτων ἐφύτευσε παράδεισον, ὅτι χρείαν εἶχε ξύλων εἰς τὴν τέχνην αὐτοῦ. αὐτός ἐστιν ὁ ποιήσας τὸν σταυρὸν ἐκ τῶν ξύλων ὧν ἐφύτευσεν, καὶ τὸ γέννημα αὐτοῦ ἐκρέματο ἐπὶ τοῦ ὃ ἐφύτευσεν. τὸ γέννημα αὐτοῦ ἦν Ἰησοῦς, ἡ δὲ φυτεία ὁ σταυρός. ἀλλὰ τὸ ξύλον τῆς ζωῆς ἐν μέσῳ τοῦ παραδείσου, καὶ ἡ ἐλαία, ἐξ ἧς ἐγένετο τὸ χρῖσμα· δι’ αὐτοῦ ἡ ἀνάστασις.
+
+**English.** Philip the apostle said: "Joseph the carpenter planted a garden, because he needed wood for his craft. It was he who made the cross from the trees he planted, and his offspring hung on what he had planted. His offspring was Jesus, and the planting was the cross." But the tree of life is in the midst of the garden; and the olive tree, from which the anointing came to be: through it, the resurrection.
+
+- The one place the body names Philip, and it names him speaking: Φίλιππος ὁ ἀπόστολος εἶπεν. The frame's sender (T1, frame §4.1) stands in the body here.
+- ϣⲉ "wood" and ϣⲏⲛ "tree" are both ξύλον. The Greek word joins the tree and the cross, which the Coptic keeps as two words. This is recorded, not argued. ὃς τὰς ἁμαρτίας ἡμῶν αὐτὸς ἀνήνεγκεν … ἐπὶ τὸ ξύλον (1 Pet 2:24) is an eastern check, and ὁ κρεμάμενος ἐπὶ ξύλου (Gal 3:13) a check. ⲟϣⲉ "hang" is κρεμάννυμι.
+- The tree of life in the midst: ἐν μέσῳ τῆς πλατείας αὐτῆς … ξύλον ζωῆς (Rev 22:2); ἐν τῷ παραδείσῳ τοῦ θεοῦ (2:7). This is the F3 warrant of unit 68's fill, now F2 as well. τὸ ξύλον τῆς ζωῆς ἐν μέσῳ τῷ παραδείσῳ (Gen 2:9 LXX) is a check.
+- ⲃⲛ̄ϫⲟⲉⲓⲧ "olive tree" is ἐλαία: αἱ δύο ἐλαῖαι καὶ αἱ δύο λυχνίαι (Rev 11:4). The two witnesses, the vision's olive trees (*The Unfinished Original* §3): in relation.
+- ⲧⲱϭⲉ "plant" is φυτεύω, and its noun φυτεία; ϩⲁⲙϣⲉ is τέκτων (Matt 13:55, a check); ϭⲣⲟϭ "offspring" is γέννημα, apart from the Coptic's loan ⲥⲡⲉⲣⲙⲁ (unit 30). ⲧⲉⲭⲛⲏ and ⲡⲁⲣⲁⲇⲉⲓⲥⲟⲥ are the Coptic's own Greek words.
+
+### 74 · ll. 783–791
+
+**Coptic.** ⲡⲉⲉⲓⲕⲟⲥⲙⲟⲥ ⲟⲩⲁⲙⲕⲱⲱⲥ ⲡⲉ · ⲛ̅ⲕⲉ ⲛⲓⲙʼ ⲉⲧⲟⲩⲱⲙʼ ⲙ̅ⲙⲟⲟⲩ ϩⲣⲁⲓ̈ ⲛ̅ϩⲏⲧϥʼ ⲥⲉⲙⲟ̣[ⲩ] ϩⲱⲟⲩ ⲟⲛʼ · ⲧⲁⲗⲏⲑⲉⲓⲁ ⲟⲩⲁⲙⲱⲛϩ ⲧⲉ · ⲉⲧⲃ̣ⲉ̣ ⲡⲁ̣ⲉⲓ ⲙⲛ̅ ⲗⲁⲁⲩ ϩⲛ̅ ⲛⲉⲧʼⲥⲟⲛϣ ϩⲛ̅ ⲧ̣[ⲙⲉ] ⲛ̣ⲁ̣ⲙⲟⲩ · ⲛ̅ⲧⲁ <ⲓⲥ> ⲉⲓ ⲉⲃⲟⲗ ϩⲙ̅ ⲡⲙⲁ ⲉ[ⲧⲙ̅]ⲙⲁ̣ⲩ · ⲁⲩⲱ ⲁϥⲉⲓⲛⲉ ⲛ̅ϩⲛ̅ⲧⲣⲟⲫⲏ ⲉⲃⲟ̣ⲗ ⲙ̅ⲙⲁⲩ · ⲁⲩⲱ ⲛⲉⲧⲟⲩⲱϣ ⲁϥϯ ⲛⲁⲩ [ⲛ̅ⲟⲩ]ⲱ[ⲛϩ] ϫⲉ̣[ⲕⲁⲁⲥ] ⲛ̅ⲛⲟⲩⲙⲟⲩ
+
+**Greek.** ὁ κόσμος οὗτος πτωματοφάγος ἐστίν· πάντα τὰ ἐσθιόμενα ἐν αὐτῷ καὶ αὐτὰ ἀποθνῄσκουσιν. ἡ ἀλήθεια ζωοφάγος ἐστίν· διὰ τοῦτο οὐδεὶς τῶν τρεφομένων ἐν τῇ [ἀληθείᾳ] ἀποθανεῖται. ἐκ τοῦ τόπου ἐκείνου ἦλθεν Ἰησοῦς καὶ ἤνεγκε τροφὰς ἐκεῖθεν, καὶ τοῖς θέλουσιν ἔδωκε [ζωήν], ἵνα μὴ ἀποθάνωσιν.
+
+**English.** This world is an eater of corpses: all the things eaten in it also die. The truth is an eater of life: for this reason none of those fed in the [truth] will die. From that place Jesus came, and brought food from there; and to those who wanted it he gave [life], so that they might not die.
+
+- ⲁⲙⲕⲱⲱⲥ and ⲁⲙⲱⲛϩ are calques, as ⲁⲙⲣⲱⲙⲉ is at unit 36: πτωματοφάγος, ζωοφάγος. ⲕⲱⲱⲥ "corpse" is πτῶμα, by rule R: τὰ πτώματα αὐτῶν, the witnesses' bodies in the street (Rev 11:8–9).
+- ⲥⲟⲛϣ "fed" is τρέφω, the qualitative of ⲥⲁⲛⲟⲩϣ (unit 25); ⲧⲣⲟⲫⲏ is the Coptic's own Greek word. ⲟⲩⲱⲙ is ἐσθίω throughout.
+
+### 75 · ll. 791–811
+
+**Coptic.** ⲁⲡⲛ[ⲟⲩⲧⲉ .]..ⲉ ⲛ̅ⲟ̣[ⲩⲡⲁⲣⲁ]ⲇⲉⲓⲥⲟⲥ · ⲁⲡⲣⲱ̣[ⲙⲉ........ⲡⲁⲣⲁ]ⲇⲉⲓⲥⲟⲥ · ⲟⲩⲛ̅ ϩ[.......... ϣⲟ]ⲟⲡʼ ⲙⲛ̅ ϩⲙ̅ⲡ[............] ⲙ̅ⲡⲛⲟⲩⲧⲉ ϩⲙ̣̅ [............] ⲙⲉ · ⲛⲉⲧⲛ̅ϩⲏⲧ[ϥ...........ⲉ]ϯ ⲟⲩⲱϣ · ⲡⲓⲡⲁⲣⲁⲇ̣[ⲉⲓⲥⲟⲥ ⲡⲉ ⲡⲙⲁ ⲉ]ⲧⲟⲩⲛⲁϫⲟⲟⲥ ⲛⲁⲉⲓ ϫⲉ̣ [....ⲟⲩⲱⲙ] ⲙ̅ⲡⲁⲉⲓ ⲏ ⲙⲛ̅ⲟⲩⲱⲙʼ ⲙ̣̅[ⲡⲁⲉⲓ ⲛ̅ⲑⲉ ⲉⲧⲕ]ⲟⲩⲱϣ ⲡⲁⲉⲓ · ⲡⲙ̣ⲁ [ⲉ]ϯⲛⲁⲟⲩⲱⲙʼ ⲛ̅ⲕⲉ ⲛⲓⲙʼ ⲙ̅ⲙⲁⲩ ⲉϥϣⲟ̣[ⲟ]ⲡʼ̣ ⲙ̅ⲙⲁⲩ ⲛ̅ϭⲓ ⲡϣⲏⲛ ⲛ̅ⲧʼⲅⲛⲱⲥⲓⲥ · ⲡⲉⲧⲙ̅ⲙⲁⲩ ⲁϥⲙⲟⲩⲧʼ ⲁⲇⲁⲙ · ⲡⲉⲉⲓⲙⲁ ⲇⲉ ⲡϣⲏⲛʼ ⲛ̅ⲧⲅⲛⲱⲥⲓⲥ ⲁϥⲧⲛ̅ϩⲉ ⲡⲣⲱⲙⲉ · ⲡⲛⲟⲙⲟⲥ ⲛⲉ ⲡϣⲏⲛ ⲡⲉ · ⲟⲩⲛ̅ ϭⲟⲙʼ ⲙ̅ⲙⲟϥ ⲛ̅ϥϯ ⲧⲅⲛⲱⲥⲓⲥ ⲙ̅ⲡⲡⲉⲧⲛⲁⲛⲟⲩϥʼ ⲙⲛ̅ ⲡⲉⲑⲟⲟⲩ · ⲟⲩⲧⲉ ⲙ̅ⲡⲉϥⲗⲁϭⲉ ⲉⲣⲟϥ ϩⲙ̅ ⲡⲡⲉⲑⲟⲟⲩ ⲟⲩⲧⲉ ⲙ̅ⲡⲉϥʼⲕⲁⲁϥ ϩⲙ̅ ⲡⲡⲉⲧⲛⲁⲛⲟⲩϥ · ⲁⲗⲗⲁ ⲁϥⲧⲁⲙⲓⲟ ⲛ̅ⲟⲩⲙⲟⲩ ⲛ̅ⲛⲉⲛⲧⲁϩⲟⲩⲱⲙʼ ⲉⲃⲟⲗ ⲛ̅ϩⲏⲧϥʼ · ϩⲙ̅ ⲡⲧⲣⲉϥϫⲟⲟⲥ ⲅⲁⲣ ϫⲉ ⲟⲩⲱⲙʼ ⲡⲁⲉⲓʼ ⲙⲛ̅ⲟⲩⲱⲙʼ ⲡⲁⲉⲓ ⲁϥϣⲱⲡⲉ ⲛ̅ⲁⲣⲭⲏʼ ⲙ̅ⲡⲙⲟⲩ
+
+**Greek.** ὁ θεὸς ⟦ἐφύτευσε⟧ παράδεισον· ὁ ἄνθρωπος ⟦ἦν ἐν τῷ⟧ παραδείσῳ. εἰσὶ ⟦πολλὰ ξύλα⟧ ⟦ἐν αὐτῷ⟧, καὶ ἐν ⟦τῷ παραδείσῳ⟧ τοῦ θεοῦ ⟦τὸ ξύλον τῆς ζωῆς, τὸ τῆς ἀληθείας⟧. τὰ ἐν αὐτῷ ⟦ἐσθίω ὡς⟧ θέλω. ὁ παράδεισος οὗτος [ἐστὶν ὁ τόπος οὗ] ἐροῦσί μοι· [φάγε] τοῦτο, ἢ μὴ φάγῃς [τοῦτο, ὡς] θέλεις. ὁ τόπος ὅπου πάντα φάγομαι, ἐκεῖ ἐστι τὸ ξύλον τῆς γνώσεως. ἐκεῖνο ἀπέκτεινε τὸν Ἀδάμ· ἐνταῦθα δὲ τὸ ξύλον τῆς γνώσεως ἐζωοποίησε τὸν ἄνθρωπον. ὁ νόμος ἦν τὸ ξύλον. ἔχει δύναμιν δοῦναι τὴν γνῶσιν τοῦ ἀγαθοῦ καὶ τοῦ πονηροῦ· οὔτε ἔπαυσεν αὐτὸν ἀπὸ τοῦ πονηροῦ, οὔτε ἔθηκεν αὐτὸν ἐν τῷ ἀγαθῷ, ἀλλ’ ἐποίησε θάνατον τοῖς φαγοῦσιν ἐξ αὐτοῦ. ἐν τῷ γὰρ εἰπεῖν αὐτόν· φάγε τοῦτο, μὴ φάγῃς τοῦτο, ἐγένετο ἀρχὴ τοῦ θανάτου.
+
+**English.** God ⟦planted⟧ a garden; the human ⟦was in the⟧ garden. There are ⟦many trees⟧ ⟦in it⟧, and in ⟦the garden⟧ of God, ⟦the tree of life, the tree of the truth⟧. The things in it ⟦I eat as⟧ I wish. This garden [is the place where] they will say to me: "[Eat] this, or do not eat [that, as you] wish." The place where I will eat all things: the tree of knowledge is there. That one killed Adam; but here the tree of knowledge made the human live. The law was the tree. It has power to give the knowledge of good and evil; it neither made the human cease from evil, nor set the human in the good, but it made death for those who ate from it. For in its saying, "Eat this, do not eat that," it became the beginning of death.
+
+- ⟦ἐφύτευσε⟧, F2: ⲁⲡⲛ[ⲟⲩⲧⲉ .]..ⲉ, read ⲧⲱϭ]ⲉ, "planted", Joseph's verb in unit 73. ἐφύτευσεν κύριος ὁ θεὸς παράδεισον (Gen 2:8 LXX) is a check.
+- ⟦ἦν ἐν τῷ⟧, F2: the place where Adam was (unit 11).
+- ⟦πολλὰ ξύλα⟧ ⟦ἐν αὐτῷ⟧, F2: ⲟⲩⲛ̄ ϩ[…], read ϩ[ⲁϩ ⲛ̄ϣⲏⲛ], "many trees", as at unit 11.
+- ⟦τῷ παραδείσῳ⟧ τοῦ θεοῦ, F3: ⲙⲛ̄ ϩⲙ̄ ⲡ[…] ⲙ̄ⲡⲛⲟⲩⲧⲉ, "and in the […] of God". Ephesus's promise names it: ἐν τῷ παραδείσῳ τοῦ θεοῦ (Rev 2:7). The letters fit.
+- ⟦τὸ ξύλον τῆς ζωῆς, τὸ τῆς ἀληθείας⟧, F2 and F3: the tree of life in the midst (unit 73; Rev 2:7; 22:2); the gap ends ]ⲙⲉ, read as ⲧⲙⲉ, "the truth", the eater of life of unit 74.
+- ⟦ἐσθίω ὡς⟧, F1: the unit's own "eat as you wish".
+- ⲧⲛ̄ϩⲉ, read as ⲧⲁⲛϩⲟ "make live", is ζῳοποιέω. ⲅⲛⲱⲥⲓⲥ and ⲛⲟⲙⲟⲥ are the Coptic's own Greek words.
+
+### 76 · ll. 811–823
+
+**Coptic.** ⲡⲭⲣⲉⲓⲥⲙⲁ ϥⲟ ⲛ̅ϫⲟⲉⲓⲥ ⲉⲡⲃⲁⲡⲧⲓⲥⲙⲁ · ⲉⲃⲟⲗ ⲅⲁⲣ ϩⲙ̅ ⲡⲭⲣⲓⲥⲙⲁ ⲁⲩⲙⲟⲩⲧⲉ ⲉⲣⲟⲛʼ ϫⲉ ⲭⲣⲓⲥⲧⲓⲁⲛⲟⲥ ⲉⲧⲃⲉ ⲡⲃⲁⲡⲧⲓⲥⲙⲁ ⲁⲛʼ · ⲁⲩⲱ ⲛ̅ⲧⲁⲩⲙⲟⲩⲧⲉ ⲉⲡⲉ<ⲭⲥ> ⲉⲧⲃⲉ ⲡⲭⲣⲓⲥⲙⲁ · ⲁⲡⲉⲓⲱⲧʼ ⲅⲁⲣʼ ⲧⲱϩⲥ ⲙ̅ⲡϣⲏⲣⲉ · ⲁⲡϣⲏⲣⲉ ⲇⲉ ⲧⲱϩⲥ ⲛ̅ⲁⲡⲟⲥⲧⲟⲗⲟⲥ · ⲁⲛⲁⲡⲟⲥⲧⲟⲗⲟⲥ ⲇⲉ ⲧⲁϩⲥⲛ̅ · ⲡⲉⲛⲧⲁⲩⲧⲟϩⲥϥʼ ⲟⲩⲛ̅ⲧⲉϥʼ ⲡⲧⲏⲣϥʼ ⲙ̅ⲙⲁⲩ · ⲟⲩⲛ̅ⲧⲁϥ ⲧⲁⲛⲁⲥⲧⲁⲥⲓⲥ ⲡⲟⲩⲟⲉⲓⲛ ⲡⲉⲥxⲟⲥʼ ⲡⲡ<ⲛⲁ> ⲉⲧⲟⲩⲁⲁⲃʼ · ⲁⲡⲉⲓⲱⲧʼ ϯ ⲛⲁϥ ⲙ̅ⲡⲁⲉⲓ ϩⲙ̅ ⲡⲛⲩ[ⲙ]ⲫⲱⲛ̣ · ⲁϥϫⲓ · ⲁϥϣⲱⲡⲉ ⲛ̅ϭⲓ ⲡⲉⲓⲱⲧʼ ϩⲙ̣̅ ⲡϣ̣[ⲏ]ⲣ̣ⲉ ⲁⲩⲱ ⲡϣⲏⲣⲉ ϩⲙ̅ ⲡⲉⲓⲱⲧʼ · ⲧⲁⲉⲓ ⲧ[ⲉ ⲧⲙⲛ̅ⲧ]ⲉⲣⲟ ⲛⲙ̅ⲡⲏⲩⲉ
+
+**Greek.** τὸ χρῖσμα κύριόν ἐστι τοῦ βαπτίσματος· ἐκ γὰρ τοῦ χρίσματος ἐκλήθημεν Χριστιανοί, οὐ διὰ τὸ βάπτισμα· καὶ ὁ Χριστὸς ἐκλήθη διὰ τὸ χρῖσμα. ὁ γὰρ πατὴρ ἔχρισε τὸν υἱόν, ὁ δὲ υἱὸς ἔχρισε τοὺς ἀποστόλους, οἱ δὲ ἀπόστολοι ἔχρισαν ἡμᾶς. ὁ χρισθεὶς ἔχει τὸ πᾶν· ἔχει τὴν ἀνάστασιν, τὸ φῶς, τὸν σταυρόν, τὸ πνεῦμα τὸ ἅγιον. ὁ πατὴρ ἔδωκεν αὐτῷ τοῦτο ἐν τῷ νυμφῶνι· ἔλαβεν. ἐγένετο ὁ πατὴρ ἐν τῷ υἱῷ καὶ ὁ υἱὸς ἐν τῷ πατρί. αὕτη [ἐστὶν ἡ βασιλεία] τῶν οὐρανῶν.
+
+**English.** The anointing is lord over the baptism: for from the anointing we were called Christians, not because of the baptism; and the Christ was called so because of the anointing. For the Father anointed the Son, and the Son anointed the apostles, and the apostles anointed us. Whoever has been anointed has the all: has the resurrection, the light, the cross, the Holy Spirit. The Father gave this to him in the bridal chamber; he received it. The Father came to be in the Son, and the Son in the Father. This [is the kingdom] of the heavens.
+
+- The eastern letter that names the anointing is John's, the only New Testament text with χρῖσμα: ὑμεῖς χρῖσμα ἔχετε ἀπὸ τοῦ ἁγίου, καὶ οἴδατε πάντα; and τὸ χρῖσμα ὃ ἐλάβετε ἀπ’ αὐτοῦ μένει ἐν ὑμῖν (1 John 2:20, 27). Whoever is anointed "has the all". The Holy One is Philadelphia's speaker, ὁ ἅγιος (Rev 3:7). This is an eastern relation; ἐν τῷ υἱῷ καὶ ἐν τῷ πατρὶ μενεῖτε (1 John 2:24) is a check.
+- ϥⲟ ⲛ̄ϫⲟⲉⲓⲥ ⲉ- is κύριός ἐστι, as at unit 43; ⲧⲱϩⲥ is χρίω.
+
+### 77 · ll. 823–837
+
+**Coptic.** ⲕⲁⲗⲱⲥ ⲁⲡϫⲟⲉⲓⲥ ϫⲟⲟ[ⲥ ϫ]ⲉ ⲁϩⲟⲉⲓⲛⲉ ⲃⲱⲕʼ ⲉⲧⲙⲛ̅ⲧⲉⲣⲟ ⲛⲙ̅ⲡⲏⲩ[ⲉ] ⲉⲩⲥⲱⲃⲉ · ⲁⲩⲱ ⲁⲩⲉⲓ ⲉⲃⲟⲗ [...]ⲱ̣[.]ⲉ̣ⲁⲩ[...]ⲟⲩⲁ ϫⲉ ⲟⲩⲭⲣⲏⲥⲧⲓⲁⲛⲟⲥ [...]ⲡⲉⲭ̣[..]ʼ [....] ⲟⲛ · ⲁⲩⲱ ⲛ̅ⲧⲉⲩⲛⲟⲩʼ [........ⲃⲱⲕ ⲉⲡ]ⲓ̣ⲧⲛ̅ ⲉⲡⲙⲟⲟⲩ ⲁϥⲉⲓ [............]ⲥ̣ ⲁ̣ⲡⲧⲙⲣϥʼ ⲉⲧⲃⲉ [..........ⲟⲩⲡ]ⲁⲓⲅⲛⲓⲟⲛ ⲡⲉ ⲁⲗ[ⲗⲁ ........ⲣ̅ⲕⲁⲧⲁⲫ]ⲣⲟⲛⲉⲓ ⲙ̅ⲡⲉⲉⲓⲡⲉ[..........]ⲛʼ ⲉⲧⲙⲛ̅ⲧⲉⲣⲟ ⲛⲙ̅[ⲡⲏⲩⲉ ......] ⲉ̣ϥϣⲁⲣ̅ⲕⲁⲧⲁⲫⲣⲟⲛⲉ [......ⲁ]ⲩ̣ⲱ ⲛ̅ϥϣⲟⲥϥʼ ϩⲱⲥ ⲡⲁⲓⲅⲛⲓ[ⲟⲛ....ⲉⲃ]ⲟ̣ⲗ ⲉϥⲥⲱⲃⲉ · ⲧⲉⲉⲓϩⲉ ⲟⲛ ⲧⲉ ϩⲓ ⲡⲟⲉⲓⲕʼ ⲙⲛ̅ ⲡⲡⲟ[ⲧ]ⲏⲣⲓⲟⲛ ⲙⲛ̅ ⲡⲛⲏϩ ⲕⲁⲛ ⲟⲩⲛ̅ ⲕⲉⲟⲩⲁ ⲉϥϫⲟⲥⲉ ⲉⲛⲁⲉⲓ
+
+**Greek.** καλῶς εἶπεν ὁ κύριος· τινὲς εἰσῆλθον εἰς τὴν βασιλείαν τῶν οὐρανῶν παίζοντες, καὶ ἐξῆλθον ⟦παίζοντες⟧. ⟦εἶπέ τις⟧ ὅτι Χριστιανός ⟦εἰμι⟧, ⟦καὶ ἔπαιξε⟧ πάλιν· καὶ εὐθὺς ⟦κατέβη⟧ κάτω εἰς τὸ ὕδωρ, ἦλθεν ⟦ἄνω κύριος ὢν⟧ τοῦ παντός, ὅτι ⟦οὐκ ἐνόμισεν⟧ παίγνιον ⟦αὐτὸ⟧ εἶναι, ἀλλ’ ⟦ἐπίστευσεν⟧. ⟦ὁ δὲ⟧ καταφρονῶν τούτου ⟦ἔξω ἐστὶ⟧ τῆς βασιλείας τῶν [οὐρανῶν]· ⟦ἐὰν γάρ τις⟧ καταφρονῇ ⟦αὐτοῦ⟧ καὶ ἐξουθενῇ αὐτὸ ὡς παίγνιον, ⟦ἐξελεύσεται⟧ παίζων. οὕτως καὶ ὁ ἄρτος καὶ τὸ ποτήριον καὶ τὸ ἔλαιον, κἂν ἔστιν ἄλλο ὑψηλότερον τούτων.
+
+**English.** The Lord said it well: "Some went into the kingdom of the heavens in play, and came out ⟦in play⟧." ⟦One said⟧, "⟦I am⟧ a Christian," ⟦and played⟧ again; and at once ⟦he went⟧ down into the water, and came ⟦up, lord⟧ over the all, because ⟦he did not think it⟧ a game, but ⟦believed⟧. ⟦But⟧ whoever despises this ⟦is outside⟧ the kingdom of the [heavens]: ⟦for if anyone⟧ despises ⟦it⟧ and scorns it as a game, ⟦that one will come⟧ out in play. So it is too with the bread and the cup and the oil, even though there is another higher than these.
+
+- ⲥⲱⲃⲉ "play, laugh" is παίζω throughout (unit 46). The Greek sets it beside the Coptic's own loan ⲡⲁⲓⲅⲛⲓⲟⲛ, παίγνιον, a pair the Coptic does not have. This is recorded, not argued.
+- The unit's middle is a run of gaps; the fills restore the sense its surviving words carry (Christian, again, at once, down into the water, the all, a game, but, despises, the kingdom, despises, scorns it as a game, out in play). They do not match letters, with two exceptions:
+  - ⟦ἄνω κύριος ὢν⟧, F2: ]ⲥ ⲁⲡⲧⲏⲣϥ, read as ϫⲟⲉⲓ]ⲥ ⲁⲡⲧⲏⲣϥ, "lord over the all", the anointing's lordship of unit 76.
+  - ⟦ἔξω ἐστί⟧, F2 and F3: the outer darkness, with nothing outside it (unit 54); ἔξω (Rev 22:15).
+- ⲛⲏϩ "oil" is ἔλαιον (τὸ ἔλαιον καὶ τὸν οἶνον μὴ ἀδικήσῃς, Rev 6:6, in relation); ϣⲱϣ "scorn" is ἐξουθενέω. ⲕⲁⲧⲁⲫⲣⲟⲛⲉⲓ and ⲡⲟⲧⲏⲣⲓⲟⲛ are the Coptic's own Greek words.
+
+### 78 · ll. 837–849
+
+**Coptic.** ⲁⲡʼⲕⲟⲥⲙⲟⲥ ϣⲱⲡⲉ ϩⲛ̅ ⲟⲩⲡⲁⲣⲁⲡⲧⲱⲙⲁ ⲡⲉⲛⲧⲁϩⲧⲁⲙⲓⲟϥ ⲅⲁⲣʼ ⲛⲉϥʼⲟⲩⲱϣʼ ⲁⲧⲁⲙⲓⲟϥʼ ⲉϥⲟ ⲛ̅ⲁⲧʼⲧⲁⲕⲟ ⲁⲩⲱ ⲛⲁⲑⲁⲛⲁⲧⲟⲥ ⲁϥϩⲉ ⲉⲃⲟⲗ · ⲁⲩⲱ ⲙ̅ⲡⲉϥʼⲙⲉⲧⲉ ⲁⲑⲉⲗⲡⲓⲥ ⲛⲉⲥϣⲟⲟⲡʼ ⲅⲁⲣ ⲁⲛ ⲛ̅ϭⲓ ⲧⲙⲛ̅ⲧⲁⲧⲧⲉⲕⲟ ⲙ̅ⲡⲕⲟⲥⲙⲟⲥ · ⲁⲩⲱ % ⲛⲉϥϣⲟⲟⲡʼ ⲁⲛ ⲛ̅ϭⲓ ⲧ<ⲙⲛ>ⲧⲁⲧʼⲧⲁⲕⲟ ⲙ̅ⲡⲉⲛⲧⲁϩⲧⲁⲙⲓⲉ ⲡⲕⲟⲥⲙⲟⲥ · ⲥϣⲟⲟⲡ ⲅⲁⲣ ⲁⲛ ⲛ̅ϭⲓ ⲧ<ⲙⲛ>ⲧⲁⲧʼⲧⲁⲕⲟ ⲛ̅ⲛ̅ϩⲃⲏⲩⲉ ⲁⲗⲗⲁ ⲛ̅ⲛ̅ϣⲏⲣⲉ · ⲁⲩⲱ ⲙⲛ̅ ⲟⲩϩⲱⲃʼ ⲛⲁϣϫⲓ ⲛ̅ⲟⲩ<ⲙⲛ>ⲧⲁⲧⲧⲁⲕⲟ ⲉϥⲧⲙ̅ϣⲱⲡⲉ ⲛ̅ϣⲏⲣⲉ · ⲡⲉⲧⲉ ⲙⲛ̅ ϭⲟⲙ ⲇⲉ ⲙ̅ⲙⲟϥʼ ⲉϫⲓ ⲡⲟⲥⲱ ⲙⲁⲗⲗⲟⲛ ϥⲛⲁϣϯ ⲁⲛ
+
+**Greek.** ὁ κόσμος ἐγένετο ἐν παραπτώματι. ὁ γὰρ ποιήσας αὐτὸν ἤθελε ποιῆσαι αὐτὸν ἄφθαρτον καὶ ἀθάνατον· ἐξέπεσε, καὶ οὐκ ἔφθασε τὴν ἐλπίδα. οὐ γὰρ ἦν ἡ ἀφθαρσία τοῦ κόσμου, οὐδὲ ἦν ἡ ἀφθαρσία τοῦ ποιήσαντος τὸν κόσμον. οὐ γάρ ἐστιν ἡ ἀφθαρσία τῶν ἔργων ἀλλὰ τῶν υἱῶν· καὶ οὐδὲν δυνήσεται λαβεῖν ἀφθαρσίαν ἐὰν μὴ γένηται υἱός. ὁ δὲ μὴ δυνάμενος λαβεῖν, πόσῳ μᾶλλον οὐ δυνήσεται δοῦναι;
+
+**English.** The world came to be in a transgression. For the one who made it wanted to make it imperishable and deathless; he fell away, and did not reach his hope. For the world's imperishability was not, nor was the imperishability of the one who made the world. For imperishability is not of works but of sons; and nothing will be able to receive imperishability unless it becomes a son. And the one who cannot receive, how much less will that one be able to give?
+
+- ⲁⲧⲧⲁⲕⲟ "imperishable" is ἄφθαρτος and ⲙⲛ̄ⲧⲁⲧⲧⲁⲕⲟ ἀφθαρσία, by rule R, the eastern word: κληρονομίαν ἄφθαρτον καὶ ἀμίαντον (1 Pet 1:4). The bare ⲧⲁⲕⲟ stays ἀπόλλυμι (units 37, 54). This is a stated exception, the privative's own Greek.
+- Imperishability is "not of works but of sons", as the works are the children at unit 69. ὁ νικῶν κληρονομήσει ταῦτα … καὶ αὐτὸς ἔσται μοι υἱός (Rev 21:7), in relation.
+- ⲡⲁⲣⲁⲡⲧⲱⲙⲁ, ⲁⲑⲁⲛⲁⲧⲟⲥ, ϩⲉⲗⲡⲓⲥ are the Coptic's own Greek words; ϩⲉ ⲉⲃⲟⲗ "fall away" is ἐκπίπτω; ⲙⲉⲧⲉ "reach" is φθάνω.
+
+### 79 · ll. 849–860
+
+**Coptic.** ⲡⲡⲟⲧⲏⲣⲓⲟⲛʼ ⲙ̅ⲡϣⲗⲏⲗ ⲟⲩⲛ̅ⲧⲁϥ ⲏⲣⲡʼ ⲙ̅ⲙⲁⲩ ⲟⲩⲛ̅ⲧⲁϥʼ ⲙⲟⲟⲩ ⲉϥʼⲕⲏ ⲉϩⲣⲁⲓ̈ ⲉⲡⲧⲩⲡⲟⲥʼ ⲙ̅ⲡⲉⲥⲛⲟϥʼ ⲉⲧⲟⲩⲣ̅ⲉⲩⲭⲁⲣⲓⲥⲧⲉⲓ ⲉϫⲱϥ · ⲁⲩⲱ ϥⲙⲟⲩϩ ⲉⲃⲟⲗ ϩⲙ̅ ⲡ<ⲡⲛⲁ> ⲉⲧⲟⲩⲁⲁⲃ · ⲁⲩⲱ ⲡⲁ ⲡⲧⲉⲗⲉⲓⲟⲥ ⲧⲏⲣϥ ⲣ̅ⲣⲱⲙⲉ ⲡⲉ · ϩⲟⲧⲁⲛ ⲉⲛʼϣⲁⲛⲥⲱ ⲙ̅ⲡⲁⲉⲓ ⲧⲛⲁϫⲓ ⲛⲁⲛ ⲙ̅ⲡⲧⲉⲗⲉⲓⲟⲥ ⲣ̅ⲣⲱⲙⲉ · ⲡⲙⲟⲟⲩ ⲉⲧⲟⲛϩ ⲟⲩⲥⲱⲙⲁ ⲡⲉ · ϣϣⲉ ⲉⲧⲣⲛ̅ϯ ϩⲓⲱⲱⲛ ⲙ̅ⲡⲣⲱⲙⲉ ⲉⲧⲟⲛϩ ⲉⲧⲃⲉ ⲡⲁⲉⲓ ⲉϥⲉⲓ ⲉϥⲃⲏⲕʼ ⲉⲡⲓⲧⲛ̅ ⲉⲡⲙⲟⲟⲩ ϣⲁϥⲕⲁⲕϥ ⲁϩⲏⲩ ϣⲓⲛⲁ ⲉϥⲛⲁϯ ⲡⲏ ϩⲓⲱⲱϥʼ
+
+**Greek.** τὸ ποτήριον τῆς προσευχῆς ἔχει οἶνον, ἔχει ὕδωρ, κείμενον εἰς τὸν τύπον τοῦ αἵματος ἐφ’ ᾧ εὐχαριστοῦσιν· καὶ γέμει τοῦ πνεύματος τοῦ ἁγίου, καὶ τοῦ τελείου ὅλου ἀνθρώπου ἐστίν. ὅταν πίωμεν τοῦτο, λημψόμεθα ἑαυτοῖς τὸν τέλειον ἄνθρωπον. τὸ ὕδωρ τὸ ζῶν σῶμά ἐστιν· πρέπει ἡμῖν ἐνδύσασθαι τὸν ἄνθρωπον τὸν ζῶντα. διὰ τοῦτο, ὅταν μέλλῃ καταβαίνειν εἰς τὸ ὕδωρ, ἐκδύεται ἑαυτόν, ἵνα ἐκεῖνον ἐνδύσηται.
+
+**English.** The cup of prayer has wine and has water, laid down as the type of the blood over which thanks is given; and it is full of the Holy Spirit, and belongs to the wholly perfect human. When we drink this, we will receive for ourselves the perfect human. The living water is a body: it is fitting that we put on the living human. For this reason, when one is about to go down into the water, one strips, so as to put that one on.
+
+- ⲙⲟⲩϩ "be full" is γέμω, by rule R. Revelation's bowls and cup: φιάλας χρυσᾶς γεμούσας θυμιαμάτων, αἵ εἰσιν αἱ προσευχαὶ τῶν ἁγίων (Rev 5:8); the golden ποτήριον γέμον of Babylon (17:4). The cup of prayer full of the Holy Spirit is the first of these turned.
+- The living water: ζωῆς πηγὰς ὑδάτων, ὕδωρ ζωῆς (Rev 7:17; 21:6; 22:1, 17), in relation.
+- ϣⲗⲏⲗ is προσεύχομαι and its noun προσευχή (unit 4); ⲕⲏ, the qualitative of ⲕⲱ, is κεῖμαι; ⲏⲣⲡ is οἶνος.
