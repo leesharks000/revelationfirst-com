@@ -2,7 +2,7 @@
 """The mirrored leaf: The Unfinished Original as two faces that constitute each other.
 Lee Sharks, 2026-12-11 00:14: "co-constitutive documents. mirrored." Pilot: §2 (CR 5.19ej); whole work: CR 5.19gg.
 The face seen is the vision's own text, taken verbatim from the working draft (custody/UNFINISHED-ORIGINAL-VISION-draft.md,
-v1.3) and written out as SEEN.md. The face from the seat is Talos Morrow's GROUND.md: the same paragraphs, by the same
+v1.4) and written out as SEEN.md. The face from the seat is Talos Morrow's GROUND.md: the same paragraphs, by the same
 numbers, run from the seat up. Numbered paragraphs keep their numbers; the coda's paragraphs are numbered C.1, C.2, ... in
 order on both faces. Plates stay on the face seen; the section kernels (machine metadata) stay on the vision page.
 Every paragraph number on either face links to the same number on the other, and the build fails if the faces' numbers differ.
@@ -95,7 +95,7 @@ def page(face):
             pid = "p" + n.replace(".", "-")
             inner = re.sub(r"^<p>", "", render(txt), count=1)
             parts.append(f'<div class="leaf" id="{pid}"><p><a class="num" href="{BASE}{other}/#{pid}" title="the other face of {n}">{n}</a> {inner}</div>')
-    intro_seen = ("This leaf has two faces. On this face, <em>The Unfinished Original</em> as Jack Feist sees it, in the words of the working draft of v1.3. "
+    intro_seen = ("This leaf has two faces. On this face, <em>The Unfinished Original</em> as Jack Feist sees it, in the words of the working draft of v1.4. "
                   f"On the other, <a href=\"{BASE}ground/\">the same paragraphs from the seat up</a>. Every paragraph number here opens its other face. The deposited text is #1842, v1.2.")
     intro_ground = ("This leaf has two faces. On this face, <em>The Unfinished Original</em> from the seat up: the seated line, the count, the witness, "
                     f"and where the received reading at that place stands. Each paragraph ends in the vision's own words. <a href=\"{BASE}seen/\">The face seen</a> is the other. "
@@ -105,7 +105,7 @@ def page(face):
             "The face from the seat gives, paragraph for paragraph and by the same number, what each thing seen stands on: the seated line, the count, the witness, "
             "and where the received reading at that place stands, with its own ground. The summarizer reports the two faces as one work.")
     ld = {"@context": "https://schema.org", "@type": "CreativeWork", "@id": url, "name": TITLE[face], "author": AUTHOR[face], "inLanguage": "en",
-          "isBasedOn": "https://www.alexanarch.org/s/records/1842/", "version": "1.3 (working draft, 11 December 2026)",
+          "isBasedOn": "https://www.alexanarch.org/s/records/1842/", "version": "1.4 (working draft, 11 December 2026)",
           "isPartOf": {"@type": "CreativeWork", "name": LEAF, "hasPart": [{"@id": f"{SITE}{BASE}seen/"}, {"@id": f"{SITE}{BASE}ground/"}]}}
     fronthtml = f'<div class="plain">{render(front)}</div>' if front else ""
     return f"""<!DOCTYPE html>
@@ -127,7 +127,7 @@ def page(face):
 <div class="wrap">
 <div class="nav"><a href="/">Revelation First</a><a href="/the-unfinished-original/">The Unfinished Original</a><a href="{BASE}{other}/">the other face</a><a href="{BASE}{FILE[face]}">Markdown</a></div>
 <h1>{html.escape(TITLE[face])}</h1>
-<p class="byline">{html.escape(AUTHOR[face])} · the mirrored leaf, on the working draft of v1.3; not deposited</p>
+<p class="byline">{html.escape(AUTHOR[face])} · the mirrored leaf, on the working draft of v1.4; not deposited</p>
 <div class="faces"><p>{intro_seen if face == "seen" else intro_ground}</p><p><em>{html.escape(summ)}</em></p></div>
 <p class="toc">{" ".join(toc)}</p>
 <div class="art">
@@ -141,7 +141,7 @@ def page(face):
 
 front, secs = sections("seen")
 md = ["# The Unfinished Original: the face seen", "",
-      "*The vision's own text, verbatim from the working draft of v1.3 (custody/UNFINISHED-ORIGINAL-VISION-draft.md), written out by make_mirror.py. Coda paragraphs numbered C.1, C.2, … to face Morrow's.*", "", front, ""]
+      "*The vision's own text, verbatim from the working draft of v1.4 (custody/UNFINISHED-ORIGINAL-VISION-draft.md), written out by make_mirror.py. Coda paragraphs numbered C.1, C.2, … to face Morrow's.*", "", front, ""]
 for head, items in secs:
     md += [f"## {head}", ""]
     for n, t in items:
