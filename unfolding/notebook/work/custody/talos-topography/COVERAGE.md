@@ -19,8 +19,8 @@
     "table": 1,
     "note": 49
   },
-  "reviewed_commentary_targets": 71,
-  "blocks_with_specific_routes": 82,
+  "reviewed_commentary_targets": 95,
+  "blocks_with_specific_routes": 116,
   "remaining_numbered_targets": [
     "0.1",
     "0.2",
@@ -29,17 +29,6 @@
     "0.5",
     "0.7",
     "0.8",
-    "10.1",
-    "10.10",
-    "10.11",
-    "10.12",
-    "10.2",
-    "10.4",
-    "10.5",
-    "10.6",
-    "10.7",
-    "10.8",
-    "10.9",
     "11.1",
     "11.2",
     "11.3",
@@ -51,19 +40,6 @@
     "13.1",
     "13.2",
     "13.4",
-    "8.1",
-    "8.2",
-    "8.3",
-    "8.4",
-    "8.5",
-    "8.6",
-    "9.1",
-    "9.2",
-    "9.3",
-    "9.4",
-    "9.5",
-    "9.6",
-    "9.7",
     "A.1",
     "A.2",
     "A.4",
@@ -149,12 +125,36 @@
 | TM-69 | 7.2 | paired primary, literary and formal route |
 | TM-70 | 7.3 | paired primary, literary and formal route |
 | TM-71 | 7.4 | paired primary, literary and formal route |
+| TM-72 | 8.1 | paired generative, measured and receiving-history route |
+| TM-73 | 8.2 | paired generative, measured and receiving-history route |
+| TM-74 | 8.3 | paired generative, measured and receiving-history route |
+| TM-75 | 8.4 | paired generative, measured and receiving-history route |
+| TM-76 | 8.5 | paired generative, measured and receiving-history route |
+| TM-77 | 8.6 | paired generative, measured and receiving-history route |
+| TM-78 | 9.1 | paired generative, measured and receiving-history route |
+| TM-79 | 9.2 | paired generative, measured and receiving-history route |
+| TM-80 | 9.3 | paired generative, measured and receiving-history route |
+| TM-81 | 9.4 | paired generative, measured and receiving-history route |
+| TM-82 | 9.5 | paired generative, measured and receiving-history route |
+| TM-83 | 9.6 | paired generative, measured and receiving-history route |
+| TM-84 | 9.7 | paired generative, measured and receiving-history route |
+| TM-85 | 10.1 | paired generative, measured and receiving-history route |
+| TM-86 | 10.2 | paired generative, measured and receiving-history route |
+| TM-87 | 10.4 | paired generative, measured and receiving-history route |
+| TM-88 | 10.5 | paired generative, measured and receiving-history route |
+| TM-89 | 10.6 | paired generative, measured and receiving-history route |
+| TM-90 | 10.7 | paired generative, measured and receiving-history route |
+| TM-91 | 10.8 | paired generative, measured and receiving-history route |
+| TM-92 | 10.9 | paired generative, measured and receiving-history route |
+| TM-93 | 10.10 | paired generative, measured and receiving-history route |
+| TM-94 | 10.11 | paired generative, measured and receiving-history route |
+| TM-95 | 10.12 | paired generative, measured and receiving-history route |
 
 ## Mechanical checks
 
 ```json
 {
-  "source_hashes": 32,
+  "source_hashes": 44,
   "block_partition": "all nonblank lines in the declared body scope, exactly once",
   "gospel_matchings": [
     [
@@ -200,7 +200,7 @@
     "RA-CAL-01": 2,
     "RA-CTL-01": 2
   },
-  "paired_accounts_required_and_present": 71,
+  "paired_accounts_required_and_present": 95,
   "inferential_rule_checks": {
     "kind": "synthetic rule checks, not historical experiments",
     "fixtures": [
@@ -445,6 +445,96 @@
         "label_exchange_checks": 4
       },
       {
+        "fixture": "receiving_action_coordinated_preventive_intent",
+        "input": {
+          "ground_kind": "receiving_action",
+          "conclusion_kind": "coordinated_preventive_intent"
+        },
+        "output": {
+          "result": "unlicensed_transition",
+          "reasons": [
+            "action_effect_does_not_supply_coordinated_intent"
+          ],
+          "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+        },
+        "label_exchange_checks": 4
+      },
+      {
+        "fixture": "canonical_position_source_ineligibility",
+        "input": {
+          "ground_kind": "canonical_position",
+          "conclusion_kind": "source_ineligibility"
+        },
+        "output": {
+          "result": "unlicensed_transition",
+          "reasons": [
+            "position_does_not_settle_source_availability"
+          ],
+          "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+        },
+        "label_exchange_checks": 4
+      },
+      {
+        "fixture": "reported_event_date_text_composition_date",
+        "input": {
+          "ground_kind": "reported_event_date",
+          "conclusion_kind": "text_composition_date"
+        },
+        "output": {
+          "result": "unlicensed_transition",
+          "reasons": [
+            "narrated_event_is_not_text_production"
+          ],
+          "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+        },
+        "label_exchange_checks": 4
+      },
+      {
+        "fixture": "textual_relation_producer_identity",
+        "input": {
+          "ground_kind": "textual_relation",
+          "conclusion_kind": "producer_identity"
+        },
+        "output": {
+          "result": "unlicensed_transition",
+          "reasons": [
+            "relation_does_not_identify_maker"
+          ],
+          "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+        },
+        "label_exchange_checks": 4
+      },
+      {
+        "fixture": "bounded_generation_success_ancient_production_history",
+        "input": {
+          "ground_kind": "bounded_generation_success",
+          "conclusion_kind": "ancient_production_history"
+        },
+        "output": {
+          "result": "unlicensed_transition",
+          "reasons": [
+            "modern_generation_is_not_ancient_provenance"
+          ],
+          "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+        },
+        "label_exchange_checks": 4
+      },
+      {
+        "fixture": "canonical_membership_publication_permission",
+        "input": {
+          "ground_kind": "canonical_membership",
+          "conclusion_kind": "publication_permission"
+        },
+        "output": {
+          "result": "unlicensed_transition",
+          "reasons": [
+            "membership_does_not_supply_publication_permission"
+          ],
+          "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+        },
+        "label_exchange_checks": 4
+      },
+      {
         "fixture": "inventory_transfer",
         "input": {
           "ground_kind": "inventory_specific_result",
@@ -561,7 +651,7 @@
         "label_exchange_checks": 4
       }
     ],
-    "label_exchange_checks": 92,
+    "label_exchange_checks": 116,
     "no_rule_finding_means": "no listed error found; not historical truth or complete warrant"
   },
   "actual_seven_input_reuse_edge": {
@@ -571,6 +661,455 @@
     ],
     "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
   },
+  "custody_results": {
+    "distribution": [
+      {
+        "unit": "James",
+        "value": 1.057,
+        "ci90": [
+          0.992,
+          1.121
+        ],
+        "standing_from_saved_interval": "interval includes baseline",
+        "book_spread_KL": {
+          "value": 0.002,
+          "ci90": [
+            0.001,
+            0.004
+          ]
+        },
+        "size_control": {
+          "seven_share_pct_vs_paul_samples": 0.84,
+          "focus_pct_vs_paul_samples": 0.02,
+          "spread_pct_vs_paul_samples": 0.29
+        }
+      },
+      {
+        "unit": "1 Peter",
+        "value": 0.886,
+        "ci90": [
+          0.841,
+          0.93
+        ],
+        "standing_from_saved_interval": "below baseline",
+        "book_spread_KL": {
+          "value": 0.007,
+          "ci90": [
+            0.006,
+            0.009
+          ]
+        },
+        "size_control": {
+          "seven_share_pct_vs_paul_samples": 0.0,
+          "focus_pct_vs_paul_samples": 0.3,
+          "spread_pct_vs_paul_samples": 1.0
+        }
+      },
+      {
+        "unit": "2 Peter",
+        "value": 0.9,
+        "ci90": [
+          0.824,
+          0.968
+        ],
+        "standing_from_saved_interval": "below baseline",
+        "book_spread_KL": {
+          "value": 0.004,
+          "ci90": [
+            0.002,
+            0.008
+          ]
+        },
+        "size_control": {
+          "seven_share_pct_vs_paul_samples": 0.0,
+          "focus_pct_vs_paul_samples": 0.0,
+          "spread_pct_vs_paul_samples": 0.88
+        }
+      },
+      {
+        "unit": "1 John",
+        "value": 1.255,
+        "ci90": [
+          1.21,
+          1.309
+        ],
+        "standing_from_saved_interval": "above baseline",
+        "book_spread_KL": {
+          "value": 0.012,
+          "ci90": [
+            0.01,
+            0.015
+          ]
+        },
+        "size_control": {
+          "seven_share_pct_vs_paul_samples": 1.0,
+          "focus_pct_vs_paul_samples": 0.8,
+          "spread_pct_vs_paul_samples": 1.0
+        }
+      },
+      {
+        "unit": "2 John",
+        "value": 1.288,
+        "ci90": [
+          1.109,
+          1.434
+        ],
+        "standing_from_saved_interval": "above baseline",
+        "book_spread_KL": {
+          "value": 0.011,
+          "ci90": [
+            0.008,
+            0.021
+          ]
+        },
+        "size_control": {
+          "seven_share_pct_vs_paul_samples": 0.99,
+          "focus_pct_vs_paul_samples": 0.94,
+          "spread_pct_vs_paul_samples": 0.9
+        }
+      },
+      {
+        "unit": "3 John",
+        "value": 1.32,
+        "ci90": [
+          1.171,
+          1.507
+        ],
+        "standing_from_saved_interval": "above baseline",
+        "book_spread_KL": {
+          "value": 0.021,
+          "ci90": [
+            0.014,
+            0.039
+          ]
+        },
+        "size_control": {
+          "seven_share_pct_vs_paul_samples": 1.0,
+          "focus_pct_vs_paul_samples": 0.83,
+          "spread_pct_vs_paul_samples": 1.0
+        }
+      },
+      {
+        "unit": "Jude",
+        "value": 0.932,
+        "ci90": [
+          0.816,
+          1.029
+        ],
+        "standing_from_saved_interval": "interval includes baseline",
+        "book_spread_KL": {
+          "value": 0.005,
+          "ci90": [
+            0.004,
+            0.011
+          ]
+        },
+        "size_control": {
+          "seven_share_pct_vs_paul_samples": 0.07,
+          "focus_pct_vs_paul_samples": 0.07,
+          "spread_pct_vs_paul_samples": 0.71
+        }
+      },
+      {
+        "unit": "Hebrews",
+        "value": 0.965,
+        "ci90": [
+          0.939,
+          0.994
+        ],
+        "standing_from_saved_interval": "below baseline",
+        "book_spread_KL": {
+          "value": 0.002,
+          "ci90": [
+            0.001,
+            0.002
+          ]
+        },
+        "size_control": {
+          "seven_share_pct_vs_paul_samples": 0.0,
+          "focus_pct_vs_paul_samples": 0.01,
+          "spread_pct_vs_paul_samples": 0.17
+        }
+      }
+    ],
+    "phrase_order": {
+      "calibration": {
+        "PT": {
+          "ranks": {
+            "Ephesus": 1,
+            "Smyrna": 1,
+            "Pergamum": 1,
+            "Thyatira": 5,
+            "Sardis": 4,
+            "Philadelphia": 20,
+            "Laodicea": 9
+          },
+          "hits": 7,
+          "PASS": true
+        },
+        "PP": {
+          "ranks": {
+            "Ephesus": 6,
+            "Smyrna": 1,
+            "Pergamum": 1,
+            "Thyatira": 1,
+            "Sardis": 3,
+            "Philadelphia": 1,
+            "Laodicea": 1
+          },
+          "hits": 7,
+          "PASS": true
+        },
+        "PD": {
+          "own_first": {
+            "Ephesus": true,
+            "Smyrna": true,
+            "Pergamum": true,
+            "Thyatira": true,
+            "Sardis": true,
+            "Philadelphia": true,
+            "Laodicea": false
+          },
+          "hits": 6,
+          "PASS": true,
+          "matrix": {
+            "Ephesus": {
+              "Ephesus": 6,
+              "Smyrna": 31,
+              "Pergamum": 354,
+              "Thyatira": 54,
+              "Sardis": 58,
+              "Philadelphia": 69,
+              "Laodicea": 49
+            },
+            "Smyrna": {
+              "Ephesus": 354,
+              "Smyrna": 1,
+              "Pergamum": 43,
+              "Thyatira": 55,
+              "Sardis": 31,
+              "Philadelphia": 86,
+              "Laodicea": 55
+            },
+            "Pergamum": {
+              "Ephesus": 354,
+              "Smyrna": 354,
+              "Pergamum": 1,
+              "Thyatira": 52,
+              "Sardis": 28,
+              "Philadelphia": 16,
+              "Laodicea": 52
+            },
+            "Thyatira": {
+              "Ephesus": 354,
+              "Smyrna": 354,
+              "Pergamum": 354,
+              "Thyatira": 1,
+              "Sardis": 354,
+              "Philadelphia": 354,
+              "Laodicea": 5
+            },
+            "Sardis": {
+              "Ephesus": 354,
+              "Smyrna": 354,
+              "Pergamum": 27,
+              "Thyatira": 354,
+              "Sardis": 3,
+              "Philadelphia": 25,
+              "Laodicea": 354
+            },
+            "Philadelphia": {
+              "Ephesus": 14,
+              "Smyrna": 92,
+              "Pergamum": 19,
+              "Thyatira": 92,
+              "Sardis": 6,
+              "Philadelphia": 1,
+              "Laodicea": 27
+            },
+            "Laodicea": {
+              "Ephesus": 354,
+              "Smyrna": 354,
+              "Pergamum": 354,
+              "Thyatira": 1,
+              "Sardis": 354,
+              "Philadelphia": 354,
+              "Laodicea": 1
+            }
+          }
+        },
+        "PS": {
+          "best_rank_sardis_or_laodicea": 1,
+          "top5": [
+            "3:3",
+            "22:7",
+            "3:18",
+            "9:20",
+            "22:9"
+          ],
+          "PASS": true
+        }
+      },
+      "outside_letter_candidates": 354,
+      "candidate_count_note": "The producer docstring says 365; its implemented corpus/filter yields 354. This checks the candidate count without replaying the scoring experiment.",
+      "rank_probabilities": {
+        "seals": 0.4767857142857143,
+        "trumpets": 0.01904761904761905,
+        "bowls": 0.14206349206349206
+      },
+      "fisher_from_saved_ranks": {
+        "chi2": 13.305964978062585,
+        "p": 0.03842646800742109
+      },
+      "saved_combined_p": 0.0384,
+      "scope": "Unordered co-occurring content lemmas, pair-rarity weighted, inside Revelation. Internal order evidence, not an epistle-to-church assignment or direction test. Fisher arithmetic is reproduced; an appropriate joint-null calibration under the shared inputs is not independently supplied by this reaggregation."
+    },
+    "frame_enrichment": {
+      "letters": [
+        {
+          "letter": "ROM",
+          "target": "Revelation own frame",
+          "ratio_open_close_over_body": 1.6,
+          "p": 0.0,
+          "empirical_p_display": "0/200 exceedances; not zero probability"
+        },
+        {
+          "letter": "1CO",
+          "target": "Revelation own frame",
+          "ratio_open_close_over_body": 1.369,
+          "p": 0.035,
+          "empirical_p_display": "0.035"
+        },
+        {
+          "letter": "2CO",
+          "target": "Revelation own frame",
+          "ratio_open_close_over_body": 1.346,
+          "p": 0.025,
+          "empirical_p_display": "0.025"
+        },
+        {
+          "letter": "GAL",
+          "target": "Revelation own frame",
+          "ratio_open_close_over_body": 1.053,
+          "p": 0.365,
+          "empirical_p_display": "0.365"
+        },
+        {
+          "letter": "EPH",
+          "target": "Revelation own frame",
+          "ratio_open_close_over_body": 1.283,
+          "p": 0.04,
+          "empirical_p_display": "0.04"
+        },
+        {
+          "letter": "PHP",
+          "target": "Revelation own frame",
+          "ratio_open_close_over_body": 1.412,
+          "p": 0.01,
+          "empirical_p_display": "0.01"
+        },
+        {
+          "letter": "COL",
+          "target": "Revelation own frame",
+          "ratio_open_close_over_body": 1.509,
+          "p": 0.005,
+          "empirical_p_display": "0.005"
+        },
+        {
+          "letter": "1TH",
+          "target": "Revelation own frame",
+          "ratio_open_close_over_body": 1.427,
+          "p": 0.03,
+          "empirical_p_display": "0.03"
+        },
+        {
+          "letter": "2TH",
+          "target": "Revelation own frame",
+          "ratio_open_close_over_body": 0.918,
+          "p": 0.7,
+          "empirical_p_display": "0.7"
+        }
+      ],
+      "above_baseline_p_below_05": [
+        "ROM",
+        "1CO",
+        "2CO",
+        "EPH",
+        "PHP",
+        "COL",
+        "1TH"
+      ],
+      "scope": "Exploratory first/last-seven versus body query using links2 v0.3.1. Seven nominal per-letter results; no family-level significance, raw matrix replay or direction inferred. Saved zero means zero exceedances in 200 shuffles."
+    },
+    "review_findings": [
+      {
+        "target": "9.8",
+        "finding": "The saved seven-share result differentiates the east: only 1–3 John have intervals wholly above baseline. This corrects a universal enrichment report without negating their positive relations or the distinct whole-book spread comparison."
+      },
+      {
+        "target": "10.6",
+        "finding": "The portent constellation, identification of the oracle with Revelation, textual direction, date of composition and identity of Josephus with the seer are separate inferential edges. Portents §7 explicitly defers the latter bridges; Josephus Thesis argues a larger conjunction."
+      },
+      {
+        "target": "10.7",
+        "finding": "Dionysius at HE 7.25.4–7 declines to reject what he does not understand and affirms an inspired John, while disputing identification with the apostle. Author differentiation is not itself book rejection."
+      },
+      {
+        "target": "10.12",
+        "finding": "Sinaiticus places Paul before Acts and the catholic letters. It supplies further variation, not support for an unqualified assertion that every great Greek codex puts the east before Paul."
+      },
+      {
+        "target": "8.3 / 8.5",
+        "finding": "Generation of a new text from a declared grammar is an operative production, not evidence that its output once existed. Canon boundaries can constrain that operation without each boundary judgment independently proving a coordinated intention to stop it."
+      }
+    ],
+    "web_inspection_records": 4,
+    "web_scope": "Authored inspection records of primary institutional pages; these are not full-page snapshots or manuscript collations"
+  },
+  "declared_custody_inferential_boundaries": [
+    {
+      "result": "unlicensed_transition",
+      "reasons": [
+        "action_effect_does_not_supply_coordinated_intent"
+      ],
+      "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+    },
+    {
+      "result": "unlicensed_transition",
+      "reasons": [
+        "position_does_not_settle_source_availability"
+      ],
+      "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+    },
+    {
+      "result": "unlicensed_transition",
+      "reasons": [
+        "narrated_event_is_not_text_production"
+      ],
+      "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+    },
+    {
+      "result": "unlicensed_transition",
+      "reasons": [
+        "relation_does_not_identify_maker"
+      ],
+      "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+    },
+    {
+      "result": "unlicensed_transition",
+      "reasons": [
+        "modern_generation_is_not_ancient_provenance"
+      ],
+      "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+    },
+    {
+      "result": "unlicensed_transition",
+      "reasons": [
+        "membership_does_not_supply_publication_permission"
+      ],
+      "scope": "declared edge; adequacy of grounds/bridge remains an inspectable judgment"
+    }
+  ],
   "gospel_checks": {
     "nard_occurrences": 2,
     "martha_occurrences": 13,
@@ -1067,7 +1606,8 @@
   "foundational_sections_complete_as_routes": true,
   "eastern_section_complete_as_routes": true,
   "gospel_and_twelve_sections_complete_as_routes": true,
-  "exact_computation_routes": 33,
+  "generation_argument_custody_sections_complete_as_routes": true,
+  "exact_computation_routes": 55,
   "computation_pointer_validation": "all declared JSON pointers resolve; producer, output and frozen input identities retained"
 }
 ```

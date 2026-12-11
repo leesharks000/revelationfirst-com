@@ -416,6 +416,162 @@
       "sha256": "1dcb3a8505cd043a676b6faba3fdc5172689b568c757dadb3a2b0fbb26e85f23",
       "bytes": 131286,
       "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0DEA-text.md"
+    },
+    {
+      "id": "josephus-bj",
+      "file": "josephus-BJ.txt",
+      "path": "data/corpora/josephus/text/BJ.txt",
+      "repository": "leesharks000/alexanarch",
+      "commit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+      "git_blob": "c15d34f65b3bbc34d250294add932883de17144a",
+      "license": "CC BY-SA (Perseus Digital Library); underlying edition public domain",
+      "edition": "B. Niese, Flavii Iosephi Opera (Weidmann, 1885-1895), via Perseus grc2",
+      "read_scope": "BJ VI.288–315 portents, oracle and Vespasian; III.351–353 book-reading credential",
+      "sha256": "0fc43fab9dd99e3e39d5b07787d86e18e96722a2ad20ce077471c1a448a95723",
+      "bytes": 1653075,
+      "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/josephus/text/BJ.txt"
+    },
+    {
+      "id": "tacitus-hist",
+      "file": "tacitus-historiae.txt",
+      "path": "data/corpora/tacitus/text/historiae.txt",
+      "repository": "leesharks000/alexanarch",
+      "commit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+      "git_blob": "70f16909741fd187e1b88ce51c163842a708c768",
+      "license": {
+        "payload": "Tacitus is public domain. Furneaux's Opera minora (Oxford: Clarendon Press, 1899–1900; Furneaux died 1908) and Fisher's Historiae (1911) and Annales (1906) (Oxford Classical Texts; Fisher died 1916) are public domain everywhere. The TEI is the Perseus Digital Library's, CC BY-SA 4.0, redistributed under the same licence and attributed to Perseus.",
+        "record": "CC-BY-4.0 applies to this seat record only."
+      },
+      "edition": "Tacitus, De vita Iulii Agricolae, ed. H. Furneaux, Cornelii Taciti Opera minora (Oxford, 1899–1900) — Perseus TEI phi1351.phi001.perseus-lat2; Tacitus, Germania, ed. H. Furneaux (Oxford, 1899–1900) — Perseus TEI phi1351.phi002.perseus-lat2; Tacitus, Dialogus de oratoribus, ed. H. Furneaux (Oxford, 1899–1900) — Perseus TEI phi1351.phi003.perseus-lat2; Tacitus, Historiae, ed. C. D. Fisher (Oxford: Clarendon Press, 1911) — Perseus TEI phi1351.phi004.perseus-lat2; Tacitus, Annales, ed. C. D. Fisher (Oxford: Clarendon Press, 1906) — Perseus TEI phi1351.phi005.perseus-lat2",
+      "read_scope": "Historiae V.13 portent and oracle cluster",
+      "sha256": "da4523ff2997b8f321e2c31c79ea228e1f45d0e46e261ae93811713e025cfc4a",
+      "bytes": 395132,
+      "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/tacitus/text/historiae.txt"
+    },
+    {
+      "id": "hippolytus",
+      "file": "hippolytus-refutatio.txt",
+      "path": "data/corpora/hippolytus-refutatio/text/hippolytus-refutatio.txt",
+      "repository": "leesharks000/alexanarch",
+      "commit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
+      "git_blob": "c8c6cae910f9a70f7f128c053153d45c4249717b",
+      "license": {
+        "payload": "Wendland's edition (1916; Wendland died 1915) is public domain. The TEI is First Thousand Years of Greek (Open Greek and Latin)'s, CC BY-SA 4.0, redistributed under the same licence and attributed. The archive asserts no licence over the payload.",
+        "record": "CC-BY-4.0 applies to this seat record only."
+      },
+      "edition": "Hippolytus, Refutatio omnium haeresium",
+      "read_scope": "Refutatio V.7.20 Thomas attribution and surrounding heresiological setting",
+      "sha256": "f0637352f3ce26d438ee5270f870f89115199b4919276aea5e634d49e05867d9",
+      "bytes": 1272350,
+      "url": "https://github.com/leesharks000/alexanarch/blob/bb9ae0e293d08e107b0f12eb0b51258dabebc863/data/corpora/hippolytus-refutatio/text/hippolytus-refutatio.txt"
+    },
+    {
+      "id": "constrain-data",
+      "file": "constrain-results.json",
+      "path": "unfolding/notebook/work/custody/sevens/constrain-results.json",
+      "repository": "leesharks000/revelationfirst-com",
+      "commit": "799b64cee8d86961102982fa5be6e5b479a9cbc4",
+      "git_blob": "b4406d32908c8bc329611fac1eba51048eb5d22b",
+      "read_scope": "Saved result or producer inspected; bounded reaggregation only, original experiment not rerun",
+      "sha256": "60be4f14ead150ea0935df8731b7bf4b84e642b2e8c5f33a90f324cb9cde2ad0",
+      "bytes": 7411,
+      "url": "https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/custody/sevens/constrain-results.json"
+    },
+    {
+      "id": "constrain-code",
+      "file": "constrain.py",
+      "path": "unfolding/notebook/work/custody/sevens/constrain.py",
+      "repository": "leesharks000/revelationfirst-com",
+      "commit": "799b64cee8d86961102982fa5be6e5b479a9cbc4",
+      "git_blob": "9636519ab9879f8e12a68627dcb19632ec212fbc",
+      "read_scope": "Saved result or producer inspected; bounded reaggregation only, original experiment not rerun",
+      "sha256": "0c22099d1acfde9ce073994f3e5bd0b645416745d74474dda6b37ff4362cbdef",
+      "bytes": 5320,
+      "url": "https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/custody/sevens/constrain.py"
+    },
+    {
+      "id": "phr-data",
+      "file": "phr01-results.json",
+      "path": "unfolding/notebook/work/custody/explore/phr01-results.json",
+      "repository": "leesharks000/revelationfirst-com",
+      "commit": "799b64cee8d86961102982fa5be6e5b479a9cbc4",
+      "git_blob": "b9903a4893fc4202c6ef877de7b06017422718d1",
+      "read_scope": "Saved result or producer inspected; bounded reaggregation only, original experiment not rerun",
+      "sha256": "2e7310518b6c613cf42ba9664be4b96e0b2e022ce30769f9bb50800ca8002552",
+      "bytes": 8552,
+      "url": "https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/custody/explore/phr01-results.json"
+    },
+    {
+      "id": "phr-code",
+      "file": "phr01.py",
+      "path": "unfolding/notebook/work/custody/explore/phr01.py",
+      "repository": "leesharks000/revelationfirst-com",
+      "commit": "799b64cee8d86961102982fa5be6e5b479a9cbc4",
+      "git_blob": "764c6ad812e88b592a5629580a5a816c8040ee9d",
+      "read_scope": "Saved result or producer inspected; bounded reaggregation only, original experiment not rerun",
+      "sha256": "d293f959aefb4f3b72f466b40eecdade55968fcdfd3f160ec7a90570a5dd52a4",
+      "bytes": 7903,
+      "url": "https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/custody/explore/phr01.py"
+    },
+    {
+      "id": "frame-data",
+      "file": "frames-results.json",
+      "path": "unfolding/notebook/work/custody/sevens/frames-results.json",
+      "repository": "leesharks000/revelationfirst-com",
+      "commit": "799b64cee8d86961102982fa5be6e5b479a9cbc4",
+      "git_blob": "052ff3b4e61a326bc180f81b5897301334bac987",
+      "read_scope": "Saved result or producer inspected; bounded reaggregation only, original experiment not rerun",
+      "sha256": "73b0da733dd3703207674978f9fcedd6c9ce7ab49bab83d4f23ff7166b951d47",
+      "bytes": 3880,
+      "url": "https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/custody/sevens/frames-results.json"
+    },
+    {
+      "id": "frame-code",
+      "file": "frames.py",
+      "path": "unfolding/notebook/work/custody/sevens/frames.py",
+      "repository": "leesharks000/revelationfirst-com",
+      "commit": "799b64cee8d86961102982fa5be6e5b479a9cbc4",
+      "git_blob": "e23331ff8335afc8ee9b68193e8851fa3f12358f",
+      "read_scope": "Saved result or producer inspected; bounded reaggregation only, original experiment not rerun",
+      "sha256": "58cd3e6d08b8d06df34db614d14f21e8dc8aba98a5ffae2a7ffe70a2e7693c5a",
+      "bytes": 3459,
+      "url": "https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/custody/sevens/frames.py"
+    },
+    {
+      "id": "portents",
+      "file": "portents.md",
+      "path": "data/texts/AXN-0BFB-text.md",
+      "repository": "leesharks000/alexanarch",
+      "commit": "14707fdabc175d4d310b2e51319dabb4695506a7",
+      "git_blob": "46db39bf334ddb603c7eaa6857181ee9ad5e45b2",
+      "read_scope": "Portent relations, conventional alternatives and identity/custody argument inspected at their distinct levels",
+      "sha256": "6fd2ec2595b98d5b3da9374dd956db87b5d34559abeefa7a40ff40482cd3d290",
+      "bytes": 33432,
+      "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0BFB-text.md"
+    },
+    {
+      "id": "josephus-thesis",
+      "file": "josephus-thesis.md",
+      "path": "data/texts/AXN-0C71-text.md",
+      "repository": "leesharks000/alexanarch",
+      "commit": "14707fdabc175d4d310b2e51319dabb4695506a7",
+      "git_blob": "dcca60614c8cc72456d03077a3aa69abd431088e",
+      "read_scope": "Portent relations, conventional alternatives and identity/custody argument inspected at their distinct levels",
+      "sha256": "fb33402a4fd7fcb4713b19c5de93fe63408e76dc5627241eed7fd6625384aaef",
+      "bytes": 55431,
+      "url": "https://github.com/leesharks000/alexanarch/blob/14707fdabc175d4d310b2e51319dabb4695506a7/data/texts/AXN-0C71-text.md"
+    },
+    {
+      "id": "links2-code",
+      "file": "links2.py",
+      "path": "unfolding/notebook/work/instrument/links2.py",
+      "repository": "leesharks000/revelationfirst-com",
+      "commit": "799b64cee8d86961102982fa5be6e5b479a9cbc4",
+      "git_blob": "143a6a7beb8bc4d7b40d7a74f8598bf5906ba626",
+      "read_scope": "Declared link kinds, version, build/load dependencies; not executed in this tranche",
+      "sha256": "602e61abd4fd3441f87fe5e44658941d5f13970622518f810e3e2d4adca21fc1",
+      "bytes": 21595,
+      "url": "https://github.com/leesharks000/revelationfirst-com/blob/799b64cee8d86961102982fa5be6e5b479a9cbc4/unfolding/notebook/work/instrument/links2.py"
     }
   ]
 }

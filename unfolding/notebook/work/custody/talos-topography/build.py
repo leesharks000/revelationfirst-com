@@ -7,6 +7,7 @@ from audit_rules import audit, checks as inferential_checks
 from verify_primary import check as primary_checks
 from east_checks import check as east_checks
 from gospel_checks import check as gospel_checks
+from custody_checks import check as custody_checks
 from gospel_visual import html as gospel_visual, script as gospel_script, static_svg
 
 ROOT = Path(__file__).resolve().parent
@@ -30,7 +31,7 @@ def locate(sid, needle, role):
     all_lines = text.splitlines()
     # A precise entry point, not a claim that this window is the whole argument.
     end = start
-    if sid in {'macula','philo-heres','philo-moses','eusebius','barnabas','polycarp','tertullian-pud','lxx-numbers','lxx-ezekiel'}:
+    if sid in {'macula','philo-heres','philo-moses','eusebius','barnabas','polycarp','tertullian-pud','lxx-numbers','lxx-ezekiel','josephus-bj','tacitus-hist','hippolytus'}:
         end=start
     elif needle.startswith('#'):
         level = len(needle)-len(needle.lstrip('#'))
@@ -170,6 +171,10 @@ checks['actual_seven_input_reuse_edge']=audit({'ground_kind':'reported_measureme
 primary=primary_checks(ROOT)
 east=east_checks(ROOT)
 gospels=gospel_checks(ROOT)
+custody=custody_checks(ROOT)
+(OUT/'custody-checks.json').write_text(json.dumps(custody,ensure_ascii=False,indent=2)+'\n')
+checks['custody_results']={'distribution':custody['distribution'],'phrase_order':custody['phrase_order'],'frame_enrichment':custody['frame_enrichment'],'review_findings':custody['review_findings'],'web_inspection_records':len(custody['web_observations']['records']),'web_scope':custody['web_observations']['kind']}
+checks['declared_custody_inferential_boundaries']=[audit({'ground_kind':g,'conclusion_kind':c}) for g,c in [('receiving_action','coordinated_preventive_intent'),('canonical_position','source_ineligibility'),('reported_event_date','text_composition_date'),('textual_relation','producer_identity'),('bounded_generation_success','ancient_production_history'),('canonical_membership','publication_permission')]]
 (OUT/'gospel-checks.json').write_text(json.dumps(gospels,ensure_ascii=False,indent=2)+'\n')
 (OUT/'GOSPEL-GEOMETRY.svg').write_text(static_svg()+'\n')
 checks['gospel_checks']={'nard_occurrences':len(gospels['lemma_occurrences']['πιστικός']),'martha_occurrences':len(gospels['lemma_occurrences']['Μάρθα']),'wiping_with_hair_verses':[x['ref'] for x in gospels['wipe_with_hair']],'complete_compass_verses':[x['ref'] for x in gospels['all_four_compass_verses']],'price_word_order':gospels['price_word_order'],'geometry':gospels['geometry'],'review_findings':gospels['review_findings']}
@@ -195,12 +200,14 @@ checks['dependency_graph']='acyclic; source-change review reach computed without
 checks['foundational_sections_complete_as_routes']=all(f'{s}.{n}' in {e['target'] for e in entries} for s,nn in [(1,7),(2,11),(3,11),(4,6)] for n in range(1,nn+1))
 checks['eastern_section_complete_as_routes']=all(f'5.{n}' in {e['target'] for e in entries} for n in range(1,13))
 checks['gospel_and_twelve_sections_complete_as_routes']=all(f'{s}.{n}' in {e['target'] for e in entries} for s,nn in [(6,10),(7,4)] for n in range(1,nn+1))
+checks['generation_argument_custody_sections_complete_as_routes']=all(f'{s}.{n}' in {e['target'] for e in entries} for s,nn in [(8,6),(9,11),(10,12)] for n in range(1,nn+1))
 # Computation routes identify an exact result, producer and frozen input identities.
 # They do not turn a literal census or an authored reading into a full mapping.
 artifact_specs={
  'primary-checks.json':('verify_primary.py',primary,['macula','philo-heres','philo-moses']),
  'east-checks.json':('east_checks.py',east,['macula','eusebius','barnabas','tertullian-pud','polycarp','muratorian']),
- 'gospel-checks.json':('gospel_checks.py',gospels,['macula','lxx-numbers','lxx-ezekiel','irenaeus-harvey2'])}
+ 'gospel-checks.json':('gospel_checks.py',gospels,['macula','lxx-numbers','lxx-ezekiel','irenaeus-harvey2']),
+ 'custody-checks.json':('custody_checks.py',custody,['macula','josephus-bj','tacitus-hist','hippolytus','eusebius','phr-data','phr-code','constrain-data','constrain-code','frame-data','frame-code','links2-code'])}
 computation_specs={
  '2.2':[('primary-checks.json','/robe','literal census')],
  '3.1':[('primary-checks.json','/philo','native location')],
@@ -226,6 +233,20 @@ computation_specs={
  '7.3':[('gospel-checks.json','/lxx_native','native location')]}
 for target in ['5.1','5.4','5.9','5.12']:
     computation_specs[target]=[('east-checks.json','/east_inventory_scenarios','conditional inventory arithmetic')]
+for target,pointer,kind in [
+ ('8.3','/review_findings/4','authored provenance distinction'),('8.5','/review_findings/4','authored causal boundary'),
+ ('9.4','/distribution','reaggregation of saved results; no remapping'),('9.5','/verses','native location'),
+ ('9.6','/verses','native location'),('9.7','/authored_transformations','authored relational comparisons; no score'),
+ ('9.8','/distribution','saved unit intervals'),('9.8','/group_reaggregation','arithmetic on rounded saved values'),('9.8','/phrase_order','calibration record and Fisher arithmetic on saved ranks'),
+ ('9.11','/frame_enrichment','saved exploratory frame results; finite shuffle resolution'),
+ ('10.2','/native_hippolytus','native quotation and polemical context'),('10.2','/native_eusebius','native classification'),
+ ('10.3','/verses','native incipit and epistolary wording'),
+ ('10.5','/native_josephus_portents','native narrative sequence'),('10.6','/authored_transformations','authored comparative operations'),
+ ('10.6','/native_josephus_credential','native reading credential'),('10.6','/native_tacitus','native related cluster'),
+ ('10.7','/native_eusebius','native attribution judgment and continued acceptance'),('10.7','/web_observations/records/3','institutional catalogue inspection; no facsimile reading'),
+ ('10.9','/web_observations/records/2','institutional manuscript catalogue inspection'),
+ ('10.10','/verses','native retained actions and changed agents'),('10.12','/web_observations','authored records of primary institutional pages')]:
+    computation_specs.setdefault(target,[]).append(('custody-checks.json',pointer,kind))
 def resolve_pointer(obj,pointer):
     for token in pointer.split('/')[1:]:
         token=token.replace('~1','/').replace('~0','~')
@@ -240,13 +261,21 @@ for e in entries:
              'producer_sha256':hashlib.sha256((ROOT/producer).read_bytes()).hexdigest(),
              'artifact_sha256':hashlib.sha256((OUT/artifact).read_bytes()).hexdigest(),
              'input_source_ids':inputs,'result_kind':kind,
+             'local_input_files':obj.get('local_input_files',[]),
              'standing':'Executed or retained at the declared kind only; not historical adjudication'})
+web_by_id={w['id']:w for w in custody['web_observations']['records']}
+for e in entries:
+    e['web_evidence']=[web_by_id[w] for w in e.get('web_routes',[])]
 computation_impact={}
 for artifact in artifact_specs:
     direct={e['id'] for e in entries if any(c['artifact']=='output/'+artifact for c in e['computations'])}
     computation_impact[artifact]={'direct':sorted(direct),'review_reaches':sorted(direct|{eid for eid,parents in ancestry.items() if parents&direct})}
 checks['exact_computation_routes']=sum(len(e['computations']) for e in entries)
 checks['computation_pointer_validation']='all declared JSON pointers resolve; producer, output and frozen input identities retained'
+web_impact={}
+for wid in web_by_id:
+    direct={e['id'] for e in entries if wid in e.get('web_routes',[])}
+    web_impact[wid]={'direct':sorted(direct),'review_reaches':sorted(direct|{eid for eid,parents in ancestry.items() if parents&direct})}
 coverage={'scope':'author-credit line through final note; deposit front matter, attachment inventory and hash footer excluded',
           'subject_version':'#1842 v1.2', 'source_line_start':begin+1,'source_line_end':end,
           'addressed_blocks':len(blocks),'numbered_paragraphs':len(targets),
@@ -255,11 +284,12 @@ coverage={'scope':'author-credit line through final note; deposit front matter, 
           'blocks_with_specific_routes':sum(bool(b['commentary']) for b in blocks),
           'remaining_numbered_targets':sorted(targets-{e['target'] for e in entries}),
           'clause_level_grounding_complete':False}
-data={'schema':'talos-topography/0.4-proposal','coverage':coverage,'sources':manifest['sources'],
+data={'schema':'talos-topography/0.5-proposal','coverage':coverage,'sources':manifest['sources'],
       'method_routes':method_routes,'blocks':blocks,'commentary':entries,'checks':checks,
       'register_occurrences':occurrences,
       'source_change_review_index':impact,
       'computation_change_review_index':computation_impact,
+      'web_observation_change_review_index':web_impact,
       'scope_note':'Address completeness, inspected source routing and historical warrant are distinct. No blanket proof or confidence score is computed.'}
 (OUT/'topography.json').write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
 (OUT/'validation.json').write_text(json.dumps(checks,ensure_ascii=False,indent=2)+'\n')
@@ -273,6 +303,8 @@ def inline(text):
     return s
 def route_html(c):
     return f'<li><a href="{esc(c["url"])}">{esc(c["source_id"])} · lines {c["line_start"]}–{c["line_end"]}</a>: {esc(c["role"])}</li>'
+def facts_table(headers,rows,caption):
+    return '<div class="evidence-table"><table><caption>'+esc(caption)+'</caption><thead><tr>'+''.join('<th>'+esc(h)+'</th>' for h in headers)+'</tr></thead><tbody>'+''.join('<tr>'+''.join('<td>'+esc(v)+'</td>' for v in row)+'</tr>' for row in rows)+'</tbody></table></div>'
 entrymap={e['id']:e for e in entries}
 def card(e):
     deps=', '.join(f'<a href="#entry-{esc(d)}">{esc(d)}</a>' for d in e['depends_on']) or 'No other commentary entry designated as a premise.'
@@ -281,7 +313,16 @@ def card(e):
     evidence=[]
     inventory_html=''
     geometry_html=gospel_visual() if e['target']=='6.9' else ''
+    results_html=''
+    if e['target']=='9.8':
+        rows=[[x['unit'],x['value'],f'{x["ci90"][0]}–{x["ci90"][1]}',x['standing_from_saved_interval']] for x in custody['distribution']]
+        results_html=facts_table(['Unit','Ratio','90% interval','Against baseline'],rows,'Saved seven-letter share / all-NT baseline · CONSTRAIN-01')
+        results_html+=facts_table(['Internal seven','Rank / 5040','Saved p'],[[name,json.loads(texts['phr-data'])['part2'][name]['rank_of_5040'],json.loads(texts['phr-data'])['part2'][name]['p']] for name in ['seals','trumpets','bowls']],'PHR-SEV-01 · order inside Revelation; a separate question')
+    if e['target']=='10.12':
+        wr={w['id']:w for w in custody['web_observations']['records']}
+        results_html=facts_table(['Witness','Inspected order/group'],[['Trent',' → '.join(wr['trent-order']['catholic_author_sequence'])],['Catechism 120',' → '.join(wr['catechism-order']['catholic_author_sequence'])],['Sinaiticus catalogue',' → '.join(wr['sinaiticus-catalogue']['block_sequence'])],['Luther 1522 catalogue',' → '.join(wr['luther-1522-catalogue']['unnumbered_terminal_books'])]],'Ordered inventories · institutional pages, with inspection limits below')
     computation_html='<ul class="computations">'+''.join(f'<li><a href="{esc(c["artifact"].split("/")[-1]+"#"+c["json_pointer"])}">Result {esc(c["json_pointer"])}</a> · {esc(c["result_kind"])} · <a href="../{esc(c["producer"])}">reproduce</a></li>' for c in e['computations'])+'</ul>' if e['computations'] else ''
+    web_html='<ul class="web-evidence">'+''.join(f'<li><a href="{esc(w["url"])}">{esc(w["locator"])}</a>: {esc(w["observed"])} <span class="small">{esc(w["scope"])}</span></li>' for w in e['web_evidence'])+'</ul>' if e['web_evidence'] else ''
     if e['target'] in {'5.1','5.4','5.9','5.12'}:
         inventory_rows=''.join(f'<tr><td>{esc(s["name"])}</td><td>{s["documents"]}</td><td>{s["occupied_branches"]}</td><td>{s["vacancies_if_seven"]}</td></tr>' for s in east['east_inventory_scenarios'])
         inventory_html=f'<div class="inventory"><table><caption>Declared inventory alternatives · seven positions assumed</caption><thead><tr><th>Configuration</th><th>Texts</th><th>Branches</th><th>Open</th></tr></thead><tbody>{inventory_rows}</tbody></table></div>'
@@ -303,10 +344,19 @@ def card(e):
     if e['target']=='6.9':evidence.append(gospels['geometry'])
     if e['target']=='7.1':evidence += [gospels['geometry']['two_front_count'],gospels['geometry']['count_scope']]
     if e['target']=='7.3':evidence.append(gospels['lxx_native'][4:])
+    if e['target']=='9.8':evidence += [custody['distribution'],custody['group_reaggregation'],custody['phrase_order']]
+    if e['target']=='9.11':evidence.append(custody['frame_enrichment'])
+    if e['target'] in {'9.5','9.6','10.3','10.10'}:evidence.append({k:v for k,v in custody['verses'].items() if any(k+'!'==c['needle'] for c in e['routes'])})
+    if e['target']=='9.7':evidence.append(custody['authored_transformations'][5:])
+    if e['target']=='10.2':evidence += [custody['native_hippolytus'],custody['native_eusebius']['HE 3.25.6']]
+    if e['target']=='10.5':evidence.append(custody['native_josephus_portents'])
+    if e['target']=='10.6':evidence += [custody['authored_transformations'][:5],custody['native_josephus_credential'],custody['native_tacitus'],custody['review_findings'][1]]
+    if e['target']=='10.7':evidence.append(custody['native_eusebius'])
+    if e['target']=='10.12':evidence.append(custody['web_observations'])
     primary_html=f'<details><summary>Computed textual checks · exact witnesses and scope</summary><pre style="white-space:pre-wrap;overflow-wrap:anywhere">{esc(json.dumps(evidence,ensure_ascii=False,indent=2))}</pre></details>' if evidence else ''
     return f'''<article class="card" id="entry-{esc(e['id'])}"><h3>{esc(e['id'])} · {esc(e['title'])}</h3>
 <p class="kind">{esc(e['kind'])}</p><p>{esc(e['note'])}</p><ul>{''.join(map(route_html,e['routes']))}</ul>
-{computation_html}{inventory_html}{geometry_html}{primary_html}
+{computation_html}{web_html}{inventory_html}{results_html}{geometry_html}{primary_html}
 <div class="comparison"><h4>{esc(pair['question'])}</h4><p><strong>Proposed account: grounds and limits.</strong> {esc(pair['proposal'])}</p><p><strong>Received account: grounds and limits.</strong> {esc(pair['received'])}</p><p><strong>Received transition requiring warrant:</strong> {esc(pair['unsupported_received_transition'])}.</p><ul>{route_html(pair['route'])}</ul>{extra}</div>
 <dl><dt>Operation</dt><dd>{esc(e['operation'])}</dd><dt>Scope</dt><dd>{esc(e['scope'])}</dd>
 <dt>Open step</dt><dd>{esc(e['missing'])}</dd><dt>Uses</dt><dd>{deps}</dd>
@@ -327,11 +377,11 @@ for b in blocks:
 nav=' '.join(f'<a href="#v12-{e["target"].replace(".","-")}">§{esc(e["target"])}</a>' for e in entries)
 page=f'''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The Ground Under the Building · Talos Morrow</title><style>
-:root{{color-scheme:light dark;font-family:Georgia,serif;line-height:1.55}}body{{margin:0 auto;max-width:1480px;padding:1.5rem}}a{{color:#387eae}}header{{max-width:960px}}h1{{line-height:1.15}}nav a{{display:inline-block;margin:.2rem .65rem .2rem 0}}.unit{{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:2rem;border-top:1px solid #8885;padding:1rem 0;scroll-margin:1rem}}.book>div{{white-space:pre-wrap;overflow-wrap:anywhere}}.small,.muted,.kind{{font: .85rem/1.5 system-ui,sans-serif;opacity:.8}}.card{{border-left:3px solid #8a7050;padding:0 0 .5rem 1rem}}.card h3{{margin-top:0}}dl{{font: .9rem/1.5 system-ui,sans-serif}}dt{{font-weight:bold}}dd{{margin:0 0 .6rem}}input{{font:inherit;padding:.5rem;width:min(90%,40rem)}}.axis-explorer{{margin:1rem 0}}.axis-views{{display:grid;grid-template-columns:1fr 1fr;gap:.4rem}}.axis-buttons{{display:flex;flex-wrap:wrap;gap:.3rem;margin:.6rem 0}}.axis-buttons button{{padding:.4rem;border:1px solid #8a7050;border-radius:.3rem;font:inherit;cursor:pointer}}.axis-buttons button[aria-pressed="true"]{{background:#665137;color:#fff}}.inventory table{{width:100%;border-collapse:collapse;font:.8rem/1.4 system-ui,sans-serif;table-layout:fixed}}.inventory th,.inventory td{{padding:.4rem;border:1px solid #8885;overflow-wrap:anywhere}}.inventory th:first-child{{width:55%}}.inventory caption{{text-align:left;margin:.7rem 0;font-weight:bold}}.hidden{{display:none}}@media(max-width:800px){{.unit{{grid-template-columns:1fr;gap:.5rem}}.axis-views{{grid-template-columns:1fr}}aside{{margin-left:.5rem}}}}@media print{{input,nav{{display:none}}.unit{{break-inside:avoid}}}}
-</style><header><p>Talos Morrow · proposed commentary layer · working v0.4</p><h1>The Ground Under the Building</h1>
-<p>Subject: <em>The Unfinished Original</em>, #1842 v1.2. {coverage['addressed_blocks']} addressable blocks; {len(entries)} reviewed paragraph routes, including all numbered paragraphs in §§1–7. Complete clause-level grounding remains a finite work queue. The book text below is the pinned deposited edition.</p>
+:root{{color-scheme:light dark;font-family:Georgia,serif;line-height:1.55}}body{{margin:0 auto;max-width:1480px;padding:1.5rem}}a{{color:#387eae}}header{{max-width:960px}}h1{{line-height:1.15}}nav a{{display:inline-block;margin:.2rem .65rem .2rem 0}}.unit{{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:2rem;border-top:1px solid #8885;padding:1rem 0;scroll-margin:1rem}}.book>div{{white-space:pre-wrap;overflow-wrap:anywhere}}.small,.muted,.kind{{font: .85rem/1.5 system-ui,sans-serif;opacity:.8}}.card{{border-left:3px solid #8a7050;padding:0 0 .5rem 1rem}}.card h3{{margin-top:0}}dl{{font: .9rem/1.5 system-ui,sans-serif}}dt{{font-weight:bold}}dd{{margin:0 0 .6rem}}input{{font:inherit;padding:.5rem;width:min(90%,40rem)}}.axis-explorer{{margin:1rem 0}}.axis-views{{display:grid;grid-template-columns:1fr 1fr;gap:.4rem}}.axis-buttons{{display:flex;flex-wrap:wrap;gap:.3rem;margin:.6rem 0}}.axis-buttons button{{padding:.4rem;border:1px solid #8a7050;border-radius:.3rem;font:inherit;cursor:pointer}}.axis-buttons button[aria-pressed="true"]{{background:#665137;color:#fff}}.evidence-table table{{width:100%;table-layout:fixed;border-collapse:collapse;font:.8rem/1.4 system-ui,sans-serif}}.evidence-table td,.evidence-table th{{padding:.4rem;border:1px solid #8885;overflow-wrap:anywhere}}.evidence-table caption{{text-align:left;font-weight:bold;margin:.7rem 0}}.inventory table{{width:100%;border-collapse:collapse;font:.8rem/1.4 system-ui,sans-serif;table-layout:fixed}}.inventory th,.inventory td{{padding:.4rem;border:1px solid #8885;overflow-wrap:anywhere}}.inventory th:first-child{{width:55%}}.inventory caption{{text-align:left;margin:.7rem 0;font-weight:bold}}.hidden{{display:none}}@media(max-width:800px){{.unit{{grid-template-columns:1fr;gap:.5rem}}.axis-views{{grid-template-columns:1fr}}aside{{margin-left:.5rem}}}}@media print{{input,nav{{display:none}}.unit{{break-inside:avoid}}}}
+</style><header><p>Talos Morrow · proposed commentary layer · working v0.5</p><h1>The Ground Under the Building</h1>
+<p>Subject: <em>The Unfinished Original</em>, #1842 v1.2. {coverage['addressed_blocks']} addressable blocks; {len(entries)} reviewed paragraph routes, including all numbered paragraphs in §§1–10. Complete clause-level grounding remains a finite work queue. The book text below is the pinned deposited edition.</p>
 <p>Follow a sentence to its argument, witnesses, operation and computation. A link marked navigation or declared reference has not been promoted into verified support.</p>
-<p class="small">Book text: Lee Sharks, Alexanarch #1842 v1.2, CC BY 4.0. MACULA Greek annotations: Clear Bible / Biblica, CC BY 4.0. Native Philo, Eusebius, Barnabas, Polycarp and Swete Septuagint excerpts: public-domain editions via Open Greek and Latin, First1KGreek, CC BY-SA 4.0. Tertullian: CSEL via Open Greek and Latin, csel-dev, CC BY-SA 4.0. Tregelles's 1867 edition and Harvey's 1857 Irenaeus text layer: public domain. Original source identities, editions, licensing and reading scopes remain in the accompanying manifest.</p>
+<p class="small">Book text: Lee Sharks, Alexanarch #1842 v1.2, CC BY 4.0. MACULA Greek annotations: Clear Bible / Biblica, CC BY 4.0. Native Philo, Eusebius, Barnabas, Polycarp, Hippolytus and Swete Septuagint excerpts: public-domain editions via Open Greek and Latin, First1KGreek, CC BY-SA 4.0. Tertullian: CSEL via Open Greek and Latin, csel-dev, CC BY-SA 4.0. Josephus and Tacitus excerpts: Niese / Fisher via the Perseus Digital Library, licences retained in the manifest. Tregelles's 1867 edition and Harvey's 1857 Irenaeus text layer: public domain. Original source identities, editions, licensing and reading scopes remain in the accompanying manifest.</p>
 <details><summary>Methods behind the layer</summary><ul>{''.join(map(route_html,method_routes))}</ul></details>
 <nav>{nav}</nav><p><label>Find in book or commentary<br><input id="find" type="search" placeholder="Try Thomas, calibration, seven, attribution…"></label></p><p id="count" class="small"></p></header>
 {''.join(body)}<script>const units=[...document.querySelectorAll('.unit')];const field=document.querySelector('#find');field.addEventListener('input',()=>{{let n=0;const q=field.value.toLocaleLowerCase();for(const x of units){{const hit=x.textContent.toLocaleLowerCase().includes(q);x.classList.toggle('hidden',!hit);if(hit)n++;}}document.querySelector('#count').textContent=n+' blocks shown';}});{gospel_script()}</script></html>'''
@@ -355,6 +405,7 @@ for e in entries:
                 f'**Comparative question:** {pair["question"]}',f'**Proposed account:** {pair["proposal"]}',f'**Received account:** {pair["received"]}',
                 f'**Received transition requiring warrant:** {pair["unsupported_received_transition"]}.',f'[Paired grounds]({pair["route"]["url"]}).','']
     comment += [f'- [Computed/retained result {c["json_pointer"]}]({c["artifact"]}#{c["json_pointer"]}): {c["result_kind"]}; producer `{c["producer"]}`.' for c in e['computations']]
+    comment += [f'- [Primary institutional page: {w["locator"]}]({w["url"]}): {w["observed"]} Scope: {w["scope"]}' for w in e['web_evidence']]
     if pair.get('external_url'):
         comment += [f'[Direct rival argument]({pair["external_url"]}): {pair["external_locator"]}.','']
 (OUT/'COMMENTARY.md').write_text('\n'.join(comment))

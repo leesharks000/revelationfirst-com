@@ -21,7 +21,13 @@ def audit(edge):
         ('receiving_classification','original_irrelevance','receiving_category_does_not_settle_original_relation'),
         ('labelled_geometry','historical_intent','construction_to_intent_bridge_missing'),
         ('derived_count','independent_support_for_premises','derived_consequence_is_not_an_independent_witness'),
-        ('textual_dependence','separate_completed_production','passage_dependence_does_not_establish_finished_book_sequence')]:
+        ('textual_dependence','separate_completed_production','passage_dependence_does_not_establish_finished_book_sequence'),
+        ('receiving_action','coordinated_preventive_intent','action_effect_does_not_supply_coordinated_intent'),
+        ('canonical_position','source_ineligibility','position_does_not_settle_source_availability'),
+        ('reported_event_date','text_composition_date','narrated_event_is_not_text_production'),
+        ('textual_relation','producer_identity','relation_does_not_identify_maker'),
+        ('bounded_generation_success','ancient_production_history','modern_generation_is_not_ancient_provenance'),
+        ('canonical_membership','publication_permission','membership_does_not_supply_publication_permission')]:
         if ground==g and conclusion==c and not bridged: reasons.append(r)
     if edge.get('input_inventory') is not None and edge.get('output_inventory') is not None and edge['input_inventory']!=edge['output_inventory'] and not bridged:
         reasons.append('changed_inventory_requires_transfer_warrant')
@@ -38,7 +44,10 @@ def checks():
            ('source_reports_claim','claim_true'),('received_inventory','original_inventory'),
            ('source_reports_attribution','producer_identity'),('intended_writing','completed_lost_work'),
            ('receiving_classification','original_irrelevance'),('labelled_geometry','historical_intent'),
-           ('derived_count','independent_support_for_premises'),('textual_dependence','separate_completed_production')]
+           ('derived_count','independent_support_for_premises'),('textual_dependence','separate_completed_production'),
+           ('receiving_action','coordinated_preventive_intent'),('canonical_position','source_ineligibility'),
+           ('reported_event_date','text_composition_date'),('textual_relation','producer_identity'),
+           ('bounded_generation_success','ancient_production_history'),('canonical_membership','publication_permission')]
     fixtures=[(g+'_'+c,dict(ground_kind=g,conclusion_kind=c),True) for g,c in pairs]
     fixtures += [('inventory_transfer',dict(ground_kind='inventory_specific_result',conclusion_kind='inventory_specific_result',input_inventory='E1-seven-documents',output_inventory='name-grouped-east'),True),
                  ('replication',dict(ground_kind='reported_measurement',conclusion_kind='independent_replication',reuses_same_input=True),True),

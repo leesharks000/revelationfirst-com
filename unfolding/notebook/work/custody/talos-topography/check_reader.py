@@ -69,6 +69,16 @@ with sync_playwright() as p:
         page.locator('nav a[href="#v12-7-1"]').click()
         page.locator('#v12-7-1 details summary').click()
         assert 'positions_total' in page.locator('#v12-7-1 details').inner_text()
+        page.locator('nav a[href="#v12-9-8"]').click()
+        assert page.locator('#v12-9-8 .evidence-table').count()==2
+        assert page.locator('#v12-9-8 .evidence-table').first.locator('tbody tr').count()==8
+        assert 'interval includes baseline' in page.locator('#v12-9-8 .evidence-table').first.inner_text()
+        page.locator('nav a[href="#v12-10-12"]').click()
+        assert page.locator('#v12-10-12 .web-evidence a').count()==4
+        assert page.locator('#v12-10-12 .evidence-table tbody tr').count()==4
+        assert 'Pauline letters including Hebrews' in page.locator('#v12-10-12 .evidence-table').inner_text()
+        assert page.evaluate('document.documentElement.scrollWidth')<=width
+        page.locator('#v12-10-12 .evidence-table').screenshot(path=str(r/'output'/f'custody-orders-{width}.png'))
         assert not errors,errors
         results.append({'width':width,'height':height,'cards':expected_cards,'paired_accounts':expected_cards,'primary_details':'passed','east_inventory_table':'six scenarios; grouped Barnabas plus Philip leaves one open','east_primary_and_editorial_boundaries':'passed','gospel_geometry':'three selectable matchings in two layouts; active states and twelve-position details passed','computation_and_producer_links':len(computation_links),'search':'passed','internal_navigation':'passed','horizontal_overflow':False,'page_errors':errors})
         page.close()

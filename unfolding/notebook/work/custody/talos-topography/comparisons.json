@@ -598,5 +598,197 @@
     "unsupported_received_transition": "explicit symbolic identification → exclusion of every additional literary function",
     "comparison_source": "macula",
     "comparison_needle": "REV 1:20!"
+  },
+  "TM-72": {
+    "question": "Unfinished as a compositional condition?",
+    "proposal": "The claim has specific commission and realization grounds; it is not merely a metaphor for missing research.",
+    "received": "A completed canonical binding does not establish that the body’s generative operation was complete or that its received sequence realizes that operation.",
+    "unsupported_received_transition": "completed received binding → completed original generative organization",
+    "comparison_source": "epistles",
+    "comparison_needle": "## 5. The genre"
+  },
+  "TM-73": {
+    "question": "An extended-field programme requires text-specific admission?",
+    "proposal": "The extended programme follows explicit operations already used on located cases.",
+    "received": "Later apocryphal classification or exclusion does not establish original literary irrelevance. Membership outside a received list cannot substitute for inspecting a text’s relations.",
+    "unsupported_received_transition": "later boundary category → original nonparticipation",
+    "comparison_source": "vision",
+    "comparison_needle": "8.2."
+  },
+  "TM-74": {
+    "question": "Generation of a never-written text has its own provenance?",
+    "proposal": "The proposal can be realized and evaluated as constrained writing without inventing an ancient original.",
+    "received": "Restricting historical recovery to surviving artifacts does not adjudicate the distinct task of operative generation. It also cannot establish that every presently unfilled position was historically empty.",
+    "unsupported_received_transition": "no surviving artifact → impossible generative operation or proven original vacancy",
+    "comparison_source": "vision",
+    "comparison_needle": "[^25]:"
+  },
+  "TM-75": {
+    "question": "A staged research boundary is an operative constraint?",
+    "proposal": "The initial boundary makes the programme executable and its dependencies inspectable.",
+    "received": "A practical first corpus need not coincide with an original compositional boundary; neither the received list nor the present work order proves the other.",
+    "unsupported_received_transition": "research or received boundary → original production boundary",
+    "comparison_source": "epistles",
+    "comparison_needle": "## 8. What was measured"
+  },
+  "TM-76": {
+    "question": "Unmeasured generativity and historical canon closure are separate edges?",
+    "proposal": "The continuing grammar and its constraint by boundaries are intelligible, separable claims.",
+    "received": "A later doctrinal boundary does not establish the original book’s natural endpoint or that excluded continuations lacked compositional relation.",
+    "unsupported_received_transition": "normative boundary → natural original endpoint",
+    "comparison_source": "philo-heres",
+    "comparison_needle": "Quis_rerum_divinarum_heres_sit 227\t"
+  },
+  "TM-77": {
+    "question": "Two unfinished conditions must keep two histories?",
+    "proposal": "The two conditions can be investigated together without treating them as synonyms.",
+    "received": "Survival of a complete received canon does not establish uninterrupted transmission of its operative relations or exhaust the ways reception can truncate a book.",
+    "unsupported_received_transition": "surviving inventory → uninterrupted operative transmission",
+    "comparison_source": "vision",
+    "comparison_needle": "8.3."
+  },
+  "TM-78": {
+    "question": "A synopsis routes back to the scenes it gathers?",
+    "proposal": "The book’s figures supply actual structural constraints available for literary organization.",
+    "received": "Identifying familiar symbols does not answer the argument from their joint configuration or establish absence of a book-organizing role.",
+    "unsupported_received_transition": "separate symbol labels → exhaustive account of joint organization",
+    "comparison_source": "macula",
+    "comparison_needle": "REV 1:13!"
+  },
+  "TM-79": {
+    "question": "Shape and its Philonic interpretation have different source routes?",
+    "proposal": "The dividing Logos has a direct primary formulation rather than a conjectured missing source.",
+    "received": "Calling Philo background or a cosmological commonplace does not establish absence of uptake of his particular organization.",
+    "unsupported_received_transition": "common-background classification → absence of literary uptake",
+    "comparison_source": "philo-heres",
+    "comparison_needle": "Quis_rerum_divinarum_heres_sit 216\t"
+  },
+  "TM-80": {
+    "question": "The Muratorian statement concerns an order and a corpus?",
+    "proposal": "The order relation is stated by an ancient witness and requires explanation.",
+    "received": "Earlier individual Pauline letters do not independently establish an earlier seven-church corpus. A rhetorical universality function does not erase the explicit John-as-template relation.",
+    "unsupported_received_transition": "earlier components or rhetorical function → no corpus-priority bearing",
+    "comparison_source": "vision",
+    "comparison_needle": "[^11]:"
+  },
+  "TM-81": {
+    "question": "The eastern seven is a model count with admitted candidates?",
+    "proposal": "The count can be computed without conflating documents, names and positions.",
+    "received": "A surviving seven-document list does not prove original completeness by name; its authority cannot fill that evidentiary gap.",
+    "unsupported_received_transition": "received document total → original author-branch completeness",
+    "comparison_source": "vision",
+    "comparison_needle": "5.1."
+  },
+  "TM-82": {
+    "question": "Rhetorical voice is read at a locus, not inferred from a heading?",
+    "proposal": "The proposed inversion has inspectable rhetorical instances beyond the names on the books.",
+    "received": "Treating every first person as transparent autobiography or every address as an independent historical occasion leaves those composed role changes unexplained.",
+    "unsupported_received_transition": "grammatical first person or address → transparent production biography",
+    "comparison_source": "macula",
+    "comparison_needle": "1CO 4:8!"
+  },
+  "TM-83": {
+    "question": "Scripture status, textual relation and completed-book identity?",
+    "proposal": "The fronts contain explicit recognition of writing and precise argumentative responses worth explaining together.",
+    "received": "A common-tradition account must explain the wording and formula rather than use an assumed chronology to exclude written mediation. Scripture status also does not independently certify the later collection’s boundary.",
+    "unsupported_received_transition": "assumed chronology or scripture status → exclusion of mediation or completed canonical boundary",
+    "comparison_source": "macula",
+    "comparison_needle": "1TI 5:18!"
+  },
+  "TM-84": {
+    "question": "A double can transform a bearer without sharing an exact lemma?",
+    "proposal": "The doubles are articulated transformations with text-level witnesses, not failed mirror images.",
+    "received": "Calling the language shared religious idiom does not explain the opposed bearers or exact promise configuration. Failure of an exact-lemma detector cannot establish absence of those relations.",
+    "unsupported_received_transition": "idiom label or lexical miss → absence of relational composition",
+    "comparison_source": "macula",
+    "comparison_needle": "1CO 2:10!"
+  },
+  "TM-85": {
+    "question": "A receiving history is an indexed series of actions?",
+    "proposal": "Custody can be investigated as concrete operations on access and interpretation rather than an undifferentiated accusation.",
+    "received": "Institutional preservation of words does not establish preservation of their operative relations; accepting an inventory is not the same as recovering its organization.",
+    "unsupported_received_transition": "preserved inventory → preserved operative custody",
+    "comparison_source": "vision",
+    "comparison_needle": "10.2."
+  },
+  "TM-86": {
+    "question": "Thomas’s ancient filing and its surviving text are not one witness?",
+    "proposal": "The filing is a witnessed receiving act; its literary inadequacy can be assessed beside the full-text relation.",
+    "received": "A heresiological category does not independently authenticate the history it implies or rule out an underlying relation to Revelation. Conversely an ancient title does not automatically identify an entire later surviving collection.",
+    "unsupported_received_transition": "receiving category → original textual identity and literary irrelevance",
+    "comparison_source": "hippolytus",
+    "comparison_needle": "Οὐ μόνον <δ’> αὑτῶν ἐπιμαρτυρεῖν φασι τῷ λόγῳ τὰ Ἀσσυρίων μυστήρια καὶ Φρυγῶν >ἀλλὰ καὶ τὰ"
+  },
+  "TM-87": {
+    "question": "The Philo case compares residual organization, not a generic Logos theme?",
+    "proposal": "The positive source case rests on a specifically located organization and a comparative residual.",
+    "received": "Possible common background does not establish absence of reading; assigning Philo to Hebrews or John does not independently exclude his participation in Revelation.",
+    "unsupported_received_transition": "background classification or other uptake → source exclusion here",
+    "comparison_source": "philo-heres",
+    "comparison_needle": "Quis_rerum_divinarum_heres_sit 219\t"
+  },
+  "TM-88": {
+    "question": "The portents are located in Josephus’s own narrated order?",
+    "proposal": "The constellation has native words and explicit narrative locations rather than a retrospectively assembled resemblance alone.",
+    "received": "A historian’s narration does not independently verify the events narrated. Literary form and Flavian use remain explanatory features even on an account accepting a historical core.",
+    "unsupported_received_transition": "historical narration → independent authentication of narrated event",
+    "comparison_source": "josephus-bj",
+    "comparison_needle": "BJ 6.289\t"
+  },
+  "TM-89": {
+    "question": "Portent relation, direction, book identity and maker identity are distinct edges?",
+    "proposal": "The histories/book relation has a precise multi-feature constellation and a larger argued account of its distribution.",
+    "received": "Shared scriptural stock or Flavian interests do not automatically explain the particular conjunction or certify independent event reporting. Different genres and voices do not by themselves establish different makers.",
+    "unsupported_received_transition": "common-stock label, genre or voice → independent events and separated makers",
+    "comparison_source": "josephus-bj",
+    "comparison_needle": "BJ 3.351\t"
+  },
+  "TM-90": {
+    "question": "Dionysius differentiates the author while declining to reject the book?",
+    "proposal": "The receiving history includes explicit acknowledgment of uncomprehended depth and later restrictions on source eligibility.",
+    "received": "Style differences do not independently date the books or establish separate historical makers, and final canonical position does not make a text unavailable as a literary source.",
+    "unsupported_received_transition": "style or final position → producer/date determination and source ineligibility",
+    "comparison_source": "eusebius",
+    "comparison_needle": "ἐγὼ “δὲ ἀθετῆσαι μὲν οὐκ ἂν τολμήσαιμι τὸ βιβλίον, “πολλῶν αὐτὸ διὰ σπουδῆς ἐχόντων ἀδελφῶ"
+  },
+  "TM-91": {
+    "question": "Hebrews’s reassignment needs a route between the two inventories?",
+    "proposal": "Variable attribution and structural fit give a concrete reassignment hypothesis to investigate.",
+    "received": "Pauline filing does not independently establish Pauline production or show that the letter had no other earlier role. A conjectured earlier role also does not itself document its removal.",
+    "unsupported_received_transition": "received filing → original production and exclusive original placement",
+    "comparison_source": "vision",
+    "comparison_needle": "5.5."
+  },
+  "TM-92": {
+    "question": "Missing names, referred writing and later exclusion keep separate records?",
+    "proposal": "The records demonstrate a wider and differently bounded transmitted field than the later catholic seven alone.",
+    "received": "A later closed inventory cannot identify every referred writing or establish original irrelevance of texts that a major manuscript preserves.",
+    "unsupported_received_transition": "later inventory absence → original nonexistence or irrelevance",
+    "comparison_source": "vision",
+    "comparison_needle": "5.10."
+  },
+  "TM-93": {
+    "question": "Acts’s reverse allegory is a textual-operation claim before a date claim?",
+    "proposal": "The historicizing proposal has precise retained actions and changed role holders to inspect.",
+    "received": "Local plausibility and parallel details do not independently establish that Acts and the letters report from separate knowledge; a chronology imported from Acts cannot then authenticate the source exclusion it presupposes.",
+    "unsupported_received_transition": "parallel narrative → independent corroboration and chronology",
+    "comparison_source": "macula",
+    "comparison_needle": "2CO 11:32!"
+  },
+  "TM-94": {
+    "question": "The predecessor statement’s reception is a separate trace?",
+    "proposal": "The explicit ancient order relation deserves an interpretation that preserves its corpus-level object.",
+    "received": "Received component dates and a rhetoric-of-universality gloss do not independently cancel the structural claim in the sentence.",
+    "unsupported_received_transition": "received chronology or rhetorical gloss → no structural bearing",
+    "comparison_source": "vision",
+    "comparison_needle": "[^11]:"
+  },
+  "TM-95": {
+    "question": "Membership, manuscript order and publication rules are different objects?",
+    "proposal": "Nonuniform receiving order is directly witnessed and cannot be treated as one immutable original sequence.",
+    "received": "A canon’s membership rule is not automatically an order-of-printing mandate. Conversely keeping members does not automatically supply every publication approval; neither inference is licensed by a list alone.",
+    "unsupported_received_transition": "listed membership/order → original sequence or complete publication permission",
+    "comparison_source": "vision",
+    "comparison_needle": "[^35]:"
   }
 }

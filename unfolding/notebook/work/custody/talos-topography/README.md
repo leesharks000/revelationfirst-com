@@ -2,7 +2,7 @@
 
 ## Talos Morrow: grounds and operations for *The Unfinished Original*
 
-Working commentary and implementation proposal, v0.4. Prepared under Lee Sharks's direction. This is a proposed additional voice in the edition, not an independent historical witness or a deposited work. The subject edition is Alexanarch #1842, v1.2, pinned in `source-manifest.json`.
+Working commentary and implementation proposal, v0.5. Prepared under Lee Sharks's direction. This is a proposed additional voice in the edition, not an independent historical witness or a deposited work. The subject edition is Alexanarch #1842, v1.2, pinned in `source-manifest.json`.
 
 ### The commentary's task
 
@@ -97,7 +97,7 @@ For the custody claims, extend the record using #1802's audit: authority, alloca
 
 `reader.html` is a self-contained local reading surface. The full subject text has addressable blocks, original note links, and a route at each block. Forty-eight paragraphs have specifically reviewed paired commentary routes, including every numbered paragraph in §§1–4. All remaining blocks retain their declared notes and section navigation, explicitly labelled as not yet semantically audited. No block is silently counted as grounded merely because it has a link.
 
-`topography.json` carries the same edition blocks, precise source locators, typed routes, dependency links and scoped validation checks. `COVERAGE.md` reports address coverage separately from reviewed paragraph routes and clause-level grounding. `source-manifest.json` carries thirty-two pinned source files with Git blob identities, SHA-256 and reading scopes. `build.py` reproduces the outputs from those exact files. `fetch_sources.py` can retrieve those public pinned files before the build; the repository corpus texts are not republished as a new corpus bundle.
+`topography.json` carries the same edition blocks, precise source locators, typed routes, dependency links and scoped validation checks. `COVERAGE.md` reports address coverage separately from reviewed paragraph routes and clause-level grounding. `source-manifest.json` carries forty-four pinned source files with Git blob identities, SHA-256 and reading scopes. `build.py` reproduces the outputs from those exact files. `fetch_sources.py` can retrieve those public pinned files before the build; the repository corpus texts are not republished as a new corpus bundle.
 
 The tests verify source identities; internal addresses and references; enumeration of the three Gospel pairings; consistency of the reported SEVEN-01 residual with its rounded matrix; preservation of repeated register IDs; required paired accounts; and label-invariance of declared inference rules. They do not rerun the historical experiments, re-collate ancient manuscripts or certify the architecture. The forty-eight cards are inspected routes, not a declaration that forty-eight whole paragraphs have been proved.
 
@@ -153,3 +153,11 @@ With book identities held fixed, the pole-to-corner relocation changes the oppos
 The reader preserves the Matthew 12:42 counterexample to the notebook's earlier south-absence claim and the transcription anomaly at Numbers 2:3. The source book is unchanged. Thirty-two retained source identities and 71 paired routes are checked, with 92 rule-label exchanges. No historical experiment has been rerun.
 
 The 33 computation routes are first-class graph edges: each has a result artifact, resolving JSON pointer, result kind, producer hash, output hash and frozen input source identities. The reader links to the result and reproduction code. `computation_change_review_index` propagates review through declared dependencies, without converting a changed result into an automatic historical retraction. Artifact links are shipped beside the reader as well as at the draft root.
+
+### v0.5: open headings, measured argument and custody
+
+Every numbered paragraph in §§8–10 now has paired routes. `CUSTODY-REVIEW.md` gives the substantive findings. `custody_checks.py` locates the Josephus, Tacitus, Hippolytus and Dionysius witnesses, reaggregates saved PHR/CONSTRAIN/FRAME output, and retains the typed comparative operations. It does not replay the original scoring or infer an ancient maker from a textual relation.
+
+The reader gives §9.8 its differentiated eastern intervals and separate internal-Revelation ordering result. Four primary institutional inspection records in `web-observations.json` state catalogue versus image inspection explicitly. The proposed historical conversion and the received claims of original completeness, independently authenticated events and source ineligibility all retain their required bridges.
+
+The checkpoint has 95 paired routes, 55 exact computation routes, 44 verified source-file identities and 116 label exchanges. The local inspection-record identity is included in the computation provenance. Twenty-four numbered paragraphs remain, plus mixed-claim, caption and note work. Historical experiment reruns and live deployments remain zero.

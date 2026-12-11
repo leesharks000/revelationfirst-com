@@ -399,7 +399,7 @@
     "target": "9.8",
     "title": "Route the eastern distribution at its actual grain",
     "kind": "reported measurements and interpretation",
-    "note": "The vision's note 26 points to PHR-SEV-01 and CONSTRAIN-01. #1839 §8.1 differentiates the east: Johannine letters hold to the seven; James draws evenly; Peter, Jude and Hebrews lean to Revelation 4, 15 and 20. Keep those distributions visible beside the shorthand. The present build inspected this report, not the underlying CONSTRAIN or PHR raw results.",
+    "note": "PHR-SEV-01’s saved calibration passes all four declared bars. Its internal Revelation ordering gives rank probabilities 0.4768 (seals), 0.0190 (trumpets), 0.1421 (bowls), with nominal Fisher p 0.0384; the build reproduces that arithmetic from integer ranks. This is a pair-only, unordered-lemma instrument and no cross-book assignment follows. CONSTRAIN-01 gives intervals wholly above baseline for 1–3 John, around baseline for James/Jude and below for Peter/Hebrews. Its whole-book spread comparison is a different measure, with size checks retained. Thus the paragraph’s universal catholic-seven enrichment wording exceeds that result; the eastern differentiation is the result to carry.",
     "sources": [
       [
         "vision",
@@ -410,11 +410,36 @@
         "epistles",
         "8.1.",
         "differentiated source report"
+      ],
+      [
+        "phr-data",
+        "\"part1\"",
+        "saved calibration and internal-order output"
+      ],
+      [
+        "phr-code",
+        "PART 2 —",
+        "declared pairing and combination rule"
+      ],
+      [
+        "constrain-data",
+        "\"units\"",
+        "unit-level distribution and size control"
+      ],
+      [
+        "constrain-code",
+        "def prof(rows):",
+        "measure definitions"
+      ],
+      [
+        "links2-code",
+        "COVERAGE (what this instrument can see",
+        "declared broader link kinds"
       ]
     ],
     "operation": "aggregate and compare distributions under source-defined units",
     "scope": "source-reported populations and boundaries",
-    "missing": "pin the two designs, raw outputs and scoring code; inspect the basis of the reported combined p value",
+    "missing": "independently calibrate the combined joint null and compare distributions at the same declared grain; no original experiment was rerun here",
     "depends_on": [],
     "revises": [
       "9.8"
@@ -464,7 +489,7 @@
     "target": "9.11",
     "title": "Failure has an address, an instrument and a domain",
     "kind": "negative experimental result and calibration history",
-    "note": "SEVEN-01 reports a 7×7 assignment test after unit/church reach adjustment: the best one-to-one organization does not exceed its row-shuffled null (reported p=.98). It also reports a Romans–Pergamum residual and reused PERG-01 data. Its raw JSON and scorer are linked separately. Earlier lemma-only and frame failures have different records in the floor and register. Do not merge them into one universal failure or infer a developmental ‘retreat’ without a dated chain.",
+    "note": "SEVEN-01 reports a 7×7 assignment test after unit/church reach adjustment: the best one-to-one organization does not exceed its row-shuffled null (reported p=.98). It also reports a Romans–Pergamum residual and reused PERG-01 data. Its raw JSON and scorer are linked separately. Earlier lemma-only and frame failures have different records in the floor and register. Do not merge them into one universal failure or infer a developmental ‘retreat’ without a dated chain. FRAME-01’s positive result is scoped: seven of nine letters are nominally enriched toward Revelation’s own frame, with Galatians and 2 Thessalonians outside that subset. The stored zero p entries mean 0/200 shuffle exceedances, not zero probability. The church-frame target differs, and the exploratory frame assignment does not reverse SEVEN-01’s failed global organization result.",
     "sources": [
       [
         "seven",
@@ -490,6 +515,21 @@
         "register",
         "\"id\": \"FRAME-01\"",
         "versioned registry occurrence"
+      ],
+      [
+        "frame-data",
+        "\"open_close_vs_body\"",
+        "saved opening/closing results"
+      ],
+      [
+        "frame-code",
+        "\"\"\"FRAME-01",
+        "exploratory target definitions"
+      ],
+      [
+        "constrain-data",
+        "\"comparison\"",
+        "separate unit-group questions"
       ]
     ],
     "operation": "score target-clause derivations; compare assignments under the declared null",
@@ -526,6 +566,16 @@
         "control-results",
         "",
         "coding/result report"
+      ],
+      [
+        "macula",
+        "GAL 1:12!",
+        "located formulation"
+      ],
+      [
+        "macula",
+        "REV 1:1!",
+        "incipit"
       ]
     ],
     "operation": "compare declared reading/experience codes over defined passages",
@@ -2521,5 +2571,914 @@
       "TM-69"
     ],
     "revises": []
+  },
+  {
+    "id": "TM-72",
+    "target": "8.1",
+    "title": "Unfinished as a compositional condition",
+    "kind": "paired generative, measured and receiving-history route",
+    "note": "The writing-command and open-heading arguments are developed in #1839 §5 and the vision’s §§1–7. They supply a meaning of unfinished: a book whose specified relations can organize further writing. That claim differs from an unfinished manuscript and from an uncompleted modern map. Its explanatory force belongs in the comparison of outline with retrospective synthesis, not in an inference from incompleteness alone.",
+    "sources": [
+      [
+        "epistles",
+        "## 5. The genre",
+        "commission and realization"
+      ],
+      [
+        "vision",
+        "7.2.",
+        "written but unenumerated names"
+      ],
+      [
+        "vision",
+        "12.1.",
+        "remaining open assignments"
+      ]
+    ],
+    "operation": "separate generative incompletion, manuscript state and current research coverage",
+    "scope": "§§8–10; specific literary object, experiment version and receiving action",
+    "missing": "compare which downstream constraints each outline/synthesis account explains",
+    "depends_on": [
+      "TM-02",
+      "TM-69"
+    ],
+    "revises": []
+  },
+  {
+    "id": "TM-73",
+    "target": "8.2",
+    "title": "An extended-field programme requires text-specific admission",
+    "kind": "paired generative, measured and receiving-history route",
+    "note": "The paragraph names Gospel of Peter, James visions and Melchizedek as an expanded research field. It proposes that most unfold positions in Revelation; no census or native mapping of that entire field is supplied here. The tested and read canonical/Thomas cases furnish operations to try. A text enters the map through its located relations, not simply because a branch can be imagined for it.",
+    "sources": [
+      [
+        "vision",
+        "8.2.",
+        "declared extended field"
+      ],
+      [
+        "custody",
+        "| 5.19ac |",
+        "open grammar and never-written texts"
+      ],
+      [
+        "thomas",
+        "## The whole",
+        "worked whole-text reading"
+      ],
+      [
+        "matthew",
+        "## XIII. The procedure",
+        "specified compositional procedure"
+      ]
+    ],
+    "operation": "transfer specified operators to named new texts with a separate admission ledger",
+    "scope": "§§8–10; specific literary object, experiment version and receiving action",
+    "missing": "identify the exact James and Melchizedek witnesses and map them before reporting population-level coverage",
+    "depends_on": [
+      "TM-72"
+    ],
+    "revises": []
+  },
+  {
+    "id": "TM-74",
+    "target": "8.3",
+    "title": "Generation of a never-written text has its own provenance",
+    "kind": "paired generative, measured and receiving-history route",
+    "note": "The author explicitly proposes reconstruction of never-written texts. Such an output is a new composition constrained by a declared grammar; the record can retain which constraints generated it and which choices the writer supplied. Uneven survival, divergence and an unfilled model position are separate records. Generability does not certify a lost ancient artifact, and absence of an ancient artifact does not refute a present operative production.",
+    "sources": [
+      [
+        "vision",
+        "[^25]:",
+        "precise operative claim"
+      ],
+      [
+        "custody",
+        "| 5.19ac |",
+        "development of the open grammar"
+      ],
+      [
+        "matthew",
+        "## XIII. The procedure",
+        "specified procedure and writer choices"
+      ]
+    ],
+    "operation": "record constraints, supplied choices and output provenance separately",
+    "scope": "§§8–10; specific literary object, experiment version and receiving action",
+    "missing": "define acceptance tests for a generated branch before producing it",
+    "depends_on": [
+      "TM-73",
+      "TM-54"
+    ],
+    "revises": []
+  },
+  {
+    "id": "TM-75",
+    "target": "8.4",
+    "title": "A staged research boundary is an operative constraint",
+    "kind": "paired generative, measured and receiving-history route",
+    "note": "The canonical body is chosen as the first mapping domain because its proposed grammar will constrain the extended field. This is a work-order rule. #1839 §8 and the present counter-case ledgers state what has and has not held inside it. The current map can be strong at a particular relation and unresolved at a global assignment; the staged plan should carry those standings forward.",
+    "sources": [
+      [
+        "epistles",
+        "## 8. What was measured",
+        "actual standing of core relations"
+      ],
+      [
+        "vision",
+        "8.4.",
+        "research sequence"
+      ],
+      [
+        "floor",
+        "## Above the floor",
+        "required breadth of mapping evidence"
+      ]
+    ],
+    "operation": "freeze an initial domain while keeping result-specific standing",
+    "scope": "§§8–10; specific literary object, experiment version and receiving action",
+    "missing": "finish the core admission and correction ledgers before extending a global architecture claim",
+    "depends_on": [
+      "TM-73"
+    ],
+    "revises": []
+  },
+  {
+    "id": "TM-76",
+    "target": "8.5",
+    "title": "Unmeasured generativity and historical canon closure are separate edges",
+    "kind": "paired generative, measured and receiving-history route",
+    "note": "Philo Heres 227 directly contrasts the measured sanctuary furnishings with an unmeasured lampstand/heaven. The open grammar adopts that figure as a rule for continuation. The claim that canon closure answered generative proliferation adds a historical causal explanation: the receiving acts in §10 supply cases to inspect. Their documented restrictions can constrain operation whether or not one coordinated preventive intention is established.",
+    "sources": [
+      [
+        "philo-heres",
+        "Quis_rerum_divinarum_heres_sit 227\t",
+        "unmeasured lampstand"
+      ],
+      [
+        "vision",
+        "5.11.",
+        "located boundary judgments"
+      ],
+      [
+        "vision",
+        "10.2.",
+        "classification case"
+      ],
+      [
+        "vision",
+        "10.12.",
+        "sequence and reception cases"
+      ]
+    ],
+    "operation": "connect a generative property to specific receiving constraints through explicit causal bridges",
+    "scope": "§§8–10; specific literary object, experiment version and receiving action",
+    "missing": "trace actors, dates, stated reasons and effects for each closure event",
+    "depends_on": [
+      "TM-04",
+      "TM-07"
+    ],
+    "revises": []
+  },
+  {
+    "id": "TM-77",
+    "target": "8.6",
+    "title": "Two unfinished conditions must keep two histories",
+    "kind": "paired generative, measured and receiving-history route",
+    "note": "The first condition is generative continuation; the second is interruption through survival, selection, arrangement and interpretation. The paragraph joins them in a proposed realization at §13. Each interruption still needs the receiving witness appropriate to it. A repaired edition can realize the reading without becoming a recovered ancient binding or independently proving every historical interruption it addresses.",
+    "sources": [
+      [
+        "vision",
+        "8.3.",
+        "generative condition"
+      ],
+      [
+        "vision",
+        "10.1.",
+        "receiving-history claim"
+      ],
+      [
+        "vision",
+        "13.1.",
+        "proposed realization"
+      ]
+    ],
+    "operation": "preserve the distinct provenance of generative rules and historical interruptions",
+    "scope": "§§8–10; specific literary object, experiment version and receiving action",
+    "missing": "test each alleged interruption and state which editorial repair addresses it",
+    "depends_on": [
+      "TM-74",
+      "TM-76"
+    ],
+    "revises": []
+  },
+  {
+    "id": "TM-78",
+    "target": "9.1",
+    "title": "A synopsis routes back to the scenes it gathers",
+    "kind": "paired generative, measured and receiving-history route",
+    "note": "The centre/seven, centre/four, two witnesses and city twelves are located in the source scenes routed through §§1–3 and §7. The synopsis gathers one composition’s figures. Assigning Testament books to those figures remains the model’s interpretive edge; retelling the figures does not create further independent witnesses.",
+    "sources": [
+      [
+        "macula",
+        "REV 1:13!",
+        "figure among seven"
+      ],
+      [
+        "macula",
+        "REV 4:6!",
+        "throne and creatures"
+      ],
+      [
+        "macula",
+        "REV 11:4!",
+        "two lampstands"
+      ],
+      [
+        "macula",
+        "REV 21:14!",
+        "twelve foundations"
+      ]
+    ],
+    "operation": "summarize without duplicating evidential independence",
+    "scope": "§§8–10; specific literary object, experiment version and receiving action",
+    "missing": "compare the joint configuration with rival organizations at the scene-qualified level",
+    "depends_on": [
+      "TM-21",
+      "TM-05",
+      "TM-69"
+    ],
+    "revises": []
+  },
+  {
+    "id": "TM-79",
+    "target": "9.2",
+    "title": "Shape and its Philonic interpretation have different source routes",
+    "kind": "paired generative, measured and receiving-history route",
+    "note": "Philo Heres 216,219,225 directly locates the six-and-one arrangement and the dividing Logos. The Exodus shape is retained through note 7 and still owes its own native collation. The synopsis must distinguish the physical pattern, Philo’s interpretation and Revelation’s uptake. Their conjunction is argued at #1758 §16.7, which also inspects the main alternative scriptural antecedents.",
+    "sources": [
+      [
+        "philo-heres",
+        "Quis_rerum_divinarum_heres_sit 216\t",
+        "shape"
+      ],
+      [
+        "philo-heres",
+        "Quis_rerum_divinarum_heres_sit 219\t",
+        "dividing seventh"
+      ],
+      [
+        "philo-heres",
+        "Quis_rerum_divinarum_heres_sit 225\t",
+        "holy divine Logos"
+      ],
+      [
+        "midst",
+        "16.7. The dependence, argued.",
+        "comparative dependence case"
+      ]
+    ],
+    "operation": "retain object, interpretation and uptake as three related objects",
+    "scope": "§§8–10; specific literary object, experiment version and receiving action",
+    "missing": "finish Exodus collation and compare the residual organization after rival antecedents are credited",
+    "depends_on": [
+      "TM-35",
+      "TM-04"
+    ],
+    "revises": []
+  },
+  {
+    "id": "TM-80",
+    "target": "9.3",
+    "title": "The Muratorian statement concerns an order and a corpus",
+    "kind": "paired generative, measured and receiving-history route",
+    "note": "The direct statement is routed through §4.1 and #1735 IV.3: Paul writes to seven named churches following John’s order. The Fragment’s disputed date and the difference between component letters, collected letters and a seven-church corpus remain attached. This synopsis does not upgrade ancient corpus construal into an absolute composition date for every component.",
+    "sources": [
+      [
+        "vision",
+        "[^11]:",
+        "Latin witness and dating dispute"
+      ],
+      [
+        "ancestors",
+        "## IV.3",
+        "corpus-order argument"
+      ],
+      [
+        "vision",
+        "4.2.",
+        "names rather than sheets"
+      ]
+    ],
+    "operation": "preserve the corpus-level object of the testimony",
+    "scope": "§§8–10; specific literary object, experiment version and receiving action",
+    "missing": "collate the Fragment’s reading and compare the historical implications of predecessor/order on the same corpus object",
+    "depends_on": [
+      "TM-06"
+    ],
+    "revises": []
+  },
+  {
+    "id": "TM-81",
+    "target": "9.4",
+    "title": "The eastern seven is a model count with admitted candidates",
+    "kind": "paired generative, measured and receiving-history route",
+    "note": "Five occupied branches means James, Peter, John, Jude and the unnamed Hebrews in the current version. Eusebius attests seven documents under four names instead. The six computed inventory scenarios at §5 preserve that distinction and the Hebrews/Barnabas sensitivity. The referred writings have their typed absence records; they do not automatically identify the two vacant branch names.",
+    "sources": [
+      [
+        "vision",
+        "5.1.",
+        "current grouping rule"
+      ],
+      [
+        "vision",
+        "5.9.",
+        "Barnabas alternative"
+      ],
+      [
+        "vision",
+        "[^18]:",
+        "different absence types"
+      ],
+      [
+        "eusebius",
+        "ἰστέον δὲ ὡς νοθεύεται μὲν , οὐ πολλοὶ γοῦν τῶν παλαιῶν αὐτῆς ἐμνημόνουσαν , ὡς οὐδὲ τῆς λ",
+        "seven-document testimony"
+      ]
+    ],
+    "operation": "state the branch count with its grouping premises and typed absences",
+    "scope": "§§8–10; specific literary object, experiment version and receiving action",
+    "missing": "identify occupants independently of vacancies and distinguish earlier inventories from the proposed arrangement",
+    "depends_on": [
+      "TM-49",
+      "TM-56",
+      "TM-57"
+    ],
+    "revises": []
+  },
+  {
+    "id": "TM-82",
+    "target": "9.5",
+    "title": "Rhetorical voice is read at a locus, not inferred from a heading",
+    "kind": "paired generative, measured and receiving-history route",
+    "note": "The western cases include Corinth’s boast returned ironically (1 Cor 4:8), the Jew addressed at Romans 2:17 and the first-person wretched speaker of Romans 7:24. James and Jude name their addressing figures; 2–3 John use the elder. These supply concrete voice relations. A whole-front assertion requires distribution across each corpus, preserving dialogue, irony and changes of speaker; it is not measured merely by counting titles.",
+    "sources": [
+      [
+        "macula",
+        "1CO 4:8!",
+        "returned community boast"
+      ],
+      [
+        "macula",
+        "ROM 2:17!",
+        "named interlocutor"
+      ],
+      [
+        "macula",
+        "ROM 7:24!",
+        "first-person role"
+      ],
+      [
+        "macula",
+        "JAS 1:1!",
+        "named sender"
+      ],
+      [
+        "macula",
+        "3JN 1:1!",
+        "elder and named addressee"
+      ],
+      [
+        "vision",
+        "4.5.",
+        "three-voice reading"
+      ]
+    ],
+    "operation": "code who speaks, who is addressed and which role is adopted at each passage",
+    "scope": "§§8–10; specific literary object, experiment version and receiving action",
+    "missing": "extend the rhetorical-role ledger and test counterexamples to a front-wide voice rule",
+    "depends_on": [
+      "TM-47",
+      "TM-50"
+    ],
+    "revises": []
+  },
+  {
+    "id": "TM-83",
+    "target": "9.6",
+    "title": "Scripture status, textual relation and completed-book identity",
+    "kind": "paired generative, measured and receiving-history route",
+    "note": "First Timothy 5:18 joins its ox and wage sayings under a scripture formula; the wage sentence matches Luke 10:7. The verse does not name Luke, so identifying its exact written holder needs comparison with oral or other written formulations. Second Peter explicitly names Paul’s letters and the other scriptures. Romans 3:28 and James 2:24 retain faith, works and justification with a reversed exclusion. These are different strengths and kinds of relation, not one interchangeable proof of a completed bound canon.",
+    "sources": [
+      [
+        "macula",
+        "1TI 5:18!",
+        "compound scripture formulation"
+      ],
+      [
+        "macula",
+        "LUK 10:7!",
+        "wage saying"
+      ],
+      [
+        "macula",
+        "2PE 3:15!",
+        "Paul’s letters"
+      ],
+      [
+        "macula",
+        "2PE 3:16!",
+        "other scriptures"
+      ],
+      [
+        "macula",
+        "ROM 3:28!",
+        "faith apart from works"
+      ],
+      [
+        "macula",
+        "JAS 2:24!",
+        "works and not faith alone"
+      ]
+    ],
+    "operation": "distinguish explicit attribution, matched formulation and rhetorical reversal",
+    "scope": "§§8–10; specific literary object, experiment version and receiving action",
+    "missing": "compare exact holders and contexts before inferring book identity or direction",
+    "depends_on": [],
+    "revises": []
+  },
+  {
+    "id": "TM-84",
+    "target": "9.7",
+    "title": "A double can transform a bearer without sharing an exact lemma",
+    "kind": "paired generative, measured and receiving-history route",
+    "note": "Corinth’s depths of God and Revelation’s deep things of Satan preserve a root and knowledge relation while opposing the possessor; noun and substantival adjective differ. The crown of life at James 1:12 and Smyrna 2:10 keeps a promise/receiver configuration; Philadelphia 3:11 contributes crown material without the life modifier. The authored transformation records retain those distinctions. An exact-match search can locate a cue; it does not by itself recover the relation or its direction.",
+    "sources": [
+      [
+        "macula",
+        "1CO 2:10!",
+        "God’s depths"
+      ],
+      [
+        "macula",
+        "REV 2:24!",
+        "Satan’s deep things"
+      ],
+      [
+        "macula",
+        "JAS 1:12!",
+        "endurance and crown of life"
+      ],
+      [
+        "macula",
+        "REV 2:10!",
+        "faithfulness and crown of life"
+      ],
+      [
+        "macula",
+        "REV 3:11!",
+        "crown without life modifier"
+      ],
+      [
+        "custody",
+        "| 5.19j |",
+        "cross-front relational cases"
+      ]
+    ],
+    "operation": "retain root, bearer, polarity and promise/receiver links across changed forms",
+    "scope": "§§8–10; specific literary object, experiment version and receiving action",
+    "missing": "test the comparative operations against rival holders without imposing an exclusive church assignment",
+    "depends_on": [],
+    "revises": []
+  },
+  {
+    "id": "TM-85",
+    "target": "10.1",
+    "title": "A receiving history is an indexed series of actions",
+    "kind": "paired generative, measured and receiving-history route",
+    "note": "The cases below involve different acts: heresiological attribution, interpretive assignment, author differentiation, manuscript inclusion, inventory closure and editorial sequence. The source/operation/effect ledger keeps them separate. The universal claim every place has been closed is an argument over that series, not a count already established by listing cases. Each can constrain recognition without proving the same intention or institutional agent behind all of them.",
+    "sources": [
+      [
+        "vision",
+        "10.2.",
+        "heresiological filing"
+      ],
+      [
+        "vision",
+        "10.7.",
+        "author and source eligibility"
+      ],
+      [
+        "vision",
+        "10.12.",
+        "arrangements and boundary judgments"
+      ],
+      [
+        "benefits",
+        "## 21.",
+        "operator, beneficiary, effect and repair distinctions"
+      ]
+    ],
+    "operation": "index actor, act, target, effect and evidence state per receiving case",
+    "scope": "§§8–10; specific literary object, experiment version and receiving action",
+    "missing": "locate missing intermediate readers and test the proposed recognition effects",
+    "depends_on": [
+      "TM-86",
+      "TM-90",
+      "TM-95"
+    ],
+    "revises": []
+  },
+  {
+    "id": "TM-86",
+    "target": "10.2",
+    "title": "Thomas’s ancient filing and its surviving text are not one witness",
+    "kind": "paired generative, measured and receiving-history route",
+    "note": "Hippolytus directly reports a saying in a Gospel titled according to Thomas and then explains it through Hippocrates in his polemic. Eusebius III.25.6 directly places Thomas-titled gospels among apostolic-name productions of heretics. Neither occurrence alone identifies the precise extent of the later Coptic collection or establishes why its codex was buried. The whole-text generation ledger supplies the separate positive relation to Revelation, with checked, weak and unlocated sayings retained.",
+    "sources": [
+      [
+        "hippolytus",
+        "Οὐ μόνον <δ’> αὑτῶν ἐπιμαρτυρεῖν φασι τῷ λόγῳ τὰ Ἀσσυρίων μυστήρια καὶ Φρυγῶν >ἀλλὰ καὶ τὰ",
+        "named Gospel and quotation"
+      ],
+      [
+        "eusebius",
+        "ἀναγκαίως δὲ καὶ τούτων ὅμως τὸν κατάλογον πεποιήμεθα, διακρίναντες τάς τε κατὰ τὴν ἐκκλησ",
+        "heresiological inventory"
+      ],
+      [
+        "thomas",
+        "## The whole",
+        "whole-text relation and residue"
+      ],
+      [
+        "vision",
+        "[^28]:",
+        "reception and discovery report"
+      ]
+    ],
+    "operation": "separate a title witness, collection identity, literary relation and burial explanation",
+    "scope": "§§8–10; specific literary object, experiment version and receiving action",
+    "missing": "collate the quoted saying against surviving versions and inspect particular modern classifications and their effects",
+    "depends_on": [
+      "TM-03"
+    ],
+    "revises": []
+  },
+  {
+    "id": "TM-87",
+    "target": "10.4",
+    "title": "The Philo case compares residual organization, not a generic Logos theme",
+    "kind": "paired generative, measured and receiving-history route",
+    "note": "The native Philo route gives six divided by a seventh Logos and the central sun attending three on either side. #1758 §16.7 credits Wisdom, Isaiah and Judges where they explain robe, sword and solar imagery, then argues the residual Philonic organization and clustered bearer. Direct text use and carried interpretation remain distinct possibilities. A reception claim about commentary’s omission needs named readings; it cannot be supplied simply by noting that Philo is commonly called background.",
+    "sources": [
+      [
+        "philo-heres",
+        "Quis_rerum_divinarum_heres_sit 219\t",
+        "dividing seventh"
+      ],
+      [
+        "philo-moses",
+        "ὁ γὰρ ἥλιος, ὥσπερ ἡ λυχνία",
+        "middle sun and two threes"
+      ],
+      [
+        "midst",
+        "16.7. The dependence, argued.",
+        "credited rivals and residual organization"
+      ],
+      [
+        "midst",
+        "## 17.",
+        "established, argued and open distinctions"
+      ]
+    ],
+    "operation": "credit rival explanations and compare what each leaves unexplained",
+    "scope": "§§8–10; specific literary object, experiment version and receiving action",
+    "missing": "trace named commentators’ treatment of the full configuration and the route of transmission",
+    "depends_on": [
+      "TM-04"
+    ],
+    "revises": []
+  },
+  {
+    "id": "TM-88",
+    "target": "10.5",
+    "title": "The portents are located in Josephus’s own narrated order",
+    "kind": "paired generative, measured and receiving-history route",
+    "note": "The native panel retains BJ VI.288–315, including the sword-star, half-hour light, lamb birth, opened gate, sky armies, departure voice, Jesus son of Ananus and the square sanctuary/oracle. These are Josephus’s reported scenes and his argument about warnings and misreading. A narration of dated events is an object for literary analysis; its presence in a historian does not independently authenticate each portent as an occurrence.",
+    "sources": [
+      [
+        "josephus-bj",
+        "BJ 6.289\t",
+        "sword-star"
+      ],
+      [
+        "josephus-bj",
+        "BJ 6.290\t",
+        "altar light and duration"
+      ],
+      [
+        "josephus-bj",
+        "BJ 6.299\t",
+        "departure voice"
+      ],
+      [
+        "josephus-bj",
+        "BJ 6.300\t",
+        "Jesus son of Ananus"
+      ],
+      [
+        "josephus-bj",
+        "BJ 6.312\t",
+        "ambiguous oracle"
+      ],
+      [
+        "portents",
+        "## 3. The dates, item by item",
+        "distinct dating grounds"
+      ]
+    ],
+    "operation": "preserve narrator, narrated date, sequence and claimed witness separately",
+    "scope": "§§8–10; specific literary object, experiment version and receiving action",
+    "missing": "compare the dated notices with independent testimony and textual construction at each scene",
+    "depends_on": [],
+    "revises": []
+  },
+  {
+    "id": "TM-89",
+    "target": "10.6",
+    "title": "Portent relation, direction, book identity and maker identity are distinct edges",
+    "kind": "paired generative, measured and receiving-history route",
+    "note": "The native comparison retains sword/star, duration with changed light/silence, lamb with different word and predicate, opened earthly/heavenly thresholds, armies and square sanctuary/city. Tacitus V.13 supplies a related Latin cluster and applies the oracle to Vespasian and Titus. #1737 §7 explicitly separates event date, written account, identification with Revelation and composition date; #1759 argues the larger single-maker/capture conjunction. Josephus’s sacred-book reading credential at BJ III.351–353 is direct; identifying him as the seer requires the larger case. Neither divergent genre nor resemblance alone counts makers.",
+    "sources": [
+      [
+        "josephus-bj",
+        "BJ 3.351\t",
+        "dreams and sacred interpretation"
+      ],
+      [
+        "josephus-bj",
+        "BJ 6.313\t",
+        "Vespasian interpretation"
+      ],
+      [
+        "tacitus-hist",
+        "Evenerant prodigia",
+        "related Latin cluster"
+      ],
+      [
+        "portents",
+        "## 4. The correspondences",
+        "relations and alternate antecedents"
+      ],
+      [
+        "portents",
+        "## 7. Established, proposed, deferred",
+        "four separated historical steps"
+      ],
+      [
+        "josephus-thesis",
+        "### Four witnesses, one author",
+        "larger maker hypothesis"
+      ]
+    ],
+    "operation": "compare each retained relation and changed bearer, then register the additional historical bridges",
+    "scope": "§§8–10; specific literary object, experiment version and receiving action",
+    "missing": "test the whole conjunction against multiple makers, common sources and differently directed uptake",
+    "depends_on": [
+      "TM-88"
+    ],
+    "revises": []
+  },
+  {
+    "id": "TM-90",
+    "target": "10.7",
+    "title": "Dionysius differentiates the author while declining to reject the book",
+    "kind": "paired generative, measured and receiving-history route",
+    "note": "Eusebius III.25 conditionally places Revelation in two receiving categories. At VII.25.4–7 Dionysius declines to reject a book he cannot understand fully and affirms an inspired John, while resisting identification with the apostle; §§22,25–26 give his style/language argument. That is a specific attribution argument with preserved reverence, not simple expulsion of the text. Pitts separately catalogues the unnumbered terminal group in Luther’s 1522 contents; the preface wording remains uninspected here. Final placement does not establish source ineligibility.",
+    "sources": [
+      [
+        "eusebius",
+        "ἐγὼ “δὲ ἀθετῆσαι μὲν οὐκ ἂν τολμήσαιμι τὸ βιβλίον, “πολλῶν αὐτὸ διὰ σπουδῆς ἐχόντων ἀδελφῶ",
+        "Dionysius declines rejection"
+      ],
+      [
+        "eusebius",
+        "κα- ῾λεῖσθαι μὲν οὖν αὐτὸν Ἰωάννην, καὶ εἶναι τὴν γρα- “φὴν Ἰωάννου ταύτην, οὐκ ἀντερῶ. ἁγ",
+        "inspired John versus apostolic identity"
+      ],
+      [
+        "eusebius",
+        "ἀλ- “λοιοτάτη δὲ καὶ ξένη παρὰ ταῦτα ἡ Ἀποκάλυψις, “μήτε ἐφαπτομένη μήτε γειτνιῶσα τούτων",
+        "style contrast"
+      ],
+      [
+        "epistles",
+        "## 6. The other end",
+        "source eligibility asymmetry"
+      ],
+      [
+        "vision",
+        "[^33]:",
+        "Luther preface remains reported"
+      ]
+    ],
+    "operation": "distinguish attribution judgment, acceptance, placement and subsequent source restriction",
+    "scope": "§§8–10; specific literary object, experiment version and receiving action",
+    "missing": "inspect the preface directly and trace specific readers’ use of author and date to exclude textual mediation",
+    "depends_on": [],
+    "revises": [],
+    "web_routes": [
+      "luther-1522-catalogue"
+    ]
+  },
+  {
+    "id": "TM-91",
+    "target": "10.8",
+    "title": "Hebrews’s reassignment needs a route between the two inventories",
+    "kind": "paired generative, measured and receiving-history route",
+    "note": "Clement’s Paul/Luke explanation, Origen’s nuanced stylistic argument and Tertullian’s Barnabas attribution are directly routed at §5.6. They document attribution variability. The earlier eastern-shaft position is the proposed architectural identification, not an attested prior shelf from which a recorded editor removed the letter. Its receiving relocation and its model function should therefore be compared through distinct edges.",
+    "sources": [
+      [
+        "vision",
+        "5.5.",
+        "eastern-shaft case"
+      ],
+      [
+        "vision",
+        "5.6.",
+        "native attribution routes"
+      ],
+      [
+        "vision",
+        "[^14]:",
+        "reported manuscript positions"
+      ],
+      [
+        "eusebius",
+        "καὶ τὴν πρὸς Ἑβραίους δὲ ἐπιστολὴν Παύλου μὲν εἶναί φησι, γεγράφθαι δὲ Ἑβραίοις Ἑβραικῇ φω",
+        "Clement’s explanatory account"
+      ]
+    ],
+    "operation": "trace witnessed attribution separately from a proposed earlier structural role",
+    "scope": "§§8–10; specific literary object, experiment version and receiving action",
+    "missing": "locate dated configurations or intermediate acts connecting the proposed east to witnessed Pauline filing",
+    "depends_on": [
+      "TM-08",
+      "TM-53"
+    ],
+    "revises": []
+  },
+  {
+    "id": "TM-92",
+    "target": "10.9",
+    "title": "Missing names, referred writing and later exclusion keep separate records",
+    "kind": "paired generative, measured and receiving-history route",
+    "note": "The typed absence ledger distinguishes referred writings, unidentified holders and writing intentions. The separate/grouped Hebrews–Barnabas cases change occupancy differently. The British Library catalogue locates Barnabas after Revelation and before Hermas in Sinaiticus. That is direct institutional evidence of inclusion there; its absence from a later list needs that list as its own witness. The larger historical conversion from seven names to seven documents is still the transition argued at §5.12.",
+    "sources": [
+      [
+        "vision",
+        "5.10.",
+        "typed references"
+      ],
+      [
+        "vision",
+        "5.12.",
+        "historical conversion claim"
+      ],
+      [
+        "barnabas",
+        "Ἐπιστολὴ Βαρνάβα",
+        "distinct surviving work"
+      ],
+      [
+        "eusebius",
+        "ἐν τοῖς νόθοις κατατετάχθω καὶ τῶν Παύλου πράξεων ἡ γραφὴ, ὅ τε λεγόμενος Ποιμὴν, καὶ ἡ Ἀπ",
+        "Barnabas in a different receiving category"
+      ]
+    ],
+    "operation": "track name, text identity, survival, manuscript inclusion and later boundary separately",
+    "scope": "§§8–10; specific literary object, experiment version and receiving action",
+    "missing": "connect each omission to a specific receiving witness rather than count all absences as one act",
+    "depends_on": [
+      "TM-56",
+      "TM-57",
+      "TM-58"
+    ],
+    "revises": [],
+    "web_routes": [
+      "sinaiticus-catalogue"
+    ]
+  },
+  {
+    "id": "TM-93",
+    "target": "10.10",
+    "title": "Acts’s reverse allegory is a textual-operation claim before a date claim",
+    "kind": "paired generative, measured and receiving-history route",
+    "note": "The basket escape is located in 2 Corinthians 11:32–33 and Acts 9:23–25, retaining lowering through a wall while changing ethnarch/Jewish plot and basket vocabulary. Galatians’ revelation/source language and Acts’s light scenes supply another comparison. #1839 §4 argues the transformation and the later use of Acts to provide the letters’ occasions; the appendix separates production and reception clocks. A narrated parallel cannot count as independent corroboration until its relation to the letters is adjudicated.",
+    "sources": [
+      [
+        "macula",
+        "2CO 11:32!",
+        "ethnarch setting"
+      ],
+      [
+        "macula",
+        "2CO 11:33!",
+        "lowered basket"
+      ],
+      [
+        "macula",
+        "ACT 9:23!",
+        "different plotting agents"
+      ],
+      [
+        "macula",
+        "ACT 9:25!",
+        "wall and lowered basket"
+      ],
+      [
+        "epistles",
+        "## 4. Where",
+        "literary dependence and received chronology"
+      ],
+      [
+        "vision",
+        "A.2.",
+        "distinct clocks"
+      ]
+    ],
+    "operation": "trace a writing-to-event transformation and its later explanatory reuse",
+    "scope": "§§8–10; specific literary object, experiment version and receiving action",
+    "missing": "compare candidate direction and receiving uses while keeping independent dating grounds separate",
+    "depends_on": [],
+    "revises": []
+  },
+  {
+    "id": "TM-94",
+    "target": "10.11",
+    "title": "The predecessor statement’s reception is a separate trace",
+    "kind": "paired generative, measured and receiving-history route",
+    "note": "The Fragment’s Latin and the corpus-level construal are located at §4.1 and #1735 IV.3. The present paragraph adds a claim about what subsequent commentary does with that witness. #1839 §6 supplies one developed comparison, including a late-Revelation reconstruction that takes epistolary form seriously. A general field-wide neglect claim needs a defined reader sample, not a projection from one silence.",
+    "sources": [
+      [
+        "vision",
+        "[^11]:",
+        "direct statement and disputed dating"
+      ],
+      [
+        "ancestors",
+        "## IV.3",
+        "structural reading"
+      ],
+      [
+        "epistles",
+        "## 6. The other end",
+        "named receiving reconstruction"
+      ]
+    ],
+    "operation": "distinguish witness meaning from its subsequent interpretation and distribution",
+    "scope": "§§8–10; specific literary object, experiment version and receiving action",
+    "missing": "assemble named commentaries and code their treatment of predecessor/order against a declared sample",
+    "depends_on": [
+      "TM-06"
+    ],
+    "revises": []
+  },
+  {
+    "id": "TM-95",
+    "target": "10.12",
+    "title": "Membership, manuscript order and publication rules are different objects",
+    "kind": "paired generative, measured and receiving-history route",
+    "note": "The official Trent list orders the catholic author groups Peter, John, James, Jude; Catechism 120 orders James, Peter, John, Jude, with identical document counts. The institutional Sinaiticus catalogue has Paul before Acts and the catholic letters, and Barnabas/Hermas after Revelation: a concrete limit on a blanket east-before-west statement about great Greek codices. Pitts describes Hebrews, James, Jude and Revelation as the unnumbered terminal group in 1522. Those are inspected institutional pages, with catalogue versus image reading stated. The membership comparison alone does not settle printing or approval rules; Vaticanus/Alexandrinus and the preface still require their own direct witnesses.",
+    "sources": [
+      [
+        "vision",
+        "[^35]:",
+        "edition’s witness inventory"
+      ],
+      [
+        "vision",
+        "13.4.",
+        "publication approval distinguished from membership"
+      ],
+      [
+        "eusebius",
+        "μετὰ δὲ ταύτην τὰς Παύλου καταλεκτέον ἐπιστολὰς, αἷς ἐξῆς τὴν φερομένην Ἰωάννου προτέραν κ",
+        "another ancient receiving order"
+      ]
+    ],
+    "operation": "compare lists as ordered inventories while retaining each legal or manuscript scope",
+    "scope": "§§8–10; specific literary object, experiment version and receiving action",
+    "missing": "inspect remaining codices and prefaces; evaluate publication rules under their own provisions",
+    "depends_on": [],
+    "revises": [],
+    "web_routes": [
+      "trent-order",
+      "catechism-order",
+      "sinaiticus-catalogue",
+      "luther-1522-catalogue"
+    ]
   }
 ]
