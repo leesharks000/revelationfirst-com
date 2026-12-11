@@ -1,9 +1,9 @@
 {
-  "version": "0.14.0",
+  "version": "0.15.0",
   "schema": "RF-RELATIONS-STATIC/1",
   "title": "The Open Relations Instrument",
   "subtitle": "The New Testament and Its Extended Literature — Total Relations Inventory",
-  "status": "Public LINKS v0.3.1 measurement replay with Greek witnesses, all twelve feature channels, original ranks and provenance exports; v0.13 data populations retained.",
+  "status": "Trace readings added (v0.15.0): the custody traces of the eastern letters, the Pauline letters and the four Gospels, and the Thomas generation with its second reading, read against Revelation whole and projected as their own population. Public LINKS v0.3.1 measurement replay with Greek witnesses, all twelve feature channels, original ranks and provenance exports; v0.13 data populations retained.",
   "sourceCommit": "4f57b9b2f53619563759235db009862ed271a8b9",
   "repository": "leesharks000/revelationfirst-com",
   "corpusCommit": "bb9ae0e293d08e107b0f12eb0b51258dabebc863",
@@ -165,7 +165,10 @@
     "linksBrowserAcceptance": "/relations/api/v1/links-browser-acceptance.json",
     "linksBuilder": "/scripts/build-links-browser.py",
     "linksDeploymentChecks": "/relations/api/v1/links-deployment-checks.json",
-    "linksLocalAcceptance": "/relations/api/v1/links-browser-acceptance-local.json"
+    "linksLocalAcceptance": "/relations/api/v1/links-browser-acceptance-local.json",
+    "traceReadings": "/relations/api/v1/trace-readings.json",
+    "traceReadingsBuilder": "/relations/api/v1/build-trace-readings.py",
+    "traceReadingsSources": "/relations/sources/traces/context.json"
   },
   "sources": [
     {
@@ -437,6 +440,58 @@
       "kind": "custody notebook textual comparison / historical question",
       "count": 69,
       "extension": true
+    },
+    {
+      "id": "trace:east-trace",
+      "path": "unfolding/notebook/work/custody/paper/east/EAST-TRACE.md",
+      "format": "md",
+      "kind": "trace reading (single reader, against Revelation whole)",
+      "blob": "614afc2344d5aa47686e16e2a8da44ec9f88aa3c",
+      "bytes": 203701,
+      "count": 545,
+      "status": "projected",
+      "url": "https://raw.githubusercontent.com/leesharks000/revelationfirst-com/02a169c2c17c10f2623b6e20d92646efca817f5d/unfolding/notebook/work/custody/paper/east/EAST-TRACE.md",
+      "sitePath": "/unfolding/notebook/work/custody/paper/east/EAST-TRACE.md",
+      "custody": "CR 5.19em–5.19es"
+    },
+    {
+      "id": "trace:paul-trace",
+      "path": "unfolding/notebook/work/custody/paper/west/PAUL-TRACE.md",
+      "format": "md",
+      "kind": "trace reading (single reader, against Revelation whole)",
+      "blob": "5d4b6a2694c9873583a086cf694ae2d8a837bd64",
+      "bytes": 394569,
+      "count": 786,
+      "status": "projected",
+      "url": "https://raw.githubusercontent.com/leesharks000/revelationfirst-com/02a169c2c17c10f2623b6e20d92646efca817f5d/unfolding/notebook/work/custody/paper/west/PAUL-TRACE.md",
+      "sitePath": "/unfolding/notebook/work/custody/paper/west/PAUL-TRACE.md",
+      "custody": "CR 5.19eu–5.19fe, 5.19fi"
+    },
+    {
+      "id": "trace:gospel-trace",
+      "path": "unfolding/notebook/work/custody/paper/gospels/GOSPEL-TRACE.md",
+      "format": "md",
+      "kind": "trace reading (single reader, against Revelation whole)",
+      "blob": "8deda33bb8ca48ee1f8a612eed43c949e04dfa2a",
+      "bytes": 215773,
+      "count": 824,
+      "status": "projected",
+      "url": "https://raw.githubusercontent.com/leesharks000/revelationfirst-com/02a169c2c17c10f2623b6e20d92646efca817f5d/unfolding/notebook/work/custody/paper/gospels/GOSPEL-TRACE.md",
+      "sitePath": "/unfolding/notebook/work/custody/paper/gospels/GOSPEL-TRACE.md",
+      "custody": "CR 5.19fo–5.19fr"
+    },
+    {
+      "id": "trace:thomas-generation",
+      "path": "unfolding/notebook/work/thomas/GENERATION.md",
+      "format": "md",
+      "kind": "trace reading (single reader, against Revelation whole)",
+      "blob": "4b4cbdefdfcfd9652e28fdea01c330948b3efe8e",
+      "bytes": 109642,
+      "count": 115,
+      "status": "projected",
+      "url": "https://raw.githubusercontent.com/leesharks000/revelationfirst-com/02a169c2c17c10f2623b6e20d92646efca817f5d/unfolding/notebook/work/thomas/GENERATION.md",
+      "sitePath": "/unfolding/notebook/work/thomas/GENERATION.md",
+      "custody": "CR 5.19ea–5.19ek, 5.19fl, 5.19fm"
     }
   ],
   "external": [
@@ -574,7 +629,13 @@
     "researchSourceComponents": 326,
     "researchDiscoverableFiles": 405,
     "historicalDiscoveryCollections": 9,
-    "historicalDiscoveryRecords": 2269
+    "historicalDiscoveryRecords": 2269,
+    "traceRecords": 2270,
+    "traceUnits": 442,
+    "traceBorrowings": 1713,
+    "traceGenerationUnits": 115,
+    "traceWorks": 28,
+    "traceRevelationVersesNamed": 393
   },
   "semantics": {
     "missing": "Unseen, unindexed, not tested and zero are distinct. No edge is not a negative verdict.",
@@ -588,7 +649,8 @@
     "methods": "Separate typed methods records and instrument registry; counts do not increment literary passage evidence or count independent samples. Base methods.json v0.12.2 (3286 rows) plus three listed shards produce loader v0.12.14 (5084 records / 37 dataset projections). The access shard adds 123 overlapping cohort-family metadata rows, 34 raw metadata observation rows and 29 derived pairs, with no new captures or reader returns. DSS coverage verifies 189 ranking entries already retained in 63 comparisons and adds no records. Raw standing, corrections and exact pointers retained; unreviewed inventory files do not imply semantic ingestion. August/September historical collections remain separate and overlap source projections. v0.12.20 default loader additionally applies a source/population-checked work-index sidecar, preserving explicit participants and distinguishing reported-locus links from parent-experiment scope. Record counts and original source payloads remain unchanged; custom URLs retain base-only behavior. v0.13.0 adds 326 pinned saved-result/report components across 33 datasets. Combined loader now has 5410 records / 70 projections; no new historical executions, independent readers or passage edges. Failed calibrations, shared inputs and later scope corrections remain explicit.",
     "authorship": "Historical cumulative authorship register and companion pointers, separate from methods and literary passage totals. Tables and blocks overlap source sections; statuses, voids, refutations and excluded controls retained. No original experiment rerun or new maker identity inference. Notebook heading projections, exact source mirrors, dispositions and SNUB supporting extractions overlap existing historical evidence; no additions to methods or passage totals.",
     "custody": "Pinned source d9a9aa12430cc3c8ff20e662f71d5b6fccf8e9e6: 225 numbered/identified source rows, seven count summaries, seven comparative assignment rows and three dated session interpretations (242 browse records), with 59 prose blocks. All 112 prior row bodies and 69 legacy passage links retained. Source-author renumbering preserves content IDs. No new literary edges inferred.",
-    "workResources": "67-work discovery index joins custody, combined methods and provisional architecture with nine separately held historical collections. Literal historical work-name mentions remain distinct from participants and verified loci."
+    "workResources": "67-work discovery index joins custody, combined methods and provisional architecture with nine separately held historical collections. Literal historical work-name mentions remain distinct from participants and verified loci.",
+    "traces": "Trace readings are a single reader's recomposed units and verse-level borrowings, each Revelation phrase checked against the seat. A record says that this reading relates a passage to verses of Revelation at a stated grade (verbatim, close, figure, reading); it does not say which text came first. The Aid column is a finding aid and weighs nothing. Trace records are their own population and are not added to passage evidence, the whole map or any other count. The custody ledger (custodyLedger) remains the v0.13 census of the notebook's rows; the traces reach the rows recorded since (CR 5.19em–5.19fr) through their sources."
   },
   "researchSourceCommit": "d9a9aa12430cc3c8ff20e662f71d5b6fccf8e9e6",
   "measurement": {

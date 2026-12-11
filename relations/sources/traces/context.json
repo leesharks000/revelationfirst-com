@@ -1,0 +1,42 @@
+{
+ "release": "0.15.0",
+ "standing": "Single-reader readings against Revelation read whole, every Revelation phrase checked against the seat (Nestle 1904; MACULA) and every shared-alone claim counted. A relation, not a direction: no record says which text came first. Grades (verbatim, close, figure, reading) are the reader's; the Aid column is a finding aid that weighs nothing (CR 5.19cv). Its own population: not added to passage evidence or to any other count.",
+ "sources": [
+  {
+   "id": "east-trace",
+   "kind": "trace",
+   "path": "unfolding/notebook/work/custody/paper/east/EAST-TRACE.md",
+   "commit": "02a169c2c17c10f2623b6e20d92646efca817f5d",
+   "blob": "614afc2344d5aa47686e16e2a8da44ec9f88aa3c",
+   "bytes": 203701,
+   "custody": "CR 5.19em–5.19es"
+  },
+  {
+   "id": "paul-trace",
+   "kind": "trace",
+   "path": "unfolding/notebook/work/custody/paper/west/PAUL-TRACE.md",
+   "commit": "02a169c2c17c10f2623b6e20d92646efca817f5d",
+   "blob": "5d4b6a2694c9873583a086cf694ae2d8a837bd64",
+   "bytes": 394569,
+   "custody": "CR 5.19eu–5.19fe, 5.19fi"
+  },
+  {
+   "id": "gospel-trace",
+   "kind": "trace",
+   "path": "unfolding/notebook/work/custody/paper/gospels/GOSPEL-TRACE.md",
+   "commit": "02a169c2c17c10f2623b6e20d92646efca817f5d",
+   "blob": "8deda33bb8ca48ee1f8a612eed43c949e04dfa2a",
+   "bytes": 215773,
+   "custody": "CR 5.19fo–5.19fr"
+  },
+  {
+   "id": "thomas-generation",
+   "kind": "generation",
+   "path": "unfolding/notebook/work/thomas/GENERATION.md",
+   "commit": "02a169c2c17c10f2623b6e20d92646efca817f5d",
+   "blob": "4b4cbdefdfcfd9652e28fdea01c330948b3efe8e",
+   "bytes": 109642,
+   "custody": "CR 5.19ea–5.19ek, 5.19fl, 5.19fm"
+  }
+ ]
+}

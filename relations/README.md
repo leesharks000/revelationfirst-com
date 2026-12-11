@@ -8,7 +8,7 @@ A public research environment for reading the New Testament and its surrounding 
 - **Machine catalog:** <https://www.revelationfirst.com/relations/api/v1/catalog.json> ([`api/v1/README.md`](api/v1/README.md))
 - **Workplan and current review:** [`WORKPLAN-PROGRESS.md`](WORKPLAN-PROGRESS.md), [`INSTRUMENT-REVIEW-2026-12-10.md`](INSTRUMENT-REVIEW-2026-12-10.md), [`RESEARCH-PLAN-v0.8.md`](RESEARCH-PLAN-v0.8.md)
 
-Releases: interface v0.14.0 (the measurement reader); data populations v0.13.0.
+Releases: interface v0.14.0 (the measurement reader); data populations v0.13.0; trace readings v0.15.0.
 
 ## What it holds
 
@@ -23,6 +23,7 @@ The catalog states each population with its own rule for reading it, and the pop
 | Methods | 5,410 records in 70 projections | designs, controls, nulls, failures; not passage evidence |
 | Scholarship | 517 entries | a discovery tag is not an endorsement |
 | Measurement | 7,943 New Testament verses against all 405 of Revelation | a replay of LINKS v0.3.1; a rank is correspondence, not direction |
+| Trace readings | 2,270 records: 442 recomposed units and 1,713 verse-level borrowings across 27 works, and the 115 units of the Thomas generation | a single reader's reading against Revelation read whole, graded verbatim, close, figure or reading; a relation, not a direction ([`api/v1/trace-readings.json`](api/v1/trace-readings.json)) |
 
 ## How to read it
 
@@ -41,6 +42,9 @@ The catalog states each population with its own rule for reading it, and the pop
 Publication checks were performed for the v0.13.0 and v0.14.0 releases: deployed files fetched back from the site and matched to their committed Git blobs ([`api/v1/deployment-checks-v0.13.0.json`](api/v1/deployment-checks-v0.13.0.json), [`api/v1/links-deployment-checks.json`](api/v1/links-deployment-checks.json)), with browser acceptance at desktop and emulated-phone sizes ([`api/v1/browser-acceptance-v0.13.0.json`](api/v1/browser-acceptance-v0.13.0.json), [`api/v1/links-browser-acceptance.json`](api/v1/links-browser-acceptance.json)). These are records of checks run at those releases, not an automatic system. Failed tests are kept beside later findings.
 
 ## Records
+
+The records below are frozen snapshots. The instrument is where the data accumulates: each deposit describes its state on the day it was made, and the catalog (<https://www.revelationfirst.com/relations/api/v1/catalog.json>) gives the current one.
+
 
 - Inspection packet: *The Open Relations Instrument — Passages, Relations, Texts, Methods and Measurement* (EA-MPAI-RELATIONS-01 v1.0), Alexanarch [#1840](https://www.alexanarch.org/s/records/1840/), from two traversals of 2026-12-10.
 - Programme: Revelation First, Alexanarch #1755.

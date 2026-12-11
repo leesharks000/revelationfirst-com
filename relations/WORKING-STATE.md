@@ -183,3 +183,14 @@ Publication postflight: v0.13.0 at 306c478e77a508c911b4e9b302bcec4482018f5b is l
 The prior v0.13 release refreshed indexed records and interfaces but left the public comparative field on surface-token scoring. `/relations/measure/` now exposes the existing unmodified LINKS v0.3.1 replay: 7,943 feature verses × 405 Revelation verses, twelve channels, original Float64 totals/ranks, Greek witnesses, direct/context inspection, verse-preserving unit retrieval, fixed-pair reading, reading URLs and provenance JSON export. The graph and wider-edition field link to it. All v0.13 passage/methods/custody populations remain unchanged. No new historical experiment, independent reader or directional calibration is claimed. See `measure/README.md` and `api/v1/links-browser-acceptance.json`.
 
 V0.14 postflight: 19 live browser checks pass; all 127 initial release files Git-blob matched, including all payloads. Deletion Guardian passed. Live/local acceptance and full deployment checks are separate public artifacts. Physical devices, independent calibration and long-range/non-NT semantic adapters remain open.
+
+## v0.15.0 — Trace readings / 2026-12-11
+Authorial direction (Lee, 15:01): update the relations instrument to reflect the traces, and point the relations hologram and the instrument document to the instrument, as frozen snapshots of the data accumulating here. Added `api/v1/trace-readings.json` (RF-TRACE-READINGS/1), built by `api/v1/build-trace-readings.py` from four sources pinned by commit and Git blob (`sources/traces/context.json`):
+- EAST-TRACE: the eight eastern letters, with Barnabas and Philip;
+- PAUL-TRACE: the thirteen Pauline letters;
+- GOSPEL-TRACE: the four Gospels;
+- the Thomas GENERATION, with its second reading (B.5: 88 / 22 / 5) and its arrangement study (§A).
+
+The projection holds 2,270 records: 442 units, 1,713 borrowings and 115 generation units, across 28 works. It names 393 of Revelation's 405 verses; references to other books standing inside a Revelation cell are kept apart as notRevelation. It is its own population and is not added to passage evidence or any other count.
+
+Not done: the custody ledger stays at its v0.13 census, because each new notebook row needs an explicit work-scope decision under that builder's rule. The architecture reading v0.3 stays pinned to generation d4517a5; the current generation is reached through the trace readings.
