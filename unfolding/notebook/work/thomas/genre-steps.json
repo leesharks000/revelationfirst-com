@@ -1,0 +1,654 @@
+{
+ "what": "GENERATION §C.6: genre steps coded by rule (genre_steps.py).",
+ "triangles": 33,
+ "gospel_more_steps": 12,
+ "thomas_more_steps": 5,
+ "equal": 16,
+ "sign_test_p_one_sided": 0.0717315673828125,
+ "thomas_step_counts": {
+  "1": 28,
+  "3": 3,
+  "2": 2
+ },
+ "gospel_step_counts": {
+  "1": 20,
+  "3": 2,
+  "2": 11
+ },
+ "rows": [
+  {
+   "thomas": "4",
+   "book": "Mark",
+   "ref": "Mark 10:31-10:31",
+   "locus": "10:31",
+   "span": [
+    10,
+    31,
+    10,
+    31
+   ],
+   "gospel_steps": 1,
+   "thomas_steps": 1,
+   "gospel_step2_at": [],
+   "gospel_step3_at": [],
+   "thomas_step2": false,
+   "thomas_step3": false
+  },
+  {
+   "thomas": "5",
+   "book": "Mark",
+   "ref": "Mark 4:22-4:22",
+   "locus": "4:22",
+   "span": [
+    4,
+    22,
+    4,
+    22
+   ],
+   "gospel_steps": 1,
+   "thomas_steps": 1,
+   "gospel_step2_at": [],
+   "gospel_step3_at": [],
+   "thomas_step2": false,
+   "thomas_step3": false
+  },
+  {
+   "thomas": "8",
+   "book": "Matthew",
+   "ref": "Matthew 13:47-13:48",
+   "locus": "13:47–49",
+   "span": [
+    13,
+    47,
+    13,
+    49
+   ],
+   "gospel_steps": 3,
+   "thomas_steps": 1,
+   "gospel_step2_at": [
+    "13:36"
+   ],
+   "gospel_step3_at": [
+    "13:49",
+    "13:50"
+   ],
+   "thomas_step2": false,
+   "thomas_step3": false
+  },
+  {
+   "thomas": "10",
+   "book": "Luke",
+   "ref": "Luke 12:49-12:49",
+   "locus": "12:49",
+   "span": [
+    12,
+    49,
+    12,
+    49
+   ],
+   "gospel_steps": 1,
+   "thomas_steps": 1,
+   "gospel_step2_at": [],
+   "gospel_step3_at": [],
+   "thomas_step2": false,
+   "thomas_step3": false
+  },
+  {
+   "thomas": "11",
+   "book": "Mark",
+   "ref": "Mark 13:31-13:31",
+   "locus": "13:31",
+   "span": [
+    13,
+    31,
+    13,
+    31
+   ],
+   "gospel_steps": 2,
+   "thomas_steps": 1,
+   "gospel_step2_at": [],
+   "gospel_step3_at": [
+    "13:32"
+   ],
+   "thomas_step2": false,
+   "thomas_step3": false
+  },
+  {
+   "thomas": "16",
+   "book": "Matthew",
+   "ref": "Matthew 10:34-10:34",
+   "locus": "10:34",
+   "span": [
+    10,
+    34,
+    10,
+    34
+   ],
+   "gospel_steps": 1,
+   "thomas_steps": 3,
+   "gospel_step2_at": [],
+   "gospel_step3_at": [],
+   "thomas_step2": true,
+   "thomas_step3": true
+  },
+  {
+   "thomas": "20",
+   "book": "Mark",
+   "ref": "Mark 4:30-4:32",
+   "locus": "4:32",
+   "span": [
+    4,
+    32,
+    4,
+    32
+   ],
+   "gospel_steps": 1,
+   "thomas_steps": 1,
+   "gospel_step2_at": [],
+   "gospel_step3_at": [],
+   "thomas_step2": false,
+   "thomas_step3": false
+  },
+  {
+   "thomas": "21",
+   "book": "Matthew",
+   "ref": "Matthew 24:43-24:43",
+   "locus": "24:42–44",
+   "span": [
+    24,
+    42,
+    24,
+    44
+   ],
+   "gospel_steps": 2,
+   "thomas_steps": 3,
+   "gospel_step2_at": [],
+   "gospel_step3_at": [
+    "24:42",
+    "24:44"
+   ],
+   "thomas_step2": true,
+   "thomas_step3": true
+  },
+  {
+   "thomas": "21",
+   "book": "Mark",
+   "ref": "Mark 4:29-4:29",
+   "locus": "4:29",
+   "span": [
+    4,
+    29,
+    4,
+    29
+   ],
+   "gospel_steps": 1,
+   "thomas_steps": 3,
+   "gospel_step2_at": [],
+   "gospel_step3_at": [],
+   "thomas_step2": true,
+   "thomas_step3": true
+  },
+  {
+   "thomas": "32",
+   "book": "Matthew",
+   "ref": "Matthew 5:14-5:14",
+   "locus": "5:14",
+   "span": [
+    5,
+    14,
+    5,
+    14
+   ],
+   "gospel_steps": 1,
+   "thomas_steps": 1,
+   "gospel_step2_at": [],
+   "gospel_step3_at": [],
+   "thomas_step2": false,
+   "thomas_step3": false
+  },
+  {
+   "thomas": "33",
+   "book": "Mark",
+   "ref": "Mark 4:21-4:21",
+   "locus": "4:21",
+   "span": [
+    4,
+    21,
+    4,
+    21
+   ],
+   "gospel_steps": 1,
+   "thomas_steps": 1,
+   "gospel_step2_at": [],
+   "gospel_step3_at": [],
+   "thomas_step2": false,
+   "thomas_step3": false
+  },
+  {
+   "thomas": "35",
+   "book": "Mark",
+   "ref": "Mark 3:27-3:27",
+   "locus": "3:27",
+   "span": [
+    3,
+    27,
+    3,
+    27
+   ],
+   "gospel_steps": 1,
+   "thomas_steps": 2,
+   "gospel_step2_at": [],
+   "gospel_step3_at": [],
+   "thomas_step2": true,
+   "thomas_step3": false
+  },
+  {
+   "thomas": "39",
+   "book": "Luke",
+   "ref": "Luke 11:52-11:52",
+   "locus": "11:52",
+   "span": [
+    11,
+    52,
+    11,
+    52
+   ],
+   "gospel_steps": 1,
+   "thomas_steps": 1,
+   "gospel_step2_at": [],
+   "gospel_step3_at": [],
+   "thomas_step2": false,
+   "thomas_step3": false
+  },
+  {
+   "thomas": "39",
+   "book": "Matthew",
+   "ref": "Matthew 23:13-23:13",
+   "locus": "23:13",
+   "span": [
+    23,
+    13,
+    23,
+    13
+   ],
+   "gospel_steps": 1,
+   "thomas_steps": 1,
+   "gospel_step2_at": [],
+   "gospel_step3_at": [],
+   "thomas_step2": false,
+   "thomas_step3": false
+  },
+  {
+   "thomas": "44",
+   "book": "Mark",
+   "ref": "Mark 3:28-3:29",
+   "locus": "3:28–29",
+   "span": [
+    3,
+    28,
+    3,
+    29
+   ],
+   "gospel_steps": 1,
+   "thomas_steps": 1,
+   "gospel_step2_at": [],
+   "gospel_step3_at": [],
+   "thomas_step2": false,
+   "thomas_step3": false
+  },
+  {
+   "thomas": "44",
+   "book": "Matthew",
+   "ref": "Matthew 12:31-12:32",
+   "locus": "12:32",
+   "span": [
+    12,
+    32,
+    12,
+    32
+   ],
+   "gospel_steps": 2,
+   "thomas_steps": 1,
+   "gospel_step2_at": [],
+   "gospel_step3_at": [
+    "12:36"
+   ],
+   "thomas_step2": false,
+   "thomas_step3": false
+  },
+  {
+   "thomas": "48",
+   "book": "Matthew",
+   "ref": "Matthew 21:21-21:21",
+   "locus": "21:21",
+   "span": [
+    21,
+    21,
+    21,
+    21
+   ],
+   "gospel_steps": 2,
+   "thomas_steps": 1,
+   "gospel_step2_at": [
+    "21:12",
+    "21:14",
+    "21:17",
+    "21:19"
+   ],
+   "gospel_step3_at": [],
+   "thomas_step2": false,
+   "thomas_step3": false
+  },
+  {
+   "thomas": "57",
+   "book": "Matthew",
+   "ref": "Matthew 13:24-13:30",
+   "locus": "13:30",
+   "span": [
+    13,
+    30,
+    13,
+    30
+   ],
+   "gospel_steps": 1,
+   "thomas_steps": 2,
+   "gospel_step2_at": [],
+   "gospel_step3_at": [],
+   "thomas_step2": false,
+   "thomas_step3": true
+  },
+  {
+   "thomas": "62",
+   "book": "Mark",
+   "ref": "Mark 4:11-4:11",
+   "locus": "4:11",
+   "span": [
+    4,
+    11,
+    4,
+    11
+   ],
+   "gospel_steps": 2,
+   "thomas_steps": 1,
+   "gospel_step2_at": [
+    "4:4"
+   ],
+   "gospel_step3_at": [],
+   "thomas_step2": false,
+   "thomas_step3": false
+  },
+  {
+   "thomas": "63",
+   "book": "Luke",
+   "ref": "Luke 12:16-12:21",
+   "locus": "12:19, 12:20",
+   "span": [
+    12,
+    19,
+    12,
+    20
+   ],
+   "gospel_steps": 1,
+   "thomas_steps": 1,
+   "gospel_step2_at": [],
+   "gospel_step3_at": [],
+   "thomas_step2": false,
+   "thomas_step3": false
+  },
+  {
+   "thomas": "65",
+   "book": "Mark",
+   "ref": "Mark 12:1-12:9",
+   "locus": "12:2–5, 12:8",
+   "span": [
+    12,
+    2,
+    12,
+    8
+   ],
+   "gospel_steps": 1,
+   "thomas_steps": 1,
+   "gospel_step2_at": [],
+   "gospel_step3_at": [],
+   "thomas_step2": false,
+   "thomas_step3": false
+  },
+  {
+   "thomas": "69",
+   "book": "Luke",
+   "ref": "Luke 6:21-6:21",
+   "locus": "6:21",
+   "span": [
+    6,
+    21,
+    6,
+    21
+   ],
+   "gospel_steps": 2,
+   "thomas_steps": 1,
+   "gospel_step2_at": [
+    "6:17"
+   ],
+   "gospel_step3_at": [],
+   "thomas_step2": false,
+   "thomas_step3": false
+  },
+  {
+   "thomas": "71",
+   "book": "John",
+   "ref": "John 2:19-2:19",
+   "locus": "2:19",
+   "span": [
+    2,
+    19,
+    2,
+    19
+   ],
+   "gospel_steps": 3,
+   "thomas_steps": 1,
+   "gospel_step2_at": [
+    "2:12",
+    "2:13"
+   ],
+   "gospel_step3_at": [
+    "2:22"
+   ],
+   "thomas_step2": false,
+   "thomas_step3": false
+  },
+  {
+   "thomas": "73",
+   "book": "Matthew",
+   "ref": "Matthew 9:37-9:38",
+   "locus": "9:37–38",
+   "span": [
+    9,
+    37,
+    9,
+    38
+   ],
+   "gospel_steps": 2,
+   "thomas_steps": 1,
+   "gospel_step2_at": [
+    "9:28",
+    "9:35"
+   ],
+   "gospel_step3_at": [],
+   "thomas_step2": false,
+   "thomas_step3": false
+  },
+  {
+   "thomas": "77",
+   "book": "John",
+   "ref": "John 8:12-8:12",
+   "locus": "8:12",
+   "span": [
+    8,
+    12,
+    8,
+    12
+   ],
+   "gospel_steps": 2,
+   "thomas_steps": 1,
+   "gospel_step2_at": [
+    "7:53",
+    "8:1",
+    "8:2"
+   ],
+   "gospel_step3_at": [],
+   "thomas_step2": false,
+   "thomas_step3": false
+  },
+  {
+   "thomas": "79",
+   "book": "Luke",
+   "ref": "Luke 11:27-11:28",
+   "locus": "11:27, 11:28",
+   "span": [
+    11,
+    27,
+    11,
+    28
+   ],
+   "gospel_steps": 1,
+   "thomas_steps": 1,
+   "gospel_step2_at": [],
+   "gospel_step3_at": [],
+   "thomas_step2": false,
+   "thomas_step3": false
+  },
+  {
+   "thomas": "79",
+   "book": "Luke",
+   "ref": "Luke 23:29-23:29",
+   "locus": "23:29",
+   "span": [
+    23,
+    29,
+    23,
+    29
+   ],
+   "gospel_steps": 2,
+   "thomas_steps": 1,
+   "gospel_step2_at": [],
+   "gospel_step3_at": [
+    "23:29"
+   ],
+   "thomas_step2": false,
+   "thomas_step3": false
+  },
+  {
+   "thomas": "90",
+   "book": "Matthew",
+   "ref": "Matthew 11:28-11:30",
+   "locus": "11:29–30",
+   "span": [
+    11,
+    29,
+    11,
+    30
+   ],
+   "gospel_steps": 1,
+   "thomas_steps": 1,
+   "gospel_step2_at": [],
+   "gospel_step3_at": [],
+   "thomas_step2": false,
+   "thomas_step3": false
+  },
+  {
+   "thomas": "93",
+   "book": "Matthew",
+   "ref": "Matthew 7:6-7:6",
+   "locus": "7:6",
+   "span": [
+    7,
+    6,
+    7,
+    6
+   ],
+   "gospel_steps": 1,
+   "thomas_steps": 1,
+   "gospel_step2_at": [],
+   "gospel_step3_at": [],
+   "thomas_step2": false,
+   "thomas_step3": false
+  },
+  {
+   "thomas": "94",
+   "book": "Matthew",
+   "ref": "Matthew 7:7-7:8",
+   "locus": "7:7–8",
+   "span": [
+    7,
+    7,
+    7,
+    8
+   ],
+   "gospel_steps": 1,
+   "thomas_steps": 1,
+   "gospel_step2_at": [],
+   "gospel_step3_at": [],
+   "thomas_step2": false,
+   "thomas_step3": false
+  },
+  {
+   "thomas": "100",
+   "book": "Mark",
+   "ref": "Mark 12:13-12:17",
+   "locus": "12:16",
+   "span": [
+    12,
+    16,
+    12,
+    16
+   ],
+   "gospel_steps": 1,
+   "thomas_steps": 1,
+   "gospel_step2_at": [],
+   "gospel_step3_at": [],
+   "thomas_step2": false,
+   "thomas_step3": false
+  },
+  {
+   "thomas": "103",
+   "book": "Luke",
+   "ref": "Luke 12:39-12:39",
+   "locus": "12:39",
+   "span": [
+    12,
+    39,
+    12,
+    39
+   ],
+   "gospel_steps": 2,
+   "thomas_steps": 1,
+   "gospel_step2_at": [],
+   "gospel_step3_at": [
+    "12:40"
+   ],
+   "thomas_step2": false,
+   "thomas_step3": false
+  },
+  {
+   "thomas": "103",
+   "book": "Matthew",
+   "ref": "Matthew 24:43-24:43",
+   "locus": "24:42–44",
+   "span": [
+    24,
+    42,
+    24,
+    44
+   ],
+   "gospel_steps": 2,
+   "thomas_steps": 1,
+   "gospel_step2_at": [],
+   "gospel_step3_at": [
+    "24:42",
+    "24:44"
+   ],
+   "thomas_step2": false,
+   "thomas_step3": false
+  }
+ ]
+}

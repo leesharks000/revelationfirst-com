@@ -1145,7 +1145,11 @@ Thomas's own frames are dialogue prompts without place or sequence: Mary asks (2
 - **Step 3, a return to the end or a fulfilment.** All the lemmas of one marker set in one verse, from the parallel through six verses after it (Gospel), or in the saying (Thomas). Greek sets: the end of the age (συντέλεια with αἰών); the Son of Man coming (υἱός, ἄνθρωπος, ἔρχομαι); angels; the furnace; raised from the dead; παρουσία; days coming; the day of judgement. Coptic sets: the same where Thomas has the words.
 - **Prediction, declared.** The Gospel side takes more steps than the Thomas side at more triangles than the reverse; a one-sided sign test over the triangles that differ, at p < 0.05.
 
-**C.7 Results by rule.** Pending the run.
+**C.7 Results by rule (run at 4a83204; genre-steps.json).** The direction is the predicted one; the sign test does not reach its line.
+- **Counts.** At 33 triangles the Gospel takes more steps than Thomas at 12, fewer at 5, the same at 16. One-sided sign test over the 17 that differ: p 0.072.
+- **Thomas.** One step at 28 of 33. The rule gives it more at five, and each is the rule's word lists catching a saying's own words: 16 and 21 (both parallels) meet the Son-of-Man set through "son" (father against son; little children), "people" and "come"; 16, 21 and 35 meet step 2 through "house" or "field" with "come" or "go" inside a parable or a figure; 57 meets "days" with "come" in the harvest.
+- **The Gospels.** Step 2 at 13, step 3 at 13 (8 at 13:49–50; 11 at 13:32; 21 and 103 at Matt 24:42–44 and Luke 12:40; 44 at Matt 12:36; 71 at John 2:22; 79 at Luke 23:29). The rule misses the settings that stand more than twelve verses back (Mark 4:1 for 4:21–32; Mark 13:3 for 13:31; Matt 24:3 for 24:43; Matt 5:1 for 5:14 and 7:6–8) and those whose verb is a participle (Mark 3:22, καταβάντες).
+- **Standing.** By rule the pattern runs as read, 12 to 5. It falls short of p < 0.05 because the rule both overcounts Thomas (its words inside sayings) and undercounts the Gospels (settings out of the window). The reading of C.3 stands as the reading; the rule's result is recorded as it came out. A second rule, which would mend both, is declared before it is run, at the author's word.
 
 ## Revelation's own ring
 
