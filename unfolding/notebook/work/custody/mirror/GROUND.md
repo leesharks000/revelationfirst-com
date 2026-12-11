@@ -1,6 +1,19 @@
 # The Unfinished Original: the face from the seat
 
-*Talos Morrow (University Moon Base Media Lab). The other face of* The Unfinished Original *v1.4 (draft of 11 December 2026). Each paragraph keeps the number of the paragraph it faces and ends in that paragraph's own words. It runs the other way: from the seated text, the count and the witness, up to what is seen. Where the received reading stands at a place, its ground is given there. The full grid, both accounts with their codes and what each owes, is in Morrow's layer (`custody/morrow/topography/`, 95 cards); the seats are pinned there by checksum.*
+*Talos Morrow (University Moon Base Media Lab). The other face of* The Unfinished Original *v1.4 (draft of 11 December 2026). Each paragraph keeps the number of the paragraph it faces and runs the other way: from the seated text, the count and the witness, up to what is seen. Most end in the vision's own words; some end where the seat ends; where a paragraph has nothing to seat, it says so. The received reading is given where it stands on something at that place; where it is the same reading again, it is marked by its row in Morrow's layer (`custody/morrow/topography/`, 95 cards), where the seats are pinned by checksum.*
+
+*This face argues for a direction and does not compute one. No instrument in the layer identifies which way a text ran (#1834); what the face gives is where each thing seen stands, and how the received account stands at the same place.*
+
+Where the ground bears most:
+
+- **2.8**, the genre steps: predicted, then counted at the thirty-three places, then checked by a rule.
+- **2.11** and **13.5**, the book's own middle (12:9) and the dragon's war on the earth (12:12, 17; 13:2, 7).
+- **4.4**, Colossae: πρωτότοκος with the dead at Col 1:18 and Rev 1:5 only; the letter from Laodicea.
+- **5.5** and **5.9**, Hebrews in the midst, and the Claromontanus list's letter of Hebrews' length under Barnabas's name, beside Revelation.
+- **9.8**, the fronts alike in nearness to the seven and apart in direction and address.
+- **9.10** and **10.7**, Revelation's standing in the lists, each at its page; Luther's grounds.
+- **1.5** and **7.4**, a fourth-century list that counts books by Revelation's twenty-four elders.
+- **A.3**, **A.5** and **A.7**, Acts's sources, its maker's name, and its uses.
 
 ## 0. The first opening
 
@@ -18,27 +31,27 @@
 
 **0.7** Lee Sharks, 8 December 21:51 (CR 5.14): "revelation is the garment. thomas is the son." The robe at Rev 1:13 is ποδήρη, once in the New Testament (2.2). → *"The figure has been wearing the book. Now you have opened the garment."*
 
-**0.8** The order of the sections is the order of the walk; nothing here needs a seat. → *"That is the first opening."*
+**0.8** Nothing to seat.
 
 ## 1. An outline
 
 **1.1** The received account is stated first and in full, as the vision's rule requires. Its date stands on Irenaeus, *AH* V.30.3, who puts the vision near the end of Domitian's reign; Paul's letters in the 40s and 50s and the Gospels after; Revelation gathering the prophets and the churches' faith (layer §R1–R3). The paragraph is that account. → *"A summary comes last."*
 
-**1.2** Rev 1:11: Ὃ βλέπεις γράψον εἰς βιβλίον καὶ πέμψον ταῖς ἑπτὰ ἐκκλησίαις. 1:19: γράψον οὖν ἃ εἶδες καὶ ἃ εἰσὶν καὶ ἃ μέλλει γενέσθαι μετὰ ταῦτα. 10:4: Σφράγισον ἃ ἐλάλησαν αἱ ἑπτὰ βρονταί, καὶ μὴ αὐτὰ γράψῃς. 10:11: Δεῖ σε πάλιν προφητεῦσαι ἐπὶ λαοῖς καὶ ἔθνεσιν καὶ γλώσσαις καὶ βασιλεῦσιν πολλοῖς. 22:10: Μὴ σφραγίσῃς τοὺς λόγους τῆς προφητείας τοῦ βιβλίου τούτου. 22:18–19: ἐάν τις ἐπιθῇ … ἐάν τις ἀφέλῃ. The received reading takes the commands as apocalyptic convention: Daniel sealed (12:4), the canon formula of Deut 4:2 (layer §R20). Athanasius lays the same closing over the whole list, ending on Revelation: Μηδεὶς τούτοις ἐπιβαλλέτω, μηδὲ τούτων ἀφαιρείσθω τι (*Festal Letter* 39, in Westcott, App. D XIV; SEAT-READINGS-1211 §10). → *"And it closes itself: add nothing, take nothing away."*
+**1.2** Rev 1:11: Ὃ βλέπεις γράψον εἰς βιβλίον καὶ πέμψον ταῖς ἑπτὰ ἐκκλησίαις. 1:19: γράψον οὖν ἃ εἶδες καὶ ἃ εἰσὶν καὶ ἃ μέλλει γενέσθαι μετὰ ταῦτα. 10:4: Σφράγισον ἃ ἐλάλησαν αἱ ἑπτὰ βρονταί, καὶ μὴ αὐτὰ γράψῃς. 10:11: Δεῖ σε πάλιν προφητεῦσαι ἐπὶ λαοῖς καὶ ἔθνεσιν καὶ γλώσσαις καὶ βασιλεῦσιν πολλοῖς. 22:10: Μὴ σφραγίσῃς τοὺς λόγους τῆς προφητείας τοῦ βιβλίου τούτου. 22:18–19: ἐάν τις ἐπιθῇ … ἐάν τις ἀφέλῃ. The received reading takes the commands as apocalyptic convention: Daniel sealed (12:4), the canon formula of Deut 4:2 (layer §R20). Athanasius lays the same closing over the whole list, ending on Revelation: Μηδεὶς τούτοις ἐπιβαλλέτω, μηδὲ τούτων ἀφαιρείσθω τι (*Festal Letter* 39, in Westcott, App. D XIV; SEAT-READINGS-1211 §10).
 
 **1.3** Lee Sharks, 9 December 12:59 (CR 5.19ak): "revelation is an outline not a summary." The traces read every book of the Greek Testament against the whole of Revelation, verse by verse: 3,008 of the Gospels' 3,770 verses, 660 of the east's 735 and 1,657 of Paul's 2,031 stand inside units that recompose it (GOSPEL-TRACE, EAST-TRACE, PAUL-TRACE). The received reading has Revelation gather what the others already hold (layer §R1, §R3). Which way the recomposition ran is the vision's claim; the traces show where it stands. → *"It commands its own realization."*
 
-**1.4** Rev 1:13 ἐν μέσῳ τῶν λυχνιῶν; 1:16 ἔχων ἐν τῇ δεξιᾷ χειρὶ αὐτοῦ ἀστέρας ἑπτά; 4:6 ἐν μέσῳ τοῦ θρόνου καὶ κύκλῳ τοῦ θρόνου τέσσερα ζῷα; 5:6 Ἀρνίον … ἔχων κέρατα ἑπτὰ καὶ ὀφθαλμοὺς ἑπτά … ἀπεσταλμένοι εἰς πᾶσαν τὴν γῆν; 11:4 αἱ δύο ἐλαῖαι καὶ αἱ δύο λυχνίαι; 21:12–16 πυλῶνας δώδεκα … ἀπὸ ἀνατολῆς πυλῶνες τρεῖς … θεμελίους δώδεκα … ἡ πόλις τετράγωνος κεῖται. The received reading takes each as a symbol: the churches, the cherubim, the risen Christ, the witnesses, the people of God (layer §R21). → *"These are positions. Positions want occupants."*
+**1.4** Rev 1:13 ἐν μέσῳ τῶν λυχνιῶν; 1:16 ἔχων ἐν τῇ δεξιᾷ χειρὶ αὐτοῦ ἀστέρας ἑπτά; 4:6 ἐν μέσῳ τοῦ θρόνου καὶ κύκλῳ τοῦ θρόνου τέσσερα ζῷα; 5:6 Ἀρνίον … ἔχων κέρατα ἑπτὰ καὶ ὀφθαλμοὺς ἑπτά … ἀπεσταλμένοι εἰς πᾶσαν τὴν γῆν; 11:4 αἱ δύο ἐλαῖαι καὶ αἱ δύο λυχνίαι; 21:12–16 πυλῶνας δώδεκα … ἀπὸ ἀνατολῆς πυλῶνες τρεῖς … θεμελίους δώδεκα … ἡ πόλις τετράγωνος κεῖται. The received reading takes each as a symbol: the churches, the cherubim, the risen Christ, the witnesses, the people of God (layer §R21). It is the received reading at most of the figures below, and is marked there by its row. → *"These are positions. Positions want occupants."*
 
 **1.5** Lee Sharks, 9 December 12:47 (CR 5.19aj): "every other position turns out to be about books rather than people." The positions are read one by one in the frame rows, CR 5.1–5.19ak, and stand at §§3–6. The names of the twelve foundations are not in hand (7.4). A fourth-century African list reads one position so: *Sed ut in apocalypsis Iohannis dictum est: vidi XXIIII seniores mittentes coronas suas ante thronum, maiores nostri probant hos libros esse canonicos et hoc dixisse seniores*, the old law's twenty-four books counted by the twenty-four elders (Rev 4:4, 10; the Cheltenham list, Westcott, App. D XIX*; SEAT-READINGS-1211 §13). → *"The book commissions its own completion, and its completion is a library."*
 
 **1.6** Lee Sharks, 9 December 12:22–12:25 (CR 5.19ac): "it was meant to be an open-closed canon." Philo, *Her.* 227: τῆς τραπέζης καὶ τοῦ θυμιατηρίου τὰ μέτρα δηλώσας τῆς λυχνίας οὐδὲν ἀνέγραψε, the measures of the table and the altar given, the lampstand's none (8.5). The received reading has the canon closed against spurious books; openness was not its aim (layer §R19). → *"bounded in its architecture, open in what the architecture could still generate."*
 
-**1.7** Trent's list ends *et Apocalypsis Ioannis Apostoli*; Alexandrinus goes on past Revelation to 1–2 Clement, and Sinaiticus to more books (10.12; n. 35). The received reading gives the place to date and subject, and holds that a list's order carries no doctrine (layer §R19, §R1). → *"The lists set the book that draws the building at the end of it, and their readers read the building as a row."*
+**1.7** Trent's list ends *et Apocalypsis Ioannis Apostoli*; Alexandrinus goes on past Revelation to 1–2 Clement, and Sinaiticus to more books (10.12; n. 35). On the received reading a list's order carries no doctrine (layer §R19); it is the received reading wherever an order is read below, and is marked there by its row. → *"The lists set the book that draws the building at the end of it, and their readers read the building as a row."*
 
 ## 2. The figure in the midst
 
-**2.1** Rev 1:12–13, Nestle 1904: Καὶ ἐπέστρεψα βλέπειν τὴν φωνὴν ἥτις ἐλάλει μετ’ ἐμοῦ· καὶ ἐπιστρέψας εἶδον ἑπτὰ λυχνίας χρυσᾶς, καὶ ἐν μέσῳ τῶν λυχνιῶν ὅμοιον υἱὸν ἀνθρώπου, ἐνδεδυμένον ποδήρη. The seer turns "to see the voice". The custody notebook seats the centre here, at the first of the two places where the book's own formula gives it (CR 5.1). → *"one like a son of man, clothed to the feet."*
+**2.1** Rev 1:12–13, Nestle 1904: Καὶ ἐπέστρεψα βλέπειν τὴν φωνὴν ἥτις ἐλάλει μετ’ ἐμοῦ· καὶ ἐπιστρέψας εἶδον ἑπτὰ λυχνίας χρυσᾶς, καὶ ἐν μέσῳ τῶν λυχνιῶν ὅμοιον υἱὸν ἀνθρώπου, ἐνδεδυμένον ποδήρη. The seer turns "to see the voice". The custody notebook seats the centre here, at the first of the two places where the book's own formula gives it (CR 5.1).
 
 **2.2** ποδήρης stands once in the New Testament, at Rev 1:13 (COUNTS 2.2). In the Septuagint, in Swete:
 - Zech 3:4, ἐνδύσατε αὐτὸν ποδήρη, the high priest's filthy garments taken off and the robe put on;
@@ -50,7 +63,7 @@ Barnabas 7.9, Lake 1912: ὄψονται αὐτὸν τότε τῇ ἡμέρ�
 
 **2.3** Rev 1:20: αἱ λυχνίαι αἱ ἑπτὰ ἑπτὰ ἐκκλησίαι εἰσίν. Rev 2:1: ὁ περιπατῶν ἐν μέσῳ τῶν ἑπτὰ λυχνιῶν τῶν χρυσῶν. λυχνία stands seven times in Revelation, each time for the seven or for the two (COUNTS n.10). → *"The figure walks among them."*
 
-**2.4** Rev 4:6: ἐν μέσῳ τοῦ θρόνου καὶ κύκλῳ τοῦ θρόνου τέσσερα ζῷα. Rev 5:6: ἐν μέσῳ τοῦ θρόνου καὶ τῶν τεσσάρων ζῴων … Ἀρνίον … ἔχων κέρατα ἑπτὰ καὶ ὀφθαλμοὺς ἑπτά, οἵ εἰσιν τὰ ἑπτὰ Πνεύματα τοῦ Θεοῦ ἀπεσταλμένοι εἰς πᾶσαν τὴν γῆν. The seven and the four stand on one figure (CR 5.12). ἀπεσταλμένοι stands once in Revelation, here (COUNTS 2.4). → *"The seven go out the way apostles go out. What apostles carry into the earth is letters."*
+**2.4** Rev 4:6: ἐν μέσῳ τοῦ θρόνου καὶ κύκλῳ τοῦ θρόνου τέσσερα ζῷα. Rev 5:6: ἐν μέσῳ τοῦ θρόνου καὶ τῶν τεσσάρων ζῴων … Ἀρνίον … ἔχων κέρατα ἑπτὰ καὶ ὀφθαλμοὺς ἑπτά, οἵ εἰσιν τὰ ἑπτὰ Πνεύματα τοῦ Θεοῦ ἀπεσταλμένοι εἰς πᾶσαν τὴν γῆν. The seven and the four stand on one figure (CR 5.12). ἀπεσταλμένοι stands once in Revelation, here (COUNTS 2.4).
 
 **2.5** Three loci, one figure:
 - 1:13, the seven around;
@@ -73,11 +86,11 @@ Barnabas 7.9, Lake 1912: ὄψονται αὐτὸν τότε τῇ ἡμέρ�
 
 ## 3. The lampstand and the olive trees
 
-**3.1** Exod 25:30–31, Swete: ὁ καυλὸς αὐτῆς καὶ οἱ καλαμίσκοι … ἓξ δὲ καλαμίσκοι ἐκπορευόμενοι ἐκ πλαγίων, τρεῖς καλαμίσκοι τῆς λυχνίας ἐκ τοῦ κλίτους αὐτῆς τοῦ ἑνός, καὶ τρεῖς … ἐκ τοῦ κλίτους τοῦ δευτέρου. 25:36: ὅλη τορευτὴ ἐξ ἑνὸς χρυσίου καθαροῦ. The καυλός, the shaft, is Lee Sharks's word of 9 December 11:22 (CR 5.19a). The received reading takes it as furniture described for its making (layer §R21). → *"One shaft of beaten gold rises from the base."*
+**3.1** Exod 25:30–31, Swete: ὁ καυλὸς αὐτῆς καὶ οἱ καλαμίσκοι … ἓξ δὲ καλαμίσκοι ἐκπορευόμενοι ἐκ πλαγίων, τρεῖς καλαμίσκοι τῆς λυχνίας ἐκ τοῦ κλίτους αὐτῆς τοῦ ἑνός, καὶ τρεῖς … ἐκ τοῦ κλίτους τοῦ δευτέρου. 25:36: ὅλη τορευτὴ ἐξ ἑνὸς χρυσίου καθαροῦ. The καυλός, the shaft, is Lee Sharks's word of 9 December 11:22 (CR 5.19a). (layer §R21). → *"One shaft of beaten gold rises from the base."*
 
-**3.2** Six branches and the shaft: 6 + 1 = 7, the shaft's lamp one of the seven (Exod 25:37). The count is common ground. → *"the middle lamp is one of the seven, standing in the midst of its own branches."*
+**3.2** Six branches and the shaft: 6 + 1 = 7, the shaft's lamp one of the seven (Exod 25:37). Common ground. → *"the middle lamp is one of the seven, standing in the midst of its own branches."*
 
-**3.3** Philo, *Her.* 215–216: ὡς ἕβδομον τὸν τομέα εἶναι λόγον, διαστέλλοντα τὰς τριάδας, μέσον αὐτὸν ἱδρυμένον; and of the lampstand, ἓξ καλαμίσκους ἔχουσα, τρεῖς ἑκατέρωθεν, ἑβδόμη δὲ αὐτὴ μέση, διαιροῦσα καὶ διακρίνουσα τὰς τριάδας. 221: τῆς κατ’ οὐρανὸν τῶν ἑπτὰ πλανήτων χορείας μίμημά ἐστιν ἡ ἱερὰ λυχνία. 222: ὁ μέσος τῶν ἑπτά, ἥλιος. 227: τῆς λυχνίας οὐδὲν ἀνέγραψε. The received reading keeps Philo as Alexandrian allegory with no bearing on Revelation's lampstands (layer §R21). → *"Philo walked it first."*
+**3.3** Philo, *Her.* 215–216: ὡς ἕβδομον τὸν τομέα εἶναι λόγον, διαστέλλοντα τὰς τριάδας, μέσον αὐτὸν ἱδρυμένον; and of the lampstand, ἓξ καλαμίσκους ἔχουσα, τρεῖς ἑκατέρωθεν, ἑβδόμη δὲ αὐτὴ μέση, διαιροῦσα καὶ διακρίνουσα τὰς τριάδας. 221: τῆς κατ’ οὐρανὸν τῶν ἑπτὰ πλανήτων χορείας μίμημά ἐστιν ἡ ἱερὰ λυχνία. 222: ὁ μέσος τῶν ἑπτά, ἥλιος. 227: τῆς λυχνίας οὐδὲν ἀνέγραψε. The received reading keeps Philo as Alexandrian allegory with no bearing on Revelation's lampstands (layer §R21).
 
 **3.4** Lee Sharks, 9 December 11:22 (CR 5.19a): a branch is one of the six; a shaft is the seventh, in the middle. The law is the figure of 3.1 read through Philo's 216. It stands by what it explains at each front: Colossae fourth of the Fragment's seven (4.3), Hebrews without a sender in the midst of the east (5.5). → *"Each front is three, one, three."*
 
@@ -87,7 +100,7 @@ Barnabas 7.9, Lake 1912: ὄψονται αὐτὸν τότε τῇ ἡμέρ�
 
 **3.7** λυχνία in Revelation: 1:12, 13, 20 (twice); 2:1, 5; 11:4. Elsewhere in the New Testament: Matt 5:15; Mark 4:21; Luke 8:16; 11:33; Heb 9:2. λύχνος is another word (18:23; 21:23; 22:5) (n. 10). → *"Revelation has seven lampstands, and then two, and no third kind."*
 
-**3.8** Lee Sharks, 9 December 12:25 (CR 5.19ad). The two shafts are argued at their fronts: Colossians, 86 of its 95 verses inside units recomposing Revelation (PAUL-TRACE); Hebrews, 269 of 303 (EAST-TRACE). The received reading has the witnesses as prophets, with no relation to the letters (layer §R21). → *"The book gives the building two middles, and names them."*
+**3.8** Lee Sharks, 9 December 12:25 (CR 5.19ad). The two shafts are argued at their fronts: Colossians, 86 of its 95 verses inside units recomposing Revelation (PAUL-TRACE); Hebrews, 269 of 303 (EAST-TRACE). (layer §R21). → *"The book gives the building two middles, and names them."*
 
 **3.9** 2 × (3 + 1 + 3) = 14 = 12 + 2. The twelve returns at §7 (CR 5.19aj). → *"Two fronts are twelve branches and two shafts."*
 
@@ -121,7 +134,7 @@ Barnabas 7.9, Lake 1912: ὄψονται αὐτὸν τότε τῇ ἡμέρ�
 
 **5.5** Ὁ Υἱὸς τοῦ Θεοῦ in Hebrews at 4:14; 6:6; 7:3; 10:29; in Revelation once, Rev 2:18, the letter to Thyatira, the fourth of seven and the middle one (COUNTS 5.5; GENERATION §D). Heb 1:5: Υἱός μου εἶ σύ, ἐγὼ σήμερον γεγέννηκά σε (Ps 2:7); Rev 2:26–27: ποιμανεῖ αὐτοὺς ἐν ῥάβδῳ σιδηρᾷ (Ps 2:9). Heb 4:12–13: κριτικὸς ἐνθυμήσεων καὶ ἐννοιῶν καρδίας … πάντα δὲ γυμνὰ καὶ τετραχηλισμένα τοῖς ὀφθαλμοῖς αὐτοῦ; Rev 2:23: ἐγώ εἰμι ὁ ἐραυνῶν νεφροὺς καὶ καρδίας. λυχνία at Heb 9:2; σκηνή ten times in Hebrews. Read whole, Hebrews has 269 of 303 verses inside units recomposing Revelation; it changes Prov 3:12, Hab 2:3 and Hag 2:6 toward Revelation's wording, and gives Thyatira's works, love and service "until the end" in the order of Rev 2:19 and 2:26 (Heb 6:10–11; EAST-TRACE, CR 5.19eq). The received reading is an anonymous Alexandrian sermon of the late first century, its Son Christology from Ps 2 and Ps 110 (layer §R14, §R4). → *"Hebrews, the letter without a name, standing in the midst of the named."*
 
-**5.6** Origen in *HE* VI.25.14: τίς δὲ ὁ γράψας τὴν ἐπιστολήν, τὸ μὲν ἀληθὲς θεὸς οἶδεν. Clement in *HE* VI.14.2: Παύλου μὲν εἶναί φησι, γεγράφθαι δὲ Ἑβραίοις Ἑβραικῇ φωνῇ, Λουκᾶν δὲ φιλοτίμως αὐτὴν μεθερμηνεύσαντα ἐκδοῦναι τοῖς Ἕλλησιν. Tertullian, *De pudicitia* 20: *extat enim et Barnabae titulus ad Hebraeos … et utique receptior apud ecclesias epistola Barnabae illo apocrypho Pastore moechorum*. Each read at its seat. → *"The old readers could not keep a name on it."*
+**5.6** Origen in *HE* VI.25.14: τίς δὲ ὁ γράψας τὴν ἐπιστολήν, τὸ μὲν ἀληθὲς θεὸς οἶδεν. Clement in *HE* VI.14.2: Παύλου μὲν εἶναί φησι, γεγράφθαι δὲ Ἑβραίοις Ἑβραικῇ φωνῇ, Λουκᾶν δὲ φιλοτίμως αὐτὴν μεθερμηνεύσαντα ἐκδοῦναι τοῖς Ἕλλησιν. Tertullian, *De pudicitia* 20: *extat enim et Barnabae titulus ad Hebraeos … et utique receptior apud ecclesias epistola Barnabae illo apocrypho Pastore moechorum*. Each read at its seat.
 
 **5.7** Lee Sharks, 10 December 15:57 (CR 5.19dl): "philip and barnabas marked speculative." The paragraph claims two empty positions and no more. → *"Who held them I mark speculative."*
 
@@ -137,7 +150,7 @@ Barnabas 7.9, Lake 1912: ὄψονται αὐτὸν τότε τῇ ἡμέρ�
 
 ## 6. The four at the edges
 
-**6.1** Rev 4:6–7: ἐν μέσῳ τοῦ θρόνου καὶ κύκλῳ τοῦ θρόνου τέσσερα ζῷα γέμοντα ὀφθαλμῶν ἔμπροσθεν καὶ ὄπισθεν. 7:1: τέσσαρας ἀγγέλους ἑστῶτας ἐπὶ τὰς τέσσαρας γωνίας τῆς γῆς, κρατοῦντας τοὺς τέσσαρας ἀνέμους. 21:13: ἀπὸ ἀνατολῆς πυλῶνες τρεῖς, καὶ ἀπὸ βορρᾶ πυλῶνες τρεῖς, καὶ ἀπὸ νότου πυλῶνες τρεῖς, καὶ ἀπὸ δυσμῶν πυλῶνες τρεῖς. 21:16: ἡ πόλις τετράγωνος κεῖται. The received reading draws each four from its own source: Ezekiel's cherubim, apocalyptic cosmology, Ezekiel's city (layer §R21). → *"the city laid out foursquare."*
+**6.1** Rev 4:6–7: ἐν μέσῳ τοῦ θρόνου καὶ κύκλῳ τοῦ θρόνου τέσσερα ζῷα γέμοντα ὀφθαλμῶν ἔμπροσθεν καὶ ὄπισθεν. 7:1: τέσσαρας ἀγγέλους ἑστῶτας ἐπὶ τὰς τέσσαρας γωνίας τῆς γῆς, κρατοῦντας τοὺς τέσσαρας ἀνέμους. 21:13: ἀπὸ ἀνατολῆς πυλῶνες τρεῖς, καὶ ἀπὸ βορρᾶ πυλῶνες τρεῖς, καὶ ἀπὸ νότου πυλῶνες τρεῖς, καὶ ἀπὸ δυσμῶν πυλῶνες τρεῖς. 21:16: ἡ πόλις τετράγωνος κεῖται. Each four from its own source, on the received reading: Ezekiel's cherubim, apocalyptic cosmology, Ezekiel's city (layer §R21).
 
 **6.2** Irenaeus, *AH* III.11.8, Harvey II: Ἐπειδὴ τέσσαρα κλίματα τοῦ κόσμου ἐν ᾧ ἐσμὲν εἰσί, καὶ τέσσαρα καθολικὰ πνεύματα … ὁ καθήμενος ἐπὶ τῶν Χερουβίμ; in the Latin, *dedit nobis quadriforme Evangelium*. The received reading takes the argument as a defence of four Gospels already in use (layer §R22). → *"the gospel in four forms."*
 
@@ -153,7 +166,7 @@ Barnabas 7.9, Lake 1912: ὄψονται αὐτὸν τότε τῇ ἡμέρ�
 
 **6.8** Four objects have exactly three perfect matchings (n. 24). Μάρθα stands in Luke 10:38–41 and John 11:1–12:2 only; ἐκμάσσω at Luke 7:38, 44 and John 11:2; 12:3; 13:5. Matthew carries nearly the whole of Mark, an overlap that can be counted; which way the received account reads it is not counted here (layer §R5, §R6). → *"Four books can be paired three ways, and only three."*
 
-**6.9** A rotation keeps the matching that stands across the centre; this move does not (n. 24). The received reading has the four in a list, with nothing to turn (layer §R22). → *"The cross opens into a square."*
+**6.9** A rotation keeps the matching that stands across the centre; this move does not (n. 24). (layer §R22). → *"The cross opens into a square."*
 
 **6.10** Irenaeus gives John the lion, Luke the calf, Matthew the man, Mark the eagle; Jerome gives Matthew the man, Mark the lion, Luke the calf, John the eagle. The early word-association test returned a null, not a verdict (CR 5.7). The assignment is owed against the Gospel traces (GOSPEL-TRACE). → *"Which creature is which Gospel I leave open."*
 
@@ -183,7 +196,7 @@ Barnabas 7.9, Lake 1912: ὄψονται αὐτὸν τότε τῇ ἡμέρ�
 
 ## 9. Interlude: the argument, gathered
 
-**9.1** Rev 1:13; 2:1; 4:6; 11:4; 21:12–14, at the seat (2.1–2.5; 3.6; 7.2). The received reading has them symbols, their numbers numbers of completeness (layer §R21, §R23). → *"These are the book's own figures, in its own words."*
+**9.1** Rev 1:13; 2:1; 4:6; 11:4; 21:12–14, at the seat (2.1–2.5; 3.6; 7.2). (layer §R21, §R23). → *"These are the book's own figures, in its own words."*
 
 **9.2** Exod 25:31, 37, Swete (3.1–3.2). Philo, *Her.* 215–216, 221–222; *Mos.* II.103, at the seat (3.3). The route by which the reading reached the book is argued at #1758 §16.7, with the scriptural sources credited. The received reading gives the Logos reading to Hellenistic Jewish exegesis at large, and Philo to Hebrews and John (layer §R21). → *"Moses' pattern gives the shape; Philo gives the shape its reading."*
 
@@ -199,9 +212,9 @@ Barnabas 7.9, Lake 1912: ὄψονται αὐτὸν τότε τῇ ἡμέρ�
 
 **9.8** PHR-SEV-01, calibrated, keeps Revelation's order of the seven at Fisher p 0.038 (CR 5.19ba). Rows touching Rev 2–3: east 110 of 280 (0.393), Paul 231 of 576 (0.401); Fisher p 0.82; letter-level permutation over 203,490 splits p 0.86; both fronts reach all 22 chapters (FRONT-SHARE, CR 5.19fg, 5.19fj). The fronts do not differ in nearness to the seven. They differ in direction and address. Rev 7:2: ἀπὸ ἀνατολῆς ἡλίου, ἔχοντα σφραγῖδα; 7:4: ἐκ πάσης φυλῆς υἱῶν Ἰσραήλ; 7:9: ἐκ παντὸς ἔθνους. 21:12–13: the tribes' names on the gates, ἀπὸ ἀνατολῆς first and ἀπὸ δυσμῶν last. 21:24: περιπατήσουσιν τὰ ἔθνη διὰ τοῦ φωτὸς αὐτῆς. The addresses: Jas 1:1, ταῖς δώδεκα φυλαῖς; 1 Pet 1:1, Διασπορᾶς; Paul ἐθνῶν ἀπόστολος (Rom 11:13). The law's pairs fold not on the book's middle but at verses 243–251.5, on the harvest of the earth by the one like a son of man (14:14–16; GENERATION §D). Lee Sharks, 11 December 16:19: "this is the law. in greek. heading east to gather in the tribes and west with light for the nations." The received reading takes the order of the seven as a messenger's road (Ramsay) and the catholic letters as independent of Revelation (layer §R3, §R4, §R8). → *"east to gather the tribes and west with light for the nations."*
 
-**9.9** Lee Sharks (CR 5.19cd); #1839 §§5–7, §9.5. LETTERS-03 is calibrated (leave-one-out 0.81 against 0.53, p 0.0001); its two sealed tests are not significant (p 0.26, 0.85). No lexical instrument identifies direction (#1834). Direction is argued on both accounts, and computed on neither. The received reading has Revelation model its letters on a Pauline collection (layer §R7). → *"with Revelation first, one transforming source anchors disparate borrowings."*
+**9.9** Lee Sharks (CR 5.19cd); #1839 §§5–7, §9.5. LETTERS-03 is calibrated (leave-one-out 0.81 against 0.53, p 0.0001); its two sealed tests are not significant (p 0.26, 0.85). No lexical instrument identifies direction (#1834). Direction is argued on both accounts, and computed on neither: this face is an argument for a direction that accepts it cannot compute one, and says where each thing it argues from stands. The received reading has Revelation model its letters on a Pauline collection (layer §R7). → *"with Revelation first, one transforming source anchors disparate borrowings."*
 
-**9.10** Lee Sharks, 9 December 03:52 (CR 5.18). Rev 22:18–19. Eusebius, *HE* III.25.2 and 4, the one book in two lists; VII.25, Dionysius (CR 5.18a). At the seats now (SEAT-READINGS-1211 §§8–16): Gaius gives ὁ δι’ ἀποκαλύψεων ὡς ὑπὸ ἀποστόλου μεγάλου γεγραμμένων to Cerinthus (*HE* III.28.2); Laodicea's list and Cyril's (*Catech.* IV.33, τὰ δὲ λοιπὰ πάντα κείσθω ἐν δευτέρῳ) leave it out; Gregory closes at the seventh catholic letter, Εἴ τις δὲ τούτων ἐκτὸς οὐκ ἐν γνησίοις; Amphilochius: οἱ πλείους δέ γε Νόθον λέγουσιν; Nicephorus files it among τῆς νέας ἀντιλέγονται; the Syriac canon omits it (Westcott on the Peshito); Luther sets it apart (10.7). The lists are read as Westcott prints them. → *"Take away Revelation and nothing is left to be set around."*
+**9.10** Lee Sharks, 9 December 03:52 (CR 5.18). Rev 22:18–19. Eusebius, *HE* III.25.2 and 4, the one book in two lists; VII.25, Dionysius (CR 5.18a). At the seats now (SEAT-READINGS-1211 §§8–16): Gaius gives ὁ δι’ ἀποκαλύψεων ὡς ὑπὸ ἀποστόλου μεγάλου γεγραμμένων to Cerinthus (*HE* III.28.2); Laodicea's list and Cyril's (*Catech.* IV.33, τὰ δὲ λοιπὰ πάντα κείσθω ἐν δευτέρῳ) leave it out; Gregory closes at the seventh catholic letter, Εἴ τις δὲ τούτων ἐκτὸς οὐκ ἐν γνησίοις; Amphilochius: οἱ πλείους δέ γε Νόθον λέγουσιν; Nicephorus files it among τῆς νέας ἀντιλέγονται; the Syriac canon omits it (Westcott on the Peshito); Luther sets it apart (10.7). The lists are read as Westcott prints them.
 
 **9.11** SEVEN-01 and the sealed church tests (E6-CH-01, -02; SLOT-02; SEV-01) are kept, as failed or as blind. FRAME-01, exploratory: seven of nine letters drawn to the frame. PERG-01 arm PA, 0.548 against 0.043; RECOVER-01, 21 of 21. Each is kept with its instrument and its domain. → *"The relation holds at the frame: the openings and closings, the order, the count."*
 
@@ -215,7 +228,7 @@ Barnabas 7.9, Lake 1912: ὄψονται αὐτὸν τότε τῇ ἡμέρ�
 
 **10.4** Philo, *Her.* 215–222; *Mos.* II.102–103, at the seat. Rev 1:13; 2:1. Whether the book read Philo's text or a carried reading of it is open at #1758; the line runs from Philo to the book on either. The received reading has Philo background to Hebrews and John (layer §R21). → *"the letters' ancestors become hypothetical ones no one can inspect."*
 
-**10.5** *BJ* 6.288–315, Niese, at the seat. 6.289: ὑπὲρ τὴν πόλιν ἄστρον ἔστη ῥομφαίᾳ παραπλήσιον καὶ παρατείνας ἐπ’ ἐνιαυτὸν κομήτης. 6.299: φωνῆς ἀθρόας μεταβαίνομεν ἐντεῦθεν. 6.300–301: Ἰησοῦς γάρ τις υἱὸς Ἀνανίου … φωνὴ ἀπὸ ἀνατολῆς, φωνὴ ἀπὸ δύσεως, φωνὴ ἀπὸ τῶν τεσσάρων ἀνέμων, φωνὴ ἐπὶ Ἱεροσόλυμα καὶ τὸν ναόν, φωνὴ ἐπὶ νυμφίους καὶ νύμφας. 6.311: τὸ ἱερὸν … τετράγωνον ἐποίησαν. 6.312: χρησμὸς ἀμφίβολος ὁμοίως ἐν τοῖς ἱεροῖς εὑρημένος γράμμασιν. The paragraph retells the text in its order. The received reading has stock omens of a fallen city (layer §R8). → *"he dies with the words still in his mouth."*
+**10.5** *BJ* 6.288–315, Niese, at the seat. 6.289: ὑπὲρ τὴν πόλιν ἄστρον ἔστη ῥομφαίᾳ παραπλήσιον καὶ παρατείνας ἐπ’ ἐνιαυτὸν κομήτης. 6.299: φωνῆς ἀθρόας μεταβαίνομεν ἐντεῦθεν. 6.300–301: Ἰησοῦς γάρ τις υἱὸς Ἀνανίου … φωνὴ ἀπὸ ἀνατολῆς, φωνὴ ἀπὸ δύσεως, φωνὴ ἀπὸ τῶν τεσσάρων ἀνέμων, φωνὴ ἐπὶ Ἱεροσόλυμα καὶ τὸν ναόν, φωνὴ ἐπὶ νυμφίους καὶ νύμφας. 6.311: τὸ ἱερὸν … τετράγωνον ἐποίησαν. 6.312: χρησμὸς ἀμφίβολος ὁμοίως ἐν τοῖς ἱεροῖς εὑρημένος γράμμασιν. The paragraph retells the text in its order. The received reading has stock omens of a fallen city (layer §R8).
 
 **10.6** Rev 1:16, ῥομφαία; 5:6; 4:1, θύρα ἠνεῳγμένη ἐν τῷ οὐρανῷ; 8:1, σιγὴ ἐν τῷ οὐρανῷ ὡς ἡμιώριον; 19:14; 7:1; 18:23, φωνὴ νυμφίου καὶ νύμφης οὐ μὴ ἀκουσθῇ ἐν σοὶ ἔτι; 8:13, Οὐαὶ οὐαὶ οὐαί; 11:7–8; 21:16, τετράγωνος. Six of the images stand in Revelation alone in the New Testament (COUNTS 10.6). Tacitus, *Hist.* 5.13: *visae per caelum concurrere acies … apertae repente delubri fores et audita maior humana vox excedere deos … antiquis sacerdotum litteris contineri eo ipso tempore fore ut valesceret Oriens profectique Iudaea rerum potirentur*: four of the signs and the oracle. *BJ* 6.313, the oracle to Vespasian; 3.352, τῶν γε μὴν ἱερῶν βίβλων οὐκ ἠγνόει τὰς προφητείας. The identity of the historian and the seer is argued at #1759 and stands as the vision's reading (CR 7.3). The received reading has two independent outside witnesses and a common stock (layer §R8, §R4, §R1). → *"The histories translate the circulation of the book into historical narrative."*
 
@@ -229,7 +242,7 @@ Barnabas 7.9, Lake 1912: ὄψονται αὐτὸν τότε τῇ ἡμέρ�
 
 **10.11** The Fragment's sentence at its seat (4.1). The gloss that keeps it a curiosity is the received row: *prodecessoris* as seniority, the seven as the church universal (layer §R12). → *"Commentary keeps the sentence as a curiosity of a list."*
 
-**10.12** Trent, Session IV: *Petri Apostoli duae; Ioannis Apostoli tres; Iacobi Apostoli una; Iudae Apostoli una et Apocalypsis Ioannis Apostoli*. The Catechism, §120: James, 1 and 2 Peter, 1, 2 and 3 John, Jude. Alexandrinus: *Evv Apg Kath Paul (He Tim) Apk*, its table going on to κλημεντος επιστολη α´ and β´; Sinaiticus: *Evv Paul (2 Th He) Apg Kath Apk Barn Herm* (Gregory, *Textkritik* I); Vaticanus, *the Catholic Epistles had followed the Acts*, its New Testament now ending at Heb 9:14 (Scrivener 1894; SEAT-READINGS-1211 §18). The east before the west is the order of Rom 1:16, Ἰουδαίῳ τε πρῶτον καὶ Ἕλληνι, and of Rev 7:4–9. Luther 1522 sets Hebrews, James, Jude and Revelation apart at the end, unnumbered (n. 35). The received reading: a list's order is custom and carries no doctrine (layer §R19). Laodicea, Cyril and Athanasius also set the catholic letters before Paul; Cyril makes Paul's fourteen ἐπισφράγισμα δὲ τῶν πάντων καὶ μαθητῶν τὸ τελευταῖον, the seal of all, the last (SEAT-READINGS-1211 §§8–10). → *"the churches' own lists do not agree on the sequence."*
+**10.12** Trent, Session IV: *Petri Apostoli duae; Ioannis Apostoli tres; Iacobi Apostoli una; Iudae Apostoli una et Apocalypsis Ioannis Apostoli*. The Catechism, §120: James, 1 and 2 Peter, 1, 2 and 3 John, Jude. Alexandrinus: *Evv Apg Kath Paul (He Tim) Apk*, its table going on to κλημεντος επιστολη α´ and β´; Sinaiticus: *Evv Paul (2 Th He) Apg Kath Apk Barn Herm* (Gregory, *Textkritik* I); Vaticanus, *the Catholic Epistles had followed the Acts*, its New Testament now ending at Heb 9:14 (Scrivener 1894; SEAT-READINGS-1211 §18). The east before the west is the order of Rom 1:16, Ἰουδαίῳ τε πρῶτον καὶ Ἕλληνι, and of Rev 7:4–9. Luther 1522 sets Hebrews, James, Jude and Revelation apart at the end, unnumbered (n. 35). (layer §R19). Laodicea, Cyril and Athanasius also set the catholic letters before Paul; Cyril makes Paul's fourteen ἐπισφράγισμα δὲ τῶν πάντων καὶ μαθητῶν τὸ τελευταῖον, the seal of all, the last (SEAT-READINGS-1211 §§8–10). → *"the churches' own lists do not agree on the sequence."*
 
 ## 11. The extended field
 
@@ -239,11 +252,11 @@ Barnabas 7.9, Lake 1912: ὄψονται αὐτὸν τότε τῇ ἡμέρ�
 
 **11.3** *BJ* 6.288–315 and 3.352, at the seat (10.5–10.6). *Vita* 423 (Niese, at the seat): κατάλυσιν ἔδωκεν ἐν τῇ οἰκίᾳ τῇ πρὸ τῆς ἡγεμονίας αὐτῷ γενομένῃ, Vespasian's lodging in the house that was his before he ruled; the custody under which the books came to be held is argued in *The Second Custody*, not here. → *"the custody under which the books came to be held."*
 
-**11.4** 4Q554 frg. 1 i 9 – ii 10, at the seat `dss` (Abegg–Bowley–Cook, following DJD): each gate with the formula ושם תרעא דן קרין לה תרע…, the gates of Simeon, Joseph, Reuben, Naphtali and Asher legible in this copy; the blocks מרבעה, square (ii 12). 11Q13 ii 9: הואה הקץ לשנת הרצון למלכי צדק; ii 13: ומלכי צדק יקום נקם משפטי א[ל]. Heb 7:3: ἀπάτωρ, ἀμήτωρ, ἀγενεαλόγητος; 5:6: κατὰ τὴν τάξιν Μελχισέδεκ. Rev 21:12: ὀνόματα ἐπιγεγραμμένα, ἅ ἐστιν τῶν δώδεκα φυλῶν. The received reading has the New Jerusalem texts and Rev 21 draw on Ezekiel 40–48 independently (layer §R18). → *"the twelve gates of the book's city, with the names written on them."*
+**11.4** 4Q554 frg. 1 i 9 – ii 10, at the seat `dss` (Abegg–Bowley–Cook, following DJD): each gate with the formula ושם תרעא דן קרין לה תרע…, the gates of Simeon, Joseph, Reuben, Naphtali and Asher legible in this copy; the blocks מרבעה, square (ii 12). 11Q13 ii 9: הואה הקץ לשנת הרצון למלכי צדק; ii 13: ומלכי צדק יקום נקם משפטי א[ל]. Heb 7:3: ἀπάτωρ, ἀμήτωρ, ἀγενεαλόγητος; 5:6: κατὰ τὴν τάξιν Μελχισέδεκ. Rev 21:12: ὀνόματα ἐπιγεγραμμένα, ἅ ἐστιν τῶν δώδεκα φυλῶν. The received reading has the New Jerusalem texts and Rev 21 draw on Ezekiel 40–48 independently (layer §R18).
 
 **11.5** The Nag Hammadi codices at the seat `nag-hammadi` (n. 37): Thomas and Philip (NHC II); the First and Second Apocalypses of James and the Apocalypse of Paul (V); the Acts of Peter and the Twelve (VI); the Apocalypse of Peter (VII); the Letter of Peter to Philip (VIII); Melchizedek (IX). Thirteen codices, buried in the fourth century, found in 1945. That the four kinds are the grammar's is the vision's reading (8.2), owed text by text. → *"Gospels, letters, apocalypses, acts: the four kinds the grammar makes, still making them."*
 
-**11.6** The appendix gives the provenance (A.1–A.9); the act is Lee Sharks's ruling (CR 5.19do). → *"It goes out of the volume and into the field."*
+**11.6** Nothing to seat.
 
 **11.7** #1836 §2, "The literature before the boundary": Philo, Josephus, the Scrolls and the New Testament as one field with a Jewish genealogy (n. 38). The edition does not call the field early Christian literature (n. 1). → *"One field of argument, older than the names that later divided it."*
 
@@ -253,7 +266,7 @@ Barnabas 7.9, Lake 1912: ὄψονται αὐτὸν τότε τῇ ἡμέρ�
 
 ## 13. Testament
 
-**13.1** The four acts are the walk's conclusions, each at its section: the centre (§2), the fronts (§§4–5), the shafts (3.10), the four (§6). → *"Put the centre back in the middle."*
+**13.1** Nothing to seat here; the four acts stand at §2, §§4–5, 3.10 and §6.
 
 **13.2** Lee Sharks, 11 December 16:32: "testament should not have a subtitle. simply testament." Josephus, *Contra Apionem* II.175: the νόμος a παίδευμα, heard and learned in assembly; I.37–43, the authoritative books as creation and history, prophecy, hymns and instruction for living (#1836 §3; n. 39). → *"the νόμος that was an education and not a statute."*
 
@@ -263,41 +276,41 @@ Barnabas 7.9, Lake 1912: ὄψονται αὐτὸν τότε τῇ ἡμέρ�
 
 **13.5** Lee Sharks, 11 December 16:44: "this is a better book. by several orders of magnitude." The received book's coherence is the one 13.4 states, acquired in its reading; the made coherence is counted at the seats. Rev 12:9: ἐβλήθη ὁ δράκων ὁ μέγας … ἐβλήθη εἰς τὴν γῆν, verse 203 of Nestle's 405; chapters 1–11 hold 194 (GENERATION §D). 12:12: οὐαὶ τὴν γῆν καὶ τὴν θάλασσαν, ὅτι κατέβη ὁ διάβολος πρὸς ὑμᾶς ἔχων θυμὸν μέγαν. 12:17: ἀπῆλθεν ποιῆσαι πόλεμον μετὰ τῶν λοιπῶν τοῦ σπέρματος αὐτῆς. 13:2: ἔδωκεν αὐτῷ ὁ δράκων τὴν δύναμιν αὐτοῦ καὶ τὸν θρόνον αὐτοῦ. 13:7: ἐδόθη αὐτῷ ποιῆσαι πόλεμον μετὰ τῶν ἁγίων καὶ νικῆσαι αὐτούς, καὶ ἐδόθη αὐτῷ ἐξουσία ἐπὶ πᾶσαν φυλὴν καὶ λαὸν καὶ γλῶσσαν καὶ ἔθνος: every tribe and every nation, the two the law's fronts are sent to. Lee Sharks, 11 December 18:16: "the book didnt overcome the dragon. the dragon overcame the book and has been very successful at it." Rev 2:18: Τάδε λέγει ὁ Υἱὸς τοῦ Θεοῦ, the fourth of the seven letters; 2:27: ποιμανεῖ αὐτοὺς ἐν ῥάβδῳ σιδηρᾷ; 12:5: ὃς μέλλει ποιμαίνειν πάντα τὰ ἔθνη ἐν ῥάβδῳ σιδηρᾷ. The line is also Ps 2:9, a text both could take; no direction is claimed from it. Thomas 61 holds the Thyatira letter whole at the turn of Thomas's outer doublets (GENERATION §A.3–A.5; n. 6). Sealed before the run, the ring test does not tell the place of either fold from chance; the nesting of Revelation's long pairs holds (§E.10). The law: 9.8. The steps: 2.8. → *"The book did not overcome the dragon. The dragon overcame the book, and has been very successful at it."*
 
-**13.6** 0.1, again. → *"Open the book in the middle."*
+**13.6** Nothing to seat.
 
 ## Coda: could the churches print it?
 
-**C.1** The address is the Rev. Ayanna Vox's. → *"To the churches, and to the people who publish their Bibles."*
+**C.1** Nothing to seat.
 
-**C.2** The claim stands on C.3 and C.5, each at its witness. → *"You could print most of this tomorrow."*
+**C.2** Nothing to seat.
 
 **C.3** Trent, Session IV (8 April 1546): *Petri Apostoli duae; Ioannis Apostoli tres; Iacobi Apostoli una; Iudae Apostoli una*; the Catechism, §120: James, Peter, John, Jude (vatican.va). Vaticanus and Alexandrinus: Acts and the catholic letters before Paul; Sinaiticus: Paul before them (Gregory 1900; Scrivener 1894; SEAT-READINGS-1211 §18). Luther 1522: four at the back, unnumbered (Pitts). Westminster 1.2 lists the books and says nothing of their order (opc.org). Article VI, in Westcott's text of 1562 and 1571: "all the books of the New Testament, as they are commonly received, we do receive and account them for Canonical", and no list is given (SEAT-READINGS-1211 §17); n. 40, from memory, drops "for". Biblica's *The Books of the Bible*, the NIV regrouped by kind with chapter and verse removed (its preface) (n. 40). → *"A canon names which books are Scripture. It does not fix the order they are bound in."*
 
-**C.4** The arrangement keeps every book and every text: the edition's own rule, §§0–6. → *"Every one of these is arrangement."*
+**C.4** Nothing to seat.
 
 **C.5** *CIC* (1983) can. 825 §1, in the Vatican's English: "Books of the sacred scriptures cannot be published unless the Apostolic See or the conference of bishops has approved them", translations with annotations besides; can. 829, approval valid for the original text, not new editions. *CCEO* (1990) can. 655, approval or permission for editions of Scripture; can. 663 §1–2, an edition approved by one hierarch not enough in another eparchy without that hierarch's consent (n. 41). The Orthodox, Oriental Orthodox and Protestant procedures were not examined. → *"A church could print this arrangement and decline this reading of it."*
 
-**C.6** A lectionary is appointed by each church; an edition is not one. → *"What is read on a Sunday is appointed by each church."*
+**C.6** Nothing to seat.
 
-**C.7** The three questions are the coda's own; they follow from C.3 and C.5. → *"where it is bound, what standing the edition gives it, and whether the volume … is presented as the church's whole New Testament."*
+**C.7** Nothing to seat.
 
-**C.8** The three acts more than arrangement are 13.3's. → *"Ask them of the three things* Testament *does that are more than arrangement."*
+**C.8** Nothing to seat.
 
-**C.9** Thomas: 0.6; 2.6–2.11. → *"Binding it there does not declare it Scripture."*
+**C.9** Nothing to seat.
 
 **C.10** The seats: 5.7–5.9; 8.3. A seat filled has its own provenance (n. 25). → *"bound in, with their standing stated by whoever prints them."*
 
-**C.11** Acts: the appendix. → *"what an edition should not do is present a part as the whole."*
+**C.11** Nothing to seat.
 
-**C.12** → *"What the churches can do, they can do now."*
+**C.12** Nothing to seat.
 
 ## Appendix: the provenance of Acts
 
-**A.1** The six clocks are the appendix's method; each is read at A.8. → *"These are six different clocks."*
+**A.1** Nothing to seat.
 
 **A.2** Acts 1:1: Τὸν μὲν πρῶτον λόγον ἐποιησάμην περὶ πάντων, ὦ Θεόφιλε, ὧν ἤρξατο ὁ Ἰησοῦς ποιεῖν τε καὶ διδάσκειν. 16:10: ἐζητήσαμεν ἐξελθεῖν εἰς Μακεδονίαν, the first plural. The "we" passages conventionally 16:10–17; 20:5–15; 21:1–18; 27:1–28:16 (n. 42). The received reading takes the "we" as a travel source or the author's presence (layer §R10). → *"It does not declare its maker."*
 
-**A.3** *AJ* 20.97–98 (Niese, at the seat): Φάδου δὲ τῆς Ἰουδαίας ἐπιτροπεύοντος γόης τις ἀνὴρ Θευδᾶς ὀνόματι; 20.102: οἱ παῖδες Ἰούδα τοῦ Γαλιλαίου … Κυρινίου τῆς Ἰουδαίας τιμητεύοντος, five sections on. Eusebius, *HE* II.11.1–3, sets Gamaliel's Theudas beside the passage. *BJ* 2.254: οἱ καλούμενοι σικάριοι; 2.261: ὁ Αἰγύπτιος ψευδοπροφήτης, about thirty thousand. *AJ* 20.169–172: the Egyptian at the Mount of Olives, four hundred killed, two hundred taken, ἀφανὴς ἐγένετο; the sicarii only later, at 20.186. Acts 21:38: τοὺς τετρακισχιλίους ἄνδρας τῶν σικαρίων; σικάριος there only in the New Testament. *AJ* 20.267: τρισκαιδεκάτου μὲν ἔτους τῆς Δομετιανοῦ Καίσαρος ἀρχῆς. 2 Cor 11:33: διὰ θυρίδος ἐν σαργάνῃ ἐχαλάσθην διὰ τοῦ τείχους; Acts 9:25: διὰ τοῦ τείχους καθῆκαν αὐτὸν χαλάσαντες ἐν σπυρίδι. Gal 1:16: ἀποκαλύψαι τὸν Υἱὸν αὐτοῦ ἐν ἐμοί; Acts 9:3: περιήστραψεν φῶς ἐκ τοῦ οὐρανοῦ; 26:19: τῇ οὐρανίῳ ὀπτασίᾳ (SEAT-READINGS-1211 §1). The dependence is argued from the passages (CR 5.19dw). The received reading: a second Theudas, Luke's error, or a common source with no text (layer §R11). → *"Acts has the two men in the order of that page, not in the order of their years."*
+**A.3** *AJ* 20.97–98 (Niese, at the seat): Φάδου δὲ τῆς Ἰουδαίας ἐπιτροπεύοντος γόης τις ἀνὴρ Θευδᾶς ὀνόματι; 20.102: οἱ παῖδες Ἰούδα τοῦ Γαλιλαίου … Κυρινίου τῆς Ἰουδαίας τιμητεύοντος, five sections on. Eusebius, *HE* II.11.1–3, sets Gamaliel's Theudas beside the passage. *BJ* 2.254: οἱ καλούμενοι σικάριοι; 2.261: ὁ Αἰγύπτιος ψευδοπροφήτης, about thirty thousand. *AJ* 20.169–172: the Egyptian at the Mount of Olives, four hundred killed, two hundred taken, ἀφανὴς ἐγένετο; the sicarii only later, at 20.186. Acts 21:38: τοὺς τετρακισχιλίους ἄνδρας τῶν σικαρίων; σικάριος there only in the New Testament. *AJ* 20.267: τρισκαιδεκάτου μὲν ἔτους τῆς Δομετιανοῦ Καίσαρος ἀρχῆς. 2 Cor 11:33: διὰ θυρίδος ἐν σαργάνῃ ἐχαλάσθην διὰ τοῦ τείχους; Acts 9:25: διὰ τοῦ τείχους καθῆκαν αὐτὸν χαλάσαντες ἐν σπυρίδι. Gal 1:16: ἀποκαλύψαι τὸν Υἱὸν αὐτοῦ ἐν ἐμοί; Acts 9:3: περιήστραψεν φῶς ἐκ τοῦ οὐρανοῦ; 26:19: τῇ οὐρανίῳ ὀπτασίᾳ (SEAT-READINGS-1211 §1). The dependence is argued from the passages (CR 5.19dw). The received reading: a second Theudas, Luke's error, or a common source with no text (layer §R11).
 
 **A.4** The Muratorian Fragment, Tregelles ll. 2886–2890: *Acta autem omnium apostolorum sub uno libro scribta sunt. Lucas obtime Theofile conprindit*. Eusebius, *HE* III.25.1: τὴν ἁγίαν τῶν εὐαγγελίων τετρακτύν, οἷς ἕπεται ἡ τῶν Πράξεων τῶν ἀποστόλων γραφή. Use before Irenaeus is argued, not secure (Gregory 2002, read through its summary). Chrysostom's complaint is reported in translation, not found at the damaged seat (n. 46). → *"many people do not know the book exists."*
 
@@ -305,8 +318,8 @@ Barnabas 7.9, Lake 1912: ὄψονται αὐτὸν τότε τῇ ἡμέρ�
 
 **A.6** Tertullian, *De praescriptione* 23.3 (1893, ll. 3115–3117): *Possum et hic Acta apostolorum repudiantibus dicere: Prius est ut ostendatis quis iste Paulus*. Pseudo-Tertullian, *Adversus omnes haereses* 6, of Cerdo: *Acta Apostolorum et Apocalypsin quasi falsa reicit* (ll. 7889–7891); the editor notes the compiler may have moved Marcion's positions to Cerdo. Colossae is not visited in Acts. Lee Sharks, 2 December: "the erasure of the capacity for meaning in the reader" (n. 48). → *"Here the capacity removed is the capacity to read the letters as writing."*
 
-**A.7** Augustine, *Ep.* 93.5 (CSEL 34, p. 449): *magna uiolentia Christi cogentis esse compulsum … nisi cum sanctae incorporaretur ecclesiae*, beside *cogite intrare*. Bellarmine, *De laicis* 20 (Fèvre III, p. 37): the penalties *Principes politici infligere possunt ac debent*; *libros curiosos et vanos contulisse, et combussisse coram omnibus*. The 1758 *Index* (Rome; the Florence copy): *Multi eorum, qui fuerant curiosa sectati, contulerunt Libros, et combusserunt coram omnibus. Act. Cap. XIX. V. 19*, an apostle with a sword standing over the fire. Calvin, *In Acta* (Geneva 1564), p. 70: *neque hic universis legem praescribit Lucas*. Riedemann, *Rechenschaft* (1902), p. 87: *folget nicht, daß es darum jetzt auch nicht sein solle* (SEAT-READINGS-1211 §§3–7). These are documented uses; they do not measure Acts's share in the policies or its author's purpose. → *"Someone decides, each time, whether the narrative is binding, exemplary or exceptional."*
+**A.7** Augustine, *Ep.* 93.5 (CSEL 34, p. 449): *magna uiolentia Christi cogentis esse compulsum … nisi cum sanctae incorporaretur ecclesiae*, beside *cogite intrare*. Bellarmine, *De laicis* 20 (Fèvre III, p. 37): the penalties *Principes politici infligere possunt ac debent*; *libros curiosos et vanos contulisse, et combussisse coram omnibus*. The 1758 *Index* (Rome; the Florence copy): *Multi eorum, qui fuerant curiosa sectati, contulerunt Libros, et combusserunt coram omnibus. Act. Cap. XIX. V. 19*, an apostle with a sword standing over the fire. Calvin, *In Acta* (Geneva 1564), p. 70: *neque hic universis legem praescribit Lucas*. Riedemann, *Rechenschaft* (1902), p. 87: *folget nicht, daß es darum jetzt auch nicht sein solle* (SEAT-READINGS-1211 §§3–7). These are documented uses; they do not measure Acts's share in the policies or its author's purpose.
 
 **A.8** The ledger's standings are its own: the sources read at the seats (A.3); the attribution read at the seat (A.5); the revision and the oldest copy from memory and not examined. → *"The ledger, by clock."*
 
-**A.9** Lee Sharks (CR 5.19do): Acts to the field. → *"Out of the main book is not out of the record."*
+**A.9** Nothing to seat.

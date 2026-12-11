@@ -6,6 +6,10 @@
 
 This is a vision of the Testament[^1] as Revelation draws it. It walks through the building, gives the reasons I believe it, and names the closings that kept it from being seen. The particulars will differ. The building is the claim.
 
+![Plate 0. Testament: the book that opens in the middle.](vision/plate-0-testament-the-book-that-opens-in-the-middle.png)
+
+*Plate 0. Testament: the book that opens in the middle. Rendered from the visual schema of 11 December 2026 ([VISUAL-SCHEMA-TESTAMENT, v0.1](vision/VISUAL-SCHEMA-TESTAMENT-v0.1.md)). The volume lies open on Revelation's two first pages, the west in mirror and the east plain, with Thomas closed in the fold and sewn into the same spine. The fronts are marked by their tabs, three, one, three: Colossae and Hebrews stand at the fourth place, and two eastern tabs are left blank. Luke stands above Mark on the west, Matthew above John on the east. Below: Thomas opened, the turning leaf, the two covers. The Greek on the plate is the image's own. At Rev 1:3–4 it reads ταύτης and ἀπὸ τοῦ ὄντος, where Nestle 1904 has neither: the book's own grammar is ἀπὸ ὁ ὢν. The page shown for Thomas is a stand-in, not its text.*
+
 ## 0. The first opening
 
 **0.1** Open *Testament* in the middle.

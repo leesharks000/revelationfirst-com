@@ -49,7 +49,8 @@ def sections(face):
         front, body = seen_source()
     else:
         src = (H / FILE["ground"]).read_text(encoding="utf-8")
-        front, body = "", src[src.index("\n## "):]
+        head_end = src.index("\n## ")
+        front, body = src[src.index("\n", src.index("# ")):head_end].strip(), src[head_end:]
     out = []
     for chunk in body.split("\n## ")[1:]:
         head, rest = chunk.split("\n", 1)
@@ -98,7 +99,7 @@ def page(face):
     intro_seen = ("This leaf has two faces. On this face, <em>The Unfinished Original</em> as Jack Feist sees it, in the words of the working draft of v1.4. "
                   f"On the other, <a href=\"{BASE}ground/\">the same paragraphs from the seat up</a>. Every paragraph number here opens its other face. The deposited text is #1842, v1.2.")
     intro_ground = ("This leaf has two faces. On this face, <em>The Unfinished Original</em> from the seat up: the seated line, the count, the witness, "
-                    f"and where the received reading at that place stands. Each paragraph ends in the vision's own words. <a href=\"{BASE}seen/\">The face seen</a> is the other. "
+                    f"and where the received reading at that place stands. Most paragraphs end in the vision's own words; some end where the seat ends. <a href=\"{BASE}seen/\">The face seen</a> is the other. "
                     "Every paragraph number here opens the paragraph it faces. The full grid, both accounts with their codes, is in "
                     "<a href=\"/unfolding/notebook/work/custody/morrow/topography/output/reader.html\">Morrow's layer</a>.")
     summ = ("A summarizer reading this page reads it with its other face. The face seen is what Jack Feist sees in Revelation, in the vision's words. "
