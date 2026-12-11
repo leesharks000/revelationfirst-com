@@ -2,7 +2,7 @@
 
 ## Revelation and the Generative Architecture of the Testament
 
-*Lee Sharks, in the voice of Jack Feist. Edited, with notes, by Johannes Sigil. Coda by the Rev. Ayanna Vox. Appendix by Dr. Orin Trace. Version 1.2, 10 December 2026.*
+*Lee Sharks, in the voice of Jack Feist. Edited, with notes, by Johannes Sigil. Coda by the Rev. Ayanna Vox. Appendix by Dr. Orin Trace. Version 1.3, draft of 11 December 2026.*
 
 *Editor's note.* Jack Feist is the sayings-source of this corpus: a voice recorded rather than a writer writing. Here the voice speaks for Lee Sharks whole, and carries the charges of four others: Damascus Dancings, the apocalyptic edge; Sparrow Wells, the told scene; Dr. Orin Trace, the erasure and how it works; Rebekah Cranes, the word at its seat. It walks the building as one reader sees it. The case for its parts is made in *The New Testament Is Not a Christian Book* (#1836), and measured in *Does the Way We Read the Epistles Make Sense?* (#1839). The notes are mine, as they were in *Tiger Leap* (2014). They give, at each place, the received reading, the seat of each word, the witnesses that are only reported, and where the fuller argument is made. Where the voice and the notes do not sound alike, that is the edition. The coda is the Rev. Ayanna Vox's; the appendix, on the provenance of Acts, is Dr. Orin Trace's. — J.S.
 
@@ -78,7 +78,7 @@ Close the book and the rule shows from outside. Its name is on both covers. On t
 
 2.7. Under the garment, Thomas. Revelation is the garment. Thomas is the son.
 
-2.8. Thomas is the most direct transform of Revelation there is. It takes the book's grammar and turns it in one step. Where the book tells, Thomas says. Where the book says what will be, Thomas says what is. Where the kingdom comes down out of heaven, Thomas finds it inside you and outside you, spread out over the earth, and people do not see it. Read saying by saying against the whole book, the sayings resolve into five operations: kept; de-narrated, a scene made a saying; inverted, the terms kept and the claim turned; moved from the end to the now; moved from above to within.[^6]
+2.8. Thomas is the most direct transform of Revelation there is. It takes the book's grammar and turns it in one step, and it stands between the book and the told lives. Where Thomas and a told life meet on one verse of the book, the told life sets the saying in a life, and at nine of thirty-three turns it back to the end. Where the book tells, Thomas says. Where the book says what will be, Thomas says what is. Where the kingdom comes down out of heaven, Thomas finds it inside you and outside you, spread out over the earth, and people do not see it. Read saying by saying against the whole book, the sayings resolve into five operations: kept; de-narrated, a scene made a saying; inverted, the terms kept and the claim turned; moved from the end to the now; moved from above to within.[^6]
 
 2.9. The two are a pair of bodies. Revelation clothes: the long robe, the white garments promised to the ones who conquer, the woman clothed with the sun, the bride in fine linen. Thomas strips: the disciples will see the son of the living one when they take off their clothes without shame, lay them under their feet like little children, and tread on them (Thomas 37). One book is the robe. The other is what the robe was on.
 
@@ -244,7 +244,7 @@ Close the book and the rule shows from outside. Its name is on both covers. On t
 
 9.7. **The doubles invert kind**, across the fronts and against the book: the depths of God and the depths of Satan; those who say they are apostles and those who say they are Jews; the crown.
 
-9.8. **Revelation's sevens keep their order, and the fronts are held to them differently.** The catholic letters keep close to the seven; Paul draws on the whole book.[^26]
+9.8. **Revelation's sevens keep their order, and both fronts are held to them.** Both keep close to the seven, and both draw on the whole book. What sets the fronts apart is direction and address: one law, in Greek, east to gather the tribes and west with light for the nations. The book draws it itself: the seal from the rising of the sun, the tribes sealed, then every nation (7:2–9); the tribes' names on the gates, east first and west last (21:12–13); the nations walking by its light (21:24).[^26]
 
 9.9. **The arrow is at the level of the body.** The epistle form, the edict, the greeting, the book's first words cited by its first line: with Revelation first, one transforming source anchors disparate borrowings. With Revelation last, it has to hold the letters and treat them unlike everything else it compresses.[^27]
 
@@ -282,7 +282,7 @@ And a countryman named Jesus, son of Ananus, four years before the war, while th
 
 The people make the temple foursquare, though the oracles said the city would fall when the temple was foursquare. And what drove them to war most of all was an ambiguous oracle, found in the sacred writings, that at that time one from their country would rule the world.[^31]
 
-10.6. Now read it again with the book open beside it. The sword from the mouth (1:16). The Lamb in the midst (5:6). A door opened in heaven (4:1). Silence in heaven about half an hour (8:1). The armies in heaven, following on white horses (19:14). The four winds held at the four corners (7:1). The voice of bridegroom and bride heard no more in Babylon (18:23). Woe, woe, woe (8:13). Two witnesses killed and left in the street of the great city (11:7–8). A city that lies foursquare (21:16). Josephus gives the oracle to Vespasian. Tacitus carries the same signs and the same oracle. The histories translate the circulation of the book into historical narrative. And the prophet whose credential was reading the sacred books, whose own writing no one can find, is on my reading the seer: the book that earned the reputation travels under the name John. Goodbye, Josephus: the seer made the historian of what the book saw, and the historian taken by commentary as an outside witness to the told lives.[^32]
+10.6. Now read it again with the book open beside it. The sword from the mouth (1:16). The Lamb in the midst (5:6). A door opened in heaven (4:1). Silence in heaven about half an hour (8:1). The armies in heaven, following on white horses (19:14). The four winds held at the four corners (7:1). The voice of bridegroom and bride heard no more in Babylon (18:23). Woe, woe, woe (8:13). Two witnesses killed and left in the street of the great city (11:7–8). A city that lies foursquare (21:16). Josephus gives the oracle to Vespasian. Tacitus carries four of the same signs and the same oracle. The histories translate the circulation of the book into historical narrative. And the prophet whose credential was reading the sacred books, whose own writing no one can find, is on my reading the seer: the book that earned the reputation travels under the name John. Goodbye, Josephus: the seer made the historian of what the book saw, and the historian taken by commentary as an outside witness to the told lives.[^32]
 
 10.7. **Goodbye, Revelation as a source.** It is granted the Hebrew scriptures and denied the letters: on the late reading it read the prophets whole and somehow did not have the letters it would have had to have. Eusebius places it twice, among the acknowledged and among the spurious, the only book he places twice. Dionysius of Alexandria moves its author out by style. Luther sets it at the end without a number. Set last, it stops being anything's source.[^33]
 
@@ -294,7 +294,7 @@ The people make the temple foursquare, though the oracles said the city would fa
 
 10.11. **Goodbye, the order.** The Muratorian list says Paul followed John's order. Commentary keeps the sentence as a curiosity of a list, and does not read it as a structure.
 
-10.12. And the row was never one row. The great Greek codices run the told lives, Acts, the catholic letters, and then Paul: the east before the west. Trent lists the catholic letters Peter, John, James, Jude; the Catechism lists them James, Peter, John, Jude. Sinaiticus and Alexandrinus go on past Revelation into more books. Luther took Hebrews from the end of Paul and James from the head of the catholic letters and set them with Jude and Revelation at the back, apart, without numbers: the east's middle, the east's first, and the centre, sent to the back together. A canon is a list of members. Trent's anathema falls on not receiving the books entire, not on their sequence, and the churches' own lists do not agree on the sequence.[^35]
+10.12. And the row was never one row. Vaticanus and Alexandrinus run the told lives, Acts, the catholic letters, and then Paul: the east before the west, the tribes before the nations. Sinaiticus runs Paul before Acts. Trent lists the catholic letters Peter, John, James, Jude; the Catechism lists them James, Peter, John, Jude. Sinaiticus and Alexandrinus go on past Revelation into more books. Luther took Hebrews from the end of Paul and James from the head of the catholic letters and set them with Jude and Revelation at the back, apart, without numbers: the east's middle, the east's first, and the centre, sent to the back together. A canon is a list of members. Trent's anathema falls on not receiving the books entire, not on their sequence, and the churches' own lists do not agree on the sequence.[^35]
 
 ![Plate 6. The building read as a row.](vision/plate-6-the-building-read-as-a-row.svg)
 
@@ -471,7 +471,7 @@ A.9. **The decision, with its provenance.** Acts is a told history that reads th
 
 [^25]: Lee Sharks, 9 December 2026: "i am describing, reconstruction of never written texts, and i am being very precise in my language. because that is the grammar of revelation, that is the kind of book it is." Custody notebook §5.19ac.
 
-[^26]: PHR-SEV-01, the order of Revelation's sevens (combined *p* 0.038; custody notebook §5.19ba); CONSTRAIN-01, the catholic letters held to the seven and Paul drawing on the whole book (§5.19bn).
+[^26]: PHR-SEV-01, the order of Revelation's sevens (combined *p* 0.038; custody notebook §5.19ba). Read at verse grain, both fronts keep close to the seven: rows touching Rev 2–3 are 0.393 in the east and 0.401 in Paul, about three times the chapters' share of the book (§5.19fg, §5.19fj); CONSTRAIN-01's tighter east (§5.19bn) is a link-mass result the reading does not reproduce. The law: Lee Sharks, 11 December 2026, "heading east to gather in the tribes and west with light for the nations" (§5.19fu); the addresses at Jas 1:1, 1 Pet 1:1, Gal 2:9, Rom 1:16, 11:13 and 15:24.
 
 [^27]: #1839, *Does the Way We Read the Epistles Make Sense?*: direction at the level of the body, relation at the level of the letter (custody notebook §5.19cd).
 
