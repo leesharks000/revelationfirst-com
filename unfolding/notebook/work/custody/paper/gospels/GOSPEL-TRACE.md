@@ -8,7 +8,7 @@ Lee, 2026-12-11 13:48: "well also need to do the same for the john and matthew m
 - Matthew: *How to Write Matthew from Revelation* (#1812, v3.0), by operation;
 - John: *The Johannine Aperture* (#1838, v1.1), chapter by chapter.
 
-Mark and Luke have none. This file traces Mark and Luke, each read straight through against Revelation whole. Then Matthew and John are traced at the same grain from their mappings, as Galatians was traced from GALATIANS-GENERATION. All four are then read for their arrangement, as Thomas was (GENERATION §A).
+Mark and Luke have none. This file traces all four, each read straight through against Revelation whole, in the order Mark, Luke, Matthew, John. Mark and Luke had no mapping. Matthew and John are traced from their mappings, as Galatians was traced from GALATIANS-GENERATION. Then Matthew and John are traced at the same grain from their mappings, as Galatians was traced from GALATIANS-GENERATION. All four are then read for their arrangement, as Thomas was (GENERATION §A).
 
 **Method.** The method is that of EAST-TRACE and PAUL-TRACE.
 - **Units.** For each span, the scene or form of Revelation it recomposes.
@@ -671,6 +671,523 @@ Of Luke's 1,149 verses in the seat, 820 lie inside units that recompose a scene 
 
 ---
 
+## Matthew
+
+The conventional reading, first and in full. Matthew is the first Gospel in the canon and, on the account that holds the field, the second written: its author used Mark, the sayings source (R5), and material of his own, "M". It is commonly dated about 80–90 and placed in a Jewish-Christian community, perhaps at Antioch, in debate with the synagogue after the fall of the temple.
+- It opens with a genealogy from Abraham and a birth told through dreams and fulfilled prophecies (1–2).
+- The teaching is gathered into five discourses: the Sermon on the Mount (5–7), the mission (10), the parables (13), the community (18) and the end (24–25).
+- The passion and resurrection add an earthquake at the death and the opening of tombs (27:51–53), a guard and a sealed stone, an angel who descends, and a commission from a mountain (28:16–20).
+
+Its use of scripture is marked by fulfilment formulas. Its "kingdom of heaven" and its church (16:18; 18:17) are read as its own. Revelation, about 95 (R1), comes after it and has no place in its making.
+
+**Source.** Matthew has a whole-book mapping from Revelation, *How to Write Matthew from Revelation* (#1812, v3.0). Its ledger of derivations reaches 305 of 1,067 verses with 158 rows that name their move, and its map, a different measure, reaches 659 to 693 (§M.2). The ledger's Revelation–Matthew rows stand in `ledger/relations.jsonl` (114 rows; 25 more three-way with Mark and 21 with Luke). This trace reads Matthew straight through against Revelation at the grain of the other traces, with #1812 as its source, as Galatians was traced from GALATIANS-GENERATION. Rows where Matthew follows Mark or the material it shares with Luke at a place already traced above are entered where Matthew has something of its own.
+
+### Units
+
+| Span | Recomposes | How |
+|---|---|---|
+| 1:1–17 | the book's title (1:1); the root of David (5:5; 22:16); the sealed tribes, counted (7:4–8) | Βίβλος γενέσεως Ἰησοῦ Χριστοῦ: the title's form, a book-noun and the name. Three fourteens, counted. |
+| 1:18–25 | the woman who bears the son (12:1–5); "God himself will be with them" (21:3) | the virgin with child; the name Emmanuel, God with us. |
+| 2:1–12 | the morning star (22:16; 2:28); the angel from the rising of the sun (7:2); worship (προσκυνέω, 4:10; 5:14); the kings of the earth bringing their glory into the city (21:24, 26); Babylon's cargo of gold and frankincense (18:12–13) | εἴδομεν γὰρ αὐτοῦ τὸν ἀστέρα ἐν τῇ ἀνατολῇ (2:2); falling down they worshipped; gold, frankincense (λίβανον) and myrrh (2:11). |
+| 2:13–23 | the dragon standing before the woman to devour her child (12:4), pursuing the woman who bore the male (12:13); her flight (12:6, 14); the great city called Egypt (11:8) | Herod seeks the child to destroy it; the flight into Egypt; the children slaughtered; "out of Egypt I called my son"; Rachel weeping. |
+| 3:1–17 | as Mark 1:1–11 above; the harvest (14:14–19); the heaven opened (19:11) | the Baptist; locusts and honey; the winnowing fork; the heavens opened. |
+| 4:1–11 | the holy city (11:2; 21:2, 10); the great high mountain (21:10); the dragon who gives the kingdom and is worshipped (13:2, 4); the seer falling to worship and told to worship God (19:10; 22:8–9) | The devil takes him εἰς τὴν ἁγίαν πόλιν (4:5), then to ὄρος ὑψηλὸν λίαν (4:8): Ταῦτά σοι πάντα δώσω, ἐὰν πεσὼν προσκυνήσῃς μοι (4:9). "Worship the Lord your God." The angels serve. |
+| 5:1–16 | the makarisms (seven in Revelation); they will see his face (22:4); the conqueror's inheritance and sonship (21:7); the pure (14:5; 21:27); the prophets' reward (11:18); the holy city on the great high mountain, having the glory (21:10–11); the lampstand (1:20; 2:5) | The beatitudes; οἱ καθαροὶ τῇ καρδίᾳ … τὸν Θεὸν ὄψονται (5:8); a city set on a mountain cannot be hid (5:14); the lamp on the lampstand. |
+| 5:17–20 | nothing added to or taken from the words of the book (22:18–19) | not one iota or stroke will pass from the law. |
+| 5:33–37 | the angel who swears by the one who lives forever, who created heaven and earth (10:5–6); the throne in heaven (4:2); the great King (15:3) | do not swear by heaven, God's throne, by the earth, his footstool, or by Jerusalem, the city of the great King. |
+| 6:5–34 | the holy one made holy (22:11); the kingdom come (12:10); the thief (3:3; 16:15); the white garments (3:5, 18) | the prayer; treasures where thieves break in; Solomon in all his glory was not clothed (περιεβάλετο) as one of these. |
+| 7:6–29 | the dogs outside (22:15); the pearls of the gates (21:21) and Babylon's pearls (18:12, 16); the knock and the opened door (3:20); the gates of the city (21:12–25; 22:14); the beast that rises with two horns like a lamb and speaks like a dragon, the false prophet (13:11–14; 19:20); Babylon fallen, great (18:2) | Do not give what is holy to the dogs, nor your pearls before swine. Knock, and it will be opened. The narrow gate. Beware the false prophets, ἐν ἐνδύμασι προβάτων, inwardly ravening wolves. "Lord, Lord, did we not prophesy?" The house on the rock; the fall great. |
+| 8:5–13 | the gates from east and west (21:13); those outside (22:15); the darkness (16:10) | many from east and west recline with Abraham; the sons of the kingdom cast into the outer darkness. |
+| 8:23–34 | the great earthquake (6:12; 16:18); the winds held from the sea (7:1); the devil's short time (12:12); the torment (14:10; 20:10); the abyss and the sea (20:1–3; 18:21) | σεισμὸς μέγας ἐγένετο ἐν τῇ θαλάσσῃ (8:24). Two possessed men: ἦλθες ὧδε πρὸ καιροῦ βασανίσαι ἡμᾶς; (8:29). The swine into the sea. |
+| 9:14–17 | the marriage of the Lamb (19:7); all things new (21:5) | the bridegroom; new wine. |
+| 9:35–10:42 | the harvest (14:15); the names of the twelve apostles of the Lamb (21:14); the two witnesses' authority (11:3–6); Smyrna's prison and faithfulness to the end (2:10, 26); Sardis's confession before the Father (3:5); the rider who takes peace from the earth with a great sword (6:4); the prophets' reward (11:18) | The harvest is great. Τῶν δὲ δώδεκα ἀποστόλων τὰ ὀνόματά ἐστιν ταῦτα (10:2). Authority over unclean spirits. Councils, synagogues, governors and kings, for a testimony; the one who endures to the end. Confess before my Father in heaven. οὐκ ἦλθον βαλεῖν εἰρήνην ἀλλὰ μάχαιραν (10:34). μισθὸν προφήτου λήμψεται (10:41). |
+| 11:2–30 | ὁ ἐρχόμενος (1:4, 8); the two witnesses, one with Elijah's power (11:3–6); the refrain (2:7 …); Sodom and Hades (11:8; 1:18); the rider with the balance (ζυγόν, 6:5) | "Are you the one who is coming?" "He is Elijah who is to come; ὁ ἔχων ὦτα ἀκουέτω" (11:14–15). Woes to the cities; Sodom; down to Hades. "My yoke (ζυγός) is easy." |
+| 12:22–45 | Satan cast down (12:9) and bound (20:2); judgment by what is written (20:12); the seven spirits and the three unclean (1:4; 16:13) | the strong man bound; blasphemy unforgiven in this age or the next; every idle word accounted on the day of judgment; three days and three nights; seven other spirits. |
+| 13:1–52 | the refrain (13:9, 43); the mystery (10:7); the harvest reaped by angels with sickles (14:14–19); the devil and his angels cast down (12:9); the furnace (9:2; 1:15) and the lake of fire (20:15); the face shining like the sun (1:16; 10:1); the gate of one pearl (21:21); all things new (21:5) | The sower. The weeds: ὁ δὲ ἐχθρὸς … ἐστιν ὁ διάβολος· ὁ δὲ θερισμὸς συντέλεια αἰῶνός ἐστιν, οἱ δὲ θερισταὶ ἄγγελοί εἰσιν (13:39). Thrown εἰς τὴν κάμινον τοῦ πυρός (13:42, 50). The righteous ἐκλάμψουσιν ὡς ὁ ἥλιος (13:43). One pearl of great price (13:46). The net. Things new and old. |
+| 14:22–33 | as Mark 6:45–52; "do not fear, I am" (1:17) | walking on the sea; "Take heart, I am; do not fear"; "truly you are the Son of God". |
+| 16:13–28 | the churches (ἐκκλησία, 1:4 … 3:22); the keys of death and Hades (1:18); the key of David that opens and none shuts (3:7); the binding (20:2); the son of the living God (7:2); the coming with his angels to repay each by his work (22:12; 2:23) | Peter: Σὺ εἶ ὁ Χριστὸς ὁ Υἱὸς τοῦ Θεοῦ τοῦ ζῶντος. On this rock I will build my ἐκκλησία, and the gates of Hades will not prevail. δώσω σοι τὰς κλεῖδας; what you bind on earth. The Son of Man will come with his angels, καὶ τότε ἀποδώσει ἑκάστῳ κατὰ τὴν πρᾶξιν αὐτοῦ (16:27). |
+| 17:1–13 | the face like the sun (1:16; 10:1); white (1:14); the two witnesses (11:3–6); the tent (21:3); the cloud (10:1; 11:12); the seer fallen, touched by the right hand and told not to fear (1:17) | ἔλαμψεν τὸ πρόσωπον αὐτοῦ ὡς ὁ ἥλιος (17:2). Moses and Elijah; the bright cloud; the voice. The disciples fall on their faces and fear greatly; Jesus touches them: Ἐγέρθητε καὶ μὴ φοβεῖσθε (17:6–7). |
+| 18:1–35 | the millstone into the sea (18:21); the lake of fire (20:15); the angels who stand before God (8:2) and the face seen (22:4); the churches (2–3); the one in the midst of the lampstands, which are the churches (1:13, 20; 2:1); the torment (14:10–11) | A millstone, drowned in the depth of the sea. Gehenna of fire. Their angels always see the face of my Father. Tell it to the ἐκκλησία (18:17). Where two or three are gathered in my name, ἐκεῖ εἰμι ἐν μέσῳ αὐτῶν (18:20). The servant handed to the torturers. |
+| 19:1–30 | the virgins (14:4); the twenty-four elders on thrones (4:4); sitting with him on his throne (3:21); the thrones and judgment (20:4); the twelve tribes (21:12); all things new (21:5); first and last (22:13) | Eunuchs for the kingdom. The rich man. ἐν τῇ παλινγενεσίᾳ, when the Son of Man sits on his throne of glory, you will sit on twelve thrones judging the twelve tribes (19:28). The first last. |
+| 20:1–16 | the speaker who comes with his wage, to give to each as his work is, the first and the last (22:12–13); the denarius (6:6) | the labourers in the vineyard; the denarius; the last first. |
+| 20:20–28 | sitting with him (3:21); the cup (14:10) | the mother of Zebedee's sons; the cup. |
+| 21:1–22 | ὁ ἐρχόμενος; the King (15:3; 19:16); the great city shaken (16:19; 11:13); the fig (6:13); the mountain thrown into the sea (8:8) | The king comes, meek, on a donkey. ἐσείσθη πᾶσα ἡ πόλις (21:10). The temple. The fig withered. The mountain into the sea. |
+| 21:23–22:14 | the harlots (17:1, 5); the vine of the earth trodden outside the city (14:18–20); the marriage of the Lamb, the bride granted to be clothed in fine linen, the called (19:7–9); those with him, κλητοὶ καὶ ἐκλεκτοὶ καὶ πιστοί (17:14); the city burned with fire (17:16; 18:8); the garments kept, lest one walk naked (16:15; 3:4–5, 18) | The harlots go before you into the kingdom. The tenants. A king ἐποίησεν γάμους τῷ υἱῷ αὐτοῦ (22:2) and sends his servants καλέσαι τοὺς κεκλημένους εἰς τοὺς γάμους (22:3). His armies burn their city. A man not clothed in a wedding garment (ἔνδυμα γάμου, 22:11) is cast into the outer darkness. Πολλοὶ γάρ εἰσιν κλητοὶ, ὀλίγοι δὲ ἐκλεκτοί (22:14). |
+| 22:15–46 | the beast's image and name (13:14–17); the seven (1:4); the throne at the right (3:21) | Caesar's coin; seven brothers; David's lord. |
+| 23:1–39 | Philadelphia's door that one shuts and none opens (3:7); the throne and the one sitting on it (4:2, 9–10; 5:1, 7); the number fulfilled (6:11); the blood of prophets and saints and all slain on the earth (18:24; 16:6); the city where their Lord was crucified (11:8); Babylon laid waste (18:19); the woes (8:13; 18:10, 16, 19) | Seven woes. κλείετε τὴν βασιλείαν τῶν οὐρανῶν (23:13). Whoever swears by heaven swears by the throne of God καὶ ἐν τῷ καθημένῳ ἐπάνω αὐτοῦ (23:22). Fill up the measure. Prophets killed and crucified, ὅπως ἔλθῃ ἐφ’ ὑμᾶς πᾶν αἷμα δίκαιον ἐκχυννόμενον ἐπὶ τῆς γῆς (23:35). Your house is left to you. |
+| 24:1–51 | as Mark 13 (above), and: the eternal gospel to every nation (14:6) and the whole οἰκουμένη (3:10); the great tribulation (7:14); the corpse (11:8–9) and the eagle (8:13; 19:17); all the tribes of the earth mourning at the one who comes with the clouds (1:7); the great trumpet (1:10; 8–11); the thief at an hour not known (3:3) | Matthew's differences from Mark 13 run as follows. The gospel preached ἐν ὅλῃ τῇ οἰκουμένῃ (24:14). θλῖψις μεγάλη (24:21). Where the corpse (πτῶμα) is, there the eagles. τὸ σημεῖον τοῦ Υἱοῦ τοῦ ἀνθρώπου ἐν οὐρανῷ, καὶ τότε κόψονται πᾶσαι αἱ φυλαὶ τῆς γῆς (24:30). The angels sent μετὰ σάλπιγγος μεγάλης (24:31). The householder who knew in what watch the thief comes. The servant cut in two. |
+| 25:1–13 | the virgins who follow the Lamb (14:4); the lamps of fire (4:5; 8:10); the marriage (19:7–9); the door that is shut and none opens (3:7–8); the knock (3:20); the hour not known (3:3) | Ten virgins with their lamps (λαμπάδας); at midnight the bridegroom; the ready go in with him to the wedding (εἰς τοὺς γάμους), and the door is shut (ἐκλείσθη ἡ θύρα); "Lord, Lord, open to us"; "I do not know you"; you know neither the day nor the hour. |
+| 25:14–30 | Smyrna and Thyatira: faithful, and authority given (2:10, 26) | the talents; faithful over a little, set over much; the outer darkness. |
+| 25:31–46 | the great white throne and the one seated on it, the dead judged by their works (20:11–15); the devil and his angels cast down (12:7–9) and the devil cast into the lake of fire (20:10); the inheritance (21:7) prepared from the foundation of the world (13:8; 17:8); the nations gathered (20:8); hunger, thirst, nakedness, prison (7:16; 3:17–18; 2:10) | The Son of Man comes in his glory with all the angels and sits on his throne of glory. All the nations are gathered and separated. κληρονομήσατε τὴν ἡτοιμασμένην ὑμῖν βασιλείαν ἀπὸ καταβολῆς κόσμου (25:34). εἰς τὸ πῦρ τὸ αἰώνιον τὸ ἡτοιμασμένον τῷ διαβόλῳ καὶ τοῖς ἀγγέλοις αὐτοῦ (25:41). |
+| 26:1–35 | as Mark 14:1–31; Babylon's silver (18:12); the supper (19:9) | the anointing; thirty pieces of silver; the supper; "until I drink it new with you in my Father's kingdom". |
+| 26:36–68 | watch (3:2–3; 16:15); "if anyone kills with the sword, with the sword he must be killed" (13:10); Michael and his angels (12:7); the coming with the clouds (1:7); "from now on" (14:13) | Watch. Πάντες γὰρ οἱ λαβόντες μάχαιραν ἐν μαχαίρῃ ἀπολοῦνται (26:52). Twelve legions of angels. ἀπ’ ἄρτι ὄψεσθε τὸν Υἱὸν τοῦ ἀνθρώπου … ἐρχόμενον ἐπὶ τῶν νεφελῶν (26:64). |
+| 27:3–10 | the winepress whose blood flowed outside the city (14:20) | thirty pieces of silver; the potter's field; the field of blood. |
+| 27:11–31 | the blood of the saints avenged (19:2; 18:24); the woman on the scarlet beast, clothed in purple and scarlet (17:3–4); the measuring reed (11:1; 21:15); the crown (14:14); the worship of the beast (13:4) | "His blood on us and on our children." χλαμύδα κοκκίνην (27:28); a crown of thorns; κάλαμον ἐν τῇ δεξιᾷ αὐτοῦ (27:29); they kneel and mock. |
+| 27:32–56 | the wine of wrath mixed (14:10), the things mixed (μεμιγμένα, 8:7; 15:2); the darkness (8:12); the temple opened (11:19); the great earthquake in the hour the two witnesses rose and went up (11:11–13); the first resurrection (20:4–6); the holy city (21:2, 10); the rocks (6:15–16); the rest terrified who gave glory to God (11:13) | οἶνον μετὰ χολῆς μεμιγμένον (27:34). Darkness from the sixth hour. The curtain torn; ἡ γῆ ἐσείσθη, καὶ αἱ πέτραι ἐσχίσθησαν; the tombs opened, and many bodies of the saints were raised, and went into τὴν ἁγίαν πόλιν (27:51–53). The centurion and those with him, seeing the earthquake, ἐφοβήθησαν σφόδρα: "Truly this was God's son" (27:54). The women watching from afar. |
+| 27:57–66 | the abyss shut and sealed over the dragon (20:3) | the stone rolled; the guard; σφραγίσαντες τὸν λίθον (27:66). |
+| 28:1–10 | the great earthquake (6:12; 11:13; 16:18, σεισμὸς ἐγένετο μέγας); the angel coming down from heaven (10:1; 18:1; 20:1); the lightnings (4:5); hair white as snow (1:14); the seer fallen ὡς νεκρός and told not to fear (1:17) | καὶ ἰδοὺ σεισμὸς ἐγένετο μέγας· ἄγγελος γὰρ Κυρίου καταβὰς ἐξ οὐρανοῦ (28:2); his appearance ὡς ἀστραπή, his garment λευκὸν ὡς χιών (28:3); the guards shook and became ὡς νεκροί (28:4); "Do not fear." |
+| 28:16–20 | the authority of his Christ (12:10) and the authority received from the Father (2:27–28), against the authority given to the beast (13:7); the gospel to every nation (14:6); God with them (21:3) | the mountain; Ἐδόθη μοι πᾶσα ἐξουσία ἐν οὐρανῷ καὶ ἐπὶ τῆς γῆς (28:18); all the nations; ἐγὼ μεθ’ ὑμῶν εἰμι … ἕως τῆς συντελείας τοῦ αἰῶνος (28:20). |
+
+Of Matthew's 1,068 verses in the seat, 835 lie inside units that recompose a scene or form of Revelation. The rest are read by reading alone: 4:12–25; 5:21–32; 5:38–6:4; 7:1–5; 8:1–4; 8:14–22; 9:1–13; 9:18–34; 11:1; 12:1–21; 12:46–50; 13:53–14:21; 14:34–16:12; 17:14–27; 20:17–19; 20:29–34; 26:69–27:2; 28:11–15.
+
+### Borrowings
+
+| Verse | Revelation | What is taken | Grade | Older text shared or used | Aid |
+|---|---|---|---|---|---|
+| 1:1 | 1:1 (Ἀποκάλυψις Ἰησοῦ Χριστοῦ); 3:5 (ἐκ τῆς βίβλου τῆς ζωῆς); 20:15; 5:5; 22:16 (ἡ ῥίζα … Δαυείδ) | the title's form, a book-noun and the name; son of David | close | Gen 5:1 (Αὕτη ἡ βίβλος γενέσεως) || 3:5; 20:15; 22:16 |
+| 1:17 | 7:4–8 (δώδεκα χιλιάδες) | the generations counted in equal numbers | *reading* | || no |
+| 1:23 | 21:3 (καὶ αὐτὸς ὁ Θεὸς μετ’ αὐτῶν ἔσται); 12:2, 5 | Emmanuel, God with us | figure | Isa 7:14 || 12:5; 12:2 |
+| 2:2 | 22:16 (ὁ ἀστὴρ ὁ λαμπρὸς ὁ πρωϊνός); 2:28; 7:2 (ἀπὸ ἀνατολῆς ἡλίου); 15:3 (ὁ Βασιλεύς) | the star of the king, seen at its rising | close | Num 24:17 || no |
+| 2:11 | 18:12–13 (χρυσοῦ … λίβανον); 21:24, 26; 4:10; 5:14 (προσεκύνησαν) | falling down they worshipped; gold and frankincense. λίβανος in the New Testament: Matt 2:11 and Rev 18:13 only | close | Isa 60:6; Ps 71:10–11 || 18:13 |
+| 2:13 | 12:4 (ἵνα ὅταν τέκῃ τὸ τέκνον αὐτῆς καταφάγῃ); 12:6, 14 (ἔφυγεν); 12:13 (ἐδίωξεν τὴν γυναῖκα) | the child sought to be destroyed; the flight | figure | || 12:6 |
+| 2:15 | 11:8 (Αἴγυπτος); 12:5 | out of Egypt my son | figure | Hos 11:1 || 11:8 |
+| 2:16 | 12:4, 13 | the children slaughtered | figure | Exod 1:22 || no |
+| 3:4 | 1:13; 9:3, 7 (ἀκρίδες); 10:9–10 (μέλι) | the Baptist's dress and food, as Mark 1:6 | close | 4 Kgdm 1:8 || 9:3; 10:9; 10:10 |
+| 3:12 | 14:15–16; 6:6 (σίτου); 20:15 | the threshing floor; the chaff burned | figure | || 6:6 |
+| 3:16 | 19:11 (τὸν οὐρανὸν ἠνεῳγμένον); 4:1 | the heavens opened | close | Ezek 1:1 || 4:1 |
+| 4:5 | 11:2 (τὴν πόλιν τὴν ἁγίαν); 21:2, 10; 22:19 | the holy city. ἁγία πόλις in the New Testament: Matt 4:5, 27:53, Rev 11:2, 21:2, 21:10, 22:19 | close | Isa 52:1 || 22:19; 21:2; 21:10 |
+| 4:8 | 21:10 (ἐπὶ ὄρος μέγα καὶ ὑψηλόν); 11:15 (ἡ βασιλεία τοῦ κόσμου) | an exceedingly high mountain; all the kingdoms of the world | close | || 21:10; 11:15 |
+| 4:9 | 13:2, 4 (προσεκύνησαν τῷ δράκοντι); 19:10; 22:8 (ἔπεσα προσκυνῆσαι) | "all these I will give you, if you fall down and worship me" | close | || no |
+| 4:10 | 19:10; 22:9 (τῷ Θεῷ προσκύνησον); 12:9 (ὁ Σατανᾶς) | "worship the Lord your God"; "go, Satan" | figure | Deut 6:13 || 19:10 |
+| 4:11 | 12:7–9 (ὁ καλούμενος Διάβολος … οἱ ἄγγελοι αὐτοῦ) | the devil leaves; angels serve | figure | || 12:9 |
+| 4:16 | 21:23–24; 22:5 (φωτίσει) | the people in darkness saw a great light | figure | Isa 9:1 || no |
+| 5:3–12 | 1:3; 14:13; 16:15; 19:9; 20:6; 22:7, 14 (μακάριος) | the makarisms | figure | || 14:13; 22:14; 22:7; 16:15; 20:6; 19:9 |
+| 5:5 | 21:7 (ὁ νικῶν κληρονομήσει ταῦτα) | they will inherit the earth | figure | Ps 36:11 || 21:7 |
+| 5:8 | 22:4 (ὄψονται τὸ πρόσωπον αὐτοῦ); 21:27; 14:5 | the pure in heart will see God | close | Ps 23:4 || no |
+| 5:9 | 21:7 (αὐτὸς ἔσται μοι υἱός) | called sons of God | figure | || no |
+| 5:12 | 11:18 (δοῦναι τὸν μισθὸν τοῖς δούλοις σου τοῖς προφήταις); 22:12 | the reward in heaven; the prophets persecuted | close | || 11:18 |
+| 5:14 | 21:10–11 (ἐπὶ ὄρος μέγα καὶ ὑψηλόν … τὴν πόλιν … ἔχουσαν τὴν δόξαν τοῦ Θεοῦ); 21:23–24 | the light of the world; a city set on a mountain | close | Isa 2:2 || 21:10 |
+| 5:15 | 1:20; 2:5 (τὴν λυχνίαν) | the lamp on the lampstand | figure | || 2:5; 1:20 |
+| 5:18 | 22:18–19 (ἐάν τις ἀφέλῃ ἀπὸ τῶν λόγων) | not one iota or stroke will pass away | figure | || no |
+| 5:34–35 | 10:5–6 (ὤμοσεν ἐν τῷ ζῶντι … ὃς ἔκτισεν τὸν οὐρανὸν … καὶ τὴν γῆν); 4:2; 15:3 | do not swear by heaven, God's throne, or by the city of the great King | close | Isa 66:1 || 10:6 |
+| 6:9–10 | 22:11 (ὁ ἅγιος ἁγιασθήτω ἔτι); 12:10; 11:15 | hallowed be your name; your kingdom come | close | || 12:10; 11:15 |
+| 6:19–20 | 3:3; 16:15 (ὡς κλέπτης); 3:18 | thieves break in | figure | || 3:3; 16:15 |
+| 6:29 | 3:5 (περιβαλεῖται ἐν ἱματίοις λευκοῖς); 3:18; 19:8 (περιβάληται) | not clothed as one of these | figure | || no |
+| 7:6 | 22:15 (ἔξω οἱ κύνες); 21:21 (μαργαρῖται); 18:12, 16 | the dogs; the pearls | figure | || 22:15 |
+| 7:7–8 | 3:20 (κρούω· ἐάν τις … ἀνοίξῃ τὴν θύραν) | knock, and it will be opened | close | || 3:20 |
+| 7:13–14 | 21:12, 21, 25; 22:14 (τοῖς πυλῶσιν) | the narrow gate | figure | || 21:21 |
+| 7:15 | 13:11 (θηρίον … εἶχεν κέρατα δύο ὅμοια ἀρνίῳ, καὶ ἐλάλει ὡς δράκων); 16:13; 19:20 (ὁ ψευδοπροφήτης) | false prophets in sheep's clothing, inwardly ravenous wolves | close | || 19:20; 16:13 |
+| 7:22–23 | 13:13–14 (ποιεῖ σημεῖα μεγάλα); 2:2; 22:15 | "did we not prophesy in your name and do many mighty works?"; "depart from me" | figure | Ps 6:9 || no |
+| 7:25–27 | 12:15; 7:1; 18:2 (Ἔπεσεν ἔπεσεν Βαβυλὼν ἡ μεγάλη) | rain, floods and winds; the house fell, and great was its fall | figure | || 7:1 |
+| 8:11–12 | 21:13; 22:15 (ἔξω); 16:10 (ἐσκοτωμένη) | from east and west; the outer darkness | close | || 21:13 |
+| 8:24 | 6:12 (σεισμὸς μέγας ἐγένετο); 16:18; 7:1 | a great earthquake on the sea. Mark 4:37 has a great storm of wind | close | || 6:12 |
+| 8:26 | 7:1 (ἵνα μὴ πνέῃ ἄνεμος) | the winds and the sea rebuked | figure | || no |
+| 8:28 | 11:3 (τοῖς δυσίν) | two possessed men, where Mark has one | *reading* | || no |
+| 8:29 | 12:12 (ὀλίγον καιρὸν ἔχει); 14:10; 20:10 (βασανισθήσονται); 2:18 | "Son of God, have you come here to torment us before the time?" Mark 5:7 lacks "before the time" | close | || 14:10 |
+| 8:32 | 18:21; 19:20; 20:3 | into the sea | figure | || no |
+| 9:15 | 19:7, 9 (ὁ γάμος τοῦ Ἀρνίου); 18:23 | the wedding guests and the bridegroom | figure | || 18:23 |
+| 9:37–38 | 14:15 (Πέμψον τὸ δρέπανόν σου … ὁ θερισμός) | the harvest great; pray the lord of the harvest to send | close | || 14:15 |
+| 10:1 | 11:6 (ἐξουσίαν ἔχουσιν); 16:13 | authority over unclean spirits | figure | || 11:6 |
+| 10:2 | 21:14 (δώδεκα ὀνόματα τῶν δώδεκα ἀποστόλων) | "the names of the twelve apostles are these" | close | || 21:14 |
+| 10:17–18 | 2:9–10 (συναγωγὴ … εἰς φυλακήν); 1:9; 6:9 | synagogues; governors and kings; for a testimony | figure | || no |
+| 10:22 | 2:26 (ὁ τηρῶν ἄχρι τέλους); 2:10; 13:10 | the one who endures to the end | close | || no |
+| 10:28 | 2:11; 20:14 (ὁ θάνατος ὁ δεύτερος); 14:7 | fear the one who can destroy soul and body in Gehenna | figure | || no |
+| 10:32–33 | 3:5 (ὁμολογήσω … ἐνώπιον τοῦ Πατρός μου) | confessed and denied before my Father | close | || 3:5 |
+| 10:34 | 6:4 (λαβεῖν τὴν εἰρήνην ἐκ τῆς γῆς … καὶ ἐδόθη αὐτῷ μάχαιρα μεγάλη) | "not to cast peace on the earth, but a sword". εἰρήνη with μάχαιρα in one verse: Matt 10:34 and Rev 6:4 only. Luke 12:51 has division | close | || 6:4 |
+| 10:41 | 11:18 (τὸν μισθὸν τοῖς δούλοις σου τοῖς προφήταις) | the prophet's reward | close | || 11:18 |
+| 11:3 | 1:4, 8; 4:8 (ὁ ἐρχόμενος) | the one who is coming | figure | || no |
+| 11:14–15 | 11:3–6; 2:7 … 3:22 (ὁ ἔχων οὖς ἀκουσάτω) | "he is Elijah who is to come; let the one who has ears hear" | close | Mal 3:23 || 3:22; 2:7 |
+| 11:23 | 1:18; 20:13–14; 11:8 (Σόδομα) | down to Hades; Sodom | figure | Isa 14:13–15 || 1:18; 11:8 |
+| 11:29–30 | 6:5 (ἔχων ζυγὸν ἐν τῇ χειρὶ αὐτοῦ); 2:24 (οὐ βάλλω ἐφ’ ὑμᾶς ἄλλο βάρος) | my yoke easy, my burden light | figure | Sir 51:26 || 6:5 |
+| 12:29 | 20:2 (ἔδησεν αὐτόν) | the strong man bound | figure | || no |
+| 12:32 | 13:6 | blasphemy, in this age or the next | figure | || no |
+| 12:36–37 | 20:12–13 (ἐκρίθησαν … κατὰ τὰ ἔργα αὐτῶν) | judged on the day of judgment by your words | figure | || no |
+| 12:40 | 11:9, 11 (τρεῖς ἡμέρας καὶ ἥμισυ) | three days and three nights in the heart of the earth | figure | Jonah 2:1 || no |
+| 12:45 | 1:4; 4:5 (ἑπτὰ πνεύματα); 16:13 | seven other spirits | figure | || no |
+| 13:9, 43 | 2:7 … 3:22; 13:9 (Εἴ τις ἔχει οὖς, ἀκουσάτω) | the refrain | close | || 3:22; 2:7 |
+| 13:11 | 10:7 (τὸ μυστήριον τοῦ Θεοῦ) | the mysteries of the kingdom | figure | || no |
+| 13:30 | 14:15–16 (θέρισον … ἐθερίσθη ἡ γῆ) | at harvest time I will tell the reapers | close | || 14:15 |
+| 13:39 | 14:15–19 (ἄγγελος … δρέπανον … θερισμός); 12:9 (ὁ καλούμενος Διάβολος) | the enemy is the devil; the harvest is the end of the age; the reapers are angels | close | || 14:15; 12:9 |
+| 13:41 | 14:19; 22:15; 21:27 (ὁ ποιῶν βδέλυγμα καὶ ψεῦδος) | the angels gather out all who do lawlessness | figure | || no |
+| 13:42, 50 | 9:2 (ὡς καπνὸς καμίνου μεγάλης); 1:15; 20:15 (εἰς τὴν λίμνην τοῦ πυρός) | thrown into the furnace of fire. κάμινος in the New Testament: Matt 13:42, 50, Rev 1:15, 9:2 | close | Dan 3:6 || 9:2; 1:15 |
+| 13:43 | 1:16 (ὡς ὁ ἥλιος φαίνει); 10:1; 12:1 | the righteous will shine like the sun | figure | Dan 12:3 || 1:16 |
+| 13:46 | 21:21 (ἐξ ἑνὸς μαργαρίτου) | one pearl of great price | close | || 21:21 |
+| 13:47–49 | 20:13 (ἔδωκεν ἡ θάλασσα τοὺς νεκρούς) | the net from the sea; the separation at the end | figure | || no |
+| 13:52 | 21:5 (καινὰ ποιῶ πάντα) | things new and old | figure | || 21:5 |
+| 14:27 | 1:17 (Μὴ φοβοῦ· ἐγώ εἰμι) | "take heart, I am; do not fear" | close | || 1:17 |
+| 14:33 | 2:18 (ὁ Υἱὸς τοῦ Θεοῦ); 5:14 | they worshipped: "truly you are the Son of God" | figure | || no |
+| 16:16 | 7:2 (σφραγῖδα Θεοῦ ζῶντος); 2:18; 11:15 | the Christ, the Son of the living God | figure | || 2:18 |
+| 16:18 | 1:4, 11, 20; 2:1 … 3:22 (ἐκκλησία); 1:18; 6:8 | my church; the gates of Hades. ἐκκλησία in the Gospels: Matt 16:18 and 18:17 only; in Revelation twenty times | close | || 1:18 |
+| 16:19 | 1:18 (ἔχω τὰς κλεῖς τοῦ θανάτου καὶ τοῦ Ἅιδου); 3:7 (ὁ ἔχων τὴν κλεῖν Δαυείδ); 20:2 (ἔδησεν) | the keys given; binding on earth and in heaven | close | Isa 22:22 || 1:18 |
+| 16:27 | 22:12 (ἀποδοῦναι ἑκάστῳ ὡς τὸ ἔργον ἐστὶν αὐτοῦ); 2:23; 3:5 | coming with his angels; he will repay each according to his deed. ἀποδίδωμι with ἕκαστος: Matt 16:27, Rev 22:12, Rom 2:6 | close | Ps 61:13 || 22:12 |
+| 17:2 | 10:1 (τὸ πρόσωπον αὐτοῦ ὡς ὁ ἥλιος); 1:16 (ἡ ὄψις αὐτοῦ ὡς ὁ ἥλιος φαίνει); 1:14 | his face shone like the sun; garments white as light. πρόσωπον with ἥλιος: Matt 17:2, Rev 10:1, Jas 1:11 | close | Exod 34:29 || 10:1 |
+| 17:3 | 11:3–6 | Moses and Elijah | figure | || no |
+| 17:5 | 10:1 (περιβεβλημένον νεφέλην); 11:12 | a bright cloud; the voice | figure | || 11:12 |
+| 17:6–7 | 1:17 (ἔπεσα πρὸς τοὺς πόδας αὐτοῦ ὡς νεκρός· καὶ ἔθηκεν τὴν δεξιὰν αὐτοῦ ἐπ’ ἐμὲ λέγων Μὴ φοβοῦ) | they fell on their faces and feared greatly; he came, touched them, and said "rise, and do not fear". Mark 9 and Luke 9 lack it | close | Dan 10:9–12 || 1:17 |
+| 18:6 | 18:21 (λίθον ὡς μύλινον … ἔβαλεν εἰς τὴν θάλασσαν) | a millstone, drowned in the sea | close | || 18:21 |
+| 18:8–9 | 20:10, 15; 14:10–11 | the eternal fire; the Gehenna of fire | figure | || 20:15 |
+| 18:10 | 8:2 (οἳ ἐνώπιον τοῦ Θεοῦ ἑστήκασιν); 22:4 (ὄψονται τὸ πρόσωπον αὐτοῦ) | their angels always see the face of my Father | close | || no |
+| 18:17 | 2:1 … 3:22 (ταῖς ἐκκλησίαις) | tell it to the church | figure | || 3:22 |
+| 18:18 | 20:2–3 (ἔδησεν); 1:18 | bind and loose | figure | || no |
+| 18:20 | 1:13 (ἐν μέσῳ τῶν λυχνιῶν); 1:20 (αἱ λυχνίαι … ἑπτὰ ἐκκλησίαι εἰσίν); 2:1 (ὁ περιπατῶν ἐν μέσῳ τῶν ἑπτὰ λυχνιῶν) | "where two or three are gathered in my name, I am in the midst of them" | close | || no |
+| 18:34 | 14:10–11 (βασανισθήσεται); 18:7 | handed to the torturers | figure | || no |
+| 19:4 | 3:14 (ἡ ἀρχὴ τῆς κτίσεως) | from the beginning the creator | figure | Gen 1:27 || 3:14 |
+| 19:12 | 14:4 (παρθένοι γάρ εἰσιν) | eunuchs for the kingdom | *reading* | || no |
+| 19:21 | 3:18 (ἀγοράσαι … ἵνα πλουτήσῃς) | sell, give, treasure in heaven | figure | || no |
+| 19:28 | 3:21 (καθίσαι μετ’ ἐμοῦ ἐν τῷ θρόνῳ μου); 4:4 (θρόνους εἴκοσι τέσσαρας); 20:4 (θρόνους, καὶ ἐκάθισαν); 21:5 (καινὰ ποιῶ πάντα); 21:12 (τῶν δώδεκα φυλῶν) | in the regeneration, the throne of glory, twelve thrones, the twelve tribes | close | || 21:12 |
+| 19:30 | 22:13 (ὁ πρῶτος καὶ ὁ ἔσχατος) | the first last | figure | || 22:13 |
+| 20:2, 9–10 | 6:6 (Χοῖνιξ σίτου δηναρίου) | a denarius for the day | close | || 6:6 |
+| 20:8 | 22:12 (ὁ μισθός μου μετ’ ἐμοῦ, ἀποδοῦναι ἑκάστῳ) | "call the labourers and pay them their wage" | close | || 22:12 |
+| 20:16 | 22:13 (ὁ πρῶτος καὶ ὁ ἔσχατος) | the last first, the first last | close | || 22:13 |
+| 20:21–23 | 3:21; 14:10 | sit at your right and left; the cup | close | || 14:10; 3:21 |
+| 21:5 | 15:3 (ὁ Βασιλεύς); 19:16 | "your king comes to you" | figure | Zech 9:9 || no |
+| 21:9 | 1:4, 8 (ὁ ἐρχόμενος); 7:10 | Hosanna; blessed the one who comes | figure | Ps 117:26 || no |
+| 21:10 | 11:13; 16:18–19 (σεισμός … ἡ πόλις ἡ μεγάλη); 6:13 (σειομένη) | the whole city shaken | figure | || 6:13 |
+| 21:19 | 6:13 (συκῆ) | the fig withered | figure | || no |
+| 21:21 | 8:8 (ἐβλήθη εἰς τὴν θάλασσαν) | the mountain thrown into the sea | close | || 8:8 |
+| 21:31–32 | 17:1, 5 (the harlot) | the harlots go before you | *reading* | || 17:1 |
+| 21:39 | 14:20 (ἔξωθεν τῆς πόλεως) | cast out of the vineyard and killed | figure | || no |
+| 22:2 | 19:7 (ἦλθεν ὁ γάμος τοῦ Ἀρνίου); 19:9 | a king made a wedding for his son | close | || no |
+| 22:3–4 | 19:9 (οἱ εἰς τὸ δεῖπνον τοῦ γάμου τοῦ Ἀρνίου κεκλημένοι); 19:17 (Δεῦτε); 22:17 | to call the called to the wedding; "all is ready; come" | close | || 19:9; 19:17 |
+| 22:7 | 17:16; 18:8 (ἐν πυρὶ κατακαυθήσεται) | he burned their city | close | || no |
+| 22:11–12 | 19:8 (ἐδόθη αὐτῇ ἵνα περιβάληται βύσσινον); 3:4–5, 18; 16:15 (τηρῶν τὰ ἱμάτια αὐτοῦ) | a man not clothed in a wedding garment | close | || no |
+| 22:13 | 16:10; 22:15 | bound and cast into the outer darkness | figure | || no |
+| 22:14 | 17:14 (οἱ μετ’ αὐτοῦ κλητοὶ καὶ ἐκλεκτοὶ καὶ πιστοί) | many called, few chosen. κλητός with ἐκλεκτός in one verse: Matt 22:14 and Rev 17:14 only | close | || 17:14 |
+| 22:20–21 | 13:14–17 (εἰκών … τὸ ὄνομα) | whose image and inscription | figure | || 13:14 |
+| 22:30 | 14:4 | as angels in heaven | *reading* | || no |
+| 23:9 | 2:27; 3:5, 21 (τοῦ Πατρός μου) | one Father, in heaven | *reading* | || no |
+| 23:13 | 3:7 (κλείων καὶ οὐδεὶς ἀνοίγει) | you shut the kingdom of heaven. κλείω with οὐρανός: Matt 23:13, Luke 4:25, Rev 11:6 | close | || 3:7 |
+| 23:22 | 4:2 (θρόνος ἔκειτο ἐν τῷ οὐρανῷ, καὶ ἐπὶ τὸν θρόνον καθήμενος); 4:9–10; 5:1, 7, 13 | heaven, the throne of God, and the one who sits on it. κάθημαι with θρόνος: Matt 19:28, 23:22, Luke 22:30, and Revelation fifteen times | close | Isa 66:1 || 5:13; 4:2 |
+| 23:32 | 6:11 (ἕως πληρωθῶσιν) | fill up the measure | figure | || 6:11 |
+| 23:33 | 12:9 (ὁ ὄφις); 20:15 | serpents, brood of vipers; the judgment of Gehenna | figure | || 12:9 |
+| 23:34 | 11:7–8 (ὅπου καὶ ὁ Κύριος αὐτῶν ἐσταυρώθη); 18:20 (οἱ ἀπόστολοι καὶ οἱ προφῆται) | prophets sent, killed and crucified | close | || 11:8 |
+| 23:35 | 18:24 (αἷμα προφητῶν καὶ ἁγίων εὑρέθη καὶ πάντων τῶν ἐσφαγμένων ἐπὶ τῆς γῆς); 16:6; 6:10 | all the righteous blood shed on the earth | close | Gen 4:10; 2 Chr 24:20–22 || no |
+| 23:37–38 | 11:7–8; 18:2, 19 (ἠρημώθη) | the city that kills the prophets; your house left | figure | Jer 22:5 || no |
+| 24:14 | 14:6 (εὐαγγέλιον αἰώνιον εὐαγγελίσαι … ἐπὶ πᾶν ἔθνος); 3:10 (ἐπὶ τῆς οἰκουμένης ὅλης); 16:14 | the gospel preached in the whole οἰκουμένη for a testimony to all the nations | close | || 14:6; 3:10; 16:14 |
+| 24:21 | 7:14 (ἐκ τῆς θλίψεως τῆς μεγάλης); 2:22; 16:18 (οἷος οὐκ ἐγένετο) | a great tribulation such as has not been. θλῖψις μεγάλη: Matt 24:21, Rev 2:22, 7:14, Acts 7:11 | close | Dan 12:1 || 7:14; 2:22 |
+| 24:24 | 13:13–14; 19:20 (ὁ ψευδοπροφήτης ὁ ποιήσας τὰ σημεῖα … ἐπλάνησεν) | false prophets giving great signs to deceive | close | || 19:20; 13:14; 13:13 |
+| 24:27 | 4:5; 11:19 (ἀστραπαί); 7:2 (ἀπὸ ἀνατολῆς ἡλίου) | as the lightning from the east to the west | figure | || 4:5; 11:19 |
+| 24:28 | 11:8–9 (τὸ πτῶμα αὐτῶν); 19:17–18; 8:13 (ἀετοῦ) | where the corpse is, there the eagles | close | Job 39:30 || 8:13; 11:9; 11:8 |
+| 24:29 | 6:12–13 (οἱ ἀστέρες τοῦ οὐρανοῦ ἔπεσαν); 8:12 | sun, moon, falling stars | close | Isa 13:10; 34:4 || 8:12 |
+| 24:30 | 1:7 (κόψονται ἐπ’ αὐτὸν πᾶσαι αἱ φυλαὶ τῆς γῆς); 12:1; 15:1 (σημεῖον … ἐν τῷ οὐρανῷ); 14:14 | the sign in heaven; then all the tribes of the earth will mourn; they will see him coming on the clouds. κόψονται πᾶσαι αἱ φυλαὶ τῆς γῆς stands word for word in Matt 24:30 and Rev 1:7, and κόπτω with φυλή in these two verses only. Mark 13:26 lacks it | verbatim | Zech 12:10–14; Dan 7:13 || 1:7 |
+| 24:31 | 1:10 (φωνὴν μεγάλην ὡς σάλπιγγος); 8:2, 6; 7:1 (τοὺς τέσσαρας ἀνέμους) | the angels sent with a great trumpet; the four winds. Mark 13:27 lacks the trumpet | close | Isa 27:13; Zech 2:10 || 7:1 |
+| 24:42–44 | 3:3 (ἥξω ὡς κλέπτης, καὶ οὐ μὴ γνῷς ποίαν ὥραν); 16:15 | watch; the thief; an hour you do not expect | close | || 16:15; 3:3 |
+| 24:45–47 | 2:26 (δώσω αὐτῷ ἐξουσίαν); 3:21 | set over all his goods | figure | || no |
+| 24:49 | 17:2, 6 (ἐμεθύσθησαν) | eating and drinking with the drunken | figure | || 17:6 |
+| 25:1 | 14:4 (παρθένοι γάρ εἰσιν); 4:5 (λαμπάδες πυρός); 8:10; 19:7 | ten virgins with their lamps, to meet the bridegroom | close | || 8:10 |
+| 25:6 | 18:23 (φωνὴ νυμφίου); 22:17 (τὸ Πνεῦμα καὶ ἡ νύμφη λέγουσιν Ἔρχου) | at midnight a cry: "here is the bridegroom; come out" | figure | || 18:23 |
+| 25:10 | 19:9 (εἰς τὸ δεῖπνον τοῦ γάμου); 3:7 (κλείων καὶ οὐδεὶς ἀνοίγει) | the ready went in to the wedding, and the door was shut | close | || no |
+| 25:11–12 | 3:20 (ἀνοίξῃ τὴν θύραν); 22:15 | "Lord, Lord, open to us"; "I do not know you" | figure | || no |
+| 25:13 | 3:3 (οὐ μὴ γνῷς ποίαν ὥραν) | you know neither the day nor the hour | close | || 3:3 |
+| 25:21, 23 | 2:10 (γίνου πιστός); 2:26 (δώσω αὐτῷ ἐξουσίαν) | faithful over a little, set over much | close | || no |
+| 25:31 | 20:11 (θρόνον μέγαν λευκὸν καὶ τὸν καθήμενον ἐπ’ αὐτόν); 3:21; 1:7 | the Son of Man in his glory with all the angels, on his throne of glory | close | Zech 14:5; Dan 7:9–10 || no |
+| 25:32 | 20:8, 12 (τοὺς νεκρούς … ἑστῶτας ἐνώπιον τοῦ θρόνου); 7:9 | all the nations gathered before him | close | || 20:8 |
+| 25:34 | 21:7 (κληρονομήσει); 13:8; 17:8 (ἀπὸ καταβολῆς κόσμου) | inherit the kingdom prepared from the foundation of the world | close | || 17:8 |
+| 25:35–36 | 7:16 (οὐ πεινάσουσιν … οὐδὲ διψήσουσιν); 3:17–18 (γυμνός); 2:10 (εἰς φυλακήν) | hungry, thirsty, a stranger, naked, sick, in prison | figure | Isa 58:7 || 7:16; 3:17 |
+| 25:41 | 12:9 (ὁ καλούμενος Διάβολος … καὶ οἱ ἄγγελοι αὐτοῦ μετ’ αὐτοῦ ἐβλήθησαν); 20:10 (ὁ Διάβολος … ἐβλήθη εἰς τὴν λίμνην τοῦ πυρός) | the eternal fire prepared for the devil and his angels. διάβολος with ἄγγελος: Matt 4:11, 13:39, 25:41, Rev 12:9 | close | || 20:10 |
+| 25:46 | 14:11 (εἰς αἰῶνας αἰώνων); 20:10, 15; 22:5 | eternal punishment, eternal life | figure | Dan 12:2 || no |
+| 26:15 | 18:12 (ἀργύρου) | thirty pieces of silver | figure | Zech 11:12 || no |
+| 26:29 | 19:9; 21:5 (καινά); 3:20 | until I drink it new with you in my Father's kingdom | close | || no |
+| 26:41 | 3:2–3; 16:15 (ὁ γρηγορῶν) | watch and pray | figure | || 3:3; 16:15; 3:2 |
+| 26:52 | 13:10 (εἴ τις ἐν μαχαίρῃ ἀποκτενεῖ, δεῖ αὐτὸν ἐν μαχαίρῃ ἀποκτανθῆναι) | all who take the sword will perish by the sword. Mark 14:47 and Luke 22:50–51 lack it | close | Gen 9:6 || no |
+| 26:53 | 12:7 (ὁ Μιχαὴλ καὶ οἱ ἄγγελοι αὐτοῦ); 19:14 | twelve legions of angels | figure | || no |
+| 26:64 | 1:7 (ἔρχεται μετὰ τῶν νεφελῶν, καὶ ὄψεται αὐτόν); 14:13 (ἀπάρτι); 14:14; 3:21 | "from now on you will see the Son of Man … coming on the clouds of heaven". Mark 14:62 lacks "from now on" | close | Dan 7:13; Ps 109:1 || 14:14 |
+| 27:6–8 | 14:20 (ἐξῆλθεν αἷμα ἐκ τῆς ληνοῦ) | the price of blood; the field of blood | *reading* | || no |
+| 27:25 | 18:24; 19:2 (ἐξεδίκησεν τὸ αἷμα τῶν δούλων αὐτοῦ) | his blood on us and on our children | figure | || 18:24 |
+| 27:28 | 17:3–4 (θηρίον κόκκινον … περιβεβλημένη πορφυροῦν καὶ κόκκινον); 18:12, 16 | a scarlet cloak. κόκκινος in the New Testament: Matt 27:28, Heb 9:19, Rev 17:3–4, 18:12, 16. Mark 15:17 has purple | close | || 18:16; 18:12; 17:4; 17:3 |
+| 27:29 | 11:1 (ἐδόθη μοι κάλαμος); 21:15–16; 14:14 (στέφανον); 13:4 | a crown of thorns; a reed in his right hand; mock worship | figure | || 11:1 |
+| 27:34 | 14:10 (τοῦ οἴνου τοῦ θυμοῦ … τοῦ κεκερασμένου); 8:7 (μεμιγμένα); 8:11 (ἄψινθος) | wine mixed with gall. μίγνυμι: Matt 27:34, Luke 13:1, Rev 8:7, 15:2 | figure | Ps 68:22 || 8:7 |
+| 27:45 | 8:12; 9:2; 16:10 | darkness over all the land | figure | Amos 8:9 || no |
+| 27:51 | 11:19 (ἠνοίγη ὁ ναὸς τοῦ Θεοῦ); 11:13 (ἐγένετο σεισμὸς μέγας); 6:12, 15–16 (ταῖς πέτραις); 16:18 | the curtain torn; the earth shook and the rocks split | close | || 6:15 |
+| 27:52–53 | 11:11–12 (πνεῦμα ζωῆς … ἔστησαν ἐπὶ τοὺς πόδας αὐτῶν); 20:4–6 (ἡ ἀνάστασις ἡ πρώτη); 20:13; 21:2, 10 (τὴν πόλιν τὴν ἁγίαν) | the tombs opened; the bodies of the saints raised; they went into the holy city. Mark and Luke lack it | close | Ezek 37:12; Dan 12:2 || 21:2; 21:10 |
+| 27:54 | 11:13 (ἐν ἐκείνῃ τῇ ὥρᾳ ἐγένετο σεισμὸς μέγας … καὶ οἱ λοιποὶ ἔμφοβοι ἐγένοντο καὶ ἔδωκαν δόξαν); 2:18 | seeing the earthquake, they feared greatly: "truly this was God's son" | close | || no |
+| 27:55 | 18:10, 15, 17 (ἀπὸ μακρόθεν) | the women watching from afar | figure | || 18:17; 18:15 |
+| 27:66 | 20:3 (ἔκλεισεν καὶ ἐσφράγισεν ἐπάνω αὐτοῦ); 5:1; 10:4; 22:10 | the tomb made fast, the stone sealed. σφραγίζω in the Gospels: Matt 27:66, John 3:33, 6:27 | close | Dan 6:17 || 22:10 |
+| 28:2 | 16:18 (σεισμὸς ἐγένετο μέγας); 11:13; 6:12; 10:1; 18:1; 20:1 (ἄγγελον καταβαίνοντα ἐκ τοῦ οὐρανοῦ) | "a great earthquake occurred, for an angel of the Lord descending from heaven …". σεισμὸς ἐγένετο μέγας stands word for word in Rev 16:18. καταβαίνω with οὐρανός and ἄγγελος: Matt 28:2, John 1:51, Rev 10:1, 18:1, 20:1 | verbatim | || no |
+| 28:3 | 1:14 (λευκὸν ὡς χιών); 4:5; 11:19 (ἀστραπαί) | his appearance as lightning, his garment white as snow. χιών in the New Testament: Matt 28:3 and Rev 1:14 only | close | Dan 7:9 || 1:14; 4:5 |
+| 28:4 | 1:17 (ἔπεσα … ὡς νεκρός) | the guards shook and became as dead men | close | || no |
+| 28:5, 10 | 1:17 (Μὴ φοβοῦ) | "do not fear" | close | || 1:17 |
+| 28:18 | 12:10 (ἡ ἐξουσία τοῦ Χριστοῦ αὐτοῦ); 2:27–28; 13:7 (ἐδόθη αὐτῷ ἐξουσία) | "all authority in heaven and on earth has been given to me". In Revelation, ἐδόθη with ἐξουσία is said of the locusts, the riders and the beast | close | Dan 7:14 || 12:10 |
+| 28:19 | 14:6 (ἐπὶ πᾶν ἔθνος); 7:9 | all the nations | figure | || no |
+| 28:20 | 21:3 (αὐτὸς ὁ Θεὸς μετ’ αὐτῶν ἔσται); 1:3; 22:7 (τηρῶν) | "teaching them to keep all that I commanded"; "I am with you" | figure | || no |
+
+### What Matthew shows
+
+1. **Matthew's differences from Mark are Revelation's.** At each place below a Markan parallel exists, and Matthew has what Mark lacks and Revelation has:
+   - the great earthquake on the sea (8:24; Rev 6:12);
+   - "before the time" (8:29; Rev 12:12);
+   - the face like the sun (17:2; Rev 10:1);
+   - the disciples fallen, touched and told not to fear (17:6–7; Rev 1:17);
+   - the gospel in the whole οἰκουμένη (24:14; Rev 14:6, 3:10);
+   - the great tribulation (24:21; Rev 7:14);
+   - all the tribes of the earth mourning (24:30; Rev 1:7, word for word);
+   - the great trumpet (24:31; Rev 1:10);
+   - the sword that kills by the sword (26:52; Rev 13:10);
+   - "from now on" (26:64; Rev 14:13);
+   - scarlet for purple (27:28; Rev 17:3–4);
+   - the earthquake at the death, the rocks, the opened tombs, the saints raised into the holy city, and the fear of those who saw (27:51–54; Rev 11:11–13);
+   - the sealed stone (27:66; Rev 20:3);
+   - the great earthquake and the angel coming down from heaven (28:2; Rev 16:18, 10:1, 20:1);
+   - lightning and snow-white (28:3; Rev 1:14);
+   - the guards as dead men (28:4; Rev 1:17).
+
+   That is sixteen places. In the opposite direction, at four places Mark keeps Revelation's words and Matthew drops them (Mark, point 2).
+2. **Two verbatim strings.**
+   - κόψονται πᾶσαι αἱ φυλαὶ τῆς γῆς (24:30 = Rev 1:7). Zechariah 12 has the mourning by tribes, not the phrase.
+   - σεισμὸς ἐγένετο μέγας (28:2 = Rev 16:18).
+3. **Words Matthew shares with Revelation and with no other book of the New Testament:**
+   - λίβανος, the magi's frankincense in Babylon's cargo (2:11; Rev 18:13);
+   - εἰρήνη with μάχαιρα, "not peace but a sword" against the rider who takes peace with a great sword (10:34; Rev 6:4);
+   - κλητός with ἐκλεκτός (22:14; Rev 17:14);
+   - κόπτω with φυλή (24:30; Rev 1:7);
+   - χιών (28:3; Rev 1:14).
+
+   ἐκκλησία stands in the Gospels only in Matthew (16:18; 18:17). At the second, the church is the place of "two or three gathered … I am in the midst of them" (18:20), which is the figure in the midst of the lampstands that are the churches (Rev 1:13, 20; 2:1).
+4. **The wedding of the king's son is Revelation 19 and 17.** Luke's great supper (14:16–24) has the supper of God and the called. Matthew's has, in addition, all of the following, and Revelation has each of them:
+   - the wedding (γάμους, 22:2; Rev 19:7);
+   - the king's son (Rev 19:16);
+   - the burning of the city (22:7; Rev 17:16, 18:8);
+   - the garment (22:11–12; Rev 19:8, 16:15);
+   - "many called, few chosen" (22:14; Rev 17:14).
+5. **The judgment of the nations is the great white throne.** Matthew 25:31–46 has the Son of Man on his throne with all the angels, all the nations gathered before him and separated, the kingdom inherited and prepared from the foundation of the world, and the fire prepared for the devil and his angels. Revelation 20:11–15 has the throne and the one on it and the dead before it. Revelation 12:9 has the devil and his angels together, and 20:10 has the devil in the lake of fire.
+6. **The infancy is the woman and the dragon.**
+   - The king's star seen at its rising (2:2; Rev 22:16, 7:2) and the worship with gold and frankincense (2:11; Rev 18:12–13, 21:24–26).
+   - The ruler who seeks to destroy the child (2:13; Rev 12:4), the flight (Rev 12:6, 14), and the land called Egypt (2:15; Rev 11:8).
+7. **No quotation is changed toward Revelation that an older text does not explain.** At 24:30 the older text (Zechariah) has the mourning and Revelation the phrase. The null is stated.
+8. **Counted.**
+   - 41 units cover 835 of 1,068 verses.
+   - 166 rows: 2 verbatim, 81 close, 76 figure, 7 *reading*.
+   - The finding aid's first five hold a cited Revelation verse at 104 rows.
+
+---
+
+## John
+
+The conventional reading, first and in full. John is the fourth Gospel and, on the account that holds the field, the last, commonly dated about 90–110 and placed at Ephesus. Its relation to the Synoptics is disputed: it is independent of them, or it knew Mark, or Mark and Luke.
+- It opens with a prologue on the Word (1:1–18).
+- It is built on signs (2–12), long discourses and a farewell (13–17), and a passion with its own chronology (18–19).
+- It has two endings (20:30–31; 21:24–25).
+- It is read as the product of a Johannine community and its traditions, with a signs source and a passion source posited behind it, and as the work of the school that also produced 1–3 John.
+
+Revelation is attributed to a different John by most scholars, because its Greek and its eschatology differ (Dionysius of Alexandria, Eusebius HE 7.25). It is commonly dated about 95, under Domitian (R1). The two share the Lamb, the Word, the living water and the piercing, explained as a common Johannine stock or a common school.
+
+**Source.** John has a whole-book mapping from Revelation, *The Johannine Aperture* (#1838, v1.1), chapter by chapter (§IV.1–9), with its residue (§VI). The ledger holds its rows in `notebook/work/john/`. This trace reads John straight through against Revelation at the grain of the other traces, with #1838 as its source.
+
+### Units
+
+| Span | Recomposes | How |
+|---|---|---|
+| 1:1–18 | the one whose name is called ὁ Λόγος τοῦ Θεοῦ (19:13); the beginning and the end (22:13), the beginning of the creation (3:14); the one who created all things (4:11); the light of the city, the lamp the Lamb (21:23; 22:5); God's tent with humanity (21:3; 7:15); its glory (21:11, 23); the witness (1:2, 9) | Ἐν ἀρχῇ ἦν ὁ Λόγος … καὶ Θεὸς ἦν ὁ Λόγος (1:1). All things came to be through him. The life, the light in the darkness. John sent as a witness. ὁ Λόγος σὰρξ ἐγένετο καὶ ἐσκήνωσεν ἐν ἡμῖν, καὶ ἐθεασάμεθα τὴν δόξαν αὐτοῦ (1:14). |
+| 1:19–51 | the Lamb, slain, who takes the book and purchases by his blood (5:6, 9; 13:8); the spirit (5:6); the heaven opened (19:11; 4:1) and the angel coming down (10:1; 20:1) | "Behold the Lamb of God, who takes away the sin of the world" (1:29, 36). The spirit descending and remaining. ὄψεσθε τὸν οὐρανὸν ἀνεῳγότα καὶ τοὺς ἀγγέλους τοῦ Θεοῦ ἀναβαίνοντας καὶ καταβαίνοντας (1:51). |
+| 2:1–12 | the marriage of the Lamb (19:7–9); the signs (12:1, 3; 15:1) | a wedding at Cana; water made wine; the first of his signs. |
+| 2:13–25 | the temple measured (11:1–2); the three and a half days (11:9, 11); "its temple is the Lord God the Almighty and the Lamb" (21:22) | the temple cleansed; "destroy this temple, and in three days I will raise it"; "he spoke of the temple of his body". |
+| 3:1–36 | the wind held (7:1); the ancient serpent (12:9; 20:2); the light and the darkness (21:23; 16:10); judgment by works (20:12–13); the voice of the bridegroom and the bride (18:23; 21:2, 9; 22:17); the sealing (7:3–8) | Born from above; the wind blows where it wills. As Moses lifted up the serpent. The light has come and they loved the darkness. Ὁ ἔχων τὴν νύμφην νυμφίος ἐστίν … χαρᾷ χαίρει διὰ τὴν φωνὴν τοῦ νυμφίου (3:29). He has set his seal that God is true (3:33). |
+| 4:1–42 | the springs of the water of life (7:17; 21:6; 22:1, 17), given freely (δωρεάν, 21:6; 22:17), to the thirsty (21:6; 22:17), so that they thirst no more (7:16); no temple in the city (21:22); the white cloud and the harvest of the earth ripe (14:14–16); the wage (11:18; 22:12) | εἰ ᾔδεις τὴν δωρεὰν τοῦ Θεοῦ … ὕδωρ ζῶν (4:10). Whoever drinks will never thirst; a spring (πηγή) welling up to eternal life (4:14). Neither on this mountain nor in Jerusalem. ἐπάρατε τοὺς ὀφθαλμοὺς … ὅτι λευκαί εἰσιν πρὸς θερισμόν (4:35). ὁ θερίζων μισθὸν λαμβάνει (4:36). |
+| 5:19–47 | the dead before the throne, judged by their works (20:12–13); the first resurrection and the second death (20:5–6, 14); the Son of God (2:18); the judgment given (20:4); the witness (1:2; 22:16, 20) | The hour comes, and now is, when the dead will hear the voice of the Son of God and live. All in the tombs will hear his voice and come out, to the resurrection of life or of judgment. The Father has given all judgment to the Son. The witnesses. |
+| 6:16–21 | "do not fear, I am" (1:17); the angel's feet on the sea (10:2) | walking on the sea; Ἐγώ εἰμι, μὴ φοβεῖσθε. |
+| 6:22–71 | Pergamum: the hidden manna given to the conqueror (2:17); "they will hunger no more, nor thirst" (7:16); the city coming down out of heaven (3:12; 21:2, 10); the flesh eaten and the blood drunk at the great supper (19:17–18; 17:6); the holy one (3:7) | The manna in the wilderness (6:31, 49). Ἐγώ εἰμι ὁ ἄρτος τῆς ζωῆς· ὁ ἐρχόμενος πρὸς ἐμὲ οὐ μὴ πεινάσῃ, καὶ ὁ πιστεύων εἰς ἐμὲ οὐ μὴ διψήσει πώποτε (6:35). The bread that came down from heaven. Eat my flesh and drink my blood. "You are the Holy One of God." |
+| 7:1–52 | the feast of booths: the palms and the tent (7:9, 15); the river of the water of life from the throne (22:1); "let the one who thirsts come" (22:17); the belly (10:9–10) | At the feast of booths, on the last great day, Ἐάν τις διψᾷ, ἐρχέσθω πρός με καὶ πινέτω (7:37); ποταμοὶ ἐκ τῆς κοιλίας αὐτοῦ ῥεύσουσιν ὕδατος ζῶντος (7:38). |
+| 8:12–59 | the lamp of the city, the Lamb, by whose light the nations walk (21:23–24; 22:5); those who follow the Lamb (14:4); Philadelphia's synagogue of Satan, who say they are Jews and are not, but lie (3:9; 2:9); the deceiver, the devil (12:9; 20:10); the liars outside (21:8, 27; 22:15); the first and the last, ἐγώ εἰμι (1:8, 17) | Ἐγώ εἰμι τὸ φῶς τοῦ κόσμου· ὁ ἀκολουθῶν μοι οὐ μὴ περιπατήσῃ ἐν τῇ σκοτίᾳ (8:12). "We are Abraham's seed." ὑμεῖς ἐκ τοῦ πατρὸς τοῦ διαβόλου ἐστέ … ψεύστης ἐστὶν καὶ ὁ πατὴρ αὐτοῦ (8:44). πρὶν Ἀβραὰμ γενέσθαι ἐγὼ εἰμί (8:58). They take up stones. |
+| 9:1–41 | Laodicea's eye-salve, to anoint the eyes so that you see (3:18), and its blindness (3:17); those outside (22:15) | Clay put on the eyes (ἐπέχρισεν, 9:6, 11); "go wash"; he sees. Cast out. "Now that you say 'we see', your sin remains." |
+| 10:1–42 | Laodicea's door and voice (3:20); Philadelphia's door opened that no one shuts (3:7–8); the thief (3:3; 16:15); the Lamb who shepherds (7:17); the one who holds the stars in his right hand (2:1); the son caught up (12:5) | The one who enters by the door is the shepherd; the doorkeeper opens, the sheep hear his voice (10:3). ἐγώ εἰμι ἡ θύρα (10:9). The thief comes to steal and kill and destroy. ἐγώ εἰμι ὁ ποιμὴν ὁ καλός (10:11). No one will snatch them out of my hand. |
+| 11:1–57 | the two witnesses, dead three and a half days in the street, the breath of life entering them, called up by a loud voice from heaven (11:9–12); the one who was dead and lives (1:18; 2:8) | "I am the resurrection and the life." Four days in the tomb. φωνῇ μεγάλῃ ἐκραύγασεν Λάζαρε, δεῦρο ἔξω (11:43), and the dead man came out. |
+| 12:1–19 | Babylon's myrrh (18:13); the multitude with palms in their hands (7:9) crying with a loud voice (7:10); the coming one (1:4, 8); the whole earth marvelling after the beast (13:3) | the anointing with nard; ἔλαβον τὰ βαΐα τῶν φοινίκων (12:13); Hosanna; the King of Israel. ἴδε ὁ κόσμος ὀπίσω αὐτοῦ ἀπῆλθεν (12:19). |
+| 12:20–50 | those who did not love their life unto death (12:11); the angel who cried with a loud voice, the seven thunders speaking, the voice from heaven (10:3–4); the dragon cast down: "now have come the salvation … for the accuser has been cast down" (12:9–10); the son caught up (12:5) | The grain of wheat; whoever hates his life keeps it. A voice came from heaven; the crowd said it had thundered (βροντὴν γεγονέναι); others said an angel had spoken to him (12:28–29). νῦν κρίσις ἐστὶν τοῦ κόσμου τούτου· νῦν ὁ ἄρχων τοῦ κόσμου τούτου ἐκβληθήσεται ἔξω (12:31). When I am lifted up, I will draw all. Walk while you have the light. |
+| 13:1–38 | girded (1:13; 15:6); the robes washed (7:14; 22:14) and clean (19:8); the part in the first resurrection (20:6) and in the tree of life (22:19); the commandments kept (12:17; 14:12) and all things new (21:5) | He girds himself with a towel and washes their feet. Ἐὰν μὴ νίψω σε, οὐκ ἔχεις μέρος μετ’ ἐμοῦ (13:8). "You are clean." Satan enters Judas; it was night. A new commandment. |
+| 14:1–31 | the place prepared by God (12:6) and the city prepared as a bride (21:2); the true one (3:7, 14; 19:11); "I will come in to him and dine with him" (3:20) and God's dwelling with them (21:3); the ruler of this world (12:9) | In my Father's house are many dwellings; πορεύομαι ἑτοιμάσαι τόπον ὑμῖν (14:2). "I am the way, the truth and the life." We will come to him and make our dwelling with him (14:23). The ruler of the world is coming. |
+| 15:1–16:4 | the vine of the earth gathered and thrown into the winepress (14:18–19); the lake of fire (20:15); the synagogue of Satan (2:9; 3:9); the slain (2:13; 6:9) | Ἐγώ εἰμι ἡ ἄμπελος ἡ ἀληθινή (15:1). The branch that does not remain is thrown out, withered, gathered and thrown into the fire (15:6). They will put you out of the synagogues; whoever kills you will think he serves God. |
+| 16:5–33 | the things that must take place (1:1, 19; 4:1); the woman in birth pain who bears the son (12:2, 5); tribulation (1:9; 2:10; 7:14) and the one who conquered (3:21; 5:5) | The spirit of truth will declare to you τὰ ἐρχόμενα (16:13). ἡ γυνὴ ὅταν τίκτῃ λύπην ἔχει … ὅταν δὲ γεννήσῃ τὸ παιδίον … ἐγεννήθη ἄνθρωπος εἰς τὸν κόσμον (16:21). ἐν τῷ κόσμῳ θλῖψιν ἔχετε· ἀλλὰ θαρσεῖτε, ἐγὼ νενίκηκα τὸν κόσμον (16:33). |
+| 17:1–26 | the true one (6:10); the name kept (3:8, 10); the beast who goes to perdition (17:8, 11); from the foundation of the world (13:8; 17:8) | The only true God. I kept them in your name; none lost but ὁ υἱὸς τῆς ἀπωλείας (17:12). The glory you gave me before the foundation of the world (17:24). |
+| 18:1–19:16 | the seer fallen as dead at "I am" (1:17); the cup (14:10); the faithful and true witness (1:5; 3:14; 19:11); the King of kings (17:14; 19:16); the woman clothed in purple (17:4; 18:16); the crown (14:14) | Ἐγώ εἰμι; they drew back and fell to the ground (18:6). The cup the Father gave. "You say that I am a king; for this I was born, to bear witness to the truth" (18:37). The crown of thorns, the ἱμάτιον πορφυροῦν (19:2, 5). "Behold the man." "We have no king but Caesar." |
+| 19:17–30 | the name written on the robe (19:16) and the words of the book not to be added to or taken from (22:18–19); the robe (1:13); the woman, her son, and the rest of her seed (12:1, 5, 17); the thirsty (21:6; 22:17); "It is done" (16:17; 21:6) and the mystery fulfilled (10:7) | The title written in Hebrew, Latin and Greek: Ὃ γέγραφα, γέγραφα (19:22). The seamless tunic. Γύναι, ἴδε ὁ υἱός σου (19:26). Διψῶ. Τετέλεσται (19:28–30). |
+| 19:31–42 | "every eye will see him, and those who pierced him" (1:7); the Lamb slain (5:6) | blood and water from the pierced side; Ὄψονται εἰς ὃν ἐξεκέντησαν (19:37); myrrh and aloes. |
+| 20:1–18 | the Lord's day (1:10); those who walk with him in white (3:4); the seer weeping until told "do not weep: the Lion has conquered" (5:4–5); "my God", four times in the conqueror's promise (3:12) | On the first day of the week. Two angels ἐν λευκοῖς, one at the head and one at the feet (20:12). Γύναι, τί κλαίεις; (20:13, 15). "I am ascending to my Father and your Father, πρὸς τὸν Θεόν μου καὶ Θεὸν ὑμῶν" (20:17). |
+| 20:19–31 | Laodicea's and Philadelphia's doors (3:7–8, 20); the Lamb standing in the midst, as slain (5:6), with the seven spirits sent out (5:6); the breath of life entering the dead (11:11); "worthy are you, our Lord and God" (4:11); the words of this book (22:7, 18–19) | The doors shut; he stands in the midst; the hands and the side. "As the Father has sent me, I send you." He breathes on them: Λάβετε Πνεῦμα Ἅγιον (20:22). Thomas: Ὁ Κύριός μου καὶ ὁ Θεός μου (20:28). Blessed those who have not seen. Many other signs ἃ οὐκ ἔστιν γεγραμμένα ἐν τῷ βιβλίῳ τούτῳ (20:30). |
+| 21:1–25 | the sea giving up its dead (20:13); the Lamb who shepherds (7:17) and shepherds with a rod of iron (2:27; 12:5; 19:15); girded (1:13); death that glorifies God (11:13); the breast (1:13; 15:6); "I am coming" (2:25; 22:20); the one who testifies these things, and John who heard and saw them (22:8, 16, 18, 20); the books opened (20:12) | The sea of Tiberias; the net; a hundred and fifty-three. Βόσκε τὰ ἀρνία μου (21:15); ποίμαινε τὰ προβάτιά μου (21:16). Another will gird you. The disciple who lay on his breast; ἐὰν αὐτὸν θέλω μένειν ἕως ἔρχομαι (21:22). Οὗτός ἐστιν ὁ μαθητὴς ὁ μαρτυρῶν περὶ τούτων καὶ ὁ γράψας ταῦτα (21:24). The world could not hold the books written. |
+
+Of John's 879 verses in the seat, 822 lie inside units that recompose a scene or form of Revelation. The rest are read by reading alone: 4:43–5:18; 6:1–15; 7:53–8:11.
+
+### Borrowings
+
+| Verse | Revelation | What is taken | Grade | Older text shared or used | Aid |
+|---|---|---|---|---|---|
+| 1:1 | 19:13 (κέκληται τὸ ὄνομα αὐτοῦ Ὁ Λόγος τοῦ Θεοῦ); 22:13 (ἡ ἀρχὴ καὶ τὸ τέλος); 3:14 (ἡ ἀρχὴ τῆς κτίσεως τοῦ Θεοῦ) | in the beginning was the Word; the Word was God. ὁ Λόγος as a name of the figure: John 1:1, 14 and Rev 19:13 | close | Gen 1:1 || 3:14 |
+| 1:3 | 4:11 (σὺ ἔκτισας τὰ πάντα, καὶ διὰ τὸ θέλημά σου ἦσαν) | all things came to be through him | close | || no |
+| 1:4–5 | 21:23 (ὁ λύχνος αὐτῆς τὸ Ἀρνίον); 22:5; 16:10 | the life, the light shining in the darkness | figure | || 21:23; 22:5 |
+| 1:7 | 1:2 (ὃς ἐμαρτύρησεν); 1:9; 22:16 | a witness, to bear witness to the light | figure | || 1:2 |
+| 1:9 | 21:24 (περιπατήσουσιν τὰ ἔθνη διὰ τοῦ φωτὸς αὐτῆς) | the true light that lights everyone | figure | || no |
+| 1:12 | 21:7 (αὐτὸς ἔσται μοι υἱός); 22:4 | to become children of God | figure | || no |
+| 1:14 | 21:3 (ἡ σκηνὴ τοῦ Θεοῦ μετὰ τῶν ἀνθρώπων, καὶ σκηνώσει μετ’ αὐτῶν); 7:15; 21:11, 23 (τὴν δόξαν τοῦ Θεοῦ) | the Word became flesh and tented among us, and we saw his glory. σκηνόω in the New Testament: John 1:14 and Rev 7:15, 12:12, 13:6, 21:3 only | close | Exod 40:34 || 7:15; 21:3 |
+| 1:18 | 22:4 (ὄψονται τὸ πρόσωπον αὐτοῦ) | no one has ever seen God | *reading* | || no |
+| 1:29 | 5:6 (Ἀρνίον ἑστηκὸς ὡς ἐσφαγμένον); 5:9; 7:14; 13:8; 1:5 (λύσαντι ἡμᾶς ἐκ τῶν ἁμαρτιῶν) | "behold the Lamb of God, who takes away the sin of the world" | close | Isa 53:7; Exod 12:3 || no |
+| 1:32–33 | 5:6 (the seven spirits of God, sent) | the spirit descending and remaining | figure | || no |
+| 1:51 | 19:11 (εἶδον τὸν οὐρανὸν ἠνεῳγμένον); 4:1; 10:1; 20:1 (ἄγγελον καταβαίνοντα ἐκ τοῦ οὐρανοῦ) | heaven opened; the angels of God ascending and descending | close | Gen 28:12 || 4:1 |
+| 2:1–2 | 19:7, 9 (ὁ γάμος τοῦ Ἀρνίου) | a wedding | figure | || 19:9; 19:7 |
+| 2:11 | 12:1, 3; 15:1 (σημεῖον) | the first of his signs | figure | || no |
+| 2:19 | 11:1–2 (μέτρησον τὸν ναόν); 11:9, 11 | destroy this temple, and in three days | figure | || 11:1 |
+| 2:21 | 21:22 (ὁ γὰρ Κύριος ὁ Θεὸς ὁ Παντοκράτωρ ναὸς αὐτῆς ἐστιν, καὶ τὸ Ἀρνίον) | the temple of his body | close | || no |
+| 3:8 | 7:1 (ἵνα μὴ πνέῃ ἄνεμος) | the wind blows where it wills | *reading* | || 7:1 |
+| 3:14 | 12:9; 20:2 (ὁ ὄφις ὁ ἀρχαῖος) | as Moses lifted up the serpent | figure | Num 21:8–9 || 20:2; 12:9 |
+| 3:19 | 16:10; 21:23–24 | the light come, and the darkness loved | figure | || no |
+| 3:29 | 18:23 (φωνὴ νυμφίου καὶ νύμφης); 21:2, 9; 22:17 (ἡ νύμφη) | the one who has the bride is the bridegroom; the bridegroom's voice. νύμφη with νυμφίος and φωνή in one verse: John 3:29 and Rev 18:23 | close | Jer 7:34 || 18:23; 21:9; 22:17 |
+| 3:33 | 7:3–8 (ἐσφραγισμένοι); 3:7 (ὁ ἀληθινός) | he has set his seal that God is true | figure | || 7:3 |
+| 4:10 | 21:6 (ἐγὼ τῷ διψῶντι δώσω ἐκ τῆς πηγῆς τοῦ ὕδατος τῆς ζωῆς δωρεάν); 22:17 (λαβέτω ὕδωρ ζωῆς δωρεάν); 22:1 | the gift of God; living water | close | Jer 2:13 || no |
+| 4:13–14 | 7:16 (οὐδὲ διψήσουσιν ἔτι); 7:17 (ζωῆς πηγὰς ὑδάτων); 21:6 | whoever drinks will never thirst; a spring of water welling up to eternal life | close | Isa 49:10 || 7:16; 21:6; 7:17 |
+| 4:21 | 21:22 (ναὸν οὐκ εἶδον ἐν αὐτῇ) | neither on this mountain nor in Jerusalem | figure | || no |
+| 4:35 | 14:14 (νεφέλη λευκή); 14:15 (ἐξηράνθη ὁ θερισμὸς τῆς γῆς) | the fields white for harvest. θερισμός with λευκός in one verse: John 4:35 only; Rev 14:14–15 has the white cloud and the harvest ripe in successive verses | close | || 14:15 |
+| 4:36 | 22:12 (ὁ μισθός μου); 11:18; 14:15–16 | the reaper receives a wage | figure | || 14:16; 14:15; 22:12 |
+| 5:25 | 2:18 (ὁ Υἱὸς τοῦ Θεοῦ); 11:11; 20:4–5 (ἔζησαν) | the dead will hear the voice of the Son of God and live | figure | || no |
+| 5:28–29 | 20:12–13 (ἐκρίθησαν οἱ νεκροὶ … κατὰ τὰ ἔργα αὐτῶν); 20:5–6 (ἡ ἀνάστασις ἡ πρώτη); 20:14 | all in the tombs will come out, to the resurrection of life or of judgment | close | Dan 12:2 || no |
+| 5:22, 27 | 20:4 (κρίμα ἐδόθη αὐτοῖς); 19:11 (ἐν δικαιοσύνῃ κρίνει); 14:14 (ὅμοιον υἱὸν ἀνθρώπου) | all judgment given to the Son; because he is son of man | close | Dan 7:13–14 || no |
+| 5:32–39 | 1:2; 22:16, 20 (ὁ μαρτυρῶν) | the witnesses: John, the works, the Father, the scriptures | figure | || 1:2; 22:16 |
+| 6:20 | 1:17 (Μὴ φοβοῦ· ἐγώ εἰμι) | ἐγώ εἰμι, μὴ φοβεῖσθε | close | || 1:17 |
+| 6:31, 49 | 2:17 (δώσω αὐτῷ τοῦ μάννα τοῦ κεκρυμμένου) | the manna in the wilderness. μάννα in the New Testament: John 6:31, 49, Heb 9:4, Rev 2:17 | close | Exod 16:15; Ps 77:24 || 2:17 |
+| 6:35 | 7:16 (οὐ πεινάσουσιν ἔτι οὐδὲ διψήσουσιν ἔτι); 22:17 (ὁ διψῶν ἐρχέσθω) | "whoever comes to me will not hunger, whoever believes will never thirst" | close | Isa 49:10 || 7:16; 22:17 |
+| 6:33, 38 | 3:12; 21:2, 10 (καταβαίνουσαν ἐκ τοῦ οὐρανοῦ) | the bread that comes down from heaven | figure | || 3:12 |
+| 6:53–56 | 19:17–18 (ἵνα φάγητε σάρκας); 17:6 (μεθύουσαν ἐκ τοῦ αἵματος) | eat the flesh, drink the blood | figure | || no |
+| 6:69 | 3:7 (ὁ ἅγιος) | the Holy One of God | figure | || no |
+| 7:2 | 7:9 (φοίνικες); 7:15 (σκηνώσει) | the feast of booths | figure | || no |
+| 7:37 | 22:17 (ὁ διψῶν ἐρχέσθω, ὁ θέλων λαβέτω ὕδωρ ζωῆς); 21:6 | "if anyone thirsts, let him come to me and drink". διψάω with ἔρχομαι: John 6:35, 7:37, Rev 22:17 only | close | Isa 55:1 || no |
+| 7:38 | 22:1 (ποταμὸν ὕδατος ζωῆς … ἐκπορευόμενον ἐκ τοῦ θρόνου); 10:9–10 (κοιλία) | rivers of living water from his belly | close | Ezek 47:1–12; Zech 14:8 || 22:1 |
+| 8:12 | 21:23–24 (ὁ λύχνος αὐτῆς τὸ Ἀρνίον. καὶ περιπατήσουσιν τὰ ἔθνη διὰ τοῦ φωτὸς αὐτῆς); 14:4 (οἱ ἀκολουθοῦντες τῷ Ἀρνίῳ); 22:5 | "I am the light of the world; whoever follows me will not walk in darkness" | close | Isa 60:19–20 || 22:5 |
+| 8:33, 39 | 2:9; 3:9 (τῶν λεγόντων ἑαυτοὺς Ἰουδαίους εἶναι) | "we are Abraham's seed" | figure | || no |
+| 8:44 | 3:9 (τῆς συναγωγῆς τοῦ Σατανᾶ … καὶ οὐκ εἰσὶν ἀλλὰ ψεύδονται); 12:9 (ὁ πλανῶν); 20:10; 21:8 (πᾶσιν τοῖς ψευδέσιν); 22:15 (πᾶς φιλῶν καὶ ποιῶν ψεῦδος) | your father the devil, a murderer from the beginning, a liar and the father of it. ψεῦδος with διάβολος: John 8:44 only; Revelation joins the synagogue of Satan to the lie at 3:9 | close | || 22:15 |
+| 8:58 | 1:8, 17 (ἐγώ εἰμι … ὁ πρῶτος); 1:4 (ὁ ἦν) | "before Abraham was, I am" | figure | Exod 3:14 || no |
+| 9:6, 11 | 3:18 (κολλούριον ἐγχρῖσαι τοὺς ὀφθαλμούς σου ἵνα βλέπῃς) | he anointed (ἐπέχρισεν) the eyes with clay, and he saw | close | || no |
+| 9:39–41 | 3:17 (τυφλός … καὶ οὐκ οἶδας) | "you say 'we see'; your sin remains" | figure | || 3:17 |
+| 10:1–3 | 3:20 (ἐάν τις ἀκούσῃ τῆς φωνῆς μου καὶ ἀνοίξῃ τὴν θύραν); 3:7–8; 3:3 (ὡς κλέπτης) | the door; the thief; the doorkeeper opens; the sheep hear his voice | close | || 3:3; 3:20; 3:8 |
+| 10:7, 9 | 3:8 (θύραν ἠνεῳγμένην); 3:20; 4:1 | "I am the door" | close | || 4:1; 3:20 |
+| 10:11, 14 | 7:17 (ποιμανεῖ αὐτούς); 5:9 | "I am the good shepherd; I lay down my life" | close | Ezek 34:23 || no |
+| 10:28–29 | 2:1 (ὁ κρατῶν τοὺς ἑπτὰ ἀστέρας ἐν τῇ δεξιᾷ αὐτοῦ); 12:5 (ἡρπάσθη) | no one will snatch them from my hand | figure | || 12:5 |
+| 11:25 | 1:18 (ἐγενόμην νεκρὸς καὶ ἰδοὺ ζῶν εἰμι); 2:8; 20:5–6 | "I am the resurrection and the life" | close | || 20:5 |
+| 11:39 | 11:9, 11 (τρεῖς ἡμέρας καὶ ἥμισυ) | four days dead | figure | || no |
+| 11:43–44 | 11:11–12 (πνεῦμα ζωῆς … εἰσῆλθεν ἐν αὐτοῖς … καὶ ἤκουσαν φωνῆς μεγάλης ἐκ τοῦ οὐρανοῦ λεγούσης αὐτοῖς Ἀνάβατε ὧδε) | "with a loud voice he cried, Lazarus, come out", and the dead man came out | close | || no |
+| 12:3 | 18:13 (μύρον) | the ointment of nard | figure | || 18:13 |
+| 12:13 | 7:9 (φοίνικες ἐν ταῖς χερσὶν αὐτῶν); 7:10 (κράζουσιν φωνῇ μεγάλῃ); 15:3 | they took the branches of the palms and went out to meet him, crying out. φοῖνιξ in the New Testament: John 12:13 and Rev 7:9 only | close | Ps 117:25–26 || 7:9 |
+| 12:19 | 13:3 (ἐθαυμάσθη ὅλη ἡ γῆ ὀπίσω τοῦ θηρίου) | "look, the world has gone after him" | figure | || no |
+| 12:24 | 14:15 (ὁ θερισμός); 6:6 (σίτου) | the grain of wheat | *reading* | || 6:6 |
+| 12:25 | 12:11 (οὐκ ἠγάπησαν τὴν ψυχὴν αὐτῶν ἄχρι θανάτου) | whoever loves his life loses it | close | || no |
+| 12:28–29 | 10:3–4 (ἔκραξεν φωνῇ μεγάλῃ … ἐλάλησαν αἱ ἑπτὰ βρονταί … καὶ ἤκουσα φωνὴν ἐκ τοῦ οὐρανοῦ); 6:1; 14:2 | a voice from heaven; the crowd said it had thundered, others that an angel had spoken. βροντή outside Revelation: Mark 3:17 and John 12:29 only | close | || 10:4 |
+| 12:31 | 12:9 (ἐβλήθη ὁ δράκων … ἐβλήθη εἰς τὴν γῆν); 12:10 (Ἄρτι ἐγένετο … ὅτι ἐβλήθη ὁ κατήγωρ) | "now is the judgment of this world; now the ruler of this world will be cast out" | close | || no |
+| 12:32 | 12:5 (ἡρπάσθη τὸ τέκνον αὐτῆς πρὸς τὸν Θεόν) | "when I am lifted up from the earth" | figure | || no |
+| 12:35–36 | 21:24; 16:10 | walk while you have the light | figure | || no |
+| 12:48 | 20:12 (ἐκ τῶν γεγραμμένων ἐν τοῖς βιβλίοις) | the word will judge him on the last day | figure | || no |
+| 13:4–5 | 1:13 (περιεζωσμένον); 15:6 | he girded himself and washed their feet | figure | || no |
+| 13:8 | 20:6 (μακάριος καὶ ἅγιος ὁ ἔχων μέρος ἐν τῇ ἀναστάσει τῇ πρώτῃ); 22:19 (ἀφελεῖ ὁ Θεὸς τὸ μέρος αὐτοῦ); 7:14 (ἔπλυναν τὰς στολάς) | "if I do not wash you, you have no part with me" | close | || 20:6 |
+| 13:10 | 19:8 (βύσσινον … καθαρόν); 22:14 | "you are clean" | figure | || no |
+| 13:27 | 12:9; 2:13 | Satan entered him | figure | || no |
+| 13:34 | 21:5 (καινὰ ποιῶ πάντα); 12:17; 14:12 (τὰς ἐντολάς) | a new commandment | figure | || no |
+| 14:2–3 | 12:6 (ἔχει ἐκεῖ τόπον ἡτοιμασμένον ἀπὸ τοῦ Θεοῦ); 21:2 (ἡτοιμασμένην ὡς νύμφην) | "I go to prepare a place for you". ἑτοιμάζω with τόπος: John 14:2–3 and Rev 12:6 only | close | || 12:6 |
+| 14:6 | 3:7, 14 (ὁ ἀληθινός); 19:11 | the way, the truth, the life | figure | || no |
+| 14:23 | 3:20 (εἰσελεύσομαι πρὸς αὐτὸν καὶ δειπνήσω μετ’ αὐτοῦ); 21:3 | "we will come to him and make our dwelling with him" | close | || no |
+| 14:30 | 12:9; 13:2 | the ruler of the world is coming | figure | || no |
+| 15:1 | 14:18–19 (ἐτρύγησεν τὴν ἄμπελον τῆς γῆς) | "I am the true vine". ἄμπελος with ἀληθινός: John 15:1 only; Revelation's vine is the vine of the earth | close | Ps 79:9–16 || 14:19; 14:18 |
+| 15:6 | 14:19 (ἔβαλεν εἰς τὴν ληνὸν τοῦ θυμοῦ); 20:15 (ἐβλήθη εἰς τὴν λίμνην τοῦ πυρός) | the branch cast out, withered, gathered and thrown into the fire | close | Ezek 15:4–6 || no |
+| 16:2 | 2:9 (συναγωγὴ τοῦ Σατανᾶ); 3:9; 2:13; 6:9 (τῶν ἐσφαγμένων) | out of the synagogues; whoever kills you | figure | || no |
+| 16:11 | 12:9–10; 20:10 | the ruler of this world judged | figure | || no |
+| 16:13 | 1:1 (ἃ δεῖ γενέσθαι ἐν τάχει); 1:19 (ἃ μέλλει γενέσθαι μετὰ ταῦτα); 4:1 | the spirit of truth will declare to you the things to come | close | || no |
+| 16:21 | 12:2 (ἐν γαστρὶ ἔχουσα, καὶ κράζει ὠδίνουσα); 12:5 (ἔτεκεν υἱόν) | the woman in labour has pain; when she bears the child, a human born into the world | close | Isa 26:17; 66:7–8 || no |
+| 16:33 | 3:21 (ὡς κἀγὼ ἐνίκησα); 5:5 (ἐνίκησεν); 1:9; 2:10; 7:14 (tribulation) | "in the world you have tribulation; I have conquered the world". θλῖψις with νικάω in one verse: John 16:33 only; in Revelation the letters join them (2:9–11) | close | || no |
+| 17:3 | 6:10 (ὁ ἅγιος καὶ ἀληθινός); 15:4 (μόνος ὅσιος) | the only true God | figure | || no |
+| 17:11–12 | 3:8, 10 (ἐτήρησάς μου τὸν λόγον … οὐκ ἠρνήσω τὸ ὄνομά μου); 17:8, 11 (εἰς ἀπώλειαν ὑπάγει) | kept in your name; none lost but the son of perdition | close | || 17:8; 3:8 |
+| 17:24 | 13:8; 17:8 (ἀπὸ καταβολῆς κόσμου) | before the foundation of the world | figure | || 17:8; 13:8 |
+| 18:6 | 1:17 (ἔπεσα πρὸς τοὺς πόδας αὐτοῦ ὡς νεκρός); 19:10 | at "I am" they fell to the ground | figure | || 1:17; 19:10 |
+| 18:11 | 14:10 (ἐν τῷ ποτηρίῳ); 13:10 | the cup the Father has given; the sword sheathed | figure | || no |
+| 18:36–37 | 1:5 (ὁ μάρτυς ὁ πιστός); 3:14 (ὁ μάρτυς ὁ πιστὸς καὶ ἀληθινός); 17:14; 19:16 (Βασιλεὺς βασιλέων) | "you say that I am a king … to bear witness to the truth" | close | || no |
+| 19:2, 5 | 17:4 (ἡ γυνὴ ἦν περιβεβλημένη πορφυροῦν); 18:16; 14:14 (στέφανον) | the crown of thorns and the purple robe. πορφυροῦς in the New Testament: John 19:2, 5 and Rev 17:4, 18:16 only | close | || 18:16; 17:4; 14:14 |
+| 19:15 | 13:4 (Τίς ὅμοιος τῷ θηρίῳ); 17:12–13 | "we have no king but Caesar" | figure | || no |
+| 19:19–22 | 19:12, 16 (ὄνομα γεγραμμένον); 22:18 (τοὺς λόγους τῆς προφητείας τοῦ βιβλίου τούτου); 22:19 | the title written; "what I have written I have written" | figure | || 19:16; 22:19 |
+| 19:23 | 1:13 (ἐνδεδυμένον ποδήρη); 19:13 | the seamless tunic, woven from the top | *reading* | || no |
+| 19:26–27 | 12:1, 5 (ἔτεκεν υἱόν); 12:17 (τῶν λοιπῶν τοῦ σπέρματος αὐτῆς) | "woman, behold your son"; the disciple takes her | close | || no |
+| 19:28 | 21:6 (ἐγὼ τῷ διψῶντι δώσω); 22:17 | "I thirst", that the scripture be fulfilled | figure | Ps 68:22 || 22:17; 21:6 |
+| 19:30 | 16:17 (Γέγονεν); 21:6 (Γέγοναν); 10:7 (ἐτελέσθη τὸ μυστήριον τοῦ Θεοῦ) | "it is finished" | close | || no |
+| 19:34 | 5:6 (ὡς ἐσφαγμένον); 22:1 | blood and water from the side | figure | || no |
+| 19:36 | 5:6; 13:8 (τοῦ Ἀρνίου τοῦ ἐσφαγμένου) | not a bone broken | figure | Exod 12:46 || no |
+| 19:37 | 1:7 (ὄψεται αὐτὸν πᾶς ὀφθαλμὸς καὶ οἵτινες αὐτὸν ἐξεκέντησαν) | "they will look on the one whom they pierced". ἐκκεντέω in the New Testament: John 19:37 and Rev 1:7 only. Both depart from the Septuagint, which has ἐπιβλέψονται … ἀνθ’ ὧν κατωρχήσαντο | verbatim | Zech 12:10 || 1:7 |
+| 19:39 | 18:13 (μύρον) | myrrh and aloes | *reading* | || no |
+| 20:1 | 1:10 (ἐν τῇ κυριακῇ ἡμέρᾳ) | the first day of the week | figure | || no |
+| 20:12 | 3:4 (περιπατήσουσιν μετ’ ἐμοῦ ἐν λευκοῖς); 4:4 (ἐν ἱματίοις λευκοῖς); 11:3 | two angels in white sitting, one at the head and one at the feet | close | || no |
+| 20:13, 15 | 5:4–5 (ἔκλαιον πολύ … Μὴ κλαῖε· ἰδοὺ ἐνίκησεν) | "woman, why are you weeping?" | close | || 5:5 |
+| 20:17 | 3:12 (ἐν τῷ ναῷ τοῦ Θεοῦ μου … τὸ ὄνομα τοῦ Θεοῦ μου); 3:21 (ἐκάθισα μετὰ τοῦ Πατρός μου); 12:5 | "I ascend to my Father and your Father, to my God and your God" | close | || no |
+| 20:19, 26 | 3:7–8, 20 (θύρα); 5:6 (ἐν μέσῳ … Ἀρνίον ἑστηκός); 1:13 | the doors shut; he stood in the midst | close | || 5:6 |
+| 20:20, 27 | 1:7; 5:6 (ὡς ἐσφαγμένον) | the hands and the side shown | figure | || no |
+| 20:21–22 | 5:6 (the seven spirits of God, sent into all the earth); 11:11 (πνεῦμα ζωῆς … εἰσῆλθεν ἐν αὐτοῖς) | "as the Father has sent me, I send you"; he breathed on them: receive the spirit | close | Gen 2:7; Ezek 37:9 || no |
+| 20:23 | 1:18 (τὰς κλεῖς); 3:7 | sins forgiven and retained | figure | || no |
+| 20:28 | 4:11 (Ἄξιος εἶ, ὁ Κύριος καὶ ὁ Θεὸς ἡμῶν) | "my Lord and my God" | close | Ps 34:23 || no |
+| 20:29 | 1:3; 22:7 (μακάριος) | blessed those who have not seen | figure | || 22:7 |
+| 20:30–31 | 22:18–19 (τὰς γεγραμμένας ἐν τῷ βιβλίῳ τούτῳ); 22:7, 9, 10; 1:3 | other signs not written in this book; these are written that you may believe. βιβλίον with οὗτος and γράφω in one verse: John 20:30 and Rev 22:18, 19 only | close | || 22:19 |
+| 21:1–14 | 20:13 (ἔδωκεν ἡ θάλασσα τοὺς νεκρούς) | by the sea; a hundred and fifty-three | *reading* | || no |
+| 21:15–17 | 7:17 (τὸ Ἀρνίον … ποιμανεῖ αὐτούς); 2:27; 12:5; 19:15 (ποιμανεῖ) | "feed my lambs", "shepherd my sheep". ἀρνίον in the New Testament: John 21:15 and Revelation (twenty-nine times) only. In Revelation the Lamb shepherds; here the shepherd is given the lambs | close | || 7:17; 2:27 |
+| 21:18–19 | 1:13 (περιεζωσμένον); 11:13; 14:7 (δότε αὐτῷ δόξαν) | another will gird you; by what death he would glorify God | figure | || no |
+| 21:20 | 1:13 (πρὸς τοῖς μαστοῖς); 15:6 (περὶ τὰ στήθη) | the disciple who lay on his breast. στῆθος: John 13:25, 21:20, Luke 18:13, 23:48, Rev 15:6 | figure | || 15:6 |
+| 21:22–23 | 2:25 (ἄχρι οὗ ἂν ἥξω); 22:20 (ἔρχομαι ταχύ); 3:11 | "if I will that he remain until I come" | close | || no |
+| 21:24 | 22:20 (Λέγει ὁ μαρτυρῶν ταῦτα); 22:8 (Κἀγὼ Ἰωάνης ὁ ἀκούων καὶ βλέπων ταῦτα); 22:16, 18; 1:2; 19:9; 21:5 (ἀληθινοί) | "this is the disciple who bears witness to these things and wrote them, and we know his witness is true". μαρτυρέω with γράφω in one verse: John 21:24 and Rev 22:18 only | close | || 22:18; 1:2 |
+| 21:25 | 20:12 (βιβλία ἠνοίχθησαν); 5:1 | the books the world could not hold | figure | || 20:12 |
+
+### What John shows
+
+1. **John's first sentence names the figure of Revelation 19.** The rider's name is ὁ Λόγος τοῦ Θεοῦ (19:13), and ἡ ἀρχή is the title of the one who speaks to Laodicea (3:14) and of the one who is the Alpha and Omega (22:13). John begins Ἐν ἀρχῇ ἦν ὁ Λόγος. Its second movement is God's tent with humanity (1:14), with the verb σκηνόω, which outside John stands only in Revelation (7:15, 12:12, 13:6, 21:3).
+2. **Words John shares with Revelation and with no other book of the New Testament:**
+   - σκηνόω (1:14);
+   - φοῖνιξ, the palms (12:13; Rev 7:9);
+   - πορφυροῦς, the purple robe (19:2, 5; Rev 17:4, 18:16);
+   - ἐκκεντέω, the piercing (19:37; Rev 1:7);
+   - ἀρνίον, "feed my lambs" (21:15; Revelation twenty-nine times);
+   - ἑτοιμάζω with τόπος, the place prepared (14:2–3; Rev 12:6);
+   - διψάω with ἔρχομαι (6:35, 7:37; Rev 22:17);
+   - βιβλίον with οὗτος and γράφω (20:30; Rev 22:18–19);
+   - μαρτυρέω with γράφω (21:24; Rev 22:18).
+
+   John's two endings are Revelation's closing attestations, the book's own and its witness's. The first ending is the signs "not written in this book" and those "written that you may believe" (20:30–31), against Revelation's words "written in this book" (22:18–19). The second ending is "the disciple who bears witness to these things and wrote them" (21:24), against "the one who testifies to these things" (22:20) and "I John am the one who heard and saw these things" (22:8).
+3. **One quotation departs from the Septuagint, with Revelation.** Zechariah 12:10 in Swete has ἐπιβλέψονται πρός με ἀνθ’ ὧν κατωρχήσαντο, "they will look on me because they mocked". John has Ὄψονται εἰς ὃν ἐξεκέντησαν (19:37), Revelation ὄψεται αὐτὸν … οἵτινες αὐτὸν ἐξεκέντησαν (1:7). Both read "pierced" for the Septuagint's "mocked", and both read ὄψομαι. The later Greek versions are said to read ἐξεκέντησαν; they are not read at a seat here (M). Until they are, this stands as a shared departure, not a change toward Revelation.
+4. **The signs of the book are Revelation's furniture at Revelation's grain.** The figure is the Lamb, who takes away sin (1:29), and God's tent (1:14). The living water given as a gift to the thirsty (4:10–14; 7:37–38; Rev 21:6, 22:1, 17) and the hidden manna (6:31–35; Rev 2:17) come from Revelation's promises. So do the light by which one walks (8:12; Rev 21:23–24), the door and the voice (10:1–9; Rev 3:20), the place prepared (14:2), the true vine against the vine of the earth (15:1–6; Rev 14:18–19), and the woman in labour (16:21; Rev 12:2).
+5. **The hour of the cross is the hour of Revelation 10–12.** At 12:28–31 a voice from heaven sounds; the crowd says it thundered and others that an angel spoke (Rev 10:3–4, the angel's cry and the seven thunders). Then "now is the judgment of this world; now the ruler of this world will be cast out", which is Revelation 12:9–10's "now have come … for the accuser has been cast down". Lazarus is called out by a loud voice after four days (11:43; Rev 11:11–12, the witnesses after three and a half days). At the cross the woman is given her son and the disciple (19:26–27; Rev 12:1, 5, 17).
+6. **The church letters stand at the turns.**
+   - Philadelphia's synagogue of Satan, who say they are Jews and lie (3:9), is the argument of 8:33–59, "your father the devil … a liar".
+   - Laodicea's eye-salve (3:18) is the clay on the blind man's eyes (9:6, 11). Its door and voice (3:20) are the middle of the book (10:1–9) and the dwelling with him (14:23).
+   - Pergamum's hidden manna (2:17) is the bread discourse.
+   - Sardis's white (3:4) is the two angels in white (20:12).
+   - Philadelphia's "my God" (3:12) is "my God and your God" (20:17).
+7. **The resurrection chapters keep the doors, the midst, the breath and the doxology.** The doors shut (20:19, 26). The one standing in the midst (Rev 5:6). The breath of life entering (20:22; Rev 11:11). "My Lord and my God" (20:28; Rev 4:11, "our Lord and God"). The Lamb who shepherds becomes the lambs Peter shepherds (21:15–17; Rev 7:17).
+8. **Counted.**
+   - 27 units cover 822 of 879 verses.
+   - 112 rows: 1 verbatim, 52 close, 53 figure, 6 *reading*.
+   - The finding aid's first five hold a cited Revelation verse at 49 rows.
+
+---
+
+## The four told lives, read whole
+
+| Gospel | verses in the seat | inside units | rows | verbatim | close | figure | *reading* |
+|---|---|---|---|---|---|---|---|
+| Mark | 674 | 531 | 155 | 0 | 36 | 82 | 37 |
+| Luke | 1,149 | 820 | 224 | 0 | 88 | 115 | 21 |
+| Matthew | 1,068 | 835 | 166 | 2 | 81 | 76 | 7 |
+| John | 879 | 822 | 112 | 1 | 52 | 53 | 6 |
+| **The four** | **3,770** | **3,008** | **657** | **3** | **257** | **326** | **71** |
+
+**What the four show together.**
+1. **Each Gospel's surplus over its parallel is Revelation's.**
+   - Matthew over Mark at sixteen places (Matthew, point 1).
+   - Luke over Mark 13 at twelve (Luke, point 4).
+   - Mark over both Matthew and Luke at four (Mark, point 2).
+   - Thomas over its Synoptic parallels at fifteen (GENERATION §B).
+
+   At each place a parallel exists, the extra words are words Revelation has. Under the received account (R5), the first three run from Mark outward. On that account Matthew and Luke each add Revelation's words to Mark at different places, and each drops Revelation's words that Mark keeps.
+2. **Revelation's closing is distributed.**
+   - Matthew has the all-the-tribes mourning word for word (24:30).
+   - Luke has the seventh seal at its opening (1:8–20).
+   - John's two endings are Revelation's closing attestations (20:30–31; 21:24).
+   - Mark's last verse, at 16:8 in the oldest manuscripts, ends in what is not said. It stands with the sealed thunders as a reading.
+3. **The church letters stand at turns in every Gospel.** Sardis's confession before the Father and the angels is kept whole in Mark (8:38) and divided between Matthew (10:32) and Luke (12:8). The middles (below) put a letter at or near the middle verse of three of the four.
+4. **Verbatim strings.**
+   - κόψονται πᾶσαι αἱ φυλαὶ τῆς γῆς (Matt 24:30; Rev 1:7);
+   - σεισμὸς ἐγένετο μέγας (Matt 28:2; Rev 16:18);
+   - ὄψονται … ἐξεκέντησαν (John 19:37; Rev 1:7), with both departing from the Septuagint.
+5. **Quotations.**
+   - One quotation is changed toward Revelation where the older text does not explain it: Luke 23:30, the mountains given "fall on us" (Rev 6:16) against Hosea 10:8. It is a candidate until Swete's apparatus is read.
+   - One is a shared departure from the Septuagint: John 19:37 with Rev 1:7, at Zechariah 12:10.
+   - Mark and Matthew have none.
+6. **What this is and is not.** It is one reader's trace of the four against Revelation whole, every Revelation phrase checked against the seat by script, and every shared-alone claim counted in MACULA. It is not a test of direction. Each relation is recorded as a relation; direction is argued at the level of the body (#1839).
+
+   Owed:
+   - a second reader over the 657 rows;
+   - Swete's apparatus at Hosea 10:8;
+   - the later Greek versions of Zechariah 12:10;
+   - the surplus pattern run as a sealed rule over every Synoptic parallel.
+
+---
+
 ## The middles: a first look at the Gospels' arrangement
 
 Thomas turns on a hinge at 60–61, where it holds the Thyatira letter (GENERATION §A). The same question is put to the four Gospels: what stands at each one's middle, by verse count in the seat? This is exploratory. The base rate is stated first: in both letter traces about 0.40 of graded rows touch the seven letters (CR 5.19fj). So any span of a Gospel meeting a church letter is not in itself remarkable. What is recorded below is the specific relation at each middle.
@@ -690,4 +1207,4 @@ Thomas turns on a hinge at 60–61, where it holds the Thyatira letter (GENERATI
 **Owed:**
 - each Gospel's arrangement read whole, for a ring or a fold, as Thomas's was;
 - the middles measured against a null: the share of a Gospel's ten-verse windows that meet a church letter at this grade;
-- Matthew and John from their mappings (#1812, #1838), Luke traced.
+- the arrangement of each Gospel read whole, now that all four are traced.
