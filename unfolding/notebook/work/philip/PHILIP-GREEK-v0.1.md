@@ -1,4 +1,4 @@
-# The Letter of Philip: the Greek, reconstructed, with facing English (working file v0.3)
+# The Letter of Philip: the Greek, reconstructed, with facing English (working file v0.3.1)
 
 *A speculative reconstruction, marked as such throughout. TACHYON (Claude Opus 5.5) at the direction of Lee Sharks, 10 December 2026. Working file; not a deposit. Built from `body/` by `make_philip_greek.py`; the frame is PHILIP-FRAME-v0.1 §4. Revised 12 December 2026 (v0.2, v0.3; versions at the end). The file keeps its v0.1 name so that its links hold.*
 
@@ -135,14 +135,14 @@ Two choices did not follow the order. ϩⲓⲉⲓⲃ was ἀρνίον, Revelati
 
 **Readers' reports (2026-12-12, on v0.2).** Two external readings were taken on the working files, pasted by Lee Sharks; they are recorded here, not seated as captures.
 - DeepSeek read the Greek as a letter, "dense, veined, and returns to its images", and placed it "at the seam": an eastern address with a Pauline diatribe and conversion formula (17; 3). It is recorded here as a reading. Three of its particulars do not hold. Its list of garment units (2, 9, 17) has two units that do not concern garments. It sets the letter as "addressed to the circumcision… (James 1:1)", but the prescript addresses those who kept the word (PHILIP-FRAME §4.1), not the twelve tribes. And in unit 17, "his flesh is the word" comes before "I find fault", not after it. Its quotations of units 3 and 17 match this Greek.
-- ChatGPT asked for three distinctions, all taken into v0.3. The bold layer witnesses loanwords, not their Greek inflection or syntax (§0.1). The ᴿ count measures declared applications only (§0.1). And no fill counts as evidence for the relation it supplies (rule 6). It also proposed a test that is not yet run: Philip's surviving body, with the frame and every fill excluded, set against all seven letters and the whole of Revelation, by semantic relation and across alternative Greek renderings, reporting which Philadelphia relations persist. It also asked that the frame's operations T1–T8 show their differing tightness against ordinary epistolary convention; that is open in PHILIP-FRAME §2.
+- ChatGPT asked for three distinctions, all taken into v0.3. The bold layer witnesses loanwords, not their Greek inflection or syntax (§0.1). The ᴿ count measures declared applications only (§0.1). And no fill counts as evidence for the relation it supplies (rule 6). It also proposed a test, run as PHIL-REL-01 (PHIL-REL-01-RESULTS.md: at the lexical and relational floor no letter is singled out for Philip, nor for any of the six eastern letters in their own Greek, so the floor does not see the relation; the Philadelphia-specific words of the Greek are among those rule R chose): Philip's surviving body, with the frame and every fill excluded, set against all seven letters and the whole of Revelation, by semantic relation and across alternative Greek renderings, reporting which Philadelphia relations persist. It also asked that the frame's operations T1–T8 show their differing tightness against ordinary epistolary convention; that is open in PHILIP-FRAME §2.
 
 ## 4. Stage
 
 Units composed: 97 of 97 (1–97).
 The body is complete: the closing (frame §4.2) and the colophon follow unit 97.
 
-The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5741 (77.8%); chosen by rule R 108 (1.5%); joined by rule E 11; received restorations 224 (3.0%); filled 320 (4.3%). Total 7375. The frame is wholly authored and is not counted.
+The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5740 (77.8%); chosen by rule R 109 (1.5%); joined by rule E 11; received restorations 224 (3.0%); filled 320 (4.3%). Total 7375. The frame is wholly authored and is not counted.
 
 ## 5. The letter
 
@@ -815,11 +815,11 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **Coptic.** ⲡⲉⲧⲛ̅ⲛⲏⲩ ⲉⲃⲟⲗ ϩⲙ̣̅ ⲡⲕⲟⲥⲙⲟⲥ ⲛ̅ⲥⲉⲧⲙ̅ϣⲉⲙⲁϩⲧⲉ ⲙ̅ⲙⲟ̣ϥ̣ʼ ⲉⲧⲓ ϫⲉ ⲛⲉϥϩⲙ̅ ⲡⲕⲟⲥⲙⲟⲥ ϥⲟⲩⲟⲛ̣[ϩ] ⲉⲃⲟⲗ̣ ϫⲉ ϥϫⲟⲥⲉ ⲁⲧⲉⲡⲓⲑⲩⲙⲓⲁ ⲙ̣̅ⲡ[..]ϥ̣ʼ[..]ⲉ̣ [ⲙ]ⲛ̣̅ ⲑ̣ⲣ̅ⲧⲉ ϥⲟ ⲛ̅ϫⲟⲉⲓⲥ ⲁ..[..]ⲥ̣[.]ⲥ · ϥⲥⲟⲧⲡʼ ⲉⲡⲕⲱϩ · ⲉϣϫⲉ̣ [....]ⲩ̣ ⲉⲓ ⲥⲉⲁⲙ[ⲁ]ϩ̣ⲧⲉ ⲙ̅ⲙⲟϥʼ ⲥⲉⲱϭ[ⲧ ⲙ̅ⲙⲟϥ] · ⲁ̣ⲩⲱ ⲡⲱ̣[ⲥ ⲉϥʼ]ⲛⲁϣⲣ̅ ⲃⲟⲗ ⲁⲛⲛ̣[ⲟϭ ⲛ̅ⲇⲩⲛ]ⲁⲙⲓ̣[ⲥ ....] ⲧⲉ · ⲡⲱⲥ ϥⲛⲁϣϩ[..........] ⲕⲓⲥ · ⲟⲩⲛ̅ ϩⲟⲉⲓⲛⲉ ⲉⲩ̣[ϫⲱ ⲙ̅ⲙⲟⲥʼ ϫⲉ] ⲁⲛⲟⲛ ϩⲙ̅ⲡⲓⲥⲧⲟⲥ ϩⲟⲡⲱ̣[ⲥ......] [.ⲡ]<ⲛ̣ⲁ̣> ⲛ̅ⲁ[ⲕⲁⲑⲁⲣⲧⲟ]ⲛ̣ ϩⲓ ⲇⲁⲓⲙⲟⲛⲓⲟⲛ ⲛⲉⲩⲛ̅ⲧⲁⲩ ⲅⲁⲣ ⲙ̣̅ⲙⲁ[ⲩ] ⲙ̅ⲡ<ⲛⲁ> ⲉⲧⲟⲩⲁⲁⲃ ⲛⲉ ⲙⲛ̅ ⲡ<ⲛⲁ> ⲛ̣̅ⲁⲕⲁⲑⲁⲣⲧⲟⲛ ⲛⲁⲣ̅ⲕⲟⲗⲗⲁ ⲉⲣⲟⲟⲩ · ⲙⲛ̅ⲣ̅ ϩⲟⲧⲉ ϩⲏⲧⲥ̅ ⲛ̅ⲧⲥⲁⲣC ⲟⲩⲇⲉ ⲙⲛ̅ⲙⲉⲣⲓⲧⲥ̅ · ⲉⲕϣⲁⲣ̅ ϩⲟⲧⲉ ϩⲏⲧⲥ̅ ⲥⲛⲁⲣ̅ ϫⲟⲉⲓⲥ ⲉⲣⲟⲕʼ · ⲉⲕϣⲁⲛⲙⲉⲣⲓⲧⲥ̅ ⲥⲛⲁⲟⲙ[2ⲕ]2ⲕʼ ⲛ̅ⲥⲟϭ[2ⲧ]2ⲕʼ
 
-**Greek.** ὁ δὲᴱ ἐξερχόμενος ἐκ τοῦ **κόσμου** οὐκέτι δύναται κρατηθῆναιᴿ ὡς ὢν ἐν τῷ κόσμῳ· φανερόν ἐστιν ὅτι ὑψοῦται ὑπὲρ τὴν **ἐπιθυμίαν** ⟦τῆς σαρκὸς⟧ καὶ τὸν φόβον. κύριός ἐστι ⟦τῆς φύσεως⟧· κρείσσων ἐστὶ τοῦ φθόνου. ἐὰν ⟦τις⟧ ἔλθῃ, κρατοῦσιν αὐτὸν καὶ πνίγουσιν [αὐτόν]. καὶ **πῶς** οὗτος δυνήσεται ἐκφυγεῖν τὰς [μεγάλας **δυνάμεις**] ⟦ταύτας⟧; **πῶς** δυνήσεται ⟦κρυβῆναι ἀπ’ αὐτῶν⟧; εἰσί τινες [λέγοντες]· ἡμεῖς πιστοί ἐσμεν, **ὅπως** ⟦ἐκφύγωσι⟧ τὰ [**πνεύματα** τὰ **ἀκάθαρτα**] καὶ τὰ **δαιμόνια**. εἰ **γὰρ** εἶχον τὸ **πνεῦμα** τὸ ἅγιον, οὐκ ἂν ἐκολλᾶτο αὐτοῖς **πνεῦμα** **ἀκάθαρτον**. μὴ φοβοῦ τὴν σάρκα μηδὲ ἀγάπα αὐτήν· ἐὰν φοβῇ αὐτήν, κυριεύσει σου· ἐὰν ἀγαπᾷς αὐτήν, καταπίεταί σε καὶ πνίξει σε.
+**Greek.** ὁ δὲᴱ ἐξερχόμενος ἐκ τοῦ **κόσμου** οὐκέτι δύναται κρατηθῆναιᴿ ὡς ὢν ἐν τῷ κόσμῳ· φανερόν ἐστιν ὅτι ὑψοῦται ὑπὲρ τὴν **ἐπιθυμίαν** ⟦τῆς σαρκὸς⟧ καὶ τὸν φόβον. κύριός ἐστι ⟦τῆς φύσεως⟧· κρείσσων ἐστὶ τοῦ φθόνου. ἐὰν ⟦τις⟧ ἔλθῃ, κρατοῦσινᴿ αὐτὸν καὶ πνίγουσιν [αὐτόν]. καὶ **πῶς** οὗτος δυνήσεται ἐκφυγεῖν τὰς [μεγάλας **δυνάμεις**] ⟦ταύτας⟧; **πῶς** δυνήσεται ⟦κρυβῆναι ἀπ’ αὐτῶν⟧; εἰσί τινες [λέγοντες]· ἡμεῖς πιστοί ἐσμεν, **ὅπως** ⟦ἐκφύγωσι⟧ τὰ [**πνεύματα** τὰ **ἀκάθαρτα**] καὶ τὰ **δαιμόνια**. εἰ **γὰρ** εἶχον τὸ **πνεῦμα** τὸ ἅγιον, οὐκ ἂν ἐκολλᾶτο αὐτοῖς **πνεῦμα** **ἀκάθαρτον**. μὴ φοβοῦ τὴν σάρκα μηδὲ ἀγάπα αὐτήν· ἐὰν φοβῇ αὐτήν, κυριεύσει σου· ἐὰν ἀγαπᾷς αὐτήν, καταπίεταί σε καὶ πνίξει σε.
 
 **English.** Andᴱ the one who comes out of the world can no longer be held, as though in the world. It is manifest that this one is exalted above the desire ⟦of the flesh⟧ and fear; is lord over ⟦nature⟧; is better than envy. If ⟦anyone⟧ comes, they seize that one and strangle [that one]. And how will this one be able to escape ⟦these⟧ [great powers]? How will this one be able ⟦to hide from them⟧? There are some who [say], "We are faithful," so that they may ⟦escape⟧ the [unclean spirits] and the demons. For if they had the Holy Spirit, no unclean spirit would cling to them. Do not fear the flesh, nor love it. If you fear it, it will be lord over you; if you love it, it will swallow you and strangle you.
 
-*Layers, in words: witnessed 10 · read 75 · rule R 1 · rule E 1 · received 7 · filled 10.*
+*Layers, in words: witnessed 10 · read 74 · rule R 2 · rule E 1 · received 7 · filled 10.*
 
 - ⟦τῆς σαρκός⟧, F1: the traces ⲙ̄ⲡ[..]ϥ[..]ⲉ are not resolved. The sense is the unit's own last charge, fear not the flesh nor love it. The eastern word: ἡ ἐπιθυμία τῆς σαρκός, and μὴ ἀγαπᾶτε τὸν κόσμον (1 John 2:15–17), an eastern relation.
 - ⟦τῆς φύσεως⟧, F2: ⲁ..[..]ⲥ[.]ⲥ, read as ⲁⲧⲫⲩⲥⲓⲥ, Philip's φύσις (units 21, 38).
@@ -1625,3 +1625,4 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 - v0.1, 10–11 December 2026: the body composed, 97 units, with the frame's prescript, closing and colophon.
 - v0.2, 12 December 2026: the critical edition (§0.1). Layers marked in the Greek, rule R audited (§3.1), the fills of units 58, 68, 71, 77 and 80 set against the seat's letters, thirteen corrections in place.
 - v0.3, 12 December 2026: rule E, the epistle reading (rule 9, §3.2), with eleven joins; the readers' reports of DeepSeek and ChatGPT recorded (§3.2), and ChatGPT's three distinctions taken into §0.1 and rule 6.
+- v0.3.1, 12 December 2026: the rule-R pattern for κρατέω set aside κρατοῦσιν as the noun κράτος; fixed (ᴿ 108 → 109), found by PHIL-REL-01.

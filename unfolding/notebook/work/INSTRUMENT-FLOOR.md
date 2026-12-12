@@ -64,3 +64,8 @@ These see only the same lemma. Their results stand as recorded, read as exact-ma
 ## Checking
 
 `instrument/check_floor.py` lists every script under `notebook/work/` that reads the TSV's `lemma` column and nothing that sees roots, opposites or relations: exact matches only. It does not stop anything; it says what each can see. Run it before reporting a mapping.
+
+## Defects found in use
+
+- 2026-12-12, PHIL-REL-01 (custody 5.19gr): ROOT2 joins οὐσία to οὖς under one root (ουσ), and gives κληρονομέω the root ονο of ὄνομα; both make false links (Philip's "estate" meets Rev 3:13's "ear"). Recorded, not mended; a mend is a change to the floor and is made on its own, with the calibrations rerun.
+- 2026-12-12, PHIL-REL-01b: at letter scale, ROOT, OPP and PAIR do not place any of the six New Testament eastern letters on the church *The Unfinished Original* gives it (ranks 4, 4, 7, 7, 4, 5). Letter–church relations of that kind are not seen at the floor.
