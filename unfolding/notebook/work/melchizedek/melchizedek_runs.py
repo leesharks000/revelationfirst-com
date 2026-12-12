@@ -1,9 +1,9 @@
 HEAD = r'''
-# Melchizedek (NHC IX,1): the surviving runs in Greek, with facing English, and the short gaps filled (working file v0.2)
+# Melchizedek (NHC IX,1): the surviving runs in Greek, with facing English, the short gaps and the long losses filled (working file v0.3)
 
-*12 December 2026. TACHYON (Claude Opus 5.5) at the direction of Lee Sharks. Custody 5.19gy (stage 1), 5.19gz (stage 2). Working file; stages 1 and 2 of the reconstruction (MELCHIZEDEK-WORKING §6). Built by `make_melchizedek_greek.py` from the seat, `melchizedek_runs.py` and `melchizedek_stage2.py`.*
+*12 December 2026. TACHYON (Claude Opus 5.5) at the direction of Lee Sharks. Custody 5.19gy (stage 1), 5.19gz (stage 2), 5.19ha (stage 3). Working file; stages 1–3 of the reconstruction (MELCHIZEDEK-WORKING §6). Built by `make_melchizedek_greek.py` from the seat, `melchizedek_runs.py`, `melchizedek_stage2.py` and `melchizedek_stage3.py`.*
 
-Lee Sharks, 2026-12-12 10:27: "the Pharisee bit was based on the very slight gamaliel thread... but Gabriel makes much more sense as a restoration, and it has more of a zadokite character anyways. on to yhe surviving runs". 10:51: "adopted on reconstructive sources & their respective priorities. on to stage 2".
+Lee Sharks, 2026-12-12 10:27: "the Pharisee bit was based on the very slight gamaliel thread... but Gabriel makes much more sense as a restoration, and it has more of a zadokite character anyways. on to yhe surviving runs". 10:51: "adopted on reconstructive sources & their respective priorities. on to stage 2". 11:24: "stage 3".
 
 ## 0. What this file is
 
@@ -16,7 +16,7 @@ In §3 the gaps between runs, and the words lost inside a run, are left as "…"
 - §4 decides the six received restorations that stage 1 left open;
 - §5 fills the twenty short gaps (one to five lost lines, 42 lines in all) and the broken lines that bound them, and prints the three stretches they join as continuous Greek: seat ll. 5–67, 170–219 and 376–468.
 
-The thirteen- to twenty-six-line losses at the leaves' heads and feet (188 lines) are stage 3.
+Stage 3 is §6: the thirteen- to twenty-six-line losses at the leaves' heads and feet (188 lines in eleven places), filled as joins from the letters on either side and Revelation's sequence.
 
 ## 1. Marks
 

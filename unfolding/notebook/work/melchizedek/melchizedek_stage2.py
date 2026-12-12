@@ -210,7 +210,7 @@ dict(key="C", title="C · seat ll. 376–468 · runs 12–14 · gaps at ll. 380,
 ]
 
 TAIL = r'''
-## 6. What stage 1 changed in the working text
+## 7. What stage 1 changed in the working text
 
 MELCHIZEDEK-WORKING v0.1 gave the following as the text's own. Each is corrected there in v0.2.
 1. **"The gifts of life"** (l. 100) is "the honours of life" (ⲧⲁⲓⲟ).
@@ -221,7 +221,7 @@ MELCHIZEDEK-WORKING v0.1 gave the following as the text's own. Each is corrected
 
 The frame of the working file's §5.1, a letter to the Pharisees in Gamaliel's line, is withdrawn at Lee Sharks's word of 10:27. The messenger is Gabriel, and the character is Zadokite.
 
-## 7. What the reading brings
+## 8. What the reading brings
 
 These are relations, read off the letters and the fills. They are not direction, and a fill's relation is the fill's, not the text's.
 
@@ -282,13 +282,14 @@ The text's own list at ll. 237–238 runs Adam, Abel, Enoch, Noah, which is Hebr
 
 Jehozadak's line is the Zadokite high priesthood. The text names two who are chosen, and sets Jesus Christ beside Melchizedek, the high priest of God Most High.
 
+{{RELATIONS3}}
+
 Two more relations of Zechariah: Matthew's "from the blood of righteous Abel to the blood of Zechariah son of Barachiah, whom you murdered between the sanctuary and the altar" (Matt 23:35) joins Abel to a priest of that name. Gabriel is sent to the priest Zechariah at the altar of incense (Luke 1:11–19).
 
-## 8. Next
+## 9. Next
 
-- **Stage 3.** The long losses, 188 lines in eleven places (ll. 68, 83, 151, 166, 230, 246, 469, 476, 479, 494, 510). They are filled from Revelation's sequence and the letter's own course, with the three joined stretches of §5 as the fixed points.
-- **Stage 4.** The frame: the prescript and closing, by the operations the eastern letters perform, against the seat the reading settles. Stage 2 leaves Thyatira at the first line and at the second visitation, Laodicea at the close, and Sardis in the fills.
-- **Stage 5.** A read-through as a letter.
+- **Stage 4.** The frame: the prescript and closing, by the operations the eastern letters perform, against the seat the reading settles. Stage 2 leaves Thyatira at the first line and at the second visitation, Laodicea at the close, and Sardis in the fills. Stage 3 adds Thyatira's sentence (L7) and makes the close the two witnesses' (L9–L10).
+- **Stage 5.** A read-through as a letter: the runs, the joined stretches of §5 and the joins of §6, printed as one continuous Greek text with its English.
 
 ## Versions
 
@@ -298,4 +299,5 @@ Two more relations of Zechariah: Matthew's "from the blood of righteous Abel to 
   - The six open restorations decided (§4). Kept: the buriers, the third day. Kept in Coptic with the Greek changed: the likeness, ὁμοίωμα. Replaced: the tribes speak "of him", the mouth with the deeds and no negation, δικαιοσύνη.
   - The twenty short gaps and their bounding lines filled, in three joined stretches (§5).
   - Two readings of v0.1 corrected: ἄχρι for [ἐκ] (l. 22), αὐτά for αὐτούς (l. 35).
+- v0.3, 12 December 2026: stage 3, on Lee Sharks's word of 11:24 ("stage 3"). The eleven long losses (188 lines) are filled as joins, with their bounding lines (§6). The course is Revelation's sequence where the letters sit, and Hebrews 10 and 1 Peter 3 where Revelation has no word for the washing and the baptism. Three readings are made on the letters: ⲡⲉⲟⲟⲩ ⲙⲛ̄ and ⲙⲉ (ll. 79, 82; Rev 5:13, 1:5–6); ⲁⲓⲧ, αἰτ- (l. 167); […]ⲙⲁ … ⲉϩⲟⲩⲛ ⲉⲣⲟⲓ as πνεῦμα entering (ll. 488–489; Rev 11:11). Relations are added to §8.
 '''

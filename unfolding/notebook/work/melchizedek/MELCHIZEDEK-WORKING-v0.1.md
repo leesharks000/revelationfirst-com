@@ -227,3 +227,4 @@ The received account treats the seal as a sect's secrecy. On this frame the seal
   - kept in Coptic with its Greek changed: [the likeness of] the true high priest (l. 314), ὁμοίωμα;
   - replaced: the tribes speak "of him" (l. 94); through the mouth and the words, and through the deeds, with no negation (l. 280–282); the righteousness "which you do" (l. 447–448).
   One reading of §3.2 is corrected: "their end" is "until their end" (ϣⲁ ⲉⲃⲟⲗ, l. 22). §5 of the Greek fills the twenty short gaps.
+- v0.4, 12 December 2026: the Greek's stage 3 (MELCHIZEDEK-GREEK v0.3, §6) fills the eleven long losses as joins. The body of this file is unchanged; for the fills, see the Greek.

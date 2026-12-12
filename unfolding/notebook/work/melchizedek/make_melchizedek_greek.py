@@ -3,6 +3,7 @@
 line from alexanarch data/corpora/nag-hammadi/text/coptic/nhc-ix-melchizedek.txt, GPL-2.0 on that layer), a facing English and notes.
 Stage 1 (custody 5.19gy): the runs, with the received restorations tested against the letters (melchizedek_runs.py).
 Stage 2 (custody 5.19gz): the six open restorations decided, and the twenty short gaps filled in three joined stretches (melchizedek_stage2.py).
+Stage 3 (custody 5.19ha): the eleven long losses filled as joins (melchizedek_stage3.py).
     python3 make_melchizedek_greek.py [alexanarch root]"""
 import pathlib, re, sys
 H = pathlib.Path(__file__).resolve().parent
@@ -14,6 +15,7 @@ def lines(s): return re.sub(r"\{([0-9–]+)\}", lambda m: m.group(1).translate(S
 sys.path.insert(0, str(H))
 from melchizedek_runs import HEAD, RUNS
 from melchizedek_stage2 import DECISIONS, GAPS_HEAD, REGIONS, TAIL
+from melchizedek_stage3 import LONG_HEAD, LONG, RELATIONS3
 out = [HEAD.strip()]
 for r in RUNS:
     out.append(f"### {r['n']} · ll. {r['lines'][0]}–{r['lines'][1]}")
@@ -30,11 +32,23 @@ for g in REGIONS:
     out.append("**Greek.**\n\n" + lines(g["g"]).strip())
     out.append("**English.**\n\n" + g["e"].strip())
     out.append("**The fills.**\n\n" + "\n".join("- " + x.strip() for x in g["notes"]))
-out.append(TAIL.strip())
+out.append(LONG_HEAD.strip())
+rows = ["| Join | Lost lines | Broken lines filled | Words expected (×2.5) | Words filled | Ratio |", "|---|---|---|---|---|---|"]
+for g in LONG:
+    w = sum(len(x.split()) for x in re.findall(r"⟦(.*?)⟧", g["g"])); x = round((g["lost"] + g["bound"]) * 2.5)
+    rows.append(f"| {g['key']} | ±{g['lost']} | {g['bound']} | {x} | {w} | {w/x:.2f} |")
+out.append("\n".join(rows))
+for g in LONG:
+    nfill += lines(g["g"]).count("⟦")
+    out.append(f"### {g['title']}")
+    out.append("**Greek.**\n\n" + lines(g["g"]).strip())
+    out.append("**English.**\n\n" + g["e"].strip())
+    out.append("**The fill.**\n\n" + "\n".join("- " + x.strip() for x in g["notes"]))
+out.append(TAIL.strip().replace("{{RELATIONS3}}", RELATIONS3.strip()))
 text = "\n\n".join(out) + "\n"
-assert "{" not in "".join(lines(g["g"]) for g in REGIONS), "unconverted line mark"
-for g in REGIONS:
+assert "{" not in "".join(lines(g["g"]) for g in REGIONS + LONG), "unconverted line mark"
+for g in REGIONS + LONG:
     for s in (g["g"], g["e"]):
         assert s.count("⟦") == s.count("⟧"), (g["key"], "unbalanced fill marks")
 (H / "MELCHIZEDEK-GREEK-v0.1.md").write_text(text, encoding="utf-8")
-print("MELCHIZEDEK-GREEK-v0.1.md:", len(RUNS), "runs,", len(REGIONS), "joined stretches,", nfill, "fills in the Greek")
+print("MELCHIZEDEK-GREEK-v0.1.md:", len(RUNS), "runs,", len(REGIONS), "joined stretches,", len(LONG), "long joins,", nfill, "fills in the Greek")
