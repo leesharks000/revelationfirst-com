@@ -45,7 +45,8 @@
     "unfolding/notebook/work/instrument/relations.py",
     "unfolding/notebook/work/custody/root/root2.py",
     "unfolding/notebook/work/custody/CUSTODY-RELATIONS.md"
-   ]
+   ],
+   "what": "the shared instrument floor and the custody notebook, on which the tests stand; listed by hash and pinned link, not copied"
   }
  ],
  "never": [
