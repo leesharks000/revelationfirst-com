@@ -1,0 +1,33 @@
+{
+ "id": "Melchizedek working files",
+ "for": "Melchizedek (NHC IX,1): The Greek Reconstructed from the Coptic and Read from Revelation — An Openly Speculative Reconstruction, with the Letter Read Through (EA-REVFIRST-MELCH-01)",
+ "ruling": "the author, 2026-12-04: a deposit includes its working notebook as a supplementary attachment (\"working principle\"); 2026-12-12 14:14: \"lets go ahead and address this and deposit melchizedek\"",
+ "groups": [
+  {
+   "name": "the reconstruction and its sources",
+   "what": "the Greek working file (stages 1-6, the method, the readers' reports) and its builder; the letter read through; the working text; each stage's source module; the Coptic fit instrument; the method",
+   "attach": [
+    "unfolding/notebook/work/melchizedek/MELCHIZEDEK-GREEK-v0.1.md",
+    "unfolding/notebook/work/melchizedek/MELCHIZEDEK-LETTER-v0.1.md",
+    "unfolding/notebook/work/melchizedek/MELCHIZEDEK-WORKING-v0.1.md",
+    "unfolding/notebook/work/melchizedek/make_melchizedek_greek.py",
+    "unfolding/notebook/work/melchizedek/melchizedek_*.py",
+    "unfolding/notebook/work/melchizedek/SEAT-01-results.json",
+    "unfolding/notebook/work/melchizedek/MELCHIZEDEK-ARCHIVE-SPEC.json"
+   ]
+  }
+ ],
+ "reference": [
+  {
+   "name": "the custody notebook, held with the programme",
+   "paths": [
+    "unfolding/notebook/work/custody/CUSTODY-RELATIONS.md"
+   ],
+   "what": "the custody rows 5.19gy-5.19hh that record each stage and ruling; listed by hash and pinned link, not copied"
+  }
+ ],
+ "never": [
+  "**/gth-lex.json",
+  "**/__pycache__/**"
+ ]
+}
