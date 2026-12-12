@@ -1,4 +1,4 @@
-# The Letter of Philip: the reconstructed frame (working file v0.1)
+# The Letter of Philip: the reconstructed frame (working file v0.2)
 
 *A speculative reconstruction, marked as such throughout. TACHYON (Claude Opus 5.5) at the direction of Lee Sharks, 10 December 2026. Working file; not a deposit.*
 
@@ -76,13 +76,14 @@ The Coptic then opens on the proselyte: a Hebrew makes another Hebrew, and such 
 
 ### 4.2 The closing (after the last line of the Coptic, before the colophon)
 
-> ⟦Ὑμεῖς οὖν, ἀδελφοί, κρατεῖτε ὃ ἔχετε, ἵνα μηδεὶς λάβῃ τὸν στέφανον ὑμῶν. Ἐλπίζω δὲ ταχέως ἐλθεῖν πρὸς ὑμᾶς, καὶ στόμα πρὸς στόμα λαλήσομεν. Ἀσπάσασθε ἀλλήλους ἐν φιλήματι ἀγάπης. Ὁ δὲ Θεός, ὁ ἀνοίγων καὶ οὐδεὶς κλείσει, ποιήσαι ὑμᾶς στύλους ἐν τῷ ναῷ αὐτοῦ, καὶ γράψαι ἐφ' ὑμᾶς τὸ ὄνομα αὐτοῦ καὶ τὸ ὄνομα τῆς πόλεως αὐτοῦ, τῆς καινῆς Ἰερουσαλήμ· αὐτῷ ἡ δόξα εἰς τοὺς αἰῶνας τῶν αἰώνων· ἀμήν. Ἡ χάρις τοῦ Κυρίου μετὰ τοῦ πνεύματος ὑμῶν.⟧
+> ⟦Ὑμεῖς οὖν, ἀδελφοί, κρατεῖτε ὃ ἔχετε, ἵνα μηδεὶς λάβῃ τὸν στέφανον ὑμῶν. Ἐλπίζω δὲ ταχέως ἐλθεῖν πρὸς ὑμᾶς, καὶ στόμα πρὸς στόμα λαλήσομεν. Ἀσπάζονται ὑμᾶς οἱ ἀδελφοὶ οἱ ἐν Ἱεραπόλει. Ἀσπάσασθε ἀλλήλους ἐν φιλήματι ἀγάπης. Ὁ δὲ Θεός, ὁ ἀνοίγων καὶ οὐδεὶς κλείσει, ποιήσαι ὑμᾶς στύλους ἐν τῷ ναῷ αὐτοῦ, καὶ γράψαι ἐφ' ὑμᾶς τὸ ὄνομα αὐτοῦ καὶ τὸ ὄνομα τῆς πόλεως αὐτοῦ, τῆς καινῆς Ἰερουσαλήμ· αὐτῷ ἡ δόξα εἰς τοὺς αἰῶνας τῶν αἰώνων· ἀμήν. Ἡ χάρις τοῦ Κυρίου μετὰ τοῦ πνεύματος ὑμῶν.⟧
 
-> ⟦You then, brothers and sisters, hold fast what you have, so that no one takes your crown. I hope to come to you soon, and we will speak mouth to mouth. Greet one another with a kiss of love. And may God, who opens and no one shuts, make you pillars in his temple, and write on you his name and the name of his city, the new Jerusalem; to him be the glory for ever and ever. Amen. The grace of the Lord be with your spirit.⟧
+> ⟦You then, brothers and sisters, hold fast what you have, so that no one takes your crown. I hope to come to you soon, and we will speak mouth to mouth. The brothers and sisters in Hierapolis greet you. Greet one another with a kiss of love. And may God, who opens and no one shuts, make you pillars in his temple, and write on you his name and the name of his city, the new Jerusalem; to him be the glory for ever and ever. Amen. The grace of the Lord be with your spirit.⟧
 
 How each piece is filled:
 - *κρατεῖτε ὃ ἔχετε, ἵνα μηδεὶς λάβῃ τὸν στέφανον ὑμῶν*: T5 on κράτει ὃ ἔχεις, ἵνα μηδεὶς λάβῃ τὸν στέφανόν σου (3:11), turned to the plural of the address, as 2 Pet 3:17 and 1 John 5:21 close on the charge to keep.
 - *Ἐλπίζω δὲ ταχέως ἐλθεῖν πρὸς ὑμᾶς, καὶ στόμα πρὸς στόμα λαλήσομεν*: T6 on Ἔρχομαι ταχύ (3:11), in the words of 2 John 12 and 3 John 14.
+- *Ἀσπάζονται ὑμᾶς οἱ ἀδελφοὶ οἱ ἐν Ἱεραπόλει* (added in v0.2, 12 December 2026): the one piece of the frame that the transform does not give. T7 takes the sender's place from the church's letter, as Pergamum's throne of Satan becomes Babylon (1 Pet 5:13). Philadelphia's letter names no such place; its synagogue of Satan (3:9) is no seat, and its city is the new Jerusalem that comes down. So the place comes from outside the transform, from the one city the tradition gives Philip. Polycrates of Ephesus, writing to Victor, says that Philip of the twelve sleeps in Hierapolis with two daughters who grew old as virgins (Eusebius, *HE* III.31.3; *The Unfinished Original*, n. 16). The grave places Philip there at the end, and the letter is set where the tradition ends him. The form is the greeting from the sender's side before the kiss, as at 1 Pet 5:13–14, with the greeters named as the addressees are, brothers and sisters (T2); Heb 13:24 has the same form, Ἀσπάζονται ὑμᾶς οἱ ἀπὸ τῆς Ἰταλίας. Col 4:13 is the only verse of the New Testament that names Hierapolis: in Colossians' closing greetings, Epaphras, whom the letter calls σύνδουλος (Col 1:7), labours for those in Laodicea and in Hierapolis. σύνδουλος is Revelation's word for the fellow slave (Rev 6:11; 19:10; 22:9), and Laodicea is the seventh church. That is a relation and not a direction. The Philip of Hierapolis is the apostle in Polycrates; Acts 21:9 gives the evangelist Philip four virgin daughters who prophesy. The two Philips were confused early, in the witnesses themselves, and the frame does not settle which Philip this is.
 - *Ἀσπάσασθε ἀλλήλους ἐν φιλήματι ἀγάπης*: 1 Pet 5:14. Philadelphia names no faithful one, so T7 gives no named companion; the greeting is the kiss, which the body itself teaches (the perfect conceive through a kiss).
 - *Ὁ δὲ Θεός, ὁ ἀνοίγων καὶ οὐδεὶς κλείσει, ποιήσαι ὑμᾶς στύλους… τῆς καινῆς Ἰερουσαλήμ*: T4 on the promise ποιήσω αὐτὸν στῦλον… καὶ γράψω ἐπ' αὐτὸν… (3:12), as a benediction in the form of Heb 13:20–21, its subject carrying the speaker's title from 3:7.
 - *αὐτῷ ἡ δόξα εἰς τοὺς αἰῶνας τῶν αἰώνων· ἀμήν*: Heb 13:21.
@@ -96,7 +97,7 @@ The transmitted colophon is kept as transmitted: ⲡⲉⲩⲁⲅⲅⲉⲗⲓⲟ�
 
 ## 5. What is attested and what is not
 
-Attested: the Coptic body (NHC II,3, seat `nag-hammadi`, Konvicka's transcription, GPL-2.0 on the transcription layer); the six eastern letters and Revelation's seven, at their seats. Reconstructed: everything inside ⟦ ⟧. No Greek witness of Philip survives. The frame is a speculative reconstruction from the operations of §2, and is marked wherever it appears.
+Attested: the Coptic body (NHC II,3, seat `nag-hammadi`, Konvicka's transcription, GPL-2.0 on the transcription layer); the six eastern letters and Revelation's seven, at their seats. Reconstructed: everything inside ⟦ ⟧. Every piece of the frame is given by an operation of §2 except the greeting from Hierapolis, whose place comes from Polycrates (§4.2). No Greek witness of Philip survives. The frame is a speculative reconstruction from the operations of §2, and is marked wherever it appears.
 
 ## 6. Next
 

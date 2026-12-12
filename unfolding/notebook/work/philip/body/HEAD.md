@@ -1,14 +1,33 @@
-# The Letter of Philip: the Greek, reconstructed, with facing English (working file v0.1)
+# The Letter of Philip: the Greek, reconstructed, with facing English (working file v0.2)
 
-*A speculative reconstruction, marked as such throughout. TACHYON (Claude Opus 5.5) at the direction of Lee Sharks, 10 December 2026. Working file; not a deposit. Built from `body/` by `make_philip_greek.py`; the frame is PHILIP-FRAME-v0.1 §4.*
+*A speculative reconstruction, marked as such throughout. TACHYON (Claude Opus 5.5) at the direction of Lee Sharks, 10 December 2026. Working file; not a deposit. Built from `body/` by `make_philip_greek.py`; the frame is PHILIP-FRAME-v0.1 §4. Version 0.2, 12 December 2026: the critical edition (§0.1). The file keeps its v0.1 name so that its links hold.*
 
-Lee Sharks, 2026-12-10 20:37: "we should prepare the greek edition of philip, with reconstructed epistolary framing… this is explicitly presented as a speculative reconstruction, marked." 20:39: "we fill in all the missing pieces according to the logic it is a revelation transform on the eastern front." 21:25: "the frame stands - lets start the body".
+Lee Sharks, 2026-12-10 20:37: "we should prepare the greek edition of philip, with reconstructed epistolary framing… this is explicitly presented as a speculative reconstruction, marked." 20:39: "we fill in all the missing pieces according to the logic it is a revelation transform on the eastern front." 21:25: "the frame stands - lets start the body". 2026-12-12 02:10, on the critical edition: "yes, all of that, esp the critical edition reasoning while its still available. you are the one who knows".
 
 ## 0. What is reconstructed
 
 The Letter of Philip is the eastern letter that answers Philadelphia (Rev 3:7–13), on the working supposition of the custody notebook (§5.19u) and *The Unfinished Original* (§5). Its body survives in one witness, the Coptic of NHC II,3, which calls itself *the gospel according to Philip* (about 350). No Greek copy survives.
 
 This file sets the body in Greek, unit by unit, from the Coptic. It fills the gaps of the Coptic by the logic of the frame, the Revelation transform on the eastern front, and sets a facing English from the Greek. It makes no claim about the language in which the body was first written. "Composed from the Coptic" names an operation, not a history, as for the Greek Thomas (#1835, §0).
+
+## 0.1 The critical edition (v0.2)
+
+The custody notebook (§5.19es) records that the critical edition of Philip owes a visible line between witnessed and authored Greek. Version 0.2 draws that line in the Greek of every unit, in four layers:
+
+1. **Witnessed.** The Greek words the Coptic itself carries, its own loanwords and the particles it uses as Greek, are printed in **bold**. These are the only Greek words the manuscript has. They are found by matching each unit's Greek against the Coptic's letters, read as Greek letters, and checked by eye. Native Coptic words that only look like Greek are set aside in the build (`layers_v02.py`). The match can miss a loanword the Coptic spells far from its Greek, so the bold layer is a floor and not a ceiling.
+2. **Read.** Plain Greek is composed from the Coptic as it stands: one Coptic word, one Greek word (rule 2), given by its sense in the unit.
+3. **Chosen.** Where the Coptic word admits more than one Greek word, the Greek takes the transform source's word (rule R), and the word is marked ᴿ. §3.1 gives each choice, the words it was chosen among, and the source that settles it.
+4. **Authored.** Received restorations stand in [ ]; fills, and the frame, stand in ⟦ ⟧. Every fill names its tier, and is set against the seat's letter count in its note.
+
+Each unit closes on a count of its Greek words by layer. The totals are in §4.
+
+The reasoning behind each choice and each fill is in the notes, where it was made. Version 0.2 completes it where it was missing: every rule-R choice was checked against the stated order of sources (§3.1), and the fills of units 58, 68, 71, 77 and 80, which the notes had given by sense without their letters, are set against the seat's count. That work made thirteen corrections in place, each recorded at its unit:
+- ⲕⲓⲙ is σαλεύω (35);
+- ϩⲓⲉⲓⲃ is ἀμνός (20);
+- in unit 68, a surplus subject is dropped, and two fills are changed to fit the surviving ⲛ̄ and a three-letter gap;
+- in unit 71, a subject marker read as an agent is corrected, and ἵνα moves out of the fill;
+- in unit 77, words the Coptic witnesses move out of three fills (τις; αὐτό; ἐάν and τις), one fill becomes a received restoration, and a verb with no room in its gap is dropped;
+- in unit 80, one fill now follows the unit's own verb.
 
 ## 1. Sources and their terms
 
@@ -34,19 +53,65 @@ The Coptic is printed from the seat's Unicode layer with the lines run together.
 2. **One Coptic word, one Greek word,** held throughout. Each exception is stated at its unit: ϫⲡⲟ is γεννάω, "beget", and κτάομαι, "acquire", with the reflexive dative (ϫⲡⲟ ⲛⲁ⸗) or with goods for its object (21, 52, 92); ⲥϩⲓⲙⲉ is θῆλυς of a form and γυνή of a woman (46); ⲧⲁⲙⲓⲟ and ⲉⲓⲣⲉ both take ποιέω (1, 24); ϩⲱⲃ, the most general noun, is rendered by sense (16); ⲙⲟⲟⲛⲉ is ποιμαίνω where it is transitive, "shepherd", and νέμομαι where it is intransitive, "graze" (10, 29).
 3. **The Coptic's wording governs over parallels.** A parallel is named as a check, never used as a source (Greek Thomas, rule 6).
 4. **A Coptic asyndetic chain of narrative verbs takes καί** (Greek Thomas, rule 7).
-5. **Rule R, the transform source's word.** Where a Coptic word admits more than one Greek word, the Greek takes the word of the transform source, and the note says so. The order is Philadelphia first, then the eastern letters, then Revelation. Examples: ἀγοράζω for ⲧⲟⲟⲩⲥⲉ (5); ἱμάτιον for ϩⲃ̄ⲥⲱ (17); ἀρνίον for ϩⲓⲉⲓⲃ (20); λατρεύω for ϣⲙ̄ϣⲉ (24). This is a choice among the Greek words the Coptic admits, and it changes no Coptic.
+5. **Rule R, the transform source's word.** Where a Coptic word admits more than one Greek word, the Greek takes the word of the transform source, and the note says so. The order is Philadelphia first, then the eastern letters (James, 1–2 Peter, Jude, the letters of John, Hebrews, Barnabas), then Revelation, its seven letters before the rest of the book. A source settles the choice when it uses one of the admissible words in the unit's sense; where it uses more than one in that sense, the choice passes to the next source. The last two sentences are stated in v0.2, and the audit in §3.1 applies them. Examples: ἀγοράζω for ⲧⲟⲟⲩⲥⲉ (5); ἱμάτιον for ϩⲃ̄ⲥⲱ (17); ἀμνός for ϩⲓⲉⲓⲃ (20); λατρεύω for ϣⲙ̄ϣⲉ (24). This is a choice among the Greek words the Coptic admits, and it changes no Coptic. The word chosen is marked ᴿ in the Greek.
 6. **Fills.** Every gap the transcription leaves open is filled, in ⟦ ⟧, from the first tier that settles it:
    - **F1**, the unit's own structure: its parallel members, and the grammar of the letters that survive;
    - **F2**, Philip's own usage elsewhere;
    - **F3**, the transform source: Philadelphia, then the eastern letters, then Revelation.
 
-   Each fill names its tier and the letters it fills. Letter counts in the seat's dots are approximate. No fill has been checked against the plates (the Claremont images are the control route, recorded at the seat, not yet used).
+   Each fill names its tier and the letters it fills. Where the count and the fill disagree, the note says so. Letter counts in the seat's dots are approximate. No fill has been checked against the plates (the Claremont images are the control route, recorded at the seat, not yet used).
 7. **Received restorations** stand as the conventional layer, in [ ], where they supply a word the surviving letters do not fix. A restoration that only completes a word whose identity the surviving letters fix is not marked in the Greek; the Coptic shows it.
 8. **Relations.** A note marked "Relation" records where a unit touches Philadelphia, the eastern letters or Revelation. A relation is not a direction (ruling of 2026-12-09, 12:12).
 
 **Sigla in the Greek and English:**
+- **bold**: a Greek word the Coptic itself carries (§0.1);
 - plain: composed from the Coptic as it stands;
+- ᴿ after a word: chosen by rule R (§3.1);
 - [ ]: a restoration received in the transcription;
 - ⟦ ⟧: supplied in this edition, either the frame or a fill, and speculative.
 
 **The English** is translated from the Greek, not from the Coptic, and borrows no printed translation's wording.
+
+### 3.1 Rule R, audited
+
+Each choice the notes make by rule R was checked against the order of sources in rule 5. The Greek of the New Testament sources was counted by lemma in Nestle 1904 (MACULA), and Barnabas was read in its seat. For each choice the table gives the Greek words the Coptic admits in the unit's sense and the first source that settles among them. Where a source uses more than one admissible word, the table names them. A note that cites Revelation for a word the eastern letters settle keeps the citation as a relation.
+
+Two choices did not follow the order. ϩⲓⲉⲓⲃ was ἀρνίον, Revelation's word, where 1 Peter and Barnabas give ἀμνός. ⲕⲓⲙ was κινέω, Revelation's word, where Hebrews gives σαλεύω. Both are corrected in place (units 20, 35). The audit covers the choices the notes name as rule R. Choices made by sense alone, under rule 1, were not audited in this pass.
+
+| Coptic | Taken | Other words admitted | Settled by | Witness | Units |
+|---|---|---|---|---|---|
+| ⲧⲟⲟⲩⲥⲉ, buy | ἀγοράζω | ὠνέομαι | eastern letters | 2 Pet 2:1 | 5 |
+| ϩⲃ̄ⲥⲱ, garment | ἱμάτιον | ἐσθής, στολή | Revelation's letters; the eastern letters use two (ἐσθής Jas 2:2, ἱμάτια 5:2) | Rev 3:4–5, 18 | 17 and on |
+| ϩⲓⲉⲓⲃ, lamb | ἀμνός (v0.2) | ἀρνίον | eastern letters | 1 Pet 1:19; Barn. 5.2 | 20 |
+| ϣⲙ̄ϣⲉ, serve | λατρεύω | δουλεύω | eastern letters | Heb 9:14; 12:28 | 24 |
+| ⲙⲁⲥⲉ, calf | μόσχος | none; δάμαλις is the heifer | eastern letters | Heb 9:12, 19 | 29 |
+| ⲙⲟⲟⲛⲉ, shepherd | ποιμαίνω | none; βόσκω is ⲥⲟⲉⲓϣ's | eastern letters | 1 Pet 5:2; Jude 12 | 29 |
+| ϩⲟϥ, serpent | ὄφις | none; δράκων is another word | eastern letters | Barn. 12.5–7 | 30 |
+| ⲡϣⲟⲣⲡ, ⲡϩⲁⲉ, ⲧⲙⲏⲧⲉ | πρῶτος, ἔσχατος, ἐν μέσῳ | ἀρχή, τέλος | Revelation's letters | Rev 1:17; 2:8; 2:1 | 33 |
+| ϣⲓ, measure | μετρέω | none | Revelation | Rev 11:1; 21:15–17 | 33 |
+| ⲕⲓⲙ, move | σαλεύω (v0.2) | κινέω | eastern letters | Heb 12:26–27 | 35 |
+| ϣⲱⲱⲧ, slaughter | σφάζω | none; θύω is to sacrifice | eastern letters | 1 John 3:12; Barn. 8.1 | 36 |
+| ⲟⲩⲱϭⲡ, break | συντρίβω | κατάγνυμι | eastern letters | Barn. 6.2; 11.4 | 37 |
+| ⲃⲁϭⲏⲉⲓⲛ, glass | ὑάλινος | none; the construction wants the adjective | Revelation | Rev 4:6; 15:2 | 37 |
+| ϩⲓⲥⲉ, toil | κοπιάω | μοχθέω | Revelation's letters | Rev 2:2–3 | 38 |
+| ϭⲱ, remain | μένω | διαμένω | eastern letters | 1 John 2:10 | 41 |
+| ⲙⲟⲩⲛ ⲉⲃⲟⲗ, endurance | ὑπομονή | μακροθυμία | Philadelphia | Rev 3:10 | 43 |
+| ⲁⲙⲁϩⲧⲉ, seize | κρατέω | κατέχω | Philadelphia | Rev 3:11 | 46 |
+| ϫⲡⲟ ⲛ̄ⲕⲉⲥⲟⲡ, beget again | ἀναγεννάω | none | eastern letters | 1 Pet 1:3, 23 | 52 |
+| ϣⲧⲁⲙ, shut; ⲣⲟ, door | κλείω; θύρα | none | Philadelphia | Rev 3:7–8 | 54 |
+| ⲧⲁⲕⲟ, destruction | ἀπώλεια | φθορά | Revelation; the eastern letters use both (2 Pet 2:12; 3:7) | Rev 17:8, 11 | 54 |
+| ⲉⲓⲁⲗ, mirror | ἔσοπτρον | κάτοπτρον | eastern letters | Jas 1:23 | 60 |
+| ⲟⲩⲱⲛ, open | ἀνοίγω | none | Philadelphia | Rev 3:7–8 | 61 |
+| ⲥⲉϩ- ⲉⲣⲁⲧ⸗, set upright | ἀνορθόω | ὀρθόω | eastern letters | Heb 12:12 | 63, 67 |
+| ϩⲁⲓ, husband | ἀνήρ | none | eastern letters | 1 Pet 3:1, 7 | 63 |
+| ϭⲱⲗⲡ ⲉⲃⲟⲗ, reveal | ἀποκαλύπτω | none; φανερόω is ⲟⲩⲱⲛϩ ⲉⲃⲟⲗ's | eastern letters | 1 Pet 1:5; 5:1 | 65, 66 |
+| ⲥⲗⲟⲟⲧⲉ, stumbling | σκάνδαλον | πρόσκομμα | Revelation's letters; the eastern letters use both (1 Pet 2:8) | Rev 2:14 | 67 |
+| ϣⲏⲛ, tree | ξύλον | δένδρον | Revelation's letters; the eastern letters use both (Barn. 11.6, 11.10; Jude 12) | Rev 2:7 | 68 and on |
+| ⲟⲩⲱϣⲧ, worship | προσκυνέω | none; σέβομαι is the Coptic's own ⲥⲉⲃⲉⲥⲑⲉ | Philadelphia | Rev 3:9 | 68 |
+| ϫⲱⲕ ⲉⲃⲟⲗ, fulfil | πληρόω | τελέω, τελειόω | Revelation's letters; the eastern letters use all three (Jas 2:8, 22, 23) | Rev 3:2 | 71, 83, 96 |
+| ⲕⲱⲱⲥ, corpse | πτῶμα | none in the singular; κῶλα (Heb 3:17) is a plural idiom | Revelation | Rev 11:8–9 | 74 |
+| ⲁⲧⲧⲁⲕⲟ, imperishable | ἄφθαρτος | none | eastern letters | 1 Pet 1:4, 23 | 78 |
+| ⲙⲟⲩϩ, be full | γέμω | μεστός, πλήρης | Revelation; the eastern letters use all three (Barn. 11.11; Jas 3:8, 17; Barn. 16.7) | Rev 5:8; 17:4 | 79 |
+| ⲡⲱϩⲧ ⲉⲃⲟⲗ, pour out | ἐκχέω | none | eastern letters | Jude 11 | 85 |
+| ⲙⲓⲥⲉ, bear | τίκτω | none; γεννάω is ϫⲡⲟ's (rule 2) | eastern letters | Jas 1:15; Heb 6:7 | 87 |
+| ⲡⲱϩ, ripen | ἀκμάζω | πεπαίνω | Revelation | Rev 14:18 | 90 |
