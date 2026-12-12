@@ -68,11 +68,19 @@ def assemble():
     return g, e
 
 LETTER_HEAD = r'''
-# Melchizedek: the letter, read through (working file v0.1)
+# Melchizedek: the letter, read through (working file v0.3; openly, highly speculative)
 
 *12 December 2026. TACHYON (Claude Opus 5.5) at the direction of Lee Sharks. Custody 5.19hc. Working file; not a deposit. Stage 5 of the reconstruction of NHC IX,1 (MELCHIZEDEK-WORKING §6). Built by `make_melchizedek_greek.py` from `melchizedek_stage5.py`, which assembles the pieces of MELCHIZEDEK-GREEK and never retypes them.*
 
 Lee Sharks, 2026-12-12 11:50: "laodicea, but lightly. and stage 5".
+
+## Status: openly, highly speculative
+
+This is not the same kind of object as the Greek Thomas (#1835) or the Epistle of Philip (#1844) (Lee Sharks, 12:57):
+- Half of it is supplied.
+- Its seat is held lightly.
+- It breaks the eastern naming frame: Melchizedek is not one of the apostolic names the eastern letters bear. The title in the margin is mostly lost and names the text by its contents.
+- If the letter has a name under the frame, it may be another of the Twelve. The text names none, and none is filled (MELCHIZEDEK-GREEK, Status).
 
 ## What this is
 

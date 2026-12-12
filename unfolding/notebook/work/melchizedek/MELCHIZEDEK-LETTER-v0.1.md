@@ -1,8 +1,16 @@
-# Melchizedek: the letter, read through (working file v0.1)
+# Melchizedek: the letter, read through (working file v0.3; openly, highly speculative)
 
 *12 December 2026. TACHYON (Claude Opus 5.5) at the direction of Lee Sharks. Custody 5.19hc. Working file; not a deposit. Stage 5 of the reconstruction of NHC IX,1 (MELCHIZEDEK-WORKING §6). Built by `make_melchizedek_greek.py` from `melchizedek_stage5.py`, which assembles the pieces of MELCHIZEDEK-GREEK and never retypes them.*
 
 Lee Sharks, 2026-12-12 11:50: "laodicea, but lightly. and stage 5".
+
+## Status: openly, highly speculative
+
+This is not the same kind of object as the Greek Thomas (#1835) or the Epistle of Philip (#1844) (Lee Sharks, 12:57):
+- Half of it is supplied.
+- Its seat is held lightly.
+- It breaks the eastern naming frame: Melchizedek is not one of the apostolic names the eastern letters bear. The title in the margin is mostly lost and names the text by its contents.
+- If the letter has a name under the frame, it may be another of the Twelve. The text names none, and none is filled (MELCHIZEDEK-GREEK, Status).
 
 ## What this is
 
@@ -240,3 +248,4 @@ The surviving speaking voices are kept apart from the continuous writer the reco
 
 - v0.1, 12 December 2026: the letter assembled whole at stage 5, with the Laodicean closing (the seat held lightly), the voice repair of A1–A2, and the map of voices.
 - v0.2, 12 December 2026: at DeepSeek's and ChatGPT's reports (MELCHIZEDEK-GREEK §12). Each paragraph now carries its own count of layers. The voice map separates the voices on the letters from those the fills make. The genre, the cart and the horse of the closing, and what the fills are, are stated at the head.
+- v0.3, 12 December 2026: the status, at Lee Sharks's word of 12:57. The letter is openly highly speculative, not the same kind of object as the Greek Thomas or Philip; it breaks the eastern naming frame; its name under the frame is left open.

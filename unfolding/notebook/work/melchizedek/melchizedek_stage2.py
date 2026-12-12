@@ -301,7 +301,7 @@ Two more relations of Zechariah: Matthew's "from the blood of righteous Abel to 
   - **A Coptic fit of the fills.** Proposed Coptic wording for each fill, fitted line by line to the space, keeping the edge letters that stand and accounting for the open constraints of §12.3. This is the physical test the size table only approximates (ChatGPT).
   - **A seat-neutral recomposition of the fills.** The long fills recomposed under a seat-neutral order and compared afterwards with Laodicea's and Thyatira's letters. This finishes DeepSeek's test, which §12.2 has run only on the choices made on the letters.
   - **An edition file in Philip's manner.**
-  - **A deposit**, only on Lee Sharks's word, with byline and venue asked first. The readers agree that 42% of the text is fills, and that the circle is real. Both are named in the files, but they bear on a deposit more than on a working file.
+  - **A deposit**, only on Lee Sharks's word, with byline and venue asked first, and presented under the status at the head of this file, not as the kind of object #1835 and #1844 are. The readers agree that 42% of the text is fills, and that the circle is real. Both are named in the files, but they bear on a deposit more than on a working file.
 
 ## Versions
 
@@ -325,4 +325,5 @@ Two more relations of Zechariah: Matthew's "from the blood of righteous Abel to 
   - §8.6 gives the genre (Revelation's own form) and §8.7 what the fills are.
   - §10 puts the surviving two-witness features first and keeps the supplied identification apart.
   - The open letter constraints are in §12.3. MELCHIZEDEK-LETTER v0.2 has a layer count for each paragraph and a voice map with its provenance.
+- v0.7, 12 December 2026: the status, at Lee Sharks's word of 12:57. The reconstruction is openly highly speculative, a different kind of object from the Greek Thomas and Philip. It breaks the eastern naming frame. The title is mostly lost and names the text by its contents. A name from the Twelve is raised and left open, since the text names no apostle.
 '''

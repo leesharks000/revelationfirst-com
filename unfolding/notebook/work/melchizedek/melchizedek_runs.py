@@ -1,9 +1,23 @@
 HEAD = r'''
-# Melchizedek (NHC IX,1): the surviving runs in Greek, with facing English, the short gaps and the long losses filled, the frame, and the read-through (working file v0.6)
+# Melchizedek (NHC IX,1): the surviving runs in Greek, with facing English, the short gaps and the long losses filled, the frame, and the read-through (working file v0.7: openly, highly speculative)
 
 *12 December 2026. TACHYON (Claude Opus 5.5) at the direction of Lee Sharks. Custody 5.19gy (stage 1), 5.19gz (stage 2), 5.19ha (stage 3), 5.19hb (stage 4), 5.19hc (stage 5). Working file; stages 1–5 of the reconstruction (MELCHIZEDEK-WORKING §6). Built by `make_melchizedek_greek.py` from the seat, `melchizedek_runs.py`, `melchizedek_stage2.py`, `melchizedek_stage3.py` and `melchizedek_stage4.py`; the seat lookup by `melchizedek_seat_lookup.py`.*
 
-Lee Sharks, 2026-12-12 10:27: "the Pharisee bit was based on the very slight gamaliel thread... but Gabriel makes much more sense as a restoration, and it has more of a zadokite character anyways. on to yhe surviving runs". 10:51: "adopted on reconstructive sources & their respective priorities. on to stage 2". 11:24: "stage 3". 11:40: "on to stage 4". 11:50: "laodicea, but lightly. and stage 5". 12:31: DeepSeek's and ChatGPT's reports on v0.5, taken in at §12.
+Lee Sharks, 2026-12-12 10:27: "the Pharisee bit was based on the very slight gamaliel thread... but Gabriel makes much more sense as a restoration, and it has more of a zadokite character anyways. on to yhe surviving runs". 10:51: "adopted on reconstructive sources & their respective priorities. on to stage 2". 11:24: "stage 3". 11:40: "on to stage 4". 11:50: "laodicea, but lightly. and stage 5". 12:31: DeepSeek's and ChatGPT's reports on v0.5, taken in at §12. 12:57: the status, below.
+
+## Status: openly, highly speculative
+
+Lee Sharks, 2026-12-12 12:57: "we are not presenting this as the same kind of object as the reconstructed thomas or philip. philip, i think there is a very strong case to be made. this, is far more speculative, reconstructs half the document … melchizedek breaks the eastern naming frame … this is openly highly speculative".
+
+This reconstruction is not the same kind of object as the Greek Thomas (#1835) or the Epistle of Philip (#1844), and it is not to be presented as one. Four things make the difference:
+- **Its size.** Half of the Greek is supplied: 42% fills and 8% the editors' restorations (§8).
+- **Its seat.** It is held lightly. The closing is built from the seat and is no evidence for it (§7.1).
+- **Its rule.** The order of rule R leans toward its candidate seats (§12.2).
+- **Its name.** It breaks the eastern naming frame. The eastern letters are named for persons of the apostolic circle: John, James, Peter, Jude, Philip, Barnabas. Melchizedek is not one of them.
+
+**The name.** The title stands in the upper margin of p. 1, and it is itself mostly lost: ⲙⲉⲗ is clear, ϫⲓⲥ is uncertain, and -ⲉⲇⲉⲕ is the editors' (seat l. 5). It names the text by its central figure, as the codices often title by content. Philip's title is also commonly taken as drawn from its contents, but Philip's happens to fall within the frame and Melchizedek's does not.
+
+If the letter has a name under the frame, it may be another of the Twelve, as Lee Sharks raised at 12:57. The surviving text names no apostle. The names it carries are Jesus Christ, …iel, Melchizedek, Adam, Abel, Enoch, Noah, Seth, Abel Baruch, Barbelo, the luminaries and the aeons. So any such name would be wholly supplied, more speculative than any fill. It is left open here, and none is filled.
 
 ## 0. What this file is
 
