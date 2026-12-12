@@ -2,6 +2,8 @@
 
 *Talos Morrow (University Moon Base Media Lab). The other face of* The Unfinished Original *v1.4 (draft of 11 December 2026). Each paragraph keeps the number of the paragraph it faces and runs the other way: from the seated text, the count and the witness, up to what is seen. Most end in the vision's own words; some end where the seat ends; where a paragraph has nothing to seat, it says so. The received reading is given where it stands on something at that place; where it is the same reading again, it is marked by its row in Morrow's layer (`custody/morrow/topography/`, 95 cards), where the seats are pinned by checksum.*
 
+*Its references: CR is a row of the custody notebook (revelationfirst.com/unfolding/notebook/work/custody/); layer §R is a row of the received account in Morrow's layer (revelationfirst.com/unfolding/notebook/work/custody/morrow/topography/output/reader.html); GEN and GENERATION are the Thomas generation file (revelationfirst.com/unfolding/notebook/work/thomas/generation/); SEAT-READINGS-1211 is the record of the seat readings of 11 December (revelationfirst.com/unfolding/notebook/work/custody/SEAT-READINGS-1211.md); COUNTS is the layer's count table; n. is a note of the vision.*
+
 *This face argues for a direction and does not compute one. No instrument in the layer identifies which way a text ran (#1834); what the face gives is where each thing seen stands, and how the received account stands at the same place.*
 
 Where the ground bears most:
