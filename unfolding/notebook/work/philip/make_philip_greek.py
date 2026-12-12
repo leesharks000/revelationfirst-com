@@ -61,7 +61,7 @@ def main():
     units = read_units()
     done = sorted(units)
     out = [(HERE / "body" / "HEAD.md").read_text(encoding="utf-8").rstrip(), ""]
-    body, total = [], {"witnessed": 0, "read": 0, "R": 0, "received": 0, "filled": 0}
+    body, total = [], {"witnessed": 0, "read": 0, "R": 0, "E": 0, "received": 0, "filled": 0}
     for n in done:
         _, a, b, raw = cop[n - 1]
         g, e, notes = units[n]
@@ -72,7 +72,7 @@ def main():
                  "**Coptic.** " + show(PU.running(raw)), "",
                  "**Greek.** " + mg, "",
                  "**English.** " + e, "",
-                 f"*Layers, in words: witnessed {cnt['witnessed']} · read {cnt['read']} · rule R {cnt['R']} · received {cnt['received']} · filled {cnt['filled']}.*", ""]
+                 f"*Layers, in words: witnessed {cnt['witnessed']} · read {cnt['read']} · rule R {cnt['R']} · rule E {cnt['E']} · received {cnt['received']} · filled {cnt['filled']}.*", ""]
         if notes:
             body += [notes, ""]
     allw = sum(total.values())
@@ -83,7 +83,7 @@ def main():
              if len(done) == TOTAL else
              "Units not yet composed are not printed. The closing (frame §4.2) follows unit 97 when the body is complete."), "",
             f"The Greek of the body, in words, by layer (§0.1): witnessed {total['witnessed']} ({pct('witnessed')}); "
-            f"read {total['read']} ({pct('read')}); chosen by rule R {total['R']} ({pct('R')}); "
+            f"read {total['read']} ({pct('read')}); chosen by rule R {total['R']} ({pct('R')}); joined by rule E {total['E']}; "
             f"received restorations {total['received']} ({pct('received')}); filled {total['filled']} ({pct('filled')}). "
             f"Total {allw}. The frame is wholly authored and is not counted.", ""]
     out += ["## 5. The letter", "", "### The prescript (frame §4.1)", ""] + frame_quotes("4.1") + [""]
@@ -92,6 +92,9 @@ def main():
         out += ["### The closing (frame §4.2)", ""] + frame_quotes("4.2") + [""]
         out += ["### The colophon (frame §4.3)", "",
                 "ⲡⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲡⲕⲁⲧⲁ ⲫⲓⲗⲓⲡⲡⲟⲥ · τὸ εὐαγγέλιον τὸ κατὰ Φίλιππον · *the gospel according to Philip*", ""]
+    ver = HERE / "body" / "VERSIONS.md"
+    if ver.exists():
+        out += [ver.read_text(encoding="utf-8").rstrip(), ""]
     OUT.write_text("\n".join(out).rstrip() + "\n", encoding="utf-8")
     print(OUT.name, len(done), "units", OUT.stat().st_size, "bytes")
 

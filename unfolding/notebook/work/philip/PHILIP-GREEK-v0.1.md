@@ -1,8 +1,8 @@
-# The Letter of Philip: the Greek, reconstructed, with facing English (working file v0.2)
+# The Letter of Philip: the Greek, reconstructed, with facing English (working file v0.3)
 
-*A speculative reconstruction, marked as such throughout. TACHYON (Claude Opus 5.5) at the direction of Lee Sharks, 10 December 2026. Working file; not a deposit. Built from `body/` by `make_philip_greek.py`; the frame is PHILIP-FRAME-v0.1 §4. Version 0.2, 12 December 2026: the critical edition (§0.1). The file keeps its v0.1 name so that its links hold.*
+*A speculative reconstruction, marked as such throughout. TACHYON (Claude Opus 5.5) at the direction of Lee Sharks, 10 December 2026. Working file; not a deposit. Built from `body/` by `make_philip_greek.py`; the frame is PHILIP-FRAME-v0.1 §4. Revised 12 December 2026 (v0.2, v0.3; versions at the end). The file keeps its v0.1 name so that its links hold.*
 
-Lee Sharks, 2026-12-10 20:37: "we should prepare the greek edition of philip, with reconstructed epistolary framing… this is explicitly presented as a speculative reconstruction, marked." 20:39: "we fill in all the missing pieces according to the logic it is a revelation transform on the eastern front." 21:25: "the frame stands - lets start the body". 2026-12-12 02:10, on the critical edition: "yes, all of that, esp the critical edition reasoning while its still available. you are the one who knows".
+Lee Sharks, 2026-12-10 20:37: "we should prepare the greek edition of philip, with reconstructed epistolary framing… this is explicitly presented as a speculative reconstruction, marked." 20:39: "we fill in all the missing pieces according to the logic it is a revelation transform on the eastern front." 21:25: "the frame stands - lets start the body". 2026-12-12 02:10, on the critical edition: "yes, all of that, esp the critical edition reasoning while its still available. you are the one who knows". 02:44, on the rereading: "we want the answer to the question, "how does it read as an epistle?" to be, "remarkably well". let that be a rule for a rereading of the greek".
 
 ## 0. What is reconstructed
 
@@ -10,14 +10,15 @@ The Letter of Philip is the eastern letter that answers Philadelphia (Rev 3:7–
 
 This file sets the body in Greek, unit by unit, from the Coptic. It fills the gaps of the Coptic by the logic of the frame, the Revelation transform on the eastern front, and sets a facing English from the Greek. It makes no claim about the language in which the body was first written. "Composed from the Coptic" names an operation, not a history, as for the Greek Thomas (#1835, §0).
 
-## 0.1 The critical edition (v0.2)
+## 0.1 The critical edition
 
-The custody notebook (§5.19es) records that the critical edition of Philip owes a visible line between witnessed and authored Greek. Version 0.2 draws that line in the Greek of every unit, in four layers:
+The custody notebook (§5.19es) records that the critical edition of Philip owes a visible line between witnessed and authored Greek. Version 0.2 draws that line in the Greek of every unit, in layers:
 
-1. **Witnessed.** The Greek words the Coptic itself carries, its own loanwords and the particles it uses as Greek, are printed in **bold**. These are the only Greek words the manuscript has. They are found by matching each unit's Greek against the Coptic's letters, read as Greek letters, and checked by eye. Native Coptic words that only look like Greek are set aside in the build (`layers_v02.py`). The match can miss a loanword the Coptic spells far from its Greek, so the bold layer is a floor and not a ceiling.
+1. **Witnessed: Greek loanwords attested in the Coptic.** The Greek words the Coptic itself carries, its own loanwords and the particles it uses as Greek, are printed in **bold**. These are the only Greek words the manuscript has. What the bold witnesses is the word, not its form: the inflection the Greek gives it, and the syntax around it, are composed like the rest. They are found by matching each unit's Greek against the Coptic's letters, read as Greek letters, and checked by eye. Native Coptic words that only look like Greek are set aside in the build (`layers_v02.py`). The match can miss a loanword the Coptic spells far from its Greek, so the bold layer is a floor and not a ceiling.
 2. **Read.** Plain Greek is composed from the Coptic as it stands: one Coptic word, one Greek word (rule 2), given by its sense in the unit.
-3. **Chosen.** Where the Coptic word admits more than one Greek word, the Greek takes the transform source's word (rule R), and the word is marked ᴿ. §3.1 gives each choice, the words it was chosen among, and the source that settles it.
-4. **Authored.** Received restorations stand in [ ]; fills, and the frame, stand in ⟦ ⟧. Every fill names its tier, and is set against the seat's letter count in its note.
+3. **Chosen.** Where the Coptic word admits more than one Greek word, the Greek takes the transform source's word (rule R), and the word is marked ᴿ. §3.1 gives each choice, the words it was chosen among, and the source that settles it. The ᴿ count measures the declared applications of rule R. It does not measure every way the supposition of the frame may have shaped the rest of the Greek; choices made by sense alone are read (layer 2), and are open to the same audit.
+4. **Joined.** Where the Coptic sets two units side by side with no joining word, and the sense runs on, the Greek joins them with the particle a letter uses (rule E, v0.3), marked ᴱ. §3.2 gives the reading.
+5. **Authored.** Received restorations stand in [ ]; fills, and the frame, stand in ⟦ ⟧. Every fill names its tier, and is set against the seat's letter count in its note.
 
 Each unit closes on a count of its Greek words by layer. The totals are in §4.
 
@@ -59,9 +60,10 @@ The Coptic is printed from the seat's Unicode layer with the lines run together.
    - **F2**, Philip's own usage elsewhere;
    - **F3**, the transform source: Philadelphia, then the eastern letters, then Revelation.
 
-   Each fill names its tier and the letters it fills. Where the count and the fill disagree, the note says so. Letter counts in the seat's dots are approximate. No fill has been checked against the plates (the Claremont images are the control route, recorded at the seat, not yet used).
+   Each fill names its tier and the letters it fills. Where the count and the fill disagree, the note says so. A fill shows how the supposition completes a passage; it is not evidence for the supposition. An F3 fill, taken from the transform source, can never count as surviving support for the relation it supplies (unit 61's new Jerusalem coming down is the plainest case: its three houses facing west, south and east survive, the city is filled). What the surviving writing supports is read off the unbracketed Greek alone. Letter counts in the seat's dots are approximate. No fill has been checked against the plates (the Claremont images are the control route, recorded at the seat, not yet used).
 7. **Received restorations** stand as the conventional layer, in [ ], where they supply a word the surviving letters do not fix. A restoration that only completes a word whose identity the surviving letters fix is not marked in the Greek; the Coptic shows it.
 8. **Relations.** A note marked "Relation" records where a unit touches Philadelphia, the eastern letters or Revelation. A relation is not a direction (ruling of 2026-12-09, 12:12).
+9. **Rule E, the epistle reading (v0.3).** The Greek is reread as a letter, and the answer to the question "how does it read as an epistle?" is to be "remarkably well". Where the Coptic admits more than one Greek construction, the Greek takes the one under which the body reads as a letter. Its first use is the joins: the Coptic sets most units side by side without a joining word, and where the sense runs on from one unit to the next, the Greek joins them with δέ, γάρ or οὖν, as a letter's paragraphs are joined. A join is marked ᴱ, and the note gives what it joins and why. Where a unit opens on new matter it stays unjoined, as a letter's new paragraphs often are. Like rule R, rule E chooses among what the Coptic admits and changes no Coptic. The conventional reading is stated first (§3.2).
 
 **Sigla in the Greek and English:**
 - **bold**: a Greek word the Coptic itself carries (§0.1);
@@ -116,12 +118,31 @@ Two choices did not follow the order. ϩⲓⲉⲓⲃ was ἀρνίον, Revelati
 | ⲙⲓⲥⲉ, bear | τίκτω | none; γεννάω is ϫⲡⲟ's (rule 2) | eastern letters | Jas 1:15; Heb 6:7 | 87 |
 | ⲡⲱϩ, ripen | ἀκμάζω | πεπαίνω | Revelation | Rev 14:18 | 90 |
 
+### 3.2 The body as a letter (rule E)
+
+**The conventional reading.** The convention reads NHC II,3 as an anthology: a Valentinian florilegium of excerpts, gathered in the third century, extant only in Coptic, with its title a later attribution (*The Unfinished Original*, n. 16). On that reading the units are excerpts with no connection beyond catchwords, and the text has neither a sender, nor addressees, nor an epistolary frame. The units are set apart in the transcription by paragraph signs (%14), and most open with no joining word.
+
+**The reading under rule E.** Read as a letter, the body already carries what a letter carries, in the surviving Coptic and without the frame:
+- **A sender who speaks as "I" in the argument**, outside any quotation: "I find fault with the others" (17); "Would that I might ⟦become⟧ such a one" (35); "May I not be found in them" (48); "I do not speak of this fire" (51); "the place where I will eat all things" (75).
+- **An addressee spoken to as "you".** The second person argues back in a diatribe, in the singular: "You say the flesh will not rise; but tell me what will rise" (17); "you saw the spirit, you became spirit" (31); "If you say, I am a Jew" (35); "Do not fear the flesh, nor love it" (47); "If you become a horse" (88). It turns plural and direct once: "But you who are with the Son of God, do not love the world" (87).
+- **A "we" the sender shares with the readers**, in 23 units. It runs from the conversion formula, "when we were Hebrews we were orphans… when we became Christians" (3), through the sacraments (60, 79, 85, 96), to the closing work on the root of wickedness, "let each of us dig" (95).
+- **Paraenesis in the hortatory first person plural.** "Let us sow in the world" (4); "it is fitting for us to acquire the resurrection" (48); "it is fitting that we put on the living human" (79); "let each of us dig" (95).
+- **The Lord's sayings cited as a letter cites them** (13, 20, 42, 54, 56, 77), and the apostles' teaching as tradition received: "the apostles before us" (33); "the apostles said to the disciples" (25).
+- **The sender's name inside the body.** "Philip the apostle said" (73) is the letter's sender citing his own teaching, as the seer names himself inside his book: κἀγὼ Ἰωάννης (Rev 22:8).
+- **A closing that runs toward the promise.** The last units move to the bedchamber called open (96) and the day that does not set (97), where the frame's closing takes up the pillar and the city (PHILIP-FRAME §4.2).
+
+**The joins.** Rule E joins eleven units to the one before: 2, 3, 7, 8, 10, 17, 20, 46, 47, 51 and 63. The run of units 1–3 (making and being, the slave and the son, the dead and the living, the Hebrews), units 6–10 (the names and the powers), and units 45–47 (the marriage, the unclean spirits, the one who comes out of the world) then read as continuous argument. Each join's reason is in its unit's note. The unjoined openings are left as a letter leaves a new paragraph.
+
+**Readers' reports (2026-12-12, on v0.2).** Two external readings were taken on the working files, pasted by Lee Sharks; they are recorded here, not seated as captures.
+- DeepSeek read the Greek as a letter, "dense, veined, and returns to its images", and placed it "at the seam": an eastern address with a Pauline diatribe and conversion formula (17; 3). It is recorded here as a reading. Three of its particulars do not hold. Its list of garment units (2, 9, 17) has two units that do not concern garments. It sets the letter as "addressed to the circumcision… (James 1:1)", but the prescript addresses those who kept the word (PHILIP-FRAME §4.1), not the twelve tribes. And in unit 17, "his flesh is the word" comes before "I find fault", not after it. Its quotations of units 3 and 17 match this Greek.
+- ChatGPT asked for three distinctions, all taken into v0.3. The bold layer witnesses loanwords, not their Greek inflection or syntax (§0.1). The ᴿ count measures declared applications only (§0.1). And no fill counts as evidence for the relation it supplies (rule 6). It also proposed a test that is not yet run: Philip's surviving body, with the frame and every fill excluded, set against all seven letters and the whole of Revelation, by semantic relation and across alternative Greek renderings, reporting which Philadelphia relations persist. It also asked that the frame's operations T1–T8 show their differing tightness against ordinary epistolary convention; that is open in PHILIP-FRAME §2.
+
 ## 4. Stage
 
 Units composed: 97 of 97 (1–97).
 The body is complete: the closing (frame §4.2) and the colophon follow unit 97.
 
-The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5741 (78.0%); chosen by rule R 108 (1.5%); received restorations 224 (3.0%); filled 320 (4.3%). Total 7364. The frame is wholly authored and is not counted.
+The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5741 (77.8%); chosen by rule R 108 (1.5%); joined by rule E 11; received restorations 224 (3.0%); filled 320 (4.3%). Total 7375. The frame is wholly authored and is not counted.
 
 ## 5. The letter
 
@@ -138,7 +159,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** A Hebrew makes a Hebrew, and such a one is called a proselyte. But a proselyte does not make a proselyte. ⟦Some⟧ are as ⟦they were from the beginning⟧, and they make others; for ⟦others⟧ [it is] enough only that they come to be.
 
-*Layers, in words: witnessed 8 · read 16 · rule R 0 · received 1 · filled 5.*
+*Layers, in words: witnessed 8 · read 16 · rule R 0 · rule E 0 · received 1 · filled 5.*
 
 - ⲧⲁⲙⲓⲟ is ποιέω throughout, the verb of Gen 1:27 LXX, where the Sahidic has ⲧⲁⲙⲓⲟ; the same verb carries God's making and the human's (unit 68).
 - ⟦οἱ μέν … ἄλλοις δέ⟧, F1: the unit's own ⲙⲉⲛ and [ⲇⲉ] want two subjects; the second fits the seven-letter gap closing the line (ϩⲛ̄ⲕⲟⲟⲩⲉ), as at unit 5 (ϩⲟⲉⲓⲛⲉ ⲙⲉⲛ … ϩⲛ̄ⲕⲟⲟⲩⲉ ⲇⲉ).
@@ -149,28 +170,30 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **Coptic.** ⲡ[ϩⲙ]<ϩ̣ⲁⲗ> ⲙⲟⲛⲟⲛ ⲉϥϣⲓⲛⲉ ⲁⲣ̅ⲉⲗⲉⲩⲑⲉⲣ̣ⲟ[ⲥ] · ⲙ̣ⲁϥϣⲓⲛⲉ ⲇⲉ ⲛ̅ⲥⲁ ⲧⲟⲩⲥⲓⲁ ⲙ̅ⲡⲉϥϫⲟ[ⲉⲓ]ⲥ · ⲡϣⲏⲣⲉ ⲇⲉ ⲟⲩ ⲙⲟⲛⲟⲛ ϫⲉ ϥⲟ ⲛ̅ϣⲏⲣⲉ · ⲁⲗⲗⲁ ⲧⲕⲗⲏⲣⲟⲛⲟⲙⲉⲓⲁ ⲙ̅ⲡⲉⲓⲱⲧʼ ϣⲁϥⲥⲁϩⲥ̅ ⲛ̅ⲥⲱϥʼ · ⲛⲉⲧⲣ̅ⲕⲗⲏⲣⲟⲛⲟⲙⲉⲓ ⲛ̅ⲛⲉⲧʼⲙⲟⲟⲩⲧʼ ⲛ̅ⲧⲟⲟⲩ ϩⲱⲟⲩ ⲥⲉⲙⲟⲟⲩⲧʼ ⲁⲩⲱ ⲉⲩⲕⲗⲏⲣⲟⲛⲟⲙⲉⲓ ⲛ̅ⲛⲉⲧʼⲙⲟⲟⲩⲧʼ · ⲛⲉⲧⲣ̅ⲕⲗⲏⲣⲟⲛⲟⲙⲉⲓ ⲙ̅ⲡⲉⲧⲟⲛϩ ⲛ̅ⲧⲟⲟⲩ ⲥⲉⲟⲛϩ ⲁⲩⲱ ⲥⲉⲣ̅ⲕⲗⲏⲣⲟⲛⲟⲙⲉⲓ ⲙ̅ⲡⲉⲧⲟⲛϩ ⲙⲛ̅ ⲛⲉⲧʼⲙⲟⲟⲩⲧʼ · ⲛⲉⲧⲙⲟⲟⲩⲧʼ ⲙⲁⲩⲣ̅ⲕⲗⲏⲣⲟⲛⲟⲙⲉⲓ ⲗ̅ⲗⲁⲁⲩ · ⲡ̣ⲱⲥ ⲅⲁⲣ ⲡⲉⲧⲙⲟⲟⲩⲧʼ ϥⲛⲁⲕⲗⲏⲣⲟⲛⲟⲙⲉⲓ · ⲡⲉⲧⲙⲟⲟⲩⲧʼ ⲉϥϣⲁⲕⲗⲏⲣⲟⲛⲟⲙⲉⲓ ⲙ̅ⲡⲉⲧⲟⲛϩ ϥⲛⲁⲙⲟⲩ ⲁⲛ · ⲁⲗⲗⲁ ⲡⲉⲧⲙⲟⲟⲩⲧʼ ⲉϥⲛⲁⲱⲛϩ ⲛ̅ϩⲟⲩⲟ
 
-**Greek.** ὁ δοῦλος **μόνον** ζητεῖ **ἐλεύθερος** γενέσθαι· οὐ ζητεῖ **δὲ** τὴν **οὐσίαν** τοῦ κυρίου αὐτοῦ. ὁ **δὲ** υἱὸς οὐ **μόνον** υἱός ἐστιν, **ἀλλὰ** τὴν **κληρονομίαν** τοῦ πατρὸς ἑαυτῷ ἐγγράφει. οἱ **κληρονομοῦντες** τοὺς νεκροὺς καὶ αὐτοὶ νεκροί εἰσιν, καὶ **κληρονομοῦσι** τοὺς νεκρούς. οἱ **κληρονομοῦντες** τὸν ζῶντα ζῶσιν, καὶ **κληρονομοῦσι** τὸν ζῶντα καὶ τοὺς νεκρούς. οἱ νεκροὶ οὐδὲν **κληρονομοῦσιν**· **πῶς** **γὰρ** ὁ νεκρὸς **κληρονομήσει**; ὁ νεκρὸς ἐὰν **κληρονομήσῃ** τὸν ζῶντα, οὐκ ἀποθανεῖται, ἀλλ’ ὁ νεκρὸς ζήσεται μᾶλλον.
+**Greek.** ὁ δὲᴱ δοῦλος **μόνον** ζητεῖ **ἐλεύθερος** γενέσθαι· οὐ ζητεῖ **δὲ** τὴν **οὐσίαν** τοῦ κυρίου αὐτοῦ. ὁ **δὲ** υἱὸς οὐ **μόνον** υἱός ἐστιν, **ἀλλὰ** τὴν **κληρονομίαν** τοῦ πατρὸς ἑαυτῷ ἐγγράφει. οἱ **κληρονομοῦντες** τοὺς νεκροὺς καὶ αὐτοὶ νεκροί εἰσιν, καὶ **κληρονομοῦσι** τοὺς νεκρούς. οἱ **κληρονομοῦντες** τὸν ζῶντα ζῶσιν, καὶ **κληρονομοῦσι** τὸν ζῶντα καὶ τοὺς νεκρούς. οἱ νεκροὶ οὐδὲν **κληρονομοῦσιν**· **πῶς** **γὰρ** ὁ νεκρὸς **κληρονομήσει**; ὁ νεκρὸς ἐὰν **κληρονομήσῃ** τὸν ζῶντα, οὐκ ἀποθανεῖται, ἀλλ’ ὁ νεκρὸς ζήσεται μᾶλλον.
 
-**English.** The slave seeks only to become free; the slave does not seek the master's estate. But the son is not only a son: he writes the father's inheritance over to himself. Those who inherit the dead are themselves dead, and the dead are what they inherit. Those who inherit the living one live, and they inherit the living one and the dead. The dead inherit nothing; for how will the dead inherit? If the dead one inherits the living one, it will not die; the dead one will live the more.
+**English.** Butᴱ the slave seeks only to become free; the slave does not seek the master's estate. But the son is not only a son: he writes the father's inheritance over to himself. Those who inherit the dead are themselves dead, and the dead are what they inherit. Those who inherit the living one live, and they inherit the living one and the dead. The dead inherit nothing; for how will the dead inherit? If the dead one inherits the living one, it will not die; the dead one will live the more.
 
-*Layers, in words: witnessed 17 · read 57 · rule R 0 · received 0 · filled 0.*
+*Layers, in words: witnessed 17 · read 57 · rule R 0 · rule E 1 · received 0 · filled 0.*
 
 - ⲥⲁϩⲥ̄ ⲛ̄ⲥⲱϥ, "writes it to himself", the term of a written assignment: ἐγγράφει ἑαυτῷ. Relation, not source: γράψω ἐπ’ αὐτόν (Rev 3:12), the writing on the one who conquers.
 - ⲟⲩⲥⲓⲁ, ⲉⲗⲉⲩⲑⲉⲣⲟⲥ, ⲕⲗⲏⲣⲟⲛⲟⲙⲉⲓ, ⲕⲗⲏⲣⲟⲛⲟⲙⲓⲁ are the Coptic's own Greek words.
+- Rule E: δέ joins the unit to unit 1: the slave who seeks only (μόνον) to become free answers those for whom it is enough only (μόνον) to come to be, and making against being runs on from the proselyte to the son.
 
 ### 3 · ll. 25–35
 
 **Coptic.** ⲟⲩϩⲉⲑⲛⲓⲕⲟⲥ ⲣ̅ⲣⲱⲙⲉ ⲙⲁϥⲙⲟⲩ · ⲙ̅ⲡⲉϥⲱⲛϩ ⲅⲁⲣ ⲉⲛⲉϩ ϩⲓⲛⲁ ⲉϥⲛⲁⲙⲟⲩʼ · ⲡⲉⲛⲧⲁϩⲡⲓⲥⲧⲉⲩⲉ ⲉⲧⲙⲉ ⲁϥʼⲱⲛϩ · ⲁⲩⲱ ⲡⲁⲓ̈ ϥϭⲛ̅ⲇⲩⲛⲉⲩⲉ ⲉⲙⲟⲩ · ϥⲟⲛϩ ⲅⲁⲣ · ϫⲓⲙ̅ ⲡϩⲟⲟⲩ ⲛ̅ⲧⲁ ⲡ<ⲭⲥ> ⲉⲓ ⲥⲉⲥⲱⲛⲧʼ ⲙ̅ⲡⲕⲟⲥⲙⲟⲥ · ⲥⲉⲣ̅ⲕⲟⲥⲙⲉⲓ ⲛⲙ̅ⲡⲟⲗⲉⲓⲥ · ⲥⲉϥⲓ ⲙ̅ⲡⲉⲧⲙⲟⲟⲩⲧʼ ⲉⲃⲟⲗʼ · ⲛ̅ϩⲟⲟⲩ ⲛⲉⲛʼϣⲟⲟⲡʼ ⲛ̅ϩⲉⲃⲣⲁⲓⲟⲥʼ ⲛⲉⲛⲟ ⲛ̅ⲟⲣⲫⲁⲛⲟⲥ · ⲛⲉⲩⲛ̅ⲧⲁⲛ ⲛ̅ⲧⲙ̅ⲙⲁⲁⲩ · ⲛ̅ⲧⲁⲣⲛ̅ϣⲱⲡⲉ ⲇⲉ ⲛ̅ⲭⲣⲏⲥⲧⲓⲁⲛⲟⲥ ⲁⲉⲓⲱⲧʼ ϩⲓ ⲙⲁⲁⲩ ϣⲱⲡⲉ ⲛⲁⲛ
 
-**Greek.** **ἐθνικὸς** ἄνθρωπος οὐκ ἀποθνῄσκει· οὐδέποτε **γὰρ** ἔζησεν ἵνα ἀποθάνῃ. ὁ **πιστεύσας** τῇ ἀληθείᾳ ἔζησεν, καὶ οὗτος κινδυνεύει ἀποθανεῖν· ζῇ **γάρ**. ἀφ’ ἧς ἡμέρας ἦλθεν ὁ **Χριστός**, κτίζεται ὁ **κόσμος**, κοσμοῦνται αἱ **πόλεις**, ἐκκομίζεται ὁ νεκρός. ὅτε ἦμεν Ἑβραῖοι, **ὀρφανοὶ** ἦμεν· εἴχομεν τὴν μητέρα. ὅτε **δὲ** ἐγενόμεθα **Χριστιανοί**, πατὴρ καὶ μήτηρ ἐγένοντο ἡμῖν.
+**Greek.** **ἐθνικὸς** δὲᴱ ἄνθρωπος οὐκ ἀποθνῄσκει· οὐδέποτε **γὰρ** ἔζησεν ἵνα ἀποθάνῃ. ὁ **πιστεύσας** τῇ ἀληθείᾳ ἔζησεν, καὶ οὗτος κινδυνεύει ἀποθανεῖν· ζῇ **γάρ**. ἀφ’ ἧς ἡμέρας ἦλθεν ὁ **Χριστός**, κτίζεται ὁ **κόσμος**, κοσμοῦνται αἱ **πόλεις**, ἐκκομίζεται ὁ νεκρός. ὅτε ἦμεν Ἑβραῖοι, **ὀρφανοὶ** ἦμεν· εἴχομεν τὴν μητέρα. ὅτε **δὲ** ἐγενόμεθα **Χριστιανοί**, πατὴρ καὶ μήτηρ ἐγένοντο ἡμῖν.
 
-**English.** A Gentile does not die, having never lived so as to die. Whoever has believed the truth has lived, and that one is in danger of dying, for that one lives. Since the day the Christ came, the world is created, the cities are adorned, the dead one is carried out. When we were Hebrews we were orphans: we had the mother. But when we became Christians, father and mother came to be for us.
+**English.** Butᴱ a Gentile does not die, having never lived so as to die. Whoever has believed the truth has lived, and that one is in danger of dying, for that one lives. Since the day the Christ came, the world is created, the cities are adorned, the dead one is carried out. When we were Hebrews we were orphans: we had the mother. But when we became Christians, father and mother came to be for us.
 
-*Layers, in words: witnessed 10 · read 42 · rule R 0 · received 0 · filled 0.*
+*Layers, in words: witnessed 10 · read 42 · rule R 0 · rule E 1 · received 0 · filled 0.*
 
 - κόσμος and κοσμοῦνται: the Coptic keeps both Greek words (ⲕⲟⲥⲙⲟⲥ, ⲣ̄ⲕⲟⲥⲙⲉⲓ). ⲥⲱⲛⲧ "create" is κτίζω.
 - ϥⲓ ⲉⲃⲟⲗ of the dead is ἐκκομίζω, the word for the dead carried out at Nain (Luke 7:12), named as a check.
 - ϭⲛ̄ⲇⲩⲛⲉⲩⲉ is κινδυνεύω with ϭ for κ, as the Sahidic writes it.
+- Rule E: δέ joins the unit to unit 2: the dead who will live the more are set against the Gentile who never lived, and the unit closes on the Hebrews of unit 1.
 
 ### 4 · ll. 35–45
 
@@ -180,7 +203,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** Those who sow in winter reap in summer. The winter is the world; the summer is the other aeon. Let us sow in the world, so that we may reap in the summer. For this reason it is fitting for us not to pray in the winter. What comes out of the winter is the summer. But if anyone reaps in the winter, that one will not reap but pluck. Such a one will bring forth no fruit [for itself]: not only does it come out ⟦withered⟧, but on the other sabbath too ⟦that one's field⟧ is fruitless.
 
-*Layers, in words: witnessed 8 · read 65 · rule R 0 · received 1 · filled 4.*
+*Layers, in words: witnessed 8 · read 65 · rule R 0 · rule E 0 · received 1 · filled 4.*
 
 - In the Greek, θερίζουσιν stands beside θέρει, reap beside summer. The Coptic (ⲱⲥϩ, ϣⲱⲙ) has no such pair. This is recorded, not argued.
 - ϩⲱⲗⲉ is τίλλω, the plucking of grain; the sabbath that follows recalls the plucking on the sabbath (Mark 2:23), named as a check.
@@ -196,7 +219,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** The Christ came: some to buy, others to save, others to redeem. Those who were strangers he bought, and made them his own. And he set his own apart, those he had laid down as pledges in his will. Not only when he appeared did he lay down the soul when he willed; from the day the world is, he laid down the soul at the time he willed. Then he came first to take it, since it had been laid down as a pledge. It fell among robbers, and they took it captive; but he saved it. And he redeemed the good in the world, and the evil.
 
-*Layers, in words: witnessed 10 · read 69 · rule R 3 · received 0 · filled 0.*
+*Layers, in words: witnessed 10 · read 69 · rule R 3 · rule E 0 · received 0 · filled 0.*
 
 - ⲧⲟⲟⲩⲥⲉ "buy" is ἀγοράζω, Revelation's verb for those bought for God (5:9; 14:3–4), named as relation.
 - ⲁϥⲛⲟⲩϩ read as ⲛⲟⲩϩⲉ, "set apart": ἀφώρισε. The sign after it in the seat (%) is passed through.
@@ -211,7 +234,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** Light and darkness, life and death, right and left are brothers of one another; they cannot be parted from one another. For this reason the good are not good, nor the evil evil, nor is life life, nor death death. For this reason each will be dissolved into its origin, the one from the beginning. But those exalted above the world are not dissolved: they are eternal.
 
-*Layers, in words: witnessed 6 · read 57 · rule R 0 · received 0 · filled 0.*
+*Layers, in words: witnessed 6 · read 57 · rule R 0 · rule E 0 · received 0 · filled 0.*
 
 - ⲃⲱⲗ ⲉⲃⲟⲗ is λύω, and ⲁⲧⲃⲱⲗ ⲉⲃⲟⲗ ἄλυτος; ϫⲟⲥⲉ "exalt" is ὑψόω throughout (unit 8).
 - ϫⲓⲛ ϣⲟⲣⲡ is ἀπ’ ἀρχῆς throughout, beside the Coptic's own loan ⲁⲣⲭⲏ; the Greek keeps both.
@@ -220,31 +243,33 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **Coptic.** ⲛ̅ⲣⲁⲛ ⲉⲧⲟⲩϯ ⲙ̅ⲙⲟⲟⲩ ⲁⲛⲕⲟⲥⲙⲓⲕⲟⲥ ⲟⲩⲛ̅ⲧⲉⲩ ⲙ̅ⲙⲁⲩ ⲛ̅ⲟⲩⲛⲟϭ ⲙ̅ⲡⲗⲁⲛⲏ · ⲥⲉⲡⲱϣⲥ̅ ⲅⲁⲣ ⲙ̅ⲡⲟⲩϩⲏⲧʼ ⲉⲃⲟⲗ ϩⲛ̅ ⲛⲉⲧⲥⲙⲟⲛⲧʼ ⲉϩⲟⲩⲛ ⲉⲛⲉⲧⲥⲙⲟⲛⲧʼ ⲁⲛ · ⲁⲩⲱ ⲡⲉⲧⲥⲱⲧⲙ̅ ⲉⲡⲛⲟⲩⲧⲉ ⲉϥⲛⲟⲉⲓ ⲁⲛ ⲙ̅ⲡⲉⲧⲥⲙⲟⲛⲧʼ · ⲁⲗⲗⲁ ⲁϥⲣ̅ⲛⲟⲉⲓ ⲙ̅ⲡⲉⲧʼⲥⲙⲟⲛⲧ ⲁⲛ · ⲧⲉⲉⲓϩⲉ ⲟⲛ ⲙ̅ⲡⲉⲓⲱⲧʼ ⲙⲛ̅ ⲡϣⲏⲣⲉ ⲙⲛ̅ ⲡⲡ<ⲛ̣ⲁ> ⲉⲧⲟⲩⲁⲁⲃ ⲙⲛ̅ ⲡⲱⲛϩ ⲙⲛ̅ ⲡⲟⲩⲟⲉⲓⲛ ⲁⲩⲱ ⲧⲁⲛⲁⲥⲧⲁⲥⲓⲥ ⲙⲛ̅ ⲧⲉⲕⲕⲗⲏⲥⲓⲁ̣ [ⲙ]ⲛ̣̅ ⲛ̅ⲕⲟⲟⲩⲉ ⲧⲏⲣⲟⲩ ⲉⲩⲣ̅ⲛⲟⲉⲓ ⲁⲛ ⲛ̅ⲛⲉⲧ̣[ⲥⲙⲟ]ⲛ̣ⲧʼ · ⲁⲗⲗⲁ ⲉⲩⲣ̅ⲛⲟⲉⲓ ⲛ̅ⲛⲉⲧʼⲥⲙⲟⲛ[ⲧʼ ⲁⲛ ⲡⲗ]ⲏⲛʼ ⲁⲩⲥⲉⲃⲟ ⲁⲛⲉⲧⲥⲙⲟⲛⲧʼ · ⲣ̅ⲣ̣ⲁ̣[ⲛ ⲛ̅ⲧⲁⲩⲥ]ⲁ̣ⲧⲙⲟⲩ ⲥⲉϣⲟⲟⲡʼ ϩⲙ̅ ⲡⲕⲟⲥⲙⲟ[ⲥ .......] [ⲁⲡ]ⲁ̣ⲧ̣ⲁ · [ⲉ]ⲛ̣[ⲉⲩ]ϣ[ⲟ]ⲟⲡʼ ϩⲙ̅ ⲡⲁⲓⲱⲛ ⲛⲉⲩⲛⲁⲣ̣̅ⲟⲛⲟⲙⲁⲍ̣[ⲉ] ⲁⲛ ϩⲙ̅ ⲡⲕⲟⲥⲙⲟⲥ ⲗ̅ⲗⲁⲁⲩ ⲛ̅ϩⲟⲟⲩ · ⲟⲩⲧⲉ ⲙ̅ⲡⲟⲩⲕⲁⲁⲩ ϩⲛ̅ ⲛ̅ϩⲃⲏⲩⲉ ⲛ̅ⲕⲟⲥⲙⲓⲕⲟⲛ · ⲟⲩⲛ̅ⲧⲁⲩ ⲙ̅ⲙⲁⲩ ⲛ̅ⲛⲟⲩϩⲁⲏ ϩⲙ̅ ⲡⲁⲓⲱⲛ
 
-**Greek.** τὰ **ὀνόματα** ἃ δίδονται τοῖς **κοσμικοῖς** ἔχουσι μεγάλην **πλάνην**· ἀποστρέφουσι **γὰρ** τὴν καρδίαν αὐτῶν ἀπὸ τῶν ὀρθῶν εἰς τὰ οὐκ ὀρθά. καὶ ὁ ἀκούων "θεὸς" οὐ νοεῖ τὸ ὀρθόν, ἀλλ’ ἐνόησε τὸ οὐκ ὀρθόν. οὕτως καὶ "ὁ πατὴρ" καὶ "ὁ υἱὸς" καὶ "τὸ **πνεῦμα** τὸ ἅγιον" καὶ "ἡ ζωὴ" καὶ "τὸ φῶς" καὶ "ἡ **ἀνάστασις**" καὶ "ἡ **ἐκκλησία**" καὶ τὰ **ἄλλα** πάντα· οὐ νοοῦσι τὰ ὀρθά, **ἀλλὰ** νοοῦσι τὰ [οὐκ] ὀρθά, **πλὴν** εἰ ἔμαθον τὰ ὀρθά. τὰ **ὀνόματα** [ἃ ἤκουσαν] ἐν τῷ κόσμῳ εἰσὶν ⟦εἰς τὸ⟧ **ἀπατᾶν**. εἰ ἦσαν ἐν τῷ αἰῶνι, οὐκ ἂν ὠνομάζοντό ποτε ἐν τῷ κόσμῳ, οὐδὲ ἐτέθησαν ἐν τοῖς ἔργοις τοῖς **κοσμικοῖς**. ἔχουσι τέλος ἐν τῷ αἰῶνι.
+**Greek.** τὰ γὰρᴱ **ὀνόματα** ἃ δίδονται τοῖς **κοσμικοῖς** ἔχουσι μεγάλην **πλάνην**· ἀποστρέφουσι **γὰρ** τὴν καρδίαν αὐτῶν ἀπὸ τῶν ὀρθῶν εἰς τὰ οὐκ ὀρθά. καὶ ὁ ἀκούων "θεὸς" οὐ νοεῖ τὸ ὀρθόν, ἀλλ’ ἐνόησε τὸ οὐκ ὀρθόν. οὕτως καὶ "ὁ πατὴρ" καὶ "ὁ υἱὸς" καὶ "τὸ **πνεῦμα** τὸ ἅγιον" καὶ "ἡ ζωὴ" καὶ "τὸ φῶς" καὶ "ἡ **ἀνάστασις**" καὶ "ἡ **ἐκκλησία**" καὶ τὰ **ἄλλα** πάντα· οὐ νοοῦσι τὰ ὀρθά, **ἀλλὰ** νοοῦσι τὰ [οὐκ] ὀρθά, **πλὴν** εἰ ἔμαθον τὰ ὀρθά. τὰ **ὀνόματα** [ἃ ἤκουσαν] ἐν τῷ κόσμῳ εἰσὶν ⟦εἰς τὸ⟧ **ἀπατᾶν**. εἰ ἦσαν ἐν τῷ αἰῶνι, οὐκ ἂν ὠνομάζοντό ποτε ἐν τῷ κόσμῳ, οὐδὲ ἐτέθησαν ἐν τοῖς ἔργοις τοῖς **κοσμικοῖς**. ἔχουσι τέλος ἐν τῷ αἰῶνι.
 
-**English.** The names given to the worldly hold a great error, for they turn the heart from what is correct to what is not correct. Whoever hears "God" does not perceive what is correct, but has perceived what is not correct. So too "the Father" and "the Son" and "the Holy Spirit" and "life" and "light" and "resurrection" and "the church", and all the rest: they do not perceive what is correct, but perceive what is [not] correct, unless they have learned what is correct. The names [they have heard] are in the world ⟦to⟧ deceive. Were they in the aeon, they would never be named in the world, nor were they set among the works of the world. They have an end in the aeon.
+**English.** Forᴱ the names given to the worldly hold a great error, for they turn the heart from what is correct to what is not correct. Whoever hears "God" does not perceive what is correct, but has perceived what is not correct. So too "the Father" and "the Son" and "the Holy Spirit" and "life" and "light" and "resurrection" and "the church", and all the rest: they do not perceive what is correct, but perceive what is [not] correct, unless they have learned what is correct. The names [they have heard] are in the world ⟦to⟧ deceive. Were they in the aeon, they would never be named in the world, nor were they set among the works of the world. They have an end in the aeon.
 
-*Layers, in words: witnessed 13 · read 93 · rule R 0 · received 3 · filled 2.*
+*Layers, in words: witnessed 13 · read 93 · rule R 0 · rule E 1 · received 3 · filled 2.*
 
 - ⲥⲙⲟⲛⲧ, the qualitative of ⲥⲙⲓⲛⲉ "establish", is ὀρθός throughout: "correct", what stands as it was set.
 - ⟦εἰς τὸ⟧, F2: the gap before [ⲁⲡ]ⲁⲧⲁ takes the purpose of unit 9, where the archons give the names "so that through the names they might deceive".
 - ϩⲃⲏⲩⲉ is ἔργα throughout: οἶδά σου τὰ ἔργα (Rev 3:8), relation.
 - Relation: the name (Rev 3:8, 12). Units 7–9 are the unit's long argument on names.
+- Rule E: γάρ joins the unit to unit 6: why the good is not good and life not life is that the names given to the worldly turn the heart from what is right.
 
 ### 8 · ll. 86–94
 
 **Coptic.** ⲟⲩⲣⲁⲛʼ ⲟⲩⲱⲧʼ ⲙⲁⲩⲧⲉⲩⲟⲩⲁϥʼ ϩⲙ̅ ⲡⲕⲟⲥⲙⲟⲥ ⲡⲣⲁⲛʼ ⲛ̅ⲧⲁ ⲡⲉⲓⲱⲧʼ ⲧⲁⲁϥʼ ⲙ̅ⲡϣⲏⲣⲉ · ϥϫⲟⲥⲉ ⲉⲟⲩⲟⲛ ⲛⲓⲙʼ ⲉⲧⲉ ⲡⲁⲉⲓ ⲡⲉ ⲡⲣⲁⲛʼ ⲙ̅ⲡⲉⲓⲱⲧʼ · ⲛⲉⲣⲉ ⲡϣⲏⲣⲉ ⲅⲁⲣʼ ⲛⲁϣⲱⲡⲉ ⲁⲛʼ ⲉⲓⲱⲧʼ ⲥⲁⲃⲏⲗ ϫⲉ ⲁϥϯ ϩⲓⲱⲱϥʼ ⲙ̅ⲡⲣⲁⲛ ⲙ̅ⲡⲉⲓⲱⲧʼ · ⲡⲉⲉⲓⲣⲁⲛ ⲛⲉⲧⲉⲩⲛ̅ⲧⲁⲩϥ ⲥⲉⲣ̅ⲛⲟⲉⲓ ⲙⲉⲛʼ ⲙ̅ⲙⲟϥ · ⲥⲉϣⲁϫⲉ ⲇⲉ ⲉⲣⲟϥ ⲁⲛ · ⲛⲉⲧⲉ ⲙⲛ̅ⲧⲁⲩϥ ⲇⲉ ⲥⲉⲣ̅ⲛⲟⲉⲓ ⲙ̅ⲙⲟϥ ⲁⲛ
 
-**Greek.** ἓν ὄνομα μόνον οὐκ ἐκφέρουσιν ἐν τῷ κόσμῳ, τὸ ὄνομα ὃ ἔδωκεν ὁ πατὴρ τῷ υἱῷ· ὑψοῦται ὑπὲρ πάντα· τοῦτό ἐστι τὸ ὄνομα τοῦ πατρός. οὐ **γὰρ** ἂν ἐγένετο ὁ υἱὸς πατήρ, εἰ μὴ ἐνεδύσατο τὸ ὄνομα τοῦ πατρός. οἱ ἔχοντες τὸ ὄνομα τοῦτο νοοῦσι **μὲν** αὐτό, οὐ λαλοῦσι **δὲ** αὐτό· οἱ **δὲ** μὴ ἔχοντες αὐτὸ οὐ νοοῦσιν αὐτό.
+**Greek.** ἓν δὲᴱ ὄνομα μόνον οὐκ ἐκφέρουσιν ἐν τῷ κόσμῳ, τὸ ὄνομα ὃ ἔδωκεν ὁ πατὴρ τῷ υἱῷ· ὑψοῦται ὑπὲρ πάντα· τοῦτό ἐστι τὸ ὄνομα τοῦ πατρός. οὐ **γὰρ** ἂν ἐγένετο ὁ υἱὸς πατήρ, εἰ μὴ ἐνεδύσατο τὸ ὄνομα τοῦ πατρός. οἱ ἔχοντες τὸ ὄνομα τοῦτο νοοῦσι **μὲν** αὐτό, οὐ λαλοῦσι **δὲ** αὐτό· οἱ **δὲ** μὴ ἔχοντες αὐτὸ οὐ νοοῦσιν αὐτό.
 
-**English.** One name alone is not uttered in the world, the name the Father gave to the Son. It is exalted above all; it is the name of the Father. For the Son would not have become Father had he not put on the name of the Father. Those who have this name perceive it, but they do not speak it; and those who do not have it do not perceive it.
+**English.** Butᴱ one name alone is not uttered in the world, the name the Father gave to the Son. It is exalted above all; it is the name of the Father. For the Son would not have become Father had he not put on the name of the Father. Those who have this name perceive it, but they do not speak it; and those who do not have it do not perceive it.
 
-*Layers, in words: witnessed 4 · read 55 · rule R 0 · received 0 · filled 0.*
+*Layers, in words: witnessed 4 · read 55 · rule R 0 · rule E 1 · received 0 · filled 0.*
 
 - ⲧⲉⲩⲟ is ἐκφέρω throughout: a name uttered here, fruit brought forth at unit 4.
 - ϯ ϩⲓⲱⲱϥ "put on" is ἐνδύομαι throughout.
 - ϫⲟⲥⲉ ⲉⲟⲩⲟⲛ ⲛⲓⲙ: τὸ ὄνομα τὸ ὑπὲρ πᾶν ὄνομα (Phil 2:9), a check only; the Coptic says "exalted above all".
 - Relation: the name of my God, written on the one who conquers (Rev 3:12); the new name no one knows but the one who receives it (2:17).
+- Rule E: δέ joins the unit to unit 7: after the names in the world, the one name that is not spoken there.
 
 ### 9 · ll. 94–112
 
@@ -254,7 +279,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** But the truth begot names in the world for our sake, since it cannot be learned without names. The truth is one alone; it is many, and that for our sake, to teach this one thing alone in love through many. The archons wanted to deceive the human, since they saw the human had a kinship with those that are truly good. They took the name of the good and gave it to those not good, so that through the names they might deceive the human and bind them to those not good. And afterward, if they do them a favour, they have them removed from those not good and set among the good. These things they knew: they wanted to take the free one and make the free one their slave for ever.
 
-*Layers, in words: witnessed 7 · read 101 · rule R 0 · received 0 · filled 0.*
+*Layers, in words: witnessed 7 · read 101 · rule R 0 · rule E 0 · received 0 · filled 0.*
 
 - ⲥⲩⲅⲅⲉⲛⲉⲓⲁ, ⲁⲣⲭⲱⲛ, ⲁⲡⲁⲧⲁ, ⲁⲅⲁⲡⲏ, ⲭⲱⲣⲓⲥ are the Coptic's own Greek words; ⲙⲟⲩⲣ "bind" is δέω; ϩⲙⲟⲧ "favour" is χάρις.
 - The two signs (%) inside the unit in the seat are passed through.
@@ -263,16 +288,17 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **Coptic.** ⲟⲩⲛ ϩⲛ̅ⲇⲩⲛⲁⲙⲓⲥ ϣⲟⲟⲡʼ ⲉⲩϯϩ̣[...] ⲡⲣⲱⲙⲉ ⲉⲥⲉⲟⲩⲱϣ ⲁⲛʼ ⲁⲧⲣⲉϥʼⲟ̣ⲩ̣[ϫⲁⲉⲓ] ϫⲉⲕⲁⲁⲥ ⲉⲩⲛⲁϣⲱⲡⲉ ⲉⲩ̣ⲙ[.....]ⲗ̣ · ⲉⲣϣⲁ ⲡⲣⲱⲙⲉ ⲅⲁⲣ ⲟⲩϫ̣[ⲁⲉⲓ ⲛ̅ⲛⲟⲩ]ϣⲱⲡⲉ ⲛ̅ϭⲓ ϩⲛ̅ⲑⲩⲥⲓⲁ [........]ⲁⲩⲱ ⲛⲉⲩⲧⲁⲗⲉ ⲑⲏⲣⲓⲟⲛʼ ⲉϩⲣⲁⲓ̈ ⲛ̅ⲛ̅ⲇⲩⲛⲁⲙⲓⲥ ⲛⲉ · [ϩ]ⲛ̣̅[ⲑ]ⲏ̣ⲣ̣ⲓ̣ⲟⲛ ⲅ̣ⲁ̣ⲣ̣ ⲛⲉ ⲛⲉⲧⲟⲩⲧⲉⲗⲟ ⲉϩⲣⲁⲓ̈ ⲛⲁ[ⲩ] · ⲛⲉⲩⲧⲉⲗⲟ ⲙⲉⲛ ⲙ̅ⲙⲟⲟⲩ ⲉϩⲣⲁⲓ̈ ⲉⲩⲟⲛϩ̣ · ⲛ̅ⲧⲁⲣⲟⲩⲧⲉⲗⲟⲟⲩ ⲇⲉ ⲉϩⲣⲁⲓ̈ ⲁⲩⲙⲟⲩ · ⲡⲣⲱⲙⲉ ⲁⲩⲧⲉⲗⲟϥ ⲉϩⲣⲁⲓ̈ ⲙ̅ⲡⲛⲟⲩⲧⲉ ⲉϥⲙⲟⲟⲩⲧʼ · ⲁⲩⲱ ⲁϥⲱⲛϩ
 
-**Greek.** εἰσὶ **δυνάμεις** αἳ ⟦κόπους παρέχουσι⟧ τῷ ἀνθρώπῳ, μὴ θέλουσαι αὐτὸν [σωθῆναι], ἵνα ⟦νέμωνται ἐξ αὐτοῦ⟧. ἐὰν **γὰρ** ὁ ἄνθρωπος σωθῇ, [οὐ] γενήσονται θυσίαι ⟦ἐν τῷ ναῷ⟧· καὶ ἀνέφερον θηρία ταῖς δυνάμεσιν. θηρία **γὰρ** ἦσαν ἃ ἀνέφερον αὐταῖς· ἀνέφερον **μὲν** αὐτὰ ζῶντα, ὅτε **δὲ** ἀνήνεγκαν αὐτά, ἀπέθανον. ὁ ἄνθρωπος ἀνηνέχθη τῷ θεῷ νεκρός, καὶ ἔζησεν.
+**Greek.** εἰσὶ δὲᴱ **δυνάμεις** αἳ ⟦κόπους παρέχουσι⟧ τῷ ἀνθρώπῳ, μὴ θέλουσαι αὐτὸν [σωθῆναι], ἵνα ⟦νέμωνται ἐξ αὐτοῦ⟧. ἐὰν **γὰρ** ὁ ἄνθρωπος σωθῇ, [οὐ] γενήσονται θυσίαι ⟦ἐν τῷ ναῷ⟧· καὶ ἀνέφερον θηρία ταῖς δυνάμεσιν. θηρία **γὰρ** ἦσαν ἃ ἀνέφερον αὐταῖς· ἀνέφερον **μὲν** αὐτὰ ζῶντα, ὅτε **δὲ** ἀνήνεγκαν αὐτά, ἀπέθανον. ὁ ἄνθρωπος ἀνηνέχθη τῷ θεῷ νεκρός, καὶ ἔζησεν.
 
-**English.** There are powers that ⟦give toil to⟧ the human, not wanting the human [saved], so that they may ⟦graze on the human⟧. For if the human is saved, there will [not] be sacrifices ⟦in the temple⟧; and they used to offer up beasts to the powers. For what they offered up to them were beasts: they offered them up alive, and when they had offered them up, they died. The human was offered up to God dead, and lived.
+**English.** Andᴱ there are powers that ⟦give toil to⟧ the human, not wanting the human [saved], so that they may ⟦graze on the human⟧. For if the human is saved, there will [not] be sacrifices ⟦in the temple⟧; and they used to offer up beasts to the powers. For what they offered up to them were beasts: they offered them up alive, and when they had offered them up, they died. The human was offered up to God dead, and lived.
 
-*Layers, in words: witnessed 5 · read 39 · rule R 0 · received 2 · filled 8.*
+*Layers, in words: witnessed 5 · read 39 · rule R 0 · rule E 1 · received 2 · filled 8.*
 
 - ⟦κόπους παρέχουσι⟧, F3: ⲉⲩϯ ϩ[…] admits ϯ ϩⲓⲥⲉ, "give toil", the compound of ϩⲓⲥⲉ κοπιάω (unit 38). The toil of Ephesus (τὸν κόπον σου, Rev 2:2) and the hour of trial on the whole world (3:10) give the sense. The Coptic's own loan ⲑⲗⲓⲃⲉ is θλίβω (unit 91), so the fill is not θλίβω.
 - ⟦νέμωνται ἐξ αὐτοῦ⟧, F1: ⲉⲩⲙ[…]ⲗ, read ⲉⲩⲙ[ⲟⲟⲛⲉ ⲉⲃⲟ]ⲗ, "graze from"; the unit's own reason, the powers living on what is offered to them. ⲙⲟⲟⲛⲉ intransitive is νέμομαι, transitive ποιμαίνω (unit 29).
 - ⟦ἐν τῷ ναῷ⟧, F3: the eight letters fill as ϩⲙ̄ ⲡⲣ̄ⲡⲉ, "in the temple"; the pillar in the temple of my God (Rev 3:12); the temple at Jerusalem in Philip's own sequence (F2, below).
 - ⲧⲁⲗⲉ ⲉϩⲣⲁⲓ "offer up" is ἀναφέρω, the eastern verb of offering (Heb 7:27; Jas 2:21; 1 Pet 2:5), a check. ⲑⲏⲣⲓⲟⲛ is the Coptic's own Greek word: the beasts are θηρία.
+- Rule E: δέ joins the unit to unit 9: the archons who wanted to make the free their slave are followed by the powers that do not want the human saved.
 
 ### 11 · ll. 123–140
 
@@ -282,7 +308,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** Before the Christ came there was no bread in the world. So it was in paradise, the place where Adam was: it had many trees, food for the beasts; it had no wheat, the food of the human. The human grazed like the beasts. But when the Christ came, the perfect human, he brought bread from heaven, so that the human might be fed with the food of the human. The archons thought it was by their own power and will that they did what they did; but the Holy Spirit in secret was working the whole through them, as it willed. The truth, which is from the beginning, is sown everywhere; and many see it sown, but few see it reaped.
 
-*Layers, in words: witnessed 13 · read 90 · rule R 1 · received 0 · filled 0.*
+*Layers, in words: witnessed 13 · read 90 · rule R 1 · rule E 0 · received 0 · filled 0.*
 
 - ⲥⲟⲉⲓϣ, of the human feeding like the beasts, is βόσκω; ⲧⲣⲉⲫⲉⲥⲑⲁⲓ and ⲧⲣⲟⲫⲏ are the Coptic's own Greek words, so τρέφω stays the loan's.
 - ϣⲏⲛ "tree" is ξύλον throughout (unit 68). ἄρτον ἐκ τοῦ οὐρανοῦ (John 6:31–32), a check. The sowing and reaping return from unit 4.
@@ -295,7 +321,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** Some said, "Mary conceived by the Holy Spirit." They are in error; they do not know what they say. When did a woman ever conceive by a woman? Mary is the virgin whom no power defiled. She is a great anathema to the Hebrews, who are the apostles and the apostolic. This virgin whom no power defiled is ⟦undefiled⟧: the powers defiled themselves. And the Lord would not have said "My Father [who is in] the heavens" had he not had another father; he would simply have said ["My Father"].
 
-*Layers, in words: witnessed 11 · read 58 · rule R 0 · received 5 · filled 2.*
+*Layers, in words: witnessed 11 · read 58 · rule R 0 · rule E 0 · received 5 · filled 2.*
 
 - The argument counts the spirit a woman. Neither the Greek neuter πνεῦμα nor the Coptic's masculine article gives that. The Greek renders it and records it.
 - ⲛⲁⲛⲟϣ is rendered ἀνάθεμα, the sense the printed translations give it. Those translations are not seated here, and the rendering is from memory and unchecked.
@@ -311,7 +337,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** The Lord said to the disciples: "⟦Bring⟧ out of every house; bring into the house of the Father. But do not steal in the house of the Father and carry it out."
 
-*Layers, in words: witnessed 2 · read 22 · rule R 0 · received 0 · filled 1.*
+*Layers, in words: witnessed 2 · read 22 · rule R 0 · rule E 0 · received 0 · filled 1.*
 
 - ⟦ἐνέγκατε⟧, F1: the gap after ϫⲉ takes the verb of the next clause, ⲉⲛⲓ "bring".
 - ϥⲓ ⲉⲃⲟⲗ is ἐκκομίζω, as at unit 3; ϫⲓⲟⲩⲉ is κλέπτω throughout (unit 19).
@@ -325,7 +351,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** "Jesus" is a hidden name; "Christ" is a manifest name. For this reason "Jesus" is in no language, but his name is Jesus, as he is called. But Christ: his name in Syriac is Messias, and in Greek it is Christos; and surely all the others have it in the language of each of them. The Nazarene is the manifest of the hidden. The Christ has everything in himself, whether human or angel or mystery, and the Father.
 
-*Layers, in words: witnessed 20 · read 53 · rule R 0 · received 0 · filled 0.*
+*Layers, in words: witnessed 20 · read 53 · rule R 0 · rule E 0 · received 0 · filled 0.*
 
 - ϩⲏⲡ "hidden" is κρυπτός, and ⲟⲩⲟⲛϩ ⲉⲃⲟⲗ "manifest" φανερός; the verb ⲟⲩⲱⲛϩ ⲉⲃⲟⲗ, of a person appearing, is φανερόω (units 5, 19).
 - ⲙ̄ⲙⲛ̄ⲧⲥⲩⲣⲟⲥ, ⲙ̄ⲙⲛ̄ⲧⲟⲩⲁⲉⲓⲛⲓⲛ: συριστί, ἑλληνιστί. Μεσσίας … Χριστός (John 1:41) is a check. A Greek text naming its own tongue is left as it falls.
@@ -339,7 +365,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** Those who say the Lord first died and then rose are in error: he rose first, and then died. If one does not first beget the resurrection, will that one not die? As God lives, that one was bound to die.
 
-*Layers, in words: witnessed 2 · read 25 · rule R 3 · received 0 · filled 0.*
+*Layers, in words: witnessed 2 · read 25 · rule R 3 · rule E 0 · received 0 · filled 0.*
 
 - ϫⲡⲟ is γεννάω; with the reflexive dative it is κτάομαι, "acquire for oneself" (rule 2; units 21, 25, 48, 52). Here the verb is bare: "beget the resurrection". Read as "acquire", the sense is unit 48's, where the dative stands.
 - The unit's last word, ⲛⲁⲙ[ⲟⲩ], completes before the unit mark; the seat's sign there is passed through.
@@ -353,7 +379,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** No one will hide a great and precious thing in a great vessel; but many a time someone has cast tens of thousands beyond number into a vessel worth an assarion. So it is with the soul: it is a precious thing, and it came to be in a body without honour.
 
-*Layers, in words: witnessed 4 · read 26 · rule R 0 · received 0 · filled 0.*
+*Layers, in words: witnessed 4 · read 26 · rule R 0 · rule E 0 · received 0 · filled 0.*
 
 - ϩⲱⲃ "thing" is the Coptic's most general noun, and it is rendered by sense: σκεῦος here, the vessel; ἔργα for its plural ϩⲃⲏⲩⲉ, the works (unit 7). ⲡⲣⲁⲅⲙⲁ and ⲁⲥⲥⲁⲣⲓⲟⲛ are the Coptic's own Greek words.
 - ⲧⲁⲉⲓⲏⲩ and ϣⲏϣ, precious and despised, are τίμιος and ἄτιμος, so that the Greek keeps the pair.
@@ -363,17 +389,18 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **Coptic.** ⲟⲩⲛ̅ ϩⲟⲉⲓⲛⲉ ⲣ̅ ϩⲟⲧⲉ ϫⲉ ⲙⲏⲡⲱⲥ ⲛ̅ⲥⲉⲧⲱⲟⲩⲛ ⲉⲩⲕⲁⲕⲁϩⲏⲩ · ⲉⲧⲃⲉ ⲡ[ⲁ]ⲉⲓ ⲥⲉⲟⲩⲱϣ ⲉⲧⲱⲟⲩⲛ ϩⲛ̅ ⲧⲥⲁⲣC · ⲁⲩⲱ̣ [ⲥ]ⲉ̣ⲥⲟⲟⲩⲛ ⲁⲛ ϫⲉ ⲛⲉⲧⲣ̅ⲫⲟⲣⲉⲓ ⲛ̅ⲧⲥ[ⲁⲣC ⲛ̅ⲧⲟ]ⲟ̣ⲩ ⲡⲉ ⲉⲧⲕⲏⲕⲁϩⲏⲩ ⲛⲁⲉⲓ ⲉⲧⲉ[......] ⲙ̅ⲙⲟⲟⲩ ⲉⲕⲁⲕⲟⲩ ⲉϩⲏ[ⲩ] ⲛ̣̅[ⲧⲟⲟⲩ ⲉⲧⲕ]ⲁⲕⲁϩⲏⲩ ⲁⲛ ⲙⲛ̅ ⲥⲁⲣCʼ [ϩⲓ ⲥⲛⲟϥ ⲛⲁ]ⲣ̣̅ⲕⲗⲏⲣⲟⲛⲟⲙⲉⲓ ⲛ̅ⲧⲙⲛ̅ⲧⲉ[ⲣⲟ ⲙ̅ⲡⲛⲟ]ⲩ̣ⲧⲉ · ⲛⲓⲙʼ ⲧⲉ ⲧⲁⲉⲓʼ ⲉⲧⲛⲁⲕⲗⲏⲣⲟⲛⲟⲙⲉⲓ ⲁⲛʼ · ⲧⲁⲉⲓ ⲉⲧϩⲓⲱⲱⲛ · ⲛⲓⲙ ⲇⲉ ⲧⲉ̣ ⲧⲁⲉⲓ ϩⲱⲱⲥ ⲉⲧⲛⲁⲕⲗⲏⲣⲟⲛⲟⲙⲉⲓ · ⲧⲁ <ⲓⲥ> ⲧⲉ ⲙⲛ̅ ⲡⲉϥʼⲥⲛⲟϥʼ · ⲇⲓⲁ ⲧⲟⲩⲧⲟ ⲡⲉϫⲁϥ ϫⲉ ⲡⲉⲧⲁⲟⲩⲱⲙ ⲁⲛ ⲛ̅ⲧⲁⲥⲁⲣC ⲁⲩⲱ ⲛ̅ϥⲥⲱ ⲙ̅ⲡⲁⲥⲛⲟϥʼ ⲙⲛ̅ⲧⲁϥ ⲱⲛϩ ϩⲣⲁⲓ̈ ⲛ̅ϩⲏⲧϥ̅ · ⲁϣ ⲧⲉʼ · ⲧⲉϥʼⲥⲁⲣC ⲡⲉ ⲡⲗⲟⲅⲟⲥ · ⲁⲩⲱ ⲡⲉϥʼⲥⲛⲟϥʼ ⲡⲉ ⲡ<ⲡⲛⲁ> ⲉⲧⲟⲩⲁⲁⲃ · ⲡⲉⲛⲧⲁϩϫⲓ ⲛⲁⲉⲓ ⲟⲩⲛⲧⲉϥʼ ⲧⲣⲟⲫⲏ · ⲁⲩⲱ ⲟⲩⲛ̅ⲧⲁϥʼ ⲥⲱ ϩⲓ ⲃ̅ⲥⲱʼ ⲁⲛⲟⲕʼ ϯϭⲛ̅ ⲁⲣⲓⲕⲉ ⲁⲛⲕⲟⲟⲩⲉ ⲉⲧϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ ⲥⲛⲁⲧⲱⲟⲩⲛ ⲁⲛ · ⲉⲓⲧⲉ ⲛ̅ⲧⲟⲟⲩ ⲙ̅ⲡⲉⲥⲛⲁⲩ ⲥⲉϣⲟⲟⲡʼ ϩⲛ̅ ⲟⲩϣⲧⲁʼ · ⲕϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ ⲧⲥⲁⲣCʼ ⲛⲁⲧⲱⲟⲩⲛ ⲁⲛ · ⲁⲗⲗⲁ ϫⲟⲟⲥ ⲉⲣⲟⲉⲓ ϫⲉ ⲁϣ ⲡⲉⲧⲛⲁⲧⲱⲟⲩⲛ ϣⲓⲛⲁ ⲉⲛⲁⲧⲁⲉⲓⲟⲕʼ · ⲕϫⲱ ⲙ̅ⲙⲟⲥ ϫⲉ ⲡⲡ<ⲛⲁ> ϩⲛ̅ ⲧⲥⲁⲣC ⲁⲩⲱ ⲡⲉⲉⲓⲕⲉⲟⲩⲟⲉⲓⲛ ⲡⲉ ϩⲛ̅ ⲧⲥⲁⲣC · ⲟⲩⲗⲟⲅⲟⲥ ⲡⲉ ⲡⲉⲉⲓⲕⲉ ⲉϥϩⲛ̅ ⲧⲥⲁⲣC · ϫⲉ % ⲡⲉⲧⲕⲛⲁϫⲟⲟⲥ ⲉⲕϫⲉ ⲗⲁⲁⲩ ⲁⲛ ⲙ̅ⲡⲃⲟⲗ ⲛ̅ⲧⲥⲁⲣC ϩⲁⲡⲥ̅ ⲡⲉ ⲉⲧⲱⲟⲩⲛ ϩⲛ̅ ⲧⲉⲉⲓⲥⲁⲣCʼ ⲉϩⲱⲃ ⲛⲓⲙʼ ϣⲟⲟⲡʼ ⲛ̅ϩⲏⲧⲥ̅ · ϩⲙ̅ ⲡⲉⲉⲓⲕⲟⲥⲙⲟⲥ ⲛⲉⲧϯ ϩⲓⲱⲟⲩ ⲛ̅ⲛ̅ϩⲃⲥⲱ ⲥⲉⲥⲟⲧⲡʼ ⲁⲛⲛ̅<ϩⲃ>ⲥⲱ · ϩⲛ̅ ⲧⲙⲛ̅ⲧⲉⲣⲟ ⲛⲙ̅ⲡⲏⲩⲉ <ⲛϩ>ⲃ̅ⲥⲱ ⲥⲉⲥⲟⲧⲡʼ ⲁⲛⲉⲛⲧⲁⲩⲧⲁⲁⲩ ϩⲓⲱⲟⲩ
 
-**Greek.** εἰσί τινες φοβούμενοι μήποτε ἀναστῶσι γυμνοί. διὰ τοῦτο θέλουσιν ἀναστῆναι ἐν τῇ σαρκί, καὶ οὐκ οἴδασιν ὅτι οἱ φοροῦντες τὴν σάρκα, [αὐτοί] εἰσιν οἱ γυμνοί. οἳ **δὲ** ⟦ἑτοιμάζουσιν⟧ ἑαυτοὺς ἐκδύσασθαι, [αὐτοὶ] οὐκ εἰσὶ γυμνοί. σὰρξ [καὶ αἷμα] βασιλείαν [θεοῦ] οὐ **κληρονομήσει**. τίς ἐστιν αὕτη ἣ οὐ **κληρονομήσει**; ἡ ἐφ’ ἡμῖν. τίς **δὲ** καὶ αὕτη ἣ **κληρονομήσει**; ἡ τοῦ Ἰησοῦ, καὶ τὸ αἷμα αὐτοῦ. διὰ τοῦτο εἶπεν· ὁ μὴ φαγὼν τὴν σάρκα μου καὶ πιὼν τὸ αἷμά μου οὐκ ἔχει ζωὴν ἐν ἑαυτῷ. τί ἐστιν; ἡ σὰρξ αὐτοῦ ὁ **λόγος** ἐστίν, καὶ τὸ αἷμα αὐτοῦ τὸ **πνεῦμα** τὸ ἅγιον. ὁ λαβὼν ταῦτα ἔχει **τροφήν**, καὶ ἔχει πόμα καὶ ἱμάτιονᴿ. ἐγὼ μέμφομαι τοῖς ἄλλοις τοῖς λέγουσιν ὅτι οὐκ ἀναστήσεται· εἶτα ἀμφότεροι ἐν ὑστερήματί εἰσιν. σὺ λέγεις ὅτι ἡ σὰρξ οὐκ ἀναστήσεται· ἀλλ’ εἰπέ μοι τί ἀναστήσεται, ἵνα σε τιμήσωμεν. σὺ λέγεις· τὸ **πνεῦμα** ἐν τῇ σαρκί, καὶ τοῦτο τὸ φῶς ἐν τῇ σαρκί ἐστιν. **λόγος** ἐστὶ καὶ τοῦτο, ἐν τῇ σαρκὶ ὄν· ὅ τι γὰρ ἂν εἴπῃς, οὐδὲν λέγεις ἔξω τῆς σαρκός. ἀνάγκη ἀναστῆναι ἐν ταύτῃ τῇ σαρκί, ἐπεὶ πάντα ἐν αὐτῇ ἐστιν. ἐν τούτῳ τῷ κόσμῳ οἱ ἐνδυόμενοι τὰ ἱμάτιαᴿ κρείσσονές εἰσι τῶν ἱματίωνᴿ· ἐν τῇ βασιλείᾳ τῶν οὐρανῶν τὰ ἱμάτιαᴿ κρείσσονά εἰσι τῶν ἐνδυσαμένων αὐτά.
+**Greek.** εἰσὶ δέᴱ τινες φοβούμενοι μήποτε ἀναστῶσι γυμνοί. διὰ τοῦτο θέλουσιν ἀναστῆναι ἐν τῇ σαρκί, καὶ οὐκ οἴδασιν ὅτι οἱ φοροῦντες τὴν σάρκα, [αὐτοί] εἰσιν οἱ γυμνοί. οἳ **δὲ** ⟦ἑτοιμάζουσιν⟧ ἑαυτοὺς ἐκδύσασθαι, [αὐτοὶ] οὐκ εἰσὶ γυμνοί. σὰρξ [καὶ αἷμα] βασιλείαν [θεοῦ] οὐ **κληρονομήσει**. τίς ἐστιν αὕτη ἣ οὐ **κληρονομήσει**; ἡ ἐφ’ ἡμῖν. τίς **δὲ** καὶ αὕτη ἣ **κληρονομήσει**; ἡ τοῦ Ἰησοῦ, καὶ τὸ αἷμα αὐτοῦ. διὰ τοῦτο εἶπεν· ὁ μὴ φαγὼν τὴν σάρκα μου καὶ πιὼν τὸ αἷμά μου οὐκ ἔχει ζωὴν ἐν ἑαυτῷ. τί ἐστιν; ἡ σὰρξ αὐτοῦ ὁ **λόγος** ἐστίν, καὶ τὸ αἷμα αὐτοῦ τὸ **πνεῦμα** τὸ ἅγιον. ὁ λαβὼν ταῦτα ἔχει **τροφήν**, καὶ ἔχει πόμα καὶ ἱμάτιονᴿ. ἐγὼ μέμφομαι τοῖς ἄλλοις τοῖς λέγουσιν ὅτι οὐκ ἀναστήσεται· εἶτα ἀμφότεροι ἐν ὑστερήματί εἰσιν. σὺ λέγεις ὅτι ἡ σὰρξ οὐκ ἀναστήσεται· ἀλλ’ εἰπέ μοι τί ἀναστήσεται, ἵνα σε τιμήσωμεν. σὺ λέγεις· τὸ **πνεῦμα** ἐν τῇ σαρκί, καὶ τοῦτο τὸ φῶς ἐν τῇ σαρκί ἐστιν. **λόγος** ἐστὶ καὶ τοῦτο, ἐν τῇ σαρκὶ ὄν· ὅ τι γὰρ ἂν εἴπῃς, οὐδὲν λέγεις ἔξω τῆς σαρκός. ἀνάγκη ἀναστῆναι ἐν ταύτῃ τῇ σαρκί, ἐπεὶ πάντα ἐν αὐτῇ ἐστιν. ἐν τούτῳ τῷ κόσμῳ οἱ ἐνδυόμενοι τὰ ἱμάτιαᴿ κρείσσονές εἰσι τῶν ἱματίωνᴿ· ἐν τῇ βασιλείᾳ τῶν οὐρανῶν τὰ ἱμάτιαᴿ κρείσσονά εἰσι τῶν ἐνδυσαμένων αὐτά.
 
-**English.** There are some who fear that they may rise naked. For this reason they want to rise in the flesh, and they do not know that those who wear the flesh [are] the naked. Those who ⟦prepare⟧ themselves to strip off [are] not naked. Flesh [and blood] will not inherit the kingdom [of God]. Which is this that will not inherit? The one that is on us. And which is this that will inherit? That of Jesus, and his blood. For this reason he said: "Whoever does not eat my flesh and drink my blood has no life within." What is it? His flesh is the word, and his blood is the Holy Spirit. Whoever has received these has food, and has drink and clothing. I find fault with the others, who say that it will not rise. Then both are in want. You say the flesh will not rise; but tell me what will rise, so that we may honour you. You say: the spirit in the flesh, and this light too is in the flesh. This too is a word, being in the flesh; for whatever you say, you say nothing outside the flesh. It is necessary to rise in this flesh, since everything is in it. In this world, those who put on garments are better than the garments. In the kingdom of the heavens, the garments are better than those who have put them on.
+**English.** Butᴱ there are some who fear that they may rise naked. For this reason they want to rise in the flesh, and they do not know that those who wear the flesh [are] the naked. Those who ⟦prepare⟧ themselves to strip off [are] not naked. Flesh [and blood] will not inherit the kingdom [of God]. Which is this that will not inherit? The one that is on us. And which is this that will inherit? That of Jesus, and his blood. For this reason he said: "Whoever does not eat my flesh and drink my blood has no life within." What is it? His flesh is the word, and his blood is the Holy Spirit. Whoever has received these has food, and has drink and clothing. I find fault with the others, who say that it will not rise. Then both are in want. You say the flesh will not rise; but tell me what will rise, so that we may honour you. You say: the spirit in the flesh, and this light too is in the flesh. This too is a word, being in the flesh; for whatever you say, you say nothing outside the flesh. It is necessary to rise in this flesh, since everything is in it. In this world, those who put on garments are better than the garments. In the kingdom of the heavens, the garments are better than those who have put them on.
 
-*Layers, in words: witnessed 10 · read 185 · rule R 4 · received 5 · filled 1.*
+*Layers, in words: witnessed 10 · read 185 · rule R 4 · rule E 1 · received 5 · filled 1.*
 
 - ⟦ἑτοιμάζουσιν⟧, F3: ⲉⲧⲉ[…] ⲙ̄ⲙⲟⲟⲩ ⲉ- wants a verb taking the reflexive and an infinitive, read as ⲥⲃ̄ⲧⲱⲧ, "prepare". The bride has made herself ready (ἡτοίμασεν ἑαυτήν) and is given fine linen to wear (Rev 19:7–8). F2 supports it: ⲥⲟⲃⲧⲉ "prepare" is ἑτοιμάζω at unit 29.
 - ⲕⲁⲕⲁϩⲏⲩ is γυμνός and ⲕⲁⲕ ⲉϩⲏⲩ is ἐκδύομαι: the naked of Laodicea (Rev 3:17–18) and of 16:15, in relation.
 - ϩⲃ̄ⲥⲱ is ἱμάτιον throughout, the word for the garments of Sardis and Laodicea (Rev 3:4–5, 18), by rule R.
 - Flesh and blood: 1 Cor 15:50 is a check. The Coptic's future ⲛⲁ- governs over the parallel's οὐ δύναται (rule 6). John 6:53 is a check.
 - ϭⲛ̄ ⲁⲣⲓⲕⲉ "find fault" is μέμφομαι; ϣⲧⲁ "want" is ὑστέρημα; ϩⲁⲡⲥ̄ is ἀνάγκη; ⲥⲟⲧⲡ "chosen, better" is κρείσσων.
+- Rule E: δέ joins the unit to unit 16: the soul precious in a body without honour, and then the fear of rising naked in that body.
 
 ### 18 · ll. 210–216
 
@@ -383,7 +410,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** Through water and fire the whole place is made clean: the manifest by the manifest, the hidden by the hidden. There are some things hidden through the manifest. There is water in water; there is fire in an anointing.
 
-*Layers, in words: witnessed 1 · read 31 · rule R 0 · received 0 · filled 0.*
+*Layers, in words: witnessed 1 · read 31 · rule R 0 · rule E 0 · received 0 · filled 0.*
 
 - ⲧⲟⲩⲃⲟ is καθαρίζω; ⲭⲣⲓⲥⲙⲁ is the Coptic's own Greek word.
 
@@ -395,7 +422,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** Jesus stole them all. For he did not appear as he was, but he appeared as [they were able] to see him. [To all these] he appeared: he appeared to the great as great, he appeared to the small as small, he appeared to the angels as an angel, and to humans as a human. For this reason his word hid itself from everyone. Some saw him, thinking they were seeing themselves. But when he appeared to his disciples in glory on the mountain, he was not small. He became great; but he made the disciples great, so that they might be able to see him being great.
 
-*Layers, in words: witnessed 7 · read 72 · rule R 0 · received 4 · filled 0.*
+*Layers, in words: witnessed 7 · read 72 · rule R 0 · rule E 0 · received 4 · filled 0.*
 
 - ϥⲓⲧⲟⲩ ⲛ̄ϫⲓⲟⲩⲉ, "took them by theft": ἔκλεψεν, with ϫⲓⲟⲩⲉ κλέπτω as at unit 13. Relation: ἥξω ὡς κλέπτης (Rev 3:3, Sardis; 16:15).
 - In glory on the mountain: the eastern letter that tells it is Peter's, ἐπόπται … τῆς ἐκείνου μεγαλειότητος … ἐν τῷ ὄρει τῷ ἁγίῳ (2 Pet 1:16–18), a check and a relation on the eastern front.
@@ -405,15 +432,16 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **Coptic.** ⲡⲉϫⲁϥʼ ⲙ̅ⲫⲟⲟⲩ ⲉⲧⲙ̅ⲙⲁⲩ ϩⲛ̅ ⲧⲉⲩⲭⲁⲣⲓⲥⲧⲉⲓⲁ ϫⲉ ⲡⲉⲛⲧⲁϩϩⲱ<ⲧⲣ> ⲙ̅ⲡⲧⲉⲗⲉⲓⲟⲥ % ⲡⲟⲩⲟⲉⲓⲛʼ ⲉⲡⲡ<ⲛⲁ> ⲉⲧⲟⲩⲁⲁⲃʼ ϩⲟⲧⲣ̅ ⲛ̅ⲁⲅʼⲅⲉⲗⲟⲥ ⲉⲣⲟⲛʼ ϩⲱⲱⲛ ⲁ ⲛϩⲓⲕⲱⲛ · ⲙ̅ⲡⲣ̅ⲕⲁⲧⲁⲫⲣⲟⲛⲉⲓʼ ⲙ̅ⲡϩⲓⲉⲓⲃ%82 · ⲁϫⲛ̅ⲧϥʼ ⲅⲁⲣʼ ⲙⲛ̅ ϣϭⲟⲙʼ ⲉⲛⲁⲩ ⲉⲡ[2ⲣ̅]2ⲣⲟʼ · ⲙⲛ̅ ⲗⲁⲁⲩ ⲛⲁϣϯ ⲡⲉϥʼⲟⲩⲟⲉⲓ ⲉϩⲟⲩⲛʼ ⲉⲡⲣ̅ⲣⲟ ⲉϥʼⲕⲏⲕⲁϩⲏⲩʼ
 
-**Greek.** εἶπεν ἐν ἐκείνῃ τῇ ἡμέρᾳ ἐν τῇ **εὐχαριστίᾳ**· ὁ συζεύξας τὸ φῶς τὸ **τέλειον** τῷ **πνεύματι** τῷ ἁγίῳ, σύζευξον καὶ τοὺς **ἀγγέλους** ἡμῖν, ταῖς εἰκόσιν. μὴ **καταφρονήσῃς** τοῦ ἀμνοῦᴿ· ἄνευ **γὰρ** αὐτοῦ οὐ δυνατὸν ἰδεῖν τὸν βασιλέα. οὐδεὶς δυνήσεται εἰσελθεῖν πρὸς τὸν βασιλέα γυμνὸς ὤν.
+**Greek.** εἶπε δὲᴱ ἐν ἐκείνῃ τῇ ἡμέρᾳ ἐν τῇ **εὐχαριστίᾳ**· ὁ συζεύξας τὸ φῶς τὸ **τέλειον** τῷ **πνεύματι** τῷ ἁγίῳ, σύζευξον καὶ τοὺς **ἀγγέλους** ἡμῖν, ταῖς εἰκόσιν. μὴ **καταφρονήσῃς** τοῦ ἀμνοῦᴿ· ἄνευ **γὰρ** αὐτοῦ οὐ δυνατὸν ἰδεῖν τὸν βασιλέα. οὐδεὶς δυνήσεται εἰσελθεῖν πρὸς τὸν βασιλέα γυμνὸς ὤν.
 
-**English.** He said on that day, in the thanksgiving: "You who have yoked the perfect light to the Holy Spirit, yoke the angels to us also, to us the images." Do not despise the Lamb: without it no one can see the king. No one will be able to go in to the king naked.
+**English.** Andᴱ he said on that day, in the thanksgiving: "You who have yoked the perfect light to the Holy Spirit, yoke the angels to us also, to us the images." Do not despise the Lamb: without it no one can see the king. No one will be able to go in to the king naked.
 
-*Layers, in words: witnessed 6 · read 38 · rule R 1 · received 0 · filled 0.*
+*Layers, in words: witnessed 6 · read 38 · rule R 1 · rule E 1 · received 0 · filled 0.*
 
 - ϩⲱⲧⲣ̄ "join" is συζεύγνυμι, and ϩⲱⲧⲣⲉ "consort" (unit 22) is σύζυγος. Philip's joining is a joining in pairs: angel and image.
 - ϩⲓⲉⲓⲃ is ἀμνός, by rule R, settled by the eastern letters: ὡς ἀμνοῦ ἀμώμου καὶ ἀσπίλου Χριστοῦ (1 Pet 1:19), and ὡς ἀμνὸς ἄφωνος (Barn. 5.2), both of the lamb that is Christ. Barnabas's ἀρνῶν (2.5) are the lambs of the offerings refused, another sense. Revelation's Lamb, ἀρνίον, is in relation: without the Lamb no one sees the king, as at the throne of God and of the Lamb (Rev 22:1–4), where they see his face. Corrected in v0.2 (12 December 2026): the Greek read ἀρνίον, Revelation's word, over the eastern letters' word, against the order of rule R (§3.1).
 - ⲉⲩⲭⲁⲣⲓⲥⲧⲉⲓⲁ, ϩⲓⲕⲱⲛ, ⲕⲁⲧⲁⲫⲣⲟⲛⲉⲓ are the Coptic's own Greek words. The seat's sign after ϩⲓⲉⲓⲃ (%82) is passed through.
+- Rule E: δέ joins the unit to unit 19: the "he" of the unit is the Jesus of unit 19, who appeared great on the mountain, and the joined Greek gives the pronoun its antecedent.
 
 ### 21 · ll. 240–263
 
@@ -423,7 +451,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** The heavenly human has many more sons than the earthly. If the sons of Adam are many, though they die, how much more the sons of the perfect human, who do not die but are begotten at all times. The Father makes a son, and the son cannot make a son; for the one who was begotten cannot beget, but the son acquires brothers for himself, not sons. All who are begotten in the world are begotten of nature, and the others [are fed] from there, [in the one of whom] they are begotten. The human [receives food] from the promise, [into] the place above; ⟦the word feeds⟧ the human from the mouth. [And if] the word had come out from there, the human would be fed from the mouth and would be perfect. For the perfect conceive through a kiss, and beget. For this reason we too give one another a kiss, receiving conception from the grace that is in one another.
 
-*Layers, in words: witnessed 10 · read 112 · rule R 0 · received 11 · filled 3.*
+*Layers, in words: witnessed 10 · read 112 · rule R 0 · rule E 0 · received 11 · filled 3.*
 
 - ⲣⲙ̄ⲙ̄ⲡⲉ and ⲣⲙ̄ⲛ̄ⲕⲁϩ: ὁ ἐπουράνιος and ὁ χοϊκός (1 Cor 15:47–49), a check.
 - The son acquires brothers for himself, not sons (κτᾶται ἑαυτῷ ἀδελφούς): the one begotten cannot beget, and the reflexive dative turns ϫⲡⲟ from begetting to acquiring (rule 2). This is the warrant for the frame's τοῖς ἀδελφοῖς (frame §4.1).
@@ -439,7 +467,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** There were three who walked with the Lord at all times: Mary his mother, and her sister, and Magdalene, the one called his companion. For Mary is his sister and his mother and his consort.
 
-*Layers, in words: witnessed 5 · read 31 · rule R 0 · received 0 · filled 0.*
+*Layers, in words: witnessed 5 · read 31 · rule R 0 · rule E 0 · received 0 · filled 0.*
 
 - ⲕⲟⲓⲛⲱⲛⲟⲥ is the Coptic's own Greek word; ϩⲱⲧⲣⲉ is σύζυγος (unit 20).
 - ⲙⲟⲟϣⲉ ⲙⲛ̄ is περιπατέω μετά: περιπατήσουσιν μετ’ ἐμοῦ ἐν λευκοῖς (Rev 3:4, Sardis), in relation.
@@ -452,7 +480,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** "Father" and "Son" are single names; "Holy Spirit" is a double name. For they are everywhere: they are above, they are below; they are in the hidden, they are in the manifest. The Holy Spirit is in the manifest: it is below. It is in the hidden: it is above.
 
-*Layers, in words: witnessed 4 · read 42 · rule R 0 · received 0 · filled 0.*
+*Layers, in words: witnessed 4 · read 42 · rule R 0 · rule E 0 · received 0 · filled 0.*
 
 - ϩⲁⲡⲗⲟⲩⲛ and ⲇⲓⲡⲗⲟⲩⲛ are the Coptic's own Greek words.
 
@@ -464,7 +492,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** The saints are served by the powers of the evil one, for the powers are blind through the Holy Spirit, so that they think they are serving a human whenever they work for the saints. For this reason a disciple once asked the Lord for a thing of the world. He said to him: "Ask your mother, and she will give you of what is another's."
 
-*Layers, in words: witnessed 8 · read 41 · rule R 1 · received 0 · filled 0.*
+*Layers, in words: witnessed 8 · read 41 · rule R 1 · rule E 0 · received 0 · filled 0.*
 
 - ϣⲙ̄ϣⲉ is λατρεύω, the service of the throne (Rev 7:15; 22:3), by rule R; ⲣ̄ϩⲩⲡⲏⲣⲉⲧⲉⲓ is the Coptic's own ὑπηρετέω, and the Greek keeps the two apart.
 - Relation: Philadelphia's promise, ποιήσω αὐτοὺς ἵνα ἥξουσιν καὶ προσκυνήσουσιν ἐνώπιον τῶν ποδῶν σου (Rev 3:9). The adversary's people are made to serve the church.
@@ -479,7 +507,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** The apostles said to the disciples: "Let our whole offering acquire salt for itself." They called [Wisdom] salt: without it no offering becomes acceptable. But Wisdom is barren, [without] child. For this reason they call her the remnant of the salt. Where they ⟦nourish⟧ in their own way, the Holy Spirit ⟦is there⟧, [and] her children are many.
 
-*Layers, in words: witnessed 8 · read 37 · rule R 0 · received 5 · filled 3.*
+*Layers, in words: witnessed 8 · read 37 · rule R 0 · rule E 0 · received 5 · filled 3.*
 
 - ϫⲡⲟ ⲛⲁⲥ "acquire for itself": κτάομαι, with the reflexive dative (rule 2). ϣⲏⲡ "acceptable" is δεκτός: πνευματικὰς θυσίας εὐπροσδέκτους (1 Pet 2:5), an eastern check. Salt on every offering (Lev 2:13 LXX; Mark 9:49) is a check.
 - ⲥⲉⲡⲉ "remnant" is λοιπόν: τῶν λοιπῶν τοῦ σπέρματος αὐτῆς (Rev 12:17), the woman's other children, in relation.
@@ -494,7 +522,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** What the Father has belongs to the son; and the son himself, so long as he is small, is not entrusted with what is his. But when he is grown, his father gives him all that he has.
 
-*Layers, in words: witnessed 1 · read 30 · rule R 0 · received 0 · filled 0.*
+*Layers, in words: witnessed 1 · read 30 · rule R 0 · rule E 0 · received 0 · filled 0.*
 
 - ⲣ̄ⲣⲱⲙⲉ is ἄνθρωπος throughout, here "grown".
 - The heir who is a child is no different from a slave (Gal 4:1–2), a check; the slave and the son of unit 2.
@@ -507,7 +535,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** Those who go astray, whom the spirit begets, go astray again through it. For this reason, through that one spirit the fire burns and is quenched.
 
-*Layers, in words: witnessed 2 · read 20 · rule R 0 · received 0 · filled 0.*
+*Layers, in words: witnessed 2 · read 20 · rule R 0 · rule E 0 · received 0 · filled 0.*
 
 - ⲥⲱⲣⲙ "go astray" is πλανάω, as is the Coptic's own loan ⲣ̄ⲡⲗⲁⲛⲁⲥⲑⲉ (unit 12). The deceiver of Rev 2:20 and 12:9 is ὁ πλανῶν.
 - ϫⲉⲣⲟ "burn" is καίω (λαμπάδες πυρὸς καιόμεναι, Rev 4:5); ⲱϣⲙ̄ is σβέννυμι.
@@ -520,7 +548,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** Echamoth is one thing and Echmoth another. Echamoth is Wisdom simply; but Echmoth is the Wisdom of death, the one that knows death, which is called the little Wisdom.
 
-*Layers, in words: witnessed 9 · read 19 · rule R 0 · received 0 · filled 0.*
+*Layers, in words: witnessed 9 · read 19 · rule R 0 · rule E 0 · received 0 · filled 0.*
 
 - The seat's [3 … ]3 repeats the phrase before it ("the Wisdom of death, which is"); the Greek has it once.
 - Ἀχαμώθ in Irenaeus's account of the Valentinians (Adv. haer. 1.4.1) is a check; the Hebrew ḥokhmah "wisdom".
@@ -533,7 +561,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** There are beasts subject to the human, like the calf and the ass and others of the kind; and there are others not subject, living alone in the wildernesses. The human ploughs the field through the beasts that are subject, and from this is fed, the human and the beasts, whether the subject or those not subject. So it is with the perfect human: through powers that are subject the perfect human ploughs, preparing all things to come to be. For because of this the whole place stands, whether the good or the evil, the right and the left. The Holy Spirit shepherds all, and rules all the powers, the subject and those not subject and the solitary. For indeed it ⟦holds them and⟧ shuts them in, so that, [if] they want to, they cannot [go out].
 
-*Layers, in words: witnessed 21 · read 84 · rule R 2 · received 2 · filled 3.*
+*Layers, in words: witnessed 21 · read 84 · rule R 2 · rule E 0 · received 2 · filled 3.*
 
 - ⲙⲁⲥⲉ is μόσχος, the second creature's likeness (Rev 4:7), by rule R.
 - ⲥⲟⲃⲧⲉ "prepare" is ἑτοιμάζω; this is the F2 warrant for unit 17's fill (ⲥⲃ̄ⲧⲱⲧ, its qualitative).
@@ -550,7 +578,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** [The one] they formed [was beautiful, and] you would find his sons noble formations. Had he not been formed but begotten, you would find his seed noble. But now he was formed, and he begot. What nobility is this? First adultery came to be, after it murder. And he was begotten of adultery, for he was the son of the serpent. For this reason he became a murderer, like his father too, and he killed his brother. Every union that has come to be between those unlike one another is adultery.
 
-*Layers, in words: witnessed 9 · read 59 · rule R 1 · received 4 · filled 0.*
+*Layers, in words: witnessed 9 · read 59 · rule R 1 · rule E 0 · received 4 · filled 0.*
 
 - ⲡⲗⲁⲥⲥⲉ, ⲡⲗⲁⲥⲙⲁ, ⲉⲩⲅⲉⲛⲏⲥ, ⲉⲩⲅⲉⲛⲉⲓⲁ, ⲕⲟⲓⲛⲱⲛⲓⲁ, ⲥⲡⲉⲣⲙⲁ are the Coptic's own Greek words. ἔπλασεν is the verb of Gen 2:7 LXX, a check.
 - ϩⲟϥ "serpent" is ὄφις, by rule R: ὁ ὄφις ὁ ἀρχαῖος (Rev 12:9). ⲙⲛ̄ⲧⲛⲟⲉⲓⲕ is μοιχεία (Thyatira's μοιχεύοντας, Rev 2:22).
@@ -565,7 +593,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** God is a dyer. As the good dyes, which are called true, die with the things dyed in them, so it is with those whom God has dyed: since his dyes are deathless, they become deathless through his dyes. And God dips those he dips in water. No one can see anything of what is correct unless that one becomes like it. Not as the human in the world: the human sees the sun without being a sun, and sees heaven and earth and all other things without being them. So it is in the truth: you saw something of that place, and you became those things. You saw the spirit, you became spirit; you saw the Christ, you became Christ; you saw [the Father], you will become Father. For this reason [here] you see everything and do not see [yourself] alone, but you see yourself in [that place]; for what you see, [you will become].
 
-*Layers, in words: witnessed 12 · read 116 · rule R 0 · received 8 · filled 0.*
+*Layers, in words: witnessed 12 · read 116 · rule R 0 · rule E 0 · received 8 · filled 0.*
 
 - ϫϭⲓⲧ "dyer" is βαφεύς and ϫⲱϭⲉ "dye" is βάπτω; ⲡⲁϩⲣⲉ, the dyer's drug, is φάρμακον, the Greek word for both. The Coptic's loan ⲃⲁⲡⲧⲓⲍⲉ stands beside them, so the Greek sets βαπτίζω beside βάπτω. The Coptic has no such pair. This is recorded, not argued.
 - ⲁⲗⲏⲑⲓⲛⲟⲛ is the Coptic's own Greek word: ὁ ἀληθινός, the title of Philadelphia's speaker (Rev 3:7), in relation.
@@ -579,7 +607,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** Faith receives; love gives. [No one will be able to receive] without faith; no one will be able to give without love. For this reason, that we may receive, we believe; and that we may love, we give. For if anyone gives not in love, there is no profit in what was given. Whoever has not received the Lord is still a Hebrew.
 
-*Layers, in words: witnessed 11 · read 34 · rule R 0 · received 3 · filled 0.*
+*Layers, in words: witnessed 11 · read 34 · rule R 0 · rule E 0 · received 3 · filled 0.*
 
 - ⲁϫⲛ̄ "without" is ἄνευ throughout, and the Coptic's own loan ⲭⲱⲣⲓⲥ is χωρίς (unit 9), so the Greek keeps them apart.
 - ⲙⲉ "love" is ἀγαπάω, as in the Greek Thomas; ⲱⲫⲉⲗⲉⲓⲁ is the Coptic's own Greek word. 1 Cor 13:3 is a check.
@@ -593,7 +621,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** The apostles before us called him this: Jesus the Nazorean Messias, that is, Jesus the Nazorean the Christ. The last name is Christ, the first is Jesus, the one in the middle is the Nazarene. Messias has two meanings: both "the Christ" and "the measured". Jesus in Hebrew is "the redemption". Nazara is "the truth": so the Nazarene is the truth. The Christ is the one they measured; the Nazarene and Jesus are the ones they measured.
 
-*Layers, in words: witnessed 21 · read 41 · rule R 5 · received 0 · filled 0.*
+*Layers, in words: witnessed 21 · read 41 · rule R 5 · rule E 0 · received 0 · filled 0.*
 
 - ⲡϣⲟⲣⲡ, ⲡϩⲁⲉ, ⲧⲙⲏⲧⲉ are ὁ πρῶτος, ὁ ἔσχατος, ἐν μέσῳ, by rule R. Relation: ὁ πρῶτος καὶ ὁ ἔσχατος (Rev 1:17; 2:8, Smyrna; 22:13), and the one ἐν μέσῳ τῶν λυχνιῶν (1:13; 2:1). The middle name stands where the book stands in the frame.
 - ϣⲓ "measure" is μετρέω, by rule R: μέτρησον τὸν ναόν (Rev 11:1); the city measured with the golden reed (21:15–17).
@@ -608,7 +636,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** The pearl, if cast down into the mud, does not become the less honoured; nor, if anointed with balsam, will it become the more precious; but it has its worth with its owner at all times. So with the sons of God: wherever they may be, they still have their worth with their Father.
 
-*Layers, in words: witnessed 3 · read 39 · rule R 0 · received 0 · filled 0.*
+*Layers, in words: witnessed 3 · read 39 · rule R 0 · rule E 0 · received 0 · filled 0.*
 
 - The negative in the first clause stands in the seat's [3 … ]3, the second in its [2 … ]2. The sense wants both, and the Greek reads both.
 - ⲧⲁⲉⲓⲟ "worth" is τιμή, with ⲧⲁⲉⲓⲏⲩ τίμιος and ϣⲏϣ ἄτιμος (unit 16). ⲧⲱϩⲥ "anoint" is χρίω throughout. ⲙⲁⲣⲅⲁⲣⲓⲧⲏⲥ, ⲃⲟⲣⲃⲟⲣⲟⲛ, ⲁⲡⲟⲃⲁⲣⲥⲓⲙⲟⲛ (ὀποβάλσαμον) are the Coptic's own Greek words.
@@ -622,7 +650,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** If you say, "I am a Jew," no one will be moved. If you say, "I am a Roman," no one will be troubled. If you say, "I am a Greek, a barbarian, a slave, [a free one]," no one will be disturbed. [If you say], "I am a Christian," ⟦Satan⟧ will shake. Would that I might ⟦become⟧ such a one, whose name ⟦the archons⟧ will not be able to bear [to hear].
 
-*Layers, in words: witnessed 7 · read 29 · rule R 1 · received 3 · filled 4.*
+*Layers, in words: witnessed 7 · read 29 · rule R 1 · rule E 0 · received 3 · filled 4.*
 
 - ⟦Σατανᾶς⟧, F3: ⲡ[…] wants a masculine singular before ⲛⲁⲛⲟⲉⲓⲛ. Philip's archons (F2) are plural and do not fit the article. The unit opens on "if you say, I am a Jew", the transform of τῶν λεγόντων ἑαυτοὺς Ἰουδαίους εἶναι in the synagogue τοῦ Σατανᾶ (Rev 3:9). The demons believe and shudder (Jas 2:19), an eastern check.
 - ⟦γενέσθαι⟧, F1: ⲛ̄ⲧⲁϣ[…] before the received ⲛ̄ⲧ]ⲉⲉⲓⲙⲉⲓⲛⲉ wants "become" (ϣ[ⲱⲡⲉ]).
@@ -637,7 +665,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** God is an eater of humans; for this reason they slaughter the human to him. Before they slaughtered the human, they slaughtered beasts; for those to whom they slaughtered were not gods.
 
-*Layers, in words: witnessed 1 · read 19 · rule R 2 · received 0 · filled 0.*
+*Layers, in words: witnessed 1 · read 19 · rule R 2 · rule E 0 · received 0 · filled 0.*
 
 - ⲁⲙⲣⲱⲙⲉ is ἀνθρωποφάγος, a calque. ϣⲱⲱⲧ "slaughter" is σφάζω, by rule R: the Lamb ὡς ἐσφαγμένον (Rev 5:6, 9, 12; 13:8). Unit 10's beasts and its human offered to God return.
 
@@ -649,7 +677,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** Glass vessels and earthen vessels both come to be through fire. But glass vessels, if they break, are made again, for they came to be through spirit. Earthen vessels, if they break, perish, for they came to be without breath.
 
-*Layers, in words: witnessed 7 · read 25 · rule R 6 · received 0 · filled 0.*
+*Layers, in words: witnessed 7 · read 25 · rule R 6 · rule E 0 · received 0 · filled 0.*
 
 - ⲟⲩⲱϭⲡ "break" is συντρίβω and ⲥⲕⲉⲩⲟⲥ ⲃ̄ⲃⲗ̄ϫⲉ is σκεῦος κεραμικόν, by rule R: ὡς τὰ σκεύη τὰ κεραμικὰ συντρίβεται (Rev 2:27, Thyatira). The unit's shattered earthenware is the shepherd's rod's.
 - ⲃⲁϭⲏⲉⲓⲛ "glass" is ὑάλινος, by rule R (θάλασσα ὑαλίνη, Rev 4:6; 15:2; the city like clear glass, 21:18).
@@ -663,7 +691,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** An ass turning a millstone did a hundred miles walking; and when it was let go, it found itself still in the same place. There are humans who walk a great deal and make progress toward no place. When evening came on them, they saw neither city nor village, neither creation nor nature, neither power nor angel. In vain the wretched toiled.
 
-*Layers, in words: witnessed 12 · read 37 · rule R 1 · received 0 · filled 0.*
+*Layers, in words: witnessed 12 · read 37 · rule R 1 · rule E 0 · received 0 · filled 0.*
 
 - ⲧⲁⲗⲁⲓⲡⲱⲣⲟⲥ is the Coptic's own Greek word: σὺ εἶ ὁ ταλαίπωρος (Rev 3:17, Laodicea), in relation. ϩⲓⲥⲉ "toil" is κοπιάω, by rule R (τὸν κόπον σου … οὐ κεκοπίακες, Rev 2:2–3, Ephesus). Its compound ϯ ϩⲓⲥⲉ, unit 10's fill, is κόπους παρέχω.
 - ⲱⲛⲉ ⲛ̄ⲛⲟⲩⲧ "millstone" is μύλος: the great millstone cast into the sea, and the sound of the mill heard no more (Rev 18:21–22), in relation.
@@ -677,7 +705,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** The thanksgiving is Jesus. For in Syriac it is called pharisatha, that is, "what is spread out"; for Jesus came crucifying the world.
 
-*Layers, in words: witnessed 6 · read 13 · rule R 0 · received 0 · filled 0.*
+*Layers, in words: witnessed 6 · read 13 · rule R 0 · rule E 0 · received 0 · filled 0.*
 
 - ⲡⲟⲣϣ̄ ⲉⲃⲟⲗ "spread out" is ἐκπετάννυμι (ἐξεπέτασα τὰς χεῖράς μου, Isa 65:2 LXX, a check). ⲥⲧⲁⲩⲣⲟⲩ is the Coptic's own Greek word; the one crucifixion in Revelation is at 11:8, ὅπου καὶ ὁ κύριος αὐτῶν ἐσταυρώθη.
 
@@ -689,7 +717,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** The Lord went into the dye-works of Levi. He took seventy-two colours and cast them into the vat; he brought them up all white. And he said: "This is how the Son of Man has come: as a dyer."
 
-*Layers, in words: witnessed 1 · read 31 · rule R 0 · received 0 · filled 0.*
+*Layers, in words: witnessed 1 · read 31 · rule R 0 · rule E 0 · received 0 · filled 0.*
 
 - ⲟⲩⲟⲃϣ "white" is λευκός: robes washed and made white (ἐλεύκαναν) in the blood of the Lamb (Rev 7:14), the dyer's work in Revelation; the white garments of Sardis and Laodicea (3:4–5, 18). In relation.
 - The seat's [4 … ]4 sets apart ⲉ ⲙ̄ⲡϣⲏⲣ, a repetition in "the son of the son of man"; the Greek omits it, and reads "the Son of Man".
@@ -703,7 +731,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** Wisdom, who is called the barren, is the mother [of the angels]; and the companion of ⟦the Saviour⟧ is Mary Magdalene. ⟦The Saviour⟧ [loved] her more than all the disciples, [and] kissed her on her ⟦mouth⟧ [many times]. The rest of the [disciples] ⟦saw them⟧. They said to him: "Why do you love her more than all of us?" The Saviour answered and said to them: "Why do I not love you as I love her? A blind one and one who sees, when both are in the dark, do not differ from each other. When the light comes, then the one who sees will see the light, and the one who is blind will remain in the dark."
 
-*Layers, in words: witnessed 8 · read 71 · rule R 1 · received 6 · filled 8.*
+*Layers, in words: witnessed 8 · read 71 · rule R 1 · rule E 0 · received 6 · filled 8.*
 
 - ⟦τοῦ σωτῆρος⟧ and ⟦ὁ σωτήρ⟧, F1: ⲙ̄ⲡⲥ[…] and ⲡ.[…] take the title the unit itself gives below (ⲁϥⲟⲩⲱϣⲃ̄ ⲛ̄ϭⲓ ⲡⲥⲱⲧⲏⲣ), in its short written form, ⲡⲥⲱⲣ̄.
 - ⟦τὸ στόμα⟧, F2: ⲁⲧⲉⲥ[…] is filled from unit 21, where the perfect conceive through a kiss and the word comes from the mouth (ⲧⲁⲡⲣⲟ). This gap is the most read in the text; the fill is marked as every fill is.
@@ -719,7 +747,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** The Lord said: "Blessed is the one who is before coming to be; for the one who is, came to be, and will be."
 
-*Layers, in words: witnessed 2 · read 13 · rule R 0 · received 0 · filled 0.*
+*Layers, in words: witnessed 2 · read 13 · rule R 0 · rule E 0 · received 0 · filled 0.*
 
 - ϩⲁ ⲧⲉϩⲏ ⲉⲙⲡⲁⲧⲉ- is πρίν throughout, as in the Greek Thomas at 19 (μακάριος ὃς ἦν πρὶν γενέσθαι).
 - Relation: ὁ ὢν καὶ ὁ ἦν καὶ ὁ ἐρχόμενος (Rev 1:4, 8; 4:8). The unit gives the three tenses to the one who is. ⲙⲁⲕⲁⲣⲓⲟⲥ is the Coptic's own Greek word, the word of Revelation's seven blessings.
@@ -732,7 +760,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** The height of the human is not manifest; it is in the hidden. For this reason the human is lord over the beasts that are stronger than the human, great by the manifest and the hidden; and this gives them endurance. But if the human is parted from them, they kill one another and bite one another; and they ate one another, because they found no food. But now they have found food, because the human has worked the earth.
 
-*Layers, in words: witnessed 6 · read 57 · rule R 1 · received 0 · filled 0.*
+*Layers, in words: witnessed 6 · read 57 · rule R 1 · rule E 0 · received 0 · filled 0.*
 
 - ϫⲓⲥⲉ "height" is ὕψος, with ϫⲟⲥⲉ ὑψόω (units 6, 8).
 - ⲙⲟⲩⲛ ⲉⲃⲟⲗ "continuing, endurance" is ὑπομονή, by rule R: τὸν λόγον τῆς ὑπομονῆς μου (Rev 3:10), Philadelphia's own word. The Coptic's loan ⲩⲡⲟⲙⲉⲓⲛⲉ (unit 35) is ὑπομένω.
@@ -746,7 +774,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** If anyone goes down into the water and comes up having received nothing, and says, "I am a Christian," that one has received the name at interest. But one who receives the Holy Spirit has the name as a gift. One who has received a gift does not have it taken away; but one who has taken it on at interest has it called in. So it is with us when anyone comes to be in a mystery.
 
-*Layers, in words: witnessed 7 · read 49 · rule R 0 · received 0 · filled 0.*
+*Layers, in words: witnessed 7 · read 49 · rule R 0 · rule E 0 · received 0 · filled 0.*
 
 - ⲙⲏϣⲉ "interest" is τόκος; ⲇⲱⲣⲉⲁ and ⲙⲩⲥⲧⲏⲣⲓⲟⲛ are the Coptic's own Greek words.
 - ϥⲓ "take up, take away" is αἴρω throughout, and ϫⲓ "receive" is λαμβάνω. τὴν χαρὰν ὑμῶν οὐδεὶς αἴρει ἀφ’ ὑμῶν (John 16:22) is a check.
@@ -760,7 +788,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** [The] mystery of marriage [is] great; [without] it the world [would not be]. For the structure of the world ⟦is the human⟧, and the structure ⟦of the human⟧ is marriage. Consider the ⟦undefiled⟧ union, for it has ⟦great⟧ power. Its image is in a defilement.
 
-*Layers, in words: witnessed 12 · read 18 · rule R 0 · received 6 · filled 8.*
+*Layers, in words: witnessed 12 · read 18 · rule R 0 · rule E 0 · received 6 · filled 8.*
 
 - ⟦ὁ ἄνθρωπός ἐστιν⟧ and ⟦τοῦ ἀνθρώπου⟧, F1: the two σύστασις clauses make a chain. The first gap, five letters before ]ⲙⲉ, fills as ⲧⲉ ⲡⲣⲱ]ⲙⲉ; the second, eight letters before the received ⲡⲅ]ⲁⲙⲟⲥ, as ⲙ̄ⲡⲣⲱⲙⲉ ⲧⲉ. The world stands on the human, the human on marriage.
 - ⟦τὴν ἀμίαντον⟧, F3: two letters before ϫ]ⲱϩⲙ̄, read as ⲁⲧ]ϫⲱϩⲙ̄, "undefiled". The eastern letter on marriage: τίμιος ὁ γάμος ἐν πᾶσιν καὶ ἡ κοίτη ἀμίαντος (Heb 13:4), the word of unit 12's fill. The image, in a defilement, is the contrast the unit draws.
@@ -771,32 +799,34 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **Coptic.** [ⲛ̅]ⲥ̣ⲭ̣[ⲏⲙ]ⲁ ⲙⲡⲛ̣̅[ⲁ̅] ⲛ̅ⲁⲕⲁⲑⲁⲣⲧⲟⲛ ⲟⲩⲛ̅ ϩ̣ⲟⲟ̣ⲩⲧ ⲛ̅ϩⲏⲧⲟⲩ ⲟⲩⲛ̅ ϩⲛ̅ⲥϩⲓⲟⲙⲉ · ⲛ̅ϩⲟⲟⲩⲧ ⲙⲉⲛ ⲛⲉ ⲉⲧⲣ̅ⲕⲟⲓⲛⲱⲛⲉⲓ ⲁⲙⲯⲩⲭⲏ ⲉⲧⲣ̅ⲡⲟⲗⲓⲧⲉⲩⲉⲥⲑⲉ ϩⲛ̅ⲛⲟⲩⲥⲭⲏⲙⲁ ⲛ̅ⲥϩⲓⲙⲉ · ⲛ̅ⲥϩⲓⲟⲙⲉ ⲇⲉ ⲛⲉ ⲛⲉⲧ̅ⲧⲏϩ ⲙⲛ̅ ⲛⲉⲧϩⲛ̅ ⲟⲩⲥⲭⲏⲙⲁ ⲛ̅ϩⲟⲟⲩⲧʼ ⲉⲃⲟⲗ ϩⲓⲧⲛ̅ ⲟⲩⲁⲧʼⲧⲱⲧʼ · ⲁⲩⲱ ⲙⲛ̅ ⲗⲁⲁⲩ ⲛⲁϣⲣ̅ ⲃⲟⲗ ⲉⲛⲁⲉⲓ ⲉⲩⲉⲙⲁϩⲧⲉ ⲙ̅ⲙⲟϥʼ ⲉϥⲧⲙ̅ϫⲓ ⲛ̅ⲟⲩϭⲟⲙ ⲛ̅ϩⲟⲟⲩⲧʼ ⲙⲛ̅ⲛⲟⲩⲥϩⲓⲙⲉ ⲉⲧⲉ ⲡⲛⲩⲙⲫⲓⲟⲥ ⲡⲉ ⲙⲛ ⲧⲛⲩⲙⲫⲏ · ⲟⲩⲁ ⲇⲉ ϫⲓ ⲉⲃⲟⲗ ϩⲙ̅ ⲡⲛⲩⲙʼⲫⲱⲛ ⲛ̅ϩⲓⲕⲟⲛⲓⲕⲟⲥ ⲗ ϩⲟⲧⲁⲛ ⲉⲣϣⲁ ⲛ̅ⲥϩⲓⲙⲉ ⲛ̅ⲁⲧⲥⲃⲱ ⲛⲁⲩ ⲁⲩϩⲟⲟⲩⲧʼ ⲉϥϩⲙⲟⲟⲥ ⲟⲩⲁⲁϥʼ ϣⲁⲩϥⲱϭⲉ ⲉϩⲣⲁⲓ̈ ⲉϫⲱϥ ⲛ̅ⲥⲉⲥⲱⲃⲉ ⲛⲙ̅ⲙⲁϥʼ ⲛ̅ⲥⲉϫⲟϩⲙⲉϥʼ · ⲧⲉⲉⲓϩⲉ ⲟⲛ ϩⲣ̅ⲣⲱⲙⲉ ⲛ̅ⲁⲧʼⲥⲃⲱ ⲉⲩϣⲁⲛⲛⲁⲩ ⲉⲩⲥϩⲓⲙⲉ ⲉⲥϩⲙⲟⲟⲥ ⲟⲩⲁⲁⲧⲥ̅ ⲉⲛⲉⲥⲱⲥ ϣⲁⲩⲡⲓⲑⲉ ⲙ̅ⲙⲟⲥ ⲛ̅ⲥⲉⲣ̅ⲃⲓⲁⲍⲉ ⲙ̅ⲙⲟⲥ ⲉⲩⲟⲩⲱϣ ⲉϫⲟϩⲙⲉⲥ · ⲉⲩϣⲁⲛⲛⲁⲩ ⲇⲉ ⲁⲡϩⲟⲟⲩⲧʼ ⲙⲛ̅ ⲧⲉϥϩⲓⲙⲉ ⲉⲩϩⲙⲟⲟⲥ ϩⲁⲧⲛ̅ ⲛⲟⲩⲉⲣⲏⲩ ⲙⲁⲣⲉ ⲛ̅ϩⲓⲟⲙⲉ ϣⲃⲱⲕʼ ⲉϩⲟⲩⲛ ϣⲁ ⲡϩⲟⲟⲩⲧ ⲟⲩⲧⲉ ⲙⲁⲣⲉ ⲛ̅ϩⲟⲟⲩⲧ ϣⲃⲱⲕʼ ⲉϩⲟⲩⲛ̅ ϣⲁ ⲧⲥϩⲓⲙⲉ · ⲧⲁⲉⲓ ⲧⲉ ⲑⲉ ⲉⲣϣⲁ ⲑⲓⲕⲱⲛʼ ⲙⲛ̅ ⲡ[ⲁ]ⲅʼⲅⲉⲗⲟⲥ ϩⲱⲧⲣ̅ ⲉⲛⲟⲩⲉⲣⲏⲩ ⲟⲩⲧⲉ ⲙⲛ̅ [ⲗⲁ]ⲁⲩ ⲛⲁϣⲣ̅ⲧⲟⲗⲙⲁ ⲁⲃⲱⲕʼ ⲉϩⲟⲩⲛ ϣⲁ ⲫ[ϩⲟ]ⲟ̣ⲩⲧʼ ⲏ ⲧⲥϩⲓⲙⲉ
 
-**Greek.** [τὰ] **σχήματα** [τῶν **πνευμάτων**] τῶν **ἀκαθάρτων** εἰσὶν ἐν αὐτοῖς ἄρσενα, εἰσὶ θήλεα. τὰ **μὲν** ἄρσενα εἰσὶ τὰ κοινωνοῦντα ταῖς ψυχαῖς ταῖς **πολιτευομέναις** ἐν **σχήματι** θήλει, τὰ **δὲ** θήλεα τὰ μεμιγμένα τοῖς ἐν **σχήματι** ἄρσενι δι’ ἀπειθείας. καὶ οὐδεὶς δυνήσεται ἐκφυγεῖν αὐτά, κρατοῦνταᴿ αὐτόν, ἐὰν μὴ λάβῃ δύναμιν ἄρσενα καὶ θήλειαν, ὅ ἐστιν ὁ **νυμφίος** καὶ **ἡ** **νύμφη**. λαμβάνει **δέ** τις ἐκ τοῦ **νυμφῶνος** τοῦ **εἰκονικοῦ**. ὅταν αἱ ἀπαίδευτοι γυναῖκες ἴδωσιν ἄρσενα καθήμενον μόνον, ἐφάλλονται ἐπ’ αὐτὸν καὶ παίζουσι μετ’ αὐτοῦ καὶ μιαίνουσιν αὐτόν. οὕτως καὶ οἱ ἀπαίδευτοι ἄνθρωποι, ὅταν ἴδωσι γυναῖκα καλὴν καθημένην μόνην, πείθουσιν αὐτὴν καὶ βιάζονται αὐτήν, θέλοντες μιᾶναι αὐτήν. ὅταν **δὲ** ἴδωσι τὸν ἄρσενα καὶ τὴν γυναῖκα αὐτοῦ καθημένους παρ’ ἀλλήλοις, **οὔτε** αἱ θήλειαι δύνανται εἰσελθεῖν πρὸς τὸν ἄρσενα, **οὔτε** οἱ ἄρσενες εἰσελθεῖν πρὸς τὴν γυναῖκα. οὕτως, ἐὰν **ἡ** εἰκὼν καὶ ὁ **ἄγγελος** συζευχθῶσιν ἀλλήλοις, οὐδεὶς τολμήσει εἰσελθεῖν πρὸς τὸν ἄρσενα **ἢ** τὴν γυναῖκα.
+**Greek.** [τὰ] δὲᴱ **σχήματα** [τῶν **πνευμάτων**] τῶν **ἀκαθάρτων** εἰσὶν ἐν αὐτοῖς ἄρσενα, εἰσὶ θήλεα. τὰ **μὲν** ἄρσενα εἰσὶ τὰ κοινωνοῦντα ταῖς ψυχαῖς ταῖς **πολιτευομέναις** ἐν **σχήματι** θήλει, τὰ **δὲ** θήλεα τὰ μεμιγμένα τοῖς ἐν **σχήματι** ἄρσενι δι’ ἀπειθείας. καὶ οὐδεὶς δυνήσεται ἐκφυγεῖν αὐτά, κρατοῦνταᴿ αὐτόν, ἐὰν μὴ λάβῃ δύναμιν ἄρσενα καὶ θήλειαν, ὅ ἐστιν ὁ **νυμφίος** καὶ **ἡ** **νύμφη**. λαμβάνει **δέ** τις ἐκ τοῦ **νυμφῶνος** τοῦ **εἰκονικοῦ**. ὅταν αἱ ἀπαίδευτοι γυναῖκες ἴδωσιν ἄρσενα καθήμενον μόνον, ἐφάλλονται ἐπ’ αὐτὸν καὶ παίζουσι μετ’ αὐτοῦ καὶ μιαίνουσιν αὐτόν. οὕτως καὶ οἱ ἀπαίδευτοι ἄνθρωποι, ὅταν ἴδωσι γυναῖκα καλὴν καθημένην μόνην, πείθουσιν αὐτὴν καὶ βιάζονται αὐτήν, θέλοντες μιᾶναι αὐτήν. ὅταν **δὲ** ἴδωσι τὸν ἄρσενα καὶ τὴν γυναῖκα αὐτοῦ καθημένους παρ’ ἀλλήλοις, **οὔτε** αἱ θήλειαι δύνανται εἰσελθεῖν πρὸς τὸν ἄρσενα, **οὔτε** οἱ ἄρσενες εἰσελθεῖν πρὸς τὴν γυναῖκα. οὕτως, ἐὰν **ἡ** εἰκὼν καὶ ὁ **ἄγγελος** συζευχθῶσιν ἀλλήλοις, οὐδεὶς τολμήσει εἰσελθεῖν πρὸς τὸν ἄρσενα **ἢ** τὴν γυναῖκα.
 
-**English.** [The] forms of the unclean [spirits] are among them male, and are female. The males are those that have union with the souls that dwell in a female form; the females are those mingled with those in a male form, through disobedience. And no one will be able to escape them, for they seize hold of one who does not receive a male power and a female, that is, the bridegroom and the bride. One receives from the bridal chamber of the image. When the untaught women see a male sitting alone, they leap on him and play with him and defile him. So too untaught men, when they see a beautiful woman sitting alone, persuade her and force her, wanting to defile her. But when they see the male and his wife sitting beside each other, the females cannot go in to the male, nor can the males go in to the woman. So it is if the image and the angel are yoked to one another: no one will dare to go in to the male or the woman.
+**English.** Nowᴱ [the] forms of the unclean [spirits] are among them male, and are female. The males are those that have union with the souls that dwell in a female form; the females are those mingled with those in a male form, through disobedience. And no one will be able to escape them, for they seize hold of one who does not receive a male power and a female, that is, the bridegroom and the bride. One receives from the bridal chamber of the image. When the untaught women see a male sitting alone, they leap on him and play with him and defile him. So too untaught men, when they see a beautiful woman sitting alone, persuade her and force her, wanting to defile her. But when they see the male and his wife sitting beside each other, the females cannot go in to the male, nor can the males go in to the woman. So it is if the image and the angel are yoked to one another: no one will dare to go in to the male or the woman.
 
-*Layers, in words: witnessed 19 · read 124 · rule R 1 · received 3 · filled 0.*
+*Layers, in words: witnessed 19 · read 124 · rule R 1 · rule E 1 · received 3 · filled 0.*
 
 - ϩⲟⲟⲩⲧ is ἄρσην throughout; ⲥϩⲓⲙⲉ is θῆλυς of a form and γυνή of a woman, the one place the Greek divides a Coptic word by sense here.
 - ⲁⲙⲁϩⲧⲉ "seize" is κρατέω, by rule R (κράτει ὃ ἔχεις, Rev 3:11; ἐκράτησεν τὸν δράκοντα, 20:2); this is the F2 warrant for unit 29's fill.
 - πνεύματα ἀκάθαρτα (Rev 16:13; 18:2), and the voice of bridegroom and bride (φωνὴ νυμφίου καὶ νύμφης, 18:23), in relation. The seduction of the servants at Thyatira (2:20–22) is in relation too.
 - ⲁⲧⲧⲱⲧ, "unpersuaded", is ἀπείθεια; ⲁⲧⲥⲃⲱ "untaught" is ἀπαίδευτος. ⲥⲭⲏⲙⲁ, ⲁⲕⲁⲑⲁⲣⲧⲟⲛ, ⲕⲟⲓⲛⲱⲛⲉⲓ, ⲡⲟⲗⲓⲧⲉⲩⲉⲥⲑⲁⲓ, ⲛⲩⲙⲫⲓⲟⲥ, ⲛⲩⲙⲫⲏ, ⲛⲩⲙⲫⲱⲛ, ⲉⲓⲕⲟⲛⲓⲕⲟⲥ, ⲡⲓⲑⲉ, ⲃⲓⲁⲍⲉ, ⲧⲟⲗⲙⲁ are the Coptic's own Greek words. The seat's ⲗ after ⲛ̄ϩⲓⲕⲟⲛⲓⲕⲟⲥ is passed through.
+- Rule E: δέ joins the unit to unit 45: the image of the undefiled union is in a defilement, and the unclean spirits are the defilers.
 
 ### 47 · ll. 499–516
 
 **Coptic.** ⲡⲉⲧⲛ̅ⲛⲏⲩ ⲉⲃⲟⲗ ϩⲙ̣̅ ⲡⲕⲟⲥⲙⲟⲥ ⲛ̅ⲥⲉⲧⲙ̅ϣⲉⲙⲁϩⲧⲉ ⲙ̅ⲙⲟ̣ϥ̣ʼ ⲉⲧⲓ ϫⲉ ⲛⲉϥϩⲙ̅ ⲡⲕⲟⲥⲙⲟⲥ ϥⲟⲩⲟⲛ̣[ϩ] ⲉⲃⲟⲗ̣ ϫⲉ ϥϫⲟⲥⲉ ⲁⲧⲉⲡⲓⲑⲩⲙⲓⲁ ⲙ̣̅ⲡ[..]ϥ̣ʼ[..]ⲉ̣ [ⲙ]ⲛ̣̅ ⲑ̣ⲣ̅ⲧⲉ ϥⲟ ⲛ̅ϫⲟⲉⲓⲥ ⲁ..[..]ⲥ̣[.]ⲥ · ϥⲥⲟⲧⲡʼ ⲉⲡⲕⲱϩ · ⲉϣϫⲉ̣ [....]ⲩ̣ ⲉⲓ ⲥⲉⲁⲙ[ⲁ]ϩ̣ⲧⲉ ⲙ̅ⲙⲟϥʼ ⲥⲉⲱϭ[ⲧ ⲙ̅ⲙⲟϥ] · ⲁ̣ⲩⲱ ⲡⲱ̣[ⲥ ⲉϥʼ]ⲛⲁϣⲣ̅ ⲃⲟⲗ ⲁⲛⲛ̣[ⲟϭ ⲛ̅ⲇⲩⲛ]ⲁⲙⲓ̣[ⲥ ....] ⲧⲉ · ⲡⲱⲥ ϥⲛⲁϣϩ[..........] ⲕⲓⲥ · ⲟⲩⲛ̅ ϩⲟⲉⲓⲛⲉ ⲉⲩ̣[ϫⲱ ⲙ̅ⲙⲟⲥʼ ϫⲉ] ⲁⲛⲟⲛ ϩⲙ̅ⲡⲓⲥⲧⲟⲥ ϩⲟⲡⲱ̣[ⲥ......] [.ⲡ]<ⲛ̣ⲁ̣> ⲛ̅ⲁ[ⲕⲁⲑⲁⲣⲧⲟ]ⲛ̣ ϩⲓ ⲇⲁⲓⲙⲟⲛⲓⲟⲛ ⲛⲉⲩⲛ̅ⲧⲁⲩ ⲅⲁⲣ ⲙ̣̅ⲙⲁ[ⲩ] ⲙ̅ⲡ<ⲛⲁ> ⲉⲧⲟⲩⲁⲁⲃ ⲛⲉ ⲙⲛ̅ ⲡ<ⲛⲁ> ⲛ̣̅ⲁⲕⲁⲑⲁⲣⲧⲟⲛ ⲛⲁⲣ̅ⲕⲟⲗⲗⲁ ⲉⲣⲟⲟⲩ · ⲙⲛ̅ⲣ̅ ϩⲟⲧⲉ ϩⲏⲧⲥ̅ ⲛ̅ⲧⲥⲁⲣC ⲟⲩⲇⲉ ⲙⲛ̅ⲙⲉⲣⲓⲧⲥ̅ · ⲉⲕϣⲁⲣ̅ ϩⲟⲧⲉ ϩⲏⲧⲥ̅ ⲥⲛⲁⲣ̅ ϫⲟⲉⲓⲥ ⲉⲣⲟⲕʼ · ⲉⲕϣⲁⲛⲙⲉⲣⲓⲧⲥ̅ ⲥⲛⲁⲟⲙ[2ⲕ]2ⲕʼ ⲛ̅ⲥⲟϭ[2ⲧ]2ⲕʼ
 
-**Greek.** ὁ ἐξερχόμενος ἐκ τοῦ **κόσμου** οὐκέτι δύναται κρατηθῆναιᴿ ὡς ὢν ἐν τῷ κόσμῳ· φανερόν ἐστιν ὅτι ὑψοῦται ὑπὲρ τὴν **ἐπιθυμίαν** ⟦τῆς σαρκὸς⟧ καὶ τὸν φόβον. κύριός ἐστι ⟦τῆς φύσεως⟧· κρείσσων ἐστὶ τοῦ φθόνου. ἐὰν ⟦τις⟧ ἔλθῃ, κρατοῦσιν αὐτὸν καὶ πνίγουσιν [αὐτόν]. καὶ **πῶς** οὗτος δυνήσεται ἐκφυγεῖν τὰς [μεγάλας **δυνάμεις**] ⟦ταύτας⟧; **πῶς** δυνήσεται ⟦κρυβῆναι ἀπ’ αὐτῶν⟧; εἰσί τινες [λέγοντες]· ἡμεῖς πιστοί ἐσμεν, **ὅπως** ⟦ἐκφύγωσι⟧ τὰ [**πνεύματα** τὰ **ἀκάθαρτα**] καὶ τὰ **δαιμόνια**. εἰ **γὰρ** εἶχον τὸ **πνεῦμα** τὸ ἅγιον, οὐκ ἂν ἐκολλᾶτο αὐτοῖς **πνεῦμα** **ἀκάθαρτον**. μὴ φοβοῦ τὴν σάρκα μηδὲ ἀγάπα αὐτήν· ἐὰν φοβῇ αὐτήν, κυριεύσει σου· ἐὰν ἀγαπᾷς αὐτήν, καταπίεταί σε καὶ πνίξει σε.
+**Greek.** ὁ δὲᴱ ἐξερχόμενος ἐκ τοῦ **κόσμου** οὐκέτι δύναται κρατηθῆναιᴿ ὡς ὢν ἐν τῷ κόσμῳ· φανερόν ἐστιν ὅτι ὑψοῦται ὑπὲρ τὴν **ἐπιθυμίαν** ⟦τῆς σαρκὸς⟧ καὶ τὸν φόβον. κύριός ἐστι ⟦τῆς φύσεως⟧· κρείσσων ἐστὶ τοῦ φθόνου. ἐὰν ⟦τις⟧ ἔλθῃ, κρατοῦσιν αὐτὸν καὶ πνίγουσιν [αὐτόν]. καὶ **πῶς** οὗτος δυνήσεται ἐκφυγεῖν τὰς [μεγάλας **δυνάμεις**] ⟦ταύτας⟧; **πῶς** δυνήσεται ⟦κρυβῆναι ἀπ’ αὐτῶν⟧; εἰσί τινες [λέγοντες]· ἡμεῖς πιστοί ἐσμεν, **ὅπως** ⟦ἐκφύγωσι⟧ τὰ [**πνεύματα** τὰ **ἀκάθαρτα**] καὶ τὰ **δαιμόνια**. εἰ **γὰρ** εἶχον τὸ **πνεῦμα** τὸ ἅγιον, οὐκ ἂν ἐκολλᾶτο αὐτοῖς **πνεῦμα** **ἀκάθαρτον**. μὴ φοβοῦ τὴν σάρκα μηδὲ ἀγάπα αὐτήν· ἐὰν φοβῇ αὐτήν, κυριεύσει σου· ἐὰν ἀγαπᾷς αὐτήν, καταπίεταί σε καὶ πνίξει σε.
 
-**English.** The one who comes out of the world can no longer be held, as though in the world. It is manifest that this one is exalted above the desire ⟦of the flesh⟧ and fear; is lord over ⟦nature⟧; is better than envy. If ⟦anyone⟧ comes, they seize that one and strangle [that one]. And how will this one be able to escape ⟦these⟧ [great powers]? How will this one be able ⟦to hide from them⟧? There are some who [say], "We are faithful," so that they may ⟦escape⟧ the [unclean spirits] and the demons. For if they had the Holy Spirit, no unclean spirit would cling to them. Do not fear the flesh, nor love it. If you fear it, it will be lord over you; if you love it, it will swallow you and strangle you.
+**English.** Andᴱ the one who comes out of the world can no longer be held, as though in the world. It is manifest that this one is exalted above the desire ⟦of the flesh⟧ and fear; is lord over ⟦nature⟧; is better than envy. If ⟦anyone⟧ comes, they seize that one and strangle [that one]. And how will this one be able to escape ⟦these⟧ [great powers]? How will this one be able ⟦to hide from them⟧? There are some who [say], "We are faithful," so that they may ⟦escape⟧ the [unclean spirits] and the demons. For if they had the Holy Spirit, no unclean spirit would cling to them. Do not fear the flesh, nor love it. If you fear it, it will be lord over you; if you love it, it will swallow you and strangle you.
 
-*Layers, in words: witnessed 10 · read 75 · rule R 1 · received 7 · filled 10.*
+*Layers, in words: witnessed 10 · read 75 · rule R 1 · rule E 1 · received 7 · filled 10.*
 
 - ⟦τῆς σαρκός⟧, F1: the traces ⲙ̄ⲡ[..]ϥ[..]ⲉ are not resolved. The sense is the unit's own last charge, fear not the flesh nor love it. The eastern word: ἡ ἐπιθυμία τῆς σαρκός, and μὴ ἀγαπᾶτε τὸν κόσμον (1 John 2:15–17), an eastern relation.
 - ⟦τῆς φύσεως⟧, F2: ⲁ..[..]ⲥ[.]ⲥ, read as ⲁⲧⲫⲩⲥⲓⲥ, Philip's φύσις (units 21, 38).
 - ⟦τις⟧ and ⟦ταύτας⟧, F1, short fills of short gaps. ⟦κρυβῆναι ἀπ’ αὐτῶν⟧, F1 and F3: ϥⲛⲁϣϩ[…] read as ϩ[ⲱⲡ], "hide"; the kings who hid themselves in the caves and the rocks (Rev 6:15–16). The letters ]ⲕⲓⲥ are unresolved.
 - ⟦ἐκφύγωσι⟧, F1: the unit's own "escape" (ⲣ̄ ⲃⲟⲗ, twice), ἐκφεύγω throughout, apart from ⲡⲱⲧ φεύγω (unit 96).
 - ⲱϭⲧ "strangle" is πνίγω, both times; ⲟⲙⲕ̄ "swallow" is καταπίνω (the earth swallowed the river, Rev 12:16). ⲡⲓⲥⲧⲟⲥ, ⲉⲡⲓⲑⲩⲙⲓⲁ, ⲇⲁⲓⲙⲟⲛⲓⲟⲛ, ⲕⲟⲗⲗⲁ are the Coptic's own Greek words: γίνου πιστός (Rev 2:10, Smyrna), in relation.
+- Rule E: δέ joins the unit to unit 46: no one can escape the unclean spirits, and the one who comes out of the world can no longer be held by them.
 
 ### 48 · ll. 516–532
 
@@ -806,7 +836,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** Either one comes to be in this world, or in the resurrection, or in the places in the middle. May I not be found in them! In this world there is good and there is evil: its good things are not good, and its evil things are not evil. But there is an evil after this world which is truly evil, the one called the Middle; it is death. While we are in this world, it is fitting for us to acquire the resurrection for ourselves, so that when we strip off the flesh we may be found in rest, and not walk in the Middle. For many go astray on the way. For it is good to come out of the world before the human has sinned.
 
-*Layers, in words: witnessed 16 · read 89 · rule R 1 · received 0 · filled 0.*
+*Layers, in words: witnessed 16 · read 89 · rule R 1 · rule E 0 · received 0 · filled 0.*
 
 - ⲙⲉⲥⲟⲧⲏⲥ and ⲁⲛⲁⲡⲁⲩⲥⲓⲥ are the Coptic's own Greek words. ἀναπαύσονται ἐκ τῶν κόπων αὐτῶν (Rev 14:13) is in relation, beside the evil after this world that is death, the second death (2:11, Smyrna; 20:6, 14; 21:8).
 - ϫⲡⲟ ⲛⲁⲛ, with the reflexive dative, is κτάομαι, "acquire for ourselves" (rule 2).
@@ -819,7 +849,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** There are some who neither will nor are able. Others, if they will, have no gain from it, because they have not done ⟦what they will⟧; for the will makes them sinners. But if they do not will, righteousness will hide from them both ways. And it is not the will; it is not the doing.
 
-*Layers, in words: witnessed 6 · read 35 · rule R 0 · received 0 · filled 2.*
+*Layers, in words: witnessed 6 · read 35 · rule R 0 · rule E 0 · received 0 · filled 2.*
 
 - ⟦ὃ θέλουσιν⟧, F1: the gap ⲉⲡ[…] before ]ⲩⲱϣ ⲅⲁⲣ holds the object of "they did not do" and the article of "the will"; the unit's own pair, willing and doing.
 - ϩⲏⲩ "gain" is κέρδος, apart from the Coptic's loan ⲱⲫⲉⲗⲉⲓⲁ (unit 32). ⲟⲩⲱϣ is θέλω, θέλημα throughout. ⲇⲓⲕⲁⲓⲟⲥⲩⲛⲏ is the Coptic's own Greek word: ὁ δίκαιος δικαιοσύνην ποιησάτω (Rev 22:11), in relation.
@@ -832,7 +862,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** An apostolic one in a vision saw some shut into a house of fire, and bound with ⟦bonds⟧ of fire, lying ⟦in a flame⟧ of fire; ⟦and they were tormented⟧ in the faith ⟦of the lie⟧. And it was said to them: "⟦They were able⟧ to save ⟦themselves, but⟧ they did not will it." They received ⟦their part of the⟧ punishment, which is called the ⟦outer⟧ darkness, because ⟦it is outside⟧.
 
-*Layers, in words: witnessed 4 · read 29 · rule R 0 · received 0 · filled 18.*
+*Layers, in words: witnessed 4 · read 29 · rule R 0 · rule E 0 · received 0 · filled 18.*
 
 - ⲟⲧⲡ ⲉϩⲟⲩⲛ "shut in" is κατακλείω, as at unit 29.
 - ⟦δεσμοῖς⟧, F1: the unit's own verb ⲙⲏⲣ "bound" gives its noun, ⲙⲣ̄ⲣⲉ "bonds". The dragon bound and shut in (Rev 20:1–3) is in relation.
@@ -848,14 +878,15 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **Coptic.** ⲉⲃⲟⲗ ϩⲛ̅ ⲟⲩⲙⲟⲟⲩ ⲙⲛ̣̅ ⲟⲩ̣ⲕⲱϩⲧ ⲛ̅ⲧⲁ ⲧⲯⲩⲭ̣[ⲏ] ⲙⲛ̅ ⲡ<ⲡⲛⲁ> ϣⲱⲡⲉ ⲉⲃⲟⲗ ϩ̣ⲛ̣̅ ⲟⲩⲙⲟⲟⲩ ⲙⲛ̅ ⲟⲩⲕⲱϩⲧʼ ⲙⲛ̅ⲛⲟⲩⲟⲉⲓⲛ ⲛ̅ⲧⲁ ⲡϣⲏⲣⲉʼ ⲙ̅ⲡⲛⲩⲙⲫⲱⲛ · ⲡⲕⲱϩⲧʼ ⲡⲉ ⲡⲭⲣⲓⲥⲙⲁ · ⲡⲟⲩⲟⲉⲓⲛ ⲡⲉ ⲡⲕⲱϩⲧʼ · ⲉⲉⲓϣⲁϫⲉ ⲁⲛ ⲁⲡⲉⲉⲓⲕⲱϩⲧ ⲉⲧⲉ ⲙⲛ̅ⲧⲁϥʼ ⲙⲟⲣⲫⲏ ⲁⲗⲗⲁ ⲡⲕⲉⲟⲩⲁ ⲉⲧⲉ [2ⲧⲉ]2ϥʼⲙⲟⲣϥⲏ ⲟⲩⲁⲃϣ ⲉⲧⲟ ⲛ̅ⲟⲩⲟⲉⲓⲛ ⲉⲛⲉⲥⲱϥʼ ⲁⲩⲱ ⲉⲧϯ ⲛ̅ⲧ<ⲙⲛ>ⲧⲥⲁ
 
-**Greek.** ἐξ ὕδατος καὶ πυρὸς ἐγένετο ἡ **ψυχὴ** καὶ τὸ **πνεῦμα**· ἐξ ὕδατος καὶ πυρὸς καὶ φωτὸς ὁ υἱὸς τοῦ **νυμφῶνος**. τὸ πῦρ τὸ **χρῖσμά** ἐστιν, τὸ φῶς τὸ πῦρ. οὐ λέγω περὶ τοῦ πυρὸς τούτου τοῦ μὴ ἔχοντος **μορφήν**, **ἀλλὰ** περὶ τοῦ ἄλλου, οὗ ἡ **μορφὴ** λευκή ἐστιν, τοῦ φωτεινοῦ καὶ καλοῦ καὶ διδόντος τὸ κάλλος.
+**Greek.** ἐξ ὕδατος δὲᴱ καὶ πυρὸς ἐγένετο ἡ **ψυχὴ** καὶ τὸ **πνεῦμα**· ἐξ ὕδατος καὶ πυρὸς καὶ φωτὸς ὁ υἱὸς τοῦ **νυμφῶνος**. τὸ πῦρ τὸ **χρῖσμά** ἐστιν, τὸ φῶς τὸ πῦρ. οὐ λέγω περὶ τοῦ πυρὸς τούτου τοῦ μὴ ἔχοντος **μορφήν**, **ἀλλὰ** περὶ τοῦ ἄλλου, οὗ ἡ **μορφὴ** λευκή ἐστιν, τοῦ φωτεινοῦ καὶ καλοῦ καὶ διδόντος τὸ κάλλος.
 
-**English.** From water and fire the soul and the spirit came to be; from water and fire and light, the son of the bridal chamber. The fire is the anointing; the light is the fire. I do not speak of this fire that has no form, but of the other, whose form is white, which is light and beautiful, and gives beauty.
+**English.** Butᴱ from water and fire the soul and the spirit came to be; from water and fire and light, the son of the bridal chamber. The fire is the anointing; the light is the fire. I do not speak of this fire that has no form, but of the other, whose form is white, which is light and beautiful, and gives beauty.
 
-*Layers, in words: witnessed 7 · read 49 · rule R 0 · received 0 · filled 0.*
+*Layers, in words: witnessed 7 · read 49 · rule R 0 · rule E 1 · received 0 · filled 0.*
 
 - ⲟⲩⲁⲃϣ "white" is λευκός, as at unit 40. His head and hair white as white wool, and his eyes as a flame of fire (Rev 1:14): in relation. ⲙⲟⲣⲫⲏ is the Coptic's own Greek word; ⲙⲛ̄ⲧⲥⲁ is κάλλος. οἱ υἱοὶ τοῦ νυμφῶνος (Mark 2:19) is a check.
 - The seat's [2 … ]2 is read with the line.
+- Rule E: δέ joins the unit to unit 50: the fire of the punishment is set against the fire the soul and the spirit came from, and the unit says so: "I do not speak of this fire".
 
 ### 52 · ll. 555–573
 
@@ -865,7 +896,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** The truth did not come into the world naked; it came in types and images. The world will not receive it otherwise. There is a rebirth, and an image of rebirth: it is fitting, truly, to be born again through the image. Which? The resurrection. And it is fitting that the image rise through the image; it is fitting that the bridal chamber and the image enter through the image into the truth, which is the restoration. It is fitting for those who not only beget the name of the Father and the Son and the Holy Spirit, but [those who] have acquired them for themselves. If anyone does not acquire them, the name too will be taken away. But one receives them in the anointing ⟦of the ointment⟧ of the power of the cross, which the apostles called the right and the left. For this one is no longer a Christian, but a Christ.
 
-*Layers, in words: witnessed 18 · read 97 · rule R 3 · received 1 · filled 2.*
+*Layers, in words: witnessed 18 · read 97 · rule R 3 · rule E 0 · received 1 · filled 2.*
 
 - ϫⲡⲟ ⲛ̄ⲕⲉⲥⲟⲡ "beget again" is ἀναγεννάω, by rule R, the eastern word: ὁ … ἀναγεννήσας ἡμᾶς (1 Pet 1:3, 23).
 - ϫⲡⲟ is γεννάω, and with the reflexive dative κτάομαι (rule 2), so the unit sets those who beget the names against those who have acquired them.
@@ -881,7 +912,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** The Lord [did] everything in a mystery: a baptism, and an anointing, and a thanksgiving, and a redemption, and a bridal chamber.
 
-*Layers, in words: witnessed 5 · read 9 · rule R 0 · received 1 · filled 0.*
+*Layers, in words: witnessed 5 · read 9 · rule R 0 · rule E 0 · received 1 · filled 0.*
 
 - ⲣ̄ ϩⲱⲃ is ἐργάζομαι (unit 43). ⲥⲱⲧⲉ is λύτρωσις, as at units 5 and 33; the native word is kept, and not the ἀπολύτρωσις of the Valentinian reports.
 - ⲃⲁⲡⲧⲓⲥⲙⲁ, ⲭⲣⲓⲥⲙⲁ, ⲉⲩⲭⲁⲣⲓⲥⲧⲓⲁ, ⲛⲩⲙⲫⲱⲛ are the Coptic's own Greek words.
@@ -894,7 +925,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** ⟦The Lord⟧ said: "I came to make [the things below] like the things [above, and the things] outside like those [inside, and to yoke] them in that place. ⟦I appeared⟧ here through types ⟦and images⟧." Those who say, "[There is a heavenly human, and] there is one above [that one]," [are in error]. For that [manifest, heavenly] one is the one they call "the one below"; and the one to whom the hidden belongs is the one above that one. For it is good to say: the inside, and the outside, and the outside of the outside. For this reason the Lord called destruction "the outer darkness": there is nothing outside it. He said, "My Father who is in secret." He said, "Go into your inner room, shut your door upon you, and pray to your Father who is in secret": that is, the one who is within them all. And the one within them all is the fullness; beyond it there is nothing further within. This is the one of whom they say, "the one above them". Before the Christ, some came out from where they could no longer go in, and went where they could no longer come out. But the Christ came: those who had gone in he brought out, and those who had gone out he brought in.
 
-*Layers, in words: witnessed 8 · read 144 · rule R 3 · received 17 · filled 5.*
+*Layers, in words: witnessed 8 · read 144 · rule R 3 · rule E 0 · received 17 · filled 5.*
 
 - ⟦ὁ κύριος⟧, F2: the subject of the unit before, in the gap before ]ⲉⲓ ⲡ[ⲉϫ]ⲁϥ.
 - ⟦ἐφανερώθην⟧, F2: the gap after ⲉⲧⲙ̄[…] before ]ⲉⲓⲙⲁ, read as ⲁⲉⲓⲟⲩⲱⲛϩ ⲉⲃⲟⲗ ϩⲙ̄ ⲛⲉ]ⲉⲓⲙⲁ; he appeared as they could see him (unit 19).
@@ -912,7 +943,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** In the days when Eve was in Adam, there was no death. When she was parted from him, death came to be. If he goes in again and takes it to himself, there will be no death.
 
-*Layers, in words: witnessed 2 · read 30 · rule R 0 · received 0 · filled 0.*
+*Layers, in words: witnessed 2 · read 30 · rule R 0 · rule E 0 · received 0 · filled 0.*
 
 - Relation: ὁ θάνατος οὐκ ἔσται ἔτι, "death shall be no more" (Rev 21:4).
 
@@ -924,7 +955,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** "My God, my God, why, Lord, have you left me behind?" He said this on the cross; for he had parted from that place.
 
-*Layers, in words: witnessed 1 · read 21 · rule R 0 · received 0 · filled 0.*
+*Layers, in words: witnessed 1 · read 21 · rule R 0 · rule E 0 · received 0 · filled 0.*
 
 - ⲕⲱ ⲛ̄ⲥⲁ "leave behind" is ἐγκαταλείπω. Ps 21:2 LXX and Mark 15:34 are checks; the Coptic's added "Lord" governs.
 
@@ -936,7 +967,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** ⟦The son⟧ whom they begot out of ⟦the one who rises, who came to be⟧ through God.
 
-*Layers, in words: witnessed 0 · read 7 · rule R 0 · received 0 · filled 5.*
+*Layers, in words: witnessed 0 · read 7 · rule R 0 · rule E 0 · received 0 · filled 5.*
 
 - The unit is almost all gap. ⟦ὁ υἱός⟧, F2: the sons begotten of the perfect (unit 21).
 - ⟦ἀνισταμένου⟧, F1 and F2: ⲡⲉⲧⲧ[…] wants a relative with a verb in ⲧ-, read as ⲡⲉⲧⲧ[ⲱⲟⲩⲛ], "the one who rises": the Lord rose first (unit 15) and rises from the dead in the next unit.
@@ -951,7 +982,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** ⟦The Lord rose⟧ from the dead. ⟦He did not become as⟧ he was, but ⟦his body was⟧ perfect. ⟦He had⟧ flesh, but this ⟦flesh⟧ is true flesh. ⟦Our flesh⟧ is not true, but ⟦we have⟧ an image of the true.
 
-*Layers, in words: witnessed 4 · read 15 · rule R 0 · received 0 · filled 19.*
+*Layers, in words: witnessed 4 · read 15 · rule R 0 · rule E 0 · received 0 · filled 19.*
 
 - No gap here is restored in the seat; every fill is F1, from the unit's own three contrasts (ⲁⲗⲗⲁ, ⲁⲗⲗⲁ, ⲁⲗⲗⲁ) and its surviving words. ⟦ὁ κύριος ἀνέστη⟧ also F2: he rose first (unit 15). The flesh of Jesus is the flesh that inherits (unit 17), also F2.
 - The fills against the seat's letters, in order:
@@ -972,7 +1003,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** The bridal bed is not for the beasts, nor is it for slaves, nor for defiled women; it is for free humans and for virgins.
 
-*Layers, in words: witnessed 4 · read 17 · rule R 0 · received 0 · filled 0.*
+*Layers, in words: witnessed 4 · read 17 · rule R 0 · rule E 0 · received 0 · filled 0.*
 
 - ⲡⲁⲥⲧⲟⲥ, ⲉⲗⲉⲩⲑⲉⲣⲟⲥ, ⲡⲁⲣⲑⲉⲛⲟⲥ are the Coptic's own Greek words: παρθένοι γάρ εἰσιν (Rev 14:4), in relation, with the free and the slaves of unit 2.
 
@@ -984,7 +1015,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** Through the Holy Spirit we are born again; and we are begotten through the Christ, in the two. We are anointed through the spirit; when we were begotten, we were yoked together. No one can see oneself either in water or in a mirror without light; nor again can you see in light without water or mirror. For this reason it is fitting to baptize in the two, in the light and the water. And the light is the anointing.
 
-*Layers, in words: witnessed 12 · read 48 · rule R 3 · received 0 · filled 0.*
+*Layers, in words: witnessed 12 · read 48 · rule R 3 · rule E 0 · received 0 · filled 0.*
 
 - ϫⲡⲟ ⲛ̄ⲕⲉⲥⲟⲡ is ἀναγεννάω (unit 52); ⲧⲱϩⲥ is χρίω; ϩⲱⲧⲣ̄ is συζεύγνυμι.
 - ⲉⲓⲁⲗ "mirror" is ἔσοπτρον, by rule R, the eastern word: one who looks at his face ἐν ἐσόπτρῳ and goes away and forgets (Jas 1:23–24). This is an eastern relation, and the vision's note on the mirror (*The Unfinished Original*, note 3). ⲭⲱⲣⲓⲥ is the Coptic's own Greek word.
@@ -997,7 +1028,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** There were three houses, places of offering, in Jerusalem. One was open to the west, and was called the holy. Another was open to the south, and was called the holy of the holy. The third was open to the east, and was called the holy of the holies, the place the high priest enters alone. The baptism is the holy house; the redemption is the holy of the holy; the holy of the holies is the bridal chamber. The [baptism] has the resurrection [and the] redemption; the redemption is in the bridal chamber; and the bridal chamber is in what is higher than ⟦them all⟧. You will not find ⟦anything like⟧ it. ⟦These⟧ are the ones who pray ⟦in⟧ Jerusalem, ⟦and love the new⟧ Jerusalem, ⟦praying for⟧ ⟦the⟧ Jerusalem, looking to ⟦the one coming down out of heaven⟧: those who are called the holy of the holies. ⟦When the⟧ veil ⟦was torn, the⟧ bridal bed ⟦was opened; no one goes into it⟧ but the image ⟦of the bridal chamber⟧ above. For this reason its veil was torn from top to bottom: for it was fitting that some from below go up.
 
-*Layers, in words: witnessed 15 · read 107 · rule R 3 · received 3 · filled 30.*
+*Layers, in words: witnessed 15 · read 107 · rule R 3 · rule E 0 · received 3 · filled 30.*
 
 - ⲟⲩⲏⲛ "open", the qualitative of ⲟⲩⲱⲛ, is ἀνοίγω, by rule R: θύραν ἠνεῳγμένην (Rev 3:8, Philadelphia); θύρα ἠνεῳγμένη ἐν τῷ οὐρανῷ … ἀνάβα ὧδε (4:1). The torn veil lets some from below go up.
 - Relation: the city has three gates on the east, three on the north, three on the south and three on the west (Rev 21:13). The temple of my God and the city of my God, τῆς καινῆς Ἱερουσαλὴμ ἡ καταβαίνουσα ἐκ τοῦ οὐρανοῦ (3:12). The unit's three houses face west, south and east, with the holy of holies to the east. That is recorded beside the vision's two fronts, as a relation and not as a direction.
@@ -1021,7 +1052,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** Those who have put on the perfect light, the powers do not see them and cannot seize them. One will put on this light in the mystery, in the yoking.
 
-*Layers, in words: witnessed 4 · read 22 · rule R 1 · received 0 · filled 0.*
+*Layers, in words: witnessed 4 · read 22 · rule R 1 · rule E 0 · received 0 · filled 0.*
 
 - ϩⲱⲧⲣ̄ as a noun, "yoking", is συζυγία, with the verb συζεύγνυμι (unit 20). ⲁⲙⲁϩⲧⲉ is κρατέω (unit 46).
 - A woman clothed with the sun (Rev 12:1) is in relation.
@@ -1030,15 +1061,16 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **Coptic.** ⲛⲉ ⲙʼⲡⲉⲧʼⲥϩⲓⲙⲉ ⲡⲱⲣϫ ⲉⲫⲟⲟⲩⲧ ⲛⲉⲥⲛⲁⲙⲟⲩ ⲁⲛ ⲡⲉ ⲙⲛ̅ ⲫⲟⲟⲩⲧʼ · ⲡⲉϥⲡⲱⲣϫ ⲛ̅ⲧⲁϥʼϣⲱⲡⲉ ⲛ̅ⲁⲣⲭⲏ ⲙ̅ⲡⲙⲟⲩ · ⲇⲓⲁ ⲧⲟⲩⲧⲟ ⲁⲡⲉⲭ<ⲣⲥ> ⲉⲓ ϫⲉⲕⲁⲁⲥ ⲡⲡⲱⲣϫ ⲛ̅ⲧⲁϩϣⲱⲡⲉ ϫⲓⲛʼ ϣⲟⲣⲡʼ ⲉϥⲛⲁⲥⲉϩⲱϥ ⲉⲣⲁⲧϥʼ ⲡⲁⲗⲓⲛʼ ⲛ̅ϥϩⲟⲧⲣⲟⲩ ⲙ̅ⲡⲥⲛⲁⲩ ⲁⲩⲱ ⲛⲉⲛⲧⲁϩⲙⲟⲩ ϩⲙ̅ ⲡⲡⲱⲣϫʼ ⲉϥⲛⲁϯ ⲛⲁⲩ ⲛ̅ⲛⲟⲩⲱⲛϩ ⲛ̅ϥϩⲟⲧⲣⲟⲩ · ϣⲁⲣⲉ ⲧⲥϩⲓⲙⲉ ⲇⲉ ϩⲱⲧⲣ̅ ⲁⲡⲉⲥϩⲁⲉⲓ ϩⲣⲁⲓ̈ ϩⲙ ⲡⲡⲁⲥⲧⲟⲥ ⲛⲉⲛⲧⲁϩⲱⲧⲣ̅ ⲇⲉ ϩⲙ̅ ⲡⲡⲁⲥⲧⲟⲥ ⲟⲩⲕⲉⲧⲓ ⲥⲉⲛⲁⲡⲱⲣϫʼ · ⲇⲓⲁ ⲧⲟⲩⲧⲟ ⲁⲉⲩϩⲁ ⲡⲱⲣϫʼ ⲁⲁⲇⲁⲙ ϫⲉ ⲛ̅ⲧⲁⲥϩⲱⲧⲣ̅ ⲉⲣⲟϥʼ ⲁⲛ ϩⲙ̅ ⲡⲡⲁⲥ̣[ⲧⲟ]ⲥ
 
-**Greek.** εἰ μὴ ἐχωρίσθη ἡ γυνὴ ἀπὸ τοῦ ἄρσενος, οὐκ ἂν ἀπέθνῃσκε μετὰ τοῦ ἄρσενος. ὁ χωρισμὸς αὐτοῦ ἐγένετο **ἀρχὴ** τοῦ θανάτου. διὰ τοῦτο ἦλθεν ὁ **Χριστός**, ἵνα τὸν χωρισμὸν τὸν γενόμενον ἀπ’ ἀρχῆς ἀνορθώσῃᴿ, καὶ **πάλιν** συζεύξῃ τοὺς δύο, καὶ τοῖς ἀποθανοῦσιν ἐν τῷ χωρισμῷ δῷ ζωὴν καὶ συζεύξῃ αὐτούς. ἡ **δὲ** γυνὴ συζεύγνυται τῷ ἀνδρὶᴿ αὐτῆς ἐν τῷ παστῷ· οἱ **δὲ** συζευχθέντες ἐν τῷ παστῷ **οὐκέτι** χωρισθήσονται. διὰ τοῦτο ἡ Εὕα ἐχωρίσθη ἀπὸ τοῦ **Ἀδάμ**, ὅτι οὐ συνεζεύχθη αὐτῷ ἐν τῷ παστῷ.
+**Greek.** εἰ γὰρᴱ μὴ ἐχωρίσθη ἡ γυνὴ ἀπὸ τοῦ ἄρσενος, οὐκ ἂν ἀπέθνῃσκε μετὰ τοῦ ἄρσενος. ὁ χωρισμὸς αὐτοῦ ἐγένετο **ἀρχὴ** τοῦ θανάτου. διὰ τοῦτο ἦλθεν ὁ **Χριστός**, ἵνα τὸν χωρισμὸν τὸν γενόμενον ἀπ’ ἀρχῆς ἀνορθώσῃᴿ, καὶ **πάλιν** συζεύξῃ τοὺς δύο, καὶ τοῖς ἀποθανοῦσιν ἐν τῷ χωρισμῷ δῷ ζωὴν καὶ συζεύξῃ αὐτούς. ἡ **δὲ** γυνὴ συζεύγνυται τῷ ἀνδρὶᴿ αὐτῆς ἐν τῷ παστῷ· οἱ **δὲ** συζευχθέντες ἐν τῷ παστῷ **οὐκέτι** χωρισθήσονται. διὰ τοῦτο ἡ Εὕα ἐχωρίσθη ἀπὸ τοῦ **Ἀδάμ**, ὅτι οὐ συνεζεύχθη αὐτῷ ἐν τῷ παστῷ.
 
-**English.** If the woman had not parted from the male, she would not die with the male. His parting became the beginning of death. For this reason the Christ came: to set right the parting that was from the beginning, and again to yoke the two; and to give life to those who died in the parting, and yoke them. And the woman is yoked to her husband in the bridal bed; and those yoked in the bridal bed will no longer be parted. For this reason Eve parted from Adam: it was not in the bridal bed that she was yoked to him.
+**English.** Forᴱ if the woman had not parted from the male, she would not die with the male. His parting became the beginning of death. For this reason the Christ came: to set right the parting that was from the beginning, and again to yoke the two; and to give life to those who died in the parting, and yoke them. And the woman is yoked to her husband in the bridal bed; and those yoked in the bridal bed will no longer be parted. For this reason Eve parted from Adam: it was not in the bridal bed that she was yoked to him.
 
-*Layers, in words: witnessed 7 · read 74 · rule R 2 · received 0 · filled 0.*
+*Layers, in words: witnessed 7 · read 74 · rule R 2 · rule E 1 · received 0 · filled 0.*
 
 - ⲥⲉϩ- ⲉⲣⲁⲧ⸗ "set right, set upright" is ἀνορθόω, by rule R, the eastern word (ἀνορθώσατε, Heb 12:12); as at unit 67.
 - ϩⲁⲓ "husband" is ἀνήρ, by rule R: the city prepared ὡς νύμφην κεκοσμημένην τῷ ἀνδρὶ αὐτῆς (Rev 21:2). ⲡⲱⲣϫ is χωρίζω, and its noun χωρισμός.
 - Those yoked will no longer be parted, as the pillar goes out no more (Rev 3:12): in relation.
+- Rule E: γάρ joins the unit to unit 62: the light is put on in the yoking, because the parting was the beginning of death and the yoking undoes it.
 
 ### 64 · ll. 680–692
 
@@ -1048,7 +1080,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** Adam's soul came to be from a breath. Its consort is the spirit; what was given him is his mother. [They took away] his soul, and gave him [a spirit] in its place. Since, when he was yoked, [he spoke] words higher than the powers, they envied him. ⟦They parted him from⟧ [the] spiritual yoking ⟦and the⟧ hidden ⟦union⟧. ⟦The powers were enraged, and sought a time to make⟧ a bridal bed for themselves alone, so that ⟦they might defile him⟧.
 
-*Layers, in words: witnessed 7 · read 39 · rule R 0 · received 4 · filled 16.*
+*Layers, in words: witnessed 7 · read 39 · rule R 0 · rule E 0 · received 4 · filled 16.*
 
 - ⲛⲓϥⲉ "breath" is πνοή (unit 37); πνοὴν ζωῆς (Gen 2:7 LXX) is a check. ⲃⲁⲥⲕⲁⲛⲉ is the Coptic's own Greek word.
 - The second half of the unit is a run of gaps with scattered letters: ]ⲣϫ, ]ⲱⲧⲣ̄ ⲙ̄ⲡⲛⲉⲩⲙⲁ[ⲧⲓⲕ…], ]ⲕⲏ ⲧⲉⲑⲏⲡ, ]ⲁⲉⲓϭⲉ ⲛ̄ϭⲓ ⲡⲉ[…], ⲛⲁⲩ ⲟⲩⲁⲁⲩ, ⲡ]ⲁⲥⲧⲟⲥ ϣⲓⲛⲁ. The fills restore the sense those words carry; they do not match letters.
@@ -1067,7 +1099,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** Jesus revealed ⟦at the⟧ Jordan the fullness [of the kingdom] of the heavens. The one [begotten] before the all was begotten again; the one anointed first was anointed again; the one redeemed redeemed in turn.
 
-*Layers, in words: witnessed 5 · read 17 · rule R 1 · received 3 · filled 2.*
+*Layers, in words: witnessed 5 · read 17 · rule R 1 · rule E 0 · received 3 · filled 2.*
 
 - ϭⲱⲗⲡ ⲉⲃⲟⲗ "uncover, reveal" is ἀποκαλύπτω, by rule R: Ἀποκάλυψις Ἰησοῦ Χριστοῦ (Rev 1:1), the book's first word. As at unit 66.
 - ⟦ἐπὶ τοῦ⟧, F1: the five letters before ⲡⲓⲟ]ⲣⲇⲁⲛⲏⲥ, read as ϩⲓϫⲛ̄.
@@ -1081,7 +1113,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** If it is fitting to tell a mystery: the Father of the all was yoked to the virgin who came down, and a fire shone for him on that day. He revealed the great bridal bed; for this reason his body, which came to be on that day, came out of the bridal bed as one who came to be from the bridegroom and the bride. So Jesus set up the all in it, through these; and it is fitting for each of the disciples to walk into his rest.
 
-*Layers, in words: witnessed 9 · read 59 · rule R 0 · received 0 · filled 0.*
+*Layers, in words: witnessed 9 · read 59 · rule R 0 · rule E 0 · received 0 · filled 0.*
 
 - The virgin who came down: the holy city καταβαίνουσαν ἐκ τοῦ οὐρανοῦ … ἡτοιμασμένην ὡς νύμφην (Rev 21:2), in relation. ὡς νυμφίος ἐκπορευόμενος ἐκ παστοῦ αὐτοῦ (Ps 18:6 LXX) is a check.
 - Into his rest: εἰσελθεῖν εἰς τὴν κατάπαυσιν αὐτοῦ (Heb 4:1–11), an eastern relation. The Coptic's own word is ἀνάπαυσις, kept.
@@ -1095,7 +1127,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** Adam came to be from two virgins: from the spirit, and from the virgin earth. For this reason the Christ was begotten of a virgin, to set right the stumbling that came to be in the beginning.
 
-*Layers, in words: witnessed 5 · read 23 · rule R 2 · received 0 · filled 0.*
+*Layers, in words: witnessed 5 · read 23 · rule R 2 · rule E 0 · received 0 · filled 0.*
 
 - ⲥⲗⲟⲟⲧⲉ "stumbling" is σκάνδαλον, by rule R (βαλεῖν σκάνδαλον, Rev 2:14, Pergamum). ϩⲛ̄ ⲧⲉϩⲟⲩⲉⲓⲧⲉ is ἐν ἀρχῇ, the Sahidic of Gen 1:1, a check.
 
@@ -1107,7 +1139,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** Two trees grow in paradise. One bears [beasts]; the other bears humans. Adam [ate] from the tree that bore beasts: [he became] a beast and begot beasts. For this reason the children of Adam worship the [beasts]. The tree ⟦whose⟧ fruit is ⟦the beasts⟧: ⟦from⟧ it they multiplied. ⟦But if Adam had eaten⟧ ⟦the fruit of the other tree, the⟧ fruit ⟦of the tree of life, which⟧ bears humans, ⟦the gods would worship⟧ the human. ⟦At first⟧ God made the human; ⟦and⟧ humans make God. So it is in the world: humans make gods and worship what they have made. It would be fitting for the gods to worship humans.
 
-*Layers, in words: witnessed 6 · read 62 · rule R 5 · received 4 · filled 28.*
+*Layers, in words: witnessed 6 · read 62 · rule R 5 · rule E 0 · received 4 · filled 28.*
 
 - ⲧⲁⲙⲓⲟ is ποιέω, God's making and the human's, as unit 1's note said; its noun is ποίημα. ἐποίησεν ὁ θεὸς τὸν ἄνθρωπον (Gen 1:27 LXX) is a check.
 - ϣⲏⲛ "tree" is ξύλον throughout, by rule R and as in the Greek Thomas 19 (πέντε ξύλα ἐν τῷ παραδείσῳ): ἐκ τοῦ ξύλου τῆς ζωῆς, ὅ ἐστιν ἐν τῷ παραδείσῳ τοῦ θεοῦ (Rev 2:7, Ephesus); the tree of life and its fruit (22:2). That is the F3 warrant for the fill ⟦τοῦ ξύλου τῆς ζωῆς⟧.
@@ -1133,7 +1165,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** As the truth is, the works of the human come from the human's power; for this reason they are called powers. The works are the human's children, who came to be from a rest. For this reason the human's power dwells in the works, and the rest is manifest in the children. And you will find this reaching through to the image: this is the human of the image, doing the works from power, and begetting the children from rest.
 
-*Layers, in words: witnessed 12 · read 64 · rule R 0 · received 0 · filled 0.*
+*Layers, in words: witnessed 12 · read 64 · rule R 0 · rule E 0 · received 0 · filled 0.*
 
 - ϣⲏⲣⲉ is υἱός throughout (units 2, 21, 25, 70); the English gives "children" where the Greek plural is general. ϭⲟⲙ and the Coptic's loan ⲇⲩⲛⲁⲙⲓⲥ are both δύναμις, as the unit sets them side by side.
 - ϫⲱⲧⲉ "pass through" is διήκω. ⲡⲟⲗⲓⲧⲉⲩⲉⲥⲑⲁⲓ, ⲁⲛⲁⲡⲁⲩⲥⲓⲥ, ϩⲓⲕⲟⲛⲓⲕⲟⲥ are the Coptic's own Greek words.
@@ -1146,7 +1178,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** In this world the slaves serve the free. In the kingdom of the heavens the free will minister to the slaves: the sons of the bridal chamber will minister to the sons of the marriage. The sons of the bridal chamber have one name, the rest. Being [together], they have no need to take a likeness, [since they have] the contemplation ⟦of his face, above⟧ perception. They are greater, ⟦and have authority⟧ over those in ⟦the world; they are above⟧ the glories of the ⟦nations, and have no need⟧ of them.
 
-*Layers, in words: witnessed 9 · read 44 · rule R 0 · received 3 · filled 17.*
+*Layers, in words: witnessed 9 · read 44 · rule R 0 · rule E 0 · received 3 · filled 17.*
 
 - ⲭⲣⲉⲓⲁ is the Coptic's own Greek word: οὐκ ἔχουσιν χρείαν φωτὸς λύχνου, and the city has no need of the sun (Rev 22:5; 21:23). This is the F3 warrant for the last fill.
 - ⟦τοῦ προσώπου αὐτοῦ ὑπὲρ τὴν⟧, F3: the trace ϥ before ]ⲑⲏⲥⲓⲥ (αἴσθησις), read as "his face": ὄψονται τὸ πρόσωπον αὐτοῦ (Rev 22:4).
@@ -1162,7 +1194,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** ⟦When Jesus⟧ went down into the water, ⟦he came up⟧ out ⟦of it⟧, so that he might redeem it; ⟦and⟧ those who have ⟦gone down⟧ in his name will be fulfilled. For he said: "[So] we shall fulfil all righteousness."
 
-*Layers, in words: witnessed 2 · read 16 · rule R 2 · received 1 · filled 6.*
+*Layers, in words: witnessed 2 · read 16 · rule R 2 · rule E 0 · received 1 · filled 6.*
 
 - ϫⲱⲕ ⲉⲃⲟⲗ "fulfil" is πληρόω, by rule R (οὐ γὰρ εὕρηκά σου ἔργα πεπληρωμένα, Rev 3:2, Sardis). The trace ]ⲕ ⲉⲃⲟⲗ before ⲛ̄ϭⲓ ⲛⲉⲛⲧⲁϩ[…] reads as the end of the same verb (F1). πρέπον ἐστὶν ἡμῖν πληρῶσαι πᾶσαν δικαιοσύνην (Matt 3:15) is a check; the Coptic's future governs.
 - The fills against the seat's letters, in order:
@@ -1179,7 +1211,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** Those who say they will die first and then rise are in error. If they do not first receive the resurrection while they live, when they die they will receive nothing. So too they speak of baptism, saying, "Baptism is a great thing," because if they receive it they will live.
 
-*Layers, in words: witnessed 3 · read 31 · rule R 2 · received 0 · filled 0.*
+*Layers, in words: witnessed 3 · read 31 · rule R 2 · rule E 0 · received 0 · filled 0.*
 
 - Relation: μακάριος καὶ ἅγιος ὁ ἔχων μέρος ἐν τῇ ἀναστάσει τῇ πρώτῃ· ἐπὶ τούτων ὁ δεύτερος θάνατος οὐκ ἔχει ἐξουσίαν (Rev 20:5–6). The resurrection received first; the second death of unit 48. Unit 15 returns.
 - The seat's [4 … ]4 before ⲥⲉⲣ̄ⲡⲗⲁⲛⲁⲥⲑⲉ is omitted.
@@ -1192,7 +1224,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** Philip the apostle said: "Joseph the carpenter planted a garden, because he needed wood for his craft. It was he who made the cross from the trees he planted, and his offspring hung on what he had planted. His offspring was Jesus, and the planting was the cross." But the tree of life is in the midst of the garden; and the olive tree, from which the anointing came to be: through it, the resurrection.
 
-*Layers, in words: witnessed 13 · read 50 · rule R 4 · received 0 · filled 0.*
+*Layers, in words: witnessed 13 · read 50 · rule R 4 · rule E 0 · received 0 · filled 0.*
 
 - The one place the body names Philip, and it names him speaking: Φίλιππος ὁ ἀπόστολος εἶπεν. The frame's sender (T1, frame §4.1) stands in the body here.
 - ϣⲉ "wood" and ϣⲏⲛ "tree" are both ξύλον. The Greek word joins the tree and the cross, which the Coptic keeps as two words. This is recorded, not argued. ὃς τὰς ἁμαρτίας ἡμῶν αὐτὸς ἀνήνεγκεν … ἐπὶ τὸ ξύλον (1 Pet 2:24) is an eastern check, and ὁ κρεμάμενος ἐπὶ ξύλου (Gal 3:13) a check. ⲟϣⲉ "hang" is κρεμάννυμι.
@@ -1208,7 +1240,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** This world is an eater of corpses: all the things eaten in it also die. The truth is an eater of life: for this reason none of those fed in the [truth] will die. From that place Jesus came, and brought food from there; and to those who wanted it he gave [life], so that they might not die.
 
-*Layers, in words: witnessed 2 · read 39 · rule R 1 · received 2 · filled 0.*
+*Layers, in words: witnessed 2 · read 39 · rule R 1 · rule E 0 · received 2 · filled 0.*
 
 - ⲁⲙⲕⲱⲱⲥ and ⲁⲙⲱⲛϩ are calques, as ⲁⲙⲣⲱⲙⲉ is at unit 36: πτωματοφάγος, ζωοφάγος. ⲕⲱⲱⲥ "corpse" is πτῶμα, by rule R: τὰ πτώματα αὐτῶν, the witnesses' bodies in the street (Rev 11:8–9). The eastern letters' ὧν τὰ κῶλα ἔπεσεν (Heb 3:17) is a plural idiom for the fallen; the singular κῶλον is a limb, and a compound on it would read "limb-eater", so it is not admissible here and the choice passes to Revelation (§3.1).
 - ⲥⲟⲛϣ "fed" is τρέφω, the qualitative of ⲥⲁⲛⲟⲩϣ (unit 25); ⲧⲣⲟⲫⲏ is the Coptic's own Greek word. ⲟⲩⲱⲙ is ἐσθίω throughout.
@@ -1221,7 +1253,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** God ⟦planted⟧ a garden; the human ⟦was in the⟧ garden. There are ⟦many trees⟧ ⟦in it⟧, and in ⟦the garden⟧ of God, ⟦the tree of life, the tree of the truth⟧. The things in it ⟦I eat as⟧ I wish. This garden [is the place where] they will say to me: "[Eat] this, or do not eat [that, as you] wish." The place where I will eat all things: the tree of knowledge is there. That one killed Adam; but here the tree of knowledge made the human live. The law was the tree. It has power to give the knowledge of good and evil; it neither made the human cease from evil, nor set the human in the good, but it made death for those who ate from it. For in its saying, "Eat this, do not eat that," it became the beginning of death.
 
-*Layers, in words: witnessed 12 · read 82 · rule R 3 · received 7 · filled 19.*
+*Layers, in words: witnessed 12 · read 82 · rule R 3 · rule E 0 · received 7 · filled 19.*
 
 - ⟦ἐφύτευσε⟧, F2: ⲁⲡⲛ[ⲟⲩⲧⲉ .]..ⲉ, read ⲧⲱϭ]ⲉ, "planted", Joseph's verb in unit 73. ἐφύτευσεν κύριος ὁ θεὸς παράδεισον (Gen 2:8 LXX) is a check.
 - ⟦ἦν ἐν τῷ⟧, F2: the place where Adam was (unit 11).
@@ -1239,7 +1271,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** The anointing is lord over the baptism: for from the anointing we were called Christians, not because of the baptism; and the Christ was called so because of the anointing. For the Father anointed the Son, and the Son anointed the apostles, and the apostles anointed us. Whoever has been anointed has the all: has the resurrection, the light, the cross, the Holy Spirit. The Father gave this to him in the bridal chamber; he received it. The Father came to be in the Son, and the Son in the Father. This [is the kingdom] of the heavens.
 
-*Layers, in words: witnessed 16 · read 64 · rule R 0 · received 3 · filled 0.*
+*Layers, in words: witnessed 16 · read 64 · rule R 0 · rule E 0 · received 3 · filled 0.*
 
 - The eastern letter that names the anointing is John's, the only New Testament text with χρῖσμα: ὑμεῖς χρῖσμα ἔχετε ἀπὸ τοῦ ἁγίου, καὶ οἴδατε πάντα; and τὸ χρῖσμα ὃ ἐλάβετε ἀπ’ αὐτοῦ μένει ἐν ὑμῖν (1 John 2:20, 27). Whoever is anointed "has the all". The Holy One is Philadelphia's speaker, ὁ ἅγιος (Rev 3:7). This is an eastern relation; ἐν τῷ υἱῷ καὶ ἐν τῷ πατρὶ μενεῖτε (1 John 2:24) is a check.
 - ϥⲟ ⲛ̄ϫⲟⲉⲓⲥ ⲉ- is κύριός ἐστι, as at unit 43; ⲧⲱϩⲥ is χρίω.
@@ -1252,7 +1284,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** The Lord said it well: "Some went into the kingdom of the heavens in play, and came out ⟦in play⟧." Someone ⟦said⟧, "⟦I am⟧ a Christian," ⟦and played⟧ again; and at once [he went] down into the water, and came ⟦up, lord⟧ over the all, because ⟦he did not think⟧ it a game. But ⟦whoever⟧ despises this ⟦is outside⟧ the kingdom of the [heavens]: ⟦for⟧ if anyone despises ⟦it⟧ and scorns it as a game, ⟦that one will come⟧ out in play. So it is too with the bread and the cup and the oil, even though there is another higher than these.
 
-*Layers, in words: witnessed 8 · read 53 · rule R 0 · received 2 · filled 16.*
+*Layers, in words: witnessed 8 · read 53 · rule R 0 · rule E 0 · received 2 · filled 16.*
 
 - ⲥⲱⲃⲉ "play, laugh" is παίζω throughout (unit 46). The Greek sets it beside the Coptic's own loan ⲡⲁⲓⲅⲛⲓⲟⲛ, παίγνιον, a pair the Coptic does not have. This is recorded, not argued.
 - The unit's middle is a run of gaps. The fills against the seat's letters, in order:
@@ -1278,7 +1310,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** The world came to be in a transgression. For the one who made it wanted to make it imperishable and deathless; he fell away, and did not reach his hope. For the world's imperishability was not, nor was the imperishability of the one who made the world. For imperishability is not of works but of sons; and nothing will be able to receive imperishability unless it becomes a son. And the one who cannot receive, how much less will that one be able to give?
 
-*Layers, in words: witnessed 12 · read 48 · rule R 5 · received 0 · filled 0.*
+*Layers, in words: witnessed 12 · read 48 · rule R 5 · rule E 0 · received 0 · filled 0.*
 
 - ⲁⲧⲧⲁⲕⲟ "imperishable" is ἄφθαρτος and ⲙⲛ̄ⲧⲁⲧⲧⲁⲕⲟ ἀφθαρσία, by rule R, the eastern word: κληρονομίαν ἄφθαρτον καὶ ἀμίαντον (1 Pet 1:4). The bare ⲧⲁⲕⲟ stays ἀπόλλυμι (units 37, 54). This is a stated exception, the privative's own Greek.
 - Imperishability is "not of works but of sons", as the works are the children at unit 69. ὁ νικῶν κληρονομήσει ταῦτα … καὶ αὐτὸς ἔσται μοι υἱός (Rev 21:7), in relation.
@@ -1292,7 +1324,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** The cup of prayer has wine and has water, laid down as the type of the blood over which thanks is given; and it is full of the Holy Spirit, and belongs to the wholly perfect human. When we drink this, we will receive for ourselves the perfect human. The living water is a body: it is fitting that we put on the living human. For this reason, when one is about to go down into the water, one strips, so as to put that one on.
 
-*Layers, in words: witnessed 6 · read 56 · rule R 1 · received 0 · filled 0.*
+*Layers, in words: witnessed 6 · read 56 · rule R 1 · rule E 0 · received 0 · filled 0.*
 
 - ⲙⲟⲩϩ "be full" is γέμω, by rule R. Revelation's bowls and cup: φιάλας χρυσᾶς γεμούσας θυμιαμάτων, αἵ εἰσιν αἱ προσευχαὶ τῶν ἁγίων (Rev 5:8); the golden ποτήριον γέμον of Babylon (17:4). The cup of prayer full of the Holy Spirit is the first of these turned.
 - The living water: ζωῆς πηγὰς ὑδάτων, ὕδωρ ζωῆς (Rev 7:17; 21:6; 22:1, 17), in relation.
@@ -1306,7 +1338,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** A horse begets a horse, a human begets a human, a god begets a god. So it is with [the bridegroom] and the [other] brides: ⟦they⟧ came to be from the ⟦bridal chamber⟧. There is no Jew ⟦who came⟧ from ⟦Greeks, while the law⟧ stood. And ⟦we came to be⟧ from the Jews, ⟦and became⟧ Christians; ⟦and you became that⟧; ⟦and⟧ they called those ⟦who are⟧ here the chosen race ⟦of God⟧, and the true human, and the Son of Man, and the seed of the Son of Man. This true race is named in the world. These are the place where the sons of the bridal chamber are.
 
-*Layers, in words: witnessed 10 · read 59 · rule R 0 · received 3 · filled 17.*
+*Layers, in words: witnessed 10 · read 59 · rule R 0 · rule E 0 · received 3 · filled 17.*
 
 - ⲡⲅⲉⲛⲟⲥ ⲉⲧⲥⲟⲧⲡ is γένος ἐκλεκτόν, the eastern letter's word for those it addresses: ὑμεῖς δὲ γένος ἐκλεκτόν (1 Pet 2:9). This is an eastern relation. ⲥⲟⲧⲡ is ἐκλεκτός as an epithet, and κρείσσων with ⲉ- (units 17, 47), a stated exception.
 - The fills against the seat's letters, in order:
@@ -1331,7 +1363,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** The yoking in this world is male and woman, the place of power and of weakness; in the aeon the likeness of the yoking is another, though we call them by these names. But there are others, higher than every name that is named, and higher than the strong. For where there is force, there are those better than power. Those are not one and another: both are this one alone. This is what will not be able to come up upon a heart of flesh.
 
-*Layers, in words: witnessed 6 · read 70 · rule R 0 · received 0 · filled 0.*
+*Layers, in words: witnessed 6 · read 70 · rule R 0 · rule E 0 · received 0 · filled 0.*
 
 - ⲉⲓⲛⲉ "likeness" is ὁμοιότης, with ὅμοιος (unit 87), apart from the Coptic's loan ⲉⲓⲇⲟⲥ (unit 90). ϫⲱⲱⲣⲉ "strong" is ἰσχυρός (ἄγγελον ἰσχυρόν, Rev 5:2; ἰσχυρὸς κύριος ὁ θεός, 18:8, in relation). ⲃⲓⲁ and ⲟⲛⲟⲙⲁⲍⲉ are the Coptic's own Greek words.
 - ⲉⲓ ⲉϩⲣⲁⲓ ⲉϫⲛ̄ ⲫⲏⲧ "come up upon the heart" is ἀναβαίνειν ἐπὶ καρδίαν (1 Cor 2:9; Isa 65:16–17 LXX, checks); ϩⲏⲧ ⲛ̄ⲥⲁⲣⲝ, καρδία σαρκίνη (Ezek 36:26 LXX, a check). ὑπεράνω … παντὸς ὀνόματος ὀνομαζομένου (Eph 1:21) is a check.
@@ -1344,7 +1376,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** All who have the all: is it not fitting that they know themselves wholly? Some, if they do not know themselves, will not enjoy what they have; but those who have learned themselves will enjoy it.
 
-*Layers, in words: witnessed 2 · read 25 · rule R 0 · received 0 · filled 0.*
+*Layers, in words: witnessed 2 · read 25 · rule R 0 · rule E 0 · received 0 · filled 0.*
 
 - ⲉⲓⲙⲉ "know, understand" is ἐπιγινώσκω, apart from ⲥⲟⲟⲩⲛ, οἶδα (units 12, 83). ⲁⲡⲟⲗⲁⲩⲉ is the Coptic's own Greek word.
 
@@ -1356,7 +1388,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** Not only will they be unable to seize the perfect human; they will not be able to see the perfect human, for if they see, they will seize. Otherwise no one will be able to acquire this grace, [unless] one puts on the perfect light [and] becomes perfect light oneself. Whoever has [put it] on will go ⟦into the bridal chamber⟧. This is the perfect ⟦light: it is fitting for us⟧ to become ⟦perfect humans⟧ before we come ⟦out of the world⟧. Whoever has ⟦not⟧ received the all ⟦from⟧ these places will ⟦not⟧ be able ⟦to be lord⟧ over that place, but ⟦will go to the⟧ Middle, as one not fulfilled. Only Jesus knows the end of that one.
 
-*Layers, in words: witnessed 8 · read 58 · rule R 3 · received 3 · filled 18.*
+*Layers, in words: witnessed 8 · read 58 · rule R 3 · rule E 0 · received 3 · filled 18.*
 
 - ϫⲡⲟ ⲛⲁϥ, with the reflexive dative, is κτάομαι (rule 2).
 - The fills, in order:
@@ -1374,7 +1406,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** The holy human is holy entirely, down to the body. For if the holy one has taken the bread, the holy one will make it holy, or the cup, or all the rest that is taken, making them clean; and how will the holy one not make the body clean too?
 
-*Layers, in words: witnessed 6 · read 30 · rule R 0 · received 0 · filled 0.*
+*Layers, in words: witnessed 6 · read 30 · rule R 0 · rule E 0 · received 0 · filled 0.*
 
 - ⲟⲩⲁⲁⲃ "holy" is ἅγιος: ὁ ἅγιος ἁγιασθήτω ἔτι (Rev 22:11); ὁ ἅγιος, Philadelphia's speaker (3:7). In relation.
 - ⲧⲟⲩⲃⲟ is καθαρίζω (unit 18); ⲥⲉⲉⲡⲉ is λοιπόν (units 25, 41).
@@ -1387,7 +1419,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** As Jesus fulfilled the water of the baptism, so he poured out death. For this reason we go down into the water, but we do not go down into death, so that we may not be poured out in the spirit of the world. When that spirit blows, it makes the winter come; when the Holy Spirit blows, the summer comes.
 
-*Layers, in words: witnessed 6 · read 39 · rule R 3 · received 0 · filled 0.*
+*Layers, in words: witnessed 6 · read 39 · rule R 3 · rule E 0 · received 0 · filled 0.*
 
 - ⲡⲱϩⲧ ⲉⲃⲟⲗ "pour out" is ἐκχέω, by rule R: the bowls poured out (ἐξέχεεν, Rev 16:1–17). ⲛⲓϥⲉ "blow" is πνέω, with its noun πνοή (unit 37): ἵνα μὴ πνέῃ ἄνεμος (Rev 7:1).
 - ϫⲱⲕ ⲉⲃⲟⲗ is πληρόω (unit 71). The winter and the summer of unit 4 return.
@@ -1400,7 +1432,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** Whoever has the knowledge of the truth is free; and the free one does not sin, for whoever does sin is the slave of sin. The mother is the truth, and the knowledge is the assent. Those whose part is not to sin, the world calls free. Those whose part is not to sin, the knowledge of the truth lifts up the heart: that is, it makes them free, and makes them lifted up over the whole place. But love builds. Whoever has become free through knowledge is a slave because of love, for those who have not yet been able to take up the freedom of knowledge; [and] knowledge makes them able [to become] free. Love [does not say] of anything that it [is] hers, ⟦nor seeks anything as⟧ hers. [It does not say, "This is mine"] or "That is mine", but "[All] is yours". Spiritual love is wine and fragrance. All who anoint themselves with it enjoy it; and those who stand outside them enjoy it too, while the anointed stand there. If those anointed with ointment withdraw from them and go, those not anointed, only standing outside them, remain again in their own foul smell. The Samaritan gave the wounded one nothing but wine and oil; it is nothing other than the ointment; and it healed the wounds. For love covers a multitude of sins.
 
-*Layers, in words: witnessed 46 · read 139 · rule R 1 · received 11 · filled 4.*
+*Layers, in words: witnessed 46 · read 139 · rule R 1 · rule E 0 · received 11 · filled 4.*
 
 - Love covers a multitude of sins is the eastern letters' own sentence: ἀγάπη καλύπτει πλῆθος ἁμαρτιῶν (1 Pet 4:8), and καλύψει πλῆθος ἁμαρτιῶν (Jas 5:20). The Coptic's present, ϩⲱⲃⲥ̄, is Peter's tense. This is an eastern relation.
 - ⲑⲉⲣⲁⲡⲉⲩⲉ and ⲡⲗⲏⲅⲏ are the Coptic's own Greek words, and Revelation's pair: ἡ πληγὴ τοῦ θανάτου αὐτοῦ ἐθεραπεύθη (Rev 13:3, 12). The beast's wound healed; here love heals the wounds. In relation.
@@ -1417,7 +1449,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** The one a woman loves: those she will beget resemble him. If it is her husband, they resemble her husband; if it is an adulterer, they resemble the adulterer. Often, if a woman sleeps with her husband by necessity while her heart is with the adulterer she has union with, the child she bears she bears resembling the adulterer. But you who are with the Son of God, do not love the world, but love the Lord, so that those you will beget may not come to resemble the world, but may come to resemble the Lord.
 
-*Layers, in words: witnessed 6 · read 69 · rule R 5 · received 0 · filled 0.*
+*Layers, in words: witnessed 6 · read 69 · rule R 5 · rule E 0 · received 0 · filled 0.*
 
 - The body turns here to its addressees, in the second person plural: ὑμεῖς δὲ … μὴ ἀγαπᾶτε τὸν κόσμον. The eastern letter says the same words: μὴ ἀγαπᾶτε τὸν κόσμον (1 John 2:15). This is an eastern relation, and the letter's voice in the body.
 - ⲙⲓⲥⲉ "bear" is τίκτω, by rule R: the woman in travail, ἵνα ὅταν τέκῃ (Rev 12:2, 4, 5). ϫⲡⲟ stays γεννάω. ⲉⲓⲛⲉ "resemble" is ὅμοιος (ὅμοιον υἱὸν ἀνθρώπου, Rev 1:13). ⲛⲟⲉⲓⲕ is μοιχός, with μοιχεία (unit 30).
@@ -1431,7 +1463,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** Human mixes with human, horse mixes with horse, ass mixes with ass: kinds mix with their own kin. So spirit mixes with spirit, and word has union with word, [and] light [has union with light]. If you become human, [the human] will love you; if you become [spirit], the spirit will be yoked to you; if you become word, the word will mix with you; if you become light, the light will have union with you; if you become one of those above, those above will rest upon you. If you become a horse, or an ass, or a calf, or a dog, or a sheep, or any other of the beasts that are outside and below, neither human nor spirit nor word nor light will be able to love you; neither those above nor those within will be able to rest in you; and you have no part in them.
 
-*Layers, in words: witnessed 23 · read 97 · rule R 1 · received 8 · filled 0.*
+*Layers, in words: witnessed 23 · read 97 · rule R 1 · rule E 0 · received 8 · filled 0.*
 
 - ϩⲟⲟⲣ "dog" is κύων: ἔξω οἱ κύνες (Rev 22:15). The beasts "outside" are the city's outside. In relation.
 - ⲙⲉⲣⲟⲥ is the Coptic's own Greek word: οὐκ ἔχεις μέρος. This is the F2 warrant for unit 50's ⟦τὸ μέρος αὐτῶν⟧, with Rev 20:6 and 22:19.
@@ -1446,7 +1478,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** One who is a slave unwillingly will be able to become free. One who has become free by the favour of the master, and has sold oneself into slavery, will no longer be able to become free.
 
-*Layers, in words: witnessed 4 · read 20 · rule R 0 · received 0 · filled 0.*
+*Layers, in words: witnessed 4 · read 20 · rule R 0 · rule E 0 · received 0 · filled 0.*
 
 - ϯ ⲉⲃⲟⲗ "sell" is πωλέω: no one can buy or sell (ἀγοράσαι ἢ πωλῆσαι) but the one with the mark (Rev 13:17). The cargo of Babylon, σωμάτων, καὶ ψυχὰς ἀνθρώπων (18:13), is in relation. The buying of unit 5 is the other side of this.
 
@@ -1458,7 +1490,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** The farming of the world is gathered into the storehouse through four kinds, through water and earth and wind and light; and God's farming likewise is through four, through faith and hope and love and knowledge. Our earth is faith, in which we take root; [and] the water is hope, through which we [are fed]; the wind is love, through which we grow; [and] the light is knowledge, through which we [ripen]. Grace is [fourfold]: it is earthly, it is [heavenly], ⟦it is from the new heaven, it is from⟧ the heaven of heaven, ⟦and in it⟧.
 
-*Layers, in words: witnessed 10 · read 62 · rule R 0 · received 7 · filled 11.*
+*Layers, in words: witnessed 10 · read 62 · rule R 0 · rule E 0 · received 7 · filled 11.*
 
 - ⲉⲓⲇⲟⲥ, ⲁⲡⲟⲑⲏⲕⲏ, ⲁⲩⲝⲁⲛⲉ, ⲭⲁⲣⲓⲥ are the Coptic's own Greek words. ⲡⲛⲉⲩⲙⲁ is here the wind, and the Greek keeps the Coptic's one word.
 - [ἀκμάζομεν], the received ⲡ[ⲱϩ] "ripen", by rule R: ἤκμασαν αἱ σταφυλαὶ αὐτῆς (Rev 14:18), the vintage of the earth. ⲥⲟⲉⲓϣ is βόσκω, as at units 11 and 21. ⲛⲟⲩⲛⲉ "root" gives ῥιζόω.
@@ -1472,7 +1504,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** [Blessed] is the one who has not [grieved] a soul. This is Jesus the Christ: he met the whole place, and burdened no one. For this reason blessed is the one of this kind, for this is a perfect human. For of this one the word asks us, since it is hard to set such a one upright. How shall we be able to achieve this great thing? How will such a one give rest to all? Before everything, it is not fitting to grieve anyone, whether great or small, unbeliever or believer, and then to give rest to those who rest in good things. There are some whom it profits to give rest to the one who is well. The one who does good cannot give rest to these, for that one does not take whatever that one wants; but neither can that one grieve them, not causing them affliction. But the one who is well sometimes grieves them: it is not so, but it is their own wickedness that grieves them. The one who has the nature gives joy to the good; but some, by this, are grieved badly.
 
-*Layers, in words: witnessed 29 · read 102 · rule R 1 · received 2 · filled 0.*
+*Layers, in words: witnessed 29 · read 102 · rule R 1 · rule E 0 · received 2 · filled 0.*
 
 - [λυπήσας], F1 as received: the unit's own ⲗⲩⲡⲉⲓ. ⲗⲩⲡⲉⲓ, ⲁⲡⲁⲛⲧⲁ, ⲃⲁⲣⲉⲓ, ⲕⲁⲧⲟⲣⲑⲟⲩ, ⲑⲗⲓⲃⲉ, ⲕⲁⲕⲓⲁ, ⲕⲁⲗⲱⲥ, ⲡⲓⲥⲧⲟⲥ, ⲁⲡⲓⲥⲧⲟⲥ are the Coptic's own Greek words. The loan ⲑⲗⲓⲃⲉ is θλίβω, so unit 10's fill is not θλίβω (see unit 10).
 - He burdened no one: οὐ βάλλω ἐφ’ ὑμᾶς ἄλλο βάρος (Rev 2:24, Thyatira), in relation; τοὺς μικροὺς καὶ τοὺς μεγάλους (Rev 11:18; 19:5; 20:12) as well.
@@ -1486,7 +1518,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** A householder acquired everything: son or slave, cattle or dog, pig or wheat, [or] barley or chaff, or grass or ⟦bones⟧, or meat and acorns. [And he was] wise, and knew the food of each. Before the sons he set bread ⟦and meat⟧; before the slaves he set ⟦castor oil⟧ [and grain]; and to the cattle [he threw barley] and chaff and grass; [to the] dogs he threw bones; [and to the pigs] he threw acorns and scraps of bread. So it is with the disciple of God: if wise, the disciple perceives what discipleship is. The bodily forms will not deceive the disciple, who will look at the disposition of the soul of each, and speak with each. There are many beasts in the world in human form. When the disciple knows them, to the pigs the disciple will throw acorns, to the cattle barley and chaff and grass, to the dogs bones; to the slaves the disciple will give the first things, to the sons the perfect.
 
-*Layers, in words: witnessed 29 · read 96 · rule R 1 · received 11 · filled 4.*
+*Layers, in words: witnessed 29 · read 96 · rule R 1 · rule E 0 · received 11 · filled 4.*
 
 - ϫⲡⲟ with goods for its object is κτάομαι (rule 2).
 - To the slaves the first things, to the sons the perfect: the eastern shaft's own image. Hebrews has τὰ στοιχεῖα τῆς ἀρχῆς, and milk; τελείων δέ ἐστιν ἡ στερεὰ τροφή; ἐπὶ τὴν τελειότητα φερώμεθα (Heb 5:12–6:1). This is an eastern relation; 1 Cor 3:1–2 is a check. Many beasts in human form: the number of the beast is ἀριθμὸς ἀνθρώπου (Rev 13:18), in relation.
@@ -1505,7 +1537,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** There is the Son of Man, and there is the son of the Son of Man. The Lord is the Son of Man; and the son of the Son of Man is the one created through the Son of Man. The Son of Man received from God the power to create; he also has the power to beget. Whoever has received the power to create is a creature; whoever has received the power to beget is an offspring. The one who creates cannot beget; the one who begets can create. They say, "The one who creates begets"; but that one's offspring is a creature. ⟦For this reason⟧ the offspring are not that one's sons but ⟦that one's creatures⟧. The one who creates works in the [open], and is [manifest]; the one who begets begets in [secret], and is hidden, ⟦being above⟧ the image. The one who creates creates [again] in the open; but the one who begets [begets] sons in secret. [No one can] know what [day the male] and the woman have union with one another, except the two alone. For the marriage of the world is a mystery to those who have taken wives. If the marriage of defilement is hidden, how much more is the undefiled marriage a true mystery! It is not of the flesh but pure; it is not of desire but of the will; it is not of the darkness or the night, but of the day and the light. A marriage, if stripped bare, has become fornication; and the bride fornicates not only if she receives the seed of another male, but even if she goes out of her bedchamber and is seen. Let her show herself only to her father and her mother, and to the friend of the bridegroom, and to the sons of the bridegroom: these are the ones whose part is to go in daily into the bridal chamber. Let the others desire even to hear her voice and to enjoy her ointment, and let them be fed from the crumbs that fall from the table, like the dogs. There are bridegrooms and brides of the bridal chamber. No one will be able to see the bridegroom and the bride unless one [becomes] this.
 
-*Layers, in words: witnessed 45 · read 238 · rule R 0 · received 14 · filled 5.*
+*Layers, in words: witnessed 45 · read 238 · rule R 0 · rule E 0 · received 14 · filled 5.*
 
 - ⲥⲱⲛⲧ "create" is κτίζω, its noun κτίσμα; ϫⲡⲟ "beget" is γεννάω, its noun γέννημα. The Greek keeps the unit's pair. ⲉⲣ ϩⲱⲃ is ἐργάζομαι.
 - ⟦τοῦτο⟧ and ⟦κτίσματα αὐτοῦ⟧, F1: the unit's own pair fills ⲛ[…] after ⲁⲗⲗⲁ, read ⲛ[ⲉϥⲥⲱⲛⲧ]. ⟦ὢν ὑπὲρ⟧, F2: the human of the image (unit 69); the letters ⲉϥⲟⲩⲁ[…] are unresolved.
@@ -1522,7 +1554,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** When Abraham ⟦rejoiced⟧ to see what he was to see, [he circumcised] the flesh of the foreskin, showing us that it is fitting to destroy the flesh.
 
-*Layers, in words: witnessed 1 · read 16 · rule R 0 · received 1 · filled 1.*
+*Layers, in words: witnessed 1 · read 16 · rule R 0 · rule E 0 · received 1 · filled 1.*
 
 - ⟦ἠγαλλιάσατο⟧, F3: the four letters after ⲁⲃⲣⲁϩⲁⲙ fill as ⲣⲁϣⲉ, "rejoice". χαίρωμεν καὶ ἀγαλλιῶμεν (Rev 19:7) gives the sense; Ἀβραὰμ … ἠγαλλιάσατο ἵνα ἴδῃ τὴν ἡμέραν τὴν ἐμήν (John 8:56) is a check.
 - ⲥⲃ̄ⲃⲉ is περιτέμνω; ⲧⲁⲙⲟ "show" is δηλόω, apart from ⲧⲥⲉⲃⲟ διδάσκω (unit 9); ⲧⲁⲕⲟ is ἀπόλλυμι. ⲁⲕⲣⲟⲃⲩⲥⲧⲓⲁ is the Coptic's own Greek word.
@@ -1535,7 +1567,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** [Most things] of the world, as long as their [insides] are hidden, [stand] and live; [if] they are made manifest, they die, after the [pattern] of the manifest human. [As long as] the human's entrails are hidden, the human lives; if the entrails are uncovered and come out, the human will die. So too the tree: while its root is hidden, it sprouts and thrives; if its root is uncovered, the tree withers. So it is with every birth in the world, not only the manifest but the hidden too. For as long as the root of wickedness is hidden, it is strong; but when it is known, it is dissolved; when it is made manifest, it perishes. For this reason the word says: "Already the axe is laid at the root of the trees." It will not cut: what is cut sprouts again. The axe digs down until it brings up the root. Jesus uprooted the root of the whole place; others did so in part. As for us, let each of us dig after the root of wickedness that is within, and pluck it out of the heart. It will be uprooted when we know it. But if we do not know it, it takes root in us and brings forth its fruits in our heart. It is lord over us; we are its slaves; it takes us captive, so that we do what we do [not] want, and what we want we do [not] do. It is strong because we have not known it; while it [exists], it is at work. Ignorance is the mother of [all evils]. Ignorance will go to [death, because] those who are from [ignorance] neither were, nor [are], nor will be. ⟦But those who are of the truth⟧ will be fulfilled when the whole truth is made manifest. For the truth is like ignorance: while hidden it rests in itself, but when made manifest and known it is glorified, inasmuch as it prevails over ignorance and error. It gives freedom. The word said: "If you know the truth, the truth will make you free." Ignorance is a slave; knowledge is freedom. If we know the truth, we will find the fruits of the truth within us; if we are yoked to it, it will receive our fullness.
 
-*Layers, in words: witnessed 47 · read 239 · rule R 6 · received 18 · filled 5.*
+*Layers, in words: witnessed 47 · read 239 · rule R 6 · rule E 0 · received 18 · filled 5.*
 
 - Those from ignorance οὔτε ἦσαν οὔτε εἰσὶν οὔτε ἔσονται: the three tenses of the one who is, and was, and is to come (Rev 1:4, 8; 4:8; unit 42), all denied. The beast ἦν καὶ οὐκ ἔστιν καὶ μέλλει ἀναβαίνειν … καὶ εἰς ἀπώλειαν ὑπάγει (17:8, 11). In relation.
 - ⟦οἱ δὲ ἐκ τῆς ἀληθείας⟧, F1 and F2: the six letters set against "those from ignorance", and those fed in the truth (unit 74). πᾶν ψεῦδος ἐκ τῆς ἀληθείας οὐκ ἔστιν (1 John 2:21) is an eastern check.
@@ -1552,7 +1584,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** Now we have the manifest things of creation. We say: they are the strong, the honoured; and the hidden are the weak, the despised. So it is with the manifest things of the truth: they are weak and despised, and the hidden are strong and honoured. The mysteries of the truth are manifest, being types and images; but the bedchamber is hidden: it is the holy in the holy. The veil at first covered how God governs the creation; but when the veil is torn and the things within are made manifest, this house will be left desolate, or rather it will be [destroyed]. And the whole godhead will flee [from] these places, but not into the holies [of the] holies: for it will not be able to mix with the unmixed [light] and the [unlacking] fullness. It will be under the wings of the cross, [and under] its arms. This ark will be [their] salvation when the flood of water prevails over them. If some are in the tribe of the priesthood, they will be able to go in within the veil with the high priest. For this reason the veil was not torn at the top only, since it would have opened to those above only; nor was it torn at the bottom only, since it would have been made manifest to those below only; but it was torn from top to bottom. Those above opened to us who are below, so that we may go into the hidden of the truth. This truly is the honoured, the strong. And we will go in there through despised types and weaknesses; they are despised beside the fulfilled glory. There is glory higher than glory; there is power higher than power. For this reason the perfect things were opened to us, with the hidden things of the truth; and the holies of the holies were revealed, and the bedchamber called us in.
 
-*Layers, in words: witnessed 35 · read 210 · rule R 7 · received 9 · filled 0.*
+*Layers, in words: witnessed 35 · read 210 · rule R 7 · rule E 0 · received 9 · filled 0.*
 
 - No gap in this unit is left open in the seat. The veil, the ark and the temple opened: ἠνοίγη ὁ ναὸς τοῦ θεοῦ ὁ ἐν τῷ οὐρανῷ, καὶ ὤφθη ἡ κιβωτὸς τῆς διαθήκης αὐτοῦ ἐν τῷ ναῷ αὐτοῦ (Rev 11:19). The door opened in heaven to those below, ἀνάβα ὧδε (4:1); Philadelphia's open door (3:8). All in relation. ⲟⲩⲉⲛ is ἀνοίγω, as at unit 61.
 - Within the veil with the high priest, the eastern shaft's own image: εἰσερχομένην εἰς τὸ ἐσώτερον τοῦ καταπετάσματος, ὅπου πρόδρομος ὑπὲρ ἡμῶν εἰσῆλθεν Ἰησοῦς … ἀρχιερεύς (Heb 6:19–20); διὰ τοῦ καταπετάσματος, τοῦτ’ ἔστιν τῆς σαρκὸς αὐτοῦ (10:19–20). This is an eastern relation. The tribes (Rev 7:4–8) and the priests (1:6; 5:10; 20:6) are in relation too.
@@ -1568,7 +1600,7 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 
 **English.** So long as it is hidden, wickedness is idle; but it has not been taken from the midst of the seed of the Holy Spirit: they are slaves of wickedness. But when it is revealed, then the perfect light will flow out upon everyone, and all who are in it will [receive] anointing. Then the slaves will become free, [and] the captives will be redeemed. [Every] plant [that] my Father who is in the heavens [has not] planted will be uprooted. Those who are parted will be yoked, ⟦and the empty⟧ will be filled. Everyone who will [go into] the bedchamber will kindle the [light]: for it is ⟦not⟧ like the marriages in ⟦these places⟧, which happen at night. The fire ⟦shines⟧ at night and goes out; but the mysteries of this marriage are fulfilled in the day and the light. That day does not set, nor its light. If anyone becomes a son of the bridal chamber, that one will receive the light. If anyone does not receive it while in these places, that one will not be able to receive it in the other place. Whoever has received that light will not be seen, nor can they seize that one; and no one will be able to trouble such a one, even while living in the world. And again, when that one comes out of the world, that one has already received the truth in the images. The world has become the aeon; for the aeon is fullness for that one; and being so, it is manifest to that one alone, not hidden in the darkness and the night, but hidden in a perfect day and a holy light.
 
-*Layers, in words: witnessed 32 · read 172 · rule R 3 · received 7 · filled 8.*
+*Layers, in words: witnessed 32 · read 172 · rule R 3 · rule E 0 · received 7 · filled 8.*
 
 - The world has become the aeon: ἐγένετο ἡ βασιλεία τοῦ κόσμου τοῦ κυρίου ἡμῶν καὶ τοῦ Χριστοῦ αὐτοῦ, καὶ βασιλεύσει εἰς τοὺς αἰῶνας τῶν αἰώνων (Rev 11:15). The day that does not set: νὺξ γὰρ οὐκ ἔσται ἐκεῖ … ὅτι κύριος ὁ θεὸς φωτίσει ἐπ’ αὐτούς (21:25; 22:5). The light that flows on all: ποταμὸν ὕδατος ζωῆς … ἐκπορευόμενον (22:1). All in relation. The frame's closing follows on these lines (frame §4.2).
 - The fills, in order:
@@ -1587,3 +1619,9 @@ The Greek of the body, in words, by layer (§0.1): witnessed 971 (13.2%); read 5
 ### The colophon (frame §4.3)
 
 ⲡⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲡⲕⲁⲧⲁ ⲫⲓⲗⲓⲡⲡⲟⲥ · τὸ εὐαγγέλιον τὸ κατὰ Φίλιππον · *the gospel according to Philip*
+
+## Versions
+
+- v0.1, 10–11 December 2026: the body composed, 97 units, with the frame's prescript, closing and colophon.
+- v0.2, 12 December 2026: the critical edition (§0.1). Layers marked in the Greek, rule R audited (§3.1), the fills of units 58, 68, 71, 77 and 80 set against the seat's letters, thirteen corrections in place.
+- v0.3, 12 December 2026: rule E, the epistle reading (rule 9, §3.2), with eleven joins; the readers' reports of DeepSeek and ChatGPT recorded (§3.2), and ChatGPT's three distinctions taken into §0.1 and rule 6.

@@ -1,8 +1,8 @@
-# The Letter of Philip: the Greek, reconstructed, with facing English (working file v0.2)
+# The Letter of Philip: the Greek, reconstructed, with facing English (working file v0.3)
 
-*A speculative reconstruction, marked as such throughout. TACHYON (Claude Opus 5.5) at the direction of Lee Sharks, 10 December 2026. Working file; not a deposit. Built from `body/` by `make_philip_greek.py`; the frame is PHILIP-FRAME-v0.1 §4. Version 0.2, 12 December 2026: the critical edition (§0.1). The file keeps its v0.1 name so that its links hold.*
+*A speculative reconstruction, marked as such throughout. TACHYON (Claude Opus 5.5) at the direction of Lee Sharks, 10 December 2026. Working file; not a deposit. Built from `body/` by `make_philip_greek.py`; the frame is PHILIP-FRAME-v0.1 §4. Revised 12 December 2026 (v0.2, v0.3; versions at the end). The file keeps its v0.1 name so that its links hold.*
 
-Lee Sharks, 2026-12-10 20:37: "we should prepare the greek edition of philip, with reconstructed epistolary framing… this is explicitly presented as a speculative reconstruction, marked." 20:39: "we fill in all the missing pieces according to the logic it is a revelation transform on the eastern front." 21:25: "the frame stands - lets start the body". 2026-12-12 02:10, on the critical edition: "yes, all of that, esp the critical edition reasoning while its still available. you are the one who knows".
+Lee Sharks, 2026-12-10 20:37: "we should prepare the greek edition of philip, with reconstructed epistolary framing… this is explicitly presented as a speculative reconstruction, marked." 20:39: "we fill in all the missing pieces according to the logic it is a revelation transform on the eastern front." 21:25: "the frame stands - lets start the body". 2026-12-12 02:10, on the critical edition: "yes, all of that, esp the critical edition reasoning while its still available. you are the one who knows". 02:44, on the rereading: "we want the answer to the question, "how does it read as an epistle?" to be, "remarkably well". let that be a rule for a rereading of the greek".
 
 ## 0. What is reconstructed
 
@@ -10,14 +10,15 @@ The Letter of Philip is the eastern letter that answers Philadelphia (Rev 3:7–
 
 This file sets the body in Greek, unit by unit, from the Coptic. It fills the gaps of the Coptic by the logic of the frame, the Revelation transform on the eastern front, and sets a facing English from the Greek. It makes no claim about the language in which the body was first written. "Composed from the Coptic" names an operation, not a history, as for the Greek Thomas (#1835, §0).
 
-## 0.1 The critical edition (v0.2)
+## 0.1 The critical edition
 
-The custody notebook (§5.19es) records that the critical edition of Philip owes a visible line between witnessed and authored Greek. Version 0.2 draws that line in the Greek of every unit, in four layers:
+The custody notebook (§5.19es) records that the critical edition of Philip owes a visible line between witnessed and authored Greek. Version 0.2 draws that line in the Greek of every unit, in layers:
 
-1. **Witnessed.** The Greek words the Coptic itself carries, its own loanwords and the particles it uses as Greek, are printed in **bold**. These are the only Greek words the manuscript has. They are found by matching each unit's Greek against the Coptic's letters, read as Greek letters, and checked by eye. Native Coptic words that only look like Greek are set aside in the build (`layers_v02.py`). The match can miss a loanword the Coptic spells far from its Greek, so the bold layer is a floor and not a ceiling.
+1. **Witnessed: Greek loanwords attested in the Coptic.** The Greek words the Coptic itself carries, its own loanwords and the particles it uses as Greek, are printed in **bold**. These are the only Greek words the manuscript has. What the bold witnesses is the word, not its form: the inflection the Greek gives it, and the syntax around it, are composed like the rest. They are found by matching each unit's Greek against the Coptic's letters, read as Greek letters, and checked by eye. Native Coptic words that only look like Greek are set aside in the build (`layers_v02.py`). The match can miss a loanword the Coptic spells far from its Greek, so the bold layer is a floor and not a ceiling.
 2. **Read.** Plain Greek is composed from the Coptic as it stands: one Coptic word, one Greek word (rule 2), given by its sense in the unit.
-3. **Chosen.** Where the Coptic word admits more than one Greek word, the Greek takes the transform source's word (rule R), and the word is marked ᴿ. §3.1 gives each choice, the words it was chosen among, and the source that settles it.
-4. **Authored.** Received restorations stand in [ ]; fills, and the frame, stand in ⟦ ⟧. Every fill names its tier, and is set against the seat's letter count in its note.
+3. **Chosen.** Where the Coptic word admits more than one Greek word, the Greek takes the transform source's word (rule R), and the word is marked ᴿ. §3.1 gives each choice, the words it was chosen among, and the source that settles it. The ᴿ count measures the declared applications of rule R. It does not measure every way the supposition of the frame may have shaped the rest of the Greek; choices made by sense alone are read (layer 2), and are open to the same audit.
+4. **Joined.** Where the Coptic sets two units side by side with no joining word, and the sense runs on, the Greek joins them with the particle a letter uses (rule E, v0.3), marked ᴱ. §3.2 gives the reading.
+5. **Authored.** Received restorations stand in [ ]; fills, and the frame, stand in ⟦ ⟧. Every fill names its tier, and is set against the seat's letter count in its note.
 
 Each unit closes on a count of its Greek words by layer. The totals are in §4.
 
@@ -59,9 +60,10 @@ The Coptic is printed from the seat's Unicode layer with the lines run together.
    - **F2**, Philip's own usage elsewhere;
    - **F3**, the transform source: Philadelphia, then the eastern letters, then Revelation.
 
-   Each fill names its tier and the letters it fills. Where the count and the fill disagree, the note says so. Letter counts in the seat's dots are approximate. No fill has been checked against the plates (the Claremont images are the control route, recorded at the seat, not yet used).
+   Each fill names its tier and the letters it fills. Where the count and the fill disagree, the note says so. A fill shows how the supposition completes a passage; it is not evidence for the supposition. An F3 fill, taken from the transform source, can never count as surviving support for the relation it supplies (unit 61's new Jerusalem coming down is the plainest case: its three houses facing west, south and east survive, the city is filled). What the surviving writing supports is read off the unbracketed Greek alone. Letter counts in the seat's dots are approximate. No fill has been checked against the plates (the Claremont images are the control route, recorded at the seat, not yet used).
 7. **Received restorations** stand as the conventional layer, in [ ], where they supply a word the surviving letters do not fix. A restoration that only completes a word whose identity the surviving letters fix is not marked in the Greek; the Coptic shows it.
 8. **Relations.** A note marked "Relation" records where a unit touches Philadelphia, the eastern letters or Revelation. A relation is not a direction (ruling of 2026-12-09, 12:12).
+9. **Rule E, the epistle reading (v0.3).** The Greek is reread as a letter, and the answer to the question "how does it read as an epistle?" is to be "remarkably well". Where the Coptic admits more than one Greek construction, the Greek takes the one under which the body reads as a letter. Its first use is the joins: the Coptic sets most units side by side without a joining word, and where the sense runs on from one unit to the next, the Greek joins them with δέ, γάρ or οὖν, as a letter's paragraphs are joined. A join is marked ᴱ, and the note gives what it joins and why. Where a unit opens on new matter it stays unjoined, as a letter's new paragraphs often are. Like rule R, rule E chooses among what the Coptic admits and changes no Coptic. The conventional reading is stated first (§3.2).
 
 **Sigla in the Greek and English:**
 - **bold**: a Greek word the Coptic itself carries (§0.1);
@@ -115,3 +117,22 @@ Two choices did not follow the order. ϩⲓⲉⲓⲃ was ἀρνίον, Revelati
 | ⲡⲱϩⲧ ⲉⲃⲟⲗ, pour out | ἐκχέω | none | eastern letters | Jude 11 | 85 |
 | ⲙⲓⲥⲉ, bear | τίκτω | none; γεννάω is ϫⲡⲟ's (rule 2) | eastern letters | Jas 1:15; Heb 6:7 | 87 |
 | ⲡⲱϩ, ripen | ἀκμάζω | πεπαίνω | Revelation | Rev 14:18 | 90 |
+
+### 3.2 The body as a letter (rule E)
+
+**The conventional reading.** The convention reads NHC II,3 as an anthology: a Valentinian florilegium of excerpts, gathered in the third century, extant only in Coptic, with its title a later attribution (*The Unfinished Original*, n. 16). On that reading the units are excerpts with no connection beyond catchwords, and the text has neither a sender, nor addressees, nor an epistolary frame. The units are set apart in the transcription by paragraph signs (%14), and most open with no joining word.
+
+**The reading under rule E.** Read as a letter, the body already carries what a letter carries, in the surviving Coptic and without the frame:
+- **A sender who speaks as "I" in the argument**, outside any quotation: "I find fault with the others" (17); "Would that I might ⟦become⟧ such a one" (35); "May I not be found in them" (48); "I do not speak of this fire" (51); "the place where I will eat all things" (75).
+- **An addressee spoken to as "you".** The second person argues back in a diatribe, in the singular: "You say the flesh will not rise; but tell me what will rise" (17); "you saw the spirit, you became spirit" (31); "If you say, I am a Jew" (35); "Do not fear the flesh, nor love it" (47); "If you become a horse" (88). It turns plural and direct once: "But you who are with the Son of God, do not love the world" (87).
+- **A "we" the sender shares with the readers**, in 23 units. It runs from the conversion formula, "when we were Hebrews we were orphans… when we became Christians" (3), through the sacraments (60, 79, 85, 96), to the closing work on the root of wickedness, "let each of us dig" (95).
+- **Paraenesis in the hortatory first person plural.** "Let us sow in the world" (4); "it is fitting for us to acquire the resurrection" (48); "it is fitting that we put on the living human" (79); "let each of us dig" (95).
+- **The Lord's sayings cited as a letter cites them** (13, 20, 42, 54, 56, 77), and the apostles' teaching as tradition received: "the apostles before us" (33); "the apostles said to the disciples" (25).
+- **The sender's name inside the body.** "Philip the apostle said" (73) is the letter's sender citing his own teaching, as the seer names himself inside his book: κἀγὼ Ἰωάννης (Rev 22:8).
+- **A closing that runs toward the promise.** The last units move to the bedchamber called open (96) and the day that does not set (97), where the frame's closing takes up the pillar and the city (PHILIP-FRAME §4.2).
+
+**The joins.** Rule E joins eleven units to the one before: 2, 3, 7, 8, 10, 17, 20, 46, 47, 51 and 63. The run of units 1–3 (making and being, the slave and the son, the dead and the living, the Hebrews), units 6–10 (the names and the powers), and units 45–47 (the marriage, the unclean spirits, the one who comes out of the world) then read as continuous argument. Each join's reason is in its unit's note. The unjoined openings are left as a letter leaves a new paragraph.
+
+**Readers' reports (2026-12-12, on v0.2).** Two external readings were taken on the working files, pasted by Lee Sharks; they are recorded here, not seated as captures.
+- DeepSeek read the Greek as a letter, "dense, veined, and returns to its images", and placed it "at the seam": an eastern address with a Pauline diatribe and conversion formula (17; 3). It is recorded here as a reading. Three of its particulars do not hold. Its list of garment units (2, 9, 17) has two units that do not concern garments. It sets the letter as "addressed to the circumcision… (James 1:1)", but the prescript addresses those who kept the word (PHILIP-FRAME §4.1), not the twelve tribes. And in unit 17, "his flesh is the word" comes before "I find fault", not after it. Its quotations of units 3 and 17 match this Greek.
+- ChatGPT asked for three distinctions, all taken into v0.3. The bold layer witnesses loanwords, not their Greek inflection or syntax (§0.1). The ᴿ count measures declared applications only (§0.1). And no fill counts as evidence for the relation it supplies (rule 6). It also proposed a test that is not yet run: Philip's surviving body, with the frame and every fill excluded, set against all seven letters and the whole of Revelation, by semantic relation and across alternative Greek renderings, reporting which Philadelphia relations persist. It also asked that the frame's operations T1–T8 show their differing tightness against ordinary epistolary convention; that is open in PHILIP-FRAME §2.

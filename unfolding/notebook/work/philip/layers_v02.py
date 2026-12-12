@@ -1,5 +1,6 @@
 """The four layers of the Greek (PHILIP-GREEK v0.2, §0.1): witnessed (bold),
-read (plain), chosen by rule R (marked ᴿ), authored ([ ] received, ⟦ ⟧ filled).
+read (plain), chosen by rule R (marked ᴿ), joined by rule E (marked ᴱ in the source,
+v0.3), authored ([ ] received, ⟦ ⟧ filled).
 
 witnessed: a Greek word whose letters the unit's Coptic carries, read as Greek
 letters (a loanword, or a particle the Coptic uses as Greek). Words of five
@@ -97,7 +98,7 @@ def mark(g, running):
     """Return (marked Greek, counts by layer)."""
     cop = coptic_plain(running)
     ctoks = coptic_tokens(cop)
-    counts = {"witnessed": 0, "read": 0, "R": 0, "received": 0, "filled": 0}
+    counts = {"witnessed": 0, "read": 0, "R": 0, "E": 0, "received": 0, "filled": 0}
     out, depth_fill, depth_rec, i = [], 0, 0, 0
     parts = re.split(r"(⟦|⟧|\[|\])", g)
     for p in parts:
@@ -111,6 +112,9 @@ def mark(g, running):
         def sub(m):
             w = m.group(0)
             core = w.rstrip("’")
+            if core.endswith("ᴱ"):
+                counts["received" if depth_rec else "E"] += 1
+                return w
             if rule_r(core, cop):
                 lay, txt = "R", f"{w}ᴿ"
             elif witnessed(core, ctoks):
