@@ -1,0 +1,366 @@
+{
+ "fronts": {
+  "calibration": {
+   "JAS": {
+    "front": "East",
+    "language": "West",
+    "theme": "West"
+   },
+   "1PE": {
+    "front": "East",
+    "language": "West",
+    "theme": "West"
+   },
+   "2PE": {
+    "front": "East",
+    "language": "West",
+    "theme": "West"
+   },
+   "1JN": {
+    "front": "East",
+    "language": "East",
+    "theme": "West"
+   },
+   "2JN": {
+    "front": "East",
+    "language": "East",
+    "theme": "West"
+   },
+   "3JN": {
+    "front": "East",
+    "language": "East",
+    "theme": "West"
+   },
+   "JUD": {
+    "front": "East",
+    "language": "West",
+    "theme": "West"
+   },
+   "HEB": {
+    "front": "East",
+    "language": "West",
+    "theme": "West"
+   },
+   "MAT": {
+    "front": "East",
+    "language": "West",
+    "theme": "West"
+   },
+   "JHN": {
+    "front": "East",
+    "language": "East",
+    "theme": "East"
+   },
+   "ROM": {
+    "front": "West",
+    "language": "West",
+    "theme": "West"
+   },
+   "1CO": {
+    "front": "West",
+    "language": "West",
+    "theme": "West"
+   },
+   "2CO": {
+    "front": "West",
+    "language": "West",
+    "theme": "West"
+   },
+   "GAL": {
+    "front": "West",
+    "language": "West",
+    "theme": "West"
+   },
+   "EPH": {
+    "front": "West",
+    "language": "West",
+    "theme": "West"
+   },
+   "PHP": {
+    "front": "West",
+    "language": "West",
+    "theme": "West"
+   },
+   "COL": {
+    "front": "West",
+    "language": "West",
+    "theme": "West"
+   },
+   "1TH": {
+    "front": "West",
+    "language": "West",
+    "theme": "West"
+   },
+   "2TH": {
+    "front": "West",
+    "language": "West",
+    "theme": "West"
+   },
+   "1TI": {
+    "front": "West",
+    "language": "West",
+    "theme": "West"
+   },
+   "2TI": {
+    "front": "West",
+    "language": "West",
+    "theme": "West"
+   },
+   "TIT": {
+    "front": "West",
+    "language": "West",
+    "theme": "West"
+   },
+   "PHM": {
+    "front": "West",
+    "language": "West",
+    "theme": "West"
+   },
+   "LUK": {
+    "front": "West",
+    "language": "East",
+    "theme": "East"
+   },
+   "MRK": {
+    "front": "West",
+    "language": "East",
+    "theme": "East"
+   }
+  },
+  "accuracy": {
+   "language": 0.68,
+   "theme": 0.56
+  },
+  "philip": {
+   "C": {
+    "East": {
+     "language": 0.5781,
+     "language_sd": 0.0205,
+     "theme": 0.7803,
+     "theme_sd": 0.0183
+    },
+    "West": {
+     "language": 0.5556,
+     "language_sd": 0.0173,
+     "theme": 0.7975,
+     "theme_sd": 0.0182
+    }
+   },
+   "D": {
+    "East": {
+     "language": 0.2266,
+     "language_sd": 0.0206,
+     "theme": 0.6341,
+     "theme_sd": 0.0202
+    },
+    "West": {
+     "language": 0.2396,
+     "language_sd": 0.0198,
+     "theme": 0.6434,
+     "theme_sd": 0.0173
+    }
+   }
+  }
+ },
+ "letters": {
+  "calibration": {
+   "JAS": {
+    "front": "East letters",
+    "language": "West letters",
+    "theme": "West letters"
+   },
+   "1PE": {
+    "front": "East letters",
+    "language": "West letters",
+    "theme": "West letters"
+   },
+   "2PE": {
+    "front": "East letters",
+    "language": "East letters",
+    "theme": "East letters"
+   },
+   "1JN": {
+    "front": "East letters",
+    "language": "West letters",
+    "theme": "West letters"
+   },
+   "2JN": {
+    "front": "East letters",
+    "language": "East letters",
+    "theme": "West letters"
+   },
+   "3JN": {
+    "front": "East letters",
+    "language": "East letters",
+    "theme": "West letters"
+   },
+   "JUD": {
+    "front": "East letters",
+    "language": "East letters",
+    "theme": "East letters"
+   },
+   "HEB": {
+    "front": "East letters",
+    "language": "West letters",
+    "theme": "West letters"
+   },
+   "ROM": {
+    "front": "West letters",
+    "language": "West letters",
+    "theme": "West letters"
+   },
+   "1CO": {
+    "front": "West letters",
+    "language": "West letters",
+    "theme": "West letters"
+   },
+   "2CO": {
+    "front": "West letters",
+    "language": "West letters",
+    "theme": "West letters"
+   },
+   "GAL": {
+    "front": "West letters",
+    "language": "West letters",
+    "theme": "West letters"
+   },
+   "EPH": {
+    "front": "West letters",
+    "language": "West letters",
+    "theme": "West letters"
+   },
+   "PHP": {
+    "front": "West letters",
+    "language": "West letters",
+    "theme": "West letters"
+   },
+   "COL": {
+    "front": "West letters",
+    "language": "West letters",
+    "theme": "West letters"
+   },
+   "1TH": {
+    "front": "West letters",
+    "language": "West letters",
+    "theme": "West letters"
+   },
+   "2TH": {
+    "front": "West letters",
+    "language": "West letters",
+    "theme": "West letters"
+   },
+   "1TI": {
+    "front": "West letters",
+    "language": "West letters",
+    "theme": "West letters"
+   },
+   "2TI": {
+    "front": "West letters",
+    "language": "West letters",
+    "theme": "East letters"
+   },
+   "TIT": {
+    "front": "West letters",
+    "language": "West letters",
+    "theme": "East letters"
+   },
+   "PHM": {
+    "front": "West letters",
+    "language": "West letters",
+    "theme": "West letters"
+   }
+  },
+  "accuracy": {
+   "language": 0.81,
+   "theme": 0.619
+  },
+  "philip": {
+   "C": {
+    "East letters": {
+     "language": 0.5186,
+     "language_sd": 0.0181,
+     "theme": 0.82,
+     "theme_sd": 0.015
+    },
+    "West letters": {
+     "language": 0.5142,
+     "language_sd": 0.0189,
+     "theme": 0.8094,
+     "theme_sd": 0.0169
+    }
+   },
+   "D": {
+    "East letters": {
+     "language": 0.2642,
+     "language_sd": 0.0206,
+     "theme": 0.7313,
+     "theme_sd": 0.015
+    },
+    "West letters": {
+     "language": 0.2834,
+     "language_sd": 0.022,
+     "theme": 0.6917,
+     "theme_sd": 0.0152
+    }
+   }
+  }
+ },
+ "gospels": {
+  "calibration": {
+   "MAT": {
+    "front": "Matthew and John",
+    "language": "Luke and Mark",
+    "theme": "Luke and Mark"
+   },
+   "JHN": {
+    "front": "Matthew and John",
+    "language": "Luke and Mark",
+    "theme": "Luke and Mark"
+   },
+   "LUK": {
+    "front": "Luke and Mark",
+    "language": "Matthew and John",
+    "theme": "Matthew and John"
+   },
+   "MRK": {
+    "front": "Luke and Mark",
+    "language": "Matthew and John",
+    "theme": "Matthew and John"
+   }
+  },
+  "accuracy": {
+   "language": 0.0,
+   "theme": 0.0
+  },
+  "philip": {
+   "C": {
+    "Matthew and John": {
+     "language": 0.5494,
+     "language_sd": 0.0181,
+     "theme": 0.7385,
+     "theme_sd": 0.018
+    },
+    "Luke and Mark": {
+     "language": 0.5029,
+     "language_sd": 0.0165,
+     "theme": 0.7334,
+     "theme_sd": 0.0179
+    }
+   },
+   "D": {
+    "Matthew and John": {
+     "language": 0.1874,
+     "language_sd": 0.0176,
+     "theme": 0.575,
+     "theme_sd": 0.0167
+    },
+    "Luke and Mark": {
+     "language": 0.1496,
+     "language_sd": 0.0145,
+     "theme": 0.559,
+     "theme_sd": 0.0168
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,616 @@
+{
+ "coverage": "lexical (ROOT2 frequencies) and thematic (Louw–Nida domain frequencies). Not seen: syntax, relations of role, order,",
+ "calibration": {
+  "JAS": {
+   "group": "Catholic",
+   "language_first": "Pauline",
+   "theme_first": "Pauline",
+   "language_order": [
+    "Pauline",
+    "Apostolic Fathers",
+    "Catholic",
+    "Hebrews"
+   ],
+   "theme_order": [
+    "Pauline",
+    "Catholic",
+    "Apostolic Fathers",
+    "Hebrews"
+   ]
+  },
+  "1PE": {
+   "group": "Catholic",
+   "language_first": "Apostolic Fathers",
+   "theme_first": "Apostolic Fathers",
+   "language_order": [
+    "Apostolic Fathers",
+    "Pauline",
+    "Catholic",
+    "Hebrews"
+   ],
+   "theme_order": [
+    "Apostolic Fathers",
+    "Catholic",
+    "Pauline",
+    "Hebrews"
+   ]
+  },
+  "2PE": {
+   "group": "Catholic",
+   "language_first": "Catholic",
+   "theme_first": "Hebrews",
+   "language_order": [
+    "Catholic",
+    "Apostolic Fathers",
+    "Pauline",
+    "Hebrews"
+   ],
+   "theme_order": [
+    "Hebrews",
+    "Catholic",
+    "Pauline",
+    "Apostolic Fathers"
+   ]
+  },
+  "1JN": {
+   "group": "Catholic",
+   "language_first": "Apostolic Fathers",
+   "theme_first": "Apostolic Fathers",
+   "language_order": [
+    "Apostolic Fathers",
+    "John",
+    "Pauline",
+    "Catholic"
+   ],
+   "theme_order": [
+    "Apostolic Fathers",
+    "Pauline",
+    "Catholic",
+    "Hebrews"
+   ]
+  },
+  "2JN": {
+   "group": "Catholic",
+   "language_first": "Catholic",
+   "theme_first": "Pauline",
+   "language_order": [
+    "Catholic",
+    "Apostolic Fathers",
+    "John",
+    "Pauline"
+   ],
+   "theme_order": [
+    "Pauline",
+    "Apostolic Fathers",
+    "John",
+    "Catholic"
+   ]
+  },
+  "3JN": {
+   "group": "Catholic",
+   "language_first": "Catholic",
+   "theme_first": "Pauline",
+   "language_order": [
+    "Catholic",
+    "Apostolic Fathers",
+    "Pauline",
+    "John"
+   ],
+   "theme_order": [
+    "Pauline",
+    "Catholic",
+    "Apostolic Fathers",
+    "Acts"
+   ]
+  },
+  "JUD": {
+   "group": "Catholic",
+   "language_first": "Catholic",
+   "theme_first": "Catholic",
+   "language_order": [
+    "Catholic",
+    "Apostolic Fathers",
+    "Pauline",
+    "Hebrews"
+   ],
+   "theme_order": [
+    "Catholic",
+    "Pauline",
+    "Apostolic Fathers",
+    "Hebrews"
+   ]
+  },
+  "ROM": {
+   "group": "Pauline",
+   "language_first": "Pauline",
+   "theme_first": "Pauline",
+   "language_order": [
+    "Pauline",
+    "Apostolic Fathers",
+    "Catholic",
+    "Hebrews"
+   ],
+   "theme_order": [
+    "Pauline",
+    "Catholic",
+    "Apostolic Fathers",
+    "Hebrews"
+   ]
+  },
+  "1CO": {
+   "group": "Pauline",
+   "language_first": "Pauline",
+   "theme_first": "Apostolic Fathers",
+   "language_order": [
+    "Pauline",
+    "Apostolic Fathers",
+    "Catholic",
+    "Acts"
+   ],
+   "theme_order": [
+    "Apostolic Fathers",
+    "Pauline",
+    "Catholic",
+    "Hebrews"
+   ]
+  },
+  "2CO": {
+   "group": "Pauline",
+   "language_first": "Pauline",
+   "theme_first": "Pauline",
+   "language_order": [
+    "Pauline",
+    "Apostolic Fathers",
+    "Catholic",
+    "Hebrews"
+   ],
+   "theme_order": [
+    "Pauline",
+    "Apostolic Fathers",
+    "Catholic",
+    "Hebrews"
+   ]
+  },
+  "GAL": {
+   "group": "Pauline",
+   "language_first": "Pauline",
+   "theme_first": "Pauline",
+   "language_order": [
+    "Pauline",
+    "Apostolic Fathers",
+    "Catholic",
+    "Hebrews"
+   ],
+   "theme_order": [
+    "Pauline",
+    "Apostolic Fathers",
+    "Hebrews",
+    "Catholic"
+   ]
+  },
+  "EPH": {
+   "group": "Pauline",
+   "language_first": "Pauline",
+   "theme_first": "Apostolic Fathers",
+   "language_order": [
+    "Pauline",
+    "Apostolic Fathers",
+    "Catholic",
+    "Hebrews"
+   ],
+   "theme_order": [
+    "Apostolic Fathers",
+    "Pauline",
+    "Catholic",
+    "Hebrews"
+   ]
+  },
+  "PHP": {
+   "group": "Pauline",
+   "language_first": "Pauline",
+   "theme_first": "Pauline",
+   "language_order": [
+    "Pauline",
+    "Apostolic Fathers",
+    "Catholic",
+    "Hebrews"
+   ],
+   "theme_order": [
+    "Pauline",
+    "Apostolic Fathers",
+    "Catholic",
+    "Hebrews"
+   ]
+  },
+  "COL": {
+   "group": "Pauline",
+   "language_first": "Pauline",
+   "theme_first": "Pauline",
+   "language_order": [
+    "Pauline",
+    "Apostolic Fathers",
+    "Catholic",
+    "Acts"
+   ],
+   "theme_order": [
+    "Pauline",
+    "Apostolic Fathers",
+    "Catholic",
+    "Hebrews"
+   ]
+  },
+  "1TH": {
+   "group": "Pauline",
+   "language_first": "Pauline",
+   "theme_first": "Pauline",
+   "language_order": [
+    "Pauline",
+    "Apostolic Fathers",
+    "Catholic",
+    "Acts"
+   ],
+   "theme_order": [
+    "Pauline",
+    "Apostolic Fathers",
+    "Catholic",
+    "Hebrews"
+   ]
+  },
+  "2TH": {
+   "group": "Pauline",
+   "language_first": "Pauline",
+   "theme_first": "Pauline",
+   "language_order": [
+    "Pauline",
+    "Apostolic Fathers",
+    "Catholic",
+    "Acts"
+   ],
+   "theme_order": [
+    "Pauline",
+    "Apostolic Fathers",
+    "Catholic",
+    "Hebrews"
+   ]
+  },
+  "1TI": {
+   "group": "Pauline",
+   "language_first": "Pauline",
+   "theme_first": "Pauline",
+   "language_order": [
+    "Pauline",
+    "Apostolic Fathers",
+    "Catholic",
+    "Acts"
+   ],
+   "theme_order": [
+    "Pauline",
+    "Catholic",
+    "Hebrews",
+    "Apostolic Fathers"
+   ]
+  },
+  "2TI": {
+   "group": "Pauline",
+   "language_first": "Pauline",
+   "theme_first": "Pauline",
+   "language_order": [
+    "Pauline",
+    "Apostolic Fathers",
+    "Catholic",
+    "Hebrews"
+   ],
+   "theme_order": [
+    "Pauline",
+    "Catholic",
+    "Hebrews",
+    "Apostolic Fathers"
+   ]
+  },
+  "TIT": {
+   "group": "Pauline",
+   "language_first": "Pauline",
+   "theme_first": "Catholic",
+   "language_order": [
+    "Pauline",
+    "Apostolic Fathers",
+    "Catholic",
+    "Hebrews"
+   ],
+   "theme_order": [
+    "Catholic",
+    "Pauline",
+    "Apostolic Fathers",
+    "Hebrews"
+   ]
+  },
+  "PHM": {
+   "group": "Pauline",
+   "language_first": "Pauline",
+   "theme_first": "Pauline",
+   "language_order": [
+    "Pauline",
+    "Apostolic Fathers",
+    "Catholic",
+    "Acts"
+   ],
+   "theme_order": [
+    "Pauline",
+    "Catholic",
+    "Apostolic Fathers",
+    "Hebrews"
+   ]
+  },
+  "MAT": {
+   "group": "Synoptics",
+   "language_first": "Synoptics",
+   "theme_first": "Synoptics",
+   "language_order": [
+    "Synoptics",
+    "John",
+    "Acts",
+    "Apostolic Fathers"
+   ],
+   "theme_order": [
+    "Synoptics",
+    "Acts",
+    "John",
+    "Hebrews"
+   ]
+  },
+  "MRK": {
+   "group": "Synoptics",
+   "language_first": "Synoptics",
+   "theme_first": "Synoptics",
+   "language_order": [
+    "Synoptics",
+    "John",
+    "Acts",
+    "Apostolic Fathers"
+   ],
+   "theme_order": [
+    "Synoptics",
+    "Acts",
+    "John",
+    "Hebrews"
+   ]
+  },
+  "LUK": {
+   "group": "Synoptics",
+   "language_first": "Synoptics",
+   "theme_first": "Synoptics",
+   "language_order": [
+    "Synoptics",
+    "Acts",
+    "John",
+    "Apostolic Fathers"
+   ],
+   "theme_order": [
+    "Synoptics",
+    "Acts",
+    "John",
+    "Hebrews"
+   ]
+  }
+ },
+ "philip": {
+  "C": {
+   "language_order": [
+    "John",
+    "Apostolic Fathers",
+    "Pauline",
+    "Synoptics",
+    "Catholic",
+    "Acts",
+    "Hebrews",
+    "Revelation"
+   ],
+   "theme_order": [
+    "Apostolic Fathers",
+    "Catholic",
+    "Pauline",
+    "Hebrews",
+    "John",
+    "Synoptics",
+    "Acts",
+    "Revelation"
+   ],
+   "scores": {
+    "Catholic": {
+     "language": 0.4995,
+     "language_sd": 0.0166,
+     "theme": 0.8143,
+     "theme_sd": 0.0154
+    },
+    "Pauline": {
+     "language": 0.5172,
+     "language_sd": 0.0174,
+     "theme": 0.8083,
+     "theme_sd": 0.0169
+    },
+    "Synoptics": {
+     "language": 0.5095,
+     "language_sd": 0.019,
+     "theme": 0.7303,
+     "theme_sd": 0.0188
+    },
+    "John": {
+     "language": 0.5518,
+     "language_sd": 0.0181,
+     "theme": 0.7443,
+     "theme_sd": 0.0194
+    },
+    "Acts": {
+     "language": 0.4426,
+     "language_sd": 0.016,
+     "theme": 0.7152,
+     "theme_sd": 0.017
+    },
+    "Revelation": {
+     "language": 0.3795,
+     "language_sd": 0.0161,
+     "theme": 0.7021,
+     "theme_sd": 0.0169
+    },
+    "Hebrews": {
+     "language": 0.439,
+     "language_sd": 0.0164,
+     "theme": 0.786,
+     "theme_sd": 0.0157
+    },
+    "Apostolic Fathers": {
+     "language": 0.5469,
+     "language_sd": 0.0183,
+     "theme": 0.8388,
+     "theme_sd": 0.0143
+    }
+   }
+  },
+  "D": {
+   "language_order": [
+    "Pauline",
+    "Apostolic Fathers",
+    "Catholic",
+    "John",
+    "Hebrews",
+    "Acts",
+    "Synoptics",
+    "Revelation"
+   ],
+   "theme_order": [
+    "Apostolic Fathers",
+    "Hebrews",
+    "Catholic",
+    "Pauline",
+    "Revelation",
+    "Synoptics",
+    "John",
+    "Acts"
+   ],
+   "scores": {
+    "Catholic": {
+     "language": 0.272,
+     "language_sd": 0.0173,
+     "theme": 0.7167,
+     "theme_sd": 0.0155
+    },
+    "Pauline": {
+     "language": 0.2847,
+     "language_sd": 0.0209,
+     "theme": 0.6902,
+     "theme_sd": 0.0159
+    },
+    "Synoptics": {
+     "language": 0.1511,
+     "language_sd": 0.0141,
+     "theme": 0.571,
+     "theme_sd": 0.0147
+    },
+    "John": {
+     "language": 0.2122,
+     "language_sd": 0.0194,
+     "theme": 0.5474,
+     "theme_sd": 0.0169
+    },
+    "Acts": {
+     "language": 0.1683,
+     "language_sd": 0.0145,
+     "theme": 0.5446,
+     "theme_sd": 0.017
+    },
+    "Revelation": {
+     "language": 0.1307,
+     "language_sd": 0.0126,
+     "theme": 0.663,
+     "theme_sd": 0.0163
+    },
+    "Hebrews": {
+     "language": 0.201,
+     "language_sd": 0.0155,
+     "theme": 0.7231,
+     "theme_sd": 0.016
+    },
+    "Apostolic Fathers": {
+     "language": 0.2753,
+     "language_sd": 0.0191,
+     "theme": 0.7254,
+     "theme_sd": 0.0146
+    }
+   }
+  },
+  "A0": {
+   "language_order": [
+    "John",
+    "Apostolic Fathers",
+    "Pauline",
+    "Synoptics",
+    "Catholic",
+    "Acts",
+    "Hebrews",
+    "Revelation"
+   ],
+   "theme_order": [
+    "Apostolic Fathers",
+    "Catholic",
+    "Pauline",
+    "Hebrews",
+    "John",
+    "Synoptics",
+    "Revelation",
+    "Acts"
+   ],
+   "scores": {
+    "Catholic": {
+     "language": 0.5016,
+     "language_sd": 0.0164,
+     "theme": 0.8103,
+     "theme_sd": 0.0153
+    },
+    "Pauline": {
+     "language": 0.5197,
+     "language_sd": 0.0174,
+     "theme": 0.8053,
+     "theme_sd": 0.0169
+    },
+    "Synoptics": {
+     "language": 0.513,
+     "language_sd": 0.0187,
+     "theme": 0.7307,
+     "theme_sd": 0.0189
+    },
+    "John": {
+     "language": 0.5523,
+     "language_sd": 0.018,
+     "theme": 0.7417,
+     "theme_sd": 0.0195
+    },
+    "Acts": {
+     "language": 0.4474,
+     "language_sd": 0.0158,
+     "theme": 0.7129,
+     "theme_sd": 0.0171
+    },
+    "Revelation": {
+     "language": 0.3871,
+     "language_sd": 0.0164,
+     "theme": 0.713,
+     "theme_sd": 0.0164
+    },
+    "Hebrews": {
+     "language": 0.4405,
+     "language_sd": 0.0162,
+     "theme": 0.785,
+     "theme_sd": 0.0159
+    },
+    "Apostolic Fathers": {
+     "language": 0.5478,
+     "language_sd": 0.018,
+     "theme": 0.8351,
+     "theme_sd": 0.0142
+    }
+   }
+  }
+ },
+ "accuracy_language": 0.87,
+ "accuracy_theme": 0.609
+}

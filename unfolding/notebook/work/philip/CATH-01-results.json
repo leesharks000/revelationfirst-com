@@ -1,0 +1,617 @@
+{
+ "coverage": "ROOT2 frequencies (language); Louw-Nida top-level domains of content words (theme); not syntax, roles, order",
+ "calibration": {
+  "JAS": {
+   "group": "Catholic",
+   "language": 0.131,
+   "theme": 0.199,
+   "read": 1739,
+   "words": 1739
+  },
+  "1PE": {
+   "group": "Catholic",
+   "language": -0.228,
+   "theme": -0.004,
+   "read": 1676,
+   "words": 1676
+  },
+  "2PE": {
+   "group": "Catholic",
+   "language": 0.358,
+   "theme": 0.514,
+   "read": 1095,
+   "words": 1098
+  },
+  "1JN": {
+   "group": "Catholic",
+   "language": -0.404,
+   "theme": -0.597,
+   "read": 2134,
+   "words": 2136
+  },
+  "2JN": {
+   "group": "Catholic",
+   "language": 1.023,
+   "theme": 0.204,
+   "read": 245,
+   "words": 245
+  },
+  "3JN": {
+   "group": "Catholic",
+   "language": 0.909,
+   "theme": 0.05,
+   "read": 219,
+   "words": 219
+  },
+  "JUD": {
+   "group": "Catholic",
+   "language": 0.523,
+   "theme": 0.362,
+   "read": 457,
+   "words": 457
+  },
+  "ROM": {
+   "group": "Pauline",
+   "language": -0.069,
+   "theme": 0.012,
+   "read": 7099,
+   "words": 7100
+  },
+  "1CO": {
+   "group": "Pauline",
+   "language": -0.172,
+   "theme": -0.321,
+   "read": 6817,
+   "words": 6820
+  },
+  "2CO": {
+   "group": "Pauline",
+   "language": -0.332,
+   "theme": -0.181,
+   "read": 4463,
+   "words": 4469
+  },
+  "GAL": {
+   "group": "Pauline",
+   "language": -0.262,
+   "theme": -0.125,
+   "read": 2227,
+   "words": 2228
+  },
+  "EPH": {
+   "group": "Pauline",
+   "language": -0.184,
+   "theme": -0.216,
+   "read": 2415,
+   "words": 2419
+  },
+  "PHP": {
+   "group": "Pauline",
+   "language": -0.365,
+   "theme": -0.162,
+   "read": 1630,
+   "words": 1630
+  },
+  "COL": {
+   "group": "Pauline",
+   "language": -0.343,
+   "theme": -0.3,
+   "read": 1575,
+   "words": 1575
+  },
+  "1TH": {
+   "group": "Pauline",
+   "language": -0.275,
+   "theme": -0.073,
+   "read": 1473,
+   "words": 1473
+  },
+  "2TH": {
+   "group": "Pauline",
+   "language": -0.38,
+   "theme": -0.138,
+   "read": 822,
+   "words": 822
+  },
+  "1TI": {
+   "group": "Pauline",
+   "language": 0.02,
+   "theme": -0.231,
+   "read": 1588,
+   "words": 1588
+  },
+  "2TI": {
+   "group": "Pauline",
+   "language": -0.028,
+   "theme": 0.059,
+   "read": 1235,
+   "words": 1237
+  },
+  "TIT": {
+   "group": "Pauline",
+   "language": -0.068,
+   "theme": -0.009,
+   "read": 658,
+   "words": 658
+  },
+  "PHM": {
+   "group": "Pauline",
+   "language": -0.027,
+   "theme": -0.323,
+   "read": 335,
+   "words": 335
+  }
+ },
+ "placed": {
+  "HEB": {
+   "language": 0.168,
+   "theme": 0.083
+  },
+  "MAT": {
+   "language": 0.498,
+   "theme": 0.392
+  },
+  "MRK": {
+   "language": 0.439,
+   "theme": 0.336
+  },
+  "LUK": {
+   "language": 0.403,
+   "theme": 0.258
+  },
+  "JHN": {
+   "language": 0.807,
+   "theme": 0.425
+  },
+  "ACT": {
+   "language": 0.134,
+   "theme": 0.183
+  },
+  "REV": {
+   "language": 0.454,
+   "theme": 0.805
+  },
+  "1 Clement": {
+   "language": 0.216,
+   "theme": 0.053,
+   "read": 8206,
+   "words": 9830
+  },
+  "Ign. Eph.": {
+   "language": -0.004,
+   "theme": 0.012,
+   "read": 1530,
+   "words": 1773
+  },
+  "Ign. Magn.": {
+   "language": -0.083,
+   "theme": -0.212,
+   "read": 900,
+   "words": 1056
+  },
+  "Ign. Trall.": {
+   "language": 0.13,
+   "theme": -0.271,
+   "read": 832,
+   "words": 950
+  },
+  "Ign. Rom.": {
+   "language": 0.138,
+   "theme": 0.123,
+   "read": 856,
+   "words": 1021
+  },
+  "Ign. Phld.": {
+   "language": 0.039,
+   "theme": -0.261,
+   "read": 881,
+   "words": 1018
+  },
+  "Ign. Smyrn.": {
+   "language": -0.185,
+   "theme": -0.275,
+   "read": 993,
+   "words": 1145
+  },
+  "Ign. Pol.": {
+   "language": -0.373,
+   "theme": -0.407,
+   "read": 628,
+   "words": 785
+  },
+  "Pol. Phil.": {
+   "language": -0.004,
+   "theme": -0.28,
+   "read": 938,
+   "words": 1055
+  },
+  "Mart. Pol.": {
+   "language": 0.252,
+   "theme": 0.099,
+   "read": 2159,
+   "words": 2641
+  },
+  "Barnabas": {
+   "language": 0.383,
+   "theme": 0.12,
+   "read": 5924,
+   "words": 6715
+  },
+  "Didache": {
+   "language": 0.26,
+   "theme": -0.057,
+   "read": 1934,
+   "words": 2191
+  },
+  "Hermas": {
+   "language": 0.119,
+   "theme": 0.037,
+   "read": 23094,
+   "words": 27284
+  }
+ },
+ "philip": {
+  "C": {
+   "language": 0.333,
+   "language_95": [
+    0.211,
+    0.445
+   ],
+   "language_tokens": 2470,
+   "theme": 0.23,
+   "theme_95": [
+    0.069,
+    0.382
+   ],
+   "theme_tokens": 2460,
+   "read": 6015,
+   "words": 6711
+  },
+  "D": {
+   "language": -0.06,
+   "language_95": [
+    -0.361,
+    0.225
+   ],
+   "language_tokens": 478,
+   "theme": 0.312,
+   "theme_95": [
+    0.057,
+    0.58
+   ],
+   "theme_tokens": 449,
+   "read": 845,
+   "words": 971
+  },
+  "A0": {
+   "language": 0.326,
+   "language_95": [
+    0.211,
+    0.442
+   ],
+   "language_tokens": 2542,
+   "theme": 0.225,
+   "theme_95": [
+    0.062,
+    0.38
+   ],
+   "theme_tokens": 2532,
+   "read": 6087,
+   "words": 6820
+  }
+ },
+ "calibration_auc": {
+  "language": 0.78,
+  "theme": 0.824
+ },
+ "philip_carriers": {
+  "language_pauline": [
+   [
+    "πασ",
+    45,
+    -3.82,
+    -172.0
+   ],
+   [
+    "ανθρωπ",
+    70,
+    -1.94,
+    -135.8
+   ],
+   [
+    "δυναμ",
+    65,
+    -1.79,
+    -116.5
+   ],
+   [
+    "πνευ",
+    38,
+    -2.54,
+    -96.6
+   ],
+   [
+    "γιν",
+    60,
+    -1.57,
+    -94.3
+   ],
+   [
+    "δυνα",
+    27,
+    -2.48,
+    -67.0
+   ],
+   [
+    "αλλ",
+    27,
+    -2.23,
+    -60.2
+   ],
+   [
+    "γυν",
+    15,
+    -2.82,
+    -42.2
+   ],
+   [
+    "δουλ",
+    17,
+    -2.32,
+    -39.5
+   ],
+   [
+    "θνη",
+    14,
+    -2.68,
+    -37.5
+   ],
+   [
+    "θελ",
+    20,
+    -1.72,
+    -34.3
+   ],
+   [
+    "σαρκ",
+    17,
+    -1.89,
+    -32.2
+   ],
+   [
+    "αθε",
+    25,
+    -1.28,
+    -31.9
+   ],
+   [
+    "αγι",
+    41,
+    -0.71,
+    -29.3
+   ],
+   [
+    "μον",
+    26,
+    -1.11,
+    -28.8
+   ]
+  ],
+  "language_catholic": [
+   [
+    "ειμι",
+    256,
+    2.09,
+    534.6
+   ],
+   [
+    "κοσ",
+    46,
+    4.54,
+    209.0
+   ],
+   [
+    "υιοσ",
+    55,
+    3.79,
+    208.5
+   ],
+   [
+    "ποι",
+    31,
+    4.51,
+    139.8
+   ],
+   [
+    "αληθ",
+    35,
+    3.87,
+    135.4
+   ],
+   [
+    "αγαπ",
+    19,
+    6.31,
+    119.9
+   ],
+   [
+    "λεγ",
+    44,
+    1.9,
+    83.6
+   ],
+   [
+    "ορα",
+    24,
+    3.46,
+    82.9
+   ],
+   [
+    "εχω",
+    44,
+    1.78,
+    78.4
+   ],
+   [
+    "υδωρ",
+    20,
+    3.68,
+    73.7
+   ],
+   [
+    "πατηρ",
+    29,
+    2.38,
+    69.1
+   ],
+   [
+    "ερχ",
+    44,
+    1.38,
+    60.9
+   ],
+   [
+    "γενν",
+    13,
+    3.9,
+    50.7
+   ],
+   [
+    "φωσ",
+    30,
+    1.65,
+    49.6
+   ],
+   [
+    "μεγασ",
+    15,
+    2.75,
+    41.3
+   ]
+  ],
+  "theme_pauline": [
+   [
+    "59",
+    72,
+    -5.07,
+    -364.8
+   ],
+   [
+    "9",
+    91,
+    -2.65,
+    -241.3
+   ],
+   [
+    "23",
+    112,
+    -2.1,
+    -235.2
+   ],
+   [
+    "33",
+    113,
+    -1.71,
+    -193.0
+   ],
+   [
+    "57",
+    82,
+    -1.83,
+    -149.8
+   ],
+   [
+    "58",
+    65,
+    -1.85,
+    -120.4
+   ],
+   [
+    "74",
+    48,
+    -1.99,
+    -95.7
+   ],
+   [
+    "8",
+    30,
+    -3.12,
+    -93.5
+   ],
+   [
+    "10",
+    35,
+    -1.58,
+    -55.3
+   ],
+   [
+    "76",
+    29,
+    -1.72,
+    -50.0
+   ]
+  ],
+  "theme_catholic": [
+   [
+    "1",
+    81,
+    6.23,
+    504.9
+   ],
+   [
+    "88",
+    127,
+    2.39,
+    303.1
+   ],
+   [
+    "15",
+    69,
+    4.32,
+    297.7
+   ],
+   [
+    "14",
+    39,
+    6.26,
+    244.2
+   ],
+   [
+    "2",
+    34,
+    5.33,
+    181.1
+   ],
+   [
+    "24",
+    32,
+    4.83,
+    154.5
+   ],
+   [
+    "13",
+    318,
+    0.34,
+    107.8
+   ],
+   [
+    "25",
+    50,
+    1.99,
+    99.6
+   ],
+   [
+    "90",
+    44,
+    1.9,
+    83.4
+   ],
+   [
+    "67",
+    76,
+    1.1,
+    83.4
+   ]
+  ]
+ }
+}
