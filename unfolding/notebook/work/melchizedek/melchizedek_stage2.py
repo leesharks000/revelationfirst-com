@@ -299,6 +299,7 @@ Two more relations of Zechariah: Matthew's "from the blood of righteous Abel to 
 - **Readers' reports on v0.5.** Taken in at §12.
 - **Next, if wanted.**
   - **The Coptic fit of the long fills: done** (stage 6, §13). The fills were about two fifths short and are recomposed to fit.
+  - **The method: done** (§14). The method is stated in TACHYON's voice with Rebekah Cranes answering, set beside the field's machine restorations, and the falsifiers are listed (§14.5).
   - **The Coptic fit of the short gaps.** The fills inside the broken lines of §5 were sized by the same wrong count and are not yet fitted.
   - **A seat-neutral recomposition of the fills.** The long fills recomposed under a seat-neutral order and compared afterwards with Laodicea's and Thyatira's letters. This finishes DeepSeek's test, which §12.2 has run only on the choices made on the letters.
   - **An edition file in Philip's manner.**
@@ -328,4 +329,5 @@ Two more relations of Zechariah: Matthew's "from the blood of righteous Abel to 
   - The open letter constraints are in §12.3. MELCHIZEDEK-LETTER v0.2 has a layer count for each paragraph and a voice map with its provenance.
 - v0.7, 12 December 2026: the status, at Lee Sharks's word of 12:57. The reconstruction is openly highly speculative, a different kind of object from the Greek Thomas and Philip. It breaks the eastern naming frame. The title is mostly lost and names the text by its contents. A name from the Twelve is raised and left open, since the text names no apostle.
 - v0.8, 12 December 2026: stage 6, the Coptic fit of the long fills (§13), at Lee Sharks's word of 12:58. The 2.5-word size count was wrong: the text's own runs give about four Greek words to a Coptic line, and the long fills were about two fifths short. All eleven are recomposed along their courses and now fit within a line, and most of the unused edge letters are now read. ⲛ̄ⲣⲙ̄ (l. 69) is a construct, not ⲛ̄ⲣⲱⲙⲉ. Fills are now 50% of the letter. The byline is set (head): Rebekah Cranes and Damascus Dancings, with TACHYON.
+- v0.9, 12 December 2026: §14, the method, at Lee Sharks's word of 13:46. It covers reconstruction under constraint and the machine in the field (Ithaca, Aeneas, Linear B, the Fragmentarium, the Vesuvius Challenge, Akkadian translation; Q and Marcion as human long reconstructions). It argues that the field's line tracks benchmarkability, custody and authorship, and that only the first is a ground of knowledge. It sets out what stands in for the benchmark here and the archive's other cases (Marx, Sappho 31, the Greek Thomas, Philip, the Open Relations Instrument), and states the falsifiers. §12.4 takes in the third readers' report.
 '''

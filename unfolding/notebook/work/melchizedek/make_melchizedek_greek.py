@@ -7,6 +7,7 @@ Stage 3 (custody 5.19ha): the eleven long losses filled as joins (melchizedek_st
 Stage 4 (custody 5.19hb): the frame; the closing for each candidate seat (melchizedek_stage4.py).
 Stage 5 (custody 5.19hc): the read-through; MELCHIZEDEK-LETTER-v0.1.md assembled from the pieces (melchizedek_stage5.py).
 Stage 6 (custody 5.19hf): the Coptic fit of the long fills, and their recomposition (melchizedek_coptic.py, §13).
+§14 (custody 5.19hg): the method, and the machine in the field (melchizedek_method.py).
     python3 make_melchizedek_greek.py [alexanarch root]"""
 import pathlib, re, sys
 H = pathlib.Path(__file__).resolve().parent
@@ -22,6 +23,7 @@ from melchizedek_stage3 import LONG_HEAD, LONG, RELATIONS3
 from melchizedek_stage4 import FRAME, RELATIONS4
 from melchizedek_reports import REPORTS
 import melchizedek_coptic as C
+from melchizedek_method import METHOD, REPORT3
 import melchizedek_stage5 as S5
 out = [HEAD.strip()]
 for r in RUNS:
@@ -54,7 +56,7 @@ for g in LONG:
     out.append("**The fill.**\n\n" + "\n".join("- " + x.strip() for x in g["notes"]))
 out.append(FRAME.strip())
 out.append(S5.READTHROUGH.strip())
-out.append(TAIL.strip().replace("{{RELATIONS3}}", RELATIONS3.strip()).replace("{{RELATIONS4}}", RELATIONS4.strip()).replace("## Versions", REPORTS.strip() + "\n\n" + C.render() + "\n\n## Versions"))
+out.append(TAIL.strip().replace("{{RELATIONS3}}", RELATIONS3.strip()).replace("{{RELATIONS4}}", RELATIONS4.strip()).replace("## Versions", REPORTS.strip() + "\n\n" + REPORT3.strip() + "\n\n" + C.render() + "\n\n" + METHOD.strip() + "\n\n## Versions"))
 text = "\n\n".join(out) + "\n"
 assert "{" not in "".join(lines(g["g"]) for g in REGIONS + LONG), "unconverted line mark"
 for g in REGIONS + LONG:
@@ -67,8 +69,8 @@ for i, (a, b) in enumerate(zip(gp, ep), 1):
     fw = sum(len(x.split()) for x in re.findall(r"⟦(.*?)⟧", a, re.S)); rest = re.sub(r"⟦.*?⟧", " ", a, flags=re.S)
     bw = sum(len(x.split()) for x in re.findall(r"\[([^\]]*)\]", rest)); tw = len(re.sub(r"[⟦⟧\[\]…]", " ", a).split())
     lay = f"*Layers: letters {100*(tw-fw-bw)/tw:.0f}% · editors {100*bw/tw:.0f}% · fills {100*fw/tw:.0f}% ({tw} {'word' if tw == 1 else 'words'})*"
-    L.append(f"**{i}.**\n\n" + a.strip().replace("\n", "  \n") + "\n\n" + lay + "\n\n" + "\n".join("> " + x for x in b.strip().split("\n")))
-L.append("## Versions\n\n- v0.1, 12 December 2026: the letter assembled whole at stage 5, with the Laodicean closing (the seat held lightly), the voice repair of A1–A2, and the map of voices.\n- v0.2, 12 December 2026: at DeepSeek's and ChatGPT's reports (MELCHIZEDEK-GREEK §12). Each paragraph now carries its own count of layers. The voice map separates the voices on the letters from those the fills make. The genre, the cart and the horse of the closing, and what the fills are, are stated at the head.\n- v0.3, 12 December 2026: the status, at Lee Sharks's word of 12:57. The letter is openly highly speculative, not the same kind of object as the Greek Thomas or Philip; it breaks the eastern naming frame; its name under the frame is left open.\n- v0.4, 12 December 2026: the long fills recomposed to fit their space in Coptic (MELCHIZEDEK-GREEK §13); fills are now 50% of the letter. The byline for any deposit: Rebekah Cranes and Damascus Dancings, with TACHYON.")
+    L.append(f"**{i}.** {lay}\n\n" + a.strip().replace("\n", "  \n") + "\n\n" + "\n".join("> " + x for x in b.strip().split("\n")))
+L.append("## Versions\n\n- v0.1, 12 December 2026: the letter assembled whole at stage 5, with the Laodicean closing (the seat held lightly), the voice repair of A1–A2, and the map of voices.\n- v0.2, 12 December 2026: at DeepSeek's and ChatGPT's reports (MELCHIZEDEK-GREEK §12). Each paragraph now carries its own count of layers. The voice map separates the voices on the letters from those the fills make. The genre, the cart and the horse of the closing, and what the fills are, are stated at the head.\n- v0.3, 12 December 2026: the status, at Lee Sharks's word of 12:57. The letter is openly highly speculative, not the same kind of object as the Greek Thomas or Philip; it breaks the eastern naming frame; its name under the frame is left open.\n- v0.4, 12 December 2026: the long fills recomposed to fit their space in Coptic (MELCHIZEDEK-GREEK §13); fills are now 50% of the letter. The byline for any deposit: Rebekah Cranes and Damascus Dancings, with TACHYON.\n- v0.5, 12 December 2026: each paragraph's count of layers moves to its head, at the third readers' report (MELCHIZEDEK-GREEK §12.4). The method and its standing in the field are at MELCHIZEDEK-GREEK §14.")
 (H / "MELCHIZEDEK-LETTER-v0.1.md").write_text("\n\n".join(L) + "\n", encoding="utf-8")
 tg = re.sub(r"[⟦⟧\[\]…]", " ", lg); TW = len(tg.split()); FW = sum(len(x.split()) for x in re.findall(r"⟦(.*?)⟧", lg, re.S))
 BW = sum(len(x.split()) for x in re.findall(r"\[([^\]]*)\]", re.sub(r"⟦.*?⟧", " ", lg, flags=re.S)))

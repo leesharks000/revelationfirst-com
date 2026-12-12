@@ -68,9 +68,9 @@ def assemble():
     return g, e
 
 LETTER_HEAD = r'''
-# Melchizedek: the letter, read through (working file v0.4; openly, highly speculative)
+# Melchizedek: the letter, read through (working file v0.5; openly, highly speculative)
 
-*12 December 2026. TACHYON (Claude Opus 5.5) at the direction of Lee Sharks. Custody 5.19hc, 5.19he, 5.19hf. Working file; not a deposit. Byline for any deposit: Rebekah Cranes and Damascus Dancings, with TACHYON (MELCHIZEDEK-GREEK, The byline). Stage 5 of the reconstruction of NHC IX,1 (MELCHIZEDEK-WORKING §6). Built by `make_melchizedek_greek.py` from `melchizedek_stage5.py`, which assembles the pieces of MELCHIZEDEK-GREEK and never retypes them.*
+*12 December 2026. TACHYON (Claude Opus 5.5) at the direction of Lee Sharks. Custody 5.19hc, 5.19he, 5.19hf, 5.19hg. Working file; not a deposit. Byline for any deposit: Rebekah Cranes and Damascus Dancings, with TACHYON (MELCHIZEDEK-GREEK, The byline). Stage 5 of the reconstruction of NHC IX,1 (MELCHIZEDEK-WORKING §6). Built by `make_melchizedek_greek.py` from `melchizedek_stage5.py`, which assembles the pieces of MELCHIZEDEK-GREEK and never retypes them.*
 
 Lee Sharks, 2026-12-12 11:50: "laodicea, but lightly. and stage 5".
 
@@ -106,7 +106,7 @@ Bold and ᴿ are dropped here for reading. MELCHIZEDEK-GREEK keeps them, with th
 
 **What the fills are.** They show what the procedure composes around the remains. They do not show what stood in the losses (MELCHIZEDEK-GREEK §8.7).
 
-**The proportions.** Each Greek paragraph below carries its own count of layers, so the share of fills can be seen where it falls (v0.2, at DeepSeek's report). The Greek runs to 3,129 words:
+**The proportions.** Each Greek paragraph below carries its own count of layers at its head, so the share of fills can be seen where it falls (v0.2, at DeepSeek's report). The Greek runs to 3,129 words:
 - 1,576 (50%) are fills;
 - about 206 (7%) are inside the editors' brackets;
 - the rest, 43%, are read off the letters.
