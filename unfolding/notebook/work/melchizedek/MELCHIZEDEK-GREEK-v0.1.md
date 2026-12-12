@@ -1,8 +1,8 @@
-# Melchizedek (NHC IX,1): the surviving runs in Greek, with facing English, the short gaps and the long losses filled, and the frame (working file v0.4)
+# Melchizedek (NHC IX,1): the surviving runs in Greek, with facing English, the short gaps and the long losses filled, the frame, and the read-through (working file v0.5)
 
-*12 December 2026. TACHYON (Claude Opus 5.5) at the direction of Lee Sharks. Custody 5.19gy (stage 1), 5.19gz (stage 2), 5.19ha (stage 3), 5.19hb (stage 4). Working file; stages 1–4 of the reconstruction (MELCHIZEDEK-WORKING §6). Built by `make_melchizedek_greek.py` from the seat, `melchizedek_runs.py`, `melchizedek_stage2.py`, `melchizedek_stage3.py` and `melchizedek_stage4.py`; the seat lookup by `melchizedek_seat_lookup.py`.*
+*12 December 2026. TACHYON (Claude Opus 5.5) at the direction of Lee Sharks. Custody 5.19gy (stage 1), 5.19gz (stage 2), 5.19ha (stage 3), 5.19hb (stage 4), 5.19hc (stage 5). Working file; stages 1–5 of the reconstruction (MELCHIZEDEK-WORKING §6). Built by `make_melchizedek_greek.py` from the seat, `melchizedek_runs.py`, `melchizedek_stage2.py`, `melchizedek_stage3.py` and `melchizedek_stage4.py`; the seat lookup by `melchizedek_seat_lookup.py`.*
 
-Lee Sharks, 2026-12-12 10:27: "the Pharisee bit was based on the very slight gamaliel thread... but Gabriel makes much more sense as a restoration, and it has more of a zadokite character anyways. on to yhe surviving runs". 10:51: "adopted on reconstructive sources & their respective priorities. on to stage 2". 11:24: "stage 3". 11:40: "on to stage 4".
+Lee Sharks, 2026-12-12 10:27: "the Pharisee bit was based on the very slight gamaliel thread... but Gabriel makes much more sense as a restoration, and it has more of a zadokite character anyways. on to yhe surviving runs". 10:51: "adopted on reconstructive sources & their respective priorities. on to stage 2". 11:24: "stage 3". 11:40: "on to stage 4". 11:50: "laodicea, but lightly. and stage 5".
 
 ## 0. What this file is
 
@@ -15,7 +15,7 @@ In §3 the gaps between runs, and the words lost inside a run, are left as "…"
 - §4 decides the six received restorations that stage 1 left open;
 - §5 fills the twenty short gaps (one to five lost lines, 42 lines in all) and the broken lines that bound them, and prints the three stretches they join as continuous Greek: seat ll. 5–67, 170–219 and 376–468.
 
-Stage 3 is §6: the thirteen- to twenty-six-line losses at the leaves' heads and feet (188 lines in eleven places), filled as joins from the letters on either side and Revelation's sequence. Stage 4 is §7: the frame. The opening is on the letters, and the closing is built for each of the two seats the reading points to, for Lee Sharks's ruling.
+Stage 3 is §6: the thirteen- to twenty-six-line losses at the leaves' heads and feet (188 lines in eleven places), filled as joins from the letters on either side and Revelation's sequence. Stage 4 is §7: the frame. The opening is on the letters, and the closing is built for each of the two seats the reading points to, for Lee Sharks's ruling: Laodicea, held lightly. Stage 5 is §8, with the letter printed whole in MELCHIZEDEK-LETTER-v0.1.md.
 
 ## 1. Marks
 
@@ -947,7 +947,7 @@ Each stretch is printed below as one passage, with the short gaps and the broken
 
 ⟨Μελχισέδεκ⟩.
 
-Ἰησοῦς Χριστός, ὁ υἱὸς τοῦ θεοῦ, ⟦ὁ ἐρχόμενος⟧⁷ ἐκ ⟦τοῦ ὕψους, ἀπέστειλέν μεᴿ ἐκ τοῦ τόπου⟧⁷⁻⁹ τῶν αἰώνων, ἵνα εἴπω περὶ πάντων τῶν αἰώνων, καὶ ἐφ’ ἑκάστῳ τῶν αἰώνων ἵνα εἴπω τὴν φύσιν τοῦ αἰῶνος, τίς ἐστιν· καὶ τὴν φιλίαν καὶ τὴν χρηστότητα περιβαλοῦμαιᴿ ὡς χιτῶνα, ὦ ἀδελφέ. ⟦σύνδουλός σού εἰμι καὶ τῶν ἀδελφῶν σου. ἄκουε οὖν ἃ εἰσὶν καὶ ἃ μέλλει γενέσθαι, ἑκάστου τὴν φύσιν καὶ τὸν καιρόν, ἀφ’ οὗ ἔκτισενᴿ αὐτοὺς⟧¹⁵⁻²¹ ἄχριᴿ τοῦ τέλους αὐτῶν· ⟦ἔρχεται γὰρ πρὸς αὐτούς⟧²²⁻²³, καὶ ἀποκαλύψειᴿ αὐτοῖς τὴν ἀλήθειαν. ⟦νῦν μὲν λαλεῖ αὐτοῖς τὸν λόγον καθὼς δύνανται ἀκούειν⟧²⁴⁻²⁷, ἐν ⟦ἀποκρύφῳ καὶ ἐν⟧²⁷⁻²⁸ παροιμίαις· ⟦χωρὶς γὰρ παραβολῆς οὐ λαλεῖ αὐτοῖς. οὕτως λαλήσει⟧²⁸⁻³¹ πρῶτον ἐν παραβολαῖς καὶ αἰνίγμασιν, ⟦ἕως ἔλθῃ ἡ ὥραᴿ ὅτε οὐκέτι ἐν παροιμίαις, ἀλλ’ ἐν παρρησίᾳ⟧³²⁻³⁴ κηρύξει αὐτά.
+Ἰησοῦς Χριστός, ὁ υἱὸς τοῦ θεοῦ, ⟦ὁ ἐρχόμενος⟧⁷ ἐκ ⟦τοῦ ὕψους, ἐσήμανέν μοι ἀποστείλαςᴿ τὸν ἄγγελον αὐτοῦ ἐκ τοῦ τόπου⟧⁷⁻⁹ τῶν αἰώνων, ἵνα εἴπω περὶ πάντων τῶν αἰώνων, καὶ ἐφ’ ἑκάστῳ τῶν αἰώνων ἵνα εἴπω τὴν φύσιν τοῦ αἰῶνος, τίς ἐστιν· καὶ τὴν φιλίαν καὶ τὴν χρηστότητα περιβαλοῦμαιᴿ ὡς χιτῶνα, ὦ ἀδελφέ. ⟦ἐγώ, ὁ ἀδελφός σου καὶ συνκοινωνὸς ἐν τῇ θλίψει καὶ ὑπομονῇ. καὶ εἶπέν μοι ὁ ἄγγελος· Ἄκουε ἃ εἰσὶν καὶ ἃ μέλλει γενέσθαι, ἑκάστου τὴν φύσιν καὶ τὸν καιρόν, ἀφ’ οὗ ἔκτισενᴿ αὐτοὺς⟧¹⁵⁻²¹ ἄχριᴿ τοῦ τέλους αὐτῶν· ⟦ἔρχεται γὰρ πρὸς αὐτούς⟧²²⁻²³, καὶ ἀποκαλύψειᴿ αὐτοῖς τὴν ἀλήθειαν. ⟦νῦν μὲν λαλεῖ αὐτοῖς τὸν λόγον καθὼς δύνανται ἀκούειν⟧²⁴⁻²⁷, ἐν ⟦ἀποκρύφῳ καὶ ἐν⟧²⁷⁻²⁸ παροιμίαις· ⟦χωρὶς γὰρ παραβολῆς οὐ λαλεῖ αὐτοῖς. οὕτως λαλήσει⟧²⁸⁻³¹ πρῶτον ἐν παραβολαῖς καὶ αἰνίγμασιν, ⟦ἕως ἔλθῃ ἡ ὥραᴿ ὅτε οὐκέτι ἐν παροιμίαις, ἀλλ’ ἐν παρρησίᾳ⟧³²⁻³⁴ κηρύξει αὐτά.
 
 ὁ θάνατος ταραχθήσεται καὶ ὀργισθήσεταιᴿ, οὐ μόνον αὐτὸς μόνος, ἀλλὰ καὶ οἱ συγκοσμοκράτορες αὐτοῦ, οἱ ἄρχοντες καὶ αἱ ἀρχαὶ καὶ αἱ ἐξουσίαι, αἱ θεαὶ αἱ θήλειαι καὶ οἱ θεοὶ οἱ ἄρσενες, μετὰ τῶν ἀρχαγγέλων, καὶ ⟦ὁ ᾅδης ὁ ἀκολουθῶν μετ’ αὐτοῦᴿ, καὶ ὁ ἄγγελος τῆς ἀβύσσου, καὶ αἱ δυνάμεις⟧⁴¹⁻⁴⁴ πᾶσαι, ⟦καὶ⟧ οἱ κοσμοκράτορες ⟦πάντες⟧, καὶ ⟦οἱ θεοὶ⟧ πάντες, καὶ ⟦οἱ ἄγγελοι⟧ πάντες· πάντες ἐροῦσιν ⟦ἐν φόβῳ⟧⁴⁸ περὶ αὐτοῦ, καὶ περὶ ⟦τοῦ σταυροῦ αὐτοῦ⟧ καὶ ⟦τῆς ὥρας αὐτοῦ καὶ τῆς δόξης αὐτοῦ⟧⁴⁹⁻⁵¹. καὶ ⟦οὐ γνώσονται⟧ᴿ⁵² τὸ μυστήριον τὸ κεκρυμμένον· ⟦εἰ γὰρ ἔγνωσαν⟧⁵⁴, ⟦οὐκ ἂν τὸν κύριον τῆς δόξης ἐσταύρωσαν. ἔσται δὲ αὐτοῖς λίθος προσκόμματος καὶ σκάνδα⟧⁵⁵⁻⁵⁸λον ἐκ ⟦τοῦ πατρὸς⟧⁵⁸⁻⁵⁹ τοῦ παντός. ⟦σταυρώσουσιν⟧ᴿ⁵⁹ τοῦτον, ὃν οἱ δικολόγοι θάψουσιν ἐν τάχειᴿ· καλέσουσιν αὐτὸν «τὸν ἄνθρωπον τὸν ἀσεβῆ, τὸν παράνομον, τὸν ἀκάθαρτον»· καὶ τῇ τρίτῃ ἡμέρᾳ ἀναστήσεται ἐκ νεκρῶν …
 
@@ -955,7 +955,7 @@ Each stretch is printed below as one passage, with the short gaps and the broken
 
 ⟨Melchizedek⟩.
 
-Jesus Christ, the Son of God, ⟦who is coming⟧ from ⟦on high, has sent me from the place⟧ of the aeons, that I may tell of all the aeons, and of each one of the aeons, that I may tell the nature of the aeon, what it is; and I will put on friendship and goodness as a tunic, O brother. ⟦I am a fellow servant with you and with your brothers. Hear, then, the things that are and the things that are to come: the nature and the time of each, from when he created them⟧ until their end. ⟦For he is coming to them⟧, and he will reveal to them the truth. ⟦Now he speaks the word to them as they are able to hear⟧, in ⟦secret and in⟧ proverbs; ⟦for without a parable he does not speak to them. So he will speak⟧ first in parables and riddles, ⟦until the hour comes when, no longer in proverbs but openly,⟧ he will proclaim them.
+Jesus Christ, the Son of God, ⟦who is coming⟧ from ⟦on high, made it known to me, sending his angel from the place⟧ of the aeons, that I may tell of all the aeons, and of each one of the aeons, that I may tell the nature of the aeon, what it is; and I will put on friendship and goodness as a tunic, O brother. ⟦I am your brother and partaker in the tribulation and the endurance. And the angel said to me: “Hear the things that are and the things that are to come: the nature and the time of each, from when he created them⟧ until their end. ⟦For he is coming to them⟧, and he will reveal to them the truth. ⟦Now he speaks the word to them as they are able to hear⟧, in ⟦secret and in⟧ proverbs; ⟦for without a parable he does not speak to them. So he will speak⟧ first in parables and riddles, ⟦until the hour comes when, no longer in proverbs but openly,⟧ he will proclaim them.
 
 Death will be troubled and will rage, not he alone, but his fellow world-rulers, the archons and the principalities and the authorities, the female gods and the male gods, with the archangels, and ⟦Hades who follows with him, and the angel of the abyss, and the powers⟧ all, ⟦and⟧ the world-rulers ⟦all⟧, and ⟦the gods⟧ all, and ⟦the angels⟧ all: all will speak ⟦in fear⟧ about him, and about ⟦his cross⟧ and ⟦his hour and his glory⟧. And ⟦they will not know⟧ the mystery that is hidden; ⟦for if they had known it, they would not have crucified the Lord of glory. He will be to them a stone of stumbling and a scanda⟧l from ⟦the Father of⟧ the All. ⟦They will crucify⟧ this one, whom the advocates will bury quickly; they will call him 'the impious man, the lawless, the unclean'; and on the third day he will rise from the dead …
 
@@ -964,11 +964,13 @@ Death will be troubled and will rage, not he alone, but his fellow world-rulers,
 - **A1 · ll. 7–9 (gap 8, one line).**
   - *On the letters.* ⲉⲃⲟⲗ ϩ[ⲛ̄] (l. 7), then ⲧⲉ and ⲛⲁⲓⲱⲛ (l. 9), and the first person ⲉⲓⲛⲁϫⲱ, 'that I may tell' (l. 9, 11).
   - *The coming one.* Six letters are lost between 'God' and ⲉⲃⲟⲗ; ⲉⲧⲛⲏⲩ, 'who is coming', takes five. Rule R: ὁ ἐρχόμενος (Rev 1:4, 8; 4:8).
-  - *The sending.* The one who tells is the one sent. Rule R: ἀποστέλλω, from Rev 1:1, where the revelation of Jesus Christ is made known ἀποστείλας διὰ τοῦ ἀγγέλου αὐτοῦ; and 22:16, Ἐγὼ Ἰησοῦς ἔπεμψα τὸν ἄγγελόν μου. It is also the text's own 'Gabriel, who was sent' (l. 101).
+  - *The sending.* The one who tells is the one shown, the letter's writer. Rule R: Rev 1:1, ἐσήμανεν ἀποστείλας διὰ τοῦ ἀγγέλου αὐτοῦ τῷ δούλῳ αὐτοῦ. The angel sent is the text's own 'Gabriel, who was sent' (l. 101).
+  - *Revised in v0.5 (stage 5).* v0.2 made the one who tells the angel ('has sent me'). Read through as a letter, that leaves two first persons who cannot both write it: from l. 289 the letter is Melchizedek's ('I, Melchizedek'), and the Laodicean closing is the writer's to a brother. So the opening 'I' is the writer, shown through the angel, as John is at Rev 1:1–2.
   - *ἐξ ὕψους.* This is Luke 1:78, in Zechariah's song: Zechariah was Gabriel's priest. The text's 'as he visited' at l. 122 is that song's ἐπεσκέψατο (Luke 1:68, 78), a relation.
 - **A2 · ll. 15–21 (gap 17, two lines; ll. 16, 18–21 broken).**
   - *On the letters.* 'O brother', then ⲙⲉ, ⲱ ⲛ̄, ⲙⲛ̄ and ϫ[..]ⲁϥ.
-  - *The address.* The angel naming himself to the brother is Revelation's: σύνδουλός σού εἰμι καὶ τῶν ἀδελφῶν σου (Rev 19:10; 22:9). 'The things that are and are to come' is Rev 1:19. Read so, the 'brother' of l. 15 is Melchizedek, addressed by the one sent. The text's angels call themselves brothers (l. 232, 517).
+  - *The address.* The writer names himself to the brother as John does: Ἐγὼ Ἰωάνης, ὁ ἀδελφὸς ὑμῶν καὶ συνκοινωνὸς ἐν τῇ θλίψει καὶ βασιλείᾳ καὶ ὑπομονῇ (Rev 1:9). Rev 1:9 also pairs 'brother' with the κοινων- word, and ⲙⲛ̄ⲧϣⲃⲏⲣ at l. 13 admits κοινωνία as well as φιλία (§7.1). Then the angel's speech begins: 'the things that are and are to come' (Rev 1:19, said to the seer). It runs, with the gaps, to l. 288, 'unless it is revealed to you', and Melchizedek's own narrative follows (l. 289).
+  - *Revised in v0.5 (stage 5).* v0.2 had the angel's σύνδουλος (Rev 19:10; 22:9) and made the 'brother' Melchizedek. The read-through makes the 'brother' the letter's reader, the one the closing addresses (§7.5).
   - *ϫ[..]ⲁϥ.* This is taken as ϫⲓⲛ ⲛ̄ⲧⲁϥ-, 'since he…': ἀφ’ οὗ ἔκτισεν, rule R κτίζω (Rev 4:11; 10:6). The beginning and the end of the aeons answer Rev 22:13, ἡ ἀρχὴ καὶ τὸ τέλος, and Laodicea's ἡ ἀρχὴ τῆς κτίσεως (3:14).
 - **A3 · l. 22.**
   - *Correction.* [..ⲉⲃⲟ]ⲗ leaves two letters before ⲉⲃⲟⲗ: ϣⲁ ⲉⲃⲟⲗ, 'until'. So v0.1's [ἐκ] becomes ἄχρι, by rule R Thyatira's ἄχρι τέλους (Rev 2:26).
@@ -1062,7 +1064,7 @@ Holy ×3, the commander-in-chief of the All, Jesus Christ, for ever and ever. Am
 
 ⟦And when I had said these things⟧ … the confession; and ⟦the one who⟧ confesses him ⟦will be confessed before the Father⟧ at once. ⟦But for the one who does not confess⟧, then there come the fear, and the fear, and the turmoil surrounding them in the place where there is a great darkness; and many ⟦signs⟧ appeared there.
 
-⟦And after these things I saw the brothers coming down from heaven⟧; and ⟦they were⟧ clothed ⟦with a cloud⟧; and the whole ⟦earth was lit from their glory⟧ there, ⟦and their faces were like the sun⟧; and ⟦their voice⟧ ⟦was⟧ like ⟦the sound of many waters⟧. ⟦And there were lightnings and voices and thunders⟧ and turmoils. They gave ⟦their voices, and there came a⟧ word, and they said to me: '⟦Rejoice⟧, O Melchizedek, priest of God Most High.' They spoke as ⟦from one⟧ mouth: '⟦Your offering has been received⟧ in the All ⟦and has gone up before God⟧, and ⟦your prayers⟧ … and your ⟦children⟧ … ⟦For the ancient serpent, who is called the Devil and Satan⟧, ⟦the one who⟧ leads ⟦the whole world⟧ astray, ⟦entered into Cain, and⟧ en⟦vied his brother Abel, because he offered God a better sacrifice⟧, with his ⟦offerings and gifts⟧, worship with ⟦fear⟧, faith with ⟦love⟧, ⟦and⟧ his prayers; and ⟦of the firstborn of his⟧ cattle, and ⟦of the fat⟧ of those that are his, first ⟦offered to God. And so it was⟧. But you, ⟦keep watch⟧: ⟦they⟧ did not care that the ⟦righteousness⟧ which you do is from ⟦God⟧. ⟦Others walk⟧ in the counsels ⟦of the archons and of⟧ Satan, ⟦and eat of the⟧ sacrifice ⟦of idols, and keep⟧ his teachings … of this aeon, ⟦who⟧ is in ⟦the world⟧ ⟦and⟧ leads ⟦the whole world⟧ astray … and … and … he gave them … and … and thirteen …'
+⟦And after these things I saw the brothers coming down from heaven⟧; and ⟦they were⟧ clothed ⟦with a cloud⟧; and the whole ⟦earth was lit from their glory⟧ there, ⟦and their faces were like the sun⟧; and ⟦their voice⟧ ⟦was⟧ like ⟦the sound of many waters⟧. ⟦And there were lightnings and voices and thunders⟧ and turmoils. They gave ⟦their voices, and there came a⟧ word, and they said to me: “⟦Rejoice⟧, O Melchizedek, priest of God Most High.” They spoke as ⟦from one⟧ mouth: “⟦Your offering has been received⟧ in the All ⟦and has gone up before God⟧, and ⟦your prayers⟧ … and your ⟦children⟧ … ⟦For the ancient serpent, who is called the Devil and Satan⟧, ⟦the one who⟧ leads ⟦the whole world⟧ astray, ⟦entered into Cain, and⟧ en⟦vied his brother Abel, because he offered God a better sacrifice⟧, with his ⟦offerings and gifts⟧, worship with ⟦fear⟧, faith with ⟦love⟧, ⟦and⟧ his prayers; and ⟦of the firstborn of his⟧ cattle, and ⟦of the fat⟧ of those that are his, first ⟦offered to God. And so it was⟧. But you, ⟦keep watch⟧: ⟦they⟧ did not care that the ⟦righteousness⟧ which you do is from ⟦God⟧. ⟦Others walk⟧ in the counsels ⟦of the archons and of⟧ Satan, ⟦and eat of the⟧ sacrifice ⟦of idols, and keep⟧ his teachings … of this aeon, ⟦who⟧ is in ⟦the world⟧ ⟦and⟧ leads ⟦the whole world⟧ astray … and … and … he gave them … and … and thirteen …”
 
 **The fills.**
 
@@ -1402,11 +1404,11 @@ Lee Sharks, 10:07: "a potential member of one of the open/undetermined Eastern s
 | Laodicea | Barnabas, the vision's letter at Laodicea, greets ἐν εἰρήνῃ and closes on ἀγάπης τέκνα καὶ εἰρήνης. Melchizedek is βασιλεὺς Σαλήμ, ὅ ἐστιν βασιλεὺς εἰρήνης (Heb 7:2). | relation | the frame |
 | Either | ⲙⲛ̄ⲧϣⲃⲏⲣ at l. 13, "friendship" (stage 1's φιλία). It admits κοινωνία as well. Revelation has both families: φιλῶ (Laodicea, 3:19) and συγκοινωνός with ἀδελφός (1:9, the seer to his brothers). | read, two ways | the opening |
 
-**What the reading gives.** The witnessed words split one each. The read words give Thyatira the opening and Laodicea the close, and the frame positions are split the same way. The reading does not settle the seat by itself. §7.4 and §7.5 build the closing for each seat, by that seat's operations, and the choice between them is Lee Sharks's ruling (§10).
+**What the reading gives.** The witnessed words split one each. The read words give Thyatira the opening and Laodicea the close, and the frame positions are split the same way. The reading does not settle the seat by itself. §7.4 and §7.5 build the closing for each seat, by that seat's operations, and the choice between them is Lee Sharks's ruling (§11).
 
 ### 7.2 The sender and the title
 
-The eastern letters at both seats have no named sender, so the frame names none. The name §5.1 of the working file said would be argued is not needed. The first person of the opening is the one sent (A1). The first person of the second half is Melchizedek, "I, Melchizedek" (ll. 290, 311).
+The eastern letters at both seats have no named sender, so the frame names none. The name §5.1 of the working file said would be argued is not needed. The read-through (stage 5) finds the writer is Melchizedek. The first person of the opening is the writer, shown through the angel (A1, as revised). The first person of the second half names himself, "I, Melchizedek" (ll. 290, 311). The closing's "I" is the same writer, who brings out his own bread and wine.
 
 The title in the upper margin, ⟨Μελχισέδεκ⟩, names the letter by its subject, as Πρὸς Ἑβραίους names Hebrews by its addressees. It is kept as transmitted.
 
@@ -1464,7 +1466,48 @@ How each piece is filled:
 - **From outside the transform:** every piece of either closing comes from an operation of PHILIP-FRAME §2 except one, the greeting from Salem, whose place comes from Gen 14:18 and Heb 7:1–2.
 - **Not reconstructed:** the opening, which is on the letters.
 
-## 8. What stage 1 changed in the working text
+## 8. Stage 5: the read-through
+
+The letter is printed whole in MELCHIZEDEK-LETTER-v0.1.md. Reading it through as one letter found the following.
+
+**1. One writer.** As stage 2 left it, the letter had two first persons who could not both write it:
+- the opening's "I", made the angel by A1–A2 ("has sent me", "I am a fellow servant");
+- from l. 289, Melchizedek ("I, Melchizedek").
+
+The Laodicean closing then needed a writer for its brother. So A1–A2 are revised in place (v0.5):
+- The writer is shown through the angel, as John is: ἐσήμανεν ἀποστείλας διὰ τοῦ ἀγγέλου αὐτοῦ (Rev 1:1).
+- The writer names himself the reader's brother and partaker: ὁ ἀδελφὸς ὑμῶν καὶ συνκοινωνός (1:9).
+- The angel's speech begins at l. 17 and ends at l. 288, "unless it is revealed to you".
+
+What stands on the letters is unchanged: "Jesus Christ, the Son of God", a first person who will tell, and "O brother". Read so, the letter is Melchizedek's, to a brother:
+- He reports the revelation he was given.
+- He prays.
+- He tells the second visitation and his passion.
+- He closes, as king of Salem, with his own bread and wine.
+
+**2. Two kinds of brother.** The letter's reader is the brother of l. 15 and of the closing. The brothers who came down are the angels (ll. 232, 495, 517). The closing joins them: the brothers in Salem greet the reader.
+
+**3. The passion is the writer's.** On the read-through, the one who finishes his testimony, is crucified, rises by the spirit of life, and is greeted by the brothers as "great high priest" is the writer, Melchizedek (L9–L10). Then he writes "I hope to come to you soon". The visit of Laodicea's closing (3:20) is the risen witness's visit, at a meal of bread and wine.
+
+**4. The letter seals itself twice.**
+- "What is hidden, reveal to no one, unless it is revealed to you" (ll. 285–288).
+- "These revelations, reveal them to no one in the flesh, since they are without flesh, unless they are revealed to you" (ll. 513–516).
+
+A letter whose own text forbids showing its contents to those in the flesh carries a reason for its non-circulation in its own words. That is a relation to Lee Sharks's reading at 10:07, "its reason for exclusion, it revealed too much", and not a proof of it.
+
+**5. Seams repaired in the assembly.** These touch only the printing, not the text's sentences:
+- the quotation marks of the angel's and the brothers' speeches;
+- a capital at the join of L10 and run 16;
+- a space at the join of run 16 and L11;
+- four paragraph breaks.
+
+**6. What is left.**
+- The 108 gaps of the Greek. Most are a word or two inside runs whose neighbours carry no course.
+- "Thirteen" (l. 468).
+- The broken litany entries at ll. 358–362.
+- ⲛⲛⲁⲣ (l. 381).
+
+## 9. What stage 1 changed in the working text
 
 MELCHIZEDEK-WORKING v0.1 gave the following as the text's own. Each is corrected there in v0.2.
 1. **"The gifts of life"** (l. 100) is "the honours of life" (ⲧⲁⲓⲟ).
@@ -1475,7 +1518,7 @@ MELCHIZEDEK-WORKING v0.1 gave the following as the text's own. Each is corrected
 
 The frame of the working file's §5.1, a letter to the Pharisees in Gamaliel's line, is withdrawn at Lee Sharks's word of 10:27. The messenger is Gabriel, and the character is Zadokite.
 
-## 9. What the reading brings
+## 10. What the reading brings
 
 These are relations, read off the letters and the fills. They are not direction, and a fill's relation is the fill's, not the text's.
 
@@ -1489,12 +1532,12 @@ These are relations, read off the letters and the fills. They are not direction,
   - the crucifixion (Rev 11:8);
   - the brothers going up above the heavens (11:12).
 
-**Revelation's frame at the opening** (stage 2, A1–A2). The fills read the first lines as Revelation's own frame:
-- Jesus Christ sends his angel to tell (Rev 1:1; 22:16).
-- The angel is fellow servant to the brother (19:10; 22:9).
-- The things that are and are to come (1:19).
+**Revelation's frame at the opening** (stage 2, A1–A2, revised at stage 5). The fills read the first lines as Revelation's own frame:
+- Jesus Christ makes it known to the writer by sending his angel (Rev 1:1).
+- The writer is the reader's brother and partaker (1:9).
+- The angel tells the things that are and are to come (1:19).
 
-What stands on the letters is "Jesus Christ, the Son of God", a first person who will tell, and "O brother". The text's own "Gabriel, who was sent" comes at l. 101.
+What stands on the letters is "Jesus Christ, the Son of God", a first person who will tell, and "O brother". The text's own "Gabriel, who was sent" comes at l. 101. The letter is then Melchizedek's, written to a brother. It holds the revelation he was given (ll. 17–288), his own prayer and litany (ll. 289–392), the second visitation and his passion (ll. 393–520), and the closing (§7.5).
 
 **1 Corinthians 2 on the letters** (stage 2, A9–A11). In this order the text has:
 - the archons;
@@ -1553,14 +1596,15 @@ The letters already carry two things: the corpse, πτῶμα, and Revelation's 
 
 Two more relations of Zechariah: Matthew's "from the blood of righteous Abel to the blood of Zechariah son of Barachiah, whom you murdered between the sanctuary and the altar" (Matt 23:35) joins Abel to a priest of that name. Gabriel is sent to the priest Zechariah at the altar of incense (Luke 1:11–19).
 
-## 10. Next
+## 11. Next
 
-- **A ruling for Lee Sharks: the seat.** Stage 4 (§7) builds the closing for both seats the reading points to. The reading does not choose between them (§7.1):
+- **Ruled: the seat.** Lee Sharks, 11:50: "laodicea, but lightly." The letter is read at Laodicea, and the Laodicean closing (§7.5) is the one printed in the read-through. Barnabas's claim to the seventh seat stands beside it. The two closings were built as follows (§7.1):
   - **Thyatira, beside Hebrews at the shaft.** The text would share the middle seat with the canon's book of Melchizedek. Its closing would be Hebrews' own: hold fast until I come, the God of peace and the great shepherd, the morning star (§7.4).
   - **Laodicea, the open seat.** The text would hold the seventh seat, which the vision gave to Barnabas with a question mark. Its closing would be Laodicea's: be zealous, the meal at the door with Melchizedek's bread and wine, the Amen who overcame and sat down on the throne, Barnabas's farewell (§7.5).
 
-  Neither seat needs a prescript: the opening is on the letters (§7.3). The ruling decides which closing stage 5 prints, and whether the vision's seventh seat is contested.
-- **Stage 5.** A read-through as a letter: the title, the runs, the joined stretches of §5, the joins of §6 and the closing the ruling chooses, printed as one continuous Greek text with its English.
+  Neither seat needs a prescript: the opening is on the letters (§7.3).
+- **Stage 5, done** (§8). The letter is printed whole in MELCHIZEDEK-LETTER-v0.1.md.
+- **Next, if wanted.** Readers' reports on the letter, as for Philip; an edition file in Philip's manner; and, only on Lee Sharks's word, a deposit (byline and venue to be asked first).
 
 ## Versions
 
@@ -1576,3 +1620,4 @@ Two more relations of Zechariah: Matthew's "from the blood of righteous Abel to 
   - SEAT-01 lists every witnessed Greek word against the seven church letters. The counts are flat, with one word in sense unique to each candidate: ἀμήν (Laodicea), πλανάω (Thyatira).
   - The closing is built for each seat: Thyatira beside Hebrews (§7.4) and Laodicea (§7.5). The seat is left to Lee Sharks's ruling.
   - Stage 1's bold on ἐπατάξατε (l. 481) is corrected: πατάσσω is chosen by rule R for native ⲣⲱϩⲧ.
+- v0.5, 12 December 2026: stage 5, on Lee Sharks's word of 11:50 ("laodicea, but lightly. and stage 5"). The seat is Laodicea, held lightly. The read-through is §8, and the letter is printed whole in MELCHIZEDEK-LETTER-v0.1.md. A1–A2 are revised in place so that the letter has one writer, Melchizedek, shown through the angel (Rev 1:1, 9).

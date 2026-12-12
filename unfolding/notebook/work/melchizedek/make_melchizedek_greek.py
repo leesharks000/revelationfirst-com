@@ -5,6 +5,7 @@ Stage 1 (custody 5.19gy): the runs, with the received restorations tested agains
 Stage 2 (custody 5.19gz): the six open restorations decided, and the twenty short gaps filled in three joined stretches (melchizedek_stage2.py).
 Stage 3 (custody 5.19ha): the eleven long losses filled as joins (melchizedek_stage3.py).
 Stage 4 (custody 5.19hb): the frame; the closing for each candidate seat (melchizedek_stage4.py).
+Stage 5 (custody 5.19hc): the read-through; MELCHIZEDEK-LETTER-v0.1.md assembled from the pieces (melchizedek_stage5.py).
     python3 make_melchizedek_greek.py [alexanarch root]"""
 import pathlib, re, sys
 H = pathlib.Path(__file__).resolve().parent
@@ -18,6 +19,7 @@ from melchizedek_runs import HEAD, RUNS
 from melchizedek_stage2 import DECISIONS, GAPS_HEAD, REGIONS, TAIL
 from melchizedek_stage3 import LONG_HEAD, LONG, RELATIONS3
 from melchizedek_stage4 import FRAME, RELATIONS4
+import melchizedek_stage5 as S5
 out = [HEAD.strip()]
 for r in RUNS:
     out.append(f"### {r['n']} · ll. {r['lines'][0]}–{r['lines'][1]}")
@@ -47,6 +49,7 @@ for g in LONG:
     out.append("**English.**\n\n" + g["e"].strip())
     out.append("**The fill.**\n\n" + "\n".join("- " + x.strip() for x in g["notes"]))
 out.append(FRAME.strip())
+out.append(S5.READTHROUGH.strip())
 out.append(TAIL.strip().replace("{{RELATIONS3}}", RELATIONS3.strip()).replace("{{RELATIONS4}}", RELATIONS4.strip()))
 text = "\n\n".join(out) + "\n"
 assert "{" not in "".join(lines(g["g"]) for g in REGIONS + LONG), "unconverted line mark"
@@ -54,4 +57,10 @@ for g in REGIONS + LONG:
     for s in (g["g"], g["e"]):
         assert s.count("⟦") == s.count("⟧"), (g["key"], "unbalanced fill marks")
 (H / "MELCHIZEDEK-GREEK-v0.1.md").write_text(text, encoding="utf-8")
+lg, le = S5.assemble(); gp, ep = lg.split("\n\n"), le.split("\n\n"); assert len(gp) == len(ep), (len(gp), len(ep))
+L = [S5.LETTER_HEAD.strip()]
+for i, (a, b) in enumerate(zip(gp, ep), 1):
+    L.append(f"**{i}.**\n\n" + a.strip().replace("\n", "  \n") + "\n\n" + "\n".join("> " + x for x in b.strip().split("\n")))
+L.append("## Versions\n\n- v0.1, 12 December 2026: the letter assembled whole at stage 5, with the Laodicean closing (the seat held lightly), the voice repair of A1–A2, and the map of voices.")
+(H / "MELCHIZEDEK-LETTER-v0.1.md").write_text("\n\n".join(L) + "\n", encoding="utf-8")
 print("MELCHIZEDEK-GREEK-v0.1.md:", len(RUNS), "runs,", len(REGIONS), "joined stretches,", len(LONG), "long joins,", nfill, "fills in the Greek")

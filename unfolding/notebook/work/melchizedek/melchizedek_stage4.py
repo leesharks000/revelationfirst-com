@@ -47,11 +47,11 @@ Lee Sharks, 10:07: "a potential member of one of the open/undetermined Eastern s
 | Laodicea | Barnabas, the vision's letter at Laodicea, greets ἐν εἰρήνῃ and closes on ἀγάπης τέκνα καὶ εἰρήνης. Melchizedek is βασιλεὺς Σαλήμ, ὅ ἐστιν βασιλεὺς εἰρήνης (Heb 7:2). | relation | the frame |
 | Either | ⲙⲛ̄ⲧϣⲃⲏⲣ at l. 13, "friendship" (stage 1's φιλία). It admits κοινωνία as well. Revelation has both families: φιλῶ (Laodicea, 3:19) and συγκοινωνός with ἀδελφός (1:9, the seer to his brothers). | read, two ways | the opening |
 
-**What the reading gives.** The witnessed words split one each. The read words give Thyatira the opening and Laodicea the close, and the frame positions are split the same way. The reading does not settle the seat by itself. §7.4 and §7.5 build the closing for each seat, by that seat's operations, and the choice between them is Lee Sharks's ruling (§10).
+**What the reading gives.** The witnessed words split one each. The read words give Thyatira the opening and Laodicea the close, and the frame positions are split the same way. The reading does not settle the seat by itself. §7.4 and §7.5 build the closing for each seat, by that seat's operations, and the choice between them is Lee Sharks's ruling (§11).
 
 ### 7.2 The sender and the title
 
-The eastern letters at both seats have no named sender, so the frame names none. The name §5.1 of the working file said would be argued is not needed. The first person of the opening is the one sent (A1). The first person of the second half is Melchizedek, "I, Melchizedek" (ll. 290, 311).
+The eastern letters at both seats have no named sender, so the frame names none. The name §5.1 of the working file said would be argued is not needed. The read-through (stage 5) finds the writer is Melchizedek. The first person of the opening is the writer, shown through the angel (A1, as revised). The first person of the second half names himself, "I, Melchizedek" (ll. 290, 311). The closing's "I" is the same writer, who brings out his own bread and wine.
 
 The title in the upper margin, ⟨Μελχισέδεκ⟩, names the letter by its subject, as Πρὸς Ἑβραίους names Hebrews by its addressees. It is kept as transmitted.
 
