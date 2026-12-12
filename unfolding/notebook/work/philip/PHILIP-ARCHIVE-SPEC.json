@@ -1,0 +1,55 @@
+{
+ "id": "The Epistle of Philip working files",
+ "for": "The Epistle of Philip: The Greek Reconstructed from the Coptic of NHC II,3, with Its Epistolary Frame — A Critical Edition with Facing English (EA-REVFIRST-PHILIP-01)",
+ "ruling": "the author, 2026-12-04: a deposit includes its working notebook as a supplementary attachment (\"working principle\"); 2026-12-12 04:24: \"lets address and deposit... and to revfirst as well\"",
+ "groups": [
+  {
+   "name": "the edition and its sources",
+   "what": "the combined edition and its assembler; the Greek with facing English (PHILIP-GREEK) and its builder, head, units and versions; the frame and its reasoning; the English in the voice of Antioch",
+   "attach": [
+    "unfolding/notebook/work/philip/THE-EPISTLE-OF-PHILIP-v0.1.md",
+    "unfolding/notebook/work/philip/make_philip_edition.py",
+    "unfolding/notebook/work/philip/PHILIP-GREEK-v0.1.md",
+    "unfolding/notebook/work/philip/PHILIP-FRAME-v0.1.md",
+    "unfolding/notebook/work/philip/PHILIP-ENGLISH-ANTIOCH-v0.1.md",
+    "unfolding/notebook/work/philip/make_philip_greek.py",
+    "unfolding/notebook/work/philip/layers_v02.py",
+    "unfolding/notebook/work/philip/philip_units.py",
+    "unfolding/notebook/work/philip/body/*.md",
+    "unfolding/notebook/work/philip/PHILIP-ARCHIVE-SPEC.json"
+   ]
+  },
+  {
+   "name": "the instruments: sealed scripts, results",
+   "what": "PHIL-REL-01, 01b and 01c; OPS-01; CATH-01 to 03; E-AUDIT-01: each script as sealed, its JSON results and its write-up",
+   "attach": [
+    "unfolding/notebook/work/philip/philip_relations_test.py",
+    "unfolding/notebook/work/philip/philip_relations_cal.py",
+    "unfolding/notebook/work/philip/philip_relations_01c.py",
+    "unfolding/notebook/work/philip/frame_ops_test.py",
+    "unfolding/notebook/work/philip/philip_catholic_test.py",
+    "unfolding/notebook/work/philip/philip_catholic_test2.py",
+    "unfolding/notebook/work/philip/philip_fronts_test.py",
+    "unfolding/notebook/work/philip/philip_join_audit.py",
+    "unfolding/notebook/work/philip/*-RESULTS.md",
+    "unfolding/notebook/work/philip/*-results.json"
+   ]
+  }
+ ],
+ "reference": [
+  {
+   "name": "the instrument floor, held with the programme",
+   "paths": [
+    "unfolding/notebook/work/INSTRUMENT-FLOOR.md",
+    "unfolding/notebook/work/instrument/items.py",
+    "unfolding/notebook/work/instrument/relations.py",
+    "unfolding/notebook/work/custody/root/root2.py",
+    "unfolding/notebook/work/custody/CUSTODY-RELATIONS.md"
+   ]
+  }
+ ],
+ "never": [
+  "**/gth-lex.json",
+  "**/__pycache__/**"
+ ]
+}
