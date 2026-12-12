@@ -210,7 +210,7 @@ dict(key="C", title="C · seat ll. 376–468 · runs 12–14 · gaps at ll. 380,
 ]
 
 TAIL = r'''
-## 7. What stage 1 changed in the working text
+## 8. What stage 1 changed in the working text
 
 MELCHIZEDEK-WORKING v0.1 gave the following as the text's own. Each is corrected there in v0.2.
 1. **"The gifts of life"** (l. 100) is "the honours of life" (ⲧⲁⲓⲟ).
@@ -221,7 +221,7 @@ MELCHIZEDEK-WORKING v0.1 gave the following as the text's own. Each is corrected
 
 The frame of the working file's §5.1, a letter to the Pharisees in Gamaliel's line, is withdrawn at Lee Sharks's word of 10:27. The messenger is Gabriel, and the character is Zadokite.
 
-## 8. What the reading brings
+## 9. What the reading brings
 
 These are relations, read off the letters and the fills. They are not direction, and a fill's relation is the fill's, not the text's.
 
@@ -284,12 +284,18 @@ Jehozadak's line is the Zadokite high priesthood. The text names two who are cho
 
 {{RELATIONS3}}
 
+{{RELATIONS4}}
+
 Two more relations of Zechariah: Matthew's "from the blood of righteous Abel to the blood of Zechariah son of Barachiah, whom you murdered between the sanctuary and the altar" (Matt 23:35) joins Abel to a priest of that name. Gabriel is sent to the priest Zechariah at the altar of incense (Luke 1:11–19).
 
-## 9. Next
+## 10. Next
 
-- **Stage 4.** The frame: the prescript and closing, by the operations the eastern letters perform, against the seat the reading settles. Stage 2 leaves Thyatira at the first line and at the second visitation, Laodicea at the close, and Sardis in the fills. Stage 3 adds Thyatira's sentence (L7) and makes the close the two witnesses' (L9–L10).
-- **Stage 5.** A read-through as a letter: the runs, the joined stretches of §5 and the joins of §6, printed as one continuous Greek text with its English.
+- **A ruling for Lee Sharks: the seat.** Stage 4 (§7) builds the closing for both seats the reading points to. The reading does not choose between them (§7.1):
+  - **Thyatira, beside Hebrews at the shaft.** The text would share the middle seat with the canon's book of Melchizedek. Its closing would be Hebrews' own: hold fast until I come, the God of peace and the great shepherd, the morning star (§7.4).
+  - **Laodicea, the open seat.** The text would hold the seventh seat, which the vision gave to Barnabas with a question mark. Its closing would be Laodicea's: be zealous, the meal at the door with Melchizedek's bread and wine, the Amen who overcame and sat down on the throne, Barnabas's farewell (§7.5).
+
+  Neither seat needs a prescript: the opening is on the letters (§7.3). The ruling decides which closing stage 5 prints, and whether the vision's seventh seat is contested.
+- **Stage 5.** A read-through as a letter: the title, the runs, the joined stretches of §5, the joins of §6 and the closing the ruling chooses, printed as one continuous Greek text with its English.
 
 ## Versions
 
@@ -299,5 +305,10 @@ Two more relations of Zechariah: Matthew's "from the blood of righteous Abel to 
   - The six open restorations decided (§4). Kept: the buriers, the third day. Kept in Coptic with the Greek changed: the likeness, ὁμοίωμα. Replaced: the tribes speak "of him", the mouth with the deeds and no negation, δικαιοσύνη.
   - The twenty short gaps and their bounding lines filled, in three joined stretches (§5).
   - Two readings of v0.1 corrected: ἄχρι for [ἐκ] (l. 22), αὐτά for αὐτούς (l. 35).
-- v0.3, 12 December 2026: stage 3, on Lee Sharks's word of 11:24 ("stage 3"). The eleven long losses (188 lines) are filled as joins, with their bounding lines (§6). The course is Revelation's sequence where the letters sit, and Hebrews 10 and 1 Peter 3 where Revelation has no word for the washing and the baptism. Three readings are made on the letters: ⲡⲉⲟⲟⲩ ⲙⲛ̄ and ⲙⲉ (ll. 79, 82; Rev 5:13, 1:5–6); ⲁⲓⲧ, αἰτ- (l. 167); […]ⲙⲁ … ⲉϩⲟⲩⲛ ⲉⲣⲟⲓ as πνεῦμα entering (ll. 488–489; Rev 11:11). Relations are added to §8.
+- v0.3, 12 December 2026: stage 3, on Lee Sharks's word of 11:24 ("stage 3"). The eleven long losses (188 lines) are filled as joins, with their bounding lines (§6). The course is Revelation's sequence where the letters sit, and Hebrews 10 and 1 Peter 3 where Revelation has no word for the washing and the baptism. Three readings are made on the letters: ⲡⲉⲟⲟⲩ ⲙⲛ̄ and ⲙⲉ (ll. 79, 82; Rev 5:13, 1:5–6); ⲁⲓⲧ, αἰτ- (l. 167); […]ⲙⲁ … ⲉϩⲟⲩⲛ ⲉⲣⲟⲓ as πνεῦμα entering (ll. 488–489; Rev 11:11). Relations are added to the relations section.
+- v0.4, 12 December 2026: stage 4, on Lee Sharks's word of 11:40 ("on to stage 4"). The frame (§7).
+  - The opening survives on the page and performs the no-sender operation of both candidate seats' eastern letters, Hebrews and Barnabas, so nothing is added before l. 6.
+  - SEAT-01 lists every witnessed Greek word against the seven church letters. The counts are flat, with one word in sense unique to each candidate: ἀμήν (Laodicea), πλανάω (Thyatira).
+  - The closing is built for each seat: Thyatira beside Hebrews (§7.4) and Laodicea (§7.5). The seat is left to Lee Sharks's ruling.
+  - Stage 1's bold on ἐπατάξατε (l. 481) is corrected: πατάσσω is chosen by rule R for native ⲣⲱϩⲧ.
 '''

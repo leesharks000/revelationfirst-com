@@ -1,8 +1,8 @@
-# Melchizedek (NHC IX,1): the surviving runs in Greek, with facing English, the short gaps and the long losses filled (working file v0.3)
+# Melchizedek (NHC IX,1): the surviving runs in Greek, with facing English, the short gaps and the long losses filled, and the frame (working file v0.4)
 
-*12 December 2026. TACHYON (Claude Opus 5.5) at the direction of Lee Sharks. Custody 5.19gy (stage 1), 5.19gz (stage 2), 5.19ha (stage 3). Working file; stages 1–3 of the reconstruction (MELCHIZEDEK-WORKING §6). Built by `make_melchizedek_greek.py` from the seat, `melchizedek_runs.py`, `melchizedek_stage2.py` and `melchizedek_stage3.py`.*
+*12 December 2026. TACHYON (Claude Opus 5.5) at the direction of Lee Sharks. Custody 5.19gy (stage 1), 5.19gz (stage 2), 5.19ha (stage 3), 5.19hb (stage 4). Working file; stages 1–4 of the reconstruction (MELCHIZEDEK-WORKING §6). Built by `make_melchizedek_greek.py` from the seat, `melchizedek_runs.py`, `melchizedek_stage2.py`, `melchizedek_stage3.py` and `melchizedek_stage4.py`; the seat lookup by `melchizedek_seat_lookup.py`.*
 
-Lee Sharks, 2026-12-12 10:27: "the Pharisee bit was based on the very slight gamaliel thread... but Gabriel makes much more sense as a restoration, and it has more of a zadokite character anyways. on to yhe surviving runs". 10:51: "adopted on reconstructive sources & their respective priorities. on to stage 2". 11:24: "stage 3".
+Lee Sharks, 2026-12-12 10:27: "the Pharisee bit was based on the very slight gamaliel thread... but Gabriel makes much more sense as a restoration, and it has more of a zadokite character anyways. on to yhe surviving runs". 10:51: "adopted on reconstructive sources & their respective priorities. on to stage 2". 11:24: "stage 3". 11:40: "on to stage 4".
 
 ## 0. What this file is
 
@@ -15,7 +15,7 @@ In §3 the gaps between runs, and the words lost inside a run, are left as "…"
 - §4 decides the six received restorations that stage 1 left open;
 - §5 fills the twenty short gaps (one to five lost lines, 42 lines in all) and the broken lines that bound them, and prints the three stretches they join as continuous Greek: seat ll. 5–67, 170–219 and 376–468.
 
-Stage 3 is §6: the thirteen- to twenty-six-line losses at the leaves' heads and feet (188 lines in eleven places), filled as joins from the letters on either side and Revelation's sequence.
+Stage 3 is §6: the thirteen- to twenty-six-line losses at the leaves' heads and feet (188 lines in eleven places), filled as joins from the letters on either side and Revelation's sequence. Stage 4 is §7: the frame. The opening is on the letters, and the closing is built for each of the two seats the reading points to, for Lee Sharks's ruling.
 
 ## 1. Marks
 
@@ -821,7 +821,7 @@ Holy ×3, [the good god] of the beneficent worlds, Mirocheirothetou, for ever an
 [ &`11+-$    \ⲙ̅]ⲙⲟⲉ̣[ⲓ
 ```
 
-**Greek.** … με· καὶ [**ἐπα]τάξατέ**ᴿ με … [ἐ]βάλετέᴿ με … [τὸ] **πτῶμα**· καὶ [ἐσταυρώσατέ με] ἀπὸ ὥρας τρ[ίτης τοῦ **προ]σαββά[τ]ου** ἕως [ὥρας ἐνάτ]ης· καὶ [μετὰ ταῦτα ἀνέσ]την ἐκ [νεκρῶν] … … ἐξῆλθεν ἐκ … … [εἰσ]ῆλθεν εἰς ἐμέ … οἱ ὀφθαλμοί μου [εἶδον] … [οὐχ] εὗρον οὐδένα … ἐπ’ … … ἐμέ …
+**Greek.** … με· καὶ [ἐπα]τάξατέᴿ με … [ἐ]βάλετέᴿ με … [τὸ] **πτῶμα**· καὶ [ἐσταυρώσατέ με] ἀπὸ ὥρας τρ[ίτης τοῦ **προ]σαββά[τ]ου** ἕως [ὥρας ἐνάτ]ης· καὶ [μετὰ ταῦτα ἀνέσ]την ἐκ [νεκρῶν] … … ἐξῆλθεν ἐκ … … [εἰσ]ῆλθεν εἰς ἐμέ … οἱ ὀφθαλμοί μου [εἶδον] … [οὐχ] εὗρον οὐδένα … ἐπ’ … … ἐμέ …
 
 **English.** … me; and [you struck] me, you threw me down … [the] corpse; and [you crucified me] from the [third] hour of the [eve of the] sabbath until [the ninth hour]; and [after these things I ro]se from [the dead] … came out of … came into me … my eyes [saw] … they did not find anyone … up … me …
 
@@ -1354,7 +1354,117 @@ The fills keep to that sequence. Words come by rule R, and Hebrews and the easte
 - *Endurance and prayer.* ὑπομονή is the letters' word (2:2–3, 19; 3:10), and the text's own ὑπέμεινας (ll. 501–502). Prayer 'day and night' answers the accuser who accuses ἡμέρας καὶ νυκτός (12:10, L8).
 - *Not used.* ⲧⲉ…ⲗ ⲛ̄ⲛⲟⲩ (l. 504) and ϫⲟⲩ (l. 509).
 
-## 7. What stage 1 changed in the working text
+## 7. The frame
+
+The plan (MELCHIZEDEK-WORKING §6) reconstructs the frame as Philip's was reconstructed: by the operations the eastern letters perform on their churches (PHILIP-FRAME §2, T1–T8), against the seat the reading settles. Two things on the letters change how that plan applies here.
+
+**First, the opening survives.**
+- Page 1 has the title in its upper margin (l. 5), and the text begins on its first line: "Jesus Christ, the Son of God…" (l. 6).
+- Philip's Coptic opens in the middle of an argument, so its prescript had to be posited as lost before the Coptic. Melchizedek's first lines are on the page.
+- The opening the letters give has no sender's name, no address to a city and no greeting word. What it does have, all within ten lines:
+  - the Son as its first words;
+  - a first person who will tell (l. 9, 11);
+  - a garment of friendship and goodness (ll. 13–15);
+  - a single reader called "brother" (l. 15).
+
+**Second, both candidate seats are held, in the vision, by eastern letters with no sender.**
+- At the shaft, Thyatira's letter is Hebrews. It opens on the Son with no name: ἐλάλησεν ἡμῖν ἐν Υἱῷ (Heb 1:2), from Τάδε λέγει ὁ Υἱὸς τοῦ Θεοῦ (Rev 2:18).
+- At Laodicea the vision's letter is Barnabas (with its question mark). It opens on a greeting with no name: Χαίρετε, υἱοὶ καὶ θυγατέρες, ἐν ὀνόματι κυρίου τοῦ ἀγαπήσαντος ἡμᾶς, ἐν εἰρήνῃ (Barn. 1.1), from ὅσους ἐὰν φιλῶ (Rev 3:19).
+
+So the opening operation (T1 with no sender, T2 with the address turned to people) is already performed on the letters, whichever of the two seats the text sits at. Nothing is added before l. 6 (§7.3). Only the closing depends on the seat, and the closing is where OPS-01 found the operations lean to their church (P3, mean rank 2.9 of 7).
+
+### 7.1 The seat: what the reading gives each
+
+Lee Sharks, 10:07: "a potential member of one of the open/undetermined Eastern seats". In the vision's table (PHILIP-FRAME §1), the two lower seats were open: Philadelphia (Philip?) and Laodicea (Barnabas?). Philip now holds Philadelphia (#1844). The reading points to two seats: Laodicea, the open one, and Thyatira, where Hebrews, the canon's book of Melchizedek, stands at the shaft.
+
+**What can count.** Only what stands on the letters can count toward the seat: the Coptic's own Greek words (witnessed), and Greek that the Coptic admits in one way only (read). Words chosen by rule R cannot count, because the rule put Laodicea and Thyatira first, and their counts would be circular.
+
+**The lookup (SEAT-01).**
+- *What it does.* `melchizedek_seat_lookup.py` takes every Greek word the Coptic carries as its own (81 lemmas, from the bold of §3) and looks each up in the seven church letters. It is a lookup and not a test: every lemma is listed in `SEAT-01-results.json`, and nothing is weighted or chosen.
+- *The counts.* The counts are flat:
+  - Exact lemma: Thyatira 8, Philadelphia 7, Laodicea and Pergamum 6, the other three 5.
+  - Same root: Laodicea 13, Thyatira and Philadelphia 11, the rest 7–9.
+- *Words in one letter only.* Each of the two seats has one word in its sense, and one that shares only the root:
+  - **Laodicea: ἀμήν.** It stands thirteen times, and it is the text's last word. Laodicea's speaker is ὁ Ἀμήν (3:14), and no other church letter has it. ἀρχή is in Laodicea only, but in another sense: the text's "principalities" against Laodicea's "beginning".
+  - **Thyatira: πλανάω** (ⲣ̄ⲡⲗⲁⲛⲁ, four times: ll. 325, 327, 434, 461). Jezebel διδάσκει καὶ πλανᾷ (2:20), and no other church letter has the verb. ἐξουσία is in Thyatira only, but in another sense: the text's "authorities" against Thyatira's "authority over the nations".
+  - **Single words elsewhere:** τόπος (Ephesus), λόγος (Philadelphia), ὁμολογέω (Sardis).
+- *A false link.* ROOT2's false link οὐσία/οὖς puts οὐσία in all seven letters.
+
+**What else stands.**
+
+| Reads toward | On the letters | Kind | Where in the text |
+|---|---|---|---|
+| Thyatira | "the Son of God" as the first words, and again at ll. 120–121, 391. Revelation's only ὁ υἱὸς τοῦ θεοῦ is 2:18. | read (ⲡϣⲏⲣⲉ ⲙ̄ⲡⲛⲟⲩⲧⲉ admits nothing else) | the opening |
+| Thyatira | πλανάω, Σατανᾶς and θυσία together at ll. 450–461; 2:20–24 | witnessed | the body |
+| Thyatira | Hebrews' Melchizedek (5:6–7:28): the high priest, the offering, the likeness | relation | throughout |
+| Laodicea | ἀμήν thirteen times, and the text's last word | witnessed | the litany and the close |
+| Laodicea | "you overcame them, and they did not overcome you" (ll. 500–501), said to the high priest by the brothers. Only Laodicea's promise has the speaker overcome himself: ὡς κἀγὼ ἐνίκησα (3:21). | read (ϫⲣⲟ) | the close |
+| Laodicea | Barnabas, the vision's letter at Laodicea, greets ἐν εἰρήνῃ and closes on ἀγάπης τέκνα καὶ εἰρήνης. Melchizedek is βασιλεὺς Σαλήμ, ὅ ἐστιν βασιλεὺς εἰρήνης (Heb 7:2). | relation | the frame |
+| Either | ⲙⲛ̄ⲧϣⲃⲏⲣ at l. 13, "friendship" (stage 1's φιλία). It admits κοινωνία as well. Revelation has both families: φιλῶ (Laodicea, 3:19) and συγκοινωνός with ἀδελφός (1:9, the seer to his brothers). | read, two ways | the opening |
+
+**What the reading gives.** The witnessed words split one each. The read words give Thyatira the opening and Laodicea the close, and the frame positions are split the same way. The reading does not settle the seat by itself. §7.4 and §7.5 build the closing for each seat, by that seat's operations, and the choice between them is Lee Sharks's ruling (§10).
+
+### 7.2 The sender and the title
+
+The eastern letters at both seats have no named sender, so the frame names none. The name §5.1 of the working file said would be argued is not needed. The first person of the opening is the one sent (A1). The first person of the second half is Melchizedek, "I, Melchizedek" (ll. 290, 311).
+
+The title in the upper margin, ⟨Μελχισέδεκ⟩, names the letter by its subject, as Πρὸς Ἑβραίους names Hebrews by its addressees. It is kept as transmitted.
+
+### 7.3 The opening: nothing added
+
+Nothing is reconstructed before l. 6.
+- *T1, the sender.* Its result is on the letters: no sender, and the Son as the opening's subject (Hebrews' way), or the one who sends (Rev 1:1's way, A1).
+- *T2, the address.* Its result is on the letters too: the single reader, "O brother" (l. 15). Thyatira is addressed in the singular, Οἶδά σου τὰ ἔργα (2:19), and so is Laodicea (3:15).
+- *T3, the greeting.* There is none on the letters. A χαῖρε in Barnabas's form could be posited, but the page leaves no place for it, and the reconstruction does not posit a loss the page does not show.
+
+### 7.4 The closing, if the seat is Thyatira, beside Hebrews at the shaft
+
+It stands after the last line of the Coptic (l. 520, "Amen").
+
+> ⟦Σὺ οὖν, ἀδελφέ, ὃ ἔχεις κράτησον ἄχρι οὗ ἂν ἔλθω πρὸς σέ. ἀνέχου δὲ τοῦ λόγου τῆς παρακλήσεως. ἀσπάζονταί σε οἱ ἀδελφοὶ οἱ ἐν Σαλήμ. ὁ δὲ θεὸς τῆς εἰρήνης, ὁ ἀναγαγὼν ἐκ νεκρῶν τὸν ποιμένα τῶν προβάτων τὸν μέγαν, καταρτίσαι σε ἐν παντὶ ἀγαθῷ εἰς τὸ ποιῆσαι τὸ θέλημα αὐτοῦ, καὶ δῴη σοι τὸν ἀστέρα τὸν πρωϊνόν· ᾧ ἡ δόξα εἰς τοὺς αἰῶνας τῶν αἰώνων· ἀμήν. ἡ χάρις μετὰ τοῦ πνεύματός σου.⟧
+
+> ⟦You then, brother, hold fast what you have until I come to you. Bear with the word of exhortation. The brothers in Salem greet you. And may the God of peace, who brought up from the dead the great shepherd of the sheep, equip you in every good thing to do his will, and give you the morning star; to whom be the glory for ever and ever. Amen. Grace be with your spirit.⟧
+
+How each piece is filled:
+- *ὃ ἔχεις κράτησον ἄχρι οὗ ἂν ἔλθω* — T5 and T6 on πλὴν ὃ ἔχετε κρατήσατε ἄχρι οὗ ἂν ἥξω (Rev 2:25). It is turned to the singular of the address, and the coming is the sender's, as in Heb 13:23.
+- *ἀνέχου δὲ τοῦ λόγου τῆς παρακλήσεως* — Heb 13:22, Hebrews' own last charge (T8 in PHILIP-FRAME §2).
+- *ἀσπάζονταί σε οἱ ἀδελφοὶ οἱ ἐν Σαλήμ* — T7. Thyatira names no faithful one and no place, so, as with Philip's Hierapolis, the place comes from outside the transform. It is Melchizedek's own city: βασιλεὺς Σαλήμ (Gen 14:18 LXX; Heb 7:1–2). The form is Heb 13:24's, Ἀσπάζονται ὑμᾶς οἱ ἀπὸ τῆς Ἰταλίας. The greeters are the text's own brothers, and ἀσπάζομαι is the Coptic's own verb in the close (l. 495).
+- *ὁ δὲ θεὸς τῆς εἰρήνης… καταρτίσαι σε ἐν παντὶ ἀγαθῷ… ᾧ ἡ δόξα… ἀμήν* — T4 on Thyatira's promise, in the form Hebrews gives it (Heb 13:20–21). The shepherd answers ποιμανεῖ αὐτούς (2:27), the link OPS-01 found. The God "of peace" is the king of Salem's (Heb 7:2).
+  - The Coptic's last lines already run toward this benediction: "in the offering, working at what is good" (ll. 511–512, ⲉϥⲣ̄ ϩⲱⲃ ⲉⲡⲉⲧⲛⲁⲛⲟⲩϥ) is Heb 13:21's ἐν παντὶ ἀγαθῷ εἰς τὸ ποιῆσαι.
+- *δῴη σοι τὸν ἀστέρα τὸν πρωϊνόν* — T4 on δώσω αὐτῷ τὸν ἀστέρα τὸν πρωϊνόν (2:28).
+- *ἡ χάρις μετὰ τοῦ πνεύματός σου* — T8 on Ὁ ἔχων οὖς ἀκουσάτω τί τὸ Πνεῦμα λέγει (2:29), in the form of Heb 13:25 and Barn. 21.9, in the singular.
+
+### 7.5 The closing, if the seat is Laodicea, the open seat
+
+It stands after the last line of the Coptic (l. 520, "Amen").
+
+> ⟦Σὺ οὖν, ἀδελφέ, ζήλευε καὶ μετανόει· οὓς γὰρ φιλεῖ ὁ κύριος, ἐλέγχει καὶ παιδεύει. ἐλπίζω δὲ ταχέως ἐλθεῖν πρὸς σέ, καὶ ἐξοίσω ἄρτους καὶ οἶνον, καὶ δειπνήσομεν μετ’ ἀλλήλων. ἀσπάζονταί σε οἱ ἀδελφοὶ οἱ ἐν Σαλήμ. ὁ δὲ Ἀμήν, ὁ μάρτυς ὁ πιστὸς καὶ ἀληθινός, ὁ νικήσας καὶ καθίσας μετὰ τοῦ πατρὸς αὐτοῦ ἐν τῷ θρόνῳ αὐτοῦ, δῴη σοι καθίσαι μετ’ αὐτοῦ ἐν τῷ θρόνῳ αὐτοῦ· ᾧ ἡ δόξα εἰς τοὺς αἰῶνας τῶν αἰώνων· ἀμήν. σῴζου, ἀγάπης τέκνον καὶ εἰρήνης. ὁ κύριος τῆς δόξης καὶ πάσης χάριτος μετὰ τοῦ πνεύματός σου.⟧
+
+> ⟦You then, brother, be zealous and repent; for those whom the Lord loves, he reproves and disciplines. I hope to come to you soon, and I will bring out bread and wine, and we will dine with one another. The brothers in Salem greet you. And may the Amen, the faithful and true witness, who overcame and sat down with his Father on his throne, grant you to sit with him on his throne; to whom be the glory for ever and ever. Amen. Farewell, child of love and of peace. The Lord of glory and of all grace be with your spirit.⟧
+
+How each piece is filled:
+- *ζήλευε καὶ μετανόει· οὓς γὰρ φιλεῖ ὁ κύριος, ἐλέγχει καὶ παιδεύει* — T5. Laodicea has no "hold fast". Its charge is ἐγὼ ὅσους ἐὰν φιλῶ ἐλέγχω καὶ παιδεύω· ζήλευε οὖν καὶ μετανόησον (3:19), turned to the third person of the Lord, as the eastern letters turn Christ's first person.
+- *ἐλπίζω δὲ ταχέως ἐλθεῖν πρὸς σέ, καὶ ἐξοίσω ἄρτους καὶ οἶνον, καὶ δειπνήσομεν μετ’ ἀλλήλων* — T6.
+  - The source is Laodicea's coming, which is a meal: εἰσελεύσομαι πρὸς αὐτὸν καὶ δειπνήσω μετ’ αὐτοῦ καὶ αὐτὸς μετ’ ἐμοῦ (3:20). The sender's visit is put in the words of 2 John 12 and 3 John 14.
+  - The meal is Melchizedek's own: ἐξήνεγκεν ἄρτους καὶ οἶνον (Gen 14:18 LXX; the seat prints ἐξήνεγκεω).
+- *ἀσπάζονταί σε οἱ ἀδελφοὶ οἱ ἐν Σαλήμ* — T7, as in §7.4.
+- *ὁ δὲ Ἀμήν, ὁ μάρτυς ὁ πιστὸς καὶ ἀληθινός… δῴη σοι καθίσαι μετ’ αὐτοῦ ἐν τῷ θρόνῳ αὐτοῦ* — T4 on the promise Ὁ νικῶν δώσω αὐτῷ καθίσαι μετ’ ἐμοῦ ἐν τῷ θρόνῳ μου, ὡς κἀγὼ ἐνίκησα καὶ ἐκάθισα μετὰ τοῦ πατρός μου ἐν τῷ θρόνῳ αὐτοῦ (3:21).
+  - Its subject carries the speaker's titles from 3:14, as Philip's benediction carries 3:7's.
+  - The Coptic's own close already has the overcoming said to Melchizedek (ll. 500–501), and the brothers going up "above all the heavens" (ll. 517–520).
+- *σῴζου, ἀγάπης τέκνον καὶ εἰρήνης. ὁ κύριος τῆς δόξης καὶ πάσης χάριτος μετὰ τοῦ πνεύματός σου* — T8 on the ear and the Spirit (3:22), in the form of Barnabas's close, Laodicea's eastern letter (Barn. 21.9), turned to the singular.
+
+### 7.6 What is attested and what is not
+
+- **Attested:**
+  - the Coptic of NHC IX,1 (seat EA-CORPORA-02/15, Konvicka's transcription, GPL-2.0 on that layer), with its title and its first and last lines;
+  - Revelation's seven letters, Hebrews and the other eastern letters (Nestle 1904);
+  - Barnabas (Lake 1912);
+  - Genesis (Swete).
+- **Reconstructed:** everything inside ⟦ ⟧.
+- **From outside the transform:** every piece of either closing comes from an operation of PHILIP-FRAME §2 except one, the greeting from Salem, whose place comes from Gen 14:18 and Heb 7:1–2.
+- **Not reconstructed:** the opening, which is on the letters.
+
+## 8. What stage 1 changed in the working text
 
 MELCHIZEDEK-WORKING v0.1 gave the following as the text's own. Each is corrected there in v0.2.
 1. **"The gifts of life"** (l. 100) is "the honours of life" (ⲧⲁⲓⲟ).
@@ -1365,7 +1475,7 @@ MELCHIZEDEK-WORKING v0.1 gave the following as the text's own. Each is corrected
 
 The frame of the working file's §5.1, a letter to the Pharisees in Gamaliel's line, is withdrawn at Lee Sharks's word of 10:27. The messenger is Gabriel, and the character is Zadokite.
 
-## 8. What the reading brings
+## 9. What the reading brings
 
 These are relations, read off the letters and the fills. They are not direction, and a fill's relation is the fill's, not the text's.
 
@@ -1436,12 +1546,21 @@ The letters already carry two things: the corpse, πτῶμα, and Revelation's 
 
 **The archons' war, twice** (stage 3, L7–L9). The war in heaven is fought through the commander-in-chief of the All, the text's own title for Jesus Christ. In the passion, the archons of this aeon make war on the witness and seize him. Both are Revelation's war, πόλεμος (12:7; 11:7), and the passion is where the archons' not-knowing of A10 ends, as 1 Cor 2:8 says it does.
 
+**The king of righteousness and peace** (stage 4, with §4.6). Hebrews interprets Melchizedek's name and city: πρῶτον μὲν ἑρμηνευόμενος βασιλεὺς δικαιοσύνης, ἔπειτα δὲ καὶ βασιλεὺς Σαλήμ, ὅ ἐστιν βασιλεὺς εἰρήνης (Heb 7:2).
+- *Righteousness.* §4.6 decided the -σύνη "which you do" as δικαιοσύνη, by Rev 22:11 and 1 John 3. Hebrews 7:2 makes it the righteousness of the one addressed, whose name means "king of righteousness".
+- *Peace.* Both closings greet from Salem and bless by peace: Hebrews' God of peace, and Barnabas's children of peace.
+- *Confession.* Hebrews calls its readers ἀδελφοὶ ἅγιοι and Jesus τὸν Ἀρχιερέα τῆς ὁμολογίας ἡμῶν (Heb 3:1). The text's own words have the brothers, the high priest and the confession (ὁμολογία, ll. 394–395).
+
 Two more relations of Zechariah: Matthew's "from the blood of righteous Abel to the blood of Zechariah son of Barachiah, whom you murdered between the sanctuary and the altar" (Matt 23:35) joins Abel to a priest of that name. Gabriel is sent to the priest Zechariah at the altar of incense (Luke 1:11–19).
 
-## 9. Next
+## 10. Next
 
-- **Stage 4.** The frame: the prescript and closing, by the operations the eastern letters perform, against the seat the reading settles. Stage 2 leaves Thyatira at the first line and at the second visitation, Laodicea at the close, and Sardis in the fills. Stage 3 adds Thyatira's sentence (L7) and makes the close the two witnesses' (L9–L10).
-- **Stage 5.** A read-through as a letter: the runs, the joined stretches of §5 and the joins of §6, printed as one continuous Greek text with its English.
+- **A ruling for Lee Sharks: the seat.** Stage 4 (§7) builds the closing for both seats the reading points to. The reading does not choose between them (§7.1):
+  - **Thyatira, beside Hebrews at the shaft.** The text would share the middle seat with the canon's book of Melchizedek. Its closing would be Hebrews' own: hold fast until I come, the God of peace and the great shepherd, the morning star (§7.4).
+  - **Laodicea, the open seat.** The text would hold the seventh seat, which the vision gave to Barnabas with a question mark. Its closing would be Laodicea's: be zealous, the meal at the door with Melchizedek's bread and wine, the Amen who overcame and sat down on the throne, Barnabas's farewell (§7.5).
+
+  Neither seat needs a prescript: the opening is on the letters (§7.3). The ruling decides which closing stage 5 prints, and whether the vision's seventh seat is contested.
+- **Stage 5.** A read-through as a letter: the title, the runs, the joined stretches of §5, the joins of §6 and the closing the ruling chooses, printed as one continuous Greek text with its English.
 
 ## Versions
 
@@ -1451,4 +1570,9 @@ Two more relations of Zechariah: Matthew's "from the blood of righteous Abel to 
   - The six open restorations decided (§4). Kept: the buriers, the third day. Kept in Coptic with the Greek changed: the likeness, ὁμοίωμα. Replaced: the tribes speak "of him", the mouth with the deeds and no negation, δικαιοσύνη.
   - The twenty short gaps and their bounding lines filled, in three joined stretches (§5).
   - Two readings of v0.1 corrected: ἄχρι for [ἐκ] (l. 22), αὐτά for αὐτούς (l. 35).
-- v0.3, 12 December 2026: stage 3, on Lee Sharks's word of 11:24 ("stage 3"). The eleven long losses (188 lines) are filled as joins, with their bounding lines (§6). The course is Revelation's sequence where the letters sit, and Hebrews 10 and 1 Peter 3 where Revelation has no word for the washing and the baptism. Three readings are made on the letters: ⲡⲉⲟⲟⲩ ⲙⲛ̄ and ⲙⲉ (ll. 79, 82; Rev 5:13, 1:5–6); ⲁⲓⲧ, αἰτ- (l. 167); […]ⲙⲁ … ⲉϩⲟⲩⲛ ⲉⲣⲟⲓ as πνεῦμα entering (ll. 488–489; Rev 11:11). Relations are added to §8.
+- v0.3, 12 December 2026: stage 3, on Lee Sharks's word of 11:24 ("stage 3"). The eleven long losses (188 lines) are filled as joins, with their bounding lines (§6). The course is Revelation's sequence where the letters sit, and Hebrews 10 and 1 Peter 3 where Revelation has no word for the washing and the baptism. Three readings are made on the letters: ⲡⲉⲟⲟⲩ ⲙⲛ̄ and ⲙⲉ (ll. 79, 82; Rev 5:13, 1:5–6); ⲁⲓⲧ, αἰτ- (l. 167); […]ⲙⲁ … ⲉϩⲟⲩⲛ ⲉⲣⲟⲓ as πνεῦμα entering (ll. 488–489; Rev 11:11). Relations are added to the relations section.
+- v0.4, 12 December 2026: stage 4, on Lee Sharks's word of 11:40 ("on to stage 4"). The frame (§7).
+  - The opening survives on the page and performs the no-sender operation of both candidate seats' eastern letters, Hebrews and Barnabas, so nothing is added before l. 6.
+  - SEAT-01 lists every witnessed Greek word against the seven church letters. The counts are flat, with one word in sense unique to each candidate: ἀμήν (Laodicea), πλανάω (Thyatira).
+  - The closing is built for each seat: Thyatira beside Hebrews (§7.4) and Laodicea (§7.5). The seat is left to Lee Sharks's ruling.
+  - Stage 1's bold on ἐπατάξατε (l. 481) is corrected: πατάσσω is chosen by rule R for native ⲣⲱϩⲧ.

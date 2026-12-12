@@ -221,10 +221,11 @@ The received account treats the seal as a sect's secrecy. On this frame the seal
 ## Versions
 
 - v0.1, 12 December 2026: the working English of every legible run with the seat's lines; the map of runs and gaps; corrections to the notes of 09:39 (the crucifixion verb, προ- and the ninth hour restored; the messenger "…iel", Gabriel's formula; -σύνη open); the frame as Lee Sharks set it, with what the Coptic gives it and where it pushes back; the plan of the reconstruction.
-- v0.2, 12 December 2026: the Pharisee frame of §5.1 withdrawn at Lee Sharks's word (10:27); the messenger Gabriel, the character Zadokite. Five readings corrected from the Greek stage (MELCHIZEDEK-GREEK §6): the honours of life; [the image of] restored at l. 314; the negation at l. 280 restored, not the text's; 'belong to' at l. 205; the third day's number restored.
+- v0.2, 12 December 2026: the Pharisee frame of §5.1 withdrawn at Lee Sharks's word (10:27); the messenger Gabriel, the character Zadokite. Five readings corrected from the Greek stage (MELCHIZEDEK-GREEK §8): the honours of life; [the image of] restored at l. 314; the negation at l. 280 restored, not the text's; 'belong to' at l. 205; the third day's number restored.
 - v0.3, 12 December 2026: the Greek's stage 2 (MELCHIZEDEK-GREEK v0.2), on Lee Sharks's word of 10:51 adopting rule R. The body of this file keeps the editors' restorations in brackets, as tested. MELCHIZEDEK-GREEK §4 decides the six left open:
   - kept: the buriers (l. 60–61) and the third day (l. 64–65);
   - kept in Coptic with its Greek changed: [the likeness of] the true high priest (l. 314), ὁμοίωμα;
   - replaced: the tribes speak "of him" (l. 94); through the mouth and the words, and through the deeds, with no negation (l. 280–282); the righteousness "which you do" (l. 447–448).
   One reading of §3.2 is corrected: "their end" is "until their end" (ϣⲁ ⲉⲃⲟⲗ, l. 22). §5 of the Greek fills the twenty short gaps.
 - v0.4, 12 December 2026: the Greek's stage 3 (MELCHIZEDEK-GREEK v0.3, §6) fills the eleven long losses as joins. The body of this file is unchanged; for the fills, see the Greek.
+- v0.5, 12 December 2026: the Greek's stage 4 (MELCHIZEDEK-GREEK v0.4, §7), the frame. It answers this file's §5.2 and §6: the opening is on the letters and needs no prescript; no sender is named, since the eastern letters at both candidate seats have none; the closing is built for Thyatira beside Hebrews and for Laodicea, and the seat is left to Lee Sharks's ruling.

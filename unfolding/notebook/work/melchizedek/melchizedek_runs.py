@@ -1,9 +1,9 @@
 HEAD = r'''
-# Melchizedek (NHC IX,1): the surviving runs in Greek, with facing English, the short gaps and the long losses filled (working file v0.3)
+# Melchizedek (NHC IX,1): the surviving runs in Greek, with facing English, the short gaps and the long losses filled, and the frame (working file v0.4)
 
-*12 December 2026. TACHYON (Claude Opus 5.5) at the direction of Lee Sharks. Custody 5.19gy (stage 1), 5.19gz (stage 2), 5.19ha (stage 3). Working file; stages 1–3 of the reconstruction (MELCHIZEDEK-WORKING §6). Built by `make_melchizedek_greek.py` from the seat, `melchizedek_runs.py`, `melchizedek_stage2.py` and `melchizedek_stage3.py`.*
+*12 December 2026. TACHYON (Claude Opus 5.5) at the direction of Lee Sharks. Custody 5.19gy (stage 1), 5.19gz (stage 2), 5.19ha (stage 3), 5.19hb (stage 4). Working file; stages 1–4 of the reconstruction (MELCHIZEDEK-WORKING §6). Built by `make_melchizedek_greek.py` from the seat, `melchizedek_runs.py`, `melchizedek_stage2.py`, `melchizedek_stage3.py` and `melchizedek_stage4.py`; the seat lookup by `melchizedek_seat_lookup.py`.*
 
-Lee Sharks, 2026-12-12 10:27: "the Pharisee bit was based on the very slight gamaliel thread... but Gabriel makes much more sense as a restoration, and it has more of a zadokite character anyways. on to yhe surviving runs". 10:51: "adopted on reconstructive sources & their respective priorities. on to stage 2". 11:24: "stage 3".
+Lee Sharks, 2026-12-12 10:27: "the Pharisee bit was based on the very slight gamaliel thread... but Gabriel makes much more sense as a restoration, and it has more of a zadokite character anyways. on to yhe surviving runs". 10:51: "adopted on reconstructive sources & their respective priorities. on to stage 2". 11:24: "stage 3". 11:40: "on to stage 4".
 
 ## 0. What this file is
 
@@ -16,7 +16,7 @@ In §3 the gaps between runs, and the words lost inside a run, are left as "…"
 - §4 decides the six received restorations that stage 1 left open;
 - §5 fills the twenty short gaps (one to five lost lines, 42 lines in all) and the broken lines that bound them, and prints the three stretches they join as continuous Greek: seat ll. 5–67, 170–219 and 376–468.
 
-Stage 3 is §6: the thirteen- to twenty-six-line losses at the leaves' heads and feet (188 lines in eleven places), filled as joins from the letters on either side and Revelation's sequence.
+Stage 3 is §6: the thirteen- to twenty-six-line losses at the leaves' heads and feet (188 lines in eleven places), filled as joins from the letters on either side and Revelation's sequence. Stage 4 is §7: the frame. The opening is on the letters, and the closing is built for each of the two seats the reading points to, for Lee Sharks's ruling.
 
 ## 1. Marks
 
@@ -200,7 +200,7 @@ dict(n=14, lines=(434, 478),
         "<ⲓⲅ> (l. 468) is a numeral, thirteen; what it numbers is lost.",
         "ⲛⲟⲩϫⲉ ⲙ̄ⲙⲟϥ, 'to cast him', is βάλλω: ἐβλήθη εἰς τὴν γῆν (Rev 12:9); who is cast is lost."]),
 dict(n=15, lines=(480, 493),
- g="… με· καὶ [**ἐπα]τάξατέ**ᴿ με … [ἐ]βάλετέᴿ με … [τὸ] **πτῶμα**· καὶ [ἐσταυρώσατέ με] ἀπὸ ὥρας τρ[ίτης τοῦ **προ]σαββά[τ]ου** ἕως [ὥρας ἐνάτ]ης· καὶ [μετὰ ταῦτα ἀνέσ]την ἐκ [νεκρῶν] … … ἐξῆλθεν ἐκ … … [εἰσ]ῆλθεν εἰς ἐμέ … οἱ ὀφθαλμοί μου [εἶδον] … [οὐχ] εὗρον οὐδένα … ἐπ’ … … ἐμέ …",
+ g="… με· καὶ [ἐπα]τάξατέᴿ με … [ἐ]βάλετέᴿ με … [τὸ] **πτῶμα**· καὶ [ἐσταυρώσατέ με] ἀπὸ ὥρας τρ[ίτης τοῦ **προ]σαββά[τ]ου** ἕως [ὥρας ἐνάτ]ης· καὶ [μετὰ ταῦτα ἀνέσ]την ἐκ [νεκρῶν] … … ἐξῆλθεν ἐκ … … [εἰσ]ῆλθεν εἰς ἐμέ … οἱ ὀφθαλμοί μου [εἶδον] … [οὐχ] εὗρον οὐδένα … ἐπ’ … … ἐμέ …",
  e="… me; and [you struck] me, you threw me down … [the] corpse; and [you crucified me] from the [third] hour of the [eve of the] sabbath until [the ninth hour]; and [after these things I ro]se from [the dead] … came out of … came into me … my eyes [saw] … they did not find anyone … up … me …",
  notes=["πτῶμα is the Coptic's own (ⲡⲧⲱⲙⲁ, l. 483). In Revelation it is only the two witnesses' corpses, lying in the street of the great city ὅπου καὶ ὁ κύριος αὐτῶν ἐσταυρώθη (11:8–9). In Mark it is Jesus' body, given to Joseph (15:45).",
         "ⲣⲱϩⲧ, 'strike', is πατάσσω by rule R: πατάξαι τὴν γῆν (Rev 11:6); πατάξῃ τὰ ἔθνη (19:15). ⲛⲟⲩϫⲉ, 'throw', is βάλλω by rule R, as at run 14.",

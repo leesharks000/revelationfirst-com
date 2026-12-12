@@ -4,6 +4,7 @@ line from alexanarch data/corpora/nag-hammadi/text/coptic/nhc-ix-melchizedek.txt
 Stage 1 (custody 5.19gy): the runs, with the received restorations tested against the letters (melchizedek_runs.py).
 Stage 2 (custody 5.19gz): the six open restorations decided, and the twenty short gaps filled in three joined stretches (melchizedek_stage2.py).
 Stage 3 (custody 5.19ha): the eleven long losses filled as joins (melchizedek_stage3.py).
+Stage 4 (custody 5.19hb): the frame; the closing for each candidate seat (melchizedek_stage4.py).
     python3 make_melchizedek_greek.py [alexanarch root]"""
 import pathlib, re, sys
 H = pathlib.Path(__file__).resolve().parent
@@ -16,6 +17,7 @@ sys.path.insert(0, str(H))
 from melchizedek_runs import HEAD, RUNS
 from melchizedek_stage2 import DECISIONS, GAPS_HEAD, REGIONS, TAIL
 from melchizedek_stage3 import LONG_HEAD, LONG, RELATIONS3
+from melchizedek_stage4 import FRAME, RELATIONS4
 out = [HEAD.strip()]
 for r in RUNS:
     out.append(f"### {r['n']} · ll. {r['lines'][0]}–{r['lines'][1]}")
@@ -44,7 +46,8 @@ for g in LONG:
     out.append("**Greek.**\n\n" + lines(g["g"]).strip())
     out.append("**English.**\n\n" + g["e"].strip())
     out.append("**The fill.**\n\n" + "\n".join("- " + x.strip() for x in g["notes"]))
-out.append(TAIL.strip().replace("{{RELATIONS3}}", RELATIONS3.strip()))
+out.append(FRAME.strip())
+out.append(TAIL.strip().replace("{{RELATIONS3}}", RELATIONS3.strip()).replace("{{RELATIONS4}}", RELATIONS4.strip()))
 text = "\n\n".join(out) + "\n"
 assert "{" not in "".join(lines(g["g"]) for g in REGIONS + LONG), "unconverted line mark"
 for g in REGIONS + LONG:
