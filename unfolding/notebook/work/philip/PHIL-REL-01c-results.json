@@ -1,0 +1,1322 @@
+{
+ "mends": {
+  "οὐσία": [
+   "ουσια"
+  ],
+  "κληρονομέω": [
+   "κληρ",
+   "κληρονο"
+  ],
+  "κληρονομία": [
+   "κληρ",
+   "κληρονο"
+  ],
+  "κληρονόμος": [
+   "κληρ",
+   "κληρονο"
+  ]
+ },
+ "renderings": {
+  "A": {
+   "words": 7044,
+   "lemmatized": 6286,
+   "roots": 381,
+   "z": {
+    "Ephesus": 3.19,
+    "Smyrna": 0.2,
+    "Pergamum": 1.82,
+    "Thyatira": 1.57,
+    "Sardis": 1.0,
+    "Philadelphia": 1.22,
+    "Laodicea": 0.36
+   },
+   "rank_philadelphia": 4
+  },
+  "A0": {
+   "words": 6820,
+   "lemmatized": 6090,
+   "roots": 377,
+   "z": {
+    "Ephesus": 2.54,
+    "Smyrna": 0.39,
+    "Pergamum": 1.24,
+    "Thyatira": 1.37,
+    "Sardis": 0.99,
+    "Philadelphia": 0.89,
+    "Laodicea": 0.49
+   },
+   "rank_philadelphia": 5
+  },
+  "B": {
+   "words": 6820,
+   "lemmatized": 6090,
+   "roots": 373,
+   "z": {
+    "Ephesus": 0.9,
+    "Smyrna": -0.49,
+    "Pergamum": 0.93,
+    "Thyatira": 0.71,
+    "Sardis": 0.62,
+    "Philadelphia": 0.59,
+    "Laodicea": 0.53
+   },
+   "rank_philadelphia": 5
+  },
+  "C": {
+   "words": 6711,
+   "lemmatized": 6015,
+   "roots": 356,
+   "z": {
+    "Ephesus": 1.24,
+    "Smyrna": -0.26,
+    "Pergamum": 1.2,
+    "Thyatira": 0.48,
+    "Sardis": 0.99,
+    "Philadelphia": 0.27,
+    "Laodicea": -0.36
+   },
+   "rank_philadelphia": 5
+  },
+  "D": {
+   "words": 971,
+   "lemmatized": 845,
+   "roots": 121,
+   "z": {
+    "Ephesus": -1.54,
+    "Smyrna": -2.13,
+    "Pergamum": -2.35,
+    "Thyatira": -2.23,
+    "Sardis": -1.92,
+    "Philadelphia": -2.13,
+    "Laodicea": -2.47
+   },
+   "rank_philadelphia": 4
+  }
+ },
+ "calibration_eastern": {
+  "JAS": {
+   "church": "Smyrna",
+   "rank": 3,
+   "first": "Laodicea",
+   "z": {
+    "Ephesus": 0.44,
+    "Smyrna": -0.14,
+    "Pergamum": -1.34,
+    "Thyatira": -1.48,
+    "Sardis": -0.29,
+    "Philadelphia": -1.49,
+    "Laodicea": 1.39
+   }
+  },
+  "1PE": {
+   "church": "Pergamum",
+   "rank": 5,
+   "first": "Smyrna",
+   "z": {
+    "Ephesus": -2.73,
+    "Smyrna": -0.19,
+    "Pergamum": -2.38,
+    "Thyatira": -2.19,
+    "Sardis": -0.41,
+    "Philadelphia": -3.32,
+    "Laodicea": -1.73
+   }
+  },
+  "2PE": {
+   "church": "Pergamum",
+   "rank": 7,
+   "first": "Ephesus",
+   "z": {
+    "Ephesus": 0.08,
+    "Smyrna": -1.3,
+    "Pergamum": -1.99,
+    "Thyatira": -1.22,
+    "Sardis": -0.69,
+    "Philadelphia": -0.89,
+    "Laodicea": -0.15
+   }
+  },
+  "JUD": {
+   "church": "Sardis",
+   "rank": 7,
+   "first": "Smyrna",
+   "z": {
+    "Ephesus": -0.99,
+    "Smyrna": 0.0,
+    "Pergamum": -0.37,
+    "Thyatira": -0.62,
+    "Sardis": -1.5,
+    "Philadelphia": -0.38,
+    "Laodicea": -0.59
+   }
+  },
+  "HEB": {
+   "church": "Thyatira",
+   "rank": 3,
+   "first": "Pergamum",
+   "z": {
+    "Ephesus": -0.68,
+    "Smyrna": 1.06,
+    "Pergamum": 1.73,
+    "Thyatira": 0.46,
+    "Sardis": -0.53,
+    "Philadelphia": -0.09,
+    "Laodicea": -1.27
+   }
+  },
+  "1JN": {
+   "church": "Ephesus",
+   "rank": 5,
+   "first": "Philadelphia",
+   "z": {
+    "Ephesus": 6.68,
+    "Smyrna": 3.19,
+    "Pergamum": 7.06,
+    "Thyatira": 7.2,
+    "Sardis": 7.59,
+    "Philadelphia": 9.65,
+    "Laodicea": 4.48
+   }
+  }
+ },
+ "calibration_known": {
+  "2PE": {
+   "partner": "JUD",
+   "rank_of_partner": 1,
+   "of": 20,
+   "top5": [
+    "JUD",
+    "2TI",
+    "1TI",
+    "TIT",
+    "2TH"
+   ]
+  },
+  "JUD": {
+   "partner": "2PE",
+   "rank_of_partner": 1,
+   "of": 20,
+   "top5": [
+    "2PE",
+    "TIT",
+    "1PE",
+    "PHM",
+    "1TI"
+   ]
+  },
+  "COL": {
+   "partner": "EPH",
+   "rank_of_partner": 1,
+   "of": 20,
+   "top5": [
+    "EPH",
+    "PHM",
+    "PHP",
+    "2TH",
+    "ROM"
+   ]
+  },
+  "EPH": {
+   "partner": "COL",
+   "rank_of_partner": 1,
+   "of": 20,
+   "top5": [
+    "COL",
+    "PHM",
+    "ROM",
+    "PHP",
+    "2CO"
+   ]
+  }
+ },
+ "philadelphia_roots": [
+  {
+   "root": "θυρ",
+   "weight": 5.32,
+   "held_in": [
+    "A",
+    "A0",
+    "B"
+   ],
+   "persists_coptic_meaning": true,
+   "in_C": false,
+   "letters_holding": [
+    "Philadelphia",
+    "Laodicea"
+   ],
+   "n_letters": 2,
+   "philip": [
+    "54:θύραν"
+   ]
+  },
+  {
+   "root": "εξω",
+   "weight": 5.24,
+   "held_in": [
+    "A",
+    "A0",
+    "B",
+    "C"
+   ],
+   "persists_coptic_meaning": true,
+   "in_C": true,
+   "letters_holding": [
+    "Philadelphia"
+   ],
+   "n_letters": 1,
+   "philip": [
+    "17:ἔξω",
+    "54:ἔξω",
+    "86:ἔξω",
+    "88:ἔξω",
+    "93:ἔξω"
+   ]
+  },
+  {
+   "root": "μικρ",
+   "weight": 5.22,
+   "held_in": [
+    "A",
+    "A0",
+    "B",
+    "C"
+   ],
+   "persists_coptic_meaning": true,
+   "in_C": true,
+   "letters_holding": [
+    "Philadelphia"
+   ],
+   "n_letters": 1,
+   "philip": [
+    "19:μικρός",
+    "19:μικροῖς",
+    "26:μικρός",
+    "28:μικρὰν",
+    "91:μικρόν"
+   ]
+  },
+  {
+   "root": "κρατ",
+   "weight": 5.15,
+   "held_in": [
+    "A",
+    "A0"
+   ],
+   "persists_coptic_meaning": false,
+   "in_C": false,
+   "letters_holding": [
+    "Ephesus",
+    "Pergamum",
+    "Thyatira",
+    "Philadelphia"
+   ],
+   "n_letters": 4,
+   "philip": [
+    "47:κρατοῦσιν",
+    "62:κρατῆσαι",
+    "83:κρατῆσαι",
+    "97:κρατῆσαι"
+   ]
+  },
+  {
+   "root": "υπομεν",
+   "weight": 5.15,
+   "held_in": [
+    "A",
+    "A0"
+   ],
+   "persists_coptic_meaning": false,
+   "in_C": false,
+   "letters_holding": [
+    "Ephesus",
+    "Thyatira",
+    "Philadelphia"
+   ],
+   "n_letters": 3,
+   "philip": [
+    "43:ὑπομονήν"
+   ]
+  },
+  {
+   "root": "προσκυν",
+   "weight": 4.99,
+   "held_in": [
+    "A",
+    "A0",
+    "B"
+   ],
+   "persists_coptic_meaning": true,
+   "in_C": false,
+   "letters_holding": [
+    "Philadelphia"
+   ],
+   "n_letters": 1,
+   "philip": [
+    "68:προσκυνεῖν"
+   ]
+  },
+  {
+   "root": "ανοιγ",
+   "weight": 4.64,
+   "held_in": [
+    "A",
+    "A0",
+    "B"
+   ],
+   "persists_coptic_meaning": true,
+   "in_C": false,
+   "letters_holding": [
+    "Philadelphia",
+    "Laodicea"
+   ],
+   "n_letters": 2,
+   "philip": [
+    "61:ἠνεῳγμένος",
+    "96:ἠνοίγη"
+   ]
+  },
+  {
+   "root": "ετι",
+   "weight": 4.57,
+   "held_in": [
+    "A",
+    "A0",
+    "B",
+    "C",
+    "D"
+   ],
+   "persists_coptic_meaning": true,
+   "in_C": true,
+   "letters_holding": [
+    "Philadelphia"
+   ],
+   "n_letters": 1,
+   "philip": [
+    "32:ἔτι",
+    "34:ἔτι",
+    "38:ἔτι"
+   ]
+  },
+  {
+   "root": "καταβ",
+   "weight": 4.53,
+   "held_in": [
+    "A",
+    "A0",
+    "B",
+    "C"
+   ],
+   "persists_coptic_meaning": true,
+   "in_C": true,
+   "letters_holding": [
+    "Philadelphia"
+   ],
+   "n_letters": 1,
+   "philip": [
+    "44:καταβῇ",
+    "71:κατέβη",
+    "77:κατέβη",
+    "79:καταβαίνειν"
+   ]
+  },
+  {
+   "root": "ολοσ",
+   "weight": 4.42,
+   "held_in": [
+    "A",
+    "A0",
+    "B",
+    "C"
+   ],
+   "persists_coptic_meaning": true,
+   "in_C": true,
+   "letters_holding": [
+    "Philadelphia"
+   ],
+   "n_letters": 1,
+   "philip": [
+    "18:ὅλος",
+    "29:ὅλος",
+    "79:ὅλου",
+    "82:ὅλους",
+    "84:ὅλος",
+    "86:ὅλον",
+    "91:ὅλῳ",
+    "95:ὅλου",
+    "95:ὅλη",
+    "96:ὅλη"
+   ]
+  },
+  {
+   "root": "μελλ",
+   "weight": 4.31,
+   "held_in": [
+    "A",
+    "A0",
+    "B",
+    "C"
+   ],
+   "persists_coptic_meaning": true,
+   "in_C": true,
+   "letters_holding": [
+    "Smyrna",
+    "Sardis",
+    "Philadelphia",
+    "Laodicea"
+   ],
+   "n_letters": 4,
+   "philip": [
+    "15:ἔμελλεν",
+    "79:μέλλῃ",
+    "94:ἔμελλεν"
+   ]
+  },
+  {
+   "root": "εκκλησ",
+   "weight": 4.27,
+   "held_in": [
+    "A",
+    "A0",
+    "B",
+    "C",
+    "D"
+   ],
+   "persists_coptic_meaning": true,
+   "in_C": true,
+   "letters_holding": [
+    "Ephesus",
+    "Smyrna",
+    "Pergamum",
+    "Thyatira",
+    "Sardis",
+    "Philadelphia",
+    "Laodicea"
+   ],
+   "n_letters": 7,
+   "philip": [
+    "7:ἐκκλησία"
+   ]
+  },
+  {
+   "root": "ιεροσολυ",
+   "weight": 4.05,
+   "held_in": [
+    "A",
+    "A0",
+    "B",
+    "C",
+    "D"
+   ],
+   "persists_coptic_meaning": true,
+   "in_C": true,
+   "letters_holding": [
+    "Philadelphia"
+   ],
+   "n_letters": 1,
+   "philip": [
+    "61:Ἱερουσαλήμ",
+    "61:Ἱεροσολύμοις"
+   ]
+  },
+  {
+   "root": "δυνα",
+   "weight": 3.92,
+   "held_in": [
+    "A",
+    "A0",
+    "B",
+    "C",
+    "D"
+   ],
+   "persists_coptic_meaning": true,
+   "in_C": true,
+   "letters_holding": [
+    "Philadelphia"
+   ],
+   "n_letters": 1,
+   "philip": [
+    "9:δυνατὸν",
+    "10:δυνάμεσιν",
+    "10:δυνάμεις",
+    "11:δυνάμει",
+    "12:δύναμις",
+    "12:δυνάμεις",
+    "20:δυνατὸν",
+    "24:δυνάμεων",
+    "29:δυνάμεων",
+    "31:δυνατόν"
+   ]
+  },
+  {
+   "root": "αληθ",
+   "weight": 3.87,
+   "held_in": [
+    "A",
+    "A0",
+    "B",
+    "C",
+    "D"
+   ],
+   "persists_coptic_meaning": true,
+   "in_C": true,
+   "letters_holding": [
+    "Philadelphia",
+    "Laodicea"
+   ],
+   "n_letters": 2,
+   "philip": [
+    "3:ἀληθείᾳ",
+    "9:ἀληθῶς",
+    "9:ἀλήθεια",
+    "11:ἀλήθεια",
+    "31:ἀληθείᾳ",
+    "33:ἀλήθειά",
+    "33:ἀλήθεια",
+    "48:ἀληθῶς",
+    "52:ἀλήθειαν",
+    "52:ἀλήθεια"
+   ]
+  },
+  {
+   "root": "εργ",
+   "weight": 3.61,
+   "held_in": [
+    "A",
+    "A0",
+    "B",
+    "C",
+    "D"
+   ],
+   "persists_coptic_meaning": true,
+   "in_C": true,
+   "letters_holding": [
+    "Ephesus",
+    "Thyatira",
+    "Sardis",
+    "Philadelphia",
+    "Laodicea"
+   ],
+   "n_letters": 5,
+   "philip": [
+    "7:ἔργοις",
+    "69:ἔργοις",
+    "69:ἔργα",
+    "78:ἔργων",
+    "95:ἐνεργεῖ"
+   ]
+  },
+  {
+   "root": "ονο",
+   "weight": 3.58,
+   "held_in": [
+    "A",
+    "A0",
+    "B",
+    "C",
+    "D"
+   ],
+   "persists_coptic_meaning": true,
+   "in_C": true,
+   "letters_holding": [
+    "Ephesus",
+    "Pergamum",
+    "Sardis",
+    "Philadelphia"
+   ],
+   "n_letters": 4,
+   "philip": [
+    "7:ὀνόματα",
+    "8:ὄνομα",
+    "9:ὀνόματα",
+    "9:ὄνομα",
+    "9:ὀνομάτων",
+    "14:ὄνομά",
+    "14:ὄνομα",
+    "23:ὀνόματα",
+    "23:ὄνομά",
+    "33:ὄνομα"
+   ]
+  },
+  {
+   "root": "γη",
+   "weight": 3.57,
+   "held_in": [
+    "A",
+    "A0",
+    "B",
+    "C"
+   ],
+   "persists_coptic_meaning": true,
+   "in_C": true,
+   "letters_holding": [
+    "Philadelphia"
+   ],
+   "n_letters": 1,
+   "philip": [
+    "31:γῆν",
+    "43:γῆν",
+    "67:γῆς",
+    "90:γῆ",
+    "90:γῆς"
+   ]
+  },
+  {
+   "root": "αγι",
+   "weight": 3.49,
+   "held_in": [
+    "A",
+    "A0",
+    "B",
+    "C"
+   ],
+   "persists_coptic_meaning": true,
+   "in_C": true,
+   "letters_holding": [
+    "Philadelphia"
+   ],
+   "n_letters": 1,
+   "philip": [
+    "7:ἅγιον",
+    "11:ἅγιον",
+    "12:ἁγίου",
+    "17:ἅγιον",
+    "20:ἁγίῳ",
+    "23:ἅγιον",
+    "24:ἁγίου",
+    "24:ἁγίοις",
+    "24:ἅγιοι",
+    "25:ἅγιον"
+   ]
+  },
+  {
+   "root": "οικ",
+   "weight": 3.43,
+   "held_in": [
+    "A",
+    "A0",
+    "B",
+    "C"
+   ],
+   "persists_coptic_meaning": true,
+   "in_C": true,
+   "letters_holding": [
+    "Pergamum",
+    "Philadelphia"
+   ],
+   "n_letters": 2,
+   "philip": [
+    "13:οἰκίας",
+    "13:οἶκον",
+    "13:οἴκῳ",
+    "50:οἶκον",
+    "61:οἶκός",
+    "96:οἶκος"
+   ]
+  },
+  {
+   "root": "αγαπ",
+   "weight": 3.41,
+   "held_in": [
+    "A",
+    "A0",
+    "B",
+    "C",
+    "D"
+   ],
+   "persists_coptic_meaning": true,
+   "in_C": true,
+   "letters_holding": [
+    "Ephesus",
+    "Thyatira",
+    "Philadelphia"
+   ],
+   "n_letters": 3,
+   "philip": [
+    "9:ἀγάπῃ",
+    "32:ἀγάπῃ",
+    "32:ἀγάπης",
+    "32:ἀγάπη",
+    "41:ἀγαπᾷς",
+    "41:ἀγαπῶ",
+    "41:ἠγάπα",
+    "47:ἀγαπᾷς",
+    "47:ἀγάπα",
+    "86:ἀγάπη"
+   ]
+  },
+  {
+   "root": "ιουδα",
+   "weight": 3.37,
+   "held_in": [
+    "A",
+    "A0",
+    "B",
+    "C",
+    "D"
+   ],
+   "persists_coptic_meaning": true,
+   "in_C": true,
+   "letters_holding": [
+    "Smyrna",
+    "Philadelphia"
+   ],
+   "n_letters": 2,
+   "philip": [
+    "35:Ἰουδαῖός",
+    "80:Ἰουδαῖος",
+    "80:Ἰουδαίων"
+   ]
+  },
+  {
+   "root": "γινωσκ",
+   "weight": 3.35,
+   "held_in": [
+    "A",
+    "A0",
+    "B",
+    "C"
+   ],
+   "persists_coptic_meaning": true,
+   "in_C": true,
+   "letters_holding": [
+    "Thyatira",
+    "Sardis",
+    "Philadelphia"
+   ],
+   "n_letters": 3,
+   "philip": [
+    "82:ἐπιγνῶναι",
+    "92:γνῷ",
+    "95:γνῶτε",
+    "95:γνωσθῇ"
+   ]
+  },
+  {
+   "root": "ουραν",
+   "weight": 3.34,
+   "held_in": [
+    "A",
+    "A0",
+    "B",
+    "C",
+    "D"
+   ],
+   "persists_coptic_meaning": true,
+   "in_C": true,
+   "letters_holding": [
+    "Philadelphia"
+   ],
+   "n_letters": 1,
+   "philip": [
+    "11:οὐρανοῦ",
+    "12:οὐρανοῖς",
+    "17:οὐρανῶν",
+    "21:ἐπουρανίου",
+    "31:οὐρανὸν",
+    "54:ἐπουράνιος",
+    "65:οὐρανῶν",
+    "70:οὐρανῶν",
+    "76:οὐρανῶν",
+    "77:οὐρανῶν"
+   ]
+  },
+  {
+   "root": "οιδ",
+   "weight": 3.29,
+   "held_in": [
+    "A",
+    "A0",
+    "B",
+    "C"
+   ],
+   "persists_coptic_meaning": true,
+   "in_C": true,
+   "letters_holding": [
+    "Ephesus",
+    "Smyrna",
+    "Pergamum",
+    "Thyatira",
+    "Sardis",
+    "Philadelphia",
+    "Laodicea"
+   ],
+   "n_letters": 7,
+   "philip": [
+    "9:ᾔδεισαν",
+    "17:οἴδασιν",
+    "93:εἰδέναι"
+   ]
+  },
+  {
+   "root": "δυναμ",
+   "weight": 3.22,
+   "held_in": [
+    "A",
+    "A0",
+    "B",
+    "C",
+    "D"
+   ],
+   "persists_coptic_meaning": true,
+   "in_C": true,
+   "letters_holding": [
+    "Ephesus",
+    "Philadelphia"
+   ],
+   "n_letters": 2,
+   "philip": [
+    "6:δύνανται",
+    "10:δυνάμεσιν",
+    "10:δυνάμεις",
+    "11:δυνάμει",
+    "12:δύναμις",
+    "12:δυνάμεις",
+    "20:δυνήσεται",
+    "21:δύναται",
+    "24:δυνάμεων",
+    "29:δυνάμεων"
+   ]
+  },
+  {
+   "root": "πνευ",
+   "weight": 3.08,
+   "held_in": [
+    "A",
+    "A0",
+    "B",
+    "C",
+    "D"
+   ],
+   "persists_coptic_meaning": true,
+   "in_C": true,
+   "letters_holding": [
+    "Ephesus",
+    "Smyrna",
+    "Pergamum",
+    "Thyatira",
+    "Sardis",
+    "Philadelphia",
+    "Laodicea"
+   ],
+   "n_letters": 7,
+   "philip": [
+    "7:πνεῦμα",
+    "11:πνεῦμα",
+    "12:πνεύματος",
+    "17:πνεῦμα",
+    "20:πνεύματι",
+    "23:πνεῦμα",
+    "24:πνεύματος",
+    "25:πνεῦμα",
+    "27:πνεῦμα",
+    "27:πνεύματος"
+   ]
+  },
+  {
+   "root": "λαμβαν",
+   "weight": 3.01,
+   "held_in": [
+    "A",
+    "A0",
+    "B",
+    "C"
+   ],
+   "persists_coptic_meaning": true,
+   "in_C": true,
+   "letters_holding": [
+    "Pergamum",
+    "Thyatira",
+    "Sardis",
+    "Philadelphia"
+   ],
+   "n_letters": 4,
+   "philip": [
+    "12:συνέλαβεν",
+    "17:λαβὼν",
+    "21:λαμβάνοντες",
+    "21:λαμβάνει",
+    "32:λαβεῖν",
+    "32:λαμβάνει",
+    "32:λαβὼν",
+    "32:λάβωμεν",
+    "44:λάβῃ",
+    "44:λαβών"
+   ]
+  },
+  {
+   "root": "αγγελ",
+   "weight": 2.98,
+   "held_in": [
+    "A",
+    "A0",
+    "B",
+    "C",
+    "D"
+   ],
+   "persists_coptic_meaning": true,
+   "in_C": true,
+   "letters_holding": [
+    "Ephesus",
+    "Smyrna",
+    "Pergamum",
+    "Thyatira",
+    "Sardis",
+    "Philadelphia",
+    "Laodicea"
+   ],
+   "n_letters": 7,
+   "philip": [
+    "14:ἄγγελον",
+    "19:ἄγγελος",
+    "19:ἀγγέλοις",
+    "20:ἀγγέλους",
+    "21:ἐπαγγελίας",
+    "38:ἄγγελον",
+    "41:ἀγγέλων",
+    "46:ἄγγελος"
+   ]
+  },
+  {
+   "root": "λογ",
+   "weight": 2.92,
+   "held_in": [
+    "A",
+    "A0",
+    "B",
+    "C",
+    "D"
+   ],
+   "persists_coptic_meaning": true,
+   "in_C": true,
+   "letters_holding": [
+    "Philadelphia"
+   ],
+   "n_letters": 1,
+   "philip": [
+    "17:λόγος",
+    "19:λόγος",
+    "21:λόγος",
+    "64:λόγους",
+    "88:λόγῳ",
+    "88:λόγος",
+    "91:λόγος",
+    "95:λόγος"
+   ]
+  },
+  {
+   "root": "ακου",
+   "weight": 2.92,
+   "held_in": [
+    "A",
+    "A0",
+    "B",
+    "C"
+   ],
+   "persists_coptic_meaning": true,
+   "in_C": true,
+   "letters_holding": [
+    "Ephesus",
+    "Smyrna",
+    "Pergamum",
+    "Thyatira",
+    "Sardis",
+    "Philadelphia",
+    "Laodicea"
+   ],
+   "n_letters": 7,
+   "philip": [
+    "7:ἀκούων",
+    "7:ἤκουσαν",
+    "35:ἀκοῦσαι",
+    "93:ἀκοῦσαι"
+   ]
+  },
+  {
+   "root": "πολ",
+   "weight": 2.73,
+   "held_in": [
+    "A",
+    "A0",
+    "B",
+    "C",
+    "D"
+   ],
+   "persists_coptic_meaning": true,
+   "in_C": true,
+   "letters_holding": [
+    "Thyatira",
+    "Philadelphia"
+   ],
+   "n_letters": 2,
+   "philip": [
+    "3:πόλεις",
+    "9:πολλῶν",
+    "9:πολλή",
+    "11:πολλοὶ",
+    "11:πολλὰ",
+    "21:πλείονές",
+    "21:πολλοί",
+    "25:πολλοὶ",
+    "38:πόλιν",
+    "38:πολλὰ"
+   ]
+  },
+  {
+   "root": "διδω",
+   "weight": 2.67,
+   "held_in": [
+    "A",
+    "A0",
+    "B",
+    "C"
+   ],
+   "persists_coptic_meaning": true,
+   "in_C": true,
+   "letters_holding": [
+    "Ephesus",
+    "Smyrna",
+    "Pergamum",
+    "Thyatira",
+    "Philadelphia",
+    "Laodicea"
+   ],
+   "n_letters": 6,
+   "philip": [
+    "8:ἔδωκεν",
+    "9:ἔδωκαν",
+    "24:δώσει",
+    "26:δίδωσιν",
+    "32:δίδωσιν",
+    "32:ἔδωκεν",
+    "32:δῷ",
+    "32:δοῦναι",
+    "43:δίδωσιν",
+    "51:διδόντος"
+   ]
+  },
+  {
+   "root": "ποι",
+   "weight": 2.66,
+   "held_in": [
+    "A",
+    "A0",
+    "B",
+    "C"
+   ],
+   "persists_coptic_meaning": true,
+   "in_C": true,
+   "letters_holding": [
+    "Ephesus",
+    "Philadelphia"
+   ],
+   "n_letters": 2,
+   "philip": [
+    "1:ποιεῖ",
+    "1:ποιοῦσιν",
+    "5:ἐποίησεν",
+    "9:ποιῶσιν",
+    "9:ποιοῦσιν",
+    "9:ποιῆσαι",
+    "11:ἐποίουν",
+    "21:ποιεῖ",
+    "21:ποιῆσαι",
+    "37:ποιοῦνται"
+   ]
+  },
+  {
+   "root": "εχω",
+   "weight": 2.54,
+   "held_in": [
+    "A",
+    "A0",
+    "B",
+    "C"
+   ],
+   "persists_coptic_meaning": true,
+   "in_C": true,
+   "letters_holding": [
+    "Ephesus",
+    "Smyrna",
+    "Pergamum",
+    "Thyatira",
+    "Sardis",
+    "Philadelphia",
+    "Laodicea"
+   ],
+   "n_letters": 7,
+   "philip": [
+    "3:εἴχομεν",
+    "7:ἔχουσι",
+    "8:ἔχοντες",
+    "9:ἔχοντα",
+    "11:εἶχε",
+    "12:εἶχεν",
+    "14:ἔχει",
+    "14:ἔχουσιν",
+    "17:ἔχει",
+    "26:ἔχει"
+   ]
+  },
+  {
+   "root": "ορα",
+   "weight": 2.53,
+   "held_in": [
+    "A",
+    "A0",
+    "B",
+    "C"
+   ],
+   "persists_coptic_meaning": true,
+   "in_C": true,
+   "letters_holding": [
+    "Smyrna",
+    "Thyatira",
+    "Philadelphia",
+    "Laodicea"
+   ],
+   "n_letters": 4,
+   "philip": [
+    "9:εἶδον",
+    "19:ἑώρων",
+    "19:εἶδον",
+    "19:ἰδεῖν",
+    "20:ἰδεῖν",
+    "31:ὁρᾷ",
+    "31:εἶδες",
+    "31:εἶδές",
+    "31:ἰδεῖν",
+    "38:εἶδον"
+   ]
+  },
+  {
+   "root": "αθε",
+   "weight": 1.93,
+   "held_in": [
+    "A",
+    "A0",
+    "B",
+    "C"
+   ],
+   "persists_coptic_meaning": true,
+   "in_C": true,
+   "letters_holding": [
+    "Ephesus",
+    "Thyatira",
+    "Sardis",
+    "Philadelphia",
+    "Laodicea"
+   ],
+   "n_letters": 5,
+   "philip": [
+    "7:θεὸς",
+    "10:θεῷ",
+    "15:θεός",
+    "17:θεοῦ",
+    "31:θεὸς",
+    "34:θεοῦ",
+    "36:θεοὶ",
+    "36:θεὸς",
+    "56:θεός",
+    "57:θεοῦ"
+   ]
+  },
+  {
+   "root": "ερχ",
+   "weight": 1.9,
+   "held_in": [
+    "A",
+    "A0",
+    "B",
+    "C"
+   ],
+   "persists_coptic_meaning": true,
+   "in_C": true,
+   "letters_holding": [
+    "Ephesus",
+    "Pergamum",
+    "Philadelphia",
+    "Laodicea"
+   ],
+   "n_letters": 4,
+   "philip": [
+    "3:ἦλθεν",
+    "4:ἐξέρχεται",
+    "5:ἦλθε",
+    "5:ἦλθεν",
+    "11:ἦλθεν",
+    "11:ἐλθεῖν",
+    "20:εἰσελθεῖν",
+    "21:ἐξῆλθεν",
+    "29:ἐξελθεῖν",
+    "39:ἦλθε"
+   ]
+  },
+  {
+   "root": "λεγ",
+   "weight": 1.39,
+   "held_in": [
+    "A",
+    "A0",
+    "B",
+    "C"
+   ],
+   "persists_coptic_meaning": true,
+   "in_C": true,
+   "letters_holding": [
+    "Ephesus",
+    "Smyrna",
+    "Pergamum",
+    "Thyatira",
+    "Sardis",
+    "Philadelphia",
+    "Laodicea"
+   ],
+   "n_letters": 7,
+   "philip": [
+    "12:εἶπεν",
+    "12:ἔλεγόν",
+    "12:λέγουσιν",
+    "13:εἶπεν",
+    "15:λέγοντες",
+    "17:εἶπεν",
+    "17:εἰπέ",
+    "17:λέγεις",
+    "17:εἴπῃς",
+    "17:λέγουσιν"
+   ]
+  },
+  {
+   "root": "ειμι",
+   "weight": 1.33,
+   "held_in": [
+    "A",
+    "A0",
+    "B",
+    "C"
+   ],
+   "persists_coptic_meaning": true,
+   "in_C": true,
+   "letters_holding": [
+    "Ephesus",
+    "Smyrna",
+    "Thyatira",
+    "Sardis",
+    "Philadelphia",
+    "Laodicea"
+   ],
+   "n_letters": 6,
+   "philip": [
+    "1:εἰσιν",
+    "2:ἐστιν",
+    "2:εἰσιν",
+    "3:ἦμεν",
+    "4:ἐστίν",
+    "4:ἐστιν",
+    "5:ἐστὶν",
+    "6:ἐστιν",
+    "6:εἰσιν",
+    "6:εἰσίν"
+   ]
+  }
+ ]
+}

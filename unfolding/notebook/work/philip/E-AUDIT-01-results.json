@@ -1,0 +1,1145 @@
+{
+ "joins": {
+  "2": {
+   "cos": 0.1,
+   "pct_vs_nonadjacent": 77,
+   "shared_top": [
+    "μον",
+    "γιν",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": true
+  },
+  "3": {
+   "cos": 0.198,
+   "pct_vs_nonadjacent": 95,
+   "shared_top": [
+    "θνη",
+    "νεκρ",
+    "ζαω",
+    "πατηρ",
+    "γιν",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": true
+  },
+  "7": {
+   "cos": 0.165,
+   "pct_vs_nonadjacent": 81,
+   "shared_top": [
+    "φωσ",
+    "ζωη",
+    "κοσ",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": true
+  },
+  "8": {
+   "cos": 0.273,
+   "pct_vs_nonadjacent": 95,
+   "shared_top": [
+    "κοσ",
+    "ονο",
+    "υιοσ",
+    "πατηρ",
+    "εχω",
+    "πασ",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": true
+  },
+  "10": {
+   "cos": 0.099,
+   "pct_vs_nonadjacent": 70,
+   "shared_top": [
+    "δυνα",
+    "ανθρωπ",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": true
+  },
+  "17": {
+   "cos": 0.004,
+   "pct_vs_nonadjacent": 4,
+   "shared_top": [
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": true
+  },
+  "20": {
+   "cos": 0.076,
+   "pct_vs_nonadjacent": 54,
+   "shared_top": [
+    "αγγελ",
+    "ορα"
+   ],
+   "coptic_connective": null,
+   "joined": true
+  },
+  "46": {
+   "cos": 0.157,
+   "pct_vs_nonadjacent": 89,
+   "shared_top": [
+    "εικων",
+    "δυνα",
+    "δυναμ",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": true
+  },
+  "47": {
+   "cos": 0.143,
+   "pct_vs_nonadjacent": 84,
+   "shared_top": [
+    "φευγ",
+    "καθαρ",
+    "δυναμ",
+    "ερχ",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": true
+  },
+  "51": {
+   "cos": 0.098,
+   "pct_vs_nonadjacent": 62,
+   "shared_top": [
+    "πυρ",
+    "λεγ"
+   ],
+   "coptic_connective": null,
+   "joined": true
+  },
+  "63": {
+   "cos": 0.0,
+   "pct_vs_nonadjacent": 0,
+   "shared_top": [],
+   "coptic_connective": null,
+   "joined": true
+  }
+ },
+ "all_boundaries": {
+  "2": {
+   "cos": 0.1,
+   "pct_vs_nonadjacent": 77,
+   "shared_top": [
+    "μον",
+    "γιν",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": true
+  },
+  "3": {
+   "cos": 0.198,
+   "pct_vs_nonadjacent": 95,
+   "shared_top": [
+    "θνη",
+    "νεκρ",
+    "ζαω",
+    "πατηρ",
+    "γιν",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": true
+  },
+  "4": {
+   "cos": 0.067,
+   "pct_vs_nonadjacent": 65,
+   "shared_top": [
+    "κοσ",
+    "ερχ",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "5": {
+   "cos": 0.19,
+   "pct_vs_nonadjacent": 91,
+   "shared_top": [
+    "μον",
+    "κοσ",
+    "αλλ",
+    "ερχ",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "6": {
+   "cos": 0.123,
+   "pct_vs_nonadjacent": 81,
+   "shared_top": [
+    "πονηρ",
+    "κοσ",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "7": {
+   "cos": 0.165,
+   "pct_vs_nonadjacent": 81,
+   "shared_top": [
+    "φωσ",
+    "ζωη",
+    "κοσ",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": true
+  },
+  "8": {
+   "cos": 0.273,
+   "pct_vs_nonadjacent": 95,
+   "shared_top": [
+    "κοσ",
+    "ονο",
+    "υιοσ",
+    "πατηρ",
+    "εχω",
+    "πασ",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": true
+  },
+  "9": {
+   "cos": 0.292,
+   "pct_vs_nonadjacent": 98,
+   "shared_top": [
+    "μον",
+    "κοσ",
+    "ονο",
+    "διδω",
+    "εχω",
+    "ειμι"
+   ],
+   "coptic_connective": "ⲁⲗⲗⲁ",
+   "joined": false
+  },
+  "10": {
+   "cos": 0.099,
+   "pct_vs_nonadjacent": 70,
+   "shared_top": [
+    "δυνα",
+    "ανθρωπ",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": true
+  },
+  "11": {
+   "cos": 0.201,
+   "pct_vs_nonadjacent": 81,
+   "shared_top": [
+    "θηρι",
+    "δυνα",
+    "δυναμ",
+    "ανθρωπ",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "12": {
+   "cos": 0.138,
+   "pct_vs_nonadjacent": 85,
+   "shared_top": [
+    "δυνα",
+    "αγι",
+    "ουραν",
+    "δυναμ",
+    "πνευ",
+    "εχω",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "13": {
+   "cos": 0.131,
+   "pct_vs_nonadjacent": 87,
+   "shared_top": [
+    "πατηρ",
+    "κυρ",
+    "λεγ"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "14": {
+   "cos": 0.095,
+   "pct_vs_nonadjacent": 74,
+   "shared_top": [
+    "πατηρ",
+    "πασ"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "15": {
+   "cos": 0.0,
+   "pct_vs_nonadjacent": 0,
+   "shared_top": [],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "16": {
+   "cos": 0.0,
+   "pct_vs_nonadjacent": 0,
+   "shared_top": [],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "17": {
+   "cos": 0.004,
+   "pct_vs_nonadjacent": 4,
+   "shared_top": [
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": true
+  },
+  "18": {
+   "cos": 0.005,
+   "pct_vs_nonadjacent": 18,
+   "shared_top": [
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "19": {
+   "cos": 0.301,
+   "pct_vs_nonadjacent": 98,
+   "shared_top": [
+    "κρυπ",
+    "φανερ",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "20": {
+   "cos": 0.076,
+   "pct_vs_nonadjacent": 54,
+   "shared_top": [
+    "αγγελ",
+    "ορα"
+   ],
+   "coptic_connective": null,
+   "joined": true
+  },
+  "21": {
+   "cos": 0.118,
+   "pct_vs_nonadjacent": 51,
+   "shared_top": [
+    "τελ",
+    "δυναμ",
+    "αγγελ",
+    "ερχ"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "22": {
+   "cos": 0.125,
+   "pct_vs_nonadjacent": 93,
+   "shared_top": [
+    "παντοτε",
+    "αδελφ",
+    "ειμι"
+   ],
+   "coptic_connective": "ⲟⲩⲛ",
+   "joined": false
+  },
+  "23": {
+   "cos": 0.007,
+   "pct_vs_nonadjacent": 28,
+   "shared_top": [
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "24": {
+   "cos": 0.087,
+   "pct_vs_nonadjacent": 47,
+   "shared_top": [
+    "αγι",
+    "πνευ"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "25": {
+   "cos": 0.13,
+   "pct_vs_nonadjacent": 93,
+   "shared_top": [
+    "αγι",
+    "μαθ",
+    "πνευ",
+    "λεγ"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "26": {
+   "cos": 0.101,
+   "pct_vs_nonadjacent": 63,
+   "shared_top": [
+    "υιοσ",
+    "γιν",
+    "πασ"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "27": {
+   "cos": 0.0,
+   "pct_vs_nonadjacent": 0,
+   "shared_top": [],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "28": {
+   "cos": 0.0,
+   "pct_vs_nonadjacent": 0,
+   "shared_top": [],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "29": {
+   "cos": 0.007,
+   "pct_vs_nonadjacent": 5,
+   "shared_top": [
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "30": {
+   "cos": 0.032,
+   "pct_vs_nonadjacent": 56,
+   "shared_top": [
+    "γιν",
+    "πασ",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "31": {
+   "cos": 0.068,
+   "pct_vs_nonadjacent": 19,
+   "shared_top": [
+    "πατηρ",
+    "γιν",
+    "πασ",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "32": {
+   "cos": 0.009,
+   "pct_vs_nonadjacent": 18,
+   "shared_top": [
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "33": {
+   "cos": 0.042,
+   "pct_vs_nonadjacent": 55,
+   "shared_top": [
+    "εχω",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "34": {
+   "cos": 0.087,
+   "pct_vs_nonadjacent": 61,
+   "shared_top": [
+    "ουτ",
+    "εχω",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "35": {
+   "cos": 0.034,
+   "pct_vs_nonadjacent": 52,
+   "shared_top": [
+    "γιν",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "36": {
+   "cos": 0.017,
+   "pct_vs_nonadjacent": 40,
+   "shared_top": [
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "37": {
+   "cos": 0.0,
+   "pct_vs_nonadjacent": 0,
+   "shared_top": [],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "38": {
+   "cos": 0.05,
+   "pct_vs_nonadjacent": 51,
+   "shared_top": [
+    "ποι",
+    "γιν"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "39": {
+   "cos": 0.013,
+   "pct_vs_nonadjacent": 20,
+   "shared_top": [
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "40": {
+   "cos": 0.038,
+   "pct_vs_nonadjacent": 33,
+   "shared_top": [
+    "ερχ"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "41": {
+   "cos": 0.035,
+   "pct_vs_nonadjacent": 52,
+   "shared_top": [
+    "πασ",
+    "ερχ",
+    "λεγ"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "42": {
+   "cos": 0.029,
+   "pct_vs_nonadjacent": 40,
+   "shared_top": [
+    "λεγ",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "43": {
+   "cos": 0.072,
+   "pct_vs_nonadjacent": 67,
+   "shared_top": [
+    "κυρ",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "44": {
+   "cos": 0.006,
+   "pct_vs_nonadjacent": 4,
+   "shared_top": [
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "45": {
+   "cos": 0.145,
+   "pct_vs_nonadjacent": 82,
+   "shared_top": [
+    "μυστηρι",
+    "εχω",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "46": {
+   "cos": 0.157,
+   "pct_vs_nonadjacent": 89,
+   "shared_top": [
+    "εικων",
+    "δυνα",
+    "δυναμ",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": true
+  },
+  "47": {
+   "cos": 0.143,
+   "pct_vs_nonadjacent": 84,
+   "shared_top": [
+    "φευγ",
+    "καθαρ",
+    "δυναμ",
+    "ερχ",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": true
+  },
+  "48": {
+   "cos": 0.118,
+   "pct_vs_nonadjacent": 62,
+   "shared_top": [
+    "σαρκ",
+    "κοσ",
+    "ερχ",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "49": {
+   "cos": 0.009,
+   "pct_vs_nonadjacent": 23,
+   "shared_top": [
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "50": {
+   "cos": 0.083,
+   "pct_vs_nonadjacent": 86,
+   "shared_top": [
+    "θελ"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "51": {
+   "cos": 0.098,
+   "pct_vs_nonadjacent": 62,
+   "shared_top": [
+    "πυρ",
+    "λεγ"
+   ],
+   "coptic_connective": null,
+   "joined": true
+  },
+  "52": {
+   "cos": 0.132,
+   "pct_vs_nonadjacent": 51,
+   "shared_top": [
+    "αλλ",
+    "υιοσ",
+    "πνευ",
+    "καλ",
+    "χρισ",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "53": {
+   "cos": 0.029,
+   "pct_vs_nonadjacent": 52,
+   "shared_top": [
+    "χρισ"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "54": {
+   "cos": 0.068,
+   "pct_vs_nonadjacent": 53,
+   "shared_top": [
+    "χρισ",
+    "κυρ",
+    "πασ"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "55": {
+   "cos": 0.059,
+   "pct_vs_nonadjacent": 65,
+   "shared_top": [
+    "εισερχ",
+    "ερχ",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "56": {
+   "cos": 0.137,
+   "pct_vs_nonadjacent": 94,
+   "shared_top": [
+    "χωρ"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "57": {
+   "cos": 0.073,
+   "pct_vs_nonadjacent": 89,
+   "shared_top": [
+    "αθε"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "58": {
+   "cos": 0.0,
+   "pct_vs_nonadjacent": 0,
+   "shared_top": [],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "59": {
+   "cos": 0.0,
+   "pct_vs_nonadjacent": 0,
+   "shared_top": [],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "60": {
+   "cos": 0.0,
+   "pct_vs_nonadjacent": 0,
+   "shared_top": [],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "61": {
+   "cos": 0.086,
+   "pct_vs_nonadjacent": 64,
+   "shared_top": [
+    "βαπτ",
+    "αγι",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "62": {
+   "cos": 0.0,
+   "pct_vs_nonadjacent": 0,
+   "shared_top": [],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "63": {
+   "cos": 0.0,
+   "pct_vs_nonadjacent": 0,
+   "shared_top": [],
+   "coptic_connective": null,
+   "joined": true
+  },
+  "64": {
+   "cos": 0.274,
+   "pct_vs_nonadjacent": 96,
+   "shared_top": [
+    "αδαμ",
+    "διδω",
+    "γιν"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "65": {
+   "cos": 0.0,
+   "pct_vs_nonadjacent": 0,
+   "shared_top": [],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "66": {
+   "cos": 0.038,
+   "pct_vs_nonadjacent": 36,
+   "shared_top": [
+    "ιησο",
+    "πασ"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "67": {
+   "cos": 0.025,
+   "pct_vs_nonadjacent": 34,
+   "shared_top": [
+    "γιν"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "68": {
+   "cos": 0.252,
+   "pct_vs_nonadjacent": 97,
+   "shared_top": [
+    "αδαμ"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "69": {
+   "cos": 0.096,
+   "pct_vs_nonadjacent": 45,
+   "shared_top": [
+    "υιοσ",
+    "ανθρωπ",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "70": {
+   "cos": 0.085,
+   "pct_vs_nonadjacent": 63,
+   "shared_top": [
+    "υιοσ",
+    "εχω",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "71": {
+   "cos": 0.063,
+   "pct_vs_nonadjacent": 74,
+   "shared_top": [
+    "ονο"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "72": {
+   "cos": 0.012,
+   "pct_vs_nonadjacent": 35,
+   "shared_top": [
+    "λεγ"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "73": {
+   "cos": 0.208,
+   "pct_vs_nonadjacent": 98,
+   "shared_top": [
+    "αναστα",
+    "στα",
+    "λεγ",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "74": {
+   "cos": 0.025,
+   "pct_vs_nonadjacent": 33,
+   "shared_top": [
+    "ιησο",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "75": {
+   "cos": 0.147,
+   "pct_vs_nonadjacent": 74,
+   "shared_top": [
+    "τοπ",
+    "θελ",
+    "πασ",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "76": {
+   "cos": 0.081,
+   "pct_vs_nonadjacent": 40,
+   "shared_top": [
+    "διδω",
+    "εχω",
+    "γιν",
+    "πασ",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "77": {
+   "cos": 0.075,
+   "pct_vs_nonadjacent": 63,
+   "shared_top": [
+    "ουραν",
+    "κυρ",
+    "πασ",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "78": {
+   "cos": 0.007,
+   "pct_vs_nonadjacent": 13,
+   "shared_top": [
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "79": {
+   "cos": 0.041,
+   "pct_vs_nonadjacent": 46,
+   "shared_top": [
+    "λαμβαν",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "80": {
+   "cos": 0.026,
+   "pct_vs_nonadjacent": 21,
+   "shared_top": [
+    "ανθρωπ",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "81": {
+   "cos": 0.168,
+   "pct_vs_nonadjacent": 83,
+   "shared_top": [
+    "τοπ",
+    "κοσ",
+    "ονο",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "82": {
+   "cos": 0.02,
+   "pct_vs_nonadjacent": 51,
+   "shared_top": [
+    "πασ"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "83": {
+   "cos": 0.024,
+   "pct_vs_nonadjacent": 7,
+   "shared_top": [
+    "πασ"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "84": {
+   "cos": 0.115,
+   "pct_vs_nonadjacent": 89,
+   "shared_top": [
+    "λαμβαν",
+    "ανθρωπ",
+    "πασ",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "85": {
+   "cos": 0.061,
+   "pct_vs_nonadjacent": 35,
+   "shared_top": [
+    "αγι"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "86": {
+   "cos": 0.09,
+   "pct_vs_nonadjacent": 55,
+   "shared_top": [
+    "κοσ",
+    "πνευ",
+    "ποι",
+    "γιν"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "87": {
+   "cos": 0.11,
+   "pct_vs_nonadjacent": 72,
+   "shared_top": [
+    "καρδ",
+    "κοσ",
+    "αγαπ",
+    "γιν",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "88": {
+   "cos": 0.18,
+   "pct_vs_nonadjacent": 90,
+   "shared_top": [
+    "κοινων",
+    "κοιν",
+    "αγαπ"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "89": {
+   "cos": 0.033,
+   "pct_vs_nonadjacent": 54,
+   "shared_top": [
+    "δυναμ"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "90": {
+   "cos": 0.05,
+   "pct_vs_nonadjacent": 50,
+   "shared_top": [
+    "χαρ"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "91": {
+   "cos": 0.045,
+   "pct_vs_nonadjacent": 28,
+   "shared_top": [
+    "χαρ",
+    "πισ",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "92": {
+   "cos": 0.097,
+   "pct_vs_nonadjacent": 77,
+   "shared_top": [
+    "ψυχ",
+    "τελ",
+    "ουτ",
+    "ανθρωπ",
+    "διδω",
+    "πασ",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "93": {
+   "cos": 0.093,
+   "pct_vs_nonadjacent": 48,
+   "shared_top": [
+    "κυων",
+    "κοσ",
+    "υιοσ",
+    "ανθρωπ",
+    "αθε",
+    "ειμι"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "94": {
+   "cos": 0.014,
+   "pct_vs_nonadjacent": 77,
+   "shared_top": [
+    "ορα"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "95": {
+   "cos": 0.048,
+   "pct_vs_nonadjacent": 18,
+   "shared_top": [
+    "απολλυ"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "96": {
+   "cos": 0.218,
+   "pct_vs_nonadjacent": 94,
+   "shared_top": [
+    "κατ",
+    "κρυπ",
+    "ισχυ",
+    "φανερ",
+    "τοπ",
+    "ολοσ",
+    "μον",
+    "πληρ"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  },
+  "97": {
+   "cos": 0.181,
+   "pct_vs_nonadjacent": 75,
+   "shared_top": [
+    "μυστηρι",
+    "κρυπ",
+    "τοπ",
+    "μον",
+    "τελ",
+    "πληρ",
+    "αληθ",
+    "ουτ"
+   ],
+   "coptic_connective": null,
+   "joined": false
+  }
+ },
+ "summary": {
+  "units_with_coptic_connective": [
+   9,
+   22
+  ],
+  "joined_with_coptic_connective": [],
+  "median_cos_joined": 0.1,
+  "median_cos_unjoined_adjacent": 0.063,
+  "median_cos_nonadjacent": 0.055,
+  "median_pct_joined": 77,
+  "median_pct_unjoined": 52
+ }
+}

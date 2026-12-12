@@ -2,7 +2,7 @@
 
 *A critical edition: the Greek reconstructed from the Coptic of NHC II,3, with the epistolary frame reconstructed, a facing English, an English in the voice of* The Gospel of Antioch, *and the reasoning for each reconstruction. A speculative reconstruction, marked as such throughout.*
 
-*Working edition v0.1, 12 December 2026. TACHYON (Claude Opus 5.5) at the direction of Lee Sharks. Assembled from the working files in `unfolding/notebook/work/philip/` by `make_philip_edition.py`. For outside readers; not a deposit.*
+*Edition v0.2, 12 December 2026. TACHYON (Claude Opus 5.5) at the direction of Lee Sharks. Assembled from the working files in `unfolding/notebook/work/philip/` by `make_philip_edition.py`. For outside readers; not a deposit.*
 
 Lee Sharks, 2026-12-11 01:08: "lets do that readthrough... and well get some eyes on it before revfirst. for the deposit, well prepare a critical edition with the reasoning for each reconstruction." 2026-12-12 04:03, on this edition: "lets prepare the current combined critical edition", and, on its name, "the epistle of Philip".
 
@@ -13,6 +13,7 @@ Lee Sharks, 2026-12-11 01:08: "lets do that readthrough... and well get some eye
 - Part 4. The Epistle: the Coptic, the Greek, a facing English, and the reasoning for each unit
 - Part 5. The Epistle in the voice of Antioch
 - Part 6. What the instruments see
+- Appendix. The layers by unit
 - Versions
 
 # Part 1. The witness, the reading it has received, and what this edition reads it as
@@ -40,9 +41,9 @@ On that supposition:
 - a "we" shared with the readers;
 - paraenesis;
 - the Lord's sayings cited as a letter cites them;
-- the sender's own name in the body: "Philip the apostle said" (unit 73).
+- the name Philip in the body: "Philip the apostle said" (unit 73), an attribution in the third person, which the letter-reading takes as the sender citing his own teaching (an inference, marked as one).
 
-Part 2, §3.2 gives the reading, and the rule under which the Greek is reread for it.
+Part 2, §3.2 gives the reading, and the rule under which the Greek is reread for it. Every one of these features stands in a unit's own Coptic. None rests on the edition's joins, which add continuity between units and are audited (Part 6, §6.4).
 
 **The two names.** The witness's own title is kept as transmitted, in the colophon. The name *the Epistle of Philip* names the reading.
 
