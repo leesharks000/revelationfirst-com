@@ -1,0 +1,3147 @@
+{
+ "coverage": "ROOT (ROOT2), OPP, PAIR (SAME, OPPOSE); not FRAME, FIELD, SPAN, order",
+ "parts_of_the_church_letters": {
+  "Ephesus": {
+   "HEAD": [
+    "2:1"
+   ],
+   "BODY": [
+    "2:2",
+    "2:3",
+    "2:4",
+    "2:5",
+    "2:6"
+   ],
+   "CLOSE": [
+    "2:7"
+   ]
+  },
+  "Smyrna": {
+   "HEAD": [
+    "2:8"
+   ],
+   "BODY": [
+    "2:9",
+    "2:10"
+   ],
+   "CLOSE": [
+    "2:11"
+   ]
+  },
+  "Pergamum": {
+   "HEAD": [
+    "2:12"
+   ],
+   "BODY": [
+    "2:13",
+    "2:14",
+    "2:15",
+    "2:16"
+   ],
+   "CLOSE": [
+    "2:17"
+   ]
+  },
+  "Thyatira": {
+   "HEAD": [
+    "2:18"
+   ],
+   "BODY": [
+    "2:19",
+    "2:20",
+    "2:21",
+    "2:22",
+    "2:23",
+    "2:24",
+    "2:25"
+   ],
+   "CLOSE": [
+    "2:26",
+    "2:27",
+    "2:28",
+    "2:29"
+   ]
+  },
+  "Sardis": {
+   "HEAD": [
+    "3:1"
+   ],
+   "BODY": [
+    "3:2",
+    "3:3",
+    "3:4"
+   ],
+   "CLOSE": [
+    "3:5",
+    "3:6"
+   ]
+  },
+  "Philadelphia": {
+   "HEAD": [
+    "3:7"
+   ],
+   "BODY": [
+    "3:8",
+    "3:9",
+    "3:10",
+    "3:11"
+   ],
+   "CLOSE": [
+    "3:12",
+    "3:13"
+   ]
+  },
+  "Laodicea": {
+   "HEAD": [
+    "3:14"
+   ],
+   "BODY": [
+    "3:15",
+    "3:16",
+    "3:17",
+    "3:18",
+    "3:19",
+    "3:20"
+   ],
+   "CLOSE": [
+    "3:21",
+    "3:22"
+   ]
+  }
+ },
+ "too_short_for_a_frame": [],
+ "lemmatized": {
+  "JAS": [
+   60,
+   60,
+   120,
+   120
+  ],
+  "1PE": [
+   60,
+   60,
+   120,
+   120
+  ],
+  "2PE": [
+   60,
+   60,
+   120,
+   120
+  ],
+  "JUD": [
+   60,
+   60,
+   120,
+   120
+  ],
+  "HEB": [
+   60,
+   60,
+   120,
+   120
+  ],
+  "1JN": [
+   58,
+   60,
+   120,
+   120
+  ],
+  "2JN": [
+   60,
+   60,
+   120,
+   120
+  ],
+  "3JN": [
+   60,
+   60,
+   120,
+   120
+  ],
+  "ROM": [
+   60,
+   60,
+   120,
+   120
+  ],
+  "1CO": [
+   60,
+   60,
+   120,
+   120
+  ],
+  "2CO": [
+   60,
+   60,
+   120,
+   120
+  ],
+  "GAL": [
+   60,
+   60,
+   120,
+   120
+  ],
+  "EPH": [
+   60,
+   60,
+   120,
+   120
+  ],
+  "PHP": [
+   60,
+   60,
+   120,
+   120
+  ],
+  "COL": [
+   60,
+   60,
+   120,
+   120
+  ],
+  "1TH": [
+   60,
+   60,
+   120,
+   120
+  ],
+  "2TH": [
+   60,
+   60,
+   120,
+   120
+  ],
+  "1TI": [
+   60,
+   60,
+   120,
+   120
+  ],
+  "2TI": [
+   60,
+   60,
+   120,
+   120
+  ],
+  "TIT": [
+   60,
+   60,
+   120,
+   120
+  ],
+  "PHM": [
+   60,
+   60,
+   120,
+   120
+  ],
+  "1 Clement": [
+   48,
+   60,
+   106,
+   120
+  ],
+  "Ign. Eph.": [
+   49,
+   60,
+   107,
+   120
+  ],
+  "Ign. Magn.": [
+   50,
+   60,
+   103,
+   120
+  ],
+  "Ign. Trall.": [
+   50,
+   60,
+   109,
+   120
+  ],
+  "Ign. Rom.": [
+   44,
+   60,
+   105,
+   120
+  ],
+  "Ign. Phld.": [
+   51,
+   60,
+   103,
+   120
+  ],
+  "Ign. Smyrn.": [
+   46,
+   60,
+   105,
+   120
+  ],
+  "Ign. Pol.": [
+   44,
+   60,
+   102,
+   120
+  ],
+  "Pol. Phil.": [
+   52,
+   60,
+   107,
+   120
+  ],
+  "Mart. Pol.": [
+   51,
+   60,
+   98,
+   120
+  ],
+  "Barnabas": [
+   54,
+   60,
+   106,
+   120
+  ],
+  "Philip frame": [
+   23,
+   26,
+   82,
+   83
+  ]
+ },
+ "controls": {
+  "both": {
+   "bodies": {
+    "JAS": {
+     "P1": {
+      "rank": 2,
+      "first": "Sardis",
+      "z": {
+       "Ephesus": -1.75,
+       "Smyrna": -0.67,
+       "Pergamum": -0.75,
+       "Thyatira": -1.01,
+       "Sardis": 0.13,
+       "Philadelphia": -0.98,
+       "Laodicea": -1.25
+      }
+     },
+     "P2": {
+      "rank": 4,
+      "first": "Philadelphia",
+      "z": {
+       "Ephesus": 3.41,
+       "Smyrna": 2.59,
+       "Pergamum": -0.56,
+       "Thyatira": 2.46,
+       "Sardis": 1.29,
+       "Philadelphia": 4.75,
+       "Laodicea": 3.32
+      }
+     },
+     "P3": {
+      "rank": 3,
+      "first": "Sardis",
+      "z": {
+       "Ephesus": -0.65,
+       "Smyrna": 0.55,
+       "Pergamum": 0.82,
+       "Thyatira": 0.03,
+       "Sardis": 4.25,
+       "Philadelphia": -0.15,
+       "Laodicea": -0.0
+      }
+     },
+     "P4": {
+      "rank": 3,
+      "first": "Thyatira",
+      "z": {
+       "Ephesus": -0.02,
+       "Smyrna": 0.02,
+       "Pergamum": -0.01,
+       "Thyatira": 1.06,
+       "Sardis": -0.42,
+       "Philadelphia": 0.2,
+       "Laodicea": -0.73
+      }
+     },
+     "ALL": {
+      "rank": 5,
+      "first": "Ephesus",
+      "z": {
+       "Ephesus": 1.91,
+       "Smyrna": 0.63,
+       "Pergamum": 0.24,
+       "Thyatira": 1.62,
+       "Sardis": 0.95,
+       "Philadelphia": 1.12,
+       "Laodicea": -0.51
+      }
+     }
+    },
+    "1PE": {
+     "P1": {
+      "rank": 7,
+      "first": "Sardis",
+      "z": {
+       "Ephesus": -1.75,
+       "Smyrna": 0.76,
+       "Pergamum": -1.86,
+       "Thyatira": -1.32,
+       "Sardis": 0.82,
+       "Philadelphia": -1.33,
+       "Laodicea": -0.81
+      }
+     },
+     "P2": {
+      "rank": 2,
+      "first": "Laodicea",
+      "z": {
+       "Ephesus": -0.5,
+       "Smyrna": -0.32,
+       "Pergamum": 0.08,
+       "Thyatira": -1.46,
+       "Sardis": -0.72,
+       "Philadelphia": -1.33,
+       "Laodicea": 0.19
+      }
+     },
+     "P3": {
+      "rank": 2,
+      "first": "Philadelphia",
+      "z": {
+       "Ephesus": -0.87,
+       "Smyrna": -1.5,
+       "Pergamum": -0.75,
+       "Thyatira": -1.1,
+       "Sardis": -1.88,
+       "Philadelphia": 0.61,
+       "Laodicea": -1.66
+      }
+     },
+     "P4": {
+      "rank": 3,
+      "first": "Smyrna",
+      "z": {
+       "Ephesus": -0.66,
+       "Smyrna": 1.03,
+       "Pergamum": 0.48,
+       "Thyatira": -0.71,
+       "Sardis": 1.02,
+       "Philadelphia": -0.6,
+       "Laodicea": -0.03
+      }
+     },
+     "ALL": {
+      "rank": 3,
+      "first": "Smyrna",
+      "z": {
+       "Ephesus": -1.31,
+       "Smyrna": 0.69,
+       "Pergamum": -0.41,
+       "Thyatira": -1.89,
+       "Sardis": 0.44,
+       "Philadelphia": -1.04,
+       "Laodicea": -0.96
+      }
+     }
+    },
+    "2PE": {
+     "P1": {
+      "rank": 7,
+      "first": "Smyrna",
+      "z": {
+       "Ephesus": -1.75,
+       "Smyrna": -0.67,
+       "Pergamum": -1.86,
+       "Thyatira": -1.32,
+       "Sardis": -1.45,
+       "Philadelphia": -1.33,
+       "Laodicea": -0.82
+      }
+     },
+     "P2": {
+      "rank": 3,
+      "first": "Philadelphia",
+      "z": {
+       "Ephesus": -0.28,
+       "Smyrna": 0.33,
+       "Pergamum": 0.07,
+       "Thyatira": -1.35,
+       "Sardis": -0.73,
+       "Philadelphia": 0.5,
+       "Laodicea": -1.07
+      }
+     },
+     "P3": {
+      "rank": 1,
+      "first": "Pergamum",
+      "z": {
+       "Ephesus": -0.65,
+       "Smyrna": -1.5,
+       "Pergamum": 0.28,
+       "Thyatira": -1.35,
+       "Sardis": -1.22,
+       "Philadelphia": 0.12,
+       "Laodicea": -1.02
+      }
+     },
+     "P4": {
+      "rank": 2,
+      "first": "Philadelphia",
+      "z": {
+       "Ephesus": 0.28,
+       "Smyrna": 0.08,
+       "Pergamum": 0.68,
+       "Thyatira": 0.26,
+       "Sardis": 0.6,
+       "Philadelphia": 2.1,
+       "Laodicea": -1.07
+      }
+     },
+     "ALL": {
+      "rank": 2,
+      "first": "Philadelphia",
+      "z": {
+       "Ephesus": -0.56,
+       "Smyrna": -0.51,
+       "Pergamum": 0.3,
+       "Thyatira": -1.24,
+       "Sardis": -0.9,
+       "Philadelphia": 1.56,
+       "Laodicea": -1.84
+      }
+     }
+    },
+    "JUD": {
+     "P1": {
+      "rank": 7,
+      "first": "Pergamum",
+      "z": {
+       "Ephesus": -0.46,
+       "Smyrna": -0.33,
+       "Pergamum": 3.18,
+       "Thyatira": 0.08,
+       "Sardis": -0.65,
+       "Philadelphia": 2.56,
+       "Laodicea": -0.3
+      }
+     },
+     "P2": {
+      "rank": 4,
+      "first": "Philadelphia",
+      "z": {
+       "Ephesus": 0.14,
+       "Smyrna": 3.59,
+       "Pergamum": 2.82,
+       "Thyatira": 0.49,
+       "Sardis": 0.92,
+       "Philadelphia": 5.48,
+       "Laodicea": 0.87
+      }
+     },
+     "P3": {
+      "rank": 3,
+      "first": "Ephesus",
+      "z": {
+       "Ephesus": 3.83,
+       "Smyrna": 1.49,
+       "Pergamum": -0.19,
+       "Thyatira": 1.94,
+       "Sardis": 1.79,
+       "Philadelphia": 0.72,
+       "Laodicea": 1.31
+      }
+     },
+     "P4": {
+      "rank": 6,
+      "first": "Smyrna",
+      "z": {
+       "Ephesus": 0.41,
+       "Smyrna": 1.91,
+       "Pergamum": -1.14,
+       "Thyatira": 0.34,
+       "Sardis": -0.21,
+       "Philadelphia": -0.16,
+       "Laodicea": 1.07
+      }
+     },
+     "ALL": {
+      "rank": 7,
+      "first": "Smyrna",
+      "z": {
+       "Ephesus": 1.92,
+       "Smyrna": 2.66,
+       "Pergamum": 0.37,
+       "Thyatira": 0.94,
+       "Sardis": 0.1,
+       "Philadelphia": 2.6,
+       "Laodicea": 1.15
+      }
+     }
+    },
+    "HEB": {
+     "P1": {
+      "rank": 3,
+      "first": "Ephesus",
+      "z": {
+       "Ephesus": 0.11,
+       "Smyrna": -0.16,
+       "Pergamum": -1.86,
+       "Thyatira": -0.39,
+       "Sardis": -0.85,
+       "Philadelphia": -1.33,
+       "Laodicea": -1.52
+      }
+     },
+     "P2": {
+      "rank": 7,
+      "first": "Pergamum",
+      "z": {
+       "Ephesus": -0.18,
+       "Smyrna": -0.26,
+       "Pergamum": 2.95,
+       "Thyatira": -1.16,
+       "Sardis": -0.62,
+       "Philadelphia": 1.49,
+       "Laodicea": -1.07
+      }
+     },
+     "P3": {
+      "rank": 1,
+      "first": "Thyatira",
+      "z": {
+       "Ephesus": -1.08,
+       "Smyrna": -0.89,
+       "Pergamum": -1.16,
+       "Thyatira": -0.39,
+       "Sardis": -1.32,
+       "Philadelphia": -0.43,
+       "Laodicea": -1.06
+      }
+     },
+     "P4": {
+      "rank": 6,
+      "first": "Pergamum",
+      "z": {
+       "Ephesus": -0.74,
+       "Smyrna": -0.41,
+       "Pergamum": 2.04,
+       "Thyatira": -0.78,
+       "Sardis": -0.92,
+       "Philadelphia": 0.6,
+       "Laodicea": -0.18
+      }
+     },
+     "ALL": {
+      "rank": 5,
+      "first": "Pergamum",
+      "z": {
+       "Ephesus": -0.98,
+       "Smyrna": -0.65,
+       "Pergamum": 0.87,
+       "Thyatira": -1.32,
+       "Sardis": -1.33,
+       "Philadelphia": 0.29,
+       "Laodicea": -1.67
+      }
+     }
+    },
+    "1JN": {
+     "P1": {
+      "rank": 7,
+      "first": "Thyatira",
+      "z": {
+       "Ephesus": -1.75,
+       "Smyrna": -0.67,
+       "Pergamum": -0.75,
+       "Thyatira": 0.12,
+       "Sardis": -1.03,
+       "Philadelphia": -0.98,
+       "Laodicea": -0.16
+      }
+     },
+     "P2": {
+      "rank": 6,
+      "first": "Laodicea",
+      "z": {
+       "Ephesus": -0.55,
+       "Smyrna": 3.69,
+       "Pergamum": -0.23,
+       "Thyatira": -1.51,
+       "Sardis": 0.12,
+       "Philadelphia": 3.51,
+       "Laodicea": 8.8
+      }
+     },
+     "P3": {
+      "rank": 2,
+      "first": "Smyrna",
+      "z": {
+       "Ephesus": 2.47,
+       "Smyrna": 2.92,
+       "Pergamum": -0.1,
+       "Thyatira": -0.29,
+       "Sardis": -0.66,
+       "Philadelphia": -1.4,
+       "Laodicea": -0.69
+      }
+     },
+     "P4": {
+      "rank": 6,
+      "first": "Smyrna",
+      "z": {
+       "Ephesus": -0.45,
+       "Smyrna": 4.07,
+       "Pergamum": -1.01,
+       "Thyatira": 1.66,
+       "Sardis": 0.34,
+       "Philadelphia": 2.53,
+       "Laodicea": 0.01
+      }
+     },
+     "ALL": {
+      "rank": 5,
+      "first": "Smyrna",
+      "z": {
+       "Ephesus": 0.21,
+       "Smyrna": 4.34,
+       "Pergamum": -0.74,
+       "Thyatira": 0.35,
+       "Sardis": -0.47,
+       "Philadelphia": 2.17,
+       "Laodicea": 1.9
+      }
+     }
+    },
+    "2JN": {
+     "P1": {
+      "rank": 6,
+      "first": "Thyatira",
+      "z": {
+       "Ephesus": -1.75,
+       "Smyrna": -0.67,
+       "Pergamum": -1.86,
+       "Thyatira": -0.39,
+       "Sardis": -1.14,
+       "Philadelphia": -0.79,
+       "Laodicea": -0.58
+      }
+     },
+     "P2": {
+      "rank": 6,
+      "first": "Thyatira",
+      "z": {
+       "Ephesus": -0.49,
+       "Smyrna": -0.54,
+       "Pergamum": 0.19,
+       "Thyatira": 2.45,
+       "Sardis": -0.45,
+       "Philadelphia": 2.43,
+       "Laodicea": 2.23
+      }
+     },
+     "P3": {
+      "rank": 6,
+      "first": "Sardis",
+      "z": {
+       "Ephesus": -0.27,
+       "Smyrna": -0.55,
+       "Pergamum": 0.58,
+       "Thyatira": 0.56,
+       "Sardis": 0.85,
+       "Philadelphia": 0.21,
+       "Laodicea": 0.01
+      }
+     },
+     "P4": {
+      "rank": 7,
+      "first": "Pergamum",
+      "z": {
+       "Ephesus": 0.08,
+       "Smyrna": 1.14,
+       "Pergamum": 4.22,
+       "Thyatira": 0.7,
+       "Sardis": 0.95,
+       "Philadelphia": 0.53,
+       "Laodicea": 1.05
+      }
+     },
+     "ALL": {
+      "rank": 7,
+      "first": "Pergamum",
+      "z": {
+       "Ephesus": -0.65,
+       "Smyrna": 0.16,
+       "Pergamum": 2.36,
+       "Thyatira": 1.69,
+       "Sardis": -0.12,
+       "Philadelphia": 0.98,
+       "Laodicea": 0.93
+      }
+     }
+    },
+    "3JN": {
+     "P1": {
+      "rank": 3,
+      "first": "Philadelphia",
+      "z": {
+       "Ephesus": -0.12,
+       "Smyrna": -0.67,
+       "Pergamum": -0.75,
+       "Thyatira": -1.25,
+       "Sardis": -1.4,
+       "Philadelphia": 0.49,
+       "Laodicea": 0.01
+      }
+     },
+     "P2": {
+      "rank": 7,
+      "first": "Pergamum",
+      "z": {
+       "Ephesus": -0.1,
+       "Smyrna": 0.08,
+       "Pergamum": 1.86,
+       "Thyatira": 1.59,
+       "Sardis": 1.27,
+       "Philadelphia": 1.37,
+       "Laodicea": 0.9
+      }
+     },
+     "P3": {
+      "rank": 7,
+      "first": "Philadelphia",
+      "z": {
+       "Ephesus": -0.1,
+       "Smyrna": 0.14,
+       "Pergamum": 1.42,
+       "Thyatira": 0.0,
+       "Sardis": 0.38,
+       "Philadelphia": 1.96,
+       "Laodicea": -0.04
+      }
+     },
+     "P4": {
+      "rank": 2,
+      "first": "Pergamum",
+      "z": {
+       "Ephesus": 2.92,
+       "Smyrna": 1.08,
+       "Pergamum": 4.19,
+       "Thyatira": 1.0,
+       "Sardis": 0.03,
+       "Philadelphia": 1.4,
+       "Laodicea": 1.95
+      }
+     },
+     "ALL": {
+      "rank": 4,
+      "first": "Pergamum",
+      "z": {
+       "Ephesus": 1.44,
+       "Smyrna": 0.47,
+       "Pergamum": 3.38,
+       "Thyatira": 1.06,
+       "Sardis": -0.33,
+       "Philadelphia": 2.7,
+       "Laodicea": 1.61
+      }
+     }
+    },
+    "Barnabas": {
+     "P1": {
+      "rank": 5,
+      "first": "Sardis",
+      "z": {
+       "Ephesus": -1.75,
+       "Smyrna": -0.67,
+       "Pergamum": -1.86,
+       "Thyatira": -0.94,
+       "Sardis": -0.06,
+       "Philadelphia": -0.79,
+       "Laodicea": -1.12
+      }
+     },
+     "P2": {
+      "rank": 1,
+      "first": "Laodicea",
+      "z": {
+       "Ephesus": -0.26,
+       "Smyrna": 0.23,
+       "Pergamum": 1.85,
+       "Thyatira": -1.36,
+       "Sardis": -0.44,
+       "Philadelphia": -0.01,
+       "Laodicea": 4.71
+      }
+     },
+     "P3": {
+      "rank": 4,
+      "first": "Thyatira",
+      "z": {
+       "Ephesus": -0.07,
+       "Smyrna": -0.76,
+       "Pergamum": -0.51,
+       "Thyatira": 0.21,
+       "Sardis": -1.2,
+       "Philadelphia": 0.03,
+       "Laodicea": -0.29
+      }
+     },
+     "P4": {
+      "rank": 7,
+      "first": "Sardis",
+      "z": {
+       "Ephesus": 0.91,
+       "Smyrna": 0.48,
+       "Pergamum": -0.06,
+       "Thyatira": -0.26,
+       "Sardis": 1.12,
+       "Philadelphia": -0.2,
+       "Laodicea": -1.07
+      }
+     },
+     "ALL": {
+      "rank": 5,
+      "first": "Sardis",
+      "z": {
+       "Ephesus": 0.05,
+       "Smyrna": -0.1,
+       "Pergamum": -0.12,
+       "Thyatira": -1.11,
+       "Sardis": 0.2,
+       "Philadelphia": -0.42,
+       "Laodicea": -0.4
+      }
+     }
+    }
+   },
+   "groups": {
+    "P1": {
+     "ranks": {
+      "James": 2.0,
+      "Peter": 7.0,
+      "Jude": 7.0,
+      "Hebrews": 3.0,
+      "John": 5.333333333333333,
+      "Barnabas": 5.0
+     },
+     "mean_rank": 4.89,
+     "p": 0.8874,
+     "firsts": 0
+    },
+    "P2": {
+     "ranks": {
+      "James": 4.0,
+      "Peter": 2.5,
+      "Jude": 4.0,
+      "Hebrews": 7.0,
+      "John": 6.333333333333333,
+      "Barnabas": 1.0
+     },
+     "mean_rank": 4.14,
+     "p": 0.5787,
+     "firsts": 1
+    },
+    "P3": {
+     "ranks": {
+      "James": 3.0,
+      "Peter": 1.5,
+      "Jude": 3.0,
+      "Hebrews": 1.0,
+      "John": 5.0,
+      "Barnabas": 4.0
+     },
+     "mean_rank": 2.92,
+     "p": 0.0747,
+     "firsts": 1
+    },
+    "P4": {
+     "ranks": {
+      "James": 3.0,
+      "Peter": 2.5,
+      "Jude": 6.0,
+      "Hebrews": 6.0,
+      "John": 5.0,
+      "Barnabas": 7.0
+     },
+     "mean_rank": 4.92,
+     "p": 0.8945,
+     "firsts": 0
+    },
+    "ALL": {
+     "ranks": {
+      "James": 5.0,
+      "Peter": 2.5,
+      "Jude": 7.0,
+      "Hebrews": 5.0,
+      "John": 5.333333333333333,
+      "Barnabas": 5.0
+     },
+     "mean_rank": 4.97,
+     "p": 0.9079,
+     "firsts": 0
+    }
+   },
+   "positive_control": {
+    "P1": {
+     "rank": 2,
+     "first": "Smyrna",
+     "z": {
+      "Ephesus": -1.75,
+      "Smyrna": -0.67,
+      "Pergamum": -1.86,
+      "Thyatira": -1.56,
+      "Sardis": -1.34,
+      "Philadelphia": -0.85,
+      "Laodicea": -1.72
+     }
+    },
+    "P2": {
+     "rank": 1,
+     "first": "Philadelphia",
+     "z": {
+      "Ephesus": -0.35,
+      "Smyrna": -0.75,
+      "Pergamum": 0.25,
+      "Thyatira": -1.44,
+      "Sardis": -0.88,
+      "Philadelphia": 1.36,
+      "Laodicea": -1.07
+     }
+    },
+    "P3": {
+     "rank": 1,
+     "first": "Philadelphia",
+     "z": {
+      "Ephesus": -0.74,
+      "Smyrna": -0.15,
+      "Pergamum": 3.18,
+      "Thyatira": -0.31,
+      "Sardis": 0.12,
+      "Philadelphia": 15.15,
+      "Laodicea": -0.32
+     }
+    },
+    "P4": {
+     "rank": 1,
+     "first": "Philadelphia",
+     "z": {
+      "Ephesus": -0.13,
+      "Smyrna": 0.58,
+      "Pergamum": 3.06,
+      "Thyatira": -0.58,
+      "Sardis": -0.04,
+      "Philadelphia": 4.6,
+      "Laodicea": 0.54
+     }
+    },
+    "ALL": {
+     "rank": 1,
+     "first": "Philadelphia",
+     "z": {
+      "Ephesus": -0.86,
+      "Smyrna": -0.22,
+      "Pergamum": 3.28,
+      "Thyatira": -1.69,
+      "Sardis": -0.98,
+      "Philadelphia": 11.35,
+      "Laodicea": -1.08
+     }
+    }
+   },
+   "aside_ignatius": {
+    "Ign. Eph.": {
+     "P1": {
+      "rank": 1,
+      "first": "Ephesus",
+      "z": {
+       "Ephesus": 2.37,
+       "Smyrna": -0.25,
+       "Pergamum": 0.02,
+       "Thyatira": -0.12,
+       "Sardis": -0.07,
+       "Philadelphia": 0.94,
+       "Laodicea": 1.32
+      }
+     },
+     "P2": {
+      "rank": 5,
+      "first": "Sardis",
+      "z": {
+       "Ephesus": -0.75,
+       "Smyrna": -0.55,
+       "Pergamum": -1.96,
+       "Thyatira": 0.03,
+       "Sardis": 0.48,
+       "Philadelphia": -1.17,
+       "Laodicea": -0.74
+      }
+     },
+     "P3": {
+      "rank": 2,
+      "first": "Philadelphia",
+      "z": {
+       "Ephesus": 1.72,
+       "Smyrna": 0.23,
+       "Pergamum": -0.04,
+       "Thyatira": -0.02,
+       "Sardis": 1.21,
+       "Philadelphia": 3.36,
+       "Laodicea": 0.82
+      }
+     },
+     "P4": {
+      "rank": 3,
+      "first": "Sardis",
+      "z": {
+       "Ephesus": 0.4,
+       "Smyrna": -0.51,
+       "Pergamum": 1.43,
+       "Thyatira": -0.04,
+       "Sardis": 2.1,
+       "Philadelphia": -0.67,
+       "Laodicea": -0.64
+      }
+     },
+     "ALL": {
+      "rank": 3,
+      "first": "Sardis",
+      "z": {
+       "Ephesus": 0.67,
+       "Smyrna": -0.62,
+       "Pergamum": 0.26,
+       "Thyatira": -0.05,
+       "Sardis": 1.32,
+       "Philadelphia": 0.74,
+       "Laodicea": 0.42
+      }
+     }
+    },
+    "Ign. Phld.": {
+     "P1": {
+      "rank": 1,
+      "first": "Philadelphia",
+      "z": {
+       "Ephesus": -0.16,
+       "Smyrna": -0.25,
+       "Pergamum": 0.02,
+       "Thyatira": -0.12,
+       "Sardis": -0.07,
+       "Philadelphia": 0.23,
+       "Laodicea": -0.52
+      }
+     },
+     "P2": {
+      "rank": 6,
+      "first": "Laodicea",
+      "z": {
+       "Ephesus": -0.75,
+       "Smyrna": -0.55,
+       "Pergamum": -1.96,
+       "Thyatira": 1.89,
+       "Sardis": -0.94,
+       "Philadelphia": -1.17,
+       "Laodicea": 2.59
+      }
+     },
+     "P3": {
+      "rank": 4,
+      "first": "Smyrna",
+      "z": {
+       "Ephesus": 0.09,
+       "Smyrna": 0.27,
+       "Pergamum": -0.36,
+       "Thyatira": -0.55,
+       "Sardis": -0.26,
+       "Philadelphia": 0.09,
+       "Laodicea": 0.1
+      }
+     },
+     "P4": {
+      "rank": 3,
+      "first": "Thyatira",
+      "z": {
+       "Ephesus": -1.13,
+       "Smyrna": -0.61,
+       "Pergamum": -1.02,
+       "Thyatira": 0.28,
+       "Sardis": -1.22,
+       "Philadelphia": -0.89,
+       "Laodicea": -1.26
+      }
+     },
+     "ALL": {
+      "rank": 5,
+      "first": "Thyatira",
+      "z": {
+       "Ephesus": -1.13,
+       "Smyrna": -0.68,
+       "Pergamum": -1.21,
+       "Thyatira": 0.91,
+       "Sardis": -0.96,
+       "Philadelphia": -0.97,
+       "Laodicea": -0.61
+      }
+     }
+    },
+    "Ign. Smyrn.": {
+     "P1": {
+      "rank": 2,
+      "first": "Laodicea",
+      "z": {
+       "Ephesus": -0.16,
+       "Smyrna": 0.51,
+       "Pergamum": 0.02,
+       "Thyatira": -0.12,
+       "Sardis": 0.48,
+       "Philadelphia": -0.76,
+       "Laodicea": 0.93
+      }
+     },
+     "P2": {
+      "rank": 5,
+      "first": "Sardis",
+      "z": {
+       "Ephesus": -0.5,
+       "Smyrna": -0.12,
+       "Pergamum": -0.3,
+       "Thyatira": 0.68,
+       "Sardis": 1.45,
+       "Philadelphia": 0.69,
+       "Laodicea": 0.27
+      }
+     },
+     "P3": {
+      "rank": 7,
+      "first": "Sardis",
+      "z": {
+       "Ephesus": 0.15,
+       "Smyrna": -0.78,
+       "Pergamum": -0.17,
+       "Thyatira": -0.76,
+       "Sardis": 0.24,
+       "Philadelphia": -0.17,
+       "Laodicea": -0.19
+      }
+     },
+     "P4": {
+      "rank": 6,
+      "first": "Thyatira",
+      "z": {
+       "Ephesus": 0.11,
+       "Smyrna": -0.51,
+       "Pergamum": -0.12,
+       "Thyatira": 0.97,
+       "Sardis": -0.52,
+       "Philadelphia": 0.58,
+       "Laodicea": -0.18
+      }
+     },
+     "ALL": {
+      "rank": 7,
+      "first": "Thyatira",
+      "z": {
+       "Ephesus": -0.26,
+       "Smyrna": -0.3,
+       "Pergamum": -0.23,
+       "Thyatira": 0.77,
+       "Sardis": 0.43,
+       "Philadelphia": 0.36,
+       "Laodicea": 0.48
+      }
+     }
+    }
+   }
+  },
+  "Paul": {
+   "bodies": {
+    "JAS": {
+     "P1": {
+      "rank": 3,
+      "first": "Sardis",
+      "z": {
+       "Ephesus": -1.43,
+       "Smyrna": -0.57,
+       "Pergamum": -0.5,
+       "Thyatira": -0.76,
+       "Sardis": 0.08,
+       "Philadelphia": -0.81,
+       "Laodicea": -1.02
+      }
+     },
+     "P2": {
+      "rank": 5,
+      "first": "Philadelphia",
+      "z": {
+       "Ephesus": 2.55,
+       "Smyrna": 1.87,
+       "Pergamum": -1.49,
+       "Thyatira": 2.24,
+       "Sardis": 1.04,
+       "Philadelphia": 4.54,
+       "Laodicea": 3.15
+      }
+     },
+     "P3": {
+      "rank": 3,
+      "first": "Sardis",
+      "z": {
+       "Ephesus": -0.51,
+       "Smyrna": 0.84,
+       "Pergamum": 0.87,
+       "Thyatira": -0.09,
+       "Sardis": 5.95,
+       "Philadelphia": 0.41,
+       "Laodicea": 0.65
+      }
+     },
+     "P4": {
+      "rank": 5,
+      "first": "Thyatira",
+      "z": {
+       "Ephesus": 0.09,
+       "Smyrna": -0.2,
+       "Pergamum": 0.02,
+       "Thyatira": 0.87,
+       "Sardis": -0.29,
+       "Philadelphia": -0.05,
+       "Laodicea": -1.15
+      }
+     },
+     "ALL": {
+      "rank": 5,
+      "first": "Ephesus",
+      "z": {
+       "Ephesus": 1.75,
+       "Smyrna": 0.28,
+       "Pergamum": 0.18,
+       "Thyatira": 1.56,
+       "Sardis": 1.07,
+       "Philadelphia": 0.91,
+       "Laodicea": -0.67
+      }
+     }
+    },
+    "1PE": {
+     "P1": {
+      "rank": 6,
+      "first": "Sardis",
+      "z": {
+       "Ephesus": -1.43,
+       "Smyrna": 0.53,
+       "Pergamum": -1.37,
+       "Thyatira": -1.02,
+       "Sardis": 0.67,
+       "Philadelphia": -1.11,
+       "Laodicea": -0.66
+      }
+     },
+     "P2": {
+      "rank": 4,
+      "first": "Laodicea",
+      "z": {
+       "Ephesus": -0.64,
+       "Smyrna": -0.53,
+       "Pergamum": -0.64,
+       "Thyatira": -1.33,
+       "Sardis": -0.83,
+       "Philadelphia": -1.4,
+       "Laodicea": 0.1
+      }
+     },
+     "P3": {
+      "rank": 2,
+      "first": "Philadelphia",
+      "z": {
+       "Ephesus": -0.8,
+       "Smyrna": -1.7,
+       "Pergamum": -0.61,
+       "Thyatira": -1.37,
+       "Sardis": -2.0,
+       "Philadelphia": 1.65,
+       "Laodicea": -2.32
+      }
+     },
+     "P4": {
+      "rank": 3,
+      "first": "Sardis",
+      "z": {
+       "Ephesus": -0.68,
+       "Smyrna": 0.62,
+       "Pergamum": 0.61,
+       "Thyatira": -0.63,
+       "Sardis": 1.16,
+       "Philadelphia": -0.73,
+       "Laodicea": -0.48
+      }
+     },
+     "ALL": {
+      "rank": 3,
+      "first": "Sardis",
+      "z": {
+       "Ephesus": -1.24,
+       "Smyrna": 0.33,
+       "Pergamum": -0.44,
+       "Thyatira": -1.88,
+       "Sardis": 0.53,
+       "Philadelphia": -0.92,
+       "Laodicea": -1.07
+      }
+     }
+    },
+    "2PE": {
+     "P1": {
+      "rank": 6,
+      "first": "Smyrna",
+      "z": {
+       "Ephesus": -1.43,
+       "Smyrna": -0.57,
+       "Pergamum": -1.37,
+       "Thyatira": -1.02,
+       "Sardis": -1.23,
+       "Philadelphia": -1.11,
+       "Laodicea": -0.66
+      }
+     },
+     "P2": {
+      "rank": 4,
+      "first": "Philadelphia",
+      "z": {
+       "Ephesus": -0.46,
+       "Smyrna": 0.01,
+       "Pergamum": -0.66,
+       "Thyatira": -1.23,
+       "Sardis": -0.83,
+       "Philadelphia": 0.39,
+       "Laodicea": -1.13
+      }
+     },
+     "P3": {
+      "rank": 2,
+      "first": "Philadelphia",
+      "z": {
+       "Ephesus": -0.51,
+       "Smyrna": -1.7,
+       "Pergamum": 0.36,
+       "Thyatira": -1.65,
+       "Sardis": -1.14,
+       "Philadelphia": 0.85,
+       "Laodicea": -1.18
+      }
+     },
+     "P4": {
+      "rank": 2,
+      "first": "Philadelphia",
+      "z": {
+       "Ephesus": 0.45,
+       "Smyrna": -0.16,
+       "Pergamum": 0.87,
+       "Thyatira": 0.18,
+       "Sardis": 0.73,
+       "Philadelphia": 1.56,
+       "Laodicea": -1.47
+      }
+     },
+     "ALL": {
+      "rank": 2,
+      "first": "Philadelphia",
+      "z": {
+       "Ephesus": -0.54,
+       "Smyrna": -0.7,
+       "Pergamum": 0.24,
+       "Thyatira": -1.24,
+       "Sardis": -0.88,
+       "Philadelphia": 1.28,
+       "Laodicea": -1.85
+      }
+     }
+    },
+    "JUD": {
+     "P1": {
+      "rank": 7,
+      "first": "Pergamum",
+      "z": {
+       "Ephesus": -0.34,
+       "Smyrna": -0.31,
+       "Pergamum": 2.55,
+       "Thyatira": 0.13,
+       "Sardis": -0.56,
+       "Philadelphia": 2.21,
+       "Laodicea": -0.23
+      }
+     },
+     "P2": {
+      "rank": 5,
+      "first": "Philadelphia",
+      "z": {
+       "Ephesus": -0.11,
+       "Smyrna": 2.7,
+       "Pergamum": 3.02,
+       "Thyatira": 0.44,
+       "Sardis": 0.69,
+       "Philadelphia": 5.25,
+       "Laodicea": 0.77
+      }
+     },
+     "P3": {
+      "rank": 3,
+      "first": "Ephesus",
+      "z": {
+       "Ephesus": 5.52,
+       "Smyrna": 1.99,
+       "Pergamum": -0.09,
+       "Thyatira": 2.07,
+       "Sardis": 2.76,
+       "Philadelphia": 1.83,
+       "Laodicea": 2.99
+      }
+     },
+     "P4": {
+      "rank": 5,
+      "first": "Smyrna",
+      "z": {
+       "Ephesus": 0.62,
+       "Smyrna": 1.33,
+       "Pergamum": -1.35,
+       "Thyatira": 0.25,
+       "Sardis": -0.08,
+       "Philadelphia": -0.36,
+       "Laodicea": 0.56
+      }
+     },
+     "ALL": {
+      "rank": 7,
+      "first": "Philadelphia",
+      "z": {
+       "Ephesus": 1.76,
+       "Smyrna": 2.02,
+       "Pergamum": 0.31,
+       "Thyatira": 0.9,
+       "Sardis": 0.18,
+       "Philadelphia": 2.16,
+       "Laodicea": 0.8
+      }
+     }
+    },
+    "HEB": {
+     "P1": {
+      "rank": 3,
+      "first": "Ephesus",
+      "z": {
+       "Ephesus": 0.14,
+       "Smyrna": -0.18,
+       "Pergamum": -1.37,
+       "Thyatira": -0.25,
+       "Sardis": -0.73,
+       "Philadelphia": -1.11,
+       "Laodicea": -1.24
+      }
+     },
+     "P2": {
+      "rank": 6,
+      "first": "Pergamum",
+      "z": {
+       "Ephesus": -0.38,
+       "Smyrna": -0.48,
+       "Pergamum": 3.2,
+       "Thyatira": -1.06,
+       "Sardis": -0.74,
+       "Philadelphia": 1.35,
+       "Laodicea": -1.13
+      }
+     },
+     "P3": {
+      "rank": 2,
+      "first": "Philadelphia",
+      "z": {
+       "Ephesus": -1.09,
+       "Smyrna": -0.94,
+       "Pergamum": -1.0,
+       "Thyatira": -0.56,
+       "Sardis": -1.27,
+       "Philadelphia": -0.03,
+       "Laodicea": -1.23
+      }
+     },
+     "P4": {
+      "rank": 5,
+      "first": "Pergamum",
+      "z": {
+       "Ephesus": -0.79,
+       "Smyrna": -0.56,
+       "Pergamum": 2.52,
+       "Thyatira": -0.69,
+       "Sardis": -0.78,
+       "Philadelphia": 0.29,
+       "Laodicea": -0.62
+      }
+     },
+     "ALL": {
+      "rank": 5,
+      "first": "Pergamum",
+      "z": {
+       "Ephesus": -0.93,
+       "Smyrna": -0.82,
+       "Pergamum": 0.79,
+       "Thyatira": -1.32,
+       "Sardis": -1.33,
+       "Philadelphia": 0.21,
+       "Laodicea": -1.7
+      }
+     }
+    },
+    "1JN": {
+     "P1": {
+      "rank": 7,
+      "first": "Thyatira",
+      "z": {
+       "Ephesus": -1.43,
+       "Smyrna": -0.57,
+       "Pergamum": -0.5,
+       "Thyatira": 0.17,
+       "Sardis": -0.88,
+       "Philadelphia": -0.81,
+       "Laodicea": -0.12
+      }
+     },
+     "P2": {
+      "rank": 5,
+      "first": "Laodicea",
+      "z": {
+       "Ephesus": -0.68,
+       "Smyrna": 2.78,
+       "Pergamum": -1.05,
+       "Thyatira": -1.38,
+       "Sardis": -0.05,
+       "Philadelphia": 3.33,
+       "Laodicea": 8.49
+      }
+     },
+     "P3": {
+      "rank": 2,
+      "first": "Smyrna",
+      "z": {
+       "Ephesus": 3.7,
+       "Smyrna": 3.76,
+       "Pergamum": 0.0,
+       "Thyatira": -0.45,
+       "Sardis": -0.41,
+       "Philadelphia": -1.62,
+       "Laodicea": -0.58
+      }
+     },
+     "P4": {
+      "rank": 5,
+      "first": "Smyrna",
+      "z": {
+       "Ephesus": -0.43,
+       "Smyrna": 3.1,
+       "Pergamum": -1.19,
+       "Thyatira": 1.38,
+       "Sardis": 0.48,
+       "Philadelphia": 1.93,
+       "Laodicea": -0.45
+      }
+     },
+     "ALL": {
+      "rank": 5,
+      "first": "Smyrna",
+      "z": {
+       "Ephesus": 0.17,
+       "Smyrna": 3.46,
+       "Pergamum": -0.75,
+       "Thyatira": 0.32,
+       "Sardis": -0.43,
+       "Philadelphia": 1.79,
+       "Laodicea": 1.45
+      }
+     }
+    },
+    "2JN": {
+     "P1": {
+      "rank": 7,
+      "first": "Thyatira",
+      "z": {
+       "Ephesus": -1.43,
+       "Smyrna": -0.57,
+       "Pergamum": -1.37,
+       "Thyatira": -0.25,
+       "Sardis": -0.97,
+       "Philadelphia": -0.65,
+       "Laodicea": -0.47
+      }
+     },
+     "P2": {
+      "rank": 6,
+      "first": "Philadelphia",
+      "z": {
+       "Ephesus": -0.63,
+       "Smyrna": -0.71,
+       "Pergamum": -0.5,
+       "Thyatira": 2.23,
+       "Sardis": -0.57,
+       "Philadelphia": 2.27,
+       "Laodicea": 2.09
+      }
+     },
+     "P3": {
+      "rank": 6,
+      "first": "Sardis",
+      "z": {
+       "Ephesus": 0.01,
+       "Smyrna": -0.53,
+       "Pergamum": 0.64,
+       "Thyatira": 0.52,
+       "Sardis": 1.54,
+       "Philadelphia": 1.0,
+       "Laodicea": 0.68
+      }
+     },
+     "P4": {
+      "rank": 7,
+      "first": "Pergamum",
+      "z": {
+       "Ephesus": 0.22,
+       "Smyrna": 0.71,
+       "Pergamum": 5.17,
+       "Thyatira": 0.56,
+       "Sardis": 1.08,
+       "Philadelphia": 0.23,
+       "Laodicea": 0.54
+      }
+     },
+     "ALL": {
+      "rank": 7,
+      "first": "Pergamum",
+      "z": {
+       "Ephesus": -0.63,
+       "Smyrna": -0.13,
+       "Pergamum": 2.22,
+       "Thyatira": 1.64,
+       "Sardis": -0.06,
+       "Philadelphia": 0.79,
+       "Laodicea": 0.6
+      }
+     }
+    },
+    "3JN": {
+     "P1": {
+      "rank": 3,
+      "first": "Philadelphia",
+      "z": {
+       "Ephesus": -0.05,
+       "Smyrna": -0.57,
+       "Pergamum": -0.5,
+       "Thyatira": -0.96,
+       "Sardis": -1.19,
+       "Philadelphia": 0.45,
+       "Laodicea": 0.02
+      }
+     },
+     "P2": {
+      "rank": 7,
+      "first": "Pergamum",
+      "z": {
+       "Ephesus": -0.31,
+       "Smyrna": -0.2,
+       "Pergamum": 1.74,
+       "Thyatira": 1.45,
+       "Sardis": 1.03,
+       "Philadelphia": 1.24,
+       "Laodicea": 0.79
+      }
+     },
+     "P3": {
+      "rank": 6,
+      "first": "Philadelphia",
+      "z": {
+       "Ephesus": 0.23,
+       "Smyrna": 0.32,
+       "Pergamum": 1.44,
+       "Thyatira": -0.12,
+       "Sardis": 0.94,
+       "Philadelphia": 3.86,
+       "Laodicea": 0.59
+      }
+     },
+     "P4": {
+      "rank": 2,
+      "first": "Pergamum",
+      "z": {
+       "Ephesus": 3.66,
+       "Smyrna": 0.66,
+       "Pergamum": 5.14,
+       "Thyatira": 0.81,
+       "Sardis": 0.17,
+       "Philadelphia": 0.97,
+       "Laodicea": 1.4
+      }
+     },
+     "ALL": {
+      "rank": 3,
+      "first": "Pergamum",
+      "z": {
+       "Ephesus": 1.32,
+       "Smyrna": 0.13,
+       "Pergamum": 3.2,
+       "Thyatira": 1.02,
+       "Sardis": -0.28,
+       "Philadelphia": 2.25,
+       "Laodicea": 1.2
+      }
+     }
+    },
+    "Barnabas": {
+     "P1": {
+      "rank": 5,
+      "first": "Sardis",
+      "z": {
+       "Ephesus": -1.43,
+       "Smyrna": -0.57,
+       "Pergamum": -1.37,
+       "Thyatira": -0.7,
+       "Sardis": -0.07,
+       "Philadelphia": -0.65,
+       "Laodicea": -0.91
+      }
+     },
+     "P2": {
+      "rank": 1,
+      "first": "Laodicea",
+      "z": {
+       "Ephesus": -0.44,
+       "Smyrna": -0.07,
+       "Pergamum": 1.73,
+       "Thyatira": -1.25,
+       "Sardis": -0.57,
+       "Philadelphia": -0.11,
+       "Laodicea": 4.51
+      }
+     },
+     "P3": {
+      "rank": 3,
+      "first": "Philadelphia",
+      "z": {
+       "Ephesus": 0.27,
+       "Smyrna": -0.78,
+       "Pergamum": -0.39,
+       "Thyatira": 0.11,
+       "Sardis": -1.11,
+       "Philadelphia": 0.72,
+       "Laodicea": 0.14
+      }
+     },
+     "P4": {
+      "rank": 7,
+      "first": "Sardis",
+      "z": {
+       "Ephesus": 1.22,
+       "Smyrna": 0.17,
+       "Pergamum": -0.04,
+       "Thyatira": -0.25,
+       "Sardis": 1.26,
+       "Philadelphia": -0.39,
+       "Laodicea": -1.47
+      }
+     },
+     "ALL": {
+      "rank": 6,
+      "first": "Sardis",
+      "z": {
+       "Ephesus": 0.02,
+       "Smyrna": -0.35,
+       "Pergamum": -0.17,
+       "Thyatira": -1.12,
+       "Sardis": 0.28,
+       "Philadelphia": -0.39,
+       "Laodicea": -0.57
+      }
+     }
+    }
+   },
+   "groups": {
+    "P1": {
+     "ranks": {
+      "James": 3.0,
+      "Peter": 6.0,
+      "Jude": 7.0,
+      "Hebrews": 3.0,
+      "John": 5.666666666666667,
+      "Barnabas": 5.0
+     },
+     "mean_rank": 4.94,
+     "p": 0.9013,
+     "firsts": 0
+    },
+    "P2": {
+     "ranks": {
+      "James": 5.0,
+      "Peter": 4.0,
+      "Jude": 5.0,
+      "Hebrews": 6.0,
+      "John": 6.0,
+      "Barnabas": 1.0
+     },
+     "mean_rank": 4.5,
+     "p": 0.7545,
+     "firsts": 1
+    },
+    "P3": {
+     "ranks": {
+      "James": 3.0,
+      "Peter": 2.0,
+      "Jude": 3.0,
+      "Hebrews": 2.0,
+      "John": 4.666666666666667,
+      "Barnabas": 3.0
+     },
+     "mean_rank": 2.94,
+     "p": 0.0791,
+     "firsts": 0
+    },
+    "P4": {
+     "ranks": {
+      "James": 5.0,
+      "Peter": 2.5,
+      "Jude": 5.0,
+      "Hebrews": 5.0,
+      "John": 4.666666666666667,
+      "Barnabas": 7.0
+     },
+     "mean_rank": 4.86,
+     "p": 0.8801,
+     "firsts": 0
+    },
+    "ALL": {
+     "ranks": {
+      "James": 5.0,
+      "Peter": 2.5,
+      "Jude": 7.0,
+      "Hebrews": 5.0,
+      "John": 5.0,
+      "Barnabas": 6.0
+     },
+     "mean_rank": 5.08,
+     "p": 0.9312,
+     "firsts": 0
+    }
+   },
+   "positive_control": {
+    "P1": {
+     "rank": 2,
+     "first": "Smyrna",
+     "z": {
+      "Ephesus": -1.43,
+      "Smyrna": -0.57,
+      "Pergamum": -1.37,
+      "Thyatira": -1.21,
+      "Sardis": -1.14,
+      "Philadelphia": -0.69,
+      "Laodicea": -1.4
+     }
+    },
+    "P2": {
+     "rank": 1,
+     "first": "Philadelphia",
+     "z": {
+      "Ephesus": -0.51,
+      "Smyrna": -0.88,
+      "Pergamum": -0.41,
+      "Thyatira": -1.32,
+      "Sardis": -0.98,
+      "Philadelphia": 1.23,
+      "Laodicea": -1.13
+     }
+    },
+    "P3": {
+     "rank": 1,
+     "first": "Philadelphia",
+     "z": {
+      "Ephesus": -0.62,
+      "Smyrna": -0.03,
+      "Pergamum": 3.1,
+      "Thyatira": -0.47,
+      "Sardis": 0.6,
+      "Philadelphia": 25.35,
+      "Laodicea": 0.08
+     }
+    },
+    "P4": {
+     "rank": 2,
+     "first": "Pergamum",
+     "z": {
+      "Ephesus": -0.04,
+      "Smyrna": 0.25,
+      "Pergamum": 3.76,
+      "Thyatira": -0.53,
+      "Sardis": 0.09,
+      "Philadelphia": 3.69,
+      "Laodicea": 0.06
+     }
+    },
+    "ALL": {
+     "rank": 1,
+     "first": "Philadelphia",
+     "z": {
+      "Ephesus": -0.82,
+      "Smyrna": -0.46,
+      "Pergamum": 3.11,
+      "Thyatira": -1.69,
+      "Sardis": -0.97,
+      "Philadelphia": 9.55,
+      "Laodicea": -1.18
+     }
+    }
+   },
+   "aside_ignatius": {
+    "Ign. Eph.": {
+     "P1": {
+      "rank": 1,
+      "first": "Ephesus",
+      "z": {
+       "Ephesus": 1.79,
+       "Smyrna": -0.25,
+       "Pergamum": 0.09,
+       "Thyatira": -0.03,
+       "Sardis": -0.08,
+       "Philadelphia": 0.8,
+       "Laodicea": 1.04
+      }
+     },
+     "P2": {
+      "rank": 5,
+      "first": "Sardis",
+      "z": {
+       "Ephesus": -0.82,
+       "Smyrna": -0.71,
+       "Pergamum": -3.13,
+       "Thyatira": 0.03,
+       "Sardis": 0.27,
+       "Philadelphia": -1.19,
+       "Laodicea": -0.78
+      }
+     },
+     "P3": {
+      "rank": 2,
+      "first": "Philadelphia",
+      "z": {
+       "Ephesus": 2.5,
+       "Smyrna": 0.43,
+       "Pergamum": 0.06,
+       "Thyatira": -0.15,
+       "Sardis": 1.93,
+       "Philadelphia": 5.05,
+       "Laodicea": 2.07
+      }
+     },
+     "P4": {
+      "rank": 3,
+      "first": "Sardis",
+      "z": {
+       "Ephesus": 0.59,
+       "Smyrna": -0.63,
+       "Pergamum": 1.66,
+       "Thyatira": -0.07,
+       "Sardis": 2.02,
+       "Philadelphia": -0.77,
+       "Laodicea": -1.04
+      }
+     },
+     "ALL": {
+      "rank": 2,
+      "first": "Sardis",
+      "z": {
+       "Ephesus": 0.58,
+       "Smyrna": -0.78,
+       "Pergamum": 0.2,
+       "Thyatira": -0.08,
+       "Sardis": 1.37,
+       "Philadelphia": 0.57,
+       "Laodicea": 0.14
+      }
+     }
+    },
+    "Ign. Phld.": {
+     "P1": {
+      "rank": 1,
+      "first": "Philadelphia",
+      "z": {
+       "Ephesus": -0.09,
+       "Smyrna": -0.25,
+       "Pergamum": 0.09,
+       "Thyatira": -0.03,
+       "Sardis": -0.08,
+       "Philadelphia": 0.22,
+       "Laodicea": -0.4
+      }
+     },
+     "P2": {
+      "rank": 6,
+      "first": "Laodicea",
+      "z": {
+       "Ephesus": -0.82,
+       "Smyrna": -0.71,
+       "Pergamum": -3.13,
+       "Thyatira": 1.56,
+       "Sardis": -1.0,
+       "Philadelphia": -1.19,
+       "Laodicea": 2.09
+      }
+     },
+     "P3": {
+      "rank": 2,
+      "first": "Laodicea",
+      "z": {
+       "Ephesus": 0.49,
+       "Smyrna": 0.48,
+       "Pergamum": -0.24,
+       "Thyatira": -0.73,
+       "Sardis": 0.11,
+       "Philadelphia": 0.8,
+       "Laodicea": 0.82
+      }
+     },
+     "P4": {
+      "rank": 3,
+      "first": "Thyatira",
+      "z": {
+       "Ephesus": -1.19,
+       "Smyrna": -0.71,
+       "Pergamum": -1.15,
+       "Thyatira": 0.19,
+       "Sardis": -1.03,
+       "Philadelphia": -0.94,
+       "Laodicea": -1.59
+      }
+     },
+     "ALL": {
+      "rank": 3,
+      "first": "Thyatira",
+      "z": {
+       "Ephesus": -1.02,
+       "Smyrna": -0.83,
+       "Pergamum": -1.15,
+       "Thyatira": 0.83,
+       "Sardis": -0.9,
+       "Philadelphia": -0.82,
+       "Laodicea": -0.75
+      }
+     }
+    },
+    "Ign. Smyrn.": {
+     "P1": {
+      "rank": 3,
+      "first": "Laodicea",
+      "z": {
+       "Ephesus": -0.09,
+       "Smyrna": 0.32,
+       "Pergamum": 0.09,
+       "Thyatira": -0.03,
+       "Sardis": 0.37,
+       "Philadelphia": -0.6,
+       "Laodicea": 0.75
+      }
+     },
+     "P2": {
+      "rank": 5,
+      "first": "Sardis",
+      "z": {
+       "Ephesus": -0.63,
+       "Smyrna": -0.36,
+       "Pergamum": -1.14,
+       "Thyatira": 0.6,
+       "Sardis": 1.1,
+       "Philadelphia": 0.55,
+       "Laodicea": 0.18
+      }
+     },
+     "P3": {
+      "rank": 6,
+      "first": "Sardis",
+      "z": {
+       "Ephesus": 0.56,
+       "Smyrna": -0.78,
+       "Pergamum": -0.06,
+       "Thyatira": -0.96,
+       "Sardis": 0.75,
+       "Philadelphia": 0.39,
+       "Laodicea": 0.31
+      }
+     },
+     "P4": {
+      "rank": 7,
+      "first": "Thyatira",
+      "z": {
+       "Ephesus": 0.25,
+       "Smyrna": -0.63,
+       "Pergamum": -0.11,
+       "Thyatira": 0.75,
+       "Sardis": -0.37,
+       "Philadelphia": 0.26,
+       "Laodicea": -0.62
+      }
+     },
+     "ALL": {
+      "rank": 7,
+      "first": "Thyatira",
+      "z": {
+       "Ephesus": -0.25,
+       "Smyrna": -0.51,
+       "Pergamum": -0.26,
+       "Thyatira": 0.71,
+       "Sardis": 0.51,
+       "Philadelphia": 0.26,
+       "Laodicea": 0.19
+      }
+     }
+    }
+   }
+  },
+  "Apostolic Fathers": {
+   "bodies": {
+    "JAS": {
+     "P1": {
+      "rank": 4,
+      "first": "Sardis",
+      "z": {
+       "Ephesus": -2.71,
+       "Smyrna": -1.95,
+       "Pergamum": -2.61,
+       "Thyatira": -1.87,
+       "Sardis": 0.24,
+       "Philadelphia": -1.43,
+       "Laodicea": -2.04
+      }
+     },
+     "P2": {
+      "rank": 2,
+      "first": "Ephesus",
+      "z": {
+       "Ephesus": 11.99,
+       "Smyrna": 10.29,
+       "Pergamum": 0.21,
+       "Thyatira": 2.88,
+       "Sardis": 1.8,
+       "Philadelphia": 5.12,
+       "Laodicea": 3.6
+      }
+     },
+     "P3": {
+      "rank": 3,
+      "first": "Sardis",
+      "z": {
+       "Ephesus": -0.87,
+       "Smyrna": 0.33,
+       "Pergamum": 0.76,
+       "Thyatira": 0.15,
+       "Sardis": 3.5,
+       "Philadelphia": -0.59,
+       "Laodicea": -0.39
+      }
+     },
+     "P4": {
+      "rank": 2,
+      "first": "Thyatira",
+      "z": {
+       "Ephesus": -0.12,
+       "Smyrna": 1.08,
+       "Pergamum": -0.04,
+       "Thyatira": 1.6,
+       "Sardis": -0.61,
+       "Philadelphia": 0.97,
+       "Laodicea": -0.27
+      }
+     },
+     "ALL": {
+      "rank": 2,
+      "first": "Ephesus",
+      "z": {
+       "Ephesus": 2.19,
+       "Smyrna": 2.06,
+       "Pergamum": 0.32,
+       "Thyatira": 1.69,
+       "Sardis": 0.82,
+       "Philadelphia": 1.71,
+       "Laodicea": -0.27
+      }
+     }
+    },
+    "1PE": {
+     "P1": {
+      "rank": 7,
+      "first": "Smyrna",
+      "z": {
+       "Ephesus": -2.71,
+       "Smyrna": 2.9,
+       "Pergamum": -5.94,
+       "Thyatira": -2.38,
+       "Sardis": 1.3,
+       "Philadelphia": -1.92,
+       "Laodicea": -1.34
+      }
+     },
+     "P2": {
+      "rank": 1,
+      "first": "Pergamum",
+      "z": {
+       "Ephesus": -0.42,
+       "Smyrna": 0.33,
+       "Pergamum": 1.0,
+       "Thyatira": -1.7,
+       "Sardis": -0.59,
+       "Philadelphia": -1.26,
+       "Laodicea": 0.32
+      }
+     },
+     "P3": {
+      "rank": 3,
+      "first": "Philadelphia",
+      "z": {
+       "Ephesus": -1.05,
+       "Smyrna": -1.4,
+       "Pergamum": -0.97,
+       "Thyatira": -0.86,
+       "Sardis": -2.13,
+       "Philadelphia": 0.07,
+       "Laodicea": -1.75
+      }
+     },
+     "P4": {
+      "rank": 4,
+      "first": "Smyrna",
+      "z": {
+       "Ephesus": -0.66,
+       "Smyrna": 3.94,
+       "Pergamum": 0.37,
+       "Thyatira": -0.94,
+       "Sardis": 0.87,
+       "Philadelphia": -0.49,
+       "Laodicea": 1.43
+      }
+     },
+     "ALL": {
+      "rank": 3,
+      "first": "Smyrna",
+      "z": {
+       "Ephesus": -1.44,
+       "Smyrna": 2.17,
+       "Pergamum": -0.37,
+       "Thyatira": -1.9,
+       "Sardis": 0.34,
+       "Philadelphia": -1.43,
+       "Laodicea": -0.95
+      }
+     }
+    },
+    "2PE": {
+     "P1": {
+      "rank": 7,
+      "first": "Laodicea",
+      "z": {
+       "Ephesus": -2.71,
+       "Smyrna": -1.95,
+       "Pergamum": -5.94,
+       "Thyatira": -2.38,
+       "Sardis": -2.14,
+       "Philadelphia": -1.92,
+       "Laodicea": -1.35
+      }
+     },
+     "P2": {
+      "rank": 2,
+      "first": "Smyrna",
+      "z": {
+       "Ephesus": 0.28,
+       "Smyrna": 2.57,
+       "Pergamum": 0.99,
+       "Thyatira": -1.57,
+       "Sardis": -0.6,
+       "Philadelphia": 0.67,
+       "Laodicea": -1.01
+      }
+     },
+     "P3": {
+      "rank": 1,
+      "first": "Pergamum",
+      "z": {
+       "Ephesus": -0.87,
+       "Smyrna": -1.4,
+       "Pergamum": 0.17,
+       "Thyatira": -1.08,
+       "Sardis": -1.53,
+       "Philadelphia": -0.36,
+       "Laodicea": -1.23
+      }
+     },
+     "P4": {
+      "rank": 3,
+      "first": "Philadelphia",
+      "z": {
+       "Ephesus": 0.13,
+       "Smyrna": 1.24,
+       "Pergamum": 0.54,
+       "Thyatira": 0.45,
+       "Sardis": 0.43,
+       "Philadelphia": 4.45,
+       "Laodicea": -1.08
+      }
+     },
+     "ALL": {
+      "rank": 2,
+      "first": "Philadelphia",
+      "z": {
+       "Ephesus": -0.59,
+       "Smyrna": -0.21,
+       "Pergamum": 0.38,
+       "Thyatira": -1.23,
+       "Sardis": -0.94,
+       "Philadelphia": 2.35,
+       "Laodicea": -2.26
+      }
+     }
+    },
+    "JUD": {
+     "P1": {
+      "rank": 7,
+      "first": "Pergamum",
+      "z": {
+       "Ephesus": -0.79,
+       "Smyrna": -0.78,
+       "Pergamum": 9.12,
+       "Thyatira": -0.07,
+       "Sardis": -0.93,
+       "Philadelphia": 3.51,
+       "Laodicea": -0.51
+      }
+     },
+     "P2": {
+      "rank": 5,
+      "first": "Smyrna",
+      "z": {
+       "Ephesus": 1.63,
+       "Smyrna": 13.75,
+       "Pergamum": 4.41,
+       "Thyatira": 0.57,
+       "Sardis": 1.35,
+       "Philadelphia": 5.89,
+       "Laodicea": 1.03
+      }
+     },
+     "P3": {
+      "rank": 3,
+      "first": "Ephesus",
+      "z": {
+       "Ephesus": 2.98,
+       "Smyrna": 1.12,
+       "Pergamum": -0.36,
+       "Thyatira": 1.85,
+       "Sardis": 1.24,
+       "Philadelphia": 0.16,
+       "Laodicea": 0.68
+      }
+     },
+     "P4": {
+      "rank": 6,
+      "first": "Smyrna",
+      "z": {
+       "Ephesus": 0.24,
+       "Smyrna": 6.43,
+       "Pergamum": -0.99,
+       "Thyatira": 0.57,
+       "Sardis": -0.4,
+       "Philadelphia": 0.31,
+       "Laodicea": 4.08
+      }
+     },
+     "ALL": {
+      "rank": 7,
+      "first": "Smyrna",
+      "z": {
+       "Ephesus": 2.19,
+       "Smyrna": 6.1,
+       "Pergamum": 0.46,
+       "Thyatira": 1.0,
+       "Sardis": 0.02,
+       "Philadelphia": 3.86,
+       "Laodicea": 2.2
+      }
+     }
+    },
+    "HEB": {
+     "P1": {
+      "rank": 3,
+      "first": "Ephesus",
+      "z": {
+       "Ephesus": 0.07,
+       "Smyrna": -0.22,
+       "Pergamum": -5.94,
+       "Thyatira": -0.84,
+       "Sardis": -1.23,
+       "Philadelphia": -1.92,
+       "Laodicea": -2.48
+      }
+     },
+     "P2": {
+      "rank": 7,
+      "first": "Pergamum",
+      "z": {
+       "Ephesus": 0.6,
+       "Smyrna": 0.54,
+       "Pergamum": 4.58,
+       "Thyatira": -1.35,
+       "Sardis": -0.47,
+       "Philadelphia": 1.7,
+       "Laodicea": -1.01
+      }
+     },
+     "P3": {
+      "rank": 1,
+      "first": "Thyatira",
+      "z": {
+       "Ephesus": -1.24,
+       "Smyrna": -0.88,
+       "Pergamum": -1.42,
+       "Thyatira": -0.22,
+       "Sardis": -1.62,
+       "Philadelphia": -0.83,
+       "Laodicea": -1.25
+      }
+     },
+     "P4": {
+      "rank": 6,
+      "first": "Philadelphia",
+      "z": {
+       "Ephesus": -0.74,
+       "Smyrna": -0.15,
+       "Pergamum": 1.68,
+       "Thyatira": -1.04,
+       "Sardis": -1.12,
+       "Philadelphia": 1.71,
+       "Laodicea": 1.08
+      }
+     },
+     "ALL": {
+      "rank": 5,
+      "first": "Pergamum",
+      "z": {
+       "Ephesus": -1.07,
+       "Smyrna": -0.49,
+       "Pergamum": 0.99,
+       "Thyatira": -1.32,
+       "Sardis": -1.34,
+       "Philadelphia": 0.51,
+       "Laodicea": -2.0
+      }
+     }
+    },
+    "1JN": {
+     "P1": {
+      "rank": 7,
+      "first": "Thyatira",
+      "z": {
+       "Ephesus": -2.71,
+       "Smyrna": -1.95,
+       "Pergamum": -2.61,
+       "Thyatira": 0.01,
+       "Sardis": -1.51,
+       "Philadelphia": -1.43,
+       "Laodicea": -0.29
+      }
+     },
+     "P2": {
+      "rank": 6,
+      "first": "Smyrna",
+      "z": {
+       "Ephesus": -0.57,
+       "Smyrna": 14.06,
+       "Pergamum": 0.62,
+       "Thyatira": -1.76,
+       "Sardis": 0.41,
+       "Philadelphia": 3.83,
+       "Laodicea": 9.34
+      }
+     },
+     "P3": {
+      "rank": 2,
+      "first": "Smyrna",
+      "z": {
+       "Ephesus": 1.82,
+       "Smyrna": 2.33,
+       "Pergamum": -0.25,
+       "Thyatira": -0.13,
+       "Sardis": -1.01,
+       "Philadelphia": -1.68,
+       "Laodicea": -0.96
+      }
+     },
+     "P4": {
+      "rank": 6,
+      "first": "Smyrna",
+      "z": {
+       "Ephesus": -0.49,
+       "Smyrna": 12.55,
+       "Pergamum": -0.88,
+       "Thyatira": 2.46,
+       "Sardis": 0.17,
+       "Philadelphia": 5.24,
+       "Laodicea": 1.53
+      }
+     },
+     "ALL": {
+      "rank": 5,
+      "first": "Smyrna",
+      "z": {
+       "Ephesus": 0.27,
+       "Smyrna": 9.44,
+       "Pergamum": -0.72,
+       "Thyatira": 0.39,
+       "Sardis": -0.53,
+       "Philadelphia": 3.23,
+       "Laodicea": 3.32
+      }
+     }
+    },
+    "2JN": {
+     "P1": {
+      "rank": 6,
+      "first": "Thyatira",
+      "z": {
+       "Ephesus": -2.71,
+       "Smyrna": -1.95,
+       "Pergamum": -5.94,
+       "Thyatira": -0.84,
+       "Sardis": -1.67,
+       "Philadelphia": -1.17,
+       "Laodicea": -0.97
+      }
+     },
+     "P2": {
+      "rank": 6,
+      "first": "Thyatira",
+      "z": {
+       "Ephesus": -0.38,
+       "Smyrna": -0.41,
+       "Pergamum": 1.13,
+       "Thyatira": 2.86,
+       "Sardis": -0.27,
+       "Philadelphia": 2.69,
+       "Laodicea": 2.45
+      }
+     },
+     "P3": {
+      "rank": 6,
+      "first": "Thyatira",
+      "z": {
+       "Ephesus": -0.54,
+       "Smyrna": -0.6,
+       "Pergamum": 0.5,
+       "Thyatira": 0.63,
+       "Sardis": 0.37,
+       "Philadelphia": -0.28,
+       "Laodicea": -0.38
+      }
+     },
+     "P4": {
+      "rank": 7,
+      "first": "Smyrna",
+      "z": {
+       "Ephesus": -0.04,
+       "Smyrna": 4.26,
+       "Pergamum": 3.51,
+       "Thyatira": 1.08,
+       "Sardis": 0.79,
+       "Philadelphia": 1.58,
+       "Laodicea": 4.04
+      }
+     },
+     "ALL": {
+      "rank": 7,
+      "first": "Pergamum",
+      "z": {
+       "Ephesus": -0.69,
+       "Smyrna": 1.11,
+       "Pergamum": 2.57,
+       "Thyatira": 1.77,
+       "Sardis": -0.2,
+       "Philadelphia": 1.51,
+       "Laodicea": 1.87
+      }
+     }
+    },
+    "3JN": {
+     "P1": {
+      "rank": 3,
+      "first": "Philadelphia",
+      "z": {
+       "Ephesus": -0.28,
+       "Smyrna": -1.95,
+       "Pergamum": -2.61,
+       "Thyatira": -2.26,
+       "Sardis": -2.07,
+       "Philadelphia": 0.63,
+       "Laodicea": -0.02
+      }
+     },
+     "P2": {
+      "rank": 7,
+      "first": "Pergamum",
+      "z": {
+       "Ephesus": 0.87,
+       "Smyrna": 1.7,
+       "Pergamum": 3.22,
+       "Thyatira": 1.86,
+       "Sardis": 1.77,
+       "Philadelphia": 1.58,
+       "Laodicea": 1.06
+      }
+     },
+     "P3": {
+      "rank": 6,
+      "first": "Pergamum",
+      "z": {
+       "Ephesus": -0.39,
+       "Smyrna": -0.02,
+       "Pergamum": 1.42,
+       "Thyatira": 0.13,
+       "Sardis": -0.05,
+       "Philadelphia": 1.25,
+       "Laodicea": -0.42
+      }
+     },
+     "P4": {
+      "rank": 5,
+      "first": "Laodicea",
+      "z": {
+       "Ephesus": 2.37,
+       "Smyrna": 4.08,
+       "Pergamum": 3.49,
+       "Thyatira": 1.52,
+       "Sardis": -0.15,
+       "Philadelphia": 3.18,
+       "Laodicea": 6.23
+      }
+     },
+     "ALL": {
+      "rank": 5,
+      "first": "Philadelphia",
+      "z": {
+       "Ephesus": 1.66,
+       "Smyrna": 1.73,
+       "Pergamum": 3.66,
+       "Thyatira": 1.12,
+       "Sardis": -0.39,
+       "Philadelphia": 4.0,
+       "Laodicea": 2.89
+      }
+     }
+    },
+    "Barnabas": {
+     "P1": {
+      "rank": 4,
+      "first": "Sardis",
+      "z": {
+       "Ephesus": -2.71,
+       "Smyrna": -1.95,
+       "Pergamum": -5.94,
+       "Thyatira": -1.75,
+       "Sardis": -0.04,
+       "Philadelphia": -1.17,
+       "Laodicea": -1.83
+      }
+     },
+     "P2": {
+      "rank": 1,
+      "first": "Laodicea",
+      "z": {
+       "Ephesus": 0.36,
+       "Smyrna": 2.23,
+       "Pergamum": 3.21,
+       "Thyatira": -1.59,
+       "Sardis": -0.26,
+       "Philadelphia": 0.13,
+       "Laodicea": 5.05
+      }
+     },
+     "P3": {
+      "rank": 4,
+      "first": "Thyatira",
+      "z": {
+       "Ephesus": -0.37,
+       "Smyrna": -0.77,
+       "Pergamum": -0.7,
+       "Thyatira": 0.31,
+       "Sardis": -1.51,
+       "Philadelphia": -0.43,
+       "Laodicea": -0.62
+      }
+     },
+     "P4": {
+      "rank": 7,
+      "first": "Smyrna",
+      "z": {
+       "Ephesus": 0.66,
+       "Smyrna": 2.37,
+       "Pergamum": -0.09,
+       "Thyatira": -0.29,
+       "Sardis": 0.97,
+       "Philadelphia": 0.24,
+       "Laodicea": -1.08
+      }
+     },
+     "ALL": {
+      "rank": 5,
+      "first": "Smyrna",
+      "z": {
+       "Ephesus": 0.09,
+       "Smyrna": 0.6,
+       "Pergamum": -0.06,
+       "Thyatira": -1.1,
+       "Sardis": 0.12,
+       "Philadelphia": -0.53,
+       "Laodicea": -0.11
+      }
+     }
+    }
+   },
+   "groups": {
+    "P1": {
+     "ranks": {
+      "James": 4.0,
+      "Peter": 7.0,
+      "Jude": 7.0,
+      "Hebrews": 3.0,
+      "John": 5.333333333333333,
+      "Barnabas": 4.0
+     },
+     "mean_rank": 5.06,
+     "p": 0.9265,
+     "firsts": 0
+    },
+    "P2": {
+     "ranks": {
+      "James": 2.0,
+      "Peter": 1.5,
+      "Jude": 5.0,
+      "Hebrews": 7.0,
+      "John": 6.333333333333333,
+      "Barnabas": 1.0
+     },
+     "mean_rank": 3.81,
+     "p": 0.404,
+     "firsts": 1
+    },
+    "P3": {
+     "ranks": {
+      "James": 3.0,
+      "Peter": 2.0,
+      "Jude": 3.0,
+      "Hebrews": 1.0,
+      "John": 4.666666666666667,
+      "Barnabas": 4.0
+     },
+     "mean_rank": 2.94,
+     "p": 0.0794,
+     "firsts": 1
+    },
+    "P4": {
+     "ranks": {
+      "James": 2.0,
+      "Peter": 3.5,
+      "Jude": 6.0,
+      "Hebrews": 6.0,
+      "John": 6.0,
+      "Barnabas": 7.0
+     },
+     "mean_rank": 5.08,
+     "p": 0.9314,
+     "firsts": 0
+    },
+    "ALL": {
+     "ranks": {
+      "James": 2.0,
+      "Peter": 2.5,
+      "Jude": 7.0,
+      "Hebrews": 5.0,
+      "John": 5.666666666666667,
+      "Barnabas": 5.0
+     },
+     "mean_rank": 4.53,
+     "p": 0.7645,
+     "firsts": 0
+    }
+   },
+   "positive_control": {
+    "P1": {
+     "rank": 1,
+     "first": "Philadelphia",
+     "z": {
+      "Ephesus": -2.71,
+      "Smyrna": -1.95,
+      "Pergamum": -5.94,
+      "Thyatira": -2.77,
+      "Sardis": -1.98,
+      "Philadelphia": -1.24,
+      "Laodicea": -2.8
+     }
+    },
+    "P2": {
+     "rank": 1,
+     "first": "Philadelphia",
+     "z": {
+      "Ephesus": 0.07,
+      "Smyrna": -1.14,
+      "Pergamum": 1.21,
+      "Thyatira": -1.68,
+      "Sardis": -0.78,
+      "Philadelphia": 1.56,
+      "Laodicea": -1.01
+     }
+    },
+    "P3": {
+     "rank": 1,
+     "first": "Philadelphia",
+     "z": {
+      "Ephesus": -0.94,
+      "Smyrna": -0.26,
+      "Pergamum": 3.37,
+      "Thyatira": -0.15,
+      "Sardis": -0.3,
+      "Philadelphia": 12.74,
+      "Laodicea": -0.65
+     }
+    },
+    "P4": {
+     "rank": 1,
+     "first": "Philadelphia",
+     "z": {
+      "Ephesus": -0.21,
+      "Smyrna": 2.65,
+      "Pergamum": 2.54,
+      "Thyatira": -0.75,
+      "Sardis": -0.22,
+      "Philadelphia": 9.02,
+      "Laodicea": 2.81
+     }
+    },
+    "ALL": {
+     "rank": 1,
+     "first": "Philadelphia",
+     "z": {
+      "Ephesus": -0.93,
+      "Smyrna": 0.36,
+      "Pergamum": 3.55,
+      "Thyatira": -1.7,
+      "Sardis": -1.01,
+      "Philadelphia": 16.55,
+      "Laodicea": -1.13
+     }
+    }
+   },
+   "aside_ignatius": {
+    "Ign. Eph.": {
+     "P1": {
+      "rank": 1,
+      "first": "Ephesus",
+      "z": {
+       "Ephesus": 5.98,
+       "Smyrna": -0.53,
+       "Pergamum": -0.35,
+       "Thyatira": -0.41,
+       "Sardis": -0.06,
+       "Philadelphia": 1.38,
+       "Laodicea": 2.78
+      }
+     },
+     "P2": {
+      "rank": 6,
+      "first": "Sardis",
+      "z": {
+       "Ephesus": -1.27,
+       "Smyrna": -0.43,
+       "Pergamum": -1.54,
+       "Thyatira": 0.04,
+       "Sardis": 0.89,
+       "Philadelphia": -1.16,
+       "Laodicea": -0.69
+      }
+     },
+     "P3": {
+      "rank": 2,
+      "first": "Philadelphia",
+      "z": {
+       "Ephesus": 1.18,
+       "Smyrna": 0.06,
+       "Pergamum": -0.19,
+       "Thyatira": 0.11,
+       "Sardis": 0.7,
+       "Philadelphia": 2.56,
+       "Laodicea": 0.27
+      }
+     },
+     "P4": {
+      "rank": 3,
+      "first": "Sardis",
+      "z": {
+       "Ephesus": 0.24,
+       "Smyrna": -0.41,
+       "Pergamum": 1.23,
+       "Thyatira": 0.03,
+       "Sardis": 2.28,
+       "Philadelphia": -0.62,
+       "Laodicea": 0.01
+      }
+     },
+     "ALL": {
+      "rank": 4,
+      "first": "Philadelphia",
+      "z": {
+       "Ephesus": 0.84,
+       "Smyrna": -0.41,
+       "Pergamum": 0.36,
+       "Thyatira": -0.02,
+       "Sardis": 1.25,
+       "Philadelphia": 1.28,
+       "Laodicea": 1.24
+      }
+     }
+    },
+    "Ign. Phld.": {
+     "P1": {
+      "rank": 1,
+      "first": "Philadelphia",
+      "z": {
+       "Ephesus": -0.35,
+       "Smyrna": -0.53,
+       "Pergamum": -0.35,
+       "Thyatira": -0.41,
+       "Sardis": -0.06,
+       "Philadelphia": 0.27,
+       "Laodicea": -0.92
+      }
+     },
+     "P2": {
+      "rank": 5,
+      "first": "Laodicea",
+      "z": {
+       "Ephesus": -1.27,
+       "Smyrna": -0.43,
+       "Pergamum": -1.54,
+       "Thyatira": 2.85,
+       "Sardis": -0.89,
+       "Philadelphia": -1.16,
+       "Laodicea": 4.48
+      }
+     },
+     "P3": {
+      "rank": 5,
+      "first": "Smyrna",
+      "z": {
+       "Ephesus": -0.24,
+       "Smyrna": 0.1,
+       "Pergamum": -0.57,
+       "Thyatira": -0.37,
+       "Sardis": -0.69,
+       "Philadelphia": -0.41,
+       "Laodicea": -0.33
+      }
+     },
+     "P4": {
+      "rank": 4,
+      "first": "Thyatira",
+      "z": {
+       "Ephesus": -1.14,
+       "Smyrna": -0.72,
+       "Pergamum": -0.94,
+       "Thyatira": 0.49,
+       "Sardis": -1.62,
+       "Philadelphia": -1.05,
+       "Laodicea": -1.64
+      }
+     },
+     "ALL": {
+      "rank": 7,
+      "first": "Thyatira",
+      "z": {
+       "Ephesus": -1.34,
+       "Smyrna": -0.55,
+       "Pergamum": -1.31,
+       "Thyatira": 1.03,
+       "Sardis": -1.06,
+       "Philadelphia": -1.48,
+       "Laodicea": -0.43
+      }
+     }
+    },
+    "Ign. Smyrn.": {
+     "P1": {
+      "rank": 1,
+      "first": "Smyrna",
+      "z": {
+       "Ephesus": -0.35,
+       "Smyrna": 2.83,
+       "Pergamum": -0.35,
+       "Thyatira": -0.41,
+       "Sardis": 0.82,
+       "Philadelphia": -1.23,
+       "Laodicea": 1.69
+      }
+     },
+     "P2": {
+      "rank": 2,
+      "first": "Sardis",
+      "z": {
+       "Ephesus": -0.41,
+       "Smyrna": 1.17,
+       "Pergamum": 0.58,
+       "Thyatira": 0.85,
+       "Sardis": 2.52,
+       "Philadelphia": 0.92,
+       "Laodicea": 0.42
+      }
+     },
+     "P3": {
+      "rank": 7,
+      "first": "Ephesus",
+      "z": {
+       "Ephesus": -0.19,
+       "Smyrna": -0.84,
+       "Pergamum": -0.34,
+       "Thyatira": -0.57,
+       "Sardis": -0.2,
+       "Philadelphia": -0.65,
+       "Laodicea": -0.58
+      }
+     },
+     "P4": {
+      "rank": 6,
+      "first": "Philadelphia",
+      "z": {
+       "Ephesus": -0.01,
+       "Smyrna": -0.41,
+       "Pergamum": -0.14,
+       "Thyatira": 1.68,
+       "Sardis": -0.76,
+       "Philadelphia": 2.08,
+       "Laodicea": 1.21
+      }
+     },
+     "ALL": {
+      "rank": 5,
+      "first": "Laodicea",
+      "z": {
+       "Ephesus": -0.26,
+       "Smyrna": 0.24,
+       "Pergamum": -0.18,
+       "Thyatira": 0.87,
+       "Sardis": 0.34,
+       "Philadelphia": 0.64,
+       "Laodicea": 1.36
+      }
+     }
+    }
+   }
+  }
+ }
+}

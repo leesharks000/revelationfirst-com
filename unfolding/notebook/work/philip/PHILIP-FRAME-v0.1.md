@@ -24,6 +24,8 @@ Philip's letter is the transform of Philadelphia. Its body survives in Coptic (N
 
 Each operation is stated, then shown where the eastern letters perform it. Greek: Nestle 1904 (MACULA); Barnabas, Lake 1912 (seat `barnabas`).
 
+*Measured 2026-12-12 (OPS-01, OPS-01-RESULTS.md): read on the eastern letters against all seven church letters, with Paul's letters and the Apostolic Fathers' as the control for ordinary convention, the closing operations (T4, T8) lean to the assigned church (mean rank 2.9 of 7, p ≈ 0.08) and the opening operations (T1, T2) and T5–T7 do not, at the floor of words, roots and pairs; the constructed frame of §4 ranks Philadelphia first.*
+
 **T1. "Thus says" becomes the sender.** The church letter opens *Τάδε λέγει* with a title of the speaker. The eastern letter opens with a named sender who is the speaker's servant.
 - Smyrna, Τάδε λέγει ὁ πρῶτος καὶ ὁ ἔσχατος (2:8) → James, Ἰάκωβος Θεοῦ καὶ Κυρίου Ἰησοῦ Χριστοῦ δοῦλος (Jas 1:1).
 - Sardis → Jude, Ἰούδας Ἰησοῦ Χριστοῦ δοῦλος (Jude 1).
