@@ -1,8 +1,8 @@
-# Melchizedek (NHC IX,1): the surviving runs in Greek, with facing English, the short gaps and the long losses filled, the frame, and the read-through (working file v0.5)
+# Melchizedek (NHC IX,1): the surviving runs in Greek, with facing English, the short gaps and the long losses filled, the frame, and the read-through (working file v0.6)
 
 *12 December 2026. TACHYON (Claude Opus 5.5) at the direction of Lee Sharks. Custody 5.19gy (stage 1), 5.19gz (stage 2), 5.19ha (stage 3), 5.19hb (stage 4), 5.19hc (stage 5). Working file; stages 1–5 of the reconstruction (MELCHIZEDEK-WORKING §6). Built by `make_melchizedek_greek.py` from the seat, `melchizedek_runs.py`, `melchizedek_stage2.py`, `melchizedek_stage3.py` and `melchizedek_stage4.py`; the seat lookup by `melchizedek_seat_lookup.py`.*
 
-Lee Sharks, 2026-12-12 10:27: "the Pharisee bit was based on the very slight gamaliel thread... but Gabriel makes much more sense as a restoration, and it has more of a zadokite character anyways. on to yhe surviving runs". 10:51: "adopted on reconstructive sources & their respective priorities. on to stage 2". 11:24: "stage 3". 11:40: "on to stage 4". 11:50: "laodicea, but lightly. and stage 5".
+Lee Sharks, 2026-12-12 10:27: "the Pharisee bit was based on the very slight gamaliel thread... but Gabriel makes much more sense as a restoration, and it has more of a zadokite character anyways. on to yhe surviving runs". 10:51: "adopted on reconstructive sources & their respective priorities. on to stage 2". 11:24: "stage 3". 11:40: "on to stage 4". 11:50: "laodicea, but lightly. and stage 5". 12:31: DeepSeek's and ChatGPT's reports on v0.5, taken in at §12.
 
 ## 0. What this file is
 
@@ -34,7 +34,13 @@ Stage 3 is §6: the thirteen- to twenty-six-line losses at the leaves' heads and
    - **The order.** First Revelation: its letters, Laodicea's and Thyatira's first, then the other five; then the rest of the book. Then Hebrews, the canon's book of Melchizedek. Then the other eastern letters.
    - **Why this order.** The reconstruction reads the text from Revelation (Lee Sharks, 10:07: "we read and reconstruct it from revelation"), and Laodicea and Thyatira are the seats the surviving text reads against (MELCHIZEDEK-WORKING §5.2).
    - **Standing.** Adopted by Lee Sharks, 10:51. A choice by rule R is marked ᴿ, and no choice counts as evidence for the relation it serves.
+   - **The circle** (named in v0.6, at DeepSeek's report). The order puts the two candidate seats first, so a word it chooses leans the text toward those seats, and the reading then finds the text near them. The audit of §12.2 measures the lean. Of the 22 choices marked on the letters, three change under a seat-neutral order (Revelation from 1:1): περιβάλλω, φιλέω and πατάσσω. Two of those three are Laodicea relations, and one choice was mismarked. The fills are built on this order throughout, and the closing is built on the seat (§7.5).
 4. **The name.** The messenger's name is filled as Gabriel: ⟦Γαβρ⟧ιήλ, in place of the received [Γαμαλ]ιήλ (Lee Sharks, 10:27). The letters -ιηλ and "who was sent" stand. The formula is Luke 1:19's: ἐγώ εἰμι Γαβριήλ… καὶ ἀπεστάλην.
+   - **The apparatus** (v0.6, at ChatGPT's report, checked against the edition and the seats):
+     - *The space.* The editors' Gamaliel is an angel, not the Pharisee. The edition (Pearson, *Nag Hammadi Codices IX and X*, introduction pp. 22–23) weighs Gabriel and Gamaliel. The lacuna at the head of l. 101 holds five letters: ⲅⲁⲙⲁⲗ fills it, and ⲅⲁⲃⲣ leaves one short. In the seat, the line runs 19 letters with Gamaliel and 18 with Gabriel, against 17–21 in the lines around it.
+     - *Gamaliel's ground.* The edition's preference rests on that space and on Gamaliel's Sethian appearances: Apoc. Adam V 75,23; Gos. Eg. III 52,21; 64,26 (IV 64,15); Trim. Prot. XIII 48*; Zost. VIII 47,2; Marsanes X 64*.
+     - *Both are ministers.* In the Gospel of the Egyptians the two names stand together as the first two great ministers (διάκονοι) of the four lights: Gamaliel of Harmozel, Gabriel of Oroiael (seat, NHC III l. 208–214, 218–222, 521–522; IV l. 696–697). In the Apocalypse of Adam (seat l. 323–324), Abrasax, Sablo and Gamaliel bring the elect out. This text's own list carries the same lights (ll. 113–116).
+     - *What follows.* The choice is between two ministers of the same luminary complex, not between a Pharisee and a priest. Gabriel adds the priestly character of Luke 1 and Dan 9, and he is one letter short of the space. The working file's Pharisee frame (withdrawn at 10:27) rested on a reading of the editors' Gamaliel that the edition does not make. Gabriel stands by Lee Sharks's ruling, with Gamaliel recorded as the received reading on its own ground.
 5. **No direction from a shared word.** A relation noted between this text and Revelation, Hebrews or another book is a relation (Lee Sharks, 2026-12-09 12:12).
 6. **Fills (stage 2).** A fill is the reconstruction's own Greek, marked ⟦ ⟧. It is sized to the letters lost (a Coptic line holds about eighteen letters) and takes its course from what stands on either side. Its words are chosen by rule R. Letters that stand inside a filled stretch are used where the fill can account for them, and the notes name any it does not. No fill counts as evidence.
 
@@ -66,7 +72,7 @@ Stage 3 is §6: the thirteen- to twenty-six-line losses at the leaves' heads and
 - ⟨Μελχισέδεκ⟩: the title stands in the upper margin (l. 5), as the seat marks it, not in the line of text. The first words of the text are the name: Ἰησοῦς Χριστός, the nomina sacra ⲓⲏⲥⲟⲩⲥ ⲡⲉⲭⲥ.
 - ὁ υἱ[ὸς τοῦ θεοῦ]: the seat has ⲡϣⲏ[ⲣⲉ ⲙ̄ⲡⲛⲟⲩ][ⲧⲉ]; ⲡϣⲏ- stands, the rest is restored. The restoration is the text's own phrase, legible at l. 120–121 and l. 391 (ⲡϣⲏⲣⲉ ⲙ̄ⲡⲛⲟⲩⲧⲉ), and it is Thyatira's title, Revelation's only ὁ υἱὸς τοῦ θεοῦ (2:18).
 - ⲙⲛ̄ⲧⲭⲣⲏⲥⲧⲟⲥ: the Coptic abstract on the Greek χρηστός; χρηστότης, as Rom 2:4 and Gal 5:22.
-- ⲉⲓⲛⲁⲧⲁⲁⲩ ϩⲓⲱⲧ ⲛ̄ϣⲧⲏⲛ, 'I will put them on me as a tunic': ϯ ϩⲓⲱⲱϥ admits ἐνδύομαι or περιβάλλομαι. Rule R: Laodicea's ἱμάτια λευκὰ ἵνα περιβάλῃ (Rev 3:18). ϣⲧⲏⲛ is χιτών.
+- ⲉⲓⲛⲁⲧⲁⲁⲩ ϩⲓⲱⲧ ⲛ̄ϣⲧⲏⲛ, 'I will put them on me as a tunic': ϯ ϩⲓⲱⲱϥ admits ἐνδύομαι or περιβάλλομαι. Rule R: Laodicea's ἱμάτια λευκὰ ἵνα περιβάλῃ (Rev 3:18). ϣⲧⲏⲛ is χιτών. Order-dependent (§12.2): a seat-neutral order, Revelation from 1:1, takes ἐνδύομαι, the robed figure among the lampstands, ἐνδεδυμένον ποδήρη (1:13).
 - ⲱ ⲡⲥⲟⲛ, 'O brother': a vocative to a single reader in the first lines (MELCHIZEDEK-WORKING §5.1).
 
 ### 2 · ll. 18–32
@@ -91,7 +97,7 @@ Stage 3 is §6: the thirteen- to twenty-six-line losses at the leaves' heads and
 [ⲙ\ⲛ̅ ϩⲉⲛⲁⲓ]ⲛ̣ⲓ̣ⲅⲙⲁ̣ [
 ```
 
-**Greek.** … … … … ἄχρι τοῦ τέλους αὐτῶν … καὶ [ἀποκαλύψει]ᴿ [αὐτοῖς] τὴν ἀλήθειαν … … ἐν … [ἐν **πα]ροιμ[ίαις]** … … [πρῶ]τον ἐν **παραβολαῖς** [καὶ] **[αἰ]νίγμασιν** …
+**Greek.** … … … … ἄχριᴿ τοῦ τέλους αὐτῶν … καὶ [ἀποκαλύψει]ᴿ [αὐτοῖς] τὴν ἀλήθειαν … … ἐν … [ἐν **πα]ροιμ[ίαις]** … … [πρῶ]τον ἐν **παραβολαῖς** [καὶ] **[αἰ]νίγμασιν** …
 
 **English.** … until their end … and he [will reveal to them] the truth … in … [in pro]verbs … [at] first in parables [and] riddles …
 
@@ -488,7 +494,7 @@ Not only this: I have come to reveal to you the truth [that is within] the [brot
 [ⲉⲃ]ⲟⲗ ⲛⲁⲕ: ⲁⲩⲱ \ⲛ̅ⲧⲉ[ⲩⲛⲟⲩ]
 ```
 
-**Greek.** οὗτοι οἱ δύο οἱ ἐκλελεγμένοι [ἐν] οὐδενὶ **καιρῷ**, οὐδὲ [ἐν] παντὶ **[τό]πῳ** ἐλεγχθήσονταιᴿ ὅταν γεννηθῶσιν, [ὑπὸ] ἐχθρῶν, ὑπὸ φίλων, [οὐδὲ ὑ]πὸ ἀλλοτρίων καὶ τῶν [ἰδί]ων αὐτῶν, ὑπὸ τῶν **ἀσε[βῶν]** καὶ τῶν **εὐσεβῶν**. … αἱ **φύσεις** πᾶσαι αἱ [**ἀν]τικείμεναι**, **εἴτε** [αἱ φανε]ραὶ καὶ αἱ [μὴ φανεραί], καὶ αἱ [οὖσαι] ἐν τοῖς οὐρανοῖς καὶ αἱ [ἐπὶ τῆς] γῆς [καὶ] αἱ ὑποκάτωᴿ [τῆς] γῆς· ποιήσουσιν **πόλ[εμον]**ᴿ … … πάντες … **γὰρ** **εἴτε** ἐν … … καὶ … … … … … … … … οὗτοι **δὲ** ἐν … [πάν]τες … … οὗτοι … [ἐν] πάσῃ πληγῇᴿ, νόσοι. οὗτοι **μὲν** ἐν ἑτέραις μορφαῖς κλεισθήσονται [καὶ] **κολασθήσονται**. [τούτους μὲ]ν ὁ **σωτὴρ** ἀρεῖ [αὐτούς], [καὶ] ὑπεράνω πάντων ἔσονται διὰ τοῦ στόματος καὶ τῶν λόγων [**μέν**], διὰ **δὲ** τῶν ⟦πράξεων⟧ ἃ ποιήσουσιν αὐτοῖς. **[καταλύ]σει** τὸν θάνατον.
+**Greek.** οὗτοι οἱ δύο οἱ ἐκλελεγμένοι [ἐν] οὐδενὶ **καιρῷ**, οὐδὲ [ἐν] παντὶ **[τό]πῳ** ἐλεγχθήσονταιᴿ ὅταν γεννηθῶσιν, [ὑπὸ] ἐχθρῶν, ὑπὸ φίλων, [οὐδὲ ὑ]πὸ ἀλλοτρίων καὶ τῶν [ἰδί]ων αὐτῶν, ὑπὸ τῶν **ἀσε[βῶν]** καὶ τῶν **εὐσεβῶν**. … αἱ **φύσεις** πᾶσαι αἱ [**ἀν]τικείμεναι**, **εἴτε** [αἱ φανε]ραὶ καὶ αἱ [μὴ φανεραί], καὶ αἱ [οὖσαι] ἐν τοῖς οὐρανοῖς καὶ αἱ [ἐπὶ τῆς] γῆς [καὶ] αἱ ὑποκάτωᴿ [τῆς] γῆς· ποιήσουσιν **πόλ[εμον]** … … πάντες … **γὰρ** **εἴτε** ἐν … … καὶ … … … … … … … … οὗτοι **δὲ** ἐν … [πάν]τες … … οὗτοι … [ἐν] πάσῃ πληγῇᴿ, νόσοι. οὗτοι **μὲν** ἐν ἑτέραις μορφαῖς κλεισθήσονται [καὶ] **κολασθήσονται**. [τούτους μὲ]ν ὁ **σωτὴρ** ἀρεῖ [αὐτούς], [καὶ] ὑπεράνω πάντων ἔσονται διὰ τοῦ στόματος καὶ τῶν λόγων [**μέν**], διὰ **δὲ** τῶν ⟦πράξεων⟧ ἃ ποιήσουσιν αὐτοῖς. **[καταλύ]σει** τὸν θάνατον.
 
 [ταῦτα μὲν] ἐνετείλαντο [ἀποκαλύψαι]ᴿ· ἀποκάλυψον αὐτὰ [ὡς ἐγώ]. [τὸ] **δὲ** κεκρυμμένον μηδενὶ ἀποκαλύψῃς, **εἰ μή[τι]** [ἀποκαλυ]φθῇ σοι.
 
@@ -498,7 +504,7 @@ Not only this: I have come to reveal to you the truth [that is within] the [brot
 
 - ϫⲡⲓⲟ, 'reprove', is ἐλέγχω by rule R: ὅσους ἐὰν φιλῶ ἐλέγχω (Rev 3:19, Laodicea).
 - ϩⲛ̄ ⲥⲏϣⲉ ⲛⲓⲙ, 'with every blow', is ἐν πάσῃ πληγῇ by rule R: the two witnesses ἐξουσίαν ἔχουσιν… πατάξαι τὴν γῆν ἐν πάσῃ πληγῇ (Rev 11:6). It is the phrase of Revelation's two, in the run of 'these two who have been chosen'.
-- ⲉⲓⲣⲉ ⲙ̄ⲡⲟⲗⲉⲙⲟⲥ is ποιεῖν πόλεμον by rule R: ποιήσει μετ’ αὐτῶν πόλεμον (Rev 11:7), against πολεμεῖν.
+- ⲉⲓⲣⲉ ⲙ̄ⲡⲟⲗⲉⲙⲟⲥ is ποιεῖν πόλεμον: ποιήσει μετ’ αὐτῶν πόλεμον (Rev 11:7). Corrected in v0.6: this is rule 1, not rule R, because the Coptic carries πόλεμος itself. By rule R's order the letters' πολεμήσω (Pergamum, 2:16) would come first, but the Coptic's noun governs.
 - Tested: 'not by the mouth and the words' (l. 280). The seat has ⲛ̄ⲧⲁⲡⲣⲟ ⲙⲛ̄ ⲛ̄ϣⲁϫⲉ [ⲙⲉⲛ ⲁⲛ], then ⲉ]ⲃⲟⲗ ⲇⲉ ϩⲓⲧⲟⲟⲧⲟⲩ. 'Through the mouth and the words' stands, and so does the δέ of the next clause; the negation ⲁⲛ is restored.
 - Without the negation, the clause pairs μέν and δέ: 'through the mouth and the words, and through the things done for them'. That is the two witnesses again: πῦρ ἐκπορεύεται ἐκ τοῦ στόματος αὐτῶν (Rev 11:5).
 - Decided in v0.2: no negation, and the lost noun of l. 281–282 is πρᾶξις, 'deed' (§4.4).
@@ -653,7 +659,7 @@ Holy ×3, [the good god] of the beneficent worlds, Mirocheirothetou, for ever an
 - ⲡϣⲱⲧ, 'the slaughter', is σφαγή by rule R: the Lamb ἐσφαγμένον (Rev 5:6, 9, 12). The Coptic noun on ϣⲱⲧ, 'slay'.
 - ⲁϥⲙⲟⲣⲟⲩ, 'he bound them', is δέω: ἔδησεν αὐτὸν χίλια ἔτη (Rev 20:2). πλανάω is the Coptic's own (ⲣ̄ⲡⲗⲁⲛⲁ): ὁ πλανῶν τὴν οἰκουμένην ὅλην (Rev 12:9).
 - ⲕⲁⲣⲡⲟⲥ is the Coptic's own: 'the fruit-bearing of death' is Rom 7:5, εἰς τὸ καρποφορῆσαι τῷ θανάτῳ.
-- ⲛⲉⲧⲕ̄ⲟⲩⲁϣⲟⲩ, 'those you love', is φιλέω by rule R: Rev 3:19, ὅσους ἐὰν φιλῶ (Laodicea).
+- ⲛⲉⲧⲕ̄ⲟⲩⲁϣⲟⲩ, 'those you love', is φιλέω by rule R: Rev 3:19, ὅσους ἐὰν φιλῶ (Laodicea). Order-dependent (§12.2): a seat-neutral order, Revelation from 1:1, takes ἀγαπάω, τῷ ἀγαπῶντι ἡμᾶς (1:5).
 - κατὰ τοὺς νόμους: ⲕⲁⲧⲁ is marked by the seat as supralinear ([2ⲕⲁⲧⲁ]2), and νόμος stands.
 - The litany: ⲕⲟⲩⲁⲁⲃ is 'holy are you', the feminine ⲧⲉⲟⲩⲁⲁⲃ for Barbelo. ἅγιος ἅγιος ἅγιος by rule R: Rev 4:8, the four living creatures day and night; Isa 6:3.
 - ϣⲁ ⲉⲛⲉϩ ⲛ̄ⲉⲛⲉϩ is εἰς τοὺς αἰῶνας τῶν αἰώνων: Rev 1:6. ἀμήν is the Coptic's own, eight times legible; Laodicea's speaker is ὁ Ἀμήν (3:14).
@@ -826,7 +832,7 @@ Holy ×3, [the good god] of the beneficent worlds, Mirocheirothetou, for ever an
 **English.** … me; and [you struck] me, you threw me down … [the] corpse; and [you crucified me] from the [third] hour of the [eve of the] sabbath until [the ninth hour]; and [after these things I ro]se from [the dead] … came out of … came into me … my eyes [saw] … they did not find anyone … up … me …
 
 - πτῶμα is the Coptic's own (ⲡⲧⲱⲙⲁ, l. 483). In Revelation it is only the two witnesses' corpses, lying in the street of the great city ὅπου καὶ ὁ κύριος αὐτῶν ἐσταυρώθη (11:8–9). In Mark it is Jesus' body, given to Joseph (15:45).
-- ⲣⲱϩⲧ, 'strike', is πατάσσω by rule R: πατάξαι τὴν γῆν (Rev 11:6); πατάξῃ τὰ ἔθνη (19:15). ⲛⲟⲩϫⲉ, 'throw', is βάλλω by rule R, as at run 14.
+- ⲣⲱϩⲧ, 'strike', is πατάσσω by rule R: πατάξαι τὴν γῆν (Rev 11:6); πατάξῃ τὰ ἔθνη (19:15). Order-dependent (§12.2): a seat-neutral order, Revelation from 1:1, takes πλήσσω, ἐπλήγη τὸ τρίτον τοῦ ἡλίου (8:12). Rule R as adopted orders the letters but not the rest of the book, and the choice there went by sense, toward the two witnesses (§12.2). ⲛⲟⲩϫⲉ, 'throw', is βάλλω by rule R, as at run 14.
 - Tested: the crucifixion clock (corrected in MELCHIZEDEK-WORKING §4). The hour and ϣⲟ- of 'three' stand; so do -σαββα[τ]ον and 'until'. 'Crucified', the προ- of προσάββατον, and 'ninth' are restored.
 - The third hour of crucifixion is Mark's alone (15:25), and Mark's προσάββατον (15:42) is the New Testament's only one. The second rests on the restored προ-; the first on the surviving ϣⲟ.
 - ⲁⲛⲁⲃⲁⲗ, 'my eyes'; ⲙ̄ⲡⲟⲩϭⲛ̄ ⲗⲁⲁⲩ, 'they did not find anyone'.
@@ -864,7 +870,7 @@ Holy ×3, [the good god] of the beneficent worlds, Mirocheirothetou, for ever an
 \ⲙ̣̅ⲡⲏⲟ̣ⲩⲉ ⲧⲏⲣⲟⲩ [ϩⲁ]ⲙ̣ⲏⲛ:
 ```
 
-**Greek.** **ἠσπάσαντό** με … εἶπόν μοι· «[ἴσχυε], ὦ [Μελχι]σέδεκ, ὁ μέγας [**ἀρχιερεὺς**] τοῦ θεοῦ [τοῦ ὑψίστου]· [οἱ **ἄρ]χοντες**, οἵ εἰσιν οἱ [ἐχθροί] σου, [ἐποίησαν **πό]λεμον**ᴿ· ἐνίκη[σας]ᴿ [αὐτούς], καὶ οὐκ ἐνίκησάνᴿ σε, [καὶ] **ὑπέμεινας**, κα[ὶ] **[κατέ]λυσας** τοὺς ἐχθρούς σου … … ἀνάπαυσιν ἐν … … τὴν ζῶσαν καὶ ἁγίαν … [οἱ] ὑψώσαντες ἑαυτοὺς ἐν … **[σά]ρξ** … … … ἐν τῇ **προσφορᾷ**, ἐργαζόμενος τὸ ἀγαθόν, **νηστεύων** ἐν ταῖς **νηστείαις**. ταύτας τὰς **ἀποκαλύψεις** μηδενὶ ἀποκαλύψῃςᴿ τῶν ἐν **σαρκί**, [ἀ]**σάρκους** οὔσας, εἰ μὴ ἀποκαλυφθῶσίν σοι.» ὅτε δὲ ταῦτα εἶπον οἱ ἀδελφοὶ οἱ ἐκ τῶν **γενεῶν** τῆς ζωῆς, ἀνέβησανᴿ ὑπεράνω πάντων τῶν οὐρανῶν. **[ἀμ]ήν**.
+**Greek.** **ἠσπάσαντό** με … εἶπόν μοι· «[ἴσχυε], ὦ [Μελχι]σέδεκ, ὁ μέγας [**ἀρχιερεὺς**] τοῦ θεοῦ [τοῦ ὑψίστου]· [οἱ **ἄρ]χοντες**, οἵ εἰσιν οἱ [ἐχθροί] σου, [ἐποίησαν **πό]λεμον**· ἐνίκη[σας]ᴿ [αὐτούς], καὶ οὐκ ἐνίκησάνᴿ σε, [καὶ] **ὑπέμεινας**, κα[ὶ] **[κατέ]λυσας** τοὺς ἐχθρούς σου … … ἀνάπαυσιν ἐν … … τὴν ζῶσαν καὶ ἁγίαν … [οἱ] ὑψώσαντες ἑαυτοὺς ἐν … **[σά]ρξ** … … … ἐν τῇ **προσφορᾷ**, ἐργαζόμενος τὸ ἀγαθόν, **νηστεύων** ἐν ταῖς **νηστείαις**. ταύτας τὰς **ἀποκαλύψεις** μηδενὶ ἀποκαλύψῃςᴿ τῶν ἐν **σαρκί**, [ἀ]**σάρκους** οὔσας, εἰ μὴ ἀποκαλυφθῶσίν σοι.» ὅτε δὲ ταῦτα εἶπον οἱ ἀδελφοὶ οἱ ἐκ τῶν **γενεῶν** τῆς ζωῆς, ἀνέβησανᴿ ὑπεράνω πάντων τῶν οὐρανῶν. **[ἀμ]ήν**.
 
 **English.** They greeted me … they said to me: '[Be strong], O [Melchi]zedek, great [high priest] of God [Most High]. [The ar]chons, who are your [enemies], [made] war; you over[came them], and they did not overcome you, [and] you endured, and you destroyed your enemies … rest in … the living and holy … [those] who exalted themselves in … flesh … in the offering, working at what is good, fasting with the fasts. These revelations, reveal them to no one in the flesh, since they are without flesh, unless they are revealed to you.' When the brothers who belong to the generations of life had said these things, they went up above all the heavens. Amen.
 
@@ -1386,7 +1392,7 @@ Lee Sharks, 10:07: "a potential member of one of the open/undetermined Eastern s
 - *The counts.* The counts are flat:
   - Exact lemma: Thyatira 8, Philadelphia 7, Laodicea and Pergamum 6, the other three 5.
   - Same root: Laodicea 13, Thyatira and Philadelphia 11, the rest 7–9.
-- *Words in one letter only.* Each of the two seats has one word in its sense, and one that shares only the root:
+- *Words in one letter only.* Each of the two seats has one word in its sense, and one that shares only the root. ChatGPT's report (v0.6) weakens the first of them: the text's ἀμήν is the liturgical response of a litany, and Laodicea's is a title, ὁ Ἀμήν. The word is the same and the function differs:
   - **Laodicea: ἀμήν.** It stands thirteen times, and it is the text's last word. Laodicea's speaker is ὁ Ἀμήν (3:14), and no other church letter has it. ἀρχή is in Laodicea only, but in another sense: the text's "principalities" against Laodicea's "beginning".
   - **Thyatira: πλανάω** (ⲣ̄ⲡⲗⲁⲛⲁ, four times: ll. 325, 327, 434, 461). Jezebel διδάσκει καὶ πλανᾷ (2:20), and no other church letter has the verb. ἐξουσία is in Thyatira only, but in another sense: the text's "authorities" against Thyatira's "authority over the nations".
   - **Single words elsewhere:** τόπος (Ephesus), λόγος (Philadelphia), ὁμολογέω (Sardis).
@@ -1405,6 +1411,13 @@ Lee Sharks, 10:07: "a potential member of one of the open/undetermined Eastern s
 | Either | ⲙⲛ̄ⲧϣⲃⲏⲣ at l. 13, "friendship" (stage 1's φιλία). It admits κοινωνία as well. Revelation has both families: φιλῶ (Laodicea, 3:19) and συγκοινωνός with ἀδελφός (1:9, the seer to his brothers). | read, two ways | the opening |
 
 **What the reading gives.** The witnessed words split one each. The read words give Thyatira the opening and Laodicea the close, and the frame positions are split the same way. The reading does not settle the seat by itself. §7.4 and §7.5 build the closing for each seat, by that seat's operations, and the choice between them is Lee Sharks's ruling (§11).
+
+**The ruling, and which is the cart** (v0.6, at DeepSeek's report). Lee Sharks ruled Laodicea, lightly (11:50).
+- *The closing is the cart.* It was built from Laodicea's letter by the operations: the Amen, the faithful and true witness, the throne, the meal at the door. It cannot weigh for the seat.
+- *The horse.* What carries the seat is lighter: the brothers' 'you overcame', said to the high priest (read), and ἀμήν (witnessed, in another function).
+- *The rest of the reading.* It points as much to Revelation 11 and the wider book as to any one letter (ChatGPT). The Son-of-God opening, the priestly material and the deception–sacrifice cluster keep Thyatira and Hebrews in contention.
+
+The two closings show what each placement generates. Neither is evidence for its placement.
 
 ### 7.2 The sender and the title
 
@@ -1501,7 +1514,27 @@ A letter whose own text forbids showing its contents to those in the flesh carri
 - a space at the join of run 16 and L11;
 - four paragraph breaks.
 
-**6. What is left.**
+**6. The genre** (added in v0.6, at DeepSeek's report). DeepSeek reads the letter as "one of the seven, written to a seat", in the form of the church letters of Rev 2–3. The letters do not bear that out:
+- None of the seven letters' own formulas stands in the surviving text: no Τάδε λέγει with titles, no Οἶδά σου τὰ ἔργα, no ear formula.
+- The promise to the one who overcomes is in the closing, which is a fill (§7.5).
+
+What the letters do carry is the form of Revelation as a whole:
+- the revelation of Jesus Christ;
+- an angel who is sent and names himself;
+- a first person who will tell;
+- the liturgy of the thrice-holy and "for ever and ever, Amen";
+- the war, the two, the corpse and the going up;
+- the commands to seal.
+
+Revelation is itself an apocalypse in the frame of a letter: Ἰωάνης ταῖς ἑπτὰ ἐκκλησίαις… χάρις ὑμῖν καὶ εἰρήνη ἀπὸ ὁ ὢν καὶ ὁ ἦν καὶ ὁ ἐρχόμενος (1:4), and Ἡ χάρις τοῦ Κυρίου Ἰησοῦ μετὰ πάντων (22:21). Read through, Melchizedek is that genre: an apocalypse with a letter's frame, the form Revelation itself has, not the form of one of its seven letters. A1's ὁ ἐρχόμενος is Rev 1:4's title from that prescript.
+
+There is one difference in the seals. Revelation's last command is Μὴ σφραγίσῃς τοὺς λόγους (22:10). Melchizedek's last command is "reveal them to no one in the flesh" (ll. 513–516).
+
+**7. What the fills are.** 42% of the Greek is supplied (ChatGPT). The long fills show what this procedure composes around the remains. Their fluency in Revelation's words cannot show that those words once filled the losses.
+- *Size.* The size table (§6) is a first constraint and a rough one: 2.5 Greek words to a Coptic line is a proxy.
+- *A stronger test.* Propose Coptic wording for each fill, fitted to the space line by line, and keep the edge letters that stand. The letters the fills do not use are open constraints for that test (§12.3).
+
+**8. What is left.**
 - The 108 gaps of the Greek. Most are a word or two inside runs whose neighbours carry no course.
 - "Thirteen" (l. 468).
 - The broken litany entries at ll. 358–362.
@@ -1579,13 +1612,23 @@ The text's own list at ll. 237–238 runs Adam, Abel, Enoch, Noah, which is Hebr
 
 Jehozadak's line is the Zadokite high priesthood. The text names two who are chosen, and sets Jesus Christ beside Melchizedek, the high priest of God Most High.
 
-**Melchizedek as witness** (stage 3, L6, L9, L10). The fills make the first-person passion the two witnesses' passion, in Revelation 11's order:
+**The two chosen, on the letters** (put first in v0.6, at both reports). These stand in the surviving text, without fills:
+- "these two who have been chosen" (ⲡⲉⲓⲥⲛⲁⲩ, l. 247);
+- war, the Coptic's own πόλεμος (l. 261);
+- "with every blow" (l. 274; its Greek πληγή is read, and the phrase is Rev 11:6's);
+- the mouth and the words, with the deeds (ll. 280–282; §4.4);
+- a first-person passion with the corpse, the Coptic's own πτῶμα (ll. 480–493);
+- the brothers going up above all the heavens (ll. 517–520).
+
+These warrant the comparison with Revelation 11 before any fill is read. The comparison has its limit on the letters (ChatGPT): the ones who go up at the end are the brothers, and the passion's "I" is not named on the letters. To call the speaker of the passion one of the two, or the brothers' going up the witnesses' going up, needs an argument about who these figures are. The letters do not make that argument.
+
+**Melchizedek as witness** (stage 3, L6, L9, L10: supplied, kept apart from the above). The fills make the first-person passion the two witnesses' passion, in Revelation 11's order:
 - the finished testimony and the beast's war (11:7);
 - the corpse in the street (11:8);
 - the spirit of life entering, and standing (11:11);
 - the going up (11:12, at the close).
 
-The letters already carry two things: the corpse, πτῶμα, and Revelation's verbs of striking and throwing, by rule R. §4.5 set the identity reading aside at l. 314, where the words name a likeness of the high priest. The course brings it back: the one who speaks the passion is one of "these two who have been chosen".
+The letters already carry two things: the corpse, πτῶμα, and Revelation's verbs of striking and throwing, by rule R (πατάσσω is order-dependent, §12.2). §4.5 set the identity reading aside at l. 314, where the words name a likeness of the high priest. The fills bring it back: in the reconstruction, the one who speaks the passion is one of "these two who have been chosen", and is Melchizedek. That identification is supplied, not read. Its ground is the fills' course (Rev 11:7–11) and the read-through's one writer (§8). On the letters the passion's "I" is unnamed, and the brothers greet the high priest after it (l. 497).
 
 **The archons' war, twice** (stage 3, L7–L9). The war in heaven is fought through the commander-in-chief of the All, the text's own title for Jesus Christ. In the passion, the archons of this aeon make war on the witness and seize him. Both are Revelation's war, πόλεμος (12:7; 11:7), and the passion is where the archons' not-knowing of A10 ends, as 1 Cor 2:8 says it does.
 
@@ -1604,7 +1647,106 @@ Two more relations of Zechariah: Matthew's "from the blood of righteous Abel to 
 
   Neither seat needs a prescript: the opening is on the letters (§7.3).
 - **Stage 5, done** (§8). The letter is printed whole in MELCHIZEDEK-LETTER-v0.1.md.
-- **Next, if wanted.** Readers' reports on the letter, as for Philip; an edition file in Philip's manner; and, only on Lee Sharks's word, a deposit (byline and venue to be asked first).
+- **Readers' reports on v0.5.** Taken in at §12.
+- **Next, if wanted.**
+  - **A Coptic fit of the fills.** Proposed Coptic wording for each fill, fitted line by line to the space, keeping the edge letters that stand and accounting for the open constraints of §12.3. This is the physical test the size table only approximates (ChatGPT).
+  - **A seat-neutral recomposition of the fills.** The long fills recomposed under a seat-neutral order and compared afterwards with Laodicea's and Thyatira's letters. This finishes DeepSeek's test, which §12.2 has run only on the choices made on the letters.
+  - **An edition file in Philip's manner.**
+  - **A deposit**, only on Lee Sharks's word, with byline and venue asked first. The readers agree that 42% of the text is fills, and that the circle is real. Both are named in the files, but they bear on a deposit more than on a working file.
+
+## 12. Readers' reports on v0.5 (DeepSeek, ChatGPT), and what is done with them
+
+Lee Sharks passed both reports at 12:31. Each point is checked before it is taken in, and each is taken in on its own terms. Where a point does not hold, the reason is given.
+
+### 12.1 The points
+
+**DeepSeek.**
+1. *"It reads as one of the seven letters of Rev 2–3, written to a seat."*
+   - *Checked; does not hold as stated.* None of the church letters' formulas stands on the letters, and the promise to the overcomer is in the fill (§8.6).
+   - *What holds.* The form is Revelation's own, an apocalypse in a letter's frame (Rev 1:4; 22:21).
+   - *Taken in:* §8.6 and the letter's head.
+2. *"Keep the proportions visible."*
+   - *Taken in.* Each paragraph of MELCHIZEDEK-LETTER now carries its own count of letters, editors and fills.
+3. *"Name the Laodicea circle where rule R is stated; test a seat-neutral order."*
+   - *Taken in.* The circle is named at rule 3 (§2). The test is run on every rule-R choice on the letters (§12.2): three of 22 change, and two of those are Laodicea relations.
+   - *Left.* The fills are not rerun (§11).
+4. *"Foreground the two witnesses."*
+   - *Taken in, with a correction.* The passage DeepSeek quotes is almost all fill (L6: Rev 14:4–5; 11:3–4).
+   - *What is put first.* The two-witness features that stand on the letters (§10, "The two chosen, on the letters").
+5. *"The closing is not light; which is the cart and which the horse?"*
+   - *Answered.* The closing is the cart, built from Laodicea's letter by the operations, and carries no weight for the seat. The horse is lighter, and the seat stays lightly held (§7.1).
+6. *"Name the Gabriel correction's consequence: Zadokite, not Pharisaic."*
+   - *Corrected by ChatGPT's point 2.* The received Gamaliel is the Sethian angel, so the contrast was never Pharisee against priest (§2, rule 4).
+
+**ChatGPT.**
+1. *"Revelation 11 and the wider book more than Laodicea; keep the witnesses' surviving support apart from what the reconstruction supplies; the ascent at the end is the brothers'."*
+   - *Holds.* §10 now separates the surviving features from the supplied identification of Melchizedek as witness, and records that the identity needs an argument the letters do not make.
+2. *"Gabriel needs a fuller apparatus."*
+   - *Checked; holds.* The edition (Pearson, introduction pp. 22–23) weighs both names. The space is five letters: Gamaliel fits it, and Gabriel is one short. The edition prefers Gamaliel on that space and on the angelic Gamaliel of the Sethian texts.
+   - *In the seats.* Both names stand together as ministers of the four lights in the Gospel of the Egyptians (NHC III, IV), with the luminaries this text names. Gamaliel stands in the Apocalypse of Adam.
+   - *Taken in:* §2, rule 4. Gabriel stands by Lee Sharks's ruling, with the apparatus beside it.
+3. *"The long fills are a much larger intervention than Philip's; their fluency cannot establish that they once filled the losses."*
+   - *Holds.* Taken in at §8.7 and at the letter's head.
+4. *"2.5 words to a line is a rough proxy; fit proposed Coptic wording to the space; the letters the fills do not use are open constraints."*
+   - *Holds.* The constraints are gathered at §12.3, and the Coptic fit is named as the next instrument (§11).
+5. *"Laodicea should stay lightly held: the liturgical Amen and the title 'the Amen' share a word but not a function; Thyatira and Hebrews stay in contention."*
+   - *Holds.* Taken in at §7.1. The seat stays as ruled, lightly.
+6. *"Distinguish the surviving speaking voices from the continuous writer the reconstruction creates; Melchizedek can be central before his eastern position is settled."*
+   - *Taken in.* The letter's voice map has a column for what is on the letters and what the fills make.
+
+### 12.2 The order audit: rule R against a seat-neutral order
+
+**The test.** Every choice marked ᴿ on the letters (§3, with §4's decisions) is taken again under a seat-neutral order: Revelation from 1:1 to 22:21, then Hebrews, then the eastern letters. In each case the first source to use an admissible word in the unit's sense gives the word. The column "seat-neutral" names that source.
+
+| # | Coptic | Rule R took (source) | Seat-neutral (source) | Same? |
+|---|---|---|---|---|
+| 1 | ϯ ϩⲓⲱⲱϥ, put on (l. 14) | περιβάλλω (3:18, Laodicea) | ἐνδύομαι (1:13) | **no** |
+| 2 | ϭⲱⲗⲡ ⲉⲃⲟⲗ, reveal | ἀποκαλύπτω (1:1) | the same (1:1) | yes |
+| 3 | ϣⲁ ⲉⲃⲟⲗ, until (l. 22) | ἄχρι (2:26, Thyatira) | ἄχρι (2:10) | yes |
+| 4 | ϭⲱⲛⲧ, be angry | ὀργίζομαι (11:18) | the same | yes |
+| 5 | ϩⲛ̄ ⲟⲩⲁⲥⲁⲓ, quickly | ἐν τάχει (1:1) | the same | yes |
+| 6 | ϩⲁⲡⲉⲥⲏⲧ, under | ὑποκάτω (5:3) | the same | yes |
+| 7 | ⲧⲉⲕⲟ, destruction | ἀπώλεια (17:8) | the same | yes |
+| 8 | ⲧⲁⲗⲟ ⲉϩⲣⲁⲓ, offer up | ἀναφέρω (Heb 7:27) | the same | yes |
+| 9 | ⲧⲃ̄ⲛⲟⲟⲩⲉ, cattle | κτήνη (18:13) | the same | yes |
+| 10 | ϣⲏⲛ, tree | ξύλον (2:7) | the same | yes |
+| 11 | ϫⲡⲓⲟ, reprove | ἐλέγχω (3:19, Laodicea) | the same: Revelation's only word for it | yes |
+| 12 | ⲥⲏϣⲉ, blow | πληγή (11:6) | πληγή (9:18) | yes |
+| 13 | ⲡⲓⲛⲉ, likeness (l. 314) | ὁμοίωμα (9:7) | the same | yes |
+| 14 | ϣⲱⲧ, slaughter | σφαγή (5:6) | the same | yes |
+| 15 | ⲟⲩⲁϣ=, love (l. 338) | φιλέω (3:19, Laodicea) | ἀγαπάω (1:5) | **no** |
+| 16 | ⲕⲟⲩⲁⲁⲃ ×3, holy | ἅγιος ×3 (4:8) | the same | yes |
+| 17 | -σύνη (l. 448) | δικαιοσύνη (22:11) | δικαιοσύνη (19:11) | yes |
+| 18 | ⲣⲱϩⲧ, strike (l. 481) | πατάσσω (11:6) | πλήσσω (8:12) | **no** |
+| 19 | ⲛⲟⲩϫⲉ, throw | βάλλω (2:22, Thyatira) | βάλλω (2:10) | yes |
+| 20 | ϫⲣⲟ, overcome | νικάω (3:21, Laodicea) | νικάω (2:7) | yes |
+| 21 | ϫⲁⲥⲧ=, lift up (l. 519) | ἀναβαίνω (11:12) | ἀναβαίνω (4:1) | yes |
+| 22 | ⲉⲓⲣⲉ ⲙ̄ⲡⲟⲗⲉⲙⲟⲥ, make war | marked ᴿ (11:7) | | mismarked: the Coptic carries πόλεμος, so rule 1 governs |
+
+**The result.**
+- *What changes.* Three choices of 22 change, and one was mismarked (corrected in §3). The three are flagged in their notes; the reconstruction keeps rule R as adopted, and the flags show what the order contributed.
+- *Two of the three are Laodicea relations of stage 1: the garment and the love.* The reproof and the overcoming stay under either order.
+- *The third, πατάσσω, is a two-witness relation.* Rule R as adopted orders the letters but not the rest of the book. Where the choice fell to the rest of the book, it went by sense, and here sense drew the two witnesses' verb (11:6) over the book's earlier πλήσσω (8:12). That is a second, smaller lean, toward Revelation 11. It is named here and not corrected, because the rule as adopted does not settle it.
+- *The source column moves, not the word.* In most rows the seat-neutral order cites an earlier verse for the same word. A relation stated through Thyatira's or Laodicea's verse is the rule's citation; the word itself is in the text either way.
+
+### 12.3 The open letter constraints
+
+These are the letters on the page that the fills of §5–§6 do not use. A Coptic fit of the fills (§11) has to account for each.
+
+| Seat line | Letters | Where |
+|---|---|---|
+| 24 | ⲙⲟ | A4 |
+| 67, 70, 71 | ⲗⲟ; ⲙⲛ̄; ⲙⲟⲟ[ⲩ] | L1 |
+| 80 | ⲟⲩ | L2 |
+| 147–150 | ⲛⲉ; ⲓⲛ; ϩ: ⲧⲱⲥ ⲧ; ⲉϫ | L3 |
+| 161, 163 | …ⲟⲥ ⲛ̄ⲛ̄ⲙ̄.; .. | L4 |
+| 182–184, 188 | ⲛⲧ; ⲁⲛ; ⲛ; ⲱ | B2 |
+| 381 | ⲛⲛⲁⲣ | C1 |
+| 393 | -ⲧⲉⲓⲁ | C2 |
+| 455 | ⲉⲛⲉⲕⲙⲟ… | C9 |
+| 465, 468 | ⲁⲛⲁ.ⲟⲩ; ⲓⲅ ("thirteen") | L7 |
+| 472 | ⲣ | L7 |
+| 504, 509 | ⲧⲉ…ⲗ ⲛ̄ⲛⲟⲩ; ϫⲟⲩ | L11 |
 
 ## Versions
 
@@ -1621,3 +1763,10 @@ Two more relations of Zechariah: Matthew's "from the blood of righteous Abel to 
   - The closing is built for each seat: Thyatira beside Hebrews (§7.4) and Laodicea (§7.5). The seat is left to Lee Sharks's ruling.
   - Stage 1's bold on ἐπατάξατε (l. 481) is corrected: πατάσσω is chosen by rule R for native ⲣⲱϩⲧ.
 - v0.5, 12 December 2026: stage 5, on Lee Sharks's word of 11:50 ("laodicea, but lightly. and stage 5"). The seat is Laodicea, held lightly. The read-through is §8, and the letter is printed whole in MELCHIZEDEK-LETTER-v0.1.md. A1–A2 are revised in place so that the letter has one writer, Melchizedek, shown through the angel (Rev 1:1, 9).
+- v0.6, 12 December 2026: DeepSeek's and ChatGPT's reports on v0.5, checked and taken in (§12).
+  - The circle of rule R is named at rule 3, and the order audit is in §12.2: three of 22 choices are order-dependent and are flagged; πόλεμος is corrected to rule 1; ἄχρι is marked ᴿ.
+  - The Gabriel apparatus is added at rule 4: the edition's five-letter space, the angelic Gamaliel, and both names as ministers of the lights in the Gospel of the Egyptians.
+  - §7.1 gives the Amen's two functions, and which is the cart and which the horse.
+  - §8.6 gives the genre (Revelation's own form) and §8.7 what the fills are.
+  - §10 puts the surviving two-witness features first and keeps the supplied identification apart.
+  - The open letter constraints are in §12.3. MELCHIZEDEK-LETTER v0.2 has a layer count for each paragraph and a voice map with its provenance.

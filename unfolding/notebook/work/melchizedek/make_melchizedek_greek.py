@@ -19,6 +19,7 @@ from melchizedek_runs import HEAD, RUNS
 from melchizedek_stage2 import DECISIONS, GAPS_HEAD, REGIONS, TAIL
 from melchizedek_stage3 import LONG_HEAD, LONG, RELATIONS3
 from melchizedek_stage4 import FRAME, RELATIONS4
+from melchizedek_reports import REPORTS
 import melchizedek_stage5 as S5
 out = [HEAD.strip()]
 for r in RUNS:
@@ -50,7 +51,7 @@ for g in LONG:
     out.append("**The fill.**\n\n" + "\n".join("- " + x.strip() for x in g["notes"]))
 out.append(FRAME.strip())
 out.append(S5.READTHROUGH.strip())
-out.append(TAIL.strip().replace("{{RELATIONS3}}", RELATIONS3.strip()).replace("{{RELATIONS4}}", RELATIONS4.strip()))
+out.append(TAIL.strip().replace("{{RELATIONS3}}", RELATIONS3.strip()).replace("{{RELATIONS4}}", RELATIONS4.strip()).replace("## Versions", REPORTS.strip() + "\n\n## Versions"))
 text = "\n\n".join(out) + "\n"
 assert "{" not in "".join(lines(g["g"]) for g in REGIONS + LONG), "unconverted line mark"
 for g in REGIONS + LONG:
@@ -60,7 +61,10 @@ for g in REGIONS + LONG:
 lg, le = S5.assemble(); gp, ep = lg.split("\n\n"), le.split("\n\n"); assert len(gp) == len(ep), (len(gp), len(ep))
 L = [S5.LETTER_HEAD.strip()]
 for i, (a, b) in enumerate(zip(gp, ep), 1):
-    L.append(f"**{i}.**\n\n" + a.strip().replace("\n", "  \n") + "\n\n" + "\n".join("> " + x for x in b.strip().split("\n")))
-L.append("## Versions\n\n- v0.1, 12 December 2026: the letter assembled whole at stage 5, with the Laodicean closing (the seat held lightly), the voice repair of A1–A2, and the map of voices.")
+    fw = sum(len(x.split()) for x in re.findall(r"⟦(.*?)⟧", a, re.S)); rest = re.sub(r"⟦.*?⟧", " ", a, flags=re.S)
+    bw = sum(len(x.split()) for x in re.findall(r"\[([^\]]*)\]", rest)); tw = len(re.sub(r"[⟦⟧\[\]…]", " ", a).split())
+    lay = f"*Layers: letters {100*(tw-fw-bw)/tw:.0f}% · editors {100*bw/tw:.0f}% · fills {100*fw/tw:.0f}% ({tw} {'word' if tw == 1 else 'words'})*"
+    L.append(f"**{i}.**\n\n" + a.strip().replace("\n", "  \n") + "\n\n" + lay + "\n\n" + "\n".join("> " + x for x in b.strip().split("\n")))
+L.append("## Versions\n\n- v0.1, 12 December 2026: the letter assembled whole at stage 5, with the Laodicean closing (the seat held lightly), the voice repair of A1–A2, and the map of voices.\n- v0.2, 12 December 2026: at DeepSeek's and ChatGPT's reports (MELCHIZEDEK-GREEK §12). Each paragraph now carries its own count of layers. The voice map separates the voices on the letters from those the fills make. The genre, the cart and the horse of the closing, and what the fills are, are stated at the head.")
 (H / "MELCHIZEDEK-LETTER-v0.1.md").write_text("\n\n".join(L) + "\n", encoding="utf-8")
 print("MELCHIZEDEK-GREEK-v0.1.md:", len(RUNS), "runs,", len(REGIONS), "joined stretches,", len(LONG), "long joins,", nfill, "fills in the Greek")

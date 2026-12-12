@@ -29,7 +29,7 @@ Lee Sharks, 10:07: "a potential member of one of the open/undetermined Eastern s
 - *The counts.* The counts are flat:
   - Exact lemma: Thyatira 8, Philadelphia 7, Laodicea and Pergamum 6, the other three 5.
   - Same root: Laodicea 13, Thyatira and Philadelphia 11, the rest 7–9.
-- *Words in one letter only.* Each of the two seats has one word in its sense, and one that shares only the root:
+- *Words in one letter only.* Each of the two seats has one word in its sense, and one that shares only the root. ChatGPT's report (v0.6) weakens the first of them: the text's ἀμήν is the liturgical response of a litany, and Laodicea's is a title, ὁ Ἀμήν. The word is the same and the function differs:
   - **Laodicea: ἀμήν.** It stands thirteen times, and it is the text's last word. Laodicea's speaker is ὁ Ἀμήν (3:14), and no other church letter has it. ἀρχή is in Laodicea only, but in another sense: the text's "principalities" against Laodicea's "beginning".
   - **Thyatira: πλανάω** (ⲣ̄ⲡⲗⲁⲛⲁ, four times: ll. 325, 327, 434, 461). Jezebel διδάσκει καὶ πλανᾷ (2:20), and no other church letter has the verb. ἐξουσία is in Thyatira only, but in another sense: the text's "authorities" against Thyatira's "authority over the nations".
   - **Single words elsewhere:** τόπος (Ephesus), λόγος (Philadelphia), ὁμολογέω (Sardis).
@@ -48,6 +48,13 @@ Lee Sharks, 10:07: "a potential member of one of the open/undetermined Eastern s
 | Either | ⲙⲛ̄ⲧϣⲃⲏⲣ at l. 13, "friendship" (stage 1's φιλία). It admits κοινωνία as well. Revelation has both families: φιλῶ (Laodicea, 3:19) and συγκοινωνός with ἀδελφός (1:9, the seer to his brothers). | read, two ways | the opening |
 
 **What the reading gives.** The witnessed words split one each. The read words give Thyatira the opening and Laodicea the close, and the frame positions are split the same way. The reading does not settle the seat by itself. §7.4 and §7.5 build the closing for each seat, by that seat's operations, and the choice between them is Lee Sharks's ruling (§11).
+
+**The ruling, and which is the cart** (v0.6, at DeepSeek's report). Lee Sharks ruled Laodicea, lightly (11:50).
+- *The closing is the cart.* It was built from Laodicea's letter by the operations: the Amen, the faithful and true witness, the throne, the meal at the door. It cannot weigh for the seat.
+- *The horse.* What carries the seat is lighter: the brothers' 'you overcame', said to the high priest (read), and ἀμήν (witnessed, in another function).
+- *The rest of the reading.* It points as much to Revelation 11 and the wider book as to any one letter (ChatGPT). The Son-of-God opening, the priestly material and the deception–sacrifice cluster keep Thyatira and Hebrews in contention.
+
+The two closings show what each placement generates. Neither is evidence for its placement.
 
 ### 7.2 The sender and the title
 

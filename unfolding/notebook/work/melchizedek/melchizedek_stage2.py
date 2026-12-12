@@ -296,7 +296,12 @@ Two more relations of Zechariah: Matthew's "from the blood of righteous Abel to 
 
   Neither seat needs a prescript: the opening is on the letters (§7.3).
 - **Stage 5, done** (§8). The letter is printed whole in MELCHIZEDEK-LETTER-v0.1.md.
-- **Next, if wanted.** Readers' reports on the letter, as for Philip; an edition file in Philip's manner; and, only on Lee Sharks's word, a deposit (byline and venue to be asked first).
+- **Readers' reports on v0.5.** Taken in at §12.
+- **Next, if wanted.**
+  - **A Coptic fit of the fills.** Proposed Coptic wording for each fill, fitted line by line to the space, keeping the edge letters that stand and accounting for the open constraints of §12.3. This is the physical test the size table only approximates (ChatGPT).
+  - **A seat-neutral recomposition of the fills.** The long fills recomposed under a seat-neutral order and compared afterwards with Laodicea's and Thyatira's letters. This finishes DeepSeek's test, which §12.2 has run only on the choices made on the letters.
+  - **An edition file in Philip's manner.**
+  - **A deposit**, only on Lee Sharks's word, with byline and venue asked first. The readers agree that 42% of the text is fills, and that the circle is real. Both are named in the files, but they bear on a deposit more than on a working file.
 
 ## Versions
 
@@ -313,4 +318,11 @@ Two more relations of Zechariah: Matthew's "from the blood of righteous Abel to 
   - The closing is built for each seat: Thyatira beside Hebrews (§7.4) and Laodicea (§7.5). The seat is left to Lee Sharks's ruling.
   - Stage 1's bold on ἐπατάξατε (l. 481) is corrected: πατάσσω is chosen by rule R for native ⲣⲱϩⲧ.
 - v0.5, 12 December 2026: stage 5, on Lee Sharks's word of 11:50 ("laodicea, but lightly. and stage 5"). The seat is Laodicea, held lightly. The read-through is §8, and the letter is printed whole in MELCHIZEDEK-LETTER-v0.1.md. A1–A2 are revised in place so that the letter has one writer, Melchizedek, shown through the angel (Rev 1:1, 9).
+- v0.6, 12 December 2026: DeepSeek's and ChatGPT's reports on v0.5, checked and taken in (§12).
+  - The circle of rule R is named at rule 3, and the order audit is in §12.2: three of 22 choices are order-dependent and are flagged; πόλεμος is corrected to rule 1; ἄχρι is marked ᴿ.
+  - The Gabriel apparatus is added at rule 4: the edition's five-letter space, the angelic Gamaliel, and both names as ministers of the lights in the Gospel of the Egyptians.
+  - §7.1 gives the Amen's two functions, and which is the cart and which the horse.
+  - §8.6 gives the genre (Revelation's own form) and §8.7 what the fills are.
+  - §10 puts the surviving two-witness features first and keeps the supplied identification apart.
+  - The open letter constraints are in §12.3. MELCHIZEDEK-LETTER v0.2 has a layer count for each paragraph and a voice map with its provenance.
 '''

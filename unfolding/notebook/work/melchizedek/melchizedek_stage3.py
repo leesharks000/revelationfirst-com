@@ -143,13 +143,23 @@ dict(key="L11", lost=13, bound=4, title="L11 · after l. 509 (±13) · within ru
 ]
 
 RELATIONS3 = r'''
-**Melchizedek as witness** (stage 3, L6, L9, L10). The fills make the first-person passion the two witnesses' passion, in Revelation 11's order:
+**The two chosen, on the letters** (put first in v0.6, at both reports). These stand in the surviving text, without fills:
+- "these two who have been chosen" (ⲡⲉⲓⲥⲛⲁⲩ, l. 247);
+- war, the Coptic's own πόλεμος (l. 261);
+- "with every blow" (l. 274; its Greek πληγή is read, and the phrase is Rev 11:6's);
+- the mouth and the words, with the deeds (ll. 280–282; §4.4);
+- a first-person passion with the corpse, the Coptic's own πτῶμα (ll. 480–493);
+- the brothers going up above all the heavens (ll. 517–520).
+
+These warrant the comparison with Revelation 11 before any fill is read. The comparison has its limit on the letters (ChatGPT): the ones who go up at the end are the brothers, and the passion's "I" is not named on the letters. To call the speaker of the passion one of the two, or the brothers' going up the witnesses' going up, needs an argument about who these figures are. The letters do not make that argument.
+
+**Melchizedek as witness** (stage 3, L6, L9, L10: supplied, kept apart from the above). The fills make the first-person passion the two witnesses' passion, in Revelation 11's order:
 - the finished testimony and the beast's war (11:7);
 - the corpse in the street (11:8);
 - the spirit of life entering, and standing (11:11);
 - the going up (11:12, at the close).
 
-The letters already carry two things: the corpse, πτῶμα, and Revelation's verbs of striking and throwing, by rule R. §4.5 set the identity reading aside at l. 314, where the words name a likeness of the high priest. The course brings it back: the one who speaks the passion is one of "these two who have been chosen".
+The letters already carry two things: the corpse, πτῶμα, and Revelation's verbs of striking and throwing, by rule R (πατάσσω is order-dependent, §12.2). §4.5 set the identity reading aside at l. 314, where the words name a likeness of the high priest. The fills bring it back: in the reconstruction, the one who speaks the passion is one of "these two who have been chosen", and is Melchizedek. That identification is supplied, not read. Its ground is the fills' course (Rev 11:7–11) and the read-through's one writer (§8). On the letters the passion's "I" is unnamed, and the brothers greet the high priest after it (l. 497).
 
 **The archons' war, twice** (stage 3, L7–L9). The war in heaven is fought through the commander-in-chief of the All, the text's own title for Jesus Christ. In the passion, the archons of this aeon make war on the witness and seize him. Both are Revelation's war, πόλεμος (12:7; 11:7), and the passion is where the archons' not-knowing of A10 ends, as 1 Cor 2:8 says it does.
 '''

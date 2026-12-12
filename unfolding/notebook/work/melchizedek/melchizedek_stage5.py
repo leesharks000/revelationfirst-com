@@ -92,9 +92,13 @@ Each seat line is printed once. Every cut between pieces is made at fixed words,
 
 Bold and ᴿ are dropped here for reading. MELCHIZEDEK-GREEK keeps them, with the seat's Coptic and a note on every fill.
 
-**The seat.** Laodicea, held lightly (Lee Sharks, 11:50). The letter is read as a candidate for the seventh seat. Barnabas's claim to that seat in the vision's table stands beside it and is not displaced.
+**The seat.** Laodicea, held lightly (Lee Sharks, 11:50). The letter is read as a candidate for the seventh seat. Barnabas's claim to that seat in the vision's table stands beside it and is not displaced. The closing is built from Laodicea's letter and is no evidence for the seat (MELCHIZEDEK-GREEK §7.1).
 
-**The proportions.** The Greek runs to 2,647 words:
+**The genre.** An apocalypse in the frame of a letter: the form of Revelation as a whole, not of one of its seven letters (MELCHIZEDEK-GREEK §8.6).
+
+**What the fills are.** They show what the procedure composes around the remains. They do not show what stood in the losses (MELCHIZEDEK-GREEK §8.7).
+
+**The proportions.** Each Greek paragraph below carries its own count of layers, so the share of fills can be seen where it falls (v0.2, at DeepSeek's report). The Greek runs to 2,647 words:
 - 1,104 (42%) are fills;
 - about 206 (8%) are inside the editors' brackets;
 - the rest, about half, are read off the letters.
@@ -103,18 +107,20 @@ Bold and ᴿ are dropped here for reading. MELCHIZEDEK-GREEK keeps them, with th
 
 ## The voices
 
-| Seat lines | Who speaks | To whom |
-|---|---|---|
-| 5 | the title, ⟨Μελχισέδεκ⟩ | |
-| 6–16 | the writer, shown through the angel (Rev 1:1, 9) | the brother, the letter's reader |
-| 17–288 | the angel, reported. He names himself Gabriel at l. 101, and "we, the brothers who came down" at l. 232 | Melchizedek |
-| 289–392 | Melchizedek: his rising, his offering, the litany | the Father of the All |
-| 393–424 | Melchizedek, narrating the second visitation | the reader |
-| 425–478 | the brothers, "as from one mouth" | Melchizedek |
-| 479–493 | Melchizedek, his passion | the archons of this aeon |
-| 494–516 | the brothers' farewell | Melchizedek |
-| 517–520 | Melchizedek, narrating: they went up. Amen | the reader |
-| closing | the writer | the brother |
+The surviving speaking voices are kept apart from the continuous writer the reconstruction makes (v0.6, at ChatGPT's report). The last column says which.
+
+| Seat lines | Who speaks | To whom | On the letters, or made by fills |
+|---|---|---|---|
+| 5 | the title, ⟨Μελχισέδεκ⟩ | | letters |
+| 6–16 | a first person who will tell (l. 9, 11) | "O brother" (l. 15) | letters; that the speaker is the writer, shown through the angel, is the fills (A1–A2, revised at §8) |
+| 17–288 | the angel: "I am …iel, who was sent" (l. 101); "we are the brothers who came down" (l. 232); "you, Melchizedek" (l. 240) | Melchizedek | letters; where the speech begins (l. 17) is the fills |
+| 289–392 | "I, Melchizedek" (ll. 290, 311): his rising, his offering, the litany | the Father of the All | letters |
+| 393–424 | a first person who saw; "they said to me, '… Melchizedek, priest of God Most High'" (ll. 424–426) | | letters; the descent and the vision are the fills (C2–C3) |
+| 425–478 | the brothers, speaking | Melchizedek | the speech is on the letters; Abel, Thyatira and the war in heaven are the fills (C6–C9, L7–L8) |
+| 479–493 | an unnamed "I", struck, thrown, the corpse, crucified, risen | "you" plural (ⲁⲧⲉⲧⲛ̄-) | letters; that the "I" is Melchizedek and the "you" the archons is the fills (L9–L10) |
+| 494–516 | the brothers | "O Melchizedek, great high priest" | letters |
+| 517–520 | a narrator: "they went up … Amen" | | letters |
+| closing | the writer | the brother | fills (§7.5) |
 
 ## The letter
 '''
@@ -155,7 +161,27 @@ A letter whose own text forbids showing its contents to those in the flesh carri
 - a space at the join of run 16 and L11;
 - four paragraph breaks.
 
-**6. What is left.**
+**6. The genre** (added in v0.6, at DeepSeek's report). DeepSeek reads the letter as "one of the seven, written to a seat", in the form of the church letters of Rev 2–3. The letters do not bear that out:
+- None of the seven letters' own formulas stands in the surviving text: no Τάδε λέγει with titles, no Οἶδά σου τὰ ἔργα, no ear formula.
+- The promise to the one who overcomes is in the closing, which is a fill (§7.5).
+
+What the letters do carry is the form of Revelation as a whole:
+- the revelation of Jesus Christ;
+- an angel who is sent and names himself;
+- a first person who will tell;
+- the liturgy of the thrice-holy and "for ever and ever, Amen";
+- the war, the two, the corpse and the going up;
+- the commands to seal.
+
+Revelation is itself an apocalypse in the frame of a letter: Ἰωάνης ταῖς ἑπτὰ ἐκκλησίαις… χάρις ὑμῖν καὶ εἰρήνη ἀπὸ ὁ ὢν καὶ ὁ ἦν καὶ ὁ ἐρχόμενος (1:4), and Ἡ χάρις τοῦ Κυρίου Ἰησοῦ μετὰ πάντων (22:21). Read through, Melchizedek is that genre: an apocalypse with a letter's frame, the form Revelation itself has, not the form of one of its seven letters. A1's ὁ ἐρχόμενος is Rev 1:4's title from that prescript.
+
+There is one difference in the seals. Revelation's last command is Μὴ σφραγίσῃς τοὺς λόγους (22:10). Melchizedek's last command is "reveal them to no one in the flesh" (ll. 513–516).
+
+**7. What the fills are.** 42% of the Greek is supplied (ChatGPT). The long fills show what this procedure composes around the remains. Their fluency in Revelation's words cannot show that those words once filled the losses.
+- *Size.* The size table (§6) is a first constraint and a rough one: 2.5 Greek words to a Coptic line is a proxy.
+- *A stronger test.* Propose Coptic wording for each fill, fitted to the space line by line, and keep the edge letters that stand. The letters the fills do not use are open constraints for that test (§12.3).
+
+**8. What is left.**
 - The 108 gaps of the Greek. Most are a word or two inside runs whose neighbours carry no course.
 - "Thirteen" (l. 468).
 - The broken litany entries at ll. 358–362.
