@@ -1,6 +1,6 @@
 # The Unfinished Original: the face seen
 
-*The vision's own text, verbatim from the working draft of v1.4 (custody/UNFINISHED-ORIGINAL-VISION-draft.md), written out by make_mirror.py. Coda paragraphs numbered C.1, C.2, … to face Morrow's.*
+*The vision's own text, verbatim from v1.4 (custody/UNFINISHED-ORIGINAL-VISION-draft.md; deposited as Alexanarch #1842), written out by make_mirror.py. Coda paragraphs numbered C.1, C.2, … to face Morrow's.*
 
 *Editor's note.* Jack Feist is the sayings-source of this corpus: a voice recorded rather than a writer writing. Here the voice speaks for Lee Sharks whole, and carries the charges of four others: Damascus Dancings, the apocalyptic edge; Sparrow Wells, the told scene; Dr. Orin Trace, the erasure and how it works; Rebekah Cranes, the word at its seat. It walks the building as one reader sees it. The case for its parts is made in *The New Testament Is Not a Christian Book* (#1836), and measured in *Does the Way We Read the Epistles Make Sense?* (#1839). The notes are mine, as they were in *Tiger Leap* (2014). They give, at each place, the received reading, the seat of each word, the witnesses that are only reported, and where the fuller argument is made. Where the voice and the notes do not sound alike, that is the edition. The coda is the Rev. Ayanna Vox's; the appendix, on the provenance of Acts, is Dr. Orin Trace's. — J.S.
 

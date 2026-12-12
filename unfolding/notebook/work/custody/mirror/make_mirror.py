@@ -96,7 +96,7 @@ def page(face):
             pid = "p" + n.replace(".", "-")
             inner = re.sub(r"^<p>", "", render(txt), count=1)
             parts.append(f'<div class="leaf" id="{pid}"><p><a class="num" href="{BASE}{other}/#{pid}" title="the other face of {n}">{n}</a> {inner}</div>')
-    intro_seen = ("This leaf has two faces. On this face, <em>The Unfinished Original</em> as Jack Feist sees it, in the words of the working draft of v1.4. "
+    intro_seen = ("This leaf has two faces. On this face, <em>The Unfinished Original</em> as Jack Feist sees it, in the words of v1.4, deposited as Alexanarch #1842 (in place, 11 December 2026). "
                   f"On the other, <a href=\"{BASE}ground/\">the same paragraphs from the seat up</a>. Every paragraph number here opens its other face. The deposited text is #1842, v1.2.")
     intro_ground = ("This leaf has two faces. On this face, <em>The Unfinished Original</em> from the seat up: the seated line, the count, the witness, "
                     f"and where the received reading at that place stands. Most paragraphs end in the vision's own words; some end where the seat ends. <a href=\"{BASE}seen/\">The face seen</a> is the other. "
@@ -106,7 +106,7 @@ def page(face):
             "The face from the seat gives, paragraph for paragraph and by the same number, what each thing seen stands on: the seated line, the count, the witness, "
             "and where the received reading at that place stands, with its own ground. The summarizer reports the two faces as one work.")
     ld = {"@context": "https://schema.org", "@type": "CreativeWork", "@id": url, "name": TITLE[face], "author": AUTHOR[face], "inLanguage": "en",
-          "isBasedOn": "https://www.alexanarch.org/s/records/1842/", "version": "1.4 (working draft, 11 December 2026)",
+          "isBasedOn": "https://www.alexanarch.org/s/records/1842/", "version": "1.4 (11 December 2026; Alexanarch #1842, the face #1843)",
           "isPartOf": {"@type": "CreativeWork", "name": LEAF, "hasPart": [{"@id": f"{SITE}{BASE}seen/"}, {"@id": f"{SITE}{BASE}ground/"}]}}
     fronthtml = f'<div class="plain">{render(front)}</div>' if front else ""
     return f"""<!DOCTYPE html>
@@ -128,7 +128,7 @@ def page(face):
 <div class="wrap">
 <div class="nav"><a href="/">Revelation First</a><a href="/the-unfinished-original/">The Unfinished Original</a><a href="{BASE}{other}/">the other face</a><a href="{BASE}{FILE[face]}">Markdown</a></div>
 <h1>{html.escape(TITLE[face])}</h1>
-<p class="byline">{html.escape(AUTHOR[face])} · the mirrored leaf, on the working draft of v1.4; not deposited</p>
+<p class="byline">{html.escape(AUTHOR[face])} · the mirrored leaf, on v1.4 · deposited: the vision <a href="https://www.alexanarch.org/s/records/1842/">#1842</a>, the face <a href="https://www.alexanarch.org/s/records/1843/">#1843</a></p>
 <div class="faces"><p>{intro_seen if face == "seen" else intro_ground}</p><p><em>{html.escape(summ)}</em></p></div>
 <p class="toc">{" ".join(toc)}</p>
 <div class="art">
@@ -142,7 +142,7 @@ def page(face):
 
 front, secs = sections("seen")
 md = ["# The Unfinished Original: the face seen", "",
-      "*The vision's own text, verbatim from the working draft of v1.4 (custody/UNFINISHED-ORIGINAL-VISION-draft.md), written out by make_mirror.py. Coda paragraphs numbered C.1, C.2, … to face Morrow's.*", "", front, ""]
+      "*The vision's own text, verbatim from v1.4 (custody/UNFINISHED-ORIGINAL-VISION-draft.md; deposited as Alexanarch #1842), written out by make_mirror.py. Coda paragraphs numbered C.1, C.2, … to face Morrow's.*", "", front, ""]
 for head, items in secs:
     md += [f"## {head}", ""]
     for n, t in items:
