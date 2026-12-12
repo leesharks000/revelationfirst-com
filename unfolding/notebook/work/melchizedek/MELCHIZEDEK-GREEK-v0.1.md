@@ -1,8 +1,8 @@
-# Melchizedek (NHC IX,1): the surviving runs in Greek, with facing English (working file v0.1)
+# Melchizedek (NHC IX,1): the surviving runs in Greek, with facing English, and the short gaps filled (working file v0.2)
 
-*12 December 2026. TACHYON (Claude Opus 5.5) at the direction of Lee Sharks. Custody 5.19gy. Working file; stage 1 of the reconstruction (MELCHIZEDEK-WORKING §6). Built by `make_melchizedek_greek.py` from the seat and `melchizedek_runs.py`.*
+*12 December 2026. TACHYON (Claude Opus 5.5) at the direction of Lee Sharks. Custody 5.19gy (stage 1), 5.19gz (stage 2). Working file; stages 1 and 2 of the reconstruction (MELCHIZEDEK-WORKING §6). Built by `make_melchizedek_greek.py` from the seat, `melchizedek_runs.py` and `melchizedek_stage2.py`.*
 
-Lee Sharks, 2026-12-12 10:27: "the Pharisee bit was based on the very slight gamaliel thread... but Gabriel makes much more sense as a restoration, and it has more of a zadokite character anyways. on to yhe surviving runs".
+Lee Sharks, 2026-12-12 10:27: "the Pharisee bit was based on the very slight gamaliel thread... but Gabriel makes much more sense as a restoration, and it has more of a zadokite character anyways. on to yhe surviving runs". 10:51: "adopted on reconstructive sources & their respective priorities. on to stage 2".
 
 ## 0. What this file is
 
@@ -11,7 +11,11 @@ Every legible run of NHC IX,1 is given here, with three things beside it:
 - the Greek of which the Coptic is read as a translation;
 - an English of that Greek, with notes.
 
-The gaps between runs, and the words lost inside a run, are left as "…". Filling them is stage 2. The one fill here is the messenger's name, set by Lee Sharks's ruling of 10:27.
+In §3 the gaps between runs, and the words lost inside a run, are left as "…"; the one fill there is the messenger's name, set by Lee Sharks's ruling of 10:27. Stage 2 is in §4 and §5:
+- §4 decides the six received restorations that stage 1 left open;
+- §5 fills the twenty short gaps (one to five lost lines, 42 lines in all) and the broken lines that bound them, and prints the three stretches they join as continuous Greek: seat ll. 5–67, 170–219 and 376–468.
+
+The thirteen- to twenty-six-line losses at the leaves' heads and feet (188 lines) are stage 3.
 
 ## 1. Marks
 
@@ -25,13 +29,14 @@ The gaps between runs, and the words lost inside a run, are left as "…". Filli
 ## 2. The rules
 
 1. **The Coptic governs.** The Greek renders the Coptic's words and constructions. Where the Coptic carries a Greek word, the Greek keeps it.
-2. **Received restorations are tested, not trusted.** Each one is read against the letters that survive around it. Where the letters admit another restoration that changes the sense, both are given and the received one is marked open. Six such places are found in this stage: the advocates and the third day (run 4), the tribes' 'truth' (run 6), the negation of the mouth (run 11), the 'image' (run 12), and the -σύνη (run 14).
+2. **Received restorations are tested, not trusted.** Each one is read against the letters that survive around it. Stage 1 found six places where the letters admit another restoration that changes the sense: the advocates and the third day (run 4), the tribes' 'truth' (run 6), the negation of the mouth (run 11), the 'image' (run 12), and the -σύνη (run 14). Stage 2 decides them (§4): two kept, one kept in Coptic with its Greek changed, three replaced.
 3. **Rule R, for Melchizedek.** Where the Coptic admits more than one Greek word, the Greek takes the first source, in a fixed order, that uses one admissible word in the unit's sense.
    - **The order.** First Revelation: its letters, Laodicea's and Thyatira's first, then the other five; then the rest of the book. Then Hebrews, the canon's book of Melchizedek. Then the other eastern letters.
    - **Why this order.** The reconstruction reads the text from Revelation (Lee Sharks, 10:07: "we read and reconstruct it from revelation"), and Laodicea and Thyatira are the seats the surviving text reads against (MELCHIZEDEK-WORKING §5.2).
-   - **Standing.** The order is provisional, set here for the work. A choice by rule R is marked ᴿ, and no choice counts as evidence for the relation it serves.
+   - **Standing.** Adopted by Lee Sharks, 10:51. A choice by rule R is marked ᴿ, and no choice counts as evidence for the relation it serves.
 4. **The name.** The messenger's name is filled as Gabriel: ⟦Γαβρ⟧ιήλ, in place of the received [Γαμαλ]ιήλ (Lee Sharks, 10:27). The letters -ιηλ and "who was sent" stand. The formula is Luke 1:19's: ἐγώ εἰμι Γαβριήλ… καὶ ἀπεστάλην.
 5. **No direction from a shared word.** A relation noted between this text and Revelation, Hebrews or another book is a relation (Lee Sharks, 2026-12-09 12:12).
+6. **Fills (stage 2).** A fill is the reconstruction's own Greek, marked ⟦ ⟧. It is sized to the letters lost (a Coptic line holds about eighteen letters) and takes its course from what stands on either side. Its words are chosen by rule R. Letters that stand inside a filled stretch are used where the fill can account for them, and the notes name any it does not. No fill counts as evidence.
 
 ## 3. The runs
 
@@ -86,12 +91,12 @@ The gaps between runs, and the words lost inside a run, are left as "…". Filli
 [ⲙ\ⲛ̅ ϩⲉⲛⲁⲓ]ⲛ̣ⲓ̣ⲅⲙⲁ̣ [
 ```
 
-**Greek.** … … … … [ἐκ] τοῦ τέλους αὐτῶν … καὶ [ἀποκαλύψει]ᴿ [αὐτοῖς] τὴν ἀλήθειαν … … ἐν … [ἐν **πα]ροιμ[ίαις]** … … [πρῶ]τον ἐν **παραβολαῖς** [καὶ] **[αἰ]νίγμασιν** …
+**Greek.** … … … … ἄχρι τοῦ τέλους αὐτῶν … καὶ [ἀποκαλύψει]ᴿ [αὐτοῖς] τὴν ἀλήθειαν … … ἐν … [ἐν **πα]ροιμ[ίαις]** … … [πρῶ]τον ἐν **παραβολαῖς** [καὶ] **[αἰ]νίγμασιν** …
 
-**English.** … [from] their end … and he [will reveal to them] the truth … in … [in pro]verbs … [at] first in parables [and] riddles …
+**English.** … until their end … and he [will reveal to them] the truth … in … [in pro]verbs … [at] first in parables [and] riddles …
 
 - ϭⲱⲗⲡ ⲉⲃⲟⲗ is ἀποκαλύπτω by rule R: Ἀποκάλυψις Ἰησοῦ Χριστοῦ (Rev 1:1), the book's first word. So throughout.
-- ϩⲁⲏ, 'end', is τέλος: Rev 21:6; 22:13.
+- ϩⲁⲏ, 'end', is τέλος: Rev 21:6; 22:13. Corrected in v0.2: the lost letters before ⲉⲃⲟⲗ at l. 22 are two, [..ⲉⲃⲟ]ⲗ, and ϣⲁ ⲉⲃⲟⲗ is 'until'. So ἄχρι, by rule R Thyatira's ἄχρι τέλους (Rev 2:26), not v0.1's [ἐκ].
 - Parables and riddles: παραβολή and αἴνιγμα are the Coptic's own (ⲡⲁⲣⲁⲃⲟⲗ[ⲏ], ⲁⲓ]ⲛⲓⲅⲙⲁ); παροιμία is mostly restored (-ⲣⲟⲓⲙ- stands). The pair keeps 1 Cor 13:12's ἐν αἰνίγματι and John 16:25's ἐν παροιμίαις: the truth given first in figures.
 
 ### 3 · ll. 34–54
@@ -122,12 +127,12 @@ The gaps between runs, and the words lost inside a run, are left as "…". Filli
 [.]ⲉⲛⲉ.[
 ```
 
-**Greek.** … … [κηρύ]ξει αὐτούς. ὁ θάνατος ταραχθήσεται καὶ ὀργισθήσεταιᴿ, οὐ **μόνον** [αὐ]τὸς [μό]νος, **ἀλλὰ** καὶ οἱ συν[**κοσμοκρ]άτορες** αὐτοῦ, οἱ **ἄρχοντες** [καὶ αἱ] **ἀρχαὶ** καὶ αἱ **ἐξουσίαι**, αἱ θε[αὶ] αἱ θήλειαι καὶ οἱ θεοὶ οἱ ἄρσενες, [μετὰ] τῶν [**ἀρχ]αγγέλων**, καὶ … … πάντες … [οἱ **κοσ]μοκράτ[ο]ρες** … πάντες καὶ … πάντες καὶ … πάντες ἐροῦ[σιν … περὶ] αὐτοῦ, καὶ περὶ … καὶ … … … [τὸ **μυσ]τήριον** τὸ κεκρυμμ[ένον] …
+**Greek.** … … [κηρύ]ξει αὐτά. ὁ θάνατος ταραχθήσεται καὶ ὀργισθήσεταιᴿ, οὐ **μόνον** [αὐ]τὸς [μό]νος, **ἀλλὰ** καὶ οἱ συν[**κοσμοκρ]άτορες** αὐτοῦ, οἱ **ἄρχοντες** [καὶ αἱ] **ἀρχαὶ** καὶ αἱ **ἐξουσίαι**, αἱ θε[αὶ] αἱ θήλειαι καὶ οἱ θεοὶ οἱ ἄρσενες, [μετὰ] τῶν [**ἀρχ]αγγέλων**, καὶ … … πάντες … [οἱ **κοσ]μοκράτ[ο]ρες** … πάντες καὶ … πάντες καὶ … πάντες ἐροῦ[σιν … περὶ] αὐτοῦ, καὶ περὶ … καὶ … … … [τὸ **μυσ]τήριον** τὸ κεκρυμμ[ένον] …
 
 **English.** … [he will pro]claim them. Death will be troubled and will rage, not he alone, but his fellow world-rulers, the archons [and the] principalities and the authorities, the female [gods] and the male gods, [with] the archangels, and … all … [the] world-rulers … all and … all and … all will say … about him, and about … and … [the] mystery that is hidden …
 
 - ϭⲱⲛⲧ, 'be angry', is ὀργίζομαι by rule R: καὶ τὰ ἔθνη ὠργίσθησαν (Rev 11:18); the dragon ὠργίσθη (12:17).
-- ϣⲧⲟⲣⲧⲣ̄ is ταράσσω.
+- ϣⲧⲟⲣⲧⲣ̄ is ταράσσω. ⲙ̄ⲙⲟⲟⲩ, 'them', is αὐτά in v0.2: the things given first in parables (run 2; §5, A6).
 - κοσμοκράτωρ, ἄρχων, ἀρχή, ἐξουσία and ἀρχάγγελος are the Coptic's own words. The run of κοσμοκράτορες, ἀρχαί, ἐξουσίαι is Eph 6:12's: a relation.
 - τὸ μυστήριον τὸ κεκρυμμένον: Col 1:26 τὸ μυστήριον τὸ ἀποκεκρυμμένον; Rev 10:7 τὸ μυστήριον τοῦ θεοῦ.
 
@@ -155,8 +160,8 @@ The gaps between runs, and the words lost inside a run, are left as "…". Filli
 **English.** … from … the All … whom the [advocates] will bury quickly; [they will call] him 'the impious man, the lawless, [the unclean]'; and on the [third] day [he will rise from the] dead …
 
 - ϩⲛ̄ ⲟⲩⲁⲥⲁⲓ, 'quickly', is ἐν τάχει by rule R: ἃ δεῖ γενέσθαι ἐν τάχει (Rev 1:1; 22:6).
-- οἱ δικο[λόγοι]: the seat reads ⲉⲣⲉⲛ̄ⲇⲓⲕⲟ[ⲗⲟⲅⲟⲥ]; ⲇⲓⲕⲟ- stands. A δικολόγος is a pleader at law. Open: the letters fix δικο- and no more.
-- Tested: 'the third day'. The seat has ⲡⲙⲉϩ[ϣⲟⲙⲛ̄ⲧ] [ⲛ̄]ϩⲟⲟⲩ: the ordinal prefix ⲙⲉϩ- and 'day' stand; 'three' is restored, and so is 'he will rise', with only -ⲙⲟⲟⲩ[ⲧ] of 'the dead' left. The day-number is the editors'. The scene (a burial, a name of impiety, a day, the dead) stands on the letters.
+- οἱ δικο[λόγοι]: the seat reads ⲉⲣⲉⲛ̄ⲇⲓⲕⲟ[ⲗⲟⲅⲟⲥ]; ⲇⲓⲕⲟ- stands. A δικολόγος is a pleader at law. Decided in v0.2: kept (§4.1).
+- Tested: 'the third day'. The seat has ⲡⲙⲉϩ[ϣⲟⲙⲛ̄ⲧ] [ⲛ̄]ϩⲟⲟⲩ: the ordinal prefix ⲙⲉϩ- and 'day' stand; 'three' is restored, and so is 'he will rise', with only -ⲙⲟⲟⲩ[ⲧ] of 'the dead' left. The day-number is the editors'. The scene (a burial, a name of impiety, a day, the dead) stands on the letters. Decided in v0.2: kept (§4.2).
 
 ### 5 · ll. 69–82
 
@@ -262,7 +267,7 @@ The gaps between runs, and the words lost inside a run, are left as "…". Filli
 
 **Greek.** … [οἱ] γενησόμενοι ἐν τῷ ὀνόματι αὐτοῦ. [καὶ π]άλιν ἐροῦσιν περὶ αὐτοῦ ὅτι ἀγέννητός ἐστιν γεννηθείς, οὐκ ἐσθίει εἰ καὶ ἐσθίει, οὐ πίνει εἰ καὶ πίνει, ἀπερίτμητός ἐστιν περιτμηθείς, ἄσαρκός ἐστιν ἐν **σαρκὶ** γενόμενος, οὐκ ἦλθεν εἰς **πάθος** ἐλθὼν εἰς **πάθος**, οὐκ ἀνέστη ἐκ νεκρῶν ἀναστὰς ἐκ [νεκ]ρῶν.
 
-[λα]λήσουσιν [δὲ τὴν ἀλήθειαν] α[ἱ **φυλαὶ**] πᾶσαι [καὶ οἱ **λα]οὶ** πάντες, λαμβάνοντες ἐκ [σοῦ], σοῦ αὐτοῦ, ὦ [Μελχισέ]δ[εκ], ὁ ἅγιος, ὁ [**ἀρχιε]ρεύς**, τὴν **ἐλπίδα** τὴν τελείαν καὶ [τὰς] τ[ιμὰς] τῆς ζωῆς.
+[λα]λήσουσιν ⟦δὲ περὶ αὐτοῦ⟧ α[ἱ **φυλαὶ**] πᾶσαι [καὶ οἱ **λα]οὶ** πάντες, λαμβάνοντες ἐκ [σοῦ], σοῦ αὐτοῦ, ὦ [Μελχισέ]δ[εκ], ὁ ἅγιος, ὁ [**ἀρχιε]ρεύς**, τὴν **ἐλπίδα** τὴν τελείαν καὶ [τὰς] τ[ιμὰς] τῆς ζωῆς.
 
 ἐ[γώ εἰμι] ⟦Γαβρ⟧ιήλ, ὁ ἀποσταλεὶς … πρὸς τὴν **ἐκκλησίαν** τῶν [υἱ]ῶν Σήθ, οἳ ὑπεράνω εἰσὶ [χιλιάδων] χιλιάδων καὶ [μυριάδων] μυριάδων [τῶν] **αἰώνων** … … ἡ [**ο]ὐσία** τῶν **αἰώνων**, … Αβαβα … … θεῶν … … [**φ]ύσις** … [ἡ μήτηρ] τῶν **αἰώνων**, Βαρβηλώ· ὁ πρωτότοκος τῶν **αἰ[ώνων]**, Αἰθοψ, Δοξομέδων, Δομ…· … Ἰησοῦς **Χριστός**· οἱ **ἀρ[χι]στράτ[ηγο]ι** τῶν **φωστήρων**, αἱ [δυνάμεις], Ἁρμοζήλ, Ὡροιαήλ, Δαυ[ειθέ], Ἠληλ[ήθ]· καὶ ὁ ἄνθρωπος τοῦ φωτός, ὁ ἀθάνατος **αἰών**, Πιγεραδάμας· καὶ ὁ ἀγαθὸς θεὸς τῶν χρηστῶν **κόσμων**, Μιροχειροθέτου· διὰ **Ἰησοῦ** **Χριστοῦ**, τοῦ υἱοῦ τοῦ θεοῦ.
 
@@ -272,7 +277,7 @@ The gaps between runs, and the words lost inside a run, are left as "…". Filli
 
 **English.** … [those] who will come to be in his name. [And] again they will say of him that he is unbegotten, having been begotten; he does not eat, even though he eats; he does not drink, even though he drinks; he is uncircumcised, having been circumcised; he is without flesh, having come to be in flesh; he did not come to suffering, having come to suffering; he did not rise from the dead, having risen from the [dead].
 
-All the [tribes] and all the [peoples] will speak [the truth], receiving from [you], from you yourself, O [Melchi]zedek, holy one, [high] priest, the perfect hope and the [honours] of life.
+And all the [tribes] and all the [peoples] will speak ⟦of him⟧, receiving from [you], from you yourself, O [Melchi]zedek, holy one, [high] priest, the perfect hope and the [honours] of life.
 
 I [am] ⟦Gabr⟧iel, who was sent … to the assembly of the [children] of Seth, who are above [thousands] of thousands and [myriads] of myriads [of the] aeons … the [essence] of the aeons … Ababa … of gods … [nature] … [the mother] of the aeons, Barbelo; the first-born of the aeons, Aithops, Doxomedon, Dom…; … Jesus Christ; the [commanders-in-chief] of the luminaries, the [powers], Harmozel, Oroiael, Daveithe, Eleleth; and the man of light, the immortal aeon, Pigeradamas; and the good god of the beneficent worlds, Mirocheirothetou: through Jesus Christ, the Son of God.
 
@@ -284,7 +289,7 @@ Not only this: I have come to reveal to you the truth [that is within] the [brot
 - Its subject: the nearest legible subject is '[those] who will come to be in his name' (ⲉⲧⲛⲁϣⲱⲡⲉ ϩⲙ̄ ⲡⲉϥⲣⲁⲛ, l. 84), set before 'and again they will say'.
 - Its grammar: every pair is a negative present or perfect followed by a circumstantial perfect (ⲉⲁⲩϫⲡⲟϥ, ⲉⲁϥⲥⲃ̄ⲃⲏⲧϥ̄, ⲉⲁϥϣⲱⲡⲉ, ⲉⲁϥⲉⲓ, ⲉⲁϥⲧⲱⲱⲛ), or by ⲉϣϫⲉ, 'even if'. So the Greek gives participles and εἰ καί: both members are asserted of him.
 - Its verb: the flesh clause is ϣⲱⲡⲉ ϩⲛ̄ ⲥⲁⲣⲝ, 'come to be in flesh', γενόμενος ἐν σαρκί; not ⲉⲓ, the verb of 1 John 4:2's ἐληλυθότα. The Coptic has the verb of John 1:14, ὁ λόγος σὰρξ ἐγένετο.
-- Tested: '[but] … [the truth]' (l. 94). The seat has ⲥⲉⲛ]ⲁϣⲁϫⲉ [ⲇⲉ ⲛ̄ⲧⲙⲉ]: 'they will speak' stands; 'but' and 'the truth' are restored. The restoration makes the list a false report answered by the tribes. Open: the six letters lost also admit a phrase without that contrast, such as ⲛ̄ⲧⲟϥ or ⲛ̄ⲙⲙⲁϥ, 'they will speak with him'. The Greek keeps the received words in brackets and marks them open.
+- Tested: '[but] … [the truth]' (l. 94). The seat has ⲥⲉⲛ]ⲁϣⲁϫⲉ [ⲇⲉ ⲛ̄ⲧⲙⲉ]: 'they will speak' stands; 'but' and 'the truth' are restored. The restoration makes the list a false report answered by the tribes. Open: the six letters lost also admit a phrase without that contrast, such as ⲛ̄ⲧⲟϥ or ⲛ̄ⲙⲙⲁϥ, 'they will speak with him'. Decided in v0.2: the fill is ⲉⲣⲟϥ, 'of him', the text's own construction at l. 85 (§4.3).
 - Tested: 'the honours of life' (l. 100). The seat has ⲛ̄ⲧⲁ[ⲓⲟ]: ⲧⲁⲓⲟ is 'honour', τιμή, not 'gifts'. The working English of v0.1 is corrected.
 - The messenger: ⟦Γαβρ⟧ιήλ (rule 4). ⲛ̄ⲧⲁⲩⲧⲛ̄ⲛⲟⲟⲩⲧ, 'whom they sent', is ὁ ἀποσταλείς: Luke 1:19 καὶ ἀπεστάλην. Its character is priestly and Zadokite (Lee Sharks, 10:27): the angel of the priest Zechariah at the altar of incense (Luke 1:11–19); Daniel's Gabriel, of the anointed one and the seventy weeks (Dan 9:21–27); and a Melchizedek who is judge and redeemer in the heavens (11QMelchizedek).
 - χιλιάδες χιλιάδων καὶ μυριάδες μυριάδων: the Coptic order (ϣⲟ ⲛ̄ϣⲟ, then ⲧⲃⲁ ⲛ̄ⲧⲃⲁ) is Dan 7:10's. Rev 5:11 has the myriads first. The Greek follows the Coptic. It recurs in this run, of 'the race of the high priest'.
@@ -483,11 +488,11 @@ Not only this: I have come to reveal to you the truth [that is within] the [brot
 [ⲉⲃ]ⲟⲗ ⲛⲁⲕ: ⲁⲩⲱ \ⲛ̅ⲧⲉ[ⲩⲛⲟⲩ]
 ```
 
-**Greek.** οὗτοι οἱ δύο οἱ ἐκλελεγμένοι [ἐν] οὐδενὶ **καιρῷ**, οὐδὲ [ἐν] παντὶ **[τό]πῳ** ἐλεγχθήσονταιᴿ ὅταν γεννηθῶσιν, [ὑπὸ] ἐχθρῶν, ὑπὸ φίλων, [οὐδὲ ὑ]πὸ ἀλλοτρίων καὶ τῶν [ἰδί]ων αὐτῶν, ὑπὸ τῶν **ἀσε[βῶν]** καὶ τῶν **εὐσεβῶν**. … αἱ **φύσεις** πᾶσαι αἱ [**ἀν]τικείμεναι**, **εἴτε** [αἱ φανε]ραὶ καὶ αἱ [μὴ φανεραί], καὶ αἱ [οὖσαι] ἐν τοῖς οὐρανοῖς καὶ αἱ [ἐπὶ τῆς] γῆς [καὶ] αἱ ὑποκάτωᴿ [τῆς] γῆς· ποιήσουσιν **πόλ[εμον]**ᴿ … … πάντες … **γὰρ** **εἴτε** ἐν … … καὶ … … … … … … … … οὗτοι **δὲ** ἐν … [πάν]τες … … οὗτοι … [ἐν] πάσῃ πληγῇᴿ, νόσοι. οὗτοι **μὲν** ἐν ἑτέραις μορφαῖς κλεισθήσονται [καὶ] **κολασθήσονται**. [τούτους μὲ]ν ὁ **σωτὴρ** ἀρεῖ [αὐτούς], [καὶ] ὑπεράνω πάντων ἔσονται διὰ τοῦ στόματος καὶ τῶν λόγων [**μέν**] — διὰ **δὲ** τῶν … ἃ ποιήσουσιν αὐτοῖς. **[καταλύ]σει** τὸν θάνατον.
+**Greek.** οὗτοι οἱ δύο οἱ ἐκλελεγμένοι [ἐν] οὐδενὶ **καιρῷ**, οὐδὲ [ἐν] παντὶ **[τό]πῳ** ἐλεγχθήσονταιᴿ ὅταν γεννηθῶσιν, [ὑπὸ] ἐχθρῶν, ὑπὸ φίλων, [οὐδὲ ὑ]πὸ ἀλλοτρίων καὶ τῶν [ἰδί]ων αὐτῶν, ὑπὸ τῶν **ἀσε[βῶν]** καὶ τῶν **εὐσεβῶν**. … αἱ **φύσεις** πᾶσαι αἱ [**ἀν]τικείμεναι**, **εἴτε** [αἱ φανε]ραὶ καὶ αἱ [μὴ φανεραί], καὶ αἱ [οὖσαι] ἐν τοῖς οὐρανοῖς καὶ αἱ [ἐπὶ τῆς] γῆς [καὶ] αἱ ὑποκάτωᴿ [τῆς] γῆς· ποιήσουσιν **πόλ[εμον]**ᴿ … … πάντες … **γὰρ** **εἴτε** ἐν … … καὶ … … … … … … … … οὗτοι **δὲ** ἐν … [πάν]τες … … οὗτοι … [ἐν] πάσῃ πληγῇᴿ, νόσοι. οὗτοι **μὲν** ἐν ἑτέραις μορφαῖς κλεισθήσονται [καὶ] **κολασθήσονται**. [τούτους μὲ]ν ὁ **σωτὴρ** ἀρεῖ [αὐτούς], [καὶ] ὑπεράνω πάντων ἔσονται διὰ τοῦ στόματος καὶ τῶν λόγων [**μέν**], διὰ **δὲ** τῶν ⟦πράξεων⟧ ἃ ποιήσουσιν αὐτοῖς. **[καταλύ]σει** τὸν θάνατον.
 
 [ταῦτα μὲν] ἐνετείλαντο [ἀποκαλύψαι]ᴿ· ἀποκάλυψον αὐτὰ [ὡς ἐγώ]. [τὸ] **δὲ** κεκρυμμένον μηδενὶ ἀποκαλύψῃς, **εἰ μή[τι]** [ἀποκαλυ]φθῇ σοι.
 
-**English.** These two who have been chosen will at no time and in no place be reproved, whenever they are begotten: [not by] enemies, not by friends, nor by strangers and their [own] kin, not by the impious and the pious. … all the adverse natures, whether [the manifest] or [the hidden], and those [that are] in the heavens and those [on the] earth [and] those under [the] earth: they will make war … all … for whether in … these in … all … these … with every plague, sicknesses. These, in other forms, will be shut in and punished. [These] the Saviour will take away, and they will be over all, through the mouth and the words — and through the … which they will do for them. He will destroy Death.
+**English.** These two who have been chosen will at no time and in no place be reproved, whenever they are begotten: [not by] enemies, not by friends, nor by strangers and their [own] kin, not by the impious and the pious. … all the adverse natures, whether [the manifest] or [the hidden], and those [that are] in the heavens and those [on the] earth [and] those under [the] earth: they will make war … all … for whether in … these in … all … these … with every plague, sicknesses. These, in other forms, will be shut in and punished. [These] the Saviour will take away, and they will be over all, through the mouth and the words, and through the ⟦deeds⟧ which they will do for them. He will destroy Death.
 
 [These things they] commanded [to reveal]: reveal them [as I have]. But what is hidden, reveal to no one, unless it [is revealed] to you.
 
@@ -496,7 +501,7 @@ Not only this: I have come to reveal to you the truth [that is within] the [brot
 - ⲉⲓⲣⲉ ⲙ̄ⲡⲟⲗⲉⲙⲟⲥ is ποιεῖν πόλεμον by rule R: ποιήσει μετ’ αὐτῶν πόλεμον (Rev 11:7), against πολεμεῖν.
 - Tested: 'not by the mouth and the words' (l. 280). The seat has ⲛ̄ⲧⲁⲡⲣⲟ ⲙⲛ̄ ⲛ̄ϣⲁϫⲉ [ⲙⲉⲛ ⲁⲛ], then ⲉ]ⲃⲟⲗ ⲇⲉ ϩⲓⲧⲟⲟⲧⲟⲩ. 'Through the mouth and the words' stands, and so does the δέ of the next clause; the negation ⲁⲛ is restored.
 - Without the negation, the clause pairs μέν and δέ: 'through the mouth and the words, and through the things done for them'. That is the two witnesses again: πῦρ ἐκπορεύεται ἐκ τοῦ στόματος αὐτῶν (Rev 11:5).
-- The Greek sets [μέν] alone, the received negation recorded here and not printed. The letters admit both. The reading without ἀν keeps the text's own μέν… δέ.
+- Decided in v0.2: no negation, and the lost noun of l. 281–282 is πρᾶξις, 'deed' (§4.4).
 - ⲟⲧⲡⲟⲩ, 'shut them in', is κλείω: the abyss shut on the dragon (Rev 20:3). κολάζω, καταλύω, σωτήρ, καιρός, τόπος, ἀσεβής, εὐσεβής and ἀντικείμενος are the Coptic's own. ⲛⲁϥⲓⲧⲟⲩ, 'he will take them', is αἴρω.
 - The seal: εἰ μήτι is the Coptic's own (ⲉⲓⲙⲏ[ⲧⲓ]). 'As I have' is restored (ⲛ̄ⲧⲁϩⲉ).
 
@@ -613,7 +618,7 @@ Not only this: I have come to reveal to you the truth [that is within] the [brot
 
 **Greek.** καὶ εὐ[θέως] ἀνέστην ἐγὼ Μελ[χισέδεκ], καὶ **ἠρξάμην** … … [τὸν] θεόν … ἵνα χαρῶ … … ἐργαζόμενος … … ζῶν … [εἶπον] ὅτι … [καὶ] … … ἐπὶ … [καὶ] οὐ παύσομαι ἀπὸ [τοῦ νῦν εἰς τὸν αἰ]ῶνα, ὦ πάτερ τοῦ [παντός], ὅτι ἠλέησάς με, καὶ [ἀπέστειλας τὸν] **ἄγγελον** τοῦ φωτὸς … ἐκ τῶν **αἰώνων** σου … ἀποκαλύψαιᴿ … οὗτος ἐλθὼν ἀνέστησέ με ἐκ τῆς ἀγνοίας καὶ τῆς **καρπο**φορίας τοῦ θανάτου εἰς τὴν ζωήν.
 
-ἔχω **γὰρ** ὄνομα· ἐγὼ [Μελχ]ισέδεκ, ὁ ἱερεὺς τοῦ [θεοῦ] τοῦ ὑψίστου. [οἶδ]α ὅτι **ἀληθῶς** ἐγώ εἰμι [ἡ εἰκὼν] τοῦ **ἀρχιερέως** τοῦ ἀληθινοῦ [τοῦ θ]εοῦ τοῦ ὑψίστου, καὶ … … ὁ **κόσμος**. [**πρᾶγμ]α** **γὰρ** οὐ μικρόν ἐστιν [ὅτι] … ὁ θεὸς μετὰ … … … καὶ [οἱ **ἄγγ]ελοι** οἱ [ὄντες ἐπὶ τῆς] γῆς … … … … ἐστὶν ἡ σφαγὴᴿ … ὃν ὁ θάνατος **ἐπλάνησεν**. ἀποθανὼν ἔδησε τὰς **φύσεις** τὰς **πλανώσας**. ἔτι ἀνήνεγκενᴿ **προσφορὰς** … κτηνῶνᴿ … [ἔδ]ωκα αὐτὰ τῷ θανάτῳ [καὶ τοῖς **ἀγγέ]λοις** καὶ … [**δ]αίμο[σι]** … **προσφορὰς** ζώσας … ἀνήνεγκα σοὶ ἐμαυτὸν **προσφορὰν** μετὰ τῶν ἐμῶν, σοὶ αὐτῷ, πάτερ τοῦ παντός, καὶ οὓς φιλεῖςᴿ, τοὺς ἐξελθόντας ἐκ σοῦ, τοῦ ἁγίου [καὶ ζῶ]ντος. καὶ [κατὰ] τοὺς **νόμους** τοὺς [**τελείους**] ἐρῶ [τὸ] ὄνομά μου, λαμβάνων **βάπτισμα** [νῦν] καὶ εἰς τοὺς αἰῶνας ἐν τοῖς [ὀνόμασι τοῖς ζῶ]σι καὶ ἁγίοις, καὶ ἐν τοῖς [ὕδ]ασιν. **ἀμ[ήν]**.
+ἔχω **γὰρ** ὄνομα· ἐγὼ [Μελχ]ισέδεκ, ὁ ἱερεὺς τοῦ [θεοῦ] τοῦ ὑψίστου. [οἶδ]α ὅτι **ἀληθῶς** ἐγώ εἰμι [τὸ ὁμοίωμα]ᴿ τοῦ **ἀρχιερέως** τοῦ ἀληθινοῦ [τοῦ θ]εοῦ τοῦ ὑψίστου, καὶ … … ὁ **κόσμος**. [**πρᾶγμ]α** **γὰρ** οὐ μικρόν ἐστιν [ὅτι] … ὁ θεὸς μετὰ … … … καὶ [οἱ **ἄγγ]ελοι** οἱ [ὄντες ἐπὶ τῆς] γῆς … … … … ἐστὶν ἡ σφαγὴᴿ … ὃν ὁ θάνατος **ἐπλάνησεν**. ἀποθανὼν ἔδησε τὰς **φύσεις** τὰς **πλανώσας**. ἔτι ἀνήνεγκενᴿ **προσφορὰς** … κτηνῶνᴿ … [ἔδ]ωκα αὐτὰ τῷ θανάτῳ [καὶ τοῖς **ἀγγέ]λοις** καὶ … [**δ]αίμο[σι]** … **προσφορὰς** ζώσας … ἀνήνεγκα σοὶ ἐμαυτὸν **προσφορὰν** μετὰ τῶν ἐμῶν, σοὶ αὐτῷ, πάτερ τοῦ παντός, καὶ οὓς φιλεῖςᴿ, τοὺς ἐξελθόντας ἐκ σοῦ, τοῦ ἁγίου [καὶ ζῶ]ντος. καὶ [κατὰ] τοὺς **νόμους** τοὺς [**τελείους**] ἐρῶ [τὸ] ὄνομά μου, λαμβάνων **βάπτισμα** [νῦν] καὶ εἰς τοὺς αἰῶνας ἐν τοῖς [ὀνόμασι τοῖς ζῶ]σι καὶ ἁγίοις, καὶ ἐν τοῖς [ὕδ]ασιν. **ἀμ[ήν]**.
 
 ἅγιος εἶ, ἅγιος εἶ, ἅγιος εἶᴿ, ὦ πάτερ τοῦ [παντός], ὁ ὄντως ὤν, … οὐκ ὤν, Ἀβ[ὲλ Βαρ]ούχ, [εἰς τοὺς] αἰῶνας [τῶν αἰ]ώνων· [**ἀμ]ήν**.
 ἅγιος εἶ ×3, … εἰς τοὺς αἰῶνας τῶν αἰώνων· **ἀμήν**.
@@ -629,7 +634,7 @@ Not only this: I have come to reveal to you the truth [that is within] the [brot
 
 **English.** And at once I arose, I, Mel[chizedek], and I began … God … that I might rejoice … working … living … [I said] … and I will not cease, from [now] forever, O Father of the [All], because you have had mercy on me and [sent] the angel of light … from your aeons … to reveal … When he came, he raised me from ignorance and from the fruit-bearing of death, to life.
 
-For I have a name: I am Melchizedek, the priest of God Most High. I [know] that truly I am [the image of] the true high priest of God Most High, and … the world. For it is no small [thing] that … God with … and [the angels] that [are on the] earth … is the slaughter … whom death deceived. Dying, he bound the natures that deceive. Still he offered up offerings … cattle … I gave them to death [and the angels] and the … demons … living offerings … I have offered up to you myself as an offering, with those that are mine, to you yourself, Father of the All, and those whom you love, who came forth from you, the holy and [living]. And [according to] the [perfect] laws I will speak my name as I receive baptism [now] and forever among the [living] and holy [names], and in the waters. Amen.
+For I have a name: I am Melchizedek, the priest of God Most High. I [know] that truly I am [the likeness of] the true high priest of God Most High, and … the world. For it is no small [thing] that … God with … and [the angels] that [are on the] earth … is the slaughter … whom death deceived. Dying, he bound the natures that deceive. Still he offered up offerings … cattle … I gave them to death [and the angels] and the … demons … living offerings … I have offered up to you myself as an offering, with those that are mine, to you yourself, Father of the All, and those whom you love, who came forth from you, the holy and [living]. And [according to] the [perfect] laws I will speak my name as I receive baptism [now] and forever among the [living] and holy [names], and in the waters. Amen.
 
 Holy are you, holy are you, holy are you, O Father of the [All], who truly is, … who is not, Abel Baruch, [for ever] and ever. Amen.
 Holy ×3 … for ever and ever. Amen.
@@ -644,7 +649,7 @@ Holy ×3, [the good god] of the beneficent worlds, Mirocheirothetou, for ever an
 [Holy ×3], the commander-in-chief of the All, Jesus Christ, [for ever and ever]. Amen.
 
 - Tested: 'the image of the true high priest' (l. 314). The seat has ⲁⲛⲟⲕ ⲡⲉ [ⲡⲓⲛⲉ ⲙ̄]ⲡⲁⲣⲭⲓⲉⲣⲉⲩⲥ ⲙ̄ⲙⲉ; 'image' (ⲡⲓⲛⲉ) is restored entire. On the letters: 'truly I am […] the true high priest of God Most High'.
-- The bracket holds five or six letters. The restoration makes Melchizedek the image of another; without it, the line is Melchizedek's own claim to be the true high priest, the claim Heb 7:3 gives him (ἀφωμοιωμένος δὲ τῷ υἱῷ τοῦ θεοῦ, μένει ἱερεὺς εἰς τὸ διηνεκές). Open; the Greek keeps the received words in brackets. The working English of v0.1 gave 'image' as the text's, and is corrected.
+- The bracket holds five or six letters. The restoration makes Melchizedek the image of another; without it, the line is Melchizedek's own claim to be the true high priest, the claim Heb 7:3 gives him (ἀφωμοιωμένος δὲ τῷ υἱῷ τοῦ θεοῦ, μένει ἱερεὺς εἰς τὸ διηνεκές). The working English of v0.1 gave 'image' as the text's, and is corrected. Decided in v0.2: the Coptic restoration ⲡⲉⲓⲛⲉ is kept, and its Greek is ὁμοίωμα by rule R, not εἰκών (§4.5).
 - ⲡϣⲱⲧ, 'the slaughter', is σφαγή by rule R: the Lamb ἐσφαγμένον (Rev 5:6, 9, 12). The Coptic noun on ϣⲱⲧ, 'slay'.
 - ⲁϥⲙⲟⲣⲟⲩ, 'he bound them', is δέω: ἔδησεν αὐτὸν χίλια ἔτη (Rev 20:2). πλανάω is the Coptic's own (ⲣ̄ⲡⲗⲁⲛⲁ): ὁ πλανῶν τὴν οἰκουμένην ὅλην (Rev 12:9).
 - ⲕⲁⲣⲡⲟⲥ is the Coptic's own: 'the fruit-bearing of death' is Rom 7:5, εἰς τὸ καρποφορῆσαι τῷ θανάτῳ.
@@ -768,7 +773,7 @@ Holy ×3, [the good god] of the beneficent worlds, Mirocheirothetou, for ever an
 
 **Greek.** … [**πλα]νᾶ[ν]** … … ἐποίησεν? …
 
-μετὰ τῶν … αὐτοῦ, [ἡ] προσκύνησις μ[ετὰ] … **πίστις** μ[ετὰ] … αἱ προσευχαὶ αὐτοῦ· κα[ὶ] … … [τὰ] κτήνη? καὶ … τῶν αὐτοῦ … πρῶτον … … δὲ … … οὐκ ἐμερίμνησαν ὅτι [ἡ …]**σύνη** ἣν ποιεῖς ἐστιν ἐκ … … … [ἐν ταῖς **συ]μβουλίαις** … **Σατανᾶς** … … **θυσία** … αἱ διδαχαὶ αὐτοῦ … … … τοῦ **αἰῶνος** τούτου …
+μετὰ τῶν … αὐτοῦ, [ἡ] προσκύνησις μ[ετὰ] … **πίστις** μ[ετὰ] … αἱ προσευχαὶ αὐτοῦ· κα[ὶ] … … [τὰ] κτήνη? καὶ … τῶν αὐτοῦ … πρῶτον … … δὲ … … οὐκ ἐμερίμνησαν ὅτι ⟦ἡ δικαιο⟧**σύνη**ᴿ ἣν ποιεῖς ἐστιν ἐκ … … … [ἐν ταῖς **συ]μβουλίαις** … **Σατανᾶς** … … **θυσία** … αἱ διδαχαὶ αὐτοῦ … … … τοῦ **αἰῶνος** τούτου …
 
 … ὁ ὢν ἐν … [**πλα]νᾶ[ν]** …
 
@@ -780,7 +785,7 @@ Holy ×3, [the good god] of the beneficent worlds, Mirocheirothetou, for ever an
 
 **English.** … lead astray … he did …
 
-… with his … worship with … faith with … his prayers; and … [cattle?] and … his own … first … but … they did not care that the [-ness] which you perform is from … in the counsels … Satan … sacrifice … his teachings … this aeon …
+… with his … worship with … faith with … his prayers; and … [cattle?] and … his own … first … but … they did not care that the ⟦righteousness⟧ which you do is from … in the counsels … Satan … sacrifice … his teachings … this aeon …
 
 … who is in … lead astray …
 
@@ -790,8 +795,8 @@ Holy ×3, [the good god] of the beneficent worlds, Mirocheirothetou, for ever an
 
 … for from … that which is above [heaven] …
 
-- Tested: '[the priesthood] which you perform' (l. 447). Only -σύνη stands (ⲥⲩⲛ̣ⲏ̣, its letters dotted). The received restoration is ἱερωσύνη. δικαιοσύνη fits the letters and the verb as well: ποιεῖν δικαιοσύνην (Rev 22:11; 1 John 2:29; 3:7, 10). Open; the Greek prints only the ending.
-- Σατανᾶς, συμβουλία and θυσία are the Coptic's own: the synagogue and throne of Satan (Rev 2:9, 13; 3:9), Satan who deceives (12:9).
+- Tested: '[the priesthood] which you perform' (l. 447). Only -σύνη stands (ⲥⲩⲛ̣ⲏ̣, its letters dotted). The received restoration is ἱερωσύνη. δικαιοσύνη fits the letters and the verb as well: ποιεῖν δικαιοσύνην (Rev 22:11; 1 John 2:29; 3:7, 10). Decided in v0.2: δικαιοσύνη (§4.6).
+- Σατανᾶς, συμβουλία and θυσία are the Coptic's own: the synagogue and throne of Satan (Rev 2:9, 13; 3:9), Thyatira's deep things of Satan (2:24), Satan who deceives (12:9).
 - <ⲓⲅ> (l. 468) is a numeral, thirteen; what it numbers is lost.
 - ⲛⲟⲩϫⲉ ⲙ̄ⲙⲟϥ, 'to cast him', is βάλλω: ἐβλήθη εἰς τὴν γῆν (Rev 12:9); who is cast is lost.
 
@@ -870,48 +875,329 @@ Holy ×3, [the good god] of the beneficent worlds, Mirocheirothetou, for ever an
 - ⲁⲩϫⲁⲥⲧⲟⲩ, 'they were lifted up', is rendered ἀνέβησαν by rule R: the two witnesses ἀνέβησαν εἰς τὸν οὐρανὸν ἐν τῇ νεφέλῃ (Rev 11:12). The Coptic is passive in form. ἀνελήμφθησαν is the other rendering.
 - ⲉⲧⲏⲡ ⲉ-, 'who belong to', as at run 8.
 
-## 4. What this stage changes in the working text
+## 4. The six open restorations, decided
+
+Each was left open in stage 1 because the letters admit more than one reading. Each is decided here by one of three things, named in each case: the text's own usage, rule R, or the course of the passage that stage 2 fills around it. A decision is a choice for the reconstruction. It is not a finding about the manuscript.
+
+**4.1 The buriers, δικο[λόγοι] (l. 60–61). Kept.**
+- *The letters.* ⲇⲓⲕⲟ- stands, with its ⲇ and ⲟ dotted, and the six letters lost at the head of l. 61 fit -ⲗⲟⲅⲟⲥ.
+- *The other readings.* δικαστής fits the length, but only with ⲁ for the dotted ⲟ. δίκαιος (Luke 23:50 calls Joseph δίκαιος) needs ⲁ as well and is two letters short.
+- *The decision.* The ⲟ, and a plural of men at law who bury quickly. The burial in John 19:38–42 is by two council members, Joseph and Nicodemus, ἄρχων τῶν Ἰουδαίων (John 3:1); Mark 15:42–46 sets the haste before the sabbath. The δίκαιος of Luke 23:50 is recorded as the reading if the ⲟ is misread.
+
+**4.2 The third day (l. 64–65). Kept.**
+- *The letters.* The ordinal prefix ⲙⲉϩ- stands, with five letters lost before "day". ϣⲟⲙⲛ̄ⲧ (third) fits the space, and so do ϥⲧⲟⲟⲩ (fourth) and ϣⲙⲟⲩⲛ (eighth).
+- *Rule R.* Revelation's two witnesses rise "after three days and a half" (Rev 11:11), which is not an ordinal, so the rule does not decide.
+- *The decision.* The text's own clock: its passion runs on Mark's hours, and the "three" of the third hour stands on its letters at l. 484 (ϣⲟ[ⲙⲧⲉ]). Rev 11:11 is recorded as a relation: on Revelation's count, the rising falls on the fourth day.
+
+**4.3 The tribes' speech (l. 94). Replaced.**
+- *The letters.* "They will speak" stands, then seven letters lost: [ⲇⲉ ⲛ̄ⲧⲙⲉ], "but the truth", in the editors' restoration.
+- *The decision.* The fill is ⲇⲉ ⲉⲣⲟϥ, "and of him", six letters. It is the text's own construction nine lines above, ⲥⲉⲛⲁϫⲟⲟⲥ ⲉⲣⲟϥ ϫⲉ, "they will say of him that" (l. 85). Read so, the tribes and peoples speak of him as the list did, and the received "but… the truth" no longer recasts the list as a false report. Rule R: πᾶσαι αἱ φυλαί with ἐπ’ αὐτόν, of him (Rev 1:7).
+- *The Greek.* λαλήσουσιν ⟦δὲ περὶ αὐτοῦ⟧.
+
+**4.4 The mouth and the words (l. 280–282). Replaced.**
+- *The letters.*
+  - "Through the mouth and the words" stands, with five letters lost after it, [ⲙⲉⲛ ⲁⲛ], "on the one hand… not".
+  - l. 281 then has ⲉⲃⲟⲗ ⲇⲉ ϩⲓⲧⲟⲟⲧⲟⲩ ⲛ̄ⲛⲙ̄[, and l. 282 has [.].ⲥ ⲉⲧⲟⲩⲛⲁⲁⲁⲩ, "which they will do".
+- *The lost noun.* The ⲙ̄ shows a plural article assimilated before a labial, as at ⲛ̄ⲛⲙ̄ⲫⲩⲥⲓⲥ, l. 327. The noun begins with a labial and ends in -ⲥ, about six letters across the line-end. ⲡⲣⲁ|ⲝⲓⲥ fits: πράξεις, "deeds", the object of "which they will do".
+- *The decision.*
+  - *The negation.* The pair is word and deed, and the run already gives the two chosen Revelation's plague and war (Rev 11:6–7). Revelation gives its two witnesses both members, the mouth (fire from their mouth, 11:5) and the deeds (the sky shut, the waters turned, every plague, 11:6). So the reconstruction drops the negation.
+  - *The Greek.* διὰ τοῦ στόματος καὶ τῶν λόγων μέν, διὰ δὲ τῶν ⟦πράξεων⟧ ἃ ποιήσουσιν αὐτοῖς.
+  - *The space.* The two letters left over at l. 280 admit ⲟⲛ, "also".
+
+**4.5 "I am [the image of] the true high priest" (l. 313–314). The Coptic kept; its Greek changed.**
+- *The letters.*
+  - About six letters are lost at the head of l. 314, before ⲡⲁⲣⲭⲓⲉⲣⲉⲩⲥ, "the high priest".
+  - Something must stand there, and the editors' ⲡⲓⲛⲉ ⲙ̄, "the likeness of", fits.
+  - The text's own course has a relation at that place. Melchizedek is "from the race (γένος) of the high priest", who is above thousands of thousands of aeons (l. 127–130); the identity reading would need a word the space cannot hold.
+- *The decision.* The restoration ⲡⲉⲓⲛⲉ is kept, and its Greek is chosen by rule R.
+  - *Revelation's εἰκών.* It is only the beast's image (13:14–15; 14:9, 11; 15:2; 16:2; 19:20; 20:4), so Revelation does not use εἰκών for a holy likeness.
+  - *Revelation's likeness words.* It uses ὁμοίωμα (9:7) and ὅμοιος, the latter of the robed priestly figure among the lampstands, ὅμοιον υἱὸν ἀνθρώπου, ἐνδεδυμένον ποδήρη (1:13).
+  - *Hebrews.* Next in order, it has the likeness the other way round: the Son is priest κατὰ τὴν ὁμοιότητα Μελχισέδεκ (7:15), and Melchizedek is ἀφωμοιωμένος τῷ υἱῷ τοῦ θεοῦ (7:3).
+- *The Greek.* ἐγώ εἰμι [τὸ ὁμοίωμα]ᴿ τοῦ ἀρχιερέως τοῦ ἀληθινοῦ.
+- *The identity.* The identity reading is not lost to the text: in the passion (run 15) the one crucified speaks in the first person.
+
+**4.6 The -σύνη "which you do" (l. 447–449). Replaced.**
+- *The letters.* -ⲥⲩⲛⲏ stands, with six or seven letters lost before it, then ⲉⲧⲕ̄ⲉⲓⲣⲉ ⲙ̄ⲙⲟⲥ ⲉⲧⲉ ⲟⲩⲉⲃⲟⲗ ϩⲙ̄, "which you do, which is from…". The space takes the editors' ⲑⲓⲉⲣⲱ- (priesthood) or ⲧⲇⲓⲕⲁⲓⲟ- (righteousness).
+- *Rule R.* Revelation has δικαιοσύνη, with ποιεῖν: ὁ δίκαιος δικαιοσύνην ποιησάτω ἔτι (22:11; also 19:11). It has neither ἱερωσύνη nor ἐλεημοσύνη.
+- *The course.* The stage-2 reading of the run (§5, C6–C8) finds Abel's offering on its letters: offerings, worship, faith, prayers, cattle, "those that are his", "first", then "Satan" and "sacrifice". So the sentence stands where 1 John 3 stands:
+  - ὁ ποιῶν τὴν δικαιοσύνην δίκαιός ἐστιν (3:7);
+  - πᾶς ὁ μὴ ποιῶν δικαιοσύνην οὐκ ἔστιν ἐκ τοῦ θεοῦ (3:10);
+  - Cain ἐκ τοῦ πονηροῦ ἦν καὶ ἔσφαξεν τὸν ἀδελφὸν αὐτοῦ… ὅτι τὰ ἔργα αὐτοῦ πονηρὰ ἦν, τὰ δὲ τοῦ ἀδελφοῦ αὐτοῦ δίκαια (3:12).
+
+  The text's "which you do, which is from [God]" is 1 John 3:10's ποιεῖν δικαιοσύνην with ἐκ τοῦ θεοῦ.
+- *The Greek.* ⟦ἡ δικαιο⟧σύνηᴿ ἣν ποιεῖς ἐστιν ἐκ ⟦τοῦ θεοῦ⟧.
+
+## 5. The short gaps filled: three stretches joined
+
+The twenty short gaps fall in three stretches of the codex:
+- **A**, seat ll. 5–67: the opening, runs 1–4; eight gaps.
+- **B**, seat ll. 170–219: the archons' Adam and the children of Seth, runs 7–9; six gaps.
+- **C**, seat ll. 376–468: the end of the litany, the second visitation and Abel, runs 12–14; six gaps.
+
+Each stretch is printed below as one passage, with the short gaps and the broken lines that bound them filled.
+
+**How to read it.**
+- *Marks.* ⟦ ⟧ marks a fill and ᴿ a choice by rule R. A small raised number gives the seat lines a fill stands in. The other marks of §3 (bold, the editors' brackets) are dropped here for reading; §3 keeps them.
+- *What is left.* "…" is what stage 2 leaves: letters too few to fill from either side, and the stretch's outer edges, which border the long losses of stage 3.
+- *The notes.* They give, for each fill, what stands on the letters and what the fill rests on.
+
+### A · seat ll. 5–67 · runs 1–4 · gaps at ll. 8, 17, 26, 30, 33, 42, 51, 55
+
+**Greek.**
+
+⟨Μελχισέδεκ⟩.
+
+Ἰησοῦς Χριστός, ὁ υἱὸς τοῦ θεοῦ, ⟦ὁ ἐρχόμενος⟧⁷ ἐκ ⟦τοῦ ὕψους, ἀπέστειλέν μεᴿ ἐκ τοῦ τόπου⟧⁷⁻⁹ τῶν αἰώνων, ἵνα εἴπω περὶ πάντων τῶν αἰώνων, καὶ ἐφ’ ἑκάστῳ τῶν αἰώνων ἵνα εἴπω τὴν φύσιν τοῦ αἰῶνος, τίς ἐστιν· καὶ τὴν φιλίαν καὶ τὴν χρηστότητα περιβαλοῦμαιᴿ ὡς χιτῶνα, ὦ ἀδελφέ. ⟦σύνδουλός σού εἰμι καὶ τῶν ἀδελφῶν σου. ἄκουε οὖν ἃ εἰσὶν καὶ ἃ μέλλει γενέσθαι, ἑκάστου τὴν φύσιν καὶ τὸν καιρόν, ἀφ’ οὗ ἔκτισενᴿ αὐτοὺς⟧¹⁵⁻²¹ ἄχριᴿ τοῦ τέλους αὐτῶν· ⟦ἔρχεται γὰρ πρὸς αὐτούς⟧²²⁻²³, καὶ ἀποκαλύψειᴿ αὐτοῖς τὴν ἀλήθειαν. ⟦νῦν μὲν λαλεῖ αὐτοῖς τὸν λόγον καθὼς δύνανται ἀκούειν⟧²⁴⁻²⁷, ἐν ⟦ἀποκρύφῳ καὶ ἐν⟧²⁷⁻²⁸ παροιμίαις· ⟦χωρὶς γὰρ παραβολῆς οὐ λαλεῖ αὐτοῖς. οὕτως λαλήσει⟧²⁸⁻³¹ πρῶτον ἐν παραβολαῖς καὶ αἰνίγμασιν, ⟦ἕως ἔλθῃ ἡ ὥραᴿ ὅτε οὐκέτι ἐν παροιμίαις, ἀλλ’ ἐν παρρησίᾳ⟧³²⁻³⁴ κηρύξει αὐτά.
+
+ὁ θάνατος ταραχθήσεται καὶ ὀργισθήσεταιᴿ, οὐ μόνον αὐτὸς μόνος, ἀλλὰ καὶ οἱ συγκοσμοκράτορες αὐτοῦ, οἱ ἄρχοντες καὶ αἱ ἀρχαὶ καὶ αἱ ἐξουσίαι, αἱ θεαὶ αἱ θήλειαι καὶ οἱ θεοὶ οἱ ἄρσενες, μετὰ τῶν ἀρχαγγέλων, καὶ ⟦ὁ ᾅδης ὁ ἀκολουθῶν μετ’ αὐτοῦᴿ, καὶ ὁ ἄγγελος τῆς ἀβύσσου, καὶ αἱ δυνάμεις⟧⁴¹⁻⁴⁴ πᾶσαι, ⟦καὶ⟧ οἱ κοσμοκράτορες ⟦πάντες⟧, καὶ ⟦οἱ θεοὶ⟧ πάντες, καὶ ⟦οἱ ἄγγελοι⟧ πάντες· πάντες ἐροῦσιν ⟦ἐν φόβῳ⟧⁴⁸ περὶ αὐτοῦ, καὶ περὶ ⟦τοῦ σταυροῦ αὐτοῦ⟧ καὶ ⟦τῆς ὥρας αὐτοῦ καὶ τῆς δόξης αὐτοῦ⟧⁴⁹⁻⁵¹. καὶ ⟦οὐ γνώσονται⟧ᴿ⁵² τὸ μυστήριον τὸ κεκρυμμένον· ⟦εἰ γὰρ ἔγνωσαν⟧⁵⁴, ⟦οὐκ ἂν τὸν κύριον τῆς δόξης ἐσταύρωσαν. ἔσται δὲ αὐτοῖς λίθος προσκόμματος καὶ σκάνδα⟧⁵⁵⁻⁵⁸λον ἐκ ⟦τοῦ πατρὸς⟧⁵⁸⁻⁵⁹ τοῦ παντός. ⟦σταυρώσουσιν⟧ᴿ⁵⁹ τοῦτον, ὃν οἱ δικολόγοι θάψουσιν ἐν τάχειᴿ· καλέσουσιν αὐτὸν «τὸν ἄνθρωπον τὸν ἀσεβῆ, τὸν παράνομον, τὸν ἀκάθαρτον»· καὶ τῇ τρίτῃ ἡμέρᾳ ἀναστήσεται ἐκ νεκρῶν …
+
+**English.**
+
+⟨Melchizedek⟩.
+
+Jesus Christ, the Son of God, ⟦who is coming⟧ from ⟦on high, has sent me from the place⟧ of the aeons, that I may tell of all the aeons, and of each one of the aeons, that I may tell the nature of the aeon, what it is; and I will put on friendship and goodness as a tunic, O brother. ⟦I am a fellow servant with you and with your brothers. Hear, then, the things that are and the things that are to come: the nature and the time of each, from when he created them⟧ until their end. ⟦For he is coming to them⟧, and he will reveal to them the truth. ⟦Now he speaks the word to them as they are able to hear⟧, in ⟦secret and in⟧ proverbs; ⟦for without a parable he does not speak to them. So he will speak⟧ first in parables and riddles, ⟦until the hour comes when, no longer in proverbs but openly,⟧ he will proclaim them.
+
+Death will be troubled and will rage, not he alone, but his fellow world-rulers, the archons and the principalities and the authorities, the female gods and the male gods, with the archangels, and ⟦Hades who follows with him, and the angel of the abyss, and the powers⟧ all, ⟦and⟧ the world-rulers ⟦all⟧, and ⟦the gods⟧ all, and ⟦the angels⟧ all: all will speak ⟦in fear⟧ about him, and about ⟦his cross⟧ and ⟦his hour and his glory⟧. And ⟦they will not know⟧ the mystery that is hidden; ⟦for if they had known it, they would not have crucified the Lord of glory. He will be to them a stone of stumbling and a scanda⟧l from ⟦the Father of⟧ the All. ⟦They will crucify⟧ this one, whom the advocates will bury quickly; they will call him 'the impious man, the lawless, the unclean'; and on the third day he will rise from the dead …
+
+**The fills.**
+
+- **A1 · ll. 7–9 (gap 8, one line).**
+  - *On the letters.* ⲉⲃⲟⲗ ϩ[ⲛ̄] (l. 7), then ⲧⲉ and ⲛⲁⲓⲱⲛ (l. 9), and the first person ⲉⲓⲛⲁϫⲱ, 'that I may tell' (l. 9, 11).
+  - *The coming one.* Six letters are lost between 'God' and ⲉⲃⲟⲗ; ⲉⲧⲛⲏⲩ, 'who is coming', takes five. Rule R: ὁ ἐρχόμενος (Rev 1:4, 8; 4:8).
+  - *The sending.* The one who tells is the one sent. Rule R: ἀποστέλλω, from Rev 1:1, where the revelation of Jesus Christ is made known ἀποστείλας διὰ τοῦ ἀγγέλου αὐτοῦ; and 22:16, Ἐγὼ Ἰησοῦς ἔπεμψα τὸν ἄγγελόν μου. It is also the text's own 'Gabriel, who was sent' (l. 101).
+  - *ἐξ ὕψους.* This is Luke 1:78, in Zechariah's song: Zechariah was Gabriel's priest. The text's 'as he visited' at l. 122 is that song's ἐπεσκέψατο (Luke 1:68, 78), a relation.
+- **A2 · ll. 15–21 (gap 17, two lines; ll. 16, 18–21 broken).**
+  - *On the letters.* 'O brother', then ⲙⲉ, ⲱ ⲛ̄, ⲙⲛ̄ and ϫ[..]ⲁϥ.
+  - *The address.* The angel naming himself to the brother is Revelation's: σύνδουλός σού εἰμι καὶ τῶν ἀδελφῶν σου (Rev 19:10; 22:9). 'The things that are and are to come' is Rev 1:19. Read so, the 'brother' of l. 15 is Melchizedek, addressed by the one sent. The text's angels call themselves brothers (l. 232, 517).
+  - *ϫ[..]ⲁϥ.* This is taken as ϫⲓⲛ ⲛ̄ⲧⲁϥ-, 'since he…': ἀφ’ οὗ ἔκτισεν, rule R κτίζω (Rev 4:11; 10:6). The beginning and the end of the aeons answer Rev 22:13, ἡ ἀρχὴ καὶ τὸ τέλος, and Laodicea's ἡ ἀρχὴ τῆς κτίσεως (3:14).
+- **A3 · l. 22.**
+  - *Correction.* [..ⲉⲃⲟ]ⲗ leaves two letters before ⲉⲃⲟⲗ: ϣⲁ ⲉⲃⲟⲗ, 'until'. So v0.1's [ἐκ] becomes ἄχρι, by rule R Thyatira's ἄχρι τέλους (Rev 2:26).
+  - *ll. 22–23.* 'He is coming to them' fills the broken words before 'and he will reveal'; ἔρχεται as Rev 1:7; 22:20.
+- **A4 · ll. 24–31 (gaps 26 and 30, one line and about two; ll. 24–25, 27, 29 broken).**
+  - *On the letters.* 'The truth'; ⲙⲟ (l. 24); ϩⲛ̄ ⲁ… (l. 27); [ⲡⲁ]ⲣⲟⲓⲙ[ⲓⲁ] (l. 28); ⲛ̄ϣⲟⲣⲡ ϩⲛ̄ ϩⲉⲛⲡⲁⲣⲁⲃⲟⲗⲏ (l. 31).
+  - *The course.* Mark 4:33–34: καθὼς ἠδύναντο ἀκούειν· χωρὶς δὲ παραβολῆς οὐκ ἐλάλει αὐτοῖς, κατ’ ἰδίαν δὲ τοῖς ἰδίοις μαθηταῖς ἐπέλυεν πάντα.
+  - *ϩⲛ̄ ⲁ-.* This is taken as ἀπόκρυφον, in the same chapter (Mark 4:22).
+  - *The disciples.* Mark's private disciples stand in the text eight lines on: 'the holy disciples… he will reveal to them the word' (ll. 71–74, run 5).
+  - *Not used.* ⲙⲟ (l. 24).
+- **A5 · ll. 32–34 (gap 33, one line).**
+  - *On the letters.* 'First in parables and riddles'; then l. 34, [……] ⲛ̣ⲣ[…ⲧ]ⲁϣ[ⲉ]|ⲟⲉⲓϣ ⲙ̄ⲙⲟⲟⲩ, 'proclaim them'.
+  - *The course.* John 16:25: ἔρχεται ὥρα ὅτε οὐκέτι ἐν παροιμίαις λαλήσω ὑμῖν, ἀλλὰ παρρησίᾳ… ἀπαγγελῶ.
+  - *The fit.* The spaces at l. 34 take ϩⲛ̄ⲟⲩⲡⲁ | ⲣ̣ⲣ | ⲏⲥⲓⲁ ϥⲛⲁ | ⲧⲁϣⲉⲟⲉⲓϣ: six letters, two, seven, then the verb. It needs two things: the dotted ⲛ̣ must be read ⲣ, and the word must run across the editors' word-break. On that reading παρρησία is a Greek word of the Coptic's own, recovered as a fill.
+  - *ὥρα.* Rule R: ἦλθεν ἡ ὥρα (Rev 14:7, 15).
+- **A6 · l. 34, 'them'.** ⲙ̄ⲙⲟⲟⲩ is αὐτά: the things given first in parables (v0.1 had αὐτούς).
+- **A7 · ll. 41–48 (gap 42, three lines).**
+  - *On the letters.* 'And the …' (l. 41); .ⲁⲩ (l. 43); 'world-rulers' (l. 45); ⲁⲩⲱ ⲛ̄, 'and the', twice (l. 46, 47); ⲧⲏⲣⲟⲩ, 'all', at the head of four lines (l. 44, 46–48). The list goes: the X all, and the Y all.
+  - *Death's company.* By rule R it is Hades, ὁ ᾅδης ἠκολούθει μετ’ αὐτοῦ (Rev 6:8), with the angel of the abyss (9:11).
+  - *The list.* Its classes are the text's own (powers, world-rulers, gods, angels). Its form, the powers each 'all' and then their speaking, is Rev 6:15–16.
+- **A8 · ll. 48–51 (gap 51, two lines).**
+  - *The speaking.* 'They will say […] about him; and about [..] and [..]' (ll. 48–50). The four letters lost after 'say' are filled ἐν φόβῳ: the kings who stand afar διὰ τὸν φόβον… λέγοντες (Rev 18:10, 15).
+  - *The rest.* 'His cross', 'his hour' and 'his glory' are fills.
+- **A9 · l. 52.** The eight letters lost in ⲥⲉⲛⲁⲉ[…ⲙⲩⲥ]ⲧⲏⲣⲓⲟⲛ fit ⲓⲙⲉ ⲁⲛ ⲉⲡ-: ⲥⲉⲛⲁⲉⲓⲙⲉ ⲁⲛ, 'they will not know'. Rule R γινώσκω, from Thyatira: οἵτινες οὐκ ἔγνωσαν τὰ βαθέα τοῦ Σατανᾶ (Rev 2:24).
+- **A10 · ll. 53–58 (gap 55, about two lines; ll. 54, 56–58 broken).**
+  - *On the letters.* At l. 54, [.]ⲉⲛⲉ.[: ⲉⲛⲉ is the Coptic particle of the unreal condition, 'if they had…'.
+  - *The sequence.* It follows 'the mystery that is hidden' and the archons. That is 1 Cor 2:7–8 in its order: λαλοῦμεν θεοῦ σοφίαν ἐν μυστηρίῳ, τὴν ἀποκεκρυμμένην… ἣν οὐδεὶς τῶν ἀρχόντων τοῦ αἰῶνος τούτου ἔγνωκεν· εἰ γὰρ ἔγνωσαν, οὐκ ἂν τὸν κύριον τῆς δόξης ἐσταύρωσαν. The fill gives 1 Cor 2:8's clause.
+  - *The text's own.* 'The adverse spirits do not know him' (l. 131–132).
+  - *-ⲗⲟⲛ (l. 58).* Before ⲉⲃⲟⲗ ϩⲛ̄, -ⲗⲟⲛ is taken as σκάνδαλον: 1 Cor 1:23, four verses before; 1 Pet 2:8, λίθος προσκόμματος καὶ πέτρα σκανδάλου; Rev 2:14, βαλεῖν σκάνδαλον.
+  - *'The Father of the All'.* The text's own title (ll. 145, 173, 301, 337), for the six letters lost before ⲡⲧⲏⲣϥ̄ (l. 59).
+- **A11 · l. 59.** ⲥ[ⲉ]ⲛⲁ[…]ⲡⲁⲓ, 'they will … this one': the eight letters fit ⲣ̄ⲥⲧⲁⲩⲣⲟⲩ ⲙ̄-, 'crucify'. Rule R σταυρόω, ὅπου καὶ ὁ κύριος αὐτῶν ἐσταυρώθη (Rev 11:8), Revelation's only crucifixion. The sequence then reads crucify, bury, name, third day.
+
+### B · seat ll. 170–219 · runs 7–9 · gaps at ll. 181, 185, 189, 206, 210, 212
+
+**Greek.**
+
+… προσεύχεσθε ὑπὲρ τῶν γεννημάτων τῶν ἀρχόντων καὶ πάντων τῶν ἀγγέλων, καὶ τοῦ σπέρματος τοῦ ῥεύσαντος ἐκ τοῦ πατρὸς τοῦ παντός· ⟦ἐξ αὐτοῦ γὰρ ἐγένετο⟧¹⁷³⁻¹⁷⁴ τὸ πᾶν ἐκ ⟦τοῦ σπέρματος⟧. ἐγέννησαν θεοὺς καὶ ἀγγέλους καὶ ἀνθρώπους … ἐκ τοῦ σπέρματος τῆς φύσεως πάντας, τοὺς ἐν τοῖς οὐρανοῖς καὶ τοὺς ἐπὶ τῆς γῆς καὶ τοὺς ὑποκάτωᴿ τῆς γῆς. ⟦ἔλαβον δὲ οἱ ἄρχοντες ἐκ τοῦ σπέρματος καὶ ἐποίησαν ἑαυτοῖς εἰκόναᴿ, καὶ ὁ⟧¹⁸¹⁻¹⁸⁵ θε⟦ὸς τοῦ αἰῶνος τούτου ἔδωκεν πνεῦμα τῇ εἰκόνι⟧ᴿ¹⁸⁶⁻¹⁸⁹ … ⟦καὶ ἐδίωξανᴿ⟧ τὴν φύσιν τῶν θηλειῶν ⟦καὶ τὸ σπέρμα αὐτῆς⟧¹⁹⁰⁻¹⁹¹ ἐν τοῖς ἐν ⟦σαρκί⟧¹⁹²· ἔδησαν αὐτοὺς ἐν ⟦χιτῶσι δερματίνοις⟧¹⁹³.
+
+οὗτος δὲ Ἀδὰμ οὐκ ἔστιν ὁ ἀληθινός, οὐδὲ Εὕα ἡ ἀληθινή· ὅτε γὰρ ἔφαγον ἐκ τοῦ ξύλουᴿ τῆς γνώσεως, κατεπάτησαν τὰ χερουβὶμ καὶ τὰ σεραφὶμ καὶ τὴν φλογίνην ῥομφαίαν. ⟦κατέκριναν⟧¹⁹⁹ ⟦τὸν⟧ Ἀδὰμ ⟦καὶ τὴν Εὕαν⟧ οἱ κοσμοκράτορες ⟦εἰς⟧ θάνατον ⟦καὶ ἐξέβαλον αὐτοὺςᴿ⟧ ἔξω¹⁹⁹⁻²⁰²· μετὰ τὸ γεννῆσαι ⟦αὐτοὺς τὸν Κάϊν⟧²⁰³, ⟦ἐγέννησαν⟧ τὰ γεννήματα τῶν ἀρχόντων καὶ τὰ κοσμικὰ αὐτῶν, ἃ ἀνήκει ⟦τῷ θανάτῳ. καὶ Κάϊν ἐκ τοῦ πονηροῦ ἦν καὶ ἔσφαξενᴿ τὸν ἀδελφὸν αὐτοῦ, ὅτι τὰ ἔργα αὐτοῦ πονηρὰ ἦν, τὰ δὲ τοῦ ἀδελφοῦ αὐτοῦ δίκαια⟧²⁰⁵⁻²⁰⁷. ἀλλὰ ⟦οἱ υἱοὶ Σήθ⟧²⁰⁸, ὄντες ⟦ἀθάνατοι, σπέρμα ἕτερον ὃ ἐξανέστησεν ὁ θεὸς ἀντὶ Ἅβελ, ὃν ἀπέκτεινεν Κάϊν, οὐκ ἐκ τῶν ἀρχόντων γεννηθέντες ἀλλ’ ἐκ τοῦ πατρὸς τοῦ παντός· οὗτοί εἰσιν οἱ υἱοὶ τοῦ⟧²⁰⁸⁻²¹³ φωτός, καὶ αἱ θήλειαι καὶ οἱ ἄρρενες, οἱ ὄντες μετ’ ⟦αὐτοῦ⟧²¹⁵, κεκρυμμένοιᴿ ἀπὸ πάσης φύσεως· καὶ ἀποτάξονται τοῖς ἄρχουσιν οἱ λαμβάνοντες παρ’ αὐτοῦ τὰ ⟦ἱμάτια τὰ λευκά⟧ᴿ²¹⁸· ἄξιοι γάρ εἰσιν …
+
+**English.**
+
+… pray for the offspring of the archons and all the angels, and for the seed that flowed from the Father of the All; ⟦for from it came to be⟧ the All, from ⟦the seed⟧. They begot gods and angels and human beings … from the seed of nature, all of them: those in the heavens and those on the earth and those under the earth. ⟦But the archons took of the seed and made an image for themselves, and the⟧ god ⟦of this aeon gave breath to the image⟧ … ⟦and they pursued⟧ the nature of the females ⟦and her seed⟧ in those who are in ⟦the flesh⟧; they bound them in ⟦tunics of skin⟧.
+
+But this Adam is not the true one, nor is Eve the true one; for when they ate of the tree of knowledge, they trampled the cherubim and the seraphim and the sword of fire. The world-rulers ⟦condemned⟧ Adam ⟦and Eve⟧ ⟦to⟧ death ⟦and cast them⟧ out. After ⟦they⟧ had begotten ⟦Cain⟧, ⟦they begot⟧ the offspring of the archons and their worldly things, which belong to ⟦death. And Cain was of the evil one and slaughtered his brother, because his works were evil and his brother's righteous⟧. But ⟦the children of Seth⟧, being ⟦immortal, another seed which God raised up in place of Abel, whom Cain killed, not begotten of the archons but of the Father of the All — these are the children of the⟧ light, and the females and the males who are with ⟦him⟧, hidden from every nature; and those who receive from him ⟦the white garments⟧ will renounce the archons; for they are worthy …
+
+**The fills.**
+
+- **B1 · ll. 173–174.** After 'the Father of the All', l. 173 keeps ⲧ[ and l. 174 [.]ⲁ ⲧⲏⲣϥ̄ ⲉⲃⲟⲗ ϩⲛ̄, 'the All from'. The fill says the All came to be from the seed. The seed is the run's own subject (ll. 172, 177).
+- **B2 · ll. 181–193 (gaps 181, 185, 189: five, one and one lines).**
+  - *On the letters.* ll. 182–184 and 186–188 keep one to three letters each. Then: ⲡⲛⲟ (l. 186); ⲉϩⲣⲁⲓ (l. 187); 'the nature of the females' (l. 191); 'in those who are in ⲧ…' (l. 192); 'they bound them in ϩ…' (l. 193).
+  - *The image given breath.* The archons make an image, and a god gives it breath. Rule R: ποιῆσαι εἰκόνα τῷ θηρίῳ… καὶ ἐδόθη αὐτῷ δοῦναι πνεῦμα τῇ εἰκόνι (Rev 13:14–15). Revelation's only εἰκών is the beast's, and it is the image given breath (§4.5).
+  - *The god.* 'The god of this aeon' (2 Cor 4:4) is taken for ⲡⲛⲟ[ⲩⲧⲉ], l. 186, with ⲉϩⲣⲁⲓ (l. 187) as the giving of breath.
+  - *The pursuit.* The female nature and her seed are pursued: rule R ἐδίωξεν τὴν γυναῖκα (Rev 12:13), τῶν λοιπῶν τοῦ σπέρματος αὐτῆς (12:17). The seed is the text's own (ll. 172, 177).
+  - *'In the flesh'.* ⲧ stands; ⲧⲥⲁⲣⲝ is the text's own phrase, ⲉϥϩⲛ̄ ⲧⲥⲁⲣⲝ (l. 515).
+  - *'Tunics of skin'.* ϩ stands; ϩⲉⲛϣⲧⲏⲛ is Gen 3:21's χιτῶνας δερματίνους. ϣⲧⲏⲛ is the text's own word for the tunic of friendship that the speaker puts on (l. 15, run 1).
+  - *Not used.* ⲛⲧ, ⲁⲛ, ⲛ (ll. 182–184) and ⲱ (l. 188).
+- **B3 · ll. 199–203.**
+  - *The verb.* 'They ⲕⲁ…' (l. 199) is taken as ⲣ̄ⲕⲁⲧⲁⲕⲣⲓⲛⲉ, 'condemn'.
+  - *Death and the casting out.* ⲙⲟⲩ ⲉⲃⲟⲗ (l. 202) is death, and 'out': the sentence of Gen 2:17 (θανάτῳ ἀποθανεῖσθε) and the casting out of Gen 3:23–24, with rule R ἐκβάλλω (Rev 11:2).
+  - *Cain.* 'After they had begotten' (l. 203) is filled with Cain, as the offspring of the archons. l. 204 has the same phrase, ⲡϫⲡⲟ ⲛ̄ⲛ̄ⲁⲣⲭⲱⲛ, as the prayer at l. 170.
+- **B4 · ll. 205–208 (gap 206, five lines).**
+  - *Cain.* 'Which belong to [death]', then Cain: 1 John 3:12, Κάϊν ἐκ τοῦ πονηροῦ ἦν καὶ ἔσφαξεν τὸν ἀδελφὸν αὐτοῦ… ὅτι τὰ ἔργα αὐτοῦ πονηρὰ ἦν, τὰ δὲ τοῦ ἀδελφοῦ αὐτοῦ δίκαια. Rule R σφάζω (Rev 5:6, 9; 6:9).
+  - *The turn.* ἀλλά stands, split across ll. 207–208 (ⲁⲗ-|ⲗⲁ), and ⲉⲩⲟ, 'being', ends l. 208. The fifteen letters between fit ⲛ̄ϣⲏⲣⲉ ⲛ̄ⲥⲏⲑ, 'the children of Seth': the text's own 'assembly of the children of Seth' (ll. 102–103).
+  - *'Immortal'.* ⲁⲧⲙⲟⲩ, the text's own word (l. 117, 220).
+- **B5 · ll. 209–213 (gaps 210 and 212, one and three lines; l. 211 keeps ⲛ).**
+  - *Another seed.* The children of Seth are 'another seed' in Abel's place: Gen 4:25, ἐξανέστησεν γάρ μοι ὁ θεὸς σπέρμα ἕτερον ἀντὶ Ἅβελ, ὃν ἀπέκτεινεν Κάιν.
+  - *The light.* [ⲟⲩⲟ]ⲉⲓⲛ, 'light', stands at l. 213.
+- **B6 · l. 215.** 'Who are with [him]' (ⲛⲙ̄[ⲙⲁϥ]), 'hidden from every nature'. Rule R κρύπτω, as in stage 1: Pergamum's τοῦ μάννα τοῦ κεκρυμμένου (Rev 2:17). Col 3:3, ἡ ζωὴ ὑμῶν κέκρυπται σὺν τῷ Χριστῷ, is a relation.
+- **B7 · l. 218.** 'Those who receive from him ⲛ̄ⲛⲉ…'. This is taken as ⲛ̄ⲛⲉϩⲃⲥⲱ ⲉⲧⲟⲩⲟⲃϣ̄, 'the white garments', because 'for they are worthy' stands next (l. 219). That is Sardis: περιπατήσουσιν μετ’ ἐμοῦ ἐν λευκοῖς, ὅτι ἄξιοί εἰσιν· ὁ νικῶν οὕτως περιβαλεῖται ἐν ἱματίοις λευκοῖς (Rev 3:4–5).
+
+### C · seat ll. 376–468 · runs 12–14 · gaps at ll. 380, 408, 433, 437, 459, 462
+
+**Greek.**
+
+ἅγιος εἶ ×3, ὁ ἀρχιστράτηγος, Ἠληλήθ, ⟦ὁ φωστὴρ⟧³⁷⁷ τῶν αἰώνων ⟦εἰς τοὺς αἰῶνας τῶν αἰώνων· ἀμήν.⟧³⁷⁸⁻³⁸⁰
+⟦ἅγιος εἶ ×3, ὁ ἄνθρωπος τοῦ φωτός, ὁ ἀθάνατος αἰών, Πιγεραδά⟧³⁸⁰⁻³⁸²μαν, εἰς τοὺς αἰῶνας τῶν αἰώνων· ἀμήν.
+ἅγιος εἶ ×3, ὁ θεὸς ὁ ἀγαθὸς τῶν χρηστῶν κόσμων, Μιροχειροθέτου, εἰς τοὺς αἰῶνας τῶν αἰώνων· ἀμήν.
+ἅγιος εἶ ×3, ὁ ἀρχιστράτηγος τοῦ παντός, Ἰησοῦς Χριστός, εἰς τοὺς αἰῶνας τῶν αἰώνων· ἀμήν.
+
+⟦καὶ ὅτε ταῦτα εἶπον⟧³⁹² … … τὴν ὁμολογίαν· καὶ ⟦ὁ⟧ ὁμολογῶν αὐτὸν ⟦ὁμολογηθήσεται ἐνώπιον τοῦ πατρόςᴿ⟧³⁹⁵⁻³⁹⁷ εὐθέως. ⟦τῷ δὲ μὴ ὁμολογοῦντι⟧³⁹⁷⁻³⁹⁸ τότε γίνεται ὁ φόβος καὶ ὁ φόβος καὶ ἡ ταραχή, κυκλοῦσα αὐτοὺς ἐν τῷ τόπῳ ἐν ᾧ ἐστιν σκότος μέγα ἐκεῖ· καὶ πολλὰ ⟦σημεῖα⟧⁴⁰⁵ ὤφθηᴿ ἐκεῖ.
+
+⟦καὶ μετὰ ταῦτα εἶδον τοὺς ἀδελφοὺς καταβαίνονταςᴿ ἐκ τοῦ οὐρανοῦ⟧⁴⁰⁸⁻⁴¹³· καὶ ⟦ἦσαν⟧ περιβεβλημένοιᴿ ⟦νεφέλην⟧⁴¹⁴, καὶ ⟦ἡ γῆ⟧ ὅλη ⟦ἐφωτίσθη ἐκ τῆς δόξης αὐτῶν⟧ᴿ ἐκεῖ⁴¹⁵⁻⁴¹⁶, ⟦καὶ τὰ πρόσωπα αὐτῶν ὡς ὁ ἥλιος⟧ᴿ⁴¹⁷· καὶ ⟦ἡ φωνὴ αὐτῶν⟧ ⟦ἦν⟧ ὡς ⟦φωνὴ ὑδάτων πολλῶν⟧ᴿ⁴¹⁸⁻⁴¹⁹. ⟦καὶ ἐγένοντο ἀστραπαὶ καὶ φωναὶ καὶ βρονταὶ⟧ᴿ⁴²⁰⁻⁴²² καὶ ταραχαί. ἔδωκαν ⟦τὰς φωνὰς αὐτῶν, καὶ ἐγένετο⟧⁴²²⁻⁴²³ λόγος, καὶ εἶπόν μοι· «⟦χαῖρε⟧⁴²⁵, ὦ Μελχισέδεκ, ἱερεῦ τοῦ θεοῦ τοῦ ὑψίστου.» ἐλάλησαν ὡς ⟦ἐξ ἑνὸς⟧ στόματος⁴²⁷⁻⁴²⁸· «⟦ἡ προσφορά σου ἐδέχθη⟧ ἐν τῷ παντί, ⟦καὶ ἀνέβηᴿ ἐνώπιον τοῦ θεοῦ⟧, καὶ ⟦αἱ προσευχαί σου⟧ … καὶ τὰ ⟦τέκνα⟧⁴³¹ σου … ⟦ὁ γὰρ ὄφις ὁ ἀρχαῖος, ὁ καλούμενος διάβολος καὶ ὁ Σατανᾶς⟧⁴³³, ⟦ὁ⟧ πλανῶνᴿ ⟦τὴν οἰκουμένην ὅλην, εἰσῆλθεν εἰς Κάϊν, καὶ⟧ ἐφ⟦θόνησεν τῷ ἀδελφῷ αὐτοῦ Ἅβελ, ὅτι πλείονα θυσίαν προσήνεγκεν τῷ θεῷ⟧⁴³⁴⁻⁴³⁷ μετὰ τῶν ⟦προσφορῶν⟧ αὐτοῦ ⟦καὶ τῶν δώρων⟧, προσκύνησιν μετὰ ⟦φόβου⟧, πίστιν μετὰ ⟦ἀγάπης⟧, ⟦καὶ⟧ τὰς προσευχὰς αὐτοῦ· καὶ ⟦ἀπὸ τῶν πρωτοτόκων τῶν⟧ κτηνῶνᴿ, καὶ ⟦ἀπὸ τῶν στεάτων⟧ τῶν αὐτοῦ, πρῶτον ⟦ἃ ἀνήνεγκεν τῷ θεῷ. καὶ ἐγένετο οὕτως⟧⁴³⁸⁻⁴⁴⁵. σὺ δέ, ⟦γρηγόρειᴿ⟧⁴⁴⁵⁻⁴⁴⁶· ⟦αὐτοὶ⟧ οὐκ ἐμερίμνησαν ὅτι ⟦ἡ δικαιο⟧σύνηᴿ ἣν ποιεῖς ἐστιν ἐκ ⟦τοῦ θεοῦ⟧⁴⁴⁹. ⟦ἄλλοι δὲ πορεύονται⟧⁴⁵⁰ ἐν ταῖς συμβουλίαις ⟦τῶν ἀρχόντων καὶ τοῦ⟧ Σατανᾶ⁴⁵¹⁻⁴⁵², ⟦καὶ ἐσθίουσιν ἐκ τῆς⟧ θυσίας ⟦τῶν εἰδώλων, καὶ τηροῦσιν⟧ᴿ τὰς διδαχὰς αὐτοῦ⁴⁵³⁻⁴⁵⁴ … τοῦ αἰῶνος τούτου ⟦τοῦ⟧ ὄντος ἐν ⟦τῷ κόσμῳ⟧⁴⁵⁸⁻⁴⁶⁰, ⟦ὃς⟧ πλανᾷᴿ ⟦τὴν οἰκουμένην ὅλην⟧⁴⁶¹⁻⁴⁶² … καὶ … καὶ … ἔδωκεν αὐτούς … καὶ … καὶ ιγʹ …»
+
+**English.**
+
+Holy ×3, the commander-in-chief, Eleleth, ⟦the luminary⟧ of the aeons, ⟦for ever and ever. Amen.⟧
+⟦Holy ×3, the man of light, the immortal aeon, Pigera⟧daman, for ever and ever. Amen.
+Holy ×3, the good god of the beneficent worlds, Mirocheirothetou, for ever and ever. Amen.
+Holy ×3, the commander-in-chief of the All, Jesus Christ, for ever and ever. Amen.
+
+⟦And when I had said these things⟧ … the confession; and ⟦the one who⟧ confesses him ⟦will be confessed before the Father⟧ at once. ⟦But for the one who does not confess⟧, then there come the fear, and the fear, and the turmoil surrounding them in the place where there is a great darkness; and many ⟦signs⟧ appeared there.
+
+⟦And after these things I saw the brothers coming down from heaven⟧; and ⟦they were⟧ clothed ⟦with a cloud⟧; and the whole ⟦earth was lit from their glory⟧ there, ⟦and their faces were like the sun⟧; and ⟦their voice⟧ ⟦was⟧ like ⟦the sound of many waters⟧. ⟦And there were lightnings and voices and thunders⟧ and turmoils. They gave ⟦their voices, and there came a⟧ word, and they said to me: '⟦Rejoice⟧, O Melchizedek, priest of God Most High.' They spoke as ⟦from one⟧ mouth: '⟦Your offering has been received⟧ in the All ⟦and has gone up before God⟧, and ⟦your prayers⟧ … and your ⟦children⟧ … ⟦For the ancient serpent, who is called the Devil and Satan⟧, ⟦the one who⟧ leads ⟦the whole world⟧ astray, ⟦entered into Cain, and⟧ en⟦vied his brother Abel, because he offered God a better sacrifice⟧, with his ⟦offerings and gifts⟧, worship with ⟦fear⟧, faith with ⟦love⟧, ⟦and⟧ his prayers; and ⟦of the firstborn of his⟧ cattle, and ⟦of the fat⟧ of those that are his, first ⟦offered to God. And so it was⟧. But you, ⟦keep watch⟧: ⟦they⟧ did not care that the ⟦righteousness⟧ which you do is from ⟦God⟧. ⟦Others walk⟧ in the counsels ⟦of the archons and of⟧ Satan, ⟦and eat of the⟧ sacrifice ⟦of idols, and keep⟧ his teachings … of this aeon, ⟦who⟧ is in ⟦the world⟧ ⟦and⟧ leads ⟦the whole world⟧ astray … and … and … he gave them … and … and thirteen …'
+
+**The fills.**
+
+- **C1 · ll. 377–382 (gap 380, one line).**
+  - *The order.* The litany follows the list at ll. 113–120, where Eleleth is followed by 'the man of light, the immortal aeon, Pigeradamas', and then by Mirocheirothetou.
+  - *The name.* The end of a name-marked word, -ⲙⲁⲛ, stands at l. 382, between Eleleth's entry and Mirocheirothetou's. The fill gives Pigeradamas's entry in the words of ll. 116–117. The seat spells the name ⲡⲓⲅⲉⲣⲁⲇⲁⲙⲁ[ⲥ]ⲁ at l. 117; -ⲙⲁⲛ is the form these letters give.
+  - *Not used.* ⲛⲛⲁⲣ (l. 381).
+  - *The other -ⲙⲁⲛ.* A second name-marked -ⲙⲁⲛ stands at l. 362, between Doxomedon and Harmozel. It is outside this stretch.
+- **C2 · ll. 392–407.**
+  - *On the letters.* 'Amen. ⲁ…' (l. 392); -ⲧⲉⲓⲁ (l. 393); the confession, and 'confesses him' (ll. 394–396); 'at once' (l. 397); 'then it comes to be' (l. 398).
+  - *The confession.* Rule R gives Sardis: ὁμολογήσω τὸ ὄνομα αὐτοῦ ἐνώπιον τοῦ πατρός μου (Rev 3:5).
+  - *The fear.* When the two witnesses stand, φόβος μέγας ἐπέπεσεν (Rev 11:11).
+  - *'Many … appeared there'.* Rule R ὤφθη, from σημεῖον μέγα ὤφθη (Rev 12:1, 3) and ὤφθη ἡ κιβωτός (11:19).
+  - *Not used.* -ⲧⲉⲓⲁ.
+- **C3 · ll. 408–422 (gap 408, one line; ll. 409–421 keep a few letters at one edge).**
+  - *On the letters.* ⲉ: ⲁⲩⲱ (l. 413); ⲉⲩϭⲟⲗⲉ ⲙ̄ (l. 414); ⲧⲏⲣϥ̄ ⲙⲛ̄ (l. 415); ⲙ̄ⲙⲁⲩ ⲙ̄ (l. 416); ⲉ: ⲁⲩⲱ (l. 417); ⲟ ⲛ̄ⲑⲉ ⲙ̄ (l. 418); ⲩ ⲙ̄ⲙⲟⲟⲩ (l. 419); ϩⲉⲛⲧⲁⲣⲁⲭⲏ (l. 422).
+  - *The descent.* The text's brothers come again, as at ll. 495–520. Rule R takes their descent and cloud from Rev 10:1: καταβαίνοντα ἐκ τοῦ οὐρανοῦ, περιβεβλημένον νεφέλην… καὶ τὸ πρόσωπον αὐτοῦ ὡς ὁ ἥλιος.
+  - *'The whole … there'.* ἡ γῆ ἐφωτίσθη ἐκ τῆς δόξης αὐτοῦ (Rev 18:1).
+  - *'Being like … waters'.* ⲉⲩⲟ ⲛ̄ⲑⲉ ⲙ̄…ⲙ̄ⲙⲟⲟⲩ, ἡ φωνὴ αὐτοῦ ὡς φωνὴ ὑδάτων πολλῶν (Rev 1:15).
+  - *Before the turmoils.* ἀστραπαὶ καὶ φωναὶ καὶ βρονταί (Rev 11:19), which comes after the two witnesses go up.
+  - *The garment.* περιβάλλω, as at runs 1 and 13.
+- **C4 · l. 425.**
+  - *The greeting.* In ϫⲉ […] ⲙⲉⲗϫⲓⲥⲉⲇⲉⲕ, five letters are lost before ⲙⲉⲗ-. ⲣⲁϣⲉ ⲱ takes them: χαῖρε, Gabriel's greeting (Luke 1:28).
+  - *The other greeting.* At l. 496 the same opening is restored by the editors as ϭⲙ̄ϭⲟⲙ, 'be strong'.
+- **C5 · ll. 427–432.**
+  - *'As … a mouth'.* 'They spoke as …' and ⲛⲟⲩⲧⲁⲡⲣⲟ, 'a mouth', are filled 'as from one mouth'.
+  - *The offering.* The offering and the prayers go up as the incense does with the prayers of the saints (Rev 8:3–4; rule R ἀναβαίνω). Gabriel tells Zechariah εἰσηκούσθη ἡ δέησίς σου (Luke 1:13).
+  - *ⲛⲉⲕ[..]ⲉ (l. 431).* This is taken as ⲛⲉⲕϣⲏⲣⲉ, 'your children': the text's own 'with your offspring' (l. 137).
+- **C6 · ll. 433–437 (gaps 433 and 437, three and about two lines; ll. 434–436 keep ⲣ̄ⲡⲗⲁⲛⲁ and ⲁϥⲣ̄ⲫ…).**
+  - *'Leads astray'.* Rule R: ὁ ὄφις ὁ ἀρχαῖος, ὁ καλούμενος Διάβολος καὶ ὁ Σατανᾶς, ὁ πλανῶν τὴν οἰκουμένην ὅλην (Rev 12:9).
+  - *ⲁϥⲣ̄ⲫ[.* This is taken as ⲁϥⲣ̄ⲫⲑⲟⲛⲉⲓ, 'he envied', a Greek verb the Coptic would carry: φθόνῳ δὲ διαβόλου θάνατος εἰσῆλθεν εἰς τὸν κόσμον (Wis 2:24).
+  - *Abel.* The envied one is Abel: what follows on the letters is his offering (C7).
+- **C7 · ll. 438–445.**
+  - *On the letters.* 'With his ⲡ…' (ⲛⲉϥⲡⲣⲟⲥⲫⲟⲣⲁ, the text's own προσφορά); 'worship with'; 'faith with'; 'his prayers'; '…ⲛⲟⲟⲩⲉ', the end of 'cattle'; 'those that are his'; 'first'.
+  - *Abel's offering.* That is Abel's offering, in Gen 4:4 (Ἅβελ ἤνεγκεν… ἀπὸ τῶν πρωτοτόκων τῶν προβάτων αὐτοῦ καὶ ἀπὸ τῶν στεάτων αὐτῶν… ἐπὶ τοῖς δώροις αὐτοῦ) and Heb 11:4 (Πίστει πλείονα θυσίαν Ἄβελ παρὰ Κάϊν προσήνεγκεν τῷ θεῷ… μαρτυροῦντος ἐπὶ τοῖς δώροις αὐτοῦ).
+  - *The cattle.* Rule R κτήνη, as at runs 6 and 12.
+  - *Hebrews 11's order.* Abel, Enoch, Noah (Heb 11:4–7) is the text's own list at ll. 237–238: Adam, Abel, Enoch, Noah.
+- **C8 · ll. 445–449.**
+  - *'But you'.* [ⲛ̄ⲧⲟ]ⲕ ⲇ[ⲉ] is 'but you', σὺ δέ.
+  - *ⲣⲟ… (l. 446).* This is taken as ⲣⲟⲉⲓⲥ, 'keep watch': rule R from Sardis, γίνου γρηγορῶν (Rev 3:2).
+  - *The rest.* The decided δικαιοσύνη (§4.6), and 'is from [God]', as 1 John 3:10.
+- **C9 · ll. 450–462 (gaps 459 and 462, three and about two lines).**
+  - *On the letters.* 'In the counsels […] Satan'; 'sacrifice'; 'his teachings'; 'this aeon'; 'who is in'; 'leads astray'.
+  - *Thyatira.* Rule R gives Thyatira, Rev 2:20–24: διδάσκει καὶ πλανᾷ τοὺς ἐμοὺς δούλους… φαγεῖν εἰδωλόθυτα; οἵτινες οὐκ ἔγνωσαν τὰ βαθέα τοῦ Σατανᾶ.
+  - *Restraint.* The fill does not name the woman of Thyatira; the subject who leads astray is left as the deceiver of Rev 12:9.
+  - *l. 455.* ⲉⲛⲉⲕⲙⲟ… may be ⲉⲛⲉⲕⲙⲟⲟⲩⲧ, 'if you were dead', the unreal condition again (A10). It is not filled.
+- **C10 · ll. 463–468.**
+  - *On the letters.* 'And some'; 'and'; ⲁϥⲧⲁⲁⲩ ⲉ-, 'he gave them to …'; 'and'; 'and thirteen'.
+  - *Left.* Nothing on either side carries a course into these lines, so they are left for stage 3, with the twenty-two-line loss that follows (l. 469).
+
+## 6. What stage 1 changed in the working text
 
 MELCHIZEDEK-WORKING v0.1 gave the following as the text's own. Each is corrected there in v0.2.
 1. **"The gifts of life"** (l. 100) is "the honours of life" (ⲧⲁⲓⲟ).
-2. **"Truly the image of the true high priest"** (l. 314) has "image" restored entire. On the letters: "truly I am […] the true high priest".
-3. **"Not with their mouth and words"** (l. 280) has its negation restored. On the letters: "through the mouth and the words", in a μέν… δέ pair. That is the two witnesses' mouth (Rev 11:5).
+2. **"Truly the image of the true high priest"** (l. 314) has "image" restored entire. On the letters: "truly I am […] the true high priest". Stage 2 keeps the Coptic restoration and gives its Greek as ὁμοίωμα (§4.5).
+3. **"Not with their mouth and words"** (l. 280) has its negation restored. On the letters: "through the mouth and the words", in a μέν… δέ pair. That is the two witnesses' mouth (Rev 11:5). Stage 2 drops the negation (§4.4).
 4. **"Hidden"** (l. 205) is "belong to" (ⲏⲡ).
-5. **"On the third day"** (l. 65) has its number restored.
+5. **"On the third day"** (l. 65) has its number restored. Stage 2 keeps it (§4.2).
 
 The frame of the working file's §5.1, a letter to the Pharisees in Gamaliel's line, is withdrawn at Lee Sharks's word of 10:27. The messenger is Gabriel, and the character is Zadokite.
 
-## 5. What the runs bring to the reading
+## 7. What the reading brings
 
-These are relations, read off the letters, not direction.
+These are relations, read off the letters and the fills. They are not direction, and a fill's relation is the fill's, not the text's.
 
-**The two chosen.** The run that names "these two who have been chosen" carries three things of Revelation's two witnesses:
-- the plague: "with every blow", ἐν πάσῃ πληγῇ (Rev 11:6);
-- the war against them: πόλεμος (11:7);
-- on the letters without the editors' negation, the mouth (11:5).
+**The two chosen** (stage 1).
+- *The run that names them.* The run of "these two who have been chosen" carries three things of Revelation's two witnesses:
+  - the plague, ἐν πάσῃ πληγῇ (Rev 11:6);
+  - the war against them, πόλεμος (11:7);
+  - the mouth (11:5), and with §4.4 the deeds as well.
+- *The passion.* It has two more, and then the ascent:
+  - the corpse (πτῶμα, the Coptic's own word; Rev 11:8–9);
+  - the crucifixion (Rev 11:8);
+  - the brothers going up above the heavens (11:12).
 
-The passion that follows has two more, and then the ascent:
-- the corpse (πτῶμα, the Coptic's own word; Rev 11:8–9);
-- the crucifixion (Rev 11:8);
-- the brothers going up above the heavens (11:12).
+**Revelation's frame at the opening** (stage 2, A1–A2). The fills read the first lines as Revelation's own frame:
+- Jesus Christ sends his angel to tell (Rev 1:1; 22:16).
+- The angel is fellow servant to the brother (19:10; 22:9).
+- The things that are and are to come (1:19).
 
-**Laodicea.** Read off the letters, against Rev 3:14–22:
+What stands on the letters is "Jesus Christ, the Son of God", a first person who will tell, and "O brother". The text's own "Gabriel, who was sent" comes at l. 101.
+
+**1 Corinthians 2 on the letters** (stage 2, A9–A11). In this order the text has:
+- the archons;
+- "they will [not know]";
+- "the mystery that is hidden";
+- ⲉⲛⲉ, the Coptic's particle of the unreal condition (l. 54);
+- "they will [crucify]";
+- the burial.
+
+That is 1 Cor 2:7–8's course: the rulers did not know the hidden wisdom, for had they known, they would not have crucified the Lord of glory. The received reading dates the text by an anti-docetic polemic (MELCHIZEDEK-WORKING §1). Here the crucifixion stands where it stands in Paul: it is what the rulers' not knowing produces.
+
+**Thyatira** (stage 2, A3, A9, C9).
+- *Its words.* Thyatira's letter supplies ἄχρι τέλους (Rev 2:26) and οὐκ ἔγνωσαν (2:24).
+- *Its cluster.* At ll. 450–461 the letters carry Thyatira's whole cluster: Satan, teaching, sacrifice, leading astray (2:20–24).
+- *The opening.* With the opening title, the Son of God (2:18), Thyatira now holds the text at its first line and at its second visitation.
+
+**Laodicea** (stage 1).
 - the Amens;
 - the reproof and the love;
 - the overcomer;
 - the garment.
 
-**Thyatira, through Hebrews.**
-- the opening title, the Son of God (Rev 2:18);
-- the high priest of God Most High;
-- the self-offering in place of cattle.
+Sardis joins it in the fills: the confession before the Father (3:5), the white garments of the worthy (3:4–5), the watch (3:2).
 
-## 6. Next
+**Hebrews 11 and 1 John 3** (stage 2, B4–B5, C6–C8). Both sit in the text's own order:
+- the archons' Adam and Eve;
+- Cain, the offspring of the archons;
+- Abel's offering, given with faith and prayers;
+- the children of Seth, "another seed" in Abel's place.
 
-- **Stage 2.** The short gaps first: the one- to five-line gaps between runs 1 and 5, 7 and 9, 11 and 14. Then the large gaps at the leaves' heads and feet, from Revelation's sequence and the letter's own course.
-- **The open restorations.** The six tested above (§2 rule 2) wait for stage 2, where the reading of each gap will decide between them.
-- **A ruling for Lee Sharks.** The rule-R order of §2 is provisional, set for this work. It puts Revelation (Laodicea and Thyatira first) before Hebrews and the eastern letters.
+The text's own list at ll. 237–238 runs Adam, Abel, Enoch, Noah, which is Hebrews 11's order (11:4–7) with Adam first. 1 John 3:7–12 sets the doing of righteousness, from God, against Cain, from the evil one. That passage decides the -σύνη (§4.6).
+
+**The image given breath** (stage 2, B2). Revelation's only εἰκών is the beast's, made by the earth-dwellers and given breath (13:14–15). Read by rule R, the archons' moulded Adam is that image. This is why §4.5 gives Melchizedek's likeness to the high priest as ὁμοίωμα.
+
+**Zechariah's high priest** (a relation for the frame, stage 4). Revelation's two witnesses are "the two olive trees and the two lampstands that stand before the Lord of the earth" (Rev 11:4). That is Zechariah's vision: οὗτοι οἱ δύο υἱοὶ τῆς πιότητος παρεστήκασιν κυρίῳ πάσης τῆς γῆς (Zech 4:14 LXX). In the seated LXX, one of Zechariah's two is Ἰησοῦς ὁ ἱερεὺς ὁ μέγας:
+- He stands before the angel of the Lord, with the devil at his right τοῦ ἀντικεῖσθαι αὐτῷ (3:1). The text's "adverse spirits" are ἀντικείμενα (l. 132).
+- He is stripped of filthy garments, clothed ποδήρη, and περιέβαλον αὐτὸν ἱμάτια (3:4–5). Rev 1:13 has the robe; run 1 and Laodicea have the verb.
+- He is crowned as Ἰησοῦ τοῦ Ἰωσεδὲκ τοῦ ἱερέως τοῦ μεγάλου, beside the man whose name is Ἀνατολή (6:11–12). Luke 1:78's ἀνατολὴ ἐξ ὕψους is the fill at A1.
+
+Jehozadak's line is the Zadokite high priesthood. The text names two who are chosen, and sets Jesus Christ beside Melchizedek, the high priest of God Most High.
+
+Two more relations of Zechariah: Matthew's "from the blood of righteous Abel to the blood of Zechariah son of Barachiah, whom you murdered between the sanctuary and the altar" (Matt 23:35) joins Abel to a priest of that name. Gabriel is sent to the priest Zechariah at the altar of incense (Luke 1:11–19).
+
+## 8. Next
+
+- **Stage 3.** The long losses, 188 lines in eleven places (ll. 68, 83, 151, 166, 230, 246, 469, 476, 479, 494, 510). They are filled from Revelation's sequence and the letter's own course, with the three joined stretches of §5 as the fixed points.
+- **Stage 4.** The frame: the prescript and closing, by the operations the eastern letters perform, against the seat the reading settles. Stage 2 leaves Thyatira at the first line and at the second visitation, Laodicea at the close, and Sardis in the fills.
+- **Stage 5.** A read-through as a letter.
 
 ## Versions
 
 - v0.1, 12 December 2026: stage 1. Every legible run in Greek with the seat's Coptic and a facing English. Received restorations tested, six left open. The messenger filled as Gabriel at Lee Sharks's word. Rule R set for this text.
+- v0.2, 12 December 2026: stage 2, on Lee Sharks's word of 10:51 ("adopted on reconstructive sources & their respective priorities. on to stage 2").
+  - Rule R adopted.
+  - The six open restorations decided (§4). Kept: the buriers, the third day. Kept in Coptic with the Greek changed: the likeness, ὁμοίωμα. Replaced: the tribes speak "of him", the mouth with the deeds and no negation, δικαιοσύνη.
+  - The twenty short gaps and their bounding lines filled, in three joined stretches (§5).
+  - Two readings of v0.1 corrected: ἄχρι for [ἐκ] (l. 22), αὐτά for αὐτούς (l. 35).
