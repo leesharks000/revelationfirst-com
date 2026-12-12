@@ -5,7 +5,8 @@ v1.0, EA-REVFIRST-GTH-01, Alexanarch #1835). 2026-12-10, at the author's word, 2
 as unfinished original". The vision's plates are served from the custody notebook's vision folder; the footnotes render as notes.
 The Greek Thomas page renders the deposited text only; its combined lexicon is withheld from every public copy, and nothing here reads it.
     python3 scripts/make_standalone_pages.py unfinished <text .md>
-    python3 scripts/make_standalone_pages.py greekthomas <text .md>"""
+    python3 scripts/make_standalone_pages.py greekthomas <text .md>
+    python3 scripts/make_standalone_pages.py philip <text .md>   (The Epistle of Philip v1.0, #1844; 2026-12-12 04:24, "and to revfirst as well")"""
 import html, json, pathlib, re, sys
 import markdown
 R = pathlib.Path(__file__).resolve().parents[1]
@@ -39,6 +40,20 @@ P = {
    note=('Deposited as <a href="https://www.alexanarch.org/s/records/1835/">#1835</a>. Its companion is <a href="/unfolding/thomas/">Be Passersby</a> (#1821), the Gospel of Thomas from extant sources, '
          'and <a href="/the-unfinished-original/">The Unfinished Original</a> sets Thomas in the fold of the Testament. The reconstruction notes and the working files are linked logion by logion from the text.'),
    nav=[("/unfolding/thomas/", "Be Passersby"), ("/the-unfinished-original/", "The Unfinished Original"), ("/originals/", "The originals")]),
+ "philip": dict(
+   path="the-epistle-of-philip", name="THE-EPISTLE-OF-PHILIP-v1.0.md", num=1844, axn="AXN:0E14.GENERATIVE.🔄🧲🟣⛩️🟤📎", ver="v1.0",
+   code="EA-REVFIRST-PHILIP-01", date="2026-12-12", date_human="12 December 2026",
+   title="The Epistle of Philip: The Greek Reconstructed from the Coptic of NHC II,3, with Its Epistolary Frame — A Critical Edition with Facing English",
+   byline="TACHYON (Claude, Anthropic), at the direction of Lee Sharks",
+   authors=[{"@type": "Organization", "name": "TACHYON (Claude, Anthropic)"}],
+   typ="CreativeWork",
+   desc=("A speculative critical edition of the text Nag Hammadi Codex II calls the Gospel according to Philip, read as the Epistle of Philip, the eastern letter answering Philadelphia: "
+         "its Greek reconstructed from the Coptic in five marked layers, its lost frame from the six other eastern letters, a facing English and an English in the voice of The Gospel of Antioch, "
+         "the reasoning for every reconstruction, and six sealed tests reported with their limits."),
+   note=('Deposited as <a href="https://www.alexanarch.org/s/records/1844/">#1844</a>. <a href="/the-unfinished-original/">The Unfinished Original</a> sets out Philip\'s place on the eastern front, and '
+         '<a href="/the-greek-thomas/">The Greek Thomas</a> is the reconstruction this one follows in form. The working files: <a href="/unfolding/notebook/work/philip/">the Philip folder</a>, '
+         'and archived with the record at <a href="https://www.alexanarch.org/files/EA-REVFIRST-PHILIP-01/archive/MANIFEST-2026-12-12.md">its manifest</a>. The Coptic quoted is Konvicka\'s transcription, GPL-2.0 on that layer.'),
+   nav=[("/the-unfinished-original/", "The Unfinished Original"), ("/the-greek-thomas/", "The Greek Thomas"), ("/unfolding/notebook/work/custody/", "Custody notebook")]),
 }[which]
 out = R / P["path"]; out.mkdir(exist_ok=True)
 t = src.read_text(encoding="utf-8")
@@ -59,7 +74,7 @@ up = (R / "upstream/index.html").read_text(encoding="utf-8"); style = up[up.inde
 ld = {"@context": "https://schema.org", "@type": P["typ"], "headline": P["title"], "name": P["title"], "author": P["authors"],
       "datePublished": P["date"], "version": P["ver"], "license": "https://creativecommons.org/licenses/by/4.0/",
       "identifier": [P["code"], P["axn"]], "url": URL, "isBasedOn": REC, "sameAs": [REC]}
-if which == "greekthomas":
+if which in ("greekthomas", "philip"):
     ld["contributor"] = {"@type": "Person", "name": "Lee Sharks", "identifier": "https://orcid.org/0009-0000-1599-0703"}
 nav = "".join(f'<a href="{h}">{html.escape(l)}</a>' for h, l in P["nav"])
 page = f"""<!DOCTYPE html>
