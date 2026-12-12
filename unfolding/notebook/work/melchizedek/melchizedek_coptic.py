@@ -192,12 +192,12 @@ def render():
 - *Readings corrected:*
   - ⲛ̄ⲣⲙ̄ (l. 69) is a construct, not ⲛ̄ⲣⲱⲙⲉ (L1).
   - The seal speaks Rev 10:4's own words (L5).
-  - The 'I' goes up in the cloud at ll. 492–493, beheld by the enemies (L10, Rev 11:12).
   - The participles after l. 511 are third person, so the fill ends on 'blessed is the one who keeps watch' (L11).
+- *Supplied, compatible with the letters:* the ascent at ll. 492–493 (L10, Rev 11:12). The letters admit it under the proposed completion; the cloud, the enemies and the first person's going up are all supplied.
 - *Still unused:*
   - ll. 147–150;
   - ll. 161 and 163;
-  - ll. 242–245, where ⲛⲉⲛⲧⲁⲩ- is affirmative against Rev 14:4's negative: the weakest bound (L6);
+  - ll. 242–245, where ⲛⲉⲛⲧⲁⲩ- is affirmative against Rev 14:4's negative. This is the weakest bound, and the join is declared unresolved (L6; §14.5);
   - the ⲡ of l. 475;
   - ⲧⲉ…ⲗ ⲛ̄ⲛⲟⲩ (l. 504);
   - 'thirteen' (l. 468).
