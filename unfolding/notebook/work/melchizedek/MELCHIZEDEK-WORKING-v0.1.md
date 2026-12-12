@@ -1,4 +1,4 @@
-# Melchizedek (NHC IX,1): the working text, and the frame for its reconstruction (working file v0.1)
+# Melchizedek (NHC IX,1): the working text, and the frame for its reconstruction (working file v0.2)
 
 *12 December 2026. TACHYON (Claude Opus 5.5) at the direction of Lee Sharks. Custody 5.19gx. Working file; not a deposit.*
 
@@ -63,13 +63,13 @@ In the English, square brackets are the editors' restorations as the seat transm
 
 **3.3 (ll. 34–54).** … proclaim them. Death will tremble and be angry, not he alone but his fellow world-rulers, the archons and the principalities and the authorities, the female gods and the male gods, with the archangels, and … all the world-rulers … all … and they will all say … about him, and about … the mystery that is hidden …
 
-**3.4 (ll. 56–67).** … the All … this one whom ⟨?⟩ … will bury quickly; they will call him "the impious man, the lawless, [the unclean]", and on the third day he [will rise from the] dead …
+**3.4 (ll. 56–67).** … the All … this one whom ⟨?⟩ … will bury quickly; they will call him "the impious man, the lawless, [the unclean]", and on the [third] day [he will rise from the] dead …
 
 **3.5 (ll. 69–82).** … the holy disciples, [and he will] reveal to them [the word] that gives life to the All, the Saviour. [And many] words were spoken by those in [heaven] and those on the earth and those under the earth …
 
 **3.6 (ll. 84–150).**
 - **The list.** … who will come to be in his name. [And] again they will say of him that he is unbegotten, though he has been begotten; that he does not eat, though he eats; that he does not drink, though he drinks; that he is uncircumcised, though he has been circumcised; that he is without flesh, though he has come in flesh; that he did not come to suffering, though he came to suffering; that he did not rise from the dead, though he rose from the dead.
-- **The tribes and peoples.** [And] all the tribes [and all the peoples] will speak [the truth], receiving [from you] yourself, O [Melchizedek], holy one, [high] priest, the perfect hope and [the gifts] of life.
+- **The tribes and peoples.** [And] all the tribes [and all the peoples] will speak [the truth], receiving [from you] yourself, O [Melchizedek], holy one, [high] priest, the perfect hope and the [honours] of life.
 - **The messenger and the names.** I [am …]iel, who was sent … to the congregation of the [children] of Seth, who are above thousands [of thousands] and [myriads] of myriads of the aeons, … the essence of the aeons, … the divine … nature …, [the mother] of the aeons, Barbelo; the first-born of the aeons, Doxomedon Dom[…]; … Jesus Christ, the commanders-in-chief of the luminaries, [the powers] Armozel, Oroiael, Daveithe, Eleleth; and the man of light, immortal aeon, Pigeradamas; and the good god of the beneficent worlds, Mirocheirothetou: through Jesus Christ, the Son of God.
 - **Whom he proclaims.** This is the one whom I proclaim, as the one who truly exists [has visited] … among those who exist … does not exist, Abel Baruch: [that you may be given] the knowledge of the truth, … that he is from the race of the high priest, which is above thousands [of thousands] and myriads of myriads of the aeons. The adversary [spirits] do not know him, nor their own destruction.
 - **The offering.** Not only this: I have come to reveal to you the truth [that is within] the brothers. He included himself in the living [offering] with your offspring; he offered them up as an [offering] to the All. For it is not cattle [that] you will offer up for [sins] of unbelief, [and for the] ignorances, and all the evil [deeds] which they will do … and they do not reach [the] Father of the All … the faith …
@@ -78,7 +78,7 @@ In the English, square brackets are the editors' restorations as the seat transm
 - **Baptism.** … receive baptism … waters … for [the waters] which are above … who receive baptism … but receive baptism [in what is] within the waters … coming … great … [bapti]sm …
 - **The prayer for the offspring.** … pray for [the offspring of the ar]chons and [all] the angels, with the seed that flowed [from the] Father of the All … the whole … from … they begot [gods and an]gels and human beings … from the seed …, all of those in [the heavens and] those on the earth and [those under] the earth …
 
-**3.8 (ll. 190–205).** … the nature of the females … in those who are in … they bound … [But this] Adam is [not] the true one, nor is Eve the true one; for when they [ate] of the tree of [knowledge] they trampled [the cherubim] and the seraphim [with the sword of] fire. They … Adam … the world-rulers … after they begot … the offspring of the archons and [their] worldly things, which are hidden …
+**3.8 (ll. 190–205).** … the nature of the females … in those who are in … they bound … [But this] Adam is [not] the true one, nor is Eve the true one; for when they [ate] of the tree of [knowledge] they trampled [the cherubim] and the seraphim [with the sword of] fire. They … Adam … the world-rulers … after they begot … the offspring of the archons and [their] worldly things, which belong to …
 
 **3.9 (ll. 213–229).** … light … and the females and the males … those who are with … hidden from every nature, [and they will] renounce the archons, [those who] receive from him … for they are worthy of … immortal, and great … and great … sons of men … disciples … [image] and … from the light … holy … [for] from [the beginning] a seed …
 
@@ -87,12 +87,12 @@ In the English, square brackets are the editors' restorations as the seat transm
 **3.11 (ll. 247–289).**
 - **The two chosen.** These two who have been chosen will at no time and in no place be reproved (ϫⲡⲓⲟ), whenever they are begotten: not by enemies, not by friends, nor by strangers nor their own kin, not by the impious nor the pious.
 - **The war.** All the adverse natures will …, whether those that are manifest or those that are not, with those in the heavens and those on the earth and those under the earth. They will make war … everyone. For … these, with every blow, sicknesses. These, in other forms, will be shut in and punished.
-- **The Saviour.** These the Saviour will take away, and they will be above everyone, not by their mouth and words but by … which will be done for them. He will destroy Death.
+- **The Saviour.** These the Saviour will take away, and they will be over all, through the mouth and the words [the editors: "not through"], and through … which will be done for them. He will destroy Death.
 - **The seal.** These things I was commanded to reveal, reveal them as I have. But what is hidden, reveal to no one, unless it is revealed to you.
 
 **3.12 (ll. 289–392).**
 - **Melchizedek rises.** And at once I arose, I, Melchizedek, and I began … God … that I should rejoice … while he is acting … living … [I said], "I … and I will not cease, from [now] forever, O Father of the All, because you have had pity on me, and [you have sent] the angel of light … from your aeons … to reveal … When he came he raised me from ignorance and from the fruit-bearing of death to life."
-- **His name.** "For I have a name: I am Melchizedek, the priest of God Most High. I know that it is I who am truly the image of the true high priest of God Most High, and … the world. For it is no small thing that God … with … and the angels that are on the earth … is the sacrifice of … whom death deceived. When he died he bound the natures that deceive."
+- **His name.** "For I have a name: I am Melchizedek, the priest of God Most High. I know that truly I am [the image of] the true high priest of God Most High, and … the world. For it is no small thing that God … with … and the angels that are on the earth … is the sacrifice of … whom death deceived. When he died he bound the natures that deceive."
 - **The offering and the baptism.** "Yet he offered up offerings … cattle … I gave them to death and the angels and the … demons … living offerings. I have offered myself up to you as an offering, with those that are mine, to you yourself, O Father of the All, and those whom you love, who have come forth from you, who are holy and living. And according to the perfect laws I will speak my name as I receive baptism, now and forever, among the living and holy names, and in the waters. Amen."
 - **The litany.** Thrice-holy acclamations, each ending "for ever and ever, Amen" (eight Amens legible):
   - "Holy, holy, holy are you, O Father of the All, who truly exists, [who does] not exist, Abel Baruch…";
@@ -145,7 +145,7 @@ What does stand on letters, in my notes of 09:39:
 
 ## 5. The frame for the reconstruction, as Lee Sharks set it
 
-**5.1 An earlier letter to the Pharisees, in Gamaliel's line.**
+**5.1 An earlier letter to the Pharisees, in Gamaliel's line (withdrawn in v0.2).** Lee Sharks, 10:27: "the Pharisee bit was based on the very slight gamaliel thread... but Gabriel makes much more sense as a restoration, and it has more of a zadokite character anyways." The messenger is filled as Gabriel (MELCHIZEDEK-GREEK rule 4); what follows is kept as the record of the frame as first set.
 - **The line.** Yohanan ben Zakkai's three requests of Vespasian, as the Babylonian Talmud gives them (b. Gittin 56b): Yavneh and its sages, the line of Rabban Gamaliel, and physicians for R. Zadok (custody notebook §3.7–3.8, where Zadok is James). Gamaliel is the Pharisee of the Sanhedrin in Acts 5:34, and Paul's teacher in Acts 22:3. Acts is out of the volume but in the field.
 - **What the reading asks.** It reads the messenger's "I am [Gamal]iel, who was sent… to the congregation of the children of Seth" as a sender's self-naming in a letter: one of Gamaliel's line writing to a house.
 - **What the Coptic gives it.**
@@ -161,7 +161,7 @@ What does stand on letters, in my notes of 09:39:
 - **Thyatira, through Hebrews.** Melchizedek's book in the canon is Hebrews (the name occurs nowhere else in the New Testament: Heb 5:6–7:17, checked in MACULA), and Hebrews is the eastern shaft, read against Thyatira. Melchizedek's first words are Thyatira's title: "the Son of God", Revelation's only use (2:18).
 - **Laodicea, read off the surviving text.** These are relations, not direction:
   - **The Amen.** Laodicea's speaker is "the Amen" (3:14). The litany closes every acclamation on Amen, eight of them legible.
-  - **The faithful and true witness** (3:14). Here "the one who truly exists"; "truly the image of the true high priest"; and the two who are chosen.
+  - **The faithful and true witness** (3:14). Here "the one who truly exists"; "truly I am […] the true high priest"; and the two who are chosen.
   - **The beginning of God's creation** (3:14). Here the first-born of the aeons, and "from [the beginning] a seed".
   - **"Those whom I love I reprove (ἐλέγχω)"** (3:19). Here the two chosen "will not be reproved" (ϫⲡⲓⲟ, the Sahidic verb of reproof, as ἐλέγχω is the Greek), and Melchizedek offers himself "with those whom you love".
   - **"As I also overcame and sat down with my Father on his throne"** (3:21). Here "you prevailed over them, and they did not prevail over you… you endured", and the brothers "taken up above all the heavens".
@@ -221,3 +221,4 @@ The received account treats the seal as a sect's secrecy. On this frame the seal
 ## Versions
 
 - v0.1, 12 December 2026: the working English of every legible run with the seat's lines; the map of runs and gaps; corrections to the notes of 09:39 (the crucifixion verb, προ- and the ninth hour restored; the messenger "…iel", Gabriel's formula; -σύνη open); the frame as Lee Sharks set it, with what the Coptic gives it and where it pushes back; the plan of the reconstruction.
+- v0.2, 12 December 2026: the Pharisee frame of §5.1 withdrawn at Lee Sharks's word (10:27); the messenger Gabriel, the character Zadokite. Five readings corrected from the Greek stage (MELCHIZEDEK-GREEK §4): the honours of life; [the image of] restored at l. 314; the negation at l. 280 restored, not the text's; 'belong to' at l. 205; the third day's number restored.
