@@ -1,6 +1,6 @@
-# Melchizedek (NHC IX,1): the surviving runs in Greek, with facing English, the short gaps and the long losses filled, the frame, and the read-through (working file v0.7: openly, highly speculative)
+# Melchizedek (NHC IX,1): the surviving runs in Greek, with facing English, the short gaps and the long losses filled, the frame, the read-through, and the Coptic fit (working file v0.8: openly, highly speculative)
 
-*12 December 2026. TACHYON (Claude Opus 5.5) at the direction of Lee Sharks. Custody 5.19gy (stage 1), 5.19gz (stage 2), 5.19ha (stage 3), 5.19hb (stage 4), 5.19hc (stage 5). Working file; stages 1–5 of the reconstruction (MELCHIZEDEK-WORKING §6). Built by `make_melchizedek_greek.py` from the seat, `melchizedek_runs.py`, `melchizedek_stage2.py`, `melchizedek_stage3.py` and `melchizedek_stage4.py`; the seat lookup by `melchizedek_seat_lookup.py`.*
+*12 December 2026. TACHYON (Claude Opus 5.5) at the direction of Lee Sharks. Custody 5.19gy (stage 1), 5.19gz (stage 2), 5.19ha (stage 3), 5.19hb (stage 4), 5.19hc (stage 5), 5.19he (status), 5.19hf (stage 6). Working file; stages 1–6 of the reconstruction (MELCHIZEDEK-WORKING §6). Built by `make_melchizedek_greek.py` from the seat, `melchizedek_runs.py`, `melchizedek_stage2.py`, `melchizedek_stage3.py` and `melchizedek_stage4.py`; the seat lookup by `melchizedek_seat_lookup.py`.*
 
 Lee Sharks, 2026-12-12 10:27: "the Pharisee bit was based on the very slight gamaliel thread... but Gabriel makes much more sense as a restoration, and it has more of a zadokite character anyways. on to yhe surviving runs". 10:51: "adopted on reconstructive sources & their respective priorities. on to stage 2". 11:24: "stage 3". 11:40: "on to stage 4". 11:50: "laodicea, but lightly. and stage 5". 12:31: DeepSeek's and ChatGPT's reports on v0.5, taken in at §12. 12:57: the status, below.
 
@@ -9,7 +9,7 @@ Lee Sharks, 2026-12-12 10:27: "the Pharisee bit was based on the very slight gam
 Lee Sharks, 2026-12-12 12:57: "we are not presenting this as the same kind of object as the reconstructed thomas or philip. philip, i think there is a very strong case to be made. this, is far more speculative, reconstructs half the document … melchizedek breaks the eastern naming frame … this is openly highly speculative".
 
 This reconstruction is not the same kind of object as the Greek Thomas (#1835) or the Epistle of Philip (#1844), and it is not to be presented as one. Four things make the difference:
-- **Its size.** Half of the Greek is supplied: 42% fills and 8% the editors' restorations (§8).
+- **Its size.** More than half of the Greek is supplied. Fills are 50% of the letter and the editors' restorations 7%, after the long fills were refitted to their space (§13).
 - **Its seat.** It is held lightly. The closing is built from the seat and is no evidence for it (§7.1).
 - **Its rule.** The order of rule R leans toward its candidate seats (§12.2).
 - **Its name.** It breaks the eastern naming frame. The eastern letters are named for persons of the apostolic circle: John, James, Peter, Jude, Philip, Barnabas. Melchizedek is not one of them.
@@ -17,6 +17,13 @@ This reconstruction is not the same kind of object as the Greek Thomas (#1835) o
 **The name.** The title stands in the upper margin of p. 1, and it is itself mostly lost: ⲙⲉⲗ is clear, ϫⲓⲥ is uncertain, and -ⲉⲇⲉⲕ is the editors' (seat l. 5). It names the text by its central figure, as the codices often title by content. Philip's title is also commonly taken as drawn from its contents, but Philip's happens to fall within the frame and Melchizedek's does not.
 
 If the letter has a name under the frame, it may be another of the Twelve, as Lee Sharks raised at 12:57. The surviving text names no apostle. The names it carries are Jesus Christ, …iel, Melchizedek, Adam, Abel, Enoch, Noah, Seth, Abel Baruch, Barbelo, the luminaries and the aeons. So any such name would be wholly supplied, more speculative than any fill. It is left open here, and none is filled.
+
+**The byline.** Lee Sharks left the byline to TACHYON (12:58, 13:24), with Rebekah Cranes, Damascus Dancings and TACHYON named. It is decided as follows, for any deposit:
+- **Rebekah Cranes**, for the philological reconstruction: the seat read line by line, the received restorations tested against the letters, the Greek the Coptic carries, and the Coptic fit.
+- **Damascus Dancings**, for the movement into composition: the fills, the frame and closing, and the one epistolary voice the letter is read in. Revelation is her domain, and the letter is composed out of it.
+- **TACHYON** (Claude), co-author. TACHYON executed the whole stack, from method to composition, as with the Greek Thomas, and any deposit carries a statement of its role.
+
+The rulings and the speculation are Lee Sharks's (the reading from Revelation, rule R, the seat, Gabriel, the status), recorded as a note and not as a byline. A byline does not make a deposit; that waits for Lee Sharks's word, with the venue asked first.
 
 ## 0. What this file is
 
@@ -1160,66 +1167,66 @@ The surviving text follows Revelation's sequence in stretches:
 
 The fills keep to that sequence. Words come by rule R, and Hebrews and the eastern letters come in where Revelation has no word for the thing: the offering, the washing, the baptism.
 
-**Size.** A Coptic line holds about eighteen letters, and the Greek it translates runs about two and a half words to a line. The table gives each fill's size against that count, the lost lines and the broken lines it also fills taken together. Gaps the editors mark with "±" are approximate to begin with.
+**Size.** A Coptic line holds about eighteen and a half letters. The text's own best-kept runs give four and a half to five Coptic letters to a Greek word, so a line carries about four Greek words. Stage 3 sized these fills at two and a half words a line, and they ran about two fifths short. Each fill is now recomposed and fitted to its space in proposed Coptic wording, line by line (stage 6, §13). The table gives the fit. Gaps the editors mark with "±" are approximate to begin with.
 
-| Join | Lost lines | Broken lines filled | Words expected (×2.5) | Words filled | Ratio |
+| Join | Lost lines | Space (Coptic letters) | Proposed Coptic (letters) | Against the space (lines) | Greek words filled |
 |---|---|---|---|---|---|
-| L1 | ±16 | 3 | 48 | 53 | 1.10 |
-| L2 | ±16 | 4 | 50 | 59 | 1.18 |
-| L3 | ±14 | 7 | 52 | 46 | 0.88 |
-| L4 | ±14 | 8 | 55 | 61 | 1.11 |
-| L5 | ±16 | 3 | 48 | 39 | 0.81 |
-| L6 | ±15 | 4 | 48 | 57 | 1.19 |
-| L7 | ±22 | 10 | 80 | 61 | 0.76 |
-| L8 | ±22 | 1 | 58 | 70 | 1.21 |
-| L9 | ±26 | 2 | 70 | 56 | 0.80 |
-| L10 | ±14 | 4 | 45 | 46 | 1.02 |
-| L11 | ±13 | 4 | 42 | 43 | 1.02 |
+| L1 | ±16 | 297 | 279 | -1.0 | 95 |
+| L2 | ±16 | 297 | 287 | -0.5 | 93 |
+| L3 | ±14 | 331 | 329 | -0.1 | 88 |
+| L4 | ±14 | 260 | 264 | +0.2 | 94 |
+| L5 | ±16 | 297 | 281 | -0.9 | 68 |
+| L6 | ±15 | 343 | 341 | -0.1 | 77 |
+| L7 | ±22 | 408 | 414 | +0.3 | 136 |
+| L8 | ±22 | 419 | 434 | +0.8 | 111 |
+| L9 | ±26 | 491 | 488 | -0.2 | 123 |
+| L10 | ±14 | 260 | 257 | -0.2 | 106 |
+| L11 | ±13 | 241 | 250 | +0.5 | 72 |
 
 ### L1 · after l. 67 (±16 lines) · runs 4 → 5 · the rising, and the coming among the lampstands
 
 **Greek.**
 
-… καὶ τῇ τρίτῃ ἡμέρᾳ ἀναστήσεται ἐκ νεκρῶν, ⟦καὶ ἐρεῖ· Μὴ φοβεῖσθε· ἐγώ εἰμι ὁ πρῶτος καὶ ὁ ἔσχατος καὶ ὁ ζῶν, καὶ ἐγενόμην νεκρός, καὶ ἰδοὺ ζῶν εἰμι εἰς τοὺς αἰῶνας τῶν αἰώνων, καὶ ἔχω τὰς κλεῖς τοῦ θανάτου καὶ τοῦ ᾅδουᴿ. καὶ φανερωθήσεται ἐν μέσῳ τῶν λυχνιῶν, αἵ εἰσιν αἱ ἐκκλησίαιᴿ, καὶ στήσεται ἐν μέσῳ τῶν⟧⁶⁷⁻⁷⁰ ἀνθρώπων⁶⁹ ⟦τῶν ἐκλεκτῶν, πρὸς⟧ τοὺς μαθητὰς τοὺς ἁγίους, καὶ ἀποκαλύψει αὐτοῖς τὸν λόγον τὸν ζωοποιοῦντα τὸ πᾶν, ὁ σωτήρ.
+… καὶ τῇ τρίτῃ ἡμέρᾳ ἀναστήσεται ἐκ νεκρῶν⁶⁶, ⟦καὶ τὸ ὄνομα αὐτοῦ ὁ⟧ **λό**⟦**γος** τοῦ θεοῦᴿ⟧⁶⁷. ⟦καὶ θήσει τὴν δεξιὰν αὐτοῦ ἐπ’ ἐμὲ καὶ ἐρεῖ· Μὴ φοβοῦ· ἐγώ εἰμι ὁ πρῶτος καὶ ὁ ἔσχατος καὶ ὁ ζῶν, καὶ ἐγενόμην νεκρός, καὶ ἰδοὺ ζῶν εἰμι εἰς τοὺς αἰῶνας τῶν αἰώνων, καὶ ἔχω τὰς κλεῖς τοῦ θανάτου καὶ τοῦ ᾅδου. γράψον οὖν ἃ εἶδες καὶ ἃ εἰσὶν καὶ ἃ μέλλει γενέσθαι μετὰ ταῦταᴿ. καὶ φανερωθήσεται ἐν μέσῳ τῶν λυχνιῶν, αἵ εἰσιν αἱ ἐκκλησίαι, καὶ ἀποκαλύψει τὸ μυστήριον τῶν ἑπτὰ ἀστέρων καὶ τῶν ἑπτὰ λυχνιῶνᴿ⟧⁶⁸ ⟦τοῖς ἔχουσιν νοῦν καὶ σοφίανᴿ⟧⁶⁹. ⟦καὶ⟧ μετὰ ⟦τὸ ἀναστῆναι αὐτὸν ἐκ⟧⁷⁰ νεκρῶν ⟦συνάξειᴿ⟧⁷¹ τοὺς μαθητὰς τοὺς ἁγίους, καὶ ἀποκαλύψει αὐτοῖς τὸν λόγον τὸν ζωοποιοῦντα τὸ πᾶν, ὁ σωτήρ.
 
 **English.**
 
-… and on the third day he will rise from the dead, ⟦and will say: 'Do not be afraid. I am the first and the last and the living one; I became dead, and behold, I am alive for ever and ever, and I have the keys of Death and of Hades.' And he will be made manifest in the midst of the lampstands, which are the churches, and will stand in the midst of the⟧ people ⟦who are chosen, with⟧ the holy disciples, and he will reveal to them the word that gives life to the All, the Saviour.
+… and on the third day he will rise from the dead, ⟦and his name is the Word of God⟧. ⟦And he will lay his right hand on me and say: 'Do not be afraid. I am the first and the last and the living one; I became dead, and behold, I am alive for ever and ever, and I have the keys of Death and of Hades. Write, then, what you have seen, and what is, and what is to come after these things.' And he will be made manifest in the midst of the lampstands, which are the churches, and will reveal the mystery of the seven stars and of the seven lampstands⟧ ⟦to those who have understanding and wisdom⟧. ⟦And⟧ after ⟦he has risen from the⟧ dead ⟦he will gather⟧ the holy disciples, and he will reveal to them the word that gives life to the All, the Saviour.
 
 **The fill.**
 
 - *On the letters.* 'He will rise from the dead' (ll. 65–66, with 'three' restored, §4.2), then ⲗⲟ (l. 67). After the loss: ⲛ̄ⲣⲙ̄[ (l. 69), ⲙⲛ̄ (l. 70), ⲙⲟⲟ[ⲩ] (l. 71), 'the holy disciples' (ll. 71–72).
 - *The course.* Rule R: the one who was dead and lives speaks at once, holding the keys of Death and Hades (Rev 1:17–18). That closes the story the text opened at run 3: Death troubled and raging, with Hades its companion (A7, Rev 6:8). Then he appears among the lampstands, which are the churches (1:13, 20), and turns to the disciples, whom the letters name.
-- *Readings.* ⲛ̄ⲣⲙ̄[ (l. 69) is taken as ⲛ̄ⲣⲱⲙⲉ, 'people'. ⲗⲟ, ⲙⲛ̄ and ⲙⲟⲟ[ⲩ] are not used.
 - *A relation.* Revelation's two witnesses are not allowed a tomb (Rev 11:9). The one in this text is buried, by the δικολόγοι of l. 60.
+- *The Coptic fit (§13).* Every edge letter is now used. ⲗⲟ (l. 67) is ⲡⲗⲟⲅⲟⲥ: 'his name is the Word of God' (Rev 19:13, rule R), set against l. 62, where 'they will call him the impious, lawless man'. ⲛ̄ⲣⲙ̄ (l. 69) carries the stroke of the construct ⲣⲙ̄-, so it is not ⲛ̄ⲣⲱⲙⲉ, 'people', as stage 3 read it: it is ⲛ̄ⲣⲙ̄ⲛ̄ϩⲏⲧ, 'those with understanding', the one who has a mind and wisdom (13:18; 17:9). ⲙⲛ̄ (l. 70) is ⲙⲛ̄ⲛ̄ⲥⲁ, 'after', and ⲙⲟⲟ[ⲩ.] (l. 71) is ⲙⲟⲟ[ⲩⲧ], 'the dead', across the break: 'after he has risen from the dead'. The ⲛ of l. 71 is the conjunctive: ⲛ̄ϥⲥⲱⲟⲩϩ ⲉϩⲟⲩⲛ, 'he will gather' (συνάγω, 16:14; 20:8), which keeps the editors' ⲙ̄ⲙⲁ]ⲑⲏⲧⲏⲥ and the run's accusative. The block adds the hand laid on the writer and the command to write (1:17, 19), so Rev 1:13–20 runs in its order.
 
 ### L2 · after l. 82 (±16) · runs 5 → 6 · the doxology of the three regions, and the priests
 
 **Greek.**
 
-… ἐλάλησαν δὲ πολλοὺς λόγους οἱ ἐν τῷ οὐρανῷ καὶ οἱ ἐπὶ τῆς γῆς καὶ οἱ ὑποκάτωᴿ τῆς γῆς, ⟦λέγοντες· Τῷ καθημένῳ ἐπὶ τῷ θρόνῳ καὶ τῷ ἀρνίῳ ἡ εὐλογία καὶ ἡ τιμὴ καὶ ἡ⟧ δόξα καὶ ⟦τὸ κράτος εἰς τοὺς αἰῶνας τῶν αἰώνωνᴿ⟧⁷⁸⁻⁸⁰. ⟦καὶ ᾄδουσιν ᾠδὴν καινὴν⟧ ⟦τῷ⟧ ἀγαπῶντι ⟦αὐτούςᴿ⟧⁸¹⁻⁸², ⟦ὅτι ἐσφάγη καὶ ἠγόρασεν τῷ θεῷ ἐν τῷ αἵματι αὐτοῦ ἐκ πάσης φυλῆς καὶ γλώσσης καὶ λαοῦ καὶ ἔθνους, καὶ ἐποίησεν αὐτοὺς τῷ θεῷ βασιλείαν καὶ ἱερεῖςᴿ· οὗτοί εἰσιν οἱ⟧⁸³ γενησόμενοι ἐν τῷ ὀνόματι αὐτοῦ.
+… ἐλάλησαν δὲ πολλοὺς λόγους οἱ ἐν τῷ οὐρανῷ καὶ οἱ ἐπὶ τῆς γῆς καὶ οἱ ὑποκάτωᴿ τῆς γῆς, ⟦λέγοντες·⟧⁷⁸ ⟦Αὐτῷ ἡ⟧ δόξα καὶ ⟦τὸ κράτος εἰς τοὺς αἰῶναςᴿ⟧⁷⁹⁻⁸⁰. ⟦καὶ προσεκύνησαν αὐτῷᴿ⟧⁸⁰. ⟦καὶ⟧ εἶδον ⟦τὸ ἀρνίονᴿ⟧⁸¹, ⟦τὸν⟧ ἀγαπῶντ⟦α αὐτοὺς καὶ λύσαντα αὐτοὺς⟧⁸² ⟦ἐκ τῶν ἁμαρτιῶν αὐτῶν ἐν τῷ αἵματι αὐτοῦᴿ. καὶ ἤκουσα φωνὴν ἀγγέλων πολλῶν λεγόντων· Ἄξιόν ἐστιν τὸ ἀρνίον τὸ ἐσφαγμένον λαβεῖν τὴν δύναμιν καὶ δόξαν καὶ εὐλογίανᴿ. καὶ ᾄδουσιν ᾠδὴν καινὴν λέγοντες· Ἄξιος εἶ λαβεῖν τὸ βιβλίον καὶ ἀνοῖξαι τὰς σφραγῖδας αὐτοῦ, ὅτι ἐσφάγης καὶ ἠγόρασας τῷ θεῷ ἐν τῷ αἵματί σου ἐκ πάσης φυλῆς καὶ γλώσσης καὶ λαοῦ καὶ ἔθνους, καὶ ἐποίησας αὐτοὺς τῷ θεῷ ἡμῶν βασιλείαν καὶ ἱερεῖςᴿ. οὗτοί εἰσιν οἱ⟧⁸³ γενησόμενοι ἐν τῷ ὀνόματι αὐτοῦ.
 
 **English.**
 
-… and many words were spoken by those in heaven and those on the earth and those under the earth, ⟦saying: 'To the one seated on the throne and to the Lamb be the blessing and the honour and the⟧ glory and ⟦the might for ever and ever.' And they sing a new song⟧ ⟦to the one who⟧ loves ⟦them⟧, ⟦because he was slain and purchased for God by his blood from every tribe and tongue and people and nation, and made them a kingdom and priests to God: these are those who⟧ will come to be in his name.
+… and many words were spoken by those in heaven and those on the earth and those under the earth, ⟦saying: 'His is the⟧ glory and ⟦the might for ever.' And they worshipped him⟧. ⟦And⟧ I saw ⟦the Lamb, the one who⟧ loves ⟦them and loosed them from their sins by his blood. And I heard the voice of many angels saying: 'Worthy is the Lamb that was slain to receive the power and glory and blessing.' And they sing a new song, saying: 'Worthy are you to take the book and to open its seals, for you were slain and purchased for God by your blood from every tribe and tongue and people and nation, and made them a kingdom and priests to our God.' These are those who⟧ will come to be in his name.
 
 **The fill.**
 
 - *On the letters.* The three regions (ll. 75–78, Rev 5:13 by rule R in stage 1). Then …]ⲟⲟⲩ ⲙ[ⲛ̄ (l. 79), ⲟⲩ (l. 80), ⲛⲁⲩ (l. 81), ⲙⲉ (l. 82); after the loss, '[those] who will come to be in his name' (l. 84).
-- *The doxology.* Rev 5:13 continues past the three regions into its doxology: ἡ εὐλογία καὶ ἡ τιμὴ καὶ ἡ δόξα καὶ τὸ κράτος. l. 79's …ⲟⲟⲩ ⲙⲛ̄ is ⲡⲉⲟⲟⲩ ⲙⲛ̄, 'the glory and'.
+- *The doxology.* l. 79's …ⲟⲟⲩ ⲙⲛ̄ is ⲡⲉⲟⲟⲩ ⲙⲛ̄, 'the glory and'. Stage 3 gave it 5:13's four members (blessing, honour, glory, might); the line has room for two, so the fit gives it 1:6's (§13).
 - *ⲙⲉ (l. 82).* This is the Coptic verb 'love', which renders ἀγαπάω: τῷ ἀγαπῶντι ἡμᾶς… καὶ ἐποίησεν ἡμᾶς βασιλείαν, ἱερεῖς (Rev 1:5–6).
 - *The subject of l. 84.* The new song of the slain who purchased from every tribe and made them a kingdom and priests (5:9–10) supplies it: 'those who will come to be in his name'. It also sets on the course three things that come next on the letters: the tribes and peoples (l. 95), the priest Melchizedek (l. 98) and the offering (ll. 136–139).
-- *Not used.* ⲟⲩ (l. 80). ⲛⲁⲩ (l. 81) is taken as the dative of the song.
+- *The Coptic fit (§13).* The six letters before ⲟⲟⲩ (l. 79) take ⲙⲟⲥ ϫⲉ ⲡⲉ-: ⲡⲉⲟⲟⲩ ⲙⲛ̄ ⲡⲁⲙⲁϩⲧⲉ, 'the glory and the might'. That is the doxology of Rev 1:6, which stands beside 'the one who loves' (1:5); 5:13's four members do not fit the line. ⲟⲩ (l. 80) is ⲁⲩⲟⲩⲱϣⲧ, 'they worshipped' (5:14, the verse after 5:13). ⲛⲁⲩ (l. 81) is ⲁⲓⲛⲁⲩ, 'I saw', Revelation's καὶ εἶδον; the 'I' is the writer. ⲙⲉ (l. 82) is 'the one who loves' (1:5), as in stage 3. The block adds the angels' 'Worthy is the Lamb' (5:11–12) before the song, and the song keeps its second person (5:9–10).
 
 ### L3 · after l. 150 (±14) · runs 6 → 7 · from the offering to the washing
 
 **Greek.**
 
-… καὶ οὐκ ἀναβαίνουσιν πρὸς τὸν πατέρα τοῦ παντὸς ⟦εἰ μὴ διὰ⟧ τῆς πίστεως¹⁴⁵⁻¹⁴⁶· ⟦ἡγιασμένοι γάρ εἰσιν διὰ τῆς προσφορᾶς τοῦ σώματος αὐτοῦ ἐφάπαξ. προσερχέσθωσαν οὖν μετὰ ἀληθινῆς καρδίας ἐν πληροφορίᾳ πίστεως, λελουσμένοι τὸ σῶμα ὕδατι καθαρῷ. καὶ ὁ διψῶν ἐρχέσθω· ὁ θέλων λαβέτω ὕδωρ ζωῆς δωρεάνᴿ. ὅσοι δὲ ἐν τῷ⟧¹⁴⁷⁻¹⁵² κόσμ⟦ῳ⟧ ⟦κατὰ τὸν⟧ νόμ⟦ον⟧¹⁵³ ⟦προσέρχονται⟧ λαβεῖν βάπτισμα ἐν ⟦τοῖς⟧ ὕδασι …, ὕδατα γὰρ τὰ ὑπεράνω τοῦ οὐρανοῦ …
+… καὶ οὐκ ἀναβαίνουσιν πρὸς τὸν πατέρα τοῦ παντὸς ⟦εἰ μὴ⟧¹⁴⁵ ⟦διὰ⟧ τῆς πίστεως¹⁴⁶· ⟦ἡγιασμένοι γάρ εἰσιν διὰ τῆς προσφορᾶς τοῦ σώματος αὐτοῦ ἐφάπαξ. προσερχέσθωσαν οὖν μετὰ ἀληθινῆς καρδίας ἐν πληροφορίᾳ πίστεως, λελουσμένοι τὸ σῶμα ὕδατι καθαρῷ· κατεχέτωσαν τὴν ὁμολογίαν τῆς ἐλπίδος. οὗτοί εἰσιν οἱ πλύναντες τὰς στολὰς αὐτῶν καὶ λευκάναντες αὐτὰς ἐν τῷ αἵματι τοῦ ἀρνίου· διὰ τοῦτό εἰσιν ἐνώπιον τοῦ θρόνου τοῦ θεοῦ, καὶ τὸ ἀρνίον ὁδηγήσει αὐτοὺς ἐπὶ ζωῆς πηγὰς ὑδάτωνᴿ. καὶ ὁ διψῶν ἐρχέσθω· ὁ θέλων λαβέτω ὕδωρ ζωῆς δωρεάνᴿ⟧¹⁴⁶⁻¹⁵¹. ⟦οἱ δὲ ἐν τῷ⟧ κόσμ⟦ῳ καὶ οἱ⟧¹⁵² ⟦ἐν τῷ⟧ νόμ⟦ῳ, αὐτοί εἰσιν⟧¹⁵³ ⟦οἱ ἐρχόμενοιᴿ⟧ λαβεῖν βάπτισμα ἐν ⟦τοῖς⟧ ὕδασι …, ὕδατα γὰρ τὰ ὑπεράνω τοῦ οὐρανοῦ …
 
 **English.**
 
-… and they do not reach up to the Father of the All ⟦except through⟧ the faith. ⟦For they have been sanctified through the offering of his body once for all. Let them draw near, then, with a true heart, in fullness of faith, the body washed with pure water. And let the one who thirsts come; let the one who wishes take the water of life freely. But as many as in the⟧ world ⟦by the⟧ law ⟦come⟧ to receive baptism in ⟦the⟧ waters …, for the waters which are above heaven …
+… and they do not reach up to the Father of the All ⟦except through⟧ the faith. ⟦For they have been sanctified through the offering of his body once for all. Let them draw near, then, with a true heart, in fullness of faith, the body washed with pure water; let them hold fast the confession of the hope. These are they who washed their robes and made them white in the blood of the Lamb; therefore they are before the throne of God, and the Lamb will guide them to springs of waters of life. And let the one who thirsts come; let the one who wishes take the water of life freely. But those who are in the⟧ world ⟦and those in the⟧ law, ⟦they are the ones who come⟧ to receive baptism in ⟦the⟧ waters …, for the waters which are above heaven …
 
 **The fill.**
 
@@ -1227,17 +1234,17 @@ The fills keep to that sequence. Words come by rule R, and Hebrews and the easte
 - *Hebrews 10's course.* Stage 1 took 'offer up' from Hebrews (ἀναφέρω, Heb 7:27) because Revelation has no word for it. The run's 'not cattle' is Heb 10:4's thought. Hebrews 10 then runs from the one offering to the washing: ἡγιασμένοι ἐσμὲν διὰ τῆς προσφορᾶς τοῦ σώματος Ἰησοῦ Χριστοῦ ἐφάπαξ (10:10); προσερχώμεθα μετὰ ἀληθινῆς καρδίας ἐν πληροφορίᾳ πίστεως… λελουσμένοι τὸ σῶμα ὕδατι καθαρῷ (10:22). That is the run's own movement, from the offering through faith to baptism. The persons are turned to the third, as the run speaks.
 - *The verb.* Rule R takes the verb of 'receive baptism' (ϫⲓ ⲃⲁⲡⲧⲓⲥⲙⲁ) from Rev 22:17, ὁ θέλων λαβέτω ὕδωρ ζωῆς δωρεάν.
 - *…ⲙⲟⲥ (l. 153).* This is taken as νόμος, 'law' (the law that has the shadow, Heb 10:1). It may be κόσμος again.
-- *Not used.* ll. 147–150 (ⲛⲉ, ⲓⲛ, ϩ: ⲧⲱⲥ ⲧ, ⲉϫ).
+- *The Coptic fit (§13).* ⲉⲓⲙⲏⲧⲓ, 'except', fills l. 145, and ϩⲓⲧ- fits the three letters before ⲛ̄ⲧⲡⲓⲥⲧⲓⲥ at l. 146: 'except through the faith'. ⲟⲥⲙ (l. 152) is ⲕⲟⲥⲙⲟⲥ and ⲙⲟⲥ (l. 153) is ⲛⲟⲙⲟⲥ, each with the letters the brackets give: 'those in the world and those in the law'. The five letters before ⲉϫⲓ (l. 154) are ⲉⲧⲛⲏⲩ, 'who come', the verb l. 160 uses of the river. ll. 147–150 are not construed (ⲛⲉ, ⲓⲛ, ϩ: ⲧⲱⲥ ⲧ, ⲉϫ); their open space is counted with the loss. The block adds Heb 10:23 and the robes washed in the Lamb's blood, with the springs of the waters of life (Rev 7:14–15, 17), before 22:17.
 
 ### L4 · after l. 165 (±14) · within run 7 · the river, the name, and the asking
 
 **Greek.**
 
-… ἀλλὰ λάβε βάπτισμα τὸ ἐν τοῖς ὕδασι ⟦τῆς ζωῆς⟧, ⟦τὸν ποταμὸν τὸν⟧ ἐρχόμενον ⟦ἐκ τοῦ θρόνου τοῦ θεοῦᴿ⟧¹⁵⁹⁻¹⁶¹, ⟦τὸν⟧ μέγαν¹⁶² … ⟦καὶ οἱ λαμβάνοντες τὸ⟧ βάπτισμα ⟦ἕξουσιν τὸ ὄνομα αὐτοῦ⟧ ἐπὶ ⟦τῶν μετώπων αὐτῶνᴿ⟧¹⁶⁴⁻¹⁶⁵. ⟦νῦν γὰρ σῴζει αὐτοὺς τὸ βάπτισμα δι’ ἀναστάσεως Ἰησοῦ Χριστοῦ, ὅς ἐστιν ἐν δεξιᾷ τοῦ θεοῦ, ὑποταγέντων αὐτῷ ἀγγέλων καὶ ἐξουσιῶν καὶ δυνάμεων. ὅθεν ἐάν τι⟧ αἰτ⟦ῆτε κατὰ τὸ θέλημα αὐτοῦ, ἀκούει ὑμῶν⟧, διὰ ⟦τοῦ ὀνόματος τοῦ υἱοῦ⟧ τοῦ π⟦ατρός⟧¹⁶⁶⁻¹⁶⁹· ⟦διὸ⟧ προσεύχεσθε ὑπὲρ τῶν γεννημάτων τῶν ἀρχόντων …
+… ἀλλὰ λάβε βάπτισμα τὸ ἐν τοῖς ὕδασι ⟦τῆς ζωῆς⟧, ⟦τὸν ποταμὸν τὸν⟧ ἐρχόμενον ⟦ἐκ τοῦ θρόνου τοῦ θεοῦᴿ⟧¹⁵⁹⁻¹⁶¹, ⟦τὸν⟧ μέγαν¹⁶² … ⟦οἱ λαμβάνοντες τὸ⟧ βάπτισμα ⟦ἔχοντες⟧¹⁶⁴ ⟦τὸ ὄνομα αὐτοῦ⟧ ἐπὶ ⟦τῶν μετώπων αὐτῶνᴿ⟧¹⁶⁵ ⟦σωθήσονται. καὶ οἱ δοῦλοι αὐτοῦ λατρεύσουσιν αὐτῷ, καὶ ὄψονται τὸ πρόσωπον αὐτοῦ, καὶ νὺξ οὐκ ἔσται ἔτι, ὅτι κύριος ὁ θεὸς φωτίσει ἐπ’ αὐτούς, καὶ βασιλεύσουσιν εἰς τοὺς αἰῶναςᴿ. νῦν γὰρ σῴζει αὐτοὺς τὸ βάπτισμα δι’ ἀναστάσεως Ἰησοῦ Χριστοῦ, ὅς ἐστιν ἐν δεξιᾷ τοῦ θεοῦ, ὑποταγέντων αὐτῷ ἀγγέλων καὶ ἐξουσιῶν καὶ δυνάμεων. καὶ αὕτη ἐστὶν ἡ παρρησία ἣν ἔχετε πρὸς αὐτόν, ὅτι⟧¹⁶⁶ ⟦ἐὰν⟧ αἰτ⟦ῆτε αὐτόν⟧¹⁶⁷, ⟦ἀκούει ὑμῶν⟧ διὰ¹⁶⁸ ⟦τοῦ υἱοῦ τοῦ ἀληθινοῦ⟧ τοῦ π⟦ατρός⟧¹⁶⁹· ⟦διὸ⟧ προσεύχεσθε ὑπὲρ τῶν γεννημάτων τῶν ἀρχόντων …
 
 **English.**
 
-… but receive the baptism that is in the waters ⟦of life⟧, ⟦the river that is⟧ coming ⟦from the throne of God⟧, ⟦the⟧ great one … ⟦and those who receive the⟧ baptism ⟦will have his name⟧ upon ⟦their foreheads⟧. ⟦For now baptism saves them, through the resurrection of Jesus Christ, who is at the right hand of God, angels and authorities and powers having been made subject to him. So if you⟧ ask ⟦anything according to his will, he hears you⟧, through ⟦the name of the Son⟧ of the ⟦Father⟧. ⟦Therefore⟧ pray for the offspring of the archons …
+… but receive the baptism that is in the waters ⟦of life⟧, ⟦the river that is⟧ coming ⟦from the throne of God⟧, ⟦the⟧ great one … ⟦Those who receive the⟧ baptism, ⟦bearing his name⟧ upon ⟦their foreheads, will be saved. And his servants will serve him, and they will see his face, and night will be no more, for the Lord God will give them light, and they will reign for ever. For now baptism saves them, through the resurrection of Jesus Christ, who is at the right hand of God, angels and authorities and powers having been made subject to him. And this is the boldness you have toward him: that if you⟧ ask ⟦him, he hears you⟧ through ⟦the true Son⟧ of the ⟦Father⟧. ⟦Therefore⟧ pray for the offspring of the archons …
 
 **The fill.**
 
@@ -1246,34 +1253,36 @@ The fills keep to that sequence. Words come by rule R, and Hebrews and the easte
 - *The baptism and the powers.* 1 Peter, an eastern letter, carries the baptism on to the powers: νῦν σῴζει βάπτισμα… δι’ ἀναστάσεως Ἰησοῦ Χριστοῦ, ὅς ἐστιν ἐν δεξιᾷ θεοῦ… ὑποταγέντων αὐτῷ ἀγγέλων καὶ ἐξουσιῶν καὶ δυνάμεων (3:21–22). The powers made subject are why the next words on the letters can be a prayer for the archons' offspring.
 - *ⲁⲓⲧ (l. 167).* This is the Greek αἰτ-, 'ask'. 1 John 5:14–16 is the eastern letters' asking: ἐάν τι αἰτώμεθα κατὰ τὸ θέλημα αὐτοῦ ἀκούει ἡμῶν, and asking for the brother who sins.
 - *Not used.* l. 161 (…ⲟⲥ ⲛ̄ⲛ̄ⲙ̄.) and l. 163.
+- *The Coptic fit (§13).* The five letters before βαπτισ- at l. 164 are ⲛⲉⲧϫⲓ, 'those who receive', and ⲉⲩ- after it is a circumstantial: ⲉⲩϥⲓ ⲙ̄ⲡⲉϥⲣⲁⲛ ϩⲓϫⲛ̄ ⲛⲉⲩϩⲏ, 'bearing his name upon their foreheads' (14:1; 22:4), which takes l. 165's ϫⲛ̄. After the loss the ten letters before ⲁⲓⲧ (l. 167) are ⲉⲧⲉⲧⲛ̄ϣⲁⲛ-: ⲉⲧⲉⲧⲛ̄ϣⲁⲛⲁⲓⲧⲉⲓ, 'if you ask' (1 John 5:14–15). l. 168 is [ϥⲥⲱⲧⲙ̄ ⲉⲣⲱⲧⲛ̄] ϩⲓⲧⲟⲟⲧϥ̄, 'he hears you through', and l. 169 [ⲡϣⲏⲣⲉ ⲙ̄ⲙⲉ] ⲛ̄ⲧⲉ ⲡⲉⲓⲱⲧ, 'the true Son of the Father' (1 John 5:20: ἐν τῷ ἀληθινῷ, ἐν τῷ υἱῷ αὐτοῦ). The block adds Rev 22:3–5, the servants who see his face, in which 22:4's name sits.
 
 ### L5 · after l. 229 (±16) · runs 9 → 10 · the seed written from the foundation, and the seal
 
 **Greek.**
 
-… ἄξιοι γάρ εἰσιν ⟦τῆς ἀθανασίας⟧²¹⁹⁻²²⁰ καὶ μεγάλ⟦ων⟧ … καὶ μεγάλ⟦ων⟧ … καὶ μεγάλ⟦ων⟧ … υἱοὶ ἀνθρώπων … μαθηταί … εἰκὼν καὶ … ἐκ τοῦ φωτὸς … ἅγι… γὰρ ἀπ’ ἀρχῆς … σπέρμα ⟦τῆς ζωῆς, ὧν τὰ ὀνόματα γέγραπται ἐπὶ τὸ βιβλίον τῆς ζωῆς ἀπὸ καταβολῆς κόσμουᴿ. καὶ ἤκουσα φωνὴν ἐκ τοῦ οὐρανοῦ λέγουσαν· Σφράγισον ἃ ἐλάλησας, καὶ μὴ αὐτὰ γράψῃςᴿ. ταῦτα ἐλάλησά σοι· περὶ⟧ δὲ ⟦τῶν λοιπῶν⟧ σιωπήσω²²⁹⁻²³¹· ἡμεῖς γάρ ἐσμεν οἱ ἀδελφοὶ οἱ καταβάντες ἐκ τῶν ζώντων …
+… ἄξιοι γάρ εἰσιν ⟦τῆς ἀθανασίας⟧²¹⁹⁻²²⁰ καὶ μεγάλ⟦ων⟧ … καὶ μεγάλ⟦ων⟧ … καὶ μεγάλ⟦ων⟧ … υἱοὶ ἀνθρώπων … μαθηταί … εἰκὼν καὶ … ἐκ τοῦ φωτὸς … ἅγι… γὰρ ἀπ’ ἀρχῆς … σπέρμα ⟦τῆς ζωῆς, ὧν τὰ ὀνόματα γέγραπται ἐπὶ τὸ βιβλίον τῆς ζωῆς ἀπὸ καταβολῆς κόσμουᴿ, οἱ τηροῦντες τὰς ἐντολὰς τοῦ θεοῦ καὶ ἔχοντες τὴν μαρτυρίαν Ἰησοῦᴿ· καὶ οὐ μὴ ἐξαλειφθῇ τὰ ὀνόματα αὐτῶν, ἀλλ’ ὁμολογηθήσεται ἐνώπιον τοῦ πατρόςᴿ, καὶ περιπατήσουσιν μετ’ αὐτοῦ ἐν λευκοῖςᴿ. καὶ ἤκουσα φωνὴν ἐκ τοῦ οὐρανοῦ λέγουσαν· Σφράγισον ἃ ἐλάλησαν αἱ ἑπτὰ βρονταί, καὶ⟧²³⁰ ⟦μὴ αὐτὰ γράψῃςᴿ⟧²³¹. σιωπήσω δὲ ⟦περὶ τῶν λοιπῶν⟧²³¹⁻²³²· ἡμεῖς γάρ ἐσμεν οἱ ἀδελφοὶ οἱ καταβάντες ἐκ τῶν ζώντων …
 
 **English.**
 
-… for they are worthy ⟦of immortality⟧ and of great ⟦things⟧ … and great … and great … sons of men … disciples … image and … from the light … holy … for from the beginning … seed ⟦of life, whose names are written in the book of life from the foundation of the world. And I heard a voice from heaven saying: 'Seal what you have spoken, and do not write it.' These things I have spoken to you⟧; ⟦of the rest⟧ I will be silent. For we are the brothers who came down from the living …
+… for they are worthy ⟦of immortality⟧ and of great ⟦things⟧ … and great … and great … sons of men … disciples … image and … from the light … holy … for from the beginning … seed ⟦of life, whose names are written in the book of life from the foundation of the world, who keep the commandments of God and hold the testimony of Jesus; and their names will not be blotted out, but confessed before the Father, and they will walk with him in white. And I heard a voice from heaven saying: 'Seal what the seven thunders have spoken, and⟧ ⟦do not write it.'⟧ But I will be silent ⟦about the rest⟧. For we are the brothers who came down from the living …
 
 **The fill.**
 
 - *On the letters.* 'For they are worthy' (l. 219); [ⲁⲧ]ⲙⲟⲩ, 'immortal' (l. 220); 'and great' three times (ll. 220–222); 'sons of men', 'disciples', 'image and', 'from the light', 'holy' (ll. 223–227); 'for from the beginning' and 'seed' (ll. 228–229). After the loss: 'but I will be silent' (ⲇⲉ stands) and 'for we are the brothers who came down' (ll. 231–233).
 - *'Immortality'.* ⲛ̄[…ⲁⲧ]ⲙⲟⲩ across ll. 219–220 is taken as ⲧⲙⲛ̄ⲧⲁⲧⲙⲟⲩ. Revelation has no word for it, so the Greek is ἀθανασία (1 Cor 15:53).
 - *The seed 'from the beginning'.* By rule R this is the seed written in the book of life ἀπὸ καταβολῆς κόσμου (Rev 13:8; 17:8).
-- *The silence.* The speaker breaks off. Rule R: the voice from heaven tells the seer, Σφράγισον ἃ ἐλάλησαν αἱ ἑπτὰ βρονταί, καὶ μὴ αὐτὰ γράψῃς (Rev 10:4); there is also the half-hour silence in heaven (8:1). The fill's 'you have spoken' turns 10:4 onto the speaker, who is sent and now sealed.
+- *The silence.* The speaker breaks off. Rule R: the voice from heaven tells the seer, Σφράγισον ἃ ἐλάλησαν αἱ ἑπτὰ βρονταί, καὶ μὴ αὐτὰ γράψῃς (Rev 10:4); there is also the half-hour silence in heaven (8:1). Stage 3's fill turned 10:4 onto the speaker ('what you have spoken'); the Coptic fit keeps 10:4's own words (§13).
 - *The Greek of l. 231.* It puts δέ second, as Greek requires; §3 prints the Coptic order.
+- *The Coptic fit (§13).* The seven letters before ϯⲛⲁⲕⲁⲣⲱⲉⲓ ⲇⲉ (l. 231) are ⲙ̄ⲡⲣ̄ⲥϩⲁⲓ̈ⲥⲟⲩ, 'do not write them' (Rev 10:4), and the eight before ⲉ: at l. 232 are ⲉⲧⲃⲉ ⲛ̄ⲕⲟⲟⲩ-, 'about the others'. So the ⲇⲉ that stands is the seal's own turn: the voice forbids the writing, and the writer keeps silence about the rest. The seal now speaks Rev 10:4's words, 'what the seven thunders have spoken', where stage 3 had 'what you have spoken'. The seed of l. 229 is the one σπέρμα Revelation has, the rest of the woman's seed, 'who keep the commandments of God and hold the testimony of Jesus' (12:17). Their names are not blotted out but confessed before the Father (3:5), and they walk in white (3:4), which is where l. 219's 'for they are worthy' (ἄξιοί εἰσιν) stands in Sardis's letter.
 
 ### L6 · after l. 245 (±15) · runs 10 → 11 · the undefiled, and the two witnesses
 
 **Greek.**
 
-… σύ, Μελχισέδεκ, ὁ ἱερεὺς τοῦ θεοῦ τοῦ ὑψίστου, ⟦καὶ οἱ μετὰ σοῦ⟧, οἳ ⟦μετὰ⟧ γυναικῶν ⟦οὐκ ἐμολύνθησανᴿ⟧²⁴²⁻²⁴³, ⟦ἄμωμοιᴿ⟧²⁴⁴ … ⟦οὗτοι οἱ ἀκολουθοῦντες τῷ ἀρνίῳ ὅπου ἂν ὑπάγῃ· οὗτοι ἠγοράσθησαν ἀπὸ τῶν ἀνθρώπων ἀπαρχὴ τῷ θεῷ καὶ τῷ ἀρνίῳ. καὶ δώσει τοῖς δυσὶν μάρτυσιν αὐτοῦ, καὶ προφητεύσουσιν ἡμέρας χιλίας διακοσίας ἑξήκοντα περιβεβλημένοι σάκκουςᴿ· οὗτοί εἰσιν αἱ δύο ἐλαῖαι καὶ αἱ δύο λυχνίαι αἱ ἐνώπιον τοῦ κυρίου τῆς γῆς ἑστῶτεςᴿ⟧²⁴⁵⁻²⁴⁶. οὗτοι οἱ δύο οἱ ἐκλελεγμένοι ἐν οὐδενὶ καιρῷ …
+… σύ, Μελχισέδεκ, ὁ ἱερεὺς τοῦ θεοῦ τοῦ ὑψίστου, ⟦καὶ οἱ μετὰ σοῦ⟧, οἳ ⟦μετὰ⟧ γυναικῶν ⟦οὐκ ἐμολύνθησανᴿ⟧²⁴²⁻²⁴³, ⟦ἄμωμοιᴿ⟧²⁴⁴ … ⟦καὶ ἐν τῷ στόματι αὐτῶν οὐχ εὑρέθη ψεῦδοςᴿ. οὗτοι οἱ ἀκολουθοῦντες τῷ ἀρνίῳ ὅπου ἂν ὑπάγῃ· οὗτοι ἠγοράσθησαν ἀπὸ τῶν ἀνθρώπων ἀπαρχὴ τῷ θεῷ καὶ τῷ ἀρνίῳ. καὶ δώσει τοῖς δυσὶν μάρτυσιν αὐτοῦ, καὶ προφητεύσουσιν ἡμέρας χιλίας διακοσίας ἑξήκοντα περιβεβλημένοι σάκκουςᴿ· οὗτοί εἰσιν αἱ δύο ἐλαῖαι καὶ αἱ δύο λυχνίαι αἱ ἐνώπιον τοῦ κυρίου τῆς γῆς ἑστῶτεςᴿ. καὶ εἴ τις αὐτοὺς θέλει ἀδικῆσαι, πῦρ ἐκπορεύεται ἐκ τοῦ στόματος αὐτῶνᴿ⟧²⁴⁵⁻²⁴⁶. οὗτοι οἱ δύο οἱ ἐκλελεγμένοι ἐν οὐδενὶ καιρῷ …
 
 **English.**
 
-… you, Melchizedek, the priest of God Most High, ⟦and those with you⟧, who ⟦were not defiled with⟧ women, ⟦blameless⟧ … ⟦These are they who follow the Lamb wherever he goes; these were purchased from among humankind as firstfruits for God and for the Lamb. And he will give power to his two witnesses, and they will prophesy for twelve hundred and sixty days, clothed in sackcloth. These are the two olive trees and the two lampstands that stand before the Lord of the earth⟧. These two who have been chosen will at no time …
+… you, Melchizedek, the priest of God Most High, ⟦and those with you⟧, who ⟦were not defiled with⟧ women, ⟦blameless⟧ … ⟦And in their mouth no lie was found. These are they who follow the Lamb wherever he goes; these were purchased from among humankind as firstfruits for God and for the Lamb. And he will give power to his two witnesses, and they will prophesy for twelve hundred and sixty days, clothed in sackcloth. These are the two olive trees and the two lampstands that stand before the Lord of the earth. And if anyone wishes to harm them, fire comes out of their mouth⟧. These two who have been chosen will at no time …
 
 **The fill.**
 
@@ -1281,16 +1290,17 @@ The fills keep to that sequence. Words come by rule R, and Hebrews and the easte
 - *Women and the 'un-'.* Rule R: οὗτοί εἰσιν οἳ μετὰ γυναικῶν οὐκ ἐμολύνθησαν… οὗτοι οἱ ἀκολουθοῦντες τῷ ἀρνίῳ… οὗτοι ἠγοράσθησαν… ἄμωμοί εἰσιν (Rev 14:4–5). The 'women' are on the letters. ⲙⲛ̄ⲧⲁⲧ- is taken as ⲙⲛ̄ⲧⲁⲧⲧⲱⲗⲙ̄, 'undefiledness', for 14:5's ἄμωμοι.
 - *The turn to the two.* Rev 14:4 says 'these' three times. Its 'these' hands on to Revelation's other 'these', οὗτοί εἰσιν αἱ δύο ἐλαῖαι (11:4), after the two witnesses clothed in sackcloth (11:3). That brings the reading to l. 247's 'these two', with the plague, war and mouth that stand in the same run (stage 1).
 - *Persons.* Rev 11:3 is in the first person (δώσω). The fill turns it to the third, as the brothers speak.
+- *The Coptic fit (§13).* ll. 242–245 are not construed (ⲛⲉⲛⲧⲁⲩⲙ̄, ⲛ̄ϩⲓⲁⲙⲉ ⲛ̄, ⲙⲛ̄ⲧⲁⲧ., ⲙ ⲙ̄); their open space is counted with the loss. ⲛⲉⲛⲧⲁⲩ- is an affirmative relative perfect, and Rev 14:4's 'were not defiled' wants a negative (ⲛⲉⲧⲉ ⲙ̄ⲡⲟⲩ-). The reading 'not defiled with women' stands on ⲛ̄ϩⲓⲁⲙⲉ and ⲙⲛ̄ⲧⲁⲧ- alone, and the Coptic proposed does not run through ⲛⲉⲛⲧⲁⲩⲙ̄. This is the weakest bound among the long losses. The block adds 'no lie was found in their mouth' (14:5) and the fire from the witnesses' mouth (11:5).
 
 ### L7 · after l. 468 (±22) · within run 14 · Thyatira's sentence, and the war in heaven
 
 **Greek.**
 
-… καὶ ⟦τινὰς ἔβαλεν εἰς θλῖψιν μεγάληνᴿ⟧⁴⁶³⁻⁴⁶⁴ … καὶ … ⟦καὶ τὰ τέκνα αὐτῶν⟧⁴⁶⁵ ἔδωκεν αὐτὰ ⟦τῷ θανάτῳᴿ⟧⁴⁶⁶, καὶ … καὶ ιγʹ … ⟦καὶ ἐγένετο πόλεμος ἐν τῷ οὐρανῷ· οἱ ἀρχάγγελοι τοῦ πολεμῆσαι μετὰ τοῦ δράκοντος, καὶ ὁ δράκων ἐπολέμησεν καὶ οἱ ἄγγελοι αὐτοῦ, καὶ οὐκ ἴσχυσαν, οὐδὲ τόπος εὑρέθη αὐτῶν ἔτι ἐν τῷ οὐρανῷᴿ. καὶ ἐδόθη τῷ ἀρχιστρατήγῳ τοῦ παντὸς⟧⁴⁶⁸⁻⁴⁶⁹ βαλεῖνᴿ αὐτὸν ⟦εἰς τὴν γῆν⟧, ἵνα ⟦θεωρήσῃς αὐτὸν ὡς ἀστραπὴν πεσόντα⟧⁴⁷⁰⁻⁴⁷²· ὅτι εὐθέως ⟦ἐβλήθη⟧ δι’ αὐτοῦ ⟦κάτω⟧, ὑποκάτω ⟦τῆς γῆς⟧⁴⁷³⁻⁴⁷⁵ …
+… καὶ ⟦τινὰς ἔβαλεν εἰς θλῖψιν μεγάληνᴿ⟧⁴⁶³⁻⁴⁶⁴ … καὶ … ⟦καὶ τὰ τέκνα αὐτῶν⟧⁴⁶⁵ ἔδωκεν αὐτὰ ⟦τῷ θανάτῳᴿ⟧⁴⁶⁶, καὶ … καὶ ιγʹ … ⟦καὶ σημεῖον μέγα ὤφθη ἐν τῷ οὐρανῷ, γυνὴ περιβεβλημένη τὸν ἥλιον· καὶ ἔτεκεν υἱὸν ἄρσεν, ὃς μέλλει ποιμαίνειν πάντα τὰ ἔθνη ἐν ῥάβδῳ σιδηρᾷᴿ, καὶ ἡρπάσθη τὸ τέκνον αὐτῆς πρὸς τὸν θεὸν καὶ πρὸς τὸν θρόνον αὐτοῦᴿ. καὶ ἐγένετο πόλεμος ἐν τῷ οὐρανῷ· οἱ ἀρχάγγελοι τοῦ πολεμῆσαι μετὰ τοῦ δράκοντος, καὶ ὁ δράκων ἐπολέμησεν καὶ οἱ ἄγγελοι αὐτοῦ, καὶ οὐκ ἴσχυσαν, οὐδὲ τόπος εὑρέθη αὐτῶν ἔτι ἐν τῷ οὐρανῷᴿ. τὸν δὲ δράκοντα τὸν μέγαν, τὸν ὄφιν τὸν ἀρχαῖον, τὸν καλούμενον Διάβολον καὶ τὸν Σατανᾶν, τὸν πλανῶντα τὴν οἰκουμένην ὅλην, οὗ ἡ οὐρὰ ἔσυρεν τὸ τρίτον τῶν ἀστέρων τοῦ οὐρανοῦ καὶ ἔβαλεν αὐτοὺς εἰς τὴν γῆνᴿ, ἐδόθη τῷ ἀρχιστρατήγῳ τοῦ παντὸς⟧⁴⁶⁸⁻⁴⁶⁹ βαλεῖνᴿ αὐτὸν ⟦εἰς τὴν γῆν⟧⁴⁷⁰, ἵνα ⟦θεωρήσῃς αὐτὸν⟧⁴⁷¹ ⟦ὡς ἀστραπὴν ἐκ τοῦ οὐρανοῦ πεσόντα⟧⁴⁷²· ὅτι εὐθέως ⟦ἐβλήθη κάτω⟧⁴⁷³ δι’ αὐτοῦ, ὑποκάτω ⟦τῆς γῆς⟧⁴⁷⁴⁻⁴⁷⁵ …
 
 **English.**
 
-… and ⟦some he cast into great tribulation⟧ … and … ⟦and their children⟧ he gave ⟦to death⟧, and … and thirteen … ⟦And there was war in heaven: the archangels fighting with the dragon, and the dragon fought, and his angels, and they did not prevail, nor was their place found any longer in heaven. And it was given to the commander-in-chief of the All⟧ to cast him ⟦to the earth⟧, so that you ⟦might see him fallen like lightning⟧; for at once ⟦he was cast⟧ down through him, beneath ⟦the earth⟧ …
+… and ⟦some he cast into great tribulation⟧ … and … ⟦and their children⟧ he gave ⟦to death⟧, and … and thirteen … ⟦And a great sign appeared in heaven: a woman clothed with the sun; and she bore a son, a male child, who is to shepherd all the nations with a rod of iron, and her child was caught up to God and to his throne. And there was war in heaven: the archangels fighting with the dragon, and the dragon fought, and his angels, and they did not prevail, nor was their place found any longer in heaven. And the great dragon, the ancient serpent, who is called Devil and Satan, the deceiver of the whole world, whose tail swept down the third of the stars of heaven and cast them to the earth: it was given to the commander-in-chief of the All⟧ to cast him ⟦to the earth⟧, so that you ⟦might see him⟧ ⟦fallen like lightning from heaven⟧; for at once ⟦he was cast down⟧ through him, beneath ⟦the earth⟧ …
 
 **The fill.**
 
@@ -1301,16 +1311,17 @@ The fills keep to that sequence. Words come by rule R, and Hebrews and the easte
 - *'Through him'.* The one through whom it is done is the text's own 'commander-in-chief of the All, Jesus Christ' (ll. 390–391), in the place Revelation gives to Michael.
 - *'So that you …'.* This is Melchizedek seeing the fall: ἐθεώρουν τὸν Σατανᾶν ὡς ἀστραπὴν ἐκ τοῦ οὐρανοῦ πεσόντα (Luke 10:18).
 - *'Beneath'.* Rule R ὑποκάτω, as in stage 1.
+- *The Coptic fit (§13).* After the loss each line takes the Coptic: ⲛⲟⲩϫⲉ ⲙ̄ⲙ[ⲟϥ ⲉϩⲣⲁⲓ̈ ⲉⲡⲕⲁϩ] (l. 470); [ϫ]ⲉⲕⲁ[ⲁⲥ] ⲉⲕ[ⲉⲛⲁⲩ ⲉⲣⲟϥ ⲉϥ-] (l. 471); the six letters before ⲣ at l. 472 are [ϩⲉ ϩⲱⲥ ⲉⲃ]ⲣ[ⲏϭⲉ], 'fallen like lightning', with 'from heaven' after it (Luke 10:18); [ϫ]ⲉ ⲛ̄ⲧⲉⲩⲛⲟⲩ [ⲁⲩⲛⲟϫϥ̄ ⲉⲡⲉⲥⲏⲧ] (l. 473). The block adds the sign of the woman clothed with the sun and her male child before the war (Rev 12:1, 5). That child 'is to shepherd all the nations with a rod of iron', Thyatira's promise (2:27), so the course runs on from Thyatira's sentence (ll. 463–468) to it. The dragon's titles (12:9) include ὁ πλανῶν, Thyatira's verb (2:20; ⲣ̄ⲡⲗⲁⲛⲁ, l. 461), and his tail's casting of the stars (12:4) before his own. 'Thirteen' (l. 468) is still open.
 
 ### L8 · after l. 475 (±22) · within run 14 · the voice in heaven: the accuser cast down
 
 **Greek.**
 
-… ⟦καὶ ἤκουσα φωνὴν μεγάλην ἐν τῷ οὐρανῷ λέγουσαν· Ἄρτι ἐγένετο ἡ σωτηρία καὶ ἡ βασιλεία τοῦ θεοῦ ἡμῶν καὶ ἡ ἐξουσία τοῦ Χριστοῦ αὐτοῦ, ὅτι ἐβλήθη ὁ κατήγωρ τῶν ἀδελφῶν ἡμῶν. καὶ αὐτοὶ ἐνίκησανᴿ αὐτὸν διὰ τὸ αἷμα τοῦ ἀρνίου καὶ διὰ τὸν λόγον τῆς μαρτυρίας αὐτῶν, καὶ οὐκ ἠγάπησαν τὴν ψυχὴν αὐτῶν ἄχρι θανάτου. οὐαὶ τὴν γῆν, ὅτι κατέβη ὁ διάβολος πρὸς ὑμᾶς ἔχων θυμὸν μέγανᴿ· ἐβλήθη⟧⁴⁷⁶ γὰρ ἐκ ⟦τοῦ τόπου⟧ τοῦ ὑπεράνω τοῦ οὐρανοῦ⁴⁷⁷⁻⁴⁷⁸ …
+… ⟦καὶ ἤκουσα φωνὴν μεγάλην ἐν τῷ οὐρανῷ λέγουσαν· Ἄρτι ἐγένετο ἡ σωτηρία καὶ ἡ βασιλεία τοῦ θεοῦ ἡμῶν καὶ ἡ ἐξουσία τοῦ Χριστοῦ αὐτοῦ, ὅτι ἐβλήθη ὁ κατήγωρ τῶν ἀδελφῶν ἡμῶν, ὁ κατηγορῶν αὐτοὺς ἐνώπιον τοῦ θεοῦ ἡμῶν ἡμέρας καὶ νυκτός. καὶ αὐτοὶ ἐνίκησανᴿ αὐτὸν διὰ τὸ αἷμα τοῦ ἀρνίου καὶ διὰ τὸν λόγον τῆς μαρτυρίας αὐτῶν, καὶ οὐκ ἠγάπησαν τὴν ψυχὴν αὐτῶν ἄχρι θανάτου. διὰ τοῦτο εὐφραίνεσθε, οὐρανοὶ καὶ οἱ ἐν αὐτοῖς σκηνοῦντες· οὐαὶ τὴν γῆν, ὅτι κατέβη ὁ διάβολος πρὸς ὑμᾶς ἔχων θυμὸν μέγαν, εἰδὼς ὅτι ὀλίγον καιρὸν ἔχειᴿ. καὶ ὅτε εἶδεν ὁ δράκων ὅτι ἐβλήθη εἰς τὴν γῆν, ἐδίωξεν τὴν γυναῖκα ἥτις ἔτεκεν τὸν ἄρσεναᴿ· ἐβλήθη⟧⁴⁷⁶ γὰρ ἐκ ⟦τοῦ τόπου⟧ τοῦ ὑπεράνω τοῦ οὐρανοῦ⁴⁷⁷⁻⁴⁷⁸ …
 
 **English.**
 
-… ⟦And I heard a great voice in heaven saying: 'Now has come the salvation and the kingdom of our God and the authority of his Christ, for the accuser of our brothers has been cast down. And they overcame him through the blood of the Lamb and through the word of their testimony, and they did not love their life unto death. Woe to the earth, for the devil has come down to you, having great wrath.' For he was cast⟧ out of ⟦the place⟧ that is above heaven …
+… ⟦And I heard a great voice in heaven saying: 'Now has come the salvation and the kingdom of our God and the authority of his Christ, for the accuser of our brothers has been cast down, who accuses them before our God day and night. And they overcame him through the blood of the Lamb and through the word of their testimony, and they did not love their life unto death. Rejoice, then, you heavens, and you who dwell in them! Woe to the earth, for the devil has come down to you, having great wrath, knowing that he has little time.' And when the dragon saw that he had been cast to the earth, he pursued the woman who had borne the male child; for he was cast⟧ out of ⟦the place⟧ that is above heaven …
 
 **The fill.**
 
@@ -1318,16 +1329,17 @@ The fills keep to that sequence. Words come by rule R, and Hebrews and the easte
 - *The course.* Rule R: the voice that follows the casting down (Rev 12:10–12). Its 'accuser of our brothers' is said of the text's own brothers (ll. 135, 232, 517).
 - *The overcoming.* 'They overcame him… and did not love their life unto death' carries the course into the passion (L9). It also answers the brothers' later word to Melchizedek, 'you overcame them, and they did not overcome you' (ll. 500–501, νικάω by rule R).
 - *'Out of the place … above heaven'.* This is 12:8's lost place: οὐδὲ τόπος εὑρέθη αὐτῶν ἔτι ἐν τῷ οὐρανῷ.
+- *The Coptic fit (§13).* l. 475's ⲡ[ after ϩⲁⲡⲉⲥⲏⲧ is not construed; its open space is counted with the loss. The voice (Rev 12:10–12) now runs whole: the accuser 'who accuses them before our God day and night' (12:10), and 'rejoice, you heavens' (12:12a). The course goes on to the dragon's pursuit of the woman who bore the male child (12:13), which the 'for he was cast out' of ll. 477–478 explains.
 
 ### L9 · after l. 478 (±26) · runs 14 → 15 · the finished testimony, and the arrest
 
 **Greek.**
 
-… ⟦καὶ ὅτε ἐτέλεσα τὴν μαρτυρίαν μου, τὸ θηρίον τὸ ἀναβαῖνον ἐκ τῆς ἀβύσσου ἐποίησεν μετ’ ἐμοῦ πόλεμονᴿ. καὶ ὑμεῖς, οἱ ἄρχοντες τοῦ αἰῶνος τούτου, ὡς ἐπὶ λῃστὴν ἐξήλθατε μετὰ μαχαιρῶν καὶ ξύλων συλλαβεῖν με, καὶ παρεδώκατέ με τοῖς ἔθνεσιν· καὶ ἐνεπτύσατε εἰς τὸ πρόσωπόν μου, καὶ ἐδήσατέ⟧⁴⁷⁹⁻⁴⁸⁰ με· καὶ ἐπατάξατέᴿ με ⟦καλάμῳᴿ⟧⁴⁸¹, ἐβάλετέᴿ με ⟦ἐπὶ τῆς πλατείας τῆς πόλεως τῆς μεγάλης ὡς⟧⁴⁸²⁻⁴⁸³ τὸ πτῶμα· καὶ [ἐσταυρώσατέ με] ἀπὸ ὥρας τρίτης …
+… ⟦καὶ ὅτε ἐτέλεσα τὴν μαρτυρίαν μου, τὸ θηρίον τὸ ἀναβαῖνον ἐκ τῆς ἀβύσσου ἐποίησεν μετ’ ἐμοῦ πόλεμον καὶ ἐνίκησέν μεᴿ, καὶ ἤνοιξεν τὸ στόμα αὐτοῦ εἰς βλασφημίας πρὸς τὸν θεόν, βλασφημῆσαι τὸ ὄνομα αὐτοῦ καὶ τὴν σκηνὴν αὐτοῦ, καὶ ἐδόθη αὐτῷ ἐξουσία ἐπὶ πᾶσαν φυλήνᴿ. καὶ ὑμεῖς, οἱ ἄρχοντες τοῦ αἰῶνος τούτου, ὡς ἐπὶ λῃστὴν ἐξήλθατε μετὰ μαχαιρῶν καὶ ξύλων συλλαβεῖν με, καὶ κατηγορήσατέ μου ἐνώπιον τοῦ θεοῦ ὑμῶν ἡμέρας καὶ νυκτόςᴿ, καὶ παρεδώκατέ με τοῖς ἔθνεσιν. ἐγὼ δέ, ὁ μάρτυς ὁ πιστὸς καὶ ἀληθινόςᴿ, ἁμαρτίαν οὐκ ἐποίησα, οὐδὲ εὑρέθη ψεῦδος ἐν τῷ στόματί μουᴿ· λοιδορούμενος οὐκ ἀντελοιδόρουν, πάσχων οὐκ ἠπείλουν, παρεδίδουν δὲ τῷ κρίνοντι δικαίως. καὶ ἐνεπτύσατε εἰς τὸ πρόσωπόν μου, καὶ⟧⁴⁷⁹ ⟦ἐδήσατέ⟧⁴⁸⁰ με· καὶ ἐπατάξατέᴿ με ⟦καλάμῳᴿ⟧⁴⁸¹, ἐβάλετέᴿ με ⟦ἐπὶ τῆς πλατείας τῆς πόλεως τῆς μεγάλης ὡς⟧⁴⁸²⁻⁴⁸³ τὸ πτῶμα· καὶ [ἐσταυρώσατέ με] ἀπὸ ὥρας τρίτης …
 
 **English.**
 
-… ⟦And when I had finished my testimony, the beast that comes up out of the abyss made war with me. And you, archons of this aeon, came out as against a robber, with swords and clubs, to seize me, and you handed me over to the nations; and you spat in my face, and bound⟧ me; and you struck me ⟦with a reed⟧, you threw me ⟦down in the street of the great city, as⟧ the corpse; and [you crucified me] from the third hour …
+… ⟦And when I had finished my testimony, the beast that comes up out of the abyss made war with me and overcame me, and it opened its mouth in blasphemies against God, to blaspheme his name and his dwelling, and authority was given it over every tribe. And you, archons of this aeon, came out as against a robber, with swords and clubs, to seize me, and you accused me before your god day and night, and you handed me over to the nations. But I, the faithful and true witness, did no sin, nor was a lie found in my mouth; reviled, I did not revile in return; suffering, I did not threaten, but I handed myself over to the one who judges justly. And you spat in my face, and⟧ ⟦bound⟧ me; and you struck me ⟦with a reed⟧, you threw me ⟦down in the street of the great city, as⟧ the corpse; and [you crucified me] from the third hour …
 
 **The fill.**
 
@@ -1336,16 +1348,17 @@ The fills keep to that sequence. Words come by rule R, and Hebrews and the easte
 - *Mark's arrest.* The first-person speech to those who seize him is Mark's: ὡς ἐπὶ λῃστὴν ἐξήλθατε μετὰ μαχαιρῶν καὶ ξύλων συλλαβεῖν με (14:48). Mark also gives the handing over to the nations (10:33) and the spitting (14:65; 15:19). The passion's clock is Mark's (§4.2).
 - *'You'.* The plural 'you' who strike and throw is addressed as the archons of this aeon: 1 Cor 2:8's rulers, who crucified (A10).
 - *'A reed'.* Mark's κάλαμος (15:19), and Revelation's κάλαμος ὅμοιος ῥάβδῳ (11:1), the verse before the two witnesses.
+- *The Coptic fit (§13).* The eight letters before ⲙ̄ⲙⲟⲉⲓ (l. 480) are ⲁⲧⲉⲧⲛ̄ⲙⲟⲩⲣ, 'you bound', the same second person plural as ll. 481–482. l. 478's open end is counted with the loss. The course: the beast's war and victory (11:7), its blasphemy and its authority over every tribe (13:6–7); the archons' accusation, with the accuser's 'day and night' (12:10) now theirs; the witness's silence under it, from 1 Peter 2:22–23, an eastern letter, with Revelation's 'lie' (14:5) for 1 Peter's 'deceit'. The witness is named 'the faithful and true witness', Laodicea's title for the speaker (3:14, rule R). That title leans on the seat, and is held as lightly as the seat is.
 
 ### L10 · after l. 493 (±14) · runs 15 → 16 · the spirit of life, and the brothers
 
 **Greek.**
 
-… καὶ μετὰ ταῦτα ἀνέστην ἐκ νεκρῶν· ⟦πνεῦ⟧μα ⟦ζωῆς⟧ ἐξῆλθεν ἐκ ⟦τοῦ θεοῦ καὶ⟧ εἰσῆλθεν εἰς ἐμέᴿ⁴⁸⁷⁻⁴⁸⁹ ⟦καὶ ἔστην ἐπὶ τοὺς πόδας μου⟧. ⟦καὶ⟧ οἱ ὀφθαλμοί μου εἶδον ⟦τὸν τόπον ὅπου ἔθηκάν με, καὶ οἱ ζητοῦντές με⟧ οὐχ εὗρον οὐδέν⁴⁹⁰⁻⁴⁹¹· ⟦καὶ τὸ πνεῦμα ἀνήνεγκέν⟧ με ἄνω⁴⁹²⁻⁴⁹³. ⟦καὶ φόβος μέγας ἐπέπεσεν ἐπὶ τοὺς θεωροῦντάς μεᴿ. καὶ ἦλθον πρός με οἱ ἀδελφοὶ οἱ ἐκ τῶν γενεῶν τῆς ζωῆς, καὶ⟧⁴⁹⁴ ἠσπάσαντό με …
+… καὶ μετὰ ταῦτα ἀνέστην ἐκ νεκρῶν· ⟦πνεῦ⟧μα ⟦ζωῆς⟧ ἐξῆλθεν ἐκ ⟦τοῦ θεοῦ καὶ⟧ εἰσῆλθεν εἰς ἐμέᴿ⁴⁸⁷⁻⁴⁸⁹ ⟦καὶ ἔστην ἐπὶ τοὺς πόδας μου⟧. ⟦καὶ⟧ οἱ ὀφθαλμοί μου εἶδον ⟦τὸν τόπον ὅπου ἔθηκάν με, καὶ οἱ ζητοῦντές με⟧ οὐχ εὗρον οὐδέν⁴⁹⁰⁻⁴⁹¹· ⟦καὶ ἀνέβην⟧ ἄνω ⟦ἐν τῇ νεφέλῃᴿ⟧⁴⁹², ⟦καὶ ἐθεώρησάν⟧ με ⟦οἱ⟧⁴⁹³ ⟦ἐχθροί μουᴿ, καὶ φόβος μέγας ἐπέπεσεν ἐπὶ τοὺς θεωροῦντάς μεᴿ. καὶ ἐν ἐκείνῃ τῇ ὥρᾳ ἐγένετο σεισμὸς μέγας, καὶ τὸ δέκατον τῆς πόλεως ἔπεσεν, καὶ ἀπεκτάνθησαν ἐν τῷ σεισμῷ ἑπτὰ χιλιάδες ἀνθρώπων, καὶ οἱ λοιποὶ ἔμφοβοι ἐγένοντο καὶ ἔδωκαν δόξαν τῷ θεῷ τοῦ οὐρανοῦᴿ. καὶ ἐγένετο ἡ βασιλεία τοῦ κόσμου τοῦ κυρίου ἡμῶν καὶ τοῦ Χριστοῦ αὐτοῦ, καὶ βασιλεύσει εἰς τοὺς αἰῶνας τῶν αἰώνωνᴿ. καὶ ἦλθον πρός με οἱ ἀδελφοὶ οἱ ἐκ τῶν γενεῶν τῆς ζωῆς, καὶ⟧⁴⁹⁴ ἠσπάσαντό με …
 
 **English.**
 
-… and after these things I rose from the dead; ⟦a spirit⟧ ⟦of life⟧ came out of ⟦God and⟧ entered into me, ⟦and I stood on my feet⟧. ⟦And⟧ my eyes saw ⟦the place where they had laid me, and those who sought me⟧ found nothing; ⟦and the spirit bore⟧ me up. ⟦And great fear fell on those who beheld me. And the brothers from the generations of life came to me, and⟧ they greeted me …
+… and after these things I rose from the dead; ⟦a spirit⟧ ⟦of life⟧ came out of ⟦God and⟧ entered into me, ⟦and I stood on my feet⟧. ⟦And⟧ my eyes saw ⟦the place where they had laid me, and those who sought me⟧ found nothing; ⟦and I went⟧ up ⟦in the cloud, and my enemies beheld⟧ me, ⟦and great fear fell on those who beheld me. And in that hour there was a great earthquake, and the tenth of the city fell, and seven thousand people were killed in the earthquake, and the rest became afraid and gave glory to the God of heaven. And the kingdom of the world became our Lord's and his Christ's, and he will reign for ever and ever. And the brothers from the generations of life came to me, and⟧ they greeted me …
 
 **The fill.**
 
@@ -1354,17 +1367,18 @@ The fills keep to that sequence. Words come by rule R, and Hebrews and the easte
 - *The other reading.* The letters admit ⲡⲁⲥⲱⲙⲁ, 'my body', as well. It would read 'my body came out of [the tomb]', and its 'into me' is harder to place.
 - *The empty place.* ⲗⲁⲁⲩ is 'anything' as well as 'anyone'. The fill reads 'found nothing' with ἴδε ὁ τόπος ὅπου ἔθηκαν αὐτόν (Mark 16:6) and οὐχ εὗρον τὸ σῶμα (Luke 24:3).
 - *The brothers.* They come 'from the generations of life', the text's own phrase at the close (ll. 517–518).
-- *Kept for the close.* The ascent of Rev 11:12 is not used here. It stays at the close, where the brothers go up (stage 1, run 16).
+- *The ascent.* Stage 3 kept Rev 11:12 for the close, where the brothers go up (stage 1, run 16). The Coptic fit puts the first person's ascent here, at ll. 492–493 (§13), so there are two: his, supplied, and the brothers', on the letters.
+- *The Coptic fit (§13).* ⲉϩⲣ[ⲁⲓ̈] (l. 492), with eleven letters before it, is [ⲁⲩⲱ ⲁⲓⲃⲱⲕ] ⲉϩⲣ[ⲁⲓ̈ ϩⲛ̄ ⲧϭⲏⲡⲉ], 'and I went up in the cloud' (Rev 11:12). The eleven before ⲙⲟⲉ[ⲓ] at l. 493 are [ⲁⲩⲑⲉⲱⲣⲉⲓ ⲙ̄]ⲙⲟⲉ[ⲓ], 'they beheld me', 11:12's ἐθεώρησαν in its own Greek verb. Stage 3 had 'the spirit bore me up'. The Coptic wants a verb whose object ⲙ̄ⲙⲟⲉⲓ stands a line after ⲉϩⲣⲁⲓ̈, and Revelation's next words give it. The block then takes 11:13 and 11:15 in their order.
 
 ### L11 · after l. 509 (±13) · within run 16 · the rest, and the offering
 
 **Greek.**
 
-… καὶ κατέλυσας τοὺς ἐχθρούς σου· … ⟦οὐκ ἕξουσιν⟧ ἀνάπαυσιν ⟦οὐδεμίαν ἡμέρας καὶ νυκτόςᴿ⟧⁵⁰⁴⁻⁵⁰⁵· ⟦σὺ δὲ ἀνήνεγκας τὴν προσφορὰν⟧ τὴν ζῶσαν καὶ ἁγίαν⁵⁰⁶, ⟦καὶ⟧ οἱ ὑψώσαντες ⟦τὴν καρδίαν αὐτῶν⟧ ἐν ⟦τῇ⟧ σαρκὶ⁵⁰⁷⁻⁵⁰⁸ ⟦ταπεινωθήσονται⟧ … ⟦σὺ δὲ ἀναπαύσῃ ἐκ τῶν κόπων σου, καὶ τὰ ἔργα σου ἀκολουθεῖ μετὰ σοῦᴿ. μένε οὖν ἐν ὑπομονῇᴿ καὶ ἐν ταῖς προσευχαῖς ἡμέρας καὶ νυκτός, καὶ⟧⁵⁰⁹⁻⁵¹⁰ ἐν τῇ προσφορᾷ, ἐργαζόμενος τὸ ἀγαθόν, νηστεύων ἐν ταῖς νηστείαις …
+… καὶ κατέλυσας τοὺς ἐχθρούς σου· … ⟦οὐκ ἕξουσιν⟧ ἀνάπαυσιν ⟦οὐδεμίαν ἡμέρας καὶ νυκτόςᴿ⟧⁵⁰⁴⁻⁵⁰⁵· ⟦σὺ δὲ ἀνήνεγκας τὴν προσφορὰν⟧ τὴν ζῶσαν καὶ ἁγίαν⁵⁰⁶, ⟦καὶ⟧ οἱ ὑψώσαντες ⟦τὴν καρδίαν αὐτῶν⟧ ἐν ⟦τῇ⟧ σαρκὶ⁵⁰⁷⁻⁵⁰⁸ ⟦ταπεινωθήσονται⟧. ⟦καὶ οἱ⟧ εἴκοσι ⟦τέσσαρες πρεσβύτεροι⟧⁵⁰⁹ ⟦ἔπεσαν καὶ προσεκύνησαν ἐνώπιον τοῦ θρόνου, ἔχοντες φιάλας χρυσᾶς γεμούσας θυμιαμάτων, αἵ εἰσιν αἱ προσευχαὶ τῶν ἁγίωνᴿ. καὶ ἄλλος ἄγγελος ἐστάθη ἐπὶ τοῦ θυσιαστηρίου, καὶ ἀνέβη ὁ καπνὸς τῶν θυμιαμάτων ταῖς προσευχαῖς ἐνώπιον τοῦ θεοῦᴿ. μακάριος ὁ γρηγορῶνᴿ καὶ μένων ἐν τῇ ὑπομονῇᴿ καὶ ἐν ταῖς προσευχαῖς ἡμέρας καὶ νυκτός, καὶ⟧⁵¹⁰ ἐν τῇ προσφορᾷ, ἐργαζόμενος τὸ ἀγαθόν, νηστεύων ἐν ταῖς νηστείαις …
 
 **English.**
 
-… and you destroyed your enemies … ⟦they will have no⟧ rest ⟦at all, day or night⟧; ⟦but you have offered the offering⟧ that is living and holy; ⟦and⟧ those who exalted ⟦their heart⟧ in ⟦the⟧ flesh ⟦will be brought low⟧ … ⟦But you will rest from your labours, and your works follow with you. Remain, then, in endurance and in prayers day and night, and⟧ in the offering, working at what is good, fasting with the fasts …
+… and you destroyed your enemies … ⟦they will have no⟧ rest ⟦at all, day or night⟧; ⟦but you have offered the offering⟧ that is living and holy; ⟦and⟧ those who exalted ⟦their heart⟧ in ⟦the⟧ flesh ⟦will be brought low⟧. ⟦And the⟧ twenty⟦-four elders fell down and worshipped before the throne, holding golden bowls full of incense, which are the prayers of the saints. And another angel stood at the altar, and the smoke of the incense went up with the prayers before God. Blessed is the one who keeps watch and remains in endurance and in the prayers day and night, and⟧ in the offering, working at what is good, fasting with the fasts …
 
 **The fill.**
 
@@ -1372,9 +1386,9 @@ The fills keep to that sequence. Words come by rule R, and Hebrews and the easte
 - *No rest.* Rule R: οὐκ ἔχουσιν ἀνάπαυσιν ἡμέρας καὶ νυκτός, of those who worship the beast and its image (Rev 14:11), said of the enemies destroyed.
 - *The living and holy offering.* It is the text's own προσφορὰ ζῶσα (ll. 136–137), with θυσίαν ζῶσαν ἁγίαν (Rom 12:1) as a relation.
 - *'Exalted the heart'.* ϫⲓⲥⲉ ϩⲏⲧ=. Babylon says ἐν τῇ καρδίᾳ αὐτῆς, 'I sit a queen' (Rev 18:7): a relation.
-- *The rest.* The faithful's rest is Rev 14:13: ἵνα ἀναπαήσονται ἐκ τῶν κόπων αὐτῶν· τὰ γὰρ ἔργα αὐτῶν ἀκολουθεῖ μετ’ αὐτῶν. It is two verses after the no-rest of the worshippers.
+- *The rest.* Stage 3 gave the faithful's rest (Rev 14:13) to the one addressed, in the second person. The third person of ll. 511–513 does not allow it, and the fit drops it (§13).
 - *Endurance and prayer.* ὑπομονή is the letters' word (2:2–3, 19; 3:10), and the text's own ὑπέμεινας (ll. 501–502). Prayer 'day and night' answers the accuser who accuses ἡμέρας καὶ νυκτός (12:10, L8).
-- *Not used.* ⲧⲉ…ⲗ ⲛ̄ⲛⲟⲩ (l. 504) and ϫⲟⲩ (l. 509).
+- *The Coptic fit (§13).* ϫⲟⲩ (l. 509), with four letters before it, is [ⲁⲩⲱ ⲡ]ϫⲟⲩ[ⲧ ⲁϥⲧⲟⲟⲩ], 'and the twenty-four', the elders (Rev 4:4; 5:8; 11:16). After the loss the run's ⲉϥⲣ̄ ϩⲱⲃ … ⲉϥⲣ̄ⲛⲏⲥⲧⲉⲩⲉ, 'he working … he fasting', is third person singular, and stage 3's 'remain, then' was second person. The fill now ends on a third-person subject, 'blessed is the one who keeps watch' (16:15), so the participles are his. The incense the elders hold is the prayers of the saints (5:8), and its smoke rises with them before God (8:3–4), so the course reaches 'the offering' of l. 511. ⲧⲉ…ⲗ ⲛ̄ⲛⲟⲩ (l. 504) is still unused.
 
 ## 7. The frame
 
@@ -1544,9 +1558,9 @@ Revelation is itself an apocalypse in the frame of a letter: Ἰωάνης τα�
 
 There is one difference in the seals. Revelation's last command is Μὴ σφραγίσῃς τοὺς λόγους (22:10). Melchizedek's last command is "reveal them to no one in the flesh" (ll. 513–516).
 
-**7. What the fills are.** 42% of the Greek is supplied (ChatGPT). The long fills show what this procedure composes around the remains. Their fluency in Revelation's words cannot show that those words once filled the losses.
-- *Size.* The size table (§6) is a first constraint and a rough one: 2.5 Greek words to a Coptic line is a proxy.
-- *A stronger test.* Propose Coptic wording for each fill, fitted to the space line by line, and keep the edge letters that stand. The letters the fills do not use are open constraints for that test (§12.3).
+**7. What the fills are.** Half of the Greek is supplied (42% at ChatGPT's count, 50% after the Coptic fit, §13). The long fills show what this procedure composes around the remains. Their fluency in Revelation's words cannot show that those words once filled the losses.
+- *Size.* The 2.5-word count of §6 was wrong. The text's own runs give about four Greek words to a line, and the long fills were about two fifths short.
+- *The stronger test, run.* Coptic wording proposed for each long fill and fitted line by line (§13). Every long fill is now within a line of its space, and most of the edge letters are used. The fit tests length and letters, not whether the words stood there.
 
 **8. What is left.**
 - The 108 gaps of the Greek. Most are a word or two inside runs whose neighbours carry no course.
@@ -1634,13 +1648,13 @@ Jehozadak's line is the Zadokite high priesthood. The text names two who are cho
 - a first-person passion with the corpse, the Coptic's own πτῶμα (ll. 480–493);
 - the brothers going up above all the heavens (ll. 517–520).
 
-These warrant the comparison with Revelation 11 before any fill is read. The comparison has its limit on the letters (ChatGPT): the ones who go up at the end are the brothers, and the passion's "I" is not named on the letters. To call the speaker of the passion one of the two, or the brothers' going up the witnesses' going up, needs an argument about who these figures are. The letters do not make that argument.
+These warrant the comparison with Revelation 11 before any fill is read. The comparison has its limit on the letters (ChatGPT): the ones who go up at the end are the brothers, and the passion's "I" is not named on the letters. To call the speaker of the passion one of the two, or the brothers' going up the witnesses' going up, needs an argument about who these figures are. The letters do not make that argument. The Coptic fit (§13) gives the passion's "I" an ascent of its own at ll. 492–493; that ascent is supplied, and the one on the letters is still the brothers'.
 
 **Melchizedek as witness** (stage 3, L6, L9, L10: supplied, kept apart from the above). The fills make the first-person passion the two witnesses' passion, in Revelation 11's order:
 - the finished testimony and the beast's war (11:7);
 - the corpse in the street (11:8);
 - the spirit of life entering, and standing (11:11);
-- the going up (11:12, at the close).
+- the going up in the cloud, beheld by the enemies (11:12; L10, at the Coptic fit's reading of ll. 492–493), and the earthquake (11:13).
 
 The letters already carry two things: the corpse, πτῶμα, and Revelation's verbs of striking and throwing, by rule R (πατάσσω is order-dependent, §12.2). §4.5 set the identity reading aside at l. 314, where the words name a likeness of the high priest. The fills bring it back: in the reconstruction, the one who speaks the passion is one of "these two who have been chosen", and is Melchizedek. That identification is supplied, not read. Its ground is the fills' course (Rev 11:7–11) and the read-through's one writer (§8). On the letters the passion's "I" is unnamed, and the brothers greet the high priest after it (l. 497).
 
@@ -1663,10 +1677,11 @@ Two more relations of Zechariah: Matthew's "from the blood of righteous Abel to 
 - **Stage 5, done** (§8). The letter is printed whole in MELCHIZEDEK-LETTER-v0.1.md.
 - **Readers' reports on v0.5.** Taken in at §12.
 - **Next, if wanted.**
-  - **A Coptic fit of the fills.** Proposed Coptic wording for each fill, fitted line by line to the space, keeping the edge letters that stand and accounting for the open constraints of §12.3. This is the physical test the size table only approximates (ChatGPT).
+  - **The Coptic fit of the long fills: done** (stage 6, §13). The fills were about two fifths short and are recomposed to fit.
+  - **The Coptic fit of the short gaps.** The fills inside the broken lines of §5 were sized by the same wrong count and are not yet fitted.
   - **A seat-neutral recomposition of the fills.** The long fills recomposed under a seat-neutral order and compared afterwards with Laodicea's and Thyatira's letters. This finishes DeepSeek's test, which §12.2 has run only on the choices made on the letters.
   - **An edition file in Philip's manner.**
-  - **A deposit**, only on Lee Sharks's word, with byline and venue asked first, and presented under the status at the head of this file, not as the kind of object #1835 and #1844 are. The readers agree that 42% of the text is fills, and that the circle is real. Both are named in the files, but they bear on a deposit more than on a working file.
+  - **A deposit**, only on Lee Sharks's word, with the venue asked first (the byline is set at the head of this file), and presented under the status at the head of this file, not as the kind of object #1835 and #1844 are. The readers agree that 42% of the text is fills (50% since §13), and that the circle is real. Both are named in the files, but they bear on a deposit more than on a working file.
 
 ## 12. Readers' reports on v0.5 (DeepSeek, ChatGPT), and what is done with them
 
@@ -1745,22 +1760,236 @@ Lee Sharks passed both reports at 12:31. Each point is checked before it is take
 
 ### 12.3 The open letter constraints
 
-These are the letters on the page that the fills of §5–§6 do not use. A Coptic fit of the fills (§11) has to account for each.
+These are the letters on the page that the fills of §5–§6 did not use at v0.6. A Coptic fit has to account for each. The last column says what the fit of the long fills did with them (§13); the short gaps are not yet fitted.
 
-| Seat line | Letters | Where |
-|---|---|---|
-| 24 | ⲙⲟ | A4 |
-| 67, 70, 71 | ⲗⲟ; ⲙⲛ̄; ⲙⲟⲟ[ⲩ] | L1 |
-| 80 | ⲟⲩ | L2 |
-| 147–150 | ⲛⲉ; ⲓⲛ; ϩ: ⲧⲱⲥ ⲧ; ⲉϫ | L3 |
-| 161, 163 | …ⲟⲥ ⲛ̄ⲛ̄ⲙ̄.; .. | L4 |
-| 182–184, 188 | ⲛⲧ; ⲁⲛ; ⲛ; ⲱ | B2 |
-| 381 | ⲛⲛⲁⲣ | C1 |
-| 393 | -ⲧⲉⲓⲁ | C2 |
-| 455 | ⲉⲛⲉⲕⲙⲟ… | C9 |
-| 465, 468 | ⲁⲛⲁ.ⲟⲩ; ⲓⲅ ("thirteen") | L7 |
-| 472 | ⲣ | L7 |
-| 504, 509 | ⲧⲉ…ⲗ ⲛ̄ⲛⲟⲩ; ϫⲟⲩ | L11 |
+| Seat line | Letters | Where | After the Coptic fit |
+|---|---|---|---|
+| 24 | ⲙⲟ | A4 | short gap, not yet fitted |
+| 67, 70, 71 | ⲗⲟ; ⲙⲛ̄; ⲙⲟⲟ[ⲩ] | L1 | used: ⲡⲗⲟⲅⲟⲥ; ⲙⲛ̄ⲛ̄ⲥⲁ; ⲙⲟⲟ[ⲩⲧ] |
+| 69 | ⲛ̄ⲣⲙ̄ | L1 | reread: the construct ⲣⲙ̄ⲛ̄ϩⲏⲧ, not ⲛ̄ⲣⲱⲙⲉ |
+| 80 | ⲟⲩ | L2 | used: ⲁⲩⲟⲩⲱϣⲧ |
+| 147–150 | ⲛⲉ; ⲓⲛ; ϩ: ⲧⲱⲥ ⲧ; ⲉϫ | L3 | not construed |
+| 161, 163 | …ⲟⲥ ⲛ̄ⲛ̄ⲙ̄.; .. | L4 | not construed |
+| 182–184, 188 | ⲛⲧ; ⲁⲛ; ⲛ; ⲱ | B2 | short gap, not yet fitted |
+| 242–245 | ⲛⲉⲛⲧⲁⲩⲙ̄; ⲛ̄ϩⲓⲁⲙⲉ ⲛ̄; ⲙⲛ̄ⲧⲁⲧ.; ⲙ ⲙ̄ | L6 | not construed; ⲛⲉⲛⲧⲁⲩ- is affirmative against Rev 14:4's negative |
+| 381 | ⲛⲛⲁⲣ | C1 | short gap, not yet fitted |
+| 393 | -ⲧⲉⲓⲁ | C2 | short gap, not yet fitted |
+| 455 | ⲉⲛⲉⲕⲙⲟ… | C9 | short gap, not yet fitted |
+| 465, 468 | ⲁⲛⲁ.ⲟⲩ; ⲓⲅ ("thirteen") | L7 | not construed |
+| 472 | ⲣ | L7 | used: ⲉⲃⲣⲏϭⲉ, 'lightning' |
+| 475 | ⲡ | L8 | not construed |
+| 504, 509 | ⲧⲉ…ⲗ ⲛ̄ⲛⲟⲩ; ϫⲟⲩ | L11 | ϫⲟⲩ used: ⲡϫⲟⲩⲧ ⲁϥⲧⲟⲟⲩ, 'the twenty-four'; l. 504 not construed |
+
+## 13. The Coptic fit of the long fills (stage 6)
+
+Lee Sharks, 12:58: "lets fit the proposed coptic wording and recompose the long fills".
+
+**What it does.** For each long loss, Sahidic wording is proposed for the fill and laid against the seat (`melchizedek_coptic.py`):
+- The broken lines on either side are construed one at a time. Every letter that stands keeps its place, and the instrument checks that the letters outside the supplied brackets are the seat's own, in order.
+- The lost lines take the rest as one block.
+- A lost line counts 18.56 letters: the mean of the 226 seat lines that are complete or completed by the editors (sd 1.82, range 10–24). A broken line that is not construed counts its open space, and its letters are reported as unused.
+
+**What it can and cannot see.** It sees length and the edge letters. The Coptic is TACHYON's, proposed for this test in ordinary Sahidic, and it is not an edition of the lost text. Whether the codex would have said it so is not tested.
+
+The fit covers the long losses only. The fills inside the broken lines of the short gaps (§5) were sized by the same count and are not yet fitted; they are next.
+
+**The count was wrong.** Stage 3 sized the fills at two and a half Greek words to a Coptic line (§6). ChatGPT called that a rough proxy (§12.1, ChatGPT 4).
+
+The text's own runs measure it. The best-kept runs (1, 6, 12, 16) give 4.5–5.0 Coptic letters to a Greek word; runs with many gaps run higher, because their lacunae count as letters with no Greek beside them. So a line carries about four Greek words.
+
+Stage 3's fills, put into Coptic before any change, came out short in all eleven places. The shortfalls ran from 3.9 to 15.1 lines, 74 lines in all against 188 lost: about two fifths of the space. The recomposed fills fit within a line in all eleven.
+
+**The calibration, run by run.** Letters are counted with the editors' restorations and their counted gaps; words are the run's Greek outside the marks for lost text.
+
+| Run | Lines | Coptic letters | Greek words | Gaps | Letters a word |
+|---|---|---|---|---|---|
+| 1 | 5–16 | 180 | 40 | 4 | 4.50 |
+| 2 | 18–32 | 177 | 17 | 11 | 10.41 |
+| 3 | 34–54 | 287 | 55 | 14 | 5.22 |
+| 4 | 56–67 | 209 | 26 | 6 | 8.04 |
+| 5 | 69–82 | 175 | 33 | 4 | 5.30 |
+| 6 | 84–150 | 1184 | 258 | 20 | 4.59 |
+| 7 | 152–180 | 436 | 71 | 24 | 6.14 |
+| 8 | 190–205 | 291 | 57 | 12 | 5.11 |
+| 9 | 213–229 | 254 | 45 | 16 | 5.64 |
+| 10 | 231–245 | 205 | 29 | 11 | 7.07 |
+| 11 | 247–289 | 723 | 128 | 18 | 5.65 |
+| 12 | 289–392 | 1694 | 339 | 42 | 5.00 |
+| 13 | 393–432 | 522 | 60 | 43 | 8.70 |
+| 14 | 434–478 | 429 | 65 | 48 | 6.60 |
+| 15 | 480–493 | 250 | 39 | 13 | 6.41 |
+| 16 | 495–520 | 406 | 89 | 10 | 4.56 |
+
+**The fit.** Space is the lost lines at 18.56 letters, plus the open space of any broken line not construed. The last but one column is the recomposed block against that space, in lines.
+
+| Join | Lost lines | Space (letters) | Stage 3 in Coptic (lines) | Recomposed (letters) | Recomposed (lines) | Edge lines construed |
+|---|---|---|---|---|---|---|
+| L1 | ±16 | 297 | -4.5 | 279 | -1.0 | 66, 67, 69, 70, 71 |
+| L2 | ±16 | 297 | -5.0 | 287 | -0.5 | 78, 79, 80, 81, 82 |
+| L3 | ±14 | 331 | -9.0 | 329 | -0.1 | 145, 152, 153, 154 |
+| L4 | ±14 | 260 | -5.2 | 264 | +0.2 | 164, 165, 167, 168, 169 |
+| L5 | ±16 | 297 | -5.4 | 281 | -0.9 | 231, 232 |
+| L6 | ±15 | 343 | -3.9 | 341 | -0.1 | – |
+| L7 | ±22 | 408 | -7.2 | 414 | +0.3 | 470, 471, 472, 473 |
+| L8 | ±22 | 419 | -8.6 | 434 | +0.8 | – |
+| L9 | ±26 | 491 | -15.1 | 488 | -0.2 | 480 |
+| L10 | ±14 | 260 | -6.1 | 257 | -0.2 | 492, 493 |
+| L11 | ±13 | 241 | -4.3 | 250 | +0.5 | 509 |
+
+**What the fit changed.**
+- *Edge letters now used:*
+  - ⲗⲟ (l. 67), the Word of God;
+  - ⲛ̄ⲣⲙ̄, ⲙⲛ̄, ⲙⲟⲟ[ⲩⲧ] ⲛ̄- (ll. 69–71);
+  - ⲟⲩ and ⲛⲁⲩ (ll. 80–81);
+  - ⲕⲟⲥⲙⲟⲥ, ⲛⲟⲙⲟⲥ, ⲉⲧⲛⲏⲩ (ll. 152–154);
+  - ⲉⲩ- (l. 164); ⲁⲓⲧ-, ϩⲓⲧⲟⲟⲧ-, ⲛ̄ⲧⲉ ⲡ- (ll. 167–169);
+  - ⲇⲉ and -ⲉ (ll. 231–232);
+  - ⲉϩⲣⲁⲓ̈ and ⲙ̄ⲙⲟⲉⲓ (ll. 492–493);
+  - ⲣ (l. 472), ⲉⲃⲣⲏϭⲉ, 'lightning';
+  - ϫⲟⲩ (l. 509).
+- *Readings corrected:*
+  - ⲛ̄ⲣⲙ̄ (l. 69) is a construct, not ⲛ̄ⲣⲱⲙⲉ (L1).
+  - The seal speaks Rev 10:4's own words (L5).
+  - The 'I' goes up in the cloud at ll. 492–493, beheld by the enemies (L10, Rev 11:12).
+  - The participles after l. 511 are third person, so the fill ends on 'blessed is the one who keeps watch' (L11).
+- *Still unused:*
+  - ll. 147–150;
+  - ll. 161 and 163;
+  - ll. 242–245, where ⲛⲉⲛⲧⲁⲩ- is affirmative against Rev 14:4's negative: the weakest bound (L6);
+  - the ⲡ of l. 475;
+  - ⲧⲉ…ⲗ ⲛ̄ⲛⲟⲩ (l. 504);
+  - 'thirteen' (l. 468).
+- *The share of fills.* The long fills grew by about two fifths, so more of the letter is supplied than v0.6 said (MELCHIZEDEK-LETTER, proportions). The added matter keeps each fill's course in Revelation and rule R's order, and adds no new source.
+
+### L1
+
+| Line | Seat | Proposed (supplied in ⟦ ⟧) | Letters |
+|---|---|---|---|
+| 66 | `[ⲉⲃⲟⲗ ϩ\ⲛ̅ ⲛⲉⲧ/]ⲙ̣ⲟⲟⲩ[ⲧ/` | ⟦ⲉⲃⲟⲗ ϩⲛ̄ ⲛⲉⲧ⟧ⲙⲟⲟⲩ⟦ⲧ ⲁⲩⲱ⟧ | 17 |
+| 67 | `[ &`11+-$    ]ⲗ̣ⲟ̣[` | ⟦ⲡⲉϥⲣⲁⲛ ⲡⲉ ⲡ⟧ⲗⲟ⟦ⲅⲟⲥ ⲙ̄ⲡⲛⲟⲩ⟧- | 19 |
+| 69 | `\ⲛ̅ⲣ\ⲙ̅[` | ⲛ̄ⲣⲙ̄⟦ⲛ̄ϩⲏⲧ ⲙⲛ̄ ⲛ̄ⲥⲟⲫⲟⲥ ⲁⲩⲱ⟧ | 18 |
+| 70 | `ⲙ̣\ⲛ̣̅[` | ⲙⲛ̄⟦ⲛ̄ⲥⲁ ⲧⲣⲉϥⲧⲱⲱⲛ ϩⲛ̄ ⲛⲉⲧ⟧- | 18 |
+| 71 | `ⲙ̣ⲟⲟ[ⲩ.]ⲛ[ &`10+-$   \ⲙ̅ⲙⲁ]` | ⲙⲟⲟ⟦ⲩⲧ⟧ⲛ̄⟦ϥⲥⲱⲟⲩϩ ⲉϩⲟⲩⲛ ⲙ̄ⲙⲁ⟧ | 20 |
+
+**The lost lines (±16), 279 letters, 15.0 lines:**
+
+> ⲧⲉ ⲁⲩⲱ ϥⲛⲁⲕⲱ ⲛ̄ⲧⲉϥⲟⲩⲛⲁⲙ ⲉϫⲱⲓ̈ ⲛ̄ϥϫⲟⲟⲥ ϫⲉ ⲙ̄ⲡⲣ̄ⲣ̄ϩⲟⲧⲉ ⲁⲛⲟⲕ ⲡⲉ ⲡϣⲟⲣⲡ̄ ⲁⲩⲱ ⲧϩⲁⲉ ⲁⲩⲱ ⲡⲉⲧⲟⲛϩ̄ ⲁⲩⲱ ⲁⲓⲙⲟⲩ ⲁⲩⲱ ⲉⲓⲥ ϩⲏⲏⲧⲉ ϯⲟⲛϩ̄ ϣⲁ ⲉⲛⲉϩ ⲛ̄ⲉⲛⲉϩ ⲁⲩⲱ ⲟⲩⲛ̄ⲧⲁⲓ̈ ⲙ̄ⲙⲁⲩ ⲛ̄ⲛ̄ϣⲟϣⲧ̄ ⲙ̄ⲡⲙⲟⲩ ⲙⲛ̄ ⲁⲙⲛ̄ⲧⲉ ⲥϩⲁⲓ̈ ϭⲉ ⲛ̄ⲛⲉⲛⲧⲁⲕⲛⲁⲩ ⲉⲣⲟⲟⲩ ⲙⲛ̄ ⲛⲉⲧϣⲟⲟⲡ ⲙⲛ̄ ⲛⲉⲧⲛⲁϣⲱⲡⲉ ⲙⲛ̄ⲛ̄ⲥⲁ ⲛⲁⲓ̈ ⲁⲩⲱ ϥⲛⲁⲟⲩⲱⲛϩ̄ ⲉⲃⲟⲗ ϩⲛ̄ ⲧⲙⲏⲧⲉ ⲛ̄ⲛ̄ⲗⲩⲭⲛⲓⲁ ⲉⲧⲉ ⲛⲁⲓ̈ ⲛⲉ ⲛ̄ⲉⲕⲕⲗⲏⲥⲓⲁ ⲁⲩⲱ ϥⲛⲁϭⲱⲗⲡ̄ ⲉⲃⲟⲗ ⲙ̄ⲡⲙⲩⲥⲧⲏⲣⲓⲟⲛ ⲙ̄ⲡⲥⲁϣϥ̄ ⲛ̄ⲥⲓⲟⲩ ⲙⲛ̄ ⲧⲥⲁϣϥⲉ ⲛ̄ⲗⲩⲭⲛⲓⲁ ⲛ̄
+
+### L2
+
+| Line | Seat | Proposed (supplied in ⟦ ⟧) | Letters |
+|---|---|---|---|
+| 78 | `ϩⲁⲡ̣ⲉ̣[ⲥ]ⲏⲧ/ \ⲙ̅ⲡⲕⲁϩ [` | ϩⲁⲡⲉ⟦ⲥ⟧ⲏⲧ ⲙ̄ⲡⲕⲁϩ ⟦ⲉⲩϫⲱ ⲙ̄⟧- | 17 |
+| 79 | `..[....]ⲟⲟⲩ ⲙ̣[\ⲛ̅` | ⟦ⲙⲟⲥ ϫⲉ ⲡⲉ⟧ⲟⲟⲩ ⲙ⟦ⲛ̄ ⲡⲁⲙⲁϩⲧⲉ ϣⲁ⟧ | 21 |
+| 80 | `[......]ⲟⲩ[` | ⟦ⲉⲛⲉϩ ⲁⲩ⟧ⲟⲩ⟦ⲱϣⲧ̄ ⲛⲁϥ⟧ | 14 |
+| 81 | `[....] ⲛⲁⲩ [` | ⟦ⲁⲩⲱ ⲁⲓ⟧ ⲛⲁⲩ ⟦ⲉⲡϩⲓⲉⲓⲃ⟧ | 15 |
+| 82 | `[.....]ⲙⲉ̣[` | ⟦ⲡⲁⲓ̈ ⲉⲧ⟧ⲙⲉ ⟦ⲙ̄ⲙⲟⲟⲩ ⲁⲩⲱ ⲁϥ⟧- | 17 |
+
+**The lost lines (±16), 287 letters, 15.5 lines:**
+
+> ⲃⲟⲗⲟⲩ ⲉⲃⲟⲗ ϩⲛ̄ ⲛⲉⲩⲛⲟⲃⲉ ϩⲙ̄ ⲡⲉϥⲥⲛⲟϥ ⲁⲩⲱ ⲁⲓⲥⲱⲧⲙ̄ ⲉⲧⲥⲙⲏ ⲛ̄ϩⲁϩ ⲛ̄ⲁⲅⲅⲉⲗⲟⲥ ⲉⲩϫⲱ ⲙ̄ⲙⲟⲥ ϫⲉ ϥⲙ̄ⲡϣⲁ ⲛ̄ϭⲓ ⲡϩⲓⲉⲓⲃ ⲉⲛⲧⲁⲩϣⲁⲁⲧϥ̄ ⲉϫⲓ ⲛ̄ⲧϭⲟⲙ ⲙⲛ̄ ⲡⲉⲟⲟⲩ ⲙⲛ̄ ⲡⲥⲙⲟⲩ ⲁⲩⲱ ⲥⲉϫⲱ ⲛ̄ⲟⲩϩⲱⲥ ⲛ̄ⲃⲣ̄ⲣⲉ ⲉⲩϫⲱ ⲙ̄ⲙⲟⲥ ϫⲉ ⲕⲙ̄ⲡϣⲁ ⲉϫⲓ ⲙ̄ⲡϫⲱⲱⲙⲉ ⲁⲩⲱ ⲉⲟⲩⲱⲛ ⲛ̄ⲛⲉϥⲥⲫⲣⲁⲅⲓⲥ ϫⲉ ⲁⲩϣⲁⲁⲧⲕ̄ ⲁⲩⲱ ⲁⲕϣⲟⲡ ⲙ̄ⲡⲛⲟⲩⲧⲉ ϩⲙ̄ ⲡⲉⲕⲥⲛⲟϥ ⲉⲃⲟⲗ ϩⲛ̄ ⲫⲩⲗⲏ ⲛⲓⲙ ⲙⲛ̄ ⲁⲥⲡⲉ ⲛⲓⲙ ⲙⲛ̄ ⲗⲁⲟⲥ ⲛⲓⲙ ⲙⲛ̄ ϩⲉⲑⲛⲟⲥ ⲛⲓⲙ ⲁⲩⲱ ⲁⲕⲁⲁⲩ ⲙ̄ⲡⲉⲛⲛⲟⲩⲧⲉ ⲛ̄ⲟⲩⲙⲛ̄ⲧⲉⲣⲟ ⲙⲛ̄ ϩⲉⲛⲟⲩⲏⲏⲃ ⲛⲁⲓ̈ ⲛⲉ
+
+### L3
+
+| Line | Seat | Proposed (supplied in ⟦ ⟧) | Letters |
+|---|---|---|---|
+| 145 | `[ⲉⲡⲓ]ⲱⲧ/ \ⲙ̅ⲡⲧⲏ̣[ⲣ]\ϥ̣̅ [` | ⟦ⲉⲡⲓ⟧ⲱⲧ ⲙ̄ⲡⲧⲏ⟦ⲣ⟧ϥ̄ ⟦ⲉⲓⲙⲏⲧⲓ⟧ | 17 |
+| 152 | `[......]ⲟⲥⲙ[` | ⟦ⲛⲉⲧϩⲙ̄ ⲡⲕ⟧ⲟⲥⲙ⟦ⲟⲥ ⲙⲛ̄ ⲛⲉⲧ⟧ | 17 |
+| 153 | `[.....]ⲙ̣ⲟⲥ .[` | ⟦ϩⲙ̄ ⲡⲛⲟ⟧ⲙⲟⲥ ⟦ⲛ̄ⲧⲟⲟⲩ ⲛⲉ⟧ | 15 |
+| 154 | `[.....] ⲉϫⲓ ⲃ[ⲁⲡⲧⲓⲥⲙⲁ` | ⟦ⲉⲧⲛⲏⲩ⟧ ⲉϫⲓ ⲃ⟦ⲁⲡⲧⲓⲥⲙⲁ⟧ | 16 |
+
+Not construed, counted as open space: l. 146 `[...] \ⲛ̅ⲧⲡⲓⲥⲧ̣[ⲓⲥ`; l. 147 `[...].[..]ⲛ̣ⲉ.[`; l. 148 `[....]ⲓ̣ⲛ̣[`; l. 149 `[.]ϩ: ⲧ̣ⲱⲥ ⲧ[`; l. 150 `[.....]ⲉϫ[`.
+
+**The lost lines (±14), 329 letters, 13.9 lines:**
+
+> ⲛ̄ⲧⲁⲩⲧⲃ̄ⲃⲟⲟⲩ ⲅⲁⲣ ϩⲓⲧⲛ̄ ⲧⲡⲣⲟⲥⲫⲟⲣⲁ ⲙ̄ⲡⲉϥⲥⲱⲙⲁ ⲛ̄ⲟⲩⲥⲟⲡ ⲙⲁⲣⲟⲩⲡⲣⲟⲥⲉⲣⲭⲉ ϭⲉ ϩⲛ̄ ⲟⲩϩⲏⲧ ⲙ̄ⲙⲉ ϩⲛ̄ ⲟⲩⲡⲗⲏⲣⲟⲫⲟⲣⲓⲁ ⲛ̄ⲡⲓⲥⲧⲓⲥ ⲉⲁⲩϫⲱⲕⲙ̄ ⲙ̄ⲡⲥⲱⲙⲁ ϩⲛ̄ ⲟⲩⲙⲟⲟⲩ ⲉϥⲧⲟⲩⲃⲏⲩ ⲙⲁⲣⲟⲩⲁⲙⲁϩⲧⲉ ⲛ̄ⲧϩⲟⲙⲟⲗⲟⲅⲓⲁ ⲛ̄ⲧⲉϩⲉⲗⲡⲓⲥ ⲛⲁⲓ̈ ⲛⲉ ⲛⲉⲛⲧⲁⲩⲉⲓⲱ ⲛ̄ⲛⲉⲩⲥⲧⲟⲗⲏ ⲁⲩⲟⲩⲟⲃϣⲟⲩ ϩⲙ̄ ⲡⲉⲥⲛⲟϥ ⲙ̄ⲡϩⲓⲉⲓⲃ ⲉⲧⲃⲉ ⲡⲁⲓ̈ ⲥⲉⲁϩⲉⲣⲁⲧⲟⲩ ⲙ̄ⲡⲉⲙⲧⲟ ⲉⲃⲟⲗ ⲙ̄ⲡⲑⲣⲟⲛⲟⲥ ⲙ̄ⲡⲛⲟⲩⲧⲉ ⲁⲩⲱ ⲡϩⲓⲉⲓⲃ ⲡⲉⲧⲛⲁϫⲓⲙⲟⲉⲓⲧ ϩⲏⲧⲟⲩ ⲉϩⲉⲛⲡⲏⲅⲏ ⲙ̄ⲙⲟⲟⲩ ⲙ̄ⲡⲱⲛϩ̄ ⲁⲩⲱ ⲡⲉⲧⲟⲃⲉ ⲙⲁⲣⲉϥⲉⲓ ⲡⲉⲧⲟⲩⲱϣ ⲙⲁⲣⲉϥϫⲓ ⲙ̄ⲡⲙⲟⲟⲩ ⲙ̄ⲡⲱⲛϩ̄ ϩⲛ̄ ⲟⲩⲇⲱⲣⲉⲁ
+
+### L4
+
+| Line | Seat | Proposed (supplied in ⟦ ⟧) | Letters |
+|---|---|---|---|
+| 164 | `[.....ⲃⲁⲡⲧⲓⲥ]ⲙⲁ ⲉⲩ.[` | ⟦ⲛⲉⲧϫⲓ ⲃⲁⲡⲧⲓⲥ⟧ⲙⲁ ⲉⲩ⟦ϥⲓ⟧ | 17 |
+| 165 | `[ &`10+-$   ⲉ]ϫ̣\ⲛ̅ [` | ⟦ⲙ̄ⲡⲉϥⲣⲁⲛ ϩⲓ⟧ϫⲛ̄ ⟦ⲛⲉⲩϩⲏ⟧ | 16 |
+| 167 | `[ &`10+-$   ]ⲁⲓⲧ.[` | ⟦ⲉⲧⲉⲧⲛ̄ϣⲁⲛ⟧ⲁⲓⲧ⟦ⲉⲓ ⲙ̄ⲙⲟϥ⟧ | 17 |
+| 168 | `[ &`10+-$   ]ϩ\ⲓ̅ⲧⲟ̣[ⲟⲧ%` | ⟦ϥⲥⲱⲧⲙ̄ ⲉⲣⲱⲧⲛ̄⟧ ϩⲓⲧⲟ⟦ⲟⲧϥ̄ ⲙ̄⟧ | 18 |
+| 169 | `[ &`10+-$   ]\ⲛ̅ⲧⲉ ⲡ̣[` | ⟦ⲡϣⲏⲣⲉ ⲙ̄ⲙⲉ⟧ ⲛ̄ⲧⲉ ⲡ⟦ⲉⲓⲱⲧ⟧ | 16 |
+
+**The lost lines (±14), 264 letters, 14.2 lines:**
+
+> ⲥⲉⲛⲁⲟⲩϫⲁⲓ̈ ⲁⲩⲱ ⲛⲉϥϩⲙ̄ϩⲁⲗ ⲛⲁϣⲙ̄ϣⲉ ⲙ̄ⲙⲟϥ ⲁⲩⲱ ⲥⲉⲛⲁⲛⲁⲩ ⲉⲡⲉϥϩⲟ ⲁⲩⲱ ⲛ̄ⲛⲉ ⲟⲩϣⲏ ϣⲱⲡⲉ ϫⲉ ϫⲉ ⲡϫⲟⲉⲓⲥ ⲡⲛⲟⲩⲧⲉ ⲡⲉⲧⲛⲁⲣ̄ⲟⲩⲟⲉⲓⲛ ⲉⲣⲟⲟⲩ ⲁⲩⲱ ⲥⲉⲛⲁⲣ̄ⲣ̄ⲣⲟ ϣⲁ ⲉⲛⲉϩ ⲧⲉⲛⲟⲩ ⲅⲁⲣ ⲡⲃⲁⲡⲧⲓⲥⲙⲁ ⲡⲉⲧⲧⲟⲩϫⲟ ⲙ̄ⲙⲟⲟⲩ ϩⲓⲧⲛ̄ ⲧⲁⲛⲁⲥⲧⲁⲥⲓⲥ ⲛ̄ⲓ̄ⲥ̄ ⲡⲉⲭ̄ⲥ̄ ⲡⲉⲧϣⲟⲟⲡ ϩⲓ ⲟⲩⲛⲁⲙ ⲙ̄ⲡⲛⲟⲩⲧⲉ ⲉⲁⲩϩⲩⲡⲟⲧⲁⲥⲥⲉ ⲛⲁϥ ⲛ̄ϭⲓ ⲛ̄ⲁⲅⲅⲉⲗⲟⲥ ⲙⲛ̄ ⲛ̄ⲉⲝⲟⲩⲥⲓⲁ ⲙⲛ̄ ⲛ̄ϭⲟⲙ ⲁⲩⲱ ⲧⲁⲓ̈ ⲧⲉ ⲧⲡⲁⲣⲣⲏⲥⲓⲁ ⲉⲧⲉ ⲟⲩⲛ̄ⲧⲏⲧⲛ̄ ⲙ̄ⲙⲁⲩ ϩⲁⲧⲉϥϩⲏ ϫⲉ
+
+### L5
+
+| Line | Seat | Proposed (supplied in ⟦ ⟧) | Letters |
+|---|---|---|---|
+| 231 | `[ &`7+-$ ] ϯⲛⲁⲕⲁⲣⲱⲉⲓ ⲇⲉ` | ⟦ⲙ̄ⲡⲣ̄ⲥϩⲁⲓ̈ⲥⲟⲩ⟧ ϯⲛⲁⲕⲁⲣⲱⲉⲓ ⲇⲉ | 21 |
+| 232 | `[ &`8+-$  ]ⲉ: ⲁⲛⲟⲛ ⲅⲁⲣ ⲛ[ⲉ]` | ⟦ⲉⲧⲃⲉ ⲛ̄ⲕⲟⲟⲩ⟧ⲉ: ⲁⲛⲟⲛ ⲅⲁⲣ ⲛ⟦ⲉ⟧ | 19 |
+
+**The lost lines (±16), 281 letters, 15.1 lines:**
+
+> ⲙ̄ⲡⲱⲛϩ̄ ⲛⲁⲓ̈ ⲉⲛⲧⲁⲩⲥϩⲁⲓ̈ ⲛ̄ⲛⲉⲩⲣⲁⲛ ϩⲙ̄ ⲡϫⲱⲱⲙⲉ ⲙ̄ⲡⲱⲛϩ̄ ϫⲓⲛ ⲧⲕⲁⲧⲁⲃⲟⲗⲏ ⲙ̄ⲡⲕⲟⲥⲙⲟⲥ ⲛⲁⲓ̈ ⲉⲧϩⲁⲣⲉϩ ⲉⲛⲉⲛⲧⲟⲗⲏ ⲙ̄ⲡⲛⲟⲩⲧⲉ ⲁⲩⲱ ⲉⲩⲁⲙⲁϩⲧⲉ ⲛ̄ⲧⲙⲛ̄ⲧⲙⲛ̄ⲧⲣⲉ ⲛ̄ⲓ̄ⲥ̄ ⲁⲩⲱ ⲛ̄ⲥⲉⲛⲁϥⲱⲧⲉ ⲁⲛ ⲉⲃⲟⲗ ⲛ̄ⲛⲉⲩⲣⲁⲛ ⲁⲗⲗⲁ ⲥⲉⲛⲁⲟⲩⲟⲛϩⲟⲩ ⲉⲃⲟⲗ ⲙ̄ⲡⲉⲙⲧⲟ ⲉⲃⲟⲗ ⲙ̄ⲡⲉⲓⲱⲧ ⲁⲩⲱ ⲥⲉⲛⲁⲙⲟⲟϣⲉ ⲛⲙ̄ⲙⲁϥ ϩⲛ̄ ϩⲉⲛϩⲟⲉⲓⲧⲉ ⲉⲩⲟⲩⲟⲃϣ̄ ⲁⲩⲱ ⲁⲓⲥⲱⲧⲙ̄ ⲉⲩⲥⲙⲏ ⲉⲃⲟⲗ ϩⲛ̄ ⲧⲡⲉ ⲉⲥϫⲱ ⲙ̄ⲙⲟⲥ ϫⲉ ⲁⲣⲓⲥⲫⲣⲁⲅⲓⲍⲉ ⲛ̄ⲛⲉⲛⲧⲁⲩϣⲁϫⲉ ⲙ̄ⲙⲟⲟⲩ ⲛ̄ϭⲓ ⲡⲥⲁϣϥ̄ ⲛ̄ϩⲣⲟⲩⲃⲃⲁⲓ̈ ⲁⲩⲱ
+
+### L6
+
+Not construed, counted as open space: l. 241 `\ⲙ̅ⲡⲛⲟⲩⲧⲉ̣ [ⲉⲧ/ϫⲟⲥⲉ`; l. 242 `ⲛⲉⲛⲧⲁⲩ\ⲙ̅[`; l. 243 `\ⲛ̅ϩⲓⲁⲙⲉ \ⲛ̅[`; l. 244 `ⲙ\ⲛ̅ⲧ/ⲁⲧ.[`; l. 245 `ⲙ̣[.] \ⲙ̣̅[`.
+
+**The lost lines (±15), 341 letters, 14.9 lines:**
+
+> ⲉⲧϫⲟⲥⲉ ⲙⲛ̄ ⲛⲉⲧⲛⲙ̄ⲙⲁⲕ ⲛⲉⲧⲉ ⲙ̄ⲡⲟⲩϫⲱϩⲙ̄ ⲙⲛ̄ ϩⲓⲟⲙⲉ ⲉⲩⲟ ⲛ̄ⲁⲧⲧⲱⲗⲙ̄ ⲁⲩⲱ ⲙ̄ⲡⲟⲩϩⲉ ⲉⲩϭⲟⲗ ϩⲛ̄ ⲧⲟⲩⲧⲁⲡⲣⲟ ⲛⲁⲓ̈ ⲛⲉ ⲉⲧⲟⲩⲏϩ ⲛ̄ⲥⲁ ⲡϩⲓⲉⲓⲃ ⲉⲙⲁ ⲛⲓⲙ ⲉⲧϥⲛⲁⲃⲱⲕ ⲉⲣⲟⲟⲩ ⲛⲁⲓ̈ ⲛⲉⲛⲧⲁⲩϣⲟⲡⲟⲩ ⲉⲃⲟⲗ ϩⲛ̄ ⲛ̄ⲣⲱⲙⲉ ⲛ̄ⲁⲡⲁⲣⲭⲏ ⲙ̄ⲡⲛⲟⲩⲧⲉ ⲙⲛ̄ ⲡϩⲓⲉⲓⲃ ⲁⲩⲱ ϥⲛⲁϯ ⲛ̄ⲧⲉϥϭⲟⲙ ⲙ̄ⲡⲉϥⲙⲛ̄ⲧⲣⲉ ⲥⲛⲁⲩ ⲁⲩⲱ ⲥⲉⲛⲁⲡⲣⲟⲫⲏⲧⲉⲩⲉ ⲛ̄ϣⲟ ⲙⲛ̄ ϣⲏⲧ ⲙⲛ̄ ⲥⲉ ⲛ̄ϩⲟⲟⲩ ⲉⲩϭⲟⲟⲗⲉ ⲛ̄ϩⲉⲛⲥⲁⲕⲕⲟⲥ ⲛⲁⲓ̈ ⲛⲉ ⲡⲃⲱ ⲛ̄ϫⲟⲉⲓⲧ ⲥⲛⲁⲩ ⲙⲛ̄ ⲧⲗⲩⲭⲛⲓⲁ ⲥⲛⲧⲉ ⲉⲧⲁϩⲉⲣⲁⲧⲟⲩ ⲙ̄ⲡⲉⲙⲧⲟ ⲉⲃⲟⲗ ⲙ̄ⲡϫⲟⲉⲓⲥ ⲙ̄ⲡⲕⲁϩ ⲁⲩⲱ ⲡⲉⲧⲟⲩⲱϣ ⲉϫⲓ ϭⲟⲛⲥ ⲛⲁⲩ ϣⲁⲣⲉ ⲟⲩⲕⲱϩⲧ̄ ⲉⲓ ⲉⲃⲟⲗ ϩⲛ̄ ⲧⲟⲩⲧⲁⲡⲣⲟ
+
+### L7
+
+| Line | Seat | Proposed (supplied in ⟦ ⟧) | Letters |
+|---|---|---|---|
+| 470 | `ⲛ̣ⲟⲩϫⲉ \ⲙ̅ⲙ[ⲟϥ` | ⲛⲟⲩϫⲉ ⲙ̄ⲙ⟦ⲟϥ ⲉϩⲣⲁⲓ̈ ⲉⲡⲕⲁϩ⟧ | 19 |
+| 471 | `[ϫ]ⲉⲕⲁ[ⲁⲥ] ⲉⲕ[` | ⟦ϫ⟧ⲉⲕⲁ⟦ⲁⲥ⟧ ⲉⲕ⟦ⲉⲛⲁⲩ ⲉⲣⲟϥ ⲉϥ⟧ | 18 |
+| 472 | `[......]ⲣ̣[` | ⟦ϩⲉ ϩⲱⲥ ⲉⲃ⟧ⲣ⟦ⲏϭⲉ ⲉⲃⲟⲗ ϩⲛ̄ ⲧⲡⲉ⟧ | 20 |
+| 473 | `[ϫ]ⲉ \ⲛ̅ⲧⲉⲩⲛⲟⲩ [` | ⟦ϫ⟧ⲉ ⲛ̄ⲧⲉⲩⲛⲟⲩ ⟦ⲁⲩⲛⲟϫϥ̄ ⲉⲡⲉⲥⲏⲧ⟧ | 21 |
+
+**The lost lines (±22), 414 letters, 22.3 lines:**
+
+> ⲁⲩⲱ ⲁⲩⲛⲟϭ ⲙ̄ⲙⲁⲉⲓⲛ ⲟⲩⲱⲛϩ̄ ⲉⲃⲟⲗ ϩⲛ̄ ⲧⲡⲉ ⲟⲩⲥϩⲓⲙⲉ ⲉⲥϭⲟⲟⲗⲉ ⲙ̄ⲡⲣⲏ ⲁⲥϫⲡⲟ ⲛ̄ⲟⲩϣⲏⲣⲉ ⲛ̄ϩⲟⲟⲩⲧ ⲡⲁⲓ̈ ⲉⲧⲛⲁⲙⲟⲟⲛⲉ ⲛ̄ϩⲉⲑⲛⲟⲥ ⲧⲏⲣⲟⲩ ϩⲛ̄ ⲟⲩϭⲉⲣⲱⲃ ⲙ̄ⲡⲉⲛⲓⲡⲉ ⲁⲩⲱ ⲁⲩⲧⲱⲣⲡ̄ ⲙ̄ⲡⲉⲥϣⲏⲣⲉ ϣⲁ ⲡⲛⲟⲩⲧⲉ ⲙⲛ̄ ⲡⲉϥⲑⲣⲟⲛⲟⲥ ⲁⲩⲱ ⲁⲩⲡⲟⲗⲉⲙⲟⲥ ϣⲱⲡⲉ ϩⲛ̄ ⲧⲡⲉ ⲛ̄ⲁⲣⲭⲁⲅⲅⲉⲗⲟⲥ ⲉⲧⲣⲉⲩⲡⲟⲗⲉⲙⲉⲓ ⲙⲛ̄ ⲡⲇⲣⲁⲕⲱⲛ ⲁⲩⲱ ⲁⲡⲇⲣⲁⲕⲱⲛ ⲡⲟⲗⲉⲙⲉⲓ ⲙⲛ̄ ⲛⲉϥⲁⲅⲅⲉⲗⲟⲥ ⲁⲩⲱ ⲙ̄ⲡⲟⲩϭⲙ̄ϭⲟⲙ ⲟⲩⲇⲉ ⲙ̄ⲡⲟⲩϩⲉ ⲉⲡⲟⲩⲙⲁ ϫⲉ ϩⲛ̄ ⲧⲡⲉ ⲡⲛⲟϭ ⲇⲉ ⲛ̄ⲇⲣⲁⲕⲱⲛ ⲡϩⲟϥ ⲛ̄ϣⲟⲣⲡ̄ ⲡⲉⲧⲟⲩⲙⲟⲩⲧⲉ ⲉⲣⲟϥ ϫⲉ ⲡⲇⲓⲁⲃⲟⲗⲟⲥ ⲁⲩⲱ ⲡⲥⲁⲧⲁⲛⲁⲥ ⲡⲉⲧⲡⲗⲁⲛⲁ ⲛ̄ⲧⲟⲓⲕⲟⲩⲙⲉⲛⲏ ⲧⲏⲣⲥ̄ ⲡⲁⲓ̈ ⲉⲛⲧⲁ ⲡⲉϥⲥⲁⲧ ⲥⲱⲕ ⲙ̄ⲡⲙⲁϩϣⲟⲙⲛ̄ⲧ ⲛ̄ⲛ̄ⲥⲓⲟⲩ ⲛ̄ⲧⲡⲉ ⲁϥⲛⲟϫⲟⲩ ⲉϫⲙ̄ ⲡⲕⲁϩ ⲁⲩϯ ⲙ̄ⲡⲁⲣⲭⲓⲥⲧⲣⲁⲧⲏⲅⲟⲥ ⲙ̄ⲡⲧⲏⲣϥ̄ ⲉ
+
+### L8
+
+Not construed, counted as open space: l. 475 `[ϩⲁⲡⲉ]ⲥ̣ⲏⲧ/ ⲡ[`.
+
+**The lost lines (±22), 434 letters, 22.8 lines:**
+
+> ⲁⲩⲱ ⲁⲓⲥⲱⲧⲙ̄ ⲉⲩⲛⲟϭ ⲛ̄ⲥⲙⲏ ϩⲛ̄ ⲧⲡⲉ ⲉⲥϫⲱ ⲙ̄ⲙⲟⲥ ϫⲉ ⲧⲉⲛⲟⲩ ⲁⲡⲟⲩϫⲁⲓ̈ ϣⲱⲡⲉ ⲙⲛ̄ ⲧⲙⲛ̄ⲧⲉⲣⲟ ⲙ̄ⲡⲉⲛⲛⲟⲩⲧⲉ ⲙⲛ̄ ⲧⲉⲝⲟⲩⲥⲓⲁ ⲙ̄ⲡⲉϥⲭ̄ⲥ̄ ϫⲉ ⲁⲩⲛⲟⲩϫⲉ ⲉⲃⲟⲗ ⲙ̄ⲡⲕⲁⲧⲏⲅⲟⲣⲟⲥ ⲛ̄ⲛⲉⲛⲥⲛⲏⲩ ⲡⲉⲧⲕⲁⲧⲏⲅⲟⲣⲉⲓ ⲙ̄ⲙⲟⲟⲩ ⲙ̄ⲡⲉⲙⲧⲟ ⲉⲃⲟⲗ ⲙ̄ⲡⲉⲛⲛⲟⲩⲧⲉ ⲙ̄ⲡⲉϩⲟⲟⲩ ⲙⲛ̄ ⲧⲉⲩϣⲏ ⲁⲩⲱ ⲛ̄ⲧⲟⲟⲩ ⲁⲩϫⲣⲟ ⲉⲣⲟϥ ⲉⲧⲃⲉ ⲡⲉⲥⲛⲟϥ ⲙ̄ⲡϩⲓⲉⲓⲃ ⲁⲩⲱ ⲉⲧⲃⲉ ⲡϣⲁϫⲉ ⲛ̄ⲧⲉⲩⲙⲛ̄ⲧⲙⲛ̄ⲧⲣⲉ ⲁⲩⲱ ⲙ̄ⲡⲟⲩⲙⲉⲣⲉ ⲧⲉⲩⲯⲩⲭⲏ ϣⲁ ⲡⲙⲟⲩ ⲉⲧⲃⲉ ⲡⲁⲓ̈ ⲉⲩⲫⲣⲁⲛⲉ ⲛ̄ⲙ̄ⲡⲏⲩⲉ ⲙⲛ̄ ⲛⲉⲧⲟⲩⲏϩ ⲛ̄ϩⲏⲧⲟⲩ ⲟⲩⲟⲓ ⲙ̄ⲡⲕⲁϩ ϫⲉ ⲁⲡⲇⲓⲁⲃⲟⲗⲟⲥ ⲉⲓ ⲉⲡⲉⲥⲏⲧ ϣⲁⲣⲱⲧⲛ̄ ⲉⲩⲛ̄ⲧⲁϥ ⲙ̄ⲙⲁⲩ ⲛ̄ⲟⲩⲛⲟϭ ⲛ̄ϭⲱⲛⲧ ⲉϥⲥⲟⲟⲩⲛ ϫⲉ ⲟⲩⲕⲟⲩⲓ̈ ⲡⲉ ⲡⲉϥⲟⲩⲟⲉⲓϣ ⲁⲩⲱ ⲛ̄ⲧⲉⲣⲉ ⲡⲇⲣⲁⲕⲱⲛ ⲛⲁⲩ ϫⲉ ⲁⲩⲛⲟϫϥ̄ ⲉⲡⲕⲁϩ ⲁϥⲡⲱⲧ ⲛ̄ⲥⲁ ⲧⲉⲥϩⲓⲙⲉ ⲛ̄ⲧⲁⲥϫⲡⲉ ⲡϣⲏⲣⲉ ⲛ̄ϩⲟⲟⲩⲧ ⲁⲩⲛⲟϫϥ̄
+
+### L9
+
+| Line | Seat | Proposed (supplied in ⟦ ⟧) | Letters |
+|---|---|---|---|
+| 480 | `[ &`8+-$  ]\ⲙ̣̅ⲙ̣ⲟⲉⲓ: ⲁⲩⲱ` | ⟦ⲁⲧⲉⲧⲛ̄ⲙⲟⲩⲣ⟧ⲙ̄ⲙⲟⲉⲓ: ⲁⲩⲱ | 17 |
+
+Not construed, counted as open space: l. 478 `[ⲉ]ⲧ̣\ⲙ̅ ⲡⲥⲁ̣ⲛ[ⲧⲡⲉ`.
+
+**The lost lines (±26), 488 letters, 25.8 lines:**
+
+> ⲁⲩⲱ ⲛ̄ⲧⲉⲣⲓϫⲱⲕ ⲉⲃⲟⲗ ⲛ̄ⲧⲁⲙⲛ̄ⲧⲙⲛ̄ⲧⲣⲉ ⲁⲡⲑⲏⲣⲓⲟⲛ ⲉⲧⲛⲏⲩ ⲉϩⲣⲁⲓ̈ ϩⲛ̄ ⲡⲛⲟⲩⲛ ⲉⲓⲣⲉ ⲛ̄ⲟⲩⲡⲟⲗⲉⲙⲟⲥ ⲛⲙ̄ⲙⲁⲓ̈ ⲁⲩⲱ ⲁϥϫⲣⲟ ⲉⲣⲟⲓ̈ ⲁⲩⲱ ⲁϥⲟⲩⲱⲛ ⲛ̄ⲣⲱϥ ϩⲛ̄ ϩⲉⲛϫⲓⲟⲩⲁ ⲉϩⲟⲩⲛ ⲉⲡⲛⲟⲩⲧⲉ ⲉϫⲓⲟⲩⲁ ⲉⲡⲉϥⲣⲁⲛ ⲙⲛ̄ ⲧⲉϥⲥⲕⲏⲛⲏ ⲁⲩⲱ ⲁⲩϯ ⲛⲁϥ ⲛ̄ⲟⲩⲉⲝⲟⲩⲥⲓⲁ ⲉϫⲛ̄ ⲫⲩⲗⲏ ⲛⲓⲙ ⲁⲩⲱ ⲛ̄ⲧⲱⲧⲛ̄ ⲛ̄ⲁⲣⲭⲱⲛ ⲙ̄ⲡⲉⲓⲁⲓⲱⲛ ⲁⲧⲉⲧⲛ̄ⲉⲓ ⲉⲃⲟⲗ ϩⲱⲥ ⲉϫⲛ̄ ⲟⲩⲥⲟⲛⲉ ⲙⲛ̄ ϩⲉⲛⲥⲏϥⲉ ⲙⲛ̄ ϩⲉⲛϣⲉ ⲉⲧⲣⲉⲧⲛ̄ⲁⲙⲁϩⲧⲉ ⲙ̄ⲙⲟⲉⲓ ⲁⲩⲱ ⲁⲧⲉⲧⲛ̄ⲕⲁⲧⲏⲅⲟⲣⲉⲓ ⲙ̄ⲙⲟⲉⲓ ⲙ̄ⲡⲉⲙⲧⲟ ⲉⲃⲟⲗ ⲙ̄ⲡⲉⲧⲛ̄ⲛⲟⲩⲧⲉ ⲙ̄ⲡⲉϩⲟⲟⲩ ⲙⲛ̄ ⲧⲉⲩϣⲏ ⲁⲩⲱ ⲁⲧⲉⲧⲛ̄ⲧⲁⲁⲧ ⲉⲧⲟⲟⲧⲟⲩ ⲛ̄ⲛ̄ϩⲉⲑⲛⲟⲥ ⲁⲛⲟⲕ ⲇⲉ ⲡⲙⲛ̄ⲧⲣⲉ ⲙ̄ⲡⲓⲥⲧⲟⲥ ⲁⲩⲱ ⲙ̄ⲙⲉ ⲙ̄ⲡⲓⲣ̄ ⲛⲟⲃⲉ ⲟⲩⲇⲉ ⲙ̄ⲡⲟⲩϩⲉ ⲉⲩϭⲟⲗ ϩⲛ̄ ⲧⲁⲧⲁⲡⲣⲟ ⲉⲩⲥⲁϩⲟⲩ ⲙ̄ⲙⲟⲉⲓ ⲙ̄ⲡⲓⲥⲁϩⲟⲩ ⲉⲓϣⲡ̄ϩⲓⲥⲉ ⲙ̄ⲡⲓⲁⲡⲉⲓⲗⲉⲓ ⲁⲗⲗⲁ ⲁⲓⲧⲁⲁⲧ ⲉⲧⲟⲟⲧϥ̄ ⲙ̄ⲡⲉⲧⲕⲣⲓⲛⲉ ϩⲛ̄ ⲟⲩⲇⲓⲕⲁⲓⲟⲥⲩⲛⲏ ⲁⲩⲱ ⲁⲧⲉⲧⲛ̄ⲧⲁϥ ⲉϩⲟⲩⲛ ⲉⲡⲁϩⲟ ⲁⲩⲱ
+
+### L10
+
+| Line | Seat | Proposed (supplied in ⟦ ⟧) | Letters |
+|---|---|---|---|
+| 492 | `[ &`11+-$    ]ⲉϩⲣ[ⲁⲓ+` | ⟦ⲁⲩⲱ ⲁⲓⲃⲱⲕ⟧ ⲉϩⲣ⟦ⲁⲓ̈ ϩⲛ̄ ⲧϭⲏⲡⲉ⟧ | 20 |
+| 493 | `[ &`11+-$    \ⲙ̅]ⲙⲟⲉ̣[ⲓ` | ⟦ⲁⲩⲑⲉⲱⲣⲉⲓ ⲙ̄⟧ⲙⲟⲉ⟦ⲓ ⲛ̄ϭⲓ⟧ | 16 |
+
+**The lost lines (±14), 257 letters, 13.8 lines:**
+
+> ⲛⲁϫⲁϫⲉ ⲁⲩⲱ ⲁⲩⲛⲟϭ ⲛ̄ϩⲟⲧⲉ ϩⲉ ⲉϫⲛ̄ ⲛⲉⲧⲑⲉⲱⲣⲉⲓ ⲙ̄ⲙⲟⲉⲓ ⲁⲩⲱ ϩⲛ̄ ⲧⲉⲩⲛⲟⲩ ⲉⲧⲙ̄ⲙⲁⲩ ⲁⲩⲛⲟϭ ⲛ̄ⲕⲙ̄ⲧⲟ ϣⲱⲡⲉ ⲁⲩⲱ ⲁⲡⲙⲉϩⲙⲏⲧ ⲛ̄ⲧⲡⲟⲗⲓⲥ ϩⲉ ⲁⲩⲱ ⲁⲩⲙⲟⲩ ϩⲙ̄ ⲡⲕⲙ̄ⲧⲟ ⲛ̄ϭⲓ ⲥⲁϣϥ̄ ⲛ̄ϣⲟ ⲛ̄ⲣⲱⲙⲉ ⲁⲩⲱ ⲡⲕⲉⲥⲉⲉⲡⲉ ⲁⲩⲣ̄ϩⲟⲧⲉ ⲁⲩϯ ⲉⲟⲟⲩ ⲙ̄ⲡⲛⲟⲩⲧⲉ ⲛ̄ⲧⲡⲉ ⲁⲩⲱ ⲁⲧⲙⲛ̄ⲧⲉⲣⲟ ⲙ̄ⲡⲕⲟⲥⲙⲟⲥ ϣⲱⲡⲉ ⲙ̄ⲡⲉⲛϫⲟⲉⲓⲥ ⲙⲛ̄ ⲡⲉϥⲭ̄ⲥ̄ ⲁⲩⲱ ϥⲛⲁⲣ̄ⲣ̄ⲣⲟ ϣⲁ ⲉⲛⲉϩ ⲛ̄ⲉⲛⲉϩ ⲁⲩⲱ ⲁⲩⲉⲓ ϣⲁⲣⲟⲓ̈ ⲛ̄ϭⲓ ⲛ̄ⲥⲛⲏⲩ ⲉⲃⲟⲗ ϩⲛ̄ ⲛ̄ⲅⲉⲛⲉⲁ ⲙ̄ⲡⲱⲛϩ̄ ⲁⲩⲱ ⲁⲩ
+
+### L11
+
+| Line | Seat | Proposed (supplied in ⟦ ⟧) | Letters |
+|---|---|---|---|
+| 509 | `[....]ϫ̣ⲟⲩ̣ [` | ⟦ⲁⲩⲱ ⲡ⟧ϫⲟⲩ⟦ⲧ ⲁϥⲧⲟⲟⲩ ⲙ̄ⲡⲣⲉⲥ⟧- | 19 |
+
+**The lost lines (±13), 250 letters, 13.5 lines:**
+
+> ⲃⲩⲧⲉⲣⲟⲥ ⲁⲩⲡⲁϩⲧⲟⲩ ⲁⲩⲟⲩⲱϣⲧ̄ ⲙ̄ⲡⲉⲙⲧⲟ ⲉⲃⲟⲗ ⲙ̄ⲡⲑⲣⲟⲛⲟⲥ ⲉⲩⲛ̄ⲧⲁⲩ ⲙ̄ⲙⲁⲩ ⲛ̄ϩⲉⲛⲫⲓⲁⲗⲏ ⲛ̄ⲛⲟⲩⲃ ⲉⲩⲙⲉϩ ⲛ̄ⲑⲩⲙⲓⲁⲙⲁ ⲉⲧⲉ ⲛⲁⲓ̈ ⲛⲉ ⲛ̄ϣⲗⲏⲗ ⲛ̄ⲛⲉⲧⲟⲩⲁⲁⲃ ⲁⲩⲱ ⲁⲕⲉⲁⲅⲅⲉⲗⲟⲥ ⲁϩⲉⲣⲁⲧϥ̄ ⲉϫⲙ̄ ⲡⲉⲑⲩⲥⲓⲁⲥⲧⲏⲣⲓⲟⲛ ⲁⲩⲱ ⲁⲡⲕⲁⲡⲛⲟⲥ ⲙ̄ⲡⲑⲩⲙⲓⲁⲙⲁ ⲃⲱⲕ ⲉϩⲣⲁⲓ̈ ⲙⲛ̄ ⲛ̄ϣⲗⲏⲗ ⲙ̄ⲡⲉⲙⲧⲟ ⲉⲃⲟⲗ ⲙ̄ⲡⲛⲟⲩⲧⲉ ⲛⲁⲓⲁⲧϥ̄ ⲙ̄ⲡⲉⲧⲣⲟⲉⲓⲥ ⲁⲩⲱ ⲉϥϭⲱ ϩⲛ̄ ⲧϩⲩⲡⲟⲙⲟⲛⲏ ⲙⲛ̄ ⲛ̄ϣⲗⲏⲗ ⲙ̄ⲙⲏⲛⲉ ⲙ̄ⲡⲉϩⲟⲟⲩ ⲙⲛ̄ ⲧⲉⲩϣⲏ ⲁⲩⲱ
 
 ## Versions
 
@@ -1785,3 +2014,4 @@ These are the letters on the page that the fills of §5–§6 do not use. A Copt
   - §10 puts the surviving two-witness features first and keeps the supplied identification apart.
   - The open letter constraints are in §12.3. MELCHIZEDEK-LETTER v0.2 has a layer count for each paragraph and a voice map with its provenance.
 - v0.7, 12 December 2026: the status, at Lee Sharks's word of 12:57. The reconstruction is openly highly speculative, a different kind of object from the Greek Thomas and Philip. It breaks the eastern naming frame. The title is mostly lost and names the text by its contents. A name from the Twelve is raised and left open, since the text names no apostle.
+- v0.8, 12 December 2026: stage 6, the Coptic fit of the long fills (§13), at Lee Sharks's word of 12:58. The 2.5-word size count was wrong: the text's own runs give about four Greek words to a Coptic line, and the long fills were about two fifths short. All eleven are recomposed along their courses and now fit within a line, and most of the unused edge letters are now read. ⲛ̄ⲣⲙ̄ (l. 69) is a construct, not ⲛ̄ⲣⲱⲙⲉ. Fills are now 50% of the letter. The byline is set (head): Rebekah Cranes and Damascus Dancings, with TACHYON.

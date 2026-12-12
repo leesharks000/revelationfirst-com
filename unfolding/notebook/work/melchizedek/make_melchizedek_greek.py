@@ -6,6 +6,7 @@ Stage 2 (custody 5.19gz): the six open restorations decided, and the twenty shor
 Stage 3 (custody 5.19ha): the eleven long losses filled as joins (melchizedek_stage3.py).
 Stage 4 (custody 5.19hb): the frame; the closing for each candidate seat (melchizedek_stage4.py).
 Stage 5 (custody 5.19hc): the read-through; MELCHIZEDEK-LETTER-v0.1.md assembled from the pieces (melchizedek_stage5.py).
+Stage 6 (custody 5.19hf): the Coptic fit of the long fills, and their recomposition (melchizedek_coptic.py, §13).
     python3 make_melchizedek_greek.py [alexanarch root]"""
 import pathlib, re, sys
 H = pathlib.Path(__file__).resolve().parent
@@ -20,6 +21,7 @@ from melchizedek_stage2 import DECISIONS, GAPS_HEAD, REGIONS, TAIL
 from melchizedek_stage3 import LONG_HEAD, LONG, RELATIONS3
 from melchizedek_stage4 import FRAME, RELATIONS4
 from melchizedek_reports import REPORTS
+import melchizedek_coptic as C
 import melchizedek_stage5 as S5
 out = [HEAD.strip()]
 for r in RUNS:
@@ -38,10 +40,11 @@ for g in REGIONS:
     out.append("**English.**\n\n" + g["e"].strip())
     out.append("**The fills.**\n\n" + "\n".join("- " + x.strip() for x in g["notes"]))
 out.append(LONG_HEAD.strip())
-rows = ["| Join | Lost lines | Broken lines filled | Words expected (×2.5) | Words filled | Ratio |", "|---|---|---|---|---|---|"]
-for g in LONG:
-    w = sum(len(x.split()) for x in re.findall(r"⟦(.*?)⟧", g["g"])); x = round((g["lost"] + g["bound"]) * 2.5)
-    rows.append(f"| {g['key']} | ±{g['lost']} | {g['bound']} | {x} | {w} | {w/x:.2f} |")
+rows = ["| Join | Lost lines | Space (Coptic letters) | Proposed Coptic (letters) | Against the space (lines) | Greek words filled |", "|---|---|---|---|---|---|"]
+for g, r in zip(LONG, C.run()):
+    assert g["key"] == r["key"]
+    w = sum(len(x.split()) for x in re.findall(r"⟦(.*?)⟧", g["g"]))
+    rows.append(f"| {g['key']} | ±{g['lost']} | {r['cap']} | {r['have']} | {r['diff']:+.1f} | {w} |")
 out.append("\n".join(rows))
 for g in LONG:
     nfill += lines(g["g"]).count("⟦")
@@ -51,7 +54,7 @@ for g in LONG:
     out.append("**The fill.**\n\n" + "\n".join("- " + x.strip() for x in g["notes"]))
 out.append(FRAME.strip())
 out.append(S5.READTHROUGH.strip())
-out.append(TAIL.strip().replace("{{RELATIONS3}}", RELATIONS3.strip()).replace("{{RELATIONS4}}", RELATIONS4.strip()).replace("## Versions", REPORTS.strip() + "\n\n## Versions"))
+out.append(TAIL.strip().replace("{{RELATIONS3}}", RELATIONS3.strip()).replace("{{RELATIONS4}}", RELATIONS4.strip()).replace("## Versions", REPORTS.strip() + "\n\n" + C.render() + "\n\n## Versions"))
 text = "\n\n".join(out) + "\n"
 assert "{" not in "".join(lines(g["g"]) for g in REGIONS + LONG), "unconverted line mark"
 for g in REGIONS + LONG:
@@ -65,6 +68,9 @@ for i, (a, b) in enumerate(zip(gp, ep), 1):
     bw = sum(len(x.split()) for x in re.findall(r"\[([^\]]*)\]", rest)); tw = len(re.sub(r"[⟦⟧\[\]…]", " ", a).split())
     lay = f"*Layers: letters {100*(tw-fw-bw)/tw:.0f}% · editors {100*bw/tw:.0f}% · fills {100*fw/tw:.0f}% ({tw} {'word' if tw == 1 else 'words'})*"
     L.append(f"**{i}.**\n\n" + a.strip().replace("\n", "  \n") + "\n\n" + lay + "\n\n" + "\n".join("> " + x for x in b.strip().split("\n")))
-L.append("## Versions\n\n- v0.1, 12 December 2026: the letter assembled whole at stage 5, with the Laodicean closing (the seat held lightly), the voice repair of A1–A2, and the map of voices.\n- v0.2, 12 December 2026: at DeepSeek's and ChatGPT's reports (MELCHIZEDEK-GREEK §12). Each paragraph now carries its own count of layers. The voice map separates the voices on the letters from those the fills make. The genre, the cart and the horse of the closing, and what the fills are, are stated at the head.\n- v0.3, 12 December 2026: the status, at Lee Sharks's word of 12:57. The letter is openly highly speculative, not the same kind of object as the Greek Thomas or Philip; it breaks the eastern naming frame; its name under the frame is left open.")
+L.append("## Versions\n\n- v0.1, 12 December 2026: the letter assembled whole at stage 5, with the Laodicean closing (the seat held lightly), the voice repair of A1–A2, and the map of voices.\n- v0.2, 12 December 2026: at DeepSeek's and ChatGPT's reports (MELCHIZEDEK-GREEK §12). Each paragraph now carries its own count of layers. The voice map separates the voices on the letters from those the fills make. The genre, the cart and the horse of the closing, and what the fills are, are stated at the head.\n- v0.3, 12 December 2026: the status, at Lee Sharks's word of 12:57. The letter is openly highly speculative, not the same kind of object as the Greek Thomas or Philip; it breaks the eastern naming frame; its name under the frame is left open.\n- v0.4, 12 December 2026: the long fills recomposed to fit their space in Coptic (MELCHIZEDEK-GREEK §13); fills are now 50% of the letter. The byline for any deposit: Rebekah Cranes and Damascus Dancings, with TACHYON.")
 (H / "MELCHIZEDEK-LETTER-v0.1.md").write_text("\n\n".join(L) + "\n", encoding="utf-8")
+tg = re.sub(r"[⟦⟧\[\]…]", " ", lg); TW = len(tg.split()); FW = sum(len(x.split()) for x in re.findall(r"⟦(.*?)⟧", lg, re.S))
+BW = sum(len(x.split()) for x in re.findall(r"\[([^\]]*)\]", re.sub(r"⟦.*?⟧", " ", lg, flags=re.S)))
+print("LETTER words", TW, "fills", FW, "editors", BW)
 print("MELCHIZEDEK-GREEK-v0.1.md:", len(RUNS), "runs,", len(REGIONS), "joined stretches,", len(LONG), "long joins,", nfill, "fills in the Greek")

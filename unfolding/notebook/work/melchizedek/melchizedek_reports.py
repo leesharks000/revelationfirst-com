@@ -76,20 +76,23 @@ Lee Sharks passed both reports at 12:31. Each point is checked before it is take
 
 ### 12.3 The open letter constraints
 
-These are the letters on the page that the fills of §5–§6 do not use. A Coptic fit of the fills (§11) has to account for each.
+These are the letters on the page that the fills of §5–§6 did not use at v0.6. A Coptic fit has to account for each. The last column says what the fit of the long fills did with them (§13); the short gaps are not yet fitted.
 
-| Seat line | Letters | Where |
-|---|---|---|
-| 24 | ⲙⲟ | A4 |
-| 67, 70, 71 | ⲗⲟ; ⲙⲛ̄; ⲙⲟⲟ[ⲩ] | L1 |
-| 80 | ⲟⲩ | L2 |
-| 147–150 | ⲛⲉ; ⲓⲛ; ϩ: ⲧⲱⲥ ⲧ; ⲉϫ | L3 |
-| 161, 163 | …ⲟⲥ ⲛ̄ⲛ̄ⲙ̄.; .. | L4 |
-| 182–184, 188 | ⲛⲧ; ⲁⲛ; ⲛ; ⲱ | B2 |
-| 381 | ⲛⲛⲁⲣ | C1 |
-| 393 | -ⲧⲉⲓⲁ | C2 |
-| 455 | ⲉⲛⲉⲕⲙⲟ… | C9 |
-| 465, 468 | ⲁⲛⲁ.ⲟⲩ; ⲓⲅ ("thirteen") | L7 |
-| 472 | ⲣ | L7 |
-| 504, 509 | ⲧⲉ…ⲗ ⲛ̄ⲛⲟⲩ; ϫⲟⲩ | L11 |
+| Seat line | Letters | Where | After the Coptic fit |
+|---|---|---|---|
+| 24 | ⲙⲟ | A4 | short gap, not yet fitted |
+| 67, 70, 71 | ⲗⲟ; ⲙⲛ̄; ⲙⲟⲟ[ⲩ] | L1 | used: ⲡⲗⲟⲅⲟⲥ; ⲙⲛ̄ⲛ̄ⲥⲁ; ⲙⲟⲟ[ⲩⲧ] |
+| 69 | ⲛ̄ⲣⲙ̄ | L1 | reread: the construct ⲣⲙ̄ⲛ̄ϩⲏⲧ, not ⲛ̄ⲣⲱⲙⲉ |
+| 80 | ⲟⲩ | L2 | used: ⲁⲩⲟⲩⲱϣⲧ |
+| 147–150 | ⲛⲉ; ⲓⲛ; ϩ: ⲧⲱⲥ ⲧ; ⲉϫ | L3 | not construed |
+| 161, 163 | …ⲟⲥ ⲛ̄ⲛ̄ⲙ̄.; .. | L4 | not construed |
+| 182–184, 188 | ⲛⲧ; ⲁⲛ; ⲛ; ⲱ | B2 | short gap, not yet fitted |
+| 242–245 | ⲛⲉⲛⲧⲁⲩⲙ̄; ⲛ̄ϩⲓⲁⲙⲉ ⲛ̄; ⲙⲛ̄ⲧⲁⲧ.; ⲙ ⲙ̄ | L6 | not construed; ⲛⲉⲛⲧⲁⲩ- is affirmative against Rev 14:4's negative |
+| 381 | ⲛⲛⲁⲣ | C1 | short gap, not yet fitted |
+| 393 | -ⲧⲉⲓⲁ | C2 | short gap, not yet fitted |
+| 455 | ⲉⲛⲉⲕⲙⲟ… | C9 | short gap, not yet fitted |
+| 465, 468 | ⲁⲛⲁ.ⲟⲩ; ⲓⲅ ("thirteen") | L7 | not construed |
+| 472 | ⲣ | L7 | used: ⲉⲃⲣⲏϭⲉ, 'lightning' |
+| 475 | ⲡ | L8 | not construed |
+| 504, 509 | ⲧⲉ…ⲗ ⲛ̄ⲛⲟⲩ; ϫⲟⲩ | L11 | ϫⲟⲩ used: ⲡϫⲟⲩⲧ ⲁϥⲧⲟⲟⲩ, 'the twenty-four'; l. 504 not construed |
 '''

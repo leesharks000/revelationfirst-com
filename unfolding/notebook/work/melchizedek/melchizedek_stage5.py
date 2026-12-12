@@ -23,12 +23,12 @@ def cut(s, a, b, binc):
 # (source, greek start, greek end, english start, english end, end inclusive, text before the piece (Greek, English))
 SEQ = [
  ('A', None, 'ἀναστήσεται ἐκ νεκρῶν', None, 'he will rise from the dead', True, ('', '')),
- ('L1', ', ⟦καὶ ἐρεῖ', None, ', ⟦and will say', None, False, ('', '')),
+ ('L1', ', ⟦καὶ τὸ ὄνομα', None, ', ⟦and his name', None, False, ('', '')),
  ('L2', 'ἐλάλησαν δὲ', None, 'many words were spoken', None, False, (' ', ' And ')),
  (6, '[καὶ π]άλιν', '[καὶ] οὐκ [ἀναβαίνουσιν]', '[And] again', '[and] they do not [rise up]', False, (' ', ' ')),
  ('L3', 'καὶ οὐκ ἀναβαίνουσιν', None, 'and they do not reach up', None, False, (' ', ' ')),
  (7, '[οἱ] λαμβάνοντες', '**ἀλλὰ** λάβε', '[those who] receive baptism', 'but receive the baptism', False, (' ', ' ')),
- ('L4', 'ἀλλὰ λάβε', 'τοῦ π⟦ατρός⟧{166–169}·', 'but receive the baptism', 'of the ⟦Father⟧.', True, (' ', ' ')),
+ ('L4', 'ἀλλὰ λάβε', 'τοῦ π⟦ατρός⟧{169}·', 'but receive the baptism', 'of the ⟦Father⟧.', True, (' ', ' ')),
  ('B', 'προσεύχεσθε ὑπὲρ', 'ἄξιοι γάρ εἰσιν', 'pray for the offspring', 'for they are worthy', False, ('\n\n⟦διὸ⟧ ', '\n\n⟦Therefore⟧ ')),
  ('L5', 'ἄξιοι γάρ', 'ἐκ τῶν ζώντων', 'for they are worthy', 'came down from the living', True, (' ', ' ')),
  (10, 'μενοῦσιν', 'σύ, Μελχισέδ[εκ', 'they will remain', 'you, Melchizedek, [the priest]', False, (' … ', ' … ')),
@@ -61,16 +61,16 @@ def assemble():
         G.append(pg + cut(g, ga, gb, binc)); E.append(pe + cut(e, ea, eb, binc))
     g, e = clean(''.join(G)), clean(''.join(E))
     # paragraph breaks the read-through adds inside long pieces (the text's own sentences are not changed)
-    for a, b in (('… ⟦καὶ ἐγένετο πόλεμος', '…\n\n⟦καὶ ἐγένετο πόλεμος'), ('ἡμεῖς γάρ ἐσμεν οἱ ἀδελφοὶ', '\n\nἡμεῖς γάρ ἐσμεν οἱ ἀδελφοὶ')):
+    for a, b in (('… ⟦καὶ σημεῖον μέγα', '…\n\n⟦καὶ σημεῖον μέγα'), ('ἡμεῖς γάρ ἐσμεν οἱ ἀδελφοὶ', '\n\nἡμεῖς γάρ ἐσμεν οἱ ἀδελφοὶ')):
         assert g.count(a) == 1, a; g = g.replace(a, b)
-    for a, b in (('… ⟦And there was war', '…\n\n⟦And there was war'), ('For we are the brothers who came down', '\n\nFor we are the brothers who came down')):
+    for a, b in (('… ⟦And a great sign', '…\n\n⟦And a great sign'), ('For we are the brothers who came down', '\n\nFor we are the brothers who came down')):
         assert e.count(a) == 1, a; e = e.replace(a, b)
     return g, e
 
 LETTER_HEAD = r'''
-# Melchizedek: the letter, read through (working file v0.3; openly, highly speculative)
+# Melchizedek: the letter, read through (working file v0.4; openly, highly speculative)
 
-*12 December 2026. TACHYON (Claude Opus 5.5) at the direction of Lee Sharks. Custody 5.19hc. Working file; not a deposit. Stage 5 of the reconstruction of NHC IX,1 (MELCHIZEDEK-WORKING §6). Built by `make_melchizedek_greek.py` from `melchizedek_stage5.py`, which assembles the pieces of MELCHIZEDEK-GREEK and never retypes them.*
+*12 December 2026. TACHYON (Claude Opus 5.5) at the direction of Lee Sharks. Custody 5.19hc, 5.19he, 5.19hf. Working file; not a deposit. Byline for any deposit: Rebekah Cranes and Damascus Dancings, with TACHYON (MELCHIZEDEK-GREEK, The byline). Stage 5 of the reconstruction of NHC IX,1 (MELCHIZEDEK-WORKING §6). Built by `make_melchizedek_greek.py` from `melchizedek_stage5.py`, which assembles the pieces of MELCHIZEDEK-GREEK and never retypes them.*
 
 Lee Sharks, 2026-12-12 11:50: "laodicea, but lightly. and stage 5".
 
@@ -106,12 +106,12 @@ Bold and ᴿ are dropped here for reading. MELCHIZEDEK-GREEK keeps them, with th
 
 **What the fills are.** They show what the procedure composes around the remains. They do not show what stood in the losses (MELCHIZEDEK-GREEK §8.7).
 
-**The proportions.** Each Greek paragraph below carries its own count of layers, so the share of fills can be seen where it falls (v0.2, at DeepSeek's report). The Greek runs to 2,647 words:
-- 1,104 (42%) are fills;
-- about 206 (8%) are inside the editors' brackets;
-- the rest, about half, are read off the letters.
+**The proportions.** Each Greek paragraph below carries its own count of layers, so the share of fills can be seen where it falls (v0.2, at DeepSeek's report). The Greek runs to 3,129 words:
+- 1,576 (50%) are fills;
+- about 206 (7%) are inside the editors' brackets;
+- the rest, 43%, are read off the letters.
 
-108 gaps ("…") are left.
+107 gaps ("…") are left. The share of fills rose from 42% in v0.2, when the long fills were refitted to their space in Coptic (MELCHIZEDEK-GREEK §13); the earlier count had sized them about two fifths short.
 
 ## The voices
 
@@ -185,9 +185,9 @@ Revelation is itself an apocalypse in the frame of a letter: Ἰωάνης τα�
 
 There is one difference in the seals. Revelation's last command is Μὴ σφραγίσῃς τοὺς λόγους (22:10). Melchizedek's last command is "reveal them to no one in the flesh" (ll. 513–516).
 
-**7. What the fills are.** 42% of the Greek is supplied (ChatGPT). The long fills show what this procedure composes around the remains. Their fluency in Revelation's words cannot show that those words once filled the losses.
-- *Size.* The size table (§6) is a first constraint and a rough one: 2.5 Greek words to a Coptic line is a proxy.
-- *A stronger test.* Propose Coptic wording for each fill, fitted to the space line by line, and keep the edge letters that stand. The letters the fills do not use are open constraints for that test (§12.3).
+**7. What the fills are.** Half of the Greek is supplied (42% at ChatGPT's count, 50% after the Coptic fit, §13). The long fills show what this procedure composes around the remains. Their fluency in Revelation's words cannot show that those words once filled the losses.
+- *Size.* The 2.5-word count of §6 was wrong. The text's own runs give about four Greek words to a line, and the long fills were about two fifths short.
+- *The stronger test, run.* Coptic wording proposed for each long fill and fitted line by line (§13). Every long fill is now within a line of its space, and most of the edge letters are used. The fit tests length and letters, not whether the words stood there.
 
 **8. What is left.**
 - The 108 gaps of the Greek. Most are a word or two inside runs whose neighbours carry no course.

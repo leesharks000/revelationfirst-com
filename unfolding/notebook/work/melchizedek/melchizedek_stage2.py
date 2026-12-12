@@ -298,10 +298,11 @@ Two more relations of Zechariah: Matthew's "from the blood of righteous Abel to 
 - **Stage 5, done** (§8). The letter is printed whole in MELCHIZEDEK-LETTER-v0.1.md.
 - **Readers' reports on v0.5.** Taken in at §12.
 - **Next, if wanted.**
-  - **A Coptic fit of the fills.** Proposed Coptic wording for each fill, fitted line by line to the space, keeping the edge letters that stand and accounting for the open constraints of §12.3. This is the physical test the size table only approximates (ChatGPT).
+  - **The Coptic fit of the long fills: done** (stage 6, §13). The fills were about two fifths short and are recomposed to fit.
+  - **The Coptic fit of the short gaps.** The fills inside the broken lines of §5 were sized by the same wrong count and are not yet fitted.
   - **A seat-neutral recomposition of the fills.** The long fills recomposed under a seat-neutral order and compared afterwards with Laodicea's and Thyatira's letters. This finishes DeepSeek's test, which §12.2 has run only on the choices made on the letters.
   - **An edition file in Philip's manner.**
-  - **A deposit**, only on Lee Sharks's word, with byline and venue asked first, and presented under the status at the head of this file, not as the kind of object #1835 and #1844 are. The readers agree that 42% of the text is fills, and that the circle is real. Both are named in the files, but they bear on a deposit more than on a working file.
+  - **A deposit**, only on Lee Sharks's word, with the venue asked first (the byline is set at the head of this file), and presented under the status at the head of this file, not as the kind of object #1835 and #1844 are. The readers agree that 42% of the text is fills (50% since §13), and that the circle is real. Both are named in the files, but they bear on a deposit more than on a working file.
 
 ## Versions
 
@@ -326,4 +327,5 @@ Two more relations of Zechariah: Matthew's "from the blood of righteous Abel to 
   - §10 puts the surviving two-witness features first and keeps the supplied identification apart.
   - The open letter constraints are in §12.3. MELCHIZEDEK-LETTER v0.2 has a layer count for each paragraph and a voice map with its provenance.
 - v0.7, 12 December 2026: the status, at Lee Sharks's word of 12:57. The reconstruction is openly highly speculative, a different kind of object from the Greek Thomas and Philip. It breaks the eastern naming frame. The title is mostly lost and names the text by its contents. A name from the Twelve is raised and left open, since the text names no apostle.
+- v0.8, 12 December 2026: stage 6, the Coptic fit of the long fills (§13), at Lee Sharks's word of 12:58. The 2.5-word size count was wrong: the text's own runs give about four Greek words to a Coptic line, and the long fills were about two fifths short. All eleven are recomposed along their courses and now fit within a line, and most of the unused edge letters are now read. ⲛ̄ⲣⲙ̄ (l. 69) is a construct, not ⲛ̄ⲣⲱⲙⲉ. Fills are now 50% of the letter. The byline is set (head): Rebekah Cranes and Damascus Dancings, with TACHYON.
 '''
