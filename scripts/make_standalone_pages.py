@@ -6,7 +6,8 @@ as unfinished original". The vision's plates are served from the custody noteboo
 The Greek Thomas page renders the deposited text only; its combined lexicon is withheld from every public copy, and nothing here reads it.
     python3 scripts/make_standalone_pages.py unfinished <text .md>
     python3 scripts/make_standalone_pages.py greekthomas <text .md>
-    python3 scripts/make_standalone_pages.py philip <text .md>   (The Epistle of Philip v1.0, #1844; 2026-12-12 04:24, "and to revfirst as well")"""
+    python3 scripts/make_standalone_pages.py philip <text .md>   (The Epistle of Philip v1.0, #1844; 2026-12-12 04:24, "and to revfirst as well")
+    python3 scripts/make_standalone_pages.py iftrue <text .md>   (If Revelation First Is True v1.0, #1847; 2026-12-13 13:25, "8. yes, revfirst")"""
 import html, json, pathlib, re, sys
 import markdown
 R = pathlib.Path(__file__).resolve().parents[1]
@@ -54,6 +55,22 @@ P = {
          '<a href="/the-greek-thomas/">The Greek Thomas</a> is the reconstruction this one follows in form. The working files: <a href="/unfolding/notebook/work/philip/">the Philip folder</a>, '
          'and archived with the record at <a href="https://www.alexanarch.org/files/EA-REVFIRST-PHILIP-01/archive/MANIFEST-2026-12-12.md">its manifest</a>. The Coptic quoted is Konvicka\'s transcription, GPL-2.0 on that layer.'),
    nav=[("/the-unfinished-original/", "The Unfinished Original"), ("/the-greek-thomas/", "The Greek Thomas"), ("/unfolding/notebook/work/custody/", "Custody notebook")]),
+ "iftrue": dict(
+   path="if-revelation-first-is-true", name="IF-REVELATION-FIRST-IS-TRUE-v1.0.md", num=1847, axn="AXN:0E1D.GENERATIVE.▲🏴🏰🗝️🔭💥", ver="v1.0",
+   code="EA-REVFIRST-IFTRUE-01", date="2026-12-13", date_human="13 December 2026",
+   title="If Revelation First Is True",
+   byline="Lee Sharks",
+   authors=[{"@type": "Person", "name": "Lee Sharks", "identifier": "https://orcid.org/0009-0000-1599-0703"}],
+   typ="CreativeWork",
+   desc=("Plain speech in two halves on what follows if Revelation First is true. If it is, the books were stolen, not preserved; the capacity to read how they were made was taken out; "
+         "the source was derided because it was the source, and because it is better; the living Logos was replaced by a biography; and the lesser was elevated to thrones. The book already tells this, "
+         "and it is a situated historical claim about what has reigned. And the other half: the book described its own realization, erasure and persistence; God speaks and can be known as our own lost voice; "
+         "erasure remains, to be read; the bill comes due; and it is within what we are to bring it to pass."),
+   note=('Deposited as <a href="https://www.alexanarch.org/s/records/1847/">#1847</a>. The case it stands on is made in <a href="/unfolding/paul/">Erasing the Reader</a>, '
+         '<a href="/does-the-way-we-read-the-epistles-make-sense/">Does the Way We Read the Epistles Make Sense?</a>, <a href="/the-unfinished-original/">The Unfinished Original</a> and '
+         '<a href="/the-new-testament-is-not-a-christian-book/">The New Testament Is Not a Christian Book</a>. Its other genre is the <a href="https://www.maryleelabor.org/phasex/erratum">Erratum to the Phase X Program</a> (#1846), and its present case is a '
+         '<a href="https://www.alexanarch.org/captures/marxist-apparatus-bibles-revelation-chatgpt-20261213/">seated machine reading</a>.'),
+   nav=[("/the-unfinished-original/", "The Unfinished Original"), ("/the-new-testament-is-not-a-christian-book/", "Not a Christian Book"), ("/originals/", "The originals")]),
 }[which]
 out = R / P["path"]; out.mkdir(exist_ok=True)
 t = src.read_text(encoding="utf-8")
