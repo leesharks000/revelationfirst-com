@@ -178,15 +178,15 @@
 
 ## 12. On equal terms
 
-12.1. A chronology sure of itself would not need a seer who cites Galatians without reading it, a date taken from a sentence about Clement, a witness admitted when it is late and refused when it is later, a collection attested first by the book it is used to date, a Johannine language that is absent so long as no one reads 19:13, and a book kept in the volume and taken out of the count. Each of these is a convenience. Together they are what the received order needs in order not to stand next to its alternative.
+12.1. A chronology sure of itself would not need a seer who cites Galatians without reading it, a date taken from a sentence about Clement, a witness admitted when it is late and refused when it is later, a collection attested first by the book it is used to date, a Johannine language that is absent so long as no one reads 19:13, and a book kept in the volume and taken out of the count. Each of these is a convenience. Together they are what the received order needs in order not to be measured beside its alternative.
 
-12.2. Stand next to it, then. The terms are the ones §3.14 sets, the same for both orders:
+12.2. The measure, stated once and held still. A claim of direction counts when it is shown: the loci named, the wording set side by side at its seat, the operation that turns one into the other named, and the other direction stated and tested at the same loci. It does not count when it is asserted, when it is taken from a date, when it rests on a channel that could have been there, when a genre is named in place of an operation, or when the alternative is dismissed instead of read. The measure does not move with the conclusion it is applied to.
 
-- Give Revelation last as one account: the books its author held, the wording taken from each, and the operations that made Revelation out of them.
-- Date the Pauline collection before Revelation from a witness that does not take its own date from Revelation, and date Revelation from a sentence that dates a book.
-- Derive Revelation's Jesus from the Gospels and letters, feature by feature, and say why the borrower dropped the life and kept the Lamb, the name and the sword.
+12.3. Applied to Revelation last, it asks three things. Show the account whole: the books Revelation's author held, the wording taken from each, and the operations that made Revelation out of them. Show the Pauline collection before Revelation from a witness that does not take its date from Revelation, and show Revelation's date from a sentence that dates a book. Show Revelation's Jesus derived from the Gospels and letters, feature by feature, and why the borrower dropped the life and kept the Lamb, the name and the sword.
 
-12.3. The relations are public, with their counts and their failures (the Open Relations Instrument, revelationfirst.com/relations; CC BY 4.0). Every locus in this response is linked to its seat. If the received order is what the handbooks say it is, none of this is hard. Revelation first has done its part of it in the open. The other order has had nineteen centuries, and it has not had to.
+12.4. Applied to Revelation first, it asks the same, and this response states where it stands. Shown: the relations, read at their seats in 25 of the 26 books, with counts and grades; the form; the loci of §§3–8. Owed: Acts not yet traced; controls of known direction for the shape of a relation (§3.12); Field's Hexapla for Zech 12:10 (§8.3); the German of Luther's preface. The owed things are named here so that they can be held against it.
+
+12.5. The relations are public, with their counts and their failures (the Open Relations Instrument, revelationfirst.com/relations; CC BY 4.0), and every locus in this response is linked to its seat. Show it, at the same measure. Revelation first has shown its part in the open, and has named what it still owes. The other order has had nineteen centuries, and it has never been asked to.
 
 ## Works cited
 
@@ -212,4 +212,4 @@
 
 *v1.1, continued:* a machine reading of v1.0 (ChatGPT, with the link, 14 December 2026, shared by the author at 17:22: "lets use this as a foil against which to sharpen the argument") read the response as showing the direction undetermined, held the Revelation-first thesis to a bar it did not hold the received order to, called the Fragment's sentence an interpretation, and passed over the Word in one clause. Sharpened at each: §0.5 (the thesis), §3.14 (the same bar), §6.4 (three standings of claim; old 6.4 now 6.5), §8.8 (the bar at language).
 
-*v1.1, continued:* §12, at the author's word (17:26: "we must taunt them. if they were confident enough to stand on equal terms they wouldnt need all this sleight of hand").
+*v1.1, continued:* §12, at the author's word (17:26: "we must taunt them. if they were confident enough to stand on equal terms they wouldnt need all this sleight of hand"; 17:27: "we must taunt them into applying an equal measure. they must show it - not assert it, not sneer about it, not magic it around - fucking show it. and keep the bar steady."): the measure stated once (12.2), applied to both orders (12.3, 12.4), with what Revelation first still owes named.
