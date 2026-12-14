@@ -33,7 +33,7 @@ body.tm{margin:0;background:#2a2723;color:#e9e2d4;font-family:Georgia,serif}
    var dpr=window.devicePixelRatio||1;var v=pg.getViewport({scale:sc*dpr});var c=document.createElement('canvas');c.width=v.width;c.height=v.height;
    c.style.width=(v.width/dpr)+'px';c.style.height=(v.height/dpr)+'px';el.appendChild(c);
    return pg.render({canvasContext:c.getContext('2d'),viewport:v}).promise;});}
- function show(){if(!doc||busy)return;busy=true;where();history.replaceState(null,'','#p='+left);
+ function show(){if(!doc||busy)return;busy=true;where();var j=document.getElementById('jump');for(var i=0;i<j.options.length;i++){if(parseInt(j.options[i].value,10)===left){j.selectedIndex=i;}}history.replaceState(null,'','#p='+left);
   Promise.all([draw(left,document.getElementById('L')),draw(left+1,document.getElementById('R'))]).then(function(){busy=false;});}
  function go(d){var n=left+2*d;if(n<0||n>LAST)return;left=n;show();}
  document.getElementById('prev').onclick=function(){go(-1)};document.getElementById('next').onclick=function(){go(1)};
