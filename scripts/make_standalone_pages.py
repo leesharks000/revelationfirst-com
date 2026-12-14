@@ -73,7 +73,7 @@ P = {
          '<a href="https://www.alexanarch.org/captures/marxist-apparatus-bibles-revelation-chatgpt-20261213/">seated machine reading</a>.'),
    nav=[("/the-unfinished-original/", "The Unfinished Original"), ("/the-new-testament-is-not-a-christian-book/", "Not a Christian Book"), ("/originals/", "The originals")]),
  "bothways": dict(
-   path="both-ways", name="BOTH-WAYS-v1.0.md", num=1851, axn="AXN:0E2A.PHILOLOGICAL.🔮⛩️⏹️📌🛸🃏", ver="v1.0",
+   path="both-ways", name="BOTH-WAYS-v1.1.md", num=1851, axn="AXN:0E2A.PHILOLOGICAL.📌🪦🎨🧬🎲⭕", ver="v1.1",
    code="EA-REVFIRST-FRANKFURTER-01", date="2026-12-14", date_human="14 December 2026",
    title="Both Ways: Frankfurter's Seven Letters and the Direction It Assumes",
    byline="Lee Sharks · Grammata: Journal of Operative Philology",
@@ -82,7 +82,7 @@ P = {
    desc=("A response to David Frankfurter, 'The Fiction of the Seven Letters in the Apocalypse' (HTR 117.1, 2024). It grants the relations he finds between Revelation and Paul and shows each direction supplied from outside them: "
          "Revelation cites Galatians yet need not have read Paul; Revelation shapes the order of the sevenfold collections but is not asked about the seven addresses; the date comes from a sentence that names a man. "
          "Revelation is the one book that is letter, sayings and narrative at once; on Revelation last its author must have held the other books and reworked them while producing a Jesus they cannot derive. The arrow runs from Revelation."),
-   note=('Deposited as <a href="https://www.alexanarch.org/s/records/1851/">#1851</a> in Grammata. It answers <a href="https://doi.org/10.1017/S001781602300038X">Frankfurter, HTR 117.1 (2024)</a>, seated with every version of the working file in '
+   note=('Version 1.1, reissued in place as <a href="https://www.alexanarch.org/s/records/1851/">#1851</a> in Grammata (v1.0 the same day). It answers <a href="https://doi.org/10.1017/S001781602300038X">Frankfurter, HTR 117.1 (2024)</a>, seated with every version of the working file in '
          '<a href="/unfolding/notebook/work/custody/frankfurter/">the custody notebook</a>. Its counts come from <a href="/relations/">the Open Relations Instrument</a>. '
          'The case it extends: <a href="/does-the-way-we-read-the-epistles-make-sense/">Does the Way We Read the Epistles Make Sense?</a>, <a href="/unfolding/paul/">Erasing the Reader</a>, <a href="/unfolding/irenaeus/">He Was Seen</a>.'),
    nav=[("/does-the-way-we-read-the-epistles-make-sense/", "The Epistles"), ("/relations/", "Open Relations Instrument"), ("/library/", "Library")]),
