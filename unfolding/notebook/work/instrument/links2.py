@@ -35,12 +35,12 @@ import numpy as np, scipy.sparse as sp
 H = pathlib.Path(__file__).resolve().parent; sys.path.insert(0, str(H))
 import items, relations as R
 rel = items.rel
-VERSION = 'links2 v0.3.1 (5.19bl)'
+VERSION = 'links2 v0.4 (2026-12-14)'
 key = lambda cv: tuple(map(int, cv.split(':')))
 ORDER = ['MAT', 'MRK', 'LUK', 'JHN', 'ACT', 'ROM', '1CO', '2CO', 'GAL', 'EPH', 'PHP', 'COL', '1TH', '2TH', '1TI', '2TI', 'TIT', 'PHM',
          'HEB', 'JAS', '1PE', '2PE', '1JN', '2JN', '3JN', 'JUD', 'REV']
 LEVEL = {'LEMMA': 'lexical', 'ROOT': 'lexical', 'OPP': 'lexical/transform', 'FIELD': 'lexical', 'PAIR': 'relational', 'SPAN': 'relational (distributed/fused)', 'RECIP': 'relational (reciprocity)',
-         'F_SAME': 'relational', 'F_NEGATE': 'transform', 'F_EXCHANGE': 'transform', 'F_VOICE': 'transform', 'F_OPPOSE': 'transform'}
+         'F_SAME': 'relational', 'F_NEGATE': 'transform', 'NEGV': 'relational (the act negated in both)', 'F_FIELD': 'transform (verb by subdomain)', 'F_EXCHANGE': 'transform', 'F_VOICE': 'transform', 'F_OPPOSE': 'transform'}
 GROUP = {k: ('LEX' if k in ('LEMMA', 'ROOT', 'OPP', 'FIELD', 'PAIR', 'SPAN') else 'REC' if k == 'RECIP' else 'FRM') for k in LEVEL}
 # ---- features
 lex = {k: collections.defaultdict(set) for k in ('LEMMA', 'ROOT', 'FIELD', 'PAIR')}
@@ -98,42 +98,63 @@ def sparse(rows_feats, fid):
         for f in fs:
             if f in fid: rows.append(i); cols.append(fid[f])
     return sp.csr_matrix((np.ones(len(rows)), (rows, cols)), shape=(len(rows_feats), len(fid)))
-B = {}
-for kind in ('LEMMA', 'ROOT', 'FIELD', 'PAIR'):
-    df = collections.Counter(f for k in NT for f in lex[kind].get(k, ()))
-    fid = {f: i for i, f in enumerate(df)}; idf = np.array([math.log(N / df[f]) for f in fid])
-    A = sparse([(i, lex[kind].get(k, ())) for i, k in enumerate(NT)], fid); Bm = A[[ix[k] for k in RV]]
-    B[kind] = (A @ sp.diags(idf) @ Bm.T).toarray()
-    if kind == 'ROOT':
-        oi, oj = [], []
-        for a, ps in PART.items():
-            for b in ps:
-                if a in fid and b in fid: oi.append(fid[a]); oj.append(fid[b])
-        O = sp.csr_matrix((np.ones(len(oi)), (oi, oj)), shape=(len(fid), len(fid)))
-        B['OPP'] = (A @ sp.diags(idf) @ O @ Bm.T).toarray()
-for kind in ('F_SAME', 'F_NEGATE', 'F_EXCHANGE', 'F_VOICE', 'F_OPPOSE'):
-    feats_a = [(i, frame_keys(k, kind, 'A')) for i, k in enumerate(NT)]
-    feats_b = [(j, frame_keys(k, kind, 'B')) for j, k in enumerate(RV)]
-    allf = {f for _, fs in feats_a for f in fs} | {f for _, fs in feats_b for f in fs}
-    fid = {f: i for i, f in enumerate(allf)}
-    w = np.array([math.log(N / max(1, fdf[tuple(sorted((f[0], f[2])))])) for f in fid])
-    B[kind] = (sparse(feats_a, fid) @ sp.diags(w) @ sparse(feats_b, fid).T).toarray()
+pdf = collections.Counter(p for k in NT for p in lex['PAIR'].get(k, set()) | XP.get(k, set()))
+pidf = lambda p: math.log(N / max(1, pdf[p]))
+vdf = collections.Counter(v for k in NT for (v, _) in RECIP.get(k, ()))
+# v0.4: NEGV, the same act under negation in both (refused or forbidden: 2 John 12, 3 John 13 / Rev 10:4), with the
+# infinitive taking its clause's negation (relations.polarity); F_FIELD, a frame held with the verb replaced by one of its
+# Louw-Nida subdomain, the role and the argument kept (synonymy carried by a relation, not by a word alone).
+ndf = collections.Counter(v for k in NT for v in R.NEGACTS.get(k, ()))
+def ffield_keys(k):
+    out = set()
+    for (v, role, a, pol, voice) in R.FRAMES.get(k, ()):
+        for d in R.SUBS.get(v, ()): out.add((d, role, a, pol))
+    return out
+FFK = {k: ffield_keys(k) for k in NT}
+ffdf = collections.Counter(f for k in NT for f in FFK[k])
 def _mm(fa, fb, idf_of):
     allf = {f for _, fs in fa for f in fs} | {f for _, fs in fb for f in fs}
     fid = {f: i for i, f in enumerate(allf)}; wv = np.array([idf_of(f) for f in fid])
     return (sparse(fa, fid) @ sp.diags(wv) @ sparse(fb, fid).T).toarray()
-pdf = collections.Counter(p for k in NT for p in lex['PAIR'].get(k, set()) | XP.get(k, set()))
-pidf = lambda p: math.log(N / max(1, pdf[p]))
-B['SPAN'] = (_mm([(i, XP.get(k, set())) for i, k in enumerate(NT)], [(j, lex['PAIR'].get(k, set()) | XP.get(k, set())) for j, k in enumerate(RV)], pidf)
-             + _mm([(i, lex['PAIR'].get(k, set())) for i, k in enumerate(NT)], [(j, XP.get(k, set())) for j, k in enumerate(RV)], pidf))
-vdf = collections.Counter(v for k in NT for (v, _) in RECIP.get(k, ()))
-B['RECIP'] = _mm([(i, {v for v, _ in RECIP.get(k, ())}) for i, k in enumerate(NT)], [(j, {v for v, _ in RECIP.get(k, ())}) for j, k in enumerate(RV)],
-                 lambda v: math.log(N / max(1, vdf[v])))
+def raw(cols):
+    """v0.4: unnormalized direct evidence of every kind, every NT verse (rows) against the verse keys in cols (columns).
+    links2 to v0.3.1 had Revelation's 405 verses as the only column set; any set may now stand there (symmetry)."""
+    jc = {k: j for j, k in enumerate(cols)}; out = {}
+    for kind in ('LEMMA', 'ROOT', 'FIELD', 'PAIR'):
+        df = collections.Counter(f for k in NT for f in lex[kind].get(k, ()))
+        fid = {f: i for i, f in enumerate(df)}; idf = np.array([math.log(N / df[f]) for f in fid])
+        A = sparse([(i, lex[kind].get(k, ())) for i, k in enumerate(NT)], fid); Bm = A[[ix[k] for k in cols]]
+        out[kind] = (A @ sp.diags(idf) @ Bm.T).toarray()
+        if kind == 'ROOT':
+            oi, oj = [], []
+            for a, ps in PART.items():
+                for b in ps:
+                    if a in fid and b in fid: oi.append(fid[a]); oj.append(fid[b])
+            O = sp.csr_matrix((np.ones(len(oi)), (oi, oj)), shape=(len(fid), len(fid)))
+            out['OPP'] = (A @ sp.diags(idf) @ O @ Bm.T).toarray()
+    for kind in ('F_SAME', 'F_NEGATE', 'F_EXCHANGE', 'F_VOICE', 'F_OPPOSE'):
+        feats_a = [(i, frame_keys(k, kind, 'A')) for i, k in enumerate(NT)]
+        feats_b = [(j, frame_keys(k, kind, 'B')) for j, k in enumerate(cols)]
+        allf = {f for _, fs in feats_a for f in fs} | {f for _, fs in feats_b for f in fs}
+        fid = {f: i for i, f in enumerate(allf)}
+        wv = np.array([math.log(N / max(1, fdf[tuple(sorted((f[0], f[2])))])) for f in fid])
+        out[kind] = (sparse(feats_a, fid) @ sp.diags(wv) @ sparse(feats_b, fid).T).toarray()
+    out['SPAN'] = (_mm([(i, XP.get(k, set())) for i, k in enumerate(NT)], [(j, lex['PAIR'].get(k, set()) | XP.get(k, set())) for j, k in enumerate(cols)], pidf)
+                   + _mm([(i, lex['PAIR'].get(k, set())) for i, k in enumerate(NT)], [(j, XP.get(k, set())) for j, k in enumerate(cols)], pidf))
+    out['RECIP'] = _mm([(i, {v for v, _ in RECIP.get(k, ())}) for i, k in enumerate(NT)], [(j, {v for v, _ in RECIP.get(k, ())}) for j, k in enumerate(cols)],
+                       lambda v: math.log(N / max(1, vdf[v])))
+    out['NEGV'] = _mm([(i, R.NEGACTS.get(k, set())) for i, k in enumerate(NT)], [(j, R.NEGACTS.get(k, set())) for j, k in enumerate(cols)],
+                      lambda v: math.log(N / max(1, ndf[v])))
+    out['F_FIELD'] = _mm([(i, FFK[k]) for i, k in enumerate(NT)], [(j, FFK[k]) for j, k in enumerate(cols)], lambda f: math.log(N / max(1, ffdf[f])))
+    for kind in out:
+        for k in cols: out[kind][ix[k], jc[k]] = 0   # no verse links to itself
+    return out
 KINDS = list(LEVEL)
+B = raw(RV)
+NORM = {kind: float(B[kind][B[kind] > 0].mean()) for kind in KINDS}   # the Revelation run's typical link of each kind; kept fixed for any column set
 for kind in KINDS:
-    for k in RV: B[kind][ix[k], jx[k]] = 0   # no verse links to itself
-    B[kind] = B[kind] / B[kind][B[kind] > 0].mean()   # a typical link of each kind = 1 (v0.3.1: v0.3 scaled each kind to equal TOTAL mass,
-                                                      # which made a single link of a sparse kind (F_NEGATE, F_EXCHANGE) worth thousands)
+    B[kind] = B[kind] / NORM[kind]   # a typical link of each kind = 1 (v0.3.1: v0.3 scaled each kind to equal TOTAL mass,
+                                     # which made a single link of a sparse kind (F_NEGATE, F_EXCHANGE) worth thousands)
 # ---- context
 def band(keys, width=2):
     rows, cols = [], []

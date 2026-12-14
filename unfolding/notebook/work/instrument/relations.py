@@ -41,11 +41,27 @@ for k, v in _items.items():
 seq = collections.defaultdict(list)
 for r in rows:
     bk, cv = r['ref'].split('!')[0].split(); seq[(bk, cv)].append(r)
+PUNCT = set(',.;·:')
+def polarity(ws):
+    """v0.4 (2026-12-14): a verb is negated by a negator among the four words before it (as before); an infinitive also takes
+    the negation of a negated finite verb in its own clause, on either side (2 John 12 γράφειν οὐκ ἐβουλήθην; 3 John 13 οὐ θέλω
+    … γράφειν). Clauses end at the punctuation MACULA prints after a word."""
+    local = [r['class'] == 'verb' and any(w['lemma'] in NEG for w in ws[max(0, i - 4):i]) for i, r in enumerate(ws)]
+    clause, c = [], 0
+    for r in ws:
+        clause.append(c)
+        if PUNCT & set(r['after'] or ''): c += 1
+    neg_fin = {clause[i] for i, r in enumerate(ws) if local[i] and r['mood'] in ('indicative', 'subjunctive', 'imperative', 'optative')}
+    return [local[i] or (r['class'] == 'verb' and r['mood'] == 'infinitive' and clause[i] in neg_fin) for i, r in enumerate(ws)]
+NEGACTS = collections.defaultdict(set)   # v0.4: verse -> verb roots under negation (the act refused or forbidden)
 for k, ws in seq.items():
+    POL = polarity(ws)
+    for i, r in enumerate(ws):
+        if r['class'] == 'verb' and POL[i]: NEGACTS[k].add(min(items.rids(r['lemma'])))
     for i, r in enumerate(ws):
         if r['class'] != 'verb' or not r['frame']: continue
         vr = min(items.rids(r['lemma']))
-        pol = any(w['lemma'] in NEG for w in ws[max(0, i - 4):i])
+        pol = POL[i]
         voice = 'P' if r['voice'] == 'passive' else 'A'
         for part in r['frame'].split():
             role, _, ids = part.partition(':')
