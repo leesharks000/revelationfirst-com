@@ -1,30 +1,27 @@
-# The link instrument, run every book against every book
+# Symmetric contact, through the Open Relations Instrument
 
-14 December 2026. The stem-link instrument of the unfolding map (1.5, `work/links.py`) ran from Revelation outward only. The relations ledger records that its degrees are "partly the design" and that a symmetric search is the precondition of the statistical argument. This is that run, at the lexical level only, with the instrument's own rules unchanged: stem = first five letters, accents and case removed, words under four letters dropped; rare = in at most 40 verses of Nestle 1904; a link = two verses of different books sharing two or more rare stems; "strong" = weight (sum of log N/df) at least 14 and no single Septuagint verse (Swete) holding the same stems. Expected counts are proportional to the product of the two books' verse counts.
+14 December 2026. Lee (15:37): "every instrumentation proceeds thru the open relations instruments. if those instruments arent good, they need to change there."
 
-Result (table.txt): at this instrument Revelation's breadth of contact is ordinary for its length. All links: 21 of 26 partners, observed/expected 0.93 (Romans 23, 0.69; 1 Corinthians 23, 0.62; Hebrews 21, 0.71). Strong links: 10 partners, 0.21, near the bottom, as a book whose rare vocabulary the Septuagint shares would be. The Synoptics lead on both.
+Earlier the same afternoon this session ran three ad hoc instruments (a five-letter-stem link count, an exact-frame count, and two-book lemmas) outside the Open Relations Instrument. They were blind in exactly the ways the instrument had already been built to surpass, and they are withdrawn: their scripts and outputs are removed, and their numbers are not to be cited.
 
-What it does not measure: the relations the hologram (#1755) and the map draw are largely relational (who acts, the act, on whom: 2BA.4), and many share no rare stem. A symmetric run of that instrument has not been made. This file does not test the claim that Revelation is in contact with every book while the others are not in contact with one another; it shows only that lexical overlap does not show it.
+## What is here
 
-Files: `sym.py` (the run; reads alexanarch data/corpora), `sym.json` (pair counts), `table.txt`.
+- `READING-SEVEN.md`: 1 and 2 Thessalonians, 1 Timothy, Titus, Philemon, 2 and 3 John read against Revelation (15:29). Each has contact. The instrument's own trace readings (`relations/api/v1/trace-readings.json`) already hold all 27 books against Revelation: Philemon 5 borrowings, 2 John 8, 3 John 10, Titus 20, 2 Thessalonians 27, 1 Thessalonians 37, 1 Timothy 50.
+- `CALIBRATION.txt`: the 24 relations of that reading, as calibration targets. `cal_ranks.txt`: where links2 v0.3.1 (the instrument's measurement engine) ranks each against Revelation's 405 verses. 13 of 24 in its top ten; six at rank 1.
+- `links2_sym.py`: links2 v0.3.1 imported unchanged and run with each of the 27 books in turn as the column set. Its first act reproduces links2's Revelation run exactly (an assertion). Output `links2_sym.json`, table `links2_sym_table.txt`.
 
-## Second and third instruments (14 December, after 15:25)
+## What the symmetric run gives
 
-Lee (15:25): "every book has relations to revelation, we just havent checked them all. include jude. include hebrews. every one is going to have contact with revelation. not every one will have contact with every other epistle and every other gospel." The prediction tested: Revelation in contact with all 26; other books, length for length, with fewer.
+The rule sealed in `links2_sym.py` before the run: two books are in contact if any verse pair reaches tau, the weakest calibration relation that links2 ranks in its top ten (D/scale 5.525, Phm 1:1 / Rev 1:9). The result is that every book is in contact with every other, 26 of 26 each. At this threshold the binary test does not discriminate: the direct score is positive for almost every verse pair, so contact at the grain of verse relations is universal. The sealed test is uninformative, not a finding either way.
 
-`rel_sym.py` → `rel_sym.json`. Relations from MACULA's frames: (verb lemma, agent or patient, argument lemma), pronouns resolved to MACULA's referent. Contact = a relation found in exactly those two books ("exclusive"), or in at most three ("k3"). Revelation: 14 of 26 (exclusive), 21 of 26 (k3); observed/expected 0.51. Acts 24 and 26; Romans 24 and 24; John 24 and 24. On k3, Revelation lacks 2 John, Jude, Philemon, Philippians, Titus. Jude is missed because Michael's act differs (Jude 9 διακρίνομαι with the devil; Rev 12:7 πολεμέω with the dragon): relations of the same agent under a changed act are invisible to it.
+Observed, not sealed: by the count of verse pairs at or above tau, against what the two books' lengths predict, Revelation stands at 1.40, third of 27, behind 1 John (1.43) and 2 John (1.41), above every Gospel and every Pauline letter.
 
-`pair_lemmas.py` → `pair_lemmas.json`. Lemmas found in exactly two books. Calibrated before reading the table: Μιχαήλ (Jude, Rev), σκηνόω and ἐκκεντέω (John, Rev) all come out. Revelation: 19 of 26, observed/expected 0.72; Acts 24, Romans 22, Hebrews 21, 2 Corinthians 21. Revelation lacks 1 Thessalonians, 1 Timothy, 2 John, 2 Thessalonians, 3 John, Philemon, Titus. Revelation–Jude: Μιχαήλ. Revelation–Hebrews: ἑλίσσω, δίστομος, ἔριον.
+## What the instrument needs, from this run and the reading
 
-Reading (superseded below). On three instruments, each run every book against every book, Revelation's breadth of contact came out ordinary for its length and its rate below expectation. The relations the programme reads between Revelation and the other books are mostly transformations (an act changed, a seat exchanged, a list partitioned), and none of the three is built to see a transformation. The instrument that would test the prediction derives transformations; it has to be calibrated on known relations first (Jude 9 / Rev 12:7; Rev 3:3 / Matt 24:43; Rev 22:12–13 / Matt 20:1–16), sealed with the prediction, and run on all 351 pairs, because an instrument loose enough to reach every book from Revelation will reach every book from any other unless shown otherwise.
+1. **Symmetry.** The measurement layer scores each verse against Revelation only; the trace readings are readings against Revelation only. Neither can test a lateral claim. `links2_sym.py` is the engine made symmetric; the published reader (`relations/measure/`) is not yet.
+2. **Form.** links2 states that it does not see "sequence and order". The contact Lee names first (15:28) is at the grain of form: Revelation a letter containing letters, sayings and narrative. The instrument has no layer for form, and 3 John 9 against Rev 2:2 (a letter to a church: rank 46) is the calibration it fails for that reason.
+3. **Synonymy beyond one subdomain.** 2 Thess 2:4 against Rev 13:4 (σέβασμα and προσκυνέω, the one worshipped): rank 230.
+4. **Negation beyond a four-token window.** Not writing, 2 John 12 and 3 John 13 against Rev 10:4: ranks 56 and 119.
+5. **A contact rule that discriminates.** Binary contact at a fixed score is universal at verse grain. Lee's claim (15:28) is graded by grain: generic contact first, then finer arrangements, "the same relation at different grains". The rule has to be stated per grain, form first, and sealed before it is run.
 
-## The grain (Lee, 15:28)
-
-"you dont need instruments for this. this is prima facie, revelation contains epistle, sayings, and narrative. that is generic contact with every other, which they do not each have laterally with every other. if the instruments cant see that most basic fact, theyre not good for much, and once they can see that basic fsct, then they can invesitgate more granular arrangements. but the same relation will play out at different grains"
-
-The three instruments above compare words and clauses; they start below the grain of form, where the contact is first visible. At that grain: Revelation is a letter containing letters, sayings and narrative; the Gospels are narrative and sayings; the letters are letter. Acts holds all three by inclusion (15:23–29; 23:26–30; 20:35), as some letters hold narrative and sayings (Gal 1:13–2:14; 1 Cor 11:23–25); Revelation is the one book whose form is all three. A next instrument starts there (form per book, by section) and descends; it must see this fact before it is trusted at finer grains. Written into the Frankfurter response as §3.11.
-
-
-## Checked by reading (15:29)
-
-The seven books one or another instrument found without contact (1 and 2 Thessalonians, 1 Timothy, Titus, Philemon, 2 and 3 John) were read against Revelation: every one has contact, several at the grain of form or figure (READING-SEVEN.md). The misses are the instruments' (inflection and augment splitting stems; the two-rare-stem bar; the same relation in other words; form with no lexical carrier). The tables above measure the instruments. They are not evidence against the prediction, and are kept as the calibration failures the next instrument must pass.
+Lee's claim stands on the reading and on the form, not on these runs.
