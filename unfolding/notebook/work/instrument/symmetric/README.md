@@ -45,3 +45,7 @@ Jude: form, LETTER (opening 1–2); 19 of 26, not the Gospels, Acts, Hebrews or 
 Revelation, verse grain: density against length 1.38, third of 27, behind 1 John and 2 John (1.47 each).
 
 Trace readings (the instrument's reading layer, `relations/api/v1/trace-readings.json` v0.15.0): 25 of the 26 other books read against Revelation, every one in relation; 1,599 graded records among them (figure 880, close 557, reading 155, verbatim 6). Acts has not been traced.
+
+## Owed: controls for the shape of a relation (16:29)
+
+Lee: "we dont have a control measuring spreading out from one or any way to differentiate the arrow, to know if fusion names something distinct to reception." Fusion (many into one: Daniel's three beasts into Rev 13:2) and distribution (one into many) are the same graph read in opposite directions. Before either shape can carry an arrow, the instrument needs relations of known direction in both shapes, and has to show that the shapes differ by direction rather than by reading. Candidates already seated: the Gospel of Antioch (#71), made from Thomas, of known provenance; Septuagint texts taken into several New Testament books, of agreed direction; Revelation's own use of Daniel and Ezekiel. Until that is run, the shape of a relation is not evidence of its direction.
