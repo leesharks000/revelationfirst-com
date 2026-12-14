@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Testament · Edition II | Revelation First</title><link rel="canonical" href="https://www.revelationfirst.com/testament/edition-ii/"><meta name="description" content="Testament, Edition II (English), opening at the middle: Revelation with Thomas and Antioch facing in its pages, the letters west and east, the Gospels at the corners."><link rel="stylesheet" href="/assets/type.css"><link rel="stylesheet" href="/assets/reading-surface.css"><style>
+body.tm{margin:0;background:#2a2723;color:#e9e2d4;font-family:Georgia,serif}
+.tm-bar{display:flex;flex-wrap:wrap;gap:.6rem 1rem;align-items:center;justify-content:center;padding:.7rem 1rem;background:#1d1b18;position:sticky;top:0;z-index:2}
+.tm-bar a,.tm-bar button,.tm-bar select{color:#e9e2d4;background:#35312b;border:1px solid #5b5349;border-radius:6px;padding:.35rem .7rem;font:inherit;font-size:.9rem;text-decoration:none;cursor:pointer}
+.tm-bar .tm-title{font-size:1.05rem;letter-spacing:.12em;background:none;border:none}
+.tm-where{font-size:.85rem;opacity:.85;min-width:9rem;text-align:center}
+.tm-spread{display:flex;justify-content:center;align-items:flex-start;gap:0;padding:1.2rem .5rem 2rem}
+.tm-page{background:#fbf8f1;box-shadow:0 2px 14px rgba(0,0,0,.45);min-height:40vh}
+.tm-page canvas{display:block}
+.tm-page.empty{background:transparent;box-shadow:none}
+.tm-note{max-width:46rem;margin:0 auto 3rem;padding:0 1rem;font-size:.92rem;line-height:1.55;opacity:.9}
+.tm-note a{color:#e9cfa0}
+</style></head><body class="tm"><main id="rf-start">
+<div class="tm-bar"><a href="/testament/">← Testament</a><span class="tm-title">TESTAMENT · EDITION II</span>
+<button id="prev" aria-label="Previous opening">←</button><span class="tm-where" id="where"></span><button id="next" aria-label="Next opening">→</button>
+<button id="mid">The middle</button><select id="jump" aria-label="Go to"><option value="58">West · MARK</option><option value="152">West · LUKE</option><option value="184">West · COLOSSAE</option><option value="194">West · PHILIPPI</option><option value="206">West · EPHESUS</option><option value="266">West · CORINTH</option><option value="304">West · ROME</option><option value="318">West · THESSALONICA</option><option value="332">West · GALATIA</option><option value="402">The middle: REVELATION</option><option value="472">East · JAMES</option><option value="482">East · PETER</option><option value="500">East · JOHN</option><option value="514">East · HEBREWS</option><option value="542">East · JUDE</option><option value="546">East · PHILIP</option><option value="582">East · DAMASCUS</option><option value="594">East · the reader&#x27;s leaves</option><option value="642">East · MATTHEW</option><option value="730">East · JOHN (the Gospel)</option></select>
+<a href="companion/">Companion</a><a href="testament-edition-ii.pdf">PDF</a></div>
+<div class="tm-spread"><div id="L" class="tm-page"></div><div id="R" class="tm-page"></div></div>
+<div class="tm-note"><p>The book opens in the middle. Every left-hand page is in mirror and every right-hand page plain; going west (←) each new page meets you on the left, in mirror, and going east (→) on the right, plain. Thomas and the Gospel of Antioch lie inside Revelation's pages, facing, saying against saying: Thomas printed the other way from Revelation, Antioch the other way from Thomas. Turn the leaf. The words remain.</p>
+<p>Edition II, English, 14 December 2026. Revelation in the midst, set toward both fronts, with Thomas and the Gospel of Antioch facing in one inset, saying against saying, Antioch in mirror against Thomas; west by place, counted from Corinth as the witness, Corinth the shaft, then Luke and Mark; east by sender, Hebrews the shaft, Philip sixth, the Epistle to the Human Diaspora seventh, the reader&#x27;s leaves, then Matthew and John. The received books in the New Heart English Bible. 804 pages. Record: <a href="https://www.alexanarch.org/s/records/1850/">Alexanarch #1850</a>, AXN:0E28.TESTAMENT.🌾🔽🔧♾️🙏🧡. The <a href="companion/">machine companion</a> states the arrangement, every leaf and the texts in reading order (<a href="testament-edition-ii-companion.md">Markdown</a>, <a href="testament-edition-ii-companion.json">JSON</a>). The <a href="testament-edition-ii-cover.pdf">cover</a>.</p>
+<p>© 2026 Lee Sharks. All rights reserved in this edition: its selection, arrangement, setting and design. The New Heart English Bible is public domain; The Greek Thomas, The Epistle of Philip, The Gospel of Antioch and the Epistle to the Human Diaspora are CC BY 4.0.</p>
+<noscript><p>The reader needs JavaScript. The <a href="testament-edition-ii.pdf">PDF</a> opens at page 1; the middle opening is pages 402–403. The <a href="companion/">companion</a> needs nothing.</p></noscript></div>
+</main><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Book", "name": "Testament", "bookEdition": "Edition II", "inLanguage": "en", "numberOfPages": 804, "identifier": ["EA-TESTAMENT-02", "AXN:0E28.TESTAMENT.🌾🔽🔧♾️🙏🧡"], "author": {"@type": "Person", "name": "Lee Sharks"}, "copyrightHolder": {"@type": "Person", "name": "Lee Sharks"}, "copyrightYear": 2026, "sameAs": "https://www.alexanarch.org/s/records/1850/", "associatedMedia": [{"@type": "MediaObject", "contentUrl": "https://www.revelationfirst.com/testament/edition-ii/testament-edition-ii.pdf", "encodingFormat": "application/pdf"}], "subjectOf": {"@type": "Dataset", "name": "Testament, Edition II: machine companion", "url": "https://www.revelationfirst.com/testament/edition-ii/companion/"}}</script><script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script>
+(function(){
+ var MID=402, LAST=804, PDF='testament-edition-ii.pdf';
+ pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+ var doc=null, left=MID, busy=false;
+ function fromHash(){var m=/p=(\d+)/.exec(location.hash);if(m){var p=parseInt(m[1],10);left=p%2?p-1:p;}}
+ function where(){var l=left,r=left+1;var s=(l>=1?'p. '+l:'')+(l>=1&&r<=LAST?' · ':'')+(r<=LAST?'p. '+r:'');if(left===MID)s+=' · the middle';document.getElementById('where').textContent=s;}
+ function draw(n,el){el.innerHTML='';if(n<1||n>LAST){el.className='tm-page empty';el.style.width=el.style.height='0';return Promise.resolve();}
+  el.className='tm-page';return doc.getPage(n).then(function(pg){var vw=Math.min(window.innerWidth/2-12,640);var v0=pg.getViewport({scale:1});var sc=vw/v0.width;
+   var dpr=window.devicePixelRatio||1;var v=pg.getViewport({scale:sc*dpr});var c=document.createElement('canvas');c.width=v.width;c.height=v.height;
+   c.style.width=(v.width/dpr)+'px';c.style.height=(v.height/dpr)+'px';el.appendChild(c);
+   return pg.render({canvasContext:c.getContext('2d'),viewport:v}).promise;});}
+ function show(){if(!doc||busy)return;busy=true;where();var j=document.getElementById('jump');for(var i=0;i<j.options.length;i++){if(parseInt(j.options[i].value,10)===left){j.selectedIndex=i;}}history.replaceState(null,'','#p='+left);
+  Promise.all([draw(left,document.getElementById('L')),draw(left+1,document.getElementById('R'))]).then(function(){busy=false;});}
+ function go(d){var n=left+2*d;if(n<0||n>LAST)return;left=n;show();}
+ document.getElementById('prev').onclick=function(){go(-1)};document.getElementById('next').onclick=function(){go(1)};
+ document.getElementById('mid').onclick=function(){left=MID;show()};
+ document.getElementById('jump').onchange=function(e){left=parseInt(e.target.value,10);show()};
+ document.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')go(-1);if(e.key==='ArrowRight')go(1);});
+ window.addEventListener('resize',function(){clearTimeout(window.__t);window.__t=setTimeout(show,200)});
+ fromHash();pdfjsLib.getDocument(PDF).promise.then(function(d){doc=d;show();});
+})();
+</script></body></html>

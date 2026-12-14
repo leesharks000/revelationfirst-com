@@ -2,7 +2,7 @@
  "edition": "II",
  "title": "TESTAMENT",
  "language": "en",
- "identifiers": ["Edition II · English", "EA-TESTAMENT-02", "AXN assigned at deposit"],
+ "identifiers": ["Edition II · English", "EA-TESTAMENT-02", "Alexanarch #1850 · AXN:0E28.TESTAMENT"],
  "note": "Another turning of the wheel, in English. At the centre the Gospel of Antioch faces Thomas in one inset, logion against logion, Antioch in mirror against Thomas (ruled 2026-12-14). The west counted from Corinth as the witness: the Fragment's order begins at the shaft and turns (ruled 2026-12-14: Galatia, Thessalonica, Rome, Corinth, Ephesus, Philippi, Colossae outward from Revelation). The east's seventh is the Epistle to the Human Diaspora. The received books in the New Heart English Bible.",
  "page": {"trim_in": [6, 9], "bleed_in": 0.125, "inner_in": 0.75, "outer_in": 0.6, "top_in": 0.7, "bottom_in": 0.75},
  "type": {"font": "Cardo", "size": 10.5, "leading": 13.6, "inset_size": 7.2, "inset_leading": 9.0},
