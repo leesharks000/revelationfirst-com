@@ -33,6 +33,7 @@ def library():
 <p>Revelation First · the library of editions</p>
 <h1>Testament</h1>
 <p><em>Testament</em> is the book drawn in <a href="/the-unfinished-original/">The Unfinished Original</a>: the Greek law arranged around Revelation, the book from which it was made. Its title is always <em>Testament</em>, without subtitle. It has many editions. Each is one turning of the arrangement, named by its number, and the arrangement is offered, not established.</p>
+<p>The arrangement argues that its books are scripture, and only scripture: set around Revelation, by the places the letters were sent and the names of those who sent them, they stand under no confession&#39;s name. In Edition I the west carries Paul&#39;s letters to seven places, and the east the catholic epistles, καθολικαὶ ἐπιστολαί, James, Peter, John and Jude, with Hebrews at the shaft and Philip sixth. Neither half is the other&#39;s remainder.</p>
 <p>Every edition opens in the middle. Every edition has a machine companion: its arrangement, its leaves (what stands on each, and beside what), and its texts in reading order.</p>
 <h2>The editions</h2>
 <table class="rf-editions"><thead><tr><th>Edition</th><th>Language</th><th>Date</th><th>Arrangement</th><th>Record</th><th>Read</th></tr></thead><tbody>{rows}</tbody></table>
@@ -123,7 +124,7 @@ def companion_page(md_text):
     h = markdown.markdown(md_text, extensions=["tables"])
     return HEAD.format(title=f"Testament · Edition {E['ed']} · companion | Revelation First", path=f"/testament/{E['slug']}/companion/",
                        desc=f"The machine companion of Testament, Edition {E['ed']}: the arrangement, every leaf, the texts in reading order.", extra="") + \
-        f'<body class="rf-library">{MAST}<main id="rf-start" tabindex="-1"><p><a href="/testament/">Testament</a> · <a href="/testament/{E["slug"]}/">Edition {E["ed"]}</a> · companion · <a href="../testament-edition-i-companion.md">Markdown</a> · <a href="../testament-edition-i-companion.json">JSON</a></p>{h}</main></body></html>'
+        f'<body class="rf-library">{MAST}<main id="rf-start" tabindex="-1"><p><a href="/testament/">Testament</a> · <a href="/testament/{E["slug"]}/">Edition {E["ed"]}</a> · companion · <a href="../testament-edition-i-companion.md">Markdown</a> · <a href="../testament-edition-i-companion.json">JSON</a></p><p class="tm-note"><em>Note, 2026-12-13, outside the companion.</em> The arrangement argues that its books are scripture, and only scripture: set around Revelation, by the places the letters were sent and the names of those who sent them, they stand under no confession&#39;s name. In Edition I the west carries Paul&#39;s letters to seven places, and the east the catholic epistles, καθολικαὶ ἐπιστολαί, James, Peter, John and Jude, with Hebrews at the shaft and Philip sixth. Neither half is the other&#39;s remainder. (The remediation note on <a href="https://www.alexanarch.org/s/records/1848/">#1848</a>; the companion files are as deposited.)</p>{h}</main></body></html>'
 
 L = json.loads((SRC / "testament-edition-i.leaves.json").read_text())["leaves"]
 T = ROOT / "testament"; ED = T / E["slug"]; (ED / "companion").mkdir(parents=True, exist_ok=True)
