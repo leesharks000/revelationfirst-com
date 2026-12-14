@@ -1,0 +1,53 @@
+{
+ "edition": "II",
+ "title": "TESTAMENT",
+ "language": "en",
+ "identifiers": ["Edition II · English", "EA-TESTAMENT-02", "AXN assigned at deposit"],
+ "note": "Another turning of the wheel, in English. At the centre the Gospel of Antioch faces Thomas in one inset, logion against logion, Antioch in mirror against Thomas (ruled 2026-12-14). The west counted from Corinth as the witness: the Fragment's order begins at the shaft and turns (ruled 2026-12-14: Galatia, Thessalonica, Rome, Corinth, Ephesus, Philippi, Colossae outward from Revelation). The east's seventh is the Epistle to the Human Diaspora. The received books in the New Heart English Bible.",
+ "page": {"trim_in": [6, 9], "bleed_in": 0.125, "inner_in": 0.75, "outer_in": 0.6, "top_in": 0.7, "bottom_in": 0.75},
+ "type": {"font": "Cardo", "size": 10.5, "leading": 13.6, "inset_size": 7.2, "inset_leading": 9.0},
+ "numbers": {"chapters": true, "verses": true, "logia": true},
+ "middle": {
+  "book": "revelation",
+  "middle_title": "REVELATION",
+  "head": "THE REVELATION OF JOHN",
+  "inset": {
+   "books": ["thomas", "antioch"],
+   "titles": ["THOMAS", "ANTIOCH"],
+   "aspect": 1.3,
+   "side": "inner",
+   "mirror_first_on_plain_face": true,
+   "end_together": true,
+   "width_search_in": [2.2, 3.6]
+  }
+ },
+ "fronts": {
+  "west": [
+   {"tab": "GALATIA", "pos": 1, "books": ["galatians"]},
+   {"tab": "THESSALONICA", "pos": 2, "books": ["1thessalonians", "2thessalonians"]},
+   {"tab": "ROME", "pos": 3, "books": ["romans"]},
+   {"tab": "CORINTH", "pos": 4, "shaft": true, "books": ["1corinthians", "2corinthians"], "note": "the witness: the Fragment's count begins here"},
+   {"tab": "EPHESUS", "pos": 5, "books": ["ephesians"]},
+   {"tab": "PHILIPPI", "pos": 6, "books": ["philippians"]},
+   {"tab": "COLOSSAE", "pos": 7, "books": ["colossians"]},
+   {"tab": null, "pos": null, "books": ["1timothy", "2timothy", "titus", "philemon"], "note": "the letters to persons: untabbed, outside the seven, as in Edition I"},
+   {"tab": "LUKE", "pos": "top", "books": ["luke"]},
+   {"tab": "MARK", "pos": "bottom", "books": ["mark"]}
+  ],
+  "east": [
+   {"tab": "JAMES", "pos": 1, "books": ["james"]},
+   {"tab": "PETER", "pos": 2, "books": ["1peter", "2peter"]},
+   {"tab": "JOHN", "pos": 3, "books": ["1john", "2john", "3john"]},
+   {"tab": "HEBREWS", "pos": 4, "shaft": true, "books": ["hebrews"]},
+   {"tab": "JUDE", "pos": 5, "books": ["jude"]},
+   {"tab": "PHILIP", "pos": 6, "books": ["philip"], "note": "reconstructed (#1844), in the voice of Antioch (its Part 5); brackets kept"},
+   {"tab": "DAMASCUS", "pos": 7, "books": ["diaspora"], "note": "the Epistle to the Human Diaspora (#402); tabbed by its sender's name, as the east is"},
+   {"tab": null, "pos": null, "blank": {"leaves": 0, "balance": true}, "note": "ruled and untabbed, for the reader: as many leaves as make the two halves equal, so that the book opens at its middle on Revelation"},
+   {"tab": "MATTHEW", "pos": "top", "books": ["matthew"]},
+   {"tab": "JOHN", "pos": "bottom", "books": ["john"]}
+  ]
+ },
+ "ends": {"west": ["title"], "east": ["colophon", "title"]},
+ "designation": "EA-TESTAMENT-02",
+ "license": "All rights reserved (© 2026 Lee Sharks) in the edition; components as stated in the colophon"
+}
