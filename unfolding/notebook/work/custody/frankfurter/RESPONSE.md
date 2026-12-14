@@ -176,6 +176,18 @@
 
 11.5. An account of why the Fragment's statement that Paul follows John's order is set aside while Eusebius and Jerome are admitted.
 
+## 12. On equal terms
+
+12.1. A chronology sure of itself would not need a seer who cites Galatians without reading it, a date taken from a sentence about Clement, a witness admitted when it is late and refused when it is later, a collection attested first by the book it is used to date, a Johannine language that is absent so long as no one reads 19:13, and a book kept in the volume and taken out of the count. Each of these is a convenience. Together they are what the received order needs in order not to stand next to its alternative.
+
+12.2. Stand next to it, then. The terms are the ones §3.14 sets, the same for both orders:
+
+- Give Revelation last as one account: the books its author held, the wording taken from each, and the operations that made Revelation out of them.
+- Date the Pauline collection before Revelation from a witness that does not take its own date from Revelation, and date Revelation from a sentence that dates a book.
+- Derive Revelation's Jesus from the Gospels and letters, feature by feature, and say why the borrower dropped the life and kept the Lamb, the name and the sword.
+
+12.3. The relations are public, with their counts and their failures (the Open Relations Instrument, revelationfirst.com/relations; CC BY 4.0). Every locus in this response is linked to its seat. If the received order is what the handbooks say it is, none of this is hard. Revelation first has done its part of it in the open. The other order has had nineteen centuries, and it has not had to.
+
 ## Works cited
 
 - Frankfurter, David. "The Fiction of the Seven Letters in the Apocalypse: Representing Heavenly Authority in the Shadow of Paul." HTR 117.1 (2024) 79–98. Open access, CC BY 4.0.
@@ -199,3 +211,5 @@
 *v1.1, 14 December 2026:* the Word of God, listed in v1.0 in one line, developed (§8.4–8.7; a clause in §3.13), at the author's word (17:19: "yes, 1.1 - its the clearest example of not being able to fucking read"). Revelation's five uses of ὁ λόγος τοῦ Θεοῦ (1:2; 1:9; 6:9; 19:13; 20:4), John 1:1, 14 and 21:3's σκηνώσει, and Heb 4:12 with δίστομος (Heb 4:12; Rev 1:16; 2:12) checked in Nestle 1904; n. 15 quoted at p. 84. 17:20, the author: "a biblical studies scholar can say without blinking that revelation holds no johannune language when they share a unique overlap on the most distinctive johannine language. that is incompetencr"; with it, the verdict's source in Dionysius (HE 7.25.21–22, read at Lake) added to §8.4.
 
 *v1.1, continued:* a machine reading of v1.0 (ChatGPT, with the link, 14 December 2026, shared by the author at 17:22: "lets use this as a foil against which to sharpen the argument") read the response as showing the direction undetermined, held the Revelation-first thesis to a bar it did not hold the received order to, called the Fragment's sentence an interpretation, and passed over the Word in one clause. Sharpened at each: §0.5 (the thesis), §3.14 (the same bar), §6.4 (three standings of claim; old 6.4 now 6.5), §8.8 (the bar at language).
+
+*v1.1, continued:* §12, at the author's word (17:26: "we must taunt them. if they were confident enough to stand on equal terms they wouldnt need all this sleight of hand").
