@@ -17,6 +17,7 @@ import json, sys, pathlib, math
 from reportlab.pdfgen import canvas
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
+import hyphen_grc
 
 HERE = pathlib.Path(__file__).parent
 FONTDIR = '/usr/share/fonts/truetype/google-fonts/ofl/cardo/'
@@ -26,6 +27,8 @@ pdfmetrics.registerFont(TTFont('I', FONTDIR + 'Cardo-Italic.ttf'))
 import os
 DEBUG = os.environ.get("TDEBUG")
 TOL = 6.0
+HYPH = True
+HPEN = 30000
 IN = 72.0
 W_ = pdfmetrics.stringWidth
 
@@ -41,11 +44,18 @@ def greek_numeral(n):
 class Flow:
     """A stream of words from a module, taken a line at a time."""
     def __init__(self, mod, size, numbers, label_kind='verse'):
-        self.size = size; self.toks = []; self.pos = 0
+        self.size = size; self.toks = []; self.pos = 0; self.book = mod['id']
         sup = size * 0.58
+        ref = None; nb = len(mod['blocks'])
         for bi, b in enumerate(mod['blocks']):
             first = True
+            if mod['id'] == 'philip':
+                ref = 'prescript' if bi == 0 else ('closing' if b.get('frame') else ('subscript' if b.get('sub') else str(bi)))
+            elif mod['id'] == 'thomas':
+                ref = 'prologue' if bi == 0 else ('subscript' if b.get('sub') else ref)
             for r in b['runs']:
+                if 'c' in r: ref = f"{r['c']}:{r['v']}"
+                if 'n' in r: ref = str(r['n'])
                 pieces = []
                 if numbers and 'c' in r and r.get('v') == 1:
                     pieces.append(('B', size, str(r['c']), 0.0)); pieces.append(('SP', size, ' ', 0))
@@ -59,7 +69,10 @@ class Flow:
                     if f == 'SP': w += W_(' ', 'R', s)
                     elif f == 'GAP': w += s * 0.25
                     else: w += W_(t, f, s)
-                self.toks.append({'p': pieces, 'w': w, 'start': first, 'k': b['k'],
+                f_, s_, txt_, _ = pieces[-1]
+                lead_w = w - W_(txt_, f_, s_)
+                hy = [(k, lead_w + W_(txt_[:k] + '-', f_, s_), W_(txt_[k:], f_, s_)) for k in hyphen_grc.points(txt_)] if HYPH and b['k'] == 'p' and not b.get('sub') else []
+                self.toks.append({'p': pieces, 'w': w, 'h': hy, 'full': txt_, 'ref': ref, 'start': first, 'k': b['k'],
                                   'cont': b.get('cont', False), 'sub': b.get('sub', False),
                                   'end': False})
                 first = False
@@ -118,20 +131,43 @@ class Flow:
                 continue
             ind = 0.0 if t0['cont'] else self.size
             sp = self.space; stretch = sp * 1.0; shrink = sp * 0.30
-            W = [t['w'] for t in self.toks[a:b]]; n = b - a
+            T_ = self.toks[a:b]; n = b - a
+            W = [t['w'] for t in T_]
             import heapq
-            best = {(0, 0): (0.0, None, 0)}
-            agenda = [(0, 0)]; seen = set()
+            # node (k, s, L): line starts at token k, whole if s == 0, else with the part of token k after its split s-1
+            start = (0, 0, 0)
+            best = {start: (0.0, None, 0, False)}
+            agenda = [start]; seen = set()
+            def relax(node, d, key, LL, hy, ends_last):
+                if key not in best or d < best[key][0]:
+                    best[key] = (d, node, LL, hy)
+                if not ends_last and key not in seen: heapq.heappush(agenda, key)
             while agenda:
-                k, L = heapq.heappop(agenda)
-                if (k, L) in seen: continue
-                seen.add((k, L))
-                d0 = best[(k, L)][0]
-                LL = best[(k, L)][2] if len(best[(k, L)]) > 2 else L
-                width = width_of(g + LL) - (ind if k == 0 else 0)
+                node = heapq.heappop(agenda)
+                if node in seen: continue
+                seen.add(node)
+                k, s0, L = node
+                d0, _, LL, _ = best[node]
+                width = width_of(g + LL) - (ind if (k == 0 and s0 == 0) else 0)
+                first_w = T_[k]['h'][s0 - 1][2] if s0 else W[k]
                 nat = -sp; cnt = 0
                 for e in range(k, n):
-                    nat += W[e] + sp; cnt += 1
+                    we = first_w if e == k else W[e]
+                    # a line ending inside token e, at one of its splits
+                    if not (e == k and s0):
+                        for m, (_, pw, _) in enumerate(T_[e]['h']):
+                            natp = nat + sp + (pw - (W[e] - we) if e == k else pw)
+                            gp = cnt
+                            if natp > width + gp * shrink and gp: continue
+                            if natp <= width:
+                                r = (width - natp) / (gp * stretch) if gp else 9.0
+                            else:
+                                r = (width - natp) / (gp * shrink) if gp else -9.0
+                            if r < -1.0 or r > TOL: continue
+                            bad = min(100 * abs(r) ** 3, 10000)
+                            dem = (1 + bad) ** 2 + HPEN + (3000 if r > 2.0 else 0)
+                            relax(node, d0 + dem, (e, m + 1, 0 if const else L + 1), LL + 1, True, False)
+                    nat += we + sp; cnt += 1
                     last = (e == n - 1)
                     gaps = cnt - 1
                     if nat > width + gaps * shrink and cnt > 1: break
@@ -142,15 +178,11 @@ class Flow:
                     if r < -1.0 and cnt > 1: continue
                     if not last and r > TOL:
                         forced = cnt == 1 and (e + 1 >= n or nat + sp + W[e + 1] > width + shrink)
-                        if cnt > 1 or not forced:
-                            if not (cnt == 1 and forced): continue
+                        if not (cnt == 1 and forced): continue
                     bad = min(100 * abs(r) ** 3, 10000)
                     dem = (1 + bad) ** 2 + (3000 if (not last and r > 2.0) else 0)
-                    key = (e + 1, 0 if const else L + 1)
-                    if key not in best or d0 + dem < best[key][0]:
-                        best[key] = (d0 + dem, (k, L), LL + 1)
-                    if not last and key not in seen: heapq.heappush(agenda, key)
-            ends = [kv for kv in best if kv[0] == n]
+                    relax(node, d0 + dem, (e + 1, 0, 0 if const else L + 1), LL + 1, False, last)
+            ends = [kv for kv in best if kv[0] == n and kv[1] == 0]
             if not ends:                      # no fit within tolerance: set greedily
                 self.pos = a
                 while self.pos < b:
@@ -158,16 +190,33 @@ class Flow:
                 continue
             node = min(ends, key=lambda kv: best[kv][0])
             path = []
-            while node != (0, 0):
-                prev = best[node][1]; path.append((prev[0], node[0], best[node][2] - 1)); node = prev
-            for k, e, L in reversed(path):
-                words = self.toks[a + k:a + e]
+            while node != start:
+                d, prev, LL, hy = best[node]
+                path.append((prev, node, LL - 1)); node = prev
+            for (k, s0, _), (e, s1, _), L in reversed(path):
+                words = []
+                if s0:
+                    t = T_[k]; cut, pw, sw = t['h'][s0 - 1]
+                    f_, z_, txt_, _ = t['p'][-1]
+                    words.append(dict(t, p=[(f_, z_, txt_[cut:], 0.0)], w=sw, start=False, suffix=True))
+                    k += 1
+                if s1:
+                    words += T_[k:e]
+                    t = T_[e]; cut, pw, sw = t['h'][s1 - 1]
+                    f_, z_, txt_, rise_ = t['p'][-1]
+                    words.append(dict(t, p=t['p'][:-1] + [(f_, z_, txt_[:cut] + '-', rise_)], w=pw, end=False))
+                else:
+                    words += T_[k:e]
                 width = width_of(g + L)
-                indent = ind if k == 0 else 0.0
-                out.append(self._mkline(words, width - indent, indent, e == n))
+                indent = ind if (path and (k, s0) == (0, 0) and not words[0].get('suffix') and words[0] is T_[0]) else 0.0
+                out.append(self._mkline(words, width - indent, indent, (e == n and s1 == 0)))
             g += len(path)
         self.pos = len(self.toks)
         return out
+
+def spans_of(lines, book):
+    refs = [t.get('ref') for ln in lines for t in ln['words'] if t.get('ref') is not None]
+    return {'book': book, 'from': refs[0], 'to': refs[-1]} if refs else None
 
 def greedy_all(fl, width_of):
     fl.reset(); out = []; g = 0
@@ -181,6 +230,7 @@ def draw_line(ops, ln, x, y):
     cx = x + ln['indent']
     if ln['sub']: cx = x + (ln['avail'] - ln['natural']) / 2
     for i, t in enumerate(ln['words']):
+        if not t.get('suffix'): ops.append(('w', t.get('full')))
         px = cx
         for f, s, txt, rise in t['p']:
             if f == 'SP': px += W_(' ', 'R', s); continue
@@ -244,9 +294,10 @@ def set_book(G, mod, A, numbers, head, tab, first_title=None):
             t = first_title or mod['title']; s = 15
             ops.append(('t', 'R', s, G.x0 + (G.width - W_(t, 'R', s)) / 2, G.baseline(1), t))
             j = 4
+        on = []
         while j < G.nlines and li < len(lines):
-            draw_line(ops, lines[li], G.x0, G.baseline(j)); j += 1; li += 1
-        pages.append({'ops': ops, 'head': head if len(pages) else None, 'tab': tab})
+            draw_line(ops, lines[li], G.x0, G.baseline(j)); on.append(lines[li]); j += 1; li += 1
+        pages.append({'ops': ops, 'head': head if len(pages) else None, 'tab': tab, 'spans': [spans_of(on, mod['id'])]})
     return pages
 
 def set_middle(G, A, mods):
@@ -300,12 +351,13 @@ def set_middle(G, A, mods):
                 ops.append(('t', 'R', s, G.x0 + (G.width - W_(t, 'R', s)) / 2, G.baseline(1), t))
                 t = ins['title']; s = isz * 1.35
                 inset.append(('t', 'R', s, ix0 + (wI - W_(t, 'R', s)) / 2, itop - s, t))
+            ron, ton = [], []
             for g, ln in enumerate(rlines):
                 p_, j, x, w = slots[g]
-                if p_ == pn: draw_line(ops, ln, x, G.baseline(j))
+                if p_ == pn: draw_line(ops, ln, x, G.baseline(j)); ron.append(ln)
             for g, ln in enumerate(tlines):
                 p_, k = tslots[g]
-                if p_ == pn: draw_line(inset, ln, ix0 + pad, itop - isz * 0.8 - k * ilead)
+                if p_ == pn: draw_line(inset, ln, ix0 + pad, itop - isz * 0.8 - k * ilead); ton.append(ln)
             if pn:
                 s = 5.2; ih = ins['title']
                 inset.append(('t', 'R', s, ix0 + (wI - W_(ih, 'R', s)) / 2, iy1 - pad - 4, ih))
@@ -313,7 +365,8 @@ def set_middle(G, A, mods):
             inset.append(('t', 'R', s, ix0 + (wI - W_(f, 'R', s)) / 2, iy0 + pad - 1, f))
             block = [('rs', ix0, iy0, wI, hI, 0.45)] + inset
             ops.append(('mirror', ix0 + wI / 2, block) if ins['mirror_on_plain_face'] else ('group', block))
-            pages.append({'ops': ops, 'head': 'ΑΠΟΚΑΛΥΨΙΣ ΙΩΑΝΟΥ' if pn else None, 'tab': None})
+            pages.append({'ops': ops, 'head': 'ΑΠΟΚΑΛΥΨΙΣ ΙΩΑΝΟΥ' if pn else None, 'tab': None,
+                          'spans': [x for x in (spans_of(ron, M['book']), dict(spans_of(ton, ins['book']) or {}, inset=True) if ton else None) if x]})
         return pages, rlast, tlast, (wI, hI, nil)
     import time
     nominal = T['inset_leading']
@@ -383,25 +436,36 @@ def build(A):
     G = Geo(A)
     mods = {p.stem: json.loads(p.read_text()) for p in (HERE / 'modules').glob('*.json')}
     mid, stats = set_middle(G, A, mods)
-    fronts = {}
-    for side in ('west', 'east'):
+    cache = {}
+    def front(side, extra=0):
         seq = [dict(p, src=p) for p in mid]
         for grp in A['fronts'][side]:
             tab = None
             if grp.get('tab') is not None:
                 tab = {'label': grp['tab'], 'pos': grp['pos'], 'shaft': grp.get('shaft', False)}
             if 'blank' in grp:
-                seq += set_blank(G, grp['blank']['leaves'], tab); continue
+                seq += set_blank(G, grp['blank']['leaves'] + (extra if grp['blank'].get('balance') else 0), tab); continue
             for bk in grp['books']:
-                m = mods[bk]
-                seq += set_book(G, m, A, A['numbers']['verses'] if bk != 'philip' else False, m['title'], tab)
+                if bk not in cache:
+                    m = mods[bk]
+                    cache[bk] = set_book(G, m, A, A['numbers']['verses'] if bk != 'philip' else False, m['title'], None)
+                seq += [dict(p, tab=tab, src=p) for p in cache[bk]]
         for end in A['ends'][side]:
             seq.append(title_page(G, A['title']) if end == 'title' else colophon_page(G, A, stats))
+        return seq
+    fronts = {s_: front(s_) for s_ in ('west', 'east')}
+    diff = len(fronts['west']) - len(fronts['east'])
+    bal = [g for side in A['fronts'].values() for g in side if g.get('blank', {}).get('balance')]
+    if bal and diff:
+        side = 'east' if diff > 0 else 'west'
+        if any(g.get('blank', {}).get('balance') for g in A['fronts'][side]):
+            fronts[side] = front(side, abs(diff))
+    stats['balance_added_leaves'] = abs(diff) if bal else 0
+    for side, seq in fronts.items():
         n = 0
         for p in seq:
             if not p.get('nofolio'):
                 n += 1; p['folio'] = greek_numeral(n)
-        fronts[side] = seq
     return G, fronts, stats
 
 # ---------------------------------------------------------------- drawing
@@ -425,6 +489,8 @@ def run_ops(c, ops):
             c.saveState(); c.translate(2 * cx, 0); c.scale(-1, 1); run_ops(c, sub); c.restoreState()
         elif k == 'group':
             run_ops(c, op[1])
+        elif k == 'w':
+            pass
 
 def render(G, fronts, out, proof=False, only=None):
     c = canvas.Canvas(str(out), pagesize=(G.W, G.H))
@@ -466,6 +532,14 @@ if __name__ == '__main__':
     for i, p in enumerate(fronts['east']):
         pass
     n = render(G, fronts, sys.argv[2], proof='--proof' in sys.argv)
+    W = len(fronts['west']); leaves = []
+    for i, p in enumerate(list(reversed(fronts['west'])) + fronts['east']):
+        side = 'west' if i < W else 'east'
+        leaves.append({'leaf': i + 1, 'pdf_pages': [2 * i + 1, 2 * i + 2], 'front': side,
+                       'folio': p.get('folio'), 'tab': (p.get('tab') or {}).get('label'),
+                       'kind': 'ruled' if p.get('blank') else ('end' if p.get('nofolio') else 'text'),
+                       'spans': p.get('spans') or []})
+    pathlib.Path(sys.argv[2]).with_suffix('.leaves.json').write_text(json.dumps({'stats': stats, 'leaves': leaves}, ensure_ascii=False, indent=0))
     stats.update({'leaves': n, 'pdf_pages': 2 * n,
                   'west_source_pages': len(fronts['west']), 'east_source_pages': len(fronts['east'])})
     print(json.dumps(stats, ensure_ascii=False, indent=1))

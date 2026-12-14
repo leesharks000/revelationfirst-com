@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Testament · Edition I | Revelation First</title><link rel="canonical" href="https://www.revelationfirst.com/testament/edition-i/"><meta name="description" content="Testament, Edition I (Greek), opening at the middle: Revelation with Thomas inset, the letters west and east, the Gospels at the corners."><link rel="stylesheet" href="/assets/type.css"><link rel="stylesheet" href="/assets/reading-surface.css"><style>
+body.tm{margin:0;background:#2a2723;color:#e9e2d4;font-family:Georgia,serif}
+.tm-bar{display:flex;flex-wrap:wrap;gap:.6rem 1rem;align-items:center;justify-content:center;padding:.7rem 1rem;background:#1d1b18;position:sticky;top:0;z-index:2}
+.tm-bar a,.tm-bar button,.tm-bar select{color:#e9e2d4;background:#35312b;border:1px solid #5b5349;border-radius:6px;padding:.35rem .7rem;font:inherit;font-size:.9rem;text-decoration:none;cursor:pointer}
+.tm-bar .tm-title{font-size:1.05rem;letter-spacing:.12em;background:none;border:none}
+.tm-where{font-size:.85rem;opacity:.85;min-width:9rem;text-align:center}
+.tm-spread{display:flex;justify-content:center;align-items:flex-start;gap:0;padding:1.2rem .5rem 2rem}
+.tm-page{background:#fbf8f1;box-shadow:0 2px 14px rgba(0,0,0,.45);min-height:40vh}
+.tm-page canvas{display:block}
+.tm-page.empty{background:transparent;box-shadow:none}
+.tm-note{max-width:46rem;margin:0 auto 3rem;padding:0 1rem;font-size:.92rem;line-height:1.55;opacity:.9}
+.tm-note a{color:#e9cfa0}
+</style></head><body class="tm"><main id="rf-start">
+<div class="tm-bar"><a href="/testament/">← Testament</a><span class="tm-title">TESTAMENT · EDITION I</span>
+<button id="prev" aria-label="Previous opening">←</button><span class="tm-where" id="where"></span><button id="next" aria-label="Next opening">→</button>
+<button id="mid">The middle</button><select id="jump" aria-label="Go to"><option value="58">West · ΜΑΡΚΟΣ</option><option value="154">West · ΛΟΥΚΑΣ</option><option value="214">West · ΡΩΜΗ</option><option value="228">West · ΘΕΣΣΑΛΟΝΙΚΗ</option><option value="240">West · ΓΑΛΑΤΙΑ</option><option value="250">West · ΚΟΛΟΣΣΑΙ</option><option value="260">West · ΦΙΛΙΠΠΟΙ</option><option value="274">West · ΕΦΕΣΟΣ</option><option value="332">West · ΚΟΡΙΝΘΟΣ</option><option value="396">The middle: ΑΠΟΚΑΛΥΨΙΣ</option><option value="460">East · ΙΑΚΩΒΟΣ</option><option value="470">East · ΠΕΤΡΟΣ</option><option value="488">East · ΙΩΑΝΗΣ</option><option value="502">East · ΠΡΟΣ ΕΒΡΑΙΟΥΣ</option><option value="530">East · ΙΟΥΔΑΣ</option><option value="534">East · ΦΙΛΙΠΠΟΣ</option><option value="572">East · the seventh, for the reader</option><option value="624">East · ΜΑΘΘΑΙΟΣ</option><option value="716">East · ΙΩΑΝΗΣ (the Gospel)</option></select>
+<a href="companion/">Companion</a><a href="testament-edition-i.pdf">PDF</a></div>
+<div class="tm-spread"><div id="L" class="tm-page"></div><div id="R" class="tm-page"></div></div>
+<div class="tm-note"><p>The book opens in the middle. Every left-hand page is in mirror and every right-hand page plain; going west (←) each new page meets you on the left, in mirror, and going east (→) on the right, plain. Thomas lies inside Revelation's pages, printed the other way. Turn the leaf. The words remain.</p>
+<p>Edition I, Greek, 13 December 2026. Revelation in the midst, set toward both fronts, with Thomas inset in its pages; west by place, Colossae the shaft, then Luke and Mark; east by sender, Hebrews the shaft, Philip sixth, the seventh ruled and blank for the reader, then Matthew and John. Each leaf carries its page plain and in mirror. 792 pages. Record: <a href="https://www.alexanarch.org/s/records/1848/">Alexanarch #1848</a>, AXN:0E1F.TESTAMENT.🔅⏬👆🔗🌟🙏. The <a href="companion/">machine companion</a> states the arrangement, every leaf and the texts in reading order (<a href="testament-edition-i-companion.md">Markdown</a>, <a href="testament-edition-i-companion.json">JSON</a>). The <a href="testament-edition-i-cover.pdf">cover</a>.</p>
+<p>© 2026 Lee Sharks. All rights reserved in this edition: its selection, arrangement, setting and design. Nestle 1904 is public domain; The Greek Thomas and The Epistle of Philip are CC BY 4.0.</p>
+<noscript><p>The reader needs JavaScript. The <a href="testament-edition-i.pdf">PDF</a> opens at page 1; the middle opening is pages 396–397. The <a href="companion/">companion</a> needs nothing.</p></noscript></div>
+</main><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Book", "name": "Testament", "bookEdition": "Edition I", "inLanguage": "grc", "numberOfPages": 792, "identifier": ["EA-TESTAMENT-01", "AXN:0E1F.TESTAMENT.🔅⏬👆🔗🌟🙏"], "author": {"@type": "Person", "name": "Lee Sharks"}, "copyrightHolder": {"@type": "Person", "name": "Lee Sharks"}, "copyrightYear": 2026, "sameAs": "https://www.alexanarch.org/s/records/1848/", "associatedMedia": [{"@type": "MediaObject", "contentUrl": "https://www.revelationfirst.com/testament/edition-i/testament-edition-i.pdf", "encodingFormat": "application/pdf"}], "subjectOf": {"@type": "Dataset", "name": "Testament, Edition I: machine companion", "url": "https://www.revelationfirst.com/testament/edition-i/companion/"}}</script><script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script>
+(function(){
+ var MID=396, LAST=792, PDF='testament-edition-i.pdf';
+ pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+ var doc=null, left=MID, busy=false;
+ function fromHash(){var m=/p=(\d+)/.exec(location.hash);if(m){var p=parseInt(m[1],10);left=p%2?p-1:p;}}
+ function where(){var l=left,r=left+1;var s=(l>=1?'p. '+l:'')+(l>=1&&r<=LAST?' · ':'')+(r<=LAST?'p. '+r:'');if(left===MID)s+=' · the middle';document.getElementById('where').textContent=s;}
+ function draw(n,el){el.innerHTML='';if(n<1||n>LAST){el.className='tm-page empty';el.style.width=el.style.height='0';return Promise.resolve();}
+  el.className='tm-page';return doc.getPage(n).then(function(pg){var vw=Math.min(window.innerWidth/2-12,640);var v0=pg.getViewport({scale:1});var sc=vw/v0.width;
+   var dpr=window.devicePixelRatio||1;var v=pg.getViewport({scale:sc*dpr});var c=document.createElement('canvas');c.width=v.width;c.height=v.height;
+   c.style.width=(v.width/dpr)+'px';c.style.height=(v.height/dpr)+'px';el.appendChild(c);
+   return pg.render({canvasContext:c.getContext('2d'),viewport:v}).promise;});}
+ function show(){if(!doc||busy)return;busy=true;where();history.replaceState(null,'','#p='+left);
+  Promise.all([draw(left,document.getElementById('L')),draw(left+1,document.getElementById('R'))]).then(function(){busy=false;});}
+ function go(d){var n=left+2*d;if(n<0||n>LAST)return;left=n;show();}
+ document.getElementById('prev').onclick=function(){go(-1)};document.getElementById('next').onclick=function(){go(1)};
+ document.getElementById('mid').onclick=function(){left=MID;show()};
+ document.getElementById('jump').onchange=function(e){left=parseInt(e.target.value,10);show()};
+ document.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')go(-1);if(e.key==='ArrowRight')go(1);});
+ window.addEventListener('resize',function(){clearTimeout(window.__t);window.__t=setTimeout(show,200)});
+ fromHash();pdfjsLib.getDocument(PDF).promise.then(function(d){doc=d;show();});
+})();
+</script></body></html>

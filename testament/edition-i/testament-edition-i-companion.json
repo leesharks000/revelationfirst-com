@@ -1,0 +1,7737 @@
+{
+"title": "TESTAMENT",
+"edition": "I",
+"arrangement": {
+"edition": "I",
+"title": "TESTAMENT",
+"language": "grc",
+"note": "One turning of the wheel. The arrangement drawn in The Unfinished Original v1.4 (#1842) and its remediation note of 2026-12-13: Gospels at the corners of the fore-edge, Luke above Mark on the west, Matthew above John on the east; Colossae and Hebrews the two shafts; Philip sixth in the east; the seventh ruled and blank, its name unprinted. Change this file to make another edition.",
+"page": {
+"trim_in": [
+6,
+9
+],
+"bleed_in": 0.125,
+"inner_in": 0.75,
+"outer_in": 0.6,
+"top_in": 0.7,
+"bottom_in": 0.75
+},
+"type": {
+"font": "Cardo",
+"size": 10.5,
+"leading": 13.6,
+"inset_size": 7.6,
+"inset_leading": 9.6
+},
+"numbers": {
+"chapters": true,
+"verses": true,
+"logia": true
+},
+"middle": {
+"book": "revelation",
+"middle_title": "ΑΠΟΚΑΛΥΨΙΣ",
+"inset": {
+"book": "thomas",
+"title": "ΚΑΤΑ ΘΩΜΑΝ",
+"aspect": 1.5,
+"side": "inner",
+"mirror_on_plain_face": true,
+"end_together": true
+}
+},
+"fronts": {
+"west": [
+{
+"tab": "ΚΟΡΙΝΘΟΣ",
+"pos": 1,
+"books": [
+"1corinthians",
+"2corinthians"
+]
+},
+{
+"tab": "ΕΦΕΣΟΣ",
+"pos": 2,
+"books": [
+"ephesians"
+]
+},
+{
+"tab": "ΦΙΛΙΠΠΟΙ",
+"pos": 3,
+"books": [
+"philippians"
+]
+},
+{
+"tab": "ΚΟΛΟΣΣΑΙ",
+"pos": 4,
+"shaft": true,
+"books": [
+"colossians"
+]
+},
+{
+"tab": "ΓΑΛΑΤΙΑ",
+"pos": 5,
+"books": [
+"galatians"
+]
+},
+{
+"tab": "ΘΕΣΣΑΛΟΝΙΚΗ",
+"pos": 6,
+"books": [
+"1thessalonians",
+"2thessalonians"
+]
+},
+{
+"tab": "ΡΩΜΗ",
+"pos": 7,
+"books": [
+"romans"
+]
+},
+{
+"tab": null,
+"pos": null,
+"books": [
+"1timothy",
+"2timothy",
+"titus",
+"philemon"
+],
+"note": "the letters to persons: an ancillary western gathering, untabbed, outside the seven (schema VII); its binding position is not fixed in the source"
+},
+{
+"tab": "ΛΟΥΚΑΣ",
+"pos": "top",
+"books": [
+"luke"
+]
+},
+{
+"tab": "ΜΑΡΚΟΣ",
+"pos": "bottom",
+"books": [
+"mark"
+]
+}
+],
+"east": [
+{
+"tab": "ΙΑΚΩΒΟΣ",
+"pos": 1,
+"books": [
+"james"
+]
+},
+{
+"tab": "ΠΕΤΡΟΣ",
+"pos": 2,
+"books": [
+"1peter",
+"2peter"
+]
+},
+{
+"tab": "ΙΩΑΝΗΣ",
+"pos": 3,
+"books": [
+"1john",
+"2john",
+"3john"
+]
+},
+{
+"tab": "ΠΡΟΣ ΕΒΡΑΙΟΥΣ",
+"pos": 4,
+"shaft": true,
+"books": [
+"hebrews"
+]
+},
+{
+"tab": "ΙΟΥΔΑΣ",
+"pos": 5,
+"books": [
+"jude"
+]
+},
+{
+"tab": "ΦΙΛΙΠΠΟΣ",
+"pos": 6,
+"books": [
+"philip"
+],
+"note": "reconstructed (#1844); its brackets kept"
+},
+{
+"tab": "",
+"pos": 7,
+"blank": {
+"leaves": 12,
+"balance": true
+},
+"note": "ruled and blank, the name unprinted: for the reader. Its leaves are added to until the two halves of the book are equal, so that the book opens at its middle on Revelation"
+},
+{
+"tab": "ΜΑΘΘΑΙΟΣ",
+"pos": "top",
+"books": [
+"matthew"
+]
+},
+{
+"tab": "ΙΩΑΝΗΣ",
+"pos": "bottom",
+"books": [
+"john"
+]
+}
+]
+},
+"ends": {
+"west": [
+"title"
+],
+"east": [
+"colophon",
+"title"
+]
+},
+"designation": "EA-TESTAMENT-01",
+"license": "All rights reserved (© 2026 Lee Sharks) in the edition; components as stated in the colophon"
+},
+"stats": {
+"inset_width_in": 2.29,
+"inset_height_in": 3.435,
+"inset_lines": 21,
+"inset_leading_pt": 9.8,
+"revelation_ends": [
+31,
+16
+],
+"thomas_ends": [
+31,
+5
+],
+"pages": 32,
+"balance_added_leaves": 14
+},
+"leaves": [
+{
+"leaf": 1,
+"pdf_pages": [
+1,
+2
+],
+"front": "west",
+"folio": null,
+"tab": null,
+"kind": "end",
+"spans": []
+},
+{
+"leaf": 2,
+"pdf_pages": [
+3,
+4
+],
+"front": "west",
+"folio": "ρϟζʹ",
+"tab": "ΜΑΡΚΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "mark",
+"from": "16:1",
+"to": "16:99"
+}
+]
+},
+{
+"leaf": 3,
+"pdf_pages": [
+5,
+6
+],
+"front": "west",
+"folio": "ρϟϛʹ",
+"tab": "ΜΑΡΚΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "mark",
+"from": "15:21",
+"to": "15:47"
+}
+]
+},
+{
+"leaf": 4,
+"pdf_pages": [
+7,
+8
+],
+"front": "west",
+"folio": "ρϟεʹ",
+"tab": "ΜΑΡΚΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "mark",
+"from": "14:65",
+"to": "15:21"
+}
+]
+},
+{
+"leaf": 5,
+"pdf_pages": [
+9,
+10
+],
+"front": "west",
+"folio": "ρϟδʹ",
+"tab": "ΜΑΡΚΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "mark",
+"from": "14:40",
+"to": "14:65"
+}
+]
+},
+{
+"leaf": 6,
+"pdf_pages": [
+11,
+12
+],
+"front": "west",
+"folio": "ρϟγʹ",
+"tab": "ΜΑΡΚΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "mark",
+"from": "14:13",
+"to": "14:40"
+}
+]
+},
+{
+"leaf": 7,
+"pdf_pages": [
+13,
+14
+],
+"front": "west",
+"folio": "ρϟβʹ",
+"tab": "ΜΑΡΚΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "mark",
+"from": "13:25",
+"to": "14:13"
+}
+]
+},
+{
+"leaf": 8,
+"pdf_pages": [
+15,
+16
+],
+"front": "west",
+"folio": "ρϟαʹ",
+"tab": "ΜΑΡΚΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "mark",
+"from": "12:44",
+"to": "13:25"
+}
+]
+},
+{
+"leaf": 9,
+"pdf_pages": [
+17,
+18
+],
+"front": "west",
+"folio": "ρϟʹ",
+"tab": "ΜΑΡΚΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "mark",
+"from": "12:22",
+"to": "12:44"
+}
+]
+},
+{
+"leaf": 10,
+"pdf_pages": [
+19,
+20
+],
+"front": "west",
+"folio": "ρπθʹ",
+"tab": "ΜΑΡΚΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "mark",
+"from": "11:33",
+"to": "12:22"
+}
+]
+},
+{
+"leaf": 11,
+"pdf_pages": [
+21,
+22
+],
+"front": "west",
+"folio": "ρπηʹ",
+"tab": "ΜΑΡΚΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "mark",
+"from": "11:9",
+"to": "11:33"
+}
+]
+},
+{
+"leaf": 12,
+"pdf_pages": [
+23,
+24
+],
+"front": "west",
+"folio": "ρπζʹ",
+"tab": "ΜΑΡΚΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "mark",
+"from": "10:38",
+"to": "11:9"
+}
+]
+},
+{
+"leaf": 13,
+"pdf_pages": [
+25,
+26
+],
+"front": "west",
+"folio": "ρπϛʹ",
+"tab": "ΜΑΡΚΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "mark",
+"from": "10:17",
+"to": "10:38"
+}
+]
+},
+{
+"leaf": 14,
+"pdf_pages": [
+27,
+28
+],
+"front": "west",
+"folio": "ρπεʹ",
+"tab": "ΜΑΡΚΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "mark",
+"from": "9:38",
+"to": "10:16"
+}
+]
+},
+{
+"leaf": 15,
+"pdf_pages": [
+29,
+30
+],
+"front": "west",
+"folio": "ρπδʹ",
+"tab": "ΜΑΡΚΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "mark",
+"from": "9:13",
+"to": "9:38"
+}
+]
+},
+{
+"leaf": 16,
+"pdf_pages": [
+31,
+32
+],
+"front": "west",
+"folio": "ρπγʹ",
+"tab": "ΜΑΡΚΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "mark",
+"from": "8:30",
+"to": "9:13"
+}
+]
+},
+{
+"leaf": 17,
+"pdf_pages": [
+33,
+34
+],
+"front": "west",
+"folio": "ρπβʹ",
+"tab": "ΜΑΡΚΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "mark",
+"from": "8:3",
+"to": "8:30"
+}
+]
+},
+{
+"leaf": 18,
+"pdf_pages": [
+35,
+36
+],
+"front": "west",
+"folio": "ρπαʹ",
+"tab": "ΜΑΡΚΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "mark",
+"from": "7:17",
+"to": "8:3"
+}
+]
+},
+{
+"leaf": 19,
+"pdf_pages": [
+37,
+38
+],
+"front": "west",
+"folio": "ρπʹ",
+"tab": "ΜΑΡΚΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "mark",
+"from": "6:50",
+"to": "7:17"
+}
+]
+},
+{
+"leaf": 20,
+"pdf_pages": [
+39,
+40
+],
+"front": "west",
+"folio": "ροθʹ",
+"tab": "ΜΑΡΚΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "mark",
+"from": "6:25",
+"to": "6:50"
+}
+]
+},
+{
+"leaf": 21,
+"pdf_pages": [
+41,
+42
+],
+"front": "west",
+"folio": "ροηʹ",
+"tab": "ΜΑΡΚΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "mark",
+"from": "6:3",
+"to": "6:25"
+}
+]
+},
+{
+"leaf": 22,
+"pdf_pages": [
+43,
+44
+],
+"front": "west",
+"folio": "ροζʹ",
+"tab": "ΜΑΡΚΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "mark",
+"from": "5:21",
+"to": "6:3"
+}
+]
+},
+{
+"leaf": 23,
+"pdf_pages": [
+45,
+46
+],
+"front": "west",
+"folio": "ροϛʹ",
+"tab": "ΜΑΡΚΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "mark",
+"from": "4:37",
+"to": "5:21"
+}
+]
+},
+{
+"leaf": 24,
+"pdf_pages": [
+47,
+48
+],
+"front": "west",
+"folio": "ροεʹ",
+"tab": "ΜΑΡΚΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "mark",
+"from": "4:12",
+"to": "4:37"
+}
+]
+},
+{
+"leaf": 25,
+"pdf_pages": [
+49,
+50
+],
+"front": "west",
+"folio": "ροδʹ",
+"tab": "ΜΑΡΚΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "mark",
+"from": "3:20",
+"to": "4:12"
+}
+]
+},
+{
+"leaf": 26,
+"pdf_pages": [
+51,
+52
+],
+"front": "west",
+"folio": "ρογʹ",
+"tab": "ΜΑΡΚΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "mark",
+"from": "2:23",
+"to": "3:20"
+}
+]
+},
+{
+"leaf": 27,
+"pdf_pages": [
+53,
+54
+],
+"front": "west",
+"folio": "ροβʹ",
+"tab": "ΜΑΡΚΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "mark",
+"from": "2:2",
+"to": "2:22"
+}
+]
+},
+{
+"leaf": 28,
+"pdf_pages": [
+55,
+56
+],
+"front": "west",
+"folio": "ροαʹ",
+"tab": "ΜΑΡΚΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "mark",
+"from": "1:20",
+"to": "2:2"
+}
+]
+},
+{
+"leaf": 29,
+"pdf_pages": [
+57,
+58
+],
+"front": "west",
+"folio": "ροʹ",
+"tab": "ΜΑΡΚΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "mark",
+"from": "1:1",
+"to": "1:20"
+}
+]
+},
+{
+"leaf": 30,
+"pdf_pages": [
+59,
+60
+],
+"front": "west",
+"folio": "ρξθʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "24:36",
+"to": "24:53"
+}
+]
+},
+{
+"leaf": 31,
+"pdf_pages": [
+61,
+62
+],
+"front": "west",
+"folio": "ρξηʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "24:11",
+"to": "24:36"
+}
+]
+},
+{
+"leaf": 32,
+"pdf_pages": [
+63,
+64
+],
+"front": "west",
+"folio": "ρξζʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "23:40",
+"to": "24:11"
+}
+]
+},
+{
+"leaf": 33,
+"pdf_pages": [
+65,
+66
+],
+"front": "west",
+"folio": "ρξϛʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "23:12",
+"to": "23:40"
+}
+]
+},
+{
+"leaf": 34,
+"pdf_pages": [
+67,
+68
+],
+"front": "west",
+"folio": "ρξεʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "22:56",
+"to": "23:12"
+}
+]
+},
+{
+"leaf": 35,
+"pdf_pages": [
+69,
+70
+],
+"front": "west",
+"folio": "ρξδʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "22:30",
+"to": "22:55"
+}
+]
+},
+{
+"leaf": 36,
+"pdf_pages": [
+71,
+72
+],
+"front": "west",
+"folio": "ρξγʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "21:38",
+"to": "22:30"
+}
+]
+},
+{
+"leaf": 37,
+"pdf_pages": [
+73,
+74
+],
+"front": "west",
+"folio": "ρξβʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "21:11",
+"to": "21:38"
+}
+]
+},
+{
+"leaf": 38,
+"pdf_pages": [
+75,
+76
+],
+"front": "west",
+"folio": "ρξαʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "20:28",
+"to": "21:11"
+}
+]
+},
+{
+"leaf": 39,
+"pdf_pages": [
+77,
+78
+],
+"front": "west",
+"folio": "ρξʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "20:6",
+"to": "20:28"
+}
+]
+},
+{
+"leaf": 40,
+"pdf_pages": [
+79,
+80
+],
+"front": "west",
+"folio": "ρνθʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "19:29",
+"to": "20:6"
+}
+]
+},
+{
+"leaf": 41,
+"pdf_pages": [
+81,
+82
+],
+"front": "west",
+"folio": "ρνηʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "19:2",
+"to": "19:28"
+}
+]
+},
+{
+"leaf": 42,
+"pdf_pages": [
+83,
+84
+],
+"front": "west",
+"folio": "ρνζʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "18:16",
+"to": "19:2"
+}
+]
+},
+{
+"leaf": 43,
+"pdf_pages": [
+85,
+86
+],
+"front": "west",
+"folio": "ρνϛʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "17:27",
+"to": "18:16"
+}
+]
+},
+{
+"leaf": 44,
+"pdf_pages": [
+87,
+88
+],
+"front": "west",
+"folio": "ρνεʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "17:1",
+"to": "17:27"
+}
+]
+},
+{
+"leaf": 45,
+"pdf_pages": [
+89,
+90
+],
+"front": "west",
+"folio": "ρνδʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "16:9",
+"to": "16:31"
+}
+]
+},
+{
+"leaf": 46,
+"pdf_pages": [
+91,
+92
+],
+"front": "west",
+"folio": "ρνγʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "15:17",
+"to": "16:9"
+}
+]
+},
+{
+"leaf": 47,
+"pdf_pages": [
+93,
+94
+],
+"front": "west",
+"folio": "ρνβʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "14:28",
+"to": "15:17"
+}
+]
+},
+{
+"leaf": 48,
+"pdf_pages": [
+95,
+96
+],
+"front": "west",
+"folio": "ρναʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "14:5",
+"to": "14:27"
+}
+]
+},
+{
+"leaf": 49,
+"pdf_pages": [
+97,
+98
+],
+"front": "west",
+"folio": "ρνʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "13:17",
+"to": "14:5"
+}
+]
+},
+{
+"leaf": 50,
+"pdf_pages": [
+99,
+100
+],
+"front": "west",
+"folio": "ρμθʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "12:53",
+"to": "13:17"
+}
+]
+},
+{
+"leaf": 51,
+"pdf_pages": [
+101,
+102
+],
+"front": "west",
+"folio": "ρμηʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "12:28",
+"to": "12:53"
+}
+]
+},
+{
+"leaf": 52,
+"pdf_pages": [
+103,
+104
+],
+"front": "west",
+"folio": "ρμζʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "12:3",
+"to": "12:28"
+}
+]
+},
+{
+"leaf": 53,
+"pdf_pages": [
+105,
+106
+],
+"front": "west",
+"folio": "ρμϛʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "11:34",
+"to": "12:3"
+}
+]
+},
+{
+"leaf": 54,
+"pdf_pages": [
+107,
+108
+],
+"front": "west",
+"folio": "ρμεʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "11:12",
+"to": "11:34"
+}
+]
+},
+{
+"leaf": 55,
+"pdf_pages": [
+109,
+110
+],
+"front": "west",
+"folio": "ρμδʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "10:30",
+"to": "11:11"
+}
+]
+},
+{
+"leaf": 56,
+"pdf_pages": [
+111,
+112
+],
+"front": "west",
+"folio": "ρμγʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "10:7",
+"to": "10:30"
+}
+]
+},
+{
+"leaf": 57,
+"pdf_pages": [
+113,
+114
+],
+"front": "west",
+"folio": "ρμβʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "9:45",
+"to": "10:7"
+}
+]
+},
+{
+"leaf": 58,
+"pdf_pages": [
+115,
+116
+],
+"front": "west",
+"folio": "ρμαʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "9:24",
+"to": "9:45"
+}
+]
+},
+{
+"leaf": 59,
+"pdf_pages": [
+117,
+118
+],
+"front": "west",
+"folio": "ρμʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "9:2",
+"to": "9:24"
+}
+]
+},
+{
+"leaf": 60,
+"pdf_pages": [
+119,
+120
+],
+"front": "west",
+"folio": "ρλθʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "8:34",
+"to": "9:2"
+}
+]
+},
+{
+"leaf": 61,
+"pdf_pages": [
+121,
+122
+],
+"front": "west",
+"folio": "ρληʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "8:14",
+"to": "8:33"
+}
+]
+},
+{
+"leaf": 62,
+"pdf_pages": [
+123,
+124
+],
+"front": "west",
+"folio": "ρλζʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "7:41",
+"to": "8:14"
+}
+]
+},
+{
+"leaf": 63,
+"pdf_pages": [
+125,
+126
+],
+"front": "west",
+"folio": "ρλϛʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "7:20",
+"to": "7:40"
+}
+]
+},
+{
+"leaf": 64,
+"pdf_pages": [
+127,
+128
+],
+"front": "west",
+"folio": "ρλεʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "6:48",
+"to": "7:20"
+}
+]
+},
+{
+"leaf": 65,
+"pdf_pages": [
+129,
+130
+],
+"front": "west",
+"folio": "ρλδʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "6:26",
+"to": "6:48"
+}
+]
+},
+{
+"leaf": 66,
+"pdf_pages": [
+131,
+132
+],
+"front": "west",
+"folio": "ρλγʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "6:4",
+"to": "6:25"
+}
+]
+},
+{
+"leaf": 67,
+"pdf_pages": [
+133,
+134
+],
+"front": "west",
+"folio": "ρλβʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "5:21",
+"to": "6:4"
+}
+]
+},
+{
+"leaf": 68,
+"pdf_pages": [
+135,
+136
+],
+"front": "west",
+"folio": "ρλαʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "4:44",
+"to": "5:21"
+}
+]
+},
+{
+"leaf": 69,
+"pdf_pages": [
+137,
+138
+],
+"front": "west",
+"folio": "ρλʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "4:22",
+"to": "4:44"
+}
+]
+},
+{
+"leaf": 70,
+"pdf_pages": [
+139,
+140
+],
+"front": "west",
+"folio": "ρκθʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "3:36",
+"to": "4:22"
+}
+]
+},
+{
+"leaf": 71,
+"pdf_pages": [
+141,
+142
+],
+"front": "west",
+"folio": "ρκηʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "3:8",
+"to": "3:36"
+}
+]
+},
+{
+"leaf": 72,
+"pdf_pages": [
+143,
+144
+],
+"front": "west",
+"folio": "ρκζʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "2:39",
+"to": "3:7"
+}
+]
+},
+{
+"leaf": 73,
+"pdf_pages": [
+145,
+146
+],
+"front": "west",
+"folio": "ρκϛʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "2:17",
+"to": "2:39"
+}
+]
+},
+{
+"leaf": 74,
+"pdf_pages": [
+147,
+148
+],
+"front": "west",
+"folio": "ρκεʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "1:73",
+"to": "2:17"
+}
+]
+},
+{
+"leaf": 75,
+"pdf_pages": [
+149,
+150
+],
+"front": "west",
+"folio": "ρκδʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "1:49",
+"to": "1:72"
+}
+]
+},
+{
+"leaf": 76,
+"pdf_pages": [
+151,
+152
+],
+"front": "west",
+"folio": "ρκγʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "1:22",
+"to": "1:49"
+}
+]
+},
+{
+"leaf": 77,
+"pdf_pages": [
+153,
+154
+],
+"front": "west",
+"folio": "ρκβʹ",
+"tab": "ΛΟΥΚΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "luke",
+"from": "1:1",
+"to": "1:22"
+}
+]
+},
+{
+"leaf": 78,
+"pdf_pages": [
+155,
+156
+],
+"front": "west",
+"folio": "ρκαʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "philemon",
+"from": "1:1",
+"to": "1:25"
+}
+]
+},
+{
+"leaf": 79,
+"pdf_pages": [
+157,
+158
+],
+"front": "west",
+"folio": "ρκʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "titus",
+"from": "2:7",
+"to": "3:15"
+}
+]
+},
+{
+"leaf": 80,
+"pdf_pages": [
+159,
+160
+],
+"front": "west",
+"folio": "ριθʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "titus",
+"from": "1:1",
+"to": "2:7"
+}
+]
+},
+{
+"leaf": 81,
+"pdf_pages": [
+161,
+162
+],
+"front": "west",
+"folio": "ριηʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "2timothy",
+"from": "4:15",
+"to": "4:22"
+}
+]
+},
+{
+"leaf": 82,
+"pdf_pages": [
+163,
+164
+],
+"front": "west",
+"folio": "ριζʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "2timothy",
+"from": "3:7",
+"to": "4:15"
+}
+]
+},
+{
+"leaf": 83,
+"pdf_pages": [
+165,
+166
+],
+"front": "west",
+"folio": "ριϛʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "2timothy",
+"from": "2:5",
+"to": "3:7"
+}
+]
+},
+{
+"leaf": 84,
+"pdf_pages": [
+167,
+168
+],
+"front": "west",
+"folio": "ριεʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "2timothy",
+"from": "1:1",
+"to": "2:5"
+}
+]
+},
+{
+"leaf": 85,
+"pdf_pages": [
+169,
+170
+],
+"front": "west",
+"folio": "ριδʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "1timothy",
+"from": "6:10",
+"to": "6:21"
+}
+]
+},
+{
+"leaf": 86,
+"pdf_pages": [
+171,
+172
+],
+"front": "west",
+"folio": "ριγʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "1timothy",
+"from": "5:10",
+"to": "6:10"
+}
+]
+},
+{
+"leaf": 87,
+"pdf_pages": [
+173,
+174
+],
+"front": "west",
+"folio": "ριβʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "1timothy",
+"from": "3:16",
+"to": "5:10"
+}
+]
+},
+{
+"leaf": 88,
+"pdf_pages": [
+175,
+176
+],
+"front": "west",
+"folio": "ριαʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "1timothy",
+"from": "2:2",
+"to": "3:16"
+}
+]
+},
+{
+"leaf": 89,
+"pdf_pages": [
+177,
+178
+],
+"front": "west",
+"folio": "ριʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "1timothy",
+"from": "1:1",
+"to": "2:2"
+}
+]
+},
+{
+"leaf": 90,
+"pdf_pages": [
+179,
+180
+],
+"front": "west",
+"folio": "ρθʹ",
+"tab": "ΡΩΜΗ",
+"kind": "text",
+"spans": [
+{
+"book": "romans",
+"from": "16:12",
+"to": "16:27"
+}
+]
+},
+{
+"leaf": 91,
+"pdf_pages": [
+181,
+182
+],
+"front": "west",
+"folio": "ρηʹ",
+"tab": "ΡΩΜΗ",
+"kind": "text",
+"spans": [
+{
+"book": "romans",
+"from": "15:20",
+"to": "16:12"
+}
+]
+},
+{
+"leaf": 92,
+"pdf_pages": [
+183,
+184
+],
+"front": "west",
+"folio": "ρζʹ",
+"tab": "ΡΩΜΗ",
+"kind": "text",
+"spans": [
+{
+"book": "romans",
+"from": "14:20",
+"to": "15:20"
+}
+]
+},
+{
+"leaf": 93,
+"pdf_pages": [
+185,
+186
+],
+"front": "west",
+"folio": "ρϛʹ",
+"tab": "ΡΩΜΗ",
+"kind": "text",
+"spans": [
+{
+"book": "romans",
+"from": "13:9",
+"to": "14:20"
+}
+]
+},
+{
+"leaf": 94,
+"pdf_pages": [
+187,
+188
+],
+"front": "west",
+"folio": "ρεʹ",
+"tab": "ΡΩΜΗ",
+"kind": "text",
+"spans": [
+{
+"book": "romans",
+"from": "12:3",
+"to": "13:9"
+}
+]
+},
+{
+"leaf": 95,
+"pdf_pages": [
+189,
+190
+],
+"front": "west",
+"folio": "ρδʹ",
+"tab": "ΡΩΜΗ",
+"kind": "text",
+"spans": [
+{
+"book": "romans",
+"from": "11:15",
+"to": "12:2"
+}
+]
+},
+{
+"leaf": 96,
+"pdf_pages": [
+191,
+192
+],
+"front": "west",
+"folio": "ργʹ",
+"tab": "ΡΩΜΗ",
+"kind": "text",
+"spans": [
+{
+"book": "romans",
+"from": "10:15",
+"to": "11:15"
+}
+]
+},
+{
+"leaf": 97,
+"pdf_pages": [
+193,
+194
+],
+"front": "west",
+"folio": "ρβʹ",
+"tab": "ΡΩΜΗ",
+"kind": "text",
+"spans": [
+{
+"book": "romans",
+"from": "9:22",
+"to": "10:15"
+}
+]
+},
+{
+"leaf": 98,
+"pdf_pages": [
+195,
+196
+],
+"front": "west",
+"folio": "ραʹ",
+"tab": "ΡΩΜΗ",
+"kind": "text",
+"spans": [
+{
+"book": "romans",
+"from": "8:35",
+"to": "9:22"
+}
+]
+},
+{
+"leaf": 99,
+"pdf_pages": [
+197,
+198
+],
+"front": "west",
+"folio": "ρʹ",
+"tab": "ΡΩΜΗ",
+"kind": "text",
+"spans": [
+{
+"book": "romans",
+"from": "8:9",
+"to": "8:35"
+}
+]
+},
+{
+"leaf": 100,
+"pdf_pages": [
+199,
+200
+],
+"front": "west",
+"folio": "ϟθʹ",
+"tab": "ΡΩΜΗ",
+"kind": "text",
+"spans": [
+{
+"book": "romans",
+"from": "7:7",
+"to": "8:9"
+}
+]
+},
+{
+"leaf": 101,
+"pdf_pages": [
+201,
+202
+],
+"front": "west",
+"folio": "ϟηʹ",
+"tab": "ΡΩΜΗ",
+"kind": "text",
+"spans": [
+{
+"book": "romans",
+"from": "6:6",
+"to": "7:7"
+}
+]
+},
+{
+"leaf": 102,
+"pdf_pages": [
+203,
+204
+],
+"front": "west",
+"folio": "ϟζʹ",
+"tab": "ΡΩΜΗ",
+"kind": "text",
+"spans": [
+{
+"book": "romans",
+"from": "5:7",
+"to": "6:6"
+}
+]
+},
+{
+"leaf": 103,
+"pdf_pages": [
+205,
+206
+],
+"front": "west",
+"folio": "ϟϛʹ",
+"tab": "ΡΩΜΗ",
+"kind": "text",
+"spans": [
+{
+"book": "romans",
+"from": "4:7",
+"to": "5:7"
+}
+]
+},
+{
+"leaf": 104,
+"pdf_pages": [
+207,
+208
+],
+"front": "west",
+"folio": "ϟεʹ",
+"tab": "ΡΩΜΗ",
+"kind": "text",
+"spans": [
+{
+"book": "romans",
+"from": "3:11",
+"to": "4:7"
+}
+]
+},
+{
+"leaf": 105,
+"pdf_pages": [
+209,
+210
+],
+"front": "west",
+"folio": "ϟδʹ",
+"tab": "ΡΩΜΗ",
+"kind": "text",
+"spans": [
+{
+"book": "romans",
+"from": "2:14",
+"to": "3:10"
+}
+]
+},
+{
+"leaf": 106,
+"pdf_pages": [
+211,
+212
+],
+"front": "west",
+"folio": "ϟγʹ",
+"tab": "ΡΩΜΗ",
+"kind": "text",
+"spans": [
+{
+"book": "romans",
+"from": "1:23",
+"to": "2:14"
+}
+]
+},
+{
+"leaf": 107,
+"pdf_pages": [
+213,
+214
+],
+"front": "west",
+"folio": "ϟβʹ",
+"tab": "ΡΩΜΗ",
+"kind": "text",
+"spans": [
+{
+"book": "romans",
+"from": "1:1",
+"to": "1:23"
+}
+]
+},
+{
+"leaf": 108,
+"pdf_pages": [
+215,
+216
+],
+"front": "west",
+"folio": "ϟαʹ",
+"tab": "ΘΕΣΣΑΛΟΝΙΚΗ",
+"kind": "text",
+"spans": [
+{
+"book": "2thessalonians",
+"from": "3:16",
+"to": "3:18"
+}
+]
+},
+{
+"leaf": 109,
+"pdf_pages": [
+217,
+218
+],
+"front": "west",
+"folio": "ϟʹ",
+"tab": "ΘΕΣΣΑΛΟΝΙΚΗ",
+"kind": "text",
+"spans": [
+{
+"book": "2thessalonians",
+"from": "2:8",
+"to": "3:15"
+}
+]
+},
+{
+"leaf": 110,
+"pdf_pages": [
+219,
+220
+],
+"front": "west",
+"folio": "πθʹ",
+"tab": "ΘΕΣΣΑΛΟΝΙΚΗ",
+"kind": "text",
+"spans": [
+{
+"book": "2thessalonians",
+"from": "1:1",
+"to": "2:8"
+}
+]
+},
+{
+"leaf": 111,
+"pdf_pages": [
+221,
+222
+],
+"front": "west",
+"folio": "πηʹ",
+"tab": "ΘΕΣΣΑΛΟΝΙΚΗ",
+"kind": "text",
+"spans": [
+{
+"book": "1thessalonians",
+"from": "5:2",
+"to": "5:28"
+}
+]
+},
+{
+"leaf": 112,
+"pdf_pages": [
+223,
+224
+],
+"front": "west",
+"folio": "πζʹ",
+"tab": "ΘΕΣΣΑΛΟΝΙΚΗ",
+"kind": "text",
+"spans": [
+{
+"book": "1thessalonians",
+"from": "3:10",
+"to": "5:2"
+}
+]
+},
+{
+"leaf": 113,
+"pdf_pages": [
+225,
+226
+],
+"front": "west",
+"folio": "πϛʹ",
+"tab": "ΘΕΣΣΑΛΟΝΙΚΗ",
+"kind": "text",
+"spans": [
+{
+"book": "1thessalonians",
+"from": "2:9",
+"to": "3:10"
+}
+]
+},
+{
+"leaf": 114,
+"pdf_pages": [
+227,
+228
+],
+"front": "west",
+"folio": "πεʹ",
+"tab": "ΘΕΣΣΑΛΟΝΙΚΗ",
+"kind": "text",
+"spans": [
+{
+"book": "1thessalonians",
+"from": "1:1",
+"to": "2:9"
+}
+]
+},
+{
+"leaf": 115,
+"pdf_pages": [
+229,
+230
+],
+"front": "west",
+"folio": "πδʹ",
+"tab": "ΓΑΛΑΤΙΑ",
+"kind": "text",
+"spans": [
+{
+"book": "galatians",
+"from": "6:1",
+"to": "6:18"
+}
+]
+},
+{
+"leaf": 116,
+"pdf_pages": [
+231,
+232
+],
+"front": "west",
+"folio": "πγʹ",
+"tab": "ΓΑΛΑΤΙΑ",
+"kind": "text",
+"spans": [
+{
+"book": "galatians",
+"from": "4:28",
+"to": "6:1"
+}
+]
+},
+{
+"leaf": 117,
+"pdf_pages": [
+233,
+234
+],
+"front": "west",
+"folio": "πβʹ",
+"tab": "ΓΑΛΑΤΙΑ",
+"kind": "text",
+"spans": [
+{
+"book": "galatians",
+"from": "3:28",
+"to": "4:27"
+}
+]
+},
+{
+"leaf": 118,
+"pdf_pages": [
+235,
+236
+],
+"front": "west",
+"folio": "παʹ",
+"tab": "ΓΑΛΑΤΙΑ",
+"kind": "text",
+"spans": [
+{
+"book": "galatians",
+"from": "3:2",
+"to": "3:28"
+}
+]
+},
+{
+"leaf": 119,
+"pdf_pages": [
+237,
+238
+],
+"front": "west",
+"folio": "πʹ",
+"tab": "ΓΑΛΑΤΙΑ",
+"kind": "text",
+"spans": [
+{
+"book": "galatians",
+"from": "2:1",
+"to": "3:2"
+}
+]
+},
+{
+"leaf": 120,
+"pdf_pages": [
+239,
+240
+],
+"front": "west",
+"folio": "οθʹ",
+"tab": "ΓΑΛΑΤΙΑ",
+"kind": "text",
+"spans": [
+{
+"book": "galatians",
+"from": "1:1",
+"to": "1:24"
+}
+]
+},
+{
+"leaf": 121,
+"pdf_pages": [
+241,
+242
+],
+"front": "west",
+"folio": "οηʹ",
+"tab": "ΚΟΛΟΣΣΑΙ",
+"kind": "text",
+"spans": [
+{
+"book": "colossians",
+"from": "4:17",
+"to": "4:18"
+}
+]
+},
+{
+"leaf": 122,
+"pdf_pages": [
+243,
+244
+],
+"front": "west",
+"folio": "οζʹ",
+"tab": "ΚΟΛΟΣΣΑΙ",
+"kind": "text",
+"spans": [
+{
+"book": "colossians",
+"from": "3:16",
+"to": "4:17"
+}
+]
+},
+{
+"leaf": 123,
+"pdf_pages": [
+245,
+246
+],
+"front": "west",
+"folio": "οϛʹ",
+"tab": "ΚΟΛΟΣΣΑΙ",
+"kind": "text",
+"spans": [
+{
+"book": "colossians",
+"from": "2:14",
+"to": "3:16"
+}
+]
+},
+{
+"leaf": 124,
+"pdf_pages": [
+247,
+248
+],
+"front": "west",
+"folio": "οεʹ",
+"tab": "ΚΟΛΟΣΣΑΙ",
+"kind": "text",
+"spans": [
+{
+"book": "colossians",
+"from": "1:22",
+"to": "2:14"
+}
+]
+},
+{
+"leaf": 125,
+"pdf_pages": [
+249,
+250
+],
+"front": "west",
+"folio": "οδʹ",
+"tab": "ΚΟΛΟΣΣΑΙ",
+"kind": "text",
+"spans": [
+{
+"book": "colossians",
+"from": "1:1",
+"to": "1:22"
+}
+]
+},
+{
+"leaf": 126,
+"pdf_pages": [
+251,
+252
+],
+"front": "west",
+"folio": "ογʹ",
+"tab": "ΦΙΛΙΠΠΟΙ",
+"kind": "text",
+"spans": [
+{
+"book": "philippians",
+"from": "4:21",
+"to": "4:23"
+}
+]
+},
+{
+"leaf": 127,
+"pdf_pages": [
+253,
+254
+],
+"front": "west",
+"folio": "οβʹ",
+"tab": "ΦΙΛΙΠΠΟΙ",
+"kind": "text",
+"spans": [
+{
+"book": "philippians",
+"from": "3:16",
+"to": "4:20"
+}
+]
+},
+{
+"leaf": 128,
+"pdf_pages": [
+255,
+256
+],
+"front": "west",
+"folio": "οαʹ",
+"tab": "ΦΙΛΙΠΠΟΙ",
+"kind": "text",
+"spans": [
+{
+"book": "philippians",
+"from": "2:19",
+"to": "3:15"
+}
+]
+},
+{
+"leaf": 129,
+"pdf_pages": [
+257,
+258
+],
+"front": "west",
+"folio": "οʹ",
+"tab": "ΦΙΛΙΠΠΟΙ",
+"kind": "text",
+"spans": [
+{
+"book": "philippians",
+"from": "1:23",
+"to": "2:19"
+}
+]
+},
+{
+"leaf": 130,
+"pdf_pages": [
+259,
+260
+],
+"front": "west",
+"folio": "ξθʹ",
+"tab": "ΦΙΛΙΠΠΟΙ",
+"kind": "text",
+"spans": [
+{
+"book": "philippians",
+"from": "1:1",
+"to": "1:23"
+}
+]
+},
+{
+"leaf": 131,
+"pdf_pages": [
+261,
+262
+],
+"front": "west",
+"folio": "ξηʹ",
+"tab": "ΕΦΕΣΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "ephesians",
+"from": "6:23",
+"to": "6:24"
+}
+]
+},
+{
+"leaf": 132,
+"pdf_pages": [
+263,
+264
+],
+"front": "west",
+"folio": "ξζʹ",
+"tab": "ΕΦΕΣΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "ephesians",
+"from": "5:31",
+"to": "6:22"
+}
+]
+},
+{
+"leaf": 133,
+"pdf_pages": [
+265,
+266
+],
+"front": "west",
+"folio": "ξϛʹ",
+"tab": "ΕΦΕΣΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "ephesians",
+"from": "5:2",
+"to": "5:31"
+}
+]
+},
+{
+"leaf": 134,
+"pdf_pages": [
+267,
+268
+],
+"front": "west",
+"folio": "ξεʹ",
+"tab": "ΕΦΕΣΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "ephesians",
+"from": "4:10",
+"to": "5:2"
+}
+]
+},
+{
+"leaf": 135,
+"pdf_pages": [
+269,
+270
+],
+"front": "west",
+"folio": "ξδʹ",
+"tab": "ΕΦΕΣΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "ephesians",
+"from": "3:4",
+"to": "4:9"
+}
+]
+},
+{
+"leaf": 136,
+"pdf_pages": [
+271,
+272
+],
+"front": "west",
+"folio": "ξγʹ",
+"tab": "ΕΦΕΣΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "ephesians",
+"from": "1:22",
+"to": "3:4"
+}
+]
+},
+{
+"leaf": 137,
+"pdf_pages": [
+273,
+274
+],
+"front": "west",
+"folio": "ξβʹ",
+"tab": "ΕΦΕΣΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "ephesians",
+"from": "1:1",
+"to": "1:22"
+}
+]
+},
+{
+"leaf": 138,
+"pdf_pages": [
+275,
+276
+],
+"front": "west",
+"folio": "ξαʹ",
+"tab": "ΚΟΡΙΝΘΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "2corinthians",
+"from": "13:8",
+"to": "13:13"
+}
+]
+},
+{
+"leaf": 139,
+"pdf_pages": [
+277,
+278
+],
+"front": "west",
+"folio": "ξʹ",
+"tab": "ΚΟΡΙΝΘΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "2corinthians",
+"from": "12:9",
+"to": "13:8"
+}
+]
+},
+{
+"leaf": 140,
+"pdf_pages": [
+279,
+280
+],
+"front": "west",
+"folio": "νθʹ",
+"tab": "ΚΟΡΙΝΘΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "2corinthians",
+"from": "11:15",
+"to": "12:9"
+}
+]
+},
+{
+"leaf": 141,
+"pdf_pages": [
+281,
+282
+],
+"front": "west",
+"folio": "νηʹ",
+"tab": "ΚΟΡΙΝΘΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "2corinthians",
+"from": "10:8",
+"to": "11:15"
+}
+]
+},
+{
+"leaf": 142,
+"pdf_pages": [
+283,
+284
+],
+"front": "west",
+"folio": "νζʹ",
+"tab": "ΚΟΡΙΝΘΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "2corinthians",
+"from": "9:2",
+"to": "10:8"
+}
+]
+},
+{
+"leaf": 143,
+"pdf_pages": [
+285,
+286
+],
+"front": "west",
+"folio": "νϛʹ",
+"tab": "ΚΟΡΙΝΘΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "2corinthians",
+"from": "8:2",
+"to": "9:2"
+}
+]
+},
+{
+"leaf": 144,
+"pdf_pages": [
+287,
+288
+],
+"front": "west",
+"folio": "νεʹ",
+"tab": "ΚΟΡΙΝΘΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "2corinthians",
+"from": "6:17",
+"to": "8:2"
+}
+]
+},
+{
+"leaf": 145,
+"pdf_pages": [
+289,
+290
+],
+"front": "west",
+"folio": "νδʹ",
+"tab": "ΚΟΡΙΝΘΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "2corinthians",
+"from": "5:15",
+"to": "6:17"
+}
+]
+},
+{
+"leaf": 146,
+"pdf_pages": [
+291,
+292
+],
+"front": "west",
+"folio": "νγʹ",
+"tab": "ΚΟΡΙΝΘΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "2corinthians",
+"from": "4:9",
+"to": "5:15"
+}
+]
+},
+{
+"leaf": 147,
+"pdf_pages": [
+293,
+294
+],
+"front": "west",
+"folio": "νβʹ",
+"tab": "ΚΟΡΙΝΘΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "2corinthians",
+"from": "3:3",
+"to": "4:9"
+}
+]
+},
+{
+"leaf": 148,
+"pdf_pages": [
+295,
+296
+],
+"front": "west",
+"folio": "ναʹ",
+"tab": "ΚΟΡΙΝΘΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "2corinthians",
+"from": "1:18",
+"to": "3:3"
+}
+]
+},
+{
+"leaf": 149,
+"pdf_pages": [
+297,
+298
+],
+"front": "west",
+"folio": "νʹ",
+"tab": "ΚΟΡΙΝΘΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "2corinthians",
+"from": "1:1",
+"to": "1:18"
+}
+]
+},
+{
+"leaf": 150,
+"pdf_pages": [
+299,
+300
+],
+"front": "west",
+"folio": "μθʹ",
+"tab": "ΚΟΡΙΝΘΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "1corinthians",
+"from": "16:13",
+"to": "16:24"
+}
+]
+},
+{
+"leaf": 151,
+"pdf_pages": [
+301,
+302
+],
+"front": "west",
+"folio": "μηʹ",
+"tab": "ΚΟΡΙΝΘΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "1corinthians",
+"from": "15:45",
+"to": "16:13"
+}
+]
+},
+{
+"leaf": 152,
+"pdf_pages": [
+303,
+304
+],
+"front": "west",
+"folio": "μζʹ",
+"tab": "ΚΟΡΙΝΘΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "1corinthians",
+"from": "15:15",
+"to": "15:44"
+}
+]
+},
+{
+"leaf": 153,
+"pdf_pages": [
+305,
+306
+],
+"front": "west",
+"folio": "μϛʹ",
+"tab": "ΚΟΡΙΝΘΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "1corinthians",
+"from": "14:25",
+"to": "15:15"
+}
+]
+},
+{
+"leaf": 154,
+"pdf_pages": [
+307,
+308
+],
+"front": "west",
+"folio": "μεʹ",
+"tab": "ΚΟΡΙΝΘΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "1corinthians",
+"from": "13:12",
+"to": "14:25"
+}
+]
+},
+{
+"leaf": 155,
+"pdf_pages": [
+309,
+310
+],
+"front": "west",
+"folio": "μδʹ",
+"tab": "ΚΟΡΙΝΘΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "1corinthians",
+"from": "12:16",
+"to": "13:12"
+}
+]
+},
+{
+"leaf": 156,
+"pdf_pages": [
+311,
+312
+],
+"front": "west",
+"folio": "μγʹ",
+"tab": "ΚΟΡΙΝΘΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "1corinthians",
+"from": "11:22",
+"to": "12:16"
+}
+]
+},
+{
+"leaf": 157,
+"pdf_pages": [
+313,
+314
+],
+"front": "west",
+"folio": "μβʹ",
+"tab": "ΚΟΡΙΝΘΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "1corinthians",
+"from": "10:27",
+"to": "11:22"
+}
+]
+},
+{
+"leaf": 158,
+"pdf_pages": [
+315,
+316
+],
+"front": "west",
+"folio": "μαʹ",
+"tab": "ΚΟΡΙΝΘΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "1corinthians",
+"from": "9:25",
+"to": "10:27"
+}
+]
+},
+{
+"leaf": 159,
+"pdf_pages": [
+317,
+318
+],
+"front": "west",
+"folio": "μʹ",
+"tab": "ΚΟΡΙΝΘΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "1corinthians",
+"from": "8:13",
+"to": "9:25"
+}
+]
+},
+{
+"leaf": 160,
+"pdf_pages": [
+319,
+320
+],
+"front": "west",
+"folio": "λθʹ",
+"tab": "ΚΟΡΙΝΘΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "1corinthians",
+"from": "7:28",
+"to": "8:13"
+}
+]
+},
+{
+"leaf": 161,
+"pdf_pages": [
+321,
+322
+],
+"front": "west",
+"folio": "ληʹ",
+"tab": "ΚΟΡΙΝΘΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "1corinthians",
+"from": "7:2",
+"to": "7:28"
+}
+]
+},
+{
+"leaf": 162,
+"pdf_pages": [
+323,
+324
+],
+"front": "west",
+"folio": "λζʹ",
+"tab": "ΚΟΡΙΝΘΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "1corinthians",
+"from": "5:8",
+"to": "7:2"
+}
+]
+},
+{
+"leaf": 163,
+"pdf_pages": [
+325,
+326
+],
+"front": "west",
+"folio": "λϛʹ",
+"tab": "ΚΟΡΙΝΘΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "1corinthians",
+"from": "4:5",
+"to": "5:8"
+}
+]
+},
+{
+"leaf": 164,
+"pdf_pages": [
+327,
+328
+],
+"front": "west",
+"folio": "λεʹ",
+"tab": "ΚΟΡΙΝΘΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "1corinthians",
+"from": "2:16",
+"to": "4:5"
+}
+]
+},
+{
+"leaf": 165,
+"pdf_pages": [
+329,
+330
+],
+"front": "west",
+"folio": "λδʹ",
+"tab": "ΚΟΡΙΝΘΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "1corinthians",
+"from": "1:23",
+"to": "2:16"
+}
+]
+},
+{
+"leaf": 166,
+"pdf_pages": [
+331,
+332
+],
+"front": "west",
+"folio": "λγʹ",
+"tab": "ΚΟΡΙΝΘΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "1corinthians",
+"from": "1:1",
+"to": "1:23"
+}
+]
+},
+{
+"leaf": 167,
+"pdf_pages": [
+333,
+334
+],
+"front": "west",
+"folio": "λβʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "22:16",
+"to": "22:21"
+},
+{
+"book": "thomas",
+"from": "114",
+"to": "subscript",
+"inset": true
+}
+]
+},
+{
+"leaf": 168,
+"pdf_pages": [
+335,
+336
+],
+"front": "west",
+"folio": "λαʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "21:27",
+"to": "22:15"
+},
+{
+"book": "thomas",
+"from": "109",
+"to": "114",
+"inset": true
+}
+]
+},
+{
+"leaf": 169,
+"pdf_pages": [
+337,
+338
+],
+"front": "west",
+"folio": "λʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "21:11",
+"to": "21:27"
+},
+{
+"book": "thomas",
+"from": "105",
+"to": "109",
+"inset": true
+}
+]
+},
+{
+"leaf": 170,
+"pdf_pages": [
+339,
+340
+],
+"front": "west",
+"folio": "κθʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "20:13",
+"to": "21:11"
+},
+{
+"book": "thomas",
+"from": "101",
+"to": "105",
+"inset": true
+}
+]
+},
+{
+"leaf": 171,
+"pdf_pages": [
+341,
+342
+],
+"front": "west",
+"folio": "κηʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "20:2",
+"to": "20:13"
+},
+{
+"book": "thomas",
+"from": "97",
+"to": "101",
+"inset": true
+}
+]
+},
+{
+"leaf": 172,
+"pdf_pages": [
+343,
+344
+],
+"front": "west",
+"folio": "κζʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "19:11",
+"to": "20:2"
+},
+{
+"book": "thomas",
+"from": "92",
+"to": "97",
+"inset": true
+}
+]
+},
+{
+"leaf": 173,
+"pdf_pages": [
+345,
+346
+],
+"front": "west",
+"folio": "κϛʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "18:22",
+"to": "19:11"
+},
+{
+"book": "thomas",
+"from": "87",
+"to": "92",
+"inset": true
+}
+]
+},
+{
+"leaf": 174,
+"pdf_pages": [
+347,
+348
+],
+"front": "west",
+"folio": "κεʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "18:10",
+"to": "18:22"
+},
+{
+"book": "thomas",
+"from": "82",
+"to": "87",
+"inset": true
+}
+]
+},
+{
+"leaf": 175,
+"pdf_pages": [
+349,
+350
+],
+"front": "west",
+"folio": "κδʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "17:16",
+"to": "18:10"
+},
+{
+"book": "thomas",
+"from": "77",
+"to": "82",
+"inset": true
+}
+]
+},
+{
+"leaf": 176,
+"pdf_pages": [
+351,
+352
+],
+"front": "west",
+"folio": "κγʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "17:2",
+"to": "17:16"
+},
+{
+"book": "thomas",
+"from": "72",
+"to": "77",
+"inset": true
+}
+]
+},
+{
+"leaf": 177,
+"pdf_pages": [
+353,
+354
+],
+"front": "west",
+"folio": "κβʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "16:10",
+"to": "17:2"
+},
+{
+"book": "thomas",
+"from": "67",
+"to": "72",
+"inset": true
+}
+]
+},
+{
+"leaf": 178,
+"pdf_pages": [
+355,
+356
+],
+"front": "west",
+"folio": "καʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "15:3",
+"to": "16:10"
+},
+{
+"book": "thomas",
+"from": "64",
+"to": "66",
+"inset": true
+}
+]
+},
+{
+"leaf": 179,
+"pdf_pages": [
+357,
+358
+],
+"front": "west",
+"folio": "κʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "14:12",
+"to": "15:3"
+},
+{
+"book": "thomas",
+"from": "64",
+"to": "64",
+"inset": true
+}
+]
+},
+{
+"leaf": 180,
+"pdf_pages": [
+359,
+360
+],
+"front": "west",
+"folio": "ιθʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "14:1",
+"to": "14:12"
+},
+{
+"book": "thomas",
+"from": "61",
+"to": "64",
+"inset": true
+}
+]
+},
+{
+"leaf": 181,
+"pdf_pages": [
+361,
+362
+],
+"front": "west",
+"folio": "ιηʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "13:6",
+"to": "14:1"
+},
+{
+"book": "thomas",
+"from": "57",
+"to": "60",
+"inset": true
+}
+]
+},
+{
+"leaf": 182,
+"pdf_pages": [
+363,
+364
+],
+"front": "west",
+"folio": "ιζʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "12:11",
+"to": "13:6"
+},
+{
+"book": "thomas",
+"from": "52",
+"to": "57",
+"inset": true
+}
+]
+},
+{
+"leaf": 183,
+"pdf_pages": [
+365,
+366
+],
+"front": "west",
+"folio": "ιϛʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "11:18",
+"to": "12:10"
+},
+{
+"book": "thomas",
+"from": "49",
+"to": "52",
+"inset": true
+}
+]
+},
+{
+"leaf": 184,
+"pdf_pages": [
+367,
+368
+],
+"front": "west",
+"folio": "ιεʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "11:6",
+"to": "11:18"
+},
+{
+"book": "thomas",
+"from": "45",
+"to": "48",
+"inset": true
+}
+]
+},
+{
+"leaf": 185,
+"pdf_pages": [
+369,
+370
+],
+"front": "west",
+"folio": "ιδʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "10:4",
+"to": "11:6"
+},
+{
+"book": "thomas",
+"from": "41",
+"to": "45",
+"inset": true
+}
+]
+},
+{
+"leaf": 186,
+"pdf_pages": [
+371,
+372
+],
+"front": "west",
+"folio": "ιγʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "9:14",
+"to": "10:4"
+},
+{
+"book": "thomas",
+"from": "37",
+"to": "41",
+"inset": true
+}
+]
+},
+{
+"leaf": 187,
+"pdf_pages": [
+373,
+374
+],
+"front": "west",
+"folio": "ιβʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "8:13",
+"to": "9:13"
+},
+{
+"book": "thomas",
+"from": "33",
+"to": "37",
+"inset": true
+}
+]
+},
+{
+"leaf": 188,
+"pdf_pages": [
+375,
+376
+],
+"front": "west",
+"folio": "ιαʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "7:17",
+"to": "8:13"
+},
+{
+"book": "thomas",
+"from": "28",
+"to": "33",
+"inset": true
+}
+]
+},
+{
+"leaf": 189,
+"pdf_pages": [
+377,
+378
+],
+"front": "west",
+"folio": "ιʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "7:6",
+"to": "7:17"
+},
+{
+"book": "thomas",
+"from": "24",
+"to": "28",
+"inset": true
+}
+]
+},
+{
+"leaf": 190,
+"pdf_pages": [
+379,
+380
+],
+"front": "west",
+"folio": "θʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "6:10",
+"to": "7:6"
+},
+{
+"book": "thomas",
+"from": "22",
+"to": "24",
+"inset": true
+}
+]
+},
+{
+"leaf": 191,
+"pdf_pages": [
+381,
+382
+],
+"front": "west",
+"folio": "ηʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "5:12",
+"to": "6:10"
+},
+{
+"book": "thomas",
+"from": "20",
+"to": "21",
+"inset": true
+}
+]
+},
+{
+"leaf": 192,
+"pdf_pages": [
+383,
+384
+],
+"front": "west",
+"folio": "ζʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "4:10",
+"to": "5:12"
+},
+{
+"book": "thomas",
+"from": "17",
+"to": "20",
+"inset": true
+}
+]
+},
+{
+"leaf": 193,
+"pdf_pages": [
+385,
+386
+],
+"front": "west",
+"folio": "ϛʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "3:20",
+"to": "4:10"
+},
+{
+"book": "thomas",
+"from": "14",
+"to": "17",
+"inset": true
+}
+]
+},
+{
+"leaf": 194,
+"pdf_pages": [
+387,
+388
+],
+"front": "west",
+"folio": "εʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "3:7",
+"to": "3:20"
+},
+{
+"book": "thomas",
+"from": "12",
+"to": "14",
+"inset": true
+}
+]
+},
+{
+"leaf": 195,
+"pdf_pages": [
+389,
+390
+],
+"front": "west",
+"folio": "δʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "2:20",
+"to": "3:7"
+},
+{
+"book": "thomas",
+"from": "9",
+"to": "12",
+"inset": true
+}
+]
+},
+{
+"leaf": 196,
+"pdf_pages": [
+391,
+392
+],
+"front": "west",
+"folio": "γʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "2:7",
+"to": "2:20"
+},
+{
+"book": "thomas",
+"from": "6",
+"to": "9",
+"inset": true
+}
+]
+},
+{
+"leaf": 197,
+"pdf_pages": [
+393,
+394
+],
+"front": "west",
+"folio": "βʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "1:12",
+"to": "2:7"
+},
+{
+"book": "thomas",
+"from": "3",
+"to": "6",
+"inset": true
+}
+]
+},
+{
+"leaf": 198,
+"pdf_pages": [
+395,
+396
+],
+"front": "west",
+"folio": "αʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "1:1",
+"to": "1:12"
+},
+{
+"book": "thomas",
+"from": "prologue",
+"to": "3",
+"inset": true
+}
+]
+},
+{
+"leaf": 199,
+"pdf_pages": [
+397,
+398
+],
+"front": "east",
+"folio": "αʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "1:1",
+"to": "1:12"
+},
+{
+"book": "thomas",
+"from": "prologue",
+"to": "3",
+"inset": true
+}
+]
+},
+{
+"leaf": 200,
+"pdf_pages": [
+399,
+400
+],
+"front": "east",
+"folio": "βʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "1:12",
+"to": "2:7"
+},
+{
+"book": "thomas",
+"from": "3",
+"to": "6",
+"inset": true
+}
+]
+},
+{
+"leaf": 201,
+"pdf_pages": [
+401,
+402
+],
+"front": "east",
+"folio": "γʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "2:7",
+"to": "2:20"
+},
+{
+"book": "thomas",
+"from": "6",
+"to": "9",
+"inset": true
+}
+]
+},
+{
+"leaf": 202,
+"pdf_pages": [
+403,
+404
+],
+"front": "east",
+"folio": "δʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "2:20",
+"to": "3:7"
+},
+{
+"book": "thomas",
+"from": "9",
+"to": "12",
+"inset": true
+}
+]
+},
+{
+"leaf": 203,
+"pdf_pages": [
+405,
+406
+],
+"front": "east",
+"folio": "εʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "3:7",
+"to": "3:20"
+},
+{
+"book": "thomas",
+"from": "12",
+"to": "14",
+"inset": true
+}
+]
+},
+{
+"leaf": 204,
+"pdf_pages": [
+407,
+408
+],
+"front": "east",
+"folio": "ϛʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "3:20",
+"to": "4:10"
+},
+{
+"book": "thomas",
+"from": "14",
+"to": "17",
+"inset": true
+}
+]
+},
+{
+"leaf": 205,
+"pdf_pages": [
+409,
+410
+],
+"front": "east",
+"folio": "ζʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "4:10",
+"to": "5:12"
+},
+{
+"book": "thomas",
+"from": "17",
+"to": "20",
+"inset": true
+}
+]
+},
+{
+"leaf": 206,
+"pdf_pages": [
+411,
+412
+],
+"front": "east",
+"folio": "ηʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "5:12",
+"to": "6:10"
+},
+{
+"book": "thomas",
+"from": "20",
+"to": "21",
+"inset": true
+}
+]
+},
+{
+"leaf": 207,
+"pdf_pages": [
+413,
+414
+],
+"front": "east",
+"folio": "θʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "6:10",
+"to": "7:6"
+},
+{
+"book": "thomas",
+"from": "22",
+"to": "24",
+"inset": true
+}
+]
+},
+{
+"leaf": 208,
+"pdf_pages": [
+415,
+416
+],
+"front": "east",
+"folio": "ιʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "7:6",
+"to": "7:17"
+},
+{
+"book": "thomas",
+"from": "24",
+"to": "28",
+"inset": true
+}
+]
+},
+{
+"leaf": 209,
+"pdf_pages": [
+417,
+418
+],
+"front": "east",
+"folio": "ιαʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "7:17",
+"to": "8:13"
+},
+{
+"book": "thomas",
+"from": "28",
+"to": "33",
+"inset": true
+}
+]
+},
+{
+"leaf": 210,
+"pdf_pages": [
+419,
+420
+],
+"front": "east",
+"folio": "ιβʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "8:13",
+"to": "9:13"
+},
+{
+"book": "thomas",
+"from": "33",
+"to": "37",
+"inset": true
+}
+]
+},
+{
+"leaf": 211,
+"pdf_pages": [
+421,
+422
+],
+"front": "east",
+"folio": "ιγʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "9:14",
+"to": "10:4"
+},
+{
+"book": "thomas",
+"from": "37",
+"to": "41",
+"inset": true
+}
+]
+},
+{
+"leaf": 212,
+"pdf_pages": [
+423,
+424
+],
+"front": "east",
+"folio": "ιδʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "10:4",
+"to": "11:6"
+},
+{
+"book": "thomas",
+"from": "41",
+"to": "45",
+"inset": true
+}
+]
+},
+{
+"leaf": 213,
+"pdf_pages": [
+425,
+426
+],
+"front": "east",
+"folio": "ιεʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "11:6",
+"to": "11:18"
+},
+{
+"book": "thomas",
+"from": "45",
+"to": "48",
+"inset": true
+}
+]
+},
+{
+"leaf": 214,
+"pdf_pages": [
+427,
+428
+],
+"front": "east",
+"folio": "ιϛʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "11:18",
+"to": "12:10"
+},
+{
+"book": "thomas",
+"from": "49",
+"to": "52",
+"inset": true
+}
+]
+},
+{
+"leaf": 215,
+"pdf_pages": [
+429,
+430
+],
+"front": "east",
+"folio": "ιζʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "12:11",
+"to": "13:6"
+},
+{
+"book": "thomas",
+"from": "52",
+"to": "57",
+"inset": true
+}
+]
+},
+{
+"leaf": 216,
+"pdf_pages": [
+431,
+432
+],
+"front": "east",
+"folio": "ιηʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "13:6",
+"to": "14:1"
+},
+{
+"book": "thomas",
+"from": "57",
+"to": "60",
+"inset": true
+}
+]
+},
+{
+"leaf": 217,
+"pdf_pages": [
+433,
+434
+],
+"front": "east",
+"folio": "ιθʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "14:1",
+"to": "14:12"
+},
+{
+"book": "thomas",
+"from": "61",
+"to": "64",
+"inset": true
+}
+]
+},
+{
+"leaf": 218,
+"pdf_pages": [
+435,
+436
+],
+"front": "east",
+"folio": "κʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "14:12",
+"to": "15:3"
+},
+{
+"book": "thomas",
+"from": "64",
+"to": "64",
+"inset": true
+}
+]
+},
+{
+"leaf": 219,
+"pdf_pages": [
+437,
+438
+],
+"front": "east",
+"folio": "καʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "15:3",
+"to": "16:10"
+},
+{
+"book": "thomas",
+"from": "64",
+"to": "66",
+"inset": true
+}
+]
+},
+{
+"leaf": 220,
+"pdf_pages": [
+439,
+440
+],
+"front": "east",
+"folio": "κβʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "16:10",
+"to": "17:2"
+},
+{
+"book": "thomas",
+"from": "67",
+"to": "72",
+"inset": true
+}
+]
+},
+{
+"leaf": 221,
+"pdf_pages": [
+441,
+442
+],
+"front": "east",
+"folio": "κγʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "17:2",
+"to": "17:16"
+},
+{
+"book": "thomas",
+"from": "72",
+"to": "77",
+"inset": true
+}
+]
+},
+{
+"leaf": 222,
+"pdf_pages": [
+443,
+444
+],
+"front": "east",
+"folio": "κδʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "17:16",
+"to": "18:10"
+},
+{
+"book": "thomas",
+"from": "77",
+"to": "82",
+"inset": true
+}
+]
+},
+{
+"leaf": 223,
+"pdf_pages": [
+445,
+446
+],
+"front": "east",
+"folio": "κεʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "18:10",
+"to": "18:22"
+},
+{
+"book": "thomas",
+"from": "82",
+"to": "87",
+"inset": true
+}
+]
+},
+{
+"leaf": 224,
+"pdf_pages": [
+447,
+448
+],
+"front": "east",
+"folio": "κϛʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "18:22",
+"to": "19:11"
+},
+{
+"book": "thomas",
+"from": "87",
+"to": "92",
+"inset": true
+}
+]
+},
+{
+"leaf": 225,
+"pdf_pages": [
+449,
+450
+],
+"front": "east",
+"folio": "κζʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "19:11",
+"to": "20:2"
+},
+{
+"book": "thomas",
+"from": "92",
+"to": "97",
+"inset": true
+}
+]
+},
+{
+"leaf": 226,
+"pdf_pages": [
+451,
+452
+],
+"front": "east",
+"folio": "κηʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "20:2",
+"to": "20:13"
+},
+{
+"book": "thomas",
+"from": "97",
+"to": "101",
+"inset": true
+}
+]
+},
+{
+"leaf": 227,
+"pdf_pages": [
+453,
+454
+],
+"front": "east",
+"folio": "κθʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "20:13",
+"to": "21:11"
+},
+{
+"book": "thomas",
+"from": "101",
+"to": "105",
+"inset": true
+}
+]
+},
+{
+"leaf": 228,
+"pdf_pages": [
+455,
+456
+],
+"front": "east",
+"folio": "λʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "21:11",
+"to": "21:27"
+},
+{
+"book": "thomas",
+"from": "105",
+"to": "109",
+"inset": true
+}
+]
+},
+{
+"leaf": 229,
+"pdf_pages": [
+457,
+458
+],
+"front": "east",
+"folio": "λαʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "21:27",
+"to": "22:15"
+},
+{
+"book": "thomas",
+"from": "109",
+"to": "114",
+"inset": true
+}
+]
+},
+{
+"leaf": 230,
+"pdf_pages": [
+459,
+460
+],
+"front": "east",
+"folio": "λβʹ",
+"tab": null,
+"kind": "text",
+"spans": [
+{
+"book": "revelation",
+"from": "22:16",
+"to": "22:21"
+},
+{
+"book": "thomas",
+"from": "114",
+"to": "subscript",
+"inset": true
+}
+]
+},
+{
+"leaf": 231,
+"pdf_pages": [
+461,
+462
+],
+"front": "east",
+"folio": "λγʹ",
+"tab": "ΙΑΚΩΒΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "james",
+"from": "1:1",
+"to": "1:25"
+}
+]
+},
+{
+"leaf": 232,
+"pdf_pages": [
+463,
+464
+],
+"front": "east",
+"folio": "λδʹ",
+"tab": "ΙΑΚΩΒΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "james",
+"from": "1:25",
+"to": "2:23"
+}
+]
+},
+{
+"leaf": 233,
+"pdf_pages": [
+465,
+466
+],
+"front": "east",
+"folio": "λεʹ",
+"tab": "ΙΑΚΩΒΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "james",
+"from": "2:23",
+"to": "4:4"
+}
+]
+},
+{
+"leaf": 234,
+"pdf_pages": [
+467,
+468
+],
+"front": "east",
+"folio": "λϛʹ",
+"tab": "ΙΑΚΩΒΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "james",
+"from": "4:4",
+"to": "5:12"
+}
+]
+},
+{
+"leaf": 235,
+"pdf_pages": [
+469,
+470
+],
+"front": "east",
+"folio": "λζʹ",
+"tab": "ΙΑΚΩΒΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "james",
+"from": "5:12",
+"to": "5:20"
+}
+]
+},
+{
+"leaf": 236,
+"pdf_pages": [
+471,
+472
+],
+"front": "east",
+"folio": "ληʹ",
+"tab": "ΠΕΤΡΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "1peter",
+"from": "1:1",
+"to": "1:21"
+}
+]
+},
+{
+"leaf": 237,
+"pdf_pages": [
+473,
+474
+],
+"front": "east",
+"folio": "λθʹ",
+"tab": "ΠΕΤΡΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "1peter",
+"from": "1:21",
+"to": "2:18"
+}
+]
+},
+{
+"leaf": 238,
+"pdf_pages": [
+475,
+476
+],
+"front": "east",
+"folio": "μʹ",
+"tab": "ΠΕΤΡΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "1peter",
+"from": "2:18",
+"to": "3:14"
+}
+]
+},
+{
+"leaf": 239,
+"pdf_pages": [
+477,
+478
+],
+"front": "east",
+"folio": "μαʹ",
+"tab": "ΠΕΤΡΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "1peter",
+"from": "3:14",
+"to": "4:15"
+}
+]
+},
+{
+"leaf": 240,
+"pdf_pages": [
+479,
+480
+],
+"front": "east",
+"folio": "μβʹ",
+"tab": "ΠΕΤΡΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "1peter",
+"from": "4:15",
+"to": "5:14"
+}
+]
+},
+{
+"leaf": 241,
+"pdf_pages": [
+481,
+482
+],
+"front": "east",
+"folio": "μγʹ",
+"tab": "ΠΕΤΡΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "2peter",
+"from": "1:1",
+"to": "1:20"
+}
+]
+},
+{
+"leaf": 242,
+"pdf_pages": [
+483,
+484
+],
+"front": "east",
+"folio": "μδʹ",
+"tab": "ΠΕΤΡΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "2peter",
+"from": "1:20",
+"to": "2:20"
+}
+]
+},
+{
+"leaf": 243,
+"pdf_pages": [
+485,
+486
+],
+"front": "east",
+"folio": "μεʹ",
+"tab": "ΠΕΤΡΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "2peter",
+"from": "2:20",
+"to": "3:18"
+}
+]
+},
+{
+"leaf": 244,
+"pdf_pages": [
+487,
+488
+],
+"front": "east",
+"folio": "μϛʹ",
+"tab": "ΠΕΤΡΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "2peter",
+"from": "3:18",
+"to": "3:18"
+}
+]
+},
+{
+"leaf": 245,
+"pdf_pages": [
+489,
+490
+],
+"front": "east",
+"folio": "μζʹ",
+"tab": "ΙΩΑΝΗΣ",
+"kind": "text",
+"spans": [
+{
+"book": "1john",
+"from": "1:1",
+"to": "2:10"
+}
+]
+},
+{
+"leaf": 246,
+"pdf_pages": [
+491,
+492
+],
+"front": "east",
+"folio": "μηʹ",
+"tab": "ΙΩΑΝΗΣ",
+"kind": "text",
+"spans": [
+{
+"book": "1john",
+"from": "2:10",
+"to": "3:3"
+}
+]
+},
+{
+"leaf": 247,
+"pdf_pages": [
+493,
+494
+],
+"front": "east",
+"folio": "μθʹ",
+"tab": "ΙΩΑΝΗΣ",
+"kind": "text",
+"spans": [
+{
+"book": "1john",
+"from": "3:3",
+"to": "4:2"
+}
+]
+},
+{
+"leaf": 248,
+"pdf_pages": [
+495,
+496
+],
+"front": "east",
+"folio": "νʹ",
+"tab": "ΙΩΑΝΗΣ",
+"kind": "text",
+"spans": [
+{
+"book": "1john",
+"from": "4:2",
+"to": "5:3"
+}
+]
+},
+{
+"leaf": 249,
+"pdf_pages": [
+497,
+498
+],
+"front": "east",
+"folio": "ναʹ",
+"tab": "ΙΩΑΝΗΣ",
+"kind": "text",
+"spans": [
+{
+"book": "1john",
+"from": "5:3",
+"to": "5:21"
+}
+]
+},
+{
+"leaf": 250,
+"pdf_pages": [
+499,
+500
+],
+"front": "east",
+"folio": "νβʹ",
+"tab": "ΙΩΑΝΗΣ",
+"kind": "text",
+"spans": [
+{
+"book": "2john",
+"from": "1:1",
+"to": "1:13"
+}
+]
+},
+{
+"leaf": 251,
+"pdf_pages": [
+501,
+502
+],
+"front": "east",
+"folio": "νγʹ",
+"tab": "ΙΩΑΝΗΣ",
+"kind": "text",
+"spans": [
+{
+"book": "3john",
+"from": "1:1",
+"to": "1:15"
+}
+]
+},
+{
+"leaf": 252,
+"pdf_pages": [
+503,
+504
+],
+"front": "east",
+"folio": "νδʹ",
+"tab": "ΠΡΟΣ ΕΒΡΑΙΟΥΣ",
+"kind": "text",
+"spans": [
+{
+"book": "hebrews",
+"from": "1:1",
+"to": "1:14"
+}
+]
+},
+{
+"leaf": 253,
+"pdf_pages": [
+505,
+506
+],
+"front": "east",
+"folio": "νεʹ",
+"tab": "ΠΡΟΣ ΕΒΡΑΙΟΥΣ",
+"kind": "text",
+"spans": [
+{
+"book": "hebrews",
+"from": "2:1",
+"to": "3:1"
+}
+]
+},
+{
+"leaf": 254,
+"pdf_pages": [
+507,
+508
+],
+"front": "east",
+"folio": "νϛʹ",
+"tab": "ΠΡΟΣ ΕΒΡΑΙΟΥΣ",
+"kind": "text",
+"spans": [
+{
+"book": "hebrews",
+"from": "3:1",
+"to": "4:3"
+}
+]
+},
+{
+"leaf": 255,
+"pdf_pages": [
+509,
+510
+],
+"front": "east",
+"folio": "νζʹ",
+"tab": "ΠΡΟΣ ΕΒΡΑΙΟΥΣ",
+"kind": "text",
+"spans": [
+{
+"book": "hebrews",
+"from": "4:3",
+"to": "5:8"
+}
+]
+},
+{
+"leaf": 256,
+"pdf_pages": [
+511,
+512
+],
+"front": "east",
+"folio": "νηʹ",
+"tab": "ΠΡΟΣ ΕΒΡΑΙΟΥΣ",
+"kind": "text",
+"spans": [
+{
+"book": "hebrews",
+"from": "5:8",
+"to": "6:19"
+}
+]
+},
+{
+"leaf": 257,
+"pdf_pages": [
+513,
+514
+],
+"front": "east",
+"folio": "νθʹ",
+"tab": "ΠΡΟΣ ΕΒΡΑΙΟΥΣ",
+"kind": "text",
+"spans": [
+{
+"book": "hebrews",
+"from": "6:19",
+"to": "7:25"
+}
+]
+},
+{
+"leaf": 258,
+"pdf_pages": [
+515,
+516
+],
+"front": "east",
+"folio": "ξʹ",
+"tab": "ΠΡΟΣ ΕΒΡΑΙΟΥΣ",
+"kind": "text",
+"spans": [
+{
+"book": "hebrews",
+"from": "7:25",
+"to": "8:12"
+}
+]
+},
+{
+"leaf": 259,
+"pdf_pages": [
+517,
+518
+],
+"front": "east",
+"folio": "ξαʹ",
+"tab": "ΠΡΟΣ ΕΒΡΑΙΟΥΣ",
+"kind": "text",
+"spans": [
+{
+"book": "hebrews",
+"from": "8:12",
+"to": "9:21"
+}
+]
+},
+{
+"leaf": 260,
+"pdf_pages": [
+519,
+520
+],
+"front": "east",
+"folio": "ξβʹ",
+"tab": "ΠΡΟΣ ΕΒΡΑΙΟΥΣ",
+"kind": "text",
+"spans": [
+{
+"book": "hebrews",
+"from": "9:21",
+"to": "10:16"
+}
+]
+},
+{
+"leaf": 261,
+"pdf_pages": [
+521,
+522
+],
+"front": "east",
+"folio": "ξγʹ",
+"tab": "ΠΡΟΣ ΕΒΡΑΙΟΥΣ",
+"kind": "text",
+"spans": [
+{
+"book": "hebrews",
+"from": "10:16",
+"to": "11:3"
+}
+]
+},
+{
+"leaf": 262,
+"pdf_pages": [
+523,
+524
+],
+"front": "east",
+"folio": "ξδʹ",
+"tab": "ΠΡΟΣ ΕΒΡΑΙΟΥΣ",
+"kind": "text",
+"spans": [
+{
+"book": "hebrews",
+"from": "11:3",
+"to": "11:25"
+}
+]
+},
+{
+"leaf": 263,
+"pdf_pages": [
+525,
+526
+],
+"front": "east",
+"folio": "ξεʹ",
+"tab": "ΠΡΟΣ ΕΒΡΑΙΟΥΣ",
+"kind": "text",
+"spans": [
+{
+"book": "hebrews",
+"from": "11:25",
+"to": "12:6"
+}
+]
+},
+{
+"leaf": 264,
+"pdf_pages": [
+527,
+528
+],
+"front": "east",
+"folio": "ξϛʹ",
+"tab": "ΠΡΟΣ ΕΒΡΑΙΟΥΣ",
+"kind": "text",
+"spans": [
+{
+"book": "hebrews",
+"from": "12:6",
+"to": "13:3"
+}
+]
+},
+{
+"leaf": 265,
+"pdf_pages": [
+529,
+530
+],
+"front": "east",
+"folio": "ξζʹ",
+"tab": "ΠΡΟΣ ΕΒΡΑΙΟΥΣ",
+"kind": "text",
+"spans": [
+{
+"book": "hebrews",
+"from": "13:3",
+"to": "13:25"
+}
+]
+},
+{
+"leaf": 266,
+"pdf_pages": [
+531,
+532
+],
+"front": "east",
+"folio": "ξηʹ",
+"tab": "ΙΟΥΔΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "jude",
+"from": "1:1",
+"to": "1:16"
+}
+]
+},
+{
+"leaf": 267,
+"pdf_pages": [
+533,
+534
+],
+"front": "east",
+"folio": "ξθʹ",
+"tab": "ΙΟΥΔΑΣ",
+"kind": "text",
+"spans": [
+{
+"book": "jude",
+"from": "1:17",
+"to": "1:25"
+}
+]
+},
+{
+"leaf": 268,
+"pdf_pages": [
+535,
+536
+],
+"front": "east",
+"folio": "οʹ",
+"tab": "ΦΙΛΙΠΠΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "philip",
+"from": "prescript",
+"to": "6"
+}
+]
+},
+{
+"leaf": 269,
+"pdf_pages": [
+537,
+538
+],
+"front": "east",
+"folio": "οαʹ",
+"tab": "ΦΙΛΙΠΠΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "philip",
+"from": "6",
+"to": "11"
+}
+]
+},
+{
+"leaf": 270,
+"pdf_pages": [
+539,
+540
+],
+"front": "east",
+"folio": "οβʹ",
+"tab": "ΦΙΛΙΠΠΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "philip",
+"from": "11",
+"to": "17"
+}
+]
+},
+{
+"leaf": 271,
+"pdf_pages": [
+541,
+542
+],
+"front": "east",
+"folio": "ογʹ",
+"tab": "ΦΙΛΙΠΠΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "philip",
+"from": "17",
+"to": "23"
+}
+]
+},
+{
+"leaf": 272,
+"pdf_pages": [
+543,
+544
+],
+"front": "east",
+"folio": "οδʹ",
+"tab": "ΦΙΛΙΠΠΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "philip",
+"from": "23",
+"to": "31"
+}
+]
+},
+{
+"leaf": 273,
+"pdf_pages": [
+545,
+546
+],
+"front": "east",
+"folio": "οεʹ",
+"tab": "ΦΙΛΙΠΠΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "philip",
+"from": "31",
+"to": "38"
+}
+]
+},
+{
+"leaf": 274,
+"pdf_pages": [
+547,
+548
+],
+"front": "east",
+"folio": "οϛʹ",
+"tab": "ΦΙΛΙΠΠΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "philip",
+"from": "38",
+"to": "46"
+}
+]
+},
+{
+"leaf": 275,
+"pdf_pages": [
+549,
+550
+],
+"front": "east",
+"folio": "οζʹ",
+"tab": "ΦΙΛΙΠΠΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "philip",
+"from": "46",
+"to": "51"
+}
+]
+},
+{
+"leaf": 276,
+"pdf_pages": [
+551,
+552
+],
+"front": "east",
+"folio": "οηʹ",
+"tab": "ΦΙΛΙΠΠΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "philip",
+"from": "51",
+"to": "57"
+}
+]
+},
+{
+"leaf": 277,
+"pdf_pages": [
+553,
+554
+],
+"front": "east",
+"folio": "οθʹ",
+"tab": "ΦΙΛΙΠΠΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "philip",
+"from": "58",
+"to": "63"
+}
+]
+},
+{
+"leaf": 278,
+"pdf_pages": [
+555,
+556
+],
+"front": "east",
+"folio": "πʹ",
+"tab": "ΦΙΛΙΠΠΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "philip",
+"from": "64",
+"to": "70"
+}
+]
+},
+{
+"leaf": 279,
+"pdf_pages": [
+557,
+558
+],
+"front": "east",
+"folio": "παʹ",
+"tab": "ΦΙΛΙΠΠΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "philip",
+"from": "70",
+"to": "76"
+}
+]
+},
+{
+"leaf": 280,
+"pdf_pages": [
+559,
+560
+],
+"front": "east",
+"folio": "πβʹ",
+"tab": "ΦΙΛΙΠΠΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "philip",
+"from": "76",
+"to": "82"
+}
+]
+},
+{
+"leaf": 281,
+"pdf_pages": [
+561,
+562
+],
+"front": "east",
+"folio": "πγʹ",
+"tab": "ΦΙΛΙΠΠΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "philip",
+"from": "82",
+"to": "87"
+}
+]
+},
+{
+"leaf": 282,
+"pdf_pages": [
+563,
+564
+],
+"front": "east",
+"folio": "πδʹ",
+"tab": "ΦΙΛΙΠΠΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "philip",
+"from": "87",
+"to": "91"
+}
+]
+},
+{
+"leaf": 283,
+"pdf_pages": [
+565,
+566
+],
+"front": "east",
+"folio": "πεʹ",
+"tab": "ΦΙΛΙΠΠΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "philip",
+"from": "92",
+"to": "93"
+}
+]
+},
+{
+"leaf": 284,
+"pdf_pages": [
+567,
+568
+],
+"front": "east",
+"folio": "πϛʹ",
+"tab": "ΦΙΛΙΠΠΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "philip",
+"from": "94",
+"to": "96"
+}
+]
+},
+{
+"leaf": 285,
+"pdf_pages": [
+569,
+570
+],
+"front": "east",
+"folio": "πζʹ",
+"tab": "ΦΙΛΙΠΠΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "philip",
+"from": "96",
+"to": "closing"
+}
+]
+},
+{
+"leaf": 286,
+"pdf_pages": [
+571,
+572
+],
+"front": "east",
+"folio": "πηʹ",
+"tab": "ΦΙΛΙΠΠΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "philip",
+"from": "closing",
+"to": "subscript"
+}
+]
+},
+{
+"leaf": 287,
+"pdf_pages": [
+573,
+574
+],
+"front": "east",
+"folio": "πθʹ",
+"tab": "",
+"kind": "ruled",
+"spans": []
+},
+{
+"leaf": 288,
+"pdf_pages": [
+575,
+576
+],
+"front": "east",
+"folio": "ϟʹ",
+"tab": "",
+"kind": "ruled",
+"spans": []
+},
+{
+"leaf": 289,
+"pdf_pages": [
+577,
+578
+],
+"front": "east",
+"folio": "ϟαʹ",
+"tab": "",
+"kind": "ruled",
+"spans": []
+},
+{
+"leaf": 290,
+"pdf_pages": [
+579,
+580
+],
+"front": "east",
+"folio": "ϟβʹ",
+"tab": "",
+"kind": "ruled",
+"spans": []
+},
+{
+"leaf": 291,
+"pdf_pages": [
+581,
+582
+],
+"front": "east",
+"folio": "ϟγʹ",
+"tab": "",
+"kind": "ruled",
+"spans": []
+},
+{
+"leaf": 292,
+"pdf_pages": [
+583,
+584
+],
+"front": "east",
+"folio": "ϟδʹ",
+"tab": "",
+"kind": "ruled",
+"spans": []
+},
+{
+"leaf": 293,
+"pdf_pages": [
+585,
+586
+],
+"front": "east",
+"folio": "ϟεʹ",
+"tab": "",
+"kind": "ruled",
+"spans": []
+},
+{
+"leaf": 294,
+"pdf_pages": [
+587,
+588
+],
+"front": "east",
+"folio": "ϟϛʹ",
+"tab": "",
+"kind": "ruled",
+"spans": []
+},
+{
+"leaf": 295,
+"pdf_pages": [
+589,
+590
+],
+"front": "east",
+"folio": "ϟζʹ",
+"tab": "",
+"kind": "ruled",
+"spans": []
+},
+{
+"leaf": 296,
+"pdf_pages": [
+591,
+592
+],
+"front": "east",
+"folio": "ϟηʹ",
+"tab": "",
+"kind": "ruled",
+"spans": []
+},
+{
+"leaf": 297,
+"pdf_pages": [
+593,
+594
+],
+"front": "east",
+"folio": "ϟθʹ",
+"tab": "",
+"kind": "ruled",
+"spans": []
+},
+{
+"leaf": 298,
+"pdf_pages": [
+595,
+596
+],
+"front": "east",
+"folio": "ρʹ",
+"tab": "",
+"kind": "ruled",
+"spans": []
+},
+{
+"leaf": 299,
+"pdf_pages": [
+597,
+598
+],
+"front": "east",
+"folio": "ραʹ",
+"tab": "",
+"kind": "ruled",
+"spans": []
+},
+{
+"leaf": 300,
+"pdf_pages": [
+599,
+600
+],
+"front": "east",
+"folio": "ρβʹ",
+"tab": "",
+"kind": "ruled",
+"spans": []
+},
+{
+"leaf": 301,
+"pdf_pages": [
+601,
+602
+],
+"front": "east",
+"folio": "ργʹ",
+"tab": "",
+"kind": "ruled",
+"spans": []
+},
+{
+"leaf": 302,
+"pdf_pages": [
+603,
+604
+],
+"front": "east",
+"folio": "ρδʹ",
+"tab": "",
+"kind": "ruled",
+"spans": []
+},
+{
+"leaf": 303,
+"pdf_pages": [
+605,
+606
+],
+"front": "east",
+"folio": "ρεʹ",
+"tab": "",
+"kind": "ruled",
+"spans": []
+},
+{
+"leaf": 304,
+"pdf_pages": [
+607,
+608
+],
+"front": "east",
+"folio": "ρϛʹ",
+"tab": "",
+"kind": "ruled",
+"spans": []
+},
+{
+"leaf": 305,
+"pdf_pages": [
+609,
+610
+],
+"front": "east",
+"folio": "ρζʹ",
+"tab": "",
+"kind": "ruled",
+"spans": []
+},
+{
+"leaf": 306,
+"pdf_pages": [
+611,
+612
+],
+"front": "east",
+"folio": "ρηʹ",
+"tab": "",
+"kind": "ruled",
+"spans": []
+},
+{
+"leaf": 307,
+"pdf_pages": [
+613,
+614
+],
+"front": "east",
+"folio": "ρθʹ",
+"tab": "",
+"kind": "ruled",
+"spans": []
+},
+{
+"leaf": 308,
+"pdf_pages": [
+615,
+616
+],
+"front": "east",
+"folio": "ριʹ",
+"tab": "",
+"kind": "ruled",
+"spans": []
+},
+{
+"leaf": 309,
+"pdf_pages": [
+617,
+618
+],
+"front": "east",
+"folio": "ριαʹ",
+"tab": "",
+"kind": "ruled",
+"spans": []
+},
+{
+"leaf": 310,
+"pdf_pages": [
+619,
+620
+],
+"front": "east",
+"folio": "ριβʹ",
+"tab": "",
+"kind": "ruled",
+"spans": []
+},
+{
+"leaf": 311,
+"pdf_pages": [
+621,
+622
+],
+"front": "east",
+"folio": "ριγʹ",
+"tab": "",
+"kind": "ruled",
+"spans": []
+},
+{
+"leaf": 312,
+"pdf_pages": [
+623,
+624
+],
+"front": "east",
+"folio": "ριδʹ",
+"tab": "",
+"kind": "ruled",
+"spans": []
+},
+{
+"leaf": 313,
+"pdf_pages": [
+625,
+626
+],
+"front": "east",
+"folio": "ριεʹ",
+"tab": "ΜΑΘΘΑΙΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "matthew",
+"from": "1:1",
+"to": "1:21"
+}
+]
+},
+{
+"leaf": 314,
+"pdf_pages": [
+627,
+628
+],
+"front": "east",
+"folio": "ριϛʹ",
+"tab": "ΜΑΘΘΑΙΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "matthew",
+"from": "1:21",
+"to": "2:15"
+}
+]
+},
+{
+"leaf": 315,
+"pdf_pages": [
+629,
+630
+],
+"front": "east",
+"folio": "ριζʹ",
+"tab": "ΜΑΘΘΑΙΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "matthew",
+"from": "2:16",
+"to": "3:11"
+}
+]
+},
+{
+"leaf": 316,
+"pdf_pages": [
+631,
+632
+],
+"front": "east",
+"folio": "ριηʹ",
+"tab": "ΜΑΘΘΑΙΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "matthew",
+"from": "3:11",
+"to": "4:16"
+}
+]
+},
+{
+"leaf": 317,
+"pdf_pages": [
+633,
+634
+],
+"front": "east",
+"folio": "ριθʹ",
+"tab": "ΜΑΘΘΑΙΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "matthew",
+"from": "4:16",
+"to": "5:12"
+}
+]
+},
+{
+"leaf": 318,
+"pdf_pages": [
+635,
+636
+],
+"front": "east",
+"folio": "ρκʹ",
+"tab": "ΜΑΘΘΑΙΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "matthew",
+"from": "5:12",
+"to": "5:33"
+}
+]
+},
+{
+"leaf": 319,
+"pdf_pages": [
+637,
+638
+],
+"front": "east",
+"folio": "ρκαʹ",
+"tab": "ΜΑΘΘΑΙΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "matthew",
+"from": "5:33",
+"to": "6:9"
+}
+]
+},
+{
+"leaf": 320,
+"pdf_pages": [
+639,
+640
+],
+"front": "east",
+"folio": "ρκβʹ",
+"tab": "ΜΑΘΘΑΙΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "matthew",
+"from": "6:9",
+"to": "6:30"
+}
+]
+},
+{
+"leaf": 321,
+"pdf_pages": [
+641,
+642
+],
+"front": "east",
+"folio": "ρκγʹ",
+"tab": "ΜΑΘΘΑΙΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "matthew",
+"from": "6:30",
+"to": "7:21"
+}
+]
+},
+{
+"leaf": 322,
+"pdf_pages": [
+643,
+644
+],
+"front": "east",
+"folio": "ρκδʹ",
+"tab": "ΜΑΘΘΑΙΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "matthew",
+"from": "7:21",
+"to": "8:13"
+}
+]
+},
+{
+"leaf": 323,
+"pdf_pages": [
+645,
+646
+],
+"front": "east",
+"folio": "ρκεʹ",
+"tab": "ΜΑΘΘΑΙΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "matthew",
+"from": "8:14",
+"to": "9:4"
+}
+]
+},
+{
+"leaf": 324,
+"pdf_pages": [
+647,
+648
+],
+"front": "east",
+"folio": "ρκϛʹ",
+"tab": "ΜΑΘΘΑΙΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "matthew",
+"from": "9:4",
+"to": "9:27"
+}
+]
+},
+{
+"leaf": 325,
+"pdf_pages": [
+649,
+650
+],
+"front": "east",
+"folio": "ρκζʹ",
+"tab": "ΜΑΘΘΑΙΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "matthew",
+"from": "9:27",
+"to": "10:14"
+}
+]
+},
+{
+"leaf": 326,
+"pdf_pages": [
+651,
+652
+],
+"front": "east",
+"folio": "ρκηʹ",
+"tab": "ΜΑΘΘΑΙΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "matthew",
+"from": "10:14",
+"to": "10:39"
+}
+]
+},
+{
+"leaf": 327,
+"pdf_pages": [
+653,
+654
+],
+"front": "east",
+"folio": "ρκθʹ",
+"tab": "ΜΑΘΘΑΙΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "matthew",
+"from": "10:39",
+"to": "11:21"
+}
+]
+},
+{
+"leaf": 328,
+"pdf_pages": [
+655,
+656
+],
+"front": "east",
+"folio": "ρλʹ",
+"tab": "ΜΑΘΘΑΙΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "matthew",
+"from": "11:21",
+"to": "12:17"
+}
+]
+},
+{
+"leaf": 329,
+"pdf_pages": [
+657,
+658
+],
+"front": "east",
+"folio": "ρλαʹ",
+"tab": "ΜΑΘΘΑΙΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "matthew",
+"from": "12:17",
+"to": "12:37"
+}
+]
+},
+{
+"leaf": 330,
+"pdf_pages": [
+659,
+660
+],
+"front": "east",
+"folio": "ρλβʹ",
+"tab": "ΜΑΘΘΑΙΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "matthew",
+"from": "12:38",
+"to": "13:11"
+}
+]
+},
+{
+"leaf": 331,
+"pdf_pages": [
+661,
+662
+],
+"front": "east",
+"folio": "ρλγʹ",
+"tab": "ΜΑΘΘΑΙΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "matthew",
+"from": "13:11",
+"to": "13:30"
+}
+]
+},
+{
+"leaf": 332,
+"pdf_pages": [
+663,
+664
+],
+"front": "east",
+"folio": "ρλδʹ",
+"tab": "ΜΑΘΘΑΙΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "matthew",
+"from": "13:30",
+"to": "13:52"
+}
+]
+},
+{
+"leaf": 333,
+"pdf_pages": [
+665,
+666
+],
+"front": "east",
+"folio": "ρλεʹ",
+"tab": "ΜΑΘΘΑΙΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "matthew",
+"from": "13:52",
+"to": "14:19"
+}
+]
+},
+{
+"leaf": 334,
+"pdf_pages": [
+667,
+668
+],
+"front": "east",
+"folio": "ρλϛʹ",
+"tab": "ΜΑΘΘΑΙΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "matthew",
+"from": "14:19",
+"to": "15:9"
+}
+]
+},
+{
+"leaf": 335,
+"pdf_pages": [
+669,
+670
+],
+"front": "east",
+"folio": "ρλζʹ",
+"tab": "ΜΑΘΘΑΙΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "matthew",
+"from": "15:9",
+"to": "15:33"
+}
+]
+},
+{
+"leaf": 336,
+"pdf_pages": [
+671,
+672
+],
+"front": "east",
+"folio": "ρληʹ",
+"tab": "ΜΑΘΘΑΙΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "matthew",
+"from": "15:33",
+"to": "16:20"
+}
+]
+},
+{
+"leaf": 337,
+"pdf_pages": [
+673,
+674
+],
+"front": "east",
+"folio": "ρλθʹ",
+"tab": "ΜΑΘΘΑΙΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "matthew",
+"from": "16:20",
+"to": "17:13"
+}
+]
+},
+{
+"leaf": 338,
+"pdf_pages": [
+675,
+676
+],
+"front": "east",
+"folio": "ρμʹ",
+"tab": "ΜΑΘΘΑΙΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "matthew",
+"from": "17:14",
+"to": "18:8"
+}
+]
+},
+{
+"leaf": 339,
+"pdf_pages": [
+677,
+678
+],
+"front": "east",
+"folio": "ρμαʹ",
+"tab": "ΜΑΘΘΑΙΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "matthew",
+"from": "18:8",
+"to": "18:31"
+}
+]
+},
+{
+"leaf": 340,
+"pdf_pages": [
+679,
+680
+],
+"front": "east",
+"folio": "ρμβʹ",
+"tab": "ΜΑΘΘΑΙΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "matthew",
+"from": "18:31",
+"to": "19:21"
+}
+]
+},
+{
+"leaf": 341,
+"pdf_pages": [
+681,
+682
+],
+"front": "east",
+"folio": "ρμγʹ",
+"tab": "ΜΑΘΘΑΙΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "matthew",
+"from": "19:21",
+"to": "20:16"
+}
+]
+},
+{
+"leaf": 342,
+"pdf_pages": [
+683,
+684
+],
+"front": "east",
+"folio": "ρμδʹ",
+"tab": "ΜΑΘΘΑΙΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "matthew",
+"from": "20:17",
+"to": "21:5"
+}
+]
+},
+{
+"leaf": 343,
+"pdf_pages": [
+685,
+686
+],
+"front": "east",
+"folio": "ρμεʹ",
+"tab": "ΜΑΘΘΑΙΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "matthew",
+"from": "21:6",
+"to": "21:25"
+}
+]
+},
+{
+"leaf": 344,
+"pdf_pages": [
+687,
+688
+],
+"front": "east",
+"folio": "ρμϛʹ",
+"tab": "ΜΑΘΘΑΙΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "matthew",
+"from": "21:25",
+"to": "21:46"
+}
+]
+},
+{
+"leaf": 345,
+"pdf_pages": [
+689,
+690
+],
+"front": "east",
+"folio": "ρμζʹ",
+"tab": "ΜΑΘΘΑΙΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "matthew",
+"from": "21:46",
+"to": "22:26"
+}
+]
+},
+{
+"leaf": 346,
+"pdf_pages": [
+691,
+692
+],
+"front": "east",
+"folio": "ρμηʹ",
+"tab": "ΜΑΘΘΑΙΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "matthew",
+"from": "22:26",
+"to": "23:11"
+}
+]
+},
+{
+"leaf": 347,
+"pdf_pages": [
+693,
+694
+],
+"front": "east",
+"folio": "ρμθʹ",
+"tab": "ΜΑΘΘΑΙΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "matthew",
+"from": "23:11",
+"to": "23:35"
+}
+]
+},
+{
+"leaf": 348,
+"pdf_pages": [
+695,
+696
+],
+"front": "east",
+"folio": "ρνʹ",
+"tab": "ΜΑΘΘΑΙΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "matthew",
+"from": "23:35",
+"to": "24:24"
+}
+]
+},
+{
+"leaf": 349,
+"pdf_pages": [
+697,
+698
+],
+"front": "east",
+"folio": "ρναʹ",
+"tab": "ΜΑΘΘΑΙΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "matthew",
+"from": "24:24",
+"to": "24:50"
+}
+]
+},
+{
+"leaf": 350,
+"pdf_pages": [
+699,
+700
+],
+"front": "east",
+"folio": "ρνβʹ",
+"tab": "ΜΑΘΘΑΙΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "matthew",
+"from": "24:50",
+"to": "25:26"
+}
+]
+},
+{
+"leaf": 351,
+"pdf_pages": [
+701,
+702
+],
+"front": "east",
+"folio": "ρνγʹ",
+"tab": "ΜΑΘΘΑΙΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "matthew",
+"from": "25:26",
+"to": "26:6"
+}
+]
+},
+{
+"leaf": 352,
+"pdf_pages": [
+703,
+704
+],
+"front": "east",
+"folio": "ρνδʹ",
+"tab": "ΜΑΘΘΑΙΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "matthew",
+"from": "26:7",
+"to": "26:33"
+}
+]
+},
+{
+"leaf": 353,
+"pdf_pages": [
+705,
+706
+],
+"front": "east",
+"folio": "ρνεʹ",
+"tab": "ΜΑΘΘΑΙΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "matthew",
+"from": "26:34",
+"to": "26:56"
+}
+]
+},
+{
+"leaf": 354,
+"pdf_pages": [
+707,
+708
+],
+"front": "east",
+"folio": "ρνϛʹ",
+"tab": "ΜΑΘΘΑΙΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "matthew",
+"from": "26:57",
+"to": "27:8"
+}
+]
+},
+{
+"leaf": 355,
+"pdf_pages": [
+709,
+710
+],
+"front": "east",
+"folio": "ρνζʹ",
+"tab": "ΜΑΘΘΑΙΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "matthew",
+"from": "27:8",
+"to": "27:34"
+}
+]
+},
+{
+"leaf": 356,
+"pdf_pages": [
+711,
+712
+],
+"front": "east",
+"folio": "ρνηʹ",
+"tab": "ΜΑΘΘΑΙΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "matthew",
+"from": "27:34",
+"to": "27:62"
+}
+]
+},
+{
+"leaf": 357,
+"pdf_pages": [
+713,
+714
+],
+"front": "east",
+"folio": "ρνθʹ",
+"tab": "ΜΑΘΘΑΙΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "matthew",
+"from": "27:62",
+"to": "28:20"
+}
+]
+},
+{
+"leaf": 358,
+"pdf_pages": [
+715,
+716
+],
+"front": "east",
+"folio": "ρξʹ",
+"tab": "ΜΑΘΘΑΙΟΣ",
+"kind": "text",
+"spans": [
+{
+"book": "matthew",
+"from": "28:20",
+"to": "28:20"
+}
+]
+},
+{
+"leaf": 359,
+"pdf_pages": [
+717,
+718
+],
+"front": "east",
+"folio": "ρξαʹ",
+"tab": "ΙΩΑΝΗΣ",
+"kind": "text",
+"spans": [
+{
+"book": "john",
+"from": "1:1",
+"to": "1:28"
+}
+]
+},
+{
+"leaf": 360,
+"pdf_pages": [
+719,
+720
+],
+"front": "east",
+"folio": "ρξβʹ",
+"tab": "ΙΩΑΝΗΣ",
+"kind": "text",
+"spans": [
+{
+"book": "john",
+"from": "1:28",
+"to": "1:51"
+}
+]
+},
+{
+"leaf": 361,
+"pdf_pages": [
+721,
+722
+],
+"front": "east",
+"folio": "ρξγʹ",
+"tab": "ΙΩΑΝΗΣ",
+"kind": "text",
+"spans": [
+{
+"book": "john",
+"from": "2:1",
+"to": "3:1"
+}
+]
+},
+{
+"leaf": 362,
+"pdf_pages": [
+723,
+724
+],
+"front": "east",
+"folio": "ρξδʹ",
+"tab": "ΙΩΑΝΗΣ",
+"kind": "text",
+"spans": [
+{
+"book": "john",
+"from": "3:1",
+"to": "3:26"
+}
+]
+},
+{
+"leaf": 363,
+"pdf_pages": [
+725,
+726
+],
+"front": "east",
+"folio": "ρξεʹ",
+"tab": "ΙΩΑΝΗΣ",
+"kind": "text",
+"spans": [
+{
+"book": "john",
+"from": "3:26",
+"to": "4:17"
+}
+]
+},
+{
+"leaf": 364,
+"pdf_pages": [
+727,
+728
+],
+"front": "east",
+"folio": "ρξϛʹ",
+"tab": "ΙΩΑΝΗΣ",
+"kind": "text",
+"spans": [
+{
+"book": "john",
+"from": "4:17",
+"to": "4:44"
+}
+]
+},
+{
+"leaf": 365,
+"pdf_pages": [
+729,
+730
+],
+"front": "east",
+"folio": "ρξζʹ",
+"tab": "ΙΩΑΝΗΣ",
+"kind": "text",
+"spans": [
+{
+"book": "john",
+"from": "4:45",
+"to": "5:14"
+}
+]
+},
+{
+"leaf": 366,
+"pdf_pages": [
+731,
+732
+],
+"front": "east",
+"folio": "ρξηʹ",
+"tab": "ΙΩΑΝΗΣ",
+"kind": "text",
+"spans": [
+{
+"book": "john",
+"from": "5:14",
+"to": "5:38"
+}
+]
+},
+{
+"leaf": 367,
+"pdf_pages": [
+733,
+734
+],
+"front": "east",
+"folio": "ρξθʹ",
+"tab": "ΙΩΑΝΗΣ",
+"kind": "text",
+"spans": [
+{
+"book": "john",
+"from": "5:38",
+"to": "6:19"
+}
+]
+},
+{
+"leaf": 368,
+"pdf_pages": [
+735,
+736
+],
+"front": "east",
+"folio": "ροʹ",
+"tab": "ΙΩΑΝΗΣ",
+"kind": "text",
+"spans": [
+{
+"book": "john",
+"from": "6:19",
+"to": "6:43"
+}
+]
+},
+{
+"leaf": 369,
+"pdf_pages": [
+737,
+738
+],
+"front": "east",
+"folio": "ροαʹ",
+"tab": "ΙΩΑΝΗΣ",
+"kind": "text",
+"spans": [
+{
+"book": "john",
+"from": "6:43",
+"to": "6:71"
+}
+]
+},
+{
+"leaf": 370,
+"pdf_pages": [
+739,
+740
+],
+"front": "east",
+"folio": "ροβʹ",
+"tab": "ΙΩΑΝΗΣ",
+"kind": "text",
+"spans": [
+{
+"book": "john",
+"from": "6:71",
+"to": "7:28"
+}
+]
+},
+{
+"leaf": 371,
+"pdf_pages": [
+741,
+742
+],
+"front": "east",
+"folio": "ρογʹ",
+"tab": "ΙΩΑΝΗΣ",
+"kind": "text",
+"spans": [
+{
+"book": "john",
+"from": "7:28",
+"to": "8:2"
+}
+]
+},
+{
+"leaf": 372,
+"pdf_pages": [
+743,
+744
+],
+"front": "east",
+"folio": "ροδʹ",
+"tab": "ΙΩΑΝΗΣ",
+"kind": "text",
+"spans": [
+{
+"book": "john",
+"from": "8:2",
+"to": "8:25"
+}
+]
+},
+{
+"leaf": 373,
+"pdf_pages": [
+745,
+746
+],
+"front": "east",
+"folio": "ροεʹ",
+"tab": "ΙΩΑΝΗΣ",
+"kind": "text",
+"spans": [
+{
+"book": "john",
+"from": "8:25",
+"to": "8:51"
+}
+]
+},
+{
+"leaf": 374,
+"pdf_pages": [
+747,
+748
+],
+"front": "east",
+"folio": "ροϛʹ",
+"tab": "ΙΩΑΝΗΣ",
+"kind": "text",
+"spans": [
+{
+"book": "john",
+"from": "8:51",
+"to": "9:18"
+}
+]
+},
+{
+"leaf": 375,
+"pdf_pages": [
+749,
+750
+],
+"front": "east",
+"folio": "ροζʹ",
+"tab": "ΙΩΑΝΗΣ",
+"kind": "text",
+"spans": [
+{
+"book": "john",
+"from": "9:18",
+"to": "10:2"
+}
+]
+},
+{
+"leaf": 376,
+"pdf_pages": [
+751,
+752
+],
+"front": "east",
+"folio": "ροηʹ",
+"tab": "ΙΩΑΝΗΣ",
+"kind": "text",
+"spans": [
+{
+"book": "john",
+"from": "10:3",
+"to": "10:29"
+}
+]
+},
+{
+"leaf": 377,
+"pdf_pages": [
+753,
+754
+],
+"front": "east",
+"folio": "ροθʹ",
+"tab": "ΙΩΑΝΗΣ",
+"kind": "text",
+"spans": [
+{
+"book": "john",
+"from": "10:29",
+"to": "11:16"
+}
+]
+},
+{
+"leaf": 378,
+"pdf_pages": [
+755,
+756
+],
+"front": "east",
+"folio": "ρπʹ",
+"tab": "ΙΩΑΝΗΣ",
+"kind": "text",
+"spans": [
+{
+"book": "john",
+"from": "11:16",
+"to": "11:44"
+}
+]
+},
+{
+"leaf": 379,
+"pdf_pages": [
+757,
+758
+],
+"front": "east",
+"folio": "ρπαʹ",
+"tab": "ΙΩΑΝΗΣ",
+"kind": "text",
+"spans": [
+{
+"book": "john",
+"from": "11:44",
+"to": "12:11"
+}
+]
+},
+{
+"leaf": 380,
+"pdf_pages": [
+759,
+760
+],
+"front": "east",
+"folio": "ρπβʹ",
+"tab": "ΙΩΑΝΗΣ",
+"kind": "text",
+"spans": [
+{
+"book": "john",
+"from": "12:12",
+"to": "12:34"
+}
+]
+},
+{
+"leaf": 381,
+"pdf_pages": [
+761,
+762
+],
+"front": "east",
+"folio": "ρπγʹ",
+"tab": "ΙΩΑΝΗΣ",
+"kind": "text",
+"spans": [
+{
+"book": "john",
+"from": "12:34",
+"to": "13:8"
+}
+]
+},
+{
+"leaf": 382,
+"pdf_pages": [
+763,
+764
+],
+"front": "east",
+"folio": "ρπδʹ",
+"tab": "ΙΩΑΝΗΣ",
+"kind": "text",
+"spans": [
+{
+"book": "john",
+"from": "13:8",
+"to": "13:35"
+}
+]
+},
+{
+"leaf": 383,
+"pdf_pages": [
+765,
+766
+],
+"front": "east",
+"folio": "ρπεʹ",
+"tab": "ΙΩΑΝΗΣ",
+"kind": "text",
+"spans": [
+{
+"book": "john",
+"from": "13:35",
+"to": "14:23"
+}
+]
+},
+{
+"leaf": 384,
+"pdf_pages": [
+767,
+768
+],
+"front": "east",
+"folio": "ρπϛʹ",
+"tab": "ΙΩΑΝΗΣ",
+"kind": "text",
+"spans": [
+{
+"book": "john",
+"from": "14:23",
+"to": "15:18"
+}
+]
+},
+{
+"leaf": 385,
+"pdf_pages": [
+769,
+770
+],
+"front": "east",
+"folio": "ρπζʹ",
+"tab": "ΙΩΑΝΗΣ",
+"kind": "text",
+"spans": [
+{
+"book": "john",
+"from": "15:18",
+"to": "16:18"
+}
+]
+},
+{
+"leaf": 386,
+"pdf_pages": [
+771,
+772
+],
+"front": "east",
+"folio": "ρπηʹ",
+"tab": "ΙΩΑΝΗΣ",
+"kind": "text",
+"spans": [
+{
+"book": "john",
+"from": "16:18",
+"to": "17:9"
+}
+]
+},
+{
+"leaf": 387,
+"pdf_pages": [
+773,
+774
+],
+"front": "east",
+"folio": "ρπθʹ",
+"tab": "ΙΩΑΝΗΣ",
+"kind": "text",
+"spans": [
+{
+"book": "john",
+"from": "17:9",
+"to": "18:7"
+}
+]
+},
+{
+"leaf": 388,
+"pdf_pages": [
+775,
+776
+],
+"front": "east",
+"folio": "ρϟʹ",
+"tab": "ΙΩΑΝΗΣ",
+"kind": "text",
+"spans": [
+{
+"book": "john",
+"from": "18:8",
+"to": "18:30"
+}
+]
+},
+{
+"leaf": 389,
+"pdf_pages": [
+777,
+778
+],
+"front": "east",
+"folio": "ρϟαʹ",
+"tab": "ΙΩΑΝΗΣ",
+"kind": "text",
+"spans": [
+{
+"book": "john",
+"from": "18:31",
+"to": "19:12"
+}
+]
+},
+{
+"leaf": 390,
+"pdf_pages": [
+779,
+780
+],
+"front": "east",
+"folio": "ρϟβʹ",
+"tab": "ΙΩΑΝΗΣ",
+"kind": "text",
+"spans": [
+{
+"book": "john",
+"from": "19:12",
+"to": "19:32"
+}
+]
+},
+{
+"leaf": 391,
+"pdf_pages": [
+781,
+782
+],
+"front": "east",
+"folio": "ρϟγʹ",
+"tab": "ΙΩΑΝΗΣ",
+"kind": "text",
+"spans": [
+{
+"book": "john",
+"from": "19:32",
+"to": "20:15"
+}
+]
+},
+{
+"leaf": 392,
+"pdf_pages": [
+783,
+784
+],
+"front": "east",
+"folio": "ρϟδʹ",
+"tab": "ΙΩΑΝΗΣ",
+"kind": "text",
+"spans": [
+{
+"book": "john",
+"from": "20:15",
+"to": "21:3"
+}
+]
+},
+{
+"leaf": 393,
+"pdf_pages": [
+785,
+786
+],
+"front": "east",
+"folio": "ρϟεʹ",
+"tab": "ΙΩΑΝΗΣ",
+"kind": "text",
+"spans": [
+{
+"book": "john",
+"from": "21:3",
+"to": "21:24"
+}
+]
+},
+{
+"leaf": 394,
+"pdf_pages": [
+787,
+788
+],
+"front": "east",
+"folio": "ρϟϛʹ",
+"tab": "ΙΩΑΝΗΣ",
+"kind": "text",
+"spans": [
+{
+"book": "john",
+"from": "21:24",
+"to": "21:25"
+}
+]
+},
+{
+"leaf": 395,
+"pdf_pages": [
+789,
+790
+],
+"front": "east",
+"folio": null,
+"tab": null,
+"kind": "end",
+"spans": []
+},
+{
+"leaf": 396,
+"pdf_pages": [
+791,
+792
+],
+"front": "east",
+"folio": null,
+"tab": null,
+"kind": "end",
+"spans": []
+}
+],
+"reading_order": [
+"revelation",
+"thomas",
+"1corinthians",
+"2corinthians",
+"ephesians",
+"philippians",
+"colossians",
+"galatians",
+"1thessalonians",
+"2thessalonians",
+"romans",
+"1timothy",
+"2timothy",
+"titus",
+"philemon",
+"luke",
+"mark",
+"james",
+"1peter",
+"2peter",
+"1john",
+"2john",
+"3john",
+"hebrews",
+"jude",
+"philip",
+"matthew",
+"john"
+],
+"texts": {
+"revelation": {
+"title": "ΑΠΟΚΑΛΥΨΙΣ ΙΩΑΝΟΥ",
+"source": "Nestle 1904 (biblicalhumanities/Nestle1904 @713f28a, seated as alexanarch EA-CORPORA-01/04)",
+"words": 9832
+},
+"thomas": {
+"title": "ΚΑΤΑ ΘΩΜΑΝ",
+"source": "The Greek Thomas v1.0 (TACHYON), Alexanarch #1835, CC BY 4.0",
+"words": 4133
+},
+"1corinthians": {
+"title": "ΠΡΟΣ ΚΟΡΙΝΘΙΟΥΣ Α",
+"source": "Nestle 1904 (biblicalhumanities/Nestle1904 @713f28a, seated as alexanarch EA-CORPORA-01/04)",
+"words": 6820
+},
+"2corinthians": {
+"title": "ΠΡΟΣ ΚΟΡΙΝΘΙΟΥΣ Β",
+"source": "Nestle 1904 (biblicalhumanities/Nestle1904 @713f28a, seated as alexanarch EA-CORPORA-01/04)",
+"words": 4469
+},
+"ephesians": {
+"title": "ΠΡΟΣ ΕΦΕΣΙΟΥΣ",
+"source": "Nestle 1904 (biblicalhumanities/Nestle1904 @713f28a, seated as alexanarch EA-CORPORA-01/04)",
+"words": 2419
+},
+"philippians": {
+"title": "ΠΡΟΣ ΦΙΛΙΠΠΗΣΙΟΥΣ",
+"source": "Nestle 1904 (biblicalhumanities/Nestle1904 @713f28a, seated as alexanarch EA-CORPORA-01/04)",
+"words": 1630
+},
+"colossians": {
+"title": "ΠΡΟΣ ΚΟΛΟΣΣΑΕΙΣ",
+"source": "Nestle 1904 (biblicalhumanities/Nestle1904 @713f28a, seated as alexanarch EA-CORPORA-01/04)",
+"words": 1575
+},
+"galatians": {
+"title": "ΠΡΟΣ ΓΑΛΑΤΑΣ",
+"source": "Nestle 1904 (biblicalhumanities/Nestle1904 @713f28a, seated as alexanarch EA-CORPORA-01/04)",
+"words": 2228
+},
+"1thessalonians": {
+"title": "ΠΡΟΣ ΘΕΣΣΑΛΟΝΙΚΕΙΣ Α",
+"source": "Nestle 1904 (biblicalhumanities/Nestle1904 @713f28a, seated as alexanarch EA-CORPORA-01/04)",
+"words": 1473
+},
+"2thessalonians": {
+"title": "ΠΡΟΣ ΘΕΣΣΑΛΟΝΙΚΕΙΣ Β",
+"source": "Nestle 1904 (biblicalhumanities/Nestle1904 @713f28a, seated as alexanarch EA-CORPORA-01/04)",
+"words": 822
+},
+"romans": {
+"title": "ΠΡΟΣ ΡΩΜΑΙΟΥΣ",
+"source": "Nestle 1904 (biblicalhumanities/Nestle1904 @713f28a, seated as alexanarch EA-CORPORA-01/04)",
+"words": 7100
+},
+"1timothy": {
+"title": "ΠΡΟΣ ΤΙΜΟΘΕΟΝ Α",
+"source": "Nestle 1904 (biblicalhumanities/Nestle1904 @713f28a, seated as alexanarch EA-CORPORA-01/04)",
+"words": 1588
+},
+"2timothy": {
+"title": "ΠΡΟΣ ΤΙΜΟΘΕΟΝ Β",
+"source": "Nestle 1904 (biblicalhumanities/Nestle1904 @713f28a, seated as alexanarch EA-CORPORA-01/04)",
+"words": 1237
+},
+"titus": {
+"title": "ΠΡΟΣ ΤΙΤΟΝ",
+"source": "Nestle 1904 (biblicalhumanities/Nestle1904 @713f28a, seated as alexanarch EA-CORPORA-01/04)",
+"words": 658
+},
+"philemon": {
+"title": "ΠΡΟΣ ΦΙΛΗΜΟΝΑ",
+"source": "Nestle 1904 (biblicalhumanities/Nestle1904 @713f28a, seated as alexanarch EA-CORPORA-01/04)",
+"words": 335
+},
+"luke": {
+"title": "ΚΑΤΑ ΛΟΥΚΑΝ",
+"source": "Nestle 1904 (biblicalhumanities/Nestle1904 @713f28a, seated as alexanarch EA-CORPORA-01/04)",
+"words": 19456
+},
+"mark": {
+"title": "ΚΑΤΑ ΜΑΡΚΟΝ",
+"source": "Nestle 1904 (biblicalhumanities/Nestle1904 @713f28a, seated as alexanarch EA-CORPORA-01/04)",
+"words": 11277
+},
+"james": {
+"title": "ΙΑΚΩΒΟΥ ΕΠΙΣΤΟΛΗ",
+"source": "Nestle 1904 (biblicalhumanities/Nestle1904 @713f28a, seated as alexanarch EA-CORPORA-01/04)",
+"words": 1739
+},
+"1peter": {
+"title": "ΠΕΤΡΟΥ Α",
+"source": "Nestle 1904 (biblicalhumanities/Nestle1904 @713f28a, seated as alexanarch EA-CORPORA-01/04)",
+"words": 1676
+},
+"2peter": {
+"title": "ΠΕΤΡΟΥ Β",
+"source": "Nestle 1904 (biblicalhumanities/Nestle1904 @713f28a, seated as alexanarch EA-CORPORA-01/04)",
+"words": 1098
+},
+"1john": {
+"title": "ΙΩΑΝΟΥ Α",
+"source": "Nestle 1904 (biblicalhumanities/Nestle1904 @713f28a, seated as alexanarch EA-CORPORA-01/04)",
+"words": 2136
+},
+"2john": {
+"title": "ΙΩΑΝΟΥ Β",
+"source": "Nestle 1904 (biblicalhumanities/Nestle1904 @713f28a, seated as alexanarch EA-CORPORA-01/04)",
+"words": 245
+},
+"3john": {
+"title": "ΙΩΑΝΟΥ Γ",
+"source": "Nestle 1904 (biblicalhumanities/Nestle1904 @713f28a, seated as alexanarch EA-CORPORA-01/04)",
+"words": 219
+},
+"hebrews": {
+"title": "ΠΡΟΣ ΕΒΡΑΙΟΥΣ",
+"source": "Nestle 1904 (biblicalhumanities/Nestle1904 @713f28a, seated as alexanarch EA-CORPORA-01/04)",
+"words": 4955
+},
+"jude": {
+"title": "ΙΟΥΔΑ",
+"source": "Nestle 1904 (biblicalhumanities/Nestle1904 @713f28a, seated as alexanarch EA-CORPORA-01/04)",
+"words": 457
+},
+"philip": {
+"title": "ΦΙΛΙΠΠΟΥ",
+"source": "The Epistle of Philip v1.0 (TACHYON), Alexanarch #1844, CC BY 4.0",
+"words": 7489
+},
+"matthew": {
+"title": "ΚΑΤΑ ΜΑΘΘΑΙΟΝ",
+"source": "Nestle 1904 (biblicalhumanities/Nestle1904 @713f28a, seated as alexanarch EA-CORPORA-01/04)",
+"words": 18299
+},
+"john": {
+"title": "ΚΑΤΑ ΙΩΑΝΗΝ",
+"source": "Nestle 1904 (biblicalhumanities/Nestle1904 @713f28a, seated as alexanarch EA-CORPORA-01/04)",
+"words": 15643
+}
+}
+}

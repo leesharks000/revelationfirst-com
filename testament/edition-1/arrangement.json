@@ -3,38 +3,203 @@
   "title": "TESTAMENT",
   "language": "grc",
   "note": "One turning of the wheel. The arrangement drawn in The Unfinished Original v1.4 (#1842) and its remediation note of 2026-12-13: Gospels at the corners of the fore-edge, Luke above Mark on the west, Matthew above John on the east; Colossae and Hebrews the two shafts; Philip sixth in the east; the seventh ruled and blank, its name unprinted. Change this file to make another edition.",
-  "page": {"trim_in": [6, 9], "bleed_in": 0.125, "inner_in": 0.75, "outer_in": 0.6, "top_in": 0.7, "bottom_in": 0.75},
-  "type": {"font": "Cardo", "size": 10.5, "leading": 13.6, "inset_size": 7.6, "inset_leading": 9.6},
-  "numbers": {"chapters": true, "verses": true, "logia": true},
+  "page": {
+    "trim_in": [
+      6,
+      9
+    ],
+    "bleed_in": 0.125,
+    "inner_in": 0.75,
+    "outer_in": 0.6,
+    "top_in": 0.7,
+    "bottom_in": 0.75
+  },
+  "type": {
+    "font": "Cardo",
+    "size": 10.5,
+    "leading": 13.6,
+    "inset_size": 7.6,
+    "inset_leading": 9.6
+  },
+  "numbers": {
+    "chapters": true,
+    "verses": true,
+    "logia": true
+  },
   "middle": {
     "book": "revelation",
     "middle_title": "ΑΠΟΚΑΛΥΨΙΣ",
-    "inset": {"book": "thomas", "title": "ΚΑΤΑ ΘΩΜΑΝ", "aspect": 1.5, "side": "inner", "mirror_on_plain_face": true, "end_together": true}
+    "inset": {
+      "book": "thomas",
+      "title": "ΚΑΤΑ ΘΩΜΑΝ",
+      "aspect": 1.5,
+      "side": "inner",
+      "mirror_on_plain_face": true,
+      "end_together": true
+    }
   },
   "fronts": {
     "west": [
-      {"tab": "ΚΟΡΙΝΘΟΣ", "pos": 1, "books": ["1corinthians", "2corinthians"]},
-      {"tab": "ΕΦΕΣΟΣ", "pos": 2, "books": ["ephesians"]},
-      {"tab": "ΦΙΛΙΠΠΟΙ", "pos": 3, "books": ["philippians"]},
-      {"tab": "ΚΟΛΟΣΣΑΙ", "pos": 4, "shaft": true, "books": ["colossians"]},
-      {"tab": "ΓΑΛΑΤΙΑ", "pos": 5, "books": ["galatians"]},
-      {"tab": "ΘΕΣΣΑΛΟΝΙΚΗ", "pos": 6, "books": ["1thessalonians", "2thessalonians"]},
-      {"tab": "ΡΩΜΗ", "pos": 7, "books": ["romans"]},
-      {"tab": null, "pos": null, "books": ["1timothy", "2timothy", "titus", "philemon"], "note": "the letters to persons: an ancillary western gathering, untabbed, outside the seven (schema VII); its binding position is not fixed in the source"},
-      {"tab": "ΛΟΥΚΑΣ", "pos": "top", "books": ["luke"]},
-      {"tab": "ΜΑΡΚΟΣ", "pos": "bottom", "books": ["mark"]}
+      {
+        "tab": "ΚΟΡΙΝΘΟΣ",
+        "pos": 1,
+        "books": [
+          "1corinthians",
+          "2corinthians"
+        ]
+      },
+      {
+        "tab": "ΕΦΕΣΟΣ",
+        "pos": 2,
+        "books": [
+          "ephesians"
+        ]
+      },
+      {
+        "tab": "ΦΙΛΙΠΠΟΙ",
+        "pos": 3,
+        "books": [
+          "philippians"
+        ]
+      },
+      {
+        "tab": "ΚΟΛΟΣΣΑΙ",
+        "pos": 4,
+        "shaft": true,
+        "books": [
+          "colossians"
+        ]
+      },
+      {
+        "tab": "ΓΑΛΑΤΙΑ",
+        "pos": 5,
+        "books": [
+          "galatians"
+        ]
+      },
+      {
+        "tab": "ΘΕΣΣΑΛΟΝΙΚΗ",
+        "pos": 6,
+        "books": [
+          "1thessalonians",
+          "2thessalonians"
+        ]
+      },
+      {
+        "tab": "ΡΩΜΗ",
+        "pos": 7,
+        "books": [
+          "romans"
+        ]
+      },
+      {
+        "tab": null,
+        "pos": null,
+        "books": [
+          "1timothy",
+          "2timothy",
+          "titus",
+          "philemon"
+        ],
+        "note": "the letters to persons: an ancillary western gathering, untabbed, outside the seven (schema VII); its binding position is not fixed in the source"
+      },
+      {
+        "tab": "ΛΟΥΚΑΣ",
+        "pos": "top",
+        "books": [
+          "luke"
+        ]
+      },
+      {
+        "tab": "ΜΑΡΚΟΣ",
+        "pos": "bottom",
+        "books": [
+          "mark"
+        ]
+      }
     ],
     "east": [
-      {"tab": "ΙΑΚΩΒΟΣ", "pos": 1, "books": ["james"]},
-      {"tab": "ΠΕΤΡΟΣ", "pos": 2, "books": ["1peter", "2peter"]},
-      {"tab": "ΙΩΑΝΗΣ", "pos": 3, "books": ["1john", "2john", "3john"]},
-      {"tab": "ΠΡΟΣ ΕΒΡΑΙΟΥΣ", "pos": 4, "shaft": true, "books": ["hebrews"]},
-      {"tab": "ΙΟΥΔΑΣ", "pos": 5, "books": ["jude"]},
-      {"tab": "ΦΙΛΙΠΠΟΣ", "pos": 6, "books": ["philip"], "note": "reconstructed (#1844); its brackets kept"},
-      {"tab": "", "pos": 7, "blank": {"leaves": 12}, "note": "ruled and blank, the name unprinted: for the reader"},
-      {"tab": "ΜΑΘΘΑΙΟΣ", "pos": "top", "books": ["matthew"]},
-      {"tab": "ΙΩΑΝΗΣ", "pos": "bottom", "books": ["john"]}
+      {
+        "tab": "ΙΑΚΩΒΟΣ",
+        "pos": 1,
+        "books": [
+          "james"
+        ]
+      },
+      {
+        "tab": "ΠΕΤΡΟΣ",
+        "pos": 2,
+        "books": [
+          "1peter",
+          "2peter"
+        ]
+      },
+      {
+        "tab": "ΙΩΑΝΗΣ",
+        "pos": 3,
+        "books": [
+          "1john",
+          "2john",
+          "3john"
+        ]
+      },
+      {
+        "tab": "ΠΡΟΣ ΕΒΡΑΙΟΥΣ",
+        "pos": 4,
+        "shaft": true,
+        "books": [
+          "hebrews"
+        ]
+      },
+      {
+        "tab": "ΙΟΥΔΑΣ",
+        "pos": 5,
+        "books": [
+          "jude"
+        ]
+      },
+      {
+        "tab": "ΦΙΛΙΠΠΟΣ",
+        "pos": 6,
+        "books": [
+          "philip"
+        ],
+        "note": "reconstructed (#1844); its brackets kept"
+      },
+      {
+        "tab": "",
+        "pos": 7,
+        "blank": {
+          "leaves": 12,
+          "balance": true
+        },
+        "note": "ruled and blank, the name unprinted: for the reader. Its leaves are added to until the two halves of the book are equal, so that the book opens at its middle on Revelation"
+      },
+      {
+        "tab": "ΜΑΘΘΑΙΟΣ",
+        "pos": "top",
+        "books": [
+          "matthew"
+        ]
+      },
+      {
+        "tab": "ΙΩΑΝΗΣ",
+        "pos": "bottom",
+        "books": [
+          "john"
+        ]
+      }
     ]
   },
-  "ends": {"west": ["title"], "east": ["colophon", "title"]}
+  "ends": {
+    "west": [
+      "title"
+    ],
+    "east": [
+      "colophon",
+      "title"
+    ]
+  },
+  "designation": "EA-TESTAMENT-01",
+  "license": "All rights reserved (© 2026 Lee Sharks) in the edition; components as stated in the colophon"
 }

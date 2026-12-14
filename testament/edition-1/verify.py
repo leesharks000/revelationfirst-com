@@ -6,7 +6,7 @@ mods = {k: json.load(open(f'modules/{k}.json')) for k in
         [b for side in A['fronts'].values() for g in side for b in g.get('books', [])] + ['revelation', 'thomas']}
 def words_in(ops, acc):
     for op in ops:
-        if op[0] == 't': acc.append(op[5])
+        if op[0] == 'w': acc.append(op[1])
         elif op[0] == 'mirror': words_in(op[2], acc)
         elif op[0] == 'group': words_in(op[1], acc)
 def expected(m):
