@@ -7,7 +7,8 @@ The Greek Thomas page renders the deposited text only; its combined lexicon is w
     python3 scripts/make_standalone_pages.py unfinished <text .md>
     python3 scripts/make_standalone_pages.py greekthomas <text .md>
     python3 scripts/make_standalone_pages.py philip <text .md>   (The Epistle of Philip v1.0, #1844; 2026-12-12 04:24, "and to revfirst as well")
-    python3 scripts/make_standalone_pages.py iftrue <text .md>   (If Revelation First Is True v1.0, #1847; 2026-12-13 13:25, "8. yes, revfirst")"""
+    python3 scripts/make_standalone_pages.py iftrue <text .md>   (If Revelation First Is True v1.0, #1847; 2026-12-13 13:25, "8. yes, revfirst")
+    python3 scripts/make_standalone_pages.py bothways <text .md> (Both Ways v1.0, #1851; 2026-12-14 16:44, "deposit and send to revfirst")"""
 import html, json, pathlib, re, sys
 import markdown
 R = pathlib.Path(__file__).resolve().parents[1]
@@ -71,6 +72,20 @@ P = {
          '<a href="/the-new-testament-is-not-a-christian-book/">The New Testament Is Not a Christian Book</a>. Its other genre is the <a href="https://www.maryleelabor.org/phasex/erratum">Erratum to the Phase X Program</a> (#1846), and its present case is a '
          '<a href="https://www.alexanarch.org/captures/marxist-apparatus-bibles-revelation-chatgpt-20261213/">seated machine reading</a>.'),
    nav=[("/the-unfinished-original/", "The Unfinished Original"), ("/the-new-testament-is-not-a-christian-book/", "Not a Christian Book"), ("/originals/", "The originals")]),
+ "bothways": dict(
+   path="both-ways", name="BOTH-WAYS-v1.0.md", num=1851, axn="AXN:0E2A.PHILOLOGICAL.🔮⛩️⏹️📌🛸🃏", ver="v1.0",
+   code="EA-REVFIRST-FRANKFURTER-01", date="2026-12-14", date_human="14 December 2026",
+   title="Both Ways: Frankfurter's Seven Letters and the Direction It Assumes",
+   byline="Lee Sharks · Grammata: Journal of Operative Philology",
+   authors=[{"@type": "Person", "name": "Lee Sharks", "identifier": "https://orcid.org/0009-0000-1599-0703"}],
+   typ="ScholarlyArticle",
+   desc=("A response to David Frankfurter, 'The Fiction of the Seven Letters in the Apocalypse' (HTR 117.1, 2024). It grants the relations he finds between Revelation and Paul and shows each direction supplied from outside them: "
+         "Revelation cites Galatians yet need not have read Paul; Revelation shapes the order of the sevenfold collections but is not asked about the seven addresses; the date comes from a sentence that names a man. "
+         "Revelation is the one book that is letter, sayings and narrative at once; on Revelation last its author must have held the other books and reworked them while producing a Jesus they cannot derive. The arrow runs from Revelation."),
+   note=('Deposited as <a href="https://www.alexanarch.org/s/records/1851/">#1851</a> in Grammata. It answers <a href="https://doi.org/10.1017/S001781602300038X">Frankfurter, HTR 117.1 (2024)</a>, seated with every version of the working file in '
+         '<a href="/unfolding/notebook/work/custody/frankfurter/">the custody notebook</a>. Its counts come from <a href="/relations/">the Open Relations Instrument</a>. '
+         'The case it extends: <a href="/does-the-way-we-read-the-epistles-make-sense/">Does the Way We Read the Epistles Make Sense?</a>, <a href="/unfolding/paul/">Erasing the Reader</a>, <a href="/unfolding/irenaeus/">He Was Seen</a>.'),
+   nav=[("/does-the-way-we-read-the-epistles-make-sense/", "The Epistles"), ("/relations/", "Open Relations Instrument"), ("/library/", "Library")]),
 }[which]
 out = R / P["path"]; out.mkdir(exist_ok=True)
 t = src.read_text(encoding="utf-8")
