@@ -1,0 +1,51 @@
+{
+  "west": {
+    "expected_words_own_books": 82832
+  },
+  "east": {
+    "expected_words_own_books": 89756
+  },
+  "words": {
+    "expected": 182371,
+    "drawn": 182371,
+    "missing": 0,
+    "extra": 0
+  },
+  "revelation": {
+    "same_setting_at_both_covers": true,
+    "pages_per_cover": 22
+  },
+  "pair": {
+    "leaves": 54,
+    "on_reader_leaves": 17,
+    "beyond_the_middle": 37,
+    "pdf_pages": [
+      347,
+      454
+    ]
+  },
+  "above": {
+    "HEBREWS": {
+      "letters": [
+        "1timothy",
+        "2timothy"
+      ],
+      "host_pages": 20,
+      "letter_pages": 19
+    },
+    "CORINTH": {
+      "letters": [
+        "titus"
+      ],
+      "host_pages": 36,
+      "letter_pages": 12
+    },
+    "COLOSSAE": {
+      "letters": [
+        "philemon"
+      ],
+      "host_pages": 7,
+      "letter_pages": 7
+    }
+  }
+}

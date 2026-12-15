@@ -1,0 +1,258 @@
+{
+  "edition": "IV",
+  "title": "TESTAMENT",
+  "language": "en",
+  "identifiers": [
+    "Edition IV · English",
+    "EA-TESTAMENT-04",
+    "Proof · not deposited"
+  ],
+  "note": "Revelation at both covers, read whole from either cover inward. From the west cover: Revelation; Matthew; John; the eastern letters in the order of their western pairs, James, Peter, John, Hebrews at the shaft with 1–2 Timothy above, Jude, Philip; the reader's leaves in the seventh position, Thomas and Antioch facing in the middle. Mirrored around the centre by Colossae, with Philemon above; then outward through the western letters in the order of their eastern pairs, Philippi, Ephesus, Corinth at the shaft with Titus above, Rome, Thessalonica, Galatia; Mark; Luke; Revelation at the east cover. Proof; not deposited.",
+  "page": {
+    "trim_in": [
+      6,
+      9
+    ],
+    "bleed_in": 0.125,
+    "inner_in": 0.75,
+    "outer_in": 0.6,
+    "top_in": 0.7,
+    "bottom_in": 0.75
+  },
+  "type": {
+    "font": "Cardo",
+    "size": 10.5,
+    "leading": 13.6,
+    "inset_size": 7.2,
+    "inset_leading": 9.0
+  },
+  "numbers": {
+    "chapters": true,
+    "verses": true,
+    "logia": true
+  },
+  "fronts": {
+    "west": [
+      {
+        "tab": null,
+        "pos": null,
+        "books": [
+          "revelation"
+        ],
+        "note": "the bookend: the same setting as at the east cover"
+      },
+      {
+        "tab": "MATTHEW",
+        "pos": "bottom",
+        "books": [
+          "matthew"
+        ]
+      },
+      {
+        "tab": "JOHN",
+        "pos": "top",
+        "books": [
+          "john"
+        ]
+      },
+      {
+        "tab": "JAMES",
+        "pos": 1,
+        "books": [
+          "james"
+        ]
+      },
+      {
+        "tab": "PETER",
+        "pos": 2,
+        "books": [
+          "1peter",
+          "2peter"
+        ]
+      },
+      {
+        "tab": "JOHN",
+        "pos": 3,
+        "books": [
+          "1john",
+          "2john",
+          "3john"
+        ]
+      },
+      {
+        "tab": "HEBREWS",
+        "pos": 4,
+        "shaft": true,
+        "books": [
+          "hebrews"
+        ],
+        "above": {
+          "books": [
+            "1timothy",
+            "2timothy"
+          ],
+          "aspect": 1.3,
+          "width_search_in": [
+            1.8,
+            3.2
+          ],
+          "width_nominal_in": 2.6,
+          "mirror": false,
+          "note": "ends where Hebrews ends"
+        }
+      },
+      {
+        "tab": "JUDE",
+        "pos": 5,
+        "books": [
+          "jude"
+        ]
+      },
+      {
+        "tab": "PHILIP",
+        "pos": 6,
+        "books": [
+          "philip"
+        ],
+        "note": "reconstructed (#1844), in the voice of Antioch (its Part 5); brackets kept"
+      },
+      {
+        "tab": "READER",
+        "pos": 7,
+        "epigraph": {
+          "text": "Blessed is the one who adds and removes the words of the book, and causes it to make new ones.",
+          "source_title": "The Completion of Jack Feist",
+          "reference": "18:7",
+          "source_record": "https://www.alexanarch.org/s/records/1817/",
+          "license": "CC BY 4.0"
+        },
+        "reader": {
+          "books": [
+            "thomas",
+            "antioch"
+          ],
+          "titles": [
+            "THOMAS",
+            "ANTIOCH"
+          ],
+          "aspect": 1.3,
+          "mirror_first_on_plain_face": true,
+          "width_in": 2.52
+        },
+        "note": "The reader's open leaves in the seventh position. Thomas and Antioch face one another in a box at the spine, beside the ruled lines, and run on over the middle onto the inner pages of the other half; ruled leaves balance the halves."
+      }
+    ],
+    "east": [
+      {
+        "tab": null,
+        "pos": null,
+        "books": [
+          "revelation"
+        ],
+        "note": "the bookend: the same setting as at the west cover"
+      },
+      {
+        "tab": "LUKE",
+        "pos": "bottom",
+        "books": [
+          "luke"
+        ]
+      },
+      {
+        "tab": "MARK",
+        "pos": "top",
+        "books": [
+          "mark"
+        ]
+      },
+      {
+        "tab": "GALATIA",
+        "pos": 1,
+        "books": [
+          "galatians"
+        ]
+      },
+      {
+        "tab": "THESSALONICA",
+        "pos": 2,
+        "books": [
+          "1thessalonians",
+          "2thessalonians"
+        ]
+      },
+      {
+        "tab": "ROME",
+        "pos": 3,
+        "books": [
+          "romans"
+        ]
+      },
+      {
+        "tab": "CORINTH",
+        "pos": 4,
+        "shaft": true,
+        "books": [
+          "1corinthians",
+          "2corinthians"
+        ],
+        "above": {
+          "books": [
+            "titus"
+          ],
+          "aspect": 1.3,
+          "width_search_in": [
+            1.8,
+            4.2
+          ],
+          "width_nominal_in": 2.6,
+          "mirror": false
+        }
+      },
+      {
+        "tab": "EPHESUS",
+        "pos": 5,
+        "books": [
+          "ephesians"
+        ]
+      },
+      {
+        "tab": "PHILIPPI",
+        "pos": 6,
+        "books": [
+          "philippians"
+        ]
+      },
+      {
+        "tab": "COLOSSAE",
+        "pos": 7,
+        "books": [
+          "colossians"
+        ],
+        "above": {
+          "books": [
+            "philemon"
+          ],
+          "aspect": 1.3,
+          "width_search_in": [
+            1.8,
+            4.2
+          ],
+          "width_nominal_in": 2.6,
+          "mirror": false
+        },
+        "note": "at the middle, facing the reader's leaves"
+      }
+    ]
+  },
+  "ends": {
+    "west": [
+      "title"
+    ],
+    "east": [
+      "title",
+      "colophon"
+    ]
+  },
+  "designation": "EA-TESTAMENT-04",
+  "license": "All rights reserved (© 2026 Lee Sharks) in the edition; components as stated in the colophon"
+}
