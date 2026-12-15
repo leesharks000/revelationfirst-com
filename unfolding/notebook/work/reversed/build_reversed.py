@@ -70,6 +70,11 @@ for u in range(len(cut) - 1):
     units.append({"source": labels, "source_label": labels[0] if len(labels) == 1 else f"{labels[0]}–{labels[-1]}",
                   "kind": kind, "words": len(words), "text": " ".join(words)})
 
+EN = {}
+for line in (HERE / "en.tsv").read_text(encoding="utf-8").splitlines():
+    k, v = line.split("\t", 1); assert k not in EN, k; EN[k] = v
+for u in units: u["en"] = EN[u["source_label"]]
+assert len(EN) == len(units)
 edition = list(reversed(units))
 for n, u in enumerate(edition, 1): u["n"] = n
 
@@ -98,15 +103,16 @@ stats = {"source_verses": len(verses), "source_words": len(src_words), "units": 
          "source_sha256": hashlib.sha256(SRC.read_bytes()).hexdigest()}
 data = {"title": "Revelation, read backwards", "designation": "EA-REVFIRST-REVERSED-01", "status": "working edition, not deposited",
         "source": "Nestle 1904 (Rev), as seated in the Alexanarch corpora (gnt-nestle1904)",
+        "english": "Facing English in the voice of Jack Feist, of the Gospel of Antioch: plain, present, spoken; one English unit for each Greek unit, translating that unit and no more. Set by TACHYON (Claude, Anthropic) at the direction of Lee Sharks.",
         "rule": "Every word of the source appears once and only once; nothing is added and nothing taken away. The book is divided into units, each a contiguous span keeping its words in the source's order, and the units run in reverse. A unit is the smallest span that can stand where reversal puts it: a narrated act, a seeing, a description, or a speech with the words that introduce it. Speeches, hymns and the seven letters are not reversed inside; the letters are reversed against each other.",
         "stats": stats, "edition": edition, "compare": compare}
 (OUT / "reversed.json").write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
-md = ["# Revelation, read backwards", "", "*EA-REVFIRST-REVERSED-01 · working edition, not deposited · Nestle 1904 · 15 December 2026*", "",
-      data["rule"], "", f"{stats['source_words']} words, {stats['source_verses']} verses, {stats['units']} units: "
+md = ["# Revelation, read backwards", "", "*EA-REVFIRST-REVERSED-01 · working edition, not deposited · Nestle 1904, with facing English · 15 December 2026*", "",
+      data["rule"], "", data["english"], "", f"{stats['source_words']} words, {stats['source_verses']} verses, {stats['units']} units: "
       f"{stats['whole_verses']} whole verses, {stats['parts_of_verses']} parts of verses, {stats['joined_units']} spans of joined verses. "
       f"{stats['verses_divided']} verses are divided.", "", "## The text", ""]
-for u in edition: md.append(f"{u['n']}. ⟨{u['source_label']}⟩ {u['text']}")
+for u in edition: md += [f"{u['n']}. ⟨{u['source_label']}⟩ {u['text']}", "", f"    {u['en']}", ""]
 md += ["", "## By the source verse", "", "| Verse | Its parts in the edition |", "| --- | --- |"]
 for c in compare:
     md.append(f"| {c['ref']} | " + "; ".join(f"{p['part']} → {p['n']}" for p in c["parts"]) + " |")
@@ -120,8 +126,9 @@ body = []
 body.append('<p><a href="/library/">Library</a> · Revelation, read backwards · EA-REVFIRST-REVERSED-01</p>')
 body.append('<h1>Revelation, read backwards</h1>')
 body.append('<p><strong>EA-REVFIRST-REVERSED-01 · working edition, not deposited · 15 December 2026</strong><br>'
-            'Recomposed by Lee Sharks, set by TACHYON (Claude, Anthropic), from Nestle 1904.</p>')
+            'Recomposed by Lee Sharks from Nestle 1904, with facing English in the voice of Jack Feist. Set by TACHYON (Claude, Anthropic).</p>')
 body.append(f'<p>{E(data["rule"])}</p>')
+body.append(f'<p>{E(data["english"])}</p>')
 body.append(f'<p>It begins with the book\'s last words and ends with its first: Ἀποκάλυψις Ἰησοῦ Χριστοῦ. '
             f'{stats["source_words"]} words in {stats["source_verses"]} verses become {stats["units"]} units: '
             f'{stats["whole_verses"]} whole verses, {stats["parts_of_verses"]} parts of verses, and {stats["joined_units"]} spans of joined verses. '
@@ -132,7 +139,7 @@ body.append('<p class="nav"><a href="#text">The text</a> · <a href="#compare">B
 body.append('<h2 id="text">The text</h2><ol class="rev">')
 for u in edition:
     refs = " ".join(f'<a href="#{vid(re.sub(r"[a-j]$", "", s))}">{E(s)}</a>' for s in u["source"])
-    body.append(f'<li id="u-{u["n"]}" value="{u["n"]}"><span class="src">{refs}</span> <span lang="grc">{E(u["text"])}</span></li>')
+    body.append(f'<li id="u-{u["n"]}" value="{u["n"]}"><span class="src">{refs}</span><div class="face"><p lang="grc">{E(u["text"])}</p><p lang="en">{E(u["en"])}</p></div></li>')
 body.append('</ol>')
 body.append('<h2 id="compare">By the source verse</h2><p>Each verse of Nestle 1904 in its own order, with the places its parts now stand. '
             'A verse in one unit stands whole; a divided verse shows each part (a, b, c…) and where it went; a verse joined to its neighbours stands with them.</p>')
@@ -145,9 +152,9 @@ body.append('<p class="rf-rights">The recomposition: © 2026 Lee Sharks, CC BY 4
 page = ('<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">\n'
         '<title>Revelation, read backwards | Revelation First</title>\n'
         '<link rel="canonical" href="https://www.revelationfirst.com/revelation-read-backwards/">\n'
-        '<meta name="description" content="Revelation recomposed to read backwards, from its last words to its first, in the Greek of Nestle 1904: no word added or taken away, every unit traceable to its verse.">\n'
+        '<meta name="description" content="Revelation recomposed to read backwards, from its last words to its first, in the Greek of Nestle 1904 with facing English in the voice of Jack Feist: no word added or taken away, every unit traceable to its verse.">\n'
         '<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="stylesheet" href="/assets/type.css"><link rel="stylesheet" href="/assets/reading-surface.css">\n'
-        '<style>ol.rev{padding-left:3.2em}ol.rev li{margin:.55em 0;line-height:1.55}.src{font-size:.78em;opacity:.7;margin-right:.4em}.src a{text-decoration:none}'
+        '<style>ol.rev{padding-left:3.2em}ol.rev li{margin:.9em 0;line-height:1.55}.face{display:grid;grid-template-columns:1fr 1fr;gap:1.4em}.face p{margin:.2em 0}@media(max-width:700px){.face{grid-template-columns:1fr;gap:.2em}}.src{font-size:.78em;opacity:.7;margin-right:.4em}.src a{text-decoration:none}'
         '[lang=grc]{font-family:"Gentium Plus","Cardo","Times New Roman",serif}table.cmp{border-collapse:collapse;width:100%;font-size:.92em}'
         'table.cmp td,table.cmp th{vertical-align:top;text-align:left;padding:.45rem;border-bottom:1px solid #ccc}table.cmp td:first-child{white-space:nowrap}'
         'table.cmp td:last-child{white-space:nowrap}.nav a{margin-right:.2em}:target{background:#fff3b0}</style>\n'
