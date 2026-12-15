@@ -1,7 +1,7 @@
 {
   "title": "Testament",
   "edition": "III",
-  "status": "working proof; not deposited",
+  "status": "deposited as Alexanarch #1852 (EA-TESTAMENT-03, AXN:0E2C.TESTAMENT)",
   "arrangement": {
     "edition": "III",
     "title": "TESTAMENT",
@@ -9,9 +9,9 @@
     "identifiers": [
       "Edition III · English",
       "EA-TESTAMENT-03",
-      "Working proof"
+      "Alexanarch #1852 · AXN:0E2C.TESTAMENT"
     ],
-    "note": "Revelation, Thomas and Antioch retain Edition II's central setting. From the midst westward: Mark; the seven place groups in 3-1-3, Corinth at the shaft; the untabbed personal letters; Luke at the far west. Eastward: John; James, Peter, John; Hebrews at the shaft; Jude, Philip, the reader's leaves in seventh position; Matthew at the far east. The reader's leaves open with Completion 18:7. This working proof is not deposited.",
+    "note": "Revelation, Thomas and Antioch retain Edition II's central setting. From the midst westward: Mark; the seven place groups in 3-1-3, Corinth at the shaft; the untabbed personal letters; Luke at the far west. Eastward: John; James, Peter, John; Hebrews at the shaft; Jude, Philip, the reader's leaves in seventh position; Matthew at the far east. The reader's leaves open with Completion 18:7. 1 John 4:2–3 and 2 John 7 are set from the Greek (the colophon gives the argument). Deposited as Alexanarch #1852.",
     "page": {
       "trim_in": [
         6,
@@ -8566,12 +8566,12 @@
   ],
   "module_sha256": {
     "1corinthians": "957ae76d5d8bea16fa290c0bd74da96abf5c4655a917a48e83ca3fc83dcdffe5",
-    "1john": "1c731f815a0ad19d2c11bdc71149073bda267952e44b2039ec03f671b46d0ced",
+    "1john": "bc6778659883e520d57b36b6255bf7a4e796f0db2ad8b310b23351539fdd958b",
     "1peter": "683c6f275f44f7b799f1996f79677c738fbcc8d4c2baa1df60d7d2e207d913ff",
     "1thessalonians": "d68322d1146d9d135a30f01d7d812e8def2f047157be57848c09703323359049",
     "1timothy": "bcfcb5c3bfd9cf0739bbe7942fe7111ca130742d107f00c5577be335f6cb360a",
     "2corinthians": "dc6bce49315a9670ef4b6c0b95eba688f1dcefc0cfb60f28e32d2097ef88ca8a",
-    "2john": "a3684dd60a85d02f786b992c482aa44a7ac821b211b68da0b88fb710ab5ba72c",
+    "2john": "d35c02bf0b5670d7aefcfd9b0f8f02ab4624cdadacbf447c9062c1ded90d9f82",
     "2peter": "f4ecdfebdcef71c827ce594d122011de3a60037cb522f3e0906c9e2eadd4645f",
     "2thessalonians": "50c0a31f160220196da08f4e6b22896654e04a76dfc2edff8785d2250f2f14bb",
     "2timothy": "b64a6118b0946059ac3a76e8c7738b1cd8cfdab7998bd76680ac1ac84a744cb6",

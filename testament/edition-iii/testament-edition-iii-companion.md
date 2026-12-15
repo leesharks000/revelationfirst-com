@@ -1,6 +1,6 @@
 # Testament
 
-Edition III · English · Working proof
+Edition III · English · EA-TESTAMENT-03 · Alexanarch #1852 · AXN:0E2C.TESTAMENT
 
 Arranged by Lee Sharks. Title: Testament, without subtitle.
 
@@ -32,13 +32,31 @@ Every physical leaf carries a page plain and in mirror. The west sequence is rev
 
 The personal letters remain outside the western seven, before Luke, preserving their existing inclusion. The Epistle to the Human Diaspora is absent. Acts remains outside the volume.
 
+## Translation
+
+The received books are the New Heart English Bible, except three verses set from the Greek: 1 John 4:2–3 and 2 John 7 (Lee Sharks, 15 December 2026).
+
+> By this you know the Spirit of God: every spirit that word-conforms to Jesus Christ come in [your] flesh is of God, and every spirit that does not word-conform to Jesus is not of God. (1 John 4:2–3)
+
+> For many deceivers have gone out into the world, those who do not word-conform to Jesus Christ coming in [your] flesh. (2 John 7)
+
+The Greek (Nestle 1904, as Edition I prints it) is πᾶν πνεῦμα ὃ ὁμολογεῖ Ἰησοῦν Χριστὸν ἐν σαρκὶ ἐληλυθότα (1 John 4:2) and οἱ μὴ ὁμολογοῦντες Ἰησοῦν Χριστὸν ἐρχόμενον ἐν σαρκί (2 John 7). The NHEB reads “every spirit who confesses that Jesus Christ has come in the flesh” and “those who do not confess that Jesus Christ came in the flesh”.
+
+- No “that.” There is no ὅτι in 4:2; the letter writes ὅτι when it confesses a proposition (4:15: ὃς ἐὰν ὁμολογήσῃ ὅτι Ἰησοῦς ἐστιν ὁ Υἱὸς τοῦ Θεοῦ). The object of 4:2 is a person in a state, not a statement about the past.
+- No article. ἐν σαρκί is “in flesh”; “the flesh” is supplied.
+- No past. ἐληλυθότα is perfect, come and remaining; ἐρχόμενον in 2 John 7 is present, coming. The NHEB prints “came”.
+- The indwelling. The test follows 3:24, ἐν τούτῳ γινώσκομεν ὅτι μένει ἐν ἡμῖν, and takes up its formula, ἐν τούτῳ γινώσκετε; it goes on to μείζων ἐστὶν ὁ ἐν ὑμῖν (4:4); the anointing remains in you and teaches all things (2:27).
+- The neuter. πνεῦμα ὅ: a spirit that, a speaking.
+
+So ὁμολογεῖ, with its accusative, is set as word-conforms to, and the flesh is the reader’s, after How to Compose a Messiah (Alexanarch #1824) §8.3, “The discernment of the Word”. The brackets around [your] are this edition’s; the received “the” was supplied without them. In Philip the same brackets mark restored text.
+
 ## Verification
 
 All source module words were checked against the drawn words on each front: no missing or extra source words. Both halves have equal leaf counts, and the central setting is identical on the two fronts.
 
 The source bundle contains every text module, fonts and font license, arrangement, colophon, typesetter, and this build script. Run `python source/build_edition.py` from the extracted bundle; install reportlab and pyphen first.
 
-The cover is a study using the inherited paper-caliper default. Its spine requires adjustment for the selected printer and paper.
+Set by LABOR (ChatGPT, OpenAI); 1 John 4:2–3 and 2 John 7 revised by TACHYON (Claude, Anthropic). The cover is a study using the inherited paper-caliper default. Its spine requires adjustment for the selected printer and paper.
 
 ## Navigation
 

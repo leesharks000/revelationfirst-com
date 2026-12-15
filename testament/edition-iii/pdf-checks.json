@@ -2,5 +2,25 @@
   "pages": 804,
   "central_pages_identical_text_to_prior_proof": true,
   "central_differing_pages": [],
-  "epigraph_exact": true
+  "epigraph_exact": true,
+  "epigraph_pages": [
+    653,
+    654
+  ],
+  "prior_proof": "revelationfirst.com/testament/edition-iii/, 15 December 2026 06:40 (commit f51779b)",
+  "pages_differing_from_prior_proof": [
+    1,
+    2,
+    575,
+    576,
+    577,
+    578,
+    581,
+    582,
+    801,
+    802,
+    803,
+    804
+  ],
+  "differing_pages_account": "the title pages at both fronts (identifiers: Alexanarch #1852, AXN:0E2C.TESTAMENT); 1 John 4:2-3 and the one-word reflow onto the next leaf; 2 John 7; the colophon (credits, deposit, the translation note)"
 }
