@@ -1,10 +1,10 @@
-# Revelation, read backwards
+# Revelation Last: Revelation Recomposed from End to Beginning, Nothing Added and Nothing Taken Away
 
-*EA-REVFIRST-REVERSED-01 · working edition, not deposited · Nestle 1904, with facing English · 15 December 2026*
+*Jack Feist · Grammata: Journal of Operative Philology · EA-REVFIRST-LAST-01 · Nestle 1904, with facing English · 15 December 2026 · CC BY 4.0*
 
 Every word of the source appears once and only once; nothing is added and nothing taken away. The book is divided into units, each a contiguous span keeping its words in the source's order, and the units run in reverse. A unit is the smallest span that can stand where reversal puts it: a narrated act, a seeing, a description, or a speech with the words that introduce it. Speeches, hymns and the seven letters are not reversed inside; the letters are reversed against each other.
 
-Facing English in the voice of Jack Feist, of the Gospel of Antioch: plain, present, spoken; one English unit for each Greek unit, translating that unit and no more. Set by TACHYON (Claude, Anthropic) at the direction of Lee Sharks.
+Facing English in the voice of Jack Feist, of the Gospel of Antioch: plain, present, spoken; one English unit for each Greek unit, translating that unit and no more.
 
 9832 words, 405 verses, 402 units: 129 whole verses, 211 parts of verses, 62 spans of joined verses. 97 verses are divided.
 

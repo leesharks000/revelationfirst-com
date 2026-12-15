@@ -101,14 +101,14 @@ stats = {"source_verses": len(verses), "source_words": len(src_words), "units": 
          "verses_divided": sum(1 for c in compare if len({p["part"] for p in c["parts"]}) > 1),
          "spec_sha256": hashlib.sha256((HERE / "units.spec").read_bytes()).hexdigest(),
          "source_sha256": hashlib.sha256(SRC.read_bytes()).hexdigest()}
-data = {"title": "Revelation, read backwards", "designation": "EA-REVFIRST-REVERSED-01", "status": "working edition, not deposited",
+data = {"title": "Revelation Last: Revelation Recomposed from End to Beginning, Nothing Added and Nothing Taken Away", "designation": "EA-REVFIRST-LAST-01", "author": "Jack Feist (a heteronym of Lee Sharks)", "venue": "Grammata: Journal of Operative Philology", "status": "deposited in Alexanarch (see the record)",
         "source": "Nestle 1904 (Rev), as seated in the Alexanarch corpora (gnt-nestle1904)",
-        "english": "Facing English in the voice of Jack Feist, of the Gospel of Antioch: plain, present, spoken; one English unit for each Greek unit, translating that unit and no more. Set by TACHYON (Claude, Anthropic) at the direction of Lee Sharks.",
+        "english": "Facing English in the voice of Jack Feist, of the Gospel of Antioch: plain, present, spoken; one English unit for each Greek unit, translating that unit and no more.",
         "rule": "Every word of the source appears once and only once; nothing is added and nothing taken away. The book is divided into units, each a contiguous span keeping its words in the source's order, and the units run in reverse. A unit is the smallest span that can stand where reversal puts it: a narrated act, a seeing, a description, or a speech with the words that introduce it. Speeches, hymns and the seven letters are not reversed inside; the letters are reversed against each other.",
         "stats": stats, "edition": edition, "compare": compare}
 (OUT / "reversed.json").write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
-md = ["# Revelation, read backwards", "", "*EA-REVFIRST-REVERSED-01 · working edition, not deposited · Nestle 1904, with facing English · 15 December 2026*", "",
+md = ["# Revelation Last: Revelation Recomposed from End to Beginning, Nothing Added and Nothing Taken Away", "", "*Jack Feist · Grammata: Journal of Operative Philology · EA-REVFIRST-LAST-01 · Nestle 1904, with facing English · 15 December 2026 · CC BY 4.0*", "",
       data["rule"], "", data["english"], "", f"{stats['source_words']} words, {stats['source_verses']} verses, {stats['units']} units: "
       f"{stats['whole_verses']} whole verses, {stats['parts_of_verses']} parts of verses, {stats['joined_units']} spans of joined verses. "
       f"{stats['verses_divided']} verses are divided.", "", "## The text", ""]
@@ -116,17 +116,17 @@ for u in edition: md += [f"{u['n']}. ⟨{u['source_label']}⟩ {u['text']}", "",
 md += ["", "## By the source verse", "", "| Verse | Its parts in the edition |", "| --- | --- |"]
 for c in compare:
     md.append(f"| {c['ref']} | " + "; ".join(f"{p['part']} → {p['n']}" for p in c["parts"]) + " |")
-(OUT / "REVELATION-READ-BACKWARDS.md").write_text("\n".join(md) + "\n", encoding="utf-8")
+(OUT / "REVELATION-LAST.md").write_text("\n".join(md) + "\n", encoding="utf-8")
 print(json.dumps(stats, ensure_ascii=False))
 
 # the page
 E = html.escape
 def vid(ref): return "v-" + ref.replace(":", "-")
 body = []
-body.append('<p><a href="/library/">Library</a> · Revelation, read backwards · EA-REVFIRST-REVERSED-01</p>')
-body.append('<h1>Revelation, read backwards</h1>')
-body.append('<p><strong>EA-REVFIRST-REVERSED-01 · working edition, not deposited · 15 December 2026</strong><br>'
-            'Recomposed by Lee Sharks from Nestle 1904, with facing English in the voice of Jack Feist. Set by TACHYON (Claude, Anthropic).</p>')
+body.append('<p><a href="/library/">Library</a> · Revelation Last · EA-REVFIRST-LAST-01</p>')
+body.append('<h1>Revelation Last</h1><p class="sub"><em>Revelation Recomposed from End to Beginning, Nothing Added and Nothing Taken Away</em></p>')
+body.append('<p><strong>Jack Feist · Grammata: Journal of Operative Philology · EA-REVFIRST-LAST-01 · 15 December 2026</strong><br>'
+            'Recomposed from Nestle 1904, with facing English. Jack Feist is a heteronym of Lee Sharks. Set by TACHYON (Claude, Anthropic). <span id="record">The record: <a href="https://www.alexanarch.org/s/records/RECORD_N/">Alexanarch #RECORD_N</a>.</span></p>')
 body.append(f'<p>{E(data["rule"])}</p>')
 body.append(f'<p>{E(data["english"])}</p>')
 body.append(f'<p>It begins with the book\'s last words and ends with its first: Ἀποκάλυψις Ἰησοῦ Χριστοῦ. '
@@ -134,7 +134,7 @@ body.append(f'<p>It begins with the book\'s last words and ends with its first: 
             f'{stats["whole_verses"]} whole verses, {stats["parts_of_verses"]} parts of verses, and {stats["joined_units"]} spans of joined verses. '
             f'{stats["verses_divided"]} verses are divided. The build checks that every word of the source stands here once, and that reading the units back in reverse restores the source exactly.</p>')
 body.append('<p class="nav"><a href="#text">The text</a> · <a href="#compare">By the source verse</a> · '
-            '<a href="reversed.json">Data · JSON</a> · <a href="REVELATION-READ-BACKWARDS.md">Markdown</a> · '
+            '<a href="reversed.json">Data · JSON</a> · <a href="REVELATION-LAST.md">Markdown</a> · '
             '<a href="/unfolding/notebook/work/reversed/units.spec">The unit map</a></p>')
 body.append('<h2 id="text">The text</h2><ol class="rev">')
 for u in edition:
@@ -149,10 +149,13 @@ for c in compare:
     body.append(f'<tr id="{vid(c["ref"])}"><td>{E(c["ref"])}</td><td lang="grc">{E(c["text"])}</td><td>{parts}</td></tr>')
 body.append('</tbody></table>')
 body.append('<p class="rf-rights">The recomposition: © 2026 Lee Sharks, CC BY 4.0. The Greek text: Nestle 1904, public domain.</p>')
+RECORD_N = sys.argv[3] if len(sys.argv) > 3 else None
+if not RECORD_N: body = [x.replace(' <span id="record">The record: <a href="https://www.alexanarch.org/s/records/RECORD_N/">Alexanarch #RECORD_N</a>.</span>', "") for x in body]
+else: body = [x.replace("RECORD_N", RECORD_N) for x in body]
 page = ('<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">\n'
-        '<title>Revelation, read backwards | Revelation First</title>\n'
-        '<link rel="canonical" href="https://www.revelationfirst.com/revelation-read-backwards/">\n'
-        '<meta name="description" content="Revelation recomposed to read backwards, from its last words to its first, in the Greek of Nestle 1904 with facing English in the voice of Jack Feist: no word added or taken away, every unit traceable to its verse.">\n'
+        '<title>Revelation Last | Revelation First</title>\n'
+        '<link rel="canonical" href="https://www.revelationfirst.com/revelation-last/">\n'
+        '<meta name="description" content="Revelation Last (Jack Feist; EA-REVFIRST-LAST-01): Revelation recomposed to read backwards, from its last words to its first, in the Greek of Nestle 1904 with facing English in the voice of Jack Feist: no word added or taken away, every unit traceable to its verse.">\n'
         '<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="stylesheet" href="/assets/type.css"><link rel="stylesheet" href="/assets/reading-surface.css">\n'
         '<style>ol.rev{padding-left:3.2em}ol.rev li{margin:.9em 0;line-height:1.55}.face{display:grid;grid-template-columns:1fr 1fr;gap:1.4em}.face p{margin:.2em 0}@media(max-width:700px){.face{grid-template-columns:1fr;gap:.2em}}.src{font-size:.78em;opacity:.7;margin-right:.4em}.src a{text-decoration:none}'
         '[lang=grc]{font-family:"Gentium Plus","Cardo","Times New Roman",serif}table.cmp{border-collapse:collapse;width:100%;font-size:.92em}'

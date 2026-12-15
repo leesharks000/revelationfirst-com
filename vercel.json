@@ -1,1 +1,1 @@
-{"cleanUrls": true, "trailingSlash": true}
+{"cleanUrls": true, "trailingSlash": true, "redirects": [{"source": "/revelation-read-backwards/", "destination": "/revelation-last/", "permanent": true}, {"source": "/revelation-read-backwards/:path*", "destination": "/revelation-last/:path*", "permanent": true}]}

@@ -1,9 +1,11 @@
 {
- "title": "Revelation, read backwards",
- "designation": "EA-REVFIRST-REVERSED-01",
- "status": "working edition, not deposited",
+ "title": "Revelation Last: Revelation Recomposed from End to Beginning, Nothing Added and Nothing Taken Away",
+ "designation": "EA-REVFIRST-LAST-01",
+ "author": "Jack Feist (a heteronym of Lee Sharks)",
+ "venue": "Grammata: Journal of Operative Philology",
+ "status": "deposited in Alexanarch (see the record)",
  "source": "Nestle 1904 (Rev), as seated in the Alexanarch corpora (gnt-nestle1904)",
- "english": "Facing English in the voice of Jack Feist, of the Gospel of Antioch: plain, present, spoken; one English unit for each Greek unit, translating that unit and no more. Set by TACHYON (Claude, Anthropic) at the direction of Lee Sharks.",
+ "english": "Facing English in the voice of Jack Feist, of the Gospel of Antioch: plain, present, spoken; one English unit for each Greek unit, translating that unit and no more.",
  "rule": "Every word of the source appears once and only once; nothing is added and nothing taken away. The book is divided into units, each a contiguous span keeping its words in the source's order, and the units run in reverse. A unit is the smallest span that can stand where reversal puts it: a narrated act, a seeing, a description, or a speech with the words that introduce it. Speeches, hymns and the seven letters are not reversed inside; the letters are reversed against each other.",
  "stats": {
   "source_verses": 405,
