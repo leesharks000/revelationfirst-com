@@ -1,6 +1,6 @@
 # Testament
 
-Edition IV · English · EA-TESTAMENT-04 · proof, not deposited
+Edition IV · English · EA-TESTAMENT-04 · seated at revelationfirst.com/testament/edition-iv/ (primary venue; not deposited in Alexanarch)
 
 Arranged by Lee Sharks (15 December 2026). Title: Testament, without subtitle.
 
