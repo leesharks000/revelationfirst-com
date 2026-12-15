@@ -1,0 +1,26 @@
+{
+  "west": {
+    "expected_words": 103432,
+    "drawn_words": 103432,
+    "missing_words": 0,
+    "extra_words": 0
+  },
+  "east": {
+    "expected_words": 88722,
+    "drawn_words": 88722,
+    "missing_words": 0,
+    "extra_words": 0
+  },
+  "central_setting": {
+    "identical_on_both_fronts": true,
+    "leaves_per_front": 35
+  },
+  "reader_station": {
+    "position": 7,
+    "epigraph_pdf_pages": [
+      653,
+      654
+    ],
+    "ruled_leaves": 29
+  }
+}
