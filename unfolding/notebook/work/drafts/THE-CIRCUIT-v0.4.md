@@ -2,7 +2,7 @@
 
 ## Revelation performed in the assemblies, and the letters as the assembly's answer
 
-Sparrow Wells · working draft v0.3 · 16 December 2026 · not deposited · Greek of the New Testament from Nestle 1904, the Didache and Philo from the archive's seats, Philip from the reconstructed Greek of PHILIP-GREEK v0.1 (each quotation checked by script, `circuit_quotecheck.py`); the pair instrument PAIR-01 (`circuit/PAIR-01-RESULTS.md`); comparanda are quoted from their seats where seated, and those not yet seated are marked in the notes
+Sparrow Wells · working draft v0.4 · 16 December 2026 · not deposited · Greek of the New Testament from Nestle 1904, the Didache, Philo, the Exagoge (in Eusebius) and the Hipparchus from the archive's seats, Philip from the reconstructed Greek of PHILIP-GREEK v0.1 (each quotation checked by script, `circuit_quotecheck.py`); the pair instrument PAIR-01 (`circuit/PAIR-01-RESULTS.md`); comparanda are quoted from their seats where seated, and those not yet seated are marked in the notes
 
 ---
 
