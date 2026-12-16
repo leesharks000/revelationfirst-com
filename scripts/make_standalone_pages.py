@@ -8,7 +8,8 @@ The Greek Thomas page renders the deposited text only; its combined lexicon is w
     python3 scripts/make_standalone_pages.py greekthomas <text .md>
     python3 scripts/make_standalone_pages.py philip <text .md>   (The Epistle of Philip v1.0, #1844; 2026-12-12 04:24, "and to revfirst as well")
     python3 scripts/make_standalone_pages.py iftrue <text .md>   (If Revelation First Is True v1.0, #1847; 2026-12-13 13:25, "8. yes, revfirst")
-    python3 scripts/make_standalone_pages.py bothways <text .md> (Both Ways v1.0, #1851; 2026-12-14 16:44, "deposit and send to revfirst")"""
+    python3 scripts/make_standalone_pages.py bothways <text .md> (Both Ways v1.0, #1851; 2026-12-14 16:44, "deposit and send to revfirst")
+    python3 scripts/make_standalone_pages.py circuit <text .md>  (The Circuit v1.0, #1856; 2026-12-16 15:48, "should go to revfirst too")"""
 import html, json, pathlib, re, sys
 import markdown
 R = pathlib.Path(__file__).resolve().parents[1]
@@ -86,12 +87,31 @@ P = {
          '<a href="/unfolding/notebook/work/custody/frankfurter/">the custody notebook</a>. Its counts come from <a href="/relations/">the Open Relations Instrument</a>. '
          'The case it extends: <a href="/does-the-way-we-read-the-epistles-make-sense/">Does the Way We Read the Epistles Make Sense?</a>, <a href="/unfolding/paul/">Erasing the Reader</a>, <a href="/unfolding/irenaeus/">He Was Seen</a>.'),
    nav=[("/does-the-way-we-read-the-epistles-make-sense/", "The Epistles"), ("/relations/", "Open Relations Instrument"), ("/library/", "Library")]),
+ "circuit": dict(
+   path="the-circuit", name="THE-CIRCUIT-v1.0.md", num=1856, axn="AXN:0E3A.PHILOLOGICAL.👉🪦🍀🌔🕛🪨", ver="v1.0",
+   code="EA-REVFIRST-CIRCUIT-01", date="2026-12-16", date_human="16 December 2026",
+   title="The Circuit: Revelation Performed in the Assemblies, and the Letters as the Assembly's Answer",
+   byline="Sparrow Wells · Grammata: Journal of Operative Philology",
+   authors=[{"@type": "Person", "name": "Sparrow Wells"}],
+   typ="ScholarlyArticle",
+   desc=("A performance anthropology of Revelation and the New Testament letters, by Sparrow Wells (Grammata). Offered as a possibility resting on attested contexts of performance: "
+         "Revelation, a book of a length to carry in memory, given whole in the assemblies by travelling speakers, with the hearers' answers written into it; the deacon as the one tested by the assembly; "
+         "the letters named for speakers and those named for assemblies as call and response. Philo's Therapeutae, the Exagoge, the rhapsodes, the Mishnah's reader and translator, the synagogue of Alexandria, the Didache; "
+         "the pairs of Testament Edition IV read whole and with an instrument whose result is mixed; the taking of Jerusalem as theatre; one measure for the circuit and the persecuted underground."),
+   note=('Deposited as <a href="https://www.alexanarch.org/s/records/1856/">#1856</a> in Grammata. Its stage plan is <a href="/testament/edition-iv/">Testament, Edition IV</a>; its measure of the assay is the '
+         '<a href="https://www.alexanarch.org/s/records/1853/">Erratum to the Test of the Spirits</a> (#1853); its reversed book is <a href="/revelation-last/">Revelation Last</a>; its pairs are counted by '
+         '<a href="/relations/">the Open Relations Instrument</a>, with <a href="https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/circuit/PAIR-01-RESULTS.md">PAIR-01</a>; '
+         'its new seats are <a href="https://www.alexanarch.org/s/records/1855/">EA-CORPORA-48</a> (#1855). Every draft is kept in <a href="https://github.com/leesharks000/revelationfirst-com/tree/main/unfolding/notebook/work/drafts">the working drafts</a>.'),
+   nav=[("/testament/edition-iv/", "Edition IV"), ("/revelation-last/", "Revelation Last"), ("/library/", "Library")]),
 }[which]
 out = R / P["path"]; out.mkdir(exist_ok=True)
 t = src.read_text(encoding="utf-8")
-if which == "unfinished":
+if which in ("unfinished", "circuit"):
     t = re.sub(r"^# [^\n]*\n+## [^\n]*\n+", "", t, count=1)
-    t = t.replace("](vision/", "](" + PLATES)
+    if which == "unfinished":
+        t = t.replace("](vision/", "](" + PLATES)
+    if which == "circuit":  # the draft's sections at ### and #### stand as the deposit's ## and ###
+        t = re.sub(r"^(#{3,4})\s", lambda m: m.group(1)[1:] + " ", t, flags=re.M)
 else:
     t = re.sub(r"^# [^\n]*\n+", "", t, count=1)
 (out / P["name"]).write_text(t, encoding="utf-8")
