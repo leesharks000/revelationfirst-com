@@ -16,7 +16,7 @@ The surface map lists live reading routes and selected data/verification binding
 - [The Circuit](https://www.revelationfirst.com/the-circuit/): the proposed communal performance model.
 - [Library](https://www.revelationfirst.com/library/): works, editions and research routes.
 
-The programme argues Revelation’s chronological priority and its organizing role in the Testament. These are distinct from early dating and from one another. Relation records and scores have their own evidentiary limits; those limits do not turn the programme’s positive directional argument into agnosticism. Published works, fixed edition files and dated research results retain their own versions.
+The programme argues Revelation’s chronological priority and its organizing role in the Testament. These are distinct from early dating and from one another. Relation records and scores have their own evidentiary limits; those limits do not turn the programme’s positive directional argument into agnosticism. The programme affirms the historicity of the Logos and denies identifying Christ with one person named Jesus in one body. The objection is ontological flattening. Published works, fixed edition files and dated research results retain their own versions.
 
 ## The Open Relations Instrument
 
