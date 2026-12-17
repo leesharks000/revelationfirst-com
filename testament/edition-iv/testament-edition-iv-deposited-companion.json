@@ -1,0 +1,8325 @@
+{
+  "title": "Testament",
+  "edition": "IV",
+  "status": "seated in the Revelation First library (revelationfirst.com/testament/edition-iv/), its primary venue (15 December 2026); deposited in Alexanarch as #1857, AXN:0E3E (17 December 2026)",
+  "arrangement": {
+    "edition": "IV",
+    "title": "TESTAMENT",
+    "language": "en",
+    "identifiers": [
+      "Edition IV · English",
+      "EA-TESTAMENT-04",
+      "Alexanarch #1857 · AXN:0E3E.TESTAMENT",
+      "revelationfirst.com/testament/edition-iv"
+    ],
+    "note": "Revelation at both covers, read whole from either cover inward. From the west cover: Revelation; Matthew; John; the eastern letters in the order of their western pairs, James, Peter, John, Hebrews at the shaft with 1–2 Timothy above, Jude, Philip; the reader's leaves in the seventh position, Thomas and Antioch facing in the middle. Mirrored around the centre by Colossae, with Philemon above; then outward through the western letters in the order of their eastern pairs, Philippi, Ephesus, Corinth at the shaft with Titus above, Rome, Thessalonica, Galatia; Mark; Luke; Revelation at the east cover. Seated in the Revelation First library, its primary venue, 15 December 2026; deposited in Alexanarch as #1857, AXN:0E3E, 17 December 2026.",
+    "page": {
+      "trim_in": [
+        6,
+        9
+      ],
+      "bleed_in": 0.125,
+      "inner_in": 0.75,
+      "outer_in": 0.6,
+      "top_in": 0.7,
+      "bottom_in": 0.75
+    },
+    "type": {
+      "font": "Cardo",
+      "size": 10.5,
+      "leading": 13.6,
+      "inset_size": 7.2,
+      "inset_leading": 9.0
+    },
+    "numbers": {
+      "chapters": true,
+      "verses": true,
+      "logia": true
+    },
+    "fronts": {
+      "west": [
+        {
+          "tab": null,
+          "pos": null,
+          "books": [
+            "revelation"
+          ],
+          "note": "the bookend: the same setting as at the east cover"
+        },
+        {
+          "tab": "MATTHEW",
+          "pos": "bottom",
+          "books": [
+            "matthew"
+          ]
+        },
+        {
+          "tab": "JOHN",
+          "pos": "top",
+          "books": [
+            "john"
+          ]
+        },
+        {
+          "tab": "JAMES",
+          "pos": 1,
+          "books": [
+            "james"
+          ]
+        },
+        {
+          "tab": "PETER",
+          "pos": 2,
+          "books": [
+            "1peter",
+            "2peter"
+          ]
+        },
+        {
+          "tab": "JOHN",
+          "pos": 3,
+          "books": [
+            "1john",
+            "2john",
+            "3john"
+          ]
+        },
+        {
+          "tab": "HEBREWS",
+          "pos": 4,
+          "shaft": true,
+          "books": [
+            "hebrews"
+          ],
+          "above": {
+            "books": [
+              "1timothy",
+              "2timothy"
+            ],
+            "aspect": 1.3,
+            "width_search_in": [
+              1.8,
+              3.2
+            ],
+            "width_nominal_in": 2.6,
+            "mirror": false,
+            "note": "ends where Hebrews ends"
+          }
+        },
+        {
+          "tab": "JUDE",
+          "pos": 5,
+          "books": [
+            "jude"
+          ]
+        },
+        {
+          "tab": "PHILIP",
+          "pos": 6,
+          "books": [
+            "philip"
+          ],
+          "note": "reconstructed (#1844), in the voice of Antioch (its Part 5); brackets kept"
+        },
+        {
+          "tab": "READER",
+          "pos": 7,
+          "epigraph": {
+            "text": "Blessed is the one who adds and removes the words of the book, and causes it to make new ones.",
+            "source_title": "The Completion of Jack Feist",
+            "reference": "18:7",
+            "source_record": "https://www.alexanarch.org/s/records/1817/",
+            "license": "CC BY 4.0"
+          },
+          "reader": {
+            "books": [
+              "thomas",
+              "antioch"
+            ],
+            "titles": [
+              "THOMAS",
+              "ANTIOCH"
+            ],
+            "aspect": 1.3,
+            "mirror_first_on_plain_face": true,
+            "width_in": 2.52
+          },
+          "note": "The reader's open leaves in the seventh position. Thomas and Antioch face one another in a box at the spine, beside the ruled lines, and run on over the middle onto the inner pages of the other half; ruled leaves balance the halves."
+        }
+      ],
+      "east": [
+        {
+          "tab": null,
+          "pos": null,
+          "books": [
+            "revelation"
+          ],
+          "note": "the bookend: the same setting as at the west cover"
+        },
+        {
+          "tab": "LUKE",
+          "pos": "bottom",
+          "books": [
+            "luke"
+          ]
+        },
+        {
+          "tab": "MARK",
+          "pos": "top",
+          "books": [
+            "mark"
+          ]
+        },
+        {
+          "tab": "GALATIA",
+          "pos": 1,
+          "books": [
+            "galatians"
+          ]
+        },
+        {
+          "tab": "THESSALONICA",
+          "pos": 2,
+          "books": [
+            "1thessalonians",
+            "2thessalonians"
+          ]
+        },
+        {
+          "tab": "ROME",
+          "pos": 3,
+          "books": [
+            "romans"
+          ]
+        },
+        {
+          "tab": "CORINTH",
+          "pos": 4,
+          "shaft": true,
+          "books": [
+            "1corinthians",
+            "2corinthians"
+          ],
+          "above": {
+            "books": [
+              "titus"
+            ],
+            "aspect": 1.3,
+            "width_search_in": [
+              1.8,
+              4.2
+            ],
+            "width_nominal_in": 2.6,
+            "mirror": false
+          }
+        },
+        {
+          "tab": "EPHESUS",
+          "pos": 5,
+          "books": [
+            "ephesians"
+          ]
+        },
+        {
+          "tab": "PHILIPPI",
+          "pos": 6,
+          "books": [
+            "philippians"
+          ]
+        },
+        {
+          "tab": "COLOSSAE",
+          "pos": 7,
+          "books": [
+            "colossians"
+          ],
+          "above": {
+            "books": [
+              "philemon"
+            ],
+            "aspect": 1.3,
+            "width_search_in": [
+              1.8,
+              4.2
+            ],
+            "width_nominal_in": 2.6,
+            "mirror": false
+          },
+          "note": "at the middle, facing the reader's leaves"
+        }
+      ]
+    },
+    "ends": {
+      "west": [
+        "title"
+      ],
+      "east": [
+        "title",
+        "colophon"
+      ]
+    },
+    "designation": "EA-TESTAMENT-04",
+    "license": "All rights reserved (© 2026 Lee Sharks) in the edition; components as stated in the colophon"
+  },
+  "stats": {
+    "above": {
+      "HEBREWS": {
+        "box_width_in": 2.56,
+        "box_pages": 19,
+        "host_pages": 20
+      },
+      "CORINTH": {
+        "box_width_in": 2.76,
+        "box_pages": 12,
+        "host_pages": 36,
+        "above_the_pair": true
+      },
+      "COLOSSAE": {
+        "box_width_in": 2.52,
+        "box_pages": 7,
+        "host_pages": 7,
+        "above_the_pair": true
+      }
+    },
+    "pair": {
+      "books": [
+        "thomas",
+        "antioch"
+      ],
+      "box_width_in": 2.52,
+      "box_height_in": 3.276,
+      "inset_leading_pt": 9.0,
+      "inset_lines": 22,
+      "pages": 54
+    },
+    "pair_pages": 54,
+    "pair_on_reader_leaves": 17,
+    "pair_beyond_centre": 37,
+    "plain_reader_leaves": 9,
+    "leaves": 380,
+    "pdf_pages": 760,
+    "west_source_pages": 190,
+    "east_source_pages": 190,
+    "middle_pdf_opening": [
+      380,
+      381
+    ]
+  },
+  "verification": {
+    "west": {
+      "expected_words_own_books": 82832
+    },
+    "east": {
+      "expected_words_own_books": 89756
+    },
+    "words": {
+      "expected": 182371,
+      "drawn": 182371,
+      "missing": 0,
+      "extra": 0
+    },
+    "revelation": {
+      "same_setting_at_both_covers": true,
+      "pages_per_cover": 22
+    },
+    "pair": {
+      "leaves": 54,
+      "on_reader_leaves": 17,
+      "beyond_the_middle": 37,
+      "pdf_pages": [
+        347,
+        454
+      ]
+    },
+    "above": {
+      "HEBREWS": {
+        "letters": [
+          "1timothy",
+          "2timothy"
+        ],
+        "host_pages": 20,
+        "letter_pages": 19
+      },
+      "CORINTH": {
+        "letters": [
+          "titus"
+        ],
+        "host_pages": 36,
+        "letter_pages": 12
+      },
+      "COLOSSAE": {
+        "letters": [
+          "philemon"
+        ],
+        "host_pages": 7,
+        "letter_pages": 7
+      }
+    }
+  },
+  "leaves": [
+    {
+      "leaf": 1,
+      "pdf_pages": [
+        1,
+        2
+      ],
+      "front": "west",
+      "folio": null,
+      "tab": null,
+      "position": null,
+      "kind": "end",
+      "spans": []
+    },
+    {
+      "leaf": 2,
+      "pdf_pages": [
+        3,
+        4
+      ],
+      "front": "west",
+      "folio": "1",
+      "tab": null,
+      "position": null,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "revelation",
+          "from": "1:1",
+          "to": "1:19"
+        }
+      ]
+    },
+    {
+      "leaf": 3,
+      "pdf_pages": [
+        5,
+        6
+      ],
+      "front": "west",
+      "folio": "2",
+      "tab": null,
+      "position": null,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "revelation",
+          "from": "1:19",
+          "to": "2:17"
+        }
+      ]
+    },
+    {
+      "leaf": 4,
+      "pdf_pages": [
+        7,
+        8
+      ],
+      "front": "west",
+      "folio": "3",
+      "tab": null,
+      "position": null,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "revelation",
+          "from": "2:18",
+          "to": "3:9"
+        }
+      ]
+    },
+    {
+      "leaf": 5,
+      "pdf_pages": [
+        9,
+        10
+      ],
+      "front": "west",
+      "folio": "4",
+      "tab": null,
+      "position": null,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "revelation",
+          "from": "3:9",
+          "to": "4:7"
+        }
+      ]
+    },
+    {
+      "leaf": 6,
+      "pdf_pages": [
+        11,
+        12
+      ],
+      "front": "west",
+      "folio": "5",
+      "tab": null,
+      "position": null,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "revelation",
+          "from": "4:7",
+          "to": "5:13"
+        }
+      ]
+    },
+    {
+      "leaf": 7,
+      "pdf_pages": [
+        13,
+        14
+      ],
+      "front": "west",
+      "folio": "6",
+      "tab": null,
+      "position": null,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "revelation",
+          "from": "5:13",
+          "to": "6:17"
+        }
+      ]
+    },
+    {
+      "leaf": 8,
+      "pdf_pages": [
+        15,
+        16
+      ],
+      "front": "west",
+      "folio": "7",
+      "tab": null,
+      "position": null,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "revelation",
+          "from": "7:1",
+          "to": "8:3"
+        }
+      ]
+    },
+    {
+      "leaf": 9,
+      "pdf_pages": [
+        17,
+        18
+      ],
+      "front": "west",
+      "folio": "8",
+      "tab": null,
+      "position": null,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "revelation",
+          "from": "8:3",
+          "to": "9:8"
+        }
+      ]
+    },
+    {
+      "leaf": 10,
+      "pdf_pages": [
+        19,
+        20
+      ],
+      "front": "west",
+      "folio": "9",
+      "tab": null,
+      "position": null,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "revelation",
+          "from": "9:8",
+          "to": "10:8"
+        }
+      ]
+    },
+    {
+      "leaf": 11,
+      "pdf_pages": [
+        21,
+        22
+      ],
+      "front": "west",
+      "folio": "10",
+      "tab": null,
+      "position": null,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "revelation",
+          "from": "10:8",
+          "to": "11:15"
+        }
+      ]
+    },
+    {
+      "leaf": 12,
+      "pdf_pages": [
+        23,
+        24
+      ],
+      "front": "west",
+      "folio": "11",
+      "tab": null,
+      "position": null,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "revelation",
+          "from": "11:16",
+          "to": "12:14"
+        }
+      ]
+    },
+    {
+      "leaf": 13,
+      "pdf_pages": [
+        25,
+        26
+      ],
+      "front": "west",
+      "folio": "12",
+      "tab": null,
+      "position": null,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "revelation",
+          "from": "12:14",
+          "to": "13:16"
+        }
+      ]
+    },
+    {
+      "leaf": 14,
+      "pdf_pages": [
+        27,
+        28
+      ],
+      "front": "west",
+      "folio": "13",
+      "tab": null,
+      "position": null,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "revelation",
+          "from": "13:16",
+          "to": "14:15"
+        }
+      ]
+    },
+    {
+      "leaf": 15,
+      "pdf_pages": [
+        29,
+        30
+      ],
+      "front": "west",
+      "folio": "14",
+      "tab": null,
+      "position": null,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "revelation",
+          "from": "14:15",
+          "to": "16:6"
+        }
+      ]
+    },
+    {
+      "leaf": 16,
+      "pdf_pages": [
+        31,
+        32
+      ],
+      "front": "west",
+      "folio": "15",
+      "tab": null,
+      "position": null,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "revelation",
+          "from": "16:6",
+          "to": "17:5"
+        }
+      ]
+    },
+    {
+      "leaf": 17,
+      "pdf_pages": [
+        33,
+        34
+      ],
+      "front": "west",
+      "folio": "16",
+      "tab": null,
+      "position": null,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "revelation",
+          "from": "17:5",
+          "to": "18:6"
+        }
+      ]
+    },
+    {
+      "leaf": 18,
+      "pdf_pages": [
+        35,
+        36
+      ],
+      "front": "west",
+      "folio": "17",
+      "tab": null,
+      "position": null,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "revelation",
+          "from": "18:6",
+          "to": "18:23"
+        }
+      ]
+    },
+    {
+      "leaf": 19,
+      "pdf_pages": [
+        37,
+        38
+      ],
+      "front": "west",
+      "folio": "18",
+      "tab": null,
+      "position": null,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "revelation",
+          "from": "18:23",
+          "to": "19:18"
+        }
+      ]
+    },
+    {
+      "leaf": 20,
+      "pdf_pages": [
+        39,
+        40
+      ],
+      "front": "west",
+      "folio": "19",
+      "tab": null,
+      "position": null,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "revelation",
+          "from": "19:18",
+          "to": "20:14"
+        }
+      ]
+    },
+    {
+      "leaf": 21,
+      "pdf_pages": [
+        41,
+        42
+      ],
+      "front": "west",
+      "folio": "20",
+      "tab": null,
+      "position": null,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "revelation",
+          "from": "20:14",
+          "to": "21:20"
+        }
+      ]
+    },
+    {
+      "leaf": 22,
+      "pdf_pages": [
+        43,
+        44
+      ],
+      "front": "west",
+      "folio": "21",
+      "tab": null,
+      "position": null,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "revelation",
+          "from": "21:20",
+          "to": "22:15"
+        }
+      ]
+    },
+    {
+      "leaf": 23,
+      "pdf_pages": [
+        45,
+        46
+      ],
+      "front": "west",
+      "folio": "22",
+      "tab": null,
+      "position": null,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "revelation",
+          "from": "22:16",
+          "to": "22:21"
+        }
+      ]
+    },
+    {
+      "leaf": 24,
+      "pdf_pages": [
+        47,
+        48
+      ],
+      "front": "west",
+      "folio": "23",
+      "tab": "MATTHEW",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "matthew",
+          "from": "1:1",
+          "to": "1:21"
+        }
+      ]
+    },
+    {
+      "leaf": 25,
+      "pdf_pages": [
+        49,
+        50
+      ],
+      "front": "west",
+      "folio": "24",
+      "tab": "MATTHEW",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "matthew",
+          "from": "1:21",
+          "to": "2:16"
+        }
+      ]
+    },
+    {
+      "leaf": 26,
+      "pdf_pages": [
+        51,
+        52
+      ],
+      "front": "west",
+      "folio": "25",
+      "tab": "MATTHEW",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "matthew",
+          "from": "2:16",
+          "to": "3:13"
+        }
+      ]
+    },
+    {
+      "leaf": 27,
+      "pdf_pages": [
+        53,
+        54
+      ],
+      "front": "west",
+      "folio": "26",
+      "tab": "MATTHEW",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "matthew",
+          "from": "3:13",
+          "to": "4:21"
+        }
+      ]
+    },
+    {
+      "leaf": 28,
+      "pdf_pages": [
+        55,
+        56
+      ],
+      "front": "west",
+      "folio": "27",
+      "tab": "MATTHEW",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "matthew",
+          "from": "4:21",
+          "to": "5:19"
+        }
+      ]
+    },
+    {
+      "leaf": 29,
+      "pdf_pages": [
+        57,
+        58
+      ],
+      "front": "west",
+      "folio": "28",
+      "tab": "MATTHEW",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "matthew",
+          "from": "5:19",
+          "to": "5:41"
+        }
+      ]
+    },
+    {
+      "leaf": 30,
+      "pdf_pages": [
+        59,
+        60
+      ],
+      "front": "west",
+      "folio": "29",
+      "tab": "MATTHEW",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "matthew",
+          "from": "5:41",
+          "to": "6:18"
+        }
+      ]
+    },
+    {
+      "leaf": 31,
+      "pdf_pages": [
+        61,
+        62
+      ],
+      "front": "west",
+      "folio": "30",
+      "tab": "MATTHEW",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "matthew",
+          "from": "6:18",
+          "to": "7:7"
+        }
+      ]
+    },
+    {
+      "leaf": 32,
+      "pdf_pages": [
+        63,
+        64
+      ],
+      "front": "west",
+      "folio": "31",
+      "tab": "MATTHEW",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "matthew",
+          "from": "7:7",
+          "to": "8:4"
+        }
+      ]
+    },
+    {
+      "leaf": 33,
+      "pdf_pages": [
+        65,
+        66
+      ],
+      "front": "west",
+      "folio": "32",
+      "tab": "MATTHEW",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "matthew",
+          "from": "8:4",
+          "to": "8:29"
+        }
+      ]
+    },
+    {
+      "leaf": 34,
+      "pdf_pages": [
+        67,
+        68
+      ],
+      "front": "west",
+      "folio": "33",
+      "tab": "MATTHEW",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "matthew",
+          "from": "8:29",
+          "to": "9:17"
+        }
+      ]
+    },
+    {
+      "leaf": 35,
+      "pdf_pages": [
+        69,
+        70
+      ],
+      "front": "west",
+      "folio": "34",
+      "tab": "MATTHEW",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "matthew",
+          "from": "9:18",
+          "to": "10:5"
+        }
+      ]
+    },
+    {
+      "leaf": 36,
+      "pdf_pages": [
+        71,
+        72
+      ],
+      "front": "west",
+      "folio": "35",
+      "tab": "MATTHEW",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "matthew",
+          "from": "10:5",
+          "to": "10:33"
+        }
+      ]
+    },
+    {
+      "leaf": 37,
+      "pdf_pages": [
+        73,
+        74
+      ],
+      "front": "west",
+      "folio": "36",
+      "tab": "MATTHEW",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "matthew",
+          "from": "10:33",
+          "to": "11:17"
+        }
+      ]
+    },
+    {
+      "leaf": 38,
+      "pdf_pages": [
+        75,
+        76
+      ],
+      "front": "west",
+      "folio": "37",
+      "tab": "MATTHEW",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "matthew",
+          "from": "11:17",
+          "to": "12:10"
+        }
+      ]
+    },
+    {
+      "leaf": 39,
+      "pdf_pages": [
+        77,
+        78
+      ],
+      "front": "west",
+      "folio": "38",
+      "tab": "MATTHEW",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "matthew",
+          "from": "12:10",
+          "to": "12:33"
+        }
+      ]
+    },
+    {
+      "leaf": 40,
+      "pdf_pages": [
+        79,
+        80
+      ],
+      "front": "west",
+      "folio": "39",
+      "tab": "MATTHEW",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "matthew",
+          "from": "12:33",
+          "to": "13:5"
+        }
+      ]
+    },
+    {
+      "leaf": 41,
+      "pdf_pages": [
+        81,
+        82
+      ],
+      "front": "west",
+      "folio": "40",
+      "tab": "MATTHEW",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "matthew",
+          "from": "13:6",
+          "to": "13:28"
+        }
+      ]
+    },
+    {
+      "leaf": 42,
+      "pdf_pages": [
+        83,
+        84
+      ],
+      "front": "west",
+      "folio": "41",
+      "tab": "MATTHEW",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "matthew",
+          "from": "13:28",
+          "to": "13:52"
+        }
+      ]
+    },
+    {
+      "leaf": 43,
+      "pdf_pages": [
+        85,
+        86
+      ],
+      "front": "west",
+      "folio": "42",
+      "tab": "MATTHEW",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "matthew",
+          "from": "13:52",
+          "to": "14:19"
+        }
+      ]
+    },
+    {
+      "leaf": 44,
+      "pdf_pages": [
+        87,
+        88
+      ],
+      "front": "west",
+      "folio": "43",
+      "tab": "MATTHEW",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "matthew",
+          "from": "14:19",
+          "to": "15:10"
+        }
+      ]
+    },
+    {
+      "leaf": 45,
+      "pdf_pages": [
+        89,
+        90
+      ],
+      "front": "west",
+      "folio": "44",
+      "tab": "MATTHEW",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "matthew",
+          "from": "15:11",
+          "to": "15:36"
+        }
+      ]
+    },
+    {
+      "leaf": 46,
+      "pdf_pages": [
+        91,
+        92
+      ],
+      "front": "west",
+      "folio": "45",
+      "tab": "MATTHEW",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "matthew",
+          "from": "15:36",
+          "to": "16:21"
+        }
+      ]
+    },
+    {
+      "leaf": 47,
+      "pdf_pages": [
+        93,
+        94
+      ],
+      "front": "west",
+      "folio": "46",
+      "tab": "MATTHEW",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "matthew",
+          "from": "16:21",
+          "to": "17:18"
+        }
+      ]
+    },
+    {
+      "leaf": 48,
+      "pdf_pages": [
+        95,
+        96
+      ],
+      "front": "west",
+      "folio": "47",
+      "tab": "MATTHEW",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "matthew",
+          "from": "17:18",
+          "to": "18:12"
+        }
+      ]
+    },
+    {
+      "leaf": 49,
+      "pdf_pages": [
+        97,
+        98
+      ],
+      "front": "west",
+      "folio": "48",
+      "tab": "MATTHEW",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "matthew",
+          "from": "18:12",
+          "to": "19:1"
+        }
+      ]
+    },
+    {
+      "leaf": 50,
+      "pdf_pages": [
+        99,
+        100
+      ],
+      "front": "west",
+      "folio": "49",
+      "tab": "MATTHEW",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "matthew",
+          "from": "19:1",
+          "to": "19:24"
+        }
+      ]
+    },
+    {
+      "leaf": 51,
+      "pdf_pages": [
+        101,
+        102
+      ],
+      "front": "west",
+      "folio": "50",
+      "tab": "MATTHEW",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "matthew",
+          "from": "19:24",
+          "to": "20:19"
+        }
+      ]
+    },
+    {
+      "leaf": 52,
+      "pdf_pages": [
+        103,
+        104
+      ],
+      "front": "west",
+      "folio": "51",
+      "tab": "MATTHEW",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "matthew",
+          "from": "20:20",
+          "to": "21:9"
+        }
+      ]
+    },
+    {
+      "leaf": 53,
+      "pdf_pages": [
+        105,
+        106
+      ],
+      "front": "west",
+      "folio": "52",
+      "tab": "MATTHEW",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "matthew",
+          "from": "21:9",
+          "to": "21:31"
+        }
+      ]
+    },
+    {
+      "leaf": 54,
+      "pdf_pages": [
+        107,
+        108
+      ],
+      "front": "west",
+      "folio": "53",
+      "tab": "MATTHEW",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "matthew",
+          "from": "21:31",
+          "to": "22:9"
+        }
+      ]
+    },
+    {
+      "leaf": 55,
+      "pdf_pages": [
+        109,
+        110
+      ],
+      "front": "west",
+      "folio": "54",
+      "tab": "MATTHEW",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "matthew",
+          "from": "22:9",
+          "to": "22:38"
+        }
+      ]
+    },
+    {
+      "leaf": 56,
+      "pdf_pages": [
+        111,
+        112
+      ],
+      "front": "west",
+      "folio": "55",
+      "tab": "MATTHEW",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "matthew",
+          "from": "22:38",
+          "to": "23:20"
+        }
+      ]
+    },
+    {
+      "leaf": 57,
+      "pdf_pages": [
+        113,
+        114
+      ],
+      "front": "west",
+      "folio": "56",
+      "tab": "MATTHEW",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "matthew",
+          "from": "23:20",
+          "to": "24:4"
+        }
+      ]
+    },
+    {
+      "leaf": 58,
+      "pdf_pages": [
+        115,
+        116
+      ],
+      "front": "west",
+      "folio": "57",
+      "tab": "MATTHEW",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "matthew",
+          "from": "24:5",
+          "to": "24:32"
+        }
+      ]
+    },
+    {
+      "leaf": 59,
+      "pdf_pages": [
+        117,
+        118
+      ],
+      "front": "west",
+      "folio": "58",
+      "tab": "MATTHEW",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "matthew",
+          "from": "24:32",
+          "to": "25:12"
+        }
+      ]
+    },
+    {
+      "leaf": 60,
+      "pdf_pages": [
+        119,
+        120
+      ],
+      "front": "west",
+      "folio": "59",
+      "tab": "MATTHEW",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "matthew",
+          "from": "25:12",
+          "to": "25:37"
+        }
+      ]
+    },
+    {
+      "leaf": 61,
+      "pdf_pages": [
+        121,
+        122
+      ],
+      "front": "west",
+      "folio": "60",
+      "tab": "MATTHEW",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "matthew",
+          "from": "25:37",
+          "to": "26:17"
+        }
+      ]
+    },
+    {
+      "leaf": 62,
+      "pdf_pages": [
+        123,
+        124
+      ],
+      "front": "west",
+      "folio": "61",
+      "tab": "MATTHEW",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "matthew",
+          "from": "26:18",
+          "to": "26:44"
+        }
+      ]
+    },
+    {
+      "leaf": 63,
+      "pdf_pages": [
+        125,
+        126
+      ],
+      "front": "west",
+      "folio": "62",
+      "tab": "MATTHEW",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "matthew",
+          "from": "26:44",
+          "to": "26:69"
+        }
+      ]
+    },
+    {
+      "leaf": 64,
+      "pdf_pages": [
+        127,
+        128
+      ],
+      "front": "west",
+      "folio": "63",
+      "tab": "MATTHEW",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "matthew",
+          "from": "26:69",
+          "to": "27:19"
+        }
+      ]
+    },
+    {
+      "leaf": 65,
+      "pdf_pages": [
+        129,
+        130
+      ],
+      "front": "west",
+      "folio": "64",
+      "tab": "MATTHEW",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "matthew",
+          "from": "27:19",
+          "to": "27:47"
+        }
+      ]
+    },
+    {
+      "leaf": 66,
+      "pdf_pages": [
+        131,
+        132
+      ],
+      "front": "west",
+      "folio": "65",
+      "tab": "MATTHEW",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "matthew",
+          "from": "27:47",
+          "to": "28:7"
+        }
+      ]
+    },
+    {
+      "leaf": 67,
+      "pdf_pages": [
+        133,
+        134
+      ],
+      "front": "west",
+      "folio": "66",
+      "tab": "MATTHEW",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "matthew",
+          "from": "28:7",
+          "to": "28:20"
+        }
+      ]
+    },
+    {
+      "leaf": 68,
+      "pdf_pages": [
+        135,
+        136
+      ],
+      "front": "west",
+      "folio": "67",
+      "tab": "JOHN",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "john",
+          "from": "1:1",
+          "to": "1:28"
+        }
+      ]
+    },
+    {
+      "leaf": 69,
+      "pdf_pages": [
+        137,
+        138
+      ],
+      "front": "west",
+      "folio": "68",
+      "tab": "JOHN",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "john",
+          "from": "1:28",
+          "to": "2:3"
+        }
+      ]
+    },
+    {
+      "leaf": 70,
+      "pdf_pages": [
+        139,
+        140
+      ],
+      "front": "west",
+      "folio": "69",
+      "tab": "JOHN",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "john",
+          "from": "2:3",
+          "to": "3:3"
+        }
+      ]
+    },
+    {
+      "leaf": 71,
+      "pdf_pages": [
+        141,
+        142
+      ],
+      "front": "west",
+      "folio": "70",
+      "tab": "JOHN",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "john",
+          "from": "3:3",
+          "to": "3:29"
+        }
+      ]
+    },
+    {
+      "leaf": 72,
+      "pdf_pages": [
+        143,
+        144
+      ],
+      "front": "west",
+      "folio": "71",
+      "tab": "JOHN",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "john",
+          "from": "3:29",
+          "to": "4:21"
+        }
+      ]
+    },
+    {
+      "leaf": 73,
+      "pdf_pages": [
+        145,
+        146
+      ],
+      "front": "west",
+      "folio": "72",
+      "tab": "JOHN",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "john",
+          "from": "4:21",
+          "to": "4:49"
+        }
+      ]
+    },
+    {
+      "leaf": 74,
+      "pdf_pages": [
+        147,
+        148
+      ],
+      "front": "west",
+      "folio": "73",
+      "tab": "JOHN",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "john",
+          "from": "4:49",
+          "to": "5:20"
+        }
+      ]
+    },
+    {
+      "leaf": 75,
+      "pdf_pages": [
+        149,
+        150
+      ],
+      "front": "west",
+      "folio": "74",
+      "tab": "JOHN",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "john",
+          "from": "5:20",
+          "to": "6:1"
+        }
+      ]
+    },
+    {
+      "leaf": 76,
+      "pdf_pages": [
+        151,
+        152
+      ],
+      "front": "west",
+      "folio": "75",
+      "tab": "JOHN",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "john",
+          "from": "6:1",
+          "to": "6:27"
+        }
+      ]
+    },
+    {
+      "leaf": 77,
+      "pdf_pages": [
+        153,
+        154
+      ],
+      "front": "west",
+      "folio": "76",
+      "tab": "JOHN",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "john",
+          "from": "6:27",
+          "to": "6:53"
+        }
+      ]
+    },
+    {
+      "leaf": 78,
+      "pdf_pages": [
+        155,
+        156
+      ],
+      "front": "west",
+      "folio": "77",
+      "tab": "JOHN",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "john",
+          "from": "6:54",
+          "to": "7:12"
+        }
+      ]
+    },
+    {
+      "leaf": 79,
+      "pdf_pages": [
+        157,
+        158
+      ],
+      "front": "west",
+      "folio": "78",
+      "tab": "JOHN",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "john",
+          "from": "7:12",
+          "to": "7:38"
+        }
+      ]
+    },
+    {
+      "leaf": 80,
+      "pdf_pages": [
+        159,
+        160
+      ],
+      "front": "west",
+      "folio": "79",
+      "tab": "JOHN",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "john",
+          "from": "7:38",
+          "to": "8:13"
+        }
+      ]
+    },
+    {
+      "leaf": 81,
+      "pdf_pages": [
+        161,
+        162
+      ],
+      "front": "west",
+      "folio": "80",
+      "tab": "JOHN",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "john",
+          "from": "8:13",
+          "to": "8:39"
+        }
+      ]
+    },
+    {
+      "leaf": 82,
+      "pdf_pages": [
+        163,
+        164
+      ],
+      "front": "west",
+      "folio": "81",
+      "tab": "JOHN",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "john",
+          "from": "8:39",
+          "to": "9:6"
+        }
+      ]
+    },
+    {
+      "leaf": 83,
+      "pdf_pages": [
+        165,
+        166
+      ],
+      "front": "west",
+      "folio": "82",
+      "tab": "JOHN",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "john",
+          "from": "9:6",
+          "to": "9:32"
+        }
+      ]
+    },
+    {
+      "leaf": 84,
+      "pdf_pages": [
+        167,
+        168
+      ],
+      "front": "west",
+      "folio": "83",
+      "tab": "JOHN",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "john",
+          "from": "9:32",
+          "to": "10:19"
+        }
+      ]
+    },
+    {
+      "leaf": 85,
+      "pdf_pages": [
+        169,
+        170
+      ],
+      "front": "west",
+      "folio": "84",
+      "tab": "JOHN",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "john",
+          "from": "10:19",
+          "to": "11:7"
+        }
+      ]
+    },
+    {
+      "leaf": 86,
+      "pdf_pages": [
+        171,
+        172
+      ],
+      "front": "west",
+      "folio": "85",
+      "tab": "JOHN",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "john",
+          "from": "11:7",
+          "to": "11:37"
+        }
+      ]
+    },
+    {
+      "leaf": 87,
+      "pdf_pages": [
+        173,
+        174
+      ],
+      "front": "west",
+      "folio": "86",
+      "tab": "JOHN",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "john",
+          "from": "11:37",
+          "to": "12:3"
+        }
+      ]
+    },
+    {
+      "leaf": 88,
+      "pdf_pages": [
+        175,
+        176
+      ],
+      "front": "west",
+      "folio": "87",
+      "tab": "JOHN",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "john",
+          "from": "12:3",
+          "to": "12:27"
+        }
+      ]
+    },
+    {
+      "leaf": 89,
+      "pdf_pages": [
+        177,
+        178
+      ],
+      "front": "west",
+      "folio": "88",
+      "tab": "JOHN",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "john",
+          "from": "12:27",
+          "to": "13:2"
+        }
+      ]
+    },
+    {
+      "leaf": 90,
+      "pdf_pages": [
+        179,
+        180
+      ],
+      "front": "west",
+      "folio": "89",
+      "tab": "JOHN",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "john",
+          "from": "13:2",
+          "to": "13:29"
+        }
+      ]
+    },
+    {
+      "leaf": 91,
+      "pdf_pages": [
+        181,
+        182
+      ],
+      "front": "west",
+      "folio": "90",
+      "tab": "JOHN",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "john",
+          "from": "13:29",
+          "to": "14:16"
+        }
+      ]
+    },
+    {
+      "leaf": 92,
+      "pdf_pages": [
+        183,
+        184
+      ],
+      "front": "west",
+      "folio": "91",
+      "tab": "JOHN",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "john",
+          "from": "14:16",
+          "to": "15:10"
+        }
+      ]
+    },
+    {
+      "leaf": 93,
+      "pdf_pages": [
+        185,
+        186
+      ],
+      "front": "west",
+      "folio": "92",
+      "tab": "JOHN",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "john",
+          "from": "15:10",
+          "to": "16:8"
+        }
+      ]
+    },
+    {
+      "leaf": 94,
+      "pdf_pages": [
+        187,
+        188
+      ],
+      "front": "west",
+      "folio": "93",
+      "tab": "JOHN",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "john",
+          "from": "16:9",
+          "to": "16:32"
+        }
+      ]
+    },
+    {
+      "leaf": 95,
+      "pdf_pages": [
+        189,
+        190
+      ],
+      "front": "west",
+      "folio": "94",
+      "tab": "JOHN",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "john",
+          "from": "16:32",
+          "to": "17:24"
+        }
+      ]
+    },
+    {
+      "leaf": 96,
+      "pdf_pages": [
+        191,
+        192
+      ],
+      "front": "west",
+      "folio": "95",
+      "tab": "JOHN",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "john",
+          "from": "17:24",
+          "to": "18:20"
+        }
+      ]
+    },
+    {
+      "leaf": 97,
+      "pdf_pages": [
+        193,
+        194
+      ],
+      "front": "west",
+      "folio": "96",
+      "tab": "JOHN",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "john",
+          "from": "18:20",
+          "to": "19:3"
+        }
+      ]
+    },
+    {
+      "leaf": 98,
+      "pdf_pages": [
+        195,
+        196
+      ],
+      "front": "west",
+      "folio": "97",
+      "tab": "JOHN",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "john",
+          "from": "19:3",
+          "to": "19:24"
+        }
+      ]
+    },
+    {
+      "leaf": 99,
+      "pdf_pages": [
+        197,
+        198
+      ],
+      "front": "west",
+      "folio": "98",
+      "tab": "JOHN",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "john",
+          "from": "19:24",
+          "to": "20:4"
+        }
+      ]
+    },
+    {
+      "leaf": 100,
+      "pdf_pages": [
+        199,
+        200
+      ],
+      "front": "west",
+      "folio": "99",
+      "tab": "JOHN",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "john",
+          "from": "20:4",
+          "to": "20:27"
+        }
+      ]
+    },
+    {
+      "leaf": 101,
+      "pdf_pages": [
+        201,
+        202
+      ],
+      "front": "west",
+      "folio": "100",
+      "tab": "JOHN",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "john",
+          "from": "20:27",
+          "to": "21:17"
+        }
+      ]
+    },
+    {
+      "leaf": 102,
+      "pdf_pages": [
+        203,
+        204
+      ],
+      "front": "west",
+      "folio": "101",
+      "tab": "JOHN",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "john",
+          "from": "21:17",
+          "to": "21:25"
+        }
+      ]
+    },
+    {
+      "leaf": 103,
+      "pdf_pages": [
+        205,
+        206
+      ],
+      "front": "west",
+      "folio": "102",
+      "tab": "JAMES",
+      "position": 1,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "james",
+          "from": "1:1",
+          "to": "1:25"
+        }
+      ]
+    },
+    {
+      "leaf": 104,
+      "pdf_pages": [
+        207,
+        208
+      ],
+      "front": "west",
+      "folio": "103",
+      "tab": "JAMES",
+      "position": 1,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "james",
+          "from": "1:25",
+          "to": "2:23"
+        }
+      ]
+    },
+    {
+      "leaf": 105,
+      "pdf_pages": [
+        209,
+        210
+      ],
+      "front": "west",
+      "folio": "104",
+      "tab": "JAMES",
+      "position": 1,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "james",
+          "from": "2:23",
+          "to": "4:4"
+        }
+      ]
+    },
+    {
+      "leaf": 106,
+      "pdf_pages": [
+        211,
+        212
+      ],
+      "front": "west",
+      "folio": "105",
+      "tab": "JAMES",
+      "position": 1,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "james",
+          "from": "4:4",
+          "to": "5:12"
+        }
+      ]
+    },
+    {
+      "leaf": 107,
+      "pdf_pages": [
+        213,
+        214
+      ],
+      "front": "west",
+      "folio": "106",
+      "tab": "JAMES",
+      "position": 1,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "james",
+          "from": "5:12",
+          "to": "5:20"
+        }
+      ]
+    },
+    {
+      "leaf": 108,
+      "pdf_pages": [
+        215,
+        216
+      ],
+      "front": "west",
+      "folio": "107",
+      "tab": "PETER",
+      "position": 2,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "1peter",
+          "from": "1:1",
+          "to": "1:19"
+        }
+      ]
+    },
+    {
+      "leaf": 109,
+      "pdf_pages": [
+        217,
+        218
+      ],
+      "front": "west",
+      "folio": "108",
+      "tab": "PETER",
+      "position": 2,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "1peter",
+          "from": "1:19",
+          "to": "2:16"
+        }
+      ]
+    },
+    {
+      "leaf": 110,
+      "pdf_pages": [
+        219,
+        220
+      ],
+      "front": "west",
+      "folio": "109",
+      "tab": "PETER",
+      "position": 2,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "1peter",
+          "from": "2:16",
+          "to": "3:14"
+        }
+      ]
+    },
+    {
+      "leaf": 111,
+      "pdf_pages": [
+        221,
+        222
+      ],
+      "front": "west",
+      "folio": "110",
+      "tab": "PETER",
+      "position": 2,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "1peter",
+          "from": "3:14",
+          "to": "4:13"
+        }
+      ]
+    },
+    {
+      "leaf": 112,
+      "pdf_pages": [
+        223,
+        224
+      ],
+      "front": "west",
+      "folio": "111",
+      "tab": "PETER",
+      "position": 2,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "1peter",
+          "from": "4:13",
+          "to": "5:14"
+        }
+      ]
+    },
+    {
+      "leaf": 113,
+      "pdf_pages": [
+        225,
+        226
+      ],
+      "front": "west",
+      "folio": "112",
+      "tab": "PETER",
+      "position": 2,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "2peter",
+          "from": "1:1",
+          "to": "1:21"
+        }
+      ]
+    },
+    {
+      "leaf": 114,
+      "pdf_pages": [
+        227,
+        228
+      ],
+      "front": "west",
+      "folio": "113",
+      "tab": "PETER",
+      "position": 2,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "2peter",
+          "from": "1:21",
+          "to": "2:19"
+        }
+      ]
+    },
+    {
+      "leaf": 115,
+      "pdf_pages": [
+        229,
+        230
+      ],
+      "front": "west",
+      "folio": "114",
+      "tab": "PETER",
+      "position": 2,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "2peter",
+          "from": "2:20",
+          "to": "3:16"
+        }
+      ]
+    },
+    {
+      "leaf": 116,
+      "pdf_pages": [
+        231,
+        232
+      ],
+      "front": "west",
+      "folio": "115",
+      "tab": "PETER",
+      "position": 2,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "2peter",
+          "from": "3:16",
+          "to": "3:18"
+        }
+      ]
+    },
+    {
+      "leaf": 117,
+      "pdf_pages": [
+        233,
+        234
+      ],
+      "front": "west",
+      "folio": "116",
+      "tab": "JOHN",
+      "position": 3,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "1john",
+          "from": "1:1",
+          "to": "2:12"
+        }
+      ]
+    },
+    {
+      "leaf": 118,
+      "pdf_pages": [
+        235,
+        236
+      ],
+      "front": "west",
+      "folio": "117",
+      "tab": "JOHN",
+      "position": 3,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "1john",
+          "from": "2:12",
+          "to": "3:4"
+        }
+      ]
+    },
+    {
+      "leaf": 119,
+      "pdf_pages": [
+        237,
+        238
+      ],
+      "front": "west",
+      "folio": "118",
+      "tab": "JOHN",
+      "position": 3,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "1john",
+          "from": "3:4",
+          "to": "4:4"
+        }
+      ]
+    },
+    {
+      "leaf": 120,
+      "pdf_pages": [
+        239,
+        240
+      ],
+      "front": "west",
+      "folio": "119",
+      "tab": "JOHN",
+      "position": 3,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "1john",
+          "from": "4:4",
+          "to": "5:10"
+        }
+      ]
+    },
+    {
+      "leaf": 121,
+      "pdf_pages": [
+        241,
+        242
+      ],
+      "front": "west",
+      "folio": "120",
+      "tab": "JOHN",
+      "position": 3,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "1john",
+          "from": "5:10",
+          "to": "5:21"
+        }
+      ]
+    },
+    {
+      "leaf": 122,
+      "pdf_pages": [
+        243,
+        244
+      ],
+      "front": "west",
+      "folio": "121",
+      "tab": "JOHN",
+      "position": 3,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "2john",
+          "from": "1:1",
+          "to": "1:13"
+        }
+      ]
+    },
+    {
+      "leaf": 123,
+      "pdf_pages": [
+        245,
+        246
+      ],
+      "front": "west",
+      "folio": "122",
+      "tab": "JOHN",
+      "position": 3,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "3john",
+          "from": "1:1",
+          "to": "1:14"
+        }
+      ]
+    },
+    {
+      "leaf": 124,
+      "pdf_pages": [
+        247,
+        248
+      ],
+      "front": "west",
+      "folio": "123",
+      "tab": "HEBREWS",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "hebrews",
+          "from": "1:1",
+          "to": "2:4"
+        }
+      ]
+    },
+    {
+      "leaf": 125,
+      "pdf_pages": [
+        249,
+        250
+      ],
+      "front": "west",
+      "folio": "124",
+      "tab": "HEBREWS",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "hebrews",
+          "from": "2:4",
+          "to": "2:17"
+        },
+        {
+          "book": "1timothy",
+          "from": "1:1",
+          "to": "1:9",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 126,
+      "pdf_pages": [
+        251,
+        252
+      ],
+      "front": "west",
+      "folio": "125",
+      "tab": "HEBREWS",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "hebrews",
+          "from": "2:18",
+          "to": "3:18"
+        },
+        {
+          "book": "1timothy",
+          "from": "1:9",
+          "to": "1:18",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 127,
+      "pdf_pages": [
+        253,
+        254
+      ],
+      "front": "west",
+      "folio": "126",
+      "tab": "HEBREWS",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "hebrews",
+          "from": "3:18",
+          "to": "4:14"
+        },
+        {
+          "book": "1timothy",
+          "from": "1:18",
+          "to": "2:9",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 128,
+      "pdf_pages": [
+        255,
+        256
+      ],
+      "front": "west",
+      "folio": "127",
+      "tab": "HEBREWS",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "hebrews",
+          "from": "4:15",
+          "to": "5:14"
+        },
+        {
+          "book": "1timothy",
+          "from": "2:9",
+          "to": "3:7",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 129,
+      "pdf_pages": [
+        257,
+        258
+      ],
+      "front": "west",
+      "folio": "128",
+      "tab": "HEBREWS",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "hebrews",
+          "from": "5:14",
+          "to": "6:17"
+        },
+        {
+          "book": "1timothy",
+          "from": "3:7",
+          "to": "4:2",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 130,
+      "pdf_pages": [
+        259,
+        260
+      ],
+      "front": "west",
+      "folio": "129",
+      "tab": "HEBREWS",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "hebrews",
+          "from": "6:17",
+          "to": "7:13"
+        },
+        {
+          "book": "1timothy",
+          "from": "4:2",
+          "to": "4:14",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 131,
+      "pdf_pages": [
+        261,
+        262
+      ],
+      "front": "west",
+      "folio": "130",
+      "tab": "HEBREWS",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "hebrews",
+          "from": "7:13",
+          "to": "8:2"
+        },
+        {
+          "book": "1timothy",
+          "from": "4:14",
+          "to": "5:9",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 132,
+      "pdf_pages": [
+        263,
+        264
+      ],
+      "front": "west",
+      "folio": "131",
+      "tab": "HEBREWS",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "hebrews",
+          "from": "8:2",
+          "to": "9:1"
+        },
+        {
+          "book": "1timothy",
+          "from": "5:9",
+          "to": "5:19",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 133,
+      "pdf_pages": [
+        265,
+        266
+      ],
+      "front": "west",
+      "folio": "132",
+      "tab": "HEBREWS",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "hebrews",
+          "from": "9:1",
+          "to": "9:15"
+        },
+        {
+          "book": "1timothy",
+          "from": "5:19",
+          "to": "6:3",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 134,
+      "pdf_pages": [
+        267,
+        268
+      ],
+      "front": "west",
+      "folio": "133",
+      "tab": "HEBREWS",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "hebrews",
+          "from": "9:15",
+          "to": "10:2"
+        },
+        {
+          "book": "1timothy",
+          "from": "6:3",
+          "to": "6:13",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 135,
+      "pdf_pages": [
+        269,
+        270
+      ],
+      "front": "west",
+      "folio": "134",
+      "tab": "HEBREWS",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "hebrews",
+          "from": "10:2",
+          "to": "10:20"
+        },
+        {
+          "book": "1timothy",
+          "from": "6:13",
+          "to": "6:21",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 136,
+      "pdf_pages": [
+        271,
+        272
+      ],
+      "front": "west",
+      "folio": "135",
+      "tab": "HEBREWS",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "hebrews",
+          "from": "10:20",
+          "to": "10:37"
+        },
+        {
+          "book": "2timothy",
+          "from": "1:1",
+          "to": "1:9",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 137,
+      "pdf_pages": [
+        273,
+        274
+      ],
+      "front": "west",
+      "folio": "136",
+      "tab": "HEBREWS",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "hebrews",
+          "from": "10:38",
+          "to": "11:12"
+        },
+        {
+          "book": "2timothy",
+          "from": "1:9",
+          "to": "1:18",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 138,
+      "pdf_pages": [
+        275,
+        276
+      ],
+      "front": "west",
+      "folio": "137",
+      "tab": "HEBREWS",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "hebrews",
+          "from": "11:12",
+          "to": "11:29"
+        },
+        {
+          "book": "2timothy",
+          "from": "2:1",
+          "to": "2:14",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 139,
+      "pdf_pages": [
+        277,
+        278
+      ],
+      "front": "west",
+      "folio": "138",
+      "tab": "HEBREWS",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "hebrews",
+          "from": "11:29",
+          "to": "12:5"
+        },
+        {
+          "book": "2timothy",
+          "from": "2:14",
+          "to": "2:23",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 140,
+      "pdf_pages": [
+        279,
+        280
+      ],
+      "front": "west",
+      "folio": "139",
+      "tab": "HEBREWS",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "hebrews",
+          "from": "12:5",
+          "to": "12:19"
+        },
+        {
+          "book": "2timothy",
+          "from": "2:23",
+          "to": "3:9",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 141,
+      "pdf_pages": [
+        281,
+        282
+      ],
+      "front": "west",
+      "folio": "140",
+      "tab": "HEBREWS",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "hebrews",
+          "from": "12:19",
+          "to": "13:7"
+        },
+        {
+          "book": "2timothy",
+          "from": "3:9",
+          "to": "4:2",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 142,
+      "pdf_pages": [
+        283,
+        284
+      ],
+      "front": "west",
+      "folio": "141",
+      "tab": "HEBREWS",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "hebrews",
+          "from": "13:7",
+          "to": "13:24"
+        },
+        {
+          "book": "2timothy",
+          "from": "4:2",
+          "to": "4:13",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 143,
+      "pdf_pages": [
+        285,
+        286
+      ],
+      "front": "west",
+      "folio": "142",
+      "tab": "HEBREWS",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "hebrews",
+          "from": "13:24",
+          "to": "13:25"
+        },
+        {
+          "book": "2timothy",
+          "from": "4:13",
+          "to": "4:22",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 144,
+      "pdf_pages": [
+        287,
+        288
+      ],
+      "front": "west",
+      "folio": "143",
+      "tab": "JUDE",
+      "position": 5,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "jude",
+          "from": "1:1",
+          "to": "1:16"
+        }
+      ]
+    },
+    {
+      "leaf": 145,
+      "pdf_pages": [
+        289,
+        290
+      ],
+      "front": "west",
+      "folio": "144",
+      "tab": "JUDE",
+      "position": 5,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "jude",
+          "from": "1:16",
+          "to": "1:25"
+        }
+      ]
+    },
+    {
+      "leaf": 146,
+      "pdf_pages": [
+        291,
+        292
+      ],
+      "front": "west",
+      "folio": "145",
+      "tab": "PHILIP",
+      "position": 6,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "philip",
+          "from": "prescript",
+          "to": "6"
+        }
+      ]
+    },
+    {
+      "leaf": 147,
+      "pdf_pages": [
+        293,
+        294
+      ],
+      "front": "west",
+      "folio": "146",
+      "tab": "PHILIP",
+      "position": 6,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "philip",
+          "from": "6",
+          "to": "11"
+        }
+      ]
+    },
+    {
+      "leaf": 148,
+      "pdf_pages": [
+        295,
+        296
+      ],
+      "front": "west",
+      "folio": "147",
+      "tab": "PHILIP",
+      "position": 6,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "philip",
+          "from": "11",
+          "to": "17"
+        }
+      ]
+    },
+    {
+      "leaf": 149,
+      "pdf_pages": [
+        297,
+        298
+      ],
+      "front": "west",
+      "folio": "148",
+      "tab": "PHILIP",
+      "position": 6,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "philip",
+          "from": "18",
+          "to": "24"
+        }
+      ]
+    },
+    {
+      "leaf": 150,
+      "pdf_pages": [
+        299,
+        300
+      ],
+      "front": "west",
+      "folio": "149",
+      "tab": "PHILIP",
+      "position": 6,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "philip",
+          "from": "25",
+          "to": "31"
+        }
+      ]
+    },
+    {
+      "leaf": 151,
+      "pdf_pages": [
+        301,
+        302
+      ],
+      "front": "west",
+      "folio": "150",
+      "tab": "PHILIP",
+      "position": 6,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "philip",
+          "from": "31",
+          "to": "41"
+        }
+      ]
+    },
+    {
+      "leaf": 152,
+      "pdf_pages": [
+        303,
+        304
+      ],
+      "front": "west",
+      "folio": "151",
+      "tab": "PHILIP",
+      "position": 6,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "philip",
+          "from": "41",
+          "to": "47"
+        }
+      ]
+    },
+    {
+      "leaf": 153,
+      "pdf_pages": [
+        305,
+        306
+      ],
+      "front": "west",
+      "folio": "152",
+      "tab": "PHILIP",
+      "position": 6,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "philip",
+          "from": "47",
+          "to": "52"
+        }
+      ]
+    },
+    {
+      "leaf": 154,
+      "pdf_pages": [
+        307,
+        308
+      ],
+      "front": "west",
+      "folio": "153",
+      "tab": "PHILIP",
+      "position": 6,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "philip",
+          "from": "53",
+          "to": "61"
+        }
+      ]
+    },
+    {
+      "leaf": 155,
+      "pdf_pages": [
+        309,
+        310
+      ],
+      "front": "west",
+      "folio": "154",
+      "tab": "PHILIP",
+      "position": 6,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "philip",
+          "from": "61",
+          "to": "68"
+        }
+      ]
+    },
+    {
+      "leaf": 156,
+      "pdf_pages": [
+        311,
+        312
+      ],
+      "front": "west",
+      "folio": "155",
+      "tab": "PHILIP",
+      "position": 6,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "philip",
+          "from": "68",
+          "to": "75"
+        }
+      ]
+    },
+    {
+      "leaf": 157,
+      "pdf_pages": [
+        313,
+        314
+      ],
+      "front": "west",
+      "folio": "156",
+      "tab": "PHILIP",
+      "position": 6,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "philip",
+          "from": "75",
+          "to": "80"
+        }
+      ]
+    },
+    {
+      "leaf": 158,
+      "pdf_pages": [
+        315,
+        316
+      ],
+      "front": "west",
+      "folio": "157",
+      "tab": "PHILIP",
+      "position": 6,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "philip",
+          "from": "80",
+          "to": "86"
+        }
+      ]
+    },
+    {
+      "leaf": 159,
+      "pdf_pages": [
+        317,
+        318
+      ],
+      "front": "west",
+      "folio": "158",
+      "tab": "PHILIP",
+      "position": 6,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "philip",
+          "from": "86",
+          "to": "91"
+        }
+      ]
+    },
+    {
+      "leaf": 160,
+      "pdf_pages": [
+        319,
+        320
+      ],
+      "front": "west",
+      "folio": "159",
+      "tab": "PHILIP",
+      "position": 6,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "philip",
+          "from": "91",
+          "to": "93"
+        }
+      ]
+    },
+    {
+      "leaf": 161,
+      "pdf_pages": [
+        321,
+        322
+      ],
+      "front": "west",
+      "folio": "160",
+      "tab": "PHILIP",
+      "position": 6,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "philip",
+          "from": "93",
+          "to": "96"
+        }
+      ]
+    },
+    {
+      "leaf": 162,
+      "pdf_pages": [
+        323,
+        324
+      ],
+      "front": "west",
+      "folio": "161",
+      "tab": "PHILIP",
+      "position": 6,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "philip",
+          "from": "96",
+          "to": "closing"
+        }
+      ]
+    },
+    {
+      "leaf": 163,
+      "pdf_pages": [
+        325,
+        326
+      ],
+      "front": "west",
+      "folio": "162",
+      "tab": "PHILIP",
+      "position": 6,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "philip",
+          "from": "closing",
+          "to": "subscript"
+        }
+      ]
+    },
+    {
+      "leaf": 164,
+      "pdf_pages": [
+        327,
+        328
+      ],
+      "front": "west",
+      "folio": "163",
+      "tab": "READER",
+      "position": 7,
+      "kind": "epigraph",
+      "spans": []
+    },
+    {
+      "leaf": 165,
+      "pdf_pages": [
+        329,
+        330
+      ],
+      "front": "west",
+      "folio": "164",
+      "tab": "READER",
+      "position": 7,
+      "kind": "ruled",
+      "spans": []
+    },
+    {
+      "leaf": 166,
+      "pdf_pages": [
+        331,
+        332
+      ],
+      "front": "west",
+      "folio": "165",
+      "tab": "READER",
+      "position": 7,
+      "kind": "ruled",
+      "spans": []
+    },
+    {
+      "leaf": 167,
+      "pdf_pages": [
+        333,
+        334
+      ],
+      "front": "west",
+      "folio": "166",
+      "tab": "READER",
+      "position": 7,
+      "kind": "ruled",
+      "spans": []
+    },
+    {
+      "leaf": 168,
+      "pdf_pages": [
+        335,
+        336
+      ],
+      "front": "west",
+      "folio": "167",
+      "tab": "READER",
+      "position": 7,
+      "kind": "ruled",
+      "spans": []
+    },
+    {
+      "leaf": 169,
+      "pdf_pages": [
+        337,
+        338
+      ],
+      "front": "west",
+      "folio": "168",
+      "tab": "READER",
+      "position": 7,
+      "kind": "ruled",
+      "spans": []
+    },
+    {
+      "leaf": 170,
+      "pdf_pages": [
+        339,
+        340
+      ],
+      "front": "west",
+      "folio": "169",
+      "tab": "READER",
+      "position": 7,
+      "kind": "ruled",
+      "spans": []
+    },
+    {
+      "leaf": 171,
+      "pdf_pages": [
+        341,
+        342
+      ],
+      "front": "west",
+      "folio": "170",
+      "tab": "READER",
+      "position": 7,
+      "kind": "ruled",
+      "spans": []
+    },
+    {
+      "leaf": 172,
+      "pdf_pages": [
+        343,
+        344
+      ],
+      "front": "west",
+      "folio": "171",
+      "tab": "READER",
+      "position": 7,
+      "kind": "ruled",
+      "spans": []
+    },
+    {
+      "leaf": 173,
+      "pdf_pages": [
+        345,
+        346
+      ],
+      "front": "west",
+      "folio": "172",
+      "tab": "READER",
+      "position": 7,
+      "kind": "ruled",
+      "spans": []
+    },
+    {
+      "leaf": 174,
+      "pdf_pages": [
+        347,
+        348
+      ],
+      "front": "west",
+      "folio": "173",
+      "tab": "READER",
+      "position": 7,
+      "kind": "ruled",
+      "spans": [
+        {
+          "book": "thomas",
+          "from": "prologue",
+          "to": "3",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "incipit",
+          "to": "3",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 175,
+      "pdf_pages": [
+        349,
+        350
+      ],
+      "front": "west",
+      "folio": "174",
+      "tab": "READER",
+      "position": 7,
+      "kind": "ruled",
+      "spans": [
+        {
+          "book": "thomas",
+          "from": "3",
+          "to": "4",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "3",
+          "to": "4",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 176,
+      "pdf_pages": [
+        351,
+        352
+      ],
+      "front": "west",
+      "folio": "175",
+      "tab": "READER",
+      "position": 7,
+      "kind": "ruled",
+      "spans": [
+        {
+          "book": "thomas",
+          "from": "4",
+          "to": "6",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "4",
+          "to": "6",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 177,
+      "pdf_pages": [
+        353,
+        354
+      ],
+      "front": "west",
+      "folio": "176",
+      "tab": "READER",
+      "position": 7,
+      "kind": "ruled",
+      "spans": [
+        {
+          "book": "thomas",
+          "from": "6",
+          "to": "8",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "7",
+          "to": "8",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 178,
+      "pdf_pages": [
+        355,
+        356
+      ],
+      "front": "west",
+      "folio": "177",
+      "tab": "READER",
+      "position": 7,
+      "kind": "ruled",
+      "spans": [
+        {
+          "book": "thomas",
+          "from": "9",
+          "to": "10",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "9",
+          "to": "10",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 179,
+      "pdf_pages": [
+        357,
+        358
+      ],
+      "front": "west",
+      "folio": "178",
+      "tab": "READER",
+      "position": 7,
+      "kind": "ruled",
+      "spans": [
+        {
+          "book": "thomas",
+          "from": "11",
+          "to": "12",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "11",
+          "to": "12",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 180,
+      "pdf_pages": [
+        359,
+        360
+      ],
+      "front": "west",
+      "folio": "179",
+      "tab": "READER",
+      "position": 7,
+      "kind": "ruled",
+      "spans": [
+        {
+          "book": "thomas",
+          "from": "12",
+          "to": "13",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "13",
+          "to": "13",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 181,
+      "pdf_pages": [
+        361,
+        362
+      ],
+      "front": "west",
+      "folio": "180",
+      "tab": "READER",
+      "position": 7,
+      "kind": "ruled",
+      "spans": [
+        {
+          "book": "thomas",
+          "from": "13",
+          "to": "14",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "13",
+          "to": "14",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 182,
+      "pdf_pages": [
+        363,
+        364
+      ],
+      "front": "west",
+      "folio": "181",
+      "tab": "READER",
+      "position": 7,
+      "kind": "ruled",
+      "spans": [
+        {
+          "book": "thomas",
+          "from": "14",
+          "to": "16",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "14",
+          "to": "16",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 183,
+      "pdf_pages": [
+        365,
+        366
+      ],
+      "front": "west",
+      "folio": "182",
+      "tab": "READER",
+      "position": 7,
+      "kind": "ruled",
+      "spans": [
+        {
+          "book": "thomas",
+          "from": "17",
+          "to": "18",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "16",
+          "to": "18",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 184,
+      "pdf_pages": [
+        367,
+        368
+      ],
+      "front": "west",
+      "folio": "183",
+      "tab": "READER",
+      "position": 7,
+      "kind": "ruled",
+      "spans": [
+        {
+          "book": "thomas",
+          "from": "18",
+          "to": "20",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "18",
+          "to": "20",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 185,
+      "pdf_pages": [
+        369,
+        370
+      ],
+      "front": "west",
+      "folio": "184",
+      "tab": "READER",
+      "position": 7,
+      "kind": "ruled",
+      "spans": [
+        {
+          "book": "thomas",
+          "from": "20",
+          "to": "21",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "20",
+          "to": "21",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 186,
+      "pdf_pages": [
+        371,
+        372
+      ],
+      "front": "west",
+      "folio": "185",
+      "tab": "READER",
+      "position": 7,
+      "kind": "ruled",
+      "spans": [
+        {
+          "book": "thomas",
+          "from": "21",
+          "to": "22",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "21",
+          "to": "22",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 187,
+      "pdf_pages": [
+        373,
+        374
+      ],
+      "front": "west",
+      "folio": "186",
+      "tab": "READER",
+      "position": 7,
+      "kind": "ruled",
+      "spans": [
+        {
+          "book": "thomas",
+          "from": "22",
+          "to": "22",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "22",
+          "to": "22",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 188,
+      "pdf_pages": [
+        375,
+        376
+      ],
+      "front": "west",
+      "folio": "187",
+      "tab": "READER",
+      "position": 7,
+      "kind": "ruled",
+      "spans": [
+        {
+          "book": "thomas",
+          "from": "23",
+          "to": "25",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "22",
+          "to": "25",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 189,
+      "pdf_pages": [
+        377,
+        378
+      ],
+      "front": "west",
+      "folio": "188",
+      "tab": "READER",
+      "position": 7,
+      "kind": "ruled",
+      "spans": [
+        {
+          "book": "thomas",
+          "from": "25",
+          "to": "28",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "25",
+          "to": "28",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 190,
+      "pdf_pages": [
+        379,
+        380
+      ],
+      "front": "west",
+      "folio": "189",
+      "tab": "READER",
+      "position": 7,
+      "kind": "ruled",
+      "spans": [
+        {
+          "book": "thomas",
+          "from": "28",
+          "to": "29",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "28",
+          "to": "29",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 191,
+      "pdf_pages": [
+        381,
+        382
+      ],
+      "front": "east",
+      "folio": "188",
+      "tab": "COLOSSAE",
+      "position": 7,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "colossians",
+          "from": "4:10",
+          "to": "4:18"
+        },
+        {
+          "book": "thomas",
+          "from": "30",
+          "to": "33",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "30",
+          "to": "33",
+          "inset": true
+        },
+        {
+          "book": "philemon",
+          "from": "1:22",
+          "to": "1:25",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 192,
+      "pdf_pages": [
+        383,
+        384
+      ],
+      "front": "east",
+      "folio": "187",
+      "tab": "COLOSSAE",
+      "position": 7,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "colossians",
+          "from": "3:20",
+          "to": "4:10"
+        },
+        {
+          "book": "thomas",
+          "from": "33",
+          "to": "35",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "33",
+          "to": "35",
+          "inset": true
+        },
+        {
+          "book": "philemon",
+          "from": "1:19",
+          "to": "1:22",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 193,
+      "pdf_pages": [
+        385,
+        386
+      ],
+      "front": "east",
+      "folio": "186",
+      "tab": "COLOSSAE",
+      "position": 7,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "colossians",
+          "from": "3:4",
+          "to": "3:20"
+        },
+        {
+          "book": "thomas",
+          "from": "36",
+          "to": "37",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "35",
+          "to": "37",
+          "inset": true
+        },
+        {
+          "book": "philemon",
+          "from": "1:15",
+          "to": "1:19",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 194,
+      "pdf_pages": [
+        387,
+        388
+      ],
+      "front": "east",
+      "folio": "185",
+      "tab": "COLOSSAE",
+      "position": 7,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "colossians",
+          "from": "2:12",
+          "to": "3:4"
+        },
+        {
+          "book": "thomas",
+          "from": "37",
+          "to": "39",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "37",
+          "to": "39",
+          "inset": true
+        },
+        {
+          "book": "philemon",
+          "from": "1:11",
+          "to": "1:15",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 195,
+      "pdf_pages": [
+        389,
+        390
+      ],
+      "front": "east",
+      "folio": "184",
+      "tab": "COLOSSAE",
+      "position": 7,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "colossians",
+          "from": "1:27",
+          "to": "2:12"
+        },
+        {
+          "book": "thomas",
+          "from": "39",
+          "to": "41",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "39",
+          "to": "41",
+          "inset": true
+        },
+        {
+          "book": "philemon",
+          "from": "1:7",
+          "to": "1:11",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 196,
+      "pdf_pages": [
+        391,
+        392
+      ],
+      "front": "east",
+      "folio": "183",
+      "tab": "COLOSSAE",
+      "position": 7,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "colossians",
+          "from": "1:13",
+          "to": "1:27"
+        },
+        {
+          "book": "thomas",
+          "from": "42",
+          "to": "44",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "41",
+          "to": "44",
+          "inset": true
+        },
+        {
+          "book": "philemon",
+          "from": "1:3",
+          "to": "1:7",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 197,
+      "pdf_pages": [
+        393,
+        394
+      ],
+      "front": "east",
+      "folio": "182",
+      "tab": "COLOSSAE",
+      "position": 7,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "colossians",
+          "from": "1:1",
+          "to": "1:13"
+        },
+        {
+          "book": "thomas",
+          "from": "44",
+          "to": "46",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "45",
+          "to": "46",
+          "inset": true
+        },
+        {
+          "book": "philemon",
+          "from": "1:1",
+          "to": "1:3",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 198,
+      "pdf_pages": [
+        395,
+        396
+      ],
+      "front": "east",
+      "folio": "181",
+      "tab": "PHILIPPI",
+      "position": 6,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "philippians",
+          "from": "4:7",
+          "to": "4:23"
+        },
+        {
+          "book": "thomas",
+          "from": "46",
+          "to": "47",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "46",
+          "to": "47",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 199,
+      "pdf_pages": [
+        397,
+        398
+      ],
+      "front": "east",
+      "folio": "180",
+      "tab": "PHILIPPI",
+      "position": 6,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "philippians",
+          "from": "3:10",
+          "to": "4:7"
+        },
+        {
+          "book": "thomas",
+          "from": "47",
+          "to": "50",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "47",
+          "to": "50",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 200,
+      "pdf_pages": [
+        399,
+        400
+      ],
+      "front": "east",
+      "folio": "179",
+      "tab": "PHILIPPI",
+      "position": 6,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "philippians",
+          "from": "2:23",
+          "to": "3:10"
+        },
+        {
+          "book": "thomas",
+          "from": "50",
+          "to": "52",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "50",
+          "to": "52",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 201,
+      "pdf_pages": [
+        401,
+        402
+      ],
+      "front": "east",
+      "folio": "178",
+      "tab": "PHILIPPI",
+      "position": 6,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "philippians",
+          "from": "2:3",
+          "to": "2:23"
+        },
+        {
+          "book": "thomas",
+          "from": "52",
+          "to": "54",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "52",
+          "to": "54",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 202,
+      "pdf_pages": [
+        403,
+        404
+      ],
+      "front": "east",
+      "folio": "177",
+      "tab": "PHILIPPI",
+      "position": 6,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "philippians",
+          "from": "1:16",
+          "to": "2:3"
+        },
+        {
+          "book": "thomas",
+          "from": "54",
+          "to": "57",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "54",
+          "to": "57",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 203,
+      "pdf_pages": [
+        405,
+        406
+      ],
+      "front": "east",
+      "folio": "176",
+      "tab": "PHILIPPI",
+      "position": 6,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "philippians",
+          "from": "1:1",
+          "to": "1:16"
+        },
+        {
+          "book": "thomas",
+          "from": "57",
+          "to": "59",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "57",
+          "to": "59",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 204,
+      "pdf_pages": [
+        407,
+        408
+      ],
+      "front": "east",
+      "folio": "175",
+      "tab": "EPHESUS",
+      "position": 5,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "ephesians",
+          "from": "6:18",
+          "to": "6:24"
+        },
+        {
+          "book": "thomas",
+          "from": "59",
+          "to": "61",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "59",
+          "to": "61",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 205,
+      "pdf_pages": [
+        409,
+        410
+      ],
+      "front": "east",
+      "folio": "174",
+      "tab": "EPHESUS",
+      "position": 5,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "ephesians",
+          "from": "5:33",
+          "to": "6:18"
+        },
+        {
+          "book": "thomas",
+          "from": "61",
+          "to": "62",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "61",
+          "to": "62",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 206,
+      "pdf_pages": [
+        411,
+        412
+      ],
+      "front": "east",
+      "folio": "173",
+      "tab": "EPHESUS",
+      "position": 5,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "ephesians",
+          "from": "5:11",
+          "to": "5:33"
+        },
+        {
+          "book": "thomas",
+          "from": "63",
+          "to": "64",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "62",
+          "to": "64",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 207,
+      "pdf_pages": [
+        413,
+        414
+      ],
+      "front": "east",
+      "folio": "172",
+      "tab": "EPHESUS",
+      "position": 5,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "ephesians",
+          "from": "4:22",
+          "to": "5:11"
+        },
+        {
+          "book": "thomas",
+          "from": "64",
+          "to": "64",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "64",
+          "to": "64",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 208,
+      "pdf_pages": [
+        415,
+        416
+      ],
+      "front": "east",
+      "folio": "171",
+      "tab": "EPHESUS",
+      "position": 5,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "ephesians",
+          "from": "4:4",
+          "to": "4:22"
+        },
+        {
+          "book": "thomas",
+          "from": "64",
+          "to": "65",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "64",
+          "to": "65",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 209,
+      "pdf_pages": [
+        417,
+        418
+      ],
+      "front": "east",
+      "folio": "170",
+      "tab": "EPHESUS",
+      "position": 5,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "ephesians",
+          "from": "3:6",
+          "to": "4:4"
+        },
+        {
+          "book": "thomas",
+          "from": "65",
+          "to": "66",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "65",
+          "to": "66",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 210,
+      "pdf_pages": [
+        419,
+        420
+      ],
+      "front": "east",
+      "folio": "169",
+      "tab": "EPHESUS",
+      "position": 5,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "ephesians",
+          "from": "2:10",
+          "to": "3:6"
+        },
+        {
+          "book": "thomas",
+          "from": "66",
+          "to": "69",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "67",
+          "to": "69",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 211,
+      "pdf_pages": [
+        421,
+        422
+      ],
+      "front": "east",
+      "folio": "168",
+      "tab": "EPHESUS",
+      "position": 5,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "ephesians",
+          "from": "1:15",
+          "to": "2:10"
+        },
+        {
+          "book": "thomas",
+          "from": "70",
+          "to": "73",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "70",
+          "to": "73",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 212,
+      "pdf_pages": [
+        423,
+        424
+      ],
+      "front": "east",
+      "folio": "167",
+      "tab": "EPHESUS",
+      "position": 5,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "ephesians",
+          "from": "1:1",
+          "to": "1:15"
+        },
+        {
+          "book": "thomas",
+          "from": "73",
+          "to": "76",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "73",
+          "to": "76",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 213,
+      "pdf_pages": [
+        425,
+        426
+      ],
+      "front": "east",
+      "folio": "166",
+      "tab": "CORINTH",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "2corinthians",
+          "from": "13:12",
+          "to": "13:14"
+        },
+        {
+          "book": "thomas",
+          "from": "76",
+          "to": "78",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "77",
+          "to": "78",
+          "inset": true
+        },
+        {
+          "book": "titus",
+          "from": "3:12",
+          "to": "3:15",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 214,
+      "pdf_pages": [
+        427,
+        428
+      ],
+      "front": "east",
+      "folio": "165",
+      "tab": "CORINTH",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "2corinthians",
+          "from": "12:21",
+          "to": "13:12"
+        },
+        {
+          "book": "thomas",
+          "from": "78",
+          "to": "80",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "78",
+          "to": "80",
+          "inset": true
+        },
+        {
+          "book": "titus",
+          "from": "3:8",
+          "to": "3:12",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 215,
+      "pdf_pages": [
+        429,
+        430
+      ],
+      "front": "east",
+      "folio": "164",
+      "tab": "CORINTH",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "2corinthians",
+          "from": "12:11",
+          "to": "12:21"
+        },
+        {
+          "book": "thomas",
+          "from": "80",
+          "to": "84",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "80",
+          "to": "84",
+          "inset": true
+        },
+        {
+          "book": "titus",
+          "from": "3:4",
+          "to": "3:8",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 216,
+      "pdf_pages": [
+        431,
+        432
+      ],
+      "front": "east",
+      "folio": "163",
+      "tab": "CORINTH",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "2corinthians",
+          "from": "11:32",
+          "to": "12:10"
+        },
+        {
+          "book": "thomas",
+          "from": "84",
+          "to": "86",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "84",
+          "to": "86",
+          "inset": true
+        },
+        {
+          "book": "titus",
+          "from": "2:15",
+          "to": "3:3",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 217,
+      "pdf_pages": [
+        433,
+        434
+      ],
+      "front": "east",
+      "folio": "162",
+      "tab": "CORINTH",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "2corinthians",
+          "from": "11:16",
+          "to": "11:31"
+        },
+        {
+          "book": "thomas",
+          "from": "87",
+          "to": "89",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "86",
+          "to": "89",
+          "inset": true
+        },
+        {
+          "book": "titus",
+          "from": "2:11",
+          "to": "2:15",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 218,
+      "pdf_pages": [
+        435,
+        436
+      ],
+      "front": "east",
+      "folio": "161",
+      "tab": "CORINTH",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "2corinthians",
+          "from": "11:3",
+          "to": "11:16"
+        },
+        {
+          "book": "thomas",
+          "from": "89",
+          "to": "92",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "89",
+          "to": "92",
+          "inset": true
+        },
+        {
+          "book": "titus",
+          "from": "2:6",
+          "to": "2:10",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 219,
+      "pdf_pages": [
+        437,
+        438
+      ],
+      "front": "east",
+      "folio": "160",
+      "tab": "CORINTH",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "2corinthians",
+          "from": "10:8",
+          "to": "11:3"
+        },
+        {
+          "book": "thomas",
+          "from": "92",
+          "to": "95",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "92",
+          "to": "95",
+          "inset": true
+        },
+        {
+          "book": "titus",
+          "from": "2:2",
+          "to": "2:6",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 220,
+      "pdf_pages": [
+        439,
+        440
+      ],
+      "front": "east",
+      "folio": "159",
+      "tab": "CORINTH",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "2corinthians",
+          "from": "9:11",
+          "to": "10:8"
+        },
+        {
+          "book": "thomas",
+          "from": "96",
+          "to": "97",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "95",
+          "to": "97",
+          "inset": true
+        },
+        {
+          "book": "titus",
+          "from": "1:14",
+          "to": "2:2",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 221,
+      "pdf_pages": [
+        441,
+        442
+      ],
+      "front": "east",
+      "folio": "158",
+      "tab": "CORINTH",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "2corinthians",
+          "from": "8:24",
+          "to": "9:11"
+        },
+        {
+          "book": "thomas",
+          "from": "98",
+          "to": "99",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "97",
+          "to": "99",
+          "inset": true
+        },
+        {
+          "book": "titus",
+          "from": "1:10",
+          "to": "1:14",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 222,
+      "pdf_pages": [
+        443,
+        444
+      ],
+      "front": "east",
+      "folio": "157",
+      "tab": "CORINTH",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "2corinthians",
+          "from": "8:10",
+          "to": "8:23"
+        },
+        {
+          "book": "thomas",
+          "from": "100",
+          "to": "102",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "99",
+          "to": "102",
+          "inset": true
+        },
+        {
+          "book": "titus",
+          "from": "1:6",
+          "to": "1:10",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 223,
+      "pdf_pages": [
+        445,
+        446
+      ],
+      "front": "east",
+      "folio": "156",
+      "tab": "CORINTH",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "2corinthians",
+          "from": "7:13",
+          "to": "8:10"
+        },
+        {
+          "book": "thomas",
+          "from": "102",
+          "to": "105",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "102",
+          "to": "105",
+          "inset": true
+        },
+        {
+          "book": "titus",
+          "from": "1:3",
+          "to": "1:6",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 224,
+      "pdf_pages": [
+        447,
+        448
+      ],
+      "front": "east",
+      "folio": "155",
+      "tab": "CORINTH",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "2corinthians",
+          "from": "7:2",
+          "to": "7:13"
+        },
+        {
+          "book": "thomas",
+          "from": "105",
+          "to": "108",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "105",
+          "to": "108",
+          "inset": true
+        },
+        {
+          "book": "titus",
+          "from": "1:1",
+          "to": "1:3",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 225,
+      "pdf_pages": [
+        449,
+        450
+      ],
+      "front": "east",
+      "folio": "154",
+      "tab": "CORINTH",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "2corinthians",
+          "from": "6:2",
+          "to": "7:2"
+        },
+        {
+          "book": "thomas",
+          "from": "108",
+          "to": "110",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "108",
+          "to": "110",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 226,
+      "pdf_pages": [
+        451,
+        452
+      ],
+      "front": "east",
+      "folio": "153",
+      "tab": "CORINTH",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "2corinthians",
+          "from": "5:8",
+          "to": "6:2"
+        },
+        {
+          "book": "thomas",
+          "from": "110",
+          "to": "113",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "110",
+          "to": "113",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 227,
+      "pdf_pages": [
+        453,
+        454
+      ],
+      "front": "east",
+      "folio": "152",
+      "tab": "CORINTH",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "2corinthians",
+          "from": "4:7",
+          "to": "5:7"
+        },
+        {
+          "book": "thomas",
+          "from": "113",
+          "to": "subscript",
+          "inset": true
+        },
+        {
+          "book": "antioch",
+          "from": "113",
+          "to": "subscript",
+          "inset": true
+        }
+      ]
+    },
+    {
+      "leaf": 228,
+      "pdf_pages": [
+        455,
+        456
+      ],
+      "front": "east",
+      "folio": "151",
+      "tab": "CORINTH",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "2corinthians",
+          "from": "3:2",
+          "to": "4:7"
+        }
+      ]
+    },
+    {
+      "leaf": 229,
+      "pdf_pages": [
+        457,
+        458
+      ],
+      "front": "east",
+      "folio": "150",
+      "tab": "CORINTH",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "2corinthians",
+          "from": "1:18",
+          "to": "3:2"
+        }
+      ]
+    },
+    {
+      "leaf": 230,
+      "pdf_pages": [
+        459,
+        460
+      ],
+      "front": "east",
+      "folio": "149",
+      "tab": "CORINTH",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "2corinthians",
+          "from": "1:1",
+          "to": "1:18"
+        }
+      ]
+    },
+    {
+      "leaf": 231,
+      "pdf_pages": [
+        461,
+        462
+      ],
+      "front": "east",
+      "folio": "148",
+      "tab": "CORINTH",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "1corinthians",
+          "from": "16:15",
+          "to": "16:24"
+        }
+      ]
+    },
+    {
+      "leaf": 232,
+      "pdf_pages": [
+        463,
+        464
+      ],
+      "front": "east",
+      "folio": "147",
+      "tab": "CORINTH",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "1corinthians",
+          "from": "15:46",
+          "to": "16:15"
+        }
+      ]
+    },
+    {
+      "leaf": 233,
+      "pdf_pages": [
+        465,
+        466
+      ],
+      "front": "east",
+      "folio": "146",
+      "tab": "CORINTH",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "1corinthians",
+          "from": "15:17",
+          "to": "15:46"
+        }
+      ]
+    },
+    {
+      "leaf": 234,
+      "pdf_pages": [
+        467,
+        468
+      ],
+      "front": "east",
+      "folio": "145",
+      "tab": "CORINTH",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "1corinthians",
+          "from": "14:27",
+          "to": "15:16"
+        }
+      ]
+    },
+    {
+      "leaf": 235,
+      "pdf_pages": [
+        469,
+        470
+      ],
+      "front": "east",
+      "folio": "144",
+      "tab": "CORINTH",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "1corinthians",
+          "from": "14:5",
+          "to": "14:27"
+        }
+      ]
+    },
+    {
+      "leaf": 236,
+      "pdf_pages": [
+        471,
+        472
+      ],
+      "front": "east",
+      "folio": "143",
+      "tab": "CORINTH",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "1corinthians",
+          "from": "12:24",
+          "to": "14:5"
+        }
+      ]
+    },
+    {
+      "leaf": 237,
+      "pdf_pages": [
+        473,
+        474
+      ],
+      "front": "east",
+      "folio": "142",
+      "tab": "CORINTH",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "1corinthians",
+          "from": "11:30",
+          "to": "12:24"
+        }
+      ]
+    },
+    {
+      "leaf": 238,
+      "pdf_pages": [
+        475,
+        476
+      ],
+      "front": "east",
+      "folio": "141",
+      "tab": "CORINTH",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "1corinthians",
+          "from": "11:3",
+          "to": "11:30"
+        }
+      ]
+    },
+    {
+      "leaf": 239,
+      "pdf_pages": [
+        477,
+        478
+      ],
+      "front": "east",
+      "folio": "140",
+      "tab": "CORINTH",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "1corinthians",
+          "from": "10:10",
+          "to": "11:3"
+        }
+      ]
+    },
+    {
+      "leaf": 240,
+      "pdf_pages": [
+        479,
+        480
+      ],
+      "front": "east",
+      "folio": "139",
+      "tab": "CORINTH",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "1corinthians",
+          "from": "9:13",
+          "to": "10:10"
+        }
+      ]
+    },
+    {
+      "leaf": 241,
+      "pdf_pages": [
+        481,
+        482
+      ],
+      "front": "east",
+      "folio": "138",
+      "tab": "CORINTH",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "1corinthians",
+          "from": "8:1",
+          "to": "9:13"
+        }
+      ]
+    },
+    {
+      "leaf": 242,
+      "pdf_pages": [
+        483,
+        484
+      ],
+      "front": "east",
+      "folio": "137",
+      "tab": "CORINTH",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "1corinthians",
+          "from": "7:19",
+          "to": "8:1"
+        }
+      ]
+    },
+    {
+      "leaf": 243,
+      "pdf_pages": [
+        485,
+        486
+      ],
+      "front": "east",
+      "folio": "136",
+      "tab": "CORINTH",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "1corinthians",
+          "from": "6:15",
+          "to": "7:19"
+        }
+      ]
+    },
+    {
+      "leaf": 244,
+      "pdf_pages": [
+        487,
+        488
+      ],
+      "front": "east",
+      "folio": "135",
+      "tab": "CORINTH",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "1corinthians",
+          "from": "5:6",
+          "to": "6:15"
+        }
+      ]
+    },
+    {
+      "leaf": 245,
+      "pdf_pages": [
+        489,
+        490
+      ],
+      "front": "east",
+      "folio": "134",
+      "tab": "CORINTH",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "1corinthians",
+          "from": "4:4",
+          "to": "5:6"
+        }
+      ]
+    },
+    {
+      "leaf": 246,
+      "pdf_pages": [
+        491,
+        492
+      ],
+      "front": "east",
+      "folio": "133",
+      "tab": "CORINTH",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "1corinthians",
+          "from": "2:16",
+          "to": "4:4"
+        }
+      ]
+    },
+    {
+      "leaf": 247,
+      "pdf_pages": [
+        493,
+        494
+      ],
+      "front": "east",
+      "folio": "132",
+      "tab": "CORINTH",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "1corinthians",
+          "from": "1:23",
+          "to": "2:15"
+        }
+      ]
+    },
+    {
+      "leaf": 248,
+      "pdf_pages": [
+        495,
+        496
+      ],
+      "front": "east",
+      "folio": "131",
+      "tab": "CORINTH",
+      "position": 4,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "1corinthians",
+          "from": "1:1",
+          "to": "1:23"
+        }
+      ]
+    },
+    {
+      "leaf": 249,
+      "pdf_pages": [
+        497,
+        498
+      ],
+      "front": "east",
+      "folio": "130",
+      "tab": "ROME",
+      "position": 3,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "romans",
+          "from": "16:25",
+          "to": "16:27"
+        }
+      ]
+    },
+    {
+      "leaf": 250,
+      "pdf_pages": [
+        499,
+        500
+      ],
+      "front": "east",
+      "folio": "129",
+      "tab": "ROME",
+      "position": 3,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "romans",
+          "from": "15:31",
+          "to": "16:25"
+        }
+      ]
+    },
+    {
+      "leaf": 251,
+      "pdf_pages": [
+        501,
+        502
+      ],
+      "front": "east",
+      "folio": "128",
+      "tab": "ROME",
+      "position": 3,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "romans",
+          "from": "15:9",
+          "to": "15:31"
+        }
+      ]
+    },
+    {
+      "leaf": 252,
+      "pdf_pages": [
+        503,
+        504
+      ],
+      "front": "east",
+      "folio": "127",
+      "tab": "ROME",
+      "position": 3,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "romans",
+          "from": "14:6",
+          "to": "15:9"
+        }
+      ]
+    },
+    {
+      "leaf": 253,
+      "pdf_pages": [
+        505,
+        506
+      ],
+      "front": "east",
+      "folio": "126",
+      "tab": "ROME",
+      "position": 3,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "romans",
+          "from": "12:20",
+          "to": "14:6"
+        }
+      ]
+    },
+    {
+      "leaf": 254,
+      "pdf_pages": [
+        507,
+        508
+      ],
+      "front": "east",
+      "folio": "125",
+      "tab": "ROME",
+      "position": 3,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "romans",
+          "from": "11:31",
+          "to": "12:20"
+        }
+      ]
+    },
+    {
+      "leaf": 255,
+      "pdf_pages": [
+        509,
+        510
+      ],
+      "front": "east",
+      "folio": "124",
+      "tab": "ROME",
+      "position": 3,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "romans",
+          "from": "11:8",
+          "to": "11:30"
+        }
+      ]
+    },
+    {
+      "leaf": 256,
+      "pdf_pages": [
+        511,
+        512
+      ],
+      "front": "east",
+      "folio": "123",
+      "tab": "ROME",
+      "position": 3,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "romans",
+          "from": "10:6",
+          "to": "11:8"
+        }
+      ]
+    },
+    {
+      "leaf": 257,
+      "pdf_pages": [
+        513,
+        514
+      ],
+      "front": "east",
+      "folio": "122",
+      "tab": "ROME",
+      "position": 3,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "romans",
+          "from": "9:14",
+          "to": "10:6"
+        }
+      ]
+    },
+    {
+      "leaf": 258,
+      "pdf_pages": [
+        515,
+        516
+      ],
+      "front": "east",
+      "folio": "121",
+      "tab": "ROME",
+      "position": 3,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "romans",
+          "from": "8:27",
+          "to": "9:14"
+        }
+      ]
+    },
+    {
+      "leaf": 259,
+      "pdf_pages": [
+        517,
+        518
+      ],
+      "front": "east",
+      "folio": "120",
+      "tab": "ROME",
+      "position": 3,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "romans",
+          "from": "8:3",
+          "to": "8:27"
+        }
+      ]
+    },
+    {
+      "leaf": 260,
+      "pdf_pages": [
+        519,
+        520
+      ],
+      "front": "east",
+      "folio": "119",
+      "tab": "ROME",
+      "position": 3,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "romans",
+          "from": "7:3",
+          "to": "8:3"
+        }
+      ]
+    },
+    {
+      "leaf": 261,
+      "pdf_pages": [
+        521,
+        522
+      ],
+      "front": "east",
+      "folio": "118",
+      "tab": "ROME",
+      "position": 3,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "romans",
+          "from": "6:2",
+          "to": "7:3"
+        }
+      ]
+    },
+    {
+      "leaf": 262,
+      "pdf_pages": [
+        523,
+        524
+      ],
+      "front": "east",
+      "folio": "117",
+      "tab": "ROME",
+      "position": 3,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "romans",
+          "from": "4:25",
+          "to": "6:2"
+        }
+      ]
+    },
+    {
+      "leaf": 263,
+      "pdf_pages": [
+        525,
+        526
+      ],
+      "front": "east",
+      "folio": "116",
+      "tab": "ROME",
+      "position": 3,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "romans",
+          "from": "4:3",
+          "to": "4:25"
+        }
+      ]
+    },
+    {
+      "leaf": 264,
+      "pdf_pages": [
+        527,
+        528
+      ],
+      "front": "east",
+      "folio": "115",
+      "tab": "ROME",
+      "position": 3,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "romans",
+          "from": "3:8",
+          "to": "4:3"
+        }
+      ]
+    },
+    {
+      "leaf": 265,
+      "pdf_pages": [
+        529,
+        530
+      ],
+      "front": "east",
+      "folio": "114",
+      "tab": "ROME",
+      "position": 3,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "romans",
+          "from": "2:12",
+          "to": "3:8"
+        }
+      ]
+    },
+    {
+      "leaf": 266,
+      "pdf_pages": [
+        531,
+        532
+      ],
+      "front": "east",
+      "folio": "113",
+      "tab": "ROME",
+      "position": 3,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "romans",
+          "from": "1:21",
+          "to": "2:12"
+        }
+      ]
+    },
+    {
+      "leaf": 267,
+      "pdf_pages": [
+        533,
+        534
+      ],
+      "front": "east",
+      "folio": "112",
+      "tab": "ROME",
+      "position": 3,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "romans",
+          "from": "1:1",
+          "to": "1:21"
+        }
+      ]
+    },
+    {
+      "leaf": 268,
+      "pdf_pages": [
+        535,
+        536
+      ],
+      "front": "east",
+      "folio": "111",
+      "tab": "THESSALONICA",
+      "position": 2,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "2thessalonians",
+          "from": "3:16",
+          "to": "3:18"
+        }
+      ]
+    },
+    {
+      "leaf": 269,
+      "pdf_pages": [
+        537,
+        538
+      ],
+      "front": "east",
+      "folio": "110",
+      "tab": "THESSALONICA",
+      "position": 2,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "2thessalonians",
+          "from": "2:8",
+          "to": "3:16"
+        }
+      ]
+    },
+    {
+      "leaf": 270,
+      "pdf_pages": [
+        539,
+        540
+      ],
+      "front": "east",
+      "folio": "109",
+      "tab": "THESSALONICA",
+      "position": 2,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "2thessalonians",
+          "from": "1:1",
+          "to": "2:8"
+        }
+      ]
+    },
+    {
+      "leaf": 271,
+      "pdf_pages": [
+        541,
+        542
+      ],
+      "front": "east",
+      "folio": "108",
+      "tab": "THESSALONICA",
+      "position": 2,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "1thessalonians",
+          "from": "5:6",
+          "to": "5:28"
+        }
+      ]
+    },
+    {
+      "leaf": 272,
+      "pdf_pages": [
+        543,
+        544
+      ],
+      "front": "east",
+      "folio": "107",
+      "tab": "THESSALONICA",
+      "position": 2,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "1thessalonians",
+          "from": "3:13",
+          "to": "5:6"
+        }
+      ]
+    },
+    {
+      "leaf": 273,
+      "pdf_pages": [
+        545,
+        546
+      ],
+      "front": "east",
+      "folio": "106",
+      "tab": "THESSALONICA",
+      "position": 2,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "1thessalonians",
+          "from": "2:11",
+          "to": "3:13"
+        }
+      ]
+    },
+    {
+      "leaf": 274,
+      "pdf_pages": [
+        547,
+        548
+      ],
+      "front": "east",
+      "folio": "105",
+      "tab": "THESSALONICA",
+      "position": 2,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "1thessalonians",
+          "from": "1:1",
+          "to": "2:11"
+        }
+      ]
+    },
+    {
+      "leaf": 275,
+      "pdf_pages": [
+        549,
+        550
+      ],
+      "front": "east",
+      "folio": "104",
+      "tab": "GALATIA",
+      "position": 1,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "galatians",
+          "from": "6:18",
+          "to": "6:18"
+        }
+      ]
+    },
+    {
+      "leaf": 276,
+      "pdf_pages": [
+        551,
+        552
+      ],
+      "front": "east",
+      "folio": "103",
+      "tab": "GALATIA",
+      "position": 1,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "galatians",
+          "from": "5:16",
+          "to": "6:17"
+        }
+      ]
+    },
+    {
+      "leaf": 277,
+      "pdf_pages": [
+        553,
+        554
+      ],
+      "front": "east",
+      "folio": "102",
+      "tab": "GALATIA",
+      "position": 1,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "galatians",
+          "from": "4:20",
+          "to": "5:16"
+        }
+      ]
+    },
+    {
+      "leaf": 278,
+      "pdf_pages": [
+        555,
+        556
+      ],
+      "front": "east",
+      "folio": "101",
+      "tab": "GALATIA",
+      "position": 1,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "galatians",
+          "from": "3:21",
+          "to": "4:20"
+        }
+      ]
+    },
+    {
+      "leaf": 279,
+      "pdf_pages": [
+        557,
+        558
+      ],
+      "front": "east",
+      "folio": "100",
+      "tab": "GALATIA",
+      "position": 1,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "galatians",
+          "from": "2:20",
+          "to": "3:21"
+        }
+      ]
+    },
+    {
+      "leaf": 280,
+      "pdf_pages": [
+        559,
+        560
+      ],
+      "front": "east",
+      "folio": "99",
+      "tab": "GALATIA",
+      "position": 1,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "galatians",
+          "from": "1:23",
+          "to": "2:20"
+        }
+      ]
+    },
+    {
+      "leaf": 281,
+      "pdf_pages": [
+        561,
+        562
+      ],
+      "front": "east",
+      "folio": "98",
+      "tab": "GALATIA",
+      "position": 1,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "galatians",
+          "from": "1:1",
+          "to": "1:23"
+        }
+      ]
+    },
+    {
+      "leaf": 282,
+      "pdf_pages": [
+        563,
+        564
+      ],
+      "front": "east",
+      "folio": "97",
+      "tab": "MARK",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "mark",
+          "from": "16:18",
+          "to": "16:20"
+        }
+      ]
+    },
+    {
+      "leaf": 283,
+      "pdf_pages": [
+        565,
+        566
+      ],
+      "front": "east",
+      "folio": "96",
+      "tab": "MARK",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "mark",
+          "from": "15:40",
+          "to": "16:18"
+        }
+      ]
+    },
+    {
+      "leaf": 284,
+      "pdf_pages": [
+        567,
+        568
+      ],
+      "front": "east",
+      "folio": "95",
+      "tab": "MARK",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "mark",
+          "from": "15:12",
+          "to": "15:40"
+        }
+      ]
+    },
+    {
+      "leaf": 285,
+      "pdf_pages": [
+        569,
+        570
+      ],
+      "front": "east",
+      "folio": "94",
+      "tab": "MARK",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "mark",
+          "from": "14:57",
+          "to": "15:12"
+        }
+      ]
+    },
+    {
+      "leaf": 286,
+      "pdf_pages": [
+        571,
+        572
+      ],
+      "front": "east",
+      "folio": "93",
+      "tab": "MARK",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "mark",
+          "from": "14:30",
+          "to": "14:57"
+        }
+      ]
+    },
+    {
+      "leaf": 287,
+      "pdf_pages": [
+        573,
+        574
+      ],
+      "front": "east",
+      "folio": "92",
+      "tab": "MARK",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "mark",
+          "from": "14:4",
+          "to": "14:30"
+        }
+      ]
+    },
+    {
+      "leaf": 288,
+      "pdf_pages": [
+        575,
+        576
+      ],
+      "front": "east",
+      "folio": "91",
+      "tab": "MARK",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "mark",
+          "from": "13:14",
+          "to": "14:4"
+        }
+      ]
+    },
+    {
+      "leaf": 289,
+      "pdf_pages": [
+        577,
+        578
+      ],
+      "front": "east",
+      "folio": "90",
+      "tab": "MARK",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "mark",
+          "from": "12:35",
+          "to": "13:14"
+        }
+      ]
+    },
+    {
+      "leaf": 290,
+      "pdf_pages": [
+        579,
+        580
+      ],
+      "front": "east",
+      "folio": "89",
+      "tab": "MARK",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "mark",
+          "from": "12:13",
+          "to": "12:35"
+        }
+      ]
+    },
+    {
+      "leaf": 291,
+      "pdf_pages": [
+        581,
+        582
+      ],
+      "front": "east",
+      "folio": "88",
+      "tab": "MARK",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "mark",
+          "from": "11:20",
+          "to": "12:13"
+        }
+      ]
+    },
+    {
+      "leaf": 292,
+      "pdf_pages": [
+        583,
+        584
+      ],
+      "front": "east",
+      "folio": "87",
+      "tab": "MARK",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "mark",
+          "from": "10:48",
+          "to": "11:20"
+        }
+      ]
+    },
+    {
+      "leaf": 293,
+      "pdf_pages": [
+        585,
+        586
+      ],
+      "front": "east",
+      "folio": "86",
+      "tab": "MARK",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "mark",
+          "from": "10:26",
+          "to": "10:48"
+        }
+      ]
+    },
+    {
+      "leaf": 294,
+      "pdf_pages": [
+        587,
+        588
+      ],
+      "front": "east",
+      "folio": "85",
+      "tab": "MARK",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "mark",
+          "from": "9:50",
+          "to": "10:26"
+        }
+      ]
+    },
+    {
+      "leaf": 295,
+      "pdf_pages": [
+        589,
+        590
+      ],
+      "front": "east",
+      "folio": "84",
+      "tab": "MARK",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "mark",
+          "from": "9:25",
+          "to": "9:50"
+        }
+      ]
+    },
+    {
+      "leaf": 296,
+      "pdf_pages": [
+        591,
+        592
+      ],
+      "front": "east",
+      "folio": "83",
+      "tab": "MARK",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "mark",
+          "from": "9:1",
+          "to": "9:25"
+        }
+      ]
+    },
+    {
+      "leaf": 297,
+      "pdf_pages": [
+        593,
+        594
+      ],
+      "front": "east",
+      "folio": "82",
+      "tab": "MARK",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "mark",
+          "from": "8:13",
+          "to": "8:38"
+        }
+      ]
+    },
+    {
+      "leaf": 298,
+      "pdf_pages": [
+        595,
+        596
+      ],
+      "front": "east",
+      "folio": "81",
+      "tab": "MARK",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "mark",
+          "from": "7:25",
+          "to": "8:13"
+        }
+      ]
+    },
+    {
+      "leaf": 299,
+      "pdf_pages": [
+        597,
+        598
+      ],
+      "front": "east",
+      "folio": "80",
+      "tab": "MARK",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "mark",
+          "from": "7:1",
+          "to": "7:25"
+        }
+      ]
+    },
+    {
+      "leaf": 300,
+      "pdf_pages": [
+        599,
+        600
+      ],
+      "front": "east",
+      "folio": "79",
+      "tab": "MARK",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "mark",
+          "from": "6:31",
+          "to": "7:1"
+        }
+      ]
+    },
+    {
+      "leaf": 301,
+      "pdf_pages": [
+        601,
+        602
+      ],
+      "front": "east",
+      "folio": "78",
+      "tab": "MARK",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "mark",
+          "from": "6:7",
+          "to": "6:31"
+        }
+      ]
+    },
+    {
+      "leaf": 302,
+      "pdf_pages": [
+        603,
+        604
+      ],
+      "front": "east",
+      "folio": "77",
+      "tab": "MARK",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "mark",
+          "from": "5:27",
+          "to": "6:7"
+        }
+      ]
+    },
+    {
+      "leaf": 303,
+      "pdf_pages": [
+        605,
+        606
+      ],
+      "front": "east",
+      "folio": "76",
+      "tab": "MARK",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "mark",
+          "from": "5:2",
+          "to": "5:27"
+        }
+      ]
+    },
+    {
+      "leaf": 304,
+      "pdf_pages": [
+        607,
+        608
+      ],
+      "front": "east",
+      "folio": "75",
+      "tab": "MARK",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "mark",
+          "from": "4:17",
+          "to": "5:1"
+        }
+      ]
+    },
+    {
+      "leaf": 305,
+      "pdf_pages": [
+        609,
+        610
+      ],
+      "front": "east",
+      "folio": "74",
+      "tab": "MARK",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "mark",
+          "from": "3:25",
+          "to": "4:17"
+        }
+      ]
+    },
+    {
+      "leaf": 306,
+      "pdf_pages": [
+        611,
+        612
+      ],
+      "front": "east",
+      "folio": "73",
+      "tab": "MARK",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "mark",
+          "from": "2:26",
+          "to": "3:25"
+        }
+      ]
+    },
+    {
+      "leaf": 307,
+      "pdf_pages": [
+        613,
+        614
+      ],
+      "front": "east",
+      "folio": "72",
+      "tab": "MARK",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "mark",
+          "from": "2:4",
+          "to": "2:25"
+        }
+      ]
+    },
+    {
+      "leaf": 308,
+      "pdf_pages": [
+        615,
+        616
+      ],
+      "front": "east",
+      "folio": "71",
+      "tab": "MARK",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "mark",
+          "from": "1:23",
+          "to": "2:4"
+        }
+      ]
+    },
+    {
+      "leaf": 309,
+      "pdf_pages": [
+        617,
+        618
+      ],
+      "front": "east",
+      "folio": "70",
+      "tab": "MARK",
+      "position": "top",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "mark",
+          "from": "1:1",
+          "to": "1:23"
+        }
+      ]
+    },
+    {
+      "leaf": 310,
+      "pdf_pages": [
+        619,
+        620
+      ],
+      "front": "east",
+      "folio": "69",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "24:46",
+          "to": "24:53"
+        }
+      ]
+    },
+    {
+      "leaf": 311,
+      "pdf_pages": [
+        621,
+        622
+      ],
+      "front": "east",
+      "folio": "68",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "24:18",
+          "to": "24:46"
+        }
+      ]
+    },
+    {
+      "leaf": 312,
+      "pdf_pages": [
+        623,
+        624
+      ],
+      "front": "east",
+      "folio": "67",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "23:47",
+          "to": "24:18"
+        }
+      ]
+    },
+    {
+      "leaf": 313,
+      "pdf_pages": [
+        625,
+        626
+      ],
+      "front": "east",
+      "folio": "66",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "23:19",
+          "to": "23:47"
+        }
+      ]
+    },
+    {
+      "leaf": 314,
+      "pdf_pages": [
+        627,
+        628
+      ],
+      "front": "east",
+      "folio": "65",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "22:61",
+          "to": "23:19"
+        }
+      ]
+    },
+    {
+      "leaf": 315,
+      "pdf_pages": [
+        629,
+        630
+      ],
+      "front": "east",
+      "folio": "64",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "22:36",
+          "to": "22:61"
+        }
+      ]
+    },
+    {
+      "leaf": 316,
+      "pdf_pages": [
+        631,
+        632
+      ],
+      "front": "east",
+      "folio": "63",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "22:7",
+          "to": "22:35"
+        }
+      ]
+    },
+    {
+      "leaf": 317,
+      "pdf_pages": [
+        633,
+        634
+      ],
+      "front": "east",
+      "folio": "62",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "21:17",
+          "to": "22:7"
+        }
+      ]
+    },
+    {
+      "leaf": 318,
+      "pdf_pages": [
+        635,
+        636
+      ],
+      "front": "east",
+      "folio": "61",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "20:36",
+          "to": "21:17"
+        }
+      ]
+    },
+    {
+      "leaf": 319,
+      "pdf_pages": [
+        637,
+        638
+      ],
+      "front": "east",
+      "folio": "60",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "20:9",
+          "to": "20:36"
+        }
+      ]
+    },
+    {
+      "leaf": 320,
+      "pdf_pages": [
+        639,
+        640
+      ],
+      "front": "east",
+      "folio": "59",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "19:30",
+          "to": "20:9"
+        }
+      ]
+    },
+    {
+      "leaf": 321,
+      "pdf_pages": [
+        641,
+        642
+      ],
+      "front": "east",
+      "folio": "58",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "19:5",
+          "to": "19:30"
+        }
+      ]
+    },
+    {
+      "leaf": 322,
+      "pdf_pages": [
+        643,
+        644
+      ],
+      "front": "east",
+      "folio": "57",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "18:19",
+          "to": "19:5"
+        }
+      ]
+    },
+    {
+      "leaf": 323,
+      "pdf_pages": [
+        645,
+        646
+      ],
+      "front": "east",
+      "folio": "56",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "17:30",
+          "to": "18:19"
+        }
+      ]
+    },
+    {
+      "leaf": 324,
+      "pdf_pages": [
+        647,
+        648
+      ],
+      "front": "east",
+      "folio": "55",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "17:4",
+          "to": "17:30"
+        }
+      ]
+    },
+    {
+      "leaf": 325,
+      "pdf_pages": [
+        649,
+        650
+      ],
+      "front": "east",
+      "folio": "54",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "16:12",
+          "to": "17:4"
+        }
+      ]
+    },
+    {
+      "leaf": 326,
+      "pdf_pages": [
+        651,
+        652
+      ],
+      "front": "east",
+      "folio": "53",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "15:21",
+          "to": "16:12"
+        }
+      ]
+    },
+    {
+      "leaf": 327,
+      "pdf_pages": [
+        653,
+        654
+      ],
+      "front": "east",
+      "folio": "52",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "14:30",
+          "to": "15:21"
+        }
+      ]
+    },
+    {
+      "leaf": 328,
+      "pdf_pages": [
+        655,
+        656
+      ],
+      "front": "east",
+      "folio": "51",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "14:7",
+          "to": "14:30"
+        }
+      ]
+    },
+    {
+      "leaf": 329,
+      "pdf_pages": [
+        657,
+        658
+      ],
+      "front": "east",
+      "folio": "50",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "13:17",
+          "to": "14:7"
+        }
+      ]
+    },
+    {
+      "leaf": 330,
+      "pdf_pages": [
+        659,
+        660
+      ],
+      "front": "east",
+      "folio": "49",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "12:53",
+          "to": "13:17"
+        }
+      ]
+    },
+    {
+      "leaf": 331,
+      "pdf_pages": [
+        661,
+        662
+      ],
+      "front": "east",
+      "folio": "48",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "12:29",
+          "to": "12:53"
+        }
+      ]
+    },
+    {
+      "leaf": 332,
+      "pdf_pages": [
+        663,
+        664
+      ],
+      "front": "east",
+      "folio": "47",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "12:3",
+          "to": "12:29"
+        }
+      ]
+    },
+    {
+      "leaf": 333,
+      "pdf_pages": [
+        665,
+        666
+      ],
+      "front": "east",
+      "folio": "46",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "11:34",
+          "to": "12:3"
+        }
+      ]
+    },
+    {
+      "leaf": 334,
+      "pdf_pages": [
+        667,
+        668
+      ],
+      "front": "east",
+      "folio": "45",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "11:13",
+          "to": "11:34"
+        }
+      ]
+    },
+    {
+      "leaf": 335,
+      "pdf_pages": [
+        669,
+        670
+      ],
+      "front": "east",
+      "folio": "44",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "10:30",
+          "to": "11:13"
+        }
+      ]
+    },
+    {
+      "leaf": 336,
+      "pdf_pages": [
+        671,
+        672
+      ],
+      "front": "east",
+      "folio": "43",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "10:7",
+          "to": "10:30"
+        }
+      ]
+    },
+    {
+      "leaf": 337,
+      "pdf_pages": [
+        673,
+        674
+      ],
+      "front": "east",
+      "folio": "42",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "9:42",
+          "to": "10:7"
+        }
+      ]
+    },
+    {
+      "leaf": 338,
+      "pdf_pages": [
+        675,
+        676
+      ],
+      "front": "east",
+      "folio": "41",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "9:18",
+          "to": "9:42"
+        }
+      ]
+    },
+    {
+      "leaf": 339,
+      "pdf_pages": [
+        677,
+        678
+      ],
+      "front": "east",
+      "folio": "40",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "8:49",
+          "to": "9:18"
+        }
+      ]
+    },
+    {
+      "leaf": 340,
+      "pdf_pages": [
+        679,
+        680
+      ],
+      "front": "east",
+      "folio": "39",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "8:28",
+          "to": "8:49"
+        }
+      ]
+    },
+    {
+      "leaf": 341,
+      "pdf_pages": [
+        681,
+        682
+      ],
+      "front": "east",
+      "folio": "38",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "8:8",
+          "to": "8:28"
+        }
+      ]
+    },
+    {
+      "leaf": 342,
+      "pdf_pages": [
+        683,
+        684
+      ],
+      "front": "east",
+      "folio": "37",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "7:34",
+          "to": "8:8"
+        }
+      ]
+    },
+    {
+      "leaf": 343,
+      "pdf_pages": [
+        685,
+        686
+      ],
+      "front": "east",
+      "folio": "36",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "7:11",
+          "to": "7:34"
+        }
+      ]
+    },
+    {
+      "leaf": 344,
+      "pdf_pages": [
+        687,
+        688
+      ],
+      "front": "east",
+      "folio": "35",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "6:40",
+          "to": "7:11"
+        }
+      ]
+    },
+    {
+      "leaf": 345,
+      "pdf_pages": [
+        689,
+        690
+      ],
+      "front": "east",
+      "folio": "34",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "6:15",
+          "to": "6:40"
+        }
+      ]
+    },
+    {
+      "leaf": 346,
+      "pdf_pages": [
+        691,
+        692
+      ],
+      "front": "east",
+      "folio": "33",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "5:30",
+          "to": "6:15"
+        }
+      ]
+    },
+    {
+      "leaf": 347,
+      "pdf_pages": [
+        693,
+        694
+      ],
+      "front": "east",
+      "folio": "32",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "5:8",
+          "to": "5:30"
+        }
+      ]
+    },
+    {
+      "leaf": 348,
+      "pdf_pages": [
+        695,
+        696
+      ],
+      "front": "east",
+      "folio": "31",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "4:29",
+          "to": "5:8"
+        }
+      ]
+    },
+    {
+      "leaf": 349,
+      "pdf_pages": [
+        697,
+        698
+      ],
+      "front": "east",
+      "folio": "30",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "4:5",
+          "to": "4:29"
+        }
+      ]
+    },
+    {
+      "leaf": 350,
+      "pdf_pages": [
+        699,
+        700
+      ],
+      "front": "east",
+      "folio": "29",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "3:16",
+          "to": "4:5"
+        }
+      ]
+    },
+    {
+      "leaf": 351,
+      "pdf_pages": [
+        701,
+        702
+      ],
+      "front": "east",
+      "folio": "28",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "2:46",
+          "to": "3:16"
+        }
+      ]
+    },
+    {
+      "leaf": 352,
+      "pdf_pages": [
+        703,
+        704
+      ],
+      "front": "east",
+      "folio": "27",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "2:22",
+          "to": "2:46"
+        }
+      ]
+    },
+    {
+      "leaf": 353,
+      "pdf_pages": [
+        705,
+        706
+      ],
+      "front": "east",
+      "folio": "26",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "1:78",
+          "to": "2:21"
+        }
+      ]
+    },
+    {
+      "leaf": 354,
+      "pdf_pages": [
+        707,
+        708
+      ],
+      "front": "east",
+      "folio": "25",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "1:51",
+          "to": "1:77"
+        }
+      ]
+    },
+    {
+      "leaf": 355,
+      "pdf_pages": [
+        709,
+        710
+      ],
+      "front": "east",
+      "folio": "24",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "1:22",
+          "to": "1:50"
+        }
+      ]
+    },
+    {
+      "leaf": 356,
+      "pdf_pages": [
+        711,
+        712
+      ],
+      "front": "east",
+      "folio": "23",
+      "tab": "LUKE",
+      "position": "bottom",
+      "kind": "text",
+      "spans": [
+        {
+          "book": "luke",
+          "from": "1:1",
+          "to": "1:22"
+        }
+      ]
+    },
+    {
+      "leaf": 357,
+      "pdf_pages": [
+        713,
+        714
+      ],
+      "front": "east",
+      "folio": "22",
+      "tab": null,
+      "position": null,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "revelation",
+          "from": "22:16",
+          "to": "22:21"
+        }
+      ]
+    },
+    {
+      "leaf": 358,
+      "pdf_pages": [
+        715,
+        716
+      ],
+      "front": "east",
+      "folio": "21",
+      "tab": null,
+      "position": null,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "revelation",
+          "from": "21:20",
+          "to": "22:15"
+        }
+      ]
+    },
+    {
+      "leaf": 359,
+      "pdf_pages": [
+        717,
+        718
+      ],
+      "front": "east",
+      "folio": "20",
+      "tab": null,
+      "position": null,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "revelation",
+          "from": "20:14",
+          "to": "21:20"
+        }
+      ]
+    },
+    {
+      "leaf": 360,
+      "pdf_pages": [
+        719,
+        720
+      ],
+      "front": "east",
+      "folio": "19",
+      "tab": null,
+      "position": null,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "revelation",
+          "from": "19:18",
+          "to": "20:14"
+        }
+      ]
+    },
+    {
+      "leaf": 361,
+      "pdf_pages": [
+        721,
+        722
+      ],
+      "front": "east",
+      "folio": "18",
+      "tab": null,
+      "position": null,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "revelation",
+          "from": "18:23",
+          "to": "19:18"
+        }
+      ]
+    },
+    {
+      "leaf": 362,
+      "pdf_pages": [
+        723,
+        724
+      ],
+      "front": "east",
+      "folio": "17",
+      "tab": null,
+      "position": null,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "revelation",
+          "from": "18:6",
+          "to": "18:23"
+        }
+      ]
+    },
+    {
+      "leaf": 363,
+      "pdf_pages": [
+        725,
+        726
+      ],
+      "front": "east",
+      "folio": "16",
+      "tab": null,
+      "position": null,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "revelation",
+          "from": "17:5",
+          "to": "18:6"
+        }
+      ]
+    },
+    {
+      "leaf": 364,
+      "pdf_pages": [
+        727,
+        728
+      ],
+      "front": "east",
+      "folio": "15",
+      "tab": null,
+      "position": null,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "revelation",
+          "from": "16:6",
+          "to": "17:5"
+        }
+      ]
+    },
+    {
+      "leaf": 365,
+      "pdf_pages": [
+        729,
+        730
+      ],
+      "front": "east",
+      "folio": "14",
+      "tab": null,
+      "position": null,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "revelation",
+          "from": "14:15",
+          "to": "16:6"
+        }
+      ]
+    },
+    {
+      "leaf": 366,
+      "pdf_pages": [
+        731,
+        732
+      ],
+      "front": "east",
+      "folio": "13",
+      "tab": null,
+      "position": null,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "revelation",
+          "from": "13:16",
+          "to": "14:15"
+        }
+      ]
+    },
+    {
+      "leaf": 367,
+      "pdf_pages": [
+        733,
+        734
+      ],
+      "front": "east",
+      "folio": "12",
+      "tab": null,
+      "position": null,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "revelation",
+          "from": "12:14",
+          "to": "13:16"
+        }
+      ]
+    },
+    {
+      "leaf": 368,
+      "pdf_pages": [
+        735,
+        736
+      ],
+      "front": "east",
+      "folio": "11",
+      "tab": null,
+      "position": null,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "revelation",
+          "from": "11:16",
+          "to": "12:14"
+        }
+      ]
+    },
+    {
+      "leaf": 369,
+      "pdf_pages": [
+        737,
+        738
+      ],
+      "front": "east",
+      "folio": "10",
+      "tab": null,
+      "position": null,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "revelation",
+          "from": "10:8",
+          "to": "11:15"
+        }
+      ]
+    },
+    {
+      "leaf": 370,
+      "pdf_pages": [
+        739,
+        740
+      ],
+      "front": "east",
+      "folio": "9",
+      "tab": null,
+      "position": null,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "revelation",
+          "from": "9:8",
+          "to": "10:8"
+        }
+      ]
+    },
+    {
+      "leaf": 371,
+      "pdf_pages": [
+        741,
+        742
+      ],
+      "front": "east",
+      "folio": "8",
+      "tab": null,
+      "position": null,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "revelation",
+          "from": "8:3",
+          "to": "9:8"
+        }
+      ]
+    },
+    {
+      "leaf": 372,
+      "pdf_pages": [
+        743,
+        744
+      ],
+      "front": "east",
+      "folio": "7",
+      "tab": null,
+      "position": null,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "revelation",
+          "from": "7:1",
+          "to": "8:3"
+        }
+      ]
+    },
+    {
+      "leaf": 373,
+      "pdf_pages": [
+        745,
+        746
+      ],
+      "front": "east",
+      "folio": "6",
+      "tab": null,
+      "position": null,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "revelation",
+          "from": "5:13",
+          "to": "6:17"
+        }
+      ]
+    },
+    {
+      "leaf": 374,
+      "pdf_pages": [
+        747,
+        748
+      ],
+      "front": "east",
+      "folio": "5",
+      "tab": null,
+      "position": null,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "revelation",
+          "from": "4:7",
+          "to": "5:13"
+        }
+      ]
+    },
+    {
+      "leaf": 375,
+      "pdf_pages": [
+        749,
+        750
+      ],
+      "front": "east",
+      "folio": "4",
+      "tab": null,
+      "position": null,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "revelation",
+          "from": "3:9",
+          "to": "4:7"
+        }
+      ]
+    },
+    {
+      "leaf": 376,
+      "pdf_pages": [
+        751,
+        752
+      ],
+      "front": "east",
+      "folio": "3",
+      "tab": null,
+      "position": null,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "revelation",
+          "from": "2:18",
+          "to": "3:9"
+        }
+      ]
+    },
+    {
+      "leaf": 377,
+      "pdf_pages": [
+        753,
+        754
+      ],
+      "front": "east",
+      "folio": "2",
+      "tab": null,
+      "position": null,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "revelation",
+          "from": "1:19",
+          "to": "2:17"
+        }
+      ]
+    },
+    {
+      "leaf": 378,
+      "pdf_pages": [
+        755,
+        756
+      ],
+      "front": "east",
+      "folio": "1",
+      "tab": null,
+      "position": null,
+      "kind": "text",
+      "spans": [
+        {
+          "book": "revelation",
+          "from": "1:1",
+          "to": "1:19"
+        }
+      ]
+    },
+    {
+      "leaf": 379,
+      "pdf_pages": [
+        757,
+        758
+      ],
+      "front": "east",
+      "folio": null,
+      "tab": null,
+      "position": null,
+      "kind": "end",
+      "spans": []
+    },
+    {
+      "leaf": 380,
+      "pdf_pages": [
+        759,
+        760
+      ],
+      "front": "east",
+      "folio": null,
+      "tab": null,
+      "position": null,
+      "kind": "end",
+      "spans": []
+    }
+  ],
+  "module_sha256": {
+    "1corinthians": "957ae76d5d8bea16fa290c0bd74da96abf5c4655a917a48e83ca3fc83dcdffe5",
+    "1john": "bc6778659883e520d57b36b6255bf7a4e796f0db2ad8b310b23351539fdd958b",
+    "1peter": "683c6f275f44f7b799f1996f79677c738fbcc8d4c2baa1df60d7d2e207d913ff",
+    "1thessalonians": "d68322d1146d9d135a30f01d7d812e8def2f047157be57848c09703323359049",
+    "1timothy": "bcfcb5c3bfd9cf0739bbe7942fe7111ca130742d107f00c5577be335f6cb360a",
+    "2corinthians": "dc6bce49315a9670ef4b6c0b95eba688f1dcefc0cfb60f28e32d2097ef88ca8a",
+    "2john": "d35c02bf0b5670d7aefcfd9b0f8f02ab4624cdadacbf447c9062c1ded90d9f82",
+    "2peter": "f4ecdfebdcef71c827ce594d122011de3a60037cb522f3e0906c9e2eadd4645f",
+    "2thessalonians": "50c0a31f160220196da08f4e6b22896654e04a76dfc2edff8785d2250f2f14bb",
+    "2timothy": "b64a6118b0946059ac3a76e8c7738b1cd8cfdab7998bd76680ac1ac84a744cb6",
+    "3john": "a2c79da3b0bb5033a1ec26abaf86d38af6a052cec4797a1033d67153bb19f0af",
+    "antioch": "abbd8b09865509bfb7ce4746009bc4aee9831cf0301e12f48ba0b643c312744b",
+    "colossians": "5993162b56d3191c0bd74173d9324c3c0ef2a7961cd8adac8ed1dbd47c2b4798",
+    "ephesians": "d965f0454ab382b68975e22e62d9a15723b8e2166c25844c454f44b14521c9f7",
+    "galatians": "11c1c351a7debbff0866c2090f7aaf4256894b36f523ef55a522f73e32639e88",
+    "hebrews": "aa052fc9dbb0f2f3254a0c27966a276b81f801c8ae997c1251482d394b68f8b5",
+    "james": "fb3ecc3d5646a00d23e065c14be5b5607d25835f5bc41d54a50d1dd1c80be008",
+    "john": "623d24e0f931aa4a164cfb23c253924bfb7ae4c2ba89314d68d89232e3085fbe",
+    "jude": "de64122314ba21c01098a2a7296866404e046fbefba3cac8ea8e3128a9f48223",
+    "luke": "b4259d62dc22741efc67dbccd4181584f298439fd169ee640edbc00481ea6940",
+    "mark": "8a175f7028218404297c7268d7a77992a30d128b8fa8eb33c1e3086de3b9848b",
+    "matthew": "18f56444d4a9bd92c6c3914d260ba36a064c8d8fc5ce0ff4708fc159cf12baa2",
+    "philemon": "18df185ce3b221834dc8a267c84d115e1a65a95f9a7505662b13ca81987e3666",
+    "philip": "6b15d167ecc600ad895c1c5772ba86a93f2048240e8f83f2c22f727e29b47b0c",
+    "philippians": "de9618b95802c7c238764dfd9edf2bb0993f7c6393aa9fafce4c457fda9c9c65",
+    "revelation": "90b8d347d71826a4120459a829f7d3af1fceccf48af6f41700ad865950f7f10a",
+    "romans": "b66d192e5445746dc6f3956870ecc24e8a3dda93a36e698547d438daab77066d",
+    "thomas": "8813eea0d068697782a54c4d7cdca837398e8783d1812d7a70caf6d860eb36a3",
+    "titus": "593754147bfbd56aa8d8581ac5c8801efb73efe7d5dacda044b5b2f04c19fc41"
+  }
+}
