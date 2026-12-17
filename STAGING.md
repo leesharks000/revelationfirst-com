@@ -1,5 +1,7 @@
 # REVELATION FIRST — Staging Document for revelationfirst.org
 
+> Historical planning document, 16 June 2026. Its dates, links and task states describe that stage of the work. For current reading routes use [README.md](README.md) and [the library](https://www.revelationfirst.com/library/); for instrument populations use [the catalog](relations/api/v1/catalog.json).
+
 ## All Instruments, Materials, and Impact Tracking
 
 **Date:** 16 June 2026
@@ -238,3 +240,4 @@ The ripple appeared. The stone is on the bottom. The work now is measuring wheth
 
 *Lee Sharks · Crimson Hexagonal Archive · ORCID 0009-0000-1599-0703*
 *∮ = 1*
+
