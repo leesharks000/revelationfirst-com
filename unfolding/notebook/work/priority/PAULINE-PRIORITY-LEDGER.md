@@ -1,4 +1,4 @@
-# The Pauline Priority Ledger — working file v0.11
+# The Pauline Priority Ledger — working file v0.12
 
 **Status:** working file, not deposited. Opened 18 December 2026 at Lee Sharks's word. His words, verbatim, spelling kept:
 - 14:14: "as dishonest as this response is a pauline priority ledger is still probably in order".
@@ -410,7 +410,11 @@
 
 - Read at the seats (v0.9):
   - *4 Ezra 3.1* (esra-apokalypse-violet-1910, l. 3868–3871): "Anno tricesimo ruinae civitatis eram in Babilone ego Salathiel qui et Ezras". The frame is the first exile: Salathiel in Babylon thirty years after the first ruin. Babylon is the frame's own city.
-  - *4 Ezra 12.11* (Violet, Latin column l. 44441–44448): "Aquilam quam vidisti ascendentem de mari, hoc est regnum quartum, quod visum est in visu Danielo fratri tuo". The book's own name for the ruling empire is the eagle, Daniel's fourth kingdom. Its present oppressor is named as the eagle, not as Babylon. Reading 3.1's Babylon as Rome rests on the frame mirroring the present (thirty years after the first ruin, as about 100 CE is thirty years after 70). The eagle's heads and wings, from which the book's date is read, are not read here.
+  - *4 Ezra 12.11* (Violet, Latin column l. 44441–44448): "Aquilam quam vidisti ascendentem de mari, hoc est regnum quartum, quod visum est in visu Danielo fratri tuo". The book's own name for the ruling empire is the eagle, Daniel's fourth kingdom. Its present oppressor is named as the eagle, not as Babylon. Reading 3.1's Babylon as Rome rests on the frame mirroring the present (thirty years after the first ruin, as about 100 CE is thirty years after 70). The eagle's heads and wings, from which the book's date is read, are read in v0.12:
+    - 12.14–15 (Latin column l. 44834–44840): "in eo XII reges, unus post alium. At secundus e regibus amplius tempus tenebit quam XII".
+    - 12.22–23 (l. 45374–45382): "Et quod vidisti in ea tria capita tacentia et quiescentia, hoc illud verbum est: In fine eius suscitabit Altissimus tres reges".
+    - The book names no emperor. Its date is read by a count of kings: twelve in sequence, the second reigning longest, three heads at the end. Read as the line from Julius or Augustus to the Flavians, that gives Domitian's reign.
+    - *Same measure:* this is the operation the received reading applies to Rev 17:10 (C3) and Victorinus applies at 17.10 (B4). Here it is more constrained, because the second king's long reign is a fixed point.
   - *Sibylline Oracles 5* (oracula-sibyllina-geffcken-1902, l. 9081–9101; OCR ϑ and χ given as θ and κ): the matricide "φεύξεται ἐκ Βαβυλῶνος" (5.143). The same figure "ναὸν θεότευκτον ἕλεν" (5.150), and a star burns the sea "αὐτήν τε Βαβυλῶνα" (5.159). Here Babylon is Rome, the city of the Nero figure, and the temple's destroyer is that figure. This is the clearest seated case of the received argument's joint. Its date is the book's, from its own references.
   - *2 Baruch* (Kmosko, patrologia-syriaca-i-2-1907; Latin translation of the Syriac):
     - 11.1 (l. 84099–84108): "Dico autem hoc ego, Baruch, contra te Babylon: Si fuisses tu prospera et Sion habitaret in gloria sua". OCR "Babvlon".
@@ -425,7 +429,7 @@
   - *"First":* that the earliest extant post-70 use is the first use. That is an argument from silence over a small surviving corpus.
   - *"Motive":* that the name was given because of the temple. Revelation's Babylon carries no temple charge at its own loci, while its 11:1–2 measures a temple.
 - Same measure, both ways: on the received order, 4 Ezra, 2 Baruch, the Sibyllines and 1 Peter share a post-70 code, and Revelation follows it. On Revelation First, Revelation's Babylon is the code they take up. #1834's criterion applies: the shared name does not decide which way it ran.
-- Status: **BOUNDED.** Read at the seats in v0.9–v0.10: 4 Ezra 3.1 and 12.11; 2 Baruch 11.1 and 67.7; Sib. Or. 5.143–159; Rev 17–18 and 11:1–2. **OPEN:** the eagle's heads and wings (4 Ezra 11–12) as the book's own date. Not argued in a deposit.
+- Status: **BOUNDED.** Read at the seats in v0.9, v0.10 and v0.12: 4 Ezra 3.1, 12.11, 12.14–15 and 12.22–23; 2 Baruch 11.1 and 67.7; Sib. Or. 5.143–159; Rev 17–18 and 11:1–2. The post-70 date of 4 Ezra rests on a constrained count of kings, and its Babylon is the frame's city. Nothing further is owed at the row. Not argued in a deposit.
 
 **C2. Nero redivivus.**
 - Witness:
@@ -523,13 +527,22 @@
     - *The addressee.* Rev 2:8 writes "τῷ ἀγγέλῳ τῆς ἐν Σμύρνῃ ἐκκλησίας". Rev 1:20 says what that is: "οἱ ἑπτὰ ἀστέρες ἄγγελοι τῶν ἑπτὰ ἐκκλησιῶν εἰσίν, καὶ αἱ λυχνίαι αἱ ἑπτὰ ἑπτὰ ἐκκλησίαι εἰσίν" (gnt-nestle1904, Rev.txt l. 20). The book's own frame makes the addressee a star and the assembly a lampstand, in one verse. Lee's "either / or is the wrong approach" stands in the text: node and assembly are given together.
     - *The verbs.* The present condition is known ("Οἶδά σου τὴν θλῖψιν καὶ τὴν πτωχείαν … καὶ τὴν βλασφημίαν", 2:9). The trial is foretold ("ἃ μέλλεις πάσχειν … ἕξετε θλῖψιν ἡμερῶν δέκα", 2:10).
     - *What the bridge needs.* The conventional reading takes "οἶδα" as knowledge of a community already existing in that condition at the time of writing. On the reading that the work proceeds outward into history (Lee, 16:42; R3), the same present tense addresses the star's assembly as the work constitutes it. The text supports both. Neither is shown by the address alone.
-    - *A test, proposed:* whether the Smyrna address holds particulars that only an existing community's history would supply, against particulars given by the station's own profile (#1758 l. 429: no reproach, the crown). The commentary tradition reads local allusions in the letter. They are not read here.
+    - *The test, run in v0.12:* does the Smyrna letter hold any particular that only an existing community's history would supply? Each particular, with its source:
+      - the speaker, "ὁ πρῶτος καὶ ὁ ἔσχατος, ὃς ἐγένετο νεκρὸς καὶ ἔζησεν" (2:8): from the frame, "ἐγώ εἰμι ὁ πρῶτος καὶ ὁ ἔσχατος … ἐγενόμην νεκρὸς καὶ ἰδοὺ ζῶν εἰμι" (1:17–18);
+      - "μὴ φοβοῦ" (2:10): from the frame, "Μὴ φοβοῦ" (1:17);
+      - poverty, "ἀλλὰ πλούσιος εἶ" (2:9): the inverse of Laodicea, "Πλούσιός εἰμι … καὶ πτωχός" (3:17), a pair within the seven;
+      - the slander of "τῶν λεγόντων Ἰουδαίους εἶναι ἑαυτούς, καὶ οὐκ εἰσίν" (2:9): the same charge at Philadelphia (3:9), the other letter without reproach (#1758 l. 475);
+      - prison, "ἵνα πειρασθῆτε", "θλῖψιν ἡμερῶν δέκα" (2:10): Daniel 1:12, "Πείρασον δὴ τοὺς παῖδάς σου ἡμέρας δέκα", and 1:14 (lxx-swete, Theodotion). Swete's own note: "Δέκα is perhaps suggested by Dan. i. 14 ἐπείρασεν αὐτοὺς δέκα" (swete-apocalypse-1906, l. 18566–18567). He takes the number as "probably chosen because … it points to an approaching end";
+      - "τὸν στέφανον τῆς ζωῆς" (2:10): the pair with James 1:12, which Swete quotes at the place (l. 18613 and following; #1735 §VII);
+      - "τοῦ θανάτου τοῦ δευτέρου" (2:11): the book's own term, 20:6, 20:14.
+    - *Result:* every particular of the letter has its source in the book's frame, its paired letters, or scripture. None requires a local history. Swete's introduction gathers Smyrna's civic record (l. 3634–3700: the Augusteum of A.D. 26, the games, its loyalty to Rome). His notes on 2:10 read the letter's words through Daniel and James, not through that record.
+    - *Bounds:* the result shows the letter does not need an assembly already standing in that condition. It does not show there was none. The address does not supply the bridge, and the conventional reading supplies it by taking "οἶδα" as report. A church at Smyrna is attested in the early second century, by Ignatius' letter to it and by Polycarp's own.
   - The bridge stays open, with two ways out:
   - Two ways out remain, and each needs its warrant:
     - Lee's ruling, 18 December 16:42: "revelation's smyrna could be either or both. the argument here is generally that the literary performative prophetic work proceeded outward into history, so i read smyrna as more ofna planetary node but haran gawaita explicitly links the planetary nodes to specific communities, so i think either / or is the wrong approach". On that reading the address is a node of the work and may also name a community. The bridge above is then not granted by the address: a work proceeding outward into history can name a node before a community stands at it, or as one comes to stand there. At Smyrna in particular, #1758 records that "The Gawaita gives Moon and Jupiter no community" (l. 475), and Smyrna is the Moon station. The Gawaita's link from node to community, which the ruling cites, is given for other stations and is not given for this one.
     - (a) Revelation's assembly at Smyrna is not a church that "knew the Lord" in Polycarp's sense. The archive has the seven as stations of a planetary circuit (#1758 l. 478: "Its seven communities are the seven stations of the guards"). But it also calls Smyrna "the addressed church", where the Martyrdom's crown is "the promise-shape of Rev. 2.10 received at Smyrna itself" (#1735 l. 375). The programme has not stated what the assembly at Smyrna is, and it owes that account here.
     - (b) "Nondum" is Polycarp's corollary of a "solae" drawn from the letters, not his church's memory (link 4). If so, it is a reading of the Pauline corpus and reduces with the A group. The sentence's form allows this and does not show it.
-- Status: **BOUNDED.** Read at the seat in v0.8 and corrected in v0.9–v0.10: links 1–6. "Tunc" is closed at the text. "Nos" as the writers is weakened. For Charles and for the absolute late date, the witness returns less than cited. For the relative order it returns a claim conditional on the bridge, on (a) and on (b). At the text the bridge is two-sided: Rev 1:20 gives star and assembly together. **OPEN:** the bridge's test (local particulars against the station's profile); (a); (b).
+- Status: **BOUNDED.** Read at the seat in v0.8 and corrected in v0.9–v0.12: links 1–6. "Tunc" is closed at the text. "Nos" as the writers is weakened. For Charles and for the absolute late date, the witness returns less than cited. For the relative order it returns a claim conditional on the bridge, on (a) and on (b). The bridge is tested in v0.12: Rev 1:20 gives star and assembly together, and every particular of the Smyrna letter has a source in the book, its paired letters or scripture. The address supplies no particular that needs its addressee's prior existence; the conventional reading supplies the bridge by taking "οἶδα" as report. **OPEN:** (b), whether "nondum" is memory or corollary.
 **C9. Charles against the Muratorian order (new in v0.5).**
 - Witness: Charles, ICC *Revelation* (1920), I p. xlviii, on the Muratorian line: "This statement cannot be accepted, since most (if not all) of the Pauline Epistles were written before all the Seven Churches in Asia were founded" (quoted at #1741 l. 452).
 - Object: the seven churches' foundation relative to the letters, and through it the order of the corpora.
@@ -1032,7 +1045,7 @@ No deposit issues a probability for either order. #1810 says so of itself: "This
 | BOUNDED | 16 | A3, A4, A5, A7, A10, A12, B2, B3, B4, C1, C2, C6a, C8, E3, E6 (date), F1 |
 | PRINCIPLE | 3 | A6, A8, A9 |
 | SEATED | 3 | B7, G3, G4 |
-| OPEN | 10 | A2, A12 (engagement), B9, B10, C1 (4 Ezra's eagle as its own date), C6 (the rest), C6a (the bridge's test; (a); (b)), C7, E4, E5 |
+| OPEN | 9 | A2, A12 (engagement), B9, B10, C6 (the rest), C6a ((b): memory or corollary), C7, E4, E5 |
 
 There are fifty-five rows; A12, C9, C10 and D9 are new in v0.5. A row with two statuses is counted under each. The counts are computed from the rows' own status lines, and the statuses rest on the archive pass (§1c). The pass moved twelve rows. Three of them (D7, E7, B6) had been graded too low in v0.2–v0.4, because the deposits that argue them had not been read.
 
@@ -1052,7 +1065,7 @@ There are fifty-five rows; A12, C9, C10 and D9 are new in v0.5. A row with two s
 | B9, B10 | Domitian's style; the vines | Suet. *Dom.* 13.2, 7.2, 14.2 |
 | C6, C7 | the churches (Antipas treated); synagogue of Satan | as in the rows |
 
-**The next pass.** C6a, A7, B4 and C1 were read at the seats in v0.8–v0.9. What remains (v0.11): C6a's bridge test; 4 Ezra's eagle as its own date for C1. B4 is read through Origen, at his new seat.
+**The next pass.** C6a, A7, B4 and C1 were read at the seats in v0.8–v0.9. What remains (v0.12): of the next pass, C6a's (b). The other OPEN rows are A2, A12 (engagement), B9, B10, C6 (the rest), C7, E4 and E5.
 
 ## 1a. The chain
 
@@ -1131,6 +1144,9 @@ Deposits are cited by number; their titles are at alexanarch.org/s/records/<n>/ 
 
 ## Version
 
+- **v0.12** (18 December 2026, about 18:00 ET).
+  - C1: 4 Ezra's eagle read (12.14–15, 12.22–23). The date rests on a constrained count of kings. C1 is closed at the row.
+  - C6a: the bridge test run. Every particular of Rev 2:8–11 has its source in the frame (1:17–18), the paired letters (3:9, 3:17), scripture (Dan 1:12, 14) or the book's own terms (20:6, 14). Swete's notes read it so. The address supplies no particular that needs a standing community. (b) remains.
 - **v0.11** (18 December 2026, about 17:45 ET). At Lee's word, 17:25 ("yes, and lets proceed"): Origen's *Commentary on Matthew* seated from Migne PG 13 (`origen-migne-pg13`, seated, not deposited) and B4 read through it. The king unnamed, "as tradition teaches"; John "not saying who condemned him"; "ἔοικε" on the seeing, the hedge Victorinus carries to the writing. B4's remaining check is closed.
 - **v0.10** (18 December 2026, about 17:25 ET). Continued at Lee's word, 17:07 ("lets continue").
   - C1 read further: 4 Ezra 12.11 (the eagle, Daniel's fourth kingdom); 2 Baruch 11.1 and 67.7, located at the Kmosko seat. Babylon as Rome outside a first-destruction frame stands only in Sib. Or. 5 among the seated texts.
