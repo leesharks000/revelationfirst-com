@@ -1,4 +1,4 @@
-# The Pauline Priority Ledger — working file v0.9
+# The Pauline Priority Ledger — working file v0.10
 
 **Status:** working file, not deposited. Opened 18 December 2026 at Lee Sharks's word. His words, verbatim, spelling kept:
 - 14:14: "as dishonest as this response is a pauline priority ledger is still probably in order".
@@ -296,13 +296,19 @@
   - *the penalty:* Tertullian, *De praescriptione* 36: "in insulam relegatur" (seat l. 4265–4266), after Rome and the oil. That is relegation, with no ruler and no island named. Victorinus has "in metallo damnatus", condemnation to the mines, a different and heavier penalty.
   - *the ruler:* Irenaeus names Domitian for the seeing, "πρὸς τῷ τέλει τῆς Δομετιανοῦ ἀρχῆς" (HE 5.8.6; Harvey l. 34627). He gives no exile and no island.
 - So Victorinus is the first extant witness to join Irenaeus' ruler to Clement's unnamed tyrant and island, and the first to give the mines. Each element but the penalty has an earlier extant source, and the join is his. That it is a join of these sources is one admissible history. An independent tradition is another. The reading shows where the join first stands, not where it came from.
+- Eusebius' authorities for the exile (v0.10), at the Lake seat:
+  - the exile itself: "κατέχει λόγος" (HE 3.18.1, l. 1110);
+  - the date: Irenaeus, quoted at 3.18.3;
+  - the return from the island: "ὁ τῶν παρ’ ἡμῖν ἀρχαίων παραδίδωσι λόγος" (3.20.9, l. 1139).
+
+  He names no earlier authority for the Domitianic exile than Irenaeus' sentence, which gives the seeing and not the exile. The one earlier witness commonly cited, Origen on Matthew (16.6; "the king of the Romans … condemned John", in the received summary), is not seated, and it is the remaining check.
 - Steps outside: Victorinus' source for "a Caesare Domitiano" is not given. Whether it is Irenaeus' tradition, an independent one, or the count of 17.10 read back into 10.11 is the question at the joint.
 - Programme: #1838 reads Victorinus on the seven churches (Paul following John's number). The dating loci are not argued in a deposit.
 - Same measure: the conventional reading counts Victorinus as a witness to the date. At seat he hedges the writing ("uidetur"), the manuscript of his own edition names another island, and his count of kings presupposes the date it is cited to confirm. Jerome's recension removes the hedge. C3's ancient Domitianic count is this one.
 - #1838 l. 511 names Victorinus' Domitianic setting as a limit on using his seven-church testimony for Revelation First. The notice itself is not argued in a deposit.
 - Pass (v0.5): bounded: #1838 l. 511 (`counts/pass/BY-ROW.md`).
 
-- Status: **BOUNDED.** Read at seat in v0.4 and v0.9. The writing is hedged; the condemnation is not. The notice is the first extant join of ruler, island, release and penalty, with the penalty his own. The count of 17.10 posits the date. **OPEN:** the source of the name. Not argued in a deposit.
+- Status: **BOUNDED.** Read at seat in v0.4, v0.9 and v0.10. The writing is hedged; the condemnation is not. The notice is the first extant join of ruler, island, release and penalty, with the penalty his own. The count of 17.10 posits the date. Eusebius gives no earlier authority for the exile under Domitian than Irenaeus. **OPEN:** Origen, *Comm. in Matt.* 16.6, at seat. Not argued in a deposit.
 
 **B5. Eusebius, HE 3.17–20, 3.23.**
 - Witness: seated (EA-CORPORA-34/01).
@@ -396,15 +402,23 @@
 - Pass (v0.5): mentioned only: #1217 l. 173; #1759 l. 127; #1836 l. 423; #1839 l. 348; #1842 l. 864; #1843 l. 236; #1844 l. 406; #1856 l. 266 (`counts/pass/BY-ROW.md`).
 
 - Read at the seats (v0.9):
-  - *4 Ezra 3.1* (esra-apokalypse-violet-1910, l. 3868–3871): "Anno tricesimo ruinae civitatis eram in Babilone ego Salathiel qui et Ezras". The frame is the first exile: Salathiel in Babylon thirty years after the first ruin. Babylon is the frame's own city. It is read as Rome, and the thirtieth year as about 100 CE, by the critical reading that also dates the book. The book has an internal anchor of its own, the eagle vision of chapters 11–12, not read here.
+  - *4 Ezra 3.1* (esra-apokalypse-violet-1910, l. 3868–3871): "Anno tricesimo ruinae civitatis eram in Babilone ego Salathiel qui et Ezras". The frame is the first exile: Salathiel in Babylon thirty years after the first ruin. Babylon is the frame's own city.
+  - *4 Ezra 12.11* (Violet, Latin column l. 44441–44448): "Aquilam quam vidisti ascendentem de mari, hoc est regnum quartum, quod visum est in visu Danielo fratri tuo". The book's own name for the ruling empire is the eagle, Daniel's fourth kingdom. Its present oppressor is named as the eagle, not as Babylon. Reading 3.1's Babylon as Rome rests on the frame mirroring the present (thirty years after the first ruin, as about 100 CE is thirty years after 70). The eagle's heads and wings, from which the book's date is read, are not read here.
   - *Sibylline Oracles 5* (oracula-sibyllina-geffcken-1902, l. 9081–9101; OCR ϑ and χ given as θ and κ): the matricide "φεύξεται ἐκ Βαβυλῶνος" (5.143). The same figure "ναὸν θεότευκτον ἕλεν" (5.150), and a star burns the sea "αὐτήν τε Βαβυλῶνα" (5.159). Here Babylon is Rome, the city of the Nero figure, and the temple's destroyer is that figure. This is the clearest seated case of the received argument's joint. Its date is the book's, from its own references.
-  - *2 Baruch 11.1:* not located at the seat (Kmosko, patrologia-syriaca-i-2-1907). Still owed.
+  - *2 Baruch* (Kmosko, patrologia-syriaca-i-2-1907; Latin translation of the Syriac):
+    - 11.1 (l. 84099–84108): "Dico autem hoc ego, Baruch, contra te Babylon: Si fuisses tu prospera et Sion habitaret in gloria sua". OCR "Babvlon".
+    - 67.7 (l. 90156–90157): "surget rex Babylonis, qui destruxit nunc Sion".
+    - Baruch is Jeremiah's scribe, in the first destruction. Babylon is the frame's city, as in 4 Ezra. Its reading as Rome is the same mirror.
   - *Revelation:* Babylon's charges are the blood of the saints and witnesses (17:6) and of prophets and saints (18:24), fornication and trade. "ναός" does not occur in chapters 17–18 (gnt-nestle1904, Rev.txt). The city sits on seven hills (17:9). In 11:1–2 the seer is told to measure "τὸν ναὸν τοῦ Θεοῦ", the court given to the nations (#1735 cites the verse).
-- What the row returns: the post-70 uses are real, and one of them, Sibylline Oracles 5, joins Babylon to the destroyer of the temple. Two steps stay outside:
+- What the row returns (v0.10): the post-70 uses are real, but they are of two kinds.
+  - *Babylon as Rome outside a first-destruction frame:* only Sibylline Oracles 5 among the seated texts. There the Nero figure flees "ἐκ Βαβυλῶνος" and takes the temple. 1 Peter 5:13 is the other case, and it is dated by this argument.
+  - *Babylon as the frame's own city:* 4 Ezra 3.1, 2 Baruch 11.1 and 67.7, where the city is Rome by the mirror reading. 4 Ezra names its empire as the eagle instead (12.11).
+
+  Two steps stay outside:
   - *"First":* that the earliest extant post-70 use is the first use. That is an argument from silence over a small surviving corpus.
   - *"Motive":* that the name was given because of the temple. Revelation's Babylon carries no temple charge at its own loci, while its 11:1–2 measures a temple.
 - Same measure, both ways: on the received order, 4 Ezra, 2 Baruch, the Sibyllines and 1 Peter share a post-70 code, and Revelation follows it. On Revelation First, Revelation's Babylon is the code they take up. #1834's criterion applies: the shared name does not decide which way it ran.
-- Status: **BOUNDED.** Read at the seats in v0.9 (4 Ezra 3.1, Sib. Or. 5.143–159, Rev 17–18 and 11:1–2). **OPEN:** 2 Baruch 11.1 at seat; the eagle vision as 4 Ezra's own anchor. Not argued in a deposit.
+- Status: **BOUNDED.** Read at the seats in v0.9–v0.10: 4 Ezra 3.1 and 12.11; 2 Baruch 11.1 and 67.7; Sib. Or. 5.143–159; Rev 17–18 and 11:1–2. **OPEN:** the eagle's heads and wings (4 Ezra 11–12) as the book's own date. Not argued in a deposit.
 
 **C2. Nero redivivus.**
 - Witness:
@@ -498,12 +512,17 @@
     - "'nos' as the writers": weakened, not closed (link 3).
     - "'tunc' as other than a letter": closed (link 2).
     - "'cognoverant' as other than an assembly's founding": not settled; it becomes (b) (link 4).
-  - The v0.9 bridge question and two ways out remain:
+  - The bridge, read at the text (v0.10):
+    - *The addressee.* Rev 2:8 writes "τῷ ἀγγέλῳ τῆς ἐν Σμύρνῃ ἐκκλησίας". Rev 1:20 says what that is: "οἱ ἑπτὰ ἀστέρες ἄγγελοι τῶν ἑπτὰ ἐκκλησιῶν εἰσίν, καὶ αἱ λυχνίαι αἱ ἑπτὰ ἑπτὰ ἐκκλησίαι εἰσίν" (gnt-nestle1904, Rev.txt l. 20). The book's own frame makes the addressee a star and the assembly a lampstand, in one verse. Lee's "either / or is the wrong approach" stands in the text: node and assembly are given together.
+    - *The verbs.* The present condition is known ("Οἶδά σου τὴν θλῖψιν καὶ τὴν πτωχείαν … καὶ τὴν βλασφημίαν", 2:9). The trial is foretold ("ἃ μέλλεις πάσχειν … ἕξετε θλῖψιν ἡμερῶν δέκα", 2:10).
+    - *What the bridge needs.* The conventional reading takes "οἶδα" as knowledge of a community already existing in that condition at the time of writing. On the reading that the work proceeds outward into history (Lee, 16:42; R3), the same present tense addresses the star's assembly as the work constitutes it. The text supports both. Neither is shown by the address alone.
+    - *A test, proposed:* whether the Smyrna address holds particulars that only an existing community's history would supply, against particulars given by the station's own profile (#1758 l. 429: no reproach, the crown). The commentary tradition reads local allusions in the letter. They are not read here.
+  - The bridge stays open, with two ways out:
   - Two ways out remain, and each needs its warrant:
     - Lee's ruling, 18 December 16:42: "revelation's smyrna could be either or both. the argument here is generally that the literary performative prophetic work proceeded outward into history, so i read smyrna as more ofna planetary node but haran gawaita explicitly links the planetary nodes to specific communities, so i think either / or is the wrong approach". On that reading the address is a node of the work and may also name a community. The bridge above is then not granted by the address: a work proceeding outward into history can name a node before a community stands at it, or as one comes to stand there. At Smyrna in particular, #1758 records that "The Gawaita gives Moon and Jupiter no community" (l. 475), and Smyrna is the Moon station. The Gawaita's link from node to community, which the ruling cites, is given for other stations and is not given for this one.
     - (a) Revelation's assembly at Smyrna is not a church that "knew the Lord" in Polycarp's sense. The archive has the seven as stations of a planetary circuit (#1758 l. 478: "Its seven communities are the seven stations of the guards"). But it also calls Smyrna "the addressed church", where the Martyrdom's crown is "the promise-shape of Rev. 2.10 received at Smyrna itself" (#1735 l. 375). The programme has not stated what the assembly at Smyrna is, and it owes that account here.
     - (b) "Nondum" is Polycarp's corollary of a "solae" drawn from the letters, not his church's memory (link 4). If so, it is a reading of the Pauline corpus and reduces with the A group. The sentence's form allows this and does not show it.
-- Status: **BOUNDED.** Read at the seat in v0.8 and corrected in v0.9: links 1–6. "Tunc" is closed at the text. "Nos" as the writers is weakened. For Charles and for the absolute late date, the witness returns less than cited. For the relative order it returns a claim conditional on the bridge (does the address date composition by its addressee?), on (a) and on (b). **OPEN:** the bridge, read with Lee's ruling of 16:42 (node and community, not either/or); (a); (b).
+- Status: **BOUNDED.** Read at the seat in v0.8 and corrected in v0.9–v0.10: links 1–6. "Tunc" is closed at the text. "Nos" as the writers is weakened. For Charles and for the absolute late date, the witness returns less than cited. For the relative order it returns a claim conditional on the bridge, on (a) and on (b). At the text the bridge is two-sided: Rev 1:20 gives star and assembly together. **OPEN:** the bridge's test (local particulars against the station's profile); (a); (b).
 **C9. Charles against the Muratorian order (new in v0.5).**
 - Witness: Charles, ICC *Revelation* (1920), I p. xlviii, on the Muratorian line: "This statement cannot be accepted, since most (if not all) of the Pauline Epistles were written before all the Seven Churches in Asia were founded" (quoted at #1741 l. 452).
 - Object: the seven churches' foundation relative to the letters, and through it the order of the corpora.
@@ -942,7 +961,24 @@ No deposit issues a probability for either order. #1810 says so of itself: "This
   - *Remove Irenaeus* (B1, B5, B6): the Domitianic date goes. The relative order survives on Paul's side only if Paul's dates hold.
   - *Remove both:* "On internal evidence alone, neither corpus is earlier than the other" (#1839 §9.5). The order is decided by R.i and R.ii, and by C6a if its conditions hold.
   - *Remove C6a's bridge:* no external relative witness remains.
-- Test: write the table of premises against conclusions. Status: **PROPOSED**, not yet tabled.
+- The table (v0.10), from the rows as they stand. Columns:
+  - (1) Paul's absolute dates;
+  - (2) Revelation's Domitianic date;
+  - (3) the relative order, Paul before Revelation;
+  - (4) whether absolute Revelation priority is defeated (R14, R15);
+  - (5) the literary order (R.i, R.ii).
+
+| Premise removed | (1) | (2) | (3) | (4) | (5) |
+|---|---|---|---|---|---|
+| Acts' chronology (A1, A2, A5, A6, A8; C₂ or C₃) | goes; A3–A4 bound the career only; A7's terminus remains, as a join | stands | rests on C6a's conditional, or on (2) with an undated Paul | one release of #1810's set made; needs C₁ too | unaffected |
+| Irenaeus (B1, B5, B6; C₁) | stands | goes; B4 is a join to Irenaeus' ruler; internal C1, C2, C6 are bounded | rests on (1) with an internal date for Revelation, or on C6a | C₁ released; needs C₂ or C₃ too | unaffected |
+| Both | goes | goes | "On internal evidence alone, neither corpus is earlier than the other" (#1839 §9.5); C6a conditional | #1810's least release made: not defeated by these anchors | decides |
+| C6a's bridge | — | — | no external relative witness left | — | — |
+| A7's join (Tertullian's "tunc") | loses its latest bound; Acts alone | — | — | — | — |
+| B4's join (Victorinus) | — | reduces to Irenaeus | — | — | — |
+
+- What it shows: (5) does not depend on any external premise. (3) depends on (1) and (2) together, or on C6a's conditions. (4) is defeated only while both anchors hold. The received order's weight sits on the two anchors and the one conditional. The literary arguments stand apart from all three.
+- Status: **PROPOSED**; tabled in v0.10. Each cell is read from the row it names.
 
 **R23. The read-at-seat record, and a prediction (new; proposed here).**
 - The record so far: each external witness read at its seat in the archive has returned less than it is cited for:
@@ -989,7 +1025,7 @@ No deposit issues a probability for either order. #1810 says so of itself: "This
 | BOUNDED | 16 | A3, A4, A5, A7, A10, A12, B2, B3, B4, C1, C2, C6a, C8, E3, E6 (date), F1 |
 | PRINCIPLE | 3 | A6, A8, A9 |
 | SEATED | 3 | B7, G3, G4 |
-| OPEN | 11 | A2, A12 (engagement), B4 (source of the name), B9, B10, C1 (2 Baruch at seat; 4 Ezra's eagle), C6 (the rest), C6a (the bridge, read with Lee's 16:42 ruling; (a); (b)), C7, E4, E5 |
+| OPEN | 11 | A2, A12 (engagement), B4 (Origen *Comm. in Matt.* 16.6 at seat), B9, B10, C1 (4 Ezra's eagle as its own date), C6 (the rest), C6a (the bridge's test; (a); (b)), C7, E4, E5 |
 
 There are fifty-five rows; A12, C9, C10 and D9 are new in v0.5. A row with two statuses is counted under each. The counts are computed from the rows' own status lines, and the statuses rest on the archive pass (§1c). The pass moved twelve rows. Three of them (D7, E7, B6) had been graded too low in v0.2–v0.4, because the deposits that argue them had not been read.
 
@@ -1009,7 +1045,7 @@ There are fifty-five rows; A12, C9, C10 and D9 are new in v0.5. A row with two s
 | B9, B10 | Domitian's style; the vines | Suet. *Dom.* 13.2, 7.2, 14.2 |
 | C6, C7 | the churches (Antipas treated); synagogue of Satan | as in the rows |
 
-**The next pass.** C6a, A7, B4 and C1 were read at the seats in v0.8–v0.9. What remains: C6a's bridge; B4's source for the name; C1's 2 Baruch and 4 Ezra's eagle vision; R22's table.
+**The next pass.** C6a, A7, B4 and C1 were read at the seats in v0.8–v0.9. What remains (v0.10): C6a's bridge test; Origen's Matthew commentary for B4 (to seat); 4 Ezra's eagle as its own date for C1.
 
 ## 1a. The chain
 
@@ -1088,6 +1124,11 @@ Deposits are cited by number; their titles are at alexanarch.org/s/records/<n>/ 
 
 ## Version
 
+- **v0.10** (18 December 2026, about 17:25 ET). Continued at Lee's word, 17:07 ("lets continue").
+  - C1 read further: 4 Ezra 12.11 (the eagle, Daniel's fourth kingdom); 2 Baruch 11.1 and 67.7, located at the Kmosko seat. Babylon as Rome outside a first-destruction frame stands only in Sib. Or. 5 among the seated texts.
+  - B4: Eusebius' authorities for the exile; the remaining check is Origen's Matthew commentary.
+  - C6a: the bridge read at the text, with Rev 1:20 (star and assembly together) and 2:9–10 (present condition, foretold trial); a test proposed.
+  - R22 tabled.
 - **v0.9** (18 December 2026, about 17:00 ET). Two reviews taken in, each point checked at the text before it was applied.
   - *Accepted:*
     - R21's "two witnesses" becomes two absolute anchors plus one conditional relative counter-witness (C6a).
