@@ -1,0 +1,913 @@
+[
+{
+"clem": "1Clem 64.1",
+"rev": "Rev 5:13",
+"shared": [
+"αιωνα",
+"αιωνω",
+"δοξα",
+"κρατο",
+"τιμη"
+],
+"rare": [
+"αιωνω",
+"τιμη"
+],
+"score": 29.8,
+"best_other": "1Pet 4:11",
+"best_other_n": 4
+},
+{
+"clem": "1Clem 65.2",
+"rev": "Rev 5:13",
+"shared": [
+"αιωνα",
+"αιωνω",
+"δοξα",
+"κρατο",
+"τιμη"
+],
+"rare": [
+"αιωνω",
+"τιμη"
+],
+"score": 29.8,
+"best_other": "1Pet 4:11",
+"best_other_n": 4
+},
+{
+"clem": "1Clem 64.1",
+"rev": "Rev 7:12",
+"shared": [
+"αιωνα",
+"αιωνω",
+"αμην",
+"δοξα",
+"τιμη"
+],
+"rare": [
+"αιωνω",
+"τιμη"
+],
+"score": 29.3,
+"best_other": "1Tim 1:17",
+"best_other_n": 5
+},
+{
+"clem": "1Clem 65.2",
+"rev": "Rev 7:12",
+"shared": [
+"αιωνα",
+"αιωνω",
+"αμην",
+"δοξα",
+"τιμη"
+],
+"rare": [
+"αιωνω",
+"τιμη"
+],
+"score": 29.3,
+"best_other": "1Tim 1:17",
+"best_other_n": 5
+},
+{
+"clem": "1Clem 38.4",
+"rev": "Rev 7:12",
+"shared": [
+"αιωνα",
+"αιωνω",
+"αμην",
+"δοξα",
+"ευχαρ"
+],
+"rare": [
+"αιωνω"
+],
+"score": 28.8,
+"best_other": "1Pet 4:11",
+"best_other_n": 4
+},
+{
+"clem": "1Clem 64.1",
+"rev": "Rev 1:6",
+"shared": [
+"αιωνα",
+"αιωνω",
+"αμην",
+"δοξα",
+"κρατο"
+],
+"rare": [
+"αιωνω"
+],
+"score": 28.7,
+"best_other": "1Pet 4:11",
+"best_other_n": 5
+},
+{
+"clem": "1Clem 65.2",
+"rev": "Rev 1:6",
+"shared": [
+"αιωνα",
+"αιωνω",
+"αμην",
+"δοξα",
+"κρατο"
+],
+"rare": [
+"αιωνω"
+],
+"score": 28.7,
+"best_other": "1Pet 4:11",
+"best_other_n": 5
+},
+{
+"clem": "1Clem 32.4",
+"rev": "Rev 7:12",
+"shared": [
+"αιωνα",
+"αιωνω",
+"αμην",
+"δοξα",
+"σοφια"
+],
+"rare": [
+"αιωνω"
+],
+"score": 27.3,
+"best_other": "1Pet 4:11",
+"best_other_n": 4
+},
+{
+"clem": "1Clem 45.7",
+"rev": "Rev 1:6",
+"shared": [
+"αιωνα",
+"αιωνω",
+"αμην",
+"δοξα",
+"θεω"
+],
+"rare": [
+"αιωνω"
+],
+"score": 26.8,
+"best_other": "1Tim 1:17",
+"best_other_n": 5
+},
+{
+"clem": "1Clem 45.7",
+"rev": "Rev 7:12",
+"shared": [
+"αιωνα",
+"αιωνω",
+"αμην",
+"δοξα",
+"θεω"
+],
+"rare": [
+"αιωνω"
+],
+"score": 26.8,
+"best_other": "1Tim 1:17",
+"best_other_n": 5
+},
+{
+"clem": "1Clem 43.6",
+"rev": "Rev 1:6",
+"shared": [
+"αιωνα",
+"αιωνω",
+"αμην",
+"δοξα",
+"εποιη"
+],
+"rare": [
+"αιωνω"
+],
+"score": 25.8,
+"best_other": "1Pet 4:11",
+"best_other_n": 4
+},
+{
+"clem": "1Clem 34.3",
+"rev": "Rev 22:12",
+"shared": [
+"αποδο",
+"εκαστ",
+"εργον",
+"ιδου",
+"μισθο"
+],
+"rare": [],
+"score": 25.6,
+"best_other": "Ἠσαΐας 40:10",
+"best_other_n": 3
+},
+{
+"clem": "1Clem 43.2",
+"rev": "Rev 21:12",
+"shared": [
+"δωδεκ",
+"επιγε",
+"ονομα",
+"φυλων"
+],
+"rare": [
+"επιγε",
+"φυλων"
+],
+"score": 23.6,
+"best_other": "Βασιλειῶν_Γʹ 18:31",
+"best_other_n": 3
+},
+{
+"clem": "1Clem 45.8",
+"rev": "Rev 4:9",
+"shared": [
+"αιωνα",
+"αιωνω",
+"δοξαν",
+"τιμην"
+],
+"rare": [
+"αιωνω",
+"τιμην"
+],
+"score": 22.8,
+"best_other": "1Cor 2:7",
+"best_other_n": 2
+},
+{
+"clem": "1Clem 20.12",
+"rev": "Rev 1:6",
+"shared": [
+"αιωνα",
+"αιωνω",
+"αμην",
+"δοξα"
+],
+"rare": [
+"αιωνω"
+],
+"score": 22.4,
+"best_other": "1Pet 4:11",
+"best_other_n": 4
+},
+{
+"clem": "1Clem 20.12",
+"rev": "Rev 7:12",
+"shared": [
+"αιωνα",
+"αιωνω",
+"αμην",
+"δοξα"
+],
+"rare": [
+"αιωνω"
+],
+"score": 22.4,
+"best_other": "1Pet 4:11",
+"best_other_n": 4
+},
+{
+"clem": "1Clem 32.4",
+"rev": "Rev 1:6",
+"shared": [
+"αιωνα",
+"αιωνω",
+"αμην",
+"δοξα"
+],
+"rare": [
+"αιωνω"
+],
+"score": 22.4,
+"best_other": "1Pet 4:11",
+"best_other_n": 4
+},
+{
+"clem": "1Clem 38.4",
+"rev": "Rev 1:6",
+"shared": [
+"αιωνα",
+"αιωνω",
+"αμην",
+"δοξα"
+],
+"rare": [
+"αιωνω"
+],
+"score": 22.4,
+"best_other": "1Pet 4:11",
+"best_other_n": 4
+},
+{
+"clem": "1Clem 43.6",
+"rev": "Rev 7:12",
+"shared": [
+"αιωνα",
+"αιωνω",
+"αμην",
+"δοξα"
+],
+"rare": [
+"αιωνω"
+],
+"score": 22.4,
+"best_other": "1Pet 4:11",
+"best_other_n": 4
+},
+{
+"clem": "1Clem 50.7",
+"rev": "Rev 1:6",
+"shared": [
+"αιωνα",
+"αιωνω",
+"αμην",
+"δοξα"
+],
+"rare": [
+"αιωνω"
+],
+"score": 22.4,
+"best_other": "1Pet 4:11",
+"best_other_n": 4
+},
+{
+"clem": "1Clem 50.7",
+"rev": "Rev 7:12",
+"shared": [
+"αιωνα",
+"αιωνω",
+"αμην",
+"δοξα"
+],
+"rare": [
+"αιωνω"
+],
+"score": 22.4,
+"best_other": "1Pet 4:11",
+"best_other_n": 4
+},
+{
+"clem": "1Clem 58.2",
+"rev": "Rev 1:6",
+"shared": [
+"αιωνα",
+"αιωνω",
+"αμην",
+"δοξα"
+],
+"rare": [
+"αιωνω"
+],
+"score": 22.4,
+"best_other": "1Pet 4:11",
+"best_other_n": 4
+},
+{
+"clem": "1Clem 58.2",
+"rev": "Rev 7:12",
+"shared": [
+"αιωνα",
+"αιωνω",
+"αμην",
+"δοξα"
+],
+"rare": [
+"αιωνω"
+],
+"score": 22.4,
+"best_other": "1Pet 4:11",
+"best_other_n": 4
+},
+{
+"clem": "1Clem 61.3",
+"rev": "Rev 1:6",
+"shared": [
+"αιωνα",
+"αιωνω",
+"αμην",
+"δοξα"
+],
+"rare": [
+"αιωνω"
+],
+"score": 22.4,
+"best_other": "1Pet 4:11",
+"best_other_n": 4
+},
+{
+"clem": "1Clem 61.3",
+"rev": "Rev 7:12",
+"shared": [
+"αιωνα",
+"αιωνω",
+"αμην",
+"δοξα"
+],
+"rare": [
+"αιωνω"
+],
+"score": 22.4,
+"best_other": "1Pet 4:11",
+"best_other_n": 4
+},
+{
+"clem": "1Clem 64.1",
+"rev": "Rev 11:15",
+"shared": [
+"αιωνα",
+"αιωνω",
+"κυριο",
+"μεγαλ",
+"χριστ"
+],
+"rare": [
+"αιωνω"
+],
+"score": 20.9,
+"best_other": "Jude 1:25",
+"best_other_n": 4
+},
+{
+"clem": "1Clem 65.2",
+"rev": "Rev 11:15",
+"shared": [
+"αιωνα",
+"αιωνω",
+"κυριο",
+"μεγαλ",
+"χριστ"
+],
+"rare": [
+"αιωνω"
+],
+"score": 20.9,
+"best_other": "Jude 1:25",
+"best_other_n": 4
+},
+{
+"clem": "1Clem 50.7",
+"rev": "Rev 11:15",
+"shared": [
+"αιωνα",
+"αιωνω",
+"εγενε",
+"κυριο",
+"χριστ"
+],
+"rare": [
+"αιωνω"
+],
+"score": 20.7,
+"best_other": "2Tim 4:18",
+"best_other_n": 3
+},
+{
+"clem": "1Clem 8.4",
+"rev": "Rev 1:14",
+"shared": [
+"εριον",
+"λευκα",
+"οφθαλ"
+],
+"rare": [
+"εριον",
+"λευκα"
+],
+"score": 20.5,
+"best_other": "Ἠσαΐας 1:18",
+"best_other_n": 2
+},
+{
+"clem": "1Clem 58.2",
+"rev": "Rev 22:5",
+"shared": [
+"αιωνα",
+"αιωνω",
+"εσται",
+"θεοσ",
+"κυριο"
+],
+"rare": [
+"αιωνω"
+],
+"score": 19.4,
+"best_other": "Σοφονίας 2:9",
+"best_other_n": 4
+},
+{
+"clem": "1Clem 61.3",
+"rev": "Rev 11:15",
+"shared": [
+"αιωνα",
+"αιωνω",
+"μεγαλ",
+"χριστ"
+],
+"rare": [
+"αιωνω"
+],
+"score": 19.1,
+"best_other": "Jude 1:25",
+"best_other_n": 3
+},
+{
+"clem": "1Clem 61.2",
+"rev": "Rev 4:9",
+"shared": [
+"αιωνω",
+"δοξαν",
+"τιμην"
+],
+"rare": [
+"αιωνω",
+"τιμην"
+],
+"score": 18.5,
+"best_other": "1Cor 2:7",
+"best_other_n": 2
+},
+{
+"clem": "1Clem 13.1",
+"rev": "Rev 2:17",
+"shared": [
+"γεγρα",
+"λεγει",
+"ουσ",
+"πνευμ"
+],
+"rare": [],
+"score": 17.4,
+"best_other": "1Cor 12:3",
+"best_other_n": 2
+},
+{
+"clem": "1Clem 43.5",
+"rev": "Rev 6:9",
+"shared": [
+"ηνοιξ",
+"μαρτυ",
+"σφραγ"
+],
+"rare": [
+"ηνοιξ",
+"σφραγ"
+],
+"score": 17.4,
+"best_other": "Ἱερεμίας 39:44",
+"best_other_n": 2
+},
+{
+"clem": "1Clem 58.2",
+"rev": "Rev 11:15",
+"shared": [
+"αιωνα",
+"αιωνω",
+"κυριο",
+"χριστ"
+],
+"rare": [
+"αιωνω"
+],
+"score": 17.1,
+"best_other": "1Pet 4:11",
+"best_other_n": 3
+},
+{
+"clem": "1Clem 59.3",
+"rev": "Rev 1:5",
+"shared": [
+"αγαπω",
+"γησ",
+"ιησου",
+"χριστ"
+],
+"rare": [],
+"score": 17.1,
+"best_other": "1John 3:23",
+"best_other_n": 3
+},
+{
+"clem": "1Clem 21.6",
+"rev": "Rev 20:4",
+"shared": [
+"εδοθη",
+"θεου",
+"ιησου",
+"χριστ"
+],
+"rare": [],
+"score": 17.0,
+"best_other": "John 1:17",
+"best_other_n": 3
+},
+{
+"clem": "1Clem 60.1",
+"rev": "Rev 15:3",
+"shared": [
+"δικαι",
+"θαυμα",
+"κυριε",
+"μεγαλ"
+],
+"rare": [],
+"score": 16.6,
+"best_other": "Ψαλμοί 8:2",
+"best_other_n": 3
+},
+{
+"clem": "1Clem 65.2",
+"rev": "Rev 20:4",
+"shared": [
+"θεου",
+"θρονο",
+"ιησου",
+"χριστ"
+],
+"rare": [],
+"score": 16.2,
+"best_other": "1Cor 1:1",
+"best_other_n": 3
+},
+{
+"clem": "1Clem 59.4",
+"rev": "Rev 1:1",
+"shared": [
+"γενεσ",
+"θεοσ",
+"ιησου",
+"χριστ"
+],
+"rare": [],
+"score": 16.1,
+"best_other": "1Cor 1:9",
+"best_other_n": 3
+},
+{
+"clem": "1Clem 64.1",
+"rev": "Rev 22:5",
+"shared": [
+"αιωνα",
+"αιωνω",
+"θεοσ",
+"κυριο"
+],
+"rare": [
+"αιωνω"
+],
+"score": 15.9,
+"best_other": "1Pet 4:11",
+"best_other_n": 3
+},
+{
+"clem": "1Clem 33.3",
+"rev": "Rev 10:6",
+"shared": [
+"αυτη",
+"γην",
+"θαλασ",
+"ουραν"
+],
+"rare": [],
+"score": 15.3,
+"best_other": "Δευτερονόμιον 5:14",
+"best_other_n": 4
+},
+{
+"clem": "1Clem 16.2",
+"rev": "Rev 12:10",
+"shared": [
+"δυναμ",
+"θεου",
+"μεγαλ",
+"χριστ"
+],
+"rare": [],
+"score": 15.2,
+"best_other": "2Pet 1:16",
+"best_other_n": 3
+},
+{
+"clem": "1Clem 16.2",
+"rev": "Rev 20:4",
+"shared": [
+"θεου",
+"ιησου",
+"ουδε",
+"χριστ"
+],
+"rare": [],
+"score": 15.1,
+"best_other": "Gal 1:1",
+"best_other_n": 4
+},
+{
+"clem": "1Clem 49.6",
+"rev": "Rev 20:4",
+"shared": [
+"θεου",
+"ιησου",
+"προσε",
+"χριστ"
+],
+"rare": [],
+"score": 14.6,
+"best_other": "Col 4:12",
+"best_other_n": 4
+},
+{
+"clem": "1Clem 13.1",
+"rev": "Rev 19:10",
+"shared": [
+"αδελφ",
+"ιησου",
+"λεγει",
+"πνευμ"
+],
+"rare": [],
+"score": 14.5,
+"best_other": "1Cor 12:3",
+"best_other_n": 3
+},
+{
+"clem": "1Clem 53.4",
+"rev": "Rev 3:5",
+"shared": [
+"βιβλο",
+"εξαλε"
+],
+"rare": [
+"βιβλο",
+"εξαλε"
+],
+"score": 14.2,
+"best_other": "Ἔξοδος 32:32",
+"best_other_n": 2
+},
+{
+"clem": "1Clem 42.3",
+"rev": "Rev 20:6",
+"shared": [
+"αναστ",
+"βασιλ",
+"θεου",
+"χριστ"
+],
+"rare": [],
+"score": 14.1,
+"best_other": "1Thess 4:16",
+"best_other_n": 3
+},
+{
+"clem": "1Clem 58.2",
+"rev": "Rev 21:3",
+"shared": [
+"εσται",
+"θεοσ",
+"θεου",
+"μετ"
+],
+"rare": [],
+"score": 13.6,
+"best_other": "John 3:2",
+"best_other_n": 3
+},
+{
+"clem": "1Clem 20.3",
+"rev": "Rev 8:12",
+"shared": [
+"αστερ",
+"σελην"
+],
+"rare": [
+"αστερ",
+"σελην"
+],
+"score": 13.4,
+"best_other": "1Cor 15:41",
+"best_other_n": 2
+},
+{
+"clem": "1Clem 20.3",
+"rev": "Rev 12:1",
+"shared": [
+"αστερ",
+"σελην"
+],
+"rare": [
+"αστερ",
+"σελην"
+],
+"score": 13.4,
+"best_other": "1Cor 15:41",
+"best_other_n": 2
+},
+{
+"clem": "1Clem 43.5",
+"rev": "Rev 6:1",
+"shared": [
+"ηνοιξ",
+"σφραγ"
+],
+"rare": [
+"ηνοιξ",
+"σφραγ"
+],
+"score": 12.9,
+"best_other": "Acts 5:19",
+"best_other_n": 1
+},
+{
+"clem": "1Clem 43.5",
+"rev": "Rev 6:3",
+"shared": [
+"ηνοιξ",
+"σφραγ"
+],
+"rare": [
+"ηνοιξ",
+"σφραγ"
+],
+"score": 12.9,
+"best_other": "Acts 5:19",
+"best_other_n": 1
+},
+{
+"clem": "1Clem 43.5",
+"rev": "Rev 6:5",
+"shared": [
+"ηνοιξ",
+"σφραγ"
+],
+"rare": [
+"ηνοιξ",
+"σφραγ"
+],
+"score": 12.9,
+"best_other": "Acts 5:19",
+"best_other_n": 1
+},
+{
+"clem": "1Clem 43.5",
+"rev": "Rev 6:7",
+"shared": [
+"ηνοιξ",
+"σφραγ"
+],
+"rare": [
+"ηνοιξ",
+"σφραγ"
+],
+"score": 12.9,
+"best_other": "Acts 5:19",
+"best_other_n": 1
+},
+{
+"clem": "1Clem 43.5",
+"rev": "Rev 6:12",
+"shared": [
+"ηνοιξ",
+"σφραγ"
+],
+"rare": [
+"ηνοιξ",
+"σφραγ"
+],
+"score": 12.9,
+"best_other": "Acts 5:19",
+"best_other_n": 1
+},
+{
+"clem": "1Clem 43.5",
+"rev": "Rev 8:1",
+"shared": [
+"ηνοιξ",
+"σφραγ"
+],
+"rare": [
+"ηνοιξ",
+"σφραγ"
+],
+"score": 12.9,
+"best_other": "Acts 5:19",
+"best_other_n": 1
+},
+{
+"clem": "1Clem 50.3",
+"rev": "Rev 12:10",
+"shared": [
+"βασιλ",
+"ημερα",
+"θεου",
+"χριστ"
+],
+"rare": [],
+"score": 12.6,
+"best_other": "Acts 28:23",
+"best_other_n": 3
+}
+]
