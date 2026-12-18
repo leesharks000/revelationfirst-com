@@ -27,8 +27,8 @@ The catalog states each population with its own rule for reading it, and the pop
 
 ## How to read it
 
-- **The graph is an explicit organizational hypothesis.** It foregrounds the Revelation First programme's working model: Revelation at the centre with Thomas within it, Pauline church-address groups to the west, catholic authority-name groups to the east, the Gospels around them. Its placements, enclosures and candidate lines are not additional passage evidence.
-- **A record says that a named source proposed or observed a relation.** Its standing says what kind of claim it is (received scholarship, an observed correspondence, a project reading, measurement). Neither says which text came first.
+- **The graph is an explicit organizational hypothesis.** It foregrounds the Revelation First programme's working model: Revelation at the centre with Thomas within it, Pauline church-address groups to the west, catholic authority-name groups to the east, the Gospels around them. Its placements, enclosures and candidate lines are not additional passage evidence. This graph preserves an earlier architectural view; [Testament, Editions I–IV](https://www.revelationfirst.com/testament/) presents the subsequent book arrangements.
+- **A record says that a named source proposed or observed a relation.** Its standing says what kind of claim it is (received scholarship, an observed correspondence, a project reading, measurement). The existence of a record or its standing does not by itself decide which text came first. The programme’s directional arguments are presented in [Both Ways](https://www.revelationfirst.com/both-ways/) and [Erasing the Reader](https://www.revelationfirst.com/unfolding/paul/); equal admission to examination does not require equal explanatory weight.
 - **Absence is not a verdict.** Unseen, unindexed, not tested and zero are distinct; no edge is not a negative finding.
 
 ## Retrieving the data and operating the interface
@@ -54,3 +54,4 @@ The records below are frozen snapshots. The instrument is where the data accumul
 ## Licence
 
 The instrument's own work is CC BY 4.0. Corpus seats and external data keep their own terms: the Scrolls rows under the source's noncommercial conditions, behind an explicit access choice; the UBS Parallel Passage Database under CC BY-SA 4.0.
+

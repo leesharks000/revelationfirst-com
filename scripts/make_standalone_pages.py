@@ -54,7 +54,7 @@ P = {
          "its Greek reconstructed from the Coptic in five marked layers, its lost frame from the six other eastern letters, a facing English and an English in the voice of The Gospel of Antioch, "
          "the reasoning for every reconstruction, and six sealed tests reported with their limits."),
    note=('Deposited as <a href="https://www.alexanarch.org/s/records/1844/">#1844</a>. <a href="/the-unfinished-original/">The Unfinished Original</a> sets out Philip\'s place on the eastern front, and '
-         '<a href="/the-greek-thomas/">The Greek Thomas</a> is the reconstruction this one follows in form. The working files: <a href="/unfolding/notebook/work/philip/">the Philip folder</a>, '
+         '<a href="/the-greek-thomas/">The Greek Thomas</a> is the reconstruction this one follows in form. The working files: <a href="https://github.com/leesharks000/revelationfirst-com/tree/main/unfolding/notebook/work/philip">the Philip folder</a>, '
          'and archived with the record at <a href="https://www.alexanarch.org/files/EA-REVFIRST-PHILIP-01/archive/MANIFEST-2026-12-12.md">its manifest</a>. The Coptic quoted is Konvicka\'s transcription, GPL-2.0 on that layer.'),
    nav=[("/the-unfinished-original/", "The Unfinished Original"), ("/the-greek-thomas/", "The Greek Thomas"), ("/unfolding/notebook/work/custody/", "Custody notebook")]),
  "iftrue": dict(
@@ -84,7 +84,7 @@ P = {
          "Revelation cites Galatians yet need not have read Paul; Revelation shapes the order of the sevenfold collections but is not asked about the seven addresses; the date comes from a sentence that names a man. "
          "Revelation is the one book that is letter, sayings and narrative at once; on Revelation last its author must have held the other books and reworked them while producing a Jesus they cannot derive. The arrow runs from Revelation."),
    note=('Version 1.1, reissued in place as <a href="https://www.alexanarch.org/s/records/1851/">#1851</a> in Grammata (v1.0 the same day). It answers <a href="https://doi.org/10.1017/S001781602300038X">Frankfurter, HTR 117.1 (2024)</a>, seated with every version of the working file in '
-         '<a href="/unfolding/notebook/work/custody/frankfurter/">the custody notebook</a>. Its counts come from <a href="/relations/">the Open Relations Instrument</a>. '
+         '<a href="https://github.com/leesharks000/revelationfirst-com/tree/main/unfolding/notebook/work/custody/frankfurter">the custody notebook</a>. Its counts come from <a href="/relations/introduction/">the Open Relations Instrument</a>. '
          'The case it extends: <a href="/does-the-way-we-read-the-epistles-make-sense/">Does the Way We Read the Epistles Make Sense?</a>, <a href="/unfolding/paul/">Erasing the Reader</a>, <a href="/unfolding/irenaeus/">He Was Seen</a>.'),
    nav=[("/does-the-way-we-read-the-epistles-make-sense/", "The Epistles"), ("/relations/", "Open Relations Instrument"), ("/library/", "Library")]),
  "circuit": dict(
@@ -100,7 +100,7 @@ P = {
          "the pairs of Testament Edition IV read whole and with an instrument whose result is mixed; the taking of Jerusalem as theatre; one measure for the circuit and the persecuted underground."),
    note=('Deposited as <a href="https://www.alexanarch.org/s/records/1856/">#1856</a> in Grammata. Its stage plan is <a href="/testament/edition-iv/">Testament, Edition IV</a>; its measure of the assay is the '
          '<a href="https://www.alexanarch.org/s/records/1853/">Erratum to the Test of the Spirits</a> (#1853); its reversed book is <a href="/revelation-last/">Revelation Last</a>; its pairs are counted by '
-         '<a href="/relations/">the Open Relations Instrument</a>, with <a href="https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/circuit/PAIR-01-RESULTS.md">PAIR-01</a>; '
+         '<a href="/relations/introduction/">the Open Relations Instrument</a>, with <a href="https://github.com/leesharks000/revelationfirst-com/blob/main/unfolding/notebook/work/circuit/PAIR-01-RESULTS.md">PAIR-01</a>; '
          'its new seats are <a href="https://www.alexanarch.org/s/records/1855/">EA-CORPORA-48</a> (#1855). Every draft is kept in <a href="https://github.com/leesharks000/revelationfirst-com/tree/main/unfolding/notebook/work/drafts">the working drafts</a>.'),
    nav=[("/testament/edition-iv/", "Edition IV"), ("/revelation-last/", "Revelation Last"), ("/library/", "Library")]),
 }[which]
@@ -162,3 +162,4 @@ page = f"""<!DOCTYPE html>
 """
 (out / "index.html").write_text(page, encoding="utf-8")
 print("wrote", out, len(page))
+

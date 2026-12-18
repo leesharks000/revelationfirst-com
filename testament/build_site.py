@@ -1,5 +1,5 @@
-"""Build the Testament library on revelationfirst.com: /testament/ (the editions), and for each edition a reader that
-opens at the middle, its companion as a page, and its files.
+"""Build the legacy Testament Edition I and II readers and companions.
+The curated /testament/ collection and Edition III/IV pages are not generated here.
 
 usage: python3 testament/build_site.py
 Each edition's files (interior, cover, leaves, companion) stand in its own directory, testament/<slug>/.
@@ -8,7 +8,7 @@ import json, sys, pathlib, shutil, html, markdown
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 EDITIONS = [
  {"ed": "I", "slug": "edition-i", "lang": "Greek", "code": "grc", "date": "13 December 2026", "number": 1848,
-  "axn": "AXN:0E1F.TESTAMENT.🔅⏬👆🔗🌟🙏", "designation": "EA-TESTAMENT-01", "middle_word": "ΑΠΟΚΑΛΥΨΙΣ", "ruled": "East · the seventh, for the reader",
+  "axn": "AXN:0E1F.TESTAMENT.🌟💛🌋🌑🤲✏️", "designation": "EA-TESTAMENT-01", "middle_word": "ΑΠΟΚΑΛΥΨΙΣ", "ruled": "East · the seventh, for the reader",
   "line": ("Revelation in the midst, set toward both fronts, with Thomas inset in its pages; west by place, Colossae the shaft, "
            "then Luke and Mark; east by sender, Hebrews the shaft, Philip sixth, the seventh ruled and blank for the reader, "
            "then Matthew and John. Each leaf carries its page plain and in mirror."),
@@ -17,7 +17,7 @@ EDITIONS = [
   "rights": "Nestle 1904 is public domain; The Greek Thomas and The Epistle of Philip are CC BY 4.0.",
   "comp_note": "<p class=\"tm-note\"><em>Note, 2026-12-13, outside the companion.</em> The arrangement argues that its books are scripture, and only scripture: set around Revelation, by the places the letters were sent and the names of those who sent them, they stand under no confession&#39;s name. In Edition I the west carries Paul&#39;s letters to seven places, and the east the catholic epistles, καθολικαὶ ἐπιστολαί, James, Peter, John and Jude, with Hebrews at the shaft and Philip sixth. Neither half is the other&#39;s remainder. (The remediation note on <a href=\"https://www.alexanarch.org/s/records/1848/\">#1848</a>; the companion files are as deposited.)</p>"},
  {"ed": "II", "slug": "edition-ii", "lang": "English", "code": "en", "date": "14 December 2026", "number": 1850,
-  "axn": "AXN:0E28.TESTAMENT.🌾🔽🔧♾️🙏🧡", "designation": "EA-TESTAMENT-02", "middle_word": "REVELATION", "ruled": "East · the reader's leaves",
+  "axn": "AXN:0E28.TESTAMENT.🃏🕓🔓🕊️🏙️■", "designation": "EA-TESTAMENT-02", "middle_word": "REVELATION", "ruled": "East · the reader's leaves",
   "line": ("Revelation in the midst, set toward both fronts, with Thomas and the Gospel of Antioch facing in one inset, saying against saying, "
            "Antioch in mirror against Thomas; west by place, counted from Corinth as the witness, Corinth the shaft, then Luke and Mark; "
            "east by sender, Hebrews the shaft, Philip sixth, the Epistle to the Human Diaspora seventh, the reader's leaves, then Matthew and John. "
@@ -31,9 +31,8 @@ def F(E, x): return f"testament-edition-{E['ed'].lower()}{x}"
 HEAD = ('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
         '<title>{title}</title><link rel="canonical" href="https://www.revelationfirst.com{path}"><meta name="description" content="{desc}">'
         '<link rel="stylesheet" href="/assets/type.css"><link rel="stylesheet" href="/assets/reading-surface.css">{extra}</head>')
-MAST = ('<header class="rf-mast"><a class="rf-skip" href="#rf-start">Skip to content</a><div class="rf-mast-inner"><a class="rf-wordmark" href="/">✦ &nbsp; Revelation First</a>'
-        '<nav aria-label="Primary navigation"><a href="/#ladder">Argument</a><a href="/relations/">Composition</a><a href="/secondary-source/">Custodies</a>'
-        '<a href="/ladder/logos/">Logos</a><a href="/unfolding/">Workshop</a><a href="/library/">Library</a></nav></div></header>')
+MAST = '<header class="rf-mast"><a class="rf-skip" href="#rf-start">Skip to content</a><div class="rf-mast-inner"><a class="rf-wordmark" href="/">✦ &nbsp; Revelation First</a><nav aria-label="Primary navigation"><a href="/#ladder">Argument</a><a href="/relations/introduction/">Relations</a><a href="/testament/">Testament</a><a href="/secondary-source/">Custodies</a><a href="/ladder/logos/">Logos</a><a href="/unfolding/">Workshop</a><a href="/library/">Library</a></nav></div></header>'
+
 esc = html.escape
 
 def library():
@@ -143,7 +142,8 @@ def companion_page(E, md_text):
         f'<body class="rf-library">{MAST}<main id="rf-start" tabindex="-1"><p><a href="/testament/">Testament</a> · <a href="/testament/{E["slug"]}/">Edition {E["ed"]}</a> · companion · <a href="../{F(E, '-companion.md')}">Markdown</a> · <a href="../{F(E, '-companion.json')}">JSON</a></p>{E['comp_note']}{h}</main></body></html>'
 
 T = ROOT / "testament"
-(T / "index.html").write_text(library(), encoding="utf-8")
+# The collection page is curated separately and includes Editions III and IV.
+# Do not overwrite it with this legacy I/II-only library() rendering.
 for E in EDITIONS:
     ED = T / E["slug"]; (ED / "companion").mkdir(parents=True, exist_ok=True)
     L = json.loads((ED / F(E, ".leaves.json")).read_text())["leaves"]
@@ -151,3 +151,4 @@ for E in EDITIONS:
     (ED / "index.html").write_text(reader(E, L), encoding="utf-8")
     (ED / "companion" / "index.html").write_text(companion_page(E, (ED / F(E, "-companion.md")).read_text()), encoding="utf-8")
     print("built", ED, "middle left page", 2 * sum(1 for x in L if x["front"] == "west"))
+

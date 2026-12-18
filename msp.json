@@ -10,6 +10,26 @@
   "skin": {},
   "doors": [
     {
+      "label": "Read the directional argument",
+      "href": "https://www.revelationfirst.com/both-ways/"
+    },
+    {
+      "label": "Read Testament, Edition IV",
+      "href": "https://www.revelationfirst.com/testament/edition-iv/"
+    },
+    {
+      "label": "Enter the Open Relations Instrument",
+      "href": "https://www.revelationfirst.com/relations/introduction/"
+    },
+    {
+      "label": "Read Revelation Last",
+      "href": "https://www.revelationfirst.com/revelation-last/"
+    },
+    {
+      "label": "Read the performance model",
+      "href": "https://www.revelationfirst.com/the-circuit/"
+    },
+    {
       "label": "Enter the unfolding",
       "href": "https://www.revelationfirst.com/unfolding/"
     },
@@ -43,7 +63,14 @@
     "unfolding/index.html",
     "unfolding/james/index.html",
     "unfolding/letters/index.html",
-    "unfolding/transforms/index.html"
+    "unfolding/transforms/index.html",
+    "library/index.html",
+    "testament/index.html",
+    "testament/edition-iv/index.html",
+    "relations/introduction/index.html",
+    "both-ways/index.html",
+    "the-circuit/index.html",
+    "revelation-last/index.html"
   ],
-  "notes": "Tier 1 mechanical. Thesis surface. Nuclei pending Session C."
+  "notes": "The title and deposit identify the founding thesis. Doors include the current reading routes. Chronological priority, structural priority and early dating are distinct; see the current home page and llms.txt. Updated 2026-12-17."
 }
