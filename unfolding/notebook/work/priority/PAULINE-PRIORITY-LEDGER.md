@@ -1,4 +1,4 @@
-# The Pauline Priority Ledger — working file v0.5
+# The Pauline Priority Ledger — working file v0.6
 
 **Status:** working file, not deposited. Opened 18 December 2026 at Lee Sharks's word. His words, verbatim, spelling kept:
 - 14:14: "as dishonest as this response is a pauline priority ledger is still probably in order".
@@ -16,7 +16,7 @@
 - Authorship enters where an argument needs it: a death date bounds only the letters the dead man wrote (A7), and the radical tradition contests which letters those are (G3, G4). Arguments about which letters are Paul's are otherwise out of scope.
 - A row's *object* is named. An event in Paul's narrated career, a letter, a collection, Revelation's composition, its received form and a book's canonical place support different conclusions.
 
-**What a row gives.**
+**What a row gives** (groups A–G; group R, the programme's own arguments, has its own fields).
 - **Witness:** the locus, and where it is seated in the archive (corpus id, file, line), or *not seated*.
 - **Object:** what the item dates.
 - **Cited for:** the conventional reading, stated first and in full.
@@ -683,6 +683,137 @@ The object of every row in this group is the direction of a relation between tex
 
 ---
 
+---
+
+## R. The programme's arguments for Revelation first, each with the comparative argument (new in v0.6)
+
+At Lee's word, 18 December 16:15: "i would also like arguments for revelation first specific to the program seated in the ledger with their comparative pauline priority argument, for example and especially thr several arguments by means of literary genre and comprehensiveness of mutual touch."
+
+Groups A–G are the items cited for Paul first. Group R is the other side of the ledger: the programme's own arguments, as deposited, each set against the received account at the same joint. Each row gives:
+- **Received account:** the comparative argument for Paul first, stated first and in full, in its best form as the deposits state it.
+- **The programme's argument:** in its own words, at its locus.
+- **Rests on:** the data and instruments.
+- **Bounds stated:** the limits the programme sets on the argument itself.
+- **Where they part:** what each account has to assume at this joint.
+
+Group R is not counted in §1's status table, which counts items cited for Paul. Every row in R is argued in a deposit. The quotations were checked by script against the deposit lines (`counts/r-quotes-check.txt`).
+
+### R.i Literary genre
+
+**R1. The genre of the seven.**
+- Received account: the seven messages take "the prophetic edict, the royal proclamation with prophetic speech under τάδε λέγει (Aune 1990), and owe nothing to Paul's letter body". On Frankfurter's version (2024), Revelation writes its seven "in the shadow of Paul", taking "the authority of the Pauline collection, not its form" (#1839 §0.1, §5.4).
+- The programme's argument: "Revelation's seven are not letters." A form instrument calibrated on the Septuagint's 44 embedded documents places each of the seven far from the Greek letter, between edict and oracle. Each has the edict's opening, the oracle's body, and "a part of its own that no Septuagint document carries together", gathered from Ezek 3:27, Jer 17:10, Ps 7:10, Zech 1:3–4 and 4 Maccabees. "The seven are built wholly from Septuagint parts, and carry no trace of the Greek letter" (#1839 §5.2).
+- Against Frankfurter: "Authority taken from a collection of letters would show in the place where letters carry it": the apostle's self-presentation, the thanksgiving, the closing greetings. "The seven carry none of these" (#1839 §5.4).
+- Rests on: LXX-LETTERS.md, LETTERS-03-RESULTS.md, OWN-PART.md (custody/letters, revelationfirst.com).
+- Bounds stated: the sealed tests between edict and oracle "did not reach significance" (§5.2). The greeting's absence from the 44 "establishes its absence from this comparison set, not who first used it" (§5.1).
+- Where they part: "Paul invents the Christian letter, and Revelation imitates him" requires two things. First, "Revelation took only Paul's greeting and close, and left his letter form wholly untouched in its seven". Second, "the greeting it took has no source but Paul" (§5.4). On Revelation first, "The letters take up the frame, the greeting and the commission. They do not take up the seven's form, because the seven are not letters" (§5.4).
+- Status: **ARGUED**, bounded (#1839 §§5.1–5.4; #1823 §2).
+
+**R2. The frame and the greeting.**
+- Received account: "The Christian letter is his adaptation of the Hellenistic letter, its greeting χαίρειν turned into χάρις ὑμῖν καὶ εἰρήνη." Revelation's frame "borrows the Pauline greeting and close" (#1839 §0.1).
+- The programme's argument: "Revelation is a letter only in its frame". Its model is "the king's vision dispatched as an encyclical", Nebuchadnezzar's dream sent to all peoples (Dan 3:98–100 Theodotion; OG 4:34b–c). "The Pauline χάρις ὑμῖν καὶ εἰρήνη has no document precedent in the Septuagint" (#1839 §5.3). "A book that builds everything else from visible parts carries it in its frame" (§7.2).
+- The count: grace, peace and "from" in one verse stand in thirteen verses of the New Testament, the greeting of twelve letters under Paul's name and Rev 1:4. "So the new form's frame stands whole, opening and close, on the one book in the old form, addressed to seven assemblies" (#1812 P.2a).
+- Bounds stated: "The count cannot say which way the greeting travelled. The argument ranks two orders by what each has to assume, and shows nothing about any one verse" (#1812 P.2a).
+- Where they part: "On the received order, Revelation copied a form whose own origin is unexplained. With Revelation first, the frame of every letter of Paul is the frame of the book that commissions the writing of letters to churches" (#1823 §2.2).
+- Status: **ARGUED**, bounded (#1839 §§5.3, 7.2; #1812 P.2a; #1823 §2.2).
+
+**R3. The commission.**
+- Received account: on the late account, "the book invents a commission for practices it found in place" (#1839 §7.5a).
+- The programme's argument: "Ὃ βλέπεις γράψον εἰς βιβλίον καὶ πέμψον ταῖς ἑπτὰ ἐκκλησίαις (1:11), with γράψον twelve times." "The letters do what that commission describes": they command public reading (1 Th 5:27), pass a letter to Laodicea (Col 4:16), test the sent (2 Cor 11:13 against Rev 2:2), and receive their writer "as a messenger of God" (Gal 4:14) (#1839 §5.3; #1735 VI.3).
+- The book also leaves its own realization commanded: 1:19, 10:4, 10:11, 22:10, 22:18–19. "A synthesis made last, from writings already in hand, has no reason to leave its own architecture marked as unfinished and to order its completion. A first book that commissions writing does exactly that" (#1839 §5.3).
+- Rests on: #1758 §15 (the commission hypothesis, with the downstream sequence of letter features as the test material); #1823 §2.4, where the commission to write has its scriptural antecedents in Hab 2:2, Isa 30:8 and Jer 37:2 LXX.
+- Bounds stated: #1758 sets out the sequence as the material for testing direction and says the direction is not tested (archive pass, #1758 l. 210, 500, 508, 532).
+- Where they part: "Read Revelation first, and the letters carry out a commission the book gives. Read Revelation last, and the book invents a commission for practices it found in place" (#1839 §7.5a).
+- Status: **ARGUED**, bounded.
+
+**R4. The genealogy of the standalone epistle.**
+- Received account: "The Hellenistic letter explains how anyone writes a letter." Behind the letters stands "an early Christian letter custom from which both draw". The Epistle of Jeremiah, with 7Q2, gives scripture a standalone letter (#1823 §§2.3, 2.6).
+- The programme's argument: "Revelation explains this corpus: letters to churches, under a commission, with these formulae, addressed to congregations by name." With Revelation first, "each step runs from an extant text to an extant text". The steps run from scripture's embedded letters, among them a prophet's book sent as a letter, to Revelation's seven embedded in a prophecy, and then to letters written in Revelation's frame, "each made a book of its own". With Paul first, "the standalone epistle comes from nowhere, its formulae from no extant text" (#1823 §2.6).
+- On the Epistle of Jeremiah: "No witness shows it standing as a book at Paul's time." "Two verses on a scrap do not show a book" (#1823 §2.3).
+- Rests on: the Septuagint seated (Swete); Tregelles' Muratorian list (#1823 §2.5).
+- Bounds stated: in #1823, the generation of Galatians shows admissibility only, and the tests give no direction (archive pass, #1823 l. 198, 977). The Epistle of Jeremiah row is bounded at l. 1075.
+- Where they part: "That custom is not extant, and the account needs it only because Revelation has been excluded as a source. Revelation first needs no text that is not extant, and the oldest list of the letters says Paul followed John" (#1823 §2.6).
+- Status: **ARGUED**, bounded.
+
+**R5. The order of forms.**
+- Received account: "sayings and stories of a teacher passed on by mouth; Paul's letters, with little of the life in them; then Mark, Matthew and Luke with a sayings source, and John; then Revelation, a late and separate work. The same account holds that the movement was apocalyptic from its first day" (#1812 P.2a).
+- The programme's argument, in Lee's words: "an intra nt narrative of beginning with nauve, crufty biography and evolving towards the abstract and visionary simply contradicts *everything* we know about second temple literature." And: "the received account puts *two separate* unexplained genre innovations first, separately. tbe epistolary form; and then as a formally unrelated later innovation, biographical tradition with no surviving text. two. not one. both of which require their own imaginary texts to explain." Put as a burden: the apostle's letter read as scripture, and the told life of a contemporary teacher, are new forms, while "The vision is the period's old and working form". "The received order puts the two inventions first, apart, each resting on its own shelf of texts that do not survive (P.2), and the inherited form last" (#1812 P.2a).
+- Bounds stated: the claim about the vision as the period's working form is "stated from general knowledge of the period's literature and not counted here" (#1812 P.2a).
+- Where they part: "The author's order derives both from a book that exists: the letter from the book that opens and closes as one and holds seven, and the life from that book and the letters together" (#1812 P.2a).
+- Status: **ARGUED**, bounded.
+
+**R6. The ancestry asymmetry.**
+- Received account: the letters arrive with "pre-Pauline" formulae, hymns and a "word of the Lord" behind them, and the Gospels with Q, M, L, a pre-Markan passion and a signs source. These are inferred ancestors in an oral tradition. Revelation is late, "a late and separate work" (#1812 P.2, P.2a; row D8).
+- The programme's argument: "So the asymmetry. The one book of the New Testament whose literary ancestry is complete in surviving texts is placed last and read as derivative. The books whose ancestry has to be supplied by documents no one has seen are placed first and read as sources" (#1812 P.2). "The received chronology begins with the literature whose immediate Christian ancestry must be reconstructed" (#1735 §I; §VI.1).
+- Bounds stated: "That asymmetry does not date the book. Dependence on ancient scripture can occur in any decade, and Paul is himself saturated in scripture" (#1735, archive pass l. 311). It is a directional reason to test, not a date.
+- Where they part: "Put Revelation first and the direction of explanation runs through extant texts at each step". "In the reverse order the same steps cannot be taken without intermediaries made up for the purpose" (#1812 P.2).
+- Status: **ARGUED**, bounded (#1735 §§I, VI.1; #1812 P.2; #1839 §9.6).
+
+### R.ii The comprehensiveness of mutual touch
+
+**R7. Touch in form.**
+- Received account: Revelation is an apocalypse, one genre among the collection's. A book at the centre of the collection's relations could as well be a late synthesis as a source (#1851 §3.12, stated as the bound it grants).
+- The programme's argument: "Revelation is a letter (1:4–5; 22:21) that contains letters (2–3), sayings (the Spirit's refrain; ἰδοὺ ἔρχομαι ταχύ; the seven μακάριοι) and narrative (the visions, καὶ εἶδον)." "Revelation is the one book constituted by all three. So it touches the other books in kind before any word is compared". It "shares a constitutive form with 24 of the 26, every book the layer can place; no other book reaches more than 19". In contrast, "the Gospels and Acts share a form with five books, the letters with nineteen" (#1851 §§3.11–3.12).
+- "Measurement at the grain of words or clauses starts below the grain at which the relation is first visible" (§3.11).
+- Rests on: the instrument's form layer, FORMS v0.3 (`forms.py`, output `forms.json`, revelationfirst.com work/instrument).
+- Bounds stated: "Touching every book is a position in the network, not yet an arrow; a source and a late synthesis can both stand at the centre, and the arrow is 3.13" (§3.12). The layer cannot place Hebrews or 1 John.
+- Where they part: on Revelation last, the seer "had those books on hand for production, held them as a collection when on the article's own account there was none yet, treated them as scripture to be reworked … and out of them made a Jesus wholly other than theirs" (§3.12).
+- Status: **ARGUED**, bounded.
+
+**R8. Touch in reading.**
+- Received account: shared wording comes from "common church idiom, the Septuagint, or oral tradition" (#1839 §0.4). In Frankfurter's form the phrase "could conceivably have been received and transmitted apart from actual letters" (#1851 §3.1).
+- The programme's argument: "The instrument's reading layer has 25 of the other 26 books read against Revelation, every one in relation, 1,599 records among them: figure 880, close 557, reading 155, verbatim 6, one ungraded." "To set that degree of reworking, across that number of books, down to oral tradition or to what was in the air is either not to have read the operations or to have read them and set them aside" (#1851 §3.9).
+- "The relations the programme has drawn reach 22 of the other 26 books". "The received direction would have to give that account 22 times, and as one account: of what one author held, read, chose and transformed. Twenty-two separate appeals to tradition do not add up to an account of one book." "An oral possibility at Gal 1:12 settles none of the network in advance, and it spares the received direction from giving the account. It is needed at Gal 1:12 because it is needed everywhere" (§3.10).
+- Rests on: the Open Relations Instrument, trace readings v0.15.0 (`trace-readings.json`, key at EAST-TRACE.md); #1755; the unfolding map 2E.3. Acts is not yet traced.
+- Bounds stated: "A relation is not yet a source: each would need an account of its form, its mediation and its direction, and some could run outward from Revelation, some through a common source, some through successive compositions" (§3.10).
+- Where they part: "Wherever it ran the relation into Revelation, the seer would hold that book, and the more such relations, the more of the later collection the seer holds before the century's end" (§3.10).
+- Status: **ARGUED**, bounded.
+
+**R9. Distributed touch: one or two to a letter.**
+- Received account: the rare shared items are common stock. Alternatively, on the late account a late book "takes the letters' configurations and one or two exact items from each" (#1839 §§0.4, 7.4).
+- The programme's argument: ten items are "absent from the Septuagint as phrases and unique in the New Testament to Revelation and one letter, or, for the incipit, two". Fifteen more are unique in the New Testament with a Septuagint antecedent (#1839 §6.3). "They fall one or two to a letter across nearly every letter". "Where one passage of Revelation holds several, the letters hold them apart." "Paul's units sit closest to the book's whole spread" (§8.1).
+- "With Revelation first, one book gives the frame, the greeting, the commission and the items, and each letter transforms what it takes." "The first picture needs coincidence at every item. The second needs one book, and we have the book" (§6.5).
+- Rests on: HUB-INVENTORY.md (custody/paper), every item read in both verses and checked against the Septuagint.
+- Bounds stated: "Rarity and exactness alone do not exclude oral or liturgical transmission. They open the question. What decides it is the company the items keep" (§6.3). "Direction at the grain of the shared item is not measurable with these instruments" (§8.4). The one-to-one assignment of letters to churches "fails in every form tried" (§8.2).
+- Where they part: "An oral tradition that carried these, each to exactly the text that also carries its configuration, is a tradition posited to fill the gap the chronology makes. So the late-synthesis account has to grant what the standing account withholds: Revelation had the letters, as written texts" (§6.3).
+- Status: **ARGUED**, bounded.
+
+**R10. Recomposition read whole.**
+- Received account: shared operations are common church practice. Alternatively they are "Revelation compressing a letter" (#1839 §7.3a, stated as the other reading).
+- The programme's argument: whole letters read against the whole book. That covers Galatians, all 149 verses (#1823 §§6–7), 1 Thessalonians, all 89 verses ("70 sourced relations and 16 candidates"), and 1 Corinthians 1 (22 sourced). One small set of operations recurs: frame and run, invert, turn, transfer, speaker and position, split, allegorize, interiorize, exclude, words.
+- The field rule: "Where Revelation takes one figure of a Septuagint passage, Galatians takes another figure of the same passage". "Every letter read in full opens on Revelation's prescript and closes on its last verse" (#1839 §7.3a).
+- Rests on: RECOMPOSITION.md and GALATIANS-TRACE.md (custody/paper).
+- Bounds stated: "The operations are named from Revelation's side because that is the hypothesis being read. Each could be read the other way, as Revelation compressing a letter. Direction at this grain is not measured (§8.4). What the readings establish is the relation" (§7.3a).
+- Status: **ARGUED** as relation; direction **BOUNDED**.
+
+**R11. The comparison by dependency.**
+- Received account: both directions can be stated for every configuration. "Vision can become allegory, and allegory vision" (#1839 §7.5a).
+- The programme's argument: "The preference rests where a detail in one text depends on something only the other supplies."
+  - The woman: Gal 4:26's "ἡ ἄνω Ἰερουσαλήμ" is a term "The scriptures Galatians cites, Genesis and Isa 54:1, do not supply". "A Jerusalem above or from heaven occurs nowhere in the Septuagint."
+  - The frame: the doxology Galatians alone places in an opening stands in the one opening that names Ἀποκάλυψις Ἰησοῦ Χριστοῦ as its source.
+  - The commission: the oldest list says Paul wrote by name to seven churches following John's order (#1839 §7.5a).
+- Bounds stated: "The curse holds a relation in both directions, and no detail here places it." "None of these is decisive alone, and the argument does not ask it to be. The preference is cumulative" (§7.5a).
+- Where they part: "On the late account the book takes that one term from an allegory and builds a vision around it from other scriptures" (§7.5a).
+- Status: **ARGUED**, bounded.
+
+**R12. The synthesis exception.**
+- Received account: Revelation late is a synthesis of what it had. "That account is possible" (#1839 §7.4).
+- The programme's argument: on the late account Revelation "compresses the scriptures so that they stay visible in what it makes, and compresses the letters so that no letter's form, argument or order stays visible". "It needs coincidence at the origin of each form and an exception at the synthesis" (§7.4). On the late account "a synthesizer of uniform method breaks its method for one body of sources" (§9.5).
+- Two practices: Revelation reads the scriptures and never names them as scripture, while the letters and gospels name them (γραφή, γέγραπται). On Revelation first these are "two movements within one corpus"; on Revelation late, two separate corpora held apart at every meeting (§6.4).
+- Rests on: RECOVER-01. Modern compressions and expansions are traced back to source "21 of 21 in each condition" (§8.3).
+- Bounds stated: "This shows what constructed compression and expansion leave. It does not show what an ancient synthesis must leave" (§8.3).
+- Where they part: "The first account needs unseen ancestors at one end and a broken method at the other. The second needs one book, and the book is extant" (§9.5).
+- Status: **ARGUED**, bounded.
+
+**R13. The figure no late synthesis yields.**
+- Received account: "The received reading accounts for Revelation's Jesus by genre: an apocalypse draws its figures from Daniel and Ezekiel and from Jewish visionary tradition" (#1851 §3.13).
+- The programme's argument: of the features of the figure in Rev 1:13–18, "the letters and gospels carry two". The rest have their antecedents in Daniel, Zechariah, Isaiah and the book's own seven (#1839 §6.4). "If Revelation was written last, this Jesus comes from outside the Gospels and letters the seer is supposed to have held". Forward, the development "runs one way and can be followed" (#1851 §3.13). The Colossians case: Col 1:15–18 "carries the book's addition to the Psalm and the book's title for Laodicea, gathered in one hymn" (#1839 §6.4).
+- Bounds stated: "That is one case, and it establishes relation" (#1839 §6.4). "a reading is not a history, and a source and a late synthesis can both stand at the centre. Granted, and applied both ways" (#1851 §3.14).
+- Where they part: "A standard that asks proof of Revelation first and lets Revelation last stand unproven measures the position of a chronology, not its evidence" (#1851 §3.14).
+- Status: **ARGUED**, bounded.
+
+**What the R group shares.** Each argument is held at the level of the body of letters and the forms they share. At the single shared item or the single letter, the programme's own instruments do not measure direction: "Four directional instruments failed calibration on known directions" (#1839 §8.4; #1834). Each comparison runs both orders under one rule: "Take away the asymmetry and apply one rule throughout: a text that rewrites another is read as reading it" (#1839 §7.1). The received order's direction is taken from the external chain of groups A and B, which "fixes the order only through witnesses outside both corpora" (#1839 §7.5).
+
 ## 1. The rows by status
 
 | status | count | rows |
@@ -790,6 +921,7 @@ Deposits are cited by number; their titles are at alexanarch.org/s/records/<n>/ 
 
 ## Version
 
+- **v0.6** (18 December 2026, about 17:30 ET). Group R added at Lee's word of 16:15: the programme's arguments for Revelation first, each against the received account at the same joint. R1–R6 are on literary genre: the seven, the frame and greeting, the commission, the standalone epistle, the order of forms, the ancestry asymmetry. R7–R13 are on the comprehensiveness of mutual touch: form, reading, distributed items, recomposition read whole, dependency, the synthesis exception, the figure. Read at their seats in #1839 §§0, 5–9, #1851 §§2–4, #1823 §2, #1812 O–P and #1735 §VI.1. Every quotation checked against its deposit (`counts/r-quotes-check.txt`).
 - **v0.5** (18 December 2026, about 17:00 ET). The archive pass (§1c). A pass line in every row. Rows moved (each against the deposit lines that support it):
   - to TREATED: B6, B8, C6 (Antipas), D4, D7, E7;
   - to BOUNDED: A5, A10, B2, B3, C2, C6a, C8, E3, E6 (date).
