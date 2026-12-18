@@ -683,8 +683,6 @@ The object of every row in this group is the direction of a relation between tex
 
 ---
 
----
-
 ## R. The programme's arguments for Revelation first, each with the comparative argument (new in v0.6)
 
 At Lee's word, 18 December 16:15: "i would also like arguments for revelation first specific to the program seated in the ledger with their comparative pauline priority argument, for example and especially thr several arguments by means of literary genre and comprehensiveness of mutual touch."
