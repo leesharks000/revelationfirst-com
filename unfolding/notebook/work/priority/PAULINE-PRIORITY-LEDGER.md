@@ -1,4 +1,4 @@
-# The Pauline Priority Ledger — working file v0.3
+# The Pauline Priority Ledger — working file v0.4
 
 **Status:** working file, not deposited. Opened 18 December 2026 at Lee Sharks's word. His words, verbatim, spelling kept:
 - 14:14: "as dishonest as this response is a pauline priority ledger is still probably in order".
@@ -229,12 +229,23 @@
 - On its own: the emperor is unnamed; Origen notes that John does not name him either.
 - Status: **OPEN** (to seat).
 
-**B4. Victorinus of Pettau, *In Apocalypsin* 10.11.**
-- Witness: John under Domitian, condemned to the mines of Patmos. Not seated. #1838 read Victorinus on the seven churches from a supplied transcription. The edition to seat is Haussleiter, CSEL 49 (1916), public domain.
-- Object: the exile, and by it Revelation's composition.
-- Cited for: the first explicit naming of Domitian as the emperor of the exile after Irenaeus.
-- Programme: #1838 for the seven churches (Paul following John's number); not at the dating locus.
-- Status: **OPEN** at 10.11; one of the next pass's three.
+**B4. Victorinus of Pettau, *In Apocalypsin* 10.11 and 17.10 (read at seat in v0.4).**
+- Witness: Haussleiter, CSEL 49 (1916), seated 18 December as `victorinus-pettau-csel-49` (seated, not deposited), victoriniepiscop49victuoft.ocr.txt. Haussleiter prints Victorinus' own edition and Jerome's recension in parallel, with the apparatus. The quotations below are OCR, spacing normalized, "lohannes" for Iohannes as the OCR reads.
+- Object: the exile and, through it, Revelation's composition.
+- Cited for: after Irenaeus, the first explicit naming of Domitian as the emperor of the exile. It is often counted as a western witness to the Domitianic date.
+- On its own, at 10.11:
+  - *Victorinus' own edition* (l. 7622–7624): "quando hoc uidit lohannes, erat in insula Pathmos, in metallo damnatus a Caesare Domitiano. ibi ergo uidetur lohannes apocalypsim conscripsisse". *Uidetur*: there, it seems, John wrote the Apocalypse.
+  - *Jerome's recension* (l. 7667–7669): "ibi ergo uidit apocalypsin". The "seems" is gone, and "wrote" has become "saw".
+  - *The apparatus* (l. 7637): "Pathmos scripsi, Partha A". The manuscript of Victorinus' own edition reads *Partha*. Haussleiter prints Pathmos, and connects Partha with the inscription of John's letters "ad Parthos" (Zahn, *Forschungen* III 100).
+- On its own, at 17.10–11 (l. 8735–8745):
+  - The time of writing is posited, not derived: "intellegi igitur oportet tempus, quo scribitur apocalypsis, quoniam tunc erat Caesar Domitianus".
+  - The five fallen are then counted back from Domitian: Titus, Vespasian, Otho, Vitellius, Galba. "Unus est", Domitian; "alius nondum uenit", Nerva.
+  - Nero is the beast who is "de VII", "quoniam ante istos reges Nero regnauit", and the eighth.
+  - So the count begins at Galba, leaves out every emperor from Augustus to Nero, and puts Nero outside the seven while making him one of them. The date is the premise of the count ("oportet … quoniam tunc erat").
+- Steps outside: Victorinus' source for "a Caesare Domitiano" is not given. Whether it is Irenaeus' tradition, an independent one, or the count of 17.10 read back into 10.11 is the question at the joint.
+- Programme: #1838 reads Victorinus on the seven churches (Paul following John's number). The dating loci are not argued in a deposit.
+- Same measure: the conventional reading counts Victorinus as a witness to the date. At seat he hedges the writing ("uidetur"), the manuscript of his own edition names another island, and his count of kings presupposes the date it is cited to confirm. Jerome's recension removes the hedge. C3's ancient Domitianic count is this one.
+- Status: **OPEN** in the deposits. Read at seat here, v0.4.
 
 **B5. Eusebius, HE 3.17–20, 3.23.**
 - Witness: seated (EA-CORPORA-34/01).
@@ -334,6 +345,7 @@
 **C3. Rev 17:10, the seven kings.**
 - Object: Revelation's composition.
 - Programme: #1735 ("permissive rather than coercive"); #1839 §9 (the count runs from Nero to Vespasian depending on the first king; Domitianic counts exist).
+- The oldest Domitianic count at seat is Victorinus' (B4). It begins at Galba and posits the date before counting.
 - Status: **TREATED.**
 
 **C4. Rev 13:18, 666.**
@@ -561,7 +573,7 @@ There are fifty-one rows. Three of them (A7, B8, E6) carry two statuses, so the 
 | row | item | what has to be read |
 |---|---|---|
 | C6a | Polycarp 11.3 | the four links; 2 Thess 1:4, 2 Cor 8:1–2, Phil 1:5; Acts 19:10 |
-| B4 | Victorinus | *In Apoc.* 10.11 (to seat: Haussleiter, CSEL 49) |
+| B4 | Victorinus | read at seat in v0.4: the joint is his source for "a Caesare Domitiano" |
 | A7 | the death-date chain | 1 Clem 5; Dionysius and Gaius (HE 2.25.7–8); Tertullian; Eusebius 2.22, 2.25 |
 | C1 | Babylon | 4 Ezra 3.1–2; 2 Baruch 11.1; Sib. Or. 5; 1 Pet 5:13 |
 | C2 | Nero redivivus | Tac. *Hist.* 2.8; Suet. *Nero* 57; Sib. Or. 4–5 |
@@ -596,7 +608,7 @@ The internal evidence on each side bounds and does not order (A3, A4; C3–C5; #
 - §0: Eusebius HE 3.18.4, with its line.
 - C1: whether 2 Baruch is seated.
 - C2: Suetonius, *Nero* 57, with its line.
-- B3, B4, B6: Origen, Victorinus and Jerome, to seat.
+- B3, B6: Origen and Jerome, to seat. (B4 Victorinus seated 18 December.)
 - B9: the Ephesian inscriptions (not seated).
 - A1: Syll.³ 801 D (not seated).
 
@@ -638,6 +650,7 @@ Deposits are cited by number; their titles are at alexanarch.org/s/records/<n>/ 
 
 ## Version
 
+- **v0.4** (18 December 2026, about 16:30 ET). B4 read at the new seat (Haussleiter, CSEL 49): the hedge "uidetur … conscripsisse" in Victorinus' own edition and its removal in Jerome's recension; the apparatus "Partha A"; the count at 17.10 beginning at Galba with the date as its premise. C3 notes it. An archive pass of the Revelation First deposits is running, by readers with provenance (quotes checked against their lines). Its results go in v0.5.
 - **v0.3** (18 December 2026, about 16:00 ET). At Lee's word of 15:50, A11 is corrected to TREATED, citing #1843 Appendix A.3–A.4 (also #1841, #1842 A.3) and #1759. v0.2 had said the dependence argument was not treated; that was wrong, and the archive was not searched for it before writing. A8, G1, §1, §1a and §1b follow.
 - **v0.2** (18 December 2026, about 16:00 ET). Two reviews taken in, each point checked before it was taken: one pasted at 15:37 (the first), and ChatGPT's (in Lee's message of 15:37).
   - *Taken:*
