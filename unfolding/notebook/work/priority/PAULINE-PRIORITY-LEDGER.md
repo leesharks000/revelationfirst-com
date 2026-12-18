@@ -1,4 +1,4 @@
-# The Pauline Priority Ledger — working file v0.7
+# The Pauline Priority Ledger — working file v0.8
 
 **Status:** working file, not deposited. Opened 18 December 2026 at Lee Sharks's word. His words, verbatim, spelling kept:
 - 14:14: "as dishonest as this response is a pauline priority ledger is still probably in order".
@@ -439,18 +439,38 @@
   Latin only. Lightfoot–Harmer (1891) and Funk (1901) give the same text, cased. Their margins (as OCR'd) refer "in principio epistulae eius" to 2 Cor 3:2 and the boast to 2 Thess 1:4.
 - Object: the existence of a community at Smyrna relative to the time of a Pauline letter; through Rev 2:8–11, Revelation's composition.
 - Cited for: when Paul wrote, the Smyrnaeans "had not yet known the Lord". So Smyrna's church postdates Paul's letters, and Revelation's letter to Smyrna is later than Paul. This is the strongest single item in group C.
-- The chain, link by link; each link needs its own warrant:
-  1. *What "tunc" dates.* The time of Paul's boasting of the Philippians "in omnibus ecclesiis". The nearest written boast is 2 Thess 1:4, "ἐν ὑμῖν ἐνκαυχᾶσθαι ἐν ταῖς ἐκκλησίαις τοῦ Θεοῦ" (2Thess.txt), and it is addressed to the Thessalonians, not the Philippians. 2 Cor 8:1–2 boasts of the churches of Macedonia. Phil 1:5 has "ἀπὸ τῆς πρώτης ἡμέρας". Which letter Polycarp means is the first warrant owed, and the authorship of 2 Thessalonians bears on it (A7's condition).
-  2. *Who "nos" is.* The letter is from Polycarp "and the presbyters with him". "Nos" can be the church of Smyrna, the writers' generation, or Polycarp himself.
-  3. *What "dominum cognoverant" dates.* The churches "which alone then knew the Lord" are Paul's. Whether knowing the Lord dates the founding of an assembly or a conversion of the writers is not given.
-  4. *Whether Revelation's Smyrna is a community in that sense.* Rev 2:9 addresses an assembly with pressure and poverty, slandered by "those who say they are Jews and are not".
-- Same measure, both ways:
-  - *Against the conventional chronology:* Acts 19:10 makes "all who lived in Asia" hear the word in Paul's two years at Ephesus (Acts.txt). If "nos" is the church of Smyrna, Polycarp and Acts cannot both stand as written.
-  - *Against Revelation First, stated plainly:* if "nos" is the church of Smyrna and "tunc" is the time of a Pauline letter, a Smyrnaean assembly addressed before Paul's letters runs against Polycarp's sentence. Revelation First then has to read "nos" as the writers, "cognoverant" as other than an assembly's founding, or "tunc" as other than a letter. Each reading needs its warrant at the text.
-  - The sentence bites in both directions, and it is the place the next pass begins.
-- Pass (v0.5): bounded: #1838 l. 738 (`counts/pass/BY-ROW.md`).
-
-- Status: **BOUNDED** (#1838 l. 738: Charles uses Polycarp on the founding of Smyrna against the Muratorian order; the deposit requires the date and reference of the foundation testimony to be tested before it is treated as decisive). The link-by-link reading above is **OPEN**, and it is the test #1838 asks for.
+- Earlier chain (v0.2–v0.7), kept as written; its bullet on Acts is withdrawn below:
+  - The chain, link by link; each link needs its own warrant:
+    1. *What "tunc" dates.* The time of Paul's boasting of the Philippians "in omnibus ecclesiis". The nearest written boast is 2 Thess 1:4, "ἐν ὑμῖν ἐνκαυχᾶσθαι ἐν ταῖς ἐκκλησίαις τοῦ Θεοῦ" (2Thess.txt), and it is addressed to the Thessalonians, not the Philippians. 2 Cor 8:1–2 boasts of the churches of Macedonia. Phil 1:5 has "ἀπὸ τῆς πρώτης ἡμέρας". Which letter Polycarp means is the first warrant owed, and the authorship of 2 Thessalonians bears on it (A7's condition).
+    2. *Who "nos" is.* The letter is from Polycarp "and the presbyters with him". "Nos" can be the church of Smyrna, the writers' generation, or Polycarp himself.
+    3. *What "dominum cognoverant" dates.* The churches "which alone then knew the Lord" are Paul's. Whether knowing the Lord dates the founding of an assembly or a conversion of the writers is not given.
+    4. *Whether Revelation's Smyrna is a community in that sense.* Rev 2:9 addresses an assembly with pressure and poverty, slandered by "those who say they are Jews and are not".
+  - Same measure, both ways:
+    - *Against the conventional chronology:* Acts 19:10 makes "all who lived in Asia" hear the word in Paul's two years at Ephesus (Acts.txt). If "nos" is the church of Smyrna, Polycarp and Acts cannot both stand as written.
+    - *Against Revelation First, stated plainly:* if "nos" is the church of Smyrna and "tunc" is the time of a Pauline letter, a Smyrnaean assembly addressed before Paul's letters runs against Polycarp's sentence. Revelation First then has to read "nos" as the writers, "cognoverant" as other than an assembly's founding, or "tunc" as other than a letter. Each reading needs its warrant at the text.
+    - The sentence bites in both directions, and it is the place the next pass begins.
+  - Pass (v0.5): bounded: #1838 l. 738 (`counts/pass/BY-ROW.md`).
+- The conventional reading, in full: Paul boasts of the Philippians in all the churches, which alone at that time knew the Lord; we at Smyrna did not yet know him. So there was no church at Smyrna when Paul boasted of Philippi. Revelation writes to an assembly at Smyrna that already has pressure, poverty and slanderers (2:9). So Revelation is later than Paul's letters. Charles takes it further: "most (if not all) of the Pauline Epistles were written before all the Seven Churches in Asia were founded" (C9).
+- Read at the seat, link by link (v0.8). Sources:
+  - the repaired seat, polycarp-philippians.txt l. 75;
+  - Lightfoot, *Apostolic Fathers* II.3 (1889), apostolicfathep2v3clemuoft.ocr.txt;
+  - Funk, *Patres Apostolici* (1901), patresapostolic00piongoog.ocr.txt.
+  - Quotations from the two OCR files are given with OCR slips corrected: æ for "z" and "ee", θ for ϑ, and words joined across hyphens. Each was checked at its line (`counts/c6a-quotes-check.txt`).
+  1. *The text is a translation.* Chapters 10–12 survive in Latin only. The Greek printed facing them is a retroversion: Zahn's, which Funk adopted with emendations, and Lightfoot's own, made independently (Lightfoot l. 23024–23030). The manuscripts split "Dominum"/"deum" (Lightfoot l. 25857; Funk's Greek has "θεὸν ἐπεγνώκεισαν", l. 26811) and "cognoveramus"/"noveramus" (l. 25858). At "in principio epistulae eius", Funk records "ecclesia H. (ecclesiae Regius)" (l. 26761), so one witness reads the Philippians as "in the beginning of the church". Nolte, Lightfoot and Hofmann make "epistulae" a nominative plural: "ye who in the beginning (of the Gospel) were his letters", from 2 Cor 3:2 and Phil 4:15. Lightfoot adds that "estis" is "probably a mistranslation" (l. 25764–25778). Funk rejects that reading and reviews Smith, Zahn, Nestle, Volkmar and Harnack (l. 26778–26852). He ends: "Equidem locum mutare non audeo" (l. 26852). The clause before the boast is unsettled. The boast itself is not.
+  2. *What "tunc" dates.* Funk says it is hardly doubtful that Polycarp had 2 Thess 1:3–4 in mind ("ἐν ταῖς ἐκκλησίαις τοῦ θεοῦ"). It also seems to follow that he took the letters to the Thessalonians as letters to the Philippians too (Zahn). Funk allows that the praise may instead be Phil 1:9ff in that letter's words (l. 26838–26846). Lightfoot gives 2 Thess 1:4 (l. 25822 margin and note). Either way, "tunc" is the time of a Pauline letter, and Polycarp knows that time from the letter. The row's earlier way out for Revelation First, "tunc as other than a letter", fails at the text.
+  3. *Who "nos" is.* The letter is from "Πολύκαρπος καὶ οἱ σὺν αὐτῷ πρεσβύτεροι" (seat l. 4). Polycarp says "Ὀγδοήκοντα καὶ ἓξ ἔτη δουλεύω αὐτῷ" (*Mart.* 9.3, martyrium-polycarpi.txt l. 56), so no writer of the letter is old enough to have "not yet known" the Lord at a Pauline letter in his own person. "Nos" is the church of Smyrna, as Lightfoot has it: "i.e. 'we Smyrnæans.'" (l. 25879). The earlier way out, "'nos' as the writers", fails at the text.
+  4. *What "cognoverant" dates.* The clause has two parts. "quae solae tunc dominum cognoverant" says the churches of Paul's boast *alone* knew the Lord then. "nos autem nondum cognoveramus" follows as its corollary. "Solae" is a map of the world as the letters show it: only Paul's churches know the Lord. It leaves out every church the letters do not name. The Smyrnaean "nondum" is stated as what follows from that map. Whether Polycarp states it from his church's memory or infers it from Smyrna's absence from the letters, the sentence does not say. A bishop of Smyrna says it of his own church; that is its weight. The sentence derives it from "solae"; that is its bound.
+  5. *The founding.* Polycarp gives none. Lightfoot supplies one: "Probably the conversion of Smyrna, as of Colossæ, was an indirect consequence of S. Paul's long sojourn at Ephesus; comp. Acts xix. 10, 26" (l. 25885–25897). The founding comes from Acts, and Lightfoot marks it probable.
+  6. *The interval to Revelation.* Lightfoot joins the sentence to Revelation in one line: "A few years later however (Rev. ii. 8) there was an important Church there" (l. 25883). The commentator who reads the link for the field draws no long interval from it. Polycarp's sentence names nothing of Revelation.
+- Correction to v0.2–v0.7. The bullet "If 'nos' is the church of Smyrna, Polycarp and Acts cannot both stand as written" holds only if "tunc" falls after Paul's two years at Ephesus. Take the boast as 2 Thess 1:4, as Funk and Lightfoot do. On the received chronology that letter comes before Acts 19, and Polycarp and Acts fit. Lightfoot's founding joins them in exactly that way (link 5). The bullet is withdrawn.
+- What the witness returns:
+  - *For Charles (C9):* less than he cites it for. He cites "most (if not all) of the Pauline Epistles" before "all the Seven Churches". The sentence gives one letter's time and one church, and no founding date.
+  - *For the late date:* nothing. Lightfoot reads "a few years later".
+  - *Against Revelation First, stated plainly:* a relative claim. The church of Smyrna did not know the Lord at the time of a Pauline letter. Rev 2:8–11 writes to "τῆς ἐν Σμύρνῃ ἐκκλησίας". If that assembly knew the Lord in Polycarp's sense, Revelation is after a Pauline letter. Of the external witnesses read at seat in this ledger, this is the first whose own words, joined to Revelation's address, order Revelation after Paul.
+  - Two ways out remain, and each needs its warrant:
+    - (a) Revelation's assembly at Smyrna is not a church that "knew the Lord" in Polycarp's sense. The archive has the seven as stations of a planetary circuit (#1758 l. 478: "Its seven communities are the seven stations of the guards"). But it also calls Smyrna "the addressed church", where the Martyrdom's crown is "the promise-shape of Rev. 2.10 received at Smyrna itself" (#1735 l. 375). The programme has not stated what the assembly at Smyrna is, and it owes that account here.
+    - (b) "Nondum" is Polycarp's corollary of a "solae" drawn from the letters, not his church's memory (link 4). If so, it is a reading of the Pauline corpus and reduces with the A group. The sentence's form allows this and does not show it.
+- Status: **BOUNDED.** Read at the seat in v0.8: links 1–6 as above. "Tunc" and "nos" are settled at the text against two of Revelation First's ways out. For Charles and for the late date, the witness returns less than cited. Against Revelation First it returns a relative claim. **OPEN:** what Revelation's assembly at Smyrna is under the programme (a), and whether "nondum" is memory or corollary (b).
 **C9. Charles against the Muratorian order (new in v0.5).**
 - Witness: Charles, ICC *Revelation* (1920), I p. xlviii, on the Muratorian line: "This statement cannot be accepted, since most (if not all) of the Pauline Epistles were written before all the Seven Churches in Asia were founded" (quoted at #1741 l. 452).
 - Object: the seven churches' foundation relative to the letters, and through it the order of the corpora.
@@ -459,7 +479,7 @@
 - Steps outside: the received dates of the letters (A1–A11), and the reference of Polycarp's "nondum".
 - Programme: #1741 l. 307 and 452 (kernel K3: the answer moves the Fragment's claim from the corpus architecture to the persons' dates); #1755 l. 612; #1747 l. 131; #1838 l. 738 (presence, examination and negative judgment with stated grounds, the grounds testable).
 - Pass (v0.5): argued in #1741, #1755, #1747, #1838 (`counts/pass/BY-ROW.md`).
-- Status: **TREATED.** Its ground in C6a is OPEN.
+- Status: **TREATED.** Its ground in C6a, read at seat in v0.8, returns one letter's time and one church: less than "most (if not all) of the Pauline Epistles" before "all the Seven Churches".
 
 **C10. Bousset 1896: John in Asia after Paul (new in v0.5).**
 - Witness: Bousset, *Die Offenbarung Johannis* (1896), on Rev 1:4, as read at #1838 l. 736. Völter's early date, argued from the definite article (only seven Asian churches), is set aside: Bousset "then discounts the early date because John's activity in Asia must be placed after Paul's" (#1838's words).
@@ -896,7 +916,8 @@ No deposit issues a probability for either order. #1810 says so of itself: "This
 - Lee, 18 December, 12:38: "thats no longer random chance. that is a shape that allows predictions". 12:43: "every time it is, "i bet you 1 Clement shows the same shape" - and then it does". 12:45: "yes, it seems to be a law."
 - The prediction, registered here before the link-by-link reading of C6a and before Lightfoot's and Funk's notes on it are read: Polycarp, *Phil.* 11.3, read at its seat, will return less than Charles cites it for. Charles cites it as showing that Smyrna's church was founded after Paul's letters were written. It will date the Smyrnaeans' knowing the Lord relative to Paul's boasting of the Philippians, and fix neither a founding nor anything relative to Revelation.
 - Falsifier: a witness that, read at its seat, returns all it is cited for. C6a is the live test, and its result goes in this row either way.
-- Status: **PROPOSED**; prediction registered 18 December 2026.
+- Result (v0.8), read the same day. The prediction held as worded. The witness dates Smyrna's knowing relative to a Pauline letter's boast. It fixes no founding: Lightfoot's comes from Acts, marked "Probably". It names nothing of Revelation. Charles's citation is not met. But the witness is not empty. Joined to Rev 2:8, its relative claim is the first external item in the ledger that orders Revelation after a Pauline letter. Two of the three ways out the row had listed fail at the text (C6a links 2–3). The record stands as "less than cited"; it no longer stands as "returns nothing".
+- Status: **PROPOSED**; prediction registered and tested 18 December 2026.
 
 **R24. The base rate of forms (new; proposed here).**
 - From R5. The received order puts two new forms first, the apostle's letter read as scripture and the told life of a contemporary, and the period's working form, the vision, last. The question for a base rate: in the literatures of the period whose order of composition is known independently, how often does a body of writing begin in new forms and end in the inherited one?
@@ -921,7 +942,7 @@ No deposit issues a probability for either order. #1810 says so of itself: "This
 | BOUNDED | 14 | A3, A4, A5, A7, A10, A12, B2, B3, C2, C6a, C8, E3, E6 (date), F1 |
 | PRINCIPLE | 3 | A6, A8, A9 |
 | SEATED | 3 | B7, G3, G4 |
-| OPEN | 12 | A2, A7 (assessment), A12 (engagement), B4, B9, B10, C1, C6 (the rest), C6a (the reading), C7, E4, E5 |
+| OPEN | 12 | A2, A7 (assessment), A12 (engagement), B4, B9, B10, C1, C6 (the rest), C6a (Revelation's Smyrna under the programme; memory or corollary), C7, E4, E5 |
 
 There are fifty-five rows; A12, C9, C10 and D9 are new in v0.5. A row with two statuses is counted under each. The counts are computed from the rows' own status lines, and the statuses rest on the archive pass (§1c). The pass moved twelve rows. Three of them (D7, E7, B6) had been graded too low in v0.2–v0.4, because the deposits that argue them had not been read.
 
@@ -929,7 +950,7 @@ There are fifty-five rows; A12, C9, C10 and D9 are new in v0.5. A row with two s
 
 | row | item | what has to be read |
 |---|---|---|
-| C6a | Polycarp 11.3 | the four links; 2 Thess 1:4, 2 Cor 8:1–2, Phil 1:5; Acts 19:10 (the test #1838 l. 738 asks for); with it C9 |
+| C6a | Polycarp 11.3 | read at seat in v0.8; remaining: what Revelation's assembly at Smyrna is under the programme (#1735 l. 375 against #1758 l. 478), and whether "nondum" is memory or corollary |
 | B4 | Victorinus | read at seat in v0.4: the joint is his source for "a Caesare Domitiano" |
 | A7 | the death-date chain | 1 Clem 5; Dionysius and Gaius (HE 2.25.7–8); Tertullian; Eusebius 2.22, 2.25 |
 | C1 | Babylon | 4 Ezra 3.1–2; 2 Baruch 11.1; Sib. Or. 5; 1 Pet 5:13 |
@@ -941,7 +962,7 @@ There are fifty-five rows; A12, C9, C10 and D9 are new in v0.5. A row with two s
 | B9, B10 | Domitian's style; the vines | Suet. *Dom.* 13.2, 7.2, 14.2 |
 | C6, C7 | the churches (Antipas treated); synagogue of Satan | as in the rows |
 
-**The next pass** begins with C6a, B4 and A7, which are three different routes to priority. C1 follows.
+**The next pass** begins with B4 and A7. C6a was read in v0.8 and leaves the programme an account owed (Smyrna). C1 follows.
 
 ## 1a. The chain
 
@@ -1020,6 +1041,7 @@ Deposits are cited by number; their titles are at alexanarch.org/s/records/<n>/ 
 
 ## Version
 
+- **v0.8** (18 December 2026, about 18:20 ET). C6a, Polycarp *Phil.* 11.3, read link by link at the repaired seat, with Lightfoot's and Funk's text, apparatus and notes. Links 1–6 above. The v0.2 bullet on Polycarp against Acts 19:10 is withdrawn. C9's ground is read. R23's prediction is tested and its result entered.
 - **v0.7** (18 December 2026, about 17:50 ET). R.iii added at Lee's word of 16:25: overall plausibility and probability. R14–R20 as deposited: the price, the least release, the local economy, the razor across the books, consensus without foreclosing force, exposure, identifiability both ways. R21–R25 are new, proposed here with tests and falsifiers: fifty rows and two witnesses, the conjunction, the read-at-seat record with a prediction registered for C6a before its reading, the base rate of forms, and clustering on each side. Quotations checked (`counts/r-quotes-check.txt`, appended).
 - **v0.6** (18 December 2026, about 17:30 ET). Group R added at Lee's word of 16:15: the programme's arguments for Revelation first, each against the received account at the same joint. R1–R6 are on literary genre: the seven, the frame and greeting, the commission, the standalone epistle, the order of forms, the ancestry asymmetry. R7–R13 are on the comprehensiveness of mutual touch: form, reading, distributed items, recomposition read whole, dependency, the synthesis exception, the figure. Read at their seats in #1839 §§0, 5–9, #1851 §§2–4, #1823 §2, #1812 O–P and #1735 §VI.1. Every quotation checked against its deposit (`counts/r-quotes-check.txt`).
 - **v0.5** (18 December 2026, about 17:00 ET). The archive pass (§1c). A pass line in every row. Rows moved (each against the deposit lines that support it):
