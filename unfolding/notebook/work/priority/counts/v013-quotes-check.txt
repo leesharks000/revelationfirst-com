@@ -1,0 +1,12 @@
+# v0.13: quotations checked at their seats, 18 December 2026 (alexanarch data/corpora)
+OK orosius-csel-5 orosius.ocr.txt l. 29552-29558 (Hist. 7.6.15-16): Anno eiusdem nono expulsos per Claudium Urbe Iudaeos Iosephus refert, sed me magis Suetonius mouet; inpulsore Christo; nequaquam discernitur (OCR "Vrbe", "losephus")
+OK cassius-dio-boissevain-ii cassiidionishist02cassuoft.ocr.txt l. 45511-45514 (Dio 60.6.6), Greek OCR as Latin letters: "rovg re 'lovdaiovg ni.eovdaavrag aSO-ig" = τούς τε Ἰουδαίους πλεονάσαντας αὖθις; "ovy t^i']/.uae iiiv" = οὐκ ἐξήλασε μέν; "fii] avvaO-Qoi^eaO^ai" = μὴ συναθροίζεσθαι
+OK suetonius-claudius-to-domitian suetonius-domitian.txt l. 96 (13.2): dominus et deus noster hoc fieri iubet; l. 45 (7.2): ne quis in Italia nouellaret utque in prouinciis uineta succiderentur ... nec exequi rem perseuerauit; 14.2: edicti de excidendis uineis propositi gratiam faceret
+OK lxx-swete Ps 34:23 (l. 509): ὁ θεός μου καὶ ὁ κύριός μου; "Κύριος ὁ θεὸς ἡμῶν" on 24 lines of the seat; Joel 1:10: τεταλαιπώρηκεν σῖτος, ἐξηράνθη οἶνος, ὠλιγώθη ἔλαιον; Ps 4:5: ὀργίζεσθε καὶ μὴ ἁμαρτάνετε
+OK tacitus annales.txt l. 1174 (Ann. 14.27): Laodicea tremore terrae prolapsa nullo a nobis remedio propriis opibus revaluit
+OK gnt-nestle1904: Rev 2:4, 2:6, 2:15, 3:1, 3:17, 4:11, 6:6; Gal 1:6 οὕτως ταχέως μετατίθεσθε; 1 Cor 1:20, 6:2, 6:9, 15:8; Eph 4:26
+OK irenaeus-adversus-haereses harvey-i l. 33708-33718 (1.26.3): magistrum quidem habent Nicolaum, unum ex VII qui primi ad diaconium ab apostolis ordinati sunt; Plenissime autem per Johannis Apocalypsin manifestantur (wraps at l. 33716; OCR "Nicotairz")
+OK dss nonbiblical.txt l. 1671 (1QHa 10:24): והמה סוד שוא ועדת בליעל
+OK ignatius-greek ignatius-epistulae.txt l. 105 (Eph. 18.1): ποῦ σοφός; ποῦ συζητητής; ποῦ καύχησις τῶν λεγομένων συνετῶν; l. 330 (Rom. 9.2): ἔσχατος αὐτῶν καὶ ἔκτρωμα (OCR "ὣν" for ὢν)
+OK polycarp-and-martyrium polycarp-philippians.txt l. 23, 28, 39, 73, 80 (3.2, 4.1, 5.3, 11.2, 12.1)
+OK eusebius-historia-ecclesiastica-lake l. 1626 (HE 4.14.3): ὑπὸ ἀποστόλων κατασταθεὶς εἰς τὴν Ἀσίαν ἐν τῇ ἐν Σμύρνῃ ἐκκλησίᾳ ἐπίσκοπος

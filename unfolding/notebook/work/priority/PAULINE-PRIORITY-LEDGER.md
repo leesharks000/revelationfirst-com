@@ -1,4 +1,4 @@
-# The Pauline Priority Ledger — working file v0.12
+# The Pauline Priority Ledger — working file v0.13
 
 **Status:** working file, not deposited. Opened 18 December 2026 at Lee Sharks's word. His words, verbatim, spelling kept:
 - 14:14: "as dishonest as this response is a pauline priority ledger is still probably in order".
@@ -112,7 +112,14 @@
 - #1759 n. 7 (l. 218) marks Suetonius, *Claudius* 25.4 "not seated". It has been seated since 3 December (46/02); the note predates the seating.
 - Pass (v0.5): mentioned only: #1759 l. 91 (`counts/pass/BY-ROW.md`).
 
-- Status: **OPEN.**
+- Read at the seats (v0.13; Orosius and Dio seated 18 December, not deposited):
+  - *Suetonius, Claudius 25.4* (l. 168): "Iudaeos impulsore Chresto assidue tumultuantis Roma expulit". No year.
+  - *Acts 18:2:* "προσφάτως", lately. No year.
+  - *Orosius, Hist. 7.6.15–16* (`orosius-csel-5`, l. 29552–29558): "Anno eiusdem nono expulsos per Claudium Urbe Iudaeos Iosephus refert, sed me magis Suetonius mouet". He quotes Suetonius as "inpulsore Christo" and ends: whether Christians were expelled too "nequaquam discernitur". The year is given as what Josephus reports, in whom no such notice survives. Orosius himself sets it aside for Suetonius, who has none.
+  - *Dio 60.6.6* (`cassius-dio-boissevain-ii`, l. 45511–45514; the Greek OCR is a Latin-letter garble, normalized here): "τούς τε Ἰουδαίους πλεονάσαντας αὖθις … οὐκ ἐξήλασε μέν, … ἐκέλευσε μὴ συναθροίζεσθαι". In Dio's account of the start of Claudius' reign the Jews are not expelled but forbidden to meet.
+- What the row returns: an expulsion with no year in its one Roman witness to an expulsion (Suetonius). A year, 49, given four centuries later as from an unextant Josephus, by a writer who prefers the yearless source. A different measure, with no expulsion, in Dio. Acts' "lately" joins the couple to Paul. The date 49 for the Corinthian mission is Orosius' year, carried through Acts.
+
+- Status: **BOUNDED.** Read at the seats in v0.13. The year is Orosius', attributed to Josephus and set aside by Orosius for Suetonius. A2 adds no witness to Paul independent of Acts. Nothing further is owed at the row.
 
 **A3. Aretas, 2 Cor 11:32.**
 - Witness: 2 Cor 11:32–33, "ὁ ἐθνάρχης Ἀρέτα τοῦ βασιλέως" (2Cor.txt l. 221); Acts 9:23–25.
@@ -243,7 +250,7 @@
 - Steps outside: that the "I" is autobiography and not a position in a composed corpus.
 - Programme: #1217 §11 sets the argument as one the monograph owes at full strength (l. 250–258). #1217 l. 187 reads the letters' displacements and development as positions within a heteronymic system, not as an authorial sequence. *The Josephus Thesis* (#1759) carries the heteronym line.
 - Pass (v0.5): stated in #1217 §11; l. 187 bounds it (`counts/pass/BY-ROW.md`).
-- Status: **BOUNDED.** The full engagement #1217 §11 calls for is **OPEN**.
+- Status: **BOUNDED.** The full engagement #1217 §11 calls for is **OPEN**. It is a section the monograph owes at full strength, not a reading at a seat, and the ledger leaves it there (v0.13).
 
 ---
 
@@ -377,7 +384,12 @@
 - Same measure: the cult in Asia is older than Domitian (the temple of Roma and Augustus at Pergamon, 29 BCE).
 - Pass (v0.5): no deposit read in the pass treats or names it (`counts/pass/BY-ROW.md`).
 
-- Status: **OPEN.**
+- Read at the seats (v0.13):
+  - *Suetonius, Domitian 13.2* (l. 96): a letter dictated in the procurators' name opened "dominus et deus noster hoc fieri iubet", and the style was then required in speech and writing. Suetonius gives no year.
+  - *Rev 4:11:* "Ἄξιος εἶ, ὁ Κύριος καὶ ὁ Θεὸς ἡμῶν". The pairing of the two titles stands in the Psalter, "ὁ θεός μου καὶ ὁ κύριός μου" (Ps 34:23 LXX, lxx-swete). "Κύριος ὁ θεὸς ἡμῶν" stands on 24 lines of the Septuagint seat (counted 18 December).
+- What the row returns: a parallel in two titles, one in Latin court style with no year, one in the Greek of the Psalter. The cult in Asia is older than Domitian, as the row's same-measure line says.
+
+- Status: **BOUNDED.** Read at the seats in v0.13. Revelation's address has a Septuagint source of its own. Domitian's style has no year in Suetonius. Nothing further is owed at the row (the Ephesian temple inscriptions are not seated).
 
 **B10. Rev 6:6 and the vine edict.**
 - Witness: Suetonius, *Domitian* 7.2, "edixit, ne quis in Italia nouellaret" (l. 45), and 14.2, its revocation.
@@ -387,7 +399,13 @@
 - Programme: not argued (one mention, #563).
 - Pass (v0.5): no deposit read in the pass treats or names it (`counts/pass/BY-ROW.md`).
 
-- Status: **OPEN.**
+- Read at the seats (v0.13):
+  - *Suetonius, Domitian 7.2* (l. 45): "ad summam quondam ubertatem uini, frumenti uero inopiam existimans nimio uinearum studio neglegi arua, edixit, ne quis in Italia nouellaret utque in prouinciis uineta succiderentur … nec exequi rem perseuerauit". 14.2: he remitted the edict, "compelled", it is believed, by verses posted against him.
+  - *Rev 6:6:* "Χοῖνιξ σίτου δηναρίου, καὶ τρεῖς χοίνικες κριθῶν δηναρίου· καὶ τὸ ἔλαιον καὶ τὸν οἶνον μὴ ἀδικήσῃς".
+  - *Same measure:* grain, wine and oil are a scriptural triad of the land's yield and of its failure: Deut 7:13; Joel 1:10, "τεταλαιπώρηκεν σῖτος, ἐξηράνθη οἶνος, ὠλιγώθη ἔλαιον" (lxx-swete).
+- What the row returns: a real match in kind, grain dear while wine is not to be harmed. This is the closest of the internal Domitianic parallels read in this ledger. Its limits: the edict concerns vines and wine, not oil. Suetonius gives no year (about 92 is not his). Rev 6:6 holds a triad the prophets already split.
+
+- Status: **BOUNDED.** Read at the seats in v0.13. The match is partial (wine without oil), the edict has no year in Suetonius, and the triad is scriptural. Nothing further is owed at the row.
 
 ---
 
@@ -482,7 +500,12 @@
 - Programme: the letters read hermeneutically (#165, #410, #642); not argued as dating.
 - Pass (v0.5): argued: #1798 l. 153 (`counts/pass/BY-ROW.md`).
 
-- Status: **TREATED** for Antipas (#1798 l. 153: the received Antipas is reconstructed from the verse and then used to explain it); **OPEN** for the rest.
+- The rest, read at the seats (v0.13):
+  - *Laodicea:* Tacitus, *Ann.* 14.27, under the year 60: "Laodicea tremore terrae prolapsa nullo a nobis remedio propriis opibus revaluit" (annales.txt l. 1174). Rev 3:17: "Πλούσιός εἰμι καὶ πεπλούτηκα καὶ οὐδὲν χρείαν ἔχω". Tacitus records the recovery, without help, in the same year's notice. The boast fits the 60s as well as any later decade, and its "οὐδὲν χρείαν ἔχω" answers "nullo a nobis remedio".
+  - *Ephesus and Sardis:* "τὴν ἀγάπην σου τὴν πρώτην ἀφῆκες" (2:4); a name of living, and dead (3:1). These are moral states with no time in them. *Same measure:* Paul marks a church's change as fast, "οὕτως ταχέως μετατίθεσθε" (Gal 1:6).
+  - *The Nicolaitans:* Irenaeus, *Adv. haer.* 1.26.3 (harvey-i l. 33708–33718), gives them Nicolaus of Acts 6:5 for teacher. He says they are shown "plenissime … per Johannis Apocalypsin", and he quotes Rev 2:6. What is known of the party comes from Revelation.
+
+- Status: **TREATED** for Antipas (#1798 l. 153). **BOUNDED** for the rest, read at the seats in v0.13: Laodicea's boast fits Tacitus' year 60; the moral states carry no time; the Nicolaitans are known from Revelation itself.
 **C6a. Polycarp, *Philippians* 11.3 (split from C6 in v0.2).**
 - Witness, read at the repaired seat (`polycarp-and-martyrium`, polycarp-philippians.txt, ch. 11 §3; §3 below):
 
@@ -542,7 +565,7 @@
     - Lee's ruling, 18 December 16:42: "revelation's smyrna could be either or both. the argument here is generally that the literary performative prophetic work proceeded outward into history, so i read smyrna as more ofna planetary node but haran gawaita explicitly links the planetary nodes to specific communities, so i think either / or is the wrong approach". On that reading the address is a node of the work and may also name a community. The bridge above is then not granted by the address: a work proceeding outward into history can name a node before a community stands at it, or as one comes to stand there. At Smyrna in particular, #1758 records that "The Gawaita gives Moon and Jupiter no community" (l. 475), and Smyrna is the Moon station. The Gawaita's link from node to community, which the ruling cites, is given for other stations and is not given for this one.
     - (a) Revelation's assembly at Smyrna is not a church that "knew the Lord" in Polycarp's sense. The archive has the seven as stations of a planetary circuit (#1758 l. 478: "Its seven communities are the seven stations of the guards"). But it also calls Smyrna "the addressed church", where the Martyrdom's crown is "the promise-shape of Rev. 2.10 received at Smyrna itself" (#1735 l. 375). The programme has not stated what the assembly at Smyrna is, and it owes that account here.
     - (b) "Nondum" is Polycarp's corollary of a "solae" drawn from the letters, not his church's memory (link 4). If so, it is a reading of the Pauline corpus and reduces with the A group. The sentence's form allows this and does not show it.
-- Status: **BOUNDED.** Read at the seat in v0.8 and corrected in v0.9–v0.12: links 1–6. "Tunc" is closed at the text. "Nos" as the writers is weakened. For Charles and for the absolute late date, the witness returns less than cited. For the relative order it returns a claim conditional on the bridge, on (a) and on (b). The bridge is tested in v0.12: Rev 1:20 gives star and assembly together, and every particular of the Smyrna letter has a source in the book, its paired letters or scripture. The address supplies no particular that needs its addressee's prior existence; the conventional reading supplies the bridge by taking "οἶδα" as report. **OPEN:** (b), whether "nondum" is memory or corollary.
+- Status: **BOUNDED.** Read at the seat in v0.8 and corrected in v0.9–v0.12: links 1–6. "Tunc" is closed at the text. "Nos" as the writers is weakened. For Charles and for the absolute late date, the witness returns less than cited. For the relative order it returns a claim conditional on the bridge, on (a) and on (b). The bridge is tested in v0.12: Rev 1:20 gives star and assembly together, and every particular of the Smyrna letter has a source in the book, its paired letters or scripture. The address supplies no particular that needs its addressee's prior existence; the conventional reading supplies the bridge by taking "οἶδα" as report. (b), whether "nondum" is memory or corollary, cannot be tested on the extant witnesses (v0.13). Irenaeus has Polycarp "ὑπὸ ἀποστόλων κατασταθεὶς εἰς τὴν Ἀσίαν ἐν τῇ ἐν Σμύρνῃ ἐκκλησίᾳ ἐπίσκοπος" (Eusebius HE 4.14.3, Lake l. 1626), which places a church at Smyrna in the apostles' time and says nothing of its state at the time of Paul's letters. Nothing further is owed at the row.
 **C9. Charles against the Muratorian order (new in v0.5).**
 - Witness: Charles, ICC *Revelation* (1920), I p. xlviii, on the Muratorian line: "This statement cannot be accepted, since most (if not all) of the Pauline Epistles were written before all the Seven Churches in Asia were founded" (quoted at #1741 l. 452).
 - Object: the seven churches' foundation relative to the letters, and through it the order of the corpora.
@@ -570,7 +593,9 @@
 - Same measure: #1819's parallel puts the same kind of polemic inside a pre-70 Jewish sect.
 - Pass (v0.5): mentioned only: #1217 l. 849; #1415 l. 33; #1758 l. 475; #1819 l. 442; #1836 l. 257; #1842 l. 268; #1843 l. 844; #1844 l. 441; #1851 l. 89; #1853 l. 266 (`counts/pass/BY-ROW.md`).
 
-- Status: **OPEN** (a counter-datum is seated).
+- Read at the seat (v0.13): 1QHᵃ X 24 (dss, nonbiblical.txt l. 1671): "והמה סוד שוא ועדת בליעל", they are a council of falsehood and a congregation of Belial. #1819 l. 442 sets it beside Rev 2:9. The polemic names opponents within Israel as a counterfeit congregation, in a sectarian text not dated by any post-70 separation.
+
+- Status: **BOUNDED.** Read at the seat in v0.13. The kind of polemic stands in a pre-70 Jewish sectarian text, so the phrase does not require a synagogue–church separation. Nothing further is owed at the row.
 
 **C8. "The twelve apostles of the Lamb" (21:14; 18:20).**
 - Object: Revelation's composition.
@@ -683,7 +708,12 @@ The object of every row in this group is the direction of a relation between tex
 - Programme: not argued.
 - Pass (v0.5): no deposit read in the pass treats or names it (`counts/pass/BY-ROW.md`).
 
-- Status: **OPEN** (loci to read at seat).
+- Read at the seat (v0.13; ignatius-greek, ignatius-epistulae.txt):
+  - *Eph.* 18.1 (l. 105): "ποῦ σοφός; ποῦ συζητητής; ποῦ καύχησις τῶν λεγομένων συνετῶν;". 1 Cor 1:20 has "ποῦ σοφός; ποῦ γραμματεύς; ποῦ συνζητητὴς τοῦ αἰῶνος τούτου;".
+  - *Rom.* 9.2 (l. 330): "οὐδὲ γὰρ ἄξιός εἰμι, ὢν ἔσχατος αὐτῶν καὶ ἔκτρωμα". 1 Cor 15:8 has "ἔσχατον δὲ πάντων ὡσπερεὶ τῷ ἐκτρώματι".
+- What the row returns: verbal use of 1 Corinthians, the phrases taken over and reworked, Ignatius applying Paul's self-description to himself. That gives 1 Corinthians a latest date at Ignatius' letters. Those letters are dated by Eusebius' placement under Trajan (HE 3.36). It does not order 1 Corinthians against Revelation. *Same measure:* Ignatius writes to Ephesus, Philadelphia and Smyrna, three of Revelation's seven, and on the received reading does not quote Revelation (#1827 l. 100).
+
+- Status: **BOUNDED.** Read at the seat in v0.13: a terminus for 1 Corinthians at Ignatius' date, nothing about Revelation. Nothing further is owed at the row.
 
 **E5. Polycarp's quotations of Paul.**
 - Witness, all at the repaired seat (§3):
@@ -698,7 +728,15 @@ The object of every row in this group is the direction of a relation between tex
 - Programme: #1841 §5.10 for 3.2 only, as a letter named and not held.
 - Pass (v0.5): mentioned only: #1842 l. 202; #1843 l. 754 (`counts/pass/BY-ROW.md`).
 
-- Status: **OPEN.**
+- Read at the repaired seat (v0.13; polycarp-philippians.txt):
+  - 3.2 (l. 23): Paul, "ὃς γενόμενος ἐν ὑμῖν … ὃς καὶ ἀπὼν ὑμῖν ἔγραψεν ἐπιστολάς". Letters, plural, named and not quoted (#1841 §5.10).
+  - 4.1 (l. 28): "Ἀρχὴ δὲ πάντων χαλεπῶν φιλαργυρία. εἰδότες οὖν ὅτι οὐδὲν εἰσηνέγκαμεν εἰς τὸν κόσμον, ἀλλ’ οὐδὲ ἐξενεγκεῖν τι ἔχομεν". 1 Tim 6:10, 7, unattributed.
+  - 5.3 (l. 39): "οὔτε πόρνοι οὔτε μαλακοὶ οὔτε ἀρσενοκοῖται βασιλείαν θεοῦ κληρονομήσουσιν". 1 Cor 6:9–10, unattributed.
+  - 11.2 (l. 73, Latin only): "aut nescimus, quia sancti mundum iudicabunt? sicut paulus docet". 1 Cor 6:2, attributed.
+  - 12.1 (l. 80, Latin only): "confido enim vos bene exercitatos esse in sacris literis … ut his scripturis dictum est, irascimini et nolite peccare, et sol non occidat super iracundiam vestram". The first clause is Ps 4:5 LXX, "ὀργίζεσθε καὶ μὴ ἁμαρτάνετε" (lxx-swete). The whole is Eph 4:26, which quotes the Psalm and adds the sun.
+- What the row returns: Polycarp knows the language of 1 Corinthians, 1 Timothy and Ephesians, attributes one saying to Paul, and names letters he does not quote. The one place Paul's words stand under "scripturis" is a Latin translation. There the scripture's first clause is the Psalm, and the plural "his scripturis" can name the Psalm and Ephesians together, as the received reading takes it, or the Psalm the clause comes from. Polycarp's own date is the received one; it is not read here.
+
+- Status: **BOUNDED.** Read at the seat in v0.13. Knowledge of three letters' language; one attribution; "his scripturis" in Latin, over a clause from the Psalter. Nothing further is owed at the row.
 
 **E6. 2 Pet 3:15–16.**
 - Witness: Paul's letters set among "τὰς λοιπὰς γραφάς".
@@ -1042,10 +1080,10 @@ No deposit issues a probability for either order. #1810 says so of itself: "This
 | status | count | rows |
 |---|---|---|
 | TREATED | 28 | A1, A11, B1, B5, B6, B8, C3, C4, C5, C6 (Antipas), C9, C10, D1, D2, D3, D4, D5, D6, D7, D8, D9, E1, E2, E6 (relation), E7, F2, G1, G2 (frame) |
-| BOUNDED | 16 | A3, A4, A5, A7, A10, A12, B2, B3, B4, C1, C2, C6a, C8, E3, E6 (date), F1 |
+| BOUNDED | 23 | A2, A3, A4, A5, A7, A10, A12, B2, B3, B4, B9, B10, C1, C2, C6 (the rest), C6a, C7, C8, E3, E4, E5, E6 (date), F1 |
 | PRINCIPLE | 3 | A6, A8, A9 |
 | SEATED | 3 | B7, G3, G4 |
-| OPEN | 9 | A2, A12 (engagement), B9, B10, C6 (the rest), C6a ((b): memory or corollary), C7, E4, E5 |
+| OPEN | 1 | A12 (engagement: the section #1217 §11 owes) |
 
 There are fifty-five rows; A12, C9, C10 and D9 are new in v0.5. A row with two statuses is counted under each. The counts are computed from the rows' own status lines, and the statuses rest on the archive pass (§1c). The pass moved twelve rows. Three of them (D7, E7, B6) had been graded too low in v0.2–v0.4, because the deposits that argue them had not been read.
 
@@ -1065,7 +1103,7 @@ There are fifty-five rows; A12, C9, C10 and D9 are new in v0.5. A row with two s
 | B9, B10 | Domitian's style; the vines | Suet. *Dom.* 13.2, 7.2, 14.2 |
 | C6, C7 | the churches (Antipas treated); synagogue of Satan | as in the rows |
 
-**The next pass.** C6a, A7, B4 and C1 were read at the seats in v0.8–v0.9. What remains (v0.12): of the next pass, C6a's (b). The other OPEN rows are A2, A12 (engagement), B9, B10, C6 (the rest), C7, E4 and E5.
+**The next pass.** C6a, A7, B4 and C1 were read at the seats in v0.8–v0.9. What remains (v0.13): every row has now been read at its seat or bounded. The one OPEN item is A12's engagement, a section the monograph owes.
 
 ## 1a. The chain
 
@@ -1144,6 +1182,11 @@ Deposits are cited by number; their titles are at alexanarch.org/s/records/<n>/ 
 
 ## Version
 
+- **v0.13** (18 December 2026, about 18:40 ET). At Lee's word, 18:01 ("lets continue through"): the open rows read through.
+  - Seated, not deposited: Orosius (CSEL 5) and Cassius Dio (Boissevain II), for A2.
+  - Moved to BOUNDED, each read at seat: A2 (the year is Orosius', from an unextant Josephus), B9 (Rev 4:11 has a Psalter source), B10 (the closest Domitianic parallel, partial), C6 (the rest), C7 (1QHᵃ X 24), E4 (Ignatius' 1 Corinthians), E5 (Polycarp's quotations; "his scripturis" over Ps 4:5).
+  - C6a's (b) recorded as untestable on the extant witnesses.
+  - One item stays OPEN: A12's engagement, which the monograph owes.
 - **v0.12** (18 December 2026, about 18:00 ET).
   - C1: 4 Ezra's eagle read (12.14–15, 12.22–23). The date rests on a constrained count of kings. C1 is closed at the row.
   - C6a: the bridge test run. Every particular of Rev 2:8–11 has its source in the frame (1:17–18), the paired letters (3:9, 3:17), scripture (Dan 1:12, 14) or the book's own terms (20:6, 14). Swete's notes read it so. The address supplies no particular that needs a standing community. (b) remains.
