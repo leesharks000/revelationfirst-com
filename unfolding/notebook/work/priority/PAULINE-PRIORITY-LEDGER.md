@@ -1,4 +1,4 @@
-# The Pauline Priority Ledger — working file v0.2
+# The Pauline Priority Ledger — working file v0.3
 
 **Status:** working file, not deposited. Opened 18 December 2026 at Lee Sharks's word. His words, verbatim, spelling kept:
 - 14:14: "as dishonest as this response is a pauline priority ledger is still probably in order".
@@ -6,6 +6,7 @@
 - 15:37: "what it comes down to is they all want paul to have been first. and no one will come out and say that but they really much prefer it, and i prefer a literary geneaology that makes fucking sense."
 - 15:39: "its *because* putting paul first makes it something besides literature. even though it is clearly literature, and should be understood in ways that make sense of literature. for all their source criticism theyre wildly bound to their prejudices."
 - 15:39: "they dont even like poems!"
+- 15:50: "yes weve found multiple points of evidence of acts following josephus. its a late book and my understanding is that the field holds it as such, but continues to use it as a primary anchor for pauline priority"
 
 **Occasion.** The ChatGPT run seated as `pauline-priority-untouched-chatgpt-20261218` (AXN:0E47; alexanarch.org/captures/pauline-priority-untouched-chatgpt-20261218/). Asked what the programme had left untouched, it returned a verdict, listed treated items as outstanding, then withdrew the whole list, true items included (findings S1–S8 there). This file is the accounting that run did not give.
 
@@ -160,7 +161,7 @@
 - On its own: a narrative that stops.
 - Programme: not argued at the locus.
 - Same measure: the argument dates Acts from its own silence. Revelation's silences are not read that way (B1–B10).
-- Status: **PRINCIPLE** (G1). If A11's argument holds, A8 falls.
+- Status: **PRINCIPLE** (G1). The argument is answered by A11: Acts postdates the *Antiquities* (#1843 A.3), so its silence on Paul's death does not date it before that death.
 
 **A9. The collection for Jerusalem.**
 - Witness: 1 Cor 16:1–4; 2 Cor 8–9; Rom 15:25–28.
@@ -181,21 +182,25 @@
 - Same measure: a sequence read as development presupposes its direction, which is the question.
 - Status: **PRINCIPLE**; the development argument itself is not argued at its loci.
 
-**A11. The events of Acts dated by Josephus (new in v0.2).**
-- Witness, all seated:
-  - in Acts (`gnt-nestle1904`, Acts.txt): Theudas, Acts 5:36, and "μετὰ τοῦτον" Judas the Galilean, 5:37; the famine, 11:28; Agrippa's death, 12:20–23; Ananias the high priest, 23:2 and 24:1; the Egyptian, 21:38; Drusilla, 24:24, and Bernice, 25:13;
-  - in Josephus (`josephus`, AJ.txt and BJ.txt): *Ant.* 20.97 (Theudas, under Fadus); 20.101 (the great famine); 20.102 (the sons of Judas the Galilean); 19.343–350 (Agrippa); 20.103 and 20.205–213 (Ananias); 20.169–172 and BJ 2.261–263 (the Egyptian); 20.141–143 and 20.145 (Drusilla, Bernice).
-- Object: events in Paul's narrated career, and the frame of Acts.
+**A11. The events of Acts dated by Josephus, and Acts' use of Josephus (new in v0.2; corrected in v0.3).**
+- Witnesses, all seated:
+  - in Acts (`gnt-nestle1904`, Acts.txt): Theudas, 5:36, and "μετὰ τοῦτον" Judas the Galilean, 5:37; the famine, 11:28; Agrippa's death, 12:20–23; Ananias the high priest, 23:2 and 24:1; the Egyptian and "τῶν σικαρίων", 21:38; Drusilla, 24:24, and Bernice, 25:13;
+  - in Josephus (`josephus`, AJ.txt and BJ.txt): *Ant.* 20.97 (Theudas, under Fadus), 20.101 (the great famine), 20.102 (the sons of Judas the Galilean), 19.343–350 (Agrippa), 20.103 and 20.205–213 (Ananias), 20.141–143 and 20.145 (Drusilla, Bernice), 20.169–172 (the Egyptian), 20.267 (the *Antiquities* finished in Domitian's thirteenth year, 93/94); BJ 2.254 (the sicarii introduced) and 2.261–263 (the Egyptian).
+- Object: events in Paul's narrated career, and the composition of Acts.
 - Cited for: Acts places Paul accurately among datable people and events of the 40s and 50s. That is the ground of confidence in Acts' chronology, and so in A1–A6.
 - On its own: Acts and Josephus name the same people and events.
 - Steps outside: that the agreement comes from a history Acts knew independently of Josephus.
-- Programme: not treated as a class; covered by #1839 §4 ("Acts is not an independent witness").
-- Same measure, and an argument of its own:
-  - Acts' Gamaliel, speaking in the 30s, names Theudas, whom Josephus places under Fadus in the mid-40s. He then names "after him" Judas the Galilean of the census of 6.
-  - In *Antiquities* the order is the same: Theudas at 20.97, and the sons of Judas at 20.102. The famine of Acts 11:28 falls between them, at 20.101.
-  - Read as dependence, Acts follows Josephus' paragraphs and misdates Theudas from them, and so postdates the *Antiquities* (93/94). On that reading, the synchronisms of A1–A6 belong to a narrative fitted to a history, and cannot date anything independently.
-  - The argument is old. Who made it, where and when is in the verification list. It bears on *The Josephus Thesis* (#1759).
-- Status: **PRINCIPLE** (G1) for the class; **OPEN** for the dependence argument.
+- Programme: **treated, at several points.**
+  - *The Unfinished Original*, Appendix "the provenance of Acts", A.3, "What the book is made from" (#1843; #1841; #1842 A.3, at the seat):
+    - Gamaliel names Theudas, then "after him" Judas. Acts has the two men "in the order of that page, not in the order of their years" (*AJ* 20.97–102). Eusebius already set the two passages side by side (HE 2.11.1–3).
+    - The tribune's "Egyptian … of the sicarii" (21:38) joins two neighbouring episodes of the *War* (BJ 2.254–263) into one man. σικάριος occurs once in the New Testament.
+    - The *Antiquities* was finished in 93/94 (*AJ* 20.267).
+    - The same A.3 shows Acts made from the letters too: the Damascus basket (2 Cor 11:33; Acts 9:25), and the revelation "in me" (Gal 1:16) made a light on the road (Acts 9:3; 22:6–11; 26:12–18).
+    - A.4: secure use of Acts begins with Irenaeus, about 180.
+  - *The Josephus Thesis* (#1759) has Theudas and Judas in the *Antiquities*' order "though Judas rose forty years before Theudas"; σικάριοι, used seven times in Josephus, explained there, and absent from the Septuagint and Philo; Felix with Drusilla and Agrippa with Bernice; and the prologue's "κράτιστε Θεόφιλε" beside *Against Apion*'s "κράτιστε ἀνδρῶν Ἐπαφρόδιτε".
+  - #1839 §4: "Acts is not an independent witness."
+- Same measure: the anchor is a book composed after 93/94 from Josephus and from the letters, and first securely used about 180. It is used to date the letters it was made from to the 50s. The conventional dating of Acts already places it late. Lee, 15:50: "its a late book and my understanding is that the field holds it as such, but continues to use it as a primary anchor for pauline priority". Under the programme's rule (#1839 §9) its reliability and independence are assessed: on #1843 A.3 it is dependent at both ends, on Josephus for its history and on the letters for Paul.
+- Status: **TREATED.** v0.2 had the class as PRINCIPLE and the dependence as OPEN, with the note "not treated as a class". That was wrong: the finding is deposited, in several places.
 
 ---
 
@@ -513,7 +518,7 @@ The object of every row in this group is the direction of a relation between tex
 **G1. Acts as an independent witness.**
 - Programme: #1839 §4 ("Acts is not an independent witness").
 - Status: **TREATED.**
-- This principle covers A5, A6 and A8, and the class in A11. It does not cover A11's argument from dependence, which is a finding of another kind: if it holds, Acts is a reader of Josephus.
+- This principle covers A5, A6 and A8. A11 shows why it holds: Acts is a reader of Josephus and of the letters (#1843 A.3; #1759).
 
 **G2. The consensus itself.**
 - Witness: "most scholars" date Revelation under Domitian and Paul in the 50s. Commonly cited:
@@ -543,13 +548,13 @@ The object of every row in this group is the direction of a relation between tex
 
 | status | count | rows |
 |---|---|---|
-| TREATED | 19 | A1, B1, B5, B8 (1 Clem 1.1), C3, C4, C5, D1, D2, D3, D5, D6, D8, E1, E2, E6 (relation), F2, G1, G2 (frame) |
+| TREATED | 20 | A1, A11, B1, B5, B8 (1 Clem 1.1), C3, C4, C5, D1, D2, D3, D5, D6, D8, E1, E2, E6 (relation), F2, G1, G2 (frame) |
 | BOUNDED | 4 | A3, A4, A7, F1 |
-| PRINCIPLE | 7 | A5, A6, A8, A9, A10, A11 (class), B6 |
+| PRINCIPLE | 6 | A5, A6, A8, A9, A10, B6 |
 | SEATED | 6 | B2, B7, B8 (the rest), D4, G3, G4 |
-| OPEN | 19 | A2, A7 (assessment), A11 (dependence), B3, B4, B9, B10, C1, C2, C6, C6a, C7, C8, D7, E3, E4, E5, E6 (date), E7 |
+| OPEN | 18 | A2, A7 (assessment), B3, B4, B9, B10, C1, C2, C6, C6a, C7, C8, D7, E3, E4, E5, E6 (date), E7 |
 
-There are fifty-one rows. Four of them (A7, A11, B8, E6) carry two statuses, so the counts sum to fifty-five.
+There are fifty-one rows. Three of them (A7, B8, E6) carry two statuses, so the counts sum to fifty-four.
 
 **The open rows, with what has to be read:**
 
@@ -558,7 +563,6 @@ There are fifty-one rows. Four of them (A7, A11, B8, E6) carry two statuses, so 
 | C6a | Polycarp 11.3 | the four links; 2 Thess 1:4, 2 Cor 8:1–2, Phil 1:5; Acts 19:10 |
 | B4 | Victorinus | *In Apoc.* 10.11 (to seat: Haussleiter, CSEL 49) |
 | A7 | the death-date chain | 1 Clem 5; Dionysius and Gaius (HE 2.25.7–8); Tertullian; Eusebius 2.22, 2.25 |
-| A11 | Acts reading Josephus | Acts 5:36–37, 11:28 with *Ant.* 20.97–102 |
 | C1 | Babylon | 4 Ezra 3.1–2; 2 Baruch 11.1; Sib. Or. 5; 1 Pet 5:13 |
 | C2 | Nero redivivus | Tac. *Hist.* 2.8; Suet. *Nero* 57; Sib. Or. 4–5 |
 | A2 | Claudian expulsion | Suet. *Claud.* 25.4 with Acts 18:2; Orosius 7.6.15; Dio 60.6.6 |
@@ -569,24 +573,24 @@ There are fifty-one rows. Four of them (A7, A11, B8, E6) carry two statuses, so 
 | C6–C8 | the churches; synagogue of Satan; the twelve | as in the rows |
 | D7 | anti-Pauline | 2:2, 14, 20 with 1 Cor 8–10; Baur |
 
-**The next pass** begins with C6a, B4 and A7, which are three different routes to priority. A11 and C1 follow.
+**The next pass** begins with C6a, B4 and A7, which are three different routes to priority. C1 follows.
 
 ## 1a. The chain
 
 The received case is a chain, and each link is outside the books:
-1. Acts dates Paul (A1–A6, A11), and Acts is not independent (G1).
+1. Acts dates Paul (A1–A6). Acts is a book made after 93/94 from Josephus and from the letters, and first securely used about 180 (A11; #1843 A.3–A.4; #1759; G1).
 2. A death under Nero, supplied later, closes the letters (A7).
 3. Irenaeus, read of the vision and filed twice by Eusebius, dates Revelation (B1, B5). The later witnesses repeat him (B6) or name no emperor (B2, B3, B7).
 4. 1 Clement is called a witness to both orders, and gives "No place, ruler or year" (E2; #1858).
 5. The canon's order is read as the order of composition (F2).
 
-The internal evidence on each side bounds and does not order (A3, A4; C3–C5; #1839 §9). The open rows are the places where a link could be made independent of the others, and C6a and A11 are the two where it could also break.
+The internal evidence on each side bounds and does not order (A3, A4; C3–C5; #1839 §9). The open rows are the places where a link could be made independent of the others, and C6a is the one where it could also break. Link 1 is already broken at the anchor (A11).
 
 ## 1b. Verification pending (claims held at a lower grade until checked)
 
 - G2: every modern attribution, with publication, date and page.
 - G4: Baur's dating of Revelation and his four letters, at the seated Baur.
-- A11: who first argued Acts' dependence on *Antiquities* from Theudas and Judas, where and when.
+- A11: the history of the Acts–Josephus argument in the scholarship, who made it, where and when, for the citation pass (the finding itself is deposited: #1843 A.3; #1759).
 - B8: Thompson 1990 as the usual citation.
 - A7: Tertullian, *De praescriptione* 36 and *Scorpiace* 15 at seat; Dionysius and Gaius at HE 2.25.7–8, with their lines.
 - §0: Eusebius HE 3.18.4, with its line.
@@ -634,6 +638,7 @@ Deposits are cited by number; their titles are at alexanarch.org/s/records/<n>/ 
 
 ## Version
 
+- **v0.3** (18 December 2026, about 16:00 ET). At Lee's word of 15:50, A11 is corrected to TREATED, citing #1843 Appendix A.3–A.4 (also #1841, #1842 A.3) and #1759. v0.2 had said the dependence argument was not treated; that was wrong, and the archive was not searched for it before writing. A8, G1, §1, §1a and §1b follow.
 - **v0.2** (18 December 2026, about 16:00 ET). Two reviews taken in, each point checked before it was taken: one pasted at 15:37 (the first), and ChatGPT's (in Lee's message of 15:37).
   - *Taken:*
     - §5 references corrected to §3 (a real error);
