@@ -1,4 +1,4 @@
-# The Pauline Priority Ledger — working file v0.8
+# The Pauline Priority Ledger — working file v0.9
 
 **Status:** working file, not deposited. Opened 18 December 2026 at Lee Sharks's word. His words, verbatim, spelling kept:
 - 14:14: "as dishonest as this response is a pauline priority ledger is still probably in order".
@@ -28,8 +28,8 @@
   - **TREATED:** argued at the joint in a deposit;
   - **BOUNDED:** treated, with its strength explicitly limited;
   - **PRINCIPLE:** not argued at this locus, but covered by a general finding the row names;
-  - **SEATED:** the witness is seated or quoted in the archive, and the argument from it is not taken up;
-  - **OPEN:** neither treated nor covered by a principle, whether or not the witness is seated.
+  - **SEATED:** the witness is seated or quoted in the archive, the argument from it is not taken up, and no further question is owed at the row;
+  - **OPEN:** neither treated nor covered by a principle, and a question remains at the row, whether or not the witness is seated (pinned in v0.9: a seated, untreated witness with a question owed is OPEN, not SEATED).
 
   A row with two objects has two statuses.
 
@@ -162,12 +162,22 @@
 - Cited for: Paul died under Nero, about 64–67, so every letter he wrote is earlier.
 - Authorship condition: a reliably established death date gives a latest date for the letters genuinely his, and for those only. Which letters that covers depends on G3 and G4.
 - On its own: 1 Clement gives "No place, ruler or year … for either death" (#1858 §2.3). The ruler is supplied later.
-- Still to assess, witness by witness: reliability, independence of Acts and of each other, and the identification of the ruler. The row will then state which letters the resulting bound covers.
+- Read at the seats (v0.9), witness by witness, for the ruler:
+  - *1 Clement 5.5–7:* no place, ruler or year for either death (#1858 §2.3).
+  - *Dionysius of Corinth* (Eusebius HE 2.25.8, Lake seat): Peter and Paul planted in Corinth and Italy and were martyred "κατὰ τὸν αὐτὸν … καιρόν". The time is the same for both. No ruler.
+  - *Gaius* (HE 2.25.7): "τὰ τρόπαια τῶν ἀποστόλων", on the Vatican and the Ostian Way. A place, no ruler.
+  - *Tertullian, De praescriptione 36* (seat l. 4262–4266): "Paulus Ioannis exitu coronatur", a death like the Baptist's, at Rome. No ruler.
+  - *Tertullian, Scorpiace 15* (tertullian-csel, tertullian-scorpiace.txt): "uitas Caesarum legimus: orientem fidem Romae primus Nero cruentauit. tunc Petrus ab altero cingitur … tunc Paulus ciuitatis Romanae consequitur natiuitatem". The first extant naming of Nero for Paul's death. Its source is named, "uitas Caesarum", and the join is "tunc".
+  - *The Roman sources so named,* both seated: Suetonius, *Nero* 16.2, "afflicti suppliciis Christiani" (suetonius-nero.txt l. 83), and Tacitus, *Annals* 15.44, "quos … vulgus Christianos appellabat" (annales.txt l. 1340). Each names Christians punished under Nero. Neither names Paul or Peter.
+  - *Eusebius:* at HE 2.25.4 he quotes Tertullian's *Apology* on Nero as the first persecutor. At 2.25.5 Paul "ἐπ’ αὐτῆς Ῥώμης τὴν κεφαλὴν ἀποτμηθῆναι … κατ’ αὐτὸν ἱστοροῦνται". At 2.22.1–2 he reaches the death from Acts' close, through a report, to 2 Timothy: "λόγος ἔχει … τῷ κατ’ αὐτὸν τελειωθῆναι μαρτυρίῳ".
+- What the row returns: the earliest witnesses give a time shared with Peter, a place, and a manner of death, and no ruler. The ruler enters about 200, when Tertullian joins the Roman account of Nero's punishment of the Christians to the apostles' deaths with "tunc". Eusebius carries the join and introduces it as a report.
+  - *Same measure:* B4 has the same shape. Eusebius opens John's exile under Domitian with "κατέχει λόγος" (HE 3.18.1) and Paul's death under Nero with "λόγος ἔχει" (2.22.2). In each case an imperial persecution narrative is joined to an apostle's fate by a later narrator.
+  - *Bounds:* a join is not an error. Paul may have died under Nero. What the row lacks is a witness that dates the death independently of the join. The terminus it gives the letters is as firm as Tertullian's "tunc", and it covers only the letters that are his (G3, G4).
 - Programme: #1839 §9 ("Paul's death under Nero is later tradition"; "The tradition of Paul's death is later and does not date the letters"); #1858 §2.3.
 - Same measure: a death date sets the same kind of boundary as Revelation's internal anchor (C3–C5). It bounds; it does not order. That sentence stands, and the assessment owed above is what makes it more than categorical.
 - Pass (v0.5): bounded: #1839 l. 553; #1858 l. 167 (`counts/pass/BY-ROW.md`).
 
-- Status: **BOUNDED**; the assessment of the tradition **OPEN**.
+- Status: **BOUNDED.** Read at the seats in v0.9: no ruler before Tertullian, *Scorpiace* 15; the ruler is a join ("tunc") to the Roman account of Nero's persecution; Eusebius carries it as a report. The covered letters depend on G3, G4.
 
 **A8. The ending of Acts.**
 - Witness: Acts 28:30–31, two years in Rome, the trial unnarrated.
@@ -202,16 +212,6 @@
 - Pass (v0.5): argued: #1755 l. 887 · bounded: #202 l. 15; #1025 l. 379; #1217 l. 109, 187, 617; #1735 l. 208; #1747 l. 123; #1757 l. 891 (`counts/pass/BY-ROW.md`).
 
 - Status: **BOUNDED** (#202, #1217, #1735 l. 208, #1747 l. 123, #1757: the letters' internal sequencing is inference without finality). v0.4 had PRINCIPLE.
-**A12. Paul's first-person witness (new in v0.5).**
-- Witness: Gal 1:13, 18–19; 1 Cor 15:8.
-- Object: Paul's career, and through it the letters' earliness.
-- Cited for: Paul writes in the first person of persecuting, of visiting Cephas and of seeing James, the brother of the Lord. The letters are therefore early, two links from the events. #1217 §11 states it "at its strongest": "By any dating, Paul's letters are early" (l. 255, in the voice of the conventional argument).
-- On its own: first-person claims in letters.
-- Steps outside: that the "I" is autobiography and not a position in a composed corpus.
-- Programme: #1217 §11 sets the argument as one the monograph owes at full strength (l. 250–258). #1217 l. 187 reads the letters' displacements and development as positions within a heteronymic system, not as an authorial sequence. *The Josephus Thesis* (#1759) carries the heteronym line.
-- Pass (v0.5): stated in #1217 §11; l. 187 bounds it (`counts/pass/BY-ROW.md`).
-- Status: **BOUNDED.** The full engagement #1217 §11 calls for is **OPEN**.
-
 **A11. The events of Acts dated by Josephus, and Acts' use of Josephus (new in v0.2; corrected in v0.3).**
 - Witnesses, all seated:
   - in Acts (`gnt-nestle1904`, Acts.txt): Theudas, 5:36, and "μετὰ τοῦτον" Judas the Galilean, 5:37; the famine, 11:28; Agrippa's death, 12:20–23; Ananias the high priest, 23:2 and 24:1; the Egyptian and "τῶν σικαρίων", 21:38; Drusilla, 24:24, and Bernice, 25:13;
@@ -233,6 +233,17 @@
 - Pass (v0.5): argued: #1759 l. 151; #1842 l. 370, 1126; #1843 l. 444, 982 · bounded: #1842 l. 1148, 1251; #1843 l. 466, 563 (`counts/pass/BY-ROW.md`).
 
 - Status: **TREATED.** v0.2 had the class as PRINCIPLE and the dependence as OPEN, with the note "not treated as a class". That was wrong: the finding is deposited, in several places.
+
+
+**A12. Paul's first-person witness (new in v0.5).**
+- Witness: Gal 1:13, 18–19; 1 Cor 15:8.
+- Object: Paul's career, and through it the letters' earliness.
+- Cited for: Paul writes in the first person of persecuting, of visiting Cephas and of seeing James, the brother of the Lord. The letters are therefore early, two links from the events. #1217 §11 states it "at its strongest": "By any dating, Paul's letters are early" (l. 255, in the voice of the conventional argument).
+- On its own: first-person claims in letters.
+- Steps outside: that the "I" is autobiography and not a position in a composed corpus.
+- Programme: #1217 §11 sets the argument as one the monograph owes at full strength (l. 250–258). #1217 l. 187 reads the letters' displacements and development as positions within a heteronymic system, not as an authorial sequence. *The Josephus Thesis* (#1759) carries the heteronym line.
+- Pass (v0.5): stated in #1217 §11; l. 187 bounds it (`counts/pass/BY-ROW.md`).
+- Status: **BOUNDED.** The full engagement #1217 §11 calls for is **OPEN**.
 
 ---
 
@@ -278,13 +289,20 @@
   - The five fallen are then counted back from Domitian: Titus, Vespasian, Otho, Vitellius, Galba. "Unus est", Domitian; "alius nondum uenit", Nerva.
   - Nero is the beast who is "de VII", "quoniam ante istos reges Nero regnauit", and the eighth.
   - So the count begins at Galba, leaves out every emperor from Augustus to Nero, and puts Nero outside the seven while making him one of them. The date is the premise of the count ("oportet … quoniam tunc erat").
+- Where the hedge stands (v0.9, from a review checked at the seat, l. 7622–7624): "uidetur" governs "apocalypsim conscripsisse", the writing there. The condemnation, "in metallo damnatus a Caesare Domitiano", is stated without hedge. The hedge and the *Partha* reading bear on where and whether the book was written on the island. They do not show where the Domitian notice came from.
+- The notice taken apart (v0.9). Each element against its earlier extant witnesses at seat:
+  - *the island:* Rev 1:9 itself, "ἐν τῇ νήσῳ τῇ καλουμένῃ Πάτμῳ διὰ τὸν λόγον τοῦ Θεοῦ". No penalty, no ruler. Victorinus' own manuscript reads *Partha*.
+  - *an exile by a ruler, and release at his death:* Clement of Alexandria, *Quis dives* 42, in Eusebius HE 3.23.6 (Lake seat l. 1159): "τοῦ τυράννου τελευτήσαντος ἀπὸ τῆς Πάτμου τῆς νήσου μετῆλθεν". The ruler is unnamed. Victorinus has the same release: "interfecto Domitiano omnia iudicia eius soluta sunt" (l. 7625–7626).
+  - *the penalty:* Tertullian, *De praescriptione* 36: "in insulam relegatur" (seat l. 4265–4266), after Rome and the oil. That is relegation, with no ruler and no island named. Victorinus has "in metallo damnatus", condemnation to the mines, a different and heavier penalty.
+  - *the ruler:* Irenaeus names Domitian for the seeing, "πρὸς τῷ τέλει τῆς Δομετιανοῦ ἀρχῆς" (HE 5.8.6; Harvey l. 34627). He gives no exile and no island.
+- So Victorinus is the first extant witness to join Irenaeus' ruler to Clement's unnamed tyrant and island, and the first to give the mines. Each element but the penalty has an earlier extant source, and the join is his. That it is a join of these sources is one admissible history. An independent tradition is another. The reading shows where the join first stands, not where it came from.
 - Steps outside: Victorinus' source for "a Caesare Domitiano" is not given. Whether it is Irenaeus' tradition, an independent one, or the count of 17.10 read back into 10.11 is the question at the joint.
 - Programme: #1838 reads Victorinus on the seven churches (Paul following John's number). The dating loci are not argued in a deposit.
 - Same measure: the conventional reading counts Victorinus as a witness to the date. At seat he hedges the writing ("uidetur"), the manuscript of his own edition names another island, and his count of kings presupposes the date it is cited to confirm. Jerome's recension removes the hedge. C3's ancient Domitianic count is this one.
 - #1838 l. 511 names Victorinus' Domitianic setting as a limit on using his seven-church testimony for Revelation First. The notice itself is not argued in a deposit.
 - Pass (v0.5): bounded: #1838 l. 511 (`counts/pass/BY-ROW.md`).
 
-- Status: **OPEN** in the deposits. Read at seat here, v0.4.
+- Status: **BOUNDED.** Read at seat in v0.4 and v0.9. The writing is hedged; the condemnation is not. The notice is the first extant join of ruler, island, release and penalty, with the penalty his own. The count of 17.10 posits the date. **OPEN:** the source of the name. Not argued in a deposit.
 
 **B5. Eusebius, HE 3.17–20, 3.23.**
 - Witness: seated (EA-CORPORA-34/01).
@@ -377,7 +395,16 @@
 - Same measure: the argument makes the earliest surviving post-70 usage the first usage, then dates Revelation by it. 1 Pet 5:13 is itself dated by the same argument.
 - Pass (v0.5): mentioned only: #1217 l. 173; #1759 l. 127; #1836 l. 423; #1839 l. 348; #1842 l. 864; #1843 l. 236; #1844 l. 406; #1856 l. 266 (`counts/pass/BY-ROW.md`).
 
-- Status: **OPEN.** Next after the three.
+- Read at the seats (v0.9):
+  - *4 Ezra 3.1* (esra-apokalypse-violet-1910, l. 3868–3871): "Anno tricesimo ruinae civitatis eram in Babilone ego Salathiel qui et Ezras". The frame is the first exile: Salathiel in Babylon thirty years after the first ruin. Babylon is the frame's own city. It is read as Rome, and the thirtieth year as about 100 CE, by the critical reading that also dates the book. The book has an internal anchor of its own, the eagle vision of chapters 11–12, not read here.
+  - *Sibylline Oracles 5* (oracula-sibyllina-geffcken-1902, l. 9081–9101; OCR ϑ and χ given as θ and κ): the matricide "φεύξεται ἐκ Βαβυλῶνος" (5.143). The same figure "ναὸν θεότευκτον ἕλεν" (5.150), and a star burns the sea "αὐτήν τε Βαβυλῶνα" (5.159). Here Babylon is Rome, the city of the Nero figure, and the temple's destroyer is that figure. This is the clearest seated case of the received argument's joint. Its date is the book's, from its own references.
+  - *2 Baruch 11.1:* not located at the seat (Kmosko, patrologia-syriaca-i-2-1907). Still owed.
+  - *Revelation:* Babylon's charges are the blood of the saints and witnesses (17:6) and of prophets and saints (18:24), fornication and trade. "ναός" does not occur in chapters 17–18 (gnt-nestle1904, Rev.txt). The city sits on seven hills (17:9). In 11:1–2 the seer is told to measure "τὸν ναὸν τοῦ Θεοῦ", the court given to the nations (#1735 cites the verse).
+- What the row returns: the post-70 uses are real, and one of them, Sibylline Oracles 5, joins Babylon to the destroyer of the temple. Two steps stay outside:
+  - *"First":* that the earliest extant post-70 use is the first use. That is an argument from silence over a small surviving corpus.
+  - *"Motive":* that the name was given because of the temple. Revelation's Babylon carries no temple charge at its own loci, while its 11:1–2 measures a temple.
+- Same measure, both ways: on the received order, 4 Ezra, 2 Baruch, the Sibyllines and 1 Peter share a post-70 code, and Revelation follows it. On Revelation First, Revelation's Babylon is the code they take up. #1834's criterion applies: the shared name does not decide which way it ran.
+- Status: **BOUNDED.** Read at the seats in v0.9 (4 Ezra 3.1, Sib. Or. 5.143–159, Rev 17–18 and 11:1–2). **OPEN:** 2 Baruch 11.1 at seat; the eagle vision as 4 Ezra's own anchor. Not argued in a deposit.
 
 **C2. Nero redivivus.**
 - Witness:
@@ -458,19 +485,25 @@
   - Quotations from the two OCR files are given with OCR slips corrected: æ for "z" and "ee", θ for ϑ, and words joined across hyphens. Each was checked at its line (`counts/c6a-quotes-check.txt`).
   1. *The text is a translation.* Chapters 10–12 survive in Latin only. The Greek printed facing them is a retroversion: Zahn's, which Funk adopted with emendations, and Lightfoot's own, made independently (Lightfoot l. 23024–23030). The manuscripts split "Dominum"/"deum" (Lightfoot l. 25857; Funk's Greek has "θεὸν ἐπεγνώκεισαν", l. 26811) and "cognoveramus"/"noveramus" (l. 25858). At "in principio epistulae eius", Funk records "ecclesia H. (ecclesiae Regius)" (l. 26761), so one witness reads the Philippians as "in the beginning of the church". Nolte, Lightfoot and Hofmann make "epistulae" a nominative plural: "ye who in the beginning (of the Gospel) were his letters", from 2 Cor 3:2 and Phil 4:15. Lightfoot adds that "estis" is "probably a mistranslation" (l. 25764–25778). Funk rejects that reading and reviews Smith, Zahn, Nestle, Volkmar and Harnack (l. 26778–26852). He ends: "Equidem locum mutare non audeo" (l. 26852). The clause before the boast is unsettled. The boast itself is not.
   2. *What "tunc" dates.* Funk says it is hardly doubtful that Polycarp had 2 Thess 1:3–4 in mind ("ἐν ταῖς ἐκκλησίαις τοῦ θεοῦ"). It also seems to follow that he took the letters to the Thessalonians as letters to the Philippians too (Zahn). Funk allows that the praise may instead be Phil 1:9ff in that letter's words (l. 26838–26846). Lightfoot gives 2 Thess 1:4 (l. 25822 margin and note). Either way, "tunc" is the time of a Pauline letter, and Polycarp knows that time from the letter. The row's earlier way out for Revelation First, "tunc as other than a letter", fails at the text.
-  3. *Who "nos" is.* The letter is from "Πολύκαρπος καὶ οἱ σὺν αὐτῷ πρεσβύτεροι" (seat l. 4). Polycarp says "Ὀγδοήκοντα καὶ ἓξ ἔτη δουλεύω αὐτῷ" (*Mart.* 9.3, martyrium-polycarpi.txt l. 56), so no writer of the letter is old enough to have "not yet known" the Lord at a Pauline letter in his own person. "Nos" is the church of Smyrna, as Lightfoot has it: "i.e. 'we Smyrnæans.'" (l. 25879). The earlier way out, "'nos' as the writers", fails at the text.
+  3. *Who "nos" is.* The letter is from "Πολύκαρπος καὶ οἱ σὺν αὐτῷ πρεσβύτεροι" (seat l. 4). Polycarp says "Ὀγδοήκοντα καὶ ἓξ ἔτη δουλεύω αὐτῷ" (*Mart.* 9.3, martyrium-polycarpi.txt l. 56). That makes it unlikely that Polycarp, in his own person, had "not yet known" the Lord at the time of a Pauline letter. It does not fix the age of every presbyter writing with him, and it does not date the letter (corrected in v0.9 from a review). The collective reading, "i.e. 'we Smyrnæans.'" (Lightfoot l. 25879), is the strongest. The sentence does not make a personal or generational reading impossible. The earlier way out, "'nos' as the writers", is weakened at the text, not closed.
   4. *What "cognoverant" dates.* The clause has two parts. "quae solae tunc dominum cognoverant" says the churches of Paul's boast *alone* knew the Lord then. "nos autem nondum cognoveramus" follows as its corollary. "Solae" is a map of the world as the letters show it: only Paul's churches know the Lord. It leaves out every church the letters do not name. The Smyrnaean "nondum" is stated as what follows from that map. Whether Polycarp states it from his church's memory or infers it from Smyrna's absence from the letters, the sentence does not say. A bishop of Smyrna says it of his own church; that is its weight. The sentence derives it from "solae"; that is its bound.
   5. *The founding.* Polycarp gives none. Lightfoot supplies one: "Probably the conversion of Smyrna, as of Colossæ, was an indirect consequence of S. Paul's long sojourn at Ephesus; comp. Acts xix. 10, 26" (l. 25885–25897). The founding comes from Acts, and Lightfoot marks it probable.
   6. *The interval to Revelation.* Lightfoot joins the sentence to Revelation in one line: "A few years later however (Rev. ii. 8) there was an important Church there" (l. 25883). The commentator who reads the link for the field draws no long interval from it. Polycarp's sentence names nothing of Revelation.
 - Correction to v0.2–v0.7. The bullet "If 'nos' is the church of Smyrna, Polycarp and Acts cannot both stand as written" holds only if "tunc" falls after Paul's two years at Ephesus. Take the boast as 2 Thess 1:4, as Funk and Lightfoot do. On the received chronology that letter comes before Acts 19, and Polycarp and Acts fit. Lightfoot's founding joins them in exactly that way (link 5). The bullet is withdrawn.
 - What the witness returns:
   - *For Charles (C9):* less than he cites it for. He cites "most (if not all) of the Pauline Epistles" before "all the Seven Churches". The sentence gives one letter's time and one church, and no founding date.
-  - *For the late date:* nothing. Lightfoot reads "a few years later".
-  - *Against Revelation First, stated plainly:* a relative claim. The church of Smyrna did not know the Lord at the time of a Pauline letter. Rev 2:8–11 writes to "τῆς ἐν Σμύρνῃ ἐκκλησίας". If that assembly knew the Lord in Polycarp's sense, Revelation is after a Pauline letter. Of the external witnesses read at seat in this ledger, this is the first whose own words, joined to Revelation's address, order Revelation after Paul.
+  - *For the absolute late date:* nothing. Lightfoot reads "a few years later". *For the relative order:* a claim, conditional on the bridge below and on (a) and (b) (v0.9).
+  - *Against Revelation First, stated plainly:* a relative claim, conditional. The church of Smyrna did not know the Lord at the time of a Pauline letter. Rev 2:8–11 writes to "τῆς ἐν Σμύρνῃ ἐκκλησίας". The inference has three steps: a Pauline letter precedes Smyrna's knowing; Revelation addresses Smyrna; so Revelation was composed after that knowing. The third step needs a bridge: that the address dates the composition by the prior existence of its addressee, in its present condition (v0.9, from a review). An earlier text can acquire a receiving community, and R3 argues that the book commissions and constitutes its receiving practice. Calling the address literary does not by itself date the book early, and calling Smyrna "the addressed church" does not by itself date it late. If the bridge holds and (a) and (b) fail, this is the first external item in the ledger, read at seat, whose words order Revelation after a Pauline letter.
+  - The three ways out the v0.2 chain listed, each with its result at the text:
+    - "'nos' as the writers": weakened, not closed (link 3).
+    - "'tunc' as other than a letter": closed (link 2).
+    - "'cognoverant' as other than an assembly's founding": not settled; it becomes (b) (link 4).
+  - The v0.9 bridge question and two ways out remain:
   - Two ways out remain, and each needs its warrant:
+    - Lee's ruling, 18 December 16:42: "revelation's smyrna could be either or both. the argument here is generally that the literary performative prophetic work proceeded outward into history, so i read smyrna as more ofna planetary node but haran gawaita explicitly links the planetary nodes to specific communities, so i think either / or is the wrong approach". On that reading the address is a node of the work and may also name a community. The bridge above is then not granted by the address: a work proceeding outward into history can name a node before a community stands at it, or as one comes to stand there. At Smyrna in particular, #1758 records that "The Gawaita gives Moon and Jupiter no community" (l. 475), and Smyrna is the Moon station. The Gawaita's link from node to community, which the ruling cites, is given for other stations and is not given for this one.
     - (a) Revelation's assembly at Smyrna is not a church that "knew the Lord" in Polycarp's sense. The archive has the seven as stations of a planetary circuit (#1758 l. 478: "Its seven communities are the seven stations of the guards"). But it also calls Smyrna "the addressed church", where the Martyrdom's crown is "the promise-shape of Rev. 2.10 received at Smyrna itself" (#1735 l. 375). The programme has not stated what the assembly at Smyrna is, and it owes that account here.
     - (b) "Nondum" is Polycarp's corollary of a "solae" drawn from the letters, not his church's memory (link 4). If so, it is a reading of the Pauline corpus and reduces with the A group. The sentence's form allows this and does not show it.
-- Status: **BOUNDED.** Read at the seat in v0.8: links 1–6 as above. "Tunc" and "nos" are settled at the text against two of Revelation First's ways out. For Charles and for the late date, the witness returns less than cited. Against Revelation First it returns a relative claim. **OPEN:** what Revelation's assembly at Smyrna is under the programme (a), and whether "nondum" is memory or corollary (b).
+- Status: **BOUNDED.** Read at the seat in v0.8 and corrected in v0.9: links 1–6. "Tunc" is closed at the text. "Nos" as the writers is weakened. For Charles and for the absolute late date, the witness returns less than cited. For the relative order it returns a claim conditional on the bridge (does the address date composition by its addressee?), on (a) and on (b). **OPEN:** the bridge, read with Lee's ruling of 16:42 (node and community, not either/or); (a); (b).
 **C9. Charles against the Muratorian order (new in v0.5).**
 - Witness: Charles, ICC *Revelation* (1920), I p. xlviii, on the Muratorian line: "This statement cannot be accepted, since most (if not all) of the Pauline Epistles were written before all the Seven Churches in Asia were founded" (quoted at #1741 l. 452).
 - Object: the seven churches' foundation relative to the letters, and through it the order of the corpora.
@@ -714,7 +747,7 @@ Groups A–G are the items cited for Paul first. Group R is the other side of th
 - **Bounds stated:** the limits the programme sets on the argument itself.
 - **Where they part:** what each account has to assume at this joint.
 
-Group R is not counted in §1's status table, which counts items cited for Paul. Every row in R is argued in a deposit. The quotations were checked by script against the deposit lines (`counts/r-quotes-check.txt`).
+Group R is not counted in §1's status table, which counts items cited for Paul. R1–R20 are argued in deposits; R21–R25 are proposed in this file, with tests and falsifiers. The quotations were checked by script against the deposit lines (`counts/r-quotes-check.txt`).
 
 ### R.i Literary genre
 
@@ -879,30 +912,37 @@ No deposit issues a probability for either order. #1810 says so of itself: "This
 - Bounds stated: the criterion binds the programme's own directional arguments (R10, R13) as it binds the received ones. "No result here establishes a new chronology" (#1834, archive pass).
 - Status: **ARGUED**, and it bounds both sides.
 
-**R21. Fifty rows, two witnesses (new; proposed here).**
+**R21. The rows, two anchors (new; proposed here; corrected in v0.9).**
 - Received account: a "substantial cumulative argument", many witnesses converging (the ChatGPT run's phrase; capture S4).
-- The argument, from the ledger. Group A reduces as follows:
+- The argument, from the ledger's 55 rows. Group A reduces as follows:
   - A1, A2, A5, A6, A8 and A11 reach Paul's dates only through Acts;
   - A3 and A4 bound the career and do not date a letter;
-  - A7 names no ruler in its earliest form;
+  - A7's ruler is a join first made by Tertullian (*Scorpiace* 15, "tunc") and carried by Eusebius as a report (read in v0.9);
   - A9 and A10 are relative.
 
   Group B reduces as follows:
   - B1, B5 and B6 rest on Irenaeus' sentence;
   - B2, B3 and B7 name no emperor;
-  - B4's count posits the date before counting;
+  - B4 is the first extant join of Irenaeus' ruler to Clement's island and release (read in v0.9), and its count posits the date;
   - B8 rests on the date, and the date on Irenaeus (#1759, archive pass).
 
-  So the external order rests on two witnesses, Acts and Irenaeus, each read through a narrative. Neither is independent of the corpus whose order is in question: Acts is made from the letters and from Josephus (A11), and Irenaeus' sentence does not decide its subject (B1). The number of rows is not the weight.
-- Test: for each row of A–G, name the independent witness it reduces to, and count the distinct ones. Only rows that date a letter or the book count.
-- Falsifier: a row whose witness is independent of both Acts and Irenaeus and dates a letter or the book. Two candidates stand open: C6a (Polycarp 11.3, through Smyrna) and C1 (Babylon, through the dates of 4 Ezra and 2 Baruch). That is why they lead the next pass.
-- Status: **PROPOSED**. The count is done in this paragraph; the falsifier is open.
+  So the external absolute dating rests on two principal chronological anchors, Acts and Irenaeus, each read through a narrative. They are exposed in different ways. Acts is shown to depend on the letters and on Josephus (A11). That is a dependence. Irenaeus' sentence leaves its subject open (B1). That is an ambiguity of reading, a separate question from dependence (corrected in v0.9 from a review). The number of rows is not the weight.
+- One relative counter-witness stands beside the anchors: C6a, Polycarp 11.3. Its relative claim orders Revelation after a Pauline letter if three things hold: the address dates composition by its addressee ("the bridge"), (a) and (b). It gives no absolute date.
+- Test: for each row of A–G, name the anchor it reduces to, and count the distinct ones. Only rows that date a letter or the book count.
+- Falsifier: a row whose witness is independent of both anchors and dates a letter or the book absolutely, or a relative witness whose conditions hold. Read so far:
+  - C6a: a relative witness, conditional (open on the bridge, (a) and (b));
+  - C1: real post-70 uses, but "first" and "motive" outside (read in v0.9);
+  - A7 and B4: both are joins that reduce to the anchors' narratives.
+- Status: **PROPOSED**. The count is done in this paragraph. The falsifier is open at C6a.
 
-**R22. The conjunction (new; proposed here).**
-- Received account: Paul in the 50s, Revelation under Domitian; each leg held by its own chain.
-- The argument: as an order, Revelation last is a conjunction. Paul's letters stand by the 50s (the Acts leg) *and* Revelation stands after them (the Irenaeus leg, or the internal late readings C1, C2). A conjunction is no more probable than its weaker leg. Absolute priority, priced as in R14, is defeated by one anchor at one point. The two orders are not exposed the same way: the received order at two independent points, absolute priority at one.
-- Bounds: the failure of a leg does not establish Revelation first. It returns the order to the internal and literary arguments of R.i and R.ii, which is where #1839 §9.5 puts it: "On internal evidence alone, neither corpus is earlier than the other".
-- Status: **PROPOSED**.
+**R22. Which conclusions survive which premise (new; proposed here; recast in v0.9).**
+- v0.7 argued that the received order is a conjunction, Paul in the 50s *and* Revelation under Domitian, and so no likelier than its weaker leg. A review showed that this does not follow, and it is withdrawn. The conjunction inequality holds for that particular joint dating. It does not hold for the relative order: many date pairs give Paul before Revelation (Paul in the 50s and Revelation under Nero or Galba among them, as Lightfoot's "a few years later" reads, C6a link 6). Likewise, absolute priority is exposed to one earlier letter because its claim is universal (R14). That is a fact about the claim's form. It is not a probability comparison.
+- Recast as a sensitivity analysis. For each premise, remove it and ask which conclusions survive:
+  - *Remove Acts' chronology* (A1, A2, A5, A6, A8): Paul's absolute dates go. The relative order of letter and book is then decided by C6a's conditional, the literary arguments (R.i, R.ii) and the internal evidence.
+  - *Remove Irenaeus* (B1, B5, B6): the Domitianic date goes. The relative order survives on Paul's side only if Paul's dates hold.
+  - *Remove both:* "On internal evidence alone, neither corpus is earlier than the other" (#1839 §9.5). The order is decided by R.i and R.ii, and by C6a if its conditions hold.
+  - *Remove C6a's bridge:* no external relative witness remains.
+- Test: write the table of premises against conclusions. Status: **PROPOSED**, not yet tabled.
 
 **R23. The read-at-seat record, and a prediction (new; proposed here).**
 - The record so far: each external witness read at its seat in the archive has returned less than it is cited for:
@@ -916,7 +956,14 @@ No deposit issues a probability for either order. #1810 says so of itself: "This
 - Lee, 18 December, 12:38: "thats no longer random chance. that is a shape that allows predictions". 12:43: "every time it is, "i bet you 1 Clement shows the same shape" - and then it does". 12:45: "yes, it seems to be a law."
 - The prediction, registered here before the link-by-link reading of C6a and before Lightfoot's and Funk's notes on it are read: Polycarp, *Phil.* 11.3, read at its seat, will return less than Charles cites it for. Charles cites it as showing that Smyrna's church was founded after Paul's letters were written. It will date the Smyrnaeans' knowing the Lord relative to Paul's boasting of the Philippians, and fix neither a founding nor anything relative to Revelation.
 - Falsifier: a witness that, read at its seat, returns all it is cited for. C6a is the live test, and its result goes in this row either way.
-- Result (v0.8), read the same day. The prediction held as worded. The witness dates Smyrna's knowing relative to a Pauline letter's boast. It fixes no founding: Lightfoot's comes from Acts, marked "Probably". It names nothing of Revelation. Charles's citation is not met. But the witness is not empty. Joined to Rev 2:8, its relative claim is the first external item in the ledger that orders Revelation after a Pauline letter. Two of the three ways out the row had listed fail at the text (C6a links 2–3). The record stands as "less than cited"; it no longer stands as "returns nothing".
+- Result (v0.8, corrected in v0.9 from two reviews). The prediction did not hold as worded. Its parts, taken separately:
+  - *Less than Charles cites it for:* held. One letter's time and one church, not "most (if not all)" of the letters before "all the Seven Churches".
+  - *No founding:* held. Lightfoot's founding comes from Acts and is marked "Probably".
+  - *No absolute date:* held.
+  - *"Nothing relative to Revelation":* failed. Joined to Rev 2:8, the witness yields a relative claim ordering Revelation after a Pauline letter, conditional on the bridge, (a) and (b) (C6a).
+
+  So the prediction is partly falsified. The record above stands as "less than cited, but not nothing" for C6a. If the bridge holds and (a) and (b) fail, C6a is a counter-witness.
+- A7 and B4, read in v0.9 after the prediction, have the same shape as the record: each returns a join made by a later narrator, and less than it is cited for.
 - Status: **PROPOSED**; prediction registered and tested 18 December 2026.
 
 **R24. The base rate of forms (new; proposed here).**
@@ -939,10 +986,10 @@ No deposit issues a probability for either order. #1810 says so of itself: "This
 | status | count | rows |
 |---|---|---|
 | TREATED | 28 | A1, A11, B1, B5, B6, B8, C3, C4, C5, C6 (Antipas), C9, C10, D1, D2, D3, D4, D5, D6, D7, D8, D9, E1, E2, E6 (relation), E7, F2, G1, G2 (frame) |
-| BOUNDED | 14 | A3, A4, A5, A7, A10, A12, B2, B3, C2, C6a, C8, E3, E6 (date), F1 |
+| BOUNDED | 16 | A3, A4, A5, A7, A10, A12, B2, B3, B4, C1, C2, C6a, C8, E3, E6 (date), F1 |
 | PRINCIPLE | 3 | A6, A8, A9 |
 | SEATED | 3 | B7, G3, G4 |
-| OPEN | 12 | A2, A7 (assessment), A12 (engagement), B4, B9, B10, C1, C6 (the rest), C6a (Revelation's Smyrna under the programme; memory or corollary), C7, E4, E5 |
+| OPEN | 11 | A2, A12 (engagement), B4 (source of the name), B9, B10, C1 (2 Baruch at seat; 4 Ezra's eagle), C6 (the rest), C6a (the bridge, read with Lee's 16:42 ruling; (a); (b)), C7, E4, E5 |
 
 There are fifty-five rows; A12, C9, C10 and D9 are new in v0.5. A row with two statuses is counted under each. The counts are computed from the rows' own status lines, and the statuses rest on the archive pass (§1c). The pass moved twelve rows. Three of them (D7, E7, B6) had been graded too low in v0.2–v0.4, because the deposits that argue them had not been read.
 
@@ -962,7 +1009,7 @@ There are fifty-five rows; A12, C9, C10 and D9 are new in v0.5. A row with two s
 | B9, B10 | Domitian's style; the vines | Suet. *Dom.* 13.2, 7.2, 14.2 |
 | C6, C7 | the churches (Antipas treated); synagogue of Satan | as in the rows |
 
-**The next pass** begins with B4 and A7. C6a was read in v0.8 and leaves the programme an account owed (Smyrna). C1 follows.
+**The next pass.** C6a, A7, B4 and C1 were read at the seats in v0.8–v0.9. What remains: C6a's bridge; B4's source for the name; C1's 2 Baruch and 4 Ezra's eagle vision; R22's table.
 
 ## 1a. The chain
 
@@ -1041,8 +1088,26 @@ Deposits are cited by number; their titles are at alexanarch.org/s/records/<n>/ 
 
 ## Version
 
-- **v0.8** (18 December 2026, about 18:20 ET). C6a, Polycarp *Phil.* 11.3, read link by link at the repaired seat, with Lightfoot's and Funk's text, apparatus and notes. Links 1–6 above. The v0.2 bullet on Polycarp against Acts 19:10 is withdrawn. C9's ground is read. R23's prediction is tested and its result entered.
-- **v0.7** (18 December 2026, about 17:50 ET). R.iii added at Lee's word of 16:25: overall plausibility and probability. R14–R20 as deposited: the price, the least release, the local economy, the razor across the books, consensus without foreclosing force, exposure, identifiability both ways. R21–R25 are new, proposed here with tests and falsifiers: fifty rows and two witnesses, the conjunction, the read-at-seat record with a prediction registered for C6a before its reading, the base rate of forms, and clustering on each side. Quotations checked (`counts/r-quotes-check.txt`, appended).
+- **v0.9** (18 December 2026, about 17:00 ET). Two reviews taken in, each point checked at the text before it was applied.
+  - *Accepted:*
+    - R21's "two witnesses" becomes two absolute anchors plus one conditional relative counter-witness (C6a).
+    - Irenaeus' ambiguity is separated from dependence.
+    - R23's prediction is recorded as partly falsified.
+    - "Every row in R is argued in a deposit" is corrected (R21–R25 are proposals).
+    - C6a: the composition-date bridge added; the age argument from *Mart.* 9.3 narrowed; "late date" split into absolute and relative.
+    - R22's conjunction is withdrawn and recast as a sensitivity analysis.
+    - B4: the hedge located ("uidetur" governs the writing, not the condemnation).
+    - SEATED and OPEN pinned.
+    - A11 placed before A12.
+  - *Not accepted as stated:* "two of the three ways out … has no enumerated third". The v0.2 chain enumerated three, and the third ("'cognoverant' as other than an assembly's founding") is now named with its result.
+  - Lee's ruling on Revelation's Smyrna (16:42) entered at C6a, with #1758's record that the Gawaita gives the Moon station no community.
+  - Read at the seats:
+    - A7: 1 Clement, Dionysius, Gaius, Tertullian *Praescr.* 36 and *Scorp.* 15, Suetonius *Nero* 16.2, Tacitus *Ann.* 15.44, Eusebius HE 2.22 and 2.25;
+    - B4: Rev 1:9, Clement in HE 3.23.6, Tertullian *Praescr.* 36, Irenaeus;
+    - C1: 4 Ezra 3.1, Sib. Or. 5.143–159, Rev 17–18 and 11:1–2.
+  - A7, B4 and C1 go from OPEN to BOUNDED, each with its remainder named.
+- **v0.8** (18 December 2026, 16:34 ET; time corrected in v0.9). C6a, Polycarp *Phil.* 11.3, read link by link at the repaired seat, with Lightfoot's and Funk's text, apparatus and notes. Links 1–6 above. The v0.2 bullet on Polycarp against Acts 19:10 is withdrawn. C9's ground is read. R23's prediction is tested and its result entered.
+- **v0.7** (18 December 2026, 16:28 ET; time corrected in v0.9). R.iii added at Lee's word of 16:25: overall plausibility and probability. R14–R20 as deposited: the price, the least release, the local economy, the razor across the books, consensus without foreclosing force, exposure, identifiability both ways. R21–R25 are new, proposed here with tests and falsifiers: fifty rows and two witnesses, the conjunction, the read-at-seat record with a prediction registered for C6a before its reading, the base rate of forms, and clustering on each side. Quotations checked (`counts/r-quotes-check.txt`, appended).
 - **v0.6** (18 December 2026, about 17:30 ET). Group R added at Lee's word of 16:15: the programme's arguments for Revelation first, each against the received account at the same joint. R1–R6 are on literary genre: the seven, the frame and greeting, the commission, the standalone epistle, the order of forms, the ancestry asymmetry. R7–R13 are on the comprehensiveness of mutual touch: form, reading, distributed items, recomposition read whole, dependency, the synthesis exception, the figure. Read at their seats in #1839 §§0, 5–9, #1851 §§2–4, #1823 §2, #1812 O–P and #1735 §VI.1. Every quotation checked against its deposit (`counts/r-quotes-check.txt`).
 - **v0.5** (18 December 2026, about 17:00 ET). The archive pass (§1c). A pass line in every row. Rows moved (each against the deposit lines that support it):
   - to TREATED: B6, B8, C6 (Antipas), D4, D7, E7;
