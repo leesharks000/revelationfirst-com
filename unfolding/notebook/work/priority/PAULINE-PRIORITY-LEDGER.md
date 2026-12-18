@@ -1,4 +1,4 @@
-# The Pauline Priority Ledger — working file v0.6
+# The Pauline Priority Ledger — working file v0.7
 
 **Status:** working file, not deposited. Opened 18 December 2026 at Lee Sharks's word. His words, verbatim, spelling kept:
 - 14:14: "as dishonest as this response is a pauline priority ledger is still probably in order".
@@ -810,6 +810,107 @@ Group R is not counted in §1's status table, which counts items cited for Paul.
 - Where they part: "A standard that asks proof of Revelation first and lets Revelation last stand unproven measures the position of a chronology, not its evidence" (#1851 §3.14).
 - Status: **ARGUED**, bounded.
 
+### R.iii Overall plausibility and probability
+
+At Lee's word, 18 December 16:25: "and arguments from overall plausibility and probability, including new ones we might want yo develop now with the ledger in front of usm".
+
+No deposit issues a probability for either order. #1810 says so of itself: "This dossier issues neither a price nor a probability". The deposited arguments of this kind compare what each order must assume, price the claim, or bound what a convergence can show. R14–R20 are those, as deposited. R21–R25 are new in this file, built from the ledger's own rows, each with its test and its falsifier. They are proposals, not deposits.
+
+**R14. The price.**
+- Received account: the Delphi inscription dates Gallio to 51–52. Through Acts 18 that dates Paul's first stay in Corinth, and 1 Thessalonians about 50 (A1).
+- The programme's argument: absolute priority is "a priced hypothesis, and its price can now be stated exactly: the documentary status of the Acts correlation" (#1810 §2.4, from #1735 §II.2). "The Delphi inscription is such an anchor for Gallio’s tenure; it is not such an anchor for 1 Thessalonians, which it reaches only through Acts" (#1735).
+- Defeat condition: "Absolute priority is defeated by an external or material anchor – not by the corpus’s self-narrated chronology – placing the composition of any Pauline letter before the earliest plausible date of Revelation’s received form" (#1755).
+- Where they part: the received order is priced the same way and does not state its price. Its price is the same correlation (§1a).
+- Status: **ARGUED** (#1735 §II; #1755; #1810).
+
+**R15. The least release.**
+- Received account: holds all its links at once: the Irenaean date, the Gallio episode, and the joining of 1 Thessalonians to the Corinthian visit.
+- The programme's argument: "On the paper's own audit, the least release is C₁ together with one of C₂ or C₃" (#1810). C₁ is the Irenaean Domitianic date, C₂ the Gallio episode, C₃ the correlation of 1 Thessalonians with the Corinthian residence. Releasing the date alone does not give absolute priority: one Pauline link has to go with it.
+- Where they part: the release set says exactly how little absolute priority needs, and exactly where it is exposed. The received order rarely states which links it could not lose.
+- Status: **ARGUED** (#1810 l. 567).
+
+**R16. The local economy at the citation.**
+- Received account: at Gal 1:12 ἀποκάλυψις names an experience, with Acts' scenes, the chronology and the subjective genitive behind it (#1839 §0.3).
+- The programme's argument: "At each locus, the citation reading adds one assumption the sentence does not itself supply: the convention that books were named by their first words." The experience reading adds several (#1839 §9.1). Across the loci, "Together they are one decision, repeated at both ends of the relation" (§9.2).
+- Bounds stated: "That is what "simplest" means in this paper. It is local first" (§9.1).
+- Status: **ARGUED**.
+
+**R17. The razor across the books.**
+- Received account: every book that shares with Revelation drew on the common stock, or went to Revelation separately.
+- The programme's argument: "The received account now needs Matthew, John, the letters and Thomas each to have gone to Revelation separately, or each to have drawn separately on a common stock that happens to be gathered in Revelation, with Revelation written last. The other account needs one thing, that Revelation stood before them" (#1821 §9.2).
+- Bounds stated: "The razor prefers; it does not prove direction" (#1821); "A razor prefers; it does not prove" (#1812 O.7).
+- Status: **ARGUED**, bounded.
+
+**R18. Consensus without foreclosing force.**
+- Received account: the Domitianic date is the field's default (G2).
+- The programme's argument: in the late nineteenth century the critical mainstream placed the book under Nero or Galba. "The twentieth century reversed that distribution", and "The reversal did not occur because a newly discovered first-century object dated the Apocalypse". "the same broad dossier has supported opposite critical majorities", and so "Consensus therefore has adjudicative weight but not foreclosing force" (#1735 §II; #1755, finding a1735-no-foreclosure).
+- Where they part: a default reached twice in opposite directions from one dossier is evidence of how the dossier is weighed, not of what it settles.
+- Status: **ARGUED**.
+
+**R19. Exposure.**
+- Received account: the order is the frame of the field's chronology, introductions and commentaries.
+- The programme's argument: "An institution can carry great exposure to a premise without a correspondingly great investigation of its ground, and the asymmetry can be measured" (#1810 §0.6).
+- Bounds stated: no probability and no price (#1810 §0.6).
+- Status: **ARGUED**.
+
+**R20. Identifiability, both ways.**
+- Received account: direction from editorial fatigue, brevity and order, dispersal, convergence, succession.
+- The programme's argument: "A direction is identified only when no admissible history realizes the same evidence the other way; the classes of directional argument the field relies on … do not meet that criterion unless their restrictions are warranted on their own" (#1834 F.1).
+- Bounds stated: the criterion binds the programme's own directional arguments (R10, R13) as it binds the received ones. "No result here establishes a new chronology" (#1834, archive pass).
+- Status: **ARGUED**, and it bounds both sides.
+
+**R21. Fifty rows, two witnesses (new; proposed here).**
+- Received account: a "substantial cumulative argument", many witnesses converging (the ChatGPT run's phrase; capture S4).
+- The argument, from the ledger. Group A reduces as follows:
+  - A1, A2, A5, A6, A8 and A11 reach Paul's dates only through Acts;
+  - A3 and A4 bound the career and do not date a letter;
+  - A7 names no ruler in its earliest form;
+  - A9 and A10 are relative.
+
+  Group B reduces as follows:
+  - B1, B5 and B6 rest on Irenaeus' sentence;
+  - B2, B3 and B7 name no emperor;
+  - B4's count posits the date before counting;
+  - B8 rests on the date, and the date on Irenaeus (#1759, archive pass).
+
+  So the external order rests on two witnesses, Acts and Irenaeus, each read through a narrative. Neither is independent of the corpus whose order is in question: Acts is made from the letters and from Josephus (A11), and Irenaeus' sentence does not decide its subject (B1). The number of rows is not the weight.
+- Test: for each row of A–G, name the independent witness it reduces to, and count the distinct ones. Only rows that date a letter or the book count.
+- Falsifier: a row whose witness is independent of both Acts and Irenaeus and dates a letter or the book. Two candidates stand open: C6a (Polycarp 11.3, through Smyrna) and C1 (Babylon, through the dates of 4 Ezra and 2 Baruch). That is why they lead the next pass.
+- Status: **PROPOSED**. The count is done in this paragraph; the falsifier is open.
+
+**R22. The conjunction (new; proposed here).**
+- Received account: Paul in the 50s, Revelation under Domitian; each leg held by its own chain.
+- The argument: as an order, Revelation last is a conjunction. Paul's letters stand by the 50s (the Acts leg) *and* Revelation stands after them (the Irenaeus leg, or the internal late readings C1, C2). A conjunction is no more probable than its weaker leg. Absolute priority, priced as in R14, is defeated by one anchor at one point. The two orders are not exposed the same way: the received order at two independent points, absolute priority at one.
+- Bounds: the failure of a leg does not establish Revelation first. It returns the order to the internal and literary arguments of R.i and R.ii, which is where #1839 §9.5 puts it: "On internal evidence alone, neither corpus is earlier than the other".
+- Status: **PROPOSED**.
+
+**R23. The read-at-seat record, and a prediction (new; proposed here).**
+- The record so far: each external witness read at its seat in the archive has returned less than it is cited for:
+  - Irenaeus' sentence: its subject is open (B1, #1820);
+  - Clement's and Origen's tyrant: unnamed (B2, B3);
+  - Victorinus: "uidetur … conscripsisse" (seat, l. 7624), the manuscript's *Partha*, and a count that posits the date (B4);
+  - 1 Clement: one named letter, no ruler (E1, E2, A7);
+  - Acts: a reader of Josephus and of the letters (A11).
+
+  None has returned more.
+- Lee, 18 December, 12:38: "thats no longer random chance. that is a shape that allows predictions". 12:43: "every time it is, "i bet you 1 Clement shows the same shape" - and then it does". 12:45: "yes, it seems to be a law."
+- The prediction, registered here before the link-by-link reading of C6a and before Lightfoot's and Funk's notes on it are read: Polycarp, *Phil.* 11.3, read at its seat, will return less than Charles cites it for. Charles cites it as showing that Smyrna's church was founded after Paul's letters were written. It will date the Smyrnaeans' knowing the Lord relative to Paul's boasting of the Philippians, and fix neither a founding nor anything relative to Revelation.
+- Falsifier: a witness that, read at its seat, returns all it is cited for. C6a is the live test, and its result goes in this row either way.
+- Status: **PROPOSED**; prediction registered 18 December 2026.
+
+**R24. The base rate of forms (new; proposed here).**
+- From R5. The received order puts two new forms first, the apostle's letter read as scripture and the told life of a contemporary, and the period's working form, the vision, last. The question for a base rate: in the literatures of the period whose order of composition is known independently, how often does a body of writing begin in new forms and end in the inherited one?
+- Test: a count across the seated Second Temple and early Jewish corpora (`second-temple-pseudepigrapha`, the Scrolls, Philo, Josephus), with the order of composition taken only where it is anchored independently.
+- Bounds: #1812 states the premise "from general knowledge of the period's literature and not counted here". Until it is counted, R24 is a question.
+- Status: **PROPOSED**, not counted.
+
+**R25. Clustering on each side (new; proposed here).**
+- From R9. "Where one passage of Revelation holds several, the letters hold them apart" (#1839 §6.3). If one book fanned out into many letters, one passage of it given to several letters is the ordinary case. If one book gathered from many letters, it had to bring items from several letters into one passage.
+- Test: a statistic for clustering on each side, calibrated on known fan-out and fan-in (RECOVER-01's modern compressions and expansions, #1839 §8.3).
+- Bounds: a gatherer working by theme also clusters, so the statistic may not discriminate. Calibration decides whether it can see direction. If it cannot, R25 is withdrawn, as four directional instruments were (#1839 §8.4).
+- Status: **PROPOSED**, not built.
+
+
 **What the R group shares.** Each argument is held at the level of the body of letters and the forms they share. At the single shared item or the single letter, the programme's own instruments do not measure direction: "Four directional instruments failed calibration on known directions" (#1839 §8.4; #1834). Each comparison runs both orders under one rule: "Take away the asymmetry and apply one rule throughout: a text that rewrites another is read as reading it" (#1839 §7.1). The received order's direction is taken from the external chain of groups A and B, which "fixes the order only through witnesses outside both corpora" (#1839 §7.5).
 
 ## 1. The rows by status
@@ -919,6 +1020,7 @@ Deposits are cited by number; their titles are at alexanarch.org/s/records/<n>/ 
 
 ## Version
 
+- **v0.7** (18 December 2026, about 17:50 ET). R.iii added at Lee's word of 16:25: overall plausibility and probability. R14–R20 as deposited: the price, the least release, the local economy, the razor across the books, consensus without foreclosing force, exposure, identifiability both ways. R21–R25 are new, proposed here with tests and falsifiers: fifty rows and two witnesses, the conjunction, the read-at-seat record with a prediction registered for C6a before its reading, the base rate of forms, and clustering on each side. Quotations checked (`counts/r-quotes-check.txt`, appended).
 - **v0.6** (18 December 2026, about 17:30 ET). Group R added at Lee's word of 16:15: the programme's arguments for Revelation first, each against the received account at the same joint. R1–R6 are on literary genre: the seven, the frame and greeting, the commission, the standalone epistle, the order of forms, the ancestry asymmetry. R7–R13 are on the comprehensiveness of mutual touch: form, reading, distributed items, recomposition read whole, dependency, the synthesis exception, the figure. Read at their seats in #1839 §§0, 5–9, #1851 §§2–4, #1823 §2, #1812 O–P and #1735 §VI.1. Every quotation checked against its deposit (`counts/r-quotes-check.txt`).
 - **v0.5** (18 December 2026, about 17:00 ET). The archive pass (§1c). A pass line in every row. Rows moved (each against the deposit lines that support it):
   - to TREATED: B6, B8, C6 (Antipas), D4, D7, E7;
