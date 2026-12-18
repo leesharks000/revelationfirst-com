@@ -1,4 +1,4 @@
-# The Pauline Priority Ledger — working file v0.10
+# The Pauline Priority Ledger — working file v0.11
 
 **Status:** working file, not deposited. Opened 18 December 2026 at Lee Sharks's word. His words, verbatim, spelling kept:
 - 14:14: "as dishonest as this response is a pauline priority ledger is still probably in order".
@@ -301,14 +301,21 @@
   - the date: Irenaeus, quoted at 3.18.3;
   - the return from the island: "ὁ τῶν παρ’ ἡμῖν ἀρχαίων παραδίδωσι λόγος" (3.20.9, l. 1139).
 
-  He names no earlier authority for the Domitianic exile than Irenaeus' sentence, which gives the seeing and not the exile. The one earlier witness commonly cited, Origen on Matthew (16.6; "the king of the Romans … condemned John", in the received summary), is not seated, and it is the remaining check.
+  He names no earlier authority for the Domitianic exile than Irenaeus' sentence, which gives the seeing and not the exile.
+- Origen, *Commentary on Matthew* 16.6, on Matt 20:22–23 (seated 18 December as `origen-migne-pg13`, Migne PG 13 col. 1385, pg13.ocr.txt l. 100020–100030; read in v0.11, OCR normalized):
+  - "ὁ δὲ Ῥωμαίων βασιλεύς, ὡς ἡ παράδοσις διδάσκει, κατεδίκασε τὸν Ἰωάννην μαρτυροῦντα διὰ τὸν τῆς ἀληθείας λόγον εἰς Πάτμον τὴν νῆσον". The king is unnamed, and the condemnation is "as tradition teaches".
+  - "Διδάσκει δὲ τὰ περὶ τοῦ μαρτυρίου ἑαυτοῦ Ἰωάννης, μὴ λέγων τίς αὐτὸν κατεδίκασε". Origen observes that John does not say who condemned him, and quotes Rev 1:9.
+  - "καὶ ἔοικε τὴν Ἀποκάλυψιν ἐν τῇ νήσῳ τεθεωρηκέναι". He *seems* to have seen the Apocalypse on the island. Victorinus' "uidetur … conscripsisse" carries the same hedge, moved from the seeing to the writing.
+  - Migne's facing Latin renders the penalty "in Patmon insulam relegavit" (l. 100058): relegation, as in Tertullian.
+  - The editor's note (61) (l. 100103 and following) sets out the emperor as the witnesses give it: Domitian (Irenaeus, Eusebius, Jerome), Nero (Arethas), Claudius (Epiphanius, *Haer.* 51).
+- What Origen settles for the row. About sixty years after Irenaeus, Origen has the condemnation to Patmos from tradition, with the king unnamed, and he says Revelation does not name him. Irenaeus' Domitian, given for the seeing, is not joined to the condemnation in Origen's sentence. That join was available to Origen and is not made. Victorinus' notice holds Origen's elements (a Roman ruler, condemnation to Patmos, the hedge on the island). It adds Irenaeus' ruler, Clement's release at the ruler's death, and its own penalty (the mines). Among the extant witnesses, the name of the condemner first stands in Victorinus.
 - Steps outside: Victorinus' source for "a Caesare Domitiano" is not given. Whether it is Irenaeus' tradition, an independent one, or the count of 17.10 read back into 10.11 is the question at the joint.
 - Programme: #1838 reads Victorinus on the seven churches (Paul following John's number). The dating loci are not argued in a deposit.
 - Same measure: the conventional reading counts Victorinus as a witness to the date. At seat he hedges the writing ("uidetur"), the manuscript of his own edition names another island, and his count of kings presupposes the date it is cited to confirm. Jerome's recension removes the hedge. C3's ancient Domitianic count is this one.
 - #1838 l. 511 names Victorinus' Domitianic setting as a limit on using his seven-church testimony for Revelation First. The notice itself is not argued in a deposit.
 - Pass (v0.5): bounded: #1838 l. 511 (`counts/pass/BY-ROW.md`).
 
-- Status: **BOUNDED.** Read at seat in v0.4, v0.9 and v0.10. The writing is hedged; the condemnation is not. The notice is the first extant join of ruler, island, release and penalty, with the penalty his own. The count of 17.10 posits the date. Eusebius gives no earlier authority for the exile under Domitian than Irenaeus. **OPEN:** Origen, *Comm. in Matt.* 16.6, at seat. Not argued in a deposit.
+- Status: **BOUNDED.** Read at seat in v0.4 and v0.9–v0.11. The writing is hedged, after Origen's hedge on the seeing; the condemnation is not. The notice is the first extant join of a named ruler to the condemnation, assembled from elements each attested earlier (Origen's unnamed king and island, Clement's release, Irenaeus' Domitian for the seeing), with the penalty its own. The count of 17.10 posits the date. Whether Victorinus also had a tradition of his own cannot be tested on the extant witnesses. Nothing further is owed at the row. Not argued in a deposit.
 
 **B5. Eusebius, HE 3.17–20, 3.23.**
 - Witness: seated (EA-CORPORA-34/01).
@@ -942,7 +949,7 @@ No deposit issues a probability for either order. #1810 says so of itself: "This
   Group B reduces as follows:
   - B1, B5 and B6 rest on Irenaeus' sentence;
   - B2, B3 and B7 name no emperor;
-  - B4 is the first extant join of Irenaeus' ruler to Clement's island and release (read in v0.9), and its count posits the date;
+  - B4 is the first extant join of a named ruler (Irenaeus' Domitian, given for the seeing) to the condemnation that Origen has from tradition with the king unnamed (read in v0.9–v0.11); its count posits the date;
   - B8 rests on the date, and the date on Irenaeus (#1759, archive pass).
 
   So the external absolute dating rests on two principal chronological anchors, Acts and Irenaeus, each read through a narrative. They are exposed in different ways. Acts is shown to depend on the letters and on Josephus (A11). That is a dependence. Irenaeus' sentence leaves its subject open (B1). That is an ambiguity of reading, a separate question from dependence (corrected in v0.9 from a review). The number of rows is not the weight.
@@ -983,7 +990,7 @@ No deposit issues a probability for either order. #1810 says so of itself: "This
 **R23. The read-at-seat record, and a prediction (new; proposed here).**
 - The record so far: each external witness read at its seat in the archive has returned less than it is cited for:
   - Irenaeus' sentence: its subject is open (B1, #1820);
-  - Clement's and Origen's tyrant: unnamed (B2, B3);
+  - Clement's and Origen's tyrant: unnamed (B2, B3). Origen read at his seat in v0.11: "ὡς ἡ παράδοσις διδάσκει", and John "μὴ λέγων τίς αὐτὸν κατεδίκασε";
   - Victorinus: "uidetur … conscripsisse" (seat, l. 7624), the manuscript's *Partha*, and a count that posits the date (B4);
   - 1 Clement: one named letter, no ruler (E1, E2, A7);
   - Acts: a reader of Josephus and of the letters (A11).
@@ -1025,7 +1032,7 @@ No deposit issues a probability for either order. #1810 says so of itself: "This
 | BOUNDED | 16 | A3, A4, A5, A7, A10, A12, B2, B3, B4, C1, C2, C6a, C8, E3, E6 (date), F1 |
 | PRINCIPLE | 3 | A6, A8, A9 |
 | SEATED | 3 | B7, G3, G4 |
-| OPEN | 11 | A2, A12 (engagement), B4 (Origen *Comm. in Matt.* 16.6 at seat), B9, B10, C1 (4 Ezra's eagle as its own date), C6 (the rest), C6a (the bridge's test; (a); (b)), C7, E4, E5 |
+| OPEN | 10 | A2, A12 (engagement), B9, B10, C1 (4 Ezra's eagle as its own date), C6 (the rest), C6a (the bridge's test; (a); (b)), C7, E4, E5 |
 
 There are fifty-five rows; A12, C9, C10 and D9 are new in v0.5. A row with two statuses is counted under each. The counts are computed from the rows' own status lines, and the statuses rest on the archive pass (§1c). The pass moved twelve rows. Three of them (D7, E7, B6) had been graded too low in v0.2–v0.4, because the deposits that argue them had not been read.
 
@@ -1045,7 +1052,7 @@ There are fifty-five rows; A12, C9, C10 and D9 are new in v0.5. A row with two s
 | B9, B10 | Domitian's style; the vines | Suet. *Dom.* 13.2, 7.2, 14.2 |
 | C6, C7 | the churches (Antipas treated); synagogue of Satan | as in the rows |
 
-**The next pass.** C6a, A7, B4 and C1 were read at the seats in v0.8–v0.9. What remains (v0.10): C6a's bridge test; Origen's Matthew commentary for B4 (to seat); 4 Ezra's eagle as its own date for C1.
+**The next pass.** C6a, A7, B4 and C1 were read at the seats in v0.8–v0.9. What remains (v0.11): C6a's bridge test; 4 Ezra's eagle as its own date for C1. B4 is read through Origen, at his new seat.
 
 ## 1a. The chain
 
@@ -1124,6 +1131,7 @@ Deposits are cited by number; their titles are at alexanarch.org/s/records/<n>/ 
 
 ## Version
 
+- **v0.11** (18 December 2026, about 17:45 ET). At Lee's word, 17:25 ("yes, and lets proceed"): Origen's *Commentary on Matthew* seated from Migne PG 13 (`origen-migne-pg13`, seated, not deposited) and B4 read through it. The king unnamed, "as tradition teaches"; John "not saying who condemned him"; "ἔοικε" on the seeing, the hedge Victorinus carries to the writing. B4's remaining check is closed.
 - **v0.10** (18 December 2026, about 17:25 ET). Continued at Lee's word, 17:07 ("lets continue").
   - C1 read further: 4 Ezra 12.11 (the eagle, Daniel's fourth kingdom); 2 Baruch 11.1 and 67.7, located at the Kmosko seat. Babylon as Rome outside a first-destruction frame stands only in Sib. Or. 5 among the seated texts.
   - B4: Eusebius' authorities for the exile; the remaining check is Origen's Matthew commentary.
