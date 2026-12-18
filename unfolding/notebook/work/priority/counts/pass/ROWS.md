@@ -1,0 +1,55 @@
+# Ledger rows for the archive pass (from PAULINE-PRIORITY-LEDGER.md v0.3)
+
+Each row is an item cited as evidence that Paul's letters were written before Revelation. For each, find where the deposit you read ARGUES it (treats it at the joint), BOUNDS it, or only MENTIONS it.
+
+- **A1** Gallio and Acts 18:12. — loci: Claudius' letter at Delphi naming Gallio proconsul of Achaia (Syll.³ 801 D; not seated); Acts 18:12–17 (`gnt-nestle1904`, Acts.txt).
+- **A2** The Claudian expulsion and Acts 18:2. — loci: - Suetonius, *Claudius* 25.4: "Iudaeos impulsore Chresto assidue tumultuantis Roma expulit" (`suetonius-claudius-to-domitian`, suetonius-claudius.txt l. 168). - Acts 18:2: Aquila and Priscilla lately come from Italy "διὰ τὸ διατεταχέναι Κλαύδιον" (Acts.txt l. 634). - Orosius 7.6.15, dating the expulsion to Claudius' ninth year, 49, and citing Josephus, in whom no such notice survives (not seated). - Dio 60.6.6, under
+- **A3** Aretas, 2 Cor 11:32. — loci: 2 Cor 11:32–33, "ὁ ἐθνάρχης Ἀρέτα τοῦ βασιλέως" (2Cor.txt l. 221); Acts 9:23–25.
+- **A4** Three and fourteen years, Gal 1:18; 2:1. — loci: Gal 1:18; 2:1, seated.
+- **A5** Felix and Festus, Acts 24:27. — loci: Acts 24:27, "ἔλαβεν διάδοχον ὁ Φῆλιξ Πόρκιον Φῆστον" (Acts.txt l. 869); Josephus on the procurators; the procuratorial coinage.
+- **A6** Sergius Paulus, Acts 13:7. — loci: Acts 13:7 (Acts.txt l. 445); inscriptions naming a Sergius Paullus (not seated; the identification with the proconsul of Cyprus is contested).
+- **A7** Paul's death under Nero. — loci: - 1 Clement 5.5–7 (`clement-of-rome-greek`); - Dionysius of Corinth and Gaius, in Eusebius HE 2.25.7–8; - Eusebius HE 2.22 and 2.25; - Tertullian, *De praescriptione* 36 (seat 46/25, OCR; locus to fix); - the Martyrdom in the Acts of Paul (not seated).
+- **A8** The ending of Acts. — loci: Acts 28:30–31, two years in Rome, the trial unnarrated.
+- **A9** The collection for Jerusalem. — loci: 1 Cor 16:1–4; 2 Cor 8–9; Rom 15:25–28.
+- **A10** The letters' internal sequence and development. — loci: the letters themselves.
+- **A11** The events of Acts dated by Josephus, and Acts' use of Josephus (new in v0.2; corrected in v0.3). — loci: - in Acts (`gnt-nestle1904`, Acts.txt): Theudas, 5:36, and "μετὰ τοῦτον" Judas the Galilean, 5:37; the famine, 11:28; Agrippa's death, 12:20–23; Ananias the high priest, 23:2 and 24:1; the Egyptian and "τῶν σικαρίων", 21:38; Drusilla, 24:24, and Bernice, 25:13; - in Josephus (`josephus`, AJ.txt and BJ.txt): *Ant.* 20.97 (Theudas, under Fadus), 20.101 (the great famine), 20.102 (the sons of Judas the Galilean), 19.343
+- **B1** Irenaeus, *Adv. haer.* 5.30.3. — loci: Eusebius HE 5.8.6; 3.18.3 (EA-CORPORA-34/01), "οὐδὲ γὰρ πρὸ πολλοῦ χρόνου ἑωράθη … πρὸς τῷ τέλει τῆς Δομετιανοῦ ἀρχῆς".
+- **B2** Clement of Alexandria, *Quis dives* 42. — loci: Eusebius HE 3.23.6, "τοῦ τυράννου τελευτήσαντος ἀπὸ τῆς Πάτμου τῆς νήσου μετῆλθεν ἐπὶ τὴν Ἔφεσον".
+- **B3** Origen, *Commentary on Matthew* 16.6. — loci: John condemned to Patmos by "the king of the Romans", as tradition teaches. Not seated.
+- **B4** Victorinus of Pettau, *In Apocalypsin* 10.11. — loci: John under Domitian, condemned to the mines of Patmos. Not seated. #1838 read Victorinus on the seven churches from a supplied transcription. The edition to seat is Haussleiter, CSEL 49 (1916), public domain.
+- **B5** Eusebius, HE 3.17–20, 3.23. — loci: seated (EA-CORPORA-34/01).
+- **B6** Jerome, *De viris illustribus* 9. — loci: the exile in the fourteenth year of Domitian. Not seated (`jerome-commentarii-migne-pl26` holds the commentaries).
+- **B7** Tertullian, *De praescriptione* 36. — loci: seat 46/25 (OCR l. 4266). At Rome John is plunged in oil unharmed, then "in insulam relegatur".
+- **B8** A persecution under Domitian. — loci: - 1 Clement 1.1, the sudden and repeated misfortunes; - Melito, in HE 4.26.9; - Tertullian, *Apol.* 5.4; - Hegesippus, in HE 3.19–20; - Pliny, *Ep.* 10.96.6, some who had ceased "ante viginti" (`pliny-epistulae`, l. 4301); - Dio 67.14 (§0).
+- **B9** *Dominus et deus* and the imperial cult in Asia. — loci: Suetonius, *Domitian* 13.2, "dominus et deus noster hoc fieri iubet" (suetonius-domitian.txt l. 96); the temple of the Sebastoi at Ephesus (inscriptions; not seated).
+- **B10** Rev 6:6 and the vine edict. — loci: Suetonius, *Domitian* 7.2, "edixit, ne quis in Italia nouellaret" (l. 45), and 14.2, its revocation.
+- **C1** "Babylon" for Rome. — loci: - Rev 14:8; 16:19; 17–18; - 4 Ezra 3.1–2 (`second-temple-pseudepigrapha`, esra-apokalypse-violet-1910); - 2 Baruch 11.1 (seating to confirm); - *Sibylline Oracles* 5.143, 159 (oracula-sibyllina-geffcken-1902); - 1 Pet 5:13.
+- **C2** Nero redivivus. — loci: - Rev 13:3, 12, 14; 17:8, 11; - Tacitus, *Hist.* 2.8, "Achaia atque Asia falso exterritae velut Nero adventaret" (`tacitus`, historiae.txt l. 202); - Suetonius, *Nero* 57 (seated volume; line to fix); - *Sibylline Oracles* 4.119–124, 137–139; 5.137–154 (Geffcken).
+- **C3** Rev 17:10, the seven kings.
+- **C4** Rev 13:18, 666.
+- **C5** Rev 11:1–2, the temple measured.
+- **C6** The condition of the seven churches. — loci: - Ephesus has left its first love (2:4), read as a second generation; - Sardis has a name of living and is dead (3:1); - Laodicea says "πλουτῶ" (3:17), after the earthquake of 60, from which the city "propriis opibus revaluit" (Tacitus, *Ann.* 14.27; annales.txt l. 1174); - Antipas is already martyred (2:13); - the Nicolaitans are a settled party (2:6, 15).
+- **C6a** Polycarp, *Philippians* 11.3 (split from C6 in v0.2). — loci: > "ego autem nihil tale sensi in vobis vel audivi, in quibus laboravit beatus paulus, qui estis in principio epistulae eius. de vobis etenim gloriatur in omnibus ecclesiis, quae dominum solac [solae] tunc cognoverant; nos autem nondum cognoveramus." Latin only. Lightfoot–Harmer (1891) and Funk (1901) give the same text, cased. Their margins (as OCR'd) refer "in principio epistulae eius" to 2 Cor 3:2 and the boast to 
+- **C7** "The synagogue of Satan" (2:9; 3:9).
+- **C8** "The twelve apostles of the Lamb" (21:14; 18:20).
+- **D1** Revelation's epistolary frame (1:4–5, χάρις ὑμῖν καὶ εἰρήνη; 22:21) — Revelation adopts Paul's letter form.
+- **D2** The seven churches and the seven-church Pauline corpus.
+- **D3** Laodicea: Rev 3:14 and Col 1:15–18; 4:16.
+- **D4** The thief (Rev 3:3; 16:15; 1 Thess 5:2, 4).
+- **D5** Gal 1:12 and Rev 1:1.
+- **D6** Work, toil, endurance (1 Thess 1:3; Rev 2:2).
+- **D7** Revelation as anti-Pauline. — loci: false apostles tested at Ephesus (2:2); idol meat at Pergamon and Thyatira (2:14, 20), set against 1 Cor 8–10.
+- **D8** "Pre-Pauline" formulae (1 Cor 15:3–5; Phil 2:6–11).
+- **E1** 1 Clement 47.1–3. — loci: "Ἀναλάβετε τὴν ἐπιστολὴν τοῦ μακαρίου Παύλου τοῦ ἀποστόλου" (`clement-of-rome-greek`, 1-clement.txt l. 659).
+- **E2** 1 Clement 5.5–7. — loci: Paul's seven bonds, the limit of the west, his witness before the rulers.
+- **E3** Ignatius, *Ephesians* 12.2. — loci: "Παύλου συμμύσται … ὃς ἐν πάσῃ ἐπιστολῇ μνημονεύει ὑμῶν" (`ignatius-greek`, ignatius-epistulae.txt l. 72; First1K XML l. 391).
+- **E4** Ignatius' verbal use of 1 Corinthians. — loci: for example *Eph.* 18.1 with 1 Cor 1:20; *Rom.* 9.2, ἔκτρωμα, with 1 Cor 15:8.
+- **E5** Polycarp's quotations of Paul. — loci: - *Phil.* 3.2, "ὃς καὶ ἀπὼν ὑμῖν ἔγραψεν ἐπιστολάς"; - 4.1 (1 Tim 6:7, 10); - 5.3 (1 Cor 6:9–10); - 11.2, "sicut paulus docet" (1 Cor 6:2); - 11.3 (C6a); - 12.1, "ut his scripturis dictum est, irascimini et nolite peccare" (Eph 4:26).
+- **E6** 2 Pet 3:15–16. — loci: Paul's letters set among "τὰς λοιπὰς γραφάς".
+- **E7** Marcion's Apostolikon. — loci: ten letters of Paul by about 140 (Tertullian, *Adv. Marc.* 5; Epiphanius, *Pan.* 42; both seated).
+- **F1** The papyri (𝔓46 for Paul about 200; 𝔓98, 𝔓18, 𝔓47, 𝔓115 for Revelation) — material transmission read as priority.
+- **F2** Revelation placed last. — loci: Athanasius' thirty-ninth Festal Letter; the codices; the eastern doubt.
+- **G1** Acts as an independent witness.
+- **G2** The consensus itself. — loci: "most scholars" date Revelation under Domitian and Paul in the 50s. Commonly cited: - for the Domitianic date: Charles 1920, Swete 1906 and Bousset 1906 (the last two seated), and later Collins 1984, Aune 1997, Koester 2014; - for an early date: Hort (published 1908), Robinson 1976, Gentry 1989, Wilson 1993; - for a Hadrianic date: Witulski 2007; - for Paul: Knox 1950, Jewett 1979, Lüdemann 1980, Riesner 1994, Campbe
+- **G3** The radical tradition. — loci: Bruno Bauer (1850–52), the Dutch Radical school (Loman, van Manen), Detering (1992). The letters are placed in the second century.
+- **G4** Baur and Tübingen. — loci: Baur held four letters genuine (Romans, 1–2 Corinthians, Galatians), and Revelation an early apostolic book, about 68, against Paul. On that order Revelation precedes most of the Pauline corpus. To verify at the seated Baur (#1828; `baur-1835-1853`).
