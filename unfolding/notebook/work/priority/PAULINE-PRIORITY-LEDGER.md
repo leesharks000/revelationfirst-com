@@ -1,4 +1,4 @@
-# The Pauline Priority Ledger — working file v0.13
+# The Pauline Priority Ledger — working file v0.14
 
 **Status:** working file, not deposited. Opened 18 December 2026 at Lee Sharks's word. His words, verbatim, spelling kept:
 - 14:14: "as dishonest as this response is a pauline priority ledger is still probably in order".
@@ -250,7 +250,19 @@
 - Steps outside: that the "I" is autobiography and not a position in a composed corpus.
 - Programme: #1217 §11 sets the argument as one the monograph owes at full strength (l. 250–258). #1217 l. 187 reads the letters' displacements and development as positions within a heteronymic system, not as an authorial sequence. *The Josephus Thesis* (#1759) carries the heteronym line.
 - Pass (v0.5): stated in #1217 §11; l. 187 bounds it (`counts/pass/BY-ROW.md`).
-- Status: **BOUNDED.** The full engagement #1217 §11 calls for is **OPEN**. It is a section the monograph owes at full strength, not a reading at a seat, and the ledger leaves it there (v0.13).
+- The engagement, at full strength (v0.14). #1217 §11 asks that this section be "the most scrupulously fair to the conventional argument, and the most honest about where the heteronymic reading requires the reader to accept a framework before the evidence can be interpreted within it" (l. 265). This is the ledger's form of it: what the "I" dates, read at the text. The monograph's section remains its own.
+  1. *The conventional argument at its strongest.*
+     - Paul writes in the first person of persecuting the assembly (Gal 1:13). He went, after three years, to Jerusalem "ἱστορῆσαι Κηφᾶν", and stayed fifteen days (1:18). He saw no other apostle "εἰ μὴ Ἰάκωβον τὸν ἀδελφὸν τοῦ Κυρίου" (1:19). He went up again "διὰ δεκατεσσάρων ἐτῶν" (2:1), and those before him were apostles "πρὸ ἐμοῦ" (1:17).
+     - #1217 states the chain: "Paul met James; James knew Jesus. Paul met Cephas; Cephas knew Jesus" (l. 257).
+     - For the ledger's question, the strength is this. If the "I" is autobiography, the letters stand within one lifetime of the founders, with no help from Acts, Gallio or Orosius. Of every argument for Paul's earliness in this ledger, it is the only one that does not run through an external anchor. It also holds across the letters (2 Cor 11:32, A3; 1 Cor 15:8).
+  2. *What the "I" dates, read at the text.* The passage gives intervals ("μετὰ τρία ἔτη", "διὰ δεκατεσσάρων ἐτῶν") within a career, and no year. Its absolute window comes from attaching that career to the founders' generation. Its one external point, Aretas (2 Cor 11:32), bounds the career, not a letter (A3; #1839, "That bounds the career, not the letters."). At full strength, then, the "I" puts the letters within the founders' generation. It does not put them before Revelation.
+  3. *Where it touches Revelation: the same passage.* The sentence before the persecution reads "οὐδὲ γὰρ ἐγὼ παρὰ ἀνθρώπου παρέλαβον αὐτό οὔτε ἐδιδάχθην, ἀλλὰ δι’ ἀποκαλύψεως Ἰησοῦ Χριστοῦ" (Gal 1:12). The programme reads these as the title of Revelation (1:1) in the case the preposition requires (#1823). The citation rests on the convention of naming books by their first words, not on any figure in the book (#1837). The two readings, granted the "I" in full:
+     - On the experience reading (R16's received side), the "I" dates Paul's letters to the founders' generation. Revelation's date is then taken from elsewhere (B1).
+     - On the citation reading, the same autobiographical "I" says that it received its gospel through the book. Revelation then stands before Paul's gospel, inside the founders' generation.
+     - So the autobiographical "I" supports Paul before Revelation only together with the experience reading of 1:12. The order is decided at 1:12, in the passage the conventional argument rests on, and not by whether the "I" is autobiography. A12 and R16 are one decision, as #1839 §9.2 says of the loci: "Together they are one decision, repeated at both ends of the relation".
+  4. *Same measure.* Revelation's frame has its own first person, embodied and placed: "Ἐγὼ Ἰωάνης, ὁ ἀδελφὸς ὑμῶν καὶ συνκοινωνὸς ἐν τῇ θλίψει … ἐγενόμην ἐν τῇ νήσῳ τῇ καλουμένῃ Πάτμῳ" (Rev 1:9). The received account takes Paul's "I" as dating his letters to his lifetime. For Revelation's "I" it supplies the date from Irenaeus' ruler (B1, B4). Applied evenly, a first person dates a text to its narrator's lifetime, and the received account itself puts John's lifetime in the first century. The "I" separates the two corpora by nothing.
+  5. *The heteronymic reading, and what it asks.* #1217 §11 answers that the "I" of a heteronym "IS a first-person voice with biographical details" (l. 259). Lee's working readings place it: Paul "speaks as the communities he addresses" (2026-12-09); Acts "does to the epistles and gospels what the gospels do to revelation" (2026-12-10). #1217 states the difficulty plainly: the letters were received "as genuine autobiography by communities that staked their lives on them" (l. 263). This reading asks the reader to accept a framework first, as #1217 says (l. 265). The relative order does not need it: point 3 decides the order with the "I" granted in full.
+- Status: **BOUNDED.** Engaged at full strength in v0.14. The "I", granted as autobiography, dates the letters to the founders' generation and orders nothing against Revelation. The order is decided at Gal 1:12, one decision with R16. The heteronymic reading is not needed for the order. The monograph's section (#1217 §11) is its own.
 
 ---
 
@@ -1080,10 +1092,10 @@ No deposit issues a probability for either order. #1810 says so of itself: "This
 | status | count | rows |
 |---|---|---|
 | TREATED | 28 | A1, A11, B1, B5, B6, B8, C3, C4, C5, C6 (Antipas), C9, C10, D1, D2, D3, D4, D5, D6, D7, D8, D9, E1, E2, E6 (relation), E7, F2, G1, G2 (frame) |
-| BOUNDED | 23 | A2, A3, A4, A5, A7, A10, A12, B2, B3, B4, B9, B10, C1, C2, C6 (the rest), C6a, C7, C8, E3, E4, E5, E6 (date), F1 |
+| BOUNDED | 23 | A2, A3, A4, A5, A7, A10, A12 (engaged in v0.14), B2, B3, B4, B9, B10, C1, C2, C6 (the rest), C6a, C7, C8, E3, E4, E5, E6 (date), F1 |
 | PRINCIPLE | 3 | A6, A8, A9 |
 | SEATED | 3 | B7, G3, G4 |
-| OPEN | 1 | A12 (engagement: the section #1217 §11 owes) |
+| OPEN | 0 | — |
 
 There are fifty-five rows; A12, C9, C10 and D9 are new in v0.5. A row with two statuses is counted under each. The counts are computed from the rows' own status lines, and the statuses rest on the archive pass (§1c). The pass moved twelve rows. Three of them (D7, E7, B6) had been graded too low in v0.2–v0.4, because the deposits that argue them had not been read.
 
@@ -1103,18 +1115,18 @@ There are fifty-five rows; A12, C9, C10 and D9 are new in v0.5. A row with two s
 | B9, B10 | Domitian's style; the vines | Suet. *Dom.* 13.2, 7.2, 14.2 |
 | C6, C7 | the churches (Antipas treated); synagogue of Satan | as in the rows |
 
-**The next pass.** C6a, A7, B4 and C1 were read at the seats in v0.8–v0.9. What remains (v0.13): every row has now been read at its seat or bounded. The one OPEN item is A12's engagement, a section the monograph owes.
+**The next pass.** C6a, A7, B4 and C1 were read at the seats in v0.8–v0.9. What remains (v0.14): nothing at the rows. Every row is treated, bounded, covered by a principle or seated, and A12 is engaged at full strength. §4 sets out where the ledger stands.
 
 ## 1a. The chain
 
 The received case is a chain, and each link is outside the books:
 1. Acts dates Paul (A1–A6). Acts is a book made after 93/94 from Josephus and from the letters, and first securely used about 180 (A11; #1843 A.3–A.4; #1759; G1).
-2. A death under Nero, supplied later, closes the letters (A7).
-3. Irenaeus, read of the vision and filed twice by Eusebius, dates Revelation (B1, B5). The later witnesses repeat him (B6) or name no emperor (B2, B3, B7).
+2. A death under Nero closes the letters. The ruler is first joined to Paul's death by Tertullian (*Scorpiace* 15, "tunc"), from the Roman account of Nero's punishment of the Christians (A7, v0.9). The year 49 for the expulsion is Orosius', from a Josephus notice that does not survive (A2, v0.13).
+3. Irenaeus, read of the vision and filed twice by Eusebius, dates Revelation (B1, B5). The later witnesses repeat him (B6) or name no emperor (B2, B3, B7). Origen has the condemnation "as tradition teaches", with the king unnamed. The named condemner first stands in Victorinus (B4, v0.11).
 4. 1 Clement is called a witness to both orders, and gives "No place, ruler or year" (E2; #1858).
 5. The canon's order is read as the order of composition (F2).
 
-The internal evidence on each side bounds and does not order (A3, A4; C3–C5; #1839 §9). The archive states the least release for absolute priority: the Domitianic date together with either the Gallio episode or the correlation of 1 Thessalonians with the Corinthian visit (#1810 l. 567). The open rows are the places where a link could be made independent of the others, and C6a is the one where it could also break. Link 1 is already broken at the anchor (A11).
+The internal evidence on each side bounds and does not order (A3, A4; C3–C5; #1839 §9). The archive states the least release for absolute priority: the Domitianic date together with either the Gallio episode or the correlation of 1 Thessalonians with the Corinthian visit (#1810 l. 567). Link 1 is already broken at the anchor (A11). As of v0.14 no row is open. The one place a link could have been made independent of the others is C6a. It returns a relative claim, conditional on a bridge that the Smyrna letter does not supply (C6a, v0.12).
 
 ## 1b. Verification pending (claims held at a lower grade until checked)
 
@@ -1122,11 +1134,11 @@ The internal evidence on each side bounds and does not order (A3, A4; C3–C5; #
 - G4: Baur's dating of Revelation and his four letters, at the seated Baur.
 - A11: the history of the Acts–Josephus argument in the scholarship, who made it, where and when, for the citation pass (the finding itself is deposited: #1843 A.3; #1759).
 - B8: Thompson 1990 as the usual citation.
-- A7: Tertullian, *De praescriptione* 36 and *Scorpiace* 15 at seat; Dionysius and Gaius at HE 2.25.7–8, with their lines.
-- §0: Eusebius HE 3.18.4, with its line.
-- C1: whether 2 Baruch is seated.
-- C2: Suetonius, *Nero* 57, with its line.
-- B3, B6: Origen and Jerome, to seat. (B4 Victorinus seated 18 December.)
+- ~~A7: Tertullian, *De praescriptione* 36 and *Scorpiace* 15 at seat; Dionysius and Gaius at HE 2.25.7–8, with their lines.~~ Done in v0.9.
+- ~~§0: Eusebius HE 3.18.4, with its line.~~ Done in v0.14: Lake seat l. 1116, "ἐν ἔτει πεντεκαιδεκάτῳ Δομετιανοῦ … Φλαυίαν Δομέτιλλαν … ἐξ ἀδελφῆς γεγονυῖαν Φλαυίου Κλήμεντος".
+- ~~C1: whether 2 Baruch is seated.~~ Done in v0.10 (Kmosko, patrologia-syriaca-i-2-1907).
+- ~~C2: Suetonius, *Nero* 57, with its line.~~ Done in v0.14: suetonius-nero.txt l. 328 (57.1) and l. 330 (57.2, "post uiginti annos … qui se Neronem esse iactaret").
+- B3, B6: Jerome, to seat. (Origen seated 18 December, `origen-migne-pg13`; Victorinus seated 18 December.)
 - B9: the Ephesian inscriptions (not seated).
 - A1: Syll.³ 801 D (not seated).
 
@@ -1176,12 +1188,43 @@ Not read in this pass: revelationfirst.com working files, the blog and Medium. T
 
 1 Clement is quoted in #1858, and its 41.2 carries "C reads proseuxw=n." inside the text. Whether any quotation in #1858 carries leaked apparatus has not yet been checked.
 
+## 4. Where the ledger stands (v0.14)
+
+Lee asked, 14:49, for "a total accounting of every item cited as evidence for pauline priority, from then till now". The accounting is complete at the rows: 55 rows, none open (§1). What it returns:
+
+1. *Paul's absolute dates* run through Acts (A1, A2, A5, A6, A8, A11). Acts is made after 93/94 from Josephus and the letters (A11). The year 49 is Orosius', given as Josephus' and set aside by Orosius himself (A2). The death under Nero is Tertullian's join (A7). The career bounds date a career, not a letter (A3, A4).
+2. *Revelation's Domitianic date* runs through Irenaeus' sentence, whose subject is open (B1, B5, B6). Origen has the condemnation from tradition with the king unnamed, and says John does not name him. The named condemner first stands in Victorinus, who also hedges the writing (B4). Eusebius gives no earlier authority for the exile than Irenaeus.
+3. *The internal late readings* bound and do not order:
+   - Babylon for Rome outside a first-destruction frame stands only in Sib. Or. 5 among the seated texts (C1).
+   - Laodicea's boast fits Tacitus' year 60 (C6).
+   - The "synagogue of Satan" has a pre-70 sectarian kind (C7).
+   - Rev 4:11's address has a Psalter source (B9).
+   - The vine edict is the closest Domitianic parallel, and it is partial (B10).
+4. *One conditional counter-witness:* Polycarp, *Phil.* 11.3, orders Revelation after a Pauline letter only through a bridge, that Revelation's address dates its composition by a standing community. Revelation's own frame gives star and assembly together (1:20). Every particular of the Smyrna letter has its source in the book, its paired letters or scripture (C6a).
+5. *Paul's "I",* granted as autobiography, dates the letters to the founders' generation and orders nothing against Revelation. The order is decided at Gal 1:12, in the same passage, one decision with R16 (A12).
+6. *Reception* (E): 1 Clement, Ignatius and Polycarp know Paul's letters. That gives latest dates for those letters and says nothing of Revelation (E1–E5).
+7. *The programme's own arguments* (R1–R20 deposited, R21–R25 proposed here) do not depend on any external premise the received order needs (R22's table).
+
+What the ledger does and does not establish. It accounts for the case for Paul first, and finds that the case rests on two anchors read through narratives (Acts, Irenaeus) and one conditional (Polycarp). It does not by itself establish Revelation first. The order is decided where R.i and R.ii decide it, by genre and by the comprehensiveness of mutual touch, and at Gal 1:12 (A12, R16).
+
+The prediction record (R23): registered before C6a was read, and partly falsified there. A7, B4 and C1, read after it, have the same shape: a join made by a later narrator, returning less than it is cited for.
+
+Lee's hypothesis (§0) is not used in any evidentiary row.
+
+Still owed: the checks in §1b that need seats not yet in the archive (G2's modern attributions, G4 at the seated Baur, A11's history in the scholarship, B8, B9's inscriptions, A1's Syll.³ 801 D, Jerome).
+
+The file remains a working file, not deposited. A deposit waits for Lee's word, with byline and venue asked first.
+
 ## Deposits cited
 
 Deposits are cited by number; their titles are at alexanarch.org/s/records/<n>/ and listed in `counts/deposits-cited.txt` beside this file.
 
 ## Version
 
+- **v0.14** (18 December 2026, about 19:30 ET). At Lee's word, 19:09 ("lets onward to finish").
+  - A12 engaged at full strength: what the "I" dates (Gal 1:11–2:2), where it touches Revelation (Gal 1:12, the same passage), the same measure (Rev 1:9), and the heteronymic reading with what it asks.
+  - OPEN 0.
+  - §4, where the ledger stands, added; §1a and §1b brought up to date (HE 3.18.4 and Suetonius *Nero* 57 read at their seats).
 - **v0.13** (18 December 2026, about 18:40 ET). At Lee's word, 18:01 ("lets continue through"): the open rows read through.
   - Seated, not deposited: Orosius (CSEL 5) and Cassius Dio (Boissevain II), for A2.
   - Moved to BOUNDED, each read at seat: A2 (the year is Orosius', from an unextant Josephus), B9 (Rev 4:11 has a Psalter source), B10 (the closest Domitianic parallel, partial), C6 (the rest), C7 (1QHᵃ X 24), E4 (Ignatius' 1 Corinthians), E5 (Polycarp's quotations; "his scripturis" over Ps 4:5).
